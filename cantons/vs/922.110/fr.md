@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "922.110"
-title: "Beschluss über die Ausübung der Jagd im Wallis 2024-2025"
+title: "Beschluss über die Ausübung der Jagd im Wallis 2025-2026"
 lang: "fr"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/251090/fr"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254989/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33499"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 922.110
 
 Arrêté
-sur l'exercice de la chasse en Valais 20242025
-du 19.06.2024 (état 01.07.2024)
+sur l'exercice de la chasse en Valais 20252026
+du 18.06.2025 (état 01.07.2025)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur la chasse et la protection des mammifères et oiseaux
@@ -107,7 +107,7 @@ Prix des permis et autres taxes
 chasseurs domiciliés et établis dans le canton (ci-après: VS);
 chasseurs domiciliés et établis hors du canton mais ayant été domiciliés en Valais durant au moins 10 années (ci-après: VS 10+);
 chasseurs domiciliés et établis dans un autre canton (ci-après: CH);
-chasseurs domiciliés à l'étranger (ci-après: Hors CH).
+chasseurs domiciliés à l'étranger (ci-après: hors CH).
 
 Prix des permis par type:
 
@@ -232,7 +232,7 @@ Fr. 25.Fr. 250.Fr. 50.Fr. 200.Fr. 200.-
 Dès le 50e permis, les chasseurs bénéficient du demi-tarif.
 
 Le Service de la chasse, de la pêche et de la faune (ci-après: SCPF) rétro cède le montant de 25 francs au titulaire d'un permis R, qui peut justifier
-d'avoir effectué au moins une recherche selon l'article 37 alinéa 6 du présent
+d'avoir effectué au moins une recherche selon l'article 34 alinéa 6 du présent
 arrêté, lors de la saison de chasse pour laquelle le permis lui a été délivré.
 5
 
@@ -262,6 +262,11 @@ au plus tard pour le 21 août. Cette échéance du 21 août est également valab
 Celui qui n’a pas reçu le formulaire de commande au 1 er août peut s’adresser au SCPF.
 2
 
+A l'exception du permis S, pour toutes les commandes de permis de
+chasse qui parviennent au SCPF sous forme papier, une taxe de 50 francs
+est perçue.
+3
+
 3
 
 922.110
@@ -269,23 +274,23 @@ Toute commande de permis A, B, A+B et G émise après le 21 août fera
 l'objet d'une facturation de 50 francs. Le cachet du timbre postal fait foi. Pour
 les commandes formulées avec le formulaire papier, cette taxe fera l’objet
 d’une facture et pour les commandes en ligne elle sera automatiquement imputée sur le prix du permis.
-3
+4
 
 Le permis R peut être requis par toute personne disposant d'un certificat
 de capacité de chasser équivalent à celui du permis de chasse valaisan.
-4
+5
 
 Art. 7
 
 Carte d'invité
 
-La délivrance de la carte d’invité est sollicitée exclusivement par le chasseur porteur du permis valaisan qui en assume les frais. Le formulaire de
-commande de cette carte peut être téléchargé sur le site internet du SCPF 2).
+La délivrance de la carte d’invité est sollicitée exclusivement par le chasseur porteur du permis valaisan qui en assume les frais. L'inscription se fait
+uniquement via le formulaire mis en ligne sur le site du SCPF. Il n'est pas
+possible de s'inscrire par d'autres moyens.
 1
 
 Le formulaire de commande de la carte d’invité doit être transmis au
-SCPF avec tous les justificatifs requis au plus tard deux semaines avant
-l’ouverture de la chasse haute.
+SCPF avec tous les justificatifs requis au plus tard 2 semaines avant l’ouverture de la chasse haute.
 2
 
 Sous réserve de l'article 23 alinéa 4 RexChP, l’invité est autorisé à prélever
@@ -311,29 +316,25 @@ Art. 8
 
 Dates d'ouvertures et durées
 
-L’ouverture de l’exercice de la chasse 2024-2025 est fixée au 16 septembre 2024.
+L’ouverture de l’exercice de la chasse 2025-2026 est fixée au 15 septembre 2025.
 1
 
-Les dates d’ouverture pour l’exercice de la chasse 2024-2025 figurent dans
+Les dates d’ouverture pour l’exercice de la chasse 2025-2026 figurent dans
 l’annexe 1.
 2
 
-2)
-
 4
 
-https://www.vs.ch/web/scpf
-
 922.110
-L'ouverture de l'exercice de la chasse 2025-2026 est fixée au 15 septembre 2025.
+L'ouverture de l'exercice de la chasse 2026-2027 est fixée au 21 septembre 2026.
 3
 
 Art. 9
 
 Carte de chasse interactive du SCPF
 
-La carte de chasse interactive du SCPF{3) (ci-après: carte de chasse), sur
-la base de la carte 1:25'000, comporte les différentes couches relatives aux
+La carte de chasse interactive du SCPF 2) (ci-après: carte de chasse), sur la
+base de la carte 1:25'000, comporte les différentes couches relatives aux
 périmètres et éléments en lien avec la pratique de la chasse, à savoir:
 1
 
@@ -346,7 +347,7 @@ f)
 
 les zones chassables et protégées;
 le réseau routier;
-les terrains d’essai de chiens;
+les terrains d'entraînements de chiens;
 les unités et sous-unités de gestion;
 les secteurs de gardiennages;
 les limites des communes.
@@ -393,13 +394,13 @@ Le lagopède
 
 La bécasse des bois
 
-15 pièces (selon les prescriptions de l'art. 25 al. 2
+15 pièces (selon les prescriptions de l'art. 23 al. 2
 du présent arrêté)
 
 Les canards autorisés illimité (maximum 6 pièces par jour)
-3)
+2)
 
-https://sitonline.vs.ch/nature_paysage_foret/carte_chasse/
+cf. Carte chasse: https://sitonline.vs.ch/nature_paysage_foret/carte_chasse/
 
 5
 
@@ -419,12 +420,12 @@ selon les prescriptions des art. 13, 17 et 18 du présent arrêté
 
 Le chevreuil
 
-selon les prescriptions des art. 13, 19, 20, 21, 22 et
-23 du présent arrêté
+selon les prescriptions des art. 13, 19, 20 et 21 du
+présent arrêté
 
 Le sanglier
 
-selon les prescriptions des art. 13 et 28 du présent
+selon les prescriptions des art. 13 et 26 du présent
 arrêté
 
 Sous réserve de dispositions particulières, tous les droits de tir sont personnels et incessibles.
@@ -435,7 +436,8 @@ Art. 11
 Contrôle du gibier - Généralités
 
 Le chasseur qui a abattu un cerf, un chevreuil, un chamois ou un sanglier
-le présente le jour même du tir au garde-faune du secteur où le tir a eu lieu.
+le présente le jour même du tir au garde-faune du secteur ou au poste de
+contrôle le plus proche où le tir a eu lieu.
 1
 
 Si le gibier ne peut pas être présenté le jour même au lieu de contrôle, le
@@ -548,7 +550,7 @@ b) Modalité de la chasse au cerf
 
 1 cerf mâle de 2 ans et plus;
 1 cerf mâle de 4 cors fourché bas de 2 ans et plus;
-1 daguet chétif (longueur moyenne des bois, pivot compris égale ou inférieure à 25cm ou poids vidé égal ou inférieur à 70kg);
+1 daguet chétif (longueur moyenne des bois, pivot compris égale ou inférieure à 25 centimètres ou poids vidé égal ou inférieur à 70kg);
 2 biches ou 2 bichettes, ou 1 biche et 1 bichette;
 les faons: contingent illimité.
 
@@ -610,139 +612,176 @@ Le contingent de base autorisé est le suivant:
 a)
 b)
 
-2 chamois adultes, à savoir 1 bouc de 3,5 ans et plus et 1 chèvre de
-3,5 ans et plus;
-1 éterle (mâle ou femelle).
+2 chamois adultes de 3,5 ans ou plus, à savoir 1 bouc et 1 chèvre ou 2
+boucs;
+1 éterle (mâle).
 
-Un 4e droit de tir (ci-après: contingent bonus) est octroyé au chasseur qui
-prélève un chamois, selon les précisions de l’alinéa 3 de cet article.
+Il est autorisé de tirer au maximum 2 chamois mâles (à savoir 1 bouc
+adulte de 3,5 ans ou plus et 1 éterle mâle ou 2 boucs adultes de 3,5 ans ou
+plus).
 2
 
-Le contingent bonus est confirmé par le garde-faune sur présentation des
-bêtes suivantes:
 3
 
+Le gibier suivant est protégé:
+
 a)
 b)
 c)
-d)
 4
 
-l’éterle mâle dont le poids est égal ou inférieur à 14kg;
-l’éterle femelle dont le poids est égal ou inférieur à 13kg;
-la chèvre âgée de 11,5 ans et plus;
-le chamois adulte de 3,5 ans et plus dont le poids est égal ou inférieur
-à 16kg.
-
-Le contingent bonus permet de prélever les bêtes suivantes:
+Erreur de tir d'un chamois de 2,5 ans:
 
 a)
+
 b)
+
 c)
-d)
-
-l'éterle chétif mâle dont le poids égal ou inférieur à 14kg;
-l'éterle chétif femelle dont le poids est égal ou inférieur à 13kg;
-la chèvre de 3,5 ans et plus;
-le bouc de 3,5 ans et plus.
-
-Le tir d’un éterle mâle fort (poids égal ou supérieur à 17kg) supprime définitivement le droit de tir du bouc. Si le droit de tir du bouc a déjà été utilisé, la
-situation est assimilée à une erreur de tir.
 5
 
-Le tir d’un éterle femelle fort (poids égal ou supérieur à 16kg) supprime définitivement le droit de tir de la chèvre. Si le droit de tir de la chèvre a déjà
-été utilisé, la situation est assimilée à une erreur de tir.
-6
+si un chamois de 2,5 ans est prélevé, le chasseur paie une amende
+conformément à l'article 44 RexChP et perd les deux contingents de tir
+de chamois adultes;
+si un chamois adulte a déjà été prélevé, le chasseur paie une amende
+conformément l'article 44 RexChP et perd le contingent de tir de
+l'éterle mâle;
+s'il n'y a plus d'autre contingent de tir, le chasseur paie une amende
+plus élevée, conformément à l'article 44 RexChP.
 
-Le chasseur qui abat un chamois protégé ou non autorisé ne peut plus prélever le contingent bonus, même s’il tire un chamois au sens de l’alinéa 3 de
-cet article.
-7
-
-Tous les chamois abattus sont inscrits dans le carnet de contrôle sous la
-rubrique correspondante. Si le droit de tir a déjà été utilisé, le chasseur inscrit son prélèvement de la manière suivante:
-8
+Erreur de tir d’une chèvre allaitante ou d’un cabri de chamois:
 
 a)
 b)
+6
 
-tir d'un deuxième bouc, le chasseur perd le droit de tir de la chèvre, à
-défaut il doit utiliser son contingent éterle;
-tir d'une deuxième chèvre, le chasseur perd le droit de tir du bouc, à
-défaut il doit utiliser son contingent éterle;
+chamois mâles et femelles de 2,5 ans;
+chèvres allaitantes et cabris de chamois;
+éterles femelles.
+
+si une chèvre allaitante est prélevée, le chasseur paie une amende
+conformément à l'article 44 RexChP;
+si un cabri de chamois est prélevé, le chasseur paie une amende
+conformément à l'article 44 RexChP.
+
+Erreur de tir d’un éterle femelle:
+
+a)
+
+b)
+
+c)
+
+si un éterle femelle est prélevé, le chasseur paie une amende conformément à l'article 44 RexChP et perd le contingent de tir du chamois
+adulte femelle;
+si un chamois adulte femelle a déjà été prélevé, le chasseur paie une
+amende conformément l'article 44 RexChP et perd le contingent de tir
+du chamois adulte mâle;
+s'il n'y a plus d'autre contingent de tir, le chasseur paie une amende
+plus élevée, conformément à l'article 44 RexChP.
+
 9
 
 922.110
+Tous les chamois prélevés sont inscrits dans le carnet de contrôle sous la
+rubrique correspondante. Si le droit de tir a déjà été utilisé, le chasseur ins crit le chamois prélevé comme suit:
+7
+
+a)
+
+b)
+
 c)
 
-d)
-
-tir d'un deuxième éterle, le chasseur perd le droit de tir de l'adulte correspondant au sexe de l'éterle abattu, à défaut il perd le droit de tir de
-l'adulte restant;
-tir d'un cabri le chasseur perd le droit de tir de l'éterle, à défaut il perd
-le droit de tir adulte correspondant au sexe du cabri abattu, à défaut il
-perd le droit de tir de l'adulte restant.
+lors du tir d'une deuxième chèvre, le chasseur inscrit le chamois prélevé dans la rubrique du deuxième chamois adulte, à défaut dans la rubrique réservée à l’éterle;
+en cas de tir d'un deuxième éterle, le chasseur inscrit le chamois prélevé dans la rubrique du chamois adulte correspondante au sexe de
+l'éterle prélevé, à défaut dans la rubrique du chamois adulte restant;
+en cas de tir d'un cabri de chamois, le chasseur inscrit le chamois prélevé dans la rubrique réservée à l'éterle, à défaut dans la rubrique des
+chamois adultes correspondant au sexe du cabri prélevé, à défaut
+dans la rubrique du chamois adulte restant.
 
 Art. 18
 
 f) Prescriptions particulières pour la chasse au chamois
 
-Les périmètres soumis à des prescriptions particulières pour la chasse au
-chamois figurent sur la carte de chasse.
+Les périmètres soumis à des prescriptions particulières supplémentaires
+pour la chasse au chamois figurent sur la carte de chasse.
 1
 
-Pour les sous-unités de chamois 1.1, 1.2 et 1.3 les prescriptions particulières suivantes s’appliquent:
+Dans les sous-unités de chamois 1.1, 1.2 et 1.3, le chasseur peut tirer le
+gibier suivant:
 2
 
 a)
-
 b)
 
-dans ces sous-unités, le chasseur peut tirer 1 éterle chétif (mâle égal
-ou inférieur à 14kg / femelle égal ou inférieur à 13kg) et 1 chèvre âgée
-de 11,5 ans et plus;
-le chamois abattu dans ces sous-unités ne donne pas droit à un
-contingent bonus. Un contingent bonus provenant d’un prélèvement
-réalisé ailleurs ne peut être concrétisé dans ces sous-unités.
+1 chèvre non-allaitante de 11,5 ans ou plus;
+1 éterle chétif (mâle d’un poids inférieur ou égal à 14kg / femelle d’un
+poids inférieur ou égal à 13kg).
 
-Pour les sous-unités de chamois 2.2 et 6.3 les prescriptions particulières
-suivantes s’appliquent:
+Dans les sous-unités de chamois 2.2 et 6.3, le chasseur peut tirer le gibier
+suivant:
 3
 
 a)
+b)
+c)
 
-dans ces sous-unités, les boucs de 2,5 à 4,5 ans sont protégés
-(contingent de base et réalisation du bonus).
+1 bouc de 5,5 ans ou plus;
+1 chèvre non-allaitante de 3,5 ans ou plus;
+1 éterle mâle. Si un éterle mâle fort est prélevé (poids supérieur ou
+égal à 17kg), le contingent de tir du chamois adulte mâle est perdu. Si
+le bouc a déjà été prélevé, il s’agit d’une erreur de tir.
 
-Pour les sous-unités de chamois 4.1, 4.2, 4.3 et 4.4 les prescriptions parti culières suivantes s'appliquent:
+Dans les sous-unités de chamois 4.1 et 4.2, le chasseur peut tirer le gibier
+suivant:
 4
 
 a)
-
-dans ces sous-unités, la chèvre de 2,5 ans et le bouc de 2,5 ans sont
-protégés (contingent de base et réalisation du bonus).
-
-Pour les sous-unités de chamois 7.2, 7.3, 7.4, 10.4 et 10.5, les prescriptions particulières suivantes s’appliquent:
-5
-
-a)
-
-dans ces sous-unités, tous les éterles et les chamois de 2,5 ans mâles
-et femelles sont protégés (contingent de base et réalisation du bonus).
-
-En cas d’erreur de tir (chamois protégés ou non autorisés), les dispositions
-de l’article 44 RexChP s’appliquent. Le chasseur perd le droit à son contingent. Lors du contrôle, le garde-faune lui supprime les droits de tir dont il dispose encore.
-6
+b)
+c)
 
 10
 
+1 bouc de 3,5 ans ou plus;
+1 chèvre non-allaitante de 3,5 ans ou plus;
+1 éterle mâle. Si un éterle mâle fort est prélevé (poids supérieur ou
+égal à 17kg), le contingent de tir du chamois adulte mâle est perdu. Si
+le bouc a déjà été prélevé, il s’agit d’une erreur de tir.
+
 922.110
+Dans les sous-unités de chamois 4.3 et 4.4, le chasseur peut tirer le gibier
+suivant:
+5
+
+a)
+b)
+c) *
+
+1 bouc de 5,5 ans ou plus;
+1 chèvre non-allaitante de 3,5 ans ou plus;
+1 éterle mâle chétif (d’un poids inférieur ou égal à 14kg).
+
+Dans les sous-unités de chamois 7.2, 7.3, 7.4, 10.4 et 10.5, le chasseur
+peut tirer le gibier suivant:
+6
+
+a)
+b)
+
+1 bouc de 3,5 ans ou plus;
+1 chèvre non-allaitante de 3,5 ans ou plus.
+
+En cas d’erreur de tir (chamois protégés ou non autorisés), les dispositions
+de l’article 44 RexChP s’appliquent. Le chasseur ne peut plus tirer de chamois sur l’ensemble du territoire de chasse du canton. Lors du contrôle, le
+garde-faune lui supprime les droits de tir restants.
+7
+
 Art. 19
 
 g) Chasse du chevreuil pendant la chasse haute
 
 Le porteur du permis A+B ou G est autorisé à tirer 2 chevrettes non allaitantes durant toute la chasse haute. Le chasseur qui a abattu 1 chevrette allaitante, 1 faon de chevreuil ou 1 brocard, perd son contingent chevrette.
-Lors du contrôle, le garde-faune lui supprime les droits de tir dont il dispose
-encore.
+Lors du contrôle, le garde-faune lui supprime les droits de tir restants.
 1
 
 Art. 20
@@ -770,6 +809,9 @@ le petit gibier à plume: la corneille noire et mantelée, le corbeau freux,
 le grand corbeau, la pie, le geai, la tourterelle turque et le pigeon ramier;
 les petits prédateurs: le renard, le blaireau, la martre et la fouine.
 
+11
+
+922.110
 Art. 21
 
 b) Modalités de la chasse au brocard
@@ -788,99 +830,21 @@ chasseur titulaire d'un permis B. Les 2 chasseurs doivent être présents simult
 
 Le chasseur qui, lors de la chasse au brocard, abat 1 chevrette ou 1 faon
 de chevreuil, perd son contingent brocard. Lors du contrôle, le garde-faune
-lui supprime les droits de tir dont il dispose encore.
+lui supprime les droits de tir restants.
 4
 
-11
-
-922.110
 Art. 22
 
-c) Chasse particulière au chevreuil
+c) Chasse au lièvre brun et variable et lapin de garenne
 
-Le chasseur porteur du permis B, A+B ou G est autorisé à prélever 2 faons
-de chevreuil ou 1 faon et 1 chevrette exclusivement dans la zone de chasse
-particulière.
+La chasse est autorisée à partir du 4 octobre 2025 jusqu'au 29 novembre
+2025.
 1
 
-La zone de chasse particulière dans laquelle le prélèvement du faon et de
-la chevrette est autorisé, est définie sur la carte de chasse.
+Les dispositions relatives à l'utilisation des chiens selon l'article 29 du présent arrêté sont applicables.
 2
 
-La chasse dans la zone de chasse particulière au chevreuil est autorisée
-les 4 jours suivants:
-3
-
-a)
-b)
-c)
-d)
-
-le dernier samedi de la chasse au brocard: faon uniquement (maximum 1);
-le mardi après la clôture de la chasse au brocard: chevrette et faon;
-le premier samedi après la clôture de la chasse au brocard: chevrette
-et faon;
-le deuxième samedi après la clôture de la chasse au brocard: chevrette et faon.
-
-Le tir est à réaliser exclusivement avec l’arme et la munition autorisées au
-sens de l'article 30 RexChP.
-Durant les 4 jours susmentionnés, le chasseur est en droit de chasser,
-avec l'arme à canon lisse, toutes les espèces autorisées durant la chasse
-basse, à teneur de l’article 20 lettres b à f du présent arrêté. Néanmoins ces
-espèces ne peuvent pas être chassées dans les DFC, parties de DFC ou
-DFC mixtes situés dans cette zone de chasse particulière.
-4
-
-Dans les secteurs de la zone de chasse particulière qui sont situés sur la
-plaine du Rhône, les prescriptions de sécurité définies à l’article 34 alinéas 4
-et 5 du présent arrêté restent applicables.
-5
-
-Comme la zone de chasse particulière englobe des secteurs urbanisés,
-une grande attention doit être portée au strict respect de l’article 32 alinéa 2
-RexChP.
-6
-
-Le prélèvement d'une chevrette allaitante n'est pas sanctionné. Le tir d'une
-deuxième chevrette, allaitante ou non, est taxé selon l'article 44 RexChP.
-7
-
-En cas d’erreur de tir, le chasseur perd le droit à son contingent. Lors du
-contrôle, le garde-faune lui supprime les droits de tir dont il dispose encore.
-8
-
-12
-
-922.110
 Art. 23
-
-d) Tirs complémentaires du chevreuil
-
-Si la chasse ordinaire au chevreuil ne permet pas d'atteindre le sexe ratio
-minimal du plan de tir réalisé, le SCPF peut confier tout ou partie de ces tirs
-complémentaires aux porteurs des permis A+B, B et G.
-1
-
-Les modalités d’organisation de ces tirs complémentaires sont de la compétence du SCPF.
-2
-
-Lorsque ces tirs complémentaires sont confiés aux chasseurs, ils sont informés des modalités via la carte de chasse et selon une directive publiée
-sur le site internet du SCPF, la semaine précédant l’ouverture de cette
-chasse.
-3
-
-Art. 24
-
-e) Chasse au lièvre brun et variable et lapin de garenne
-
-La chasse est autorisée à partir du 1 er octobre 2024 jusqu'au 30 novembre
-2024.
-1
-
-Les dispositions relatives à l'utilisation des chiens selon l'article 32 du présent arrêté sont applicables.
-2
-
-Art. 25
 1
 
 La chasse à l'arrêt pour le tétras-lyre et le lagopède se pratique:
@@ -889,11 +853,11 @@ a)
 b)
 2
 
-f) Chasse à l'arrêt
+d) Chasse à l'arrêt
 
-dès le 16 octobre 2024, sans jours de trêve, jusqu'au 31 octobre 2024;
-dès le 2 novembre 2024, les jours autorisés du permis B, jusqu'au 30
-novembre 2024.
+dès le 16 octobre 2025, sans jours de trêve, jusqu'au 31 octobre 2025;
+dès le 4 novembre 2025, les jours autorisés du permis B, jusqu'au 29
+novembre 2025.
 
 La chasse à l'arrêt pour la bécasse des bois se pratique:
 
@@ -901,22 +865,22 @@ a)
 b)
 c)
 
-dès le 21 octobre 2024, sans jour de trêve, jusqu'au 31 octobre 2024;
-dès le 2 novembre 2024, les jours autorisés du permis B, jusqu'au 30
-novembre 2024;
+dès le 20 octobre 2025, sans jours de trêve, jusqu'au 31 octobre 2025;
+dès le 4 novembre 2025, les jours autorisés du permis B, jusqu'au 29
+novembre 2025;
 contingents: 15 pièces, jusqu'à fin octobre 3 pièces (maximum 1 par
 jour), dès le 1er novembre, solde du contingent (maximum 2 par jour).
 
-Du 16 au 31 octobre 2024, la restriction de l’utilisation des véhicules à moteur définie par l’article 35 du présent arrêté est applicable uniquement pendant les jours de chasse où la chasse au brocard est également autorisée.
+Du 16 au 31 octobre 2025, la restriction de l’utilisation des véhicules à moteur définie par l’article 32 du présent arrêté est applicable uniquement pendant les jours de chasse où la chasse au brocard est également autorisée.
 3
 
-Les dispositions relatives à l'utilisation des chiens selon l'article 32 du présent arrêté sont applicables.
+Les dispositions relatives à l'utilisation des chiens selon l'article 29 du présent arrêté sont applicables.
 4
 
-13
+12
 
 922.110
-Art. 26
+Art. 24
 1
 
 Permis C - Chasse au gibier d’eau
@@ -926,12 +890,13 @@ La chasse au gibier d'eau se pratique:
 a)
 b)
 
-dès le 2 novembre 2024, les jours autorisés du permis B, jusqu'au 30
-novembre 2024;
-dès le 2 décembre 2024 sans jour de trêve, jusqu'au 31 janvier 2025.
+dès le 4 novembre 2025, les jours autorisés du permis B, jusqu'au 29
+novembre 2025;
+dès le 1er décembre 2025 sans jours de trêve, jusqu'au 31 janvier
+2026.
 
 Ce permis donne le droit d'abattre, avec l'arme à canon lisse, le grèbe huppé, la foulque macroule, le cormoran et les canards sauvages autorisés par
-la LChP, ainsi que les corvidés et les petits prédateurs chassables selon l’article 27 du présent arrêté.
+la LChP, ainsi que les corvidés et les petits prédateurs chassables selon l’article 25 du présent arrêté.
 2
 
 Pendant la durée de la chasse au gibier d'eau, le chasseur ne peut se trouver avec une arme chargée qu'à proximité immédiate des cours d'eau ouverts à la chasse.
@@ -942,22 +907,20 @@ l'embouchure de la Gamsa jusqu'au Bouveret (passerelle sur le Rhône; il est
 interdit de tirer de cette passerelle). Sous réserve des prescriptions particulières de l'annexe 2.
 4
 
-Les dispositions relatives à l'utilisation des chiens selon l'article 32 du présent arrêté sont applicables.
+Les dispositions relatives à l'utilisation des chiens selon l'article 29 du présent arrêté sont applicables.
 5
 
-Art. 27
+Art. 25
 
 Permis E - Chasse aux petits prédateurs
 
-Le permis E donne le droit de tirer le blaireau (jusqu'au 15 janvier), la
-martre et la fouine (jusqu’au 15 février) et le renard (jusqu’au 28 février), selon les conditions suivantes:
+Le permis E donne le droit de tirer le blaireau (protégé dès le 16 janvier), la
+martre et la fouine (protégées dès le 16 février) et le renard (jusqu’au 28 février), selon les conditions suivantes:
 1
 
 a)
 
 b)
-
-14
 
 pour la chasse au terrier avec l'arme à canon lisse:
 1.
@@ -970,16 +933,18 @@ Les chiens qui chassent hors des terriers sont interdits;
 pour la chasse à l'affût avec l'arme à canon lisse, sous réserve de l'ar ticle 29 alinéa 4 RexChP:
 1.
 les porteurs du permis E ne peuvent pratiquer la chasse à l’affût
-que dans un rayon routier de 30km autour de leur résidence,
-2.
-le lieu d'affût doit être signalé 24 heures à l'avance au gardefaune du secteur qui convient des modalités d’annonce. Tout
-changement doit être communiqué dans le même délai,
+que dans un rayon routier de 30 kilomètres autour de leur résidence,
+
+13
 
 922.110
-3.
+2.
 
 c)
 
+le lieu d'affût doit être signalé 24 heures à l'avance au gardefaune du secteur qui convient des modalités. Tout changement
+doit être communiqué dans le même délai,
+3.
 le chasseur ne peut pas rejoindre son lieu d’affût avant 16h00;
 pour ce faire il doit emprunter le chemin le plus court reliant son
 domicile à son lieu d’affût; la chasse prend fin au plus tard une
@@ -996,67 +961,25 @@ les prescriptions techniques du RexChP relatives aux postes
 fixes et aux tirs depuis un bâtiment ne sont pas applicables,
 7.
 sous réserve d'une autorisation du garde-faune, l’utilisation de
-sous-produits animaux4) en guise d’appâts est interdite;
+sous-produits animaux3) en guise d’appâts est interdite;
 le chasseur a le devoir de déposer les animaux abattus dans un centre
 pour déchets carnés. Toutefois, les carcasses qui ne sont pas suspectées d'être porteuses d'une maladie transmissible à l'homme ou aux
 animaux peuvent être éliminées conformément aux bonnes pratiques
 de chasse.
 
-Art. 28
+Art. 26
 
-Permis S
-a) Chasse spéciale au sanglier - Généralités
+Permis S - Chasse spéciale au sanglier
 
 Ce permis est réservé aux chasseurs domiciliés en Valais, sauf pour les
 porteurs du permis A, B, A+B ou G.
 1
 
-Cette chasse se pratique dans des zones délimitées sur la carte de
-chasse. Au maximum 75 chasseurs peuvent pratiquer la chasse dans une
-zone.
+Une directive du SCPF fixe le détail des modalités concernant la chasse
+spéciale au sanglier.
 2
 
-Les armes autorisées sont celles qui correspondent aux armes à canon
-rayé utilisées pour la chasse haute et la carabine double express à canon
-rayé.
-3
-
-La chasse se pratique en groupe. Un chef de groupe est responsable des
-formalités administratives, selon la directive disponible sur le site internet du
-SCPF.
-4
-
-En plus du sanglier, le chasseur a le droit d'abattre le renard et le blaireau
-(le blaireau jusqu'au 15 janvier).
-5
-
-4)
-
-Ordonnance concernant l'élimination des sous-produits animaux (RS/VS 916.400)
-
-15
-
-922.110
-Art. 29
-
-b) Chasse spéciale au sanglier - Pratique de la chasse
-
-La chasse au sanglier se pratique exclusivement en groupe de 8 à 15
-chasseurs, entre 08h00 et 17h00:
-1
-
-a)
-
-b)
-
-les 4 premiers samedis, elle s’exerce sur la totalité des zones de
-chasse spéciales aux sanglier, et sur toutes les catégories de bêtes
-autorisées;
-pour les 4 samedis suivants, les modalités de chasse sont fixées par le
-SCPF, en fonction des objectifs à atteindre et des résultats déjà acquis. Ces modalités seront signifiées aux chasseurs, via les chefs de
-groupes.
-
-Art. 30
+Art. 27
 
 Erreurs de tir
 
@@ -1068,48 +991,49 @@ En cas de récidives pour des faits similaires, le cas est traité au moyen
 d'un mandat de répression.
 2
 
-Art. 31
+3)
 
-Essais de chiens - Généralités
+14
+
+Ordonnance concernant l'élimination des sous-produits animaux (RS/VS 916.400)
+
+922.110
+Art. 28
+
+Entraînement de chiens - Généralités
 
 Les chiens autorisés pour l'exercice de la chasse sont précisés à l’article
 33 RexChP.
 1
 
-Les dispositions relatives aux essais de chiens sont précisées à l’article 34
-RexChP.
+Les dispositions relatives aux entraînements de chiens sont précisées à
+l’article 34 RexChP.
 2
 
-Les essais de chiens dans les terrains d’essai, hors du mois d'août, doivent
-être annoncés au garde-faune du secteur.
+Les entraînements de chiens dans les terrains d'entraînement, hors du
+mois d'août, doivent être annoncés au garde-faune du secteur.
 3
 
-Lorsque le sol est uniformément recouvert de neige les essais de chiens
-sont interdits.
+Lorsque le sol est uniformément recouvert de neige les entraînements de
+chiens sont interdits.
 4
 
-Les périmètres des zones d’essai de chiens sont représentés sur la carte
-de chasse. La liste exhaustive et les prescriptions particulières figurent à
-l'annexe 3.
+Les périmètres des zones d’entraînements de chiens sont représentés sur
+la carte de chasse. La liste exhaustive et les prescriptions particulières figurent à l'annexe 3.
 5
 
-Art. 32
+Art. 29
 1
+
+Chiens - Exigences et utilisations pendant la chasse
 
 Permis B:
 
 a)
-
-16
-
-Chiens - Exigences et utilisations pendant la chasse
+b)
 
 pour la chasse au lièvre pratiquée après la chasse au brocard, il est
 exigé d’engager au minimum 1 chien pour 4 chasseurs;
-
-922.110
-b)
-
 pour la chasse à l'arrêt, il est exigé d’engager au minimum 1 chien
 d'arrêt ou 1 chien rapporteur de gibier pour 2 chasseurs.
 
@@ -1137,14 +1061,14 @@ compétence reconnue;
 les chiens peuvent être lâchés dès 08h30 et pour autant qu’au moins
 une trace fraîche de sanglier ait été repérée. Le lâché est aussi possible lorsqu’un ou plusieurs sangliers ont pu être localisés dans un
 massif forestier ou dans un secteur bien circonscrit;
-lorsqu’une couche de neige de plus de 15cm d’épaisseur recouvre le
-sol, il est interdit de laisser courir les chiens librement et ceux-ci
-doivent impérativement être tenus en laisse.
+lorsqu’une couche de neige de plus de 15 centimètres d’épaisseur recouvre le sol, il est interdit de laisser courir les chiens librement et
+ceux-ci doivent impérativement être tenus en laisse.
 
-Art. 33
+15
+
+922.110
+Art. 30
 1
-
-Zones de sécurité
 
 Le tir avec l’arme à canon rayé est interdit pendant la chasse haute:
 
@@ -1155,6 +1079,20 @@ c)
 d)
 
 e)
+
+f)
+
+g)
+h)
+
+i)
+j)
+
+k)
+
+16
+
+Zones de sécurité
 
 Oberwald - Gerental: du pont Unterwasser, limité d'une part par les
 Gorneri et le Gerenwasser, d'autre part par la route jusqu'au pont qui
@@ -1168,20 +1106,20 @@ Bieligermatte et Zeiterbode comme suit: du pont Ritzibrigge en suivant
 la route forestière qui traverse le camping jusqu’au pt 1326 (bifurcation), en descendant cette route jusqu’à la courbe en épingle (balisage); d’ici en ligne droite sur la route qui passe à côté des cibles du
 stand de tir (balisage), en suivant cette route jusqu’à Zeit pt 1284, et
 en continunant jusqu’à la Selkingerbrücke;
-
-17
+au lieu-dit Guldersand, dans la zone sise entre le Rhône et la voie de
+chemin de fer FO depuis le pont FO "Nussbaum" jusqu’au pont FO de
+Grengiols, y compris la place de parc VBB;
+sur tout le territoire de la Société Suisse des Explosifs SA de Gamsen,
+y compris dans un cercle de 200 mètres autour de cette zone;
+Viège: depuis le pont de Viège, suivre la route cantonale jusqu'à Neubrück; de ce point, gagner, sur la rive opposée, une route de campagne et la suivre jusqu’au pont de Viège (point de départ);
+Saas-Fee: dans la région Plattjen (Gämsweg - Waldweg - Forststrasse) il est interdit de tirer entre 09h00 et 16h00;
+Raftgarten - Stalden: depuis le pont près de Raftgarten pt 977 jusqu'à
+lintersection de la Saaser Vispa et de la Matter Vispa, il est interdit de
+tirer par-dessus la Saaser Vispa;
+St. Niklaus - Stalden: depuis le Birchbach jusqu'à la jonction de la Saaser Vispa et de la Matter Vispa, il est interdit de tirer par-dessus la
+Matter Vispa et les voies du MGB;
 
 922.110
-f)
-
-g)
-h)
-
-i)
-j)
-
-k)
-
 l)
 
 m)
@@ -1193,20 +1131,11 @@ o)
 p)
 
 q)
-18
+r)
 
-au lieu-dit Guldersand, dans la zone sise entre le Rhône et la voie de
-chemin de fer FO depuis le pont FO "Nussbaum" jusqu’au pont FO de
-Grengiols, y compris la place de parc VBB;
-sur tout le territoire de la Société Suisse des Explosifs SA de Gamsen,
-y compris dans un cercle de 200m autour de cette zone;
-Viège: depuis le pont de Viège, suivre la route cantonale jusqu'à Neubrück; de ce point, gagner, sur la rive opposée, une route de campagne et la suivre jusqu’au pont de Viège (point de départ);
-Saas-Fee: dans la région Plattjen (Gämsweg - Waldweg - Forststrasse) il est interdit de tirer entre 09h00 et 16h00;
-Raftgarten - Stalden: depuis le pont près de Raftgarten pt 977 jusqu'à
-lintersection de la Saaser Vispa et de la Matter Vispa, il est interdit de
-tirer par-dessus la Saaser Vispa;
-Kalpetran - Stalden: depuis l'Embdbach jusqu'à la jonction de la Saaser Vispa et de la Matter Vispa, il est interdit de tirer par-dessus la
-Matter Vispa et les voies du MGB
+s)
+2
+
 Randa - Täsch: de l’embouchure du Birchbach dans la Vispa en remontant ce cours d’eau jusqu’à la fenêtre de déviation, de ce point en
 suivant le chemin pédestre jusqu’au Schalibach, en descendant cette
 rivière dans la Vispa, de là en suivant cette rivière jusqu’au pont du
@@ -1225,21 +1154,23 @@ Riddes - Bieudron: le tir contre le mont depuis la plaine, les vignes et
 les vergers est interdit entre le torrent d’Econe et la STEP de Bieudron;
 Ardève - Chamoson – Leytron: le tir contre le mont depuis la plaine et
 les vignes est interdit dans tout le périmètre de l’Ardève;
-
-922.110
-r)
-
-s)
-2
-
-les Marécottes (Salvan): 200m de part et d’autre de la voie ferrée, depuis la gare des Marécottes jusqu’à la dernière habitation du hameau
-de la Medetta;
+les Marécottes (Salvan): 200 mètres de part et d’autre de la voie ferrée, depuis la gare des Marécottes jusqu’à la dernière habitation du
+hameau de la Medetta;
 dans les places de camping et de sport.
 
 Le tir avec l’arme à canon lisse est interdit pendant la chasse basse:
 
 a)
 
+Zermatt/Zär Bänä: de la Mattervispa, monter le couloir Leimragraben
+jusqu’à la route Riedstrasse. Suivre la route Riedstrasse jusqu'à la bifurcation avec le chemin de l'AHV en dessus de l'hôtel Cervin. Suivre
+ce chemin jusqu'à la voie de chemin de fer GGB. Suivre celle-ci en
+montant jusqu’au pont Findelbrücke et de là descendre le Findelbach
+jusqu’à la Vispa, puis en aval de la Vispa jusqu’au point de départ;
+
+17
+
+922.110
 b)
 
 c)
@@ -1248,11 +1179,6 @@ d)
 
 e)
 
-Zermatt/Zär Bänä: de la Mattervispa, monter le couloir Leimragraben
-jusqu’à la route Riedstrasse. Suivre la route Riedstrasse jusqu'à la bifurcation avec le chemin de l'AHV en dessus de l'hôtel Cervin. Suivre
-ce chemin jusqu'à la voie de chemin de fer GGB. Suivre celle-ci en
-montant jusqu’au pont Findelbrücke et de là descendre le Findelbach
-jusqu’à la Vispa, puis en aval de la Vispa jusqu’au point de départ;
 Loèche-les-Bains: du croisement du Bennonggrabens et du Römerweg pt 1404 descendre le chemin pédestre passant devant le restaurant Bodmenstübli jusqu’au Russengraben; suivre le cours d’eau du
 Russengraben jusqu’à l’intersection avec le chemin culturel Varen Leukerbad, suivre ce chemin vers l’intérieur de la vallée jusqu’au Bennonggraben, remonter ces couloirs jusqu’au pont vers le Römerweg,
 point initial;
@@ -1262,14 +1188,14 @@ Ferme des Crétillons. De là, descendre la route de Briey jusqu’à la
 route de la gravière et suivre la route qui mène au village de Chalais
 en passant par les Zittes. Depuis le croisement avec la route de la
 Bourgeoisie remonter cette route jusqu’au point initial;
-les Marécottes (Salvan): 200m de part et d’autre de la voie ferrée, depuis la gare des Marécottes jusqu’à la dernière habitation du hameau
-de la Medetta;
+les Marécottes (Salvan): 200 mètres de part et d’autre de la voie ferrée, depuis la gare des Marécottes jusqu’à la dernière habitation du
+hameau de la Medetta;
 dans les places de camping et de sport.
 
 Dans ces zones, il est interdit de prendre des postes et de tirer; il est également interdit de tirer par-dessus ces zones.
 3
 
-Art. 34
+Art. 31
 
 Autres prescriptions de sécurité
 
@@ -1285,9 +1211,6 @@ sont autorisés que pour des trajets effectués à pied.
 Dans la plaine du Rhône, le tir à balle avec arme à canon rayé est en principe interdit, à l’exception de celui mentionné à l’alinéa suivant.
 3
 
-19
-
-922.110
 Sur une largeur maximale de 250 mètres dès le pied du coteau, un tir dans
 la direction du talus est toléré à la condition impérative de l’absence de toute
 voie de communication sur la ligne de tir.
@@ -1302,11 +1225,14 @@ Le tir avec une arme à canon lisse est interdit de chaque côté de l'auto rout
 des gouilles entièrement clôturés situés le long de l’autoroute.
 6
 
+18
+
+922.110
 Pour la chasse à l’affût, la distance maximale de tir à balle avec une arme
 à canon rayé est fixée à 100 mètres et le lieu d’affût sera autorisé pour autant qu’une butte sécurisant le tir soit présente.
 7
 
-Art. 35
+Art. 32
 
 Utilisation des routes pour l’exercice de la chasse - Généralités
 
@@ -1335,10 +1261,7 @@ ouvert durant les 5 premières semaines de chasse.
 Le déplacement via une route implantée hors du territoire suisse pour revenir chasser en Valais est interdit.
 6
 
-20
-
-922.110
-Art. 36
+Art. 33
 
 Utilisation des véhicules à moteur
 
@@ -1353,14 +1276,18 @@ b)
 
 c)
 
-d)
-
 libre sur le réseau routier colorié en rouge sur la carte de chasse;
 libre sur le reste du réseau routier, y compris les routes colorées en
 orange pour la traversée de réserve, entre 20h00 et 06h30 et entre
 11h00 et 18h00 durant la chasse haute et entre 19h00 et 07h30 et
 entre 11h00 et 16h00 durant la chasse au brocard;
 autorisée sous conditions sur toutes les routes énumérées dans l’annexe 5 du présent arrêté, et sous réserves des prescriptions particulières fixées par les communes;
+
+19
+
+922.110
+d)
+
 interdite sur toutes les routes énumérées dans l’annexe 5 du présent
 arrêté.
 
@@ -1386,7 +1313,7 @@ rouges ou orange sur la carte de chasse; tout arrêt sur ces routes est interdit
 Après la clôture de la chasse au brocard, l’utilisation des routes, sous réserve de la signalisation routière homologuée, est libre.
 6
 
-Art. 37
+Art. 34
 
 Contrôle du tir et recherche du gibier blessé
 
@@ -1394,9 +1321,6 @@ Tout animal sur lequel le chasseur a tiré doit être recherché. La recherche
 d’indice est menée par le tireur.
 1
 
-21
-
-922.110
 Si l’animal sur lequel il a tiré ne tombe pas sur place, le tireur doit, immédiatement après le tir et de façon claire, marquer le lieu où il se trouvait pour
 lâcher son coup de feu, puis se rendre à l’emplacement de l’animal pour y
 rechercher consciencieusement des indices de blessures, en suivant notamment la direction de fuite du gibier.
@@ -1413,6 +1337,9 @@ Toute recherche d’un gibier blessé doit préalablement être annoncée par
 téléphone au garde-faune. Sitôt la recherche terminée, le garde-faune est informé du résultat.
 4
 
+20
+
+922.110
 La recherche du gibier blessé dans un district franc est à effectuer selon
 les dispositions de l’article 45 RexChP.
 5
@@ -1421,9 +1348,9 @@ A l’issue de l’engagement, le conducteur du chien est tenu de remplir le
 protocole de recherche et de le remettre au garde-faune.
 6
 
-Art. 38
+Art. 35
 
-Permis R - Recherche du gibier blessé, généralités
+Permis R - Recherche du gibier blessé - Généralités
 
 Pour la recherche, le conducteur de chien de rouge peut utiliser librement
 une arme autorisée selon l’article 29 RexChP, qu’il choisit en fonction du gibier qu’il doit rechercher.
@@ -1437,7 +1364,7 @@ Les modalités de la recherche sont convenues avec le garde-faune du secteur, no
 les districts francs et le transport du gibier retrouvé.
 3
 
-Art. 39
+Art. 36
 
 Utilisation de moyens aériens
 
@@ -1445,7 +1372,7 @@ L’utilisation d’un aéronef avec ou sans occupant pour l'exercice de la
 chasse ou le transport du gibier est interdite.
 1
 
-Art. 40
+Art. 37
 
 Réserves
 
@@ -1454,11 +1381,8 @@ Les DFC, DFF et OROEM ainsi que les zones de protection partielle, figurent sur 
 
 2
 
-22
-
 Dans les DFF et OROEM, tout type de chasse est interdit.
 
-922.110
 Sous réserve des dispositions contraires et de l’annexe 4 du présent arrêté, tout type de chasse est interdit dans les DFC et les DFC mixtes.
 3
 
@@ -1473,11 +1397,14 @@ des armes à feu.
 Les zones de protection pour marmottes et gibier d’eau ne sont pas représentées sur la carte de chasse; celles-ci sont décrites à l’annexe 2 du présent arrêté.
 5
 
+21
+
+922.110
 A l'exception des DFC mixtes et des volets de réserve, tout arrêt est interdit
 dans les DFF, OROEM et DFC lors des traversées et déplacements autorisés.
 6
 
-Art. 41
+Art. 38
 
 Pièges
 
@@ -1485,7 +1412,7 @@ Pour l'exercice de la chasse, quel que soit le type de permis, l'usage de
 pièges est interdit.
 1
 
-Art. 42
+Art. 39
 
 Concours de trophées de la FVSC
 
@@ -1499,7 +1426,7 @@ Pour le dépôt des trophées aucune correspondance ne sera transmise aux
 chasseurs.
 2
 
-Art. 43
+Art. 40
 
 Prime de renard et de blaireau
 
@@ -1507,9 +1434,6 @@ Le SCPF ristourne une prime de 15 francs par renard et de 20 francs par
 blaireau abattus durant l'exercice de la chasse, ainsi que les frais d'élimination des déchets carnés, y relatifs.
 1
 
-23
-
-922.110
 Pour toucher ces montants, le chasseur doit remettre au garde-faune de
 son secteur, dans les dix jours qui suivent la fermeture du permis respectif,
 les deux pattes avant du renard et/ou du blaireau, les justificatifs des éliminations des déchets carnés, son carnet de contrôle, ainsi que ses références bancaires ou postales.
@@ -1518,7 +1442,7 @@ les deux pattes avant du renard et/ou du blaireau, les justificatifs des élimin
 Les éventuelles réclamations relatives à ces montants sont à formuler auprès du SCPF.
 3
 
-Art. 44
+Art. 41
 
 Inscription pour l’action bouquetin
 
@@ -1535,7 +1459,10 @@ Une directive du SCPF fixe le détail des modalités concernant la régulation
 du bouquetin.
 3
 
-Art. 45
+22
+
+922.110
+Art. 42
 
 Dispositions finales
 
@@ -1547,354 +1474,198 @@ Afin de garantir l’exercice de la chasse nécessaire à la régulation des pop
 et aux cultures, préserver les habitats et la diversité des espèces, l’effet suspensif d’un éventuel recours contre cet arrêté est retiré.
 2
 
-24
-
-922.110
-
-Tableau des modifications par date de décision
-Adoption
-19.06.2024
-17.07.2024
-17.07.2024
-17.07.2024
-
-Entrée en vigueur
-01.07.2024
-01.07.2024
-01.07.2024
-01.07.2024
-
-Elément
-Acte législatif
-Annexe A1
-Annexe A2
-Annexe A5
-
-Modification
-première version
-Contenu modifié
-Contenu modifié
-Contenu modifié
-
-Source publication
-RO/AGS 2024-071
-RO/AGS 2024-085
-RO/AGS 2024-085
-RO/AGS 2024-085
-
-25
-
-922.110
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Annexe A1
-Annexe A2
-Annexe A5
-
-26
-
-Adoption
-19.06.2024
-17.07.2024
-17.07.2024
-17.07.2024
-
-Entrée en vigueur
-01.07.2024
-01.07.2024
-01.07.2024
-01.07.2024
-
-Modification
-première version
-Contenu modifié
-Contenu modifié
-Contenu modifié
-
-Source publication
-RO/AGS 2024-071
-RO/AGS 2024-085
-RO/AGS 2024-085
-RO/AGS 2024-085
-
-922.110-A1
-
-Annexe 1 à l'article 8 de l’arrêté sur l'exercice
-de la chasse en Valais 2024-2025
-(Etat 01.07.2024)
-
-Art. A1-1 Dates de chasse
+1 Annexe 1 à l'article 8 de l’arrêté sur l'exercice de la chasse en
+Valais 2025-2026
+Art. A1-1
 1
 
 Les dates de chasse sont les suivantes:
 
-Type
-de
-permis
+Type de permis Espèces chassables
 
-Espèces chassables
-
-Saison
-2024-2025
+Dates de chasse Jours de la semaine
 
 A
 
-Cerf, chamois, chevrette, sanglier, marmotte, renard, blaireau
+Cerf, chamois,
+chevrette, sanglier, marmotte,
+renard, blaireau
 
-16.09.2024
-au
-28.09.2024
+15.09.2025 27.09.2025
 
-Brocard, sanglier, lièvre
-brun et variable, lapin
-de garenne, renard,
-blaireau, martre, fouine,
-corneille noire et mantelée, pie, geai, grand
-corbeau, corbeau freux,
-tourterelle turque, pigeon ramier
-
-01.10.2024
-au
-19.10.2024
-
-Tirs
-complémentaires
-du chevreuil
-Chevrette
+Lu - Sa
 
 B
 
-26.10.2024
-au
-09.11.2024
+Brocard, sanglier, 30.09.2025 lièvre brun et va- 18.10.2025
+riable, lapin de garenne, renard,
+blaireau, martre,
+fouine, corneille
+noire et mantelée,
+pie, geai, grand
+corbeau, corbeau
+freux, tourterelle
+turque, pigeon ramier
 
-Jours de chasse
-Lu
-
-Ma
-
-Me
-
-Je
-
-Ve
-
-Sa
-
-Lu
-
-Ma
-
-Me
-
-Je
-
-Ve
-
-Sa
-
-Ma
-
-Sa
-
-Sa
-Selon directive particulière
-
-Lièvre brun et variable,
-et lapin de garenne
-
-22.10.2024
-au
-30.11.2024
-
-Coq de tétras-lyre et
-lagopède (uniquement
-avec un chien d’arrêt ou
-un chien qui rapporte)
-
-16.10.2024
-au
-31.10.2024
-
-Lu
-
-Ma
-
-Me
-
-Je
-
-Ve
-
-Sa
-
-Bécasse des bois (uniquement avec un chien
-d’arrêt ou un chien qui
-rapporte)
-
-21.10.2024
-au
-31.10.2024
-
-Lu
-
-Ma
-
-Me
-
-Je
-
-Ve
-
-Sa
-
-Coq
-de
-tétras-lyre,
-lagopède et bécasse
-des bois (uniquement
-avec un chien d’arrêt ou
-un chien qui rapporte)
-
-02.11.2024
-au
-30.11.2024
-
-Ma
-
-Ma
-
-Je
-
-Je
-
-Sa
-
-Sa
-
-1
-
-922.110-A1
+Ma + Sa
 
 B
 
-Sanglier, renard, blaireau, martre, fouine,
-corneille noire et mantelée, bécasse des bois,
-pie, geai, grand corbeau, corbeau freux,
-tourterelle turque et
-pigeon ramier
+Lièvre brun et variable, et lapin de
+garenne
+
+Ma + Je + Sa
+
+04.10.2025 29.11.2025
+
+23
+
+922.110
+Type de permis Espèces chassables
+
+Dates de chasse Jours de la semaine
+
+B
+
+Coq de tétras-lyre 16.10.2025 et lagopède (uni- 31.10.2025
+quement avec un
+chien d’arrêt ou un
+chien qui rapporte)
+
+Lu - Sa
+
+B
+
+Bécasse des bois 20.10.2025 (uniquement avec 31.10.2025
+un chien d’arrêt ou
+un chien qui rapporte)
+
+Lu - Sa
+
+B
+
+Coq de tétras-lyre, 04.11.2025 lagopède et bé29.11.2025
+casse des bois
+(uniquement avec
+un chien d’arrêt ou
+un chien qui rapporte)
+
+Ma + Je + Sa
+
+B
+
+Sanglier, renard,
+21.10.2025 blaireau, martre,
+29.11.2025
+fouine, corneille
+noire et mantelée,
+bécasse des bois,
+pie, geai, grand
+corbeau, corbeau
+freux, tourterelle
+turque et pigeon
+ramier
+
+Ma + Je + Sa
 
 C
 
-Canard, grèbe huppé,
-foulque
-macroule,
-cormoran,
-renard,
-blaireau, martre, fouine,
-corneille noire et mantelée, pie, geai, grand
-corbeau, corbeau freux
+Canard, grèbe
+04.11.2025 huppé, foulque
+29.11.2025
+macroule, cormoran, renard, blaireau, martre,
+fouine, corneille
+noire et mantelée,
+pie, geai, grand
+corbeau, corbeau
+freux
+
+Ma + Je + Sa
+
+24
+
+922.110
+Type de permis Espèces chassables
+
+Dates de chasse Jours de la semaine
+
+C
+
+Canard, grèbe
+01.12.2025 huppé, foulque
+31.01.2026
+macroule, cormoran, renard, blaireau, martre,
+fouine, corneille
+noire et mantelée,
+pie, geai, grand
+corbeau, corbeau
+freux
+
+Lu - Sa
+
+C
+
+Blaireau
+
+Protégé dès le 16 --janvier
 
 E
 
-Renard,
-blaireau,
+Renard, blaireau,
 martre, fouine
 
-22.10.2024
-au
-30.11.2024
+17.11.2025 28.02.2026
 
-Ma
-
-Je
-
-Sa
-
-02.11.2024
-au
-30.11.2024
-
-Ma
-
-Je
-
-Sa
-
-02.12.2024
-au
-31.01.2025
-
-Lu
-
-Ma
-
-Me
-
-Je
-
-Ve
-
-Sa
-
-15.11.2024
-au
-28.02.2025
-
-Lu
-
-Ma
-
-Me
-
-Je
-
-Ve
-
-Sa
+E
 
 Blaireau
+
+Protégé dès le 16 --janvier
+
+E
+
 Martre, fouine
 
-Protégé à partir du 16 janvier
-Protégé à partir du 16 février
-07.12.2024
-14.12.2024
-21.12.2024
+Protégé dès le 16 --février
 
 S
 
-Sanglier, renard, blaireau
+Sanglier, renard,
+blaireau
 
-04.01.2025
+06.12.2025
+13.12.2025
+20.12.2025
+03.01.2026
+10.01.2026
+17.01.2026
+24.01.2026
+31.01.2026
 
-Sa
-
-11.01.2025
-18.01.2025
-25.01.2025
-01.02.2025
+S
 
 Blaireau
 
-2
+Protégé dès le 16 --janvier
 
-Protégé à partir du 16 janvier
+Lu - Sa
 
-922.110-A2
+Sa
 
-Annexe 2 aux articles 10, 26 et 40 de l’arrêté
-sur l'exercice de la chasse en Valais 20242025
-(Etat 01.07.2024)
+25
 
-Art. A2-1 Marmotte
-1 La marmotte est protégée dans les zones ci-dessous:
+922.110
+2 Annexe 2 aux articles 10, 13 et 37 de l’arrêté sur l'exercice de
+la chasse en Valais 2025-2026
+Art. A2-1
+1
+
+La marmotte est protégée dans les zones ci-dessous:
 
 a)
 
 b)
+
 c)
 
 d)
@@ -1908,34 +1679,35 @@ i)
 j)
 k)
 
-200m à gauche et à droite de toutes les voies ferrées alpestres, des
-téléphériques, des télésièges touristiques, ainsi que des routes du
+26
+
+Marmotte
+
+200 mètres à gauche et à droite de toutes les voies ferrées alpestres,
+des téléphériques, des télésièges touristiques, ainsi que des routes du
 Grand-Saint-Bernard, en amont de Bourg-St-Pierre, du Simplon, de la
 Furka, du Grimsel, du Nufenen et du Herrenweg sur le parcours "lac
 de Merjelen – Riederalp";
-dans un rayon de 500m autour des cabanes du C.A.S. et de ski-club et
-dans un rayon de 1000m autour de la cabane de Susanfe;
+dans un rayon de 500 mètres autour des cabanes du C.A.S. et de skiclub et dans un rayon de 1000 mètres autour de la cabane de Susanfe;
 dans la région de Ginals, Unterbäch, du pont du Mühlebach - Unter Senntum en suivant le chemin jusqu'à Altstafel; de là, en direction sud
 en suivant le bisse jusqu'au torrent de Altstafeltälli; ce torrent en descendant jusqu'au Mühlebach, point initial;
-sur le territoire de la commune de Naters: 200m à gauche et à droite
-du sentier Alpe Bel-Sattlen-hôtel Belalp;
-sur le territoire de la commune de Mund: 300m autour de la chapelle
-Eril à Baltschiedertal;
+sur le territoire de la commune de Naters: 200 mètres à gauche et à
+droite du sentier Alpe Bel-Sattlen-hôtel Belalp;
+sur le territoire de la commune de Mund: 300 mètres autour de la chapelle Eril à Baltschiedertal;
 sur le territoire de la commune de Visperterminen: au lieu-dit "Wyss
 Flüho";
-sur le territoire de la commune de St-Nicolas: 250m autour des cabanes Geisstrift, Taaflue, Sparren et Altstafel (Stellirigg) et en longeant
-les deux chemins menant aux cabanes de Bordier et de Topali;
-sur le territoire de la commune de Zermatt: 250m autour de la station
-de montagne de Sunnegga;
-sur le territoire de la commune de Täsch: sur le territoire de la commune de Täsch: tout le côté gauche de la vallée ainsi que 100m en
-amont et en aval de l'Europaweg;
-dans le Turtmanntal, 500m à droite et à gauche du Turtmannbach;
+sur le territoire de la commune de St-Nicolas: 250 mètres autour des
+cabanes Geisstrift, Taaflue, Sparren et Altstafel (Stellirigg) et en longeant les deux chemins menant aux cabanes de Bordier et de Topali;
+sur le territoire de la commune de Zermatt: 250 mètres autour de la
+station de montagne de Sunnegga;
+sur le territoire de la commune de Täsch: sur le territoire de la commune de Täsch: tout le côté gauche de la vallée ainsi que 100 mètres
+en amont et en aval de l'Europaweg;
+dans le Turtmanntal, 500 mètres à droite et à gauche du Turtmannbach;
 sur le territoire de la commune de Blatten: entre la Lonza, le torrent
 d'Indre Talbach, le chemin de l'alpage de Guggistafel (pont amont sur
-Indre Talbach) et le Falländ- Bach;
-1
+Indre Talbach) et le Falländ-Bach;
 
-922.110-A2
+922.110
 l)
 
 m)
@@ -1948,15 +1720,12 @@ q)
 r)
 
 s)
-t)
-
-2
 
 sur le territoire de la commune de Loèche-les-Bains:
 1.
-200m à gauche et à droite de la route du col de la Gemmi Spittelmatten,
+200 mètres à gauche et à droite de la route du col de la Gemmi Spittelmatten,
 2.
-200m à gauche et à droite du sentier pédestre Gemmi - Adelboden et 200m autour du Daubensee;
+200 mètres à gauche et à droite du sentier pédestre Gemmi Adelboden et 200 mètres autour du Daubensee;
 dans la vallée du Saastal:
 1.
 le présent arrêté ne déroge pas aux droits de la vallée de Saas
@@ -1973,37 +1742,43 @@ quatre communes de Saas qui sont domiciliés dans l'une de ces
 communes;
 sur le territoire de la commune d'Evolène:
 1.
-dans un rayon de 500m autour de la station de Saley; Ferpècle,
+dans un rayon de 500 mètres autour de la station de Saley; Ferpècle,
 2.
-sur une bande large de 200m à droite et à gauche de la Borgne
-d'Arolla, sur tout son parcours,
+sur une bande large de 200 mètres à droite et à gauche de la
+Borgne d'Arolla, sur tout son parcours,
 3.
-200m le long du chemin du pas de Chèvre, sur tout le parcours,
+200 mètres le long du chemin du pas de Chèvre, sur tout le parcours,
 4.
-400m le long du chemin reliant La Gouille et Satarma au lac
-Bleu,
+400 mètres le long du chemin reliant La Gouille et Satarma au
+lac Bleu,
 5.
-autour du restaurant de Chemeuille, dans un rayon de 300m;
+autour du restaurant de Chemeuille, dans un rayon de 300
+mètres;
 entre le barrage de la Grande Dixence, le torrent du Merderé, la
 Dixence et le torrent de Déchénaz;
-200m autour du lac artificiel de Zeuzier;
+200 mètres autour du lac artificiel de Zeuzier;
 dans les mayens de Dorbagnon (Savièse);
 sur le territoire de la commune de Chamoson; l'alpage des Pouays et
 Lortier; de là au torrent de la Fontaine Froide et de ce torrent en suivant le sentier qui va des chalets de Chamosentse à la Losentse;
-district de Martigny: l'alpage de l'Arpille, le Mont-Ravoire et ChezLarze
+district de Martigny: l'alpage de l'Arpille, le Mont-Ravoire et Chez Larze
 sur Chemin;
-sur le territoire de Bagnes:
-1.
-à Verbier; dans la région comprise entre la Pierre-Avoi et le MontFort, soit les alpages de La Marlène, Les Grands-Plans, Le Vacheret et La Chaux,
 
-922.110-A2
-2.
+27
+
+922.110
+t)
 
 u)
 v)
 w)
 x)
 
+sur le territoire de Bagnes:
+1.
+à Verbier; dans la région comprise entre la Pierre-Avoi et le
+Mont-Fort, soit les alpages de La Marlène, Les Grands-Plans, Le
+Vacheret et La Chaux,
+2.
 dans la région de Bagnes-Mauvoisin, de la Dranse sortant du
 barrage de Mauvoisin en descendant jusqu'à l'embouchure du
 torrent de Bocheresse, ce torrent en remontant jusqu'au bas des
@@ -2011,138 +1786,139 @@ rochers de Pierre à Vire; de là à la Dranse, point initial;
 Catogne, Entremont: le massif du Catogne, en amont de la cote 1400;
 Val d'Arpette, Champex: tout le Vallon;
 sur le territoire des communes de Dorénaz et Collonges;
-Du barrage principal du torrent du Saint-Barthélemy en suivant le torrent du même nom jusqu'au col des Orgières; de là, l'arête des Gagneries jusqu'au col du Jorat; puis, en suivant le chemin du col jusqu'à la
-bifurcation du sentier de Frête et jusqu'au sentier Cocorier-Jorat rejoignant le chemin du col, puis jusqu'au barrage principal du SaintBarthélemy, point initial.
+du barrage principal du torrent du Saint-Barthélemy en suivant le torrent du même nom jusqu'au col des Orgières; de là, l'arête des Gagneries jusqu'au col du Jorat; puis, en suivant le chemin du col jusqu'à la
+bifurcation du sentier de Frête et jusqu'au sentier Cocorier-Jorat rejoignant le chemin du col, puis jusqu'au barrage principal du Saint-Barthélemy, point initial.
 
-Art. A2-2 Gibier d’eau
-2 Le gibier d'eau est protégé dans les zones ci-dessous:
+Art. A2-2
+1
+
+Le gibier d'eau est protégé dans les zones ci-dessous:
 
 a)
 b)
 
 c)
 d)
+
+28
+
+Gibier d’eau
 
 le long du Grossgrundkanal de l’aire de la fabrique Lonza Viège jusqu'à l’embouchure dans le Rhône;
 dans la zone comprise entre la route du manège, la route de la berge
 du Rhône jusqu’au pont de Pré-Loup, en remontant la rive gauche du
 canal des Mangettes jusqu’au manège;
 le long du Rhône de l’embouchure de la Pissechèvre jusqu’au pont de
-Lavey Village;
-du pont de la Porte du Sex en remontant la route de la berge du
+Lavey-Village;
+du pont de la Porte du Scex en remontant la route de la berge du
 Rhône jusqu’à la route descendant en direction du lieu-dit Les Iles, en
 suivant la route cantonale direction Vouvry jusqu’au manège Les Iles,
 de là, direction Sud-Est jusqu’au pt 379, traverser en ligne droite pardessus la voie de chemin de fer jusqu’au canal des Chambettes, pour
 suivre direction les Grands Prés jusqu’à la route cantonale, par la
-route cantonale direction la Porte du Sex, point initial.
+route cantonale direction la Porte du Scex, point initial.
 
-3
+922.110
+3 Annexe 3 à l’article 28 de l’arrêté sur l’exercice de la chasse
+en Valais 2025-2026
+Art. A3-1
 
-922.110-A3
+Territoires où les entraînements de chiens sont autorisés (CH)
 
-Annexe 3 à l’article 31 de l’arrêté sur l’exercice
-de la chasse en Valais 2024-2025
-(Etat 01.07.2024)
-
-Art. A3-1 Territoires où les essais de chiens sont autorisés
-1 Les essais de chien sont autorisés du 1 er juillet au 1 septembre 2024 et du
-
-2 octobre au 31 décembre 2024, sur les territoires inscrits CH sur la carte de
-chasse.
-
-Art. A3-2 Territoires pour essais
-tétraonidés autorisés
-
-de
-
-chiens
-
-d’arrêt
-
-sur
-
-1 Les essais de chiens d’arrêt sont autorisés du 15 août au 08 septembre
-
-2024, sur les territoires inscrits TE sur la carte de chasse.
-
-Art. A3-3 Territoires pour essais de chiens sur lièvres autorisés
-1 Les essais de chiens sur lièvre sont autorisés du 1 er juillet 2024 au 31 janvier
-
-2025, sur le territoire inscrits LI sur la carte de chasse.
-2 Sur ce territoire la chasse au lièvre est interdite.
-
+Les entraînements de chiens sont autorisés du 1 er juillet au 1er septembre
+2025 et à partir du lundi qui suit la chasse haute jusqu'au 31 décembre
+2025, sur les territoires inscrits CH sur la carte de chasse.
 1
 
-922.110-A4
+Art. A3-2
 
-Annexe 4 aux articles 15, 36 et 40 de l’arrêté
-sur l'exercice de la chasse en Valais 20242025
-(Etat 01.07.2024)
+Territoires pour entraînements de chiens d’arrêt sur tétraonidés
+autorisés (TE)
 
+Les entraînements de chiens d’arrêt sont autorisés du 15 août au 7 septembre 2025, sur les territoires inscrits TE sur la carte de chasse.
+1
+
+Art. A3-3
+
+Territoires pour entraînements de chiens sur lièvres autorisés
+(LI)
+
+Les entraînements de chiens sur lièvre sont autorisés du 1 er juillet 2025 au
+31 janvier 2026, sur les territoires inscrits LI sur la carte de chasse.
+1
+
+2
+
+Sur ce territoire la chasse au lièvre est interdite.
+
+4 Annexe 4 aux articles 15, 33 et 37 de l’arrêté sur l'exercice de
+la chasse en Valais 2025-2026
 Art. A4-1
 
 Districts francs cantonaux
 
-1 Conformément à l’article 40 alinéa 2 du présent
-
+Conformément à l’article 37 alinéa 2 du présent arrêté les prescriptions
 particulières sont en vigueur dans les DFC suivants:
-a)
+1
 
-DFC n° 21 Ganter:
-1.
+a)
 
 b)
 
+DFC n° 21 Ganter:
+1.
+la route forestière entre Bärisal pt 1525 et le pont sur le Ganterbach pt 1534 peut être empruntée à pied avec une arme déchargée. L'utilisation de véhicules sur la route forestière entre Bärisal
+pt 1525 et le pont sur le Ganterbach pt 1534 est autorisée pour le
+transport de cerfs après annonce préalable au garde-faune;
+DFC n° 27 Laggintal:
+1.
+il est interdit de tirer par-dessus la Laggina entre le Dristulgraben
+et le pont en dessous de Pästa;
+
+29
+
+922.110
 c)
 
 d)
 
 e)
 
-arrêté les prescriptions
-
-la route forestière entre Bärisal pt 1525 et le pont sur le Ganterbach pt 1534 peut être empruntée à pied avec une arme déchargée. L'utilisation de véhicules sur la route forestière entre Bärisal
-pt 1525 et le pont sur le Ganterbach pt 1534 est autorisée pour le
-transport de cerfs après annonce préalable au garde-faune;
-
-DFC n° 27 Laggintal:
-1.
-il est interdit de tirer par-dessus la Laggina entre le Dristulgraben
-et le pont en dessous de Pästa;
-DFC n° 36 Plattjen:
-1.
-dans cette réserve la zone peut être traversée avec l’arme déchargée:
-1.1 sur les chemins suivants : route de Saastal hameau Zum
-Moos, Edelgasse, Schönblick,
-1.2 pour le transport de gibier entre la route de Saastal et le
-chemin Zenlauinen – Zum Moos,
-2.
-pendant la chasse basse, la route cantonale entre le hameau Zum Moos et Zenlauinen fait office de limite de réserve;
-DFC n° 56 Melchflueh:
-1.
-il est permis de traverser le district franc par le chemin de
-Weisshorn et le chemin entre Melchflue et Schatzplatte avec une
-arme déchargée;
-DFC n° 126 Veisivi:
-1.
-la traversée à pied, avec arme déchargée, est autorisée depuis le
-pont sur la Borgne vers le café des Alpes jusqu’au torrent de
-Tzené de Long;
-1
-
-922.110-A4
 f)
 
 g)
 
 h)
 
+30
+
+DFC n° 36 Plattjen:
+1.
+dans cette réserve la zone peut être traversée avec l’arme déchargée:
+1.1 sur les chemins suivants : route de Saastal hameau Zum Moos,
+Edelgasse, Schönblick,
+1.2 pour le transport de gibier entre la route de Saastal et le chemin
+Zenlauinen – Zum Moos,
+2.
+pendant la chasse basse, la route cantonale entre le hameau
+Zum Moos et Zenlauinen fait office de limite de réserve,
+3.
+pendant la chasse basse, la route cantonale entre l'arrêt de bus
+Wildi et la bifurcation du chemin Egguwald fait office de limite de
+réserve;
+DFC n° 56 Melchflueh:
+1.
+il est permis de traverser le district franc par le chemin de Weisshorn et le chemin entre Melchflue et Schatzplatte avec une
+arme déchargée;
+DFC n° 126 Veisivi:
+1.
+la traversée à pied, avec arme déchargée, est autorisée depuis
+le pont sur la Borgne vers le café des Alpes jusqu’au torrent de
+Tzené de Long;
 DFC n° 127 Arolla:
 1.
-la traversée à pied, avec arme déchargée, est autorisée depuis le
-village d’Arolla, en longeant la route de Pra Gra jusqu’à Pra Gra
-inférieur, pt 2164, de ce point par le chemin le plus court jusqu’à
-la limite de la réserve;
+la traversée à pied, avec arme déchargée, est autorisée depuis
+le village d’Arolla, en longeant la route de Pra Gra jusqu’à Pra
+Gra inférieur, pt 2164, de ce point par le chemin le plus court jusqu’à la limite de la réserve;
 DFC n° 130 Toueno-Hérémence:
 1.
 la traversée du district franc par le chemin de Dixence passant
@@ -2153,18 +1929,22 @@ DFC n° 157 Bel Oiseau:
 la traversée du DFC par la route menant du Col de la Gueulaz
 aux écuries de Barberine est autorisée avec l’arme déchargée.
 
+922.110
 Art. A4-2
 
 Districts francs cantonaux mixtes
 
-1 Conformément aux articles 36 alinéa 4 et 40 alinéa 3 du présent arrêté les
-
+Conformément aux articles 33 alinéa 4 et 37 alinéa 3 du présent arrêté les
 prescriptions particulières sont en vigueur dans les DFC mixtes:
+1
+
 a)
 
 b)
 
-2
+c)
+
+d)
 
 le chamois est protégé dans les DFC mixtes suivants:
 1.
@@ -2184,11 +1964,15 @@ mixte n° 38 Schwelliwald,
 8.
 mixte n° 43 Varner Chumme,
 9.
-mixte n° 52 Pramagnon,
-10. mixte n° 53 Longeborgne,
-11. mixte n° 61 Forêt de l’Avantché,
-12. mixte n° 66 Les Herbagères,
-13. mixte n° 70 Cotter;
+mixte n° 47 Grossgufer,
+10. mixte n° 52 Pramagnon,
+11. mixte n° 53 Longeborgne,
+12. mixte n° 61 Forêt de l’Avantché,
+13. mixte n° 66 Les Herbagères,
+14. mixte n° 70 Cotter,
+15. mixte n° 71 Täsch,
+16. mixte n° 72 Riffelalp-Bodmen,
+17. mixte n° 73 Furgg;
 le chamois et le gibier à plumes sont protégés dans les DFC mixtes
 suivant:
 1.
@@ -2197,11 +1981,22 @@ mixte n° 16 Tochuhorn,
 mixte n° 20 Grauhorn,
 3.
 mixte n° 29 Erholungsraum Visp;
+le cerf est la seule espèce chassable dans les DFC mixtes suivants:
+1.
+mixte n° 12 Hohgibirg,
+2.
+mixte n° 15 Mäderhorn,
+3.
+mixte n° 48 Plumachit,
+4.
+mixte n° 74 Steinumatte;
+la chasse est autorisée uniquement pendant la chasse haute dans les
+DFC mixtes suivants:
+1.
+mixte n° 39 Bietschhorn,
+31
 
-922.110-A4
-c)
-
-d)
+922.110
 
 e)
 
@@ -2211,17 +2006,12 @@ g)
 
 h)
 
-le cerf est la seule espèce chassable dans les DFC mixtes suivants:
-1.
-mixte n° 12 Hohgibirg,
-2.
-mixte n° 15 Mäderhorn,
-3.
-mixte n° 48 Plumachit;
-la chasse est autorisée uniquement pendant la chasse haute dans les
-DFC mixtes suivants:
-1.
-mixte n° 39 Bietschhorn,
+i)
+
+j)
+
+32
+
 2.
 mixte n° 49 Ayer,
 3.
@@ -2246,17 +2036,20 @@ mixte n° 65 La Maye;
 la chasse n’est pas autorisée pendant les 3 premières semaines de la
 chasse basse (chasse au brocard) dans les DFC mixtes suivants:
 1.
-mixte n° 25 Täschberg,
-2.
 mixte n° 27 Tufteren,
-3.
+2.
 mixte n° 28 Riffelberg-Hermetje,
-4.
+3.
 mixte n° 40 Blatten,
-5.
+4.
 mixte n° 41 Ferden,
-6.
+5.
 mixte n° 68 Massongex;
+dans les DFC mixtes suivantes, le chamois est protégé et la chasse
+n'est pas autorisée pendant les 3 premières semaines de la chasse
+basse (chasse au brocard) :
+1.
+mixte n° 25 Täschberg;
 la chasse du brocard, du sanglier et des petits prédateurs est autorisée pendant les 3 premières semaines de la chasse basse (chasse au
 brocard) dans les DFC mixtes suivants:
 1.
@@ -2270,19 +2063,15 @@ mixte n° 8 Laggerwald,
 mixte n° 51 Ayent,
 3.
 mixte n° 60 Ardon;
-
-3
-
-922.110-A4
-i)
-
-j)
-
-k)
-
 le lièvre est la seule espèce chassable pendant la chasse basse (permis B) dans le DFC mixte suivant:
 1.
 mixte n° 58 Mont d’Orge;
+
+922.110
+k)
+
+l)
+
 le tétra-lyre est protégé dans les DFC mixtes suivants:
 1.
 mixte n° 50 Mont Lachaux,
@@ -2321,328 +2110,303 @@ mixte n° 17 Galehorn,
 21. mixte n° 37 Leukerfeld,
 22. mixte n° 42 Torrentalp,
 23. mixte n° 44 Salgesch,
+24. mixte n° 45 Horiläger,
+25. mixte n° 46 Lötschpass.
 
-24. Mixte Nr. 45 Horiläger,
-25. Mixte Nr. 46 Lötschpass.
-2 L’accès au DFC mixte 39 Bietschhorn ainsi que le transport du gibier, en
+L’accès au DFC mixte 39 Bietschhorn ainsi que le transport du gibier, en
 traversant les DFF par le sentier de randonnée entre Ritzibodo et Jegisand
 est autorisé avec l'arme déchargée.
-4
+2
 
-922.110-A4
+33
+
+922.110
 Art. A4-3
+1
 
-Districts francs fédéraux et réserves fédérales
-d'oiseaux d'eau et migrateurs d'importance
-nationale et internationale
+Districts francs fédéraux et réserves fédérales d'oiseaux d'eau
+et migrateurs d'importance nationale et internationale
 
-1 Il est interdit de chasser dans les DFF et les OROEM.
-2 Des tirs de régulation d'animaux non-protégés selon l'article 62 RexChP
+Il est interdit de chasser dans les DFF et les OROEM.
 
+Des tirs de régulation d'animaux non-protégés selon l'article 62 RexChP
 peuvent être planifié dans les DFF et OROEM.
+2
 
 Art. A4-4
 
 Volets de réserve
 
-1 Conformément aux articles 15 alinéa 3 et 36 alinéa 4 du présent arrêté,
+Conformément aux articles 15 alinéa 3 et 33 alinéa 4 du présent arrêté, les
+volets des DFC sont délimités sur la carte de chasse.
+1
 
-les volets des DFC sont délimités sur la carte de chasse.
-
-2 Ils sont désignés par l’abréviation DFC-KBG complétée par le numéro du
-
+Ils sont désignés par l’abréviation DFC-KBG complétée par le numéro du
 DFC concerné.
+2
 
-3 Conformément à l'article 36 alinéa 4 du présent arrêté les prescriptions
-
+Conformément à l'article 33 alinéa 4 du présent arrêté les prescriptions
 particulières sont en vigueur dans les volets suivants:
+3
+
 a)
 
-l’usage des routes est interdit dans les volets des DFC suivants:
+l'usage des routes est interdit dans les volets des DFC suivants:
 1.
-DFC-KBG n° 109 Zinal/Garde de Bordon,
+DFC-KBG n° 109 Zinal/Garde de Bordon;
 2.
 DFC-KBG n° 113 Grimentz & Tsirouc.
 
-5
-
-922.110-A5
-
-Annexe 5 aux articles 35 et 36 de l’arrêté sur
-l'exercice de la chasse en Valais 2024-2025
-(Etat 01.07.2024)
-
+5 Annexe 5 aux articles 32 et 33 de l’arrêté sur l'exercice de la
+chasse en Valais 2025-2026
 Art. A5-1
 
 Routes autorisées sous conditions
 
-1 Le chasseur détenteur d'un permis de chasse valide, est autorisé à circu-
+Le chasseur détenteur d'un permis de chasse valide, est autorisé à circuler
+de 20h00 à 06h30, respectivement de 19h00 à 07h30 pendant la chasse au
+brocard. Sous réserve des dispositions du transport du gibier, conformément
+aux articles 32 et 33 du présent arrêté, qui restent applicables:
+1
 
-ler de 20h00 à 06h30, respectivement de 19h00 à 07h30 pendant la chasse
-au brocard. Sous réserve des dispositions du transport du gibier, conformément aux articles 35 et 36 du présent arrêté, qui restent applicables:
 a)
+
+34
 
 sur les routes communales, de campagne et forestières, suivantes:
 1.
 Bettmeralp: une autorisation communale est nécessaire pour circuler sur les routes suivantes:
-1.1. Betten-Domo-Ried (2'649'159/1'136'466 à 2'648'317/1'137'547,
-1.2. Betten West – Hegi
+1.1 Betten – Domo – Ried (2'649'159/1'136'466 à
+2'648'317/1'137'547,
+1.2 Betten West – Hegi – Domo (2'648'386/1'136'422 à
 2'648'317/1'137'547),
-
-–
-
-Domo
-
-(2'648'386/1'136'422
-
-à
-
-1.3. Betten – Martisberg (2'649'159/1'136'466 à 2'650'466/1'137'146),
-2.
-
+1.3 Betten – Martisberg (2'649'159/1'136'466 à 2'650'466/1'137'146),
+2
 Binn: Route forestière Imfeld – Grossi Twära,
 
+922.110
 3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+
+18.
+19.
+20.
+21.
 
 Binn: Route forestière Binn – Aebnimatt,
-
-4.
-
 Blatten (Lötschen): Ausfahrt Weissenried (2'628'281/1'140'907) –
 Staffel Tellialp,
-Ernen:
-Route
-communale
-Mühlebach
-–
-Chäserstatt
+Ernen: Route communale Mühlebach – Chäserstatt
 (2'655'640/1'140'340 à 2'656'496/1'139'885),
 Ernen: Route forestière Ernen – Frid (2'654'515/1'138'900 à
 2'655'100/1'138'200),
 Ernen: Route forestière Ernen – Rappental (2'654'515/1'138'900
 à 2'656'2950/1'138'490),
-
-5.
-6.
-7.
-8.
-
 Ernen: Route forestière Cholegga – Ried (2'653'985/1'137'465 à
 2'655'347/1'137'582),
-
-9.
-
-Ernen: Route agricole Wasen - Binnachra (2'653'215/1'137'395 à
-2'652'590/1'136'900),
-
-10. Ernen:
-Route
-communale
-Rufibord
+Ernen: Route agricole Wasen – Binnachra (2'653'215/1'137'395
+à 2'652'590/1'136'900),
+Ernen: Route communale Rufibord – Bättelbach
 (2'656'870/1'141'505 à 2'657'620/1'142'547),
-
-–
-
-Bättelbach
-
-1
-
-922.110-A5
-11. Ernen:
-Route
-agricole
-Lätzes
-Üsserbi
+Ernen: Route agricole Lätzes Üsserbi – Biine
 (2'654'814/1'136'739 à 2'655'202/1'136'568),
-12. Ernen:
-Route
-agricole
-Lätzes
-Üsserbi
+Ernen: Route agricole Lätzes Üsserbi – Bodme
 (2'654'814/1'136'739 à 2'654'555/1'136'525),
-
-–
-–
-
-Biine
-Bodme
-
-13. Grächen: route forestière Rinderwald,
-14. Grengiols:
-Route
-forestière
-Hofstatt
-–
-Hittentwärra
+Grächen: route forestière Rinderwald,
+Grengiols: Route forestière Hofstatt – Hittentwärra
 (2'651'950/1'136'020 à 2'652'374/1'134'515),
-15. Grengiols: Route rurale, Hofstatt - Hockmatta (2651950/1136020
+Grengiols: Route rurale, Hofstatt – Hockmatta (2651950/1136020
 à 2'653'510/1'136'720),
-16. Grengiols: Route forestière/rurale Heiligkreuz – Aschpi
+Grengiols: Route forestière/rurale Heiligkreuz – Aschpi
 (2'656'540/1'132'450 à 2'655'725/1'132'710),
-17. Inden: route agricole/forestière Gstei – Glü,
-18. Inden: route agricole/forestière Larschi – Alpage de Larchi,
-19. Loèche-les-Bains: pour les routes faisant l’objet d’une restriction
-de circuler, une autorisation doit être demandée auprès de la police municipale de Loèche les-Bains,
-20. Mörel-Filet: Route forestière Tunetsch,
-21. Oberems: route forestière direction Raftalp et Griebelalp avec
+Loèche-les-Bains: pour les routes faisant l’objet d’une restriction
+de circuler, une autorisation doit être demandée auprès de la police municipale de Loèche-les-Bains,
+Mörel-Filet: Route forestière Tunetsch,
+Oberems: route forestière direction Raftalp et Griebelalp avec
 une autorisation communale,
-22. Täsch: la route sur la Täschalp,
-23. Termen: route forestière de la route nationale N9 jusqu’à Z’Gartu
+Täsch: la route sur la Täschalp,
+Termen: route forestière de la route nationale N9 jusqu’à Z’Gartu
 (P. 1400) avec autorisation communale.
 
+35
+
+922.110
 Art. A5-2
 
 Routes interdites
 
-1 Sous réserve du transport du gibier, conformément aux articles 35 et 36
+Sous réserve du transport du gibier, conformément aux articles 32 et 33 du
+présent arrêté, l'utilisation des routes suivantes est interdite:
+1
 
-du présent arrêté, l'utilisation des routes suivantes est interdite:
-Anniviers,
-Ayer
+Commune(s)
+
+Rue(s)
+
+Anniviers, Ayer
 
 route forestière des Morasses: du village de Mottec
 jusqu’au Biolec
 
-Anniviers,
-Ayer
+Anniviers, Ayer
 
-route de Nava, de la route cantonale Ayer St.Luc jusqu’à
-l’étable de Tsahélet (pt 2523)
+route de Nava, de la route cantonale Ayer St.Luc
+jusqu’à l’étable de Tsahélet (pt 2523)
 
-Anniviers,
-Ayer
+Anniviers, Ayer
 
-route du Petit-Mountet: du pont de l’Arpitetta (cote 1900m)
-jusqu’à la cabane du Petit Mountet
+route du Petit-Mountet: du pont de l’Arpitetta (cote
+1900m) jusqu’à la cabane du Petit Mountet
 
-Anniviers,
-Ayer
+Anniviers, Ayer
 
-route de Singline, du pont de Singline jusqu’au restaurant
-d’altitude de Sorebois
+route de Singline, du pont de Singline jusqu’au restaurant d’altitude de Sorebois
 
-Anniviers,
-
-route de la Step, du lieu-dit "Sempelet" jusqu’à la Step
-
-2
-
-922.110-A5
-Chandolin
-
-inter communale
-
-Anniviers,
-Chandolin
-
-route de Gozan, depuis le départ du télésiège Chandolin/Le Tsapé jusqu’à l’intersection de la route de Tignousa
-
-Anniviers,
-Chandolin
-
-route de Ponchet, depuis la place du poste d’observation
-de la faune (en aval du pt 2057) jusqu’au lieu-dit "Ponchet"
-
-Anniviers,
-Grimentz
+Anniviers, Chandolin route de la Step, du lieu-dit "Sempelet" jusqu’à la
+Step inter communale
+Anniviers, Chandolin route de Gozan, depuis le départ du télésiège Chandolin/Le Tsapé jusqu’à l’intersection de la route de
+Tignousa
+Anniviers, Chandolin route de Ponchet, depuis la place du poste d’observation de la faune (en aval du pt 2057) jusqu’au lieudit "Ponchet"
+Anniviers, Grimentz
 
 route d’Avoin/Les Tzougdires, depuis avoin (pt 1948)
 jusqu’au Tsougdires (pt 2098)
 
-Anniviers,
-St-Jean
+Anniviers, St-Jean
 
-route de Tracuit d’en Bas/Orzival, depuis la limite de la
-commune d’Anniviers (2'608'354/1'119'179, pt. 2052)
-jusqu’à Orzival (pt 2097)
+route de Tracuit d’en Bas/Orzival, depuis la limite de
+la commune d’Anniviers (2'608'354/1'119'179, pt.
+2052) jusqu’à Orzival (pt 2097)
 
-Anniviers,
-St Luc
+Anniviers, St Luc
 
 route forestière de Gillou, depuis "le Prilett" jusqu’à
 l’alpage de Gillou
 
 Bellwald
 
-route forestière Richinen
+route forestière Richinen (2'655'565/1'142'568 à
 2'656'089/1'143'685)
 
 Bettmeralp
 
-Goppisberg
-(2647085/1136266)
+Goppisberg (2647085/1136266) – Guferstrasse
 (2'648'001/1'137'317)
 
 Binn
 
-Toutes les routes autres que celles mentionnées à l'art.
-A5-1 de la présente annexe, les routes d'alpage, rurales
-et forestières interdites à la circulation.
+Toutes les routes autres que celles mentionnées à
+l'art. A5-1 de la présente annexe, les routes d'alpage, rurales et forestières interdites à la circulation.
 
-Blatten,
-Lötschen
+Blatten, Lötschen
 
 route forestière Steinschlag
 
-Blatten,
-Lötschen
+36
 
-route forestières Firt
+922.110
+Commune(s)
 
-Blatten,
-Lötschen
+Rue(s)
 
-toutes les routes d’alpage, agricoles et forestières avec un
-panneau d’interdiction générale de circuler
+Blatten, Lötschen
+
+route forestière Firt
+
+Blatten, Lötschen
+
+toutes les routes d’alpage, agricoles et forestières
+avec un panneau d’interdiction générale de circuler
 
 Evionnaz
 
-route communale d’Orto (entre 2'564'948/1'113'328 et
-2'564'465/1'112'897)
-toutes les routes communales, de campagne et forestières pourvues d’une interdiction générale de circuler
-toutes les routes communales, rurales et forestières interdites à la circulation
-route forestière Hoht schuggo, à partir du restaurant
-Jägerstube. Pour le transport du gibier une autorisation
-communale est nécessaire
-chemin de campagne "Ober Bärgji", à partir du Wasserschloss Pour le transport du gibier une autorisation com-
+route communale d’Orto (entre 2'564'948/1'113'328
+et 2'564'465/1'112'897)
 
 Fully
+
+toutes les routes communales, de campagne et forestières pourvues d’une interdiction générale de circuler
+
 Goms
-Grächen
+
+toutes les routes communales, rurales et forestières
+interdites à la circulation
 
 Grächen
 
-(2'655'565/1'142'568
-–
+route forestière Hoht schuggo, à partir du restaurant
+Jägerstube. Pour le transport du gibier une autorisation communale est nécessaire
 
-à
+Grächen
 
-Guferstrasse
+chemin de campagne "Ober Bärgji", à partir du Wasserschloss Pour le transport du gibier une autorisation communale est nécessaire
 
-3
+Grächen
 
-922.110-A5
+chemin de campagne "Zum See - Ritti" à partir du
+"Zum See" - Dirri Ritti, pour le transport du gibier une
+autorisation communale est nécessaire
+
+Grächen
+
+route de campagne Hannig, à partir du "Zum See",
+pour le transport du gibier une autorisation communale est nécessaire
+
+Grächen
+
+route de campagne Bina-Hohtschuggo, à partir du
+Binna-Titter Chummulti, pour le transport du gibier
+une autorisation communale est nécessaire
+
+Grächen
+
+route de campagne Taa, à partir du dépôt "Ruppen"
+Ritti-Taa, pour le transport du gibier une autorisation
+communale est nécessaire
+
+Grengiols
+
+route forestière/rurale Hittentwärra - Furgerschäller
+(2'652'374/1'134'515 à 2'653'345/1'133'280)
+
+Grengiols
+
+route forestière Holzicheer - Firsitte
+(2'652'460/1'135'705 à 2'653'700/1'135'560)
+
+Grengiols
+
+route rurale Aschpi - Furgerschäller
+(2'655'725/1'132'710 à 2'653'345/1'133'280)
+
+37
+
+922.110
+Commune(s)
+
+Rue(s)
 
 Hérémence
 
-munale est nécessaire
-chemin de campagne "Zum See - Ritti" à partir du "Zum
-See" - Dirri Ritti, pour le transport du gibier une autorisation communale est nécessaire
-route de campagne Hannig, à partir du "Zum See", pour le
-transport du gibier une autorisation communale est nécessaire
-route de campagne Bina-Hohtschuggo, à partir du BinnaTitter Chummulti, pour le transport du gibier une autorisation communale est nécessaire
-route de campagne Taa, à partir du dépôt "Ruppen" RittiTaa, pour le transport du gibier une autorisation communale est nécessaire
-route forestière/rurale Hittentwärra - Furgerschäller
-(2'652'374/1'134'515 à 2'653'345/1'133'280)
-route forestière Holzicheer - Firsitte (2'652'460/1'135'705
-à 2'653'700/1'135'560)
-route rurale Aschpi - Furgerschäller (2'655'725/1'132'710
-à 2'653'345/1'133'280)
 route forestière de Riod (2'595'779/1'112'959)
 
 Hérémence
 
-route forestière des Grands-Plans (2'598'119/1'112'609)
+route forestière des Grands-Plans
+(2'598'119/1'112'609)
 
 Isérables
 
@@ -2650,10 +2414,12 @@ sur les routes forestières dès la barrière
 
 Mollens
 
+une autorisation doit être demandée auprès de la
+police municipale de Crans-Montana pour toutes les
+routes faisant l’objet d’une restriction de circuler
+
 Naters
 
-une autorisation doit être demandée auprès de la police
-municipale de Crans-Montana pour toutes les routes faisant l’objet d’une restriction de circuler
 route forestière Tätschen – Vogelbrunnji
 
 Naters
@@ -2677,30 +2443,18 @@ Nendaz
 dès la barrière sur toutes les routes forestières
 
 Obergoms
+
+toutes les routes communales, rurales et forestières
+interdites à la circulation
+
 Randa
 
-toutes les routes communales, rurales et forestières interdites à la circulation
 route forestière Bodi
 
 Randa
 
 route Eie – Kieswerk
 
-Grächen
-
-Grächen
-
-Grächen
-
-Grächen
-
-Grengiols
-Grengiols
-Grengiols
-
-4
-
-922.110-A5
 Randa
 
 route Schiessstand – Dorfbach
@@ -2711,18 +2465,38 @@ route Randa – Unners Lerch
 
 Riddes
 
+route de l'alpage Chassoure depuis le Marteau aux
+Plans (entre 2'585'264/1'108'941 et
+2'586'438/1'106'971)
+
+Ried-Brig
+
+la route forestière du vieux pont de Ganter, le long
+du torrent de Ganter jusqu’au Gantergrund
+
+Ried-Brig
+
+la route forestière, de la route du Simplon jusqu’à
+Mittubäch
+
+Ried-Brig
+
+la route forestière qui conduit de Rothwald en direction de la forêt de Santantoni
+
+Ried-Brig
+
+la route qui part de la Rosswaldstrasse direction Stückiegga – Eist
+
 Riederalp
 
-route de l'alpage Chassoure depuis le Marteau aux Plans
-(entre 2'585'264/1'108'941 et 2'586'438/1'106'971)
-la route forestière du vieux pont de Ganter, le long du
-torrent de Ganter jusqu’au Gantergrund
-la route forestière, de la route du Simplon jusqu’à Mittubäch
-la route forestière qui conduit de Rothwald en direction de
-la forêt de Santantoni
-la route qui part de la Rosswaldstrasse direction
-Stückiegga – Eist
 route Oberried-Riederalp
+
+38
+
+922.110
+Commune(s)
+
+Rue(s)
 
 Riederalp
 
@@ -2735,30 +2509,29 @@ route Staudamm Mattmark – Schwarzbergalp – Distelalp
 Sierre
 
 toutes les routes communales, de campagne et forestières pourvues d’une interdiction générale de circuler
-route forestière qui relie Üsssers Täl avec Walderuberg
-(Panoramastrasse)
-route forestière Chastelberg: ouverte jusqu’à la bifurcation
-Walibach "Homatta"
+
+Simplon-Dorf
+
+route forestière qui relie Üsssers Täl avec Walderuberg (Panoramastrasse)
+
+Simplon-Dorf
+
+route forestière Chastelberg: ouverte jusqu’à la bifurcation Walibach "Homatta"
+
+Simplon-Dorf
+
 route forestière Bodmen: ouverte jusqu’au 2e virage
 "Gäri"
+
+Simplon-Dorf
+
 route agricole Heji: ouverte jusqu’au point "Heji"
 
-Ried-Brig
-Ried-Brig
-Ried-Brig
-Ried-Brig
+Sion, les Agettes
 
-Simplon-Dorf
-Simplon-Dorf
-Simplon-Dorf
-Simplon-Dorf
-Sion,
-les Agettes
+route des Combes
 
-routes des Combes
-
-Sion,
-les Agettes
+Sion, les Agettes
 
 route du Goully
 
@@ -2770,47 +2543,55 @@ Stalden
 
 route Lichtbielzug à partir de la place de pique-nique
 jusqu’à la place de dépôt de bois
-route Obere Riedjiwald à partir de la fin de la route goudronnée après le hameau Riedji
+
+Stalden
+
+route Obere Riedjiwald à partir de la fin de la route
+goudronnée après le hameau Riedji
+
+Staldenried
+
 route d’accès à Gspon depuis le territoire de Stalden
 (2'635'665/1'120'432) et Finilu (2'636'929/1'117'279)
 
-Stalden
 Staldenried
 
-5
-
-922.110-A5
-Staldenried
+route d’accès à Klebodo depuis la place de rebroussement pour Trigi (entre 2'636'930/1'117'280 et
+2'635'560/1'118'020)
 
 St. Niklaus
-Termen
-Trient
-Vex
-Visperterminen
 
-route d’accès à Klebodo depuis la place de rebroussement pour Trigi (entre
-2'636'930/1'117'280
-et
-2'635'560/1'118'020)
-toutes les routes forestières et agricoles hors du réseau
-rouge
+toutes les routes forestières et agricoles hors du réseau rouge
+
+Termen
+
 route Rosswald – Stafelalpe
+
+Trient
+
 route forestière Preise (entre 2'562'490/1'099'184 et
 2'563'470/1'099'690) (barrière)
+
+Vex
+
 chemin des Moulins (durant la période des vendanges)
+
+39
+
+922.110
+Commune(s)
+
+Rue(s)
+
+Visperterminen
+
+de Giw dans le Nanztal, les tronçons de route suivants sont interdits : Mättwe – Alte Stafel, Bististafel
+– Gross Läger, Bistimatte – Hermettje – zer Altu
+Chilchu. Pour accéder au Nanztal une autorisation
+communale est nécessaire
 
 Wiler
 
-de Giw dans le Nanztal les tronçons de route suivants
-sont interdits:
-1.
-Mättwe – Alte Stafel,
-2.
-Bististafel – Gross Läger,
-3.
-Bistimatte – Hermettje – zer Altu Chilchu.
-Pour accéder au Nanztal une autorisation communale est
-nécessaire.
 route forestière Bannwald
 
 Wiler
@@ -2819,6 +2600,57 @@ route forestière Obrä Wald
 
 Zermatt
 
-toutes les routes à partir des signaux d’interdiction Spiss
+toutes les routes à partir des signaux d’interdiction
+Spiss
 
-6
+40
+
+922.110
+
+Tableau des modifications par date de décision
+Adoption
+18.06.2025
+06.08.2025
+
+Entrée en vigueur
+01.07.2025
+01.07.2025
+
+Elément
+Acte législatif
+Art. 18 al. 5, c)
+
+Modification
+première version
+modifié
+
+Source publication
+RO/AGS 2025-067
+RO/AGS 2025-077
+
+41
+
+922.110
+
+Tableau des modifications par disposition
+Elément
+Acte législatif
+Art. 18 al. 5, c)
+
+42
+
+Adoption
+18.06.2025
+06.08.2025
+
+Entrée en vigueur
+01.07.2025
+01.07.2025
+
+Modification
+première version
+modifié
+
+Source publication
+RO/AGS 2025-067
+RO/AGS 2025-077

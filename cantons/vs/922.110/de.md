@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "922.110"
-title: "Beschluss über die Ausübung der Jagd im Wallis 2024-2025"
+title: "Beschluss über die Ausübung der Jagd im Wallis 2025-2026"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/251090/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254989/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33499"
 format: "pdf"
 ---
@@ -12,15 +12,15 @@ format: "pdf"
 922.110
 
 Beschluss
-über die Ausübung der Jagd im Wallis 20242025
-vom 19.06.2024 (Stand 01.07.2024)
+über die Ausübung der Jagd im Wallis 20252026
+vom 18.06.2025 (Stand 01.07.2025)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die Jagd und den Schutz wildlebender
 Säugetiere und Vögel vom 20. Juni 1986 (JSG);
 eingesehen die Verordnung über die Jagd und den Schutz wildlebender
 Säugetiere und Vögel vom 29. Februar 1988 (JSV);
-eingesehen das Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 30. Januar 1991 (KJSG);
+eingesehen das Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 30. Januar 1991 (kJSG);
 eingesehen das Ausführungsreglement zum Jagdgesetz vom 16. Juni 2021
 (ReKJSG);
 auf Antrag des für die Jagd zuständigen Departements,
@@ -227,7 +227,7 @@ Fr. 25.Fr. 250.Fr. 50.Fr. 200.Fr. 200.-
 
 Ab dem 50. Patent bezahlt der Jäger den halben Tarif.
 
-Die Dienststelle für Jagd, Fischerei und Wildtiere (nachfolgend: DJFW) erstattet dem Inhaber des Patentes R den Betrag von 25 Franken zurück, sofern er nachweisen kann, dass er mindestens eine Nachsuche gemäss Artikel 37 Absatz 6 dieses Beschlusses während der Geltungsdauer dieses Patentes durchgeführt hat.
+Die Dienststelle für Jagd, Fischerei und Wildtiere (nachfolgend: DJFW) erstattet dem Inhaber des Patentes R den Betrag von 25 Franken zurück, sofern er nachweisen kann, dass er mindestens eine Nachsuche gemäss Artikel 34 Absatz 6 dieses Beschlusses während der Geltungsdauer dieses Patentes durchgeführt hat.
 5
 
 Die Spezialgebühr für die Gesundheitsförderung und die Verhütung von
@@ -261,27 +261,29 @@ bei der DJFW melden.
 3
 
 922.110
-Bei Patentbestellungen (A, B, A+B und G), die nach dem 21. August (Poststempel) aufgegeben werden, wird eine zusätzliche Gebühr von 50 Franken
-erhoben. Für Bestellungen auf Papier wird für diese Gebühr eine Rechnung
-ausgestellt. Für online Bestellungen wird diese automatisch zusätzlich zum
-Patentpreis verrechnet.
+Mit Ausnahme des Patentes S wird für alle Patentbestellungen, die in Papierform bei der DJFW eingehen, eine Aufwandgebühr von 50 Franken erhoben.
 3
+
+Bei Patentbestellungen (A, B, A+B und G), die nach dem 21. August (Poststempel oder online) aufgegeben werden, wird eine zusätzliche Gebühr von
+50 Franken erhoben. Für Bestellungen auf Papier wird für diese Gebühr eine
+Rechnung ausgestellt. Für online Bestellungen wird diese automatisch zusätzlich zum Patentpreis verrechnet.
+4
 
 Das Patent R kann von jeder Person angefordert werden, die über einen
 Jagdfähigkeitsausweis verfügt, welcher den Anforderungen des Walliser
 Jagdpatents entspricht.
-4
+5
 
 Art. 7
 
 Gästekarte
 
-Die Erteilung der Gästekarte erfolgt ausschliesslich auf Antrag des einladenden Jägers und Inhabers eines Walliser Jagdpatents, der auch die Bezahlung dafür übernimmt. Das Bestellformular für die Gästekarte kann von
-der Internetseite der DJFW2) heruntergeladen werden.
+Die Erteilung der Gästekarte erfolgt ausschliesslich auf Antrag des einladenden Jägers und Inhabers eines Walliser Jagdpatents, der auch die Bezahlung dafür übernimmt. Die Einschreibung erfolgt ausschliesslich via das
+auf der Homepage der DJFW aufgeschaltete online-Formular. Anderweitige
+Einschreibungen sind nicht möglich.
 1
 
-Das Bestellformular für die Gästekarte muss spätestens zwei Wochen vor
-Beginn der Hochjagd mit allen verlangten Belegen bei der DJFW eintreffen.
+Das Bestellformular für die Gästekarte muss spätestens 2 Wochen vor Beginn der Hochjagd mit allen verlangten Belegen bei der DJFW eintreffen.
 2
 
 Unter Vorbehalt von Artikel 23 Absatz 4 ReKJSG ist der Gast berechtigt,
@@ -304,33 +306,28 @@ Der einladende Jäger ist zuständig, die Gästekarte mit seinem Kontrollbüchle
 6
 
 Art. 8
-
-Jagderöffnung und Jagddauer
-
 1
-
-Die Jagderöffnung 2024-2025 ist auf den 16. September 2024 festgelegt.
-
-2
-
-Die Daten der Jagdzeiten 2024-2025 sind im Anhang 1 aufgeführt.
-
-3
-
-Die Jagderöffnung 2025-2026 ist auf den 15. September 2025 festgelegt.
-
-2)
-
-https://www.vs.ch/de/web/scpf
 
 4
 
+Jagderöffnung und Jagddauer
+
+Die Jagderöffnung 2025-2026 ist auf den 15. September 2025 festgelegt.
+
 922.110
+2
+
+Die Daten der Jagdzeiten 2025-2026 sind im Anhang 1 aufgeführt.
+
+3
+
+Die Jagderöffnung 2026-2027 ist auf den 21. September 2026 festgelegt.
+
 Art. 9
 
 Interaktive Jagdkarte der DJFW
 
-Die interaktive Jagdkarte der DJFW 3) (nachfolgend: Jagdkarte) basiert auf
+Die interaktive Jagdkarte der DJFW 2) (nachfolgend: Jagdkarte) basiert auf
 der 1:25'000 Karte und enthält verschiedene Layer zum Jagdperimeter und
 anderen Elementen bezüglich der Jagd, unter anderem:
 1
@@ -390,7 +387,18 @@ Schneehuhn
 
 Waldschnepfe
 
-15 Stücke (gemäss Art. 25 Abs. 2 des vorliegenden Beschlusses)
+15 Stücke (gemäss Art. 23 Abs. 2 des vorliegenden Beschlusses)
+
+2)
+
+vgl. Jagdkarte: https://sitonline.vs.ch/nature_paysage_foret/carte_chasse/
+
+5
+
+922.110
+Art
+
+Anzahl
 
 Jagdbare Enten unbegrenzt (höchstens 6 Stücke pro Tag)
 Rothirsch
@@ -401,25 +409,13 @@ Gämse
 
 gemäss Art. 13, 17 und 18 des vorliegenden Beschlusses
 
-3)
-
-https://sitonline.vs.ch/nature_paysage_foret/carte_chasse/
-
-5
-
-922.110
-Art
-
-Anzahl
-
 Reh
 
-gemäss Art. 13, 19, 20, 21, 22 und 23 des vorliegenden
-Beschlusses
+gemäss Art. 13, 19, 20 und 21 des vorliegenden Beschlusses
 
 Wildschwein
 
-gemäss Art. 13 und 28 des vorliegenden Beschlusses
+gemäss Art. 13 und 26 des vorliegenden Beschlusses
 
 Unter Vorbehalt besonderer Bestimmungen, sind alle Abschussrechte persönlich und nicht übertragbar.
 2
@@ -429,12 +425,12 @@ Art. 11
 Wildkontrolle - Allgemeines
 
 Erlegt der Jäger Rotwild, Rehwild, Gamswild oder Schwarzwild so ist er
-verpflichtet, dieses am gleichen Tag dem am Abschussort zuständigen Wildhüter vorzuzeigen.
+verpflichtet, dieses am gleichen Tag dem am Abschussort zuständigen Wildhüter oder auf dem nächstgelegenen Kontrollposten vorzuzeigen.
 1
 
 Kann das Wild nicht am gleichen Tag auf dem Kontrollposten vorgezeigt
-werden, muss der zuständige Wildhüter telefonisch benachrichtigt werden
-und die Kontrolle des Tiers zu einem späteren Zeitpunkt ist mit ihm zu ver einbaren.
+werden, muss der zuständige Wildhüter telefonisch benachrichtigt und die
+Kontrolle des Tiers zu einem späteren Zeitpunkt mit ihm vereinbart werden.
 2
 
 Gamswild kann von einer Drittperson vorgezeigt werden. Der Erleger muss
@@ -464,14 +460,14 @@ allfälligen Zerlegung fest.
 Während der Hochjagd ist die Wildhut nicht verpflichtet, das Wild ausserhalb der Kontrollposten und den angegebenen Zeiten zu kontrollieren.
 8
 
+6
+
+922.110
 Die Organisation der Kontrollposten obliegt der DJFW. Nach der Hochjagd
 sind die Kontrollposten nicht mehr besetzt. Der Ort der Kontrolle wird mit
 dem zuständigen Wildhüter telefonisch sobald als möglich vereinbart.
 9
 
-6
-
-922.110
 10
 
 Das Vorzeigen von gefrorenem Wild ist verboten.
@@ -530,20 +526,19 @@ b) Modalitäten Rotwildjagd
 Folgende Wildkontingente sind zugelassen:
 
 a)
-b)
 
 1 männlicher Hirsch, 2-jährig oder älter;
-1 Tiefgabler, 2-jährig oder älter;
-
 7
 
 922.110
+b)
 c)
 
 d)
 e)
 2
 
+1 Tiefgabler, 2-jährig oder älter;
 1 geringer Schmalspiesser (mittlere Stangenlänge inkl. Rosenstock
 kleiner oder gleich 25cm oder ein Körpergewicht aufgebrochen von
 70kg oder weniger;
@@ -608,82 +603,95 @@ Das Grundkontingent wird wie folgt festgelegt:
 a)
 b)
 
-2 adulte Gämsen, nämlich 1 Bock von 3,5 Jahren oder älter und 1
-Geiss von 3,5 Jahren oder älter;
-1 Jährling (männlich oder weiblich).
+2 adulte Gämsen von 3,5 Jahren oder älter, nämlich 1 Bock und 1
+Geiss oder 2 Böcke;
+1 männlicher Jährling.
 
-Ein viertes Abschusskontingent (nachfolgend: Bonuskontingent) erhält der
-Jäger beim Abschuss einer Gämse gemäss den Präzisierungen in Absatz 3
-des vorliegenden Artikels.
+Es dürfen maximal 2 männliche Gämsen erlegt werden (nämlich 1 adulter
+Bock von 3,5 Jahren oder älter und 1 männlicher Jährling oder 2 adulte Böcke von 3,5 Jahren oder älter).
 2
 
-Das Bonuskontingent wird vom Wildhüter beim Vorzeigen der folgenden
-Gämsen erteilt:
 3
 
+Folgendes Wild ist geschützt:
+
 a)
 b)
 c)
-d)
 4
 
-männlicher Jährling mit einem Gewicht von 14kg oder weniger;
-weiblicher Jährling mit einem Gewicht von 13kg oder weniger;
-Geiss von 11,5 Jahren oder älter;
-adulte Gämse von 3,5 Jahren oder älter mit einem Gewicht von 16kg
-oder weniger.
+Fehlabschuss Gämse von 2,5 Jahren:
 
-Das Bonuskontingent erlaubt den Abschuss folgender Tiere:
+a)
+
+b)
+
+c)
+
+5
+
+wird eine Gämse von 2,5 Jahren erlegt, bezahlt der Jäger eine Busse
+gemäss Artikel 44 ReKJSG und verliert beide Abschusskontingente
+der adulten Gämse;
+sofern bereits eine adulte Gämse erlegt wurde, bezahlt der Jäger eine
+Busse gemäss Artikel 44 ReKJSG und verliert das Abschusskontingent des männlichen Jährlings;
+sofern kein anderes Abschusskontingent mehr vorhanden ist, bezahlt
+der Jäger eine entsprechend höhere Busse gemäss Artikel 44
+ReKJSG.
+
+Fehlabschuss melke Gämsgeiss oder Gämskitz:
 
 a)
 b)
-c)
-d)
-
-männlicher Jährling, mit einem Gewicht von 14kg oder weniger;
-weiblicher Jährling mit einem Gewicht von 13kg oder weniger;
-Geiss von 3,5 Jahren oder älter;
-Bock von 3,5 Jahren oder älter.
-
-Wird ein starker Bockjährling erlegt (Gewicht von 17kg oder mehr), erlischt
-das Anrecht für den Abschuss eines Bocks. Wurde bereits ein Bock (adult)
-erlegt, liegt ein Fehlabschuss vor.
-5
-
-Wird ein starker Geissjährling erlegt (Gewicht von 16kg oder mehr), erlischt
-das Anrecht für den Abschuss einer Geiss. Wurde bereits eine Geiss (adult)
-erlegt, liegt ein Fehlabschuss vor.
 6
 
-Erlegt der Jäger eine geschützte oder eine nicht erlaubte Gämse, erhält er
-auch beim Abschuss einer Gämse gemäss Absatz 3 dieses Artikels kein Bonuskontingent mehr.
-7
+männliche und weibliche Gämsen von 2,5 Jahren;
+melke Gämsgeissen und Gämskitze;
+weibliche Jährlinge.
 
-Alle erlegten Gämsen werden im Kontrollbüchlein unter der entsprechenden Rubrik eingetragen. Wurde das Abschussrecht bereits genutzt, so trägt
-der Jäger die erlegte Gämse wie folgt ein:
-8
+wird eine melke Gämsgeiss erlegt, bezahlt der Jäger eine Busse gemäss Artikel 44 ReKJSG;
+wird ein Gämskitz erlegt, bezahlt der Jäger eine Busse gemäss Artikel
+44 ReKJSG.
+
+Fehlabschuss weiblicher Jährling:
 
 a)
 
-beim Abschuss eines zweiten Bockes, verliert der Jäger das Abschussrecht für die adulte Gämse (Geiss), ansonsten muss er sein
-Jährlingskontingent nutzen;
+b)
+
+wird ein weiblicher Jährling erlegt, bezahlt der Jäger eine Busse gemäss Artikel 44 ReKJSG und verliert das Abschusskontingent der
+weiblichen adulten Gämse;
+sofern bereits eine weibliche adulte Gämse erlegt wurde, bezahlt der
+Jäger eine Busse gemäss Artikel 44 ReKJSG und verliert das Abschusskontingent der männlichen adulten Gämse;
+
 9
 
 922.110
+c)
+
+sofern kein anderes Abschusskontingent mehr vorhanden ist, bezahlt
+der Jäger eine entsprechend höhere Busse gemäss Artikel 44
+ReKJSG.
+
+Alle erlegten Gämsen werden im Kontrollbüchlein unter der entsprechenden Rubrik eingetragen. Wurde das Abschussrecht bereits genutzt, so trägt
+der Jäger die erlegte Gämse wie folgt ein:
+7
+
+a)
+
 b)
 
 c)
 
-d)
-
-beim Abschuss einer zweiten Geiss, verliert der Jäger das Abschussrecht für die adulte Gämse (Bock), ansonsten muss er sein Jährlingskontingent nutzen;
-beim Abschuss eines zweiten Jährlings verliert der Jäger das Abschussrecht für die adulte Gämse welche dem Geschlecht des erlegten Jährlings entspricht, ansonsten verliert er das Abschussrecht für
-die verbleibende adulte Gämse;
-beim Erlegen eines Kitzes verliert der Jäger das Abschussrecht für
-den Jährling, andernfalls verliert er das Abschussrecht für die adulte
-Gämse, welche dem Geschlecht des erlegten Kitzes entspricht,
-andernfalls verliert er das Abschussrecht für die verbleibende adulte
-Gämse.
+beim Abschuss einer zweiten Geiss trägt der Jäger die erlegte Gämse
+in die Rubrik der zweiten adulten Gämse ein, andernfalls in die Rubrik
+für den Jährling;
+beim Abschuss eines zweiten Jährlings trägt der Jäger die erlegte
+Gämse in die Rubrik der adulten Gämse ein, welche dem Geschlecht
+des erlegten Jährlings entspricht, andernfalls in die Rubrik der verbleibenden adulten Gämse;
+beim Erlegen eines Kitzes trägt der Jäger die erlegte Gämse in die Rubrik für den Jährling ein, andernfalls in die Rubrik der adulten Gämse,
+welche dem Geschlecht des erlegten Kitzes entspricht, andernfalls in
+die Rubrik der verbleibenden adulten Gämse.
 
 Art. 18
 
@@ -693,52 +701,73 @@ Die Gebiete, in denen besondere Vorschriften für die Gämsjagd gelten,
 sind auf der Jagdkarte aufgeführt.
 1
 
-In den Gämswildräumen 1.1, 1.2 und 1.3 gelten folgende besondere Vorschriften:
+In den Gämswildräumen 1.1, 1.2 und 1.3 darf der Jäger folgendes Wild erlegen:
 2
 
 a)
-
 b)
-
-in diesen Wildräumen darf der Jäger einen geringen Jährling (männlich
-mit Gewicht von 14kg oder weniger / weiblich mit Gewicht von 13kg
-oder weniger) und 1 nicht melke Geiss von 11,5 Jahren oder älter erlegen;
-die in diesen Wildräumen erlegten Gämsen geben keinen Anspruch
-auf ein Bonuskontingent. Ein Bonuskontingent, das aufgrund von Abschüssen ausserhalb dieser Wildräume erteilt wird, kann in diesen
-Wildräumen nicht verwendet werden.
-
-In den Gämswildräumen 2.2 und 6.3 gelten folgende besondere Vorschriften:
 3
 
+In den Gämswildräumen 2.2 und 6.3 darf der Jäger folgendes Wild erlegen:
+
 a)
+b)
+c)
 
-in diesen Wildräumen sind Böcke im Alter von 2,5 bis 4,5 Jahren geschützt (Grundkontingent und Bonuskontingent).
-
-In den Gämswildräumen 4.1, 4.2, 4.3 und 4.4 gelten folgende besondere
-Vorschriften:
 4
 
+1 Bock von 5,5 Jahren oder älter;
+1 nicht melke Geiss von 3,5 Jahren oder älter;
+1 männlicher Jährling. Wird ein starker Bockjährling erlegt (Gewicht
+von 17kg oder mehr), erlischt das Anrecht für den Abschuss des
+Bocks. Wurde der Bock bereits erlegt, liegt ein Fehlabschuss vor.
+
+In den Gämswildräumen 4.1 und 4.2 darf der Jäger folgendes Wild erlegen:
+
 a)
+b)
 
 10
 
-in diesen Wildräumen sind männliche und weibliche Gämsen im Alter
-von 2,5 Jahren geschützt (Grundkontingent und Bonuskontingent).
+1 nicht melke Geiss von 11,5 Jahren oder älter;
+1 geringer Jährling (männlich mit Gewicht von 14kg oder weniger /
+weiblich mit Gewicht von 13kg oder weniger).
+
+1 Bock von 3,5 Jahren oder älter;
+1 nicht melke Geiss von 3,5 Jahren oder älter;
 
 922.110
-In den Gämswildräumen 7.2, 7.3, 7.4, 10.4 und 10.5 gelten folgende besondere Vorschriften;
+c)
+
 5
 
-a)
+1 männlicher Jährling. Wird ein starker Bockjährling erlegt (Gewicht
+von 17kg oder mehr), erlischt das Anrecht für den Abschuss des
+Bocks. Wurde der Bock bereits erlegt, liegt ein Fehlabschuss vor.
 
-in diesen Wildräumen sind sämtliche Jährlinge und männliche und
-weibliche Gämsen im Alter von 2,5 Jahren geschützt (Grundkontingent
-und Bonuskontingent)
+In den Gämswildräumen 4.3 und 4.4 darf der Jäger folgendes Wild erlegen:
+
+a)
+b)
+c) *
+
+1 Bock von 5,5 Jahren oder älter;
+1 nicht melke Geiss von 3,5 Jahren oder älter;
+1 geringer Bockjährling (mit Gewicht von 14kg oder weniger).
+
+In den Gämswildräumen 7.2, 7.3, 7.4, 10.4 und 10.5 darf der Jäger folgendes Wild erlegen:
+6
+
+a)
+b)
+
+1 Bock von 3,5 Jahren oder älter;
+1 nicht melke Geiss von 3,5 Jahren oder älter.
 
 Bei einem Fehlabschuss (geschützte oder nicht erlaubte Gämse) gelten die
 Bestimmungen gemäss Artikel 44 ReKJSG. Der betroffene Jäger darf keine
 weiteren Gämsen im gesamten Jagdgebiet des Kantons erlegen. Der Wildhüter streicht dem Jäger bei der Kontrolle die verbleibenden Kontingente.
-6
+7
 
 Art. 19
 
@@ -771,6 +800,9 @@ das Wildschwein, mit Ausnahme der melken Bache;
 kleines Federwild: Rabenkrähe, Nebelkrähe, Saatkrähe, Kolkrabe, Elster, Eichelhäher, Türkentaube und Ringeltaube;
 Kleinraubwild: Fuchs, Dachs, Baum- und Steinmarder.
 
+11
+
+922.110
 Art. 21
 
 b) Modalitäten Rehbockjagd
@@ -783,9 +815,6 @@ Dienstag und Samstag.
 
 Jeder Jäger hat ein Grundkontingent von 2 Rehböcken.
 
-11
-
-922.110
 Ein Jäger kann das Kontingent, das er noch hat, auf einen anderen Jäger
 übertragen, der über ein Patent B verfügt. Beide Jäger müssen gleichzeitig
 im Jagdgebiet und am Abschussort anwesend sein, um das Tier einzuschreiben, bevor es abtransportiert wird.
@@ -797,89 +826,19 @@ Kontrolle die verbleibenden Kontingente.
 4
 
 Art. 22
-
-c) Spezialjagd auf Rehwild
-
-Die Inhaber der Patente B, A+B oder G sind ermächtigt, innerhalb der
-speziell ausgeschiedenen Rehjagdzone 2 Rehkitze oder 1 Rehkitz und 1
-Rehgeiss zu erlegen.
 1
 
-Die spezielle Rehjagdzone in der das Rehkitz oder die Rehgeiss erlegt
-werden darf, ist auf der Jagdkarte aufgeführt.
-2
+c) Feldhasen-, Schneehasen- und Wildkaninchenjagd
 
-3
+Die Jagd ist gestattet vom 4. Oktober 2025 bis 29. November 2025.
 
-Die Jagd in der Rehjagdzone findet an folgenden 4 Tagen statt:
-
-a)
-b)
-c)
-d)
-
-letzter Samstag der Rehbockjagd: nur Rehkitz (maximal 1);
-Dienstag nach Abschluss der Rehbockjagd: Rehgeiss und Rehkitz;
-erster Samstag nach Abschluss der Rehbockjagd: Rehgeiss und Rehkitz;
-zweiter Samstag nach Abschluss der Rehbockjagd: Rehgeiss und
-Rehkitz.
-
-Geschossen werden darf ausschliesslich mit Waffen und Munition gemäss
-Artikel 30 ReKJSG.
-Während den 4 oben genannten Tagen ist der Jäger berechtigt, mit der
-Flinte neben Rehkitzen und Rehgeissen alle Arten zu bejagen, die bei der
-Niederjagd gemäss Artikel 20 Buchstabe b bis f des vorliegenden Beschlusses erlaubt sind. Diese Arten dürfen jedoch in den KBG, Teilen von KBG
-oder gemischten KBG, die sich in der Rehjagdzone befinden, nicht bejagt
-werden.
-4
-
-Im Teil der speziellen Rehjagdzone, der sich in der Rhoneebene befindet,
-gelten die Sicherheitsvorschriften gemäss Artikel 34 Absatz 4 und 5 des vorliegenden Beschlusses.
-5
-
-Da die spezielle Rehjagdzone auch bewohntes Gebiet umfasst, ist der Einhaltung von Artikel 32 Absatz 2 ReKJSG besondere Aufmerksamkeit zu
-schenken.
-6
-
-12
-
-922.110
-Die Erlegung einer melken Rehgeiss wird nicht bestraft. Der Abschuss einer zweiten Rehgeiss, melk oder nicht melk, wird gemäss Artikel 44
-ReKJSG geahndet.
-7
-
-Bei einem Fehlabschuss verliert der Jäger das Anrecht auf sein Kontingent. Der Wildhüter streicht dem Jäger bei der Kontrolle die verbleibenden
-Kontingente.
-8
-
-Art. 23
-
-d) Zusätzliche Abschüsse Rehwild
-
-Wird während der ordentlichen Jagd das minimale Geschlechterverhältnis
-gemäss Jagdplanung nicht erreicht, kann die DJFW alle oder einen Teil dieser zusätzlichen Abschüsse an die Patentinhaber A+B, B und G übertragen.
-1
-
-Die DJFW legt die Bedingungen für die Durchführung der zusätzlichen Abschüsse fest.
-2
-
-Werden die Abschüsse an die Jägerschaft übertragen, werden die entsprechenden Modalitäten in der Woche vor dem Beginn dieser Jagd via Jagdkarte und einer auf der Internetseite der DJFW veröffentlichten Weisung publiziert.
-3
-
-Art. 24
-1
-
-e) Feldhasen-, Schneehasen- und Wildkaninchenjagd
-
-Die Jagd ist gestattet vom 1. Oktober 2024 bis 30. November 2024.
-
-Zum Einsatz von Hunden gelten die Bestimmungen gemäss Artikel 32 des
+Zum Einsatz von Hunden gelten die Bestimmungen gemäss Artikel 29 des
 vorliegenden Beschlusses.
 2
 
-Art. 25
+Art. 23
 
-f) Jagd mit Vorstehhund
+d) Jagd mit Vorstehhund
 
 Die Jagd mit Vorstehhund auf den Birkhahn und das Schneehuhn findet
 statt:
@@ -889,8 +848,8 @@ a)
 b)
 2
 
-ab dem 16. Oktober 2024 ohne Schontage bis am 31. Oktober 2024;
-ab dem 2. November 2024 bis am 30. November 2024 an den gemäss
+ab dem 16. Oktober 2025 ohne Schontage bis am 31. Oktober 2025;
+ab dem 4. November 2025 bis am 29. November 2025 an den gemäss
 Patent B erlaubten Tagen.
 
 Die Jagd mit Vorstehhund auf die Waldschnepfe findet statt:
@@ -899,25 +858,26 @@ a)
 b)
 c)
 
-ab dem 21. Oktober 2024 ohne Schontage bis am 31. Oktober 2024;
-ab dem 2. November 2024 bis am 30. November 2024 an den gemäss
+ab dem 20. Oktober 2025 ohne Schontage bis am 31. Oktober 2025;
+ab dem 4. November 2025 bis am 29. November 2025 an den gemäss
 Patent B erlaubten Tagen;
 Kontingent: 15 Stücke, davon bis Ende Oktober 3 Stücke (höchstens 1
 pro Tag), ab dem 1. November das restliche Kontingent (höchstens 2
 pro Tag).
-13
 
-922.110
-Vom 16. Oktober 2024 bis 31. Oktober 2024 gelten die Einschränkungen
-für die Benutzung von Motorfahrzeugen gemäss Artikel 35 des vorliegenden
+Vom 16. Oktober 2025 bis 31. Oktober 2025 gelten die Einschränkungen
+für die Benutzung von Motorfahrzeugen gemäss Artikel 32 des vorliegenden
 Beschlusses ausschliesslich während den Jagdtagen an denen die Rehbockjagd ebenfalls gestattet ist.
 3
 
-Zum Einsatz von Hunden gelten die Bestimmungen gemäss Artikel 32 des
+12
+
+922.110
+Zum Einsatz von Hunden gelten die Bestimmungen gemäss Artikel 29 des
 vorliegenden Beschlusses.
 4
 
-Art. 26
+Art. 24
 1
 
 Patent C - Wasserwildjagd
@@ -927,13 +887,13 @@ Die Wasserwildjagd findet statt:
 a)
 b)
 
-vom 2. November 2024 bis am 30. November 2024 an den gemäss
+vom 4. November 2025 bis am 29. November 2025 an den gemäss
 Patent B erlaubten Jagdtagen;
-ab dem 2. Dezember 2024 ohne Schontage bis am 31. Januar 2025.
+ab dem 1. Dezember 2025 ohne Schontage bis am 31. Januar 2026.
 
 Dieses Patent erlaubt den Abschuss mit der Flinte von Haubentaucher,
 Blässhuhn, Kormoran und allen jagdbaren Wildenten gemäss JSG sowie der
-Rabenvögel und des jagdbaren Kleinraubwilds gemäss Artikel 27 des vorliegenden Beschlusses.
+Rabenvögel und des jagdbaren Kleinraubwilds gemäss Artikel 25 des vorliegenden Beschlusses.
 2
 
 Während der Wasserwildjagd darf der Jäger nur in unmittelbarer Nähe der
@@ -946,20 +906,21 @@ Rhone; es ist verboten von dieser Passerelle zu schiessen), unter Vorbehalt
 der besonderen Bestimmungen im Anhang 2.
 4
 
-Zum Einsatz von Hunden gelten die Bestimmungen gemäss Artikel 32 des
+Zum Einsatz von Hunden gelten die Bestimmungen gemäss Artikel 29 des
 vorliegenden Beschlusses.
 5
 
-Art. 27
+Art. 25
 
 Patent E - Kleinraubwildjagd
 
-Das Patent E berechtigt zum Abschuss von Dachs (bis 15. Januar), Baumund Steinmarder (bis 15. Februar) und Fuchs (bis 28. Februar) gemäss folgenden Vorschriften:
+Das Patent E berechtigt zum Abschuss von Dachs (ab dem 16. Januar geschützt), Baum- und Steinmarder (ab dem 16. Februar geschützt) und Fuchs
+(bis am 28. Februar) gemäss folgenden Vorschriften:
 1
 
 a)
 
-14
+b)
 
 für die Jagd mit dem Bauhund mit der Flinte:
 1.
@@ -967,20 +928,21 @@ der Jäger muss sich mindestens 24 Stunden vor Beginn beim zuständigen Wildhüt
 2.
 der Hund darf nur für die Bauarbeit eingesetzt werden. Hunde,
 die ausserhalb der Bauten jagen, sind nicht gestattet;
-
-922.110
-b)
-
-c)
-
 für die Passjagd mit der Flinte, unter Vorbehalt von Artikel 29 Absatz 4
 ReKJSG:
 1.
 der Inhaber des Patentes E darf die Passjagd in einem Umkreis
-von höchstens 30km (Strassennetz) von seinem Wohnort ausüben,
+von höchstens 30 Kilometern (Strassennetz) von seinem Wohnort ausüben,
+
+13
+
+922.110
 2.
+
+c)
+
 der Jäger muss dem zuständigen Wildhüter den Luderplatz 24
-Stunden vorher melden,
+Stunden vorher melden,, welcher die Modalitäten vereinbart. Jede Änderung muss innerhalb der gleichen Frist gemeldet werden,
 3.
 der Jäger darf sich nicht vor 16.00 Uhr zum Ansitzplatz begeben.
 Er muss die kürzeste Strecke zwischen Wohnort und Ansitzplatz
@@ -996,57 +958,23 @@ Motorfahrzeug ist gestattet,
 die technischen Bestimmungen des ReKJSG betreffend festen
 Ansitzposten und für das Schiessen aus dem Innern eines Gebäudes sind nicht anwendbar,
 7.
-unter Vorbehalt einer Bewilligung durch den zuständigen Wildhüter, ist die Verwendung von tierischen Nebenprodukten4) als Köder verboten;
+unter Vorbehalt einer Bewilligung durch den zuständigen Wildhüter, ist die Verwendung von tierischen Nebenprodukten3) als Köder verboten;
 der Jäger ist verpflichtet die erlegten Tiere in einer Kadaversammelstelle zu entsorgen. Tierkörper, die nicht im Verdacht stehen, Träger
 einer auf Mensch oder Tier übertragbaren Krankheit zu sein, können
 gemäss der guten Jagdpraxis im Gelände entsorgt werden.
 
-Art. 28
+Art. 26
 
-Patent S
-a) Spezialjagd Wildschwein - Allgemeines
+Patent S - Spezialjagd Wildschwein
 
 Dieses Patent können nur Jäger mit Wohnsitz im Wallis erlangen, ausgenommen die Patentinhaber A, B, A+B oder G.
 1
 
-Die Jagd erfolgt in den auf der Jagdkarte ausgewiesenen Zonen. Es können höchstens 75 Jäger in der gleichen Zone die Jagd ausüben.
+Für die Spezialjagd Wildschwein gelten die in den Weisungen der DJFW
+enthaltenen Bestimmungen.
 2
 
-Erlaubt sind diejenigen Jagdwaffen (Büchsen), die für die Hochjagd gestattet sind, sowie Doppelbüchsen.
-3
-
-4)
-
-Verordnung über die Entsorgung tierischer Nebenprodukte (RS/VS 916.400)
-
-15
-
-922.110
-Die Jagd erfolgt in Gruppen. Ein Gruppenchef ist zuständig für die
-administrativen Belange gemäss der Weisung auf der Internetseite der
-DJFW.
-4
-
-Zusätzlich zum Wildschwein darf der Jäger auch den Fuchs und den
-Dachs erlegen (Dachs bis 15. Januar).
-5
-
-Art. 29
-
-b) Spezialjagd Wildschwein - Jagdausübung
-
-Die Wildschweinjagd findet ausschliesslich in Gruppen von 8 bis 15 Jägern
-zwischen 8.00 Uhr und 17.00 Uhr statt:
-1
-
-a)
-b)
-
-die ersten 4 Samstage wird die Jagd in allen Zonen für die Wildschweinjagd und auf alle erlaubten Kategorien von Wildschweinen ausgeübt;
-die Jagdmodalitäten für die folgenden 4 Samstage werden von der
-DJFW aufgrund der Zielsetzungen und den bereits erzielten Resultaten festgelegt. Die Informationen werden den Jägern über die Gruppenchefs zugestellt.
-
-Art. 30
+Art. 27
 1
 
 Fehlabschuss
@@ -1057,7 +985,14 @@ Bei wiederholten Verstössen wegen gleichartiger Handlungen wird der Fall
 mittels einer Übertretungs-Strafanzeige geahndet.
 2
 
-Art. 31
+3)
+
+14
+
+Verordnung über die Entsorgung tierischer Nebenprodukte (RS/VS 916.400)
+
+922.110
+Art. 28
 
 Trainieren von Hunden - Allgemeines
 
@@ -1082,10 +1017,7 @@ ausführliche Liste und die dazugehörigen besonderen Bestimmungen sind
 im Anhang 3 aufgeführt.
 5
 
-16
-
-922.110
-Art. 32
+Art. 29
 1
 
 Jagdhunde - Anforderungen und Verwendung auf der Jagd
@@ -1124,13 +1056,14 @@ wurden oder über einen anerkannten Sachkundenachweis verfügen;
 die Hunde dürfen nicht vor 8.30 Uhr losgelassen werden und nur wenn
 sie sich auf einer frischen Wildschweinfährte befinden. Das Loslassen
 ist auch möglich, wenn die Wildschweine in einer Waldinsel oder einem klar abgegrenzten Ort eingekreist sind;
-bei einer geschlossenen Schneedecke von mehr als 15cm ist es verboten die Hunde frei laufen zu lassen und diese müssen zwingend an
-der Leine geführt werden.
+bei einer geschlossenen Schneedecke von mehr als 15 Zentimetern ist
+es verboten die Hunde frei laufen zu lassen und diese müssen zwingend an der Leine geführt werden.
 
-Art. 33
+15
+
+922.110
+Art. 30
 1
-
-Sicherheitszonen
 
 Das Schiessen mit der Büchse während der Hochjagd ist verboten:
 
@@ -1140,17 +1073,6 @@ b)
 c)
 d)
 
-Oberwald-Gerental: Von der Brücke Unterwassern, einerseits begrenzt
-durch die Gorneri und das Gerenwasser, andererseits durch die
-Strasse bis zur Brücke, die ins Gerental führt;
-Oberwald: Pischenwald zwischen P. 1368 – der Rhone – Gonerliwasser – Unterwassern;
-Oberwald – Ulrichen: Zwischen der Kantonsstrasse und dem markierten Waldweg, von Oberwald bis Zum Loch-Aegina, P. 1358;
-Ulrichen – Niederwald: rechte Talseite: zwischen der Kantonsstrasse
-und der Rhone; linke Talseite: zwischen der Rhone und dem markierten Feldweg;
-
-17
-
-922.110
 e)
 
 f)
@@ -1165,14 +1087,17 @@ k)
 
 l)
 
-m)
+16
 
-n)
+Sicherheitszonen
 
-o)
-
-18
-
+Oberwald-Gerental: Von der Brücke Unterwassern, einerseits begrenzt
+durch die Gorneri und das Gerenwasser, andererseits durch die
+Strasse bis zur Brücke, die ins Gerental führt;
+Oberwald: Pischenwald zwischen P. 1368 – der Rhone – Gonerliwasser – Unterwassern;
+Oberwald – Ulrichen: Zwischen der Kantonsstrasse und dem markierten Waldweg, von Oberwald bis Zum Loch-Aegina, P. 1358;
+Ulrichen – Niederwald: rechte Talseite: zwischen der Kantonsstrasse
+und der Rhone; linke Talseite: zwischen der Rhone und dem markierten Feldweg;
 Bieligermatte und Zeiterbode wie folgt: von der Ritzibrigge die Forststrasse durch den Camping bis zu P. 1326 (Abzweigung), dieser
 Strasse abwärts folgend in die Haarnadelkurve (Markierung), weiter in
 gerader Linie zur Strasse beim Scheibenstand (Markierung), der
@@ -1181,7 +1106,7 @@ im Guldersand, zwischen dem Rotten und dem MGB-Geleise von der
 MGB-Brücke "Nussbaum" bis zur MGB-Brücke Grengiols, inklusiv
 Parkplatzareal der VBB;
 auf dem gesamten Fabrikareal der Société Suisse des Explosifs SA in
-Gamsen sowie einem Umkreis von 200m um das Areal;
+Gamsen sowie einem Umkreis von 200 Meter um das Areal;
 Visp: Von Visp Landbrücke die Kantonsstrasse bis Neubrück und von
 hier auf der anderen Talseite der Flurstrasse entlang zurück bis zur
 Landbrücke;
@@ -1190,7 +1115,7 @@ ist das Schiessen zwischen 9.00 Uhr und 16.00 Uhr verboten;
 Raftgarten – Stalden: von der Brücke bei Raftgarten (P. 977) bis zum
 Zusammenschluss der Saaser- und Mattervispa ist das Überschiessen
 der Saaservispa verboten;
-Kalpetran – Stalden: vom Embdbach bis zum Zusammenschluss der
+St. Niklaus – Stalden: vom Birchbach bis zum Zusammenschluss der
 Saaser- und Mattervispa ist das Überschiessen der Mattervispa und
 der MGB-Geleise verboten;
 Randa – Täsch: Von der Einmündung des Birchbachs in die Vispa,
@@ -1199,6 +1124,22 @@ hier dem Wanderweg entlang zum Schalibach, diesem abwärts in die
 Mattervispa, der Vispa nach hinunter zur Schalibrücke, über die
 Strasse zur Kantonsstrasse, beim Haus Bärgfriede. Der Kantonsstrasse talauswärts folgend bis zum Birchbach, diesen hinab zur Vispa und
 dieser abwärts folgend zum Ausgangspunkt;
+
+922.110
+m)
+
+n)
+
+o)
+
+p)
+
+q)
+
+r)
+s)
+2
+
 Zermatt/Zär Bänä: Von der Mattervispa dem Leimragraben nach aufwärts zur Riedstrasse. Der Riedstrasse abwärts folgend bis zur
 Abzweigung AHV-Weg oberhalb Hotel Cervin. Diesem Weg folgend
 bis zum GGB Geleise. Diesem aufwärts folgend zur Findelbrücke und
@@ -1208,16 +1149,6 @@ Hohen Brücke (P. 873) verboten;
 Les Haudères (Sanières): von der Kreuzung der Strasse von Molignon
 mit dem von Coulayes abwärts fliessenden Bach; von hier dieser
 Strasse entlang nach Molignon – les Haudères – les Sanières bis Coulayes; von dort dem Bach abwärts entlang bis zum Ausgangspunkt;
-
-922.110
-p)
-
-q)
-
-r)
-s)
-2
-
 Riddes – Bieudron: das Schiessen von der Ebene Richtung Hang, den
 Reben und den Obstgärten ist verboten zwischen dem Bach von Econe und der ARA von Bieudron;
 Ardève – Chamoson – Leytron: das Schiessen von der Ebene Richtung Hang und den Reben ist im ganzen Perimeter von l’Ardève verboten;
@@ -1231,32 +1162,33 @@ a)
 
 b)
 
-c)
-
-d)
-e)
-
 Zermatt/Zär Bänä: Von der Mattervispa dem Leimragraben nach aufwärts zur Riedstrasse. Der Riedstrasse abwärts folgend bis zur
 Abzweigung AHV-Weg oberhalb Hotel Cervin. Diesem Weg folgend
 bis zum GGB Geleise. Diesem aufwärts folgend zur Findelbrücke und
 von hier dem Findelbach nach abwärts in die Vispa, dieser abwärts folgend zum Ausgangspunkt;
 Leukerbad: Von der Kreuzung des Bennonggrabens mit dem Römerweg P. 1404 dem Wanderweg folgend vorbei am Restaurant Bodmenstübli bis hinunter zum Russengraben. Dem Wasserverlauf des Russengraben folgend bis zur Kreuzung mit dem Kulturweg Varen – Leukerbad, diesem Wanderweg taleinwärts folgend bis zum Bennonggraben, diesen Graben aufwärts bis zur Brücke beim Römerweg, Ausgangspunkt;
+
+17
+
+922.110
+c)
+
+d)
+
+e)
+
 Chalais (Coudrettes): vom P. 566 (Chemin de Bouillet), der landwirtschaftlichen Strasse von Perrec folgend, über die Bisse du Ricard zum
 Parkplatz der Stallung Crétillons. Von dort die Brieystrasse hinunter
 zur Kiesgrubenstrasse und dieser folgend, über Les Zittes zum Dorf
 Chalais. Von der Kreuzung mit der Route de la Bourgeoisie hinauf zum
 Ausgangspunkt;
-Les Marécottes (Salvan): 200m beidseits der Geleise vom Bahnhof
-Marécottes bis zum letzten bewohnten Gebäude des Weilers Medetta;
+Les Marécottes (Salvan): 200 Meter beidseits der Geleise vom Bahnhof Marécottes bis zum letzten bewohnten Gebäude des Weilers Medetta;
 auf den Sport- und Campingplätzen.
 
 Innerhalb dieser Zonen darf weder Posten bezogen noch geschossen werden. Auch dürfen diese Zonen nicht überschossen werden.
 3
 
-19
-
-922.110
-Art. 34
+Art. 31
 
 Weitere Sicherheitsvorschriften
 
@@ -1287,7 +1219,10 @@ Für die Passjagd mit der Büchse beträgt die maximale Schussdistanz 100
 Meter und der Luderplatz ist nur erlaubt, wenn ein sicherer Kugelfang vorhanden ist.
 7
 
-Art. 35
+18
+
+922.110
+Art. 32
 
 Benutzung von Strassen und Wegen zur Ausübung der Jagd Allgemeines
 
@@ -1311,9 +1246,6 @@ diese Strassen als nicht erlaubte Strassen im Anhang 5 des vorliegenden
 Beschlusses aufgeführt.
 4
 
-20
-
-922.110
 Die Benutzung von Strassen, deren Nutzung durch eine Barriere oder eine
 andere mechanische Schranke geregelt wird, ist nur gestattet, wenn die
 Schranken während den ersten fünf Wochen für alle Jäger offen sind.
@@ -1323,7 +1255,7 @@ Das Benutzen einer Strasse im Ausland zur Ausübung der Jagd im Kanton
 Wallis ist grundsätzlich verboten.
 6
 
-Art. 36
+Art. 33
 
 Verwendung von Motorfahrzeugen
 
@@ -1348,6 +1280,9 @@ eingeschränkte Benutzung auf allen im Anhang 5 erwähnten Strassen
 unter Vorbehalt von besonderen Gemeindevorschriften;
 verboten auf allen im Anhang 5 des vorliegenden Beschlusses aufgeführten Strassen.
 
+19
+
+922.110
 Für den Transport von erlegtem Schalenwild ist die Benutzung eines
 Motorfahrzeugs auf eingeschränkt zugelassenen und verbotenen Strassen
 erlaubt, wenn der zuständige Wildhüter vorgängig informiert wird und dieser
@@ -1366,14 +1301,11 @@ Bedeutung (nachfolgend : WZVV) und KBG dürfen nur die auf der Jagdkarte
 rot oder orange eingezeichneten Strassen benutzt werden; jegliches Anhalten auf diesen Strassen ist verboten.
 5
 
-21
-
-922.110
 Nach Abschluss der Rehbockjagd ist die Benutzung der Strassen unter
 Vorbehalt von homologieren Verkehrssignalen frei.
 6
 
-Art. 37
+Art. 34
 
 Anschusskontrolle und Nachsuche von verletztem Wild
 
@@ -1399,12 +1331,15 @@ Wildhüter über den Ausgang der Nachsuche informiert.
 Für die Nachsuche von verletztem Wild in einem Banngebiet gelten die Bestimmungen von Artikel 45 ReKJSG.
 5
 
+20
+
+922.110
 Nach Abschluss der Nachsuche muss der Schweisshundeführer das Nachsucheprotokoll ausfüllen und dem zuständigen Wildhüter abgeben.
 6
 
-Art. 38
+Art. 35
 
-Patent R - Nachsuche, Allgemeines
+Patent R - Nachsuche - Allgemeines
 
 Der Schweisshundeführer kann für die Nachsuche eine nach Artikel 29
 ReKJSG zugelassene Waffe benutzen, welche er entsprechend dem nachzusuchenden Wild auswählt.
@@ -1419,10 +1354,7 @@ vorgängig festgelegt, insbesondere betreffend die Benutzung von Fahrzeugen, Bed
 des gefundenen Wildtieres.
 3
 
-22
-
-922.110
-Art. 39
+Art. 36
 
 Benutzung von Luftfahrzeugen
 
@@ -1430,7 +1362,7 @@ Die Benutzung eines bemannten oder unbemannten Luftfahrzeugs zur
 Ausübung der Jagd und für den Wildtransport ist verboten.
 1
 
-Art. 40
+Art. 37
 
 Banngebiete
 
@@ -1455,10 +1387,13 @@ Die Schutzzonen für Murmeltiere und Wasserwild sind nicht auf der Jagdkarte ein
 aufgeführt.
 5
 
+21
+
+922.110
 Mit Ausnahme von gemischten Banngebieten ist bei der erlaubten Durchquerung von KBG, von EBG oder von WZVV jegliches Anhalten und Stehenbleiben untersagt.
 6
 
-Art. 41
+Art. 38
 
 Fallen
 
@@ -1466,7 +1401,7 @@ Zur Ausübung der Jagd ist jede Verwendung von Fallen irgendwelcher Art
 verboten.
 1
 
-Art. 42
+Art. 39
 
 Trophäenwettbewerb des KWJV
 
@@ -1476,13 +1411,10 @@ des schweizerischen Dachverbandes festgelegt. Das Tier (ganzes Stück)
 muss dem zuständigen Wildhüter vorgezeigt werden.
 1
 
-23
-
-922.110
 Für die Abgabe der Trophäen werden den Jägern keine separaten schriftlichen Aufforderungen zugestellt.
 2
 
-Art. 43
+Art. 40
 
 Fuchs- und Dachsprämie
 
@@ -1499,7 +1431,7 @@ Postkontoverbindung angeben.
 Allfällige Reklamationen in Zusammenhang mit diesen Beträgen sind ausschliesslich an die DJFW zu richten.
 3
 
-Art. 44
+Art. 41
 
 Anmeldung zur Steinwildregulation
 
@@ -1514,7 +1446,10 @@ Es ist nicht möglich, sich ausserhalb der Patentbestellung einzuschreiben.
 Für die Steinwildregulation gelten die in den Weisungen der DJFW enthaltenen Bestimmungen.
 3
 
-Art. 45
+22
+
+922.110
+Art. 42
 
 Schlussbestimmungen
 
@@ -1525,376 +1460,191 @@ Einer allfälligen Beschwerde gegen diesen Beschluss wird zur Gewährleistung de
 landwirtschaftlichen Kulturen, zur Erhaltung der Lebensräume und der Artenvielfalt die aufschiebende Wirkung entzogen.
 2
 
-24
-
-922.110
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-19.06.2024
-17.07.2024
-17.07.2024
-17.07.2024
-
-Inkrafttreten
-01.07.2024
-01.07.2024
-01.07.2024
-01.07.2024
-
-Element
-Erlass
-Anhang A1
-Anhang A2
-Anhang A5
-
-Änderung
-Erstfassung
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-Quelle Publikation
-RO/AGS 2024-071
-RO/AGS 2024-085
-RO/AGS 2024-085
-RO/AGS 2024-085
-
-25
-
-922.110
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Anhang A1
-Anhang A2
-Anhang A5
-
-26
-
-Beschluss
-19.06.2024
-17.07.2024
-17.07.2024
-17.07.2024
-
-Inkrafttreten
-01.07.2024
-01.07.2024
-01.07.2024
-01.07.2024
-
-Änderung
-Erstfassung
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-Quelle Publikation
-RO/AGS 2024-071
-RO/AGS 2024-085
-RO/AGS 2024-085
-RO/AGS 2024-085
-
-922.110-A1
-
-Anhang 1 zu Artikel 8 des Beschlusses über
-die Ausübung der Jagd im Wallis 2024-2025
-(Stand 01.07.2024)
-
-Art. A1-1 Jagddaten
+1 Anhang 1 zu Artikel 8 des Beschlusses über die Ausübung
+der Jagd im Wallis 2025-2026
+Art. A1-1
 1
+
+Jagddaten
 
 Die Jagddaten sind wie nachfolgend aufgeführt:
 
-Patentart
+Patentart Jagdbares Wild
 
-Jagdbares Wild
+Jagddaten
 
-Jagdsaison 2024-2025
+Wochentage
 
 A
 
-Rothirsch,
-Gämse,
-Rehgeiss,
-Wildschwein, Murmeltier,
-Fuchs,
-Dachs
+Rothirsch, Gämse, Rehgeiss, 15.09.2025 Wildschwein, Murmeltier,
+27.09.2025
+Fuchs, Dachs
 
-16.09.2024
-bis
-28.09.2024
-
-Rehbock, Wildschwein, Feldhase, Schneehase,
-Wildkaninchen,
-Wildschwein,
-Fuchs,
-Dachs,
-Baummarder,
-Steinmarder,
-Rabenkrähe,
-Nebelkrähe,
-Saatkrähe, Kolkrabe,
-Elster,
-Eichelhäher,
-Türkentaube,
-Ringeltaube
-
-01.10.2024
-bis
-19.10.2024
+Mo - Sa
 
 B
 
-Jagdtag
-Mo
+Rehbock, Wildschwein, Feld- 30.09.2025 hase, Schneehase, Wildka18.10.2025
+ninchen, Wildschwein,
+Fuchs, Dachs, Baummarder,
+Steinmarder, Rabenkrähe,
+Nebelkrähe, Saatkrähe, Kolkrabe, Elster, Eichelhäher,
+Türkentaube, Ringeltaube
 
-Di
-
-Mi
-
-Do
-
-Fr
-
-Sa
-
-Mo
-
-Di
-
-Mi
-
-Do
-
-Fr
-
-Sa
-
-Di
-
-Sa
-
-Sa
-
-Rehgeiss
-
-26.10.2024
-bis
-09.11.2024
-
-Feldhase,
-Schneehase,
-Wildkaninchen
-
-22.10.2024
-bis
-30.11.2024
-
-Birkhahn
-und
-Schneehuhn (nur
-mit Vorsteh- oder
-Apportierhund)
-
-16.10.2024
-bis
-31.10.2024
-
-Mo
-
-Di
-
-Mi
-
-Do
-
-Fr
-
-Sa
-
-Waldschnepfe
-(nur mit Vorstehoder
-Apportierhund)
-
-21.10.2024
-bis
-31.10.2024
-
-Mo
-
-Di
-
-Mi
-
-Do
-
-Fr
-
-Sa
-
-Zusatzabschüsse:
-
-gemäss spezieller Weisung
-
-Di
-
-Do
-
-Sa
-
-1
-
-922.110-A1
-Birkhahn,
-Schneehuhn und
-Waldschnepfe
-(nur mit Vorstehoder
-Apportierhund)
+Di + Sa
 
 B
+
+Feldhase, Schneehase, Wild- 04.10.2025 kaninchen
+29.11.2025
+
+Di + Do + Sa
+
+B
+
+Birkhahn und Schneehuhn
+16.10.2025 (nur mit Vorsteh- oder Appor- 31.10.2025
+tierhund)
+
+Mo - Sa
+
+B
+
+Waldschnepfe (nur mit Vorsteh- oder Apportierhund)
+
+20.10.2025 31.10.2025
+
+Mo - Sa
+
+B
+
+Birkhahn, Schneehuhn und
+Waldschnepfe (nur mit Vorsteh- oder Apportierhund)
+
+04.11.2025 29.11.2025
+
+Di + Do + Sa
+
+23
+
+922.110
+Patentart Jagdbares Wild
+
+Jagddaten
+
+Wochentage
+
+B
+
+Wildschwein, Fuchs, Dachs,
+Baummarder, Steinmarder,
+Rabenkrähe, Nebelkrähe,
+Saatkrähe, Waldschnepfe,
+Elster, Eichelhäher, Kolkrabe, Türkentaube, Ringeltaube
+
+21.10.2025 29.11.2025
+
+Di + Do + Sa
 
 C
 
+Wildente, Haubentaucher,
+Blässhuhn, Kormoran,
+Fuchs, Dachs, Baummarder,
+Steinmarder, Rabenkrähe,
+Nebelkrähe, Saatkrähe, Elster, Eichelhäher, Kolkrabe
+
+04.11.2025 29.11.2025
+
+Di + Do + Sa
+
+C
+
+Wildente, Haubentaucher,
+Blässhuhn, Kormoran,
+Fuchs, Dachs, Baummarder,
+Steinmarder, Rabenkrähe,
+Nebelkrähe, Saatkrähe, Elster, Eichelhäher, Kolkrabe
+
+01.12.2025 31.01.2026
+
+Mo - Sa
+
+C
+
+Dachs
+
+Ab 16. Januar
+geschützt
+
+---
+
 E
+
+Fuchs, Dachs, Baummarder,
+Steinmarder
+
+17.11.2025 28.02.2026
+
+Mo - Sa
+
+E
+
+Dachs
+
+Ab 16. Januar
+geschützt
+
+---
+
+E
+
+Baummarder, Steinmarder
+
+Ab 16. Februar
+geschützt
+
+---
 
 S
 
-Di
+Wildschwein, Fuchs, Dachs
 
-Do
-
-Sa
-
-22.10.2024
-bis
-30.11.2024
-
-Di
-
-Do
+06.12.2025
+13.12.2025
+20.12.2025
+03.01.2026
+10.01.2026
+17.01.2026
+24.01.2026
+31.01.2026
 
 Sa
 
-Wildente,
-Haubentaucher,
-Blässhuhn, Kormoran,
-Fuchs,
-Dachs,
-Baummarder,
-Steinmarder, Rabenkrähe, Nebelkrähe,
-Saatkrähe,
-Elster, Eichelhäher, Kolkrabe
-
-02.11.2024
-bis
-30.11.2024
-
-Di
-
-Do
-
-Sa
-
-02.12.2024
-bis
-31.01.2025
-
-Mo
-
-Di
-
-Mi
-
-Do
-
-Fr
-
-Sa
-
-Fuchs,
-Dachs,
-Baummarder,
-Steinmarder
-
-15.11.2024
-bis
-28.02.2025
-
-Mo
-
-Di
-
-Mi
-
-Do
-
-Fr
-
-Sa
-
-Wildschwein,
-Fuchs,
-Dachs,
-Baummarder,
-Steinmarder,
-Rabenkrähe,
-Nebelkrähe,
-Saatkrähe, Waldschnepfe, Elster,
-Eichelhäher,
-Kolkrabe, Türkentaube, Ringeltaube
+S
 
 Dachs
 
-Ab 16. Januar geschützt
+Ab 16. Januar
+geschützt
 
-Baummarder,
-Steinmarder
+---
 
-Ab 16. Februar geschützt
+24
 
-Wildschwein,
-Fuchs, Dachs
-
-Dachs
-
-2
-
-02.11.2024
-bis
-30.11.2024
-
-07.12.2024
-14.12.2024
-21.12.2024
-04.01.2025
-11.01.2025
-18.01.2025
-25.01.2025
-01.02.2025
-
-Sa
-
-Ab 16. Januar geschützt
-
-922.110-A2
-
-Anhang 2 zu den Artikeln 10, 26 und 40 des
-Beschlusses über die Ausübung der Jagd im
-Wallis 2024-2025
-(Stand 01.07.2024)
-
+922.110
+2 Anhang 2 zu den Artikeln 10, 13 und 37 des Beschlusses über
+die Ausübung der Jagd im Wallis 2025-2026
 Art. A2-1
+1
 
-Murmeltiere
-
-1 Das Murmeltier ist in folgenden Gebieten geschützt:
+Das Murmeltier ist in folgenden Gebieten geschützt:
 
 a)
 
 b)
+
 c)
 
 d)
@@ -1907,35 +1657,39 @@ i)
 j)
 k)
 
-200m links und rechts aller Alpenbahnen, Drahtseilbahnen und touristischen Sesselbahnen, sowie der Bergstrassen des Grossen Sankt
-Bernhards oberhalb von Bourg-St-Pierre, des Simplons, der Furka, der
-Grimsel, des Nufenen und längs des Herrenweges vom Märjelensee
-bis zur Riederalp;
-in einem Umkreis von 500m um sämtliche S.A.C.- und Skiclubhütten
-und in einem Umkreis von 1000m um die Klubhütte von Susanfe;
+l)
+
+Murmeltiere
+
+200 Meter links und rechts aller Alpenbahnen, Drahtseilbahnen und
+touristischen Sesselbahnen, sowie der Bergstrassen des Grossen
+Sankt Bernhards oberhalb von Bourg-St-Pierre, des Simplons, der Furka, der Grimsel, des Nufenen und längs des Herrenweges vom Märjelensee bis zur Riederalp;
+in einem Umkreis von 500 Meter um sämtliche S.A.C.- und Skiclubhütten und in einem Umkreis von 1000 Meter um die Klubhütte von Susanfe;
 auf Gebiet der Gemeinde Unterbäch: Im Ginals von der Brücke des
 Mühlebaches im Unner Senntum dem Weg entlang nach Altstafel; von
 hier in südlicher Richtung der Wasserfuhr entlang bis zum Bach der
 vom Altstafeltälli herunterfliesst; diesen Bach abwärts zum Mühlebach
 bei Unner Senntum;
-auf dem Gebiet der Gemeinde Naters: 200m links und rechts des Weges vom Stäg Alpe Bel über Sattlen bis Hotel Belalp;
-auf dem Gebiet der Gemeinde Mund: 300m um die Erilalpkapelle im
-Baltschiedertal;
+auf dem Gebiet der Gemeinde Naters: 200 Meter links und rechts des
+Weges vom Stäg Alpe Bel über Sattlen bis Hotel Belalp;
+auf dem Gebiet der Gemeinde Mund: 300 Meter um die Erilalpkapelle
+im Baltschiedertal;
 auf Gebiet der Gemeinde Visperterminen: am Ort Wyss Flüoh;
-auf Gebiet der Gemeinde St.Niklaus: 250m um die Hütten von Geisstrift, Taaflue, Sparren und Altstafel (Stellirigg) und beidseitig entlang
-der beiden Hüttenwege zur Bordier- und Topalihütte;
-auf Gebiet der Gemeinde Zermatt: 250m um die Bergstation Sunnegga;
-auf Gebiet der Gemeinde Täsch: Ganze linke Talseite sowie 100m
-ober- und unterhalb des Europaweges;
-im Turtmanntal, 500m links und rechts des Turtmannbaches;
+auf Gebiet der Gemeinde St.Niklaus: 250 Meter um die Hütten von
+Geis-strift, Taaflue, Sparren und Altstafel (Stellirigg) und beidseitig entlang der beiden Hüttenwege zur Bordier- und Topalihütte;
+auf Gebiet der Gemeinde Zermatt: 250 Meter um die Bergstation Sunnegga;
+auf Gebiet der Gemeinde Täsch: Ganze linke Talseite sowie 100 Meter ober- und unterhalb des Europaweges;
+im Turtmanntal, 500 Meter links und rechts des Turtmannbaches;
 auf Gebiet der Gemeinde Blatten: Von der Einmündung des Indre Talbach in die Lonza, diesen Bach hinauf zur oberen Brücke, von hier
 dem Alpweg nach bis zur Guggialp, dann den Falländ-Bach hinunter
 zur Lonza, die Lonza hinunter zum Ausgangspunkt;
-1
+auf dem Gebiet der Gemeinde Leukerbad:
+1.
+200 Meter links und rechts der Passstrasse Gemmi – Spittelmatten,
+25
 
-922.110-A2
-l)
-
+922.110
+2.
 m)
 
 n)
@@ -1948,41 +1702,37 @@ r)
 s)
 t)
 
-2
+26
 
-auf dem Gebiet der Gemeinde Leukerbad:
-1.
-200m links und rechts der Passstrasse Gemmi – Spittelmatten,
-2.
-200m links und rechts des Wanderweges Gemmi – Adelboden
-und des Daubenseerundganges;
+200 Meter links und rechts des Wanderweges Gemmi – Adelboden und des Daubenseerundganges;
 Murmeltiere im Saastal:
 1.
-durch den vorliegenden Beschluss werden die Rechte des
-Saastales betreffend die Jagd auf Murmeltiere nicht beeinträchtigt. Rechte, die durch Titel vom 16. Mai 1804 erworben und
-durch die Bundesbehörde als zivilrechtlicher Natur anerkannt
-worden sind. Für die Murmeltiere im Saastal gelten die Bestimmungen gemäss Beschlüssen der Burgerverwaltungen,
+durch den vorliegenden Beschluss werden die Rechte des Saastales betreffend die Jagd auf Murmeltiere nicht beeinträchtigt.
+Rechte, die durch Titel vom 16. Mai 1804 erworben und durch
+die Bundesbehörde als zivilrechtlicher Natur anerkannt worden
+sind. Für die Murmeltiere im Saastal gelten die Bestimmungen
+gemäss Beschlüssen der Burgerverwaltungen,
 2.
-Jäger, die Murmeltiere im Saastal jagen wollen, müssen sich eine
-Abschussbewilligung beschaffen, in welcher die Jagdausübung
-geregelt ist und von der Gemeinde Saas-Grund ausgegeben
-wird. Die Abschussbewilligung wird nur an Burger der vier Talgemeinden abgegeben, die gleichzeitig in einer dieser Gemeinden wohnsässig sind;
+Jäger, die Murmeltiere im Saastal jagen wollen, müssen sich eine Abschussbewilligung beschaffen, in welcher die Jagdausübung geregelt ist und von der Gemeinde Saas-Grund ausgegeben wird. Die Abschussbewilligung wird nur an Burger der vier
+Talgemeinden abgegeben, die gleichzeitig in einer dieser
+Gemeinden wohnsässig sind;
 auf dem Gebiet der Gemeinde Evolène:
 1.
-in einem Umkreis von 500m um den Kurort Salay (Ferpècle),
+in einem Umkreis von 500 Meter um den Kurort Salay (Ferpècle),
 2.
-auf einer Breite von 200m rechts und links der Borgne von Arolla
-entlang, und zwar auf der ganzen Strecke,
+auf einer Breite von 200 Meter rechts und links der Borgne von
+Arolla entlang, und zwar auf der ganzen Strecke,
 3.
-200m entlang des Weges Pas-de-Chèvres, auf der ganzen Strecke,
+200 Meter entlang des Weges Pas-de-Chèvres, auf der ganzen
+Strecke,
 4.
-400m entlang des Weges der "La Gouille" und Satarma, bis
+400 Meter entlang des Weges der "La Gouille" und Satarma, bis
 Blausee verbindet,
 5.
-in einem Umkreis von 300m beim Restaurant "Chemeuille";
+in einem Umkreis von 300 Meter beim Restaurant "Chemeuille";
 zwischen der Staumauer der Grande-Dixence, dem Bach Merdere, der
 Dixence und dem Bach Déchénaz;
-200m um den Stausee von Zeuzier;
+200 Meter um den Stausee von Zeuzier;
 in den Maiensässen von Dorbagnon (Savièse);
 auf dem Gebiet der Gemeinde Chamoson: von der Alpe Les Pouays
 und Lortier von hier zum Bach Fontaine Froide; von diesem Bach dem
@@ -1993,10 +1743,10 @@ Orte genannt Chez-Larze sur Chemin de Martigny;
 auf dem Gebiet von Bagnes:
 1.
 in Verbier, im Gebiet zwischen Pierre-Avoi und Mont-Fort, das
-heisst die Alpen la Marlène, les Grands Plans, le Vacheret le la
+heisst die Alpen la Marlène, les Grands Plans, le Vacheret und la
 Chaux,
 
-922.110-A2
+922.110
 2.
 
 u)
@@ -2012,16 +1762,15 @@ Catogne-Entremont: Gebirge von Catogne, ab der Höhenlinie 1400;
 Val d'Arpette, Champex: das gesamte Tal;
 auf dem Gebiet der Gemeinden Dorénaz und Collonges;
 von der Hauptwasserfassung des Sankt Barthélémy-Baches, diesem
-Bach aufwärts folgend bis zum Orgièrespass. Dann dem Grat des
-Gagneries entlang bis zum Joratpass. Von hier dem Passweg folgend
-bis zur Abzweigung des Weges nach Frête. Weiter dem Weg Cocorier-Jorat folgend zurück zum Passweg. Diesem Weg folgend bis zum
-Ausgangspunkt.
+Bach aufwärts folgend bis zum Orgièrespass. Dann dem Grat des Gagneries entlang bis zum Joratpass. Von hier dem Passweg folgend bis
+zur Abzweigung des Weges nach Frête. Weiter dem Weg CocorierJorat folgend zurück zum Passweg. Diesem Weg folgend bis zum Ausgangspunkt.
 
 Art. A2-2
+1
 
 Wasserwild
 
-2 Das Wasserwild ist in folgenden Gebieten geschützt:
+Das Wasserwild ist in folgenden Gebieten geschützt:
 
 a)
 b)
@@ -2036,66 +1785,84 @@ dem Rhonedamm, der letzteren folgend bis zur Brücke de Pré-Loup,
 von hier aus wieder dem linken Ufer des Kanals des Mangettes hinauf
 bis zur Reitanlage;
 die Rhone zwischen der Brücke von St-Maurice – Lavey-Village (flussabwärts) bis oberhalb der Einmündung des Baches Pissechèvre;
-von der Brücke Port du Sex die Strasse dem Rhoneufer entlang hinauf
-bis zur Strasse welche hinunterführt zum Orte genannt Les Illes, der
-Kantonalstrasse in Richtung Vouvry folgend bis zur Reitanlage Les Illes, von hier aus Richtung Südost bis zum P. 379, geradlinig über die
+von der Brücke Porte du Scex die Strasse dem Rhoneufer entlang hinauf bis zur Strasse welche hinunterführt zum Orte genannt Les Illes,
+der Kantonalstrasse in Richtung Vouvry folgend bis zur Reitanlage Les
+Iles, von hier aus Richtung Südost bis zum P. 379, geradlinig über die
 Geleise bis zum Kanal des Chambettes, weiter in Richtung les Grands
-Prés bis zur Kantonsstrasse, über die Kantonsstrasse in Richtung Porte du Sex, Ausgangspunkt.
+Prés bis zur Kantonsstrasse, über die Kantonsstrasse in Richtung Porte du Scex, Ausgangspunkt.
 
-3
+27
 
-922.110-A3
+922.110
+3 Anhang 3 zu Artikel 28 des Beschlusses über die Ausübung
+der Jagd im Wallis 2025-2026
+Art. A3-1
 
-Anhang 3 zu Artikel 31 des Beschlusses über
-die Ausübung der Jagd im Wallis 2024-2025
-(Stand 01.07.2024)
+Gebiete, in denen das Trainieren von Jagdhunden gestattet ist
+(CH)
 
-Art. A3-1 Gebiete, in denen das Trainieren von Jagdhunden
-gestattet ist (CH)
-1 Das Trainieren von Jagdhunden ist vom 1. Juli bis 1. September 2024 und
-
-vom 30. September bis 31. Dezember 2024 in Gebieten, die auf der Jagdkarte mit "CH" markiert sind, erlaubt.
-
-Art. A3-2 Gebiete, in denen das Trainieren der Vorstehhunde
-auf Raufusshühner gestattet ist (TE)
-1 Das Trainieren von Jagdhunden ist vom 15. August bis 8. September 2024
-
-in Gebieten, die auf der Jagdkarte mit "TE" markiert sind, erlaubt.
-
-Art. A3-3 Gebiete, in denen das Trainieren von Jagdhunden auf
-Hasen gestattet ist (LI)
-1 Das Trainieren von Jagdhunden ist vom 1. Juli 2024 bis 31. Januar 2025
-
-in Gebieten, die auf der Jagdkarte mit "LI" markiert sind, erlaubt.
-2 In diesen Gebieten ist die Jagd auf Hasen verboten.
-
+Das Trainieren von Jagdhunden ist vom 1. Juli bis 1. September 2025 und
+vom Montag, welcher auf die Hochjagd folgt bis am 31. Dezember 2025 in
+Gebieten erlaubt, die auf der Jagdkarte mit "CH" markiert sind.
 1
 
-922.110-A4
+Art. A3-2
 
-Anhang 4 zu den Artikeln 15, 36 und 40 des
-Beschlusses über die Ausübung der Jagd im
-Wallis 2024-2025
-(Stand 01.07.2024)
+Gebiete, in denen das Trainieren der Vorstehhunde auf Raufusshühner gestattet ist (TE)
 
+Das Trainieren von Jagdhunden ist vom 15. August bis 7. September 2025
+in Gebieten, die auf der Jagdkarte mit "TE" markiert sind, erlaubt.
+1
+
+Art. A3-3
+
+Gebiete, in denen das Trainieren von Jagdhunden auf Hasen
+gestattet ist (LI)
+
+Das Trainieren von Jagdhunden ist vom 1. Juli 2025 bis 31. Januar 2026 in
+Gebieten, die auf der Jagdkarte mit "LI" markiert sind, erlaubt.
+1
+
+2
+
+In diesen Gebieten ist die Jagd auf Hasen verboten.
+
+4 Anhang 4 zu den Artikeln 15, 33 und 37 des Beschlusses über
+die Ausübung der Jagd im Wallis 2025-2026
 Art. A4-1
 
 Kantonale Banngebiete
 
-1 Gemäss Artikel 40 Absatz 2 dieses Beschlusses gelten für die folgenden
-
+Gemäss Artikel 37 Absatz 2 dieses Beschlusses gelten für die folgenden
 KBG besondere Bestimmungen:
+1
+
 a)
 
-KBG Nr. 24 Ganter:
+28
+
+KBG Nr. 21 Ganter:
 1.
 Die Forststrasse zwischen Bärisal P. 1525 und der Brücke über
-den Ganterbach P. 1534 darf mit entladener Waffe zu Fuss begangen werden. Die Fahrzeugbenutzung auf der Forststrasse
+den Ganter-bach P. 1534 darf mit entladener Waffe zu Fuss begangen werden. Die Fahr-zeugbenutzung auf der Forststrasse
 zwischen Bärisal P. 1525 und der Brücke über den Ganterbach
 P. 1534 ist für den Hirschtransport nach vorgängiger Meldung an
 den Wildhüter gestattet;
 
+922.110
 b)
+
+c)
+
+d)
+
+e)
+
+f)
+
+g)
+
+h)
 
 KBG Nr. 27 Laggintal:
 1.
@@ -2104,37 +1871,24 @@ der Brücke unterhalb Pästa ist untersagt;
 KBG Nr. 36 Plattjen:
 1.
 dieses Banngebiet darf mit entladener Waffe durchquert werden:
-1.1 auf folgenden Wegen: Saastalstrasse Weiler Zum Moos, Edelgasse, eim Schönblick,
+1.1 auf folgenden Wegen: Saastalstrasse Weiler Zum Moos, Edelgasse, beim Schönblick,
 1.2 zum Abtransport von Wild darf das Banngebiet zwischen der
 Saastalstrasse und dem Weg Zenlauinen – Zum Moos überquert
 werden,
 2.
 während der Niederjagd bildet die Hauptstrasse zwischen den
-Weilern Zenlauinen und Zum Moos die Banngebietsgrenze;
+Weilern Zenlauinen und Zum Moos die Banngebietsgrenze,
+3.
+während der Niederjagd bildet die Hauptstrasse zwischen der
+Bushaltestelle Wildi und der Wegabzweigung Egguwald die
+Banngebietsgrenze;
 KBG Nr. 56 Melchflueh:
 1.
 die Durchquerung des Banngebiets auf dem Weisshornweg und
 dem Weg zwischen Melchflue und Schatzplatte ist mit entladener
 Waffe gestattet;
 KBG Nr. 126 Veisivi:
-
-c)
-
-d)
-
-e)
-
-1
-
-922.110-A4
 1.
-
-f)
-
-g)
-
-h)
-
 das Begehen des Banngebiets mit einer entladenen Waffe ist
 von der Brücke der Borgne in Richtung des Cafés des Alpes bis
 zum Bach Tzené Le Long gestattet;
@@ -2153,16 +1907,26 @@ KBG Nr. 157 Bel Oiseau:
 die Durchquerung des Banngebiets von der Abfahrt der Strasse
 Col de la Gueulaz bis zu den Stallungen de Barberine ist mit entladener Waffe gestattet.
 
+29
+
+922.110
 Art. A4-2
 
 Kantonale gemischte Banngebiete
 
-1 Gemäss Artikeln 36 Absatz 4 und 40 Absatz 3 dieses Beschlusses gelten
-
+Gemäss Artikeln 33 Absatz 4 und 37 Absatz 3 dieses Beschlusses gelten
 für die folgenden gemischten KBG besondere Anforderungen:
+1
+
 a)
 
-2
+b)
+
+c)
+
+d)
+
+30
 
 Gämsen sind in den folgenden gemischten KBG geschützt:
 1.
@@ -2182,25 +1946,15 @@ Mixte Nr. 38 Schwelliwald,
 8.
 Mixte Nr. 43 Varner Chumme,
 9.
-Mixte Nr. 52 Pramagnon,
-10. Mixte Nr. 53 Longeborgne,
-11. Mixte Nr. 61 Forêt de l’Avantché,
-12. Mixte Nr. 66 Les Herbagères,
-13. Mixte Nr. 70 Cotter;
-
-922.110-A4
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
+Mixte Nr. 47 Grossgufer,
+10. Mixte Nr. 52 Pramagnon,
+11. Mixte Nr. 53 Longeborgne,
+12. Mixte Nr. 61 Forêt de l’Avantché,
+13. Mixte Nr. 66 Les Herbagères,
+14. Mixte Nr. 70 Cotter,
+15. Mixte Nr. 71 Täsch,
+16. Mixte Nr. 72 Riffelalp-Bodmen,
+17. Mixte Nr. 73 Furgg;
 Gämsen und Federwild sind in den folgenden gemischten KBG geschützt:
 1.
 Mixte Nr. 16 Tochuhorn,
@@ -2208,16 +1962,33 @@ Mixte Nr. 16 Tochuhorn,
 Mixte Nr. 20 Grauhorn,
 3.
 Mixte Nr. 29 Erholungsraum Visp;
-in den folgenden gemischten KBG ist nur die Rotwildjagd gestattet.
+in den folgenden gemischten KBG ist nur die Rotwildjagd gestattet:
 1.
 Mixte Nr. 12 Hohgibirg,
 2.
 Mixte Nr. 15 Mäderhorn,
 3.
-Mixte Nr. 48 Plumachit;
+Mixte Nr. 48 Plumachit,
+4.
+Mixte Nr. 74 Steinumatte;
 die Jagd in den folgenden gemischten KBG ist nur während der Hochjagd erlaubt:
 1.
 Mixte Nr. 39 Bietschhorn,
+
+922.110
+
+e)
+
+f)
+
+g)
+
+h)
+
+i)
+
+j)
+
 2.
 Mixte Nr. 49 Ayer,
 3.
@@ -2239,19 +2010,22 @@ Mixte Nr. 63 Pointe de Chemo,
 Mixte Nr. 64 Rogneux,
 8.
 Mixte Nr. 65 La Maye;
-in den folgenden gemischten KBG ist die Jagd in den ersten 3 Wochen der Niederjagd (Rehbockjagd) nicht erlaubt:
+in den folgenden gemischten KBG ist die Jagd in den ersten 3 Wochen
+der Niederjagd (Rehbockjagd) nicht erlaubt:
 1.
-Mixte Nr. 25 Täschberg,
-2.
 Mixte Nr. 27 Tufteren,
-3.
+2.
 Mixte Nr. 28 Riffelberg-Hermetje,
-4.
+3.
 Mixte Nr. 40 Blatten,
-5.
+4.
 Mixte Nr. 41 Ferden,
-6.
+5.
 Mixte Nr. 68 Massongex;
+in den folgenden gemischten KBG ist die Gämse geschützt und die
+Jagd in den ersten 3 Wochen der Niederjagd (Rehbockjagd) nicht erlaubt:
+1.
+Mixte Nr. 25 Täschberg;
 die Jagd auf Rehbock, Wildschwein und Kleinraubwild ist in den ersten
 3 Wochen der Niederjagd (Rehbockjagd) in den folgenden gemischten
 KBG erlaubt:
@@ -2259,19 +2033,6 @@ KBG erlaubt:
 Mixte Nr. 62 Grand Garde,
 2.
 Mixte Nr. 67 St-Maurice;
-3
-
-922.110-A4
-h)
-
-i)
-
-j)
-
-k)
-
-4
-
 Hasen sind in den folgenden gemischten KBG geschützt:
 1.
 Mixte Nr. 8 Laggerwald,
@@ -2283,6 +2044,14 @@ der Hase ist die einzige Art, die während der Niederjagd (Patent B) in
 den folgenden gemischten KBG jagdbar ist:
 1.
 Mixte Nr. 58 Mont d’Orge;
+
+31
+
+922.110
+k)
+
+l)
+
 der Birkhahn ist in den folgenden gemischten KBG geschützt:
 1.
 Mixte Nr. 50 Mont Lachaux,
@@ -2322,40 +2091,41 @@ Mixte Nr. 17 Galehorn,
 22. Mixte Nr. 42 Torrentalp,
 23. Mixte Nr. 44 Salgesch,
 24. Mixte Nr. 45 Horiläger,
-
-922.110-A4
 25. Mixte Nr. 46 Lötschpass.
-2 Als Zugang zum gemischten KBG 39 Bietschhorn und für den Wildtrans-
 
-port darf der offizielle Wanderweg zwischen Ritzibodo und Jegisand durch
+Als Zugang zum gemischten KBG 39 Bietschhorn und für den Wildtransport darf der offizielle Wanderweg zwischen Ritzibodo und Jegisand durch
 die EBG mit entladener Waffe benutzt werden.
+2
 
+32
+
+922.110
 Art. A4-3
+1
 
-Eidgenössische Banngebiete und Wasser- und
-Zugvogelreservate von internationaler und
-nationaler Bedeutung
+Eidgenössische Banngebiete und Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung
 
-1 Es ist verboten in den EBG und den WZVV zu jagen.
+Es ist verboten in den EBG und den WZVV zu jagen.
 
-Regulationsabschüsse jagdbarer Arten in EBG und WZVV können gemäss Artikel 62 des ReKJSG geplant werden.
+Regulationsabschüsse jagdbarer Arten in EBG und WZVV können gemäss
+Artikel 62 des ReKJSG geplant werden.
 2
 
 Art. A4-4
 
 Teilgebiete
 
-1 Gemäss Artikeln 15 Absatz 3 und 36 Absatz 4 dieses Beschlusses sind
+Gemäss Artikeln 15 Absatz 3 und 33 Absatz 4 dieses Beschlusses sind die
+Teilgebiete von KBG auf der Jagdkarte enthalten.
+1
 
-die Teilgebiete von KBG auf der Jagdkarte enthalten.
-
-Sie werden mit dem Kürzel DFC-KBG, ergänzt durch die Nummer des
-jeweiligen KBG, bezeichnet.
+Sie werden mit dem Kürzel DFC-KBG, ergänzt durch die Nummer des jeweiligen KBG, bezeichnet.
 2
 
-3 Gemäss Artikel 36 Absatz 4 dieses Beschlusses gelten für die folgenden
-
+Gemäss Artikel 33 Absatz 4 dieses Beschlusses gelten für die folgenden
 Teilgebiete besondere Bestimmungen:
+3
+
 a)
 
 Die Benutzung der Strassen ist in den folgenden Teilgebieten verboten:
@@ -2364,277 +2134,199 @@ DFC-KBG Nr. 109 Zinal/Garde de Bordon,
 2.
 DFC-KBG Nr. 113 Grimentz & Tsirouc.
 
-5
-
-922.110-A5
-
-Anhang 5 zu den Artikeln 35 und 36 des
-Beschlusses über die Ausübung der Jagd im
-Wallis 2024-2025
-(Stand 01.07.2024)
-
+5 Anhang 5 zu den Artikeln 32 und 33 des Beschlusses über die
+Ausübung der Jagd im Wallis 2025-2026
 Art. A5-1
 
 Eingeschränkt zugelassene Strassen
 
-1 Der Jäger mit einem gültigen Jagdpatent darf die eingeschränkt zugelas-
+Der Jäger mit einem gültigen Jagdpatent darf die eingeschränkt zugelassenen Strassen zwischen 20.00 Uhr und 6.30 Uhr, beziehungsweise 19.00 Uhr
+und 07.30 Uhr während der Rehbockjagd, benutzen. Die Bestimmungen für
+den Wildtransport gemäss Artikeln 32 und 33 des vorliegenden Beschlusses
+bleiben vorbehalten:
+1
 
-senen Strassen zwischen 20.00 Uhr und 6.30 Uhr, beziehungsweise 19.00
-Uhr und 07.30 Uhr während der Rehbockjagd, benutzen. Die Bestimmungen für den Wildtransport gemäss Artikeln 35 und 36 des vorliegenden Beschlusses bleiben vorbehalten:
 a)
 
 Gemeinde-, Flur- und Forststrassen gemäss nachfolgender Auflistung:
 1.
 Bettmeralp: um folgende Strassen zu befahren, ist eine Bewilligung der Gemeinde erforderlich:
-1.1. Betten-Domo-Ried (2'649'159/1'136'466 bis 2'648'317/1'137'547),
-1.2. Betten West – Hegi
+1.1 Betten-Domo-Ried (2'649'159/1'136'466 bis
+2'648'317/1'137'547),
+1.2 Betten West – Hegi – Domo (2'648'386/1'136'422 bis
 2'648'317/1'137'547),
 
-–
+33
 
-1.3. Betten
-–
-Martisberg
-2'650'466/1'137'146),
-
-Domo
-
-(2'648'386/1'136'422
-
-(2'649'159/1'136'466
-
-bis
-bis
-
-2.
-
-Binn: Forststrasse Imfeld – Grossi Twära,
-
+922.110
+1.3
+2
 3.
-
-Binn: Forststrasse Binn – Aebnimatt,
-
 4.
-
-Blatten (Lötschen): Ausfahrt Weissenried (2'628'281/1'140'907) Staffel Tellialp,
-Ernen:
-Gemeindestrasse
-Mühlebach
-–
-Chäserstatt
-(2'655'640/1'140'340 bis 2'656'496/1'139'885),
-Ernen: Forststrasse Ernen – Frid (2'654'515/1'138'900 bis
-2'655'100/1'138'200),
-
 5.
 6.
 7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
 
+18.
+19.
+20.
+21.
+
+34
+
+Betten – Martisberg (2'649'159/1'136'466 bis
+2'650'466/1'137'146),
+Binn: Forststrasse Imfeld – Grossi Twära,
+Binn: Forststrasse Binn – Aebnimatt,
+Blatten (Lötschen): Ausfahrt Weissenried (2'628'281/1'140'907) –
+Staffel Tellialp,
+Ernen: Gemeindestrasse Mühlebach – Chäserstatt
+(2'655'640/1'140'340 bis 2'656'496/1'139'885),
+Ernen: Forststrasse Ernen – Frid (2'654'515/1'138'900 bis
+2'655'100/1'138'200),
 Ernen; Forststrasse Ernen – Rappental (2'654'515/1'138'900 bis
 2'656'295/1'138'490),
-
-8.
-
 Ernen: Forststrasse Cholegga – Ried (2'653'985/1'137'465 bis
 2'655'347/1'137'582),
-
-9.
-
-Ernen:
-Landwirtschaftstrasse
-Wasen
+Ernen: Landwirtschaftstrasse Wasen – Binnachra
 (2'653'215/1'137'395 bis 2'652'590/1'136'900),
-
-–
-
-Binnachra
-
-1
-
-922.110-A5
-10. Ernen:
-Gemeindestrasse
-Rufibord
+Ernen: Gemeindestrasse Rufibord – Bättelbach
 (2'656'870/1'141'505 bis 2'657'620/1'142'547),
-
-–
-
-Bättelbach
-
-11. Ernen: Landwirtschaftstrasse Lätzes Üsserbi
+Ernen: Landwirtschaftstrasse Lätzes Üsserbi – Biine
 (2'654'814/1'136'739 bis 2'655'202/1'136'568),
-12. Ernen: Landwirtschaftstrasse Lätzes Üsserbi
+Ernen: Landwirtschaftstrasse Lätzes Üsserbi – Bodme
 (2'654'814/1'136'739 bis 2'654'555/1'136'525),
-13. Grächen: Forststrasse Rinderwald,
-14. Grengiols:
-Forststrasse
-Hofstatt
-–
+Grächen: Forststrasse Rinderwald,
+Grengiols: Forststrasse Hofstatt – Hittentwärra
 (2'651'950/1'136'020 bis 2'652'374/1'134'515),
-
-–
-–
-
-Biine
-Bodme
-
-Hittentwärra
-
-15. Grengiols:
-Flurstrasse,
-Hofstatt
-–
+Grengiols: Flurstrasse, Hofstatt – Hockmatta
 (2'651'950/1'136'020 bis 2'653'510/1'136'720),
-
-Hockmatta
-
-16. Grengiols:
-Forst-/Flurstrasse
-Heilig
-Kreuz
+Grengiols: Forst-/Flurstrasse Heilig Kreuz – Aschpi
 (2'656'540/1'132'450 bis 2'655'725/1'132'710),
-
-–
-
-Aschpi
-
-17. Inden: Land-/Forststrasse Gstei – Glü,
-18. Inden: Land-/Forststrasse Larschi – Alpe Larschi,
-19. Leukerbad: Für die Benutzung der mit einem Fahrverbot versehenen Strassen ist die Bewilligung bei der Gemeindepolizei von
+Leukerbad: Für die Benutzung der mit einem Fahrverbot versehenen Strassen ist die Bewilligung bei der Gemeindepolizei von
 Leukerbad einzuholen,
-20. Mörel-Filet: Forststrasse Tunetsch,
-21. Oberems: Forststrasse Richtung Raftalp und Griebelalp nur mit
+Mörel-Filet: Forststrasse Tunetsch,
+Oberems: Forststrasse Richtung Raftalp und Griebelalp nur mit
 Bewilligung der Gemeinde,
-22. Täsch: die Strasse auf die Täschalp,
-23. Termen: Forststrasse von der Nationalstrasse N9 bis Z’Gartu (P.
+Täsch: die Strasse auf die Täschalp,
+Termen: Forststrasse von der Nationalstrasse N9 bis Z’Gartu (P.
 1400) mit Bewilligung der Gemeinde.
 
+922.110
 Art. A5-2
 
 Verbotene Strassen
 
-1 Unter Vorbehalt des Wildtransports nach den Artikeln 35 und 36 des vor-
+Unter Vorbehalt des Wildtransports nach den Artikeln 32 und 33 des vorliegenden Beschlusses ist die Benutzung der in der folgenden Tabelle aufgeführten Strassen verboten:
+1
 
-liegenden Beschlusses ist die Benutzung der in der folgenden Tabelle aufgeführten Strassen verboten:
-Anniviers,
-Ayer
+Gemeinde(n)
+
+Strasse(n)
+
+Anniviers, Ayer
 
 Forststrasse Morasses: vom Dorf Mottec bis Biolec
 
-Anniviers,
-Ayer
+Anniviers, Ayer
 
-Strasse von Nava, von der Kantonsstrasse Ayer St.Luc
-bis zum Stall Tsahélet (P. 2523)
+Strasse von Nava, von der Kantonsstrasse Ayer
+St.Luc bis zum Stall Tsahélet (P. 2523)
 
-Anniviers,
-Ayer
+Anniviers, Ayer
 
 Strasse von Petit-Mountet: von der Brücke Arpitetta
 (Höhenlinie 1900m) bis zur Hütte Petit Mountet
 
-2
+Anniviers, Ayer
 
-922.110-A5
-Anniviers,
-Ayer
+Strasse Singline, von der Brücke Singline bis zum
+Bergrestaurant Sorebois
 
-Strasse Singline, von der Brücke Singline bis zum Bergrestaurant Sorebois
+Anniviers, Chandolin Strasse Step, vom Ort "Sempelet" bis zur interkommunalen Kläranlage
+Anniviers, Chandolin Strasse Gozan, von der Talstation des Sesselliftes
+Chandolin/Le Tsapé bis zu Verzweigung mit der
+Strasse Tignousa
+Anniviers, Chandolin Strasse Ponchet, von der Verzweigung mit der
+Alpstrasse bis zum Wildbeobachtungsposten (abwärts von P. 2057) bis zum Ort "Ponchet"
+Anniviers, Grimentz
 
-Anniviers,
-Chandolin
+Strasse von Avoin/Les Tzougdires, ab Avoin (P.
+1948) bis Tsougdires (P. 2098)
 
-Strasse Step, vom Ort "Sempelet" bis zur interkommunalen Kläranlage
+Anniviers, St-Jean
 
-Anniviers,
-Chandolin
+Strasse Tracui d’en Bas/Orzival, an der Gemeindegrenze Anniviers (2'608'354/1'119'179, P. 2052) bis
+Orzival (P. 2097)
 
-Strasse Gozan, von der Talstation des Sesselliftes
-Chandolin/Le Tsapé bis zu Verzweigung mit der Strasse
-Tignousa
+Anniviers, St Luc
 
-Anniviers,
-Chandolin
-
-Strasse Ponchet, von der Verzweigung mit der Alpstrasse bis zum Wildbeobachtungsposten (abwärts von
-P. 2057) bis zum Ort "Ponchet"
-
-Anniviers,
-Grimentz
-
-Strasse von Avoin/Les Tzougdires, ab Avoin (P. 1948)
-bis Tsougdires (P. 2098)
-
-Anniviers,
-St-Jean
-
-Strasse Tracui d’en Bas/Orzival, an der Gemeindegrenze Anniviers (2'608'354/1'119'179, P. 2052) bis Orzival
-(P. 2097)
-
-Anniviers,
-St Luc
-
-die Forststrasse vom Orte genannt "Le Prilett" zur Alpe
-Gilloux
+die Forststrasse vom Orte genannt "Le Prilett" zur
+Alpe Gilloux
 
 Bellwald
 
-Forststrasse
-Richinen
+Forststrasse Richinen (2'655'565/1'142'568 bis
 2'656'089/1'143'685)
 
 Bettmeralp
 
-Goppisberg (2'647'085/1'136'266)
+Goppisberg (2'647'085/1'136'266) – Guferstrasse
 (2'648'001/1'137'317)
 
 Binn
 
-Alle anderen als die im Art. A5-1 dieses Anhanges aufgeführten mit einem Fahrverbot versehenen Alp-, Flurund Forststrassen
+Alle anderen als die im Art. A5-1 dieses Anhanges
+aufgeführten mit einem Fahrverbot versehenen Alp-,
+Flur- und Forststrassen
 
-Blatten,
-Lötschen
+Blatten, Lötschen
 
 Forststrasse Steinschlag
+35
 
-Blatten,
-Lötschen
+922.110
+Gemeinde(n)
+
+Strasse(n)
+
+Blatten, Lötschen
 
 Forststrasse Firt
 
-Blatten,
-Lötschen
+Blatten, Lötschen
 
-alle Alp-, Flur, und Forststrassen mit einem allgemeinen
-Fahrverbot
+alle Alp-, Flur, und Forststrassen mit einem allgemeinen Fahrverbot
 
 Evionnaz
 
-Gemeindestrasse Orto (zwischen 2'564'948/1'113'328
-und 2'564'465/1'112'897)
+Gemeindestrasse Orto (zwischen
+2'564'948/1'113'328 und 2'564'465/1'112'897)
 
 Fully
 
-alle mit einem allgemeinen Fahrverbot versehenen Gemeinde-, Flur- und Forststrassen
+alle mit einem allgemeinen Fahrverbot versehenen
+Gemeinde-, Flur- und Forststrassen
 
 Goms
 
-Alle mit einem Fahrverbot versehenen Gemeinde-, Flurund Forststrassen
+Alle mit einem Fahrverbot versehenen Gemeinde-,
+Flur- und Forststrassen
 
-(2'655'565/1'142'568
-–
-
-bis
-
-Guferstrasse
-
-3
-
-922.110-A5
 Grächen
 
-Forststrasse Hohtschuggo, ab Restaurant Jägerstube,
-ausser Wildtransport mit Bewilligung der Gemeinde
+Forststrasse Hohtschuggo, ab Restaurant Jägerstube, ausser Wildtransport mit Bewilligung der
+Gemeinde
 
 Grächen
 
@@ -2643,8 +2335,8 @@ Wildtransport mit Bewilligung der Gemeinde
 
 Grächen
 
-Flurstrasse "Zum See - Ritti" ab "Zum See" – Dirri-Ritti,
-ausser Wildtransport mit Bewilligung der Gemeinde
+Flurstrasse "Zum See - Ritti" ab "Zum See" – DirriRitti, ausser Wildtransport mit Bewilligung der
+Gemeinde
 
 Grächen
 
@@ -2653,29 +2345,31 @@ mit Bewilligung der Gemeinde
 
 Grächen
 
-Flurweg Bina-Hohtschuggo, ab Binna-Titter-Chummulti,
-ausser Wildtransport mit Bewilligung der Gemeinde
+Flurweg Bina-Hohtschuggo, ab Binna-Titter-Chummulti, ausser Wildtransport mit Bewilligung der
+Gemeinde
 
 Grächen
 
-Flurweg Taa, ab Depot "Ruppen" Ritti-Taa, ausser Wildtransport mit Bewilligung der Gemeinde
+Flurweg Taa, ab Depot "Ruppen" Ritti-Taa, ausser
+Wildtransport mit Bewilligung der Gemeinde
 
 Grengiols
 
+Forst-/Flurstrasse Hittentwärra – Furgerschäller
+(2'652'374/1'134'515 bis 2'653'345/1'133'280)
+
+Grengiols
+
+Forststrasse Holzicheer – Firsitte
+(2'652'460/1'135'705 bis 2'653'700/1'135'560)
+
+Grengiols
+
+Flurstrasse Aschpi – Furgerschäller
+(2'655'725/1'132'710 bis 2'653'345/1'133'280)
+
 Hérémence
 
-Forst-/Flurstrasse
-Hittentwärra
-–
-Furgerschäller
-(2'652'374/1'134'515 bis 2'653'345/1'133'280)
-Forststrasse Holzicheer – Firsitte (2'652'460/1'135'705
-bis 2'653'700/1'135'560)
-Flurstrasse
-Aschpi
-–
-Furgerschäller
-(2'655'725/1'132'710 bis 2'653'345/1'133'280)
 Forststrasse Riod (2'595'779/1'112'959)
 
 Hérémence
@@ -2685,6 +2379,13 @@ Forststrasse Grands-Plans (2'598'119/1'112'609)
 Isérables
 
 alle Forststrassen nach den Barrieren
+
+36
+
+922.110
+Gemeinde(n)
+
+Strasse(n)
 
 Mollens
 
@@ -2717,18 +2418,13 @@ auf allen Forststrassen ab den Barrieren
 
 Obergoms
 
-Alle mit einem Fahrverbot versehenen Gemeinde-, Flurund Forststrassen
+Alle mit einem Fahrverbot versehenen Gemeinde-,
+Flur- und Forststrassen
 
 Randa
 
 Forststrasse Bodi
 
-Grengiols
-Grengiols
-
-4
-
-922.110-A5
 Randa
 
 Strasse Eie – Kieswerk
@@ -2743,8 +2439,7 @@ Strasse Randa – Unners Lerch
 
 Riddes
 
-Alpstrasse Chassoure ab Marteau aux Plans (zwischen
-2'585'264/1'108'941 und 2'586'438/1'106'971)
+Alpstrasse Chassoure ab Marteau aux Plans (zwischen 2'585'264/1'108'941 und 2'586'438/1'106'971)
 
 Ried-Brig
 
@@ -2761,7 +2456,8 @@ Forststrasse die vom Rothwald Richtung Santantoniwald führt
 
 Ried-Brig
 
-Strasse von der Rosswaldstrasse Richtung StückieggaEist
+Strasse von der Rosswaldstrasse Richtung
+Stückiegga-Eist
 
 Riederalp
 
@@ -2773,19 +2469,30 @@ Strasse Goppisberg-Riederalp
 
 Saas-Almagell
 
-Strasse Staudamm Mattmark – Schwarzbergalp – Distelalp
+Strasse Staudamm Mattmark – Schwarzbergalp –
+Distelalp
 
 Sierre
 
-alle mit einem allgemeinen Fahrverbot versehenen Gemeinde-, Flur- und Forststrassen
+alle mit einem allgemeinen Fahrverbot versehenen
+Gemeinde-, Flur- und Forststrassen
+
+37
+
+922.110
+Gemeinde(n)
+
+Strasse(n)
 
 Simplon-Dorf
 
-Forststrasse, welche Üssers Täl mit Walderubärg verbindet (Panoramastrasse)
+Forststrasse, welche Üssers Täl mit Walderubärg
+verbindet (Panoramastrasse)
 
 Simplon-Dorf
 
-Forststrasse Chastelberg: offen bis Bachquerung Walibach "Homatta"
+Forststrasse Chastelberg: offen bis Bachquerung
+Walibach "Homatta"
 
 Simplon-Dorf
 
@@ -2795,13 +2502,11 @@ Simplon-Dorf
 
 Flurstrasse Heji: offen bis Ausgangspunkt "Heji"
 
-Sion,
-les Agettes
+Sion, les Agettes
 
-Routes des Combes
+Route des Combes
 
-Sion,
-les Agettes
+Sion, les Agettes
 
 Route du Goully
 
@@ -2816,20 +2521,19 @@ Strasse Liechtbielzug ab Grillplatz bis Holzumschlagplatz
 Stalden
 
 Strasse Obere Riedjiwald ab Ende geteerter Strasse
-
-5
-
-922.110-A5
 nach dem Weiler Riedji
+
 Staldenried
 
 Zufahrtsstrasse nach Gspon ab Territorium Stalden
-(2'635'665/1'120'432) bis Finilu (2'636'929/1'117'279)
+(2'635'665/1'120'432) bis Finilu
+(2'636'929/1'117'279)
 
 Staldenried
 
-Zufahrtsstrasse Klebodo ab dem Wendeplatz zum Trigi
-(zwischen 2'636'930/1'117'280 und 2'635'560/1'118'020)
+Zufahrtsstrasse Klebodo ab dem Wendeplatz zum
+Trigi (zwischen 2'636'930/1'117'280 und
+2'635'560/1'118'020)
 
 St. Niklaus
 
@@ -2842,8 +2546,8 @@ Strasse Rosswald – Stafelalpe
 
 Trient
 
-Forststrasse Preise (zwischen 2'562'490/1'099'184 und
-2'563'470/1'099'690)
+Forststrasse Preise (zwischen 2'562'490/1'099'184
+und 2'563'470/1'099'690)
 
 Vex
 
@@ -2851,25 +2555,77 @@ Chemin des Moulins (während der Traubenlese)
 
 Visperterminen
 
+von Giw ins Nanztal sind folgende Strassenabschnitte verboten: Mättwe – Alte Stafel, Bististafel – Gross
+Läger, Bistimatte – Hermettje – zer Altu Chilchu. Für
+den Zugang ins Nanztal ist eine Gemeindebewilligung erforderlich.
+
 Wiler
 
-von Giw ins Nanztal sind folgende Strassenabschnitte
-verboten:
-1.
-Mättwe – Alte Stafel,
-2.
-Bististafel – Gross Läger,
-3.
-Bistimatte – Hermettje – zer Altu Chilchu
-Für den Zugang ins Nanztal ist eine Gemeindebewilligung erforderlich.
 Forststrasse Bannwald
 
 Wiler
 
 Forststrasse Obrä Wald
 
+38
+
+922.110
+Gemeinde(n)
+
+Strasse(n)
+
 Zermatt
 
 alle Strassen ab Fahrverbotstafeln Spiss
 
-6
+39
+
+922.110
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+18.06.2025
+06.08.2025
+
+40
+
+Inkrafttreten
+01.07.2025
+01.07.2025
+
+Element
+Erlass
+Art. 18 Abs. 5, c)
+
+Änderung
+Erstfassung
+geändert
+
+Quelle Publikation
+RO/AGS 2025-067
+RO/AGS 2025-077
+
+922.110
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+Art. 18 Abs. 5, c)
+
+Beschluss
+18.06.2025
+06.08.2025
+
+Inkrafttreten
+01.07.2025
+01.07.2025
+
+Änderung
+Erstfassung
+geändert
+
+Quelle Publikation
+RO/AGS 2025-067
+RO/AGS 2025-077
+
+41
