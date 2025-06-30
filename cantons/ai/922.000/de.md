@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.000"
 title: "Jagdgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/922.000/versions/1664/show_as_json"
+version: "2025-07-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/922.000/versions/2351/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/913"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jagdgesetz \*
 
 (JaG)
 
-vom 30.04.1989 (Stand 01.01.2011)
+vom 30.04.1989 (Stand 01.07.2025)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
@@ -36,6 +36,25 @@ beschliesst:
 <sup>1</sup> Der Grosse Rat erlässt die zum Vollzug der Bundesgesetzgebung und dieses Gesetzes notwendigen Vorschriften und regelt die Zuständigkeit der Behörden und Amtsstellen.
 
 <sup>2</sup> Die Standeskommission ist ermächtigt, mit anderen Kantonen Vereinbarungen über das Jagdwesen abzuschliessen.
+
+###### Art. 3<sup>bis</sup> \* Wildruhegebiete
+
+<sup>1</sup> Wildruhegebiete sind geschützte Lebensräume von besonderer wildtierökologischer Bedeutung. Sie dienen:
+
+- a) dem Schutz von wildlebenden Säugetieren und Vögeln vor Störung;
+- b) der Reduktion von Wildschäden.
+
+<sup>2</sup> Die Wildruhegebiete umfassen die folgenden Gebiete:
+
+- a) Chalberer;
+- b) Marwees;
+- c) Brugger Wald.
+
+Die Festlegung der Grenzen der Gebiete obliegt dem Grossen Rat.
+
+<sup>3</sup> Für die Wildruhegebiete werden Ruhezeiten festgelegt, während denen grundsätzlich ein Wege- und Routengebot, ein Jagdverbot sowie eine Leinenpflicht für Hunde gelten.
+
+<sup>4</sup> Der Grosse Rat regelt den allgemeinen Betrieb in den Wildruhegebieten und kann Ausnahmen von den Geboten und Verboten vorsehen.
 
 ###### Art. 4 Finanzielle Leistungen
 
@@ -79,6 +98,7 @@ cGS -
 | 25.04.2004 | 25.04.2004 | Art. 6 Abs. 2 | geändert | - |
 | 25.04.2004 | 25.04.2004 | Art. 7 | geändert | - |
 | 26.04.2009 | 01.01.2011 | Art. 6 Abs. 1 | geändert | - |
+| 28.04.2024 | 01.07.2025 | Art. 3<sup>bis</sup> | eingefügt | 2025-10 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -87,6 +107,7 @@ cGS -
 | Erlass | 30.04.1989 | 30.04.1989 | Erstfassung | - |
 | Erlasstitel | 25.04.2004 | 25.04.2004 | geändert | - |
 | Ingress | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 3<sup>bis</sup> | 28.04.2024 | 01.07.2025 | eingefügt | 2025-10 |
 | Art. 6 Abs. 1 | 26.04.2009 | 01.01.2011 | geändert | - |
 | Art. 6 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 7 | 25.04.2004 | 25.04.2004 | geändert | - |
