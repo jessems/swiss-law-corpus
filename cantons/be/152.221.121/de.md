@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253369/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Gesundheits-, Sozial- und
 Integrationsdirektion (Organisationsverordnung GSI, OrV GSI)
-vom 30.06.2021 (Stand 01.01.2025)
+vom 30.06.2021 (Stand 01.07.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, 25 Absatz 2a, 25a Absatz 2 und 50 Absatz 1
@@ -92,17 +92,15 @@ a–b *
 …
 c
 Kantonale Kommission für den schulärztlichen Dienst,
-d
-Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen,
+d* …
 e
 Kommission für Sozial-, Existenzsicherungs- und Familienpolitik,
-f * Gesundheitskommission,
+f* …
 g
 Kantonale Kommission für die Integration der ausländischen Bevölkerung,
 h
 Beirat für medizinische Innovationen,
-i * Kommission Psychiatrie.
-k* …
+i–k * …
 2
 Der Regierungsrat und die Direktion können nichtständige beratende Kommissionen einsetzen.
 3
@@ -712,6 +710,9 @@ Beschluss
 23.11.2022
 23.11.2022
 15.11.2023
+13.11.2024
+13.11.2024
+13.11.2024
 20.11.2024
 20.11.2024
 
@@ -745,6 +746,9 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2024
+01.07.2025
+01.07.2025
+01.07.2025
 01.01.2025
 01.01.2025
 
@@ -778,6 +782,9 @@ Art. 4 Abs. 1, a
 Art. 4 Abs. 1, i
 Art. 4 Abs. 1, k
 Art. 8 Abs. 1, b
+Art. 4 Abs. 1, d
+Art. 4 Abs. 1, f
+Art. 4 Abs. 1, i
 Art. 9 Abs. 2, r
 Art. 9 Abs. 2, s
 
@@ -811,6 +818,9 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 
@@ -844,6 +854,9 @@ BAG-Fundstelle
 22-105
 22-105
 23-075
+24-060
+24-060
+24-060
 24-059
 24-059
 
@@ -859,7 +872,10 @@ Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 4 Abs. 1, a
 Art. 4 Abs. 1, b
+Art. 4 Abs. 1, d
 Art. 4 Abs. 1, f
+Art. 4 Abs. 1, f
+Art. 4 Abs. 1, i
 Art. 4 Abs. 1, i
 Art. 4 Abs. 1, k
 Art. 5 Abs. 3
@@ -892,8 +908,11 @@ Beschluss
 06.04.2022
 23.11.2022
 06.04.2022
+13.11.2024
 17.11.2021
+13.11.2024
 23.11.2022
+13.11.2024
 23.11.2022
 06.04.2022
 06.04.2022
@@ -925,8 +944,11 @@ Inkrafttreten
 01.05.2022
 01.01.2023
 01.05.2022
+01.07.2025
 01.01.2022
+01.07.2025
 01.01.2023
+01.07.2025
 01.01.2023
 01.05.2022
 01.05.2022
@@ -958,8 +980,11 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
+aufgehoben
 geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -991,8 +1016,11 @@ BAG-Fundstelle
 22-037
 22-105
 22-037
+24-060
 21-107
+24-060
 22-105
+24-060
 22-105
 22-037
 22-037
