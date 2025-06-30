@@ -3,176 +3,81 @@ jurisdiction: "AR"
 number: "625.31"
 title: "Verordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192517/de"
+version: "2025-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/625.31/versions/1568/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2425"
-format: "pdf"
+format: "lexwork"
 ---
 
 625.31
 
-Verordnung
-zum Bundesgesetz über die
-Wehrpflichtersatzabgabe
-vom 6. April 2004 (Stand 1. Januar 2021)
+Verordnung<br>zum Bundesgesetz über die Wehrpflichtersatzabgabe
+
+vom 06.04.2004 (Stand 01.07.2025)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 22 Abs. 4 des Bundesgesetzes vom 12. Juni 1959 über die
-Wehrpflichtersatzabgabe1) und Art. 87 Abs. 3 der Verfassung des Kantons
-Appenzell A.Rh.2), *
+
+gestützt auf Art. 22 Abs. 4 des Bundesgesetzes vom 12. Juni 1959 über die Wehrpflichtersatzabgabe[^1] und Art. 87 Abs. 3 der Verfassung des Kantons Appenzell A.Rh.[^2], \*
+
 verordnet:
-Art. 1
 
-Kantonale Behörde für die Wehrpflichtersatzabgabe
+###### Art. 1 Kantonale Behörde für die Wehrpflichtersatzabgabe
 
-1
+<sup>1</sup> Zuständig für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe ist das Amt für Militär und Bevölkerungsschutz. \*
 
-Zuständig für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe ist das Amt für Militär und Bevölkerungsschutz. *
-Art. 2 *
+###### Art. 2 \* …
 
-…
+###### Art. 3 Kantonale Steuerverwaltung
 
-Art. 3
+<sup>1</sup> Die kantonale Steuerverwaltung übermittelt dem Amt für Militär und Bevölkerungsschutz die zweckdienlichen Mitteilungen, erteilt die benötigten Auskünfte und gewährt Einsicht in die Akten[^3].
 
-Kantonale Steuerverwaltung
+###### Art. 4 Rekurskommission[^4]
 
-1
+<sup>1</sup> Als Rekurskommission wird das Obergericht eingesetzt. \*
 
-Die kantonale Steuerverwaltung übermittelt dem Amt für Militär und Bevölkerungsschutz die zweckdienlichen Mitteilungen, erteilt die benötigten Auskünfte und gewährt Einsicht in die Akten3).
-Art. 4
-1
+###### Art. 4a \* …
 
-Rekurskommission4)
+###### Art. 4b \* Strafverfolgung
 
-Als Rekurskommission wird das Obergericht eingesetzt. *
+<sup>1</sup> Erachtet das Amt für Militär und Bevölkerungsschutz die Voraussetzungen für eine Strafverfolgung für gegeben, überweist es die Akten an die Staatsanwaltschaft.
 
-Art. 4a–5 * …
-1)
+###### Art. 5 \* …
 
-WPEG (SR 661)
-bGS 111.1
-3)
-Art. 24 Abs. 2 WPEG (SR 661)
-4)
-Art. 22 Abs. 3 WPEG (SR 661)
-* vgl. Änderungstabelle am Schluss des Erlasses
+###### Art. 6 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt am 6. April 2004 in Kraft.
+
 Lf. Nr. / Abl. 864
-2)
 
-1
+# Änderungstabelle - Nach Beschluss
 
-625.31
-Art. 6
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 06.04.2004 | 06.04.2004 | Erlass | Erstfassung | 864 |
+| 07.05.2013 | 01.06.2013 | Art. 4 Abs. 1 | geändert | 1252 / 2013, S. 554 |
+| 07.05.2013 | 01.06.2013 | Art. 5 | aufgehoben | 1252 / 2013, S. 554 |
+| 07.01.2014 | 01.01.2014 | Art. 4a | eingefügt | 1265 / 2014, S. 6 |
+| 24.11.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 1293 / 2015, S. 1348 |
+| 24.11.2015 | 01.01.2016 | Art. 2 | aufgehoben | 1293 / 2015, S. 1348 |
+| 01.12.2020 | 01.01.2021 | Ingress | geändert | 1411 / 04.12.2020 |
+| 01.12.2020 | 01.01.2021 | Art. 4a | aufgehoben | 1411 / 04.12.2020 |
+| 11.06.2025 | 01.07.2025 | Art. 4b | eingefügt | 1525 / 13.06.2025 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-Ausserrhodische Gesetzessammlung
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 06.04.2004 | 06.04.2004 | Erstfassung | 864 |
+| Ingress | 01.12.2020 | 01.01.2021 | geändert | 1411 / 04.12.2020 |
+| Art. 1 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | 1293 / 2015, S. 1348 |
+| Art. 2 | 24.11.2015 | 01.01.2016 | aufgehoben | 1293 / 2015, S. 1348 |
+| Art. 4 Abs. 1 | 07.05.2013 | 01.06.2013 | geändert | 1252 / 2013, S. 554 |
+| Art. 4a | 07.01.2014 | 01.01.2014 | eingefügt | 1265 / 2014, S. 6 |
+| Art. 4a | 01.12.2020 | 01.01.2021 | aufgehoben | 1411 / 04.12.2020 |
+| Art. 4b | 11.06.2025 | 01.07.2025 | eingefügt | 1525 / 13.06.2025 |
+| Art. 5 | 07.05.2013 | 01.06.2013 | aufgehoben | 1252 / 2013, S. 554 |
 
-Inkrafttreten
-
-Die Verordnung tritt am 6. April 2004 in Kraft.
-
-Ausserrhodische Gesetzessammlung
-
-625.31
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-07.05.2013
-07.05.2013
-07.01.2014
-24.11.2015
-24.11.2015
-01.12.2020
-01.12.2020
-
-Inkrafttreten
-01.06.2013
-01.06.2013
-01.01.2014
-01.01.2016
-01.01.2016
-01.01.2021
-01.01.2021
-
-Element
-Art. 4 Abs. 1
-Art. 5
-Art. 4a
-Art. 1 Abs. 1
-Art. 2
-Ingress
-Art. 4a
-
-Änderung
-geändert
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-
-Lf. Nr. / Abl.
-1252 / 2013, S. 554
-1252 / 2013, S. 554
-1265 / 2014, S. 6
-1293 / 2015, S. 1348
-1293 / 2015, S. 1348
-1411 / 04.12.2020
-1411 / 04.12.2020
-
-3
-
-625.31
-
-Ausserrhodische Gesetzessammlung
-
-Änderungstabelle - Nach Artikel
-Element
-Ingress
-Art. 1 Abs. 1
-Art. 2
-Art. 4 Abs. 1
-Art. 4a
-Art. 4a
-Art. 5
-
-4
-
-Beschluss
-01.12.2020
-24.11.2015
-24.11.2015
-07.05.2013
-07.01.2014
-01.12.2020
-07.05.2013
-
-Inkrafttreten
-01.01.2021
-01.01.2016
-01.01.2016
-01.06.2013
-01.01.2014
-01.01.2021
-01.06.2013
-
-Änderung
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-
-Lf. Nr. / Abl.
-1411 / 04.12.2020
-1293 / 2015, S. 1348
-1293 / 2015, S. 1348
-1252 / 2013, S. 554
-1265 / 2014, S. 6
-1411 / 04.12.2020
-1252 / 2013, S. 554
+[^1]: WPEG (SR 661)
+[^2]: bGS 111.1
+[^3]: Art. 24 Abs. 2 WPEG (SR 661)
+[^4]: Art. 22 Abs. 3 WPEG (SR 661)
