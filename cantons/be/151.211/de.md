@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.211"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/253815/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/259218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23817"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 151.211
 
 Geschäftsordnung des Grossen Rates (GO)
-vom 04.06.2013 (Stand 01.10.2024)
+vom 04.06.2013 (Stand 01.07.2025)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 3 des Gesetzes vom 4. Juni 2013 über den Grossen Rat
@@ -902,17 +902,20 @@ Fraktionsstärke. Fraktionen, die für ein Direktmandat in einer Kommission zu
 klein sind, werden im Verteilverfahren zusammengerechnet.
 3
 
-Ergeben sich während der Legislatur Änderungen in der Fraktionsstärke, werden sie erst bei einer Neu- oder Ersatzwahl oder bei einer Neu- oder Ersatzbestellung wirksam.
-Art. 44 Vertretungsanspruch der Deputation
-1
-Bei der Bestellung der Kommissionen steht der Deputation mindestens ein
-Sitz pro Kommission zu, sofern sie genügend Kandidatinnen und Kandidaten
-vorschlagen kann.
+Änderungen in der Fraktionsstärke während der Legislatur haben keinen Einfluss auf die Sitzverteilung, wie diese zu Beginn der Legislatur berechnet wurde. *
+4
+
+Wird während der Legislatur eine Fraktion aufgehoben oder neu gebildet, erfolgt eine Neuberechnung und Neuzuteilung mit allfälliger neuer Sitzverteilung. *
 
 151.211
 
 18
 
+Art. 44 Vertretungsanspruch der Deputation
+1
+Bei der Bestellung der Kommissionen steht der Deputation mindestens ein
+Sitz pro Kommission zu, sofern sie genügend Kandidatinnen und Kandidaten
+vorschlagen kann.
 Art. 45 Mitgliedschaft
 1
 Ein Ratsmitglied kann höchstens einer Aufsichtskommission und einer Sachbereichskommission oder höchstens zwei Sachbereichskommissionen angehören. Daneben darf es besonderen Kommissionen angehören.
@@ -948,14 +951,14 @@ beiziehen.
 3
 
 Protokolle der Kommissionen zu Erlassen sind ausnahmslos als Wortprotokolle zu erstellen. Wortprotokolle geben die Beratungen vollständig wieder.
-4
-
-Ständige Kommissionen können Wortprotokolle oder erweiterte Beschlussprotokolle erstellen lassen. Ein erweitertes Beschlussprotokoll umfasst mindestens die Namen der An- und Abwesenden, die Anträge, eine Zusammenfassung der Beratungen und die Beschlüsse.
 
 19
 
 151.211
 
+4
+
+Ständige Kommissionen können Wortprotokolle oder erweiterte Beschlussprotokolle erstellen lassen. Ein erweitertes Beschlussprotokoll umfasst mindestens die Namen der An- und Abwesenden, die Anträge, eine Zusammenfassung der Beratungen und die Beschlüsse.
 5
 
 Im Übrigen können Beschlussprotokolle erstellt werden, es sei denn, eine
@@ -985,15 +988,15 @@ Art. 49 Information
 1
 Die Kommissionspräsidentin oder der Kommissionspräsident informiert die
 Öffentlichkeit mündlich oder schriftlich über die Ergebnisse von Kommissionsberatungen von allgemeinem Interesse. Sie oder er darf über Anträge, wichtigste Ansichten, Kommissionsbeschlüsse und das Stimmverhältnis informieren, nicht aber über Stellungnahmen und Stimmverhalten einzelner Kommissionsmitglieder.
-2
-
-Die Kommission kann andere Kommissionsmitglieder mit der Information beauftragen sowie eine rasche Veröffentlichung eines Untersuchungsergebnisses
-vorsehen.
 
 151.211
 
 20
 
+2
+
+Die Kommission kann andere Kommissionsmitglieder mit der Information beauftragen sowie eine rasche Veröffentlichung eines Untersuchungsergebnisses
+vorsehen.
 3
 
 Kommissionsmitglieder dürfen sich in den Fraktionen und im Grossen Rat
@@ -1024,6 +1027,10 @@ Art. 51 Einigungskonferenzen zwischen Aufsichtskommissionen
 1
 Bevor Aufsichtskommissionen dem Grossen Rat unterschiedliche Anträge unterbreiten, versuchen sie, sich in Einigungskonferenzen zu verständigen.
 
+21
+
+151.211
+
 3.5 Deputation
 3.5.1 Deputationsabstimmung
 Art. 52 Anwendungsbereich
@@ -1033,15 +1040,11 @@ Berner Jura oder die französischsprachige Bevölkerung des Wahlkreises BielSeel
 2
 
 a
-
-Sie ist ausgeschlossen bei Beschlüssen in Bezug auf
-Ordnungsanträge,
-
-21
 b
 c
 
-151.211
+Sie ist ausgeschlossen bei Beschlüssen in Bezug auf
+Ordnungsanträge,
 Kompetenzkonflikte,
 Amnestien oder Begnadigungen.
 
@@ -1074,6 +1077,10 @@ Art. 55
 1
 Die Deputation verfügt über ein eigenes Sekretariat.
 
+151.211
+
+22
+
 3.6 Fraktionen
 Art. 56 Organisation
 1
@@ -1082,11 +1089,6 @@ Art. 57 Fraktionen ohne Sitzanspruch
 1
 Fraktionen, die in einer Kommission nicht vertreten sind, können ein Mitglied
 bestimmen, das an den Kommissionssitzungen zu Erlassen und Berichten teilnehmen kann. Dieses Mitglied kann sich äussern, hat aber weder Antragsnoch Stimmrecht. *
-
-151.211
-
-22
-
 Art. 57a *
 Absprache unter den Fraktionen
 1
@@ -1125,6 +1127,10 @@ Rechts- und Ordnungsmässigkeit,
 Zweckmässigkeit und Wirksamkeit,
 Wirtschaftlichkeit.
 
+23
+
+151.211
+
 Art. 61 Organe
 1
 Die Oberaufsicht wird vom Grossen Rat ausgeübt, insbesondere durch die Finanzkommission, die Geschäftsprüfungskommission, die Justizkommission
@@ -1139,11 +1145,6 @@ Kommissionen periodisch über die Geschäfte aus dem Bereich der Aussenbeziehung
 
 Die Kommissionen melden zurück, welche Geschäfte sie als wichtig erachten
 und zu welchen sie informiert oder konsultiert werden möchten.
-
-23
-
-151.211
-
 3
 
 Die zuständige Stelle informiert über den Stand des Verfahrens und nimmt inhaltliche Vorschläge der Kommissionen entgegen.
@@ -1166,6 +1167,11 @@ erhalten.
 Sie fassen ihre Beschlüsse grundsätzlich in Abwesenheit des Mitglieds des
 Regierungsrates. Sie können Ausnahmen beschliessen, insbesondere für die
 Beratung von Erlassen.
+
+151.211
+
+24
+
 4
 
 Die Mitglieder des Regierungsrates können sich im Einvernehmen mit der
@@ -1182,10 +1188,6 @@ Art. 65 Teilnahme der Staatsschreiberin oder des Staatsschreibers
 1
 Ohne anderslautenden Beschluss des Regierungsrates vertritt die Staatsschreiberin oder der Staatsschreiber die Geschäfte der Staatskanzlei.
 
-151.211
-
-24
-
 6 Vorträge
 Art. 66 Grundsatz
 1
@@ -1199,30 +1201,31 @@ Art. 67 Inhalt
 1
 Der Vortrag zu einem Erlass, internationalen oder interkantonalen Vertrag
 oder einem Grundsatzbeschluss informiert darüber, welche politischen Ziele
-die Vorlage verfolgt und welche Probleme damit gelöst werden sollen. Er kommentiert soweit nötig die einzelnen Bestimmungen.
+die Vorlage verfolgt und welche Probleme damit gelöst werden sollen. *
 2
 
 Zu erläutern sind insbesondere folgende Punkte:
 
-a
-b
-c
+a * Ausgangslage,
+b * Grundzüge des Vorhabens,
+c* …
 d
-e
-
-Ausgangslage und Handlungsbedarf,
-Darstellung des Vorhabens,
-vorgeschlagene oder geprüfte Alternativen,
 rechtliche Aspekte,
-Verhältnis zu den Richtlinien der Regierungspolitik und zu weiteren wichtigen Planungen,
+d1 * einzelne Artikel oder Bestimmungen,
+e * Verhältnis zu den Richtlinien der Regierungspolitik und zu anderen wichtigen Planungen,
 f
 finanzielle Auswirkungen,
 g
 personelle und organisatorische Auswirkungen,
 h
 Auswirkungen auf die Gemeinden,
-i
-Auswirkungen auf die Volkswirtschaft.
+i * Auswirkungen auf die Volkswirtschaft,
+
+25
+
+151.211
+
+k * Ergebnis des allfälligen Vernehmlassungs- oder Konsultationsverfahrens.
 3
 Diese Bestimmungen gelten sinngemäss auch für die Vorträge zu Initiativen,
 Gegenvorschlägen und Volksvorschlägen.
@@ -1231,31 +1234,25 @@ Art. 68 Inhalt bei Ausgabenbeschlüssen
 Der Vortrag zu einem Ausgabenbeschluss informiert über die Ausgabe und
 äussert sich insbesondere
 a
-b
-c
+b*
+c*
 d
-e
 
 zum Vorhaben,
-zur Kreditart,
-zu den möglichen Alternativen,
+…
+zu den möglichen Alternativen und Folgen eines Verzichts,
 zu den massgebenden Rechtsgrundlagen und der Rechtmässigkeit der
 Ausgabe,
+e
 mit einlässlicher Begründung bei gebundenen Ausgaben,
-
-25
-
-151.211
-
-f
-
-zum Verhältnis zu den Richtlinien der Regierungspolitik und zu weiteren
-wichtigen Planungen, insbesondere zum Voranschlag und zum Aufgabenund Finanzplan,
-g
-zu Auswirkungen auf den Kanton und die Gemeinden,
-h
-über allfällig vorgesehene Evaluationen und die damit verbundenen
-Kosten.
+f * zum Verhältnis zu den Richtlinien der Regierungspolitik und zu anderen
+wichtigen Planungen, insbesondere zum Budget und zum Aufgaben- und
+Finanzplan sowie zur gesamtkantonalen Investitionsplanung,
+f1 * zu Auswirkungen auf Finanzen, Organisation, Personal, IT und Raum,
+f2 * zur Art und den Auswirkungen der Investitionen,
+g * zu Auswirkungen auf die Gemeinden,
+g1 * zu Auswirkungen auf Wirtschaft, Umwelt und Gesellschaft.
+h* …
 2
 Bei wichtigen oder grossen Vorhaben erläutert der Vortrag im Detail die zu erwartenden Auswirkungen.
 
@@ -1274,6 +1271,11 @@ bis zum Beschluss der vorberatenden Kommission über die vorläufige Unterstütz
 
 Der Grosse Rat entscheidet, ob er eine parlamentarische Initiative vorläufig
 unterstützt.
+
+151.211
+
+26
+
 Art. 70 Vorberatung durch Kommission
 1
 Die für die Vorberatung der Initiative zuständige Kommission kann den Entwurf vorgängig durch Sachverständige begutachten lassen.
@@ -1291,11 +1293,7 @@ Mitglied der Kommission, wird es von ihr angehört.
 Art. 71 Antragstellung, Beratung im Grossen Rat
 1
 Gleichzeitig mit der Antragstellung an den Grossen Rat zur parlamentarischen Initiative überweist die zuständige Kommission den Antrag dem Regierungsrat zur Stellungnahme.
-
-151.211
 2
-
-26
 
 Der Antrag wird in einem Vortrag erläutert.
 
@@ -1323,6 +1321,11 @@ Die Urheberin oder der Urheber einer Motion kann diese in ein Postulat wandeln.
 5
 
 Eine Diskussion findet statt, wenn eine Motion oder ein Postulat vom Regierungsrat oder aus der Mitte des Grossen Rates bestritten wird.
+
+27
+
+151.211
+
 5a
 
 Eine Diskussion findet auf Verlangen der Urheberin oder des Urhebers zudem statt, wenn trotz Nichtbestreitens eine Motion oder ein Postulat abgelehnt
@@ -1341,11 +1344,6 @@ vorgängig mitzuteilen.
 3
 
 Er kann im Grossen Rat von der Urheberin oder dem Urheber noch kurz begründet werden.
-
-27
-
-151.211
-
 Art. 74 Dringlicherklärung eines parlamentarischen Vorstosses
 1
 Ein parlamentarischer Vorstoss kann für dringlich erklärt werden, wenn er bis
@@ -1371,8 +1369,13 @@ Sie werden durch die Finanz- oder die Justizkommission vorberaten.
 
 Art. 76 Antwortfrist bei Anfragen
 1
-Anfragen sind in derselben Session zu beantworten, wenn sie bis spätestens
-um 16.00 Uhr des ersten Sessionstags eingereicht werden.
+Anfragen werden bis am Donnerstag der ersten Sessionswoche beantwortet,
+wenn sie bis spätestens eine Woche vor Sessionsbeginn (Sonntagabend) eingereicht werden. *
+
+151.211
+
+28
+
 Art. 77 Fristenlauf bei parlamentarischen Vorstössen
 1
 Die Antwortfrist bei parlamentarischen Vorstössen beginnt mit dem letzten
@@ -1387,11 +1390,6 @@ Art. 78 Wortlaut
 1
 Der Wortlaut einer parlamentarischen Initiative oder eines parlamentarischen
 Vorstosses kann nach der Einreichung nicht mehr geändert werden.
-
-151.211
-
-28
-
 Art. 79 Gemeinsame Einreichung
 1
 Wird eine parlamentarische Initiative oder ein parlamentarischer Vorstoss von
@@ -1409,6 +1407,11 @@ Das Büro des Grossen Rates plant die Sessionen, insbesondere die Einteilung in 
 
 Die Gegenstände, die vom Grossen Rat behandelt werden sollen, sind dem
 Büro des Grossen Rates bis zwei Wochen vor Beginn der Session zu unterbreiten.
+
+29
+
+151.211
+
 Art. 81 Änderungen des Sessionsprogramms, gemeinsame Beratung
 1
 Änderungen des Sessionsprogramms sind bis zum Beschluss über das Sessionsprogramm möglich. Danach bedürfen sie der Zustimmung des Grossen
@@ -1434,13 +1437,7 @@ a
 
 parlamentarischen Vorstössen, es sei denn, die Grossratsgesetzgebung
 sehe eine Vorberatung vor,
-
-29
-
-151.211
-
 b
-
 Wahlvorschlägen, es sei denn, die Grossratsgesetzgebung sehe eine
 Vorberatung vor,
 c
@@ -1462,6 +1459,10 @@ Art. 83
 Die Grossratspräsidentin oder der Grossratspräsident beruft den Grossen Rat
 spätestens zehn Tage vor Sessionsbeginn ein und lässt den Mitgliedern des
 Grossen Rates die nötigen Sessionsunterlagen zukommen.
+
+151.211
+
+30
 
 8.3 Anwesenheit der Ratsmitglieder
 Art. 84
@@ -1486,11 +1487,6 @@ Wer sprechen will, meldet sich bei der Grossratspräsidentin oder dem Grossratsp
 
 Wünscht die Grossratspräsidentin oder der Grossratspräsident das Wort,
 bringt sie oder er dies dem Grossen Rat zur Kenntnis. Während ihrer oder seiner Wortmeldung führt ein anderes Mitglied des Präsidiums die Beratung.
-
-151.211
-
-30
-
 4
 
 Grundsätzlich spricht niemand mehr als einmal zur gleichen Sache. Zweimal
@@ -1502,24 +1498,30 @@ Erwiderung zu einem persönlichen Angriff (Abs. 6).
 Die Grossratspräsidentin oder der Grossratspräsident erteilt das Wort in der
 Regel in folgender Reihenfolge:
 a
+b
+c
+d
+e
+f
+g
 
 Berichterstatterin oder Berichterstatter der Kommission als Vertreterin
 oder Vertreter der Meinung der Kommissionsmehrheit,
-b
 Sprecherin oder Sprecher der Kommissionsminderheit,
-c
 allfällige Antragstellerinnen und Antragsteller sowie allfällige Urheberinnen
 oder Urheber einer parlamentarischen Initiative, einer Motion oder eines
 Postulats,
-d
 allfällige Sprecherin oder allfälliger Sprecher der Deputation,
-e
 Sprecherinnen und Sprecher der Fraktionen,
-f
 übrige Ratsmitglieder in der Reihenfolge der Anmeldung,
-g
 Mitglied des Regierungsrates,
+
+31
+
+151.211
+
 h
+
 Berichterstatterin oder Berichterstatter der Kommission und Antragstellerin, Antragsteller, Urheberin oder Urheber einer parlamentarischen Initiative, einer Motion oder eines Postulats.
 6
 Die Reihenfolge wird durchbrochen, wenn ein Ratsmitglied eine kurze Erwiderung zu einem persönlichen Angriff abgeben möchte (persönliche Erklärung).
@@ -1540,22 +1542,15 @@ wobei insbesondere für Eintretens- und Detailberatungen unterschiedliche Beratu
 a
 b
 c
+d
 
 freie Debatte (Kategorie I),
 organisierte Debatte (Kategorie II),
 reduzierte Debatte (Kategorie III),
-
-31
-
-151.211
-
-d
-
 schriftliches Verfahren (Kategorie IV).
+2
 Das Büro des Grossen Rates kann eine andere Beratungsform vorsehen und
 teilt dies dem Rat frühzeitig mit. Es kann auch Redezeiten verlängern oder verkürzen.
-2
-
 3
 
 Jedes Ratsmitglied kann mit Ordnungsantrag die freie Debatte beantragen.
@@ -1569,13 +1564,18 @@ zu.
 Die Berichterstatterin oder der Berichterstatter der Kommission und das Mitglied des Regierungsrates haben sich bei ihren Äusserungen kurz zu fassen.
 3
 
-Im Übrigen beträgt die Redezeit
-
 a
 
+Im Übrigen beträgt die Redezeit
 fünf Minuten für die Sprecherin oder den Sprecher der Fraktionen, die Antragstellerinnen und Antragsteller, Urheberinnen oder Urheber einer parlamentarischen Initiative, einer Motion oder eines Postulats, die allfällige
 Sprecherin oder den allfälligen Sprecher der Deputation,
+
+151.211
+
+32
+
 b
+
 drei Minuten für jene, die sich darauf beschränken, einen bereits gestellten Antrag zu unterstützen, die übrigen Ratsmitglieder und das zweite Votum zum gleichen Gegenstand der Berichterstatterin oder des Berichterstatters der Kommission sowie der Urheberin oder des Urhebers einer
 parlamentarischen Initiative, einer Motion oder eines Postulats.
 4
@@ -1586,11 +1586,11 @@ Bei der organisierten Debatte sind die Gesamtredezeit und die Anzahl der
 Sprechenden beschränkt.
 2
 
+Die organisierte Debatte kann insbesondere durchgeführt werden bei
+
 a
 b
 c
-
-Die organisierte Debatte kann insbesondere durchgeführt werden bei
 
 der Eintretensdebatte,
 der Beratung eines Berichts,
@@ -1600,11 +1600,6 @@ Die Grossratspräsidentin oder der Grossratspräsident teilt die Gesamtredezeit
 angemessen auf die Berichterstatterin oder den Berichterstatter der Kommission, die Antragstellerin oder den Antragsteller, die Urheberin oder den Urheber
 einer parlamentarischen Initiative, einer Motion oder eines Postulats sowie auf
 die Deputation und die Fraktionen und das Mitglied des Regierungsrates auf.
-
-151.211
-
-32
-
 4
 
 Die Fraktionen teilen rechtzeitig mit, wie die ihnen zustehende Redezeit unter
@@ -1627,44 +1622,45 @@ Die Berichterstatterin oder der Berichterstatter der Kommission und das Mitglied
 
 Im Übrigen beträgt die Redezeit zwei Minuten und das Recht zur Wortmeldung steht folgenden Personen zu:
 a
-b
-c
-d
-e
 
 Sprecherin oder Sprecher der Kommissionsminderheit,
+
+33
+
+151.211
+
+b
+
 Antragstellerin, Antragsteller, Urheberin oder Urheber einer parlamentarischen Initiative, einer Motion oder eines Postulats,
 allfällige Sprecherin oder allfälliger Sprecher der Deputation,
 Sprecherinnen und Sprecher der Fraktionen,
 fraktionslose Ratsmitglieder.
+
+c
+d
+e
 
 Art. 90 Schriftliches Verfahren
 1
 Interpellationen und Anfragen unterliegen einem schriftlichen Verfahren.
 2
 
-Interpellationen werden zusammen mit der Antwort den Sessionsunterlagen
-beigelegt und im Tagblatt veröffentlicht.
+Sie werden zusammen mit der Antwort im Internet bei den Sessionsunterlagen veröffentlicht. *
 3
 
-Anfragen werden den Ratsmitgliedern zusammen mit der Antwort verteilt und
-im Tagblatt veröffentlicht.
+…*
 
 8.6 Anträge
 Art. 91 Ordnungsantrag
 1
 Die Ratsmitglieder können jederzeit einen Ordnungsantrag stellen.
 2
-3
 
 Ordnungsanträge sind in der Regel sofort zu behandeln.
 
+3
+
 Sie können sich auf alle Themen beziehen, die das Verfahren oder die Ordnung im Ratssaal betreffen.
-
-33
-
-151.211
-
 4
 
 Wird Schluss der Beratung verlangt und dieser Antrag angenommen, erhalten
@@ -1685,6 +1681,11 @@ Anträge auf Änderung des Wortlauts von Vorlagen sind schriftlich einzureichen.
 
 Anträge zu Verfassungs- und Gesetzesartikeln, die nicht im Entwurf für die
 erste Lesung enthalten sind, müssen in der Regel bei der ersten Lesung gestellt werden.
+
+151.211
+
+34
+
 Art. 93 Rückweisung von Anträgen
 1
 Anträge, die sich nicht direkt auf ein hängiges Geschäft beziehen, werden von
@@ -1706,10 +1707,6 @@ Rat kann beschliessen, das Geschäft abschnittsweise oder in seiner Gesamtheit z
 
 Eintreten ist obligatorisch bei Geschäften, deren Behandlung die Verfassung
 oder ein Gesetz vorschreibt.
-
-151.211
-
-34
 
 8.8 Rückweisung eines Geschäfts, Änderung des Gegenstands,
 Rückkommen
@@ -1734,6 +1731,11 @@ Rückkommen auf bestimmte Artikel, Abschnitte oder Teile eines Geschäfts verlan
 2
 
 Der Rückkommensantrag und ein allfälliger Gegenantrag können kurz begründet werden. Der Grosse Rat beschliesst ohne weitere Diskussion.
+
+35
+
+151.211
+
 3
 
 Wird der Rückkommensantrag angenommen, wird nochmals über den betreffenden Artikel, Abschnitt oder Teil des Geschäfts beraten.
@@ -1749,11 +1751,6 @@ Ein Verzicht auf die zweite Lesung eines Gesetzes ist vor Aufnahme von dessen De
 
 Die zweite Lesung ist trotzdem durchzuführen, wenn der Grosse Rat dies bis
 vor der Schlussabstimmung beschliesst.
-
-35
-
-151.211
-
 Art. 99 Gesamt- und Schlussabstimmung
 1
 Berät der Grosse Rat eine Vorlage in zwei Lesungen, findet nach der ersten
@@ -1783,6 +1780,11 @@ Der Grosse Rat beschliesst umgehend über allfällige Einwände.
 Art. 101 Durchführung
 1
 Über teilbare Abstimmungsfragen ist auf Verlangen getrennt abzustimmen.
+
+151.211
+
+36
+
 2
 
 Liegen zu einem Abstimmungsgegenstand zwei Anträge vor, die sich entweder auf denselben Textteil beziehen oder sich gegenseitig ausschliessen, sind
@@ -1799,11 +1801,6 @@ Art. 102 Eventualabstimmung
 1
 Liegen zum selben Abstimmungsgegenstand mehr als zwei Anträge vor, sind
 diese auszumehren, bis zwei Anträge einander gegenübergestellt werden können.
-
-151.211
-
-36
-
 2
 
 Dabei ist die Abstimmungsreihenfolge der Anträge so auszugestalten, dass
@@ -1831,6 +1828,10 @@ Bei geheimer Beratung erfolgt auch die Abstimmung geheim. Das Abstimmungsergebni
 
 Die Ratsmitglieder stimmen an ihrem Platz.
 
+37
+
+151.211
+
 Art. 104 Stimmabgabe durch Aufstehen
 1
 Bei Stimmabgabe durch Aufstehen steht zunächst auf, wer einem Antrag zustimmt, danach, wer den Antrag ablehnt, und daraufhin, wer sich der Stimme
@@ -1847,10 +1848,6 @@ b
 Die Stimmenzahlen sind in jedem Fall genau zu ermitteln bei
 Gesamt- und Schlussabstimmungen,
 Abstimmungen, für deren Annahme eine qualifizierte Mehrheit der Ratsmitglieder erforderlich ist.
-
-37
-
-151.211
 
 Art. 105 Stimmabgabe durch Namensaufruf
 1
@@ -1877,14 +1874,19 @@ Zirkulationsverfahren bei Krisen *
 Nach Beschluss des Büros des Grossen Rates, über ein Geschäft im Zirkulationsverfahren abzustimmen (Art. 77b GRG), informieren die Parlamentsdienste die Ratsmitglieder darüber und über den Ablauf des Zirkulationsverfahrens.
 2
 
-Die Grossratspräsidentin oder der Grossratspräsident
-
 a
 b
 
+Die Grossratspräsidentin oder der Grossratspräsident
 führt die Abstimmung im Zirkulationsverfahren durch,
 wird von den Parlamentsdiensten unterstützt.
+
+151.211
+
+38
+
 3
+
 Die Abstimmung im Zirkulationsverfahren wird nicht wiederholt, wenn ein
 Ratsmitglied seine Stimme nicht abgeben kann.
 4
@@ -1901,11 +1903,6 @@ als angenommen.
 3
 
 Ist die Zustimmung einer qualifizierten Mehrheit der Ratsmitglieder erforderlich, stimmt die Grossratspräsidentin oder der Grossratspräsident mit.
-
-151.211
-
-38
-
 Art. 107 Feststellung des Abstimmungsergebnisses
 1
 Die Grossratspräsidentin oder der Grossratspräsident gibt das Abstimmungsergebnis bekannt. Es ist im Beschlussprotokoll festzuhalten.
@@ -1933,29 +1930,28 @@ Art. 108a *
 1
 Sitzungen der Ratsorgane erfolgen grundsätzlich mit physischer Präsenz der
 Ratsmitglieder, d.h. mit Anwesenheit am Sitzungsort.
-2
-
-Ausnahmsweise kann eine Sitzung eines Ratsorgans ohne physische Präsenz der Ratsmitglieder, d.h. virtuell, erfolgen, sofern
-a
-b
-c
-d
-e
-
-das Büro des Grossen Rates abschliessend beschliesst, für einen bestimmten Zeitraum virtuelle Sitzungen von Ratsorganen grundsätzlich zuzulassen,
-ein Ratsorgan mit Zustimmung der Mehrheit der Mitglieder für sich eine
-solche Sitzung beschliesst,
-sich Geschäfte für eine virtuelle Beschlussfassung eignen,
-ausschliesslich mit der vom Kanton zur Verfügung gestellten Informatikplattform gearbeitet wird und
-die Sitzungsteilnehmerinnen und Sitzungsteilnehmer gewährleisten, dass
-die Vertraulichkeit und der Datenschutz auch in ihrer sonstigen Umgebung (Räumlichkeiten usw.) gewahrt bleibt.
 
 39
 
 151.211
 
-3
+2
 
+Ausnahmsweise kann eine Sitzung eines Ratsorgans ohne physische Präsenz der Ratsmitglieder, d.h. virtuell, erfolgen, sofern
+a
+
+das Büro des Grossen Rates abschliessend beschliesst, für einen bestimmten Zeitraum virtuelle Sitzungen von Ratsorganen grundsätzlich zuzulassen,
+b
+ein Ratsorgan mit Zustimmung der Mehrheit der Mitglieder für sich eine
+solche Sitzung beschliesst,
+c
+sich Geschäfte für eine virtuelle Beschlussfassung eignen,
+d
+ausschliesslich mit der vom Kanton zur Verfügung gestellten Informatikplattform gearbeitet wird und
+e
+die Sitzungsteilnehmerinnen und Sitzungsteilnehmer gewährleisten, dass
+die Vertraulichkeit und der Datenschutz auch in ihrer sonstigen Umgebung (Räumlichkeiten usw.) gewahrt bleibt.
+3
 Ausnahmsweise kann ein Ratsorgan beschliessen, dass über ein Geschäft
 schriftlich im Zirkulationsverfahren abgestimmt wird, sofern
 a
@@ -1993,6 +1989,11 @@ Art. 110 Weitere Verfahrensbestimmungen
 1
 Die Stimmenzählerinnen und Stimmenzähler teilen für jeden schriftlich durchgeführten Wahlgang die Wahlzettel aus und stellen die Zahl der ausgeteilten
 Wahlzettel fest.
+
+151.211
+
+40
+
 2
 
 Nach dem Einsammeln der Wahlzettel halten die Stimmenzählerinnen und
@@ -2008,11 +2009,6 @@ Art. 111 Petitionen und andere Eingaben an den Grossen Rat
 Die Justizkommission bestätigt den Eingang von Petitionen und Eingaben an
 den Grossen Rat oder leitet diese an die zuständige Behörde weiter, wenn der
 Grosse Rat dafür nicht zuständig ist.
-
-151.211
-
-40
-
 2
 
 Beziehen sich Petitionen auf einen Gegenstand, der im Grossen Rat traktandiert ist, werden sie dem Grossen Rat vor der Beratung des Traktandums zur
@@ -2050,7 +2046,13 @@ a
 
 bei Verfassungsinitiativen, ob er den Stimmberechtigten die Annahme
 oder Ablehnung empfehlen will,
+
+41
+
+151.211
+
 b
+
 bei den übrigen Initiativen, ob er die Initiative annehmen oder sie den
 Stimmberechtigten zur Ablehnung empfehlen will.
 4
@@ -2064,11 +2066,6 @@ spätestens am Ende der Detailberatung gestellt werden.
 
 Wird ein Eventualantrag eingereicht, erfolgt die Detailberatung im Anschluss
 an die Detailberatung des Hauptantrags.
-
-41
-
-151.211
-
 Art. 115 Behördenreferendum
 1
 Der Antrag, eine Vorlage, die der fakultativen Volksabstimmung unterliegt, der
@@ -2096,6 +2093,11 @@ Der Grosse Rat kann zu Vernehmlassungen des Regierungsrates an Bundesbehörden S
 2
 
 Die Stellungnahme kann durch eine Motion oder eine parlamentarische Initiative erfolgen.
+
+151.211
+
+42
+
 3
 
 Die Motion ist dringlich zu behandeln und in derselben Session zu beraten,
@@ -2110,10 +2112,6 @@ den Grossen Rat über die Stellungnahme.
 
 Die Ratsmitglieder werden regelmässig über die Vernehmlassungsverfahren
 des Bundes informiert.
-
-151.211
-
-42
 
 11 Finanzen des Grossen Rates
 11.1 Ausgabenbefugnisse
@@ -2158,6 +2156,10 @@ neue wiederkehrende Ausgaben unter 50 000 Franken,
 gebundene, einmalige Ausgaben unter 200 000 Franken,
 gebundene wiederkehrende Ausgaben unter 100 000 Franken.
 
+43
+
+151.211
+
 11.2 Finanzinstrumente
 Art. 121 Besondere Rechnung des Grossen Rates
 1
@@ -2171,11 +2173,6 @@ zwischen dem Grossen Rat und der Staatskanzlei festgelegt.
 Sofern nachfolgend keine abweichenden Bestimmungen zur Anwendung
 kommen, gilt sinngemäss die Gesetzgebung über die Steuerung von Finanzen
 und Leistungen.
-
-43
-
-151.211
-
 Art. 122 Voranschlag und Jahresrechnung
 1
 Der Grosse Rat beschliesst den Saldo des Voranschlags und genehmigt den
@@ -2211,6 +2208,10 @@ und für jede weitere Sitzung 100 Franken.
 
 Es können höchstens vier Sitzungen pro Tag entschädigt werden.
 
+151.211
+
+44
+
 Art. 125 Jahrespauschale für fraktionslose Ratsmitglieder
 1
 Ratsmitglieder, die keiner Fraktion angehören, erhalten eine zusätzliche
@@ -2222,18 +2223,12 @@ a
 b
 c
 d
+e
 
 die Grossratspräsidentin oder der Grossratspräsident 10 000 Franken,
 die erste Vizepräsidentin oder der erste Vizepräsident 5 000 Franken,
 die zweite Vizepräsidentin oder der zweite Vizepräsident 3 500 Franken,
 die übrigen Mitglieder des Büros 2 500 Franken,
-
-151.211
-
-44
-
-e
-
 die Präsidentinnen und Präsidenten der ständigen Kommissionen 5 000
 Franken,
 f
@@ -2262,6 +2257,11 @@ zwischen Wohn- und Sitzungsort und zurück, für jedes Ratsmitglied zumindest
 
 Eine Mahlzeitenentschädigung wird entrichtet, wenn an einem Tag eine Sitzung vor und eine nach dem Mittag stattfindet. Die Mahlzeitenentschädigung
 beträgt 24 Franken.
+
+45
+
+151.211
+
 4
 
 Die Geschäftsleitung des Büros kann einem Ratsmitglied auf Antrag hin eine
@@ -2274,11 +2274,6 @@ Der Beitrag an die Infrastrukturauslagen beträgt 5 000 Franken pro Jahr.
 Art. 129 Überprüfung der Entschädigungen
 1
 Die Entschädigungen werden einmal pro Legislatur überprüft.
-
-45
-
-151.211
-
 Art. 130 Besondere Entschädigungen
 1
 Für die Teilnahme von Ratsmitgliedern an Veranstaltungen, zu denen sie aufgrund ihrer Funktion eingeladen sind, kann die Geschäftsleitung des Büros des
@@ -2315,15 +2310,15 @@ Grossen Rates beträgt vier Jahre. Sie stimmt mit der Legislatur überein.
 2
 
 Die Anstellung des Personals der Parlamentsdienste erfolgt durch die Generalsekretärin oder den Generalsekretär.
-3
-
-Bei der Anstellung der Kommissionssekretärinnen und Kommissionssekretäre
-sind die Präsidien der ständigen Kommissionen anzuhören.
 
 151.211
 
 46
 
+3
+
+Bei der Anstellung der Kommissionssekretärinnen und Kommissionssekretäre
+sind die Präsidien der ständigen Kommissionen anzuhören.
 4
 
 Die Festlegung der Gehaltsstufen richtet sich nach der Personalgesetzgebung. Zuständig für die Festlegung des Anfangsgehalts und der Gewährung
@@ -2336,11 +2331,9 @@ Art. 133
 1
 Die Staatskanzlei erfüllt für den Grossen Rat, seine Organe und die Parlamentsdienste namentlich folgende Aufgaben:
 a
-b
-
 Mitwirkung bei der Vorbereitung und Abwicklung der Sessionen,
-Protokollierung der Beratungen und der Beschlussfassung des Grossen
-Rates sowie Redaktion des Tagblatts,
+a1 * Betreuung der technischen Infrastruktur im Ratssaal und in den Sitzungszimmern,
+b* …
 c
 Übersetzungsdienste,
 d
@@ -2352,12 +2345,8 @@ Veröffentlichung von Informationen in elektronischer Form, insbesondere
 im Internet,
 g
 Finanz- und Rechnungswesen,
-h
-Informatik,
-i
-Drucksachenwesen,
-k
-Raumverwaltung und Weibeldienste.
+h–i * …
+k * Raumverwaltung, Sicherheit und Weibeldienste.
 2
 Einzelheiten werden in einer Leistungsvereinbarung geregelt.
 3
@@ -2367,26 +2356,24 @@ eine Vorprüfung in Bezug auf mögliche Unvereinbarkeiten vor und stellt dem
 Regierungsrat nötigenfalls Antrag, eine gewählte Person aufzufordern, sich zu
 entscheiden, welche Wahl sie annehmen oder welches Amt sie antreten will.
 
-12.3 Redaktionskommission
-Art. 134 Zusammensetzung und Organisation
-1
-Die Staatsschreiberin oder der Staatsschreiber präsidiert die Redaktionskommission (RedKo). Ihr gehören acht weitere Mitglieder an, aus
-a
-b
 7)
 
-dem Grossen Rat,
-der Staatskanzlei und der Stelle für die begleitende Rechtsetzung,
 BSG 153.011.1
 
 47
 
 151.211
 
-c
+12.3 Redaktionskommission
+Art. 134 Zusammensetzung und Organisation
+1
+Die Staatsschreiberin oder der Staatsschreiber präsidiert die Redaktionskommission (RedKo). Ihr gehören acht weitere Mitglieder an, aus
+a
+dem Grossen Rat,
+b
+der Staatskanzlei und der Stelle für die begleitende Rechtsetzung,
+c * den Gerichtsbehörden oder der Staatsanwaltschaft,
 d
-
-den obersten kantonalen Gerichtsbehörden und
 der Universität.
 2
 Sie kann beiziehen
@@ -2415,13 +2402,21 @@ Der Grosse Rat kann vor oder nach der Schlussabstimmung beschliessen,
 die Vorlage erneut der Redaktionskommission vorzulegen.
 Art. 136 Entschädigung der Mitglieder
 1
-Die Mitglieder der Redaktionskommission erhalten dieselben Sitzungsgelder
-wie Ratsmitglieder.
+Die Mitglieder des Grossen Rates in der Redaktionskommission erhalten Sitzungsgelder nach Artikel 124. *
 
 13 Schlussbestimmungen
 Art. 137 Änderung eines Erlasses
 1
 Das Dekret vom 1. Februar 2011 über die Besondere Rechnung der kantonalen Aufsichtsstelle für Datenschutz (BRDD)8) wird wie folgt geändert:
+
+8)
+
+BSG 620.03
+
+151.211
+
+48
+
 Art. 138 Aufhebung eines Erlasses
 1
 Die Geschäftsordnung für den Grossen Rat vom 9. Mai 1989 (GO) wird aufgehoben (BSG 151.211.1).
@@ -2429,14 +2424,9 @@ Art. 139 Inkrafttreten
 1
 Diese Geschäftsordnung tritt zusammen mit dem Gesetz vom 4. Juni 2013
 über den Grossen Rat (Grossratsgesetz, GRG) in Kraft.
-8)
 
-BSG 620.03
-
-151.211
 Bern, 4. Juni 2013
 
-48
 Im Namen des Grossen Rates
 Der Präsident: Antener
 Der Staatsschreiber: Auer
@@ -2516,11 +2506,23 @@ Inkrafttreten
 02.09.2024
 02.09.2024
 02.09.2024
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
 
 01.10.2024
 01.10.2024
 01.10.2024
 01.10.2024
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
 
 Element
 Erlass
@@ -2559,6 +2561,12 @@ Art. 40 Abs. 4, b
 Art. 57 Abs. 1
 Art. 57a
 Art. 126 Abs. 2
+Art. 43 Abs. 3
+Art. 43 Abs. 4
+Art. 67 Abs. 1
+Art. 67 Abs. 2, a
+Art. 67 Abs. 2, b
+Art. 67 Abs. 2, c
 
 Änderung
 Erstfassung
@@ -2630,15 +2638,156 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 
 24-043
 24-043
 24-043
 24-043
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
 
 151.211
 
 50
+
+Beschluss
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+
+Inkrafttreten
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+
+Element
+Art. 67 Abs. 2, d1
+Art. 67 Abs. 2, e
+Art. 67 Abs. 2, i
+Art. 67 Abs. 2, k
+Art. 68 Abs. 1, b
+Art. 68 Abs. 1, c
+Art. 68 Abs. 1, f
+Art. 68 Abs. 1, f1
+Art. 68 Abs. 1, f2
+Art. 68 Abs. 1, g
+Art. 68 Abs. 1, g1
+Art. 68 Abs. 1, h
+Art. 76 Abs. 1
+Art. 90 Abs. 2
+Art. 90 Abs. 3
+Art. 133 Abs. 1,
+a1
+Art. 133 Abs. 1, b
+Art. 133 Abs. 1, h
+Art. 133 Abs. 1, i
+Art. 133 Abs. 1, k
+Art. 134 Abs. 1, c
+Art. 136 Abs. 1
+
+Änderung
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+
+BAG-Fundstelle
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+
+51
+
+151.211
 
 Änderungstabelle - nach Artikel
 Element
@@ -2667,17 +2816,23 @@ Art. 40 Abs. 4, a,
 Art. 40 Abs. 4, a,
 2.
 Art. 40 Abs. 4, b
+Art. 43 Abs. 3
+Art. 43 Abs. 4
 Art. 57 Abs. 1
 Art. 57a
-Art. 72 Abs. 5a
-Art. 105a
-Art. 105a
-Art. 105a Abs. 2
-Art. 105b
-Art. 105b
-Titel 8.12
-Art. 108a
-Art. 126 Abs. 2
+Art. 67 Abs. 1
+Art. 67 Abs. 2, a
+Art. 67 Abs. 2, b
+Art. 67 Abs. 2, c
+Art. 67 Abs. 2, d1
+Art. 67 Abs. 2, e
+Art. 67 Abs. 2, i
+Art. 67 Abs. 2, k
+Art. 68 Abs. 1, b
+Art. 68 Abs. 1, c
+Art. 68 Abs. 1, f
+Art. 68 Abs. 1, f1
+Art. 68 Abs. 1, f2
 
 Beschluss
 04.06.2013
@@ -2780,9 +2935,116 @@ eingefügt
 24-043
 
 02.09.2024
+02.06.2025
+02.06.2025
 02.09.2024
 02.09.2024
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+
+01.10.2024
+01.07.2025
+01.07.2025
+01.10.2024
+01.10.2024
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+
+24-043
+25-051
+25-051
+24-043
+24-043
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
+
+151.211
+Element
+Art. 68 Abs. 1, g
+Art. 68 Abs. 1, g1
+Art. 68 Abs. 1, h
+Art. 72 Abs. 5a
+Art. 76 Abs. 1
+Art. 90 Abs. 2
+Art. 90 Abs. 3
+Art. 105a
+Art. 105a
+Art. 105a Abs. 2
+Art. 105b
+Art. 105b
+Titel 8.12
+Art. 108a
+Art. 126 Abs. 2
+Art. 133 Abs. 1,
+a1
+Art. 133 Abs. 1, b
+Art. 133 Abs. 1, h
+Art. 133 Abs. 1, i
+Art. 133 Abs. 1, k
+Art. 134 Abs. 1, c
+Art. 136 Abs. 1
+
+52
+Beschluss
+02.06.2025
+02.06.2025
+02.06.2025
 07.03.2022
+02.06.2025
+02.06.2025
+02.06.2025
 29.11.2021
 04.09.2023
 04.09.2023
@@ -2791,11 +3053,16 @@ eingefügt
 29.11.2021
 29.11.2021
 02.09.2024
+02.06.2025
 
-01.10.2024
-01.10.2024
-01.10.2024
+Inkrafttreten
+01.07.2025
+01.07.2025
+01.07.2025
 01.06.2022
+01.07.2025
+01.07.2025
+01.07.2025
 01.06.2022
 01.04.2024
 01.04.2024
@@ -2804,11 +3071,16 @@ eingefügt
 01.06.2022
 01.06.2022
 01.10.2024
+01.07.2025
 
-geändert
+Änderung
 geändert
 eingefügt
+aufgehoben
 eingefügt
+geändert
+geändert
+aufgehoben
 eingefügt
 Titel geändert
 geändert
@@ -2817,11 +3089,16 @@ Titel geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 
-24-043
-24-043
-24-043
+BAG-Fundstelle
+25-051
+25-051
+25-051
 22-026
+25-051
+25-051
+25-051
 22-042
 24-012
 24-012
@@ -2830,3 +3107,32 @@ geändert
 22-042
 22-042
 24-043
+25-051
+
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+02.06.2025
+
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+01.07.2025
+
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+
+25-051
+25-051
+25-051
+25-051
+25-051
+25-051
