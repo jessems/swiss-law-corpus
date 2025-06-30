@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/842"
 title: "Ordinanza del DFI del 25 novembre 2013 sugli additivi ammessi nelle derrate alimentari (Ordinanza sugli additivi, OAdd)"
 short: "OAdd"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/842/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2013-842-20240701-it-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/842/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2013-842-20250701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sugli additivi ammessi nelle derrate alimentari
 
 (Ordinanza sugli additivi, OAdd)
 
-del 25 novembre 2013 (Stato 1° luglio 2024)
+del 25 novembre 2013 (Stato 1° luglio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -902,40 +902,40 @@ Allegato 6
 Allegato 7
 
 [^1]: RS 817.02
-[^2]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
-[^3]: Introdotto del n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
-[^4]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^2]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^3]: Introdotto dalla cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^4]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
 [^5]: RS 817.022.17
-[^6]: Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
-[^7]: Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^6]: Introdotto dalla cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^7]: Introdotto dalla cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
 [^8]: RS 817.022.42
-[^9]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^9]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
 [^10]: RS 817.022.104
-[^11]: Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
-[^12]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
-[^13]: Abrogati dal n. I dell’O del DFI del 16 dic. 2016, con effetto dal 1° mag. 2017 (RU 2017 1465).
-[^14]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
-[^15]: Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
-[^16]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^11]: Introdotto dalla cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^12]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^13]: Abrogati dalla cifra I dell’O del DFI del 16 dic. 2016, con effetto dal 1° mag. 2017 (RU 2017 1465).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^15]: Introdotto dalla cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^16]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
 [^17]: RS 817.022.16
-[^18]: Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^18]: Introdotto dalla cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
 [^19]: RS 817.022.16
-[^20]: Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^20]: Introdotto dalla cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
 [^21]: RS 817.022.16
-[^22]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2365).
-[^23]: Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
-[^24]: Abrogato dal n. I dell’O del DFI del 16 dic. 2016, con effetto dal 1° mag. 2017 (RU 2017 1465).
-[^25]: Introdotto n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
-[^26]: Abrogato dal n. I dell’O del DFI del 16 dic. 2016, con effetto dal 1° mag. 2017 (RU 2017 1465).
-[^27]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2365).
-[^28]: Introdotto n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^22]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2365).
+[^23]: Introdotto dalla cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^24]: Abrogato dalla cifra I dell’O del DFI del 16 dic. 2016, con effetto dal 1° mag. 2017 (RU 2017 1465).
+[^25]: Introdotto dalla cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
+[^26]: Abrogato dalla cifra I dell’O del DFI del 16 dic. 2016, con effetto dal 1° mag. 2017 (RU 2017 1465).
+[^27]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2365).
+[^28]: Introdotto dalla cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1465).
 [^29]: [RU 2007 2977, 20081291,20092047]
-[^30]: Introdotto dal n. I dell’O dell’USAV del 14 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3409).
-[^31]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2365).
-[^32]: Introdotto dal n. I dell’O dell’USAV del 14 feb. 2022, in vigore dal 15 mar. 2022 (RU 2022 124).
-[^33]: Introdotto dal n. I dell’O dell’USAV dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 827).
-[^34]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/248> Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^35]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/248> Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^36]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/248> Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^30]: Introdotto dalla cifra I dell’O dell’USAV del 14 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3409).
+[^31]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2365).
+[^32]: Introdotto dalla cifra I dell’O dell’USAV del 14 feb. 2022, in vigore dal 15 mar. 2022 (RU 2022 124).
+[^33]: Introdotto dalla cifra I dell’O dell’USAV dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 827).
+[^34]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/392 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^35]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/392 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^36]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/392 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^37]: Regolamento (UE) n. 231/2012 della Commissione, del 9 marzo 2012 , che stabilisce le specifiche degli additivi alimentari elencati negli allegati II e III del regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, GU L 83 del 22.3.2012, pag. 1; modificato da ultimo dal regolamento (UE) 2018/1481, GU L 251 del 5.10.2018, pag. 13.
 [^38]: RS 817.022.108
