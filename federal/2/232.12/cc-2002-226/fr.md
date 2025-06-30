@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Loi fédérale du 5 octobre 2001 sur la protection des designs (Loi sur les designs, LDes)"
 short: "LDes"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2002-226-20230701-fr-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2002-226-20250701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection des designs
 
 (Loi sur les designs, LDes)
 
-du 5 octobre 2001 (État le 1<sup>er</sup> juillet 2023)
+du 5 octobre 2001 (État le 1<sup>er</sup> juillet 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -287,7 +287,7 @@ La poursuite de la procédure est exclue en cas d’inobservation des délais:
 - a. impartis pour présenter la requête de poursuite de la procédure;
 - b. impartis pour revendiquer une priorité.
 
-## Section 2 ...
+## Section 2 …
 
 ###### Art. 32[^15]
 
@@ -384,81 +384,122 @@ Même en cas d’acquittement, le tribunal peut ordonner la confiscation ou la d
 
 La poursuite pénale incombe aux cantons.
 
-## Section 5 <br>Intervention de l’Office fédéral de la douane et de la sécurité des frontières[^26]
+## Section 5 Interventions lors de l’introduction d’objets sur le territoire douanier ou de leur acheminement hors de celui‑ci[^26]
 
-###### Art. 46 Dénonciation d’objets suspects[^27]
+###### Art. 46[^27] Dénonciation d’objets suspects
 
-<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer le titulaire d’un *design* déposé lorsqu’il y a lieu de soupçonner que l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie sont imminentes.[^28]
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer le titulaire d’un design déposé lorsqu’il y a lieu de soupçonner que l’introduction sur le territoire douanier d’objets fabriqués illicitement ou l’acheminement de tels objets hors du territoire douanier sont imminents.
 
-<sup>2</sup> Dans ce cas, l’OFDF[^29] est habilité à retenir les objets pendant trois jours ouvrables afin de permettre au titulaire de déposer une demande en vertu de l’art. 47.
+<sup>2</sup> Dans ce cas, il est habilité à retenir les objets pendant trois jours ouvrables afin de permettre au titulaire de déposer une demande au sens de l’art. 47.
 
-###### Art. 47 Demande d’intervention
+###### Art. 47[^28] Demande d’intervention
 
-<sup>1</sup> Lorsque le titulaire d’un design déposé ou le preneur de licence qui a qualité pour agir ont des indices concrets permettant de soupçonner que l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie sont imminentes, ils peuvent demander par écrit à l’OFDF de refuser la mainlevée de ces objets.[^30]
+<sup>1</sup> Lorsque le titulaire d’un design déposé ou le preneur de licence qui a qualité pour agir a des indices concrets que l’introduction sur le territoire douanier d’objets fabriqués illicitement ou l’acheminement de tels objets hors du territoire douanier sont imminents, il peut demander par écrit à l’OFDF de refuser la mainlevée des objets.
 
-<sup>2</sup> Le requérant fournit à l’OFDF toutes les indications dont il dispose et dont celui-ci a besoin pour statuer sur la demande; il lui remet notamment une description précise des objets.
+<sup>2</sup>
 
-<sup>3</sup> L’OFDF statue définitivement. Il peut percevoir une taxe pour couvrir les frais administratifs.
+Le requérant peut par la même occasion demander par écrit que les objets soient détruits:
 
-###### Art. 48 Rétention des objets
+- a. selon la procédure ordinaire (art. 48*c* à 49), ou
+- b. selon la procédure simplifiée (art. 49*a*) s’il s’agit d’un petit envoi.
 
-<sup>1</sup> Lorsque, à la suite d’une demande déposée en vertu de l’art. 47, al. 1, l’OFDF a des raisons fondées de soupçonner l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie, il en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des objets, d’autre part.[^31]
+<sup>3</sup> Dans la demande visée à l’al. 2, il peut exiger que les objets lui soient remis afin qu’il les détruise lui-même.
 
-<sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’OFDF retient les objets en cause durant dix jours ouvrables au plus à compter de la communication prévue à l’al. 1.
+<sup>4</sup> La demande visée à l’al. 2, let. a, ne donne pas lieu à une prolongation des délais prévus à l’art. 48, al. 3 et 4, pour l’obtention de mesures provisionnelles.
 
-<sup>3</sup> Si les circonstances le justifient, l’OFDF peut retenir les objets en cause durant un délai supplémentaire de dix jours ouvrables au plus.
+<sup>5</sup> Le Conseil fédéral détermine ce qu’il faut entendre par petit envoi; ce faisant, il tient compte notamment du nombre d’unités contenues dans un envoi.
 
-###### Art. 48a[^32] Échantillons
+<sup>6</sup> Le requérant fournit à l’OFDF toutes les indications dont il dispose et dont celui-ci a besoin pour statuer sur la demande, notamment une description précise des objets.
 
-<sup>1</sup> Sur demande, l’OFDF est habilité, pendant la durée de la rétention des objets, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les objets retenus.
+<sup>7</sup> L’OFDF statue définitivement sur la demande. Il peut percevoir un émolument pour couvrir les frais administratifs.
 
-<sup>2</sup> Le requérant supporte les frais liés au prélèvement et à l’envoi des échantillons.
+###### Art. 48[^29] Rétention des objets
 
-<sup>3</sup> Une fois l’examen des échantillons effectué, ceux-ci doivent être restitués, pour autant que cela se justifie. Si des échantillons demeurent chez le requérant, ils sont soumis aux dispositions de la législation douanière.
+<sup>1</sup>
 
-###### Art. 48b[^33] Protection des secrets de fabrication ou d’affaires
+Lorsque, à la suite d’une demande d’intervention au sens de l’art. 47, al. 1, l’OFDF a des raisons de soupçonner que les objets destinés à être introduits sur le territoire douanier ou à être acheminés hors de celui-ci ont été fabriqués illicitement, il:
 
-<sup>1</sup> En même temps que la communication visée à l’art. 48, al. 1 l’OFDF informe le déclarant, le possesseur ou le propriétaire des objets de la possibilité, prévue à l’art. 48*a*, al. 1, de remettre des échantillons au requérant ou de le laisser examiner sur place les objets retenus.
+- a. retient les objets, et
+- b. en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des objets, de l’autre.
+
+<sup>2</sup> Si une demande de destruction d’un petit envoi (art. 47, al. 2, let. b) a été déposée avec la demande d’intervention visée à l’art. 47, al. 1, la procédure est régie uniquement par l’art. 49*a*.
+
+<sup>3</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’OFDF retient les objets durant dix jours ouvrables au plus à compter du moment où il l’a informé conformément à l’al. 1, let. b.
+
+<sup>4</sup> Si les circonstances le justifient, il peut prolonger ce délai de dix jours ouvrables au plus.
+
+<sup>5</sup> Lorsqu’il s’agit d’un petit envoi, il peut confier à l’IPI la responsabilité d’informer le requérant conformément à l’al. 1, let. b, et de conduire la suite de la procédure.
+
+###### Art. 48a[^30] Spécimens ou échantillons
+
+<sup>1</sup> Sur demande, l’OFDF est habilité, pendant la durée de la rétention des objets, à remettre ou à envoyer au requérant des spécimens ou des échantillons à des fins d’examen ou à le laisser examiner sur place les objets retenus.
+
+<sup>2</sup> Le requérant supporte les frais liés au prélèvement et à l’envoi des spécimens ou des échantillons.
+
+<sup>3</sup> Une fois l’examen des spécimens ou des échantillons effectué, ceux-ci doivent être restitués, pour autant que cela se justifie. Si des spécimens ou des échantillons demeurent chez le requérant, ils sont soumis aux dispositions de la législation douanière.
+
+###### Art. 48b[^31] Protection des secrets de fabrication ou d’affaires
+
+<sup>1</sup> En même temps que la communication visée à l’art. 48, al. 1, l’OFDF informe le déclarant, le possesseur ou le propriétaire des objets de la possibilité, prévue à l’art. 48*a*, al. 1, de remettre des spécimens ou des échantillons au requérant ou de le laisser examiner sur place les objets retenus.[^32]
 
 <sup>2</sup> Le déclarant, le possesseur ou le propriétaire des objets peut demander d’assister à l’examen afin de protéger ses secrets de fabrication ou d’affaires.
 
-<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des objets, l’OFDF peut refuser la remise d’échantillons.
+<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des objets, l’OFDF peut refuser la remise de spécimens ou d’échantillons.[^33]
 
-###### Art. 48c[^34] Demande de destruction des objets
+###### Art. 48c[^34] Information concernant la demande de destruction des objets[^35]
 
-<sup>1</sup> Lorsqu’il dépose une demande en vertu de l’art. 47, al. 1 le requérant peut demander par écrit à l’OFDF la destruction des objets.
+<sup>1</sup> …[^36]
 
-<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’OFDF en informe le déclarant, le possesseur ou le propriétaire des objets dans le cadre de l’information visée à l’art. 48, al. 1.
+<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’OFDF[^37] en informe le déclarant, le possesseur ou le propriétaire des objets dans le cadre de l’information visée à l’art. 48, al. 1.
 
-<sup>3</sup> La demande de destruction ne donne pas lieu à une prolongation des délais prévus à l’art. 48, al. 2 et 3 pour l’obtention de mesures provisionnelles.
+<sup>3</sup> …[^38]
 
-###### Art. 48d[^35] Approbation
+###### Art. 48d[^39] Approbation
 
 <sup>1</sup> La destruction des objets requiert l’approbation du déclarant, du possesseur ou du propriétaire.
 
-<sup>2</sup> L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le propriétaire des objets ne s’oppose pas expressément à leur destruction dans les délais prévus à l’art. 48, al. 2 et 3.
+<sup>2</sup> L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le propriétaire des objets ne s’oppose pas expressément à leur destruction dans les délais prévus à l’art. 48, al. 2 et 3[^40].
 
-###### Art. 48e[^36] Moyens de preuve
+###### Art. 48e[^41] Moyens de preuve
 
-Avant la destruction des produits, l’OFDF prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
+Avant la destruction des objets, l’OFDF prélève des spécimens ou des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts
 
-###### Art. 48f[^37] Dommages-intérêts
+###### Art. 48f[^42] Dommages-intérêts
 
 <sup>1</sup> Si la destruction des objets se révèle infondée, le requérant répond seul du dommage qui en résulte.
 
-<sup>2</sup> Si le déclarant, le possesseur ou le propriétaire des objets donne son approbation par écrit à leur destruction et que celle-ci se révèle par la suite infondée, le requérant ne peut être tenu de verser des dommages-intérêts.
+<sup>2</sup> Si le déclarant, le possesseur ou le propriétaire des objets donne son approbation par écrit pour leur destruction et si celle-ci se révèle par la suite infondée, le requérant ne peut être tenu de verser des dommages-intérêts.[^43]
 
-###### Art. 48g[^38] Coûts
+###### Art. 48g[^44] Coûts
 
 <sup>1</sup> Le requérant supporte les frais liés à la destruction des objets.
 
-<sup>2</sup> La question des coûts liés au prélèvement et à la conservation des échantillons au sens de l’art. 48*e* est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 48*f*, al. 1.
+<sup>2</sup> La question des coûts liés au prélèvement et à la conservation des spécimens ou des échantillons au sens de l’art. 48*e* est tranchée par le tribunal dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 48*f*, al. 1.[^45]
 
-###### Art. 49[^39] Déclaration de responsabilité et dommages-intérêts
+###### Art. 49[^46] Déclaration de responsabilité et dommages-intérêts
 
 <sup>1</sup> Si la rétention des objets risque d’occasionner un dommage, l’OFDF peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, il peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
 
-<sup>2</sup> Le requérant est tenu de réparer le dommage causé par la rétention des objets et par le prélèvement d’échantillons si des mesures provisionnelles n’ont pas été ordonnées ou si elles se sont révélées infondées.
+<sup>2</sup> Le requérant est tenu de réparer le dommage causé par la rétention des objets et par le prélèvement de spécimens ou d’échantillons si des mesures provisionnelles n’ont pas été ordonnées ou si elles se sont révélées infondées.[^47]
+
+###### Art. 49a[^48] Procédure simplifiée de destruction de petits envois
+
+<sup>1</sup>
+
+S’il s’agit d’un petit envoi, l’OFDF retient les objets:
+
+- a. si, à la suite d’une demande d’intervention au sens de l’art. 47, al. 1, il a des raisons de soupçonner que ces objets destinés à être introduits sur le territoire douanier ou à être acheminés hors de celui-ci ont été fabriqués illicitement, et
+- b. si une demande de destruction d’un petit envoi (art. 47, al. 2, let. b) a été déposée.
+
+<sup>2</sup> Il peut confier à l’IPI la responsabilité de la suite de la procédure.
+
+<sup>3</sup> L’autorité compétente informe le déclarant, le possesseur ou le propriétaire de son soupçon et de la rétention des objets et lui signifie que les objets seront détruits s’il ne s’y oppose pas expressément dans les dix jours ouvrables à compter de la réception de l’information.
+
+<sup>4</sup> Si le déclarant, le possesseur ou le propriétaire s’oppose expressément à la destruction dans le délai visé à l’al. 3, l’autorité compétente en informe le requérant. Pour la suite de la procédure, les art. 48, al. 3 et 4, 48*a*, 48*b* et 49 s’appliquent par analogie.
+
+<sup>5</sup> Si le déclarant, le possesseur ou le propriétaire consent à la destruction ou s’il ne donne pas son avis dans le délai prévu à l’al. 3, l’autorité compétente détruit les objets aux frais du requérant au plus tôt trois mois à compter de l’information visée à l’al. 3 ou les confie au requérant en vue de leur destruction si celui-ci l’a requis conformément à l’art. 47, al. 3. Toute demande de dommages-intérêts du requérant à l’égard du déclarant, du possesseur ou du propriétaire est exclue.
+
+<sup>6</sup> L’autorité compétente informe le requérant de la quantité des objets détruits en vertu de l’al. 5, de leur nature ainsi que des expéditeurs en Suisse ou à l’étranger.
 
 # Chapitre 4 Dispositions finales
 
@@ -486,7 +527,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2002[^40]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2002[^49]
 
 Annexe
 
@@ -496,13 +537,13 @@ Annexe
 
 I
 
-La loi fédérale du 30 mars 1900 sur les dessins et modèles industriels[^41] est abrogée.
+La loi fédérale du 30 mars 1900 sur les dessins et modèles industriels[^50] est abrogée.
 
 II
 
 Le droit en vigueur est modifié comme suit:
 
-...[^42]
+…[^51]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
@@ -510,7 +551,7 @@ Le droit en vigueur est modifié comme suit:
 [^4]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^5]: Nouvelle teneur selon l’annexe ch. 3 de l’AF du 28 sept. 2018 portant approbation et mise en œuvre de la convention no 94 du Conseil de l’Europe sur la notification à l’étranger des documents en matière administrative, en vigueur depuis le 1er avr. 2019 (RO 2019 975; FF 2017 5589).
 [^6]: Nouvelle teneur selon l’annexe ch. 3 de l’AF du 28 sept. 2018 portant approbation et mise en œuvre de la convention no 94 du Conseil de l’Europe sur la notification à l’étranger des documents en matière administrative, en vigueur depuis le 1er avr. 2019 (RO 2019 975; FF 2017 5589).
-[^7]: Nouvelle expression selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711). Il a été tenu compte de cette mod. dans tout le texte.
+[^7]: Nouvelle expression selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 ( RO 2015 3631 ; FF 2009 7711 ). Il a été tenu compte de cette mod. dans tout le texte.
 [^8]: RS 0.232.121.3
 [^9]: RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
 [^10]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
@@ -529,20 +570,29 @@ Le droit en vigueur est modifié comme suit:
 [^23]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^24]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^25]: RS 313.0
-[^26]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^27]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^28]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^29]: Nouvelle expression selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
-[^30]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^31]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^32]: Introduit par l’annexe ch. 5 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^33]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^26]: Nouvelle teneur selon le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^27]: Nouvelle teneur selon le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^28]: Nouvelle teneur selon le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^29]: Nouvelle teneur selon le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^30]: Introduit par l’annexe ch. 5 de la LF du 22 juin 2007 (RO 2008 2551; FF 2006 1). Nouvelle teneur selon le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^31]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^32]: Nouvelle teneur selon le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^33]: Nouvelle teneur selon le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
 [^34]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^35]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^36]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^37]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^38]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^39]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^40]: ACF du 8 mars 2002
-[^41]: [RS 2 866; RO 1956 861, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288 annexe ch. 9, 1995 1784 5050 annexe ch. 3]
-[^42]: Les mod. peuvent être consultées au RO 2002 1456.
+[^35]: Nouvelle teneur selon le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^36]: Abrogé par le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, avec effet au 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^37]: Nouvelle expression selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
+[^38]: Abrogé par le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, avec effet au 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^39]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^40]: Actuellement: art. 48, al. 3 et 4.
+[^41]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007 (RO 2008 2551; FF 2006 1). Nouvelle teneur selon le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^42]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^43]: Nouvelle teneur selon le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^44]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^45]: Nouvelle teneur selon le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^46]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^47]: Nouvelle teneur selon le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^48]: Introduit par le ch. I 5 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^49]: ACF du 8 mars 2002
+[^50]: [RS 2 866; RO 1956 861, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288 annexe ch. 9, 1995 1784 5050 annexe ch. 3]
+[^51]: Les mod. peuvent être consultées au RO 2002 1456.

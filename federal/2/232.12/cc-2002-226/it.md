@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Legge federale del 5 ottobre 2001 sulla protezione del design (Legge sul design, LDes)"
 short: "LDes"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2002-226-20230701-it-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2002-226-20250701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione del design
 
 (Legge sul design, LDes)
 
-del 5 ottobre 2001 (Stato 1° luglio 2023)
+del 5 ottobre 2001 (Stato 1° luglio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -386,81 +386,122 @@ Anche in caso di assoluzione, il giudice può ordinare la confisca o la distruzi
 
 Il perseguimento penale compete ai Cantoni.
 
-## Sezione 5: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^32]
+## Sezione 5: Intervento in caso di introduzione di oggetti nel territorio doganale o di asportazione di oggetti dal territorio doganale[^32]
 
-###### Art. 46 Denuncia di merci sospette[^33]
+###### Art. 46[^33] Denuncia di oggetti sospetti
 
-<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare il titolare di un design depositato qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di oggetti prodotti illecitamente.[^34]
+<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare il titolare di un design depositato qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale o dell’imminente asportazione dal territorio doganale di oggetti prodotti illecitamente.
 
-<sup>2</sup> In tali casi l’UDSC[^35] è autorizzato a trattenere gli oggetti durante tre giorni feriali affinché il titolare del diritto possa presentare una domanda giusta l’articolo 47.
+<sup>2</sup> In tali casi, è autorizzato a trattenere gli oggetti durante tre giorni feriali affinché il titolare del diritto possa presentare una domanda giusta l’articolo 47.
 
-###### Art. 47 Domanda d’intervento
+###### Art. 47[^34] Domanda d’intervento
 
-<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di oggetti prodotti illecitamente, il titolare del design depositato o il titolare di una licenza legittimato ad agire può chiedere per scritto all’UDSC di negare lo svincolo di tali oggetti.[^36]
+<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale o l’asportazione dal territorio doganale di oggetti prodotti illecitamente, il titolare del design depositato o il titolare di una licenza legittimato ad agire può chiedere per scritto all’UDSC[^35] di negare lo svincolo di tali oggetti.
 
-<sup>2</sup> La persona che presenta la domanda (richiedente) deve fornire tutte le indicazioni di cui dispone e che sono necessarie per la decisione dell’UDSC; fornisce tra l’altro una descrizione esatta degli oggetti.
+<sup>2</sup>
 
-<sup>3</sup> L’UDSC decide definitivamente in merito alla domanda. Può riscuotere una tassa[^37] a copertura delle spese amministrative.
+Il richiedente può al contempo chiedere per scritto che gli oggetti siano distrutti:
 
-###### Art. 48 Trattenuta degli oggetti
+- a. secondo la procedura ordinaria (art. 48*c*–49); o
+- b. secondo la procedura semplificata (art. 49*a*), se si tratta di un piccolo invio.
 
-<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 47 capoverso 1, ha motivi fondati di sospettare che oggetti prodotti illecitamente siano introdotti nel territorio doganale svizzero o asportati dal territorio doganale svizzero, l’UDSC lo comunica al richiedente nonché al dichiarante, al detentore o al proprietario di tali oggetti.[^38]
+<sup>3</sup> Nella domanda di cui al capoverso 2 il richiedente può chiedere che gli oggetti gli siano consegnati perché provveda lui stesso alla distruzione.
 
-<sup>2</sup> L’UDSC trattiene gli oggetti in questione fino dieci giorni feriali a contare dal momento della comunicazione secondo il capoverso 1, affinché il richiedente possa ottenere provvedimenti cautelari.
+<sup>4</sup> La domanda di cui al capoverso 2 lettera a non dà luogo a una proroga dei termini per chiedere provvedimenti cautelari secondo l’articolo 48 capoversi 3 e 4.
 
-<sup>3</sup> In casi motivati, l’UDSC può trattenere gli oggetti in questione per altri dieci giorni feriali al massimo.
+<sup>5</sup> Il Consiglio federale definisce cosa si debba considerare piccolo invio; a tal fine tiene conto in particolare del numero di unità contenute nell’invio.
 
-###### Art. 48a[^39] Campioni
+<sup>6</sup> Il richiedente fornisce tutte le indicazioni in suo possesso di cui l’UDSC necessita per decidere in merito alla domanda; fornisce in particolare una descrizione precisa degli oggetti.
 
-<sup>1</sup> Durante la ritenzione degli oggetti, l’UDSC è abilitato, su domanda, a consegnare o inviare, per esame, campioni degli oggetti al richiedente o a consentirgli di ispezionare gli oggetti ritenuti.
+<sup>7</sup> L’UDSC decide definitivamente in merito alla domanda. Può riscuotere un emolumento per coprire le spese amministrative.
 
-<sup>2</sup> Le spese per il prelievo e l’invio dei campioni sono a carico del richiedente.
+###### Art. 48[^36] Ritenzione degli oggetti
 
-<sup>3</sup> Dopo l’esame, i campioni, sempre che ciò sia opportuno, devono essere restituiti. Se rimangono presso il richiedente, i campioni sottostanno alle disposizioni della legislazione doganale.
+<sup>1</sup>
 
-###### Art. 48b[^40] Tutela dei segreti di fabbricazione e d’affari
+Se, in seguito a una domanda d’intervento ai sensi dell’articolo 47 capoverso 1, ha motivo di sospettare che gli oggetti destinati a essere introdotti nel territorio doganale o asportati dal territorio doganale siano prodotti illecitamente, l’UDSC:
 
-<sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 48 capoverso 1, l’UDSC informa il dichiarante, detentore o proprietario degli oggetti della possibile consegna di campioni o della possibilità di ispezionarli secondo l’articolo 48*a* capoverso 1.
+- a. trattiene gli oggetti; e
+- b. lo comunica al richiedente nonché al dichiarante, detentore o proprietario degli oggetti.
+
+<sup>2</sup> Se con la domanda d’intervento di cui all’articolo 47 capoverso 1 è presentata una domanda di distruzione di piccoli invii (art. 47 cpv. 2 lett. b), la procedura è retta esclusivamente dall’articolo 49*a*.
+
+<sup>3</sup> L’UDSC trattiene gli oggetti al massimo per dieci giorni feriali dalla ricezione da parte del richiedente della comunicazione di cui al capoverso 1 lettera b, per consentirgli di chiedere provvedimenti cautelari.
+
+<sup>4</sup> In casi motivati, può trattenere gli oggetti per altri dieci giorni feriali al massimo.
+
+<sup>5</sup> Se si tratta di un piccolo invio, può incaricare l’IPI della comunicazione di cui al capoverso 1 lettera b e di svolgere le ulteriori fasi della procedura.
+
+###### Art. 48a[^37] Campioni o modelli
+
+<sup>1</sup> Durante la ritenzione degli oggetti, l’UDSC è abilitato, su domanda, a consegnare o inviare, per esame, campioni o modelli degli oggetti al richiedente o a consentirgli di ispezionare gli oggetti ritenuti.
+
+<sup>2</sup> Le spese per il prelievo e l’invio dei campioni o modelli sono a carico del richiedente.
+
+<sup>3</sup> Dopo l’esame, i campioni o modelli, sempre che ciò sia opportuno, devono essere restituiti. Se rimangono presso il richiedente, i campioni o modelli sottostanno alle disposizioni della legislazione doganale.
+
+###### Art. 48b[^38] Tutela dei segreti di fabbricazione e d’affari
+
+<sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 48 capoverso 1, l’UDSC informa il dichiarante, detentore o proprietario degli oggetti della possibile consegna di campioni o modelli o della possibilità di ispezionarli secondo l’articolo 48*a* capoverso 1.[^39]
 
 <sup>2</sup> Il dichiarante, detentore o proprietario può chiedere di essere presente durante l’ispezione al fine di tutelare i propri segreti di fabbricazione o d’affari.
 
-<sup>3</sup> L’UDSC può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni.
+<sup>3</sup> L’UDSC può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni o modelli.[^40]
 
-###### Art. 48c[^41] Domanda di distruzione degli oggetti
+###### Art. 48c[^41] Comunicazione concernente la domanda di distruzione degli oggetti[^42]
 
-<sup>1</sup> Insieme con la domanda secondo l’articolo 47 capoverso 1, il richiedente può chiedere per scritto all’UDSC di distruggere gli oggetti.
+<sup>1</sup> ...[^43]
 
 <sup>2</sup> Se è presentata una domanda di distruzione degli oggetti, l’UDSC ne avvisa il dichiarante, detentore o proprietario nella comunicazione di cui all’articolo 48 capoverso 1.
 
-<sup>3</sup> La domanda di distruzione degli oggetti non implica un prolungamento dei termini per chiedere provvedimenti cautelari secondo l’articolo 48 capoversi 2 e 3.
+<sup>3</sup> ...[^44]
 
-###### Art. 48d[^42] Consenso
+###### Art. 48d[^45] Consenso
 
 <sup>1</sup> Per la distruzione degli oggetti è necessario il consenso del dichiarante, detentore o proprietario.
 
-<sup>2</sup> Il consenso è considerato dato se il dichiarante, detentore o proprietario non si oppone espressamente alla distruzione degli oggetti entro i termini di cui all’articolo 48 capoversi 2 e 3.
+<sup>2</sup> Il consenso è considerato dato se il dichiarante, detentore o proprietario non si oppone espressamente alla distruzione degli oggetti entro i termini di cui all’articolo 48 capoversi 2 e 3[^46].
 
-###### Art. 48e[^43] Mezzi probatori
+###### Art. 48e[^47] Mezzi probatori
 
-Prima della distruzione degli oggetti, l’UDSC preleva campioni e li conserva come prova per un’eventuale azione per risarcimento dei danni.
+Prima della distruzione degli oggetti, l’UDSC preleva campioni o modelli e li conserva come prova per un’eventuale azione per risarcimento dei danni.
 
-###### Art. 48f[^44] Risarcimento
+###### Art. 48f[^48] Risarcimento
 
 <sup>1</sup> Se la distruzione degli oggetti si rivela ingiustificata, soltanto il richiedente risponde del danno.
 
-<sup>2</sup> Se il dichiarante, detentore o proprietario ha acconsentito per scritto alla distruzione della merce, il richiedente non può essere chiamato a rispondere del danno nemmeno se successivamente la distruzione si rivela ingiustificata.
+<sup>2</sup> Se il dichiarante, detentore o proprietario ha acconsentito per scritto alla distruzione degli oggetti, il richiedente non può essere chiamato a rispondere del danno nemmeno se successivamente la distruzione si rivela ingiustificata.[^49]
 
-###### Art. 48g[^45] Spese
+###### Art. 48g[^50] Spese
 
 <sup>1</sup> Le spese per la distruzione degli oggetti sono a carico del richiedente.
 
-<sup>2</sup> Sulle spese per il prelievo e la conservazione di campioni ai sensi dell’articolo 48*e* decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei danni secondo l’articolo 48*f* capoverso 1.
+<sup>2</sup> Sulle spese per il prelievo e la conservazione di campioni o modelli ai sensi dell’articolo 48*e* decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei danni secondo l’articolo 48*f* capoverso 1.[^51]
 
-###### Art. 49[^46] Dichiarazione di responsabilità e risarcimento
+###### Art. 49[^52] Dichiarazione di responsabilità e risarcimento
 
 <sup>1</sup> Se vi è da temere un danno dovuto alla ritenzione degli oggetti, l’UDSC può subordinare la ritenzione a una dichiarazione di responsabilità da parte del richiedente. Al posto di tale dichiarazione, l’UDSC può, in casi motivati, chiedere al richiedente un’adeguata garanzia.
 
-<sup>2</sup> Se non vengono ordinati provvedimenti cautelari o se i provvedimenti ordinati si rivelano infondati, il richiedente deve risarcire il danno causato dalla ritenzione della merce e dal prelievo dei campioni.
+<sup>2</sup> Se non vengono ordinati provvedimenti cautelari o se i provvedimenti ordinati si rivelano infondati, il richiedente deve risarcire il danno causato dalla ritenzione degli oggetti e dal prelievo dei campioni o modelli.[^53]
+
+###### Art. 49a[^54] Procedura semplificata per la distruzione di piccoli invii
+
+<sup>1</sup>
+
+Se si tratta di un piccolo invio, l’UDSC trattiene gli oggetti:
+
+- a. se, in seguito a una domanda d’intervento secondo l’articolo 47 capoverso 1, ha motivo di sospettare che oggetti destinati all’introduzione nel territorio doganale o all’asportazione dal territorio doganale siano stati prodotti illecitamente; e
+- b. se è stata presentata una domanda di distruzione di piccoli invii (art. 47 cpv. 2 lett. b).
+
+<sup>2</sup> Può incaricare l’IPI di svolgere le ulteriori fasi della procedura.
+
+<sup>3</sup> L’autorità competente informa il dichiarante, detentore o proprietario dei suoi sospetti e della ritenzione degli oggetti, comunicandogli che gli oggetti verranno distrutti se non si sarà espressamente opposto alla distruzione entro dieci giorni feriali dalla ricezione della comunicazione.
+
+<sup>4</sup> Se il dichiarante, detentore o proprietario si oppone espressamente alla distruzione entro il termine di cui al capoverso 3, l’autorità competente lo comunica al richiedente. Il seguito della procedura è retto per analogia dagli articoli 48 capoversi 3 e 4, 48*a*, 48*b* e 49.
+
+<sup>5</sup> Se il dichiarante, detentore o proprietario acconsente alla distruzione o non si pronuncia entro il termine di cui al capoverso 3, l’autorità competente distrugge gli oggetti a spese del richiedente al più presto tre mesi dopo la comunicazione di cui al capoverso 3 oppure li affida al richiedente per la distruzione se questi ne ha fatto richiesta secondo l’articolo 47 capoverso 3. È esclusa qualsiasi pretesa di risarcimento dei danni da parte del richiedente nei confronti del dichiarante, detentore o proprietario.
+
+<sup>6</sup> L’autorità competente informa il richiedente sulla quantità e sulla natura nonché sui mittenti in Svizzera e all’estero degli oggetti distrutti in virtù del capoverso 5.
 
 # Capitolo 4: Disposizioni finali
 
@@ -488,7 +529,7 @@ L’abrogazione e la modifica del diritto previgente sono disciplinati nell’al
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 2002[^47]
+Data dell’entrata in vigore: 1° luglio 2002[^55]
 
 Allegato
 
@@ -498,13 +539,13 @@ Allegato
 
 I
 
-La legge federale del 30 marzo 1900[^48] sui disegni e modelli industriali è abrogata.
+La legge federale del 30 marzo 1900[^56] sui disegni e modelli industriali è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^49]
+...[^57]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta l’all. n. 5 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
@@ -523,35 +564,43 @@ Le leggi federali qui appresso sono modificate come segue:
 [^15]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 [^16]: Introdotto dall’all. n. 5 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
 [^17]: [CS 11 1000]. Vedi ora l’Acc. del 29 nov. 1960 (RS 0.232.121.2).
-[^18]: [RU 1997 2173; 1999 2632; 2001 23855; 2005 2323; 2006 4487; 2007 4477 n. VI; 2008 1897, 2431; 2011 2251; 2013 1307; 2016 1049. RU 2016 4845 art. 12 ]. Vedi ora l’O dell’IPI del 14 giu. 2016 sulle tasse, in vigore dal 1° gen. 2017 (RS 232.148).
+[^18]: [RU 1997 2173; 1999 2632; 2001 23855; 2005 2323; 2006 4487; 2007 4477 cifra VI; 2008 1897, 2431; 2011 2251; 2013 1307; 2016 1049. RU 2016 4845 art. 12 ]. Vedi ora l’O dell’IPI del 14 giu. 2016 sulle tasse, in vigore dal 1° gen. 2017 (RS 232.148).
 [^19]: Nuovo testo giusta l’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^20]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 [^21]: Abrogata dall’all. n. 22 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^22]: RS 220
 [^23]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^24]: Abrogato dall’all. 1 n. II 11 del codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^25]: Nuovo testo giusta l’all. 1 n. II 11 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^24]: Abrogato dall’all. 1 cifra II n. 11 del codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^25]: Nuovo testo giusta l’all. 1 cifra II n. 11 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^26]: Nuovo testo giusta l’all n. 4. della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^27]: Nuovo testo giusta l’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^28]: Per. abrogato dal n. I 7 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^28]: Per. abrogato dalla cifra I n. 7 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^29]: Nuovo testo giusta l’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^30]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^31]: RS 313.0
-[^32]: Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^33]: Nuovo testo giusta l’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^34]: Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^35]: Nuova espr. giusta il n. I 4 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. è tenuto conto in tutto il presente testo.
-[^36]: Nuovo testo giusta l’all. n. 5 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^37]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^38]: Nuovo testo giusta l’all n. 5 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^39]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^40]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^32]: Nuovo testo giusta la cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^33]: Nuovo testo giusta la cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^34]: Nuovo testo giusta la cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^35]: Nuova espr. giusta la cifra I n. 4 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. è tenuto conto in tutto il presente testo.
+[^36]: Nuovo testo giusta la cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^37]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007 (RU 2008 2551; FF 2006 1). Nuovo testo giusta la cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^38]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^39]: Nuovo testo giusta la cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^40]: Nuovo testo giusta la cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
 [^41]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^42]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^43]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^44]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^42]: Nuovo testo giusta la cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^43]: Abrogato dalla cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, con effetto dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^44]: Abrogato dalla cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, con effetto dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
 [^45]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^46]: Nuovo testo giusta l’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^47]: DCF dell’ 8 mar. 2002.
-[^48]: [CS 2 857; RU 1956 872; 1962 479; 1988 1776 all. n. I lett. f; 1992 288 all. n. 9; 1995 1784, 5050 all. n. 3]
-[^49]: Le mod. possono essere consultate alla RU 2002 1456.
+[^46]: Ora: art. 48 cpv. 3 e 4.
+[^47]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007 (RU 2008 2551; FF 2006 1). Nuovo testo giusta la cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^48]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^49]: Nuovo testo giusta la cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^50]: Introdotto dall’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^51]: Nuovo testo giusta la cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^52]: Nuovo testo giusta l’all. n. 4 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^53]: Nuovo testo giusta la cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^54]: Introdotto dalla cifra I n. 5 della LF del 22 dic. 2023 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 313; FF 2023 1184).
+[^55]: DCF dell’ 8 mar. 2002.
+[^56]: [CS 2 857; RU 1956 872; 1962 479; 1988 1776 all. cifra I lett. f; 1992 288 all. n. 9; 1995 1784, 5050 all. n. 3]
+[^57]: Le mod. possono essere consultate alla RU 2002 1456.
