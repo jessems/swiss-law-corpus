@@ -4,8 +4,8 @@ sr: "817.022.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/220"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les boissons"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-220-20240201-fr-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-220-20250701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les boissons
 
-du 16 décembre 2016 (État le 1<sup>er</sup> février 2024)
+du 16 décembre 2016 (État le 1<sup>er</sup> juillet 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -686,17 +686,17 @@ La dénomination spécifique des produits aromatisés à base de thé noir, de p
 
 <sup>2</sup> Les définitions des titres alcoométriques figurant à l’annexe 8 sont applicables à l’ensemble des produits visés dans la présente ordonnance.
 
-<sup>3</sup> Les termes relatifs aux produits de la vigne non définis dans la législation suisse sur les denrées alimentaires s’entendent au sens de l’annexe II, partie IV, ch. 4 à 12, du règlement (CE) n<sup>o</sup> 1308/2013[^29].
+<sup>3</sup> Les termes relatifs aux produits de la vigne non définis dans la législation suisse sur les denrées alimentaires s’entendent au sens de l’annexe II, partie IV, points 4) à 12), du règlement (UE) n<sup>o</sup> 1308/2013[^29].[^30]
 
-<sup>4</sup> Les autres catégories de produits de la vigne non définis dans la législation suisse sur les denrées alimentaires s’entendent au sens de l’annexe VII partie II du règlement (CE) n<sup>o</sup> 1308/2013.
+<sup>4</sup> Les autres catégories de produits de la vigne non définis dans la législation suisse sur les denrées alimentaires s’entendent au sens de l’annexe VII, partie II, du règlement (UE) n<sup>o</sup> 1308/2013.[^31]
 
-<sup>5</sup> Les dispositions des chapitres 3 et 5 s’appliquent à l’ensemble des vins, aux vins mousseux, aux vins pétillants, aux vins perlés, aux moûts de raisins et au vin de liqueur. De plus, les vins suisses doivent également respecter les exigences des art. 27*a* à 27e et 48*b* de l’ordonnance sur le vin du 14 novembre 2007[^30].[^31]
+<sup>5</sup> Les dispositions des chapitres 3 et 5 s’appliquent à l’ensemble des vins, aux vins mousseux, aux vins pétillants, aux vins perlés, aux moûts de raisins et au vin de liqueur. De plus, les vins suisses doivent également respecter les exigences des art. 27*a* à 27e et 48*b* de l’ordonnance sur le vin du 14 novembre 2007[^32].[^33]
 
-###### Art. 62[^32]
+###### Art. 62[^34]
 
-###### Art. 62a[^33] Coordination de l’exécution
+###### Art. 62a[^35] Coordination de l’exécution
 
-Dans les entreprises soumises au contrôle du commerce des vins (art. 33, al. 1, de l’ordonnance du 14 novembre 2007 sur le vin[^34]), les autorités d’exécution visées dans la législation sur les denrées alimentaires exécutent les art. 69 à 76 et 84 à 86 conformément à la législation sur les denrées alimentaires.
+Dans les entreprises soumises au contrôle du commerce des vins (art. 33, al. 1, de l’ordonnance du 14 novembre 2007 sur le vin[^36]), les autorités d’exécution visées dans la législation sur les denrées alimentaires exécutent les art. 69 à 76 et 84 à 86 conformément à la législation sur les denrées alimentaires.
 
 ## Chapitre 2 Bière, bière sans alcool
 
@@ -704,11 +704,11 @@ Dans les entreprises soumises au contrôle du commerce des vins (art. 33, al. 1,
 
 ###### Art. 63 Définition
 
-<sup>1</sup> La bière est une boisson alcoolique gazeuse fabriquée par fermentation alcoolique à partir d’eau, de céréales maltées ou non maltées, de levure et de houblon. D’autres ingrédients peuvent également être utilisés.[^35]
+<sup>1</sup> La bière est une boisson alcoolique gazeuse fabriquée par fermentation alcoolique à partir d’eau, de céréales maltées ou non maltées, de levure et de houblon. D’autres ingrédients peuvent également être utilisés.[^37]
 
 <sup>2</sup> Le terme houblon comprend également les extraits de houblon.
 
-###### Art. 64[^36]
+###### Art. 64[^38]
 
 ###### Art. 65 Dénomination spécifique
 
@@ -721,15 +721,15 @@ Selon la teneur en moût d’origine, on peut également utiliser les dénominat
 - a. «bière légère» en dessous de 10,0 % masse;
 - b. «bière normale» à partir de 10,0 % masse;
 - c. «bière spéciale» à partir de 11,5 % masse;
-- d. «bière forte» à partir de 14,0 % masse.[^37]
+- d. «bière forte» à partir de 14,0 % masse.[^39]
 
-<sup>3</sup> …[^38]
+<sup>3</sup> …[^40]
 
 <sup>4</sup> La dénomination «bière pauvre en hydrates de carbone» peut être utilisée si la concentration volumique en hydrates de carbone est inférieure ou égale à 7,5 g/l et que la concentration volumique en alcool ne dépasse pas 4,5.
 
 ###### Art. 66 Indications complémentaires
 
-<sup>1</sup> …[^39]
+<sup>1</sup> …[^41]
 
 <sup>2</sup> La dénomination «bière à …» complétée par la nature de la matière végétale utilisée, est réservée à la bière aromatisée par fermentation ou macération de fruits, de légumes ou de plantes ou par addition de jus de fruits, de jus de légumes, de jus concentré de fruits, de jus concentrés de légumes ou d’extraits végétaux. Ces matières premières aromatisantes ne doivent pas excéder 10 % du volume du produit fini.
 
@@ -755,11 +755,11 @@ La bière sans alcool, ou bière désalcoolisée ou exempte d’alcool, est une 
 
 <sup>1</sup> Le vin est une boisson obtenue par fermentation alcoolique, totale ou partielle, de raisins, foulés ou non, ou de moûts de raisins.
 
-<sup>2</sup> et <sup>3</sup>…[^40]
+<sup>2 et <sup>3</sup></sup> …[^42]
 
 <sup>4</sup> Le vin doit présenter, après les éventuelles opérations d’enrichissement énumérées à l’annexe 9, un titre alcoométrique volumique acquis d’au moins 8,5 % vol. et un titre alcoométrique volumique total d’au plus 15 % vol.
 
-<sup>5</sup> …[^41]
+<sup>5</sup> …[^43]
 
 <sup>6</sup> Les vins étrangers qui portent une appellation d’origine (AOP, AOC, etc.) ou toute autre indication protégée par une législation étrangère doivent respecter les limites minimales et maximales des titres alcoométriques acquis et total fixées par cette législation.
 
@@ -793,7 +793,7 @@ Par vin pétillant ou vin perlé, on entend le produit:
 
 Les produits visés dans le présent chapitre ne peuvent être élaborés ou traités qu’au moyen des pratiques et traitements œnologiques énumérés à l’annexe 9, sous réserve des art. 73 et 74.
 
-###### Art. 73[^42] Coupage et assemblage des vins étrangers
+###### Art. 73[^44] Coupage et assemblage des vins étrangers
 
 Les vins étrangers qui portent une appellation d’origine (AOP, AOC, etc.) ou toute autre indication géographique protégée par une législation étrangère doivent, lors de leur remise, respecter les prescriptions de cette législation en matière de coupage et d’assemblage.
 
@@ -820,7 +820,7 @@ L’étiquette doit comporter les indications suivantes:
 - a. la dénomination spécifique du produit au sens de l’art. 76;
 - b. le nom ou la raison sociale du producteur, de l’encaveur, du négociant, de l’importateur, de l’embouteilleur ou du vendeur, et leur adresse; un terme vitivinicole défini dans une législation fédérale ou cantonale ne peut figurer dans la raison sociale que s’il répond aux exigences fixées dans ladite législation;
 - c. le pays de production, pour autant qu’il ne puisse être tiré de la dénomination spécifique ou du nom, de la raison sociale ou de l’adresse du producteur;
-- d. les informations visées à l’art. 3, al. 1, let. l, m et o, OIDAl[^43];
+- d. les informations visées à l’art. 3, al. 1, let. l, m et o, OIDAl[^45];
 - e. les informations visées à l’art. 10 OIDAl lorsque la présence des ingrédients concernés peut être détectée dans le produit final; les pictogrammes figurant à l’annexe 10 peuvent remplacer les informations qui leur correspondent;
 - f. la mention «traité aux rayonnement ionisant» ou «irradié», lorsque le produit a subi un traitement de ce type.
 
@@ -852,9 +852,11 @@ Pour les autres vins, une des indications suivantes peut figurer sur l’étique
 
 <sup>7</sup> En cas d’indication du millésime, le vin doit être issu à 85 % au moins de raisins récoltés dans l’année mentionnée.
 
-###### Art. 76[^44] Dénomination spécifique
+<sup>8</sup> Si la liste des ingrédients ou la déclaration nutritionnelle est indiquée à titre facultatif, elle peut, en dérogation à l’art. 4, al. 1, OIDAl, être fournie sous forme électronique, pour autant que les prescriptions de l’art. 119, par. 4 et 5, du règlement (UE) n<sup>o</sup> 1308/2013[^46] sont respectées.[^47]
 
-<sup>1</sup> La dénomination spécifique des vins correspond aux définitions des art. 69 à 71 de la présente ordonnance et 27*a* à 27*e* de l’ordonnance du 14 novembre 2007 sur le vin[^45].
+###### Art. 76[^48] Dénomination spécifique
+
+<sup>1</sup> La dénomination spécifique des vins correspond aux définitions des art. 69 à 71 de la présente ordonnance et 27*a* à 27*e* de l’ordonnance du 14 novembre 2007 sur le vin[^49].
 
 <sup>2</sup> Les vins étrangers qui portent une appellation d’origine (AOP, AOC, etc.) ou toute autre indication protégée par une législation étrangère doivent, lors de leur remise, respecter les prescriptions de cette législation en matière de dénomination spécifique.
 
@@ -870,29 +872,16 @@ Les vins sans appellation d’origine et sans autre indication protégée porten
 
 <sup>4</sup> Leur dénomination spécifique peut être complétée par l’indication de la couleur du vin.
 
-## Chapitre 4 Vin sans alcool, vin mousseux sans alcool
+<sup>5</sup>
 
-###### Art. 77 Définition
+Lorsque les vins visés à l’al. 1 sont soumis à l’un des processus de désalcoolisation mentionnés à l’annexe VIII, partie I, section E, du règlement (UE) n<sup>o</sup> 1308/2013[^50], la dénomination spécifique doit être complétée par l’une des dénominations suivantes:
 
-Le vin sans alcool et le vin mousseux sans alcool sont des vins dont on a retiré l’alcool par un procédé physique ou qui ont subi une fermentation empêchant la production d’alcool.
+- a. «désalcoolisé» lorsque le produit a un titre alcoométrique acquis inférieur ou égal à 0,5 % vol.;
+- b. «partiellement désalcoolisé» lorsque le produit a un titre alcoométrique acquis supérieur à 0,5 % vol. et inférieur au titre alcoométrique acquis minimal fixé pour la catégorie avant désalcoolisation.[^51]
 
-###### Art. 78 Exigences
+## Chapitre 4 …
 
-<sup>1</sup> L’addition de moût de raisin, de moût de raisin concentré rectifié ou de saccharose est admise.
-
-<sup>2</sup> Les composants volatils soustraits au vin pendant la désalcoolisation peuvent lui être rajoutés en quantité équivalente à la teneur initiale.
-
-<sup>3</sup> Au surplus, les exigences s’appliquant au vin et vin mousseux en vertu du chap. 3 sont applicables par analogie au vin sans alcool et au vin mousseux sans alcool.
-
-###### Art. 79 Dénomination spécifique
-
-<sup>1</sup> La dénomination spécifique est «vin (mousseux) sans alcool», «vin exempt d’alcool» ou «vin (mousseux) désalcoolisé».
-
-<sup>2</sup> …[^46]
-
-<sup>3</sup> L’adjonction d’arômes en quantité supérieure à celle des composants volatils doit être déclarée.
-
-<sup>4</sup> Le vin mousseux sans alcool doit avoir été additionné d’au moins 4 g/l de dioxyde de carbone pour porter une mention telle que «contient du gaz carbonique». Celle-ci doit figurer à proximité de la dénomination spécifique.
+###### Art. 77 à 79[^52]
 
 ## Chapitre 5 Moûts de raisins et vin de liqueur
 
@@ -1256,17 +1245,17 @@ L’édulcoration est l’opération qui consiste à utiliser un ou plusieurs de
 - e. sirop de caroube;
 - f. toute autre substance glucidique naturelle ayant un effet analogue à celui des produits susvisés.
 
-<sup>2</sup> L’édulcoration des différentes catégories de boissons spiritueuses est fixée à l’annexe 16.[^47]
+<sup>2</sup> L’édulcoration des différentes catégories de boissons spiritueuses est fixée à l’annexe 16.[^53]
 
-###### Art. 120[^48] Aromatisation
+###### Art. 120[^54] Aromatisation
 
 Les boissons spiritueuses énumérées aux art. 122 à 136, 140 à 142, 144, al. 4, et 147 ne peuvent faire l’objet d’aucune aromatisation.
 
-###### Art. 121[^49] Coloration
+###### Art. 121[^55] Coloration
 
 La coloration de boissons spiritueuses est limitée de la manière suivante:
 
-- a.[^50] elle est interdite pour les boissons spiritueuses énumérées aux art. 130 à 136, 139, 140 et 144, al. 4;
+- a.[^56] elle est interdite pour les boissons spiritueuses énumérées aux art. 130 à 136, 139, 140 et 144, al. 4;
 - b. les boissons spiritueuses énumérées aux art. 122 à 129 ne peuvent être colorées qu’avec un ajout de caramel.
 
 ### Section 2 Catégories spécifiques de boissons spiritueuses
@@ -1439,7 +1428,7 @@ La gentiane ou eau-de-vie de gentiane est la boisson spiritueuse élaborée à p
 
 <sup>2</sup> D’autres substances aromatisantes naturelles, des préparations aromatisantes ou des plantes aromatiques peuvent être utilisées en complément. Les propriétés organoleptiques des baies de genévrier doivent être perceptibles.
 
-###### Art. 144[^51] Gin
+###### Art. 144[^57] Gin
 
 <sup>1</sup> Le *gin*est la boisson spiritueuse aux baies de genévrier obtenue par aromatisation d’un alcool éthylique d’origine agricole ayant les caractères organoleptiques appropriés avec des baies de genévrier (*Juniperus communis*L.) et avec d’autres substances aromatisantes naturelles ou des préparations aromatisantes. L’arôme de genévrier doit rester prédominant.
 
@@ -1472,7 +1461,7 @@ Les boissons spiritueuses à l’anis sont les boissons obtenues par aromatisati
 
 <sup>1</sup> Le pastis est la boisson spiritueuse anisée qui contient également des extraits naturels issus du bois de réglisse (*Glycyrrhiza*spp.), impliquant la présence de substances colorantes dites «chalcones» et d’acide glycyrrhizique, dont les teneurs minimale et maximale doivent être de 0,05 et de 0,5 g/l.
 
-<sup>2</sup> Le pastis doit présenter des teneurs minimale et maximale en anéthole de 1,5 et 2 g/l.[^52]
+<sup>2</sup> Le pastis doit présenter des teneurs minimale et maximale en anéthole de 1,5 et 2 g/l.[^58]
 
 ###### Art. 147 Absinthe
 
@@ -1499,15 +1488,15 @@ Les boissons spiritueuses au goût amer ou *bitter* sont les boissons spiritueus
 
 <sup>1</sup> La liqueur est la boisson spiritueuse obtenue par aromatisation d’alcool éthylique d’origine agricole, d’un distillat d’origine agricole, d’une ou de plusieurs boissons spiritueuses ou d’un mélange des produits précités, édulcorée et additionnée de produits d’origine agricole ou de denrées alimentaires tels que la crème, le lait ou d’autres produits laitiers, de fruits, de vin ou de vin aromatisé.
 
-<sup>2</sup> …[^53]
+<sup>2</sup> …[^59]
 
-###### Art. 151[^54] Crème de [nom du fruit ou de la matière première utilisé]
+###### Art. 151[^60] Crème de [nom du fruit ou de la matière première utilisé]
 
 Toute boisson spiritueuse dénommée «Crème de» suivie du nom du fruit ou de la matière première utilisé, à l’exclusion des produits laitiers, est une liqueur.
 
-###### Art. 152[^55]
+###### Art. 152[^61]
 
-###### Art. 153[^56] Nocino
+###### Art. 153[^62] Nocino
 
 Le *nocino* est la liqueur dont l’aromatisation est obtenue principalement par la macération de fruits de noix entiers (*Juglans regia L.*), leur distillation ou la combinaison des deux procédés.
 
@@ -1515,9 +1504,9 @@ Le *nocino* est la liqueur dont l’aromatisation est obtenue principalement par
 
 <sup>1</sup> La liqueur à base d’œufs ou *advocaat*, avocat ou *advokat* est la boisson spiritueuse, aromatisée ou non, obtenue à partir d’alcool éthylique d’origine agricole, de distillat, de spiritueux ou d’une combinaison de ces produits et dont les ingrédients sont du jaune d’œuf, du blanc d’œuf et du sucre ou du miel.
 
-<sup>2</sup> La teneur minimale en jaune d’œuf pur est de 140 g/l de produit final.[^57]
+<sup>2</sup> La teneur minimale en jaune d’œuf pur est de 140 g/l de produit final.[^63]
 
-<sup>3</sup> Du lait et des produits laitiers peuvent être utilisés dans la production de cette liqueur.[^58]
+<sup>3</sup> Du lait et des produits laitiers peuvent être utilisés dans la production de cette liqueur.[^64]
 
 ###### Art. 155 Liqueur aux œufs
 
@@ -1575,11 +1564,11 @@ Pour les eaux-de-vie suivantes, la dénomination «eau-de-vie de …» peut êtr
 
 <sup>1</sup> Si un âge est indiqué, le composant alcoolique le plus jeune est déterminant. Le terme «vieux» est interdit pour un produit dont le composant alcoolique le plus jeune remonte à moins d’un an, de même que les indications d’âge qui se contredisent ou prêtent à confusion.
 
-<sup>2</sup> Si des indications géographiques sont mentionnées, la phase de production au cours de laquelle la boisson spiritueuse a acquis son caractère définitif doit s’être déroulée dans la région indiquée. Les dispositions de l’ordonnance du 28 mai 1997 sur les AOP et les IGP[^59] sont réservées. L’indication du pays de production est régie par l’art. 15 OIDAl[^60].
+<sup>2</sup> Si des indications géographiques sont mentionnées, la phase de production au cours de laquelle la boisson spiritueuse a acquis son caractère définitif doit s’être déroulée dans la région indiquée. Les dispositions de l’ordonnance du 28 mai 1997 sur les AOP et les IGP[^65] sont réservées. L’indication du pays de production est régie par l’art. 15 OIDAl[^66].
 
 <sup>3</sup> Lorsque la désignation, la présentation ou l’étiquetage d’une boisson spiritueuse indique la matière première utilisée pour la fabrication de l’alcool éthylique d’origine agricole, chaque alcool agricole utilisé est mentionné dans l’ordre décroissant des quantités utilisées.
 
-<sup>4</sup> Le *gin*, le *gin*distillé et le *London gin* peuvent porter la dénomination «dry» si leur teneur en produits édulcorants ne dépasse pas 0,1 g par litre de produit final exprimée en sucre inverti.[^61]
+<sup>4</sup> Le *gin*, le *gin*distillé et le *London gin* peuvent porter la dénomination «dry» si leur teneur en produits édulcorants ne dépasse pas 0,1 g par litre de produit final exprimée en sucre inverti.[^67]
 
 # Titre 7 Mise à jour des annexes
 
@@ -1595,13 +1584,17 @@ Pour les eaux-de-vie suivantes, la dénomination «eau-de-vie de …» peut êtr
 
 Sont abrogées:
 
-- 1. l’ordonnance du DFI du 23 novembre 2005 sur l’eau potable, l’eau de source et l’eau minérale[^62];
-- 2. l’ordonnance du DFI du 29 novembre 2013 sur les boissons alcooliques[^63];
-- 3. l’ordonnance du DFI du 23 novembre 2005 sur les boissons sans alcool (en particulier thé, infusions, café, jus, sirops, limonades)[^64].
+- 1. l’ordonnance du DFI du 23 novembre 2005 sur l’eau potable, l’eau de source et l’eau minérale[^68];
+- 2. l’ordonnance du DFI du 29 novembre 2013 sur les boissons alcooliques[^69];
+- 3. l’ordonnance du DFI du 23 novembre 2005 sur les boissons sans alcool (en particulier thé, infusions, café, jus, sirops, limonades)[^70].
 
-###### Art. 161a[^65] Disposition transitoire de la modification du 8 décembre 2023
+###### Art. 161a[^71] Disposition transitoire de la modification du 8 décembre 2023
 
 Les denrées alimentaires non conformes à la modification du 8 décembre 2023 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 janvier 2025 et remises au consommateur jusqu’à épuisement des stocks.
+
+###### Art. 161b[^72] Disposition transitoire relative à la modification du 28 mai 2025
+
+Les denrées alimentaires non conformes à la modification du 28 mai 2025 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2027 et remises au consommateur jusqu’à épuisement des stocks.
 
 ###### Art. 162 Entrée en vigueur
 
@@ -1652,10 +1645,10 @@ Annexe 2
 
 | Produit | Critères d’examens | Valeur maximale UFC | Méthodes analytiques de référence |
 |---|---|---|---|
-| **1****Eau****minérale et eau de source** | [tab] | [tab] | [tab] |
+| **1****Eau****minérale et eau de source** |  |  |  |
 | 11 – à l’émergence | Germes aérobies mésophiles | 100/ml | EN/ISO 6222:1999 Température d’incubation: 30°C Durée d’incubation: 72 heures |
-| [tab] | Escherichia coli | nd/100 ml | EN/ISO 9308-1 |
-| [tab] | Entérocoques | nd/100 ml | EN/ISO 7899-2 |
+|  | Escherichia coli | nd/100 ml | EN/ISO 9308-1 |
+|  | Entérocoques | nd/100 ml | EN/ISO 7899-2 |
 | 12 – en récipient | *Escherichia coli* | nd/100 ml | EN/ISO 9308-1 |
 |  | Entérocoques | nd/100 ml | EN/ISO 7899-2 |
 |  | Pseudomonas aeruginosa | nd/100 ml | EN/ISO 16266 |
@@ -1718,7 +1711,7 @@ Les traitements et les substances ci-après sont autorisés pour les denrées al
 - 6. bentonite,
 - 7. gel de silice,
 - 8. charbons,
-- 9. adjuvants de filtration et adjuvants de précipitation chimiquement inertes (par exemple perlites, diatomite lavée, cellulose, polyamides insolubles, polyvinylpyrrolidone, polystyrène) conformes au règlement (CE) n<sup>o</sup> 1935/2004[^66],
+- 9. adjuvants de filtration et adjuvants de précipitation chimiquement inertes (par exemple perlites, diatomite lavée, cellulose, polyamides insolubles, polyvinylpyrrolidone, polystyrène) conformes au règlement (CE) n<sup>o</sup> 1935/2004[^73],
 - 10. adjuvants d’absorption chimiquement inertes conformes au Règlement (CE) n<sup>o</sup> 1935/2004 et utilisés pour réduire les teneurs en naringine et en limonoïdes des jus d’agrumes sans modifier sensiblement les teneurs en glucosides limonoïdes, en acides, en sucres (y compris les oligosaccharides) ou en minéraux.
 - 11. pour les jus de fruits: matières protéiques d’origine végétale issues de pois.
 
@@ -1871,15 +1864,19 @@ Annexe 8
 
 Annexe 9
 
-(art. 69, al. 4, 72, 74, al. 1 et 2, 75, al. 5, et 86, al. 1)
+(art. 69, al. 4, 72, 74, 75, al. 5, et 86, al. 1)
 
-# Pratiques et traitements œnologiques admis, avec limites et conditions[^67]
+# Pratiques et traitements œnologiques admis, avec limites et conditions
 
-Les pratiques et traitements œnologiques admis correspondent à ceux décrits dans les annexes I, II A et III A du règlement délégué (UE) 2019/934[^68]. Sauf mention explicite, la pratique ou le traitement décrits peuvent être utilisés pour le vin (1), le vin nouveau encore en fermentation (2), le vin de liqueur (3), le vin mousseux (4), le vin mousseux de qualité (5), le vin mousseux de qualité type aromatique (6), le vin mousseux gazéifié (7), le vin pétillant (8), le vin pétillant gazéifié (9) le moût de raisin (10), le moût de raisin partiellement fermenté (11), le moût de raisin partiellement fermenté issu de raisins passerillés (12), le moût de raisin concentré (13), le moût de raisin concentré rectifié (14), le vin de raisins passerillés (15), le vin de raisins surmûris (16), ainsi que le raisin frais et le moût partiellement fermenté destiné à la consommation humaine directe en l’état.
+Les pratiques et traitements œnologiques admis correspondent à ceux décrits dans les annexes I, II A et III A du règlement délégué (UE) 2019/934[^74]. Sauf mention explicite, la pratique ou le traitement décrits peuvent être utilisés pour le vin (1), le vin nouveau encore en fermentation (2), le vin de liqueur (3), le vin mousseux (4), le vin mousseux de qualité (5), le vin mousseux de qualité type aromatique (6), le vin mousseux gazéifié (7), le vin pétillant (8), le vin pétillant gazéifié (9) le moût de raisins (10), le moût de raisins partiellement fermenté (11), le moût de raisins partiellement fermenté issu de raisins passerillés (12), le moût de raisins concentré (13), le moût de raisins concentré rectifié (14), le vin de raisins passerillés (15), le vin de raisins surmûris (16), ainsi que le raisin frais et le moût partiellement fermenté destiné à la consommation humaine directe en l’état.
 
-La Suisse est considérée comme faisant partie de la zone C I, telle que définie à l’appendice I du règlement (UE) n<sup>o</sup> 1308/2013[^69].
+La Suisse est considérée comme faisant partie de la zone B, telle que définie à l’appendice I du règlement (UE) n<sup>o</sup> 1308/2013[^75].
 
-Les autres pratiques et traitements œnologiques admis selon la législation européenne sont aussi reconnus en respectant leurs conditions d’utilisation.
+Les pratiques et traitements œnologiques admis selon l’annexe VIII du règlement (UE) n<sup>o</sup> 1308/2013 sont aussi reconnus. En dérogation à:
+
+- a. l’annexe VIII, partie I, section A, point 2, point b, l’augmentation du titre alcoométrique volumique naturel ne peut dépasser 2,5 % vol.;
+- b. l’annexe VIII, partie I, section B, point 6, point b, en ce qui concerne le vin rouge, la limite maximale du titre alcoométrique total des raisins frais, du moût de raisins, du moût de raisins partiellement fermenté, du vin nouveau ou du vin peut être portée à 12,5 % vol.
+- c. l’annexe VIII, partie I, section B, point 6, point b, la limite maximale du titre alcoométrique total des raisins frais, du moût de raisins, du moût de raisins partiellement fermenté, du vin nouveau ou du vin utilisé pour la production de vins bénéficiant d’une appellation d’origine peut atteindre 15 % vol., pour autant que la législation cantonale le prévoit.
 
 Annexe 10
 
@@ -1961,7 +1958,7 @@ Annexe 15
 # Titre alcoométrique volumique minimal (teneur en alcool) des boissons spiritueuses
 
 - a. Pastis de Marseille, absinthe 45,0 %
-- b. Whisky, eau-de-vie de pomme de terre, pastis, Mistrà[^70] 40,0 %
+- b. Whisky, eau-de-vie de pomme de terre, pastis, Mistrà[^76] 40,0 %
 - c. Eau-de-vie de lies, eau-de-vie de bière, Sambuca 38,0 %
 - c<sup>bis</sup>. Topinambour 38,0 %
 - d. Eau-de-vie de vin, eau-de-vie de marc, marc, eau-de-vie de fruit, eau‑de‑vie de châtaigne, eau-de-vie de cidre, eau-de-vie de poiré, eau‑de‑vie de marc de fruit, eau-de-vie de lies de fruit, eau-de-vie de … obtenue par macération et distillation, *gin*, *gin* distillé, *London gin*, eau‑de-vie de gentiane, rhum, eau-de-vie d’herbes, *vodka*, *aquavit*eau‑de-vie de raisin sec ou raisin *brandy*, *Geist*, gentiane 37,5 %
@@ -2030,45 +2027,51 @@ Annexe 16
 [^26]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
 [^27]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
 [^28]: RS 817.022.17
-[^29]: Règlement (UE) no 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles et abrogeant les règlements (CEE) no 922/72, (CEE) no 234/79, (CE) no 1037/2001 et (CE) no 1234/2007 du Conseil, JO L 347 du 20.12.2013, p. 671; modifié en dernier lieu par le règlement (UE) 2016/791, JO L 135 du 24.5.2016, p. 1.
-[^30]: RS 916.140
-[^31]: Introduit par le ch. I de l’O du DFI du 3 janv. 2019, en vigueur depuis le 1er fév. 2019 (RO 2019 331).
-[^32]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2299).
+[^29]: Règlement (UE) no 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles et abrogeant les règlements (CEE) no 922/72, (CEE) no 234/79, (CE) no 1037/2001 et (CE) no 1234/2007 du Conseil, JO L 347 du 20.12.2013, p. 671; modifié en dernier lieu par le règlement (UE) 2024/1143, JO L 2024/1143, 23.4.2024.
+[^30]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 370).
+[^31]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 370).
+[^32]: RS 916.140
 [^33]: Introduit par le ch. I de l’O du DFI du 3 janv. 2019, en vigueur depuis le 1er fév. 2019 (RO 2019 331).
-[^34]: RS 916.140
-[^35]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
-[^36]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2299).
+[^34]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2299).
+[^35]: Introduit par le ch. I de l’O du DFI du 3 janv. 2019, en vigueur depuis le 1er fév. 2019 (RO 2019 331).
+[^36]: RS 916.140
 [^37]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
 [^38]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2299).
-[^39]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2299).
-[^40]: Abrogés par le ch. I de l’O du DFI du 3 janv. 2019, avec effet au 1er fév. 2019 (RO 2019 331).
-[^41]: Abrogé par le ch. I de l’O du DFI du 3 janv. 2019, avec effet au 1er fév. 2019 (RO 2019 331).
-[^42]: Nouvelle teneur selon le ch. I de l’O du DFI du 3 janv. 2019, en vigueur depuis le 1er fév. 2019 (RO 2019 331).
-[^43]: RS 817.022.16
+[^39]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
+[^40]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2299).
+[^41]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2299).
+[^42]: Abrogés par le ch. I de l’O du DFI du 3 janv. 2019, avec effet au 1er fév. 2019 (RO 2019 331).
+[^43]: Abrogé par le ch. I de l’O du DFI du 3 janv. 2019, avec effet au 1er fév. 2019 (RO 2019 331).
 [^44]: Nouvelle teneur selon le ch. I de l’O du DFI du 3 janv. 2019, en vigueur depuis le 1er fév. 2019 (RO 2019 331).
-[^45]: RS 916.140
-[^46]: Abrogé par le ch. I de l’O du DFI du 8 déc. 2023, avec effet au 1er fév. 2024 (RO 2024 6).
-[^47]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
-[^48]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
-[^49]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
-[^50]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
-[^51]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
-[^52]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
-[^53]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2299).
-[^54]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
-[^55]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2299).
+[^45]: RS 817.022.16
+[^46]: Cf. note de bas de page relative à l’art. 61, al. 3.
+[^47]: Introduit par le ch. I de l’O du DFI du 28 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 370).
+[^48]: Nouvelle teneur selon le ch. I de l’O du DFI du 3 janv. 2019, en vigueur depuis le 1er fév. 2019 (RO 2019 331).
+[^49]: RS 916.140
+[^50]: Cf. note de bas de page relative à l’art. 61, al. 3.
+[^51]: Introduit par le ch. I de l’O du DFI du 28 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 370).
+[^52]: Abrogés par le ch. I de l’O du DFI du 28 mai 2025, avec effet au 1er juil. 2025 (RO 2025 370).
+[^53]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
+[^54]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
+[^55]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
 [^56]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
-[^57]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
-[^58]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
-[^59]: RS 910.12
-[^60]: RS 817.022.16
-[^61]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
-[^62]: [RO 2005 5929, 2013 4915]
-[^63]: [RO 2013 4977]
-[^64]: [RO 2005 6135, 2006 4975, 2008 1021, 2009 2023, 2013 5017]
-[^65]: Introduit par le ch. I de l’O du DFI du 27 mai 2020 (RO 2020 2299). Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
-[^66]: Règlement (CE) no 1935/2004 du Parlement européen et du Conseil du 27 octobre 2004 concernant les matériaux et objets destinés à entrer en contact avec des denrées alimentaires et abrogeant les directives 80/590/CEE et 89/109/CEE; JO L 338 du 13.11.2004, p. 4; modifié en dernier lieu par le règlement (CE) no 596/2009, JO L 188 du 18.7.2009, p. 14.
-[^67]: Non publiée au RO. Cette liste peut être obtenue auprès de l’OSAV, Schwarzenburgstrasse 155, 3003 Berne ou être consultée sur Internet, à l’adresse suivante: www.osav.admin.ch > Aliments et nutrition > Bases légales et documents d’application > Législation
-[^68]: Règlement délégué (UE) 2019/934 de la Commission du 12 mars 2019 complétant le règlement (UE) no 1308/2013 du Parlement européen et du Conseil en ce qui concerne les zones viticoles où le titre alcoométrique peut être augmenté, les pratiques œnologiques autorisées et les restrictions applicables à la production et à la conservation de produits de la vigne, le pourcentage minimal d’alcool pour les sous-produits et leur élimination, et la publication des fiches de l’OIV, JO L 149 du 7.6.2019, p. 1
-[^69]: Cf. note de bas de page relative à l’art. 61, al. 3.
-[^70]: Le titre alcoométrique volumique minimal du Mistrà est de 40 % et son titre alcoométrique volumique maximal est de 47,0 %.
+[^57]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
+[^58]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
+[^59]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2299).
+[^60]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
+[^61]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2299).
+[^62]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
+[^63]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2299).
+[^64]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
+[^65]: RS 910.12
+[^66]: RS 817.022.16
+[^67]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
+[^68]: [RO 2005 5929, 2013 4915]
+[^69]: [RO 2013 4977]
+[^70]: [RO 2005 6135, 2006 4975, 2008 1021, 2009 2023, 2013 5017]
+[^71]: Introduit par le ch. I de l’O du DFI du 27 mai 2020 (RO 2020 2299). Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
+[^72]: Introduit par le ch. I de l’O du DFI du 28 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 370).
+[^73]: Règlement (CE) no 1935/2004 du Parlement européen et du Conseil du 27 octobre 2004 concernant les matériaux et objets destinés à entrer en contact avec des denrées alimentaires et abrogeant les directives 80/590/CEE et 89/109/CEE; JO L 338 du 13.11.2004, p. 4; modifié en dernier lieu par le règlement (CE) no 596/2009, JO L 188 du 18.7.2009, p. 14.
+[^74]: Règlement délégué (UE) 2019/934 de la Commission du 12 mars 2019 complétant le règlement (UE) no 1308/2013 du Parlement européen et du Conseil en ce qui concerne les zones viticoles où le titre alcoométrique peut être augmenté, les pratiques œnologiques autorisées et les restrictions applicables à la production et à la conservation de produits de la vigne, le pourcentage minimal d’alcool pour les sous-produits et leur élimination, et la publication des fiches de l’OIV, JO L 149 du 7.6.2019, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2022/68, JO L 12 du 19.1.2022, p. 1.
+[^75]: Cf. note de bas de page relative à l’art. 61, al. 3.
+[^76]: Le titre alcoométrique volumique minimal du Mistrà est de 40 % et son titre alcoométrique volumique maximal est de 47,0 %.
