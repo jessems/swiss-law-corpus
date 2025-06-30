@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.121"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/144.121/versions/4271/show_as_json"
+version: "2025-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/144.121/versions/4309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4181"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Bau- und Umweltschutzdirektion
 
-Vom 07.02.2018 (Stand 01.01.2024)
+Vom 07.02.2018 (Stand 01.07.2025)
 
 Die Bau- und Umweltschutzdirektion des Kantons Basel-Landschaft,
 
@@ -25,20 +25,20 @@ beschliesst:
 
 <sup>1</sup> Die Vorsteherin oder der Vorsteher der Bau- und Umweltschutzdirektion («Direktion») ist zuständig für die Bewilligung von:
 
-- a. einmaligen Ausgaben von CHF 200'000.– bis CHF 300‘000.–;
-- b. wiederkehrenden Ausgaben von CHF 80'000.– bis CHF 100‘000.–;
-- c. einmaligen Ausgaben gemäss § 38 Abs. 1 Bst. b Vo FHG von CHF 300'000.– bis CHF 500‘000.–.
+- a. \* einmaligen Ausgaben von mehr als CHF 200'000.– und bis CHF 300‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 80'000.– und bis CHF 100‘000.–;
+- c. \* einmaligen Ausgaben gemäss § 38 Abs. 1 Bst. b Vo FHG von mehr als CHF 300'000.– und bis CHF 500‘000.–.
 
-<sup>2</sup> Die Bereichsleitenden der Direktion sind zuständig für die Bewilligung von:
+<sup>2</sup> Die Dienststellenleitenden der Direktion sind zuständig für die Bewilligung von: \*
 
-- a. einmaligen Ausgaben von CHF 100'000.– bis CHF 200'000.–;
-- b. wiederkehrenden Ausgaben von CHF 50'000.– bis CHF 80'000.–;
-- c. einmaligen Ausgaben gemäss § 38 Abs. 1 Bst. b Vo FHG von CHF 100'000.– bis CHF 300'000.–.
+- a. \* einmaligen Ausgaben von mehr als CHF 100'000.– und bis CHF 200'000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 50'000.– und bis CHF 80'000.–;
+- c. \* einmaligen Ausgaben gemäss § 38 Abs. 1 Bst. b Vo FHG von mehr als CHF 100'000.– und bis CHF 300'000.–.
 
-<sup>3</sup> Die auf die Bereichsleitenden der Direktion nächstfolgende Hierarchiestufe ist zuständig für die Bewilligung von: \*
+<sup>3</sup> Die auf die Dienststellenleitenden der Direktion nächstfolgende Hierarchiestufe ist zuständig für die Bewilligung von: \*
 
-- a. einmaligen Ausgaben von CHF 50'000.– bis CHF 100'000.–;
-- b. wiederkehrenden Ausgaben von CHF 10'000.– bis CHF 50'000.–.
+- a. \* einmaligen Ausgaben von mehr als CHF 50'000.– und bis CHF 100'000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 10'000.– und bis CHF 50'000.–.
 
 <sup>4</sup> Die auf § 1 Abs. 3 nächstfolgende Hierarchiestufe ist zuständig für die Bewilligung von: \*
 
@@ -74,13 +74,33 @@ GS 2018.016
 | 07.02.2018 | 01.01.2018 | Erlass | Erstfassung | GS 2018.016 |
 | 07.11.2023 | 01.01.2024 | § 1 Abs. 3 | geändert | GS 2023.112 |
 | 07.11.2023 | 01.01.2024 | § 1 Abs. 4 | geändert | GS 2023.112 |
+| 03.06.2025 | 01.07.2025 | § 1 Abs. 1, Bst. a. | geändert | GS 2025.038 |
+| 03.06.2025 | 01.07.2025 | § 1 Abs. 1, Bst. b. | geändert | GS 2025.038 |
+| 03.06.2025 | 01.07.2025 | § 1 Abs. 1, Bst. c. | geändert | GS 2025.038 |
+| 03.06.2025 | 01.07.2025 | § 1 Abs. 2 | geändert | GS 2025.038 |
+| 03.06.2025 | 01.07.2025 | § 1 Abs. 2, Bst. a. | geändert | GS 2025.038 |
+| 03.06.2025 | 01.07.2025 | § 1 Abs. 2, Bst. b. | geändert | GS 2025.038 |
+| 03.06.2025 | 01.07.2025 | § 1 Abs. 2, Bst. c. | geändert | GS 2025.038 |
+| 03.06.2025 | 01.07.2025 | § 1 Abs. 3 | geändert | GS 2025.038 |
+| 03.06.2025 | 01.07.2025 | § 1 Abs. 3, Bst. a. | geändert | GS 2025.038 |
+| 03.06.2025 | 01.07.2025 | § 1 Abs. 3, Bst. b. | geändert | GS 2025.038 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 07.02.2018 | 01.01.2018 | Erstfassung | GS 2018.016 |
+| § 1 Abs. 1, Bst. a. | 03.06.2025 | 01.07.2025 | geändert | GS 2025.038 |
+| § 1 Abs. 1, Bst. b. | 03.06.2025 | 01.07.2025 | geändert | GS 2025.038 |
+| § 1 Abs. 1, Bst. c. | 03.06.2025 | 01.07.2025 | geändert | GS 2025.038 |
+| § 1 Abs. 2 | 03.06.2025 | 01.07.2025 | geändert | GS 2025.038 |
+| § 1 Abs. 2, Bst. a. | 03.06.2025 | 01.07.2025 | geändert | GS 2025.038 |
+| § 1 Abs. 2, Bst. b. | 03.06.2025 | 01.07.2025 | geändert | GS 2025.038 |
+| § 1 Abs. 2, Bst. c. | 03.06.2025 | 01.07.2025 | geändert | GS 2025.038 |
 | § 1 Abs. 3 | 07.11.2023 | 01.01.2024 | geändert | GS 2023.112 |
+| § 1 Abs. 3 | 03.06.2025 | 01.07.2025 | geändert | GS 2025.038 |
+| § 1 Abs. 3, Bst. a. | 03.06.2025 | 01.07.2025 | geändert | GS 2025.038 |
+| § 1 Abs. 3, Bst. b. | 03.06.2025 | 01.07.2025 | geändert | GS 2025.038 |
 | § 1 Abs. 4 | 07.11.2023 | 01.01.2024 | geändert | GS 2023.112 |
 
 [^1]: SGS 310.11
