@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "fr"
-version: "2024-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/7993/show_as_json"
+version: "2025-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/8180/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la chasse du sanglier
 
-du 18.03.2024 (version entrée en vigueur le 01.07.2024)
+du 06.05.2025 (version entrée en vigueur le 01.07.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,13 +31,13 @@ Arrête:
 
 ###### Art. 1 But et champ d'application
 
-<sup>1</sup> La présente ordonnance a pour but d'ouvrir la période de chasse du sanglier au mois de juillet 2024, afin de réduire les dommages causés dans le domaine agricole.
+<sup>1</sup> La présente ordonnance a pour but d'ouvrir la période de chasse du sanglier au mois de juillet 2025, afin de réduire les dommages causés dans le domaine agricole.
 
 <sup>2</sup> Pour le reste, les législations fédérale et cantonale sur la chasse sont applicables.
 
 ###### Art. 2 Lieux
 
-<sup>1</sup> La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 1001, 1002, 1004, 1005, 1101, 1103, 1105, 1301, 1302, 1303, 1304, 1305, 1306, 1401, 1405, 1406, 1501, 1502, 1503 et 1504.
+<sup>1</sup> La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0501, 0503, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 0803, 1001, 1002, 1004, 1005, 1101, 1103, 1105, 1301, 1302, 1303, 1304, 1305, 1306, 1401, 1405, 1406, 1501, 1502, 1503 et 1504.
 
 [Bild]
 
@@ -63,28 +63,28 @@ Arrête:
 
 <sup>1</sup> La participation à la chasse d'été du sanglier est subordonnée à l'acquisition du permis de base ainsi que d'un permis spécial, moyennant paiement d'une taxe de 50 francs.
 
-<sup>2</sup> Le permis spécial peut être demandé auprès de la préfecture du 15 au 30 juin 2024.
+<sup>2</sup> Le permis spécial peut être demandé auprès de la préfecture du 15 au 30 juin 2025.
 
 ###### Art. 7 Annonce et contrôle des animaux abattus
 
 <sup>1</sup> Le tir d'un sanglier doit être annoncé, au plus tard jusqu'à la fin des horaires de chasse mentionnés à l'article 5 al. 1 et 2, par un appel téléphonique au ou à la garde-faune de la région qui décide et organise si nécessaire le contrôle.
 
-<sup>2</sup> Tout tir doit être annoncé immédiatement au Centre d'engagement et d'alarme de la Police cantonale (CEA, T +41 26 304 17 17).
+<sup>2</sup> Tout tir doit être annoncé immédiatement au Centre d'engagement et d'alarme de la Police cantonale (CEA, T +41 26 347 01 17).
 
 ###### Art. 8 Dispositions pénales
 
-<sup>1</sup> Constituent des contraventions, au sens de l'article 54 al. 1 let. b et al. 3 LCha, les infractions aux articles 2 à 7 de la présente ordonnance.
+<sup>1</sup> Constituent des contraventions, au sens de l'article 54 al. 1 let. b et 3 LCha, les infractions aux articles 2 à 7 de la présente ordonnance.
 
-2024_025
+2025_024
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 18.03.2024 | Acte | acte de base | 01.07.2024 | 2024_025 |
+| 06.05.2025 | Acte | acte de base | 01.07.2025 | 2025_024 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 18.03.2024 | 01.07.2024 | 2024_025 |
+| Acte | acte de base | 06.05.2025 | 01.07.2025 | 2025_024 |
