@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Geschäftsreglement des Regierungsrates"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249404/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.1
 
 Geschäftsreglement des Regierungsrates * (GRR)
-vom 19. Dezember 1989 (Stand 1. Januar 2025)
+vom 19. Dezember 1989 (Stand 1. Juli 2025)
 
 1. Regierungsrat
 1.1. Allgemeines
@@ -464,6 +464,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
@@ -498,6 +499,7 @@ Beschluss
 24.03.2020
 22.02.2022
 23.04.2024
+27.05.2025
 10.12.2013
 29.04.2014
 08.12.2015
@@ -528,6 +530,7 @@ Inkrafttreten
 01.06.2020
 01.06.2022
 01.06.2024
+01.07.2025
 01.01.2014
 01.06.2014
 01.01.2016
@@ -565,6 +568,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
 ABl. 26/2020
@@ -588,6 +592,7 @@ ABl. 13/2016
 ABl. 13/2020
 ABl. 8/2022
 ABl. 17/2024
+ABl. 23/2025
 ABl. 50/2013
 ABl. 19/2014
 ABl. 50/2015
@@ -620,7 +625,7 @@ Departement für Justiz und Sicherheit (DJS)
 Chefin:
 Stellvertreter:
 
-Sonja Wiesmann
+Ruth Faller Graf
 Dominik Diezi
 
 Departement für Bau und Umwelt (DBU)
@@ -635,7 +640,7 @@ Chef:
 Stellvertreterin:
 
 Urs Martin
-Sonja Wiesmann
+Ruth Faller Graf
 
 1
 
