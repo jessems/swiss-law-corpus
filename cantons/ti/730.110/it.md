@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "730.110"
 title: "Regolamento di applicazione della legge sulle commesse pubbliche e del concordato intercantonale sugli appalti pubblici"
 lang: "it"
-version: "2024-01-26"
-source: "https://www.lexfind.ch/tolv/234835/it"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254083/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22459"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Regolamento
 di applicazione della legge sulle commesse pubbliche e del concordato
 intercantonale sugli appalti pubblici
 (RLCPubb/CIAP)1
-del 12 settembre 2006 (stato 26 gennaio 2024)
+del 12 settembre 2006 (stato 1° luglio 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulle commesse pubbliche del 20 febbraio 2001 e l’art. 2 del decreto legislativo
@@ -224,7 +224,7 @@ descrizione delle prestazioni, compresi il genere e la quantità oppure, se la q
 una stima corrispondente, nonché eventuali opzioni;
 d) scadenza di esecuzione o fornitura della prestazione, ivi compresi luogo e tempi della
 prestazione;
-e) suddivisone in lotti, limitazione del numero di lotti e autorizzazione di offerte parziali;
+e) suddivisione in lotti, limitazione del numero di lotti e autorizzazione di offerte parziali;
 f) eventuali limitazioni di consorzio o l’autorizzazione di subappalti;
 g) possibilità di presentare varianti;
 h) termine di presentazione delle offerte o delle domande di partecipazione;
@@ -557,7 +557,7 @@ Autocertificazione liberatoria e svincolo dal segreto d’ufficio
 Art. 39a45 1L’autocertificazione, sostitutiva, della produzione dei documenti richiesti dagli art. 34 e
 39 è ammessa quale documento di portata giuridica accresciuta ai sensi dell’art. 110 cpv. 4 del
 Codice penale svizzero, se il valore della commessa è inferiore a 20'000 franchi (IVA esclusa) e nei
-casi di cui all’art. 7 cpv. 3 lett. a-f della legge. Per valori inferiori a 2'000 franchi (IVA esclusa) anche
+casi di cui all’art. 7 cpv. 3 lett. a−f della legge. Per valori inferiori a 5'000 franchi (IVA esclusa) anche
 l’autocertificazione non è necessaria.46
 2L’autorità di vigilanza può concedere deroghe al limite di 20'000 franchi (IVA esclusa) per casi
 giustificati da motivi particolari.47
@@ -597,7 +597,8 @@ Capitolo V
 Offerte
 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2016,
 383.
-46 Cpv. modificato dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
+46 Cpv. modificato dal R 25.6.2025; in vigore dal 1.7.2025 - BU 2025, 141; precedente modifica: BU 2022,
+31.
 47 Cpv. modificato dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
 48 Art. introdotto dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
 49 Art. introdotto dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
@@ -607,6 +608,7 @@ Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; preceden
 9
 
 730.110
+
 Contenuto e verifica dell’offerta
 Art. 4051 1L’offerta, allestita in forma scritta, chiara ed univoca, deve essere compilata in ogni sua
 parte.
@@ -653,7 +655,6 @@ Varianti
 Art. 4659 1La presentazione di varianti è ammessa solo se consentita dal bando e quale alternativa
 all’offerta di base, la cui presentazione resta obbligatoria.
 2Il committente non è tenuto ad entrare in materia della variante.
-
 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 Cpv. modificato dal R 25.5.2022; in vigore dal 1.6.2022 - BU 2022, 135.
 53 Art. abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedenti modifiche: BU 2012,
