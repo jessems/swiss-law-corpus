@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/871_893_899"
 title: "Loi fédérale du 25 juin 1954 sur les brevets d'invention (Loi sur les brevets, LBI)"
 short: "LBI"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20230701-fr-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20250701-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les brevets d’invention
 
 (Loi sur les brevets, LBI)[^1]
 
-du 25 juin 1954 (État le 1<sup>er</sup> juillet 2023)
+du 25 juin 1954 (État le 1<sup>er</sup> juillet 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1181,67 +1181,89 @@ Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal adminis
 
 <sup>3</sup> …[^193]
 
-## Chapitre 4[^194] <br>Intervention de l’Office fédéral de la douane et de la sécurité des frontières[^195]
+## Chapitre 4[^194] Interventions lors de l’introduction de marchandises sur le territoire douanier ou de leur acheminement hors de celui‑ci[^195]
 
 ### A. Dénonciation de marchandises suspectes
 
-###### Art. 86a
+###### Art. 86a[^196]
 
-<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer le titulaire du brevet lorsqu’il y a lieu de soupçonner que l’introduction dans le territoire douanier suisse de marchandises portant atteinte à un brevet valable en Suisse ou leur sortie sont imminentes.[^196]
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer le titulaire du brevet lorsqu’il y a lieu de soupçonner que l’introduction sur le territoire douanier de marchandises portant atteinte à un brevet valable en Suisse ou l’acheminement de telles marchandises hors du territoire douanier sont imminents.
 
-<sup>2</sup> Dans ce cas, l’OFDF est habilité à retenir les marchandises pendant trois jours ouvrables afin de permettre au titulaire de déposer une demande au sens de l’art. 86*b,* al. 1.
+<sup>2</sup> Dans ce cas, il est habilité à retenir les marchandises pendant trois jours ouvrables afin de permettre aux personnes concernées de déposer une demande au sens de l’art. 86*b*.
 
 ### B. Demande d’intervention
 
-###### Art. 86b
+###### Art. 86b[^197]
 
-<sup>1</sup> Si le titulaire du brevet ou le preneur de licence qui a qualité pour agir ont des indices concrets permettant de soupçonner que l’introduction dans le territoire douanier suisse de marchandises portant atteinte à un brevet valable en Suisse ou leur sortie sont imminentes, ils peuvent demander par écrit à l’OFDF de refuser la mainlevée de ces marchandises.[^197]
+<sup>1</sup> Lorsque le titulaire du brevet ou le preneur de licence ayant qualité pour agir a des indices concrets que l’introduction sur le territoire douanier de marchandises portant atteinte à un brevet valable en Suisse ou l’acheminement de telles marchandises hors du territoire douanier sont imminents, il peut demander par écrit à l’OFDF de refuser la mainlevée des marchandises.
 
-<sup>2</sup> Le requérant fournit à l’OFDF toutes les indications dont il dispose et dont celui-ci a besoin pour statuer sur la demande; il lui remet notamment une description précise des marchandises.
+<sup>2</sup>
 
-<sup>3</sup> L’OFDF statue définitivement sur la demande. Il peut percevoir un émolument pour couvrir les frais administratifs.
+Le requérant peut par la même occasion demander par écrit que les marchandises soient détruites:
+
+- a. selon la procédure ordinaire (art. 86*f* à 86*k*), ou
+- b. selon la procédure simplifiée (art. 86*l*) s’il s’agit d’un petit envoi.
+
+<sup>3</sup> Dans la demande visée à l’al. 2, il peut exiger que les marchandises lui soient remises afin qu’il les détruise lui-même.
+
+<sup>4</sup> La demande visée à l’al. 2, let. a, ne donne pas lieu à une prolongation des délais prévus à l’art. 86*c*, al. 3 et 4, pour l’obtention de mesures provisionnelles.
+
+<sup>5</sup> Le Conseil fédéral détermine ce qu’il faut entendre par petit envoi; ce faisant, il tient compte notamment du nombre d’unités contenues dans un envoi.
+
+<sup>6</sup> Le requérant fournit à l’OFDF toutes les indications dont il dispose et dont celui-ci a besoin pour statuer sur la demande, notamment une description précise des marchandises.
+
+<sup>7</sup> L’OFDF statue définitivement sur la demande. Il peut percevoir un émolument pour couvrir les frais administratifs.
 
 ### C. Rétention des marchandises
 
-###### Art. 86c
+###### Art. 86c[^198]
 
-<sup>1</sup> Si, à la suite d’une demande au sens de l’art. 86*b*, al. 1, l’OFDF a des raisons fondées de soupçonner l’introduction dans le territoire suisse de marchandises portant atteinte à un brevet valable en Suisse ou leur sortie, il en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des marchandises, d’autre part.[^198]
+<sup>1</sup>
 
-<sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, il retient les marchandises durant dix jours ouvrables au plus à compter du moment de l’information au sens de l’al. 1.
+Lorsque, à la suite d’une demande d’intervention au sens de l’art. 86*b*, al. 1, l’OFDF a des raisons de soupçonner que les marchandises destinées à être introduites sur le territoire douanier ou à être acheminées hors de celui-ci portent atteinte à un brevet valable en Suisse, il:
 
-<sup>3</sup> Si les circonstances le justifient, il peut retenir les marchandises pendant une durée supplémentaire de dix jours ouvrables au plus.
+- a. retient les marchandises, et
+- b. en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des marchandises, de l’autre.
 
-### D. Échantillons
+<sup>2</sup> Si une demande de destruction d’un petit envoi (art. 86*b*, al. 2, let. b) a été déposée avec la demande d’intervention visée à l’art. 86*b*, al. 1, la procédure est régie uniquement par l’art. 86*l*.
 
-###### Art. 86d
+<sup>3</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’OFDF retient les marchandises durant dix jours ouvrables au plus à compter du moment où il l’a informé conformément à l’al. 1, let. b.
 
-<sup>1</sup> Sur demande, l’OFDF est habilité, pendant la durée de la rétention des marchandises, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les marchandises retenues.
+<sup>4</sup> Si les circonstances le justifient, il peut prolonger ce délai de dix jours ouvrables au plus.
 
-<sup>2</sup> Le requérant supporte les frais liés au prélèvement et à l’envoi des échantillons.
+<sup>5</sup> Lorsqu’il s’agit d’un petit envoi, il peut confier à l’IPI la responsabilité d’informer le requérant conformément à l’al. 1, let. b, et de conduire la suite de la procédure.
 
-<sup>3</sup> Une fois l’examen des échantillons effectué, ceux-ci doivent être restitués, pour autant que cela se justifie. Si des échantillons demeurent chez le requérant, ils sont soumis aux dispositions de la législation douanière.
+### D. Spécimens ou échantillons
+
+###### Art. 86d[^199]
+
+<sup>1</sup> Sur demande, l’OFDF est habilité, pendant la durée de la rétention des marchandises, à remettre ou à envoyer au requérant des spécimens ou des échantillons à des fins d’examen ou à le laisser examiner sur place les marchandises retenues.
+
+<sup>2</sup> Le requérant supporte les frais liés au prélèvement et à l’envoi des spécimens ou des échantillons.
+
+<sup>3</sup> Une fois l’examen des spécimens ou des échantillons effectué, ceux-ci doivent être restitués, pour autant que cela se justifie. Si des spécimens ou des échantillons demeurent chez le requérant, ils sont soumis aux dispositions de la législation douanière.
 
 ### E. Protection des secrets de fabrication ou d’affaires
 
 ###### Art. 86e
 
-<sup>1</sup> En même temps que la communication visée à l’art. 86*c*, al. 1, l’OFDF informe le déclarant, le possesseur ou le propriétaire des marchandises de la possibilité, prévue à l’art. 86*d*, al. 1, de remettre des échantillons au requérant ou de le laisser examiner sur place les marchandises retenues.
+<sup>1</sup> En même temps que la communication visée à l’art. 86*c*, al. 1, l’OFDF informe le déclarant, le possesseur ou le propriétaire des marchandises de la possibilité, prévue à l’art. 86*d*, al. 1, de remettre des spécimens ou des échantillons au requérant ou de le laisser examiner sur place les marchandises retenues.[^200]
 
 <sup>2</sup> Le déclarant, le possesseur ou le propriétaire des marchandises peut demander d’assister à l’examen afin de protéger ses secrets de fabrication ou d’affaires.
 
-<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des marchandises, l’OFDF peut refuser la remise d’échantillons.
+<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des marchandises, l’OFDF peut refuser la remise de spécimens ou d’échantillons.[^201]
 
-### F. Demande de destruction des marchandises
-
-#### I. Procédure
+#### I. Procédure[^202]
 
 ###### Art. 86f
 
-<sup>1</sup> Lorsqu’il dépose une demande au sens de l’art. 86*b*, al. 1, le requérant peut demander par écrit à l’OFDF la destruction des marchandises.
+F. Information concernant la demande de destruction des marchandises
 
-<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’OFDF en informe le déclarant, le possesseur ou le propriétaire des marchandises dans le cadre de l’information visée à l’art. 86*c*, al. 1.
+<sup>1</sup> …[^203]
 
-<sup>3</sup> La demande de destruction ne donne pas lieu à une prolongation des délais prévus à l’art. 86*c*, al. 2 et 3, pour l’obtention de mesures provisionnelles.
+<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’OFDF[^204] en informe le déclarant, le possesseur ou le propriétaire des marchandises dans le cadre de l’information visée à l’art. 86*c*, al. 1.
+
+<sup>3</sup> …[^205]
 
 #### II. Approbation
 
@@ -1249,13 +1271,13 @@ Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal adminis
 
 <sup>1</sup> La destruction des marchandises requiert l’approbation du déclarant, du possesseur ou du propriétaire.
 
-<sup>2</sup> L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le propriétaire des marchandises ne s’oppose pas expressément à leur destruction dans les délais prévus à l’art. 86*c*, al. 2 et 3.
+<sup>2</sup> L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le propriétaire des marchandises ne s’oppose pas expressément à leur destruction dans les délais prévus à l’art. 86*c*, al. 2 et 3[^206].
 
 #### III. Moyens de preuve
 
-###### Art. 86h
+###### Art. 86h[^207]
 
-Avant la destruction des marchandises, l’OFDF prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
+Avant la destruction des marchandises, l’OFDF prélève des spécimens ou des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
 
 #### IV. Dommages-intérêts
 
@@ -1263,7 +1285,7 @@ Avant la destruction des marchandises, l’OFDF prélève des échantillons et l
 
 <sup>1</sup> Si la destruction des marchandises se révèle infondée, le requérant répond seul du dommage qui en résulte.
 
-<sup>2</sup> Si le déclarant, le possesseur ou le propriétaire des marchandises donne son approbation par écrit à leur destruction et que celle-ci se révèle par la suite infondée, le requérant ne peut être tenu de verser des dommages-intérêts.
+<sup>2</sup> Si le déclarant, le possesseur ou le propriétaire des marchandises donne son approbation par écrit pour leur destruction et si celle-ci se révèle par la suite infondée, le requérant ne peut être tenu de verser des dommages-intérêts.[^208]
 
 #### V. Coûts
 
@@ -1271,7 +1293,7 @@ Avant la destruction des marchandises, l’OFDF prélève des échantillons et l
 
 <sup>1</sup> Le requérant supporte les frais liés à la destruction des marchandises.
 
-<sup>2</sup> La question des coûts liés au prélèvement et à la conservation des échantillons au sens de l’art. 86*h* est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts prévus à l’art. 86*i*, al. 1.
+<sup>2</sup> La question des coûts liés au prélèvement et à la conservation des spécimens ou des échantillons au sens de l’art. 86*h* est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 86*i*, al. 1.[^209]
 
 ### G. Déclaration de responsabilité et dommages-intérêts
 
@@ -1279,103 +1301,124 @@ Avant la destruction des marchandises, l’OFDF prélève des échantillons et l
 
 <sup>1</sup> Si la rétention des marchandises risque d’occasionner un dommage, l’OFDF peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, il peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
 
-<sup>2</sup> Le requérant est tenu de réparer le dommage causé par la rétention des marchandises et par le prélèvement d’échantillons si des mesures provisionnelles n’ont pas été ordonnées ou si elles se sont révélées infondées.
+<sup>2</sup> Le requérant est tenu de réparer le dommage causé par la rétention des marchandises et par le prélèvement de spécimens ou d’échantillons si des mesures provisionnelles n’ont pas été ordonnées ou si elles se sont révélées infondées.[^210]
+
+### H. Procédure simplifiée de destruction de petits envois
+
+###### Art. 86l[^211]
+
+<sup>1</sup>
+
+S’il s’agit d’un petit envoi, l’OFDF retient les marchandises:
+
+- a. si, à la suite d’une demande d’intervention au sens de l’art. 86*b*, al. 1, il a des raisons de soupçonner que ces marchandises destinées à être introduites sur le territoire douanier ou à être acheminées hors de celui-ci portent atteinte à un brevet valable en Suisse, et
+- b. si une demande de destruction d’un petit envoi (art. 86*b*, al. 2, let. b) a été déposée.
+
+<sup>2</sup> Il peut confier à l’IPI la responsabilité de la suite de la procédure.
+
+<sup>3</sup> L’autorité compétente informe le déclarant, le possesseur ou le propriétaire de son soupçon et de la rétention des marchandises et lui signifie que les marchandises seront détruites s’il ne s’y oppose pas expressément dans les dix jours ouvrables à compter de la réception de l’information.
+
+<sup>4</sup> Si le déclarant, le possesseur ou le propriétaire s’oppose expressément à la destruction dans le délai visé à l’al. 3, l’autorité compétente en informe le requérant. Pour la suite de la procédure, les art. 86*c*, al. 3 et 4, 86*d*, 86*e* et 86*k* s’appliquent par analogie.
+
+<sup>5</sup> Si le déclarant, le possesseur ou le propriétaire consent à la destruction ou s’il ne donne pas son avis dans le délai prévu à l’al. 3, l’autorité compétente détruit les marchandises aux frais du requérant au plus tôt trois mois à compter de l’information visée à l’al. 3 ou les confie au requérant en vue de leur destruction si celui-ci l’a requis conformément à l’art. 86*b*, al. 3. Toute demande de dommages-intérêts du requérant à l’égard du déclarant, du possesseur ou du propriétaire est exclue.
+
+<sup>6</sup> L’autorité compétente informe le requérant de la quantité des marchandises détruites en vertu de l’al. 5, de leur nature ainsi que des expéditeurs en Suisse ou à l’étranger.
 
 # Titre quatrième …
 
-###### Art. 87 à 90[^199]
+###### Art. 87 à 90[^212]
 
-###### Art. 91 à 94[^200]
+###### Art. 91 à 94[^213]
 
-###### Art. 95[^201]
+###### Art. 95[^214]
 
-###### Art. 96 à 101[^202]
+###### Art. 96 à 101[^215]
 
-###### Art. 102 et 103[^203]
+###### Art. 102 et 103[^216]
 
-###### Art. 104 à 106[^204]
+###### Art. 104 à 106[^217]
 
-###### Art. 106a[^205]
+###### Art. 106a[^218]
 
-###### Art. 107 et 108[^206]
+###### Art. 107 et 108[^219]
 
-# Titre cinquième Demandes de brevet européen et brevets européens[^207]
+# Titre cinquième Demandes de brevet européen et brevets européens[^220]
 
-## Chapitre 1 Droit applicable[^208]
+## Chapitre 1 Droit applicable[^221]
 
 ### Champ d’application de la loi; relation avec la convention sur le brevet européen
 
-###### Art. 109[^209]
+###### Art. 109[^222]
 
 <sup>1</sup> Le présent titre s’applique aux demandes de brevet européen et aux brevets européens qui produisent effet en Suisse.
 
-<sup>2</sup> Les autres dispositions de la présente loi sont applicables, à moins que la convention du 5 octobre 1973 sur la délivrance de brevets européens (convention sur le brevet européen)[^210] ou le présent titre n’en disposent autrement.
+<sup>2</sup> Les autres dispositions de la présente loi sont applicables, à moins que la convention du 5 octobre 1973 sur la délivrance de brevets européens (convention sur le brevet européen)[^223] ou le présent titre n’en disposent autrement.
 
 <sup>3</sup> Le texte de la convention sur le brevet européen qui lie la Suisse l’emporte sur la présente loi.
 
-## Chapitre 2 Effets de la demande de brevet européen et du brevet européen, modifications quant à l’existence du brevet européen[^211]
+## Chapitre 2 Effets de la demande de brevet européen et du brevet européen, modifications quant à l’existence du brevet européen[^224]
 
 ### A. Principe
 
-#### I. Effets<sup>[^212]</sup>
+#### I. Effets<sup>[^225]</sup>
 
-###### Art. 110[^213]
+###### Art. 110[^226]
 
 La demande de brevet européen à laquelle une date de dépôt a été attribuée et le brevet européen produisent en Suisse les mêmes effets qu’une demande de brevet présentée en bonne et due forme à l’IPI et qu’un brevet délivré par ce bureau.
 
 #### II. Modifications quant à l’existence du brevet
 
-###### Art. 110a[^214]
+###### Art. 110a[^227]
 
 Toute modification quant à l’existence du brevet européen résultant d’une décision définitive de l’Office européen des brevets produit les mêmes effets qu’une modification résultant d’un jugement passé en force rendu en Suisse.
 
 ### B. Protection provisoire conférée par la demande de brevet européen
 
-###### Art. 111[^215]
+###### Art. 111[^228]
 
 <sup>1</sup> La demande de brevet européen publiée ne confère pas au requérant la protection prévue à l’art. 64 de la convention sur le brevet européen.
 
 <sup>2</sup> Toutefois, le lésé peut se prévaloir, par l’action en dommages-intérêts, du dommage causé par le défendeur depuis le moment où celui-ci a eu connaissance du contenu de la demande de brevet européen, mais au plus tard depuis le jour de la publication de la demande par l’Office européen des brevets.
 
-###### Art. 112 à 116[^216]
+###### Art. 112 à 116[^229]
 
-## Chapitre 3 Administration du brevet européen[^217]
+## Chapitre 3 Administration du brevet européen[^230]
 
 ### A. Registre suisse des brevets européens
 
-###### Art. 117[^218]
+###### Art. 117[^231]
 
 Dès que la délivrance du brevet européen a été mentionnée dans le *Bulletin européen des brevets,* l’IPI l’inscrit dans le registre suisse des brevets européens avec les indications mentionnées dans le registre européen des brevets.
 
 ### B. Publications
 
-###### Art. 118[^219]
+###### Art. 118[^232]
 
 L’IPI publie les inscriptions portées au registre suisse des brevets européens.
 
-###### Art. 119[^220]
+###### Art. 119[^233]
 
-###### Art. 120[^221]
+###### Art. 120[^234]
 
-## Chapitre 4 Transformation de la demande de brevet européen[^222]
+## Chapitre 4 Transformation de la demande de brevet européen[^235]
 
 ### A. Causes de la transformation
 
-###### Art. 121[^223]
+###### Art. 121[^236]
 
 <sup>1</sup>
 
 La demande de brevet européen peut être transformée en demande de brevet suisse:
 
-- a.[^224] dans le cas prévu à l’art. 135, al. 1, let. a, de la Convention sur le brevet européen;
+- a.[^237] dans le cas prévu à l’art. 135, al. 1, let. a, de la Convention sur le brevet européen;
 - b. en cas d’inobservation du délai prévu par l’art. 14, al. 2, de la convention sur le brevet européen, lorsque la demande initiale a été présentée en italien;
-- c.[^225] …
+- c.[^238] …
 
-<sup>2</sup> …[^226]
+<sup>2</sup> …[^239]
 
 ### B. Effets juridiques
 
-###### Art. 122[^227]
+###### Art. 122[^240]
 
 <sup>1</sup> Si la requête en transformation est présentée en bonne et due forme et remise en temps utile à l’IPI, la demande de brevet est réputée déposée à la date de dépôt de la demande de brevet européen.
 
@@ -1385,25 +1428,25 @@ La demande de brevet européen peut être transformée en demande de brevet suis
 
 ### C. Traduction
 
-###### Art. 123[^228]
+###### Art. 123[^241]
 
 Si la langue dans laquelle le texte initial de la demande de brevet européen est rédigé n’est pas une langue officielle suisse, l’IPI impartit au requérant un délai pour en présenter une traduction dans une langue officielle suisse.
 
 ### D. Réserve en faveur de la convention sur le brevet européen
 
-###### Art. 124[^229]
+###### Art. 124[^242]
 
 <sup>1</sup> Sous réserve de l’art. 137, al. 1, de la convention sur le brevet européen, les dispositions en vigueur pour les demandes de brevet suisse s’appliquent aux demandes de brevet issues de la transformation.
 
 <sup>2</sup> Les revendications d’une demande de brevet issue de la transformation du brevet européen ne peuvent pas être rédigées de telle manière que la protection conférée par le brevet s’en trouve étendue.
 
-## Chapitre 5 Dispositions concernant la protection de droit civil et de droit pénal[^230]
+## Chapitre 5 Dispositions concernant la protection de droit civil et de droit pénal[^243]
 
 ### A. Interdiction de cumuler la protection
 
 #### I. Primauté du brevet européen
 
-###### Art. 125[^231]
+###### Art. 125[^244]
 
 <sup>1</sup>
 
@@ -1416,7 +1459,7 @@ Dans la mesure où, pour la même invention, un brevet suisse et un brevet europ
 
 #### II. Primauté du brevet issu de la transformation
 
-###### Art. 126[^232]
+###### Art. 126[^245]
 
 <sup>1</sup> Dans la mesure où, pour la même invention, un brevet issu d’une demande de brevet suisse ou internationale (art. 131 ss) et un brevet issu d’une demande de brevet européen transformée ont été délivrés au même inventeur ou à son ayant cause avec la même date de dépôt ou de priorité, le brevet cité en premier lieu ne porte plus effet dès la date à laquelle a été délivré le brevet issu de la demande de brevet européen transformée.
 
@@ -1426,7 +1469,7 @@ Dans la mesure où, pour la même invention, un brevet suisse et un brevet europ
 
 #### I. Limitation de la renonciation partielle
 
-###### Art. 127[^233]
+###### Art. 127[^246]
 
 La requête concernant une renonciation partielle au brevet européen est irrecevable aussi longtemps qu’une opposition à ce brevet peut être formée devant l’Office européen des brevets et tant qu’une décision définitive n’a pas été prise au sujet de l’opposition, de la limitation ou de la révocation.
 
@@ -1434,7 +1477,7 @@ La requête concernant une renonciation partielle au brevet européen est irrece
 
 ##### a. Procédure civile
 
-###### Art. 128[^234]
+###### Art. 128[^247]
 
 Le juge peut suspendre la procédure portant sur un brevet européen et notamment différer le jugement:
 
@@ -1444,45 +1487,45 @@ Le juge peut suspendre la procédure portant sur un brevet européen et notammen
 
 ##### b. Procédure pénale
 
-###### Art. 129[^235]
+###### Art. 129[^248]
 
 <sup>1</sup> Si dans le cas prévu à l’art. 86, l’inculpé soulève l’exception de la nullité du brevet européen, le juge peut lui impartir, en tant qu’une opposition à ce brevet peut encore être formée devant l’Office européen des brevets ou qu’une intervention dans la procédure d’opposition est encore possible, un délai convenable pour former opposition ou pour intervenir dans la procédure d’opposition.
 
 <sup>2</sup> L’art. 86, al. 2, est applicable par analogie.
 
-## Chapitre 6 Commissions rogatoires émanant de l’Office européen des brevets[^236]
+## Chapitre 6 Commissions rogatoires émanant de l’Office européen des brevets[^249]
 
 ### Autorité de transmission
 
-###### Art. 130[^237]
+###### Art. 130[^250]
 
 L’IPI reçoit les commissions rogatoires émanant de l’Office européen des brevets et les transmet à l’autorité compétente.
 
-# Titre sixième Demandes internationales de brevet[^238]
+# Titre sixième Demandes internationales de brevet[^251]
 
-## Chapitre 1 Droit applicable[^239]
+## Chapitre 1 Droit applicable[^252]
 
 ### Champ d’application de la loi; relation avec le traité de coopération
 
-###### Art. 131[^240]
+###### Art. 131[^253]
 
-<sup>1</sup> Le présent titre s’applique aux demandes internationales de brevet au sens du traité de coopération en matière de brevets, du 19 juin 1970 (traité de coopération)[^241], pour lesquelles l’IPI agit en tant qu’office récepteur, office désigné ou office élu.[^242]
+<sup>1</sup> Le présent titre s’applique aux demandes internationales de brevet au sens du traité de coopération en matière de brevets, du 19 juin 1970 (traité de coopération)[^254], pour lesquelles l’IPI agit en tant qu’office récepteur, office désigné ou office élu.[^255]
 
 <sup>2</sup> Les autres dispositions de la présente loi sont applicables, à moins que le traité de coopération ou le présent titre n’en dispose autrement.
 
 <sup>3</sup> Le texte du traité de coopération qui lie la Suisse l’emporte sur la présente loi.
 
-## Chapitre 2 Demandes déposées en Suisse[^243]
+## Chapitre 2 Demandes déposées en Suisse[^256]
 
 ### A. Office récepteur
 
-###### Art. 132[^244]
+###### Art. 132[^257]
 
 L’IPI agit en tant qu’office récepteur au sens de l’art. 2 du traité de coopération pour les demandes internationales émanant de ressortissants suisses ou de personnes qui ont leur siège social ou leur domicile en Suisse.
 
 ### B. Procédure
 
-###### Art. 133[^245]
+###### Art. 133[^258]
 
 <sup>1</sup> Le traité de coopération et, à titre complémentaire, la présente loi s’appliquent à la procédure devant l’IPI agissant en tant qu’office récepteur.
 
@@ -1490,11 +1533,11 @@ L’IPI agit en tant qu’office récepteur au sens de l’art. 2 du traité de 
 
 <sup>3</sup> L’art. 13 n’est pas applicable.
 
-## Chapitre 3 Demandes désignant la Suisse; office élu[^246]
+## Chapitre 3 Demandes désignant la Suisse; office élu[^259]
 
 ### A. Office désigné et office élu
 
-###### Art. 134[^247]
+###### Art. 134[^260]
 
 L’IPI est office désigné et office élu au sens de l’art. 2 du traité de coopération, pour les demandes internationales requérant la protection de l’invention en Suisse, si celles-ci n’ont pas l’effet d’une demande de brevet européen.
 
@@ -1502,25 +1545,25 @@ L’IPI est office désigné et office élu au sens de l’art. 2 du traité de 
 
 #### I. Principe
 
-###### Art. 135[^248]
+###### Art. 135[^261]
 
 Si une date de dépôt lui a été accordée, la demande internationale, pour laquelle l’IPI agit en tant qu’office désigné, produit en Suisse les mêmes effets qu’une demande de brevet suisse présentée en bonne et due forme auprès de ce bureau.
 
 #### II. Droit de priorité
 
-###### Art. 136[^249]
+###### Art. 136[^262]
 
 Même si la première demande a été déposée en Suisse ou seulement pour la Suisse, le droit de priorité selon l’art. 17 peut être revendiqué pour une demande internationale.
 
 #### III. Protection provisoire
 
-###### Art. 137[^250]
+###### Art. 137[^263]
 
 Les art. 111 et 112 de la présente loi s’appliquent par analogie aux demandes internationales publiées selon l’art. 21 du traité de coopération, pour lesquelles l’IPI est office désigné.
 
 ### C. Conditions de forme
 
-###### Art. 138[^251]
+###### Art. 138[^264]
 
 Le requérant doit, à l’intention de l’IPI, dans un délai de 30 mois à compter de la date de dépôt ou de priorité:
 
@@ -1531,27 +1574,27 @@ Le requérant doit, à l’intention de l’IPI, dans un délai de 30 mois à co
 
 ### D. …
 
-###### Art. 139[^252]
+###### Art. 139[^265]
 
 ### E. Interdiction de cumuler la protection
 
-###### Art. 140[^253]
+###### Art. 140[^266]
 
 <sup>1</sup> Dans la mesure où, pour la même invention, deux brevets avec la même date de priorité ont été délivrés au même inventeur ou à son ayant cause, le brevet issu de la demande nationale cesse de porter effet au moment où est délivré le brevet issu de la demande internationale, que la priorité de la demande nationale soit revendiquée pour le brevet issu de la demande internationale ou que la priorité de la demande internationale le soit pour le brevet issu de la demande nationale.
 
 <sup>2</sup> L’art. 27 est applicable par analogie.
 
-# Titre septième[^254] Certificats complémentaires de protection[^255]
+# Titre septième[^267] Certificats complémentaires de protection[^268]
 
-## Chapitre 1 Certificats complémentaires de protection pour les médicaments[^256]
+## Chapitre 1 Certificats complémentaires de protection pour les médicaments[^269]
 
 ### A. Principe
 
-###### Art. 140a[^257]
+###### Art. 140a[^270]
 
-<sup>1</sup> L’IPI délivre, sur demande, des certificats complémentaires de protection (certificats) pour des principes actifs ou des compositions de principes actifs d’un médicament. Un certificat est délivré seulement si aucun certificat complémentaire de protection pédiatrique au sens de l’art. 140*t*, al. 1, n’a été obtenu.[^258]
+<sup>1</sup> L’IPI délivre, sur demande, des certificats complémentaires de protection (certificats) pour des principes actifs ou des compositions de principes actifs d’un médicament. Un certificat est délivré seulement si aucun certificat complémentaire de protection pédiatrique au sens de l’art. 140*t*, al. 1, n’a été obtenu.[^271]
 
-<sup>1bis</sup> Un principe actif est une substance d’origine biologique ou chimique entrant dans la composition d’un médicament et qui a un effet thérapeutique sur l’organisme. Une combinaison de principes actifs comprend différentes substances qui ont chacune un effet thérapeutique sur l’organisme.[^259]
+<sup>1bis</sup> Un principe actif est une substance d’origine biologique ou chimique entrant dans la composition d’un médicament et qui a un effet thérapeutique sur l’organisme. Une combinaison de principes actifs comprend différentes substances qui ont chacune un effet thérapeutique sur l’organisme.[^272]
 
 <sup>2</sup> Dans le présent chapitre, on entend par produits, les principes actifs ou les compositions de principes actifs.
 
@@ -1564,7 +1607,7 @@ Le requérant doit, à l’intention de l’IPI, dans un délai de 30 mois à co
 Le certificat est délivré si, au moment de la demande:
 
 - a. le produit en tant que tel, un procédé de fabrication de ce produit ou son utilisation sont protégés par un brevet;
-- b.[^260] un médicament contenant un produit est autorisé en Suisse selon l’art. 9 de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^261].
+- b.[^273] un médicament contenant un produit est autorisé en Suisse selon l’art. 9 de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^274].
 
 <sup>2</sup> Le certificat est délivré sur la base de la première autorisation.
 
@@ -1574,9 +1617,9 @@ Le certificat est délivré si, au moment de la demande:
 
 <sup>1</sup> Le droit au certificat appartient au titulaire du brevet.
 
-<sup>2</sup> Un seul certificat est délivré pour chaque produit.[^262]
+<sup>2</sup> Un seul certificat est délivré pour chaque produit.[^275]
 
-<sup>3</sup> Toutefois, si plusieurs demandes émanant de plusieurs titulaires de brevets différents portant sur le même produit sont pendantes, et si aucun certificat n’a encore été délivré, chaque titulaire peut obtenir un certificat.[^263]
+<sup>3</sup> Toutefois, si plusieurs demandes émanant de plusieurs titulaires de brevets différents portant sur le même produit sont pendantes, et si aucun certificat n’a encore été délivré, chaque titulaire peut obtenir un certificat.[^276]
 
 ### D. Objet de la protection et effets
 
@@ -1590,11 +1633,11 @@ Le certificat est délivré si, au moment de la demande:
 
 ###### Art. 140e
 
-<sup>1</sup> Le certificat est valable à partir de l’expiration de la durée maximale du brevet et pour une période correspondant au temps qui s’écoule entre la date de dépôt au sens de l’art. 56 et la date de la première autorisation en Suisse du médicament contenant un produit, moins cinq ans.[^264]
+<sup>1</sup> Le certificat est valable à partir de l’expiration de la durée maximale du brevet et pour une période correspondant au temps qui s’écoule entre la date de dépôt au sens de l’art. 56 et la date de la première autorisation en Suisse du médicament contenant un produit, moins cinq ans.[^277]
 
 <sup>2</sup> Il est valable pour cinq ans au maximum.
 
-<sup>3</sup> Le Conseil fédéral peut décider que la première autorisation au sens de l’al. 1 d’un médicament contenant un produit est la première qui est délivrée dans l’Espace économique européen, si elle est antérieure à celle accordée en Suisse.[^265]
+<sup>3</sup> Le Conseil fédéral peut décider que la première autorisation au sens de l’al. 1 d’un médicament contenant un produit est la première qui est délivrée dans l’Espace économique européen, si elle est antérieure à celle accordée en Suisse.[^278]
 
 ### F. Délai pour le dépôt de la demande
 
@@ -1605,7 +1648,7 @@ Le certificat est délivré si, au moment de la demande:
 La demande de certificat doit être déposée:
 
 - a. dans un délai de six mois à compter de l’octroi de la première autorisation en Suisse du médicament contenant un produit;
-- b. dans un délai de six mois à compter de la délivrance du brevet, si elle a lieu après l’octroi de la première autorisation.[^266]
+- b. dans un délai de six mois à compter de la délivrance du brevet, si elle a lieu après l’octroi de la première autorisation.[^279]
 
 <sup>2</sup> Si ces délais ne sont pas respectés, l’IPI déclare la demande irrecevable.
 
@@ -1621,9 +1664,9 @@ L’IPI délivre le certificat en l’inscrivant au registre des brevets.
 
 <sup>1</sup> Le certificat donne lieu au paiement d’une taxe de dépôt et d’annuités.
 
-<sup>2</sup> Les annuités doivent être payées à l’avance et en une fois pour la durée totale du certificat.[^267]
+<sup>2</sup> Les annuités doivent être payées à l’avance et en une fois pour la durée totale du certificat.[^280]
 
-<sup>3</sup> …[^268]
+<sup>3</sup> …[^281]
 
 ### I. Extinction prématurée; suspension
 
@@ -1635,11 +1678,11 @@ Le certificat s’éteint lorsque:
 
 - a. le titulaire y renonce par une demande écrite adressée à l’IPI;
 - b. les annuités ne sont pas payées en temps utile;
-- c.[^269] toutes les autorisations de médicaments contenant un produit sont révoquées (art. 16*a* LPTh[^270]).
+- c.[^282] toutes les autorisations de médicaments contenant un produit sont révoquées (art. 16*a* LPTh[^283]).
 
-<sup>2</sup> Lorsque toutes les autorisations sont suspendues, le certificat l’est également. La suspension n’interrompt pas la durée du certificat.[^271]
+<sup>2</sup> Lorsque toutes les autorisations sont suspendues, le certificat l’est également. La suspension n’interrompt pas la durée du certificat.[^284]
 
-<sup>3</sup> L’Institut suisse des produits thérapeutiques communique à l’IPI la révocation ou la suspension des autorisations.[^272]
+<sup>3</sup> L’Institut suisse des produits thérapeutiques communique à l’IPI la révocation ou la suspension des autorisations.[^285]
 
 ### K. Nullité
 
@@ -1649,7 +1692,7 @@ Le certificat s’éteint lorsque:
 
 Le certificat est nul si:
 
-- a.[^273] il a été délivré en violation des art. 140*b*, 140*c*, al. 2, 146, al. 1, ou 147, al. 1;
+- a.[^286] il a été délivré en violation des art. 140*b*, 140*c*, al. 2, 146, al. 1, ou 147, al. 1;
 - b. le brevet s’éteint avant l’expiration de sa durée maximale (art. 15);
 - c. la nullité du brevet est constatée;
 - d. le brevet est limité de telle sorte que ses revendications ne couvrent plus le produit pour lequel le certificat a été délivré;
@@ -1663,7 +1706,7 @@ Le certificat est nul si:
 
 <sup>1</sup> Le Conseil fédéral règle la procédure de délivrance des certificats, leur inscription au registre des brevets ainsi que les publications de l’IPI.
 
-<sup>2</sup> Il tient compte de la réglementation dans l’UE.[^274]
+<sup>2</sup> Il tient compte de la réglementation dans l’UE.[^287]
 
 ### M. Droit applicable
 
@@ -1671,7 +1714,7 @@ Le certificat est nul si:
 
 Les dispositions des titres premier, deuxième, troisième et cinquième de la présente loi s’appliquent par analogie, dans la mesure où les dispositions relatives aux certificats ne prévoient rien.
 
-## Chapitre 2[^275] Prolongation de la durée des certificats complémentaires de protection pour les médicaments
+## Chapitre 2[^288] Prolongation de la durée des certificats complémentaires de protection pour les médicaments
 
 ### A. Conditions
 
@@ -1679,7 +1722,7 @@ Les dispositions des titres premier, deuxième, troisième et cinquième de la p
 
 <sup>1</sup>
 
-L’IPI prolonge de six mois la durée de la protection des certificats délivrés (art. 140*e*) si l’autorisation de mise sur le marché (art. 9 LPTh[^276]) d’un médicament contenant un produit:
+L’IPI prolonge de six mois la durée de la protection des certificats délivrés (art. 140*e*) si l’autorisation de mise sur le marché (art. 9 LPTh[^289]) d’un médicament contenant un produit:
 
 - a. contient une attestation selon laquelle l’information reproduit les résultats de toutes les études réalisées en conformité avec le plan d’investigation pédiatrique pris en considération lors de l’autorisation de mise sur le marché (art. 11, al. 2, let. a, ch. 6, LPTh), et
 - b. a été requise au plus tard six mois après la première demande d’autorisation de mise sur le marché dans l’Espace économique européen d’un médicament contenant le produit pour lequel l’information reproduit les résultats de toutes les études réalisées en conformité avec le plan d’investigation pédiatrique pris en considération lors de l’autorisation de mise sur le marché.
@@ -1722,7 +1765,7 @@ La prolongation de la durée de la protection du certificat donne lieu au paieme
 
 <sup>2</sup> Il tient compte de la réglementation dans l’UE.
 
-## Chapitre 2a[^277] Certificats complémentaires de protection pédiatriques pour les médicaments
+## Chapitre 2a[^290] Certificats complémentaires de protection pédiatriques pour les médicaments
 
 ### A. Conditions
 
@@ -1730,7 +1773,7 @@ La prolongation de la durée de la protection du certificat donne lieu au paieme
 
 <sup>1</sup>
 
-L’IPI délivre, sur demande, des certificats complémentaires de protection pédiatriques (certificats pédiatriques) d’une durée de protection de six mois à partir de l’expiration de la durée maximale du brevet pour des principes actifs ou des compositions de principes actifs de médicaments si l’autorisation de mise sur le marché (art. 9 LPTh[^278]):
+L’IPI délivre, sur demande, des certificats complémentaires de protection pédiatriques (certificats pédiatriques) d’une durée de protection de six mois à partir de l’expiration de la durée maximale du brevet pour des principes actifs ou des compositions de principes actifs de médicaments si l’autorisation de mise sur le marché (art. 9 LPTh[^291]):
 
 - a. contient une attestation selon laquelle l’information reproduit les résultats de toutes les études réalisées en conformité avec le plan d’investigation pédiatrique pris en considération lors de l’autorisation de mise sur le marché (art. 11, al. 2, let. a, ch. 6, LPTh), et
 - b. a été requise au plus tard six mois après la première demande d’autorisation de mise sur le marché dans l’Espace économique européen d’un médicament contenant le produit pour lequel l’information reproduit les résultats de toutes les études réalisées en conformité avec le plan d’investigation pédiatrique pris en considération lors de l’autorisation de mise sur le marché.
@@ -1788,7 +1831,7 @@ Le certificat pédiatrique est nul:
 
 Les art. 140*a*, al. 1<sup>bis</sup> et 2, 140*d*, 140*g*, 140*i*, 140*l*, al. 1, et 140*m* s’appliquent par analogie.
 
-## Chapitre 3[^279] Certificats complémentaires de protection pour les produits phytosanitaires
+## Chapitre 3[^292] Certificats complémentaires de protection pour les produits phytosanitaires
 
 ###### Art. 140z
 
@@ -1803,27 +1846,27 @@ Sont considérés comme des principes actifs les substances ou micro-organismes,
 - a. contre les organismes nuisibles;
 - b. sur les végétaux, parties de végétaux ou produits végétaux.
 
-# Titre final: Dispositions finales et transitoires[^280]
+# Titre final: Dispositions finales et transitoires[^293]
 
 ## A. Mesures d’exécution
 
-###### Art. 141[^281]
+###### Art. 141[^294]
 
 <sup>1</sup> Le Conseil fédéral prend les mesures nécessaires à l’exécution de la présente loi.
 
-<sup>2</sup> Il peut en particulier édicter des dispositions sur l’institution des examinateurs et des divisions d’opposition, sur la répartition des affaires entre eux et sur la procédure à suivre devant eux, ainsi que sur les délais et les taxes.[^282]
+<sup>2</sup> Il peut en particulier édicter des dispositions sur l’institution des examinateurs et des divisions d’opposition, sur la répartition des affaires entre eux et sur la procédure à suivre devant eux, ainsi que sur les délais et les taxes.[^295]
 
 ## B. Passage de l’ancien au nouveau droit
 
 ### I. Brevets
 
-###### Art. 142[^283]
+###### Art. 142[^296]
 
-Les brevets qui ne sont pas encore tombés en déchéance le jour de l’entrée en vigueur de la modification du 22 juin 2007 de la présente loi sont régis dès cette date par le nouveau droit. Les causes de nullité continuent toutefois d'être régies par l'ancien droit.[^284]
+Les brevets qui ne sont pas encore tombés en déchéance le jour de l’entrée en vigueur de la modification du 22 juin 2007 de la présente loi sont régis dès cette date par le nouveau droit. Les causes de nullité continuent toutefois d'être régies par l'ancien droit.[^297]
 
 ### II. Demandes de brevet
 
-###### Art. 143[^285]
+###### Art. 143[^298]
 
 <sup>1</sup> Les demandes de brevet pendantes le jour de l’entrée en vigueur de la modification du 22 juin 2007 de la présente loi sont régies dès cette date par le nouveau droit.
 
@@ -1832,31 +1875,31 @@ Les brevets qui ne sont pas encore tombés en déchéance le jour de l’entrée
 - a. l’immunité dérivée d’une exposition;
 - b. la brevetabilité, si les conditions dont elle dépend sont plus favorables selon l’ancien droit.
 
-###### Art. 144[^286]
+###### Art. 144[^299]
 
 ### III. Responsabilité civile
 
-###### Art. 145[^287]
+###### Art. 145[^300]
 
 <sup>1</sup> La responsabilité civile est réglée par les dispositions en vigueur lors de l’accomplissement de l’acte.
 
-<sup>2</sup> Les art. 75 et 77, al. 5, ne sont applicables qu’aux contrats de licence conclus ou confirmés après l’entrée en vigueur de la modification du 22 juin 2007 de la présente loi.[^288]
+<sup>2</sup> Les art. 75 et 77, al. 5, ne sont applicables qu’aux contrats de licence conclus ou confirmés après l’entrée en vigueur de la modification du 22 juin 2007 de la présente loi.[^301]
 
 ## C. Certificats complémentaires de protection pour les produits phytosanitaires
 
 ### I. Autorisation avant l’entrée en vigueur
 
-###### Art. 146[^289]
+###### Art. 146[^302]
 
-<sup>1</sup> Un certificat complémentaire de protection peut être délivré pour tout produit qui, au moment de l’entrée en vigueur de la modification du 9 octobre 1998[^290] de la présente loi, est protégé par un brevet et pour lequel l’autorisation de mise sur le marché visée à l’art. 140*b* a été octroyée après le 1<sup>er</sup> janvier 1985.
+<sup>1</sup> Un certificat complémentaire de protection peut être délivré pour tout produit qui, au moment de l’entrée en vigueur de la modification du 9 octobre 1998[^303] de la présente loi, est protégé par un brevet et pour lequel l’autorisation de mise sur le marché visée à l’art. 140*b* a été octroyée après le 1<sup>er</sup> janvier 1985.
 
 <sup>2</sup> La demande de certificat doit être déposée dans les six mois qui suivent l’entrée en vigueur de la modification du 9 octobre 1998 de la présente loi. Si le délai n’est pas respecté, l’IPI déclare la demande irrecevable.
 
 ### II. Brevets arrivés à expiration
 
-###### Art. 147[^291]
+###### Art. 147[^304]
 
-<sup>1</sup> Des certificats sont également délivrés sur la base de brevets qui ont expiré au terme de leur durée maximale, entre le 8 février 1997 et l’entrée en vigueur de la modification du 9 octobre 1998[^292] de la présente loi.
+<sup>1</sup> Des certificats sont également délivrés sur la base de brevets qui ont expiré au terme de leur durée maximale, entre le 8 février 1997 et l’entrée en vigueur de la modification du 9 octobre 1998[^305] de la présente loi.
 
 <sup>2</sup> La durée de protection du certificat est calculée d’après l’art. 140*e*; ses effets ne commencent qu’au moment de la publication de la demande de certificat.
 
@@ -1866,23 +1909,23 @@ Les brevets qui ne sont pas encore tombés en déchéance le jour de l’entrée
 
 ## D. Disposition transitoire relative à la modification du 16 décembre 2005 de la loi sur les brevets
 
-###### Art. 148[^293]
+###### Art. 148[^306]
 
-<sup>1</sup> Il n’est pas nécessaire de présenter une traduction du fascicule du brevet conformément à l’art. 113, al. 1[^294], pour les brevets européens qui ne sont pas publiés dans une langue officielle suisse si la mention de la délivrance du brevet ou, dans le cas du maintien du brevet sous sa forme modifiée, la mention de la décision concernant l’opposition ou, dans le cas de la limitation du brevet, la mention de la limitation a été publiée dans le Bulletin européen des brevets moins de trois mois avant l’entrée en vigueur de la modification du 16 décembre 2005 de la présente loi.
+<sup>1</sup> Il n’est pas nécessaire de présenter une traduction du fascicule du brevet conformément à l’art. 113, al. 1[^307], pour les brevets européens qui ne sont pas publiés dans une langue officielle suisse si la mention de la délivrance du brevet ou, dans le cas du maintien du brevet sous sa forme modifiée, la mention de la décision concernant l’opposition ou, dans le cas de la limitation du brevet, la mention de la limitation a été publiée dans le Bulletin européen des brevets moins de trois mois avant l’entrée en vigueur de la modification du 16 décembre 2005 de la présente loi.
 
-<sup>2</sup> Après l’entrée en vigueur de la modification du 16 décembre 2005 de la présente loi, les art. 114[^295] et 116[^296] demeurent applicables aux traductions qui ont été remises au défendeur conformément à l’art. 112[^297], rendues accessibles au public par l’entremise de l’IPI ou présentées à l’IPI conformément à l’art. 113[^298].
+<sup>2</sup> Après l’entrée en vigueur de la modification du 16 décembre 2005 de la présente loi, les art. 114[^308] et 116[^309] demeurent applicables aux traductions qui ont été remises au défendeur conformément à l’art. 112[^310], rendues accessibles au public par l’entremise de l’IPI ou présentées à l’IPI conformément à l’art. 113[^311].
 
 ### E. Disposition transitoire de<br>la modification<br>du 18 mars 2016 de la loi <br>sur les brevets
 
-###### Art. 149[^299]
+###### Art. 149[^312]
 
-<sup>1</sup> Durant les cinq ans suivant l’entrée en vigueur de la modification du 18 mars 2016 de la présente loi[^300], la demande de prolongation de la durée d’un certificat peut être déposée au plus tard six mois avant son expiration.
+<sup>1</sup> Durant les cinq ans suivant l’entrée en vigueur de la modification du 18 mars 2016 de la présente loi[^313], la demande de prolongation de la durée d’un certificat peut être déposée au plus tard six mois avant son expiration.
 
 <sup>2</sup> Durant les cinq ans suivant l’entrée en vigueur de la présente modification, la demande d’un certificat pédiatrique peut être déposée au plus tard six mois avant l’expiration de la durée maximale du brevet.
 
-<sup>3</sup> Si l’autorisation de mise sur le marché (art. 9 LPTh[^301]) d’un médicament contenant un produit (art. 140*n*, al. 1, phrase introductive, et art. 140*t*, al. 1, phrase introductive) est demandée dans les six mois après l’entrée en vigueur de la présente modification, les art. 140*n*, al. 1, let. b, et 140*t*, al. 1, let. b, ne s’appliquent pas.
+<sup>3</sup> Si l’autorisation de mise sur le marché (art. 9 LPTh[^314]) d’un médicament contenant un produit (art. 140*n*, al. 1, phrase introductive, et art. 140*t*, al. 1, phrase introductive) est demandée dans les six mois après l’entrée en vigueur de la présente modification, les art. 140*n*, al. 1, let. b, et 140*t*, al. 1, let. b, ne s’appliquent pas.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1956[^302] <br>Art. 89 al. 2, 90 al. 2 et 3, 91 al. 2 et 3, 96 al. 1 et 3, 101 al. 1, 105 al. 3: 1<sup>er</sup> octobre 1959[^303]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1956[^315] <br>Art. 89 al. 2, 90 al. 2 et 3, 91 al. 2 et 3, 96 al. 1 et 3, 101 al. 1, 105 al. 3: 1<sup>er</sup> octobre 1959[^316]
 
 [^1]: Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 2879; FF 1993 III 666).
 [^2]: RS 101
@@ -2078,112 +2121,125 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1956[^302] <br>Art. 89 al
 [^192]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^193]: Abrogé par l’annexe ch. 11 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 [^194]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^195]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^196]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^197]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^198]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^199]: Abrogés par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^200]: Abrogés par l’annexe ch. 10 de la LF du 4 oct. 1991, avec effet au 15 fév. 1992 (RO 1992 288; FF 1991 II 461).
-[^201]: Abrogé par le ch. I de la LF du 17 déc. 1976, avec effet au 1er janv. 1978 (RO 1977 1997; FF 1976 II 1).
-[^202]: Abrogés par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^203]: Abrogés par le ch. I de la LF du 17 déc. 1976, avec effet au 1er janv. 1978 (RO 1977 1997; FF 1976 II 1).
-[^204]: Abrogés par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^205]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^206]: Abrogés par le ch. I de la LF du 17 déc. 1976, avec effet au 1er janv. 1978 (RO 1977 1997; FF 1976 II 1).
-[^207]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^208]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^209]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^210]: RS 0.232.142.2
-[^211]: Introduit par le ch. I de la LF du 17 déc. 1976, avec effet au 1er janv. 1978 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’Acte portant révision de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 13 déc. 2007 (RO 2007 6479; FF 2005 3569).
-[^212]: Nouvelle teneur selon l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’Acte portant révision de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 13 déc. 2007 (RO 2007 6479; FF 2005 3569).
-[^213]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^214]: Introduit par l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’Acte portant révision de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 13 déc. 2007 (RO 2007 6479; FF 2005 3569).
-[^215]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^216]: Abrogés par l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’ac. sur l’application de l’art. 65 de la conv. sur le brevet européen et à la modification de la L sur les brevets, avec effet au 1er mai 2008 (RO 2008 1739; FF 2005 3569).
-[^217]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^218]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^219]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^220]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Abrogé par l’annexe ch. 4 de la LF du 24 mars 1995 sur le statut et les tâches de l’Institut fédéral de la Propriété intellectuelle, avec effet au 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
-[^221]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Abrogé par l’annexe ch. 3 de la LF du 20 mars 2009 sur les conseils en brevets, avec effet au 1er juil. 2011 (RO 2011 2259; FF 2008 327).
-[^222]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^223]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^224]: Nouvelle teneur selon l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’Acte portant révision de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 13 déc. 2007 (RO 2007 6479; FF 2005 3569).
-[^225]: Abrogée par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^226]: Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^227]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^228]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^229]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^195]: Nouvelle teneur selon le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^196]: Nouvelle teneur selon le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^197]: Nouvelle teneur selon le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^198]: Nouvelle teneur selon le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^199]: Nouvelle teneur selon le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^200]: Nouvelle teneur selon le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^201]: Nouvelle teneur selon le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^202]: Nouvelle teneur selon le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^203]: Abrogé par le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, avec effet au 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^204]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^205]: Abrogé par le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, avec effet au 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^206]: Actuellement: art. 86c, al. 3 et 4.
+[^207]: Nouvelle teneur selon le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^208]: Nouvelle teneur selon le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^209]: Nouvelle teneur selon le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^210]: Nouvelle teneur selon le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^211]: Introduit par le ch. I 6 de la LF du 22 déc. 2023 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 313; FF 2023 1184).
+[^212]: Abrogés par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^213]: Abrogés par l’annexe ch. 10 de la LF du 4 oct. 1991, avec effet au 15 fév. 1992 (RO 1992 288; FF 1991 II 461).
+[^214]: Abrogé par le ch. I de la LF du 17 déc. 1976, avec effet au 1er janv. 1978 (RO 1977 1997; FF 1976 II 1).
+[^215]: Abrogés par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^216]: Abrogés par le ch. I de la LF du 17 déc. 1976, avec effet au 1er janv. 1978 (RO 1977 1997; FF 1976 II 1).
+[^217]: Abrogés par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^218]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^219]: Abrogés par le ch. I de la LF du 17 déc. 1976, avec effet au 1er janv. 1978 (RO 1977 1997; FF 1976 II 1).
+[^220]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^221]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^222]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^223]: RS 0.232.142.2
+[^224]: Introduit par le ch. I de la LF du 17 déc. 1976, avec effet au 1er janv. 1978 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’Acte portant révision de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 13 déc. 2007 (RO 2007 6479; FF 2005 3569).
+[^225]: Nouvelle teneur selon l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’Acte portant révision de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 13 déc. 2007 (RO 2007 6479; FF 2005 3569).
+[^226]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^227]: Introduit par l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’Acte portant révision de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 13 déc. 2007 (RO 2007 6479; FF 2005 3569).
+[^228]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^229]: Abrogés par l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’ac. sur l’application de l’art. 65 de la conv. sur le brevet européen et à la modification de la L sur les brevets, avec effet au 1er mai 2008 (RO 2008 1739; FF 2005 3569).
 [^230]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^231]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^232]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^233]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’Acte portant révision de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 13 déc. 2007 (RO 2007 6479; FF 2005 3569).
-[^234]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’Acte portant révision de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 13 déc. 2007 (RO 2007 6479; FF 2005 3569).
+[^231]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^232]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^233]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Abrogé par l’annexe ch. 4 de la LF du 24 mars 1995 sur le statut et les tâches de l’Institut fédéral de la Propriété intellectuelle, avec effet au 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
+[^234]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Abrogé par l’annexe ch. 3 de la LF du 20 mars 2009 sur les conseils en brevets, avec effet au 1er juil. 2011 (RO 2011 2259; FF 2008 327).
 [^235]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
 [^236]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^237]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
-[^238]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
-[^239]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
-[^240]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
-[^241]: RS 0.232.141.1
-[^242]: Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 2879; FF 1993 III 666).
-[^243]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
-[^244]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
-[^245]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
-[^246]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 2879; FF 1993 III 666).
-[^247]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 2879; FF 1993 III 666).
-[^248]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
-[^249]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
-[^250]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
-[^251]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^252]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997, 1978 550; FF 1976 II 1). Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^237]: Nouvelle teneur selon l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’Acte portant révision de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 13 déc. 2007 (RO 2007 6479; FF 2005 3569).
+[^238]: Abrogée par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^239]: Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^240]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^241]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^242]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^243]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^244]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^245]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^246]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’Acte portant révision de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 13 déc. 2007 (RO 2007 6479; FF 2005 3569).
+[^247]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’Acte portant révision de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 13 déc. 2007 (RO 2007 6479; FF 2005 3569).
+[^248]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^249]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^250]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997; FF 1976 II 1).
+[^251]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
+[^252]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
 [^253]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
-[^254]: Introduit par le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 2879: FF 1993 III 666).
-[^255]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
-[^256]: Tit. introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
-[^257]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
-[^258]: Phrase introduite par l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^259]: Introduit par l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^260]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^261]: RS 812.21
-[^262]: Introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
-[^263]: Introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
-[^264]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^265]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^266]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^267]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^268]: Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^269]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^270]: RS 812.21
-[^271]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^272]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^273]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
-[^274]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^275]: Introduit par le ch. I de la LF du 9 oct. 1998 (RO 1999 1363; FF 1998 1346). Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^276]: RS 812.21
-[^277]: Introduit par l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575 3793; FF 2013 1).
-[^278]: RS 812.21
-[^279]: Introduit par l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^280]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 1997; FF 1976 II 1).
-[^281]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 1997; FF 1976 II 1).
-[^282]: Nouvelle teneur selon l’annexe ch. 23 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^283]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^284]: Phrase introduite par l’annexe ch. 3 de la LF du 20 mars 2009 sur les conseils en brevets, en vigueur depuis le 1er juil. 2011 (RO 2011 2259; FF 2008 327).
-[^285]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^286]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^287]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 1997; FF 1976 II 1).
-[^288]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^289]: Introduit par le ch. I de la LF du 3 fév. 1995 (RO 1995 2879: FF 1993 III 666). Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
-[^290]: RO 1999 1363; FF 1998 1346.
-[^291]: Introduit par le ch. I de la LF du 3 fév. 1995 (RO 1995 2879: FF 1993 III 666). Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
-[^292]: RO 1999 1363; FF 1998 1346.
-[^293]: Introduit par l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’ac. sur l’application de l’art. 65 de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 1er mai 2008 (RO 2008 1739; FF 2005 3569).
-[^294]: RO 1977 1997
-[^295]: RO 1977 1997; 1999 1363
-[^296]: RO 1977 1997
-[^297]: RO 1977 1997; 1999 1363
-[^298]: RO 1977 1997; 1995 2879; 2007 6479
-[^299]: Introduit par l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^300]: RO 2017 2745
-[^301]: RS 812.21
-[^302]: ACF du 18 oct. 1955
-[^303]: ACF du 8 sept. 1959 (RO 1959 891)
+[^254]: RS 0.232.141.1
+[^255]: Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 2879; FF 1993 III 666).
+[^256]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
+[^257]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
+[^258]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
+[^259]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 2879; FF 1993 III 666).
+[^260]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 2879; FF 1993 III 666).
+[^261]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
+[^262]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
+[^263]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
+[^264]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^265]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997, 1978 550; FF 1976 II 1). Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^266]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978 (RO 1977 1997, 1978 550; FF 1976 II 1).
+[^267]: Introduit par le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 2879: FF 1993 III 666).
+[^268]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
+[^269]: Tit. introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
+[^270]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
+[^271]: Phrase introduite par l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^272]: Introduit par l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^273]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^274]: RS 812.21
+[^275]: Introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
+[^276]: Introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
+[^277]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^278]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^279]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^280]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^281]: Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^282]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^283]: RS 812.21
+[^284]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^285]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^286]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
+[^287]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^288]: Introduit par le ch. I de la LF du 9 oct. 1998 (RO 1999 1363; FF 1998 1346). Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^289]: RS 812.21
+[^290]: Introduit par l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575 3793; FF 2013 1).
+[^291]: RS 812.21
+[^292]: Introduit par l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^293]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 1997; FF 1976 II 1).
+[^294]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 1997; FF 1976 II 1).
+[^295]: Nouvelle teneur selon l’annexe ch. 23 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^296]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^297]: Phrase introduite par l’annexe ch. 3 de la LF du 20 mars 2009 sur les conseils en brevets, en vigueur depuis le 1er juil. 2011 (RO 2011 2259; FF 2008 327).
+[^298]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^299]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^300]: Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 1997; FF 1976 II 1).
+[^301]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^302]: Introduit par le ch. I de la LF du 3 fév. 1995 (RO 1995 2879: FF 1993 III 666). Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
+[^303]: RO 1999 1363; FF 1998 1346.
+[^304]: Introduit par le ch. I de la LF du 3 fév. 1995 (RO 1995 2879: FF 1993 III 666). Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1363; FF 1998 1346).
+[^305]: RO 1999 1363; FF 1998 1346.
+[^306]: Introduit par l’art. 2 de l’AF du 16 déc. 2005 relatif à l’approbation de l’ac. sur l’application de l’art. 65 de la conv. sur le brevet européen et à la mod. de la L sur les brevets, en vigueur depuis le 1er mai 2008 (RO 2008 1739; FF 2005 3569).
+[^307]: RO 1977 1997
+[^308]: RO 1977 1997; 1999 1363
+[^309]: RO 1977 1997
+[^310]: RO 1977 1997; 1999 1363
+[^311]: RO 1977 1997; 1995 2879; 2007 6479
+[^312]: Introduit par l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^313]: RO 2017 2745
+[^314]: RS 812.21
+[^315]: ACF du 18 oct. 1955
+[^316]: ACF du 8 sept. 1959 (RO 1959 891)
