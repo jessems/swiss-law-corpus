@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Ordinanza del DFI del 27 maggio 2020 concernente le derrate alimentari geneticamente modificate (ODerrGM)"
 short: "ODerrGM"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2020-456-20240201-it-xml-8.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2020-456-20250701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente le derrate alimentari geneticamente modificate
 
 (ODerrGM)
 
-del 27 maggio 2020 (Stato 1° febbraio 2024)
+del 27 maggio 2020 (Stato 1° luglio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -170,6 +170,10 @@ Le derrate alimentari non conformi alle disposizioni della presente ordinanza po
 
 Le derrate alimentari non conformi alla modifica dell’8 dicembre 2023 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 gennaio 2025 e possono essere consegnate ai consumatori fino a esaurimento delle scorte.
 
+###### Art. 14b[^11] Disposizione transitoria della modifica del 2 giugno 2025
+
+Le derrate alimentari non conformi alla modifica del 2 giugno 2025 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 30 giugno 2026 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
+
 ###### Art. 15 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2020.
@@ -264,6 +268,13 @@ Allegato 2
 
 | Designazione | Identificatore unico | Limitazioni/condizioni |
 |---|---|---|
+| Colza 73496 | DP-Ø73496-4 | solo senza capacità di riproduzione |
+| Colza GT73 | MON-ØØØ73-7 | solo senza capacità di riproduzione |
+| Colza MS11 | BCS-BNØ12-7 | solo senza capacità di riproduzione |
+| Colza MS8 x RF3 x GT73 | ACS-BNØØ5-8 x ACS-BNØØ3-6 x MON-ØØØ73-7 | solo senza capacità di riproduzione |
+| Colza MS8, RF3, MS8 x RF3 | ACS-BNØØ5-8, ACS-BNØØ3-6, ACS-BNØØ5-8 x ACS‑BNØØ3-6 | solo senza capacità di riproduzione |
+| Colza T45 | ACS-BNØØ8-2 | solo senza capacità di riproduzione |
+| Cotone 281-24-236 x 3006-210-23 | DAS-24236-5 x DAS-21Ø23-5 | nessuna |
 | Cotone GHB119 | BCS-GHØØ5-8 | nessuna |
 | Cotone GHB614 | BCS-GHØØ2-5 | nessuna |
 | Cotone GHB614 x LLCotton 25 | BCS-GHØØ2-5 x ACS-GHØØ1-3 | nessuna |
@@ -274,10 +285,13 @@ Allegato 2
 | Cotone T304-40 | BCS-GHØØ4-7 | nessuna |
 | Mais 1507 | DAS-Ø15Ø7-1 | nessuna |
 | Mais 3272 | SYN-E3272-5 | nessuna |
+| Mais 4114 | DP-ØØ4114-3 | nessuna |
 | Mais 5307 | SYN-Ø53Ø7-1 | nessuna |
 | Mais 59122 | DAS-59122-7 | nessuna |
 | Mais Bt11 x MIR162 x 1507 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × MON‑ØØØ21-9 | nessuna |
+| Mais Bt11 x MIR162 x MIR604 x 1507 x 5307 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS‑Ø15Ø7‑1 × SYN‑Ø53Ø7‑1 × MON‑ØØØ21‑9 | nessuna |
 | Mais Bt11 x MIR162 x MIR604 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON‑ØØØ21-9 | nessuna |
+| Mais DAS-40278-9 | DAS-4Ø278-9 | nessuna |
 | Mais GA21 | MON-ØØØ21-9 | nessuna |
 | Mais MIR 162 | SYN-IR162-4 | nessuna |
 | Mais MIR 604 | SYN-IR6Ø4-5 | nessuna |
@@ -298,12 +312,11 @@ Allegato 2
 | Mais NK603 x MON 810 | MON-ØØ6Ø3-6 x MON-ØØ81Ø-6 | nessuna |
 | Mais NK603 x T25 | MON-ØØ6Ø3-6 x ACS-ZMØØ3-2 | nessuna |
 | Mais T25 | ACS-ZMØØ3-2 | nessuna |
-| Colza GT73 | MON-ØØØ73-7 | solo senza capacità di riproduzione |
-| Colza MS8 x RF3 x GT73 | ACS-BNØØ5-8 x ACS-BNØØ3-6 x MON-ØØØ73-7 | solo senza capacità di riproduzione |
-| Colza MS8, RF3, MS8 x RF3 | ACS-BNØØ5-8, ACS-BNØØ3-6, ACS-BNØØ5-8 x ACS‑BNØØ3-6 | solo senza capacità di riproduzione |
-| Colza MS11 | BCS-BNØ12-7 | solo senza capacità di riproduzione |
+| Soia 305423 | DP-3Ø5423-1 | nessuna |
 | Soia A2704-12 | ACS-GMØØ5-3 | nessuna |
 | Soia A5547-127 | ACS-GMØØ6-4 | nessuna |
+| Soia DAS-44406-6 | DAS-444Ø6-6 | nessuna |
+| Soia DAS-81419-2 | DAS-81419-2 | nessuna |
 | Soia FG72 | MST-FGØ72-2 | nessuna |
 | Soia FG72 x A5547-127 | MST-FGØ72-2 x ACS-GMØØ6-4 | nessuna |
 | Soia GMB151 | BCS-GM151-6 | nessuna |
@@ -376,16 +389,17 @@ Allegato 3
 
 | Prodotto OGM | Prescrizioni da rispettare |
 |---|---|
-| Prodotti OGM che corrispondono alla definizione di cui all’articolo 31 capoverso 4 ODerr e che possono essere immessi sul mercato secondo il regolamento (CE) 2015/2283[^11]. | Devono essere rispettate le prescrizioni di cui alle singole decisioni di esecuzione e alle notifiche. La persona menzionata nella decisione di esecuzione o nella notifica e alla quale si rivolge la decisione o la notifica è considerata titolare dell’autorizzazione. Il prodotto menzionato può essere immesso sul mercato solo da questa persona oppure, con il suo consenso, da altre persone. |
+| Prodotti OGM che corrispondono alla definizione di cui all’articolo 31 capoverso 4 ODerr e che possono essere immessi sul mercato secondo il regolamento (CE) 2015/2283[^12]. | Devono essere rispettate le prescrizioni di cui alle singole decisioni di esecuzione e alle notifiche. La persona menzionata nella decisione di esecuzione o nella notifica e alla quale si rivolge la decisione o la notifica è considerata titolare dell’autorizzazione. Il prodotto menzionato può essere immesso sul mercato solo da questa persona oppure, con il suo consenso, da altre persone. |
 
 [^1]: RS 817.02
 [^2]: RS 814.911
-[^3]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 844).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 844).
 [^4]: X = nome dell’organismo geneticamente modificato.
 [^5]: Y = nomi dei microorganismi geneticamente modificati.
 [^6]: Regolamento (CE) n. 1829/2003 del Parlamento europeo e del Consiglio, del 22 settembre 2003, relativo agli alimenti e ai mangimi geneticamente modificati, GU L 268 del 18.10.2003, pag. 1; modificato da ultimo dal regolamento (CE) n. 298/2008, GU L 97 del 9.4.2008, pag. 64.
 [^7]: RS 817.022.16
 [^8]: Regolamento (UE) n. 65/2004 della Commissione, del 14 gennaio 2004, che stabilisce un sistema per la determinazione e l'assegnazione di identificatori unici per gli organismi geneticamente modificati, versione della GU L 10 del 16.01.2004, pag. 5.
 [^9]: [RU 2005 6353, 2006 4987, 2007 2935, 2008 1057, 2013 4139 n. I 1, 2016 3685]
-[^10]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 844).
-[^11]: Regolamento (UE) 2015/2283 del Parlamento europeo e del Consiglio, del 25 novembre 2015, relativo ai nuovi alimenti e che modifica il regolamento (UE) n. 1169/2011 del Parlamento europeo e del Consiglio e abroga il regolamento (CE) n. 258/97 del Parlamento europeo e del Consiglio e il regolamento (CE) n. 1852/2001 della Commissione GU L 327 del 11.12.2015, pag. 1; modificato da ultimo dal regolamento (UE), GU L 231 del 6.9.2019, pag. 1.
+[^10]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 844).
+[^11]: Introdotto dalla cifra I dell’O dell’USAV del 2 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 394).
+[^12]: Regolamento (UE) 2015/2283 del Parlamento europeo e del Consiglio, del 25 novembre 2015, relativo ai nuovi alimenti e che modifica il regolamento (UE) n. 1169/2011 del Parlamento europeo e del Consiglio e abroga il regolamento (CE) n. 258/97 del Parlamento europeo e del Consiglio e il regolamento (CE) n. 1852/2001 della Commissione GU L 327 del 11.12.2015, pag. 1; modificato da ultimo dal regolamento (UE), GU L 231 del 6.9.2019, pag. 1.
