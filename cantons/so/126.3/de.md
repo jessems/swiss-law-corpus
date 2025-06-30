@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251645/de"
+version: "2025-07-01"
+source: "https://www.lexfind.ch/tolv/254077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Januar 2025)
+vom 25. Oktober 2004 (Stand 1. Juli 2025)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -3118,14 +3118,14 @@ Von der Beurteilung ausgeschlossen sind folgende Funktionen:
 a) Oberrichter und Oberrichterin;
 b) Amtsgerichtspräsident und Amtsgerichtspräsidentin;
 c) Nebenamtliche Mitglieder der Gerichte;
-d) Staatsschreiber oder Staatsschreiberin;
-e) Lehrpersonen der Volksschule;1)
-f) Haftrichter und Haftrichterin. 2)
+d) …1)
+e) Lehrpersonen der Volksschule;2)
+f) Haftrichter und Haftrichterin. 3)
 2
-…3)
+…4)
 3
 Arbeitnehmende, die von der Mitarbeiter- und Mitarbeiterinnenbeurteilung ausgeschlossen sind, haben keinen Anspruch auf einen Leistungszuschlag.
-§ 199bis.4) Mitarbeitendenbeurteilung der Berufs- und Mittelschullehrpersonen
+§ 199bis.5) Mitarbeitendenbeurteilung der Berufs- und Mittelschullehrpersonen
 Die Mitarbeitendenbeurteilung der Berufs- und Mittelschullehrpersonen
 ist Teil eines Konzeptes zur Personalführung und Qualitätssicherung und
 richtet sich nach RRB Nr. 2012/174 vom 31. Januar 2012.
@@ -3150,7 +3150,6 @@ g. Arbeitszeugnis
 1
 Die Arbeitnehmenden können jederzeit von dem oder der Vorgesetzten
 ein Zeugnis verlangen, das sich über die Art und Dauer des Anstellungsverhältnisses sowie über Leistungen und Verhalten des oder der Arbeitnehmenden ausspricht.
-
 1
 
 )
@@ -3159,10 +3158,13 @@ ein Zeugnis verlangen, das sich über die Art und Dauer des Anstellungsverhältn
 )
 4
 )
+5
+)
 2
 
 62
 
+§ 199 Absatz 1 Buchstabe d aufgehoben am 17. Dezember 2024.
 § 199 Absatz 1 Buchstabe e Fassung vom 26. Juni 2012.
 § 199 Absatz 1 Buchstabe f eingefügt am 1. April 2025.
 § 199 Absatz 2 aufgehoben am 4. Juni 2013.
@@ -3828,43 +3830,29 @@ Schulen
 lohn in
 Fr.
 
-LK 31
-
-LK 30
-LK 29
-
 LK
-282)
-
+311)
 LK
-274)
-
-LK
-266)
-
-1
-
-)
-)
-3
-)
-4
-)
-5
-)
-6
-)
-7
-)
-2
+302)
 
 - Oberrichter/in (max. LK 31)
-- Staatsschreiber/in (max. LK
-31)
+
+- Chefarzt/ärztin
+
+117'589
+
 - Hauptabteilungsleiter/in
+- Staatsschreiber/in
+
+- Chefarzt/ärztin
+
+112'384
+
+LK 29
+
 - Amtsgerichtspräsident/in
 - Chef/in Amt für Finanzen
-- Chef/in Kantonale Finanzkontrolle1)
+- Chef/in Kantonale Finanzkontrolle3)
 - Hauptabteilungsleiter/in
 - Oberstaatsanwalt/anwältin
 - Departementssekretär/in I
@@ -3884,13 +3872,34 @@ LK
 - Staatsanwalt/anwältin
 - Wissenschafl. Sachbearb. I
 
-- Chefarzt/ärztin
+LK
+284)
 
-117'589
+LK
+276)
 
-- Chefarzt/ärztin
+LK
+268)
 
-112'384
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
+6
+)
+7
+)
+8
+)
+9
+)
+2
 
 - Leitender/e Arzt/Ärztin
 - Chefarzt/ärztin
@@ -3903,22 +3912,24 @@ LK
 - Oberarzt/ärztin
 
 - Schulleiter/in
-Mittel- und Berufsschule3
+Mittel- und Berufsschule5
 
 102'509
 
 - Oberarzt/ärztin
 
 - Schulleiter/in
-Mittel- und Berufsschule5)
+Mittel- und Berufsschule7)
 
 97'834
 
 - Schulleiter/in
-Mittel- und Berufsschule7)
+Mittel- und Berufsschule9)
 
 93'330
 
+LK 31 Spalte 1 (Personal der Verwaltung) Fassung vom 17. Dezember 2024.
+LK 30 Spalte 1 (Personal der Verwaltung) Fassung vom 17. Dezember 2024.
 Eingefügt in LK 29 am 24. September 2019.
 LK 28 Spalte 1 (Personal der Verwaltung) Fassung vom 24. September 2019.
 Fassung vom 20. Juni 2011.
@@ -6057,8 +6068,7 @@ Zulagen
 Der Präsident oder die Präsidentin des Obergerichtes erhält eine jährliche
 Zulage von 2000 Franken.
 2
-Der Staatsschreiber oder die Staatsschreiberin erhält für die mit dem Amt
-verbundenen Auslagen eine jährliche Entschädigung von 10'000 Franken.
+…2)
 § 330. Kleiderentschädigung für spezielle Funktionen
 1
 Die folgenden Arbeitnehmenden erhalten eine Kleiderentschädigung:
@@ -6071,7 +6081,7 @@ pro Jahr Anspruch auf eine Kleiderentschädigung von 200 Franken.
 d) die Abwarte der staatlichen Gebäude und der Postbote des Amthauses
 in Solothurn haben Anspruch auf eine jährliche Kleiderentschädigung
 von 150 Franken.
-e) die Staatschauffeure haben Anspruch auf eine jährliche Kleiderentschädigung im Umfang von 4.80 Franken pro Arbeitstag.2)
+e) die Staatschauffeure haben Anspruch auf eine jährliche Kleiderentschädigung im Umfang von 4.80 Franken pro Arbeitstag.3)
 2
 Die Auszahlung der Kleiderentschädigungen erfolgt jeweils mit dem Dezember-Lohn.
 § 331. Dienstuniformen für spezielle Funktionen
@@ -6087,12 +6097,15 @@ b) dem Obergerichtsweibel:
 - alle 4 Jahre 1 Regenmantel.
 
 1
+
+)
+)
+3
+)
 2
 
-)
-)
-
 § 329bis eingefügt am 3. Dezember 2007.
+§ 329bis Absatz 2 aufgehoben am 17. Dezember 2024.
 § 330 Absatz 1 Buchstabe e angefügt am 25. Januar 2016.
 
 109
@@ -8753,6 +8766,8 @@ Abs. 1bis, § 327, § 205 Abs. 2) am 1. Juni 2012;
 29. Januar 2024 am 1. Januar 2024;
 2. April 2024 am 1. Januar 2024;
 17. Dezember 2024 am 1. Januar 2025;
-1. April 2025 am 1. Januar 2025.
+1. April 2025 am 1. Januar 2025;
+17. Dezember 2024 (Die Änderungen von §§ 199, 239 und 329bis ) am
+1. Juli 2025;
 
 163
