@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/211/2"
 title: "Verordnung zum kantonalen Jagdgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/2/versions/1791/show_as_json"
+version: "2025-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/2/versions/2556/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7475"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum kantonalen Jagdgesetz
 
 (Jagdverordnung)
 
-Vom 27.06.1990 (Stand 01.01.2016)
+Vom 27.06.1990 (Stand 01.07.2025)
 
 Der Landrat,
 
@@ -370,6 +370,32 @@ verordnet:
 
 <sup>1</sup> Das zuständige Departement kann Aktionen zur Markierung jagdbarer Säugetiere und Vögel bewilligen bzw. anordnen, sofern sie wissenschaftlichen Zwecken, der Wildforschung oder der Jagdplanung und der Erhaltung der Artenvielfalt dienen.
 
+# 7a. Pilotprojekt Wolfsmonitoring[^9] \*
+
+###### Art. 43a \* Besenderung und Vergrämung
+
+<sup>1</sup> Nach Möglichkeit werden in jedem im Kanton Glarus ansässigen Wolfsrudel ein bis zwei Tiere mit einem Sender versehen.
+
+<sup>2</sup> Eine Besenderung gemäss Absatz 1 wird erst nach Abschluss allfälliger Regulierungen von Wolfsrudeln vorgenommen. Besenderte Wölfe sind möglichst von Regulierungen auszunehmen.
+
+<sup>3</sup> Wölfe werden durch geeignete Massnahmen, insbesondere Vergrämung, nach Möglichkeit scheu gehalten.
+
+###### Art. 43b \* Verwendung der Daten
+
+<sup>1</sup> Die aufgrund der Besenderung gemäss Artikel 43a gewonnenen Daten werden für die Überwachung und für Massnahmen im Umgang mit Wölfen verwendet.
+
+<sup>2</sup> Die kantonale Jagdbehörde und die Wildhut haben Zugriff auf diese Daten.
+
+<sup>3</sup> Die Daten können der Vollzugsbehörde des Herdenschutzes für den Herdenschutz sowie Dritten zu wissenschaftlichen Zwecken zur Verfügung gestellt werden.
+
+###### Art. 43c \* Finanzierung und Vollzug
+
+<sup>1</sup> Die Finanzierung der Massnahmen nach diesem Kapitel erfolgt durch einen Verpflichtungskredit. Der Landrat legt dessen Höhe fest.
+
+<sup>2</sup> Die Wildhut vollzieht das Pilotprojekt Wolfsmonitoring. Zur Erfüllung ihrer Aufgabe kann sie Dritte beiziehen.
+
+<sup>3</sup> Die kantonale Jagdbehörde berichtet im Rahmen des Tätigkeitsberichts jährlich über den Zwischenstand sowie nach Ablauf des Pilotprojekts über dessen Ergebnisse.
+
 # 8. Straf- und Schlussbestimmungen
 
 ###### Art. 44 Konfiskation von Tieren
@@ -536,6 +562,10 @@ SBE IV/4 297
 | 24.06.2015 | 01.01.2016 | Art. 2 Abs. 1, d. | aufgehoben | SBE 2015 27 |
 | 24.06.2015 | 01.01.2016 | Art. 2 Abs. 1, e. | eingefügt | SBE 2015 27 |
 | 24.06.2015 | 01.01.2016 | Art. 5a | eingefügt | SBE 2015 27 |
+| 19.02.2025 | 01.07.2025 | Titel 7a. | eingefügt | SBE 2025 11 |
+| 19.02.2025 | 01.07.2025 | Art. 43a | eingefügt | SBE 2025 11 |
+| 19.02.2025 | 01.07.2025 | Art. 43b | eingefügt | SBE 2025 11 |
+| 19.02.2025 | 01.07.2025 | Art. 43c | eingefügt | SBE 2025 11 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -658,6 +688,10 @@ SBE IV/4 297
 | Art. 42 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 298 |
 | Art. 43 | 23.02.2005 | 01.07.2005 | totalrevidiert | SBE IX/4 198 |
 | Art. 43 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 298 |
+| Titel 7a. | 19.02.2025 | 01.07.2025 | eingefügt | SBE 2025 11 |
+| Art. 43a | 19.02.2025 | 01.07.2025 | eingefügt | SBE 2025 11 |
+| Art. 43b | 19.02.2025 | 01.07.2025 | eingefügt | SBE 2025 11 |
+| Art. 43c | 19.02.2025 | 01.07.2025 | eingefügt | SBE 2025 11 |
 | Art. 46 | 22.11.1995 | 01.01.1996 | totalrevidiert | SBE VI/2 150 |
 | Art. 46 Abs. 2 | 01.07.1998 | 01.07.1998 | geändert | SBE VII/2 57 |
 | Art. 46 Abs. 2 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 298 |
@@ -676,3 +710,4 @@ SBE IV/4 297
 [^6]: GS VI E/212/3
 [^7]: Vom BR mit dem Vorbehalt genehmigt, dass bei der Anwendung dieser Bestimmung der Vorrang des eidgenössischen Luftrechts gewahrt wird.
 [^8]: GS VI E/211/3
+[^9]: Diese Änderungen treten am 1. Juli 2025 in Kraft und gelten befristet für 4 Jahre.
