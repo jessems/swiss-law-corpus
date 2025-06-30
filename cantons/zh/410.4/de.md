@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.4"
 title: "Gesetz über den Beitritt des Kantons Zürich zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/410.4-118.html"
+version: "2025-07-01"
+source: "https://zh.odat.ch/cc/410.4-130.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22959"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -232,53 +232,53 @@ Die nachstehenden Gesetze werden wie folgt geändert: . . .[^9]
 
 Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^10] und erlässt die notwendigen Übergangsbestimmungen.
 
-# Anhang gemäss Art. 12 <sup>ter</sup> Abs. 1[^7]
+# Anhang gemäss Art. 12 <sup>ter</sup> Abs. 1[^11]
 
-Chiropraktorinnen und Chiropraktoren
+Dipl. Logopäde und Logopädin (EDK)
 
-Osteopathinnen und Osteopathen
+Master of Science FH in Ergotherapie
 
-Pflegefachfrauen und -fachmänner
+Master of Science FH in Ernährung und Diätetik
 
-Krankenschwestern und -pfleger in allgemeiner Krankenpflege
+Master of Science FH in Hebamme
 
-Krankenschwestern und -pfleger in psychiatrischer Krankenpflege
+Master of Science FH in Physiotherapie
 
-Krankenschwestern und -pfleger in Kinderkrankenpflege, Wochen- und Säuglingspflege
+Master of Science FH in Pflege / Master of Science in Nursing
 
-Krankenschwestern und -pfleger in integrierter Krankenpflege
+Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
 
-Pflegefachfrauen und -fachmänner DN I
+Aktivierungsfachfrau und Aktivierungsfachmann HF
 
-Krankenpflegerinnen und -pfleger FA SRK
+Biomedizinische Analytikerin und biomedizinischer Analytiker HF
 
-Gesundheitsschwestern und -pfleger
+Bachelor of Science in Biomedizinischer Labordiagnostik
 
-Technische Operationsfachfrauen und -fachmänner
+Dentalhygienikerin und Dentalhygieniker HF
 
-Rettungssanitäterinnen und Rettungssanitäter
+Drogistin und Drogist HF
 
-Hebammen
+Radiologiefachfrau und Radiologiefachmann HF
 
-Medizinische Laborantinnen und Laboranten
+Bachelor of Science in Medizinisch-technischer Radiologie
 
-Podologinnen und Podologen
+Fachfrau und Fachmann Operationstechnik HF
 
-Medizinische Masseurinnen und Masseure
+Orthoptistin und Orthoptist HF
 
-Fachleute in medizinisch-technischer Radiologie
+Podologin und Podologe HF
 
-Orthoptistinnen und Orthoptisten
+Rettungssanitäterin und Rettungssanitäter HF
 
-Ernährungsberaterinnen und -berater
+Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
 
-Ergotherapeutinnen und Ergotherapeuten
+Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
 
-Physiotherapeutinnen und Physiotherapeuten
+Medizinische Masseurin und medizinischer Masseur mit eidgenössischem Fachausweis
 
-Dentalhygienikerinnen und Dentalhygieniker
+Das Register über Gesundheitsfachpersonen gemäss Artikel 12<sup>ter</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen umfasst zudem Angaben zu Personen mit Ausbildungsabschlüssen gemäss Artikel 8 bis 14 der Gesundheitsberufeanerkennungsverordnung (
 
-Fachangestellte Gesundheit
+SR 811.214 ), die über keine Berufsausübungsbewilligung verfügen.
 
 [^1]: OS 53, 475.
 [^2]: Fassung gemäss B der EDK vom 16. Juni 2005 (OS 63, 159; ABl 2008, 540). In Kraft seit 1. Januar 2008.
@@ -290,4 +290,5 @@ Fachangestellte Gesundheit
 [^8]: SR 831.10.
 [^9]: Text siehe OS 53, 475.
 [^10]: §§ 1–3, 4 lit. c und d in Kraft seit 1. April 1997 (OS 54, 100).
-[^11]: Eingefügt durch B der EDK vom 16. Juni 2005 (OS 63, 159; ABl 2008, 540). In Kraft seit 1. Januar 2008.
+[^11]: Fassung gemäss B der GDK vom 26. Juni 2025. In Kraft seit 1. Juli 2025.
+[^12]: Eingefügt durch B der EDK vom 16. Juni 2005 (OS 63, 159; ABl 2008, 540). In Kraft seit 1. Januar 2008.
