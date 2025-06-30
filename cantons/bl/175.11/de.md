@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.11"
 title: "Verordnung zum Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2024-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/175.11/versions/3860/show_as_json"
+version: "2025-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/175.11/versions/4333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2972"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Verwaltungsverfahrensgesetz Basel-Landschaft
 
 (Vo VwVG BL)
 
-Vom 30.11.2004 (Stand 01.08.2024)
+Vom 30.11.2004 (Stand 01.07.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -70,14 +70,15 @@ beschliesst:
 
 - a. für eine erstinstanzliche Verfügung
 - b. für einen Entscheid gemäss §§ 39–44 Verwaltungsverfahrensgesetz
-- c. für einen Beschwerdeentscheid
+- c. \* für einen Beschwerdeentscheid
 
 <sup>2</sup> Bei offensichtlich unzulässigen oder offensichtlich unbegründeten Beschwerden können Entscheidgebühren bis CHF 5'000.– erhoben werden.
 
-<sup>3</sup> Reduzierte Entscheidgebühren können erhoben werden, wenn:
+<sup>3</sup> Der Rahmen der Entscheidgebühren kann unterschritten werden, wenn: \*
 
-- a. eine Beschwerde abgeschrieben oder
-- b. durch Vergleich erledigt werden kann.
+- a. \* ein Verfahren abgeschrieben wird;
+- b. \* ein Verfahren durch Vergleich erledigt wird;
+- c. \* die ordentliche Mindestgebühr unverhältnismässig ist.
 
 ###### § 7 Beweiskosten
 
@@ -89,7 +90,7 @@ beschliesst:
 
 <sup>1</sup> Für die Bemessung der Parteientschädigung gelten sinngemäss die Vorschriften der basellandschaftlichen Tarifordnung für die Anwältinnen und Anwälte. Die Berechnung erfolgt nach Zeitaufwand. Zuschläge nach Interessewert werden nicht gewährt. Unnötige Kosten begründen keinen Anspruch auf Parteientschädigung.
 
-<sup>2</sup> Die Anwältin oder der Anwalt reicht eine detaillierte Kostennote zusammen mit der Beschwerdebegründung ein, andernfalls setzt die Beschwerdeinstanz die Parteientschädigung von Amtes wegen und nach Ermessen fest.
+<sup>2</sup> Die Anwältin oder der Anwalt reicht eine detaillierte Kostennote zusammen mit der Beschwerdebegründung ein, andernfalls setzt die Beschwerdeinstanz die Parteientschädigung von Amts wegen und nach Ermessen fest.
 
 <sup>3</sup> Für das Beschwerde- und Einspracheverfahren wird in der Regel ein Honorar von CHF 220.– pro Stunde gewährt.
 
@@ -270,7 +271,7 @@ beschliesst:
 
 <sup>1</sup> Die sachlich zuständige Direktion stellt fest, ob die zugrunde liegende Verfügung vollziehbar im Sinne von § 45 Abs. 1 Verwaltungsverfahrensgesetz ist.
 
-<sup>2</sup> Die Direktion setzt der pflichtigen Person eine angemessene Frist zur Herstellung des rechtmässigen Zustands, sofern dies nicht bereits in der zugrunde liegenden Verfügung geschehen ist. Für den Versäumnisfall droht sie der pflichtigen Person unter Hinweis auf Art. 292 des Schweizerischen Strafgesetzbuches den zwangsweisen Vollzug an.
+<sup>2</sup> Die Direktion setzt der pflichtigen Person eine angemessene Frist zur Herstellung des rechtmässigen Zustands, sofern dies nicht bereits in der zugrunde liegenden Verfügung geschehen ist. Für den Versäumnisfall droht sie der pflichtigen Person unter Hinweis auf Art. 292 des Schweizerischen Strafgesetzbuchs den zwangsweisen Vollzug an.
 
 <sup>3</sup> Nach ergebnislosem Fristablauf übermittelt die sachlich zuständige Direktion der Sicherheitsdirektion die Akten mit dem Vollzugsbegehren. \*
 
@@ -368,6 +369,11 @@ GS 35.0327
 | 19.12.2023 | 01.08.2024 | § 20 Abs. 1, Bst. c. | eingefügt | GS 2024.003 |
 | 19.12.2023 | 01.08.2024 | § 20 Abs. 1, Bst. d. | eingefügt | GS 2024.003 |
 | 19.12.2023 | 01.08.2024 | § 20 Abs. 1, Bst. e. | eingefügt | GS 2024.003 |
+| 25.03.2025 | 01.07.2025 | § 6 Abs. 1, Bst. c. | geändert | GS 2025.012 |
+| 25.03.2025 | 01.07.2025 | § 6 Abs. 3 | geändert | GS 2025.012 |
+| 25.03.2025 | 01.07.2025 | § 6 Abs. 3, Bst. a. | geändert | GS 2025.012 |
+| 25.03.2025 | 01.07.2025 | § 6 Abs. 3, Bst. b. | geändert | GS 2025.012 |
+| 25.03.2025 | 01.07.2025 | § 6 Abs. 3, Bst. c. | eingefügt | GS 2025.012 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -375,6 +381,11 @@ GS 35.0327
 |---|---|---|---|---|
 | Erlass | 30.11.2004 | 01.01.2005 | Erstfassung | GS 35.0327 |
 | Ingress | 22.08.2006 | 01.10.2006 | geändert | GS 35.957 |
+| § 6 Abs. 1, Bst. c. | 25.03.2025 | 01.07.2025 | geändert | GS 2025.012 |
+| § 6 Abs. 3 | 25.03.2025 | 01.07.2025 | geändert | GS 2025.012 |
+| § 6 Abs. 3, Bst. a. | 25.03.2025 | 01.07.2025 | geändert | GS 2025.012 |
+| § 6 Abs. 3, Bst. b. | 25.03.2025 | 01.07.2025 | geändert | GS 2025.012 |
+| § 6 Abs. 3, Bst. c. | 25.03.2025 | 01.07.2025 | eingefügt | GS 2025.012 |
 | § 9 | 18.12.2007 | 01.01.2008 | Titel geändert | GS 36.497 |
 | § 9 Abs. 2 | 18.12.2007 | 01.01.2008 | geändert | GS 36.497 |
 | § 12a | 22.08.2006 | 01.10.2006 | eingefügt | GS 35.957 |
