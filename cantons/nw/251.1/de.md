@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "251.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2024-12-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/251.1/versions/1308/show_as_json"
+version: "2025-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/251.1/versions/1386/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13066"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das kantonale Strafrecht
 
 (Kantonales Strafgesetz, kStG)
 
-vom 29.06.2016 (Stand 01.12.2024)
+vom 29.06.2016 (Stand 01.07.2025)
 
 Der Landrat von Nidwalden,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### Art. 5 Strafverfahren
 
-<sup>1</sup> Das Strafverfahren, einschliesslich des Ordnungsbussenverfahrens, richtet sich nach den Bestimmungen des Gerichtsgesetzes[^5].
+<sup>1</sup> Das Strafverfahren richtet sich unter dem Vorbehalt der kantonalen Ordnungsbussengesetzgebung[^5] nach den Bestimmungen des Gerichtsgesetzes[^6]. \*
 
 # 2 Übertretungen
 
@@ -96,11 +96,11 @@ beschliesst:
 
 ###### Art. 14 Änderung des Gerichtsgesetzes
 
-<sup>1</sup> Das Gesetz vom 9. Juni 2010 über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)[^6] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 9. Juni 2010 über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)[^7] wird wie folgt geändert: …
 
 ###### Art. 15 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz vom 27. April 1986 über das kantonale Strafrecht (Übertretungsstrafgesetz, ÜStG)[^7] wird aufgehoben.
+<sup>1</sup> Das Gesetz vom 27. April 1986 über das kantonale Strafrecht (Übertretungsstrafgesetz, ÜStG)[^8] wird aufgehoben.
 
 ###### Art. 16 \* …
 
@@ -108,7 +108,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^8].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^9].
 
 A 2016, 1193, 1604
 
@@ -118,19 +118,22 @@ A 2016, 1193, 1604
 |---|---|---|---|---|
 | 29.06.2016 | 01.01.2017 | Erlass | Erstfassung | A 2016, 1193, 1604 |
 | 26.06.2024 | 01.12.2024 | Art. 16 | aufgehoben | 2024-030 |
+| 19.02.2025 | 01.07.2025 | Art. 5 Abs. 1 | geändert | 2025-026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2016 | 01.01.2017 | Erstfassung | A 2016, 1193, 1604 |
+| Art. 5 Abs. 1 | 19.02.2025 | 01.07.2025 | geändert | 2025-026 |
 | Art. 16 | 26.06.2024 | 01.12.2024 | aufgehoben | 2024-030 |
 
 [^1]: SR 311.0
 [^2]: SR 311.0
 [^3]: SR 311.0
 [^4]: SR 311.1
-[^5]: NG 261.1
+[^5]: NG 261.3
 [^6]: NG 261.1
-[^7]: A 1986, 740
-[^8]: In Kraft seit 1. Januar 2017
+[^7]: NG 261.1
+[^8]: A 1986, 740
+[^9]: In Kraft seit 1. Januar 2017
