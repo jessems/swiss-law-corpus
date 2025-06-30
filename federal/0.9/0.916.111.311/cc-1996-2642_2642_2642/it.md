@@ -4,20 +4,20 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accordo internazionale sui cereali del 1995"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20230701-it-xml-2.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20250701/it/xml/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20250701-it-xml-2.xml"
 format: "akn"
 ---
 
 0.916.111.311
 
-RU **1996** 2642; FF **1995** IV 1588
+<sup></sup>RU **1996** 2642; FF **1995** IV 1588
 
 Traduzione
 
 Accordo internazionale<br>sui cereali del 1995
 
-(Stato 1° luglio 2023)
+(Stato 1° luglio 2025)
 
 *Preambolo*
 
@@ -36,13 +36,7 @@ e che ciascuna delle due convenzioni o una di esse, secondo il caso, sarà sotto
 
 # Convenzione<br>sul commercio dei cereali del 1995
 
-Conclusa a Londra il 7 dicembre 1994
-
-Approvata dall’Assemblea federale il 6 marzo 1996[^5]
-
-Ratificata dalla Svizzera con strumento depositato il 16 aprile 1996
-
-Entrata in vigore a titolo provvisorio per la Svizzera il 1° luglio 1995
+Conclusa a Londra il 7 dicembre 1994<br>Approvata dall’Assemblea federale il 6 marzo 1996[^5]<br>Ratificata dalla Svizzera con strumento depositato il 16 aprile 1996<br>Entrata in vigore a titolo provvisorio per la Svizzera il 1° luglio 1995
 
 ## Parte prima Aspetti generali
 
@@ -558,4 +552,4 @@ sull’aiuto alimentare del 1999
 [^4]: [RU 1986 2049]
 [^5]: RU 1996 2641
 [^6]: Conferenza delle Nazioni Unite per il commercio e lo sviluppo.
-[^7]: Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei 13/14 giu. 2005 (RU 2005 2597), fino al 30 giu. 2009 dalla Dec. del Consiglio internazionale dei cereali dell’11 giu. 2007 (RU 2007 3349), fino al 30 giu. 2011 dalla Dec. del Consiglio internazionale dei cereali dell’8 giu. 2009 (RU 2009 5385), fino al 30 giu. 2013 dalla Dec. del Consiglio internazionale dei cereali del 6 giu. 2011 (RU 2011 3313), fino al 30 giu. 2013 dalla Dec. del Consiglio internazionale dei cereali dei 10/11 giu. 2013 (RU 2013 2313), fino al 30 giu. 2017 dalla Dec. del Consiglio internazionale dei cereali dell’8 giu. 2015 (RU 2015 2577), fino al 30 giu. 2019 dalla Dec. del Consiglio internazionale dei cereali del 5 giu. 2017 (RU 2017 3965), fino al 30 giu. 2021 dalla Dec. del Consiglio internazionale dei cereali del 10 giu. 2019 (RU 2019 3525), fino al 30 giu. 2023 dalla Dec. del Consiglio internazionale dei cereali del 7 giu. 2021 (RU 2021 557) e fino al 30 giu. 2025 dalla Dec. del Consiglio internazionale dei cereali del 14 giu. 2023 (RU 2023 540).
+[^7]: Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei 13/14 giu. 2005 (RU 2005 2597), fino al 30 giu. 2009 dalla Dec. del Consiglio internazionale dei cereali dell’11 giu. 2007 (RU 2007 3349), fino al 30 giu. 2011 dalla Dec. del Consiglio internazionale dei cereali dell’8 giu. 2009 (RU 2009 5385), fino al 30 giu. 2013 dalla Dec. del Consiglio internazionale dei cereali del 6 giu. 2011 (RU 2011 3313), fino al 30 giu. 2013 dalla Dec. del Consiglio internazionale dei cereali dei 10/11 giu. 2013 (RU 2013 2313), fino al 30 giu. 2017 dalla Dec. del Consiglio internazionale dei cereali dell’8 giu. 2015 (RU 2015 2577), fino al 30 giu. 2019 dalla Dec. del Consiglio internazionale dei cereali del 5 giu. 2017 (RU 2017 3965), fino al 30 giu. 2021 dalla Dec. del Consiglio internazionale dei cereali del 10 giu. 2019 (RU 2019 3525), fino al 30 giu. 2023 dalla Dec. del Consiglio internazionale dei cereali del 7 giu. 2021 (RU 2021 557), fino al 30 giu. 2025 dalla Dec. del Consiglio internazionale dei cereali del 14 giu. 2023 (RU 2023 540) e fino al 30 giu. 2027 dalla Dec. del Consiglio internazionale dei cereali del 12 giu. 2025 (RU 2025 543).
