@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/158"
 title: "Ordonnance du DFI du 16 décembre 2016 concernant l'information sur les denrées alimentaires (OIDAl)"
 short: "OIDAl"
 lang: "fr"
-version: "2025-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20250124/fr/xml/fedlex-data-admin-ch-eli-cc-2017-158-20250124-fr-xml.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-158-20250701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>concernant l’information sur les denrées alimentaires
 
 (OIDAl)
 
-du 16 décembre 2016 (État le 24 janvier 2025)
+du 16 décembre 2016 (État le 1<sup>er</sup> juillet 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -56,11 +56,12 @@ Lors de leur remise au consommateur, les denrées alimentaires doivent être mun
 - h. le pays de production des denrées alimentaires (art. 15);
 - i. l’origine des principaux ingrédients de la denrée alimentaire (art. 16);
 - j.[^3] les mentions spécifiques pour les viandes bovine, porcine, ovine, caprine et la volaille (art. 17);
+- j<sup>bis</sup>.[^4] le cas échéant, la mention correspondante conformément à l’art. 36, al. 1, let. j, ODAlOUs;
 - k. le mode d’emploi, si son omission ne permet pas d’utiliser la denrée alimentaire conformément à l’usage prévu;
 - l. la teneur en alcool pour les boissons alcooliques titrant plus de 1,2 % vol. (art. 18);
 - m. le lot (art. 19 et 20);
 - n. la déclaration nutritionnelle (art. 21 à 28);
-- o.[^4] la mention requise dans le cas des denrées alimentaires qui sont des organismes génétiquement modifiés (OGM), qui contiennent de tels organismes ou qui en sont issus (art. 8 de l’ordonnance du DFI du 27 mai 2020 sur les denrées alimentaires génétiquement modifiées[^5]);
+- o.[^5] la mention requise dans le cas des denrées alimentaires qui sont des organismes génétiquement modifiés (OGM), qui contiennent de tels organismes ou qui en sont issus (art. 8 de l’ordonnance du DFI du 27 mai 2020 sur les denrées alimentaires génétiquement modifiées[^6]);
 - p. le cas échéant, la marque d’identification (art. 36 à 38);
 - q. d’autres mentions selon l’annexe 2.
 
@@ -97,31 +98,32 @@ Si le produit se présente en emballage multiple (emballage permettant de groupe
 Dans le même champ visuel que la dénomination spécifique doivent figurer:
 
 - a. la teneur en alcool visé à l’art. 18;
-- b.[^6] la déclaration relative à l’utilisation de modes de production interdits en Suisse selon l’art. 3 de l’ordonnance agricole du 26 novembre 2003 sur la déclaration[^7];
-- c.[^8] la mention des quantités selon les prescriptions de l’ordonnance du 5 septembre 2012 sur les déclarations de quantités[^9].
+- b.[^7] la déclaration relative à l’utilisation de modes de production interdits en Suisse selon l’art. 3 de l’ordonnance agricole du 26 novembre 2003 sur la déclaration[^8];
+- c.[^9] la mention des quantités selon les prescriptions de l’ordonnance du 5 septembre 2012 sur les déclarations de quantités[^10];
+- d.[^11] le cas échéant, la mention correspondante conformément à l’art. 36, al. 1, let. j, ODAlOUs.
 
-###### Art. 5 Denrées alimentaires mises sur le marché en vrac[^10]
+###### Art. 5 Denrées alimentaires mises sur le marché en vrac[^12]
 
 <sup>1</sup>
 
-S’il s’agit de denrées alimentaires mises sur le marché en vrac, les mentions exigées à l’art. 39, al. 1 et 2, ODAlOUs doivent être fournies en respectant les dispositions suivantes:[^11]
+S’il s’agit de denrées alimentaires mises sur le marché en vrac, les mentions exigées à l’art. 39, al. 1 et 2, ODAlOUs doivent être fournies en respectant les dispositions suivantes:[^13]
 
-- a.[^12]
+- a.[^14]
   l’origine des animaux doit être mentionnée par écrit dans tous les cas s’il s’agit:
-  - 1. de viande d’animaux visés à l’art. 2, let. a, d et e, de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d’origine animale (ODAlAn)[^13], entière ou en morceaux, fraîche ou transformée,
+  - 1. de viande d’animaux visés à l’art. 2, let. a, d et e, de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d’origine animale (ODAlAn)[^15], entière ou en morceaux, fraîche ou transformée,
   - 2. de poissons, entiers, en filets ou en morceaux, frais ou transformés;
 - b.
   l’origine d’un animal visé à la let. a doit être mentionnée en respectant les règles suivantes:
   - 1. sont déterminants le pays où l’animal a été élevé, où il a pris le plus de poids ou celui où il a passé la majeur partie de son existence,
   - 2. s’il s’agit d’un poisson pêché en mer, l’annexe 4 s’applique,
   - 3. les art. 16 et 17 ne s’appliquent pas;
-- c.[^14] en présence d’une allégation de santé, la communication par oral des informations visées à l’art. 34, al. 1, let. a et b, n’est obligatoire que si l’allégation de santé est indiquée sous forme écrite;
+- c.[^16] en présence d’une allégation de santé, la communication par oral des informations visées à l’art. 34, al. 1, let. a et b, n’est obligatoire que si l’allégation de santé est indiquée sous forme écrite;
 - d.
-  les mentions relatives aux ingrédients visés à l’art. 10 qui peuvent provoquer des allergies ou d’autres réactions indésirables peuvent être fournies oralement uniquement:[^15]
+  les mentions relatives aux ingrédients visés à l’art. 10 qui peuvent provoquer des allergies ou d’autres réactions indésirables peuvent être fournies oralement uniquement:[^17]
   - 1. s’il est mentionné par écrit et de manière bien visible que les informations peuvent être demandées oralement,
   - 2. si le personnel dispose de ces informations par écrit ou si une personne formée peut les fournir immédiatement;
-- e.[^16] en dérogation à l’art. 21, al. 2, let. b, l’indication de la déclaration nutritionnelle n’est pas obligatoire pour les denrées alimentaires munies d’une indication concernant leur teneur en gluten ou en lactose conforme aux art. 41 et 42;
-- f.[^17] les mélanges involontaires visés à l’art. 11, al. 5 ne doivent pas être mentionnés.
+- e.[^18] en dérogation à l’art. 21, al. 2, let. b, l’indication de la déclaration nutritionnelle n’est pas obligatoire pour les denrées alimentaires munies d’une indication concernant leur teneur en gluten ou en lactose conforme aux art. 41 et 42;
+- f.[^19] les mélanges involontaires visés à l’art. 11, al. 5 ne doivent pas être mentionnés.
 
 <sup>2</sup> Les mentions à apposer par écrit doivent être fournies sous une forme appropriée. Les établissements de la restauration collective peuvent les faire figurer sur la carte des menus ou sur un écriteau.
 
@@ -139,13 +141,13 @@ S’il s’agit de denrées alimentaires mises sur le marché en vrac, les menti
 
 ###### Art. 7 Dénominations et mentions protégées
 
-<sup>1</sup> La dénomination spécifique peut être remplacée par une appellation d’origine protégée au sens de l’ordonnance du 28 mai 1997 sur les AOP et les IGP[^18], une indication géographique protégée au sens de l’ordonnance du 2 septembre 2015 sur les AOP et les IGP non agricoles[^19] ou une dénomination ou indication analogue protégée par une législation cantonale ou par un traité international liant la Suisse.
+<sup>1</sup> La dénomination spécifique peut être remplacée par une appellation d’origine protégée au sens de l’ordonnance du 28 mai 1997 sur les AOP et les IGP[^20], une indication géographique protégée au sens de l’ordonnance du 2 septembre 2015 sur les AOP et les IGP non agricoles[^21] ou une dénomination ou indication analogue protégée par une législation cantonale ou par un traité international liant la Suisse.
 
-<sup>2</sup> Les dénominations spécifiques de la viande, des préparations de viande et des produits à base de viande au sens de l’art. 9 ODAlA[^20] ne peuvent pas être remplacées par des appellations ou indications protégées en vertu de l’al. 1; l’art. 9, al. 4, ODAlA est réservé.
+<sup>2</sup> Les dénominations spécifiques de la viande, des préparations de viande et des produits à base de viande au sens de l’art. 9 ODAlA[^22] ne peuvent pas être remplacées par des appellations ou indications protégées en vertu de l’al. 1; l’art. 9, al. 4, ODAlA est réservé.
 
-<sup>3</sup> L’utilisation d’appellations protégées des vins est régie par l’ordonnance du 14 novembre 2007 sur le vin[^21], l’ordonnance du DFI du 16 décembre 2016 sur les boissons [^22] et les législations cantonales pertinentes.
+<sup>3</sup> L’utilisation d’appellations protégées des vins est régie par l’ordonnance du 14 novembre 2007 sur le vin[^23], l’ordonnance du DFI du 16 décembre 2016 sur les boissons [^24] et les législations cantonales pertinentes.
 
-###### Art. 7a[^23] Exceptions
+###### Art. 7a[^25] Exceptions
 
 Les exceptions définies par le DFI conformément à l’art. 14, al. 2, let. b, ODAlOUs sont mentionnées à l’annexe 5*a*.
 
@@ -155,7 +157,7 @@ Les exceptions définies par le DFI conformément à l’art. 14, al. 2, let. b,
 
 <sup>1</sup> La liste des ingrédients doit être assortie d’un intitulé ou précédée d’une mention appropriée contenant le terme «ingrédients».
 
-<sup>2</sup> Tous les ingrédients doivent être indiqués par leur dénomination spécifique dans l’ordre décroissant de leur importance pondérale. Le pourcentage en masse des ingrédients au moment de la transformation de la denrée alimentaire est déterminant.[^24]
+<sup>2</sup> Tous les ingrédients doivent être indiqués par leur dénomination spécifique dans l’ordre décroissant de leur importance pondérale. Le pourcentage en masse des ingrédients au moment de la transformation de la denrée alimentaire est déterminant.[^26]
 
 <sup>3</sup> Si les ingrédients se présentent sous forme de nanomatériaux manufacturés, le mot «nano» doit être ajouté entre crochets.
 
@@ -186,7 +188,7 @@ Les composants suivants d’une denrée alimentaire ne doivent pas figurer dans 
 - a. les composants d’un ingrédient qui, au cours du processus de fabrication, ont été temporairement soustraits pour être réincorporés ensuite en quantité ne dépassant pas la teneur initiale;
 - b.
   les additifs et les enzymes alimentaires:
-  - 1. qui sont considérés comme des additifs transférés selon l’art. 4 de l’ordonnance du DFI du 25 novembre 2013 sur les additifs[^25], pour autant qu’ils ne remplissent plus de fonction technologique dans le produit fini, ou
+  - 1. qui sont considérés comme des additifs transférés selon l’art. 4 de l’ordonnance du DFI du 25 novembre 2013 sur les additifs[^27], pour autant qu’ils ne remplissent plus de fonction technologique dans le produit fini, ou
   - 2. qui sont utilisés en tant qu’auxiliaires technologiques;
 - c. les supports et les substances qui ne sont pas des additifs alimentaires mais qui sont utilisées de la même manière et dans le même but que les supports, qui sont utilisés aux doses strictement nécessaires;
 - d. les substances qui ne sont pas des additifs alimentaires mais qui sont utilisées de la même manière et dans le même but que les auxiliaires technologiques et qui sont toujours présentes dans le produit fini, même sous une forme modifiée;
@@ -211,7 +213,7 @@ Les ingrédients pouvant provoquer des allergies ou d’autres réactions indés
 
 <sup>4</sup> L’indication visée à l’al. 1 n’est pas requise si la dénomination spécifique de la denrée alimentaire comporte une mention claire de l’ingrédient concerné.
 
-<sup>4bis</sup> L’indication visée à l’al. 1 n’est pas requise pour les denrées alimentaires visées à l’art. 9, al. 1, let. d.[^26]
+<sup>4bis</sup> L’indication visée à l’al. 1 n’est pas requise pour les denrées alimentaires visées à l’art. 9, al. 1, let. d.[^28]
 
 <sup>5</sup>
 
@@ -223,16 +225,16 @@ Les ingrédients visés aux al. 1 et 2 doivent également être mentionnés lors
 - d. dans le cas du lactose: dépasse ou puisse dépasser 1 g par kilogramme ou par litre de denrée alimentaire prête à consommer;
 - e. dans les autres cas: dépasse ou puisse dépasser 1 g par kilogramme ou par litre de denrée alimentaire prête à consommer.
 
-<sup>6</sup> La personne responsable doit pouvoir démontrer que toutes les mesures requises dans le cadre des bonnes pratiques de fabrication (BPF) ont été prises pour éviter ou pour réduire autant que possible les mélanges ou contaminations involontaires au sens de l’al. 5.[^27]
+<sup>6</sup> La personne responsable doit pouvoir démontrer que toutes les mesures requises dans le cadre des bonnes pratiques de fabrication (BPF) ont été prises pour éviter ou pour réduire autant que possible les mélanges ou contaminations involontaires au sens de l’al. 5.[^29]
 
-<sup>7</sup> La déclaration des mélanges ou contaminations involontaires visés à l’al. 5 et dont la teneur est inférieure aux valeurs limites fixées à cet alinéa est facultative.[^28]
+<sup>7</sup> La déclaration des mélanges ou contaminations involontaires visés à l’al. 5 et dont la teneur est inférieure aux valeurs limites fixées à cet alinéa est facultative.[^30]
 
 <sup>7bis</sup>
 
 Les déclarations fondées sur l’al. 7 peuvent être désignées sous la forme d’un terme générique:
 
 - a. pour les ingrédients visés à l’annexe 6, ch. 1: par le terme générique «céréales contenant du gluten»;
-- b. pour les ingrédients visés à l’annexe 6, ch. 8: par le terme générique «fruits à coque dure».[^29]
+- b. pour les ingrédients visés à l’annexe 6, ch. 8: par le terme générique «fruits à coque dure».[^31]
 
 <sup>8</sup> Les déclarations fondées sur l’al. 5 (par ex. «peut contenir de l’arachide») doivent figurer immédiatement à la suite de la liste des ingrédients.
 
@@ -259,7 +261,7 @@ La quantité d’un ingrédient doit être indiquée lorsque celui-ci:
 
 <sup>1</sup> Les denrées alimentaires doivent porter la date de durabilité minimale.
 
-<sup>2</sup> Dans le cas de denrées alimentaires microbiologiquement très périssables et qui sont susceptibles, après une courte période, de présenter un danger immédiat pour la santé humaine, il faut indiquer la date limite de consommation en lieu et place de la date de durabilité minimale.[^30]
+<sup>2</sup> Dans le cas de denrées alimentaires microbiologiquement très périssables et qui sont susceptibles, après une courte période, de présenter un danger immédiat pour la santé humaine, il faut indiquer la date limite de consommation en lieu et place de la date de durabilité minimale.[^32]
 
 <sup>3</sup> Les modalités concernant l’indication de cette date et les exceptions à l’obligation de datage ainsi que les indications relatives à la date de congélation sont réglées à l’annexe 8.
 
@@ -307,15 +309,15 @@ Sont considérés comme étant entièrement obtenus dans un pays:
 
 <sup>3</sup> Est considérée comme ayant fait l’objet d’une opération ou d’une transformation suffisante dans un pays toute denrée alimentaire qui y a ainsi obtenu ses propriétés caractéristiques ou une nouvelle dénomination spécifique.
 
-<sup>3bis</sup> Sont considérés comme n’ayant pas fait l’objet d’une opération ou d’une transformation suffisante dans un pays le pain et les produits de boulangerie fine qui ont obtenu leurs propriétés caractéristiques ou la nouvelle dénomination spécifique uniquement par la cuisson au four de pâtons prêts à l’emploi.[^31]
+<sup>3bis</sup> Sont considérés comme n’ayant pas fait l’objet d’une opération ou d’une transformation suffisante dans un pays le pain et les produits de boulangerie fine qui ont obtenu leurs propriétés caractéristiques ou la nouvelle dénomination spécifique uniquement par la cuisson au four de pâtons prêts à l’emploi.[^33]
 
 <sup>4</sup> En lieu et place du pays de production, il est possible d’indiquer un espace géographique plus large pour les denrées alimentaires transformées (par ex. «UE» ou «Amérique du Sud»). Concernant l’indication du pays de production, les produits mélangés tranchés et les mélanges de miel sont considérés comme des denrées alimentaires transformées.
 
-<sup>5</sup> S’il s’agit de produits de la pêche capturés en mer visés à l’annexe I, let. a à c, du règlement (UE) n<sup>o</sup> 1379/2013[^32], il faut mentionner la zone de pêche visée à l’annexe 4 en lieu et place du pays de production.[^33]
+<sup>5</sup> S’il s’agit de produits de la pêche capturés en mer visés à l’annexe I, let. a à c, du règlement (UE) n<sup>o</sup> 1379/2013[^34], il faut mentionner la zone de pêche visée à l’annexe 4 en lieu et place du pays de production.[^35]
 
 <sup>6</sup> On peut renoncer à l’indication du pays de production si celui-ci est identifiable par la dénomination spécifique ou par l’adresse visée à l’art. 3, al. 1, let. g. Les précisions minimales pour cette adresse sont l’indication du pays, du NPA et de la localité.
 
-<sup>7</sup> Le pays de production peut être abrégé sous forme d’un code ISO 2 si ce dernier est utilisé dans le tarif d’usage pour l’établissement de la statistique du commerce extérieur, dans la version du 1<sup>er</sup> janvier 2019[^34]. Les abréviations peuvent uniquement être utilisées pour les pays reconnus par la Suisse.[^35]
+<sup>7</sup> Le pays de production peut être abrégé sous forme d’un code ISO 2 si ce dernier est utilisé dans le tarif d’usage pour l’établissement de la statistique du commerce extérieur, dans la version du 1<sup>er</sup> janvier 2019[^36]. Les abréviations peuvent uniquement être utilisées pour les pays reconnus par la Suisse.[^37]
 
 ###### Art. 16 Indication de la provenance des ingrédients
 
@@ -328,13 +330,13 @@ La provenance du produit de base, au sens de l’art. 15, al. 2, qui sert d’in
 
 <sup>2</sup> Si un ingrédient à déclarer en vertu de l’al. 1 provient de différents pays, il faut indiquer les différents pays de provenance.
 
-<sup>2bis</sup> Lorsque l’indication de la provenance des ingrédients est facultative, il est possible, en lieu et place du pays de provenance, d’indiquer un espace géographique plus large, comme «UE» ou «Amérique du Sud».[^36]
+<sup>2bis</sup> Lorsque l’indication de la provenance des ingrédients est facultative, il est possible, en lieu et place du pays de provenance, d’indiquer un espace géographique plus large, comme «UE» ou «Amérique du Sud».[^38]
 
-<sup>3</sup> Par dérogation à l’al. 1, let. a, la provenance de l’animal dont sont issus les ingrédients d’origine animale mentionnés à l’art. 1 ODAlAn[^37] doit déjà être déclarée si la part de ceux-ci dans le produit fini est de 20 % ou plus de sa masse.[^38]
+<sup>3</sup> Par dérogation à l’al. 1, let. a, la provenance de l’animal dont sont issus les ingrédients d’origine animale mentionnés à l’art. 1 ODAlAn[^39] doit déjà être déclarée si la part de ceux-ci dans le produit fini est de 20 % ou plus de sa masse.[^40]
 
 <sup>4</sup> La provenance des ingrédients doit être indiquée dans la liste des ingrédients ou dans le même champ visuel que cette liste.
 
-###### Art. 17[^39] Indications spécifiques pour la viande fraîche
+###### Art. 17[^41] Indications spécifiques pour la viande fraîche
 
 <sup>1</sup>
 
@@ -377,7 +379,7 @@ Par dérogation à l’al. 3, s’il s’agit de viande fraîche de porc, de mou
 
 ## Section 9 Teneur en alcool
 
-###### Art. 18[^40]
+###### Art. 18[^42]
 
 <sup>1</sup> La teneur en alcool des boissons alcooliques titrant plus de 1,2 % vol. doit être indiquée sur l’étiquette en «% vol.».
 
@@ -406,7 +408,7 @@ La teneur effective ne peut être ni supérieure ni inférieure à la teneur ind
 - c. 1,5 % vol. pour les boissons contenant des fruits ou parties de plantes en macération;
 - d. 0,5 % vol. pour toutes les autres boissons titrant plus de 1,2 % vol.
 
-<sup>3</sup> La détermination de la teneur en alcool est régie par l’ordonnance du 15 février 2006 sur les instruments de mesure[^41] et par les dispositions du Département fédéral de justice et police fondées sur cette ordonnance.
+<sup>3</sup> La détermination de la teneur en alcool est régie par l’ordonnance du 15 février 2006 sur les instruments de mesure[^43] et par les dispositions du Département fédéral de justice et police fondées sur cette ordonnance.
 
 ## Section 10 Lot
 
@@ -423,7 +425,7 @@ L’indication du lot n’est pas requise:
   - 1. sont remis ou livrés à des centres de stockage ou d’emballage directement depuis l’exploitation agricole,
   - 2. sont acheminés vers des organisations de producteurs, ou
   - 3. sont collectés en vue de leur intégration immédiate dans un système opérationnel de préparation ou de transformation;
-- b.[^42] pour les denrées alimentaires mises sur le marché en vrac au sens de l’art. 2, al. 1, ch. 12, ODAlOUs;
+- b.[^44] pour les denrées alimentaires mises sur le marché en vrac au sens de l’art. 2, al. 1, ch. 12, ODAlOUs;
 - c. lorsque la date de durabilité minimale, la date limite de consommation, la date de l’emballage ou la date de la récolte figure sur l’étiquetage, et que cette date se compose au moins de l’indication, en clair et dans l’ordre, du jour et du mois;
 - d. lorsqu’il s’agit de glace comestible en emballages individuels et que l’indication figure sur l’emballage groupé.
 
@@ -435,7 +437,7 @@ L’indication du lot n’est pas requise:
 
 ## Section 11 Déclaration nutritionnelle
 
-###### Art. 21[^43] Principes
+###### Art. 21[^45] Principes
 
 <sup>1</sup> La déclaration nutritionnelle est obligatoire pour toutes les denrées alimentaires, à l’exception de celles qui sont visées à l’annexe 9.
 
@@ -445,13 +447,13 @@ Elle est obligatoire pour les denrées alimentaires mentionnées à l’annexe 9
 
 - a. sont accompagnées d’une allégation nutritionnelle ou d’une allégation de santé;
 - b. sont munies d’une indication concernant leur teneur en gluten ou en lactose conforme aux art. 41 et 42;
-- c. sont spécifiées dans l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers[^44];
+- c. sont spécifiées dans l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers[^46];
 - d. ont été enrichies en vitamines, en sels minéraux ou en autres substances;
 - e. sont accompagnées d’une information quant à l’osmolarité, conformément à l’art. 42*b*.
 
 <sup>3</sup> Les dispositions de la présente section ne s’appliquent pas aux compléments alimentaires, ni à l’eau minérale et à l’eau de source.
 
-###### Art. 22[^45] Indications obligatoires
+###### Art. 22[^47] Indications obligatoires
 
 La déclaration nutritionnelle doit comporter les indications suivantes: la valeur énergétique et la teneur en matières grasses, en acides gras saturés, en glucides, en sucres, en protéines et en sel.
 
@@ -459,7 +461,7 @@ La déclaration nutritionnelle doit comporter les indications suivantes: la vale
 
 <sup>1</sup>
 
-Outre les indications obligatoires, la déclaration nutritionnelle peut inclure les éléments suivants:[^46]
+Outre les indications obligatoires, la déclaration nutritionnelle peut inclure les éléments suivants:[^48]
 
 - a. acides gras monoinsaturés;
 - b. acides gras polyinsaturés;
@@ -468,11 +470,11 @@ Outre les indications obligatoires, la déclaration nutritionnelle peut inclure 
 - e. fibres alimentaires;
 - f. vitamines et sels minéraux, sous réserve qu’ils soient présents en quantités significatives selon l’annexe 10.
 
-<sup>2</sup> Lorsqu’une teneur particulière en éléments visés à l’al. 1, let. a à f, est mentionnée, il y a lieu de l’indiquer dans la déclaration nutritionnelle.[^47]
+<sup>2</sup> Lorsqu’une teneur particulière en éléments visés à l’al. 1, let. a à f, est mentionnée, il y a lieu de l’indiquer dans la déclaration nutritionnelle.[^49]
 
 <sup>3</sup>
 
-Lorsque l’étiquetage d’une denrée alimentaire préemballée comporte une déclaration nutritionnelle, les informations suivantes peuvent y être répétées:[^48]
+Lorsque l’étiquetage d’une denrée alimentaire préemballée comporte une déclaration nutritionnelle, les informations suivantes peuvent y être répétées:[^50]
 
 - a. la valeur énergétique, ou
 - b. la valeur énergétique et la teneur en matières grasses, en acides gras saturés, en sucre et en sel.
@@ -481,7 +483,7 @@ Lorsque l’étiquetage d’une denrée alimentaire préemballée comporte une d
 
 <sup>1</sup> Si une substance qui fait l’objet d’une allégation nutritionnelle ou de santé n’est pas mentionnée dans la déclaration nutritionnelle, la quantité considérée doit être indiquée à proximité immédiate de la déclaration nutritionnelle et dans le même champ visuel que cette dernière.
 
-<sup>2</sup> Lorsque la valeur énergétique ou la teneur en nutriments d’un produit est négligeable, l’information concernant ces éléments peut être remplacée par une mention telle que «Contient des quantités négligeables de …», placée à proximité immédiate de la déclaration nutritionnelle, si une telle déclaration est fournie.[^49]
+<sup>2</sup> Lorsque la valeur énergétique ou la teneur en nutriments d’un produit est négligeable, l’information concernant ces éléments peut être remplacée par une mention telle que «Contient des quantités négligeables de …», placée à proximité immédiate de la déclaration nutritionnelle, si une telle déclaration est fournie.[^51]
 
 <sup>3</sup> S’il y a lieu, une déclaration indiquant que la teneur en sel est due exclusivement à la présence de sodium présent naturellement dans le produit peut figurer à proximité immédiate de la déclaration nutritionnelle.
 
@@ -667,7 +669,7 @@ Les allégations nutritionnelles et de santé relatives à l’absence ou à la 
 
 <sup>4</sup> Les marques de fabrique, les noms commerciaux ou les dénominations de fantaisie qui apparaissent dans l’étiquetage ou la présentation d’une denrée alimentaire ou la publicité faite à son sujet et qui peuvent être considérés comme des allégations nutritionnelles ou de santé ne sont autorisés que s’ils sont accompagnés d’une allégation nutritionnelle ou de santé conforme aux dispositions de la présente section.
 
-<sup>5</sup> En dérogation à l’al. 4, l’OSAV peut, pour les dénominations génériques qui sont habituellement utilisées pour indiquer une propriété d’une catégorie de denrées alimentaires ou de boissons susceptible d’avoir un effet sur la santé humaine, prévoir des exceptions dans l’annexe 14*a*, sous réserve que la protection de la santé soit garantie et que le consommateur ne soit pas trompé.[^50]
+<sup>5</sup> En dérogation à l’al. 4, l’OSAV peut, pour les dénominations génériques qui sont habituellement utilisées pour indiquer une propriété d’une catégorie de denrées alimentaires ou de boissons susceptible d’avoir un effet sur la santé humaine, prévoir des exceptions dans l’annexe 14*a*, sous réserve que la protection de la santé soit garantie et que le consommateur ne soit pas trompé.[^52]
 
 <sup>6</sup> Les dispositions de la présente section ne sont pas applicables à l’eau minérale ni à l’eau de source.
 
@@ -675,9 +677,9 @@ Les allégations nutritionnelles et de santé relatives à l’absence ou à la 
 
 ###### Art. 36 Principe et exceptions
 
-<sup>1</sup> Il y a lieu d’apposer une marque d’identification sur les denrées alimentaires d’origine animale qui ne portent pas de marque de salubrité selon l’art. 8 de l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène lors de l’abattage d’animaux[^51]; font exception les denrées alimentaires d’origine animale qui proviennent d’un établissement non soumis à autorisation en vertu de l’art. 21, al. 2, ODAlOUs.
+<sup>1</sup> Il y a lieu d’apposer une marque d’identification sur les denrées alimentaires d’origine animale qui ne portent pas de marque de salubrité selon l’art. 8 de l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène lors de l’abattage d’animaux[^53]; font exception les denrées alimentaires d’origine animale qui proviennent d’un établissement non soumis à autorisation en vertu de l’art. 21, al. 2, ODAlOUs.
 
-<sup>2</sup> Une marque d’identification n’est pas requise sur les emballages d’œufs si le code d’un centre d’emballage y a été apposé, conformément à l’annexe VII, partie VI, ch. III, du règlement (CE) n<sup>o</sup> 1308/2013[^52].
+<sup>2</sup> Une marque d’identification n’est pas requise sur les emballages d’œufs si le code d’un centre d’emballage y a été apposé, conformément à l’annexe VII, partie VI, ch. III, du règlement (CE) n<sup>o</sup> 1308/2013[^54].
 
 <sup>3</sup> Une marque de salubrité ne peut être retirée de la viande que si elle est découpée, transformée ou travaillée d’une autre manière.
 
@@ -695,7 +697,7 @@ Les allégations nutritionnelles et de santé relatives à l’absence ou à la 
 
 La marque d’identification doit indiquer:
 
-- a. le nom du pays dans lequel l’entreprise est établie, en toutes lettres ou en abrégé conformément à l’annexe II, let. b, ch. 6, du règlement (CE) n<sup>o</sup> 853/2004[^53];
+- a. le nom du pays dans lequel l’entreprise est établie, en toutes lettres ou en abrégé conformément à l’annexe II, let. b, ch. 6, du règlement (CE) n<sup>o</sup> 853/2004[^55];
 - b. le numéro d’autorisation de l’entreprise.
 
 ###### Art. 38 Dispositions particulières
@@ -710,7 +712,7 @@ La marque d’identification doit indiquer:
 
 <sup>5</sup> Si l’emballage ou le conditionnement d’une denrée alimentaire d’origine animale est retiré ou que la denrée alimentaire est soumise à une transformation ultérieure dans une autre entreprise, il y a lieu d’apposer une nouvelle marque d’identification; celle-ci doit indiquer le numéro d’autorisation de l’entreprise où ont lieu ces opérations.
 
-<sup>6</sup> Lorsque la marque d’identification est apposée directement sur le produit, les colorants utilisés doivent faire l’objet d’une autorisation, conformément à l’annexe 1, let. a, de l’ordonnance du DFI du 25 novembre 2013 sur les additifs[^54].
+<sup>6</sup> Lorsque la marque d’identification est apposée directement sur le produit, les colorants utilisés doivent faire l’objet d’une autorisation, conformément à l’annexe 1, let. a, de l’ordonnance du DFI du 25 novembre 2013 sur les additifs[^56].
 
 # Chapitre 3 Informations facultatives sur les denrées alimentaires
 
@@ -720,7 +722,7 @@ La marque d’identification doit indiquer:
 
 <sup>2</sup> Les informations facultatives sur les denrées alimentaires énumérées à l’art. 3 doivent satisfaire aux exigences qui leur sont applicables.
 
-###### Art. 40[^55] Indications «végétarien» ou «végétalien»
+###### Art. 40[^57] Indications «végétarien» ou «végétalien»
 
 <sup>1</sup>
 
@@ -764,7 +766,7 @@ Une denrée alimentaire est réputée pauvre en lactose si la teneur en lactose 
 
 <sup>2</sup> Une denrée alimentaire est réputée exempte de lactose si le produit prêt à la consommation contient moins de 0,1 g de lactose par 100 g ou 100 ml. Cette quantité a valeur de dose journalière pour les compléments alimentaires.
 
-###### Art. 42a[^56] Information concernant les changements de la recette d’une denrée alimentaire
+###### Art. 42a[^58] Information concernant les changements de la recette d’une denrée alimentaire
 
 <sup>1</sup>
 
@@ -786,11 +788,11 @@ L’information doit satisfaire aux exigences suivantes:
 
 <sup>3</sup> Il est interdit d’apposer l’information sur des boissons ayant un titre alcoométrique volumique de plus de 1,2 % vol.
 
-###### Art. 42b[^57] Information quant à l’osmolarité des boissons
+###### Art. 42b[^59] Information quant à l’osmolarité des boissons
 
 <sup>1</sup> Les boissons peuvent être qualifiées d’isotoniques lorsque leur osmolarité est comprise entre 260 et 300 mosmol/l, tandis qu’elles peuvent être qualifiées d’hypotoniques si leur osmolarité est inférieure à 260 mosmol/l.
 
-<sup>2</sup> Cette information n’est pas admise pour les boissons contenant de la caféine au sens de l’art. 37 de l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^58] ni sur les boissons alcooliques au sens de l’art. 61, al. 1, de ladite ordonnance.
+<sup>2</sup> Cette information n’est pas admise pour les boissons contenant de la caféine au sens de l’art. 37 de l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^60] ni sur les boissons alcooliques au sens de l’art. 61, al. 1, de ladite ordonnance.
 
 # Chapitre 4 Actualisation des annexes
 
@@ -800,25 +802,29 @@ L’information doit satisfaire aux exigences suivantes:
 
 <sup>2</sup> Il peut édicter des dispositions transitoires.
 
-<sup>3</sup> Lors de l’adaptation des annexes 13 et 14, il tient compte du registre communautaire selon l’art. 20 du règlement (CE) n<sup>o</sup> 1924/2006[^59].
+<sup>3</sup> Lors de l’adaptation des annexes 13 et 14, il tient compte du registre communautaire selon l’art. 20 du règlement (CE) n<sup>o</sup> 1924/2006[^61].
 
 # Chapitre 5 Dispositions finales
 
 ###### Art. 44 Abrogation du droit en vigueur
 
-L’ordonnance du DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)<sup>[^60]</sup> est abrogée.
+L’ordonnance du DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)<sup>[^62]</sup> est abrogée.
 
 ###### Art. 45 Disposition transitoire
 
 Les produits portant déjà une marque de fabrique ou un nom commercial existant avant le 1<sup>er</sup> janvier 2005 et qui ne sont pas conformes aux exigences relatives aux allégations nutritionnelles et de santé prévues aux art. 29 à 35 de la présente ordonnance peuvent être mis sur le marché jusqu’au 19 janvier 2022, selon les dispositions de la législation relative aux marques de fabrique et aux noms commerciaux qui étaient en vigueur avant le 7 mars 2008. Après le 19 janvier 2022, ils ne peuvent être remis au consommateur selon l’ancien droit que jusqu’à épuisement des stocks.
 
-###### Art. 45a[^61] Dispositions transitoires de la modification du 27 mai 2020
+###### Art. 45a[^63] Dispositions transitoires de la modification du 27 mai 2020
 
 Les denrées alimentaires non conformes à la modification du 27 mai 2020 peuvent encore être importées et étiquetées selon l’ancien droit jusqu’au 30 juin 2021 et remises au consommateur jusqu’à épuisement des stocks.
 
-###### Art. 45b[^62] Disposition transitoire de la modification du 8 décembre 2023
+###### Art. 45b[^64] Disposition transitoire de la modification du 8 décembre 2023
 
 Les denrées alimentaires non conformes à la modification du 8 décembre 2023 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 janvier 2025 et remises au consommateur jusqu’à épuisement des stocks.
+
+###### Art. 45c[^65] Disposition transitoire relative à la modification du 28 mai 2025
+
+Les denrées alimentaires non conformes à la modification du 28 mai 2025 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2027 et remises au consommateur jusqu’à épuisement des stocks.
 
 ###### Art. 46 Entrée en vigueur
 
@@ -899,7 +905,7 @@ Annexe 2
 | Type ou catégorie de denrées alimentaires | Mention/avertissement |
 |---|---|
 | 1 Denrées alimentaires emballées dans certains gaz |  |
-| 1.1 denrées alimentaires dont la durée de conservation a été prolongée par un gaz d’emballage autorisé selon le règlement (CE) n° 1333/2008[^63] | «conditionné sous atmosphère protectrice» |
+| 1.1 denrées alimentaires dont la durée de conservation a été prolongée par un gaz d’emballage autorisé selon le règlement (CE) n° 1333/2008[^66] | «conditionné sous atmosphère protectrice» |
 | 2 Denrées alimentaires contenant des édulcorants |  |
 | 2.1 Denrées alimentaires contenant un ou des édulcorants autorisés | La dénomination de la denrée alimentaire est assortie de la mention «avec édulcorants(s)» |
 | 2.2 Denrées alimentaires contenant à la fois du ou des sucres ajoutés et un ou des édulcorants autorisés | La dénomination de la denrée alimentaire est assortie de la mention «avec sucre(s) et édulcorant(s)» |
@@ -937,9 +943,9 @@ Légende
 
 Annexe 4
 
-(art. 5, al. 1[^64], let. b, ch. 2, et 15, al. 5)
+(art. 5, al. 1[^67], let. b, ch. 2, et 15, al. 5)
 
-# Zones de pêche de la FAO[^65]
+# Zones de pêche de la FAO[^68]
 
 | Zone de pêche | Délimitation de la zone |
 |---|---|
@@ -1017,7 +1023,7 @@ Les ingrédients appartenant à l’une des catégories de denrées alimentaires
   - [tab] Agent d’enrobage
   - [tab] Agent de traitement de la farine
   - [tab] Agent moussant
-  - [tab] Amidon modifié[^66]
+  - [tab] Amidon modifié[^69]
   - [tab] Antiagglomérant
   - [tab] Antimoussant
   - [tab] Antioxydants
@@ -1032,14 +1038,14 @@ Les ingrédients appartenant à l’une des catégories de denrées alimentaires
   - [tab] Gélifiant
   - [tab] Humectant
   - [tab] Poudre à lever
-  - [tab] Sels de fonte ou sels émulsifiants[^67]
+  - [tab] Sels de fonte ou sels émulsifiants[^70]
   - [tab] Séquestrant
   - [tab] Stabilisant
 
 ## Partie D Désignation des arômes dans la liste des ingrédients
 
 - 1. Les arômes sont désignés:
-- 1.1 soit sous le terme «arôme(s)», soit sous une dénomination ou une description plus spécifique de l’arôme si l’agent aromatisant contient des arômes tels que définis à l’art. 2, al. 1, let. b à h, de l’ordonnance du DFI du 16 décembre 2016 sur les arômes[^68];
+- 1.1 soit sous le terme «arôme(s)», soit sous une dénomination ou une description plus spécifique de l’arôme si l’agent aromatisant contient des arômes tels que définis à l’art. 2, al. 1, let. b à h, de l’ordonnance du DFI du 16 décembre 2016 sur les arômes[^71];
 - 1.2 soit sous le terme «arôme(s) de fumée», ou «arôme(s) de fumée produit(s) à partir de denrée(s) ou catégorie de denrées ou de matériau(x) source» (par exemple, «arôme de fumée produit à partir de hêtre»), si l’agent aromatisant contient des arômes tels que définis à l’art. 2, al. 1, let. e, de l’ordonnance du DFI du … sur les arômes et confère un arôme de fumée aux denrées alimentaires.
 - 2. Le qualificatif «naturel» est utilisé pour désigner un arôme conformément à l’art. 10 de l’ordonnance du DFI sur les arômes.
 - 3. La quinine ou la caféine qui sont utilisées en tant qu’arôme dans la fabrication ou la préparation d’une denrée alimentaire sont désignées dans la liste des ingrédients sous leur dénomination spécifique, immédiatement après le terme «arôme(s)».
@@ -1395,7 +1401,7 @@ Une allégation selon laquelle une denrée alimentaire a une faible teneur en su
 ## 20 Pauvre en sodium ou pauvre en sel de cuisine
 
 - 20.1 Une allégation selon laquelle une denrée alimentaire est pauvre en sodium ou en sel de cuisine, ou toute autre allégation susceptible d’avoir le même sens pour le consommateur, ne peut être faite que si le produit ne contient pas plus de 0,12 g de sodium ou de l’équivalent en sel de cuisine par 100 g ou par 100 ml.
-- 20.2 Pour les eaux autres que l’eau minérale naturelle ou l’eau de source selon l’art. 5 et à l’art. 12 de l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^69], la teneur en sodium ne doit pas dépasser 2 mg par 100 ml.
+- 20.2 Pour les eaux autres que l’eau minérale naturelle ou l’eau de source selon l’art. 5 et à l’art. 12 de l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^72], la teneur en sodium ne doit pas dépasser 2 mg par 100 ml.
 - 20.3 Les condiments en poudre, les condiments et la moutarde sont réputés pauvres en sodium ou en sel de cuisine lorsque leur teneur en sodium ou la teneur équivalente en sel de cuisine n’excède pas 0,36 g par 100 g.
 
 ## 21 Très pauvre en sodium ou très pauvre en sel de cuisine
@@ -1470,7 +1476,7 @@ Si une denrée alimentaire remplit naturellement les conditions visées dans la 
   Une allégation selon laquelle une denrée alimentaire est pauvre en protéines ne peut être faite que si la teneur en protéines dans le produit à consommer:
   - a. est réduite de moitié au moins par rapport au produit ordinaire correspondant, et
   - b. ne dépasse pas 1 g par 100 g de matière sèche.
-- 35.2 Les pâtes alimentaires pauvres en protéines peuvent, contrairement aux pâtes visées aux art. 70 à 72 de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d’origine végétale, les champignons et le sel comestible[^70], contenir des champignons, du sel et des proportions variables d’amidon.
+- 35.2 Les pâtes alimentaires pauvres en protéines peuvent, contrairement aux pâtes visées aux art. 70 à 72 de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d’origine végétale, les champignons et le sel comestible[^73], contenir des champignons, du sel et des proportions variables d’amidon.
 
 Annexe 14
 
@@ -1537,7 +1543,7 @@ Annexe 14
 | Chrome | Le chrome contribue au maintien d’une glycémie normale. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de chrome trivalent selon l’annexe 13, ch. 28. |  |
 | Concentré de tomates hydrosoluble (WSTC I et II) | Le concentré de tomates hydrosoluble (WSTC I et II) aide à maintenir une agrégation plaquettaire normale, contribuant ainsi à une bonne circulation sanguine | Information du consommateur: les effets bénéfiquessont obtenus avec une consommation journalière de 3 g de WSTC I ou de 150 mg de WSTC II dilués dans un maximum de 250 ml de jus de fruits, de boissons aromatisées ou de boissons au yaourt (sauf si ultra-pasteurisées), ou avec une consommation journalière de 3 g de WSTC I ou de 150 mg de WSTC II dans des compléments alimentaires lorsqu’ils sont ingérés avec un verre d’eau ou d’un autre liquide |  |
 | Créatine | La créatine améliore les capacités physiques en cas de séries successives d’exercices très intenses de courte durée. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui garantit une consommation journalière de 3 g de créatine. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation journalière de 3 g de créatine. | L’allégation ne peut être utilisée que pour des denrées alimentaires réservées aux adultes effectuant des exercices physiques très intenses. |
-| Créatine | La consommation quotidienne de créatine <br>peut renforcer l’effet de la pratique de la musculation sur la force musculaire chez les adultes âgées de plus de 55 ans. | Le consommateur doit être informé que:– l’allégation vise les adultes de plus de 55 ans pratiquant régulièrement de la musculation;– l’effet bénéfique est obtenu par la consommation journalière de 3 g de créatine en liaison avec la pratique de la musculation, qui permet d’augmenter progressivement <br>la charge de travail et devrait avoir lieu au moins trois fois par semaine pendant plusieurs semaines, avec une intensité équivalant à au moins 65 % – 75 % d’une charge maximale de répétition[^71]. | L’allégation ne peut être utilisée que pour des denrées alimentaires réservées aux adultes de plus de 55 ans pratiquant régulièrement de la musculation. |
+| Créatine | La consommation quotidienne de créatine <br>peut renforcer l’effet de la pratique de la musculation sur la force musculaire chez les adultes âgées de plus de 55 ans. | Le consommateur doit être informé que:– l’allégation vise les adultes de plus de 55 ans pratiquant régulièrement de la musculation;– l’effet bénéfique est obtenu par la consommation journalière de 3 g de créatine en liaison avec la pratique de la musculation, qui permet d’augmenter progressivement <br>la charge de travail et devrait avoir lieu au moins trois fois par semaine pendant plusieurs semaines, avec une intensité équivalant à au moins 65 % – 75 % d’une charge maximale de répétition[^74]. | L’allégation ne peut être utilisée que pour des denrées alimentaires réservées aux adultes de plus de 55 ans pratiquant régulièrement de la musculation. |
 | Cuivre | Le cuivre contribue au maintien de tissus conjonctifs normaux. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de cuivre selon l’annexe 13, ch. 28. |  |
 | Cuivre | Le cuivre contribue à un métabolisme énergétique normal. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de cuivre selon l’annexe 13, ch. 28. |  |
 | Cuivre | Le cuivre contribue au fonctionnement normal du système nerveux. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de cuivre selon l’annexe 13, ch. 28. |  |
@@ -1549,7 +1555,7 @@ Annexe 14
 | Cultures vivantes des yaourts | Les cultures vivantes des yaourts ou des laits fermentés améliorent la digestion du lactose de ces produits chez les individus ayant des difficultés à le digérer. | Pour que l’allégation soit admise, le yaourt ou le lait fermenté doivent contenir au moins 108 unités formant colonie de ferments vivants (Lactobacillus delbrueckii subsp. bulgaricus et Streptococcus thermophilus) par gramme. |  |
 | Denrées alimentaires à teneur en acides gras saturés faible ou réduite | La réduction de la consommation d’acides gras saturés contribue au maintien d’une cholestérolémie normale. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui remplit les exigences minimales relatives aux produits ayant une faible teneur en acides gras saturés (pauvres en acides gras saturés) selon l’annexe 13, ch. 11, ou relatives aux produits ayant une teneur réduite en acides gras saturés (teneur réduite d’un nutriment) selon l’annexe 13, ch. 32. |  |
 | Denrées alimentaires pauvres en sodium ou à teneur réduite en sodium | La réduction de la consommation de sodium contribue au maintien d’une pression sanguine normale. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui remplit les exigences minimales relatives aux produits pauvres en sodium ou en sel de cuisine selon l’annexe 13, ch. 20, ou relatives aux produits à teneur réduite en sodium/sel de cuisine selon l’annexe 13, ch. 32 (teneur réduite d’un nutriment). |  |
-| Eau | L’eau contribue au maintien d’une fonction physique et d’une fonction cognitive normales. | L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation d’au moins deux litres d’eau par jour, toutes sources confondues. | L’allégation ne peut être utilisée que pour de l’eau conforme aux exigences de l’ordonnance du DFI du 16 décembre 2016 sur l’eau potable et l’eau des installations de baignade et de douche accessibles au public[^72]. |
+| Eau | L’eau contribue au maintien d’une fonction physique et d’une fonction cognitive normales. | L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation d’au moins deux litres d’eau par jour, toutes sources confondues. | L’allégation ne peut être utilisée que pour de l’eau conforme aux exigences de l’ordonnance du DFI du 16 décembre 2016 sur l’eau potable et l’eau des installations de baignade et de douche accessibles au public[^75]. |
 | Eau | L’eau contribue au maintien de la régulation normale de la température du corps". | L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation d’au moins deux litres d’eau par jour, toutes sources confondues. | L’allégation ne peut être utilisée que pour de l’eau conforme aux exigences de l’ordonnance du DFI sur l’eau potable et l’eau des installations de baignade et de douche accessibles au public. |
 | Esters de stanols végétaux | Il a été démontré que les esters de stanols végétaux abaissent/réduisaient le taux de cholestérol sanguin. Une cholestérolémie élevée constitue un facteur de risque de développement d’une maladie cardiaque coronarienne | Le consommateur doit être informé que l’effet bénéfique est obtenu par la consommation journalière de 1,5 à 3 g de stanols végétaux. Il ne peut être fait référence à l’ampleur de l’effet que pour les denrées alimentaires appartenant aux catégories suivantes: matières grasses à tartiner, produits laitiers, mayonnaises et sauces pour salades. Lorsqu’il est fait référence à l’ampleur de l’effet, la fourchette «de 7 à 10 %», pour les denrées alimentaires garantissant une consommation journalière de 1,5 à 2,4 g de stanols végétaux, ou la fourchette «de 10 à 12,5 %», pour celles garantissant une consommation journalière de 2,5 à 3 g, ainsi que la durée nécessaire pour obtenir l’effet, à savoir «en 2 à 3 semaines», doivent être communiquées au consommateur. |  |
 | Fer | Le fer contribue à une fonction cognitive normale. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de fer selon l’annexe 13, ch. 28. |  |
@@ -1600,7 +1606,7 @@ Annexe 14
 | Iode | L’iode contribue au maintien d’une peau normale. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source d’iode selon l’annexe 13, ch. 28. |  |
 | Iode | L’iode contribue à la production normale <br>d’hormones thyroïdiennes et à une fonction <br>thyroïdienne normale. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source d’iode selon l’annexe 13, ch. 28. |  |
 | Iode | L’iode contribue à la croissance normale des enfants | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source d’iode selon l’annexe 13, ch. 28. |  |
-| Lactase | La lactase améliore la digestion du lactose chez les individus ayant des difficultés à le digérer. | L’allégation ne peut être utilisée que pour des compléments alimentaires, à une dose minimale de 4500 unités de FCC[^73] , la population cible devant être invitée à en consommer avec chaque produit contenant du lactose. | Le groupe cible doit également être informé que des différences existent en matière de tolérance au lactose et que les personnes concernées devraient prendre conseil auprès d’un spécialiste concernant le rôle de cette substance dans leur alimentation. |
+| Lactase | La lactase améliore la digestion du lactose chez les individus ayant des difficultés à le digérer. | L’allégation ne peut être utilisée que pour des compléments alimentaires, à une dose minimale de 4500 unités de FCC[^76] , la population cible devant être invitée à en consommer avec chaque produit contenant du lactose. | Le groupe cible doit également être informé que des différences existent en matière de tolérance au lactose et que les personnes concernées devraient prendre conseil auprès d’un spécialiste concernant le rôle de cette substance dans leur alimentation. |
 | Lactitol | Le lactitol contribue à une fonction intestinale normale en accroissant la fréquence des selles. | L’allégation ne peut être utilisée que pour les compléments alimentaires qui contiennent 10 g de lactitol à consommer en une seule portion quantifiée par jour. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation de 10 g de lactitol en une dose journalière. | L’allégation ne peut être utilisée pour des denrées alimentaires destinées aux enfants. |
 | Lactulose | Le lactulose contribue à accélérer le transit intestinal. | L’allégation ne peut être utilisée que pour une denrée alimentaire contenant 10 g de lactulose à consommer en une seule portion quantifiée. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation de 10 g de lactulose en une seule dose par jour. |  |
 | Magnésium | Le magnésium contribue à réduire la fatigue. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de magnésium selon l’annexe 13, ch. 28. |  |
@@ -1661,10 +1667,10 @@ Annexe 14
 | Solutions de glucides et d’électrolytes | Les solutions de glucides et d’électrolytes contribuent à maintenir la performance <br>au cours d’un exercice d’endurance prolongé. | Pour porter l’allégation, les solutions de glucides et d’électrolytes doivent contenir 80 à 350 Kcal/l provenant de glucides, et au moins 75 % de l’énergie doit provenir de glucides entraînant une réponse glycémique élevée, tels que le glucose, les polymères du glucose et le saccharose. De plus, ces boissons doivent contenir entre 20 mmol/l (460 mg/l) et 50 mmol/l (1 150 mg/l) de sodium et avoir une osmolalité située entre 200 et 330 mosm/kg d’eau. |  |
 | Solutions de glucides et d’électrolytes | Les solutions de glucides et d’électrolytes accroissent l’absorption d’eau durant un exercice physique. | Pour porter l’allégation, les solutions de glucides et d’électrolytes doivent contenir 80 à 350 Kcal/l provenant de glucides, et au moins 75 % de l’énergie doit provenir de glucides entraînant une réponse glycémique élevée, tels que le glucose, les polymères du glucose et le saccharose. De plus, ces boissons doivent contenir entre 20 mmol/l (460 mg/l) et 50 mmol/l (1 150 mg/l) de sodium et avoir une osmolalité située entre 200 et 330 mosm/kg d’eau. |  |
 | Stérols végétaux: stérols qui sont extraits de végétaux et se présentent sous la forme de stérols libres ou estérifiés avec des acides gras de qualité alimentaire | Il a été démontré que les stérols végétaux abaissent/réduisent le taux de cholestérol sanguin. Une cholestérolémie élevée constitue un facteur de risque de développement d’une maladie cardiaque coronarienne | Le consommateur doit être informé que l’effet bénéfique est obtenu par la consommation journalière de 1,5 à 3 g de stérols végétaux. Il ne peut être fait référence à l’ampleur de l’effet que pour les denrées alimentaires appartenant aux catégories suivantes: matières grasses à tartiner, produits laitiers, mayonnaises et sauces pour salades. Lorsqu’il est fait référence à l’ampleur de l’effet, la fourchette «de 7 à 10 %», pour les denrées alimentaires garantissant une consommation journalière de 1,5 à 2,4 g de stérols végétaux, ou la fourchette «de 10 à 12,5 %», pour celles garantissant une consommation journalière de 2,5 à 3 g, ainsi que la durée nécessaire pour obtenir l’effet, à savoir «en 2 à 3 semaines», doivent être communiquées au consommateur. |  |
-| Substitut de repas pour contrôle du poids | Le remplacement d’un des repas principaux constituant la ration journalière d’un régime hypocalorique par un substitut de repas contribue au maintien du poids après la perte de poids. | L’allégation peut être utilisée si la denrée alimentaire <br>satisfait aux exigences des art. 3 et 35d OBNP[^74]. | L’allégation peut être utilisée si le consommateur est informé qu’il est important de maintenir un apport quotidien en liquide suffisant et que le produit a l’effet souhaité uniquement dans le cadre d’un régime hypocalorique et que, dans ce cadre, il doit être complété par d’autres aliments. Pour que l’effet allégué soit obtenu, l’un des repas principaux de la journée doit être remplacé par un substitut de repas. |
+| Substitut de repas pour contrôle du poids | Le remplacement d’un des repas principaux constituant la ration journalière d’un régime hypocalorique par un substitut de repas contribue au maintien du poids après la perte de poids. | L’allégation peut être utilisée si la denrée alimentaire <br>satisfait aux exigences des art. 3 et 35d OBNP[^77]. | L’allégation peut être utilisée si le consommateur est informé qu’il est important de maintenir un apport quotidien en liquide suffisant et que le produit a l’effet souhaité uniquement dans le cadre d’un régime hypocalorique et que, dans ce cadre, il doit être complété par d’autres aliments. Pour que l’effet allégué soit obtenu, l’un des repas principaux de la journée doit être remplacé par un substitut de repas. |
 | Substitut de repas pour contrôle du poids | Le remplacement de deux des repas principaux constituant la ration journalière d’un régime hypocalorique par des substituts de repas contribue à la perte de poids. | L’allégation peut être utilisée si la denrée alimentaire satisfait aux exigences des art. 3 et 35d OBNP. | L’allégation peut être utilisée si le consommateur est informé qu’il est important de maintenir un apport quotidien en liquide suffisant et que le produit a l’effet souhaité uniquement dans le cadre d’un régime hypocalorique et que, dans ce cadre, il doit être complété par d’autres aliments. Pour que l’effet allégué soit obtenu, deux des repas principaux de la journée doivent être remplacés par des substituts de repas. |
-| Succédanés du sucre, à savoir édulcorants intenses; xylitol, sorbitol, mannitol, maltitol, lactitol, isomalt, érythritol, sucralose et polydextrose ou D‑tagatose et isomaltulose | La consommation de denrées alimentaires/boissons contenant du X (nom du succédané du sucre ou des autres sucres D-tagatose ou isomaltulose) à la place de sucre[^75] entraîne une hausse de la glycémie inférieure à celle qu’entraîne la consommation de denrées alimentaires/boissons contenant du sucre. | Pour que l’allégation puisse être utilisée, les sucres dans les denrées alimentaires ou les boissons doivent être remplacés par des succédanés du sucre, à savoir des édulcorants intenses, du xylitol, du sorbitol, du mannitol, du maltitol, du lactitol, de l’isomalt, de l’érythritol, du sucralose ou du polydextrose, ou une combinaison de plusieurs d’entre eux, de telle sorte que les denrées alimentaires ou les boissons aient une teneur en sucre réduite d’au moins la proportion selon l’annexe 13, ch. 32. Dans le cas du D-tagatose et de l’isomaltulose, ils doivent remplacer des teneurs équivalentes d’autres sucres dans la même proportion que celle indiquée dans l’allégation «réduit en» selon l’annexe 13, ch. 32. |  |
-| Succédanés du sucre, à savoir édulcorants intenses; xylitol, sorbitol, mannitol, maltitol, lactitol, isomalt, érythritol, sucralose et polydextrose ou D‑tagatose et isomaltulose | La consommation de denrées alimentaires/boissons contenant du X (nom du succédané du sucre ou des autres sucres D-tagatose ou isomaltulose) à la place de sucre[^76] contribue au maintien de la minéralisation des dents. | L’allégation peut être utilisée si les sucres dans les denrées alimentaires ou les boissons (qui abaissent le pH de la plaque dentaire sous 5,7) sont remplacés par des succédanés du sucre, à savoir des édulcorants intenses, du xylitol, du sorbitol, du mannitol, du maltitol, du lactitol, de l’isomalt, de l’érythritol, du sucralose ou du polydextrose, ou une combinaison de plusieurs d’entre eux, dans une proportion telle que la consommation des denrées alimentaires ou boissons n’abaisse pas le pH de la plaque dentaire sous 5,7 dans les 30 minutes après la consommation de celles‑ci. |  |
+| Succédanés du sucre, à savoir édulcorants intenses; xylitol, sorbitol, mannitol, maltitol, lactitol, isomalt, érythritol, sucralose et polydextrose ou D‑tagatose et isomaltulose | La consommation de denrées alimentaires/boissons contenant du X (nom du succédané du sucre ou des autres sucres D-tagatose ou isomaltulose) à la place de sucre[^78] entraîne une hausse de la glycémie inférieure à celle qu’entraîne la consommation de denrées alimentaires/boissons contenant du sucre. | Pour que l’allégation puisse être utilisée, les sucres dans les denrées alimentaires ou les boissons doivent être remplacés par des succédanés du sucre, à savoir des édulcorants intenses, du xylitol, du sorbitol, du mannitol, du maltitol, du lactitol, de l’isomalt, de l’érythritol, du sucralose ou du polydextrose, ou une combinaison de plusieurs d’entre eux, de telle sorte que les denrées alimentaires ou les boissons aient une teneur en sucre réduite d’au moins la proportion selon l’annexe 13, ch. 32. Dans le cas du D-tagatose et de l’isomaltulose, ils doivent remplacer des teneurs équivalentes d’autres sucres dans la même proportion que celle indiquée dans l’allégation «réduit en» selon l’annexe 13, ch. 32. |  |
+| Succédanés du sucre, à savoir édulcorants intenses; xylitol, sorbitol, mannitol, maltitol, lactitol, isomalt, érythritol, sucralose et polydextrose ou D‑tagatose et isomaltulose | La consommation de denrées alimentaires/boissons contenant du X (nom du succédané du sucre ou des autres sucres D-tagatose ou isomaltulose) à la place de sucre[^79] contribue au maintien de la minéralisation des dents. | L’allégation peut être utilisée si les sucres dans les denrées alimentaires ou les boissons (qui abaissent le pH de la plaque dentaire sous 5,7) sont remplacés par des succédanés du sucre, à savoir des édulcorants intenses, du xylitol, du sorbitol, du mannitol, du maltitol, du lactitol, de l’isomalt, de l’érythritol, du sucralose ou du polydextrose, ou une combinaison de plusieurs d’entre eux, dans une proportion telle que la consommation des denrées alimentaires ou boissons n’abaisse pas le pH de la plaque dentaire sous 5,7 dans les 30 minutes après la consommation de celles‑ci. |  |
 | Thiamine | La thiamine contribue à un métabolisme énergétique normal. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de thiamine selon l’annexe 13, ch. 28. |  |
 | Thiamine | La thiamine contribue au fonctionnement normal du système nerveux. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de thiamine selon l’annexe 13, ch. 28. |  |
 | Thiamine | La thiamine contribue à des fonctions psychologiques normales. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de thiamine selon l’annexe 13, ch. 28. |  |
@@ -1788,76 +1794,79 @@ Nom et adresse du destinataire:
 [^1]: RS 817.02
 [^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
 [^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^5]: RS 817.022.51
-[^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^7]: RS 916.51
-[^8]: Introduite par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^9]: RS 941.204
-[^10]: Erratum du 12 juin 2018 (RO 2018 2317).
-[^11]: Erratum du 12 juin 2018 (RO 2018 2317).
-[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^13]: RS 817.022.108
+[^4]: Introduite par le ch. I de l’O du DFI du 28 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 371).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^6]: RS 817.022.51
+[^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^8]: RS 916.51
+[^9]: Introduite par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^10]: RS 941.204
+[^11]: Introduite par le ch. I de l’O du DFI du 28 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 371).
+[^12]: Erratum du 12 juin 2018 (RO 2018 2317).
+[^13]: Erratum du 12 juin 2018 (RO 2018 2317).
 [^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^16]: Introduite par le ch. I de l’O du DFI du 27 mai 2020 (RO 2020 2337). Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^17]: Introduite par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^18]: RS 910.12
-[^19]: RS 232.112.2
-[^20]: RS 817.022.108
-[^21]: RS 916.140
-[^22]: RS 817.022.12
-[^23]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^24]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^25]: RS 817.022.31
-[^26]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^27]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^28]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^29]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^30]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^15]: RS 817.022.108
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^18]: Introduite par le ch. I de l’O du DFI du 27 mai 2020 (RO 2020 2337). Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^19]: Introduite par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^20]: RS 910.12
+[^21]: RS 232.112.2
+[^22]: RS 817.022.108
+[^23]: RS 916.140
+[^24]: RS 817.022.12
+[^25]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^26]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^27]: RS 817.022.31
+[^28]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^29]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^30]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
 [^31]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^32]: Règlement (UE) no 1379/2013 du Parlement européen et du Conseil du 11 décembre 2013 portant organisation commune des marchés dans le secteur des produits de la pêche et de l’aquaculture, modifiant les règlements (CE) no 1184/2006 et (CE) no 1224/2009 du Conseil et abrogeant le règlement (CE) no 104/2000 du Conseil, JO L 354 du 28.12.2013, p. 1; modifié en dernier lieu par le règlement (UE) no 2020/560, JO L 130 du 20.4.2020, p. 11.
-[^33]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^34]: Le tarif d’usage peut être consulté et obtenu gratuitement à la Direction générale des douanes, Monbijoustrasse 40, 3003 Berne.
-[^35]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^36]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^37]: RS 817.022.108
-[^38]: Erratum du 12 juin 2018 (RO 2018 2317).
-[^39]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^40]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^41]: RS 941.210
-[^42]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^43]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^44]: RS 817.022.104
+[^32]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^33]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^34]: Règlement (UE) no 1379/2013 du Parlement européen et du Conseil du 11 décembre 2013 portant organisation commune des marchés dans le secteur des produits de la pêche et de l’aquaculture, modifiant les règlements (CE) no 1184/2006 et (CE) no 1224/2009 du Conseil et abrogeant le règlement (CE) no 104/2000 du Conseil, JO L 354 du 28.12.2013, p. 1; modifié en dernier lieu par le règlement (UE) no 2020/560, JO L 130 du 20.4.2020, p. 11.
+[^35]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^36]: Le tarif d’usage peut être consulté et obtenu gratuitement à la Direction générale des douanes, Monbijoustrasse 40, 3003 Berne.
+[^37]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^38]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^39]: RS 817.022.108
+[^40]: Erratum du 12 juin 2018 (RO 2018 2317).
+[^41]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^42]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^43]: RS 941.210
+[^44]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
 [^45]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^46]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^46]: RS 817.022.104
 [^47]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
 [^48]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
 [^49]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
 [^50]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^51]: RS 817.190.1
-[^52]: Règlement (UE) no 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles et abrogeant les règlements (CEE) no 922/72, (CEE) no 234/79, (CE) no 1037/2001 et (CE) no 1234/2007 du Conseil, JO L 347 du 20.12.2013, p. 671, modifié en dernier lieu par le règlement (UE) 2016/1614, JO L 242 du 9.9.2016, p. 15.
-[^53]: Règlement (CE) no 853/2004 du Parlement européen et du Conseil du 29 avril 2004 fixant des règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale, JO L 139 du 30.4.2004, p. 55; modifié en dernier lieu par le règlement (UE) 2016/355, JO L 67 du 12.3.2016, p. 22.
-[^54]: RS 817.022.31
-[^55]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^56]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^57]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^58]: RS 817.022.12
-[^59]: Règlement (CE) no 1924/2006 du Parlement européen et du Conseil du 20 décembre 2006 concernant les allégations nutritionnelles et de santé portant sur les denrées alimentaires, JO L 404 du 30.12.2006, p. 9; modifié en dernier lieu par le règlement (UE) no 1047/2012, JO L 310 du 9.11.2012, p. 36.
-[^60]: [RO 2005 6159, 2006 733 4981, 2008 1029 6045, 2009 2025, 2010 975 1475 4649, 2011 6255, 2012 6811, 2013 5031]
-[^61]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
-[^62]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
-[^63]: Règlement (CE) no 1333/2008 du Parlement européen et du Conseil du 16 décembre 2008 sur les additifs alimentaires, JO L 354 du 31.12.2008, p. 16; modifié en dernier lieu par le règlement (UE) 2019/1676, JO L 257 du 8.10.2019, p. 11
-[^64]: Le renvoi a été adapté au 1er mai 2017 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^65]: FAO = Food and Agriculture Organisation of the United Nations (Organisation des Nations Unies pour l’alimentation et l’agriculture)
-[^66]: L’indication du nom spécifique ou du numéro E n’est pas requise.
-[^67]: Uniquement dans le cas des fromages fondus et des produits à base de fromage fondu.
-[^68]: RS 817.022.41
-[^69]: RS 817.022.12
-[^70]: RS 817.022.17
-[^71]: 1-La charge maximale de répétition est le poids maximal qu’un individu peut soulever ou la force maximale qu’il peut exercer lors d’un seul exercice.
-[^72]: RS 817.022.11
-[^73]: FCC = Food Chemicals Codex
-[^74]: RS 817.022.104
-[^75]: Dans le cas du D-tagatose et de l’isomaltulose, remplacer «sucre» par «autres sucres».
-[^76]: Dans le cas du D-tagatose et de l’isomaltulose, remplacer «sucre» par «autres sucres».
+[^51]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^52]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^53]: RS 817.190.1
+[^54]: Règlement (UE) no 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles et abrogeant les règlements (CEE) no 922/72, (CEE) no 234/79, (CE) no 1037/2001 et (CE) no 1234/2007 du Conseil, JO L 347 du 20.12.2013, p. 671, modifié en dernier lieu par le règlement (UE) 2016/1614, JO L 242 du 9.9.2016, p. 15.
+[^55]: Règlement (CE) no 853/2004 du Parlement européen et du Conseil du 29 avril 2004 fixant des règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale, JO L 139 du 30.4.2004, p. 55; modifié en dernier lieu par le règlement (UE) 2016/355, JO L 67 du 12.3.2016, p. 22.
+[^56]: RS 817.022.31
+[^57]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^58]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^59]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^60]: RS 817.022.12
+[^61]: Règlement (CE) no 1924/2006 du Parlement européen et du Conseil du 20 décembre 2006 concernant les allégations nutritionnelles et de santé portant sur les denrées alimentaires, JO L 404 du 30.12.2006, p. 9; modifié en dernier lieu par le règlement (UE) no 1047/2012, JO L 310 du 9.11.2012, p. 36.
+[^62]: [RO 2005 6159, 2006 733 4981, 2008 1029 6045, 2009 2025, 2010 975 1475 4649, 2011 6255, 2012 6811, 2013 5031]
+[^63]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2337).
+[^64]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 7).
+[^65]: Introduit par le ch. I de l’O du DFI du 28 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 371).
+[^66]: Règlement (CE) no 1333/2008 du Parlement européen et du Conseil du 16 décembre 2008 sur les additifs alimentaires, JO L 354 du 31.12.2008, p. 16; modifié en dernier lieu par le règlement (UE) 2019/1676, JO L 257 du 8.10.2019, p. 11
+[^67]: Le renvoi a été adapté au 1er mai 2017 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^68]: FAO = Food and Agriculture Organisation of the United Nations (Organisation des Nations Unies pour l’alimentation et l’agriculture)
+[^69]: L’indication du nom spécifique ou du numéro E n’est pas requise.
+[^70]: Uniquement dans le cas des fromages fondus et des produits à base de fromage fondu.
+[^71]: RS 817.022.41
+[^72]: RS 817.022.12
+[^73]: RS 817.022.17
+[^74]: 1-La charge maximale de répétition est le poids maximal qu’un individu peut soulever ou la force maximale qu’il peut exercer lors d’un seul exercice.
+[^75]: RS 817.022.11
+[^76]: FCC = Food Chemicals Codex
+[^77]: RS 817.022.104
+[^78]: Dans le cas du D-tagatose et de l’isomaltulose, remplacer «sucre» par «autres sucres».
+[^79]: Dans le cas du D-tagatose et de l’isomaltulose, remplacer «sucre» par «autres sucres».

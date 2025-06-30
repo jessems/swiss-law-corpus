@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/158"
 title: "Verordnung des EDI vom 16. Dezember 2016 betreffend die Information über Lebensmittel (LIV)"
 short: "LIV"
 lang: "de"
-version: "2025-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20250124/de/xml/fedlex-data-admin-ch-eli-cc-2017-158-20250124-de-xml.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-158-20250701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>betreffend die Information über Lebensmittel
 
 (LIV)
 
-vom 16. Dezember 2016 (Stand am 24. Januar 2025)
+vom 16. Dezember 2016 (Stand am 1. Juli 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -56,11 +56,12 @@ Lebensmittel müssen zum Zeitpunkt der Abgabe an die Konsumentinnen und Konsumen
 - h. Produktionsland von Lebensmitteln (Art. 15);
 - i. Herkunft mengenmässig wichtiger Zutaten von Lebensmitteln (Art. 16);
 - j.[^3] spezifische Angaben für Fleisch von Rind, Schwein, Schaf, Ziege und Geflügel (Art. 17);
+- j<sup>bis</sup>.[^4] gegebenenfalls dem entsprechenden Hinweis nach Artikel 36 Absatz 1 Buchstabe j LGV;
 - k. Gebrauchsanleitung, sofern es schwierig wäre, das Lebensmittel ohne diese Angabe bestimmungsgemäss zu verwenden;
 - l. Alkoholgehalt bei alkoholischen Getränken mit einem Alkoholgehalt von mehr als 1,2 Volumenprozent (Art. 18);
 - m. Warenlos (Art. 19 und 20);
 - n. Nährwertdeklaration (Art. 21–28);
-- o.[^4] Hinweis bei Lebensmitteln, die gentechnisch veränderte Organismen (GVO) sind, GVO enthalten oder aus GVO gewonnen wurden (Art. 8 der Verordnung des EDI vom 27. Mai 2020[^5] über gentechnisch veränderte Lebensmittel);
+- o.[^5] Hinweis bei Lebensmitteln, die gentechnisch veränderte Organismen (GVO) sind, GVO enthalten oder aus GVO gewonnen wurden (Art. 8 der Verordnung des EDI vom 27. Mai 2020[^6] über gentechnisch veränderte Lebensmittel);
 - p. gegebenenfalls das Identitätskennzeichen (Art. 36–38);
 - q. weitere Angaben nach Anhang 2.
 
@@ -97,8 +98,9 @@ Bei Mehrfachpackungen (mehrere gleiche oder verschiedene Produkte, die in einer 
 Im selben Sichtfeld wie die Sachbezeichnung müssen erscheinen:
 
 - a. der Alkoholgehalt nach Artikel 18;
-- b.[^6] die Deklaration betreffend die Anwendung von in der Schweiz verbotener Produktion nach Artikel 3 der Landwirtschaftlichen Deklarationsverordnung vom 26. November 2003[^7];
-- c.[^8] die Mengenangaben nach den Vorschriften der Mengenangabeverordnung vom 5. September 2012[^9].
+- b.[^7] die Deklaration betreffend die Anwendung von in der Schweiz verbotener Produktion nach Artikel 3 der Landwirtschaftlichen Deklarationsverordnung vom 26. November 2003[^8];
+- c.[^9] die Mengenangaben nach den Vorschriften der Mengenangabeverordnung vom 5. September 2012[^10];
+- d.[^11] gegebenenfalls der entsprechende Hinweis nach Artikel 36 Absatz 1 Buchstabe j LGV.
 
 ###### Art. 5 Offen in Verkehr gebrachte Lebensmittel
 
@@ -106,22 +108,22 @@ Im selben Sichtfeld wie die Sachbezeichnung müssen erscheinen:
 
 Bei offen in den Verkehr gebrachten Lebensmitteln gelten für die Angaben nach Artikel 39 Absätze 1 und 2 LGV folgende Bestimmungen:
 
-- a.[^10]
+- a.[^12]
   Die Herkunft der Tiere ist in jedem Fall schriftlich anzugeben bei:
-  - 1. Fleisch von Tieren nach Artikel 2 Buchstaben a, d und e der Verordnung des EDI vom 16. Dezember 2016[^11] über Lebensmittel tierischer Herkunft (VLtH), ganz oder in Stücken, frisch als auch verarbeitet;
+  - 1. Fleisch von Tieren nach Artikel 2 Buchstaben a, d und e der Verordnung des EDI vom 16. Dezember 2016[^13] über Lebensmittel tierischer Herkunft (VLtH), ganz oder in Stücken, frisch als auch verarbeitet;
   - 2. Fisch, ganz, filetiert oder in Stücken, frisch als auch verarbeitet.
 - b.
   Für die Angabe der Herkunft eines Tieres nach Buchstabe a gilt:
   - 1. Massgeblich ist dasjenige Land, in dem das Tier aufgezogen worden ist, die überwiegende Gewichtszunahme erfolgt ist oder es den überwiegenden Teil seines Lebens verbracht hat.
   - 2. Bei auf See gefangenem Fisch gilt Anhang 4.
   - 3. Die Artikel 16 und 17 finden keine Anwendung.
-- c.[^12] Bei gesundheitsbezogenen Angaben besteht die mündliche Informationspflicht nach Artikel 34 Absatz 1 Buchstaben a und b nur, sofern die gesundheitsbezogene Angabe schriftlich vorliegt.
+- c.[^14] Bei gesundheitsbezogenen Angaben besteht die mündliche Informationspflicht nach Artikel 34 Absatz 1 Buchstaben a und b nur, sofern die gesundheitsbezogene Angabe schriftlich vorliegt.
 - d.
-  Angaben zu Zutaten nach Artikel 10, die Allergien oder andere unerwünschte Reaktionen auslösen können, dürfen nur dann mündlich gemacht werden, wenn:[^13]
+  Angaben zu Zutaten nach Artikel 10, die Allergien oder andere unerwünschte Reaktionen auslösen können, dürfen nur dann mündlich gemacht werden, wenn:[^15]
   - 1. schriftlich gut sichtbar darauf hingewiesen wird, dass die Informationen mündlich eingeholt werden können,
   - 2. die Informationen dem Personal schriftlich vorliegen oder eine fachkundige Person sie unmittelbar erteilen kann;
-- e.[^14] Bei Lebensmitteln mit einem Hinweis auf den Gluten- oder Laktosegehalt nach den Artikeln 41 und 42 kann abweichend von Artikel 21 Absatz 2 Buchstabe b auf die Angabe einer Nährwertdeklaration verzichtet werden.
-- f.[^15] Auf unbeabsichtigte Vermischungen nach Artikel 11 Absatz 5 muss nicht hingewiesen werden.
+- e.[^16] Bei Lebensmitteln mit einem Hinweis auf den Gluten- oder Laktosegehalt nach den Artikeln 41 und 42 kann abweichend von Artikel 21 Absatz 2 Buchstabe b auf die Angabe einer Nährwertdeklaration verzichtet werden.
+- f.[^17] Auf unbeabsichtigte Vermischungen nach Artikel 11 Absatz 5 muss nicht hingewiesen werden.
 
 <sup>2</sup> Schriftlich anzubringende Angaben haben in geeigneter Form zu erfolgen. Anbieter der Gemeinschaftsverpflegung können sie in der Speisekarte oder auf einem Plakat anbringen.
 
@@ -139,13 +141,13 @@ Bei offen in den Verkehr gebrachten Lebensmitteln gelten für die Angaben nach A
 
 ###### Art. 7 Geschützte Bezeichnungen und Angaben
 
-<sup>1</sup> Die Sachbezeichnung kann ersetzt werden durch Bezeichnungen, die nach der GUB/GGA-Verordnung vom 28. Mai 1997[^16], nach der GUB/GGA-Verordnung vom 2. September 2015[^17] für nicht landwirtschaftliche Erzeugnisse, nach einer analogen kantonalen Gesetzgebung oder nach einem die Schweiz bindenden völkerrechtlichen Vertrag geschützt sind.
+<sup>1</sup> Die Sachbezeichnung kann ersetzt werden durch Bezeichnungen, die nach der GUB/GGA-Verordnung vom 28. Mai 1997[^18], nach der GUB/GGA-Verordnung vom 2. September 2015[^19] für nicht landwirtschaftliche Erzeugnisse, nach einer analogen kantonalen Gesetzgebung oder nach einem die Schweiz bindenden völkerrechtlichen Vertrag geschützt sind.
 
-<sup>2</sup> Die Sachbezeichnungen für Fleisch, Fleischzubereitungen und Fleischerzeugnisse nach Artikel 9 VLtH[^18] können nicht durch in Absatz 1 geschützte Bezeichnungen ersetzt werden; vorbehalten bleibt Artikel 9 Absatz 4 VLtH.
+<sup>2</sup> Die Sachbezeichnungen für Fleisch, Fleischzubereitungen und Fleischerzeugnisse nach Artikel 9 VLtH[^20] können nicht durch in Absatz 1 geschützte Bezeichnungen ersetzt werden; vorbehalten bleibt Artikel 9 Absatz 4 VLtH.
 
-<sup>3</sup> Die Verwendung geschützter Bezeichnungen bei Wein richtet sich nach der Weinverordnung vom 14. November 2007[^19], der Verordnung des EDI vom 16. Dezember 2016[^20] über Getränke und den entsprechenden kantonalen Gesetzgebungen.
+<sup>3</sup> Die Verwendung geschützter Bezeichnungen bei Wein richtet sich nach der Weinverordnung vom 14. November 2007[^21], der Verordnung des EDI vom 16. Dezember 2016[^22] über Getränke und den entsprechenden kantonalen Gesetzgebungen.
 
-###### Art. 7a[^21] Ausnahmen
+###### Art. 7a[^23] Ausnahmen
 
 Die vom EDI festgelegten Ausnahmen nach Artikel 14 Absatz 2 Buchstabe b LGV richten sich nach Anhang 5*a*.
 
@@ -186,7 +188,7 @@ Folgende Bestandteile eines Lebensmittels müssen nicht im Verzeichnis der Zutat
 - a. Bestandteile einer Zutat, die während der Herstellung vorübergehend entfernt und dann dem Lebensmittel wieder hinzugefügt werden, ohne dass sie mengenmässig ihren ursprünglichen Anteil überschreiten;
 - b.
   Lebensmittelzusatzstoffe und Lebensmittelenzyme:
-  - 1. die als übertragene Zusatzstoffe nach Artikel 4 der Zusatzstoffverordnung des EDI vom 25. November 2013[^22] gelten, sofern sie im Enderzeugnis keine technologische Wirkung mehr ausüben, oder
+  - 1. die als übertragene Zusatzstoffe nach Artikel 4 der Zusatzstoffverordnung des EDI vom 25. November 2013[^24] gelten, sofern sie im Enderzeugnis keine technologische Wirkung mehr ausüben, oder
   - 2. die als Verarbeitungshilfsstoffe verwendet werden;
 - c. Trägerstoffe und andere Stoffe, die keine Lebensmittelzusatzstoffe sind, aber in derselben Weise und zu demselben Zweck verwendet werden wie Trägerstoffe und die nur in den unbedingt erforderlichen Mengen verwendet werden;
 - d. Stoffe, die keine Lebensmittelzusatzstoffe sind, aber auf dieselbe Weise und zu demselben Zweck wie Verarbeitungshilfsstoffe verwendet werden und die im Enderzeugnis, allenfalls in veränderter Form, vorhanden sind;
@@ -211,7 +213,7 @@ Zutaten, die Allergien oder andere unerwünschte Reaktionen auslösen können, s
 
 <sup>4</sup> Die Angabe nach Absatz 1 ist nicht erforderlich, wenn die Sachbezeichnung des Lebensmittels einen deutlichen Hinweis auf die betreffende Zutat enthält.
 
-<sup>4bis</sup> Die Angabe nach Absatz 1 ist nicht erforderlich für Lebensmittel nach Artikel 9 Absatz 1 Buchstabe d.[^23]
+<sup>4bis</sup> Die Angabe nach Absatz 1 ist nicht erforderlich für Lebensmittel nach Artikel 9 Absatz 1 Buchstabe d.[^25]
 
 <sup>5</sup>
 
@@ -223,16 +225,16 @@ Auf Zutaten nach den Absätzen 1 und 2 muss auch dann hingewiesen werden, wenn s
 - d. bei Laktose: 1 g pro Kilogramm oder Liter genussfertiges Lebensmittel;
 - e. in den übrigen Fällen: 1 g pro Kilogramm oder Liter genussfertiges Lebensmittel.
 
-<sup>6</sup> Die verantwortliche Person muss belegen können, dass alle im Rahmen der guten Verfahrenspraxis gebotenen Massnahmen ergriffen wurden, um die unbeabsichtigten Vermischungen oder Kontaminationen nach Absatz 5 zu vermeiden oder möglichst gering zu halten.[^24]
+<sup>6</sup> Die verantwortliche Person muss belegen können, dass alle im Rahmen der guten Verfahrenspraxis gebotenen Massnahmen ergriffen wurden, um die unbeabsichtigten Vermischungen oder Kontaminationen nach Absatz 5 zu vermeiden oder möglichst gering zu halten.[^26]
 
-<sup>7</sup> Auf unbeabsichtigte Vermischungen oder Kontaminationen nach Absatz 5, die unter den in diesem Absatz festgelegten Höchstwerten liegen, darf hingewiesen werden.[^25]
+<sup>7</sup> Auf unbeabsichtigte Vermischungen oder Kontaminationen nach Absatz 5, die unter den in diesem Absatz festgelegten Höchstwerten liegen, darf hingewiesen werden.[^27]
 
 <sup>7bis</sup>
 
 Hinweise nach Absatz 7 dürfen mit einer Gruppenbezeichnung angegeben werden:
 
 - a. für Zutaten nach Anhang 6 Ziffer 1: mit der Gruppenbezeichnung «Glutenhaltiges Getreide»;
-- b. für Zutaten nach Anhang 6 Ziffer 8: mit der Gruppenbezeichnung «Hartschalenobst», «Schalenfrüchte» oder «Nüsse».[^26]
+- b. für Zutaten nach Anhang 6 Ziffer 8: mit der Gruppenbezeichnung «Hartschalenobst», «Schalenfrüchte» oder «Nüsse».[^28]
 
 <sup>8</sup> Hinweise nach Absatz 5, wie «kann Erdnüsse enthalten», sind unmittelbar nach dem Verzeichnis der Zutaten anzubringen.
 
@@ -259,7 +261,7 @@ Die Menge einer Zutat muss angegeben werden, wenn die Zutat:
 
 <sup>1</sup> Auf Lebensmitteln muss das Mindesthaltbarkeitsdatum angegeben werden.
 
-<sup>2</sup> Bei in mikrobiologischer Hinsicht sehr leicht verderblichen Lebensmitteln, die nach kurzer Zeit eine unmittelbare Gefahr für die menschliche Gesundheit darstellen können, muss anstelle des Mindesthaltbarkeitsdatums das Verbrauchsdatum angegeben werden.[^27]
+<sup>2</sup> Bei in mikrobiologischer Hinsicht sehr leicht verderblichen Lebensmitteln, die nach kurzer Zeit eine unmittelbare Gefahr für die menschliche Gesundheit darstellen können, muss anstelle des Mindesthaltbarkeitsdatums das Verbrauchsdatum angegeben werden.[^29]
 
 <sup>3</sup> Die Einzelheiten der Datumsangabe, die Ausnahmen von der Datierungspflicht sowie die Angaben des Einfrierdatums richten sich nach Anhang 8.
 
@@ -307,15 +309,15 @@ Als vollständig in einem Land erzeugt gelten:
 
 <sup>3</sup> Als in diesem Land genügend bearbeitet oder verarbeitet gilt ein Lebensmittel, wenn es in diesem Land in einer Weise bearbeitet worden ist, dass es dadurch seine charakteristischen Eigenschaften oder eine neue Sachbezeichnung erhalten hat.
 
-<sup>3bis</sup> Nicht als in diesem Land genügend bearbeitet oder verarbeitet gelten Brot und Feinbackwaren, wenn sie ihre charakteristischen Eigenschaften oder die neue Sachbezeichnung nur durch das Backen aus fertig geformten Teiglingen erlangen.[^28]
+<sup>3bis</sup> Nicht als in diesem Land genügend bearbeitet oder verarbeitet gelten Brot und Feinbackwaren, wenn sie ihre charakteristischen Eigenschaften oder die neue Sachbezeichnung nur durch das Backen aus fertig geformten Teiglingen erlangen.[^30]
 
 <sup>4</sup> Anstelle eines Produktionslandes kann bei verarbeiteten Lebensmitteln ein übergeordneter geografischer Raum angegeben werden, wie «EU» oder «Südamerika». Bezüglich der Angabe des Produktionslandes gelten geschnittene Mischprodukte und Honigmischungen als verarbeitete Lebensmittel.
 
-<sup>5</sup> Bei auf See gefangenen Fischereierzeugnissen nach Anhang I Buchstaben a–c der Verordnung (EU) Nr. 1379/2013[^29] ist anstelle des Produktionslandes das Fanggebiet nach Anhang 4 anzugeben.[^30]
+<sup>5</sup> Bei auf See gefangenen Fischereierzeugnissen nach Anhang I Buchstaben a–c der Verordnung (EU) Nr. 1379/2013[^31] ist anstelle des Produktionslandes das Fanggebiet nach Anhang 4 anzugeben.[^32]
 
 <sup>6</sup> Auf die Angabe des Produktionslandes kann verzichtet werden, wenn dieses aus der Sachbezeichnung oder aus der Adresse nach Artikel 3 Absatz 1 Buchstabe g ersichtlich ist. Als Mindestanforderung an diese Adresse gilt die Angabe von Land, Postleitzahl und Ort.
 
-<sup>7</sup> Die Angabe des Produktionslandes kann abgekürzt werden, wenn eine Abkürzung nach dem ISO 2-Code nach dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif in der Fassung vom 1. Januar 2019[^31] verwendet wird. Abkürzungen dürfen nur für von der Schweiz anerkannte Länder verwendet werden.[^32]
+<sup>7</sup> Die Angabe des Produktionslandes kann abgekürzt werden, wenn eine Abkürzung nach dem ISO 2-Code nach dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif in der Fassung vom 1. Januar 2019[^33] verwendet wird. Abkürzungen dürfen nur für von der Schweiz anerkannte Länder verwendet werden.[^34]
 
 ###### Art. 16 Angabe der Herkunft von Zutaten
 
@@ -328,13 +330,13 @@ Die Herkunft eines Ausgangsproduktes nach Artikel 15 Absatz 2, das als Zutat zur
 
 <sup>2</sup> Stammt eine nach Absatz 1 zu deklarierende Zutat aus unterschiedlichen Ländern, sind alle Herkunftsländer anzugeben.
 
-<sup>2bis</sup> Anstelle des Herkunftslandes kann bei der freiwilligen Angabe der Herkunft von Zutaten ein übergeordneter geografischer Raum angegeben werden, wie «EU» oder «Südamerika».[^33]
+<sup>2bis</sup> Anstelle des Herkunftslandes kann bei der freiwilligen Angabe der Herkunft von Zutaten ein übergeordneter geografischer Raum angegeben werden, wie «EU» oder «Südamerika».[^35]
 
-<sup>3</sup> In Abweichung von Absatz 1 Buchstabe a ist bei in Artikel 1 VLtH[^34] aufgeführten Zutaten tierischer Herkunft die Herkunft des Tieres bereits dann anzugeben, wenn ihr Anteil am Enderzeugnis 20 Massenprozent oder mehr beträgt.
+<sup>3</sup> In Abweichung von Absatz 1 Buchstabe a ist bei in Artikel 1 VLtH[^36] aufgeführten Zutaten tierischer Herkunft die Herkunft des Tieres bereits dann anzugeben, wenn ihr Anteil am Enderzeugnis 20 Massenprozent oder mehr beträgt.
 
 <sup>4</sup> Die Angabe der Herkunft einer Zutat erfolgt im Verzeichnis der Zutaten oder im gleichen Sichtfeld wie dieses.
 
-###### Art. 17[^35] Spezifische Angaben für frisches Fleisch
+###### Art. 17[^37] Spezifische Angaben für frisches Fleisch
 
 <sup>1</sup>
 
@@ -377,7 +379,7 @@ In Abweichung von Absatz 3 kann bei frischem Schweine-, Schaf-, Ziegen- und Gefl
 
 ## 9. Abschnitt: Alkoholgehalt
 
-###### Art. 18[^36]
+###### Art. 18[^38]
 
 <sup>1</sup> Bei Getränken mit einem Alkoholgehalt von mehr als 1,2 Volumenprozent muss der Alkoholgehalt in «% vol.» angegeben werden.
 
@@ -406,7 +408,7 @@ Der tatsächliche Alkoholgehalt darf vom angegebenen Alkoholgehalt höchstens um
 - c. 1,5 Volumenprozent bei Getränken mit eingelegten Früchten oder Pflanzenteilen;
 - d. 0,5 Volumenprozent bei allen anderen Getränken mit einem Alkoholgehalt von mehr als 1,2 Volumenprozent.
 
-<sup>3</sup> Die Bestimmung des Alkoholgehalts richtet sich nach der Messmittelverordnung vom 15. Februar 2006[^37] und den gestützt darauf vom Eidgenössischen Justiz- und Polizeidepartement erlassenen Bestimmungen.
+<sup>3</sup> Die Bestimmung des Alkoholgehalts richtet sich nach der Messmittelverordnung vom 15. Februar 2006[^39] und den gestützt darauf vom Eidgenössischen Justiz- und Polizeidepartement erlassenen Bestimmungen.
 
 ## 10. Abschnitt: Warenlos
 
@@ -423,7 +425,7 @@ Die Angabe des Warenloses ist nicht erforderlich:
   - 1. vom Gebiet des landwirtschaftlichen Betriebs an Lager- oder Verpackungsstellen abgegeben oder geliefert werden,
   - 2. an Erzeugerorganisationen weitergeleitet werden, oder
   - 3. zur sofortigen Verwendung in einem in Betrieb befindlichen Zubereitungs- oder Verarbeitungssystem gesammelt werden;
-- b.[^38] bei offen in Verkehr gebrachten Lebensmitteln nach Artikel 2 Absatz 1 Ziffer 12 LGV;
+- b.[^40] bei offen in Verkehr gebrachten Lebensmitteln nach Artikel 2 Absatz 1 Ziffer 12 LGV;
 - c. wenn das Mindesthaltbarkeits-, das Verbrauchs-, das Abpack- oder das Erntedatum in der Kennzeichnung angegeben ist und das Datum aus der unverschlüsselten Angabe mindestens des Tages und des Monats besteht;
 - d. bei Speiseeis-Einzelpackungen, wenn die Angabe auf der Sammelpackung erfolgt.
 
@@ -435,7 +437,7 @@ Die Angabe des Warenloses ist nicht erforderlich:
 
 ## 11. Abschnitt: Nährwertdeklaration
 
-###### Art. 21[^39] Grundsätze
+###### Art. 21[^41] Grundsätze
 
 <sup>1</sup> Die Nährwertdeklaration ist für alle Lebensmittel obligatorisch, ausgenommen für Lebensmittel nach Anhang 9.
 
@@ -445,13 +447,13 @@ Für Lebensmittel nach Anhang 9 ist die Nährwertdeklaration obligatorisch, wenn
 
 - a. mit einer nährwert- oder gesundheitsbezogenen Angabe versehen werden;
 - b. mit einem Hinweis auf den Gluten- oder Laktosegehalt nach den Artikeln 41 und 42 ausgezeichnet werden;
-- c. in der Verordnung des EDI vom 16. Dezember 2016[^40] über Lebensmittel für Personen mit besonderem Ernährungsbedarf umschrieben sind;
+- c. in der Verordnung des EDI vom 16. Dezember 2016[^42] über Lebensmittel für Personen mit besonderem Ernährungsbedarf umschrieben sind;
 - d. mit Vitaminen, Mineralstoffen und sonstigen Stoffen angereichert worden sind;
 - e. mit einer Information über die Osmolarität nach Artikel 42*b* versehen werden.
 
 <sup>3</sup> Die Bestimmungen dieses Abschnitts gelten nicht für Nahrungsergänzungsmittel sowie für Mineral- und Quellwasser.
 
-###### Art. 22[^41] Erforderliche Angaben
+###### Art. 22[^43] Erforderliche Angaben
 
 Die Nährwertdeklaration muss folgende Angaben enthalten: Energiewert und Gehalt an Fett, gesättigten Fettsäuren, Kohlenhydraten, Zucker, Eiweiss und Salz.
 
@@ -459,7 +461,7 @@ Die Nährwertdeklaration muss folgende Angaben enthalten: Energiewert und Gehalt
 
 <sup>1</sup>
 
-Zusätzlich zu den erforderlichen Angaben kann die Nährwertdeklaration folgende Stoffe umfassen:[^42]
+Zusätzlich zu den erforderlichen Angaben kann die Nährwertdeklaration folgende Stoffe umfassen:[^44]
 
 - a. einfach ungesättigte Fettsäuren;
 - b. mehrfach ungesättigte Fettsäuren;
@@ -468,11 +470,11 @@ Zusätzlich zu den erforderlichen Angaben kann die Nährwertdeklaration folgende
 - e. Ballaststoffe;
 - f. Vitamine und Mineralstoffe, sofern sie in signifikanten Mengen nach Anhang 10 vorhanden sind.
 
-<sup>2</sup> Wird auf den besonderen Gehalt an Stoffen nach Absatz 1 Buchstaben a–f hingewiesen, so muss deren Gehalt in der Nährwertdeklaration aufgeführt werden.[^43]
+<sup>2</sup> Wird auf den besonderen Gehalt an Stoffen nach Absatz 1 Buchstaben a–f hingewiesen, so muss deren Gehalt in der Nährwertdeklaration aufgeführt werden.[^45]
 
 <sup>3</sup>
 
-Enthält die Kennzeichnung eines vorverpackten Lebensmittels eine Nährwertdeklaration, so können die folgenden Angaben wiederholt werden:[^44]
+Enthält die Kennzeichnung eines vorverpackten Lebensmittels eine Nährwertdeklaration, so können die folgenden Angaben wiederholt werden:[^46]
 
 - a. Energiewert; oder
 - b. Energiewert zusammen mit den Gehalten an Fett, gesättigten Fettsäuren, Zucker und Salz.
@@ -667,7 +669,7 @@ Nährwert- und gesundheitsbezogene Angaben über das Fehlen oder den reduzierten
 
 <sup>4</sup> Handelsmarken, Markennamen oder Fantasiebezeichnungen, die in der Kennzeichnung, der Aufmachung oder der Werbung für ein Lebensmittel erscheinen und als nährwert- oder gesundheitsbezogene Angabe aufgefasst werden können, dürfen nur verwendet werden, wenn eine nährwert- oder gesundheitsbezogene Angabe beigefügt ist, die den Bestimmungen dieses Abschnitts entspricht.
 
-<sup>5</sup> In Abweichung von Absatz 4 kann das BLV für allgemeine Bezeichnungen, die traditionell zur Angabe einer Eigenschaft einer Kategorie von Lebensmitteln oder Getränken verwendet werden und die auf Auswirkungen auf die menschliche Gesundheit hindeuten können, in Anhang 14*a* Ausnahmen festlegen, sofern der Schutz der Gesundheit gewährleistet ist und die Konsumentinnen und Konsumenten dadurch nicht getäuscht werden.[^45]
+<sup>5</sup> In Abweichung von Absatz 4 kann das BLV für allgemeine Bezeichnungen, die traditionell zur Angabe einer Eigenschaft einer Kategorie von Lebensmitteln oder Getränken verwendet werden und die auf Auswirkungen auf die menschliche Gesundheit hindeuten können, in Anhang 14*a* Ausnahmen festlegen, sofern der Schutz der Gesundheit gewährleistet ist und die Konsumentinnen und Konsumenten dadurch nicht getäuscht werden.[^47]
 
 <sup>6</sup> Die Bestimmungen dieses Abschnitts gelten nicht für Mineral- und Quellwasser.
 
@@ -675,9 +677,9 @@ Nährwert- und gesundheitsbezogene Angaben über das Fehlen oder den reduzierten
 
 ###### Art. 36 Grundsatz und Ausnahmen
 
-<sup>1</sup> Auf Lebensmitteln tierischer Herkunft, die nicht mit einem Genusstauglichkeitskennzeichen nach Artikel 8 der Verordnung des EDI vom 23. November 2005[^46] über die Hygiene beim Schlachten versehen sind, ist ein Identitätskennzeichen anzubringen; ausgenommen sind Lebensmittel tierischer Herkunft, die aus einem nach Artikel 21 Absatz 2 LGV nicht bewilligungspflichtigen Betrieb stammen.
+<sup>1</sup> Auf Lebensmitteln tierischer Herkunft, die nicht mit einem Genusstauglichkeitskennzeichen nach Artikel 8 der Verordnung des EDI vom 23. November 2005[^48] über die Hygiene beim Schlachten versehen sind, ist ein Identitätskennzeichen anzubringen; ausgenommen sind Lebensmittel tierischer Herkunft, die aus einem nach Artikel 21 Absatz 2 LGV nicht bewilligungspflichtigen Betrieb stammen.
 
-<sup>2</sup> Auf Verpackungen von Eiern muss kein Identitätskennzeichen angebracht werden, sofern der Code einer Packstelle nach Anhang VII Teil VI Abschnitt III der Verordnung (EU) Nr. 1308/2013[^47] angebracht ist.
+<sup>2</sup> Auf Verpackungen von Eiern muss kein Identitätskennzeichen angebracht werden, sofern der Code einer Packstelle nach Anhang VII Teil VI Abschnitt III der Verordnung (EU) Nr. 1308/2013[^49] angebracht ist.
 
 <sup>3</sup> Ein Genusstauglichkeitskennzeichen darf nur dann vom Fleisch entfernt werden, wenn das Fleisch zerlegt, verarbeitet oder in anderer Weise bearbeitet wird.
 
@@ -695,7 +697,7 @@ Nährwert- und gesundheitsbezogene Angaben über das Fehlen oder den reduzierten
 
 Das Identitätskennzeichen muss enthalten:
 
-- a. den Namen des Landes, in dem sich der Betrieb befindet, entweder ausgeschrieben oder abgekürzt nach Anhang II Buchstabe b Ziffer 6 der Verordnung (EG) Nr. 853/2004[^48];
+- a. den Namen des Landes, in dem sich der Betrieb befindet, entweder ausgeschrieben oder abgekürzt nach Anhang II Buchstabe b Ziffer 6 der Verordnung (EG) Nr. 853/2004[^50];
 - b. die Bewilligungsnummer des Betriebs.
 
 ###### Art. 38 Besondere Bestimmungen
@@ -710,7 +712,7 @@ Das Identitätskennzeichen muss enthalten:
 
 <sup>5</sup> Wird die Verpackung oder die Umhüllung eines Lebensmittels tierischer Herkunft entfernt oder wurde es in einem anderen Betrieb verarbeitet, so muss ein neues Identitätskennzeichen angebracht werden; dieses muss die Bewilligungsnummer des Betriebs enthalten, in dem diese Arbeitsgänge stattgefunden haben.
 
-<sup>6</sup> Wird das Identitätskennzeichen direkt auf dem Erzeugnis selbst angebracht, so müssen die verwendeten Farbstoffe nach Anhang 1 Buchstabe a der Zusatzstoffverordnung des EDI vom 25. November 2013[^49] zugelassen sein.
+<sup>6</sup> Wird das Identitätskennzeichen direkt auf dem Erzeugnis selbst angebracht, so müssen die verwendeten Farbstoffe nach Anhang 1 Buchstabe a der Zusatzstoffverordnung des EDI vom 25. November 2013[^51] zugelassen sein.
 
 # 3. Kapitel: Freiwillige Informationen über Lebensmittel
 
@@ -720,7 +722,7 @@ Das Identitätskennzeichen muss enthalten:
 
 <sup>2</sup> Werden Informationen über Lebensmittel nach Artikel 3 freiwillig bereitgestellt, so müssen Sie die entsprechenden Anforderungen erfüllen.
 
-###### Art. 40[^50] «vegetarisch» oder «vegetabil»
+###### Art. 40[^52] «vegetarisch» oder «vegetabil»
 
 <sup>1</sup>
 
@@ -764,7 +766,7 @@ Ein Lebensmittel gilt als laktosearm, wenn der Laktosegehalt im genussfertigen P
 
 <sup>2</sup> Ein Lebensmittel gilt als laktosefrei, wenn das genussfertige Produkt weniger als 0,1 g Laktose pro 100 g oder 100 ml enthält. Bei Nahrungsergänzungsmitteln gilt diese Menge pro Tagesdosis.
 
-###### Art. 42a[^51] Information über Rezepturanpassungen eines Lebensmittels
+###### Art. 42a[^53] Information über Rezepturanpassungen eines Lebensmittels
 
 <sup>1</sup>
 
@@ -786,11 +788,11 @@ Die Information muss die folgenden Anforderungen erfüllen:
 
 <sup>3</sup> Die Information ist nicht zulässig auf Getränken mit einem Alkoholgehalt von mehr als 1,2 Volumenprozent.
 
-###### Art. 42b[^52] Information über die Osmolarität von Getränken
+###### Art. 42b[^54] Information über die Osmolarität von Getränken
 
 <sup>1</sup> Getränke mit einer Osmolarität von 260–300 mosmol pro Liter dürfen als isoton, Getränke mit einer Osmolarität von weniger als 260 mosmol pro Liter als hypoton bezeichnet werden.
 
-<sup>2</sup> Die Information ist nicht zulässig auf coffeinhaltigen Getränken nach Artikel 37 der Verordnung des EDI vom 16. Dezember 2016[^53] über Getränke und auf alkoholischen Getränken nach Artikel 61 Absatz 1 der Verordnung des EDI über Getränke.
+<sup>2</sup> Die Information ist nicht zulässig auf coffeinhaltigen Getränken nach Artikel 37 der Verordnung des EDI vom 16. Dezember 2016[^55] über Getränke und auf alkoholischen Getränken nach Artikel 61 Absatz 1 der Verordnung des EDI über Getränke.
 
 # 4. Kapitel: Nachführen der Anhänge
 
@@ -800,25 +802,29 @@ Die Information muss die folgenden Anforderungen erfüllen:
 
 <sup>2</sup> Es kann Übergangsbestimmungen festlegen.
 
-<sup>3</sup> Bei der Anpassung der Anhänge 13 und 14 berücksichtigt es das Gemeinschaftsregister nach Artikel 20 der Verordnung (EG) Nr. 1924/2006[^54].
+<sup>3</sup> Bei der Anpassung der Anhänge 13 und 14 berücksichtigt es das Gemeinschaftsregister nach Artikel 20 der Verordnung (EG) Nr. 1924/2006[^56].
 
 # 5. Kapitel: Schlussbestimmungen
 
 ###### Art. 44 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 23. November 2005[^55] über die Kennzeichnung und Anpreisung von Lebensmitteln wird aufgehoben.
+Die Verordnung des EDI vom 23. November 2005[^57] über die Kennzeichnung und Anpreisung von Lebensmitteln wird aufgehoben.
 
 ###### Art. 45 Übergangsbestimmungen
 
 Produkte mit bereits vor dem 1. Januar 2005 bestehenden Handelsmarken oder Markennamen, die den Anforderungen an nährwert- und gesundheitsbezogene Angaben nach Artikel 29–35 dieser Verordnung nicht entsprechen, dürfen noch bis zum 19. Januar 2022 nach dem Recht in Verkehr gebracht werden, das bezüglich Handelsmarken oder Markennamen vor dem 7. März 2008 gegolten hat. Nach dem 19. Januar 2022 dürfen sie noch bis zur Erschöpfung der Bestände nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
 
-###### Art. 45a[^56] Übergangsbestimmungen zur Änderung vom 27. Mai 2020
+###### Art. 45a[^58] Übergangsbestimmungen zur Änderung vom 27. Mai 2020
 
 Lebensmittel, die der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 30. Juni 2021 nach bisherigem Recht eingeführt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-###### Art. 45b[^57] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
+###### Art. 45b[^59] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
 
 Lebensmittel, die der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+###### Art. 45c[^60] Übergangsbestimmung zur Änderung vom 28. Mai 2025
+
+Lebensmittel, die der Änderung vom 28. Mai 2025 nicht entsprechen, dürfen noch bis zum 30. Juni 2027 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
 ###### Art. 46 Inkrafttreten
 
@@ -899,7 +905,7 @@ Anhang 2
 | Art oder Klasse des Lebensmittels | Angabe/Warnhinweis |
 |---|---|
 | **1****In bestimmten Gasen verpackte Lebensmittel** |  |
-| 1.1 Lebensmittel, deren Haltbarkeit durch Packgas verlängert wurde, das nach der Verordnung (EG) Nr. 1333/2008[^58] zugelassen ist | «unter Schutzatmosphäre verpackt» |
+| 1.1 Lebensmittel, deren Haltbarkeit durch Packgas verlängert wurde, das nach der Verordnung (EG) Nr. 1333/2008[^61] zugelassen ist | «unter Schutzatmosphäre verpackt» |
 | **2****Lebensmittel, die Süssungsmittel enthalten** |  |
 | 2.1 Lebensmittel, die ein oder mehrere zugelassene Süssungsmittel enthalten | «mit Süssungsmittel(n)»; dieser Hinweis ist in Verbindung mit der Bezeichnung des Lebensmittels anzubringen |
 | 2.2 Lebensmittel, die sowohl einen Zuckerzusatz oder mehrere Zuckerzusätze als auch ein oder mehrere zugelassene Süssungsmittel enthalten | «mit Zucker(n) und Süssungsmittel(n)»; dieser Hinweis ist in Verbindung mit der Bezeichnung des Lebensmittels anzubringen |
@@ -937,9 +943,9 @@ Legende
 
 Anhang 4
 
-(Art. 5 Abs. 1[^59] Bst. b Ziff. 2 und 15 Abs. 5)
+(Art. 5 Abs. 1[^62] Bst. b Ziff. 2 und 15 Abs. 5)
 
-# FAO[^60]-Fanggebiete
+# FAO[^63]-Fanggebiete
 
 | Fanggebiet | Abgrenzung des Gebiets |
 |---|---|
@@ -1023,12 +1029,12 @@ Zutaten, die zu einer der im Folgenden aufgeführten Lebensmittelklasse gehören
   - [tab] Komplexbildner
   - [tab] Konservierungsstoff
   - [tab] Mehlbehandlungsmittel
-  - [tab] Modifizierte Stärke[^61]
+  - [tab] Modifizierte Stärke[^64]
   - [tab] Säuerungsmittel
   - [tab] Säureregulator
   - [tab] Schaummittel
   - [tab] Schaumverhüter
-  - [tab] Schmelzsalze[^62]
+  - [tab] Schmelzsalze[^65]
   - [tab] Stabilisator
   - [tab] Süssungsmittel
   - [tab] Treibgas
@@ -1039,7 +1045,7 @@ Zutaten, die zu einer der im Folgenden aufgeführten Lebensmittelklasse gehören
 ## Teil D Bezeichnung von Aromen im Verzeichnis der Zutaten
 
 - 1. Aromen sind mit folgenden Begriffen zu bezeichnen:
-- 1.1 «Aroma/Aromen» oder einer genaueren Bezeichnung beziehungsweise einer Beschreibung des Aromas, wenn der Aromabestandteil Aromen im Sinne von Artikel 2 Absatz 1 Buchstaben b–h der Aromenverordnung des EDI vom 16. Dezember 2016[^63] enthält;
+- 1.1 «Aroma/Aromen» oder einer genaueren Bezeichnung beziehungsweise einer Beschreibung des Aromas, wenn der Aromabestandteil Aromen im Sinne von Artikel 2 Absatz 1 Buchstaben b–h der Aromenverordnung des EDI vom 16. Dezember 2016[^66] enthält;
 - 1.2 «Raucharoma/Raucharomen», «Raucharoma/Raucharomen aus einem Lebensmittel/Lebensmitteln, einer Lebensmittelklasse oder einem Ausgangsstoff/Ausgangsstoffen», wie «Raucharoma aus Buchenholz», wenn der Aromabestandteil Aromen im Sinne von Artikel 2 Absatz 1 Buchstabe e der Aromenverordnung des EDI enthält und den Lebensmitteln einen Räuchergeschmack verleiht.
 - 2 Der Begriff «natürlich» wird zur Bezeichnung von Aromen im Sinne von Artikel 10 der Aromenverordnung verwendet.
 - 3 Chinin oder Koffein, die als Aromen bei der Herstellung oder der Zubereitung von Lebensmitteln Verwendung finden, sind im Verzeichnis der Zutaten unmittelbar nach dem Begriff «Aroma/Aromen» unter ihrer Bezeichnung aufzuführen.
@@ -1403,7 +1409,7 @@ Die Angabe, ein Lebensmittel sei zuckerarm, sowie jegliche Angabe, die für die 
 ## 20 Natriumarm oder kochsalzarm
 
 - 20.1 Die Angabe, ein Lebensmittel sei natrium- oder kochsalzarm, sowie jegliche Angabe, die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe Bedeutung hat, ist nur zulässig, wenn das Produkt nicht mehr als 0,12 g Natrium oder den gleichwertigen Gehalt an Kochsalz pro 100 g oder 100 ml enthält.
-- 20.2 Bei anderen Wässern als natürliches Mineral- und Quellwasser nach Artikel 5 und Artikel 12 der Verordnung des EDI vom 16. Dezember 2016[^64] über Getränke darf der Wert 2 mg Natrium pro 100 ml nicht übersteigen.
+- 20.2 Bei anderen Wässern als natürliches Mineral- und Quellwasser nach Artikel 5 und Artikel 12 der Verordnung des EDI vom 16. Dezember 2016[^67] über Getränke darf der Wert 2 mg Natrium pro 100 ml nicht übersteigen.
 - 20.3 Streuwürzen, Würzen und Senf gelten als natriumarm oder kochsalzarm, wenn ihr Natriumgehalt oder ihr gleichwertiger Gehalt an Kochsalz nicht mehr als 0,36 g pro 100 g beträgt.
 
 ## 21 Sehr natriumarm oder sehr kochsalzarm
@@ -1478,7 +1484,7 @@ Erfüllt ein Lebensmittel von Natur aus die in diesem Anhang aufgeführten Vorau
   Die Angabe ein Lebensmittel sei eiweissarm, ist nur zulässig wenn der Eiweissgehalt im genussfertigen Produkt:
   - a. im Vergleich zum entsprechenden Normalerzeugnis mindestens um die Hälfte herabgesetzt ist; und
   - b. höchstens 1 g pro 100 g Trockenmasse beträgt.
-- 35.2 Eiweissarme Teigwaren können, in Abweichung von Teigwaren nach Artikel 70–72 der Verordnung des EDI vom 16. Dezember 2016[^65] über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz, wechselnde Anteile an Stärke enthalten.
+- 35.2 Eiweissarme Teigwaren können, in Abweichung von Teigwaren nach Artikel 70–72 der Verordnung des EDI vom 16. Dezember 2016[^68] über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz, wechselnde Anteile an Stärke enthalten.
 
 Anhang 14
 
@@ -1577,7 +1583,7 @@ Anhang 14
 | Kohlenhydrat-Elektrolyt-Lösungen | Kohlenhydrat-Elektrolyt-Lösungen tragen zur Aufrechterhaltung der Ausdauerleistung bei längerem Ausdauertraining bei. | Damit die Angabe zulässig ist, sollten Kohlenhydrat-Elektrolyt-Lösungen 80–350 kcal/l aus Kohlenhydraten enthalten, und mindestens 75 % der Energie sollten aus Kohlenhydraten gewonnen werden, die eine deutliche blutzuckersteigernde Wirkung haben, wie Glukose, Glukosepolymere und Saccharose. Die Getränke sollten ferner zwischen 20 mmol/l (460 mg/l) und 50 mmol/l (1150 mg/l) Natrium enthalten und eine Osmolalität von 200–330 mOsm/kg Wasser aufweisen. |  |  |
 | Kohlenhydrat-Elektrolyt-Lösungen | Kohlenhydrat-Elektrolyt-Lösungen verbessern die Aufnahme von Wasser während der körperlichen Betätigung. | Damit die Angabe zulässig ist, sollten Kohlenhydrat-Elektrolyt-Lösungen 80–350 kcal/l aus Kohlenhydraten enthalten und mindestens 75 % der Energie sollten aus Kohlenhydraten gewonnen werden, die eine deutliche blutzuckersteigernde Wirkung haben, wie Glukose, Glukosepolymere und Saccharose. Die Getränke sollten ferner zwischen 20 mmol/l (460 mg/l) und 50 mmol/l (1150 mg/l) Natrium enthalten und eine Osmolalität von 200–330 mOsm/kg Wasser aufweisen. |  |  |
 | Kohlenhydratlösungen | Kohlenhydratlösungen tragen zur <br>Verbesserung der körperlichen <br>Leistungsfähigkeit während einer intensiven und lang anhaltenden körperlichen Betätigung bei trainierten Erwachsenen bei. | Die Angabe darf nur für Kohlenhydratlösungen verwendet werden, die nach der Gebrauchsanweisung zwischen 30 g und 90 g Kohlenhydrate pro Stunde liefern, sofern es sich bei den betreffenden Kohlenhydraten um Glucose, Saccharose, Fructose oder Maltodextrine handelt, und folgende Bedingungen erfüllt sind:a) Fructose (aus Fructose oder Saccharose) darf nicht mehr als ein Drittel der Gesamtkohlenhydrate ausmachen.b) Glucose (aus Glucose, Saccharose oder Maltodextrinen) darf 60 g/h nicht überschreiten. Die Konsumentinnen und Konsumenten müssen darüber in Kenntnis gesetzt werden, dass die vorteilhafte Wirkung nur bei trainierten Erwachsenen eintritt, die eine intensive (mindestens 65 % der VO<sub>2max</sub>) und lang anhaltende (mindestens 60 Minuten) körperliche Betätigung absolvieren. | Die Angabe darf nur für Lebensmittel für Sportlerinnen und Sportler verwendet werden, die für trainierte Erwachsene bestimmt sind, die sich intensiv und lang anhaltend körperlich betätigen. |  |
-| Kreatin | Die tägliche Einnahme von Kreatin kann die Wirkung von Krafttraining auf die Muskelkraft von Erwachsenen über 55 Jahre steigern. | Die Konsumentinnen und Konsumenten sind darüber zu unterrichten, dass -die Angabe für Erwachsene über 55 Jahre gilt, die regelmässig Krafttraining betreiben; -sich die positive Wirkung bei einer täglichen Aufnahme von 3 g Kreatin in Verbindung mit Krafttraining einstellt, bei dem die Belastung im Laufe der Zeit gesteigert werden kann und das mindestens dreimal wöchentlich über mehrere Wochen mit einer Intensität von mindestens 65 % bis 75 % des 1-Repetition-Maximums[^66] betrieben werden sollte. | Die Angabe darf nur für Lebensmittel verwendet werden, die für Erwachsene über 55 Jahre bestimmt sind, die regelmässig Krafttraining betreiben. |  |
+| Kreatin | Die tägliche Einnahme von Kreatin kann die Wirkung von Krafttraining auf die Muskelkraft von Erwachsenen über 55 Jahre steigern. | Die Konsumentinnen und Konsumenten sind darüber zu unterrichten, dass -die Angabe für Erwachsene über 55 Jahre gilt, die regelmässig Krafttraining betreiben; -sich die positive Wirkung bei einer täglichen Aufnahme von 3 g Kreatin in Verbindung mit Krafttraining einstellt, bei dem die Belastung im Laufe der Zeit gesteigert werden kann und das mindestens dreimal wöchentlich über mehrere Wochen mit einer Intensität von mindestens 65 % bis 75 % des 1-Repetition-Maximums[^69] betrieben werden sollte. | Die Angabe darf nur für Lebensmittel verwendet werden, die für Erwachsene über 55 Jahre bestimmt sind, die regelmässig Krafttraining betreiben. |  |
 | Kreatin | Kreatin erhöht die körperliche Leistung bei Schnellkrafttraining im Rahmen kurzzeitiger <br>intensiver körperlicher Betätigung. | Die Angabe darf nur für Lebensmittel verwendet werden, deren Verzehr eine tägliche Aufnahme von 3 g Kreatin gewährleistet. Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich die positive Wirkung bei einer täglichen Aufnahme von 3 g Kreatin einstellt. | Die Angabe darf nur für Lebensmittel verwendet werden, die für Erwachsene bestimmt sind, die einer intensiven körperlichen Betätigung nachgehen. |  |
 | Kupfer | Kupfer trägt zur Erhaltung von normalem <br>Bindegewebe bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
 | Kupfer | Kupfer trägt zu einem normalen Energiestoffwechsel bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
@@ -1587,7 +1593,7 @@ Anhang 14
 | Kupfer | Kupfer trägt zu einer normalen Hautpigmentierung bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
 | Kupfer | Kupfer trägt zu einer normalen Funktion des Immunsystems bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
 | Kupfer | Kupfer trägt dazu bei, die Zellen vor oxidativem Stress zu schützen. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Kupferquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
-| Lactase | Bei Personen, die Probleme mit der Verdauung von Lactose haben, verbessert Lactase die Lactoseverdauung. | Die Angabe darf nur verwendet werden für Nahrungsergänzungsmittel mit einem Mindestgehalt von 4500 FCC[^67]-Einheiten in Verbindung mit der an die Zielgruppe gerichteten Empfehlung der Einnahme bei jeder lactosehaltigen Mahlzeit. | Die Zielgruppe ist ferner darüber zu unterrichten, dass es Unterschiede bei der Lactosetoleranz gibt und dass die Betroffenen sich Rat bei einer Fachperson bezüglich der Funktion des Stoffes bei ihrer Ernährung holen sollten. |  |
+| Lactase | Bei Personen, die Probleme mit der Verdauung von Lactose haben, verbessert Lactase die Lactoseverdauung. | Die Angabe darf nur verwendet werden für Nahrungsergänzungsmittel mit einem Mindestgehalt von 4500 FCC[^70]-Einheiten in Verbindung mit der an die Zielgruppe gerichteten Empfehlung der Einnahme bei jeder lactosehaltigen Mahlzeit. | Die Zielgruppe ist ferner darüber zu unterrichten, dass es Unterschiede bei der Lactosetoleranz gibt und dass die Betroffenen sich Rat bei einer Fachperson bezüglich der Funktion des Stoffes bei ihrer Ernährung holen sollten. |  |
 | Lactitol | Lactitol trägt durch Erhöhung der Stuhlfrequenz zu einer normalen Darmfunktion bei. | Die Angabe darf nur für Nahrungsergänzungsmittel verwendet werden, die 10 g Lactitol je angegebene Tagesportion enthalten. Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich die positive Wirkung bei einer täglichen Einnahme von 10 g Lactitol einstellt. | Die Angabe darf nicht für Lebens-mittel verwendet werden, die für Kinder bestimmt sind. |  |
 | Lactulose | Lactulose trägt zur Beschleunigung der Darmpassage bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die 10 g Lactulose je angegebene Portion enthalten. Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich die positive Wirkung bei einmaliger Aufnahme von 10 g Lactulose pro Tag einstellt. |  |  |
 | Langsam verdauliche Stärke (SDS) | Beim Verzehr von Erzeugnissen mit einem <br>hohen Gehalt an langsam verdaulicher Stärke (SDS) steigt die Blutzuckerkonzentration nach einer Mahlzeit weniger stark an als beim Verzehr von Erzeugnissen mit geringem SDS Gehalt. | Die Angabe darf nur bei Lebensmitteln verwendet werden, bei denen die verdaulichen Kohlenhydrate mindestens 60 % der gesamten Energieaufnahme liefern und bei denen mindestens 55 % dieser Kohlenhydrate aus verdaulicher Stärke bestehen, wobei diese zu mindestens 40 % aus SDS besteht. |  |  |
@@ -1605,7 +1611,7 @@ Anhang 14
 | Magnesium | Magnesium trägt zur Erhaltung normaler <br>Knochen bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
 | Magnesium | Magnesium trägt zur Erhaltung normaler Zähne bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
 | Magnesium | Magnesium hat eine Funktion bei der <br>Zellteilung. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Magnesiumquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
-| Mahlzeitersatz für gewichtskontrollierende Ernährung | Das Ersetzen einer der täglichen Hauptmahlzeiten im Rahmen einer kalorienarmen Ernährung durch einen solchen Mahlzeitersatz trägt dazu bei, das Gewicht nach Gewichtsabnahme zu halten. | Damit die Angabe zulässig ist, muss das Lebensmittel den Anforderungen nach Artikel 3 und 35*d* VLBE[^68] entsprechen. | Damit die Angabe zulässig ist, müssen die Konsumentinnen und Konsumenten über die Bedeutung einer ausreichenden täglichen Flüssigkeitsaufnahme aufgeklärt und auf die Tatsache hingewiesen werden, dass die Erzeugnisse ihren Zweck nur erfüllen, wenn sie im Rahmen einer kalorienarmen Ernährung verwendet werden, zu der notwendigerweise auch andere Lebensmittel gehören. Um die angegebene Wirkung zu erzielen, muss täglich eine Hauptmahlzeit durch einen Mahlzeitersatz ersetzt werden. |  |
+| Mahlzeitersatz für gewichtskontrollierende Ernährung | Das Ersetzen einer der täglichen Hauptmahlzeiten im Rahmen einer kalorienarmen Ernährung durch einen solchen Mahlzeitersatz trägt dazu bei, das Gewicht nach Gewichtsabnahme zu halten. | Damit die Angabe zulässig ist, muss das Lebensmittel den Anforderungen nach Artikel 3 und 35*d* VLBE[^71] entsprechen. | Damit die Angabe zulässig ist, müssen die Konsumentinnen und Konsumenten über die Bedeutung einer ausreichenden täglichen Flüssigkeitsaufnahme aufgeklärt und auf die Tatsache hingewiesen werden, dass die Erzeugnisse ihren Zweck nur erfüllen, wenn sie im Rahmen einer kalorienarmen Ernährung verwendet werden, zu der notwendigerweise auch andere Lebensmittel gehören. Um die angegebene Wirkung zu erzielen, muss täglich eine Hauptmahlzeit durch einen Mahlzeitersatz ersetzt werden. |  |
 | Mahlzeitersatz für gewichtskontrollierende Ernährung | Das Ersetzen von zwei täglichen Hauptmahlzeiten im Rahmen einer kalorienarmen Ernährung durch einen solchen Mahlzeitersatz trägt zu Gewichtsabnahme bei. | Damit die Angabe zulässig ist, muss das Lebensmittel den Anforderungen nach Artikel 3 und 35d VLBE entsprechen. | Damit die Angabe zulässig ist, müssen die Konsumentinnen und Konsumenten über die Bedeutung einer ausreichenden täglichen Flüssigkeitsaufnahme aufgeklärt und auf die Tatsache hingewiesen werden, dass die Erzeugnisse ihren Zweck nur erfüllen, wenn sie im Rahmen einer kalorienarmen Ernährung verwendet werden, zu der notwendigerweise auch andere Lebensmittel gehören. Um die angegebene Wirkung zu erzielen, müssen täglich zwei Hauptmahlzeiten durch je einen Mahlzeitersatz ersetzt werden. |  |
 | Mangan | Mangan trägt zu einem normalen Energiestoffwechsel bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Manganquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
 | Mangan | Mangan trägt zur Erhaltung normaler <br>Knochen bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Manganquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
@@ -1717,7 +1723,7 @@ Anhang 14
 | Vitamin K | Vitamin K trägt zu einer normalen Blutgerinnung bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-K-Quelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
 | Vitamin K | Vitamin K trägt zur Erhaltung normaler <br>Knochen bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Vitamin-K-Quelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
 | Walnüsse | Walnüsse tragen dazu bei, die Elastizität der Blutgefässe zu verbessern. | Die Angabe darf nur für Lebensmittel verwendet werden, die eine tägliche Verzehrsmenge von 30 g Walnüssen gewährleisten. Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich die positive Wirkung bei einem täglichen Verzehr von 30 g Walnüssen einstellt. |  |  |
-| Wasser | Wasser trägt zur Erhaltung normaler körperlicher und kognitiver Funktionen bei. | Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass täglich mindestens 2,0 l Wasser aus allen Quellenverzehrt werden sollten, um die angegebene Wirkung zu erzielen. | Die Angabe darf nur für Wasser verwendet werden, das den Anforderungen der Verordnung des EDI vom 16. Dezember 2016[^69] über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen entspricht. |  |
+| Wasser | Wasser trägt zur Erhaltung normaler körperlicher und kognitiver Funktionen bei. | Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass täglich mindestens 2,0 l Wasser aus allen Quellenverzehrt werden sollten, um die angegebene Wirkung zu erzielen. | Die Angabe darf nur für Wasser verwendet werden, das den Anforderungen der Verordnung des EDI vom 16. Dezember 2016[^72] über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen entspricht. |  |
 | Wasser | Wasser trägt zur Erhaltung einer normalen <br>Regulierung der Körpertemperatur bei. | Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass täglich mindestens 2,0 l Wasser aus allen Quellenverzehrt werden sollten, um die angegebene Wirkung zu erzielen. | Die Angabe darf nur für Wasser verwendet werden, das den Anforderungen der Verordnung des EDI über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen entspricht. |  |
 | Weizenkleie | Weizenkleie trägt zur Beschleunigung der Darmpassage bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die einen hohen Gehalt an diesem Ballaststoff nach Anhang 13 Ziffer 25 haben. Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich die positive Wirkung bei einer täglichen Aufnahme von mindestens 10 g Weizenkleie einstellt |  |  |
 | Weizenkleie | Weizenkleie trägt zur Erhöhung des <br>Stuhlvolumens bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die einen hohen Gehalt an diesem Ballaststoff nach Anhang 13 Ziffer 25 haben |  |  |
@@ -1739,8 +1745,8 @@ Anhang 14
 | Zink | Zink trägt zu einer normalen Funktion des <br>Immunsystems bei. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
 | Zink | Zink trägt dazu bei, die Zellen vor oxidativem Stress zu schützen. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
 | Zink | Zink hat eine Funktion bei der Zellteilung. | Die Angabe darf nur für Lebensmittel verwendet werden, die die Mindestanforderungen an eine Zinkquelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen. |  |  |
-| Zuckerersatzstoffe, d. h. stark süssende Verbindungen; Xylit, Sorbit, Mannit, Maltit, Lactit, Isomalt, Erythrit, Sucralose und Polydextrose oder D‑Tagatose und Isomaltulose | Der Verzehr von Lebensmitteln/Getränken, die anstelle von Zucker[^70] X (Name des Zuckersatzstoffs oder der anderen Zuckerarten D‑Tagatose oder Isomaltulose) enthalten, bewirkt, dass der Blutzuckerspiegel nach ihrem Verzehr weniger stark ansteigt als beim Verzehr von zuckerhaltigen Lebensmitteln/Getränken. | Damit die Angabe zulässig ist, müssen Zuckerarten in Lebensmitteln oder Getränken durch Zuckerersatzstoffe, d. h. stark süssende Verbindungen wie Xylit, Sorbit, Mannit, Maltit, Lactit, Isomalt, Erythrit, Sucralose oder Polydextrose, oder durch eine Kombination dieser Stoffe ersetzt werden, sodass der Zuckergehalt des Lebensmittels oder des Getränks mindestens um den geforderten Anteil reduziert ist, der nach Anhang 13 Ziffer 32 dieser Verordnung für einen reduzierten Anteil an einem Nährstoff gilt. Mit D-Tagatose und Isomaltulose müssen vergleichbare Anteile anderer Zuckerarten im gleichen Verhältnis ersetzt werden, sodass der Zuckergehalt um mindestens den Anteil reduziert ist, der nach Anhang 13 Ziffer 32 dieser Verordnung für einen reduzierten Anteil an einem Nährstoff gefordert wird. |  |  |
-| Zuckerersatzstoffe, d. h. stark süssende Verbindungen; Xylit, Sorbit, Mannit, Maltit, Lactit, Isomalt, Erythrit, Sucralose und Polydextrose; D‑Tagatose und Isomaltulose | Der Verzehr von Lebensmitteln/Getränken, die anstelle von Zucker[^71] X (Name des Zuckerersatzstoffs oder der anderen Zuckerarten D‑Tagatose oder Isomaltulose) enthalten, trägt zur Erhaltung der Zahnmineralisierung bei. | Damit die Angabe zulässig ist, müssen Zuckerarten in Lebensmitteln oder Getränken, die den pH‑Wert des Zahnbelags unter 5,7 absenken, durch Zuckerersatzstoffe, d. h. stark süssende Verbindungen, Xylit, Sorbit, Mannit, Maltit, Lactit, Isomalt, Erythrit, D‑Tagatose, Isomaltulose, Sucralose oder Polydextrose oder durch eine Kombination aus diesen Stoffen ersetzt werden, und zwar in solchen Anteilen, dass der Verzehr dieser Lebensmittel oder Getränke den pH‑Wert des Zahnbelags während des Verzehrs und bis 30 Minuten nach dem Verzehr nicht unter 5,7 absenkt. |  |  |
+| Zuckerersatzstoffe, d. h. stark süssende Verbindungen; Xylit, Sorbit, Mannit, Maltit, Lactit, Isomalt, Erythrit, Sucralose und Polydextrose oder D‑Tagatose und Isomaltulose | Der Verzehr von Lebensmitteln/Getränken, die anstelle von Zucker[^73] X (Name des Zuckersatzstoffs oder der anderen Zuckerarten D‑Tagatose oder Isomaltulose) enthalten, bewirkt, dass der Blutzuckerspiegel nach ihrem Verzehr weniger stark ansteigt als beim Verzehr von zuckerhaltigen Lebensmitteln/Getränken. | Damit die Angabe zulässig ist, müssen Zuckerarten in Lebensmitteln oder Getränken durch Zuckerersatzstoffe, d. h. stark süssende Verbindungen wie Xylit, Sorbit, Mannit, Maltit, Lactit, Isomalt, Erythrit, Sucralose oder Polydextrose, oder durch eine Kombination dieser Stoffe ersetzt werden, sodass der Zuckergehalt des Lebensmittels oder des Getränks mindestens um den geforderten Anteil reduziert ist, der nach Anhang 13 Ziffer 32 dieser Verordnung für einen reduzierten Anteil an einem Nährstoff gilt. Mit D-Tagatose und Isomaltulose müssen vergleichbare Anteile anderer Zuckerarten im gleichen Verhältnis ersetzt werden, sodass der Zuckergehalt um mindestens den Anteil reduziert ist, der nach Anhang 13 Ziffer 32 dieser Verordnung für einen reduzierten Anteil an einem Nährstoff gefordert wird. |  |  |
+| Zuckerersatzstoffe, d. h. stark süssende Verbindungen; Xylit, Sorbit, Mannit, Maltit, Lactit, Isomalt, Erythrit, Sucralose und Polydextrose; D‑Tagatose und Isomaltulose | Der Verzehr von Lebensmitteln/Getränken, die anstelle von Zucker[^74] X (Name des Zuckerersatzstoffs oder der anderen Zuckerarten D‑Tagatose oder Isomaltulose) enthalten, trägt zur Erhaltung der Zahnmineralisierung bei. | Damit die Angabe zulässig ist, müssen Zuckerarten in Lebensmitteln oder Getränken, die den pH‑Wert des Zahnbelags unter 5,7 absenken, durch Zuckerersatzstoffe, d. h. stark süssende Verbindungen, Xylit, Sorbit, Mannit, Maltit, Lactit, Isomalt, Erythrit, D‑Tagatose, Isomaltulose, Sucralose oder Polydextrose oder durch eine Kombination aus diesen Stoffen ersetzt werden, und zwar in solchen Anteilen, dass der Verzehr dieser Lebensmittel oder Getränke den pH‑Wert des Zahnbelags während des Verzehrs und bis 30 Minuten nach dem Verzehr nicht unter 5,7 absenkt. |  |  |
 | Zuckerfreier Kaugummi | Zuckerfreier Kaugummi trägt zur Erhaltung der Zahnmineralisierung bei. | Die Angabe darf nur für Kaugummi verwendet werden, der den Anforderungen für zuckerfrei nach Anhang 13 Ziffer 18 dieser Verordnung entspricht. Information an die Konsumentinnen und Konsumenten, dass sich die positive Wirkung bei mindestens 20-minütigem Kauen nach dem Essen oder Trinken einstellt. |  |  |
 | Zuckerfreier Kaugummi | Zuckerfreier Kaugummi trägt zur Neutralisierung der Säuren des Zahnbelags bei. | Die Angabe darf nur für Kaugummi verwendet werden, der den Anforderungen für zuckerfrei nach Anhang 13 Ziffer 18 dieser Verordnung entspricht. Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich die positive Wirkung bei mindestens 20-minütigem Kauen nach dem Essen oder Trinken einstellt. |  |  |
 | Zuckerfreier Kaugummi | Zuckerfreier Kaugummi trägt zur Verringerung von Mundtrockenheit bei. | Die Angabe darf nur für Kaugummi verwendet werden, der den Anforderungen an zuckerfrei nach Anhang 13 Ziffer 18 dieser Verordnung entspricht. Damit die Angabe zulässig ist, sind die Konsumentinnen und Konsumenten darüber zu unterrichten, dass sich die positive Wirkung jeweils einstellt, wenn der Kaugummi bei Trockenheitsgefühl im Mund verwendet wird. |  |  |
@@ -1796,71 +1802,74 @@ Name und Adresse der Empfängerin/des Empfängers:
 [^1]: SR 817.02
 [^2]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
 [^3]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^4]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^5]: SR 817.022.51
-[^6]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^7]: SR 916.51
-[^8]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^9]: SR 941.204
-[^10]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^11]: SR 817.022.108
+[^4]: Eingefügt durch Ziff. I der V des EDI vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 371).
+[^5]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^6]: SR 817.022.51
+[^7]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^8]: SR 916.51
+[^9]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^10]: SR 941.204
+[^11]: Eingefügt durch Ziff. I der V des EDI vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 371).
 [^12]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^13]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^14]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020 (AS 2020 2337). Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^15]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^16]: SR 910.12
-[^17]: SR 232.112.2
-[^18]: SR 817.022.108
-[^19]: SR 916.140
-[^20]: SR 817.022.12
-[^21]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^22]: SR 817.022.31
+[^13]: SR 817.022.108
+[^14]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^15]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^16]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020 (AS 2020 2337). Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
+[^17]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^18]: SR 910.12
+[^19]: SR 232.112.2
+[^20]: SR 817.022.108
+[^21]: SR 916.140
+[^22]: SR 817.022.12
 [^23]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^24]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^25]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^26]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^27]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^24]: SR 817.022.31
+[^25]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^26]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
+[^27]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
 [^28]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^29]: Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates, ABl. L 354 vom 28.12.2013, S. 1; zuletzt geändert durch Verordnung (EU) 2020/560, ABl. L 130 vom 20.4.2020, S. 11.
-[^30]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^31]: Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern, kostenlos eingesehen und bezogen werden.
-[^32]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^33]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^34]: SR 817.022.108
-[^35]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^36]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^37]: SR 941.210
-[^38]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^39]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^40]: SR 817.022.104
+[^29]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^30]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
+[^31]: Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates, ABl. L 354 vom 28.12.2013, S. 1; zuletzt geändert durch Verordnung (EU) 2020/560, ABl. L 130 vom 20.4.2020, S. 11.
+[^32]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
+[^33]: Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern, kostenlos eingesehen und bezogen werden.
+[^34]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^35]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
+[^36]: SR 817.022.108
+[^37]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
+[^38]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
+[^39]: SR 941.210
+[^40]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
 [^41]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^42]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
+[^42]: SR 817.022.104
 [^43]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
 [^44]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
 [^45]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^46]: SR 817.190.1
-[^47]: Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 des Rates, ABl. L 347 vom 20.12.2013, S. 671; zuletzt geändert durch Verordnung (EU) 2016/1614, ABl. L 242 vom 9.9.2016, S. 15.
-[^48]: Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 55; zuletzt geändert durch Verordnung (EU) 2016/355, ABl. L 67 vom 12.3.2016, S. 22.
-[^49]: SR 817.022.31
-[^50]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^51]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^52]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^53]: SR 817.022.12
-[^54]: Verordnung (EU) Nr. 1924/2006 des Europäischen Parlaments und des Rates vom 20. Dezember 2006 über nährwert- und gesundheitsbezogene Angaben über Lebensmittel, ABl. L 404 vom 30.12.2006, S. 9; zuletzt geändert durch Verordnung (EU) Nr. 1047/2012, ABl. L 310 vom 9.11.2012, S. 36.
-[^55]: [AS 2005 6159; 2006 733, 4981; 2008 1029, 6045; 2009 2025; 2010 975, 4649; 2011 6255; 2012 6811; 2013 5031]
-[^56]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
-[^57]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
-[^58]: Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Lebensmittelzusatzstoffe, ABl. L 354 vom 31.12.2008, S. 16; zuletzt geändert durch Verordnung (EU) 2019/1676, ABl. L 257 vom 8.10.2019, S. 11.
-[^59]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Mai 2017 angepasst.
-[^60]: FAO = Food and Agriculture Organisation of the United Nations (Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen)
-[^61]: Die Angabe der Einzelbezeichnung oder der E-Nummer ist nicht erforderlich.
-[^62]: Nur im Fall von Schmelzkäse und von Erzeugnissen auf der Grundlage von Schmelzkäse.
-[^63]: SR 817.022.41
-[^64]: SR 817.022.12
-[^65]: SR 817.022.17
-[^66]: 1-Repetition-Maximum bezeichnet das Maximalgewicht, das eine Person bei einer Übungsausführung heben kann, bzw. die Maximalkraftleistung.
-[^67]: FCC = Food Chemicals Codex
-[^68]: SR 817.022.104
-[^69]: SR 817.022.11
-[^70]: Im Fall von D-Tagatose und Isomaltulose muss es hier «andere Zuckerarten» anstatt «Zucker» heissen.
-[^71]: Im Fall von D-Tagatose und Isomaltulose muss es hier «andere Zuckerarten» anstatt «Zucker» heissen.
+[^46]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
+[^47]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
+[^48]: SR 817.190.1
+[^49]: Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 des Rates, ABl. L 347 vom 20.12.2013, S. 671; zuletzt geändert durch Verordnung (EU) 2016/1614, ABl. L 242 vom 9.9.2016, S. 15.
+[^50]: Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 55; zuletzt geändert durch Verordnung (EU) 2016/355, ABl. L 67 vom 12.3.2016, S. 22.
+[^51]: SR 817.022.31
+[^52]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^53]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^54]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
+[^55]: SR 817.022.12
+[^56]: Verordnung (EU) Nr. 1924/2006 des Europäischen Parlaments und des Rates vom 20. Dezember 2006 über nährwert- und gesundheitsbezogene Angaben über Lebensmittel, ABl. L 404 vom 30.12.2006, S. 9; zuletzt geändert durch Verordnung (EU) Nr. 1047/2012, ABl. L 310 vom 9.11.2012, S. 36.
+[^57]: [AS 2005 6159; 2006 733, 4981; 2008 1029, 6045; 2009 2025; 2010 975, 4649; 2011 6255; 2012 6811; 2013 5031]
+[^58]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2337).
+[^59]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 7).
+[^60]: Eingefügt durch Ziff. I der V des EDI vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 371).
+[^61]: Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Lebensmittelzusatzstoffe, ABl. L 354 vom 31.12.2008, S. 16; zuletzt geändert durch Verordnung (EU) 2019/1676, ABl. L 257 vom 8.10.2019, S. 11.
+[^62]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Mai 2017 angepasst.
+[^63]: FAO = Food and Agriculture Organisation of the United Nations (Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen)
+[^64]: Die Angabe der Einzelbezeichnung oder der E-Nummer ist nicht erforderlich.
+[^65]: Nur im Fall von Schmelzkäse und von Erzeugnissen auf der Grundlage von Schmelzkäse.
+[^66]: SR 817.022.41
+[^67]: SR 817.022.12
+[^68]: SR 817.022.17
+[^69]: 1-Repetition-Maximum bezeichnet das Maximalgewicht, das eine Person bei einer Übungsausführung heben kann, bzw. die Maximalkraftleistung.
+[^70]: FCC = Food Chemicals Codex
+[^71]: SR 817.022.104
+[^72]: SR 817.022.11
+[^73]: Im Fall von D-Tagatose und Isomaltulose muss es hier «andere Zuckerarten» anstatt «Zucker» heissen.
+[^74]: Im Fall von D-Tagatose und Isomaltulose muss es hier «andere Zuckerarten» anstatt «Zucker» heissen.
