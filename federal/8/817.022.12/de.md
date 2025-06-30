@@ -4,8 +4,8 @@ sr: "817.022.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/220"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Getränke"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-220-20240201-de-xml-3.xml"
+version: "2025-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-220-20250701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EDI<br>über Getränke
 
-vom 16. Dezember 2016 (Stand am 1. Februar 2024)
+vom 16. Dezember 2016 (Stand am 1. Juli 2025)
 
 Das Eidgenössische Departement des Innern (EDI)
 
@@ -686,17 +686,17 @@ Bei aromatisiertem Schwarz-, Kräuter- oder Früchtetee lautet die Sachbezeichnu
 
 <sup>2</sup> Die Definitionen der Alkoholgehalte richten sich für alle Erzeugnisse, die von dieser Verordnung erfasst werden, nach Anhang 8.
 
-<sup>3</sup> Für die Begriffe im Zusammenhang mit Weinbauerzeugnissen, die in der schweizerischen Lebensmittelgesetzgebung nicht definiert sind, ist Anhang II Teil IV Nummern 4–12 der Verordnung (EG) Nr. 1308/2013[^31] massgebend.
+<sup>3</sup> Für die Begriffe im Zusammenhang mit Weinbauerzeugnissen, die in der schweizerischen Lebensmittelgesetzgebung nicht definiert sind, ist Anhang II Teil IV Nummern 4–12 der Verordnung (EU) Nr. 1308/2013[^31] massgebend.[^32]
 
-<sup>4</sup> Für die anderen Kategorien von Weinbauerzeugnissen, die in der schweizerischen Lebensmittelgesetzgebung nicht definiert sind, ist Anhang VII Teil II der Verordnung (EG) Nr. 1308/2013 massgebend.
+<sup>4</sup> Für die anderen Kategorien von Weinbauerzeugnissen, die in der schweizerischen Lebensmittelgesetzgebung nicht definiert sind, ist Anhang VII Teil II der Verordnung (EU) Nr. 1308/2013 massgebend.[^33]
 
-<sup>5</sup> Die Bestimmungen der Kapitel 3 und 5 gelten für alle Weine, Schaumweine, Perlweine, Traubenmoste und Likörweine. Schweizer Weine müssen zudem die Anforderungen der Artikel 27a–27e und 48*b* der Weinverordnung vom 14. November 2007[^32] erfüllen.[^33]
+<sup>5</sup> Die Bestimmungen der Kapitel 3 und 5 gelten für alle Weine, Schaumweine, Perlweine, Traubenmoste und Likörweine. Schweizer Weine müssen zudem die Anforderungen der Artikel 27a–27e und 48*b* der Weinverordnung vom 14. November 2007[^34] erfüllen.[^35]
 
-###### Art. 62[^34]
+###### Art. 62[^36]
 
-###### Art. 62a[^35] Koordination des Vollzugs
+###### Art. 62a[^37] Koordination des Vollzugs
 
-In Betrieben, die der Weinhandelskontrolle (Art. 33 Abs. 1 der Weinverordnung vom 14. November 2007[^36]) unterliegen, vollziehen die Vollzugsbehörden nach der Lebensmittelgesetzgebung die Artikel 69–76 und 84–86 nach der Lebensmittelgesetzgebung.
+In Betrieben, die der Weinhandelskontrolle (Art. 33 Abs. 1 der Weinverordnung vom 14. November 2007[^38]) unterliegen, vollziehen die Vollzugsbehörden nach der Lebensmittelgesetzgebung die Artikel 69–76 und 84–86 nach der Lebensmittelgesetzgebung.
 
 ## 2. Kapitel: Bier, alkoholfreies Bier
 
@@ -704,11 +704,11 @@ In Betrieben, die der Weinhandelskontrolle (Art. 33 Abs. 1 der Weinverordnung vo
 
 ###### Art. 63 Begriff
 
-<sup>1</sup> Bier ist ein alkoholisches, kohlensäurehaltiges Getränk aus Wasser, gemälztem oder nicht gemälztem Getreide, Hefe und Hopfen, das durch alkoholische Gärung gewonnen wird. Es können auch weitere Zutaten verwendet werden.[^37]
+<sup>1</sup> Bier ist ein alkoholisches, kohlensäurehaltiges Getränk aus Wasser, gemälztem oder nicht gemälztem Getreide, Hefe und Hopfen, das durch alkoholische Gärung gewonnen wird. Es können auch weitere Zutaten verwendet werden.[^39]
 
 <sup>2</sup> Der Begriff «Hopfen» umfasst auch die Hopfenextrakte.
 
-###### Art. 64[^38]
+###### Art. 64[^40]
 
 ###### Art. 65 Sachbezeichnung
 
@@ -721,15 +721,15 @@ Entsprechend dem Stammwürzegehalt können auch folgende Sachbezeichnungen verwe
 - a. «Leichtbier» unter 10,0 Massenprozent;
 - b. «Lagerbier» ab 10,0 Massenprozent;
 - c. «Spezialbier» ab 11,5 Massenprozent;
-- d. «Starkbier» ab 14,0 Massenprozent.[^39]
+- d. «Starkbier» ab 14,0 Massenprozent.[^41]
 
-<sup>3</sup> …[^40]
+<sup>3</sup> …[^42]
 
 <sup>4</sup> Bier mit einem Kohlenhydratgehalt von höchstens 7,5 g/l und einem Alkoholgehalt von höchstens 4,5 Volumenprozent darf als «kohlenhydratarmes Bier» bezeichnet werden.
 
 ###### Art. 66 Zusätzliche Kennzeichnung
 
-<sup>1</sup> …[^41]
+<sup>1</sup> …[^43]
 
 <sup>2</sup> Die Bezeichnung «…-bier» mit vorangestelltem Namen der Art des verarbeiteten pflanzlichen Stoffs ist Bier vorbehalten, das durch Gärung oder Einmaischen von Früchten, Gemüse oder Pflanzen oder durch Zugabe von Frucht- oder Gemüsesaft, Frucht- oder Gemüsesaftkonzentrat oder pflanzlichen Extrakten aromatisiert wurde. Die aromatisierenden Ausgangsstoffe dürfen im Enderzeugnis höchstens 10 Volumenprozent betragen.
 
@@ -755,11 +755,11 @@ Bier ohne Alkohol, entalkoholisiertes Bier oder alkoholfreies Bier ist Bier, dem
 
 <sup>1</sup> Wein ist das Getränk, das durch vollständige oder teilweise alkoholische Gärung der frischen oder eingemaischten Weintrauben oder des Traubenmostes gewonnen wird.
 
-<sup>2</sup> und <sup>3</sup> …[^42]
+<sup>2 und <sup>3</sup></sup> …[^44]
 
 <sup>4</sup> Wein muss nach den allfälligen in Anhang 9 aufgeführten Anreicherungsprozessen einen vorhandenen Alkoholgehalt von mindestens 8,5 Volumenprozent und einen Gesamtalkoholgehalt von höchstens 15 Volumenprozent aufweisen.
 
-<sup>5</sup> …[^43]
+<sup>5</sup> …[^45]
 
 <sup>6</sup> Ausländischer Wein, der eine Ursprungsbezeichnung (GUB/AOP, KUB/AOC usw.) oder eine gemäss einer ausländischen Gesetzgebung geschützte andere Angabe trägt, muss bezüglich der Mindest- und der Höchstwerte des vorhandenen Alkoholgehalts und des Gesamtalkoholgehalts dieser ausländischen Gesetzgebung entsprechen.
 
@@ -793,7 +793,7 @@ Perlwein ist das Erzeugnis, das:
 
 Die Erzeugnisse dieses Kapitels dürfen nur mit den önologischen Verfahren hergestellt oder behandelt werden, die in Anhang 9 aufgeführt sind; vorbehalten bleiben die Artikel 73 und 74.
 
-###### Art. 73[^44] Verschnitt und Assemblage von ausländischen Weinen
+###### Art. 73[^46] Verschnitt und Assemblage von ausländischen Weinen
 
 Ausländischer Wein, der eine Ursprungsbezeichnung (GUB/AOP, KUB/AOC usw.) oder eine gemäss einer ausländischen Gesetzgebung geschützte andere geographische Angabe trägt, muss bei der Abgabe bezüglich Verschnitt und Assemblage dieser ausländischen Gesetzgebung entsprechen.
 
@@ -820,7 +820,7 @@ Die Etikette muss folgende Angaben enthalten:
 - a. die Sachbezeichnung des Erzeugnisses im Sinne von Artikel 76;
 - b. den Namen oder die Firma und die Adresse entweder der produzierenden, abfüllenden, importierenden oder verkaufenden Person, der Weinkellerei, der Händlerin oder des Händlers; die in einer eidgenössischen oder kantonalen Gesetzgebung festgelegten Weinbegriffe dürfen in der Firmenbezeichnung nur aufgeführt werden, wenn sie die Anforderungen dieser Gesetzgebung erfüllen;
 - c. das Produktionsland, sofern es nicht aus der Sachbezeichnung oder dem Namen, der Firma oder der Adresse der Produzentin oder des Produzenten hervorgeht;
-- d. die Informationen nach Artikel 3 Absatz 1 Buchstaben l, m und o LIV[^45];
+- d. die Informationen nach Artikel 3 Absatz 1 Buchstaben l, m und o LIV[^47];
 - e. die Informationen nach Artikel 10 LIV, wenn die entsprechenden Zutaten im Enderzeugnis nachweisbar sind; die in Anhang 10 aufgeführten Piktogramme können diese Informationen ersetzen;
 - f. «mit ionisierenden Strahlen behandelt» oder «bestrahlt» bei entsprechender Behandlung des Erzeugnisses.
 
@@ -852,9 +852,11 @@ Bei den übrigen Weinen darf entsprechend dem Restzuckergehalt pro Liter einer d
 
 <sup>7</sup> Bei Angabe des Jahrgangs muss der Wein zu mindestens 85 Prozent aus Trauben des angegebenen Jahrgangs stammen.
 
-###### Art. 76[^46] Sachbezeichnung
+<sup>8</sup> Erfolgt die Angabe des Verzeichnisses der Zutaten oder der Nährwertdeklaration freiwillig, so darf diese in Abweichung von Artikel 4 Absatz 1 LIV auch in elektronischer Form zur Verfügung gestellt werden, sofern sie den Vorgaben nach Artikel 119 Absätze 4 und 5 der Verordnung (EU) Nr. 1308/2013[^48] entspricht.[^49]
 
-<sup>1</sup> Die Sachbezeichnung von Wein entspricht den Definitionen in den Artikeln 69–71 dieser Verordnung und 27*a*–27*e* der Weinverordnung vom 14. November 2007[^47].
+###### Art. 76[^50] Sachbezeichnung
+
+<sup>1</sup> Die Sachbezeichnung von Wein entspricht den Definitionen in den Artikeln 69–71 dieser Verordnung und 27*a*–27*e* der Weinverordnung vom 14. November 2007[^51].
 
 <sup>2</sup> Ausländischer Wein, der eine Ursprungsbezeichnung (GUB/AOP, KUB/AOC usw.) oder eine gemäss einer ausländischen Gesetzgebung geschützte andere Angabe trägt, muss bei der Abgabe bezüglich Sachbezeichnung dieser ausländischen Gesetzgebung entsprechen.
 
@@ -870,29 +872,16 @@ Wein ohne Ursprungsbezeichnung und ohne andere geschützte Angabe trägt die Sac
 
 <sup>4</sup> Die Sachbezeichnung kann mit der Angabe der Farbe des Weins ergänzt werden.
 
-## 4. Kapitel: Alkoholfreier Wein und alkoholfreier Schaumwein
+<sup>5</sup>
 
-###### Art. 77 Begriff
+Bei Wein nach Absatz 1, der einer Entalkoholisierung nach Anhang VIII Teil I Abschnitt E der Verordnung (EU) Nr. 1308/2013[^52] unterzogen worden ist, muss der Sachbezeichnung folgende Bezeichnung vorangestellt werden:
 
-Alkoholfreier Wein oder alkoholfreier Schaumwein ist Wein, dem der Alkohol auf physikalischem Weg entzogen worden ist oder dessen Gärung so gelenkt wurde, dass kein Alkohol entsteht.
+- a. «entalkoholisierter», wenn der vorhandene Alkoholgehalt des Erzeugnisses nicht mehr als 0,5 Volumenprozent beträgt;
+- b. «teilweise entalkoholisierter», wenn der vorhandene Alkoholgehalt des Erzeugnisses mehr als 0,5 Volumenprozent beträgt und unter dem vorhandenen Mindestalkoholgehalt der Kategorie vor der Entalkoholisierung liegt.[^53]
 
-###### Art. 78 Anforderungen
+## 4. Kapitel: …
 
-<sup>1</sup> Die Zugabe von Traubenmost, rektifiziertem Traubenmostkonzentrat oder Saccharose ist zulässig.
-
-<sup>2</sup> Flüchtige Bestandteile dürfen dem alkoholfreien Wein in derjenigen Menge wieder zugegeben werden, in der sie ihm während der Entalkoholisierung entzogen worden sind.
-
-<sup>3</sup> Im Übrigen gelten für alkoholfreien Wein und alkoholfreien Schaumwein die Anforderungen an Wein und Schaumwein nach dem 3. Kapitel sinngemäss.
-
-###### Art. 79 Sachbezeichnung
-
-<sup>1</sup> Die Sachbezeichnung lautet «alkoholfreier (Schaum)Wein» oder «Wein ohne Alkohol» oder «entalkoholisierter (Schaum)Wein».
-
-<sup>2</sup> …[^48]
-
-<sup>3</sup> Die Zugabe von Aromen, die über die Menge der flüchtigen Bestandteile hinausgeht, ist zu deklarieren.
-
-<sup>4</sup> Damit ein Hinweis wie «kohlensäurehaltig» angebracht werden kann, müssen alkoholfreiem Schaumwein mindestens 4 g/l Kohlendioxid zugegeben worden sein. Der Hinweis muss in der Nähe der Sachbezeichnung angebracht werden.
+###### Art. 77–79[^54]
 
 ## 5. Kapitel: Traubenmost und Likörwein
 
@@ -1251,18 +1240,18 @@ Süssung ist das Verfahren, bei dem bei der Herstellung von Spirituosen eines od
 
 - a. Halbweisszucker, Weisszucker, raffinierter Weisszucker, Dextrose, Fructose, Glucosesirup, Flüssigzucker, flüssiger Invertzucker, Sirup von Invertzucker;
 - b. rektifiziertes Traubenmostkonzentrat, konzentrierter Traubenmost und frischer Traubenmost;
-- c.[^49] karamelisierter Zucker (Caramelzucker), der ausschliesslich durch kontrolliertes Erhitzen von Saccharose ohne Zusatz von Basen, Mineralsäuren oder anderen chemischen Zusatzstoffen gewonnen wird;
+- c.[^55] karamelisierter Zucker (Caramelzucker), der ausschliesslich durch kontrolliertes Erhitzen von Saccharose ohne Zusatz von Basen, Mineralsäuren oder anderen chemischen Zusatzstoffen gewonnen wird;
 - d. Honig;
 - e. Johannisbrotsirup;
 - f. andere natürliche Zuckerstoffe, die eine ähnliche Wirkung wie die vorstehend genannten Erzeugnisse haben.
 
-<sup>2</sup> Die Süssung der verschiedenen Spirituosen ist in Anhang 16 geregelt.[^50]
+<sup>2</sup> Die Süssung der verschiedenen Spirituosen ist in Anhang 16 geregelt.[^56]
 
-###### Art. 120[^51] Aromatisierung
+###### Art. 120[^57] Aromatisierung
 
 Spirituosen nach den Artikeln 122–136, 140–142, 144 Absatz 4 und 147 dürfen nicht aromatisiert werden.
 
-###### Art. 121[^52] Färbung
+###### Art. 121[^58] Färbung
 
 Für die Färbung von Spirituosen gelten folgende Einschränkungen:
 
@@ -1439,7 +1428,7 @@ Enzian ist eine Spirituose, die aus Destillat von vergorenen Enzianwurzeln mit o
 
 <sup>2</sup> Es können andere natürliche Aromastoffe, Aromaextrakte oder Duftstoffpflanzen zugesetzt werden. Die sensorischen Eigenschaften der Wacholderbeeren müssen jedoch wahrnehmbar bleiben.
 
-###### Art. 144[^53] Gin
+###### Art. 144[^59] Gin
 
 <sup>1</sup> Gin ist eine Spirituose mit Wacholderbeeren, die durch Aromatisieren von Ethylalkohol landwirtschaftlichen Ursprungs, der die entsprechenden sensorischen Eigenschaften aufweist, mit Wacholderbeeren (*Juniperus communis* L.) und mit anderen natürlichen Aromastoffen oder mit Aromaextrakten gewonnen wird. Das Wacholderbeerenaroma muss vorherrschend bleiben.
 
@@ -1472,7 +1461,7 @@ Spirituosen mit Anis sind Spirituosen, die durch Aromatisieren von Ethylalkohol 
 
 <sup>1</sup> Pastis ist eine Spirituose mit Anis, die ausserdem natürliche Extrakte aus Süssholz (*Glycyrrhiza* ssp.) und damit auch sogenannte «Chalkone» als Farbstoffe sowie Glycyrrhizinsäure enthält; der Mindestgehalt an Glycyrrhizinsäure beträgt 0,05 g/l und der Höchstgehalt 0,5 g/l.
 
-<sup>2</sup> Pastis weist einen Gehalt an Anethol von mindestens 1,5 g/l und höchstens 2 g/l auf.[^54]
+<sup>2</sup> Pastis weist einen Gehalt an Anethol von mindestens 1,5 g/l und höchstens 2 g/l auf.[^60]
 
 ###### Art. 147 Absinth
 
@@ -1499,15 +1488,15 @@ Spirituosen mit bitterem Geschmack oder Bitter sind Spirituosen mit vorherrschen
 
 <sup>1</sup> Likör ist eine Spirituose, die durch die Aromatisierung von Ethylalkohol landwirtschaftlichen Ursprungs, eines Destillats landwirtschaftlichen Ursprungs, einer oder mehrerer Spirituosen oder einer Mischung davon unter Zusatz von süssenden Erzeugnissen und Erzeugnissen landwirtschaftlichen Ursprungs oder Lebensmitteln wie Rahm, Milch oder anderen Milcherzeugnissen, Obst, Wein oder aromatisiertem Wein gewonnen wird.
 
-<sup>2</sup> …[^55]
+<sup>2</sup> …[^61]
 
-###### Art. 151[^56] [Name der verwendeten Frucht oder des verwendeten Ausgangsstoffs]-crème
+###### Art. 151[^62] [Name der verwendeten Frucht oder des verwendeten Ausgangsstoffs]-crème
 
 Spirituosen mit der Sachbezeichnung «-crème» mit vorangestelltem Namen der verwendeten Frucht oder des verwendeten Ausgangsstoffs, mit Ausnahme von Milcherzeugnissen, sind Liköre.
 
-###### Art. 152[^57]
+###### Art. 152[^63]
 
-###### Art. 153[^58] Nocino
+###### Art. 153[^64] Nocino
 
 Nocino ist ein Likör, dessen Aroma hauptsächlich durch Einmaischen oder Destillation ganzer grüner Walnüsse (*Juglans regia* L.) oder die Kombination beider Verfahren zustande kommt.
 
@@ -1515,9 +1504,9 @@ Nocino ist ein Likör, dessen Aroma hauptsächlich durch Einmaischen oder Destil
 
 <sup>1</sup> Eierlikör (Advocaat, Avocat, Advokat) ist eine aromatisierte oder nicht aromatisierte Spirituose, die aus Ethylalkohol landwirtschaftlichen Ursprungs, Destillat, Brand oder einer Kombination dieser Erzeugnisse gewonnen wird und als Bestandteile Eigelb, Eiweiss sowie Zucker oder Honig enthält.
 
-<sup>2</sup> Das Enderzeugnis muss mindestens 140 g/l reines Eigelb enthalten.[^59]
+<sup>2</sup> Das Enderzeugnis muss mindestens 140 g/l reines Eigelb enthalten.[^65]
 
-<sup>3</sup> Bei der Herstellung dürfen Milch und Milcherzeugnisse verwendet werden.[^60]
+<sup>3</sup> Bei der Herstellung dürfen Milch und Milcherzeugnisse verwendet werden.[^66]
 
 ###### Art. 155 Likör mit Eizusatz
 
@@ -1575,11 +1564,11 @@ Bei folgenden Obstbränden darf die Bezeichnung «…brand» durch die Angabe de
 
 <sup>1</sup> Bei der Angabe eines Alters ist der jüngste verwendete alkoholische Bestandteil massgebend. Untersagt sind die Bezeichnung «alt» für Destillationsprodukte, deren jüngster alkoholischer Bestandteil weniger als ein Jahr alt ist, sowie sich widersprechende oder sonst irreführende Altersangaben.
 
-<sup>2</sup> Werden geografische Angaben gemacht, so muss die Produktionsphase, in der die Spirituose ihren endgültigen Charakter erhalten hat, im genannten geografischen Gebiet stattgefunden haben. Die Bestimmungen der GUB/GGA-Verordnung vom 28. Mai 1997[^61] bleiben vorbehalten. Die Angabe des Produktionslandes richtet sich nach Artikel 15 LIV[^62].
+<sup>2</sup> Werden geografische Angaben gemacht, so muss die Produktionsphase, in der die Spirituose ihren endgültigen Charakter erhalten hat, im genannten geografischen Gebiet stattgefunden haben. Die Bestimmungen der GUB/GGA-Verordnung vom 28. Mai 1997[^67] bleiben vorbehalten. Die Angabe des Produktionslandes richtet sich nach Artikel 15 LIV[^68].
 
 <sup>3</sup> Enthält die Bezeichnung, Aufmachung oder Kennzeichnung einer Spirituose eine Angabe zum Ausgangsstoff, der zur Herstellung des Ethylalkohols landwirtschaftlichen Ursprungs verwendet wurde, so ist jeder verwendete Alkohol landwirtschaftlichen Ursprungs in absteigender Reihenfolge der verwendeten Mengen aufzuführen.
 
-<sup>4</sup> Gin, destillierter Gin und London Gin dürfen den Hinweis «dry» enthalten, wenn der Gehalt der Spirituose an zugesetzten süssenden Erzeugnissen nicht mehr als 0,1 g pro Liter des Fertigerzeugnisses, ausgedrückt als Invertzucker, beträgt.[^63]
+<sup>4</sup> Gin, destillierter Gin und London Gin dürfen den Hinweis «dry» enthalten, wenn der Gehalt der Spirituose an zugesetzten süssenden Erzeugnissen nicht mehr als 0,1 g pro Liter des Fertigerzeugnisses, ausgedrückt als Invertzucker, beträgt.[^69]
 
 # 7. Titel: Aktualisierung der Anhänge
 
@@ -1595,13 +1584,17 @@ Bei folgenden Obstbränden darf die Bezeichnung «…brand» durch die Angabe de
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung des EDI vom 23. November 2005[^64] über Trink-, Quell- und Mineralwasser;
-- 2. Verordnung des EDI vom 29. November 2013[^65] über alkoholische Getränke;
-- 3. Verordnung des EDI vom 23. November 2005[^66] über alkoholfreie Getränke (insbesondere Tee, Kräutertee, Kaffee, Säfte, Sirup, Limonaden).
+- 1. Verordnung des EDI vom 23. November 2005[^70] über Trink-, Quell- und Mineralwasser;
+- 2. Verordnung des EDI vom 29. November 2013[^71] über alkoholische Getränke;
+- 3. Verordnung des EDI vom 23. November 2005[^72] über alkoholfreie Getränke (insbesondere Tee, Kräutertee, Kaffee, Säfte, Sirup, Limonaden).
 
-###### Art. 161a[^67] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
+###### Art. 161a[^73] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
 
 Lebensmittel, die der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+###### Art. 161b[^74] Übergangsbestimmung zur Änderung vom 28. Mai 2025
+
+Lebensmittel, die der Änderung vom 28. Mai 2025 nicht entsprechen, dürfen noch bis zum 30. Juni 2027 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
 ###### Art. 162 Inkrafttreten
 
@@ -1652,10 +1645,10 @@ Anhang 2
 
 | Produkt | Untersuchungskriterien | Höchstwert KBE | Referenzmethoden für die Untersuchung |
 |---|---|---|---|
-| **1****Mineralwasser und Quellwasser** | [tab] | [tab] | [tab] |
+| **1****Mineralwasser und Quellwasser** |  |  |  |
 | 11 – beim Quellaustritt | Aerobe, mesophile Keime | 100/ml | EN/ISO 6222:1999 Inkubationstemperatur: 30°C Inkubationszeit: 72 Stunden |
-| [tab] | Escherichia coli | nn/100 ml | EN/ISO 9308-1 |
-| [tab] | Enterokokken | nn/100 ml | EN/ISO 7899-2 |
+|  | Escherichia coli | nn/100 ml | EN/ISO 9308-1 |
+|  | Enterokokken | nn/100 ml | EN/ISO 7899-2 |
 | 12 – abgefüllt in Behältnisse | *Escherichia coli* | nn/100 ml | EN/ISO 9308-1 |
 |  | Enterokokken | nn/100 ml | EN/ISO 7899-2 |
 |  | Pseudomonas aeruginosa | nn/100 ml | EN/ISO 16266 |
@@ -1718,7 +1711,7 @@ Für die Lebensmittel nach Artikel 16 Absätze 1–4 und 6 sowie Artikel 25 sind
 - 6. Bentonite;
 - 7. Kieselsol;
 - 8. Kohle;
-- 9. chemisch inerte Filterstoffe und Fällungsmittel wie Perlit, Kieselgur, Zellulose, unlösliches Polyamid, Polyvinylpolypyrolidon oder Polystyren, die mit der Verordnung (EU) Nr. 1935/2004[^68] im Einklang stehen;
+- 9. chemisch inerte Filterstoffe und Fällungsmittel wie Perlit, Kieselgur, Zellulose, unlösliches Polyamid, Polyvinylpolypyrolidon oder Polystyren, die mit der Verordnung (EU) Nr. 1935/2004[^75] im Einklang stehen;
 - 10. chemisch inerte Adsorptionsstoffe, die mit der Verordnung (EG) Nr. 1935/2004 in Einklang stehen und dazu verwendet werden, den Limonoid- und Naringingehalt des Zitrussafts zu verringern, ohne hierdurch den Gehalt an limonoiden Glucosiden, Säure, Zucker (einschliesslich der Oligosaccharide) oder Mineralien erheblich zu vermindern.
 - 11. für Fruchtsäfte: Proteine pflanzlichen Ursprungs aus Erbsen.
 
@@ -1868,21 +1861,22 @@ Anhang 8
 - 2. Potenzieller Alkoholgehalt (in Volumenprozent): die Volumeneinheiten reinen Alkohols bei einer Temperatur von 20 °C, die durch vollständiges Vergären des in 100 Volumeneinheiten des Erzeugnisses enthaltenen Zuckers gebildet werden können.
 - 3. Gesamtalkoholgehalt (in Volumenprozent): die Summe des vorhandenen und des potenziellen Alkoholgehalts.
 - 4. Natürlicher Alkoholgehalt (in Volumenprozent): der Gesamtalkoholgehalt des Erzeugnisses vor jeglicher Anreicherung.
-- [tab]
 
 Anhang 9
 
-(Art. 69 Abs. 4, 72, 74 Abs. 1 und 2, 75 Abs. 5 sowie 86 Abs. 1)
+(Art. 69 Abs. 4, 72, 74, 75 Abs. 5 sowie 86 Abs. 1)
 
-# Zulässige önologische Verfahren und Behandlungen sowie ihre Grenzen und Bedingungen[^69]
+# Zulässige önologische Verfahren und Behandlungen sowie ihre Grenzen und Bedingungen
 
-Die zulässigen önologischen Verfahren und Behandlungen entsprechen jenen nach den Anhängen I, II A und III A der delegierten Verordnung (EU) 2019/934[^70]. Sofern nicht ausdrücklich anders angegeben, kann das beschriebene Verfahren oder die beschriebene Behandlung zur Anwendung kommen bei Wein (1), Jungwein (2), Likörwein (3) Schaumwein (4), Qualitätsschaumwein (5), aromatischem Qualitätsschaumwein (6), Schaumwein mit zugesetzter Kohlensäure (7), Perlwein (8), Perlwein mit zugesetzter Kohlensäure (9), Traubenmost (10), teilweise gegorenem Traubenmost (11), teilweise gegorenem Traubenmost aus eingetrockneten Trauben (12), konzentriertem Traubenmost (13), rektifiziertem Traubenmostkonzentrat (14), Wein aus eingetrockneten Trauben (15), Wein aus überreifen Trauben (16) sowie bei frischen Weintrauben und in unverarbeiteter Form zum unmittelbaren menschlichen Verbrauch bestimmtem teilweise vergorenem Traubenmost.
+Die zulässigen önologischen Verfahren und Behandlungen entsprechen jenen nach den Anhängen I, II A und III A der delegierten Verordnung (EU) 2019/934[^76]. Sofern nicht ausdrücklich anders angegeben, kann das beschriebene Verfahren oder die beschriebene Behandlung zur Anwendung kommen bei Wein (1), Jungwein (2), Likörwein (3) Schaumwein (4), Qualitätsschaumwein (5), aromatischem Qualitätsschaumwein (6), Schaumwein mit zugesetzter Kohlensäure (7), Perlwein (8), Perlwein mit zugesetzter Kohlensäure (9), Traubenmost (10), teilweise gegorenem Traubenmost (11), teilweise gegorenem Traubenmost aus eingetrockneten Trauben (12), konzentriertem Traubenmost (13), rektifiziertem Traubenmostkonzentrat (14), Wein aus eingetrockneten Trauben (15), Wein aus überreifen Trauben (16) sowie bei frischen Weintrauben und in unverarbeiteter Form zum unmittelbaren menschlichen Verbrauch bestimmtem teilweise vergorenem Traubenmost.
 
-Die Schweiz zählt zur Zone CI gemäss Anlage I der Verordnung (EU) Nr. 1308/2013[^71].
+Die Schweiz zählt zur Zone B gemäss Anlage I der Verordnung (EU) Nr. 1308/2013[^77].
 
-Die übrigen gemäss der europäischen Gesetzgebung zulässigen önologischen Verfahren und Behandlungen sind unter Beachtung der Bedingungen für die Verwendung ebenfalls anerkannt.
+Die gemäss Anhang VIII der Verordnung (EU) Nr. 1308/2013 zulässigen önologischen Verfahren und Behandlungen sind ebenfalls anerkannt. In Abweichung von:
 
-- [tab]
+- a. Anhang VIII Teil I Abschnitt A Ziffer 2 Buchstabe b darf die Erhöhung des natürlichen Alkoholgehalts 2,5 Volumenprozent nicht überschreiten;
+- b. Anhang VIII Teil I Abschnitt B Ziffer 6 Buchstabe b darf bei Rotwein der maximale Gesamtalkoholgehalt der frischen Trauben, des Traubenmostes, des teilweise gegorenen Traubenmostes, des Jungweins oder des Weins auf 12,5 Volumenprozent angehoben werden;
+- c. Anhang VIII Teil I Abschnitt B Ziffer 6 Buchstabe b darf der Gesamtalkoholgehalt der frischen Trauben, des Traubenmostes, des teilweise gegorenen Traubenmostes, des Jungweins oder des Weins für die Erzeugung von Weinen mit einer kontrollierten Ursprungsbezeichnung einen Gehalt bis zu 15 Volumenprozent aufweisen, sofern dies von der kantonalen Gesetzgebung vorgesehen ist.
 
 Anhang 10
 
@@ -1964,7 +1958,7 @@ Anhang 15
 # Mindestalkoholgehalt von Spirituosen
 
 - a. Pastis de Marseille, Absinth 45,0 %
-- b. Whisky, Kartoffelbrand, Pastis, Mistrà[^72] 40,0 %
+- b. Whisky, Kartoffelbrand, Pastis, Mistrà[^78] 40,0 %
 - c. Hefebrand (Brand aus Trub, Drusenbrand), Bierbrand, Sambuca 38,0 %
 - c<sup>bis</sup>. Topinambur 38,0 %
 - d. Branntwein, Tresterbrand, Trester, Marc, Obstbrand, Kastanienbrand, Brand aus Apfel- oder Birnenwein, Brand aus Obsttrester, Obstdrusenbrand, durch Einmaischen und Destillation gewonnener …‑brand, Gin, destillierter Gin, London Gin, Enzian, Rum, Kräuterbrand, Wodka, Aquavit, Korinthenbrand oder Raisin Brandy, Geist 37,5 %
@@ -2035,45 +2029,51 @@ Anhang 16
 [^28]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
 [^29]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
 [^30]: SR 817.022.17
-[^31]: Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007; ABl. L 347 vom 20.12.2013, S. 671, zuletzt geändert durch die Verordnung (EU) Nr. 2016/791 ABl. L 135 vom 24.5.2016, S. 1.
-[^32]: SR 916.140
-[^33]: Eingefügt durch Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
-[^34]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^31]: Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. L 347 vom 20.12.2013, S. 671; zuletzt geändert durch Verordnung (EU) 2024/1143, ABl. L 2024/1143, 23.4.2024.
+[^32]: Fassung gemäss Ziff. I der V des EDI vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 370).
+[^33]: Fassung gemäss Ziff. I der V des EDI vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 370).
+[^34]: SR 916.140
 [^35]: Eingefügt durch Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
-[^36]: SR 916.140
-[^37]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^38]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^36]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^37]: Eingefügt durch Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
+[^38]: SR 916.140
 [^39]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
 [^40]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
-[^41]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
-[^42]: Aufgehoben durch Ziff. I der V des EDI vom 3. Jan. 2019, mit Wirkung seit 1. Febr. 2019 (AS 2019 331).
-[^43]: Aufgehoben durch Ziff. I der V des EDI vom 3. Jan. 2019, mit Wirkung seit 1. Febr. 2019 (AS 2019 331).
-[^44]: Fassung gemäss Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
-[^45]: SR 817.022.16
+[^41]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^42]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^43]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^44]: Aufgehoben durch Ziff. I der V des EDI vom 3. Jan. 2019, mit Wirkung seit 1. Febr. 2019 (AS 2019 331).
+[^45]: Aufgehoben durch Ziff. I der V des EDI vom 3. Jan. 2019, mit Wirkung seit 1. Febr. 2019 (AS 2019 331).
 [^46]: Fassung gemäss Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
-[^47]: SR 916.140
-[^48]: Aufgehoben durch Ziff. I der V des EDI vom 8. Dez. 2023, mit Wirkung seit 1. Febr. 2024 (AS 2024 6).
-[^49]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
-[^50]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^51]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
-[^52]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
-[^53]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
-[^54]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^55]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
-[^56]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^57]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^47]: SR 817.022.16
+[^48]: Siehe Fussnote zu Art. 61 Abs. 3.
+[^49]: Eingefügt durch Ziff. I der V des EDI vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 370).
+[^50]: Fassung gemäss Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 331).
+[^51]: SR 916.140
+[^52]: Siehe Fussnote zu Art. 61 Abs. 3.
+[^53]: Eingefügt durch Ziff. I der V des EDI vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 370).
+[^54]: Aufgehoben durch Ziff. I der V des EDI vom 28. Mai 2025, mit Wirkung seit 1. Juli 2025 (AS 2025 370).
+[^55]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^56]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^57]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
 [^58]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
-[^59]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
-[^60]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
-[^61]: SR 910.12
-[^62]: SR 817.022.16
-[^63]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
-[^64]: [AS 2005 5929; 2013 4915]
-[^65]: [AS 2013 4977]
-[^66]: [AS 2005 6135; 2006 4975; 2008 1021; 2009 2023; 2013 5017]
-[^67]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020 (AS 2020 2299). Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
-[^68]: Verordnung (EG) Nr. 1935/2004 des Europäischen Parlaments und des Rates vom 27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG, ABl. L 338 vom 13.11.2004, S. 4; zuletzt geändert durch die Verordnung (EU) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
-[^69]: In der AS nicht veröffentlicht. Diese Liste kann beim BLV, Schwarzenburgstrasse 155, 3003 Bern oder unter folgender Internetadresse eingesehen werden: www.blv.admin.ch > Lebensmittel- und-Ernährung > Rechts- und Vollzugsgrundlagen > Gesetzgebung.
-[^70]: Delegierte Verordnung (EU) 2019/934 der Kommission vom 12. März 2019 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anbauflächen, auf denen der Alkoholgehalt der Weine erhöht werden darf, der zugelassenen önologischen Verfahren und der Einschränkungen für die Erzeugung und Haltbarmachung von Weinbauerzeugnissen, des Mindestalkoholgehalts von Nebenerzeugnissen und deren Beseitigung sowie der Veröffentlichung von OIV-Dossiers; ABl. L 149 vom 7.6.2019, S. 1.
-[^71]: Siehe Fussnote zu Art. 61 Abs. 3.
-[^72]: Der Alkoholgehalt von Mistrà muss mindestens 40,0 Volumenprozent und darf höchstens 47,0 Volumenprozent betragen.
+[^59]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^60]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^61]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^62]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^63]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2299).
+[^64]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^65]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2299).
+[^66]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^67]: SR 910.12
+[^68]: SR 817.022.16
+[^69]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^70]: [AS 2005 5929; 2013 4915]
+[^71]: [AS 2013 4977]
+[^72]: [AS 2005 6135; 2006 4975; 2008 1021; 2009 2023; 2013 5017]
+[^73]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020 (AS 2020 2299). Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^74]: Eingefügt durch Ziff. I der V des EDI vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 370).
+[^75]: Verordnung (EG) Nr. 1935/2004 des Europäischen Parlaments und des Rates vom 27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG, ABl. L 338 vom 13.11.2004, S. 4; zuletzt geändert durch die Verordnung (EU) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+[^76]: Delegierte Verordnung (EU) 2019/934 der Kommission vom 12. März 2019 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anbauflächen, auf denen der Alkoholgehalt der Weine erhöht werden darf, der zugelassenen önologischen Verfahren und der Einschränkungen für die Erzeugung und Haltbarmachung von Weinbauerzeugnissen, des Mindestalkoholgehalts von Nebenerzeugnissen und deren Beseitigung sowie der Veröffentlichung von OIV-Dossiers, ABl. L 149 vom 7.6.2019, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2022/68, ABl. L 12 vom 19.1.2022, S. 1.
+[^77]: Siehe Fussnote zu Art. 61 Abs. 3.
+[^78]: Der Alkoholgehalt von Mistrà muss mindestens 40,0 Volumenprozent und darf höchstens 47,0 Volumenprozent betragen.
