@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/172"
 title: "Ordinanza del 16 marzo 2022 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2022-172-20250601-it-xml.xml"
+version: "2025-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20250702/it/xml/fedlex-data-admin-ch-eli-cc-2022-172-20250702-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei <br>confronti della Bielorussia
 
-del 16 marzo 2022 (Stato 1° giugno 2025)
+del 16 marzo 2022 (Stato 2 luglio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -575,23 +575,25 @@ A persone e organismi che prestano a titolo professionale servizi di portafoglio
 - b. a persone fisiche residenti in Bielorussia;
 - c. a persone giuridiche, imprese od organizzazioni stabilite in Bielorussia.[^67]
 
-<sup>2</sup> I divieti di cui ai capoversi 1–1<sup>ter</sup>non si applicano ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE e ai cittadini del Regno Unito nonché alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera, in uno Stato membro dello SEE o nel Regno Unito.[^68]
+<sup>1ter</sup> A cittadini bielorussi o persone fisiche residenti in Bielorussia è vietato acquisire, direttamente o indirettamente, la proprietà o il controllo di una persona giuridica, un’organizzazione o un organismo costituito o registrato secondo il diritto svizzero o secondo il diritto di uno Stato membro dello SEE che fornisce servizi di cui al capoverso 1<sup>bis</sup> oppure assumere una carica nei loro organi direttivi.[^68]
+
+<sup>2</sup> I divieti di cui ai capoversi 1–1<sup>ter</sup>non si applicano ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE e ai cittadini del Regno Unito nonché alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera, in uno Stato membro dello SEE o nel Regno Unito.[^69]
 
 <sup>3</sup>
 
-D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 1<sup>bis</sup> se il deposito o la fornitura del servizio di portafoglio, conti o custodia di valori patrimoniali basati su criptovalute sono necessari per:[^69]
+D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 1<sup>bis</sup> se il deposito o la fornitura del servizio di portafoglio, conti o custodia di valori patrimoniali basati su criptovalute sono necessari per:[^70]
 
 - a. prevenire casi di rigore;
 - b. scopi umanitari o scopi di evacuazione;
 - c. attività della società civile che promuovono direttamente la democrazia, i diritti umani o lo Stato di diritto in Bielorussia;
 - d. adempiere gli scopi ufficiali di rappresentanze diplomatiche o consolari o di organizzazioni internazionali;
 - e. tutelare gli interessi svizzeri;
-- f.[^70] il pagamento di diritti o di spese connessi alla normale gestione o alla custodia degli averi o delle risorse economiche congelati; oppure
-- g.[^71] gli scambi transfrontalieri non vietati di beni e servizi tra la Svizzera e la Bielorussia, tra la Svizzera e lo SEE o tra lo SEE e la Bielorussia.
+- f.[^71] il pagamento di diritti o di spese connessi alla normale gestione o alla custodia degli averi o delle risorse economiche congelati; oppure
+- g.[^72] gli scambi transfrontalieri non vietati di beni e servizi tra la Svizzera e la Bielorussia, tra la Svizzera e lo SEE o tra lo SEE e la Bielorussia.
 
 ###### Art. 19 Dichiarazione obbligatoria relativa ai depositi esistenti
 
-<sup>1</sup> Le banche o le persone autorizzate secondo l’articolo 1*b* della Legge sulle banche<sup></sup>[^72] forniscono alla SECO, entro il 3 giugno 2022, un elenco dei depositi superiori a 100 000 franchi detenuti da cittadini bielorussi o persone fisiche residenti in Bielorussia o da banche, imprese o organizzazioni stabilite in Bielorussia.
+<sup>1</sup> Le banche o le persone autorizzate secondo l’articolo 1*b* della Legge sulle banche<sup></sup>[^73] forniscono alla SECO, entro il 3 giugno 2022, un elenco dei depositi superiori a 100 000 franchi detenuti da cittadini bielorussi o persone fisiche residenti in Bielorussia o da banche, imprese o organizzazioni stabilite in Bielorussia.
 
 <sup>2</sup> Esse forniscono aggiornamenti sugli importi di tali depositi ogni 12 mesi.
 
@@ -603,7 +605,7 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 
 ###### Art. 21 Vendita di valori mobiliari
 
-<sup>1</sup> È vietato vendere valori mobiliari denominati in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE emessi dopo il 12 aprile 2022, o quote di investimenti collettivi di capitale che offrono esposizioni verso tali valori, a qualsiasi cittadino bielorusso o persona fisica residente in Bielorussia, o a qualsiasi banca, impresa od organizzazione stabilita in Bielorussia.[^73]
+<sup>1</sup> È vietato vendere valori mobiliari denominati in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE emessi dopo il 12 aprile 2022, o quote di investimenti collettivi di capitale che offrono esposizioni verso tali valori, a qualsiasi cittadino bielorusso o persona fisica residente in Bielorussia, o a qualsiasi banca, impresa od organizzazione stabilita in Bielorussia.[^74]
 
 <sup>2</sup> Questo divieto non si applica ai cittadini svizzeri, ai cittadini di uno Stato membro dell’UE o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera o in uno Stato membro dell’UE.
 
@@ -613,13 +615,13 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 
 <sup>2</sup> D’intesa con il DFAE e il DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 1 se ciò è strettamente necessario per assicurare la stabilità finanziaria della Svizzera.
 
-###### Art. 23[^74] Divieto di fornire servizi specializzati di messaggistica finanziaria
+###### Art. 23[^75] Divieto di fornire servizi specializzati di messaggistica finanziaria
 
 È vietato fornire servizi specializzati di messaggistica finanziaria, utilizzati per scambiare dati finanziari, alle banche, imprese o organizzazioni di cui all’allegato 15 o a qualsiasi banca, impresa o organizzazione con sede in Bielorussia e controllata per oltre il 50 per cento da banche, imprese o organizzazioni di cui all’allegato 15.
 
 ###### Art. 24 Banconote
 
-<sup>1</sup> È vietato vendere, fornire, trasferire o esportare banconote denominate in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE a qualsiasi persona fisica o giuridica, organizzazione o impresa in Bielorussia, compresi il governo e la Banca nazionale della Repubblica di Bielorussia, o per un uso nella Bielorussia.[^75]
+<sup>1</sup> È vietato vendere, fornire, trasferire o esportare banconote denominate in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE a qualsiasi persona fisica o giuridica, organizzazione o impresa in Bielorussia, compresi il governo e la Banca nazionale della Repubblica di Bielorussia, o per un uso nella Bielorussia.[^76]
 
 <sup>2</sup>
 
@@ -627,9 +629,9 @@ Il divieto di cui al capoverso 1 non si applica alla vendita, alla fornitura, al
 
 - a. a uso personale da parte di persone fisiche che si recano in Bielorussia;
 - b. all’esercizio di attività ufficiali di rappresentanze diplomatiche o consolari o di organizzazioni internazionali in Bielorussia; oppure
-- c. alle attività della società civile e dei media che promuovono direttamente la democrazia, i diritti umani o lo Stato di diritto in Bielorussia e che ricevono finanziamenti pubblici dalla Svizzera, da uno Stato membro dello SEE o da un partner.[^76]
+- c. alle attività della società civile e dei media che promuovono direttamente la democrazia, i diritti umani o lo Stato di diritto in Bielorussia e che ricevono finanziamenti pubblici dalla Svizzera, da uno Stato membro dello SEE o da un partner.[^77]
 
-###### Art. 24a[^77] Divieti relativi a imprese operanti nel settore dell’energia in Bielorussia
+###### Art. 24a[^78] Divieti relativi a imprese operanti nel settore dell’energia in Bielorussia
 
 <sup>1</sup>
 
@@ -647,11 +649,11 @@ D’intesa con i servizi competenti del DFAE, del Dipartimento federale dell’a
 - a. sono necessarie per garantire l’approvvigionamento energetico della Svizzera o di uno Stato membro dello SEE in caso di grave penuria imminente o esistente e per trasportare petrolio e gas naturale, compresi i prodotti derivanti dalla raffinazione del petrolio, dalla Bielorussia, o attraverso la Bielorussia, in Svizzera o negli Stati membri dello SEE; oppure
 - b. riguardano esclusivamente una persona giuridica, un’impresa o un’organizzazione operante nel settore dell’energia in Bielorussia posseduta da un’impresa o un’organizzazione costituita o registrata secondo il diritto svizzero o il diritto di uno Stato membro dello SEE.
 
-###### Art. 24b[^78] Divieti concernenti servizi e software
+###### Art. 24b[^79] Divieti concernenti servizi e software
 
 <sup>1</sup> È vietata la fornitura diretta e indiretta di servizi nei settori della revisione contabile, comprese la revisione legale dei conti, la contabilità e la consulenza fiscale, nonché di consulenze aziendali e in materia di pubbliche relazioni alla Repubblica di Bielorussia, al suo governo, agli enti pubblici, alle imprese e alle agenzie, o a persone, organizzazioni o organismi che agiscono per conto o sotto la direzione della Repubblica di Bielorussia, del suo governo, dei suoi enti pubblici, imprese o agenzie.
 
-<sup>2</sup> È vietata la fornitura diretta e indiretta di servizi di costruzione, architettura e ingegneria, consulenza giuridica e informatica alla Repubblica di Bielorussia, al suo governo, agli enti pubblici, alle imprese e agenzie, o a persone, organizzazioni o organismi che agiscono in nome o sotto la direzione della Repubblica di Bielorussia, del suo governo, dei suoi enti pubblici, imprese o agenzie.[^79]
+<sup>2</sup> È vietata la fornitura diretta e indiretta di servizi di costruzione, architettura e ingegneria, consulenza giuridica e informatica alla Repubblica di Bielorussia, al suo governo, agli enti pubblici, alle imprese e agenzie, o a persone, organizzazioni o organismi che agiscono in nome o sotto la direzione della Repubblica di Bielorussia, del suo governo, dei suoi enti pubblici, imprese o agenzie.[^80]
 
 <sup>3</sup> È vietata la fornitura diretta e indiretta di servizi di ricerca di mercato e sondaggi di opinione, servizi tecnici di prova e analisi nonché servizi pubblicitari alla Repubblica di Bielorussia, al suo governo, ai suoi enti pubblici, imprese e agenzie, o a persone, organizzazioni o organismi che agiscono in nome o sotto la direzione della Repubblica di Bielorussia, del suo governo, dei suoi enti pubblici, imprese o agenzie.
 
@@ -659,7 +661,7 @@ D’intesa con i servizi competenti del DFAE, del Dipartimento federale dell’a
 
 <sup>5</sup> È vietata la fornitura di servizi di ogni genere, compresi i servizi finanziari, l’intermediazione e l’assistenza tecnica, così come la messa a disposizione di mezzi finanziari, in relazione con i servizi o i software di cui ai capoversi 1–4 o in relazione con la vendita, l’esportazione, il transito, il trasporto o la messa a disposizione di tali servizi o software a destinazione della Bielorussia o per un uso in Bielorussia.
 
-<sup>5bis</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai software di cui al capoverso 4 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali software alla Repubblica di Bielorussia, al suo governo, agli enti pubblici, alle imprese e alle agenzie, o a persone, organizzazioni o organismi che agiscono per conto o sotto la direzione della Repubblica di Bielorussia, del suo governo, dei suoi enti pubblici, imprese o agenzie.[^80]
+<sup>5bis</sup> È vietato vendere, dare in licenza o altrimenti trasferire, direttamente o indirettamente, diritti di proprietà intellettuale o segreti commerciali, così come riconoscere diritti di accesso o di riutilizzo di materiale o informazioni che sono tutelati da diritti di proprietà intellettuale o che costituiscono segreti commerciali in relazione ai software di cui al capoverso 4 o alla fornitura, alla fabbricazione, alla manutenzione e all’uso di tali software alla Repubblica di Bielorussia, al suo governo, agli enti pubblici, alle imprese e alle agenzie, o a persone, organizzazioni o organismi che agiscono per conto o sotto la direzione della Repubblica di Bielorussia, del suo governo, dei suoi enti pubblici, imprese o agenzie.[^81]
 
 <sup>6</sup>
 
@@ -698,7 +700,7 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
   la fornitura di servizi da parte di operatori di telecomunicazioni in Svizzera o in uno Stato membro dello SEE necessari per:
   - 1. il funzionamento, la manutenzione e la sicurezza, compresa la cibersicurezza, dei servizi di comunicazione elettronica in Bielorussia, in Ucraina, in Svizzera o in uno Stato membro dello SEE, tra la Bielorussia o l’Ucraina e la Svizzera o uno Stato membro dello SEE, o
   - 2. i servizi dei centri di dati in Svizzera o in uno Stato membro dello SEE;
-- i.[^81] la costruzione in corso di infrastrutture di altezza fino a 25 metri necessarie alla fornitura e distribuzione civile di energia a strutture educative e sanitarie.
+- i.[^82] la costruzione in corso di infrastrutture di altezza fino a 25 metri necessarie alla fornitura e distribuzione civile di energia a strutture educative e sanitarie.
 
 <sup>10</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2 per i servizi necessari per l’istituzione, la certificazione o la valutazione di un sistema secondo l’articolo 12 capoverso 5.
 
@@ -709,7 +711,7 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui al capoverso 2 se:
 
 - a. si tratta di servizi di consulenza giuridica necessari per la continuazione di iniziative esistenti a sostegno delle vittime di catastrofi naturali o nucleari o di incidenti chimici oppure nel contesto di procedure di adozione internazionale;
-- b. i servizi sono necessari per le attività delle rappresentanze diplomatiche o consolari della Bielorussia in Svizzera o in uno Stato membro dello SEE.[^82]
+- b. i servizi sono necessari per le attività delle rappresentanze diplomatiche o consolari della Bielorussia in Svizzera o in uno Stato membro dello SEE.[^83]
 
 <sup>13</sup> Le persone giuridiche, le imprese o le organizzazioni devono notificare alla SECO i servizi o i software che forniscono o mettono a disposizione secondo il capoverso 6 lettera a entro il 31 luglio 2025 e successivamente ogni semestre.
 
@@ -737,7 +739,7 @@ La Segreteria di Stato della migrazione (SEM) può concedere deroghe:
 
 <sup>3</sup> D’intesa con i servizi competenti della SECO e del DFAE, l’Ufficio federale dell’aviazione civile (UFAC) può autorizzare deroghe al divieto di cui al capoverso 1 per scopi umanitari o per tutelare interessi svizzeri.
 
-###### Art. 27 Divieto di soddisfare determinati crediti[^83]
+###### Art. 27 Divieto di soddisfare determinati crediti[^84]
 
 È vietato soddisfare crediti delle seguenti istituzioni, persone, imprese e organizzazioni se sono riconducibili a un contratto o a un’attività la cui esecuzione viene impedita o pregiudicata direttamente o indirettamente da misure previste dalla presente ordinanza:
 
@@ -746,13 +748,13 @@ La Segreteria di Stato della migrazione (SEM) può concedere deroghe:
 - c. le persone fisiche, imprese e organizzazioni di cui all’allegato 13;
 - d. le persone fisiche, imprese e organizzazioni che agiscono su incarico o in favore delle persone, imprese e organizzazioni di cui alle lettere a–c.
 
-# Sezione 4a:[^84] Deroghe per disinvestire dalla Bielorussia
+# Sezione 4a:[^85] Deroghe per disinvestire dalla Bielorussia
 
 ###### Art. 27a Deroghe ai divieti riguardanti l’importazione, la vendita, la fornitura, il transito e il trasporto di beni
 
 <sup>1</sup>
 
-La SECO può autorizzare fino al 31 marzo 2025 deroghe ai divieti di cui agli articoli 4, 5, 6, 10, 10*a*, 10*b*, 10*c*, 10*d* e 10*e* per la vendita, la fornitura, il transito o il trasporto dei beni e delle tecnologie elencati nei corrispondenti allegati 3, 4, 6, 16, 17, 18, 19 e 21 e dei beni di cui all’allegato 2 OBDI[^85], a condizione che:
+La SECO può autorizzare fino al 31 marzo 2025 deroghe ai divieti di cui agli articoli 4, 5, 6, 10, 10*a*, 10*b*, 10*c*, 10*d* e 10*e* per la vendita, la fornitura, il transito o il trasporto dei beni e delle tecnologie elencati nei corrispondenti allegati 3, 4, 6, 16, 17, 18, 19 e 21 e dei beni di cui all’allegato 2 OBDI[^86], a condizione che:
 
 - a. tali attività siano strettamente necessarie per disinvestire dalla Bielorussia o per liquidare attività commerciali in Bielorussia;
 - b.
@@ -789,9 +791,9 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 
 <sup>2</sup> La SECO rifiuta la domanda di deroga di cui al capoverso 1 se ha motivi sufficienti per ritenere che i servizi possano essere destinati, direttamente o indirettamente, al Governo della Bielorussia, a utenti finali militari o a un uso finale militare in Bielorussia.
 
-# Sezione 4b:[^86] Risarcimento e protezione per persone e organizzazioni svizzere
+# Sezione 4b:[^87] Risarcimento e protezione per persone e organizzazioni svizzere
 
-###### Art. 27c[^87]
+###### Art. 27c[^88]
 
 <sup>1</sup>
 
@@ -832,9 +834,9 @@ I cittadini svizzeri, le persone fisiche residenti in Svizzera e le persone giur
 
 <sup>5</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
-###### Art. 29a[^88] Disposizioni per il vincolo dei beni a un regime doganale
+###### Art. 29a[^89] Disposizioni per il vincolo dei beni a un regime doganale
 
-<sup>1</sup> I beni che si trovano fisicamente in Svizzera e che sono stati presentati secondo l’articolo 24 della legge del 18 marzo 2005[^89] sulle dogane (LD) prima che entrasse in vigore un divieto d’importazione possono essere vincolati da parte dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) a un regime doganale secondo gli articoli 47 e 48 LD.
+<sup>1</sup> I beni che si trovano fisicamente in Svizzera e che sono stati presentati secondo l’articolo 24 della legge del 18 marzo 2005[^90] sulle dogane (LD) prima che entrasse in vigore un divieto d’importazione possono essere vincolati da parte dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) a un regime doganale secondo gli articoli 47 e 48 LD.
 
 <sup>2</sup> Sono consentite tutte le fasi procedurali necessarie per il vincolo a un regime doganale dei beni di cui al capoverso 1.
 
@@ -844,42 +846,42 @@ I cittadini svizzeri, le persone fisiche residenti in Svizzera e le persone giur
 
 ###### Art. 30 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’11 agosto 2021[^90] che istituisce provvedimenti nei confronti della Bielorussia è abrogata.
+L’ordinanza dell’11 agosto 2021[^91] che istituisce provvedimenti nei confronti della Bielorussia è abrogata.
 
 ###### Art. 31 Disposizioni transitorie
 
-<sup>1 e <sup>2</sup></sup> ...[^91]
+<sup>1 e <sup>2</sup></sup> ...[^92]
 
 <sup>3</sup> In deroga ai divieti di cui agli articoli 4 capoversi 1 e 2 e 5 capoversi 1 e 2, la SECO autorizza le domande presentate entro il 15 maggio 2022 per attività destinate a fini civili e a destinatari finali civili basate su contratti conclusi prima del 17 marzo 2022. Gli articoli 8 e 9 sulla procedura sono applicabili per analogia.
 
-<sup>4 a <sup>6</sup></sup> ...[^92]
+<sup>4 a <sup>6</sup></sup> ...[^93]
 
 <sup>7</sup>
 
 La SECO può autorizzare deroghe ai divieti di cui all’articolo 10*a* capoversi 1, 4 e 5 per l’adempimento di un contratto di leasing finanziario di aeromobili concluso prima del 31 agosto 2023, a condizione che:
 
 - a. ciò sia necessario per garantire il pagamento dei canoni del leasing a una persona giuridica, un’impresa o un’organizzazione registrata o costituita secondo il diritto svizzero o secondo il diritto di uno Stato membro dello SEE cui non si applica nessuno dei provvedimenti di cui alla presente ordinanza; e
-- b. nessuna risorsa economica venga messa a disposizione della controparte bielorussa, a eccezione del trasferimento di proprietà dell’aeromobile dopo il rimborso integrale del leasing finanziario.[^93]
+- b. nessuna risorsa economica venga messa a disposizione della controparte bielorussa, a eccezione del trasferimento di proprietà dell’aeromobile dopo il rimborso integrale del leasing finanziario.[^94]
 
-<sup>8</sup> ...[^94]
+<sup>8</sup> ...[^95]
 
-<sup>9</sup> L’articolo 10*d* capoversi 1, 3 e 4 non si applica agli affari relativi ai beni della voce di tariffa doganale 2602 concordati in via contrattuale prima del 31 ottobre 2024 ed eseguiti entro il 2 dicembre 2025.[^95]
+<sup>9</sup> L’articolo 10*d* capoversi 1, 3 e 4 non si applica agli affari relativi ai beni della voce di tariffa doganale 2602 concordati in via contrattuale prima del 31 ottobre 2024 ed eseguiti entro il 2 dicembre 2025.[^96]
 
-<sup>10</sup> L’articolo 10*d* capoversi 1, 3 e 4 non si applica agli affari relativi ai beni della voce di tariffa doganale 8708 99 concordati in via contrattuale prima del 31 ottobre 2024 ed eseguiti entro il 2 maggio 2025.[^96]
+<sup>10</sup> L’articolo 10*d* capoversi 1, 3 e 4 non si applica agli affari relativi ai beni della voce di tariffa doganale 8708 99 concordati in via contrattuale prima del 31 ottobre 2024 ed eseguiti entro il 2 maggio 2025.[^97]
 
-<sup>11</sup> ...[^97]
+<sup>11</sup> ...[^98]
 
-<sup>12</sup> L’articolo 10*f* capoversi 1 e 2 non si applica agli affari in relazione con i beni della voce di tariffa doganale 7601 concordati in via contrattuale prima del 1° giugno 2025 ed eseguiti entro il 2 settembre 2025.[^98]
+<sup>12</sup> L’articolo 10*f* capoversi 1 e 2 non si applica agli affari in relazione con i beni della voce di tariffa doganale 7601 concordati in via contrattuale prima del 1° giugno 2025 ed eseguiti entro il 2 settembre 2025.[^99]
 
-<sup>13</sup> L’articolo 11*a* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 1° luglio 2024 ed eseguiti entro la loro data di scadenza.[^99]
+<sup>13</sup> L’articolo 11*a* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 1° luglio 2024 ed eseguiti entro la loro data di scadenza.[^100]
 
-<sup>14</sup> ...[^100]
+<sup>14</sup> ...[^101]
 
-<sup>15</sup> L’articolo 10*c*<sup>bis</sup> capoverso 1 non si applica agli affari concordati prima del 1° giugno 2025 ed eseguiti entro il 2 settembre 2025.[^101]
+<sup>15</sup> L’articolo 10*c*<sup>bis</sup> capoverso 1 non si applica agli affari concordati prima del 1° giugno 2025 ed eseguiti entro il 2 settembre 2025.[^102]
 
 ###### Art. 32 Pubblicazione
 
-I contenuti degli allegati 3, 5, 13, 14 e 15 non sono pubblicati né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS); possono essere richiesti alla SECO[^102].
+I contenuti degli allegati 3, 5, 13, 14 e 15 non sono pubblicati né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS); possono essere richiesti alla SECO[^103].
 
 ###### Art. 33 Entrata in vigore
 
@@ -898,7 +900,7 @@ Allegato 1
 
 # Beni che potrebbero essere utilizzati per la repressione interna
 
-- 1 Bombe e granate non menzionate né nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^103] sul materiale bellico (OMB) né nell’allegato 3 OBDI[^104];
+- 1 Bombe e granate non menzionate né nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^104] sul materiale bellico (OMB) né nell’allegato 3 OBDI[^105];
 - 2 Traguardi di puntamento di tutti i tipi non menzionati né nell’allegato 1 OMB né negli allegati 3 e 5 OBDI.
 - 3
   I seguenti veicoli o componenti, fatta eccezione per quelli appositamente progettati per la lotta antincendio:
@@ -985,7 +987,7 @@ Allegato 3
 
 (art. 5 cpv. 1, 1<sup>bis</sup> e 3, nonché 27*a* cpv. 1)
 
-# Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza[^105]
+# Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza[^106]
 
 Allegato 4
 
@@ -1101,7 +1103,7 @@ Allegato 5
 
 (art. 7 cpv. 3)
 
-# Persone fisiche, imprese e organizzazioni a cui è stata negata l’autorizzazione di deroghe secondo l’articolo 7 capoverso 2[^106]
+# Persone fisiche, imprese e organizzazioni a cui è stata negata l’autorizzazione di deroghe secondo l’articolo 7 capoverso 2[^107]
 
 Allegato 6
 
@@ -1205,7 +1207,7 @@ Allegato 11a
 
 (art. 11*a* cpv. 1)
 
-# Beni ad alta priorità[^107]
+# Beni ad alta priorità[^108]
 
 Allegato 12
 
@@ -1221,19 +1223,19 @@ Allegato 13
 
 (art. 12 cpv. 1 lett. a e cpv. 5, 25 cpv. 1 e 27 lett. c)
 
-# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^108]
+# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^109]
 
 Allegato 14
 
 (art. 16 cpv. 1 lett. b)
 
-# Banche e altre imprese e organizzazioni soggette a restrizioni sui mercati monetari e finanziari[^109]
+# Banche e altre imprese e organizzazioni soggette a restrizioni sui mercati monetari e finanziari[^110]
 
 Allegato 15
 
 (art. 23)
 
-# Banche e altre imprese e organizzazioni soggette al divieto di fornire servizi specializzati di messaggistica per il traffico dei pagamenti[^110]
+# Banche e altre imprese e organizzazioni soggette al divieto di fornire servizi specializzati di messaggistica per il traffico dei pagamenti[^111]
 
 Allegato 16
 
@@ -1298,7 +1300,7 @@ Allegato 19
 
 (art. 10*d* cpv. 1 e 27*a*cpv. 1)
 
-# Beni per il rafforzamento dell’industria[^111]
+# Beni per il rafforzamento dell’industria[^112]
 
 Allegato 20
 
@@ -1851,47 +1853,48 @@ Software di progettazione e fabbricazione utilizzati nei settori dell’architet
 [^65]: In vigore dal 12 apr. 2022 (art. 33 cpv. 2 lett. a).
 [^66]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
 [^67]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
-[^68]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
+[^68]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 2 lug. 2025 (RU 2025 316).
 [^69]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
-[^70]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
+[^70]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
 [^71]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
-[^72]: RS 952.0
-[^73]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 259).
-[^74]: In vigore dal 27 mar. 2022 (art. 33 cpv. 2 lett. b).
-[^75]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 259).
-[^76]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
-[^77]: Introdotto dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
-[^78]: Introdotto dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024, cpv. 13 e 14 in vigore dal 3 gen. 2025 (RU 2024 598).
-[^79]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
-[^80]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
-[^81]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
-[^82]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
-[^83]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
-[^84]: Introdotta dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
-[^85]: RS 946.202.1
-[^86]: Introdotta dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
-[^87]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
-[^88]: Introdotto dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
-[^89]: RS 631.0
-[^90]: [RU 2021 481, 585, 888]
-[^91]: Abrogati dalla cifra I dell’O del 14 mag. 2025, con effetto dal 1° giu. 2025 (RU 2025 316).
-[^92]: Introdotti dalla cifra I dell’O del 30 ago. 2023 (RU 2023 475). Abrogati dalla cifra I dell’O del 14 mag. 2025, con effetto dal 1° giu. 2025 (RU 2025 316).
-[^93]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 30 ago. 2023 alle ore 18.00 (RU 2023 475).
-[^94]: Introdotto dalla cifra I dell’O del 30 ott. 2024 (RU 2024 598). Abrogato dalla cifra I dell’O del 14 mag. 2025, con effetto dal 1° giu. 2025 (RU 2025 316).
-[^95]: Introdotto dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
+[^72]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
+[^73]: RS 952.0
+[^74]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 259).
+[^75]: In vigore dal 27 mar. 2022 (art. 33 cpv. 2 lett. b).
+[^76]: Nuovo testo giusta la cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 259).
+[^77]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
+[^78]: Introdotto dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
+[^79]: Introdotto dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024, cpv. 13 e 14 in vigore dal 3 gen. 2025 (RU 2024 598).
+[^80]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
+[^81]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
+[^82]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
+[^83]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
+[^84]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
+[^85]: Introdotta dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
+[^86]: RS 946.202.1
+[^87]: Introdotta dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
+[^88]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
+[^89]: Introdotto dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
+[^90]: RS 631.0
+[^91]: [RU 2021 481, 585, 888]
+[^92]: Abrogati dalla cifra I dell’O del 14 mag. 2025, con effetto dal 1° giu. 2025 (RU 2025 316).
+[^93]: Introdotti dalla cifra I dell’O del 30 ago. 2023 (RU 2023 475). Abrogati dalla cifra I dell’O del 14 mag. 2025, con effetto dal 1° giu. 2025 (RU 2025 316).
+[^94]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 30 ago. 2023 alle ore 18.00 (RU 2023 475).
+[^95]: Introdotto dalla cifra I dell’O del 30 ott. 2024 (RU 2024 598). Abrogato dalla cifra I dell’O del 14 mag. 2025, con effetto dal 1° giu. 2025 (RU 2025 316).
 [^96]: Introdotto dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
-[^97]: Introdotto dalla cifra I dell’O del 30 ott. 2024 (RU 2024 598). Abrogato dalla cifra I dell’O del 14 mag. 2025, con effetto dal 1° giu. 2025 (RU 2025 316).
-[^98]: Introdotto dalla cifra I dell’O del 30 ott. 2024 (RU 2024 598). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
-[^99]: Introdotto dalla cifra I dell’O del 30 ott. 2024 (RU 2024 598). Abrogato dalla cifra I dell’O del 14 mag. 2025, con effetto dal 1° giu. 2025 (RU 2025 316).
-[^100]: Introdotto dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598). Abrogato dalla cifra I dell’O del 14 mag. 2025, con effetto dal 1° giu. 2025 (RU 2025 316).
-[^101]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
-[^102]: Pubblicazione mediante rimando secondo l’art. 5 cpv. 1 della legge del 18 giugno 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^103]: RS 514.511
-[^104]: RS 946.202.1
-[^105]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/316 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^106]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
-[^107]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/cc/2022/172/20250601 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^108]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/240 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^109]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+[^97]: Introdotto dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598).
+[^98]: Introdotto dalla cifra I dell’O del 30 ott. 2024 (RU 2024 598). Abrogato dalla cifra I dell’O del 14 mag. 2025, con effetto dal 1° giu. 2025 (RU 2025 316).
+[^99]: Introdotto dalla cifra I dell’O del 30 ott. 2024 (RU 2024 598). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
+[^100]: Introdotto dalla cifra I dell’O del 30 ott. 2024 (RU 2024 598). Abrogato dalla cifra I dell’O del 14 mag. 2025, con effetto dal 1° giu. 2025 (RU 2025 316).
+[^101]: Introdotto dalla cifra I dell’O del 30 ott. 2024, in vigore dal 31 ott. 2024 (RU 2024 598). Abrogato dalla cifra I dell’O del 14 mag. 2025, con effetto dal 1° giu. 2025 (RU 2025 316).
+[^102]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 1° giu. 2025 (RU 2025 316).
+[^103]: Pubblicazione mediante rimando secondo l’art. 5 cpv. 1 della legge del 18 giugno 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^104]: RS 514.511
+[^105]: RS 946.202.1
+[^106]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/316 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^107]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+[^108]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/cc/2022/172/20250601 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^109]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/240 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^110]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
-[^111]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/316 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^111]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+[^112]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/316 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
