@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2025-03-19"
-source: "https://www.lexfind.ch/tolv/251523/fr"
+version: "2025-07-02"
+source: "https://www.lexfind.ch/tolv/256412/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 19.03.2025 (Actuelle)
-Document généré le : 25.03.2025
+Entrée en vigueur dès le 02.07.2025 jusqu'au 31.12.2025 (Actuelle)
+Document généré le : 02.12.2025
 
 RÈGLEMENT
 fixant les émoluments en matière administrative
@@ -1386,7 +1386,7 @@ thanatopracteur à titre provisoire Fr. 300.-
 
 thérapeute de la psychomotricité Fr. 500.-
 
-Autres autorisations 40, 43, 44
+Autres autorisations 40, 43, 44, 46
 
 1 Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
 
@@ -1407,6 +1407,7 @@ autorisation pour un professionnel de la santé de s'adjoindre un assistant Fr. 
 Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
 Modifié par le règlement du 06.07.2022 entré en vigueur le 01.05.2022
 44 Modifié par le règlement du 21.09.2022 entré en vigueur le 02.05.2022
+46 Modifié par le règlement du 02.07.2025 entré en vigueur le 02.07.2025
 40
 43
 
@@ -1427,8 +1428,8 @@ désireux de poursuivre leur activité professionnelle au-delà de 70 ans Fr. 20
 
 g.
 
-décision d'admission à pratiquer à charge de l'assurance obligatoire de soins pour les médecins Fr.
-450.-
+décision d'admission à pratiquer à charge de l'assurance obligatoire des soins pour les médecins Fr.
+600.-
 
 h.
 
