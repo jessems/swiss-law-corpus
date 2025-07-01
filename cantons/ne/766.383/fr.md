@@ -1,54 +1,62 @@
 ---
 jurisdiction: "NE"
 number: "766.383"
-title: "Arrêté réglant la navigation au large des Jeunes-Rives, territoire de la commune de Neuchâtel"
+title: "Arrêté réglant la navigation au large des Jeunes-Rives, sur territoire de la commune de Neuchâtel"
 lang: "fr"
-version: "1992-08-19"
-source: "https://www.lexfind.ch/tolv/224955/fr"
+version: "2025-07-02"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/766.383.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11678"
-format: "pdf"
+format: "portal-html"
 ---
 
-766.383
-19
-août
-1992
+2 juillet
 
-Arrêté
-réglant la navigation au large des Jeunes-Rives,
-territoire de la commune de Neuchâtel
+2025
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la navigation intérieure, du 3 octobre 19751);
-vu l'ordonnance fédérale sur la navigation dans les eaux suisses, du 8 novembre
-19782);
-vu la loi d'introduction de la législation fédérale en matière de navigation
-intérieure, du 14 octobre 19863);
-vu la requête du Conseil communal de la ville de Neuchâtel;
-sur la proposition du conseiller d'Etat, chef du département des Travaux publics,
-arrête:
+Arrêté réglant la navigation au large des Jeunes-Rives, sur territoire de la commune de Neuchâtel
 
-Article premier La navigation est interdite au large des Jeunes-Rives, au sudest du parc, territoire de la commune de Neuchâtel, sur une longueur d'environ
-100 mètres et à une distance d'environ 40 mètres de la rive.
-Art. 2 La zone frappée d'interdiction sera balisée par un cordon de bouées, de
-forme sphérique et de couleur jaune, conformément à l'article 37 de
-l'ordonnance sur la navigation dans les eaux suisses, du 8 novembre 1978.
-Art. 3 Les dispositions pénales de la loi fédérale sur la navigation intérieure,
-du 3 octobre 1975, sont applicables aux contrevenants.
-Art. 4
+[^1]
 
-1
+État au 2 juillet 2025
 
-Le présent arrêté entre immédiatement en vigueur.
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-2
+vu la loi fédérale sur la navigation intérieure, du 3 octobre 1975[^2] ;
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+vu l'ordonnance fédérale sur la navigation dans les eaux suisses, du 8 novembre 1978[^3] ;
 
-RLN XVI 491
-1) RS 747.201
-2) RS 747.201.1
-3) RSN 766.10
+vu la loi d'introduction de la législation fédérale en matière de navigation intérieure, du 14 octobre 1986[^4] ;
 
-1
+vu la requête du Conseil communal de la Ville de Neuchâtel ;
+
+sur la proposition du conseiller d'État, chef du Département du développement territorial et de l’environnement,
+
+arrête :
+
+###### Article premier
+
+La navigation est interdite au large du parc des Jeunes-Rives, sur territoire de la commune de Neuchâtel, depuis la jetée ouest de la crique naturelle à l’est jusqu’à la rampe d’accès à l’eau située au sud du restaurant à l’ouest, sur une longueur d’environ 400 mètres et à une distance d’environ 80 mètres de la rive.
+
+###### Art. 2
+
+La zone frappée d’interdiction sera balisée par un cordon de bouées, de forme sphérique et de couleur jaune, conformément à l’article 37 de l’ordonnance sur la navigation dans les eaux suisses, du 8 novembre 1978.
+
+###### Art. 3
+
+Un chenal d’accès à travers la zone interdite est signalé à la hauteur de la crique la plus à l’est de la plage principale. Celui-ci est délimité à gauche vu du large par des bouées rouges de forme cylindrique et à droite, par des bouées vertes de forme conique.
+
+###### Art. 4
+
+Les dispositions pénales de la loi fédérale sur la navigation intérieure, du 3 octobre 1975, sont applicables aux contrevenants.
+
+###### Art. 5
+
+<sup>1</sup> Le présent arrêté annule et remplace l’arrêté No 766.383 réglant la navigation au large des Jeunes-Rives, sur territoire de la commune de Neuchâtel, du 19 août 1992[^5], et entre immédiatement en vigueur.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2025 No 27
+[^2]: RS 747.201
+[^3]: RS 747.201.1
+[^4]: RSN 766.10
+[^5]: RLN XVI 491
