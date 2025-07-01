@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2025-03-19"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6ae20ee7-2c28-4f25-a09c-95be40b68000/html"
+version: "2025-07-02"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1adceda8-dbd4-440c-af63-43eac6b64ed3/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -385,7 +385,7 @@ arrête
 - d. autorisation pour un professionnel de la santé de se faire remplacer Fr. 100.-
 - e. autorisation de pratiquer la procréation médicalement assistée de Fr. 700.- à Fr. 900.-
 - f. prolongation ou renouvellement de l'autorisation de pratiquer pour des professionnels de la santé désireux de poursuivre leur activité professionnelle au-delà de 70 ans Fr. 200.-
-- g. décision d'admission à pratiquer à charge de l'assurance obligatoire de soins pour les médecins Fr. 450.-
+- g. décision d'admission à pratiquer à charge de l'assurance obligatoire des soins pour les médecins Fr. 600.-
   - 1. ...
   - 2. ...
 - h. décision d'admission à pratiquer à charge de l'assurance obligatoire de soins pour les autres professionnels de la santé Fr. 450.-
