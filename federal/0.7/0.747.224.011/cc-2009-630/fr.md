@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Convention du 9 septembre 1996 relative à la collecte, au dépôt et à la réception des déchets survenant en navigation rhénane et intérieure (avec annexes)"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20250101-fr-xml-2.xml"
+version: "2025-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20250703/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20250703-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>relative à la collecte, au dépôt et à la réception des déche
 
 Conclue à Strasbourg le 9 septembre 1996<br>Approuvée par l’Assemblée fédérale le 19 décembre 1997[^1]<br>Instrument de ratification déposé par la Suisse le 16 juillet 1998<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> novembre 2009
 
-(État le 1<sup>er</sup> janvier 2025)
+(État le 3 juillet 2025)
 
 La République fédérale d’Allemagne,<br>le Royaume de Belgique,<br>la République française,<br>le Grand Duché de Luxembourg,<br>le Royaume des Pays-Bas,<br>la Confédération suisse,
 
@@ -504,8 +504,8 @@ où:
 
 Aux fins de l’application de la présente partie les termes suivants signifient:
 
-- a) «transports exclusifs»: transports successifs au cours desquels la même cargaison ou une autre cargaison dont l’acheminement n’exige pas le nettoyage préalable des cales ou des citernes est transportée dans la cale ou la citerne du bâtiment, à condition que cela puisse être prouvé;
-- aa) «transports compatibles»: transports successifs au cours desquels la même cargaison ou une autre cargaison dont l’acheminement n’exige pas le lavage ou le dégazage préalable des cales ou des citernes est transportée dans la cale ou la citerne du bâtiment, à condition que cela puisse être prouvé;
+- a) «transports exclusifs»: transports successifs au cours desquels la même cargaison dont l’acheminement n’exige pas le nettoyage ou le dégazage préalable des cales ou des citernes est transportée dans la cale ou la citerne du bâtiment, à condition que cela puisse être prouvé;
+- aa) «transports compatibles»: transports successifs au cours desquels une cargaison dont l’acheminement n’exige pas le lavage ou le dégazage préalable des cales ou des citernes est transportée dans la cale ou la citerne du bâtiment, à condition que cela puisse être prouvé;
 - b) «cargaison restante»: cargaison liquide restant dans les citernes ou dans les tuyauteries après le déchargement sans utilisation d’un système d’assèchement ainsi que cargaison sèche restant dans les cales après le déchargement sans utilisation de balais, de balayeuses mécaniques ou d’installations d’aspiration;
 - c) «résidus de cargaison»: cargaison liquide qui ne peut être évacuée des citernes ou des tuyauteries par le système d’assèchement ainsi que cargaison sèche dont la cale ne peut être débarrassée par l’utilisation de balayeuses mécaniques, de balais ou d’installations d’aspiration;
 - d) «système d’assèchement»: système conforme à l’Appendice II permettant de vider et d’assécher aussi complètement que possible les citernes et les tuyauteries sauf pour ce qui est des résidus de cargaison ne pouvant être évacués par assèchement;
