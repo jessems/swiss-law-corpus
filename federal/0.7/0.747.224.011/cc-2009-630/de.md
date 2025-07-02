@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Übereinkommen vom 9. September 1996 über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt (mit Anlagen)"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2009-630-20250101-de-xml-2.xml"
+version: "2025-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20250703/de/xml/fedlex-data-admin-ch-eli-cc-2009-630-20250703-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen in Strassburg am 9. September 1996 <br>Von der Bundesversammlung genehmigt am 19. Dezember 1997[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 1998 <br>In Kraft getreten für die Schweiz am 1. November 2009
 
-(Stand am 1. Januar 2025)
+(Stand am 3. Juli 2025)
 
 Die Bundesrepublik Deutschland, <br>Das Königreich Belgien, <br>Die Französische Republik, <br>Das Grossherzogtum Luxemburg, <br>Das Königreich der Niederlande, <br>Die Schweizerische Eidgenossenschaft,
 
@@ -504,7 +504,7 @@ Darin bedeutet:
 
 Im Sinne dieses Teiles bedeutet der Ausdruck:
 
-- a) «Einheitstransporte»: Transporte, bei denen im Laderaum oder Ladetank des Fahrzeugs ununterbrochen nachweislich das gleiche Ladegut oder ein anderes Ladegut, dessen Beförderung keine vorherige Reinigung des Laderaums oder des Ladetanks erfordert, befördert wird;
+- a) «Einheitstransporte»: Transporte, bei denen während aufeinanderfolgender Fahrten im Laderaum oder Ladetank des Fahrzeugs nachweislich das gleiche Ladegut, dessen Beförderung kein vorheriges Reinigen oder Entgasen des Laderaums oder des Ladetanks erfordert, befördert wird;
 - aa) «kompatible Transporte»: Transporte, bei denen während aufeinanderfolgender Fahrten im Laderaum oder Ladetank des Fahrzeugs nachweislich ein Ladegut befördert wird, dessen Beförderung kein vorheriges Waschen oder Entgasen des Laderaums oder des Ladetanks erfordert;
 - b) «Restladung»: die flüssige Ladung, die nach dem Löschen ohne Einsatz eines Nachlenzsystems im Ladetank und im Leitungssystem verbleibt, sowie Trockenladung, die nach dem Löschen ohne den Einsatz von Besen, Kehrmaschinen oder Vakuumreinigern im Laderaum verbleibt;
 - c) «Ladungsrückstände»: die flüssige Ladung, die nicht durch das Nachlenzsystem aus dem Ladetank und dem Leitungssystem entfernt werden kann, sowie trockene Ladung, die nicht durch den Einsatz von Kehrmaschinen, Besen oder Vakuumreinigern aus dem Laderaum entfernt werden kann;
