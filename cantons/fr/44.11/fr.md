@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "fr"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/220508/fr"
+version: "2025-07-04"
+source: "https://www.lexfind.ch/tolv/254591/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
 
 44.11
 Règlement sur les bourses et les prêts d'études (RBPE)
-du 08.07.2008 (version entrée en vigueur le 01.09.2016)
+du 08.07.2008 (version entrée en vigueur le 04.07.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 14 février 2008 sur les bourses et les prêts d'études (LBPE);
@@ -69,7 +69,7 @@ Frais de formation reconnus (art. 5 et 11 LBPE)
 Les frais d'instruction comprennent:
 a) les coûts d'écolage, dont les montants maximaux sont fixés dans l'annexe 1;
 b) les frais accessoires, notamment les frais de matériel didactique obligatoire, les taxes d'inscription et d'examens et les frais pour des cours spécifiques, couverts par un montant forfaitaire dont les montants maximaux sont fixés dans l'annexe 1. Ne sont pas pris en compte les frais
-liés à des cours facultatifs, à la location ou à l'achat d'outils, d'instru ments ou d'appareils de toute nature.
+liés à des cours facultatifs, à la location ou à l'achat d'outils, d'instruments ou d'appareils de toute nature.
 2
 Les frais d'entretien comprennent:
 a) les frais d'entretien proprement dits, fixés sur la base de l'ordonnance
@@ -158,7 +158,10 @@ poursuite de la formation entreprise.
 3
 Seuls deux changements de formation sont admis par degré de formation.
 Au-delà, l'octroi de bourses n'est plus possible.
-3 Bourses
+3
+
+Bourses
+
 Art. 9
 Montants (art. 13 LBPE)
 1
@@ -185,6 +188,7 @@ deux mois précédant la fin des cours de l'année de formation ou de la formati
 La demande doit être accompagnée:
 a) de l'attestation d'immatriculation à la formation ou d'une copie du
 contrat d'apprentissage;
+
 4
 
 44.11
@@ -241,9 +245,10 @@ trente jours suivant la décision du Service.
 2
 Si ce délai n'est pas respecté et qu'une nouvelle bourse soit accordée pour
 une nouvelle année de formation, le montant à restituer est déduit de la nouvelle bourse.
-4 Système de calcul des bourses
+4
 4.1
 
+Système de calcul des bourses
 Calcul du manque identifié (art. 12 et 13 LBPE)
 
 Art. 15
@@ -252,7 +257,10 @@ La bourse correspond, dans les limites des minima et maxima fixés à l'article 
 et de la participation des parents, le cas échéant, de son conjoint ou sa
 conjointe ou de son ou sa partenaire enregistré-e et d'autres personnes légalement tenues à son entretien. Le calcul du manque identifié est établi à partir
 du budget de la famille et du budget de la personne en formation.
-4.2 Budget de la famille
+4.2
+
+Budget de la famille
+
 Art. 16
 Dispositions générales
 1
@@ -308,7 +316,7 @@ Au revenu net sont également ajoutés les éventuels revenus non imposables.
 3
 Au-delà d'un revenu net de 150'000 francs (code 4.910 de l'avis de taxation), aucune bourse n'est accordée.
 4
-Les revenus des autres personnes (art. 16 al. 4) légalement tenues à l'entretien de la personne en formation ne sont retenus qu'à raison de 65 %.
+Les revenus des autres personnes (art. 16 al. 4) légalement tenues à l'entretien de la personne en formation ne sont retenus qu'à raison de 70 %.
 5
 Si l'avis de taxation n'est pas établi, les possibilités financières sont calculées sur la base des derniers certificats de salaires ou d'autres revenus et des
 attestations de fortune. Les résultats de la taxation définitive sont réservés.
@@ -316,7 +324,7 @@ attestations de fortune. Les résultats de la taxation définitive sont réserv�
 Pour les parents ou les autres personnes légalement tenues à l'entretien de la
 personne en formation soumis à l'impôt à la source, le justificatif de l'impôt à
 la source de l'année qui précède l'année de formation sert de base pour le cal cul des possibilités financières. Les revenus bruts sont retenus à raison de
-65 %.
+70 %.
 
 7
 
@@ -406,7 +414,10 @@ débute après les 25 ans révolus.
 Un éventuel solde négatif est réparti selon le nombre de personnes dans la
 famille. La part de la personne en formation est prise en compte à titre de
 frais d'entretien dans son budget personnel. Cependant, si des frais de logement sont accordés, le solde négatif n'est pas reporté.
-4.3 Budget de la personne en formation
+4.3
+
+Budget de la personne en formation
+
 Art. 25
 Disposition générale
 1
@@ -418,6 +429,7 @@ Revenus
 1
 Les revenus de la personne en formation comprennent:
 a) la participation financière des parents et des autres personnes légalement tenues à son entretien, conformément à l'article 24 al. 2;
+
 9
 
 44.11
@@ -425,7 +437,9 @@ a) la participation financière des parents et des autres personnes légalement 
 Bourses et prêts d'études – R
 
 b)
+
 c)
+
 d)
 
 e)
@@ -441,7 +455,7 @@ de la participation minimale, 65 % du montant excédentaire sont retenus et ajou
 exigible des personnes qui effectuent une formation à temps partiel ou
 par modules peut être adaptée;
 le cas échéant, les revenus bruts du conjoint ou de la conjointe ou du ou
-de la partenaire enregistré-e à raison de 65 %.
+de la partenaire enregistré-e à raison de 70 %.
 
 Art. 27
 Fortune
@@ -520,7 +534,7 @@ c) s'engager à utiliser le prêt perçu dans le seul but de la formation envisa
 Art. 35
 Décision (art. 20 LBPE)
 1
-Le Service décide de l'octroi des prêts et communique sa décision à la personne en formation.
+Le Service décide de l'octroi des prêts et communique sa décision à la per sonne en formation.
 
 11
 
@@ -650,6 +664,10 @@ Elément touché
 01.07.2013
 12.09.2016
 12.09.2016
+04.07.2025
+04.07.2025
+04.07.2025
+04.07.2025
 
 Acte
 Art. 17
@@ -662,6 +680,10 @@ Art. 5
 Art. 26
 Art. 17
 Art. 18
+Art. 17 al. 4
+Art. 17 al. 6
+Art. 26 al. 1, e)
+Annexe 1
 
 Type de
 modification
@@ -676,6 +698,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+contenu modifié
 
 Entrée en
 vigueur
@@ -690,6 +716,10 @@ vigueur
 01.09.2013
 01.09.2016
 01.09.2016
+04.07.2025
+04.07.2025
+04.07.2025
+04.07.2025
 
 Source (ROF depuis 2002)
 
@@ -703,9 +733,13 @@ vigueur
 01.01.2013
 01.09.2009
 01.09.2016
+04.07.2025
+04.07.2025
 01.09.2016
 01.09.2013
+04.07.2025
 01.01.2013
+04.07.2025
 
 Source (ROF depuis 2002)
 
@@ -720,6 +754,10 @@ Source (ROF depuis 2002)
 2013_048
 2016_109
 2016_109
+2025_054
+2025_054
+2025_054
+2025_054
 
 Tableau des modifications – Par article
 Elément touché
@@ -731,9 +769,13 @@ Art. 11
 Art. 12
 Art. 17
 Art. 17
+Art. 17 al. 4
+Art. 17 al. 6
 Art. 18
 Art. 26
+Art. 26 al. 1, e)
 Art. 31
+Annexe 1
 
 Type de
 modification
@@ -748,6 +790,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+contenu modifié
 
 Adoption
 08.07.2008
@@ -758,9 +804,13 @@ Adoption
 18.12.2012
 15.07.2009
 12.09.2016
+04.07.2025
+04.07.2025
 12.09.2016
 01.07.2013
+04.07.2025
 18.12.2012
+04.07.2025
 
 14
 
@@ -772,9 +822,13 @@ Adoption
 2012_129
 2009_081
 2016_109
+2025_054
+2025_054
 2016_109
 2013_048
+2025_054
 2012_129
+2025_054
 
 44.11
 
@@ -792,59 +846,59 @@ Frais d’entretien de la famille
 
 1 personne :
 
-960.–
+1 031.–
 
-11 520.–
+12 372.–
 
 2 personnes :
 
-1 469.–
+1 577.–
 
-17 628.–
+18 924.–
 
 3 personnes :
 
-1 786.–
+1 918.–
 
-21 432.–
+23 016.–
 
 4 personnes :
 
-2 054.–
+2 206.–
 
-24 648.–
+26 472.–
 
 5 personnes :
 
-2 323.–
+2 495.–
 
-27 876.–
+29 940.–
 
 6 personnes :
 
-2 592.–
+2 704.–
 
-31 104.–
+32 448.–
 
 7 personnes :
 
-2 862.–
+2 913.–
 
-34 332.–
+34 956.–
 
-Par personne supplémentaire : 269.–
+Par personne supplémentaire : 209.–
 
-3 228.–
+2 508.–
 
 Supplément d’intégration
 
 1 200.–
 
+(par membre de la famille) (art. 20)
+
 Supplément monoparental d’intégration
 
 2 400.–
-
-(par membre de la famille) (art. 20)
 
 (avec un ou plusieurs enfants de moins de 16 ans) (art. 21)
 
@@ -853,33 +907,33 @@ Frais de logement de la famille
 
 1 personne/3 pièces :
 
-950.–
+1 265.–
 
-11 400.–
+15 180.–
 
 2 personnes/3 pièces :
 
-950.–
+1 265.–
 
-11 400.–
+15 180.–
 
 3 personnes/4 pièces :
 
-1 163.–
+1 502.–
 
-13 956.–
+18 024.–
 
 4 personnes/5 pièces :
 
-1 432.–
+1 841.–
 
-17 184.–
+22 092.–
 
 5 personnes/6 pièces :
 
-1 667.–
+2 044.–
 
-20 004.–
+24 528.–
 
 Par personne supplémentaire : 100.–
 
@@ -904,7 +958,6 @@ de l’établissement de formation
 (art. 5 al. 1 let. a)
 
 Frais accessoires
-
 (matériel didactique obligatoire, taxes d’inscription
 et d’examens, cours spécifiques) (art. 5 al. 1 let. b)
 
@@ -921,88 +974,86 @@ Tertiaire
 1 000.–
 
 Frais d’entretien
-
 (par mois) (art. 5 al. 2 let. a et al. 3)
 
 1 personne :
 
-960.–
+1 031.–
 
-11 520.–
+12 372.–
 
 2 personnes :
 
-1 469.–
+1 577.–
 
-17 628.–
+18 924.–
 
 3 personnes :
 
-1 786.–
+1 918.–
 
-21 432.–
+23 016.–
 
 4 personnes :
 
-2 054.–
+2 206.–
 
-24 648.–
+26 472.–
 
 5 personnes :
 
-2 323.–
+2 495.–
 
-27 876.–
+29 940.–
 
 6 personnes :
 
-2 592.–
+2 704.–
 
-31 104.–
+32 448.–
 
 7 personnes :
 
-2 862.–
+2 913.–
 
-34 332.–
+34 956.–
 
-Par personne supplémentaire : 269.–
+Par personne supplémentaire : 209.–
 
-3 228.–
+2 508.–
 
 Frais de logement
-
 (par mois) (art. 5 al. 2 let. b et al. 3)
 
 1 personne/1 pièce :
 
-570.–
+732.–
 
-6 840.–
+8 784.–
 
 2 personnes/2 pièces :
 
-764.–
+1 047.–
 
-9 168.–
+12 564.–
 
 3 personnes/3 pièces :
 
-950.–
+1 265.–
 
-11 400.–
+15 180.–
 
 4 personnes/4 pièces :
 
-1 163.–
+1 502.–
 
-13 956.–
+18 024.–
 
 5 personnes/5 pièces :
 
-1 432.–
+1 841.–
 
-17 184.–
+22 092.–
 
 2
 
@@ -1019,7 +1070,6 @@ Forfaits
 
 Frais de transports publics
 (art. 5 al. 2 let. c)
-
 Prix de l’abonnement des transports publics du lieu
 de domicile au lieu de formation pour la période
 de formation
@@ -1029,11 +1079,11 @@ effectué à l’extérieur du canton
 
 2 000.–
 
+(art. 5 al. 2 let. d)
+
 Frais de repas pris à l’extérieur
 
 8.–
-
-(art. 5 al. 2 let. d)
 
 (si logement chez les parents) (art. 5 al. 3)
 Tarif par jour (38 semaines si la personne en formation est
@@ -1041,7 +1091,6 @@ Tarif par jour (38 semaines si la personne en formation est
 apprentissage)
 
 Supplément d’intégration par personne
-
 (si la personne est mariée et/ou a des enfants) (art. 29)
 
 3
