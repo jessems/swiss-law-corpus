@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/220508/de"
+version: "2025-07-04"
+source: "https://www.lexfind.ch/tolv/254591/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
 
 44.11
 Reglement über die Stipendien und Studiendarlehen (StiR)
-vom 08.07.2008 (Fassung in Kraft getreten am 01.09.2016)
+vom 08.07.2008 (Fassung in Kraft getreten am 04.07.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 14. Februar 2008 über die Stipendien und Studiendarlehen (StiG);
@@ -97,8 +97,11 @@ Höchstbeträge im Anhang 1 festgelegt sind, sowie ein Pauschalbeitrag von
 
 Stipendien und Studiendarlehen – R
 
-2 Bedingungen und Verfahren für die Gewährung von
+2
+
+Bedingungen und Verfahren für die Gewährung von
 Ausbildungsbeiträgen
+
 Art. 6
 Stipendienrechtlicher Wohnsitz (Art. 10 StiG)
 1
@@ -164,7 +167,10 @@ Wichtige Gründe liegen vor, wenn die begonnene Ausbildung infolge
 Krankheit oder Unfall nicht fortgesetzt werden kann.
 3
 Pro Bildungsstufe sind nur zwei Ausbildungswechsel zulässig. Darüber hinaus können keine Stipendien mehr gewährt werden.
-3 Stipendien
+3
+
+Stipendien
+
 Art. 9
 Beträge (Art. 13 StiG)
 1
@@ -244,8 +250,12 @@ Die Rückerstattung von bezogenen Ausbildungsbeiträgen hat innert 30 Tagen ab Z
 2
 Wird diese Frist nicht eingehalten und wird ein neuer Beitrag für ein weiteres Ausbildungsjahr gewährt, so wird der geschuldete Betrag vom neuen
 Ausbildungsbeitrag abgezogen.
-4 Berechnung der Stipendien
-4.1 Berechnung des festgestellten Fehlbetrags (Art. 12 und 13 StiG)
+4
+4.1
+
+Berechnung der Stipendien
+Berechnung des festgestellten Fehlbetrags (Art. 12 und 13 StiG)
+
 Art. 15
 1
 Das Stipendium entspricht innerhalb der in Artikel 9 festgelegten Mindestund Höchstwerte den anerkannten Schul- und Unterhaltskosten der Person in
@@ -314,7 +324,7 @@ hinzugezählt.
 Steuerveranlagung), so wird kein Stipendium gewährt.
 4
 Die Einkommen anderer unterhaltspflichtiger Personen (Art. 16 Abs. 4)
-werden nur zu 65 % berücksichtigt.
+werden nur zu 70 % berücksichtigt.
 
 7
 
@@ -326,7 +336,7 @@ Liegt keine Steuerveranlagung vor, so werden die finanziellen Möglichkeiten auf
 endgültigen Steuerveranlagung bleiben vorbehalten.
 6
 Sind die Eltern oder andere unterhaltspflichtige Personen der Quellensteuer
-unterstellt, so dient der Quellensteuerausweis des dem Ausbildungsjahr vorangehenden Jahres als Grundlage für die Ermittlung der finanziellen Möglichkeiten. Von den Bruttoeinkommen werden 65 % angerechnet.
+unterstellt, so dient der Quellensteuerausweis des dem Ausbildungsjahr vorangehenden Jahres als Grundlage für die Berechnung der finanziellen Möglichkeiten. Von den Bruttoeinkommen werden 70 % angerechnet.
 7
 Ändert sich die finanzielle Situation der Eltern oder anderer unterhaltspflichtiger Personen erheblich und dauerhaft, so können die finanziellen
 Möglichkeiten auf der Grundlage des gegenwärtigen Einkommens ermittelt
@@ -410,7 +420,10 @@ als anrechenbare Unterhaltskosten in ihrem persönlichen Budget angerechnet.
 Werden jedoch Wohnkosten gewährt, so wird der Negativsaldo nicht übertragen.
 3
 
-4.3 Budget der Person in Ausbildung
+4.3
+
+Budget der Person in Ausbildung
+
 Art. 25
 Allgemeine Bestimmung
 1
@@ -431,7 +444,7 @@ minimalen Beteiligung, so werden 65 % des Einkommensüberschusses
 angerechnet und zur minimalen Beteiligung hinzugefügt; die zumutbare
 minimale Beteiligung der Personen, die eine Ausbildung in Teilzeit
 oder in Modulen absolvieren, kann angepasst werden;
-e) 65 % der Bruttoeinkommen der Ehegattin oder des Ehegatten oder der
+e) 70 % der Bruttoeinkommen der Ehegattin oder des Ehegatten oder der
 eingetragenen Partnerin oder des eingetragenen Partners.
 Art. 27
 Vermögen
@@ -601,7 +614,10 @@ Präsidenten zusammen, der von der Kommission ernannt wird.
 
 Stipendien und Studiendarlehen – R
 
-7 Schlussbestimmungen
+7
+
+Schlussbestimmungen
+
 Art. 42
 Aufhebung bisherigen Rechts
 1
@@ -637,6 +653,10 @@ Beschluss
 01.07.2013
 12.09.2016
 12.09.2016
+04.07.2025
+04.07.2025
+04.07.2025
+04.07.2025
 
 Berührtes Element
 Erlass
@@ -650,6 +670,10 @@ Art. 5
 Art. 26
 Art. 17
 Art. 18
+Art. 17 Abs. 4
+Art. 17 Abs. 6
+Art. 26 Abs. 1, e)
+Anhang 1
 
 Änderungstyp
 Grunderlass
@@ -663,6 +687,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 
 Inkrafttreten
 01.09.2008
@@ -676,6 +704,10 @@ Inkrafttreten
 01.09.2013
 01.09.2016
 01.09.2016
+04.07.2025
+04.07.2025
+04.07.2025
+04.07.2025
 
 Quelle (ASF seit 2002)
 2008_086
@@ -689,6 +721,10 @@ Quelle (ASF seit 2002)
 2013_048
 2016_109
 2016_109
+2025_054
+2025_054
+2025_054
+2025_054
 
 Inkrafttreten
 01.09.2008
@@ -699,9 +735,13 @@ Inkrafttreten
 01.01.2013
 01.09.2009
 01.09.2016
+04.07.2025
+04.07.2025
 01.09.2016
 01.09.2013
+04.07.2025
 01.01.2013
+04.07.2025
 
 Quelle (ASF seit 2002)
 2008_086
@@ -712,9 +752,13 @@ Quelle (ASF seit 2002)
 2012_129
 2009_081
 2016_109
+2025_054
+2025_054
 2016_109
 2013_048
+2025_054
 2012_129
+2025_054
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -726,9 +770,13 @@ Art. 11
 Art. 12
 Art. 17
 Art. 17
+Art. 17 Abs. 4
+Art. 17 Abs. 6
 Art. 18
 Art. 26
+Art. 26 Abs. 1, e)
 Art. 31
+Anhang 1
 
 Änderungstyp
 Grunderlass
@@ -742,6 +790,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 
 Beschluss
 08.07.2008
@@ -752,9 +804,13 @@ Beschluss
 18.12.2012
 15.07.2009
 12.09.2016
+04.07.2025
+04.07.2025
 12.09.2016
 01.07.2013
+04.07.2025
 18.12.2012
+04.07.2025
 
 15
 
@@ -775,60 +831,60 @@ Monatliche Unterhaltskosten der Familie
 
 1 Person:
 
-960.–
+1 031.–
 
-11 520.–
+12 372.–
 
 2 Personen:
 
-1 469.–
+1 577.–
 
-17 628.–
+18 924.–
 
 3 Personen:
 
-1 786.–
+1 918.–
 
-21 432.–
+23 016.–
 
 4 Personen:
 
-2 054.–
+2 206.–
 
-24 648.–
+26 472.–
 
 5 Personen:
 
-2 323.–
+2 495.–
 
-27 876.–
+29 940.–
 
 6 Personen:
 
-2 592.–
+2 704.–
 
-31 104.–
+32 448.–
 
 7 Personen:
 
-2 862.–
+2 913.–
 
-34 332.–
+34 956.–
 
-269.–
+209.–
 
-3 228.–
+2 508.–
 
 Je weitere Person:
-Integrationszulage
 
 1 200.–
+
+Integrationszulage
+(pro Familienmitglied) (Art. 20)
 
 Integrationszulage für Alleinerziehende
 
 2 400.–
-
-(pro Familienmitglied) (Art. 20)
 
 (mit einem oder mehreren Kindern unter 16 Jahren) (Art. 21)
 
@@ -837,33 +893,33 @@ Wohnkosten der Familie
 
 1 Person/3 Zimmer:
 
-950.–
+1 265.–
 
-11 400.–
+15 180.–
 
 2 Personen/3 Zimmer:
 
-950.–
+1 265.–
 
-11 400.–
+15 180.–
 
 3 Personen/4 Zimmer:
 
-1 163.–
+1 502.–
 
-13 956.–
+18 024.–
 
 4 Personen/5 Zimmer:
 
-1 432.–
+1 841.–
 
-17 184.–
+22 092.–
 
 5 Personen/6 Zimmer:
 
-1 667.–
+2 044.–
 
-20 004.–
+24 528.–
 
 100.–
 
@@ -891,7 +947,6 @@ der Ausbildungsstätte
 (Art. 5 Abs. 1 Bst. a)
 
 Andere Kosten
-
 (benötigtes Lehrmaterial, Einschreibe- und
 Prüfungsgebühren, Spezialkurse) (Art. 5 Abs. 1 Bst. b)
 
@@ -907,54 +962,53 @@ Sekundarstufe II
 Tertiärstufe
 
 Unterhaltskosten
-
 (pro Monat) (Art. 5 Abs. 2 Bst. a und Abs. 3)
 
 1 Person:
 
-960.–
+1 031.–
 
-11 520.–
+12 372.–
 
 2 Personen:
 
-1 469.–
+1 577.–
 
-17 628.–
+18 924.–
 
 3 Personen:
 
-1 786.–
+1 918.–
 
-21 432.–
+23 016.–
 
 4 Personen:
 
-2 054.–
+2 206.–
 
-24 648.–
+26 472.–
 
 5 Personen:
 
-2 323.–
+2 495.–
 
-27 876.–
+29 940.–
 
 6 Personen:
 
-2 592.–
+2 704.–
 
-31 104.–
+32 448.–
 
 7 Personen:
 
-2 862.–
+2 913.–
 
-34 332.–
+34 956.–
 
-269.–
+209.–
 
-3 228.–
+2 508.–
 
 Je weitere Person:
 Wohnkosten
@@ -963,35 +1017,35 @@ Wohnkosten
 
 1 Person/1 Zimmer:
 
-570.–
+732.–
+
+8 784.–
 
 2 Personen/2 Zimmer:
 
-764.–
+1 047.–
 
-9 168.–
+12 564.–
 
 3 Personen/3 Zimmer:
 
-950.–
+1 265.–
 
-11 400.–
+15 180.–
 
 4 Personen/4 Zimmer:
 
-1 163.–
+1 502.–
 
-13 956.–
+18 024.–
 
 5 Personen/5 Zimmer:
 
-1 432.–
+1 841.–
 
-17 184.–
+22 092.–
 
 2
-
-6 840.–
 
 44.11
 
@@ -1003,10 +1057,10 @@ Fr.
 
 Pauschalbeträge
 Kosten für die öffentlichen Verkehrsmittel
-(Art. 5 Abs. 2 Bst. c)
 
 3 100.–
 
+(Art. 5 Abs. 2 Bst. c)
 Preis des Abonnements des öffentlichen Verkehrs vom
 Wohnort bis zum Ausbildungsort für den Zeitraum der
 Ausbildung
@@ -1019,15 +1073,13 @@ obligatorische Praktika
 
 Kosten für auswärtige Mahlzeiten
 
-(falls Unterkunft bei den Eltern) (Art. 5 Abs. 3)
-
 8.–
 
+(falls Unterkunft bei den Eltern) (Art. 5 Abs. 3)
 Betrag pro Tag (38 Wochen für Studierende; 47 Wochen für
-Lehrlinge/Lehrtöchter)
+Lernende)
 
 Integrationszulage pro Person
-
 (wenn die Person verheiratet ist und/oder Kinder hat)
 (Art. 29)
 
