@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2025-01-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20250111/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20250111-fr-xml.xml"
+version: "2025-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20250706/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20250706-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>concernant l’adoption de Règlements techniques harmonisés de l’O
 
 Conclu à Genève le 20 mars 1958<br>Amendé le 10 novembre 1967<br>Approuvé par l’Assemblée fédérale le 15 mars 1973[^1]<br>Instrument d’adhésion déposé par la Suisse le 29 juin 1973<br>Entré en vigueur pour la Suisse le 28 août 1973<br>Amendements adoptés le 18 août 1994<br>Entrés en vigueur le 16 octobre 1995<br>Amendements adoptés le 25 septembre 2015<br>Entrés en vigueur le 14 septembre 2017
 
-(État le 11 janvier 2025)
+(État le 6 juillet 2025)
 
 *Préambule*
 
@@ -735,7 +735,7 @@ Champ d’application de l’accord le 23 juin 2023
 | Afrique du Sud* | 18 avril | 2001 A | 17 juin | 2001 |
 | Albanie | 6 septembre | 2011 A | 5 novembre | 2011 |
 | Allemagne* | 29 novembre | 1965 | 28 janvier | 1966 |
-| Andorre<sup>*</sup> | 11 avril | 2023 A | 10 juin | 2023 |
+| Andorre* | 11 avril | 2023 A | 10 juin | 2023 |
 | Arménie | 1<sup>er</sup> mars | 2018 A | 30 avril | 2018 |
 | Australie* | 25 février | 2000 A | 25 avril | 2000 |
 | Autriche* | 12 mars | 1971 A | 11 mai | 1971 |
@@ -789,7 +789,7 @@ Champ d’application de l’accord le 23 juin 2023
 | Turquie* | 29 décembre | 1995 A | 27 février | 1996 |
 | Ukraine* | 1<sup>er</sup> mai | 2000 A | 30 juin | 2000 |
 | Union européenne (UE)* | 23 janvier | 1998 A | 24 mars | 1998 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org / > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Règlements
 
@@ -1616,6 +1616,30 @@ Mis en application par la Suisse le 22 septembre 2024
 Prescriptions uniformes relatives à l’homologation des pneumatiques rechapés en ce qui concerne l’adhérence sur neige et le classement dans la catégorie des pneumatiques traction
 
 Mis en application par la Suisse le 11 janvier 2025
+
+# Règlement n<sup>o</sup> 173 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des véhicules en ce qui concerne l’installation des ceintures de sécurité, des systèmes de retenue, des systèmes de retenue pour enfants, des systèmes de retenue pour enfants ISOFIX et des systèmes de retenue pour enfants i-Size
+
+Mis en application par la Suisse le 23 juin 2025
+
+# Règlement n<sup>o</sup> 174 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des véhicules en ce qui concerne les témoins de port de ceinture
+
+Mis en application par la Suisse le 6 juillet 2025
+
+# Règlement n<sup>o</sup> 175 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des voitures particulières en ce qui concerne le contrôle de l’accélération en cas d’erreur de pédale (ACPE)
+
+Mis en application par la Suisse le 23 juin 2025
+
+# Règlement n<sup>o</sup> 176 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation d’un type de véhicule en ce qui concerne l’assistance par affichage dans le champ de vision
+
+Mis en application par la Suisse le 23 juin 2025
 
 [^1]: RO 1973 1465
 [^2]: RO 1973 1468, 1978 518; FF 1972 II 305
