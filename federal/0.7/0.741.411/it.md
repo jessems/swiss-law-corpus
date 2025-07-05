@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2025-01-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20250111/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20250111-it-xml.xml"
+version: "2025-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20250706/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20250706-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>concernente l’adozione di regolamenti tecnici armonizzati delle Naz
 
 Conchiuso a Ginevra il 20 marzo 1958<br>Emendato il 10 novembre 1967<br>Approvato dall’Assemblea federale il 15 marzo 1973[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 29 giugno 1973<br>Entrato in vigore per la Svizzera il 28 agosto 1973<br>Emendamenti adottati il 18 agosto 1994<br>Entrata in vigore il 16 ottobre 1995<br>Emendamenti adottati il 25 settembre 2015<br>Entrata in vigore il 14 settembre 2017
 
-(Stato 11 gennaio 2025)
+(Stato 6 luglio 2025)
 
 *Preambolo*
 
@@ -1610,6 +1610,30 @@ Applicato dalla Svizzera dal 22 settembre 2024
 Disposizioni uniformi relative all’omologazione degli pneumatici ricostruiti per quanto riguarda le prestazioni di aderenza sulla neve e la classificazione come pneumatici da trazione
 
 Applicato dalla Svizzera dall’11 gennaio 2025
+
+# Regolamento n. 173 allegato all’Accordo
+
+Prescrizioni uniformi relative all’omologazione dei veicoli per quanto concerne l’installazione delle cinture di sicurezza, dei sistemi di ritenuta, dei sistemi di ritenuta per bambini, dei sistemi di ritenuta ISOFIX per bambini e dei sistemi di ritenuta i‑Size per bambini
+
+Applicato dalla Svizzera dal 23 giugno 2025
+
+# Regolamento n. 174 allegato all’Accordo
+
+Prescrizioni uniformi relative all’omologazione dei veicoli per quanto concerne i cicalini per le cinture di sicurezza
+
+Applicato dalla Svizzera dal 6 luglio 2025
+
+# Regolamento n. 175 allegato all’Accordo
+
+Prescrizioni uniformi relative all’omologazione delle autovetture per quanto concerne il comando dell’acceleratore in relazione agli errori sul pedale (ACPE)
+
+Applicato dalla Svizzera dal 23 giugno 2025
+
+# Regolamento n. 176 allegato all’Accordo
+
+Prescrizioni uniformi relative all’omologazione di un tipo di veicolo per quanto concerne l’assistente per il campo di visibilità
+
+Applicato dalla Svizzera dal 23 giugno 2025
 
 [^1]: RU 1973 1465
 [^2]: RU 1973 1468, 1978 518; FF 1972 II 205
