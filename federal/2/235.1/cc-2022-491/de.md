@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/491"
 title: "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)"
 short: "DSG"
 lang: "de"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2022-491-20250401-de-xml-1.xml"
+version: "2025-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250707/de/xml/fedlex-data-admin-ch-eli-cc-2022-491-20250707-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Datenschutz
 
 (Datenschutzgesetz, DSG)
 
-vom 25. September 2020 (Stand am 1. April 2025)
+vom 25. September 2020 (Stand am 7. Juli 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -880,7 +880,7 @@ Der EDÖB führt ein Register der Bearbeitungstätigkeiten der Bundesorgane. Das
 
 <sup>1</sup> Der EDÖB erstattet der Bundesversammlung jährlich Bericht über seine Tätigkeit. Er übermittelt ihn gleichzeitig dem Bundesrat. Der Bericht wird veröffentlicht.
 
-<sup>2</sup> In Fällen von allgemeinem Interesse informiert der EDÖB die Öffentlichkeit über seine Feststellungen und Verfügungen.
+<sup>2</sup> In Fällen von allgemeinem Interesse informiert der EDÖB die Öffentlichkeit über seine Feststellungen und Verfügungen.[^22]
 
 ###### Art. 58 Weitere Aufgaben
 
@@ -893,7 +893,7 @@ Der EDÖB nimmt darüber hinaus insbesondere folgende Aufgaben wahr:
 - c. Er sensibilisiert die Bevölkerung, insbesondere schutzbedürftige Personen, in Bezug auf den Datenschutz.
 - d. Er erteilt betroffenen Personen auf Anfrage Auskunft darüber, wie sie ihre Rechte ausüben können.
 - e. Er nimmt Stellung zu Erlassentwürfen und Massnahmen des Bundes, die eine Datenbearbeitung zur Folge haben.
-- f. Er nimmt die ihm durch das Öffentlichkeitsgesetz vom 17. Dezember 2004[^22] oder andere Bundesgesetze übertragenen Aufgaben wahr.
+- f. Er nimmt die ihm durch das Öffentlichkeitsgesetz vom 17. Dezember 2004[^23] oder andere Bundesgesetze übertragenen Aufgaben wahr.
 - g. Er erarbeitet Arbeitsinstrumente als Empfehlungen der guten Praxis zuhanden von Verantwortlichen, Auftragsbearbeitern und betroffenen Personen; hierfür berücksichtigt er die Besonderheiten des jeweiligen Bereichs sowie den Schutz von schutzbedürftigen Personen.
 
 <sup>2</sup> Er kann auch Bundesorgane beraten, die gemäss den Artikeln 2 und 4 nicht seiner Aufsicht unterstehen. Die Bundesorgane können ihm Akteneinsicht gewähren.
@@ -956,7 +956,7 @@ Mit Busse bis zu 250 000 Franken werden private Personen bestraft, die einer Ver
 
 ###### Art. 64 Widerhandlungen in Geschäftsbetrieben
 
-<sup>1</sup> Für Widerhandlungen in Geschäftsbetrieben sind die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^23] über das Verwaltungsstrafrecht (VStrR) anwendbar.
+<sup>1</sup> Für Widerhandlungen in Geschäftsbetrieben sind die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^24] über das Verwaltungsstrafrecht (VStrR) anwendbar.
 
 <sup>2</sup> Fällt eine Busse von höchstens 50 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
 
@@ -995,15 +995,15 @@ Dieses Gesetz gilt nicht für Untersuchungen des EDÖB, die im Zeitpunkt seines 
 
 ###### Art. 71 Übergangsbestimmung betreffend Daten juristischer Personen
 
-Für Bundesorgane finden Vorschriften in anderen Bundeserlassen, die sich auf Personendaten beziehen, während fünf Jahren nach Inkrafttreten dieses Gesetzes weiter Anwendung auf Daten juristischer Personen. Insbesondere können Bundesorgane während fünf Jahren nach Inkrafttreten dieses Gesetzes Daten juristischer Personen nach Artikel 57*s* Absätze 1 und 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^24] weiterhin bekanntgeben, wenn sie gestützt auf eine Rechtsgrundlage zur Bekanntgabe von Personendaten ermächtigt sind.
+Für Bundesorgane finden Vorschriften in anderen Bundeserlassen, die sich auf Personendaten beziehen, während fünf Jahren nach Inkrafttreten dieses Gesetzes weiter Anwendung auf Daten juristischer Personen. Insbesondere können Bundesorgane während fünf Jahren nach Inkrafttreten dieses Gesetzes Daten juristischer Personen nach Artikel 57*s* Absätze 1 und 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^25] weiterhin bekanntgeben, wenn sie gestützt auf eine Rechtsgrundlage zur Bekanntgabe von Personendaten ermächtigt sind.
 
 ###### Art. 72 Übergangsbestimmung betreffend die Wahl und die Beendigung der Amtsdauer der oder des Beauftragten
 
 <sup>1</sup> Die Wahl der oder des Beauftragten sowie die Beendigung ihrer oder seiner Amtsdauer unterstehen bis zum Ende der Legislaturperiode, in der dieses Gesetz in Kraft tritt, dem bisherigen Recht.
 
-<sup>2</sup> Wird bei der erstmaligen Wahl der oder des Beauftragten durch die Vereinigte Bundesversammlung die bisherige Amtsinhaberin oder der bisherige Amtsinhaber gewählt, beginnt die neue Amtsdauer der oder des Beauftragten am Tag nach der Wahl.[^25]
+<sup>2</sup> Wird bei der erstmaligen Wahl der oder des Beauftragten durch die Vereinigte Bundesversammlung die bisherige Amtsinhaberin oder der bisherige Amtsinhaber gewählt, beginnt die neue Amtsdauer der oder des Beauftragten am Tag nach der Wahl.[^26]
 
-###### Art. 72a[^26] Übergangsbestimmung betreffend das Arbeitsverhältnis <br>der oder des Beauftragten
+###### Art. 72a[^27] Übergangsbestimmung betreffend das Arbeitsverhältnis <br>der oder des Beauftragten
 
 Für das Arbeitsverhältnis der oder des Beauftragten, das nach bisherigem Recht begründet worden ist, gilt das bisherige Recht.
 
@@ -1017,7 +1017,7 @@ Die Koordination mit anderen Erlassen wird im Anhang 2 geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. September 2023[^27]
+Inkrafttreten: 1. September 2023[^28]
 
 Anhang 1
 
@@ -1029,20 +1029,20 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Bundesgesetz vom 19. Juni 1992[^28] über den Datenschutz;
-- 2. Schengen-Datenschutzgesetz vom 28. September 2018[^29].
+- 1. Bundesgesetz vom 19. Juni 1992[^29] über den Datenschutz;
+- 2. Schengen-Datenschutzgesetz vom 28. September 2018[^30].
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^30]
+…[^31]
 
 Anhang 2
 
 (Art. 73)
 
-# Koordination mit anderen Erlassen[^31]
+# Koordination mit anderen Erlassen[^32]
 
 [^1]: SR 101
 [^2]: BBl 2017 6941
@@ -1065,13 +1065,14 @@ Anhang 2
 [^19]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
 [^20]: SR 172.021
 [^21]: SR 172.021
-[^22]: SR 152.3
-[^23]: SR 313.0
-[^24]: SR 172.010
-[^25]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
+[^22]: Die Berichtigung der RedK der BVers vom 2. Juli 2025, publiziert am 7. Juli 2025 betrifft nur den italienischen Text (AS 2025 444).
+[^23]: SR 152.3
+[^24]: SR 313.0
+[^25]: SR 172.010
 [^26]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
-[^27]: BRB vom 31. Aug. 2022
-[^28]: [AS 1993 1945; 1997 2372 Ziff. II; 1998 1546 Art. 31, 1999 2243 Art. 25; 2006 2197 Anhang Ziff. 26, 2319 Anhang Ziff. 4; 2007 4983; 2010 1739 Anhang 1 Ziff. II 14, 3387 Ziff. 3; 2013 3215 Anhang Ziff. 1; 2019 625 Ziff. II 1]
-[^29]: [AS 2019 639]
-[^30]: Die Änderungen können unter AS 2022 491 konsultiert werden.
-[^31]: Die Koordinationsbestimmungen können unter AS 2022 491 konsultiert werden.
+[^27]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
+[^28]: BRB vom 31. Aug. 2022
+[^29]: [AS 1993 1945; 1997 2372 Ziff. II; 1998 1546 Art. 31, 1999 2243 Art. 25; 2006 2197 Anhang Ziff. 26, 2319 Anhang Ziff. 4; 2007 4983; 2010 1739 Anhang 1 Ziff. II 14, 3387 Ziff. 3; 2013 3215 Anhang Ziff. 1; 2019 625 Ziff. II 1]
+[^30]: [AS 2019 639]
+[^31]: Die Änderungen können unter AS 2022 491 konsultiert werden.
+[^32]: Die Koordinationsbestimmungen können unter AS 2022 491 konsultiert werden.
