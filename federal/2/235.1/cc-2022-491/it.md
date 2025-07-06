@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/491"
 title: "Legge federale del 25 settembre 2020 sulla protezione dei dati (LPD)"
 short: "LPD"
 lang: "it"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2022-491-20250401-it-xml-1.xml"
+version: "2025-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250707/it/xml/fedlex-data-admin-ch-eli-cc-2022-491-20250707-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione dei dati
 
 (LPD)
 
-del 25 settembre 2020 (Stato 1° aprile 2025)
+del 25 settembre 2020 (Stato 7 luglio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -880,7 +880,7 @@ L’IFPDT tiene un registro delle attività di trattamento degli organi federali
 
 <sup>1</sup> L’IFPDT presenta annualmente all’Assemblea federale un rapporto d’attività. Lo trasmette contemporaneamente al Consiglio federale. Il rapporto è pubblicato.
 
-<sup>2</sup> Nei casi d’interesse generale, l’IFPDT informa il pubblico sui suoi accertamenti e sulle sue raccomandazioni.
+<sup>2</sup> Nei casi d’interesse generale, l’IFPDT informa il pubblico sui suoi accertamenti e sulle sue decisioni.[^22]
 
 ###### Art. 58 Altri compiti
 
@@ -893,7 +893,7 @@ L’IFPDT ha in particolare gli altri compiti seguenti:
 - c. sensibilizzare il pubblico, soprattutto le persone vulnerabili, alla protezione dei dati;
 - d. informare, su richiesta, le persone interessate in merito all’esercizio dei loro diritti;
 - e. pronunciarsi sui progetti di atti normativi e sui provvedimenti della Confederazione implicanti il trattamento di dati;
-- f. assumere i compiti conferitigli dalla legge del 17 dicembre 2004[^22] sulla trasparenza o da altre leggi federali;
+- f. assumere i compiti conferitigli dalla legge del 17 dicembre 2004[^23] sulla trasparenza o da altre leggi federali;
 - g. elaborare strumenti di lavoro sotto forma di raccomandazioni di buona prassi per i titolari del trattamento, i responsabili del trattamento e le persone interessate; a tal fine tiene conto delle specificità di ciascun settore e della tutela delle persone vulnerabili.
 
 <sup>2</sup> L’IFPDT può fornire consulenza anche agli organi federali che secondo gli articoli 2 e 4 non sono sottoposti alla sua vigilanza. Gli organi federali possono concedergli accesso ai loro atti.
@@ -956,7 +956,7 @@ A querela di parte sono puniti con la multa fino a 250 000 franchi i privati che
 
 ###### Art. 64 Infrazioni commesse nell’azienda
 
-<sup>1</sup> Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^23] sul diritto penale amministrativo (DPA).
+<sup>1</sup> Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^24] sul diritto penale amministrativo (DPA).
 
 <sup>2</sup> Se la multa applicabile non supera i 50 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
 
@@ -995,15 +995,15 @@ La presente legge non si applica alle inchieste dell’IFPDT in corso alla sua e
 
 ###### Art. 71 Disposizione transitoria relativa ai dati concernenti persone giuridiche
 
-Per gli organi federali, le disposizioni di altri atti normativi federali che si riferiscono a dati personali continuano ad applicarsi ai dati concernenti persone giuridiche durante cinque anni dall’entrata in vigore della presente legge. Durante tale periodo gli organi federali possono in particolare comunicare dati concernenti persone giuridiche conformemente all’articolo 57*s* capoversi 1 e 2 della legge del 21 marzo 1997[^24] sull’organizzazione del Governo e dell’Amministrazione, sempreché vi siano autorizzati in virtù di una base legale.
+Per gli organi federali, le disposizioni di altri atti normativi federali che si riferiscono a dati personali continuano ad applicarsi ai dati concernenti persone giuridiche durante cinque anni dall’entrata in vigore della presente legge. Durante tale periodo gli organi federali possono in particolare comunicare dati concernenti persone giuridiche conformemente all’articolo 57*s* capoversi 1 e 2 della legge del 21 marzo 1997[^25] sull’organizzazione del Governo e dell’Amministrazione, sempreché vi siano autorizzati in virtù di una base legale.
 
 ###### Art. 72 Disposizione transitoria relativa all’elezione dell’Incaricato e alla cessazione del suo mandato
 
 <sup>1</sup> Sino al termine della legislatura in corso all’entrata in vigore della presente legge, l’elezione dell’Incaricato e la cessazione del suo mandato sono rette dal diritto anteriore.
 
-<sup>2</sup> Se in occasione della prima elezione da parte dell’Assemblea federale plenaria è eletto l’Incaricato uscente, il nuovo mandato dello stesso inizia il giorno successivo all’elezione.[^25]
+<sup>2</sup> Se in occasione della prima elezione da parte dell’Assemblea federale plenaria è eletto l’Incaricato uscente, il nuovo mandato dello stesso inizia il giorno successivo all’elezione.[^26]
 
-###### Art. 72a[^26] Disposizione transitoria relativa al rapporto di lavoro dell’Incaricato
+###### Art. 72a[^27] Disposizione transitoria relativa al rapporto di lavoro dell’Incaricato
 
 Il rapporto di lavoro dell’Incaricato costituito secondo il diritto anteriore è retto dal diritto anteriore.
 
@@ -1017,7 +1017,7 @@ Il coordinamento con altri atti normativi è disciplinato nell’allegato 2.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° settembre 2023[^27]
+Data dell’entrata in vigore: 1° settembre 2023[^28]
 
 Allegato 1
 
@@ -1029,20 +1029,20 @@ I
 
 Sono abrogate:
 
-- 1. la legge federale del 19 giugno 1992[^28] sulla protezione dei dati;
-- 2. la legge del 28 settembre 2018[^29] sulla protezione dei dati in ambito Schengen.
+- 1. la legge federale del 19 giugno 1992[^29] sulla protezione dei dati;
+- 2. la legge del 28 settembre 2018[^30] sulla protezione dei dati in ambito Schengen.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^30]
+...[^31]
 
 Allegato 2
 
 (art. 73)
 
-# Coordinamento con altri atti normativi[^31]
+# Coordinamento con altri atti normativi[^32]
 
 [^1]: RS 101
 [^2]: FF 2017 5939
@@ -1065,13 +1065,14 @@ Allegato 2
 [^19]: Introdotto dalla cifra I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
 [^20]: RS 172.021
 [^21]: RS 172.021
-[^22]: RS 152.3
-[^23]: RS 313.0
-[^24]: RS 172.010
-[^25]: Introdotto dalla cifra I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
+[^22]: Correzione della CdR dell’AF del 2 lug. 2025, pubblicata il 7 lug. 2025 (RU 2025 444).
+[^23]: RS 152.3
+[^24]: RS 313.0
+[^25]: RS 172.010
 [^26]: Introdotto dalla cifra I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
-[^27]: DCF del 31 agosto 2022.
-[^28]: [RU 1993 1945; 1997 2372 cifra II; 1998 1546 art. 31, 1586; 1999 2243 art. 25; 2006 2197 all. n. 26, 2319 all. n. 4; 2007 4983; 2010 1739 all. 1 cifra II n. 14, 3387 n. 3; 2013 3215 all. n. 1; 2019 625 cifra II n. 1]
-[^29]: [RU 2019 639]
-[^30]: Le mod. sono consultabili alla RU 2022 491.
-[^31]: Le disp.di coordinazione sono consultabili alla RU 2022 491.
+[^27]: Introdotto dalla cifra I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
+[^28]: DCF del 31 agosto 2022.
+[^29]: [RU 1993 1945; 1997 2372 cifra II; 1998 1546 art. 31, 1586; 1999 2243 art. 25; 2006 2197 all. n. 26, 2319 all. n. 4; 2007 4983; 2010 1739 all. 1 cifra II n. 14, 3387 n. 3; 2013 3215 all. n. 1; 2019 625 cifra II n. 1]
+[^30]: [RU 2019 639]
+[^31]: Le mod. sono consultabili alla RU 2022 491.
+[^32]: Le disp.di coordinazione sono consultabili alla RU 2022 491.
