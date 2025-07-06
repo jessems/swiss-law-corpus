@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/491"
 title: "Federal Act of 25 September 2020 on Data Protection (Data Protection Act, FADP)"
 short: "FADP"
 lang: "en"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250401/en/xml/fedlex-data-admin-ch-eli-cc-2022-491-20250401-en-xml.xml"
+version: "2025-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250707/en/xml/fedlex-data-admin-ch-eli-cc-2022-491-20250707-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Data Protection
 
 (Data Protection Act, FADP)
 
-of 25 September 2020 (Status as of 1 April 2025)
+of 25 September 2020 (Last amended on 7 July 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -882,7 +882,7 @@ The FDPIC shall keep a register of the processing activities of federal bodies. 
 
 <sup>1</sup> The FDPIC shall submit a report on his or her activities to the Federal Assembly every year. He or she shall submit the report to the Federal Council at the same time. The report shall be published.
 
-<sup>2</sup> In cases of general interest, the FDPIC shall inform the public about its findings and rulings.
+<sup>2</sup> In cases of general interest, the FDPIC shall inform the public about its findings and rulings.[^22]
 
 ###### Art. 58 Further tasks
 
@@ -895,7 +895,7 @@ The FDPIC shall also carry out the following tasks in particular:
 - c. It shall raise public awareness, and in particular that of persons in need of protection, in relation to data protection.
 - d. It shall provide data subjects on request with information on how they may exercise their rights.
 - e. It shall comment on draft federal legislation and measures that involve data processing.
-- f. It shall carry out the duties assigned to it under the Freedom of Information Act of 17 December 2004[^22] or other federal acts.
+- f. It shall carry out the duties assigned to it under the Freedom of Information Act of 17 December 2004[^23] or other federal acts.
 - g. It shall develop working instruments as recommendations of good practice for use by controllers, processors and data subjects; for this purpose, it shall take into account the specifics of the field concerned and the need to protect vulnerable persons.
 
 <sup>2</sup> It may also advise federal bodies that are not subject to his or her supervision in accordance with Articles 2 and 4. The federal bodies may allow him or her to inspect files.
@@ -958,7 +958,7 @@ Any private person who wilfully fails to comply with a ruling issued by the FDPI
 
 ###### Art. 64 Corporate criminal liability
 
-<sup>1</sup> The criminal liability of businesses is governed by Articles 6 and 7 of the Federal Act of 22 March 1974[^23] on Administrative Criminal Law (ACLA).
+<sup>1</sup> The criminal liability of businesses is governed by Articles 6 and 7 of the Federal Act of 22 March 1974[^24] on Administrative Criminal Law (ACLA).
 
 <sup>2</sup> If a fine not exceeding 50,000 francs is under consideration and if the identification of the perpetrators in accordance with Article 6 ACLA requires measures that would be disproportionate in view of the potential penalty, the authority may decide not to pursue these persons but instead to order the business to pay the fine (Art. 7 ACLA).
 
@@ -997,15 +997,15 @@ This Act does not apply to FDPIC investigations that are ongoing at the time tha
 
 ###### Art. 71 Transitional provision relating to the data of legal entities
 
-For federal bodies, regulations in other federal legislation that relate to personal data shall continue to apply to the data of legal entities for five years from the date on which this Act come into force. In particular federal bodies may continue to disclose the data of legal entities in accordance with Article 57*s* paragraphs 1 and 2 of the Government and Administration Organisation Act of 21 March 1997[^24] for five years from the date on which this Act come into force if there is a legal basis that authorises them to disclose personal data.
+For federal bodies, regulations in other federal legislation that relate to personal data shall continue to apply to the data of legal entities for five years from the date on which this Act come into force. In particular federal bodies may continue to disclose the data of legal entities in accordance with Article 57*s* paragraphs 1 and 2 of the Government and Administration Organisation Act of 21 March 1997[^25] for five years from the date on which this Act come into force if there is a legal basis that authorises them to disclose personal data.
 
 ###### Art. 72 Transitional provision relating to the Commissioner's election and termination of office
 
 <sup>1</sup> The election of the Commissioner and the termination of his or her term of office shall be governed by the previous law until the end of the legislature period in which this Act comes into force.
 
-<sup>2</sup> If the incumbent is elected in the first vote of the United Federal Assembly to elect the Commissioner, the Commissioner’s new term of office begins on the day after the election.[^25]
+<sup>2</sup> If the incumbent is elected in the first vote of the United Federal Assembly to elect the Commissioner, the Commissioner’s new term of office begins on the day after the election.[^26]
 
-###### Art. 72a[^26] Transitional provision relating to the Commissioner’s employment contract
+###### Art. 72a[^27] Transitional provision relating to the Commissioner’s employment contract
 
 If the Commissioner’s employment contract was based on the previous law, the previous law continues to apply.
 
@@ -1019,7 +1019,7 @@ Coordination with other enactments is regulated in Annex 2.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 September 2023[^27]
+Commencement date: 1 September 2023[^28]
 
 Annex 1
 
@@ -1031,20 +1031,20 @@ I
 
 The following enactments are repealed:
 
-- 1. Federal Act of 19 June 1992[^28] on Data Protection;
-- 2. Schengen-Data Protection Act of 28 September 2018[^29].
+- 1. Federal Act of 19 June 1992[^29] on Data Protection;
+- 2. Schengen-Data Protection Act of 28 September 2018[^30].
 
 II
 
 The following enactments are amended as follows:
 
-…[^30]
+…[^31]
 
 Annex 2
 
 (Art. 68)
 
-# Coordination with other legislation[^31]
+# Coordination with other legislation[^32]
 
 [^1]: SR 101
 [^2]: BBl 2017 6941
@@ -1067,13 +1067,14 @@ Annex 2
 [^19]: Inserted by No I of the FA of 17 June 2022 (Employment Contract for the Head of the FDPIC), in force since 1 Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
 [^20]: SR 172.021
 [^21]: SR 172.021
-[^22]: SR 152.3
-[^23]: SR 313.0
-[^24]: SR 172.010
-[^25]: Inserted by No I of the FA of 17 June 2022 (Employment Contract for the Head of the FDPIC), in force since 1 Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
+[^22]: The correction by the FA Drafting Committee of 2 July 2025, published on 7 July 2025, concerns the Italian text only (AS 2025 444).
+[^23]: SR 152.3
+[^24]: SR 313.0
+[^25]: SR 172.010
 [^26]: Inserted by No I of the FA of 17 June 2022 (Employment Contract for the Head of the FDPIC), in force since 1 Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
-[^27]: BRB of 31 Aug. 2022.
-[^28]: [AS 1993 1945; 1997 2372 No II; 1998 1546 Art. 31, 1999 2243 Art. 25; 2006 2197 Annex No 26, 2319 Annex No 4; 2007 4983; 2010 1739 Annex 1 No II 14, 3387 No 3; 2013 3215 Annex No 1; 2019 625 No II 1]
-[^29]: [AS 2019 639]
-[^30]: The amendments may be consulted under AS 2022 491.
-[^31]: The coordination provisions may be consulted under AS 2022 491..
+[^27]: Inserted by No I of the FA of 17 June 2022 (Employment Contract for the Head of the FDPIC), in force since 1 Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
+[^28]: BRB of 31 Aug. 2022.
+[^29]: [AS 1993 1945; 1997 2372 No II; 1998 1546 Art. 31, 1999 2243 Art. 25; 2006 2197 Annex No 26, 2319 Annex No 4; 2007 4983; 2010 1739 Annex 1 No II 14, 3387 No 3; 2013 3215 Annex No 1; 2019 625 No II 1]
+[^30]: [AS 2019 639]
+[^31]: The amendments may be consulted under AS 2022 491.
+[^32]: The coordination provisions may be consulted under AS 2022 491..

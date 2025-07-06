@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/491"
 title: "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)"
 short: "LPD"
 lang: "fr"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2022-491-20250401-fr-xml-1.xml"
+version: "2025-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250707/fr/xml/fedlex-data-admin-ch-eli-cc-2022-491-20250707-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur la protection des données
 
 (LPD)
 
-du 25 septembre 2020 (État le 1<sup>er</sup> avril 2025)
+du 25 septembre 2020 (État le 7 juillet 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -880,7 +880,7 @@ Le PFPDT tient un registre des activités de traitement des organes fédéraux. 
 
 <sup>1</sup> Le PFPDT remet annuellement un rapport sur son activité à l’Assemblée fédérale. Il transmet simultanément ce rapport au Conseil fédéral. Le rapport est publié.
 
-<sup>2</sup> S’il en va de l’intérêt général, le PFPDT informe le public de ses constatations et de ses décisions.
+<sup>2</sup> S’il en va de l’intérêt général, le PFPDT informe le public de ses constatations et de ses décisions.[^23]
 
 ###### Art. 58 Autres tâches
 
@@ -893,7 +893,7 @@ Le PFPDT a notamment les autres tâches suivantes:
 - c. sensibiliser le public, en particulier les personnes vulnérables, à la protection des données personnelles;
 - d. fournir sur demande à la personne concernée des informations sur l’exercice de ses droits;
 - e. se prononcer sur les projets d’actes législatifs fédéraux et de mesures fédérales impliquant des traitements de données;
-- f. assumer les tâches qui lui sont conférées par la loi du 17 décembre 2004 sur la transparence[^23] ou par d’autres lois fédérales;
+- f. assumer les tâches qui lui sont conférées par la loi du 17 décembre 2004 sur la transparence[^24] ou par d’autres lois fédérales;
 - g. élaborer des outils valant recommandations de bonne pratique à l’attention des responsables du traitement, des sous-traitants et des personnes concernées; ce faisant, il tient compte des particularités des différents secteurs, ainsi que du besoin de protection des personnes vulnérables.
 
 <sup>2</sup> Il peut conseiller les organes fédéraux, même s’ils ne sont pas soumis à sa surveillance en vertu des art. 2 et 4. Les organes fédéraux peuvent lui donner accès à leurs dossiers.
@@ -956,7 +956,7 @@ Sont punies d’une amende de 250 000 francs au plus les personnes privées qui,
 
 ###### Art. 64 Infractions commises dans une entreprise
 
-<sup>1</sup> Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^24] sont applicables aux infractions commises dans une entreprise.
+<sup>1</sup> Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^25] sont applicables aux infractions commises dans une entreprise.
 
 <sup>2</sup> Lorsque l’amende entrant en ligne de compte ne dépasse pas 50 000 francs et que l’enquête rendrait nécessaires à l’égard des personnes punissables selon l’art. 6 DPA des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de l’amende à leur place.
 
@@ -995,15 +995,15 @@ La présente loi ne s’applique ni aux enquêtes du PFPDT pendantes au moment d
 
 ###### Art. 71 Disposition transitoire concernant les données concernant des personnes morales
 
-Pour les organes fédéraux, les dispositions d’autres actes de droit fédéral qui font référence à des données personnelles continuent de s’appliquer au traitement des données concernant des personnes morales pendant les cinq ans suivant l’entrée en vigueur de la présente loi. Pendant ce délai, les organes fédéraux peuvent en particulier continuer à communiquer des données concernant des personnes morales selon l’art. 57*s*, al. 1 et 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^25] s’il existe une base légale permettant de communiquer des données personnelles.
+Pour les organes fédéraux, les dispositions d’autres actes de droit fédéral qui font référence à des données personnelles continuent de s’appliquer au traitement des données concernant des personnes morales pendant les cinq ans suivant l’entrée en vigueur de la présente loi. Pendant ce délai, les organes fédéraux peuvent en particulier continuer à communiquer des données concernant des personnes morales selon l’art. 57*s*, al. 1 et 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^26] s’il existe une base légale permettant de communiquer des données personnelles.
 
 ###### Art. 72 Disposition transitoire relative à l’élection et à la fin des rapports de travail du préposé
 
 <sup>1</sup> L’ancien droit s’applique à l’élection et à la fin des rapports de travail du préposé jusqu’à la fin de la législature au cours de laquelle la présente loi entre en vigueur.
 
-<sup>2</sup> Si, lors de la première élection du préposé par l’Assemblée fédérale (Chambres réunies), l’ancien titulaire du poste est élu, le nouveau mandat du préposé commence le jour suivant l’élection.[^26]
+<sup>2</sup> Si, lors de la première élection du préposé par l’Assemblée fédérale (Chambres réunies), l’ancien titulaire du poste est élu, le nouveau mandat du préposé commence le jour suivant l’élection.[^27]
 
-###### Art. 72a[^27] Disposition transitoire concernant les rapports de travail du préposé
+###### Art. 72a[^28] Disposition transitoire concernant les rapports de travail du préposé
 
 Les rapports de travail du préposé établis en vertu de l’ancien droit sont régis par celui-ci.
 
@@ -1017,7 +1017,7 @@ La coordination avec d’autres actes est réglée dans l’annexe 2.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2023[^28]
+Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2023[^29]
 
 Annexe 1
 
@@ -1029,20 +1029,20 @@ I
 
 Sont abrogés:
 
-- 1. la loi fédérale du 19 juin 1992 sur la protection des données[^29];
-- 2. la loi du 28 septembre 2018 sur la protection des données Schengen[^30].
+- 1. la loi fédérale du 19 juin 1992 sur la protection des données[^30];
+- 2. la loi du 28 septembre 2018 sur la protection des données Schengen[^31].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^31]
+…[^32]
 
 Annexe 2
 
 (art. 73)
 
-# Coordination avec d’autres actes[^32]
+# Coordination avec d’autres actes[^33]
 
 [^1]: RS 101
 [^2]: FF 2017 6565
@@ -1066,13 +1066,14 @@ Annexe 2
 [^20]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
 [^21]: RS 172.021
 [^22]: RS 172.021
-[^23]: RS 152.3
-[^24]: RS 313.0
-[^25]: RS 172.010
-[^26]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
+[^23]: Erratum de la CdR de l'Ass. féd. du 2 juil. 2025, publié le 7 juil. 2025, ne concerne que le texte italien (RO 2025 444).
+[^24]: RS 152.3
+[^25]: RS 313.0
+[^26]: RS 172.010
 [^27]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
-[^28]: ACF du 31 août 2022
-[^29]: [RO 1993 1945; 1997 2372 ch. II; 1998 1546 art. 31, 1586; 1999 2243 art. 25; 2006 2197 annexe ch. 26, 2319 annexe ch. 4; 2007 4983; 2010 1739 annexe 1 ch. II 14, 3387 ch. 3; 2013 3215 annexe ch. 1; 2019 625 ch. II 1]
-[^30]: [RO 2019 639]
-[^31]: Les mod. peuvent être consultées au RO 2022 491.
-[^32]: Les disp. de coordination peuvent être consultées au RO 2022 491.
+[^28]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
+[^29]: ACF du 31 août 2022
+[^30]: [RO 1993 1945; 1997 2372 ch. II; 1998 1546 art. 31, 1586; 1999 2243 art. 25; 2006 2197 annexe ch. 26, 2319 annexe ch. 4; 2007 4983; 2010 1739 annexe 1 ch. II 14, 3387 ch. 3; 2013 3215 annexe ch. 1; 2019 625 ch. II 1]
+[^31]: [RO 2019 639]
+[^32]: Les mod. peuvent être consultées au RO 2022 491.
+[^33]: Les disp. de coordination peuvent être consultées au RO 2022 491.
