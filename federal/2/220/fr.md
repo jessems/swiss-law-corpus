@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20250101-fr-xml-33.xml"
+version: "2025-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20250708/fr/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20250708-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>complétant le Code civil suisse
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (État le 1<sup>er</sup> janvier 2025)
+du 30 mars 1911 (État le 8 juillet 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -9036,7 +9036,7 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 #### B. …
 
-###### Art. 663b<sup>bis</sup>[^444]
+###### Art. 663b<sup>bis</sup> [^444]
 
 ###### Art. 663c[^445]
 
@@ -17447,7 +17447,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 [^430]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^431]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^432]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^433]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^433]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353). Erratum de la CdR de l'Ass. féd. du 2 juil. 2025, publié le 8 juil. 2025, ne concerne que le texte italien (RO 2025 447).
 [^434]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^435]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^436]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
