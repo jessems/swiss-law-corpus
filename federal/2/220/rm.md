@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 lang: "rm"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20250101/rm/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20250101-rm-xml-17.xml"
+version: "2025-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20250708/rm/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20250708-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Lescha federala<br>davart la cumplettaziun dal Cudesch civil svizzer<br>(Tschintgavla part: Dretg d’obligaziuns)
 
-dals 30 da mars 1911 (versiun dal 1. da schaner 2025)
+dals 30 da mars 1911 (versiun dal 8 da fanadur 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -4203,7 +4203,7 @@ Il dretg dal congedi da 2 emnas da l’auter genitur ha:
 
 ##### b. En cas da mort da la mamma
 
-###### Art. 329g<sup>bis</sup>[^141]
+###### Art. 329g<sup>bis</sup><sup></sup>[^141]
 
 <sup>1</sup> Sche la mamma mora il di da la naschientscha u durant las 14 emnas suenter la naschientscha, ha l’auter genitur il dretg d’in congedi da 14 emnas; quest congedi sto vegnir retratg a partir dal di suenter la mort en furma da dis consecutivs.
 
@@ -9036,7 +9036,7 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 #### B. …
 
-###### Art. 663b<sup>bis</sup>[^441]
+###### Art. 663b<sup>bis</sup> [^441]
 
 ###### Art. 663c[^442]
 
@@ -9626,7 +9626,7 @@ Sche la radunanza generala refusa la proposta, pon ils acziunaris pretender enta
 
 ##### 7. Custs da l’examinaziun speziala
 
-###### Art. 697h<sup>bis</sup>[^517]
+###### Art. 697h<sup>bis</sup> [^517]
 
 <sup>1</sup> La societad surpiglia ils custs da l’examinaziun speziala. Ella paja er eventualas anticipaziuns dals custs.
 
@@ -17426,7 +17426,7 @@ Il Cussegl federal fixescha l’entrada en vigur.
 [^427]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^428]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^429]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^430]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^430]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399). La rectificaziun da la CdR da la AF dals 2 da fanadur 2025, publitgada ils 8 da fanadur 2025, concerna mo il text talian (AS 2025 447).
 [^431]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^432]: Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745).
 [^433]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
