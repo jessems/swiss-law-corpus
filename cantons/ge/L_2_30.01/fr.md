@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249948/fr"
+version: "2025-07-09"
+source: "https://www.lexfind.ch/tolv/254541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2025
+Dernières modifications au 9 juillet 2025
 
 Règlement d’application de la loi
 sur l’énergie
@@ -1103,36 +1103,39 @@ Le point de raccordement au réseau se situe dans la sous-station du bâtiment r
 les installations appartenant au réseau thermique structurant de celles appartenant à la personne propriétaire
 du bâtiment.
 2
+L'obligation de raccordement visée à l'article 22, alinéa 6, de la loi ne s'applique pas aux bâtiments dont la
+sous-station présente une puissance thermique nominale inférieure à 50 kW.(41)
+3
 Le raccordement à un réseau thermique structurant est formalisé par la signature de l'offre de raccordement
 avec les Services industriels de Genève, pour le raccordement et la fourniture d’énergie thermique. Le bâtiment
 est considéré comme étant raccordé à un réseau thermique structurant, d’un point de vue administratif, dès la
-mise en service d’une installation provisoire ou définitive.
-3
-Les prescriptions des articles 12I et 12J sont respectées.
+mise en service d’une installation provisoire ou définitive.(41)
 4
+Les prescriptions des articles 12I et 12J sont respectées.(41)
+5
 Au plus tard 30 jours avant le début des travaux de raccordement de l’installation provisoire ou définitive, la
 personne propriétaire remet au département une déclaration attestant la conformité de l'installation aux
 prescriptions applicables et indiquant le taux d'énergie renouvelable et de récupération fournie par les réseaux
 thermiques structurants. La procédure d'autorisation de construire prévue par la loi sur les constructions et les
-installations diverses, du 14 avril 1988, est réservée.
-5
+installations diverses, du 14 avril 1988, est réservée.(41)
+6
 La déclaration de conformité visée à l'alinéa 4 du présent article est mise à jour lorsque le bâtiment raccordé
 fait l'objet de travaux impliquant une adaptation de ses besoins thermiques, notamment en cas de rénovation
-énergétique ou de surélévation du bâtiment. Elle est jointe au dossier d'autorisation de construire.
+énergétique ou de surélévation du bâtiment. Elle est jointe au dossier d'autorisation de construire.(41)
 Reprise et rétribution de l'énergie
-6
-Les Services industriels de Genève reprennent l'énergie thermique non fossile mise à disposition par des
-producteurs tiers dont les bâtiments sont raccordés ou raccordables aux réseaux thermiques structurants.
 7
-L'énergie thermique est reprise et rétribuée par les Services industriels de Genève à des conditions permettant
-sa valorisation et dans le respect des conditions techniques de l'article 22 de la loi.
+Les Services industriels de Genève reprennent l'énergie thermique non fossile mise à disposition par des
+producteurs tiers dont les bâtiments sont raccordés ou raccordables aux réseaux thermiques structurants.(41)
 8
+L'énergie thermique est reprise et rétribuée par les Services industriels de Genève à des conditions permettant
+sa valorisation et dans le respect des conditions techniques de l'article 22 de la loi.(41)
+9
 La demande de reprise est adressée aux Services industriels de Genève et doit notamment contenir toutes
 les informations utiles, en particulier l'origine de l'énergie produite, sa quantité et son coût de production, ainsi
-que l'ensemble des éléments techniques liés aux modalités de reprise.
-9
+que l'ensemble des éléments techniques liés aux modalités de reprise.(41)
+10
 Les producteurs tiers ne peuvent en aucun cas fournir et revendre eux-mêmes à des tiers l’énergie qu’ils
-produisent et qui est injectée dans les réseaux thermiques structurants.
+produisent et qui est injectée dans les réseaux thermiques structurants.(41)
 
 Section 4(19)
 
@@ -1140,15 +1143,15 @@ Indice de dépense de chaleur
 
 Art. 14(35) Indice de dépense de chaleur et mesures en cas de dépassement du seuil
 Seuil et dépassement significatif
-1
-Le seuil d'indice de dépense de chaleur prévu aux articles 15C, alinéa 4, et 22F, alinéa 5, de la loi, est de
-125 kWh/m2.an (450 MJ/m2.an). Il y a dépassement du seuil d'indice de dépense de chaleur lorsque l'indice de
-dépense de chaleur moyen des 3 dernières années est supérieur à cette valeur.
 Source SILGENEVE PUBLIC, 15
 
 rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
-2
+1
 
+Le seuil d'indice de dépense de chaleur prévu aux articles 15C, alinéa 4, et 22F, alinéa 5, de la loi, est de
+125 kWh/m2.an (450 MJ/m2.an). Il y a dépassement du seuil d'indice de dépense de chaleur lorsque l'indice de
+dépense de chaleur moyen des 3 dernières années est supérieur à cette valeur.
+2
 Il y a dépassement significatif du seuil d'indice de dépense de chaleur au sens de l'article 15C, alinéa 4, de la
 loi lorsque l'indice de dépense de chaleur moyen des 3 dernières années est supérieur à 222 kWh/m2.an
 (800 MJ/m2.an) jusqu'au 31 décembre 2026, supérieur à 180k Wh/m2.an (650 MJ/m2.an) dès le 1er janvier 2027
@@ -1219,13 +1222,14 @@ En cas de réclamation visée à l'alinéa 4, la personne propriétaire peut man
 du réseau visé à l'alinéa 2 en lui communiquant toutes les données nécessaires au calcul de l'indice de dépense
 de chaleur. La personne mandatée procède au calcul et communique le résultat au département et à la
 personne propriétaire.
-7
-Lorsque l'indice de dépense de chaleur moyen des 3 dernières années d'un bâtiment d'habitation alimenté
-par une seule centrale de chauffe et comprenant moins de 5 preneurs de chaleur est inférieur ou égal au seuil
-de 125 kWh/m2.an (450 MJ/m2.an), la personne propriétaire est dispensée de l'obligation de calcul de l'indice
 Source SILGENEVE PUBLIC, 16
 
 rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
+7
+
+Lorsque l'indice de dépense de chaleur moyen des 3 dernières années d'un bâtiment d'habitation alimenté
+par une seule centrale de chauffe et comprenant moins de 5 preneurs de chaleur est inférieur ou égal au seuil
+de 125 kWh/m2.an (450 MJ/m2.an), la personne propriétaire est dispensée de l'obligation de calcul de l'indice
 de dépense de chaleur visée à l'alinéa 1. L'indice de dépense de chaleur doit à nouveau être calculé pendant
 3 années consécutives après des travaux d'amélioration énergétique, soit notamment d'isolation d'un élément
 de l'enveloppe du bâtiment, d'installation de panneaux solaires thermiques, de remplacement des fenêtres ou
@@ -1292,17 +1296,17 @@ Protection de l’espace privatif
 Dans le cadre des bâtiments neufs et lorsque la technique le permet, les dispositifs de mesure doivent pouvoir
 être relevés et entretenus hors de l’espace privatif.
 Art. 14D(19) Décompte
-Modèle
 Source SILGENEVE PUBLIC, 17
 
 rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
-1
-
+Modèle
 La répartition des frais doit être effectuée conformément au modèle de décompte individuel recommandé par
 la Confédération.
 Présentation
 2
 Le décompte individuel annuel envoyé au preneur doit être présenté de manière à permettre sa vérification.
+1
+
 Art. 14E(19) Décompte individuel des frais d’eau chaude
 Champ d’application
 1
@@ -1364,14 +1368,14 @@ e) enregistrement des principales températures de départ et de retour, de la t
 représentatifs, ainsi que de la température extérieure.
 3
 Les données des 3 dernières années civiles sont remises au département sur demande.
-4
-A la suite de travaux énergétiques, les systèmes de régulation et de suivi, ainsi que l’équilibrage hydraulique,
-sont adaptés aux nouveaux besoins thermiques.
 Source SILGENEVE PUBLIC, 18
 
 rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
-5
+4
 
+A la suite de travaux énergétiques, les systèmes de régulation et de suivi, ainsi que l’équilibrage hydraulique,
+sont adaptés aux nouveaux besoins thermiques.
+5
 La régulation évite la fourniture de prestations non nécessaires en tenant compte des variations horaires et
 saisonnières ainsi que des conditions extérieures et intérieures.
 6
@@ -1446,15 +1450,14 @@ collectivité publique.
 Le montant de la subvention accordée en application de l’article 16A est déterminé sur la base de directives
 établies par le département qui tiennent compte notamment de l’efficacité économique et énergétique de
 l’installation en accord avec les objectifs de la loi.(8)
+Source SILGENEVE PUBLIC, 19
+
+rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
 Art. 21(2)
 
 Requête
 Généralités
-Source SILGENEVE PUBLIC, 19
-
-rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
 1
-
 Le requérant doit produire toutes les pièces permettant l’examen de sa requête tant du point de vue technique,
 énergétique que financier. Les requêtes dont l’objet n’est pas fondé sur des lois vérifiées de la physique sont
 écartées d’emblée.
@@ -1530,12 +1533,13 @@ a) de sensibiliser le public à la gestion économe et rationnelle des ressource
 b) d’informer le public des facilités administratives dont il peut disposer;
 c) de promouvoir les mesures techniques adaptées aux objectifs de la loi.
 Art. 26
+
 Formation et perfectionnement
-En collaboration avec les services des administrations cantonale et communales, les établissements et
-fondations de droit public, notamment les Services industriels de Genève, les établissements d’enseignement,
 Source SILGENEVE PUBLIC, 20
 
 rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
+En collaboration avec les services des administrations cantonale et communales, les établissements et
+fondations de droit public, notamment les Services industriels de Genève, les établissements d’enseignement,
 ainsi qu’avec les entreprises du secteur privé, le département organise périodiquement des cours de formation
 ou de perfectionnement ouverts à toute personne intéressée par les techniques de production, de distribution
 et de gestion de l’énergie.
@@ -1610,12 +1614,13 @@ valeur et de l’entretien du
 perte ou de dégâts
 matériel et d’un amortissement
 sur 5 ans
-Pénalité de retard : 50% en sus
-du montant prévu pour le prêt à
-chaque échéance dépassée
+
 Source SILGENEVE PUBLIC, 21
 
 rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
+Pénalité de retard : 50% en sus
+du montant prévu pour le prêt à
+chaque échéance dépassée
 Dégât, perte ou destruction :
 remise en état du matériel à
 concurrence de sa valeur
@@ -1703,13 +1708,14 @@ thermique si
 120 mm
 
 λ : conductivité thermique du matériau isolant en W/mK
+Source SILGENEVE PUBLIC, 22
+
+rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
+
 2.
 
 Isolation des canaux d'aération, des tuyaux ainsi que des appareils de ventilation et de
 climatisation
-Source SILGENEVE PUBLIC, 22
-
-rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
 
 Les canaux d’aération, les tuyaux ainsi que les appareils de ventilation et de climatisation, au sens de l'article
 12E, alinéa 3, sont protégés contre les transmissions de chaleur (perte ou prise de chaleur) en fonction de la
@@ -1952,15 +1958,12 @@ moyenne des valeurs limites à respecter pour les intervalles inférieur et sup�
 II. Ventilation
 La vitesse de l'air, au sens de l'article 12G, alinéa 4, rapportée à la section nette, est inférieure à 2 mètres par
 seconde (m/s) dans les appareils et ne dépasse pas la vitesse ci-dessous dans les gaines de distribution :
-Débit
-jusqu'à 1 000 m3/h
-
-Vitesse d'air
-3 m/s
-
 Source SILGENEVE PUBLIC, 23
 
 rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
+
+Débit
+jusqu'à 1 000 m3/h
 jusqu’à 2 000 m3/h
 jusqu’à 4 000 m3/h
 jusqu’à 10 000 m3/h
@@ -1968,6 +1971,8 @@ au-delà de 10 000 m3/h
 
 RSG
 
+Vitesse d'air
+3 m/s
 4 m/s
 5 m/s
 6 m/s
@@ -2021,9 +2026,6 @@ n.t. : 1/1, section 2 du chap. III, 10 (note),
 11 (note), 12 (note), section 1 du chap.
 IV, 13, 13A/1, 13B, 13E, 13F, 13H,
 section 4 du chap. IV, 14, 14B/2, 16A/2,
-18;
-a. : section 3 du chap. III, 13D/3, 14B/9,
-section 4 du chap. IV, sous-section 1 de
 
 Date
 d'adoption
@@ -2086,6 +2088,9 @@ vigueur
 Source SILGENEVE PUBLIC, 24
 
 rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
+18;
+a. : section 3 du chap. III, 13D/3, 14B/9,
+section 4 du chap. IV, sous-section 1 de
 la section 4 du chap. IV, 14G, section 5
 du chap. IV, 26A
 20. n.t. : 12J/10
@@ -2140,6 +2145,7 @@ ACST/22/2022)
 (19/2)
 40. n. : 13P, 30/7;
 n.t. : section 3A du chap. IV
+41. n. : (d. : 13P/2-9 >> 13P/3-10) 13P/2
 
 07.12.2010
 15.05.2012
@@ -2213,4 +2219,11 @@ n.t. : section 3A du chap. IV
 
 01.01.2025
 
+02.07.2025
+
+09.07.2025
 Source SILGENEVE PUBLIC, 25
+
+rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
+
+Source SILGENEVE PUBLIC, 26
