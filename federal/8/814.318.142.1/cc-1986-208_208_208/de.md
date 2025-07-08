@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 short: "LRV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20240101-de-xml-17.xml"
+version: "2025-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250709/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250709-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Luftreinhalte-Verordnung
 
 (LRV)
 
-vom 16. Dezember 1985 (Stand am 1. Januar 2024)
+vom 16. Dezember 1985 (Stand am 9. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -731,7 +731,7 @@ Für die Begrenzung der einzelnen Inhaltsstoffe des Staubes gelten die Anforderu
 | Thallium | und seine Verbindungen | Tl | 1 |
 | Vanadium | und seine Verbindungen | V | 3 |
 | Zinn | und seine Verbindungen | Sn | 3 |
-| <sup>1</sup> Soweit nicht als krebserzeugende Verbindung nach Ziffer 8 erfasst.<sup>2</sup> Soweit leicht löslich. | [tab] | [tab] |  |
+| <sup>1</sup> Soweit nicht als krebserzeugende Verbindung nach Ziffer 8 erfasst.<sup>2</sup> Soweit leicht löslich. |  |  |  |
 
 ## 6 Anorganische gas- oder dampfförmige Stoffe
 
@@ -1908,7 +1908,7 @@ Die Emissionen dürfen folgende Werte nicht überschreiten:
 |  |  |  |  | Feuerungswärmeleistung |
 |---|---|---|---|---|
 |  |  | <br>bis 1 MW | über 1 MW <br>bis 10 MW | über <br>10 MW |
-| – Bezugsgrösse: | [tab] | [tab] | [tab] | [tab] |
+| – Bezugsgrösse: |  |  |  |  |
 | Die Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von | <br>% vol | <br>13 | <br>11 | <br>11 |
 | – Feststoffe insgesamt: | mg/m<sup>3</sup> | 20 | 20 | 10 |
 | – Kohlenmonoxid (CO) | mg/m<sup>3</sup> | 500 | 250 | 150 |
@@ -2268,7 +2268,7 @@ Heizöl «Mittel» und «Schwer» dürfen nicht in Anlagen oder betrieblichen Ei
 | – Bezugsgrösse:Die Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von | % vol | 7 | 7 | 7 | 7 | 7 | 6 |
 | – Feststoffe insgesamt: | mg/m<sup>3</sup> | 100 | 50 | 20 | 20 | 10 | 10 |
 | – Kohlenmonoxid (CO) | mg/m<sup>3</sup> | 2500 | 1000 | 1000 | 150 | 150 | 150 |
-| – Schwefeloxide (SO<sub>x</sub>), angegeben als Schwefeldioxid (SO<sub>2</sub>) | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
+| – Schwefeloxide (SO<sub>x</sub>), angegeben als Schwefeldioxid (SO<sub>2</sub>) |  |  |  |  |  |  |  |
 | – Wirbelschichtfeuerungen | mg/m<sup>3</sup> | – | – | – | 350 | 350 | 200 |
 | – andere Feuerungen bei Einsatz von Steinkohle | mg/m<sup>3</sup> | – | – | – | 1300 | 350 | 150 |
 | – sonstige Anlagen | mg/m<sup>3</sup> | – | – | – | 1000 | 350 | 150 |
@@ -2682,7 +2682,7 @@ In Gasen nach Ziffer 41 Buchstaben a und b darf der Schwefelgehalt den Wert von 
 | – Schwefelgehalt | mg/kg | – | 10,0 | EN ISO 13032, EN ISO 20846, EN ISO 20884 |
 | – Bleigehalt | mg/l | – | 5,0 | EN 237 |
 | Hinweise:<sup>a</sup> Die Prüfergebnisse sind nach der Norm EN ISO 4259 «Petroleum products – determination and application of precision data in relation to methods of test» zu beurteilen. |  |  |  |  |
-| <sup>b</sup> Für die Prüfung massgebende (gemeinsame) Normen:– EN: Norm des Europäischen Komitees für Normung CEN– ISO: Norm der Internationalen Normenorganisation ISODiese Normen kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch. |  |  |  |  |
+| <sup>b</sup> Für die Prüfung massgebende (gemeinsame) Normen:– EN: Norm des Europäischen Komitees für Normung CEN– ISO: Norm der Internationalen Normenorganisation ISODiese Normen kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch . |  |  |  |  |
 | <sup>c</sup> Für Normalbenzin muss abweichend von dieser Tabelle die ROZ mindestens 91 und die MOZ mindestens 81 betragen. |  |  |  |  |
 | <sup>d</sup> Gilt für Benzine, welche vom 1. Mai bis 30. September verbraucht werden. |  |  |  |  |
 | <sup>e</sup> Andere Monoalkohole und Ether mit einem Siedepunkt nicht höher als 210 °C. |  |  |  |  |
@@ -2710,7 +2710,7 @@ Dieselöl darf gewerbsmässig nur eingeführt oder in Verkehr gebracht werden, w
 | – Schwefelgehalt | mg/kg | – | 10,0 | EN ISO 20846, EN ISO 20884, EN ISO 13032 |
 | Hinweise: |  |  |  |  |
 | <sup>a</sup> Die Prüfergebnisse sind nach der Norm EN ISO 4259 «Petroleum products – determination and application of precision data in relation to methods of test» zu beurteilen. |  |  |  |  |
-| <sup>b</sup> Für die Prüfung massgebende (gemeinsame) Normen:– EN: Norm des Europäischen Komitees für Normung CEN– ISO: Norm der Internationalen Normenorganisation ISODiese Normen kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch. |  |  |  |  |
+| <sup>b</sup> Für die Prüfung massgebende (gemeinsame) Normen:– EN: Norm des Europäischen Komitees für Normung CEN– ISO: Norm der Internationalen Normenorganisation ISODiese Normen kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch . |  |  |  |  |
 | c Für Winterqualitäten muss die Cetanzahl abweichend von dieser Tabelle mindestens den Anforderungen nach SN EN 590 entsprechen. |  |  |  |  |
 
 Anhang 6
@@ -2973,23 +2973,23 @@ Anhang 7
 [^73]: SR 814.81
 [^74]: Bezugsquelle: Schweizerische Unfallversicherungsanstalt SUVA, Postfach, 6002 Luzern.
 [^75]: SR 814.600
-[^76]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^77]: ISO 13331 Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^78]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^76]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^77]: ISO 13331 Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^78]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^79]: Bezugsquelle: Forschungsanstalt Agroscope Reckenholz-Tänikon ( ART ), 8356 Ettenhausen.
 [^80]: Bezugsquelle: Institut für Nutztierwissenschaften, ETH-Zentrum, 8092 Zürich.
 [^81]: SR 814.610
-[^82]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^83]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^82]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^83]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^84]: SR 730.02
-[^85]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^85]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^86]: Hinweis: Als Emissionsgrenzwerte für Schwefeldioxide sind einzusetzen: a. für Heizöl «Extra leicht»: G = 330 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol); b. für Gas: G = 38 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol).
 [^87]: ABl. L 59 vom 27.02.1998, S. 1; zuletzt geändert durch Richtlinie 2012/46/EU, ABl. L 353 vom 06.12.2012, S. 80.
-[^88]: UNECE-Reglement Nr. 49 vom 15. April 1982 über einheitliche Vorschriften der zu ergreifenden Massnahmen zur Reduktion der gasförmigen Schadstoffemissionen sowie der Partikelemissionen von Selbstzündungsmotoren zum Antrieb von Fahrzeugen sowie zur Reduktion von gasförmigen Schadstoffemissionen von Fremdzündungsmotoren zum Antrieb von Fahrzeugen, die mit Erdgas oder mit Flüssiggas betrieben werden; zuletzt geändert durch Änderungsserie 04 Ergänzung 8, in Kraft seit 22. Januar 2015, Annex 4C, Particle Number Measurement Test Procedure. Bezugsquelle: www.unece.org. Dieses Reglement kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
+[^88]: UNECE-Reglement Nr. 49 vom 15. April 1982 über einheitliche Vorschriften der zu ergreifenden Massnahmen zur Reduktion der gasförmigen Schadstoffemissionen sowie der Partikelemissionen von Selbstzündungsmotoren zum Antrieb von Fahrzeugen sowie zur Reduktion von gasförmigen Schadstoffemissionen von Fremdzündungsmotoren zum Antrieb von Fahrzeugen, die mit Erdgas oder mit Flüssiggas betrieben werden; zuletzt geändert durch Änderungsserie 04 Ergänzung 8, in Kraft seit 22. Januar 2015, Annex 4C, Particle Number Measurement Test Procedure. Bezugsquelle: www.unece.org . Dieses Reglement kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
 [^89]: Siehe Fussnote zu Art. 19b Abs. 1bis.
-[^90]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^91]: UNECE-Reglement Nr. 132 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Nachrüst-Abgasreinigungsanlagen (REC) für schwere Nutzfahrzeuge, land- und forstwirtschaftliche Traktoren und für mobile Maschinen und Geräte, ausgerüstet mit Kompressionszündungsmotoren; geändert durch Änderungsserie 01, in Kraft seit 22. Jan. 2015 (Add.131 Rev.1). Bezugsquelle: www. unece.org. Dieses Reglement kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
+[^90]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^91]: UNECE-Reglement Nr. 132 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Nachrüst-Abgasreinigungsanlagen (REC) für schwere Nutzfahrzeuge, land- und forstwirtschaftliche Traktoren und für mobile Maschinen und Geräte, ausgerüstet mit Kompressionszündungsmotoren; geändert durch Änderungsserie 01, in Kraft seit 22. Jan. 2015 (Add.131 Rev.1). Bezugsquelle: www.unece.org . Dieses Reglement kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
 [^92]: Siehe Fussnote zu Art. 19b Abs. 1bis.
-[^93]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^94]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^95]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^93]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^94]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^95]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
