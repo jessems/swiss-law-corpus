@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.50"
 title: "Règlement d'application de l'ordonnance fédérale sur la fixation de nombres maximaux de médecins qui fournissent des prestations ambulatoires"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/235898/fr"
+version: "2025-07-09"
+source: "https://www.lexfind.ch/tolv/254540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31847"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la fixat
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2024
+Dernières modifications au 9 juillet 2025
 
 Règlement d'application de
 l'ordonnance fédérale sur la
@@ -38,11 +38,11 @@ Chapitre I
 
 Dispositions générales
 
-Art. 1
+Art. 1(2)
 Objet
 Le présent règlement a pour objet de mettre en œuvre la limitation du nombre de médecins qui fournissent des
 prestations ambulatoires à la charge de l'assurance obligatoire des soins au sens de l'article 55a de la loi
-fédérale, conformément à l'article 9 de l'ordonnance fédérale.
+fédérale, conformément à l'ordonnance fédérale.
 Art. 2
 Conditions générales d’admission
 Toute demande d’admission soumise à limitation au sens de l’article 55a de la loi fédérale et du présent
@@ -50,13 +50,15 @@ règlement s’examine simultanément avec les conditions d’admission des arti
 fédérale, ayant pour but d’assurer des prestations appropriées et d’une qualité de haut niveau.
 Art. 3
 Autorité compétente
-1 Sur délégation du département chargé de la santé (ci-après : département), l’office cantonal de la santé (ciaprès : l’office cantonal(1)) est chargé de l'exécution de l'ordonnance fédérale, sous réserve des compétences
+1
+Sur délégation du département chargé de la santé (ci-après : département), l’office cantonal de la santé (ciaprès : l’office cantonal(1)) est chargé de l'exécution de l'ordonnance fédérale, sous réserve des compétences
 que la législation fédérale et cantonale attribue à une autre instance.
-2 Une commission quadripartite consultative se réunit au moins une fois par trimestre afin de suivre la mise en
-œuvre de l'article 9 de l'ordonnance fédérale et d’informer le département de l'évolution des besoins de
-couverture en soins de la population; elle peut, dans ce contexte, recommander la levée provisoire de la
-limitation de l'admission pour certains domaines de spécialisation, en précisant, cas échéant, la sous-spécialité
-concernée, en s'appuyant sur des données factuelles et objectives qu'elle partage avec le département.
+2
+Une commission quadripartite consultative se réunit au moins une fois par trimestre afin de suivre la mise en
+œuvre de l'ordonnance fédérale et d’informer le département de l'évolution des besoins de couverture en soins
+de la population; elle peut, dans ce contexte, recommander la levée provisoire de la limitation de l'admission
+pour certains domaines de spécialisation, en précisant, cas échéant, la sous-spécialité concernée, en
+s'appuyant sur des données factuelles et objectives qu'elle partage avec le département.(2)
 
 Chapitre II
 
@@ -80,45 +82,57 @@ b) les médecins qui exerçaient à la charge de l’assurance obligatoire des s
 d’un hôpital ou dans une institution visée à l’article 35, alinéa 2, lettre n, de la loi fédérale, avant l’entrée
 en vigueur du présent règlement, s’ils poursuivent leur activité dans le domaine ambulatoire du même
 hôpital ou dans la même institution. L'article 18 du présent règlement est réservé.
-Art. 6
+Art. 6(2)
 Détermination des nombres maximaux
-1 Les nombres maximaux constituent l’offre cantonale de médecins exerçant à la charge de l’assurance
-obligatoire des soins en équivalents temps plein dans chaque domaine de spécialisation et correspondent à
-une couverture économique répondant aux besoins.
-2 Cette offre détaillée est annexée au présent règlement (annexe A).
+1
+Les nombres maximaux de médecins admis, dans chaque domaine de spécialisation soumis à limitation, sont
+fixés conformément à l’ordonnance fédérale.
+2
+Ces nombres détaillés, compte tenu des critères et principes méthodologiques applicables à la fixation des
+nombres maximaux, sont annexés au présent règlement (annexe A).
 Art. 7
 Limitation de l'admission
-1 Une admission à facturer à la charge de l'assurance obligatoire des soins ne peut être délivrée que si le
+1
+Une admission à facturer à la charge de l'assurance obligatoire des soins ne peut être délivrée que si le
 nombre maximum de médecins par domaine de spécialisation fixé par l'annexe A n'est pas atteint.
-2 En fonction des besoins en soins de la population, en particulier dans une sous-spécialité médicale ou pour
+2
+En fonction des besoins en soins de la population, en particulier dans une sous-spécialité médicale ou pour
 des raisons d’intérêt public, l’office cantonal(1) peut décider de ne pas appliquer momentanément de limitation
 d'admission dans un ou plusieurs domaines de spécialisation, ou dans un périmètre géographique du canton.
 Art. 8
 Liste d'attente
-1 Une liste d’attente par domaine de spécialisation est établie par l’office cantonal (1).
-2 Elle est gérée de manière chronologique, la date de réception du dossier complet déterminant le rang du
+1
+Une liste d’attente par domaine de spécialisation est établie par l’office cantonal(1).
+2
+Elle est gérée de manière chronologique, la date de réception du dossier complet déterminant le rang du
 médecin dans cette liste.
-3 Si le premier médecin de la liste renonce à une admission à facturer à la charge de l'assurance obligatoire
+3
+Si le premier médecin de la liste renonce à une admission à facturer à la charge de l'assurance obligatoire
 des soins lorsque celle-ci lui est proposée, il est considéré comme ayant renoncé et son inscription est rayée
 de la liste. Une information écrite est alors adressée au médecin concerné.
 Art. 9
 
 Obligations de communication
 En général
-1 Conformément à l’article 55a, alinéa 4, de la loi fédérale, les fournisseurs de prestations, les assureurs et leurs
-fédérations respectives communiquent gratuitement au canton, soit pour lui l’office cantonal (1), lorsqu’il en fait la
+1
+Conformément à l’article 55a, alinéa 4, de la loi fédérale, les fournisseurs de prestations, les assureurs et leurs
+fédérations respectives communiquent gratuitement au canton, soit pour lui l’office cantonal(1), lorsqu’il en fait la
 demande, les données nécessaires pour fixer les nombres maximaux de médecins en plus des données
 collectées en vertu de l’article 59a de la loi fédérale.
 En particulier
-2 Les institutions au sens de l’article 35, alinéa 2, lettre n, de la loi fédérale transmettent annuellement à l’office
+2
+Les institutions au sens de l’article 35, alinéa 2, lettre n, de la loi fédérale transmettent annuellement à l’office
 cantonal(1) la liste nominative des médecins salariés, exerçant en leur sein, ainsi que les équivalents temps plein
 par domaines de spécialisation.
-3 Les institutions au sens de l’article 39 de la loi fédérale transmettent annuellement à l’office cantonal (1) la liste
+3
+Les institutions au sens de l’article 39 de la loi fédérale transmettent annuellement à l’office cantonal(1) la liste
 nominative des médecins salariés, exerçant dans le domaine ambulatoire des hôpitaux, ainsi que les
 équivalents temps plein par domaines de spécialisation.
-4 Les médecins exerçant à titre indépendant transmettent annuellement à l’office cantonal (1) leur taux d'activité
+4
+Les médecins exerçant à titre indépendant transmettent annuellement à l’office cantonal(1) leur taux d'activité
 par domaine de spécialisation via l'outil en ligne spécifiquement dédié, dans le délai imparti.
-5 Tout retard dans la transmission des informations demandées par l’office cantonal (1) aux fournisseurs de
+5
+Tout retard dans la transmission des informations demandées par l’office cantonal(1) aux fournisseurs de
 prestations fait l'objet d'un rappel. En l'absence de réponse et suite au rappel, l'admission à facturer à la charge
 de l'assurance obligatoire des soins concernée peut être retirée.
 
@@ -126,40 +140,46 @@ Chapitre III
 
 Commission quadripartite consultative
 
-Art. 10
-But
+Art. 10(2) But
 La commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de prestations
-à facturer à la charge de l'assurance obligatoire des soins (ci-après : la commission) a pour but de réunir, aux
-fins de suivi de mise en œuvre de l'article 9 de l'ordonnance fédérale, les représentants des principaux
-partenaires de la santé concernés par la limitation.
+à pratiquer à la charge de l'assurance-maladie obligatoire (ci-après : la commission) a pour but de réunir, aux
+fins de suivi de mise en œuvre de l'ordonnance fédérale, les représentants des principaux partenaires de la
+santé concernés par la limitation.
 Art. 11
 Compétences
-1 La commission informe le département de l'évolution des besoins en soins de la population et de l'impact de
+1
+La commission informe le département de l'évolution des besoins en soins de la population et de l'impact de
 la mesure en cours.
-2 Elle peut, dans ce contexte, recommander la levée provisoire de la limitation de l'admission pour certains
+2
+Elle peut, dans ce contexte, recommander la levée provisoire de la limitation de l'admission pour certains
 domaines de spécialisation, en précisant, cas échéant, la sous-spécialité concernée.
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la fixation de nombres ...
-3 Elle apporte au département les données factuelles et objectives concernant les besoins non couverts par
+3
 
+Elle apporte au département les données factuelles et objectives concernant les besoins non couverts par
 domaine de spécialisation lorsqu'ils sont identifiés.
 Art. 12
 Composition
-1 La commission se compose :
+1
+La commission se compose :
 a) du directeur général de l’office cantonal(1), membre de droit, qui en assure la présidence;
 b) d'un représentant de l'Association des médecins du canton de Genève;
 c) d'un représentant de l'Association des médecins d'institutions de Genève;
 d) d'un représentant médical des Hôpitaux universitaires de Genève;
 e) d'un représentant médical des établissements privés.
 Suppléants
-2 Il est procédé à la désignation d'un suppléant pour chacun des membres. Le suppléant ne siège qu'en cas
+2
+Il est procédé à la désignation d'un suppléant pour chacun des membres. Le suppléant ne siège qu'en cas
 d'empêchement du membre titulaire.
 Nomination
-3 Les représentants et leurs suppléants sont nommés par le département sur proposition des organismes et
+3
+Les représentants et leurs suppléants sont nommés par le département sur proposition des organismes et
 associations intéressés cités à l'alinéa 1.
 Autres participants
-4 La commission peut inviter des collaborateurs du département, ainsi que les experts de son choix, à participer
+4
+La commission peut inviter des collaborateurs du département, ainsi que les experts de son choix, à participer
 à ses séances.
 Art. 13
 Organisation et fonctionnement
@@ -167,8 +187,10 @@ La commission se réunit en séance au moins une fois par trimestre mais, en cas
 nécessaire, sur convocation de la présidence ou sur demande de la majorité de ses membres.
 Art. 14
 Budget et rémunération
-1 Le budget de fonctionnement de la commission émarge au budget du département.
-2 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les
+1
+Le budget de fonctionnement de la commission émarge au budget du département.
+2
+Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les
 commissions officielles, du 10 mars 2010.
 
 Chapitre IV
@@ -177,9 +199,11 @@ Voies de droit
 
 Art. 15
 Recours
-1 Un recours peut être déposé auprès de la chambre administrative de la Cour de justice contre les décisions
+1
+Un recours peut être déposé auprès de la chambre administrative de la Cour de justice contre les décisions
 prises en application du présent règlement, dans un délai de 30 jours dès leur notification.
-2 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
+2
+La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 
 Chapitre V
 
@@ -198,219 +222,174 @@ L'admission à facturer à la charge de l'assurance obligatoire des soins des m�
 ambulatoire du secteur hospitalier, au sens de l'article 39 de la loi fédérale, n'est pas soumise à expiration s'ils
 ont déposé, avant l'entrée en vigueur du présent règlement, une demande d'admission dans le même domaine
 de spécialité, et s'ils remplissent les conditions générales d'admission.
-Annexe A
+Annexe A(2)
+Sont soumis à la limitation de l’admission à la charge de l'assurance obligatoire des soins les domaines de
+spécialisation suivants :
 
-Estimation de l’offre de médecins qui fournissent des prestations ambulatoires – Nombres
-maximaux dès le 1er octobre 2022
-
-Domaine de spécialisation
-
-Nombre maximal en
-ETP
-
-Allergologie et immunologie clinique
-
-19,00
-
-Anesthésiologie
-
-43,22
 Source SILGENEVE PUBLIC, 3
 
 rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la fixation de nombres ...
 Domaine de spécialisation
 
-Nombre maximal en
-ETP
+Nombre maximal
+(en ETP ambulatoires à
+la charge de
+l'assurance obligatoire
+des soins)
+
+Allergologie et immunologie clinique
+
+16,97
+
+Anesthésiologie
+
+65,14
 
 Angiologie
 
-9,33
+16,68
 
 Cardiologie
 
-55,79
+56,71
 
 Chirurgie
 
-31,41
+35,03
 
-Chirurgie cardiaque et vasculaire
+Chirurgie cardiaque, vasculaire et
 thoracique
 
-2,33
+5,48
 
 Chirurgie de la main
 
-15,50
+10,39
 
 Chirurgie orale et maxillo-faciale
 
-5,51
+9,39
 
 Chirurgie orthopédique et
-traumatologie de l'appareil locomoteur
+traumatologie de l’appareil locomoteur
 
-45,65
+59,06
 
 Chirurgie pédiatrique
 
-6,00
+10,78
 
 Chirurgie plastique, reconstructive et
 esthétique
 
-21,61
+28,81
 
 Chirurgie thoracique
 
-1,98
+1,91
 
 Chirurgie vasculaire
 
-5,33
+2,70
 
 Dermatologie et vénéréologie
 
-52,18
+50,84
 
 Endocrinologie / diabétologie
 
-18,94
+23,00
 
 Gastroentérologie
 
-28,68
+39,82
 
 Génétique médicale
 
-2,40
+9,30
 
 Gynécologie et obstétrique
 
-99,57
+126,62
 
 Hématologie
 
-12,19
+9,63
 
 Infectiologie
 
-16,29
+5,22
 
 Médecine du travail
 
-6,60
-
-Médecine intensive
-
-17,75
-
-Médecine interne générale
-
-511,08
-
-Médecine légale
-
-2,64
+0,11
 
 Médecine nucléaire
 
-13,16
-
-Médecine pharmaceutique
-
-0
+15,16
 
 Médecine physique et réadaptation
 
-17,28
-
-Médecine tropicale et médecine des
-voyages
-
-1,32
+12,21
 
 Néphrologie
 
-13,34
+16,68
 
 Neurochirurgie
 
-5,92
+16,04
 
 Neurologie
 
-39,43
+40,85
 
 Oncologie médicale
 
-14,08
+35,49
 
 Ophtalmologie
 
-72,24
+84,03
 
 Oto-rhino-laryngologie
 
-29,11
+47,37
 
 Pathologie
 
-14,30
-
-Pédiatrie
-
-164,08
-
-Pharmacologie et toxicologie cliniques
-
-7,26
+22,32
 
 Pneumologie
 
-23,23
+32,19
 
 Prévention et santé publique
 
-4,58
+2,34
 
 Psychiatrie et psychothérapie
 
-365,55
+320,29
 
-Source SILGENEVE PUBLIC, 4
+Radio-oncologie/radiothérapie
 
-rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la fixation de nombres ...
-Domaine de spécialisation
-
-Nombre maximal en
-ETP
-
-Psychiatrie et psychothérapie d'enfants
-et d'adolescents
-
-85,89
+11,79
 
 Radiologie
 
-79,80
-
-Radio-oncologie / radiothérapie
-
-114,38
+93,60
 
 Rhumatologie
 
-31,59
+21,09
 
 Urologie
 
-22,78
+31,74
+Source SILGENEVE PUBLIC, 4
 
-Total ETP
-
-2 150,30
+rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la fixation de nombres ...
 
 RSG
 
@@ -424,6 +403,7 @@ prestations ambulatoires
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/1,
 7/2, 8/1, 9/1, 9/2, 9/3, 9/4, 9/5, 12/1a)
+2. n.t. : 1, 3/2, 6, 10, annexe A
 
 Date
 d'adoption
@@ -438,5 +418,9 @@ vigueur
 27.02.2024
 
 27.02.2024
+
+02.07.2025
+
+09.07.2025
 
 Source SILGENEVE PUBLIC, 5
