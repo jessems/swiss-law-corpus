@@ -4,8 +4,8 @@ sr: "0.360.514.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/322"
 title: "Accord du 15 décembre 2004 entre la Confédération suisse et la Principauté du Liechtenstein concernant la coopération dans le cadre des systèmes d'information suisses sur les empreintes digitales et les profils d'ADN (avec appendice)"
 lang: "fr"
-version: "2023-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20230712/fr/xml/fedlex-data-admin-ch-eli-cc-2006-322-20230712-fr-xml-2.xml"
+version: "2025-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20250709/fr/xml/fedlex-data-admin-ch-eli-cc-2006-322-20250709-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instruments de ratification échangés le 30 avril 2006
 
 Entré en vigueur le 1<sup>er</sup> mai 2006
 
-(État le 12 juillet 2023)
+(État le 9 juillet 2025)
 
 La Confédération suisse<br>et<br>la Principauté du Liechtenstein,
 
@@ -110,7 +110,7 @@ Les autorités suisses ne peuvent proposer ni fournir aux Archives fédérales d
 
 ###### Art. 12 Coûts
 
-<sup>(1)</sup> La Principauté du Liechtenstein verse à la Confédération suisse un montant forfaitaire annuel de 30 000 francs à titre de participation aux frais liés à l’infrastructure, au personnel, à la transmission des données, à l’organisation de la formation et du perfectionnement, à l’entretien du matériel et à la gestion du système AFIS et du système d’information fondé sur les profils d’ADN, ainsi qu’aux tâches administratives inhérentes à la correspondance. Ce montant forfaitaire peut être modifié par la voie diplomatique.
+<sup>(1)</sup> La Principauté du Liechtenstein verse à la Confédération suisse un montant forfaitaire annuel de 120 000 francs à titre de participation aux frais liés à l’infrastructure, au personnel, à la transmission des données, à l’organisation de la formation et du perfectionnement, à l’entretien du matériel et à la gestion du système AFIS et du système d’information fondé sur les profils d’ADN, ainsi qu’aux tâches administratives inhérentes à la correspondance. Ce montant forfaitaire peut être modifié par la voie diplomatique.[^5]
 
 <sup>(2)</sup> Les autres frais relatifs aux prestations fournies par d’autres prestataires ne font pas l’objet du présent Accord.
 
@@ -118,11 +118,11 @@ Les autorités suisses ne peuvent proposer ni fournir aux Archives fédérales d
 
 ## A. Profils d’ADN
 
-###### Art. 13[^5] Prélèvement des échantillons, transmission et traitement
+###### Art. 13[^6] Prélèvement des échantillons, transmission et traitement
 
 Les échantillons prélevés par les autorités liechtensteinoises qui sont transmis pour traitement dans les systèmes d’information suisses doivent, d’une part, remplir les conditions de prélèvement d’échantillons et d’établissement de profils mentionnées dans les dispositions pertinentes de la législation fédérale suisse énumérées dans l’appendice et, d’autre part, garantir la possibilité de comparer les profils d’ADN.
 
-## B.[^6] Données signalétiques biométriques (AFIS)
+## B.[^7] Données signalétiques biométriques (AFIS)
 
 ###### Art. 14 Prélèvement, transmission et traitement dans le domaine de l’asile
 
@@ -136,7 +136,7 @@ Les prélèvements de données signalétiques biométriques de requérants d’a
 
 <sup>(2)</sup> Le présent Accord est conclu pour une durée indéterminée. Chaque État contractant peut le dénoncer par la voie diplomatique, moyennant notification écrite. L’Accord sera abrogé six mois après réception de la dénonciation.
 
-<sup>(3)</sup> La Partie suisse se chargera de faire enregistrer le présent Accord auprès du Secrétariat général des Nations Unies, conformément à l’art. 102 de la Charte des Nations Unies[^7].
+<sup>(3)</sup> La Partie suisse se chargera de faire enregistrer le présent Accord auprès du Secrétariat général des Nations Unies, conformément à l’art. 102 de la Charte des Nations Unies[^8].
 
 *En foi de quoi,* les plénipotentiaires ont signé le présent Accord.
 
@@ -151,16 +151,19 @@ Appendice
 
 | RS | Acte | RO |
 |---|---|---|
-| 311.0 | Code pénal suisse du 21 décembre 1937 *Est applicable* l’art. 354, al. 4 | *54* 781<br>*2022* 600 |
-| 312.0 | Code de procédure pénale suisse du 5 octobre 2007 <br>(code de procédure pénale, CPP) *Sont applicables* les art. 255, al. 1 et 2, 257, 258 et 259 relatifs à l’analyse d’ADN concernant le prélèvement d’échantillons et l’établissement de profils dans le cadre d’une procédure pénale, en vue d’une transmission aux autorités suisses pour traitement | *2010* 1881 *2014* 2055 |
-| 363 | Loi fédérale du 20 juin 2003 sur l’utilisation de profils d’ADN dans les procédures pénales et sur l’identification de personnes inconnues ou disparues (loi sur les profils d’ADN) *Sont applicables* les art. 2, 3, 6, 8, 9, 9*a*, let. a, 11, al. 1, 2 et 4, art. 14, 15, al. 1, art. 16, al. 1, al. 2, let. a à d et al. 3 à 7, art. 17, al. 1, art. 18, 19, 20, al. 2, art. 23, al. 1, et art. 23*a* | *2004* 5269 *2010* 1573 *2014* 2055<br>*2022* 537<br>*2023* 309 |
-| 363.1 | Ordonnance du 3 décembre 2004 sur l’utilisation de profils d’ADN dans les procédures pénales et sur l’identification de personnes inconnues ou disparues <br>(ordonnance sur les profils d’ADN) *Sont applicables* les art. 1, 2, al. 1, art. 6, 6*a*, 7, 8, 9, 9c, 10, 11, 12, al. 1 et 2, art. 13, 15*a*, 18*a* et art. 19 | *2004* 5279 *2005* 3337 *2008* 4943 *2014* 3467<br>*2021* 132<br>*2022* 568<br>*2023* 325 |
-| 361.3 | Ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques *Sont applicables* les art 2, 8, al. 1, let. a à c et e, art. 9, 10, 12, 14, 16, al. 1, art. 18, 22, 23, al. 2, 23*a* et art. 26 | *2014* 4479<br>*2021* 132<br>*2022* 568<br>*2023* 325 |
+| 311.0 | Code pénal suisse du 21 décembre 1937 *Sont applicables* les art. 354, al. 4, 356, al. 2 et 3, 357, al. 1, cependant uniquement en relation avec les art. 6 et 11, al. 2, let. a, b et e, et al. 3, let. c, de la décision 2008/615/JAI[^9] | *54*781 *2022* 600 *2025* 348 |
+| 312.0 | Code de procédure pénale suisse du 5 octobre 2007 (code de procédure pénale, CPP) *Sont applicables* les art. 255, al. 1, 1<sup>bis</sup> et 2, 257, 258 et 259 relatifs à l’analyse d’ADN concernant le prélèvement d’échantillons et l’établissement de profils dans le cadre d’une procédure pénale, en vue d’une transmission aux autorités suisses pour traitement | *2010* 1881 *2014* 2055 *2023* 468 |
+| 363 | Loi fédérale du 20 juin 2003 sur l’utilisation de profils d’ADN dans les procédures pénales et sur l’identification de personnes inconnues ou disparues (loi sur les profils d’ADN) *Sont applicables* les art. 2, 3, 6, 8, 9, 9*a*, let. a, 11, al. 1, 2 et 4, art. 13*a*, al. 2, 3, 4, let. c, et al. 5 et 6, art. 14, 15, al. 1, art. 16, al. 1 et 2, let. a à d, et al. 3 à 7, art. 17, al. 1, art. 18, 19, 20, al. 2, art. 23, al. 1, et art. 23*a* | *2004* 5269 *2010* 1573 *2014* 2055 *2022* 537 *2023* 309 *2025* 348[^10] |
+| 363.1 | Ordonnance du 3 décembre 2004 sur l’utilisation de profils d’ADN dans les procédures pénales et sur l’identification de personnes inconnues ou disparues (ordonnance sur les profils d’ADN) *Sont applicables* les art. 1, 2, al. 1, art. 6, 6*a*, 7, 8, 9, 9*c*, 10, 11, 12, al. 1 et 2, art. 13, 15*a*, 18*a* et art. 19 | *2004* 5279 *2005* 3337 *2008* 4943 *2014* 3467 *2021* 132 *2022* 568 *2023* 325 |
+| 361.3 | Ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques *Sont applicables* les art. 2, 8, al. 1, let. a à c et e, art. 9, 10, 12, 14, 16, al. 1, art. 18, 22, 23, al. 2, 23*a* et art. 26 | *2014* 4479 *2021* 132 *2022* 568 *2023* 325 |
 
 [^1]: RO 2006 2029
 [^2]: RS 0.360.163.1
 [^3]: Nouvelle teneur selon l’échange de notes du 20 mai 2016, en vigueur depuis le 20 mai 2016 (RO 2016 1613).
 [^4]: Nouvelle teneur selon l’échange de notes du 10 mars 2011, en vigueur depuis le 1er janv. 2011 (RO 2011 2293).
-[^5]: Nouvelle teneur selon l’échange de notes du 20 mai 2016, en vigueur depuis le 20 mai 2016 (RO 2016 1613).
+[^5]: Nouvelle teneur selon l’échange de notes du 9 juil. 2025, en vigueur depuis le 9 juil. 2025 (RO 2025 510).
 [^6]: Nouvelle teneur selon l’échange de notes du 20 mai 2016, en vigueur depuis le 20 mai 2016 (RO 2016 1613).
-[^7]: RS 0.120
+[^7]: Nouvelle teneur selon l’échange de notes du 20 mai 2016, en vigueur depuis le 20 mai 2016 (RO 2016 1613).
+[^8]: RS 0.120
+[^9]: Décision 2008/615/JAI du Conseil du 23 juin 2008 relative à l’approfondissement de la coopération transfrontalière, notamment en vue de lutter contre le terrorisme et la criminalité transfrontalière, JO L 210 du 6.8.2008, p. 1.
+[^10]: L’art. 13a entre en vigueur le 1er janvier 2027.

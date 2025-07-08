@@ -4,8 +4,8 @@ sr: "0.360.514.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/322"
 title: "Vertrag vom 15. Dezember 2004 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit im Rahmen der schweizerischen Informationssysteme für Fingerabdrücke und DNA-Profile (mit Anlage)"
 lang: "de"
-version: "2023-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20230712/de/xml/fedlex-data-admin-ch-eli-cc-2006-322-20230712-de-xml-2.xml"
+version: "2025-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20250709/de/xml/fedlex-data-admin-ch-eli-cc-2006-322-20250709-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vertrag<br>zwischen der Schweizerischen Eidgenossenschaft und <br>dem Fürstentu
 
 Abgeschlossen am 15. Dezember 2004 <br>Von der Bundesversammlung genehmigt am 16. Dezember 2005[^1] <br>Ratifikationsurkunden ausgetauscht am 30. April 2006 <br>In Kraft getreten am 1. Mai 2006
 
-(Stand am 12. Juli 2023)
+(Stand am 9. Juli 2025)
 
 Die Schweizerische Eidgenossenschaft <br>und <br>das Fürstentum Liechtenstein,
 
@@ -104,7 +104,7 @@ Sofern die zuständigen schweizerischen Behörden dem schweizerischen Bundesarch
 
 ###### Art. 12 Kosten
 
-<sup>(1)</sup> Für die Bereitstellung der Infrastruktur, des Personals, der Datenübermittlung, der Organisation von Aus- und Weiterbildung, die Gewährleistung des Unterhalts und des Supports des automatisierten Fingerabdruck-Identifikationssystems (AFIS) und des DNA-Profil-Informationssystems sowie für den administrativen Aufwand bei der Bearbeitung von Schriftverkehr bezahlt das Fürstentum Liechtenstein der Schweizerischen Eidgenossenschaft eine Jahrespauschale von 30 000 Franken. Die Pauschale kann auf diplomatischem Weg geändert werden.
+<sup>(1)</sup> Für die Bereitstellung der Infrastruktur, des Personals, der Datenübermittlung, der Organisation von Aus- und Weiterbildung, die Gewährleistung des Unterhalts und des Supports des automatisierten Fingerabdruck-Identifikationssystems (AFIS) und des DNA-Profil-Informationssystems sowie für den administrativen Aufwand bei der Bearbeitung von Schriftverkehr bezahlt das Fürstentum Liechtenstein der Schweizerischen Eidgenossenschaft eine Jahrespauschale von 120 000 Franken. Die Pauschale kann auf diplomatischem Weg geändert werden.[^5]
 
 <sup>(2)</sup> Weitere Kosten für Leistungen anderer Dienstleister sind nicht Gegenstand dieses Vertrages.
 
@@ -112,11 +112,11 @@ Sofern die zuständigen schweizerischen Behörden dem schweizerischen Bundesarch
 
 ## A. DNA-Profile
 
-###### Art. 13[^5] Probenahme, Übermittlung und Bearbeitung
+###### Art. 13[^6] Probenahme, Übermittlung und Bearbeitung
 
 In Bezug auf Proben, die von liechtensteinischen Behörden abgenommen wurden und zur Bearbeitung in den schweizerischen Informationssystemen übermittelt werden, sind die Bedingungen für die Probenahme und Profilerstellung nach den diesbezüglichen Bestimmungen der schweizerischen Bundesgesetzgebung gemäss Anlage zu erfüllen sowie die Vergleichbarkeit der DNA-Profile sicherzustellen.
 
-## B.[^6] Biometrische erkennungsdienstliche Daten (AFIS)
+## B.[^7] Biometrische erkennungsdienstliche Daten (AFIS)
 
 ###### Art. 14 Abnahme, Übermittlung und Bearbeitung im Asylwesen
 
@@ -130,7 +130,7 @@ Für die Abnahme von biometrischen erkennungsdienstlichen Daten, die bei Asylsuc
 
 <sup>(2)</sup> Dieser Vertrag wird auf unbestimmte Zeit geschlossen. Er kann von jedem Vertragsstaat auf diplomatischem Weg schriftlich gekündigt werden. Er tritt sechs Monate nach Erhalt der Kündigung ausser Kraft.
 
-<sup>(3)</sup> Die Registrierung des Vertrags beim Generalsekretariat der Vereinten Nationen nach Artikel 102 der Charta der Vereinten Nationen[^7] wird von schweizerischer Seite wahrgenommen.
+<sup>(3)</sup> Die Registrierung des Vertrags beim Generalsekretariat der Vereinten Nationen nach Artikel 102 der Charta der Vereinten Nationen[^8] wird von schweizerischer Seite wahrgenommen.
 
 *Zu Urkund dessen* haben die Bevollmächtigten diesen Vertrag mit ihren Unterschriften versehen.
 
@@ -145,16 +145,19 @@ Anlage
 
 | SR Nr. | Erlass | AS |
 |---|---|---|
-| 311.0 | Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 *anwendbar* ist Art. 354 Abs. 4 | *54* 757<br>*2022* 600 |
-| 312.0 | Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) *anwendbar* sind Art. 255 Abs. 1 und 2, 257, 258 und 259 zur DNA-Analyse betr. die Probenahme und die Profilerstellung im Rahmen eines Strafverfahrens im Hinblick auf eine Übermittlung an die schweizerischen Behörden zur weiteren Bearbeitung | *2010* 1881 *2014* 2055 |
-| 363 | Bundesgesetz vom 20. Juni 2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) *anwendbar* sind Art. 2, 3, 6, 8, 9, 9*a* Bst. a, 11 Abs. 1, 2 und 4, Art. 14, 15 Abs. 1, Art. 16 Abs. 1, Abs. 2 Bst. a–d und <br>Abs. 3–7, Art. 17 Abs. 1, Art. 18, 19, 20 Abs. 2, Art. 23 Abs. 1 und Art. 23*a* | *2004* 5269 *2010* 1573 *2014* 2055<br>*2022* 537<br>*2023* 309 |
-| 363.1 | Verordnung vom 3. Dezember 2004 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen <br>(DNA-Profil-Verordnung) *anwendbar* sind Art. 1, 2 Abs. 1, Art. 6, 6*a*, 7, 8, 9, 9*c*, 10, 11, 12 Abs. 1 und 2, Art. 13, 15*a*, 18*a* und Art. 19 | *2004* 5279 *2005* 3337 *2008* 4943 *2014* 3467<br>*2021* 132<br>*2022* 568<br>*2023* 325 |
-| 361.3 | Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten *anwendbar* sind Art. 2, 8 Abs. 1 Bst. a–c und e, Art. 9, 10, 12, 14, 16 Abs. 1, Art. 18, 22, 23 Abs. 2, 23*a* und Art. 26 | *2014* 4479<br>*2021* 132<br>*2022* 568<br>*2023* 325 |
+| 311.0 | Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 *anwendbar* sind Art. 354 Abs. 4, Art. 356 Abs. 2 und 3, Art. 357 Abs. 1, jedoch nur in Bezug auf die Art. 6 und 11 des Beschlusses 2008/615/JI[^9], Abs. 2 Bst. a, b und e sowie Abs. 3 Bst. c | *54* 757 *2022* 600 *2025* 348 |
+| 312.0 | Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) *anwendbar* sind Art. 255 Abs. 1, 1<sup>bis</sup> und 2, 257, 258 und 259 zur DNA‑Analyse betr. die Probenahme und die Profilerstellung im Rahmen eines Strafverfahrens im Hinblick auf eine Übermittlung an die schweizerischen Behörden zur weiteren Bearbeitung | *2010* 1881 *2014* 2055 *2023* 468 |
+| 363 | Bundesgesetz vom 20. Juni 2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA‑Profil-Gesetz) *anwendbar* sind Art. 2, 3, 6, 8, 9, 9*a* Bst. a, 11 Abs. 1, 2 und 4, Art. 13*a* Abs. 2, 3, 4 Bst. c, Abs. 5 und 6, Art. 14, 15 Abs. 1, Art. 16 Abs. 1, Abs. 2 Bst. a–d und Abs. 3–7, Art. 17 Abs. 1, Art. 18, 19, 20 Abs. 2, Art. 23 Abs. 1 und Art. 23*a* | *2004* 5269 *2010* 1573 *2014* 2055 *2022* 537 *2023* 309 *2025* 348[^10] |
+| 363.1 | Verordnung vom 3. Dezember 2004 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA‑Profil-Verordnung) *anwendbar* sind Art. 1, 2 Abs. 1, Art. 6, 6*a*, 7, 8, 9, 9*c*, 10, 11, 12 Abs. 1 und 2, 13, 15*a*, 18*a* und 19 | *2004* 5279 *2005* 3337 *2008* 4943 *2014* 3467 *2021* 132 *2022* 568 *2023* 325 |
+| 361.3 | Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten *anwendbar* sind Art. 2, 8 Abs. 1 Bst. a–c und e, Art. 9, 10, 12, 14, 16 Abs. 1, Art. 18, 22, 23 Abs. 2, Art. 23*a* und Art. 26 | *2014* 163 *2021* 132 *2022* 568 *2023* 325 |
 
 [^1]: AS 2006 2029
 [^2]: SR 0.360.163.1
 [^3]: Fassung gemäss Notenaustausch vom 20. Mai 2016, in Kraft getreten am 20. Mai 2016 (AS 2016 1613).
 [^4]: Fassung gemäss Notenaustauch vom 10. März 2011, in Kraft seit 1. Jan. 2011 (AS 2011 2293).
-[^5]: Fassung gemäss Notenaustausch vom 20. Mai 2016, in Kraft getreten am 20. Mai 2016 (AS 2016 1613).
+[^5]: Fassung gemäss Notenaustausch vom 9. Juli 2025, in Kraft getreten am 9. Juli 2025 (AS 2025 510).
 [^6]: Fassung gemäss Notenaustausch vom 20. Mai 2016, in Kraft getreten am 20. Mai 2016 (AS 2016 1613).
-[^7]: SR 0.120
+[^7]: Fassung gemäss Notenaustausch vom 20. Mai 2016, in Kraft getreten am 20. Mai 2016 (AS 2016 1613).
+[^8]: SR 0.120
+[^9]: Beschluss 2008/615/JI des Rates vom 23. Juni 2008 zur Vertiefung der grenzüberschreitenden Zusammenarbeit, insbesondere zur Bekämpfung des Terrorismus und der grenzüberschreitenden Kriminalität, Fassung gemäss ABl. L 210 vom 6.8.2008, S. 1.
+[^10]: Art. 13a tritt am 1. Januar 2027 in Kraft.
