@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253218/fr"
+version: "2025-07-09"
+source: "https://www.lexfind.ch/tolv/254542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juin 2025
+Dernières modifications au 9 juillet 2025
 
 Règlement d’application de la loi
 sur l’administration des
@@ -873,7 +873,20 @@ financier, sous réserve de l’article 48, lettre j, de la loi, sont couverts p
 d’engagement votés par le conseil municipal.
 2
 Le département peut procéder à des contrôles comptables dans les communes.
+Art. 65A(13) Décisions du conseil administratif
+1
+Les décisions prises en application de l'article 48, lettre m, de la loi doivent être transmises au département
+pour approbation, si elles ne peuvent être soumises au conseil municipal dans un délai de 30 jours.
+2
+Dans le cas où les décisions visées à l’alinéa 1 relèvent du champ d’application de l’article 30 de la loi, elles
+sont parallèlement publiées sur le site Internet de la commune et dans la Feuille d’avis officielle. Elles peuvent
+faire l’objet d’un recours dans un délai de 30 jours.
+3
+En cas de recours, l’article 100 de la loi est applicable par analogie.
 Art. 66(12) Constat d’irrégularité
+Source SILGENEVE PUBLIC, 11
+
+rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 Si le département constate une irrégularité dans la gestion ou la tenue des comptes d’une commune, il en
 informe immédiatement le conseil administratif et, le cas échéant, l'entreprise de révision par un rapport écrit.
 Art. 67(12) Délai
@@ -882,9 +895,6 @@ Art. 68
 Décision du Conseil d’Etat
 Si, à l’échéance de ce délai, la régularisation n’est pas intervenue, le département informe le Conseil d’Etat qui
 prend les mesures légales appropriées.
-Source SILGENEVE PUBLIC, 11
-
-rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 
 Section 3
 
@@ -950,6 +960,9 @@ Le règlement d’application de la loi sur l’administration des communes, du 
 Art. 77
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 2018.
+Source SILGENEVE PUBLIC, 12
+
+rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 Art. 78
 Dispositions transitoires
 1
@@ -961,15 +974,6 @@ RSG
 
 Intitulé
 
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-Source SILGENEVE PUBLIC, 12
-
-rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 B 6 05.01 R d’application de la loi sur
 l’administration des communes
 Modifications :
@@ -990,6 +994,13 @@ n.t. : 15A (note), 15A/1, 15A/3
 12. n.t. : 1/2, 2, 3, 5, 5A/2a, 6, 6B, chap. III,
 13, 14/2, 17, 55/1, 62, 66, 67, 69/1, 73;
 a. : 15, 16 (d. : 15A-15B >> 15-16)
+13. n. : 65A
+
+Date
+d'adoption
+
+Entrée en
+vigueur
 
 26.04.2017
 
@@ -1019,12 +1030,15 @@ a. : 15, 16 (d. : 15A-15B >> 15-16)
 
 20.12.2023
 26.06.2024
+21.05.2025
 
 01.01.2024
 03.07.2024
 01.06.2025
 01.06.2025
 
-21.05.2025
+02.07.2025
+
+09.07.2025
 
 Source SILGENEVE PUBLIC, 13
