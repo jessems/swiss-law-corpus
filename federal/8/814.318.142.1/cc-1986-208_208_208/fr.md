@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20240101-fr-xml-17.xml"
+version: "2025-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250709/fr/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250709-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection de l’air
 
 (OPair)
 
-du 16 décembre 1985 (État le 1<sup>er</sup> janvier 2024)
+du 16 décembre 1985 (État le 9 juillet 2025)
 
 Le Conseil fédéral suisse,
 
@@ -2210,7 +2210,7 @@ L’huile de chauffage «moyenne» ou «lourde» ne doit pas être utilisée dan
 
 |  |  | Puissance calorifique |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|
-|  |  | jusqu’à 70 kW | de 70 kW à 500 kW | de 500 kW à 1 MW | de 1 MW à 10 MW | de 10 MW à 100 MW | plus de 100 MW |
+|  |  | jusqu’à<br>70 kW | plus de<br>70 kW à<br>500 kW | plus de<br>500 kW à<br>1 MW | plus de<br>1 MW à<br>10 MW | plus de<br>10 MW à<br>100 MW | plus de<br>100 MW |
 | Charbon, briquettes, coke |  |  |  |  |  |  |  |
 | – Grandeur de référence:les valeurs limites se rapportent à une teneur en oxygène des effluents gazeux de | % vol | 7 | 7 | 7 | 7 | 7 | 6 |
 | – Particules solides au total: | mg/m<sup>3</sup> | 100 | 50 | 20 | 20 | 10 | 10 |
@@ -2251,7 +2251,7 @@ Dans les installations de combustion d’une puissance calorifique inférieure �
 
 |  |  | Puissance calorifique |  |  |  |  |
 |---|---|---|---|---|---|---|
-|  |  | jusqu’à 70 kW | de 70 kW à 500 kW | de 500 kW à 1 MW | de 1 MW à 10 MW | plus de 10 MW |
+|  |  | jusqu’à<br>70 kW | plus de<br>70 kW à<br>500 kW | plus de<br>500 kW à<br>1 MW | plus de<br>1 MW à<br>10 MW | plus de<br>10 MW |
 | Bois de chauffage |  |  |  |  |  |  |
 | – Grandeur de référence:les valeurs limites se rapportent à une teneur en oxygène des effluents gazeux de | % vol | 13 | 13 | 13 | 11 | 11 |
 | – Pour le bois de chauffage au sens de l’annexe 5, ch. 31, al. 1, let. a, b ou d, ch. 1 |  |  |  |  |  |  |
@@ -2626,7 +2626,7 @@ La teneur en soufre des gaz selon le ch. 41, let. a et b, ne dépassera pas 190 
 | <sup>b</sup> Normes (communes) déterminantes pour les essais: |  |  |  |  |
 | – EN: norme du Comité européen de normalisation CEN |  |  |  |  |
 | – ISO: norme de l’Organisation internationale de normalisation ISO |  |  |  |  |
-| Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. |  |  |  |  |
+| Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch . |  |  |  |  |
 | <sup>c</sup> Pour l’essence normale et en dérogation au tableau, l’indice d’octane recherche doit atteindre au minimum 91, l’indice d’octane moteur au minimum 81. |  |  |  |  |
 | <sup>d</sup> Applicable à l’essence utilisée du 1<sup>er</sup> mai au 30 septembre. |  |  |  |  |
 | <sup>e</sup> Autres mono-alcools et éthers dont le point final de distillation n’est pas supérieur à 210 °C. |  |  |  |  |
@@ -2653,7 +2653,7 @@ L’huile diesel ne peut être importée à des fins commerciales ou mise dans l
 | – Hydrocarbures aromatiques polycycliques | % (*m/m*) | – | 8,0 | EN 12916 |
 | – Teneur en soufre | mg/kg | – | 10,0 | EN ISO 20846, EN ISO 20884, EN ISO 13032 |
 | Remarques:<sup>a</sup> Les résultats des essais doivent être évalués selon la norme EN ISO 4259 «Petroleum products – determination and application of precision data in relation to methods of test». |  |  |  |  |
-| <sup>b</sup> Normes (communes) déterminantes pour les essais:– EN: norme du Comité européen de normalisation CEN– ISO: norme de l’Organisation internationale de normalisation ISOLes normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. |  |  |  |  |
+| <sup>b</sup> Normes (communes) déterminantes pour les essais:– EN: norme du Comité européen de normalisation CEN– ISO: norme de l’Organisation internationale de normalisation ISOLes normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch . |  |  |  |  |
 | <sup>c</sup> Pour les qualités hivernales et en dérogation au tableau, l’indice de cétane doit satisfaire au moins aux exigences de la norme SN EN 590. |  |  |  |  |
 
 Annexe 6
@@ -2900,23 +2900,23 @@ Annexe 7
 [^74]: RS 814.81
 [^75]: Source: CNA, Case postale, 6002 Lucerne
 [^76]: RS 814.600
-[^77]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^78]: ISO 13331 La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^79]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^80]: Source: Station de recherche Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
+[^77]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^78]: ISO 13331 La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^79]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^80]: Source: Station de recherche Agroscope Reckenholz-Tänikon ( ART ), 8356 Ettenhausen.
 [^81]: Source: Institut für Nutzierwissenschaften, ETH-Zentrum, 8092 Zürich.
 [^82]: RS 814.610
-[^83]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^84]: La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^83]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^84]: La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
 [^85]: RS 730.02
-[^86]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^86]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
 [^87]: Remarque: pour les oxydes de soufre, on utilisera les valeurs limites d’émission suivantes: a. Pour l’huile «extra-légère»: G = 330 mg/m3, rapporté à une teneur en oxygène des effluents gazeux de 3 % (% vol); b. Pour le gaz: G = 38 mg/m3, rapporté à une teneur en oxygène des effluents gazeux de 3 % (% vol)
 [^88]: JO L 059 du 27.2.1998, p. 1, modifiée en dernier lieu par la directive 2012/46/UE, JO L 353 du 6.12.2012, p. 80.
-[^89]: Règlement UNECE no 49, du 15 avril 1982, sur les prescriptions uniformes concernant les mesures à prendre pour réduire les émissions de gaz polluants et de particules émises par les moteurs à allumage par compression utilisés pour la propulsion des véhicules et les émissions de gaz polluants émises par les moteurs à allumage commandé fonctionnant au gaz naturel ou au gaz de pétrole liquéfié utilisés pour la propulsion des véhicules; modifié en dernier lieu par la série d’amendements 04, complément 8, en vigueur dès le 22 janvier 2015, annexe 4C, Procédure d’essai de mesure du nombre de particules. Commande: www.unece.org. Le règlement peut être consulté gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen.
+[^89]: Règlement UNECE no 49, du 15 avril 1982, sur les prescriptions uniformes concernant les mesures à prendre pour réduire les émissions de gaz polluants et de particules émises par les moteurs à allumage par compression utilisés pour la propulsion des véhicules et les émissions de gaz polluants émises par les moteurs à allumage commandé fonctionnant au gaz naturel ou au gaz de pétrole liquéfié utilisés pour la propulsion des véhicules; modifié en dernier lieu par la série d’amendements 04, complément 8, en vigueur dès le 22 janvier 2015, annexe 4C, Procédure d’essai de mesure du nombre de particules. Commande: www.unece.org . Le règlement peut être consulté gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen.
 [^90]: Voir note de bas de page ad art. 19b, al. 1bis.
-[^91]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^92]: Règlement UNECE no 132, du 17 juin 2014, sur les prescriptions uniformes relatives à l’homologation des dispositifs antipollution de mise à niveau (DAM) destinés aux véhicules utilitaires lourds, tracteurs agricoles et forestiers et engins mobiles non routiers à moteurs à allumage par compression; modifié par la série d’amendements 01, en vigueur dès le 22 janvier 2015 (Add. 131 Rév.1). Commande: www. unece.org. Le règlement peut être consulté gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen.
+[^91]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^92]: Règlement UNECE no 132, du 17 juin 2014, sur les prescriptions uniformes relatives à l’homologation des dispositifs antipollution de mise à niveau (DAM) destinés aux véhicules utilitaires lourds, tracteurs agricoles et forestiers et engins mobiles non routiers à moteurs à allumage par compression; modifié par la série d’amendements 01, en vigueur dès le 22 janvier 2015 (Add. 131 Rév.1). Commande: www.unece.org . Le règlement peut être consulté gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen.
 [^93]: Voir note de bas de page ad art. 19b, al. 1bis.
-[^94]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^95]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^96]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^94]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^95]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^96]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
