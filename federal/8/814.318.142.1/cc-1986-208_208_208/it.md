@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20240101-it-xml-17.xml"
+version: "2025-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250709/it/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250709-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>contro l’inquinamento atmosferico
 
 (OIAt)[^1]
 
-del 16 dicembre 1985 (Stato 1° gennaio 2024)
+del 16 dicembre 1985 (Stato 9 luglio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -2211,7 +2211,7 @@ Gli oli da riscaldamento «medio» e «pesante» non possono essere impiegati ne
 
 |  |  | Potenza termica |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|
-|  |  | fino a 70 kW | da <br>70 kW <br>a <br>500 kW | da <br>500 kW <br>a <br>1 MW | da <br>1 MW <br>a <br>10 MW | da <br>10 MW <br>a <br>100 MW | oltre<br>100 MW |
+|  |  | fino a<br>70 kW | da più di<br>70 kW a<br>500 kW | da più di<br>500 kW a<br>1 MW | da più di<br>1 MW a<br>10 MW | da più di<br>10 MW a<br>100 MW | oltre<br>100 MW |
 | Carbone, mattonelle di carbone, coke |  |  |  |  |  |  |  |
 | – Grandezza di riferimento: |  |  |  |  |  |  |  |
 | i valori limite si riferiscono a un tenore in ossigeno dei gas di scarico del | % vol | 7 | 7 | 7 | 7 | 7 | 6 |
@@ -2253,7 +2253,7 @@ Negli impianti a combustione con una potenza termica inferiore a 1 MW possono es
 
 |  |  | Potenza termica |  |  |  |  |
 |---|---|---|---|---|---|---|
-|  |  | fino a <br>70 kW | da <br>70 kW <br>a <br>500 kW | da <br>500 kW <br>a <br>1 MW | da <br>1 MW <br>a <br>10 MW | oltre<br>10 MW |
+|  |  | fino a<br>70 kW | da più di<br>70 kW a<br>500 kW | da più di<br>500 kW a<br>1 MW | da più di<br>1 MW a<br>10 MW | oltre<br>10 MW |
 | Legna da ardere |  |  |  |  |  |  |
 | – Grandezza di riferimento: |  |  |  |  |  |  |
 | i valori limite si riferiscono a un tenore in ossigeno nei gas di scarico del | % vol | 13 | 13 | 13 | 11 | 11 |
@@ -2851,72 +2851,72 @@ Allegato 7
 
 [^1]: RU 1986 835
 [^2]: RS 814.01
-[^3]: Introdotta dal n. I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124).
-[^4]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2965).
-[^5]: Nuovo testo giusta il n. I dell’O del 20 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 632).
-[^6]: Nuovo testo giusta il n. I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124).
-[^7]: Nuovo testo giusta il n. I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124).
-[^8]: Per. 2 introdotto dal n. I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124).
+[^3]: Introdotta dalla cifra I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124).
+[^4]: Nuovo testo giusta la cifra I dell’O del 18 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2965).
+[^5]: Nuovo testo giusta la cifra I dell’O del 20 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 632).
+[^6]: Nuovo testo giusta la cifra I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124).
+[^7]: Nuovo testo giusta la cifra I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124).
+[^8]: Per. 2 introdotto dalla cifra I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124).
 [^9]: Vedi anche le disp. fin. e trans. delle mod. del 23 giu. 2004 (RU 2004 3561) e dell’11 giu. 2018 (RU 2018 1687) qui avanti.
 [^10]: RU 1986 835
-[^11]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
+[^11]: Nuovo testo giusta la cifra I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
 [^12]: Correzione del 16 apr. 2019 (RU 2019 1225)
-[^13]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
-[^14]: Introdotto dal n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
+[^13]: Nuovo testo giusta la cifra I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
+[^14]: Introdotto dalla cifra I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
 [^15]: RS 941.210
-[^16]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
-[^17]: Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 832).
-[^18]: Introdotto dal n. I dell’O del 16 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 832).
-[^19]: Introdotta dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4639).
-[^20]: Abrogato dal n. I dell’O del 20 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 632).
-[^21]: Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
+[^16]: Nuovo testo giusta la cifra I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
+[^17]: Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 832).
+[^18]: Introdotto dalla cifra I dell’O del 16 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 832).
+[^19]: Introdotta dalla cifra I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4639).
+[^20]: Abrogato dalla cifra I dell’O del 20 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 632).
+[^21]: Introdotto dalla cifra I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
 [^22]: RS 946.51
 [^23]: Regolamento (UE) 2016/1628 del Parlamento europeo e del Consiglio, del 14 settembre 2016, relativo alle prescrizioni in materia di limiti di emissione di inquinanti gassosi e particolato inquinante e di omologazione per i motori a combustione interna destinati alle macchine e agli apparecchi mobili non stradali, versione della GU L 252 del 16.09.2016, pag. 53; integrato da: regolamento delegato (UE) 2017/654 della Commissione, del 19 dicembre 2016, GU L 102 del 13.04.2017, pag. 1; regolamento delegato (UE) 2017/655 della Commissione, del 19 dicembre 2016, GU L 102 del 13.04.2017, pag. 334; regolamento di esecuzione (UE) 2017/656 della Commissione, del 19 dicembre 2016, GU L 102 del 13.04.2017, pag. 364.
-[^24]: Introdotto dal n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
-[^25]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
-[^26]: Abrogato dal n. I dell’O del 20 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 632).
-[^27]: Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3561). Abrogato dal n. I dell’O del 20 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 632).
-[^28]: Introdotta dal n. I dell’O del 18 giu. 2010 (RU 2010 2965). Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
+[^24]: Introdotto dalla cifra I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
+[^25]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
+[^26]: Abrogato dalla cifra I dell’O del 20 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 632).
+[^27]: Introdotto dalla cifra I dell’O del 23 giu. 2004 (RU 2004 3561). Abrogato dalla cifra I dell’O del 20 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 632).
+[^28]: Introdotta dalla cifra I dell’O del 18 giu. 2010 (RU 2010 2965). Nuovo testo giusta la cifra I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
 [^29]: Cfr. nota a piè di pagina relativa all’art. 19b cpv. 1bis.
 [^30]: RS 946.51
-[^31]: Introdotti dal n. I dell’O dell’11 apr. 2018 (RU 2018 1687). Abrogati dal n. I dell’O del 20 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 632).
-[^32]: Abrogato dal n. I dell’O del 4 lug. 2007, con effetto dal 1° set. 2007 (RU 2007 3875).
-[^33]: Introdotta dal n. I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124). Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
-[^34]: Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3875).
-[^35]: Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3875).
-[^36]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
-[^37]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
-[^38]: Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
+[^31]: Introdotti dalla cifra I dell’O dell’11 apr. 2018 (RU 2018 1687). Abrogati dalla cifra I dell’O del 20 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 632).
+[^32]: Abrogato dalla cifra I dell’O del 4 lug. 2007, con effetto dal 1° set. 2007 (RU 2007 3875).
+[^33]: Introdotta dalla cifra I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124). Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
+[^34]: Nuovo testo giusta la cifra I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3875).
+[^35]: Introdotto dalla cifra I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3875).
+[^36]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
+[^37]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
+[^38]: Nuovo testo giusta la cifra I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
 [^39]: RU 1986 835
-[^40]: Nuovo testo giusta il n. I dell’O del 20 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 632).
-[^41]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
-[^42]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2965).
-[^43]: Nuovo testo giusta il n. II 13 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^40]: Nuovo testo giusta la cifra I dell’O del 20 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 632).
+[^41]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
+[^42]: Nuovo testo giusta la cifra I dell’O del 18 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2965).
+[^43]: Nuovo testo giusta la cifra II 13 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
 [^44]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
-[^45]: Introdotto dal n. I dell’O del 18 giu. 2010, in vigore dal 15 giu. 2010 (RU 2010 2965).
-[^46]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2965).
-[^47]: Nuovo testo giusta il n. I dell’O del 20 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 632).
-[^48]: Nuovo testo giusta il n. I dell’O del 20 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 632).
-[^49]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
-[^50]: Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3561).
-[^51]: Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3561).
-[^52]: Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
-[^53]: Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
+[^45]: Introdotto dalla cifra I dell’O del 18 giu. 2010, in vigore dal 15 giu. 2010 (RU 2010 2965).
+[^46]: Nuovo testo giusta la cifra I dell’O del 18 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2965).
+[^47]: Nuovo testo giusta la cifra I dell’O del 20 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 632).
+[^48]: Nuovo testo giusta la cifra I dell’O del 20 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 632).
+[^49]: Nuovo testo giusta la cifra I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
+[^50]: Nuovo testo giusta la cifra I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3561).
+[^51]: Nuovo testo giusta la cifra I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3561).
+[^52]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
+[^53]: Introdotto dalla cifra I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
 [^54]: Introdotto dall’all. 2 n. 8 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
 [^55]: RS 510.620
-[^56]: Abrogato dal n. IV 30 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^56]: Abrogato dalla cifra IV 30 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [^57]: [RU 1984 1516]
-[^58]: Introdotto dal n. I dell’O dell’11 apr. 2018 (RU 2018 1687). Abrogato dal n. I dell’O del 20 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 632).
-[^59]: RU 1992 124. Abrogate dal n. IV 30 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^60]: RU 1998 223. Abrogate dal n. IV 30 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^61]: RU 1999 2498. Abrogate dal n. IV 30 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^58]: Introdotto dalla cifra I dell’O dell’11 apr. 2018 (RU 2018 1687). Abrogato dalla cifra I dell’O del 20 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 632).
+[^59]: RU 1992 124. Abrogate dalla cifra IV 30 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^60]: RU 1998 223. Abrogate dalla cifra IV 30 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^61]: RU 1999 2498. Abrogate dalla cifra IV 30 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [^62]: RU 2003 1345
 [^63]: RU 2004 3561
 [^64]: RU 2015 4171
 [^65]: RU 1999 2498
 [^66]: RU 2007 3875
 [^67]: RU 2008 4639
-[^68]: RU 2010 2965. Abrogate dal n. IV dell’O dell’11 apr. 2018, con effetto dal 1° giu. 2018 (RU 2018 1687).
+[^68]: RU 2010 2965. Abrogate dalla cifra IV dell’O dell’11 apr. 2018, con effetto dal 1° giu. 2018 (RU 2018 1687).
 [^69]: RU 2015 4171
 [^70]: RU 2018 1687
 [^71]: RU 2020 793
@@ -2927,23 +2927,23 @@ Allegato 7
 [^76]: RS 814.81
 [^77]: Fonte: Istituto nazionale svizzero di assicurazione contro gli infortuni INSAI, Casella postale, 6002 Lucerna.
 [^78]: RS 814.600
-[^79]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^79]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^80]: ISO 13331. Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^81]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^81]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^82]: Ottenibili presso: Stazione di ricerca Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
 [^83]: Ottenibile presso l’Istituto delle scienze degli animali da reddito, Centro PF, 8092 Zurigo.
 [^84]: RS 814.610
-[^85]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^86]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^85]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^86]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^87]: RS 730.02
-[^88]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^88]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^89]: Osservazione: Come valori limite d’emissione per gli ossidi di zolfo valgono: a. per l’olio da riscaldamento «extra leggero»: G = 330 mg/m3, riferito ad un tenore di ossigeno dei gas di scarico del 3 per cento (% vol); b. per il gas: G = 38 mg/m3, riferito ad un tenore di ossigeno dei gas di scarico del 3 per cento (% vol).
 [^90]: GU L 059 del 27.02.1998, pag. 1; modificata da ultimo dalla direttiva 2012/46/UE, GU L 353 del 06.12.2012, pag. 80.
-[^91]: Regolamento n. 49 della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE) del 15 aprile 1982 - Prescrizioni uniformi relative ai provvedimenti da prendere contro le emissioni di inquinanti gassosi e di particolato prodotte dai motori ad accensione spontanea destinati alla propulsione di veicoli e contro le emissioni di inquinanti gassosi prodotte dai motori ad accensione comandata alimentati con gas naturale o con gas di petrolio liquefatto destinati alla propulsione di veicoli; modificato l’ultima volta dal supplemento 8 alla serie di modifiche 4 in vigore dal 22 gennaio 2015, allegato 4C - Metodo di prova per misurare il numero di particelle. Fonte: www.unece.org. Questo regolamento può essere consultato gratuitamente presso l’Ufficio federale dell’ambiente, Worblentalstrasse 68, 3063 Ittigen.
+[^91]: Regolamento n. 49 della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE) del 15 aprile 1982 - Prescrizioni uniformi relative ai provvedimenti da prendere contro le emissioni di inquinanti gassosi e di particolato prodotte dai motori ad accensione spontanea destinati alla propulsione di veicoli e contro le emissioni di inquinanti gassosi prodotte dai motori ad accensione comandata alimentati con gas naturale o con gas di petrolio liquefatto destinati alla propulsione di veicoli; modificato l’ultima volta dal supplemento 8 alla serie di modifiche 4 in vigore dal 22 gennaio 2015, allegato 4C - Metodo di prova per misurare il numero di particelle. Fonte: www.unece.org . Questo regolamento può essere consultato gratuitamente presso l’Ufficio federale dell’ambiente, Worblentalstrasse 68, 3063 Ittigen.
 [^92]: Cfr. nota a piè di pagina relativa all’art. 19b cpv. 1bis.
-[^93]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^94]: Regolamento n. 132 della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE) del 17 giugno 2014 - Prescrizioni uniformi relative all’omologazione dei dispositivi retrofit di controllo delle emissioni (REC) per veicoli utilitari pesanti, trattori agricoli e forestali nonché macchine e apparecchi mobili, equipaggiati di motori ad accensione e compressione; modificato dalla serie di modifiche 1 in vigore dal 22 gennaio 2015 (add. 131 rev. 1). Fonte: www. unece.org. Questo regolamento può essere consultato gratuitamente presso l’Ufficio federale dell’ambiente, Worblentalstrasse 68, 3063 Ittigen.
+[^93]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^94]: Regolamento n. 132 della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE) del 17 giugno 2014 - Prescrizioni uniformi relative all’omologazione dei dispositivi retrofit di controllo delle emissioni (REC) per veicoli utilitari pesanti, trattori agricoli e forestali nonché macchine e apparecchi mobili, equipaggiati di motori ad accensione e compressione; modificato dalla serie di modifiche 1 in vigore dal 22 gennaio 2015 (add. 131 rev. 1). Fonte: www.unece.org . Questo regolamento può essere consultato gratuitamente presso l’Ufficio federale dell’ambiente, Worblentalstrasse 68, 3063 Ittigen.
 [^95]: Cfr. nota a piè di pagina relativa all’art. 19b cpv.1bis.
-[^96]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^97]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^98]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^96]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^97]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^98]: Questa norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .

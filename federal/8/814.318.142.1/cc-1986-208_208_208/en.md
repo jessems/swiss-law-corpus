@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinance of 16 December 1985 on Air Pollution Control (OAPC)"
 short: "OAPC"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20240101/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20240101-en-xml-5.xml"
+version: "2025-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250709/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250709-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Air Pollution Control
 
 (OAPC)
 
-of 16 December 1985 (Status as of 1 January 2024)
+of 16 December 1985 (Last amended on 9 July 2025)
 
 The Swiss Federal Council,
 
@@ -1908,7 +1908,7 @@ Emissions must not exceed the following limit values:
 |  |  |  |  | Rated thermal input |
 |---|---|---|---|---|
 |  |  | up to 1 MW | over 1 MW up to 10 MW | over 10 MW |
-| – Reference value: | [tab] | [tab] | [tab] | [tab] |
+| – Reference value: |  |  |  |  |
 | The limit values are based on a flue gas oxygen content of | <br>% (v/v) | <br>13 | <br>11 | <br>11 |
 | – Total solids: | mg/m<sup>3</sup> | 20 | 20 | 10 |
 | – Carbon monoxide (CO) | mg/m<sup>3</sup> | 500 | 250 | 150 |
