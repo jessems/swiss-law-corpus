@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug"
 lang: "de"
-version: "2022-04-09"
-source: "https://bgs.zg.ch/api/de/texts_of_law/211.1/versions/2329/show_as_json"
+version: "2025-07-11"
+source: "https://bgs.zg.ch/api/de/texts_of_law/211.1/versions/2709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20280"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>betreffend die Einführung des Schweizerischen Zivilgesetzbuches für 
 
 (EG ZGB)
 
-Vom 17. August 1911 (Stand 9. April 2022)
+Vom 17. August 1911 (Stand 11. Juli 2025)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -215,7 +215,7 @@ beschliesst:
 
 <sup>3</sup> Das Amt für Justizvollzug kann für den Vollzug der elektronischen Überwachung die Polizei beiziehen.
 
-<sup>4</sup> Das Amt für Justizvollzug teilt der klagenden Partei Verstösse gegen die angeordneten Verbote gemäss Art. 28b ZGB beziehungsweise gegen die angeordnete Überwachungsmassnahme unverzüglich mit.
+<sup>4</sup> Das Amt für Justizvollzug teilt der klagenden Partei Verstösse gegen die angeordneten Verbote gemäss Art. 28b ZGB beziehungsweise gegen die angeordnete Überwachungsmassnahme unverzüglich mit, wenn die klagende Partei dem Amt den Verdacht auf einen Verstoss meldet. \*
 
 <sup>5</sup> Die aufgezeichneten Daten über die beteiligten Personen dürfen nur zur Durchsetzung der angeordneten Verbote gemäss Art. 28b ZGB verwendet werden. Das Amt für Justizvollzug stellt sicher, dass die Daten spätestens zwölf Monate nach Abschluss der angeordneten Überwachungsmassnahme gelöscht werden.
 
@@ -433,9 +433,11 @@ beschliesst:
 
 <sup>2</sup> Bei Gefahr in Verzug kann jede Arztperson, die eine Bewilligung zur Berufsausübung im Kanton Zug besitzt, die Unterbringung anordnen.
 
+<sup>2a</sup> Die Arztperson, welche die fürsorgerische Unterbringung anordnet, darf nicht in einem Unterstellungsverhältnis zur ärztlichen Leitung der aufnehmenden Einrichtung stehen. \*
+
 <sup>3</sup> Die Gültigkeit der ärztlichen Unterbringung ist auf sechs Wochen beschränkt.
 
-<sup>4</sup> Die anordnende Arztperson stellt den Unterbringungsentscheid unverzüglich der Kindes- und Erwachsenenschutzbehörde zu.
+<sup>4</sup> Die anordnende Arztperson stellt den Unterbringungsentscheid unverzüglich der Kindes- und Erwachsenenschutzbehörde zu. Sie ist dieser und bei einer Beschwerde dem Verwaltungsgericht auskunftspflichtig. \*
 
 ###### § 52 \* Entlassung
 
@@ -492,7 +494,7 @@ beschliesst:
 - b) Beschwerden in den Fällen von Art. 439 ZGB;
 - c) Beschwerden gegen die Anordnung einer Nachbetreuung oder einer ambulanten Massnahme.
 
-<sup>2</sup> Es ist für die Beurteilung örtlich zuständig, wenn die betroffene Person Wohnsitz im Kanton Zug hat oder wenn die Massnahme von einer Arztperson oder Einrichtung im Kanton Zug angeordnet wurde und die betroffene Person sich im Kanton Zug aufhält.
+<sup>2</sup> Es ist für die Beurteilung örtlich zuständig, wenn die Massnahme im Kanton Zug angeordnet wurde. \*
 
 ###### § 59 \* Übergangsbestimmung
 
@@ -927,7 +929,7 @@ beschliesst:
 
 ###### § 144<sup>ter</sup> \* Löschung von Grundpfandverschreibungen
 
-<sup>1</sup> Die Löschung von angeblich nicht mehr zu Recht bestehenden Grundpfandverschreibungen, für welche aber weder eine Löschungsbewilligung noch ein Zahlungsnachweis beigebracht werden kann, wird vom Kantonsgerichtspräsidenten nach vorausgegangener Auskündigung verfügt. \*
+<sup>1</sup> Die Löschung von angeblich nicht mehr zu Recht bestehenden Grundpfandverschreibungen, für die aber weder eine Löschungsbewilligung noch ein Zahlungsnachweis beigebracht werden kann, wird durch das Kantonsgerichtspräsidium nach vorausgegangener Auskündigung verfügt. \*
 
 ### 2.5.7. Fahrnispfandrecht
 
@@ -1590,6 +1592,11 @@ GS 10, 21 (SH III, 13)
 | 11.04.2019 | 01.09.2019 | § 21a | eingefügt | GS 2019/046 |
 | 27.01.2022 | 09.04.2022 | Ingress | geändert | GS 2022/020 |
 | 27.01.2022 | 09.04.2022 | § 22<sup>bis</sup> | eingefügt | GS 2022/020 |
+| 01.05.2025 | 11.07.2025 | § 22<sup>bis</sup> Abs. 4 | geändert | GS 2025/025 |
+| 01.05.2025 | 11.07.2025 | § 51 Abs. 2a | eingefügt | GS 2025/025 |
+| 01.05.2025 | 11.07.2025 | § 51 Abs. 4 | geändert | GS 2025/025 |
+| 01.05.2025 | 11.07.2025 | § 58 Abs. 2 | geändert | GS 2025/025 |
+| 01.05.2025 | 11.07.2025 | § 144<sup>ter</sup> Abs. 1 | geändert | GS 2025/025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1675,6 +1682,7 @@ GS 10, 21 (SH III, 13)
 | § 21a | 11.04.2019 | 01.09.2019 | eingefügt | GS 2019/046 |
 | § 22 Abs. 2 | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
 | § 22<sup>bis</sup> | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/020 |
+| § 22<sup>bis</sup> Abs. 4 | 01.05.2025 | 11.07.2025 | geändert | GS 2025/025 |
 | § 23 | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 24 | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 25 | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
@@ -1741,6 +1749,8 @@ GS 10, 21 (SH III, 13)
 | Titel 2.3.3.2. | 26.01.2012 | 01.01.2013 | eingefügt | GS 31, 441 |
 | § 51 | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 51 | 26.01.2012 | 01.01.2013 | eingefügt | GS 31, 441 |
+| § 51 Abs. 2a | 01.05.2025 | 11.07.2025 | eingefügt | GS 2025/025 |
+| § 51 Abs. 4 | 01.05.2025 | 11.07.2025 | geändert | GS 2025/025 |
 | § 52 | 30.08.2001 | 17.11.2001 | totalrevidiert | GS 27, 203 |
 | § 52 | 26.01.2012 | 01.01.2013 | totalrevidiert | GS 31, 441 |
 | § 53 | 11.05.1978 | 01.08.1978 | aufgehoben | GS 21, 131 |
@@ -1758,6 +1768,7 @@ GS 10, 21 (SH III, 13)
 | § 57 | 26.01.2012 | 01.01.2013 | eingefügt | GS 31, 441 |
 | § 58 | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 58 | 26.01.2012 | 01.01.2013 | eingefügt | GS 31, 441 |
+| § 58 Abs. 2 | 01.05.2025 | 11.07.2025 | geändert | GS 2025/025 |
 | § 59 | 11.05.1978 | 01.08.1978 | aufgehoben | GS 21, 131 |
 | § 59 | 26.01.2012 | 01.01.2013 | eingefügt | GS 31, 441 |
 | § 60 | 11.05.1978 | 01.08.1978 | aufgehoben | GS 21, 131 |
@@ -1878,6 +1889,7 @@ GS 10, 21 (SH III, 13)
 | § 144<sup>bis</sup> Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 144<sup>ter</sup> | 26.08.1993 | 01.01.1994 | eingefügt | GS 24, 301 |
 | § 144<sup>ter</sup> Abs. 1 | 16.12.1999 | 01.01.2000 | geändert | GS 26, 549 |
+| § 144<sup>ter</sup> Abs. 1 | 01.05.2025 | 11.07.2025 | geändert | GS 2025/025 |
 | § 147 | 27.10.2011 | 01.01.2012 | aufgehoben | GS 31, 377 |
 | § 148 | 27.10.2011 | 01.01.2012 | aufgehoben | GS 31, 377 |
 | § 149 | 27.10.2011 | 01.01.2012 | Titel geändert | GS 31, 377 |
