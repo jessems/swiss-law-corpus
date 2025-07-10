@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.31"
 title: "Kantonaler Richtplan, Richtplantext"
 lang: "de"
-version: "2024-07-12"
-source: "https://www.lexfind.ch/tolv/253327/de"
+version: "2025-07-11"
+source: "https://www.lexfind.ch/tolv/256456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21522"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ BGS 711.31
 
 Kantonaler Richtplan
 Richtplantext
-Kantonsratsbeschlüsse bis: 4. Juli 2024
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 4. Juli 2024*
+Kantonsratsbeschlüsse bis: 3. Juli 2025
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 3. Juli 2025*
 * ausgenommen Kapitel S 2.1 Siedlungsbegrenzungslinie Unterägeri
 
 Amt für Raum und Verkehr
@@ -29,10 +29,10 @@ T +41 41 594 54 80
 info.arv@zg.ch
 
 Stand der Nachführung:
-Kantonsratsbeschlüsse bis: 4. Juli 2024
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 4. Juli 2024 (ausgenommen ist das
+Kantonsratsbeschlüsse bis 3. Juli 2025
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis 3. Juli 2025 (ausgenommen ist das
 Kapitel S 2.1 Siedlungsbegrenzungslinie Unterägeri)
-Erstellt am 20. Mai 2025
+Erstellt am 3. Dezember 2025
 
 Vorwort
 Im Januar 2004 beschloss der Zuger Kantonsrat den kantonalen Richtplan (Kantonsratsbeschluss
@@ -205,7 +205,7 @@ Digitalisierung und Verkehrslenkung
 35
 36
 36
-43
+44
 44
 
 E
@@ -2452,27 +2452,25 @@ bauen hierfür die notwendigen Infrastrukturen und fördern die Velonutzung. Das
 ist kantonsgrenzüberschreitend zu koordinieren.
 3.2 Innerorts steht die Trennung von Fuss- und Veloverkehr im Vordergrund.
 3.3 Kanton und Gemeinden sorgen für genügend, vorzugsweise überdachte, Velo-Abstellplätze, insbesondere an den Haltestellen des öffentlichen Verkehrs.
-3.4 Der Kanton überarbeitet das kantonale Velonetz und integriert dieses bis 2024 in den
-Richtplan.
 4. Fussverkehr
 4.1 Kanton und Gemeinden sorgen für sichere und attraktive Fusswege. Neben baulichen
 Massnahmen sorgen die Gemeinden in Planungen und Bewilligungen für die Durchgängigkeit der Siedlungen für Fussgängerinnen und Fussgänger.
 5. Kanton und Gemeinden rüsten ihre Infrastrukturen für den freien Datenaustausch und standardisierte Schnittstellen auf.
+6. Der Kanton gleicht seine Netze und Infrastrukturen mit den Nachbarkantonen ab. Die grossen
+Zentren und der Flughafen verfügen über rasche Verbindungen in den Kanton Zug.
 
 Richtplantext Kap. G 8
 
-6. Der Kanton gleicht seine Netze und Infrastrukturen mit den Nachbarkantonen ab. Die grossen
-Zentren und der Flughafen verfügen über rasche Verbindungen in den Kanton Zug.
 7. Der Kanton Zug fördert an guten Umsteigebahnhöfen oder an Autobahnanschlüssen auch
 ausserkantonale Mobilitätshubs mit schnellen Verbindungen in den Wirtschaftsraum Rotkreuz–
 Zug–Baar. Er sucht dazu aktiv die frühzeitige Zusammenarbeit mit den Nachbarkantonen.
 8. Bund und Kanton überprüfen die Prioritäten der Vorhaben periodisch und passen sie bei
 Bedarf an. Die Prioritäten stützen sich auf verkehrs- und siedlungsplanerische, wirtschaftliche,
 finanziell- und regionalpolitische Kriterien. Priorität 1 = Baubeginn bis 2027, Priorität 2 = Baubeginn bis 2035, Priorität 3 = Baubeginn nach 2035.
+9. Der Kanton Zug und die Gemeinden treffen gleichzeitig mit der Realisierung der Kantons­
 
 36
 
-9. Der Kanton Zug und die Gemeinden treffen gleichzeitig mit der Realisierung der Kantons­
 strassen flankierende Massnahmen (z. B. verkehrsdosierende Massnahmen, verkehrsverlagernde, gestalterische Aufwertung der Strassenräume, Erhöhung der Aufenthaltsqualität,
 Förderung des Langsamverkehrs und des öffentlichen Verkehrs), um die Ziele der Gesamtentwicklung zu unterstützen. Die flankierenden Massnahmen stellen immer einen Abwägungsprozess zwischen den unterschiedlichen Nutzergruppen dar. Im Fokus stehen Gesamtlösungen,
 welche allen dienen.
@@ -3061,19 +3059,91 @@ Abflugregimes für den Flughafen Zürich die Zuger Bevölkerung lärmmässig im 
 3. Der Kanton Zug ist frühzeitig in die Planung einer allfälligen zivilen Mitbenutzung der Militärflugplätze in der deutschsprachigen Schweiz einzubeziehen.
 M 4.9
 
-Veloverkehr
+Kantonales Velowegnetz
 
 M 4.9.1
 Angebot
-1. Die neuen Velostrecken sind räumlich abgestimmt und werden festgesetzt. Sie ergänzen das
-bestehende Velonetz. Kleinräumige Verschiebungen von Velostrecken, welche das Netz nicht
-tangieren, brauchen keine Anpassung des Richtplans.
+1. Das neue Velowegnetz ist räumlich abgestimmt und wird festgesetzt. Kleinräumige Anpassungen, welche die Netzfunktion nicht tangieren, brauchen keine Anpassung des Richtplans.
 
 Richtplankarte
 Teilkarten M 4.9
 
-2. Der Kanton Zug realisiert in Zusammenarbeit mit den Gemeinden das festgesetzte Velonetz
-etappenweise.
+2. Der Kanton Zug realisiert und vervollständigt in Zusammenarbeit mit den Gemeinden das
+festgesetzte Velowegnetz etappenweise bis 2042.
+3. Das Velowegnetz für den Alltag erschliesst und verbindet Siedlungsgebiete und wichtige Ziele
+des Alltags direkt und ermöglicht attraktive Reisezeiten. Es verläuft in der Regel auf Asphalt/
+Hartbelag und ist möglichst homogen ausgestaltet.
+Die Velobahn ermöglicht ein schnelles und unterbrucharmes Fahren. Sie hat den höchsten
+Ausbaustandard und ist wo immer möglich eigentrassiert. In den Ortszentren ist auf die
+lokalen städtebaulichen Gegebenheiten Rücksicht zu nehmen.
+4. Das Velowegnetz für die Freizeit dient vorwiegend der Erholung und dem Sport. Es erschliesst
+und verbindet hierfür wichtige Ziele. Es verläuft in der Regel ausserhalb von Siedlungsgebieten
+in hoher Umgebungsqualität auf befestigtem oder unbefestigtem Untergrund.
+M 4.9.2
+Vorhaben
+In folgenden Räumen prüft der Kanton in Zusammenarbeit mit den betroffenen Gemeinden
+verbesserte Veloführungen. Die Eigentümerschaften sind einzubeziehen.
+Nr.
+
+Gemeinde
+
+Vorhaben
+
+Planquadrat
+
+1
+
+Hünenberg, Risch
+
+Rüsshalden–Kantonsgrenze LU
+
+L 2–O 3
+
+2
+
+Cham
+
+Alpenblick II
+
+J7
+
+3
+
+Baar
+
+Bahnhof
+
+H 11
+
+4
+
+Baar
+
+Obergrüt–Alte Lorzentobelbrücke
+
+K 13–M 13
+
+5
+
+Neuheim
+
+Neuheim–Sihlbrugg
+
+E 15–F 15
+
+6
+
+Risch
+
+Verbindung Dorfteile
+
+O4
+
+Mit Ausnahme von Nr. 2 und 3 benötigen die definitiven Linienführungen eine Anpassung des
+Richtplans.
+
+43
+
 M 4.10
 
 Kantonales Wanderwegnetz
@@ -3082,6 +3152,9 @@ M 4.10.1
 Angebot
 1. An der langfristigen Sicherung und Erhaltung eines attraktiven Wanderwegnetzes besteht ein
 kantonales Interesse.
+Richtplankarte
+Teilkarte M 4.10
+
 2. Das Wanderwegnetz wird festgesetzt. Kleinräumige Verschiebungen von Wegen, welche das
 Netz nicht tangieren, brauchen keine Anpassung des Richtplans.
 M5
@@ -3092,24 +3165,17 @@ M 5.1
 
 Planungsgrundsätze
 
-Richtplankarte
-Teilkarte M 4.10
-
 1. Kanton und Gemeinden unterstützen das Engagement der Privatwirtschaft bei Realisierungen
 von Wohn- und Arbeitsformen mit flächeneffizienten Mobilitätsformen.
 2. Kanton und Gemeinden sorgen via Planungsinstrumente für die zukunftstaugliche Infrastruktur
 für neue Mobilitätsformen (Güter- und Personentransport letzte Meile, Optionen für energie­
 effiziente Mobilität, Raum für Sharing Angebote).
-3. Kanton und Gemeinden sorgen in der Stadtlandschaft für sichere und direkte Velo- und Fusswege zur Befriedigung der alltäglichen Bedürfnisse und optimalen Erreichung der Arbeitsplätze.
-
 Richtplankarte
 Teilkarte G 9
 
+3. Kanton und Gemeinden sorgen in der Stadtlandschaft für sichere und direkte Velo- und Fusswege zur Befriedigung der alltäglichen Bedürfnisse und optimalen Erreichung der Arbeitsplätze.
 4. Die Gemeinden steuern im Rahmen der Ortsplanungen den «ruhenden Verkehr» mit einem
 Management des Parkraums.
-
-43
-
 M6
 
 Digitalisierung und Verkehrslenkung
