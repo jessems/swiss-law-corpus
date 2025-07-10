@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "531.11"
 title: "Verordnung zum Einführungsgesetz betreffend Zivilschutz"
 lang: "de"
-version: "2020-02-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/531.11/versions/2068/show_as_json"
+version: "2025-07-11"
+source: "https://bgs.zg.ch/api/de/texts_of_law/531.11/versions/2708/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20834"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz betreffend Zivilschutz
 
-Vom 28. Juni 2011 (Stand 1. Februar 2020)
+Vom 28. Juni 2011 (Stand 11. Juli 2025)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -21,11 +21,11 @@ gestützt auf Art. 72 Abs. 3 des Bundesgesetzes über den Bevölkerungsschutz un
 
 beschliesst:
 
-# 1. Aufgaben und Zuständigkeiten des Amtes für Zivilschutz und Militär
+# 1. Aufgaben und Zuständigkeiten des Amtes für Bevölkerungsschutz, Zivilschutz und Militär \*
 
 ###### § 1 Allgemeines
 
-<sup>1</sup> Das Amt für Zivilschutz und Militär (Amt) vollzieht die Gesetzgebung zum Zivilschutz. Ihm obliegen alle Aufgaben im Zivilschutz, soweit nicht eine andere Instanz von Gesetzes wegen zuständig ist.
+<sup>1</sup> Das Amt für Bevölkerungsschutz, Zivilschutz und Militär (Amt) vollzieht die Gesetzgebung zum Zivilschutz. Ihm obliegen alle Aufgaben im Zivilschutz, soweit nicht eine andere Instanz von Gesetzes wegen zuständig ist. \*
 
 ###### § 2 Schutzraumbaupflicht und Ersatzabgabe
 
@@ -396,12 +396,16 @@ GS 31, 155
 | 16.01.2018 | 01.01.2019 | § 34 Abs. 2 | aufgehoben | GS 2018/052 |
 | 14.01.2020 | 01.02.2020 | § 25 Abs. 2 | geändert | GS 2020/001 |
 | 14.01.2020 | 01.02.2020 | § 25 Abs. 2, e) | geändert | GS 2020/001 |
+| 08.07.2025 | 11.07.2025 | Titel 1. | geändert | GS 2025/026 |
+| 08.07.2025 | 11.07.2025 | § 1 Abs. 1 | geändert | GS 2025/026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.06.2011 | 01.08.2011 | Erstfassung | GS 31, 155 |
+| Titel 1. | 08.07.2025 | 11.07.2025 | geändert | GS 2025/026 |
+| § 1 Abs. 1 | 08.07.2025 | 11.07.2025 | geändert | GS 2025/026 |
 | § 7 Abs. 2 | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
 | § 8 Abs. 1, b) | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
 | § 8 Abs. 1, d) | 16.01.2018 | 01.01.2019 | aufgehoben | GS 2018/052 |
