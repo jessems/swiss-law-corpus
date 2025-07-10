@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2024-07-12"
-source: "https://www.lexfind.ch/tolv/253328/de"
+version: "2025-07-11"
+source: "https://www.lexfind.ch/tolv/256457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -43,30 +43,23 @@ Stadtlandschaft
 Zwischenlandschaft
 
 Massstab 1:150'000
-Regionales Zentrum
-Zentrum in Stadtlandschaft
 
 Teilkarte S 7.3: Archäologische Fundstätten
 
 NEAT
 Hirzeltunnel
 
-Massstab 1:150'000
+Zentrum in Stadtlandschaft
 
-Teilkarte L 6.1: Wildtierkorridore und Bewegungsachsen
-Bewegungsachse regionaler Bedeutung
-Bewegungsachse überregionaler Bedeutung
+Massstab 1:150'000
 
 Archäologische Fundstätte
 
+Teilkarte L 6.1: Wildtierkorridore und Bewegungsachsen
 Teilkarte L 8.2: Öffentliche Gewässer
-
-Massstab 1:150'000
-
-Öffentliche Gewässer
-Gewässerraum einzelfallweise festgesetzt
-
 Wildtierkorridor
+
+Bewegungsachse regional/überregional
 
 Teilkarte M 4.2: Langfristiges Kantonsstrassennetz
 
@@ -74,23 +67,28 @@ Massstab 1:150'000
 
 Massstab 1:150'000
 
-Kantonsstrasse (offene Strecke / Tunnel)
+Kantonsstrasse
 Naherholungsgebiet
 Nationalstrasse (Informationsinhalt)
 
-Einzugsgebiet Zugersee
-Wasserbezogene Schutzgebiete
+Öffentliche Gewässer
+
+Teilkarte M 4.4: Linienführung NEAT
+Teilkarte M 4.6: Hauptnetz des öffentlichen Feinverteilers
+Linienführung NEAT
+
+Massstab 1:150'000
+
+Hauptnetz
 
 Kantonaler Richtplan
 Richtplankarte
-Kantonsratsbeschlüsse bis: 4. Juli 2024
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 4. Juli 2024*
+Kantonsratsbeschlüsse bis: 3. Juli 2025
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 3. Juli 2025*
 
 C
 
 * ausgenommen Kapitel S. 2.1, Siedlungsbegrenzungslinie Unterägeri
-
-Linienführung NEAT
 
 D
 D
@@ -129,28 +127,29 @@ Cham
 
 18
 
-2 690 000
-
-19
-
-Teilkarte M 4.4: Linienführung NEAT
-
-20
-
 Baar
 
 Neuheim
 
 Steinhausen
 
-Massstab 1:150'000
+2 690 000
 
-Linienführung NEAT
+Teilkarte M 4.9: Velowegnetz für den Alltag und die Freizeit
+
+Massstab 1:100'000
 
 Menzingen
 
 Hünenberg
 Zug
+
+Alltagsnetz
+
+Velobahn
+
+Freizeitnetz
+
 Risch
 
 Oberägeri
@@ -164,23 +163,11 @@ E
 
 1 230 000
 
-G
+1 230 000
 
 Kanton Zug
 
-22
-
-21
-
-23
-
-2 695 000
-
-24
-
 Ausgangslage
-
-25
 
 Richtplaninhalt
 
@@ -302,33 +289,21 @@ J
 
 J
 
-K
+19
+
+20
+
+21
+
+22
+
+23
+
+2 695 000
+
+24
 
 Amt für Raum und Verkehr
-
-K
-
-L
-
-L
-
-M
-
-M
-
-N
-
-N
-
-O
-
-O
-
-L
-
-1 225 000
-
-1 225 000
 
 Siedlung
 
@@ -336,18 +311,47 @@ G
 
 S
 
-F
+G
+
+25
+
+K
+
+K
+
+L
+
+L
+
+M
+
+M
+
+N
+
+N
+
+L
+
+1 225 000
+
+1 225 000
+
+M 4.2/3 National-/Kantonsstrasse (offene Strecke / Tunnel)
+
+O
+
+O
 
 Landschaft
 
 F
 
-M 4.2/3 National-/Kantonsstrasse (offene Strecke / Tunnel)
 M 4.4/5 Bahnverkehr/Grob- und Mittelverteiler (offene Strecke / Tunnel)
 
 Mobilität
 
-1 230 000
+F
 
 M 4.4/5 Bahnhof/Station / Abstellanlage
 
@@ -363,65 +367,15 @@ M 4.7
 
 Freiverlad
 
-M
+M 4.9
 
-P
+Veloweg
 
-M 4.6
+M 4.10
 
-M 4.9/10 Velostrecke / Wanderweg
+Wanderweg
 
-Q
-
-R
-
-R
-
-1
-
-2
-
-3
-
-Teilkarte M 4.6: Hauptnetz des öffentlichen Feinverteilers
-Hauptnetz
-
-2 675 000
-
-4
-
-Massstab 1:150'000
-
-5
-
-6
-
-Teilkarte M 4.9: Velostreckennetz
-
-7
-
-8
-Massstab 1:150'000
-
-21
-S
-
-S
-
-Velostreckennetz
-
-22
-
-23
-
-2 695 000
-
-Teilkarte M 4.10: Wanderwegnetz
-Wanderwegnetz
-
-24
-
-25
+E2
 
 Kompostier- oder Vergäranlage
 
@@ -469,24 +423,55 @@ E 15
 
 Raumfreihaltung Erdverlegung Hochspannungsleitung (Stollen)
 
+M
+
+P
+
+M 4.6
+
+Q
+
+R
+
+R
+
+1
+
+2
+
+Teilkarte M 4.10: Wanderwegnetz
+Wanderwegnetz
+
+3
+
+2 675 000
+
+4
+
 Massstab 1:150'000
 
+S
+
+S
+
+T
+
+T
+
 Wanderweg geplant
-
-T
-
-T
 
 Daten der Nachbarkantone (Stand 2013): © Kantone Aargau, Luzern, Schwyz, Zürich
 Die dargestellten Inhalte der Nachbarkantone dienen zur Information und entsprechen sinngemäss etwa den Bezeichnungen
 in der Richtplankarte des Kantons Zug. Die genauen Definitionen sind den kantonalen und regionalen Richtplänen der Nachbarkantone zu entnehmen. Die Richtplaninhalte der Nachbarkantone sind nicht vollständig dargestellt.
 Alle Angaben ohne Gewähr.
+
 Kartendaten: SMR25, SMR100; reproduziert mit Bewilligung von swisstopo (BA100134).
+
+U
+
+U
+
 Nachführungsstand der Landeskarte 1:25'000:
-
-U
-
-U
 
 1110
 
@@ -500,17 +485,17 @@ U
 
 1132
 
+1130: 2021 1131: 2022 1132: 2022
+
 1150
 
 1151
 
 1152
 
-Stand des Karteninhalts:
+1150: 2021 1151: 2022 1152: 2022
 
-1110: 2021 1111: 2019 1112: 2019
-1130: 2021 1131: 2019 1132: 2019
-1150: 2013 1151: 2019 1152: 2019
+1110: 2021 1111: 2022 1112: 2022
 
 1 215 000
 
@@ -520,14 +505,21 @@ Massstab 1:25'000
 V
 
 V
-
 0
 
 500
 
 1000
 
-© Amt für Raum und Verkehr | Druckdatum 20.05.2025| wa
+© Amt für Raum und Verkehr | Druckdatum 03.12.2025| wa
+
+5
+
+6
+
+7
+
+8
 
 680000
 
@@ -559,6 +551,18 @@ V
 
 20
 
+21
+
+22
+
+23
+
+2 695 000
+
+24
+
+25
+
 2000
 
 3000m
@@ -566,8 +570,6 @@ V
 E
 
 Q
-
-E2
 
 Ver- und Entsorgung
 
