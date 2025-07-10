@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.120"
 title: "Weisungen zum Vollzug der Parkplatzverordnung"
 lang: "de"
-version: "2024-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.120/versions/2597/show_as_json"
+version: "2025-07-11"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.120/versions/2704/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21600"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Weisungen zum Vollzug der Parkplatzverordnung
 
-Vom 16. Juli 2024 (Stand 1. September 2024)
+Vom 16. Juli 2024 (Stand 11. Juli 2025)
 
 Die Baudirektion des Kantons Zug,
 
@@ -66,7 +66,7 @@ beschliesst:
 
 - a) Lüssiweg 24, Zug (Kantonschule Zug); Fr. 10.– pro Tag
 - b) Bergackerstrasse 42, Cham (Landwirtschaftliches Bildungszentrum); Fr. 5.– pro Tag
-- c) Lorzenstrasse 4, Cham (Amt für Zivilschutz und Militär); Fr. 5.– pro Tag
+- c) \* Lorzenstrasse 4, Cham (Amt für Bevölkerungsschutz, Zivilschutz und Militär); Fr. 5.– pro Tag
 - d) Seminarstrasse 12, Menzingen (Kantonsschule Menzingen); Fr. 5.– pro Tag
 
 <sup>2</sup> Die verantwortlichen Organisationseinheiten sind für die Ausgabe der Tageskarten besorgt.
@@ -153,7 +153,7 @@ beschliesst:
 
 <sup>2</sup> Aufgrund der besonderen Gegebenheiten (keine Aussenparkplätze) im gewerblich-industriellen Bildungszentrum Zug (GIBZ) wird vergünstigtes parkieren mit Tageskarten im Parkhaus GIBZ angeboten.
 
-<sup>3</sup> Für Mitarbeitende des Strassenunterhalts, der Zuger Polizei und des Amts für Zivilschutz und Militär auf dem Areal Hinterberg gelten aufgrund besonderer Umstände – namentlich aufgrund der Aufwuchsfähigkeit im Ereignisfall oder in ausserordentlichen Lagen (hohe Einsatzbereitschaft, Schaden- und Winterdienst) und der dezentralen Lage – herabgesetzte Tarife (§ 1 Abs. 5 PPV[^7]). Die Gebühren betragen 50% der unter § 2 Abs. 1 Bst. a PPV aufgeführten Tarife.
+<sup>3</sup> Für Mitarbeitende des Strassenunterhalts, der Zuger Polizei und des Amts für Bevölkerungsschutz, Zivilschutz und Militär auf dem Areal Hinterberg gelten aufgrund besonderer Umstände – namentlich aufgrund der Aufwuchsfähigkeit im Ereignisfall oder in ausserordentlichen Lagen (hohe Einsatzbereitschaft, Schaden- und Winterdienst) und der dezentralen Lage – herabgesetzte Tarife (§ 1 Abs. 5 PPV[^7]). Die Gebühren betragen 50% der unter § 2 Abs. 1 Bst. a PPV aufgeführten Tarife. \*
 
 <sup>4</sup> Das Reinigungspersonal parkiert zeitlich beschränkt gratis:
 
@@ -199,12 +199,16 @@ GS 2024/047
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 16.07.2024 | 01.09.2024 | Erlass | Erstfassung | GS 2024/047 |
+| 08.07.2025 | 11.07.2025 | § 5 Abs. 1, c) | geändert | GS 2025/026 |
+| 08.07.2025 | 11.07.2025 | § 13 Abs. 3 | geändert | GS 2025/026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.07.2024 | 01.09.2024 | Erstfassung | GS 2024/047 |
+| § 5 Abs. 1, c) | 08.07.2025 | 11.07.2025 | geändert | GS 2025/026 |
+| § 13 Abs. 3 | 08.07.2025 | 11.07.2025 | geändert | GS 2025/026 |
 
 [^1]: BGS 154.219
 [^2]: BGS 154.221
