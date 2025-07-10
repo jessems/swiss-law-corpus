@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.1"
 title: "Gesetz über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/821.1/versions/2054/show_as_json"
+version: "2025-07-11"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.1/versions/2710/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20655"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über das Gesundheitswesen im Kanton Zug
 
 (Gesundheitsgesetz; GesG)
 
-Vom 30. Oktober 2008 (Stand 1. Januar 2020)
+Vom 30. Oktober 2008 (Stand 11. Juli 2025)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1], \*
+gestützt auf § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1], \*
 
 beschliesst:
 
@@ -640,29 +640,15 @@ beschliesst:
 
 ## 10.1. Rechtsmittel
 
-###### § 66 Beschwerderecht
+###### § 66 \* …
 
-<sup>1</sup> Gegen Verfügungen der gemeindlichen Gesundheitskommission, die gestützt auf dieses Gesetz oder dessen Ausführungserlasse getroffen wurden, kann beim Gemeinderat Beschwerde erhoben werden.
-
-<sup>2</sup> Entscheide des Gemeinderates, der Gesundheitsdirektion, der Ethikkommission und Veranlagungsverfügungen der Berufsverbände im Bereich der Notfalldienst-Ersatzabgaben sowie Verfügungen von Amtsstellen und Amtspersonen, die der Gesundheitsdirektion unterstellt sind, können mit Beschwerde an den Regierungsrat weitergezogen werden.
-
-<sup>3</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^19].
-
-###### § 67 Beschwerderecht bei Zwangsmassnahmen
-
-<sup>1</sup> Die Patientin oder der Patient, die Vertrauensperson sowie die Kantonsärztin oder der Kantonsarzt können gegen die Anordnung einer Zwangsmassnahme beim Verwaltungsgericht Beschwerde führen. Die Beschwerde ist spätestens 30 Tage nach Beendigung der Zwangsmassnahme einzureichen. Ein aktuelles Rechtsschutzinteresse ist nicht erforderlich.
-
-<sup>2</sup> Der Beschwerde kommt keine aufschiebende Wirkung zu. Die Präsidentin bzw. der Präsident des Verwaltungsgerichts kann der Beschwerde auf Gesuch hin aufschiebende Wirkung erteilen.
-
-<sup>3</sup> Im Übrigen sind die Verfahrensvorschriften über die fürsorgerische Freiheitsentziehung sinngemäss anzuwenden.
-
-<sup>4</sup> Wird eine Zwangsmassnahme im Rahmen einer fürsorgerischen Freiheitsentziehung gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches[^20] angeordnet und ist gegen diese bereits eine Beschwerde beim Verwaltungsgericht hängig, so entscheidet das Verwaltungsgericht über beide Beschwerden in der Regel gleichzeitig.
+###### § 67 \* …
 
 ## 10.2. Strafbestimmung
 
 ###### § 68 Massgebendes Recht
 
-<sup>1</sup> Sofern nicht bundesrechtliche Tatbestände erfüllt sind, werden Widerhandlungen gegen dieses Gesetz und dessen Ausführungserlasse gemäss Übertretungsstrafgesetz[^21] geahndet. \*
+<sup>1</sup> Sofern nicht bundesrechtliche Tatbestände erfüllt sind, werden Widerhandlungen gegen dieses Gesetz und dessen Ausführungserlasse gemäss Übertretungsstrafgesetz[^19] geahndet. \*
 
 <sup>2</sup> Bei Widerhandlungen gegen §§ 48 bis 50 dieses Gesetzes ist auch die fahrlässige Tat strafbar.
 
@@ -682,17 +668,17 @@ beschliesst:
 
 <sup>6</sup> Bis zur Schaffung eidgenössisch anerkannter Diplome der Komplementär- und Alternativmedizin kann der Regierungsrat die Bewilligungspflicht nach diesem Gesetz auf Personen ausdehnen, die unter einem kantonal anerkannten Diplom der Komplementär- und Alternativmedizin tätig werden.
 
-###### § 70 Änderung bisherigen Rechts[^22]
+###### § 70 Änderung bisherigen Rechts[^20]
 
 ###### § 71 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Vorschriften aufgehoben, insbesondere das Gesetz über das Gesundheitswesen im Kanton Zug vom 21. Mai 1970[^23].
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Vorschriften aufgehoben, insbesondere das Gesetz über das Gesundheitswesen im Kanton Zug vom 21. Mai 1970[^21].
 
 ###### § 72 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung[^24].
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung[^22].
 
-<sup>2</sup> Der Regierungsrat beschliesst das Inkrafttreten[^25].
+<sup>2</sup> Der Regierungsrat beschliesst das Inkrafttreten[^23].
 
 GS 30, 1
 
@@ -749,6 +735,9 @@ GS 30, 1
 | 02.03.2017 | 01.07.2017 | § 51 | aufgehoben | GS 2017/023 |
 | 26.09.2019 | 01.01.2020 | § 19 Abs. 1 | aufgehoben | GS 2019/088 |
 | 26.09.2019 | 01.01.2020 | § 28 Abs. 2 | aufgehoben | GS 2019/088 |
+| 01.05.2025 | 11.07.2025 | Ingress | geändert | GS 2025/025 |
+| 01.05.2025 | 11.07.2025 | § 66 | aufgehoben | GS 2025/025 |
+| 01.05.2025 | 11.07.2025 | § 67 | aufgehoben | GS 2025/025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -757,6 +746,7 @@ GS 30, 1
 | Erlass | 30.10.2008 | 01.03.2009 | Erstfassung | GS 30, 1 |
 | Ingress | 25.08.2016 | 01.01.2017 | geändert | GS 2016/045 |
 | Ingress | 02.03.2017 | 01.07.2017 | geändert | GS 2017/023 |
+| Ingress | 01.05.2025 | 11.07.2025 | geändert | GS 2025/025 |
 | § 7 Abs. 1 | 25.08.2016 | 01.01.2017 | geändert | GS 2016/045 |
 | § 19 Abs. 1 | 26.09.2019 | 01.01.2020 | aufgehoben | GS 2019/088 |
 | § 19 Abs. 2 | 25.08.2016 | 01.01.2017 | eingefügt | GS 2016/045 |
@@ -802,6 +792,8 @@ GS 30, 1
 | § 51 Abs. 1 | 25.08.2016 | 01.01.2017 | geändert | GS 2016/045 |
 | § 51 Abs. 2 | 25.08.2016 | 01.01.2017 | eingefügt | GS 2016/045 |
 | § 52 | 25.08.2016 | 01.01.2017 | aufgehoben | GS 2016/045 |
+| § 66 | 01.05.2025 | 11.07.2025 | aufgehoben | GS 2025/025 |
+| § 67 | 01.05.2025 | 11.07.2025 | aufgehoben | GS 2025/025 |
 | § 68 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: BGS 111.1
@@ -822,10 +814,8 @@ GS 30, 1
 [^16]: SR 812.21
 [^17]: SR 817.0
 [^18]: SR 813.1
-[^19]: BGS 162.1
-[^20]: SR 210
-[^21]: BGS 312.1
-[^22]: Die Änderungen sind in den entsprechenden Erlassen publiziert.
-[^23]: GS 19, 749
-[^24]: BGS 111.1
-[^25]: Inkrafttreten am 1. März 2009
+[^19]: BGS 312.1
+[^20]: Die Änderungen sind in den entsprechenden Erlassen publiziert.
+[^21]: GS 19, 749
+[^22]: BGS 111.1
+[^23]: Inkrafttreten am 1. März 2009
