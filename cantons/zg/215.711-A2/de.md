@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.711-A2"
 title: "Verordnung über Geoinformation im Kanton Zug (Anhang 2: Katalog der Geobasisdaten des kantonalen Rechts, § 9 Abs. 2)"
 lang: "de"
-version: "2022-07-30"
-source: "https://www.lexfind.ch/tolv/219741/de"
+version: "2025-07-11"
+source: "https://www.lexfind.ch/tolv/254595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21507"
 format: "pdf"
 ---
@@ -21,18 +21,14 @@ Kanton
 
 Kanton
 
-1-ZG
-
-Kinderbetreuungseinrichtung
+1-ZG Kinderbetreuungseinrichtung
 
 BGS 213.4 § 3 Abs.
 1 Bst. d
 
 KSA
 
-2-ZG
-
-Fixpunkte LFP2,
+2-ZG Fixpunkte LFP2,
 HFP2, LFP3, HFP3
 (amtliche Vermessung), Erweiterungen gemäss DM.01AV-ZG
 
@@ -42,7 +38,7 @@ BGS 215.711
 
 AGG
 
-Bodenbedeckung
+3-ZG Bodenbedeckung
 (amtliche Vermessung), Erweiterungen gemäss DM.01AV-ZG
 
 BGS 215.71 §§ 2334
@@ -51,7 +47,7 @@ BGS 215.711
 
 AGG
 
-Einzelobjekte
+4-ZG Einzelobjekte
 (amtliche Vermessung), Erweiterungen gemäss DM.01AV-ZG
 
 BGS 215.71 §§ 2334
@@ -60,7 +56,7 @@ BGS 215.711
 
 AGG
 
-Höhen
+5-ZG Höhen
 (amtliche Vermessung), Erweiterungen gemäss DM.01AV-ZG
 
 BGS 215.71 §§ 2334
@@ -68,20 +64,8 @@ BGS 215.711
 §§ 34-51
 
 AGG
-
-3-ZG
-
-4-ZG
-
-5-ZG
 
 Gemeinde
-
-Download-Dienst
-
-[in Klammern:
-zuständige
-Stelle Kanton]
 
 A
 
@@ -113,6 +97,12 @@ A
 
 Historisierungspflicht
 
+[in Klammern:
+zuständige
+Stelle Kanton]
+
+Download-Dienst
+
 Zuständige
 Stellen
 
@@ -128,18 +118,18 @@ Georeferenzdaten
 
 Identifikator
 
-Vom 18. Dezember 2012 (Stand 12. Juli 2022)
+Vom 18. Dezember 2012 (Stand 11. Juli 2025)
 
 215.711-A2
-6-ZG
-
-Nomenklatur
+6-ZG Nomenklatur
 (amtliche Vermessung), Erweiterungen gemäss DM.01AV-ZG
 
 BGS 215.71 § 25
 BGS 215.711 § 36
 
-Liegenschaften
+AGG
+
+7-ZG Liegenschaften
 (amtliche Vermessung), Erweiterungen gemäss DM.01AV-ZG
 
 BGS 215.71
@@ -149,7 +139,7 @@ BGS 215.711
 
 AGG
 
-Gebäudeadressen
+8-ZG Gebäudeadressen
 (amtliche Vermessung), Erweiterungen gemäss DM.01AV-ZG
 
 BGS 215.71
@@ -159,7 +149,7 @@ BGS 215.711
 
 AGG
 
-Hoheitsgrenzen
+9-ZG Hoheitsgrenzen
 (amtliche Vermessung), Erweiterungen gemäss DM.01AV-ZG
 
 BGS 215.71
@@ -168,6 +158,8 @@ BGS 215.711
 §§ 34-51
 
 AGG
+
+10-ZG
 
 Administrative
 Einteilungen (amtliche Vermessung),
@@ -209,15 +201,6 @@ BGS 215.712
 
 [AGG]
 
-7-ZG
-
-8-ZG
-
-9-ZG
-
-10-ZG
-
-AGG
 •
 
 A
@@ -328,6 +311,8 @@ BGS 721.11 § 28
 
 ARV
 
+18B-ZG
+
 Kommunale
 Naturschutzgebiete
 (Schutzplan)
@@ -343,7 +328,7 @@ Zuweisungsplanung
 
 BGS 531.11 § 25
 
-AZM
+ABZM
 
 20-ZG
 
@@ -364,6 +349,8 @@ Bst. b
 
 ARV
 
+22-ZG
+
 Kantonale
 Nutzungszone für
 Abfallanlagen
@@ -373,6 +360,8 @@ Bst. b
 
 ARV
 
+23-ZG
+
 Seeuferschutzzonen
 
 BGS 721.11 § 28
@@ -380,18 +369,6 @@ BGS 432.1 § 2
 Abs. 2
 
 ARV
-
-17-ZG
-
-18A-ZG
-
-18B-ZG
-
-21-ZG
-
-22-ZG
-
-23-ZG
 
 24A-ZG
 
@@ -440,11 +417,19 @@ Abs. 3 Bst. h
 
 AFU
 
+27-ZG
+
+Gewässernetz
+
 BGS 731.1 § 17
 BGS 731.11 § 1
 Abs. 1
 
 TBA
+
+29-ZG
+
+Tankkataster
 
 BGS 731.1 § 70
 BGS 731.11 § 1
@@ -452,41 +437,39 @@ Abs. 3 Bst. g
 
 AFU
 
+30-ZG
+
+Bodenkarte der
+Landwirtschafts-
+
 BGS 811.1 §§ 33,
 34
 
 AFU
 
-27-ZG
+17-ZG
 
-29-ZG
+18A-ZG
 
-30-ZG
-
-Gewässernetz
-
-Tankkataster
-
-Bodenkarte der
-Landwirtschafts-
-
-A
-
-•
-
-A
-
-•
-
-A
-
-•
-
-A
-
-•
+21-ZG
 
 Gemeinden
+
+A
+
+•
+
+A
+
+•
+
+A
+
+•
+
+A
+
+•
 
 B
 
@@ -548,10 +531,6 @@ A
 flächen
 32-ZG
 
-33-ZG
-
-34-ZG
-
 Invasive Organismen
 
 BGS 811.1 § 2
@@ -560,6 +539,8 @@ BGS 811.11 § 10
 
 AFU
 
+33-ZG
+
 Prüfperimeter
 für Bodenverschiebungen
 
@@ -567,6 +548,8 @@ BGS 811.1 § 33
 BGS 811.11 § 21a
 
 AFU
+
+34-ZG
 
 Perimeter
 Vernetzungsprojekte
@@ -709,6 +692,10 @@ Inventar der Hecken und Feldgehölze
 
 BGS 432.2 § 6
 
+ARV
+
+42A-ZG
+
 Naturobjekte von
 regionaler Bedeutung
 
@@ -735,21 +722,14 @@ Kantonale Landschaftsschutzzonen
 BGS 432.1 § 3
 Abs. 2 Bst. b, § 9
 
-42A-ZG
-
-ARV
-
 Gemeinden
 
 215.711-A2
-
-43B-ZG
-
-45-ZG
-
 (Schutzplan)
 
 BGS 721.11 § 28
+
+43B-ZG
 
 Kommunale Landschaftsschutzzonen
 (Schutzplan)
@@ -758,6 +738,8 @@ BGS 432.1 §§ 4, 9
 BGS 721.11 § 28
 
 [ARV]
+
+45-ZG
 
 Jagdbezirke
 
@@ -803,10 +785,14 @@ BGS 611.1 § 39
 
 BDS
 
+50-ZG
+
 Fledermausstandorte (Fledermaus
 Quartiere)
 
 BGS 432.1 § 12
+
+ARV
 
 51-ZG
 
@@ -836,6 +822,8 @@ RRB v. 19.01.2010
 
 AFW
 
+54-ZG
+
 Sendeanlagen
 (Vollzugsdaten
 NISV)
@@ -864,6 +852,8 @@ f
 
 ADA
 
+57-ZG
+
 Archäologische
 Fundstellen (IMDAS)
 
@@ -873,6 +863,8 @@ f
 
 ADA
 
+58-ZG
+
 Ortsbilder gemäss
 ISOS lokal &
 regional
@@ -881,59 +873,54 @@ BGS 423.11 § 1
 
 ADA
 
+59-ZG
+
 Einzelschätzungen
 Gebäudeversicherung
 
 BGS 722.11 § 2
 
+GVZG
+
+60-ZG
+
 Revisionsschätzungen Gebäudeversicherung
 
 BGS 722.11 § 2
 
-50-ZG
-
-54-ZG
-
-57-ZG
-
-58-ZG
-
-59-ZG
-
-60-ZG
-
-Gemeinden
-A
-
-•
-
-A
-
-•
-
-A
-
-•
-
-A
-
-•
-
-A
-
-•
-
-A
-
-•
-
-A
-
-•
+GVZG
 
 Gemeinden
 
-ARV
+Gemeinden
+
+A
+
+•
+
+A
+
+•
+
+A
+
+•
+
+A
+
+•
+
+A
+
+•
+
+A
+
+•
+
+A
+
+•
 
 C
 A
@@ -953,36 +940,36 @@ B
 B
 
 B
-GVZG
+
 B
-GVZG
+
 B
 
 215.711-A2
 61-ZG
-
-62-ZG
-
-63-ZG
 
 Schadendaten
 Gebäudeversicherung
 
 BGS 722.11 § 2
 
+GVZG
+
+62-ZG
+
 Gebäuderisikodaten
 Gebäudeversicherung
 
 BGS 722.11 § 2
 
+GVZG
+
+63-ZG
+
 Geomorphologie
 
 BGS 432.1
 
-GVZG
-B
-GVZG
-B
 ARV
 
 A
@@ -1033,13 +1020,17 @@ A
 
 •
 
+B
+
+B
+
 64-ZG
 
 Schutzraumbau
 
 BGS 531.11 § 25
 
-AZM
+ABZM
 
 65-ZG
 
@@ -2788,14 +2779,13 @@ GS Fundstelle
 GS 2019/029
 
 Identifikator 39-ZG 12.07.2022
+Identifikator 40-ZG 30.04.2019
 
 30.07.2022
 
 geändert
 
 GS 2022/048
-
-Identifikator 40-ZG 30.04.2019
 
 18.05.2019
 
@@ -2804,14 +2794,13 @@ neu
 GS 2019/029
 
 Identifikator 40-ZG 12.07.2022
+Identifikator 41-ZG 30.04.2019
 
 30.07.2022
 
 geändert
 
 GS 2022/048
-
-Identifikator 41-ZG 30.04.2019
 
 18.05.2019
 
