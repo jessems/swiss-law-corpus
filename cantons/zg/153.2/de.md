@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug"
 lang: "de"
-version: "2021-02-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/2208/show_as_json"
+version: "2025-07-11"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/2703/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend die Organisation und die Zuständigkeiten der Staatsver
 
 (Organisationsverordnung, OV)
 
-Vom 2. Oktober 2018 (Stand 1. Februar 2021)
+Vom 2. Oktober 2018 (Stand 11. Juli 2025)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -110,7 +110,7 @@ beschliesst:
 <sup>1</sup> Die Sicherheitsdirektion gliedert sich in folgende Ämter:
 
 - 1. Direktionssekretariat (SDS);
-- 2. Amt für Zivilschutz und Militär (AZM);
+- 2. \* Amt für Bevölkerungsschutz, Zivilschutz und Militär (ABZM);
 - 3. Strassenverkehrsamt (STVA);
 - 4. Zuger Polizei (ZUPO);
 - 5. Amt für Migration (AFM);
@@ -171,12 +171,14 @@ GS 2018/060
 | 20.10.2020 | 24.10.2020 | § 7 Abs. 2, 2. | geändert | GS 2020/059 |
 | 01.12.2020 | 05.12.2020 | § 8 Abs. 1, 5. | geändert | GS 2020/081 |
 | 12.01.2021 | 01.02.2021 | § 10 Abs. 2, 3. | aufgehoben | GS 2021/003 |
+| 08.07.2025 | 11.07.2025 | § 7 Abs. 1, 2. | geändert | GS 2025/026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.10.2018 | 01.01.2019 | Erstfassung | GS 2018/060 |
+| § 7 Abs. 1, 2. | 08.07.2025 | 11.07.2025 | geändert | GS 2025/026 |
 | § 7 Abs. 2, 2. | 20.10.2020 | 24.10.2020 | geändert | GS 2020/059 |
 | § 8 Abs. 1, 5. | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 10 Abs. 2, 3. | 12.01.2021 | 01.02.2021 | aufgehoben | GS 2021/003 |
