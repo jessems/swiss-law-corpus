@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/243055/de"
+version: "2025-07-11"
+source: "https://www.lexfind.ch/tolv/254552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 betreffend die Organisation und die Zuständigkeiten der
 Staatsverwaltung des Kantons Zug
 (Organisationsverordnung, OV)
-Vom 2. Oktober 2018 (Stand 1. Februar 2021)
+Vom 2. Oktober 2018 (Stand 11. Juli 2025)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 1 und 5 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998 1), § 15 Abs. 2
@@ -166,8 +166,7 @@ Sicherheitsdirektion (SD)
 Die Sicherheitsdirektion gliedert sich in folgende Ämter:
 1.
 Direktionssekretariat (SDS);
-2.
-Amt für Zivilschutz und Militär (AZM);
+2. * Amt für Bevölkerungsschutz, Zivilschutz und Militär (ABZM);
 3.
 Strassenverkehrsamt (STVA);
 4.
@@ -246,30 +245,35 @@ Beschluss
 20.10.2020
 01.12.2020
 12.01.2021
+08.07.2025
 
 Inkrafttreten
 01.01.2019
 24.10.2020
 05.12.2020
 01.02.2021
+11.07.2025
 
 Element
 Erlass
 § 7 Abs. 2, 2.
 § 8 Abs. 1, 5.
 § 10 Abs. 2, 3.
+§ 7 Abs. 1, 2.
 
 Änderung
 Erstfassung
 geändert
 geändert
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 2018/060
 GS 2020/059
 GS 2020/081
 GS 2021/003
+GS 2025/026
 
 5
 
@@ -278,6 +282,7 @@ GS 2021/003
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 7 Abs. 1, 2.
 § 7 Abs. 2, 2.
 § 8 Abs. 1, 5.
 § 10 Abs. 2, 3.
@@ -286,12 +291,14 @@ Erlass
 
 Beschluss
 02.10.2018
+08.07.2025
 20.10.2020
 01.12.2020
 12.01.2021
 
 Inkrafttreten
 01.01.2019
+11.07.2025
 24.10.2020
 05.12.2020
 01.02.2021
@@ -300,10 +307,12 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
 aufgehoben
 
 GS Fundstelle
 GS 2018/060
+GS 2025/026
 GS 2020/059
 GS 2020/081
 GS 2021/003
