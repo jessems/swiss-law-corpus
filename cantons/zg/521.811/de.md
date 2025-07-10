@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "521.811"
 title: "Verordnung über den zugerischen Winkelriedfonds"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/521.811/versions/1859/show_as_json"
+version: "2025-07-11"
+source: "https://bgs.zg.ch/api/de/texts_of_law/521.811/versions/2707/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20228"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den zugerischen Winkelriedfonds
 
-Vom 6. Dezember 1993 (Stand 1. Januar 2019)
+Vom 6. Dezember 1993 (Stand 11. Juli 2025)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -48,7 +48,7 @@ beschliesst:
 
 ###### § 5 Höhe der Beiträge
 
-<sup>1</sup> Das Amt für Zivilschutz und Militär beurteilt die Gesuche nach Konsultation der Sicherheitsdirektion und legt die Höhe der Unterstützungsbeiträge fest. \*
+<sup>1</sup> Das Amt für Bevölkerungsschutz, Zivilschutz und Militär beurteilt die Gesuche nach Konsultation der Sicherheitsdirektion und legt die Höhe der Unterstützungsbeiträge fest. \*
 
 <sup>2</sup> Die Unterstützungsbeiträge für Instruktions- und Aktivdienst gemäss § 1 Bst. a und c sind unter Berücksichtigung der ausgewiesenen dauernden oder vorübergehenden Notlage sowie der zur Verfügung stehenden Mittel festzulegen. \*
 
@@ -64,7 +64,7 @@ beschliesst:
 
 ###### § 7 Unterstützungslimite
 
-<sup>1</sup> Das Amt für Zivilschutz und Militär kann nur über das frei zur Verfügung stehende Kapital verfügen. \*
+<sup>1</sup> Das Amt für Bevölkerungsschutz, Zivilschutz und Militär kann nur über das frei zur Verfügung stehende Kapital verfügen. \*
 
 <sup>2</sup> Das Stiftungskapital von 1 Million Franken darf nur in Fällen eines längeren Aktivdienstes oder einer andern ausserordentlichen Situation und mit Ermächtigung des Regierungsrates angegriffen werden. \*
 
@@ -123,6 +123,8 @@ GS 24, 321
 | 29.05.2018 | 01.01.2019 | § 7 Abs. 1 | geändert | GS 2018/047 |
 | 29.05.2018 | 01.01.2019 | § 7 Abs. 2 | geändert | GS 2018/047 |
 | 29.05.2018 | 01.01.2019 | § 9 | aufgehoben | GS 2018/047 |
+| 08.07.2025 | 11.07.2025 | § 5 Abs. 1 | geändert | GS 2025/026 |
+| 08.07.2025 | 11.07.2025 | § 7 Abs. 1 | geändert | GS 2025/026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -146,9 +148,11 @@ GS 24, 321
 | § 4 Abs. 2 | 28.09.1999 | 01.07.1999 | geändert | GS 26, 401 |
 | § 5 Abs. 1 | 28.09.1999 | 01.07.1999 | geändert | GS 26, 401 |
 | § 5 Abs. 1 | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
+| § 5 Abs. 1 | 08.07.2025 | 11.07.2025 | geändert | GS 2025/026 |
 | § 5 Abs. 2 | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
 | § 6 Abs. 1, b) | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
 | § 7 Abs. 1 | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
+| § 7 Abs. 1 | 08.07.2025 | 11.07.2025 | geändert | GS 2025/026 |
 | § 7 Abs. 2 | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
 | § 8 | 23.11.1999 | 01.01.2000 | totalrevidiert | GS 26, 471 |
 | § 9 | 29.05.2018 | 01.01.2019 | aufgehoben | GS 2018/047 |
