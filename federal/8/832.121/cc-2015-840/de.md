@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/840"
 title: "Verordnung vom 18. November 2015 betreffend die Aufsicht über die soziale Krankenversicherung (Krankenversicherungsaufsichtsverordnung, KVAV)"
 short: "KVAV"
 lang: "de"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2015-840-20240901-de-xml-2.xml"
+version: "2025-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20250715/de/xml/fedlex-data-admin-ch-eli-cc-2015-840-20250715-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>betreffend die Aufsicht über die soziale Krankenversicherung
 
 (Krankenversicherungsaufsichtsverordnung, KVAV)
 
-vom 18. November 2015 (Stand am 1. September 2024)
+vom 18. November 2015 (Stand am 15. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -692,7 +692,7 @@ Die Versicherer müssen der Aufsichtsbehörde zur Erfüllung der Aufgaben nach A
   - 7. Gesamtkosten der vergüteten Leistungen und die Kostenbeteiligung,
   - 8. für Versicherte mit einem Austritt in einem der Vorjahre: Austrittsdatum.
 
-<sup>3</sup> Sie müssen der Aufsichtsbehörde alle Daten, die sie aggregiert oder pro versicherte Person weitergeben müssen, elektronisch zur Verfügung stellen. Die Aufsichtsbehörde kann sie bei Erhebungsanpassungen auf Gesuch hin davon für eine befristete Zeit befreien, wenn ihnen die Lieferung aufgrund fehlender technischer Voraussetzungen nicht möglich ist.
+<sup>3</sup> Sie müssen der Aufsichtsbehörde alle Daten, die sie aggregiert oder pro versicherte Person weitergeben müssen, elektronisch zur Verfügung stellen. Die Aufsichtsbehörde kann sie bei Erhebungsanpassungen auf Gesuch hin davon für eine befristete Zeit befreien, wenn ihnen die Lieferung aufgrund fehlender technischer Voraussetzungen nicht möglich ist.[^35]
 
 <sup>4</sup> Die Versicherer müssen der Aufsichtsbehörde die Daten nach Absatz 3 korrekt, vollständig, fristgerecht und auf eigene Kosten liefern.
 
@@ -790,7 +790,7 @@ Die Änderung anderer Erlasse wird im Anhang 2 geregelt.
 
 Vor dem Zeitpunkt nach Absatz 4 müssen Versicherer, deren Reserven die Mindesthöhe nicht erreichen:
 
-- a. über Sicherheitsreserven nach Artikel 78 Absatz 4 KVV[^35] in deren Fassung vom 26. April 2006[^36] verfügen; und
+- a. über Sicherheitsreserven nach Artikel 78 Absatz 4 KVV[^36] in deren Fassung vom 26. April 2006[^37] verfügen; und
 - b. sofern bei ihnen weniger als 50 000 Personen in der obligatorischen Krankenpflegeversicherung versichert sind, über eine Rückversicherung verfügen.
 
 <sup>6</sup> Der Versicherer bringt der Aufsichtsbehörde das Anlagereglement innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung zur Kenntnis.
@@ -799,9 +799,9 @@ Vor dem Zeitpunkt nach Absatz 4 müssen Versicherer, deren Reserven die Mindesth
 
 <sup>8</sup> Er meldet der Aufsichtsbehörde Anlagen nach Artikel 46 Absatz 1 Buchstabe b, die bei Inkrafttreten dieser Verordnung bestehen, innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung.
 
-###### Art. 73a[^37] Übergangsbestimmung zur Änderung vom 14. August 2024
+###### Art. 73a[^38] Übergangsbestimmung zur Änderung vom 14. August 2024
 
-Für Beitrittsformulare, die bis zum 31. Dezember 2024 beim Versicherer eintreffen, darf die Tätigkeit der Versicherungsvermittlerinnen und -vermittler, die über einen Einzelarbeitsvertrag nach Artikel 319 OR[^38] an den Versicherer gebunden sind, bis zum 31. Januar 2025 nach bisherigem Recht entschädigt werden.
+Für Beitrittsformulare, die bis zum 31. Dezember 2024 beim Versicherer eintreffen, darf die Tätigkeit der Versicherungsvermittlerinnen und -vermittler, die über einen Einzelarbeitsvertrag nach Artikel 319 OR[^39] an den Versicherer gebunden sind, bis zum 31. Januar 2025 nach bisherigem Recht entschädigt werden.
 
 ###### Art. 74 Inkrafttreten
 
@@ -811,7 +811,7 @@ Anhang 1
 
 (Art. 30*a* Abs. 2)
 
-# Berechnungsformel für die Standardabweichung<sup>[^39]</sup>
+# Berechnungsformel für die Standardabweichung<sup>[^40]</sup>
 
 Anhang 2
 
@@ -819,7 +819,7 @@ Anhang 2
 
 # Allgemeinverbindliche Regelungen der Branchenvereinbarung
 
-Folgende Bestimmungen der Vereinbarung zwischen Santésuisse und Curafutura vom 22. März 2024[^40] betreffend die Qualität der Beratung und die Entschädigung an die Vermittler in der Kundenwerbung sind allgemeinverbindlich:
+Folgende Bestimmungen der Vereinbarung zwischen Santésuisse und Curafutura vom 22. März 2024[^41] betreffend die Qualität der Beratung und die Entschädigung an die Vermittler in der Kundenwerbung sind allgemeinverbindlich:
 
 ## 1. Verbot der Telefonwerbung bei Personen, die nie bei einem Versicherer versichert waren oder seit längerer Zeit nicht mehr versichert sind (Art. 19b Abs. 1 Bst. c KVAG)
 
@@ -883,7 +883,7 @@ Anhang 3
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^41]
+…[^42]
 
 [^1]: SR 832.12
 [^2]: Fassung gemäss Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
@@ -906,23 +906,24 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^19]: Eingefügt durch Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
 [^20]: Die Vereinbarung kann kostenlos eingesehen werden unter www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und curafutura.ch/themen/krankenversicherung/vermittler/.
 [^21]: SR 221.229.1
-[^22]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
+[^22]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zürich ( www.verlagskv.ch ).
 [^23]: Fassung gemäss Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
 [^24]: SR 832.10
 [^25]: SR 832.102
-[^26]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
+[^26]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich ( www.verlagskv.ch ).
 [^27]: SR 220
 [^28]: Fassung gemäss Ziff. I der V vom 24. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 195).
-[^29]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
+[^29]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich ( www.verlagskv.ch ).
 [^30]: SR 220
 [^31]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
 [^32]: SR 832.10
 [^33]: SR 832.112.1
 [^34]: SR 832.102
-[^35]: SR 832.102
-[^36]: AS 2006 1717
-[^37]: Eingefügt durch Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
-[^38]: SR 220
-[^39]: Die Berechnungsformel für die Standardabweichung wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Sie kann unter: www.bag.admin.ch > Versicherungen > Krankenversicherung eingesehen werden.
-[^40]: Die Vereinbarung kann kostenlos eingesehen werden unter www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und curafutura.ch/themen/krankenversicherung/vermittler/.
-[^41]: Die Änderungen können unter AS 2015 5165 konsultiert werden.
+[^35]: Die Berichtigung vom 15. Juli 2025 betrifft nur den italienischen Text (AS 2025 466).
+[^36]: SR 832.102
+[^37]: AS 2006 1717
+[^38]: Eingefügt durch Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
+[^39]: SR 220
+[^40]: Die Berechnungsformel für die Standardabweichung wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Sie kann unter: www.bag.admin.ch > Versicherungen > Krankenversicherung eingesehen werden.
+[^41]: Die Vereinbarung kann kostenlos eingesehen werden unter www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und curafutura.ch/themen/krankenversicherung/vermittler/ .
+[^42]: Die Änderungen können unter AS 2015 5165 konsultiert werden.
