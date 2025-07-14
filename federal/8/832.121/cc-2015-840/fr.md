@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/840"
 title: "Ordonnance du 18 novembre 2015 sur la surveillance de l'assurance-maladie sociale (Ordonnance sur la surveillance de l'assurance-maladie, OSAMal)"
 short: "OSAMal"
 lang: "fr"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-840-20240901-fr-xml-2.xml"
+version: "2025-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20250715/fr/xml/fedlex-data-admin-ch-eli-cc-2015-840-20250715-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la surveillance de l’assurance-maladie sociale
 
 (Ordonnance sur la surveillance de l’assurance-maladie, OSAMal)
 
-du 18 novembre 2015 (État le 1<sup>er</sup> septembre 2024)
+du 18 novembre 2015 (État le 15 juillet 2025)
 
 Le Conseil fédéral suisse,
 
@@ -692,7 +692,7 @@ Les assureurs transmettent régulièrement à l’autorité de surveillance, en 
   - 7. coûts totaux des prestations rémunérées et participation aux coûts,
   - 8. pour les assurés qui sont sortis l’une des années antérieures, date de sortie.
 
-<sup>3</sup> Ils fournissent à l’autorité de surveillance toutes les données par voie électronique, qu’il s’agisse de données agrégées ou par assuré. En cas d’adaptation des relevés, ils peuvent en être dispensés par l’autorité de surveillance, à leur demande et pour une période limitée, s’ils ne disposent pas des moyens techniques nécessaires.
+<sup>3</sup> Ils fournissent à l’autorité de surveillance toutes les données par voie électronique, qu’il s’agisse de données agrégées ou par assuré. En cas d’adaptation des relevés, ils peuvent en être dispensés par l’autorité de surveillance, à leur demande et pour une période limitée, s’ils ne disposent pas des moyens techniques nécessaires.[^37]
 
 <sup>4</sup> Les assureurs fournissent à l’autorité de surveillance les données visées à l’al. 3 à leurs frais, de manière exacte et complète et dans les délais impartis.
 
@@ -790,7 +790,7 @@ La modification d’autres actes est réglée en annexe 2.
 
 Avant la date visée à l’al. 4, les assureurs dont les réserves n’atteignent pas le niveau minimal doivent respecter les conditions suivantes:
 
-- a. disposer des réserves de sécurité visées à l’art. 78, al. 4, OAMal[^37] dans sa version du 26 avril 2006[^38];
+- a. disposer des réserves de sécurité visées à l’art. 78, al. 4, OAMal[^38] dans sa version du 26 avril 2006[^39];
 - b. disposer d’une réassurance s’ils assurent moins de 50 000 personnes dans l’assurance obligatoire des soins.
 
 <sup>6</sup> L’assureur porte le règlement de placement à la connaissance de l’autorité de surveillance dans les deux ans qui suivent l’entrée en vigueur de la présente ordonnance.
@@ -799,9 +799,9 @@ Avant la date visée à l’al. 4, les assureurs dont les réserves n’atteigne
 
 <sup>8</sup> Il communique à l’autorité de surveillance les placements visés à l’art. 46, al. 1, let. b, qui existent à l’entrée en vigueur de la présente ordonnance dans les deux ans qui suivent l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 73a[^39] Disposition transitoire relative à la modification du 14 août 2024
+###### Art. 73a[^40] Disposition transitoire relative à la modification du 14 août 2024
 
-Pour les formulaires d’affiliation reçus par l’assureur jusqu’au 31 décembre 2024, l’activité des intermédiaires d’assurance liés à l’assureur par un contrat individuel de travail au sens de l’art. 319 CO[^40] peut être rémunérée conformément à l’ancien droit jusqu’au 31 janvier 2025.
+Pour les formulaires d’affiliation reçus par l’assureur jusqu’au 31 décembre 2024, l’activité des intermédiaires d’assurance liés à l’assureur par un contrat individuel de travail au sens de l’art. 319 CO[^41] peut être rémunérée conformément à l’ancien droit jusqu’au 31 janvier 2025.
 
 ###### Art. 74 Entrée en vigueur
 
@@ -811,7 +811,7 @@ Annexe 1
 
 (art. 30*a*, al. 2)
 
-# Formule du calcul de l’écart-type[^41]
+# Formule du calcul de l’écart-type[^42]
 
 Annexe 2
 
@@ -819,7 +819,7 @@ Annexe 2
 
 # Dispositions ayant force obligatoire générale de l’accord de branche
 
-Les dispositions suivantes de l’accord de branche du 22 mars 2024 entre santésuisse et curafutura concernant la qualité du conseil et l’indemnisation des intermédiaires lors de la prospection de nouveaux clients[^42] ont force obligatoire générale:
+Les dispositions suivantes de l’accord de branche du 22 mars 2024 entre santésuisse et curafutura concernant la qualité du conseil et l’indemnisation des intermédiaires lors de la prospection de nouveaux clients[^43] ont force obligatoire générale:
 
 ## 1. Interdiction du démarchage téléphonique des personnes qui n’ont jamais été assurées auprès d’un assureur ou qui ne le sont plus depuis un certain temps (art. 19b, al. 1, let. c, LSAMal)
 
@@ -883,7 +883,7 @@ Annexe 3
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^43]
+…[^44]
 
 [^1]: RS 832.12
 [^2]: Nouvelle teneur selon le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
@@ -904,27 +904,28 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^17]: Abrogé par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, avec effet au 1er sept. 2024 (RO 2024 425).
 [^18]: Abrogé par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, avec effet au 1er sept. 2024 (RO 2024 425).
 [^19]: Introduit par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
-[^20]: L’accord de branche peut être consulté gratuitement aux adresses suivantes: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration et curafutura.ch/fr/themes/assurance-maladie/intermediaires.
+[^20]: L’accord de branche peut être consulté gratuitement aux adresses suivantes: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration et curafutura.ch/fr/themes/assurance-maladie/intermediaires .
 [^21]: RS 221.229.1
-[^22]: Les recommandations peuvent être consultées gratuitement ou obtenues contre paiement auprès des Éditions SKV, Hans-Huber-Strasse 4, 8002 Zurich; www.verlagskv.ch.
+[^22]: Les recommandations peuvent être consultées gratuitement ou obtenues contre paiement auprès des Éditions SKV, Hans-Huber-Strasse 4, 8002 Zurich; www.verlagskv.ch .
 [^23]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 254):
 [^24]: RS 832.10
 [^25]: RS 832.102
-[^26]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich (www.verlagskv.ch).
+[^26]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich ( www.verlagskv.ch ).
 [^27]: RS 220
 [^28]: Nouvelle teneur selon le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 24 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 195).
-[^30]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich (www.verlagskv.ch).
+[^30]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich ( www.verlagskv.ch ).
 [^31]: Nouvelle teneur selon le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
 [^32]: RS 220
 [^33]: Introduit par l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 814).
 [^34]: RS 832.10
 [^35]: RS 832.112.1
 [^36]: RS 832.102
-[^37]: RS 832.102
-[^38]: RO 2006 1717
-[^39]: Introduit par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
-[^40]: RS 220
-[^41]: Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), la formule du calcul de l’écart-type n’est pas publiée dans le RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie.
-[^42]: L’accord de branche peut être consulté gratuitement aux adresses suivantes: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration et curafutura.ch/fr/themes/assurance-maladie/intermediaires.
-[^43]: Les mod. peuvent être consultées au RO 2015 5165.
+[^37]: Erratum du 15 juil. 2025, ne concerne que le texte italien (RO 2025 466).
+[^38]: RS 832.102
+[^39]: RO 2006 1717
+[^40]: Introduit par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
+[^41]: RS 220
+[^42]: Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), la formule du calcul de l’écart-type n’est pas publiée dans le RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie.
+[^43]: L’accord de branche peut être consulté gratuitement aux adresses suivantes: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration et curafutura.ch/fr/themes/assurance-maladie/intermediaires .
+[^44]: Les mod. peuvent être consultées au RO 2015 5165.
