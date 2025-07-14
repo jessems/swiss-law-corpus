@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/840"
 title: "Ordinanza del 18 novembre 2015 concernente la vigilanza sull'assicurazione sociale contro le malattie (Ordinanza sulla vigilanza sull'assicurazione malattie, OVAMal)"
 short: "OVAMal"
 lang: "it"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2015-840-20240901-it-xml-2.xml"
+version: "2025-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20250715/it/xml/fedlex-data-admin-ch-eli-cc-2015-840-20250715-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente la vigilanza sull’assicurazione sociale <br>contro l
 
 (Ordinanza sulla vigilanza sull’assicurazione malattie, OVAMal)
 
-del 18 novembre 2015 (Stato 1° settembre 2024)
+del 18 novembre 2015 (Stato 15 luglio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -692,7 +692,7 @@ Per adempiere i compiti di cui al capoverso 1, gli assicuratori comunicano regol
   - 7. i costi complessivi delle prestazioni rimunerate e la partecipazione ai costi,
   - 8. per gli assicurati con una dimissione in uno degli anni precedenti: la data di dimissione.
 
-<sup>3</sup> Gli assicurati forniscono all’autorità di vigilanza tutti i dati in formato elettronico, in forma aggregata o per ogni assicurato. In caso di adeguamento delle rilevazioni possono, su richiesta e per un periodo limitato, esserne dispensati dall’autorità di vigilanza se non dispongono dei mezzi tecnici adeguati.
+<sup>3</sup> Gli assicuratori forniscono all’autorità di vigilanza tutti i dati in formato elettronico, in forma aggregata o per ogni assicurato. In caso di adeguamento delle rilevazioni possono, su richiesta e per un periodo limitato, esserne dispensati dall’autorità di vigilanza se non dispongono dei mezzi tecnici adeguati.[^35]
 
 <sup>4</sup> Gli assicuratori forniscono all’autorità di vigilanza i dati di cui al capoverso 3 in modo corretto, completo, tempestivo e a proprie spese.
 
@@ -790,7 +790,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato 2.
 
 Prima del termine di cui al capoverso 4, gli assicuratori le cui riserve non raggiungono l’ammontare minimo devono disporre di:
 
-- a. riserve di sicurezza secondo l’articolo 78 capoverso 4 OAMal[^35] nella versione del 26 aprile 2006<sup>[^36]</sup>; e
+- a. riserve di sicurezza secondo l’articolo 78 capoverso 4 OAMal[^36] nella versione del 26 aprile 2006<sup>[^37]</sup>; e
 - b. una riassicurazione, se assicurano meno di 50 000 persone nell’assicurazione obbligatoria delle cure medico-sanitarie.
 
 <sup>6</sup> L’assicuratore rende noto il regolamento di investimento all’autorità di vigilanza entro due anni dall’entrata in vigore della presente ordinanza.
@@ -799,9 +799,9 @@ Prima del termine di cui al capoverso 4, gli assicuratori le cui riserve non rag
 
 <sup>8</sup> Egli comunica all’autorità di vigilanza gli investimenti di cui all’articolo 46 capoverso 1 lettera b esistenti al momento dell’entrata in vigore della presente ordinanza entro due anni da tale data.
 
-###### Art. 73a[^37] Disposizione transitoria della modifica del 14 agosto 2024
+###### Art. 73a[^38] Disposizione transitoria della modifica del 14 agosto 2024
 
-Per i formulari d’affiliazione ricevuti dall’assicuratore entro il 31 dicembre 2024, l’attività degli intermediari assicurativi legati all’assicuratore mediante un contratto individuale di lavoro ai sensi dell’articolo 319 CO[^38] può essere rimunerata secondo il diritto anteriore sino al 31 gennaio 2025.
+Per i formulari d’affiliazione ricevuti dall’assicuratore entro il 31 dicembre 2024, l’attività degli intermediari assicurativi legati all’assicuratore mediante un contratto individuale di lavoro ai sensi dell’articolo 319 CO[^39] può essere rimunerata secondo il diritto anteriore sino al 31 gennaio 2025.
 
 ###### Art. 74 Entrata in vigore
 
@@ -811,7 +811,7 @@ Allegato 1
 
 (art. 30*a* cpv. 2)
 
-# Formula di calcolo della deviazione standard[^39]
+# Formula di calcolo della deviazione standard[^40]
 
 Allegato 2
 
@@ -819,7 +819,7 @@ Allegato 2
 
 # Disposizioni aventi carattere obbligatorio generale dell’accordo settoriale
 
-Le disposizioni seguenti dell’accordo settoriale del 22 marzo 2024[^40] concluso tra santésuisse e curafutura concernente la qualità della consulenza e le indennità versate agli intermediari per l’acquisizione di clienti hanno carattere obbligatorio generale:
+Le disposizioni seguenti dell’accordo settoriale del 22 marzo 2024[^41] concluso tra santésuisse e curafutura concernente la qualità della consulenza e le indennità versate agli intermediari per l’acquisizione di clienti hanno carattere obbligatorio generale:
 
 ## 1. Divieto di pubblicità telefonica rivolta alle persone che non sono mai state assicurate presso un assicuratore o che non lo sono più da tempo (art. 19b cpv. 1 lett. c LVAMal)
 
@@ -883,46 +883,47 @@ Allegato 3
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^41]
+...[^42]
 
 [^1]: RS 832.12
-[^2]: Nuovo testo giusta il n. I 1 dell’O del 14 ago. 2024 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 425).
+[^2]: Nuovo testo giusta la cifra I 1 dell’O del 14 ago. 2024 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 425).
 [^3]: RS 832.102
 [^4]: RS 961.01
-[^5]: Nuovo testo giusta il n. I 6 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
+[^5]: Nuovo testo giusta la cifra I 6 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
 [^6]: RS 221.229.1
 [^7]: RS 221.229.1
 [^8]: Nuovo testo giusta l’all. n. 7 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
 [^9]: RS 952.0
-[^10]: Nuovo testo giusta il n. I 6 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
-[^11]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
+[^10]: Nuovo testo giusta la cifra I 6 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
+[^11]: Nuovo testo giusta la cifra I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
 [^12]: RS 832.10
-[^13]: Introdotto dal n. I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
-[^14]: Introdotto dal n. I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
+[^13]: Introdotto dalla cifra I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
+[^14]: Introdotto dalla cifra I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
 [^15]: RS 832.102
-[^16]: Nuovo testo giusta il n. I 1 dell’O del 14 ago. 2024 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 425).
-[^17]: Abrogato dal n. I 1 dell’O del 14 ago. 2024 che disciplina l’attività degli intermediari assicurativi, con effetto dal 1° set. 2024 (RU 2024 425).
-[^18]: Abrogato dal n. I 1 dell’O del 14 ago. 2024 che disciplina l’attività degli intermediari assicurativi, con effetto dal 1° set. 2024 (RU 2024 425).
-[^19]: Introdotto dal n. I 1 dell’O del 14 ago. 2024 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 425).
+[^16]: Nuovo testo giusta la cifra I 1 dell’O del 14 ago. 2024 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 425).
+[^17]: Abrogato dalla cifra I 1 dell’O del 14 ago. 2024 che disciplina l’attività degli intermediari assicurativi, con effetto dal 1° set. 2024 (RU 2024 425).
+[^18]: Abrogato dalla cifra I 1 dell’O del 14 ago. 2024 che disciplina l’attività degli intermediari assicurativi, con effetto dal 1° set. 2024 (RU 2024 425).
+[^19]: Introdotto dalla cifra I 1 dell’O del 14 ago. 2024 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 425).
 [^20]: L’accordo settoriale è consultabile gratuitamente ai seguenti indirizzi: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration e curafutura.ch/it/themen/krankenversicherung/vermittler/
 [^21]: RS 221.229.1
 [^22]: Le raccomandazioni possono essere consultate gratuitamente od ottenute a pagamento presso: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zurigo; www.verlagskv.ch
-[^23]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
+[^23]: Nuovo testo giusta la cifra I dell’O del 14 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 254).
 [^24]: RS 832.10
 [^25]: RS 832.102
 [^26]: Le raccomandazioni possono essere consultate gratuitamente od ottenute a pagamento presso: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zurigo; www.verlagskv.ch
 [^27]: RS 220
-[^28]: Nuovo testo giusta il n. I dell’O del 24 apr. 2024, in vigore dal 1° lug. 2024 (RU 2021 195).
+[^28]: Nuovo testo giusta la cifra I dell’O del 24 apr. 2024, in vigore dal 1° lug. 2024 (RU 2021 195).
 [^29]: Le raccomandazioni possono essere consultate gratuitamente od ottenute a pagamento presso: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zurigo; www.verlagskv.ch
 [^30]: RS 220
 [^31]: Introdotto dall’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 814).
 [^32]: RS 832.10
 [^33]: RS 832.112.1
 [^34]: RS 832.102
-[^35]: RS 832.102
-[^36]: RU 2006 1717
-[^37]: Introdotto dal n. I 1 dell’O del 14 ago. 2024 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024, in vigore dal 1° set. 2024 (RU 2024 425).
-[^38]: RS 220
-[^39]: La formula di calcolo della deviazione standard non è pubblicata nella RU conformemente all’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512). Può essere consultata all’indirizzo www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie
-[^40]: L’accordo settoriale è consultabile gratuitamente ai seguenti indirizzi: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration e curafutura.ch/it/themen/krankenversicherung/vermittler/
-[^41]: Le mod. possono essere consultate alla RU 2015 5165.
+[^35]: Correzione del 15 lug. 2025 (RU 2025 466).
+[^36]: RS 832.102
+[^37]: RU 2006 1717
+[^38]: Introdotto dalla cifra I 1 dell’O del 14 ago. 2024 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024, in vigore dal 1° set. 2024 (RU 2024 425).
+[^39]: RS 220
+[^40]: La formula di calcolo della deviazione standard non è pubblicata nella RU conformemente all’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512). Può essere consultata all’indirizzo www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie
+[^41]: L’accordo settoriale è consultabile gratuitamente ai seguenti indirizzi: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration e curafutura.ch/it/themen/krankenversicherung/vermittler/
+[^42]: Le mod. possono essere consultate alla RU 2015 5165.
