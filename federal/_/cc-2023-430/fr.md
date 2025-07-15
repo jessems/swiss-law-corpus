@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/430"
 title: "Ordonnance du SEFRI du 6 juillet 2023 sur la formation professionnelle initiale de gardienne de chevaux / gardien de chevaux avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/430/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2023-430-20240401-fr-xml-2.xml"
+version: "2025-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/430/20250716/fr/xml/fedlex-data-admin-ch-eli-cc-2023-430-20250716-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de gardienne de chevaux / gardien de chevaux <br>avec attestation fédérale de formation professionnelle (AFP)
 
-du 6 juillet 2023 (État le 1<sup>er</sup> avril 2024)
+du 6 juillet 2023 (État le 16 juillet 2025)
 
 | 18123 | Gardienne de chevaux AFP / Gardien de chevaux AFP Pferdewartin EBA / Pferdewart EBA Custode di cavalli CFP |
 |---|---|
@@ -242,6 +242,8 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Affouragement et soin des chevaux Entretien de l’infrastructure et du matériel | 60 % |
 | 2 | Attitude face aux chevaux et travail avec les chevaux Collaboration avec le personnel et la clientèle | 40 % |
 
+- c. culture générale: ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].[^9]
+
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
 ###### Art. 18 Conditions de réussite, calcul et pondération des notes
@@ -339,7 +341,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 23 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 4 novembre 2013 sur la formation professionnelle initiale de gardienne de chevaux / gardien de chevaux avec attestation fédérale de formation professionnelle (AFP)[^8] est abrogée.
+L’ordonnance du SEFRI du 4 novembre 2013 sur la formation professionnelle initiale de gardienne de chevaux / gardien de chevaux avec attestation fédérale de formation professionnelle (AFP)[^10] est abrogée.
 
 ###### Art. 24 Dispositions transitoires et première application de dispositions particulières
 
@@ -360,4 +362,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2024.
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^6]: RS 412.101.241
 [^7]: Le plan de formation du 6 juillet 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^8]: [RO 2013 5387; 2017 7331 ch. I 54 et II 54]
+[^8]: RS 412.101.241
+[^9]: Erratum du 16 juil. 2025 (RO 2025 467).
+[^10]: [RO 2013 5387; 2017 7331 ch. I 54 et II 54]
