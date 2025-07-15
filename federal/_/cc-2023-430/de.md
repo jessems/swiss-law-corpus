@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/430"
 title: "Verordnung des SBFI vom 6. Juli 2023 über die berufliche Grundbildung Pferdewartin/Pferdewart mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/430/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2023-430-20240401-de-xml-2.xml"
+version: "2025-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/430/20250716/de/xml/fedlex-data-admin-ch-eli-cc-2023-430-20250716-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Pferdewartin/Pferdewart <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 6. Juli 2023 (Stand am 1. April 2024)
+vom 6. Juli 2023 (Stand am 16. Juli 2025)
 
 | 18123 | Pferdewartin EBA / Pferdewart EBA Gardienne de chevaux AFP / Gardien de chevaux AFP Custode di cavalli CFP |
 |---|---|
@@ -242,6 +242,8 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Füttern und Pflegen der Pferde Pflegen der Infrastruktur und des Materials | 60 % |
 | 2 | Umgehen mit Pferden und Bewegen der Pferde Zusammenarbeiten mit Mitarbeitenden und mit der Kundschaft | 40 % |
 
+- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.[^9]
+
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
 ###### Art. 18 Bestehen, Notenberechnung, Notengewichtung
@@ -339,7 +341,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 4. November 2013[^8] über die berufliche Grundbildung Pferdewartin/Pferdewart mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
+Die Verordnung des SBFI vom 4. November 2013[^10] über die berufliche Grundbildung Pferdewartin/Pferdewart mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -360,4 +362,6 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
 [^7]: Der Bildungsplan vom 6. Juli 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^8]: [AS 2013 5387; 2017 7331 Ziff. I 54 und II 54]
+[^8]: SR 412.101.241
+[^9]: Berichtigung vom 16. Juli 2025 (AS 2025 467).
+[^10]: [AS 2013 5387; 2017 7331 Ziff. I 54 und II 54]

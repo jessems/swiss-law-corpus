@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/430"
 title: "Ordinanza della SEFRI del 6 luglio 2023 sulla formazione professionale di base Custode di cavalli con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/430/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2023-430-20240401-it-xml-2.xml"
+version: "2025-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/430/20250716/it/xml/fedlex-data-admin-ch-eli-cc-2023-430-20250716-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Custode di cavalli <br>con certificato federale di formazione pratica (CFP)
 
-del 6 luglio 2023 (Stato 1° aprile 2024)
+del 6 luglio 2023 (Stato 16 luglio 2025)
 
 | 18123 | Custode di cavalli CFP Pferdewartin EBA / Pferdewart EBA Gardienne de chevaux AFP / Gardien de chevaux AFP |
 |---|---|
@@ -242,6 +242,8 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Foraggiamento e cura dei cavalli Manutenzione dell’infrastruttura e del materiale | 60 % |
 | 2 | Rapporto con i cavalli e movimento dei cavalli Assistenza ai collaboratori e ai clienti | 40 % |
 
+- c. cultura generale: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^9]
+
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
 ###### Art. 18 Superamento della procedura di qualificazione, calcolo e ponderazione delle note
@@ -339,7 +341,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 4 novembre 2013[^8] sulla formazione professionale di base Custode di cavalli con certificato federale di formazione pratica (CFP) è abrogata.
+L’ordinanza della SEFRI del 4 novembre 2013[^10] sulla formazione professionale di base Custode di cavalli con certificato federale di formazione pratica (CFP) è abrogata.
 
 ###### Art. 24 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -360,4 +362,6 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
 [^7]: Il piano del 6 lug. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: [RU 2013 5387; 2017 7331 n. I 54 II 54]
+[^8]: RS 412.101.241
+[^9]: Correzione del 16 lug. 2025 (RU 2025 467).
+[^10]: [RU 2013 5387; 2017 7331 cifre I 54, II 54]
