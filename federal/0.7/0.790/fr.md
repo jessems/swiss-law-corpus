@@ -4,8 +4,8 @@ sr: "0.790"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/87_90_90"
 title: "Traité du 27 janvier 1967 sur les principes régissant les activités des Etats en matière d'exploration et d'utilisation de l'espace extra-atmosphérique, y compris la lune et les autres corps célestes"
 lang: "fr"
-version: "2024-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20240919/fr/xml/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20240919-fr-xml-2.xml"
+version: "2025-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20250717/fr/xml/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20250717-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Traité<br>sur les principes régissant les activités des États en matière d�
 
 Conclu à Washington, Moscou et Londres le 27 janvier 1967<br>Signé par la Suisse le 27 janvier 1967<br>Approuvé par l’Assemblée fédérale le 2 octobre 1969[^1]<br>Instrument de ratification déposé par la Suisse le 18 décembre 1969<br>Entré en vigueur pour la Suisse le 18 décembre 1969
 
-(État le 19 septembre 2024)
+(État le 17 juillet 2025)
 
 Les États parties au présent Traité,
 
@@ -139,7 +139,7 @@ Le présent Traité, dont les textes anglais, russe, espagnol, français et chin
 
 Fait en trois exemplaires à Washington, Londres et Moscou, le vingt‑sept janvier mil neuf cent soixante‑sept.
 
-Champ d’application le 19 septembre 2024
+Champ d’application le 17 juillet 2025
 
 | États parties | Ratification <sup>a</sup><br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -147,7 +147,7 @@ Champ d’application le 19 septembre 2024
 | Afrique du Sud | 30 septembre | 1968 | 30 septembre | 1968 |
 | Agence spatiale européenne (ESA) | 25 juin | 1975 | 25 juin | 1975 |
 | Algérie | 27 janvier | 1992 A | 27 janvier | 1992 |
-| Allemagne | 10 février | 1971 | 10 février | 1971 |
+| Allemagne** | 10 février | 1971 | 10 février | 1971 |
 | Antigua-et-Barbuda | 26 décembre | 1988 S | 1<sup>er</sup> novembre | 1981 |
 | Arabie Saoudite | 17 décembre | 1976 A | 17 décembre | 1976 |
 | Argentine | 26 mars | 1969 | 26 mars | 1969 |
@@ -166,7 +166,7 @@ Champ d’application le 19 septembre 2024
 | Brésil* | 5 mars | 1969 | 5 mars | 1969 |
 | Bulgarie | 28 mars | 1967 | 10 octobre | 1967 |
 | Burkina Faso | 18 juin | 1968 | 18 juin | 1968 |
-| Canada | 10 octobre | 1967 | 10 octobre | 1967 |
+| Canada** | 10 octobre | 1967 | 10 octobre | 1967 |
 | Chili | 8 octobre | 1981 | 8 octobre | 1981 |
 | Chine | 30 décembre | 1983 A | 30 décembre | 1983 |
 | Hong Kong <sup>b</sup> | 3 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
@@ -185,11 +185,11 @@ Champ d’application le 19 septembre 2024
 | Espagne | 27 novembre | 1968 A | 27 novembre | 1968 |
 | Estonie | 19 avril | 2010 A | 19 avril | 2010 |
 | Eswatini | 10 juin | 1969 A | 10 juin | 1969 |
-| États-Unis | 10 octobre | 1967 | 10 octobre | 1967 |
+| États-Unis** | 10 octobre | 1967 | 10 octobre | 1967 |
 | EUMETSAT | 19 décembre | 2005 | 19 décembre | 2005 |
 | Fidji | 18 juillet | 1972 S | 10 octobre | 1970 |
 | Finlande | 12 juillet | 1967 | 10 octobre | 1967 |
-| France | 5 août | 1970 | 5 août | 1970 |
+| France** | 5 août | 1970 | 5 août | 1970 |
 | Gambie | 2 juin | 1968 | 2 juin | 1968 |
 | Grèce | 19 janvier | 1971 | 19 janvier | 1971 |
 | Guinée-Bissau | 20 août | 1976 A | 20 août | 1976 |
@@ -233,7 +233,7 @@ Champ d’application le 19 septembre 2024
 | Panama | 9 août | 2023 | 9 août | 2023 |
 | Papouasie-Nouvelle-Guinée | 27 octobre | 1980 S | 16 septembre | 1975 |
 | Paraguay | 22 décembre | 2016 A | 22 décembre | 2016 |
-| Pays-Bas | 10 octobre | 1969 | 10 octobre | 1969 |
+| Pays-Bas** | 10 octobre | 1969 | 10 octobre | 1969 |
 | Aruba | 10 octobre | 1969 | 10 octobre | 1969 |
 | Curaçao | 10 octobre | 1969 | 10 octobre | 1969 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 octobre | 1969 | 10 octobre | 1969 |
@@ -245,10 +245,10 @@ Champ d’application le 19 septembre 2024
 | République dominicaine | 21 novembre | 1968 | 21 novembre | 1968 |
 | République tchèque | 15 septembre | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 9 avril | 1968 | 9 avril | 1968 |
-| Royaume-Uni | 10 octobre | 1967 | 10 octobre | 1967 |
+| Royaume-Uni** | 10 octobre | 1967 | 10 octobre | 1967 |
 | Anguilla | 10 octobre | 1967 | 10 octobre | 1967 |
 | Territoires sous souveraineté<br> territoriale | 10 octobre | 1967 | 10 octobre | 1967 |
-| Russie | 10 octobre | 1967 | 10 octobre | 1967 |
+| Russie** | 10 octobre | 1967 | 10 octobre | 1967 |
 | Saint-Marin | 29 octobre | 1968 | 29 octobre | 1968 |
 | Saint-Vincent-et-les Grenadines | 13 mai | 1999 S | 10 octobre | 1967 |
 | Seychelles | 5 janvier | 1978 A | 5 janvier | 1978 |
@@ -257,7 +257,7 @@ Champ d’application le 19 septembre 2024
 | Slovaquie | 17 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 8 février | 2019 A | 8 février | 2019 |
 | Sri Lanka | 18 novembre | 1986 | 18 novembre | 1986 |
-| Suède | 11 octobre | 1967 | 11 octobre | 1967 |
+| Suède** | 11 octobre | 1967 | 11 octobre | 1967 |
 | Suisse | 18 décembre | 1969 | 18 décembre | 1969 |
 | Syrie | 19 novembre | 1968 A | 19 novembre | 1968 |
 | Thaïlande | 5 septembre | 1968 | 5 septembre | 1968 |
@@ -271,7 +271,7 @@ Champ d’application le 19 septembre 2024
 | Vietnam | 20 juin | 1980 A | 20 juin | 1980 |
 | Yémen | 1<sup>er</sup> juin | 1979 A | 1<sup>er</sup> juin | 1979 |
 | Zambie | 20 août | 1973 A | 20 août | 1973 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront être consultés à l’adresse des sites Internet après des gouvernements dépositaires des États‑Unis d’Amérique (www.state.gov/outer-space-treaty) et du Royaume‑Uni de Grande-Bretagne et d’Irlande du Nord (www.gov.uk/government/publications/treaty-on-principles-governing-the-activities-of-states-in-the-exploration-and-use-of-outer-space-including-the-moon-and-other-celestial-bodies-lond) ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Les instruments de ratification ou d’adhésion ou les déclarations de succession sont déposés auprès des Gouvernements des États-Unis, du Royaume-Uni et de la Fédération de Russie, soit simultanément, soit à des dates différentes, ou seulement auprès de l’un ou de plusieurs des Gouvernements précités. Les dates figurant dans la présente liste sont celles qui sont relatives à la première ratification, adhésion ou déclaration de succession intervenue.<sup>b</sup> Du 10 oct. 1967 au 30 juin 1997, le traité était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, le traité est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>c</sup> En vertu d’une déclaration de la République populaire de Chine du 9 déc. 1999, le traité est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999.[tab] |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être consultés sur les sites Internet des gouvernements dépositaires des États‑Unis d’Amérique ( www.state.gov/outer-space-treaty ) et du Royaume‑Uni de Grande-Bretagne et d’Irlande du Nord ( www.gov.uk/government/publications/treaty-on-principles-governing-the-activities-of-states-in-the-exploration-and-use-of-outer-space-including-the-moon-and-other-celestial-bodies-lond ) ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Les instruments de ratification ou d’adhésion ou les déclarations de succession sont déposés auprès des Gouvernements des États-Unis, du Royaume-Uni et de la Fédération de Russie, soit simultanément, soit à des dates différentes, ou seulement auprès de l’un ou de plusieurs des Gouvernements précités. Les dates figurant dans la présente liste sont celles qui sont relatives à la première ratification, adhésion ou déclaration de succession intervenue.<sup>b</sup> Du 10 oct. 1967 au 30 juin 1997, le traité était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, le traité est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>c</sup> En vertu d’une déclaration de la République populaire de Chine du 9 déc. 1999, le traité est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999. |  |  |  |  |
 
 [^1]: RO 1970 89
 [^2]: RS 0.120
