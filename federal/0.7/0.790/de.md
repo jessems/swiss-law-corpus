@@ -4,8 +4,8 @@ sr: "0.790"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/87_90_90"
 title: "Vertrag vom 27. Januar 1967 über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper"
 lang: "de"
-version: "2024-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20240919/de/xml/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20240919-de-xml-2.xml"
+version: "2025-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20250717/de/xml/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20250717-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vertrag <br>über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei 
 
 Abgeschlossen in Washington, Moskau und London am 27. Januar 1967 <br>Unterzeichnet von der Schweiz am 27. Januar 1967 <br>Von der Bundesversammlung genehmigt am 2. Oktober 1969[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 18. Dezember 1969 <br>In Kraft getreten für die Schweiz am 18. Dezember 1969
 
-(Stand am 19. September 2024)
+(Stand am 17. Juli 2025)
 
 Die Vertragsstaaten,
 
@@ -143,7 +143,7 @@ Geschehen zu London, Moskau und Washington am 27. Januar 1967 in drei Urschrifte
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 19. September 2024
+Geltungsbereich am 17. Juli 2025
 
 | Vertragsstaaten | Ratifikation <sup>a</sup> Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -169,10 +169,10 @@ Geltungsbereich am 19. September 2024
 | Burkina Faso | 18. Juni | 1968 | 18. Juni | 1968 |
 | Chile | 8. Oktober | 1981 | 8. Oktober | 1981 |
 | China |  |  |  |  |
-| [tab] Hongkong <sup>a</sup> | 3. Juni | 1997 | 1. Juli | 1997 |
-| [tab] Macau <sup>b</sup> | 20. Dezember | 1999 | 20. Dezember | 1999 |
+| [tab] Hongkong <sup>b</sup> | 3. Juni | 1997 | 1. Juli | 1997 |
+| [tab] Macau <sup>c</sup> | 20. Dezember | 1999 | 20. Dezember | 1999 |
 | Dänemark | 10. Oktober | 1967 | 10. Oktober | 1967 |
-| Deutschland | 10. Februar | 1971 | 10. Februar | 1971 |
+| Deutschland** | 10. Februar | 1971 | 10. Februar | 1971 |
 | Dominikanische Republik | 21. November | 1968 | 21. November | 1968 |
 | Ecuador | 7. März | 1969 | 7. März | 1969 |
 | El Salvador | 15. Januar | 1969 | 15. Januar | 1969 |
@@ -182,7 +182,7 @@ Geltungsbereich am 19. September 2024
 | [tab]Europäische Weltraumorganisation (ESA) | 25. Juni | 1975 | 25. Juni | 1975 |
 | Fidschi | 18. Juli | 1972 N | 10. Oktober | 1970 |
 | Finnland | 12. Juli | 1967 | 10. Oktober | 1967 |
-| Frankreich | 5. August | 1970 | 5. August | 1970 |
+| Frankreich** | 5. August | 1970 | 5. August | 1970 |
 | Gambia | 2. Juni | 1968 | 2. Juni | 1968 |
 | Griechenland | 19. Januar | 1971 | 19. Januar | 1971 |
 | Guinea-Bissau | 20. August | 1976 B | 20. August | 1976 |
@@ -197,7 +197,7 @@ Geltungsbereich am 19. September 2024
 | Jamaika | 6. August | 1970 | 6. August | 1970 |
 | Japan | 10. Oktober | 1967 | 10. Oktober | 1967 |
 | Jemen | 1. Juni | 1979 B | 1. Juni | 1979 |
-| Kanada | 10. Oktober | 1967 | 10. Oktober | 1967 |
+| Kanada** | 10. Oktober | 1967 | 10. Oktober | 1967 |
 | Kasachstan | 11. Juli | 1998 B | 11. Juli | 1998 |
 | Katar | 13. März | 2012 B | 13. März | 2012 |
 | Kenia | 19. Januar | 1984 B | 19. Januar | 1984 |
@@ -223,7 +223,7 @@ Geltungsbereich am 19. September 2024
 | Nepal | 10. Oktober | 1967 | 10. Oktober | 1967 |
 | Neuseeland | 31. Mai | 1968 | 31. Mai | 1968 |
 | Nicaragua | 30. Juni | 2017 | 30. Juni | 2017 |
-| Niederlande | 10. Oktober | 1969 | 10. Oktober | 1969 |
+| Niederlande** | 10. Oktober | 1969 | 10. Oktober | 1969 |
 | Aruba | 10. Oktober | 1969 | 10. Oktober | 1969 |
 | Curaçao | 10. Oktober | 1969 | 10. Oktober | 1969 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba | 10. Oktober | 1969 | 10. Oktober | 1969 |
@@ -241,11 +241,11 @@ Geltungsbereich am 19. September 2024
 | Polen | 30. Januar | 1968 | 30. Januar | 1968 |
 | Portugal | 29. Mai | 1996 B | 29. Mai | 1996 |
 | Rumänien | 9. April | 1968 | 9. April | 1968 |
-| Russland | 10. Oktober | 1967 | 10. Oktober | 1967 |
+| Russland** | 10. Oktober | 1967 | 10. Oktober | 1967 |
 | Sambia | 20. August | 1973 B | 20. August | 1973 |
 | San Marino | 29. Oktober | 1968 | 29. Oktober | 1968 |
 | Saudi-Arabien | 17. Dezember | 1976 B | 17. Dezember | 1976 |
-| Schweden | 11. Oktober | 1967 | 11. Oktober | 1967 |
+| Schweden** | 11. Oktober | 1967 | 11. Oktober | 1967 |
 | Schweiz | 18. Dezember | 1969 | 18. Dezember | 1969 |
 | Seychellen | 5. Januar | 1978 B | 5. Januar | 1978 |
 | Sierra Leone | 13. Juli | 1967 | 10. Oktober | 1967 |
@@ -269,13 +269,13 @@ Geltungsbereich am 19. September 2024
 | Uruguay | 31. August | 1970 | 31. August | 1970 |
 | Venezuela | 3. März | 1970 | 3. März | 1970 |
 | Vereinigte Arabische Emirate | 4. Oktober | 2000 B | 4. Oktober | 2000 |
-| Vereinigte Staaten | 10. Oktober | 1967 | 10. Oktober | 1967 |
-| Vereinigtes Königreich | 10. Oktober | 1967 | 10. Oktober | 1967 |
+| Vereinigte Staaten** | 10. Oktober | 1967 | 10. Oktober | 1967 |
+| Vereinigtes Königreich** | 10. Oktober | 1967 | 10. Oktober | 1967 |
 | Anguilla | 10. Oktober | 1967 | 10. Oktober | 1967 |
 | Gebiete unter territorialer <br> Souveränität des Vereinigten <br> Königreichs | 10. Oktober | 1967 | 10. Oktober | 1967 |
 | Vietnam | 20. Juni | 1980 B | 20. Juni | 1980 |
 | Zypern | 5. Juli | 1972 | 5. Juli | 1972 |
-| * Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf den Internetseiten der Depositarregierungen, der Vereinigten Staaten von Amerika (www.state.gov/outer-space-treaty) und des Vereinigten Königreichs von Grossbritannien und Nordirland (www.gov.uk/government/publications/treaty-on-principles-governing-the-activities-of-states-in-the-exploration-and-use-of-outer-space-including-the-moon-and-other-celestial-bodies-lond) eingesehen oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf den Internetseiten der Depositarregierungen, der Vereinigten Staaten von Amerika ( www.state.gov/outer-space-treaty ) und des Vereinigten Königreichs von Grossbritannien und Nordirland ( www.gov.uk/government/publications/treaty-on-principles-governing-the-activities-of-states-in-the-exploration-and-use-of-outer-space-including-the-moon-and-other-celestial-bodies-lond ) eingesehen oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Die Ratifikations- oder Beitrittsurkunden oder die Nachfolgeerklärungen werden bei den Regierungen der Vereinigten Staaten, des Vereinigten Königreichs und der Russischen Föderation, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder nur bei einer oder mehreren dieser Regierungen, hinterlegt. Die in der Liste enthaltenen Daten betreffen die zuerst stattgefundene Hinterlegung. |  |  |  |  |
 | <sup>b</sup> Vom 10. Okt. 1967 bis zum 30. Juni 1997 war der Vertrag auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 <br>bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.<br>Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist der Vertrag seit dem <br>1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | <sup>c</sup> Auf Grund einer Erklärung der Volksrepublik China vom 9. Dez. 1999 ist der Vertrag seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
