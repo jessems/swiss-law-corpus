@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.12"
 title: "Verordnung über die Kosten im Verfahren vor dem Verwaltungsgericht"
 lang: "de"
-version: "2024-10-11"
-source: "https://bgs.zg.ch/api/de/texts_of_law/162.12/versions/2626/show_as_json"
+version: "2025-07-18"
+source: "https://bgs.zg.ch/api/de/texts_of_law/162.12/versions/2714/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20593"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung<br>über die Kosten im Verfahren vor dem Verwaltungsgericht \*
 
-(KostenVO)
+(Kosten VO)
 
-Vom 30. August 1977 (Stand 11. Oktober 2024)
+Vom 30. August 1977 (Stand 18. Juli 2025)
 
 Das Verwaltungsgericht des Kantons Zug,
 
-gestützt auf § 22 Abs. 2 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 1976[^1], \*
+gestützt auf § 22a Abs. 4 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 1976[^1], \*
 
 beschliesst:
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Das Verwaltungsgericht erhebt für die Deckung des Verfahrensaufwands und die Kosten des Entscheids eine pauschale Spruchgebühr; diese beträgt Fr. 400.– bis Fr. 15’000.–. \*
 
-<sup>2</sup> Sie ist nach dem Zeit- und Arbeitsaufwand des Gerichtes, der Wichtigkeit und Schwierigkeit der Sache sowie nach dem Streitwert oder den sonstigen Interessen der Parteien an der Beurteilung der Angelegenheit festzusetzen; soweit in sozialversicherungsrechtlichen Streitigkeiten eine Spruchgebühr erhoben werden darf, sind der Streitwert und die sonstigen Interessen der Parteien an der Beurteilung der Sache erst in zweiter Linie zu berücksichtigen.
+<sup>2</sup> Sie ist nach dem Zeit- und Arbeitsaufwand des Gerichts, der Wichtigkeit und Schwierigkeit der Sache sowie nach dem Streitwert oder den sonstigen Interessen der Parteien an der Beurteilung der Angelegenheit festzusetzen; soweit in sozialversicherungsrechtlichen Streitigkeiten eine Spruchgebühr erhoben werden darf, sind der Streitwert und die sonstigen Interessen der Parteien an der Beurteilung der Sache erst in zweiter Linie zu berücksichtigen. \*
 
 <sup>3</sup> In ausserordentlichen Fällen setzt das Gericht die Spruchgebühr nach den Bemessungsgrundsätzen des Absatzes 2 fest, ohne an die untere oder obere Bemessungsgrenze gebunden zu sein. \*
 
@@ -95,7 +95,7 @@ beschliesst:
 
 <sup>3</sup> In ausserordentlichen Fällen setzt das Gericht das Honorar nach den Bemessungsgrundsätzen des Absatzes 2 fest, ohne an die obere Bemessungsgrenze gebunden zu sein.
 
-<sup>4</sup> Das Honorar (inklusive Mehrwertsteuer und Barauslagen) der unentgeltlichen Rechtsbeiständin oder des unentgeltlichen Rechtsbeistandes wird bei patentierten Anwältinnen und Anwälten in der Regel nach einem Stundenansatz von Fr. 220.– berechnet. \*
+<sup>4</sup> Das Honorar (inklusive Mehrwertsteuer und Barauslagen) der unentgeltlichen Rechtsbeiständin oder des unentgeltlichen Rechtsbeistands wird bei patentierten Anwältinnen und Anwälten in der Regel nach einem Stundenansatz von Fr. 220.– berechnet. \*
 
 # 2a. Kanzleigebühren \*
 
@@ -163,6 +163,10 @@ GS 21, 61
 | 28.06.2023 | 11.10.2024 | Ingress | geändert | GS 2024/055 |
 | 28.06.2023 | 11.10.2024 | § 9 Abs. 4 | geändert | GS 2024/055 |
 | 28.06.2023 | 11.10.2024 | § 11 | aufgehoben | GS 2024/055 |
+| 10.06.2025 | 18.07.2025 | Erlasstitel | geändert | GS 2025/028 |
+| 10.06.2025 | 18.07.2025 | Ingress | geändert | GS 2025/028 |
+| 10.06.2025 | 18.07.2025 | § 1 Abs. 2 | geändert | GS 2025/028 |
+| 10.06.2025 | 18.07.2025 | § 9 Abs. 4 | geändert | GS 2025/028 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -170,10 +174,13 @@ GS 21, 61
 |---|---|---|---|---|
 | Erlass | 30.08.1977 | 30.08.1977 | Erstfassung | GS 21, 61 |
 | Erlasstitel | 28.06.2023 | 11.10.2024 | geändert | GS 2024/055 |
+| Erlasstitel | 10.06.2025 | 18.07.2025 | geändert | GS 2025/028 |
 | Ingress | 04.12.2006 | 01.01.2007 | geändert | GS 28, 961 |
 | Ingress | 28.06.2023 | 11.10.2024 | geändert | GS 2024/055 |
+| Ingress | 10.06.2025 | 18.07.2025 | geändert | GS 2025/028 |
 | § 1 Abs. 1 | 04.12.2006 | 01.01.2007 | geändert | GS 28, 961 |
 | § 1 Abs. 1 | 25.10.2017 | 11.11.2017 | geändert | GS 2017/045 |
+| § 1 Abs. 2 | 10.06.2025 | 18.07.2025 | geändert | GS 2025/028 |
 | § 1 Abs. 3 | 25.10.2017 | 11.11.2017 | geändert | GS 2017/045 |
 | § 1 Abs. 4 | 25.10.2017 | 11.11.2017 | eingefügt | GS 2017/045 |
 | § 2 Abs. 2 | 25.10.2017 | 11.11.2017 | geändert | GS 2017/045 |
@@ -196,6 +203,7 @@ GS 21, 61
 | § 9 Abs. 4 | 04.12.2006 | 01.01.2007 | geändert | GS 28, 961 |
 | § 9 Abs. 4 | 25.10.2017 | 11.11.2017 | geändert | GS 2017/045 |
 | § 9 Abs. 4 | 28.06.2023 | 11.10.2024 | geändert | GS 2024/055 |
+| § 9 Abs. 4 | 10.06.2025 | 18.07.2025 | geändert | GS 2025/028 |
 | Titel 2a. | 25.10.2017 | 11.11.2017 | eingefügt | GS 2017/045 |
 | § 9a | 25.10.2017 | 11.11.2017 | eingefügt | GS 2017/045 |
 | § 11 | 28.06.2023 | 11.10.2024 | aufgehoben | GS 2024/055 |
