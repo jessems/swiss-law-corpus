@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/54"
 title: "Convention du 12 mars 2019 portant création de la Square Kilometre Array Observatory"
 lang: "fr"
-version: "2022-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/54/20220119/fr/xml/fedlex-data-admin-ch-eli-cc-2022-54-20220119-fr-xml-2.xml"
+version: "2025-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/54/20250721/fr/xml/fedlex-data-admin-ch-eli-cc-2022-54-20250721-fr-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Convention <br>portant création de la Square Kilometre Array Observatory
 
 Conclue à Rome le 12 mars 2019<br>Instrument d’adhésion déposé par la Suisse le 20 décembre 2021<br>Entrée en vigueur pour la Suisse le 19 janvier 2022
 
-(Etat le 19 janvier 2022)
+(État le 21 juillet 2025)
 
 Les Parties à la présente Convention,
 
@@ -468,24 +468,29 @@ La SKAO respecte les principes de bonne gestion financière, d’efficacité, de
 
 <sup>2.</sup> La SKAO peut établir un fonds dédié aux passifs futurs en lien avec la construction, les opérations, les améliorations ou la mise hors service de toute infrastructure astronomique mise en place par la SKAO. Les passifs financiers des Membres et Membres associés ne doivent pas excéder leurs engagements financiers au titre du programme de financement concerné, à moins que le Conseil n’en décide autrement par un vote à l’unanimité.
 
-Champ d’application le 17 janvier 2022
+Champ d’application le 21 juillet 2025
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 29 mai | 2020 | 15 janvier | 2021 |
+| Allemagne | 2 octobre | 2024 A | 1<sup>er</sup> novembre | 2024 |
 | Australie | 28 septembre | 2020 | 15 janvier | 2021 |
+| Canada* | 15 mars | 2024 A | 14 avril | 2024 |
 | Chine | 27 mai | 2021 | 26 juin | 2021 |
+| Espagne* | 29 juillet | 2024 A | 28 août | 2024 |
+| Inde | 4 juin | 2024 | 4 juillet | 2024 |
 | Italie | 30 novembre | 2020 | 15 janvier | 2021 |
 | Pays-Bas | 31 juillet | 2019 | 15 janvier | 2021 |
 | Portugal | 26 janvier | 2021 | 25 février | 2021 |
 | Royaume-Uni | 16 décembre | 2020 | 15 janvier | 2021 |
+| Suède | 9 juillet | 2025 | 8 août | 2025 |
 | Suisse<sup>*</sup> | 20 décembre | 2021 A | 19 janvier | 2022 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en anglais pourront être consultés à l’adresse du site Internet du gouvernement <br>du Royaume-Uni: www.gov.uk/government/publications/convention-establishing-the-square-kilometre-array-observatory-rome-1232019 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.[tab] |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en anglais pourront être consultés à l’adresse du site Internet du gouvernement du Royaume‑Uni: www.gov.uk/government/publications/convention-establishing-the-square-kilometre-array-observatory-rome-1232019 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Déclaration
 
 Suisse
 
-La Suisse déclare qu’elle fera usage de la possibilité de ne pas étendre les privilèges et immunités à ses propres ressortissants ou aux résidents permanents telle que prévue à l’art. 7 par. 2 et à l’art. 8 par. 3 de l’Annexe A «Protocole sur les privilèges et immunités de la Square Kilometre Array Observatory» de la Covention.
+La Suisse déclare qu’elle fera usage de la possibilité de ne pas étendre les privilèges et immunités à ses propres ressortissants ou aux résidents permanents telle que prévue à l’art. 7 par. 2 et à l’art. 8 par. 3 de l’Annexe A «Protocole sur les privilèges et immunités de la Square Kilometre Array Observatory» de la Convention.
 
 [^1]: RS 0.120
