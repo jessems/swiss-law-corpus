@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/54"
 title: "Convenzione del 12 marzo 2019 istitutiva dell’Osservatorio Square Kilometre Array"
 lang: "it"
-version: "2022-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/54/20220119/it/xml/fedlex-data-admin-ch-eli-cc-2022-54-20220119-it-xml-2.xml"
+version: "2025-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/54/20250721/it/xml/fedlex-data-admin-ch-eli-cc-2022-54-20250721-it-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Convenzione<br>istitutiva dell’Osservatorio Square Kilometre Array
 
 Conclusa a Roma il 12 marzo 2019<br>Strumento di adesione depositato dalla Svizzera il 20 dicembre 2021<br>Entrata in vigore per la Svizzera il 19 gennaio 2022
 
-(Stato 19 gennaio 2022)
+(Stato 21 luglio 2025)
 
 Gli Stati parte di questa Convenzione,
 
@@ -468,19 +468,24 @@ Lo SKAO deve seguire i principi di sana gestione finanziaria, efficienza, traspa
 
 <sup>2.</sup> Lo SKAO può istituire un fondo per i futuri impegni di spesa associati alla costruzione, al funzionamento, all’aggiornamento e alla dismissione di una o tutte le strutture astronomiche stabilite dallo SKAO. Le passività finanziarie per i Membri e i Membri associati non possono superare gli impegni finanziari come prescritti nel relativo piano di finanziamento, salvo diversamente concordato con il voto unanime del Consiglio.
 
-Campo d’applicazione il 17 gennaio 2022
+Campo d’applicazione il 21 luglio 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Australia | 28 settembre | 2020 | 15 gennaio | 2021 |
+| Canada* | 15 marzo | 2024 A | 14 aprile | 2024 |
 | Cina | 27 maggio | 2021 | 26 giugno | 2021 |
+| Germania | 2 ottobre | 2024 A | 1° novembre | 2024 |
+| India | 4 giugno | 2024 | 4 luglio | 2024 |
 | Italia | 30 novembre | 2020 | 15 gennaio | 2021 |
 | Paesi Bassi | 31 luglio | 2019 | 15 gennaio | 2021 |
 | Portogallo | 26 gennaio | 2021 | 25 febbraio | 2021 |
 | Regno Unito | 16 dicembre | 2020 | 15 gennaio | 2021 |
+| Spagna* | 29 luglio | 2024 A | 28 agosto | 2024 |
 | Sudafrica | 29 maggio | 2020 | 15 gennaio | 2021 |
+| Svezia | 9 luglio | 2025 | 8 agosto | 2025 |
 | Svizzera* | 20 dicembre | 2021 A | 19 gennaio | 2022 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in inglese si possono consultare sul sito Internet del Governo del Regno Unito: www.gov.uk/government/publications/convention-establishing-the-square-kilometre-array-observatory-rome-1232019 o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in inglese, può essere consultato sul sito Internet del Governo del Regno Unito: www.gov.uk/government/publications/convention-establishing-the-square-kilometre-array-observatory-rome-1232019 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Dichiarazione
 
