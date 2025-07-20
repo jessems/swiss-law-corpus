@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/54"
 title: "Abkommen vom 12. März 2019 zur Gründung des Square Kilometre Array Observatory"
 lang: "de"
-version: "2022-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/54/20220119/de/xml/fedlex-data-admin-ch-eli-cc-2022-54-20220119-de-xml-2.xml"
+version: "2025-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/54/20250721/de/xml/fedlex-data-admin-ch-eli-cc-2022-54-20250721-de-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Abkommen <br>zur Gründung des Square Kilometre Array Observatory
 
 Abgeschlossen in Rom am 12. März 2019 <br>Beitrittsurkunde von der Schweiz hinterlegt am 20. Dezember 2021 <br>In Kraft getreten am für die Schweiz am 19. Januar 2022
 
-(Stand am 19. Januar 2022)
+(Stand am 21. Juli 2025)
 
 Die Parteien dieses Abkommens haben
 
@@ -468,19 +468,24 @@ Das SKAO befolgt bei der Planung und Verwaltung der finanziellen Ressourcen die 
 
 <sup>2.</sup> Das SKAO kann einen Fonds für künftige Verbindlichkeiten im Zusammenhang mit dem Bau, dem Betrieb, der Verbesserung und dem Rückbau einer oder aller vom SKAO zu errichtenden astronomischen Einrichtungen schaffen. Die finanziellen Verbindlichkeiten der Mitglieder und assoziierten Mitglieder dürfen ohne anderslautende einstimmige Genehmigung durch den Beirat die finanziellen Verpflichtungen gemäss dem entsprechenden Finanzierungsplan nicht übersteigen.
 
-Geltungsbereich am 17. Januar 2022
+Geltungsbereich am 21. Juli 2025
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Australien | 28. September | 2020 | 15. Januar | 2021 |
 | China | 27. Mai | 2021 | 26. Juni | 2021 |
+| Deutschland | 2. Oktober | 2024 B | 1. November | 2024 |
+| Indien | 4. Juni | 2024 | 4. Juli | 2024 |
 | Italien | 30. November | 2020 | 15. Januar | 2021 |
+| Kanada* | 15. März | 2024 B | 14. April | 2024 |
 | Niederlande | 31. Juli | 2019 | 15. Januar | 2021 |
 | Portugal | 26. Januar | 2021 | 25. Februar | 2021 |
+| Schweden | 9. Juli | 2025 | 8. August | 2025 |
 | Schweiz* | 20. Dezember | 2021 B | 19. Januar | 2022 |
+| Spanien* | 29. Juli | 2024 B | 28. August | 2024 |
 | Südafrika | 29. Mai | 2020 | 15. Januar | 2021 |
 | Vereinigtes Königreich | 16. Dezember | 2020 | 15. Januar | 2021 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Regierung des Vereinigten Königreichs: www.gov.uk/government/publications/convention-establishing-the-square-kilometre-array-observatory-rome-1232019 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Regierung des Vereinigten Königreichs: www.gov.uk/government/publications/convention-establishing-the-square-kilometre-array-observatory-rome-1232019 eingesehen oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Erklärung
 
