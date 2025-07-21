@@ -4,8 +4,8 @@ sr: "0.972.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525"
 title: "Übereinkommen vom 29. Mai 1990 zur Errichtung der Europäischen Bank für Wiederaufbau und Entwicklung (mit Anlagen und Brief)"
 lang: "de"
-version: "2025-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20250626/de/xml/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20250626-de-xml.xml"
+version: "2025-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20250722/de/xml/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20250722-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 AS**1991** 1525; BBl **1990** III 793
 
-Originaltext[^1]
+Originaltext
 
 Übereinkommen <br>zur Errichtung der Europäischen Bank für Wiederaufbau und Entwicklung
 
 Abgeschlossen in Paris am 29. Mai 1990
 
-Von der Bundesversammlung genehmigt am 14. Dezember 1990
+Von der Bundesversammlung genehmigt am 14. Dezember 1990[^1]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 29. März 1991
 
 In Kraft getreten für die Schweiz am 29. März 1991
 
-(Stand am 26. Juni 2025)
+(Stand am 22. Juli 2025)
 
 Die Vertragsparteien –
 
@@ -45,7 +45,7 @@ sind übereingekommen, hiermit die Europäische Bank für Wiederaufbau und Entwi
 
 ###### Art. 1[^2] Zweck
 
-Zweck der Bank ist es, durch Unterstützung des wirtschaftlichen Fortschritts und Wiederaufbaus in den mittel- und osteuropäischen Ländern, die sich zu den Grundsätzen der Mehrparteiendemokratie, des Pluralismus und der Marktwirtschaft bekennen und diese anwenden, den Übergang zur offenen Marktwirtschaft zu begünstigen sowie die private und unternehmerische Initiative zu fördern. Zu den gleichen Bedingungen darf der Zweck der Bank auch in der Mongolei und in Mitgliedsländern des südlichen und östlichen Mittelmeerraums verfolgt werden, nachdem mindestens zwei Drittel der Gouverneure, die mindestens drei Viertel der Gesamtstimmenzahl der Mitglieder vertreten, dafür gestimmt haben. Dementsprechend gilt jeder Bezug in diesem Übereinkommen und seinen Anhängen auf ‹mittel- und osteuropäische Länder›, ‹Länder Mittel- und Osteuropas›, ‹Empfängerland (oder ‑länder)›, oder ‹Mitgliedsempfängerland (oder -länder)› auch für die Mongolei und jedes dieser Länder des südlichen und östlichen Mittelmeerraums.
+Zweck der Bank ist es, durch Unterstützung des wirtschaftlichen Fortschritts und Wiederaufbaus in den mittel- und osteuropäischen Ländern, die sich zu den Grundsätzen der Mehrparteiendemokratie, des Pluralismus und der Marktwirtschaft bekennen und diese anwenden, den Übergang zur offenen Marktwirtschaft zu begünstigen sowie die private und unternehmerische Initiative zu fördern. Zu den gleichen Bedingungen darf der Zweck der Bank auch i) in der Mongolei, ii) in Mitgliedsländern des südlichen und östlichen Mittelmeerraums und iii) in einer begrenzten Zahl von Mitgliedsländern Subsahara-Afrikas verfolgt werden; in jedem der unter den Ziffern ii) und iii) genannten Fälle werden diese Länder von der Bank mit Zustimmung von mindestens zwei Dritteln der Gouverneure, die mindestens drei Viertel der Gesamtstimmenzahl der Mitglieder vertreten, bestimmt. Dementsprechend gilt jeder Bezug in diesem Übereinkommen und seinen Anlagen auf ‹mittel- und osteuropäische Länder›, ‹Länder Mittel- und Osteuropas›, ‹Empfängerland› (oder ‹-länder›) oder «Empfängermitgliedsland› (oder ‹-länder›) auch für die Mongolei und jedes dieser Länder des südlichen und östlichen Mittelmeerraums sowie Subsahara-Afrikas.
 
 ###### Art. 2 Aufgaben
 
@@ -938,7 +938,7 @@ Schweiz
 Gemäss Artikel 53 Absatz 7 des Übereinkommens behält sich die Schweiz das Recht vor, die von der Bank an ihre Staatsangehörigen, welche auf dem schweizerischen Staatsgebiet ihren ständigen Wohnsitz haben, gezahlten Gehälter und sonstigen Bezüge zu besteuern.
 
 [^1]: AS 1991 1524
-[^2]: Fassung gemäss Änd. vom 30. Sept. 2011, von der BVers genehmigt am 7. März 2012 und in Kraft getreten für die Schweiz am 12. Sept. 2013 (AS 2013 3539, 3537; BBl 2012 827).
+[^2]: Fassung gemäss Resolution Nr. 259 vom 18. Mai 2023, von der BVers genehmigt am 12. März 2025 und in Kraft getreten für die Schweiz am 22. Juli 2025 (AS 2025 416, 415; BBl 2024 2481).
 [^3]: Fassung gemäss Resolution Nr. 260 vom 18. Mai 2023, in Kraft getreten für die Schweiz am 26. Juni 2025 (AS 2025 442).
 [^4]: Fassung gemäss Änd. vom 30. Sept. 2011, von der BVers genehmigt am 7. März 2012 und in Kraft getreten für die Schweiz am 22. Aug. 2012 (AS 2013 3539, 3537; BBl 2012 827).
 [^5]: Die voraussichtlichen Mitglieder sind nur für die Zwecke dieses Übereink. in den oben genannten Kategorien aufgeführt. Die Empfängerländer werden sonst in diesem Übereink. als mittel‑ und osteuropäische Länder bezeichnet.
