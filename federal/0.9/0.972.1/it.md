@@ -4,22 +4,22 @@ sr: "0.972.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525"
 title: "Accordo del 29 maggio 1990 istitutivo della Banca europea per la ricostruzione e lo sviluppo (con All. e lettera)"
 lang: "it"
-version: "2025-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20250626/it/xml/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20250626-it-xml.xml"
+version: "2025-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20250722/it/xml/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20250722-it-xml-3.xml"
 format: "akn"
 ---
 
 0.972.1
 
-RU **1991** 1525; FF **1990** III 633
+<sup></sup>RU **1991** 1525; FF **1990** III 633
 
-Traduzione[^1]
+Traduzione
 
 Accordo istitutivo<br>della Banca europea per la ricostruzione e lo sviluppo
 
-Concluso a Parigi il 29 maggio 1990<br>Approvato dall’Assemblea federale il 14 dicembre 1990[^2]<br>Ratificato dalla Svizzera con strumento depositato il 29 marzo 1991<br>Entrato in vigore per la Svizzera il 29 marzo 1991
+Concluso a Parigi il 29 maggio 1990<br>Approvato dall’Assemblea federale il 14 dicembre 1990[^1]<br>Ratificato dalla Svizzera con strumento depositato il 29 marzo 1991<br>Entrato in vigore per la Svizzera il 29 marzo 1991
 
-(Stato 26 giugno 2025)
+(Stato 22 luglio 2025)
 
 Le Parti contraenti,
 
@@ -37,9 +37,9 @@ convengono di istituire la Banca Europea per la Ricostruzione e lo Sviluppo (in 
 
 # Capitolo I Fine, funzioni e membri
 
-###### Art. 1[^3] Fine
+###### Art. 1[^2] Fine
 
-Volendo contribuire al progresso economico e alla ricostruzione dei Paesi dell’Europa Centrale e Orientale impegnati ad applicare i principi della democrazia multipartitica, del pluralismo e dell’economia di mercato, fine della Banca è quello di accelerare la transizione verso un’economia aperta e di mercato e di promuovere l’iniziativa privata e imprenditoriale in tali Paesi. Alle medesime condizioni, il fine della Banca può essere applicato anche alla Mongolia e ai Paesi della regione meridionale e orientale del bacino del Mediterraneo, con voto favorevole di almeno due terzi dei Governatori che rappresentano almeno tre quarti del potere di voto totale dei membri. Di conseguenza, qualsiasi riferimento ai «Paesi dell’Europa Centrale e Orientale», a uno o più «Paesi beneficiari» o ai «Paesi membri beneficiari» all’interno del presente Statuto e negli Allegati è valido anche per la Mongolia e per i Paesi della regione meridionale e orientale del bacino del Mediterraneo che soddisfano le condizioni di cui sopra.
+Volendo contribuire al progresso economico e alla ricostruzione dei Paesi dell’Europa Centrale e Orientale impegnati ad applicare i principi della democrazia multipartitica, del pluralismo e dell’economia di mercato, fine della Banca è quello di accelerare la transizione verso un’economia aperta e di mercato e di promuovere l’iniziativa privata e imprenditoriale in tali Paesi. Alle medesime condizioni, il fine della Banca può essere applicato anche: i) alla Mongolia; ii) ai Paesi membri della regione meridionale e orientale del bacino del Mediterraneo e iii) a un numero limitato di Paesi membri dell’Africa subsahariana; in ciascun caso di cui ai punti ii) e iii), come determinato dalla Banca con voto favorevole di almeno due terzi dei Governatori, che rappresentano almeno tre quarti del potere di voto totale dei membri. Di conseguenza, qualsiasi riferimento nel presente Accordo e nei suoi allegati ai ‹Paesi dell’Europa Centrale e Orientale›, a uno o più ‹Paesi beneficiari› o ‹Paesi membri beneficiari› è valido anche per la Mongolia e per i Paesi della regione meridionale e orientale del bacino del Mediterraneo e dell’Africa subsahariana che soddisfano le condizioni di cui sopra.
 
 ###### Art. 2 Funzioni
 
@@ -180,7 +180,7 @@ Ai fini del presente paragrafo, un’impresa statale non è considerata come ope
 
 ###### Art. 12 Limiti alle operazioni ordinarie
 
-<sup>(1)</sup> Il Consiglio di Amministrazione stabilisce e mantiene limiti appropriati per quanto riguarda gli indicatori di adeguatezza dei fondi propri, allo scopo di proteggere la solidità e la solvibilità finanziarie della Banca.[^4]
+<sup>(1)</sup> Il Consiglio di Amministrazione stabilisce e mantiene limiti appropriati per quanto riguarda gli indicatori di adeguatezza dei fondi propri, allo scopo di proteggere la solidità e la solvibilità finanziarie della Banca.[^3]
 
 <sup>(2)</sup> L’ammontare di ogni investimento azionario non può normalmente superare quella percentuale del capitale azionario dell’impresa interessata, ritenuta appropriata, in via generale, dal Consiglio di Amministrazione. La Banca, attraverso tale investimento, non deve cercare di ottenere una posizione di controllo nell’impresa interessata e non può esercitare tale controllo né assumere una responsabilità diretta nella gestione di una qualunque impresa nella quale ha investito tranne che nel caso di effettiva o temuta perdita di uno dei suoi investimenti, effettiva o temuta insolvenza dell’impresa nella quale tale investimento era stato effettuato, o in altra situazione che, a giudizio della Banca, possa mettere in pericolo tale investimento; in tale caso la Banca può prendere ogni iniziativa ed esercitare ogni diritto che appaia necessario per proteggere i propri interessi.
 
@@ -243,7 +243,7 @@ Le perdite, derivanti dalle operazioni ordinarie della Banca sono imputate:
 - v) quinto, al capitale versato; e
 - vi) infine, ad un ammontare adeguato di capitale sottoscritto non richiamato che deve essere richiamato conformemente ai paragrafi 4 e 5 dell’articolo 6 del presente Statuto.
 
-###### Art. 18[^5] Fondi speciali
+###### Art. 18[^4] Fondi speciali
 
 - (1) i) La Banca può accettare l’amministrazione di Fondi Speciali utili al raggiungimento del fine e che rientrano nelle sue funzioni nei Paesi beneficiari e nei Paesi potenzialmente beneficiari. Il costo totale dell’amministrazione di ognuno di tali Fondi Speciali è imputato a quel Fondo Speciale.
 - ii) Ai fini del sottoparagrafo i), il Consiglio dei Governatori, su richiesta di un membro non beneficiario, può conferire a detto membro lo status di Paese potenzialmente beneficiario per un periodo limitato e in base a condizioni da definire. Tale decisione verrà presa con voto favorevole di almeno due terzi dei Governatori che rappresentano almeno tre quarti del potere di voto totale dei membri.
@@ -674,7 +674,7 @@ Fatto a Parigi il 29 maggio 1990 in un unico originale, le cui versioni in lingu
 
 Allegato A
 
-# Sottoscrizioni iniziali al capitale autorizzato per i futuri membri<sup>[^6]</sup> che possono diventare tali in conformità con l’articolo 61
+# Sottoscrizioni iniziali al capitale autorizzato per i futuri membri<sup>[^5]</sup> che possono diventare tali in conformità con l’articolo 61
 
 |  | Azioni | Capitale sottoscritto (milioni di ECU) |
 |---|---|---|
@@ -936,9 +936,8 @@ Riserve e dichiarazioni
 
 In conformità con l’articolo 53 paragrafo 7 dell’accordo, la Svizzera si riserva il diritto di prelevare imposte sugli stipendi e gli emolumenti pagati dalla Banca ai suoi cittadini che risiedano in modo permanente sul suo territorio.
 
-[^1]: Dai testi originali francese e tedesco.
-[^2]: RU 1991 1524
-[^3]: Nuovo testo giusta l’emendamento del 30 set. 2011, approvato dall’AF il 7 mar. 2012, in vigore per la Svizzera dal 12 set. 2013 (RU 2013 3539 3537; FF 2012 623).
-[^4]: Nuovo testo giusta la Ris. n. 260 del 18 mag. 2023, in vigore per la Svizzera dal 26 giu. 2025 (RU 2025 442).
-[^5]: Nuovo testo giusta l’emendamento del 30 set. 2011, approvato dall’AF il 7 mar. 2012, in vigore per la Svizzera dal 22 ago. 2012 (RU 2013 3539 3527; FF 2012 623).
-[^6]: I futuri membri sono elencati sotto le suddette categorie esclusivamente ai fini del presente Statuto. I Paesi beneficiari sono rimandati in altre parti del presente Statuto come Paesi dell’Europa Centrale e Orientale.
+[^1]: RU 1991 1524
+[^2]: Nuovo testo giusta la Ris. n. 259 del 18 mag. 2023, approvato dall’AF il 12 mar. 2025, in vigore per la Svizzera dal 22 lug. 2015 (RU 2025 416, 415; FF 2024 2481).
+[^3]: Nuovo testo giusta la Ris. n. 260 del 18 mag. 2023, in vigore per la Svizzera dal 26 giu. 2025 (RU 2025 442).
+[^4]: Nuovo testo giusta l’emendamento del 30 set. 2011, approvato dall’AF il 7 mar. 2012, in vigore per la Svizzera dal 22 ago. 2012 (RU 2013 3539 3527; FF 2012 623).
+[^5]: I futuri membri sono elencati sotto le suddette categorie esclusivamente ai fini del presente Statuto. I Paesi beneficiari sono rimandati in altre parti del presente Statuto come Paesi dell’Europa Centrale e Orientale.

@@ -4,8 +4,8 @@ sr: "0.972.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525"
 title: "Accord du 29 mai 1990 portant création de la Banque européenne pour la reconstruction et le développement (avec annexes et lettre)"
 lang: "fr"
-version: "2025-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20250626/fr/xml/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20250626-fr-xml.xml"
+version: "2025-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20250722/fr/xml/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20250722-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 29 mars 1991
 
 Entré en vigueur pour la Suisse le 29 mars 1991
 
-(État le 26 juin 2025)
+(État le 22 juillet 2025)
 
 Les Parties contractantes,
 
@@ -45,7 +45,7 @@ sont convenues d’instituer la Banque européenne pour la reconstruction et le 
 
 ###### Art. 1[^2] Objet
 
-L’objet de la Banque est, en contribuant au progrès et à la reconstruction économiques des pays d’Europe centrale et orientale qui s’engagent à respecter et mettent en pratique les principes de la démocratie pluraliste, du pluralisme et de l’économie de marché, de favoriser la transition de leurs économies vers des économies de marché, et d’y promouvoir l’initiative privée et l’esprit d’entreprise. Aux mêmes conditions, l’objet de la Banque peut également être mis en œuvre en Mongolie et dans les pays membres de la partie méridionale et orientale du Bassin méditerranéen comme la Banque en décidera sur vote affirmatif des deux tiers au moins du nombre des gouverneurs, représentant au moins les trois quarts du nombre total des voix attribuées aux Membres. En conséquence, toute référence dans le présent Accord et dans ses annexes aux «pays d’Europe centrale et orientale», à un ou plusieurs «pays bénéficiaires» ou aux «pays membres bénéficiaires» s’applique également à la Mongolie ainsi qu’aux pays de la partie méridionale et orientale du Bassin méditerranéen qui répondent aux conditions énoncées ci-dessus.
+L’objet de la Banque est, en contribuant au progrès et à la reconstruction économiques des pays d’Europe centrale et orientale qui s’engagent à respecter et mettent en pratique les principes de la démocratie pluraliste, du pluralisme et de l’économie de marché, de favoriser la transition de leurs économies vers des économies de marché, et d’y promouvoir l’initiative privée et l’esprit d’entreprise. Aux mêmes conditions, l’objet de la Banque peut également être mis en œuvre (i) en Mongolie; (ii) dans les pays membres de la partie méridionale et orientale du Bassin méditerranéen; et (iii) dans un nombre limité de pays membres d’Afrique subsaharienne; dans chaque cas au titre des points (ii) et (iii) comme la Banque en décidera sur vote affirmatif des deux tiers au moins du nombre des gouverneurs, représentant au moins les trois quarts du nombre total des voix attribuées aux Membres. En conséquence, toute référence dans le présent Accord et dans ses annexes aux ‹pays d’Europe centrale et orientale›, à un ou plusieurs ‹pays bénéficiaires› ou aux ‹pays membres bénéficiaires› s’applique également à la Mongolie ainsi qu’aux pays de la partie méridionale et orientale du Bassin méditerranéen et d’Afrique subsaharienne qui répondent aux conditions énoncées ci-dessus.
 
 ###### Art. 2 Fonctions
 
@@ -939,7 +939,7 @@ Déclarations
 Conformément à l’art. 53, par. 7, de l’accord, la Suisse se réserve le droit d’imposer les traitements et émoluments versés par la Banque à ses ressortissants qui résident de manière permanente sur son territoire.
 
 [^1]: RO 1991 1524
-[^2]: Nouvelle teneur selon l’amend. du 30 sept. 2011, approuvé par l’Ass.féd. le 7 mars 2012, en vigueur pour la Suisse depuis le 12 sept. 2013 (RO 2013 3539 3537; FF 2012 675).
+[^2]: Nouvelle teneur selon la Rés. No 259 du 18 mai 2023, approuvé par l’Ass. féd. le 12 mars 2025, en vigueur pour la Suisse depuis le 22 juil. 2025 (RO 2025 416, 415; FF 2024 2481).
 [^3]: Nouvelle teneur selon la Rés. No 260 du 18 mai 2023, en vigueur pour la Suisse depuis le 26 juin 2025 (RO 2025 442).
 [^4]: Nouvelle teneur selon l’amend. du 30 sept. 2011, approuvé par l’Ass.féd. le 7 mars 2012, en vigueur pour la Suisse depuis le 22 août 2012 (RO 2013 3539 3537; FF 2012 675).
 [^5]: Les membres potentiels sont classés dans les catégories visées ci‑dessus exclusivement aux fins du présent Accord. Dans les autres dispositions du présent Accord, les pays bénéficiaires figurent sous le nom de pays d’Europe centrale et orientale.
