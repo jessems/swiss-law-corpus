@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.232.121.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/236"
-title: "Regolamento d'esecuzione comune del 30 settembre 2003 all'Atto del 1999 e all'Atto del 1960 relativi all'Accordo dell'Aja (con tariffe)"
+title: "Regolamento d'esecuzione del 30 settembre 2003 relativo all’Accordo dell’Aja concernente la registrazione internazionale dei disegni e modelli industriali (con tariffe)"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2006-236-20250101-it-xml-4.xml"
+version: "2025-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20250723/it/xml/fedlex-data-admin-ch-eli-cc-2006-236-20250723-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Regolamento d’esecuzione dell’Atto di Ginevra (1999)<br>relativo all’Accor
 
 Adottato dall’Assemblea dell’Unione dell’Aja il 30 settembre 2003<br>Entrato in vigore il 1° aprile 2004
 
-(Stato 1° gennaio 2025)
+(Stato 23 luglio 2025)
 
 # Capitolo 1: Disposizioni generali
 
@@ -66,7 +66,9 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 - a) La firma di un rappresentante iscritto giusta il capoverso 3) a) sostituisce la firma del depositario o del titolare.
 - b) Salvo nei casi in cui il presente regolamento d’esecuzione esige esplicitamente che una comunicazione sia inviata sia al depositario o al titolare che al rappresentante, l’Ufficio internazionale invia al rappresentante iscritto giusto il capoverso 3) a) ogni comunicazione che, in assenza del rappresentante, dovrebbe essere inviata al depositario o al titolare; ogni comunicazione così inviata a detto rappresentante ha gli stessi effetti come se fosse stata inviata al depositario o al titolare.
 - c) Ogni comunicazione inviata all’Ufficio internazionale dal rappresentante iscritto giusta il capoverso 3) a) ha gli stessi effetti come se fosse stata inviata dal depositario o dal titolare.[^7]
-  - [tab] 5) [*Cancellazione dell’iscrizione; data alla quale la cancellazione ha effetto*]
+
+5) [*Cancellazione dell’iscrizione; data alla quale la cancellazione ha effetto*]
+
 - a) Ogni iscrizione effettuata in virtù del capoverso 3) a) è cancellata se la cancellazione è chiesta mediante una comunicazione firmata dal depositario, dal titolare o dal rappresentante. L’Ufficio internazionale cancella d’ufficio l’iscrizione sia quando è costituito un nuovo rappresentante, sia quando è iscritto un cambiamento di titolare e il nuovo titolare della registrazione internazionale non ha costituito un rappresentante.
 - b) La cancellazione ha effetto a partire dalla data in cui l’Ufficio internazionale riceve la relativa comunicazione.
 - c) L’Ufficio internazionale notifica la cancellazione e la data a partire dalla quale ha effetto al rappresentante la cui iscrizione è stata cancellata e al depositario o al titolare.
@@ -378,7 +380,8 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 - ii) non adempie, all’occorrenza, le esigenze della regola 18.2) b) iv);
 - iii) non indica, all’occorrenza, né l’autorità competente per evadere la richiesta di riesame o il ricorso né il termine, ragionevole tenuto conto delle circostanze, entro il quale tale richiesta o ricorso deve essere presentato (regola 18.2) b) vi));
 - iv) non indica la data in cui è stato pronunciato il rifiuto (regola 18.2) b) vii)),
-- [tab] l’Ufficio internazionale iscrive ciononostante il rifiuto nel registro internazionale e trasmette al titolare copia della notifica. Se il titolare glielo chiede, l’Ufficio internazionale invita l’Ufficio che ha comunicato il rifiuto a rettificare senza indugio la notifica.
+
+l’Ufficio internazionale iscrive ciononostante il rifiuto nel registro internazionale e trasmette al titolare copia della notifica. Se il titolare glielo chiede, l’Ufficio internazionale invita l’Ufficio che ha comunicato il rifiuto a rettificare senza indugio la notifica.
 
 ## Regola 20Invalidazione in parti contraenti designate
 
@@ -654,8 +657,8 @@ Tariffe
 | 1.2 Per ogni disegno o modello supplementare compreso nella stessa domanda internazionale | 50.– |
 | 2. Tassa di pubblicazione<sup>*</sup> |  |
 | 2.1 Per ogni raffigurazione da pubblicare | 17.– |
-| 2.2 Per ogni pagina supplementare sulla quale sono presentateuna o più raffigurazioni (quando le raffigurazioni sono presentate su carta) | 150.– |
-| 3. Tassa supplementare se la descrizione supera le 100 parole (per parola)<sup>*</sup> | 2.– |
+| 2.2 Per ogni pagina supplementare sulla quale sono presentate una o più raffigurazioni (quando le raffigurazioni sono presentate su carta) | 150.– |
+| 3. Tassa supplementare se la descrizione supera le 100 parole (per ogni parola oltre la centesima)<sup>*</sup> | 2.– |
 | 4. Tassa di designazione standard[^32]** |  |
 | 4.1 Quando si applica il livello uno: |  |
 | 4.1.1 Per un disegno o modello | 42.– |
@@ -724,7 +727,7 @@ Tariffe
 
 # VII. Servizi forniti dall’Ufficio internazionale
 
-- 24. L’Ufficio internazionale è autorizzato a percepire una tassa, di cui lui stesso fissa l’importo, per i servizi che non sono contemplati nel presente tariffario.
+24. L’Ufficio internazionale è autorizzato a percepire una tassa, di cui lui stesso fissa l’importo, per i servizi che non sono contemplati nel presente tariffario.
 
 [^1]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 17 lug. 2025, in vigore dal 1° gen. 2025 (RU 2025 422).
 [^2]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 7 lug. 2024, in vigore dal 1° gen. 2025 (RU 2025 20).
@@ -756,7 +759,7 @@ Tariffe
 [^28]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 7 lug. 2024, in vigore dal 1° gen. 2025 (RU 2025 20).
 [^29]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 7 lug. 2024, in vigore dal 1° gen. 2025 (RU 2025 20).
 [^30]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 7 lug. 2024, in vigore dal 1° gen. 2025 (RU 2025 20).
-[^31]: * Per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria di paesi meno avanzati (PMA), conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono PMA, le tasse dovute all’Ufficio internazionale sono ridotte al 10 % dell’importo prescritto (arrotondato al numero intero più vicino). Tale riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei PMA o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa. In caso di pluralità di depositanti ognuno di essi deve soddisfare questi criteri. Qualora sia applicata questa riduzione di tassa, la tassa di base ammonta a 40 franchi svizzeri (per un disegno o modello) ed a 5 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale), la tassa di pubblicazione ammonta a 2 franchi svizzeri per ogni raffigurazione ed a 15 franchi svizzeri per ogni pagina in più della prima in cui sono presentate una o più raffigurazioni, e la tassa supplementare quando la descrizione supera le 100 parole ammonta a 1 franco svizzero per ogni gruppo di cinque parole in più della centesima parola.
+[^31]: * Per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria di paesi meno avanzati (PMA), conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono PMA, le tasse dovute all’Ufficio internazionale sono ridotte al 10 % dell’importo prescritto (arrotondato al numero intero più vicino). Tale riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei PMA o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa, e purché, in tal caso, la domanda internazionale sia retta esclusivamente dall’Atto del 1999. In caso di pluralità di depositanti ognuno di essi deve soddisfare questi criteri. – Qualora sia applicata questa riduzione di tassa, la tassa di base ammonta a 40 franchi svizzeri (per un disegno o modello) e a 2 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale), la tassa di pubblicazione ammonta a 2 franchi svizzeri per ogni raffigurazione e a 15 franchi svizzeri per ogni pagina in più della prima in cui sono presentate una o più raffigurazioni, e la tassa supplementare quando la descrizione supera le 100 parole ammonta a 1 franco svizzero per ogni gruppo di cinque parole in più della centesima parola.
 [^32]: ** Per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria di paesi meno avanzati (PMA), conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono PMA, le tasse standard dovute all’Ufficio internazionale sono ridotte al 10 % dell’importo prescritto (arrotondato al numero intero più vicino). Tale riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei PMA o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa. In caso di pluralità di depositanti ognuno di essi deve soddisfare questi criteri. Qualora sia applicata questa riduzione di tassa, la tassa di designazione standard ammonta a 4 franchi svizzeri (per un disegno o modello) ed a 1 franco svizzero (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale) per il livello uno, a 6 franchi svizzeri (per un disegno o modello) ed a 2 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale) per il livello due ed a 9 franchi svizzeri (per un disegno o modello) ed a 5 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale) per il livello tre.
 [^33]: *** [Nota dell’OMPI]: Raccomandazione adottata dall’Assemblea dell’Unione dell’Aja: «Le parti contraenti che effettuano, o hanno effettuato, la dichiarazione prevista all’articolo 7.2) sono invitate a indicare, in tale dichiarazione o in una nuova dichiarazione, che, per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria dei paesi meno avanzati, conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono paesi della categoria dei paesi meno avanzati, la tassa individuale da pagare per la loro designazione è ridotta al 10 % dell’importo e normalmente riscosso (arrotondato, all’occorrenza, al numero intero più vicino). Tali parti contraenti sono inoltre invitate a indicare che la riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei paesi meno avanzati o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa».
 [^34]: **** 50 % della tassa di rinnovo di base.
