@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.232.121.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/236"
-title: "Gemeinsame Ausführungsordnung vom 30. September 2003 zur Fassung von 1999 und der Fassung von 1960 des Haager Abkommens (mit Gebührenverzeichnis)"
+title: "Ausführungsordnung vom 30. September 2003 der Genfer Akte (1999) des Haager Abkommens betreffend die internationale Eintragung gewerblicher Muster und Modelle (mit Gebührenverzeichnis)"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2006-236-20250101-de-xml-4.xml"
+version: "2025-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20250723/de/xml/fedlex-data-admin-ch-eli-cc-2006-236-20250723-de-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Angenommen von der Versammlung des Haager Verbands am 30. September 2003
 
 In Kraft getreten am 1. April 2004
 
-(Stand am 1. Januar 2025)
+(Stand am 23. Juli 2025)
 
 # Kapitel 1 Allgemeine Bestimmungen
 
@@ -203,7 +203,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
   Für die internationale Anmeldung sind die folgenden Gebühren zu entrichten:
   - i) eine Grundgebühr;
   - ii) eine Standard-Bestimmungsgebühr für jede bestimmte Vertragspartei, die keine Erklärung nach Artikel 7 Absatz 2 oder nach Regel 36 Absatz 1 abgegeben hat;
-  - iii) eine individuelle Bestimmungsgebühr für jede bestimmte Vertragspartei, die eine Erklärung nach Artikel 7 Absatz 2 oder nach Regel 36 Absatz 1 abgegeben hat;
+  - iii)[^16] eine individuelle Bestimmungsgebühr für jede bestimmte Vertragspartei, die eine Erklärung nach Artikel 7 Absatz 2 abgegeben hat;
   - iv) eine Veröffentlichungsgebühr.
 - b) Die Höhe der in den Ziffern i, ii, und iv bezeichneten Gebühren ergibt sich aus dem Gebührenverzeichnis.
 
@@ -216,7 +216,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 - c) Der zweite Teilbetrag der individuellen Bestimmungsgebühr kann nach Wahl des Anmelders entweder unmittelbar an das betreffende Amt oder durch das Internationale Büro entrichtet werden. Wird er unmittelbar an das betreffende Amt entrichtet, so unterrichtet das Amt das Internationale Büro entsprechend und das Internationale Büro trägt diese Mitteilung in das internationale Register ein. Erfolgt die Zahlung durch das Internationale Büro, so trägt das Internationale Büro die Zahlung in das internationale Register ein und unterrichtet das betreffende Amt entsprechend.
 - d) Wird der zweite Teilbetrag der individuellen Bestimmungsgebühr nicht innerhalb der geltenden Frist entrichtet, so unterrichtet das betreffende Amt das Internationale Büro und fordert das Internationale Büro auf, die internationale Eintragung im internationalen Register für die betreffende Vertragspartei zu löschen. Das Internationale Büro handelt entsprechend und unterrichtet den Inhaber hiervon.
 
-## Regel 13[^16]Einreichung der internationalen Anmeldung durch ein Amt
+## Regel 13[^17]Einreichung der internationalen Anmeldung durch ein Amt
 
 1) [*Datum des Eingangs beim Amt und Übermittlung an das Internationale Büro*] Wird eine internationale Anmeldung durch das Amt der Vertragspartei des Anmelders eingereicht, so teilt dieses Amt dem Anmelder das Datum mit, an dem die Anmeldung bei ihm eingegangen ist. Bei Übermittlung der internationalen Anmeldung an das Internationale Büro teilt das Amt dem Internationalen Büro mit, an welchem Tag die Anmeldung bei ihm eingegangen ist. Das Amt teilt dem Anmelder mit, dass es die internationale Anmeldung dem Internationalen Büro übermittelt hat
 
@@ -229,7 +229,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 4) [*Datum der Einreichung, wenn die Vertragspartei des Anmelders eine Sicherheitsüberprüfung fordert*] Unbeschadet des Absatzes 3 kann eine Vertragspartei, deren Recht zum Zeitpunkt ihres Beitritts zu dem Abkommen eine Sicherheitsüberprüfung verlangt, dem Generaldirektor in einer Erklärung notifizieren, dass die in Absatz 3 angegebene Frist von einem Monat durch eine Frist von sechs Monaten zu ersetzen ist.
 
-## Regel 14[^17]Prüfung durch das Internationale Büro
+## Regel 14[^18]Prüfung durch das Internationale Büro
 
 1) [*Frist für die Beseitigung von Mängeln*] Stellt das Internationale Büro fest, dass die internationale Anmeldung im Zeitpunkt des Eingangs beim Internationalen Büro den geltenden Erfordernissen nicht entspricht, so fordert es den Hinterleger zur Beseitigung der Mängel auf. Die Frist für die Beseitigung von Mängeln beträgt drei Monate ab dem Datum der Aufforderung durch das Internationale Büro.
 
@@ -258,7 +258,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 - iv) die Nummer der internationalen Eintragung;
 - v) die massgebliche Klasse der Internationalen Klassifikation entsprechend der Festlegung durch das Internationale Büro.
 
-## Regel 16[^18]Aufschub der Veröffentlichung
+## Regel 16[^19]Aufschub der Veröffentlichung
 
 1) [*Maximaler Aufschiebungszeitraum*] Der vorgeschriebene Zeitraum für den Aufschub der Veröffentlichung beträgt 30 Monate ab dem Anmeldedatum oder, sofern eine Priorität in Anspruch genommen wird, 30 Monate ab dem Prioritätsdatum der betreffenden Anmeldung.
 
@@ -276,14 +276,14 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 5) [*Nicht erfüllte Erfordernisse*] Werden die Erfordernisse der Absätze 3 und 4 nicht erfüllt, so wird die internationale Eintragung gelöscht und nicht veröffentlicht.
 
-## Regel 17Veröffentlichung der internationalen Eintragungen[^19]
+## Regel 17Veröffentlichung der internationalen Eintragungen[^20]
 
 1) [*Zeitpunkt der Veröffentlichung*] Die Veröffentlichung der internationalen Eintragung erfolgt:
 
 - i) auf Wunsch des Anmelders unmittelbar nach der Eintragung;
 - ii) unter Vorbehalt von Buchstabe ii<sup>bis</sup>), sofern ein Aufschub der Veröffentlichung beantragt worden ist und der Antrag nicht ausser Acht gelassen worden ist, unmittelbar nach dem Datum, an dem die Aufschiebungsfrist abgelaufen ist oder als abgelaufen gilt;
 - ii<sup>bis</sup>) auf Wunsch des Anmelders unmittelbar nach Eingang einer solchen Anmeldung beim Internationalen Büro;
-- iii) andernfalls 12 Monate nach dem Datum der internationalen Eintragung oder zum nächstmöglichen folgenden Zeitpunkt.[^20]
+- iii) andernfalls 12 Monate nach dem Datum der internationalen Eintragung oder zum nächstmöglichen folgenden Zeitpunkt.[^21]
 
 2) [*Inhalt der Veröffentlichung*] Die Veröffentlichung der internationalen Eintragung im Bulletin enthält:
 
@@ -293,7 +293,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 # Kapitel 3 Schutzverweigerungen und Ungültigerklärungen
 
-## Regel 18[^21]Mitteilung der Schutzverweigerung
+## Regel 18[^22]Mitteilung der Schutzverweigerung
 
 1) [*Frist für die Mitteilung der Schutzverweigerung*]
 
@@ -335,7 +335,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 6) [*Übermittlung von Kopien von Mitteilungen*] Das Internationale Büro übermittelt dem Inhaber Kopien von Mitteilungen, die bei ihm nach Absatz 1 Buchstabe c Ziffer ii, Absatz 2 oder 4 eingegangen sind.
 
-## Regel 18<sup>bis</sup>[^22]Erklärung über die Schutzerteilung
+## Regel 18<sup>bis</sup>[^23]Erklärung über die Schutzerteilung
 
 1) [*Erklärung über die Schutzerteilung, wenn keine Mitteilung über die Schutzverweigerung übermittelt wurde*]
 
@@ -349,7 +349,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
   - v) das Datum der Erklärung.
 - c) Wurde die internationale Eintragung in einem Verfahren vor dem Amt geändert, so hat die Erklärung auch alle Änderungen zu enthalten oder anzugeben.
 - d) Unbeschadet des Buchstabens a hat das Amt dem Internationalen Büro die Erklärung nach Buchstabe a zu übersenden, sofern Regel 18 Absatz 1 Buchstabe c Ziffer i) beziehungsweise ii) anwendbar ist oder für die gewerblichen Muster oder Modelle im Anschluss an Änderungen in einem Verfahren vor dem Amt Schutz erteilt wird.
-- e) Die nach Buchstabe a anwendbare Frist entspricht der nach Regel 18 Absatz 1 Buchstabe c Ziffer i) beziehungsweise ii) gewährten Frist für den Eintritt derselben Wirkung wie ein nach dem anwendbaren Recht erteilter Schutz bezüglich der Benennung der Vertragspartei, die eine Erklärung nach einer der vorgenannten Regeln abgegeben hat.[^23]
+- e) Die nach Buchstabe a anwendbare Frist entspricht der nach Regel 18 Absatz 1 Buchstabe c Ziffer i) beziehungsweise ii) gewährten Frist für den Eintritt derselben Wirkung wie ein nach dem anwendbaren Recht erteilter Schutz bezüglich der Benennung der Vertragspartei, die eine Erklärung nach einer der vorgenannten Regeln abgegeben hat.[^24]
 
 2) [*Erklärung über die Schutzerteilung nach einer Schutzverweigerung*]
 
@@ -361,7 +361,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
   - iii) bezieht sich die Erklärung nicht auf alle gewerblichen Muster oder Modelle, die Gegenstand der internationalen Eintragung sind, diejenigen, auf die sie sich bezieht oder nicht bezieht;
   - iv) das Datum, von dem an die internationale Eintragung dieselbe Wirkung wie ein nach dem anwendbaren Recht erteiltes Schutzrecht hat; und
   - v) das Datum der Erklärung.
-- c) Wurde die internationale Eintragung in einem Verfahren vor dem Amt geändert, so hat die Erklärung auch alle Änderungen zu enthalten oder anzugeben.[^24]
+- c) Wurde die internationale Eintragung in einem Verfahren vor dem Amt geändert, so hat die Erklärung auch alle Änderungen zu enthalten oder anzugeben.[^25]
 
 3) [*Eintragung, Benachrichtigung des Inhabers und Übermittlung von Kopien*] Das Internationale Büro trägt alle nach dieser Regel erhaltenen Erklärungen ins internationale Register ein, unterrichtet den Inhaber entsprechend und übersendet, sofern die Erklärung in Form eines getrennten Dokuments übermittelt wurde oder wiedergegeben werden kann, dem Inhaber eine Kopie dieses Dokuments.
 
@@ -398,7 +398,7 @@ Auf Verlangen des Inhabers fordert das Internationale Büro das Amt, welches die
 
 # Kapitel 4 Änderungen und Berichtigungen
 
-## Regel 21[^25]Eintragung einer Änderung
+## Regel 21[^26]Eintragung einer Änderung
 
 1) [*Einreichung des Gesuches*]
 
@@ -444,7 +444,7 @@ Auf Verlangen des Inhabers fordert das Internationale Büro das Amt, welches die
 
 Eintragung, gegebenenfalls mit einem Grossbuchstaben.
 
-## Regel 21<sup>bis</sup>[^26]Erklärung, dass eine Änderung des Inhabers ohne Wirkung ist
+## Regel 21<sup>bis</sup>[^27]Erklärung, dass eine Änderung des Inhabers ohne Wirkung ist
 
 1) [*Erklärung und ihre Wirkungen*] Das Amt einer bestimmten Vertragspartei kann erklären, dass eine Änderung des ins internationale Register eingetragenen Inhabers in dieser Vertragspartei ohne Wirkung ist. Diese Erklärung hat zur Folge, dass die betreffende internationale Eintragung hinsichtlich dieser Vertragspartei weiterhin auf den Namen des Zedenten lautet.
 
@@ -465,7 +465,7 @@ Eintragung, gegebenenfalls mit einem Grossbuchstaben.
 
 1) [*Berichtigung*] Ist das Internationale Büro, das von Amts wegen oder auf Antrag des Inhabers tätig wird, der Auffassung, dass in Bezug auf eine internationale Eintragung ein Fehler im internationalen Register vorliegt, so ändert es das Register und unterrichtet den Inhaber entsprechend.
 
-2) [*Nichtanerkennung der Wirkungen der Berichtigung*] Das Amt jeder bestimmten Vertragspartei hat das Recht, das Internationale Büro in einer Erklärung davon in Kenntnis zu setzen, dass es die Wirkungen der Berichtigung nicht anerkennt. Die Regeln 18–19 finden sinngemäss Anwendung.[^27]
+2) [*Nichtanerkennung der Wirkungen der Berichtigung*] Das Amt jeder bestimmten Vertragspartei hat das Recht, das Internationale Büro in einer Erklärung davon in Kenntnis zu setzen, dass es die Wirkungen der Berichtigung nicht anerkennt. Die Regeln 18–19 finden sinngemäss Anwendung.[^28]
 
 # Kapitel 5 Verlängerungen
 
@@ -473,7 +473,7 @@ Eintragung, gegebenenfalls mit einem Grossbuchstaben.
 
 Sechs Monate vor Ablauf einer Schutzfrist von fünf Jahren übersendet das Internationale Büro dem Inhaber und gegebenenfalls dem Vertreter eine Mitteilung, in der das Datum des Ablaufs der internationalen Eintragung angegeben wird. Die Tatsache, dass diese Mitteilung nicht eingegangen ist, stellt keine Entschuldigung für die Nichteinhaltung einer Frist nach Regel 24 dar.
 
-## Regel 24[^28]Einzelheiten hinsichtlich der Verlängerung
+## Regel 24[^29]Einzelheiten hinsichtlich der Verlängerung
 
 1) [*Gebühren*]
 
@@ -507,7 +507,7 @@ Sechs Monate vor Ablauf einer Schutzfrist von fünf Jahren übersendet das Inter
 
 2) [*Bescheinigung*] Das Internationale Büro übersendet dem Inhaber eine Verlängerungsbescheinigung.
 
-# Kapitel 6[^29] Veröffentlichung
+# Kapitel 6[^30] Veröffentlichung
 
 ## Regel 26Veröffentlichung
 
@@ -528,7 +528,7 @@ Sechs Monate vor Ablauf einer Schutzfrist von fünf Jahren übersendet das Inter
 
 3) [*Publikationsweise des Bulletins*] Das Bulletin wird auf der Internetseite der Organisation veröffentlicht. Die Veröffentlichung jeder Ausgabe des Bulletins ersetzt die Versendung des Bulletins nach Artikel 10 Absatz 3 Buchstabe b, Artikel 16 Absatz 4 und Artikel 17 Absatz 5.
 
-# Kapitel 7[^30] Gebühren
+# Kapitel 7[^31] Gebühren
 
 ## Regel 27Höhe und Zahlung der Gebühren
 
@@ -572,7 +572,7 @@ Sechs Monate vor Ablauf einer Schutzfrist von fünf Jahren übersendet das Inter
 
 Jede in Bezug auf eine Vertragspartei an das Internationale Büro entrichtete Standard-Bestimmungsgebühr oder individuelle Bestimmungsgebühr wird dem Konto dieser Vertragspartei beim Internationalen Büro im Laufe des Monats gutgeschrieben, der auf den Monat folgt, in dem die Registrierung der internationalen Eintragung oder die Verlängerung vorgenommen wurde, für die diese Gebühr entrichtet wurde; im Falle des zweiten Teilbetrags der individuellen Bestimmungsgebühr erfolgt die Gutschrift unmittelbar nach Eingang beim Internationalen Büro.
 
-# Kapitel 9[^31] Verschiedenes
+# Kapitel 9[^32] Verschiedenes
 
 ## Regel 30 [Gelöscht]
 
@@ -655,14 +655,14 @@ Gebührenverzeichnis
 
 |  | Schweizer Franken |
 |---|---|
-| 1. Grundgebühr[^32]* |  |
+| 1. Grundgebühr[^33]* |  |
 | 1.1 Für ein Muster oder ein Modell | 397.– |
 | 1.2 Für jedes zusätzliche Muster oder Modell, das in derselben internationalen Anmeldung inbegriffen ist | 50.– |
 | 2. Veröffentlichungsgebühr<sup>*</sup> |  |
 | 2.1 Für jede zu veröffentlichende Abbildung | 17.– |
 | 2.2 Für jede Seite, zusätzlich zur ersten, auf welcher eine oder mehrere Abbildungen präsentiert werden (falls die Abbildungen auf Papier präsentiert werden) | 150.– |
 | 3. Zusätzliche Gebühr, falls die Beschreibung mehr als 100 Wörter enthält (pro Wort, das das hundertste übersteigt)<sup>*</sup> | 2.– |
-| 4. Standard-Bestimmungsgebühr[^33]** |  |
+| 4. Standard-Bestimmungsgebühr[^34]** |  |
 | 4.1 Wenn Stufe eins Anwendung findet: |  |
 | 4.1.1 Für ein Muster oder ein Modell | 42.– |
 | 4.1.2 Für jedes zusätzliche Muster oder Modell, das in derselben internationalen Anmeldung inbegriffen ist | 2.– |
@@ -672,12 +672,11 @@ Gebührenverzeichnis
 | 4.3 Wenn Stufe drei Anwendung findet: |  |
 | 4.3.1 Für ein Muster oder ein Modell | 90.– |
 | 4.3.2 Für jedes zusätzliche Muster oder Modell, das in derselben internationalen Anmeldung inbegriffen ist | 50.– |
-| 5. Individuelle Bestimmungsgebühr (der Betrag der individuellen Bestimmungsgebühr wird durch jede betroffene Vertragspartei festgelegt)[^34]* |  |
+| 5. Individuelle Bestimmungsgebühr (der Betrag der individuellen Bestimmungsgebühr wird durch jede betroffene Vertragspartei festgelegt)[^35]*** |  |
 
 # II. [Gelöscht]
 
-| 6. [*Gelöscht*] |  |
-|---|---|
+6. [*Gelöscht*]
 
 # III. Verlängerung einer internationalen Eintragung
 
@@ -690,13 +689,13 @@ Gebührenverzeichnis
 | 8.1 Für ein Muster oder ein Modell | 21.– |
 | 8.2 Für jedes zusätzliche Muster oder Modell, das in derselben internationalen Eintragung inbegriffen ist | 1.– |
 | 9. Individuelle Bestimmungsgebühr (der Betrag der individuellen Bestimmungsgebühr wird durch jede betroffene Vertragspartei festgelegt) |  |
-| 10. Zuschlagsgebühr (Schonfrist) | [^35]**** |
+| 10. Zuschlagsgebühr (Schonfrist) | [^36]**** |
 
 # IV. [Gelöscht]
 
-| 11. [*Gelöscht*] |  |
-|---|---|
-| 12. [*Gelöscht*] |  |
+11. [*Gelöscht*]
+
+12. [*Gelöscht*]
 
 # V. Verschiedene Eintragungen
 
@@ -731,8 +730,7 @@ Gebührenverzeichnis
 
 # VII. Vom Internationalen Büro erbrachte Dienstleistungen
 
-| 24. Das Internationale Büro ist berechtigt, für die nicht von diesem Gebührenverzeichnis erfassten Dienstleistungen eine Gebühr in einer von ihm selbst festgelegten Höhe zu erheben. |  |
-|---|---|
+24. Das Internationale Büro ist berechtigt, für die nicht von diesem Gebührenverzeichnis erfassten Dienstleistungen eine Gebühr in einer von ihm selbst festgelegten Höhe zu erheben.
 
 [^1]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 422).
 [^2]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
@@ -749,23 +747,24 @@ Gebührenverzeichnis
 [^13]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
 [^14]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
 [^15]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
-[^16]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
+[^16]: Berichtigung vom 23. Juli 2025 (AS 2025 479).
 [^17]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
 [^18]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
-[^19]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 8. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 910). Berichtigung vom 18. Nov. 2022 (AS 2022 689).
+[^19]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
 [^20]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 8. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 910). Berichtigung vom 18. Nov. 2022 (AS 2022 689).
-[^21]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
-[^22]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 30. Sept. 2008, in Kraft seit 1. Jan. 2009 (AS 2011 963).
-[^23]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 30. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2015 3715).
+[^21]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 8. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 910). Berichtigung vom 18. Nov. 2022 (AS 2022 689).
+[^22]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
+[^23]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 30. Sept. 2008, in Kraft seit 1. Jan. 2009 (AS 2011 963).
 [^24]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 30. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2015 3715).
-[^25]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
-[^26]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 5. Okt. 2011 (AS 2012 2557). Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
-[^27]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 30. Sept. 2008, in Kraft seit 1. Jan. 2009 (AS 2011 963).
-[^28]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
+[^25]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 30. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2015 3715).
+[^26]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
+[^27]: Eingefügt durch Beschluss der Versammlung des Haager Verbands vom 5. Okt. 2011 (AS 2012 2557). Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
+[^28]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 30. Sept. 2008, in Kraft seit 1. Jan. 2009 (AS 2011 963).
 [^29]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
 [^30]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
 [^31]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
-[^32]: * Bei internationalen Anmeldungen, die von Anmeldern eingereicht werden, deren diesbezügliche Berechtigung ausschliesslich auf einer Verbindung zu einem der am wenigsten entwickelten Länder nach der von den Vereinten Nationen aufgestellten Liste oder zu einer zwischenstaatlichen Organisation, deren Mitgliedstaaten mehrheitlich am wenigsten entwickelte Länder sind, beruht, ermässigen sich die für das Internationale Büro bestimmten Gebühren auf 10 % der vorgeschriebenen Beträge (gerundet auf die nächste ganze Zahl). Diese Ermässigung findet auch Anwendung auf eine internationale Anmeldung, die von einem Anmelder eingereicht wird, dessen diesbezügliche Berechtigung nicht ausschliesslich auf einer Verbindung zu einer solchen zwischenstaatlichen Organisation beruht, vorausgesetzt, dass jede sonstige diesbezügliche Berechtigung des Anmelders auf einer Verbindung zu einer Vertragspartei beruht, die eines der am wenigsten entwickelten Länder ist, oder die, wenn sie nicht eines der am wenigsten entwickelten Länder ist, ein Mitgliedstaat dieser zwischenstaatlichen Organisation ist. Handelt es sich um mehrere Anmelder, so muss jeder diese Kriterien erfüllen. Findet eine solche Gebührenermässigung Anwendung, so beträgt die Grundgebühr 40 Schweizer Franken (für ein Muster oder Modell) und 5 Schweizer Franken (für jedes weitere Muster oder Modell, das in derselben internationalen Anmeldung enthalten ist), die Veröffentlichungsgebühr 2 Schweizer Franken für jede Abbildung und 15 Schweizer Franken für jede Seite ab der zweiten Seite, auf der sich eine oder mehrere Abbildungen befinden, und die Zusatzgebühr 1 Schweizer Franken für jede Gruppe von 5 weiteren Wörtern, wenn die Beschreibung mehr als 100 Wörter umfasst.
-[^33]: ** Bei internationalen Anmeldungen, die von Anmeldern eingereicht werden, deren diesbezügliche Berechtigung ausschliesslich auf einer Verbindung zu einem der am wenigsten entwickelten Länder nach der von den Vereinten Nationen aufgestellten Liste oder zu einer zwischenstaatlichen Organisation, deren Mitgliedstaaten mehrheitlich am wenigsten entwickelte Länder sind, beruht, ermässigen sich die Standardgebühren auf 10 % der vorgeschriebenen Beträge (gerundet auf die nächste ganze Zahl). Diese Ermässigung findet auch Anwendung auf eine internationale Anmeldung, die von einem Anmelder eingereicht wird, dessen diesbezügliche Berechtigung nicht ausschliesslich auf einer Verbindung zu einer solchen zwischenstaatlichen Organisation beruht, vorausgesetzt, dass jede sonstige diesbezügliche Berechtigung des Anmelders auf einer Verbindung zu einer Vertragspartei beruht, die eines der am wenigsten entwickelten Länder ist, oder die, wenn sie nicht eines der am wenigsten entwickelten Länder ist, ein Mitgliedstaat dieser zwischenstaatlichen Organisation ist. Handelt es sich um mehrere Anmelder, so muss jeder diese Kriterien erfüllen. Findet eine solche Ermässigung Anwendung, so beträgt die Standard-Bestimmungsgebühr 4 Schweizer Franken (für ein Muster oder Modell) und 1 Schweizer Franken (für jedes weitere Muster oder Modell, das in derselben internationalen Anmeldung enthalten ist) bei Stufe eins, 6 Schweizer Franken (für ein Muster oder Modell) und 2 Schweizer Franken (für jedes weitere Muster oder Modell, das in derselben internationalen Anmeldung enthalten ist) bei Stufe zwei und 9 Schweizer Franken (für ein Muster oder Modell) und 5 Schweizer Franken (für jedes weitere Muster oder Modell, das in derselben internationalen Anmeldung enthalten ist) bei Stufe drei.
-[^34]: * [Anmerkung der WIPO]: Von der Versammlung des Haager Verbands beschlossene Empfehlung: «Vertragsparteien, die eine Erklärung nach Artikel 7 Absatz 2 abgeben oder abgegeben haben, sind aufgefordert, in dieser Erklärung oder einer neuen Erklärung darauf hinzuweisen, dass sich bei internationalen Anmeldungen, die von Anmeldern eingereicht werden, deren diesbezügliche Berechtigung ausschliesslich auf einer Verbindung zu einem der am wenigsten entwickelten Länder nach der von den Vereinten Nationen aufgestellten Liste oder zu einer zwischenstaatlichen Organisation, deren Mitgliedstaaten mehrheitlich am wenigsten entwickelte Länder sind, beruht, die für ihre Bestimmung zu zahlende individuelle Bestimmungsgebühr auf 10 % des normalerweise eingezogenen Betrags ermässigt (gegebenenfalls gerundet auf die nächste ganze Zahl). Des Weiteren sind diese Vertragsparteien aufgefordert, darauf hinzuweisen, dass die Ermässigung auch Anwendung findet auf eine internationale Anmeldung, die von einem Anmelder eingereicht wird, dessen diesbezügliche Berechtigung nicht ausschliesslich auf einer Verbindung zu einer solchen zwischenstaatlichen Organisation beruht, vorausgesetzt, dass jede sonstige diesbezügliche Berechtigung des Anmelders auf einer Verbindung zu einer Vertragspartei beruht, die eines der am wenigsten entwickelten Länder ist, oder die, wenn sie nicht eines der am wenigsten entwickelten Länder ist, ein Mitgliedstaat dieser zwischenstaatlichen Organisation ist.»
-[^35]: **** 50 % der Grundgebühr der Verlängerung.
+[^32]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
+[^33]: * Bei internationalen Anmeldungen, die von Anmeldern eingereicht werden, deren diesbezügliche Berechtigung ausschliesslich auf einer Verbindung zu einem der am wenigsten entwickelten Länder nach der von den Vereinten Nationen aufgestellten Liste oder zu einer zwischenstaatlichen Organisation, deren Mitgliedstaaten mehrheitlich am wenigsten entwickelte Länder sind, beruht, ermässigen sich die für das Internationale Büro bestimmten Gebühren auf 10 % der vorgeschriebenen Beträge (gerundet auf die nächste ganze Zahl). Diese Ermässigung findet auch Anwendung auf eine internationale Anmeldung, die von einem Anmelder eingereicht wird, dessen diesbezügliche Berechtigung nicht ausschliesslich auf einer Verbindung zu einer solchen zwischenstaatlichen Organisation beruht, vorausgesetzt, dass jede sonstige diesbezügliche Berechtigung des Anmelders auf einer Verbindung zu einer Vertragspartei beruht, die eines der am wenigsten entwickelten Länder ist, oder die, wenn sie nicht eines der am wenigsten entwickelten Länder ist, ein Mitgliedstaat dieser zwischenstaatlichen Organisation ist und für die internationale Anmeldung ausschliesslich das Abkommen in der Fassung von 1999 massgebend ist. Handelt es sich um mehrere Anmelder, so muss jeder diese Kriterien erfüllen. – Findet eine solche Gebührenermässigung Anwendung, so beträgt die Grundgebühr 40 Schweizer Franken (für ein Muster oder Modell) und 2 Schweizer Franken (für jedes weitere Muster oder Modell, das in derselben internationalen Anmeldung enthalten ist), die Veröffentlichungsgebühr 2 Schweizer Franken für jede Abbildung und 15 Schweizer Franken für jede Seite ab der zweiten Seite, auf der sich eine oder mehrere Abbildungen befinden, und die Zusatzgebühr 1 Schweizer Franken für jede Gruppe von 5 weiteren Wörtern, wenn die Beschreibung mehr als 100 Wörter umfasst.
+[^34]: ** Bei internationalen Anmeldungen, die von Anmeldern eingereicht werden, deren diesbezügliche Berechtigung ausschliesslich auf einer Verbindung zu einem der am wenigsten entwickelten Länder nach der von den Vereinten Nationen aufgestellten Liste oder zu einer zwischenstaatlichen Organisation, deren Mitgliedstaaten mehrheitlich am wenigsten entwickelte Länder sind, beruht, ermässigen sich die Standardgebühren auf 10 % der vorgeschriebenen Beträge (gerundet auf die nächste ganze Zahl). Diese Ermässigung findet auch Anwendung auf eine internationale Anmeldung, die von einem Anmelder eingereicht wird, dessen diesbezügliche Berechtigung nicht ausschliesslich auf einer Verbindung zu einer solchen zwischenstaatlichen Organisation beruht, vorausgesetzt, dass jede sonstige diesbezügliche Berechtigung des Anmelders auf einer Verbindung zu einer Vertragspartei beruht, die eines der am wenigsten entwickelten Länder ist, oder die, wenn sie nicht eines der am wenigsten entwickelten Länder ist, ein Mitgliedstaat dieser zwischenstaatlichen Organisation ist. Handelt es sich um mehrere Anmelder, so muss jeder diese Kriterien erfüllen. Findet eine solche Ermässigung Anwendung, so beträgt die Standard-Bestimmungsgebühr 4 Schweizer Franken (für ein Muster oder Modell) und 1 Schweizer Franken (für jedes weitere Muster oder Modell, das in derselben internationalen Anmeldung enthalten ist) bei Stufe eins, 6 Schweizer Franken (für ein Muster oder Modell) und 2 Schweizer Franken (für jedes weitere Muster oder Modell, das in derselben internationalen Anmeldung enthalten ist) bei Stufe zwei und 9 Schweizer Franken (für ein Muster oder Modell) und 5 Schweizer Franken (für jedes weitere Muster oder Modell, das in derselben internationalen Anmeldung enthalten ist) bei Stufe drei.
+[^35]: *** [Anmerkung der WIPO]: Von der Versammlung des Haager Verbands beschlossene Empfehlung: «Vertragsparteien, die eine Erklärung nach Artikel 7 Absatz 2 abgeben oder abgegeben haben, sind aufgefordert, in dieser Erklärung oder einer neuen Erklärung darauf hinzuweisen, dass sich bei internationalen Anmeldungen, die von Anmeldern eingereicht werden, deren diesbezügliche Berechtigung ausschliesslich auf einer Verbindung zu einem der am wenigsten entwickelten Länder nach der von den Vereinten Nationen aufgestellten Liste oder zu einer zwischenstaatlichen Organisation, deren Mitgliedstaaten mehrheitlich am wenigsten entwickelte Länder sind, beruht, die für ihre Bestimmung zu zahlende individuelle Bestimmungsgebühr auf 10 % des normalerweise eingezogenen Betrags ermässigt (gegebenenfalls gerundet auf die nächste ganze Zahl). Des Weiteren sind diese Vertragsparteien aufgefordert, darauf hinzuweisen, dass die Ermässigung auch Anwendung findet auf eine internationale Anmeldung, die von einem Anmelder eingereicht wird, dessen diesbezügliche Berechtigung nicht ausschliesslich auf einer Verbindung zu einer solchen zwischenstaatlichen Organisation beruht, vorausgesetzt, dass jede sonstige diesbezügliche Berechtigung des Anmelders auf einer Verbindung zu einer Vertragspartei beruht, die eines der am wenigsten entwickelten Länder ist, oder die, wenn sie nicht eines der am wenigsten entwickelten Länder ist, ein Mitgliedstaat dieser zwischenstaatlichen Organisation ist.»
+[^36]: **** 50 % der Grundgebühr der Verlängerung.

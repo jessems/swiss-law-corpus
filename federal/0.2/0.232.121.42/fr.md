@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.232.121.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/236"
-title: "Règlement d'exécution commun du 30 septembre 2003 à l'Acte de 1999 et l'Acte de 1960 de l'Arrangement de La Haye (avec barème)"
+title: "Règlement d'exécution du 30 septembre 2003 de l’Acte de Genève (1999) de l’Arrangement de La Haye concernant l’enregistrement international des dessins et modèles industriels (avec barème)"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-236-20250101-fr-xml-4.xml"
+version: "2025-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20250723/fr/xml/fedlex-data-admin-ch-eli-cc-2006-236-20250723-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Règlement d’exécution <br>de l’Acte de Genève (1999)<br>de l’Arrangemen
 
 Adopté par l’Assemblée de l’Union de La Haye le 30 septembre 2003<br>Entré en vigueur le 1<sup>er</sup> avril 2004
 
-(État le 1<sup>er</sup> janvier 2025)
+(État le 23 juillet 2025)
 
 # Chapitre 1 Dispositions générales
 
@@ -247,7 +247,7 @@ Les communications adressées au Bureau international doivent être effectuées 
 
 1) [*Inscription du dessin ou modèle industriel au registre international*] Lorsque le Bureau international considère que la demande internationale remplit les conditions requises, il inscrit le dessin ou modèle industriel au registre international et adresse un certificat au titulaire.
 
-2) [*Contenu de l’enregistrement*] L’enregistrement international contient
+2) [*Contenu de l’enregistrement*] L’enregistrement international contient:
 
 - i) toutes les données figurant dans la demande internationale, à l’exception de toute revendication de priorité selon la règle 7.5) c) lorsque la date du dépôt antérieur précède de plus de six mois la date de dépôt de la demande internationale;
 - ii) toute reproduction du dessin ou modèle industriel;
@@ -668,7 +668,7 @@ Barème des taxes
 | 4.3 Lorsque le niveau trois s’applique: |  |
 | 4.3.1 Pour un dessin ou modèle | 90.– |
 | 4.3.2 Pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale | 50.– |
-| 5. Taxe de désignation individuelle (le montant de la taxe de désignation individuelle est fixé par chaque Partie contractante concernée)[^33]* |  |
+| 5. Taxe de désignation individuelle (le montant de la taxe de désignation individuelle est fixé par chaque Partie contractante concernée)<sup>[^33]***</sup> |  |
 
 # II. [Supprimé]
 
@@ -726,7 +726,7 @@ Barème des taxes
 
 # VII. Services fournis par le Bureau international
 
-- 24. Le Bureau international est autorisé à percevoir une taxe, dont il fixe lui-même le montant, pour les services qui ne sont pas couverts par le présent barème des taxes.
+24. Le Bureau international est autorisé à percevoir une taxe, dont il fixe lui-même le montant, pour les services qui ne sont pas couverts par le présent barème des taxes.
 
 [^1]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 17 juil. 2024, en vigueur depuis le 1er janv. 2025 (RO 2025 422).
 [^2]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 17 juil. 2024, en vigueur depuis le 1er janv. 2025 (RO 2025 20).
@@ -758,7 +758,7 @@ Barème des taxes
 [^28]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 17 juil. 2024, en vigueur depuis le 1er janv. 2025 (RO 2025 20).
 [^29]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 17 juil. 2024, en vigueur depuis le 1er janv. 2025 (RO 2025 20).
 [^30]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 17 juil. 2024, en vigueur depuis le 1er janv. 2025 (RO 2025 20).
-[^31]: * Pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés (PMA), conformément à la liste établie par l’Organisation des Nations Unies, ou à une organisation intergouvernementale dont la majorité des États membres sont des PMA, les taxes à l’intention du Bureau international sont ramenées à 10 % du montant prescrit (arrondi au nombre entier le plus proche). Cette réduction s’applique également à l’égard d’une demande internationale déposée par un déposant dont le droit à cet égard ne découle pas exclusivement d’un rattachement à une telle organisation intergouvernementale, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des PMA ou, à défaut, qui est un État membre de cette organisation intergouvernementale. En cas de pluralité de déposants, chacun d’entre eux doit remplir ces critères. Lorsque cette réduction de taxe s’applique, la taxe de base s’établit à 40 francs suisses (pour un dessin ou modèle) et à 5 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale), la taxe de publication s’établit à 2 francs suisses pour chaque reproduction et à 15 francs suisses pour chaque page, en sus de la première, sur laquelle sont présentées une ou plusieurs reproductions, et la taxe supplémentaire lorsque la description excède 100 mots s’établit à 1 franc suisse par groupe de cinq mots au-delà du 100e.
+[^31]: * Pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés (PMA), conformément à la liste établie par l’Organisation des Nations Unies, ou à une organisation intergouvernementale dont la majorité des États membres sont des PMA, les taxes à l’intention du Bureau international sont ramenées à 10 % du montant prescrit (arrondi au nombre entier le plus proche). Cette réduction s’applique également à l’égard d’une demande internationale déposée par un déposant dont le droit à cet égard ne découle pas exclusivement d’un rattachement à une telle organisation intergouvernementale, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des PMA ou, à défaut, qui est un État membre de cette organisation intergouvernementale et que, dans ce cas, la demande internationale soit régie exclusivement par l’Acte de 1999. En cas de pluralité de déposants, chacun d’entre eux doit satisfaire à ces critères. – Lorsque cette réduction de taxe s’applique, la taxe de base s’établit à 40 francs suisses (pour un dessin ou modèle) et à 2 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale), la taxe de publication s’établit à 2 francs suisses pour chaque reproduction et à 15 francs suisses pour chaque page, en sus de la première, sur laquelle sont présentées une ou plusieurs reproductions, et la taxe supplémentaire lorsque la description excède 100 mots s’établit à 1 franc suisse par groupe de cinq mots au‑delà du 100e.
 [^32]: ** Pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés (PMA), conformément à la liste établie par l’Organisation des Nations Unies, ou à une organisation intergouvernementale dont la majorité des États membres sont des PMA, les taxes standard sont ramenées à 10 % du montant prescrit (arrondi au nombre entier le plus proche). Cette réduction s’applique également à l’égard d’une demande internationale déposée par un déposant dont le droit à cet égard ne découle pas exclusivement d’un rattachement à une telle organisation intergouvernementale, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des PMA ou, à défaut, qui est un État membre de cette organisation intergouvernementale. En cas de pluralité de déposants, chacun d’entre eux doit satisfaire à ces critères. Lorsque cette réduction de taxe s’applique, la taxe de désignation standard s’établit à 4 francs suisses (pour un dessin ou modèle) et à 1 franc suisse (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale) pour le niveau un, à 6 francs suisses (pour un dessin ou modèle) et à 2 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale) pour le niveau deux et à 9 francs suisses (pour un dessin ou modèle) et à 5 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale) pour le niveau trois.
-[^33]: * [Note de l’OMPI]: Recommandation adoptée par l’Assemblée de l’Union de La Haye: «Les parties contractantes qui font, ou qui ont fait, la déclaration prévue à l’art. 7.2) sont encouragées à indiquer, dans cette déclaration ou dans une nouvelle déclaration, que, pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés, conformément à la liste établie par l’Organisation des Nations Unies, la taxe individuelle à payer pour leur désignation est ramenée à 10 % du montant normalement perçu (arrondi au nombre entier le plus proche). Ces parties contractantes sont en outre encouragées à indiquer que la réduction s’applique, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des pays les moins avancés ou, à défaut, qui est un État membre de cette organisation intergouvernementale».
+[^33]: *** [Note de l’OMPI]: Recommandation adoptée par l’Assemblée de l’Union de La Haye: «Les parties contractantes qui font, ou qui ont fait, la déclaration prévue à l’art. 7.2) sont encouragées à indiquer, dans cette déclaration ou dans une nouvelle déclaration, que, pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés, conformément à la liste établie par l’Organisation des Nations Unies, ou à une organisation intergouvernementale dont la majorité des États membres sont des pays de la catégorie des pays les moins avancés, la taxe individuelle à payer pour leur désignation est ramenée à 10 % du montant normalement perçu (arrondi, le cas échéant, au nombre entier le plus proche). Ces parties contractantes sont en outre encouragées à indiquer que la réduction s’applique également à l’égard d’une demande internationale déposée par un déposant dont le droit à cet égard ne découle pas exclusivement d’un rattachement à une telle organisation intergouvernementale, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des pays les moins avancés ou, à défaut, qui est un État membre de cette organisation intergouvernementale».
 [^34]: **** 50 % de la taxe de base de renouvellement.
