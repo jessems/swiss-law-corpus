@@ -4,8 +4,8 @@ sr: "0.730.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816"
 title: "Protocole du 17 décembre 1994 de la Charte de l'énergie sur l'efficacité énergétique et les aspects environnementaux connexes"
 lang: "fr"
-version: "2024-04-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816/20240411/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2816_2816_2816-20240411-fr-xml-2.xml"
+version: "2025-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816/20250724/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2816_2816_2816-20250724-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole<br>de la Charte de l’énergie sur l’efficacité énergétique<br>e
 
 Conclu à Lisbonne le 17 décembre 1994<br>Approuvé par l’Assemblée fédérale le 14 décembre 1995[^1]<br>Instrument de ratification déposé par la Suisse le 19 septembre 1996<br>Entré en vigueur pour la Suisse le 16 avril 1998
 
-(État le 11 avril 2024)
+(État le 24 juillet 2025)
 
 **Préambule**
 
@@ -331,7 +331,7 @@ Financement:
 - – co-entreprises;
 - – cofinancement.
 
-Champ d’application le 11 avril 2024
+Champ d’application le 24 juillet 2025
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -344,10 +344,7 @@ Champ d’application le 11 avril 2024
 | Bosnie et Herzégovine | 17 mai | 2001 | 16 août | 2001 |
 | Bulgarie | 15 novembre | 1996 | 16 avril | 1998 |
 | Chypre | 15 avril | 1998 | 15 mai | 1998 |
-| Communauté européenne<br> de l’énergie atomique (Euratom) | 16 décembre | 1997 | 16 avril | 1998 |
 | Croatie | 15 septembre | 1998 | 15 octobre | 1998 |
-| Danemark | 16 décembre | 1997 | 16 avril | 1998 |
-| Espagne | 16 décembre | 1997 | 16 avril | 1998 |
 | Estonie | 4 mai | 1998 | 3 juin | 1998 |
 | Finlande | 16 décembre | 1997 | 16 avril | 1998 |
 | Géorgie | 27 avril | 2004 | 27 mai | 2004 |
@@ -367,12 +364,8 @@ Champ d’application le 11 avril 2024
 | Mongolie | 19 novembre | 1999 A | 19 mars | 2000 |
 | Monténégro | 10 novembre | 2015 A | 10 décembre | 2015 |
 | Ouzbékistan | 12 mars | 1996 | 16 avril | 1998 |
-| Pays-Bas | 16 décembre | 1997 | 16 avril | 1998 |
 | République tchèque | 28 mai | 1996 | 16 avril | 1998 |
 | Roumanie | 12 août | 1997 | 16 avril | 1998 |
-| Royaume-Uni | 16 décembre | 1997 | 16 avril | 1998 |
-| Île de Man | 16 décembre | 1997 | 16 avril | 1998 |
-| Jersey | 16 décembre | 1997 | 16 avril | 1998 |
 | Slovaquie | 16 octobre | 1995 | 16 avril | 1998 |
 | Suède | 16 décembre | 1997 | 16 avril | 1998 |
 | Suisse | 19 septembre | 1996 | 16 avril | 1998 |
@@ -380,7 +373,6 @@ Champ d’application le 11 avril 2024
 | Turkménistan | 17 juillet | 1997 | 16 avril | 1998 |
 | Turquie | 5 avril | 2001 | 4 juillet | 2001 |
 | Ukraine | 29 octobre | 1998 | 27 janvier | 1999 |
-| Union européenne (UE) | 16 décembre | 1997 | 16 avril | 1998 |
 
 [^1]: RO 1998 2815
 [^2]: RS 0.730.0

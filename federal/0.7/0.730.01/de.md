@@ -4,8 +4,8 @@ sr: "0.730.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816"
 title: "Energiechartaprotokoll vom 17. Dezember 1994 über Energieeffizienz und damit verbundene Umweltaspekte"
 lang: "de"
-version: "2024-04-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816/20240411/de/xml/fedlex-data-admin-ch-eli-cc-1998-2816_2816_2816-20240411-de-xml-2.xml"
+version: "2025-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816/20250724/de/xml/fedlex-data-admin-ch-eli-cc-1998-2816_2816_2816-20250724-de-xml.xml"
 format: "akn"
 ---
 
@@ -17,9 +17,9 @@ AS **1998** 2816
 
 Energiechartaprotokoll <br>über Energieeffizienz und damit verbundene <br>Umweltaspekte
 
-Abgeschlossen in Lissabon am 17. Dezember 1994<br>Von der Bundesversammlung genehmigt am 14. Dezember 1995[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 19. September 1996<br>In Kraft getreten für die Schweiz am 16. April 1998
+Abgeschlossen in Lissabon am 17. Dezember 1994 <br>Von der Bundesversammlung genehmigt am 14. Dezember 1995[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 19. September 1996 <br>In Kraft getreten für die Schweiz am 16. April 1998
 
-(Stand am 11. April 2024)
+(Stand am 24. Juli 2025)
 
 **Präambel**
 
@@ -51,15 +51,17 @@ sind wie folgt übereingekommen:
 
 <sup>(1)</sup> Dieses Protokoll legt Grundsätze für die Politik zur Förderung der Energieeffizienz als wesentliche Energiequelle und zur hieraus folgenden Verringerung schädlicher Umwelteinflüsse von Energiesystemen fest. Des Weiteren dient es als Orientierung für die Entwicklung von Energieeffizienzprogrammen, nennt Bereiche der Zusammenarbeit und schafft einen Rahmen für die Entwicklung gemeinsamer und koordinierter Massnahmen. Diese Massnahmen können die Erkundung, Aufsuchung, Produktion, Umwandlung, Lagerung, Beförderung, Verteilung und den Verbrauch von Energie in allen Wirtschaftszweigen einschliessen.
 
-<sup>(2)</sup> Die Ziele dieses Protokolls sind
+<sup>(2)</sup>
+
+Die Ziele dieses Protokolls sind:
 
 - a) die Förderung der Effizienzpolitik im Einklang mit nachhaltiger Entwicklung;
-- b) die Schaffung von Rahmenbedingungen, die Produzenten und Verbraucher dazu bewegen, Energie so sparsam, effizient und umweltfreundlich wie möglich zu nutzen, insbesondere durch die Schaffung effizienter Energiemärkte und eine umfassendere Einbeziehung von Umweltkosten und -nutzen, und
+- b) die Schaffung von Rahmenbedingungen, die Produzenten und Verbraucher dazu bewegen, Energie so sparsam, effizient und umweltfreundlich wie möglich zu nutzen, insbesondere durch die Schaffung effizienter Energiemärkte und eine umfassendere Einbeziehung von Umweltkosten und -nutzen; und
 - c) die Förderung der Zusammenarbeit auf dem Gebiet der Energieeffizienz.
 
 ###### Art. 2 Begriffsbestimmungen
 
-Im Sinne dieses Protokolls
+Im Sinne dieses Protokolls:
 
 - 1. bedeutet «Charta» die im Abschlussdokument der Haager Konferenz über die Europäische Energiecharta angenommene Europäische Energiecharta, das am 17. Dezember 1991 in Den Haag unterzeichnet wurde; die Unterzeichnung des Abschlussdokuments gilt als Unterzeichnung der Charta;
 - 2. bedeutet «Vertragspartei» einen Staat oder eine Organisation der regionalen Wirtschaftsintegration, die zugestimmt haben, durch dieses Protokoll gebunden zu sein und für die das Protokoll in Kraft ist;
@@ -85,7 +87,7 @@ Die Vertragsparteien erarbeiten Energieeffizienzpolitiken und angemessene rechtl
 - b) den Abbau von Hemmnissen, die der effizienten Nutzung von Energie entgegenstehen, um auf diese Weise Investitionen anzuregen;
 - c) Mechanismen zur Finanzierung von Energieeffizienzinitiativen;
 - d) Bildung und Bewusstseinsbildung;
-- e) Verbreitung und Transfer von Technologien und
+- e) Verbreitung und Transfer von Technologien; und
 - f) Transparenz gesetzlicher und verwaltungsrechtlicher Rahmenbedingungen.
 
 <sup>(3)</sup> Die Vertragsparteien sind bestrebt, im gesamten Energiekreislauf den vollen Nutzen der Energieeffizienz zu erreichen. Zu diesem Zweck werden sie nach bestem Vermögen kostengünstige und wirtschaftlich effiziente Energieeffizienzpolitiken und gemeinsame und koordinierte Massnahmen ausarbeiten und umsetzen, wobei sie Umweltaspekten gebührend Rechnung tragen.
@@ -169,7 +171,7 @@ Die Zusammenarbeit zwischen den Vertragsparteien kann in jeder geeigneten Form e
 
 Für Beschlüsse ist Einstimmigkeit der auf der Sitzung der Chartakonferenz anwesenden und abstimmenden Vertragsparteien in folgenden Angelegenheiten erforderlich:
 
-- a) Annahme von Änderungen dieses Protokolls und
+- a) Annahme von Änderungen dieses Protokolls; und
 - b) Genehmigung von Beitritten zu diesem Protokoll nach Artikel 16.
 
 Die Vertragsparteien bemühen sich nach Kräften um eine Einigung durch Konsens in allen sonstigen Angelegenheiten, über die sie im Rahmen dieses Protokolls beschliessen müssen. Kann eine Einigung durch Konsens nicht erzielt werden, so werden Beschlüsse, die nicht den Haushalt betreffen, mit Dreiviertelmehrheit der auf der entsprechenden Sitzung der Chartakonferenz anwesenden und abstimmenden Vertragsparteien gefasst.
@@ -329,7 +331,7 @@ Finanzierung:
 - – Gemeinschaftsunternehmen (Joint-Ventures);
 - – Mitfinanzierung.
 
-Geltungsbereich am 11. April 2024
+Geltungsbereich am 24. Juli 2025
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -340,9 +342,6 @@ Geltungsbereich am 11. April 2024
 | Belgien | 8. Mai | 1998 | 7. Juni | 1998 |
 | Bosnien und Herzegowina | 17. Mai | 2001 | 16. August | 2001 |
 | Bulgarien | 15. November | 1996 | 16. April | 1998 |
-| Dänemark | 16. Dezember | 1997 | 16. April | 1998 |
-| Europäische <br>Atomgemeinschaft (Euratom) | 16. Dezember | 1997 | 16. April | 1998 |
-| Europäische Union (EU) | 16. Dezember | 1997 | 16. April | 1998 |
 | Estland | 4. Mai | 1998 | 3. Juni | 1998 |
 | Finnland | 16. Dezember | 1997 | 16. April | 1998 |
 | Georgien | 27. April | 2004 | 27. Mai | 2004 |
@@ -360,14 +359,12 @@ Geltungsbereich am 11. April 2024
 | Moldau | 22. Juni | 1996 | 16. April | 1998 |
 | Mongolei | 19. November | 1999 B | 19. März | 2000 |
 | Montenegro | 10. November | 2015 B | 10. Dezember | 2015 |
-| Niederlande | 16. Dezember | 1997 | 16. April | 1998 |
 | Nordmazedonien | 1. September | 1998 B | 1. Oktober | 1998 |
 | Österreich | 16. Dezember | 1997 | 16. April | 1998 |
 | Rumänien | 12. August | 1997 | 16. April | 1998 |
 | Schweden | 16. Dezember | 1997 | 16. April | 1998 |
 | Schweiz | 19. September | 1996 | 16. April | 1998 |
 | Slowakei | 16. Oktober | 1995 | 16. April | 1998 |
-| Spanien | 16. Dezember | 1997 | 16. April | 1998 |
 | Tadschikistan | 25. Juni | 1997 | 16. April | 1998 |
 | Tschechische Republik | 28. Mai | 1996 | 16. April | 1998 |
 | Türkei | 5. April | 2001 | 4. Juli | 2001 |
@@ -375,9 +372,6 @@ Geltungsbereich am 11. April 2024
 | Ukraine | 29. Oktober | 1998 | 27. Januar | 1999 |
 | Ungarn | 8. April | 1998 | 7. Juli | 1998 |
 | Usbekistan | 12. März | 1996 | 16. April | 1998 |
-| Vereinigtes Königreich | 16. Dezember | 1997 | 16. April | 1998 |
-| [tab]Insel Man | 16. Dezember | 1997 | 16. April | 1998 |
-| [tab]Jersey | 16. Dezember | 1997 | 16. April | 1998 |
 | Zypern | 15. April | 1998 | 15. Mai | 1998 |
 
 [^1]: AS 1998 2815
