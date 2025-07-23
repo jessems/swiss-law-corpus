@@ -4,14 +4,14 @@ sr: "0.730.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734"
 title: "Trattato del 17 dicembre 1994 sulla Carta dell'energia (con allegati, decisioni e atto finale)"
 lang: "it"
-version: "2024-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20241203/it/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20241203-it-xml.xml"
+version: "2025-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20250724/it/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20250724-it-xml-7.xml"
 format: "akn"
 ---
 
 0.730.0
 
-<sup></sup>
+<sup></sup>RU **1998** 2734; FF **1995** III 833
 
 Testo originale
 
@@ -19,9 +19,9 @@ Trattato sulla Carta dell’energia
 
 Concluso a Lisbona il 17 dicembre 1994<br>Approvato dall’Assemblea federale il 14 dicembre 1995[^1]<br>Ratificato dalla Svizzera con strumento depositato il 19 settembre 1996<br>Entrato in vigore per la Svizzera il 16 aprile 1998
 
-(Stato 3 dicembre 2024)
+(Stato 24 luglio 2025)
 
-Preambolo,
+*Preambolo,*
 
 Le Parti contraenti del presente Trattato,
 
@@ -67,7 +67,7 @@ Si applicano, nel presente Trattato, le seguenti definizioni:
 - 2) «Parte contraente»: uno Stato o un’organizzazione regionale di integrazione economica che hanno accettato di essere vincolati dal presente Trattato e per cui il Trattato è in vigore.
 - 3) «Organizzazione regionale di integrazione economica»: un’organizzazione costituita da Stati cui essi hanno trasferito competenze su determinate materie, alcune delle quali sono disciplinate dal presente Trattato, compresa la facoltà di adottare decisioni per essi vincolanti relativamente a dette materie.
 - 4)[^9] «Materiali e prodotti energetici», sulla base del sistema armonizzato dell’Organizzazione mondiale delle dogane e della nomenclatura combinata delle Comunità europee, le voci che figurano negli allegati EM I o EM II.
-- [tab] 4<sup>bis</sup>)[^10] «Attrezzature del settore energetico», sulla base del sistema armonizzato dell’Organizzazione mondiale delle dogane e della nomenclatura combinata delle Comunità europee, le voci che figurano negli allegati EQ I o EQ II.
+- 4<sup>bis</sup>)[^10] «Attrezzature del settore energetico», sulla base del sistema armonizzato dell’Organizzazione mondiale delle dogane e della nomenclatura combinata delle Comunità europee, le voci che figurano negli allegati EQ I o EQ II.
 - 5) «Attività economica nel settore dell’energia»: un’attività economica riguardante le attività di esplorazione, estrazione, raffinazione, produzione, immagazzinamento, trasporto terrestre, trasmissione, distribuzione, commercio, marketing o vendita di materiali e prodotti energetici, tranne quelli di cui all’allegato Nl o riguardanti la distribuzione del calore ad una pluralità di immobili.
 - 6)
   «Investimento»: ogni tipo di attività, detenuta o controllata, direttamente o indirettamente da un investitore e comprendente:
@@ -894,43 +894,81 @@ Fatto a Lisbona il giorno diciassette del mese di dicembre dell’anno millenove
 
 Indice degli allegati
 
-1. Allegato EM IMateriali e prodotti energetici
+1. Allegato EM I
 
-2. Allegato EM IIMateriali e prodotti energetici
+Materiali e prodotti energetici
 
-3. Allegato EQ IElenco delle attrezzature del settore energetico
+2. Allegato EM II
 
-4. Allegato EQ IIElenco delle attrezzature del settore energetico
+Materiali e prodotti energetici
 
-5. Allegato NIMateriali e prodotti energetici non ricompresi nella definizione di «attività economica nel settore dell’energia»
+3. Allegato EQ I
 
-6. Allegato TRMNotifica e soppressione (TRIM)
+Elenco delle attrezzature del settore energetico
 
-7. Allegato NElenco delle Parti contraenti che chiedono almeno 3 aree distinte interessate ad un transito
+4. Allegato EQ II
 
-8. Allegato VCElenco delle Parti contraenti che hanno assunto impegni volontari vincolanti con riferimento all’articolo 10, paragrafo 3
+Elenco delle attrezzature del settore energetico
 
-9. Allegato IDElenco delle Parti contraenti che non consentono ad un investitore di sottoporre la stessa controversia all’arbitrato internazionale in una fase successiva, ai sensi dell’articolo 26
+5. Allegato NI
 
-10. Allegato IAElenco delle Parti contraenti che non consentono ad un investitore o parte contraente di sottoporre ad arbitrato internazionale una controversia riguardante l’ultima frase dell’articolo 10, paragrafo 1
+Materiali e prodotti energetici non ricompresi nella definizione di «attività economica nel settore dell’energia»
 
-11. Allegato PProcedura speciale per le controversie a livello territoriale
+6. Allegato TRM
 
-12. Allegato WEccezioni e norme che disciplinano l’applicazione delle disposizioni dell’accordo OMC
+Notifica e soppressione (TRIM)
 
-13. Allegato TFUDisposizioni riguardanti gli accordi commerciali tra Stati che erano parti costituenti dell’ex Unione delle Repubbliche socialiste sovietiche
+7. Allegato N
 
-14. Allegato BRElenco delle parti contraenti che non possono aumentare i dazi doganali o gli altri oneri oltre il livello risultante dai loro impegni o da disposizioni loro applicabili ai sensi dell’accordo OMC
+Elenco delle Parti contraenti che chiedono almeno 3 aree distinte interessate ad un transito
 
-15. Allegato BRQElenco delle parti contraenti che non possono aumentare i dazi doganali o gli altri oneri oltre il livello risultante dai loro impegni o da disposizioni loro applicabili ai sensi dell’accordo OMC
+8. Allegato VC
 
-16. Allegato DDisposizioni transitorie per la risoluzione di controversie commerciali
+Elenco delle Parti contraenti che hanno assunto impegni volontari vincolanti con riferimento all’articolo 10, paragrafo 3
 
-17. Allegato BFormula per la ripartizione dei costi della carta
+9. Allegato ID
 
-18. Allegato PAElenco dei firmatari che non accettano l’obbligo di applicazione provvisoria dell’articolo 45, paragrafo 3, lettera b)
+Elenco delle Parti contraenti che non consentono ad un investitore di sottoporre la stessa controversia all’arbitrato internazionale in una fase successiva, ai sensi dell’articolo 26
 
-19. Allegato TMisure transitorie delle Parti contraenti
+10. Allegato IA
+
+Elenco delle Parti contraenti che non consentono ad un investitore o parte contraente di sottoporre ad arbitrato internazionale una controversia riguardante l’ultima frase dell’articolo 10, paragrafo 1
+
+11. Allegato P
+
+Procedura speciale per le controversie a livello territoriale
+
+12. Allegato W
+
+Eccezioni e norme che disciplinano l’applicazione delle disposizioni dell’accordo OMC
+
+13. Allegato TFU
+
+Disposizioni riguardanti gli accordi commerciali tra Stati che erano parti costituenti dell’ex Unione delle Repubbliche socialiste sovietiche
+
+14. Allegato BR
+
+Elenco delle parti contraenti che non possono aumentare i dazi doganali o gli altri oneri oltre il livello risultante dai loro impegni o da disposizioni loro applicabili ai sensi dell’accordo OMC
+
+15. Allegato BRQ
+
+Elenco delle parti contraenti che non possono aumentare i dazi doganali o gli altri oneri oltre il livello risultante dai loro impegni o da disposizioni loro applicabili ai sensi dell’accordo OMC
+
+16. Allegato D
+
+Disposizioni transitorie per la risoluzione di controversie commerciali
+
+17. Allegato B
+
+Formula per la ripartizione dei costi della carta
+
+18. Allegato PA
+
+Elenco dei firmatari che non accettano l’obbligo di applicazione provvisoria dell’articolo 45, paragrafo 3, lettera b)
+
+19. Allegato T
+
+Misure transitorie delle Parti contraenti
 
 1. Allegato
 
@@ -1381,7 +1419,7 @@ IA
 
 # Procedura speciale per le controversie a livello territoriale
 
-(ai sensi dell’articolo 27, paragrafo 3, punto i))
+(ai sensi dell’articolo 27, paragrafo 3, punto i)
 
 ## Parte I
 
@@ -2096,7 +2134,7 @@ Fatto a Lisbona il diciassettesimo giorno del mese di dicembre dell’anno mille
 
 Le decisioni adottate in relazione all’adozione della presente modifica costituiscono parte integrante del trattato sulla Carta dell’energia.
 
-Campo d’applicazione l’11 aprile 2024
+Campo d’applicazione il 24 luglio 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -2110,9 +2148,7 @@ Campo d’applicazione l’11 aprile 2024
 | Bulgaria | 15 novembre | 1996 | 16 aprile | 1998 |
 | Ceca, Repubblica | 17 giugno | 1996 | 16 aprile | 1998 |
 | Cipro | 16 gennaio | 1998 | 16 aprile | 1998 |
-| Comunità Europea dell’Energia<br> Atomica (Euratom) | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Croazia | 9 dicembre | 1997 | 16 aprile | 1998 |
-| Danimarca | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Estonia | 4 maggio | 1998 | 2 agosto | 1998 |
 | Finlandia | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Georgia | 12 luglio | 1995 | 16 aprile | 1998 |
@@ -2131,13 +2167,8 @@ Campo d’applicazione l’11 aprile 2024
 | Moldova | 22 giugno | 1996 | 16 aprile | 1998 |
 | Mongolia | 19 novembre | 1999 A | 17 febbraio | 2000 |
 | Montenegro | 8 settembre | 2015 A | 7 dicembre | 2015 |
-| Paesi Bassi | 16 dicembre | 1997 | 16 aprile | 1998 |
-| Regno Unito | 16 dicembre | 1997 | 16 aprile | 1998 |
-| Isola di Man | 16 dicembre | 1997 | 16 aprile | 1998 |
-| Jersey | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Romania | 12 agosto | 1997 | 16 aprile | 1998 |
 | Slovacchia | 16 ottobre | 1995 | 16 aprile | 1998 |
-| Spagna | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Svezia | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Svizzera | 19 settembre | 1996 | 16 aprile | 1998 |
 | Tagikistan | 25 giugno | 1997 | 16 aprile | 1998 |
@@ -2145,11 +2176,10 @@ Campo d’applicazione l’11 aprile 2024
 | Turkmenistan | 17 luglio | 1997 | 16 aprile | 1998 |
 | Ucraina | 29 ottobre | 1998 | 27 gennaio | 1999 |
 | Ungheria | 8 aprile | 1998 | 7 luglio | 1998 |
-| Unione europea (UE) | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Uzbekistan | 12 marzo | 1996 | 16 aprile | 1998 |
 | Yemen | 31 ottobre | 2018 A | 29 gennaio | 2019 |
 
-[^1]: RU 1998 2734 RU 1998 2733
+[^1]: RU 1998 2733
 [^2]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^3]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^4]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
