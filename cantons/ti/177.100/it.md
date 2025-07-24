@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "177.100"
 title: "Legge sull’organizzazione giudiziaria"
 lang: "it"
-version: "2024-12-20"
-source: "https://www.lexfind.ch/tolv/248189/it"
+version: "2025-07-25"
+source: "https://www.lexfind.ch/tolv/254656/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32191"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Legge
 sull’organizzazione giudiziaria
 (LOG)1
-del 10 maggio 2006 (stato 20 dicembre 2024)
+del 10 maggio 2006 (stato 25 luglio 2025)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 5 luglio 2005 n. 5675 del Consiglio di Stato;
@@ -1145,24 +1145,28 @@ d) l’esonero dei magistrati quando per malattia fisica o psichica o per altre 
 adempiere convenientemente ai doveri della carica;
 e) lo svincolo del magistrato dal segreto d’ufficio;103
 f) il preavviso sulle candidature di coloro che sono già in carica in una funzione sottoposta alla
-sua vigilanza.104
+sua vigilanza;104
+g) l'elaborazione di un codice etico che viene pubblicato nel Bollettino ufficiale delle leggi e degli
+atti esecutivi.105
 3In caso di esonero per malattia fisica o psichica o per altre cause, si applicano al magistrato le norme
 relative alla disdetta del rapporto d’impiego previste dagli art. 60 cpv. 1, 2, 3 lett. b, c, d, e cpv. 5, 60a
-cpv. 2 e 3 e 61 della legge sull’ordinamento degli impiegati dello Stato e dei docenti.105
-4…106
-Sanzioni disciplinari
+cpv. 2 e 3 e 61 della legge sull’ordinamento degli impiegati dello Stato e dei docenti.106
+
 Lett. modificata dalla L 16.10.2024; in vigore dal 20.12.2024 - BU 2024, 333.
 Lett. introdotta dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
 104 Lett. introdotta dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-105 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
-106 Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
+105 Lett. introdotta dalla L 20.5.2025; in vigore dal 25.7.2025 - BU 2025, 151.
+106 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
 102
 103
 
 18
 
 177.100
-Art. 80107 1Nei confronti del magistrato inadempiente nell’esercizio delle sue funzioni o che, con il
+4…107
+
+Sanzioni disciplinari
+Art. 80108 1Nei confronti del magistrato inadempiente nell’esercizio delle sue funzioni o che, con il
 suo comportamento, offende la dignità della magistratura, il Consiglio può infliggere, anche
 cumulativamente, le seguenti sanzioni disciplinari:
 a) l’ammonimento;
@@ -1173,14 +1177,14 @@ periodo fino a dieci anni;
 e) il trasferimento del magistrato ad altro ufficio giudiziario o ad altra funzione nello stesso ufficio
 giudiziario;
 f) il divieto di svolgere altre attività (art. 19 cpv. 4);
-g) la destituzione.108
+g) la destituzione.109
 2Nella commisurazione della sanzione disciplinare devono essere considerati la rilevanza del fatto,
 il grado di colpa e il comportamento anteriore del magistrato.
 3Il magistrato destituito diventa ineleggibile a qualsiasi carica giudiziaria.
 4Al magistrato destituito viene versata unicamente la prestazione di libero passaggio
 conformemente al regolamento di previdenza dell’Istituto di previdenza del Cantone Ticino: in caso
 di evento a partire dai 60 anni, il magistrato ha diritto alle prestazioni per pensionamento per limiti
-di età.109
+di età.110
 Avvio del procedimento
 1Il procedimento disciplinare è avviato dal Consiglio della magistratura d’ufficio o su
 Art. 81
@@ -1188,7 +1192,7 @@ segnalazione motivata di un’autorità o di un terzo.
 2Il denunciante non ha qualità di parte nel procedimento.
 3Al magistrato inquisito deve essere assicurata la facoltà di essere sentito, di consultare gli atti e di
 addurre prove.
-Misure cautelari110
+Misure cautelari111
 1Il Consiglio della magistratura può a titolo provvisionale quando le circostanze del caso
 Art. 82
 lo giustificano:
@@ -1203,7 +1207,7 @@ trasferirlo ad altro ufficio giudiziario o sospendere il diritto ad esercitare a
 4);
 –
 sospendere dalla carica il magistrato oggetto di un procedimento penale o di un procedimento
-disciplinare.111
+disciplinare.112
 2Durante la sospensione cautelare l’onorario del magistrato può essere sospeso in tutto o in parte;
 in tal caso, gli vengono corrisposti gli arretrati ove il procedimento non si concluda con la
 destituzione.
@@ -1215,39 +1219,42 @@ infondate, dandone avviso al magistrato interessato, al denunciante e agli altri
 del Consiglio che, in caso di conferma della decisione presidenziale, può applicare una tassa di
 giustizia sino a fr. 2000.--.
 Prove d’ufficio e informazioni
-1Il Consiglio della magistratura ha la facoltà di assumere prove d’ufficio e può delegare
-Art. 84
-questo compito ad un suo membro.
-2Al Consiglio della magistratura non può essere opposto il segreto d’ufficio.
-3Il procuratore pubblico notifica al Consiglio della magistratura, al più presto ma al massimo entro
-tre mesi dall’apertura dell’istruzione, l’esistenza di un procedimento penale contro un magistrato. Le
+
+Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
-Cpv. modificato dalla L 16.10.2024; in vigore dal 20.12.2024 - BU 2024, 333.
-109 Cpv. introdotto dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 635.
-110 Nota marginale modificata dalla L 16.10.2024; in vigore dal 20.12.2024 - BU 2024, 333.
-111 Cpv. modificato dalla L 16.10.2024; in vigore dal 20.12.2024 - BU 2024, 333.
+109 Cpv. modificato dalla L 16.10.2024; in vigore dal 20.12.2024 - BU 2024, 333.
+110 Cpv. introdotto dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 635.
+111 Nota marginale modificata dalla L 16.10.2024; in vigore dal 20.12.2024 - BU 2024, 333.
+112 Cpv. modificato dalla L 16.10.2024; in vigore dal 20.12.2024 - BU 2024, 333.
 107
 108
 
 19
 
 177.100
+1Il Consiglio della magistratura ha la facoltà di assumere prove d’ufficio e può delegare
+Art. 84
+questo compito ad un suo membro.
+2Al Consiglio della magistratura non può essere opposto il segreto d’ufficio.
+3Il procuratore pubblico notifica al Consiglio della magistratura, al più presto ma al massimo entro
+tre mesi dall’apertura dell’istruzione, l’esistenza di un procedimento penale contro un magistrato. Le
 autorità giudiziarie e amministrative informano il Consiglio della magistratura sulle decisioni di
 condanna per infrazioni di carattere penale o amministrativo pronunciate a carico di un magistrato
-in Svizzera o all’estero nella misura in cui ne vengano a conoscenza.112
+in Svizzera o all’estero nella misura in cui ne vengano a conoscenza.113
+
 Sentenza
 1Il Consiglio della magistratura, riservato l’art. 83 cpv. 1, delibera a numero completo e
 Art. 85
 a maggioranza dei voti.
 2La sentenza del Consiglio deve essere motivata.
-3Il Consiglio della magistratura ha la facoltà di togliere l’effetto sospensivo al ricorso.113
+3Il Consiglio della magistratura ha la facoltà di togliere l’effetto sospensivo al ricorso.114
 4La sentenza è intimata al magistrato, al Consiglio di Stato e al Gran Consiglio, per il tramite del suo
 presidente. Essa è intimata al solo Consiglio di Stato se concerne magistrati di elezione popolare.
 È inoltre intimata al denunciante, se del caso, per estratto.
 5Il Consiglio della magistratura ha la facoltà di ordinare la pubblicazione della sentenza se
 circostanze particolari lo giustificano.
 Commissione di ricorso sulla magistratura
-Art. 85a114 1Contro la decisione del Consiglio della magistratura è dato ricorso alla Commissione di
+Art. 85a115 1Contro la decisione del Consiglio della magistratura è dato ricorso alla Commissione di
 ricorso sulla magistratura entro il termine di trenta giorni.
 2La commissione di ricorso può, d’ufficio o su istanza di parte, adottare, modificare o revocare
 misure cautelari.
@@ -1259,13 +1266,13 @@ Consiglio che devono adempiere ai requisiti di eleggibilità ai sensi dell’art
 sono applicabili per analogia le norme sul Consiglio della magistratura.
 6È applicabile l’art. 85 cpv. 4 e 5.
 Prescrizione
-Art. 86115 1Il diritto di punire disciplinarmente si prescrive in un anno dal giorno in cui l’autorità di
+Art. 86116 1Il diritto di punire disciplinarmente si prescrive in un anno dal giorno in cui l’autorità di
 sorveglianza è venuta a conoscenza dei fatti contestati.
 2La prescrizione è interrotta da qualsiasi atto istruttorio dell’autorità di sorveglianza.
 3L’azione disciplinare decade definitivamente dieci anni dopo la commissione dei fatti contestati.
 4È riservata la maggior prescrizione per atti penalmente perseguibili.
 Ricusa
-Art. 87116 1Per la ricusa dei membri e dei supplenti del Consiglio della magistratura e della
+Art. 87117 1Per la ricusa dei membri e dei supplenti del Consiglio della magistratura e della
 commissione di ricorso si applicano per analogia le disposizioni del CPC.
 2Il Consiglio della magistratura e la commissione di ricorso decidono sulla ricusa, senza il membro
 ricusato e completandosi con i supplenti.
@@ -1274,27 +1281,26 @@ ricorso, decide il Tribunale di appello; in caso di accoglimento della domanda, 
 designa i nuovi membri, nel rispetto delle norme sulla costituzione e sui requisiti dei membri del
 Consiglio della magistratura e della commissione di ricorso.
 Norme suppletorie
-Art. 88117 Le norme della legge sulla procedura amministrativa del 24 settembre 2013 sono
-applicabili per analogia nei casi non espressamente previsti dalla presente legge.
-TITOLO III
-Disposizioni transitorie e finali
 
 Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364.
 Cpv. reintrodotto dalla L 16.10.2024; in vigore dal 20.12.2024 - BU 2024, 333; precedente modifica:
 BU 2007, 603.
-114 Art. modificato dalla L 16.10.2024; in vigore dal 20.12.2024 - BU 2024, 333; precedenti modifiche: BU
+115 Art. modificato dalla L 16.10.2024; in vigore dal 20.12.2024 - BU 2024, 333; precedenti modifiche: BU
 2007, 603 e 608; BU 2013, 472.
-115 Art. modificato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-116 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
-117 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
-112
+116 Art. modificato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
+117 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
 113
+114
 
 20
 
 177.100
+Art. 88118 Le norme della legge sulla procedura amministrativa del 24 settembre 2013 sono
+applicabili per analogia nei casi non espressamente previsti dalla presente legge.
+TITOLO III
+Disposizioni transitorie e finali
 Disposizione transitoria sugli assessori-giurati di primo grado e di appello
-Art. 89118 1Il periodo di nomina degli assessori-giurati di primo grado e di appello eletti con la
+Art. 89119 1Il periodo di nomina degli assessori-giurati di primo grado e di appello eletti con la
 revisione legislativa concernente l’istituzione della figura di assessore-giurato del Tribunale penale
 cantonale e della Corte di appello e di revisione penale termina al momento del rinnovo integrale
 del Tribunale di appello.
@@ -1315,7 +1321,7 @@ Entrata in vigore
 Art. 92
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge con il relativo
 allegato è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente
-in vigore.119
+in vigore.120
 Pubblicata nel BU 2006, 216 e 279.
 Diritto transitorio della legge di applicazione del codice di diritto processuale civile svizzero del 24
 giugno 2010 (LACPC) - BU 2010, 311.
@@ -1327,9 +1333,11 @@ dell’articolo 375bis e la possibilità di infliggere la multa secondo l’arti
 procedura civile del 17 febbraio 1971 decadono dopo dieci anni dall’entrata in vigore del codice di
 diritto processuale civile svizzero del 19 dicembre 2008.
 
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
 Art. reintrodotto dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU
 2009, 159.
-119 Entrata in vigore: 14 luglio 2006 - BU 2006, 232.
+120 Entrata in vigore: 14 luglio 2006 - BU 2006, 232.
 118
+119
 
 21
