@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordonnance de l’OSAV du 17 juillet 2025 instituant des mesures contre la dermatose nodulaire contagieuse (lumpy skin disease)"
 lang: "fr"
-version: "2025-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20250718/fr/xml/fedlex-data-admin-ch-eli-cc-2025-471-20250718-fr-xml.xml"
+version: "2025-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20250730/fr/xml/fedlex-data-admin-ch-eli-cc-2025-471-20250730-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures contre la dermatose nodulaire contagieuse (lumpy skin disease)
 
-du 17 juillet 2025 (État le 18 juillet 2025)
+du 17 juillet 2025 (État le 30 juillet 2025)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -210,8 +210,11 @@ Annexe 2
 
 Sont réputées zones de surveillance:
 
-- ‒ le canton de Genève;
-- ‒ les communes suivantes du canton de Vaud: Bogis-Bossey, Chavannes-des-Bois, Chavannes-de-Bogis, Commugny, Coppet, Founex, Mies, Tannay.
+- – le canton de Genève;
+- – les communes suivantes du canton de Vaud: Bogis-Bossey, Chavannes-des-Bois, Chavannes-de-Bogis, Commugny, Coppet, Founex, Mies, Tannay;
+- – les territoires marqués en gris sur la carte ci-dessous appartenant aux communes suivantes du canton du Valais: Champéry, Val-d’Illiez, Finhaut, Martigny-Combe, Orsières, Salvan, Trient.
+
+[Bild]
 
 [^1]: RS 916.40
 [^2]: RS 916.401

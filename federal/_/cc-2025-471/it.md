@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordinanza dell’USAV del 17 luglio 2025 che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)"
 lang: "it"
-version: "2025-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20250718/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20250718-it-xml.xml"
+version: "2025-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20250730/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20250730-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)
 
-del 17 luglio 2025 (Stato 18 luglio 2025)
+del 17 luglio 2025 (Stato 30 luglio 2025)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -210,8 +210,11 @@ Allegato 2
 
 Sono considerate zone di sorveglianza:
 
-- ‒ il Cantone di Ginevra;
-- ‒ i seguenti Comuni del Cantone di Vaud: Bogis-Bossey, Chavannes-des-Bois, Chavannes-de-Bogis, Commugny, Coppet, Founex, Mies, Tannay.
+- – il Cantone di Ginevra;
+- – i seguenti Comuni del Cantone di Vaud: Bogis-Bossey, Chavannes-des-Bois, Chavannes-de-Bogis, Commugny, Coppet, Founex, Mies, Tannay;
+- – i territori evidenziati in grigio sulla mappa sottostante facenti parte dei seguenti Comuni del Cantone del Vallese: Champéry, Val‑d’Illiez, Finhaut, Martigny-Combe, Orsières, Salvan, Trient.
+
+[Bild]
 
 [^1]: RS 916.40
 [^2]: RS 916.401

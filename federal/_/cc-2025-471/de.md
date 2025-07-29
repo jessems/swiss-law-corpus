@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Verordnung des BLV vom 17. Juli 2025 über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)​"
 lang: "de"
-version: "2025-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20250718/de/xml/fedlex-data-admin-ch-eli-cc-2025-471-20250718-de-xml.xml"
+version: "2025-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20250730/de/xml/fedlex-data-admin-ch-eli-cc-2025-471-20250730-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,11 +12,11 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)
 
-vom 17. Juli 2025 (Stand am 18. Juli 2025)
+vom 17. Juli 2025 (Stand am 30. Juli 2025)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
-gestützt auf die Artikel 10 Absatz 1 Ziffern 4 und 6, 24 Absatz 3 Buchstabe a und 57 Absatz 2 Buchstabe b des Tierseuchengesetzes vom 1. Juli 1966[^1], <br>auf die Artikel 88 Absatz 1 und 111*c*Absatz 3 der Tierseuchenverordnung vom 27. Juni 1995[^2] (TSV),<br>auf Artikel 5 Absatz 5 der Verordnung vom 18. November 2015[^3] über die Ein‑, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV‑DS) und<br>auf die Artikel 5 Absatz 4 und 25 Absatz 1 Buchstabe a der Verordnung vom 18. November 2015[^4] über die Ein‑, Durch‑ und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU‑Mitgliedstaaten, Island und Norwegen sowie Nordirland,
+gestützt auf die Artikel 10 Absatz 1 Ziffern 4 und 6, 24 Absatz 3 Buchstabe a und 57 Absatz 2 Buchstabe b des Tierseuchengesetzes vom 1. Juli 1966[^1], <br>auf die Artikel 88 Absatz 1 und 111*c*Absatz 3 der Tierseuchenverordnung vom 27. Juni 1995[^2] (TSV), <br>auf Artikel 5 Absatz 5 der Verordnung vom 18. November 2015[^3] über die Ein‑, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV‑DS) und<br>auf die Artikel 5 Absatz 4 und 25 Absatz 1 Buchstabe a der Verordnung vom 18. November 2015[^4] über die Ein‑, Durch‑ und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU‑Mitgliedstaaten, Island und Norwegen sowie Nordirland,
 
 verordnet:
 
@@ -210,8 +210,11 @@ Anhang 2
 
 Als Überwachungszonen gelten:
 
-- ‒ der Kanton Genf;
-- ‒ folgende Gemeinden des Kantons Waadt: Bogis-Bossey, Chavannes-des-Bois, Chavannes-de-Bogis, Commugny, Coppet, Founex, Mies, Tannay.
+- – der Kanton Genf;
+- – folgende Gemeinden des Kantons Waadt: Bogis-Bossey, Chavannes-des-Bois, Chavannes-de-Bogis, Commugny, Coppet, Founex, Mies, Tannay;
+- – die auf der nachstehenden Karte grau markierten Teilgebiete der folgenden Gemeinden des Kantons Wallis: Champéry, Val‑d’Illiez, Finhaut, Martigny-Combe, Orsières, Salvan, Trient.
+
+[Bild]
 
 [^1]: SR 916.40
 [^2]: SR 916.401
