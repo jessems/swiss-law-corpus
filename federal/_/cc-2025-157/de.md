@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/157"
 title: "Verordnung vom 7. März 2025 über die Sperrung von Vermögenswerten im Zusammenhang mit Syrien (Syrien-Verordnung)"
 lang: "de"
-version: "2025-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/157/20250307/de/xml/fedlex-data-admin-ch-eli-cc-2025-157-20250307-de-xml.xml"
+version: "2025-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/157/20250731/de/xml/fedlex-data-admin-ch-eli-cc-2025-157-20250731-de-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung <br>über die Sperrung von Vermögenswerten im Zusammenhang mit Syrie
 
 (Syrien-Verordnung)
 
-vom 7. März 2025 (Stand am 7. März 2025)
+vom 7. März 2025 (Stand am 31. Juli 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -67,5 +67,6 @@ Anhang
 | 15 | AL‑ASSAD Soumer *Somar* | xx.02.1972 <br>*(genaues**Datum* *unbekannt)* | Cousin von Bashar al-Assad; Bruder von Siwar al-Assad und Duraid Rifaat al-Assad; Sohn von Rifaat al‑Assad; ehemaliger Miteigentümer des Arab News Network (ANN). |
 | 16 | AL‑ASSAD Siwar | 29.04.1975 | Cousin von Bashar al-Assad; Bruder von Soumer al‑Assad und Duraid Rifaat al-Assad; Sohn von Rifaat al‑Assad; ehemaliger Miteigentümer, Gründer und Präsident des Arab News Network (ANN); Vizepräsident der United Nationals Democratic Alliance. |
 | 17 | KHADDAM Jamel Abdul Halim *Jamal Abdel* | Datum unbekannt | Sohn des ehemaligen Vizepräsidenten von Syrien Abdel Halim Khaddam (1984–2005). |
+| 18 | KHADDAM Abdel Halim Bin Jamal | 26.06.1985 | Enkel des ehemaligen Vizepräsidenten von Syrien Abdel Halim Khaddam (1984–2005). |
 
 [^1]: SR 196.1
