@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20250101-it-xml-2.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20250801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla geoinformazione
 
 (OGI)
 
-del 21 maggio 2008 (Stato 1° gennaio 2025)
+del 21 maggio 2008 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -645,7 +645,7 @@ Allegato 1
 | Carte storiche | RS *510.62* art. 22 segg. RS *510.626.1* art. 10 | swisstopo | X |  | A |  | 49 |
 | Geologia nazionale (dati di base) | RS *510.62* art. 27 seg. RS *510.624* art. 5 lett. a | swisstopo |  |  | A |  | 50 |
 | Piano per il registro fondiario <br>(estratto misurazione ufficiale) | RS *510.62* <br>art. 29 segg. RS *211.432.2* <br>art. 7 | Cantoni [UFRF e D+M] | X |  | A | X | 51 |
-| Punti fissi PFP1, PFA1 (misurazione nazionale) | RS *510.62* art. 22 segg. RS *510.626* art. 2 | swisstopo | X |  | A | X | 53 |
+| Punti fissi PFP 1, PFA1 (misurazione nazionale) | RS *510.62* art. 22 segg. RS *510.626* art. 2 | swisstopo | X |  | A | X | 53 |
 | Inventario della protezione dei beni culturali con oggetti d’importanza nazionale | RS *520.31* art. 2 | UFPP |  |  | A |  | 65 |
 | Inventario dell’approvvigionamento con acqua potabile in situazioni di grave penuria | RS *531.32**<br>*art. 4 cpv. 1 e 2 RS *814.20*art. 58 cpv. 2[^32] | Cantoni [UFAM] |  |  | B |  | 66 |
 | Rete delle piste ciclabili | RS *700* art. 3 cpv. 3 lett. c, art. 6 cpv. 3 RS *172.217.1* art. 10 cpv. 3 lett. a | Cantoni [USTRA] |  |  | A | X | 67 |
@@ -659,8 +659,8 @@ Allegato 1
 | Agricoltura (dati di base) | RS *700.1*art. 14 | UFAG |  |  | A | X | 77 |
 | Piano settoriale di depositi in strati geologici profondi | RS *732.11*art. 5 RS *700.1*art. 14 segg. | UFE [ARE] |  |  | A | X | 78 |
 | Reti di percorsi pedonali e sentieri | RS *704* art. 4, 16 | Cantoni [USTRA] |  |  | A | X | 79 |
-| Protezione contro le piene (rilevamenti di interesse nazionale) | RS *721.100*art. 13 RS *721.100.1*art. 26 | UFAM |  |  | A |  | 80 |
-| Protezione contro le catastrofi naturali (ulteriori rilevamenti) | RS *721.100*art. 14 RS *721.100.1*art. 24, 27 cpv. 1 lett. a, d ed f RS*921.0*art. 36 RS*921.01* art. 15 cpv. 1 lett. a, art. 16 cpv. 1 | Cantoni [UFAM] |  |  | A |  | 81 |
+| Protezione da catastrofi naturali (rilevamenti di interesse nazionale) | RS *721.100* art. 13 RS *721.100.1* art. 4 RS *921.01* art. 16 cpv. 1 | UFAM |  |  | A | X | 80 |
+| Protezione da catastrofi naturali (altri rilevamenti) | RS *721.100* art. 14 RS *721.100.1* art. 5 RS *921.01* art. 16 cpv. 2 | Cantoni [UFAM] |  |  | A | X | 81 |
 | Compendio degli impianti idroelettrici (WASTA) | RS *721.80*art. 29*a* | UFE |  |  | A | X | 82 |
 | Zone tutelate dall’OIFI | RS *721.821* art. 5 | UFE |  |  | A | X | 85 |
 | Strade nazionali | RS *725.11* art. 11 FF *2017* 6695<br>allegato | USTRA | X |  | A | X | 86 |
@@ -731,8 +731,8 @@ Allegato 1
 | Inventario forestale nazionale svizzero (basi) | RS *921.0* art. 33, 34 RS *921.01* art. 37*a* | FNP [UFAM] |  |  | B |  | 163 |
 | Inventario forestale nazionale svizzero (rapporto conclusivo) | RS *921.0* art. 33, 34 RS *921.01* art. 37*a* | FNP [UFAM] |  |  | A |  | 164 |
 | Ricerca ecologica di lungo termine in ecosistemi forestali e inventario Sanasilva | RS *921.0* art. 33, 34 RS *921.01*art. 37*a* | FNP [UFAM] |  |  | B |  | 165 |
-| Carte dei pericoli | RS *921.0* art. 36 RS *721.100* art. 6 RS *921.01* art. 15 cpv. 1 lett. c RS *721.100.1* art. 21, 27 cpv. 1 lett. c | Cantoni [UFAM] |  |  | A |  | 166 |
-| Catasto dei pericoli (Catasto degli eventi) | RS *921.0* art. 36 RS *721.100* art. 6 RS *921.01* art. 15 cpv. 1 lett. b RS *721.100.1* art. 21, 27 cpv. 1 lett. b | Cantoni [UFAM] |  |  | A |  | 167 |
+| Zone di pericolo | RS *721.100.1* art. 5 cpv. 2 RS *921.01* art. 16 cpv. 3 | Cantoni [UFAM] |  |  | A | X | 166 |
+| Catasto degli eventi – Pericoli naturali | RS *721.100.1* art. 5 cpv. 1 lett. b e d RS *921.01* art. 16 cpv. 2 lett. a e c | Cantoni [UFAM] |  |  | A | X | 167 |
 | Bandite di caccia (cantonali) | RS *922.0* art. 3, 11 | Cantoni [UFAM] |  |  | A | X | 168 |
 | Colonie di stambecchi | RS *922.0* art. 7 cpv. 3 RS *922.27* art. 1, 2 | UFAM |  |  | A | X | 169 |
 | Inventario federale delle bandite di caccia federali (compresa la rete di percorsi) | RS *922.0* art. 11 RS *922.31*art. 1 segg. | UFAM |  |  | A | X | 170 |
@@ -795,6 +795,13 @@ Allegato 1
 | Progetti di grandi impianti fotovoltaici di cui all’articolo 71*a* LEne | RS *730.01* art. 9*h* | UFE |  |  | A | X | 229 |
 | Progetti di impianti eolici di cui all’articolo 71*c* LEne | RS *730.01* art. 9*k* | UFE |  |  | A | X | 230 |
 | Impianti di produzione di combustibili e carburanti rinnovabili nonché idrogeno | RS *730.01* <br>art. 69*b* RS 730.010.2 art. 4 | UFE |  |  | A | X | 231 |
+| Catasto delle opere di protezione | RS *721.100.1* art. 5 cpv. 1 lett. c e d RS *921.01* art. 16 cpv. 2 lett. b e c | Cantoni [UFAM] |  |  | A | X | 232 |
+| Panoramiche cantonali dei rischi – Pericoli naturali | RS *721.100.1* art. 5 cpv. 1 lett. f RS *921.01* art. 16 cpv. 2 lett. e | Cantoni [UFAM] |  |  | A | X | 233 |
+| Dispositivi di allarme – Pericoli naturali | RS *721.100.1* art. 7 cpv. 1 lett. c RS *921.01* art. 17*a* cpv. 1 lett. c | Cantoni [UFAM] |  |  | A | X | 234 |
+| Aree di ritenzione che danno diritto a indennità | RS *721.100.1* art. 8 cpv. 4 RS *921.01* art. 17*b* cpv. 3 | Cantoni [UFAM] |  |  | A | X | 235 |
+| Misurazione di corsi d’acqua | RS *721.100.1* art. 4 cpv. 1 lett. b | UFAM |  |  | A | X | 236 |
+| Misurazione cantonale di corsi d’acqua | RS *721.100.1* art. 5 cpv. 1 lett. a | Cantoni [UFAM] |  |  | A | X | 237 |
+| Panoramiche nazionali dei rischi | RS *721.100.1* art. 4 cpv. 1 lett. f RS *921.01* art. 16 cpv. 1 lett. d | UFAM |  |  | A | X | 238 |
 
 Allegato 2
 
@@ -810,12 +817,12 @@ Le seguenti ordinanze sono modificate come segue:
 [^2]: Nuovo testo giusta l’all. n. 3 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
 [^3]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
 [^4]: Introdotta dalla cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^5]: Introdotto dall’all. 2 cifra II 62 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^5]: Introdotto dall’all. 2 cifra II n. 62 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^6]: RS 152.1
 [^7]: RS 152.1
 [^8]: rs 231.1
 [^9]: Introdotto dalla cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^10]: Introdotta dall’all. 2 cifra II 2 dell’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
+[^10]: Introdotta dall’all. 2 cifra II n. 2 dell’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
 [^11]: Introdotto dalla cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 [^12]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 [^13]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6653).
@@ -824,7 +831,7 @@ Le seguenti ordinanze sono modificate come segue:
 [^16]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
 [^17]: Introdotto dalla cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
 [^18]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^19]: Introdotti dalla cifra I dell’O del 18 nov. 2009 (RU 2009 6189). Abrogati dal n. I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
+[^19]: Introdotti dalla cifra I dell’O del 18 nov. 2009 (RU 2009 6189). Abrogati dalla cifra I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
 [^20]: Introdotto dalla cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 [^21]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 [^22]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).

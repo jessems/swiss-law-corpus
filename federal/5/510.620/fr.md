@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20250101-fr-xml-2.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20250801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la géoinformation
 
 (OGéo)
 
-du 21 mai 2008 (État le 1<sup>er</sup> janvier 2025)
+du 21 mai 2008 (État le 1<sup>er</sup> août 2025)
 
 Le Conseil fédéral suisse,
 
@@ -644,7 +644,7 @@ Annexe 1
 | Cartes historiques | RS *510.62* art. 22 ss. RS *510.626.1* art. 10 | swisstopo | X |  | A |  | 49 |
 | Géologie nationale (données de base) | RS *510.62* art. 27 ss. RS *510.624*art. 5, let. a | swisstopo |  |  | A |  | 50 |
 | Plan du registre foncier (extrait de la mensuration officielle) | RS *510.62* art. 29 ss RS *211.432.2* art. 7 | Cantons [OFRF et D+M] | X |  | A | X | 51 |
-| Points fixes (PFP1, PFA1) (mensuration nationale ) | RS *510.62* art. 22 ss. RS 5*10.626* art. 2 | swisstopo | X |  | A | X | 53 |
+| Points fixes ( PFP 1, PFA1) (mensuration nationale ) | RS *510.62* art. 22 ss. RS 5*10.626* art. 2 | swisstopo | X |  | A | X | 53 |
 | Inventaire des biens culturels d’importance nationale | RS *520.31* art. 2 | OFPP |  |  | A |  | 65 |
 | Inventaire de l’approvisionnement en eau potable lors d’une pénurie grave | RS *531.32**<br>*art. 4, al. 1 et 2 RS *814.20* <br>art. 58, al. 2[^31] | Cantons [OFEV] |  |  | B |  | 66 |
 | Réseaux de voies cyclables | RS *700* art. 3, al. 3, let. c et 6, al. 3 RS *172.217.1*art. 10, al. 3, let. a | Cantons [OFROU] |  |  | A | X | 67 |
@@ -658,8 +658,8 @@ Annexe 1
 | Agriculture (données de base) | RS *700.1*art. 14 | OFAG |  |  | A | X | 77 |
 | Plan sectoriel des dépôts en couches géologiques profondes | RS *732.11*art. 5 RS *700.1*art. 14 ss. | OFEN [ARE] |  |  | A | X | 78 |
 | Chemins pour piétons et de randonnée pédestre | RS *704* art. 4 et 16 | Cantons [OFROU] |  |  | A | X | 79 |
-| Protection contre les crues (relevés d’intérêt national) | RS *721.100* art. 13 RS *721.100.1* art. 26 | OFEV |  |  | A |  | 80 |
-| Protection contre les catastrophes naturelles (autres relevés) | RS *721.100* art. 14 RS *721.100.1* art. 24, 27, al. 1, let. a, d et f RS *921.0* art. 36 RS *921.01* art. 15, al. 1, let. a, et 16, al. 1 | Cantons [OFEV] |  |  | A |  | 81 |
+| Protection contre les catastrophes naturelles (relevés d’intérêt national) | RS *721.100*, art. 13 RS *721.100.1*, art. 4 RS *921.01*, art. 16, al. 1 | OFEV |  |  | A | X | 80 |
+| Protection contre les catastrophes naturelles (autres relevés) | RS *721.100*, art. 14 RS *721.100.1*, art. 5 RS *921.01*, art. 16, al. 2 | Cantons [OFEV] |  |  | A | X | 81 |
 | Tableaux des aménagements hydro-électriques | RS *721.80* art. 29*a* | OFEN |  |  | A | X | 82 |
 | Zones OCFH | RS *721.821* art. 5 | OFEN |  |  | A | X | 85 |
 | Routes nationales | RS *725.11* art. 11 FF *2017* 7391<br>annexe | OFROU | X |  | A | X | 86 |
@@ -719,7 +719,7 @@ Annexe 1
 | Degré de sensibilité au bruit (dans les zones d’affectation) | RS *814.41*art. 43 | Cantons [OFEV] |  | X | A | X | 145 |
 | Registre des disséminations expérimentales autorisées | RS *814.911*art.56, al.1 | OFEV |  |  | A |  | 147 |
 | Cadastre de la production agricole | RS *910.1*art. 4 et 178, al. 5 RS *912.1* art. 1 et 5 | OFAG |  |  | A | X | 149 |
-| Registre des appellations d’origine (AOC) et des indications géographiques (IGP) | RS *910.1* art. 16 RS *910.12* art. 13 | OFAG |  |  | A | X | 150 |
+| Registre des appellations d’origine ( AOC ) et des indications géographiques (IGP) | RS *910.1* art. 16 RS *910.12* art. 13 | OFAG |  |  | A | X | 150 |
 | Cadastre viticole | RS *910.1*, art. 61, 178, al. 5 RS *916.140*, art. 4 | Cantons [OFAG] |  |  | A | X | 151 |
 | Terrains en pente | RS *910.1* art. 178, al. 5 RS *910.13* art. 43 et 45 | OFAG |  |  | A | X | 152 |
 | Surfaces agricoles cultivées | RS *910.1*, art. 178, al. 5 RS *910.13*, art. 38, 45, 55, 56, 58 à 60, 63, 64, 113, annexe 1 à 4 RS *910.91*, art. 6, 9, 13, 14, 16, 24 | Cantons [OFAG] |  |  | A | X | 153 |
@@ -730,8 +730,8 @@ Annexe 1
 | Inventaire forestier national (données de base) | RS *921.0* art. 33 et 34 RS *921.01* art. 37*a* | FNP [OFEV] |  |  | B |  | 163 |
 | Inventaire forestier national (rapport sur les résultats) | RS *921.0* art. 33 et 34 RS *921.01* art. 37*a* | FNP [OFEV] |  |  | A |  | 164 |
 | Recherche à long terme sur la forêt et les écosystèmes – inventaire Sanasilva | RS *921.0* art. 33 et 34 RS *921.01* art. 37*a* | FNP [OFEV] |  |  | B |  | 165 |
-| Cartes des dangers | RS *921.0* art. 36 RS *721.100* art. 6 RS *921.01* art. 15, al. 1, let. c RS *721.100.1* art. 21 et 27, al. 1, let. c | Cantons [OFEV] |  |  | A |  | 166 |
-| Cadastre des dangers (cadastre des événements) | RS *921.0* art. 36 RS *721.100* art. 6 RS *921.01* art. 15, al. 1, let. b RS *721.100.1*art. 21 et 27, al. 1, let. b | Cantons [OFEV] |  |  | A |  | 167 |
+| Zones dangereuses | RS *721.100.1*, art. 5, al. 2 RS *921.01*, art. 16, al. 3 | Cantons [OFEV] |  |  | A | X | 166 |
+| Cadastre des événements de dangers naturels | RS *721.100.1*, art. 5, al. 1, let. b et d RS *921.01*, art. 16, al. 2, let. a et c | Cantons [OFEV] |  |  | A | X | 167 |
 | Districts francs cantonaux | RS *922.0* art. 3 et 11 | Cantons [OFEV] |  |  | A | X | 168 |
 | Colonies de bouquetins | RS *922.0* art. 7, al. 3 RS *922.27* art. 1 et 2 | OFEV |  |  | A | X | 169 |
 | Inventaire fédéral des districts francs fédéraux (y compris réseau d’itinéraires) | RS *922.0*art. 11 RS *922.31*art. 1 ss | OFEV |  |  | A | X | 170 |
@@ -794,6 +794,13 @@ Annexe 1
 | Projets de grandes installations photovoltaïques visées à l’art. 71*a* LEne | RS *730.01**<br>*art. 9*h* | OFEN |  |  | A | X | 229 |
 | Projets concernant des installations éoliennes visées à l’art. 71*c* LEne | RS *730.01* art. 9*k* | OFEN |  |  | A | X | 230 |
 | Installations de production qui fabriquent des combustibles et des carburants renouvelables ou de l’hydrogène | RS *730.01* <br>art. 69*b* RS *730.010.2* art. 4 | OFEN |  |  | A | X | 231 |
+| Cadastre des ouvrages de protection | RS *721.100.1*, art. 5, al. 1, let. c et d RS *921.01*, art. 16, al. 2, let. b et c | Cantons [OFEV] |  |  | A | X | 232 |
+| Vues d’ensemble cantonales des risques liés aux dangers naturels | RS *721.100.1*, art. 5, al. 1, let. f RS *921.01*, art. 16, al. 2, let. e | Cantons [OFEV] |  |  | A | X | 233 |
+| Dispositifs d’alerte pour dangers naturels | RS *721.100.*1, art. 7, al. 1, let. c RS *921.01*, art. 17*a*, al. 1, let. c | Cantons [OFEV] |  |  | A | X | 234 |
+| Espaces de délestage donnant droit à des dédommagements | RS *721.100.1*, art. 8, al. 4 RS *921.01*, art. 17*b* al. 3 | Cantons [OFEV] |  |  | A | X | 235 |
+| Mensuration des cours d’eau | RS *721.100.1*, art. 4, al. 1, let. b | OFEV |  |  | A | X | 236 |
+| Mensuration cantonale des cours d’eau | RS *721.100.1*, art. 5, al. 1, let. a | Cantons [OFEV] |  |  | A | X | 237 |
+| Vues d’ensemble nationales des risques | RS *721.100.1*, art. 4, al. 1, let. f RS *921.01*, art. 16, al. 1, let. d | OFEV |  |  | A | X | 238 |
 
 Annexe 2
 
