@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Ordinaziun dals 16 da schaner 1991 davart la protecziun da la natira e da la patria (OPNP)"
 short: "OPNP"
 lang: "rm"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20170601/rm/xml/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20170601-rm-xml-12.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20250801/rm/xml/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20250801-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun<br>davart la protecziun da la natira e da la patria
 
 (OPNP)
 
-dals 16 da schaner 1991 (versiun dal 1. da zercladur 2017)
+dals 16 da schaner 1991 (versiun dal 1. d’avust 2025)
 
 Il Cussegl federal svizzer,
 
@@ -42,11 +42,17 @@ Per ademplir las incumbensas federalas tenor l’artitgel 2 LPNP e per relaschar
 
 <sup>4</sup> En il rom da lur cooperaziun giuditgeschan il UFAM, il UFC ed il UVIAS (al. 2) sco er ils posts chantunals spezialisads per la protecziun da la natira, per la protecziun da la patria e per la tgira da monuments (al. 3), sch’i dovra in’expertisa da la cumissiun federala spezialisada (art. 23 al. 2) tenor l’artitgel 7 LPNP.[^13]
 
-###### Art. 3[^14]
+###### Art. 3[^14] Monuments culturals
 
-# 2. secziun Sustegn da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments tras la Confederaziun[^15]
+Sco monuments culturals tenor l’artitgel 12 alinea 1<sup>bis</sup> litera a LPNP valan:
 
-###### Art. 4[^16] Agids finanzials globals
+- a. bains culturals tenor l’artitgel 1 alinea 1 literas a e b da l’Ordinaziun dals 29 d’october 2014[^15] davart la protecziun dals bains culturals en cas da conflicts armads, catastrofas e situaziuns d’urgenza;
+- b. monuments culturals d’impurtanza naziunala u regiunala, che figureschan en inventaris che la Confederaziun redigia e maina sin basa la LPNP, dentant betg en l’Inventari federal dals lieus svizzers d’impurtanza naziunala degns da protecziun;
+- c. monuments culturals d’impurtanza naziunala u regiunala, per ils quals èn vegnidas concedidas contribuziuns federalas en il senn da l’artitgel 13 LPNP.
+
+# 2. secziun Sustegn da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments tras la Confederaziun[^16]
+
+###### Art. 4[^17] Agids finanzials globals
 
 <sup>1</sup> Ils agids finanzials a favur da mesiras per mantegnair objects degns da vegnir protegids tenor l’artitgel 13 LPNP vegnan per regla concedids en moda globala sin basa d’ina cunvegna da program.
 
@@ -63,7 +69,7 @@ La cunvegna da program ha en spezial ils suandants objects:
 
 <sup>4</sup> Il UFAM, il UFC ed il UVIAS decreteschan directivas davart il proceder en connex cun cunvegnas da program sco er davart las indicaziuns e las actas concernent ils objects da la cunvegna da program.
 
-###### Art. 4a[^17] Agids finanzials en il cas singul
+###### Art. 4a[^18] Agids finanzials en il cas singul
 
 <sup>1</sup>
 
@@ -77,7 +83,7 @@ Excepziunalmain pon agids finanzials vegnir concedids en il cas singul, sche las
 
 <sup>3</sup> Il UFAM, il UFC ed il UVIAS decreteschan directivas davart il proceder en connex cun la concessiun d’agids finanzials en il cas singul sco er davart las indicaziuns e las actas concernent la dumonda.
 
-###### Art. 4b[^18] Dumonda
+###### Art. 4b[^19] Dumonda
 
 <sup>1</sup> Il chantun inoltrescha la dumonda per agids finanzials al UFAM, al UFC u al UVIAS.
 
@@ -89,7 +95,7 @@ La dumonda per in agid finanzial global sto cuntegnair indicaziuns davart:
 - b. las mesiras ch’èn previsiblamain necessarias per cuntanscher las finamiras e la realisaziun da questas mesiras;
 - c. l’efficacitad da las mesiras.
 
-###### Art. 5[^19] Calculaziun da las contribuziuns
+###### Art. 5[^20] Calculaziun da las contribuziuns
 
 <sup>1</sup>
 
@@ -112,7 +118,7 @@ En ils secturs da la tgira da monuments, da l’archeologia, da la protecziun da
 
 <sup>4</sup> Excepziunalmain po la procentuala tenor l’alinea 3 vegnir auzada a maximalmain 45 pertschient, sch’i vegn cumprovà che las mesiras indispensablas na pon betg vegnir finanziadas autramain.
 
-###### Art. 6[^20] Custs subvenziunabels
+###### Art. 6[^21] Custs subvenziunabels
 
 Subvenziunabels èn mo ils custs ch’èn effectivamain resultads e ch’èn necessaris per ademplir las mesiras en moda adequata.
 
@@ -125,34 +131,34 @@ In agid finanzial per in object po vegnir garantì en spezial sut las suandantas
 - a. l’object sto vegnir mess per adina u durant in tschert temp sut protecziun;
 - b. l’object sto vegnir mantegnì en in stadi che correspunda a l’intent da la contribuziun, e per midar il stadi dovri il consentiment dal UFAM, dal UFC u dal UVIAS;
 - c. la persuna che ha survegnì la contribuziun sto suttametter periodicamain in rapport davart il stadi da l’object;
-- d.[^21] ina persuna designada dal UFAM, dal UFC u dal UVIAS dastga far tut las inspecziuns necessarias vi da l’object durant las lavurs;
-- e.[^22] …
-- f.[^23] tut ils rapports, tut ils dissegns e tut las fotografias giavischadas ston vegnir surlaschadas gratuitamain al UFAM, al UFC u al UVIAS;
-- g.[^24] vi da l’object sto vegnir montada ina inscripziun stabla davart l’agid e la protecziun da la Confederaziun;
+- d.[^22] ina persuna designada dal UFAM, dal UFC u dal UVIAS dastga far tut las inspecziuns necessarias vi da l’object durant las lavurs;
+- e.[^23] …
+- f.[^24] tut ils rapports, tut ils dissegns e tut las fotografias giavischadas ston vegnir surlaschadas gratuitamain al UFAM, al UFC u al UVIAS;
+- g.[^25] vi da l’object sto vegnir montada ina inscripziun stabla davart l’agid e la protecziun da la Confederaziun;
 - h. i ston vegnir fatgas las lavurs da mantegniment necessarias;
 - i. midadas da maun u autras midadas giuridicas ston vegnir annunziadas immediatamain al UFAM, al UFC u al UVIAS;
 - k. il stadi da l’object dastga vegnir surveglià;
 - l. l’object sto vegnir rendì accessibel a la publicitad en ina dimensiun ch’è cumpatibla cun ses intent.
 
-<sup>2</sup> Il UFAM, il UFC ed il UVIAS pon desister da pretender ina documentaziun tenor l’alinea 1 litera f, sch’ina archivaziun adequata e l’accessibladad tar il chantun èn garantidas.[^25]
+<sup>2</sup> Il UFAM, il UFC ed il UVIAS pon desister da pretender ina documentaziun tenor l’alinea 1 litera f, sch’ina archivaziun adequata e l’accessibladad tar il chantun èn garantidas.[^26]
 
-###### Art. 8[^26] Excepziuns da l’obligaziun da far menziun en il register funsil
+###### Art. 8[^27] Excepziuns da l’obligaziun da far menziun en il register funsil
 
 En la garanzia deliberescha il UFAM, il UFC u il UVIAS il proprietari dal bain immobigliar da l’obligaziun da laschar menziunar las mesiras da protecziun e da mantegniment en il register funsil, sche quellas vegnan garantidas autramain en moda equivalenta. En quest connex vegn resguardada l’impurtanza da l’object, sia periclitaziun potenziala sco er las pussaivladads da protecziun existentas tenor il dretg chantunal.
 
-###### Art. 9[^27] Cumpetenza da conceder contribuziuns[^28]
+###### Art. 9[^28] Cumpetenza da conceder contribuziuns[^29]
 
-<sup>1</sup> Per conceder agids finanzials è cumpetent il UFAM, il UFC u il UVIAS.[^29]
+<sup>1</sup> Per conceder agids finanzials è cumpetent il UFAM, il UFC u il UVIAS.[^30]
 
 <sup>2</sup> Questa disposiziun vala er per l’artitgel 14, per l’artitgel 14*a* ed, uschenavant ch’i na sa tracta betg da l’introducziun d’ina procedura d’expropriaziun, per l’artitgel 15 LPNP.
 
-###### Art. 10[^30] Pajament
+###### Art. 10[^31] Pajament
 
 <sup>1</sup> Ils agids finanzials globals vegnan pajads en transchas.
 
 <sup>2</sup> Ils agids finanzials en il cas singul vegnan pajads sin basa dals rendaquints ch’èn vegnids controllads ed approvads dal post chantunal spezialisà.
 
-###### Art. 10a[^31] Rapport e controlla
+###### Art. 10a[^32] Rapport e controlla
 
 <sup>1</sup> Il chantun suttametta annualmain al UFAM, al UFC u al UVIAS in rapport davart l’utilisaziun dals agids finanzials globals.
 
@@ -163,7 +169,7 @@ En furma d’emprovas da controlla controllescha il UFAM, il UFC u il UVIAS:
 - a. la realisaziun da singulas mesiras tenor la cunvegna da program, tenor la disposiziun u tenor il contract;
 - b. l’utilisaziun da las contribuziuns pajadas.
 
-###### Art. 11[^32] Adempliment manglus
+###### Art. 11[^33] Adempliment manglus
 
 <sup>1</sup>
 
@@ -174,20 +180,20 @@ En cas d’agids finanzials globals retegna il UFAM, il UFC u il UVIAS dal tutta
 
 <sup>2</sup> Sch’i sa mussa suenter la durada dal program che la prestaziun en cas d’agids finanzials globals è manglusa, pretenda il UFAM, il UFC u il UVIAS ch’il chantun curregia la prestaziun; quai cun fixar in termin adequat per quest intent.
 
-<sup>3</sup> Las consequenzas giuridicas da disturbis da la prestaziun en cas d’agids finanzials garantids en il cas singul e la restituziun d’agids finanzials gia pajads sa drizzan tenor l’artitgel 28 da la Lescha da subvenziuns dals 5 d’october 1990[^33].
+<sup>3</sup> Las consequenzas giuridicas da disturbis da la prestaziun en cas d’agids finanzials garantids en il cas singul e la restituziun d’agids finanzials gia pajads sa drizzan tenor l’artitgel 28 da la Lescha da subvenziuns dals 5 d’october 1990[^34].
 
-###### Art. 12 Contribuziuns ad organisaziuns[^34]
+###### Art. 12 Contribuziuns ad organisaziuns[^35]
 
-<sup>1</sup> Las organisaziuns da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments d’impurtanza naziunala, che fan valair il dretg d’in agid finanzial tenor l’artitgel 14 LPNP, ston inoltrar ina dumonda motivada al UFAM, al UFC u al UVIAS.[^35] A la dumonda ston vegnir agiuntadas actas detagliadas davart l’activitad da l’associaziun (quints e rapports) che mussan, en tge dimensiun che prestaziuns subvenziunablas vegnan furnidas en l’interess public.
+<sup>1</sup> Las organisaziuns da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments d’impurtanza naziunala, che fan valair il dretg d’in agid finanzial tenor l’artitgel 14 LPNP, ston inoltrar ina dumonda motivada al UFAM, al UFC u al UVIAS.[^36] A la dumonda ston vegnir agiuntadas actas detagliadas davart l’activitad da l’associaziun (quints e rapports) che mussan, en tge dimensiun che prestaziuns subvenziunablas vegnan furnidas en l’interess public.
 
 <sup>2</sup>
 
 Agids finanzials per activitads d’in interess naziunal pon er vegnir pajads:
 
 - a. ad organisaziuns internaziunalas per la protecziun da la natira, per la protecziun da la patria e per la tgira da monuments;
-- b. a secretariats da convenziuns internaziunalas per la protecziun da la natira, per la protecziun da la patria e per la tgira da monuments.[^36]
+- b. a secretariats da convenziuns internaziunalas per la protecziun da la natira, per la protecziun da la patria e per la tgira da monuments.[^37]
 
-###### Art. 12a[^37] Perscrutaziun, scolaziun, lavur da publicitad
+###### Art. 12a[^38] Perscrutaziun, scolaziun, lavur da publicitad
 
 <sup>1</sup> Las dumondas per agids finanzials tenor l’artitgel 14*a* alinea 1 LPNP ston vegnir inoltradas al UFAM, al UFC u al UVIAS.
 
@@ -197,11 +203,11 @@ Agids finanzials per activitads d’in interess naziunal pon er vegnir pajads:
 
 # 3. secziun Protecziun da la flora e da la fauna indigena
 
-###### Art. 13[^38] Princip
+###### Art. 13[^39] Princip
 
 La protecziun da la flora e da la fauna indigena duai sche pussaivel vegnir cuntanschida tras in’utilisaziun agricula e forestala adequata da lur spazis da viver (biotops). Questa incumbensa premetta ina collavuraziun tranter ils organs spezialisads da l’agricultura e da la selvicultura, da la protecziun da la natira e da la patria, da la protecziun da l’ambient sco er da la planisaziun dal territori.
 
-###### Art. 14[^39] Protecziun dals biotops
+###### Art. 14[^40] Protecziun dals biotops
 
 <sup>1</sup> La protecziun dals biotops duai segirar la survivenza da la flora e da la fauna selvadia indigena, e quai en spezial ensemen cun la cumpensaziun ecologica (art. 15) e cun las disposiziuns davart la protecziun da las spezias (art. 20).
 
@@ -244,7 +250,7 @@ Ina intervenziun tecnica che po donnegiar biotops degns da vegnir protegids dast
 
 <sup>1</sup> La cumpensaziun ecologica (art. 18*b* al. 2 LPNP) ha en spezial l’intent da colliar in cun l’auter biotops isolads, sche necessari cun stgaffir novs biotops, da promover la diversitad da las spezias, da cuntanscher in’utilisaziun dal terren uschè natirala e moderada sco pussaivel, d’integrar elements natirals en las zonas d’abitadi e da vivifitgar il maletg da la cuntrada.
 
-<sup>2</sup> Per contribuziuns a prestaziuns ecologicas particularas en l’agricultura vala la noziun da las contribuziuns per la promoziun da la biodiversitad tenor l’Ordinaziun dals 23 d’october 2013[^40] davart ils pajaments directs.[^41]
+<sup>2</sup> Per contribuziuns a prestaziuns ecologicas particularas en l’agricultura vala la noziun da las contribuziuns per la promoziun da la biodiversitad tenor l’Ordinaziun dals 23 d’october 2013[^41] davart ils pajaments directs.[^42]
 
 ###### Art. 16 Designaziun dals biotops d’impurtanza naziunala
 
@@ -256,9 +262,9 @@ Ina intervenziun tecnica che po donnegiar biotops degns da vegnir protegids dast
 
 <sup>1</sup> Ils chantuns reglan las mesiras da protecziun e da mantegniment dals biotops d’impurtanza naziunala sco er la finanziaziun da questas mesiras suenter avair consultà il UFAM.
 
-<sup>2</sup> e <sup>3</sup> ...[^42]
+<sup>2 e <sup>3</sup></sup> ...[^43]
 
-###### Art. 18[^43] Indemnisaziuns per ils biotops e per la cumpensaziun ecologica
+###### Art. 18[^44] Indemnisaziuns per ils biotops e per la cumpensaziun ecologica
 
 <sup>1</sup>
 
@@ -270,15 +276,15 @@ L’autezza da las indemnisaziuns globalas per la protecziun e per il mantegnime
 - d. il grad da la periclitaziun dals objects che duain vegnir protegids;
 - e. l’impurtanza da las mesiras per la colliaziun dals biotops degns da vegnir protegids sco er dals effectivs da spezias degnas da vegnir protegidas;
 - f. la qualitad da la furniziun da las prestaziuns;
-- g. la grevezza dal chantun tras la protecziun da las cuntradas da palì e dals biotops.[^44]
+- g. la grevezza dal chantun tras la protecziun da las cuntradas da palì e dals biotops.[^45]
 
 <sup>2</sup> L’autezza vegn negoziada tranter il UFAM ed il chantun pertutgà.
 
 <sup>3</sup> Dal rest valan ils artitgel 4–4*b* e 6–11.
 
-###### Art. 19[^45] Relaziun tar las prestaziuns ecologicas en l’agricultura
+###### Art. 19[^46] Relaziun tar las prestaziuns ecologicas en l’agricultura
 
-Da las indemnisaziuns tenor l’artitgel 18 vegnan deducidas las contribuziuns che vegnan concedidas per la medema prestaziun ecologica sin la surfatscha utilisada da l’agricultura u sin la surfatscha da manaschi tenor ils artitgels 55–62 da l’Ordinaziun dals 23 d’october 2013[^46] davart ils pajaments directs.
+Da las indemnisaziuns tenor l’artitgel 18 vegnan deducidas las contribuziuns che vegnan concedidas per la medema prestaziun ecologica sin la surfatscha utilisada da l’agricultura u sin la surfatscha da manaschi tenor ils artitgels 55–62 da l’Ordinaziun dals 23 d’october 2013[^47] davart ils pajaments directs.
 
 ###### Art. 20 Protecziun da las spezias
 
@@ -286,7 +292,7 @@ Da las indemnisaziuns tenor l’artitgel 18 vegnan deducidas las contribuziuns c
 
 <sup>2</sup>
 
-Ultra dals animals selvadis protegids tenor la Lescha federala dals 20 da zercladur 1986[^47] davart la chatscha e la protecziun dals mamifers e dals utschels selvadis valan las spezias che figureschan en l’agiunta 3 sco protegidas. Igl è scumandà:
+Ultra dals animals selvadis protegids tenor la Lescha federala dals 20 da zercladur 1986[^48] davart la chatscha e la protecziun dals mamifers e dals utschels selvadis valan las spezias che figureschan en l’agiunta 3 sco protegidas. Igl è scumandà:
 
 - a. da mazzar, da blessar u da pigliar animals da questas spezias sco er da destruir u d’allontanar lur ovs, lur larvas, lur poppas u lur gnieus;
 - b. da prender cun sai, da trametter, da far amogna, d’exportar, da surlaschar ad autras persunas, da cumprar e da prender en fermanza animals da questas spezias – vivs u morts – inclusiv lur ovs, lur larvas, lur poppas u lur gnieus, u da sa participar a talas acziuns.
@@ -298,25 +304,25 @@ Ultra da las permissiuns excepziunalas tenor l’artitgel 22 alinea 1 LPNP po l�
 - a. sche quai serva a mantegnair la diversitad biologica;
 - b. per intervenziuns tecnicas ch’èn indispensablas en in lieu e che correspundan ad in basegn predominant. Ils chaschunaders da las intervenziuns ston vegnir obligads da prender las meglras mesiras pussaivlas per proteger ils biotops ubain da prender autras mesiras da cumpensaziun adequatas.
 
-<sup>4</sup> Ils chantuns reglan la protecziun adequata da las spezias da plantas e d’animals che figureschan en l’agiunta 4 suenter avair consultà il UFAM.[^48]
+<sup>4</sup> Ils chantuns reglan la protecziun adequata da las spezias da plantas e d’animals che figureschan en l’agiunta 4 suenter avair consultà il UFAM.[^49]
 
-<sup>5</sup> Tgi che cuntrafa a las disposiziuns dals alineas 1 e 2, è chastiabel tenor l’artitgel 24*a* LPNP.[^49]
+<sup>5</sup> Tgi che cuntrafa a las disposiziuns dals alineas 1 e 2, è chastiabel tenor l’artitgel 24*a* LPNP.[^50]
 
 ###### Art. 21 Reintroducziun da plantas e d’animals
 
-En enclegientscha cun ils chantuns pertutgads po il Departament federal per ambient, traffic, energia e communicaziun (DATEC) permetter da reintroducir spezias, sutspezias e razzas selvadias ch’èn svanidas en Svizra:[^50]
+En enclegientscha cun ils chantuns pertutgads po il Departament federal per ambient, traffic, energia e communicaziun (DATEC) permetter da reintroducir spezias, sutspezias e razzas selvadias ch’èn svanidas en Svizra:[^51]
 
 - a. sch’igl exista in spazi da viver grond avunda per la spezia respectiva;
 - b. sch’i èn vegnidas prendidas mesiras giuridicas correspundentas per proteger la spezia;
 - c. sch’i na resultan nagins dischavantatgs per il mantegniment da la diversitad da la spezia e per la conservaziun da sia particularitad genetica.
 
-# 3a. secziun Palids e cuntradas da palì da bellezza particulara e d’impurtanza naziunala[^51]
+# 3a. secziun Palids e cuntradas da palì da bellezza particulara e d’impurtanza naziunala[^52]
 
-###### Art. 21a[^52] Protecziun da las palids
+###### Art. 21a[^53] Protecziun da las palids
 
 La designaziun da las palids da bellezza particulara e d’impurtanza naziunala sco er lur protecziun e lur mantegniment sa drizzan tenor ils artitgels 16–19.
 
-###### Art. 22[^53] Protecziun da las cuntradas da palì
+###### Art. 22[^54] Protecziun da las cuntradas da palì
 
 <sup>1</sup> La designaziun da las cuntradas da palì da bellezza particulara e d’impurtanza naziunala sco er la determinaziun da las finamiras da protecziun vegnan regladas en in’ordinaziun speziala (inventari).
 
@@ -329,15 +335,15 @@ L’autezza da las indemnisaziuns globalas per la protecziun e per il mantegnime
 - a. la dimensiun, la qualitad e la cumplexitad da las mesiras;
 - b. il grad da la periclitaziun dals objects che duain vegnir protegids;
 - c. la qualitad da la furniziun da las prestaziuns;
-- d. la grevezza dal chantun tras la protecziun da las cuntradas da palì e dals biotops.[^54]
+- d. la grevezza dal chantun tras la protecziun da las cuntradas da palì e dals biotops.[^55]
 
-<sup>3bis</sup> L’autezza vegn negoziada tranter il UFAM ed il chantun pertutgà. Per conceder las indemnisaziuns valan dal rest ils artitgels 4–4*b*, 6–11, 18 e 19.[^55]
+<sup>3bis</sup> L’autezza vegn negoziada tranter il UFAM ed il chantun pertutgà. Per conceder las indemnisaziuns valan dal rest ils artitgels 4–4*b*, 6–11, 18 e 19.[^56]
 
-<sup>4</sup> Las indemnisaziuns globalas per ils biotops d’impurtanza naziunala che sa chattan entaifer cuntradas da palì da bellezza particulara e d’impurtanza naziunala sa drizzan tenor ils artitgels 18 e 19.[^56]
+<sup>4</sup> Las indemnisaziuns globalas per ils biotops d’impurtanza naziunala che sa chattan entaifer cuntradas da palì da bellezza particulara e d’impurtanza naziunala sa drizzan tenor ils artitgels 18 e 19.[^57]
 
 # 4. secziun Execuziun
 
-###### Art. 23[^57] Organs federals
+###### Art. 23[^58] Organs federals
 
 <sup>1</sup>
 
@@ -347,54 +353,54 @@ Ils posts federals spezialisads per la protecziun da la natira, per la protecziu
 - b. il UFC per ils secturs da la tgira da monuments, da l’archeologia e da la protecziun dal maletg dals lieus;
 - c. il UVIAS per il sectur da la protecziun da las vias da communicaziun istoricas.
 
-<sup>2</sup> Els exequeschan la LPNP, nun che autras autoritads federalas sajan cumpetentas. Tar l’adempliment d’incumbensas federalas tenor ils artitgels 2–6 LPNP procuran els che las autoritads e la publicitad vegnian infurmadas e cussegliadas en moda coordinada.[^58]
+<sup>2</sup> Els exequeschan la LPNP, nun che autras autoritads federalas sajan cumpetentas. Tar l’adempliment d’incumbensas federalas tenor ils artitgels 2–6 LPNP procuran els che las autoritads e la publicitad vegnian infurmadas e cussegliadas en moda coordinada.[^59]
 
 <sup>3</sup> Sche autras autoritads federalas èn cumpetentas per l’execuziun, coopereschan il UFAM, il UFC ed il UVIAS tenor l’artitgel 3 alinea 4.
 
 <sup>4</sup> La Cumissiun federala per la protecziun da la natira e da la patria (CFNP) e la Cumissiun federala dals monuments istorics (CFMI) èn las cumissiuns spezialisadas consultativas da la Confederaziun en dumondas da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments.
 
-###### Art. 24[^59] Organisaziun da la CFNP e da la CFMI
+###### Art. 24[^60] Organisaziun da la CFNP e da la CFMI
 
 <sup>1</sup> La CFNP e la CFMI sa cumponan mintgamai da maximalmain 15 commembers. Per lur cumposiziun vegnan resguardadas las enconuschientschas spezialisadas sco er ils singuls champs d’incumbensas ed ils differents territoris linguistics. Il Cussegl federal elegia ils commembers e designescha il president. Dal rest s’organiseschan las cumissiuns sezzas.
 
 <sup>2</sup> Sin dumonda da la CFNP e da la CFMI pon il UFAM, il UFC ed il UVIAS nominar persunas cun enconuschientschas spezialas sco consulents permanents. Entaifer lur secturs spezials cusseglian quests consulents las cumissiuns sco er il UFAM, il UFC ed il UVIAS.
 
-<sup>3</sup> Il DATEC approvescha il reglament da gestiun da la CFNP, il Departament federal da l’intern (DFI) approvescha quel da la CFMI.[^60]
+<sup>3</sup> Il DATEC approvescha il reglament da gestiun da la CFNP, il Departament federal da l’intern (DFI) approvescha quel da la CFMI.[^61]
 
 <sup>4</sup> Il UFAM ed il UFC mainan ils secretariats. Il UFAM, il UFC ed il UVIAS indemniseschan quels proporziunalmain a quint dals credits correspundents.
 
-<sup>5</sup> La CFNP e la CFMI suttamettan annualmain al DATEC respectivamain al DFI in rapport davart lur activitad.[^61]
+<sup>5</sup> La CFNP e la CFMI suttamettan annualmain al DATEC respectivamain al DFI in rapport davart lur activitad.[^62]
 
-###### Art. 25 Incumbensas da la CFNP e da la CFMI[^62]
+###### Art. 25 Incumbensas da la CFNP e da la CFMI[^63]
 
 <sup>1</sup>
 
 La CFNP e la CFMI han en spezial las suandantas incumbensas:
 
-- a.[^63] ellas cusseglian ils departaments en dumondas fundamentalas da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments;
+- a.[^64] ellas cusseglian ils departaments en dumondas fundamentalas da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments;
 - b. ellas coopereschan sco posts consultativs a l’execuziun da la LPNP;
 - c. ellas coopereschan a la preparaziun ed a l’actualisaziun dals inventaris d’objects d’impurtanza naziunala;
-- d.[^64] ellas giuditgeschan dumondas da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments per mauns da las autoritads federalas e chantunalas che han d’ademplir incumbensas federalas tenor l’artitgel 2 LPNP (art. 7 ed 8 LPNP);
-- e.[^65] ellas elavuran expertisas spezialas (art. 17*a* LPNP), sch’in project, che n’è betg ina incumbensa federala tenor l’artitgel 2 LPNP, pudess donnegiar in object che figurescha en in inventari federal tenor l’artitgel 5 LPNP u che ha in’autra impurtanza particulara.
+- d.[^65] ellas giuditgeschan dumondas da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments per mauns da las autoritads federalas e chantunalas che han d’ademplir incumbensas federalas tenor l’artitgel 2 LPNP (art. 7 ed 8 LPNP);
+- e.[^66] ellas elavuran expertisas spezialas (art. 17*a* LPNP), sch’in project, che n’è betg ina incumbensa federala tenor l’artitgel 2 LPNP, pudess donnegiar in object che figurescha en in inventari federal tenor l’artitgel 5 LPNP u che ha in’autra impurtanza particulara.
 
 <sup>2</sup>
 
 Plinavant ha la CFMI las suandantas incumbensas:
 
 - a. sin dumonda dal UFC prenda ella posiziun davart dumondas d’agids finanzials en il sectur da la tgira da monuments;
-- b. ella tgira la collavuraziun ed il barat scientific cun tut ils circuls interessads e promova las lavurs da basa praticas e teoreticas.[^66]
+- b. ella tgira la collavuraziun ed il barat scientific cun tut ils circuls interessads e promova las lavurs da basa praticas e teoreticas.[^67]
 
-<sup>3</sup> Ils commembers da la CFMI, ils consulents sco er autras persunas qualifitgadas pon vegnir incumbensads dal UFC sco experts per cussegliar e per accumpagnar ils chantuns tar l’execuziun da mesiras.[^67]
+<sup>3</sup> Ils commembers da la CFMI, ils consulents sco er autras persunas qualifitgadas pon vegnir incumbensads dal UFC sco experts per cussegliar e per accumpagnar ils chantuns tar l’execuziun da mesiras.[^68]
 
 ###### Art. 26 Incumbensas dals chantuns
 
-<sup>1</sup> Ils chantuns procuran che las incumbensas constituziunalas e legalas vegnian exequidas en moda adequata ed efficazia. Per quest intent designeschan els uffizis sco posts spezialisads per la protecziun da la natira, per la protecziun da la patria e per la tgira da monuments e communitgeschan questas designaziuns al UFAM, al UFC u al UVIAS.[^68]
+<sup>1</sup> Ils chantuns procuran che las incumbensas constituziunalas e legalas vegnian exequidas en moda adequata ed efficazia. Per quest intent designeschan els uffizis sco posts spezialisads per la protecziun da la natira, per la protecziun da la patria e per la tgira da monuments e communitgeschan questas designaziuns al UFAM, al UFC u al UVIAS.[^69]
 
-<sup>2</sup> En connex cun lur activitads che han in effect sin il territori (art. 1 da l’Ordinaziun dals 2 d’october 1989[^69] davart la planisaziun dal territori) resguardan ils chantuns las mesiras, per las qualas la Confederaziun paja agids finanzials u indemnisaziuns tenor questa ordinaziun. En spezial procuran els ch’ils plans e las prescripziuns, che reglan l’utilisaziun admissibla dal terren en il senn da la legislaziun davart la planisaziun dal territori, tegnian quint da las mesiras da protecziun.
+<sup>2</sup> En connex cun lur activitads che han in effect sin il territori (art. 1 da l’Ordinaziun dals 2 d’october 1989[^70] davart la planisaziun dal territori) resguardan ils chantuns las mesiras, per las qualas la Confederaziun paja agids finanzials u indemnisaziuns tenor questa ordinaziun. En spezial procuran els ch’ils plans e las prescripziuns, che reglan l’utilisaziun admissibla dal terren en il senn da la legislaziun davart la planisaziun dal territori, tegnian quint da las mesiras da protecziun.
 
 ###### Art. 27 Communicaziun da decrets e da disposiziuns
 
-<sup>1</sup> Ils chantuns communitgeschan al UFAM, al UFC u al UVIAS lur decrets davart la protecziun da la natira, davart la protecziun da la patria e davart la tgira da monuments.[^70]
+<sup>1</sup> Ils chantuns communitgeschan al UFAM, al UFC u al UVIAS lur decrets davart la protecziun da la natira, davart la protecziun da la patria e davart la tgira da monuments.[^71]
 
 <sup>2</sup>
 
@@ -404,20 +410,20 @@ Las autoritads cumpetentas communitgeschan las suandantas disposiziuns al UFAM:
 - b. l’allontanament da la vegetaziun da las rivas (art. 22 al. 2 e 3 LPNP);
 - c. disposiziuns da constataziun en la protecziun dals biotops e da las spezias (art. 14 al. 4);
 - d. disposiziuns da restabiliment (art. 24*e* LPNP);
-- e.[^71] disposiziuns che concernan edifizis, stabiliments e midadas dal terren en biotops d’impurtanza naziunala (art. 18*a* LPNP) u en cuntradas da palì (art. 23*b* LPNP);
-- f.[^72] approvaziuns da planisaziuns d’utilisaziun (art. 26 da la Lescha dals 22 da zercladur 1979[^73] davart la planisaziun dal territori), sch’i vegnan donnegiadas cuntradas, biotops e cuntradas da palì d’impurtanza naziunala.
+- e.[^72] disposiziuns che concernan edifizis, stabiliments e midadas dal terren en biotops d’impurtanza naziunala (art. 18*a* LPNP) u en cuntradas da palì (art. 23*b* LPNP);
+- f.[^73] approvaziuns da planisaziuns d’utilisaziun (art. 26 da la Lescha dals 22 da zercladur 1979[^74] davart la planisaziun dal territori), sch’i vegnan donnegiadas cuntradas, biotops e cuntradas da palì d’impurtanza naziunala.
 
 <sup>3</sup> Sche la CFNP, la CFMI, il UFAM, il UFC u il UVIAS han cooperà ad in project en il senn da l’artitgel 2, als communitgescha l’autoritad cumpetenta la disposiziun correspundenta, sch’els giavischan quai.
 
-###### Art. 27a[^74] Surveglianza e controlla dal success
+###### Art. 27a[^75] Surveglianza e controlla dal success
 
 <sup>1</sup> Il UFAM procura per la surveglianza da la diversitad biologica e coordinescha questa surveglianza cun autras mesiras da l’observaziun da l’ambient. Ils chantuns pon cumplettar questa surveglianza. Els coordineschan la surveglianza cun il UFAM ed al mettan a disposiziun lur actas.
 
 <sup>2</sup> Il UFAM, il UFC ed il UVIAS fan controllas dal success per examinar, co che las mesiras legalas vegnan exequidas e sch’ellas èn adequatas. Els collavuran stretgamain cun ils uffizis federals e cun ils chantuns pertutgads.
 
-###### Art. 27b[^75] Geoinfurmaziun
+###### Art. 27b[^76] Geoinfurmaziun
 
-Il UFAM prescriva ils models da geodatas e da represchentaziun minimals, per ils quals el è designà sco post federal spezialisà en l’agiunta 1 da l’Ordinaziun dals 21 da matg 2008[^76] davart la geoinfurmaziun.
+Il UFAM prescriva ils models da geodatas e da represchentaziun minimals, per ils quals el è designà sco post federal spezialisà en l’agiunta 1 da l’Ordinaziun dals 21 da matg 2008[^77] davart la geoinfurmaziun.
 
 # 5. secziun Disposiziuns finalas
 
@@ -425,8 +431,8 @@ Il UFAM prescriva ils models da geodatas e da represchentaziun minimals, per ils
 
 Ils suandants decrets vegnan abolids:
 
-- a. Ordinaziun executiva dals 27 da december 1966[^77] tar la Lescha federala davart la protecziun da la natira e da la patria;
-- b. Conclus dal Cussegl federal dals 6 da zercladur 1988[^78] davart l’applicaziun da l’artitgel 18*d* LPNP.
+- a. Ordinaziun executiva dals 27 da december 1966[^78] tar la Lescha federala davart la protecziun da la natira e da la patria;
+- b. Conclus dal Cussegl federal dals 6 da zercladur 1988[^79] davart l’applicaziun da l’artitgel 18*d* LPNP.
 
 ###### Art. 29 Disposiziun transitorica
 
@@ -435,12 +441,12 @@ Ils suandants decrets vegnan abolids:
 Fin ch’il Cussegl federal n’ha betg designà ils biotops d’impurtanza naziunala (art. 16) e las cuntradas da palì da bellezza particulara e d’impurtanza naziunala (art. 22) e fin ch’ils singuls inventaris n’èn betg terminads:
 
 - a. procuran ils chantuns cun mesiras immediatas adequatas ch’il stadi dals biotops, che vegnan considerads sco d’impurtanza naziunala sin basa da las enconuschientschas e da las actas existentas, na daventia betg mender;
-- b.[^79] fixescha il UFAM – en cas da dumondas da contribuziun – l’impurtanza d’in biotop u d’ina cuntrada da palì en il cas singul sin basa da las enconuschientschas e da las actas existentas;
-- c.[^80] procuran ils chantuns cun mesiras immediatas adequatas ch’il stadi da las cuntradas da palì, che vegnan consideradas sco da bellezza particulara e d’impurtanza naziunala sin basa da las enconuschientschas e da las actas existentas, na daventia betg mender.
+- b.[^80] fixescha il UFAM – en cas da dumondas da contribuziun – l’impurtanza d’in biotop u d’ina cuntrada da palì en il cas singul sin basa da las enconuschientschas e da las actas existentas;
+- c.[^81] procuran ils chantuns cun mesiras immediatas adequatas ch’il stadi da las cuntradas da palì, che vegnan consideradas sco da bellezza particulara e d’impurtanza naziunala sin basa da las enconuschientschas e da las actas existentas, na daventia betg mender.
 
-<sup>2</sup> La finanziaziun tenor l’alinea 1 literas a e b sa drizza tenor ils artitgels 17 e 18, la finanziaziun tenor l’alinea 1 litera c sa drizza tenor l’artitgel 22.[^81]
+<sup>2</sup> La finanziaziun tenor l’alinea 1 literas a e b sa drizza tenor ils artitgels 17 e 18, la finanziaziun tenor l’alinea 1 litera c sa drizza tenor l’artitgel 22.[^82]
 
-<sup>3</sup> Las autoritads ed ils uffizis da la Confederaziun sco er da ses instituts e da ses manaschis prendan là, nua ch’els èn cumpetents tenor la legislaziun federala speziala applitgabla, las mesiras immediatas tenor l’alinea 1 literas a e c.[^82]
+<sup>3</sup> Las autoritads ed ils uffizis da la Confederaziun sco er da ses instituts e da ses manaschis prendan là, nua ch’els èn cumpetents tenor la legislaziun federala speziala applitgabla, las mesiras immediatas tenor l’alinea 1 literas a e c.[^83]
 
 ###### Art. 30 Entrada en vigur
 
@@ -896,82 +902,83 @@ Agiunta 4
 [^1]: SR 451
 [^2]: SR 814.01
 [^3]: SR 0.455
-[^4]: Versiun tenor la cifra I da la O dals 19 da zercl. 2000, en vigur dapi il 1. d’avust 2000 (AS 2000 1869).
-[^5]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^6]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^4]: Versiun tenor la cifra I da l’O dals 19 da zer. 2000, en vigur dapi il 1. d’avust 2000 (AS 2000 1869).
+[^5]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^6]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
 [^7]: SR 700
-[^8]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^9]: La designaziun da l’unitad administrativa è vegnida adattada, applitgond l’art. 16 al. 3 da la O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937). Questa adattaziun è vegnida fatga en tut il text.
-[^10]: Il circul da l’unitad administrativa pertutgada è vegnì adattà, applitgond l’art. 16 al. 3 da la O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937). Questa adattaziun è vegnida fatga en tut il text.
-[^11]: Versiun tenor la cifra II 1 da la O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
-[^12]: Versiun tenor la cifra II 1 da la O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
-[^13]: Versiun tenor la cifra II 1 da la O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
-[^14]: Abolì tras la cifra I da la O dals 18 da dec. 1995, cun effect dapi il 1. da favr. 1996 (AS 1996 225).
-[^15]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^16]: Versiun tenor la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^17]: Integrà tras la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^18]: Integrà tras la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^19]: Versiun tenor la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^20]: Versiun tenor la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^21]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^22]: Abolì tras la cifra I da la O dals 18 da dec. 1995, cun effect dapi il 1. da favr. 1996 (AS 1996 225).
-[^23]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^24]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^25]: Integrà tras la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^26]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^27]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^28]: Versiun tenor la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^29]: Versiun tenor la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^30]: Versiun tenor la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^31]: Integrà tras la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^32]: Versiun tenor la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^33]: SR 616.1
-[^34]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^35]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^36]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^37]: Integrà tras la cifra I da la O dals 18 da dec. 1995 (AS 1996 225). Versiun tenor la cifra I 1 da la O dals 2 da favr. 2011 (ulteriur svilup da las cunvegnas da program en il sectur da l’ambient), en vigur dapi il 1. da mars 2011 (AS 2011 649).
-[^38]: Versiun tenor la cifra I 2 da la O dals 28 da schan. 2015 davart adattaziuns d’ordinaziuns en il sectur da l’ambient, en spezial concernent las cunvegnas da program per la perioda 2016–2019, en vigur dapi il 1. da mars 2015 (AS 2015 427).
-[^39]: Versiun tenor la cifra I da la O dals 19 da zercl. 2000, en vigur dapi il 1. d’avust 2000 (AS 2000 1869).
-[^40]: SR 910.13
-[^41]: Integrà tras la cifra I da la O dals 18 da dec. 1995 (AS 1996 225). Versiun tenor la cifra 3 da l’agiunta 9 tar l’O dals 23 d’oct. 2013 davart ils pajaments directs, en vigur dapi il 1. da schan. 2014 (AS 2013 4145).
-[^42]: Abolì tras la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, cun effect dapi il 1. da schan. 2008 (AS 2007 5823).
-[^43]: Versiun tenor la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^44]: Versiun tenor la cifra I 1 da la O dals 2 da favr. 2011 (ulteriur svilup da las cunvegnas da program en il sectur da l’ambient), en vigur dapi il 1. da mars 2011 (AS 2011 649).
-[^45]: Versiun tenor la cifra 3 da l’agiunta 9 tar l’O dals 23 d’oct. 2013 davart ils pajaments directs, en vigur dapi il 1. da schan. 2014 (AS 2013 4145).
-[^46]: SR 910.13
-[^47]: SR 922.0
-[^48]: Versiun tenor la cifra I da la O dals 19 da zercl. 2000, en vigur dapi il 1. d’avust 2000 (AS 2000 1869)
-[^49]: Integrà tras la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^50]: Versiun tenor la cifra II 1 da la O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
-[^51]: Integrà tras la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^52]: Integrà tras la cifra I da la O dals 18 da dec. 1995 (AS 1996 225). Versiun tenor la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^53]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^54]: Versiun tenor la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^55]: Integrà tras la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^56]: Versiun tenor la cifra I 4 da la O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
-[^57]: Rectifitgà tenor la cifra I da la O dals 18 da dec. 1995 (AS 1996 225), tenor la cifra II 1 da la O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun (AS 2000 703) e tenor l’art. 16 al. 3 da la O dals 17 da nov. 2004 davart las publicaziuns uffizialas, en vigur dapi il 1. da schan. 2005 (AS 2004 4937).
-[^58]: Versiun tenor la cifra 1 da l’agiunta 2 da la O dals 29 da mars 2017 davart l’inventari federal da las cuntradas e dals monuments natirals, en vigur dapi il 1. da zer. 2017 (AS 2017 2815).
-[^59]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^60]: Versiun tenor la cifra II 1 da la O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
-[^61]: Versiun tenor la cifra II 1 da la O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
-[^62]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 ( AS 1996 225).
-[^63]: Versiun tenor la cifra II 1 da la O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
-[^64]: Versiun tenor la cifra II 1 da la O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
-[^65]: Integrà tras la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^66]: Integrà tras la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^67]: Integrà tras la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^68]: Versiun da la frasa tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^69]: [AS 1989 1985, 1996 1534. AS 2000 2047 Art. 50]. Vesair ussa la O dals 28 da zercl. 2000 davart la planisaziun dal territori (SR 700.1).
-[^70]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^71]: Integrà tras la cifra I I 1 da la O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
-[^72]: Integrà tras la cifra II da la O dals 2 d’avrigl 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^73]: SR 700
-[^74]: Integrà tras la cifra I da la O dals 19 da zercl. 2000, en vigur dapi il 1. d’avust 2000 (AS 2000 1869).
-[^75]: Integrà tras l’agiunta 2 cifra 2 da la O dals 21 da matg 2008 davart la geoinfurmaziun, en vigur dapi il 1. da fanadur 2008 (AS 2008 2809).
-[^76]: SR 510.620
-[^77]: [AS 1966 1646, 1977 2273 cifra I 41, 1985 670 cifra I 5, 1986 988]
-[^78]: Betg publitgà en la AS.
-[^79]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^80]: Versiun tenor la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
-[^81]: Versiun tenor la cifra I 2 da la O dals 28 da schan. 2015 davart adattaziuns d’ordinaziuns en il sectur da l’ambient, en spezial concernent las cunvegnas da program per la perioda 2016–2019, en vigur dapi il 1. da mars 2015 (AS 2015 427).
-[^82]: Integrà tras la cifra I da la O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^8]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^9]: La designaziun da l’unitad administrativa è vegnida adattada, applitgond l’art. 16 al. 3 da l’O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937). Questa adattaziun è vegnida fatga en tut il text.
+[^10]: Il circul da l’unitad administrativa pertutgada è vegnì adattà, applitgond l’art. 16 al. 3 da l’O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937). Questa adattaziun è vegnida fatga en tut il text.
+[^11]: Versiun tenor la cifra II 1 da l’O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
+[^12]: Versiun tenor la cifra II 1 da l’O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
+[^13]: Versiun tenor la cifra II 1 da l’O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
+[^14]: Versiun tenor la cifra I da l’O dals 25 da zer. 2025, en vigur dapi il 1. d’avust 2025 (AS 2025 449).
+[^15]: SR 520.31
+[^16]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^17]: Versiun tenor la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^18]: Integrà tras la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^19]: Integrà tras la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^20]: Versiun tenor la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^21]: Versiun tenor la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^22]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^23]: Abolì tras la cifra I da l’O dals 18 da dec. 1995, cun effect dapi il 1. da favr. 1996 (AS 1996 225).
+[^24]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^25]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^26]: Integrà tras la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^27]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^28]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^29]: Versiun tenor la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^30]: Versiun tenor la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^31]: Versiun tenor la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^32]: Integrà tras la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^33]: Versiun tenor la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^34]: SR 616.1
+[^35]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^36]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^37]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^38]: Integrà tras la cifra I da l’O dals 18 da dec. 1995 (AS 1996 225). Versiun tenor la cifra I 1 da l’O dals 2 da favr. 2011 (ulteriur svilup da las cunvegnas da program en il sectur da l’ambient), en vigur dapi il 1. da mars 2011 (AS 2011 649).
+[^39]: Versiun tenor la cifra I 2 da l’O dals 28 da schan. 2015 davart adattaziuns d’ordinaziuns en il sectur da l’ambient, en spezial concernent las cunvegnas da program per la perioda 2016–2019, en vigur dapi il 1. da mars 2015 (AS 2015 427).
+[^40]: Versiun tenor la cifra I da l’O dals 19 da zer. 2000, en vigur dapi il 1. d’avust 2000 (AS 2000 1869).
+[^41]: SR 910.13
+[^42]: Integrà tras la cifra I da l’O dals 18 da dec. 1995 (AS 1996 225). Versiun tenor la cifra 3 da l’agiunta 9 da l’O dals 23 d’oct. 2013 davart ils pajaments directs, en vigur dapi il 1. da schan. 2014 (AS 2013 4145).
+[^43]: Abolì tras la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, cun effect dapi il 1. da schan. 2008 (AS 2007 5823).
+[^44]: Versiun tenor la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^45]: Versiun tenor la cifra I 1 da l’O dals 2 da favr. 2011 (ulteriur svilup da las cunvegnas da program en il sectur da l’ambient), en vigur dapi il 1. da mars 2011 (AS 2011 649).
+[^46]: Versiun tenor la cifra 3 da l’agiunta 9 da l’O dals 23 d’oct. 2013 davart ils pajaments directs, en vigur dapi il 1. da schan. 2014 (AS 2013 4145).
+[^47]: SR 910.13
+[^48]: SR 922.0
+[^49]: Versiun tenor la cifra I da l’O dals 19 da zer. 2000, en vigur dapi il 1. d’avust 2000 (AS 2000 1869).
+[^50]: Integrà tras la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^51]: Versiun tenor la cifra II 1 da l’O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
+[^52]: Integrà tras la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^53]: Integrà tras la cifra I da l’O dals 18 da dec. 1995 (AS 1996 225). Versiun tenor la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^54]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^55]: Versiun tenor la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^56]: Integrà tras la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^57]: Versiun tenor la cifra I 4 da l’O dals 7 da nov. 2007 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5823).
+[^58]: Rectifitgà tenor la cifra I da l’O dals 18 da dec. 1995 (AS 1996 225), tenor la cifra II 1 da l’O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun (AS 2000 703) e tenor l’art. 16 al. 3 da l’O dals 17 da nov. 2004 davart las publicaziuns uffizialas, en vigur dapi il 1. da schan. 2005 (AS 2004 4937).
+[^59]: Versiun tenor la cifra 1 da l’agiunta 2 da l’O dals 29 da mars 2017 davart l’inventari federal da las cuntradas e dals monuments natirals, en vigur dapi il 1. da zer. 2017 (AS 2017 2815).
+[^60]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^61]: Versiun tenor la cifra II 1 da l’O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
+[^62]: Versiun tenor la cifra II 1 da l’O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
+[^63]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^64]: Versiun tenor la cifra II 1 da l’O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
+[^65]: Versiun tenor la cifra II 1 da l’O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
+[^66]: Integrà tras la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^67]: Integrà tras la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^68]: Integrà tras la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^69]: Versiun da la frasa tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^70]: [AS 1989 1985, 1996 1534. AS 2000 2047 art. 50]. Guardar ussa la O dals 28 da zer. 2000 davart la planisaziun dal territori (SR 700.1).
+[^71]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^72]: Integrà tras la cifra I I 1 da l’O dals 2 da favr. 2000 tar la LF davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000 (AS 2000 703).
+[^73]: Integrà tras la cifra II da l’O dals 2 d’avrigl 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^74]: SR 700
+[^75]: Integrà tras la cifra I da l’O dals 19 da zer. 2000, en vigur dapi il 1. d’avust 2000 (AS 2000 1869).
+[^76]: Integrà tras l’agiunta 2 cifra 2 da l’O dals 21 da matg 2008 davart la geoinfurmaziun, en vigur dapi il 1. da fanadur 2008 (AS 2008 2809).
+[^77]: SR 510.620
+[^78]: [AS 1966 1646, 1977 2273 cifra I 41, 1985 670 cifra I 5, 1986 988]
+[^79]: Betg publitgà en la AS.
+[^80]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^81]: Versiun tenor la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).
+[^82]: Versiun tenor la cifra I 2 da l’O dals 28 da schan. 2015 davart adattaziuns d’ordinaziuns en il sectur da l’ambient, en spezial concernent las cunvegnas da program per la perioda 2016–2019, en vigur dapi il 1. da mars 2015 (AS 2015 427).
+[^83]: Integrà tras la cifra I da l’O dals 18 da dec. 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 225).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage (OPN)"
 short: "OPN"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20170601/fr/xml/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20170601-fr-xml-12.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20250801-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection de la nature et du paysage
 
 (OPN)
 
-du 16 janvier 1991 (État le 1<sup>er</sup> juin 2017)
+du 16 janvier 1991 (État le 1<sup>er</sup> août 2025)
 
 Le Conseil fédéral suisse,
 
@@ -40,11 +40,17 @@ Dans l’accomplissement des tâches de la Confédération prévues à l’art. 
 
 <sup>4</sup> L’OFEV, l’OFC et l’OFROU (al. 2) ainsi que les services cantonaux chargés de la protection de la nature, de la protection du paysage et de la conservation des monuments historiques (al. 3) déterminent dans le cadre de leur collaboration s’il est nécessaire de demander en vertu de l’art. 7 LPN une expertise de la commission fédérale compétente (art. 23, al. 2).[^13]
 
-###### Art. 3[^14]
+###### Art. 3[^14] Monuments culturels
 
-# Section 2 Soutien accordé par la Confédération à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques[^15]
+Sont considérés comme des monuments culturels au sens de l’art. 12, al. 1<sup>bis</sup>, let. a, LPN:
 
-###### Art. 4[^16] Aides financières globales
+- a. les biens culturels visés à l’art. 1, al. 1, let. a et b, de l’ordonnance du 29 octobre 2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d’urgence[^15];
+- b. les monuments culturels d’importance nationale ou régionale figurant dans des inventaires autres que l’inventaire fédéral des sites construits d’importance nationale à protéger en Suisse, établis et gérés par la Confédération en vertu de la LPN;
+- c. les monuments culturels d’importance nationale ou régionale auxquels des contributions fédérales ont été allouées en vertu de l’art. 13 LPN.
+
+# Section 2 Soutien accordé par la Confédération à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques[^16]
+
+###### Art. 4[^17] Aides financières globales
 
 <sup>1</sup> Les aides financières pour des mesures visant à conserver des objets dignes de protection au sens de l’art. 13 LPN sont en règle générale octroyées de manière globale sur la base d’une convention-programme.
 
@@ -61,7 +67,7 @@ La convention-programme a notamment pour objets:
 
 <sup>4</sup> L’OFEV, l’OFC et l’OFROU édictent des directives sur la procédure à suivre dans le cadre des conventions-programmes et sur les informations et documents relatifs aux objets de celles-ci.
 
-###### Art. 4a[^17] Aides financières au cas par cas
+###### Art. 4a[^18] Aides financières au cas par cas
 
 <sup>1</sup>
 
@@ -75,7 +81,7 @@ A titre exceptionnel, des contributions peuvent être allouées au cas par cas l
 
 <sup>3</sup> L’OFEV, l’OFC et l’OFROU édictent des directives sur la procédure à suivre pour l’octroi d’aides financières au cas par cas et sur les informations et documents relatifs à la demande.
 
-###### Art. 4b[^18] Demande
+###### Art. 4b[^19] Demande
 
 <sup>1</sup> Le canton présente la demande d’aide financière à l’OFEV, à l’OFC ou à l’OFROU.
 
@@ -87,7 +93,7 @@ La demande portant sur une aide financière globale doit contenir les informatio
 - b. aux mesures probablement nécessaires pour atteindre les objectifs et leur réalisation;
 - c. à l’efficacité des mesures.
 
-###### Art. 5[^19] Taux de la subvention
+###### Art. 5[^20] Taux de la subvention
 
 <sup>1</sup>
 
@@ -110,7 +116,7 @@ Pour ce qui est de la conservation des monuments historiques, de l’archéologi
 
 <sup>4</sup> Exceptionnellement, les taux de subvention visés à l’al. 3 peuvent être relevés à 45 %, s’il est établi que le taux prévu ne permet pas de financer les mesures dont l’exécution est indispensable.
 
-###### Art. 6[^20] Frais subventionnables
+###### Art. 6[^21] Frais subventionnables
 
 Seuls les frais effectifs et imposés par l’exécution appropriée des tâches sont subventionnables.
 
@@ -123,34 +129,34 @@ L’allocation d’une aide financière pour un objet peut notamment être liée
 - a. l’objet est mis sous protection de façon permanente ou pour une période déterminée;
 - b. l’objet est conservé dans un état conforme au but de la subvention; toute modification de cet état exige l’approbation de l’OFEV, de l’OFC ou de l’OFROU;
 - c. le bénéficiaire de la subvention présente périodiquement un rapport sur l’état de l’objet;
-- d.[^21] une personne désignée par l’OFEV, l’OFC ou l’OFROU peut, pendant l’exécution des travaux, procéder à tout examen qui lui paraîtra approprié;
-- e.[^22] …
-- f.[^23] tous les rapports et relevés graphiques et photographiques demandés sont remis gratuitement à l’OFEV, à l’OFC ou à l’OFROU;
-- g.[^24] une inscription durable indiquant le concours et la protection de la Confédération est apposée sur le monument.
+- d.[^22] une personne désignée par l’OFEV, l’OFC ou l’OFROU peut, pendant l’exécution des travaux, procéder à tout examen qui lui paraîtra approprié;
+- e.[^23] …
+- f.[^24] tous les rapports et relevés graphiques et photographiques demandés sont remis gratuitement à l’OFEV, à l’OFC ou à l’OFROU;
+- g.[^25] une inscription durable indiquant le concours et la protection de la Confédération est apposée sur le monument.
 - h. les travaux d’entretien nécessaires seront exécutés;
 - i. l’OFEV, l’OFC ou l’OFROU doivent être avisés immédiatement de tout changement de propriétaire ou de toute autre transformation de la situation juridique de l’objet;
 - k. l’état de l’objet peut être contrôlé;
 - l. l’objet est rendu accessible au public dans une mesure compatible avec sa destination.
 
-<sup>2</sup> L’OFEV, l’OFC et l’OFROU peuvent renoncer à exiger les documents visés à l’al. 1, let. f, si un archivage dans les règles de l’art et l’accès auprès du canton sont garantis.[^25]
+<sup>2</sup> L’OFEV, l’OFC et l’OFROU peuvent renoncer à exiger les documents visés à l’al. 1, let. f, si un archivage dans les règles de l’art et l’accès auprès du canton sont garantis.[^26]
 
-###### Art. 8[^26] Dérogations à l’obligation de faire mention au registre foncier
+###### Art. 8[^27] Dérogations à l’obligation de faire mention au registre foncier
 
 Dans la promesse d’octroi d’une subvention, l’OFEV, l’OFC ou l’OFROU délient les propriétaires fonciers de l’obligation de faire mention au registre foncier si les mesures de protection et d’entretien sont garanties autrement d’une façon équivalente. Ils tiennent compte de l’importance de l’objet, de sa mise en péril potentielle et des possibilités de protection juridique cantonales existantes.
 
-###### Art. 9[^27] Compétence pour l’octroi de subventions
+###### Art. 9[^28] Compétence pour l’octroi de subventions
 
-<sup>1</sup> L’octroi des aides financières relève de la compétence de l’OFEV, de l’OFC ou de l’OFROU.[^28]
+<sup>1</sup> L’octroi des aides financières relève de la compétence de l’OFEV, de l’OFC ou de l’OFROU.[^29]
 
 <sup>2</sup> La présente disposition vaut également pour les art. 14, 14*a* et – pour autant qu’il ne s’agisse pas de la mise en œuvre d’une procédure d’expropriation – 15 LPN.
 
-###### Art. 10[^29] Versement
+###### Art. 10[^30] Versement
 
 <sup>1</sup> Les aides financières globales sont versées par paiements échelonnés.
 
 <sup>2</sup> Les aides financières au cas par cas sont versées sur la base des décomptes vérifiés et approuvés par le service cantonal compétent.
 
-###### Art. 10a[^30] Compte rendu et contrôle
+###### Art. 10a[^31] Compte rendu et contrôle
 
 <sup>1</sup> Le canton rend compte chaque année à l’OFEV, à l’OFC ou à l’OFROU de l’utilisation des aides financières globales.
 
@@ -161,7 +167,7 @@ L’OFEV, l’OFC ou l’OFROU contrôle par sondages:
 - a. l’exécution de certaines mesures en fonction des objectifs de la convention-programme, de la décision ou du contrat;
 - b. l’utilisation des subventions versées.
 
-###### Art. 11[^31] Exécution imparfaite
+###### Art. 11[^32] Exécution imparfaite
 
 <sup>1</sup>
 
@@ -172,20 +178,20 @@ Dans le cadre d’aides financières globales, l’OFEV, l’OFC ou l’OFROU re
 
 <sup>2</sup> Si, dans le cas d’aides financières globales, il s’avère après la durée du programme que la prestation a été fournie de manière imparfaite, l’OFEV, l’OFC ou l’OFROU en exige l’exécution correcte par le canton; il lui fixe un délai raisonnable à cet effet.
 
-<sup>3</sup> Les effets juridiques de l’exécution imparfaite d’une prestation lorsque des aides financières ont été garanties au cas par cas et les demandes de restitution d’aides financières déjà versées sont régis par l’art. 28 de la loi du 5 octobre 1990 sur les subventions[^32].
+<sup>3</sup> Les effets juridiques de l’exécution imparfaite d’une prestation lorsque des aides financières ont été garanties au cas par cas et les demandes de restitution d’aides financières déjà versées sont régis par l’art. 28 de la loi du 5 octobre 1990 sur les subventions[^33].
 
-###### Art. 12 Subventions à des organisations[^33]
+###### Art. 12 Subventions à des organisations[^34]
 
-<sup>1</sup> Les organisations d’importance nationale qui se vouent à la protection de la nature, à la protection du paysage ou à la conservation des monuments historiques et qui demandent une aide financière en vertu de l’art. 14 LPN déposent leur requête, dûment motivée, auprès de l’OFEV de l’OFC ou de l’OFROU.[^34] La demande contiendra des renseignements détaillés (comptes et rapports) sur l’activité de l’association, permettant d’estimer dans quelle mesure cette dernière fournit des prestations d’intérêt public donnant droit à une subvention.
+<sup>1</sup> Les organisations d’importance nationale qui se vouent à la protection de la nature, à la protection du paysage ou à la conservation des monuments historiques et qui demandent une aide financière en vertu de l’art. 14 LPN déposent leur requête, dûment motivée, auprès de l’OFEV de l’OFC ou de l’OFROU.[^35] La demande contiendra des renseignements détaillés (comptes et rapports) sur l’activité de l’association, permettant d’estimer dans quelle mesure cette dernière fournit des prestations d’intérêt public donnant droit à une subvention.
 
 <sup>2</sup>
 
 Des aides financières pour des activités intéressant tout le pays peuvent également être allouées à:
 
 - a. des organisations internationales qui se vouent à la protection de la nature, à la protection du paysage ou à la conservation des monuments historiques;
-- b. des secrétariats prévus par les conventions internationales relatives à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques.[^35]
+- b. des secrétariats prévus par les conventions internationales relatives à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques.[^36]
 
-###### Art. 12a[^36] Recherche, formation, relations publiques
+###### Art. 12a[^37] Recherche, formation, relations publiques
 
 <sup>1</sup> Les demandes d’aides financières prévues à l’art. 14*a*, al. 1, LPN doivent être présentées à l’OFEV, à l’OFC ou à l’OFROU.
 
@@ -195,11 +201,11 @@ Des aides financières pour des activités intéressant tout le pays peuvent ég
 
 # Section 3 Protection de la flore et de la faune indigènes
 
-###### Art. 13[^37] Principe
+###### Art. 13[^38] Principe
 
 La protection de la flore et de la faune indigènes doit si possible être assurée par une exploitation agricole et sylvicole appropriée de leur espace vital (biotope). Cette tâche exige une collaboration entre les organes de l’agriculture et de la sylviculture, de la protection de la nature et du paysage, de la protection de l’environnement ainsi que de l’aménagement du territoire.
 
-###### Art. 14[^38] Protection des biotopes
+###### Art. 14[^39] Protection des biotopes
 
 <sup>1</sup> La protection des biotopes doit assurer, notamment de concert avec la compensation écologique (art. 15) et les dispositions relatives à la protection des espèces (art. 20), la survie de la flore et de la faune sauvage indigènes.
 
@@ -242,7 +248,7 @@ Une atteinte d’ordre technique qui peut entraîner la détérioration de bioto
 
 <sup>1</sup> La compensation écologique (art. 18*b*, al. 2, LPN) a notamment pour but de relier des biotopes isolés entre eux, ce au besoin en créant de nouveaux biotopes, de favoriser la diversité des espèces, de parvenir à une utilisation du sol aussi naturelle et modérée que possible, d’intégrer des éléments naturels dans les zones urbanisées et d’animer le paysage.
 
-<sup>2</sup> S’agissant de subventions pour des prestations écologiques particulières dans l’agriculture, la définition des contributions à la promotion de la biodiversité figurant dans l’ordonnance du 23 octobre 2013 sur les paiements directs[^39] est applicable.[^40]
+<sup>2</sup> S’agissant de subventions pour des prestations écologiques particulières dans l’agriculture, la définition des contributions à la promotion de la biodiversité figurant dans l’ordonnance du 23 octobre 2013 sur les paiements directs[^40] est applicable.[^41]
 
 ###### Art. 16 Désignation des biotopes d’importance nationale
 
@@ -254,9 +260,9 @@ Une atteinte d’ordre technique qui peut entraîner la détérioration de bioto
 
 <sup>1</sup> Les cantons, après avoir pris l’avis de l’OFEV, règlent les mesures de protection et d’entretien des biotopes d’importance nationale, ainsi que le financement de ces mesures.
 
-<sup>2</sup> et <sup>3</sup> …[^41]
+<sup>2 et <sup>3</sup></sup> …[^42]
 
-###### Art. 18[^42] Indemnités pour les biotopes et la compensation écologique
+###### Art. 18[^43] Indemnités pour les biotopes et la compensation écologique
 
 <sup>1</sup>
 
@@ -268,15 +274,15 @@ Le montant des indemnités globales pour la protection et l’entretien des biot
 - d. du degré de danger auquel sont exposés les objets à protéger;
 - e. de l’importance des mesures pour la connexion des biotopes et populations d’espèces à protéger;
 - f. de la qualité de la fourniture des prestations;
-- g. de la charge assumée par le canton au titre de la protection des sites marécageux et des biotopes.[^43]
+- g. de la charge assumée par le canton au titre de la protection des sites marécageux et des biotopes.[^44]
 
 <sup>2</sup> Le montant est négocié entre l’OFEV et le canton concerné.
 
 <sup>3</sup> Pour le reste, les art. 4 à 4*b* et 6 à 11 sont applicables.
 
-###### Art. 19[^44] Rapport avec les prestations écologiques dans l’agriculture
+###### Art. 19[^45] Rapport avec les prestations écologiques dans l’agriculture
 
-Il convient de déduire, des indemnités prévues à l’art. 18, les contributions versées pour la même prestation écologique fournie sur une surface agricole utile ou sur la surface de l’exploitation agricole conformément aux art. 55 à 62 de l’ordonnance du 23 octobre 2013 sur les paiements directs[^45].
+Il convient de déduire, des indemnités prévues à l’art. 18, les contributions versées pour la même prestation écologique fournie sur une surface agricole utile ou sur la surface de l’exploitation agricole conformément aux art. 55 à 62 de l’ordonnance du 23 octobre 2013 sur les paiements directs[^46].
 
 ###### Art. 20 Protection des espèces
 
@@ -284,7 +290,7 @@ Il convient de déduire, des indemnités prévues à l’art. 18, les contributi
 
 <sup>2</sup>
 
-En plus des animaux protégés figurant dans la loi du 20 juin 1986 sur la chasse[^46], les espèces désignées dans l’annexe 3 sont considérées comme protégées. Il est interdit:
+En plus des animaux protégés figurant dans la loi du 20 juin 1986 sur la chasse[^47], les espèces désignées dans l’annexe 3 sont considérées comme protégées. Il est interdit:
 
 - a. de tuer, blesser ou capturer les animaux de ces espèces ainsi que d’endommager, détruire ou enlever leurs oeufs, larves, pupes, nids ou lieux d’incubation;
 - b. de les emporter, envoyer, mettre en vente, exporter, remettre à d’autres personnes, acquérir ou prendre sous sa garde, morts ou vivants, y compris leurs oeufs, larves, pupes et nids, ou d’apporter son concours à de tels actes.
@@ -296,25 +302,25 @@ L’autorité compétente peut accorder d’autres autorisations exceptionnelles
 - a. si ces mesures servent à maintenir la diversité biologique;
 - b. pour des atteintes d’ordre technique, qui s’imposent à l’endroit prévu et qui correspondent à un intérêt prépondérant. L’auteur de l’atteinte doit être tenu de prendre des mesures pour assurer la meilleure protection possible, ou, à défaut, le remplacement adéquat des espèces concernées.
 
-<sup>4</sup> Les cantons, après avoir pris l’avis de l’OFEV, règlent la protection appropriée des espèces végétales et animales mentionnées à l’annexe 4.[^47]
+<sup>4</sup> Les cantons, après avoir pris l’avis de l’OFEV, règlent la protection appropriée des espèces végétales et animales mentionnées à l’annexe 4.[^48]
 
-<sup>5</sup> Quiconque contrevient aux al. 1 et 2 est punissable en vertu de l’art. 24*a* LPN.[^48]
+<sup>5</sup> Quiconque contrevient aux al. 1 et 2 est punissable en vertu de l’art. 24*a* LPN.[^49]
 
 ###### Art. 21 Réintroduction de plantes et d’animaux
 
-Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC), après entente avec les cantons concernés, peut autoriser la réintroduction d’espèces, sous-espèces et races autrefois indigènes et ne se trouvant plus à l’état sauvage en Suisse, pour autant:[^49]
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC), après entente avec les cantons concernés, peut autoriser la réintroduction d’espèces, sous-espèces et races autrefois indigènes et ne se trouvant plus à l’état sauvage en Suisse, pour autant:[^50]
 
 - a. qu’il existe un espace vital approprié de grandeur suffisante;
 - b. que les dispositions juridiques nécessaires soient prises pour assurer la protection de l’espèce;
 - c. qu’il n’en résulte pas d’inconvénients pour le maintien de la diversité des espèces et la conservation de leurs particularités génétiques.
 
-# Section 3a Marais et sites marécageux d’une beauté particulière et d’importance nationale[^50]
+# Section 3a Marais et sites marécageux d’une beauté particulière et d’importance nationale[^51]
 
-###### Art. 21a[^51] Protection des marais
+###### Art. 21a[^52] Protection des marais
 
 La désignation des marais d’une beauté particulière et d’importance nationale ainsi que leur protection et leur entretien sont régis par les art. 16 à 19.
 
-###### Art. 22[^52] Protection des sites marécageux
+###### Art. 22[^53] Protection des sites marécageux
 
 <sup>1</sup> La désignation des sites marécageux d’une beauté particulière et d’importance nationale ainsi que la définition des buts visés par la protection sont réglées dans une ordonnance séparée (inventaire).
 
@@ -327,15 +333,15 @@ Le montant des indemnités globales pour la protection et l’entretien des site
 - a. de l’ampleur, de la qualité et de la complexité des mesures;
 - b. du degré de danger auquel sont exposés les objets à protéger;
 - c. de la qualité de la fourniture des prestations;
-- d. de la charge assumée par le canton au titre de la protection des sites marécageux et des biotopes.[^53]
+- d. de la charge assumée par le canton au titre de la protection des sites marécageux et des biotopes.[^54]
 
-<sup>3bis</sup> Le montant est négocié entre l’OFEV et le canton concerné. Pour le reste, les art. 4 à 4*b*, 6 à 11 et 18 et 19 s’appliquent à l’octroi des indemnités.[^54]
+<sup>3bis</sup> Le montant est négocié entre l’OFEV et le canton concerné. Pour le reste, les art. 4 à 4*b*, 6 à 11 et 18 et 19 s’appliquent à l’octroi des indemnités.[^55]
 
-<sup>4</sup> Les indemnités globales pour les biotopes d’importance nationale qui sont situés à l’intérieur de sites marécageux d’une beauté particulière et d’importance nationale sont régies par les art. 18 et 19.[^55]
+<sup>4</sup> Les indemnités globales pour les biotopes d’importance nationale qui sont situés à l’intérieur de sites marécageux d’une beauté particulière et d’importance nationale sont régies par les art. 18 et 19.[^56]
 
 # Section 4 Exécution
 
-###### Art. 23[^56] Organes fédéraux
+###### Art. 23[^57] Organes fédéraux
 
 <sup>1</sup>
 
@@ -347,52 +353,52 @@ Les services fédéraux chargés de la protection de la nature, de la protection
 
 <sup>2</sup> Ils exécutent la LPN, pour autant que d’autres autorités fédérales ne soient pas compétentes en la matière. Dans l’accomplissement des tâches de la Confédération au sens des art. 2 à 6 LPN, ils veillent à coordonner les informations et les conseils fournis aux autorités et au public.
 
-<sup>3</sup> Si d’autres autorités fédérales sont compétentes pour l’exécution, l’OFEV, l’OFC et l’OFROU collaborent à l’exécution en vertu de l’art. 3, al. 4, LPN.[^57]
+<sup>3</sup> Si d’autres autorités fédérales sont compétentes pour l’exécution, l’OFEV, l’OFC et l’OFROU collaborent à l’exécution en vertu de l’art. 3, al. 4, LPN.[^58]
 
 <sup>4</sup> La Commission fédérale pour la protection de la nature et du paysage (CFNP) et la Commission fédérale des monuments historiques (CFMH) sont les commissions consultatives compétentes de la Confédération pour les affaires touchant à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques.
 
-###### Art. 24[^58] Organisation de la CFNP et de la CFMH
+###### Art. 24[^59] Organisation de la CFNP et de la CFMH
 
 <sup>1</sup> La CFNP et la CFMH sont composées chacune de quinze membres au maximum. Elles sont formées de manière à ce que les connaissances techniques ainsi que les différents genres d’activités et les diverses régions linguistiques soient équitablement représentés. Le Conseil fédéral en élit les membres et désigne le président. Pour le reste, les commissions sont organisées de manière autonome.
 
 <sup>2</sup> L’OFEV, l’OFC et l’OFROU peuvent, sur la proposition de la CFNP et de la CFMH, nommer à la fonction de consultant des personnes qui possèdent des connaissances spéciales. Ces personnes conseillent les commissions, ainsi que l’OFEV, l’OFC et l’OFROU, dans leurs propres domaines d’activité.
 
-<sup>3</sup> Le règlement interne de la CFNP est soumis à l’approbation du DETEC et celui de la CFMH à l’approbation du Département fédéral de l’intérieur (DFI).[^59]
+<sup>3</sup> Le règlement interne de la CFNP est soumis à l’approbation du DETEC et celui de la CFMH à l’approbation du Département fédéral de l’intérieur (DFI).[^60]
 
 <sup>4</sup> L’OFEV et l’OFC se chargent des secrétariats. L’OFEV, l’OFC et l’OFROU les dédommagent en imputant les frais aux lignes budgétaires correspondantes.
 
-<sup>5</sup> La CFNP et la CFMH font chaque année rapport respectivement au DETEC et au DFI sur leurs activités.[^60]
+<sup>5</sup> La CFNP et la CFMH font chaque année rapport respectivement au DETEC et au DFI sur leurs activités.[^61]
 
-###### Art. 25 Tâches de la CFNP et de la CFMH[^61]
+###### Art. 25 Tâches de la CFNP et de la CFMH[^62]
 
 <sup>1</sup>
 
-La CFNP et la CFMH ont notamment les tâches suivantes:[^62]
+La CFNP et la CFMH ont notamment les tâches suivantes:[^63]
 
-- a.[^63] elles conseillent les départements sur toutes les questions fondamentales touchant à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques;
+- a.[^64] elles conseillent les départements sur toutes les questions fondamentales touchant à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques;
 - b. elles coopèrent, par leurs conseils, à l’application de la LPN;
 - c. elles coopèrent à l’élaboration et à la mise à jour des inventaires d’objets d’importance nationale;
-- d.[^64] elles établissent des expertises portant sur des questions de protection de la nature, de protection du paysage et de conservation des monuments historiques à l’intention des autorités fédérales et cantonales chargées d’accomplir des tâches de la Confédération au sens de l’art. 2 LPN (art. 7 et 8 LPN);
-- e.[^65] elles établissent des expertises spéciales (art. 17*a* LPN) lorsqu’un projet qui ne constitue pas une tâche fédérale au sens de l’art. 2 LPN pourrait porter préjudice à un objet figurant dans un inventaire de la Confédération au sens de l’art. 5 LPN ou ayant une importance particulière sur un autre plan.
+- d.[^65] elles établissent des expertises portant sur des questions de protection de la nature, de protection du paysage et de conservation des monuments historiques à l’intention des autorités fédérales et cantonales chargées d’accomplir des tâches de la Confédération au sens de l’art. 2 LPN (art. 7 et 8 LPN);
+- e.[^66] elles établissent des expertises spéciales (art. 17*a* LPN) lorsqu’un projet qui ne constitue pas une tâche fédérale au sens de l’art. 2 LPN pourrait porter préjudice à un objet figurant dans un inventaire de la Confédération au sens de l’art. 5 LPN ou ayant une importance particulière sur un autre plan.
 
 <sup>2</sup>
 
 La CFMH a en outre les tâches suivantes:
 
 - a. à la demande de l’OFC, elle donne son avis sur des demandes d’aides financières dans le domaine de la conservation des monuments historiques;
-- b. elle entretient une collaboration et des échanges scientifiques avec tous les milieux intéressés et encourage les travaux de base pratiques et théoriques.[^66]
+- b. elle entretient une collaboration et des échanges scientifiques avec tous les milieux intéressés et encourage les travaux de base pratiques et théoriques.[^67]
 
-<sup>3</sup> L’OFC peut charger des membres de la CFMH, des consultants ou des experts ayant des connaissances particulières de prodiguer aux cantons des conseils techniques lors de l’exécution de mesures et d’assurer le suivi des projets.[^67]
+<sup>3</sup> L’OFC peut charger des membres de la CFMH, des consultants ou des experts ayant des connaissances particulières de prodiguer aux cantons des conseils techniques lors de l’exécution de mesures et d’assurer le suivi des projets.[^68]
 
 ###### Art. 26 Tâches des cantons
 
-<sup>1</sup> Les cantons assurent une exécution adéquate et efficace des tâches fixées par la constitution et la loi. Ils désignent à cet effet les services officiels qui seront chargés de la protection de la nature, de la protection du paysage et de la conservation des monuments historiques et en informent l’OFEV, l’OFC ou l’OFROU.[^68]
+<sup>1</sup> Les cantons assurent une exécution adéquate et efficace des tâches fixées par la constitution et la loi. Ils désignent à cet effet les services officiels qui seront chargés de la protection de la nature, de la protection du paysage et de la conservation des monuments historiques et en informent l’OFEV, l’OFC ou l’OFROU.[^69]
 
-<sup>2</sup> Dans leurs activités ayant des effets sur l’organisation du territoire (art. 1 de l’O du 2 oct. 1989[^69] sur l’aménagement du territoire), les cantons prennent en considération les mesures pour lesquelles la Confédération alloue des aides financières ou des indemnités en vertu de la présente ordonnance. Ils veillent notamment à ce que les plans et prescriptions réglant l’utilisation admissible du sol au sens de la législation sur l’aménagement du territoire tiennent compte des mesures de protection.
+<sup>2</sup> Dans leurs activités ayant des effets sur l’organisation du territoire (art. 1 de l’O du 2 oct. 1989[^70] sur l’aménagement du territoire), les cantons prennent en considération les mesures pour lesquelles la Confédération alloue des aides financières ou des indemnités en vertu de la présente ordonnance. Ils veillent notamment à ce que les plans et prescriptions réglant l’utilisation admissible du sol au sens de la législation sur l’aménagement du territoire tiennent compte des mesures de protection.
 
 ###### Art. 27 Communication des textes légaux et des décisions
 
-<sup>1</sup> Les cantons communiquent à l’OFEV, à l’OFC ou à l’OFROU leurs actes normatifs concernant la protection de la nature, la protection du paysage et la conservation des monuments historiques.[^70]
+<sup>1</sup> Les cantons communiquent à l’OFEV, à l’OFC ou à l’OFROU leurs actes normatifs concernant la protection de la nature, la protection du paysage et la conservation des monuments historiques.[^71]
 
 <sup>2</sup>
 
@@ -402,20 +408,20 @@ Les autorités compétentes communiquent à l’OFEV les décisions suivantes:
 - b. suppression de la végétation des rives (art. 22, al. 2 et 3, LPN);
 - c. décisions de constatation dans le domaine de la protection des biotopes et des espèces (art. 14, al. 4);
 - d. décisions concernant la remise en état (art. 24*e* LPN);
-- e.[^71] décisions concernant les constructions, les installations et les modifications de la configuration du terrain dans les biotopes d’importance nationale (art. 18*a* LPN) ou les sites marécageux (art. 23*b* LPN);
-- f.[^72] approbation de plans d’affectation (art. 26 de la loi du 22 juin 1979 sur l’aménagement du territoire[^73]) s’ils portent atteinte à des paysages, des sites naturels, des biotopes ou des sites marécageux d’importance nationale.
+- e.[^72] décisions concernant les constructions, les installations et les modifications de la configuration du terrain dans les biotopes d’importance nationale (art. 18*a* LPN) ou les sites marécageux (art. 23*b* LPN);
+- f.[^73] approbation de plans d’affectation (art. 26 de la loi du 22 juin 1979 sur l’aménagement du territoire[^74]) s’ils portent atteinte à des paysages, des sites naturels, des biotopes ou des sites marécageux d’importance nationale.
 
 <sup>3</sup> Lorsque la CFNP, la CFMH, l’OFEV, l’OFC ou l’OFROU ont coopéré à un projet au sens de l’art. 2, l’autorité compétente leur communique sur demande les décisions y relatives.
 
-###### Art. 27a[^74] Surveillance et suivi
+###### Art. 27a[^75] Surveillance et suivi
 
 <sup>1</sup> L’OFEV veille à la surveillance de la diversité biologique et l’harmonise avec les autres mesures d’observation de l’environnement. Les cantons peuvent compléter cette surveillance. Ils coordonnent les mesures avec l’OFEV et lui mettent leurs dossiers à disposition.
 
 <sup>2</sup> L’OFEV, l’OFC et l’OFROU assurent un suivi afin d’examiner la mise en œuvre des mesures légales et leur efficacité. Ils y associent étroitement les offices fédéraux concernés et les cantons.
 
-###### Art. 27b[^75] Géoinformation
+###### Art. 27b[^76] Géoinformation
 
-L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^76].
+L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^77].
 
 # Section 5 Dispositions finales
 
@@ -423,8 +429,8 @@ L’OFEV prescrit les modèles de géodonnées et les modèles de représentatio
 
 Sont abrogées:
 
-- a. l’ordonnance d’exécution du 27 décembre 1966[^77] de la loi fédérale sur la protection de la nature et du paysage;
-- b. la décision du Conseil fédéral du 6 juin 1988[^78] concernant l’application de l’art. 18*d* LPN.
+- a. l’ordonnance d’exécution du 27 décembre 1966[^78] de la loi fédérale sur la protection de la nature et du paysage;
+- b. la décision du Conseil fédéral du 6 juin 1988[^79] concernant l’application de l’art. 18*d* LPN.
 
 ###### Art. 29 Disposition transitoire
 
@@ -433,12 +439,12 @@ Sont abrogées:
 Jusqu’à ce que le Conseil fédéral ait désigné les biotopes d’importance nationale (art. 16) ainsi que les sites marécageux d’une beauté particulière et d’importance nationale (art. 22) et tant que les différents inventaires ne sont pas complets:
 
 - a. les cantons veillent, par des mesures immédiates appropriées, à ce que l’état des biotopes considérés comme étant d’importance nationale sur la base des renseignements et des documents disponibles ne se détériore pas;
-- b.[^79] lors de demandes de subventions, l’OFEV détermine l’importance d’un biotope ou d’un site marécageux en procédant cas par cas, sur la base des renseignements et des documents disponibles;
-- c.[^80] les cantons veillent, par des mesures immédiates appropriées, à ce que l’état des sites marécageux considérés comme étant d’importance nationale sur la base des renseignements et des documents disponibles ne se détériore pas.
+- b.[^80] lors de demandes de subventions, l’OFEV détermine l’importance d’un biotope ou d’un site marécageux en procédant cas par cas, sur la base des renseignements et des documents disponibles;
+- c.[^81] les cantons veillent, par des mesures immédiates appropriées, à ce que l’état des sites marécageux considérés comme étant d’importance nationale sur la base des renseignements et des documents disponibles ne se détériore pas.
 
-<sup>2</sup> Le financement des mesures visées à l’al. 1, let. a et b, est régi par les art. 17 et 18, le financement de celles visées à l’al. 1, let. c, par l’art. 22.[^81]
+<sup>2</sup> Le financement des mesures visées à l’al. 1, let. a et b, est régi par les art. 17 et 18, le financement de celles visées à l’al. 1, let. c, par l’art. 22.[^82]
 
-<sup>3</sup> Les autorités, services, instituts et établissements fédéraux prennent les mesures immédiates prévues à l’al. 1, let. a et c, dans les domaines relevant de leur compétence en vertu de la législation fédérale spéciale y relative.[^82]
+<sup>3</sup> Les autorités, services, instituts et établissements fédéraux prennent les mesures immédiates prévues à l’al. 1, let. a et c, dans les domaines relevant de leur compétence en vertu de la législation fédérale spéciale y relative.[^83]
 
 ###### Art. 30 Entrée en vigueur
 
@@ -904,72 +910,73 @@ Annexe 4
 [^11]: Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
 [^12]: Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
 [^13]: Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^14]: Abrogé par le ch. I de l’O du 18 déc. 1995, avec effet au 1er fév. 1996 (RO 1996 225).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^16]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^17]: Introduit par le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^18]: Introduit par le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^19]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^20]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^22]: Abrogée par le ch. I de l’O du 18 déc. 1995, avec effet au 1er fév. 1996 (RO 1996 225).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 449).
+[^15]: RS 520.31
+[^16]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^17]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^18]: Introduit par le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^19]: Introduit par le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^20]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^21]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^23]: Abrogée par le ch. I de l’O du 18 déc. 1995, avec effet au 1er fév. 1996 (RO 1996 225).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^25]: Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^26]: Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^28]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^29]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^30]: Introduit par le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^31]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^32]: RS 616.1
-[^33]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^29]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^30]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^31]: Introduit par le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^32]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^33]: RS 616.1
 [^34]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
 [^35]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^36]: Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le ch. I 1 de l’O du 2 fév. 2011 (Développement des conventions-programmes dans le domaine de l’environnement), en vigueur depuis le 1er mars 2011 (RO 2011 649).
-[^37]: Nouvelle teneur selon le ch. I 2 de l’O du 28 jan. 2015 sur les adaptations d’ordonnances dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000 (RO 2000 1869).
-[^39]: RS 910.13
-[^40]: Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le ch. 3 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er jan. 2014 (RO 2013 4145).
-[^41]: Abrogés par le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, avec effet au 1er jan. 2008 (RO 2007 5823).
-[^42]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^43]: Nouvelle teneur selon le ch. I 1 de l’O du 2 fév. 2011 (Développement des conventions-programmes dans le domaine de l’environnement), en vigueur depuis le 1er mars 2011 (RO 2011 649).
-[^44]: Nouvelle teneur selon le ch. 3 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er jan. 2014 (RO 2013 4145).
-[^45]: RS 910.13
-[^46]: RS 922.0
-[^47]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000 (RO 2000 1869).
-[^48]: Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^49]: Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^50]: Introduite par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^51]: Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^53]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^54]: Introduit par le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^55]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er jan. 2008 (RO 2007 5823).
-[^56]: Mis à jour selon le ch. I de l’O du 18 déc. 1995 (RO 1996 225), le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703) et en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles, en vigueur depuis le 1er jan. 2005 (RO 2004 4937).
-[^57]: Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 29 mars 2017 concernant l’inventaire fédéral des paysages, sites et monuments naturels, en vigueur depuis le 1er juin 2017 (RO 2017 2815).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^59]: Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^37]: Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le ch. I 1 de l’O du 2 fév. 2011 (Développement des conventions-programmes dans le domaine de l’environnement), en vigueur depuis le 1er mars 2011 (RO 2011 649).
+[^38]: Nouvelle teneur selon le ch. I 2 de l’O du 28 janv. 2015 sur les adaptations d’ordonnances dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000 (RO 2000 1869).
+[^40]: RS 910.13
+[^41]: Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le ch. 3 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^42]: Abrogés par le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, avec effet au 1er janv. 2008 (RO 2007 5823).
+[^43]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^44]: Nouvelle teneur selon le ch. I 1 de l’O du 2 fév. 2011 (Développement des conventions-programmes dans le domaine de l’environnement), en vigueur depuis le 1er mars 2011 (RO 2011 649).
+[^45]: Nouvelle teneur selon le ch. 3 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^46]: RS 910.13
+[^47]: RS 922.0
+[^48]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000 (RO 2000 1869).
+[^49]: Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^50]: Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^51]: Introduite par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^52]: Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^54]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^55]: Introduit par le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^56]: Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^57]: Mis à jour selon le ch. I de l’O du 18 déc. 1995 (RO 1996 225), le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703) et en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles, en vigueur depuis le 1er janv. 2005 (RO 2004 4937).
+[^58]: Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 29 mars 2017 concernant l’inventaire fédéral des paysages, sites et monuments naturels, en vigueur depuis le 1er juin 2017 (RO 2017 2815).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
 [^60]: Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^61]: Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
 [^62]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^63]: Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
 [^64]: Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^65]: Introduite par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225)
-[^66]: Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^65]: Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^66]: Introduite par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225)
 [^67]: Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^68]: Nouvelle teneur de la phrase selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^69]: [RO 1989 1985, 1996 1534. RO 2000 2047 art. 50]. Voir actuellement l’O du 28 juin 2000 (RS 700.1).
-[^70]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^71]: Introduite par le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^72]: Introduite par le ch. II de l’O du 2 avril 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
-[^73]: RS 700
-[^74]: Introduit par le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000 (RO 2000 1869).
-[^75]: Introduit par le ch. 2 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
-[^76]: RS 510.620
-[^77]: [RO 1966 1703, 1967 288, 1970 888, 1977 2273 ch. I 41, 1985 670 ch. I 5, 1986 988]
-[^78]: Non publiée au RO.
-[^79]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^68]: Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^69]: Nouvelle teneur de la phrase selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^70]: [RO 1989 1985, 1996 1534. RO 2000 2047 art. 50]. Voir actuellement l’O du 28 juin 2000 (RS 700.1).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^72]: Introduite par le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^73]: Introduite par le ch. II de l’O du 2 avril 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
+[^74]: RS 700
+[^75]: Introduit par le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000 (RO 2000 1869).
+[^76]: Introduit par le ch. 2 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^77]: RS 510.620
+[^78]: [RO 1966 1703, 1967 288, 1970 888, 1977 2273 ch. I 41, 1985 670 ch. I 5, 1986 988]
+[^79]: Non publiée au RO.
 [^80]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
-[^81]: Nouvelle teneur selon le ch. I 2 de l’O du 28 jan. 2015 sur les adaptations d’ordonnances dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
-[^82]: Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^82]: Nouvelle teneur selon le ch. I 2 de l’O du 28 janv. 2015 sur les adaptations d’ordonnances dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
+[^83]: Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).

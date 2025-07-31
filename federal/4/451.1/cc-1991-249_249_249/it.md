@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Ordinanza del 16 gennaio 1991 sulla protezione della natura e del paesaggio (OPN)"
 short: "OPN"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20170601/it/xml/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20170601-it-xml-12.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20250801/it/xml/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20250801-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione della natura e del paesaggio
 
 (OPN)
 
-del 16 gennaio 1991 (Stato 1° giugno 2017)
+del 16 gennaio 1991 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -40,11 +40,17 @@ Nell’adempimento dei compiti della Confederazione giusta l’articolo 2 LPN e 
 
 <sup>4</sup> L’UFAM, l’UFC e l’USTRA (cpv. 2) e gli organi cantonali incaricati della protezione della natura, della protezione del paesaggio e della conservazione dei monumenti storici (cpv. 3) determinano nell’ambito della loro collaborazione se è necessario richiedere giusta l’articolo 7 LPN una perizia della commissione federale competente (art. 23 cpv. 2).[^13]
 
-###### Art. 3[^14]
+###### Art. 3[^14] Monumenti culturali
 
-# Sezione 2: Sostegno accordato dalla Confederazione alla protezione<br>della natura, alla protezione del paesaggio<br>e alla conservazione dei monumenti storici[^15]
+Sono considerati monumenti culturali secondo l’articolo 12 capoverso 1<sup>bis</sup> lettera a LPN:
 
-###### Art. 4[^16] Aiuti finanziari globali
+- a. i beni culturali di cui all’articolo 1 capoverso 1 lettere a e b dell’ordinanza del 29 ottobre 2014[^15] sulla protezione dei beni culturali in caso di conflitti armati, catastrofi e situazioni d’emergenza;
+- b. i monumenti culturali d’importanza nazionale o regionale elencati in inventari diversi dall’Inventario federale degli insediamenti svizzeri da proteggere d’importanza nazionale che la Confederazione compila e gestisce in virtù della LPN;
+- c. i monumenti culturali d’importanza nazionale o regionale per i quali sono stati concessi sussidi federali ai sensi dell’articolo 13 LPN.
+
+# Sezione 2: Sostegno accordato dalla Confederazione alla protezione<br>della natura, alla protezione del paesaggio<br>e alla conservazione dei monumenti storici[^16]
+
+###### Art. 4[^17] Aiuti finanziari globali
 
 <sup>1</sup> Gli aiuti finanziari per misure volte a conservare oggetti meritevoli di protezione secondo l’articolo 13 LPN sono concessi globalmente in virtù di un accordo programmatico.
 
@@ -61,7 +67,7 @@ Oggetto dell’accordo programmatico sono in particolare:
 
 <sup>4</sup> L’UFAM, l’UFC e l’USTRA emanano direttive relative alla procedura in materia di accordi programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto dell’accordo programmatico.
 
-###### Art. 4a[^17] Aiuti finanziari nel singolo caso
+###### Art. 4a[^18] Aiuti finanziari nel singolo caso
 
 <sup>1</sup>
 
@@ -75,7 +81,7 @@ In via eccezionale possono essere concessi aiuti finanziari nel singolo caso qua
 
 <sup>3</sup> L’UFAM, l’UFC e l’USTRA emanano direttive relative alla procedura per la concessione di aiuti finanziari nel singolo caso, nonché alle informazioni e ai documenti riguardanti la domanda.
 
-###### Art. 4b[^18] Domanda
+###### Art. 4b[^19] Domanda
 
 <sup>1</sup> Il Cantone presenta la domanda di aiuti finanziari all’UFAM, all’UFC o all’USTRA.
 
@@ -87,7 +93,7 @@ La domanda di aiuto finanziario globale contiene informazioni concernenti:
 - b. le misure che saranno probabilmente necessarie per il raggiungimento degli obiettivi e la relativa esecuzione;
 - c. l’efficacia delle misure.
 
-###### Art. 5[^19] Calcolo dei sussidi
+###### Art. 5[^20] Calcolo dei sussidi
 
 <sup>1</sup>
 
@@ -110,7 +116,7 @@ Nei settori della conservazione dei monumenti storici, dell’archeologia, della
 
 <sup>4</sup> In via eccezionale, l’aliquota del sussidio secondo il capoverso 3 può essere aumentata al massimo al 45 per cento se è comprovato che altrimenti le misure indispensabili non possono essere finanziate.
 
-###### Art. 6[^20] Spese sussidiabili
+###### Art. 6[^21] Spese sussidiabili
 
 Sono sussidiabili solo le spese effettive e necessarie per l’opportuna esecuzione delle misure.
 
@@ -123,34 +129,34 @@ L’assegnazione di un aiuto finanziario per un oggetto può segnatamente essere
 - a. l’oggetto è messo sotto protezione permanente o per una durata determinata;
 - b. l’oggetto è conservato in uno stato conforme allo scopo del sussidio e qualsiasi modificazione di questo stato richiede l’approvazione dell’UFAM, dell’UFC o dell’USTRA;
 - c. il beneficiario del sussidio presenta periodicamente un rapporto sullo stato dell’oggetto;
-- d.[^21] una persona designata dall’UFAM, dall’UFC o dall’USTRA può effettuare le opportune ispezioni durante l’esecuzione di lavori all’oggetto;
-- e.[^22] …
-- f.[^23] tutti i rapporti come pure i rilievi grafici e fotografici richiesti sono consegnati gratuitamente all’UFAM, all’UFC o all’USTRA;
-- g.[^24] sull’oggetto è apposta un’iscrizione permanente che indica il concorso e la protezione della Confederazione.
+- d.[^22] una persona designata dall’UFAM, dall’UFC o dall’USTRA può effettuare le opportune ispezioni durante l’esecuzione di lavori all’oggetto;
+- e.[^23] ...
+- f.[^24] tutti i rapporti come pure i rilievi grafici e fotografici richiesti sono consegnati gratuitamente all’UFAM, all’UFC o all’USTRA;
+- g.[^25] sull’oggetto è apposta un’iscrizione permanente che indica il concorso e la protezione della Confederazione.
 - h. sono eseguiti i necessari lavori di manutenzione;
 - i. qualsiasi cambiamento di proprietario o altre modificazioni giuridiche devono essere immediatamente notificati all’UFAM, all’UFC o all’USTRA;
 - k. lo stato dell’oggetto può essere controllato;
 - l. l’oggetto è reso accessibile al pubblico in misura compatibile con la sua destinazione.
 
-<sup>2</sup> L’UFAM, l’UFC e l’USTRA possono rinunciare a una documentazione ai sensi del capoverso 1 lettera f, se un’archiviazione appropriata e l’accesso presso il Cantone sono garantiti.[^25]
+<sup>2</sup> L’UFAM, l’UFC e l’USTRA possono rinunciare a una documentazione ai sensi del capoverso 1 lettera f, se un’archiviazione appropriata e l’accesso presso il Cantone sono garantiti.[^26]
 
-###### Art. 8[^26] Deroghe all’obbligo di menzione nel registro fondiario
+###### Art. 8[^27] Deroghe all’obbligo di menzione nel registro fondiario
 
 Nell’assegnazione di un aiuto finanziario, l’UFAM, l’UFC o l’USTRA liberano i proprietari fondiari dall’obbligo di menzione nel registro fondiario se le misure di protezione e di manutenzione sono garantite altrimenti in maniera equivalente. Essi tengono conto dell’importanza dell’oggetto, della sua potenziale messa in pericolo e delle possibilità di protezione previste dal diritto cantonale.
 
-###### Art. 9[^27] Competenza per la concessione di sussidi[^28]
+###### Art. 9[^28] Competenza per la concessione di sussidi[^29]
 
-<sup>1</sup> La concessione degli aiuti finanziari spetta all’UFAM, all’UFC o all’USTRA.[^29]
+<sup>1</sup> La concessione degli aiuti finanziari spetta all’UFAM, all’UFC o all’USTRA.[^30]
 
 <sup>2</sup> La presente disposizione vale anche per l’esecuzione degli articoli 14, 14*a*e, purché non si tratti dell’apertura di una procedura d’espropriazione, 15 LPN.
 
-###### Art. 10[^30] Pagamento
+###### Art. 10[^31] Pagamento
 
 <sup>1</sup> Gli aiuti finanziari globali sono pagati a rate.
 
 <sup>2</sup> Gli aiuti finanziari nel singolo caso sono pagati in base ai conteggi verificati e approvati dal servizio cantonale competente.
 
-###### Art. 10a[^31] Rendicontazione e controllo
+###### Art. 10a[^32] Rendicontazione e controllo
 
 <sup>1</sup> Il Cantone presenta ogni anno all’UFAM, all’UFC o all’USTRA un rapporto sull’impiego degli aiuti finanziari globali.
 
@@ -161,7 +167,7 @@ L’UFAM, l’UFC o l’USTRA controllano a campione:
 - a. l’esecuzione di singole misure conformemente all’accordo programmatico, alla decisione o al contratto;
 - b. l’impiego dei sussidi pagati.
 
-###### Art. 11[^32] Adempimento parziale delle misure
+###### Art. 11[^33] Adempimento parziale delle misure
 
 <sup>1</sup>
 
@@ -172,20 +178,20 @@ In caso di aiuti finanziari globali, l’UFAM, l’UFC o l’USTRA sospendono to
 
 <sup>2</sup> Se, dopo la conclusione del programma, risulta che la prestazione per la quale sono stati accordati aiuti finanziari globali è stata eseguita solo parzialmente, l’UFAM, l’UFC o l’USTRA ne esigono la corretta esecuzione da parte del Cantone, stabilendo un termine adeguato.
 
-<sup>3</sup> Le conseguenze giuridiche delle inadempienze nelle prestazioni per le quali sono stati assegnati aiuti finanziari nel singolo caso e la restituzione di aiuti finanziari già pagati sono rette dall’articolo 28 della legge del 5 ottobre 1990[^33] sui sussidi.
+<sup>3</sup> Le conseguenze giuridiche delle inadempienze nelle prestazioni per le quali sono stati assegnati aiuti finanziari nel singolo caso e la restituzione di aiuti finanziari già pagati sono rette dall’articolo 28 della legge del 5 ottobre 1990[^34] sui sussidi.
 
-###### Art. 12 Sussidi a organizzazioni[^34]
+###### Art. 12 Sussidi a organizzazioni[^35]
 
-<sup>1</sup> Le organizzazioni di protezione della natura, di protezione del paesaggio e di conservazione dei monumenti storici di importanza nazionale che fanno valere il diritto a un aiuto finanziario giusta l’articolo 14 LPN devono inoltrare una domanda motivata all’UFAM, all’UFC o all’USTRA.[^35] Alla domanda devono essere allegate informazioni dettagliate (conti e rapporti) sull’attività dell’associazione, grazie alle quali si possa valutare in che misura prestazioni d’interesse pubblico possono beneficiare di sussidi.
+<sup>1</sup> Le organizzazioni di protezione della natura, di protezione del paesaggio e di conservazione dei monumenti storici di importanza nazionale che fanno valere il diritto a un aiuto finanziario giusta l’articolo 14 LPN devono inoltrare una domanda motivata all’UFAM, all’UFC o all’USTRA.[^36] Alla domanda devono essere allegate informazioni dettagliate (conti e rapporti) sull’attività dell’associazione, grazie alle quali si possa valutare in che misura prestazioni d’interesse pubblico possono beneficiare di sussidi.
 
 <sup>2</sup>
 
 Aiuti finanziari per attività d’interesse nazionale possono essere concessi anche a:
 
 - a. organizzazioni internazionali di protezione della natura, di protezione del paesaggio e di conservazione dei monumenti storici;
-- b. segretariati previsti da convenzioni internazionali relative alla protezione della natura, alla protezione del paesaggio e alla conservazione dei monumenti storici.[^36]
+- b. segretariati previsti da convenzioni internazionali relative alla protezione della natura, alla protezione del paesaggio e alla conservazione dei monumenti storici.[^37]
 
-###### Art. 12a[^37] Ricerca, formazione, relazioni pubbliche
+###### Art. 12a[^38] Ricerca, formazione, relazioni pubbliche
 
 <sup>1</sup> Le domande per gli aiuti finanziari previsti dall’articolo 14*a*capoverso 1 LPN devono essere inoltrate all’UFAM, all’UFC o all’USTRA.
 
@@ -195,11 +201,11 @@ Aiuti finanziari per attività d’interesse nazionale possono essere concessi a
 
 # Sezione 3: Protezione della flora e della fauna indigene
 
-###### Art. 13[^38] Principio
+###### Art. 13[^39] Principio
 
 La protezione della flora e della fauna indigene deve essere raggiunta, se possibile, per mezzo di un adeguato sfruttamento agricolo e forestale del loro spazio vitale (biotopo). Questo compito richiede una collaborazione tra gli organi dell’agricoltura e dell’economia forestale, della protezione della natura e del paesaggio, della protezione dell’ambiente e della pianificazione del territorio.
 
-###### Art. 14[^39] Protezione dei biotopi
+###### Art. 14[^40] Protezione dei biotopi
 
 <sup>1</sup> La protezione dei biotopi deve assicurare la sopravvivenza della flora e della fauna selvatiche indigene, in particolare unitamente alla compensazione ecologica (art. 15) e alle disposizioni sulla protezione delle specie (art. 20).
 
@@ -207,7 +213,7 @@ La protezione della flora e della fauna indigene deve essere raggiunta, se possi
 
 La protezione dei biotopi è segnatamente assicurata:
 
-- a. da misure per la tutela e, se necessario, per il ripristino delle loro particolarità e della loro diversità biologica[^40];
+- a. da misure per la tutela e, se necessario, per il ripristino delle loro particolarità e della loro diversità biologica[^41];
 - b. da manutenzione, cure e sorveglianza per assicurare a lungo termine l’obiettivo della protezione;
 - c. da misure organizzative che permettano di raggiungere lo scopo della protezione, di riparare i danni esistenti e di evitare danni futuri;
 - d. dalla delimitazione di zone-cuscinetto sufficienti dal punto di vista ecologico;
@@ -242,7 +248,7 @@ Un intervento di natura tecnica passibile di deteriorare biotopi degni di protez
 
 <sup>1</sup> La compensazione ecologica (art. 18*b* cpv. 2 LPN) ha segnatamente lo scopo di collegare fra di loro biotopi isolati, se necessario creando nuovi biotopi, di favorire la varietà delle specie, di ottenere un impiego del suolo il più possibile naturale e moderato, d’integrare elementi naturali nelle zone urbanizzate e di animare il paesaggio.
 
-<sup>2</sup> Ai sussidi per le prestazioni ecologiche particolari nell’agricoltura si applica la definizione dei contributi per la promozione della biodiversità data nell’ordinanza del 23 ottobre 2013[^41] sui pagamenti diretti.[^42]
+<sup>2</sup> Ai sussidi per le prestazioni ecologiche particolari nell’agricoltura si applica la definizione dei contributi per la promozione della biodiversità data nell’ordinanza del 23 ottobre 2013[^42] sui pagamenti diretti.[^43]
 
 ###### Art. 16 Designazione dei biotopi d’importanza nazionale
 
@@ -254,9 +260,9 @@ Un intervento di natura tecnica passibile di deteriorare biotopi degni di protez
 
 <sup>1</sup> I Cantoni, previa consultazione dell’UFAM, disciplinano i provvedimenti di protezione e di manutenzione dei biotopi d’importanza nazionale e ne regolano il finanziamento.
 
-<sup>2</sup> e <sup>3</sup> …[^43]
+<sup>2 e <sup>3</sup></sup> …[^44]
 
-###### Art. 18[^44] Indennità per i biotopi e per la compensazione ecologica
+###### Art. 18[^45] Indennità per i biotopi e per la compensazione ecologica
 
 <sup>1</sup>
 
@@ -268,15 +274,15 @@ L’ammontare delle indennità globali per la protezione e la manutenzione dei b
 - d. al grado di pericolo cui sono esposti gli oggetti da proteggere;
 - e. all’importanza delle misure per il collegamento di biotopi e di popolazioni di specie degni di protezione;
 - f. alla qualità della fornitura della prestazione;
-- g. agli oneri che il Cantone deve sostenere per la protezione dei paesaggi palustri e dei biotopi.[^45]
+- g. agli oneri che il Cantone deve sostenere per la protezione dei paesaggi palustri e dei biotopi.[^46]
 
 <sup>2</sup> L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interessato.
 
 <sup>3</sup> Per il rimanente, si applicano gli articoli 4–4*b* e 6–11.
 
-###### Art. 19[^46] Rapporto con le prestazioni ecologiche nell’agricoltura
+###### Art. 19[^47] Rapporto con le prestazioni ecologiche nell’agricoltura
 
-Dalle indennità di cui all’articolo 18 sono dedotti i sussidi concessi per la stessa prestazione ecologica sulla superficie agricola utile o sulla superficie aziendale secondo gli articoli 55–62 dell’ordinanza del 23 ottobre 2013[^47] sui pagamenti diretti.
+Dalle indennità di cui all’articolo 18 sono dedotti i sussidi concessi per la stessa prestazione ecologica sulla superficie agricola utile o sulla superficie aziendale secondo gli articoli 55–62 dell’ordinanza del 23 ottobre 2013[^48] sui pagamenti diretti.
 
 ###### Art. 20 Protezione delle specie
 
@@ -284,7 +290,7 @@ Dalle indennità di cui all’articolo 18 sono dedotti i sussidi concessi per la
 
 <sup>2</sup>
 
-Oltre agli animali protetti menzionati nella legge sulla caccia del 20 giugno 1986[^48], le specie designate nell’allegato 3 sono considerate protette. È vietato:
+Oltre agli animali protetti menzionati nella legge sulla caccia del 20 giugno 1986[^49], le specie designate nell’allegato 3 sono considerate protette. È vietato:
 
 - a. uccidere, ferire o catturare gli animali di queste specie nonché danneggiarne, distruggerne o sottrarne le uova, le larve, le pupe, i nidi o i luoghi di cova;
 - b. portare con sé, spedire, offrire in vendita, esportare, consegnare ad altre persone, acquistare o prendere in custodia detti animali, morti o vivi, compresi uova, larve, pupe e nidi, o partecipare a simili azioni.
@@ -293,28 +299,28 @@ Oltre agli animali protetti menzionati nella legge sulla caccia del 20 giugno 19
 
 L’autorità competente può accordare altre autorizzazioni eccezionali, oltre a quelle previste dall’articolo 22 capoverso 1 LPN:
 
-- a. se questi provvedimenti servono a mantenere la diversità biologica[^49];
+- a. se questi provvedimenti servono a mantenere la diversità biologica[^50];
 - b. per interventi tecnici indispensabili nel luogo previsto e corrispondenti a un’esigenza preponderante. Chi opera l’intervento deve essere tenuto a prendere provvedimenti per assicurare la migliore protezione possibile oppure almeno una sostituzione confacente delle specie interessate.
 
-<sup>4</sup> I Cantoni, previa consultazione dell’UFAM, disciplinano la protezione adeguata delle specie vegetali e animali contemplate nell’allegato 4.[^50]
+<sup>4</sup> I Cantoni, previa consultazione dell’UFAM, disciplinano la protezione adeguata delle specie vegetali e animali contemplate nell’allegato 4.[^51]
 
-<sup>5</sup> Chiunque contravviene alle disposizioni dei capoversi 1 e 2 è punibile secondo l’articolo 24*a*LPN.[^51]
+<sup>5</sup> Chiunque contravviene alle disposizioni dei capoversi 1 e 2 è punibile secondo l’articolo 24*a*LPN.[^52]
 
 ###### Art. 21 Reintroduzione di piante e animali
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC), d’intesa con i Cantoni interessati, può autorizzare la reintroduzione di specie, sottospecie e razze che allo stato selvaggio sono estinte in Svizzera, a condizione che:[^52]
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC), d’intesa con i Cantoni interessati, può autorizzare la reintroduzione di specie, sottospecie e razze che allo stato selvaggio sono estinte in Svizzera, a condizione che:[^53]
 
 - a. esista uno spazio vitale adeguato di grandezza sufficiente;
 - b. siano prese le disposizioni giuridiche necessarie per assicurare la protezione della specie;
 - c. non ne derivino inconvenienti per il mantenimento della varietà delle specie e la conservazione delle loro particolarità genetiche.
 
-# Sezione 3a :<br>Paludi e zone palustri di particolare bellezza e d’importanza nazionale[^53]
+# Sezione 3a :<br>Paludi e zone palustri di particolare bellezza e d’importanza nazionale[^54]
 
-###### Art. 21a[^54] Protezione delle paludi
+###### Art. 21a[^55] Protezione delle paludi
 
 La designazione delle paludi di particolare bellezza e di importanza nazionale, nonché la loro protezione e manutenzione sono rette dagli articoli 16–19.
 
-###### Art. 22[^55] Protezione delle zone palustri
+###### Art. 22[^56] Protezione delle zone palustri
 
 <sup>1</sup> La designazione delle zone palustri di particolare bellezza e d’importanza nazionale nonché la determinazione degli obiettivi di protezione sono disciplinate da un’ordinanza separata (inventario).
 
@@ -327,15 +333,15 @@ L’ammontare delle indennità globali per la protezione e la manutenzione delle
 - a. all’entità, alla qualità e alla complessità delle misure;
 - b. al grado di pericolo a cui sono esposti gli oggetti da proteggere;
 - c. alla qualità della fornitura della prestazione;
-- d. agli oneri che il Cantone deve sostenere per la protezione dei paesaggi palustri e dei biotopi.[^56]
+- d. agli oneri che il Cantone deve sostenere per la protezione dei paesaggi palustri e dei biotopi.[^57]
 
-<sup>3bis</sup> L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interessato. Per il rimanente, per la concessione delle indennità si applicano gli articoli 4–4*b*, 6–11 e 18 e 19.[^57]
+<sup>3bis</sup> L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interessato. Per il rimanente, per la concessione delle indennità si applicano gli articoli 4–4*b*, 6–11 e 18 e 19.[^58]
 
-<sup>4</sup> Le indennità globali per i biotopi d’importanza nazionale situati in zone palustri di particolare bellezza e d’importanza nazionale sono stabilite in base agli articoli 18 e 19.[^58]
+<sup>4</sup> Le indennità globali per i biotopi d’importanza nazionale situati in zone palustri di particolare bellezza e d’importanza nazionale sono stabilite in base agli articoli 18 e 19.[^59]
 
 # Sezione 4: Esecuzione
 
-###### Art. 23[^59] Organi federali
+###### Art. 23[^60] Organi federali
 
 <sup>1</sup>
 
@@ -345,54 +351,54 @@ Gli organi federali incaricati della protezione della natura, della protezione d
 - b. l’UFC per quel che concerne la protezione dei monumenti storici, l’archeologia e la protezione degli insediamenti;
 - c. l’USTRA per quel che concerne le vie di comunicazione storiche.
 
-<sup>2</sup> Sono incaricati dell’esecuzione della LPN sempreché altre autorità federali non siano competenti in materia. Nell’adempimento dei compiti della Confederazione di cui agli articoli 2‒6 LPN provvedono a un’informazione e a una consulenza coordinate delle autorità e del pubblico.[^60]
+<sup>2</sup> Sono incaricati dell’esecuzione della LPN sempreché altre autorità federali non siano competenti in materia. Nell’adempimento dei compiti della Confederazione di cui agli articoli 2‒6 LPN provvedono a un’informazione e a una consulenza coordinate delle autorità e del pubblico.[^61]
 
 <sup>3</sup> L’UFAM, l’UFC e l’USTRA collaborano giusta l’articolo 3 capoverso 4 LPN con le altre autorità federali competenti per l’esecuzione.
 
 <sup>4</sup> La Commissione federale per la protezione della natura e del paesaggio (CFNP) e la Commissione federale dei monumenti storici (CFMS) sono le commissioni consultive della Confederazione per le questioni riguardanti la protezione della natura, la protezione del paesaggio e la conservazione dei monumenti storici.
 
-###### Art. 24[^61] Organizzazione della CFNP e della CFMS
+###### Art. 24[^62] Organizzazione della CFNP e della CFMS
 
 <sup>1</sup> La CFNP e la CFMS sono composte ciascuna al massimo di 15 membri. Nella loro composizione si tiene conto delle conoscenze tecniche, dei vari campi d’attività e delle diverse regioni linguistiche. Il Consiglio federale nomina i membri e designa il presidente. Per il resto le commissioni si organizzano autonomamente.
 
 <sup>2</sup> L’UFAM, l’UFC e l’USTRA possono, su proposta della CFNP e della CFMS, nominare persone con conoscenze specialistiche come consulenti stabili. Esse consigliano le commissioni nonché l’UFAM, l’UFC e l’USTRA nei loro settori di specializzazione.
 
-<sup>3</sup> Il DATEC approva il regolamento interno della CFNP e il Dipartimento federale dell’interno (DFI) approva quello della CFMS.[^62]
+<sup>3</sup> Il DATEC approva il regolamento interno della CFNP e il Dipartimento federale dell’interno (DFI) approva quello della CFMS.[^63]
 
 <sup>4</sup> L’UFAM e l’UFC si incaricano dei segretariati. Le spese sono a carico dei corrispondenti crediti dell’UFAM, dell’UFC e dell’USTRA.
 
-<sup>5</sup> La CFNP e la CFMS presentano annualmente al DATEC o al DFI un rapporto sulle loro attività.[^63]
+<sup>5</sup> La CFNP e la CFMS presentano annualmente al DATEC o al DFI un rapporto sulle loro attività.[^64]
 
-###### Art. 25 Compiti della CFNP e della CFMS[^64]
+###### Art. 25 Compiti della CFNP e della CFMS[^65]
 
 <sup>1</sup>
 
 La CFNP e la CFMS hanno segnatamente i seguenti compiti:
 
-- a.[^65] consigliano i Dipartimenti nelle questioni fondamentali riguardanti la protezione della natura, la protezione del paesaggio e la conservazione dei monumenti storici;
+- a.[^66] consigliano i Dipartimenti nelle questioni fondamentali riguardanti la protezione della natura, la protezione del paesaggio e la conservazione dei monumenti storici;
 - b. collaborano consultivamente all’applicazione della LPN;
 - c. collaborano all’elaborazione e all’aggiornamento degli inventari di oggetti d’importanza nazionale;
-- d.[^66] elaborano perizie su questioni di protezione della natura, di protezione del paesaggio e di conservazione dei monumenti storici ad uso delle autorità federali e cantonali incaricate di adempiere i compiti della Confederazione secondo l’articolo 2 LPN (art. 7 e 8 LPN);
-- e.[^67] elaborano perizie speciali (art. 17*a*LPN) allorché un progetto che non costituisce un compito della Confederazione giusta l’articolo 2 LPN potrebbe danneggiare un oggetto figurante in un inventario della Confederazione giusta l’articolo 5 LPN o che riveste altrimenti un’importanza particolare.
+- d.[^67] elaborano perizie su questioni di protezione della natura, di protezione del paesaggio e di conservazione dei monumenti storici ad uso delle autorità federali e cantonali incaricate di adempiere i compiti della Confederazione secondo l’articolo 2 LPN (art. 7 e 8 LPN);
+- e.[^68] elaborano perizie speciali (art. 17*a*LPN) allorché un progetto che non costituisce un compito della Confederazione giusta l’articolo 2 LPN potrebbe danneggiare un oggetto figurante in un inventario della Confederazione giusta l’articolo 5 LPN o che riveste altrimenti un’importanza particolare.
 
 <sup>2</sup>
 
 La CFMS ha inoltre i seguenti compiti:
 
 - a. su richiesta dell’UFC, dà il proprio parere in merito a domande di aiuto finanziario relative alla conservazione dei monumenti storici;
-- b. cura la collaborazione e gli scambi scientifici con tutte le cerchie interessate e promuove l’attività pratica e teorica di base.[^68]
+- b. cura la collaborazione e gli scambi scientifici con tutte le cerchie interessate e promuove l’attività pratica e teorica di base.[^69]
 
-<sup>3</sup> L’UFC può incaricare membri della CFMS, consulenti e altre persone qualificate di fornire perizie tecniche e sostegno ai Cantoni nell’attuazione di provvedimenti.[^69]
+<sup>3</sup> L’UFC può incaricare membri della CFMS, consulenti e altre persone qualificate di fornire perizie tecniche e sostegno ai Cantoni nell’attuazione di provvedimenti.[^70]
 
 ###### Art. 26 Compiti dei Cantoni
 
-<sup>1</sup> I Cantoni assicurano un’esecuzione adeguata ed efficace dei compiti fissati dalla Costituzione e dalla legge. A tale scopo designano i servizi ufficiali incaricati della protezione della natura, della protezione del paesaggio e della conservazione dei monumenti storici e li comunicano all’UFAM, all’UFC o all’USTRA.[^70]
+<sup>1</sup> I Cantoni assicurano un’esecuzione adeguata ed efficace dei compiti fissati dalla Costituzione e dalla legge. A tale scopo designano i servizi ufficiali incaricati della protezione della natura, della protezione del paesaggio e della conservazione dei monumenti storici e li comunicano all’UFAM, all’UFC o all’USTRA.[^71]
 
-<sup>2</sup> I Cantoni, nelle loro attività d’incidenza territoriale (art. 1 dell’O del 2 ott. 1989[^71] sulla pianificazione del territorio), prendono in considerazione le misure per le quali la Confederazione accorda aiuti finanziari o sussidi secondo la presente ordinanza. Vigilano segnatamente affinché i piani e le prescrizioni che disciplinano l’utilizzazione ammissibile del suolo secondo la legislazione sulla pianificazione del territorio tengano conto delle misure di protezione.
+<sup>2</sup> I Cantoni, nelle loro attività d’incidenza territoriale (art. 1 dell’O del 2 ott. 1989[^72] sulla pianificazione del territorio), prendono in considerazione le misure per le quali la Confederazione accorda aiuti finanziari o sussidi secondo la presente ordinanza. Vigilano segnatamente affinché i piani e le prescrizioni che disciplinano l’utilizzazione ammissibile del suolo secondo la legislazione sulla pianificazione del territorio tengano conto delle misure di protezione.
 
 ###### Art. 27 Comunicazione di testi legali e decisioni
 
-<sup>1</sup> I Cantoni comunicano all’UFAM, all’UFC o all’USTRA i loro atti legislativi riguardanti la protezione della natura, la protezione del paesaggio e la conservazione dei monumenti storici.[^72]
+<sup>1</sup> I Cantoni comunicano all’UFAM, all’UFC o all’USTRA i loro atti legislativi riguardanti la protezione della natura, la protezione del paesaggio e la conservazione dei monumenti storici.[^73]
 
 <sup>2</sup>
 
@@ -402,20 +408,20 @@ Le autorità competenti comunicano all’UFAM le seguenti decisioni:
 - b. rimozione della vegetazione ripuale (art. 22 cpv. 2 e 3 LPN);
 - c. decisioni d’accertamento nell’ambito della protezione dei biotopi e delle specie (art. 14 cpv. 4);
 - d. decisioni riguardanti il ripristino (art. 24*e* LPN);
-- e.[^73] decisioni riguardanti le costruzioni, gli impianti e le modifiche della configurazione del terreno nei biotopi d’importanza nazionale (art. 18*a* LPN) o nelle zone palustri (art. 23*b* LPN);
-- f.[^74] approvazioni dei piani d’utilizzazione (art. 26 della L del 22 giu. 1979[^75] sulla pianificazione del territorio), se sono pregiudicati paesaggi, monumenti naturali, biotopi o zone palustri d’importanza nazionale.
+- e.[^74] decisioni riguardanti le costruzioni, gli impianti e le modifiche della configurazione del terreno nei biotopi d’importanza nazionale (art. 18*a* LPN) o nelle zone palustri (art. 23*b* LPN);
+- f.[^75] approvazioni dei piani d’utilizzazione (art. 26 della L del 22 giu. 1979[^76] sulla pianificazione del territorio), se sono pregiudicati paesaggi, monumenti naturali, biotopi o zone palustri d’importanza nazionale.
 
 <sup>3</sup> Se la CFNP, la CFMS, l’UFAM, l’UFC e l’USTRA hanno collaborato ad un progetto giusta l’articolo 2, l’autorità competente comunica loro, su domanda, le relative decisioni.
 
-###### Art. 27a[^76] Sorveglianza e controllo dei risultati
+###### Art. 27a[^77] Sorveglianza e controllo dei risultati
 
 <sup>1</sup> L’UFAM provvede alla sorveglianza della diversità biologica e si adopera per coordinarla con altre misure relative al monitoraggio ambientale. I Cantoni possono completare tale sorveglianza. Essi la coordinano con l’UFAM mettendogli a disposizione i propri atti.
 
 <sup>2</sup> L’UFAM, l’UFC e l’USTRA effettuano i controlli dei risultati, finalizzati alla verifica delle misure legali e della loro idoneità. Essi collaborano strettamente con gli Uffici federali e i Cantoni interessati.
 
-###### Art. 27b[^77] Geoinformazione
+###### Art. 27b[^78] Geoinformazione
 
-L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^78] sulla geoinformazione.
+L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^79] sulla geoinformazione.
 
 # Sezione 5: Disposizioni finali
 
@@ -423,8 +429,8 @@ L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi 
 
 Sono abrogate:
 
-- a. l’ordinanza d’esecuzione del 27 dicembre 1966[^79] della legge federale sulla protezione della natura e del paesaggio;
-- b. la decisione del Consiglio federale del 6 giugno 1988[^80] concernente l’applicazione dell’articolo 18*d* LPN.
+- a. l’ordinanza d’esecuzione del 27 dicembre 1966[^80] della legge federale sulla protezione della natura e del paesaggio;
+- b. la decisione del Consiglio federale del 6 giugno 1988[^81] concernente l’applicazione dell’articolo 18*d* LPN.
 
 ###### Art. 29 Disposizione transitoria
 
@@ -433,12 +439,12 @@ Sono abrogate:
 Finché il Consiglio federale non avrà designato i biotopi d’importanza nazionale (art. 16) nonché le zone palustri di particolare bellezza e d’importanza nazionale (art. 22) e fintantoché i vari inventari non saranno completati:
 
 - a. i Cantoni provvedono con adeguati provvedimenti d’urgenza affinché lo stato dei biotopi considerati d’importanza nazionale in base alle informazioni e alla documentazione disponibili non si deteriori;
-- b.[^81] in caso di domande di sussidi l’UFAM stabilisce l’importanza di un biotopo o di una zona palustre, caso per caso, sulla base delle informazioni e della documentazione disponibili;
-- c.[^82] i Cantoni provvedono con adeguati provvedimenti d’urgenza affinché lo stato delle zone palustri considerate di particolare bellezza e d’importanza nazionale in base alle informazioni e alla documentazione disponibili non si deteriori.
+- b.[^82] in caso di domande di sussidi l’UFAM stabilisce l’importanza di un biotopo o di una zona palustre, caso per caso, sulla base delle informazioni e della documentazione disponibili;
+- c.[^83] i Cantoni provvedono con adeguati provvedimenti d’urgenza affinché lo stato delle zone palustri considerate di particolare bellezza e d’importanza nazionale in base alle informazioni e alla documentazione disponibili non si deteriori.
 
-<sup>2</sup> Il finanziamento secondo il capoverso 1 lettere a e b è disciplinato dagli articoli 17 e 18, quello secondo il capoverso 1 lettera c dall’articolo 22.[^83]
+<sup>2</sup> Il finanziamento secondo il capoverso 1 lettere a e b è disciplinato dagli articoli 17 e 18, quello secondo il capoverso 1 lettera c dall’articolo 22.[^84]
 
-<sup>3</sup> Le autorità e i servizi ufficiali della Confederazione come pure i suoi istituti e aziende adottano i provvedimenti d’urgenza di cui al capoverso 1 lettere a e c negli ambiti che competono loro in virtù della speciale legislazione federale in materia.[^84]
+<sup>3</sup> Le autorità e i servizi ufficiali della Confederazione come pure i suoi istituti e aziende adottano i provvedimenti d’urgenza di cui al capoverso 1 lettere a e c negli ambiti che competono loro in virtù della speciale legislazione federale in materia.[^85]
 
 ###### Art. 30 Entrata in vigore
 
@@ -896,84 +902,85 @@ Allegato 4
 [^1]: RS 451
 [^2]: RS 814.01
 [^3]: RS 0.455
-[^4]: Nuovo testo giusta il n. I dell’O del 19 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1869).
-[^5]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^6]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^4]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1869).
+[^5]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^6]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
 [^7]: RS 700
-[^8]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^8]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
 [^9]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. é tenuto conto in tutto il presente testo.
-[^11]: Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^12]: Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^13]: Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^14]: Abrogato dal n. I dell’O del 18 dic. 1995, con effetto dal 1° feb. 1996 (RU 1996 225).
-[^15]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^16]: Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^17]: Introdotto dal n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^18]: Introdotto dal n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^19]: Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^20]: Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^21]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^22]: Abrogata dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^23]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^24]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^25]: Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^26]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^27]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^28]: Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^29]: Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^30]: Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^31]: Introdotto dal n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^32]: Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^33]: RS 616.1
-[^34]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^35]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^36]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^37]: Introdotto dal n. I dell’O del 18 dic. 1995 (RU 1996 225). Nuovo testo giusta il n. I 1 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
-[^38]: Nuovo testo giusta il n. I 2 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
-[^39]: Nuovo testo giusta il n. I dell’O del 19 giu. 2000, in vigore dal 1° ago 2000 (RU 2000 1869).
-[^40]: Nuova espr. giusta il n. I 1 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
-[^41]: RS 910.13
-[^42]: Introdotto dal n. I dell’O del 18 dic. 1995 (RU 1996 225). Nuovo testo giusta il n. 3 dell’all. 9 all’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
-[^43]: Abrogati dal n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^44]: Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^45]: Nuovo testo giusta il n. I 1 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
-[^46]: Nuovo testo giusta il n. 3 dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
-[^47]: RS 910.13
-[^48]: RS 922.0
-[^49]: Nuova espr. giusta il n. I 1 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
-[^50]: Nuovo testo giusta il n. I dell’O del 19 giu. 2000, in vigore dal 1° ago 2000 (RU 2000 1869).
-[^51]: Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^52]: Nuovo testo giusta il n. II dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^53]: Introdotta dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^54]: Introdotto dal n. I dell’O del 18 dic. 1995 (RU 1996 225). Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^55]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^56]: Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^57]: Introdotto dal n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^58]: Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^59]: Aggiornato dai n. I dell’O del 18 dic. 1995 (RU 1996 225), n. II 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703) e dall’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni, in vigore dal 1° gen. 2005 (RU 2004 4937).
-[^60]: Nuovo testo giusta il n. 1 dell’all. 2 all’O del 29 mar. 2017 riguardante l’inventario federale dei paesaggi, siti e monumenti naturali, in vigore dal 1° giu. 2017 (RU 2017 2815).
-[^61]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^62]: Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^63]: Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^64]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^65]: Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^66]: Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^67]: Introdotta dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^68]: Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^69]: Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^70]: Nuovo testo del per. giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^71]: [RU 1989 1985, 1996 1534. RU 2000 2047 art. 50]. Vedi ora l’O del 28 giu. 2000 (RS 700.1).
-[^72]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^73]: Introdotto dal n. II 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^74]: Introdotta dal n. II dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^75]: RS 700
-[^76]: Introdotto dal n. I dell’O del 19 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1869).
-[^77]: Introdotto dal n. 2 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^78]: RS 510.620
-[^79]: [RU 1966 1688, 1967 282, 1977 2273 n. I 41, 1985 670 n. I 5, 1986 988]
-[^80]: Non pubblicata nella RU.
-[^81]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^82]: Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-[^83]: Nuovo testo giusta il n. I 2 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
-[^84]: Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^11]: Nuovo testo giusta la cifra II n. 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^12]: Nuovo testo giusta la cifra II n. 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000(RU 2000 703).
+[^13]: Nuovo testo giusta la cifra II n. 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^14]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 449).
+[^15]: RS 520.31
+[^16]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^17]: Nuovo testo giusta la cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^18]: Introdotto dalla cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^19]: Introdotto dalla cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^20]: Nuovo testo giusta la cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^21]: Nuovo testo giusta la cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^22]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^23]: Abrogata dalla cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^24]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^25]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^26]: Introdotto dalla cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^27]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^28]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^29]: Nuovo testo giusta la cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^30]: Nuovo testo giusta la cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^31]: Nuovo testo giusta la cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^32]: Introdotto dalla cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^33]: Nuovo testo giusta la cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^34]: RS 616.1
+[^35]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^36]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^37]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^38]: Introdotto dalla cifra I dell’O del 18 dic. 1995 (RU 1996 225). Nuovo testo giusta la cifra I n. 1 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
+[^39]: Nuovo testo giusta la cifra I n. 2 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
+[^40]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2000, in vigore dal 1° ago 2000 (RU 2000 1869).
+[^41]: Nuova espr. giusta la cifra I n. 1 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
+[^42]: RS 910.13
+[^43]: Introdotto dalla cifra I dell’O del 18 dic. 1995 (RU 1996 225). Nuovo testo giusta il n. 3 dell’all. 9 all’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^44]: Abrogati dalla cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^45]: Nuovo testo giusta la cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^46]: Nuovo testo giusta la cifra I n. 1 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
+[^47]: Nuovo testo giusta il n. 3 dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^48]: RS 910.13
+[^49]: RS 922.0
+[^50]: Nuova espr. giusta la cifra I n. 1 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
+[^51]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2000, in vigore dal 1° ago 2000 (RU 2000 1869).
+[^52]: Introdotto dalla cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^53]: Nuovo testo giusta la cifra II dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^54]: Introdotta dalla cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^55]: Introdotto dalla cifra I dell’O del 18 dic. 1995 (RU 1996 225). Nuovo testo giusta la cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^56]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^57]: Nuovo testo giusta la cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^58]: Introdotto dalla cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^59]: Nuovo testo giusta la cifra I n. 4 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^60]: Aggiornato dai cifra I dell’O del 18 dic. 1995 (RU 1996 225), cifra II n. 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703) e dall’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni, in vigore dal 1° gen. 2005 (RU 2004 4937).
+[^61]: Nuovo testo giusta il n. 1 dell’all. 2 all’O del 29 mar. 2017 riguardante l’inventario federale dei paesaggi, siti e monumenti naturali, in vigore dal 1° giu. 2017 (RU 2017 2815).
+[^62]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^63]: Nuovo testo giusta la cifra II n. 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^64]: Nuovo testo giusta la cifra II n. 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^65]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^66]: Nuovo testo giusta la cifra II n. 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^67]: Nuovo testo giusta la cifra II n. 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^68]: Introdotta dalla cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^69]: Introdotto dalla cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^70]: Introdotto dalla cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^71]: Nuovo testo del per. giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^72]: [RU 1989 1985, 1996 1534. RU 2000 2047 art. 50]. Vedi ora l’O del 28 giu. 2000 (RS 700.1).
+[^73]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^74]: Introdotto dalla cifra II n. 1 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^75]: Introdotta dalla cifra II dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^76]: RS 700
+[^77]: Introdotto dalla cifra I dell’O del 19 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1869).
+[^78]: Introdotto dal n. 2 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^79]: RS 510.620
+[^80]: [RU 1966 1688, 1967 282, 1977 2273 cifra I n. 41, 1985 670 cifra I n. 5, 1986 988]
+[^81]: Non pubblicata nella RU.
+[^82]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^83]: Nuovo testo giusta la cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+[^84]: Nuovo testo giusta la cifra I n. 2 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
+[^85]: Introdotto dalla cifra I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
