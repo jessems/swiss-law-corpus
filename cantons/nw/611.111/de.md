@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.111"
 title: "Regierungsratsbeschluss über das Inkrafttreten der Planungs- und Baugesetzgebung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250146/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/256218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13627"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regierungsratsbeschluss
 über das Inkrafttreten der Planungs- und
 Baugesetzgebung
-vom 12. Dezember 2023 (Stand 1. Januar 2025)
+vom 12. Dezember 2023 (Stand 1. August 2025)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 178
@@ -42,15 +42,8 @@ noch nicht in Kraft
 
 Buochs
 
-noch nicht in Kraft
-
-Dallenwil
-
-noch nicht in Kraft
-
-Emmetten
-
-noch nicht in Kraft
+1. August 2025 (mit Ausnahme eines Teilgebiets der
+Gemeinde)7)8) *
 
 NG 611.1
 NG 611.1
@@ -62,7 +55,11 @@ NG 611.1
 NG 611.11
 6)
 NG 611.2
-1)
+7)
+Die bisherige Nutzungsplanung gilt noch für die Parz. Nrn. 108, 109, 110, 113, 114,
+143, 417, 535, 166, 167 und 168.
+8)
+Noch nicht in Kraft sind die Bestimmungen zur Zone für öffentliche Zwecke (Ök) ge1)
 2)
 
 * Änderungstabellen am Schluss des Erlasses
@@ -73,6 +70,14 @@ NG 611.2
 Gemeinde
 
 Inkrafttreten
+
+Dallenwil
+
+noch nicht in Kraft
+
+Emmetten
+
+noch nicht in Kraft
 
 Ennetbürgen
 
@@ -98,20 +103,17 @@ Stansstad
 
 1. Januar 2024
 
-Wolfenschiessen
-
-1. Januar 2025 *
-
-Die Bestimmungen des BauG7) und der BauV8) treten im gleichen Zeitpunkt gemeindeweise ausser Kraft.
+Wolfenschiessen 1. Januar 2025 *
+Die Bestimmungen des BauG9) und der BauV10) treten im gleichen Zeitpunkt gemeindeweise ausser Kraft.
 2
 
-7)
-8)
-
-2
-
+mäss Art. 31 BZR und Anhang 1 BZR.
 NG 611.01
+10)
 NG 611.011
+9)
+
+2
 
 611.111
 
@@ -151,6 +153,12 @@ krafttreten"
 
 2025-003
 
+16.09.2025 01.08.2025
+
+Ziff. 2 Abs. 1, Tabelle, "Buochs" / "Inkrafttreten" geändert
+
+2025-032
+
 3
 
 611.111
@@ -164,7 +172,15 @@ Erlass
 
 12.12.2023 01.01.2024
 
+Fundstelle
+
 Erstfassung 2023-050
+
+Ziff. 2 Abs. 1, Tabelle, "Buochs" / "Inkrafttreten" 16.09.2025 01.08.2025
+
+geändert
+
+2025-032
 
 Ziff. 2 Abs. 1, Tabelle, "Ennetmoos" / "Inkrafttreten"
 
@@ -190,5 +206,3 @@ geändert
 2025-003
 
 4
-
-Fundstelle
