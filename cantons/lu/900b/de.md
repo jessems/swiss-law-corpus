@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2023-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/900b/versions/4062/show_as_json"
+version: "2025-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/900b/versions/4503/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33086"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenha
 
 (Kantonale Härtefallverordnung Covid-19)
 
-vom 29.03.2022 (Stand 01.04.2023)
+vom 29.03.2022 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -62,6 +62,8 @@ beschliesst:
 <sup>3</sup> Für die Berechnung des zurückzuführenden Gewinns werden Sofortabschreibungen in die ordentlichen Abschreibungssätze umgerechnet.
 
 <sup>4</sup> Aussergewöhnliche Positionen in den Jahresrechnungen 2020 bis 2022 können bei der Berechnung des zurückzuführenden Gewinns korrigiert werden, soweit sie sich nicht im Rahmen der Vorjahre 2018 und 2019 bewegen oder den zurückzuführenden Gewinn unzulässig mindern. Eine Korrektur ist auch zugunsten des Unternehmens möglich.
+
+<sup>5</sup> Covid-19-Härtefallgelder, die vor der Änderung dieser Verordnung vom 21. April 2021 («erste Tranche») ausbezahlt wurden, werden bei der bedingten Gewinnbeteiligung nach Absatz 1 nicht berücksichtigt. Covid-19-Härtefallgelder, die ab dem 21. April 2021 ausbezahlt wurden, bleiben ebenfalls unberücksichtigt, wenn im Entscheid über deren Auszahlung der Hinweis auf die bedingte Gewinnbeteiligung fehlt. \*
 
 # 4 Verfahren
 
@@ -164,6 +166,7 @@ G 2022-018
 | § 8 | 28.02.2023 | 01.04.2023 | aufgehoben | G 2023-025 |
 | § 9 | 28.02.2023 | 01.04.2023 | aufgehoben | G 2023-025 |
 | § 10 | 28.02.2023 | 01.04.2023 | aufgehoben | G 2023-025 |
+| § 11 Abs. 5 | 11.02.2025 | 01.08.2025 | eingefügt | G 2025-053 |
 | § 12 | 28.02.2023 | 01.04.2023 | aufgehoben | G 2023-025 |
 | § 13 | 28.02.2023 | 01.04.2023 | aufgehoben | G 2023-025 |
 | § 14 | 28.02.2023 | 01.04.2023 | aufgehoben | G 2023-025 |
@@ -212,6 +215,7 @@ G 2022-018
 | 28.02.2023 | 01.04.2023 | § 23 Abs. 2 | eingefügt | G 2023-025 |
 | 28.02.2023 | 01.04.2023 | § 24 Abs. 1 | aufgehoben | G 2023-025 |
 | 28.02.2023 | 01.04.2023 | § 24 Abs. 3 | geändert | G 2023-025 |
+| 11.02.2025 | 01.08.2025 | § 11 Abs. 5 | eingefügt | G 2025-053 |
 
 [^1]: SR 818.102
 [^2]: SR 951.262
