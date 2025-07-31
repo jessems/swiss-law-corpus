@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/537"
 title: "Bundesgesetz vom 15. Juni 2018 über genetische Untersuchungen beim Menschen (GUMG)"
 short: "GUMG"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/537/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2022-537-20221201-de-xml-5.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/537/20250801/de/xml/fedlex-data-admin-ch-eli-cc-2022-537-20250801-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über genetische Untersuchungen beim Menschen
 
 (GUMG)
 
-vom 15. Juni 2018 (Stand am 1. Dezember 2022)
+vom 15. Juni 2018 (Stand am 1. August 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -58,15 +58,15 @@ Für genetische Untersuchungen zur Abklärung von Eigenschaften des Erbguts, die
 
 <sup>2</sup>
 
-Für genetische Untersuchungen zur Typisierung von Blutgruppen oder Blut- oder Gewebemerkmalen, die im Zusammenhang mit Bluttransfusionen und der Transplantation von Organen, Geweben und Zellen durchgeführt werden, gelten die Artikel 3–12, 27, 33 und 56–58. Der Bundesrat kann nach Anhörung der Kommission:
+Für genetische Untersuchungen zur Typisierung von Blutgruppen oder Blut- oder Gewebemerkmalen, die im Zusammenhang mit Bluttransfusionen und der Transplantation von Organen, Geweben und Zellen durchgeführt werden, gelten die Artikel 3–12, 16 Absatz 2 Buchstabe b, 17 Absätze 1 Buchstaben b und c, 2 Buchstabe b und 3 sowie die Artikel 27, 33 und 56–58. Der Bundesrat kann nach Anhörung der Kommission:[^3]
 
-- a. solche Untersuchungen vom Geltungsbereich dieses Gesetzes ausnehmen, wenn bei ihrer Durchführung keine Überschussinformationen zu Eigenschaften entstehen, die an Nachkommen weitergegeben werden;
+- a.[^4] bestimmen, dass nur die Artikel 16 Absatz 2 Buchstabe b sowie 17 Absätze 1 Buchstaben b und c, 2 Buchstabe b und 3 anwendbar sind, wenn bei der Durchführung solcher Untersuchungen keine Überschussinformationen zu Eigenschaften entstehen, die an Nachkommen weitergegeben werden;
 - b. abweichende Regelungen zur Aufklärung nach Artikel 6 vorsehen;
 - c. die Bestimmungen zu Untersuchungen zur Typisierung von Blutgruppen oder Blut- oder Gewebemerkmalen auch für genetische Untersuchungen im Rahmen der Nachsorge einer Transplantation für anwendbar erklären.
 
-<sup>3</sup> Für die Erstellung von DNA-Profilen zur Klärung der Abstammungoder zur Identifizierung von Personen gelten neben dem 5. Kapitel nur die Artikel 3–5, 7–13, 15 und 56–58. Die Verwendung von DNA-Profilen im Strafverfahren oder zur Identifizierung von unbekannten oder vermissten Personen richtet sich nach dem DNA-Profil-Gesetz vom 20. Juni 2003[^3].
+<sup>3</sup> Für die Erstellung von DNA-Profilen zur Klärung der Abstammungoder zur Identifizierung von Personen gelten neben dem 5. Kapitel nur die Artikel 3–5, 7–13, 15 und 56–58. Die Verwendung von DNA-Profilen im Strafverfahren oder zur Identifizierung von unbekannten oder vermissten Personen richtet sich nach dem DNA-Profil-Gesetz vom 20. Juni 2003[^5].
 
-<sup>4</sup> Genetische und pränatale Untersuchungen im Rahmen der Forschung zu Krankheiten des Menschen sowie zu Aufbau und Funktion des menschlichen Körpers richten sich nach dem Humanforschungsgesetz vom 30. September 2011[^4].
+<sup>4</sup> Genetische und pränatale Untersuchungen im Rahmen der Forschung zu Krankheiten des Menschen sowie zu Aufbau und Funktion des menschlichen Körpers richten sich nach dem Humanforschungsgesetz vom 30. September 2011[^6].
 
 ###### Art. 3 Begriffe
 
@@ -185,7 +185,7 @@ Genetische und pränatale Untersuchungen müssen nach dem Stand von Wissenschaft
 Eine genetische Untersuchung darf in Abweichung von Absatz 1 durchgeführt werden, wenn das Risiko und die Belastung für die urteilsunfähige Person geringfügig sind, diese die Untersuchung weder durch Äusserungen noch durch entsprechendes Verhalten erkennbar ablehnt und wenn:
 
 - a. sich eine schwere Erbkrankheit in der Familie oder eine entsprechende Anlageträgerschaft nicht auf andere Weise abklären lässt und das Ergebnis der Untersuchung entweder für die Gesundheit der Mitglieder der Familie von grossem Nutzen ist oder für ihre Familienplanung wesentliche Informationen liefert; oder
-- b. mit der Untersuchung abgeklärt werden soll, ob sich Gewebe, Zellen oder Blut einer urteilsunfähigen Person aufgrund der Blutgruppen oder Blut- oder Gewebemerkmale für eine Übertragung auf eine Empfängerin oder einen Empfänger nach dem Transplantationsgesetz vom 8. Oktober 2004[^5] oder dem Heilmittelgesetz vom 15. Dezember 2000[^6] eignen.
+- b.[^7] die Untersuchung im Zusammenhang mit einer nach dem Transplantationsgesetz vom 8. Oktober 2004[^8] oder dem Heilmittelgesetz vom 15. Dezember 2000[^9] zulässigen Transplantation oder Transfusion erforderlich ist.
 
 ###### Art. 17 Pränatale Untersuchungen
 
@@ -283,7 +283,7 @@ Die Beratung muss zusätzlich zur Aufklärung nach Artikel 6 insbesondere folgen
 
 <sup>3</sup> Erwägt die schwangere Frau im Zusammenhang mit der Untersuchung einen Schwangerschaftsabbruch, so ist sie über Alternativen zum Abbruch zu informieren und auf Vereinigungen von Eltern behinderter Kinder sowie Selbsthilfegruppen aufmerksam zu machen.
 
-<sup>4</sup> Der Ehegatte oder der Partner der schwangeren Frau ist nach Möglichkeit in die genetische Beratung einzubeziehen.
+<sup>4</sup> Der Ehemann oder die Ehefrau oder der Partner oder die Partnerin der schwangeren Frau ist nach Möglichkeit in die genetische Beratung einzubeziehen.[^10]
 
 ###### Art. 23 Aufklärung bei pränatalen Risikoabklärungen
 
@@ -301,7 +301,7 @@ Vor der Durchführung einer pränatalen Risikoabklärung muss die schwangere Fra
 
 <sup>2</sup> Die Stellen informieren und beraten in allgemeiner Weise über pränatale Untersuchungen und vermitteln auf Wunsch Kontakte zu Vereinigungen von Eltern behinderter Kinder oder zu Selbsthilfegruppen.
 
-<sup>3</sup> Die Kantone können die Aufgabe nach Absatz 2 den Beratungsstellen nach dem Bundesgesetz vom 9. Oktober 1981[^7] über die Schwangerschaftsberatungsstellen übertragen.
+<sup>3</sup> Die Kantone können die Aufgabe nach Absatz 2 den Beratungsstellen nach dem Bundesgesetz vom 9. Oktober 1981[^11] über die Schwangerschaftsberatungsstellen übertragen.
 
 ###### Art. 25 Form der Zustimmung
 
@@ -313,7 +313,7 @@ Für präsymptomatische und pränatale genetische Untersuchungen sowie für Unte
 
 <sup>2</sup> Ist die betroffene Person urteilsunfähig, so darf die zu ihrer Vertretung berechtigte Person die Kenntnisnahme des Untersuchungsergebnisses nicht verweigern, wenn es zum Schutz der Gesundheit der urteilsunfähigen Person notwendig ist.
 
-<sup>3</sup> Ist die Mitteilung des Ergebnisses an Verwandte oder an andere nahestehende Personen zur Wahrung von deren Interessen notwendig und fehlt hierfür die Zustimmung der betroffenen Person, so kann die Ärztin oder der Arzt bei der zuständigen kantonalen Behörde nach Artikel 321 Absatz 2 des Strafgesetzbuchs[^8] die Entbindung vom Berufsgeheimnis beantragen. Die Behörde kann die Kommission um eine Stellungnahme ersuchen.
+<sup>3</sup> Ist die Mitteilung des Ergebnisses an Verwandte oder an andere nahestehende Personen zur Wahrung von deren Interessen notwendig und fehlt hierfür die Zustimmung der betroffenen Person, so kann die Ärztin oder der Arzt bei der zuständigen kantonalen Behörde nach Artikel 321 Absatz 2 des Strafgesetzbuchs[^12] die Entbindung vom Berufsgeheimnis beantragen. Die Behörde kann die Kommission um eine Stellungnahme ersuchen.
 
 ###### Art. 27 Mitteilung von Überschussinformationen
 
@@ -495,14 +495,14 @@ Im Zusammenhang mit einem Arbeitsverhältnis dürfen unter Vorbehalt von Artikel
 Im Zusammenhang mit einem Arbeitsverhältnis darf die vom Arbeitgeber beigezogene Ärztin oder der von ihm beigezogene Arzt eine präsymptomatische genetische Untersuchung veranlassen, wenn zusätzlich zu den für genetische Untersuchungen im medizinischen Bereich geltenden Bestimmungen die folgenden Voraussetzungen erfüllt sind:
 
 - a. Der Arbeitsplatz ist durch eine Verfügung der Schweizerischen Unfallversicherungsanstalt (SUVA) der arbeitsmedizinischen Vorsorge unterstellt, oder für die betreffende Tätigkeit muss aufgrund anderer bundesrechtlicher Vorschriften eine medizinische Eignungsuntersuchung durchgeführt werden, weil die Gefahr einer Berufskrankheit oder einer schwerwiegenden Umweltschädigung oder eine hohe Unfall- oder Gesundheitsgefahr für Drittpersonen besteht.
-- b. Massnahmen am Arbeitsplatz nach Artikel 82 des Bundesgesetzes vom 20. März 1981[^9] über die Unfallversicherung oder nach anderen gesetzlichen Bestimmungen reichen nicht aus, um eine Gefahr nach Buchstabe a auszuschliessen.
+- b. Massnahmen am Arbeitsplatz nach Artikel 82 des Bundesgesetzes vom 20. März 1981[^13] über die Unfallversicherung oder nach anderen gesetzlichen Bestimmungen reichen nicht aus, um eine Gefahr nach Buchstabe a auszuschliessen.
 - c. Die betreffende genetische Veranlagung ist nach dem Stand der Wissenschaft relevant für die Berufskrankheit, die Gefahr der Umweltschädigung oder die Unfall- oder Gesundheitsgefahr für Drittpersonen; die Kommission hat die Relevanz bestätigt und die Untersuchungsart, mit der die genetische Veranlagung abgeklärt wird, als zuverlässig bezeichnet.
 
 <sup>2</sup> Für die Durchführung einer genetischen Untersuchung zur Verhütung einer Berufskrankheit ist die Zustimmung der SUVA erforderlich.
 
 ###### Art. 41 Aufsicht
 
-Die Aufsicht über die Einhaltung der Artikel 37–40 durch den Arbeitgeber richtet sich nach den Bestimmungen des Arbeitsgesetzes vom 13. März 1964[^10] und des Bundesgesetzes vom 20. März 1981[^11] über die Unfallversicherung.
+Die Aufsicht über die Einhaltung der Artikel 37–40 durch den Arbeitgeber richtet sich nach den Bestimmungen des Arbeitsgesetzes vom 13. März 1964[^14] und des Bundesgesetzes vom 20. März 1981[^15] über die Unfallversicherung.
 
 ## 3. Abschnitt: Genetische Untersuchungen bei Versicherungsverhältnissen
 
@@ -516,7 +516,7 @@ Versicherungseinrichtungen dürfen im Hinblick auf die Begründung eines Versich
 
 Versicherungseinrichtungen dürfen betreffend die zu versichernde Person bei folgenden Versicherungen weder nach genetischen Daten aus früheren präsymptomatischen Untersuchungen fragen noch solche Daten verwerten:
 
-- a. Versicherungen, auf die das Bundesgesetz vom 6. Oktober 2000[^12] über den Allgemeinen Teil des Sozialversicherungsrechts ganz oder teilweise anwendbar ist;
+- a. Versicherungen, auf die das Bundesgesetz vom 6. Oktober 2000[^16] über den Allgemeinen Teil des Sozialversicherungsrechts ganz oder teilweise anwendbar ist;
 - b. berufliche Vorsorge im obligatorischen und im überobligatorischen Bereich;
 - c. Versicherungen betreffend die Lohnfortzahlungspflicht im Krankheitsfall oder bei Mutterschaft;
 - d. Lebensversicherungen mit einer Versicherungssumme von höchstens 400 000 Franken;
@@ -579,7 +579,7 @@ Ist die Person, zu der das Abstammungsverhältnis geklärt werden soll, verstorb
 
 ###### Art. 49 Zivilverfahren
 
-<sup>1</sup> In einem Zivilverfahren darf das DNA-Profil einer Partei oder Drittperson nur auf Anordnung des Gerichts oder mit schriftlicher Zustimmung der betroffenen Person erstellt werden. Im Übrigen gelten die Bestimmungen der Zivilprozessordnung[^13].
+<sup>1</sup> In einem Zivilverfahren darf das DNA-Profil einer Partei oder Drittperson nur auf Anordnung des Gerichts oder mit schriftlicher Zustimmung der betroffenen Person erstellt werden. Im Übrigen gelten die Bestimmungen der Zivilprozessordnung[^17].
 
 <sup>2</sup> Das Laboratorium muss die Proben, die im Rahmen des Verfahrens entnommen wurden, und die daraus resultierenden Daten bis zur Rechtskraft des Urteils aufbewahren. Das Gericht, das die Untersuchung angeordnet hat, informiert das Laboratorium über den Eintritt der Rechtskraft.
 
@@ -597,7 +597,7 @@ Ist die Person, zu der das Abstammungsverhältnis geklärt werden soll, verstorb
 
 <sup>2</sup> Ein urteilsunfähiges Kind, dessen Abstammung von einer bestimmten Person geklärt werden soll, kann von dieser nicht vertreten werden.
 
-<sup>3</sup> Bei DNA-Profilen zur Klärung der Abstammung muss das Laboratorium, das die DNA-Profile erstellt, die betroffenen Personen vor der Untersuchung über die Bestimmungen des Zivilgesetzbuchs[^14] betreffend die Entstehung des Kindesverhältnisses und die möglichen psychischen und sozialen Auswirkungen der Untersuchung informieren. Die Information muss schriftlich erfolgen.
+<sup>3</sup> Bei DNA-Profilen zur Klärung der Abstammung muss das Laboratorium, das die DNA-Profile erstellt, die betroffenen Personen vor der Untersuchung über die Bestimmungen des Zivilgesetzbuchs[^18] betreffend die Entstehung des Kindesverhältnisses und die möglichen psychischen und sozialen Auswirkungen der Untersuchung informieren. Die Information muss schriftlich erfolgen.
 
 ###### Art. 52 Zusätzliche Bestimmungen zu pränatalen Vaterschaftsabklärungen
 
@@ -705,7 +705,7 @@ Mit Busse wird bestraft, wer vorsätzlich:
 
 <sup>1</sup> Die Verfolgung und die Beurteilung von Straftaten nach diesem Gesetz obliegen den Kantonen.
 
-<sup>2</sup> Die Artikel 6 und 7 zu Widerhandlungen in Geschäftsbetrieben sowie Artikel 15 zur Urkundenfälschung und zum Erschleichen einer falschen Beurkundung des Bundesgesetzes vom 22. März 1974[^15] über das Verwaltungsstrafrecht sind anwendbar.
+<sup>2</sup> Die Artikel 6 und 7 zu Widerhandlungen in Geschäftsbetrieben sowie Artikel 15 zur Urkundenfälschung und zum Erschleichen einer falschen Beurkundung des Bundesgesetzes vom 22. März 1974[^19] über das Verwaltungsstrafrecht sind anwendbar.
 
 # 9. Kapitel: Schlussbestimmungen
 
@@ -719,7 +719,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>2</sup> Bewilligungen für die Durchführung genetischer Untersuchungen sowie Anerkennungen zur Erstellung von DNA-Profilen nach bisherigem Recht sind weiterhin gültig.
 
-<sup>3</sup> Für Anwendungskonzepte für Reihenuntersuchungen, die vor Inkrafttreten des Bundesgesetzes vom 8. Oktober 2004[^16] über genetische Untersuchungen beim Menschen bereits durchgeführt wurden, ist keine Bewilligung erforderlich.
+<sup>3</sup> Für Anwendungskonzepte für Reihenuntersuchungen, die vor Inkrafttreten des Bundesgesetzes vom 8. Oktober 2004[^20] über genetische Untersuchungen beim Menschen bereits durchgeführt wurden, ist keine Bewilligung erforderlich.
 
 <sup>4</sup> Bewilligungen von Anwendungskonzepten nach bisherigem Recht sind weiterhin gültig.
 
@@ -729,7 +729,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Dezember 2022[^17]
+Datum des Inkrafttretens: 1. Dezember 2022[^21]
 
 Anhang
 
@@ -739,30 +739,34 @@ Anhang
 
 I
 
-Das Bundesgesetz vom 8. Oktober 2004[^18] über genetische Untersuchungen beim Menschen wird aufgehoben.
+Das Bundesgesetz vom 8. Oktober 2004[^22] über genetische Untersuchungen beim Menschen wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^19]
+…[^23]
 
 [^1]: SR 101
 [^2]: BBl 2017 5597
-[^3]: SR 363
-[^4]: SR 810.30
-[^5]: SR 810.21
-[^6]: SR 812.21
-[^7]: SR 857.5
-[^8]: SR 311.0
-[^9]: SR 832.20
-[^10]: SR 822.11
-[^11]: SR 832.20
-[^12]: SR 830.1
-[^13]: SR 272
-[^14]: SR 210
-[^15]: SR 313.0
-[^16]: AS 2007 635; 2013 3215
-[^17]: BRB vom 23. Sept. 2022
-[^18]: [AS 2007 635; 2013 3215 Anhang Ziff. 3]
-[^19]: Die Änderungen können unter AS 2022 537 konsultiert werden.
+[^3]: Fassung gemäss Anhang Ziff. 3 des BG vom 29. Sept. 2023, in Kraft seit 1. Aug. 2025 (AS 2025 421; BBl 2023 721).
+[^4]: Fassung gemäss Anhang Ziff. 3 des BG vom 29. Sept. 2023, in Kraft seit 1. Aug. 2025 (AS 2025 421; BBl 2023 721).
+[^5]: SR 363
+[^6]: SR 810.30
+[^7]: Fassung gemäss Anhang Ziff. 3 des BG vom 29. Sept. 2023, in Kraft seit 1. Aug. 2025 (AS 2025 421; BBl 2023 721).
+[^8]: SR 810.21
+[^9]: SR 812.21
+[^10]: Fassung gemäss Anhang Ziff. 3 des BG vom 29. Sept. 2023, in Kraft seit 1. Aug. 2025 (AS 2025 421; BBl 2023 721).
+[^11]: SR 857.5
+[^12]: SR 311.0
+[^13]: SR 832.20
+[^14]: SR 822.11
+[^15]: SR 832.20
+[^16]: SR 830.1
+[^17]: SR 272
+[^18]: SR 210
+[^19]: SR 313.0
+[^20]: AS 2007 635; 2013 3215
+[^21]: BRB vom 23. Sept. 2022
+[^22]: [AS 2007 635; 2013 3215 Anhang Ziff. 3]
+[^23]: Die Änderungen können unter AS 2022 537 konsultiert werden.
