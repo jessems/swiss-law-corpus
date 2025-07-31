@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.31"
 title: "Ergänzende Verordnung über das Arbeitsverhältnis der Lehrpersonen an Berufs- und Weiterbildungszentren"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231342/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15968"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Ergänzende Verordnung über das Arbeitsverhältnis der
 Lehrpersonen an Berufs- und Weiterbildungszentren
-vom 24. März 2015 (Stand 1. August 2023)
+vom 24. März 2015 (Stand 1. August 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -172,7 +172,7 @@ Art. 9
 
 Ferien
 
-Die Ferientage sind während der unterrichtsfreien Zeit 5 zu beziehen. Die Lehrperson kann in diesem Rahmen die Ferientage grundsätzlich frei bestimmen.
+Die Ferientage sind während der unterrichtsfreien Zeit5 zu beziehen. Die Lehrperson kann in diesem Rahmen die Ferientage grundsätzlich frei bestimmen.
 1
 
 Vorbehalten bleibt die Festlegung von Arbeitstagen durch die Schulleitung in
@@ -218,7 +218,8 @@ zu diesem Erlass.
 
 Der Unterricht je Jahreswochenlektion wird im Lehrauftrag angerechnet mit:
 a) in Laufbahn A: 3,76 Prozent;
-b) in den Laufbahnen B und E: 3,48 Prozent;
+abis)* in Laufbahn B: 3,62 Prozent;
+b)* in Laufbahn E: 3,48 Prozent;
 c) in den Laufbahnen C, D und F: 3,36 Prozent.
 2
 
@@ -243,6 +244,9 @@ Einzelheiten.*
 Der Umfang der besonderen Aufträge geht im Lehrauftrag der Lehrperson zulasten des Kernauftrags Unterricht.
 2
 
+4
+
+231.31
 Art. 15
 
 e) Planbare Abweichungen vom Beschäftigungsgrad
@@ -253,9 +257,6 @@ Jahresdurchschnitt den vertraglich vereinbarten Beschäftigungsgrad um höchsten
 Art. 12 Abs. 2 dieses Erlasses.
 1
 
-4
-
-231.31
 Planbare Abweichungen vom Beschäftigungsgrad werden auf den Lehrauftrag
 des Folgejahres übertragen.
 2
@@ -296,10 +297,17 @@ Prozent nicht überschreiten.
 Art. 17
 1
 
+6
+
 g) Unterrichtsausfall
 
 Planbarer Unterrichtsausfall wird kompensiert.
 
+Art. 57 der Personalverordnung, sGS 143.11.
+
+5
+
+231.31
 Art. 18
 
 h) Altersentlastung
@@ -313,13 +321,6 @@ Ende des Schuljahres nach erfülltem 64. oder 63. Altersjahr:
 2. in den Ruhestand übertritt.
 1
 
-6
-
-Art. 57 der Personalverordnung, sGS 143.11.
-
-5
-
-231.31
 Bei einem geringeren Beschäftigungsgrad wird die Altersentlastung anteilmässig
 gewährt.
 2
@@ -359,23 +360,21 @@ oder Rektor in die Laufbahn A nach dem Anhang zu diesem Erlass über. Die Einord
 
 Das Bildungsdepartement legt nach Massgabe des Personalbestands, des Bildungsangebots und der Anzahl Standorte des jeweiligen BWZ sowie der finanziellen und personellen Verantwortung der betreffenden Rektorin oder des betreffenden Rektors folgende jährliche Funktionszulage fest:*
 a) Fr. 35'753.– oder
-b) Fr. 30'389.–.
 4
 
+7
+
+6
+
+sGS 143.11.
+
+231.31
+b) Fr. 30'389.–.
 Beschlüsse der Regierung zur Änderung der Löhne nach Art. 37 des Personalgesetzes vom 25. Januar 20118 werden auf die Funktionszulage angewendet. Dies gilt
 ab 1. August 2023 auch für die für das Jahr 2023 beschlossene Änderung der
 Löhne.*
 5
 
-7
-8
-
-6
-
-sGS 143.11.
-sGS 143.1.
-
-231.31
 Art. 21
 
 b) Lehrpersonen mit Personalführungsaufgaben in der Grund- und
@@ -417,9 +416,19 @@ Löhne.*
 3
 
 Art. 22*
+8
+9
+10
 
 …
 
+sGS 143.1.
+sGS 143.1.
+sGS 143.1.
+
+7
+
+231.31
 Art. 23
 
 Unterrichtsverpflichtung
@@ -428,15 +437,6 @@ Die Rektorin oder der Rektor erteilt im Rahmen der Führungsaufgabe Unterricht
 im Umfang von wenigstens drei Wochenlektionen.
 1
 
-9
-10
-
-sGS 143.1.
-sGS 143.1.
-
-7
-
-231.31
 Die Lehrperson mit Personalführungsaufgaben in der Grund- und Weiterbildung erteilt im Rahmen der Führungsaufgabe Unterricht im Umfang von wenigstens fünf Wochenlektionen.*
 2
 
@@ -483,15 +483,6 @@ Schulreglement die Beurlaubung für den Besuch von Kursen bis längstens vier
 Wochen.
 2
 
-Art. 27
-
-Intensivweiterbildung
-
-Die zuständige Stelle des BWZ kann:
-a) einer Lehrperson der Laufbahn A, B oder E nach dem Anhang zu diesem Erlass nach wenigstens zehnjährigem Unterricht an einem BWZ im Kanton
-St.Gallen und bis fünf Jahre vor dem voraussichtlichen Übertritt in den Ruhestand entlöhnte Intensivweiterbildung von insgesamt höchstens sechs Monaten gestatten. Sie kann Auflagen machen;
-1
-
 11
 
 8
@@ -499,7 +490,16 @@ St.Gallen und bis fünf Jahre vor dem voraussichtlichen Übertritt in den Ruhest
 sGS 143.1.
 
 231.31
+Art. 27
+
+Intensivweiterbildung
+
+Die zuständige Stelle des BWZ kann:
+a) einer Lehrperson der Laufbahn A, B oder E nach dem Anhang zu diesem Erlass nach wenigstens zehnjährigem Unterricht an einem BWZ im Kanton
+St.Gallen und bis fünf Jahre vor dem voraussichtlichen Übertritt in den Ruhestand entlöhnte Intensivweiterbildung von insgesamt höchstens sechs Monaten gestatten. Sie kann Auflagen machen;
 b) eine Intensivweiterbildung anordnen.
+1
+
 Die Lehrperson bezahlt die Kosten einer nicht angeordneten Intensivweiterbildung.
 2
 
@@ -553,6 +553,8 @@ Art. 2, Abs. 2
 Art. 3, Abs. 1
 Art. 4, Abs. 2
 Art. 6, Abs. 3
+Art. 12, Abs. 2, abis)
+Art. 12, Abs. 2, b)
 Art. 14, Abs. 1
 Art. 16a
 Art. 18, Abs. 3
@@ -573,6 +575,7 @@ Art. 23, Abs. 2
 Art. 23, Abs. 2bis
 Art. 30
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
@@ -582,6 +585,8 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -602,6 +607,7 @@ geändert
 eingefügt
 eingefügt
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2016-059
@@ -611,6 +617,8 @@ nGS-Fundstelle
 2023-036
 2023-036
 2023-036
+2024-014
+2024-014
 2016-060
 2016-060
 2016-060
@@ -629,6 +637,8 @@ Erlassdatum
 16.05.2023
 16.05.2023
 16.05.2023
+07.05.2024
+07.05.2024
 03.05.2016
 03.05.2016
 03.05.2016
@@ -647,6 +657,8 @@ Vollzugsbeginn
 01.08.2023
 01.08.2023
 01.08.2023
+01.08.2025
+01.08.2025
 01.08.2016
 01.08.2016
 01.08.2016
@@ -668,6 +680,7 @@ Vollzugsbeginn
 2016-060
 2016-060
 2023-036
+2024-014
 
 03.05.2016
 03.05.2016
@@ -680,6 +693,7 @@ Vollzugsbeginn
 03.05.2016
 03.05.2016
 16.05.2023
+07.05.2024
 
 01.08.2016
 01.08.2016
@@ -692,13 +706,11 @@ Vollzugsbeginn
 01.08.2016
 01.08.2016
 01.08.2023
+01.08.2025
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 24.03.2015
-03.05.2016
-03.05.2016
-03.05.2016
 03.05.2016
 03.05.2016
 03.05.2016
@@ -710,26 +722,17 @@ Vollzugsbeginn
 01.08.2016
 01.08.2016
 01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
 
 Bestimmung
 Erlass
 Art. 14, Abs. 1
 Art. 16a
 Art. 18, Abs. 3
-Art. 20, Abs. 1, a)
-Art. 20, Abs. 2
-Art. 20, Abs. 3
 
 Änderungstyp
 Grunderlass
 geändert
 eingefügt
-eingefügt
-geändert
-aufgehoben
 eingefügt
 
 nGS-Fundstelle
@@ -737,18 +740,29 @@ nGS-Fundstelle
 2016-060
 2016-060
 2016-060
-2016-060
-2016-060
-2016-060
 
 231.31
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+
+Vollzugsbeginn
 01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+
+Bestimmung
+Art. 20, Abs. 1, a)
+Art. 20, Abs. 2
+Art. 20, Abs. 3
 Art. 20, Abs. 4
-03.05.2016
-01.08.2016
 Art. 21
+
 03.05.2016
 03.05.2016
 03.05.2016
@@ -767,6 +781,9 @@ Art. 21
 16.05.2023
 16.05.2023
 16.05.2023
+07.05.2024
+07.05.2024
+07.05.2024
 
 01.08.2016
 01.08.2016
@@ -786,6 +803,9 @@ Art. 21
 01.08.2023
 01.08.2023
 01.08.2023
+01.08.2025
+01.08.2025
+01.08.2025
 
 Art. 21, Abs. 1
 Art. 21, Abs. 1, a)
@@ -805,8 +825,14 @@ Art. 20, Abs. 5
 Art. 21a, Abs. 2
 Art. 21a, Abs. 3
 Anhang 1
+Art. 12, Abs. 2, abis)
+Art. 12, Abs. 2, b)
+Anhang 1
 
 Änderungstyp
+geändert
+aufgehoben
+eingefügt
 eingefügt
 Artikeltitel geändert
 geändert
@@ -827,6 +853,9 @@ eingefügt
 geändert
 eingefügt
 Inhalt geändert
+eingefügt
+geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2016-060
@@ -839,6 +868,9 @@ nGS-Fundstelle
 2016-060
 2016-060
 2016-060
+2016-060
+2016-060
+2016-060
 2023-036
 2023-036
 2023-036
@@ -849,6 +881,9 @@ nGS-Fundstelle
 2023-036
 2023-036
 2023-036
+2024-014
+2024-014
+2024-014
 
 11
 
@@ -935,7 +970,7 @@ Laufbahn B Klassen A22 – A29
 Lehrpersonen
 −	mit einem Universitäts- oder Fachhochschulabschluss für Sport sowie Lehrbefähigung für die Sekundarstufe II;
 − in Sport unterrichtend ausser in Brückenangeboten.
-Das Vollpensum beträgt 27 Lektionen.
+Das Vollpensum beträgt 26 Lektionen.2
 Laufbahnjahre
 
 1.
@@ -951,6 +986,8 @@ Laufbahnjahre
 11.
 12.
 13.
+
+2
 
 Klasse / Stufe
 
@@ -982,6 +1019,8 @@ Laufbahnjahre
 23.
 24.
 25.
+
+Geändert durch III. Nachtrag vom 7. Mai 2024, nGS 2024-014.
 
 Klasse / Stufe
 
