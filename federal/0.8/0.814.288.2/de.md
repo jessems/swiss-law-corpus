@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protokoll von 1978 zu den Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe, vom 17. Februar 1978 (mit Anlagen)"
 lang: "de"
-version: "2024-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20241120/de/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20241120-de-xml-1.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20250801-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll von 1978 <br>zu dem Internationalen Übereinkommen von 1973 <br>zur Ve
 
 Abgeschlossen in London am 17. Februar 1978 <br>Von der Bundesversammlung genehmigt am 9. März 1987[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987 <br>In Kraft getreten für die Schweiz am 15. März 1988
 
-(Stand am 20. November 2024)
+(Stand am 1. August 2025)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -62,7 +62,9 @@ Der Wortlaut des Artikels 11 Absatz 1 Buchstabe b des Übereinkommens wird durch
 
 ###### Art. IV Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
-<sup>1.</sup> Dieses Protokoll liegt vom 1. Juni 1978 bis zum 31. Mai 1979 am Sitz der Organisation zur Unterzeichnung und danach zum Beitritt auf. Staaten können Vertragsparteien des Protokolls werden,
+<sup>1.</sup>
+
+Dieses Protokoll liegt vom 1. Juni 1978 bis zum 31. Mai 1979 am Sitz der Organisation zur Unterzeichnung und danach zum Beitritt auf. Staaten können Vertragsparteien des Protokolls werden:
 
 - a) indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnen,
 - b) indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung unterzeichnen und später ratifizieren, annehmen oder genehmigen oder
@@ -94,7 +96,9 @@ Die in Artikel 16 des Übereinkommens für Änderungen der Artikel, einer Anlage
 
 <sup>1.</sup> Dieses Protokoll wird beim Generalsekretär der Organisation (im folgenden als «Depositar» bezeichnet) hinterlegt.
 
-<sup>2.</sup> Der Depositar
+<sup>2.</sup>
+
+Der Depositar:
 
 - a) unterrichtet alle Staaten, die dieses Protokoll unterzeichnet haben oder ihm beigetreten sind,
   - i) von jeder neuen Unterzeichnung oder Hinterlegung einer Ratifikations‑, Annahme‑, Genehmigungs- oder Beitrittsurkunde unter Angabe des Zeitpunkts;
@@ -118,6 +122,8 @@ Geschehen zu London am 17. Februar 1978.
 Internationales Übereinkommen von 1973
 
 zur Verhütung der Meeresverschmutzung durch Schiffe
+
+Abgeschlossen in London am 2. November 1973
 
 Die Vertragsparteien des Übereinkommens,
 
@@ -157,7 +163,9 @@ Im Sinne dieses Übereinkommens haben, soweit nicht ausdrücklich etwas anderes 
 
 ###### Art. 3 Anwendung
 
-<sup>1.</sup> Dieses Übereinkommen gilt für
+<sup>1.</sup>
+
+Dieses Übereinkommen gilt für:
 
 - a) Schiffe, die berechtigt sind, die Flagge einer Vertragspartei zu führen, sowie
 - b) Schiffe, die nicht berechtigt sind, die Flagge einer Vertragspartei zu führen, die jedoch unter der Hoheitsgewalt einer Vertragspartei betrieben werden.
@@ -170,7 +178,9 @@ Im Sinne dieses Übereinkommens haben, soweit nicht ausdrücklich etwas anderes 
 
 <sup>1.</sup> Jeder Verstoss gegen die Vorschriften dieses Übereinkommens ist verboten und wird im Recht der für das betreffende Schiff zuständigen Verwaltung unter Strafe gestellt, gleichviel wo der Verstoss begangen wird. Wird die Verwaltung von einem derartigen Verstoss unterrichtet und ist sie überzeugt, dass ausreichende Beweise vorliegen, um ein Verfahren wegen des angeblichen Verstosses einzuleiten, so veranlasst sie, dass ein solches Verfahren so bald wie möglich nach ihrem Recht eingeleitet wird.
 
-<sup>2.</sup> Jeder Verstoss gegen die Vorschriften dieses Übereinkommens im Hoheitsbereich einer Vertragspartei ist verboten und wird im Recht der betreffenden Vertragspartei unter Strafe gestellt. Sobald ein derartiger Verstoss begangen wird, wird die betreffende Vertragspartei
+<sup>2.</sup>
+
+Jeder Verstoss gegen die Vorschriften dieses Übereinkommens im Hoheitsbereich einer Vertragspartei ist verboten und wird im Recht der betreffenden Vertragspartei unter Strafe gestellt. Sobald ein derartiger Verstoss begangen wird, wird die betreffende Vertragspartei:
 
 - a) entweder veranlassen, dass ein Verfahren nach ihrem Recht eingeleitet wird, oder
 - b) der für das Schiff zuständigen Verwaltung alle in ihrem Besitz befindlichen Informationen und Beweise dafür vorlegen, dass ein Verstoss begangen worden ist.
@@ -211,12 +221,16 @@ Im Sinne dieses Übereinkommens haben, soweit nicht ausdrücklich etwas anderes 
 
 <sup>1.</sup> Eine Meldung über ein Ereignis ist unverzüglich so ausführlich wie möglich nach Protokoll I zu machen.
 
-<sup>2.</sup> Jede Vertragspartei
+<sup>2.</sup>
+
+Jede Vertragspartei:
 
 - a) trifft alle erforderlichen Vorkehrungen, damit eine zuständige Person oder Stelle alle Meldungen über Ereignisse entgegennimmt und bearbeitet, und
 - b) teilt der Organisation derartige Vorkehrungen in allen Einzelheiten zur Weiterleitung an die anderen Vertragsparteien und Mitgliedstaaten der Organisation mit.
 
-<sup>3.</sup> Sobald eine Vertragspartei eine Meldung nach diesem Artikel erhält, übermittelt sie dieselbe unverzüglich
+<sup>3.</sup>
+
+Sobald eine Vertragspartei eine Meldung nach diesem Artikel erhält, übermittelt sie dieselbe unverzüglich:
 
 - a) der für das beteiligte Schiff zuständigen Verwaltung und
 - b) jedem anderen etwa betroffenen Staat.
@@ -258,7 +272,9 @@ Die Vertragsparteien verpflichten sich, der Organisation folgendes zu übermitte
 
 ###### Art. 13 Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
-<sup>1.</sup> Dieses Übereinkommen liegt vom 15. Januar 1974 bis zum 31. Dezember 1974 am Sitz der Organisation zur Unterzeichnung und danach zum Beitritt auf. Staaten können Vertragsparteien dieses Übereinkommens werden,
+<sup>1.</sup>
+
+Dieses Übereinkommen liegt vom 15. Januar 1974 bis zum 31. Dezember 1974 am Sitz der Organisation zur Unterzeichnung und danach zum Beitritt auf. Staaten können Vertragsparteien dieses Übereinkommens werden:
 
 - a) indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnen,
 - b) indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung unterzeichnen und später ratifizieren, annehmen oder genehmigen oder
@@ -339,7 +355,7 @@ Die Vertragsparteien verpflichten sich, der Organisation folgendes zu übermitte
 
 ###### Art. 17 Förderung der technischen Zusammenarbeit
 
-Die Vertragsparteien fördern in Konsultation mit der Organisation und sonstigen internationalen Gremien unter Mitwirkung des Exekutivdirektors des Umweltprogramms der Vereinten Nationen und in Koordination mit ihm die Unterstützung derjenigen Vertragsparteien, die um die technische Hilfe ersuchen
+Die Vertragsparteien fördern in Konsultation mit der Organisation und sonstigen internationalen Gremien unter Mitwirkung des Exekutivdirektors des Umweltprogramms der Vereinten Nationen und in Koordination mit ihm die Unterstützung derjenigen Vertragsparteien, die um die technische Hilfe ersuchen:
 
 - a) für die Ausbildung wissenschaftlichen und technischen Personals;
 - b) für die Lieferung der erforderlichen Auffang‑ und Überwachungsausrüstung und ‑anlagen;
@@ -372,7 +388,7 @@ Geschehen zu London am 2. November 1973.
 
 # Protokoll I<sup>[^12]</sup>
 
-## Bestimmungen über Meldungen von Ereignissen in Verbindung <br>mit Schadstoffen
+**Bestimmungen über Meldungen von Ereignissen in Verbindung****<br>mit Schadstoffen**
 
 (nach Art. 8 des Übereinkommens)
 
@@ -398,7 +414,7 @@ Geschehen zu London am 2. November 1973.
 
 ###### Art. III Inhalt der Meldung
 
-Die Meldungen müssen in jedem Fall umfassen
+Die Meldungen müssen in jedem Fall umfassen:
 
 - a) die genaue Bezeichnung der beteiligten Schiffe;
 - b) Zeitpunkt, Art und Ort des Ereignisses;
@@ -407,7 +423,7 @@ Die Meldungen müssen in jedem Fall umfassen
 
 ###### Art. IV Zusätzliche Meldung
 
-Jeder, der nach diesem Protokoll verpflichtet ist, eine Meldung zu machen, hat nach Möglichkeit
+Jeder, der nach diesem Protokoll verpflichtet ist, eine Meldung zu machen, hat nach Möglichkeit:
 
 - a) die ursprüngliche Meldung nach Bedarf zu ergänzen und Informationen über weitere Entwicklungen zur Verfügung zu stellen und
 - b) den Ersuchen betroffener Staaten um zusätzliche Informationen so vollständig wie möglich zu entsprechen.
@@ -420,7 +436,7 @@ Jeder, der nach diesem Protokoll verpflichtet ist, eine Meldung zu machen, hat n
 
 # Protokoll II
 
-## Schiedsverfahren
+**Schiedsverfahren**
 
 (nach Artikel 10 des Übereinkommens)
 
@@ -470,7 +486,9 @@ Jedes nach diesem Protokoll errichtete Schiedsgericht gibt sich eine Verfahrenso
 
 <sup>1.</sup> Entscheidungen des Gerichts, die sein Verfahren und seinen Tagungsort oder <br>eine ihm vorgelegte Frage betreffen, bedürfen der Stimmenmehrheit der Mitglieder; die Abwesenheit oder Stimmenthaltung eines Mitglieds des Gerichts, für dessen Ernennung die Parteien verantwortlich waren, stellt kein Hindernis für Entscheidungen des Gerichts dar. Bei Stimmengleichheit gibt die Stimme des Obmanns den Ausschlag.
 
-<sup>2.</sup> Die Parteien erleichtern die Arbeit des Gerichts und werden insbesondere nach Massgabe ihrer Rechtsvorschriften und unter Einsatz aller verfügbaren Mittel
+<sup>2.</sup>
+
+Die Parteien erleichtern die Arbeit des Gerichts und werden insbesondere nach Massgabe ihrer Rechtsvorschriften und unter Einsatz aller verfügbaren Mittel:
 
 - a) dem Gericht die erforderlichen Unterlagen und Auskünfte liefern;
 - b) dem Gericht die Möglichkeit geben, ihr Hoheitsgebiet zu betreten, Zeugen oder Sachverständige zu hören und Ortsbesichtigungen vorzunehmen.
@@ -665,7 +683,7 @@ Geltungsbereich am 20. November 2024
 | * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Diese Informationen sowie jene über die Annahme der fakultativen Anlagen I–VI durch die Vertragsstaaten können in englischer Sprache auf der Internetseite der Internationalen Seeschifffahrtsorganisation (IMO): www.imo.org/fr > Qui nous sommes > Conventions > État des conventions > Status Book eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
 
 [^1]: Art. 3 Bst. a des BB vom 17. Feb. 1978 (AS 1988 1240)
-[^2]: Diese Anlage und ihre Änderungen sind in der AS nicht veröffentlicht (AS 1989 636; 1993 2522; 2024 618). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Die französischen Texte sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 31, 4010 Basel eingesehen werden.
+[^2]: Diese Anlage und ihre Änderungen sind in der AS nicht veröffentlicht (AS 1989 636; 1993 2522; 2024 618; 2025 286). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Dort werden sie in den Resolutionen des zuständigen IMO-Komitees jeweils nachgeführt. Der französische Text sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 33, 4010 Basel, eingesehen werden
 [^3]: Die Organisation führt ab 22. Mai 1982 den Namen «Internationale Seeschiffahrts-Organisation».
 [^4]: SR 0.120
 [^5]: SR 0.814.288.1
