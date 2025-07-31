@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.562"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/247212/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1364"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Interkantonale Vereinbarung
 über die Beiträge an die Ausbildungskosten in der
 beruflichen Grundbildung (Berufsfachschulvereinbarung,
 BFSV)
-Vom 22. Juni 2006 (Stand 1. August 2024)
+Vom 22. Juni 2006 (Stand 1. August 2025)
 
 1. Allgemeine Bestimmungen
 Art. 1 Zweck
@@ -271,6 +271,7 @@ Anhang 1
 30.10.2020
 21.10.2021
 28.10.2022
+26.10.2023
 
 01.08.2015
 01.08.2016
@@ -278,13 +279,15 @@ Anhang 1
 01.08.2018
 01.08.2018
 01.08.2019
-01.08.2020
 26.10.2018
+01.08.2020
 01.08.2021
 01.08.2022
 01.08.2023
 01.08.2024
+01.08.2025
 
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -313,6 +316,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2008 S. 21
@@ -323,12 +327,13 @@ AGS Fundstelle
 2018/4-01
 2018/4-04
 2019/3-01
-2020/9-02
 2018/7-13
+2020/9-02
 2021/07-01
 2022/10-02
 2022/15-02
 2024/01-01
+2025/02-01
 
 7
 
@@ -359,6 +364,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 25.10.2013
 30.10.2014
@@ -372,6 +378,7 @@ Anhang 1
 30.10.2020
 21.10.2021
 28.10.2022
+26.10.2023
 
 01.08.2015
 01.08.2016
@@ -379,18 +386,20 @@ Anhang 1
 01.08.2018
 01.08.2018
 01.08.2019
-01.08.2020
 26.10.2018
+01.08.2020
 01.08.2021
 01.08.2022
 01.08.2023
 01.08.2024
+01.08.2025
 
 8
 
 Änderung
 Erstfassung
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -413,16 +422,17 @@ AGS Fundstelle
 2018/4-01
 2018/4-04
 2019/3-01
-2020/9-02
 2018/7-13
+2020/9-02
 2021/07-01
 2022/10-02
 2022/15-02
 2024/01-01
+2025/02-01
 
 400.562
-Anhang 1 (Stand 1. August 2024)
-1. Angebote und Tarife (Schuljahr 2024/25)
+Anhang 1 (Stand 1. August 2025)
+1. Angebote und Tarife (Schuljahr 2025/26)
 Umfang
 
 Brückenangebote
@@ -431,12 +441,12 @@ Schulischer Anteil
 1–2,5 Tage pro
 Woche
 
-8'100
+8'200
 
 Schulischer Anteil
 3–5 Tage pro Woche
 
-15'700
+15'800
 
 Berufsfachschule 2)
 
@@ -466,23 +476,23 @@ Teilzeit 4)
 Duale Lehre (1–2 Tage) oder Nachholbildung gemäss
 Art. 32 BBV
 
-8'100
+8'200
 
 Vollzeit
 
 Lehrwerkstätten,
 HMS, Basislehrjahr
 
-15'700
+15'800
 
 Vollzeit 1 Jahr 5)
 
-15'700
+15'800
 
 berufsbegleitend,
 2 Jahre 5)
 
-8'100
+8'200
 
 überbetriebliche
 Kurse (üK)
@@ -492,7 +502,7 @@ Pauschale pro üKTeilnehmertag 6)
 Reglement zur
 Subventionierung
 von üK vom
-16. September 2010
+20. Februar 2018
 
 Interkantonale
 Fachkurse (IFK)
@@ -505,12 +515,9 @@ Leistungsvereinbarungen zwischen
 Anbieter und SBBK
 
 https://www.s
-bbk.ch/dienstl
-eistungen/ueb
-erbetrieblichekurse
+bbk.ch/dienstleistungen/ueberbetrieblichekurse
 https://www.s
-bbk.ch/dienstl
-eistungen/interkantonalekurse
+bbk.ch/dienstleistungen/interkantonalekurse
 
 Anhang zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der
 beruflichen Grundbildung (Berufsfachschulvereinbarung; BFSV) vom 22. Juni 2006
@@ -537,14 +544,14 @@ Phase 8)
 Validierungsverfahren gemäss
 Art. 31 BBV
 
-Maximal 8'100
+Maximal 8'200
 pro
 Validierungsverfahren
 
 1)
 
 Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des SBFI und des BfS für die
-Jahre 2018 bis 2020. In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe
+Jahre 2019 bis 2021. In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe
 von 10 % der Nettobetriebskosten enthalten (gemäss Art. 5 Abs. 2 lit. b).
 2)
 Das schulische Grundangebot der beruflichen Grundbildung ist vollumfänglich in den
@@ -561,7 +568,7 @@ In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei
 verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche Tarif fällig.
 Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
 5)
-Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 15'700.–).
+Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 15'800.–).
 6)
 Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2007.
 7)
