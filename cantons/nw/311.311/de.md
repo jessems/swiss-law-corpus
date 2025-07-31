@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.311"
 title: "Regionales Schulabkommen Zentralschweiz"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242017/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254808/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12952"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 311.311
 Regionales Schulabkommen Zentralschweiz
 (RSZ)
-vom 19. Mai 2011 (Stand 1. August 2024)
+vom 19. Mai 2011 (Stand 1. August 2025)
 Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden
 und Zug treffen folgendes Abkommen:
 1 Allgemeine Bestimmungen
@@ -461,15 +461,17 @@ Fach) je ECTS-Punkt
 
 Interkantonale Fachhochschulvereinbarung *
 
-7)
-
-8
-
 Je ECTS-Punkt 1/60
-von 25'600.– *
+von 25'800.– *
 
 Bei einer Abrechnung nach Semestern wird 50 Prozent des Beitrags pro Schuljahr in
 Rechnung gestellt
+7)
+Bei einer Abrechnung nach Semestern wird 50 Prozent des Beitrags pro Schuljahr in
+Rechnung gestellt
+6)
+
+8
 
 311.311
 A2 Anhang 2: Liste der Schulen
@@ -704,6 +706,16 @@ pro Schuljahr"
 
 2024-008
 
+20.02.2025 01.08.2025
+
+Art. A1-1 Abs. 3, Tabelle, "Pädagogi- geändert
+sche Hochschulen Luzern und Zug:
+Diplomerweiterungsstudien (Erwerb
+einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag
+pro Schuljahr"
+
+2025-020
+
 11
 
 311.311
@@ -909,6 +921,16 @@ pro Schuljahr"
 geändert
 
 2024-008
+
+Art. A1-1 Abs. 3, Tabelle, "Pädagogi- 20.02.2025 01.08.2025
+sche Hochschulen Luzern und Zug:
+Diplomerweiterungsstudien (Erwerb
+einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag
+pro Schuljahr"
+
+geändert
+
+2025-020
 
 Art. A1-1 Abs. 3, Tabelle, "Pädagogi- 06.03.2017 01.08.2017
 sche Hochschulen Luzern und Zug:
