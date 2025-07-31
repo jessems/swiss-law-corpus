@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.2"
 title: "Geschäftsreglement des Kantonsrates von Solothurn"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/253051/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15713"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 121.2
 Geschäftsreglement des Kantonsrates
 von Solothurn
-Vom 10. September 1991 (Stand 1. Januar 2023)
+Vom 10. September 1991 (Stand 1. August 2025)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 55 des Kantonsratsgesetzes vom 24. September 19891)
@@ -77,6 +77,96 @@ Kantonsrat den Amtsantritt der neu gewählten Regierungsräte.
 Die Mitglieder des Regierungsrates leisten dem Kantonsratspräsidenten
 das Amtsgelübde.
 
+1bis. Digitaler Ratsbetrieb*
+§ 5bis* 1. Digitale Form
+1
+Soweit im jeweiligen Zeitpunkt technisch möglich, sind folgende Geschäftsvorgänge über das Ratsinformationssystem abzuwickeln:
+a)
+Offenlegung der Interessen (§ 25 des Kantonsratsgesetzes vom 24.
+September 19891));
+b)
+Offenlegung der persönlichen Angaben (§ 26 des Kantonsratsgesetzes);
+c)
+Einreichung von Anträgen zur Sache (§ 48);
+e)
+Einreichung von Vorstössen (§ 79);
+f)
+Einreichung eines Einspruchs gegen eine Verordnung bzw. eine Verordnungsänderung (§ 90).
+§ 5ter*
+
+2. Geschütztes Informatiksystem des Kantonsrates
+Zugangsberechtigte
+1
+Einen Zugang zum geschützten Informatiksystem des Kantonsrates im
+Umfang der gesetzlichen Amts- und Sitzungsgeheimnisse haben:
+a)
+die Kantonsratsmitglieder;
+b)
+die Regierungsratsmitglieder und der Staatsschreiber;
+c)
+der Ratssekretär;
+d)
+der Chef der Finanzkontrolle;
+e)
+der Chef des Amts für Finanzen;
+f)
+die Mitarbeitenden der Parlamentsdienste und weitere für die Parlamentsdienste tätige Personen;
+g)
+die Departementssekretäre und der Staatsschreiber-Stv.
+§ 5quater* Pflichten der Zugangsberechtigten
+1
+Die Zugangsberechtigten haben sicherzustellen, dass bei der Nutzung des
+geschützten Informatiksystems die Amts- und Kommissionsgeheimnisse jederzeit gewahrt bleiben und eine missbräuchliche Datennutzung oder –
+verwendung durch Dritte ausgeschlossen wird.
+2
+Die Ratsleitung kann Nutzungsbedingungen mit weiteren Pflichten erlassen und darin insbesondere Mindestanforderungen an die Datensicherheit
+festlegen.
+
+1)
+
+2
+
+BGS 121.1.
+
+121.2
+§ 5quinquies* Zugriffsberechtigungen im Allgemeinen
+1
+Alle Personen mit einer Zugangsberechtigung gemäss §5ter haben Zugriff
+auf folgende Daten:
+a)
+alle öffentlichen Informationen und Dokumente gemäss 3quinquies
+des Kantonsratsgesetzes vom 24. September 19891);
+b)
+Vorlagen und zugehörige Akten zu Beratungsgegenständen des
+Ratsplenums, die gemäss § 7 Absatz 1 des Kantonsratsgesetzes in geheimer Beratung verhandelt wurden;
+c)
+Vorlagen und zugehörige Akten zu Beratungsgegenständen des
+Ratsplenums, die gemäss 3quinquies Absatz 2 des Kantonsratsgesetzes nicht öffentlich sind;
+d)
+allgemeine Informationen zu den Kommissionen und zu deren Sitzungsbetrieb wie Sitzungspläne, Einladungen und Merkblätter;
+e)
+Vorlagen und zugehörige Akten zu Beratungsgegenständen von
+Kommissionen, soweit diese keine Amtsgeheimnisse gemäss § 34 des
+Kantonsratsgesetzes enthalten oder gemäss § 17 Absatz 2 des
+Kantonsratsgesetzes in geheimer Beratung verhandelt wurden;
+f)
+Aufzeichnungen der Beratungen und Beschlussfassungen zu Vorlagen oder Geschäften nach litera e.
+§ 5sexies* Zugriffsberechtigungen auf besonders vertrauliche Daten und Dokumente
+1
+Auf Vorlagen und dazugehörige Akten von Beratungsgegenständen von
+Kommissionen, die Amtsgeheimnisse gemäss § 34 Kantonsratsgesetzes vom
+24. September 19892) enthalten oder gemäss § 17 Absatz 2 des Kantonsratsgesetzes in geheimer Beratung verhandelt wurden, haben Zugriff:
+a)
+die Kantonsratsmitglieder, soweit es sich um Vorlagen und Akten zu
+Beratungsgegenständen aus Kommissionen handelt, denen sie angehören;
+b)
+die Regierungsmitglieder und der Staatsschreiber;
+c)
+der Ratssekretär;
+d)
+der Chef der Finanzkontrolle, der Chef des Amts für Finanzen, die
+Mitarbeitenden der Parlamentsdienste, weitere für die Parlamentsdienste tätige Personen, die Departementssekretäre und der Staatsschreiber-StV., soweit deren Aufgabenbereich betroffen ist.
+
 2. Sessionen
 2.1. Allgemeines
 § 6
@@ -84,16 +174,28 @@ Anzahl und Dauer
 1
 Der Kantonsrat versammelt sich periodisch zu Sessionen.
 2
-Im Einvernehmen mit dem Regierungsrat legt die Ratsleitung den Sessionsplan für das folgende Jahr fest.
+Im Einvernehmen mit dem Regierungsrat legt die Ratsleitung den Sessionsplan fest. Sie kann einen Plan für bis zu vier Jahre im Voraus beschliessen.*
+1)
+2)
+
+BGS 121.1.
+BGS 121.1.
+
 3
+
+121.2
+3
+
 Die Sessionen dauern in der Regel zwei bis drei Tage.
+
 § 7
 Einladung
 1
-Die Mitglieder des Kantonsrates werden spätestens 10 Tage vor Sessionsbeginn unter Bekanntgabe der Traktandenliste schriftlich zu den Sitzungen eingeladen.
+Die Traktandenliste wird spätestens 10 Tage vor Sessionsbeginn im Ratsinformationssystem veröffentlicht. Die Kantonsratsmitglieder erhalten im
+Zeitpunkt der Veröffentlichung eine Benachrichtigung.*
 2
 Die zur Beratung gelangenden Vorlagen und zugehörigen Akten sind
-den Ratsmitgliedern rechtzeitig zuzustellen.
+rechtzeitig im Ratsinformationssystem zugänglich zu machen.*
 § 8*
 Regelmässige Traktanden
 1
@@ -118,9 +220,6 @@ der Öffentlichkeit abgestimmt.
 2
 Die Bewilligung für Bild- und Tonaufnahmen wird verweigert, wenn es
 zur Gewährleistung einer ordnungsgemässen Geschäftsbehandlung notwendig ist oder geheime Beratung beschlossen worden ist.
-2
-
-121.2
 § 11
 Störung der Verhandlungen
 1
@@ -138,12 +237,15 @@ Stellvertretung
 Sind in einer Kantonsratssitzung der Präsident und die Vizepräsidenten
 oder die Stimmenzähler abwesend, wählt der Rat, nötigenfalls unter der
 Leitung des ältesten anwesenden Mitgliedes, Stellvertreter.
-2
+4
+
+121.2
 In den Sitzungen der Ratsleitung können sich die Fraktionspräsidenten
 durch Mitglieder ihrer Fraktion vertreten lassen.*
 3
 Ist ein Fraktionspräsident schon in anderer Eigenschaft Mitglied der Ratsleitung, kann die Fraktion ein anderes Mitglied als Vertreter der Fraktion
 in die Ratsleitung delegieren.*
+2
 
 3.2. Ratssekretär
 § 13*
@@ -169,13 +271,8 @@ Kanzlei- und Weibeldienst; administrative Aufgaben
 1
 Der Ratssekretär kann zur Erfüllung der Aufgaben, insbesondere für den
 Kommissions-, Kanzlei- und Weibeldienst, in Absprache mit dem Staatsschreiber Personal der Staatskanzlei beiziehen. Diesfalls ist er ihnen gegenüber weisungsberechtigt.*
-
-3
-
-121.2
-Staatsschreiber und Ratssekretär koordinieren die Geschäfte des Regierungsrates und des Kantonsrates. Sie nehmen an den Sitzungen der Ratsleitung teil.
 2
-
+Staatsschreiber und Ratssekretär koordinieren die Geschäfte des Regierungsrates und des Kantonsrates. Sie nehmen an den Sitzungen der Ratsleitung teil.
 § 17
 Parlamentsdienste*
 1
@@ -185,6 +282,9 @@ Für die Protokollführung in den Kommissionen kann er in Ausnahmefällen Mitarb
 3
 Für den Rechtsberatungsdienst kann er juristische Mitarbeiter der Departemente beiziehen.
 
+5
+
+121.2
 3.4. Kommissionen
 § 18
 
@@ -221,20 +321,18 @@ Abs. 1 lit. b des Kantonsratsgesetzes).
 § 22
 Einladungen
 1
-Die Kommissionen werden in der Regel spätestens 10 Tage vor dem Sitzungsdatum zu einer Sitzung eingeladen.
+Die Kommissionen werden in der Regel spätestens 10 Tage vor dem Sitzungsdatum zu einer Sitzung eingeladen. Hierzu wird die Traktandenliste
+im geschützten Informatiksystem des Kantonsrats veröffentlicht und die
+Kommissionsmitglieder erhalten eine Benachrichtigung. Sitzungsteilnehmenden ohne Systemzugang wird die Einladung in anderer digitaler Form
+übermittelt.*
 2
-Der Ratspräsident und die Fraktionspräsidenten sowie die Mitglieder des
-Regierungsrates erhalten jede Einladung zu Kommissionssitzungen zur
-Kenntnis.
+…*
 3
-Die Parlamentsdienste stellen den Ratsmitgliedern periodisch einen Terminplan über die Kommissionssitzungen zu.*
+Die von der Kommission genehmigten Sitzungspläne sind im geschützten
+Bereich des Informatiksystems des Kantonsrats für alle Ratsmitglieder einsehbar.*
 4
-
-121.2
 Will eine Sachkommission unter Ausschluss von andern Ratsmitgliedern
 tagen, wird dieser Beschluss wenn möglich auf der Einladung vermerkt.
-4
-
 § 23
 Verhandlungsordnung
 1
@@ -244,6 +342,9 @@ sowie 43 ff.) gelten für die Kommissionsverhandlungen sinngemäss.
 Für Abstimmungen, auch bei Wahlvorschlägen, gilt ausschliesslich das einfache Mehr.
 3
 Die Kommissionen können Ausschüsse bilden und diesen spezielle Aufträge erteilen.
+6
+
+121.2
 § 24
 Mitwirkung des Regierungsrates
 1
@@ -257,7 +358,9 @@ Berichterstattung
 1
 Die Kommissionen erstatten dem Rat schriftlich oder mündlich Bericht
 und stellen Anträge. Die schriftlichen Berichte und die Anträge sind den
-Ratsmitgliedern, dem Regierungsrat und den Medien in der Regel zehn Tage vor der Session zuzustellen.*
+Ratsmitgliedern, dem Regierungsrat und der Öffentlichkeit in der Regel
+zehn Tage vor Sessionsbeginn im Ratsinformationssystem zugänglich zu
+machen.*
 2
 Der Kommissionspräsident oder der von der Kommission bestimmte Kommissionssprecher kann die schriftlichen Berichte in der Ratsdebatte wenn
 nötig mündlich ergänzen.
@@ -265,56 +368,59 @@ nötig mündlich ergänzen.
 b) Protokoll, Protokollführung
 1
 Die Kommissionsbeschlüsse sind wörtlich, die Voten zusammengefasst
-wiederzugeben.
+und in Textform wiederzugeben.*
 1bis
 Über die Sitzungen der Kommissionsausschüsse werden Aktennotizen
-erstellt, die dem gleichen Verteiler wie die Kommissionsprotokolle unterliegen. Bei Bedarf können über Sitzungen von Ausschüssen von Aufsichtskommissionen im Rahmen ihrer Aufsichtsfunktion Votenprotokolle erstellt
-werden.*
+erstellt, die dem gleichen Verteiler und den gleichen Zugriffsberechtigungen wie die Kommissionsprotokolle unterliegen. Bei Bedarf können über
+Sitzungen von Ausschüssen von Aufsichtskommissionen im Rahmen ihrer
+Aufsichtsfunktion Votenprotokolle erstellt werden.*
 1ter
 Die Aktennotiz enthält kurz zusammengefasst die zentralen Argumente
 sowie allfällige Abmachungen und dient dem Sprecher und den Ausschussmitgliedern als Gedächtnisstütze für die Berichterstattung vor der Gesamtkommission. Die Aktennotiz wird in der Regel von einem Mitarbeiter des
 Departementes oder von den Parlamentsdiensten erstellt.*
 2
-Für die Protokollierung können die Verhandlungen auf Tonband aufgenommen werden. Wenn die Kommission das Protokoll genehmigt hat, sind
-diese Aufnahmen zu löschen.
+Für die Protokollierung werden die Verhandlungen aufgenommen und in
+der bei den Parlamentsdiensten im Einsatz stehenden Protokollierungssoftware gespeichert. Sobald die Kommission das Protokoll genehmigt hat,
+sind diese Aufnahmen zu löschen.*
 3
-Sind einzelne Traktanden in geheimer Beratung behandelt worden, ist
-darüber ein separates Protokoll zu erstellen.
+Sind einzelne Traktanden in geheimer Beratung verhandelt worden, sind
+diese getrennt von den übrigen Traktanden zu protokollieren.*
 4
 Die Kommissionen können auf die Erstellung von Aktennotizen verzichten.*
-
-5
-
-121.2
 § 27
 Verwendung der Protokolle
 1
-Protokolle über Kommissionsverhandlungen, die nicht dem Amtsgeheimnis unterliegen, stehen jedem Ratsmitglied und interessierten Dienststellen
-zur Einsicht offen. Eine Kopie dieser Protokolle erhalten:
+Protokolle über Kommissionsverhandlungen werden im Rahmen der Zugriffsberechtigungen gemäss § 5sexies im geschützten Informatiksystem
+zugänglich gemacht. Die übrigen Sitzungsteilnehmenden erhalten die Protokolle in anderer digitaler Form und auszugsweise.*
+a)*
+…
+b)* …
+c)*
+…
+d)* …
+e)*
+…
+f)*
+…
+7
+
+121.2
+Zusätzlich werden Protokolle über Kommissionsverhandlungen, die
+nicht in geheimer Beratung verhandelt wurden und die keine Amtsgeheimnisse enthalten, in digitaler Form und auszugsweise zugestellt:*
 a)
-die Sitzungsteilnehmer;
+auf Anfrage hin in der Sache betroffenen Dienststellen;
 b)
-der Ratspräsident und der Ratssekretär;
-c)
-der Regierungsrat und der Staatsschreiber;
-d)
-die Fraktionspräsidenten;
-e)
-weitere interessierte Ratsmitglieder sowie die in der Sache betroffenen Dienststellen;
-f)
 auf Gesuch hin rechtsanwendende Behörden, sobald die betreffende Vorlage in Kraft getreten ist.
 2
-Hat eine Kommission eine Sitzung in öffentlicher Beratung abgehalten,
-kann jedermann in das Protokoll Einsicht nehmen.
+…*
 3
-Protokolle über Kommissionsverhandlungen, welche Amtsgeheimnisse
-enthalten oder von der Kommission aus Datenschutzgründen als vertraulich bezeichnet werden, erhalten nur die Kommissionsmitglieder, der Regierungsrat, der Staatsschreiber und der Ratssekretär sowie die kantonale
-Finanzkontrolle und der Chef des Amts für Finanzen, soweit deren Aufgabenkreis betroffen ist. Andere Ratsmitglieder und Dritte erhalten keine
-Einsicht in diese Protokolle.*
+…*
 4
 Nach Abschluss der Verhandlungen des Kantonsrates stehen die Kommissionsprotokolle für wissenschaftliche Zwecke zur Einsicht offen. Protokolle,
 welche dem Amtsgeheimnis unterliegende Verhandlungen wiedergeben,
 dürfen nur mit Bewilligung des Ratssekretärs eingesehen werden.
+1bis
+
 § 28*
 
 c) ständige Kommissionen
@@ -350,17 +456,19 @@ Unvereinbarkeit; Amtszeitbeschränkung
 Ein Ratsmitglied kann in der Regel gleichzeitig nur in eine ständige Kommission Einsitz nehmen. Ausgenommen von dieser Regelung sind die Mitglieder der Redaktionskommission.*
 2
 …*
-6
-
-121.2
 § 30
 Allgemeine Zuständigkeiten*
 1
 Die Zuständigkeiten der ständigen Kommissionen sind in der Tabelle im
 Anhang aufgeführt. Die Ratsleitung kann für die Kommissionen Pflichtenhefte erlassen.*
-2
+
+8
+
+121.2
 Die ständigen Kommissionen orientieren sich periodisch über die Planungen oder die Vorarbeiten zu Vorlagen in ihrem Zuständigkeitsbereich und
 über das Ergebnis von Vernehmlassungsverfahren. Sie erhalten die Informationen des Regierungsrates gemäss § 45ter Absatz 1 des Kantonsratsgesetzes vom 24. September 19891) zur Information. Sie können dem zuständigen Departementsvorsteher jederzeit Anregungen zur Gesetzgebung oder zum Gesetzesvollzug unterbreiten.*
+2
+
 § 30bis* Zuständigkeiten im Rahmen der wirkungsorientierten Verwaltungsführung
 1
 Die Sachkommissionen haben folgende Aufgaben:2)
@@ -399,6 +507,9 @@ Wirtschaftskommission über das Ergebnis ihrer Beratungen.
 Die Umwelt-, Bau- und Wirtschaftskommission kann sich den Anträgen
 der Sachkommission anschliessen oder eigene Anträge zuhanden des
 Kantonsrats beschliessen.
+3
+Bei Geschäften von untergeordneter Tragweite kann der Präsident der
+Umwelt-, Bau- und Wirtschaftskommission auf die Traktandierung verzichten.
 
 1)
 2)
@@ -406,13 +517,9 @@ Kantonsrats beschliessen.
 BGS 121.1.
 Die Aufzählungen wurden gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
 
-7
+9
 
 121.2
-Bei Geschäften von untergeordneter Tragweite kann der Präsident der
-Umwelt-, Bau- und Wirtschaftskommission auf die Traktandierung verzichten.
-3
-
 § 31
 Koordination mit der Finanzkommission
 1
@@ -447,9 +554,6 @@ d) Spezialkommissionen
 1
 Für Vorlagen von besonderer Bedeutung, deren Vorberatung voraussichtlich mehr als drei Sitzungen erfordert, kann die Ratsleitung Spezialkommissionen einsetzen.
 
-8
-
-121.2
 4. Entschädigungen
 4.1. Grundentschädigung, Sitzungsgeld,
 Präsidialentschädigung*
@@ -459,9 +563,13 @@ Mit der Grundentschädigung werden die Aufwendungen für Aktenstudium und privat
 2
 Die Grundentschädigung beträgt für jedes Ratsmitglied 3000 Franken pro
 Jahr.
-3
+10
+
+121.2
 Ratsmitglieder, die im Verlaufe des Jahres aus dem Rat ausscheiden oder
 neu eintreten, erhalten die Grundentschädigung pro rata ausbezahlt.
+3
+
 § 35
 Sitzungsgelder
 1
@@ -507,9 +615,6 @@ von 100 Franken.
 Die Entschädigung der Sitzungen des Kantonsratspräsidiums richtet sich
 nach den für die Sitzungsgelder der Kommissionen geltenden Regeln.*
 
-9
-
-121.2
 4.2. Spesenentschädigung
 § 37
 1
@@ -521,7 +626,9 @@ die Reiseentschädigung nur einmal ausgerichtet.
 3
 Pro Sitzungstag des Kantonsrates und seiner Gremien wird eine Verpflegungsentschädigung für eine Hauptmahlzeit ausgerichtet. Diese bemisst
 sich nach den für das Staatspersonal geltenden Ansätzen.*
+11
 
+121.2
 4.3. Auslagenersatz*
 § 38*
 1
@@ -554,9 +661,6 @@ Zur gültigen Beratung und Beschlussfassung muss die absolute Mehrheit
 der Mitglieder anwesend sein. Der Präsident kann jederzeit die Präsenz
 feststellen lassen oder einen Namensaufruf anordnen.*
 § 41bis* …
-10
-
-121.2
 § 42
 Ratsweibel
 1
@@ -572,7 +676,10 @@ Der Kantonsrat behandelt in der Eintretensdebatte jedes Geschäft in
 grundsätzlicher Hinsicht und entscheidet, ob darauf einzutreten sei. Bei
 Geschäften, deren Behandlung die Verfassung oder ein Gesetz vorschreibt,
 entfällt der Eintretensbeschluss.
-2
+
+12
+
+121.2
 In der Eintretensdebatte sollen vor allem die Fraktionen bekanntgeben,
 wie sie eine Vorlage beurteilen. Zulässig sind nur Anträge auf Eintreten,
 Nichteintreten, Rückweisung und Ordnungsanträge.
@@ -581,6 +688,8 @@ Beschliesst der Rat Nichteintreten, so gilt das Geschäft als erledigt und
 wird von der Traktandenliste gestrichen.
 4
 Nach dem Eintretensbeschluss kann der Rat ein Geschäft zur Überarbeitung an ein Ratsorgan oder an den Regierungsrat zurückweisen.
+2
+
 § 44
 Detailberatung
 1
@@ -609,10 +718,6 @@ auf Einzelpunkt- Abstimmungen erst nach der zweiten Lesung zulässig.
 3
 Heisst der Rat einen solchen Antrag gut, findet über die beantragten Varianten eine Detailberatung statt. Der Rat kann auch solche Varianten zur
 Überarbeitung an die vorberatende Kommission zurückweisen.
-
-11
-
-121.2
 § 47
 Schlussabstimmung
 1
@@ -628,8 +733,13 @@ Der Rat kann in der gleichen Sitzung auf eine Schlussabstimmung zurückkommen.
 b) Anträge
 Schriftlichkeit
 1
-Anträge zur Sache sind dem Präsidenten grundsätzlich schriftlich, wenn
-möglich vor Beginn der Beratung, einzureichen.
+Anträge zur Sache sind grundsätzlich schriftlich und in digitaler Form
+über das Ratsinformationssystem, wenn möglich vor Beginn der Beratung
+einzureichen.*
+
+13
+
+121.2
 § 49
 finanzielle Tragweite
 1
@@ -675,9 +785,7 @@ Wort nur erteilt, wenn die Ratsleitung einen entsprechenden Antrag gutheisst.
 Beschränkung der Redezeit
 1
 Die Redezeit ist auf fünf Minuten pro Votum beschränkt.
-12
-
-121.2
+2
 Sie beträgt 10 Minuten für die ersten Voten der.
 a)
 Kommissionssprecher;
@@ -689,8 +797,6 @@ d)
 Urheber dringlich erklärter Vorstösse.
 3
 Der Präsident kann Ausnahmen bewilligen.
-2
-
 § 53
 Reihenfolge der Voten
 1
@@ -700,6 +806,9 @@ Anmeldungen.
 2
 Die Kommissionssprecher und die Sprecher des Regierungsrates können
 sich jederzeit an den Beratungen beteiligen.
+14
+
+121.2
 § 54
 Ordnungsruf; Wortentzug
 1
@@ -740,16 +849,12 @@ b)
 Anträge, welche diesen Antrag integral ersetzen wollen;
 c)
 Anträge auf Streichung des Kommissionsantrages.
-13
-
-121.2
+2
 Abänderungsanträge beziehen sich auf einen Hauptantrag, Unterabänderungsanträge auf einen Abänderungsantrag.
 3
 Eventualanträge sind solche, die nach dem Willen des Antragstellers nur
 zur Abstimmung kommen sollen, wenn eine bestimmte Bedingung erfüllt
 ist.
-2
-
 § 59
 Abstimmungsverfahren
 1
@@ -759,7 +864,10 @@ welche als Abänderungs- bzw. Unterabänderungsanträge gelten.
 Unterabänderungsanträge sind vor den Abänderungsanträgen und diese
 vor den Hauptanträgen zur Abstimmung zu bringen. In Ausnahmefällen
 können unbereinigte Hauptanträge in Grundsatzabstimmungen gegenübergestellt werden.
-3
+
+15
+
+121.2
 Sind auf einer Stufe mehrere Anträge eingereicht worden, werden sie
 einander in Eventualabstimmungen gegenübergestellt. Dabei gelten folgende Regeln:
 a)
@@ -772,6 +880,8 @@ der Kommissionsminderheit, Anträge der Kommissionsmehrheit.
 c)
 Ist kein Streichungsantrag eingereicht worden, kann jedes Ratsmitglied verlangen, dass über den letzten verbleibenden Antrag eine
 Hauptabstimmung durchgeführt wird.
+3
+
 § 60
 Teilbare Anträge
 1
@@ -793,14 +903,13 @@ die übrigen Ratsmitglieder an ihrem angestammten Platz.*
 1
 Das elektronische Abstimmungssystem zählt und speichert die abgegebenen Stimmen bei jeder Abstimmung. Bei öffentlicher Stimmabgabe werden das Stimmverhalten der Ratsmitglieder und das Resultat auf Anzeigetafeln angezeigt und in einer Namensliste gespeichert. Bei geheimer Abstimmung wird nur das Resultat angezeigt und die Namen der Abstimmenden werden nicht gespeichert.
 2
-Der Präsident gibt das Ergebnis bekannt.
+Der Präsident gibt das Ergebnis bekannt. Allfällige Einwände gegen das
+festgestellte Ergebnis sind umgehend geltend zu machen.*
 3
-Die Ergebnisse der Abstimmungen werden in einer Namensliste als Anhang zum Protokoll veröffentlicht.
-
-14
-
-121.2
-Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
+Die Ergebnisse der Abstimmungen werden mit dem individuellen Stimmverhalten der Ratsmitglieder im öffentlichen Ratsinformationssystem und
+in den «Verhandlungen des Kantonsrates» (§ 77 Abs. 1) veröffentlicht.*
+4
+Bei der Publikation wird für jedes Ratsmitglied vermerkt, ob es:*
 a)
 Ja stimmt;
 b)
@@ -809,16 +918,19 @@ c)
 sich der Stimme enthält;
 d)
 an der Abstimmung nicht teilnimmt.
-4
-
 § 61ter* Ausnahmen von der elektronischen Stimmabgabe
 1
 Falls die elektronische Abstimmungsanlage defekt ist, erfolgt die Stimmabgabe
 a)
 bei öffentlichen Abstimmungen durch Handerheben oder unter Namensaufruf;
+16
+
+121.2
 b)
+
 Bei geheimer Abstimmung durch schriftliche Stimmabgabe. In diesem Fall gelten die §§ 71 - 73 sinngemäss und ist eine Abstimmung
 unter Namensaufruf ausgeschlossen.
+
 § 61quater* Namensaufruf
 1
 Wenn keine elektronische Abstimmung möglich ist, können 17 Ratsmitglieder schriftlich verlangen, dass unter Namensaufruf abgestimmt wird.
@@ -857,9 +969,6 @@ den Stichentscheid.
 2
 Besteht in Begnadigungsfällen Stimmengleichheit, gilt der für den Gesuchsteller mildere Antrag als angenommen.
 
-15
-
-121.2
 5.4. Wahlen
 § 65
 
@@ -868,8 +977,12 @@ Besetzung freier Stellen
 1
 Die Parlamentsdienste sorgen dafür, dass freie Stellen, deren Inhaber der
 Kantonsrat wählt, rechtzeitig ausgeschrieben werden. Sie prüfen allfällige
-Wählbarkeitsvoraussetzungen und stellen die Unterlagen mit ihrem Bericht der vorberatenden Kommission zu.*
-2
+Wählbarkeitsvoraussetzungen und stellen die Unterlagen mit ihrem Bericht der vorberatenden Kommission im geschützten Informatiksystem zur
+Verfügung.*
+
+17
+
+121.2
 Die vorberatende Kommission beurteilt die Kandidaten und unterbreitet
 dem Rat Wahlvorschläge. Die Ratsmitglieder erhalten eine Liste aller Kandidaten, die sich rechtzeitig angemeldet haben und allfällige Wählbarkeitsvoraussetzungen erfüllen (teilnahmeberechtigte Personen).
 3
@@ -879,6 +992,8 @@ Rat die Besetzung auf dem Berufungsweg beantragen.
 4
 Auf Antrag eines Ratsmitglieds oder des Regierungsrates kann auch der
 Kantonsrat beschliessen, dass die Stelle erneut ausgeschrieben wird.
+2
+
 § 66
 Erneuerungswahlen
 1
@@ -914,14 +1029,7 @@ für den dritten Wahlgang aus der Wahl fällt, wer im zweiten Wahlgang weniger a
 b)
 für den vierten und fünften Wahlgang aus der Wahl fällt, wer im
 vorhergehenden Wahlgang die wenigsten Stimmen erhalten hat.
-
-1)
-
-16
-
-BGS 126.1.
-
-121.2
+2
 Im dritten und im vierten Wahlgang gilt das absolute, im fünften das relative Mehr. Wenn für einen Sitz nur noch ein oder zwei Kandidaten zur
 Wahl stehen oder wenn für mehrere Sitze gleich viele Kandidaten zur
 Wahl stehen, als Sitze zu besetzen sind, gilt das relative Mehr bereits im
@@ -931,10 +1039,18 @@ Bei Stimmengleichheit unter dem relativen Mehr gilt folgendes:
 a)
 Wenn für einen Sitz zwei Kandidaten zur Wahl stehen, entscheidet
 das vor dem Rat gezogene Los.
+
+1)
+
+18
+
+BGS 126.1.
+
+121.2
 b)
+
 Wenn neben den gleichrangierten Kandidaten noch weitere Kandidaten Stimmen erhalten haben, entscheidet eine Stichwahl zwischen
 den Gleichrangierten.
-2
 
 § 70
 d) Wahlakt
@@ -986,15 +1102,15 @@ d)* der auf jeden wählbaren Kandidaten entfallenen Stimmen.
 2
 Formfehler sind sofort geltend zu machen. Der Rat entscheidet über
 angefochtene Wahlen.
-17
-
-121.2
 § 74
 Publikation
 1
 Sämtliche vom Kantonsrat vorgenommenen Wahlen sind im Amtsblatt zu
 publizieren.
 
+19
+
+121.2
 5.5. Aufzeichnung der Verhandlungen
 § 75*
 
@@ -1003,11 +1119,11 @@ publizieren.
 § 76
 Wörtliche Aufnahme
 1
-Sämtliche Verhandlungen werden auf einem Tonträger gespeichert und
-in einem Wortprotokoll festgehalten. Die Audiodaten werden Dritten
-nicht abgegeben. Ist das Protokoll genehmigt, werden die Daten gelöscht.*
+Sämtliche Verhandlungen werden aufgenommen und in der bei den Parlamentsdiensten im Einsatz stehenden Protokollierungssoftware zur Ausarbeitung eines Wortprotokolls gespeichert. Die Daten werden Dritten nicht
+abgegeben. Ist das Protokoll genehmigt, werden die Daten gelöscht.*
 2
-Auf Verlangen werden den Votanten, die sich auf eine entsprechende Liste eintragen, Auszüge mit ihren Voten zugestellt.
+Auf Verlangen werden den Votanten, die sich bis zum letzten Werktag in
+der Woche des Sitzungsendes beim Ratssekretär melden, Auszüge mit ihren Voten zugestellt.*
 3
 Die Auszüge sind innert acht Tagen mit allfälligen Berichtigungen an die
 Parlamentsdienste zurückzusenden. Inhaltliche Änderungen sind nicht zulässig. Im Streitfall entscheidet die Ratsleitung.
@@ -1019,9 +1135,7 @@ Veröffentlichung
 Aufgrund des Wortprotokolls erstellen die Parlamentsdienste die "Verhandlungen des Kantonsrates". Geheime Verhandlungen werden darin
 nicht aufgeführt.*
 2
-Die "Verhandlungen des Kantonsrates" werden jedem Ratsmitglied, dem
-Regierungsrat und den Medien periodisch zugestellt und können von jedermann abonniert werden. Sie werden im Rahmen von § 7bis Absatz 2
-Kantonsratsgesetz vom 24. September 19891) im Internet publiziert.*
+Die "Verhandlungen des Kantonsrates" werden im öffentlichen Ratsinformationssystem veröffentlicht und zusätzlich in gedruckter Form herausgegeben.*
 § 78
 Unterzeichnung der Erlasse
 1
@@ -1036,30 +1150,27 @@ Einreichung und Rückzug
 Parlamentarische Vorstösse einreichen können Ratsmitglieder, Fraktionen
 und Kommissionen.
 2
-Parlamentarische Vorstösse sind dem Präsidenten schriftlich einzureichen.
-Der Präsident gibt dem Rat davon Kenntnis.
-1)
-
-18
-
-BGS 121.1.
-
-121.2
+Parlamentarische Vorstösse sind schriftlich und in digitaler Form über das
+Ratsinformationssystem einzureichen.*
+3
 Vor der Session eingereichte Vorstösse werden am ersten Sitzungstag zu
 Protokoll genommen.
-4
-Vorstösse können von mehreren Ratsmitgliedern unterzeichnet sein. Vorstösse, die von Ratsmitgliedern aus zwei oder mehr Fraktionen unterzeichnet sind, können als fraktionsübergreifend bezeichnet werden. Der Erstunterzeichner gilt als Urheber. Vorstösse von Fraktionen sind von ihrem Präsidenten zu unterzeichnen.*
+
+20
+
+121.2
+Vorstösse können von mehreren Ratsmitgliedern über das Ratsinformationssystem unterzeichnet werden. Vorstösse, die von Ratsmitgliedern aus
+zwei oder mehr Fraktionen unterzeichnet sind, können als fraktionsübergreifend bezeichnet werden. Der Erstunterzeichner gilt als Urheber. Vorstösse von Fraktionen sind von ihrem Präsidenten zu unterzeichnen.*
 5
 Vorstösse können vom Urheber bis zum Beginn der Behandlung ohne Zustimmung der Mitunterzeichner zurückgezogen werden.
 6
 Aufträge, welche Gegenstand eines Planungsbeschlusses bilden können,
 dürfen nicht eingereicht werden, während der Legislaturplan im Rat hängig ist.*
-3
+4
 
 § 80* Text und Begründung
 1
-Der Text der Aufträge und Interpellationen soll keine Begründung enthalten. Er wird mit dem Namen der Unterzeichner, unter Weglassung begründender Zusätze, im Anhang zu den Einladungen des Kantonsrates und
-im Geschäftsbericht des Regierungsrates wiedergegeben.
+Der Text der Aufträge und Interpellationen soll keine Begründung enthalten. Er wird mit dem Namen der Unterzeichner, unter Weglassung begründender Zusätze und im Geschäftsbericht des Regierungsrates wiedergegeben.*
 2
 Der Wortlaut eines Vorstosses kann nach der Einreichung nicht geändert
 werden. Vorbehalten bleibt § 81bis Absatz 2.
@@ -1093,17 +1204,16 @@ Kantonsrat vorgelegt.
 2
 Der Text eines Auftrags kann auf Antrag des Urhebers, des Regierungsrates oder der Mehrheit einer Kommission durch den Kantonsrat abgeändert
 werden.
-
-19
-
-121.2
+3
 Der Kantonsrat entscheidet in der Regel in einer der vier auf die Abgabe
 der Begründung folgenden Sessionen über den Auftrag. Erheblich erklärte
 Aufträge werden, soweit der Rat nichts anderes beschliesst, dem Regierungsrat überwiesen.
-4
+21
+
+121.2
 Der Rat kann erheblich erklärte Aufträge der Ratsleitung oder einer Kommission überweisen oder beschliessen, dass sofort über die Sache entschieden wird. Der sofortige und endgültige Beschluss bedarf der Zustimmung
 von zwei Dritteln der Anwesenden. § 49 bleibt vorbehalten.
-3
+4
 
 § 81ter* Auftrag; Besondere Verfahren
 1
@@ -1144,9 +1254,11 @@ Der Rat kann mit der Erheblicherklärung eines Auftrags dessen gleichzeitige Abs
 Sachvorlagen
 1
 Der Regierungsrat stellt Gesetzes- und Beschlussesentwürfe, über die er
-eine Vernehmlassung eröffnet, gleichzeitig auch den Mitgliedern des
-Kantonsrates zu.
-20
+eine Vernehmlassung eröffnet, gleichzeitig den Parlamentsdiensten zu. Die
+Parlamentsdienste sorgen für die Bekanntmachung in digitaler Form bei
+den Kantonsratsmitgliedern.*
+
+22
 
 121.2
 § 87
@@ -1199,7 +1311,7 @@ Kantonsrats Stellung.
 Die mit der Ausarbeitung einer Vorlage beauftragte Kommission hört
 den Regierungsrat vor Verabschiedung ihres Berichts an.
 
-21
+23
 
 121.2
 § 88quater* Detaillierung des Globalbudgets
@@ -1247,7 +1359,7 @@ stellt auch die Finanzkommission Antrag.
 Die Jahres- und Semesterberichte werden von den ständigen Kommissionen im Rahmen ihrer Zuständigkeiten beraten.
 3
 Weitere Zwischenberichte können auf Verlangen eingesehen werden.
-22
+24
 
 121.2
 § 89
@@ -1259,9 +1371,7 @@ Der Kantonsrat kann beschliessen, dass über die Erklärung eine Diskussion erö
 § 90
 Verordnungsveto
 1
-Ratsmitglieder, welche den Einspruch gegen eine Verordnung bzw. eine
-Verordnungsänderung unterstützen wollen, sollen ihre Unterschrift wenn
-möglich auf demselben Schriftstück leisten.
+Die Einreichung und Unterzeichnung eines Einspruchs gegen eine Verordnung bzw. Verordnungsänderung erfolgt in digitaler Form über das Ratsinformationssystem.*
 § 91
 Beschwerden
 1
@@ -1305,7 +1415,7 @@ Ratsleitung die Kommissionsmitglieder dem Rat zur Wahl vor.*
 
 BGS 124.11.
 
-23
+25
 
 121.2
 6bis Wahlvoraussetzungen für die vom
@@ -1320,13 +1430,7 @@ ein Universitätsstudium an einer philosophischen Fakultät oder ein
 Universitäts- oder Hochschulstudium an einer nationalökonomischen
 Fakultät abgeschlossen hat und sich über fundierte staats- und verwaltungsrechtliche Kenntnisse ausweist.
 2
-Als Staatsschreiber oder Staatsschreiber-Stellvertreter ist wählbar, wer
-a)*
-ein juristisches Universitätsstudium abgeschlossen hat oder
-b)
-ein Universitätsstudium an einer philosophischen Fakultät oder ein
-Universitäts- oder Hochschulstudium an einer nationalökonomischen
-Fakultät abgeschlossen hat und sich über fundierte staats- und verwaltungsrechtliche Kenntnisse ausweist.
+…*
 3
 Als Chef der kantonalen Finanzkontrolle ist wählbar, wer über die Zulassung als Revisionsexperte nach Artikel 4 des Bundesgesetzes über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG) vom 16. Dezember 20051) verfügt.*
 a)*
@@ -1354,7 +1458,7 @@ Publiziert im Amtsblatt vom 16. Januar 1992.
 1)
 2)
 
-24
+26
 
 SR 221.302.
 GS 81, 333.
@@ -1575,7 +1679,7 @@ eingefügt
 
 -
 
-25
+27
 
 121.2
 Beschluss
@@ -1684,7 +1788,7 @@ Inkrafttreten
 
 07.05.2013
 
-26
+28
 
 Element
 § 88quinquies
@@ -1848,12 +1952,90 @@ Inkrafttreten
 15.12.2021
 15.12.2021
 15.12.2021
+19.03.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
 
 18.12.2015
 18.12.2015
 01.01.2022
 01.01.2023
 01.01.2022
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
 
 Element
 § 88quinquies Abs.
@@ -1870,6 +2052,45 @@ Titel 4.3.
 § 16 Abs. 1
 § 31bis
 § 36 Abs. 3
+§ 95bis Abs. 2
+Titel 1bis.
+§ 5bis
+§ 5ter
+§ 5quater
+§ 5quinquies
+§ 5sexies
+§ 6 Abs. 2
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22 Abs. 3
+§ 25 Abs. 1
+§ 26 Abs. 1
+§ 26 Abs. 1bis
+§ 26 Abs. 2
+§ 26 Abs. 3
+§ 27 Abs. 1
+§ 27 Abs. 1, a)
+§ 27 Abs. 1, b)
+§ 27 Abs. 1, c)
+§ 27 Abs. 1, d)
+§ 27 Abs. 1, e)
+§ 27 Abs. 1, f)
+§ 27 Abs. 1bis
+§ 27 Abs. 2
+§ 27 Abs. 3
+§ 48 Abs. 1
+§ 61bis Abs. 2
+§ 61bis Abs. 3
+§ 61bis Abs. 4
+§ 65 Abs. 1
+§ 76 Abs. 1
+§ 76 Abs. 2
+§ 77 Abs. 2
+§ 79 Abs. 2
+§ 79 Abs. 4
+§ 80 Abs. 1
 
 Änderung
 geändert
@@ -1892,19 +2113,120 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS 2015, 45
 GS 2015, 45
 GS 2021, 67
 GS 2021, 67
 GS 2021, 67
+GS 2024, 7
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
 
 GS 2014, 40
 GS 2014, 40
 GS 2014, 40
 GS 2015, 45
 
-27
+29
+
+121.2
+Beschluss
+06.11.2024
+06.11.2024
+
+30
+
+Inkrafttreten
+01.08.2025
+01.08.2025
+
+Element
+§ 86 Abs. 1
+§ 90 Abs. 1
+
+Änderung
+geändert
+geändert
+
+GS Fundstelle
+GS 2024, 42
+GS 2024, 42
 
 121.2
 * Änderungstabelle - Nach Artikel
@@ -1912,6 +2234,15 @@ Element
 § 2 Abs. 2
 § 2 Abs. 3
 §3
+Titel 1bis.
+§ 5bis
+§ 5ter
+§ 5quater
+§ 5quinquies
+§ 5sexies
+§ 6 Abs. 2
+§ 7 Abs. 1
+§ 7 Abs. 2
 §8
 § 9 Abs. 2
 § 9 Abs. 2
@@ -1926,6 +2257,15 @@ Beschluss
 02.02.2005
 02.02.2005
 02.02.2005
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
 03.09.2003
 21.02.2001
 12.12.2012
@@ -1940,6 +2280,15 @@ Inkrafttreten
 01.05.2005
 01.05.2005
 01.05.2005
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
 01.01.2005
 01.01.2003
 12.12.2012
@@ -1952,14 +2301,180 @@ Inkrafttreten
 
 § 17 Abs. 1
 § 17 Abs. 2
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22 Abs. 3
 § 22 Abs. 3
 § 25 Abs. 1
+§ 25 Abs. 1
+§ 26 Abs. 1
+§ 26 Abs. 1bis
 § 26 Abs. 1bis
 § 26 Abs. 1bis
 § 26 Abs. 1ter
 § 26 Abs. 1ter
+§ 26 Abs. 2
+§ 26 Abs. 3
 § 26 Abs. 4
+§ 27 Abs. 1
+§ 27 Abs. 1, a)
+§ 27 Abs. 1, b)
+§ 27 Abs. 1, c)
+§ 27 Abs. 1, d)
+§ 27 Abs. 1, e)
+§ 27 Abs. 1, f)
+§ 27 Abs. 1bis
+§ 27 Abs. 2
 § 27 Abs. 3
+§ 27 Abs. 3
+
+03.09.2003
+03.09.2003
+06.11.2024
+06.11.2024
+19.06.2002
+06.11.2024
+21.02.2001
+06.11.2024
+06.11.2024
+19.05.2010
+12.12.2012
+06.11.2024
+19.05.2010
+12.12.2012
+06.11.2024
+06.11.2024
+19.05.2010
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+06.11.2024
+19.05.2010
+12.12.2012
+
+01.01.2005
+01.01.2005
+01.08.2025
+01.08.2025
+03.05.2005
+01.08.2025
+01.01.2003
+01.08.2025
+01.08.2025
+03.09.2010
+07.05.2013
+01.08.2025
+03.09.2010
+07.05.2013
+01.08.2025
+01.08.2025
+03.09.2010
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+03.09.2010
+07.05.2013
+
+Änderung
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+
+GS Fundstelle
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2012, 83
+GS 2021, 67
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2012, 83
+GS 2024, 42
+GS 2012, 83
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2012, 83
+
+31
+
+121.2
+Element
 § 27 Abs. 3
 § 28
 § 28bis
@@ -1967,34 +2482,16 @@ Inkrafttreten
 § 29 Abs. 2
 § 30
 
-03.09.2003
-03.09.2003
-19.06.2002
-21.02.2001
-19.05.2010
-12.12.2012
-19.05.2010
-12.12.2012
-19.05.2010
-19.05.2010
-12.12.2012
+Beschluss
+06.11.2024
 19.06.2002
 19.06.2002
 19.06.2002
 02.02.2005
 03.09.2003
 
-01.01.2005
-01.01.2005
-03.05.2005
-01.01.2003
-03.09.2010
-07.05.2013
-03.09.2010
-07.05.2013
-03.09.2010
-03.09.2010
-07.05.2013
+Inkrafttreten
+01.08.2025
 03.05.2005
 03.05.2005
 03.05.2005
@@ -2020,6 +2517,33 @@ Titel 4.1.
 Titel 4.3.
 § 38
 § 38 Abs. 1
+§ 38 Abs. 2
+§ 40 Abs. 1
+§ 41 Abs. 1
+§ 41bis
+§ 48 Abs. 1
+§ 61 Abs. 1
+§ 61 Abs. 2
+§ 61 Abs. 2
+§ 61 Abs. 3
+§ 61 Abs. 3
+§ 61 Abs. 4
+§ 61bis
+§ 61bis Abs. 2
+§ 61bis Abs. 3
+§ 61bis Abs. 4
+§ 61ter
+§ 61quater
+§ 65 Abs. 1
+§ 65 Abs. 1
+§ 70 Abs. 1
+§ 73 Abs. 1, d)
+§ 75
+§ 76 Abs. 1
+§ 76 Abs. 1
+§ 76 Abs. 2
+§ 76 Abs. 4
+§ 77 Abs. 1
 
 03.09.2003
 12.12.2012
@@ -2040,6 +2564,33 @@ Titel 4.3.
 03.09.2014
 19.06.2002
 03.09.2014
+03.09.2014
+12.12.2012
+12.12.2012
+07.11.2006
+06.11.2024
+12.12.2012
+19.06.2002
+12.12.2012
+19.06.2002
+12.12.2012
+12.12.2012
+12.12.2012
+06.11.2024
+06.11.2024
+06.11.2024
+12.12.2012
+12.12.2012
+03.09.2003
+06.11.2024
+03.09.2003
+10.09.1991
+12.12.2012
+12.12.2012
+06.11.2024
+06.11.2024
+12.12.2012
+03.09.2003
 
 01.01.2005
 07.05.2013
@@ -2060,34 +2611,38 @@ Titel 4.3.
 01.01.2015
 03.05.2005
 01.01.2015
+01.01.2015
+12.12.2012
+12.12.2012
+02.03.2007
+01.08.2025
+12.12.2012
+03.05.2005
+12.12.2012
+03.05.2005
+12.12.2012
+12.12.2012
+12.12.2012
+01.08.2025
+01.08.2025
+01.08.2025
+12.12.2012
+12.12.2012
+01.01.2005
+01.08.2025
+01.01.2005
+18.12.2015
+12.12.2012
+12.12.2012
+01.08.2025
+01.08.2025
+12.12.2012
+01.01.2005
 
-28
+32
 
 Änderung
-geändert
-geändert
 aufgehoben
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 totalrevidiert
 eingefügt
 geändert
@@ -2113,47 +2668,76 @@ geändert
 geändert
 totalrevidiert
 aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
-GS 2012, 83
-GS 2021, 67
-GS 2012, 83
-GS 2012, 83
-GS 2012, 83
+GS 2024, 42
 GS 2012, 83
 GS 2013, 47
 GS 2021, 67
 GS 2021, 67
 GS 2014, 40
 GS 2014, 40
+GS 2014, 40
+GS 2012, 83
+GS 2012, 83
+GS 2024, 42
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2024, 42
+GS 2024, 42
+GS 2024, 42
+GS 2012, 83
+GS 2012, 83
+GS 2024, 42
+GS 92, 101
+GS 2012, 83
+GS 2012, 83
+GS 2024, 42
+GS 2024, 42
+GS 2012, 83
+-
 
 121.2
 Element
-§ 38 Abs. 2
-§ 40 Abs. 1
-§ 41 Abs. 1
-§ 41bis
-§ 61 Abs. 1
-§ 61 Abs. 2
-§ 61 Abs. 2
-§ 61 Abs. 3
-§ 61 Abs. 3
-§ 61 Abs. 4
-§ 61bis
-§ 61ter
-§ 61quater
-§ 65 Abs. 1
-§ 70 Abs. 1
-§ 73 Abs. 1, d)
-§ 75
-§ 76 Abs. 1
-§ 76 Abs. 4
-§ 77 Abs. 1
 § 77 Abs. 2
 § 77 Abs. 2
+§ 77 Abs. 2
+§ 79 Abs. 2
+§ 79 Abs. 4
 § 79 Abs. 4
 § 79 Abs. 6
 § 80
+§ 80 Abs. 1
 § 81 Abs. 1
 § 81 Abs. 1bis
 § 81bis
@@ -2163,6 +2747,7 @@ Element
 § 84
 § 85
 § 85 Abs. 3
+§ 86 Abs. 1
 § 87bis
 § 88
 § 88bis
@@ -2172,31 +2757,15 @@ Element
 § 88quinquies
 
 Beschluss
-03.09.2014
-12.12.2012
-12.12.2012
-07.11.2006
-12.12.2012
-19.06.2002
-12.12.2012
-19.06.2002
-12.12.2012
-12.12.2012
-12.12.2012
-12.12.2012
-12.12.2012
-03.09.2003
-03.09.2003
-10.09.1991
-12.12.2012
-12.12.2012
-12.12.2012
-03.09.2003
 21.02.2001
 12.12.2012
+06.11.2024
+06.11.2024
 24.01.2012
+06.11.2024
 03.09.2003
 03.09.2003
+06.11.2024
 03.09.2003
 19.06.2002
 03.09.2003
@@ -2206,6 +2775,7 @@ Beschluss
 03.09.2003
 03.09.2003
 12.12.2012
+06.11.2024
 03.09.2003
 03.09.2003
 03.09.2003
@@ -2215,31 +2785,15 @@ Beschluss
 12.12.2012
 
 Inkrafttreten
-01.01.2015
-12.12.2012
-12.12.2012
-02.03.2007
-12.12.2012
-03.05.2005
-12.12.2012
-03.05.2005
-12.12.2012
-12.12.2012
-12.12.2012
-12.12.2012
-12.12.2012
-01.01.2005
-01.01.2005
-18.12.2015
-12.12.2012
-12.12.2012
-12.12.2012
-01.01.2005
 01.01.2003
 12.12.2012
+01.08.2025
+01.08.2025
 18.05.2012
+01.08.2025
 01.01.2005
 01.01.2005
+01.08.2025
 01.01.2005
 03.05.2005
 01.01.2005
@@ -2249,6 +2803,7 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 07.05.2013
+01.08.2025
 01.01.2005
 01.01.2005
 01.01.2005
@@ -2258,46 +2813,20 @@ Inkrafttreten
 07.05.2013
 
 GS Fundstelle
-GS 2014, 40
 GS 2012, 83
-GS 2012, 83
-GS 2012, 83
-GS 2012, 83
-GS 2012, 83
-GS 2012, 83
-GS 2012, 83
-GS 2012, 83
-GS 2012, 83
-GS 92, 101
-GS 2012, 83
-GS 2012, 83
-GS 2012, 83
-GS 2012, 83
+GS 2024, 42
+GS 2024, 42
 GS 2012, 7
+GS 2024, 42
+GS 2024, 42
 GS 2012, 83
 GS 2012, 83
+GS 2024, 42
 GS 2012, 83
 
 07.05.2013
 
 Änderung
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 geändert
 geändert
@@ -2307,6 +2836,7 @@ geändert
 eingefügt
 totalrevidiert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2315,6 +2845,7 @@ aufgehoben
 totalrevidiert
 totalrevidiert
 eingefügt
+geändert
 eingefügt
 totalrevidiert
 eingefügt
@@ -2337,60 +2868,12 @@ geändert
 § 88septies
 § 88septies Abs. 1
 § 88septies Abs. 2
-
-12.12.2012
-12.12.2012
-
-07.05.2013
-
-eingefügt
-
-GS 2012, 83
-
-12.12.2012
-
-07.05.2013
-
-geändert
-
-GS 2012, 83
-
-03.09.2003
-02.09.2015
-
-01.01.2005
-18.12.2015
-
-eingefügt
-eingefügt
-
-GS 2015, 45
-
-03.09.2003
-02.09.2015
-02.09.2015
-
-01.01.2005
-18.12.2015
-18.12.2015
-
-eingefügt
-geändert
-eingefügt
-
-GS 2015, 45
-GS 2015, 45
-
-GS 2012, 83
-
-29
-
-121.2
-Element
 § 88octies
+§ 90 Abs. 1
 § 95 Abs. 3
 Titel 6bis
 § 95bis
+§ 95bis Abs. 2
 § 95bis Abs. 2,
 a)
 § 95bis Abs. 3
@@ -2399,32 +2882,72 @@ a)
 § 95bis Abs. 3,
 b)
 § 98
-Anhang 1
 
-30
+12.12.2012
+12.12.2012
 
-Beschluss
+07.05.2013
+
+eingefügt
+
+GS 2012, 83
+
+12.12.2012
+
+07.05.2013
+
+geändert
+
+GS 2012, 83
+
 03.09.2003
+02.09.2015
+
+01.01.2005
+18.12.2015
+
+eingefügt
+eingefügt
+
+GS 2015, 45
+
+03.09.2003
+02.09.2015
+02.09.2015
+03.09.2003
+06.11.2024
 20.02.2001
 22.01.2002
 22.01.2002
+19.03.2024
 19.06.2003
 
-Inkrafttreten
 01.01.2005
+18.12.2015
+18.12.2015
+01.01.2005
+01.08.2025
 15.06.2001
 10.05.2002
 10.05.2002
+01.08.2025
 03.05.2005
 
-Änderung
 eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
 geändert
 
-GS Fundstelle
+GS 2015, 45
+GS 2015, 45
+GS 2024, 42
+GS 2024, 7
 -
 
 24.01.2012
@@ -2448,14 +2971,33 @@ aufgehoben
 GS 2012, 7
 
 03.09.2003
-06.11.2013
 
 01.01.2005
-01.03.2014
 
 eingefügt
+
+-
+
+GS 2012, 83
+
+33
+
+121.2
+Element
+Anhang 1
+
+34
+
+Beschluss
+06.11.2013
+
+Inkrafttreten
+01.03.2014
+
+Änderung
 Inhalt geändert
 
+GS Fundstelle
 GS 2013, 47
 
 121.2
