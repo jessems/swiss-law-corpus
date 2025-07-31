@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordonnance du 26 août 1998 sur l'assainissement des sites pollués (Ordonnance sur les sites contaminés, OSites)"
 short: "OSites"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20240701-fr-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20250801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assainissement des sites pollués
 
 (Ordonnance sur les sites contaminés, OSites[^1])
 
-du 26 août 1998 (État le 1<sup>er</sup> juillet 2024)
+du 26 août 1998 (État le 1<sup>er</sup> août 2025)
 
 Le Conseil fédéral suisse,
 
@@ -386,7 +386,7 @@ Annexe 1
 |---|---|
 | Substances inorganiques |  |
 | Antimoine | 0,01 mg Sb/l |
-| Arsenic | 0,05 mg As/l |
+| Arsenic | 0,01 mg As/l |
 | Plomb | 0,05 mg Pb/l |
 | Cadmium | 0,005 mg Cd/l |
 | Chrome (VI) | 0,02 mg Cr<sup>VI</sup>/l |
@@ -411,15 +411,15 @@ Annexe 1
 | – 1,2-dibrométhane (EDB) | 0,05 µg/l <sup>a</sup> |
 | – 1,1-dichloréthane* | 3 mg/l |
 | – 1,2-dichloréthane (EDC)* | 0,003 mg/l |
-| – 1,1-dichloréthène* | 0,03 mg/l |
+| – 1,1-dichloréthène* | 2 mg/l |
 | – 1,2-dichloréthènes* | 0,05 mg/l |
-| – Dichlorométhane (chlorure de méthylène, DCM)* | 0,02 mg/l |
+| – Dichlorométhane (chlorure de méthylène, DCM)* | 0,2 mg/l |
 | – 1,2-dichloropropane* | 0,005 mg/l |
 | – 1,1,2,2-tétrachloréthane | 0,001 mg/l |
 | – Tétrachloréthène (Per) | 0,04 mg/l |
 | – Tétrachlorométhane (tétrachlorure de carbone)* | 0,002 mg/l |
 | – 1,1,1-trichloréthane* | 2 mg/l |
-| – Trichloréthène (Tri)* | 0,07 mg/l |
+| – Trichloréthène (Tri)* | 0,01 mg/l |
 | – Trichlorméthane (chloroforme)* | 0,04 mg/l |
 | – Chlorure de vinyle* | 0,5 µg/l |
 | – Chlorobenzène | 0,7 mg/l |
@@ -431,7 +431,7 @@ Annexe 1
 | Hydrocarbures aromatiques monocycliques (BTEX) |  |
 | – Benzène* | 0,01 mg/l |
 | – Toluène | 7 mg/l |
-| – Ethylbenzène | 3 mg/l |
+| – Éthylbenzène | 0,8 mg/l |
 | – Xylènes | 10 mg/l |
 | Composés nitrés |  |
 | – 2,4-dinitrophénol | 0,05 mg/l |
@@ -449,15 +449,15 @@ Annexe 1
 | Hydrocarbures aromatiques polycycliques (HAP) |  |
 | – Acénaphthène | 2 mg/l |
 | – Anthracène | 10 mg/l <sup>c</sup> |
-| – Benz(a)anthracène | 0,5 µg/l |
-| – Benzo(b)fluoranthène | 0,5 µg/l |
-| – Benzo(k)fluoranthène | 0,005 mg/l |
-| – Benzo(a)pyrène | 0,05 µg/l |
-| – Chrysène | 0,05 mg/l |
-| – Dibenz(a)anthracène | 0,05 µg/l |
+| – Benz(a)anthracène | 4 µg/l |
+| – Benzo(b)fluoranthène | 4 µg/l |
+| – Benzo(k)fluoranthène | 0,04 mg/l |
+| – Benzo(a)pyrène | 0,4 µg/l |
+| – Chrysène | 0,4 mg/l |
+| – Dibenz(a)anthracène | 0,4 µg/l |
 | – Fluoranthène | 1 mg/l <sup>c</sup> |
 | – Fluorène | 1 mg/l |
-| – Indéno(1,2,3-cd)pyrène | 0,5 µg/l <sup>c</sup> |
+| – Indéno(1,2,3-cd)pyrène | 4 µg/l <sup>c</sup> |
 | – Naphtalène | 1 mg/l |
 | – Pyrène | 1 mg/l <sup>c</sup> |
 | <sup>a.</sup> Seuil de quantification<sup>b.</sup> PCB: la somme des 6 isomères 28, 52, 101, 138, 153 et 180 multipliée par 4.3 ne doit pas dépasser la valeur de concentration.<sup>c.</sup> En principe indécelable dans le lixiviat à de telles concentrations.* Évalué selon l’al. 4** Ne s’<br>applique qu’aux eaux de surface. |  |

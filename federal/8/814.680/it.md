@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordinanza del 26 agosto 1998 sul risanamento dei siti inquinati (Ordinanza sui siti contaminati, OSiti)"
 short: "OSiti"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20240701/it/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20240701-it-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20250801/it/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20250801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul risanamento dei siti inquinati
 
 (Ordinanza sui siti contaminati, OSiti)
 
-del 26 agosto 1998 (Stato 1° luglio 2024)
+del 26 agosto 1998 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -389,7 +389,7 @@ Allegato 1
 | Ammonio** | 0.5 mg NH4+/l |
 | Antimonio | 0.01 mg Sb/l |
 | Argento | 0.1 mg Ag/l |
-| Arsenico | 0.05 mg As/l |
+| Arsenico | 0.01 mg As/l |
 | Cadmio | 0.005 mg Cd/l |
 | Cianuri (liberi) | 0.05 mg CN-/l |
 | Cobalto | 2 mg Co/l |
@@ -413,15 +413,15 @@ Allegato 1
 | – 1,2-Dibromoetano (EDB) | 0.05 µg/l<sup>a</sup> |
 | – 1,1-Dicloroetano* | 3 mg/l |
 | – 1,2-Dicloroetano (EDC)* | 0.003 mg/l |
-| – 1,1-Dicloroetilene* | 0.03 mg/l |
+| – 1,1-Dicloroetilene* | 2 mg/l |
 | – 1,2-Dicloroetilene* | 0.05 mg/l |
-| – Diclorometano (Cloruro di metilene, DCM)* | 0.02 mg/l |
+| – Diclorometano (Cloruro di metilene, DCM)* | 0.2 mg/l |
 | – 1,2-Dicloropropano* | 0.005 mg/l |
 | – 1,1,2,2-Tetracloroetano | 0.001 mg/l |
 | – Tetracloroetilene (Per) | 0.04 mg/l |
 | – Tetraclorometano* | 0.002 mg/l |
 | – 1,1,1-Tricloroetano* | 2 mg/l |
-| – Tricloroetilene (Tri)* | 0.07 mg/l |
+| – Tricloroetilene (Tri)* | 0.01 mg/l |
 | – Triclorometano (cloroformio)* | 0.04 mg/l |
 | – Cloruro di vinile* | 0.5 µg/l |
 | – Clorobenzene | 0.7 mg/l |
@@ -433,7 +433,7 @@ Allegato 1
 | Idrocarburi monociclici aromatici (BTEX) |  |
 | – Benzene* | 0.01 mg/l |
 | – Toluolo | 7 mg/l |
-| – Etilbenzene | 3 mg/l |
+| – Etilbenzene | 0.8 mg/l |
 | – Xilolo | 10 mg/l |
 | Composti nitrosi |  |
 | – 2,4-Dinitrofenolo | 0.05 mg/l |
@@ -451,17 +451,17 @@ Allegato 1
 | Idrocarburi policiclici aromatici (PAH[^35]) |  |
 | – Acenaftene | 2 mg/l |
 | – Antracene | 10 mg/l<sup>c</sup> |
-| – Benzo(a)antracene | 0.5 µg/l |
-| – Benzo(b)fluorantene | 0.5 µg/l |
-| – Benzo(k)fluorantene | 0.005 mg/l |
-| – Benzo(a)pirene | 0.05 µg/l |
-| – Crisene | 0.05 mg/l |
-| – Dibenzo(ah)antracene | 0.05 µg/l |
+| – Benzo(a)antracene | 4 µg/l |
+| – Benzo(b)fluorantene | 4 µg/l |
+| – Benzo(k)fluorantene | 0.04 mg/l |
+| – Benzo(a)pirene | 0.4 µg/l |
+| – Crisene | 0.4 mg/l |
+| – Dibenzo(ah)antracene | 0.4 µg/l |
 | – Fluorantene | 1 mg/l<sup>c</sup> |
 | – Fluorene | 1 mg/l |
-| – Ideno(1,2,3-cd)pirene | 0.5 µg/l<sup>c</sup> |
+| – Ideno(1,2,3-cd)pirene | 4 µg/l<sup>c</sup> |
 | – Naftalina | 1 mg/l |
-| – Pirene | [tab] 1 mg/lc |
+| – Pirene | [tab] 1 mg/l<sup>c</sup> |
 | <sup>a</sup> Limite di accertamento.<sup>b</sup> PCB: la somma dei 6 singoli isomeri 28, 52, 101, 138, 153 e 180 moltiplicata per il fattore 4,3 non deve superare il valore di concentrazione.<sup>c</sup> Normalmente non accertabile nell’eluito a questa concentrazione.<sup>*</sup> Valutazione giusta il cpv. 4.<sup>**</sup> Si applica solo per le acque superficiali. |  |
 
 Allegato 2
@@ -567,36 +567,36 @@ Per valutare la necessità di risanamento di suoli fanno testo i valori di conce
 [^1]: RS 814.01
 [^2]: RU 1999 2251
 [^3]: Introdotto dall’all. 6 n. 9 all’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
-[^4]: Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
-[^5]: Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
+[^4]: Nuovo testo giusta la cifra I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
+[^5]: Introdotto dalla cifra I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
 [^6]: Nuovo testo giusta il n I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2589).
 [^7]: Nuovo testo giusta l’all. 5 n. 5 dell’O del 28 ott. 1998 sulla protezione delle acque, in vigore dal 1° gen. 1999 (RU 1998 2863).
 [^8]: Ai sensi dell’art. 29 cpv. 1 lett. a dell’O del 28 ott. 1998 sulla protezione delle acque (RS 814.201).
 [^9]: Nuovo testo giusta l’all. 5 n. 5 dell’O del 28 ott. 1998 sulla protezione delle acque, in vigore dal 1° gen. 1999 (RU 1998 2863).
-[^10]: Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
-[^11]: Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
+[^10]: Nuovo testo giusta la cifra I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
+[^11]: Introdotto dalla cifra I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
 [^12]: Nuovo testo giusta il n I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2589).
-[^13]: Nuovo testo giusta l’all n. II 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
+[^13]: Nuovo testo giusta l’all cifra II n. 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
 [^14]: RS 814.12
-[^15]: Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
+[^15]: Nuovo testo giusta la cifra I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
 [^16]: Nuovo testo giusta l’all. 5 n. 5 dell’O del 28 ott. 1998 sulla protezioen delle acque, in vigore dal 1° gen. 1999 (RU 1998 2863).
-[^17]: Nuovo testo giusta l’all n. II 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
+[^17]: Nuovo testo giusta l’all cifra II n. 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
 [^18]: Abrogato dal n I dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2589).
 [^19]: Ora: cpv. 4
 [^20]: RS 814.600
-[^21]: Introdotto dal n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 253).
-[^22]: Nuovo testo giusta l’all n. II 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
-[^23]: Nuovo testo giusta il n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^21]: Introdotto dalla cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 253).
+[^22]: Nuovo testo giusta l’all cifra II n. 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
+[^23]: Nuovo testo giusta la cifra II n. 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
 [^24]: Nuovo testo del per. giusta il n I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2589).
-[^25]: Nuovo testo giusta l’all n. II 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
-[^26]: Introdotto dall’all n. II 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
-[^27]: Nuova espr. giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 253). Di detta mod. é tenuto conto in tutto il presente testo.
-[^28]: Nuovo testo giusta il n. I 2 dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3379).
-[^29]: Nuovo testo giusta il n. I 2 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze nel settore ambientale, in vigore dal 1° ago. 2011 (RU 2011 3379).
-[^30]: Abrogato dal n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° mar. 2000 (RU 2000 703).
+[^25]: Nuovo testo giusta l’all cifra II n. 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
+[^26]: Introdotto dall’all cifra II n. 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
+[^27]: Nuova espr. giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 253). Di detta mod. é tenuto conto in tutto il presente testo.
+[^28]: Nuovo testo giusta la cifra I n. 2 dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3379).
+[^29]: Nuovo testo giusta la cifra I n. 2 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze nel settore ambientale, in vigore dal 1° ago. 2011 (RU 2011 3379).
+[^30]: Abrogato dalla cifra II n. 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° mar. 2000 (RU 2000 703).
 [^31]: Introdotto dall’all. 2 n. 11 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
 [^32]: RS 510.620
 [^33]: Le mod. possono essere consultate alla RU 1998 2261.
 [^34]: Indicati nella tabella con *)
-[^35]: Nuova espr. giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 253). Di detta mod. é tenuto conto in tutto il presente testo.
+[^35]: Nuova espr. giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 253). Di detta mod. é tenuto conto in tutto il presente testo.
 [^36]: RS 814.318.142.1

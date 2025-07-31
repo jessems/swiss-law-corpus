@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Verordnung vom 26. August 1998 über die Sanierung von belasteten Standorten (Altlasten-Verordnung, AltlV)"
 short: "AltlV"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20240701-de-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20250801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Sanierung von belasteten Standorten
 
 (Altlasten-Verordnung, AltlV)
 
-vom 26. August 1998 (Stand am 1. Juli 2024)
+vom 26. August 1998 (Stand am 1. August 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -386,7 +386,7 @@ Anhang 1
 |---|---|
 | *Anorganika* |  |
 | Antimon | 0.01 mg Sb/l |
-| Arsen | 0.05 mg As/l |
+| Arsen | 0.01 mg As/l |
 | Blei | 0.05 mg Pb/l |
 | Cadmium | 0.005 mg Cd/l |
 | Chrom (VI) | 0.02 mg CrVI/l |
@@ -412,15 +412,15 @@ Anhang 1
 | – 1,2-Dibromethan (EDB) | 0.05 µg/l<sup>a</sup> |
 | – 1,1-Dichlorethan* | 3 mg/l |
 | – 1,2-Dichlorethan (EDC)* | 0.003 mg/l |
-| – 1,1-Dichlorethen* | 0.03 mg/l |
+| – 1,1-Dichlorethen* | 2 mg/l |
 | – 1,2-Dichlorethene* | 0.05 mg/l |
-| – Dichlormethan (Methylenchlorid, DCM)* | 0.02 mg/l |
+| – Dichlormethan (Methylenchlorid, DCM)* | 0.2 mg/l |
 | – 1,2-Dichlorpropan* | 0.005 mg/l |
 | – 1,1,2,2-Tetrachlorethan | 0.001 mg/l |
 | – Tetrachlorethen (Per) | [tab]0.04 mg/l |
 | – Tetrachlormethan (Tetrachlorkohlenstoff)* | [tab]0.002 mg/l |
 | – 1,1,1-Trichlorethan* | [tab]2 mg/l |
-| – Trichlorethen (Tri)* | [tab]0.07 mg/l |
+| – Trichlorethen (Tri)* | [tab]0.01 mg/l |
 | – Trichlormethan (Chloroform)* | [tab]0.04 mg/l |
 | – Vinylchlorid* | [tab]0.5 µg/l |
 | – Chlorbenzol | [tab]0.7 mg/l |
@@ -432,7 +432,7 @@ Anhang 1
 | Monocyclische aromatische Kohlenwasserstoffe (BTEX) |  |
 | – Benzol* | 0.01 mg/l |
 | – Toluol | 7 mg/l |
-| – Ethylbenzol | 3 mg/l |
+| – Ethylbenzol | 0.8 mg/l |
 | – Xylole | 10 mg/l |
 | Nitroverbindungen |  |
 | – 2,4-Dinitrophenol | 0.05 mg/l |
@@ -450,15 +450,15 @@ Anhang 1
 | Polycyclische aromatische Kohlenwasserstoffe (PAK) |  |
 | – Acenaphthen | 2 mg/l |
 | – Anthracen | 10 mg/l<sup>c</sup> |
-| – Benz(a)anthracen | 0.5 µg/l |
-| – Benzo(b)fluoranthen | 0.5 µg/l |
-| – Benzo(k)fluoranthen | 0.005 mg/l |
-| – Benzo(a)pyren | 0.05 µg/l |
-| – Chrysen | 0.05 mg/l |
-| – Dibenz(ah)anthracen | 0.05 µg/l |
+| – Benz(a)anthracen | 4 µg/l |
+| – Benzo(b)fluoranthen | 4 µg/l |
+| – Benzo(k)fluoranthen | 0.04 mg/l |
+| – Benzo(a)pyren | 0.4 µg/l |
+| – Chrysen | 0.4 mg/l |
+| – Dibenz(ah)anthracen | 0.4 µg/l |
 | – Fluoranthen | 1 mg/l<sup>c</sup> |
 | – Fluoren | 1 mg/l |
-| – Indeno(1,2,3-cd)pyren | 0.5 µg/l<sup>c</sup> |
+| – Indeno(1,2,3-cd)pyren | 4 µg/l<sup>c</sup> |
 | – Naphthalin | 1 mg/l |
 | – Pyren | 1 mg/l<sup>c</sup> |
 | <sup>a</sup> Bestimmungsgrenze<sup>b</sup> PCB: die Summe der 6 Einzelisomere 28, 52, 101, 138, 153 und 180 multipliziert mit dem Faktor 4,3 <br>darf den Konzentrationswert nicht überschreiten.<sup>c</sup> In diesen Konzentrationen im Eluat normalerweise nicht feststellbar.* Wird nach Absatz 4 beurteilt.** Gilt nur für oberirdische Gewässer. |  |
