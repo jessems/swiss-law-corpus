@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.322"
 title: "Verordnung über die Ressourcierung der Volksschule"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/250129/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254722/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1831"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ressourcierung der Volksschule
 (Ressourcenverordnung)
-Vom 20. März 2019 (Stand 1. Juli 2024)
+Vom 20. März 2019 (Stand 1. August 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 14, 14a Abs. 3, 15 Abs. 6 sowie 91 Abs. 1 des Schulgesetzes vom
@@ -181,9 +181,20 @@ Das BKS teilt den Schulträgern ab dem 24. Februar 2022 bis Ende Schuljahr
 4
 Es teilt den Schulträgern, die Kinder und Jugendliche aus Kantonalen Asylunterkünften beschulen, jeweils für das laufende Schulhalbjahr zusätzliche Ressourcen
 zu. *
-§ 10a * Mentorat "Begleiteter Berufseinstieg"
+5
+Es teilt den Schulträgern, die Kinder und Jugendliche mit ausgewiesenem Sonderschulungsbedarf vorübergehend in Spezialklassen beschulen, in den Schuljahren
+2025/2026, 2026/2027 und 2027/2028 jeweils für das laufende Schuljahr zusätzliche
+Ressourcen zu. *
+§ 10a * Studienbegleiteter Berufseinstieg *
 1
-Das BKS teilt auf Gesuch des Schulträgers die für das Mentorat im Rahmen der Pilotierung "Begleiteter Berufseinstieg" erforderlichen, zusätzlichen Ressourcen zu.
+Das BKS teilt dem Schulträger auf Gesuch hin zusätzliche Ressourcen für den studienbegleiteten Berufseinstieg von Lehrpersonen zu. *
+2
+Die zusätzlichen Ressourcen betragen höchstens eine Wochenlektion pro begleitete
+Lehrperson und Schuljahr während in der Regel zwei Schuljahren. *
+
+4
+
+421.322
 § 11
 Instrumentalunterricht
 1
@@ -191,13 +202,6 @@ Die Ressourcierung des Instrumentalunterrichts erfolgt gemäss der Verordnung
 über den Instrumentalunterricht vom 27. Juni 2001 2).
 2
 Das BKS kann im Rahmen der Begabtenförderung zusätzliche Ressourcen zuteilen.
-2)
-
-4
-
-SAR 421.391
-
-421.322
 § 12
 Schulleitungen
 1
@@ -230,7 +234,16 @@ Schulträgern oder bei öffentlichen, im schulischen Bereich tätigen Verbänden
 2
 Die Menge der zu transferierenden Ressourcen ist zwischen den beteiligten Schulträgern beziehungsweise zwischen dem beteiligten Schulträger und dem beteiligten
 Verband zu vereinbaren. Das BKS gibt dazu entsprechende Empfehlungen ab.
+
+2)
+
+SAR 421.391
+
+5
+
+421.322
 3
+
 Vorbehalten bleiben die in der Verordnung über das Schulgeld in der Volksschule
 (Schulgeldverordnung, VSGV) vom 1. Mai 2024 3) geregelten Schulgelder, mit denen im Wesentlichen die Anlage- und Betriebskosten der Schulinfrastruktur abgegolten werden. *
 § 15
@@ -238,13 +251,7 @@ Uneinigkeit
 1
 Können sich die Schulträger über die zu transferierenden Ressourcen nicht einigen,
 entscheidet das BKS in erster Instanz.
-3)
 
-SAR 403.155
-
-5
-
-421.322
 6. Ressourcenkontrolle
 § 16
 Ressourceneinsatz
@@ -281,6 +288,13 @@ Datenschutz
 Der Kanton darf bei den Gemeinden zur Ressourcenkontrolle Namenslisten der
 Schülerinnen und Schüler anfordern.
 
+3)
+
+6
+
+SAR 403.155
+
+421.322
 7. Überführung
 § 19
 Ressourcen pro Schülerin und Schüler
@@ -291,12 +305,7 @@ Schüler bleibt bei der Überführung gleich. Vorbehalten bleiben Änderungen au
 Verschiebungen in einzelnen Schulen
 1
 Die Überführung erfolgt gestaffelt in zwei Schritten.
-
-6
-
-421.322
 2
-
 Beim ersten Schritt der Überführung vom Schuljahr 2019/20 ins Schuljahr 2020/21
 werden Ressourcenreduktionen aufgrund der Systemüberführung von der bisherigen
 zur neuen Ressourcensteuerung auf 6 % der Ressourcenkontingente begrenzt. Ressourcenerhöhungen werden im Verhältnis zu sämtlichen Ressourcenreduktionen begrenzt.
@@ -328,8 +337,11 @@ Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 2
 Für die Ressourcierung bis Ende des Schuljahrs 2019/20 gilt das bisherige Recht.
 3
-§ 10a gilt bis 31. Juli 2025. *
+…*
 
+7
+
+421.322
 Aarau, 20. März 2019
 
 Regierungsrat Aargau
@@ -338,7 +350,7 @@ HOFMANN
 Staatsschreiberin
 TRIVIGNO
 
-7
+8
 
 421.322
 
@@ -386,6 +398,12 @@ Anhang 4
 24.01.2024
 24.01.2024
 01.05.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+22.01.2025
+18.06.2025
 
 01.01.2022
 08.04.2022
@@ -397,6 +415,12 @@ Anhang 4
 01.06.2024
 01.06.2024
 01.07.2024
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
 
 § 16 Abs. 2, lit. d)
 § 10 Abs. 3
@@ -408,8 +432,12 @@ Anhang 4
 § 10 Abs. 3
 § 10 Abs. 4
 § 14 Abs. 3
-
-8
+§ 10a
+§ 10a Abs. 1
+§ 10a Abs. 2
+§ 24 Abs. 3
+Anhang 2
+§ 10 Abs. 5
 
 Änderung
 Erstfassung
@@ -431,6 +459,12 @@ geändert
 geändert
 eingefügt
 geändert
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+Inhalt geändert
+eingefügt
 
 AGS Fundstelle
 2019/6-01
@@ -452,6 +486,14 @@ AGS Fundstelle
 2024/01-11
 2024/01-11
 2024/05-05
+2025/02-04
+2025/02-04
+2025/02-04
+2025/02-04
+2025/02-05
+2025/04-20
+
+9
 
 421.322
 
@@ -464,7 +506,11 @@ Erlass
 § 10 Abs. 3
 § 10 Abs. 3
 § 10 Abs. 4
+§ 10 Abs. 5
 § 10a
+§ 10a
+§ 10a Abs. 1
+§ 10a Abs. 2
 § 12 Abs. 1
 § 12 Abs. 3
 § 12 Abs. 3, lit. a)
@@ -474,8 +520,12 @@ Erlass
 § 14 Abs. 3
 § 16 Abs. 2, lit. d)
 § 24 Abs. 3
+§ 24 Abs. 3
 Anhang 1
+Anhang 2
 Anhang 4
+
+10
 
 Beschluss
 20.03.2019
@@ -485,7 +535,11 @@ Beschluss
 15.02.2023
 24.01.2024
 24.01.2024
+18.06.2025
 21.06.2023
+20.11.2024
+20.11.2024
+20.11.2024
 22.04.2020
 22.04.2020
 22.04.2020
@@ -495,7 +549,9 @@ Beschluss
 01.05.2024
 07.04.2021
 21.06.2023
+20.11.2024
 15.01.2020
+22.01.2025
 22.04.2020
 
 Inkrafttreten
@@ -506,7 +562,11 @@ Inkrafttreten
 10.03.2023
 01.06.2024
 01.06.2024
+01.08.2025
 01.08.2023
+01.08.2025
+01.08.2025
+01.08.2025
 01.08.2021
 01.08.2021
 01.08.2021
@@ -516,7 +576,9 @@ Inkrafttreten
 01.07.2024
 01.01.2022
 01.08.2023
+01.08.2025
 01.08.2020
+01.08.2025
 01.08.2021
 
 Änderung
@@ -528,6 +590,10 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -537,6 +603,8 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
+aufgehoben
+Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
 
@@ -548,7 +616,11 @@ AGS Fundstelle
 2023/03-05
 2024/01-11
 2024/01-11
+2025/04-20
 2023/06-01
+2025/02-04
+2025/02-04
+2025/02-04
 2021/04-03
 2021/04-03
 2021/04-03
@@ -558,10 +630,10 @@ AGS Fundstelle
 2024/05-05
 2021/12-18
 2023/06-01
+2025/02-04
 2020/5-05
+2025/02-05
 2021/04-03
-
-9
 
 421.322
 Anhang 1 1 (Stand 1. August 2020)
@@ -597,7 +669,7 @@ vom 20. März 2019 (SAR 421.322)
 1
 
 421.322
-Anhang 2 * (Stand 1. Januar 2020)
+Anhang 2 * (Stand 1. August 2025)
 
 Zusatzkomponente 1
 
@@ -610,9 +682,9 @@ Bezirksschule
 β1
 = WL1) pro SuS2)
 bei 100 % AQ3)
-1.17
-0.47
-0.33
+1.27
+0.50
+0.35
 0.15
 0.03
 
