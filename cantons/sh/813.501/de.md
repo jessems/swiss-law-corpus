@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.501"
 title: "Verordnung zum Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/813.501/versions/1937/show_as_json"
+version: "2025-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/813.501/versions/2007/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14256"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Altersbetreuungs- und Pflegegesetz
 
 (AbPV)
 
-Vom 10.02.2009 (Stand 01.01.2025)
+Vom 10.02.2009 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -37,8 +37,7 @@ verordnet:
 
 <sup>1</sup> Das Departement des Innern nimmt folgende Aufgaben wahr:
 
-- a) Oberaufsicht über die Heime und Organisationen der Hilfe und Pflege zu Hause (Art. 2 Abs. 1 des Gesetzes)
-- b) Erteilung von Betriebsbewilligungen für Heime und für Organisationen der Hilfe und Pflege zu Hause (Art. 4 des Gesetzes, § 43 der Medizinalverordnung [MedV][^3])
+- a)–b) \* …
 - c) Genehmigung von Leistungsaufträgen und Verträgen der Gemeinden mit Heimen und Diensten im Sinne von Art. 6 des Gesetzes
 
 ###### § 3 Aufgaben des Gesundheitsamtes
@@ -50,6 +49,8 @@ verordnet:
 - c) Erteilung von Kostengutsprachen für die Langzeitpflege von Personen im Sinne von Art. 2 Abs. 3 lit. c des Gesetzes in anderen Institutionen, wenn eine Betreuung in den kantonalen Spitälern nicht möglich oder nicht sinnvoll ist
 - d) Bereitstellung einer Internet-Plattform, welche einen koordinierten öffentlichen Zugang sichert zu den relevanten verfügbaren Informationsangeboten aller in den Vollzug des Gesetzes involvierten Leistungserbringer der Altersbetreuung und Pflege
 - e) Führung des Sekretariats der Alterskommission
+- f) \* Oberaufsicht über die Heime und Organisationen der Hilfe und Pflege zu Hause (Art. 2 Abs. 1 des Gesetzes) sowie Aufsicht über die privat geführten Institutionen (Art. 2 Abs. 1bis des Gesetzes)
+- g) \* Erteilung von Betriebsbewilligungen für Heime und für Organisationen der Hilfe und Pflege zu Hause (Art. 4 des Gesetzes)
 
 ###### § 4 Aufgaben der Gemeinden
 
@@ -63,7 +64,7 @@ verordnet:
 
 ###### § 5 Bewilligungspflicht
 
-<sup>1</sup> Der Bewilligungspflicht gemäss Art. 4 Abs. 1 des Gesetzes unterliegen Heime, die sich mehrheitlich der Betreuung von betagten Personen widmen, sowie Heime für Personen mit psychischen Behinderungen, die als Leistungserbringer im Sinne von Art. 39 Abs. 3 KVG anerkannt sind und nicht als Heime gemäss Sozialhilfegesetz[^4] gelten.
+<sup>1</sup> Der Bewilligungspflicht gemäss Art. 4 Abs. 1 des Gesetzes unterliegen Heime, die sich mehrheitlich der Betreuung von betagten Personen widmen, sowie Heime für Personen mit psychischen Behinderungen, die als Leistungserbringer im Sinne von Art. 39 Abs. 3 KVG anerkannt sind und nicht als Heime gemäss Sozialhilfegesetz[^3] gelten.
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn die nachfolgenden räumlichen, personellen und betrieblichen Voraussetzungen erfüllt sind.
 
@@ -187,7 +188,7 @@ verordnet:
 
 ###### § 18 Zusammenarbeit der Gemeinden
 
-<sup>1</sup> In den Versorgungsregionen, die mehr als eine Gemeinde umfassen, wird die Zusammenarbeit der Gemeinden durch die Bildung eines Zweckverbandes oder durch den Abschluss von Verträgen im Sinne von Art. 100 ff. des Gemeindegesetzes[^5] geregelt.
+<sup>1</sup> In den Versorgungsregionen, die mehr als eine Gemeinde umfassen, wird die Zusammenarbeit der Gemeinden durch die Bildung eines Zweckverbandes oder durch den Abschluss von Verträgen im Sinne von Art. 100 ff. des Gemeindegesetzes[^4] geregelt.
 
 <sup>2</sup> Die Regeln der Zusammenarbeit sind so auszugestalten, dass eine effiziente Entscheidfindung, eine sachgerechte periodische Überprüfung der Leistungsaufträge und Verträge mit den Leistungserbringern und eine qualifizierte Aufsicht über die operativen Aktivitäten gesichert werden können.
 
@@ -212,7 +213,7 @@ verordnet:
 
 - a) individuelle Beratung und Information sowie allgemeine Öffentlichkeitsarbeit über bestehende Angebote und Unterstützungsmöglichkeiten
 - b) Bedarfsabklärung, Einsatzplanung und Koordination der Leistungserbringer der Hilfe und Pflege zu Hause
-- c) Pflege zu Hause: Pflichtleistungen der Krankenversicherer gemäss Art. 7 ff. der Krankenpflege-Leistungsverordnung (KLV)[^6], inkl. psychiatrische und psychosoziale Pflege sowie Spezialpflege in Bereichen wie Onkologie, Palliativpflege und Kinder
+- c) Pflege zu Hause: Pflichtleistungen der Krankenversicherer gemäss Art. 7 ff. der Krankenpflege-Leistungsverordnung (KLV)[^5], inkl. psychiatrische und psychosoziale Pflege sowie Spezialpflege in Bereichen wie Onkologie, Palliativpflege und Kinder
 - d) Hilfe zu Hause: alle erforderlichen hauswirtschaftlichen und sozialbetreuerischen Dienstleistungen, die zur Erhaltung der Selbständigkeit und Eigenverantwortung beitragen und die Vermeidung oder Hinauszögerung stationärer Aufenthalte unterstützen
 - e) unterstützende Dienstleistungen wie Mahlzeitendienst und Bereitstellung von Hilfsmitteln
 
@@ -269,7 +270,7 @@ verordnet:
 
 <sup>1</sup> Bei Patientinnen und Patienten, an deren Betreuung mehrere Leistungserbringer beteiligt sind, ist ein hauptverantwortlicher Leistungserbringer zu bezeichnen, der in Absprache mit den anderen beteiligten Partnern folgende Aufgaben wahrnimmt:
 
-- a) Bedarfsabklärung und Planung der notwendigen Massnahmen im Sinne von Art. 8 Abs. 1 der Krankenpflege-Leistungs-verordnung des Bundes (KLV)[^7]
+- a) Bedarfsabklärung und Planung der notwendigen Massnahmen im Sinne von Art. 8 Abs. 1 der Krankenpflege-Leistungs-verordnung des Bundes (KLV)[^6]
 - b) Koordination der Leistungserbringung inkl. Regelung der Aufgabenteilung der beteiligten Partner
 - c) Erbringung aller erforderlichen Leistungen, für die kein geeigneter Kooperationspartner zur Verfügung steht
 
@@ -452,7 +453,7 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung tritt auf den 1. April 2009 in Kraft.
 
-<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^8] und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^7] und in die kantonale Gesetzessammlung aufzunehmen.
 
 Abl. 2009, S. 217
 
@@ -519,12 +520,20 @@ Abl. 2009, S. 217
 | 17.12.2024 | 01.01.2025 | § 29b Abs. 5 | eingefügt | 2024-13 |
 | 17.12.2024 | 01.01.2025 | § 29b Abs. 6 | eingefügt | 2024-13 |
 | 17.12.2024 | 01.01.2025 | § 38a | aufgehoben | 2024-13 |
+| 01.07.2025 | 01.08.2025 | § 2 Abs. 1, a) | aufgehoben | 2025-18 |
+| 01.07.2025 | 01.08.2025 | § 2 Abs. 1, b) | aufgehoben | 2025-18 |
+| 01.07.2025 | 01.08.2025 | § 3 Abs. 1, f) | eingefügt | 2025-18 |
+| 01.07.2025 | 01.08.2025 | § 3 Abs. 1, g) | eingefügt | 2025-18 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.02.2009 | 01.04.2009 | Erstfassung | Abl. 2009, S. 217 |
+| § 2 Abs. 1, a) | 01.07.2025 | 01.08.2025 | aufgehoben | 2025-18 |
+| § 2 Abs. 1, b) | 01.07.2025 | 01.08.2025 | aufgehoben | 2025-18 |
+| § 3 Abs. 1, f) | 01.07.2025 | 01.08.2025 | eingefügt | 2025-18 |
+| § 3 Abs. 1, g) | 01.07.2025 | 01.08.2025 | eingefügt | 2025-18 |
 | § 14 | 15.11.2011 | 01.01.2012 | totalrevidiert | Abl. 2011, S. 1553 |
 | § 16 | 15.11.2011 | 01.01.2012 | aufgehoben | Abl. 2011, S. 1553 |
 | § 17 Abs. 1 | 03.11.2015 | 01.07.2016 | geändert | Abl. 2015, S. 1545 |
@@ -586,9 +595,8 @@ Abl. 2009, S. 217
 
 [^1]: SHR 813.500.
 [^2]: SR 832.10.
-[^3]: SHR 811.001.
-[^4]: SHR 850.200.
-[^5]: SHR 120.100.
+[^3]: SHR 850.200.
+[^4]: SHR 120.100.
+[^5]: SR 832.112.31.
 [^6]: SR 832.112.31.
-[^7]: SR 832.112.31.
-[^8]: Amtsblatt 2009, S. 217.
+[^7]: Amtsblatt 2009, S. 217.
