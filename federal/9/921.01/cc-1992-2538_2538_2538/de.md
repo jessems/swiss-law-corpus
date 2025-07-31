@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Verordnung vom 30. November 1992 über den Wald (Waldverordnung, WaV)"
 short: "WaV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20250101-de-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20250801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Wald
 
 (Waldverordnung, WaV)
 
-vom 30. November 1992 (Stand am 1. Januar 2025)
+vom 30. November 1992 (Stand am 1. August 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -194,46 +194,78 @@ Voraussetzung einer Bewilligung ist, dass:
 
 # 3. Kapitel: Schutz vor Naturereignissen
 
-###### Art. 15 Grundlagen
+###### Art. 15[^31] Umgang mit Risiken von Naturereignissen
+
+<sup>1</sup> Die Kantone reduzieren die Risiken von Naturereignissen auf ein tragbares Mass und begrenzen sie langfristig, indem sie die erforderlichen Grundlagen erheben und bewerten sowie Massnahmen integral planen und umsetzen. Sie berücksichtigen dabei namentlich die Folgen des Klimawandels und die Entwicklung der Raumnutzung.
+
+<sup>2</sup> Bei der integralen Planung sind die betroffenen Kreise zu beteiligen, die Massnahmen optimal zu kombinieren und die Interessen abzuwägen, insbesondere die Interessen der Bewirtschaftung des Waldes, des Natur- und Landschaftsschutzes, des Wasserbaus, der Landwirtschaft und der Raumplanung.
+
+###### Art. 16[^32] Grundlagen
 
 <sup>1</sup>
 
-Die Kantone erarbeiten die Grundlagen für den Schutz vor Naturereignissen. Sie:
+Das BAFU erarbeitet die Grundlagen von gesamtschweizerischem Interesse für den Schutz vor Naturereignissen. Zu diesem Zweck:
 
-- a. führen Inventare über Bauten und Anlagen, die für den Schutz vor Naturereignissen von Bedeutung sind (Schutzbautenkataster);
-- b. dokumentieren Schadenereignisse (Ereigniskataster) und analysieren, soweit erforderlich, grössere Schadenereignisse;
-- c. erstellen Gefahrenkarten und, für den Ereignisfall, Notfallplanungen und führen diese periodisch nach.[^31]
+- a. führt es Erhebungen durch über die Belange des Schutzes vor Naturereignissen;
+- b. führt es ein Inventar über die vom Bund mitfinanzierten Massnahmen;
+- c. analysiert es Ereignisse;
+- d. erstellt es Übersichten.
 
-<sup>2</sup> Bei der Erarbeitung der Grundlagen berücksichtigen sie die von den Fachstellen des Bundes durchgeführten Arbeiten und aufgestellten technischen Richtlinien.
+<sup>2</sup>
 
-<sup>3</sup> Die Kantone berücksichtigen die Grundlagen bei allen raumwirksamen Tätigkeiten, insbesondere in der Richt- und Nutzungsplanung.
+Die Kantone erarbeiten die Grundlagen für den Schutz vor Naturereignissen auf ihrem Kantonsgebiet. Zu diesem Zweck:
 
-<sup>4</sup> Sie stellen die Grundlagen dem BAFU auf Verlangen zur Verfügung und machen sie der Öffentlichkeit in geeigneter Form zugänglich.[^32]
+- a. dokumentieren und analysieren sie die Ereignisse;
+- b. dokumentieren und beurteilen sie die Schutzbauten;
+- c. führen sie einen Kataster der Ereignisse und der Schutzbauten;
+- d. erfassen sie die Gefahren und Risiken;
+- e. erstellen sie Gefahrenbeurteilungen und Risikoübersichten;
+- f. erstellen sie Gesamtplanungen und bei Bedarf weitere übergeordnete Planungen.
 
-###### Art. 16 Frühwarndienste
+<sup>3</sup> Sie bezeichnen die Gefahrengebiete.
 
-<sup>1</sup> Wo es der Schutz von Menschen oder erheblichen Sachwerten erfordert, errichten die Kantone Frühwarndienste. Sie sorgen für den Aufbau sowie den Betrieb der dazugehörigen Messstellen und Informationssysteme.
+<sup>4</sup> Sie berücksichtigen die vom Bund erhobenen Grundlagen und seine Vollzugshilfen.
 
-<sup>2</sup> Bei der Errichtung und beim Betrieb der Frühwarndienste berücksichtigen sie die von den Fachstellen des Bundes durchgeführten Arbeiten und aufgestellten technischen Richtlinien.
+<sup>5</sup> Sie reichen die Risikoübersichten und Gesamtplanungen periodisch gemäss den Vorgaben beim BAFU ein.
 
-<sup>3</sup> Sie sorgen dafür, dass die Daten der Messstellen und Informationssysteme dem BAFU auf Verlangen zur Verfügung gestellt und der Öffentlichkeit in geeigneter Form zugänglich gemacht werden.[^33]
+<sup>6</sup> Sie stellen die erarbeiteten Grundlagen allen Interessierten unentgeltlich zur Verfügung.
 
-###### Art. 17 Sicherung von Gefahrengebieten (Art. 19 WaG)
+###### Art. 17[^33] Raumplanerische Massnahmen
 
 <sup>1</sup>
 
-Die Sicherung von Gefahrengebieten umfasst:
+Die Kantone berücksichtigen die Gefahrengebiete und die Risiken in der Richt- und Nutzungsplanung sowie bei ihren übrigen raumwirksamen Tätigkeiten. Sie stellen in den Gefahrengebieten sicher, dass insbesondere:
 
-- a. waldbauliche Massnahmen;
-- b. bauliche Massnahmen zur Verhinderung von Lawinenschäden und ausnahmsweise die Erstellung von Anlagen zur vorsorglichen Auslösung von Lawinen;
-- c. begleitende Massnahmen im Gerinne, die mit der Walderhaltung im Zusammenhang stehen (forstlicher Bachverbau);
-- d. den Rutschhang- und Rüfenverbau, entsprechende Entwässerungen sowie den Erosionsschutz;
-- e. Steinschlag- und Felssturzverbauungen, Auffangwerke sowie ausnahmsweise die vorsorgliche Auslösung von absturzgefährdetem Material;
-- f. die Verlegung gefährdeter Bauten und Anlagen an sichere Orte.
+- a. bei Ein-, Auf- und Umzonungen und der Erteilung von Baubewilligungen für Bauten und Anlagen die Risiken begrenzt werden;
+- b. durch Um-, Ab- und Auszonungen oder Verlegung von gefährdeten Bauten und Anlagen an sichere Orte untragbare Risiken reduziert werden.
 
-<sup>2</sup> Die Arbeiten sind wenn möglich mit ingenieurbiologischen und waldbaulichen Massnahmen zu kombinieren.
+<sup>2</sup> Sie legen in der Richt- und Nutzungsplanung Freihalteräume fest, in welchen sich Naturereignisse ereignen können, um so andere Gebiete zu schützen. In den Freihalteräumen ist das Risiko durch die Art und das Mass der Nutzung zu begrenzen.
 
-<sup>3</sup> Die Kantone sorgen für eine integrale Planung; diese berücksichtigt insbesondere die Interessen der Bewirtschaftung des Waldes, des Natur- und Landschaftsschutzes, des Wasserbaus, der Landwirtschaft und der Raumplanung.
+###### Art. 17a[^34] Organisatorische Massnahmen
+
+Die Kantone ergreifen organisatorische Massnahmen, um im Ereignisfall Menschenleben zu retten und das Schadensausmass zu begrenzen. Zu diesem Zweck:
+
+- a. stellen sie sicher, dass die Einsatzpläne erstellt, eingeübt und den zivilen Führungs- und Einsatzkräften bekannt sind;
+- b. stellen sie sicher, dass die zivilen Führungs- und Einsatzkräfte bei der Vorbereitung und Bewältigung von Naturereignissen fachlich beraten werden;
+- c. bauen sie Warneinrichtungen auf, die zur Sicherung von Siedlungen und Verkehrswegen vor Naturereignissen erforderlich sind, und betreiben sie;
+- d. treffen sie technische Vorkehrungen zur Unterstützung der Einsatzkräfte bei der Bewältigung von Naturereignissen.
+
+###### Art. 17b[^35] Biologische und technische Massnahmen sowie Entlastungsräume
+
+<sup>1</sup>
+
+Die Kantone ergreifen biologische und technische Massnahmen, um das Risiko vor Naturereignissen zu begrenzen. Zu diesen Massnahmen gehören:
+
+- a. die Ausscheidung von Schutzwald und die Schaffung von Wald mit Schutzfunktion einschliesslich der entsprechenden Jungwaldpflege;
+- b. waldbauliche Massnahmen;
+- c. bauliche Massnahmen zur Verhinderung von Lawinenschäden und die Errichtung von Anlagen zur vorsorglichen Lawinenauslösung;
+- d. Steinschlag- und Felssturzverbauungen und Auffangwerke sowie die Räumung von absturzgefährdetem Material;
+- e. der Rutschhang- und Rüfenverbau, entsprechende Entwässerungen sowie der Erosionsschutz;
+- f. begleitende Massnahmen im Gerinne, die mit der Walderhaltung im Zusammenhang stehen (forstlicher Bachverbau).
+
+<sup>2</sup> Sie gestalten neue Schutzbauten und -anlagen robust. Bestehende Schutzbauten und -anlagen überprüfen sie auf ihre Überlastbarkeit und Systemsicherheit und passen diese bei Bedarf an.
+
+<sup>3</sup> Sie bezeichnen entschädigungsberechtige Entlastungsräume, in welche Naturereignisse durch Schutzmassnahmen so ein- und durchgeleitet werden, dass diese Räume häufiger oder intensiver belastet werden, um damit andere Gebiete zu schützen.
 
 # 4. Kapitel: Pflege und Nutzung des Waldes
 
@@ -262,7 +294,7 @@ Die Kantone sorgen bei Planungen von überbetrieblicher Bedeutung dafür, dass d
 - b. dabei in geeigneter Weise mitwirken kann;
 - c. diese einsehen kann.
 
-<sup>4</sup> Sie berücksichtigen die raumwirksamen Ergebnisse der forstlichen Planung in ihrer Richtplanung.[^34]
+<sup>4</sup> Sie berücksichtigen die raumwirksamen Ergebnisse der forstlichen Planung in ihrer Richtplanung.[^36]
 
 ###### Art. 19 Waldbauliche Massnahmen (Art. 20 WaG)
 
@@ -272,7 +304,7 @@ Die Kantone sorgen bei Planungen von überbetrieblicher Bedeutung dafür, dass d
 
 Massnahmen der Jungwaldpflege sind:
 
-- a.[^35] die Jungwuchspflege, die Dickungspflege und die Stangenholzdurchforstung zur Schaffung von standortgerechten, widerstands- und anpassungsfähigen Bestockungen;
+- a.[^37] die Jungwuchspflege, die Dickungspflege und die Stangenholzdurchforstung zur Schaffung von standortgerechten, widerstands- und anpassungsfähigen Bestockungen;
 - b. die spezifischen Massnahmen zur Pflege des Nachwuchses im Plenterwald, im übrigen stufigen Wald, im Mittel- und Niederwald sowie im stufigen Waldrand;
 - c. Schutzmassnahmen gegen Wildschäden;
 - d. die Erstellung von Begehungswegen in unzugänglichen Gebieten.
@@ -324,9 +356,9 @@ Die Bewilligung wird erteilt, wenn:
 - a. das forstliche Vermehrungsgut sich zum Anbau eignet und die Herkunft durch ein amtliches Zeugnis bestätigt ist; oder
 - b. die Importeurin oder der Importeur schriftlich erklärt, dass das Vermehrungsgut ausschliesslich ausserhalb des Waldes Verwendung findet.
 
-<sup>2bis</sup> Für die Bewilligung der Einfuhr von gentechnisch verändertem forstlichem Vermehrungsgut ist die Freisetzungsverordnung vom 10. September 2008[^36] anwendbar; dabei sind auch die Vorgaben dieser Verordnung zu berücksichtigen.[^37]
+<sup>2bis</sup> Für die Bewilligung der Einfuhr von gentechnisch verändertem forstlichem Vermehrungsgut ist die Freisetzungsverordnung vom 10. September 2008[^38] anwendbar; dabei sind auch die Vorgaben dieser Verordnung zu berücksichtigen.[^39]
 
-<sup>3</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^38] (UVEK[^39]) erlässt Vorschriften über das Ausstellen von Ausfuhrdokumenten für forstliches Vermehrungsgut.
+<sup>3</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^40] (UVEK[^41]) erlässt Vorschriften über das Ausstellen von Ausfuhrdokumenten für forstliches Vermehrungsgut.
 
 ###### Art. 23 Betriebsführung (Art. 24 WaG)
 
@@ -344,15 +376,15 @@ Die Bewilligung wird erteilt, wenn:
 
 ## 3. Abschnitt: Verwendung umweltgefährdender Stoffe
 
-###### Art. 25[^40]
+###### Art. 25[^42]
 
-Die ausnahmsweise Verwendung von umweltgefährdenden Stoffen im Wald richtet sich nach der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^41].
+Die ausnahmsweise Verwendung von umweltgefährdenden Stoffen im Wald richtet sich nach der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^43].
 
-###### Art. 26 und 27[^42]
+###### Art. 26 und 27[^44]
 
 ## 4. Abschnitt: Verhütung und Behebung von Waldschäden
 
-###### Art. 28[^43] Grundsätze (Art. 26 WaG)
+###### Art. 28[^45] Grundsätze (Art. 26 WaG)
 
 <sup>1</sup>
 
@@ -361,9 +393,9 @@ Als Waldschäden gelten Schäden, die den Wald in seinen Funktionen erheblich ge
 - a. Naturereignisse wie Sturm, Waldbrand oder Trockenheit;
 - b. Schadorganismen wie gewisse Viren, Bakterien, Würmer, Insekten, Pilze oder Pflanzen.
 
-<sup>2</sup> Die Überwachung und Bekämpfung besonders gefährlicher Schadorganismen richtet sich nach den Bestimmungen der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^44].[^45]
+<sup>2</sup> Die Überwachung und Bekämpfung besonders gefährlicher Schadorganismen richtet sich nach den Bestimmungen der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^46].[^47]
 
-###### Art. 29[^46] Verhütung und Behebung von Waldschäden (Art. 27 Abs. 1 WaG)
+###### Art. 29[^48] Verhütung und Behebung von Waldschäden (Art. 27 Abs. 1 WaG)
 
 Die Kantone sorgen zur Verhütung und Behebung von Waldschäden insbesondere für:
 
@@ -371,7 +403,7 @@ Die Kantone sorgen zur Verhütung und Behebung von Waldschäden insbesondere fü
 - b. Massnahmen zur Verminderung physikalischer Belastungen des Bodens;
 - c. Massnahmen zur Überwachung von Schadorganismen und deren Bekämpfung mit dem Ziel der Tilgung, Eindämmung oder Schadensbegrenzung.
 
-###### Art. 30[^47] Zuständigkeiten des Bundes (Art. 26 Abs. 3 und 27a Abs. 2 WaG)
+###### Art. 30[^49] Zuständigkeiten des Bundes (Art. 26 Abs. 3 und 27a Abs. 2 WaG)
 
 <sup>1</sup> Das BAFU sorgt für die Grundlagen zur Verhütung und Behebung von Waldschäden. Es koordiniert die kantonsübergreifenden Massnahmen und legt solche bei Bedarf selber fest.
 
@@ -389,15 +421,15 @@ Die Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft (WSL) hat
 
 <sup>1</sup> Treten trotz Regulierung der Wildbestände Wildschäden auf, so ist ein Konzept zu ihrer Verhütung zu erstellen.
 
-<sup>2</sup> Das Konzept umfasst forstliche Massnahmen, jagdliche Massnahmen, Massnahmen zur Verbesserung und Beruhigung der Lebensräume sowie eine Erfolgskontrolle.[^48]
+<sup>2</sup> Das Konzept umfasst forstliche Massnahmen, jagdliche Massnahmen, Massnahmen zur Verbesserung und Beruhigung der Lebensräume sowie eine Erfolgskontrolle.[^50]
 
 <sup>3</sup> Es ist Bestandteil der forstlichen Planung.
 
-# 5. Kapitel: Ausbildung und Grundlagen[^49]
+# 5. Kapitel: Ausbildung und Grundlagen[^51]
 
 ## 1. Abschnitt: Grundausbildung und Weiterbildung
 
-###### Art. 32[^50] Theoretische und praktische Aus- und Weiterbildung (Art. 29 Abs. 1 und 2 WaG)
+###### Art. 32[^52] Theoretische und praktische Aus- und Weiterbildung (Art. 29 Abs. 1 und 2 WaG)
 
 <sup>1</sup> Das BAFU sorgt zusammen mit den Hochschulen, den Kantonen und weiteren betroffenen Organisationen für die Aufrechterhaltung der im Studium erworbenen Kenntnisse und Fähigkeiten sowie für die Einführung von theoretischen und praktischen Neuerungen.
 
@@ -409,7 +441,7 @@ Die Kantone bieten genügend Stellen für die praktische Weiterbildung an und ko
 - b. die Führungskompetenzen und Verwaltungskenntnisse fördern;
 - c. mit einem Nachweis über die erworbenen Kompetenzen und Kenntnisse bescheinigt werden.
 
-###### Art. 33[^51] Forstpersonal (Art. 29 Abs. 4 und 51 Abs. 2 WaG)
+###### Art. 33[^53] Forstpersonal (Art. 29 Abs. 4 und 51 Abs. 2 WaG)
 
 <sup>1</sup>
 
@@ -418,9 +450,9 @@ Die Kantone sorgen:
 - a. für die höhere Berufsbildung der Försterinnen und Förster und führen die dafür notwendigen höheren Fachschulen;
 - b. zusammen mit den zuständigen Organisationen der Arbeitswelt für die berufsorientierte Weiterbildung des Forstpersonals.
 
-<sup>2</sup> Vor dem Erlass beziehungsweise der Genehmigung von Vorschriften im Bereich der forstlichen Ausbildung nach den Artikeln 19 Absatz 1, 28 Absatz 2 und 29 Absatz 3 des Berufsbildungsgesetzes vom 13. Dezember 2002[^52] (BBG) wird das BAFU angehört.
+<sup>2</sup> Vor dem Erlass beziehungsweise der Genehmigung von Vorschriften im Bereich der forstlichen Ausbildung nach den Artikeln 19 Absatz 1, 28 Absatz 2 und 29 Absatz 3 des Berufsbildungsgesetzes vom 13. Dezember 2002[^54] (BBG) wird das BAFU angehört.
 
-###### Art. 34[^53] Arbeitssicherheit (Art. 21a und 30 WaG)
+###### Art. 34[^55] Arbeitssicherheit (Art. 21a und 30 WaG)
 
 <sup>1</sup> Die Kantone sorgen zusammen mit Fachorganisationen dafür, dass zur Verbesserung der Arbeitssicherheit bei Holzerntearbeiten im Wald Kurse für forstlich ungelernte Arbeitskräfte angeboten werden.
 
@@ -428,17 +460,17 @@ Die Kantone sorgen:
 
 ###### Art. 35 Koordination und Dokumentation (Art. 29 Abs. 1 WaG)
 
-<sup>1</sup> …[^54]
+<sup>1</sup> …[^56]
 
 <sup>2</sup> Das BAFU führt für Massnahmen der forstlichen Ausbildung eine zentrale Koordinations- und Dokumentationsstelle.
 
 ## 2. Abschnitt: …
 
-###### Art. 36 und 37[^55]
+###### Art. 36 und 37[^57]
 
-## 3. Abschnitt:[^56] Erhebungen
+## 3. Abschnitt:[^58] Erhebungen
 
-###### Art. 37a[^57] (Art. 33 und 34 WaG)
+###### Art. 37a[^59] (Art. 33 und 34 WaG)
 
 <sup>1</sup> Das BAFU ist zuständig für die Erhebungen der Daten zum Wald.
 
@@ -453,7 +485,7 @@ Es erhebt in Zusammenarbeit mit der WSL:
 
 <sup>4</sup> Das BAFU informiert die Behörden und die Öffentlichkeit über die Erhebungen.
 
-## 4. Abschnitt:[^58] Holzförderung
+## 4. Abschnitt:[^60] Holzförderung
 
 ###### Art. 37b Absatz und Verwertung von nachhaltig produziertem Holz (Art. 34a WaG)
 
@@ -469,9 +501,9 @@ Es erhebt in Zusammenarbeit mit der WSL:
 
 <sup>2</sup> Für die Beurteilung der Nachhaltigkeit von Holz und Holzerzeugnissen sind bestehende Richtlinien und Empfehlungen wie etwa diejenigen der Koordinationskonferenz der Bau- und Liegenschaftsorgane der öffentlichen Bauherren zu berücksichtigen.
 
-# 6. Kapitel:[^59] Finanzhilfen (ohne Investitionskredite) und Abgeltungen
+# 6. Kapitel:[^61] Finanzhilfen (ohne Investitionskredite) und Abgeltungen
 
-## 1. Abschnitt: Allgemeine Bestimmungen[^60] (Art. 35 WaG)
+## 1. Abschnitt: Allgemeine Bestimmungen[^62] (Art. 35 WaG)
 
 ###### Art. 38 Allgemeine Voraussetzung der Bundeshilfe (Art. 35 Abs. 2 WaG)
 
@@ -484,22 +516,46 @@ Finanzhilfen und Abgeltungen des Bundes werden nur gewährt, wenn:
 - e. die Koordination mit den öffentlichen Interessen aus anderen Sachbereichen sichergestellt ist;
 - f. der weitere Unterhalt gesichert ist.
 
-###### Art. 38a[^61] Anrechenbare Kosten
+###### Art. 38a[^63] Anrechenbare Kosten
 
-<sup>1</sup> Für Abgeltungen nach den Artikeln 39 Absätze 1 und 2 und 40 Absatz 1 Buchstabe c sind nur Kosten anrechenbar, die tatsächlich entstanden sind und unmittelbar für die zweckmässige Erfüllung der beitragsberechtigten Aufgabe erforderlich sind. Dazu gehören die Kosten für die Projektierung, den Landerwerb und die Ausführung sowie die Vermarkungskosten.
+<sup>1</sup> Für Abgeltungen sind nur Kosten anrechenbar, die tatsächlich entstanden sind und unmittelbar für die zweckmässige Erfüllung der beitragsberechtigten Aufgabe erforderlich sind.
 
-<sup>2</sup> Nicht anrechenbar sind insbesondere Gebühren und Steuern sowie Kosten, die auf Dritte, die massgebliche Nutzniesser oder Schadenverursacher sind, überwälzt werden können.
+<sup>2</sup>
+
+Für Abgeltungen nach den Artikeln 39 Absätze 1 und 2 und 40 Absatz 1 Buchstabe c sind anrechenbar die Kosten für:
+
+- a. die Grundlagenerarbeitung und die Massnahmenplanung;
+- b. die Ausführung und Umsetzung;
+- c. den Landerwerb, die Dienstbarkeiten sowie für die formelle und materielle Enteignung;
+- d. die Vermarkung.
+
+<sup>3</sup>
+
+Nicht anrechenbar an Abgeltungen nach Artikel 39 Absätze 1 und 2 sind insbesondere:
+
+- a. anfallende Gebühren;
+- b. Kosten, die auf Schadenverursacher überwälzt werden können;
+- c. Kosten für die Schaffung erheblicher Mehrwerte, die unabhängig vom Schutz vor Naturereignissen durch die Massnahmen entstehen;
+- d. Kosten für Massnahmen, die den Nationalstrassen eine Verbesserung des Schutzes vor Naturgefahren bringen und die durch die Kostenbeteiligung des Bundesamtes für Strassen bereits gedeckt sind;
+- e. Kosten für administrative Aufwendungen.
+
+<sup>4</sup>
+
+Nicht anrechenbar an Abgeltungen nach Artikel 40 Absatz 1 Buchstabe c und Absatz 3 sind insbesondere:
+
+- a. anfallende Gebühren;
+- b. Kosten, die auf Dritte, die massgebliche Nutzniesser oder Schadenverursacher sind, überwälzt werden können.
 
 ## 2. Abschnitt: Massnahmen
 
-###### Art. 39[^62] Schutz vor Naturereignissen (Art. 36 WaG)
+###### Art. 39[^64] Schutz vor Naturereignissen
 
 <sup>1</sup>
 
-Abgeltungen an die Massnahmen und die Erstellung von Gefahrengrundlagen werden in der Regel global gewährt. Die Höhe der globalen Abgeltungen wird zwischen dem BAFU und dem betroffenen Kanton ausgehandelt und richtet sich nach:
+Abgeltungen für die Grundlagenbeschaffung und die Massnahmen werden mit Ausnahme von Absatz 2 global gewährt. Die Höhe der globalen Abgeltungen wird zwischen dem BAFU und dem betroffenen Kanton in Programmvereinbarungen festgelegt und richtet sich nach:
 
-- a. dem Gefahren- und Schadenpotenzial;
-- b. dem Umfang und der Qualität der Massnahmen sowie von deren Planung.
+- a. dem Risiko von Naturereignissen;
+- b. dem Umfang, der Wirkung und der Qualität der Massnahmen.
 
 <sup>2</sup>
 
@@ -510,25 +566,33 @@ Abgeltungen können einzeln gewährt werden, wenn die Massnahmen:
 - c. wegen der möglichen Alternativen oder aus anderen Gründen in besonderem Mass eine komplexe oder spezielle fachliche Beurteilung erfordern; oder
 - d. unvorhersehbar waren.
 
-<sup>3</sup>
+<sup>3</sup> Der Beitrag an die anrechenbaren Kosten der Grundlagenbeschaffung beträgt 50 Prozent.
 
-Der Beitrag an die Kosten der Massnahmen nach Absatz 2 beträgt zwischen 35 und 45 Prozent und richtet sich nach:
+<sup>4</sup>
 
-- a. dem Gefahren- und Schadenpotenzial;
-- b. dem Grad der Umsetzung einer umfassenden Risikobetrachtung;
-- c. dem Umfang und der Qualität der Massnahmen sowie von deren Planung.
+Der Beitrag an die Kosten der Massnahmen beträgt zwischen 35 und 45 Prozent und richtet sich nach:
 
-<sup>4</sup> Wird ein Kanton durch ausserordentliche Schutzmassnahmen, namentlich nach Unwetterschäden, erheblich belastet, so kann der Beitrag nach Absatz 3 ausnahmsweise auf höchstens 65 Prozent der Kosten der Massnahmen erhöht werden.
+- a. dem Grad der Umsetzung der Grundlagen;
+- b. dem Umfang, der Wirkung und der Qualität der Massnahmen.
 
 <sup>5</sup>
 
-Keine Abgeltungen werden gewährt an:
+Der Beitrag nach Absatz 4 kann ausnahmsweise um bis zu 20 Prozent erhöht werden, sofern ein Kanton durch ausserordentliche Schutzmassnahmen gegen Naturereignisse, die namentlich nach Unwetterschäden ergriffen werden, erheblich belastet wird. Der Beitrag richtet sich nach:
 
-- a.[^63]
-  Massnahmen zum Schutz von Bauten und Anlagen, die zum Zeitpunkt der Errichtung:
-  - 1. in bereits ausgeschiedenen Gefahrenzonen oder bekannten Gefahrengebieten erstellt wurden, und
-  - 2. nicht zwingend an diesen Standort gebunden waren;
-- b. Massnahmen zum Schutz touristischer Bauten und Anlagen wie Seilbahnen, Skilifte, Skipisten oder Wanderwege, die sich ausserhalb des Siedlungsgebietes befinden.
+- a. der Notwendigkeit der Massnahmen als Folge einer ausserordentlichen Situation;
+- b. der erheblichen finanziellen Belastung des betroffenen Kantons durch Schutzmassnahmen gegen Naturgefahren;
+- c. der Gesamtsicht der Planung.
+
+<sup>6</sup>
+
+Keine Abgeltungen werden gewährt für:
+
+- a. Massnahmen zum Schutz von Bauten und Anlagen, die zum Zeitpunkt der Errichtung in bereits ausgeschiedenen Gefahrenzonen oder bekannten Gefahrengebieten erstellt wurden, und nicht zwingend an diesen Standort gebunden waren;
+- b. Massnahmen zum Schutz touristischer Bauten und Anlagen wie Seilbahnen, Skilifte, Skipisten oder Wanderwege, die sich ausserhalb des Siedlungsgebietes befinden;
+- c. die Umsetzung der Grundlagen und Massnahmen in der Richt- und Nutzungsplanung sowie in den übrigen raumwirksamen Tätigkeiten;
+- d. den Betrieb von technischen Vorkehrungen für Notfalleinsätze sowie die durch den Grundauftrag abgedeckten Aufwendungen der Führungs- und Einsatzkräfte;
+- e. den Betrieb von technischen Massnahmen;
+- f. die Erarbeitung von kantonalen Arbeitshilfen, Richt- und Leitlinien.
 
 ###### Art. 40 Schutzwald (Art. 37 WaG)
 
@@ -543,9 +607,9 @@ Die Höhe der globalen Abgeltungen an Massnahmen, die für die Erfüllung der Fu
 
 <sup>2</sup> Sie wird zwischen dem BAFU und dem betroffenen Kanton ausgehandelt.
 
-<sup>3</sup> Der durch Verfügung gewährte Beitrag an die Kosten von Projekten, die durch ausserordentliche Naturereignisse ausgelöst werden, beträgt höchstens 40 Prozent der Kosten und richtet sich nach Absatz 1 Buchstaben a, c und d.[^64]
+<sup>3</sup> Der durch Verfügung gewährte Beitrag an die Kosten von Projekten, die durch ausserordentliche Naturereignisse ausgelöst werden, beträgt höchstens 40 Prozent der Kosten und richtet sich nach Absatz 1 Buchstaben a, c und d.[^65]
 
-###### Art. 40a[^65] Massnahmen gegen Waldschäden ausserhalb des Schutzwaldes (Art. 37a WaG)
+###### Art. 40a[^66] Massnahmen gegen Waldschäden ausserhalb des Schutzwaldes (Art. 37a WaG)
 
 <sup>1</sup>
 
@@ -559,7 +623,7 @@ Die Höhe der globalen Abgeltungen an Massnahmen zur Verhütung und Behebung von
 
 <sup>3</sup> Abgeltungen können einzeln gewährt werden, wenn die Massnahmen unvorhersehbar waren und besonders aufwendig sind. Der Beitrag beträgt höchstens 40 Prozent der Kosten und richtet sich nach Absatz 1 Buchstaben a und c.
 
-###### Art. 40b[^66] Abfindung für Kosten (Art. 37b WaG)
+###### Art. 40b[^67] Abfindung für Kosten (Art. 37b WaG)
 
 <sup>1</sup> Eine Abfindung kann in Härtefällen ausgerichtet werden, wenn Einzelne besonders schwer betroffen sind und ihnen daher nicht zugemutet werden kann, den Schaden selbst zu tragen.
 
@@ -569,17 +633,17 @@ Die Höhe der globalen Abgeltungen an Massnahmen zur Verhütung und Behebung von
 
 <sup>4</sup> Der Bund vergütet den Kantonen im Rahmen der globalen Abgeltungen nach Artikel 40*a* zwischen 35 und 50 Prozent der durch die Abfindungen verursachten Auslagen.
 
-###### Art. 41 Biologische Vielfalt des Waldes (Art. 38 Abs. 1 WaG)[^67]
+###### Art. 41 Biologische Vielfalt des Waldes (Art. 38 Abs. 1 WaG)[^68]
 
 <sup>1</sup>
 
 Die Höhe der globalen Finanzhilfen an Massnahmen, die zur Erhaltung und Verbesserung der biologischen Vielfalt des Waldes beitragen, richtet sich nach:
 
 - a. der Anzahl Hektaren der auszuscheidenden und zu pflegenden Waldreservate;
-- b.[^68] …
+- b.[^69] …
 - c. der Anzahl Hektaren der zu pflegenden Lebensräume, insbesondere der Waldränder, die der Vernetzung dienen;
 - d. dem Umfang und der Qualität der Massnahmen zur Förderung von Tier- und Pflanzenarten, die für die biologische Vielfalt prioritär zu erhalten sind;
-- e.[^69] der Anzahl Hektaren der ausserhalb von Waldreservaten auszuscheidenden Fläche mit hohen Anteilen an Alt- und Totholz oder mit genügend Bäumen, die für die biologische Vielfalt des Waldes besonders wertvolle Eigenschaften aufweisen (Biotopbäume);
+- e.[^70] der Anzahl Hektaren der ausserhalb von Waldreservaten auszuscheidenden Fläche mit hohen Anteilen an Alt- und Totholz oder mit genügend Bäumen, die für die biologische Vielfalt des Waldes besonders wertvolle Eigenschaften aufweisen (Biotopbäume);
 - f. der Anzahl Hektaren der zu pflegenden Kulturformen der Waldbewirtschaftung wie Wytweiden, Mittel- und Niederwälder sowie Selven;
 - g. der Qualität der Leistungserbringung.
 
@@ -587,26 +651,26 @@ Die Höhe der globalen Finanzhilfen an Massnahmen, die zur Erhaltung und Verbess
 
 <sup>3</sup> Die Finanzhilfen dürfen nur gewährt werden, wenn der Schutz der ökologischen Flächen nach Absatz 1 Buchstaben a und c–f vertraglich oder auf andere geeignete Weise gesichert ist.
 
-<sup>4</sup> …[^70]
+<sup>4</sup> …[^71]
 
-###### Art. 42[^71]
+###### Art. 42[^72]
 
-###### Art. 43 Waldbewirtschaftung[^72] (Art. 38a WaG)
+###### Art. 43 Waldbewirtschaftung[^73] (Art. 38a WaG)
 
 <sup>1</sup>
 
 Die Höhe der globalen Finanzhilfen an Massnahmen, welche die Wirtschaftlichkeit der Waldbewirtschaftung verbessern, richtet sich:
 
-- a.[^73] für Planungsgrundlagen der Kantone: nach der Grösse der kantonalen Waldfläche sowie der Waldfläche, die in die Planung oder in eine Wirkungsanalyse einbezogen wird;
-- b.[^74] für die Verbesserung der Bewirtschaftungsbedingungen der Betriebe der Waldwirtschaft: nach dem Umfang und der Qualität der vom Kanton geplanten und umgesetzten Optimierungsmassnahmen;
+- a.[^74] für Planungsgrundlagen der Kantone: nach der Grösse der kantonalen Waldfläche sowie der Waldfläche, die in die Planung oder in eine Wirkungsanalyse einbezogen wird;
+- b.[^75] für die Verbesserung der Bewirtschaftungsbedingungen der Betriebe der Waldwirtschaft: nach dem Umfang und der Qualität der vom Kanton geplanten und umgesetzten Optimierungsmassnahmen;
 - c. für die Lagerung von Holz bei aussergewöhnlichem Holzanfall: nach der Holzmenge, die der Markt vorübergehend nicht aufnehmen kann;
 - d. nach der Qualität der Leistungserbringung;
-- e.[^75] für die Förderung der Ausbildung von Waldarbeiterinnen und Waldarbeitern: nach der Anzahl besuchter Kurstage bei einem vom Bund anerkannten Kursanbieter;
-- f.[^76] für die praktische Ausbildung von Waldfachleuten der Hochschulstufe: nach der Anzahl absolvierter Ausbildungstage;
-- g.[^77] für die Jungwaldpflege: nach der Anzahl Hektaren des zu pflegenden Jungwaldes;
-- h.[^78] für die gezielte Anpassung von Waldbeständen an sich verändernde Klimabedingungen: nach der Anzahl Hektaren, auf denen Massnahmen ergriffen werden;
-- i.[^79] für die Gewinnung von forstlichem Vermehrungsgut: nach der Infrastruktur und Ausrüstung von Klenganstalten sowie der Anzahl der für die genetische Vielfalt wichtigen Baumarten in den Samenernteplantagen;
-- j.[^80] für die Anpassung oder die Wiederinstandstellung von Erschliessungsanlagen: nach der Anzahl Hektaren des erschlossenen Waldes.
+- e.[^76] für die Förderung der Ausbildung von Waldarbeiterinnen und Waldarbeitern: nach der Anzahl besuchter Kurstage bei einem vom Bund anerkannten Kursanbieter;
+- f.[^77] für die praktische Ausbildung von Waldfachleuten der Hochschulstufe: nach der Anzahl absolvierter Ausbildungstage;
+- g.[^78] für die Jungwaldpflege: nach der Anzahl Hektaren des zu pflegenden Jungwaldes;
+- h.[^79] für die gezielte Anpassung von Waldbeständen an sich verändernde Klimabedingungen: nach der Anzahl Hektaren, auf denen Massnahmen ergriffen werden;
+- i.[^80] für die Gewinnung von forstlichem Vermehrungsgut: nach der Infrastruktur und Ausrüstung von Klenganstalten sowie der Anzahl der für die genetische Vielfalt wichtigen Baumarten in den Samenernteplantagen;
+- j.[^81] für die Anpassung oder die Wiederinstandstellung von Erschliessungsanlagen: nach der Anzahl Hektaren des erschlossenen Waldes.
 
 <sup>2</sup> Sie wird zwischen dem BAFU und dem betroffenen Kanton ausgehandelt.
 
@@ -618,19 +682,19 @@ Globale Finanzhilfen für die Verbesserung der Bewirtschaftungsbedingungen der B
 - b. eine wirtschaftlich bedeutende Holzmenge gemeinsam genutzt bzw. vermittelt wird; und
 - c. eine kaufmännische Buchführung erfolgt.
 
-<sup>4</sup> Globale Finanzhilfen für die Jungwaldpflege sowie die gezielte Anpassung von Waldbeständen an sich verändernde Klimabedingungen werden nur gewährt, wenn die Massnahmen dem naturnahen Waldbau Rechnung tragen.[^81]
+<sup>4</sup> Globale Finanzhilfen für die Jungwaldpflege sowie die gezielte Anpassung von Waldbeständen an sich verändernde Klimabedingungen werden nur gewährt, wenn die Massnahmen dem naturnahen Waldbau Rechnung tragen.[^82]
 
-<sup>5</sup> Globale Finanzhilfen für die Gewinnung von forstlichem Vermehrungsgut werden nur gewährt, wenn ein vom Kanton genehmigtes Bauprojekt oder Betriebskonzept mit Kostenvoranschlag und Finanzierungsausweis vorliegt.[^82]
+<sup>5</sup> Globale Finanzhilfen für die Gewinnung von forstlichem Vermehrungsgut werden nur gewährt, wenn ein vom Kanton genehmigtes Bauprojekt oder Betriebskonzept mit Kostenvoranschlag und Finanzierungsausweis vorliegt.[^83]
 
 ###### Art. 44 Förderung der Ausbildung (Art. 39 WaG)
 
-<sup>1</sup> …[^83]
+<sup>1</sup> …[^84]
 
 <sup>2</sup> Als Ausgleich für die berufsspezifischen Kosten der ortsgebundenen praktischen Ausbildung des Forstpersonals gewährt der Bund Finanzhilfen im Einzelfall in Form einer Pauschale von 10 Prozent der Ausbildungskosten der Försterschulen und der Kurse.
 
 <sup>3</sup> An die Schaffung von Lehrmitteln für das Forstpersonal gewährt der Bund Finanzhilfen im Einzelfall bis zu 50 Prozent der anerkannten Kosten.
 
-<sup>4</sup> …[^84]
+<sup>4</sup> …[^85]
 
 ###### Art. 45 Forschung und Entwicklung (Art. 31 WaG)
 
@@ -699,7 +763,7 @@ Das BAFU hält die Tranchenzahlungen während der Programmdauer ganz oder teilwe
 
 <sup>3</sup> Werden Anlagen oder Einrichtungen, an die Finanzhilfen oder Abgeltungen geleistet wurden, ihrem Zweck entfremdet, so kann das BAFU vom Kanton verlangen, dass er innerhalb einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
 
-<sup>4</sup> Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unterlassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 1990[^85] (SuG).
+<sup>4</sup> Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unterlassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 1990[^86] (SuG).
 
 ## 4. Abschnitt: Verfahren bei der Gewährung von Abgeltungen oder Finanzhilfen <br>im Einzelfall
 
@@ -721,7 +785,7 @@ Das BAFU hält die Tranchenzahlungen während der Programmdauer ganz oder teilwe
 
 <sup>1</sup> Erfüllt der Empfänger von zugesicherten Abgeltungen oder Finanzhilfen die Massnahmen trotz Mahnung nicht oder mangelhaft, so werden die Abgeltungen oder Finanzhilfen nicht ausbezahlt oder gekürzt.
 
-<sup>2</sup> Sind Abgeltungen oder Finanzhilfen ausbezahlt worden und erfüllt der Empfänger trotz Mahnung die Massnahmen nicht oder mangelhaft, so richtet sich die Rückforderung nach Artikel 28 SuG[^86].
+<sup>2</sup> Sind Abgeltungen oder Finanzhilfen ausbezahlt worden und erfüllt der Empfänger trotz Mahnung die Massnahmen nicht oder mangelhaft, so richtet sich die Rückforderung nach Artikel 28 SuG[^87].
 
 <sup>3</sup> Werden Anlagen oder Einrichtungen, an die Abgeltungen oder Finanzhilfen geleistet wurden, ihrem Zweck entfremdet, so kann das BAFU vom Kanton verlangen, dass er innerhalb einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
 
@@ -750,11 +814,11 @@ Investitionskredite werden gewährt, wenn:
 
 <sup>3</sup> Die Gesuchstellerin oder der Gesuchsteller hat die eigenen finanziellen Möglichkeiten auszuschöpfen und von Dritten erhältliche Beiträge geltend zu machen.
 
-<sup>4</sup> Investitionskredite dürfen nicht mit Krediten nach dem Bundesgesetz vom 23. März 1962[^87] über Investitionskredite und Betriebshilfen in der Landwirtschaft oder nach dem Bundesgesetz vom 28. Juni 1974[^88] über Investitionshilfe für Berggebiete kumuliert werden.
+<sup>4</sup> Investitionskredite dürfen nicht mit Krediten nach dem Bundesgesetz vom 23. März 1962[^88] über Investitionskredite und Betriebshilfen in der Landwirtschaft oder nach dem Bundesgesetz vom 28. Juni 1974[^89] über Investitionshilfe für Berggebiete kumuliert werden.
 
 <sup>5</sup> Für ihre eigenen Investitionen erhalten die Kantone keine Kredite.
 
-<sup>6</sup> …[^89]
+<sup>6</sup> …[^90]
 
 ###### Art. 61 Bundeskredite
 
@@ -762,7 +826,7 @@ Investitionskredite werden gewährt, wenn:
 
 <sup>2</sup> Der Kanton meldet dem BAFU jährlich seinen voraussichtlichen Darlehensbedarf für das kommende Jahr.
 
-<sup>3</sup> Die Aufteilung der verfügbaren Mittel richtet sich nach dem Bedarf.[^90]
+<sup>3</sup> Die Aufteilung der verfügbaren Mittel richtet sich nach dem Bedarf.[^91]
 
 ###### Art. 62 Gesuche (Art. 40 Abs. 3 WaG)
 
@@ -785,7 +849,7 @@ Dem Gesuch sind beizulegen:
 Investitionskredite werden gewährt:
 
 - a. als Baukredite bis zu 80 Prozent der Baukosten;
-- b.[^91] zur Finanzierung der Restkosten von Massnahmen gemäss den Artikeln 39, 40 und 43;
+- b.[^92] zur Finanzierung der Restkosten von Massnahmen gemäss den Artikeln 39, 40 und 43;
 - c. zur Anschaffung forstlicher Fahrzeuge, Maschinen und Geräte bis zu 80 Prozent der Kosten;
 - d. zur Erstellung forstbetrieblicher Anlagen bis zu 80 Prozent der Kosten.
 
@@ -808,7 +872,7 @@ Die Rückzahlung beginnt:
 
 <sup>4</sup> Die Kreditnehmerin oder der Kreditnehmer kann den Kredit ohne Kündigung jederzeit ganz oder teilweise zurückzahlen.
 
-<sup>5</sup> …[^92]
+<sup>5</sup> …[^93]
 
 <sup>6</sup> Zur Rückzahlung fällige Kredite oder Rückzahlungsraten, die ausstehen, sind zu 5 Prozent zu verzinsen.
 
@@ -820,17 +884,17 @@ Die Rückzahlung beginnt:
 
 <sup>1</sup> Das UVEK wird zur selbständigen Erledigung der Geschäfte aus dem Vollzug des WaG ermächtigt.
 
-<sup>2</sup> Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des BAFU und der Kantone gilt Artikel 49 Absatz 2 WaG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten.[^93]
+<sup>2</sup> Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des BAFU und der Kantone gilt Artikel 49 Absatz 2 WaG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten.[^94]
 
 ###### Art. 66 Vollzug durch die Kantone (Art. 50 WaG)
 
 <sup>1</sup> Die Kantone erlassen die Ausführungsbestimmungen zum WaG und zu dieser Verordnung innert fünf Jahren nach Inkrafttreten des Gesetzes.
 
-<sup>2</sup> Sie teilen dem BAFU Verfügungen und Entscheide über Rodungen mit.[^94]
+<sup>2</sup> Sie teilen dem BAFU Verfügungen und Entscheide über Rodungen mit.[^95]
 
-###### Art. 66a[^95] Geoinformation
+###### Art. 66a[^96] Geoinformation
 
-Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^96] als Fachstelle des Bundes bezeichnet ist.
+Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^97] als Fachstelle des Bundes bezeichnet ist.
 
 ## 2. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 
@@ -838,16 +902,16 @@ Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasi
 
 Es werden aufgehoben:
 
-- a. die Verordnung vom 1. Oktober 1965[^97] betreffend die eidgenössische Oberaufsicht über die Forstpolizei;
-- b. die Verordnung vom 23. Mai 1973[^98] über die Wählbarkeit höherer Forstbeamter;
-- c. die Verordnung vom 28. November 1988[^99] über ausserordentliche Massnahmen zur Walderhaltung;
-- d. die Artikel 2–5 der Verordnung vom 16. Oktober 1956[^100] über den forstlichen Pflanzenschutz;
-- e. den Bundesratsbeschluss vom 16. Oktober 1956[^101] betreffend Herkunft und Verwendung von forstlichem Saatgut und Forstpflanzen;
-- f. die Verordnung vom 22. Juni 1970[^102] über Investitionskredite für die Forstwirtschaft im Berggebiet.
+- a. die Verordnung vom 1. Oktober 1965[^98] betreffend die eidgenössische Oberaufsicht über die Forstpolizei;
+- b. die Verordnung vom 23. Mai 1973[^99] über die Wählbarkeit höherer Forstbeamter;
+- c. die Verordnung vom 28. November 1988[^100] über ausserordentliche Massnahmen zur Walderhaltung;
+- d. die Artikel 2–5 der Verordnung vom 16. Oktober 1956[^101] über den forstlichen Pflanzenschutz;
+- e. den Bundesratsbeschluss vom 16. Oktober 1956[^102] betreffend Herkunft und Verwendung von forstlichem Saatgut und Forstpflanzen;
+- f. die Verordnung vom 22. Juni 1970[^103] über Investitionskredite für die Forstwirtschaft im Berggebiet.
 
 ###### Art. 68 Änderung bisherigen Rechts
 
-…[^103]
+…[^104]
 
 ## 3. Abschnitt: Inkrafttreten
 
@@ -857,15 +921,19 @@ Es werden aufgehoben:
 
 <sup>2</sup> Die Artikel 60–64 und 67 Buchstabe f treten am 1. Januar 1994 in Kraft.
 
-# Übergangsbestimmung der Änderung vom 2. Februar 2000[^104]
+###### Art. 70[^105] Übergangsbestimmung
+
+Die Kantone reichen dem BAFU die Risikoübersichten und die Gesamtplanungen gemäss Artikel 16 Absatz 2 Buchstaben e und f bis zum 1. Dezember 2031 erstmals ein.
+
+# Übergangsbestimmung der Änderung vom 2. Februar 2000[^106]
 
 Rodungsgesuche für Werke in kantonaler Zuständigkeit, die am 1. Januar 2000 hängig sind, werden nach altem Recht beurteilt.
 
-# Übergangsbestimmung zur Änderung vom 17. August 2016[^105]
+# Übergangsbestimmung zur Änderung vom 17. August 2016[^107]
 
-<sup>1</sup> Anstelle der Kriterien nach Artikel 40*a* Absatz 1 kann sich die Höhe der Abgeltungen an Massnahmen gegen Waldschäden ausserhalb des Schutzwaldes, die vor dem 31. Dezember 2028 durchgeführt werden, nach dem Umfang und der Qualität der Massnahmen richten.[^106]
+<sup>1</sup> Anstelle der Kriterien nach Artikel 40*a* Absatz 1 kann sich die Höhe der Abgeltungen an Massnahmen gegen Waldschäden ausserhalb des Schutzwaldes, die vor dem 31. Dezember 2028 durchgeführt werden, nach dem Umfang und der Qualität der Massnahmen richten.[^108]
 
-<sup>2</sup> Anstelle der Kriterien nach Artikel 43 Absatz 1 Buchstabe j kann sich die Höhe der Finanzhilfen für Erschliessungsanlagen, die vor dem 31. Dezember 2024 angepasst oder wiederinstandgestellt werden, nach dem Umfang und der Qualität der Massnahmen richten.[^107]
+<sup>2</sup> Anstelle der Kriterien nach Artikel 43 Absatz 1 Buchstabe j kann sich die Höhe der Finanzhilfen für Erschliessungsanlagen, die vor dem 31. Dezember 2024 angepasst oder wiederinstandgestellt werden, nach dem Umfang und der Qualität der Massnahmen richten.[^109]
 
 Anhang
 
@@ -899,80 +967,82 @@ Anhang
 [^28]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 294).
 [^29]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1983).
 [^30]: SR 700
-[^31]: Fassung gemäss Ziff. I 5 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
-[^32]: Eingefügt durch Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzaus-gleichs und der Aufgabenteilung zwischen Bund und Kantonen (AS 2007 5823). Fassung gemäss Anhang 2 Ziff. 13 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^33]: Eingefügt durch Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzaus-gleichs und der Aufgabenteilung zwischen Bund und Kantonen (AS 2007 5823). Fassung gemäss Anhang 2 Ziff. 13 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^34]: Eingefügt durch Ziff. I 5 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
-[^35]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^36]: SR 814.911
-[^37]: Eingefügt durch Art. 51 Ziff. 3 der Pflanzenschutzverordnung vom 28. Febr. 2001 (AS 2001 1191). Fassung gemäss Anhang 5 Ziff. 16 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377).
-[^38]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^39]: Ausdruck gemäss Ziff. I 5 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427). Die Anpassung wurde im ganzen Erlass berücksichtigt.
-[^40]: Fassung gemäss Ziff. II 21 der V vom 18. Mai 2005 über die Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-[^41]: SR 814.81
-[^42]: Aufgehoben durch Ziff. II 21 der V vom 18. Mai 2005 über die Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, mit Wirkung seit 1. Aug. 2005 (AS 2005 2695).
-[^43]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^44]: SR 916.20
-[^45]: Fassung gemäss Anhang 8 Ziff. 7 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
-[^46]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^47]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^31]: Fassung gemäss Anhang Ziff. 4 der Wasserbauverordnung vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 450).
+[^32]: Fassung gemäss Anhang Ziff. 4 der Wasserbauverordnung vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 450).
+[^33]: Fassung gemäss Anhang Ziff. 4 der Wasserbauverordnung vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 450).
+[^34]: Eingefügt durch Anhang Ziff. 4 der Wasserbauverordnung vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 450).
+[^35]: Eingefügt durch Anhang Ziff. 4 der Wasserbauverordnung vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 450).
+[^36]: Eingefügt durch Ziff. I 5 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
+[^37]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^38]: SR 814.911
+[^39]: Eingefügt durch Art. 51 Ziff. 3 der Pflanzenschutzverordnung vom 28. Febr. 2001 (AS 2001 1191). Fassung gemäss Anhang 5 Ziff. 16 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377).
+[^40]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^41]: Ausdruck gemäss Ziff. I 5 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427). Die Anpassung wurde im ganzen Erlass berücksichtigt.
+[^42]: Fassung gemäss Ziff. II 21 der V vom 18. Mai 2005 über die Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+[^43]: SR 814.81
+[^44]: Aufgehoben durch Ziff. II 21 der V vom 18. Mai 2005 über die Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, mit Wirkung seit 1. Aug. 2005 (AS 2005 2695).
+[^45]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^46]: SR 916.20
+[^47]: Fassung gemäss Anhang 8 Ziff. 7 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
 [^48]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^49]: Fassung gemäss Anhang 2 Ziff. 13 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^50]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2018 (AS 2016 3215).
-[^51]: Fassung gemäss Anhang Ziff. II 2 der Berufsbildungsverordnung vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5047).
-[^52]: SR 412.10
-[^53]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^54]: Aufgehoben durch Ziff. I 7.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
-[^55]: Aufgehoben durch Ziff. I der V vom 17. Aug. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2016 3215).
-[^56]: Eingefügt durch Anhang 2 Ziff. 13 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^57]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^58]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^59]: Fassung gemäss Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^60]: Fassung gemäss Ziff. I 5 V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
-[^61]: Eingefügt durch Ziff. I 5 V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
-[^62]: Fassung gemäss Ziff. I 3 der V vom 2. Febr. 2011 (Weiterentwicklung der Programmvereinbarungen im Umweltbereich), in Kraft seit 1. März 2011 (AS 2011 649).
-[^63]: Fassung gemäss Ziff. I 5 V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
-[^64]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^65]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^66]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^67]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^68]: Aufgehoben durch Ziff. I der V vom 17. Aug. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3215).
-[^69]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^70]: Aufgehoben durch Ziff. I der V vom 17. Aug. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3215).
+[^49]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^50]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^51]: Fassung gemäss Anhang 2 Ziff. 13 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^52]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2018 (AS 2016 3215).
+[^53]: Fassung gemäss Anhang Ziff. II 2 der Berufsbildungsverordnung vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5047).
+[^54]: SR 412.10
+[^55]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^56]: Aufgehoben durch Ziff. I 7.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
+[^57]: Aufgehoben durch Ziff. I der V vom 17. Aug. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2016 3215).
+[^58]: Eingefügt durch Anhang 2 Ziff. 13 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^59]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^60]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^61]: Fassung gemäss Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^62]: Fassung gemäss Ziff. I 5 V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
+[^63]: Eingefügt durch Ziff. I 5 V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019 (AS 2015 427). Fassung gemäss Anhang Ziff. 4 der Wasserbauverordnung vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 450).
+[^64]: Fassung gemäss Anhang Ziff. 4 der Wasserbauverordnung vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 450).
+[^65]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^66]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^67]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^68]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^69]: Aufgehoben durch Ziff. I der V vom 17. Aug. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3215).
+[^70]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
 [^71]: Aufgehoben durch Ziff. I der V vom 17. Aug. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3215).
-[^72]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^72]: Aufgehoben durch Ziff. I der V vom 17. Aug. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3215).
 [^73]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^74]: Fassung gemäss Ziff. I 5 V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
-[^75]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^74]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^75]: Fassung gemäss Ziff. I 5 V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
 [^76]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
 [^77]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
 [^78]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
 [^79]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^80]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^81]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^80]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
+[^81]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 [^82]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
-[^83]: Aufgehoben durch Ziff. I der V vom 17. Aug. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3215).
+[^83]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3215).
 [^84]: Aufgehoben durch Ziff. I der V vom 17. Aug. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3215).
-[^85]: SR 616.1
+[^85]: Aufgehoben durch Ziff. I der V vom 17. Aug. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3215).
 [^86]: SR 616.1
-[^87]: [AS 1962 1273; 1972 2699; 1977 2249 Ziff. I, 961, 1991 362 Ziff. II 52, 857 Anhang Ziff. 27; 1992 288 Anhang Ziff. 47, 2104. AS 1998 3033 Anhang Bst. f]
-[^88]: [AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288 Anhang Ziff. 43. AS 1997 2995 Art. 25]. Siehe heute: das BG vom 6. Okt. 2006 über Regionalpolitik (SR 901.0).
-[^89]: Aufgehoben durch Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^90]: Fassung gemäss Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^87]: SR 616.1
+[^88]: [AS 1962 1273; 1972 2699; 1977 2249 Ziff. I, 961, 1991 362 Ziff. II 52, 857 Anhang Ziff. 27; 1992 288 Anhang Ziff. 47, 2104. AS 1998 3033 Anhang Bst. f]
+[^89]: [AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288 Anhang Ziff. 43. AS 1997 2995 Art. 25]. Siehe heute: das BG vom 6. Okt. 2006 über Regionalpolitik (SR 901.0).
+[^90]: Aufgehoben durch Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
 [^91]: Fassung gemäss Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^92]: Aufgehoben durch Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^93]: Eingefügt durch Ziff. II 17 der V vom 2. Febr. 2000 zum BG über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^92]: Fassung gemäss Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^93]: Aufgehoben durch Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
 [^94]: Eingefügt durch Ziff. II 17 der V vom 2. Febr. 2000 zum BG über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^95]: Eingefügt durch Anhang 2 Ziff. 13 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^96]: SR 510.620
-[^97]: [AS 1965 861; 1971 1192; 1977 2273 Ziff. I 18.1; 1985 670Ziff. I 3, 685 Ziff. I 6, 2022]
-[^98]: [AS 1973 964; 1987 608Art. 16 Abs. 1 Bst. e]
-[^99]: [AS 1988 2057; 1990 874]
-[^100]: [AS 1956 1220; 1959 1626; 1977 2325 Ziff. I 19; 1986 1254 Art. 70 Ziff. 3; 1987 2529; 1989 1124 Art. 2 Ziff. 2; 1992 1749 Ziff. II 4. AS 1993 104 Art. 42 Bst. a]
-[^101]: [AS 1956 1227; 1959 1628; 1975 402 Ziff. I 15; 1987 2531]
-[^102]: [AS 1970 765; 1978 1819]
-[^103]: Die Änd. können unter AS 1992 2538 konsultiert werden.
-[^104]: AS 2000 703
-[^105]: AS 2016 3215
-[^106]: Fassung gemäss Ziff. I 2 der V vom 31. Mai 2024 über Anpassungen des Verordnungsrechts an die Weiterentwicklung der Programmvereinbarungen im Umweltbereich für die Programmperiode 2025–2028, in Kraft seit 1. Jan. 2025 (AS 2024 252).
-[^107]: Fassung gemäss Ziff. I 2 der V vom 17. April 2019 über Anpassungen des Verordnungsrechts an die Weiterentwicklung der Programmvereinbarungen im Umweltbereich für die Programmperiode 2020–2024, in Kraft seit 1. Jan. 2020 (AS 2019 1487).
+[^95]: Eingefügt durch Ziff. II 17 der V vom 2. Febr. 2000 zum BG über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^96]: Eingefügt durch Anhang 2 Ziff. 13 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^97]: SR 510.620
+[^98]: [AS 1965 861; 1971 1192; 1977 2273 Ziff. I 18.1; 1985 670Ziff. I 3, 685 Ziff. I 6, 2022]
+[^99]: [AS 1973 964; 1987 608Art. 16 Abs. 1 Bst. e]
+[^100]: [AS 1988 2057; 1990 874]
+[^101]: [AS 1956 1220; 1959 1626; 1977 2325 Ziff. I 19; 1986 1254 Art. 70 Ziff. 3; 1987 2529; 1989 1124 Art. 2 Ziff. 2; 1992 1749 Ziff. II 4. AS 1993 104 Art. 42 Bst. a]
+[^102]: [AS 1956 1227; 1959 1628; 1975 402 Ziff. I 15; 1987 2531]
+[^103]: [AS 1970 765; 1978 1819]
+[^104]: Die Änd. können unter AS 1992 2538 konsultiert werden.
+[^105]: Eingefügt durch Anhang Ziff. 4 der Wasserbauverordnung vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 450).
+[^106]: AS 2000 703
+[^107]: AS 2016 3215
+[^108]: Fassung gemäss Ziff. I 2 der V vom 31. Mai 2024 über Anpassungen des Verordnungsrechts an die Weiterentwicklung der Programmvereinbarungen im Umweltbereich für die Programmperiode 2025–2028, in Kraft seit 1. Jan. 2025 (AS 2024 252).
+[^109]: Fassung gemäss Ziff. I 2 der V vom 17. April 2019 über Anpassungen des Verordnungsrechts an die Weiterentwicklung der Programmvereinbarungen im Umweltbereich für die Programmperiode 2020–2024, in Kraft seit 1. Jan. 2020 (AS 2019 1487).
