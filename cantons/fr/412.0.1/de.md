@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/7918/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/8213/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Mittelschulunterricht
 
 (MSG)
 
-vom 11.12.2018 (Fassung in Kraft getreten am 01.01.2024)
+vom 11.12.2018 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -142,7 +142,7 @@ beschliesst:
 
 ###### Art. 12 Fachmittelschulausbildung
 
-<sup>1</sup> Die Fachmittelschulausbildung hat zum Ziel, die Schülerinnen und Schüler auf eine höhere berufliche Fachausbildung oder auf ein Studium an einer Fachhochschule oder einer pädagogischen Hochschule vorzubereiten.
+<sup>1</sup> Die Fachmittelschulausbildung hat zum Ziel, die Schülerinnen und Schüler auf eine höhere berufliche Fachausbildung oder auf ein Studium an einer Fachhochschule, an einer pädagogischen Hochschule oder auf den Studiengang für die Primarstufe an der Universität Freiburg vorzubereiten.
 
 <sup>2</sup> Der Bildungsgang führt zur Erlangung des Fachmittelschulausweises und zur Fachmaturität.
 
@@ -747,6 +747,7 @@ beschliesst:
 |---|---|---|---|---|
 | 11.12.2018 | Erlass | Grunderlass | 01.08.2019 | 2018_121 |
 | 15.12.2020 | Art. 34 Abs. 1 | geändert | 01.08.2020 | 2020_191 |
+| 29.06.2023 | Art. 12 Abs. 1 | geändert | 01.08.2025 | 2023_059 |
 | 12.10.2023 | Art. 43 Abs. 3a | eingefügt | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. 43 Abs. 4 | geändert | 01.01.2024 | 2023_087 |
 
@@ -755,6 +756,7 @@ beschliesst:
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.12.2018 | 01.08.2019 | 2018_121 |
+| Art. 12 Abs. 1 | geändert | 29.06.2023 | 01.08.2025 | 2023_059 |
 | Art. 34 Abs. 1 | geändert | 15.12.2020 | 01.08.2020 | 2020_191 |
 | Art. 43 Abs. 3a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 43 Abs. 4 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
