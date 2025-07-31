@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/11/1"
 title: "Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/1/versions/2267/show_as_json"
+version: "2025-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/1/versions/2576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7201"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Gesundheitspflege und die Zahnpflege während der obligator
 
 (Schulgesundheits- und -zahnpflegeverordnung; SGZV)
 
-Vom 26.06.2012 (Stand 01.01.2022)
+Vom 26.06.2012 (Stand 01.08.2025)
 
 Der Regierungsrat,
 
@@ -54,9 +54,10 @@ verordnet:
 <sup>1</sup> Die Kantonsärztin oder der Kantonsarzt
 
 - a. sorgt für die Koordination der Leistungen der Gesundheitspflege;
-- b. ist Ansprechperson gegenüber der Genossenschaft für die Leistungen der Zahnpflege;
+- b. \* …
 - c. berät Schulbehörden sowie Schulärztinnen und Schulärzte in der Gesundheitsförderung, Prävention und Gesundheitserziehung;
 - d. \* …
+- e. \* beauftragt die für die Durchführung der Prophylaxe notwendige Anzahl Zahnpflegeinstruktorinnen und -instruktoren. Sie bzw. er sorgt für eine adäquate Aus- und Weiterbildung der Zahnpflegeinstruktorinnen und -instruktoren.
 
 ###### Art. 6 Schulärztinnen und -ärzte; Schulzahnärztinnen und -ärzte
 
@@ -68,9 +69,9 @@ verordnet:
 
 <sup>4</sup> Die Schulzahnärztinnen oder -ärzte führen den Untersuchungsteil der zahnpflegerischen Leistungen durch.
 
-###### Art. 7 Genossenschaft Schulzahnklinik
+###### Art. 7 Zahnpflegeinstruktorinnen und -instruktoren \*
 
-<sup>1</sup> Die Genossenschaft Schulzahnklinik ist die Ansprechpartnerin des Kantons in Fragen der Zahnpflege und führt die Prophylaxe durch.
+<sup>1</sup> Zahnpflegeinstruktorinnen und -instruktoren führen die Prophylaxe (Art. 10) durch. \*
 
 # 3. Gesundheitspflege
 
@@ -131,7 +132,7 @@ verordnet:
 
 <sup>2</sup> Die Abrechnung der Leistungen gemäss den Artikeln 8, 10 und 11 erfolgt auf Grundlage der Angaben gemäss Artikel 12 Absatz 4 im zweiten Semester des Schuljahres. Hierfür erlässt das Departement eine Tarifliste; sie wird dem Regierungsrat zur Genehmigung unterbreitet. \*
 
-<sup>3</sup> Die Hauptabteilung Gesundheit vergütet die Leistungen bis zum 30. Juli des Schuljahres auf die schweizerische Zahladresse der Schulärztin oder des Schularztes, der Schulzahnärztin oder des Schulzahnarztes bzw. der Genossenschaft. \*
+<sup>3</sup> Die Hauptabteilung Gesundheit vergütet die Leistungen bis zum 30. Juli des Schuljahres auf die schweizerische Zahladresse der Schulärztin oder des Schularztes, der Schulzahnärztin oder des Schulzahnarztes. \*
 
 # 7. Schlussbestimmungen
 
@@ -166,6 +167,11 @@ SBE XII/4 312
 | 21.12.2021 | 01.01.2022 | Art. 4 Abs. 1 | geändert | SBE 2021 43 |
 | 21.12.2021 | 01.01.2022 | Art. 4 Abs. 1a | eingefügt | SBE 2021 43 |
 | 21.12.2021 | 01.01.2022 | Art. 6 Abs. 1a | eingefügt | SBE 2021 43 |
+| 03.07.2025 | 01.08.2025 | Art. 5 Abs. 1, b. | aufgehoben | SBE 2025 23 |
+| 03.07.2025 | 01.08.2025 | Art. 5 Abs. 1, e. | eingefügt | SBE 2025 23 |
+| 03.07.2025 | 01.08.2025 | Art. 7 | Sachüberschrift geänd. | SBE 2025 23 |
+| 03.07.2025 | 01.08.2025 | Art. 7 Abs. 1 | geändert | SBE 2025 23 |
+| 03.07.2025 | 01.08.2025 | Art. 15 Abs. 3 | geändert | SBE 2025 23 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -176,10 +182,14 @@ SBE XII/4 312
 | Art. 2 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 4 Abs. 1 | 21.12.2021 | 01.01.2022 | geändert | SBE 2021 43 |
 | Art. 4 Abs. 1a | 21.12.2021 | 01.01.2022 | eingefügt | SBE 2021 43 |
+| Art. 5 Abs. 1, b. | 03.07.2025 | 01.08.2025 | aufgehoben | SBE 2025 23 |
 | Art. 5 Abs. 1, d. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 5 Abs. 1, e. | 03.07.2025 | 01.08.2025 | eingefügt | SBE 2025 23 |
 | Art. 6 Abs. 1a | 21.12.2021 | 01.01.2022 | eingefügt | SBE 2021 43 |
 | Art. 6 Abs. 2 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
 | Art. 6 Abs. 3 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 7 | 03.07.2025 | 01.08.2025 | Sachüberschrift geänd. | SBE 2025 23 |
+| Art. 7 Abs. 1 | 03.07.2025 | 01.08.2025 | geändert | SBE 2025 23 |
 | Art. 8 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 10 Abs. 1, b. | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 11 Abs. 2 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
@@ -188,3 +198,4 @@ SBE XII/4 312
 | Art. 14 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 15 Abs. 2 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
 | Art. 15 Abs. 3 | 05.05.2015 | 01.08.2015 | eingefügt | SBE 2015 12 |
+| Art. 15 Abs. 3 | 03.07.2025 | 01.08.2025 | geändert | SBE 2025 23 |
