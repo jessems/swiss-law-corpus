@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "700.100"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2023-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/700.100/versions/1742/show_as_json"
+version: "2025-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/700.100/versions/1996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14709"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das öffentliche Baurecht
 
 (Baugesetz)
 
-Vom 01.12.1997 (Stand 01.01.2023)
+Vom 01.12.1997 (Stand 01.08.2025)
 
 Der Grosse Rat des Kantons Schaffhausen,
 
@@ -75,15 +75,15 @@ beschliesst:
 
 <sup>4</sup> Standorte von verkehrsintensiven Einrichtungen sind im Richtplan zu bezeichnen. Als verkehrsintensive Einrichtungen gelten Bauten und Anlagen, bei denen wegen ihrer Grösse oder Bedeutung zu erwarten ist, dass sie erhebliche Auswirkungen auf die Siedlungs-, Verkehrs- oder Versorgungsstrukturen haben oder erhebliche Umweltbelastungen mit sich bringen. \*
 
-###### Art. 5 Zone für Abfallanlagen
+###### Art. 5 Kantonale Zone für Abfallanlagen und kantonale Zone für Anlagen für erneuerbare Energien \*
 
-<sup>1</sup> Der Regierungsrat bestimmt im Rahmen der Abfallplanung die Standorte der erforderlichen Deponien und anderen Entsorgungsanlagen in Übereinstimmung mit dem kantonalen Richtplan. Für die vorgesehenen Abfallanlagen kann das Baudepartement in Zusammenarbeit mit der Anlagenbetreiberin oder dem Anlagenbetreiber Nutzungszonen erlassen. Es sind nur Bauten und Anlagen zulässig, die dem Betrieb der Abfallanlagen dienen.
+<sup>1</sup> Der Regierungsrat bestimmt basierend auf der kantonalen Abfallplanung die Standorte der erforderlichen Deponien und anderen Entsorgungsanlagen in Übereinstimmung mit dem kantonalen Richtplan. Ebenso bestimmt er basierend auf der kantonalen Energiestrategie die Standorte für Energieversorgungsanlagen von kantonalem Interesse und in Übereinstimmung mit dem kantonalen Richtplan. Für diese Anlagen kann das Baudepartement kantonale Nutzungszonen erlassen. Es sind nur Bauten und Anlagen zulässig, die der Produktion, Verteilung oder Speicherung von erneuerbaren Energien oder dem Betrieb der Abfallanlagen dienen. \*
 
-<sup>2</sup> Das Baudepartement erlässt die erforderlichen Nutzungsvorschriften. Diese regeln insbesondere Zweck, Lage, Grösse, Erschliessung und Gestaltung der Bauten und Anlagen. Im Rahmen eines Gesamtkonzeptes enthalten die Nutzungsvorschriften zudem Angaben über den Betrieb der Abfallanlagen, die allfällige Wiederherstellung und Nachnutzung des Geländes sowie weitere, für die Beurteilung der Umweltverträglichkeit erforderliche Informationen.
+<sup>2</sup> Das Baudepartement erlässt die erforderlichen Bau- und Nutzungsvorschriften. Diese regeln insbesondere Zweck, Lage, Grösse, Erschliessung und Gestaltung der Bauten und Anlagen und enthalten Angaben über den Betrieb der Anlagen, die allfällige Wiederherstellung und Nachnutzung des Geländes. Der zugehörige Planungsbericht zeigt das Gesamtkonzept auf und enthält weitere, für die Beurteilung der Umweltverträglichkeit erforderliche Informationen. \*
 
-<sup>3</sup> Das Baudepartement hört die betroffenen Gemeinden vorgängig an und legt die Planentwürfe samt den dazugehörigen Vorschriften öffentlich auf. Das Verfahren richtet sich sinngemäss nach Art. 11. Die Planfestsetzung kann mit der Erteilung einer Baubewilligung verbunden werden, sofern dabei die Vorschriften des Bewilligungsverfahrens eingehalten werden.
+<sup>3</sup> Das Baudepartement hört die betroffenen Gemeinden vorgängig an und legt die Planentwürfe samt den dazugehörigen Bau- und Nutzungsvorschriften öffentlich auf. Soweit erforderlich kann das Baudepartement Landumlegungen anordnen. Das Verfahren für den Erlass einer kantonalen Nutzungszone entspricht sinngemäss jenem für die kommunalen Bau- und Zonenordnungen. Art. 11 folgende sind sinngemäss anwendbar. Die Planfestsetzung wird in der Regel mit der Erteilung einer Baubewilligung verbunden, sofern dabei die Vorschriften des Bewilligungsverfahrens eingehalten werden. \*
 
-<sup>4</sup> Mit der Genehmigung der Zone für Abfallanlagen durch den Regierungsrat sind die kommunalen Bauvorschriften und Planungen für das betreffende Gebiet aufgehoben.
+<sup>4</sup> Mit der Genehmigung der Zone für Abfallanlagen oder einer Zone für erneuerbare Energien durch den Regierungsrat sind die kommunalen Bauvorschriften und Planungen für das betreffende Gebiet aufgehoben. \*
 
 # 3 Vorschriften und Planungen der Gemeinden
 
@@ -1291,6 +1291,11 @@ Abl. 1998, S. 1579
 | 24.01.2022 | 01.01.2023 | Art. 42e<sup>bis</sup> | eingefügt | Abl. 2022, S. 153, S. 1768 |
 | 24.01.2022 | 01.01.2023 | Art. 42e<sup>ter</sup> | eingefügt | Abl. 2022, S. 153, S. 1768 |
 | 24.01.2022 | 01.01.2023 | Art. 42e<sup>quater</sup> | eingefügt | Abl. 2022, S. 153, S. 1768 |
+| 16.12.2024 | 01.08.2025 | Art. 5 | Titel geändert | Abl. 20.12.2024, S. 15, Abl. 27.06.2025, S. 15 |
+| 16.12.2024 | 01.08.2025 | Art. 5 Abs. 1 | geändert | Abl. 20.12.2024, S. 15, Abl. 27.06.2025, S. 15 |
+| 16.12.2024 | 01.08.2025 | Art. 5 Abs. 2 | geändert | Abl. 20.12.2024, S. 15, Abl. 27.06.2025, S. 15 |
+| 16.12.2024 | 01.08.2025 | Art. 5 Abs. 3 | geändert | Abl. 20.12.2024, S. 15, Abl. 27.06.2025, S. 15 |
+| 16.12.2024 | 01.08.2025 | Art. 5 Abs. 4 | geändert | Abl. 20.12.2024, S. 15, Abl. 27.06.2025, S. 15 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1307,6 +1312,11 @@ Abl. 1998, S. 1579
 | Art. 4 Abs. 2 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 4 Abs. 3 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 4 Abs. 4 | 06.06.2011 | 01.11.2011 | eingefügt | Abl. 2011, S. 759, S. 1436 |
+| Art. 5 | 16.12.2024 | 01.08.2025 | Titel geändert | Abl. 20.12.2024, S. 15, Abl. 27.06.2025, S. 15 |
+| Art. 5 Abs. 1 | 16.12.2024 | 01.08.2025 | geändert | Abl. 20.12.2024, S. 15, Abl. 27.06.2025, S. 15 |
+| Art. 5 Abs. 2 | 16.12.2024 | 01.08.2025 | geändert | Abl. 20.12.2024, S. 15, Abl. 27.06.2025, S. 15 |
+| Art. 5 Abs. 3 | 16.12.2024 | 01.08.2025 | geändert | Abl. 20.12.2024, S. 15, Abl. 27.06.2025, S. 15 |
+| Art. 5 Abs. 4 | 16.12.2024 | 01.08.2025 | geändert | Abl. 20.12.2024, S. 15, Abl. 27.06.2025, S. 15 |
 | Art. 7 Abs. 1 | 06.09.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1303, S. 1816 |
 | Art. 7 Abs. 1, 3. | 06.09.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1303, S. 1816 |
 | Art. 7 Abs. 1, 5. | 06.09.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1303, S. 1816 |
