@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV)"
 short: "OEmol-OFEV"
 lang: "fr"
-version: "2025-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250623/fr/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250623-fr-xml.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments de l’Office fédéral de l’environnement
 
 (Ordonnance sur les émoluments de l’OFEV, OEmol-OFEV)[^1]
 
-du 3 juin 2005 (État le 23 juin 2025)
+du 3 juin 2005 (État le 1<sup>er</sup> août 2025)
 
 Le Conseil fédéral suisse,
 
@@ -168,7 +168,7 @@ Annexe
 | 5.Autorisations selon l’ordonnance du 29 février 1988 sur la chasse[^31] | 500 |
 | 6.Autorisation pour l’introduction de poissons et d’écrevisses étrangers au pays ou à la région selon l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche[^32] | 500 |
 | 7.Séances d’information et de formation continue, par personne et par jour | 200 |
-| 8. Travaux administratifs dans le domaine de l’hydrologie (art. 57 de la LF du 24 janv. 1991 sur la protection des eaux[^33], art. 13 de la LF du 21 juin 1991 sur l’aménagement des cours d’eau[^34] et art. 26 de l’O du 2 nov. 1994 sur l’aménagement des cours d’eau[^35]): |  |
+| 8. Travaux administratifs dans le domaine de l’hydrologie (art. 57 de la LF du 24 janv. 1991 sur la protection des eaux[^33], art. 13 de la LF du 21 juin 1991 sur l’aménagement des cours d’eau[^34] et art. 19 de l’O du 25 juin 2025 sur l’aménagement des cours d’eau[^35]): |  |
 | 8.1Fourniture de données directement de stations de mesure |  |
 | 8.1.1Installation d’annonce en cas de crue (unique) |  |
 | – lorsqu’un appareil d’annonce existe déjà | 500 |

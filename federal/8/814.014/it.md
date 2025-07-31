@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM)"
 short: "OE-UFAM"
 lang: "it"
-version: "2025-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250623/it/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250623-it-xml.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti dell’Ufficio federale dell’ambiente
 
 (Ordinanza sugli emolumenti dell’UFAM; OE-UFAM)[^1]
 
-del 3 giugno 2005 (Stato 23 giugno 2025)
+del 3 giugno 2005 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -103,7 +103,7 @@ Allegato
 
 # Aliquote fisse degli emolumenti e quadro tariffario
 
-|  | franchi |
+|  | Franchi |
 |---|---|
 | 1. Pareri in caso di consultazione e approvazioni |  |
 | Per pareri e approvazioni secondo gli atti normativi sotto elencati valgono le aliquote e i quadri tariffari seguenti: |  |
@@ -170,7 +170,7 @@ Allegato
 | 5. Autorizzazioni secondo l’ordinanza del 29 febbraio 1988[^31] sulla caccia | 500 |
 | 6. Autorizzazione per l’introduzione di pesci e gamberi non indigeni secondo l’ordinanza del 24 novembre 1993[^32] relativa alla legge federale sulla pesca | 500 |
 | 7. Sedute di informazione e di perfezionamento, per persona e per giorno | <br>200 |
-| 8. Atti amministrativi nel settore dell’idrologia (art. 57 della LF del 24 gen. 1991[^33] sulla protezione delle acque, art. 13 della LF del 21 giu. 1991[^34] sulla sistemazione dei corsi d’acqua e art. 26 dell’O del 2 nov. 1994[^35] sulla sistemazione dei corsi d’acqua): |  |
+| 8. Prestazioni in ambito idrologico (art. 57 della legge federale del 24 gen. 1991[^33] sulla protezione delle acque, art. 13 della legge federale del 21 giu. 1991[^34] sulla sistemazione dei corsi d’acqua e art. 19 dell’ordinanza del 25 giu. 2025[^35] sulla sistemazione dei corsi d’acqua): |  |
 | 8.1 Invio diretto di dati dalle stazioni di misura |  |
 | 8.1.1 Installazione del sistema di avvertimento di piena (*una tantum*) |  |
 | – se l’apparecchiatura è disponibile | 500 |
