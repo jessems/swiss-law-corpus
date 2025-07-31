@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.31/versions/7295/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.31/versions/8206/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement concernant les examens de maturité gymnasiale
 
 (REMG)
 
-du 17.09.2001 (version entrée en vigueur le 01.02.2022)
+du 17.09.2001 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -108,15 +108,15 @@ Arrête:
 
 <sup>1</sup> La personne candidate aux examens doit s'inscrire auprès de la direction de son collège jusqu'au 15 février de l'année d'examens, au moyen de la formule cantonale.
 
-###### Art. 12 Session ordinaire – Taxe d'inscription
+###### Art. 12 Session ordinaire – Taxe d'examens
 
-<sup>1</sup> La personne candidate verse la taxe d'inscription au secrétariat de son collège avant l'ouverture de la session.
+<sup>1</sup> La personne candidate verse la taxe d'examens au secrétariat de son collège avant l'ouverture de la session.
 
 ###### Art. 13 Session ordinaire – Retrait de l'inscription et restitution de la taxe
 
 <sup>1</sup> La personne candidate peut retirer son inscription par déclaration écrite au président ou à la présidente du jury au plus tard avant le début des épreuves écrites.
 
-<sup>2</sup> La taxe d'inscription est restituée lorsque le désistement a lieu plus de huit jours avant le début des épreuves et, dans les autres cas, si la personne candidate avait un motif valable de se désister passé ce délai.
+<sup>2</sup> …
 
 ###### Art. 14 Epreuves orales anticipées
 
@@ -350,13 +350,13 @@ Arrête:
 
 <sup>1</sup> Le refus du certificat et l'exclusion de la session peuvent faire l'objet d'une réclamation écrite et motivée adressée au président ou à la présidente du jury, dans un délai de cinq jours dès la communication des résultats.
 
-<sup>2</sup> A moins de circonstances spéciales, dont le réclamant ou la réclamante doit être avisé-e, le bureau des examens rend sa nouvelle décision dans un délai de vingt jours, après avoir consulté les examinateurs ou examinatrices et les experts ou expertes concernés.
+<sup>2</sup> A moins de circonstances spéciales, dont le réclamant ou la réclamante doit être avisé‑e, le président ou la présidente du jury rend sa nouvelle décision dans un délai de vingt jours, après avoir consulté les examinateurs ou examinatrices et les experts ou expertes concernés.
 
 <sup>3</sup> …
 
 ###### Art. 42 Voies de droit – Recours
 
-<sup>1</sup> La décision sur réclamation du bureau des examens peut, dans les dix jours dès sa communication, faire l'objet d'un recours à la Direction, laquelle statue sous réserve de recours au Tribunal cantonal.
+<sup>1</sup> La décision sur réclamation du président ou de la présidente du jury peut, dans les dix jours dès sa communication, faire l'objet d'un recours à la Direction, laquelle statue sous réserve de recours au Tribunal cantonal.
 
 ###### Art. 43 Documents officiels
 
@@ -429,6 +429,11 @@ BL/AGS 2001 f 380 / d 384
 | 26.05.2021 | Art. 8 | abrogé | 01.08.2021 | 2021_056 |
 | 26.05.2021 | Art. 9 | abrogé | 01.08.2021 | 2021_056 |
 | 04.03.2022 | Art. 1 al. 3 | modifié | 01.02.2022 | 2022_026 |
+| 23.06.2025 | Art. 12 | titre modifié | 01.08.2025 | 2025_044 |
+| 23.06.2025 | Art. 12 al. 1 | modifié | 01.08.2025 | 2025_044 |
+| 23.06.2025 | Art. 13 al. 2 | abrogé | 01.08.2025 | 2025_044 |
+| 23.06.2025 | Art. 41 al. 2 | modifié | 01.08.2025 | 2025_044 |
+| 23.06.2025 | Art. 42 al. 1 | modifié | 01.08.2025 | 2025_044 |
 
 # Tableau des modifications – Par article
 
@@ -443,6 +448,9 @@ BL/AGS 2001 f 380 / d 384
 | Art. 8 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 9 | modifié | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 9 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 12 | titre modifié | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 12 al. 1 | modifié | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 13 al. 2 | abrogé | 23.06.2025 | 01.08.2025 | 2025_044 |
 | Section 3 | modifié | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 17 | modifié | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 18 | modifié | 20.01.2004 | 01.01.2004 | 2004_014 |
@@ -467,7 +475,9 @@ BL/AGS 2001 f 380 / d 384
 | Art. 41 | modifié | 20.01.2004 | 01.01.2003 | 2004_014 |
 | Art. 41 | modifié | 03.11.2008 | 01.01.2009 | 2008_123 |
 | Art. 41 | modifié | 13.06.2017 | 01.08.2017 | 2017_047 |
+| Art. 41 al. 2 | modifié | 23.06.2025 | 01.08.2025 | 2025_044 |
 | Art. 42 | modifié | 20.01.2004 | 01.01.2003 | 2004_014 |
 | Art. 42 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 42 al. 1 | modifié | 23.06.2025 | 01.08.2025 | 2025_044 |
 | Art. 48 | abrogé | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 48a | introduit | 09.12.2009 | 01.01.2010 | 2009_135 |
