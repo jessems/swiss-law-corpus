@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.112"
 title: "Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)"
 lang: "de"
-version: "2024-03-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.112/versions/2533/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.112/versions/2716/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20847"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)
 
-Vom 30. Mai 2008 (Stand 1. März 2024)
+Vom 30. Mai 2008 (Stand 1. August 2025)
 
 Das Amt für Berufsbildung des Kantons Zug,
 
-gestützt auf § 2 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August 2001[^1],
+gestützt auf § 2 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^1], \*
 
 beschliesst:
 
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### § 9 Prüfungsprotokoll
 
-<sup>1</sup> Die Abnahme von mündlichen und praktischen Prüfungen sowie die Bewertung der Prüfungsarbeiten haben durch mindestens zwei Expertinnen oder Experten zu erfolgen. Mindestens eine Expertin oder ein Experte überwacht dauernd und gewissenhaft die Ausführung der Prüfungsaufgaben. Sie bzw. er hält Beobachtungen in einem aussagekräftigen Prüfungsprotokoll fest. Notenabzüge sind im Einzelnen zu begründen.
+<sup>1</sup> Die Abnahme von mündlichen und praktischen Prüfungen sowie die Bewertung der Prüfungsarbeiten in der Zuständigkeit des Kantons Zug haben durch mindestens zwei Expertinnen oder Experten zu erfolgen. Mindestens eine Expertin oder ein Experte überwacht dauernd und gewissenhaft die Ausführung der Prüfungsaufgaben. Sie bzw. er hält Beobachtungen in einem aussagekräftigen Prüfungsprotokoll fest. Notenabzüge sind im Einzelnen zu begründen. \*
 
 ###### § 10 Zutritt zu den Prüfungen
 
@@ -99,7 +99,7 @@ beschliesst:
 
 ###### § 17 Widerhandlung gegen die Prüfungsordnung
 
-<sup>1</sup> Das Amt entscheidet aufgrund der Expertenmeldung darüber, in welchem Qualifikationsbereich, welcher Position oder Unterposition die Leistungen der Kandidatin bzw. des Kandidaten nicht bewertet werden, wenn diese bzw. dieser unerlaubte Hilfsmittel benützt, fremde Hilfe beansprucht oder in anderer Weise gegen die Prüfungsordnung verstösst. \*
+<sup>1</sup> Das Amt entscheidet aufgrund der Expertenmeldung darüber, in welchem Qualifikationsbereich, welcher Position oder Unterposition die Leistungen der Kandidatin bzw. des Kandidaten nicht bewertet werden, wenn diese bzw. dieser unerlaubte Hilfsmittel benützt, die gesamte Prüfung oder einzelne Prüfungsaufgaben kopiert oder Dritten zur Verfügung stellt, fremde Hilfe beansprucht oder in anderer Weise gegen die Prüfungsordnung verstösst. \*
 
 <sup>2</sup> Die Kandidatin oder der Kandidat, die bzw. der erheblich stört oder die vorgeschriebenen Prüfungszeiten grundlos nicht einhält, kann von der Expertin bzw. vom Experten unter Meldung an die Prüfungsleitung weggewiesen werden. Die Prüfung gilt in diesem Fall als abgelegt und nicht bestanden. \*
 
@@ -149,7 +149,9 @@ beschliesst:
 
 ###### § 23 Allgemeinbildung
 
-<sup>1</sup> Das Amt legt die Grundsätze für die Abschlussprüfung im Fach Allgemeinbildung fest und regelt das Verfahren bei Übertritten aus der Berufsmaturitätsschule in Ergänzung zur Verordnung des SBFI über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^3]. \*
+<sup>1</sup> Das Amt legt die Grundsätze für die Schlussprüfung im Fach Allgemeinbildung fest und regelt das Verfahren bei Übertritten aus der Berufsmaturitätsschule in Ergänzung zur Verordnung des SBFI über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^3]. \*
+
+<sup>2</sup> Die Schlussprüfung im Rahmen des Qualifikationsverfahrens wird schriftlich abgelegt. \*
 
 ###### § 24 Noten für die Bildung in beruflicher Praxis
 
@@ -194,12 +196,18 @@ GS 29, 763
 | 15.02.2024 | 01.03.2024 | § 20 Abs. 1 | geändert | GS 2024/009 |
 | 15.02.2024 | 01.03.2024 | § 20 Abs. 2 | eingefügt | GS 2024/009 |
 | 15.02.2024 | 01.03.2024 | § 23 Abs. 1 | geändert | GS 2024/009 |
+| 10.07.2025 | 01.08.2025 | Ingress | geändert | GS 2025/027 |
+| 10.07.2025 | 01.08.2025 | § 9 Abs. 1 | geändert | GS 2025/027 |
+| 10.07.2025 | 01.08.2025 | § 17 Abs. 1 | geändert | GS 2025/027 |
+| 10.07.2025 | 01.08.2025 | § 23 Abs. 1 | geändert | GS 2025/027 |
+| 10.07.2025 | 01.08.2025 | § 23 Abs. 2 | eingefügt | GS 2025/027 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.05.2008 | 01.06.2008 | Erstfassung | GS 29, 763 |
+| Ingress | 10.07.2025 | 01.08.2025 | geändert | GS 2025/027 |
 | § 1 Abs. 2 | 15.02.2024 | 01.03.2024 | eingefügt | GS 2024/009 |
 | § 2 Abs. 1 | 28.11.2019 | 01.01.2020 | aufgehoben | GS 2019/065 |
 | § 6 Abs. 1 | 28.11.2019 | 01.01.2020 | geändert | GS 2019/065 |
@@ -208,8 +216,10 @@ GS 29, 763
 | § 7 Abs. 2 | 13.12.2021 | 01.01.2022 | geändert | GS 2021/073 |
 | § 7 Abs. 3 | 15.02.2024 | 01.03.2024 | eingefügt | GS 2024/009 |
 | § 8 Abs. 1 | 15.02.2024 | 01.03.2024 | geändert | GS 2024/009 |
+| § 9 Abs. 1 | 10.07.2025 | 01.08.2025 | geändert | GS 2025/027 |
 | § 10 Abs. 1 | 15.02.2024 | 01.03.2024 | geändert | GS 2024/009 |
 | § 17 Abs. 1 | 13.12.2021 | 01.01.2022 | geändert | GS 2021/073 |
+| § 17 Abs. 1 | 10.07.2025 | 01.08.2025 | geändert | GS 2025/027 |
 | § 17 Abs. 2 | 13.12.2021 | 01.01.2022 | geändert | GS 2021/073 |
 | § 17 Abs. 2 | 15.02.2024 | 01.03.2024 | geändert | GS 2024/009 |
 | § 17 Abs. 2a | 13.12.2021 | 01.01.2022 | eingefügt | GS 2021/073 |
@@ -224,6 +234,8 @@ GS 29, 763
 | § 21a | 28.05.2015 | 01.08.2016 | eingefügt | GS 2015/023 |
 | § 21a Abs. 1 | 14.12.2020 | 01.01.2021 | geändert | GS 2020/096 |
 | § 23 Abs. 1 | 15.02.2024 | 01.03.2024 | geändert | GS 2024/009 |
+| § 23 Abs. 1 | 10.07.2025 | 01.08.2025 | geändert | GS 2025/027 |
+| § 23 Abs. 2 | 10.07.2025 | 01.08.2025 | eingefügt | GS 2025/027 |
 | § 25 | 28.11.2019 | 01.01.2020 | aufgehoben | GS 2019/065 |
 | § 26 | 28.11.2019 | 01.01.2020 | aufgehoben | GS 2019/065 |
 
