@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/253626/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254745/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (ODFOP)
-du 06.04.2006 (état au 01.08.2024)
+du 06.04.2006 (état au 01.08.2025)
 
 La Direction de l’instruction publique du canton de Berne,
 vu l’article 141 de l’ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP)1),
@@ -567,8 +567,7 @@ les exceptions. *
 Art. 21a *
 Offre
 1
-Les écoles professionnelles peuvent proposer un cours CGE pendant la formation professionnelle initiale. Aucun cours CGE n'est proposé pour la formation professionnelle initiale menant au certificat fédéral de capacité (CFC)
-d'employé de commerce/employée de commerce (profil E). *
+Les écoles professionnelles peuvent proposer un cours CGE pendant la formation professionnelle initiale. Il n'est pas proposé de cours CGE pour la formation professionnelle initiale d'employée de commerce/employé de commerce CFC. *
 2
 
 Dans la première et la deuxième langues nationales, en anglais et en mathématiques, l'enseignement est basé sur le programme scolaire du plan d'études
@@ -974,66 +973,21 @@ Examen d'admission
 
 1a
 
-L'examen d'admission porte sur les disciplines suivantes et la durée des
-épreuves est fixée comme suit: *
-Discipline
+L'examen d'admission est régi par les articles 37 à 42. Les dispositions régissant l'admission à la MP orientation Economie et services, type «économie»,
+s'appliquent. *
+1b–3
 
-Durée de l'examen écrit
+…*
 
-Durée de l'examen oral
-
-Première langue nationale
-
-75 minutes
-
--
-
-Deuxième langue nationale
-
-45 minutes
-
-5 minutes
-
-Anglais
-
-45 minutes
-
--
-
-Mathématiques
-
-75 minutes
-
--
-
-1b
-
-La note attribuée pour la deuxième langue nationale correspond à la
-moyenne des évaluations obtenues à l'examen écrit et à l'examen oral. Les
-deux examens ont la même pondération. *
-2
-
-L'examen d'admission est réussi si la moyenne de toutes les notes d'examen
-s'élève au moins à 4,0.
-3
-
-La pondération des notes est régie par les dispositions relatives à l'admission
-en MP orientation Economie et services, type «économie». *
 Art. 33o *
-Programmes d’examen
-1
-Les programmes concernant l’examen d’admission et l’examen d’aptitude se
-fondent sur le niveau Sekundarschule du plan d’études pour le degré secondaire I et sont publiés au début de l’année scolaire dans la Feuille officielle scolaire. *
+
+…
+
 Art. 33p *
 Admission
 1
 La direction d’école statue par voie de décision sur l’admission et notifie sa
 décision en y joignant le relevé des notes. *
-
-21
-
-435.111.1
-
 2
 
 La décision d’admission autorise à suivre les cours dans l’année scolaire qui
@@ -1057,6 +1011,11 @@ Si les conditions de promotion ne sont pas remplies, l’exclusion est prononcé
 3
 
 Dans des cas motivés, la direction d’école peut prolonger l’admission provisoire d’un semestre.
+
+21
+
+435.111.1
+
 Art. 33r *
 Promotion
 1
@@ -1095,11 +1054,6 @@ Promotion provisoire, non-promotion, répétition et exclusion
 Quiconque ne remplit pas les conditions de promotion à la fin du semestre est
 promu provisoirement. Une telle promotion est possible pour la dernière fois au
 plus tard six mois avant la fin de la formation.
-
-435.111.1
-
-22
-
 2
 
 Quiconque ne remplit pas les conditions de promotion n’est pas promu et doit
@@ -1122,6 +1076,10 @@ Procédure de qualification et examen de maturité professionnelle
 La procédure de qualification pour l’obtention du certificat fédéral de capacité
 d’informaticien/informaticienne avec orientation «développement d’applications» ainsi que les examens de maturité professionnelle sont régis par les dispositions déterminantes de la Confédération et du canton.
 
+435.111.1
+
+22
+
 2.5 … *
 Art. 34 * …
 
@@ -1138,14 +1096,7 @@ la troisième année du degré secondaire I, est jugé apte, en ce qui
 concerne les compétences disciplinaires, méthodologiques et personnelles en allemand, en français, en mathématiques et dans la discipline
 «Natur-Mensch-Gesellschaft», à suivre l'enseignement de MP, l’évaluation se faisant en appliquant par analogie les dispositions régissant les recommandations pour la fréquentation de la filière gymnasiale;
 b1 * …
-
-23
-
-435.111.1
-
-c*
-
-dans la partie francophone du canton, fréquente une «section préparant
+c * dans la partie francophone du canton, fréquente une «section préparant
 aux écoles de maturité (section p)» à la fin du premier semestre de la troisième année du degré secondaire I.
 2
 Dans la partie germanophone du canton, l'autorité compétente pour l'école
@@ -1161,7 +1112,12 @@ L'admission à la MP orientation Arts visuels et arts appliqués suppose la réu
 5
 
 Les personnes qui effectuent un second apprentissage peuvent être admises
-sans examen en MP 1 lorsqu'elles remplissent les conditions pour une admission sans examen à la MP 2 fixées à l'article 46. *
+sans examen en MP 1 lorsqu'elles remplissent les conditions pour une admission sans examen à la MP 2 fixées aux articles 46 et 46a. *
+
+23
+
+435.111.1
+
 Art. 35a *
 Admission sans examen dans une EC avec MP dans la partie
 germanophone du canton
@@ -1180,17 +1136,10 @@ francophone du canton
 1
 Dans la partie francophone du canton, est admis sans examen à une formation de trois ans dans une EC avec MP quiconque fréquente en troisième année du degré secondaire I la section préparant à une école de maturité (section p) et, à la fin du premier semestre fréquenté dans une école publique, obtient en français, en allemand et en mathématiques le nombre de points suivant sans note insuffisante: *
 1 * Niveau AAA:
+12,0 points
 2 * Niveau AAB:
-
 12,0 points
-12,0 points
-
-435.111.1
-
-24
-
 2
-
 Dans la partie francophone du canton, est admis sans examen à une formation de quatre ans dans une EC avec MP quiconque totalise au minimum le
 nombre de points suivants, lors de l’évaluation à la fin du premier semestre de
 la troisième année du degré secondaire I fréquentée dans une école publique,
@@ -1208,6 +1157,11 @@ dans les disciplines français, allemand et mathématiques: *
 3
 Si le nombre d'élèves pouvant être admis sans examen à une formation de
 trois ans dans une EC avec MP est supérieur au nombre de places disponibles, l'école organise un examen d'admission pour tous les candidats et candidates.
+
+435.111.1
+
+24
+
 4
 
 Si le nombre d'élèves pouvant être admis sans examen à une formation de
@@ -1225,16 +1179,11 @@ La direction d'école peut autoriser des exceptions dans des cas justifiés.
 Art. 36 Admission sans examen pour les élèves issus d’écoles privées
 1
 L’organe compétent d’une école privée peut recommander des élèves pour
-l’admission sans examen à une EMP, si les conditions énoncées à l’article 35
-sont remplies. *
+l’admission sans examen à une EMP, si les conditions énoncées à l’article 35,
+35a ou 35b sont remplies. *
 2
 
 Au moment de l’évaluation, l’élève doit avoir fréquenté l’école privée concernée pendant au moins les trois derniers semestres.
-
-25
-
-435.111.1
-
 Art. 37 Examen d’admission
 1. Branches d’examen
 1
@@ -1260,6 +1209,11 @@ peuvent être dispensés de l’examen en deuxième langue nationale. *
 
 Pour l'admission en MP orientation Arts visuels et arts appliqués, un examen
 d’aptitude est organisé en plus en éducation visuelle et manuelle. *
+
+25
+
+435.111.1
+
 Art. 38 2. Programme d’examen
 1
 Le programme d’examen se fonde sur le niveau Sekundarschule du plan
@@ -1281,11 +1235,6 @@ oral pour la deuxième langue nationale. *
 Art. 40 * 4. Durée des examens
 1
 La durée des examens est fixée comme suit: *
-
-435.111.1
-
-26
-
 Discipline
 
 Durée de l'examen écrit *
@@ -1328,6 +1277,10 @@ Arts visuels et arts appliqués dure 360 minutes. *
 Art. 41 * 5. Pondération des notes
 1
 Les notes de l'examen d'admission sont pondérées comme suit:
+
+435.111.1
+
+26
 2e langue nationale
 
 Anglais
@@ -1404,11 +1357,6 @@ Art. 42 * 6. Réussite de l’examen
 1
 L'examen d'admission est réussi si la moyenne de toutes les notes pondérées
 s'élève au moins à 4,0.
-
-27
-
-435.111.1
-
 2
 
 L'admission en MP orientation Arts visuels et arts appliqués suppose par
@@ -1424,6 +1372,17 @@ d’admission. L’admission sans examen est provisoire pour un semestre. *
 Les candidats et les candidates domiciliés en dehors du canton et qui, dans
 leur canton de résidence, remplissent les conditions d'admission en MP sont
 admis sans examen. *
+
+27
+
+435.111.1
+
+3
+
+Les candidats et les candidates domiciliés dans le canton de Berne qui fréquentent un établissement public de la scolarité obligatoire dans un autre canton et qui remplissent les conditions d'admission en MP dans ce canton sont
+admis dans le canton de Berne sans examen. Si le canton de Berne prévoit
+des examens d'aptitude, l'admission requiert aussi le passage et la réussite de
+ceux-ci. *
 Art. 45 Admission *
 1
 La direction d’école statue par voie de décision sur l’admission et notifie sa
@@ -1447,30 +1406,60 @@ Quiconque ne remplit pas les conditions de promotion prévues à l’article 50a
 des cas motivés, la direction d’école peut prolonger l’admission provisoire d’un
 semestre. *
 
+2.6.2 Admission à l'enseignement de maturité professionnelle pour les
+professionnels qualifiés (MP 2) *
+Art. 46 * Admission sans examen
+1. MP 2 orientation Economie et services, type «économie» *
+1
+Est admis sans examen en MP 2 orientation Economie et services, type
+«économie» quiconque termine la formation professionnelle initiale d'employée
+de commerce/employé de commerce CFC avec succès et obtient une
+moyenne d'au moins 5,0 aux notes semestrielles. *
+2
+
+Sont déterminantes *
+
+a * toutes les notes semestrielles obtenues dans les domaines de compétences opérationnelles, dans l'option et dans le domaine à choix durant la
+formation professionnelle initiale CFC ou
+
 435.111.1
 
 28
 
-2.6.2 Admission à l'enseignement de maturité professionnelle pour les
-professionnels qualifiés (MP 2) *
-Art. 46 * Admission sans examen
-1
-Est admis sans examen en MP orientation Economie et services, type «économie» quiconque obtient une moyenne d'au moins 4,8 au cinquième semestre
-de la formation professionnelle initiale menant au CFC d'employé de commerce/employée de commerce (profil E) en tenant compte des branches suivantes: allemand, français, anglais et économie et société (compte double). La
-note du quatrième semestre compte si une langue n'est plus enseignée au cinquième semestre. *
-2
-
-Est admis sans examen en MP 2 d'une autre orientation quiconque possède
-une attestation de cours CGE ou remplit les conditions énoncées à l'alinéa 1.
-L'examen d'aptitude pour la MP orientation Arts visuels et arts appliqués est réservé. *
+b * toutes les notes semestrielles obtenues dans les domaines de compétences opérationnelles, dans l'option et dans le domaine à choix, pour autant qu'elles soient connues au 15 février.
 3
-
-L'admission sans examen en MP 2 est possible dans les trois ans suivant
-l'obtention de l'autorisation correspondante.
+L'admission conformément à l'alinéa 1 et à l'alinéa 2, lettre a est valable pour
+un délai de trois ans à compter de la fin de la formation professionnelle initiale
+sanctionnée par un CFC. *
 4
 
-Pour les groupes de professions apparentés, la direction d'école statue par
-voie de décision sur l'admission sans examen et sur les branches à examiner. *
+L'admission conformément à l'alinéa 1 et à l'alinéa 2, lettre b n'est valable que
+pour la prochaine date d'admission possible. *
+Art. 46a *
+2. Autres orientations de la MP 2
+1
+Est admis sans examen en MP 2 d'une autre orientation quiconque
+a
+
+termine avec succès la formation professionnelle initiale sanctionnée par
+un CFC et possède une attestation de cours CGE ou
+b
+remplit les conditions d'admission définies à l'article 46.
+2
+Pour l'admission en MP 2 orientation Arts visuels et arts appliqués, le passage d'un examen d’aptitude est réservé.
+3
+
+L'admission conformément à l'alinéa 1, lettre a est valable pour un délai de
+trois ans à compter de la fin de la formation professionnelle initiale sanctionnée
+par un CFC.
+4
+
+La durée de validité d'une admission conformément à l'alinéa 1, lettre b est
+régie par l'article 46.
+Art. 46b *
+Inscription à l'examen d'admission
+1
+Les personnes qui ne peuvent pas être admises sans examen peuvent s'inscrire à l'examen d'admission.
 Art. 47 Examen d'admission *
 1
 …*
@@ -1478,23 +1467,20 @@ Art. 47 Examen d'admission *
 
 L'admission en MP 2 suppose la réussite d'un examen d'admission dans les
 branches suivantes, avec la pondération suivante: *
-Orientation
-de MP
+Orientation de
+MP
 
-1re langue na- 2e langue nationale
-tionale
+1re langue nationale
+
+Technique, archi- 1
+tecture et
+sciences de la vie
+
+2e langue nationale
 
 Anglais
 
 Mathématiques
-
-Economie et
-société
-
-Technique, ar- 1
-chitecture et
-sciences de la
-vie
 
 1
 
@@ -1502,54 +1488,23 @@ vie
 
 3
 
-–
-
-Nature, paysage et alimentation
-
-1
-
-1
-
-1
-
-2
-
-–
-
-Economie et
-services, type
-économie
-
-1
-
-1
-
-1
-
-–
-
-2
-
 29
 
 435.111.1
 
-Orientation
-de MP
+Orientation de
+MP
 
-1re langue na- 2e langue nationale
-tionale
+1re langue nationale
+
+2e langue nationale
 
 Anglais
 
 Mathématiques
 
-Economie et
-société
-
-Economie et
-services, type
-services
+Nature, paysage
+et alimentation
 
 1
 
@@ -1559,7 +1514,24 @@ services
 
 2
 
-–
+Economie et ser- 1
+vices, type économie
+
+1
+
+1
+
+2*
+
+Economie et services, type services
+
+1
+
+1
+
+1
+
+2
 
 Arts visuels et
 arts appliqués
@@ -1572,9 +1544,9 @@ arts appliqués
 
 2
 
-–
+Santé et social
 
-Santé et social 1
+1
 
 1
 
@@ -1582,12 +1554,14 @@ Santé et social 1
 
 2
 
-–
-
 3
 
-L’examen d’admission est régi par l’article 42. *
+La réussite à l’examen d’admission est régie par l’article 42. *
 
+3a
+
+Le résultat de l'examen d'admission permet à la candidate ou au candidat
+d'être admis dans les deux années qui suivent. *
 4
 
 Les candidates et les candidates qui ne résident pas en Suisse depuis plus
@@ -1596,8 +1570,8 @@ deuxième langue nationale avant la première année du degré secondaire I
 peuvent être dispensés de l’examen d’admission en deuxième langue nationale. *
 5
 
-Le programme d’examen se fonde sur l’article 38. Pour la MP orientation Economie et services, type «économie», il se fonde sur les compétences requises
-pour valider la formation initiale d’employé de commerce/employée de commerce (profil E). *
+Le programme d’examen est régi par l’article 38. *
+
 Art. 47a *
 Durée des examens
 1
@@ -1633,6 +1607,17 @@ Mathématiques
 
 75 minutes
 
+435.111.1
+
+30
+
+Branche
+
+MP 2 orientation Economie
+et services, type «économie» *
+
+Autres orientations de MP 2 *
+
 Economie et société
 
 90 minutes
@@ -1643,11 +1628,6 @@ Economie et société
 
 L'examen d'aptitude en éducation visuelle et manuelle pour la MP orientation
 Arts visuels et arts appliqués dure 360 minutes. *
-
-435.111.1
-
-30
-
 Art. 48 Admission extraordinaire
 1
 La direction de l’école peut, sur la base de leur formation préparatoire, dispenser des candidats et des candidates totalement ou partiellement de l’examen d’admission.
@@ -1680,20 +1660,17 @@ En MP 1, la promotion est régie par l'article 17, alinéas 4 et 5, lettre a de 
 
 Les branches comptant pour la promotion sont définies dans le plan d'études
 cadre pour la maturité professionnelle (PEC MP) du SEFRI, édicté le 18 décembre 20127). *
-3–4
-
-…*
-
 6)
+7)
 
 RS 412.103.1
 https://www.sbfi.admin.ch/sbfi/fr/home/formation/maturite/maturite-professionnelle.html
 
-7)
-
 31
+3–4
 
 435.111.1
+…*
 
 Art. 50a *
 2. EC avec MP
@@ -5728,25 +5705,30 @@ introduit
 
 435.111.1
 Décision
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
 
 66
+
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+12.06.2025
+12.06.2025
+12.06.2025
+
 Entrée en vigueur
 01.08.2024
 01.08.2024
@@ -5765,6 +5747,47 @@ Entrée en vigueur
 01.08.2024
 01.08.2024
 01.08.2024
+01.08.2025
+01.08.2025
+01.08.2025
+
+12.06.2025
+
+01.08.2025
+
+12.06.2025
+
+01.08.2025
+
+12.06.2025
+
+01.08.2025
+
+12.06.2025
+12.06.2025
+12.06.2025
+12.06.2025
+12.06.2025
+12.06.2025
+12.06.2025
+12.06.2025
+12.06.2025
+12.06.2025
+12.06.2025
+12.06.2025
+
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
 
 Elément
 
@@ -5789,6 +5812,30 @@ Titre 6.5
 Art. 95a
 Art. 95b
 Art. 95c
+Art. 21a al. 1
+Art. 33n al. 1a
+Art. 33n al. 1a,
+Tableau, "Première langue nationale"
+Art. 33n al. 1a,
+Tableau,
+"Deuxième
+langue nationale"
+Art. 33n al. 1a,
+Tableau, "Anglais"
+Art. 33n al. 1a,
+Tableau, "Mathématiques"
+Art. 33n al. 1b
+Art. 33n al. 2
+Art. 33n al. 3
+Art. 33o
+Art. 35 al. 5
+Art. 36 al. 1
+Art. 44 al. 3
+Art. 46
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 46 al. 2, a
+Art. 46 al. 2, b
 
 introduit
 modifié
@@ -5807,6 +5854,9 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+abrogé
 
 24-027
 24-027
@@ -5825,10 +5875,124 @@ introduit
 24-027
 24-027
 24-027
+25-055
+25-055
+25-055
+
+abrogé
+
+25-055
+
+abrogé
+
+25-055
+
+abrogé
+
+25-055
+
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
+
+25-055
+25-055
+25-055
+25-055
+25-055
+25-055
+25-055
+25-055
+25-055
+25-055
+25-055
+25-055
 
 67
+Décision
 
 435.111.1
+
+12.06.2025
+12.06.2025
+12.06.2025
+12.06.2025
+12.06.2025
+
+Entrée en vigueur
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+
+12.06.2025
+
+01.08.2025
+
+12.06.2025
+12.06.2025
+12.06.2025
+
+01.08.2025
+01.08.2025
+01.08.2025
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 46 al. 3
+Art. 46 al. 4
+Art. 46a
+Art. 46b
+Art. 47 al. 2, Tableau, "Economie
+et société"
+Art. 47 al. 2, Tableau, "Economie
+et services, type
+économie" / "Mathématiques"
+Art. 47 al. 3
+Art. 47 al. 3a
+Art. 47 al. 5
+
+modifié
+modifié
+introduit
+introduit
+abrogé
+
+25-055
+25-055
+25-055
+25-055
+25-055
+
+modifié
+
+25-055
+
+modifié
+introduit
+modifié
+
+25-055
+25-055
+25-055
+
+435.111.1
+
+68
 
 Tableau des modifications par disposition
 Elément
@@ -6050,9 +6214,9 @@ titre modifié
 15-8
 16-066
 
-435.111.1
+69
 
-68
+435.111.1
 
 Elément
 
@@ -6288,9 +6452,9 @@ modifié
 15-8
 15-39
 
-69
-
 435.111.1
+
+70
 
 Elément
 
@@ -6526,9 +6690,9 @@ modifié
 22-030
 16-066
 
-435.111.1
+71
 
-70
+435.111.1
 
 Elément
 
@@ -6764,9 +6928,9 @@ modifié
 17-034
 21-032
 
-71
-
 435.111.1
+
+72
 
 Elément
 
@@ -6781,6 +6945,7 @@ Titre 2.3.1
 Titre 2.3.1
 Titre 2.3.2
 Art. 21a
+Art. 21a al. 1
 Art. 21a al. 1
 Art. 21a al. 1
 Art. 21a al. 2
@@ -6815,7 +6980,6 @@ Art. 23
 Art. 23 al. 1
 Art. 24
 Art. 24 al. 1
-Art. 24 al. 1
 
 12.12.2014
 01.05.2015
@@ -6828,6 +6992,7 @@ Art. 24 al. 1
 12.12.2014
 30.06.2017
 06.02.2018
+12.06.2025
 30.06.2017
 30.06.2017
 12.12.2014
@@ -6860,7 +7025,6 @@ Art. 24 al. 1
 12.12.2014
 12.12.2014
 12.12.2014
-30.06.2017
 
 Entrée en vigueur
 01.01.2015
@@ -6874,6 +7038,7 @@ Entrée en vigueur
 01.01.2015
 01.08.2017
 01.02.2018
+01.08.2025
 01.08.2017
 01.08.2017
 01.01.2015
@@ -6906,7 +7071,6 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2015
-01.08.2017
 
 Modification
 
@@ -6925,6 +7089,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -6954,7 +7119,6 @@ introduit
 titre modifié
 modifié
 titre modifié
-modifié
 modifié
 
 15-8
@@ -6968,6 +7132,7 @@ modifié
 15-8
 17-034
 18-014
+25-055
 17-034
 17-034
 15-8
@@ -7000,11 +7165,10 @@ modifié
 15-8
 15-8
 15-8
-17-034
+
+73
 
 435.111.1
-
-72
 
 Elément
 
@@ -7014,13 +7178,16 @@ Modification
 
 Référence ROB
 
+30.06.2017
 06.02.2018
 06.02.2018
 
 Entrée en vigueur
+01.08.2017
 01.02.2018
 01.02.2018
 
+Art. 24 al. 1
 Art. 24 al. 1
 Art. 24 al. 1, Tableau, "Première
 langue nationale"
@@ -7061,11 +7228,12 @@ Art. 33d
 Art. 33e
 Art. 33f
 Art. 33g
-Art. 33h
 
+modifié
 modifié
 introduit
 
+17-034
 18-014
 18-014
 
@@ -7111,7 +7279,6 @@ introduit
 15.06.2023
 15.06.2023
 27.05.2011
-18.06.2013
 18.06.2013
 18.06.2013
 18.06.2013
@@ -7155,7 +7322,6 @@ introduit
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
 
 introduit
 modifié
@@ -7183,7 +7349,6 @@ modifié
 modifié
 modifié
 modifié
-abrogé
 abrogé
 abrogé
 abrogé
@@ -7227,16 +7392,57 @@ abrogé
 13-57
 13-57
 13-57
-13-57
-
-73
 
 435.111.1
+
+74
 
 Elément
 
 Décision
 
+Modification
+
+Référence ROB
+
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+30.06.2017
+30.06.2017
+30.06.2017
+22.06.2022
+18.06.2013
+18.06.2013
+12.12.2014
+18.06.2013
+12.12.2014
+06.02.2018
+06.02.2018
+12.06.2025
+12.06.2025
+
+Entrée en vigueur
+01.08.2014
+01.08.2014
+01.08.2013
+01.08.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2022
+01.08.2013
+01.08.2013
+01.01.2015
+01.08.2013
+01.01.2015
+01.02.2018
+01.02.2018
+01.08.2025
+01.08.2025
+
+Art. 33h
 Art. 33i
 Titre 2.4a
 Art. 33k
@@ -7251,9 +7457,24 @@ Art. 33n
 Art. 33n
 Art. 33n al. 1
 Art. 33n al. 1a
+Art. 33n al. 1a
+Art. 33n al. 1a,
+Tableau, "Première langue nationale"
+Art. 33n al. 1a,
+Tableau,
+"Deuxième
+langue nationale"
+Art. 33n al. 1a,
+Tableau, "Anglais"
+Art. 33n al. 1a,
+Tableau, "Mathématiques"
 Art. 33n al. 1b
 Art. 33n al. 1b
+Art. 33n al. 1b
+Art. 33n al. 2
 Art. 33n al. 3
+Art. 33n al. 3
+Art. 33o
 Art. 33o
 Art. 33o al. 1
 Art. 33p
@@ -7262,6 +7483,139 @@ Art. 33q
 Art. 33r
 Art. 33r al. 1, e
 Art. 33r al. 1, i
+
+abrogé
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+abrogé
+introduit
+modifié
+abrogé
+
+13-57
+13-57
+13-57
+13-57
+17-034
+17-034
+17-034
+22-061
+13-57
+13-57
+15-8
+13-57
+15-8
+18-014
+18-014
+25-055
+25-055
+
+12.06.2025
+
+01.08.2025
+
+abrogé
+
+25-055
+
+12.06.2025
+
+01.08.2025
+
+abrogé
+
+25-055
+
+12.06.2025
+
+01.08.2025
+
+abrogé
+
+25-055
+
+06.02.2018
+25.01.2019
+12.06.2025
+12.06.2025
+30.06.2017
+12.06.2025
+18.06.2013
+12.06.2025
+30.06.2017
+18.06.2013
+30.06.2017
+18.06.2013
+18.06.2013
+12.12.2014
+12.12.2014
+
+01.02.2018
+01.03.2019
+01.08.2025
+01.08.2025
+01.08.2017
+01.08.2025
+01.08.2013
+01.08.2025
+01.08.2017
+01.08.2013
+01.08.2017
+01.08.2013
+01.08.2013
+01.01.2015
+01.01.2015
+
+introduit
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+introduit
+abrogé
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+
+18-014
+19-007
+25-055
+25-055
+17-034
+25-055
+13-57
+25-055
+17-034
+13-57
+17-034
+13-57
+13-57
+15-8
+15-8
+
+75
+
+435.111.1
+
+Elément
+
+Décision
+
 Art. 33s
 Art. 33t
 Titre 2.5
@@ -7281,32 +7635,32 @@ Art. 35 al. 1, b
 Art. 35 al. 1, b
 Art. 35 al. 1, b
 Art. 35 al. 1, b1
+Art. 35 al. 1, b1
+Art. 35 al. 1, b1
+Art. 35 al. 1, c
+Art. 35 al. 1, c
+Art. 35 al. 2
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 35 al. 4
+Art. 35 al. 4
+Art. 35 al. 5
+Art. 35 al. 5
+Art. 35a
+Art. 35a al. 1
+Art. 35a al. 2
+Art. 35b
+Art. 35b al. 1
+Art. 35b al. 1
+Art. 35b al. 1, 1
+Art. 35b al. 1, 2
+Art. 35b al. 2
+Art. 35b al. 2
+Art. 35c
+Art. 36 al. 1
+Art. 36 al. 1
+Art. 37 al. 1
 
-18.06.2013
-18.06.2013
-18.06.2013
-30.06.2017
-30.06.2017
-30.06.2017
-22.06.2022
-18.06.2013
-18.06.2013
-12.12.2014
-18.06.2013
-12.12.2014
-06.02.2018
-06.02.2018
-06.02.2018
-25.01.2019
-30.06.2017
-18.06.2013
-30.06.2017
-18.06.2013
-30.06.2017
-18.06.2013
-18.06.2013
-12.12.2014
-12.12.2014
 18.06.2013
 18.06.2013
 30.06.2017
@@ -7326,33 +7680,33 @@ Art. 35 al. 1, b1
 30.06.2017
 22.06.2022
 30.06.2017
+25.01.2019
+15.06.2023
+27.05.2008
+15.06.2023
+12.12.2014
+30.06.2017
+12.12.2014
+12.12.2014
+30.06.2017
+25.01.2019
+12.06.2025
+12.12.2014
+25.01.2019
+30.06.2017
+12.12.2014
+30.06.2017
+22.06.2022
+22.06.2022
+22.06.2022
+30.06.2017
+22.06.2022
+25.01.2019
+12.12.2014
+12.06.2025
+12.12.2014
 
 Entrée en vigueur
-01.08.2014
-01.08.2013
-01.08.2013
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2022
-01.08.2013
-01.08.2013
-01.01.2015
-01.08.2013
-01.01.2015
-01.02.2018
-01.02.2018
-01.02.2018
-01.03.2019
-01.08.2017
-01.08.2013
-01.08.2017
-01.08.2013
-01.08.2017
-01.08.2013
-01.08.2013
-01.01.2015
-01.01.2015
 01.08.2013
 01.08.2013
 01.08.2017
@@ -7372,36 +7726,36 @@ Entrée en vigueur
 01.08.2017
 01.08.2022
 01.08.2017
+01.03.2019
+01.08.2023
+01.08.2008
+01.08.2023
+01.01.2015
+01.08.2017
+01.01.2015
+01.01.2015
+01.08.2017
+01.03.2019
+01.08.2025
+01.01.2015
+01.03.2019
+01.08.2017
+01.01.2015
+01.08.2017
+01.08.2022
+01.08.2022
+01.08.2022
+01.08.2017
+01.08.2022
+01.03.2019
+01.01.2015
+01.08.2025
+01.01.2015
 
 Modification
 
 Référence ROB
 
-abrogé
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-abrogé
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
 introduit
 introduit
 abrogé
@@ -7421,32 +7775,32 @@ modifié
 modifié
 modifié
 introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 
-13-57
-13-57
-13-57
-17-034
-17-034
-17-034
-22-061
-13-57
-13-57
-15-8
-13-57
-15-8
-18-014
-18-014
-18-014
-19-007
-17-034
-13-57
-17-034
-13-57
-17-034
-13-57
-13-57
-15-8
-15-8
 13-57
 13-57
 17-034
@@ -7466,10 +7820,35 @@ introduit
 17-034
 22-061
 17-034
+19-007
+23-034
+08-65
+23-034
+15-8
+17-034
+15-8
+15-8
+17-034
+19-007
+25-055
+15-8
+19-007
+17-034
+15-8
+17-034
+22-061
+22-061
+22-061
+17-034
+22-061
+19-007
+15-8
+25-055
+15-8
 
 435.111.1
 
-74
+76
 
 Elément
 
@@ -7479,29 +7858,6 @@ Modification
 
 Référence ROB
 
-25.01.2019
-15.06.2023
-27.05.2008
-15.06.2023
-12.12.2014
-30.06.2017
-12.12.2014
-12.12.2014
-30.06.2017
-25.01.2019
-12.12.2014
-25.01.2019
-30.06.2017
-12.12.2014
-30.06.2017
-22.06.2022
-22.06.2022
-22.06.2022
-30.06.2017
-22.06.2022
-25.01.2019
-12.12.2014
-12.12.2014
 30.06.2017
 12.12.2014
 12.12.2014
@@ -7517,29 +7873,6 @@ Référence ROB
 06.02.2018
 
 Entrée en vigueur
-01.03.2019
-01.08.2023
-01.08.2008
-01.08.2023
-01.01.2015
-01.08.2017
-01.01.2015
-01.01.2015
-01.08.2017
-01.03.2019
-01.01.2015
-01.03.2019
-01.08.2017
-01.01.2015
-01.08.2017
-01.08.2022
-01.08.2022
-01.08.2022
-01.08.2017
-01.08.2022
-01.03.2019
-01.01.2015
-01.01.2015
 01.08.2017
 01.01.2015
 01.01.2015
@@ -7554,29 +7887,6 @@ Entrée en vigueur
 01.02.2018
 01.02.2018
 
-Art. 35 al. 1, b1
-Art. 35 al. 1, b1
-Art. 35 al. 1, c
-Art. 35 al. 1, c
-Art. 35 al. 2
-Art. 35 al. 2
-Art. 35 al. 3
-Art. 35 al. 4
-Art. 35 al. 4
-Art. 35 al. 5
-Art. 35a
-Art. 35a al. 1
-Art. 35a al. 2
-Art. 35b
-Art. 35b al. 1
-Art. 35b al. 1
-Art. 35b al. 1, 1
-Art. 35b al. 1, 2
-Art. 35b al. 2
-Art. 35b al. 2
-Art. 35c
-Art. 36 al. 1
-Art. 37 al. 1
 Art. 37 al. 1
 Art. 37 al. 1, d
 Art. 37 al. 2
@@ -7595,114 +7905,6 @@ Art. 40 al. 1, Tableau, "Durée de
 l'examen écrit"
 Art. 40 al. 1, Tableau, "Durée de
 l'examen oral"
-
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-renommé
-
-19-007
-23-034
-08-65
-23-034
-15-8
-17-034
-15-8
-15-8
-17-034
-19-007
-15-8
-19-007
-17-034
-15-8
-17-034
-22-061
-22-061
-22-061
-17-034
-22-061
-19-007
-15-8
-15-8
-17-034
-15-8
-15-8
-17-034
-15-8
-17-034
-17-034
-15-8
-15-8
-18-014
-15-8
-18-014
-18-014
-
-06.02.2018
-
-01.02.2018
-
-renommé
-
-18-014
-
-06.02.2018
-
-01.02.2018
-
-introduit
-
-18-014
-
-75
-
-435.111.1
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-06.02.2018
-
-Entrée en vigueur
-01.02.2018
-
 Art. 40 al. 1, Tableau, "Deuxième
 langue nationale"
 Art. 40 al. 1a
@@ -7716,6 +7918,7 @@ Art. 42 al. 2
 Art. 43
 Art. 44 al. 1
 Art. 44 al. 2
+Art. 44 al. 3
 Art. 45
 Art. 45 al. 1
 Art. 45 al. 2
@@ -7723,26 +7926,54 @@ Art. 45 al. 2
 Art. 45 al. 2, a
 Art. 45 al. 2, b
 Art. 45 al. 3
-Art. 45 al. 4
-Art. 45 al. 5
-Titre 2.6.2
-Titre 2.6.2
-Art. 46
-Art. 46 al. 1
-Art. 46 al. 1
-Art. 46 al. 2
-Art. 46 al. 4
-Art. 47
-Art. 47 al. 1
-Art. 47 al. 2
-Art. 47 al. 2, Tableau, "Education
-visuelle et manuelle"
-Art. 47 al. 3
-Art. 47 al. 3
-Art. 47 al. 4
-Art. 47 al. 5
-Art. 47a
-Art. 47a al. 1
+
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+renommé
+
+17-034
+15-8
+15-8
+17-034
+15-8
+17-034
+17-034
+15-8
+15-8
+18-014
+15-8
+18-014
+18-014
+
+06.02.2018
+
+01.02.2018
+
+renommé
+
+18-014
+
+06.02.2018
+
+01.02.2018
+
+introduit
+
+18-014
+
+06.02.2018
+
+01.02.2018
 
 renommé
 
@@ -7777,6 +8008,7 @@ abrogé
 12.12.2014
 30.06.2017
 12.12.2014
+12.06.2025
 15.06.2023
 30.06.2017
 01.05.2015
@@ -7784,25 +8016,13 @@ abrogé
 25.01.2019
 25.01.2019
 15.06.2023
-15.06.2023
-15.06.2023
-12.12.2014
-30.06.2017
-12.12.2014
-30.06.2017
-06.02.2018
-30.06.2017
-30.06.2017
-12.12.2014
-12.12.2014
-12.12.2014
-30.06.2017
 
 01.01.2015
 01.08.2017
 01.01.2015
 01.08.2017
 01.01.2015
+01.08.2025
 01.08.2023
 01.08.2017
 01.07.2015
@@ -7810,25 +8030,13 @@ abrogé
 01.03.2019
 01.03.2019
 01.08.2023
-01.08.2023
-01.08.2023
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.02.2018
-01.08.2017
-01.08.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.08.2017
 
 modifié
 modifié
 abrogé
 modifié
 modifié
+introduit
 titre modifié
 modifié
 modifié
@@ -7836,25 +8044,13 @@ modifié
 introduit
 introduit
 introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-abrogé
-modifié
-abrogé
 
 15-8
 17-034
 15-8
 17-034
 15-8
+25-055
 23-034
 17-034
 15-39
@@ -7862,51 +8058,209 @@ abrogé
 19-007
 19-007
 23-034
+
+77
+
+435.111.1
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+15.06.2023
+15.06.2023
+12.12.2014
+30.06.2017
+12.12.2014
+12.06.2025
+30.06.2017
+06.02.2018
+12.06.2025
+30.06.2017
+12.06.2025
+12.06.2025
+12.06.2025
+12.06.2025
+30.06.2017
+12.06.2025
+12.06.2025
+12.06.2025
+12.12.2014
+12.12.2014
+12.12.2014
+12.06.2025
+
+Entrée en vigueur
+01.08.2023
+01.08.2023
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2025
+01.08.2017
+01.02.2018
+01.08.2025
+01.08.2017
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2017
+01.08.2025
+01.08.2025
+01.08.2025
+01.01.2015
+01.01.2015
+01.01.2015
+01.08.2025
+
+Art. 45 al. 4
+Art. 45 al. 5
+Titre 2.6.2
+Titre 2.6.2
+Art. 46
+Art. 46
+Art. 46 al. 1
+Art. 46 al. 1
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 46 al. 2
+Art. 46 al. 2, a
+Art. 46 al. 2, b
+Art. 46 al. 3
+Art. 46 al. 4
+Art. 46 al. 4
+Art. 46a
+Art. 46b
+Art. 47
+Art. 47 al. 1
+Art. 47 al. 2
+Art. 47 al. 2, Tableau, "Economie
+et société"
+Art. 47 al. 2, Tableau, "Education
+visuelle et manuelle"
+Art. 47 al. 2, Tableau, "Economie
+et services, type
+économie" / "Mathématiques"
+Art. 47 al. 3
+Art. 47 al. 3
+Art. 47 al. 3
+Art. 47 al. 3a
+Art. 47 al. 4
+Art. 47 al. 5
+Art. 47 al. 5
+Art. 47a
+Art. 47a al. 1
+
+introduit
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+abrogé
+modifié
+abrogé
+
 23-034
 23-034
 15-8
 17-034
 15-8
+25-055
 17-034
 18-014
+25-055
 17-034
+25-055
+25-055
+25-055
+25-055
 17-034
+25-055
+25-055
+25-055
 15-8
 15-8
 15-8
+25-055
+
+30.06.2017
+
+01.08.2017
+
+abrogé
+
 17-034
+
+12.06.2025
+
+01.08.2025
+
+modifié
+
+25-055
 
 06.03.2007
 30.06.2017
+12.06.2025
+12.06.2025
 30.06.2017
 06.02.2018
+12.06.2025
 12.12.2014
 30.06.2017
 
 01.04.2007
 01.08.2017
+01.08.2025
+01.08.2025
 01.08.2017
 01.02.2018
+01.08.2025
 01.01.2015
 01.08.2017
 
 introduit
 modifié
+modifié
 introduit
 introduit
+introduit
+modifié
 introduit
 modifié
 
 07-38
 17-034
+25-055
+25-055
 17-034
 18-014
+25-055
 15-8
 17-034
 
 435.111.1
 
-76
+78
 
 Elément
 
@@ -8124,7 +8478,7 @@ modifié
 18-014
 19-007
 
-77
+79
 
 435.111.1
 
@@ -8364,7 +8718,7 @@ titre modifié
 
 435.111.1
 
-78
+80
 
 Elément
 
@@ -8600,7 +8954,7 @@ titre modifié
 11-87
 13-57
 
-79
+81
 
 435.111.1
 
@@ -8840,7 +9194,7 @@ introduit
 
 435.111.1
 
-80
+82
 
 Elément
 
