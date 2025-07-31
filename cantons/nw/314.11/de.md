@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "314.11"
 title: "Vollzugsverordnung zum Gesetz über die kantonale Mittelschule"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/314.11/versions/930/show_as_json"
+version: "2025-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/314.11/versions/1371/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12838"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die kantonale Mittelschule \*
 
 (Mittelschulverordnung, MSV)
 
-vom 12.06.2007 (Stand 01.01.2022)
+vom 12.06.2007 (Stand 01.08.2025)
 
 Der Regierungsrat von Nidwalden,
 
@@ -606,7 +606,7 @@ beschliesst:
 
 <sup>2</sup> Diese Untersuchung umfasst eine Bestandsaufnahme und zwei Röntgenbilder. Die Schülerinnen und Schüler erhalten für die Untersuchung einen Gutschein, welcher bei einer Zahnarztpraxis ihrer Wahl binnen 6 Monaten eingelöst werden kann.
 
-<sup>3</sup> Die Untersuchung in der Praxis wird je Schülerin und Schüler mit 74.10 Taxpunkten entschädigt; der Wert eines Taxpunktes beträgt Fr. 1.–.
+<sup>3</sup> Die Untersuchung in der Praxis wird je Schülerin und Schüler mit 87.20 Taxpunkten entschädigt; der Wert eines Taxpunktes beträgt Fr. 1.–. \*
 
 # 8 Erwachsenenbildung
 
@@ -744,6 +744,7 @@ A 2007, 1015
 | 03.12.2019 | 01.08.2020 | § 79a | eingefügt | A 2019, 2120 |
 | 16.11.2021 | 01.01.2021 | § 1 Abs. 3 | eingefügt | A 2021, 2107 |
 | 16.11.2021 | 01.01.2022 | § 1 Abs. 3 | eingefügt | A 2021, 2107 |
+| 25.03.2025 | 01.08.2025 | § 79a Abs. 3 | geändert | 2025-023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -785,6 +786,7 @@ A 2007, 1015
 | § 72 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
 | § 73 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
 | § 79a | 03.12.2019 | 01.08.2020 | eingefügt | A 2019, 2120 |
+| § 79a Abs. 3 | 25.03.2025 | 01.08.2025 | geändert | 2025-023 |
 | § 88 | 01.07.2014 | 01.08.2014 | totalrevidiert | A 2014, 1279 |
 | § 89 | 08.05.2012 | 01.08.2012 | totalrevidiert | A 2012, 850 |
 | § 89a | 23.04.2018 | 01.08.2018 | eingefügt | A 2019, 827 |
