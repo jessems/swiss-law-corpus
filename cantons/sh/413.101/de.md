@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.101"
 title: "Verordnung des Erziehungsrates betreffend die Schulordnung der Kantonsschule Schaffhausen"
 lang: "de"
-version: "2020-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/413.101/versions/1863/show_as_json"
+version: "2025-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/413.101/versions/1991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14047"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Erziehungsrates betreffend die Schulordnung der Kantonsschule Schaffhausen
 
-Vom 10.01.1985 (Stand 01.08.2020)
+Vom 10.01.1985 (Stand 01.08.2025)
 
 Der Erziehungsrat des Kantons Schaffhausen,
 
@@ -74,6 +74,11 @@ beschliesst:
 ###### § 9 \* Dispensation
 
 <sup>1</sup> Dispensation von einzelnen Fächern oder von Veranstaltungen der Schule kann von der Schulleitung auf begründetes Gesuch eines Inhabers der elterlichen Sorge, des mündigen Schülers oder der mündigen Schülerin oder auf Antrag einer Fachlehrperson erteilt werden. Gegebenenfalls ist dem Gesuch ein ärztliches Zeugnis oder eine Bescheinigung einer anderen Person beizulegen.
+
+<sup>2</sup> Absolvierende des Förderprogramms «Junge Talente Musik» haben nach Rücksprache mit der Schulleitung Anrecht auf \*
+
+- a) wiederkehrende Dispensationen im Umfang von zwei Wochen-lektionen;
+- b) partielle Dispensationen insbesondere für Konzerte, Projekte, Wettbewerbe oder individuelles Üben für wichtige Vorspiele.
 
 ###### § 9a \* Stützunterricht
 
@@ -312,6 +317,7 @@ Abl. 1985, S. 87
 | 17.06.2020 | 01.08.2020 | § 34 Abs. 1 | geändert | Abl. 2020, S. 1159 |
 | 17.06.2020 | 01.08.2020 | § 34 Abs. 2 | geändert | Abl. 2020, S. 1159 |
 | 17.06.2020 | 01.08.2020 | § 35 | aufgehoben | Abl. 2020, S. 1159 |
+| 25.06.2025 | 01.08.2025 | § 9 Abs. 2 | eingefügt | 2025-10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -326,6 +332,7 @@ Abl. 1985, S. 87
 | § 6 | 26.07.2007 | 01.08.2007 | totalrevidiert | Abl. 2007, S.1185 |
 | § 7 | 26.07.2007 | 01.08.2007 | totalrevidiert | Abl. 2007, S.1185 |
 | § 9 | 26.07.2007 | 01.08.2007 | totalrevidiert | Abl. 2007, S.1185 |
+| § 9 Abs. 2 | 25.06.2025 | 01.08.2025 | eingefügt | 2025-10 |
 | § 9a | 07.03.2007 | 08.03.2007 | eingefügt | Abl. 2007, S. 395 |
 | § 10 | 24.10.2000 | 01.01.2001 | totalrevidiert | Abl. 2000, S. 1607 |
 | § 10 Abs. 1 | 17.06.2020 | 01.08.2020 | geändert | Abl. 2020, S. 1159 |
