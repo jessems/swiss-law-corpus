@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/252487/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Sekundarschule
-Vom 13. Mai 2003 (Stand 1. August 2024)
+Vom 13. Mai 2003 (Stand 1. August 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 88 Bst. f des Bildungsgesetzes vom 6. Juni 20022), *
@@ -690,11 +690,10 @@ Elternabende
 1
 Die Erziehungsberechtigten eines Drittels der Schülerinnen und Schüler einer
 Klasse können von der Klassenlehrerin oder dem Klassenlehrer die Durchführung eines Elternabends verlangen.
-§ 39
-Informationspflicht
-1
-Die Erziehungsberechtigten sind verpflichtet, die Klassenlehrerin oder den
-Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
+2
+Sie nehmen an Elternveranstaltungen und Gesprächen teil, die von einer
+Lehr- oder Fachperson oder von der Schulleitung angeordnet werden. Verpflichtende Veranstaltungen und ordentliche Gespräche werden frühzeitig
+angekündigt. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -704,6 +703,15 @@ GS 34.0968
 
 642.11
 
+§ 39
+Informationspflicht
+1
+Die Erziehungsberechtigten sind verpflichtet, die Klassenlehrerin oder den
+Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
+§ 39bis * Vereinbarungen
+1
+Die Schulleitung kann mit den Erziehungsberechtigten und den Schülerinnen
+und Schülern Vereinbarungen zur Erreichung gemeinsamer Bildungs- und Erziehungsziele schliessen.
 § 39a * Kostenbeiträge der Erziehungsberechtigten
 1
 Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms als Beitrag an die Kosten von Schulveranstaltungen ausserhalb des Unterrichts sowie von Lagern die effektiven
@@ -731,12 +739,21 @@ a. * Er nimmt zuhanden der Rektorin oder des Rektors Stellung zur Organisation d
 b. * Er nimmt zu schulinternen Erlassen Stellung.
 c. * Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat und seine
 Vertretung bei der Anstellung von Schulleitungsmitgliedern.
-*
-d.
-Er wählt seine Ansprechperson gegenüber der Amtlichen Kantonalkonferenz der Lehrerinnen und Lehrer.
-2
+d. * Er wählt seine Ansprechperson gegenüber der Amtlichen Kantonalkonferenz der Lehrerinnen und Lehrer.
+6) SGS 640
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+15
+
 Er bespricht seine Aufgabenerfüllung und die Beteiligung der Schulleitung an
 den Konventen vorgängig mit dieser. *
+2
+
 § 42
 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
 1
@@ -749,25 +766,13 @@ b.
 weitere Rechte und Pflichten der Mitglieder;
 c.
 die Leitung und das Protokoll;
-6) SGS 640
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-15
-
-642.11
-
 d.
-
 den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden Schulpersonals;
-die Wahl seiner Vertretung im Schulrat sowie im Anstellungsverfahren der
+e. * die Wahl seiner Vertretung im Schulrat sowie im Anstellungsverfahren der
 Schulleitungsmitglieder; die Vertretung besteht aus höchstens 2 Personen;
+*
+f.
 die Wahl seiner Ansprechperson gegenüber der Amtlichen Kantonalkonferenz der Lehrerinnen und Lehrer.
-
-e. *
-f. *
 
 6 Leitung *
 6.1 Schulleitung
@@ -786,6 +791,17 @@ Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheit
 
 …
 
+7) SGS 640
+8) SGS 647.12
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+16
+
+642.11
+
 § 45 *
 Pflichtenheft
 1
@@ -800,22 +816,8 @@ b.
 Sie sorgen für die Integration der Schulsozialarbeit am Schulstandort.
 c.
 Sie bewilligen Massnahmen der Speziellen Förderung in ihrem Zuständigkeitsbereich.
-7) SGS 640
-8) SGS 647.12
-9) SGS 640
-10) SGS 647.12
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-16
-
-642.11
-
-Der Aufgabenkatalog kann ergänzt werden und wird dem Bedarf entsprechend ressourciert.
 3
-
+Der Aufgabenkatalog kann ergänzt werden und wird dem Bedarf entsprechend ressourciert.
 § 45a * Jährliche Finanzkompetenz
 1
 Die Schulleitung hat eine jährliche Finanzkompetenz von höchstens
@@ -840,10 +842,23 @@ Ihr obliegen zudem insbesondere folgende Aufgaben: *
 a. * …
 b. * Sie wählt einen Vorstand, der aus maximal 5 Mitgliedern besteht. Dabei
 beachtet sie eine regional angemessene Vertretung der Sekundarschulkreise.
-c. * Sie erlässt in Absprache mit dem Amt für Volksschulen eine Geschäftsordnung.
-4
+*
+c.
+Sie erlässt in Absprache mit dem Amt für Volksschulen eine Geschäftsordnung.
+9) SGS 640
+10) SGS 647.12
+11) SGS 640
+12) SGS 640
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+17
+
 …*
-5
 Der Vorstand hat folgende Aufgaben: *
 a. * Er orientiert die Schulleitungen über geplante und laufende Aktivitäten
 und unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei
@@ -853,24 +868,16 @@ Rücksprache mit dem Amt für Volksschulen die Konrektorinnen und Konrektoren so
 den erweiterten Schulleitungskonferenzen ein und leitet diese.
 ater. * Er ist verantwortlich für Vernehmlassungen und Stellungnahmen gemäss
 § 82e Abs. 2 Bst. e Bildungsgesetz13).
-b. * Er bestimmt ein Präsidium; Co-Präsidien sind möglich.
-11) SGS 640
-12) SGS 640
-13) SGS 640
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-17
-
-642.11
-
-c. *
-
+*
+b.
+Er bestimmt ein Präsidium; Co-Präsidien sind möglich.
+*
+c.
 Er teilt seinen Mitgliedern in Absprache mit dem Amt für Volksschulen die
 ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen
 zulasten des Kantons zu.
+4
+5
 
 6.2 Schulrat
 § 47
@@ -892,24 +899,9 @@ Jährliche Finanzkompetenz
 1
 Der Schulrat hat eine jährliche Finanzkompetenz von höchstens CHF 1'000.–
 zulasten des Kantons.
-6.3 Amt für Volksschulen
-§ 51
-Aufgaben
-1
-Das Amt für Volksschulen hat in der Führung der Schulen der Sekundarstufe I die in § 82j des Bildungsgesetzes vom 2. Juni 200215) der Bildungs-, Kulturund Sportdirektion zugeordneten Aufgaben. *
-2
-Es hat zudem insbesondere folgende Aufgaben: *
-a.
-die Steuerung der Sekundarstufe I, insbesondere die Budgetierung in Zusammenarbeit mit dem Generalsekretariat der BKSD;
-b. * …
-c. * die Genehmigung der Klassenbildung zuhanden der Direktionsvorsteherin oder des Direktionsvorstehers sowie die Genehmigung von Ausnahmen der Kursbildung der Sekundarstufe I;
-d.
-die Bewilligung und Beaufsichtigung der Privatschulen und der privaten
-Schulung auf der Sekundarstufe I;
-e. * …
-f. * das Führen von regelmässigen Entwicklungsgesprächen;
+
+13) SGS 640
 14) SGS 640
-15) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -919,8 +911,27 @@ GS 34.0968
 
 642.11
 
+6.3 Amt für Volksschulen
+§ 51
+Aufgaben
+1
+Das Amt für Volksschulen hat in der Führung der Schulen der Sekundarstufe I die in § 82j des Bildungsgesetzes vom 2. Juni 200215) der Bildungs-, Kulturund Sportdirektion zugeordneten Aufgaben. *
+2
+Es hat zudem insbesondere folgende Aufgaben: *
+a.
+die Steuerung der Sekundarstufe I, insbesondere die Budgetierung in Zusammenarbeit mit dem Generalsekretariat der BKSD;
+*
+b.
+…
+c. * die Genehmigung der Klassenbildung zuhanden der Direktionsvorsteherin oder des Direktionsvorstehers sowie die Genehmigung von Ausnahmen der Kursbildung der Sekundarstufe I;
+d.
+die Bewilligung und Beaufsichtigung der Privatschulen und der privaten
+Schulung auf der Sekundarstufe I;
+*
+e.
+…
+f. * das Führen von regelmässigen Entwicklungsgesprächen;
 g.
-
 die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen und des nicht unterrichtenden Schulpersonals;
 h. * die Antragsstellung zu Lehrplänen zuhanden des Bildungsrats;
 i.
@@ -941,12 +952,22 @@ p. * …
 q. * den Erlass von Reglementen für die Sekundarschulen.
 r. * …
 s. * …
-3
+15) SGS 640
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+19
+
+642.11
+
 Es entscheidet auf Antrag der Schulleitung über Ausnahmen in Bezug auf
 Regelungen in dieser Verordnung. *
 4
 Es ist zuständig für alle Belange der Sekundarstufe I, die durch Gesetz und
 die Verordnung nicht anderen Organen übertragen sind. *
+3
 
 7 Disziplinarwesen
 § 52 *
@@ -968,15 +989,7 @@ schriftlicher Verweis zuhanden der Erziehungsberechtigten;
 *
 g.
 ...
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-19
 h.
-
 vorübergehendes Einziehen von Gegenständen, welche die körperliche,
 seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
 i.
@@ -999,17 +1012,27 @@ zusätzliche Arbeit in der schulfreien Zeit;
 b.
 befristeter Ausschluss von einzelnen Schulfächern;
 c. * …
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+20
+
+642.11
+
 d.
+e. *
+f. *
+
 Versetzung in eine andere Klasse;
-*
-e.
 Androhung des Schulausschlusses bis zu 8 Wochen;
-f. * Schulausschluss von bis zu 8 Wochen nach Anhörung des Amts für
+Schulausschluss von bis zu 8 Wochen nach Anhörung des Amts für
 Volksschulen, wobei die Schulleitung für die Dauer des Ausschlusses
 angemessene Beschäftigungs- und Betreuungsmassnahmen verfügt;
-*
-g.
 unbefristeter Schulausschluss in Absprache mit dem Amt für Volksschulen und nach vorgängiger Anhörung der Kindes- und Erwachsenenschutzbehörde.
+
+g. *
+
 § 53a *
 
 …
@@ -1020,15 +1043,6 @@ Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieher
 2
 Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
 oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-20
-
 § 53c * Rechtliches Gehör
 1
 Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 52 Abs. 1 Bst. d–h und § 53 vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich. *
@@ -1048,6 +1062,16 @@ Stelle mit Integrativer Schulung in Regelklassen gefördert.16)
 § 54a *
 
 …
+
+16) Fassung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+21
+
+642.11
 
 § 54b * Übergangsbestimmung zur Änderung vom 23. Mai 2017
 1
@@ -1070,7 +1094,7 @@ Verordnung vom 28. August 200119) über das Werkjahr.
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
-16) Fassung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+
 17) GS 22.426, SGS 647.22
 18) GS 28.773, SGS 642.13
 19) GS 34.250, SGS 642.53
@@ -1081,7 +1105,7 @@ GS 34.0968
 
 642.11
 
-21
+22
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -1480,7 +1504,7 @@ GS 34.0968
 
 642.11
 
-22
+23
 Beschlussdatum
 
 Inkraft seit
@@ -1907,7 +1931,7 @@ GS 34.0968
 
 642.11
 
-23
+24
 Beschlussdatum
 
 Inkraft seit
@@ -2334,7 +2358,7 @@ GS 34.0968
 
 642.11
 
-24
+25
 Beschlussdatum
 
 Inkraft seit
@@ -2761,7 +2785,7 @@ GS 34.0968
 
 642.11
 
-25
+26
 Beschlussdatum
 
 Inkraft seit
@@ -3188,7 +3212,7 @@ GS 34.0968
 
 642.11
 
-26
+27
 Beschlussdatum
 
 Inkraft seit
@@ -3239,13 +3263,33 @@ eingefügt
 
 GS 2024.023
 
+17.06.2025
+
+01.08.2025
+
+§ 38 Abs. 2
+
+eingefügt
+
+GS 2025.027
+
+17.06.2025
+
+01.08.2025
+
+§ 39bis
+
+eingefügt
+
+GS 2025.027
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
 
 642.11
 
-27
+28
 
 Änderungstabelle - Nach Paragraf
 Element
@@ -3644,7 +3688,7 @@ GS 34.0968
 
 642.11
 
-28
+29
 Element
 
 Beschlussdatum
@@ -4071,7 +4115,7 @@ GS 34.0968
 
 642.11
 
-29
+30
 Element
 
 Beschlussdatum
@@ -4498,7 +4542,7 @@ GS 34.0968
 
 642.11
 
-30
+31
 Element
 
 Beschlussdatum
@@ -4618,6 +4662,26 @@ GS 2024.003
 aufgehoben
 
 GS 2024.003
+
+§ 38 Abs. 2
+
+17.06.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.027
+
+§ 39bis
+
+17.06.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.027
 
 § 39a
 
@@ -4899,6 +4963,23 @@ aufgehoben
 
 GS 2024.003
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+32
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 46 Abs. 5
 
 19.12.2023
@@ -4918,23 +4999,6 @@ GS 2024.003
 geändert
 
 GS 2024.003
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-31
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 46 Abs. 5, Bst. abis.
 
@@ -5326,6 +5390,23 @@ geändert
 
 GS 2024.003
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+33
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 53c Abs. 2
 
 19.12.2023
@@ -5345,23 +5426,6 @@ GS 2024.003
 eingefügt
 
 GS 2014.017
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-32
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 54a
 
