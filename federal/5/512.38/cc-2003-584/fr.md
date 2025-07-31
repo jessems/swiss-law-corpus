@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Ordonnance du 29 octobre 2003 concernant le sport militaire"
 short: "OAHST"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-584-20230101-fr-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2003-584-20250801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Ordonnance<br>concernant le sport militaire[^1]
 
-du 29 octobre 2003 (État le 1<sup>er</sup> janvier 2023)
+du 29 octobre 2003 (État le 1<sup>er</sup> août 2025)
 
 Le Conseil fédéral suisse,
 
@@ -89,7 +89,7 @@ L’organisation de concours du CISM en Suisse doit se faire conformément aux d
 Sont reconnues comme grandes manifestations internationales de sport militaire:
 
 - a. Patrouille des Glaciers (PDG);
-- b.[^15] …
+- b.[^15] Concours d’armée (CA);
 - c. Swiss Tank Challenge (STC);
 - d. Swiss Air Force Competition (SAFC).
 
@@ -339,7 +339,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2004.
 [^12]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
 [^13]: Nouvelle expression selon l’annexe 7 ch. 2 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
 [^14]: Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
-[^15]: Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 433).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
 [^17]: Introduit par le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 21).
 [^18]: Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2761).
