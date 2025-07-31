@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Legge federale del 16 dicembre 2005 sugli stranieri e la loro integrazione (LStrI)"
 short: "LStrI"
 lang: "it"
-version: "2025-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250615/it/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250615-it-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250801-it-xml-20.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli stranieri e la loro integrazione
 
 (LStrI)[^1]
 
-del 16 dicembre 2005 (Stato 15 giugno 2025)
+del 16 dicembre 2005 (Stato 1° agosto 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2779,19 +2779,43 @@ Qualora non garantisca una protezione adeguata, allo Stato terzo possono essere 
 
 ###### Art. 111i[^566]
 
+###### Art. 111j[^567]
+
+<sup>1–5</sup> ...[^568]
+
+<sup>6</sup>
+
+Ai sensi dei capoversi 1 e 2 sono considerati:
+
+- a.
+  reati di terrorismo:
+  - 1. pubblica intimidazione (art. 258 CP[^569]),
+  - 2. pubblica istigazione a un crimine o alla violenza (art. 259 CP),
+  - 3. sommossa (art. 260 CP),
+  - 4. atti preparatori punibili (art. 260<sup>bis</sup> CP),
+  - 5. organizzazioni criminali e terroristiche (art. 260<sup>ter</sup> CP),
+  - 6. messa in pericolo della sicurezza pubblica con armi (art. 260<sup>quater</sup> CP),
+  - 7. finanziamento del terrorismo (art. 260<sup>quinquies</sup> CP),
+  - 8. reclutamento, addestramento e viaggi finalizzati alla commissione di un reato di terrorismo (art. 260<sup>sexies</sup> CP),
+  - 9. associazioni illecite (art. 275<sup>ter</sup> CP[^570]),
+  - 10. divieto di organizzazioni (art. 74 della legge federale del 25 settembre 2015[^571] sulle attività informative),
+  - 11. reati ai sensi dell’articolo 2 della legge federale del 12 dicembre 2014[^572] che vieta i gruppi «Al‑Qaïda» e «Stato islamico» nonché le organizzazioni associate, e
+  - 12. atti di violenza criminali volti a intimidire la popolazione o a costringere uno Stato o un’organizzazione internazionale a fare o ad omettere un atto;
+- b. reati gravi: i reati elencati nell’allegato 1 della legge del 12 giugno 2009[^573] sullo scambio di informazioni con gli Stati Schengen.
+
 # Capitolo 15: Rimedi giuridici
 
-###### Art. 112 ...[^567]
+###### Art. 112 ...[^574]
 
 <sup>1</sup> La procedura delle autorità federali è retta dalle disposizioni generali sull’organizzazione giudiziaria federale.
 
 <sup>2</sup> Le disposizioni relative alla sospensione dei termini non si applicano alle procedure previste negli articoli 65 e 76 capoverso 1 lettera b numero 5.
 
-###### Art. 113 e 114[^568]
+###### Art. 113 e 114[^575]
 
 # Capitolo 16: Disposizioni penali e sanzioni amministrative
 
-## Sezione 1: Disposizioni penali[^569]
+## Sezione 1: Disposizioni penali[^576]
 
 ###### Art. 115 Entrata, partenza o soggiorno illegali e attività lucrativa senza autorizzazione
 
@@ -2804,15 +2828,15 @@ Qualora non garantisca una protezione adeguata, allo Stato terzo possono essere 
 - c. esercita senza permesso un’attività lucrativa in Svizzera;
 - d. entra o lascia la Svizzera senza passare per un posto di confine prescritto (art. 7).
 
-<sup>2</sup> È punito con la stessa pena lo straniero che, lasciata la Svizzera o le zone di transito internazionali degli aeroporti, entra o fa preparativi per entrare nel territorio nazionale di un altro Stato violando le disposizioni ivi vigenti in materia d’entrata.[^570]
+<sup>2</sup> È punito con la stessa pena lo straniero che, lasciata la Svizzera o le zone di transito internazionali degli aeroporti, entra o fa preparativi per entrare nel territorio nazionale di un altro Stato violando le disposizioni ivi vigenti in materia d’entrata.[^577]
 
 <sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa.
 
-<sup>4</sup> Se è pendente una procedura di allontanamento o di espulsione, il procedimento penale avviato esclusivamente in seguito a un reato di cui al capoverso 1 lettera a, b o d è sospeso fino alla chiusura definitiva della procedura di allontanamento o di espulsione. Se è prevista una procedura di allontanamento o di espulsione, il procedimento penale può essere sospeso.[^571]
+<sup>4</sup> Se è pendente una procedura di allontanamento o di espulsione, il procedimento penale avviato esclusivamente in seguito a un reato di cui al capoverso 1 lettera a, b o d è sospeso fino alla chiusura definitiva della procedura di allontanamento o di espulsione. Se è prevista una procedura di allontanamento o di espulsione, il procedimento penale può essere sospeso.[^578]
 
-<sup>5</sup> Se la pronuncia o l’esecuzione di una pena prevista per un reato di cui al capoverso 1 lettera a, b o d ostacola l’immediata esecuzione di una decisione, passata in giudicato, di allontanamento o di espulsione, l’autorità competente prescinde dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^572]
+<sup>5</sup> Se la pronuncia o l’esecuzione di una pena prevista per un reato di cui al capoverso 1 lettera a, b o d ostacola l’immediata esecuzione di una decisione, passata in giudicato, di allontanamento o di espulsione, l’autorità competente prescinde dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^579]
 
-<sup>6</sup> I capoversi 4 e 5 non si applicano se lo straniero è di nuovo entrato in Svizzera violando un divieto d’entrata o se con il suo comportamento ha impedito l’esecuzione dell’allontanamento o dell’espulsione.[^573]
+<sup>6</sup> I capoversi 4 e 5 non si applicano se lo straniero è di nuovo entrato in Svizzera violando un divieto d’entrata o se con il suo comportamento ha impedito l’esecuzione dell’allontanamento o dell’espulsione.[^580]
 
 ###### Art. 116 Incitazione all’entrata, alla partenza o al soggiorno illegali
 
@@ -2821,28 +2845,28 @@ Qualora non garantisca una protezione adeguata, allo Stato terzo possono essere 
 È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque:
 
 - a. in Svizzera o all’estero, facilita o aiuta a preparare l’entrata, la partenza o il soggiorno illegali di uno straniero;
-- a<sup>bis</sup>.[^574] dalla Svizzera, facilita o aiuta a preparare l’entrata, il transito, la partenza o il soggiorno illegali di uno straniero in uno Stato Schengen;
+- a<sup>bis</sup>.[^581] dalla Svizzera, facilita o aiuta a preparare l’entrata, il transito, la partenza o il soggiorno illegali di uno straniero in uno Stato Schengen;
 - b. procura un’attività lucrativa in Svizzera a uno straniero sprovvisto del permesso necessario;
-- c.[^575] facilita o aiuta a preparare l’entrata illegale di uno straniero nel territorio nazionale di un altro Stato, violando le disposizioni ivi vigenti in materia d’entrata, dopo che questi ha lasciato la Svizzera o le zone di transito internazionali degli aeroporti.
+- c.[^582] facilita o aiuta a preparare l’entrata illegale di uno straniero nel territorio nazionale di un altro Stato, violando le disposizioni ivi vigenti in materia d’entrata, dopo che questi ha lasciato la Svizzera o le zone di transito internazionali degli aeroporti.
 
-<sup>2</sup> ...[^576]
+<sup>2</sup> ...[^583]
 
 <sup>3</sup>
 
-La pena è una pena detentiva sino a cinque anni o una pena pecuniaria se l’autore:[^577]
+La pena è una pena detentiva sino a cinque anni o una pena pecuniaria se l’autore:[^584]
 
 - a. ha agito nell’intento di procurare a sé o ad altri un indebito arricchimento; o
 - b. ha agito per un’associazione o un gruppo di persone costituitosi per commettere ripetutamente tali atti.
 
 ###### Art. 117 Impiego di stranieri sprovvisti di permesso
 
-<sup>1</sup> Chiunque, in qualità di datore di lavoro, impiega intenzionalmente stranieri non autorizzati a esercitare un’attività lucrativa in Svizzera o fa capo in Svizzera a servizi transfrontalieri prestati da una persona che non dispone del relativo permesso, è punito con una pena detentiva fino a un anno o con una pena pecuniaria. Nei casi gravi, la pena è una pena detentiva sino a tre anni o una pena pecuniaria. ...[^578]
+<sup>1</sup> Chiunque, in qualità di datore di lavoro, impiega intenzionalmente stranieri non autorizzati a esercitare un’attività lucrativa in Svizzera o fa capo in Svizzera a servizi transfrontalieri prestati da una persona che non dispone del relativo permesso, è punito con una pena detentiva fino a un anno o con una pena pecuniaria. Nei casi gravi, la pena è una pena detentiva sino a tre anni o una pena pecuniaria. ...[^585]
 
-<sup>2</sup> Chiunque è già stato oggetto di una condanna passata in giudicato ai sensi del capoverso 1 ed entro cinque anni commette nuovamente un reato secondo il capoverso 1, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. ...[^579]
+<sup>2</sup> Chiunque è già stato oggetto di una condanna passata in giudicato ai sensi del capoverso 1 ed entro cinque anni commette nuovamente un reato secondo il capoverso 1, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. ...[^586]
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.[^580]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.[^587]
 
-###### Art. 117a[^581] Violazione degli obblighi riguardanti l’annuncio dei posti vacanti
+###### Art. 117a[^588] Violazione degli obblighi riguardanti l’annuncio dei posti vacanti
 
 <sup>1</sup> Chiunque viola intenzionalmente l’obbligo di annunciare i posti di lavoro vacanti (art. 21*a* cpv. 3) o l’obbligo di condurre un colloquio di assunzione o un test di attitudine professionale (art. 21*a* cpv. 4), è punito con la multa fino a 40 000 franchi.
 
@@ -2856,7 +2880,7 @@ La pena è una pena detentiva sino a cinque anni o una pena pecuniaria se l’au
 
 <sup>3</sup>
 
-La pena è una pena detentiva sino a cinque anni o una pena pecuniaria se l’autore:[^582]
+La pena è una pena detentiva sino a cinque anni o una pena pecuniaria se l’autore:[^589]
 
 - a. ha agito al fine di procurare a sé o ad altri un indebito arricchimento; o
 - b. ha agito per un’associazione o un gruppo costituitisi per commettere tali reati in modo continuato.
@@ -2883,14 +2907,14 @@ Si può prescindere dal procedimento penale, dal rinvio a giudizio o dalla puniz
 - c. senza il necessario permesso, trasferisce la sua residenza in un altro Cantone (art. 37);
 - d. disattende le condizioni connesse al permesso (art. 32, 33 e 35);
 - e. viola l’obbligo di cooperare all’acquisizione dei documenti d’identità (art. 90 lett. c);
-- f.[^583] viola l’obbligo di notifica di cui all’articolo 85*a* capoversi 2 e 3<sup>bis</sup> o non ne osserva le condizioni (art. 85*a* cpv. 2–3<sup>bis</sup>);
-- g.[^584] si oppone ai controlli degli organi di controllo di cui all’articolo 85*a* capoverso 4 o li rende impossibili.
+- f.[^590] viola l’obbligo di notifica di cui all’articolo 85*a* capoversi 2 e 3<sup>bis</sup> o non ne osserva le condizioni (art. 85*a* cpv. 2–3<sup>bis</sup>);
+- g.[^591] si oppone ai controlli degli organi di controllo di cui all’articolo 85*a* capoverso 4 o li rende impossibili.
 
 <sup>2</sup> Il Consiglio federale può prevedere multe fino a 5000 franchi per infrazioni alle disposizioni d’esecuzione della presente legge.
 
-###### Art. 120a a 120c [^585]
+###### Art. 120a a 120c [^592]
 
-###### Art. 120d[^586] Trattamento indebito di dati personali nei sistemi d’informazione
+###### Art. 120d[^593] Trattamento indebito di dati personali nei sistemi d’informazione
 
 È punito con la multa chi intenzionalmente, quale collaboratore di un’autorità competente per il trattamento dei dati, tratta i dati personali:
 
@@ -2900,15 +2924,15 @@ Si può prescindere dal procedimento penale, dal rinvio a giudizio o dalla puniz
 - d. del CIR per uno scopo diverso da quelli di cui agli articoli 110a–110d;
 - e. del MID per uno scopo diverso da quelli di cui agli articoli 110f e 110g.
 
-###### Art. 120e[^587] Perseguimento penale
+###### Art. 120e[^594] Perseguimento penale
 
 <sup>1</sup> Le infrazioni di cui agli articoli 115–120 e 120*d* sono perseguite e giudicate dai Cantoni. Se un’infrazione è stata commessa in più Cantoni, la competenza spetta al Cantone che per primo ha iniziato il perseguimento.
 
-<sup>2</sup> ...[^588]
+<sup>2</sup> ...[^595]
 
-## Sezione 2: Sanzioni amministrative[^589]
+## Sezione 2: Sanzioni amministrative[^596]
 
-###### Art. 121[^590] Messa al sicuro e confisca di documenti
+###### Art. 121[^597] Messa al sicuro e confisca di documenti
 
 <sup>1</sup> Conformemente alle istruzioni della SEM, le autorità e i servizi amministrativi possono confiscare i documenti di viaggio e d’identità falsi o falsificati, nonché i documenti di viaggio e d’identità autentici se vi sono indizi concreti per ritenere che vengano utilizzati abusivamente, oppure possono metterli al sicuro per riconsegnarli all’avente diritto.
 
@@ -2916,7 +2940,7 @@ Si può prescindere dal procedimento penale, dal rinvio a giudizio o dalla puniz
 
 <sup>3</sup> Sono considerati documenti d’identità ai sensi del capoverso 1 i documenti di legittimazione o qualsiasi altro documento che possa fornire indicazioni sull’identità dello straniero.
 
-###### Art. 122 Violazioni commesse dai datori di lavoro[^591]
+###### Art. 122 Violazioni commesse dai datori di lavoro[^598]
 
 <sup>1</sup> L’autorità competente respinge o accoglie solo in parte le domande di ammissione a favore di lavoratori stranieri che non hanno diritto al rilascio di un permesso, se le stesse sono presentate da un datore di lavoro che ha violato reiteratamente la presente legge.
 
@@ -2924,11 +2948,11 @@ Si può prescindere dal procedimento penale, dal rinvio a giudizio o dalla puniz
 
 <sup>3</sup> Le spese non coperte occasionate all’ente pubblico dal sostentamento, dall’infortunio, dalla malattia oppure dal viaggio di ritorno del lavoratore straniero non autorizzato a esercitare un’attività lucrativa sono a carico del datore di lavoro che lo ha assunto o che aveva l’intenzione di assumerlo.
 
-###### Art. 122a[^592] Violazioni dell’obbligo di diligenza delle imprese di trasporto aereo
+###### Art. 122a[^599] Violazioni dell’obbligo di diligenza delle imprese di trasporto aereo
 
-<sup>1</sup> Alle imprese di trasporto aereo che violano l’obbligo di diligenza di cui all’articolo 92 capoverso 1 sono addebitati 4000 franchi per passeggero sprovvisto dei documenti di viaggio, delle autorizzazioni ai viaggi ETIAS, dei visti o dei titoli di soggiorno necessari. Nei casi gravi l’importo addebitato è di 16 000 franchi per passeggero. Nei casi di lieve entità si può prescindere dal procedimento.[^593]
+<sup>1</sup> Alle imprese di trasporto aereo che violano l’obbligo di diligenza di cui all’articolo 92 capoverso 1 sono addebitati 4000 franchi per passeggero sprovvisto dei documenti di viaggio, delle autorizzazioni ai viaggi ETIAS, dei visti o dei titoli di soggiorno necessari. Nei casi gravi l’importo addebitato è di 16 000 franchi per passeggero. Nei casi di lieve entità si può prescindere dal procedimento.[^600]
 
-<sup>2</sup> Una violazione dell’obbligo di diligenza è presunta se l’impresa di trasporto aereo trasporta passeggeri sprovvisti dei documenti di viaggio, delle autorizzazioni ai viaggi ETIAS, dei visti o dei titoli di soggiorno necessari per l’entrata nello spazio Schengen o per il transito nelle zone di transito internazionali degli aeroporti e ai quali è rifiutata l’entrata.[^594]
+<sup>2</sup> Una violazione dell’obbligo di diligenza è presunta se l’impresa di trasporto aereo trasporta passeggeri sprovvisti dei documenti di viaggio, delle autorizzazioni ai viaggi ETIAS, dei visti o dei titoli di soggiorno necessari per l’entrata nello spazio Schengen o per il transito nelle zone di transito internazionali degli aeroporti e ai quali è rifiutata l’entrata.[^601]
 
 <sup>3</sup>
 
@@ -2939,17 +2963,17 @@ Non vi è violazione dell’obbligo di diligenza se l’impresa di trasporto aer
   - 1. la falsificazione o la contraffazione di un documento di viaggio, di un visto o di un titolo di soggiorno non era manifestamente riconoscibile,
   - 2. non era manifestamente riconoscibile che un documento di viaggio, un visto o un titolo di soggiorno non appartenesse al passeggero,
   - 3. in base al timbro sul documento di viaggio non era possibile determinare con chiarezza i giorni di soggiorno o gli ingressi autorizzati,
-  - 4.[^595] ha adottato tutte le misure organizzative necessarie e ragionevolmente esigibili per impedire il trasporto di persone sprovviste dei documenti di viaggio, delle autorizzazioni ai viaggi ETIAS, dei visti o dei titoli di soggiorno necessari per l’entrata nello spazio Schengen o il transito nelle zone di transito internazionali degli aeroporti,
-  - 5.[^596] a causa di un guasto dell’ETIAS non è stato possibile verificare se sussisteva un’autorizzazione ai viaggi ETIAS valida;
+  - 4.[^602] ha adottato tutte le misure organizzative necessarie e ragionevolmente esigibili per impedire il trasporto di persone sprovviste dei documenti di viaggio, delle autorizzazioni ai viaggi ETIAS, dei visti o dei titoli di soggiorno necessari per l’entrata nello spazio Schengen o il transito nelle zone di transito internazionali degli aeroporti,
+  - 5.[^603] a causa di un guasto dell’ETIAS non è stato possibile verificare se sussisteva un’autorizzazione ai viaggi ETIAS valida;
 - b. rende verosimile di essere stata costretta a trasportare il passeggero.
 
 <sup>4</sup> Il Consiglio federale può prevedere deroghe all’addebito di cui al capoverso 1, in particolare in situazioni di guerra o in caso di catastrofi naturali.
 
-###### Art. 122b[^597] Violazioni dell’obbligo di comunicazione delle imprese di trasporto aereo
+###### Art. 122b[^604] Violazioni dell’obbligo di comunicazione delle imprese di trasporto aereo
 
 <sup>1</sup> Alle imprese di trasporto aereo sono addebitati 4000 franchi per ogni volo per il quale hanno violato l’obbligo di comunicazione. Nei casi gravi l’importo addebitato è di 12 000 franchi per volo. Nei casi di lieve entità si può prescindere dal procedimento.
 
-<sup>2</sup> Una violazione dell’obbligo di comunicazione è presunta se l’impresa di trasporto aereo non trasmette tempestivamente i dati di cui all’articolo 92*a* capoverso 3 oppure se i dati trasmessi sono incompleti o errati.[^598]
+<sup>2</sup> Una violazione dell’obbligo di comunicazione è presunta se l’impresa di trasporto aereo non trasmette tempestivamente i dati di cui all’articolo 92*a* capoverso 3 oppure se i dati trasmessi sono incompleti o errati.[^605]
 
 <sup>3</sup>
 
@@ -2958,7 +2982,7 @@ Non vi è violazione dell’obbligo di comunicazione se l’impresa di trasporto
 - a. nel caso specifico la trasmissione non era possibile per motivi tecnici a essa non imputabili; o
 - b. ha adottato tutte le misure organizzative necessarie e ragionevolmente esigibili per impedire una violazione dell’obbligo di comunicazione.
 
-###### Art. 122c[^599] Disposizioni comuni relative alle sanzioni nei confronti delle imprese di trasporto aereo
+###### Art. 122c[^606] Disposizioni comuni relative alle sanzioni nei confronti delle imprese di trasporto aereo
 
 <sup>1</sup> Gli articoli 122*a* e 122*b* si applicano indipendentemente dal fatto che l’obbligo di diligenza o di comunicazione sia stato violato in Svizzera o all’estero.
 
@@ -2966,10 +2990,10 @@ Non vi è violazione dell’obbligo di comunicazione se l’impresa di trasporto
 
 <sup>3</sup>
 
-La procedura è retta dalla legge federale del 20 dicembre 1968[^600] sulla procedura amministrativa. Il procedimento deve essere avviato:
+La procedura è retta dalla legge federale del 20 dicembre 1968[^607] sulla procedura amministrativa. Il procedimento deve essere avviato:
 
 - a. in caso di violazione dell’obbligo di diligenza: entro due anni dal rifiuto dell’entrata;
-- b.[^601] in caso di violazione dell’obbligo di comunicazione: entro due anni dalla data in cui i dati avrebbero dovuto essere trasmessi conformemente all’articolo 92*a* capoverso 1.
+- b.[^608] in caso di violazione dell’obbligo di comunicazione: entro due anni dalla data in cui i dati avrebbero dovuto essere trasmessi conformemente all’articolo 92*a* capoverso 1.
 
 # Capitolo 17: Emolumenti
 
@@ -2989,9 +3013,9 @@ La procedura è retta dalla legge federale del 20 dicembre 1968[^600] sulla proc
 
 <sup>2</sup> I Cantoni emanano le disposizioni necessarie per l’applicazione della presente legge.
 
-###### Art. 124a[^602] Relazione tra l’espulsione e la direttiva 2008/115/CE
+###### Art. 124a[^609] Relazione tra l’espulsione e la direttiva 2008/115/CE
 
-La direttiva 2008/115/CE[^603] non si applica alla decisione e all’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^604] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^605].
+La direttiva 2008/115/CE[^610] non si applica alla decisione e all’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^611] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^612].
 
 ###### Art. 125 Abrogazione e modifica del diritto vigente
 
@@ -3007,13 +3031,13 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>4</sup> Se più favorevoli all’autore, le disposizioni penali della presente legge si applicano anche alle infrazioni commesse prima della sua entrata in vigore.
 
-<sup>5</sup> L’articolo 102*e* vale unicamente per gli accordi di transito e di riammissione conclusi dopo il 1° marzo 1999.[^606]
+<sup>5</sup> L’articolo 102*e* vale unicamente per gli accordi di transito e di riammissione conclusi dopo il 1° marzo 1999.[^613]
 
-<sup>6</sup> Gli articoli 108 e 109 decadono con l’entrata in vigore della legge federale del 20 giugno 2003[^607] sul sistema d’informazione per il settore degli stranieri e dell’asilo.
+<sup>6</sup> Gli articoli 108 e 109 decadono con l’entrata in vigore della legge federale del 20 giugno 2003[^614] sul sistema d’informazione per il settore degli stranieri e dell’asilo.
 
-###### Art. 126a[^608] Disposizioni transitorie relative alla modifica del 16 dicembre 2005 della LAsi[^609]
+###### Art. 126a[^615] Disposizioni transitorie relative alla modifica del 16 dicembre 2005 della LAsi[^616]
 
-<sup>1</sup> Se, prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, sorge un motivo per l’allestimento di un conteggio intermedio o finale secondo l’articolo 87 LAsi nel tenore del 26 giugno 1998[^610], il conteggio intermedio o finale e la liquidazione del saldo sono effettuati secondo il diritto previgente.
+<sup>1</sup> Se, prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, sorge un motivo per l’allestimento di un conteggio intermedio o finale secondo l’articolo 87 LAsi nel tenore del 26 giugno 1998[^617], il conteggio intermedio o finale e la liquidazione del saldo sono effettuati secondo il diritto previgente.
 
 <sup>2</sup> Il Consiglio federale disciplina la procedura di conteggio, nonché l’entità e la durata del contributo speciale e del prelevamento di valori patrimoniali riguardo agli stranieri ammessi provvisoriamente che esercitavano un’attività lucrativa prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005 e nei cui confronti, al momento di tale entrata in vigore, non è insorto un motivo per l’allestimento di un conteggio finale.
 
@@ -3023,35 +3047,35 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>5</sup> Riguardo agli stranieri ammessi provvisoriamente in Svizzera al momento dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, la Confederazione versa ai Cantoni, per la durata dell’ammissione provvisoria, ma al massimo per sette anni dall’arrivo in Svizzera, le somme forfettarie di cui agli articoli 88 capoversi 1 e 2 e 89 LAsi. La Confederazione versa inoltre ai Cantoni un contributo unico volto in particolare ad agevolare l’integrazione professionale di tali persone. Il Consiglio federale ne stabilisce l’ammontare.
 
-<sup>6</sup> Alle procedure secondo l’articolo 20 capoverso 1 lettera b della legge federale del 26 marzo 1931 concernente la dimora e il domicilio degli stranieri nel tenore del 19 dicembre 2003[^611], pendenti al momento dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, si applica il diritto previgente.
+<sup>6</sup> Alle procedure secondo l’articolo 20 capoverso 1 lettera b della legge federale del 26 marzo 1931 concernente la dimora e il domicilio degli stranieri nel tenore del 19 dicembre 2003[^618], pendenti al momento dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, si applica il diritto previgente.
 
 <sup>7</sup> Se l’ammissione provvisoria di uno straniero è stata soppressa prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005 con decisione passata in giudicato, la Confederazione versa ai Cantoni una somma forfettaria unica di 15 000 franchi, sempreché tale persona non abbia ancora lasciato la Svizzera.
 
-###### Art. 126b[^612] Disposizioni transitorie della modifica dell’11 dicembre 2009
+###### Art. 126b[^619] Disposizioni transitorie della modifica dell’11 dicembre 2009
 
 Fino all’entrata in vigore del sistema nazionale visti, gli articoli 190*c* e 120*d* hanno il tenore seguente:
 
-...[^613]
+...[^620]
 
-###### Art. 126c[^614] Disposizione transitoria della modifica del 20 giugno 2014
+###### Art. 126c[^621] Disposizione transitoria della modifica del 20 giugno 2014
 
 I procedimenti penali amministrativi per violazione dell’obbligo di diligenza o di comunicazione pendenti al momento dell’entrata in vigore della modifica del 20 giugno 2014 della presente legge sono continuati secondo il diritto previgente.
 
-###### Art. 126d[^615] Disposizioni transitorie della modifica del 25 settembre 2015 della LAsi
+###### Art. 126d[^622] Disposizioni transitorie della modifica del 25 settembre 2015 della LAsi
 
 <sup>1</sup> Per i richiedenti l’asilo la cui domanda d’asilo non può essere trattata nei centri della Confederazione si applica per al massimo due anni il diritto anteriore.
 
-<sup>2</sup> Le procedure pendenti di cui agli articoli 76 capoverso 1 lettera b numero 5 e 76*a* capoverso 3 sono rette dagli articoli 80 capoversi 1 terzo periodo e 2<sup>bis</sup>e 80*a* capoversi 1 e 2 della presente legge, nonché dagli articoli 108 capoverso 4, 109 capoverso 3, 110 capoverso 4 lettera b e 111 lettera d LAsi[^616] nella loro versione anteriore.
+<sup>2</sup> Le procedure pendenti di cui agli articoli 76 capoverso 1 lettera b numero 5 e 76*a* capoverso 3 sono rette dagli articoli 80 capoversi 1 terzo periodo e 2<sup>bis</sup>e 80*a* capoversi 1 e 2 della presente legge, nonché dagli articoli 108 capoverso 4, 109 capoverso 3, 110 capoverso 4 lettera b e 111 lettera d LAsi[^623] nella loro versione anteriore.
 
-###### Art. 126e[^617] Disposizioni transitorie della modifica del 25 settembre 2020
+###### Art. 126e[^624] Disposizioni transitorie della modifica del 25 settembre 2020
 
 <sup>1</sup> L’obbligo di essere in possesso di un’autorizzazione ai viaggi ETIAS valida di cui all’articolo 5 capoverso 1 lettera a<sup>bis</sup> non si applica nei sei mesi che seguono l’entrata in vigore della modifica del 25 settembre 2020. Il Consiglio federale può prolungare questo termine.
 
 <sup>2</sup> Nei sei mesi successivi allo scadere del termine di cui al capoverso 1, le autorità competenti per i controlli alla frontiera consentono ai cittadini di uno Stato terzo che non sono in possesso di un’autorizzazione ai viaggi ETIAS valida, benché soggetti a tale obbligo, di entrare in Svizzera purché soddisfino tutte le altre condizioni di cui all’articolo 5 ed entrino per la prima volta nello spazio Schengen durante questi sei mesi. Il Consiglio federale può prolungare questo termine di al massimo sei mesi.
 
-###### Art. 126f[^618]
+###### Art. 126f[^625]
 
-###### Art. 126g[^619] Disposizione transitoria della modifica del 14 giugno 2024
+###### Art. 126g[^626] Disposizione transitoria della modifica del 14 giugno 2024
 
 Alle domande fondate sull’articolo 50 presentate prima dell’entrata in vigore della modifica del 14 giugno 2024 si applica il nuovo diritto.
 
@@ -3059,7 +3083,7 @@ Alle domande fondate sull’articolo 50 presentate prima dell’entrata in vigor
 
 Con l’entrata in vigore degli Accordi riguardanti l’associazione alla normativa di Schengen i seguenti articoli della presente legge sono adattati come segue:
 
-...[^620]
+...[^627]
 
 ###### Art. 128 Referendum ed entrata in vigore
 
@@ -3067,9 +3091,9 @@ Con l’entrata in vigore degli Accordi riguardanti l’associazione alla normat
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2008[^621] <br>Art. 92–95 e 127: 12 dicembre 2008[^622]
+Data dell’entrata in vigore: 1° gennaio 2008[^628] <br>Art. 92–95 e 127: 12 dicembre 2008[^629]
 
-# Disposizioni transitorie della modifica del 14 dicembre 2012[^623]
+# Disposizioni transitorie della modifica del 14 dicembre 2012[^630]
 
 <sup>1</sup> Fatto salvo il capoverso 2, le procedure pendenti al momento dell’entrata in vigore della modifica del 14 dicembre 2012 della presente legge sono rette dal nuovo diritto.
 
@@ -3085,20 +3109,20 @@ Allegato 1
 
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-- a. Accordo del 26 ottobre 2004[^624] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
-- b. Accordo del 26 ottobre 2004[^625] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i Comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Accordo del 17 dicembre 2004[^626] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
-- d. Accordo del 28 aprile 2005[^627] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- e. Protocollo del 28 febbraio 2008[^628] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. Accordo del 26 ottobre 2004[^631] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
+- b. Accordo del 26 ottobre 2004[^632] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i Comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Accordo del 17 dicembre 2004[^633] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
+- d. Accordo del 28 aprile 2005[^634] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- e. Protocollo del 28 febbraio 2008[^635] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 # 2. Accordi di associazione alla normativa di Dublino
 
 Gli accordi di associazione alla normativa di Dublino comprendono:
 
-- a. Accordo del 26 ottobre 2004[^629] tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in uno degli Stati membri o in Svizzera (AAD);
-- b. Accordo del 17 dicembre 2004[^630] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^631] tra la Confederazione Svizzera e la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^632] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
+- a. Accordo del 26 ottobre 2004[^636] tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in uno degli Stati membri o in Svizzera (AAD);
+- b. Accordo del 17 dicembre 2004[^637] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^638] tra la Confederazione Svizzera e la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^639] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
 
 Allegato 2
 
@@ -3108,13 +3132,13 @@ Allegato 2
 
 I
 
-La legge federale del 26 marzo 1931[^633] concernente la dimora e il domicilio degli stranieri è abrogata.
+La legge federale del 26 marzo 1931[^640] concernente la dimora e il domicilio degli stranieri è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^634]
+...[^641]
 
 [^1]: Nuovo testo giusta la cifra I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
 [^2]: RS 101
@@ -3682,71 +3706,78 @@ Le leggi federali qui appresso sono modificate come segue:
 [^564]: Nuovo testo giusta l’all. 1 n. 1 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 636; FF 2020 3117).
 [^565]: Abrogato dal n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
 [^566]: Abrogato dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^567]: Abrogata dalla cifra I n. 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, con effetto dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
-[^568]: Abrogati dalla cifra I n. 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, con effetto dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
-[^569]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^570]: Nuovo testo giusta la cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^571]: Nuovo testo giusta la cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^572]: Introdotto dalla cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^573]: Introdotto dalla cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^574]: Introdotta dalla cifra I della LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011 (RU 2010 5755; FF 2009 7737).
-[^575]: Nuovo testo giusta la cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^576]: Abrogato dalla cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^577]: Nuovo testo giusta la cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^578]: Terzo per. abrogato dalla cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^579]: Secondo per. abrogato dalla cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^580]: Introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-[^581]: Introdotto dalla cifra I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
-[^582]: Nuovo testo giusta la cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^583]: Introdotta dalla cifra I della LF del 16 dic. 2016 (Integrazione) (RU 2017 6521; FF 2013 2045, 2016 2471). Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Limitazioni per i viaggi all’estero e adeguamenti dello statuto dell’ammissione provvisoria), in vigore dal 1° giu. 2024 (RU 2024 188; FF 2020 6543).
-[^584]: Introdotta dalla cifra I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^585]: Introdotti dalla cifra I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino) (RU 2008 5407; FF 2007 7149). Abrogati dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), con effetto dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^586]: Introdotto dalla cifra I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino) (RU 2008 5407; FF 2007 7149). Nuovo testo giusta l’all. 2 cifra II del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^587]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
-[^588]: Abrogato dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), con effetto dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^589]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^590]: Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-[^591]: Nuovo testo giusta la cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^592]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^593]: Nuovo testo giusta l’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
-[^594]: Nuovo testo giusta l’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
-[^595]: Nuovo testo giusta l’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
-[^596]: Introdotto dall’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
-[^597]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^598]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^567]: Introdotto dall’all. n. 1 del DF del 1° ott. 2021 che approva e traspone nel diritto svizzero l’Accordo tra la Svizzera e l’UE sul potenziamento della cooperazione transfrontaliera (cooperazione Prüm) e il Protocollo tra la Svizzera, l’UE e il Principato del Liechtenstein riguardante l’accesso a Eurodac a fini di contrasto, in vigore dal 1° ago. 2025 (RU 2025 348, 401; FF 2021 738)
+[^568]: Entrano in vigore il 1° gen. 2027. (RU 2025 401)
+[^569]: RS 311.0
+[^570]: L’art. 275ter CP è stato abrogato il 1° luglio 2023 (RU 2023 259; FF 2018 2345).
+[^571]: RS 121
+[^572]: La LF è stata abrogata il 1° luglio 2023 (RU 2014 4565; 2018 3345. RU 2021 360 all. cifra I; 2022 602).
+[^573]: RS 362.2
+[^574]: Abrogata dalla cifra I n. 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, con effetto dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
+[^575]: Abrogati dalla cifra I n. 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, con effetto dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
+[^576]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^577]: Nuovo testo giusta la cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^578]: Nuovo testo giusta la cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^579]: Introdotto dalla cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^580]: Introdotto dalla cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^581]: Introdotta dalla cifra I della LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011 (RU 2010 5755; FF 2009 7737).
+[^582]: Nuovo testo giusta la cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^583]: Abrogato dalla cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^584]: Nuovo testo giusta la cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^585]: Terzo per. abrogato dalla cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^586]: Secondo per. abrogato dalla cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^587]: Introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
+[^588]: Introdotto dalla cifra I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
+[^589]: Nuovo testo giusta la cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^590]: Introdotta dalla cifra I della LF del 16 dic. 2016 (Integrazione) (RU 2017 6521; FF 2013 2045, 2016 2471). Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Limitazioni per i viaggi all’estero e adeguamenti dello statuto dell’ammissione provvisoria), in vigore dal 1° giu. 2024 (RU 2024 188; FF 2020 6543).
+[^591]: Introdotta dalla cifra I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^592]: Introdotti dalla cifra I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino) (RU 2008 5407; FF 2007 7149). Abrogati dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), con effetto dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^593]: Introdotto dalla cifra I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino) (RU 2008 5407; FF 2007 7149). Nuovo testo giusta l’all. 2 cifra II del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^594]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
+[^595]: Abrogato dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), con effetto dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^596]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^597]: Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
+[^598]: Nuovo testo giusta la cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
 [^599]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^600]: RS 172.021
-[^601]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^602]: Introdotto dal’all. 1 n. 1 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 636; FF 2020 3117).
-[^603]: Direttiva 2008/115/CE del Parlamento europeo e del Consiglio, del 16 dicembre 2008, recante norme e procedure comuni applicabili negli Stati membri al rimpatrio di cittadini di paesi terzi il cui soggiorno è irregolare, versione della GU L 348 del 24.12.2008, pag. 98.
-[^604]: RS 311.0
-[^605]: RS 321.0
-[^606]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^607]: RS 142.51
-[^608]: Introdotto dalla cifra IV n. 2 della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745, 2007 5573; FF 2002 6087).
-[^609]: RS 142.31
-[^610]: RU 1999 2262
-[^611]: RU 2004 1633
-[^612]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
-[^613]: Le mod. possono essere consultate alla RU 2010 2063.
-[^614]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^615]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^600]: Nuovo testo giusta l’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
+[^601]: Nuovo testo giusta l’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
+[^602]: Nuovo testo giusta l’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
+[^603]: Introdotto dall’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
+[^604]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^605]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^606]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^607]: RS 172.021
+[^608]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^609]: Introdotto dal’all. 1 n. 1 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 636; FF 2020 3117).
+[^610]: Direttiva 2008/115/CE del Parlamento europeo e del Consiglio, del 16 dicembre 2008, recante norme e procedure comuni applicabili negli Stati membri al rimpatrio di cittadini di paesi terzi il cui soggiorno è irregolare, versione della GU L 348 del 24.12.2008, pag. 98.
+[^611]: RS 311.0
+[^612]: RS 321.0
+[^613]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^614]: RS 142.51
+[^615]: Introdotto dalla cifra IV n. 2 della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745, 2007 5573; FF 2002 6087).
 [^616]: RS 142.31
-[^617]: Introdotto dall’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
-[^618]: Entra in vigore posteriormente (FF 2020 6963; 2021 2999).
-[^619]: Introdotto dalla cifra I della LF del 14 giu. 2024 (Disciplina dei casi di rigore in caso di violenza domestica), in vigore dal 1° gen. 2025 (RU 2024 713; 2023 2418, 2851).
-[^620]: Le mod. possono essere consultate alla RU 2007 5437.
-[^621]: DCF del 24 ott. 2007.
-[^622]: Art. 2 lett. a dell’O del 26 nov. 2008 (RU 2008 5405).
-[^623]: RU 2013 4375 5357; FF 2010 3889, 2011 6503
-[^624]: RS 0.362.31
-[^625]: RS 0.362.1
-[^626]: RS 0.362.32
-[^627]: RS 0.362.33
-[^628]: RS 0.362.311
-[^629]: RS 0.142.392.68
-[^630]: RS 0.360.598.1
-[^631]: RS 0.142.393.141
-[^632]: RS 0.142.395.141
-[^633]: [CS 1 117; RU 1949 225; 1987 1665; 1988 332; 1990 1587 art. 3 cpv. 2; 1991 362 cifra II n. 11, 1034 cifra III; 1995 146; 1999 1111, 2253, 2262 all. n. 1; 2000 1891 cifra IV n. 2; 2002 685 cifra I n. 1, 701 cifra I n. 1, 3988 all. n. 3; 2003 4557 all. cifra II n. 2; 2004 1633 cifra I n. 1, 4655 cifra I n. 1; 2005 5685 all. n. 2; 2006 979 art. 2 n. 1, 1931 art. 18 n. 1, 2197 all. n. 3, 3459 all. n. 1, 4745 all. n. 1; 2007 359 all. n. 1]
-[^634]: Le mod. possono essere consultate alla RU 2007 5437.
+[^617]: RU 1999 2262
+[^618]: RU 2004 1633
+[^619]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
+[^620]: Le mod. possono essere consultate alla RU 2010 2063.
+[^621]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^622]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^623]: RS 142.31
+[^624]: Introdotto dall’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
+[^625]: Entra in vigore posteriormente (FF 2020 6963; 2021 2999).
+[^626]: Introdotto dalla cifra I della LF del 14 giu. 2024 (Disciplina dei casi di rigore in caso di violenza domestica), in vigore dal 1° gen. 2025 (RU 2024 713; 2023 2418, 2851).
+[^627]: Le mod. possono essere consultate alla RU 2007 5437.
+[^628]: DCF del 24 ott. 2007.
+[^629]: Art. 2 lett. a dell’O del 26 nov. 2008 (RU 2008 5405).
+[^630]: RU 2013 4375 5357; FF 2010 3889, 2011 6503
+[^631]: RS 0.362.31
+[^632]: RS 0.362.1
+[^633]: RS 0.362.32
+[^634]: RS 0.362.33
+[^635]: RS 0.362.311
+[^636]: RS 0.142.392.68
+[^637]: RS 0.360.598.1
+[^638]: RS 0.142.393.141
+[^639]: RS 0.142.395.141
+[^640]: [CS 1 117; RU 1949 225; 1987 1665; 1988 332; 1990 1587 art. 3 cpv. 2; 1991 362 cifra II n. 11, 1034 cifra III; 1995 146; 1999 1111, 2253, 2262 all. n. 1; 2000 1891 cifra IV n. 2; 2002 685 cifra I n. 1, 701 cifra I n. 1, 3988 all. n. 3; 2003 4557 all. cifra II n. 2; 2004 1633 cifra I n. 1, 4655 cifra I n. 1; 2005 5685 all. n. 2; 2006 979 art. 2 n. 1, 1931 art. 18 n. 1, 2197 all. n. 3, 3459 all. n. 1, 4745 all. n. 1; 2007 359 all. n. 1]
+[^641]: Le mod. possono essere consultate alla RU 2007 5437.
