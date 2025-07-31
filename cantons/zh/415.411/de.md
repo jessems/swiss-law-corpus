@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.411"
 title: "Organisationsreglement der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2023-02-01"
-source: "https://zh.odat.ch/cc/415.411-120.html"
+version: "2025-08-01"
+source: "https://zh.odat.ch/cc/415.411-130.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21911"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,7 +32,8 @@ Dieses Reglement regelt gestützt auf das Universitätsgesetz und die Universit�
 
 - 1. klare und verbindliche Regelung der Aufgaben, Verantwortlichkeiten und Kompetenzen auf allen Führungsstufen,
 - 2. schlanke Strukturen und flexible Prozesse zur effizienten Erfüllung von Führungs- und Verwaltungsaufgaben unter grösstmöglicher Entlastung der Fakultätsmitglieder zugunsten von Forschung und Lehre,
-- 3. Transparenz sowie situations- und personengerechte Zuordnung der Aufgaben, Kompetenzen und Verantwortlichkeiten.
+- 3. Transparenz sowie situations- und personengerechte Zuordnung der Aufgaben, Kompetenzen und Verantwortlichkeiten,
+- 4. [^4] sach- und zeitgerechte sowie zielgruppenspezifische Kommunikation auf allen Ebenen.
 
 <sup>2</sup> Bei der Mittelverteilung wird der Lehr- und Prüfungsleistung sowie fakultären Führungsaufgaben Rechnung getragen.
 
@@ -50,7 +51,7 @@ Die Organe der Fakultät sind:
 <sup>1</sup> Die Rechtswissenschaftliche Fakultät ist für die einzelnen Forschungs- und Lehrbereiche in folgende Fachgruppen gegliedert:
 
 - 1. Grundlagenfächer,
-- 2. Zivilrecht nd Zivilverfahrensrecht,
+- 2. Zivilrecht und Zivilverfahrensrecht,
 - 3. Handels- und Wirtschaftsrecht,
 - 4. Strafrecht,
 - 5. Staats-, Verwaltungs- und Völkerrecht.
@@ -70,10 +71,10 @@ Die folgenden Organisationseinheiten sind der Fakultät administrativ-organisato
 Die Fakultätsverwaltung ist in die folgenden Verwaltungseinheiten gegliedert:
 
 - 1. Dekanat,
-- 2. Studiendekanat,
-- 3. Prodekanat Forschung und Nachwuchsförderung,
-- 4. Prodekanat Aussenbeziehungen,
-- 5. Prodekanat Ressourcen,
+- 2. [^4] Vizedekanat,
+- 3. Studiendekanat,
+- 4. Prodekanat Forschung und Nachwuchsförderung,
+- 5. Prodekanat Aussenbeziehungen,
 - 6. Rechtsstelle.
 
 # 2. Abschnitt: Organe der Fakultät
@@ -86,7 +87,7 @@ Die Fakultätsverwaltung ist in die folgenden Verwaltungseinheiten gegliedert:
 
 <sup>2</sup> Dazu kommen drei Delegierte jedes Standes.
 
-<sup>3</sup> An der Fakultätsversammlung nehmen die Geschäftsleiterinnen oder Geschäftsleiter des Dekanats und des Prodekanats Ressourcen sowie die Leiterinnen oder Leiter des Studiendekanats und der Rechtsstelle mit beratender Stimme teil.
+<sup>3</sup> An der Fakultätsversammlung nehmen die Geschäftsleiterin oder der Geschäftsleiter des Dekanats sowie die Leiterinnen und Leiter des Vizedekanats, des Studiendekanats und der Rechtsstelle mit beratender Stimme teil.[^5]
 
 <sup>4</sup> Die Fakultätsversammlung kann weitere Personen, die ihr nicht angehören, mit beratender Stimme an ihren Sitzungen teilnehmen lassen.
 
@@ -111,7 +112,7 @@ Die Fakultätsverwaltung ist in die folgenden Verwaltungseinheiten gegliedert:
 <sup>3</sup> Sie ist abschliessend zuständig für:
 
 - 1. die Strategieentwicklung der Fakultät,
-- 2. die Wahl der Dekanin oder des Dekans sowie der Prodekaninnen und Prodekane,
+- 2. [^5] die Wahl der Dekanin oder des Dekans, der Vizedekanin oder des Vizedekans sowie der Prodekaninnen und Prodekane,
 - 3. die Verleihung akademischer Titel und Grade nach Massgabe der Rahmenverordnungen für das Studium,
 - 4. die Bewilligung von Gastprofessuren,
 - 5. die Einsetzung von Kommissionen und die Wahl ihrer Mitglieder im Zuständigkeitsbereich der Fakultätsversammlung,
@@ -145,17 +146,17 @@ Die Fakultätsverwaltung ist in die folgenden Verwaltungseinheiten gegliedert:
 
 ## C. Fakultätsvorstand sowie Dekanin oder Dekan
 
-###### § 11 Zusammensetzung des Fakultätsvorstands
+###### § 11[^5] Zusammensetzung des Fakultätsvorstands
 
 <sup>1</sup> Der Fakultätsvorstand setzt sich zusammen aus:
 
 - 1. der Dekanin oder dem Dekan,
-- 2. der Studiendekanin oder dem Studiendekan (Prodekanin oder Prodekan Lehre),
-- 3. der Prodekanin oder dem Prodekan Forschung und Nachwuchsförderung,
-- 4. der Prodekanin oder dem Prodekan Aussenbeziehungen,
-- 5. der Prodekanin oder dem Prodekan Ressourcen.
+- 2. der Vizedekanin oder dem Vizedekan,
+- 3. der Studiendekanin oder dem Studiendekan (Prodekanin oder Prodekan Lehre),
+- 4. der Prodekanin oder dem Prodekan Forschung und Nachwuchsförderung,
+- 5. der Prodekanin oder dem Prodekan Aussenbeziehungen,
 
-<sup>2</sup> Die Geschäftsleiterinnen oder Geschäftsleiter des Dekanats und des Prodekanats Ressourcen sowie die Leiterin oder der Leiter des Studiendekanats und der Rechtsstelle nehmen grundsätzlich an den Sitzungen des Fakultätsvorstands teil, soweit Geschäfte aus ihrem Bereich betroffen sind. Sie haben beratende Stimme.
+<sup>2</sup> Die Geschäftsleiterin oder der Geschäftsleiter des Dekanats sowie die Leiterinnen und Leiter des Vizedekanats, des Studiendekanats und der Rechtsstelle nehmen grundsätzlich an den Sitzungen des Fakultätsvorstands teil. Sie haben beratende Stimme.
 
 <sup>3</sup> Der Fakultätsvorstand kann weitere Personen mit beratender Stimme an seinen Sitzungen teilnehmen lassen.
 
@@ -163,7 +164,7 @@ Die Fakultätsverwaltung ist in die folgenden Verwaltungseinheiten gegliedert:
 
 <sup>1</sup> Die Mitglieder des Fakultätsvorstands werden von der Fakultätsversammlung auf eine Amtsdauer von vier Jahren gewählt.
 
-<sup>2</sup> Zur Sicherstellung der Kontinuität werden gestaffelte Amtszeiten angestrebt.
+<sup>2</sup> Es wird angestrebt, die Dekanin oder den Dekan und die Vizedekanin oder den Vizedekan gleichzeitig und mit parallel laufenden Amtszeiten zu wählen.[^5]
 
 <sup>3</sup> Für die Vorbereitung der Wahl der Mitglieder des Fakultätsvorstands setzt die Fakultätsversammlung eine Findungskommission ein.
 
@@ -175,13 +176,13 @@ Die Fakultätsverwaltung ist in die folgenden Verwaltungseinheiten gegliedert:
 
 <sup>7</sup> Die Fakultätsversammlung regelt das Findungsverfahren.
 
-###### § 13 Aufgaben
+###### § 13[^5] Aufgaben des Fakultätsvorstands
 
 <sup>1</sup> Dem Fakultätsvorstand obliegt die Vorbereitung der Strategieentwicklung sowie der Entwicklungs- und Finanzplanung der Fakultät zuhanden der Fakultätsversammlung.
 
 <sup>2</sup> Er verabschiedet zuhanden der Universitätsleitung das Fakultätsbudget.
 
-<sup>3</sup> Er ist zuständig für:
+<sup>3</sup> Er ist unter Vorbehalt der spezifischen Aufgaben einzelner Vorstandsmitglieder zuständig für:
 
 - 1. die Zuweisung von Ressourcen an die Organisations- und Verwaltungseinheiten,
 - 2. die Aufsicht über die Organisations- und Verwaltungseinheiten der Fakultät,
@@ -192,22 +193,31 @@ Die Fakultätsverwaltung ist in die folgenden Verwaltungseinheiten gegliedert:
 - 7. die Förderung der Forschung,
 - 8. die Aufsicht über das Lehr- und Weiterbildungsangebot,
 - 9. die Gewährleistung der Beratung der Studierenden in Fragen der Studiengestaltung,
-- 10. die Anstellung der Geschäftsleitung des Prodekanats Ressourcen sowie der Leitungen des Studiendekanats und der Rechtsstelle,
-- 11. die Antragstellung an die Universitätsleitung betreffend Einsetzung von Berufungskommissionen gemäss § 10 Abs. 4 UniO.
+- 10. [^6]
 
-###### § 14 Zusammenarbeit
+<sup>4</sup> Er ist zudem zuständig für:
+
+- 1. die Anstellung der Leitungen des Vizedekanats, des Studiendekanats und der Rechtsstelle,
+- 2. die Antragstellung an die Universitätsleitung betreffend Einsetzung von Berufungskommissionen gemäss § 10 Abs. 4 UniO,
+- 3. die Förderung des Nachwuchses und der gelebten Kultur der Chancengleichheit.
+
+###### § 14[^5] Zusammenarbeit
 
 <sup>1</sup> Der Fakultätsvorstand erfüllt seine Aufgaben in kollegialer Zusammenarbeit und regelt die Aufgabenverteilung.
 
-<sup>2</sup> Die einzelnen Aufgaben des Fakultätsvorstands werden nach dem Konsensprinzip gestützt auf §§ 15–19 unter den Mitgliedern verteilt. Der Bereich Weiterbildung wird einem Fakultätsvorstandsmitglied zugeteilt. Kommt kein Konsens zustande, entscheidet die Dekanin oder der Dekan nach § 75 Abs. 2 UniO.
+<sup>2</sup> Die Aufgaben der Dekanin oder des Dekans teilt der Fakultätsvorstand auf Antrag der Dekanin oder des Dekans zwischen der Dekanin oder dem Dekan und der Vizedekanin oder dem Vizedekan auf.
 
-<sup>3</sup> Wichtige Geschäfte werden gemeinsam beraten und entschieden.
+<sup>3</sup> Die weiteren Aufgaben des Fakultätsvorstands werden nach dem Konsensprinzip auf der Grundlage von §§ 16–18 unter den Mitgliedern verteilt.
 
-###### § 15 Dekanin oder Dekan
+<sup>4</sup> Der Bereich Weiterbildung wird einem Fakultätsvorstandsmitglied zugeteilt. Kommt kein Konsens über die Zuteilung zustande, entscheidet gestützt auf § 75 Abs. 2 UniO die Dekanin oder der Dekan.
+
+<sup>5</sup> Wichtige Geschäfte werden gemeinsam beraten und entschieden.
+
+###### § 15[^5] Dekanin oder Dekan
 
 <sup>1</sup> Der Dekanin oder dem Dekan obliegen die Leitung der Fakultät und die Aufsicht über die Organisations- und Verwaltungseinheiten der Fakultät.
 
-<sup>2</sup> Sie oder er erfüllt die ihr oder ihm zugewiesenen Aufgaben gemäss Universitätsgesetz, Universitätsordnung der Universität Zürich, Personalverordnung der Universität Zürich[^4] und Finanzhandbuch der Universität Zürich.
+<sup>2</sup> Sie oder er erfüllt die ihr oder ihm zugewiesenen Aufgaben gemäss Universitätsgesetz, Universitätsordnung der Universität Zürich, Personalverordnung der Universität Zürich[^7] und Finanzhandbuch der Universität Zürich.
 
 <sup>3</sup> Sie oder er ist insbesondere zuständig für:
 
@@ -227,22 +237,49 @@ Die Fakultätsverwaltung ist in die folgenden Verwaltungseinheiten gegliedert:
 
 <sup>5</sup> Ihr oder ihm obliegt die Führungsverantwortung gegenüber den Professorinnen und Professoren im Rahmen der universitären Vorgaben.
 
-<sup>6</sup> Sie oder er hat die Aufsicht über die Tätigkeit der Prodekaninnen und Prodekane, der Geschäftsleiterin oder des Geschäftsleiters des Dekanats sowie der Leiterin oder des Leiters der Rechtsstelle.
+<sup>6</sup> Sie oder er hat die Aufsicht über die Tätigkeit der Vizedekanin oder des Vizedekans sowie der Prodekaninnen und Prodekane.
 
-<sup>7</sup> Sie oder er ist für alle Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
+<sup>7</sup> Ihr oder ihm obliegt zudem die akademische Leitung des Dekanats und der Rechtsstelle:
 
-<sup>8</sup> Sie oder er kann Aufgaben delegieren, soweit dies das übergeordnete Recht zulässt.
+- 1. Sie oder er ist insbesondere zuständig für die Entwicklung und Umsetzung der Strategien des Dekanats und der Rechtsstelle,
+- 2. sie oder er hat die Aufsicht über die Tätigkeit der Geschäftsleiterin oder des Geschäftsleiters des Dekanats sowie der Leiterin oder des Leiters der Rechtsstelle.
 
-###### § 16 Studiendekanin oder Studiendekan
+<sup>8</sup> Sie oder er ist für alle Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
 
-<sup>1</sup> Der Studiendekanin oder dem Studiendekan obliegt die Leitung des Studiendekanats.
+<sup>9</sup> Sie oder er kann Aufgaben delegieren, soweit dies das übergeordnete Recht zulässt.
+
+###### § 15a[^4] Vizedekanin oder Vizedekan
+
+<sup>1</sup> Die Vizedekanin oder der Vizedekan unterstützt die Dekanin oder den Dekan bei der Leitung der Fakultät und der Aufsicht über die Organisations- und Verwaltungseinheiten der Fakultät.
+
+<sup>2</sup> Sie oder er ist insbesondere zuständig für die ihr oder ihm gestützt auf § 14 Abs. 2 zugewiesenen Aufgaben gemäss § 15 Abs. 1–4.
+
+<sup>3</sup> Sie oder er ist in der Regel zuständig für:
+
+- 1. die akademische Berichterstattung,
+- 2. den Jahresbericht,
+- 3. die Leitung von Evaluationsverfahren.
+
+<sup>4</sup> Ihr oder ihm obliegt die akademische Leitung des Vizedekanats:
+
+- 1. Sie oder er ist insbesondere zuständig für die Entwicklung und Umsetzung der Strategien der dem Vizedekanat zugewiesenen Bereiche,
+- 2. sie oder er hat die Aufsicht über die Tätigkeit der Leiterin oder des Leiters des Vizedekanats.
+
+<sup>5</sup> Sie oder er vertritt die Fakultät in den Gremien der Universität in den ihr oder ihm zugewiesenen Aufgabenbereichen.
+
+<sup>6</sup> Sie oder er ist insbesondere Ansprechperson in Bezug auf die Bibliothek der Universität Zürich im Bereich Recht sowie Mitglied des Bibliotheksboards der Bibliothek der Universität Zürich.
+
+###### § 16[^5] Studiendekanin oder Studiendekan
+
+<sup>1</sup> Der Studiendekanin oder dem Studiendekan obliegt die akademische Leitung des Studiendekanats.
 
 <sup>2</sup> Sie oder er ist zuständig für Lehre und Studium auf Stufe der Fakultät.
 
 <sup>3</sup> Sie oder er ist insbesondere zuständig für:
 
 - 1. die Entwicklung und Umsetzung der Strategien in den Bereichen Lehre und Studium,
-- 2. den reibungslosen Prozessablauf sowie die Qualitätssicherung in den Bereichen Lehre und Studium einschliesslich Prüfungswesen.
+- 2. die Aufsicht über das Lehrangebot,
+- 3. die Gewährleistung der Beratung der Studierenden in Fragen der Studiengestaltung.
 
 <sup>4</sup> Sie oder er leitet die Kommissionen Lehre.
 
@@ -252,16 +289,16 @@ Die Fakultätsverwaltung ist in die folgenden Verwaltungseinheiten gegliedert:
 
 <sup>7</sup> Sie oder er hat die Aufsicht über die Tätigkeit der Leiterin oder des Leiters des Studiendekanats.
 
-###### § 17 Prodekanin oder Prodekan Forschung und Nachwuchsförderung
+###### § 17[^5] Prodekanin oder Prodekan Forschung und Nachwuchsförderung
 
-<sup>1</sup> Der Prodekanin oder dem Prodekan Forschung und Nachwuchsförderung obliegt die Leitung des Prodekanats Forschung und Nachwuchsförderung.
+<sup>1</sup> Der Prodekanin oder dem Prodekan Forschung und Nachwuchsförderung obliegt die akademische und operative Leitung des Prodekanats Forschung und Nachwuchsförderung.
 
 <sup>2</sup> Sie oder er ist zuständig für die Betreuung und Entwicklung der Forschung und Nachwuchsförderung auf Stufe der Fakultät.
 
 <sup>3</sup> Sie oder er ist insbesondere zuständig für:
 
 - 1. die Entwicklung und Umsetzung der Strategien in den Bereichen Forschung und Nachwuchsförderung,
-- 2. die Unterstützung und Förderung der Nachwuchskräfte an der Rechtswissenschaftlichen Fakultät.
+- 2. die Unterstützung und Förderung der Forschung und der Nachwuchskräfte an der Rechtswissenschaftlichen Fakultät.
 
 <sup>4</sup> Sie oder er leitet die Kommission Forschung und Nachwuchsförderung.
 
@@ -269,7 +306,7 @@ Die Fakultätsverwaltung ist in die folgenden Verwaltungseinheiten gegliedert:
 
 ###### § 18 Prodekanin oder Prodekan Aussenbeziehungen
 
-<sup>1</sup> Der Prodekanin oder dem Prodekan Aussenbeziehungen obliegt die Leitung des Prodekanats Aussenbeziehungen.
+<sup>1</sup> Der Prodekanin oder dem Prodekan Aussenbeziehungen obliegt die akademische und operative Leitung des Prodekanats Aussenbeziehungen.[^5]
 
 <sup>2</sup> Sie oder er ist zuständig für die Pflege und Entwicklung der Aussenbeziehungen auf Stufe der Fakultät.
 
@@ -282,17 +319,7 @@ Die Fakultätsverwaltung ist in die folgenden Verwaltungseinheiten gegliedert:
 
 <sup>5</sup> Sie oder er vertritt die Fakultät in den Gremien der Universität für Aussenbeziehungen.
 
-###### § 19 Prodekanin oder Prodekan Ressourcen
-
-<sup>1</sup> Der Prodekanin oder dem Prodekan Ressourcen obliegt die Leitung des Prodekanats Ressourcen.
-
-<sup>2</sup> Sie oder er ist zuständig für Personelles (ohne Professorenschaft), das operative Finanzwesen, Infrastruktur und Logistik, das IT-Management sowie das operative Projektportfolio- und Prozessmanagement.
-
-<sup>3</sup> Sie oder er ist Ansprechperson in Bezug auf die Bibliothek der Universität Zürich im Bereich Recht.
-
-<sup>4</sup> Sie oder er ist Mitglied des Bibliotheksboards der Bibliothek der Universität Zürich und vertritt die Fakultät in den weiteren Gremien der Universität in ihrem oder seinem Aufgabenbereich.
-
-<sup>5</sup> Sie oder er hat die Aufsicht über die Tätigkeit der Geschäftsleiterin oder des Geschäftsleiters des Prodekanats Ressourcen.
+###### § 19[^6]
 
 ###### § 20 Zuständigkeit für Weiterbildung
 
@@ -301,19 +328,22 @@ Die Fakultätsverwaltung ist in die folgenden Verwaltungseinheiten gegliedert:
 <sup>2</sup> Sie oder er ist insbesondere zuständig für:
 
 - 1. die Entwicklung und Umsetzung der Strategien im Bereich Weiterbildung,
-- 2. die Qualitätssicherung und die Kontaktpflege im Bereich Weiterbildung.
+- 2. die Qualitätssicherung und die Kontaktpflege im Bereich Weiterbildung,
+- 3. [^4] die Aufsicht über das Weiterbildungsangebot.
 
 <sup>3</sup> Sie oder er leitet die Kommission Weiterbildung.
 
 <sup>4</sup> Sie oder er vertritt die Fakultät in den Gremien der Universität für Weiterbildung.
 
-###### § 21 Stellvertretung
+###### § 21[^5] Stellvertretung
 
-<sup>1</sup> Ist die Dekanin oder der Dekan an der Amtsausübung verhindert, wird sie oder er durch eine Prodekanin oder einen Prodekan vertreten.
+<sup>1</sup> Die Dekanin oder der Dekan und die Vizedekanin oder der Vizedekan vertreten sich gegenseitig.
 
-<sup>2</sup> Sind auch die Prodekaninnen oder Prodekane verhindert, erfolgt die Vertretung durch die Altdekaninnen oder -dekane in rückwärts gerichteter Reihenfolge.
+<sup>2</sup> Sind die Dekanin oder der Dekan und die Vizedekanin oder der Vizedekan an der Amtsausübung verhindert, werden sie durch eine Prodekanin oder einen Prodekan vertreten.
 
-<sup>3</sup> Der Fakultätsvorstand regelt die Stellvertretung der Prodekaninnen und Prodekane.
+<sup>3</sup> Sind auch die Prodekaninnen oder Prodekane verhindert, erfolgt die Vertretung durch die Altdekaninnen oder -dekane in rückwärts gerichteter Reihenfolge.
+
+<sup>4</sup> Der Fakultätsvorstand regelt die Stellvertretung der Prodekaninnen und Prodekane.
 
 ###### § 22 Delegation von Einzelaufgaben
 
@@ -358,7 +388,7 @@ Der Fakultätsvorstand kann einzelne Aufgaben delegieren.
 
 <sup>1</sup> Die Vertreterinnen und Vertreter der Fakultät in ausserfakultären Gremien orientieren sich bei ihrer Gremienarbeit an den Interessen der Fakultät.
 
-<sup>2</sup> Sie sind gegenüber der Dekanin oder dem Dekan auf Verlangen berichterstattungspflichtig.
+<sup>2</sup> Sie sind gegenüber dem Fakultätsvorstand auf Verlangen berichterstattungspflichtig.[^5]
 
 <sup>3</sup> Vorbehalten bleiben die Erfordernisse des Persönlichkeits- und Datenschutzes sowie allfällige weitere Geheimhaltungspflichten.
 
@@ -397,19 +427,34 @@ Den Fachgruppen obliegen insbesondere folgende Aufgabenbereiche:
 
 <sup>1</sup> Das Dekanat unterstützt die Dekanin oder den Dekan sowie die übrigen Fakultätsorgane bei der Erfüllung ihrer Aufgaben.
 
-<sup>2</sup> Ihm obliegen insbesondere:
+<sup>2</sup> Ihm obliegen insbesondere:[^5]
 
 - 1. die organisatorische und administrative Unterstützung der Organe der Fakultät,
-- 2. das strategische Controlling auf Fakultätsstufe: die Koordination der Entwicklung und Umsetzung der fakultären Strategie sowie der Entwicklungs- und Finanzplanung,
-- 3. das finanzielle Controlling in Zusammenarbeit mit dem Prodekanat Ressourcen: Koordination von Finanzplanung, Budgetierung, Budgetkontrolle und Jahresabschluss der Fakultät,
-- 4. die Bewirtschaftung des Finanzbudgets der Fakultät auf Stufe Betriebsergebnis 3,
+- 2. das strategische Controlling auf Fakultätsstufe: die Koordination der Entwicklung und Umsetzung der fakultären Strategie sowie der Entwicklungs- und Finanzplanung sowie das Projektportfolio- und Prozessmanagement der Fakultät,
+- 3. das finanzielle Controlling der Eigen- und Drittmittel: Insbesondere Koordination und operative Durchführung von Finanzplanung, Budgetierung, Budgetkontrolle und Jahresabschluss der Fakultät,
+- 4. die Führung der operativen Finanzgeschäfte der Fakultät (Eigen- und Drittmittel): Rechnungswesen (Kreditoren, Debitoren und Spesen),
 - 5. die administrative Betreuung der Berufungs- und Beförderungsverfahren sowie weiterer Professurengeschäfte,
 - 6. die administrative Betreuung der Habilitationsverfahren,
-- 7. die Organisation von Fakultätsanlässen,
-- 8. die Unterstützung der Kommunikation der Dekanin oder des Dekans,
-- 9. das Alumniwesen.
+- 7. das Personalmanagement der Fakultät auf Stufe Betriebsergebnis 2, inklusive Fallführung und Beratung für sämtliche Personalgeschäfte (Eigen- wie Drittmittel) mit Ausnahme arbeitgeberseitiger Kündigungen,
+- 8. das Flächen- und Belegungsmanagement sowie der Betrieb und Unterhalt der Gebäude und Räumlichkeiten der Fakultät,
+- 9. das IT-Management und die IT-Sicherheit,
+- 10. die Organisation von Fakultätsanlässen,
+- 11. die Unterstützung der Kommunikation der Dekanin oder des Dekans,
+- 12. das Alumniwesen.
 
-###### § 30 Studiendekanat
+<sup>3</sup> Die Geschäftsleiterin oder der Geschäftsleiter des Dekanats leitet das Dekanat operativ und ist insbesondere für den reibungslosen Prozessablauf und die Qualitätssicherung der dem Dekanat zugewiesenen Aufgaben verantwortlich.
+
+<sup>4</sup> Darüber hinaus obliegt ihr oder ihm in kollegialer Zusammenarbeit mit den Leiterinnen oder Leitern der Prodekanate und der Rechtsstelle die Gesamtkoordination der Aufgaben der Fakultätsverwaltung.
+
+###### § 29a[^4] Vizedekanat
+
+<sup>1</sup> Das Vizedekanat unterstützt die Vizedekanin oder den Vizedekan bei der Erfüllung ihrer oder seiner Aufgaben.
+
+<sup>2</sup> Ihm obliegen insbesondere die gestützt auf § 14 Abs. 2 zugewiesenen Aufgaben gemäss § 29 Abs. 2.
+
+<sup>3</sup> Die Leiterin oder der Leiter des Vizedekanats leitet das Vizedekanat operativ und ist insbesondere für den reibungslosen Prozessablauf und die Qualitätssicherung der dem Vizedekanat zugewiesenen Aufgaben verantwortlich.
+
+###### § 30[^5] Studiendekanat
 
 <sup>1</sup> Das Studiendekanat stellt den Lehr- und Studienbetrieb sicher.
 
@@ -417,9 +462,11 @@ Den Fachgruppen obliegen insbesondere folgende Aufgabenbereiche:
 
 - 1. die Planung und Organisation der Lehre,
 - 2. die Planung und Organisation der Prüfungen,
-- 3. die Studienberatung.
+- 3. die Studienberatung sowie insbesondere die Gewährleistung der Beratung der Studierenden in Fragen der Studiengestaltung.
 
 <sup>3</sup> Es unterstützt die Studiendekanin oder den Studiendekan bei der Erfüllung ihrer oder seiner Aufgaben.
+
+<sup>4</sup> Die Leiterin oder der Leiter des Studiendekanats leitet das Studiendekanat operativ und ist insbesondere für den reibungslosen Prozessablauf und die Qualitätssicherung der dem Studiendekanat zugewiesenen Aufgaben verantwortlich.
 
 ###### § 31 Prodekanat Forschung und Nachwuchsförderung
 
@@ -433,18 +480,7 @@ Den Fachgruppen obliegen insbesondere folgende Aufgabenbereiche:
 
 <sup>2</sup> Es unterstützt die Prodekanin oder den Prodekan Aussenbeziehungen bei der Erfüllung ihrer oder seiner Aufgaben.
 
-###### § 33 Prodekanat Ressourcen
-
-<sup>1</sup> Dem Prodekanat Ressourcen obliegen insbesondere:
-
-- 1. die Fallführung und Beratung für sämtliche Personalgeschäfte (Eigen- wie Drittmittel, ohne Professorenschaft) mit Ausnahme arbeitgeberseitiger Kündigungen,
-- 2. die Führung der operativen Finanzgeschäfte der Fakultät (Eigen- und Drittmittel): Rechnungswesen (Kreditoren, Debitoren und Spesen), operative Durchführung der Budgetierung und des Reportings sowie Erstellen der Jahresabschlüsse zuhanden des Dekanats,
-- 3. die Beratung und Unterstützung der Lehrstühle und Verwaltungseinheiten bei Budgetfragen und bei der finanziellen Führung ihrer Verantwortungsbereiche,
-- 4. das Flächen- und Belegungsmanagement sowie der Betrieb und Unterhalt der Gebäude und Räumlichkeiten der Fakultät,
-- 5. das IT-Management und die IT-Sicherheit,
-- 6. das operative Projektportfolio- und Prozessmanagement der Fakultät.
-
-<sup>2</sup> Es unterstützt die Prodekanin oder den Prodekan Ressourcen bei der Erfüllung ihrer oder seiner Aufgaben.
+###### § 33[^6]
 
 ###### § 34 Rechtsstelle
 
@@ -458,11 +494,13 @@ Den Fachgruppen obliegen insbesondere folgende Aufgabenbereiche:
 
 <sup>3</sup> Sie unterstützt die Dekanin oder den Dekan sowie die übrigen Fakultätsorgane in rechtlichen Angelegenheiten.
 
+<sup>4</sup> Die Leiterin oder der Leiter der Rechtsstelle leitet die Rechtsstelle operativ und ist insbesondere für den reibungslosen Prozessablauf und die Qualitätssicherung der der Rechtsstelle zugewiesenen Aufgaben verantwortlich.[^4]
+
 # 5. Abschnitt: Verfahrensvorschriften
 
 ###### § 35 Befangenheit und Ausstand
 
-<sup>1</sup> Der Ausstand richtet sich nach der Kantonsverfassung[^5] und dem Verwaltungsrechtspflegegesetz[^6].
+<sup>1</sup> Der Ausstand richtet sich nach der Kantonsverfassung[^8] und dem Verwaltungsrechtspflegegesetz[^9].
 
 <sup>2</sup> Für besondere Sachbereiche erlässt die Fakultätsversammlung ergänzende Richtlinien.
 
@@ -540,7 +578,7 @@ Den Fachgruppen obliegen insbesondere folgende Aufgabenbereiche:
 
 <sup>2</sup> Sie oder er kann diese Zuständigkeit für einzelne Bereiche delegieren.
 
-<sup>3</sup> In ihren Verantwortungsbereichen sind die Prodekaninnen und Prodekane in Abstimmung mit der Dekanin oder dem Dekan für die Kommunikation zuständig.
+<sup>3</sup> In ihren Verantwortungsbereichen sind die Vizedekanin oder der Vizedekan sowie die Prodekaninnen und Prodekane in Abstimmung mit der Dekanin oder dem Dekan für die Kommunikation zuständig.[^5]
 
 ###### § 44 Geheimhaltung
 
@@ -571,7 +609,7 @@ Den Fachgruppen obliegen insbesondere folgende Aufgabenbereiche:
 
 <sup>4</sup> In Angelegenheiten von Ernennungen, Beförderungen und Lehranstellungen dürfen die Delegierten der Stände über die Anträge der Fakultätsgremien an die oberen Instanzen sowie über ihre eigenen, in den Sitzungen der Fakultätsgremien gestellten Anträge und geäusserten Meinungen orientieren. Vorbehalten bleiben Beschlüsse der Fakultätsgremien über Beschränkungen der Information mit Rücksicht auf Persönlichkeitsrechte der Betroffenen.
 
-# 7. Abschnitt: Schlussbestimmungen
+# 7. Abschnitt: Schluss- und Übergangsbestimmungen[^5]
 
 ###### § 46 Inkrafttreten
 
@@ -579,9 +617,22 @@ Den Fachgruppen obliegen insbesondere folgende Aufgabenbereiche:
 
 <sup>2</sup> Es ersetzt das Organisationsregelement der Rechtswissenschaftlichen Fakultät der Universität Zürich vom 3. Juli 2018.
 
+###### § 47[^4] Übergangsbestimmung
+
+<sup>1</sup> Mit der Aufhebung des Prodekanats Ressourcen endet gleichzeitig und abweichend von der bisherigen Regelung die Amtszeit des vor Inkrafttreten der Änderung vom 2. Oktober 2024 gewählten Prodekans Ressourcen.
+
+<sup>2</sup> Die Amtszeit der auf der Grundlage der Änderung vom 2. Oktober 2024 erstmals gewählten Vizedekanin oder des erstmals gewählten Vizedekans gemäss § 15 a beginnt am 1. August 2025 und endet, abweichend von der regulären Amtsdauer gemäss § 12 Abs. 1, zeitgleich mit der Amtszeit des zum Zeitpunkt der Änderung amtierenden Dekans.
+
+<sup>3</sup> Die Aufgaben des Prodekanats Ressourcen werden zum 1. August 2025 gestützt auf § 14 Abs. 2 in Verbindung mit §§ 15 und 15 a sowie 29 und 29 a vom Dekanat und Vizedekanat übernommen.
+
+<sup>4</sup> Die Stelle der Geschäftsleiterin oder des Geschäftsleiters des Prodekanats Ressourcen wird mit dem Inkrafttreten der Änderung vom 2. Oktober 2024 aufgehoben und in die neu geschaffene Stelle der Leitung des Vizedekanats gemäss § 29 a Abs. 3 überführt.
+
 [^1]: OS 78, 37; Begründung siehe ABl 2022-12-23. Von der Erweiterten Universitätsleitung genehmigt am 13. Dezember 2022.
 [^2]: LS 415.11.
 [^3]: LS 415.111.
-[^4]: LS 415.21.
-[^5]: LS 101.
-[^6]: LS 175.2.
+[^4]: Eingefügt durch B vom 2. Oktober 2024 (OS 80, 169; ABl 2025-05-16). In Kraft seit 1. August 2025.
+[^5]: Fassung gemäss B vom 2. Oktober 2024 (OS 80, 169; ABl 2025-05-16). In Kraft seit 1. August 2025.
+[^6]: Aufgehoben durch B vom 2. Oktober 2024 (OS 80, 169; ABl 2025-05-16). In Kraft seit 1. August 2025.
+[^7]: LS 415.21.
+[^8]: LS 101.
+[^9]: LS 175.2.
