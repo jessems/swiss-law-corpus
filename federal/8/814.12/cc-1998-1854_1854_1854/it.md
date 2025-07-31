@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854"
 title: "Ordinanza del 1° luglio 1998 contro il deterioramento del suolo (O suolo)"
 short: "O suolo"
 lang: "it"
-version: "2016-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20160412/it/xml/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20160412-it-xml-9.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20250801/it/xml/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20250801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>contro il deterioramento del suolo
 
 (O suolo)
 
-del 1° luglio 1998 (Stato 12 aprile 2016)
+del 1° luglio 1998 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -31,7 +31,7 @@ ordina:
 Per conservare a lungo termine la fertilità del suolo, la presente ordinanza disciplina:
 
 - a. l’osservazione, la sorveglianza e la valutazione del deterioramento chimico, biologico e fisico del suolo;
-- b. le misure atte a prevenire il costipamento e l’erosione persistente del suolo;
+- b.[^2] le misure atte a prevenire il costipamento a lungo termine e l’erosione del suolo;
 - c. le misure d’utilizzazione del suolo asportato;
 - d. le ulteriori misure che i Cantoni prendono in caso di suoli deteriorati (art. 34 LPAmb).
 
@@ -41,16 +41,18 @@ Per conservare a lungo termine la fertilità del suolo, la presente ordinanza di
 
 Il suolo è fertile quando:
 
-- a.[^2] possiede una biocenosi biologicamente attiva, una struttura, una composizione e uno spessore tipici per la sua posizione nonché una capacità di decomposizione intatta;
+- a.[^3] possiede una diversità, una biomassa e un’attività degli organismi, una sostanza organica, una struttura, una composizione e uno spessore tipici per la sua ubicazione nonché una capacità di decomposizione intatta;
 - b. permette la crescita e lo sviluppo normali o influenzati dall’uomo di piante e associazioni vegetali, naturali o coltivate, e non pregiudica le loro caratteristiche;
 - c. permette una produzione vegetale di buona qualità che non mette in pericolo la salute dell’uomo e degli animali;
 - d. non mette in pericolo la salute dell’uomo e degli animali che lo ingeriscono direttamente.
 
 <sup>2</sup> È considerato deterioramento chimico del suolo il deterioramento derivante da sostanze naturali o artificiali (sostanze nocive).
 
-<sup>3</sup> È considerato deterioramento biologico del suolo il deterioramento derivante in particolare da organismi geneticamente modificati, patogeni o alloctoni.[^3]
+<sup>3</sup> È considerato deterioramento biologico del suolo il deterioramento derivante da cambiamenti negativi a lungo termine della diversità, della biomassa o dell’attività degli organismi del suolo, dovuti in particolare a organismi geneticamente modificati, patogeni o alloctoni.[^4]
 
 <sup>4</sup> Sono considerate deterioramento fisico del suolo le modificazioni della struttura, della conformazione o dello spessore del suolo derivanti da interventi dell’uomo.
+
+<sup>4bis</sup> È considerata sostanza organica del suolo qualsiasi sostanza animale, vegetale o microbica viva o morta che viene degradata o trasformata attraverso processi biologici o chimici nel suolo.[^5]
 
 <sup>5</sup> Per determinate forme di utilizzazione i valori di guardia indicano il deterioramento del suolo che, in caso di superamento, secondo le attuali conoscenze scientifiche e l’esperienza, può presentare un pericolo concreto per l’uomo, gli animali o le piante. Tali valori servono a valutare se è necessario limitare l’utilizzazione del suolo ai sensi dell’articolo 34 capoverso 2 LPAmb.
 
@@ -58,35 +60,39 @@ Il suolo è fertile quando:
 
 ###### Art. 3 Osservazione da parte della Confederazione
 
-<sup>1</sup> L’Ufficio federale dell’ambiente (UFAM)[^4] gestisce in collaborazione con l’Ufficio federale dell’agricoltura (UFAG) una rete nazionale di osservazione del deterioramento del suolo (NABO).
+<sup>1</sup> L’Ufficio federale dell’ambiente (UFAM) gestisce una rete nazionale di osservazione del deterioramento del suolo (NABO) in collaborazione con l’Ufficio federale dell’agricoltura (UFAG).[^6]
 
-<sup>2</sup> L’UFAM informa i Cantoni sui risultati dell’osservazione e li pubblica.
+<sup>2</sup> L’Ufficio federale dell’ambiente (UFAM)[^7] informa i Cantoni sui risultati dell’osservazione e li pubblica.
 
-###### Art. 4 Osservazione da parte dei Cantoni
+###### Art. 4[^8] Carte indicative e sorveglianza da parte dei Cantoni
 
-<sup>1</sup> Se è accertato o se si deve temere che il deterioramento del suolo pregiudichi la fertilità in determinate regioni, i Cantoni provvedono affinché in tali regioni si proceda alla sorveglianza.
+<sup>1</sup> Se è accertato o è altamente probabile che in determinate regioni il suolo sia deteriorato, i Cantoni elaborano e aggiornano delle carte indicative. Tali carte contengono almeno informazioni sull’ubicazione, il tipo e l’entità del deterioramento del suolo.
 
-<sup>2</sup> L’UFAM provvede in collaborazione con l’Ufficio federale dell’agricoltura (UFAG) alla creazione delle basi tecniche necessarie alla sorveglianza del deterioramento del suolo e offre consulenza tecnica ai Cantoni.
+<sup>2</sup> Se è accertato o è probabile che in determinate regioni il deterioramento del suolo ne pregiudichi la fertilità, i Cantoni provvedono affinché in tali regioni si proceda a una sorveglianza del deterioramento del suolo.
 
-<sup>3</sup> I Cantoni comunicano all’UFAM i risultati della sorveglianza e li pubblicano.
+<sup>3</sup> L’UFAM provvede, in collaborazione con l’UFAG, a mettere a disposizione le basi tecniche necessarie all’elaborazione e all’aggiornamento delle carte indicative nonché alla sorveglianza del deterioramento del suolo e offre consulenza ai Cantoni.
+
+<sup>4</sup> I Cantoni comunicano all’UFAM i risultati della sorveglianza e li pubblicano.
 
 ###### Art. 5 Valutazione
 
 <sup>1</sup> La Confederazione e i Cantoni valutano il deterioramento del suolo sulla base dei valori indicativi, di guardia e di risanamento stabiliti negli allegati.
 
-<sup>2</sup> In mancanza di valori indicativi, viene valutato caso per caso sulla base dei criteri che figurano nell’articolo 2 capoverso 1, se la fertilità del suolo è garantita a lungo termine.
+<sup>2</sup> In mancanza di un valore indicativo per una sostanza che deteriora un suolo e che può pregiudicarne la fertilità a lungo termine, d’intesa con l’UFAM il Cantone ne stabilisce uno nel singolo caso sulla base dei criteri di cui all’articolo 2 capoverso 1.[^9]
 
-<sup>3</sup> In mancanza di valori di guardia o di risanamento per determinate forme di utilizzazione del suolo, viene valutato caso per caso se il deterioramento del suolo presenta un pericolo concreto per la salute dell’uomo, degli animali o delle piante. L’UFAM offre consulenza tecnica ai Cantoni.
+<sup>3</sup> In mancanza di valori di guardia o di risanamento per una sostanza che deteriora un suolo e che, se utilizzata in un determinato modo, può mettere in pericolo la salute dell’uomo, degli animali o delle piante, d’intesa con l’UFAM il Cantone stabilisce tali valori nel singolo caso.[^10]
 
-# Sezione 3: Prevenzione del costipamento e dell’erosione persistente del suolo; utilizzazione del suolo asportato
+<sup>4</sup> L’UFAM tiene un elenco dei valori stabiliti nei singoli casi di cui ai capoversi 2 e 3 e informa i Cantoni in merito.[^11]
+
+# Sezione 3: Prevenzione del costipamento a lungo termine e dell’erosione del suolo; utilizzazione del suolo asportato[^12]
 
 ###### Art. 6 Prevenzione del costipamento e dell’erosione del suolo
 
-<sup>1</sup> Chi costruisce un impianto, coltiva o sfrutta in altro modo il suolo deve scegliere e impiegare i veicoli, le macchine e gli apparecchi considerando le caratteristiche fisiche e l’umidità del suolo in modo da evitare costipamento o altre modifiche della sua struttura tali da pregiudicarne la fertilità a lungo termine.[^5]
+<sup>1</sup> Chi costruisce un impianto, coltiva o sfrutta in altro modo il suolo deve scegliere e impiegare i veicoli, le macchine e gli apparecchi considerando le caratteristiche fisiche e l’umidità del suolo in modo da evitare costipamento o altre modifiche della sua struttura tali da pregiudicarne la fertilità a lungo termine.[^13]
 
 <sup>2</sup> Chi modifica il terreno o coltiva il suolo deve provvedere mediante modalità di costruzione e di coltivazione idonee, in particolare mediante tecniche di costruzione e di piantagione che impediscano l’erosione, la rotazione delle colture e la sistemazione di passaggi, a che la conservazione a lungo termine della fertilità del suolo non venga pregiudicata dall’erosione. Se a tale scopo sono necessarie misure comuni di più aziende, il Cantone le ordina, in particolare nel caso di erosione dovuta a scorrimento intensivo di rigagnoli d’acqua piovana di pendio.
 
-###### Art. 7[^6] Utilizzazione del suolo asportato
+###### Art. 7[^14] Utilizzazione del suolo asportato
 
 <sup>1</sup> Chi asporta suolo deve utilizzarlo in modo da poterlo reimpiegare come suolo, in particolare il suolo dello strato superiore e di quello inferiore del suolo dev’essere asportato e depositato separatamente.
 
@@ -135,17 +141,17 @@ Quando per conservare la fertilità del suolo, oltre alle misure complementari c
 
 # Sezione 6: Disposizioni finali
 
-###### Art. 13[^7] Esecuzione
+###### Art. 13[^15] Esecuzione
 
 <sup>1</sup> I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribuiti alla Confederazione.
 
 <sup>2</sup> Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono in tal ambito anche la presente ordinanza. La collaborazione dell’UFAM e dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 LPAmb; sono salve le disposizioni legali sull’obbligo di tutela del segreto.
 
-<sup>3</sup> L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^8] sulla geoinformazione.[^9]
+<sup>3</sup> L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^16] sulla geoinformazione.[^17]
 
 ###### Art. 14 Diritto previgente: abrogazione
 
-L’ordinanza del 9 giugno 1986[^10] concernente le sostanze nocive nel suolo è abrogata.
+L’ordinanza del 9 giugno 1986[^18] concernente le sostanze nocive nel suolo è abrogata.
 
 ###### Art. 15 Entrata in vigore
 
@@ -161,7 +167,7 @@ Allegato 1
 
 ### 11 Valori indicativi
 
-| Sostanza nociva | Tenore<br>(mg/kg SS per i suoli con fino al 15 % di humus, <br>mg/dm3 per i suoli con più del 15 % di humus) |  |
+| Sostanza nociva | Tenore<br>(mg/kg SS per i suoli con un tenore di humus inferiore o pari al 15 %, mg/dm3 per i suoli con un tenore di humus superiore al 15 %) |  |
 |---|---|---|
 |  | Tenore totale | Tenore frazione solubile |
 | Cromo (Cr) | 50 | – |
@@ -177,7 +183,7 @@ Allegato 1
 
 ### 12 Valori di guardia
 
-| Utilizzazione | Tenore<br>(mg/kg SS per i suoli con fino al 15 % di humus,<br>mg/dm<sup>3</sup> per i suoli con più del 15 % di humus) | Profondità <br>di prelievo <br>(in cm) |  |  |  |  |  |
+| Utilizzazione | Tenore<br>(mg/kg SS per i suoli con un tenore di humus inferiore o pari al 15 %, mg/dm<sup>3</sup> per i suoli con un tenore di humus superiore al 15 %) | Profondità <br>di prelievo <br>(in cm) |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|
 |  | Piombo (Pb) | Cadmio (Cd) | Rame (Cu) |  |  |  |  |
 |  | t | s | t | s | t | s |  |
@@ -189,12 +195,12 @@ Allegato 1
 
 ### 13 Valori di risanamento
 
-| Categorie<br>di utilizzazione | Tenore<br>(mg/kg SS per i suoli con fino al 15 % di humus,<br>mg/dm<sup>3</sup> per i suoli con più del 15 % di humus) | Profondità <br>di prelievo <br>(in cm) |  |  |  |  |  |  |  |
+| Categorie<br>di utilizzazione | Tenore<br>(mg/kg SS per i suoli con un tenore di humus inferiore o pari al 15 %,<br>mg/dm<sup>3</sup> per i suoli con un tenore di humus superiore al 15 %) | Profondità <br>di prelievo <br>(in cm) |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|
 |  | Piombo (Pb) | Cadmio (Cd) | Rame (Cu) | Zinco (Zn) |  |  |  |  |  |
 |  | t | s | t | s | t | s | t | s |  |
 | Agricoltura, orticoltura e giardinaggio | 2000 | – | 30 | 0,1 | 1000 | 4 | 2000 | 5 | 0–20 |
-| Orticoltura e giardinaggio per il proprio fabbisogno | 1000 | – | 20 | 0,1 | 1000 | 4 | 2000 | 5 | 0–20 |
+| Orti e giardini privati | 1000 | – | 20 | 0,1 | 1000 | 4 | 2000 | 5 | 0–20 |
 | Aree di gioco per bambini | 1000 | – | 20 | – | – | – | – | – | 0–5 |
 | SS = sostanza secca | s = tenore frazione solubile | t = tenore totale |  |  |  |  |  |  |  |
 
@@ -228,25 +234,25 @@ Allegato 2
 
 ## 1 Valori indicativi, di guardia e di risanamento
 
-### 11 Valori per diossine (PCDD) efuraní (PCDF)
+### 11 Valori per diossine (PCDD), furani (PCDF) e PCB diossina‑simili (dl-PCB)
 
-| Valori | Tenori di PCDD/F*<br>(ng I-TEQ/kg SS per suoli con fino al 15 % di humus, <br>ng I-TEQ/dm<sup>3</sup> per suoli con più del 15 % di humus) | Profondità <br>di prelievo <br>(in cm) |
+| Valori | Tenori di PCDD/F e dl-PCB<sup>1</sup><br>(ng TEQ/kg SS per suoli con un tenore di humus <br>inferiore o pari al 15 %, ng TEQ/dm³ per suoli <br>con un tenore di humus superiore al 15 %) | Profondità <br>di prelievo <br>(in cm) |
 |---|---|---|
 | Valore indicativo | 5 | 0–20 |
 | Valori di guardia |  |  |
-| Utilizzazioni con possibile assunzione diretta** di terra | 20 | 0–5 |
+| Utilizzazioni con possibile <br>assunzione diretta<sup>2</sup> di terra | 20 | 0–5 |
 | Colture alimentari | 20 | 0–20 |
 | Colture foraggere | 20 | 0–20 |
 | Valori di risanamento |  |  |
 | Aree di gioco per bambini | 100 | 0–5 |
-| Orti e giardini per il proprio fabbisogno | 100 | 0–20 |
-| Agricoltura, orticoltura e giardinaggio | 1000 | 0–20 |
-| I-TEQ= Equivalente di tossicità internazionale | SS = sostanza secca |  |
-| * PCDD/F = Somma delle Dibenzo-*p*-diossine policlorurate e dei Dibenzofurani policlorurati** per via orale, cutanea o per inalazione |  |  |
+| Orti e giardini privati | 100 | 0–20 |
+| Agricoltura, orticoltura <br>e giardinaggio | 1000 | 0–20 |
+| TEQ = equivalente di tossicità | [tab]SS = sostanza secca |  |
+| <sup>1</sup> Σ29 congeneri di dibenzo-p-diossine policlorurate (PCDD), dibenzo-furani policlorurati (PCDF) e bifenili policlurati diossina-simili (dl-PCB) secondo le raccomandazioni dell’Organizzazione mondiale della sanità (OMS) del 2022 (WHO<sub>2022</sub>). Riferimento: Michael DeVito et al. (2024) The 2022 world health organization reevaluation of human and mammalian toxic equivalency factors for polychlorinated dioxins, dibenzofurans and biphenyls. *Regulatory Toxicology and Pharmacology* 146 (2024) 105525. L’articolo può essere consultato gratuitamente presso le biblioteche di numerose università e scuole universitarie professionali come pure presso le biblioteche dei Politecnici federali di Zurigo e di Losanna all’indirizzo https://doi.org/10.1016/j.yrtph.2023.105525.<sup>2</sup> per via orale, cutanea o per inalazione |  |  |
 
-### 12 Valori per gli idrocarburi aromatici policiclici (PAK)
+### 12 Valori per gli idrocarburi aromatici policiclici (PAH)
 
-| Valori | PAK<br>(mg/kg SS per i suoli con fino al 15 % di humus, <br>mg/dm3 per i suoli con più del 15 % di humus) | Profondità <br>di prelievo <br>(in cm) |  |
+| Valori | PAH<br>(mg/kg SS per i suoli con un tenore di humus inferiore o pari al 15 %, mg/dm3 per i suoli con un tenore di humus superiore al 15 %) | Profondità <br>di prelievo <br>(in cm) |  |
 |---|---|---|---|
 |  | Somma dei <br>16 singoli composti* | Benzo(a)pirene |  |
 | Valore indicativo | 1 | 0,2 | 0–20 |
@@ -255,24 +261,24 @@ Allegato 2
 | Colture alimentari | 20 | 2 | 0–20 |
 | Valori di risanamento |  |  |  |
 | Aree di gioco per bambini | 100 | 10 | 0–5 |
-| Orti e giardini per il proprio fabbisogno | 100 | 10 | 0–20 |
+| Orti e giardini privati | 100 | 10 | 0–20 |
 | SS = sostanza secca |  |  |  |
-| * I valori di valutazione valgono per la somma dei seguenti 16 composti PAK dell’EPA (Priority pollutants list): *Naftalina, Acenaftilene, Acenaftene, Fluorene, Fenantrene, Antracene, Fluorantene, Pirene, Benzo(a)antracene, Crisene, Benzo(b)fluorantene, Benzo(k)fluorantene, Benzo(a)pirene, Indeno(1,2,3c,d)pirene, Dibenz(a,h)antracene e Benzo(g,h,i)perilene*** per via orale, cutanea e per inalazione |  |  |  |
+| * I valori di valutazione valgono per la somma dei seguenti 16 composti PAH dell’EPA (Priority pollutants list): *Naftalina, Acenaftilene, Acenaftene, Fluorene, Fenantrene, Antracene, Fluorantene, Pirene, Benzo(a)antracene, Crisene, Benzo(b)fluorantene, Benzo(k)fluorantene, Benzo(a)pirene, Indeno(1,2,3c,d)pirene, Dibenz(a,h)antracene e Benzo(g,h,i)perilene*** per via orale, cutanea e per inalazione |  |  |  |
 
-### 13 Valori per i Bifenili policlorurati (PCB)
+### 13 Valori per bifenili policlorurati (PCB)
 
-| Valori | Tenori di PCB*<br>(mg/kg SS per suoli con fino al 15 % di humus <br>mg/dm<sup>3</sup> per suoli con più del 15 % di humus) | Profondità <br>di prelievo <br>(in cm) |
+| Valori | Tenori di PCB<sup>1</sup><br>(mg/kg SS per suoli con un tenore di humus <br>inferiore o pari al 15 %, mg/dm³ per suoli <br>con un tenore di humus superiore al 15 %) | Profondità <br>di prelievo <br>(in cm) |
 |---|---|---|
 | Valori di guardia |  |  |
-| Utilizzazioni con possibile assunzione diretta** di terra | 0,1 | 0–5 |
+| Utilizzazioni con possibile <br>assunzione diretta<sup>2</sup> di terra | 0,1 | 0–5 |
 | Colture alimentari | 0,2 | 0–20 |
 | Colture foraggere | 0,2 | 0–20 |
 | Valori di risanamento |  |  |
 | Aree di gioco per bambini | 1 | 0–5 |
-| Orti e giardini per il proprio fabbisogno | 1 | 0–20 |
-| Agricoltura, orticoltura e giardinaggio | 3 | 0–20 |
+| Orti e giardini privati | 1 | 0–20 |
+| Agricoltura, orticoltura <br>e giardinaggio | 3 | 0–20 |
 | SS = sostanza secca |  |  |
-| * Somma dei 7 isomeri secondo l’IRMM (Institute for Reference Materials and Measurements) IUPAC‑n. *28, 52, 101, 118, 138, 153, 180*** per via orale, cutanea o per inalazione |  |  |
+| <sup>1</sup> Somma dei sei congeneri, n. IUPAC 28, 52, 101, 138, 153, 180<sup>2</sup> per via orale, cutanea o per inalazione |  |  |
 
 ## 2 Determinazione e valutazione del tenore di sostanze nocive
 
@@ -282,13 +288,13 @@ Allegato 2
 
 <sup>3</sup> Se possibile, le sostanze nocive organiche vanno estratte completamente (tenore totale). L’Ufficio federale emana raccomandazioni sulla preparazione dei campioni e sulla loro analisi.
 
-<sup>4</sup> Nel caso di suoli con più del 15 per cento di humus, per la conversione dei tenori di sostanze nocive da mg/kg di sostanza secca in mg/dm<sup>3</sup> occorre moltiplicare il tenore in mg/kg di sostanza secca per la densità apparente.
+<sup>4</sup> Nel caso di suoli con un tenore di humus superiore al 15 per cento, per convertire il tenore di sostanze nocive da ng TEQ/kg di sostanza secca in ng TEQ/dm³ o da mg/kg di sostanza secca in mg/dm³ occorre moltiplicare il tenore in peso per la densità apparente.
 
 Allegato 3
 
 (art. 5 cpv. 1 e 6 cpv. 2)
 
-# Valori indicativi per l’erosione di superfici coltive<sup>[^11]</sup>
+# Valori indicativi per l’erosione di superfici coltive<sup>[^19]</sup>
 
 ## 1 Valori indicativi
 
@@ -306,13 +312,21 @@ Allegato 3
 <sup>2</sup> L’erosione media lineare viene valutata con riferimento alla parcella sulla base delle osservazioni degli ultimi cinque anni. Come fattori vanno considerati la frequenza della formazione dei solchi di erosione, la loro profondità usuale e il loro numero.
 
 [^1]: RS 814.01
-[^2]: Nuovo testo giusta il n. 6 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
-[^3]: Nuovo testo giusta il n. 9 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^5]: Nuovo testo giusta il n. 6 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
-[^6]: Nuovo testo giusta il n. 6 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
-[^7]: Nuovo testo giusta il n. II 11 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^8]: RS 510.620
-[^9]: Introdotto dal n. 6 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^10]: [RU 1986 1147, 1996 2243 n. I 26]
-[^11]: Art. 18 dell’O del 7 dic. 1998 sulla terminologia agricola (RS 910.91).
+[^2]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 452).
+[^3]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 452).
+[^4]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 452).
+[^5]: Introdotto dalla cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 452).
+[^6]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 452).
+[^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 452).
+[^9]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 452).
+[^10]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 452).
+[^11]: Introdotto dalla cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 452).
+[^12]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 452).
+[^13]: Nuovo testo giusta il n. 6 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
+[^14]: Nuovo testo giusta il n. 6 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
+[^15]: Nuovo testo giusta la cifra II n. 11 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^16]: RS 510.620
+[^17]: Introdotto dal n. 6 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^18]: [RU 1986 1147, 1996 2243 cifra I n. 26]
+[^19]: Art. 18 dell’O del 7 dic. 1998 sulla terminologia agricola (RS 910.91).
