@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20240801/it/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20240801-it-xml-7.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20250801/it/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20250801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione obbligatoria contro <br>la disoccupazione e l�
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI[^1])
 
-del 31 agosto 1983 (Stato 1° agosto 2024)
+del 31 agosto 1983 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1107,14 +1107,14 @@ Sono considerate spese computabili per l’organizzazione di provvedimenti di fo
 Un assicurato è considerato difficilmente collocabile se, tenuto conto della situazione del mercato del lavoro, ha difficoltà particolarmente gravi per trovarsi un impiego poiché:
 
 - a. è in età avanzata;
-- b.[^228] è impedito fisicamente, psichicamente o mentalmente;
-- c.[^229] ha requisiti professionali insufficienti;
-- d.[^230] ha già riscosso 150 indennità giornaliere;
-- e.[^231] dispone di scarsa esperienza professionale in un periodo di elevata disoccupazione secondo l’articolo 6 capoverso 1<sup>ter</sup>.[^232]
+- b. è impedito fisicamente, psichicamente o mentalmente;
+- c.[^228] ha requisiti professionali insufficienti;
+- d. ha già riscosso 150 indennità giornaliere;
+- e.[^229] dispone di scarsa esperienza professionale in un periodo di elevata disoccupazione secondo l’articolo 6 capoverso 1<sup>ter</sup>.[^230]
 
-<sup>1bis</sup> Gli assegni per il periodo di introduzione possono essere versati per un periodo di 12 mesi al massimo se, in base alla situazione personale dell’assicurato, si deve dedurre che lo scopo dell’introduzione al lavoro non possa essere raggiunto in sei mesi.[^233]
+<sup>1bis</sup> Gli assegni per il periodo di introduzione possono essere versati per un periodo di 12 mesi al massimo se, in base alla situazione personale dell’assicurato, si deve dedurre che lo scopo dell’introduzione al lavoro non possa essere raggiunto in sei mesi.[^231]
 
-<sup>2</sup> L’articolo 81*e* capoverso 1 si applica per analogia al termine di presentazione della domanda di assegni per il periodo di introduzione.[^234]
+<sup>2</sup> L’articolo 81*e* capoverso 1 si applica per analogia al termine di presentazione della domanda di assegni per il periodo di introduzione.[^232]
 
 <sup>3</sup> Il servizio cantonale esamina presso il datore di lavoro se sono adempiuti i presupposti della concessione dell’assegno per il periodo di introduzione. Può esigere che le condizioni di cui all’articolo 65 lettere b e c della LADI siano convenute per scritto.
 
@@ -1122,19 +1122,19 @@ Un assicurato è considerato difficilmente collocabile se, tenuto conto della si
 
 <sup>5</sup> L’ufficio di compensazione può emanare direttive per il calcolo degli assegni.
 
-###### Art. 90a[^235] Assegni per la formazione (art. 65a e 66c LADI)<sup>[^236]</sup>
+###### Art. 90a[^233] Assegni per la formazione (art. 65a e 66c LADI)<sup>[^234]</sup>
 
 <sup>1</sup> Sono scuole professionali superiori le scuole tecniche superiori (STS), le scuole superiori per i quadri dell’economia e dell’amministrazione (SSQEA), le scuole superiori delle arti applicate, le scuole superiori di economia domestica, altri centri di formazione riconosciuti come scuole professionali superiori svizzere o estere nonché le scuole aventi una durata di formazione equivalente e subordinate alla sovranità cantonale.
 
-<sup>2</sup> Se per la formazione auspicata è rilasciato un attestato federale di capacità (AFC), il contratto di formazione è concluso, conformemente alla legge federale del 19 aprile 1978[^237] sulla formazione professionale, in forma di contratto di tirocinio. In caso di rilascio di un attestato cantonale, il contratto di formazione è concluso nella forma prevista dal diritto cantonale applicabile in materia.[^238]
+<sup>2</sup> Se per la formazione auspicata è rilasciato un attestato federale di capacità (AFC), il contratto di formazione è concluso, conformemente alla legge federale del 19 aprile 1978[^235] sulla formazione professionale, in forma di contratto di tirocinio. In caso di rilascio di un attestato cantonale, il contratto di formazione è concluso nella forma prevista dal diritto cantonale applicabile in materia.[^236]
 
-<sup>3</sup> Il salario è calcolato in base al salario dell’ultimo anno della formazione professionale di base secondo l’uso locale nel ramo economico interessato. Se l’assicurato non ha esperienza nella professione in questione o in una professione affine, il salario è calcolato in base al salario del corrispondente anno di formazione professionale di base secondo l’uso locale nel ramo economico interessato.[^239]
+<sup>3</sup> Il salario è calcolato in base al salario dell’ultimo anno della formazione professionale di base secondo l’uso locale nel ramo economico interessato. Se l’assicurato non ha esperienza nella professione in questione o in una professione affine, il salario è calcolato in base al salario del corrispondente anno di formazione professionale di base secondo l’uso locale nel ramo economico interessato.[^237]
 
 <sup>4</sup> L’importo massimo conformemente all’articolo 66*c* capoverso 2 LADI ammonta a 3500 franchi mensili. Le borse di studio assegnate sono computate nell’importo degli assegni per la formazione, per quanto non servano a coprire le spese familiari di mantenimento.
 
-<sup>5</sup> Per l’assicurato vale il termine quadro per la riscossione della prestazione conformemente all’articolo 9 capoversi 1 e 2 LADI. Con l’inizio della formazione, detto termine è prolungato fino alla conclusione della formazione per la quale è stato accordato l’assegno. Il termine quadro prolungato è soppresso il giorno in cui l’assicurato interrompe o conclude la formazione. Se adempie i presupposti di cui all’articolo 8 LADI, il giorno successivo l’assicurato può aprire un nuovo termine quadro per la riscossione della prestazione.[^240]
+<sup>5</sup> Per l’assicurato vale il termine quadro per la riscossione della prestazione conformemente all’articolo 9 capoversi 1 e 2 LADI. Con l’inizio della formazione, detto termine è prolungato fino alla conclusione della formazione per la quale è stato accordato l’assegno. Il termine quadro prolungato è soppresso il giorno in cui l’assicurato interrompe o conclude la formazione. Se adempie i presupposti di cui all’articolo 8 LADI, il giorno successivo l’assicurato può aprire un nuovo termine quadro per la riscossione della prestazione.[^238]
 
-<sup>6</sup> ...[^241]
+<sup>6</sup> ...[^239]
 
 <sup>7</sup> Le domande di assegni per la formazione devono essere presentate al servizio cantonale otto settimane prima dell’inizio della misura.
 
@@ -1142,7 +1142,7 @@ Un assicurato è considerato difficilmente collocabile se, tenuto conto della si
 
 ### Sezione 2: Occupazione fuori della regione di domicilio
 
-###### Art. 91[^242] Regione di domicilio (art. 68 cpv. 1 lett. a LADI)
+###### Art. 91[^240] Regione di domicilio (art. 68 cpv. 1 lett. a LADI)
 
 Il luogo di lavoro si trova nella regione di domicilio dell’assicurato qualora:
 
@@ -1159,16 +1159,16 @@ Il sussidio per le spese di pendolare è calcolato in analogia all’ordinamento
 
 <sup>2</sup> Il rimborso delle spese di viaggio è calcolato in analogia all’ordinamento sul rimborso delle spese di viaggio nel caso di frequentazione di corsi (art. 85 cpv. 2 e 3 lett. b).
 
-###### Art. 94[^243] Perdite finanziarie rispetto all’ultima attività (art. 68 cpv. 3 LADI)
+###### Art. 94[^241] Perdite finanziarie rispetto all’ultima attività (art. 68 cpv. 3 LADI)
 
 L’assicurato subisce una perdita finanziaria qualora, nella sua nuova attività:
 
 - a. il guadagno non raggiunga, dopo deduzione delle spese necessarie (spese di viaggio, di vitto e di alloggio), il guadagno assicurato ottenuto prima della disoccupazione (art. 23 cpv. 1 LADI), dedotte le spese corrispondenti; e
 - b. le spese necessarie (spese di viaggio, di vitto e di alloggio) siano più elevate delle spese corrispondenti prima della disoccupazione.
 
-###### Art. 95 Versamento delle prestazioni e anticipazioni (art. 19 LPGA, 59c cpv. 1 e 68 LADI)<sup>[^244]</sup>
+###### Art. 95 Versamento delle prestazioni e anticipazioni (art. 19 LPGA, 59c cpv. 1 e 68 LADI)<sup>[^242]</sup>
 
-<sup>1</sup> L’articolo 81*e* capoverso 1 si applica per analogia al termine di presentazione della domanda di sussidio per le spese di pendolare o di sussidio per le spese di soggiornante settimanale.[^245]
+<sup>1</sup> L’articolo 81*e* capoverso 1 si applica per analogia al termine di presentazione della domanda di sussidio per le spese di pendolare o di sussidio per le spese di soggiornante settimanale.[^243]
 
 <sup>2</sup> L’assicurato deve indicare al servizio cantonale, con la domanda di un sussidio per le spese di pendolare o di un sussidio per le spese di soggiornante settimanale, la cassa che ha scelto. Può cambiare cassa soltanto se ha adempiuto una delle condizioni di cui all’articolo 28 capoverso 2.
 
@@ -1178,11 +1178,11 @@ L’assicurato subisce una perdita finanziaria qualora, nella sua nuova attivit�
 
 <sup>5</sup> Le prestazioni non sono pagate se l’assicurato non fa valere il suo diritto il più tardi tre mesi dopo la fine del mese nel corso del quale le spese sono state cagionate. I sussidi non recapitabili si prescrivono in tre anni.
 
-###### Art. 95a[^246] Fase di progettazione (art. 71a cpv. 1 LADI)
+###### Art. 95a[^244] Fase di progettazione (art. 71a cpv. 1 LADI)
 
 Per fase di progettazione si intende il lasso di tempo necessario all’assicurato per pianificare e preparare un’attività lucrativa indipendente. Detta fase di progettazione inizia con l’autorizzazione della domanda e termina dopo la riscossione delle indennità giornaliere accordate in virtù dell’articolo 95*b*.
 
-###### Art. 95b[^247] Domanda di indennità giornaliere[^248] (art. 71b cpv. 1 LADI)<sup>[^249]</sup>
+###### Art. 95b[^245] Domanda di indennità giornaliere[^246] (art. 71b cpv. 1 LADI)<sup>[^247]</sup>
 
 <sup>1</sup>
 
@@ -1198,11 +1198,11 @@ La domanda deve contenere almeno:
 
 <sup>2</sup> Il servizio cantonale esamina le condizioni che danno diritto alle prestazioni e sottopone la domanda ad un esame formale e materiale sommario.
 
-<sup>3</sup> Esso decide in merito al versamento di indennità giornaliere entro quattro settimane dal ricevimento della domanda e ne stabilisce il numero.[^250]
+<sup>3</sup> Esso decide in merito al versamento di indennità giornaliere entro quattro settimane dal ricevimento della domanda e ne stabilisce il numero.[^248]
 
-<sup>4</sup> Le indennità giornaliere sono versate solo una volta per termine quadro.[^251]
+<sup>4</sup> Le indennità giornaliere sono versate solo una volta per termine quadro.[^249]
 
-###### Art. 95c[^252] Domanda di presa a carico del rischio di perdita senza indennità giornaliere (art. 71b cpv. 2 LADI)
+###### Art. 95c[^250] Domanda di presa a carico del rischio di perdita senza indennità giornaliere (art. 71b cpv. 2 LADI)
 
 <sup>1</sup> La domanda deve essere presentata al servizio cantonale entro le prime 35 settimane di disoccupazione controllata. Essa deve contenere un progetto elaborato con documenti dettagliati concernenti il fabbisogno in capitale nonché il finanziamento durante il primo anno d’esercizio.
 
@@ -1210,33 +1210,33 @@ La domanda deve contenere almeno:
 
 <sup>3</sup> L’organizzazione di fideiussione competente decide entro quattro settimane dalla consegna della domanda e invia una copia della sua decisione al servizio cantonale.
 
-<sup>4</sup> Se è concessa una fideiussione in virtù della legge federale del 6 ottobre 2006[^253] sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese, il fondo di compensazione prende ulteriormente a carico il 20 per cento dei rischi di perdita a beneficio dell’organizzazione di fideiussione. Il servizio cantonale emana una decisione concernente l’importo garantito dal fondo di compensazione.
+<sup>4</sup> Se è concessa una fideiussione in virtù della legge federale del 6 ottobre 2006[^251] sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese, il fondo di compensazione prende ulteriormente a carico il 20 per cento dei rischi di perdita a beneficio dell’organizzazione di fideiussione. Il servizio cantonale emana una decisione concernente l’importo garantito dal fondo di compensazione.
 
-###### Art. 95d[^254] Domanda di presa a carico del rischio di perdita con indennità giornaliere (art. 71b cpv. 2 LADI)
+###### Art. 95d[^252] Domanda di presa a carico del rischio di perdita con indennità giornaliere (art. 71b cpv. 2 LADI)
 
 <sup>1</sup> La domanda dev’essere presentata al servizio cantonale entro le prime 19 settimane di disoccupazione controllata. Essa deve indicare il progetto schematico dell’attività lucrativa indipendente.
 
-<sup>2</sup> Entro quattro settimane dalla consegna della domanda, il servizio cantonale esamina le condizioni che danno diritto alle prestazioni e sottopone la domanda a un esame formale. In seguito decide in merito al versamento di indennità giornaliere e ne stabilisce il numero. Se la domanda è accettata, indirizza l’assicurato all’organizzazione di fideiussione competente e invia alla stessa una copia della decisione corrispondente. Il servizio cantonale avverte l’assicurato che, sulla base del suo progetto schematico, deve realizzare un progetto elaborato che sarà sottoposto all’organizzazione di fideiussione.[^255]
+<sup>2</sup> Entro quattro settimane dalla consegna della domanda, il servizio cantonale esamina le condizioni che danno diritto alle prestazioni e sottopone la domanda a un esame formale. In seguito decide in merito al versamento di indennità giornaliere e ne stabilisce il numero. Se la domanda è accettata, indirizza l’assicurato all’organizzazione di fideiussione competente e invia alla stessa una copia della decisione corrispondente. Il servizio cantonale avverte l’assicurato che, sulla base del suo progetto schematico, deve realizzare un progetto elaborato che sarà sottoposto all’organizzazione di fideiussione.[^253]
 
-<sup>3</sup> L’assicurato deve sottoporre il progetto elaborato all’organizzazione di fideiussione competente, per esame materiale, entro le prime 35 settimane di disoccupazione controllata.[^256]
+<sup>3</sup> L’assicurato deve sottoporre il progetto elaborato all’organizzazione di fideiussione competente, per esame materiale, entro le prime 35 settimane di disoccupazione controllata.[^254]
 
 <sup>4</sup> Il seguito della procedura è disciplinato dall’articolo 95*c* capoversi 3 e 4.
 
-###### Art. 95e[^257] Fine della fase di progettazione e termine quadro (art. 71d LADI)
+###### Art. 95e[^255] Fine della fase di progettazione e termine quadro (art. 71d LADI)
 
 <sup>1</sup> La realizzazione o la non realizzazione del progetto è comunicata per scritto al servizio cantonale.
 
-<sup>2</sup> ...[^258]
+<sup>2</sup> ...[^256]
 
-<sup>3</sup> Il termine quadro prolungato secondo l’articolo 71*d* capoverso 2 LADI è sostituito da un nuovo termine quadro per la riscossione della prestazione dal momento in cui l’assicurato che ha esaurito il suo diritto all’indennità adempie i presupposti per l’apertura del medesimo.[^259]
+<sup>3</sup> Il termine quadro prolungato secondo l’articolo 71*d* capoverso 2 LADI è sostituito da un nuovo termine quadro per la riscossione della prestazione dal momento in cui l’assicurato che ha esaurito il suo diritto all’indennità adempie i presupposti per l’apertura del medesimo.[^257]
 
 ### Sezione 3: Altri provvedimenti
 
-###### Art. 96[^260]
+###### Art. 96[^258]
 
-###### Art. 96a[^261]
+###### Art. 96a[^259]
 
-###### Art. 97[^262] Spese computabili per l’esecuzione di provvedimenti di occupazione (art. 59c<sup>bis</sup> cpv. 2 LADI)[^263]
+###### Art. 97[^260] Spese computabili per l’esecuzione di provvedimenti di occupazione (art. 59c<sup>bis</sup> cpv. 2 LADI)[^261]
 
 <sup>1</sup>
 
@@ -1257,29 +1257,29 @@ Sono considerate spese computabili per l’esecuzione di provvedimenti di occupa
 
 <sup>5</sup> L’assegnazione di sussidi per provvedimenti inerenti al mercato del lavoro può essere vincolata a oneri.
 
-###### Art. 97a[^264] Partecipazione finanziaria del datore di lavoro ai periodi di pratica professionale (art. 64b cpv. 2 LADI)
+###### Art. 97a[^262] Partecipazione finanziaria del datore di lavoro ai periodi di pratica professionale (art. 64b cpv. 2 LADI)
 
 Il datore di lavoro prende a carico il 25 per cento dell’indennità giornaliera lorda per il periodo di pratica professionale o del contributo mensile di cui all’articolo 98, ma al minimo 500 franchi al mese. In caso di lavoro a tempo parziale, l’importo minimo è ridotto proporzionalmente. Il servizio cantonale può fissare una percentuale più elevata. La cassa di disoccupazione dell’assicurato effettua un conteggio a destinazione del datore di lavoro alla fine del provvedimento.
 
-###### Art. 97b[^265] Semestri di motivazione (art. 59c<sup>bis</sup> cpv. 2, 59d, 64a cpv. 1 lett. c e 5 LADI)
+###### Art. 97b[^263] Semestri di motivazione (art. 59c<sup>bis</sup> cpv. 2, 59d, 64a cpv. 1 lett. c e 5 LADI)
 
 Le persone che partecipano a un semestre di motivazione durante il periodo di attesa hanno diritto a un contributo mensile netto pari in media a 450 franchi.
 
-###### Art. 98[^266] Periodo di pratica professionale (art. 64a cpv. 1 lett. b LADI)
+###### Art. 98[^264] Periodo di pratica professionale (art. 64a cpv. 1 lett. b LADI)
 
 Gli assicurati di cui all’articolo 6 capoverso 1<sup>ter</sup> che partecipano a un periodo di pratica professionale hanno diritto a un contributo corrispondente all’indennità giornaliera minima di cui all’articolo 81*b* durante il periodo di attesa.
 
-###### Art. 98a[^267] Provvedimenti a favore di persone minacciate da disoccupazione (art. 59 cpv. 1 LADI)
+###### Art. 98a[^265] Provvedimenti a favore di persone minacciate da disoccupazione (art. 59 cpv. 1 LADI)
 
 I datori di lavoro che intendono eseguire i provvedimenti inerenti al mercato del lavoro di cui all’articolo 59 capoverso 1 LADI devono consultare il servizio cantonale già nella fase di progettazione e presentare in seguito una domanda scritta. Tale domanda vale per tutte le persone minacciate da disoccupazione all’interno dell’azienda. Entro due settimane dalla consegna, il servizio cantonale inoltra la domanda, con il suo parere, all’ufficio di compensazione. Quest’ultimo decide entro il termine di una settimana. È fatto salvo l’articolo 59*c* capoverso 4 LADI.
 
-###### Art. 98b[^268]
+###### Art. 98b[^266]
 
-###### Art. 99[^269]
+###### Art. 99[^267]
 
-###### Art. 99a[^270]
+###### Art. 99a[^268]
 
-###### Art. 100 Sussidi per il promovimento della ricerca sul mercato del lavoro (art. 73 LADI)<sup>[^271]</sup>
+###### Art. 100 Sussidi per il promovimento della ricerca sul mercato del lavoro (art. 73 LADI)<sup>[^269]</sup>
 
 <sup>1</sup>
 
@@ -1293,15 +1293,15 @@ Sono di regola considerate spese computabili:
 
 <sup>3</sup> L’assegnazione di sussidi può essere vincolata a oneri.
 
-<sup>4</sup> Le domande di sussidio devono di regola essere presentate all’ufficio di compensazione almeno tre mesi prima dell’inizio dell’esecuzione del programma.[^272]
+<sup>4</sup> Le domande di sussidio devono di regola essere presentate all’ufficio di compensazione almeno tre mesi prima dell’inizio dell’esecuzione del programma.[^270]
 
-<sup>5</sup> Il beneficiario dei sussidi presenta un rapporto sui risultati della ricerca all’ufficio di compensazione, a destinazione della Commissione di sorveglianza.[^273]
+<sup>5</sup> Il beneficiario dei sussidi presenta un rapporto sui risultati della ricerca all’ufficio di compensazione, a destinazione della Commissione di sorveglianza.[^271]
 
-###### Art. 101 a 102[^274]
+###### Art. 101 a 102[^272]
 
-###### Art. 102a a 102b[^275]
+###### Art. 102a a 102b[^273]
 
-###### Art. 102c[^276]
+###### Art. 102c[^274]
 
 # Titolo 3: Organizzazione e finanziamento
 
@@ -1319,25 +1319,25 @@ Le casse versano le prestazioni dell’assicurazione-disoccupazione per quanto p
 
 <sup>1</sup> Le casse utilizzano il capitale d’esercizio per i pagamenti correnti. Provvedono per una liquidità sufficiente e per una sicura conservazione dei valori patrimoniali.
 
-<sup>2</sup> ...[^277]
+<sup>2</sup> ...[^275]
 
-###### Art. 106[^278]
+###### Art. 106[^276]
 
-###### Art. 107[^279] Conto d’esercizio mensile (art. 81 cpv. 1 lett. c LADI)
+###### Art. 107[^277] Conto d’esercizio mensile (art. 81 cpv. 1 lett. c LADI)
 
 Alla fine di ogni mese, le casse compilano, conformemente alle istruzioni dell’ufficio di compensazione, un conto d’esercizio comprensivo dei dati statistici necessari. Lo presentano a detto ufficio il più tardi entro il 10 del mese seguente.
 
-###### Art. 108[^280] Tenuta e chiusura dei conti (art. 81 cpv. 1 lett. e LADI)
+###### Art. 108[^278] Tenuta e chiusura dei conti (art. 81 cpv. 1 lett. e LADI)
 
 <sup>1</sup> Le casse tengono i loro libri contabili secondo le istruzioni dell’ufficio di compensazione.
 
-<sup>2</sup> L’anno contabile corrisponde all’anno civile. Le casse presentano all’ufficio di compensazione il conto d’esercizio e il bilancio dell’anno contabile entro la fine di gennaio.[^281]
+<sup>2</sup> L’anno contabile corrisponde all’anno civile. Le casse presentano all’ufficio di compensazione il conto d’esercizio e il bilancio dell’anno contabile entro la fine di gennaio.[^279]
 
 ## Capitolo 2: Altri organi esecutivi
 
 ### Sezione 1: Ufficio di compensazione dell’assicurazione-disoccupazione
 
-###### Art. 109[^282] Controllo della gestione degli uffici di esecuzione dell’assicurazione contro la disoccupazione (art. 83 e 92 LADI)
+###### Art. 109[^280] Controllo della gestione degli uffici di esecuzione dell’assicurazione contro la disoccupazione (art. 83 e 92 LADI)
 
 <sup>1</sup>
 
@@ -1346,45 +1346,45 @@ Il controllo della gestione degli uffici di esecuzione dell’assicurazione cont
 - a. il controllo della tenuta dei conti e dell’inventario (art. 109*a*);
 - b. il controllo delle applicazioni informatiche (art. 109*b*);
 - c. la revisione dei pagamenti e i controlli presso i datori di lavoro (art. 110);
-- d.[^283] il controllo del modo in cui i servizi competenti eseguono la legge.
+- d.[^281] il controllo del modo in cui i servizi competenti eseguono la legge.
 
 <sup>2</sup> L’ufficio di compensazione può incaricare un ufficio fiduciario del controllo.
 
-<sup>3</sup> ...[^284]
+<sup>3</sup> ...[^282]
 
-###### Art. 109a[^285] Controllo della tenuta dei conti e dell’inventario (art. 83 cpv. 1 lett. c LADI)
+###### Art. 109a[^283] Controllo della tenuta dei conti e dell’inventario (art. 83 cpv. 1 lett. c LADI)
 
 <sup>1</sup> L’ufficio di compensazione e gli uffici fiduciari da esso incaricati controllano annualmente la tenuta dei conti nonché, periodicamente e per sondaggio, l’inventario dei collocamenti finanziati dal fondo di compensazione dell’assicurazione contro la disoccupazione.
 
 <sup>2</sup> Se il responsabile di una cassa ha già incaricato un ufficio fiduciario della revisione di altre istituzioni di cui è titolare o della sua propria cassa, l’ufficio di compensazione può, a sua domanda, incaricare lo stesso ufficio anche del controllo contabile della cassa di disoccupazione. La domanda è accolta se l’ufficio fiduciario adempie le condizioni di cui all’articolo 109 capoverso 3 e se comunque la scelta di siffatto ufficio non comporta inconvenienti. Mandante nei confronti dell’ufficio fiduciario è in ogni caso l’ufficio di compensazione. L’ufficio fiduciario incaricato è vincolato alle istruzioni dell’ufficio di compensazione.
 
-###### Art. 109b[^286] Controllo delle applicazioni informatiche (art. 83 cpv. 1<sup>bis</sup> LADI)[^287]
+###### Art. 109b[^284] Controllo delle applicazioni informatiche (art. 83 cpv. 1<sup>bis</sup> LADI)[^285]
 
 L’ufficio di compensazione e gli uffici fiduciari da esso incaricati controllano periodicamente e per sondaggio le applicazioni informatiche nonché le misure tecniche e di sicurezza. Il controllo si estende segnatamente al sistema dei pagamenti della cassa di disoccupazione e alle applicazioni contabili e finanziarie.
 
-###### Art. 110 Revisione dei pagamenti e controlli presso i datori di lavoro[^288] (art. 28, 46 LPGA, 83 cpv. 1 lett. d e 83a cpv. 3 LADI)<sup>[^289]</sup>
+###### Art. 110 Revisione dei pagamenti e controlli presso i datori di lavoro[^286] (art. 28, 46 LPGA, 83 cpv. 1 lett. d e 83a cpv. 3 LADI)<sup>[^287]</sup>
 
-<sup>1</sup> L’ufficio di compensazione verifica ad intervalli regolari, sia in modo approfondito che per sondaggio, la legittimità dei pagamenti eseguiti dalle casse.[^290]
+<sup>1</sup> L’ufficio di compensazione verifica ad intervalli regolari, sia in modo approfondito che per sondaggio, la legittimità dei pagamenti eseguiti dalle casse.[^288]
 
 <sup>2</sup> Le casse conservano, integralmente e in buon ordine, gli atti sui casi assicurativi. L’ufficio di compensazione può consultarli in ogni momento.
 
-<sup>3</sup> La revisione delle casse si estende ai fatti accaduti dall’ultima revisione. Se dall’ultima revisione è trascorso meno di un anno, il controllo può concernere tutti i fatti degli ultimi 12 mesi. Se un pagamento è stato ottenuto mediante un reato, è determinante il termine della prescrizione penale.[^291]
+<sup>3</sup> La revisione delle casse si estende ai fatti accaduti dall’ultima revisione. Se dall’ultima revisione è trascorso meno di un anno, il controllo può concernere tutti i fatti degli ultimi 12 mesi. Se un pagamento è stato ottenuto mediante un reato, è determinante il termine della prescrizione penale.[^289]
 
-<sup>4</sup> L’ufficio di compensazione e gli uffici fiduciari da esso incaricati controllano per sondaggio presso i datori di lavoro le indennità pagate per lavoro ridotto e per intemperie.[^292]
+<sup>4</sup> L’ufficio di compensazione e gli uffici fiduciari da esso incaricati controllano per sondaggio presso i datori di lavoro le indennità pagate per lavoro ridotto e per intemperie.[^290]
 
-###### Art. 111 Rapporto e decisione di revisione[^293] (art. 83 cpv. 1 lett. d, 83a cpv. 3 e 95 cpv. 2 e 3 LADI)<sup>[^294]</sup>
+###### Art. 111 Rapporto e decisione di revisione[^291] (art. 83 cpv. 1 lett. d, 83a cpv. 3 e 95 cpv. 2 e 3 LADI)<sup>[^292]</sup>
 
 <sup>1</sup> L’ufficio di compensazione annota il risultato della revisione dei pagamenti in un rapporto scritto che comunica alla cassa e al titolare, di regola entro 60 giorni.
 
-<sup>2</sup> Esso comunica al datore di lavoro, mediante decisione formale, il risultato del controllo effettuato presso quest’ultimo. La cassa si occupa della riscossione degli eventuali importi da rimborsare basandosi sulla decisione dell’ufficio di compensazione.[^295]
+<sup>2</sup> Esso comunica al datore di lavoro, mediante decisione formale, il risultato del controllo effettuato presso quest’ultimo. La cassa si occupa della riscossione degli eventuali importi da rimborsare basandosi sulla decisione dell’ufficio di compensazione.[^293]
 
-###### Art. 111a[^296] Spese supplementari nell’ambito del controllo dei datori di lavoro in caso di riscossione indebita di prestazioni (art. 88 cpv. 2<sup>bis</sup> LADI)
+###### Art. 111a[^294] Spese supplementari nell’ambito del controllo dei datori di lavoro in caso di riscossione indebita di prestazioni (art. 88 cpv. 2<sup>bis</sup> LADI)
 
 <sup>1</sup> Sono considerate spese supplementari nell’ambito del controllo dei datori di lavoro in caso di riscossione indebita di prestazioni le spese che superano il costo medio di un controllo ordinario del datore di lavoro.
 
 <sup>2</sup> L’ufficio di compensazione fissa le spese computabili nella decisione di restituzione.
 
-###### Art. 111b[^297] Sanzione inflitta al datore di lavoro che riscuote indebitamente l’indennità per lavoro ridotto o per intemperie (art. 88 cpv. 2<sup>ter</sup> LADI)
+###### Art. 111b[^295] Sanzione inflitta al datore di lavoro che riscuote indebitamente l’indennità per lavoro ridotto o per intemperie (art. 88 cpv. 2<sup>ter</sup> LADI)
 
 Il datore di lavoro che riscuote indebitamente l’indennità per lavoro ridotto o per intemperie deve pagare una penalità equivalente all’importo dell’indennità percepita abusivamente moltiplicato per il doppio del rapporto tra le ore dichiarate indebitamente e il numero totale di ore annunciate alla cassa.
 
@@ -1404,7 +1404,7 @@ Il datore di lavoro che riscuote indebitamente l’indennità per lavoro ridotto
 
 <sup>3</sup> Per i pagamenti contestati, di cui la restituzione non può essere chiesta, l’ufficio di compensazione fa valere verso il titolare le sue eventuali pretese di risarcimento.
 
-###### Art. 114[^298] Obbligo di risarcimento dei danni da parte del titolare della cassa o del Cantone (art. 82, 83 cpv. 1 lett. f e 85g LADI)
+###### Art. 114[^296] Obbligo di risarcimento dei danni da parte del titolare della cassa o del Cantone (art. 82, 83 cpv. 1 lett. f e 85g LADI)
 
 <sup>1</sup> Se non è possibile ottenere il rimborso di un versamento indebito, il titolare della cassa o il Cantone responsabile deve risarcire i danni.
 
@@ -1412,11 +1412,11 @@ Il datore di lavoro che riscuote indebitamente l’indennità per lavoro ridotto
 
 <sup>3</sup> L’ufficio di compensazione annulla la decisione quando, su ricorso del beneficiario di prestazioni, è stato stabilito con decisione passata in giudicato che il versamento era legale o non era indubitabilmente errato.
 
-###### Art. 114a[^299] Indennità per il rischio di responsabilità ai titolari delle casse e ai Cantoni (art. 82 cpv. 5, 83 e 85g cpv. 5 LADI)
+###### Art. 114a[^297] Indennità per il rischio di responsabilità ai titolari delle casse e ai Cantoni (art. 82 cpv. 5, 83 e 85g cpv. 5 LADI)
 
 Il DEFR determina la base di calcolo dell’indennità per il rischio di responsabilità ai titolari delle casse e ai Cantoni applicata dall’ufficio di compensazione, nonché l’ammontare della stessa e le modalità del versamento.
 
-###### Art. 115[^300] Liberazione dall’obbligo di risarcimento (art. 82, 83 cpv. 1 lett. f e 85d LADI)<sup>[^301]</sup>
+###### Art. 115[^298] Liberazione dall’obbligo di risarcimento (art. 82, 83 cpv. 1 lett. f e 85d LADI)<sup>[^299]</sup>
 
 <sup>1</sup> L’ufficio di compensazione può liberare il titolare, su domanda dello stesso, dall’obbligo di risarcimento qualora egli renda plausibile che il versamento errato è dovuto soltanto a colpa lieve della cassa.
 
@@ -1426,7 +1426,7 @@ Il DEFR determina la base di calcolo dell’indennità per il rischio di respons
 
 <sup>4</sup> L’articolo 114 nonché i capoversi 1 e 2 del presente articolo si applicano per analogia se la cassa reclama di moto proprio il rimborso di un versamento errato.
 
-###### Art. 115a[^302]
+###### Art. 115a[^300]
 
 Gli articoli 109–115 si applicano per analogia anche ai Cantoni per quanto concerne i loro servizi competenti.
 
@@ -1440,7 +1440,7 @@ Gli articoli 109–115 si applicano per analogia anche ai Cantoni per quanto con
 
 L’ufficio di compensazione, assegnando i mezzi alle casse, tiene conto dello stato del capitale d’esercizio e del probabile fabbisogno.
 
-###### Art. 117a[^303] Impiego di personale a carico del fondo di compensazione (art. 92 cpv. 3 LADI)
+###### Art. 117a[^301] Impiego di personale a carico del fondo di compensazione (art. 92 cpv. 3 LADI)
 
 L’ufficio di compensazione decide definitivamente circa l’impegno del proprio personale a carico del fondo di compensazione dell’assicurazione.
 
@@ -1464,15 +1464,15 @@ La competenza locale del servizio cantonale è determinata:
 - b. secondo il luogo dell’azienda, riguardo all’indennità per lavoro ridotto;
 - c. secondo il luogo dell’azienda, riguardo all’indennità per intemperie;
 - d. secondo la sede dell’istituzione richiedente, riguardo ai sussidi per i corsi di riqualificazione e di perfezionamento o per i programmi di occupazione temporanea;
-- e. secondo il luogo di domicilio dell’assicurato, in tutti gli altri casi.[^304]
+- e. secondo il luogo di domicilio dell’assicurato, in tutti gli altri casi.[^302]
 
 <sup>2</sup> Determinante è il momento in cui è presa la decisione.
 
-<sup>3</sup> Competente a decidere su una domanda di condono è il servizio cantonale del Cantone in cui l’assicurato era domiciliato al momento in cui gli è stata notificata la decisione di restituzione.[^305]
+<sup>3</sup> Competente a decidere su una domanda di condono è il servizio cantonale del Cantone in cui l’assicurato era domiciliato al momento in cui gli è stata notificata la decisione di restituzione.[^303]
 
-<sup>4</sup> Un servizio, se ha dubbi riguardo alla sua competenza, si accorda con il servizio che potrebbe essere parimenti competente. Se non giungono a un accordo, tali servizi si rivolgono all’ufficio di compensazione; questi designa il servizio competente.[^306]
+<sup>4</sup> Un servizio, se ha dubbi riguardo alla sua competenza, si accorda con il servizio che potrebbe essere parimenti competente. Se non giungono a un accordo, tali servizi si rivolgono all’ufficio di compensazione; questi designa il servizio competente.[^304]
 
-###### Art. 119a[^307] Istituzione e gestione degli uffici regionali di collocamento (URC) e dei servizi logistici per l’approntamento di provvedimenti inerenti al mercato del lavoro (LPML)[^308] (art. 85b, 85c e 85e LADI)<sup>[^309]</sup>
+###### Art. 119a[^305] Istituzione e gestione degli uffici regionali di collocamento (URC) e dei servizi logistici per l’approntamento di provvedimenti inerenti al mercato del lavoro (LPML)[^306] (art. 85b, 85c e 85e LADI)<sup>[^307]</sup>
 
 <sup>1</sup> L’ufficio di compensazione emana istruzioni concernenti l’istituzione e l’esercizio degli URC. Esso provvede al coordinamento sul piano nazionale nonché all’adempimento di altri compiti di importanza nazionale.
 
@@ -1485,27 +1485,27 @@ Diversi Cantoni possono accordarsi per istituire e gestire congiuntamente URC e 
 - a. la sede dell’URC o del servizio LPML;
 - b. la sua organizzazione interna;
 - c. lo statuto giuridico del suo direttore e dei suoi collaboratori;
-- d. la persona che rappresenta l’URC o il servizio LPML presso l’ufficio di compensazione.[^310]
+- d. la persona che rappresenta l’URC o il servizio LPML presso l’ufficio di compensazione.[^308]
 
-<sup>4</sup> ...[^311]
+<sup>4</sup> ...[^309]
 
-###### Art. 119b[^312] Requisiti professionali delle persone incaricate del servizio pubblico di collocamento (art. 85b cpv. 4 LADI)
+###### Art. 119b[^310] Requisiti professionali delle persone incaricate del servizio pubblico di collocamento (art. 85b cpv. 4 LADI)
 
-<sup>1</sup> Le persone incaricate del servizio pubblico di collocamento devono, entro cinque anni dalla loro entrata in funzione, disporre del titolo di «Specialista in risorse umane con attestato professionale federale, opzione Servizi pubblici di collocamento e consulenza al personale» oppure possedere un’esperienza professionale o una formazione ritenute equivalenti dall’ufficio di compensazione dell’assicurazione contro la disoccupazione.[^313]
+<sup>1</sup> Le persone incaricate del servizio pubblico di collocamento devono, entro cinque anni dalla loro entrata in funzione, disporre del titolo di «Specialista in risorse umane con attestato professionale federale, opzione Servizi pubblici di collocamento e consulenza al personale» oppure possedere un’esperienza professionale o una formazione ritenute equivalenti dall’ufficio di compensazione dell’assicurazione contro la disoccupazione.[^311]
 
 <sup>2</sup> I Cantoni provvedono affinché le persone incaricate del servizio pubblico di collocamento possiedano le qualifiche richieste. Inoltre, provvedono affinché esse dispongano di una formazione iniziale specifica e di una formazione continua adeguata.
 
 <sup>3</sup> L’ufficio di compensazione fornisce gli strumenti informatici atti a garantire la trasparenza della formazione. In casi particolari può dichiarare obbligatori i corsi o organizzarli di propria iniziativa.
 
-###### Art. 119c[^314] Commissioni tripartite (art. 85d e 113 cpv. 2 lett. d LADI)
+###### Art. 119c[^312] Commissioni tripartite (art. 85d e 113 cpv. 2 lett. d LADI)
 
 <sup>1</sup> Il Cantone elabora per le sue commissioni tripartite un regolamento concernente i compiti, le competenze e l’organizzazione delle stesse. Detto regolamento dev’essere trasmesso all’ufficio di compensazione per informazione.
 
-<sup>2</sup> ...[^315]
+<sup>2</sup> ...[^313]
 
 <sup>3</sup> I rappresentanti dei datori di lavoro e dei lavoratori ricevono gettoni di presenza e indennità di viaggio. L’ufficio di compensazione stabilisce le tariffe. Le indennità sono rimborsate ai Cantoni nel quadro del finanziamento degli URC.
 
-###### Art. 119c<sup>bis</sup>[^316] Collaborazione con gli uffici di collocamento privati (art. 85 cpv. 1 lett. a e 85b cpv. 2 LADI)
+###### Art. 119c<sup>bis</sup>[^314] Collaborazione con gli uffici di collocamento privati (art. 85 cpv. 1 lett. a e 85b cpv. 2 LADI)
 
 <sup>1</sup> Agli uffici di collocamento privati chiamati a svolgere compiti di consulenza e di collocamento non possono essere delegati compiti sovrani quali la verifica dell’idoneità al collocamento o la decisione di sanzioni.
 
@@ -1514,13 +1514,13 @@ Diversi Cantoni possono accordarsi per istituire e gestire congiuntamente URC e 
 Il servizio cantonale competente disciplina la collaborazione tra gli uffici di collocamento privati e gli URC mediante un contratto scritto. Tale contratto impegna gli uffici di collocamento privati:
 
 - a. a informare l’URC sugli sforzi intrapresi in vista del collocamento e a notificargli i casi di comportamenti errati degli assicurati;
-- b.[^317] a fornire all’URC le informazioni necessarie a quest’ultimo per svolgere il suo compito di osservazione del mercato di lavoro mediante il sistema d’informazione per il collocamento pubblico (art. 83 cpv. 1<sup>bis</sup> lett. b LADI).
+- b.[^315] a fornire all’URC le informazioni necessarie a quest’ultimo per svolgere il suo compito di osservazione del mercato di lavoro mediante il sistema d’informazione per il collocamento pubblico (art. 83 cpv. 1<sup>bis</sup> lett. b LADI).
 
-<sup>2</sup> Gli uffici di collocamento privati possono essere indennizzati mediante il fondo di compensazione per le prestazioni fornite. L’ufficio di compensazione determina le prestazioni che danno diritto a un’indennità e l’importo della stessa.
+<sup>3</sup> Gli uffici di collocamento privati possono essere indennizzati mediante il fondo di compensazione per le prestazioni fornite. L’ufficio di compensazione determina le prestazioni che danno diritto a un’indennità e l’importo della stessa.
 
 <sup>4</sup> I dati concernenti gli assicurati o gli impieghi liberi possono essere trasmessi agli uffici di collocamento privati o a terzi soltanto previo consenso degli assicurati e dei datori di lavoro interessati.
 
-###### Art. 119d[^318] Collaborazione interistituzionale (art. 85f e 92 cpv. 7 LADI)
+###### Art. 119d[^316] Collaborazione interistituzionale (art. 85f e 92 cpv. 7 LADI)
 
 <sup>1</sup>
 
@@ -1541,7 +1541,7 @@ L’ufficio di compensazione approva le domande di partecipazione temporanea all
 
 <sup>2</sup> Trasmette all’ufficio di compensazione dell’assicurazione-disoccupazione, entro il 30 aprile dell’anno seguente, un conteggio da cui risultino gli introiti in contributi dell’esercizio annuo, articolati secondo le singole casse di compensazione AVS.
 
-###### Art. 120a[^319] Procedura per il conteggio con l’assicurazione invalidità (art. 94a LADI, art. 68septies LAI)
+###### Art. 120a[^317] Procedura per il conteggio con l’assicurazione invalidità (art. 94a LADI, art. 68septies LAI)
 
 <sup>1</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione presenta all’Ufficio centrale di compensazione dell’AVS, entro la fine di gennaio dell’anno successivo, un conteggio annuale a carico del Fondo di compensazione dell’assicurazione invalidità
 
@@ -1550,24 +1550,24 @@ L’ufficio di compensazione approva le domande di partecipazione temporanea all
 Questo conteggio deve contenere almeno i dati seguenti:
 
 - a. indicazioni circa l’importo in franchi da rimborsare;
-- b.[^320] numero AVS degli assicurati;
+- b.[^318] numero AVS degli assicurati;
 - c. numero delle indennità giornaliere pagate;
 - d. contributi alle assicurazioni sociali; e
 - e. spese per i provvedimenti svolti inerenti al mercato del lavoro.
 
-<sup>2</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione trasmette una copia del conteggio all’Ufficio federale delle assicurazioni sociali.
+<sup>3</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione trasmette una copia del conteggio all’Ufficio federale delle assicurazioni sociali.
 
 <sup>4</sup> L’Ufficio centrale di compensazione dell’AVS verifica il conteggio e rimborsa le prestazioni di cui all’articolo 94a LADI.
 
 ### Sezione 5: Commissione di sorveglianza
 
-###### Art. 121[^321]
+###### Art. 121[^319]
 
-###### Art. 121a[^322] Comitato della Commissione di sorveglianza (art. 89 LADI)
+###### Art. 121a[^320] Comitato della Commissione di sorveglianza (art. 89 LADI)
 
 La Commissione di sorveglianza può delegare a un comitato i compiti di cui all’articolo 89 LADI.
 
-###### Art. 121b[^323] Collocamento del patrimonio del fondo di compensazione (art. 89 cpv. 1 LADI)
+###### Art. 121b[^321] Collocamento del patrimonio del fondo di compensazione (art. 89 cpv. 1 LADI)
 
 <sup>1</sup> La Commissione di sorveglianza decide in merito ai collocamenti del patrimonio.
 
@@ -1585,7 +1585,7 @@ La Commissione di sorveglianza può delegare a un comitato i compiti di cui all�
 
 <sup>4</sup> Le casse di compensazione AVS, le quali provino che il risarcimento non copre manifestamente le loro spese di riscossione dei contributi, possono esigere dall’Ufficio federale delle assicurazioni sociali un’adeguata indennità complementare. L’Ufficio risolve d’intesa con l’ufficio di compensazione dell’assicurazione contro la disoccupazione.
 
-###### Art. 122a[^324] Costi computabili risultanti dalla gestione degli URC, del servizio LPML e del servizio cantonale (art. 92 cpv. 7 LADI)
+###### Art. 122a[^322] Costi computabili risultanti dalla gestione degli URC, del servizio LPML e del servizio cantonale (art. 92 cpv. 7 LADI)
 
 <sup>1</sup> Sono presi in considerazione i costi d’esercizio e i costi d’investimento.
 
@@ -1601,11 +1601,11 @@ La Commissione di sorveglianza può delegare a un comitato i compiti di cui all�
 
 <sup>7</sup> Alla fine di gennaio al più tardi, il Cantone presenta all’ufficio di compensazione un conteggio dettagliato dei costi effettivi dell’anno precedente.
 
-<sup>8</sup> L’ufficio di compensazione esamina il conteggio conformemente all’ordinanza del 29 giugno 2001[^325] sull’indennizzo delle spese d’esecuzione della LADI.[^326]
+<sup>8</sup> L’ufficio di compensazione esamina il conteggio conformemente all’ordinanza del 29 giugno 2001[^323] sull’indennizzo delle spese d’esecuzione della LADI.[^324]
 
 <sup>9</sup> Il servizio cantonale tiene un inventario degli oggetti acquistati con i sussidi dell’assicurazione contro la disoccupazione. Siffatti oggetti possono essere alienati o destinati a un altro uso soltanto con l’approvazione dell’ufficio di compensazione. Il loro valore residuo deve essere dedotto dal conteggio.
 
-###### Art. 122b[^327] Convenzione sulle prestazioni con i titolari delle casse (art. 92 cpv. 6 LADI)
+###### Art. 122b[^325] Convenzione sulle prestazioni con i titolari delle casse (art. 92 cpv. 6 LADI)
 
 <sup>1</sup>
 
@@ -1621,11 +1621,11 @@ La convenzione sulle prestazioni secondo l’articolo 92 capoverso 6 LADI discip
 
 <sup>2</sup> Il DEFR può affidare l’elaborazione della convenzione e la valutazione dei risultati ottenuti a una commissione diretta dall’ufficio di compensazione, nella quale sono rappresentate le casse.
 
-<sup>3</sup> Se un titolare non ha firmato la convenzione in un anno civile, i costi computabili sono rimborsati in base alla prestazione. La valutazione degli indicatori concernenti la prestazione è effettuata analogamente alla convenzione sulle prestazioni secondo l’articolo 92 capoverso 6 LADI, conclusa tra il DEFR e gli altri titolari di casse. Se la prestazione di una cassa si situa nella zona neutra o nella zona del bonus, i costi computabili secondo l’ordinanza del 12 febbraio 1986[^328] concernente il rimborso delle spese amministrative delle casse di disoccupazione sono interamente rimborsati al titolare. Se la prestazione si trova nella zona del malus, è applicato il disciplinamento del malus della convenzione sulle prestazioni conclusa con gli altri titolari.
+<sup>3</sup> Se un titolare non ha firmato la convenzione in un anno civile, i costi computabili sono rimborsati in base alla prestazione. La valutazione degli indicatori concernenti la prestazione è effettuata analogamente alla convenzione sulle prestazioni secondo l’articolo 92 capoverso 6 LADI, conclusa tra il DEFR e gli altri titolari di casse. Se la prestazione di una cassa si situa nella zona neutra o nella zona del bonus, i costi computabili secondo l’ordinanza del 12 febbraio 1986[^326] concernente il rimborso delle spese amministrative delle casse di disoccupazione sono interamente rimborsati al titolare. Se la prestazione si trova nella zona del malus, è applicato il disciplinamento del malus della convenzione sulle prestazioni conclusa con gli altri titolari.
 
 <sup>4</sup> Il DEFR definisce la struttura minima necessaria per garantire la disponibilità a intervenire delle casse di disoccupazione. Stabilisce il costo di questa disponibilità a intervenire, tenuto conto della necessità di preservare il livello della qualifica del personale e di garantire un rapido ingrandimento delle strutture nel caso di un nuovo aumento del numero dei disoccupati.
 
-###### Art. 122c[^329] Convenzione sulle prestazioni con gli URC, con il servizio LPML e con il servizio cantonale (art. 92 cpv. 7 LADI)
+###### Art. 122c[^327] Convenzione sulle prestazioni con gli URC, con il servizio LPML e con il servizio cantonale (art. 92 cpv. 7 LADI)
 
 <sup>1</sup>
 
@@ -1646,11 +1646,11 @@ La convenzione sulle prestazioni secondo l’articolo 92 capoverso 7 LADI discip
 
 <sup>5</sup> Se un Cantone non ha firmato la convenzione, il DEFR determina, mediante decisione formale, in che misura la convenzione debba essere applicata.
 
-###### Art. 123[^330]
+###### Art. 123[^328]
 
 # Titolo 4: Disposizioni diverse
 
-###### Art. 124[^331] Versamento dell’arretrato a terzi che hanno effettuato anticipi (art. 94 cpv. 3 LADI)
+###### Art. 124[^329] Versamento dell’arretrato a terzi che hanno effettuato anticipi (art. 94 cpv. 3 LADI)
 
 <sup>1</sup> L’organismo che effettua un anticipo deve far valere il suo diritto presso la cassa di disoccupazione competente al momento del versamento dell’anticipo.
 
@@ -1661,9 +1661,9 @@ Sono considerati anticipi:
 - a. le prestazioni volontarie, nella misura in cui l’assicurato sia tenuto a rimborsarle e abbia acconsentito per iscritto al pagamento dell’arretrato all’organismo che gli ha concesso l’anticipo;
 - b. le prestazioni versate per legge o in virtù di un contratto, nella misura in cui il diritto alla restituzione, in caso di pagamento dell’arretrato, risulti chiaramente dalla legge o dal contratto.
 
-###### Art. 124a[^332]
+###### Art. 124a[^330]
 
-###### Art. 125[^333] Conservazione dei dati (art. 46 LPGA; art. 96c cpv. 3 LADI)
+###### Art. 125[^331] Conservazione dei dati (art. 46 LPGA; art. 96c cpv. 3 LADI)
 
 <sup>1</sup> I dati dei libri di commercio e dei documenti contabili sono conservati per dieci anni.
 
@@ -1671,7 +1671,7 @@ Sono considerati anticipi:
 
 <sup>3</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione sorveglia l’esecuzione della conservazione dei dati.
 
-###### Art. 126 Diritto alla protezione dei dati delle persone interessate (art. 96b, 96c e 97a LADI)<sup>[^334]</sup>
+###### Art. 126 Diritto alla protezione dei dati delle persone interessate (art. 96b, 96c e 97a LADI)<sup>[^332]</sup>
 
 <sup>1</sup>
 
@@ -1681,7 +1681,7 @@ Le persone interessate, quando s’annunciano o fanno valere i loro diritti, dev
 - b. lo scopo dei sistemi d’informazione;
 - c. i dati trattati;
 - d. se del caso, i destinatari o le categorie di destinatari i cui dati personali sono comunicati;
-- e. i loro diritti.[^335]
+- e. i loro diritti.[^333]
 
 <sup>2</sup>
 
@@ -1693,27 +1693,27 @@ La persona interessata può esigere dai servizi d’elaborazione dei dati che:
 
 <sup>3</sup> La persona interessata può esigere inoltre che una rettificazione, un complemento o una distruzione di dati siano parimente comunicati ai servizi ai quali i dati erano stati trasmessi.
 
-<sup>4</sup> ...[^336]
+<sup>4</sup> ...[^334]
 
-<sup>5</sup> Se diversi organi esecutivi partecipano a un sistema d’informazione comune, uno di essi è designato quale responsabile dell’intero sistema.[^337]
+<sup>5</sup> Se diversi organi esecutivi partecipano a un sistema d’informazione comune, uno di essi è designato quale responsabile dell’intero sistema.[^335]
 
-###### Art. 126a[^338] Spese di comunicazione e di pubblicazione dei dati (art. 97a cpv. 6 LADI)
+###### Art. 126a[^336] Spese di comunicazione e di pubblicazione dei dati (art. 97a cpv. 6 LADI)
 
-<sup>1</sup> Nei casi di cui all’articolo 97*a* capoverso 4 LADI è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 2004[^339].[^340]
+<sup>1</sup> Nei casi di cui all’articolo 97*a* capoverso 4 LADI è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 2004[^337].[^338]
 
 <sup>2</sup> Per le pubblicazioni di cui all’articolo 97*a* capoverso 3 LADI è riscosso un emolumento a copertura delle spese.
 
 <sup>3</sup> L’emolumento può essere ridotto o condonato in caso di indigenza o per altri gravi motivi.
 
-###### Art. 127[^341]
+###### Art. 127[^339]
 
-###### Art. 128[^342] Competenza del tribunale cantonale delle assicurazioni (art. 100 cpv. 3 LADI)
+###### Art. 128[^340] Competenza del tribunale cantonale delle assicurazioni (art. 100 cpv. 3 LADI)
 
-<sup>1</sup> La competenza del tribunale cantonale delle assicurazioni per giudicare i ricorsi contro le decisioni delle casse è disciplinata in analogia con gli articoli 77 e 119.[^343]
+<sup>1</sup> La competenza del tribunale cantonale delle assicurazioni per giudicare i ricorsi contro le decisioni delle casse è disciplinata in analogia con gli articoli 77 e 119.[^341]
 
 <sup>2</sup> Il tribunale cantonale delle assicurazioni è competente per giudicare i ricorsi contro le decisioni di un servizio dello stesso Cantone.
 
-###### Art. 128a[^344] Procedura (art. 34 LPGA e 102 LADI)<sup>[^345]</sup>
+###### Art. 128a[^342] Procedura (art. 34 LPGA e 102 LADI)<sup>[^343]</sup>
 
 <sup>1</sup> Le decisioni dell’ultima istanza cantonale sono notificate alle parti, all’istanza precedente, al servizio cantonale e all’ufficio di compensazione dell’assicurazione contro la disoccupazione.
 
@@ -1724,48 +1724,48 @@ All’ufficio di compensazione dell’assicurazione contro la disoccupazione son
 - a. le decisioni di sospensione secondo l’articolo 30 capoverso 1 lettere c e d LADI, se non sono emanate dall’URC (art. 85*b* cpv. 1 LADI);
 - b. le decisioni di sospensione secondo l’articolo 30 capoverso 1 lettera e LADI, se è stato violato l’obbligo di informare il servizio cantonale o l’ufficio del lavoro e le decisioni non sono emanate dall’URC (art. 85*b* cpv. 1 LADI);
 - c. le decisioni di sospensione secondo l’articolo 30 capoverso 4 LADI;
-- d.[^346] ...
+- d.[^344] ...
 - e. le decisioni secondo gli articoli 36 capoverso 4 e 45 capoverso 4 LADI;
 - f. le decisioni sui casi che, in virtù dell’articolo 81 capoverso 2 LADI, sono sottoposti per decisione al servizio cantonale o ad un’altra autorità da esso designata;
 - g. le decisioni secondo l’articolo 85 capoverso 1 lettera d LADI, se non sono emanate dall’URC (art. 85*b* cpv. 1 LADI);
 - h. le decisioni su domande di condono secondo l’articolo 95 LADI;
 - i. le decisioni su opposizione riguardo decisioni che devono essere notificate all’ufficio di compensazione dell’assicurazione contro la disoccupazione ai termini delle lettere a–h, come pure le decisioni su opposizione che devono essere emanate da un organo differente da quello che ha emanato la decisione (art. 100 cpv. 2 LADI).
 
-###### Art. 129[^347]
+###### Art. 129[^345]
 
-###### Art. 129a[^348] Relazione con il diritto europeo
+###### Art. 129a[^346] Relazione con il diritto europeo
 
 Gli Stati membri della Comunità europea ai sensi dell’articolo 14 capoverso 3 LADI sono gli Stati membri dell’Unione europea ai quali si applica l’Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea e i suoi Stati membri, dall’altra, sulla libera circolazione delle persone di cui all’articolo 121 capoverso 1 lettera a LADI.
 
 # Titolo 5: Disposizioni finali
 
-###### Art. 130[^349] Diritto previgente: abrogazione
+###### Art. 130[^347] Diritto previgente: abrogazione
 
-L’ordinanza 25 febbraio 1986[^350] sui ricorsi delle casse di disoccupazione concernenti le spese amministrative è abrogata.
+L’ordinanza 25 febbraio 1986[^348] sui ricorsi delle casse di disoccupazione concernenti le spese amministrative è abrogata.
 
-###### Art. 131[^351] Modifica del diritto vigente
+###### Art. 131[^349] Modifica del diritto vigente
 
-...[^352]
+...[^350]
 
-###### Art. 131a[^353]
+###### Art. 131a[^351]
 
-###### Art. 132[^354] Entrata in vigore
+###### Art. 132[^352] Entrata in vigore
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1984, ad eccezione dell’articolo 76 capoversi 1 lettera c e 2.
 
 <sup>2</sup> L’articolo 76 capoversi 1 lettera c e 2 entra in vigore il 1° gennaio 1985.
 
-# Disposizione finale della modifica del 25 aprile 1985[^355]
+# Disposizione finale della modifica del 25 aprile 1985[^353]
 
-# Disposizione finale della modifica del 6 novembre 1996[^356]
+# Disposizione finale della modifica del 6 novembre 1996[^354]
 
-# Disposizione transitoria della modifica del 2 marzo 2012[^357]
+# Disposizione transitoria della modifica del 2 marzo 2012[^355]
 
-Per quanto riguarda l’Islanda, il Lichtenstein e la Norvegia, fino all’entrata in vigore della modifica del 12 novembre 2015[^358] dell’Allegato K della Convenzione del 4 gennaio 1960[^359] istitutiva dell’Associazione europea di libero scambio rimane valido il diritto vigente.
+Per quanto riguarda l’Islanda, il Lichtenstein e la Norvegia, fino all’entrata in vigore della modifica del 12 novembre 2015[^356] dell’Allegato K della Convenzione del 4 gennaio 1960[^357] istitutiva dell’Associazione europea di libero scambio rimane valido il diritto vigente.
 
-# Disposizioni transitorie della modifica del 30 agosto 2023[^360]
+# Disposizioni transitorie della modifica del 30 agosto 2023[^358]
 
-<sup>1</sup> Se per il versamento mensile di prestazioni volontarie del datore di lavoro alle assicurate non è stato stabilito alcun periodo, il calcolo di cui all’articolo 10*d* capoverso 1 è effettuato sulla base del numero di mesi che precedono il raggiungimento dell’età di riferimento stabilita alla lettera a delle disposizioni transitorie della modifica del 17 dicembre 2021[^361] della LAVS[^362].
+<sup>1</sup> Se per il versamento mensile di prestazioni volontarie del datore di lavoro alle assicurate non è stato stabilito alcun periodo, il calcolo di cui all’articolo 10*d* capoverso 1 è effettuato sulla base del numero di mesi che precedono il raggiungimento dell’età di riferimento stabilita alla lettera a delle disposizioni transitorie della modifica del 17 dicembre 2021[^359] della LAVS[^360].
 
 <sup>2</sup> Sono considerate prestazioni di vecchiaia della previdenza professionale, che vanno dedotte dall’indennità di disoccupazione, le prestazioni della previdenza professionale obbligatoria e sovraobbligatoria versate alle assicurate prima del raggiungimento dell’età di riferimento stabilita alla lettera a delle disposizioni transitorie della modifica del 17 dicembre 2021 della LAVS.
 
@@ -1785,365 +1785,363 @@ Allegato
 | Cantone di Ginevra | 30 anni e oltre | 120 | 1° novembre 2010–31 marzo 2011 |
 | Cantone Giura | 30 anni e oltre | 120 | 1° novembre 2010–31 marzo 2011 |
 
-[^1]: Nuova abbreviazione giusta il n. I dell’O del 28 ago. 1991 in vigore dal 1° gen. 1992 (RU 1991 2132). Di detta mod. è tenuto conto in tutto il presente testo.
+[^1]: Nuova abbreviazione giusta la cifra I dell’O del 28 ago. 1991 in vigore dal 1° gen. 1992 (RU 1991 2132). Di detta mod. è tenuto conto in tutto il presente testo.
 [^2]: RS 830.1
 [^3]: RS 837.0
 [^4]: RS 0.142.112.681
-[^5]: Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1203).
-[^6]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^7]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^8]: Introdotto dal n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^5]: Nuovo testo giusta la cifra I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1203).
+[^6]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^7]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^8]: Introdotto dalla cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^9]: RS 172.021
 [^10]: Originario art. 1.
-[^11]: Introdotto dal n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^11]: Introdotto dalla cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^12]: Originario Titolo 1.
-[^13]: Originario art. 1 e 1a. Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^13]: Originario art. 1 e 1a. Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
 [^14]: Originario art. 2.
 [^15]: RS 220
-[^16]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^17]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^16]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^17]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 [^18]: RS 210
-[^19]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^20]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^21]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^22]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^23]: Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^24]: Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^25]: Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^26]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^27]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^28]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^29]: Abrogato dal n. I dell’O del 6 nov. 1996, con effetto dal 1° gen. 1997 (RU 1996 3071).
-[^30]: Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-[^31]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^32]: Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^19]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^20]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^21]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^22]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^23]: Introdotto dalla cifra I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^24]: Introdotto dalla cifra I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^25]: Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^26]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^27]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^28]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^29]: Abrogato dalla cifra I dell’O del 6 nov. 1996, con effetto dal 1° gen. 1997 (RU 1996 3071).
+[^30]: Nuovo testo giusta la cifra I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+[^31]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^32]: Introdotto dalla cifra I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 [^33]: RS 831.40
-[^34]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^35]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^34]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^35]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 [^36]: RS 831.10
 [^37]: Nuovo testo giusta l’all. n. 12 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^38]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^39]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^40]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^41]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^42]: Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2002 1094). Abrogato dal n. I dell’O del 2 mar. 2012, con effetto dal 1° apr. 2012 (RU 2012 1203).
-[^43]: Introdotti dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Abrogati dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
+[^38]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^39]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^40]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^41]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^42]: Introdotto dalla cifra I dell’O del 15 nov. 2000 (RU 2002 1094). Abrogato dalla cifra I dell’O del 2 mar. 2012, con effetto dal 1° apr. 2012 (RU 2012 1203).
+[^43]: Introdotti dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Abrogati dalla cifra I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
 [^44]: Abrogato dall’all. n. 12 dell’O del 30 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 506).
-[^45]: Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^46]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 845).
-[^47]: Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-[^48]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^49]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 845).
-[^50]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 845).
-[^51]: Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-[^52]: Abrogato dal n. I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
-[^53]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
-[^54]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
+[^45]: Introdotto dalla cifra I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^46]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 845).
+[^47]: Nuovo testo giusta la cifra I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+[^48]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^49]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 845).
+[^50]: Introdotto dalla cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 845).
+[^51]: Nuovo testo giusta la cifra I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+[^52]: Abrogato dalla cifra I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
+[^53]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
+[^54]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
 [^55]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^56]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
-[^57]: Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^58]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^59]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^60]: Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
-[^61]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^62]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^56]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
+[^57]: Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^58]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^59]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^60]: Nuovo testo giusta la cifra I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
+[^61]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^62]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^63]: RS 210
-[^64]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^65]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^64]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^65]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^66]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio del 29 aprile 2004 relativo al coordinamento dei sistemi di sicurezza sociale, nella versione che vincola la Svizzera in virtù dell’Allegato II all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (RS 0.142.112.681) (una versione consolidata non vincolante di questo regolamento è pubblicata in RS 0.831.109.268.1) nonché nella versione che vincola la Svizzera in virtù dell’appendice 2 dell’allegato K della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS) (RS 0.632.31).
-[^67]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^68]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^69]: Nuova espr. giusta l’all. n. II 41 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il presente testo.
-[^70]: Introdotto dal n. I dell’O dell’11 set. 2002 (RU 2002 3945). Abrogato dal n. I dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
-[^71]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^72]: Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2002 1094). Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^73]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^74]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^75]: Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
-[^76]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^77]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^78]: Abrogato dal n. I dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
-[^79]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^80]: Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2002 1094). Abrogato dal n. I dell’O del 2 mar. 2012, con effetto dal 1° apr. 2012 (RU 2012 1203).
-[^81]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^82]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^83]: Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2002 1094). Abrogato dal n. I dell’O del 2 mar. 2012, con effetto dal 1° apr. 2012 (RU 2012 1203).
-[^84]: Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
-[^85]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^86]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^87]: Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
-[^88]: Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
+[^67]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^68]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^69]: Nuova espr. giusta l’all. cifra II 41 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il presente testo.
+[^70]: Introdotto dalla cifra I dell’O dell’11 set. 2002 (RU 2002 3945). Abrogato dalla cifra I dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
+[^71]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^72]: Introdotto dalla cifra I dell’O del 15 nov. 2000 (RU 2002 1094). Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^73]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^74]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^75]: Nuovo testo giusta la cifra I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
+[^76]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^77]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^78]: Abrogato dalla cifra I dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
+[^79]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^80]: Introdotto dalla cifra I dell’O del 15 nov. 2000 (RU 2002 1094). Abrogato dalla cifra I dell’O del 2 mar. 2012, con effetto dal 1° apr. 2012 (RU 2012 1203).
+[^81]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^82]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^83]: Introdotto dalla cifra I dell’O del 15 nov. 2000 (RU 2002 1094). Abrogato dalla cifra I dell’O del 2 mar. 2012, con effetto dal 1° apr. 2012 (RU 2012 1203).
+[^84]: Nuovo testo giusta la cifra I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
+[^85]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^86]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^87]: Introdotto dalla cifra I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
+[^88]: Nuovo testo giusta la cifra I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
 [^89]: Cfr. nota a piè di pagina relativa all’art. 18 cpv. 5.
-[^90]: Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^91]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^92]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^93]: Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dal n. I dell’O del 24 nov. 1999, con effetto dal 1° gen. 2000 (RU 2000 174).
-[^94]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^95]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^96]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^97]: Nuovo testo giusta il n. I dell’O dell’11 nov. 1992, in vigore dal 1° gen. 1993 (RU 1992 2409).
-[^98]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^90]: Introdotto dalla cifra I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^91]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^92]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^93]: Introdotto dalla cifra I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dalla cifra I dell’O del 24 nov. 1999, con effetto dal 1° gen. 2000 (RU 2000 174).
+[^94]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^95]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^96]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^97]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 1992, in vigore dal 1° gen. 1993 (RU 1992 2409).
+[^98]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 [^99]: Nuovo testo giusta l’all. n. 12 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^100]: RS 831.10
-[^101]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^102]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^101]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^102]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 [^103]: RS 210
-[^104]: Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1203).
+[^104]: Nuovo testo giusta la cifra I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1203).
 [^105]: RS 831.10
-[^106]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^107]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^108]: Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1203).
-[^109]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^110]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^111]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^112]: Nuova espr. giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339). Di detta mod. è tenuto conto in tutto il presente testo.
-[^113]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^114]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^106]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^107]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^108]: Nuovo testo giusta la cifra I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1203).
+[^109]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^110]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^111]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^112]: Nuova espr. giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339). Di detta mod. è tenuto conto in tutto il presente testo.
+[^113]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^114]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 [^115]: RS 832.2
 [^116]: Nuovo testo giusta l’all. n. 4 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
-[^117]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^118]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^119]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^120]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^121]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^122]: Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^123]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^124]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^125]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^126]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^127]: Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2002 1094). Abrogato dal n. I dell’O del 2 mar. 2012, con effetto dal 1° apr. 2012 (RU 2012 1203).
-[^128]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^129]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^130]: Originario art. 40b. Introdotto dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
-[^131]: Originario art. 40c. Introdotto dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
-[^132]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^133]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^134]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^135]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^136]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^137]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^138]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^139]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^140]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^141]: Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
-[^142]: Nuovo testo giusta il n. I dell’O del 12 nov. 1997, in vigore dal 1° dic. 1997 (RU 1997 2446).
-[^143]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^144]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^145]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011(RU 2011 1179).
+[^117]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^118]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^119]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^120]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^121]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^122]: Introdotto dalla cifra I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^123]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^124]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^125]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^126]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^127]: Introdotto dalla cifra I dell’O del 15 nov. 2000 (RU 2002 1094). Abrogato dalla cifra I dell’O del 2 mar. 2012, con effetto dal 1° apr. 2012 (RU 2012 1203).
+[^128]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^129]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^130]: Originario art. 40b. Introdotto dalla cifra I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
+[^131]: Originario art. 40c. Introdotto dalla cifra I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
+[^132]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^133]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^134]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^135]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^136]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^137]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^138]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^139]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^140]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^141]: Nuovo testo giusta la cifra I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
+[^142]: Nuovo testo giusta la cifra I dell’O del 12 nov. 1997, in vigore dal 1° dic. 1997 (RU 1997 2446).
+[^143]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^144]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^145]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011(RU 2011 1179).
 [^146]: Nuovo testo giusta l’all. n. 12 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^147]: RS 831.10
 [^148]: Nuovo testo giusta l’all. n. 12 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^149]: Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^150]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^151]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^152]: Abrogato dal n. I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
-[^153]: Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
-[^154]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^155]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^156]: Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
-[^157]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^158]: Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
-[^159]: Introdotto dal n. I dell’O del 25 apr. 1985 (RU 1985 648). Abrogato dal n. I dell’O del 24 nov. 1999, con effetto dal 1° gen. 2000 (RU 2000 174).
-[^160]: Introdotto dal n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
-[^161]: Introdotto dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
-[^162]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^163]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^164]: Nuovo testo giusta il n. I dell’O del 1° lug. 2020, in vigore dal 1° set. 2020 (RU 2020 2875).
-[^165]: Introdotto dal n. I dell’O del 19 set. 2003 (RU 2003 3491). Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 al 31 lug. 2017 (RU 2016 351).
-[^166]: Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132). Giusta il n. II di detta mod. il termine di attesa di due settimane a norma del cpv. 4 può cominciare a decorrere già prima dell’entrata in vigore della presente modifica, nella misura in cui è stato preannunciato il lavoro ridotto.
-[^167]: Introdotto dal n. I dell’O del 24 gen. 2024, in vigore dal 1° gen. 2024 (RU 2024 62).
-[^168]: Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
-[^169]: Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
-[^170]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^149]: Introdotto dalla cifra I dell’O del 28 mag. 2003 (RU 2003 1828). Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^150]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^151]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^152]: Abrogato dalla cifra I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
+[^153]: Nuovo testo giusta la cifra I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
+[^154]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^155]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^156]: Abrogato dalla cifra I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
+[^157]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^158]: Nuovo testo giusta la cifra I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
+[^159]: Introdotto dalla cifra I dell’O del 25 apr. 1985 (RU 1985 648). Abrogato dalla cifra I dell’O del 24 nov. 1999, con effetto dal 1° gen. 2000 (RU 2000 174).
+[^160]: Introdotto dalla cifra I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
+[^161]: Introdotto dalla cifra I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
+[^162]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^163]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^164]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° set. 2020 (RU 2020 2875).
+[^165]: Introdotto dalla cifra I dell’O del 19 set. 2003 (RU 2003 3491). Nuovo testo giusta la cifra I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 al 31 lug. 2017 (RU 2016 351).
+[^166]: Introdotto dalla cifra I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132). Giusta la cifra II di detta mod. il termine di attesa di due settimane a norma del cpv. 4 può cominciare a decorrere già prima dell’entrata in vigore della presente modifica, nella misura in cui è stato preannunciato il lavoro ridotto.
+[^167]: Introdotto dalla cifra I dell’O del 24 gen. 2024, in vigore dal 1° gen. 2024 (RU 2024 62).
+[^168]: Nuovo testo giusta la cifra I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
+[^169]: Introdotto dalla cifra I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
+[^170]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 [^171]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^172]: Introdotto dal n. I dell’O dell’11 feb. 2009 (RU 2009 1027). Nuovo testo giusta il n. I dell’O del 19 giu. 2024, in vigore dal 1° ago. 2024 al 31 lug. 2025 (RU 2024 306).
-[^173]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^174]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^175]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^176]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^177]: Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-[^178]: Abrogato dal n. I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
-[^179]: Abrogato dal n. I dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
-[^180]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^181]: Introdotta dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
-[^182]: Introdotta dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
-[^183]: Abrogato dal n. I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
-[^184]: Nuovo testo giusta il n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
-[^185]: Nuovo testo giusta il n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
-[^186]: Abrogato dal n. I dell’O del 24 nov. 1999, con effetto dal 1° gen. 2000 (RU 2000 174).
-[^187]: Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
-[^188]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^189]: Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-[^190]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^191]: Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-[^192]: Abrogato dal n. I dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
-[^193]: Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-[^194]: Abrogato dal n. I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
-[^195]: Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^196]: Nuovo testo giusta il n. IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-[^197]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^198]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^199]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^200]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^172]: Introdotto dalla cifra I dell’O dell’11 feb. 2009 (RU 2009 1027). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° ago. 2025 al 31 lug. 2026 (RU 2025 337).
+[^173]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^174]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^175]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^176]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^177]: Introdotto dalla cifra I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+[^178]: Abrogato dalla cifra I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
+[^179]: Abrogato dalla cifra I dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
+[^180]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^181]: Introdotta dalla cifra I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
+[^182]: Introdotta dalla cifra I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
+[^183]: Abrogato dalla cifra I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
+[^184]: Nuovo testo giusta la cifra I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
+[^185]: Nuovo testo giusta la cifra I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
+[^186]: Abrogato dalla cifra I dell’O del 24 nov. 1999, con effetto dal 1° gen. 2000 (RU 2000 174).
+[^187]: Introdotto dalla cifra I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
+[^188]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^189]: Nuovo testo giusta la cifra I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+[^190]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^191]: Introdotto dalla cifra I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+[^192]: Abrogato dalla cifra I dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
+[^193]: Nuovo testo giusta la cifra I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+[^194]: Abrogato dalla cifra I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
+[^195]: Introdotto dalla cifra I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^196]: Nuovo testo giusta la cifra IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+[^197]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^198]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^199]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^200]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^201]: RS 281.1
-[^202]: Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^203]: Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
-[^204]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^205]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^206]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^207]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^208]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^209]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^210]: Introdotto dal n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^211]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^212]: Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^213]: Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^214]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^215]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^216]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^217]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^218]: Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
-[^219]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^220]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^221]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^222]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^223]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^224]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^225]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^226]: Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
-[^227]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^228]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^229]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^230]: Introdotta dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^231]: Introdotta dal n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^232]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^233]: Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-[^234]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^235]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^236]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^237]: [RU 1979 1687; 1985 660 n. I 21; 1987 600 art. 17 n. 3; 1991 857 all. n. 4; 1992 288 all. n. 17, 2521 art. 55 n. 1; 1996 2588 art. 25 cpv. 2 e all. n. 1; 1998 1822 art. 2; 1999 2374 n. I 2; 2003 187 all. n. II 2. RU 2003 4557 all. n. I 1]. Vedi ora la LF del 13 dic. 2002, in vigore dal 1° gen. 2004 (RS 412.10).
-[^238]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^239]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^240]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^241]: Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
-[^242]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^243]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^244]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^245]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^246]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^247]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^248]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^249]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^250]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^251]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^252]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011(RU 2011 1179).
-[^253]: RS 951.25
-[^254]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^255]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^256]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^257]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^258]: Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^259]: Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^260]: Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^261]: Introdotto dal n. I 6 dell’O dell’11 ago. 1999 sul programma di stabilizzazione 1998 (RU 1999 2387). Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^262]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^263]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^264]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^265]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^266]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^267]: Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^268]: Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dall’art. 13 dell’O del 19 nov. 2003 sul finanziamento dell’assicurazione contro la disoccupazione, con effetto dal 1° lug. 2003 (RU 2003 4863).
-[^269]: Abrogato dal n. I dell’O del 27 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
-[^270]: Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dal n. I dell’O del 27 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
-[^271]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^272]: Introdotto dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
-[^273]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^274]: Abrogati dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
-[^275]: Introdotti dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Abrogati dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
-[^276]: Introdotto dal n. I dell’O dell’29 giu. 2005 (RU 2005 3591). Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^277]: Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^278]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2921).
-[^279]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^280]: Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-[^281]: Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-[^282]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^283]: Introdotta dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-[^284]: Abrogato dal n. I dell’O del 15 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
-[^285]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^286]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^287]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^288]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^289]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^290]: Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-[^291]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^292]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^293]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^294]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^295]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^296]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^297]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^298]: Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 ad eccezione del cpv. 2 che entra in vigore il 1° apr. 2011 (RU 2010 5529).
-[^299]: Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2000 3097). Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5529).
-[^300]: Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-[^301]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^302]: Introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-[^303]: Introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-[^304]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^305]: Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
-[^306]: Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
-[^307]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^308]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^309]: Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
-[^310]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^311]: Abrogato dal n. I dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
-[^312]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^313]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^314]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^315]: Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^316]: Introdotto dal n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
-[^317]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^318]: Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^319]: Introdotto dall’all. n. 6 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^320]: Correzione del 7 feb. 2023 (RU 2023 53).
-[^321]: Abrogato dal n. I dell’O del 15 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
-[^322]: Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^323]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^324]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-[^325]: RS 837.023.3
-[^326]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^327]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^328]: RS 837.12
-[^329]: Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2000 3097). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^330]: Abrogato dal n. I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
-[^331]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^332]: Introdotto dal n. I dell’O del 25 apr. 1985 (RU 1985 648). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3945).
-[^333]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^334]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
-[^335]: Nuovo testo giusta l’all. 2 n. II 122 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^336]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2921).
-[^337]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
-[^338]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
-[^339]: RS 172.041.1
-[^340]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^341]: Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^342]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
-[^343]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^344]: Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
-[^345]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^346]: Abrogata dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
-[^347]: Abrogato dal n. II 100 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^348]: Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1715). Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1203).
-[^349]: Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-[^350]: [RU 1986 507]
-[^351]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^352]: Le mod. possono essere consultate alla RU 2011 1179.
-[^353]: Introdotto dal n. I dell’O del 29 giu. 2005 (RU 2005 3591). Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^354]: RU 2011 1241
-[^355]: RU 1985 648. Abrogata dal n. IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^356]: RU 1996 3071. Abrogata dal n. IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^357]: RU 2012 1203
-[^358]: RU 2015 5877
-[^359]: RS 0.632.31
-[^360]: RU 2023 506
-[^361]: RU 2023 92
-[^362]: RS 831.10
+[^202]: Introdotto dalla cifra I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^203]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
+[^204]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^205]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^206]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^207]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^208]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^209]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^210]: Introdotto dalla cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^211]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^212]: Introdotto dalla cifra I dell’O del 28 mag. 2003 (RU 2003 1828). Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^213]: Introdotto dalla cifra I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^214]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^215]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^216]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^217]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^218]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
+[^219]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^220]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^221]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^222]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^223]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^224]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^225]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^226]: Abrogato dalla cifra I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
+[^227]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^228]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^229]: Introdotta dalla cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^230]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^231]: Introdotto dalla cifra I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+[^232]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^233]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^234]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^235]: [RU 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 n. 3; 1991 857 all. n. 4; 1992 288 all. n. 17, 2521 art. 55 n. 1; 1996 2588 art. 25 cpv. 2 e all. n. 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 all. cifra II 2. RU 2003 4557 all. cifra I 1]. Vedi ora la LF del 13 dic. 2002, in vigore dal 1° gen. 2004 (RS 412.10).
+[^236]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^237]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^238]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^239]: Abrogato dalla cifra I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
+[^240]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^241]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^242]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^243]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^244]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^245]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^246]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^247]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^248]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^249]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^250]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011(RU 2011 1179).
+[^251]: RS 951.25
+[^252]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^253]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^254]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^255]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^256]: Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^257]: Introdotto dalla cifra I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^258]: Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^259]: Introdotto dalla cifra I 6 dell’O dell’11 ago. 1999 sul programma di stabilizzazione 1998 (RU 1999 2387). Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^260]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^261]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^262]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^263]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^264]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^265]: Introdotto dalla cifra I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^266]: Introdotto dalla cifra I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dall’art. 13 dell’O del 19 nov. 2003 sul finanziamento dell’assicurazione contro la disoccupazione, con effetto dal 1° lug. 2003 (RU 2003 4863).
+[^267]: Abrogato dalla cifra I dell’O del 27 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
+[^268]: Introdotto dalla cifra I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dalla cifra I dell’O del 27 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
+[^269]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^270]: Introdotto dalla cifra I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
+[^271]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^272]: Abrogati dalla cifra I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
+[^273]: Introdotti dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Abrogati dalla cifra I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
+[^274]: Introdotto dalla cifra I dell’O dell’29 giu. 2005 (RU 2005 3591). Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^275]: Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^276]: Abrogato dalla cifra I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2921).
+[^277]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^278]: Nuovo testo giusta la cifra I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+[^279]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+[^280]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^281]: Introdotta dalla cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+[^282]: Abrogato dalla cifra I dell’O del 15 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
+[^283]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^284]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^285]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^286]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^287]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^288]: Nuovo testo giusta la cifra I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+[^289]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^290]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^291]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^292]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^293]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^294]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^295]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^296]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 ad eccezione del cpv. 2 che entra in vigore il 1° apr. 2011 (RU 2010 5529).
+[^297]: Introdotto dalla cifra I dell’O del 15 nov. 2000 (RU 2000 3097). Nuovo testo giusta la cifra I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5529).
+[^298]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+[^299]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^300]: Introdotto dalla cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+[^301]: Introdotto dalla cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+[^302]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^303]: Nuovo testo giusta la cifra I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
+[^304]: Introdotto dalla cifra I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
+[^305]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^306]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^307]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
+[^308]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^309]: Abrogato dalla cifra I dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
+[^310]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^311]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^312]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^313]: Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^314]: Introdotto dalla cifra I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
+[^315]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^316]: Introdotto dalla cifra I dell’O del 6 nov. 1996 (RU 1996 3071). Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^317]: Introdotto dall’all. n. 6 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^318]: Correzione del 7 feb. 2023 (RU 2023 53).
+[^319]: Abrogato dalla cifra I dell’O del 15 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
+[^320]: Introdotto dalla cifra I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^321]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^322]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+[^323]: RS 837.023.3
+[^324]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^325]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^326]: RS 837.12
+[^327]: Introdotto dalla cifra I dell’O del 15 nov. 2000 (RU 2000 3097). Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^328]: Abrogato dalla cifra I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
+[^329]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^330]: Introdotto dalla cifra I dell’O del 25 apr. 1985 (RU 1985 648). Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3945).
+[^331]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^332]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
+[^333]: Nuovo testo giusta l’all. 2 cifra II 122 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^334]: Abrogato dalla cifra I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2921).
+[^335]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
+[^336]: Introdotto dalla cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
+[^337]: RS 172.041.1
+[^338]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^339]: Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^340]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
+[^341]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^342]: Introdotto dalla cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
+[^343]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^344]: Abrogata dalla cifra I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
+[^345]: Abrogato dalla cifra II 100 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^346]: Introdotto dalla cifra I dell’O del 24 mar. 2004 (RU 2004 1715). Nuovo testo giusta la cifra I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1203).
+[^347]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+[^348]: [RU 1986 507]
+[^349]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^350]: Le mod. possono essere consultate alla RU 2011 1179.
+[^351]: Introdotto dalla cifra I dell’O del 29 giu. 2005 (RU 2005 3591). Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^352]: RU 2011 1241
+[^353]: RU 1985 648. Abrogata dalla cifra IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^354]: RU 1996 3071. Abrogata dalla cifra IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^355]: RU 2012 1203
+[^356]: RU 2015 5877
+[^357]: RS 0.632.31
+[^358]: RU 2023 506
+[^359]: RU 2023 92
+[^360]: RS 831.10

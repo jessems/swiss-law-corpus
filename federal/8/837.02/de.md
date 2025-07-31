@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20240801/de/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20240801-de-xml-7.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20250801-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die obligatorische Arbeitslosenversicherung <br>und die Inso
 
 (Arbeitslosenversicherungsverordnung, AVIV)
 
-vom 31. August 1983 (Stand am 1. August 2024)
+vom 31. August 1983 (Stand am 1. August 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -151,7 +151,9 @@ Als Berufe, in denen häufig wechselnde oder befristete Anstellungen üblich sin
 
 ###### Art. 9[^29] Ferienentschädigung in Sonderfällen (Art. 11 Abs. 4 AVIG)
 
-<sup>1</sup> Erhält der Versicherte eine Ferienentschädigung in der Höhe von mindestens 20 Prozent des AHV-pflichtigen Lohnes, so ist die entsprechende Anzahl Ferientage vom anrechenbaren Arbeitsausfall abzuziehen, sofern
+<sup>1</sup>
+
+Erhält der Versicherte eine Ferienentschädigung in der Höhe von mindestens 20 Prozent des AHV-pflichtigen Lohnes, so ist die entsprechende Anzahl Ferientage vom anrechenbaren Arbeitsausfall abzuziehen, sofern:
 
 - a. die Ferienzeiten im betreffenden Berufszweig vorgegeben sind und
 - b. der Arbeitsausfall in eine solche Ferienzeit fällt.
@@ -744,7 +746,9 @@ Eine Betriebsabteilung ist einem Betrieb gleichgestellt, wenn sie eine mit eigen
 
 ###### Art. 54 Anrechenbarer Arbeitsausfall bei Kurzarbeit vor oder nach <br>Feiertagen oder Betriebsferien (Art. 33 Abs. 1 Bst. c AVIG)
 
-<sup>1</sup> Der Arbeitsausfall ist nicht anrechenbar
+<sup>1</sup>
+
+Der Arbeitsausfall ist nicht anrechenbar:
 
 - a. an den zwei Arbeitstagen unmittelbar vor und nach Feiertagen, die nicht auf einen Samstag oder Sonntag fallen;
 - b. an den fünf Arbeitstagen unmittelbar vor und nach Betriebsferien.
@@ -853,7 +857,7 @@ Schlechtwetterentschädigung kann in den folgenden Erwerbszweigen ausgerichtet w
 - e.[^175] Waldwirtschaft, Baumschulen und Torfabbau, soweit sie nicht Nebenzweig eines landwirtschaftlichen Betriebes sind;
 - f. Ausbeutung von Lehmgruben sowie Ziegelei;
 - g. Berufsfischerei;
-- [tab] h.[^176] Transportgewerbe, soweit Fahrzeuge ausschliesslich für den Transport von Aushub oder Baumaterial von und zu Baustellen oder für den Abtransport von Sand oder Kies von der Abbaustelle verwendet werden;
+- h.[^176] Transportgewerbe, soweit Fahrzeuge ausschliesslich für den Transport von Aushub oder Baumaterial von und zu Baustellen oder für den Abtransport von Sand oder Kies von der Abbaustelle verwendet werden;
 - i.[^177] Sägerei.
 
 <sup>2</sup> …[^178]
@@ -1546,7 +1550,7 @@ Die Ausgleichsstelle kann Gesuche um vorübergehende Kostenbeteiligung an der Op
 Die Abrechnung muss mindestens enthalten:
 
 - a. Angaben über den zu vergütenden Frankenbetrag;
-- [tab] b.[^313] AHV-Nummer der versicherten Personen;
+- b.[^313] AHV-Nummer der versicherten Personen;
 - c. Anzahl ausbezahlter Taggelder;
 - d. Sozialversicherungsbeiträge; und
 - e. die Kosten für die besuchten arbeitsmarktlichen Massnahmen.
@@ -1878,7 +1882,7 @@ Anhang
 [^95]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^96]: Fassung gemäss Anhang Ziff. 12 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
 [^97]: SR 831.10
-[^98]: Aufgehoben durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^98]: Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
 [^99]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^100]: SR 210
 [^101]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1203).
@@ -1890,7 +1894,7 @@ Anhang
 [^107]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^108]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
 [^109]: Ausdruck gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^110]: Aufgehoben durch Art. 6 Abs. 3 der V vom 24. März 1993 zum BB über Massnahmen in der Arbeitslosenversicherung (AS 1993 1268). Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
+[^110]: Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
 [^111]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^112]: SR 832.2
 [^113]: Fassung gemäss Anhang Ziff. 4 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
@@ -1947,7 +1951,7 @@ Anhang
 [^164]: Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 174).
 [^165]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
 [^166]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^167]: Eingefügt durch Ziff. I der V vom 11. Febr. 2009 (AS 2009 1027). Fassung gemäss Ziff. I der V vom 19. Juni 2024, in Kraft vom 1. Aug. 2024 bis zum 31. Juli 2025 (AS 2024 306).
+[^167]: Eingefügt durch Ziff. I der V vom 11. Febr. 2009 (AS 2009 1027). Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft vom 1. Aug. 2025 bis zum 31. Juli 2026 (AS 2025 337).
 [^168]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
 [^169]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
 [^170]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
@@ -1991,7 +1995,7 @@ Anhang
 [^208]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^209]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
 [^210]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^211]: Aufgehoben durch Ziff. I der V vom 18. Dez. 1996 (AS 1997 60). Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^211]: Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4861).
 [^212]: Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4861).
 [^213]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
 [^214]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
