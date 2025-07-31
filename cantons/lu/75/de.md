@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254060/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11322"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Besoldungsverordnung
 für die Lehrpersonen und die Fachpersonen der
 schulischen Dienste
 (BVOL)
-vom 17. Juni 2005 (Stand 1. Juli 2025)
+vom 17. Juni 2005 (Stand 1. August 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 31 Absatz 2, 32, 35, 38 und 81 Absatz 1 des Personalgesetzes vom
@@ -584,17 +584,21 @@ Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
 
 20.10.2020
 04.12.2012
 19.09.2017
 10.03.2020
+04.02.2025
 
 01.01.2021
 01.08.2015
 01.10.2017
 01.08.2020
+01.08.2025
 
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -646,6 +650,7 @@ G 2020-077
 G 2012 382
 G 2017-096
 G 2020-017
+G 2025-020
 
 Nr. 75
 
@@ -833,14 +838,18 @@ Inhalt geändert
 Inhalt geändert
 
 20.10.2020
+04.02.2025
 18.02.2025
 
 01.01.2021
+01.08.2025
 01.07.2025
 
 Anhang 1
+Anhang 2
 § 2 Abs. 3
 
+Inhalt geändert
 Inhalt geändert
 eingefügt
 
@@ -889,6 +898,7 @@ G 2020-017
 G 2020-017
 G 2020-051 | G 2020051k
 G 2020-077
+G 2025-020
 G 2025-025
 
 Nr. 75-A1
@@ -1704,7 +1714,7 @@ Nr. 75-A2
 
 1
 Anhang 2
-(Stand 01.08.2020)
+(Stand 01.08.2025)
 
 Funktionszulagen und besondere Entschädigungen
 A. Volksschulen und Musikschulen
@@ -1716,6 +1726,13 @@ Bei Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen betr
 der Lohn für den Unterricht am Kindergarten und in der Primarschule 70 Franken, an
 der Musikschule 60 Franken und an der Sekundarschule 85 Franken pro Lektion. Diese
 Ansätze entsprechen dem Stand im Jahr 2020. Sie erhöhen sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung in Zeitgutschriften.
+3. Beratung von berufseinsteigenden Lehrpersonen an Volksschulen
+Für das Beraten und Unterstützen von berufseinsteigenden Lehrpersonen im Rahmen
+von Coachings gemäss den Vorgaben der Dienststelle Volksschulbildung beträgt die
+Entschädigung abhängig von der Gruppengrösse höchstens 8'450 Franken pro Jahr und
+Gruppe. Dieser Ansatz entspricht dem Stand im Jahr 2025. Er erhöht sich im Rahmen
+der gewährten generellen Lohnanpassungen. Die Dienststelle Volksschulbildung erlässt
+Weisungen.
 
 B. Kantonale Schulen
 1. Die Funktionszulagen betragen für:
@@ -1730,16 +1747,16 @@ Fr. 635.–
 
 Die Schulleitung ist für die Verwendung dieser Mittel verantwortlich. Es sind darin alle
 schulbezogenen Funktionszulagen für Sonderfunktionen enthalten.
-Der Wert dieser Funktionszulagen entspricht dem Stand im Jahr 2014. Sie erhöhen sich
-im Rahmen der gewährten generellen Lohnanpassungen.
-2. Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter:
-Bei Stellvertretungsaufträgen bis zu vier Monaten erhalten Stellvertreterinnen und Stellvertreter eine Fahrtkostenvergütung, wenn eine Wohnsitznahme am Schulstandort nicht
-zugemutet werden kann. Die Dienststelle Personal erlässt Weisungen.
 
 2
 
 Nr. 75-A2
 
+Der Wert dieser Funktionszulagen entspricht dem Stand im Jahr 2014. Sie erhöhen sich
+im Rahmen der gewährten generellen Lohnanpassungen.
+2. Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter:
+Bei Stellvertretungsaufträgen bis zu vier Monaten erhalten Stellvertreterinnen und Stellvertreter eine Fahrtkostenvergütung, wenn eine Wohnsitznahme am Schulstandort nicht
+zugemutet werden kann. Die Dienststelle Personal erlässt Weisungen.
 3. Kurzzeit-Stellvertretungen:
 Bei Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen beträgt
 der Lohn 100 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2020.
