@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "fr"
-version: "2023-12-01"
-source: "https://www.lexfind.ch/tolv/232952/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/259051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.96.11
 Ordonnance sur la gouvernance de la digitalisation et des
 systèmes d'information de l'Etat (OGDSI)
-du 28.06.2021 (version entrée en vigueur le 01.12.2023)
+du 28.06.2021 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA);
@@ -93,6 +93,7 @@ d'outils, méthodes ou prestations et ayant comme finalité la digitalisation ou
 Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 e)
+
 f)
 
 2
@@ -136,6 +137,7 @@ Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 c)
 d)
 e)
+
 f)
 g)
 
@@ -281,6 +283,7 @@ de l'Etat;
 Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 b)
+
 c)
 d)
 e)
@@ -324,7 +327,10 @@ de l'Etat.
 2
 Les membres des commissions spécialisées sont indemnisés conformément
 aux dispositions de l'ordonnance concernant la rémunération des membres
-des commissions de l'Etat.
+des commissions de l'Etat 1).
+1)
+
+RSF 122.8.41
 
 7
 
@@ -354,7 +360,7 @@ assurent le support du processus d'affaire, dans le respect du cadre défini par
 Art. 20
 Prestataires externes
 1
-L'externalisation du traitement de données et de la gestion d'outils informatiques au sens des articles 27 et suivants LCyb ainsi que l'appel à des prestataires externes sont mis en œuvre sous la responsabilité du SITel.
+L'externalisation du traitement de données et de la gestion d'outils informatiques au sens des articles 27 et suivants LCyb 2) ainsi que l'appel à des prestataires externes sont mis en œuvre sous la responsabilité du SITel.
 2
 La procédure d'acquisition des prestations externes en matière de digitalisation et de systèmes d'information est régie par le droit applicable en matière
 de marchés publics. Le SITel est le service organisateur.
@@ -365,22 +371,26 @@ les exigences informatiques, d'autre part.
 4
 Le SITel gère les fournisseurs, procède à l'acquisition du matériel et des logiciels et négocie l'ensemble des contrats informatiques, en recherchant la rationalisation, la standardisation et la mutualisation des technologies de l'information. Il prend en compte à cet égard les critères et besoins des bénéficiaires
 et, à leur demande, les intègre dans les discussions.
-Art. 21
-Sécurité des moyens informatiques et protection des données
-1
-Le SITel est responsable de la sécurité des moyens informatiques de l'Etat.
-Il utilise pour ce faire les standards et normes reconnus en la matière.
+
+2)
+
+RSF 184.1
+
 8
 
 Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 122.96.11
 
+Art. 21
+Sécurité des moyens informatiques et protection des données
+1
+Le SITel est responsable de la sécurité des moyens informatiques de l'Etat.
+Il utilise pour ce faire les standards et normes reconnus en la matière.
+2
 Les bénéficiaires et le SITel garantissent, dans le cadre des attributions qui
 leur sont conférées par la présente ordonnance et eu égard à leurs responsabilités en la matière, le respect des règles en matière de protection des données,
 notamment en cas de sous-traitance de prestations.
-2
-
 Art. 22
 Participation à des organisations intercantonales
 1
@@ -479,7 +489,7 @@ b) il fixe les axes stratégiques au niveau des technologies, de la gestion des
 ressources et de la gouvernance technique;
 c) il fait le lien entre le PDI, le portefeuille de projets, les prestations standard et les directives.
 3
-Le SITel soumet le projet de SDI à la DSI en vue de son adoption. Il est établi ou mis à jour chaque année.
+Le SITel soumet le projet de SDI à la DSI en vue de son adoption. Il est éta bli ou mis à jour chaque année.
 4
 Lors de l'élaboration du projet de SDI par le SITel, ce dernier doit tenir
 compte des informations et remarques faites par les commissions spécialisées
@@ -491,7 +501,7 @@ Le portefeuille de projets est l'instrument de gestion des projets de digitalisa
 comme d'un point de vue informatique.
 2
 Il comprend l'ensemble des projets liés à la digitalisation et aux systèmes
-d'information de l'Etat, mentionne leur priorité, leur statut, l'état d'avancement de ces derniers et fournit les outils de contrôle nécessaires à la priorisation et au suivi des projets.
+d'information de l'Etat, mentionne leur priorité, leur statut, l'état d'avancement de ces derniers et fournit les outils de contrôle nécessaires à la priorisa tion et au suivi des projets.
 3
 En tenant compte de la priorisation effectuée par la DSI et les commissions
 spécialisées, il est établi et tenu de manière dynamique par le SITel, sur la
@@ -575,7 +585,7 @@ Art. A1-1 Statut
 1
 La Commission informatique des autorités judiciaires (ci-après: la CIAJ) est
 une commission spécialisée au sens de l'article 15 dont le domaine de compétence s'étend à l'ensemble des autorités judiciaires telles qu'elles sont définies
-à l'article 3 de la loi du 31 mai 2010 sur la justice, à l'exception des préfets.
+à l'article 3 de la loi du 31 mai 2010 sur la justice 3), à l'exception des préfets.
 2
 Elle est rattachée administrativement à la Direction de la sécurité, de la justice et du sport et est présidée par un ou une juge cantonal-e.
 3
@@ -596,6 +606,9 @@ sport;
 h) une personne représentant le SITel;
 i)
 une personne représentant le Conseil de la magistrature.
+3)
+
+RSF 130.1
 
 13
 
@@ -634,15 +647,14 @@ Art. A2-2 Domaine de compétence
 Le domaine de compétence de la CIEns s'étend:
 a) aux écoles secondaires du deuxième degré, aux écoles professionnelles,
 au Centre de perfectionnement interprofessionnel, à la section en charge
-de la formation de Grangeneuve, à la Haute Ecole pédagogique, au
-Conservatoire ainsi qu'aux autres écoles et services qui font usage des
-moyens informatiques mis à leur disposition par le SITel dans le domaine de l'enseignement;
+de la formation de Grangeneuve, au Conservatoire ainsi qu'aux autres
+écoles et services qui font usage des moyens informatiques mis à leur
+disposition par le SITel dans le domaine de l'enseignement;
 b) aux enseignants et enseignantes, élèves, étudiants et étudiantes ainsi
 qu'au personnel technique ou administratif faisant usage des systèmes
 d'information des écoles de tous les degrés d'enseignement mentionnés
 à la lettre a ci-dessus.
 2
-
 Les domaines qui relèvent de la compétence des communes sont réservés.
 
 14
@@ -884,7 +896,7 @@ La Commission informatique des infrastructures (CIInfra) est une commission spé
 Elle est rattachée administrativement à la Direction des finances et est présidée par un ou une chef-fe de service ou par un directeur ou une directrice
 d'une unité informatique de l'Etat.
 3
-Son secrétariat est assumé par l'un de ses membres suivant un tournus déci dé collégialement pour chaque séance. En cas de divergence, son président
+Son secrétariat est assumé par l'un de ses membres suivant un tournus décidé collégialement pour chaque séance. En cas de divergence, son président
 ou sa présidente tranche.
 
 20
@@ -937,6 +949,7 @@ Elément touché
 06.07.2023
 20.11.2023
 20.11.2023
+17.06.2025
 
 Acte
 Art. A2-2 al. 1, a)
@@ -954,6 +967,7 @@ Art. 21
 Art. A7-3 al. 1, a)
 Titre de l'acte
 Art. A3-3 al. 1, a1)
+Art. A2-2 al. 1, a)
 
 Type de
 modification
@@ -973,6 +987,7 @@ titre modifié
 modifié
 modifié
 introduit
+modifié
 
 Entrée en
 vigueur
@@ -992,6 +1007,7 @@ vigueur
 01.08.2023
 01.12.2023
 01.12.2023
+01.08.2025
 
 Source (ROF depuis 2002)
 
@@ -1010,6 +1026,7 @@ vigueur
 01.02.2022
 01.02.2022
 01.01.2022
+01.08.2025
 01.12.2023
 01.02.2022
 01.08.2023
@@ -1032,6 +1049,7 @@ Source (ROF depuis 2002)
 2023_062
 2023_102
 2023_102
+2025_038
 
 Tableau des modifications – Par article
 Elément touché
@@ -1048,6 +1066,7 @@ Art. A1-1 al. 2
 Art. A1-2 al. 1, g)
 Art. A2-1 al. 2
 Art. A2-2 al. 1, a)
+Art. A2-2 al. 1, a)
 Art. A3-3 al. 1, a1)
 Art. A6-1 al. 1
 Art. A7-3 al. 1, a)
@@ -1063,6 +1082,7 @@ modifié
 modifié
 modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1085,6 +1105,7 @@ Adoption
 18.02.2022
 18.02.2022
 14.12.2021
+17.06.2025
 20.11.2023
 18.02.2022
 06.07.2023
@@ -1104,6 +1125,7 @@ Adoption
 2022_018
 2022_018
 2021_186
+2025_038
 2023_102
 2022_018
 2023_062

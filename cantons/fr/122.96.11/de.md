@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "de"
-version: "2023-12-01"
-source: "https://www.lexfind.ch/tolv/232952/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/259051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.96.11
 Verordnung über die Governance der Digitalisierung und
 der Informationssysteme des Staates (GDISV)
-vom 28.06.2021 (Fassung in Kraft getreten am 01.12.2023)
+vom 28.06.2021 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 16. Oktober 2001 über die Organisation des
@@ -91,6 +91,7 @@ oder Leistungen mit der Zweckbestimmung Digitalisierung oder Informationssysteme
 Governance der Digitalisierung und der Informationssysteme des Staates – V
 
 e)
+
 f)
 
 2
@@ -136,6 +137,7 @@ b)
 c)
 d)
 e)
+
 f)
 g)
 
@@ -325,7 +327,7 @@ Governance der Digitalisierung und der Informationssysteme des Staates – V
 
 Die Vergütungen für die IT-Fachkommissionsmitglieder richten sich nach
 den Bestimmungen der Verordnung über die Entschädigung der Mitglieder
-der Kommissionen des Staates.
+der Kommissionen des Staates 1).
 2
 
 Art. 19
@@ -350,13 +352,18 @@ gewährleisten den Geschäftsprozess-Support im vom Staat vorgegebenen E-Governm
 Art. 20
 Externe Leistungserbringer/innen
 1
-Die Auslagerung der Bearbeitung von Daten und der Verwaltung von Informatiktools im Sinne der Artikel 27 ff. E-GovG sowie der Beizug externer
+Die Auslagerung der Bearbeitung von Daten und der Verwaltung von Informatiktools im Sinne der Artikel 27 ff. E-GovG 2) sowie der Beizug externer
 Leistungserbringer/innen erfolgen unter der Verantwortung des ITA.
 2
 Das Verfahren zur Beschaffung von externen Leistungen im Bereich Digitalisierung und Informationssysteme richtet sich nach dem im öffentlichen Beschaffungswesen anwendbaren Recht. Beschaffungsstelle/Organisator ist das
 ITA.
 3
 Das ITA stellt sicher, dass die von externen Leistungserbringer/innen bereitgestellten Lösungen einerseits den Kriterien und Bedürfnissen der Leistungsempfänger/innen und andererseits den IT-Anforderungen entsprechen.
+1)
+2)
+
+SGF 122.8.41
+SGF 184.1
 
 8
 
@@ -383,7 +390,10 @@ Mitwirkung in interkantonalen Organisationen
 Der Staat wirkt in interkantonalen Organisationen im Bereich Digitalisierung und Informationssysteme mit.
 2
 Das ITA wird vorgängig informiert und arbeitet in den IT-Fragen mit.
-3 Zusammenarbeit
+3
+
+Zusammenarbeit
+
 Art. 23
 Planung
 1
@@ -563,42 +573,39 @@ ANHANG 1 – Informatikkommission für die Gerichtsbehörden
 Art. A1-1 Status
 1
 Die Informatikkommission für die Gerichtsbehörden (IKGB) ist eine ITFachkommission im Sinne von Artikel 15. Ihr Zuständigkeitsbereich erstreckt sich auf alle Gerichtsbehörden, wie sie in Artikel 3 des Justizgesetzes
-vom 31. Mai 2010 definiert werden, mit Ausnahme der Oberamtspersonen.
+vom 31. Mai 2010 3) definiert werden, mit Ausnahme der Oberamtspersonen.
 2
 Sie ist administrativ der Sicherheits-, Justiz- und Sportdirektion zugewiesen
 und wird von einer Kantonsrichterin oder einem Kantonsrichter präsidiert.
 3
 Sie verfügt über ein Büro, das von der Generalsekretärin oder vom Generalsekretär des Kantonsgerichts geleitet wird.
-Art. A1-2 Zusammensetzung
-1
-Die IKGB setzt sich zusammen aus:
-a) einer Kantonsrichterin oder einem Kantonsrichter, die oder der das Präsidium innehat;
+
+3)
+
+SGF 130.1
+
 13
 
 Governance der Digitalisierung und der Informationssysteme des Staates – V
 
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-
 122.96.11
 
-der Generalsekretärin oder dem Generalsekretär des Kantonsgerichts,
+Art. A1-2 Zusammensetzung
+1
+Die IKGB setzt sich zusammen aus:
+a) einer Kantonsrichterin oder einem Kantonsrichter, die oder der das Präsidium innehat;
+b) der Generalsekretärin oder dem Generalsekretär des Kantonsgerichts,
 die oder der das Sekretariat führt;
-einer Magistratsperson als Vertretung der Staatsanwaltschaft und des
+c) einer Magistratsperson als Vertretung der Staatsanwaltschaft und des
 Zwangsmassnahmengerichts;
-einer Magistratsperson als Vertretung der Bezirksgerichte;
-einer Magistratsperson als Vertretung der Friedensgerichte;
+d) einer Magistratsperson als Vertretung der Bezirksgerichte;
+e) einer Magistratsperson als Vertretung der Friedensgerichte;
+f)
 einer Magistratsperson als Vertretung des Jugendstrafgerichts;
-einer Person als Vertretung der Sicherheits-, Justiz- und Sportdirektion;
-einer Person als Vertretung des ITA;
+g) einer Person als Vertretung der Sicherheits-, Justiz- und Sportdirektion;
+h) einer Person als Vertretung des ITA;
+i)
 einer Person als Vertretung des Justizrats.
-
 Art. A1-3 Aufgaben
 1
 Die IKGB hat folgende Aufgaben:
@@ -620,20 +627,21 @@ Die Kommission für Informatik im Unterrichtswesen (IKU) ist eine ITFachkommissi
 Sie ist administrativ der Direktion für Bildung und kulturelle Angelegenheiten zugewiesen und wird von einer Dienstchefin oder einem Dienstchef im
 Unterrichtswesen bei der Direktion für Bildung und kulturelle Angelegenheiten, der Volkswirtschafts- und Berufsbildungsdirektion oder der Direktion
 der Institutionen und der Land- und Forstwirtschaft präsidiert.
-3
-Die Fachstelle Fritic führt ihr Sekretariat.
-
 14
 
 Governance der Digitalisierung und der Informationssysteme des Staates – V
+3
 
 122.96.11
+
+Die Fachstelle Fritic führt ihr Sekretariat.
 
 Art. A2-2 Zuständigkeitsbereich
 1
 Der Zuständigkeitsbereich der IKU erstreckt sich auf:
 a) die Schulen der Sekundarstufe 2, die Berufsfachschulen, das Interprofessionelle Weiterbildungszentrum, die für die Ausbildung zuständige
-Sektion von Grangeneuve, die Pädagogische Hochschule, das Konservatorium sowie die sonstigen Schulen und Dienststellen, die im Unterrichtswesen vom ITA bereitgestellte Informatikmittel nutzen;
+Sektion von Grangeneuve, das Konservatorium sowie die sonstigen
+Schulen und Dienststellen, die im Unterrichtswesen vom ITA bereitgestellte Informatikmittel nutzen;
 b) die Lehrpersonen, Schülerinnen und Schüler, Studierenden sowie auf
 die technischen und Verwaltungsangestellten, welche die Informationssysteme der Schulen aller Unterrichtsstufen nach Buchstabe a nutzen.
 2
@@ -734,8 +742,10 @@ Art. A4-3 Besondere Aufgaben
 Die KGSI hat folgende besondere Aufgaben:
 a)
 b)
+
 c)
 d)
+
 e)
 f)
 
@@ -932,6 +942,7 @@ Beschluss
 06.07.2023
 20.11.2023
 20.11.2023
+17.06.2025
 
 Berührtes Element
 Erlass
@@ -950,6 +961,7 @@ Art. 21
 Art. A7-3 Abs. 1, a)
 Erlasstitel
 Art. A3-3 Abs. 1, a1)
+Art. A2-2 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
@@ -968,6 +980,7 @@ Titel geändert
 geändert
 geändert
 eingefügt
+geändert
 
 Inkrafttreten
 01.07.2021
@@ -986,6 +999,7 @@ Inkrafttreten
 01.08.2023
 01.12.2023
 01.12.2023
+01.08.2025
 
 Quelle (ASF seit 2002)
 2021_087
@@ -1004,6 +1018,7 @@ Quelle (ASF seit 2002)
 2023_062
 2023_102
 2023_102
+2025_038
 
 Inkrafttreten
 01.07.2021
@@ -1019,6 +1034,7 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.01.2022
+01.08.2025
 01.12.2023
 01.02.2022
 01.08.2023
@@ -1037,6 +1053,7 @@ Quelle (ASF seit 2002)
 2022_018
 2022_018
 2021_186
+2025_038
 2023_102
 2022_018
 2023_062
@@ -1056,6 +1073,7 @@ Art. A1-1 Abs. 2
 Art. A1-2 Abs. 1, g)
 Art. A2-1 Abs. 2
 Art. A2-2 Abs. 1, a)
+Art. A2-2 Abs. 1, a)
 Art. A3-3 Abs. 1, a1)
 Art. A6-1 Abs. 1
 Art. A7-3 Abs. 1, a)
@@ -1070,6 +1088,7 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1092,6 +1111,7 @@ Beschluss
 18.02.2022
 18.02.2022
 14.12.2021
+17.06.2025
 20.11.2023
 18.02.2022
 06.07.2023
