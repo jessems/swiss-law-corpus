@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "113.111"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/113.111/versions/5312/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/113.111/versions/5522/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15334"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die politischen Rechte
 
 (GpR)
 
-Vom 22.09.1996 (Stand 01.01.2024)
+Vom 22.09.1996 (Stand 01.08.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -356,7 +356,7 @@ beschliesst:
 
 <sup>1</sup> Ist eine Stelle vakant, ist sie auszuschreiben.
 
-<sup>2</sup> Die Ausschreibung erfolgt vor oder zusammen mit der Einberufung zum Wahlgang.
+<sup>2</sup> Die Ausschreibung erfolgt vor oder zusammen mit der Einberufung zum Wahlgang. In der Ausschreibung für das Amtsgerichtspräsidium ist der Beschäftigungsgrad anzugeben.\*
 
 <sup>3</sup> Die Anmeldefrist ist spätestens auf den 5. letzten Montag, 17.00 Uhr, vor dem Wahltag anzusetzen.
 
@@ -1586,6 +1586,7 @@ GS 93, 1060
 | 07.09.2022 | 01.01.2024 | § 5 Abs. 1, b) | geändert | GS 2022, 35 |
 | 07.09.2022 | 01.01.2024 | § 5 Abs. 1, d) | geändert | GS 2022, 35 |
 | 07.09.2022 | 01.01.2024 | § 10 Abs. 2 | geändert | GS 2022, 35 |
+| 27.03.2024 | 01.08.2025 | § 41 Abs. 2 | geändert | GS 2024, 10 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1618,6 +1619,7 @@ GS 93, 1060
 | § 38 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
 | § 40 | 28.01.2015 | 01.08.2015 | Sachüberschrift geändert | GS 2015, 2 |
 | § 40 Abs. 2 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
+| § 41 Abs. 2 | 27.03.2024 | 01.08.2025 | geändert | GS 2024, 10 |
 | § 43 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
 | § 43 Abs. 4 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 45<sup>bis</sup> | 08.05.2019 | 01.09.2019 | eingefügt | GS 2019, 18 |
