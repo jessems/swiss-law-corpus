@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220404/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
 
 122.70.11
 Règlement du personnel de l'Etat (RPers)
-du 17.12.2002 (version entrée en vigueur le 01.01.2022)
+du 17.12.2002 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
@@ -69,7 +69,7 @@ le Réseau fribourgeois de soins en santé mentale;
 l'Etablissement cantonal des assurances sociales;
 la Caisse de prévoyance du personnel de l'Etat;
 la Haute Ecole spécialisée de Suisse occidentale//Fribourg;
-la Haute Ecole pédagogique Fribourg;
+…
 l'Etablissement cantonal de promotion foncière.
 Régime général des attributions
 Autorités
@@ -83,9 +83,13 @@ d'établissements personnalisés (ci-après: établissements) et les chefs et
 cheffes des services centraux;
 b)
 c)
+
 d)
+
 e)
+
 f)
+
 g)
 
 le Tribunal cantonal pour le personnel du greffe;
@@ -113,9 +117,7 @@ i)
 le chef ou la cheffe du Service archéologique pour le personnel engagé
 pour une durée inférieure à deux ans, rattaché aux travaux de fouilles;
 j)
-les responsables d'établissement primaire, les directeurs et directrices
-d'écoles ainsi que les doyens et doyennes de la Haute Ecole pédagogique pour le personnel enseignant engagé pour une période inférieure à
-un an;
+les directeurs et directrices d'écoles pour le personnel enseignant engagé pour une période inférieure à un an;
 k) les chefs ou cheffes de service délégataires de la compétence d'engagement en vertu de l'article 9 al. 3 LPers.
 2
 Les lois spéciales sont en outre réservées.
@@ -139,18 +141,18 @@ Sont des cadres supérieurs, au sens de l'article 8 let. c et d LPers, les cadre
 dirigeants de l'Etat, soit:
 a) les directeurs et directrices d'établissements personnalisés;
 b) les chef-fe-s des unités administratives subordonnées ou rattachées administrativement.
-
+2
+Sur la base de directives édictées par le Service du personnel et d'organisation et approuvées par le Conseil d'Etat, les Directions et les établissements
+désignent leurs propres cadres supérieurs et en informent le Service du personnel et d'organisation. Ils se fondent sur la nature et le degré de la responsabilité assumée ainsi que sur la compétence décisionnelle des collaborateurs
+et collaboratrices dans:
+a) la direction d'un établissement, d'une unité administrative ou d'une entité organisationnelle importante;
+b) la conduite d'une entité spécialisée au sein de leurs états-majors;
 3
 
 122.70.11
 
 Personnel de l'Etat – R
 
-Sur la base de directives édictées par le Service du personnel et d'organisation et approuvées par le Conseil d'Etat, les Directions et les établissements
-désignent leurs propres cadres supérieurs et en informent le Service du personnel et d'organisation. Ils se fondent sur la nature et le degré de la responsabilité assumée ainsi que sur la compétence décisionnelle des collaborateurs
-et collaboratrices dans:
-a) la direction d'un établissement, d'une unité administrative ou d'une entité organisationnelle importante;
-b) la conduite d'une entité spécialisée au sein de leurs états-majors;
 c) la direction d'un projet stratégique important.
 En principe, les cadres ainsi désignés sont classés au moins dans la classe 28
 de l'échelle des traitements.
@@ -161,8 +163,6 @@ consultés sur les objets de leur compétence. Ils sont soumis à des formations
 spécifiques relatives à la conduite et au management. Selon les sujets traités,
 ils peuvent être réunis en conférence, dans leur ensemble ou partiellement,
 par le Conseil d'Etat, une Direction ou un établissement.
-2
-
 Art. 6
 Entités de gestion (art. 13 LPers) – Organisation et tâches
 1
@@ -185,6 +185,12 @@ responsables des entités de gestion.
 La Conférence des entités de gestion a pour objectifs:
 a) de coordonner les activités sur les plans organisationnel, informatique
 et financier;
+b) de collaborer au développement des instruments de gestion et à l'élaboration de manuels de gestion;
+c) de collaborer à l'élaboration des rapports, préavis et propositions du
+Service du personnel et d'organisation au Conseil d'Etat, lorsqu'ils présentent un intérêt commun.
+3
+La participation des responsables des entités de gestion à la Conférence est
+obligatoire.
 
 4
 
@@ -192,15 +198,10 @@ et financier;
 
 Personnel de l'Etat – R
 
-b)
+2.2
 
-de collaborer au développement des instruments de gestion et à l'élaboration de manuels de gestion;
-c) de collaborer à l'élaboration des rapports, préavis et propositions du
-Service du personnel et d'organisation au Conseil d'Etat, lorsqu'ils présentent un intérêt commun.
-3
-La participation des responsables des entités de gestion à la Conférence est
-obligatoire.
-2.2 Tâches générales
+Tâches générales
+
 Art. 8
 Dispositions réglementaires (art. 9 et 12 LPers)
 1
@@ -230,13 +231,6 @@ La compétence d'édicter des directives de gestion du personnel appartient au
 Service du personnel et d'organisation. Toutefois, les entités de gestion
 peuvent édicter des directives de gestion concernant le personnel qu'elles sont
 appelées à gérer, sous réserve du préavis du Service du personnel et d'organisation et de l'approbation de la Direction ou de l'établissement.
-
-5
-
-122.70.11
-
-Personnel de l'Etat – R
-
 Art. 11
 Préavis (art. 12 et 13 LPers)
 1
@@ -244,7 +238,13 @@ Le Service du personnel et d'organisation préavise les décisions prises à
 l'égard d'un collaborateur ou d'une collaboratrice par les autorités d'engagement, ainsi que dans tous les cas expressément prévus par le présent règlement.
 2
 Une copie des décisions est communiquée au Service du personnel et d'organisation.
-3
+
+5
+
+122.70.11
+
+Personnel de l'Etat – R
+
 La convention passée en vertu de l'article 6, notamment avec une entité de
 gestion dépendant d'un établissement, peut prévoir une délégation partielle de
 la compétence de préavis, telle qu'elle est définie à l'alinéa 1. En ce cas, la
@@ -252,6 +252,8 @@ convention précise dans quelles situations la copie des décisions doit être
 communiquée au Service du personnel et d'organisation.
 4
 Lorsque la décision n'est pas conforme au préavis ou aux directives du Service du personnel et d'organisation, celui-ci avise le Conseil d'Etat.
+3
+
 Art. 12
 Information au personnel (art. 123 LPers)
 1
@@ -273,13 +275,6 @@ cessation des rapports de service.
 3
 Sont en outre réservées l'ordonnance relative au harcèlement et aux difficultés relationnelles sur le lieu de travail ainsi que les dispositions relatives au
 fonds d'entraide sociale.
-
-6
-
-122.70.11
-
-Personnel de l'Etat – R
-
 3
 
 Procédure d'engagement
@@ -290,13 +285,21 @@ Conditions générales (art. 25 LPers)
 L'engagement d'un collaborateur ou d'une collaboratrice ne peut avoir lieu
 que si le poste à pourvoir figure au budget ou est garanti, tant sous l'angle de
 la couverture financière que sous l'angle de l'effectif, conformément à l'ordonnance sur la gestion des postes de travail.
-2
+
+6
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Toutefois, en cas d'absence du ou de la titulaire d'un poste pour cause de
 maladie ou d'accident, de congé de maternité, de congé paternité ou de congé
 d'adoption, l'engagement du remplaçant ou de la remplaçante peut être effectué même si la couverture financière ou en effectif n'est pas garantie. En principe, un délai de vacance de deux mois est respecté.
 3
 Les dispositions spéciales relatives au personnel enseignant et au personnel
 soignant sont réservées.
+2
+
 Art. 15
 Mise au concours (art. 25 LPers) – En général
 1
@@ -321,21 +324,20 @@ Lorsqu'une autorité d'engagement veut recourir aux services d'une entreprise
 de placement, elle requiert le préavis du Service du personnel et d'organisation. Toutefois, une simple information à celui-ci suffit en cas de recours régulier, déjà préavisé, à la même entreprise de placement.
 3
 Pour des fonctions spécifiques, les autorités d'engagement concernées établissent elles-mêmes la liste des entreprises et traitent elles-mêmes des conditions. Elles communiquent ces listes au Service du personnel et d'organisation.
+4
+Les frais supplémentaires sont à la charge du budget de l'autorité d'engagement.
+Art. 17
+Mise au concours (art. 25 LPers) – Ouverture
+1
+La mise au concours est ouverte dès qu'est fixée la date à partir de laquelle
+le poste est vacant.
+
 7
 
 122.70.11
 
 Personnel de l'Etat – R
 
-Les frais supplémentaires sont à la charge du budget de l'autorité d'engagement.
-4
-
-Art. 17
-Mise au concours (art. 25 LPers) – Ouverture
-1
-La mise au concours est ouverte dès qu'est fixée la date à partir de laquelle
-le poste est vacant.
-2
 Elle se fait sous la forme d'une annonce mentionnant notamment le poste à
 pourvoir, les exigences du poste et le délai d'inscription. Le Service du personnel et d'organisation émet des directives de gestion concernant le texte de
 l'annonce.
@@ -343,6 +345,8 @@ l'annonce.
 Sous réserve de dispositions spéciales relatives aux établissements et à certaines catégories de personnel, l'autorité d'engagement adresse l'annonce au
 Service du personnel et d'organisation qui vérifie si le poste figure au budget,
 conformément à l'article 14.
+2
+
 Art. 18
 Mise au concours (art. 25 LPers) – Publication
 1
@@ -367,6 +371,11 @@ Les offres de service transmises par le biais d'Internet/Intranet sont prises en
 considération dans la mesure où le texte de la mise au concours le spécifie.
 Dans tous les cas, les risques inhérents à l'envoi par courrier électronique sont
 supportés par l'expéditeur ou l'expéditrice.
+Art. 20
+Examen des candidatures – En général (art. 26 LPers)
+1
+L'autorité d'engagement procède ou fait procéder par le chef ou la cheffe de
+service à l'examen des candidatures.
 
 8
 
@@ -374,12 +383,6 @@ supportés par l'expéditeur ou l'expéditrice.
 
 Personnel de l'Etat – R
 
-Art. 20
-Examen des candidatures – En général (art. 26 LPers)
-1
-L'autorité d'engagement procède ou fait procéder par le chef ou la cheffe de
-service à l'examen des candidatures.
-2
 Le Service du personnel et d'organisation émet des directives sur la manière
 de traiter les offres de service et d'évaluer les aptitudes des candidats ou candidates. Les directives tiennent compte des principes de politique du personnel relatifs à la promotion de l'égalité des chances entre hommes et femmes et
 à la promotion du bilinguisme. Le Service du personnel et d'organisation
@@ -393,6 +396,8 @@ donnent leur préavis.
 4
 L'article 16 est applicable par analogie aux cas de recours à des entreprises
 spécialisées dans la sélection de candidats ou candidates.
+2
+
 Art. 21
 
 Examen des candidatures – Cadres supérieurs et fonctions particulières (art. 26 LPers)
@@ -654,6 +659,7 @@ pendant sept années scolaires consécutives.
 Au plus tard lorsque la suppression d'un poste est décidée, l'autorité d'engagement transmet le dossier de la personne concernée à l'entité de gestion et, si
 nécessaire, au Service du personnel et d'organisation aux fins de circulation,
 en vue d'un nouvel engagement.
+
 14
 
 122.70.11
@@ -792,7 +798,7 @@ d'activité moyen des sept dernières années d'activité du collaborateur ou de
 collaboratrice au service de l'Etat. Toutefois, il est tenu compte des treize dernières années lorsque ce calcul est plus favorable au collaborateur ou à la collaboratrice.
 6
 Les modalités du paiement à la Caisse de prévoyance du personnel de l'Etat
-de la participation au remboursement de l'avance AVS sont fixées par la législation sur la Caisse de prévoyance du personnel de l'Etat.
+de la participation au remboursement de l'avance AVS sont fixées par la lé gislation sur la Caisse de prévoyance du personnel de l'Etat.
 
 17
 
@@ -807,7 +813,7 @@ collaborateur ou la collaboratrice peut être réengagé-e après la retraite en
 ou partielle, avec son accord, pour des durées limitées.
 2
 Lorsque la reprise de l'activité dépasse un mois à plein temps par année civile ou scolaire, le montant du salaire du collaborateur ou de la collaboratrice
-est en principe réduit du montant de la participation de l'Etat au rembourse ment de l'avance AVS, telle qu'elle était prévue avant le réengagement.
+est en principe réduit du montant de la participation de l'Etat au remboursement de l'avance AVS, telle qu'elle était prévue avant le réengagement.
 Art. 38
 Age limite de la retraite (art. 51 LPers)
 1
@@ -837,6 +843,7 @@ En cas de mise à la retraite consécutive à une suppression de poste, les pres
 Toutefois, la prise en charge du remboursement de l'avance AVS correspond
 à 100 % de la rente maximale AVS, pour une activité à plein temps. Ces
 prestations remplacent l'indemnité prévue à l'article 34.
+
 18
 
 122.70.11
@@ -1043,7 +1050,10 @@ traitées conformément aux articles 50 à 52.
 
 Personnel de l'Etat – R
 
-5.4 Services spéciaux (art. 59 LPers)
+5.4
+
+Services spéciaux (art. 59 LPers)
+
 Art. 54
 Définition – Service de piquet
 1
@@ -1171,8 +1181,7 @@ des absences, conformément au barème figurant en annexe 1 du présent règleme
 Art. 64
 Date
 1
-La date des vacances est fixée par le chef ou la cheffe de service, compte
-tenu des nécessités du service et des désirs du collaborateur ou de la collabo ratrice, en particulier de ceux qui sont motivés par sa situation familiale. Un
+La date des vacances est fixée par le chef ou la cheffe de service, compte tenu des nécessités du service et des désirs du collaborateur ou de la collaboratrice, en particulier de ceux qui sont motivés par sa situation familiale. Un
 plan des dates de vacances est établi au début de l'année.
 2
 Les vacances peuvent être fractionnées mais doivent comprendre au moins
@@ -1578,8 +1587,11 @@ Sur présentation de l'acte de naissance ou d'une pièce officielle, le collabor
 2
 Le congé peut être pris en une fois ou fractionné. Il doit être pris au plus
 tard dans les six mois qui suivent la naissance. L'article 71 est applicable.
-6.3 Service militaire, service civil ou de protection civile (art. 111
+6.3
+
+Service militaire, service civil ou de protection civile (art. 111
 LPers)
+
 Art. 87
 Durée du droit au traitement
 1
@@ -1603,8 +1615,12 @@ assez tôt son supérieur ou sa supérieure hiérarchique.
 
 Personnel de l'Etat – R
 
-7 Système salarial
-7.1 Echelles et barèmes particuliers
+7
+7.1
+
+Système salarial
+Echelles et barèmes particuliers
+
 Art. 89
 Structure des échelles (art. 80 LPers)
 1
@@ -1630,9 +1646,9 @@ Le Conseil d'Etat rend chaque année une décision relative à l'adaptation des
 2
 Pour calculer le renchérissement, le Conseil d'Etat se fonde sur l'indice
 suisse des prix à la consommation du mois de novembre.
-La première fois avec effet au 1er janvier 2007, le Conseil d'Etat procède
+La première fois avec effet au 1 er janvier 2007, le Conseil d'Etat procède
 obligatoirement à une adaptation des échelles et des barèmes particuliers,
-conformément à l'article 81 al. 3 LPers. L'adaptation porte au plus sur la différence entre l'indice suisse des prix à la consommation de novembre 2006 et
+conformément à l'article 81 al. 3 LPers. L'adaptation porte au plus sur la dif férence entre l'indice suisse des prix à la consommation de novembre 2006 et
 l'indice effectivement appliqué aux échelles à cette date.
 3
 
@@ -1662,7 +1678,7 @@ en compte dans le calcul.
 4
 La première fois en 2006 avec effet au 1 er janvier 2007, le Conseil d'Etat est
 tenu de procéder à une adaptation des échelles et des barèmes particuliers,
-conformément à l'article 81 al. 4 LPers. L'adaptation porte au plus sur la différence entre la référence établie selon l'alinéa 2 (taux de référence de l'évolution des salaires réels) et l'évolution des traitements réels établie selon l'alinéa
+conformément à l'article 81 al. 4 LPers. L'adaptation porte au plus sur la dif férence entre la référence établie selon l'alinéa 2 (taux de référence de l'évolution des salaires réels) et l'évolution des traitements réels établie selon l'alinéa
 3 (taux d'évolution des traitements réels du personnel de l'Etat).
 3
 
@@ -1682,8 +1698,11 @@ réels sont intégrées dans le traitement de référence.
 Art. 95
 Traitement de base
 1
-Le traitement de base est égal au traitement de référence adapté au renchérissement.
-7.3 Treizième salaire (art. 83 LPers)
+Le traitement de base est égal au traitement de référence adapté au renché rissement.
+7.3
+
+Treizième salaire (art. 83 LPers)
+
 Art. 96
 1
 Le treizième salaire est versé chaque année à raison de 50 % en juin et de
@@ -2032,10 +2051,11 @@ Les frais d'installation sont indemnisés par le versement d'un montant qui figu
 Personnel de l'Etat – R
 
 8.3
+8.3.1
 
 Indemnité de déplacement (art. 101 LPers)
+Conditions générales
 
-8.3.1 Conditions générales
 Art. 119 Droit à l'indemnité
 1
 Donne droit à l'indemnité tout déplacement de service effectué par le collaborateur ou la collaboratrice sur ordre du supérieur ou de la supérieure compétent-e.
@@ -2055,7 +2075,7 @@ Art. 121 Décompte et versement
 1
 L'indemnité est versée en règle générale avec le salaire à la fin du mois, sur
 la base d'un décompte adressé par le collaborateur ou la collaboratrice au chef
-ou à la cheffe de service. Celui-ci ou celle-ci le vérifie et en atteste la justification en le signant avant de le transmettre à l'entité de gestion concernée.
+ou à la cheffe de service. Celui-ci ou celle-ci le vérifie et en atteste la justifi cation en le signant avant de le transmettre à l'entité de gestion concernée.
 8.3.2
 
 Indemnité de transport
@@ -2089,7 +2109,7 @@ b) le lieu de destination ne peut être atteint par des moyens de transport
 public.
 2
 La compétence d'autoriser l'utilisation d'un véhicule privé appartient au chef
-ou à la cheffe de service pour l'autorisation accordée de cas en cas. Elle appartient à la Direction ou à l'établissement pour l'autorisation accordée d'une
+ou à la cheffe de service pour l'autorisation accordée de cas en cas. Elle ap partient à la Direction ou à l'établissement pour l'autorisation accordée d'une
 manière générale.
 Art. 124 Utilisation d'un véhicule privé – Autorisation générale
 1
@@ -2193,7 +2213,7 @@ Indemnités de repas et de collation au lieu de travail
 Art. 129a Indemnité durant le travail de jour
 1
 Lorsque le collaborateur ou la collaboratrice ne peut rentrer à son domicile
-pour y prendre son repas en raison d'un lieu de travail mobile (p. ex. chantier), il ou elle a droit à une indemnité de repas dont le montant est fixé dans
+pour y prendre son repas en raison d'un lieu de travail mobile (p. ex. chan tier), il ou elle a droit à une indemnité de repas dont le montant est fixé dans
 l'annexe 3 du présent règlement.
 2
 La pause minimale d'une demi-heure, destinée à la consommation du repas,
@@ -2236,7 +2256,7 @@ Dégâts causés au véhicule du collaborateur ou de la collaboratrice
 1
 En cas d'accident d'un collaborateur ou d'une collaboratrice survenu lors de
 l'utilisation autorisée d'un véhicule privé pour les besoins de service, l'Etat
-prend à sa charge, après déduction d'une franchise de 200 francs, tout ou partie du dommage subi par le collaborateur ou la collaboratrice en raison des
+prend à sa charge, après déduction d'une franchise de 200 francs, tout ou par tie du dommage subi par le collaborateur ou la collaboratrice en raison des
 dégâts causés à son véhicule.
 2
 Toutefois, en l'absence de faute, la prise en charge n'est pas réduite du montant de la franchise. En revanche, en cas de faute grave, la participation de
@@ -2307,7 +2327,10 @@ modalités précitées, tous les trois ans depuis le 1er janvier 2007.
 3
 Le montant de l'indemnité kilométrique (art. 126) correspond au coût moyen
 d'utilisation d'un véhicule automobile d'une cylindrée de 1600 cm³ au 1er janvier 2000. Il est adapté régulièrement à l'évolution de ce coût.
-8.6 Logement de service
+8.6
+
+Logement de service
+
 Art. 133
 1
 Le loyer du logement de service que le collaborateur ou la collaboratrice est
@@ -3449,8 +3472,8 @@ vigueur
 01.01.2008
 01.01.2008
 01.07.2008
-01.01.2009
 01.01.2011
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -3891,8 +3914,12 @@ Art. 156 al. 1
 Annexe 4
 
 14.12.2021
+17.06.2025
+17.06.2025
 
 Art. 2 al. 1, e)
+Art. 2 al. 1, l)
+Art. 3 al. 1, j)
 
 Type de
 modification
@@ -3941,6 +3968,8 @@ modifié
 modifié
 modifié
 titre et contenu modifiés
+modifié
+abrogé
 modifié
 
 62
@@ -3996,8 +4025,12 @@ vigueur
 Source (ROF depuis 2002)
 
 01.01.2022
+01.08.2025
+01.08.2025
 
 2021_186
+2025_038
+2025_038
 
 2021_133
 2021_133
@@ -4056,6 +4089,7 @@ Art. 2
 Art. 2
 Art. 2
 Art. 2 al. 1, e)
+Art. 2 al. 1, l)
 Art. 2 al. 1, m)
 Art. 3
 Art. 3
@@ -4063,6 +4097,7 @@ Art. 3
 Art. 3 al. 1, d)
 Art. 3 al. 1, e)
 Art. 3 al. 1, f)
+Art. 3 al. 1, j)
 Art. 5
 Art. 5 al. 2
 Art. 8 al. 3
@@ -4097,8 +4132,6 @@ Art. 32 al. 6
 Art. 34a
 Art. 36
 Art. 37
-Art. 37a
-Art. 37b
 
 Type de
 modification
@@ -4108,7 +4141,9 @@ modifié
 modifié
 modifié
 modifié
+abrogé
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -4149,8 +4184,6 @@ introduit
 introduit
 modifié
 modifié
-introduit
-introduit
 
 Adoption
 17.12.2002
@@ -4159,6 +4192,7 @@ Adoption
 05.12.2017
 08.05.2018
 14.12.2021
+17.06.2025
 12.10.2021
 18.05.2005
 08.01.2008
@@ -4166,6 +4200,7 @@ Adoption
 12.10.2021
 12.10.2021
 02.04.2019
+17.06.2025
 07.07.2012
 12.10.2021
 12.10.2021
@@ -4200,8 +4235,6 @@ Adoption
 12.10.2021
 11.11.2003
 28.06.2011
-28.06.2011
-28.06.2011
 
 63
 
@@ -4213,6 +4246,7 @@ vigueur
 01.01.2018
 01.07.2018
 01.01.2022
+01.08.2025
 01.01.2022
 01.06.2005
 01.01.2008
@@ -4220,6 +4254,7 @@ vigueur
 01.01.2022
 01.01.2022
 01.04.2019
+01.08.2025
 01.07.2012
 01.01.2022
 01.01.2022
@@ -4254,8 +4289,6 @@ vigueur
 01.01.2022
 01.01.2004
 01.01.2012
-01.01.2012
-01.01.2012
 
 Source (ROF depuis 2002)
 2003_008
@@ -4264,6 +4297,7 @@ Source (ROF depuis 2002)
 2017_107
 2018_029
 2021_186
+2025_038
 2021_133
 2005_049
 2008_001
@@ -4271,6 +4305,7 @@ Source (ROF depuis 2002)
 2021_133
 2021_133
 2019_023
+2025_038
 2012_060
 2021_133
 2021_133
@@ -4305,13 +4340,13 @@ Source (ROF depuis 2002)
 2021_133
 2003_162
 2011_065
-2011_065
-2011_065
 
 122.70.11
 
 Personnel de l'Etat – R
 Elément touché
+Art. 37a
+Art. 37b
 Art. 38
 Art. 39
 Art. 45 al. 2
@@ -4361,11 +4396,11 @@ Art. 83
 Art. 83 al. 2
 Art. 83a
 Art. 84
-Art. 84
-Art. 85
 
 Type de
 modification
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -4414,11 +4449,11 @@ abrogé
 modifié
 abrogé
 introduit
-modifié
-modifié
 modifié
 
 Adoption
+28.06.2011
+28.06.2011
 28.06.2011
 28.06.2011
 12.10.2021
@@ -4468,13 +4503,13 @@ Adoption
 12.10.2021
 12.10.2021
 11.11.2003
-08.05.2018
-11.11.2003
 
 64
 
 Entrée en
 vigueur
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2022
@@ -4524,10 +4559,10 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2004
-01.07.2018
-01.01.2004
 
 Source (ROF depuis 2002)
+2011_065
+2011_065
 2011_065
 2011_065
 2021_133
@@ -4577,13 +4612,13 @@ Source (ROF depuis 2002)
 2021_133
 2021_133
 2003_162
-2018_029
-2003_162
 
 122.70.11
 
 Personnel de l'Etat – R
 Elément touché
+Art. 84
+Art. 85
 Art. 86
 Section 6.2a
 Art. 86a
@@ -4633,11 +4668,11 @@ Art. 107 al. 3
 Art. 108
 Art. 108 al. 3
 Art. 109
-Section 7.8
-Art. 110
 
 Type de
 modification
+modifié
+modifié
 modifié
 introduit
 introduit
@@ -4687,10 +4722,10 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
 
 Adoption
+08.05.2018
+11.11.2003
 11.11.2003
 14.12.2009
 14.12.2009
@@ -4740,13 +4775,13 @@ Adoption
 11.11.2003
 12.10.2021
 11.11.2003
-11.11.2003
-11.11.2003
 
 65
 
 Entrée en
 vigueur
+01.07.2018
+01.01.2004
 01.01.2004
 01.01.2010
 01.01.2010
@@ -4796,10 +4831,10 @@ vigueur
 01.01.2004
 01.01.2022
 01.01.2004
-01.01.2004
-01.01.2004
 
 Source (ROF depuis 2002)
+2018_029
+2003_162
 2003_162
 2009_141
 2009_141
@@ -4849,13 +4884,13 @@ Source (ROF depuis 2002)
 2003_162
 2021_133
 2003_162
-2003_162
-2003_162
 
 122.70.11
 
 Personnel de l'Etat – R
 Elément touché
+Section 7.8
+Art. 110
 Art. 111
 Art. 112
 Section 7.9
@@ -4905,11 +4940,11 @@ Section 8.7
 Art. 134
 Section 9
 Art. 135
-Art. 136
-Art. 136
 
 Type de
 modification
+introduit
+modifié
 modifié
 modifié
 introduit
@@ -4938,19 +4973,19 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
 modifié
 modifié
 modifié
 introduit
 introduit
 modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -4959,10 +4994,10 @@ modifié
 introduit
 modifié
 introduit
-introduit
-modifié
 
 Adoption
+11.11.2003
+11.11.2003
 11.11.2003
 11.11.2003
 11.11.2003
@@ -5012,8 +5047,6 @@ Adoption
 11.11.2003
 11.11.2003
 11.11.2003
-11.11.2003
-12.12.2006
 
 66
 
@@ -5026,6 +5059,8 @@ vigueur
 01.01.2004
 01.01.2004
 01.01.2004
+01.01.2004
+01.01.2004
 01.01.2022
 01.01.2004
 01.01.2004
@@ -5068,10 +5103,10 @@ vigueur
 01.01.2004
 01.01.2004
 01.01.2004
-01.01.2004
-01.01.2007
 
 Source (ROF depuis 2002)
+2003_162
+2003_162
 2003_162
 2003_162
 2003_162
@@ -5121,13 +5156,13 @@ Source (ROF depuis 2002)
 2003_162
 2003_162
 2003_162
-2003_162
-2007_022
 
 122.70.11
 
 Personnel de l'Etat – R
 Elément touché
+Art. 136
+Art. 136
 Art. 136
 Art. 137
 Art. 137
@@ -5177,6 +5212,8 @@ Annexe 4
 
 Type de
 modification
+introduit
+modifié
 modifié
 introduit
 modifié
@@ -5225,6 +5262,8 @@ contenu modifié
 titre et contenu modifiés
 
 Adoption
+11.11.2003
+12.12.2006
 03.07.2007
 11.11.2003
 16.12.2003
@@ -5276,6 +5315,8 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2004
+01.01.2007
 01.07.2007
 01.01.2004
 01.01.2004
@@ -5324,6 +5365,8 @@ vigueur
 01.01.2022
 
 Source (ROF depuis 2002)
+2003_162
+2007_022
 2007_072
 2003_162
 2003_188
