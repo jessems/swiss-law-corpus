@@ -4,8 +4,8 @@ sr: "412.105.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/269"
 title: "Verordnung des SBFI vom 11. Mai 2015 über das Verzeichnis der gemäss dem nationalen Qualifikationsrahmen für Abschlüsse der Berufsbildung eingestuften Berufsbildungsabschlüsse"
 lang: "de"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/269/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2015-269-20250201-de-xml-1.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/269/20250801/de/xml/fedlex-data-admin-ch-eli-cc-2015-269-20250801-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über das Verzeichnis der gemäss dem nationalen <br>Qualifikationsrahmen für Abschlüsse der Berufsbildung eingestuften Berufsbildungsabschlüsse
 
-vom 11. Mai 2015 (Stand am 1. Februar 2025)
+vom 11. Mai 2015 (Stand am 1. August 2025)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
@@ -141,8 +141,11 @@ Anhang
 | Gebäudeinformatikerin EFZ /<br>Gebäudeinformatiker EFZ Planung | 5 | Informaticienne du bâtiment CFC / <br>Informaticien du bâtiment CFC Planification | Informatica degli edifici AFC / <br>Informatico degli edifici AFC Progettazione | 88608 |
 | Gebäudereinigerin EFZ /<br>Gebäudereiniger EFZ | 4 | Agente de propreté CFC /<br>Agent de propreté CFC | Operatrice per la pulizia ordinaria e manutentiva AFC /<br>Operatore per la pulizia ordinaria e manutentiva AFC | 80102 |
 | Gebäudetechnikplanerin Heizung EFZ /<br>Gebäudetechnikplaner Heizung EFZ | 4 | Projeteuse en technique du bâtiment chauffage CFC /<br>Projeteur en technique du bâtiment chauffage CFC | Progettista nella tecnica della costruzione riscaldamento AFC /<br>Progettista nella tecnica della costruzione riscaldamento AFC | 64616 |
+| Gebäudetechnikplanerin Heizung EFZ /<br>Gebäudetechnikplaner Heizung EFZ | 4 | Projeteuse en technique du bâtiment chauffage CFC / Projeteur en technique du bâtiment chauffage CFC | Progettista nella tecnica della costruzione riscaldamento AFC / Progettista nella tecnica della costruzione riscaldamento AFC | 64619 |
 | Gebäudetechnikplanerin Lüftung EFZ /<br>Gebäudetechnikplaner Lüftung EFZ | 4 | Projeteuse en technique du bâtiment ventilation CFC /<br>Projeteur en technique du bâtiment ventilation CFC | Progettista nella tecnica della costruzione ventilazione AFC /<br>Progettista nella tecnica della costruzione ventilazione AFC | 64617 |
+| Gebäudetechnikplanerin Lüftung EFZ /<br>Gebäudetechnikplaner Lüftung EFZ | 4 | Projeteuse en technique du bâtiment ventilation CFC / Projeteur en technique du bâtiment ventilation CFC | Progettista nella tecnica della costruzione ventilazione AFC / Progettista nella tecnica della costruzione ventilazione AFC | 64620 |
 | Gebäudetechnikplanerin Sanitär EFZ /<br>Gebäudetechnikplaner Sanitär EFZ | 4 | Projeteuse en technique du bâtiment sanitaire CFC /<br>Projeteur en technique du bâtiment sanitaire CFC | Progettista nella tecnica della costruzione impianti sanitari AFC /<br>Progettista nella tecnica della costruzione impianti sanitari AFC | 64618 |
+| Gebäudetechnikplanerin Sanitär EFZ /<br>Gebäudetechnikplaner Sanitär EFZ | 4 | Projeteuse en technique du bâtiment sanitaire CFC / Projeteur en technique du bâtiment sanitaire CFC | Progettista nella tecnica della costruzione impianti sanitari AFC / Progettista nella tecnica della costruzione impianti sanitari AFC | 64621 |
 | Geflügelfachfrau EFZ /<br>Geflügelfachmann EFZ | 4 | Avicultrice CFC /<br>Aviculteur CFC | Avicoltrice AFC /<br>Avicoltore AFC | 16403 |
 | Geigenbauerin EFZ / <br>Geigenbauer EFZ | 4 | Luthière CFC /<br>Luthier CFC | Liutaia AFC /<br>Liutaio AFC | 54213 |
 | Gemüsegärtnerin EFZ /<br>Gemüsegärtner EFZ | 4 | Maraîchère CFC /<br>Maraîcher CFC | Orticoltrice AFC /<br>Orticoltore AFC | 17011 |
@@ -277,6 +280,7 @@ Anhang
 | Polydesignerin 3D EFZ / <br>Polydesigner 3D EFZ | 4 | Polydesigner 3D CFC /<br>Polydesigner 3D CFC | Decoratrice 3D AFC / <br>Decoratore 3D AFC | 90503 |
 | Polygrafin EFZ / <br>Polygraf EFZ | 4 | Polygraphe CFC / <br>Polygraphe CFC | Poligrafa AFC / <br>Poligrafo AFC | 34710 |
 | Printmedienpraktikerin EBA / <br>Printmedienpraktiker EBA | 3 | Assistante en médias imprimés AFP / <br>Assistant en médias imprimés AFP | Assistente alla stampa e all’allestimento CFP / <br>Assistente alla stampa e all’allestimento CFP | 35316 |
+| Printmedienpraktikerin EBA /<br>Printmedienpraktiker EBA | 3 | Assistante en médias imprimés AFP /<br>Assistant en médias imprimés AFP | Assistente alla stampa e all’allestimento CFP /<br>Assistente alla stampa e all’allestimento CFP | 35319 |
 | Printmedienverarbeiterin EFZ / <br>Printmedienverarbeiter EFZ Bindetechnologie | 4 | Opératrice de médias imprimés CFC / Opérateur de médias imprimés CFC Reliure technique | Operatrice postpress AFC / <br>Operatore postpress AFC Legatura industriale | 35312 |
 | Printmedienverarbeiterin EFZ / <br>Printmedienverarbeiter EFZ Buchbinderei | 4 | Opératrice de médias imprimés CFC / Opérateur de médias imprimés CFC Reliure artisanale | Operatrice postpress AFC / <br>Operatore postpress AFC Legatura artigianale | 35313 |
 | Printmedienverarbeiterin EFZ / <br>Printmedienverarbeiter EFZ Druckausrüstung | 4 | Opératrice de médias imprimés CFC / <br>Opérateur de médias imprimés CFC Façonnage de produits imprimés | Operatrice postpress AFC / <br>Operatore postpress AFC Allestimento di prodotti stampati | 35315 |
@@ -343,10 +347,15 @@ Anhang
 | Wohntextilgestalterin EFZ / <br>Wohntextilgestalter EFZ | 4 | Courtepointière CFC / <br>Courtepointier CFC | Decoratrice tessile AFC /<br>Decoratore tessile AFC | 28502 |
 | Zahntechnikerin EFZ / <br>Zahntechniker EFZ | 4 | Technicienne-dentiste CFC /<br>Technicien-dentiste CFC | Odontotecnica AFC /<br>Odontotecnico AFC | 54103/54104 |
 | Zeichnerin EFZ /<br>Zeichner EFZ Architektur | 4 | Dessinatrice CFC<br>Dessinateur CFC Architecture | Disegnatrice AFC<br>Disegnatore AFC Architettura | 64008 |
+| Zeichnerin EFZ /<br>Zeichner EFZ Architektur | 4 | Dessinatrice CFC /<br>Dessinateur CFC Architecture | Disegnatrice AFC /<br>Disegnatore AFC Architettura | 64014 |
 | Zeichnerin EFZ /<br>Zeichner EFZ Ingenieurbau | 4 | Dessinatrice CFC<br>Dessinateur CFC Génie civil | Disegnatrice AFC<br>Disegnatore AFC Ingegneria civile | 64009 |
+| Zeichnerin EFZ /<br>Zeichner EFZ Ingenieurbau | 4 | Dessinatrice CFC /<br>Dessinateur CFC Génie civil | Disegnatrice AFC /<br>Disegnatore AFC Ingegneria civile | 64015 |
 | Zeichnerin EFZ /<br>Zeichner EFZ Innenarchitektur | 4 | Dessinatrice CFC<br>Dessinateur CFC Architecture d’intérieur | Disegnatrice AFC<br>Disegnatore AFC architettura d’interni | 64010 |
+| Zeichnerin EFZ /<br>Zeichner EFZ Innenarchitektur | 4 | Dessinatrice CFC /<br>Dessinateur CFC Architecture d’intérieur | Disegnatrice AFC /<br>Disegnatore AFC Architettura d’interni | 64016 |
 | Zeichnerin EFZ /<br>Zeichner EFZ Landschaftsarchitektur | 4 | Dessinatrice CFC<br>Dessinateur CFC Architecture paysagère | Disegnatrice AFC<br>Disegnatore AFC architettura del paesaggio | 64011 |
+| Zeichnerin EFZ /<br>Zeichner EFZ Landschaftsarchitektur | 4 | Dessinatrice CFC /<br>Dessinateur CFC Architecture paysagère | Disegnatrice AFC /<br>Disegnatore AFC Architettura del paesaggio | 64017 |
 | Zeichnerin EFZ /<br>Zeichner EFZ Raumplanung | 4 | Dessinatrice CFC<br>Dessinateur CFC Planification du territoire | Disegnatrice AFC<br>Disegnatore AFC pianificazione del territorio | 64012 |
+| Zeichnerin EFZ /<br>Zeichner EFZ Raumplanung | 4 | Dessinatrice CFC /<br>Dessinateur CFC Planification du territoire | Disegnatrice AFC /<br>Disegnatore AFC Pianificazione del territorio | 64018 |
 | Zimmerin EFZ / <br>Zimmermann EFZ | 4 | Charpentière CFC / <br>Charpentier CFC | Carpentiera AFC / <br>Carpentiere AFC | 30303 |
 | Zinnpfeifenmacherin EFZ / <br>Zinnpfeifenmacher EFZ | 4 | Factrice de tuyaux d’orgues CFC / <br>Facteur de tuyaux d’orgues CFC | Fabbricante di canne d’organo AFC / <br>Fabbricante di canne d’organo AFC | 54218 |
 
@@ -512,6 +521,7 @@ Anhang
 | Dipl. Führungsexpertin / <br>Dipl. Führungsexperte | 7 | Experte diplômée en conduite organisationelle / <br>Expert diplômé en conduite organisationelle | Esperta diplomata nella conduzione organizzativa / <br>Esperto diplomato nella conduzione organizzativa | 68131 |
 | Führungsfachfrau mit eidg. Fachausweis / <br>Führungsfachmann mit eidg. Fachausweis | 6 | Spécialiste de la conduite d’équipe avec brevet fédéral / <br>Spécialiste de la conduite d’équipe avec brevet fédéral | Specialista nella direzione di un team con attestato professionale federale / <br>Specialista nella direzione di un team con attestato professionale federale | 68141 |
 | Dipl. Führungsperson in Rettungsorganisationen / <br>Dipl. Führungsperson in Rettungsorganisationen | 6 | Cadre diplômée des organisations de secours / <br>Cadre diplômé des organisations de secours | Quadro diplomata nell’ambito delle organizzazioni di salvataggio / <br>Quadro diplomato nell’ambito delle organizzazioni di salvataggio | 67036 |
+| Diplomierte Führungsperson in Rettungsorganisationen /<br>Diplomierte Führungsperson in Rettungsorganisationen | 6 | Cadre diplômée des organisations de secours /<br>Cadre diplômé des organisations de secours | Quadro diplomata delle organizzazioni di soccorso /<br>Quadro diplomato delle organizzazioni di soccorso | 67892 |
 | Dipl. Gartenbautechnikerin HF /<br>Dipl. Gartenbautechniker HF | 6 | Technicienne paysagiste diplômée ES /<br>Technicien paysagiste diplômé ES | Tecnica paesaggista dipl. SSS /<br>Tecnico paesaggista dipl. SSS | 259 |
 | Gästebetreuerin im Tourismus mit eidg. Fachausweis /<br>Gästebetreuer im Tourismus mit eidg. Fachausweis | 5 | Conseillère en tourisme avec brevet fédéral /<br>Conseiller en tourisme avec brevet fédéral | Consulente in turismo con attestato professionale federale /<br>Consulente in turismo con attestato professionale federale |  |
 | Gastro-Betriebsleiterin mit eidg. Fachausweis / <br>Gastro‑Betriebsleiter mit eidg. Fachausweis | 6 | Cheffe d’établissement de l’hôtellerie et de la restauration avec brevet fédéral / <br>Chef d’établissement de l’hôtellerie et de la restauration avec brevet fédéral | Esercente albergatrice con attestato professionale federale / <br>Esercente albergatore con attestato professionale federale | 79043 |
@@ -553,6 +563,7 @@ Anhang
 | Hörsystemspezialistin mit eidg. Fachausweis / <br>Hörsystemspezialist mit eidg. Fachausweis | 6 | Spécialiste en systèmes auditifs avec brevet fédéral /<br>Spécialiste en systèmes auditifs avec brevet fédéral | Specialista per sistemi uditivi con attestato professionale federale /<br>Specialista per sistemi uditivi con attestato professionale federale | 82920 |
 | dipl. Hoteliere-Gastronomin HF /<br>dipl. Hotelier-Gastronom HF | 6 | Hôtelière-Restauratrice diplômée ES /<br>Hôtelier-Restaurateur diplômé ES | Albergatrice-Ristoratrice dipl. SSS /<br>Albergatore-Ristoratore dipl. SSS | 203 |
 | Dipl. Hôtelière-Restauratrice HF / <br>Dipl. Hôtelier-Restaurateur HF | 6 | Hôtelière-restauratrice diplômée ES / <br>Hôtelier-restaurateur diplômé ES | Albergatrice-ristoratrice diplomata SSS / <br>Albergatore-ristoratore diplomato SSS |  |
+| HR-Fachfrau mit eidgenössischem Fachausweis /<br>HR-Fachmann mit eidgenössischem Fachausweis | 5 | Spécialiste en ressources humaines avec brevet fédéral /<br>Spécialiste en ressources humaines avec brevet fédéral | Specialista in risorse umane con attestato professionale federale /<br>Specialista in risorse umane con attestato professionale federale | 89544 / 89545 / 89546 |
 | ICT-Application Development Specialist mit eidg. Fachausweis /<br>ICT-Application Development Specialist mit eidg. Fachausweis | 6 | ICT-Application Development Specialist avec brevet fédéral /<br>ICT-Application Development Specialist avec brevet fédéral | ICT-Application Development Specialist con attestato professionale federale / <br>ICT-Application Development Specialist con attestato professionale federale | 46545 |
 | ICT-Applikationsentwicklerin mit eidg. Fachausweis / <br>ICT-Applikationsentwickler mit eidg. Fachausweis | 5 | Informaticienne en développement d’applications TIC avec brevet fédéral /<br>Informaticien en développement d’applications TIC avec brevet fédéral | Informatica in sviluppo delle applicazioni TIC con attestato professionale federale /<br>Informatico in sviluppo delle applicazioni TIC con attestato professionale federale | 88644 |
 | ICT-Platform Development Specialist mit eidg. Fachausweis / <br>ICT-Platform Development Specialist mit eidg. Fachausweis | 6 | ICT-Platform Development Specialist avec brevet fédéral /<br>ICT-Platform Development Specialist avec brevet fédéral | ICT-Platform Development Specialist con attestato professionale federale / <br>ICT-Platform Development Specialist con attestato professionale federale | 46546 |
@@ -593,6 +604,7 @@ Anhang
 | Leiterin in Facility Management und Maintenance mit eidg. Diplom /<br>Leiter in Facility Management und Maintenance mit eidg. Diplom | 6 | Dirigeante en facility management et maintenance diplômée /<br>Dirigeant en facility management et maintenance diplômé | Dirigente in facility management e manutenzione diplomata /<br>Dirigente in facility management e manutenzione diplomato |  |
 | Leiterin Gemeinschaftsgastronomie mit eidg. Diplom / <br>Leiter Gemeinschaftsgastronomie mit eidg. Diplom | 7 | Cheffe de la restauration collective avec diplôme fédéral / <br>Chef de la restauration collective avec diplôme fédéral | Capo della ristorazione collettiva con diploma federale / <br>Capo della ristorazione collettiva con diploma federale | 78034 |
 | Leiterin Hotellerie-Hauswirtschaft mit eidg. Diplom / <br>Leiter Hotellerie‑Hauswirtschaft mit eidg. Diplom | 7 | Cheffe du secteur hôtelier-intendance avec diplôme fédéral / <br>Chef du secteur hôtelier-intendance avec diplôme fédéral | Capo del settore alberghiero-economia domestica con diploma federale / <br>Capo del settore alberghiero-economia domestica con diploma federale | 78442 |
+| Leiterin Human Resources mit eidgenössischem Diplom /<br>Leiter Human Resources mit eidgenössischem Diplom | 7 | Directrice des ressources humaines avec diplôme fédéral /<br>Directeur des ressources humaines avec diplôme fédéral | Direttrice delle risorse umane con diploma federale /<br>Direttore delle risorse umane con diploma federale | 89531 |
 | Leiterin Restauration mit eidg. Diplom / <br>Leiter Restauration mit eidg. Diplom | 7 | Cheffe de la restauration avec diplôme fédéral / Chef de la restauration avec diplôme fédéral | Capo della ristorazione con diploma federale / <br>Capo della ristorazione con diploma federale | 78632 |
 | Dipl. Leiterin des Technischen Kundendienstes/Service /<br>Dipl. Leiter des Technischen Kundendienstes/Service | 6 | Cheffe de service après-vente diplômée /<br>Chef de service après-vente diplômé | Direttrice del servizio tecnico alla clientela diplomata /<br>Direttore del servizio tecnico alla clientela diplomato | 68037 |
 | Lichtplanerin mit eidg. Fachausweis /<br>Lichtplaner mit eidg. Fachausweis | 5 | Planificatrice éclairagiste avec brevet fédéral /<br>Planificateur éclairagiste <br>avec brevet fédéral | Pianificatrice in illuminazione con attestato professionale federale /<br>Pianificatore in illuminazione con attestato professionale federale | 47565 |
@@ -756,6 +768,7 @@ Anhang
 | Vermögensberaterin mit eidg. Fachausweis /<br>Vermögensberater mit eidg. Fachausweis | 5 | Conseillère en gestion de patrimoine avec brevet fédéral /<br>Conseiller en gestion de patrimoine avec brevet fédéral | Consulente in gestione patrimoniale con attestato professionale federale /<br>Consulente in gestione patrimoniale con attestato professionale federale | 95943 |
 | Versicherungsfachfrau mit eidg. Fachausweis /<br>Versicherungsfachmann mit eidg. Fachausweis | 5 | Spécialiste en assurance avec brevet fédéral / <br>Spécialiste en assurance avec brevet fédéral | Perita in assicurazione con attestato professionale federale / <br>Perito in assicurazione con attestato professionale federale | 72047 |
 | Dipl. Versicherungswirtschafterin HF /<br>Dipl. Versicherungswirtschafter HF | 6 | Économiste d’assurance diplômée ES /<br>Économiste d’assurance diplômé ES | Economista assicurativa dipl. SSS /<br>Economista assicurativo dipl. SSS | 546 |
+| Wanderleiterin mit eidgenössischem Fachausweis / <br>Wanderleiter mit eidgenössischem Fachausweis | 5 | Accompagnatrice en montagne avec brevet fédéral /<br>Accompagnateur en montagne avec brevet fédéral | Accompagnatrice in montagna con attestato professionale federale /<br>Accompagnatore in montagna con attestato professionale federale | 95044 |
 | Dipl. Weinbautechnikerin HF /<br>Dipl. Weinbautechniker HF | 6 | Technicienne vitivinicole dipl. ES /<br>Technicien vitivinicole dipl. ES | Tecnico vitivinicolo dipl. SSS /<br>Tecnico vitivinicolo dipl. SSS |  |
 | Weintechnologiemeisterin /<br>Weintechnologiemeister | 6 | Maître caviste /<br>Maître caviste | Maestra cantiniera /<br>Maestro cantiniere | 15035 |
 | Werbetechnikerin mit eidg. Diplom /<br>Werbetechniker mit eidg. Diplom | 6 | Réalisatrice publicitaire avec diplôme fédéral /<br>Réalisateur publicitaire avec diplôme fédéral | Operatrice pubblicitaria con diploma federale /<br>Operatore pubblicitario con diploma federale | 72235 |
