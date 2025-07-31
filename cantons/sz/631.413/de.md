@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.413"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz"
 lang: "de"
-version: "2023-11-01"
-source: "https://www.lexfind.ch/tolv/245246/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/260345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17532"
 format: "pdf"
 ---
@@ -15,23 +15,22 @@ Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz 1
 Der Hochschulrat der Pädagogischen Hochschule Schwyz,
 gestützt auf § 16 Abs. 2 Bst. k des Hochschulgesetzes vom 23. Mai 2012,2
 beschliesst:
-
 I. Allgemeine Bestimmungen
-§13
+§ 13
 
 Geltungsbereich
 
 1 Dieses Reglement regelt das Zulassungsverfahren zu den Bachelorstudiengän-
 
 gen, die Studiengänge Kindergarten/Unterstufe und Primarstufe, das Prüfungsund Promotionswesen, die Gebühren und das Disziplinarwesen an der Pädagogischen Hochschule Schwyz (PHSZ).
-2 Es gilt für immatrikulierte Vollzeitstudierende, Teilzeitstudierende, flexibel Studierende und Studierende des Fernstudiums. Gaststudierende, die an einer anderen Hochschule immatrikuliert sind, nehmen zeitlich begrenzt an einem Bachelorstudiengang teil und unterliegen dafür sinngemäss diesem Reglement.
+2 Es gilt für immatrikulierte Vollzeitstudierende, Teilzeitstudierende, flexibel Studierende und Studierende des Fernstudiums. Gaststudierende, die an einer anderen
+Hochschule immatrikuliert sind, nehmen zeitlich begrenzt an einem Bachelorstudiengang teil und unterliegen dafür sinngemäss diesem Reglement.
 3 Hörende sind auf Gesuch hin zu den Veranstaltungen zugelassen, wenn entsprechende Kapazitäten verfügbar sind. Sie erwerben keine Credit Points (gemäss
 European Credit Transfer System). Die §§ 2 bis 12 dieses Reglements gelten nicht
 für sie.
 §24
-
-II. Zulassungsvoraussetzungen 5
-§36
+II. Zulassungsvoraussetzungen5
+§ 36
 
 Fachliche Zulassungsvoraussetzungen
 
@@ -45,12 +44,12 @@ e) Berufsmaturität mit bestandener Ergänzungsprüfung gemäss Passerellenregle
 f) bestandene Zulassungsprüfung gemäss § 6;
 g) bestandenes Aufnahmeverfahren «sur dossier» gemäss § 6a.
 
-SRSZ 1.2.2024
+SRSZ 1.2.2026
 
 1
 
 631.413
-§47
+§ 47
 
 Persönliche Zulassungsvoraussetzungen
 
@@ -65,19 +64,19 @@ Ausbildung kann vor Studienbeginn einen Strafregisterauszug verlangen.
 genügen. Die Prorektorin oder der Prorektor Ausbildung kann vor Studienbeginn
 eine vertrauensärztliche Untersuchung verlangen.
 3 Die Aufnahme in einen Studiengang der PHSZ wird verweigert, wenn die persönlichen Zulassungsvoraussetzungen fehlen.
-§58
+§ 58
 
 Sprachliche Zulassungsvoraussetzungen
 
 Von Studierenden, deren Muttersprache nicht Deutsch ist, wird der Nachweis der
 Sprachkompetenz Niveau C2 gemäss dem gemeinsamen europäischen Referenzrahmen verlangt.
-§69
-1 Als
+§ 69
 
 Zulassungsprüfung
 
-Vorbereitung auf die Zulassungsprüfung bietet die PHSZ einen Vorbereitungskurs an. Der Besuch des Vorbereitungskurses ist für Absolventinnen und
-Absolventen einer Fachmittelschule oder einer Handelsmittelschule obligatorisch.
+1 Als Vorbereitung auf die Zulassungsprüfung bietet die PHSZ einen Vorbereitungs-
+
+kurs an. Der Besuch des Vorbereitungskurses ist für Absolventinnen und Absolventen einer Fachmittelschule oder einer Handelsmittelschule obligatorisch.
 2 Die Zulassung zum Vorbereitungskurs oder zur Zulassungsprüfung setzt voraus:
 a) einen anerkannten Fachmittelschulausweis (FMS/DMS) oder ein Diplom einer
 anerkannten Handelsmittelschule;
@@ -93,12 +92,12 @@ d) Naturwissenschaften: Biologie, Chemie und Physik
 e) Geistes- und Sozialwissenschaften: Geographie und Geschichte
 f) Musischer Fachbereich: zwei Bereiche aus den Fächern Sport, Musik und Gestalten (technisches und bildnerisches Gestalten).
 4 Die Zulassungsprüfung besteht aus mündlichen, schriftlichen und praktischen
-Elementen. In allen 6 Fachbereichen (a–f) wird je eine Note gesetzt, gerundet auf
-Zehntel. Die Prüfung hat bestanden, wer folgende Bedingungen erfüllt:
+Elementen. In allen 6 Fachbereichen (a bis f) wird je eine Note gesetzt, gerundet
+auf Zehntel. Die Prüfung hat bestanden, wer folgende Bedingungen erfüllt:
 a) eine Durchschnittsnote von mindestens 4.0 in allen Fachbereichen;
 b) höchstens zwei Fachbereichsnoten unter 4.0;
 c) nicht mehr als 1 Punkt unter 4.0.
-d) Erst- und Zweitsprache mindestens je 4.0.
+d) Deutsch mindestens 4.0.
 2
 
 631.413
@@ -110,9 +109,9 @@ frühestens nach zwei Jahren möglich.
 
 Aufnahmeverfahren «sur dossier»
 
-1 Das
+1 Das Aufnahmeverfahren «sur dossier» für Bewerbende ohne formalen Zulassungs-
 
-Aufnahmeverfahren «sur dossier» für Bewerbende ohne formalen Zulassungsausweis umfasst:
+ausweis umfasst:
 a) ein Bewerbungsdossier;
 b) ein zweiteiliges Assessmentverfahren (schriftlich und mündlich).
 2 Das Aufnahmeverfahren «sur dossier» ist bestanden, wenn sowohl das Bewerbungsdossier als auch das zweiteilige Assessmentverfahren mit «erfüllt» beurteilt
@@ -147,10 +146,11 @@ Studiengänge
 
 wissenschaftliche und fachdidaktische sowie berufspraktische Studien.
 2 Sie können in drei verschiedenen Studienformaten absolviert werden:
+
 a) Reguläres Studium;
 b) Flexibles Studium;
 c) Fernstudium.
-SRSZ 1.2.2024
+SRSZ 1.2.2026
 
 3
 
@@ -166,12 +166,14 @@ European Credit Transfer System (ECTS)
 1 Alle Ausbildungsteile der Bachelorstudiengänge werden gemäss dem European
 
 Credit Transfer System mittels Credit Points (CP) erfasst.
-2 Ein CP entspricht einer Studienleistung von 25–30 Arbeitsstunden. Das Studi-
-
-enjahr entspricht im Vollzeitstudium einem Arbeitspensum von annähernd 1800
-Stunden bzw. 60 CP. Im Teilzeitstudium und im Fernstudium umfasst ein Studienjahr entsprechend weniger CP und Arbeitszeit.
+CP entspricht einer Studienleistung von 25 bis 30 Arbeitsstunden. Das
+Studienjahr entspricht im Vollzeitstudium einem Arbeitspensum von annähernd
+1800 Stunden bzw. 60 CP. Im Teilzeitstudium und im Fernstudium umfasst ein
+Studienjahr entsprechend weniger CP und Arbeitszeit.
 3 Die Anzahl CP bzw. der zeitliche Aufwand pro Ausbildungsteil wird im Studienplan bzw. Ausbildungsplan ausgewiesen.
 4 CP werden erfasst, wenn die für ein Modul oder Grossmodul definierte Modulprüfung als genügend bzw. erfüllt bewertet worden ist.
+2 Ein
+
 § 10 14
 
 Umfang und Dauer
@@ -181,7 +183,7 @@ Umfang und Dauer
 entspricht jenem eines Bachelors gemäss den Bologna-Richtlinien und umfasst
 180 CP.
 2 Das Studienjahr setzt sich aus 2 Semestern und 2 Zwischensemestern zusammen. Die Semester dauern 14 bis 15 Wochen. Sie setzen sich aus 13 Wochen
-Lehrveranstaltungen und 1–2 Blockwochen zusammen.
+Lehrveranstaltungen und 1 bis 2 Blockwochen zusammen.
 3 Die Bachelorstudiengänge des regulären Studiums und des flexiblen Studiums
 dauern im Vollzeitpensum 6 Semester bzw. 3 Jahre und können im Teilzeitpensum
 oder bei Beurlaubung bis auf max. 12 Semester bzw. 6 Jahre verlängert werden.
@@ -238,11 +240,9 @@ Mentor eine erneute Eignungsabklärung bei der Prorektorin oder dem Prorektor
 Ausbildung beantragt werden. Diese wird in einem Zusatzpraktikum überprüft und
 mit «Eignung erfüllt» oder «Eignung nicht erfüllt» beurteilt. Die erneute Eignungsabklärung kann nicht wiederholt werden. Wird sie nicht bestanden, wird die Studentin oder der Student vom Studium ausgeschlossen.
 4 Weitere Ausbildung:
-Die Prorektorin oder der Prorektor Ausbildung kann darüber hinaus bei Studierenden, bei denen sich während der weiteren Ausbildung herausstellt, dass die
-berufspraktische und/oder persönliche Eignung für die Berufsausübung fehlt,
-eine erneute Eignungsabklärung in Rücksprache mit der Prüfungskommission
-anordnen. Die erneute Eignungsabklärung kann nicht wiederholt werden. Wird
-sie nicht bestanden, wird die Studentin oder der Student vom Studium ausgeschlossen.
+Die Prorektorin oder der Prorektor Ausbildung kann darüber hinaus bei Studierenden, bei denen sich während der weiteren Ausbildung herausstellt, dass die berufspraktische und/oder persönliche Eignung für die Berufsausübung fehlt, eine
+erneute Eignungsabklärung in Rücksprache mit der Prüfungskommission anordnen. Die erneute Eignungsabklärung kann nicht wiederholt werden. Wird sie nicht
+bestanden, wird die Studentin oder der Student vom Studium ausgeschlossen.
 5 Gesamte Studiendauer:
 Während der gesamten Studienzeit kann durch die Prorektorin oder den Prorektor
 Ausbildung jederzeit eine ausserordentliche Eignungsabklärung eingeleitet werden. Diese umfasst eine vertrauensärztliche Untersuchung und/oder das Einholen
@@ -252,7 +252,7 @@ ausgeschlossen.
 6 Der Entscheid über den Ausschluss aus dem Studium wird von der Prorektorin
 oder dem Prorektor Ausbildung in Rücksprache mit der Prüfungskommission verfügt.
 
-SRSZ 1.2.2024
+SRSZ 1.2.2026
 
 5
 
@@ -292,13 +292,15 @@ d) die Anzahl und Dauer der berufspraktischen Module.
 
 Berufspraktische Studien
 
-1 Die berufspraktischen Studien erfolgen an staatlichen oder staatlich anerkann-
+1 Die berufspraktischen Studien erfolgen an staatlichen oder staatlich anerkannten
 
-ten Kindergärten und Primarschulen.
-2 Die Studierenden werden in den berufspraktischen Studien sowohl von der
+Kindergärten und Primarschulen.
+Studierenden werden in den berufspraktischen Studien sowohl von der
 Hochschule als auch von der Praxisinstitution angemessen begleitet und betreut.
 3 Die Schulleitungen der Volksschulen empfehlen der Hochschule Lehrpersonen
 für den Einsatz als Praxislehrperson. Diese werden von der Hochschule entsprechend ausgebildet und auf ihre Aufgabe vorbereitet.
+2 Die
+
 IV. Prüfungs- und Promotionswesen
 § 16 19
 
@@ -321,7 +323,8 @@ b) Orientierung an definierten Wissens- und Kompetenzzielen;
 c) Durchführung innerhalb klar definierter Organisationsstrukturen.
 4 Erfüllte oder mit einer genügenden Note abgeschlossene Modulprüfungen sind
 die Voraussetzung für die Kreditierung von Modulen.
-5 Wird ein Prüfungstermin ohne schwerwiegenden Grund versäumt oder eine Prüfungsarbeit nicht fristgerecht eingereicht, gilt die Modulprüfung als nicht bestanden.
+5 Wird ein Prüfungstermin ohne schwerwiegenden Grund versäumt oder eine
+Prüfungsarbeit nicht fristgerecht eingereicht, gilt die Modulprüfung als nicht bestanden.
 6 Zu Studienbeginn haben die Studierenden eine schriftliche Redlichkeitserklärung abzugeben, mit der sie bestätigen, dass sie alle im Studium anfallenden
 Arbeiten selbständig, nur mit den angegebenen Quellen, den erlaubten Hilfsmitteln und Hilfen verfasst, dass sie alle Zitate kenntlich gemacht und korrekt angegeben sowie den Einsatz von KI-Tools nachvollziehbar dokumentiert haben.
 7 Pro Studienjahr dürfen Regelstudierende maximal vier Module im ersten Versuch nicht bestehen. Sind es mehr als vier Module, welche im ersten Versuch
@@ -333,11 +336,11 @@ dem Prorektor Ausbildung, der Geschäftsführerin oder dem Geschäftsführer Pr�
 
 Leistungsbewertung
 
-1 Die Leistungen der Studierenden werden mit Noten bewertet und erfolgen auf
+1 Die Leistungen der Studierenden werden mit Noten bewertet und erfolgen auf einer
 
-einer Skala von 6 bis 1 mit ganzen und halben Noten. 6 ist die beste, 1 ist die
-geringste Note; 6, 5, 4 sind Noten für genügende Leistungen (sehr gut, gut, genügend), Noten unter 4 für ungenügende Leistungen (ungenügend, schwach, sehr
-schwach).
+Skala von 6 bis 1 mit ganzen und halben Noten. 6 ist die beste, 1 ist die geringste
+Note; 6, 5, 4 sind Noten für genügende Leistungen (sehr gut, gut, genügend), Noten
+unter 4 für ungenügende Leistungen (ungenügend, schwach, sehr schwach).
 2 In ausgewählten Modulen, die nicht zum Bachelordiplom gerechnet werden,
 können die Leistungen der Studierenden auch mit «erfüllt/nicht erfüllt» beurteilt
 werden.
@@ -353,7 +356,7 @@ Bachelordiplom
 1 Im Bachelordiplom wird in den fachwissenschaftlichen und fachdidaktischen
 
 Studien pro Fach das Mittel von mindestens zwei mit einer Note bewerteten Modulprüfungen mit einer Gesamtnote ausgewiesen.
-SRSZ 1.2.2024
+SRSZ 1.2.2026
 
 7
 
@@ -383,8 +386,10 @@ Bachelorarbeit
 
 len und präsentieren.
 2 Sie muss für den Studienabschluss fristgerecht eingereicht und mindestens mit
+
 einem E bewertet sein.
 3 Eine Fristverlängerung für die Abgabe der Bachelorarbeit kann bis spätestens
+
 vier Wochen vor dem Abgabetermin auf der Kanzlei beantragt werden. Die Prorektorin oder der Prorektor Ausbildung entscheidet über die Fristerstreckung. Die
 Abgabe der Arbeit nach Fristverlängerung erfolgt innerhalb des nächsten Wiederholungsprüfungszeitraums.
 4 Wird die Bachelorarbeit ohne Vorliegen zwingender Gründe, namentlich Krankheit oder Unfall, nicht innert der festgelegten Frist eingereicht, gilt sie als nicht
@@ -404,6 +409,7 @@ Studienabschluss und Diplomierung
 
 den Studienabschluss sind die gemäss Ausbildungsplan erforderlichen
 Pflicht-, Wahlpflicht- und Wahlmodule sowie alle Praktika im Umfang von mindestens 180 CP erfolgreich abzuschliessen und die im Studiengang Primarstufe erforderlichen Sprachkompetenzen und Sprachaufenthalte nachzuweisen. Die Bachelorarbeit muss mindestens mit E bewertet worden sein.
+
 8
 
 631.413
@@ -413,7 +419,7 @@ Pflicht-, Wahlpflicht- und Wahlmodule sowie alle Praktika im Umfang von mindeste
 erfolgreichem Abschluss des Studiums wird das Lehrdiplom gemäss
 Art. 17 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom
 28. März 2019 der EDK erteilt. Die Diplomurkunde enthält die in Art. 17 des
-Reglements genannten Punkte und trägt den Diplomtitel «Lehrdiplom für die Primarstufe» unter Angabe der jeweiligen Schuljahre (1–8) für welche das Diplom
+Reglements genannten Punkte und trägt den Diplomtitel «Lehrdiplom für die Primarstufe» unter Angabe der jeweiligen Schuljahre (1 bis 8) für welche das Diplom
 gilt. Zudem wird der akademische Titel eines «Bachelor of Arts in Primary Education» verliehen.
 4 Gleichzeitig mit dem Lehrdiplom und der Bachelorurkunde werden ausgehändigt:
 a) ein Diplomzusatz / Diploma Supplement nach dem von der Europäischen
@@ -467,7 +473,7 @@ ein zweimaliges Nichtbestehen der Diplomlektion,
 ein zweimaliges Nichtbestehen der Bachelorarbeit,
 mehr als vier im ersten Versuch nicht bestandene Modulprüfungen pro Studienjahr.
 
-SRSZ 1.2.2024
+SRSZ 1.2.2026
 
 9
 
@@ -492,7 +498,7 @@ Deutsch bestanden ist und/oder der Nachweis des Niveaus B2 in einer oder beiden 
 3 Studierende, welche an einer anderen Hochschule wegen nichtbestandenem
 Sprachkompetenztest Deutsch ausgeschlossen worden sind bzw. das Studium
 unterbrechen müssen, können auch an der PHSZ nicht weiterstudieren. Eine Aufnahme erfolgt nur, wenn sie die geforderte Kompetenz nachweisen und den einjährigen Unterbruch vollzogen haben.
-V. Studienprogramm Stufenerweiterung 28
+V. Studienprogramm Stufenerweiterung28
 § 22c 29
 
 Zulassung
@@ -507,9 +513,10 @@ Studienprogramm
 
 programm Stufenerweiterung erworben werden.
 2 Bei Erweiterungsstudien, die für eine zusätzliche Stufe qualifizieren, kann die
+
 Erweiterungsqualifikation nicht auf einzelne Fächer beschränkt sein. Für Stufenerweiterungen gilt deshalb zwingend der Grundsatz der generalistischen Befähigung, d.h. bei einer Qualifikation für eine weitere Stufe ist die Befähigung in
 denselben Fachbereichen bzw. Fächern zu erwerben, wie es für die regulären Diplomstudierenden der Fall ist.
-VI. Gebühren 31
+VI. Gebühren31
 § 23 32
 
 Studiengebühren
@@ -536,50 +543,48 @@ Gebühr für Eignungsabklärung
 Gebühr für erneute Eignungsabklärung
 Gebühr für Aufnahme «sur dossier»
 
-§ 24 33
-
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr.
+Fr. 
+Fr. 
+Fr. 
+Fr. 
+Fr. 
+Fr. 
+Fr. 
 
 200.-250.-650.-400.-500.-200.-200.-515.--
 
-Weitere Gebühren
-
+§ 24 33 Weitere Gebühren
 1 Es gelten folgende weitere Gebühren an der PHSZ:
 
-a) Einschreibegebühr Vorbereitungskurs
+a) Einschreibegebühr Vorbereitungskur
 Fr.
-200.-b) Vorbereitungskurs für Teilnehmer mit mind. 2 Jahren
-Wohnsitz im Kanton Schwyz oder einem Kanton,
-der Vereinbarungskanton eines regionalen oder
-bilateralen Abkommens ist.
+ 200.-b) Vorbereitungskurs für Teilnehmer mit
+mind. 2 Jahren Wohnsitz im Kanton Schwyz
+oder einem Kanton, der Vereinbarungskanton
+eines regionalen oder bilateralen
 Fr.
-500.-c) Vorbereitungskurs für alle übrigen Teilnehmer
-Fr. 10 100.-d) Wiederholung Vorbereitungskurs, unabhängig
+ 500.-Abkommens ist.
+c) Vorbereitungskurs für alle übrigen Teilnehmer
+Fr.  10 100.-d) Wiederholung Vorbereitungskurs, unabhängig
 vom Wohnsitz
-Fr. 4200.-e) Wiederholung Zulassungsprüfung
+Fr. 4 200.-e) Wiederholung Zulassungsprüfung
 Fr.
-125.-f) Gasthörer pro Semesterwochenstunde
+ 125.-f) Gasthörer pro Semesterwochenstunde
 Fr.
-150.-g) Freiwilliger Instrumentalunterricht pro Semester
+ 150.-g) Freiwilliger Instrumentalunterricht pro Semester
 Fr.
-900.-h) Ausstellung des Diploms
+ 900.-h) Ausstellung des Diploms
 Fr.
-220.-i) Ausstellung von Duplikaten
+ 220.-Fr.
+i) Ausstellung von Duplikaten
+ 200.-j) Mündliche Fremdsprachenprüfung C1
 Fr.
-200.-j) Mündliche Fremdsprachenprüfung C1
+ 200.-k) Wiederholung Fremdsprachenprüfung C1
 Fr.
-200.-k) Wiederholung Fremdsprachenprüfung C1
+ 200.-l) Gebühr für Prüfungen Diplomerweiterung
 Fr.
-200.-l) Gebühr für Prüfungen Diplomerweiterung
-Fr.
-200.-2 Für Nachprüfungen in den ersten vier Wochen des neuen Semesters werden
+ 200.-2 Für Nachprüfungen in den ersten vier Wochen des neuen Semesters werden
 keine Semestergebühren erhoben.
 3 Geleistete Gebühren werden auch bei Abbruch des Studiums oder des Kurses in
 der Regel nicht zurückerstattet. Eine Beurlaubung berechtigt nicht zur Reduktion
@@ -600,12 +605,12 @@ entsprechenden Prüfung.
 
 weise erlassen oder Teilzahlungen bewilligen. Davon ausgenommen sind die Einschreibegebühren.
 
-SRSZ 1.2.2024
+SRSZ 1.2.2026
 
 11
 
 631.413
-VII. Disziplinarordnung 35
+VII. Disziplinarordnung35
 § 26 36
 
 Disziplinarverstösse
@@ -637,7 +642,6 @@ und Praxislehrpersonen sind befugt, Disziplinarmassnahmen gemäss § 27 Bst. a a
 2 Die Prorektorin Ausbildung oder der Prorektor Ausbildung kann Disziplinarmassnahmen gemäss § 27 Bst. a bis b verfügen.
 3 Die Rektorin oder der Rektor kann Disziplinarmassnahmen gemäss § 27 Bst. a
 bis e verfügen.
-
 VIII. Verfahrens- und Schlussbestimmungen 38
 § 29 39
 
@@ -656,15 +660,15 @@ Rektor erhoben werden.
 
 engänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die
 zu Beginn des jeweiligen Studienganges gültig waren.
-12
-
-631.413
 2 Studierende, die ihr Studium an der PHZ nach EDK-anerkanntem Studienplan
-
 bis am 31.7.2013 abschliessen, aber im Laufe von 2013 noch Nachprüfungen
 absolvieren müssen, erhalten ein PHZ-Diplom, welches vom Präsidenten des
 Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
+12
+
+631.413
 3 Alle anderen Studierenden erhalten ein PHSZ-Diplom, welches vom Präsidenten
+
 des Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
 § 31 42
 
@@ -688,67 +692,69 @@ für deren Wiederholungen gilt der bisherige § 6, auch wenn die Wiederholungspr
 Für Studierende, die vor dem Studienjahr 2021/2022 den Studiengang gestartet
 haben, gilt bis zum Abschluss des Studiums das bisherige Studien- und Prüfungsreglement.
 
-1 GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfas-
+﻿1 GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfas-
 
 sung, GS 23-99), vom 22. Mai 2014 (GS 24-11), vom 18. Juni 2015 (GS 24-38). vom 8. Juli 2021
-(GS 26-54) und vom 23. November 2023 (GS 27-22).
-2 SRSZ 631.410.
-3 Abs. 2 in der Fassung vom 23. November 2023.
-4 Aufgehoben am 8. Juli 2021.
-5 Haupttitel in der Fassung vom 8. Juli 2021.
-6 Überschrift in der Fassung vom 8. Juli 2021; Bst. g neu eingefügt am 23. November 2023.
-7 Überschrift, Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 8. Juli 2021.
-8 Überschrift in der Fassung vom 8. Juli 2021.
-9 Abs. 3 und 4 in der Fassung vom 18. Juni 2015; Abs. 1 in der Fassung vom 8. Juli 2021.
-10 Neu eingefügt am 23. November 2023.
-11 Abs. 1, 2 und 4 in der Fassung vom 8. Juli 2021.
-12 Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 23. November 2023.
-13 Abs. 2 in der Fassung vom 23. November 2023.
-14 Abs. 1 in der Fassung vom, Abs. 4 und 5 neu eingefügt am 8. Juli 2021; Abs. 3 in der Fassung
+(GS 26-54), vom 23. November 2023 (GS 27-22) und vom 3. Juli 2025 (GS 27-71).
+﻿2 SRSZ 631.410.
+﻿3 Abs. 2 in der Fassung vom 23. November 2023.
+﻿4 Aufgehoben am 8. Juli 2021.
+﻿5 Haupttitel in der Fassung vom 8. Juli 2021.
+﻿6 Überschrift in der Fassung vom 8. Juli 2021; Bst. g neu eingefügt am 23. November 2023.
+﻿7 Überschrift, Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 8. Juli 2021.
+﻿8 Überschrift in der Fassung vom 8. Juli 2021.
+﻿9 Abs. 3 und 4 in der Fassung vom 18. Juni 2015; Abs. 1 in der Fassung vom 8. Juli 2021; Abs. 4
+Bst. d in der Fassung vom 3. Juli 2025.
+﻿10 Neu eingefügt am 23. November 2023.
+﻿11 Abs. 1, 2 und 4 in der Fassung vom 8. Juli 2021.
+﻿12 Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 23. November 2023.
+﻿13 Abs. 2 in der Fassung vom 23. November 2023.
+﻿14 Abs. 1 in der Fassung vom, Abs. 4 und 5 neu eingefügt am 8. Juli 2021; Abs. 3 in der Fassung
 vom 23. November2023.
-15 Abs. 1 und 2 in der Fassung vom 8. Juli 2021.
-16 Überschrift, Abs. 1 bis 4 in der Fassung vom, Abs. 5 und 6 neu eingefügt am 8. Juli 2021.
-17 Neu eingefügt am 8. Juli 2021.
-SRSZ 1.2.2024
+﻿15 Abs. 1 und 2 in der Fassung vom 8. Juli 2021.
+﻿16 Überschrift, Abs. 1 bis 4 in der Fassung vom, Abs. 5 und 6 neu eingefügt am 8. Juli 2021.
+﻿17 Neu eingefügt am 8. Juli 2021.
+﻿18 Abs. 1 in der Fassung vom, Abs. 3 Bst. c aufgehoben am 8. Juli 2021.
+﻿19 Abs. 7 und 8 neu eingefügt am 8. Juli 2021; Abs. 6 in der Fassung vom 23. November 2023.
+﻿20 Abs. 1 in der Fassung vom 22. Mai 2014; Abs. 5 in der Fassung vom 8. Juli 2021.
+SRSZ 1.2.2026
 
 13
 
 631.413
-18 Abs. 1 in der Fassung vom, Abs. 3 Bst. c aufgehoben am 8. Juli 2021.
-19 Abs. 7 und 8 neu eingefügt am 8. Juli 2021; Abs. 6 in der Fassung vom 23. November 2023.
-20 Abs. 1 in der Fassung vom 22. Mai 2014; Abs. 5 in der Fassung vom 8. Juli 2021.
-21 Abs. 3 in der Fassung vom 8. Juli 2021.
-22 Abs. 3 bis 5 in der Fassung vom, Abs. 6 neu eingefügt am 8. Juli 2021.
-23 Abs. 3 in der Fassung vom 8. Juli 2021.
-24 Abs. 1 in der Fassung vom 23. November 2023.
-25 Abs. 2 in der Fassung vom 18. Juni 2015; Abs. 3 bis 5 in der Fassung vom, Abs. 6 aufgehoben
+﻿21 Abs. 3 in der Fassung vom 8. Juli 2021.
+﻿22 Abs. 3 bis 5 in der Fassung vom, Abs. 6 neu eingefügt am 8. Juli 2021.
+﻿23 Abs. 3 in der Fassung vom 8. Juli 2021.
+﻿24 Abs. 1 in der Fassung vom 23. November 2023.
+﻿25 Abs. 2 in der Fassung vom 18. Juni 2015; Abs. 3 bis 5 in der Fassung vom, Abs. 6 aufgehoben
 
 am 8. Juli 2021.
-26 Neu eingefügt am 8. Juli 2021.
-27 Neu eingefügt am 8. Juli 2021.
-28 Haupttitel neu eingefügt am 8. Juli 2021.
-29 Neu eingefügt am 8. Juli 2021.
-30 Neu eingefügt am 8. Juli 2021.
-31 Haupttitel in der Fassung vom 8. Juli 2021.
-32 Bst. d
+﻿26 Neu eingefügt am 8. Juli 2021.
+﻿27 Neu eingefügt am 8. Juli 2021.
+﻿28 Haupttitel neu eingefügt am 8. Juli 2021.
+﻿29 Neu eingefügt am 8. Juli 2021.
+﻿30 Neu eingefügt am 8. Juli 2021.
+﻿31 Haupttitel in der Fassung vom 8. Juli 2021.
+﻿32 Bst. d
 
 in der Fassung vom, Bst. g neu eingefügt am 8. Juli 2021; Bst. h neu eingefügt am
 23. November 2023.
-33 Abs. 1 Bst. b, c in der Fassung vom und Bst. j, k neu eingefügt am 22. Mai 2014; Abs. 1 Bst. l
+﻿33 Abs. 1 Bst. b, c in der Fassung vom und Bst. j, k neu eingefügt am 22. Mai 2014; Abs. 1 Bst. l
 neu eingefügt am 18. Juni 2015.
-34 Überschrift, Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 22. Mai 2014; Abs. 3 in der
+﻿34 Überschrift, Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 22. Mai 2014; Abs. 3 in der
 Fassung vom 8. Juli 2021.
-35 Haupttitel in der Fassung vom 8. Juli 2021.
-36 Bst. b in der Fassung vom 23. November 2023.
-37 Abs. 2 und 3 in der Fassung vom 8. Juli 2021.
-38 Haupttitel in der Fassung vom 8. Juli 2021.
-39 Abs. 2 in der Fassung vom 29. November 2013; Abs. 1 in der Fassung vom 8. Juli 2021.
-40 Abs. 1 in der Fassung vom 29. November 2013.
-41 In Kraft getreten am 1. August 2013 als Verordnung über die Hochschulen.
-42 Fassung vom 8. Juli 2021.
-43 Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3), vom
+﻿35 Haupttitel in der Fassung vom 8. Juli 2021.
+﻿36 Bst. b in der Fassung vom 23. November 2023.
+﻿37 Abs. 2 und 3 in der Fassung vom 8. Juli 2021.
+﻿38 Haupttitel in der Fassung vom 8. Juli 2021.
+﻿39 Abs. 2 in der Fassung vom 29. November 2013; Abs. 1 in der Fassung vom 8. Juli 2021.
+﻿40 Abs. 1 in der Fassung vom 29. November 2013.
+﻿41 In Kraft getreten am 1. August 2013 als Verordnung über die Hochschulen.
+﻿42 Fassung vom 8. Juli 2021.
+﻿43 Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3), vom
 22. Mai 2014 am 1. August 2014 (Abl 2014 1315), vom 18. Juni 2015 am 1. August 2015 (Abl
-2015 1434), vom 8. Juli 2021 am 1. August 2021 (Abl 2021 2158) und vom 23. November 2023
-am 1. November 2023 (Abl 2023 2766) in Kraft getreten.
+2015 1434), vom 8. Juli 2021 am 1. August 2021 (Abl 2021 2158), vom 23. November 2023 am
+1. November 2023 (Abl 2023 2766) und vom 3. Juli 2025 am 1. August 2025 (Abl 2025 1797)
+in Kraft getreten.
 
 14
