@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "221"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/252452/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2849"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Zivilprozessordnung (EG ZPO)
-Vom 23. September 2010 (Stand 1. Januar 2019)
+Vom 23. September 2010 (Stand 1. August 2025)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf Art. 4 Abs. 1 Schweizerische Zivilprozessordnung1),
 beschliesst:2)
@@ -28,9 +28,9 @@ Dieses Gesetz regelt die sachliche und funktionelle Zuständigkeit im Bereich
 der Zivilgerichtsbarkeit.
 
 2 Zuständigkeiten
-2.1 Schlichtungsversuche
+2.1 Schlichtungsbehörden *
 § 2
-Schlichtungsversuche
+Schlichtungsbehörden *
 1
 Zuständig für Schlichtungsversuche sind:
 a.
@@ -39,11 +39,11 @@ Bst. b–e handelt;
 b.
 die Schlichtungsstelle für Diskriminierungsstreitigkeiten im Erwerbsleben
 bei Streitigkeiten nach dem Gleichstellungsgesetz;
-c. * die Zivilkreisgerichtspräsidien bei familien- und erbrechtlichen Streitigkeiten;
-d.
-die Schlichtungsstelle für Mietangelegenheiten bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen;
-e. * die Zivilkreisgerichtspräsidien bei arbeitsrechtlichen Streitigkeiten.
-
+c. * …
+d. * die Schlichtungsstelle für Mietangelegenheiten bei Streitigkeiten:
+1. * aus Miete von unbeweglichen Sachen;
+2. * aus Pacht betreffend Rebgrundstücke unter 10 Aren;
+3. * aus Pacht betreffend landwirtschaftliche Grundstücke ohne Gebäude und unter 25 Aren;
 1) SR 272
 2) Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 25. November 2010.
 
@@ -51,48 +51,52 @@ e. * die Zivilkreisgerichtspräsidien bei arbeitsrechtlichen Streitigkeiten.
 
 GS 37.0256
 
-2
-
 221
+
+2
+e. *
+
+die Zivilkreisgerichtspräsidien bei familien-, erb- und arbeitsrechtlichen
+Streitigkeiten.
 
 2.2 Zivilkreisgerichte *
 § 3*
-Zivilkreisgerichtspräsidien
+Zivilkreisgerichtspräsidium *
 1
-Die Zivilkreisgerichtspräsidien beurteilen alle Fälle, für die das vereinfachte
-oder das summarische Verfahren zur Anwendung gelangen. Vorbehalten bleiben summarische Verfahren, die vom Kantonsgericht, Abteilung Zivilrecht, als
-einziger kantonaler Instanz zu beurteilen sind.
+Das zuständige Zivilkreisgerichtspräsidium beurteilt alle Fälle, für die das vereinfachte oder das summarische Verfahren zur Anwendung gelangt. Vorbehalten bleiben: *
+a. * vereinfachte oder summarische Verfahren, die vom Kantonsgericht, Abteilung Zivilrecht, als einziger kantonaler Instanz zu beurteilen sind;
+b. * Vollstreckungen gemäss Art. 335 ff. ZPO3) von Entscheiden, die in die Zuständigkeit des Kantonsgerichts, Abteilung Zivilrecht, als einziger kantonaler Instanz fallen;
+c. * vereinfachte Verfahren, die von der Dreierkammer des zuständigen Zivilkreisgerichts zu beurteilen sind:
+1.
+bei strittiger Scheidungsfolge gemäss Art. 288 Abs. 2 ZPO4);
+2.
+bei nicht feststehendem Scheidungsgrund oder ausgebliebener Einigung gemäss Art. 291 Abs. 3 ZPO5);
+3.
+für streitige Änderungsverfahren gemäss Art. 284 Abs. 3 ZPO6).
 2
-Die Zivilkreisgerichtspräsidien beurteilen ferner die Scheidung, die Trennung
-und die Auflösung einer eingetragenen Partnerschaft auf gemeinsames Begehren bei umfassender Einigung. Diese Zuständigkeit gilt auch für die Abänderung und die Ergänzung auf gemeinsames Begehren bei umfassender Einigung.
+Das zuständige Zivilkreisgerichtspräsidium beurteilt auf gemeinsames Begehren bei umfassender Einigung: *
+a. * die Scheidung;
+b. * die Trennung;
+c. * die Abänderung und die Ergänzung eines Entscheids betreffend Scheidung und Trennung.
 3
-Im Verfahren vor dem Zivilkreisgericht entscheiden die Zivilkreisgerichtspräsidien über die Wiederherstellung.
+Im Verfahren vor dem Zivilkreisgericht entscheidet das zuständige Zivilkreisgerichtspräsidium über die Wiederherstellung. *
 § 4
-Dreierkammern der Zivilkreisgerichte *
+Dreierkammer des Zivilkreisgerichts *
 1
-Die Dreierkammern der Zivilkreisgerichte beurteilen alle Fälle, die nicht in die
-Zuständigkeit der Zivilkreisgerichtspräsidien oder in die Zuständigkeit des
-Kantonsgerichts, Abteilung Zivilrecht, als einziger kantonaler Instanz fallen. *
+Die Dreierkammer des zuständigen Zivilkreisgerichts beurteilt alle Fälle, die
+nicht in die Zuständigkeit des Zivilkreisgerichtspräsidiums oder in die Zuständigkeit des Kantonsgerichts, Abteilung Zivilrecht, als einziger kantonaler Instanz fallen. *
 2
 In familienrechtlichen Fällen sind nach Möglichkeit beide Geschlechter vertreten.
-2.3 Kantonsgericht, Abteilung Zivilrecht
-§ 5
-Präsidium der Abteilung Zivilrecht des Kantonsgerichts
-1
-Das Präsidium der Abteilung Zivilrecht des Kantonsgerichts beurteilt:
-a. * Berufungen gegen Entscheide der Präsidien der Zivilkreisgerichte, die im
-summarischen Verfahren ergangen sind;
-b. * Beschwerden gegen Entscheide der Präsidien der Zivilkreisgerichte, der
-Friedensrichterinnen und Friedensrichter, der Schlichtungsstelle für Diskriminierungsstreitigkeiten im Erwerbsleben bei Streitigkeiten nach dem
-Gleichstellungsgesetz sowie der Schlichtungsstelle für Mietangelegenheiten bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen;
-c.
-Streitigkeiten, die in die Zuständigkeit des Kantongerichts, Abteilung Zivilrecht, als einziger kantonaler Instanz fallen, in denen das summarische
-Verfahren zur Anwendung gelangt;
-d.
-die Wiederherstellung im Verfahren vor Kantonsgericht.
-2
-Das Präsidium der Abteilung Zivilrecht des Kantonsgerichts ist zuständig gemäss Art. 356 Abs. 2 ZPO3).
-3) SR 272
+
+3)
+4)
+5)
+6)
+
+SR 272
+SR 272
+SR 272
+SR 272
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -102,6 +106,31 @@ GS 37.0256
 
 221
 
+Die Dreierkammer des Zivilkreisgerichts kann ihren Entscheid im Zirkulationsverfahren treffen: *
+a.
+bei versäumter Klageantwort gemäss Art. 223 Abs. 2 ZPO7);
+b.
+wenn die Parteien auf eine Hauptverhandlung verzichten gemäss Art. 233
+ZPO8).
+3
+
+2.3 Kantonsgericht, Abteilung Zivilrecht
+§ 5
+Präsidium der Abteilung Zivilrecht des Kantonsgerichts
+1
+Das Präsidium der Abteilung Zivilrecht des Kantonsgerichts beurteilt:
+a. * Berufungen gegen Entscheide der Präsidien der Zivilkreisgerichte, die im
+summarischen Verfahren ergangen sind;
+b. * Beschwerden gegen Entscheide der Präsidien der Zivilkreisgerichte und
+der Schlichtungsbehörden;
+c. * Streitigkeiten, die in die Zuständigkeit des Kantongerichts, Abteilung Zivilrecht, als einziger kantonaler Instanz fallen, in denen das summarische
+oder das vereinfachte Verfahren zur Anwendung gelangt;
+*
+d.
+die Wiederherstellung im Verfahren vor Kantonsgericht;
+e. * Vollstreckungen von Entscheiden gemäss Art. 335 ff. ZPO9), die in die Zuständigkeit des Kantonsgerichts, Abteilung Zivilrecht, als einziger kantonaler Instanz fallen.
+2
+Das Präsidium der Abteilung Zivilrecht des Kantonsgerichts ist zuständig gemäss Art. 356 Abs. 2 ZPO10).
 § 6
 Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts
 1
@@ -114,9 +143,25 @@ Fälle, in denen sich die Prozessparteien auf direkte Anrufung des oberen
 Gerichts geeinigt haben;
 c. * Berufungen gegen Entscheide der Präsidien der Zivilkreisgerichte, sofern
 diese nicht in die Zuständigkeit des Präsidiums fallen;
+cbis. * Berufungen gegen Entscheide der Schlichtungsbehörden;
 d. * Berufungen gegen Entscheide der Dreierkammern der Zivilkreisgerichte;
 e. * Beschwerden gegen Entscheide der Dreierkammern der Zivilkreisgerichte;
-f. * …
+*
+f.
+…
+7) SR 272
+8) SR 272
+9) SR 272
+10) SR 272
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0256
+
+221
+
+4
+
 g.
 Rechtsverzögerungsbeschwerden gegen die unteren Instanzen.
 2
@@ -124,7 +169,9 @@ Streitigkeiten gemäss § 5 Abs. 1 Bst. a und b sind auf Antrag einer Partei
 durch die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts zu beurteilen. Der Antrag ist spätestens mit der ersten Rechtsschrift einzureichen.
 3
 Die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts ist zuständig
-gemäss Art. 356 Abs. 1 ZPO4).
+gemäss Art. 356 Abs. 1 ZPO11).
+4
+Die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts kann ihre Entscheide im Zirkulationsverfahren treffen. *
 
 3 Prozessleitung
 § 7
@@ -133,76 +180,27 @@ Prozessleitung
 Das Präsidium des mit einem Fall befassten Gerichts ist zuständig für die
 Prozessleitung.
 2
-Die Friedensrichterinnen und Friedensrichter sind in ihrem Zuständigkeitsbereich für die Prozessleitung zuständig.
+Die Schlichtungsbehörden sind in ihrem Zuständigkeitsbereich für die Prozessleitung zuständig. *
 3
 Im Rahmen der Prozessleitung ist auf die Möglichkeit der Mediation hinzuweisen.
 4
 Das Präsidium des mit einem Fall befassten Gerichts ist zuständig für die
-Abschreibung eines Verfahrens bei Beendigung ohne Entscheid sowie für
-Nicht-Eintretens-Entscheide bei offensichtlichem Fehlen einer Prozessvoraussetzung.
+Abschreibung eines Verfahrens bei Beendigung ohne Sachentscheid sowie für
+Nichteintretensentscheide bei offensichtlichem Fehlen einer Prozessvoraussetzung. *
+§ 7a *
+Parteivertretung
+1
+Die Parteivertretung richtet sich nach § 4 Abs. 1 Anwaltsgesetz12).
 
-4) SR 272
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0256
-
-4
-
-221
-
-4 Vollstreckung
+4 Vollzug von vollstreckbaren Entscheiden und öffentlichen Urkunden *
 § 8
-Vollstreckung von Entscheiden und öffentlichen Urkunden
-1
-Die Sicherheitsdirektion ist zuständig für die Vollstreckung von Entscheiden
-und öffentlichen Urkunden.
 
-5 Änderung und Aufhebung bisherigen Rechts
-§ 9
-Änderung bisherigen Rechts
+Vollzug von vollstreckbaren Entscheiden und öffentlichen Urkunden *
 1
-Es werden geändert:
-1.
-Einführungsgesetz zum Gleichstellungsgesetz: Das Einführungsgesetz
-vom 27. November 19975) zum Gleichstellungsgesetz (EG GIG) wird wie
-folgt geändert: ...6)
-2.
-Gesetz über die Organisation der Gerichte: Das Gesetz vom 22. Februar
-20017) über die Organisation der Gerichte (Gerichtsorganisationsgesetz,
-GOG) wird wie folgt geändert: ...8)
-3.
-Gerichtsorganisationsdekret: Das Dekret vom 22. Februar 2001 9) zum
-Gesetz über die Organisation der Gerichte (Gerichtsorganisationsdekret,
-GOD) wird wie folgt geändert: ...10)
-4.
-Gesetz über die Einführung des Zivilgesetzbuches (EG ZGB): Das Gesetz vom 16. November 200611) über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...12)
-5.
-Gesetz über die Einführung des Obligationenrechts: Das Gesetz vom 17.
-Oktober 200213) über die Einführung des Obligationenrechts (EG OR) wird
-wie folgt geändert: ...14)
-6.
-Notariatsgesetz: Das Notariatsgesetz vom 28. September 1997 15) wird
-wie folgt geändert: ...16)
-7.
-Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete
-und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995 17)
-über die Behörden und das Verfahren bei Streitigkeiten aus Miete und
-Pacht von unbeweglichen Sachen wird wie folgt geändert: ...18)
-5) GS 33.91, SGS 108
-6) GS 37.259
-7) GS 34.161, SGS 170
-8) GS 37.259
-9) GS 34.216, SGS 170.1
-10) GS 37.261
-11) GS 36.153, SGS 211
-12) GS 37.261
-13) GS 34.809, SGS 212
-14) GS 37.261
-15) GS 33.98, SGS 217
-16) GS 37.261
-17) GS 32.210, SGS 223
-18) GS 37.262
+Die Vollzugsbehörde Zivil- und Verwaltungsrecht ist zuständig für die Vollstreckung von Entscheiden und öffentlichen Urkunden. *
+
+11) SR 272
+12) SGS 178
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -212,53 +210,58 @@ GS 37.0256
 
 221
 
-8.
-
-Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und
-Konkurs: Das Einführungsgesetz vom 19. September 1996 19) zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt
-geändert: ...20)
-Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 199321)
-über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ...22)
-Gesetz über die Enteignung: Das Gesetz vom 19. Juni 1950 23) über die
-Enteignung wird wie folgt geändert: ...24)
-Verordnung betreffend die kantonale Zuständigkeitsordnung zum Eidg.
-Luftfahrtsgesetz: Die Verordnung (des Landrates) vom 17. November
-195225) betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtsgesetz wird wie folgt geändert: ...26)
-Landratsbeschluss betreffend das Verfahren bei Gewährleistung im Viehhandel: Der Landratsbeschluss vom 18. Dezember 191127) betreffend das
-Verfahren bei Gewährleistung im Viehhandel wird wie folgt geändert: ...28)
-Vollziehungsverordnung zu den Bundesgesetzen betreffend die Arbeit in
-den Fabriken vom 18. Juni 1914 und 27. Juni 1919: Die Vollziehungsverordnung vom 19. Januar 192029) zu den Bundesgesetzen betreffend die
-Arbeit in den Fabriken vom 18. Juni 1914 und 27. Juni 1919 wird wie folgt
-geändert: ...30)
-
-9.
-10.
-11.
-
-12.
-13.
-
-§ 10
-Aufhebung bisherigen Rechts
+5 Änderung und Aufhebung bisherigen Rechts
+§ 9
+Änderung bisherigen Rechts
 1
-Das Gesetz vom 21. September 196131) betreffend die Zivilprozessordnung
-(ZPO) wird unter Vorbehalt der Übergangsbestimmung von Art. 404 Abs. 1
-ZPO32) aufgehoben.
+Es werden geändert:
+1.
+Einführungsgesetz zum Gleichstellungsgesetz: Das Einführungsgesetz
+vom 27. November 199713) zum Gleichstellungsgesetz (EG GIG) wird wie
+folgt geändert: ...14)
+2.
+Gesetz über die Organisation der Gerichte: Das Gesetz vom 22. Februar
+200115) über die Organisation der Gerichte (Gerichtsorganisationsgesetz,
+GOG) wird wie folgt geändert: ...16)
+3.
+Gerichtsorganisationsdekret: Das Dekret vom 22. Februar 2001 17) zum
+Gesetz über die Organisation der Gerichte (Gerichtsorganisationsdekret,
+GOD) wird wie folgt geändert: ...18)
+4.
+Gesetz über die Einführung des Zivilgesetzbuches (EG ZGB): Das Gesetz vom 16. November 200619) über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...20)
+5.
+Gesetz über die Einführung des Obligationenrechts: Das Gesetz vom 17.
+Oktober 200221) über die Einführung des Obligationenrechts (EG OR) wird
+wie folgt geändert: ...22)
+6.
+Notariatsgesetz: Das Notariatsgesetz vom 28. September 1997 23) wird
+wie folgt geändert: ...24)
+7.
+Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete
+und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995 25)
+über die Behörden und das Verfahren bei Streitigkeiten aus Miete und
+Pacht von unbeweglichen Sachen wird wie folgt geändert: ...26)
+8.
+Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und
+Konkurs: Das Einführungsgesetz vom 19. September 1996 27) zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt
+geändert: ...28)
 
-19) GS 32.753, SGS 233
-20) GS 37.263
-21) GS 31.847, SGS 271
-22) GS 37.263
-23) GS 20.169, SGS 410
-24) GS 37.264
-25) GS 20.520, SGS 486.1
-26) GS 37.264
-27) GS 16.172, SGS 562.1
-28) GS 37.264
-29) GS 16.780, SGS 221.1
-30) GS 37.265
-31) GS 22.34, SGS 221
-32) SR 272
+13) GS 33.91, SGS 108
+14) GS 37.259
+15) GS 34.161, SGS 170
+16) GS 37.259
+17) GS 34.216, SGS 170.1
+18) GS 37.261
+19) GS 36.153, SGS 211
+20) GS 37.261
+21) GS 34.809, SGS 212
+22) GS 37.261
+23) GS 33.98, SGS 217
+24) GS 37.261
+25) GS 32.210, SGS 223
+26) GS 37.262
+27) GS 32.753, SGS 233
+28) GS 37.263
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -268,15 +271,56 @@ GS 37.0256
 
 221
 
+9.
+
+Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 199329)
+über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ...30)
+Gesetz über die Enteignung: Das Gesetz vom 19. Juni 1950 31) über die
+Enteignung wird wie folgt geändert: ...32)
+Verordnung betreffend die kantonale Zuständigkeitsordnung zum Eidg.
+Luftfahrtsgesetz: Die Verordnung (des Landrates) vom 17. November
+195233) betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtsgesetz wird wie folgt geändert: ...34)
+Landratsbeschluss betreffend das Verfahren bei Gewährleistung im Viehhandel: Der Landratsbeschluss vom 18. Dezember 191135) betreffend das
+Verfahren bei Gewährleistung im Viehhandel wird wie folgt geändert: ...36)
+Vollziehungsverordnung zu den Bundesgesetzen betreffend die Arbeit in
+den Fabriken vom 18. Juni 1914 und 27. Juni 1919: Die Vollziehungsverordnung vom 19. Januar 192037) zu den Bundesgesetzen betreffend die
+Arbeit in den Fabriken vom 18. Juni 1914 und 27. Juni 1919 wird wie folgt
+geändert: ...38)
+
+10.
+11.
+
+12.
+13.
+
+§ 10
+Aufhebung bisherigen Rechts
+1
+Das Gesetz vom 21. September 196139) betreffend die Zivilprozessordnung
+(ZPO) wird unter Vorbehalt der Übergangsbestimmung von Art. 404 Abs. 1
+ZPO40) aufgehoben.
+
 6 Schlussbestimmung
 § 11
 Inkrafttreten
 1
 Dieses Gesetz tritt auf den Zeitpunkt des Inkrafttretens der Schweizerischen
-Zivilprozessordnung33) in Kraft.34)
+Zivilprozessordnung41) in Kraft.42)
 
-33) SR 272
-34) In Kraft seit 1. Januar 2011.
+29) GS 31.847, SGS 271
+30) GS 37.263
+31) GS 20.169, SGS 410
+32) GS 37.264
+33) GS 20.520, SGS 486.1
+34) GS 37.264
+35) GS 16.172, SGS 562.1
+36) GS 37.264
+37) GS 16.780, SGS 221.1
+38) GS 37.265
+39) GS 22.34, SGS 221
+40) SR 272
+41) SR 272
+42) In Kraft seit 1. Januar 2011.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -447,6 +491,236 @@ Name und Inhalt geändert
 
 GS 2018.069
 
+27.03.2025
+
+01.08.2025
+
+Titel 2.1
+
+geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§2
+
+Titel geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 2 Abs. 1, Bst. c.
+
+aufgehoben
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 2 Abs. 1, Bst. d.
+
+geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 2 Abs. 1, Bst. d., 1.
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 2 Abs. 1, Bst. d., 2.
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 2 Abs. 1, Bst. d., 3.
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 2 Abs. 1, Bst. e.
+
+geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§3
+
+Titel geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 3 Abs. 1, Bst. a.
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 3 Abs. 1, Bst. b.
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 3 Abs. 1, Bst. c.
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 3 Abs. 2, Bst. a.
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 3 Abs. 2, Bst. b.
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 3 Abs. 2, Bst. c.
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§4
+
+Titel geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 4 Abs. 3
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 5 Abs. 1, Bst. b.
+
+geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 5 Abs. 1, Bst. c.
+
+geändert
+
+GS 2025.033
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0256
@@ -454,6 +728,123 @@ GS 37.0256
 221
 
 8
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+27.03.2025
+
+01.08.2025
+
+§ 5 Abs. 1, Bst. d.
+
+geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 5 Abs. 1, Bst. e.
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 6 Abs. 1, Bst. cbis.
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 6 Abs. 4
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 7 Abs. 2
+
+geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 7 Abs. 4
+
+geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 7a
+
+eingefügt
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+Titel 4
+
+geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§8
+
+Titel geändert
+
+GS 2025.033
+
+27.03.2025
+
+01.08.2025
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2025.033
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0256
+
+221
+
+9
 
 Änderungstabelle - Nach Paragraf
 Element
@@ -476,7 +867,87 @@ Erstfassung
 
 GS 37.0256
 
+Titel 2.1
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
+
+§2
+
+27.03.2025
+
+01.08.2025
+
+Titel geändert
+
+GS 2025.033
+
 § 2 Abs. 1, Bst. c.
+
+22.03.2012
+
+01.04.2014
+
+geändert
+
+wg. GS 38.37
+
+§ 2 Abs. 1, Bst. c.
+
+27.03.2025
+
+01.08.2025
+
+aufgehoben
+
+GS 2025.033
+
+§ 2 Abs. 1, Bst. d.
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
+
+§ 2 Abs. 1, Bst. d., 1.
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
+§ 2 Abs. 1, Bst. d., 2.
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
+§ 2 Abs. 1, Bst. d., 3.
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
+§ 2 Abs. 1, Bst. e.
 
 22.03.2012
 
@@ -488,13 +959,13 @@ wg. GS 38.37
 
 § 2 Abs. 1, Bst. e.
 
-22.03.2012
+27.03.2025
 
-01.04.2014
+01.08.2025
 
 geändert
 
-wg. GS 38.37
+GS 2025.033
 
 Titel 2.2
 
@@ -516,6 +987,106 @@ totalrevidiert
 
 wg. GS 38.37
 
+§3
+
+27.03.2025
+
+01.08.2025
+
+Titel geändert
+
+GS 2025.033
+
+§ 3 Abs. 1
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
+
+§ 3 Abs. 1, Bst. a.
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
+§ 3 Abs. 1, Bst. b.
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
+§ 3 Abs. 1, Bst. c.
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
+§ 3 Abs. 2
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
+
+§ 3 Abs. 2, Bst. a.
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
+§ 3 Abs. 2, Bst. b.
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
+§ 3 Abs. 2, Bst. c.
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
+§ 3 Abs. 3
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
+
 §4
 
 22.03.2012
@@ -526,6 +1097,16 @@ Titel geändert
 
 wg. GS 38.37
 
+§4
+
+27.03.2025
+
+01.08.2025
+
+Titel geändert
+
+GS 2025.033
+
 § 4 Abs. 1
 
 22.03.2012
@@ -535,6 +1116,26 @@ wg. GS 38.37
 geändert
 
 wg. GS 38.37
+
+§ 4 Abs. 1
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
+
+§ 4 Abs. 3
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
 
 § 5 Abs. 1, Bst. a.
 
@@ -566,6 +1167,46 @@ geändert
 
 GS 2018.069
 
+§ 5 Abs. 1, Bst. b.
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
+
+§ 5 Abs. 1, Bst. c.
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
+
+§ 5 Abs. 1, Bst. d.
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
+
+§ 5 Abs. 1, Bst. e.
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
 § 6 Abs. 1, Bst. c.
 
 22.03.2012
@@ -576,6 +1217,16 @@ geändert
 
 wg. GS 38.37
 
+§ 6 Abs. 1, Bst. cbis.
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
 § 6 Abs. 1, Bst. d.
 
 22.03.2012
@@ -585,6 +1236,23 @@ wg. GS 38.37
 geändert
 
 wg. GS 38.37
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0256
+
+221
+
+10
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 6 Abs. 1, Bst. e.
 
@@ -605,6 +1273,76 @@ wg. GS 38.37
 aufgehoben
 
 GS 2018.069
+
+§ 6 Abs. 4
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
+§ 7 Abs. 2
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
+
+§ 7 Abs. 4
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
+
+§ 7a
+
+27.03.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.033
+
+Titel 4
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
+
+§8
+
+27.03.2025
+
+01.08.2025
+
+Titel geändert
+
+GS 2025.033
+
+§ 8 Abs. 1
+
+27.03.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.033
 
 Anhang 1
 
