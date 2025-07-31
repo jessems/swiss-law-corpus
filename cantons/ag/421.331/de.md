@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/250127/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254713/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Förderung von Kindern und Jugendlichen mit
 besonderen schulischen Bedürfnissen * (V Förderung bei
 besonderen schulischen Bedürfnissen)
-Vom 28. Juni 2000 (Stand 1. Januar 2022)
+Vom 28. Juni 2000 (Stand 1. August 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 15 Abs. 6, 15a Abs. 3 und 91 Abs. 1 des Schulgesetzes vom
@@ -270,8 +270,9 @@ im Rahmen einer disziplinarischen Massnahme vorübergehend von der Schule ausges
 6bis Spezialklassen *
 § 34a * Zweck
 1
-Schülerinnen und Schüler mit disziplinarischen oder sozialen Auffälligkeiten erhalten in Spezialklassen die Möglichkeit, ihre schulische Situation zu verbessern, damit
-sie nach rund 20 Wochen wieder in ihre Herkunftsschule oder eine andere Regelklasse zurückkehren und ihre Grundausbildung abschliessen können.
+Schülerinnen und Schüler, deren Integration in die Regelschule einen ordnungsgemässen Schulbetrieb überdurchschnittlich stark belastet, erhalten in Spezialklassen
+vorübergehend eine auf ihre Bedürfnisse angepasste und abgestimmte Schulung, damit sie nach rund 20 Wochen bis maximal einem Schuljahr wieder in ihre Her kunftsschule oder eine andere Regelklasse zurückkehren oder einer Sonderschule
+zugewiesen werden können. *
 
 6
 
@@ -287,32 +288,36 @@ geplanten therapeutischen oder medizinischen Behandlungen, mit den erzielten Wir
 b)
 Bericht des Schulpsychologischen Dienstes zu den Auffälligkeiten, zu den
 möglichen Ursachen und zum Veränderungspotential;
-c)
-schriftliche Erklärung der Eltern zur Kooperationsbereitschaft und Übernahme
-eines Elternbeitrags für die Verpflegung ihres Kindes im Rahmen der Tagesschule.
+c) * schriftliche Erklärung der Eltern zur Kooperationsbereitschaft sowie Übernahme eines Elternbeitrags für die Verpflegung ihres Kindes, falls die Beschulung im Rahmen einer Tagesschule erfolgt.
 2
 Er hat vorgängig beim Departement Bildung, Kultur und Sport die Zustimmung
 zur beabsichtigten Zuweisung einzuholen. *
 § 34c * Organisation
 1
-Spezialklassen werden regional als Tagesschulen geführt, die bei der Gestaltung
-der Tagesstruktur auf die Mitarbeit und Mitverantwortung der Schülerinnen und
-Schüler aufbaut.
+Spezialklassen werden regional geführt. Sie können als Tagesschulen organisiert
+werden. *
+1bis
+Tagesschulen können bei der Gestaltung der Tagesstruktur auf die Mitarbeit und
+Mitverantwortung der Schülerinnen und Schüler aufbauen. *
 2
-Zeugnis und Promotionsentscheide bleiben in der Zuständigkeit der betreffenden Lehrpersonen und Instanzen der Herkunftsschule. Basis bildet der Lernbericht
-der Lehrpersonen der Spezialklasse.
+Zeugnis und Promotionsentscheide bleiben in der Zuständigkeit der betreffenden Lehrpersonen und Instanzen der Herkunftsschule. Basis der Beurteilung bildet
+der Lernbericht der Lehrpersonen der Spezialklasse. *
 § 34d * Unterricht
 1
-Der Unterricht umfasst die Kernfächer gemäss Lehrplan des jeweiligen Schuljahrs
-der Schülerin oder des Schülers. Erweiterungsfächer werden soweit möglich
-angeboten.
+Der Unterricht umfasst die Kernfächer gemäss Lehrplan der jeweiligen Regelklasse
+der einzelnen Schülerinnen und Schüler. Erweiterungsfächer werden soweit möglich
+angeboten. *
+1bis
+Bei Schülerinnen und Schülern mit ausgewiesenem Sonderschulungsbedarf stehen die individuelle Förderung und die dem Sonderschulungsbedarf entsprechende
+schulische Begleitung im Zentrum. *
 2
 Für Jugendliche ab vollendetem 14. Altersjahr dürfen Kooperationslösungen mit
 dem lokalen Gewerbe vereinbart werden.
 § 34e * Wiedereingliederung
 1
-Die Wiedereingliederung in die Herkunftsschule erfolgt nach rund 20 Wochen auf
-der Grundlage eines Austrittsgesprächs.
+Die Wiedereingliederung in die Herkunftsschule oder in eine andere Regelklasse
+beziehungsweise die Zuweisung in eine Sonderschule erfolgt in der Regel nach rund
+20 Wochen bis maximal einem Schuljahr auf der Grundlage einer Standortbestimmung. *
 
 7
 
@@ -719,6 +724,14 @@ Beschluss
 07.04.2021
 07.04.2021
 07.04.2021
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
 
 10
 
@@ -778,6 +791,14 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
 
 Element
 § 13 Abs. 1bis
@@ -835,6 +856,14 @@ Titel 4.
 § 20 Abs. 2
 § 34b Abs. 1
 § 34b Abs. 2
+§ 34a Abs. 1
+§ 34b Abs. 1, lit. c)
+§ 34c Abs. 1
+§ 34c Abs. 1bis
+§ 34c Abs. 2
+§ 34d Abs. 1
+§ 34d Abs. 1bis
+§ 34e Abs. 1
 
 Änderung
 eingefügt
@@ -891,6 +920,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 geändert
 
 AGS Fundstelle
@@ -949,6 +986,14 @@ AGS Fundstelle
 2021/12-18
 2021/12-18
 2021/12-18
+2025/04-20
+2025/04-20
+2025/04-20
+2025/04-20
+2025/04-20
+2025/04-20
+2025/04-20
+2025/04-20
 
 421.331
 
@@ -1320,13 +1365,21 @@ Titel 6.4.
 § 34
 Titel 6bis
 § 34a
+§ 34a Abs. 1
 § 34b
 § 34b Abs. 1
+§ 34b Abs. 1, lit. c)
 § 34b Abs. 2
 § 34b Abs. 2
 § 34c
+§ 34c Abs. 1
+§ 34c Abs. 1bis
+§ 34c Abs. 2
 § 34d
+§ 34d Abs. 1
+§ 34d Abs. 1bis
 § 34e
+§ 34e Abs. 1
 
 12
 
@@ -1379,13 +1432,21 @@ Beschluss
 19.08.2009
 20.11.2013
 20.11.2013
+18.06.2025
 20.11.2013
 07.04.2021
+18.06.2025
 26.10.2016
 07.04.2021
 20.11.2013
+18.06.2025
+18.06.2025
+18.06.2025
 20.11.2013
+18.06.2025
+18.06.2025
 20.11.2013
+18.06.2025
 
 Inkrafttreten
 01.01.2007
@@ -1436,13 +1497,21 @@ Inkrafttreten
 01.08.2010
 01.08.2014
 01.08.2014
+01.08.2025
 01.08.2014
 01.01.2022
+01.08.2025
 01.01.2017
 01.01.2022
 01.08.2014
+01.08.2025
+01.08.2025
+01.08.2025
 01.08.2014
+01.08.2025
+01.08.2025
 01.08.2014
+01.08.2025
 
 Änderung
 eingefügt
@@ -1493,13 +1562,21 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
-eingefügt
+geändert
 
 AGS Fundstelle
 2006 S. 137
@@ -1550,10 +1627,18 @@ AGS Fundstelle
 2010 S. 54
 2014/3-07
 2014/3-07
+2025/04-20
 2014/3-07
 2021/12-18
+2025/04-20
 2016/7-31
 2021/12-18
 2014/3-07
+2025/04-20
+2025/04-20
+2025/04-20
 2014/3-07
+2025/04-20
+2025/04-20
 2014/3-07
+2025/04-20
