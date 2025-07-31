@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2025-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8131/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8216/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat
 
-du 09.07.2002 (version entrée en vigueur le 01.02.2025)
+du 09.07.2002 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -42,7 +42,7 @@ Arrête:
 <sup>2</sup> Lui sont rattachées administrativement les unités suivantes:
 
 - a) l'Université (Uni);
-- b) la Haute Ecole pédagogique (HEP);
+- b) …
 - c) …
 - d) …
 - e) l'Office cantonal du matériel scolaire (OCMS).
@@ -207,7 +207,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/7237)
+- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/7639)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -315,6 +315,7 @@ Arrête:
 | 07.01.2025 | Art. 4 al. 1, g) | modifié | 01.02.2025 | 2025_003 |
 | 07.01.2025 | Art. 9 al. 1, h) | introduit | 01.02.2025 | 2025_003 |
 | 07.01.2025 | Annexe 1 | contenu modifié | 01.02.2025 | 2025_003 |
+| 17.06.2025 | Art. 1 al. 2, b) | abrogé | 01.08.2025 | 2025_038 |
 
 # Tableau des modifications – Par article
 
@@ -330,6 +331,7 @@ Arrête:
 | Art. 1 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 1 al. 1, a) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 1 al. 1, i) | abrogé | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 1 al. 2, b) | abrogé | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. 2 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
 | Art. 2 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 2 | modifié | 21.12.2004 | 01.01.2005 | 2004_166 |
