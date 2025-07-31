@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "413.05.1"
 title: "RÈGLEMENT de l'École de culture générale"
 lang: "fr"
-version: "2023-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d131435f-9b7e-4553-a582-ebbd583f91a6/html"
+version: "2025-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/413.05.1?id=e79faf12-a2f0-4ff0-ac3d-93b768e4d711"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34006"
 format: "portal-html"
 ---
@@ -234,7 +234,11 @@ arrête
 
 <sup>1</sup> Les titulaires d'un certificat d'École de culture générale sont autorisés à poursuivre la formation menant au certificat de maturité spécialisée.
 
-<sup>2</sup> Les titulaires d'un certificat d'École de culture générale d'un domaine professionnel qui ne correspond pas au certificat de maturité spécialisée visé sont toutefois astreints à acquérir toute compétence faisant défaut parmi celles qui sont exigées pour le nouveau domaine professionnel. L'acquisition de ces compétences doit être certifiée avant l'admission en maturité spécialisée.
+<sup>2</sup> Les titulaires d'un certificat d'École de culture générale d'un domaine professionnel qui ne correspond pas au certificat de maturité spécialisée visé sont toutefois astreints à acquérir toute compétence faisant défaut parmi celles qui sont exigées pour le nouveau domaine professionnel.
+
+<sup>2bis</sup> L'acquisition des compétences s'effectue dans le cadre d'une année additionnelle de formation, dispensée au sein du Gymnase pour Adultes, par l'intégration à la troisième année d'École de culture générale dans le nouveau domaine professionnel choisi.
+
+<sup>2ter</sup> L'acquisition de ces compétences doit être certifiée avant l'admission en maturité spécialisée.
 
 <sup>3</sup> Le Département en fixe les modalités d'organisation et de certification.
 
@@ -268,7 +272,19 @@ arrête
 - a. remplir les conditions, relatives aux prestations complémentaires dans le domaine professionnel choisi ;
 - b. obtenir au moins la note de 4 à l'évaluation du travail de maturité spécialisée.
 
-<sup>2</sup> La Conférence des maîtres apprécie les cas limites et les circonstances particulières. Le directeur modifie la ou les notes en conséquence dans le cadre fixé par le Département.
+<sup>2</sup> La Conférence des maîtres du gymnase apprécie les cas limites et les circonstances particulières uniquement lorsque la note attribuée au travail de maturité spécialisée est inférieure à 4. Dans ce cas, seule la note obtenue au travail de maturité spécialisée peut être modifiée par le directeur dans le cadre fixé par le Département.
+
+###### Art. 25a Rattrapage[^9]
+
+<sup>1</sup> Le Département fixe les possibilités et les modalités de rattrapage lorsque les conditions relatives aux prestations complémentaires dans le domaine professionnel choisi ne sont pas remplies.
+
+###### Art. 25b Redoublement[^10]
+
+<sup>1</sup> En cas d'échec à la formation menant au certificat de maturité spécialisée, l'élève est autorisé à redoubler une seule fois.
+
+<sup>2</sup> Le Département fixe les modalités du redoublement lorsque l'échec est dû aux prestations complémentaires.
+
+<sup>3</sup> Lorsque l'échec est dû à la note du travail de maturité spécialisée, l'élève en élabore un nouveau.
 
 # Chapitre IV Dispositions transitoires et finales
 
@@ -294,5 +310,7 @@ arrête
 [^4]: Voir l'organigramme de l'Etat de Vaud
 [^5]: Règlement du 06.07.2022 de l'École de maturité (BLV 412.12.1)
 [^6]: Historique: Modif. 1 du 28.06.2023 (Modification Al. 1; entrée en vigueur au 01.08.2023)
-[^7]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 2; entrée en vigueur au 01.08.2025; Introduction Al. 2bis,2ter; entrée en vigueur au 01.08.2025; Introduction Art. 25a; entrée en vigueur au 01.08.2025; Introduction Art. 25b; entrée en vigueur au 01.08.2025)
-[^8]: Historique: Modif. 2 du 05.11.2025 (Introduction Art. 22, Al. 2bis,2ter; entrée en vigueur au 01.08.2025; Modification Al. 2; entrée en vigueur au 01.08.2025; Introduction Art. 25a; entrée en vigueur au 01.08.2025; Introduction Art. 25b; entrée en vigueur au 01.08.2025)
+[^7]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 2; entrée en vigueur au 01.08.2025; Introduction Al. 2bis,2ter; entrée en vigueur au 01.08.2025)
+[^8]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 2; entrée en vigueur au 01.08.2025)
+[^9]: Historique: Modif. 2 du 05.11.2025 (Introduction tArt; entrée en vigueur au 01.08.2025; Introduction Al. 1; entrée en vigueur au 01.08.2025; Introduction Art. 25a; entrée en vigueur au 01.08.2025)
+[^10]: Historique: Modif. 2 du 05.11.2025 (Introduction tArt; entrée en vigueur au 01.08.2025; Introduction Al. 1-3; entrée en vigueur au 01.08.2025; Introduction Art. 25b; entrée en vigueur au 01.08.2025)
