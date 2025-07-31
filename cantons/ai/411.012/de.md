@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/243997/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Landesschulkommissionsbeschluss zum
 Schulgesetz *
 (LSKB SchG)
-vom 18. Mai 2005 (Stand 1. Januar 2024)
+vom 18. Mai 2005 (Stand 1. August 2025)
 Die Landesschulkommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 69 des Schulgesetzes vom 25. April 2004 (SchG) sowie
 Art. 6 Abs. 2 und 3 des Finanzausgleichsgesetzes vom 28. April 2002
@@ -2582,8 +2582,103 @@ Art. A1-6 * …
 Art. A1-7 * …
 
 A2. … *
+A3. Anhang 3: Neuausrichtung Zyklus 1 *
+Art. A3-1 * Geltungsbereich und anwendbares Recht
+1
+
+Die Bestimmungen dieses Anhangs gelten für:
+
+a)
+b)
+
+die Schulgemeinden des inneren Landesteils;
+den Kindergarten sowie die erste und zweite Primarklasse.
+
+Soweit dieser Anhang keine Regelung enthält, werden für den Schulversuch die Bestimmungen des Schulgesetzes vom 25. April 2004 (SchG) samt
+Ausführungserlassen angewendet.
+2
 
 45
+
+411.012
+
+Kanton Appenzell Innerrhoden
+
+A3-I Schulorganisation *
+Art. A3-2 * Wahl Schulmodell
+Die Schulgemeinden führen den Kindergarten sowie die erste und zweite
+Primarklasse im Rahmen des Schulversuchs ab dem Schuljahr 2026/27
+wahlweise:
+1
+
+a)
+b)
+
+als Basisstufe;
+als Modell Kindergarten 3+.
+
+Unabhängig vom gewählten Schulmodell setzen die Schulgemeinden ab
+dem Schuljahr 2025/2026 Fachpersonen für Schulische Heilpädagogik ein.
+Art. 22d dieses Beschlusses gilt sinngemäss.
+2
+
+Art. A3-3 * Integrative Schulmodelle im Zyklus 1
+Auf der Basisstufe werden Schüler vom Kindergarten bis zur zweiten Primarstufe gemeinsam unterrichtet. Die Basisstufe dauert je nach Entwicklungs- und Lernstand des Schülers zwischen drei und fünf Jahren.
+1
+
+Für den Besuch der Basisstufe werden unabhängig von der tatsächlichen
+Dauer drei Jahre an die Schulpflicht nach Art. 19 Abs. 1 SchG angerechnet,
+wobei ein Jahr für den Kindergarten und zwei Jahre für die Primarschule gezählt werden.
+2
+
+Im Modell Kindergarten 3+ wird das dritte Kindergartenjahr nach Art. 19
+Abs. 3 SchG nicht an die Schulpflicht angerechnet.
+3
+
+Art. A3-4 * Gruppen- und Klassengrösse
+Die Grösse einer Basisstufenklasse umfasst mindestens 16 bis höchstens
+25 Schüler.
+1
+
+Die Gruppengrösse des dritten Kindergartenjahrs umfasst höchstens acht
+Kinder.
+2
+
+3
+
+46
+
+Über Ausnahmen entscheidet die Landesschulkommission.
+
+Kanton Appenzell Innerrhoden
+
+411.012
+
+A3.II Finanzen *
+Art. A3-5 * Kostenausweis
+Die Personalkosten der Schulischen Heilpädagogik, die der Schulgemeinde aus der Führung der Basisstufe oder des Modells Kindergarten 3+ entstehen, sind getrennt auszuweisen.
+1
+
+Art. A3-6 * Kantonaler Grundbeitrag
+Der Kanton entrichtet für den Schulversuch einen Beitrag von 30% an die
+Personalkosten (Löhne und Sozialleistungen) der Schulischen Heilpädagogik.
+1
+
+Art. A3-7 * Berichterstattung und Nachfolgeregelung
+Das Departement sorgt für eine angemessene Auswertung des Schulversuchs und erstattet der Landesschulkommission spätestens innert sieben
+Jah-ren seit Inkrafttreten dieses Anhangs Bericht zu den Ergebnissen.
+1
+
+Auf Antrag der Landesschulkommission bereitet das Departement gestützt
+auf die Berichterstattung die erforderlichen Anpassungen der Schulgesetzgebung vor.
+2
+
+Art. A3-8 * Befristung
+1
+
+Der Anhang wird längstens bis 31. Juli 2033 angewendet.
+
+47
 
 411.012
 
@@ -2910,7 +3005,7 @@ geändert
 
 -
 
-46
+48
 
 411.012
 
@@ -3265,7 +3360,7 @@ eingefügt
 
 -
 
-47
+49
 
 411.012
 
@@ -3621,7 +3716,7 @@ geändert
 
 -
 
-48
+50
 
 411.012
 
@@ -3976,7 +4071,7 @@ geändert
 
 -
 
-49
+51
 
 411.012
 
@@ -4332,7 +4427,7 @@ aufgehoben
 
 -
 
-50
+52
 
 411.012
 
@@ -4687,7 +4782,7 @@ aufgehoben
 
 --
 
-51
+53
 
 411.012
 
@@ -5043,7 +5138,7 @@ geändert
 
 ---
 
-52
+54
 
 411.012
 
@@ -5398,7 +5493,7 @@ geändert
 
 ---
 
-53
+55
 
 411.012
 
@@ -5754,7 +5849,7 @@ eingefügt
 
 ---
 
-54
+56
 
 411.012
 
@@ -6109,7 +6204,7 @@ aufgehoben
 
 ---
 
-55
+57
 
 411.012
 
@@ -6465,7 +6560,7 @@ geändert
 
 ---
 
-56
+58
 
 411.012
 
@@ -6820,7 +6915,7 @@ geändert
 
 ---
 
-57
+59
 
 411.012
 
@@ -7176,7 +7271,7 @@ geändert
 
 ---
 
-58
+60
 
 411.012
 
@@ -7531,7 +7626,7 @@ geändert
 
 ---
 
-59
+61
 
 411.012
 
@@ -7879,7 +7974,7 @@ geändert
 
 2021-53
 
-60
+62
 
 411.012
 
@@ -7924,7 +8019,117 @@ geändert
 
 2024-2
 
-61
+06.02.2025
+
+01.08.2025
+
+Titel A3.
+
+eingefügt
+
+2025-26
+
+06.02.2025
+
+01.08.2025
+
+Art. A3-1
+
+eingefügt
+
+2025-26
+
+06.02.2025
+
+01.08.2025
+
+Titel A3-I
+
+eingefügt
+
+2025-26
+
+06.02.2025
+
+01.08.2025
+
+Art. A3-2
+
+eingefügt
+
+2025-26
+
+06.02.2025
+
+01.08.2025
+
+Art. A3-3
+
+eingefügt
+
+2025-26
+
+06.02.2025
+
+01.08.2025
+
+Art. A3-4
+
+eingefügt
+
+2025-26
+
+06.02.2025
+
+01.08.2025
+
+Titel A3.II
+
+eingefügt
+
+2025-26
+
+06.02.2025
+
+01.08.2025
+
+Art. A3-5
+
+eingefügt
+
+2025-26
+
+06.02.2025
+
+01.08.2025
+
+Art. A3-6
+
+eingefügt
+
+2025-26
+
+06.02.2025
+
+01.08.2025
+
+Art. A3-7
+
+eingefügt
+
+2025-26
+
+06.02.2025
+
+01.08.2025
+
+Art. A3-8
+
+eingefügt
+
+2025-26
+
+63
 
 411.012
 
@@ -8251,7 +8456,7 @@ geändert
 
 ---
 
-62
+64
 
 411.012
 
@@ -8606,7 +8811,7 @@ geändert
 
 ---
 
-63
+65
 
 411.012
 
@@ -8962,7 +9167,7 @@ Titel geändert
 
 ---
 
-64
+66
 
 411.012
 
@@ -9317,7 +9522,7 @@ geändert
 
 ---
 
-65
+67
 
 411.012
 
@@ -9673,7 +9878,7 @@ aufgehoben
 
 ---
 
-66
+68
 
 411.012
 
@@ -10028,7 +10233,7 @@ geändert
 
 ---
 
-67
+69
 
 411.012
 
@@ -10384,7 +10589,7 @@ geändert
 
 ---
 
-68
+70
 
 411.012
 
@@ -10739,7 +10944,7 @@ aufgehoben
 
 ---
 
-69
+71
 
 411.012
 
@@ -11095,7 +11300,7 @@ geändert
 
 ---
 
-70
+72
 
 411.012
 
@@ -11450,7 +11655,7 @@ Titel geändert
 
 ---
 
-71
+73
 
 411.012
 
@@ -11806,7 +12011,7 @@ geändert
 
 ---
 
-72
+74
 
 411.012
 
@@ -12161,7 +12366,7 @@ geändert
 
 -
 
-73
+75
 
 411.012
 
@@ -12517,7 +12722,7 @@ geändert
 
 -
 
-74
+76
 
 411.012
 
@@ -12872,7 +13077,7 @@ eingefügt
 
 -
 
-75
+77
 
 411.012
 
@@ -13220,7 +13425,7 @@ aufgehoben
 
 ---
 
-76
+78
 
 411.012
 
@@ -13265,4 +13470,114 @@ aufgehoben
 
 -
 
-77
+Titel A3.
+
+06.02.2025
+
+01.08.2025
+
+eingefügt
+
+2025-26
+
+Art. A3-1
+
+06.02.2025
+
+01.08.2025
+
+eingefügt
+
+2025-26
+
+Titel A3-I
+
+06.02.2025
+
+01.08.2025
+
+eingefügt
+
+2025-26
+
+Art. A3-2
+
+06.02.2025
+
+01.08.2025
+
+eingefügt
+
+2025-26
+
+Art. A3-3
+
+06.02.2025
+
+01.08.2025
+
+eingefügt
+
+2025-26
+
+Art. A3-4
+
+06.02.2025
+
+01.08.2025
+
+eingefügt
+
+2025-26
+
+Titel A3.II
+
+06.02.2025
+
+01.08.2025
+
+eingefügt
+
+2025-26
+
+Art. A3-5
+
+06.02.2025
+
+01.08.2025
+
+eingefügt
+
+2025-26
+
+Art. A3-6
+
+06.02.2025
+
+01.08.2025
+
+eingefügt
+
+2025-26
+
+Art. A3-7
+
+06.02.2025
+
+01.08.2025
+
+eingefügt
+
+2025-26
+
+Art. A3-8
+
+06.02.2025
+
+01.08.2025
+
+eingefügt
+
+2025-26
+
+79
