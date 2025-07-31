@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/252222/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Gymnasium (Maturitätsschule und
 Fachmittelschule) *
-Vom 13. Mai 2003 (Stand 1. August 2024)
+Vom 13. Mai 2003 (Stand 1. August 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 88 Bst. f des Bildungsgesetzes vom 6. Juni 20022), *
@@ -171,6 +171,16 @@ GS 34.0985
 
 643.11
 
+§ 8b *
+Altersgrenze
+1
+Schülerinnen und Schüler werden bis zum vollendeten 19. Altersjahr (Stichtag 31. Juli des Eintrittsjahrs) in eine 1. Klasse eines Gymnasiums (Maturitätsschule oder Fachmittelschule) regulär aufgenommen. Für die Aufnahme in eine
+höhere Klasse gilt das entsprechend höhere Altersjahr.
+2
+Ab dem vollendeten 19. Altersjahr entscheidet die Hauptabteilung Berufs- und
+Mittelschulen der Dienststelle BMH nach Rücksprache mit der jeweiligen
+Schulleitung über die Aufnahme. Sie orientiert sich am bisherigen Bildungsverlauf und den Bildungszielen der Gesuchstellerin bzw. des Gesuchstellers. Zieht
+die Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH eine Ablehnung des Gesuchs in Betracht, hört sie die Gesuchstellerin oder den Gesuchsteller vorgängig mündlich an.
 § 9
 Klassenbildung
 1
@@ -199,6 +209,18 @@ Die Schulleitung der aufnehmenden Schule teilt den Erziehungsberechtigten
 bzw. den volljährigen Schülerinnen und Schülern den Zuteilungsentscheid der
 Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH schriftlich und
 auf deren Begehren mittels Verfügung mit. *
+3) SGS 649.2
+4) SGS 643.12
+5) SGS 649.212
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+5
+
 § 11
 Kurse der Maturitätsschule *
 1
@@ -217,23 +239,10 @@ Ergänzungsfach- und Wahlkurse: Durchschnitt 12 (8)*.
 2
 Der Instrumentalunterricht im Maturitätsprofil «Musik» wird in der Regel im
 Einzelunterricht erteilt.
-3) SGS 649.2
-4) SGS 643.12
-5) SGS 649.212
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-5
-
+3
 Im Rahmen der Ergänzungsfach- und Wahlkurse stehen den beteiligten Klassenstufen für interdisziplinären Unterricht in der Regel zusätzlich 6 Jahresstunden zur Verfügung.
 4
 Über Ausnahmen von diesen Bestimmungen entscheidet aufgrund besonderer Umstände die Schulleitung.
-3
-
 § 12 *
 
 …
@@ -258,15 +267,7 @@ Berufsfeld anmelden.
 b. * Die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Plus-Kursen, die
 nicht im Halbklassen-Unterricht geführt werden, beträgt maximal 24
 Schülerinnen und Schüler.
-c. * Gleiche Berufsfeldfächer verschiedener Berufsfelder können nicht zusammengelegt werden. Davon abweichend können im Berufsfeldfach Informatik maximal 2 Berufsfelder gemeinsam unterrichtet werden.
-d. * Folgende Berufsfeld-Fächer und Berufsfeld-Plus-Kurse werden im Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
-1. * Werken (Berufsfeld Pädagogik, Soziale Arbeit, Gestaltung und
-Kunst);
-2. * Chemie-Praktikum (Berufsfeld Gesundheit/Naturwissenschaften,
-Pädagogik);
-3. * Physik-Praktikum (Berufsfeld Gesundheit/Naturwissenschaften, Pädagogik);
-4. * Gestalten am Computer (Berufsfeld Gestaltung und Kunst);
-5. * Ernährungslehre (Berufsfeld-Plus-Kurs);
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -274,9 +275,26 @@ GS 34.0985
 643.11
 
 6
+c. *
+d. *
 
 e. *
 
+Gleiche Berufsfeldfächer verschiedener Berufsfelder können nicht zusammengelegt werden. Davon abweichend können im Berufsfeldfach Informatik maximal 2 Berufsfelder gemeinsam unterrichtet werden.
+Folgende Berufsfeld-Fächer und Berufsfeld-Plus-Kurse werden im Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
+1. * Werken (Berufsfeld Pädagogik, Soziale Arbeit, Gestaltung und
+Kunst);
+*
+2.
+Chemie-Praktikum (Berufsfeld Gesundheit/Naturwissenschaften,
+Pädagogik);
+*
+3.
+Physik-Praktikum (Berufsfeld Gesundheit/Naturwissenschaften, Pädagogik);
+*
+4.
+Gestalten am Computer (Berufsfeld Gestaltung und Kunst);
+5. * Ernährungslehre (Berufsfeld-Plus-Kurs);
 6. * Textiles Gestalten (Berufsfeld-Plus-Kurs);
 7. * Einführung Laborarbeit (Berufsfeld-Plus-Kurs);
 8. * Informatik (alle Berufsfelder);
@@ -313,7 +331,15 @@ f.
 Fort- und Weiterbildungskurse für Erwachsene
 1
 Die von den Gymnasien angebotenen Fort- und Weiterbildungskurse für Erwachsene sind selbsttragend.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+7
 2
+
 Die Räumlichkeiten werden unentgeltlich zur Verfügung gestellt.
 
 3 Aufgaben der Schulen
@@ -323,15 +349,7 @@ Inhalt
 1
 Die Schulen definieren im Schulprogramm ihre Leitsätze und Zielsetzungen
 und legen fest, wie sie diese innert einer bestimmten Zeit umsetzen wollen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-7
-
-643.11
-
+2
 Das Schulprogramm gibt neben den in den §§ 59, 60d und 82h des Bildungsgesetzes vom 6. Juni 20026) vorgesehenen Bereichen insbesondere Auskunft
 über: *
 a. * …
@@ -344,7 +362,9 @@ e.
 die Massnahmen bezüglich Prävention und Gesundheitsförderung;
 f.
 die Integration der ausländischen sowie der fremdsprachigen Schülerinnen und Schüler;
-g. * die Bereiche der internen Evaluation;
+*
+g.
+die Bereiche der internen Evaluation;
 h.
 die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
 i.
@@ -352,16 +372,27 @@ das Vorgehen in Konfliktfällen;
 j. * …
 k. * die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
 und der Gleichstellung der Geschlechter;
-l. * das Medien-/ICT-Konzept;
+*
+l.
+das Medien-/ICT-Konzept;
 m. * das Konzept zur Begabungs- und Begabtenförderung.
-2
-
 3.2 Qualität und Aufsicht *
 3.2.1. Qualitätsentwicklung und -sicherung *
 § 15
 Auftrag und Umsetzung *
 1
 Die Qualitätsentwicklung und -sicherung richtet sich nach § 60a ff. des Bildungsgesetzes vom 6. Juni 20027). *
+6) SGS 640
+7) SGS 640
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+8
+
+643.11
+
 § 16
 Inhalt der internen Evaluation *
 1
@@ -374,20 +405,8 @@ c.
 die im Unterricht erzielten Schulleistungen der Schülerinnen und Schüler;
 d.
 die Arbeit der Schulleitung.
-6) SGS 640
-7) SGS 640
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-8
-
-643.11
-
-Die interne Evaluation auf der Ebene des Unterrichts hat zum Ziel, Grundlagen zur Sicherung und Steigerung der Unterrichtsqualität der einzelnen Lehrerinnen und Lehrer zu erhalten. *
 2
-
+Die interne Evaluation auf der Ebene des Unterrichts hat zum Ziel, Grundlagen zur Sicherung und Steigerung der Unterrichtsqualität der einzelnen Lehrerinnen und Lehrer zu erhalten. *
 § 17
 Durchführung und Massnahmen *
 1
@@ -419,15 +438,6 @@ Bildungsauftrag betreffenden Bereichen.
 b.
 Sie wertet die Ergebnisse der Befragungen zusammen mit vorliegenden
 Kennzahlen aus.
-c.
-Sie kann zusätzlich die Einhaltung der Vorgaben des Bundes und des
-Kantons untersuchen, die mit der Erfüllung des Bildungsauftrags im Zusammenhang stehen.
-d.
-Sie gibt periodisch Audits in Auftrag, die unter Einbezug der Beteiligten
-vor Ort ein Bild der Qualität der Arbeit an der Schule vermitteln. Sie zieht
-hierfür aussenstehende Expertinnen und Experten bei und kann Aufträge
-an Dritte erteilen.
-
 8) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
@@ -438,11 +448,21 @@ GS 34.0985
 
 643.11
 
-e.
+c.
 
+Sie kann zusätzlich die Einhaltung der Vorgaben des Bundes und des
+Kantons untersuchen, die mit der Erfüllung des Bildungsauftrags im Zusammenhang stehen.
+Sie gibt periodisch Audits in Auftrag, die unter Einbezug der Beteiligten
+vor Ort ein Bild der Qualität der Arbeit an der Schule vermitteln. Sie zieht
+hierfür aussenstehende Expertinnen und Experten bei und kann Aufträge
+an Dritte erteilen.
 Sie kann eine vertiefte Analyse in Auftrag geben, wenn die Funktion der
 Schule in einem oder mehreren Bereichen nicht gegeben oder gefährdet
 ist oder aber gefährdet sein könnte.
+
+d.
+
+e.
 
 § 17b * Massnahmen
 1
@@ -481,11 +501,6 @@ Sie gibt den Schulen eine schriftliche Rückmeldung gegebenenfalls verbunden mit
 
 …
 
-3a Schulpool *
-§ 21a * Zweck
-1
-Der Schulpool dient der Ressourcierung von kantonalen und schuleigenen
-Spezialfunktionen und -aufgaben, die von Lehrpersonen im erweiterten Berufsauftrag erbracht werden oder von Dritten übernommen werden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -494,6 +509,11 @@ GS 34.0985
 
 643.11
 
+3a Schulpool *
+§ 21a * Zweck
+1
+Der Schulpool dient der Ressourcierung von kantonalen und schuleigenen
+Spezialfunktionen und -aufgaben, die von Lehrpersonen im erweiterten Berufsauftrag erbracht werden oder von Dritten übernommen werden.
 § 21b * Umfang
 1
 Der Schulpool der Gymnasien wird durch die Trägerschaft wie folgt ressourciert:
@@ -537,6 +557,14 @@ vorgängig anzuhören.
 Die Schulleitung legt gegenüber der Dienststelle Berufsbildung, Mittelschulen
 und Hochschulen und dem Schulrat jährlich Rechenschaft über die Verwendung der Mittel ab.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+11
+
+643.11
+
 4 Schulbeteiligte
 4.1 Schülerinnen und Schüler
 § 22
@@ -547,17 +575,8 @@ werden, wenn besondere Gründe vorliegen.
 2
 Die Schulleitung entscheidet darüber aufgrund eines schriftlichen Gesuchs
 der Erziehungsberechtigten bzw. der volljährigen Schülerinnen oder Schüler. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-11
 3
-
-643.11
-
 Die Schulleitung sorgt für eine einheitliche Praxis innerhalb der Schule. *
-
 § 23
 Dispensation vom Unterricht
 1
@@ -589,6 +608,14 @@ Die Erziehungsberechtigten sind verpflichtet, die Klassenlehrerin oder den
 Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre
 nicht volljährigen Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen
 können.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+12
+
+643.11
+
 § 27a * Kostenbeiträge
 1
 Die Erziehungsberechtigten tragen mit ihren Beiträgen die Kosten für Unterrichtsmittel und Schulveranstaltungen. Dazu zählen insbesondere:
@@ -600,14 +627,6 @@ b.
 die Schulveranstaltungen inner- und ausserhalb des Unterrichts.
 2
 Die Schulleitungskonferenz Gymnasien legt ein Kostendach für diese Beiträge sowie die Mindestanforderungen an die elektronischen Geräte fest.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-12
-
-643.11
-
 4.3 Lehrerinnen und Lehrer
 § 28
 Zusammensetzung des Lehrerinnen- und Lehrerkonvents
@@ -640,27 +659,32 @@ weitere Rechte und Pflichten der Mitglieder;
 c.
 die Leitung und das Protokoll;
 d. * den allfälligen Beizug weiterer Personen, insbesondere des nicht unterrichtenden Schulpersonals;
-e. * die Wahl seiner Vertretung im Schulrat sowie im Anstellungsverfahren der
-Schulleitungsmitglieder; die Vertretung besteht aus höchstens 2 Personen;
-f. * die Wahl seiner Ansprechperson gegenüber der Amtlichen Kantonalkonferenz der Lehrerinnen und Lehrer.
-§ 31
-Fachkonvente
-1
-Die Lehrerinnen und Lehrer der Gymnasien koordinieren ihre Aufgaben in
-Fachkonventen.
-
 9) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
 
+13
+
 643.11
 
-13
+e. *
+
+die Wahl seiner Vertretung im Schulrat sowie im Anstellungsverfahren der
+Schulleitungsmitglieder; die Vertretung besteht aus höchstens 2 Personen;
+die Wahl seiner Ansprechperson gegenüber der Amtlichen Kantonalkonferenz der Lehrerinnen und Lehrer.
+
+f. *
+
+§ 31
+Fachkonvente
+1
+Die Lehrerinnen und Lehrer der Gymnasien koordinieren ihre Aufgaben in
+Fachkonventen.
+
 5 Leitung *
 5.1 Schulleitung
-
 § 32 *
 Amtsauftrag
 1
@@ -689,6 +713,18 @@ Sie kann den Besuch von Schulanlässen ausserhalb der Unterrichtszeit
 für obligatorisch erklären.
 3
 Der Aufgabenkatalog kann ergänzt werden und wird dem Bedarf entsprechend ressourciert.
+10) SGS 640
+11) SGS 647.12
+12) SGS 640
+13) SGS 647.12
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+14
 § 35 *
 
 …
@@ -701,21 +737,9 @@ Rektorinnen und Rektoren der Gymnasien eine Schulleitungskonferenz. Bei
 Co-Rektoraten vertritt 1 Rektorin oder Rektor die Schule.
 2
 Die Schulleitungskonferenz untersteht der Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH.
-10) SGS 640
-11) SGS 647.12
-12) SGS 640
-13) SGS 647.12
-14) SGS 640
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-14
-
-643.11
-
+3
 Ihre Aufgaben richten sich nach § 82e Abs. 2 Bildungsgesetz15).
+4
 Ihr obliegen zudem insbesondere folgende Aufgaben:
 a.
 die Weiterentwicklung der Gymnasien in pädagogischen und betrieblichen Belangen;
@@ -741,9 +765,6 @@ Sie kann bei Bedarf Fachgruppen einsetzen.
 6
 Sie kann für pädagogische und betriebliche Koordinationsfragen Sitzungen
 ohne die Beteiligung der Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH abhalten.
-3
-4
-
 § 35b * Leitungskonferenz der Fachmittelschulen
 1
 Die Leiterinnen oder Leiter der Fachmittelschulen bilden die Leitungskonferenz der Fachmittelschulen.
@@ -752,15 +773,7 @@ Die Leitung der Konferenz wird in 4-jährigem Turnus von einer Leiterin oder
 einem Leiter einer Fachmittelschule wahrgenommen. *
 3
 Die Leitungskonferenz der Fachmittelschulen berät und unterstützt die Hauptabteilungsleitung Berufs- und Mittelschulen der Dienstelle BMH. *
-4
-Ihre Tätigkeiten richten sich nach den in § 35a vorgesehenen Aufgaben in
-Bezug auf die Fachmittelschulen, soweit diese nicht der Schulleitungskonferenz Gymnasien zugeordnet sind.
-5.2 Schulrat
-§ 36
-Zusammensetzung
-1
-Der Schulrat setzt sich aus 7 Mitgliedern zusammen.
-
+14) SGS 640
 15) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
@@ -771,6 +784,15 @@ GS 34.0985
 
 15
 
+Ihre Tätigkeiten richten sich nach den in § 35a vorgesehenen Aufgaben in
+Bezug auf die Fachmittelschulen, soweit diese nicht der Schulleitungskonferenz Gymnasien zugeordnet sind.
+4
+
+5.2 Schulrat
+§ 36
+Zusammensetzung
+1
+Der Schulrat setzt sich aus 7 Mitgliedern zusammen.
 § 37
 Aufgaben
 1
@@ -807,17 +829,6 @@ der Bildungs-, Kultur- und Sportdirektion zugeordneten Aufgaben.
 Sie hat zudem insbesondere folgende Aufgaben:
 a.
 die Steuerung der Gymnasien, insbesondere die Budgetierung in Zusammenarbeit mit dem Generalsekretariat der BKSD;
-b.
-die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen;
-c.
-die Kontrolle der Einhaltung kantonaler Regelungen;
-d.
-die Festlegung des Anmeldetermins für die aus der Sekundarschule eintretenden Schülerinnen und Schüler in Absprache mit dem Amt für Volksschulen;
-e.
-den Erlass von Reglementen für die Gymnasien.
-3
-Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
-die Dienststelle BMH auf Antrag der Schulleitung.
 16) SGS 640
 17) SGS 640
 
@@ -828,6 +839,19 @@ GS 34.0985
 16
 
 643.11
+
+b.
+
+die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen;
+c.
+die Kontrolle der Einhaltung kantonaler Regelungen;
+d.
+die Festlegung des Anmeldetermins für die aus der Sekundarschule eintretenden Schülerinnen und Schüler in Absprache mit dem Amt für Volksschulen;
+e.
+den Erlass von Reglementen für die Gymnasien.
+3
+Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
+die Dienststelle BMH auf Antrag der Schulleitung.
 
 6 Disziplinarwesen
 § 42 *
@@ -840,9 +864,7 @@ b.
 zusätzliche Hausaufgaben;
 c.
 kurze Wegweisung vom Unterricht;
-*
-d.
-Zusatzarbeit innerhalb der Unterrichtszeit;
+d. * Zusatzarbeit innerhalb der Unterrichtszeit;
 e.
 Aussprache mit den Erziehungsberechtigten bzw. mit den volljährigen
 Schülerinnen und Schülern;
@@ -859,11 +881,21 @@ Schülers.
 Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichts der Schülerin oder dem Schüler zurückzugeben. Die weitere
 Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer
 mit der Schulleitung.
-3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+17
+
 Macht das Verhalten einer Schülerin oder eines Schülers eine Weiterführung
 des Unterrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung die sofortige Versetzung der fehlbaren Schülerin oder des fehlbaren
 Schülers in eine andere Klasse für die Dauer des Verfahrens beantragen. Die
 Schulleitung verfügt die sofortige provisorische Versetzung, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Auffassung gelangt, dass eine solche gerechtfertigt ist.
+3
+
 § 43 *
 Massnahmen der Schulleitung
 1
@@ -875,23 +907,10 @@ volljährigen Schülerinnen oder Schüler;
 b.
 befristeter Ausschluss von einzelnen Schulfächern;
 c. * befristeter Schulausschluss bis zu 8 Wochen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-17
-
-643.11
-
-d. *
-e. *
-f. *
-
-Versetzung in eine Parallelklasse oder in eine andere Schule;
-Androhung des unbefristeten Schulausschlusses;
-unbefristeter Schulausschluss in Absprache mit der Hauptabteilung
+d. * Versetzung in eine Parallelklasse oder in eine andere Schule;
+e. * Androhung des unbefristeten Schulausschlusses;
+f. * unbefristeter Schulausschluss in Absprache mit der Hauptabteilung
 Berufs- und Mittelschulen der Dienststelle BMH.
-
 § 43a *
 
 …
@@ -909,6 +928,13 @@ Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss §
 Vor der Verfügung von Disziplinarmassnahmen durch die Schulleitung gemäss § 43 Bst. b–f sind bei minderjährigen Schülerinnen und Schülern auch
 die Erziehungsberechtigten anzuhören. Bei volljährigen Schülerinnen und
 Schülern werden die Eltern oder Inhaberinnen oder Inhaber einer Beistandschaft, die die persönliche Fürsorge umfasst, informiert. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+18
+
+643.11
 
 7 Schlussbestimmungen
 § 44
@@ -922,19 +948,6 @@ Reglement über die Bildung von Klassen und Kursen an den Gymnasien
 (Klassenbildungsreglement Gymnasien) vom 20. August 200219);
 c.
 Verordnung über die Typenverteilung an den Gymnasien vom 5. Januar 198820).
-
-18) GS 29.29
-19) GS 34.617
-20) GS 29.567
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-18
-
-643.11
-
 § 44a * Übergangsbestimmung zur Änderung vom 17. Mai 2010
 1
 Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der
@@ -950,6 +963,9 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
+18) GS 29.29
+19) GS 34.617
+20) GS 29.567
 21) GS 35.145
 
 * Änderungstabellen am Schluss des Erlasses
@@ -2899,6 +2915,16 @@ eingefügt
 
 GS 2024.011
 
+17.06.2025
+
+01.08.2025
+
+§ 8b
+
+eingefügt
+
+GS 2025.028
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -3325,6 +3351,16 @@ aufgehoben
 
 GS 2015.098
 
+§ 8b
+
+17.06.2025
+
+01.08.2025
+
+eingefügt
+
+GS 2025.028
+
 § 9 Abs. 1
 
 14.02.2012
@@ -3715,16 +3751,6 @@ geändert
 
 GS 37.530
 
-§ 12a Abs. 3, Bst. c.
-
-29.06.2021
-
-01.08.2021
-
-geändert
-
-GS 2021.064
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -3741,6 +3767,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 12a Abs. 3, Bst. c.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
 
 § 12a Abs. 3, Bst. d.
 
@@ -4142,16 +4178,6 @@ Titel geändert
 
 GS 2024.003
 
-§ 17 Abs. 1
-
-19.12.2023
-
-01.08.2024
-
-geändert
-
-GS 2024.003
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -4168,6 +4194,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 17 Abs. 1
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 17 Abs. 2
 
@@ -4569,16 +4605,6 @@ geändert
 
 GS 2024.003
 
-§ 35b Abs. 3
-
-19.12.2023
-
-01.08.2024
-
-geändert
-
-GS 2024.003
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -4595,6 +4621,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 35b Abs. 3
+
+19.12.2023
+
+01.08.2024
+
+geändert
+
+GS 2024.003
 
 § 37 Abs. 1
 
