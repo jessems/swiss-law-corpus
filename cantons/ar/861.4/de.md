@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "861.4"
 title: "Kaminfegertarif"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/244394/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254742/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1775"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 861.4
 
 Kaminfegertarif
-vom 23. Januar 2007 (Stand 1. Juli 2023)
+vom 23. Januar 2007 (Stand 1. August 2025)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 17 Abs. 2 der Verordnung vom 23. Oktober 1995 über den
@@ -265,6 +265,7 @@ Beschluss
 26.03.2013
 27.04.2021
 20.06.2023
+24.06.2025
 
 6
 
@@ -272,8 +273,10 @@ Inkrafttreten
 01.04.2013
 01.05.2021
 01.07.2023
+01.08.2025
 
 Element
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -282,11 +285,13 @@ Anhang 1
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Lf. Nr. / Abl.
 1250 / 2013, S. 404
 1430 / 30.04.2021
 1487 / 22.06.2023
+1528 / 27.06.2025
 
 Ausserrhodische Gesetzessammlung
 
@@ -297,18 +302,22 @@ Element
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 26.03.2013
 27.04.2021
 20.06.2023
+24.06.2025
 
 Inkrafttreten
 01.04.2013
 01.05.2021
 01.07.2023
+01.08.2025
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -317,6 +326,7 @@ Lf. Nr. / Abl.
 1250 / 2013, S. 404
 1430 / 30.04.2021
 1487 / 22.06.2023
+1528 / 27.06.2025
 
 7
 
@@ -390,8 +400,8 @@ bis 5
 ab 6
 
 in den Richtzeiten Heizkessel inbegriffen
-1
-/10 der Richtzeit Heizkessel
+1/ der Richtzeit Heizkessel
+10
 
 1.3 Reinigung von Filteranlagen
 
@@ -582,5 +592,5 @@ Lehrling
 Fr. 84.00
 Fr. 34.20
 
-Fr. 1.40/min
+Fr. 1.44/min
 Fr. 0.57/min
