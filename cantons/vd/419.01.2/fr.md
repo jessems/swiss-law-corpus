@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "419.01.2"
 title: "RÈGLEMENT d’application de la loi du 11 juin 2013 sur les hautes écoles vaudoises de type HES"
 lang: "fr"
-version: "2024-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ce45a8b9-1edc-44bc-b753-a262bc92d2d9/html"
+version: "2025-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/419.01.2?id=100999ba-0d08-4635-a428-a16bd68c9446"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24315"
 format: "portal-html"
 ---
@@ -375,6 +375,10 @@ arrête
 
 <sup>4</sup> En cas de nécessité, la période probatoire peut être prolongée au maximum pour une année.
 
+###### Art. 43a Absences et congés de longue durée pendant la période probatoire[^28]
+
+<sup>1</sup> En cas d'absence ou de congé de quatre semaines consécutives au moins, la période probatoire peut être prolongée d'autant, mais au maximum d'une année.
+
 ###### Art. 44 Evaluation régulière
 
 <sup>1</sup> Deux ans avant l'échéance de leur engagement, les professeurs HES ordinaires et les professeurs HES associés font l'objet d'une procédure d'évaluation analogue à celle décrite à l'article 43 du présent règlement.
@@ -385,7 +389,7 @@ arrête
 
 <sup>4</sup> Les critères précis de l'évaluation sont déterminés par l'autorité d'engagement et communiqués à l'avance au professeur concerné.
 
-###### Art. 44a Évaluation du professeur HES assistant en prétitularisation conditionnelle[^28]
+###### Art. 44a Évaluation du professeur HES assistant en prétitularisation conditionnelle[^29]
 
 <sup>1</sup> Au terme du neuvième semestre d'enseignement au plus tard, le professeur HES assistant est soumis à une procédure d'évaluation analogue à celle décrite à l'article 43 du présent règlement.
 
@@ -411,7 +415,7 @@ arrête
 
 <sup>1</sup> L'admission d'un étudiant dans une filière d'études fait l'objet d'une décision de la haute école.
 
-###### Art. 47 Immatriculation[^29]
+###### Art. 47 Immatriculation[^30]
 
 <sup>1</sup> L'immatriculation d'un étudiant à la HES-SO fait l'objet d'une décision de la haute école dans laquelle il souhaite suivre sa formation. Elle intervient au terme de la procédure d'admission et est effective au jour de la rentrée académique.
 
@@ -425,7 +429,46 @@ arrête
 
 <sup>2</sup> Les études sont organisées selon un système modulaire avec attribution de crédits ECTS (European Credit and Accumulation Transfer System).
 
-###### Art. 50 Procédure disciplinaire[^30]
+###### Art. 49a Santé[^31]
+
+<sup>1</sup> La direction peut exiger de l'étudiant la production d'un certificat médical attestant de son aptitude à suivre la formation concernée. Ce certificat peut être établi par le médecin traitant de l'étudiant ou un médecin désigné par la direction.
+
+<sup>2</sup> Si la poursuite de la formation reste possible malgré une atteinte à la santé de l'étudiant, la direction peut prendre des mesures d'aménagement des études.
+
+<sup>3</sup> Les alinéas 1 et 2 s'appliquent par analogie aux participants à la formation continue ainsi qu'aux étudiants des cours préparatoires aux études HES organisés par les hautes écoles de type HES.​​​​
+
+###### Art. 49b Suspension de la formation pour raisons de santé[^32]
+
+<sup>1</sup> En cas de non-présentation du certificat médical au sens de l'article 49a du présent règlement, la direction peut suspendre la formation jusqu'à la production de ce dernier.
+
+<sup>2</sup> Lorsque l'état de santé de l'étudiant n'est pas compatible avec la formation, la direction peut suspendre celle-ci pour des raisons de santé au maximum jusqu'à la fin du semestre en cours. Si l'incompatibilité persiste, la suspension peut être renouvelée, à chaque fois d'un semestre au plus.
+
+<sup>3</sup> En cas de nécessité, la formation peut être suspendue avec effet immédiat à titre de mesure provisionnelle pour une période maximale de quatre semaines.
+
+<sup>4</sup> La suspension fait l'objet d'une décision de la direction avec indication de la voie et du délai de réclamation.
+
+<sup>5</sup> Jusqu'à concurrence de 24 mois, les périodes de suspension prononcées ne sont pas comptabilisées dans la durée des études.
+
+<sup>6</sup> Les alinéas 1 à 4 s'appliquent par analogie aux participants à la formation continue ainsi qu'aux étudiants des cours préparatoires aux études HES organisés par les hautes écoles de type HES.​​​
+
+###### Art. 49c Fréquentation de la formation et absences[^33]
+
+<sup>1</sup> Les exigences liées à la fréquentation de la formation et les modalités de justification des absences sont définies par les règlements de la HES-SO et de la haute école.
+
+###### Art. 49d Règles de comportement[^34]
+
+<sup>1</sup> Sous peine des sanctions disciplinaires de l'article 60 de la loi, l'étudiant respecte les règles de la haute école et reste soumis à celles-ci lorsqu'il est accueilli par des institutions de formation pratique ou des partenaires extérieurs.
+
+<sup>2</sup> Sont notamment proscrits les comportements suivants :
+
+- a. tout acte violent qui entrave les libertés et les droits de tiers ;
+- b. tout acte compromettant la santé physique ou psychique ou la sécurité des membres de la communauté de la haute école et des personnes côtoyées dans le cadre de la formation ;
+- c. tout acte portant atteinte aux droits de la personnalité, y compris le droit à l'image et le droit à l'honneur des membres de la communauté de la haute école et des personnes côtoyées dans le cadre de la formation ;
+- d. toute atteinte aux infrastructures et à l'équipement mis à disposition de l'étudiant.
+
+<sup>3</sup> ​​Les alinéas 1 et 2 s'appliquent par analogie aux auditeurs et participants à la formation continue ainsi qu'aux étudiants des cours préparatoires aux études HES organisés par les hautes écoles de type HES.​​​​​
+
+###### Art. 50 Procédure disciplinaire[^35]
 
 <sup>1</sup> La direction peut, d'office ou sur dénonciation, ouvrir une enquête disciplinaire à l'encontre d'un étudiant, pour tout agissement passible de sanctions disciplinaires au sens de l'article 60 de la loi.
 
@@ -457,7 +500,7 @@ arrête
 
 <sup>1</sup> Jusqu'à la mise en place des nouvelles fonctions d'enseignement et de recherche définies par la LHEV, les articles 43, 44, alinéa 2, 45 à 55 et 57 du règlement du 4 décembre 2003 sur la Haute école vaudoise restent applicables.
 
-###### Art. 53a Dispositions transitoires de la modification du 3 juillet 2024[^31]
+###### Art. 53a Dispositions transitoires de la modification du 3 juillet 2024[^36]
 
 <sup>1</sup> Les membres du personnel des hautes écoles engagés avant l'entrée en vigueur des modifications du 3 juillet 2024 restent soumis aux anciennes exigences requises à l'engagement.
 
@@ -466,6 +509,10 @@ arrête
 <sup>3</sup> Un professeur HES ordinaire engagé sur la base du taux minimal de 80% avant l'entrée en vigueur des modifications du 3 juillet 2024 peut demander une réduction de son taux à 75%.
 
 <sup>4</sup> Les procédures disciplinaires en cours devant les directions des hautes écoles lors de l'entrée en vigueur des modifications du 3 juillet 2024 se poursuivent selon le nouveau droit. Les actes de procédure ordonnés ou accomplis avant cette entrée en vigueur conservent leur validité.
+
+###### Art. 53b Disposition transitoire de la modification du 1er octobre 2025[^37]
+
+<sup>1</sup> La modification de l'article 43a s'applique à toutes les périodes probatoires en cours lors de l'entrée en vigueur des modifications du 1er septembre 2025.
 
 ###### Art. 54 Abrogation
 
@@ -502,10 +549,16 @@ arrête
 [^25]: Historique: Modif. 1 du 03.07.2024 (Modification tArt; entrée en vigueur au 01.08.2024)
 [^26]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 41a; entrée en vigueur au 01.08.2024)
 [^27]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 2bis; entrée en vigueur au 01.08.2024)
-[^28]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 44a; entrée en vigueur au 01.08.2024)
-[^29]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
-[^30]: Historique: Modif. 1 du 03.07.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 2-7; entrée en vigueur au 01.08.2024)
-[^31]: Historique: Modif. 1 du 03.07.2024 (Introduction tArt; entrée en vigueur au 01.08.2024; Introduction Al. 1-4; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
-[^32]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^33]: Direction générale de l'enseignement supérieur
-[^34]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^28]: Historique: Modif. 2 du 01.10.2025 (Introduction Art. 43a; entrée en vigueur au 01.08.2025)
+[^29]: Historique: Modif. 1 du 03.07.2024 (Introduction Art. 44a; entrée en vigueur au 01.08.2024)
+[^30]: Historique: Modif. 1 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 01.08.2024)
+[^31]: Historique: Modif. 2 du 01.10.2025 (Introduction tArt; entrée en vigueur au 01.08.2025; Introduction Al. 1-3; entrée en vigueur au 01.08.2025; Introduction Art. 49a; entrée en vigueur au 01.08.2025)
+[^32]: Historique: Modif. 2 du 01.10.2025 (Introduction tArt; entrée en vigueur au 01.08.2025; Introduction Al. 1-6; entrée en vigueur au 01.08.2025; Introduction Art. 49b; entrée en vigueur au 01.08.2025)
+[^33]: Historique: Modif. 2 du 01.10.2025 (Introduction Art. 49c; entrée en vigueur au 01.08.2025)
+[^34]: Historique: Modif. 2 du 01.10.2025 (Introduction tArt; entrée en vigueur au 01.08.2025; Introduction Al. 1-3; entrée en vigueur au 01.08.2025; Introduction Art. 49d; entrée en vigueur au 01.08.2025)
+[^35]: Historique: Modif. 1 du 03.07.2024 (Modification tArt; entrée en vigueur au 01.08.2024; Modification Al. 1; entrée en vigueur au 01.08.2024; Introduction Al. 2-7; entrée en vigueur au 01.08.2024)
+[^36]: Historique: Modif. 1 du 03.07.2024 (Introduction tArt; entrée en vigueur au 01.08.2024; Introduction Al. 1-4; entrée en vigueur au 01.08.2024; Introduction Art. 53a; entrée en vigueur au 01.08.2024)
+[^37]: Historique: Modif. 2 du 01.10.2025 (Introduction Art. 53b; entrée en vigueur au 01.08.2025)
+[^38]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^39]: Direction générale de l'enseignement supérieur
+[^40]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
