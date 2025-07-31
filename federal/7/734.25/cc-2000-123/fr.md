@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/123"
 title: "Ordonnance du 2 février 2000 sur la procédure d'approbation des plans d'installations électriques (OPIE)"
 short: "OPIE"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-123-20240101-fr-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2000-123-20250801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la procédure d’approbation des plans des installations éle
 
 (OPIE)
 
-du 2 février 2000 (État le 1<sup>er</sup> janvier 2024)
+du 2 février 2000 (État le 1<sup>er</sup> août 2025)
 
 Le Conseil fédéral suisse,
 
@@ -276,8 +276,9 @@ On entend par petites modifications techniques, les modifications qui n’altèr
 - a. le remplacement des fils de terre par des fils de terre avec conducteurs à fibres optiques intégrés ainsi que leur utilisation pour acheminer les données de l’exploitant ou de tiers;
 - b. les mesures visant à optimiser les phases, les pertes et le bruit des lignes, pour autant que le courant déterminant visé à l’annexe 1, ch. 13, al. 2, ORNI[^43] ne soit pas augmenté durablement;
 - c. le remplacement des isolants par des isolants d’un autre type de construction;
-- d. le remplacement des câbles dans les canalisations existantes par des câbles d’un autre type de construction, pour autant que la configuration dans les tubes ne change pas et que le courant déterminant visé à l’annexe 1, ch. 13, al. 2, ORNI ne soit pas augmenté durablement, et
-- e. le remplacement de transformateurs sur des stations existantes par des transformateurs de même type dotés d’une puissance supérieure.
+- d. le remplacement des câbles dans les canalisations existantes par des câbles d’un autre type de construction, pour autant que la configuration dans les tubes ne change pas et que le courant déterminant visé à l’annexe 1, ch. 13, al. 2, ORNI ne soit pas augmenté durablement;
+- e. le remplacement de transformateurs sur des stations existantes par des transformateurs de même type dotés d’une puissance supérieure, et
+- f.[^44] la mise en œuvre des mesures de protection des oiseaux visées à l’art. 30 de l’ordonnance du 30 mars 1994 sur les lignes électriques[^45].
 
 <sup>4</sup> En cas de doute concernant des travaux d’entretien, l’inspection décide de l’obligation d’approbation des plans.
 
@@ -285,19 +286,19 @@ On entend par petites modifications techniques, les modifications qui n’altèr
 
 <sup>6</sup> L’exploitant documente à l’intention de l’inspection les modifications et les travaux d’entretien effectués.
 
-###### Art. 9b[^44] Zones réservées et alignements
+###### Art. 9b[^46] Zones réservées et alignements
 
 <sup>1</sup> La présente section s’applique par analogie à la détermination des zones réservées et des alignements.
 
 <sup>2</sup> L’OFEN est compétent pour déterminer les zones réservées.
 
-###### Art. 9c[^45] Assouplissements de la procédure
+###### Art. 9c[^47] Assouplissements de la procédure
 
 Lorsqu’un projet concerne une installation d’une tension nominale égale ou inférieure à 36 kV qui n’est pas située dans une aire protégée au sens du droit fédéral ou d’un traité international et qui, de plus, ne requiert pas de dérogation sur le plan de la protection de l’environnement, l’autorité chargée de l’approbation renonce à consulter les autorités spécialisées de la Confédération, dans la mesure où elle peut évaluer le projet grâce à la prise de position du canton.
 
-###### Art. 9d[^46] Acquisition et renouvellement de servitudes et d’autres droits
+###### Art. 9d[^48] Acquisition et renouvellement de servitudes et d’autres droits
 
-Si des droits doivent être renouvelés ou acquis en plus pour une installation existante au bénéfice d’une décision entrée en force sans que celle-ci ne soit modifiée sur le plan architectural, la procédure relève exclusivement de la loi fédérale du 20 juin 1930 sur l’expropriation[^47] et aucune approbation des plans n’est requise.
+Si des droits doivent être renouvelés ou acquis en plus pour une installation existante au bénéfice d’une décision entrée en force sans que celle-ci ne soit modifiée sur le plan architectural, la procédure relève exclusivement de la loi fédérale du 20 juin 1930 sur l’expropriation[^49] et aucune approbation des plans n’est requise.
 
 # Section 3 Début des travaux et mise en service
 
@@ -311,7 +312,7 @@ L’autorité compétente peut permettre, par le biais de l’approbation des pl
 
 - a. il n’y a pas d’opposition non traitée;
 - b. il n’a été émis aucune objection par les cantons concernés et les services spécialisés de la Confédération, et
-- c. le début des travaux n’entraîne aucune modification irréversible.[^48]
+- c. le début des travaux n’entraîne aucune modification irréversible.[^50]
 
 <sup>2</sup> Si pendant l’exécution des travaux des raisons impératives de s’écarter du plan approuvé se font jour, l’inspection en est informée sans délai. Dans le cas de modifications qui pourraient être approuvées selon la procédure simplifiée, l’inspection prend une décision sans que les plans modifiés fassent l’objet d’une nouvelle procédure d’approbation.
 
@@ -325,7 +326,7 @@ Si l’exécution d’un plan entreprise à temps est interrompue durant plus d�
 
 <sup>1</sup> L’entreprise doit notifier par écrit à l’inspection l’achèvement de l’installation et joindre une confirmation du constructeur mentionnant que l’installation correspond aux prescriptions de la législation et aux règles reconnues de la technique.
 
-<sup>2</sup> Elle doit informer le service cantonal du cadastre de toute modification de l’installation rendant nécessaire une mise à jour de la mensuration officielle. Elle confirme l’avoir informé, au moyen de la notification visée à l’al.1.[^49]
+<sup>2</sup> Elle doit informer le service cantonal du cadastre de toute modification de l’installation rendant nécessaire une mise à jour de la mensuration officielle. Elle confirme l’avoir informé, au moyen de la notification visée à l’al.1.[^51]
 
 ###### Art. 13 Contrôle
 
@@ -347,17 +348,17 @@ L’inspection contrôle, en général au cours de l’année suivant l’achèv
 
 <sup>3</sup> Les mesures prises ou prévues par suite de modifications des conditions sont soumises à l’approbation de l’inspection, avec les documents y relatifs.
 
-# Section 5 Frais de publication[^50]
+# Section 5 Frais de publication[^52]
 
-###### Art. 16[^51]
+###### Art. 16[^53]
 
-###### Art. 17 …[^52]
+###### Art. 17 …[^54]
 
 Les frais de publication de la demande sont à la charge du requérant. Ils sont encaissés directement par l’organe de publication auprès de ce dernier.
 
 # Section 6 Dispositions finales
 
-###### Art. 17a[^53] Dispositions transitoires relatives à la modification du 9 octobre 2013
+###### Art. 17a[^55] Dispositions transitoires relatives à la modification du 9 octobre 2013
 
 <sup>1</sup> Les art. 1*b* à 1*d* s’appliquent uniquement pour les procédures de plan sectoriel pour lesquelles les documents visés à l’art. 1*b*, al. 3, de la présente ordonnance sont déposés après l’entrée en vigueur de la présente modification. Toutes les autres procédures de plan sectoriel continuent d’être menées en vertu du droit précédemment en vigueur.
 
@@ -365,11 +366,11 @@ Les frais de publication de la demande sont à la charge du requérant. Ils sont
 
 ###### Art. 18 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1991 sur la procédure d’approbation des projets d’installations à courant fort[^54] est abrogée.
+L’ordonnance du 26 juin 1991 sur la procédure d’approbation des projets d’installations à courant fort[^56] est abrogée.
 
 ###### Art. 19 Modification du droit en vigueur
 
-…[^55]
+…[^57]
 
 ###### Art. 20 Entrée en vigueur
 
@@ -418,15 +419,17 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2000.
 [^41]: Abrogé par le ch. I de l’O du 3 avr. 2019, avec effet au 1er juin 2019 (RO 2019 1367).
 [^42]: Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
 [^43]: RS 814.710
-[^44]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^45]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^44]: Introduite par le ch. II de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 451).
+[^45]: RS 734.31
 [^46]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^47]: RS 711
-[^48]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^49]: Introduit par l’annexe ch. 11 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
-[^50]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
-[^51]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
-[^52]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
-[^53]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^54]: [RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe ch. 3, 1999 704 ch. II 19 754 annexe ch. 2]
-[^55]: Les mod. peuvent être consultées au RO 2000 734.
+[^47]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^48]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^49]: RS 711
+[^50]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^51]: Introduit par l’annexe ch. 11 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^52]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
+[^53]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
+[^54]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
+[^55]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^56]: [RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe ch. 3, 1999 704 ch. II 19 754 annexe ch. 2]
+[^57]: Les mod. peuvent être consultées au RO 2000 734.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/123"
 title: "Verordnung vom 2. Februar 2000 über das Plangenehmigungsverfahren für elektrische Anlagen (VPeA)"
 short: "VPeA"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2000-123-20240101-de-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20250801/de/xml/fedlex-data-admin-ch-eli-cc-2000-123-20250801-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Plangenehmigungsverfahren<br>für elektrische Anlagen
 
 (VPeA)
 
-vom 2. Februar 2000
+vom 2. Februar 2000 (Stand am 1. August 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -168,7 +168,7 @@ Die Unterlagen, die dem Inspektorat zur Genehmigung einzureichen sind, müssen a
 
 <sup>1bis</sup> Bei Vorhaben, die den erstmaligen oder einen leistungsfähigeren Anschluss von Liegenschaften oder Siedlungen ausserhalb der Bauzone an das Elektrizitätsnetz zum Gegenstand haben, ist den Unterlagen ein rechtskräftiger Entscheid des Kantons beizulegen, wonach der Anschluss zulässig ist.[^26]
 
-<sup>1</sup> <sup>ter</sup> Sind Enteignungen notwendig, ist das Gesuch mit den Angaben nach Artikel 28 des Bundesgesetzes über die Enteignung vom 20. Juni 1930[^27] zu ergänzen.[^28]
+<sup>1<sup>ter</sup></sup> Sind Enteignungen notwendig, ist das Gesuch mit den Angaben nach Artikel 28 des Bundesgesetzes über die Enteignung vom 20. Juni 1930[^27] zu ergänzen.[^28]
 
 <sup>2</sup> Das Inspektorat erlässt Richtlinien über Art, Darstellung, Inhalt und Anzahl der einzureichenden Unterlagen.
 
@@ -276,8 +276,9 @@ Als geringfügige technische Änderungen gelten, sofern dadurch das Erscheinungs
 - a. der Ersatz von Erdseilen durch Erdseile mit integrierten Lichtwellenleitern sowie deren Verwendung zur Durchleitung von Daten der Betriebsinhaberin oder Dritter;
 - b. Massnahmen zur Phasen-, Verlust- und Lärmoptimierung von Leitungen, sofern der massgebende Strom nach Anhang 1 Ziffer 13 Absatz 2 NISV[^42] nicht dauerhaft erhöht wird;
 - c. der Ersatz von Isolatoren durch Isolatoren anderer Bauart;
-- d. der Ersatz von Kabeln in bestehenden Rohranlagen durch Kabel anderer Bauart, sofern weder die Rohrbelegung verändert noch der massgebende Strom nach Anhang 1 Ziffer 13 Absatz 2 NISV dauerhaft erhöht wird; und
-- e. der Ersatz von Transformatoren in bestehenden Stationen durch Transformatoren des gleichen Typs mit höherer Leistung.
+- d. der Ersatz von Kabeln in bestehenden Rohranlagen durch Kabel anderer Bauart, sofern weder die Rohrbelegung verändert noch der massgebende Strom nach Anhang 1 Ziffer 13 Absatz 2 NISV dauerhaft erhöht wird;
+- e. der Ersatz von Transformatoren in bestehenden Stationen durch Transformatoren des gleichen Typs mit höherer Leistung; und
+- f.[^43] die Umsetzung von Vorkehren zum Vogelschutz nach Artikel 30 Leitungsverordnung vom 30. März 1994[^44].
 
 <sup>4</sup> Bei Instandhaltungsarbeiten entscheidet das Inspektorat im Zweifelsfall über die Plangenehmigungspflicht.
 
@@ -285,19 +286,19 @@ Als geringfügige technische Änderungen gelten, sofern dadurch das Erscheinungs
 
 <sup>6</sup> Die Betriebsinhaberin dokumentiert gegenüber dem Inspektorat die ausgeführten Instandhaltungsarbeiten und Änderungen.
 
-###### Art. 9b[^43] Projektierungszonen und Baulinien
+###### Art. 9b[^45] Projektierungszonen und Baulinien
 
 <sup>1</sup> Dieser Abschnitt gilt sinngemäss für die Festlegung von Projektierungszonen und Baulinien.
 
 <sup>2</sup> Für die Festlegung der Projektierungszonen ist das BFE zuständig.
 
-###### Art. 9c[^44] Verfahrenserleichterungen
+###### Art. 9c[^46] Verfahrenserleichterungen
 
 Betrifft ein Vorhaben eine Anlage mit einer Nennspannung von 36 kV oder weniger, die sich nicht in einem Schutzgebiet nach Bundesrecht oder nach einem internationalen Übereinkommen befindet noch eine umweltrechtliche Ausnahmebewilligung bedingt, so verzichtet die Genehmigungsbehörde grundsätzlich auf die Anhörung der Fachbehörden des Bundes, sofern sie das Vorhaben anhand der kantonalen Stellungnahme beurteilen kann.
 
-###### Art. 9d[^45] Erwerb und Erneuerung von Dienstbarkeiten und anderen Rechten
+###### Art. 9d[^47] Erwerb und Erneuerung von Dienstbarkeiten und anderen Rechten
 
-Müssen für eine bestehende, rechtskräftig bewilligte Anlage Rechte erneuert oder zusätzlich erworben werden, ohne dass die Anlage baulich geändert wird, so bestimmt sich das Verfahren ausschliesslich nach dem Bundesgesetz vom 20. Juni 1930[^46] über die Enteignung und es bedarf keiner Plangenehmigung.
+Müssen für eine bestehende, rechtskräftig bewilligte Anlage Rechte erneuert oder zusätzlich erworben werden, ohne dass die Anlage baulich geändert wird, so bestimmt sich das Verfahren ausschliesslich nach dem Bundesgesetz vom 20. Juni 1930[^48] über die Enteignung und es bedarf keiner Plangenehmigung.
 
 # 3. Abschnitt: Bau und Inbetriebnahme
 
@@ -311,7 +312,7 @@ Die Genehmigungsbehörde kann mit der Plangenehmigung den sofortigen Baubeginn f
 
 - a. keine unerledigten Einsprachen vorliegen;
 - b. keine Einwände betroffener Kantone und Fachstellen des Bundes vorliegen; und
-- c. mit dem Baubeginn keine irreversiblen Veränderungen verbunden sind.[^47]
+- c. mit dem Baubeginn keine irreversiblen Veränderungen verbunden sind.[^49]
 
 <sup>2</sup> Ergeben sich während der Bauausführung zwingende Gründe für eine Abweichung von den genehmigten Plänen, so ist das Inspektorat umgehend zu orientieren. Das Inspektorat entscheidet bei Abweichungen, die im vereinfachten Plangenehmigungsverfahren genehmigt werden könnten, ohne ein neues Genehmigungsverfahren durchzuführen.
 
@@ -325,7 +326,7 @@ Wird die Ausführung eines rechtzeitig begonnenen Bauvorhabens für länger als 
 
 <sup>1</sup> Die Unternehmung muss die Fertigstellung der Anlage dem Inspektorat schriftlich mitteilen und eine Bestätigung des Erstellers beilegen, aus welcher hervorgeht, dass die Anlage den Anforderungen der Gesetzgebung und den anerkannten Regeln der Technik entspricht.
 
-<sup>2</sup> Sie muss die kantonale Vermessungsaufsicht über Änderungen von Anlagen informieren, die eine Nachführung der amtlichen Vermessung notwendig machen. Sie bestätigt den Vollzug dieser Meldung mit der Mitteilung nach Absatz 1.[^48]
+<sup>2</sup> Sie muss die kantonale Vermessungsaufsicht über Änderungen von Anlagen informieren, die eine Nachführung der amtlichen Vermessung notwendig machen. Sie bestätigt den Vollzug dieser Meldung mit der Mitteilung nach Absatz 1.[^50]
 
 ###### Art. 13 Kontrolle
 
@@ -347,17 +348,17 @@ Das Inspektorat kontrolliert in der Regel innerhalb eines Jahres nach der Fertig
 
 <sup>3</sup> Die Massnahmen, die auf Grund von geänderten Verhältnissen getroffen oder geplant werden, sind mit den entsprechenden Unterlagen dem Inspektorat zur Genehmigung vorzulegen.
 
-# 5. Abschnitt: Finanzierung der Publikationen[^49]
+# 5. Abschnitt: Finanzierung der Publikationen[^51]
 
-###### Art. 16[^50]
+###### Art. 16[^52]
 
-###### Art. 17 …[^51]
+###### Art. 17 …[^53]
 
 Die Gesuchstellerin trägt die Kosten für die Publikation des Gesuches. Sie sind von der herausgebenden Stelle bei der Gesuchstellerin direkt einzuziehen.
 
 # 6. Abschnitt: Schlussbestimmungen
 
-###### Art. 17a[^52] Übergangsbestimmungen zur Änderung vom 9. Oktober 2013
+###### Art. 17a[^54] Übergangsbestimmungen zur Änderung vom 9. Oktober 2013
 
 <sup>1</sup> Die Artikel 1*b*–1*d* gelten nur für Sachplanverfahren, für welche die Unterlagen nach Artikel 1*b* Absatz 3 dieser Verordnung nach dem Inkrafttreten dieser Änderung eingereicht werden. Alle anderen Sachplanverfahren werden nach bisherigem Recht weitergeführt.
 
@@ -365,11 +366,11 @@ Die Gesuchstellerin trägt die Kosten für die Publikation des Gesuches. Sie sin
 
 ###### Art. 18 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 1991[^53] über das Plangenehmigungsverfahren für Starkstromanlagen wird aufgehoben.
+Die Verordnung vom 26. Juni 1991[^55] über das Plangenehmigungsverfahren für Starkstromanlagen wird aufgehoben.
 
 ###### Art. 19 Änderung bisherigen Rechts
 
-…[^54]
+…[^56]
 
 ###### Art. 20 Inkrafttreten
 
@@ -417,15 +418,17 @@ Diese Verordnung tritt am 1. März 2000 in Kraft.
 [^40]: Aufgehoben durch Ziff. I der V vom 3. April 2019, mit Wirkung seit 1. Juni 2019 (AS 2019 1367).
 [^41]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013 (AS 2013 3509). Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
 [^42]: SR 814.710
-[^43]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
-[^44]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
+[^43]: Eingefügt durch Ziff. II der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 451).
+[^44]: SR 734.31
 [^45]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
-[^46]: SR 711
-[^47]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
-[^48]: Eingefügt durch Anhang Ziff. 11 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
-[^49]: Fassung gemäss Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4889).
-[^50]: Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4889).
-[^51]: Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4889).
-[^52]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
-[^53]: [AS 1991 1476; 1992 2499 Art. 15 Ziff. 2; 1997 1016 Anhang Ziff. 4; 1998 54 Anhang Ziff. 3; 1999 Ziff. II 19 754 Anhang Ziff. 2]
-[^54]: Die Änderungen können unter AS 2000 734 konsultiert werden.
+[^46]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
+[^47]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1367).
+[^48]: SR 711
+[^49]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
+[^50]: Eingefügt durch Anhang Ziff. 11 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^51]: Fassung gemäss Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4889).
+[^52]: Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4889).
+[^53]: Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4889).
+[^54]: Eingefügt durch Ziff. I der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3509).
+[^55]: [AS 1991 1476; 1992 2499 Art. 15 Ziff. 2; 1997 1016 Anhang Ziff. 4; 1998 54 Anhang Ziff. 3; 1999 Ziff. II 19 754 Anhang Ziff. 2]
+[^56]: Die Änderungen können unter AS 2000 734 konsultiert werden.
