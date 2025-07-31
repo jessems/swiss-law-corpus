@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/252217/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Berufsbildung
-Vom 17. März 2009 (Stand 1. August 2024)
+Vom 17. März 2009 (Stand 1. August 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Bildungsgesetz vom 6. Juni 20022),
@@ -45,8 +45,7 @@ und die nachhaltige Integration in die berufliche Grundbildung unterstützen (Be
 e.
 die Massnahmen für die Fort- und Weiterbildung in der Berufsbildung;
 f. * …
-g.
-die Aufgaben der Berufs- und Studienberatung.
+g. * …
 1)
 2)
 3)
@@ -143,9 +142,7 @@ organisiert.
 Angebot
 1
 Das Angebot des Zentrums für Berufsintegration umfasst:
-a.
-die Anlauf- und Aufnahmestelle zur Zuweisung in die passenden Angebot
-der Berufsintegration beziehungsweise Überweisung an externe Fachstellen;
+a. * die Anlauf- und Aufnahmestelle zur Abklärung der Anspruchsberechtigung und Zuweisung an eine Beratungsperson;
 b.
 die Abklärung im Hinblick auf die berufsintegrativen Möglichkeiten;
 c.
@@ -154,9 +151,7 @@ d.
 das Case Management zur Koordination des Helfersystems bei Mehrfachproblematik;
 e.
 die Schulung zur Aufarbeitung schulischer Defizite und praktische Hinführung zur Arbeitswelt;
-f.
-das Mentoring durch Begleitung von Jugendlichen durch freiwillige
-Berufsleute.
+f. * …
 2
 Zudem können weitere berufsintegrierende Programme zur Deckung eines
 spezifischen Bedarfs angeboten werden.
@@ -178,6 +173,8 @@ Berufsintegration getroffen wurden;
 e.
 schulische, arbeitsplatzbezogene, persönliche und soziale Umstände, die
 den Ausbildungserfolg beeinträchtigen oder den Anschluss an eine Ausbildung auf Sekundarstufe II verhindern.
+2
+Daten zu persönlichen und sozialen Umständen werden nur im Einverständnis mit der betroffenen Person erfasst.
 6) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
@@ -188,11 +185,9 @@ GS 36.1022
 
 681.11
 
-Daten zu persönlichen und sozialen Umständen werden nur im Einverständnis mit der betroffenen Person erfasst.
-3
 Daten werden nur im Interesse und mit Einverständnis der betroffenen Person an externe Institutionen und amtliche Stellen weitergegeben. Daten von
 Minderjährigen werden nur mit Einverständnis der Erziehungsberechtigten weitergegeben.
-2
+3
 
 2 Ausbildung in Betrieben und Überbetrieblichen Kursen
 2.1 Lehrvertrag
@@ -228,6 +223,9 @@ erforderlichen Lehrvertragsdaten. Dazu gehören: *
 a.
 die Stammdaten der Lernenden und, sofern sie noch nicht volljährig sind,
 von deren Erziehungsberechtigten;
+b.
+die Angaben zum Lehrbetrieb;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -236,10 +234,8 @@ GS 36.1022
 
 681.11
 
-b.
 c.
 
-die Angaben zum Lehrbetrieb;
 die Angaben der verantwortlichen Berufsbildnerin oder des verantwortlichen Berufsbildners;
 die Lehrvertragsart;
 die Berufsbezeichnung;
@@ -543,8 +539,7 @@ a.
 Unterricht in den Pflicht- und Berufsmaturitätsschulfächern der 3- und 4jährigen beruflichen Grundbildungen: 22;
 b.
 2-jährige berufliche Grundbildungen:
-1.
-Anlehre: 12;
+1. * …
 2.
 Berufsattest gewerblich-industrieller und landwirtschaftlicher Richtung: 12;
 3.
@@ -552,16 +547,14 @@ Berufsattest anderer Richtung: 14;
 c.
 Stützkurse und Freikurse: 12;
 d. * Brückenangebote:
-1. * schulisches Profil: 14;
-2. * kombiniertes Profil: 14;
-3. * integratives Profil: 14;
+1. * schulisches Profil: 16;
+2. * kombiniertes Profil: 16;
+3. * integratives Profil: 16;
 *
 e.
 Integrationsangebot zur Vorbereitung auf die Sekundarstufe II:
-1.
-regulärer Kurs: 14;
-2.
-Kurs für Jugendliche mit Analphabetismus: 8.
+1. * regulärer Kurs: 16;
+2. * Kurs für Jugendliche mit Analphabetismus: 10.
 3
 Über Ausnahmen entscheidet die Hauptabteilung Berufsbildung der Dienststelle BMH auf Antrag der Schulleitung. *
 4
@@ -3463,6 +3456,66 @@ eingefügt
 
 GS 2024.034
 
+21.01.2025
+
+01.08.2025
+
+§ 1 Abs. 1, Bst. g.
+
+aufgehoben
+
+GS 2025.003
+
+21.01.2025
+
+01.08.2025
+
+§ 3b Abs. 1, Bst. a.
+
+geändert
+
+GS 2025.003
+
+21.01.2025
+
+01.08.2025
+
+§ 3b Abs. 1, Bst. f.
+
+aufgehoben
+
+GS 2025.003
+
+21.01.2025
+
+01.08.2025
+
+§ 25 Abs. 2, Bst. b., 1.
+
+aufgehoben
+
+GS 2025.003
+
+21.01.2025
+
+01.08.2025
+
+§ 25 Abs. 2, Bst. d., 1.
+
+geändert
+
+GS 2025.003
+
+21.01.2025
+
+01.08.2025
+
+§ 25 Abs. 2, Bst. d., 2.
+
+geändert
+
+GS 2025.003
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -3470,6 +3523,53 @@ GS 36.1022
 681.11
 
 33
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+21.01.2025
+
+01.08.2025
+
+§ 25 Abs. 2, Bst. d., 3.
+
+geändert
+
+GS 2025.003
+
+21.01.2025
+
+01.08.2025
+
+§ 25 Abs. 2, Bst. e., 1.
+
+geändert
+
+GS 2025.003
+
+21.01.2025
+
+01.08.2025
+
+§ 25 Abs. 2, Bst. e., 2.
+
+geändert
+
+GS 2025.003
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+34
 
 Änderungstabelle - Nach Paragraf
 Element
@@ -3521,6 +3621,16 @@ GS 2024.034
 aufgehoben
 
 GS 2024.003
+
+§ 1 Abs. 1, Bst. g.
+
+21.01.2025
+
+01.08.2025
+
+aufgehoben
+
+GS 2025.003
 
 §3
 
@@ -3601,6 +3711,26 @@ GS 2019.033
 eingefügt
 
 GS 2019.033
+
+§ 3b Abs. 1, Bst. a.
+
+21.01.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.003
+
+§ 3b Abs. 1, Bst. f.
+
+21.01.2025
+
+01.08.2025
+
+aufgehoben
+
+GS 2025.003
 
 § 3c
 
@@ -3832,6 +3962,23 @@ geändert
 
 GS 2018.068
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+35
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 12 Abs. 3
 
 14.12.2021
@@ -3861,23 +4008,6 @@ GS 2021.118
 geändert
 
 GS 2021.118
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1022
-
-681.11
-
-34
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 15 Abs. 1
 
@@ -4059,6 +4189,16 @@ geändert
 
 GS 2019.035
 
+§ 25 Abs. 2, Bst. b., 1.
+
+21.01.2025
+
+01.08.2025
+
+aufgehoben
+
+GS 2025.003
+
 § 25 Abs. 2, Bst. d.
 
 18.06.2019
@@ -4089,6 +4229,16 @@ geändert
 
 GS 2022.087
 
+§ 25 Abs. 2, Bst. d., 1.
+
+21.01.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.003
+
 § 25 Abs. 2, Bst. d., 2.
 
 18.06.2019
@@ -4099,6 +4249,16 @@ geändert
 
 GS 2019.035
 
+§ 25 Abs. 2, Bst. d., 2.
+
+21.01.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.003
+
 § 25 Abs. 2, Bst. d., 3.
 
 18.06.2019
@@ -4119,6 +4279,16 @@ geändert
 
 GS 2024.034
 
+§ 25 Abs. 2, Bst. d., 3.
+
+21.01.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.003
+
 § 25 Abs. 2, Bst. e.
 
 25.06.2024
@@ -4128,6 +4298,26 @@ GS 2024.034
 eingefügt
 
 GS 2024.034
+
+§ 25 Abs. 2, Bst. e., 1.
+
+21.01.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.003
+
+§ 25 Abs. 2, Bst. e., 2.
+
+21.01.2025
+
+01.08.2025
+
+geändert
+
+GS 2025.003
 
 § 25 Abs. 3
 
@@ -4198,6 +4388,23 @@ GS 2024.003
 geändert
 
 GS 2024.003
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+36
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 26 Abs. 2, Bst. j.
 
@@ -4288,23 +4495,6 @@ Titel 3.3a
 eingefügt
 
 GS 2024.011
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1022
-
-681.11
-
-35
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 26a
 
@@ -4626,6 +4816,23 @@ geändert
 
 GS 2021.118
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+37
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 35 Abs. 1
 
 07.06.2011
@@ -4715,23 +4922,6 @@ GS 2021.118
 eingefügt
 
 GS 2019.031
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1022
-
-681.11
-
-36
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 45 Abs. 1
 
@@ -5053,6 +5243,23 @@ geändert
 
 GS 2024.003
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+38
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 52 Abs. 4
 
 19.12.2023
@@ -5142,23 +5349,6 @@ GS 2024.003
 eingefügt
 
 GS 2024.003
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1022
-
-681.11
-
-37
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 59
 
@@ -5479,6 +5669,23 @@ GS 2019.035
 aufgehoben
 
 GS 2019.035
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1022
+
+681.11
+
+39
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 69 Abs. 1
 
