@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.711.1"
 title: "Organisationsreglement der Staatsanwaltschaft"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/253793/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254750/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23659"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Règlement
 d’organisation du Ministère public (RO MP)
-du 15.10.2010 (état au 01.01.2024)
+du 15.10.2010 (état au 01.08.2025)
 
 Le Parquet général du canton de Berne,
 vu l’article 12 de la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)1),
@@ -376,8 +376,9 @@ l’entretien de la collégialité.
 Art. 21 Procureurs et procureures en chef
 1
 Chaque ministère public régional ou cantonal est dirigé par un procureur ou
-une procureure en chef. Le Parquet général les nomme après avoir entendu la
-conférence des procureurs et procureures régionaux ou cantonaux.
+une procureure en chef. Il ou elle est nommée par le Parquet général, qui peut
+entendre à cet effet la conférence des procureurs et procureures régionaux ou
+cantonaux. *
 2
 
 Les procureurs et procureures en chef sont responsables de par la loi du professionnalisme et de l’efficacité de la poursuite pénale dans le domaine qui relève de leur compétence à raison du lieu et de la matière. Ils ou elles représentent leur ministère public vis-à-vis de tiers.
@@ -423,8 +424,8 @@ Le Parquet général fixe les compétences relatives à la validation financièr
 dans le cadre de la vérification des factures. *
 Art. 23 Procureurs suppléants en chef et procureures suppléantes en chef
 1
-Chaque procureur ou procureure en chef a un ou deux suppléants ou suppléantes, en fonction de la taille et des spécificités, de nature linguistique notamment. Le Parquet général les nomme après avoir entendu la conférence
-des procureurs et procureures régionaux ou cantonaux.
+Chaque procureur ou procureure en chef a un ou deux suppléants ou suppléantes, en fonction de la taille et des spécificités, de nature linguistique notamment. Ils et elles sont nommés par le Parquet général, qui peut entendre à
+cet effet la conférence des procureurs et procureures régionaux ou cantonaux. *
 2
 
 Ceux-ci assurent la direction en cas d’empêchement.
@@ -664,6 +665,8 @@ Décision
 07.11.2023
 07.11.2023
 07.11.2023
+05.05.2025
+05.05.2025
 
 Entrée en vigueur
 01.01.2011
@@ -691,6 +694,8 @@ Entrée en vigueur
 01.01.2024
 01.01.2024
 01.01.2024
+01.08.2025
+01.08.2025
 
 Elément
 
@@ -723,6 +728,8 @@ Art. 24a
 Art. 25 al. 1a
 Art. 26 al. 3, b
 Art. 28 al. 1
+Art. 21 al. 1
+Art. 23 al. 1
 
 première version
 titre modifié
@@ -747,6 +754,8 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
 modifié
 modifié
 
@@ -775,6 +784,8 @@ modifié
 23-116
 23-116
 23-116
+25-056
+25-056
 
 162.711.1
 
@@ -798,6 +809,7 @@ Art. 13
 Art. 13 al. 1, a1
 Art. 14 al. 2, d
 Art. 20 al. 1
+Art. 21 al. 1
 Art. 22
 Art. 22 al. 1
 Art. 22 al. 1, a
@@ -806,6 +818,7 @@ Art. 22 al. 2
 Art. 22 al. 3
 Art. 22 al. 4
 Art. 22 al. 5
+Art. 23 al. 1
 Art. 24a
 Art. 25 al. 1a
 Art. 26 al. 3, b
@@ -824,6 +837,7 @@ Art. 28 al. 1
 07.11.2023
 07.11.2023
 07.11.2023
+05.05.2025
 06.12.2022
 06.12.2022
 06.12.2022
@@ -832,6 +846,7 @@ Art. 28 al. 1
 06.12.2022
 06.12.2022
 06.12.2022
+05.05.2025
 07.11.2023
 07.11.2023
 07.11.2023
@@ -851,6 +866,7 @@ Entrée en vigueur
 01.01.2024
 01.01.2024
 01.01.2024
+01.08.2025
 01.02.2023
 01.02.2023
 01.02.2023
@@ -859,6 +875,7 @@ Entrée en vigueur
 01.02.2023
 01.02.2023
 01.02.2023
+01.08.2025
 01.01.2024
 01.01.2024
 01.01.2024
@@ -881,6 +898,7 @@ titre modifié
 introduit
 modifié
 modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -889,6 +907,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 introduit
 introduit
 modifié
@@ -907,6 +926,7 @@ modifié
 23-116
 23-116
 23-116
+25-056
 23-001
 23-001
 23-001
@@ -915,6 +935,7 @@ modifié
 23-001
 23-001
 23-001
+25-056
 23-116
 23-116
 23-116
