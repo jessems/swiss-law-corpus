@@ -3,702 +3,340 @@ jurisdiction: "BE"
 number: "823.1"
 title: "Gesetz zur Reinhaltung der Luft"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/253473/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20035"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Loi sur la protection de l'air \* (LPAir)
 
-823.1
-
-Loi
-sur la protection de l'air * (LPAir)
-du 16.11.1989 (état au 01.04.2021)
+du 16.11.1989 (état au 01.08.2025)
 
 Le Grand Conseil du canton de Berne,
-vu l'article 36 de la loi du 7 octobre 1983 sur la protection de l'environnement 1)
-(LPE) et l'article 35 de l'ordonnance fédérale du 16 décembre 1985 sur la protection de l'air2) (OPair),
-sur proposition du Conseil-exécutif,
+
+vu l'article 36 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (loi sur la protection de l'environnement, LPE)[^1] et l'article 35 de l'ordonnance fédérale du 16 décembre 1985 sur la protection de l'air (OPair)[^2],
+
+sur proposition du Conseil-exécutif, \*
+
 arrête:
 
-1 Champ d'application
-Art. 1
-1
-La présente loi règle l'exécution du droit fédéral en matière de protection de
-l'air et complète ce droit.
+# 1 Champ d'application
 
-2 Prescriptions complémentaires de droit cantonal
-Art. 2 Principe
-1
-Les activités en plein air ne doivent pas provoquer de pollution atmosphérique
-nuisible ou incommodante.
-2
+###### Art. 1
 
-La pollution atmosphérique est incommodante lorsqu'elle gêne exagérément
-le bien-être de l'homme.
-Art. 3 Exploitations agricoles
-1
-Les odeurs qui émanent normalement d'une exploitation agricole, qui est gérée selon les règles et les usages, ne sont pas réputées incommodantes.
-2
+<sup>1</sup> La présente loi règle l'exécution du droit fédéral en matière de protection de l'air et complète ce droit.
 
-Lors de la fumure, il convient de tenir compte des particularités locales et de
-choisir un moment qui permet d'éviter des effets incommodants.
+# 2 Prescriptions complémentaires de droit cantonal
 
-1)
+###### Art. 2–3 \*…
 
-RS 814.01
-RS 814.318.142.1
-* Tableaux des modifications à la fin du document
-1990 d 33 | f 35
-2)
+###### Art. 4 \* Incinération de déchets en plein air
 
-823.1
+<sup>1</sup> Les communes peuvent édicter des prescriptions plus strictes que celles des articles 30c LPE[^3] et 26b OPair[^4] sur l'incinération en plein air des déchets naturels provenant des forêts, des champs et des jardins, ou interdire totalement ce type d'incinération. \*
 
-2
+###### Art. 5 \*…
 
-Art. 4 * Incinération de déchets en plein air
-1
-Les communes peuvent édicter des prescriptions plus strictes que celles des
-articles 30c LPE3) et 26a OPair4) sur l'incinération des déchets en plein air, ou
-interdire totalement ce type d'incinération.
-Art. 5 * …
-Art. 6 3. Feux aux fins d'exercice
-1
-Il est permis de faire du feu en plein air aux fins d'exercice et de démonstration, à condition d'employer des combustibles au sens de l'annexe 5 OPair 5); il
-est interdit d'employer de l'huile de chauffage «moyenne» ou «lourde».
+###### Art. 6 Feux aux fins d'exercice \*
 
-3 Exécution
-Art. 7 Conseil-exécutif
-1
-Le Conseil-exécutif
-a
-b
-c
-d
+<sup>1</sup> Il est permis de faire du feu en plein air aux fins d'exercice et de démonstration, à condition d'employer des combustibles au sens de l'annexe 5 OPair[^5]; il est interdit d'employer de l'huile de chauffage «moyenne» ou «lourde».
 
-désigne les communes pour lesquelles il faut élaborer des plans de mesures au sens de l'article 31 OPair6);
-approuve les plans de mesures, à moins qu'une autorité fédérale ne soit
-compétente;
-édicte des prescriptions plus sévères pour les zones et les périodes caractérisées par une pollution atmosphérique en forte augmentation;
-édicte par voie d'ordonnance les dispositions d'exécution de la présente
-loi.
+# 3 Exécution
 
-Art. 8 Direction de l’économie, de l’énergie et de l’environnement *
-1
-La Direction de l’économie, de l’énergie et de l’environnement exerce la surveillance de l'exécution. *
-2
+###### Art. 7 Conseil-exécutif
 
-Elle examine les plans de mesures en faisant appel aux Directions concernées. *
-3
+<sup>1</sup> Le Conseil-exécutif
 
-Elle peut déléguer contractuellement des tâches aux communes, en particulier:
-a * l'exécution des dispositions sur les émissions au sens des articles 3 à 16
-OPair7);
-3)
-4)
-5)
-6)
-7)
+- a désigne les communes pour lesquelles il faut élaborer des plans de mesures au sens de l'article 31 OPair[^6];
+- b approuve les plans de mesures, à moins qu'une autorité fédérale ne soit compétente;
+- c édicte des prescriptions plus sévères pour les zones et les périodes caractérisées par une pollution atmosphérique en forte augmentation;
+- d édicte par voie d'ordonnance les dispositions d'exécution de la présente loi.
 
-RS 814.01
-RS 814.318.142.1
-RS 814.318.142.1
-RS 814.318.142.1
-RS 814.318.142.1
+###### Art. 8 Direction de l’économie, de l’énergie et de l’environnement \*
 
-3
+<sup>1</sup> La Direction de l’économie, de l’énergie et de l’environnement exerce la surveillance de l'exécution. \*
 
-823.1
+<sup>2</sup> Elle examine les plans de mesures en faisant appel aux Directions concernées. \*
 
-b
+<sup>3</sup> Elle peut déléguer contractuellement des tâches aux communes, en particulier:
 
-l'établissement et la mise à jour de relevés sur les sources et les auteurs
-de pollutions atmosphériques;
-la surveillance constante ou périodique de la pollution atmosphérique
-dans des communes où les immissions sont excessives.
+- a \* l'exécution des dispositions sur les émissions au sens des articles 3 à 16 OPair[^7];
+- b l'établissement et la mise à jour de relevés sur les sources et les auteurs de pollutions atmosphériques;
+- c la surveillance constante ou périodique de la pollution atmosphérique dans des communes où les immissions sont excessives.
 
-c
+###### Art. 9 \* Service compétent
 
-Art. 9 * Service compétent
-1
-Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement *
-a
+<sup>1</sup> Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement \*
 
-est le service cantonal spécialisé de la protection de l'air au sens de l'article 42 LPE8);
-b
-dirige l'élaboration des plans de mesures et assure la coordination entre
-les communes concernées et les services cantonaux compétents.
-2
-Il est chargé de l'exécution des prescriptions sur la protection de l'air, sauf
-disposition contraire.
-Art. 10 Communes
-1
-Les communes
-a
-b
-c
+- a est le service cantonal spécialisé de la protection de l'air au sens de l'article 42 LPE[^8];
+- b dirige l'élaboration des plans de mesures et assure la coordination entre les communes concernées et les services cantonaux compétents.
 
-contrôlent les foyers alimentés à l'huile de chauffage «extra-légère» et au
-gaz dont la puissance calorifique ne dépasse pas un mégawatt selon
-l'OPair9);
-exécutent les articles 2 à 6 de la présente loi;
-sont chargées de l'exécution si des tâches au sens de l'article 8 leur sont
-déléguées.
+<sup>2</sup> Il est chargé de l'exécution des prescriptions sur la protection de l'air, sauf disposition contraire.
 
-Art. 11 Organes de police
-1
-Les autorités cantonales et communales peuvent faire appel aux organes de
-police pour exécuter la présente loi, si elles ne peuvent faire respecter les
-ordres d'une autre manière.
-Art. 12 Procédure d'octroi d'autorisation
-1
-Les autorités compétentes pour délivrer des autorisations doivent veiller à ce
-que les prescriptions sur la protection de l'air soient respectées dans les procédures d'octroi des autorisations.
+###### Art. 10 Communes
 
-8)
-9)
+<sup>1</sup> Les communes
 
-RS 814.01
-RS 814.318.142.1
+- a \*…
+- b \* exécutent les articles 4 et 6;
+- c sont chargées de l'exécution si des tâches au sens de l'article 8 leur sont déléguées.
 
-823.1
+###### Art. 11 Organes de police
 
-4
+<sup>1</sup> Les autorités cantonales et communales peuvent faire appel aux organes de police pour exécuter la présente loi, si elles ne peuvent faire respecter les ordres d'une autre manière.
 
-4 Frais, instruments d'incitation et financement
-Art. 13 Principe de causalité
-1
-Celui qui est à l'origine d'une mesure prescrite par la présente loi en supporte
-les frais.
-Art. 14 Instruments d'incitation relevant de l'économie de marché
-1
-Le canton peut, par voie de décret, créer des attraits financiers et des instruments d'incitation relevant de l'économie de marché aux fins de promouvoir la
-protection de l'air.
-Art. 15 Emoluments
-1
-Les organes chargés de l'exécution peuvent percevoir des émoluments couvrant les frais engendrés par les autorisations, contrôles et prestations spéciales prévus par la présente loi.
-2
+###### Art. 12 Procédure d'octroi d'autorisation
 
-Le Conseil-exécutif fixe les modalités de détail et les limites d'émoluments par
-voie d'ordonnance. Il veille à ce que les travaux de contrôle respectent les principes de la proportionnalité et de l'emploi économe des fonds.
-Art. 16 Financement en cas de délégation de tâches
-1
-Le canton supporte les frais des tâches suivantes déléguées aux communes
-par la Direction de l’économie, de l’énergie et de l’environnement: *
-a * l'établissement et la mise à jour des relevés sur les sources et les auteurs
-de pollution atmosphérique selon l'article 8, alinéa 3, lettre b;
-b * la surveillance constante ou périodique de la pollution atmosphérique selon l'article 8, alinéa 3, lettre c.
-2
-Les communes peuvent présenter leurs décomptes au service compétent de
-la Direction de l’économie, de l’énergie et de l’environnement trimestriellement. *
-Art. 17 Subventions cantonales
-1
-Le canton couvre 70 pour cent des frais d'élaboration de plans de mesures.
-2
+<sup>1</sup> Les autorités compétentes pour délivrer des autorisations doivent veiller à ce que les prescriptions sur la protection de l'air soient respectées dans les procédures d'octroi des autorisations.
 
-Il peut couvrir entre 30 et 60 pour cent des frais engendrés par
+# 3a Protection des données \*
 
-a
-b
-c*
+###### Art. 12a \* Enregistrements vidéo de sources d'émission
 
-l'application des plans de mesures;
-la formation et le perfectionnement des personnes auxquelles sont
-confiées des tâches définies par la présente loi;
-les projets de recherche qui portent sur la protection de l'air dans le canton;
+<sup>1</sup> Si les faits ne peuvent pas être établis autrement, les autorités d'exécution peuvent effectuer au cas par cas et pour une durée limitée des enregistrements vidéo d'émissions provenant d'installations qui relèvent de la présente loi.
 
-5
-d
-3
+<sup>2</sup> Les vidéos inutilisées doivent être supprimées au plus tard trois mois après l'enregistrement.
 
-823.1
-les campagnes exceptionnelles en faveur de la protection de l'air.
-Les taux de subventionnement sont fixés
+###### Art. 12b \* Communication des données
 
-a
-par le Conseil-exécutif pour l'application des plans de mesures,
-b * par le service compétent de la Direction de l’économie, de l’énergie et de
-l’environnement pour les subventions selon l'alinéa 2, lettres b à d.
-Art. 18 Subventions fédérales
-1
-Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement réclame les subventions fédérales. *
-2
+<sup>1</sup> Le service compétent de la Direction de l'économie, de l'énergie et de l'environnement communique les données ayant trait au climat et à l'énergie, site compris, des installations qui relèvent de la présente loi, notamment de celles situées à l'intérieur de bâtiments
 
-Les subventions cantonales sont calculées après déduction des prestations
-de la Confédération.
-Art. 19 Avance
-1
-L'autorité chargée de fixer les subventions cantonales peut avancer sur demande jusqu'à 90 pour cent de la subvention.
-2
+- a aux autorités chargées de gérer le Registre fédéral des bâtiments et des logements;
+- b aux organes d'exécution communaux, cantonaux et fédéraux qui en ont besoin pour accomplir les tâches qui leur incombent en vertu de la législation en matière de climat ou d'énergie.
 
-Les subventions sont avancées, sur présentation du devis, pour certaines
-étapes du projet ou pour le projet global.
-Art. 20 Versements
-1
-Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement est chargé de tous les versements. *
+<sup>2</sup> Il peut communiquer des données au sens de l'alinéa 1 à des tiers qui les utilisent dans l'intérêt public dans le domaine du climat ou de l'énergie. La communication de données à des fins politiques ou publicitaires est exclue.
 
-5 Voies de droit et dispositions pénales
-Art. 21 Recours
-1
-Les décisions rendues par le service compétent de la Direction de l’économie,
-de l’énergie et de l’environnement et la commune peuvent, dans les 30 jours à
-compter de leur notification, faire l'objet d'un recours écrit et motivé devant la
-Direction de l’économie, de l’énergie et de l’environnement. *
-2
+###### Art. 12c \* Procédure d'appel
 
-…*
+<sup>1</sup> Pour accomplir les tâches que lui impartit la présente loi, le service compétent de la Direction de l'économie, de l'énergie et de l'environnement peut consulter les données du registre foncier sur les propriétés, les servitudes et l'état descriptif des immeubles par une procédure d'appel.
 
-3
+# 4 Frais, instruments d'incitation et financement
 
-Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)10) est applicable. *
+###### Art. 13 Principe de causalité
 
-10)
+<sup>1</sup> Celui qui est à l'origine d'une mesure prescrite par la présente loi en supporte les frais.
 
-RSB 155.21
+###### Art. 14 Instruments d'incitation relevant de l'économie de marché
 
-823.1
+<sup>1</sup> Le canton peut, par voie de décret, créer des attraits financiers et des instruments d'incitation relevant de l'économie de marché aux fins de promouvoir la protection de l'air.
 
-6
+###### Art. 15 Emoluments
 
-Art. 22 Peines
-1
-Celui qui contrevient intentionnellement aux articles 2 à 6 de la présente loi
-ou aux décisions rendues en vertu de ces dispositions est passible de
-l'amende. *
-2
+<sup>1</sup> Les organes chargés de l'exécution peuvent percevoir des émoluments couvrant les frais engendrés par les autorisations, contrôles et prestations spéciales prévus par la présente loi.
 
-Au surplus, les dispositions pénales des articles 60 à 62 LPE11) sont applicables.
-Art. 23 Poursuite pénale
-1
-La poursuite pénale incombe aux autorités ordinaires de poursuite pénale.
-2
+<sup>2</sup> Le Conseil-exécutif fixe les modalités de détail et les limites d'émoluments par voie d'ordonnance. Il veille à ce que les travaux de contrôle respectent les principes de la proportionnalité et de l'emploi économe des fonds.
 
-Les autorités cantonales et communales d'exécution ainsi que les organes de
-police dénoncent les contrevenants au ministère public compétent. *
-3
+###### Art. 16 Financement en cas de délégation de tâches
 
-La Direction de l’économie, de l’énergie et de l’environnement, le service
-compétent de la Direction de l’économie, de l’énergie et de l’environnement et
-les communes peuvent exercer les droits de partie en procédure pénale. *
-Art. 24 Communication de jugements
-1
-Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement doit être informé de tous les jugements pénaux rendus dans le domaine de la protection de l'air en vertu de la législation sur la protection de l'environnement. *
+<sup>1</sup> Le canton supporte les frais des tâches suivantes déléguées aux communes par la Direction de l’économie, de l’énergie et de l’environnement: \*
 
-6 Dispositions finales
-Art. 25 Abrogation de textes législatifs
-1
-Les textes législatifs suivants sont abrogés:
-a
-b
+- a \* l'établissement et la mise à jour des relevés sur les sources et les auteurs de pollution atmosphérique selon l'article 8, alinéa 3, lettre b;
+- b \* la surveillance constante ou périodique de la pollution atmosphérique selon l'article 8, alinéa 3, lettre c.
 
-la loi du 16 novembre 1978 sur la salubrité de l'air,
-le décret du 6 septembre 1979 sur la limitation de la pollution de l'air due
-aux foyers domestiques et industriels.
+<sup>2</sup> Les communes peuvent présenter leurs décomptes au service compétent de la Direction de l’économie, de l’énergie et de l’environnement trimestriellement. \*
 
-Art. 26 Entrée en vigueur
-1
-Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+###### Art. 17 Subventions cantonales
 
-Berne, le 16 novembre 1989
+<sup>1</sup> Le canton couvre 70 pour cent des frais d'élaboration de plans de mesures.
 
-11)
+<sup>2</sup> Il peut couvrir entre 30 et 60 pour cent des frais engendrés par
 
-RS 814.01
+- a l'application des plans de mesures;
+- b la formation et le perfectionnement des personnes auxquelles sont confiées des tâches définies par la présente loi;
+- c \* les projets de recherche qui portent sur la protection de l'air dans le canton;
+- d les campagnes exceptionnelles en faveur de la protection de l'air.
 
-Au nom du Grand Conseil,
-le vice-président: Rychen
-le chancelier: Nuspliger
+<sup>3</sup> Les taux de subventionnement sont fixés
 
-7
-ACE n° 1759 du 23 mai 1990:
-entrée en vigueur le 1er septembre 1990
-Approuvée par le Conseil fédéral le 23 février 1990
+- a par le Conseil-exécutif pour l'application des plans de mesures,
+- b \* par le service compétent de la Direction de l’économie, de l’énergie et de l’environnement pour les subventions selon l'alinéa 2, lettres b à d.
 
-823.1
+###### Art. 18 Subventions fédérales
 
-823.1
+<sup>1</sup> Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement réclame les subventions fédérales. \*
 
-8
+<sup>2</sup> Les subventions cantonales sont calculées après déduction des prestations de la Confédération.
+
+###### Art. 19 Avance
+
+<sup>1</sup> L'autorité chargée de fixer les subventions cantonales peut avancer sur demande jusqu'à 90 pour cent de la subvention.
+
+<sup>2</sup> Les subventions sont avancées, sur présentation du devis, pour certaines étapes du projet ou pour le projet global.
+
+###### Art. 20 Versements
+
+<sup>1</sup> Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement est chargé de tous les versements. \*
+
+# 5 Voies de droit et dispositions pénales
+
+###### Art. 20a \* Opposition
+
+<sup>1</sup> Les décisions rendues en vertu de la présente loi peuvent, dans les 30 jours à compter de leur notification, faire l’objet d’une opposition auprès de l’autorité qui a rendu la décision.
+
+<sup>2</sup> La procédure d'opposition est gratuite.
+
+<sup>3</sup> Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)[^9] est applicable.
+
+###### Art. 21 Recours
+
+<sup>1</sup> Les décisions sur opposition rendues en vertu de l'article 20a, alinéa 1 peuvent, dans les 30 jours à compter de leur notification, faire l'objet d'un recours devant la Direction de l’économie, de l’énergie et de l’environnement. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Au surplus, la LPJA est applicable. \*
+
+###### Art. 22 Peines
+
+<sup>1</sup> Quiconque contrevient intentionnellement aux articles 4 ou 6 de la présente loi ou aux décisions rendues en vertu de ces dispositions est passible de l'amende. \*
+
+<sup>2</sup> Au surplus, les dispositions pénales des articles 60 à 62 LPE[^10] sont applicables. \*
+
+###### Art. 23 Poursuite pénale
+
+<sup>1</sup> La poursuite pénale incombe aux autorités ordinaires de poursuite pénale.
+
+<sup>2</sup> Les autorités cantonales et communales d'exécution ainsi que les organes de police dénoncent les contrevenants au ministère public compétent. \*
+
+<sup>3</sup> La Direction de l’économie, de l’énergie et de l’environnement, le service compétent de la Direction de l’économie, de l’énergie et de l’environnement et les communes peuvent exercer les droits de partie en procédure pénale. \*
+
+###### Art. 24 Communication de jugements
+
+<sup>1</sup> Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement doit être informé de tous les jugements pénaux rendus dans le domaine de la protection de l'air en vertu de la législation sur la protection de l'environnement. \*
+
+# 6 Dispositions finales
+
+###### Art. 25 Abrogation de textes législatifs
+
+<sup>1</sup> Les textes législatifs suivants sont abrogés:
+
+- a la loi du 16 novembre 1978 sur la salubrité de l'air,
+- b le décret du 6 septembre 1979 sur la limitation de la pollution de l'air due aux foyers domestiques et industriels.
+
+###### Art. 26 Entrée en vigueur
+
+<sup>1</sup> Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+
+Berne, le 16 novembre 1989 Au nom du Grand Conseil, le vice-président: Rychen le chancelier: Nuspliger
+
+ACE n° 1759 du 23 mai 1990: entrée en vigueur le 1<sup>er</sup> septembre 1990 Approuvée par le Conseil fédéral le 23 février 1990
 
 Tableau des modifications par date de décision
-Décision
-16.11.1989
-29.10.1997
-29.10.1997
-29.10.1997
-29.10.1997
-29.10.1997
-29.10.1997
-29.10.1997
-29.10.1997
-29.10.1997
-16.03.1998
-18.06.2003
 
-Entrée en vigueur
-01.01.1990
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1999
-01.06.2004
-
-18.06.2003
-18.06.2003
-14.12.2004
-10.04.2008
-10.04.2008
-11.06.2009
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-
-01.06.2004
-01.06.2004
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2011
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 9
-Art. 9 al. 1
-Art. 16 al. 2
-Art. 17 al. 3, b
-Art. 18 al. 1
-Art. 20 al. 1
-Art. 21 al. 1
-Art. 23 al. 3
-Art. 24 al. 1
-Art. 8 al. 2
-Titre de l'acte législatif
-Art. 4
-Art. 5
-Art. 22 al. 1
-Art. 21 al. 2
-Art. 21 al. 3
-Art. 23 al. 2
-Art. 8
-Art. 8 al. 1
-Art. 8 al. 3, a
-Art. 9 al. 1
-Art. 16 al. 1
-Art. 16 al. 1, a
-Art. 16 al. 1, b
-Art. 16 al. 2
-Art. 17 al. 2, c
-Art. 17 al. 3, b
-Art. 18 al. 1
-Art. 20 al. 1
-Art. 21 al. 1
-Art. 21 al. 3
-Art. 23 al. 3
-Art. 24 al. 1
-
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-1990 d 33 | f 35
-97-94
-97-94
-97-94
-97-94
-97-94
-97-94
-97-94
-97-94
-97-94
-98-57
-04-14
-
-modifié
-abrogé
-modifié
-abrogé
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-04-14
-04-14
-06-129
-08-109
-08-109
-09-147, 10-44
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-21-016
-
-9
-
-823.1
+| Décision |  | Entrée en vigueur |  | Elément |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 16.11.1989 |  | 01.01.1990 |  | Texte législatif |  | première version |  | 1990 d 33 \| f 35 |  |
+| 29.10.1997 |  | 01.01.1998 |  | Art. 9 |  | modifié |  | 97-94 |  |
+| 29.10.1997 |  | 01.01.1998 |  | Art. 9 al. 1 |  | modifié |  | 97-94 |  |
+| 29.10.1997 |  | 01.01.1998 |  | Art. 16 al. 2 |  | modifié |  | 97-94 |  |
+| 29.10.1997 |  | 01.01.1998 |  | Art. 17 al. 3, b |  | modifié |  | 97-94 |  |
+| 29.10.1997 |  | 01.01.1998 |  | Art. 18 al. 1 |  | modifié |  | 97-94 |  |
+| 29.10.1997 |  | 01.01.1998 |  | Art. 20 al. 1 |  | modifié |  | 97-94 |  |
+| 29.10.1997 |  | 01.01.1998 |  | Art. 21 al. 1 |  | modifié |  | 97-94 |  |
+| 29.10.1997 |  | 01.01.1998 |  | Art. 23 al. 3 |  | modifié |  | 97-94 |  |
+| 29.10.1997 |  | 01.01.1998 |  | Art. 24 al. 1 |  | modifié |  | 97-94 |  |
+| 16.03.1998 |  | 01.01.1999 |  | Art. 8 al. 2 |  | modifié |  | 98-57 |  |
+| 18.06.2003 |  | 01.06.2004 |  | Titre de l'acte législatif |  | modifié |  | 04-14 |  |
+| 18.06.2003 |  | 01.06.2004 |  | Art. 4 |  | modifié |  | 04-14 |  |
+| 18.06.2003 |  | 01.06.2004 |  | Art. 5 |  | abrogé |  | 04-14 |  |
+| 14.12.2004 |  | 01.01.2007 |  | Art. 22 al. 1 |  | modifié |  | 06-129 |  |
+| 10.04.2008 |  | 01.01.2009 |  | Art. 21 al. 2 |  | abrogé |  | 08-109 |  |
+| 10.04.2008 |  | 01.01.2009 |  | Art. 21 al. 3 |  | modifié |  | 08-109 |  |
+| 11.06.2009 |  | 01.01.2011 |  | Art. 23 al. 2 |  | modifié |  | 09-147, 10-44 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 8 |  | titre modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 8 al. 1 |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 8 al. 3, a |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 9 al. 1 |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 16 al. 1 |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 16 al. 1, a |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 16 al. 1, b |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 16 al. 2 |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 17 al. 2, c |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 17 al. 3, b |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 18 al. 1 |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 20 al. 1 |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 21 al. 1 |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 21 al. 3 |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 23 al. 3 |  | modifié |  | 21-016 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 24 al. 1 |  | modifié |  | 21-016 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Préambule |  | modifié |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 2 |  | abrogé |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 3 |  | abrogé |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 4 al. 1 |  | modifié |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 6 |  | titre modifié |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 10 al. 1, a |  | abrogé |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 10 al. 1, b |  | modifié |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Titre 3a |  | introduit |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 12a |  | introduit |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 12b |  | introduit |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 12c |  | introduit |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 20a |  | introduit |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 21 al. 1 |  | modifié |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 21 al. 3 |  | modifié |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 22 al. 1 |  | modifié |  | 23-080 |  |
+| 08.03.2023 |  | 01.08.2025 |  | Art. 22 al. 2 |  | modifié |  | 23-080 |  |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément |  | Décision |  | Entrée en vigueur |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Texte législatif |  | 16.11.1989 |  | 01.01.1990 |  | première version |  | 1990 d 33 \| f 35 |  |
+| Titre de l'acte législatif |  | 18.06.2003 |  | 01.06.2004 |  | modifié |  | 04-14 |  |
+| Préambule |  | 08.03.2023 |  | 01.08.2025 |  | modifié |  | 23-080 |  |
+| Art. 2 |  | 08.03.2023 |  | 01.08.2025 |  | abrogé |  | 23-080 |  |
+| Art. 3 |  | 08.03.2023 |  | 01.08.2025 |  | abrogé |  | 23-080 |  |
+| Art. 4 |  | 18.06.2003 |  | 01.06.2004 |  | modifié |  | 04-14 |  |
+| Art. 4 al. 1 |  | 08.03.2023 |  | 01.08.2025 |  | modifié |  | 23-080 |  |
+| Art. 5 |  | 18.06.2003 |  | 01.06.2004 |  | abrogé |  | 04-14 |  |
+| Art. 6 |  | 08.03.2023 |  | 01.08.2025 |  | titre modifié |  | 23-080 |  |
+| Art. 8 |  | 17.02.2021 |  | 01.04.2021 |  | titre modifié |  | 21-016 |  |
+| Art. 8 al. 1 |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 8 al. 2 |  | 16.03.1998 |  | 01.01.1999 |  | modifié |  | 98-57 |  |
+| Art. 8 al. 3, a |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 9 |  | 29.10.1997 |  | 01.01.1998 |  | modifié |  | 97-94 |  |
+| Art. 9 al. 1 |  | 29.10.1997 |  | 01.01.1998 |  | modifié |  | 97-94 |  |
+| Art. 9 al. 1 |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 10 al. 1, a |  | 08.03.2023 |  | 01.08.2025 |  | abrogé |  | 23-080 |  |
+| Art. 10 al. 1, b |  | 08.03.2023 |  | 01.08.2025 |  | modifié |  | 23-080 |  |
+| Titre 3a |  | 08.03.2023 |  | 01.08.2025 |  | introduit |  | 23-080 |  |
+| Art. 12a |  | 08.03.2023 |  | 01.08.2025 |  | introduit |  | 23-080 |  |
+| Art. 12b |  | 08.03.2023 |  | 01.08.2025 |  | introduit |  | 23-080 |  |
+| Art. 12c |  | 08.03.2023 |  | 01.08.2025 |  | introduit |  | 23-080 |  |
+| Art. 16 al. 1 |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 16 al. 1, a |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 16 al. 1, b |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 16 al. 2 |  | 29.10.1997 |  | 01.01.1998 |  | modifié |  | 97-94 |  |
+| Art. 16 al. 2 |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 17 al. 2, c |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 17 al. 3, b |  | 29.10.1997 |  | 01.01.1998 |  | modifié |  | 97-94 |  |
+| Art. 17 al. 3, b |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 18 al. 1 |  | 29.10.1997 |  | 01.01.1998 |  | modifié |  | 97-94 |  |
+| Art. 18 al. 1 |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 20 al. 1 |  | 29.10.1997 |  | 01.01.1998 |  | modifié |  | 97-94 |  |
+| Art. 20 al. 1 |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 20a |  | 08.03.2023 |  | 01.08.2025 |  | introduit |  | 23-080 |  |
+| Art. 21 al. 1 |  | 29.10.1997 |  | 01.01.1998 |  | modifié |  | 97-94 |  |
+| Art. 21 al. 1 |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 21 al. 1 |  | 08.03.2023 |  | 01.08.2025 |  | modifié |  | 23-080 |  |
+| Art. 21 al. 2 |  | 10.04.2008 |  | 01.01.2009 |  | abrogé |  | 08-109 |  |
+| Art. 21 al. 3 |  | 10.04.2008 |  | 01.01.2009 |  | modifié |  | 08-109 |  |
+| Art. 21 al. 3 |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 21 al. 3 |  | 08.03.2023 |  | 01.08.2025 |  | modifié |  | 23-080 |  |
+| Art. 22 al. 1 |  | 14.12.2004 |  | 01.01.2007 |  | modifié |  | 06-129 |  |
+| Art. 22 al. 1 |  | 08.03.2023 |  | 01.08.2025 |  | modifié |  | 23-080 |  |
+| Art. 22 al. 2 |  | 08.03.2023 |  | 01.08.2025 |  | modifié |  | 23-080 |  |
+| Art. 23 al. 2 |  | 11.06.2009 |  | 01.01.2011 |  | modifié |  | 09-147, 10-44 |  |
+| Art. 23 al. 3 |  | 29.10.1997 |  | 01.01.1998 |  | modifié |  | 97-94 |  |
+| Art. 23 al. 3 |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
+| Art. 24 al. 1 |  | 29.10.1997 |  | 01.01.1998 |  | modifié |  | 97-94 |  |
+| Art. 24 al. 1 |  | 17.02.2021 |  | 01.04.2021 |  | modifié |  | 21-016 |  |
 
-Modification
-
-Référence ROB
-
-16.11.1989
-18.06.2003
-
-Entrée en vigueur
-01.01.1990
-01.06.2004
-
-Texte législatif
-Titre de l'acte législatif
-Art. 4
-Art. 5
-Art. 8
-Art. 8 al. 1
-Art. 8 al. 2
-Art. 8 al. 3, a
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 1
-Art. 16 al. 1
-Art. 16 al. 1, a
-Art. 16 al. 1, b
-Art. 16 al. 2
-Art. 16 al. 2
-Art. 17 al. 2, c
-Art. 17 al. 3, b
-Art. 17 al. 3, b
-Art. 18 al. 1
-Art. 18 al. 1
-Art. 20 al. 1
-Art. 20 al. 1
-Art. 21 al. 1
-Art. 21 al. 1
-Art. 21 al. 2
-Art. 21 al. 3
-Art. 21 al. 3
-Art. 22 al. 1
-Art. 23 al. 2
-Art. 23 al. 3
-Art. 23 al. 3
-Art. 24 al. 1
-Art. 24 al. 1
-
-première version
-modifié
-
-1990 d 33 | f 35
-04-14
-
-18.06.2003
-18.06.2003
-17.02.2021
-17.02.2021
-16.03.1998
-17.02.2021
-29.10.1997
-29.10.1997
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-29.10.1997
-17.02.2021
-17.02.2021
-29.10.1997
-17.02.2021
-29.10.1997
-17.02.2021
-29.10.1997
-17.02.2021
-29.10.1997
-17.02.2021
-10.04.2008
-10.04.2008
-17.02.2021
-14.12.2004
-11.06.2009
-29.10.1997
-17.02.2021
-29.10.1997
-17.02.2021
-
-01.06.2004
-01.06.2004
-01.04.2021
-01.04.2021
-01.01.1999
-01.04.2021
-01.01.1998
-01.01.1998
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.01.1998
-01.04.2021
-01.04.2021
-01.01.1998
-01.04.2021
-01.01.1998
-01.04.2021
-01.01.1998
-01.04.2021
-01.01.1998
-01.04.2021
-01.01.2009
-01.01.2009
-01.04.2021
-01.01.2007
-01.01.2011
-01.01.1998
-01.04.2021
-01.01.1998
-01.04.2021
-
-modifié
-abrogé
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-04-14
-04-14
-21-016
-21-016
-98-57
-21-016
-97-94
-97-94
-21-016
-21-016
-21-016
-21-016
-97-94
-21-016
-21-016
-97-94
-21-016
-97-94
-21-016
-97-94
-21-016
-97-94
-21-016
-08-109
-08-109
-21-016
-06-129
-09-147, 10-44
-97-94
-21-016
-97-94
-21-016
+[^1]: RS 814.01
+[^2]: RS 814.318.142.1
+[^3]: RS 814.01
+[^4]: RS 814.318.142.1
+[^5]: RS 814.318.142.1
+[^6]: RS 814.318.142.1
+[^7]: RS 814.318.142.1
+[^8]: RS 814.01
+[^9]: RSB 155.21
+[^10]: RS 814.01
