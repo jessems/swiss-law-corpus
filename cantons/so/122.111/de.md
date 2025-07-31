@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.111"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2017-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.111/versions/4627/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.111/versions/5526/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16347"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsgesetz RVOG)
 
-Vom 07.02.1999 (Stand 01.10.2017)
+Vom 07.02.1999 (Stand 01.08.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -89,16 +89,29 @@ beschliesst:
 
 # 2. Staatsschreiber oder Staatsschreiberin
 
-###### § 11 Funktion
+###### § 11 Funktion und Aufgaben\*
 
 <sup>1</sup> Der Staatsschreiber oder die Staatsschreiberin
 
 - a) ist der Stabschef oder die Stabschefin des Regierungsrates;
 - b) gewährleistet die Verbindung zum Kantonsrat;
-- c) unterstützt die Vorsitzenden von Kantonsrat und Regierungsrat in der gegenseitigen Koordination der Aufgaben;
-- d) erfüllt Stabsaufgaben für den Kantonsrat nach Massgabe des Kantonsratsgesetzes[^4].
+- c)\* stellt gemeinsam mit dem Ratssekretär oder der Ratssekretärin die Koordination der Aufgaben von Kantonsrat und Regierungsrat sicher;
+- d)\* erfüllt die ihm oder ihr durch Gesetz oder Verordnung übertragenen Aufgaben.
 
 <sup>2</sup> Er oder sie nimmt an den Sitzungen des Regierungsrates mit beratender Stimme teil.
+
+###### § 11<sup>bis</sup>\* Anstellung und Unterstellung
+
+<sup>1</sup> Der Regierungsrat stellt den Staatsschreiber oder die Staatsschreiberin und seine oder ihre Stellvertretung an.
+
+<sup>2</sup> Der Staatsschreiber oder die Staatsschreiberin ist dem Regierungsrat unterstellt. Der Landammann oder die Frau Landammann nimmt gegenüber dem Staatsschreiber oder der Staatsschreiberin die personellen Belange wahr und stellt dem Regierungsrat die erforderlichen Anträge.
+
+###### § 11<sup>ter</sup>\* Anstellungsvoraussetzungen
+
+<sup>1</sup> Als Staatsschreiber, Staatsschreiberin oder seine beziehungsweise ihre Stellvertretung kann angestellt werden, wer im Kanton Solothurn stimmberechtigt ist und
+
+- a) ein juristisches Universitätsstudium abgeschlossen hat oder
+- b) ein anderes Universitätsstudium abgeschlossen hat und sich über fundierte staats- und verwaltungsrechtliche Kenntnisse ausweist.
 
 # 3. Verwaltung
 
@@ -227,6 +240,14 @@ Einzelheiten regelt die Spezialgesetzgebung.
 
 <sup>4</sup> Der Regierungsrat oder in seinem Auftrag das zuständige Departement oder die Staatskanzlei kann den Vertretern oder Vertreterinnen bezüglich Wahrnehmung von Aufgaben nach Absatz 3 Weisungen erteilen, insbesondere auch über die Ausübung des Stimmrechts im Einzelfall.
 
+# 3<sup>bis</sup>. Amtsperiode\*
+
+###### § 27<sup>bis</sup>\* Beginn und Ende der Amtsperiode
+
+<sup>1</sup> Die Amtsperiode des Regierungsrates beginnt jeweils am 1. August nach den Kantons- und Regierungsratswahlen und endet vier Jahre später am 31. Juli.
+
+<sup>2</sup> Dasselbe gilt für Kommissionen und Behörden, welche der Regierungsrat für eine Amtsperiode wählt, Leitungs- und Aufsichtsorgane der mittelbaren Verwaltung sowie Kantonsvertretungen in Organisationen des öffentlichen oder privaten Rechts. Vorbehalten bleiben abweichende Regelungen durch die Spezialgesetzgebung beziehungsweise durch Organisationen des öffentlichen oder privaten Rechts.
+
 # 4. Schlussbestimmungen
 
 ###### § 28 Verhältnis zum bisherigen Recht
@@ -245,9 +266,9 @@ Einzelheiten regelt die Spezialgesetzgebung.
 
 <sup>1</sup> Folgende Erlasse sind aufgehoben:
 
-- a) Geschäftsreglement des Regierungsrates vom 10. September 1969[^5];
-- b) Gesetz betreffend die Einführung des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs vom 6. September 1891[^6];
-- c) Verordnung über die Bildung von fünf Departementen in der kantonalen Zentralverwaltung vom 27. Juni 1995[^7].
+- a) Geschäftsreglement des Regierungsrates vom 10. September 1969[^4];
+- b) Gesetz betreffend die Einführung des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs vom 6. September 1891[^5];
+- c) Verordnung über die Bildung von fünf Departementen in der kantonalen Zentralverwaltung vom 27. Juni 1995[^6].
 
 ###### § 31 Inkrafttreten
 
@@ -287,6 +308,13 @@ GS 94, 756
 | 09.05.2017 | 01.10.2017 | § 1 Abs. 4 | geändert | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 26 Abs. 4<sup>bis</sup> | eingefügt | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 26 Abs. 5 | aufgehoben | GS 2017, 19 |
+| 19.03.2024 | 01.08.2025 | § 11 | Sachüberschrift geändert | GS 2024, 6 |
+| 19.03.2024 | 01.08.2025 | § 11 Abs. 1, c) | geändert | GS 2024, 6 |
+| 19.03.2024 | 01.08.2025 | § 11 Abs. 1, d) | geändert | GS 2024, 6 |
+| 19.03.2024 | 01.08.2025 | § 11<sup>bis</sup> | eingefügt | GS 2024, 6 |
+| 19.03.2024 | 01.08.2025 | § 11<sup>ter</sup> | eingefügt | GS 2024, 6 |
+| 27.03.2024 | 01.08.2025 | Titel 3<sup>bis</sup>. | eingefügt | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | § 27<sup>bis</sup> | eingefügt | GS 2024, 10 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -296,6 +324,11 @@ GS 94, 756
 | § 1 Abs. 4 | 24.06.2004 | 01.08.2005 | geändert | - |
 | § 1 Abs. 4 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 7 | 21.02.2001 | 01.01.2003 | aufgehoben | - |
+| § 11 | 19.03.2024 | 01.08.2025 | Sachüberschrift geändert | GS 2024, 6 |
+| § 11 Abs. 1, c) | 19.03.2024 | 01.08.2025 | geändert | GS 2024, 6 |
+| § 11 Abs. 1, d) | 19.03.2024 | 01.08.2025 | geändert | GS 2024, 6 |
+| § 11<sup>bis</sup> | 19.03.2024 | 01.08.2025 | eingefügt | GS 2024, 6 |
+| § 11<sup>ter</sup> | 19.03.2024 | 01.08.2025 | eingefügt | GS 2024, 6 |
 | § 12 Abs. 1 | 03.09.2003 | 01.01.2005 | geändert | - |
 | § 13 | 03.09.2003 | 01.01.2005 | aufgehoben | - |
 | § 15 | 03.09.2003 | 01.01.2005 | totalrevidiert | - |
@@ -306,11 +339,12 @@ GS 94, 756
 | § 26 Abs. 4<sup>bis</sup> | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 26 Abs. 5 | 09.05.2017 | 01.10.2017 | aufgehoben | GS 2017, 19 |
 | § 27 Abs. 3<sup>bis</sup> | 03.09.2003 | 01.01.2005 | eingefügt | - |
+| Titel 3<sup>bis</sup>. | 27.03.2024 | 01.08.2025 | eingefügt | GS 2024, 10 |
+| § 27<sup>bis</sup> | 27.03.2024 | 01.08.2025 | eingefügt | GS 2024, 10 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 126.1.
 [^3]: BGS 124.11.
-[^4]: BGS 121.1.
-[^5]: GS 84, 330 (BGS 122.11).
-[^6]: GS 61, 46 (BGS 123.31).
-[^7]: GS 93, 596 (BGS 122.220).
+[^4]: GS 84, 330 (BGS 122.11).
+[^5]: GS 61, 46 (BGS 123.31).
+[^6]: GS 93, 596 (BGS 122.220).
