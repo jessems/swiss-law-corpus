@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "413.100"
 title: "Allgemeines Reglement über die Mittelschulen"
 lang: "fr"
-version: "2012-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/413.100/versions/1738/show_as_json"
+version: "2025-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.100/versions/3507/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19294"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>général concernant les établissements de l'enseignement secondaire du deuxième degré
 
-du 17.12.2003 (état 01.09.2012)
+du 17.12.2003 (état 01.08.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -181,12 +181,15 @@ ordonne:
 - b) de fumer à l'intérieur de l'établissement et dans le périmètre de l'école, sauf dans les endroits spécialement prévus à cet effet;
 - c) de détenir ou de distribuer des publications dont le contenu est prohibé par les dispositions spécifiques en la matière;
 - d) de notamment détenir, vendre, distribuer ou consommer des stupéfiants au sens des dispositions spécifiques;
-- e) de détenir des objets et des produits dangereux.
+- e) \* de détenir des armes ou des répliques d’armes, des objets et des produits dangereux;
+- e<sup>bis</sup>) \* d'utiliser un téléphone portable ou tout autre appareil électronique à des fins privées durant le temps d'enseignement, sous réserve de l’alinéa 4 du présent article. Cette interdiction s’applique dans l’ensemble du périmètre de l’établissement scolaire (notamment les classes, locaux sanitaires, salles de sport). Elle s'applique également durant les intercours, ainsi que lors de sorties ou d'événements scolaires.
 - f) \* …
 
 <sup>2</sup> La violation de ces interdictions est toujours motif de sanction.
 
 <sup>3</sup> … \*
+
+<sup>4</sup> Concernant les téléphones portables et les appareils électroniques privés, les enseignants peuvent autoriser leur utilisation pour certaines séquences pédagogiques dans le cadre de la mise en œuvre du plan d’études. La direction définit des espaces où l’utilisation d’un téléphone portable ou d’un appareil électronique privé est autorisée. \*
 
 ###### Art. 23 Responsabilité des élèves
 
@@ -285,6 +288,9 @@ RCV BO/Abl. 3/2004
 | 20.07.2012 | 01.09.2012 | Art. 23 al. 3 | introduit | BO/Abl. 31/2012 |
 | 20.07.2012 | 01.09.2012 | Art. 25 al. 1, c), 3. | modifié | BO/Abl. 31/2012 |
 | 20.07.2012 | 01.09.2012 | Art. 26 al. 1 | modifié | BO/Abl. 31/2012 |
+| 20.08.2025 | 01.08.2025 | Art. 22 al. 1, e) | modifié | RO/AGS 2025-078 |
+| 20.08.2025 | 01.08.2025 | Art. 22 al. 1, e<sup>bis</sup>) | introduit | RO/AGS 2025-078 |
+| 20.08.2025 | 01.08.2025 | Art. 22 al. 4 | introduit | RO/AGS 2025-078 |
 
 # Tableau des modifications par disposition
 
@@ -311,8 +317,11 @@ RCV BO/Abl. 3/2004
 | Art. 19 | 20.07.2012 | 01.09.2012 | titre modifié | BO/Abl. 31/2012 |
 | Art. 19 al. 2 | 20.07.2012 | 01.09.2012 | introduit | BO/Abl. 31/2012 |
 | Art. 21 al. 3 | 20.07.2012 | 01.09.2012 | introduit | BO/Abl. 31/2012 |
+| Art. 22 al. 1, e) | 20.08.2025 | 01.08.2025 | modifié | RO/AGS 2025-078 |
+| Art. 22 al. 1, e<sup>bis</sup>) | 20.08.2025 | 01.08.2025 | introduit | RO/AGS 2025-078 |
 | Art. 22 al. 1, f) | 20.07.2012 | 01.09.2012 | abrogé | BO/Abl. 31/2012 |
 | Art. 22 al. 3 | 20.07.2012 | 01.09.2012 | abrogé | BO/Abl. 31/2012 |
+| Art. 22 al. 4 | 20.08.2025 | 01.08.2025 | introduit | RO/AGS 2025-078 |
 | Art. 23 al. 2 | 20.07.2012 | 01.09.2012 | introduit | BO/Abl. 31/2012 |
 | Art. 23 al. 3 | 20.07.2012 | 01.09.2012 | introduit | BO/Abl. 31/2012 |
 | Art. 25 al. 1, c), 3. | 20.07.2012 | 01.09.2012 | modifié | BO/Abl. 31/2012 |
