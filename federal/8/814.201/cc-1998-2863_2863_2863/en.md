@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Waters Protection Ordinance of 28 October 1998 (WPO)"
 short: "WPO"
 lang: "en"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20250101/en/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20250101-en-xml-1.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20250801/en/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20250801-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Waters Protection Ordinance
 
 (WPO)
 
-of 28 October 1998 (Status as of 1 January 2025)
+of 28 October 1998 (Status as of 1 August 2025)
 
 The Swiss Federal Council,
 
@@ -40,42 +40,42 @@ ordains:
 
 This Ordinance regulates:
 
-- a. ecological goals for waters;
-- b. requirements on water quality;
-- c. disposal of waste water;
-- d. disposal of sewage sludge;
-- e. requirements for animal husbandry farms;
-- f. protection of waters in terms of area planning;
-- g. maintenance of appropriate residual flow;
-- h.[^3] prevention and remediation of other harmful effects on waters;
-- i. granting of federal contributions.
+- a. the ecological goals for waters;
+- b. the requirements on water quality;
+- c. the disposal of wastewater;
+- d. the disposal of sewage sludge;
+- e. the requirements for animal husbandry farms;
+- f. the protection of waters in terms of area planning;
+- g. the maintenance of appropriate residual flow;
+- h.[^3] the prevention and remediation of other harmful effects on waters;
+- i. the payment of federal contributions.
 
 <sup>2</sup> The Ordinance applies to radioactive substances, insofar as such substances have biological effects resulting from their chemical characteristics. Insofar as these substances have biological effects resulting from radiation, the legislation on radiation protection and nuclear energy applies.
 
-# Chapter 2 Disposal of Waste Water
+# Chapter 2 Disposal of Wastewater
 
-## Section 1 Differentiation between Polluted and Non-Polluted Waste Water
+## Section 1 Differentiation between Polluted and Non-Polluted Wastewater
 
 ###### Art. 3
 
 <sup>1</sup>
 
-The authorities shall assess whether waste water entering a body of water by way of discharge or infiltration is considered to be polluted or non-polluted, taking account of:
+The authorities shall assess whether wastewater entering a body of water by way of discharge or infiltration is considered to be polluted or non-polluted, taking account of:
 
-- a. the type, the amount, the characteristics and the temporal occurrence of potential water pollutants substances in the waste water;
+- a. the type, the amount, the characteristics and the temporal occurrence of potential water pollutants substances in the wastewater;
 - b. the condition of the receiving waters.
 
 <sup>2</sup>
 
-During infiltration of waste water, they shall also take account of whether:
+During infiltration of wastewater, they shall also take account of whether:
 
-- a. waste water can be polluted because of existing soil pollution or the unsaturated subsoil;
-- b.[^4] waste water is sufficiently purified in the soil or in the unsaturated subsoil;
+- a. wastewater can be polluted because of existing soil pollution or the unsaturated subsoil;
+- b.[^4] wastewater is sufficiently purified in the soil or in the unsaturated subsoil;
 - c. guide values under the Ordinance of 1 July 1998[^5] on the Pollution of Soil (SoilPO) can be maintained in the long term**,** excepting infiltration into a plant intended for this purpose**,** or onto roads next to embankments or grass verges.
 
 <sup>3</sup>
 
-Precipitation water running off built-up or sealed surfaces is as a rule considered to be non-polluted waste water if it:
+Precipitation water running off built-up or sealed surfaces is as a rule considered to be non-polluted wastewater if it:
 
 - a. originates from roof surfaces;
 - b.[^6] originates from roads, paths and areas on which no substantial amounts of potential water pollutants are unloaded, processed and stored and if they are sufficiently purified by infiltration into the ground. In assessing whether amounts of substances are substantial, the risk of accidents must be taken into consideration;
@@ -91,11 +91,11 @@ Precipitation water running off built-up or sealed surfaces is as a rule conside
 
 The RDP determines in particular:
 
-- a. the locations of waste water treatment plants and areas which are to be joined to them;
-- b. which and to what extent surface waters are suitable for the discharge of waste water, particularly that arising from precipitation;
-- c. the waste water treatment plants for which requirements in respect of discharge of waste water must be stricter or supplemented.
+- a. the locations of wastewater treatment plants and areas which are to be joined to them;
+- b. which and to what extent surface waters are suitable for the discharge of wastewater, particularly that arising from precipitation;
+- c. the wastewater treatment plants for which requirements in respect of discharge of wastewater must be stricter or supplemented.
 
-<sup>3</sup> In drawing up the RDP, the authorities shall take account of spatial requirements of waters, flood protection and measures for waters protection other than waste water treatment.
+<sup>3</sup> In drawing up the RDP, the authorities shall take account of spatial requirements of waters, flood protection and measures for waters protection other than wastewater treatment.
 
 <sup>4</sup> The RDP is mandatory for planning and establishing of waters protection measures in communes.
 
@@ -109,13 +109,13 @@ The RDP determines in particular:
 
 The GDP shall specify as a minimum:
 
-- a. waste water treatment areas that must be served by public sewers;
-- b. areas in which precipitation water running off built-up or sealed surfaces must be disposed of separately from other waste water;
-- c. areas in which non-polluted waste water must be allowed to infiltrate;
-- d. areas in which non-polluted waste water must be discharged into surfacewaters;
-- e. measures by which non-polluted waste water with permanent flow must be kept away from waste water treatment plants;
-- f. the locations where waste water treatment plantsmust be set up, and withwhich treatment system and with what capacity;
-- g. areas in which systems other than waste water treatment plants must be used, and how, in these areas, waste water is to be disposed of.
+- a. wastewater treatment areas that must be served by public sewers;
+- b. areas in which precipitation water running off built-up or sealed surfaces must be disposed of separately from other wastewater;
+- c. areas in which non-polluted wastewater must be allowed to infiltrate;
+- d. areas in which non-polluted wastewater must be discharged into surfacewaters;
+- e. measures by which non-polluted wastewater with permanent flow must be kept away from wastewater treatment plants;
+- f. the locations where wastewater treatment plantsmust be set up, and withwhich treatment system and with what capacity;
+- g. areas in which systems other than wastewater treatment plants must be used, and how, in these areas, wastewater is to be disposed of.
 
 <sup>3</sup>
 
@@ -126,18 +126,18 @@ The GDP shall be adjusted if necessary:
 
 <sup>4</sup> It shall be accessible to the public.
 
-## Section 3 Discharge of Polluted Waste Water
+## Section 3 Discharge of Polluted Wastewater
 
 ###### Art. 6 Discharge into waters
 
-<sup>1</sup> The authorities shall authorise the discharge of polluted waste water into surfacewaters, drainage areas, underground rivers and streams if the requirements on discharge into waters according to Annex 3 are complied with.
+<sup>1</sup> The authorities shall authorise the discharge of polluted wastewater into surfacewaters, drainage areas, underground rivers and streams if the requirements on discharge into waters according to Annex 3 are complied with.
 
 <sup>2</sup>
 
 They shall set additional or stricter requirements, if:
 
-- a. the waters concerned by the discharge of waste water do not fulfil water quality requirements according to Annex 2 or if this is necessary to comply with international agreements or decisions; and
-- b. on the basis of investigation (Art. 47) it is certain that deficient water quality is largely due to discharge of waste water, and procedures necessary to comply are not disproportionate for the waste water treatment plant.
+- a. the waters concerned by the discharge of wastewater do not fulfil water quality requirements according to Annex 2 or if this is necessary to comply with international agreements or decisions; and
+- b. on the basis of investigation (Art. 47) it is certain that deficient water quality is largely due to discharge of wastewater, and procedures necessary to comply are not disproportionate for the wastewater treatment plant.
 
 <sup>3</sup> They may set additional or stricter requirements if the water quality according to Annex 2 is not sufficient for a specific use of the body of water concerned.
 
@@ -145,19 +145,19 @@ They shall set additional or stricter requirements, if:
 
 They may apply less stringent requirements if:
 
-- a. by reducing the amounts of waste water discharged, fewer potential water pollutants are discharged even though the concentrations allowed are higher; or
-- b. the environment as a whole is less impaired by the discharge of non-recyclable substances in industrial waste water than by another method of disposal; requirements on water quality according to Annex 2 and international agreements or decisions must be complied with.
+- a. by reducing the amounts of wastewater discharged, fewer potential water pollutants are discharged even though the concentrations allowed are higher; or
+- b. the environment as a whole is less impaired by the discharge of non-recyclable substances in industrial wastewater than by another method of disposal; requirements on water quality according to Annex 2 and international agreements or decisions must be complied with.
 
 ###### Art. 7 Discharge into public sewers
 
-<sup>1</sup> The authorities shall authorise discharge of waste water from industry according to Annex 3.2 or of other waste water according to Annex 3.3 into public sewers if the requirements of the relevant Annex are complied with.
+<sup>1</sup> The authorities shall authorise discharge of wastewater from industry according to Annex 3.2 or of other wastewater according to Annex 3.3 into public sewers if the requirements of the relevant Annex are complied with.
 
 <sup>2</sup>
 
-They shall set additional or stricter requirementsif by discharge of waste water:
+They shall set additional or stricter requirementsif by discharge of wastewater:
 
 - a. operation of public sewers may be restricted or disrupted;
-- b. in the case of waste water from the central waste water treatment plant, the requirements on discharge into a body of water are not met or may only be met by disproportionate measures, or could restrict or disrupt the operation of the plant in another way; or
+- b. in the case of wastewater from the central wastewater treatment plant, the requirements on discharge into a body of water are not met or may only be met by disproportionate measures, or could restrict or disrupt the operation of the plant in another way; or
 - c.[^8] ...
 - d. the operation of the plant in which sludge is incinerated may restricted or disrupted.
 
@@ -165,60 +165,60 @@ They shall set additional or stricter requirementsif by discharge of waste water
 
 They may apply less stringent requirements if:
 
-- a. by reducing the amounts of waste water discharged, fewer potential water pollutants are discharged even though the concentrations allowed are higher;
-- b. the environment as a whole will be less impaired by the discharge of non-recyclable substances in industrial waste water than by another disposal method**,**and in the case of waste water from the central waste water treatment plant**,** requirements on discharge into a body of water are met; or
-- c. this is appropriate for the operation of the waste water treatment plant.
+- a. by reducing the amounts of wastewater discharged, fewer potential water pollutants are discharged even though the concentrations allowed are higher;
+- b. the environment as a whole will be less impaired by the discharge of non-recyclable substances in industrial wastewater than by another disposal method**,**and in the case of wastewater from the central wastewater treatment plant**,** requirements on discharge into a body of water are met; or
+- c. this is appropriate for the operation of the wastewater treatment plant.
 
 ###### Art. 8 Infiltration
 
-<sup>1</sup> The infiltration of polluted waste water is prohibited.
+<sup>1</sup> The infiltration of polluted wastewater is prohibited.
 
 <sup>2</sup>
 
-The authorities may authorise the infiltration of communal waste water or of other polluted waste water of comparable composition, if:
+The authorities may authorise the infiltration of communal wastewater or of other polluted wastewater of comparable composition, if:
 
-- a. the waste water has been treated and meets the requirements for discharge into waters;
-- b. in the case of the groundwater concerned, water quality requirements according to Annex 2 are met after infiltration of the waste water;
+- a. the wastewater has been treated and meets the requirements for discharge into waters;
+- b. in the case of the groundwater concerned, water quality requirements according to Annex 2 are met after infiltration of the wastewater;
 - c. infiltration ensues at an installation intended for the purpose, the directives of the SoilPO[^9] are not exceeded even in the long term, or in the absence of directives soil fertility is also guaranteed in the long term; and
-- d. requirements valid for waste water treatment plants which discharge waste water into a body of water are met (Arts. 13–17).
+- d. requirements valid for wastewater treatment plants which discharge wastewater into a body of water are met (Arts. 13–17).
 
-###### Art. 9 Waste water of specific origin
+###### Art. 9 Wastewater of specific origin
 
-<sup>1</sup> Polluted waste water occurring outside public sewers for which neither discharge into waters, nor infiltration, nor use combined with farm manure (Art. 12 para. 4 WPA) is permitted must be collected in a cesspit which is regularly emptied with its contents being transferred to a central waste water treatment plant or facility for special treatment.
+<sup>1</sup> Polluted wastewater occurring outside public sewers for which neither discharge into waters, nor infiltration, nor use combined with farm manure (Art. 12 para. 4 WPA) is permitted must be collected in a cesspit which is regularly emptied with its contents being transferred to a central wastewater treatment plant or facility for special treatment.
 
-<sup>2</sup> Waste water from processing farm manure, hydroponics and other horticultural methods must be used in an environmentally compatible manner and reused agriculturally or horticulturally according to the state of the art.
+<sup>2</sup> Wastewater from processing farm manure, hydroponics and other horticultural methods must be used in an environmentally compatible manner and reused agriculturally or horticulturally according to the state of the art.
 
 <sup>3</sup>
 
-Waste water from mobile sanitation facilities must be collected and may be discharged into public sewers only by using equipment intended for this purpose. Excluded from this are sanitation facilities in:
+Wastewater from mobile sanitation facilities must be collected and may be discharged into public sewers only by using equipment intended for this purpose. Excluded from this are sanitation facilities in:
 
-- a. railway carriages with their own waste water treatment facilities;
+- a. railway carriages with their own wastewater treatment facilities;
 - b. railway carriages for long-distance traffic which were commissioned before 1 January 1 1997;
 - c. railway carriages for regional or urban traffic which were commissioned before 1 January 2000.
 
-###### Art. 10 Prohibition of waste disposal with waste water
+###### Art. 10 Prohibition of waste disposal with wastewater
 
 It is prohibited:
 
-- a. to dispose of solid and liquid wastes with waste water unless this is expedient for treatment of waste water;
+- a. to dispose of solid and liquid wastes with wastewater unless this is expedient for treatment of wastewater;
 - b. to discharge substances in a way which is contrary to instructions on the manufacturer’s label or in the directions for use.
 
-## Section 4 Construction and Operation of Waste Water Treatment Plants
+## Section 4 Construction and Operation of Wastewater Treatment Plants
 
-###### Art. 11 Separation of waste water in buildings
+###### Art. 11 Separation of wastewater in buildings
 
-During construction or substantial building alterations, the persons responsible for the buildings must ensure that precipitation water and permanent flows of non-polluted waste water are channelled off separately from polluted waste water prior to reaching the outside of the building.
+During construction or substantial building alterations, the persons responsible for the buildings must ensure that precipitation water and permanent flows of non-polluted wastewater are channelled off separately from polluted wastewater prior to reaching the outside of the building.
 
 ###### Art. 12 Connection to sewers
 
 <sup>1</sup>
 
-The discharge of polluted waste water into public sewers outside building zones (Art. 11 para. 2 let. c WPA) is:
+The discharge of polluted wastewater into public sewers outside building zones (Art. 11 para. 2 let. c WPA) is:
 
 - a. expedient if the connection may be constructed properly and with standard building expenditure;
 - b. reasonable if the costs of the connection do not substantially exceed those for comparable connections within the building zone.
 
-<sup>2</sup> The authorities may only authorise new discharges of permanent flows of non-polluted waste water into a central waste water treatment plant (Art. 12 para. 3 WPA) if local conditions do not permit infiltration or discharge into a body of water
+<sup>2</sup> The authorities may only authorise new discharges of permanent flows of non-polluted wastewater into a central wastewater treatment plant (Art. 12 para. 3 WPA) if local conditions do not permit infiltration or discharge into a body of water
 
 <sup>3</sup> In order for a farm to qualify for exemption from the bond to be connected to the public sewers (Art 12 para. 4 WPA), its cattle and pig stock must comprise at least eight livestock units.
 
@@ -226,7 +226,7 @@ The discharge of polluted waste water into public sewers outside building zones 
 
 <sup>1</sup>
 
-Persons responsible for waste water treatment plants must:
+Persons responsible for wastewater treatment plants must:
 
 - a. maintain the facilities in working order;
 - b. identify cases of divergence from normal operation, clarify the causes and immediately rectify these;
@@ -234,7 +234,7 @@ Persons responsible for waste water treatment plants must:
 
 <sup>2</sup>
 
-Persons responsible for enterprises discharging industrial waste water into public sewers as well as persons responsible for waste water treatment plants discharging waste water into the public sewers or into a body of water must ensure that:
+Persons responsible for enterprises discharging industrial wastewater into public sewers as well as persons responsible for wastewater treatment plants discharging wastewater into the public sewers or into a body of water must ensure that:
 
 - a. those responsible for the operation are named;
 - b. operating staff possess the necessary expert knowledge; and
@@ -245,8 +245,8 @@ Persons responsible for enterprises discharging industrial waste water into publ
 Under paragraph 2, the authorities may require that owners:
 
 - a. determine the amounts and concentrations of substances discharged which would influence the quality of the polluted water and of the receiving waters by virtue of their properties, quantity and period of discharge, even if the authorisation contains no numerical requirements;
-- b. conserve certain waste water test results for an appropriate period;
-- c. determine the effects of waste water discharge or infiltration on water quality if there is a risk that the water quality requirements under Annex 2 are not complied with.
+- b. conserve certain wastewater test results for an appropriate period;
+- c. determine the effects of wastewater discharge or infiltration on water quality if there is a risk that the water quality requirements under Annex 2 are not complied with.
 
 <sup>4</sup> The amounts and concentrations of substances discharged may be determined arithmetically on the basis of substance flows.
 
@@ -254,17 +254,17 @@ Under paragraph 2, the authorities may require that owners:
 
 <sup>1</sup>
 
-Persons responsible for enterprises that discharge industrial waste water into public sewers and persons responsible for waste water treatment plants who discharge waste water into public sewers or into a body of water must report to and as instructed by the authorities:
+Persons responsible for enterprises that discharge industrial wastewater into public sewers and persons responsible for wastewater treatment plants who discharge wastewater into public sewers or into a body of water must report to and as instructed by the authorities:
 
-- a. the amount of waste water discharged;
+- a. the amount of wastewater discharged;
 - b. the amounts and concentrations of substances discharged which they must determine according to Article 13.
 
 <sup>2</sup>
 
-Persons responsible for central waste water treatment plants must also report:
+Persons responsible for central wastewater treatment plants must also report:
 
 - a. important operating data such as degree of effectiveness, quantity and characteristics of sludge, type of sludge disposal, energy consumptionand operating costs;
-- b. conditions in the catchment area of the plant, such as connectionrate and the percentage of non-polluted waste water with permanent flow.
+- b. conditions in the catchment area of the plant, such as connectionrate and the percentage of non-polluted wastewater with permanent flow.
 
 ###### Art. 15 Supervision by the authorities
 
@@ -272,7 +272,7 @@ Persons responsible for central waste water treatment plants must also report:
 
 The authorities shall examine periodically whether:
 
-- a. enterprises which discharge industrial waste water into public sewers, and waste water treatment plants which discharge waste water into public sewers or into a body of water are complying with the requirements set out in the authorisation;
+- a. enterprises which discharge industrial wastewater into public sewers, and wastewater treatment plants which discharge wastewater into public sewers or into a body of water are complying with the requirements set out in the authorisation;
 - b. these requirements continue to guarantee adequate waters protection.
 
 <sup>2</sup> For this purpose, they shall take account of the results of the assessments made by the person responsible.
@@ -281,7 +281,7 @@ The authorities shall examine periodically whether:
 
 ###### Art. 16 Measures with reference to exceptional events
 
-<sup>1</sup> The persons responsible for waste water treatment plants that discharge waste water into a body of water and persons responsible for enterprises who discharge industrial waste water into a waste water treatment plant must take appropriate and economically acceptable measures to reduce the risk of pollution of a body of water arising from exceptional events.
+<sup>1</sup> The persons responsible for wastewater treatment plants that discharge wastewater into a body of water and persons responsible for enterprises who discharge industrial wastewater into a wastewater treatment plant must take appropriate and economically acceptable measures to reduce the risk of pollution of a body of water arising from exceptional events.
 
 <sup>2</sup> If in spite of these measures the risk is unacceptable, the authorities shall order the necessary additional measures.
 
@@ -289,9 +289,9 @@ The authorities shall examine periodically whether:
 
 ###### Art. 17 Reporting on exceptional events
 
-<sup>1</sup> Persons responsible for waste water treatment plants that discharge waste water into a body of water must ensure that any event which is exceptional is reported immediately to the authorities, if such an event or events could lead to a situation in which it is no longer possible to guarantee compliance with the regulations on the discharge of waste water into a body of water or the intended use or disposal of sludge.
+<sup>1</sup> Persons responsible for wastewater treatment plants that discharge wastewater into a body of water must ensure that any event which is exceptional is reported immediately to the authorities, if such an event or events could lead to a situation in which it is no longer possible to guarantee compliance with the regulations on the discharge of wastewater into a body of water or the intended use or disposal of sludge.
 
-<sup>2</sup> Persons responsible for enterprises that discharge industrial waste water must ensure that exceptional events are immediately reported to the owner of the waste water treatment plant if these could lead to a situation in which the normal, orderly operation of the water or waste water treatment plant is restricted or disrupted.
+<sup>2</sup> Persons responsible for enterprises that discharge industrial wastewater must ensure that exceptional events are immediately reported to the owner of the wastewater treatment plant if these could lead to a situation in which the normal, orderly operation of the water or wastewater treatment plant is restricted or disrupted.
 
 <sup>3</sup> The authorities shall ensure that the communities and individuals affected by an exceptional event are informed about possible harmful effects on waters in due time. If substantial effects may be expected beyond cantonal or national boundaries, they shall also ensure that the federal alarm centre, as well as the neighbouring cantons and states are notified.
 
@@ -309,22 +309,22 @@ The authorities shall examine periodically whether:
 
 The disposal plan sets the following as a minimum:
 
-- a. how sludge from the central waste water treatment plants should be disposed of;
+- a. how sludge from the central wastewater treatment plants should be disposed of;
 - b. which procedures, including construction and modification of installations used for disposal of sludge, are required at what time.
 
 <sup>3</sup> The sludge disposal plan shall be accessible to the public.
 
 ###### Art. 19 Storage facilities
 
-<sup>1</sup> Persons responsible for waste water treatment plants shall ensure that they can store the sludge until environmentally compatible disposal is guaranteed.
+<sup>1</sup> Persons responsible for wastewater treatment plants shall ensure that they can store the sludge until environmentally compatible disposal is guaranteed.
 
-<sup>2</sup> If sludge from a waste water treatment plant cannot be disposed of in an environmentally compatible manner at any time, the plant must have a storage capacity of at least two months.[^13]
+<sup>2</sup> If sludge from a wastewater treatment plant cannot be disposed of in an environmentally compatible manner at any time, the plant must have a storage capacity of at least two months.[^13]
 
 <sup>3</sup> ...[^14]
 
 ###### Art. 20 Inspection and obligation to report
 
-<sup>1</sup> Persons responsible for waste water treatment plants must ensure that the quality of sludge is inspected within the deadlines imposed by experts.
+<sup>1</sup> Persons responsible for wastewater treatment plants must ensure that the quality of sludge is inspected within the deadlines imposed by experts.
 
 <sup>2</sup> ...[^15]
 
@@ -332,7 +332,7 @@ The disposal plan sets the following as a minimum:
 
 ###### Art. 21 Supply
 
-<sup>1</sup> Persons responsible for central waste water treatment plants must keep a record of recipients of sludge, the amount supplied, type of disposal declared and time of supply and retain this information for at least ten years and make it available to the authorities on request.
+<sup>1</sup> Persons responsible for central wastewater treatment plants must keep a record of recipients of sludge, the amount supplied, type of disposal declared and time of supply and retain this information for at least ten years and make it available to the authorities on request.
 
 <sup>2</sup> ...[^17]
 
@@ -654,7 +654,7 @@ In the absence of any overriding interests to the contrary, determining the spac
 
 In the space provided for waters, only fixed installations serving the public interest such as footpaths and hiking trails, run-of-river power plants or bridges may be built. The authority may authorise the following installations provided there are no overriding interests to the contrary:
 
-- a. in densely built-up areas, installations that meet zoning requirements;
+- in densely built-up areas, installations that meet zoning requirements;
 - a<sup>bis.</sup><sup>[^49]</sup> installations that meet zoning requirements outside densely built-up areas on individual plots of ground that have not been built on within a series of several plots of ground that have been built on;
 - b. agricultural and forestry tracked and gravel paths with a distance of at least 3m from the shoreline of the waters if topographically limited spatial conditions pertain;
 - c. fixed parts of installations that aid water withdrawal or discharge;
@@ -683,6 +683,22 @@ The following do not apply:
 
 <sup>2</sup> Alternative land must be provided in accordance with the sectoral plan for crop rotation areas (Art. 29 of the Spatial Planning Ordinance of 28 June 2000) in compensation for arable farming land with the quality of crop rotation areas in the space provided for waters that is required to implement structural flood protection or rehabilitation measures.
 
+###### Art. 41c<sup>ter</sup>[^59] Preservation or restoration of the natural course
+
+In the event of operations on surface waters, the natural course of the watercourse, which is characterised by its position in the cross-section of the valley, its longitudinal slope, its channel shape, its bed width and its morphological structures and dynamic processes, must as far as possible be preserved or restored.
+
+###### Art. 41c<sup>quater</sup>[^60] Ecological development and maintenance
+
+<sup>1</sup>
+
+Waters and the space provided for waters must be developed and maintained in such a way that habitats typical of the location are preserved and able to develop. habitats typical of the location are based on:
+
+- a. vegetation that develops naturally and regenerates itself;
+- b. characteristic dynamic processes;
+- c. characteristic structures, such as gravel bars, natural and variable banks and deadwood.
+
+<sup>2</sup> When developing and maintaining waters and the space provided for waters excessive warming of the water must be avoided. In particular, natural shade should be encouraged.
+
 ###### Art. 41d Planning of rehabilitation projects
 
 <sup>1</sup>
@@ -701,11 +717,11 @@ They shall set out in a plan for a period of 20 years the stretches of water to 
 - b. are substantial compared with the probable cost;
 - c. may be increased through coordination with other measures to protect natural habitats or to prevent flooding.
 
-<sup>3</sup> They shall adopt the plans under paragraph 2 for watercourses by 31 December 2014 and for standing waters by 31 December 2022. They shall submit the plans to the FOEN one year before their adoption so that the FOEN may comment thereon.[^59]
+<sup>3</sup> They shall adopt the plans under paragraph 2 for watercourses by 31 December 2014 and for standing waters by 31 December 2022. They shall submit the plans to the FOEN one year before their adoption so that the FOEN may comment thereon.[^61]
 
 <sup>4</sup> They shall renew the plans under paragraph 2 every 12 years for a period of 20 years and shall submit these plans to the FOEN one year before their adoption so that the FOEN may comment thereon.
 
-## Section 2[^60] Hydropeaking
+## Section 2[^62] Hydropeaking
 
 ###### Art. 41e Serious harm due to hydropeaking
 
@@ -732,13 +748,13 @@ The persons responsible for hydropower plants must grant access to the authority
 
 <sup>1</sup> Based on the measures plan, the cantonal authority shall order the remediation of hydropeaking and require the persons responsible for hydropower plants to examine various types of remediation measure in order to implement the plan.
 
-<sup>2</sup> Before it decides on the remediation project, it shall consult the FOEN. With a view to an application under Article 30 paragraph 1 of the Energy Ordinance of 1 November 2017[^61] (EnO), the FOEN shall verify whether the criteria of Annex 3 number 2 EnO are met.[^62]
+<sup>2</sup> Before it decides on the remediation project, it shall consult the FOEN. With a view to an application under Article 30 paragraph 1 of the Energy Ordinance of 1 November 2017[^63] (EnO), the FOEN shall verify whether the criteria of Annex 3 number 2 EnO are met.[^64]
 
 <sup>3</sup> The persons responsible for hydropower plants shall verify the effectiveness of the measures taken as required by the authority.
 
-## Section 3 Flushing out and Emptying of Impoundments[^63]
+## Section 3 Flushing out and Emptying of Impoundments[^65]
 
-###### Art. 42 ...[^64]
+###### Art. 42 ...[^66]
 
 <sup>1</sup> Before an authority authorises the flushing out or emptying of an impoundment, it shall ensure that sediments are removed other than by washing away if this is environmentally compatible and economically acceptable.
 
@@ -752,13 +768,13 @@ When washing away sediments the authorities shall ensure that communities of pla
 
 <sup>3</sup> Paragraphs 1 and 2 do not apply to the abrupt lowering of the water level following an exceptional event (Art. 40 para. 3 WPA).
 
-## Section 4 Bed Load Budget[^65]
+## Section 4 Bed Load Budget[^67]
 
-###### Art. 42a[^66] Serious harm due to change in the bed load budget
+###### Art. 42a[^68] Serious harm due to change in the bed load budget
 
 A change in the bed load budget causes serious harm to the indigenous flora and fauna and their habitats if installations such as hydropower plants, gravel excavation sites, bed load traps or river control structures alter the morphological structures or the morphological dynamics of the waters to their detriment.
 
-###### Art. 42b[^67] Planning the measures to remediate the bed load budget
+###### Art. 42b[^69] Planning the measures to remediate the bed load budget
 
 <sup>1</sup> The cantons shall submit a plan to the FOEN of their measures to remediate the bed load budget in accordance with the procedure described in Annex 4*a* number 3.
 
@@ -772,13 +788,13 @@ The persons responsible for installations must allow access to the authority res
 - d. the available results of the study of the bed load budget;
 - e. the planned structural and operational changes to the installation.
 
-###### Art. 42c[^68] Measures to remediate the bed load budget
+###### Art. 42c[^70] Measures to remediate the bed load budget
 
 <sup>1</sup> In the case of installations which according to the plan require measures to remediate the bed load budget, the cantons shall prepare a study on the nature and extent of the required measures.
 
 <sup>2</sup> Based on the study, the cantonal authority shall in accordance with paragraph 1 order the remediation measures. In the case of hydropower plants, the bed load must wherever possible be made to pass through the installation.
 
-<sup>3</sup> Before it decides on the remediation project in the case of hydropower plants, it shall consult the FOEN. The FOEN shall examine with a view to an application under Article 30 paragraph 1 EnO[^69] whether the criteria of Annex 3 number 2 EnO are met.[^70]
+<sup>3</sup> Before it decides on the remediation project in the case of hydropower plants, it shall consult the FOEN. The FOEN shall examine with a view to an application under Article 30 paragraph 1 EnO[^71] whether the criteria of Annex 3 number 2 EnO are met.[^72]
 
 <sup>4</sup> The persons responsible for hydropower plants shall verify the effectiveness of the measures taken in accordance with instructions from the cantonal authority.
 
@@ -795,9 +811,9 @@ In order that the bed load budget in a watercourse is not unfavourably influence
 
 <sup>2</sup> Extraction according to paragraph 1 should not lead to turbidity that may impair fishing waters.
 
-## Section 5 Drainage Water from Underground Buildings[^71]
+## Section 5 Drainage Water from Underground Buildings[^73]
 
-###### Art. 44 ...[^72]
+###### Art. 44 ...[^74]
 
 <sup>1</sup> Drainage water from underground buildings must be contained and channelled off in such a way that it cannot be polluted by such construction operations, in particular by exceptional events. This does not apply to small amounts of drainage water if retention measures prevent the pollution of the receiving waters.
 
@@ -818,7 +834,7 @@ Depending on local circumstances the authorities shall specify:
 
 # Chapter 8 Enforcement
 
-###### Art. 45[^73] Enforcement by cantonal and federal authorities
+###### Art. 45[^75] Enforcement by cantonal and federal authorities
 
 <sup>1</sup> The cantons shall enforce this Ordinance unless it delegates enforcement to the Confederation.
 
@@ -828,17 +844,17 @@ Depending on local circumstances the authorities shall specify:
 
 <sup>4</sup> If the federal authorities enact administrative ordinances such as guidelines or instructions that concern waters protection, they shall consult the FOEN.
 
-<sup>5</sup> The Federal Department of the Environment, Transport, Energy and Communications (the Department) may, if required, amend the lists of parameters and the numerical requirements for water quality in accordance with Annex 2 number 11 paragraph 3, number 12 paragraph 5 and number 22 paragraph 2.[^74]
+<sup>5</sup> The Federal Department of the Environment, Transport, Energy and Communications (the Department) may, if required, amend the lists of parameters and the numerical requirements for water quality in accordance with Annex 2 number 11 paragraph 3, number 12 paragraph 5 and number 22 paragraph 2.[^76]
 
-###### Art. 46 Co-ordination[^75]
+###### Art. 46 Co-ordination[^77]
 
-<sup>1</sup> Where required, the cantons shall coordinate measures under this Ordinance with each other and with measures in other sectors. They shall also ensure the coordination of the measures with those of neighbouring cantons.[^76]
+<sup>1</sup> Where required, the cantons shall coordinate measures under this Ordinance with each other and with measures in other sectors. They shall also ensure the coordination of the measures with those of neighbouring cantons.[^78]
 
-<sup>1bis</sup> They shall take account of plans under this Ordinance when drawing up structure and land use plans.[^77]
+<sup>1bis</sup> They shall take account of plans under this Ordinance when drawing up structure and land use plans.[^79]
 
 <sup>2</sup> In drawing up the supply plan for drinking water, they include both groundwater resources already used and those intended for exploitation and ensure that water withdrawals are co-ordinated so that no excessive withdrawals take place and the groundwater resources are used economically.
 
-<sup>3</sup> In granting authorisations for discharges and infiltration under Articles 6-8 the authorities shall take account of both the requirements of the Environmental Protection Act of 7 October 1983[^78] on public protection from odour emissions as well as the requirements of the Employment Act of 13 March 1964[^79] and the Accident Insurance Act of 20 March 1981[^80] on protection of the health of staff at waste water treatment plants.
+<sup>3</sup> In granting authorisations for discharges and infiltration under Articles 6-8 the authorities shall take account of both the requirements of the Environmental Protection Act of 7 October 1983[^80] on public protection from odour emissions as well as the requirements of the Employment Act of 13 March 1964[^81] and the Accident Insurance Act of 20 March 1981[^82] on protection of the health of staff at wastewater treatment plants.
 
 ###### Art. 47 Procedures for polluted waters
 
@@ -853,7 +869,7 @@ If the authorities establish that a body of water does not fulfil the requiremen
 
 <sup>2</sup> If several sources of pollution are involved, the measures to be taken by those responsible must be coordinated.
 
-###### Art. 47a[^81] Inspection of filling and washing stations
+###### Art. 47a[^83] Inspection of filling and washing stations
 
 <sup>1</sup> The cantons shall survey and inspect at least once every four years the filling and washing stations of professional or commercial users of plant protection products where sprayers are filled or washed out.
 
@@ -863,13 +879,13 @@ If the authorities establish that a body of water does not fulfil the requiremen
 
 ###### Art. 48 Investigations and assessments
 
-<sup>1</sup> Investigations and assessments are subject to the recognised state of the art; in particular, the relevant standards of the European Committee for Standardisation (CEN)[^82] or other standards that provide equivalent results apply.
+<sup>1</sup> Investigations and assessments are subject to the recognised state of the art; in particular, the relevant standards of the European Committee for Standardisation (CEN)[^84] or other standards that provide equivalent results apply.
 
 <sup>2</sup> Insofar as this Ordinance contains no regulations on the type and frequency of sampling or the assessment of compliance with requirements, the authorities shall specify such regulations on a case-by-case basis.
 
-<sup>3</sup> The cantons shall notify the FOEN of the results of their investigations and findings regarding pesticides in waters by 1 June of each year as specified by the FOEN.[^83]
+<sup>3</sup> The cantons shall notify the FOEN of the results of their investigations and findings regarding pesticides in waters by 1 June of each year as specified by the FOEN.[^85]
 
-###### Art. 48a[^84] Reporting of limit value exceedances
+###### Art. 48a[^86] Reporting of limit value exceedances
 
 <sup>1</sup>
 
@@ -900,48 +916,48 @@ A limit value in accordance with Article 9 paragraph 3 WPA is considered to be r
 
 <sup>1</sup> The FOEN shall provide information on the state of waters and waters protection, provided this is in the interest of Switzerland as a whole. In particular it shall publish reports on the state of waters protection in Switzerland. The cantonal authorities shall provide the necessary information.
 
-<sup>2</sup> The cantonal authorities shall provide information on the state of waters and waters protection in their canton. At the same time they shall also provide information on the measures taken and their impact and on bathing sites where the requirements for bathing are not met (Annex 2 no 11 para. 1 let. e).[^85]
+<sup>2</sup> The cantonal authorities shall provide information on the state of waters and waters protection in their canton. At the same time, they shall also provide information on the measures taken and their impact and on bathing sites where the requirements for bathing are not met (Annex 2 no 11 para. 1 let. e).[^87]
 
-###### Art. 49a[^86] Geoinformation
+###### Art. 49a[^88] Geoinformation
 
-The FOEN shall provide specifications for the minimum geodata models and presentation models for the official geodata under this Ordinance for which it is designated federal specialist authority in Annex 1 to the Geoinformation Ordinance of 21 May 2008.[^87]
+The FOEN shall provide specifications for the minimum geodata models and presentation models for the official geodata under this Ordinance for which it is designated federal specialist authority in Annex 1 to the Geoinformation Ordinance of 21 May 2008.[^89]
 
-###### Art. 50[^88]
+###### Art. 50[^90]
 
-###### Art. 51 International decisions, recommendations and commissions[^89]
+###### Art. 51 International decisions, recommendations and commissions[^91]
 
 <sup>1</sup>
 
-The Department is authorised to approve decisions and recommendations that are based on the following international agreements, with the agreement of the Federal Department of Economic Affairs, Education and Research:[^90]
+The Department is authorised to approve decisions and recommendations that are based on the following international agreements, with the agreement of the Federal Department of Economic Affairs, Education and Research:[^92]
 
-- a. convention of 22 September 1992[^91] for the Protection of the Marine Environment of the North-East Atlantic (OSPAR Convention);
-- b. convention of 29 April 1963[^92] on the International Commission for Protection of the Rhine against Pollution;
-- c. convention of 3 December 1976[^93] on the Protection of the Rhine against Chemical Pollution.
+- a. convention of 22 September 1992[^93] for the Protection of the Marine Environment of the North-East Atlantic (OSPAR Convention);
+- b. convention of 29 April 1963[^94] on the International Commission for Protection of the Rhine against Pollution;
+- c. convention of 3 December 1976[^95] on the Protection of the Rhine against Chemical Pollution.
 
 <sup>2</sup> The FOEN shall supply the approved decisions and recommendations to third parties on request.
 
-<sup>3</sup> The Department shall elect members of the Swiss delegations to the inter-state commissions for protection of waters.[^94]
+<sup>3</sup> The Department shall elect members of the Swiss delegations to the inter-state commissions for protection of waters.[^96]
 
-# Chapter 8a[^95] Federal Waste Water Charge
+# Chapter 8a[^97] Federal Wastewater Charge
 
 ###### Art. 51a Charge rate
 
-The level of the charge in accordance with Article 60*b* WPA amounts to 9 francs per resident per annum. The charge is based on the number of residents that are connected to the waste water treatment plant on 1 January of the calendar year in which the charge is collected.
+The level of the charge in accordance with Article 60*b* WPA amounts to 9 francs per resident per annum. The charge is based on the number of residents that are connected to the wastewater treatment plant on 1 January of the calendar year in which the charge is collected.
 
 ###### Art. 51b Data provided by the cantons
 
 The cantons must:
 
-- a. notify the FOEN each year by 31 March of the number of residents that are connected to each waste water treatment plant on their territory as of 1 January of the calendar year in question;
+- a. notify the FOEN each year by 31 March of the number of residents that are connected to each wastewater treatment plant on their territory as of 1 January of the calendar year in question;
 - b. submit to the FOEN by 31 October of each calendar year the final accounts with requests for compensatory payments under Article 60*b* paragraph 2 WPA that are received by 30 September of the same calendar year.
 
 ###### Art. 51c Collection of the charge
 
 <sup>1</sup> The FOEN shall invoice the charge to the subjects liable to pay by 1 June in the calendar year concerned. It shall issue a ruling on the charge in the event of any dispute over the invoice.
 
-<sup>2</sup> At the request of the canton, the FOEN may invoice the canton for the charge if the canton confirms that it collects the charge from the waste water treatment plants on its territory on the same terms as those of the FOEN. This request must be submitted to the FOEN by 31 March.
+<sup>2</sup> At the request of the canton, the FOEN may invoice the canton for the charge if the canton confirms that it collects the charge from the wastewater treatment plants on its territory on the same terms as those of the FOEN. This request must be submitted to the FOEN by 31 March.
 
-<sup>3</sup> Payment must be made within 60 days of the due date. The charge becomes due on receipt of the invoice or, if the invoice is disputed, on the ruling on the charge taking full legal effect in accordance with paragraph 1. In the event of late payment, interest of 5 per cent becomes due.[^96]
+<sup>3</sup> Payment must be made within 60 days of the due date. The charge becomes due on receipt of the invoice or, if the invoice is disputed, on the ruling on the charge taking full legal effect in accordance with paragraph 1. In the event of late payment, interest of 5 per cent becomes due.[^98]
 
 ###### Art. 51d Time limit
 
@@ -956,51 +972,51 @@ The time limitation period is interrupted and restarted:
 
 <sup>3</sup> The right to collect the charge expires in every case 15 years from the end of the calendar year in which it arises.
 
-# Chapter 9 Granting of Federal Subsidies
+# Chapter 9 Payment of Federal Contributions
 
-## Section 1[^97] Measures
+## Section 1[^99] Measures
 
-###### Art. 52 Nitrogen removal at waste water treatment plants[^98]
+###### Art. 52 Nitrogen removal at wastewater treatment plants[^100]
 
-<sup>1</sup> The level of the global compensatory payments made to installations and equipment for nitrogen removal (Art. 61 para. 1 WPA) is governed by the number of tonnes of nitrogen removed each year.
+<sup>1</sup> The amount of the global compensatory payments made for installations and equipment for nitrogen removal (Art. 61 para. 1 WPA) is governed by the number of tonnes of nitrogen removed each year.
 
 <sup>2</sup> Insofar as it is necessary to comply with international agreements or decisions of international organisations, the extent and complexity of the measures may also be taken into account.
 
-<sup>3</sup> The level of the global compensatory payments shall be agreed between the FOEN and the canton concerned.
+<sup>3</sup> The amount of the global compensatory payments shall be agreed between the FOEN and the canton concerned.
 
-###### Art. 52a[^99] Elimination of organic trace substances at waste water plants
+###### Art. 52a[^101] Elimination of organic trace substances at wastewater plants
 
 <sup>1</sup> Compensatory payments in respect of measures to eliminate organic trace substances under Article 61*a* paragraph 1 WPA shall be made to the cantons on a case-by-case basis.
 
 <sup>2</sup> If the measure giving rise to the compensatory payment is not implemented within five years of payment being assured, the assurance is no longer valid.
 
-<sup>3</sup> If sewers are constructed instead of installations and equipment to eliminate organic trace substances, the maximum costs attributable are those that could have arisen in the event of measures being taken at the waste water treatment plant itself.
+<sup>3</sup> If sewers are constructed instead of installations and equipment to eliminate organic trace substances, the maximum costs allowable are those that could have arisen in the event of measures being taken at the wastewater treatment plant itself.
 
 <sup>4</sup> Before the authority decides on the measure, it shall consult the FOEN.
 
 ###### Art. 53 Waste disposal installations
 
-Compensatory payments made in respect of waste disposal installations eligible for subsidies (Art. 62 paras 1 and 2 WPA) shall be made on a case by case basis for planning, initial establishment and extension.
+Compensatory payments made in respect of waste disposal installations eligible for financial contributions (Art. 62 paras 1 and 2 WPA) shall be made on a case-by-case basis for planning, initial establishment and extension.
 
 ###### Art. 54 Measures in agriculture
 
-<sup>1</sup> The level of the global compensatory payments made in respect of measures in agriculture (Art. 62*a* WPA) is governed by the properties and the number of kilograms of the substances that are prevented from washing away or leaching each year.
+<sup>1</sup> The amount of the global compensatory payments made in respect of measures in agriculture (Art. 62*a* WPA) is governed by the properties and the number of kilograms of the substances that are prevented from washing away or leaching each year.
 
-<sup>2</sup> For measures that result in changes in farm structures, the level is also governed by the attributable costs.
+<sup>2</sup> For measures that result in changes in farm structures, the level is also governed by the allowable costs.
 
-<sup>3</sup> The level of the global compensatory payments shall be agreed between the Federal Office for Agriculture (FOAG) and the canton concerned.
+<sup>3</sup> The amount of the global compensatory payments shall be agreed between the Federal Office for Agriculture (FOAG) and the canton concerned.
 
-###### Art. 54a[^100] Planning of rehabilitation measures
+###### Art. 54a[^102] Planning of rehabilitation measures
 
-<sup>1</sup> The level of the global compensatory payments made for planning measures to rehabilitate waters (Art. 62*b* para. 1 WPA) is governed by the length the bodies of water to which the plan relates.
+<sup>1</sup> The amount of the global compensatory payments made for planning measures to rehabilitate waters (Art. 62*b* para. 1 WPA) is governed by the length the bodies of water to which the plan relates.
 
-<sup>2</sup> The level of the global compensatory payments shall be agreed between the FOEN and the canton concerned.
+<sup>2</sup> The amount of the global compensatory payments shall be agreed between the FOEN and the canton concerned.
 
-###### Art. 54b[^101] Implementation of rehabilitation measures
+###### Art. 54b[^103] Implementation of rehabilitation measures
 
 <sup>1</sup>
 
-The level of the global compensatory payments for measures to rehabilitate waters (Art. 62*b* para. 1 WPA) is governed by:
+The amount of the global compensatory payments for measures to rehabilitate waters (Art. 62*b* para. 1 WPA) is governed by:
 
 - a. the length of the stretch of water that is to be rehabilitated or is opened by the removal of obstructions;
 - b. the width of the channel bed of the watercourse;
@@ -1009,7 +1025,7 @@ The level of the global compensatory payments for measures to rehabilitate water
 - e. the benefits of rehabilitation for recreation;
 - f. the quality of the measures.
 
-<sup>2</sup> The level of the global compensatory payments shall be agreed between the FOEN and the canton concerned.
+<sup>2</sup> The amount of the global compensatory payments shall be agreed between the FOEN and the canton concerned.
 
 <sup>3</sup>
 
@@ -1021,17 +1037,17 @@ Compensatory payments may be made individually if the measures:
 - d. require a complex or special expert assessment due to the possible alternatives or for other reasons; or
 - e. were unforeseeable.
 
-<sup>4</sup> The contribution to the attributable costs of the measures under paragraph 3 shall amount to between 35 and 80 per cent and is governed by the criteria listed in paragraph 1.
+<sup>4</sup> The contribution to the allowable costs of the measures under paragraph 3 shall amount to between 35 and 80 per cent and is governed by the criteria listed in paragraph 1.
 
-<sup>5</sup> Compensatory payments for rehabilitation shall only be granted if the canton concerned has drawn up a rehabilitation plan that meets the requirements of Article 41*d*.
+<sup>5</sup> Compensatory payments for rehabilitation shall only be made if the canton concerned has drawn up a rehabilitation plan that meets the requirements of Article 41*d*.
 
-<sup>6</sup> No compensatory payments shall be granted under Article 62*b* paragraph 1 WPA for measures required under Article 4 of the Federal Act of 21 June 1991[^102] on Hydraulic Engineering.
+<sup>6</sup> No compensatory payments shall be granted under Article 62*b* paragraph 1 WPA for measures required under Article 4 of the Federal Act of 21 June 1991[^104] on Hydraulic Engineering.
 
 ###### Art. 55 Initial procurement studies
 
 <sup>1</sup> Compensatory payments for ascertaining the causes of inadequate water quality in an important body of water with a view to carrying out remediation measures (Art. 64 para. 1 WPA) will be paid on a case-by-case basis insofar as the projects concern the state of the body of water and its tributaries.
 
-<sup>2</sup> The compensatory payments for the provision of fundamentals amount to 30 per cent of the attributable costs and those for the inventories on water supply installations and groundwater resources (Art. 64 para. 3 WPA) 40 per cent of the attributable costs.
+<sup>2</sup> The compensatory payments for the provision of fundamentals amount to 30 per cent of the allowable costs and those for the inventories on water supply installations and groundwater resources (Art. 64 para. 3 WPA) 40 per cent of the allowable costs.
 
 ###### Art. 56 Training of specialists and provision of information to the public
 
@@ -1068,13 +1084,39 @@ The financial assistance for the provision of information to the public amounts 
 
 <sup>4</sup> For the procedure, Articles 61c and 61d apply by analogy.
 
-###### Art. 58[^103] Attributable costs
+###### Art. 58[^105] Allowable costs
 
-<sup>1</sup> Attributable costs are those costs that are genuinely incurred and are directly connected with implementing projects giving rise to entitlement to subsidy. These include the cost of pilot projects, and in the case of the rehabilitation of bodies of water, the cost of acquiring the required land.
+<sup>1</sup> Allowable costs are those costs that are genuinely incurred and are directly connected with implementing projects giving rise to entitlement to financial contributions.
 
-<sup>2</sup> Costs that are not attributable are in particular fees and taxes.
+<sup>2</sup>
 
-## Section 2[^104] Procedure for Granting Global Compensatory Payments
+The costs of the following are allowable for compensatory payments pursuant to Articles 52 and 52*a*:
+
+- a. the construction of installations and equipment for nitrogen removal;
+- b. the measures to eliminate organic trace substances;
+- c. the construction and operations of pilot project installations to implement measures to remove nitrogen and eliminate organic trace substances;
+- d. the construction of sewers instead of installations and equipment to remove nitrogen and eliminate organic trace substances.
+
+<sup>3</sup> Costs that are not allowable under Articles 52 and 52*a* are in particular fees and taxes and the cost of acquiring land.
+
+<sup>4</sup>
+
+The costs of the following are allowable for compensatory payments pursuant to Article 54*b*:
+
+- a. compiling the basic data and planning measures;
+- b. implementing measures;
+- c. acquiring land, easements and formal and de facto expropriation;
+- d. marking.
+
+<sup>5</sup>
+
+The following in particular are not allowable with regard to compensatory payments pursuant to Article 54*b*:
+
+- a. any fees incurred;
+- b. the cost of creating significant added value that is generated independently of the rehabilitation achieved by the measures;
+- c. administrative costs.
+
+## Section 2[^106] Procedure for Making Global Compensatory Payments
 
 ###### Art. 59 Application
 
@@ -1094,7 +1136,7 @@ The application must include information on:
 
 The following authorities are responsible for concluding the programme agreement:
 
-- a.[^105] the FOEN for compensatory payments to waste water treatment plants and for the planning and conduct of measures to rehabilitate waters;
+- a.[^107] the FOEN for compensatory payments to wastewater treatment plants and for the planning and conduct of measures to rehabilitate waters;
 - b. the FOAG for compensatory payments for measures in agriculture.
 
 <sup>2</sup>
@@ -1111,7 +1153,7 @@ The programme agreement shall be concluded for a specific territory. The subject
 The duration of the programme agreement amounts in the case of compensatory payments to:
 
 - a. measures in agriculture: normally 6 years;
-- b. other measures: 4 years.[^106]
+- b. other measures: 4 years.[^108]
 
 <sup>4</sup> The competent Federal Office shall issue guidelines on the procedure in the case of programme agreements and on the information and documents on the subject matter of the programme agreement.
 
@@ -1128,9 +1170,9 @@ Global compensatory payments are paid out in instalments.
 The competent Federal Office shall verify by random sample:
 
 - a. the implementation of individual measures in accordance with the programme goals;
-- b. the use of the subsidies paid out.
+- b. the use of the contributions paid out.
 
-###### Art. 61b Inadequate fulfilment and misuse of subsidies
+###### Art. 61b Inadequate fulfilment and misuse
 
 <sup>1</sup>
 
@@ -1143,9 +1185,9 @@ The competent Federal Office shall withhold all or part of the instalment paymen
 
 <sup>3</sup> If installations or equipment for which compensatory payments have been made are used for a purpose other than that intended, the competent Federal Office may require the canton to stop or remedy the misuse within a reasonable period.
 
-<sup>4</sup> If the defects are not rectified or if the misuse does not stop or is not remedied, the payments may be reclaimed in accordance with Articles 28 and 29 of the Subsidies Act of 5 October 1990[^107].
+<sup>4</sup> If the defects are not rectified or if the misuse does not stop or is not remedied, the payments may be reclaimed in accordance with Articles 28 and 29 of the Subsidies Act of 5 October 1990[^109].
 
-## Section 3[^108] Procedure for Granting Compensatory Payments or Financial Assistance in Specific Cases
+## Section 3[^110] Procedure for Making Compensatory Payments or Granting Financial Assistance in Specific Cases
 
 ###### Art. 61c Application
 
@@ -1153,17 +1195,17 @@ The competent Federal Office shall withhold all or part of the instalment paymen
 
 <sup>2</sup> It shall issue guidelines on the information and documents to be included in the application.
 
-###### Art. 61d Granting and payment of subsidies
+###### Art. 61d Granting and payment of contributions
 
-<sup>1</sup> The FOEN shall specify the subsidies in a ruling or enter into an agreement with the recipient of the subsidies for this purpose.
+<sup>1</sup> The FOEN shall specify the contributions in a ruling or enter into an agreement with the recipient of the contributions for this purpose.
 
-<sup>2</sup> It shall pay out the subsidies according to how the project is progressing.
+<sup>2</sup> It shall pay out the contributions according to how the project is progressing.
 
-###### Art. 61e Inadequate fulfilment and misuse of subsidies
+###### Art. 61e Inadequate fulfilment and misuse
 
 <sup>1</sup> If the recipient of a promised compensatory payment or financial assistance despite being warned fails to carry out a measure not or does so inadequately, the compensatory payment or financial assistance shall not be paid out or shall be reduced.
 
-<sup>2</sup> If compensatory payments or financial assistance have been paid out and the recipient despite being warned fails to carry out a measure not or does so inadequately, the payments may be reclaimed in accordance with Articles 28 and 29 of the Subsidies Act[^109].
+<sup>2</sup> If compensatory payments or financial assistance have been paid out and the recipient despite being warned fails to carry out a measure not or does so inadequately, the payments may be reclaimed in accordance with Articles 28 and 29 of the Subsidies Act[^111].
 
 <sup>3</sup> If installations or equipment for which compensatory payments or financial assistance have been paid out are used for a purpose other than that intended, the FOEN may require the canton to stop or remedy the misuse within a reasonable period.
 
@@ -1179,11 +1221,11 @@ Reporting and controls in relation to compensatory payments and financial assist
 
 This Ordinance comes into force on 1 January 1999.
 
-# Transitional Provision to the Amendment of 18 October 2006[^110]
+# Transitional Provision to the Amendment of 18 October 2006[^112]
 
 Installations and parts of installation that were constructed in accordance with the regulations before this Amendment comes into force may continue to be operated if they are fit for operation and do not represent a specific risk to the waters; single wall underground storage tanks for liquids which may pollute water may continue to be used until 31 December 2014 at the latest.
 
-# Transitional Provisions to the Amendment of 4 May 2011[^111]
+# Transitional Provisions to the Amendment of 4 May 2011[^113]
 
 <sup>1</sup> The cantons shall specify the space provided for waters in accordance with Articles 41*a* and 41*b* by 31 December 2018.
 
@@ -1193,26 +1235,26 @@ Installations and parts of installation that were constructed in accordance with
 - b. 20 m in the case of watercourses with an existing channel bed of more than 12 m width;
 - c. 20 m in the case of standing waters with a surface area of more than 0.5 ha.
 
-<sup>3</sup> Instead of the criteria under Article 54*b* paragraph 1 letters a and b, the level of the compensatory payments for rehabilitation operations carried out on watercourses before 31 December 2028 may be determined by the extent of the measures.[^112]
+<sup>3</sup> Instead of the criteria under Article 54*b* paragraph 1 letters a and b, the level of the compensatory payments for rehabilitation operations carried out on watercourses before 31 December 2028 may be determined by the extent of the measures.[^114]
 
 <sup>4</sup> Article 54*b* paragraph 5 does not apply to rehabilitation operations carried out before 31 December 2015.
 
-# Transitional Provision to the Amendment of 25 May 2011[^113]
+# Transitional Provision to the Amendment of 25 May 2011[^115]
 
 The cantonal authority may grant an exception under Article 25 paragraph 1 until 31 December 2015 at the latest to farms that no longer meet the requirements of Article 25 paragraph 3 letters c and d, as a result of the ban on the feeding of slaughterhouse and butcher's by-products and left-over food, provided these farms prove that they have used slaughterhouse and butcher's by-products and left-over food as feed and cannot compensate for the loss of such feed by using other food by-products.
 
-# Transitional Provision to the Amendment of 4 November 2015[^114]
+# Transitional Provision to the Amendment of 4 November 2015[^116]
 
 <sup>1</sup> The cantons shall ensure that the implementation of all the measures required to comply with the requirements of Annex 3.1 clause 2 no 8 begin by 31 December 2035 at the latest. They shall fix the last possible date for implement the measures according to their urgency and in doing so take account of the following:
 
-- a. the remediation and renewal cycles of the waste water treatment plants;
-- b. the size of the waste water treatment plants;
-- c. the volume of waste water in the receiving waters;
-- d. the length of the flow section in waters that are affected by the discharge of waste water.
+- a. the remediation and renewal cycles of the wastewater treatment plants;
+- b. the size of the wastewater treatment plants;
+- c. the volume of wastewater in the receiving waters;
+- d. the length of the flow section in waters that are affected by the discharge of wastewater.
 
 <sup>2</sup> For groundwater wells and groundwater recharge installations in highly heterogeneous karst and fissured rock aquifers, Zones S<sub>h</sub> and S<sub>m</sub> in terms of Annex 4 number 125 need not be designated if the groundwater protection zones and areas of contribution were designated under the previous law and have not been modified to a substantial extent.
 
-# Transitional Provision to the Amendment of 16 December 2022[^115]
+# Transitional Provision to the Amendment of 16 December 2022[^117]
 
 The cantons shall survey and inspect the filling and washing stations in accordance with Article 47*a* for the first time by 31 December 2026 at the latest. Any defects identified shall be remedied immediately, but no later than 31 December 2028, depending on the severity of the risk of pollution to the waters. Until the completion of these initial checks, reporting (Art. 47*a* para. 3) shall be carried out annually.
 
@@ -1283,14 +1325,14 @@ Annex 2
 - e. the hygiene requirements for bathing are met at sites where bathing is expressly permitted by the authorities or where a large number of people normally bathe and the authorities do not advise against it;
 - f. substances that enter waters as a result of human activities do not detrimentally affect the reproduction, development and health of sensitive plants, animals and microorganisms.
 
-<sup>2</sup> After waste water has undergone homogeneous mixing with the body of water the mixture must not result in:
+<sup>2</sup> After wastewater has undergone homogeneous mixing with the body of water the mixture must not result in:
 
 - a. the formation of mud;
 - b. any turbidity, discoloration or foam, except in the event of heavy rainfall;
 - c. any noticeable alteration in the odour of the water in comparison with its natural state;
 - d. any lack of oxygen or unfavourable pH values.
 
-<sup>3</sup> The following numerical requirements apply to every water flow after thorough mixing of the waste water discharged into the receiving waters; a reserve may be made for particular natural conditions such as water discharge from mires, rare high-water peaks or rare low-water events.
+<sup>3</sup> The following numerical requirements apply to every water flow after thorough mixing of the wastewater discharged into the receiving waters; a reserve may be made for particular natural conditions such as water discharge from mires, rare high-water peaks or rare low-water events.
 
 | No | Parameter | Requirements |  |
 |---|---|---|---|
@@ -1299,7 +1341,7 @@ Annex 2
 | 2 | Heavy metals |  |  |
 |  | Lead *(Pb)* | 0.01 mg/l Pb (total)<sup>1</sup> 0.001 mg/l Pb (dissolved) |  |
 |  | Cadmium *(Cd)* | 0.2 µg/l Cd (total)<sup>1</sup> 0.05 µg/l Cd (dissolved) |  |
-|  | Chromium*(Cr)* | 0.005 mg/l Cr (total)<sup>1</sup> 0.002 mg/l Cr (III und VI) |  |
+|  | Chromium*(Cr)* | 0.005 mg/l Cr (total)<sup>1</sup> 0.002 mg/l Cr (III and VI) |  |
 |  | Copper *(Cu)* | 0.005 mg/l Cu (total)<sup>1</sup> 0.002 mg/l Cu (dissolved) |  |
 |  | Nickel *(Ni)* | 0.01 mg/l Ni (total)<sup>1</sup> 0.005 mg/l Ni (dissolved) |  |
 |  | Mercury *(Hg)* | 0.03 µg/l Hg (total)<sup>1</sup> 0.01 µg/l Hg (dissolved) |  |
@@ -1348,7 +1390,7 @@ Annex 2
 
 <sup>4</sup> The introduction or the withdrawal of heat must not alter the temperature in a watercourse by more than 3 °C above or below the temperature in its as near natural as possible state, or, in trout water stretches, by more than 1.5 °C; furthermore, the water temperature must not exceed 25C°. These requirements apply after thorough mixing.
 
-<sup>5</sup> The following numerical requirements apply to every water flow after thorough mixing of the waste water discharged into the receiving waters; a reserve may be made for particular natural conditions such as water discharge from mires, rare high-water peaks or rare low-water events.
+<sup>5</sup> The following numerical requirements apply to every water flow after thorough mixing of the wastewater discharged into the receiving waters; a reserve may be made for particular natural conditions such as water discharge from mires, rare high-water peaks or rare low-water events.
 
 | No. | Parameter | Requirements |
 |---|---|---|
@@ -1377,7 +1419,7 @@ Annex 2
 
 <sup>3</sup> The introduction or withdrawal of heat must not alter the temperature of the groundwater by more than 3 °C above or below the temperature in its natural state; this does not apply to very local changes in temperature.
 
-<sup>4</sup> Infiltration of waste water into underground waters must not result in:
+<sup>4</sup> Infiltration of wastewater into underground waters must not result in:
 
 - a. any disturbing change in the odour of the water;
 - b. any lack of oxygen or unfavourable pH values;
@@ -1407,47 +1449,47 @@ Annex 2
 
 Annex 3
 
-# Requirements for the Discharge of Polluted Waste Water
+# Requirements for the Discharge of Polluted Wastewater
 
 Annex 3.1
 
 (Art. 6 para. 1)
 
-# Discharge of communal waste water into waters
+# Discharge of communal wastewater into waters
 
 ## 1 Definition and principles
 
-<sup>1</sup> Communal waste water includes:
+<sup>1</sup> Communal wastewater includes:
 
-- a. domestic waste water (waste water from households and similar waste water);
-- b. precipitation water running off built-up or sealed surfaces and discharged along with domestic waste water.
+- a. domestic wastewater (wastewater from households and similar wastewater);
+- b. precipitation water running off built-up or sealed surfaces and discharged along with domestic wastewater.
 
-<sup>2</sup> The following requirements apply to communal waste water from waste water treatment plants treating in excess of 200-population equivalent (PE[^116]). They apply at the site of discharge and for the standard operation of the plant, subjectto exceptional situations such as unusually heavy rainfall.
+<sup>2</sup> The following requirements apply to communal wastewater from wastewater treatment plants treating in excess of 200-population equivalent (PE[^118]). They apply at the site of discharge and for the standard operation of the plant, subjectto exceptional situations such as unusually heavy rainfall.
 
-<sup>3</sup> For communal waste water from waste water treatment plants with 200 PE or fewer and for waste water from overflows from combined systems**,** the authorities determine the requirements from case to case taking local conditions into consideration.
+<sup>3</sup> For communal wastewater from wastewater treatment plants with 200 PE or fewer and for wastewater from overflows from combined systems**,** the authorities determine the requirements from case to case taking local conditions into consideration.
 
-<sup>4</sup> If the waste water from a central waste water treatment plant also contains industrial waste water (Annex 3.2) or other polluted waste water (Annex 3.3), the authorities shall specify the requirements for discharge into waters in their authorisation, if necessary in derogation from the requirements listed in Nos 2 and 3, in such a way that no more potential water pollutants are discharged with the waste water than would be the case if the different waste waters were treated separately in compliance with the requirements of the corresponding Annexes.
+<sup>4</sup> If the wastewater from a central wastewater treatment plant also contains industrial wastewater (Annex 3.2) or other polluted wastewater (Annex 3.3), the authorities shall specify the requirements for discharge into waters in their authorisation, if necessary in derogation from the requirements listed in Nos 2 and 3, in such a way that no more potential water pollutants are discharged with the wastewater than would be the case if the different wastewaters were treated separately in compliance with the requirements of the corresponding Annexes.
 
 ## 2 General requirements
 
 | No. | Parameter | Requirements |
 |---|---|---|
-| 1 | Total suspended solids | For waste water from plants of less than 10 000 PE the following requirements apply:– discharge concentration: 20 mg/l For waste water from plants from 10 000 PE the following applies:– discharge concentration: 15 mg/l |
-| 2 | Chemical oxygen demand *(COD)* | For waste water from plants of less than 10 000 PE the following requirements apply:– discharge concentration: 60 mg/l O<sub>2</sub> and– removal efficiency, with respect to raw waste water: 80% For waste water from plants of 10.000 PE or over the following requirements apply:– discharge concentration: 45 mg/l O<sub>2</sub> and– removal efficiency, with respect to raw waste water: 85% |
-| 3 | Dissolved organic carbon *(DOC)* | For waste water from plants of 2000 PE or over the following requirements apply: – discharge concentration: 10 mg/l and – removal efficiency: 85%, expressed as [Bild] If the value is not complied with, the authorities shall assess the substances, determine their origin and if necessary specify the required procedures in accordance with Annexes 3.2 and 3.3. |
+| 1 | Total suspended solids | For wastewater from plants of less than 10 000 PE the following requirements apply:– discharge concentration: 20 mg/l For wastewater from plants from 10 000 PE the following applies:– discharge concentration: 15 mg/l |
+| 2 | Chemical oxygen demand *(COD)* | For wastewater from plants of less than 10 000 PE the following requirements apply:– discharge concentration: 60 mg/l O<sub>2</sub> and– removal efficiency, with respect to raw wastewater: 80% For wastewater from plants of 10.000 PE or over the following requirements apply:– discharge concentration: 45 mg/l O<sub>2</sub> and– removal efficiency, with respect to raw wastewater: 85% |
+| 3 | Dissolved organic carbon *(DOC)* | For wastewater from plants of 2000 PE or over the following requirements apply: – discharge concentration: 10 mg/l and – removal efficiency: 85%, expressed as [Bild] If the value is not complied with, the authorities shall assess the substances, determine their origin and if necessary specify the required procedures in accordance with Annexes 3.2 and 3.3. |
 | 4 | Transparency*(Snellen method)* | 30 cm |
-| 5 | Ammonium *(sum of NH**<sub>4</sub>**<sup>+</sup>* *‑ N and NH**<sub>3</sub>**- N)* | If the ammonium concentrations in the waste water are potentially detrimental to the water quality of a watercourse, the following requirements apply if the waste water temperature is higher than 10 °C; – discharge concentration: 2 mg/l N and– removal efficiency: 90 %, expressed as [Bild] In these cases nitrification must be carried out throughout the year: *Remark*: Kjeldahl nitrogen is the sum of the nitrogen inform the ammonium, ammonia and organic nitrogen. |
+| 5 | Ammonium *(sum of NH**<sub>4</sub>**<sup>+</sup>* *‑ N and NH**<sub>3</sub>**- N)* | If the ammonium concentrations in the wastewater are potentially detrimental to the water quality of a watercourse, the following requirements apply if the wastewater temperature is higher than 10 °C; – discharge concentration: 2 mg/l N and– removal efficiency: 90 %, expressed as [Bild] In these cases nitrification must be carried out throughout the year: *Remark*: Kjeldahl nitrogen is the sum of the nitrogen inform the ammonium, ammonia and organic nitrogen. |
 | 6 | Nitrite *(NO**<sub>2</sub>*<sup>–</sup> *- N)* | 0.3 mg/l N (guide value) |
 | 7 | Adsorbable organic halogen *(AOX)* | 0.08 mg/l X. If the value is not complied with, the authorities shall assess the substances, determine their origin and if necessary specify the required procedures in accordance with Annexes 3.2 and 3.3. |
-| 8 | Organic substances that can pollute waters even <br>in low concentrations *(organic trace substances)* | The removal efficiency with respect to raw waste water and measured using selected substances must amount to 80 % for waste water from:– plants with 80 000 or more connected residents;– plants with 24 000 or more connected residents in the catchment area of lakes; the canton may authorise exceptions if the benefit of removal for the environment and for the drinking water supply is negligible;– plants with 8000 or more connected residents that discharge into a watercourse containing more than 10 % waste water untreated for organic trace substances; the canton shall identify the plants that must take measures as part of a plan for the catchment area; – other plants with 8000 or more connected residents if removal is required due to special hydrogeological conditions;– ...[^117] The Department shall specify the substances to be used to measure the removal efficiency in an ordinance, and how efficiency is calculated. |
-| 9 | Biochemical oxygen demand *(Bod**<sub>5</sub>**, with nitrification inhibition)* | For waste water from plants with less than 10 000 PE for which the Bod<sub>5</sub> concentrations in the waste water have a detrimental effect on the water quality of a watercourses the following applies:– discharge concentration: 20 mg/l O<sub>2</sub> and – removal efficiency with respect to raw waste water: 90 % For waste water from plants from 10 000 PE for which the Bod<sub>5</sub> concentrations in the waste water have a detrimental effect on the water quality of a watercourses the following applies:– discharge concentration: 15 mg/l O<sub>2</sub> and – removal efficiency with respect to raw waste water: 90 % |
+| 8 | Organic substances that can pollute waters even <br>in low concentrations *(organic trace substances)* | The removal efficiency with respect to raw wastewater and measured using selected substances must amount to 80 % for wastewater from:– plants with 80 000 or more connected residents;– plants with 24 000 or more connected residents in the catchment area of lakes; the canton may authorise exceptions if the benefit of removal for the environment and for the drinking water supply is negligible;– plants with 8000 or more connected residents that discharge into a watercourse containing more than 10 % wastewater untreated for organic trace substances; the canton shall identify the plants that must take measures as part of a plan for the catchment area; – other plants with 8000 or more connected residents if removal is required due to special hydrogeological conditions;– ...[^119] The Department shall specify the substances to be used to measure the removal efficiency in an ordinance, and how efficiency is calculated. |
+| 9 | Biochemical oxygen demand *(Bod**<sub>5</sub>**, with nitrification inhibition)* | For wastewater from plants with less than 10 000 PE for which the Bod<sub>5</sub> concentrations in the wastewater have a detrimental effect on the water quality of a watercourses the following applies:– discharge concentration: 20 mg/l O<sub>2</sub> and – removal efficiency with respect to raw wastewater: 90 % For wastewater from plants from 10 000 PE for which the Bod<sub>5</sub> concentrations in the wastewater have a detrimental effect on the water quality of a watercourses the following applies:– discharge concentration: 15 mg/l O<sub>2</sub> and – removal efficiency with respect to raw wastewater: 90 % |
 
 ## 3 Additional requirements for discharge into sensitive waters
 
 | No. | Parameter | Requirements |
 |---|---|---|
-| 1 | Total phosphorus (after conversion to dissolved orthophosphate) | For waste water from plants – in the catchment area of lakes,– situated on watercourses downstream of lakes, if this is required for the protection of the watercourse, and – of 10.000 PE or over, situated on watercourses in the catchment area of the Rhine downstream of lakes, the following requirements apply:– discharge concentration: 0.8 mg/l P and– removal efficiency, with respect to raw waste water: 80% |
-| 2 | Total nitrogen | In plants for which no discharge concentration and no removal efficiency for total nitrogen is specified, must be operated in such a way that during waste water purification and sludge treatment as much nitrogen as possible is eliminated. All structural modifications which are possible at no great cost must be undertaken; this applies particularly to plants that already carry out nitrification. Prior to 28 February 2002, cantons in the catchment area of the Rhine shall work out a plan on how to reduce discharges of nitrogen by 2600 tonnes compared to 1995 with effect from the year 2005 onwards. Plants that are earmarked in this plan for nitrogen elimination must be operational by 2005 at the latest. |
+| 1 | Total phosphorus (after conversion to dissolved orthophosphate) | For wastewater from plants – in the catchment area of lakes,– situated on watercourses downstream of lakes, if this is required for the protection of the watercourse, and – of 10.000 PE or over, situated on watercourses in the catchment area of the Rhine downstream of lakes, the following requirements apply:– discharge concentration: 0.8 mg/l P and– removal efficiency, with respect to raw wastewater: 80% |
+| 2 | Total nitrogen | In plants for which no discharge concentration and no removal efficiency for total nitrogen is specified, must be operated in such a way that during wastewater purification and sludge treatment as much nitrogen as possible is eliminated. All structural modifications which are possible at no great cost must be undertaken; this applies particularly to plants that already carry out nitrification. Prior to 28 February 2002, cantons in the catchment area of the Rhine shall work out a plan on how to reduce discharges of nitrogen by 2600 tonnes compared to 1995 with effect from the year 2005 onwards. Plants that are earmarked in this plan for nitrogen elimination must be operational by 2005 at the latest. |
 
 ## 4 Frequency of sampling and admissible divergences
 
@@ -1459,9 +1501,9 @@ Annex 3.1
 
 | a. Plants of less 2000 PE | The cantonal authorities shall specify the minimum number of samples to be analysed on a case by case basis. |
 |---|---|
-| b. Plants of 2000 PE or over | In the first year after the commissioning or extension of the plant at least twelve samples. In the following years at least four samples if the waste water complied with the requirements in the first year. If the waste water does not comply with the requirements in any year, a further twelve samples at least must be analysed the following year. With regard to organic trace substances, at least eight samples must be analysed instead of at least twelve. |
-| c. Plants of 10 000 PE and over | At least twelve samples per year. With regard to organic trace substances, from the second year after the commissioning or extension of the plant at least six samples must be analysed if the waste water complied with the requirements in the first year; If the waste water does not comply with the requirements in any year, a further twelve samples at least must be analysed the following year. |
-| d. Plants of 50 000 PE and over | At least 24 samples per year. With regard to organic trace substances, from the second year after the commissioning or extension of the plant at least twelve samples must be analysed if the waste water complied with the requirements in the first year; If the waste water does not comply with the requirements in any year, a further 24 samples at least must be analysed the following year. |
+| b. Plants of 2000 PE or over | In the first year after the commissioning or extension of the plant at least twelve samples. In the following years at least four samples if the wastewater complied with the requirements in the first year. If the wastewater does not comply with the requirements in any year, a further twelve samples at least must be analysed the following year. With regard to organic trace substances, at least eight samples must be analysed instead of at least twelve. |
+| c. Plants of 10 000 PE and over | At least twelve samples per year. With regard to organic trace substances, from the second year after the commissioning or extension of the plant at least six samples must be analysed if the wastewater complied with the requirements in the first year; If the wastewater does not comply with the requirements in any year, a further twelve samples at least must be analysed the following year. |
+| d. Plants of 50 000 PE and over | At least 24 samples per year. With regard to organic trace substances, from the second year after the commissioning or extension of the plant at least twelve samples must be analysed if the wastewater complied with the requirements in the first year; If the wastewater does not comply with the requirements in any year, a further 24 samples at least must be analysed the following year. |
 
 ### 42 Admissible non-compliant samples
 
@@ -1500,39 +1542,39 @@ Annex 3.2
 
 (Art. 6 para. 1 and 7 para. 1)
 
-# Discharge of industrial waste water into waters or into public sewer systems
+# Discharge of industrial wastewater into waters or into public sewer systems
 
 ## 1 Definition and principles
 
-<sup>1</sup> Industrial waste water includes:
+<sup>1</sup> Industrial wastewater includes:
 
-- a. waste water from industrial plants;
-- b. comparable waste water, such as that from laboratories and hospitals.
+- a. wastewater from industrial plants;
+- b. comparable wastewater, such as that from laboratories and hospitals.
 
-<sup>2</sup> Any person who discharges industrial waste water must, during production processes and waste water treatment take the require stat-of-the-art measures to avoid polluting waters. In particular, he or she must ensure that:
+<sup>2</sup> Any person who discharges industrial wastewater must, during production processes and wastewater treatment take the require state-of-the-art measures to avoid polluting waters. In particular, they must ensure that:
 
-- a. as little waste water is generated and as few potential water pollutants are discharged as is technically and operationally feasible and economically acceptable;
-- b. unpolluted waste water and cooling water are separated from polluted waste water;
-- c. polluted waste water is neither diluted nor mixed with other waste water in order to comply with the requirements; dilution or mixing is permitted if this is appropriate for the treatment of the waste water and as a result no more potential water pollutants are discharged than would be the case if the waste waters were treated separately.
+- a. as little wastewater is generated and as few potential water pollutants are discharged as is technically and operationally feasible and economically acceptable;
+- b. unpolluted wastewater and cooling water are separated from polluted wastewater;
+- c. polluted wastewater is neither diluted nor mixed with other wastewater in order to comply with the requirements; dilution or mixing is permitted if this is appropriate for the treatment of the wastewater and as a result no more potential water pollutants are discharged than would be the case if the wastewaters were treated separately.
 
-<sup>3</sup> At the site of discharge, when discharging waste water into waters or public sewers they must comply with:
+<sup>3</sup> At the site of discharge, when discharging wastewater into waters or public sewers they must comply with:
 
 - a. the general requirements in accordance with No 2; and
-- b. the special requirements for specific substances in accordance with No 3 for waste water from certain industrial sectors.
+- b. the special requirements for specific substances in accordance with No 3 for wastewater from certain industrial sectors.
 
-<sup>4</sup> If the person responsible for the concern can prove that he or she has taken the required state-of-the-art measures mentioned in paragraph 2, and that compliance with the general requirements specified in No 2 would be disproportionate, the authorities shall specify less stringent values.
+<sup>4</sup> If the person responsible for the concern can prove that they have taken the required state-of-the-art measures mentioned in paragraph 2, and that compliance with the general requirements specified in No 2 would be disproportionate, the authorities shall specify less stringent values.
 
 <sup>5</sup> If the required state-of-the-art measures mentioned in paragraph 2 make it possible to comply with more stringent requirements than those specified in Nos 2 and 3, the authorities shall apply more stringent values based on the information received from the person responsible for the concern and after having heard this person.
 
 <sup>6</sup> If Nos 2 and 3 contain no requirements for specific potential water pollutants, the authorities shall specify the necessary requirements based on the state of the art in the authorisation. In so doing they shall take account of international or national standards, directives published by the FOEN or standards drawn up by the industrial sector concerned in collaboration the FOEN.
 
-<sup>7</sup> If industrial waste water also containing communal waste water (Annex 3.1) or other polluted waste water (Annex 3.3) is discharged into a body of water, the authorities shall specify the requirements in the authorisation in such a way that no more potential water pollutants are discharged with the waste water than would be the case if the different waste waters were treated separately in compliance with the requirements of the corresponding Annexes.
+<sup>7</sup> If industrial wastewater also containing communal wastewater (Annex 3.1) or other polluted wastewater (Annex 3.3) is discharged into a body of water, the authorities shall specify the requirements in the authorisation in such a way that no more potential water pollutants are discharged with the wastewater than would be the case if the different wastewaters were treated separately in compliance with the requirements of the corresponding Annexes.
 
 ## 2 General requirements
 
 | No. | Parameter | Column 1: requirements for discharge into waters | Column 2: requirements for discharge into public sewers |
 |---|---|---|---|
-| 1 | pH | 6.5 to 9.0 | 6.5 to 9.0; divergences are admissible if there is sufficient mixing with other waste waters in the sewers. |
+| 1 | pH | 6.5 to 9.0 | 6.5 to 9.0; divergences are admissible if there is sufficient mixing with other wastewaters in the sewers. |
 | 2 | Temperature | At most 30 °C. The authorities may allow minor short-term excesses in summertime. | At most 60 °C. The temperature in the sewer system must not exceed 40 °C after mixing. |
 | 3 | Transparency *(Snellen method)* | 30 cm | – |
 | 4 | Total suspended solids | 20 mg/l | – |
@@ -1551,13 +1593,13 @@ Annex 3.2
 
 ## 3 Special requirements for specific substances from certain industrial sectors
 
-In addition to the following requirements, the internationally agreed decisions and recommendations approved by the Federal Council or the Department in under Article 51 apply to the whole of Switzerland.[^118]
+In addition to the following requirements, the internationally agreed decisions and recommendations approved by the Federal Council or the Department in under Article 51 apply to the whole of Switzerland.[^120]
 
 ### 31 Foodstuff processing
 
 | No. | Sector/process | Column 1: requirements for discharge into waters | Column 2: requirements for discharge into public sewers |
 |---|---|---|---|
-|  | – Milk processing– Fruit and vegetable processing– Manufacture and bottling of soft drinks– Potato processing– Meat processing– Breweries– Manufacture of alcohol and alcoholic drinks– Manufacture of fodder from plant products– Manufacture of leather glue, gelatine and bone glue– Malt factories– Fish processing | Requirements for communal waste water in accordance with Annex 3.1 apply. Excepted are the requirements for total phosphorus in cases in where phosphorus must be added in the waste water treatment plant for the biological treatment step. | In fat and oil processing plants, separators must be fitted if necessary. |
+|  | – Milk processing– Fruit and vegetable processing– Manufacture and bottling of soft drinks– Potato processing– Meat processing– Breweries– Manufacture of alcohol and alcoholic drinks– Manufacture of fodder from plant products– Manufacture of leather glue, gelatine and bone glue– Malt factories– Fish processing | Requirements for communal wastewater in accordance with Annex 3.1 apply. Excepted are the requirements for total phosphorus in cases in where phosphorus must be added in the wastewater treatment plant for the biological treatment step. | In fat and oil processing plants, separators must be fitted if necessary. |
 
 ### 32 Secondary iron and steel industry
 
@@ -1622,15 +1664,15 @@ Annex 3.3
 
 (Art. 6 para. 1 and 7 para. 1)
 
-# Discharge of Other Polluted Waste Water into Waters or into Public Sewers
+# Discharge of Other Polluted Wastewater into Waters or into Public Sewers
 
 ## 1 General requirements
 
-<sup>1</sup> For polluted waste water other than communal or industrial waste water, the authorities shall determine the requirements on discharge on the basis of the characteristics of the waste water, the state of the art and the condition of the body of waters concerned. In so doing they shall take account of international or national standards, directives published by the FOEN or standards worked out by the sector concerned in co-operation with the FOEN.
+<sup>1</sup> For polluted wastewater other than communal or industrial wastewater, the authorities shall determine the requirements on discharge on the basis of the characteristics of the wastewater, the state of the art and the condition of the body of waters concerned. In so doing they shall take account of international or national standards, directives published by the FOEN or standards worked out by the sector concerned in co-operation with the FOEN.
 
-<sup>2</sup> Precipitation water running off built-up or sealed surfaces and not mixed with other polluted waste water is also regarded as other polluted waste water.
+<sup>2</sup> Precipitation water running off built-up or sealed surfaces and not mixed with other polluted wastewater is also regarded as other polluted wastewater.
 
-<sup>3</sup> In order that the state of the art be maintained, polluted waste water from sectors, processes and plants, must comply at least with the requirements of No 2; numerical requirements apply at the site of discharge.
+<sup>3</sup> In order that the state of the art be maintained, polluted wastewater from sectors, processes and plants, must comply at least with the requirements of No 2; numerical requirements apply at the site of discharge.
 
 ## 2 Special requirements
 
@@ -1651,7 +1693,7 @@ Annex 3.3
 
 <sup>5</sup> When discharging into lakes, additional requirements in accordance with paragraphs 1–3 of the discharge conditions shall be determined on a case by case basis according to local conditions, in particular concerning the temperature of the cooling water, the depth and type of discharge.
 
-<sup>6</sup> When discharging into public sewers, in addition to the requirements in accordance with paragraphs 1–3, the temperature of the waste water discharged may not exceed 60 °C and the temperature in the sewer systems may not exceed 40 °C after mixing.
+<sup>6</sup> When discharging into public sewers, in addition to the requirements in accordance with paragraphs 1–3, the temperature of the wastewater discharged may not exceed 60 °C and the temperature in the sewer systems may not exceed 40 °C after mixing.
 
 ### 22 Closed-circuit cooling installations
 
@@ -1665,7 +1707,7 @@ Annex 3.3
 
 ### 23 Construction sites
 
-<sup>1</sup> Waste water from construction sites may be discharged into a body of water or public sewers if it complies with the general requirements for industrial waste water in accordance with Annex 3.2 number 2.
+<sup>1</sup> Wastewater from construction sites may be discharged into a body of water or public sewers if it complies with the general requirements for industrial wastewater in accordance with Annex 3.2 number 2.
 
 <sup>2</sup> In addition, the following values may not be exceeded when discharging into a body of water:
 
@@ -1674,7 +1716,7 @@ Annex 3.3
 
 ### 24 Façade and tunnel cleaning
 
-<sup>1</sup> Waste water from façade or tunnel cleaning may be discharged into a body of water only if it contains no detergent and has been sufficiently purified in a plant.
+<sup>1</sup> Wastewater from façade or tunnel cleaning may be discharged into a body of water only if it contains no detergent and has been sufficiently purified in a plant.
 
 <sup>2</sup> It may be discharged into public sewers if it does not make the recovery of the sludge difficult and if the treatment efficiency of the plant is sufficient to eliminate potential water pollutants.
 
@@ -1682,7 +1724,7 @@ Annex 3.3
 
 <sup>1</sup> Landfill leachate may be discharged into waters if:
 
-- a. it complies with the general requirements for industrial waste water in accordance with Annex 3.2 number 2;
+- a. it complies with the general requirements for industrial wastewater in accordance with Annex 3.2 number 2;
 - b. the biochemical oxygen demand *(BOD**<sub>5</sub>**)* does not exceed 20 mg/l O<sub>2</sub>; and
 - c. dissolved organic carbon *(DOC)* does not exceed 10 mg/l C.
 
@@ -1694,7 +1736,7 @@ Annex 3.3
 
 <sup>1</sup> Water from gravel washing may be discharged into a body of water if:
 
-- a. it complies with the general requirements for industrial waste water in accordance with Annex 3.2 number 2;
+- a. it complies with the general requirements for industrial wastewater in accordance with Annex 3.2 number 2;
 - b. the pH does not exceed 9.
 
 <sup>2</sup> It shall not be discharged into a public sewer.
@@ -1820,7 +1862,7 @@ Groundwater protection areas are demarcated in such a way as to enable the locat
 
 If, due to soil use, waters are polluted in the areas of contribution Z<sub>u</sub> and Z<sub>o</sub> by runoff and leaching of substances such as plant protection products or fertilisers, the cantons shall specify the measures required for waters protection. For example:
 
-- a. restrictions of use for plant protection products and fertilisers specified by the cantons in accordance with Annexes 2.5 number 1.1 paragraph 4 and 2.6 number 3.3.1 paragraph 3 of the Chemicals Risk Reduction Ordinance of 18 May 2005[^119] (ORRChem);
+- a. restrictions of use for plant protection products and fertilisers specified by the cantons in accordance with Annexes 2.5 number 1.1 paragraph 4 and 2.6 number 3.3.1 paragraph 3 of the Chemicals Risk Reduction Ordinance of 18 May 2005[^121] (ORRChem);
 - b. limiting the areas for production of large crops and vegetables;
 - c. limiting crop selection and rotation as well as farming techniques;
 - d. refraining from ploughing grasslands in autumn;
@@ -1836,13 +1878,13 @@ If, due to soil use, waters are polluted in the areas of contribution Z<sub>u</s
 
 - a. industrial and commercial plants that place groundwater at risk;
 - b. constructions that decrease the storage volume or the flow capacity of the aquifer; the authority may permit exceptions for good cause if a risk to drinking water sources can be excluded;
-- c. infiltration of waste water, except for infiltration of non-polluted waste water from roof tops (Art. 3 para. 3 letter a) through a biologically active soil;
+- c. infiltration of wastewater, except for infiltration of non-polluted wastewater from roof tops (Art. 3 para. 3 letter a) through a biologically active soil;
 - d. substantial reductions in the protective covering (soil and protective layer);
-- e. pipelines which are subject to the Pipelines Act of 4 October 1963[^120]; gas pipelines are exempt;
+- e. pipelines which are subject to the Pipelines Act of 4 October 1963[^122]; gas pipelines are exempt;
 - f. circuits that remove heat from or add heat to the subsoil;
 - g. underground storage tanks and pipes containing liquids which may pollute water;
 - h. storage tanks containing liquids which may pollute water with more than 450 l of usable volume in each protective structure; exempted therefrom are free-standing storage tanks with heating oil or diesel that supply energy to buildings or facilities for no more than two years; the total usable volume may amount to a maximum of 30 m<sup>3</sup> for each protective structure;
-- i. operating plants containing liquids which may pollute water with more than 2000 l of usable volume; exempted therefrom are plants that are permitted in Zone S3 under Article 7 paragraph 2 of the Low Current Installations Ordinance of 30 March 1994[^121] or Article 7 paragraph 2 of the Heavy Current Installations Ordinance of 30 March 1994[^122].
+- i. operating plants containing liquids which may pollute water with more than 2000 l of usable volume; exempted therefrom are plants that are permitted in Zone S3 under Article 7 paragraph 2 of the Low Current Installations Ordinance of 30 March 1994[^123] or Article 7 paragraph 2 of the Heavy Current Installations Ordinance of 30 March 1994[^124].
 
 <sup>2</sup> The application of plant protection substances, wood protection substances, as well as fertilisers and similar products, is governed by Annexes 2.4 numbers 1, 2.5 and 2.6 ORRChem.
 
@@ -1852,7 +1894,7 @@ If, due to soil use, waters are polluted in the areas of contribution Z<sub>u</s
 
 - a. industrial and commercial plants that place groundwater at risk;
 - b. building activities that have detrimental effects on the hydrodynamics of the groundwater;
-- c. infiltration of waste water, with the exception of the infiltration of non-polluted waste water (Art. 3 para. 3) through a biologically active layer of soil and of polluted communal waste water from small treatment plants in compliance with the requirements of Article 8 paragraph 2, if the cost of discharging the communal waste water from the protection zone would disproportionate and a risk to drinking water sources can be excluded;
+- c. infiltration of wastewater, with the exception of the infiltration of non-polluted wastewater (Art. 3 para. 3) through a biologically active layer of soil and of polluted communal wastewater from small treatment plants in compliance with the requirements of Article 8 paragraph 2, if the cost of discharging the communal wastewater from the protection zone would disproportionate and a risk to drinking water sources can be excluded;
 - d. substantial reductions in the protective covering (soil and protective layer);
 - e. pipelines subject to the Pipelines Act of 4 October 1963; exempted therefrom are gas pipelines;
 - f. circuits that remove heat from or add heat to the subsoil;
@@ -1867,7 +1909,7 @@ If, due to soil use, waters are polluted in the areas of contribution Z<sub>u</s
 <sup>1</sup> In Zone S<sub>h,</sub> the requirements of Number 221<sup>bis</sup> apply; in addition, the following are not permitted:
 
 - a. plants and activities that place groundwater at risk;
-- b. the infiltration of waste water, with the exception of the infiltration of non-polluted waste water (Art. 3 para. 3) through a biologically active layer of soil.
+- b. the infiltration of wastewater, with the exception of the infiltration of non-polluted wastewater (Art. 3 para. 3) through a biologically active layer of soil.
 
 <sup>2</sup> For the application of wood protection substances, plant protection substances and fertilisers, Annexes 2.4 numbers 1, 2.5 and 2.6 ORRChem apply.
 
@@ -1877,7 +1919,7 @@ If, due to soil use, waters are polluted in the areas of contribution Z<sub>u</s
 
 - a. the construction of installations; the authorities may permit exceptions for good cause, provided there is no risk to the exploitation of drinking water;
 - b. excavations that cause detrimental change to the protective covering (soil and protective layer);
-- c. infiltration of waste water;
+- c. infiltration of wastewater;
 - d. other activities that place groundwater at risk.
 
 <sup>2</sup> For the application of wood protection substances, plant protection substances and fertilisers, Annexes 2.4 numbers 1, 2.5 and 2.6 ORRChem apply.
@@ -1946,14 +1988,14 @@ Annex 5
 
 The following are repealed:
 
-- a. General Water Protection Ordinance of 19 June 1972[^123];
-- b. Ordinance of 8 December 1975[^124] on Waste Water Discharge;
-- c. Ordinance of 22 October 1981[^125] on Zone Surveys for Protection of Bodies of Water;
-- d. Regulations of 9 August 1972[^126] of the Federal Water Protection Commission.
+- a. General Water Protection Ordinance of 19 June 1972[^125];
+- b. Ordinance of 8 December 1975[^126] on Wastewater Discharge;
+- c. Ordinance of 22 October 1981[^127] on Zone Surveys for Protection of Bodies of Water;
+- d. Regulations of 9 August 1972[^128] of the Federal Water Protection Commission.
 
 ## 2.-5.
 
-…[^127]
+…[^129]
 
 [^1]: SR 814.20
 [^2]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
@@ -2013,72 +2055,74 @@ The following are repealed:
 [^56]: Inserted by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
 [^57]: Inserted by No I of the O of 4 Nov. 2015 (AS 2015 4791). Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
 [^58]: SR 700.1
-[^59]: Amended by No I 4 of the O of 28 Jan. 2015 on Amendments to Secondary Legislation on the Environment, in particular in relation to the programme agreements for the programme period 2016-2019, in force since 1 Jan. 2016 (AS 2015 427).
-[^60]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^61]: SR 730.01
-[^62]: Second sentence amended by Annex 7 No II 2 of the Energy Ordinance of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6889).
-[^63]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^64]: Repealed by No I of the O of 4 May 2011, with effect from 1 June 2011 (AS 2011 1955).
+[^59]: Inserted by Annex No 3 of the Hydraulic Engineering O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 450).
+[^60]: Inserted by Annex No 3 of the Hydraulic Engineering O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 450).
+[^61]: Amended by No I 4 of the O of 28 Jan. 2015 on Amendments to Secondary Legislation on the Environment, in particular in relation to the programme agreements for the programme period 2016-2019, in force since 1 Jan. 2016 (AS 2015 427).
+[^62]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^63]: SR 730.01
+[^64]: Second sentence amended by Annex 7 No II 2 of the Energy Ordinance of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6889).
 [^65]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^66]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^66]: Repealed by No I of the O of 4 May 2011, with effect from 1 June 2011 (AS 2011 1955).
 [^67]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
 [^68]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^69]: SR 730.01
-[^70]: Second sentence amended by Annex 7 No II 2 of the Energy Ordinance of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6889).
-[^71]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^72]: Repealed by No I of the O of 4 May 2011, with effect from 1 June 2011 (AS 2011 1955).
-[^73]: Amended by No II 12 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
-[^74]: Inserted by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
-[^75]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^76]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^77]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^78]: SR 814.01
-[^79]: SR 822.11
-[^80]: SR 832.20
-[^81]: Inserted by No I of the O of 16 Dec. 2022, in force since 1 Feb. 2023 (AS 2023 3). See also the Transitional Provision to this amendment at the end of the text.
-[^82]: Standards may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^83]: Inserted by No I of the O of 16 Dec. 2022, in force since 1 Feb. 2023 (AS 2023 3).
-[^84]: Inserted by No I of the O of 16 Dec. 2022, in force since 1 Feb. 2023 (AS 2023 3).
-[^85]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^86]: Inserted by Annex 2 No 7 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
-[^87]: SR 510.620
-[^88]: Repealed by No III 2 of the O of 12 Aug. 2015, with effect from 1 Oct. 2015 (AS 2015 2903).
-[^89]: Amended by No II 12 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
-[^90]: Amended by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
-[^91]: SR 0.814.293
-[^92]: [AS 1965 388, 1979 93. AS 2003 1934 Art. 19 No 2, 3]. Today: Convention of 12 April 1999 on the International Commission for Protection of the Rhine against Pollution (SR 0.814.284).
-[^93]: [AS 1979 97, 1983 323, 1989 161. AS 2003 1934 Art. 19 No 2].
-[^94]: Inserted by fig. II 12 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
-[^95]: Inserted by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
-[^96]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
-[^97]: Amended by No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
-[^98]: Amended by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
-[^99]: Inserted by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
-[^100]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^101]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955). See also the Transitional Provision to this amendment at the end of the text.
-[^102]: SR 721.100
-[^103]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^104]: Amended by No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
-[^105]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^106]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^107]: SR 616.1
-[^108]: Inserted by No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
+[^69]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^70]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^71]: SR 730.01
+[^72]: Second sentence amended by Annex 7 No II 2 of the Energy Ordinance of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6889).
+[^73]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^74]: Repealed by No I of the O of 4 May 2011, with effect from 1 June 2011 (AS 2011 1955).
+[^75]: Amended by No II 12 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
+[^76]: Inserted by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
+[^77]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^78]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^79]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^80]: SR 814.01
+[^81]: SR 822.11
+[^82]: SR 832.20
+[^83]: Inserted by No I of the O of 16 Dec. 2022, in force since 1 Feb. 2023 (AS 2023 3). See also the Transitional Provision to this amendment at the end of the text.
+[^84]: Standards may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^85]: Inserted by No I of the O of 16 Dec. 2022, in force since 1 Feb. 2023 (AS 2023 3).
+[^86]: Inserted by No I of the O of 16 Dec. 2022, in force since 1 Feb. 2023 (AS 2023 3).
+[^87]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^88]: Inserted by Annex 2 No 7 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
+[^89]: SR 510.620
+[^90]: Repealed by No III 2 of the O of 12 Aug. 2015, with effect from 1 Oct. 2015 (AS 2015 2903).
+[^91]: Amended by No II 12 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
+[^92]: Amended by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
+[^93]: SR 0.814.293
+[^94]: [AS 1965 388, 1979 93. AS 2003 1934 Art. 19 No 2, 3]. Today: Convention of 12 April 1999 on the International Commission for Protection of the Rhine against Pollution (SR 0.814.284).
+[^95]: [AS 1979 97, 1983 323, 1989 161. AS 2003 1934 Art. 19 No 2].
+[^96]: Inserted by fig. II 12 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
+[^97]: Inserted by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
+[^98]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
+[^99]: Amended by No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
+[^100]: Amended by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
+[^101]: Inserted by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
+[^102]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^103]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955). See also the Transitional Provision to this amendment at the end of the text.
+[^104]: SR 721.100
+[^105]: Amended by Annex No 3 of the Hydraulic Engineering O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 450).
+[^106]: Amended by No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
+[^107]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^108]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
 [^109]: SR 616.1
-[^110]: AS 2006 4291
-[^111]: AS 2011 1955
-[^112]: Amended by No I 1 of the O of 31 May 2024 on Amendments to Secondary Legislation on the Environment, in particular in relation to the programme agreements for the programme period 2025–2028, in force since 1 Jan. 2025 (AS 2024 252).
-[^113]: AS 2011 2407
-[^114]: AS 2015 4791
-[^115]: AS 2023 3
-[^116]: One PE corresponds to one organic biodegradable load with a biochemical oxygen demand in 5 days of 60 g of oxygen per day.
-[^117]: Comes into force on 1 Jan. 2028 (AS 2019 1489).
-[^118]: Available from the Federal Office for the Environment, 3003 Bern.
-[^119]: SR 814.81
-[^120]: SR 746.1
-[^121]: SR 734.1
-[^122]: SR 734.2
-[^123]: [AS 1972 967, 1980 48, 1986 1254 No II 2, 1991 370 Annex No 6, 1993 3022 No I, II]
-[^124]: [AS 1975 2403, 1989 2048, 1993 3022 No IV 5]
-[^125]: [AS 1981 1738]
-[^126]: [AS 1972 1708]
-[^127]: The amendments may be consulted under AS 1998 2863.
+[^110]: Inserted by No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
+[^111]: SR 616.1
+[^112]: AS 2006 4291
+[^113]: AS 2011 1955
+[^114]: Amended by No I 1 of the O of 31 May 2024 on Amendments to Secondary Legislation on the Environment, in particular in relation to the programme agreements for the programme period 2025–2028, in force since 1 Jan. 2025 (AS 2024 252).
+[^115]: AS 2011 2407
+[^116]: AS 2015 4791
+[^117]: AS 2023 3
+[^118]: One PE corresponds to one organic biodegradable load with a biochemical oxygen demand in 5 days of 60 g of oxygen per day.
+[^119]: Comes into force on 1 Jan. 2028 (AS 2019 1489).
+[^120]: Available from the Federal Office for the Environment, 3003 Bern.
+[^121]: SR 814.81
+[^122]: SR 746.1
+[^123]: SR 734.1
+[^124]: SR 734.2
+[^125]: [AS 1972 967, 1980 48, 1986 1254 No II 2, 1991 370 Annex No 6, 1993 3022 No I, II]
+[^126]: [AS 1975 2403, 1989 2048, 1993 3022 No IV 5]
+[^127]: [AS 1981 1738]
+[^128]: [AS 1972 1708]
+[^129]: The amendments may be consulted under AS 1998 2863.
