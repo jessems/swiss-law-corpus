@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.261"
 title: "Hochschulordnung der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2020-02-01"
-source: "https://zh.odat.ch/cc/414.261-108.html"
+version: "2025-08-01"
+source: "https://zh.odat.ch/cc/414.261-130.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23542"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -110,12 +110,11 @@ Die gesetzlich vorgesehenen Organe der Hochschule sind die Rektorin oder der Rek
 - auf Antrag und
 - auf Mitwirkung in Gremien.
 
-<sup>2</sup> Als Mitwirkungsgremien bestehen:
+<sup>2</sup> Als Mitwirkungsgremien bestehen:[^5]
 
 - Hochschulversammlung,
 - Studierendenrat,
-- Senat (Vertretung der Dozierenden und Lehrbeauftragten),
-- Mittelbaurat,
+- Delegiertenversammlung der Lehrenden und Forschenden,
 - Personalrat.
 
 <sup>3</sup> Die Mitwirkungsgremien vertreten ihre spezifischen Interessen.[^3]
@@ -138,3 +137,4 @@ Diese Hochschulordnung tritt nach der Genehmigung durch den Fachhochschulrat am 
 [^2]: LS 414.10.
 [^3]: Fassung gemäss B vom 6. November 2019 (OS 75, 120; ABl 2020-01-24). In Kraft seit 1. Februar 2020.
 [^4]: Aufgehoben durch B vom 6. November 2019 (OS 75, 120; ABl 2020-01-24). In Kraft seit 1. Februar 2020.
+[^5]: Fassung gemäss B vom 7. Mai 2025 (OS 80, 224; ABl 2025-07-18). In Kraft seit 1. August 2025.
