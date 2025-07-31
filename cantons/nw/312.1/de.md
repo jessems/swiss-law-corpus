@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.1"
 title: "Gesetz über die Volksschule"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/229315/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12908"
 format: "pdf"
 ---
@@ -13,12 +13,13 @@ format: "pdf"
 Gesetz
 über die Volksschule *
 (Volksschulgesetz, VSG)
-vom 17. April 2002 (Stand 1. Januar 2020)
+vom 17. April 2002 (Stand 1. August 2025)
 
 Der Landrat von Nidwalden,
-gestützt auf Art. 60 und in Ausführung von Art. 14, 15, 18, 20, 24 und 72
-der Kantonsverfassung,
+gestützt auf Art. 60 Abs. 1 und in Ausführung von Art. 14, 15, 18, 20, 24
+und 72 der Kantonsverfassung, *
 beschliesst:
+
 1 Allgemeine Bestimmungen
 Art. 1
 1
@@ -263,7 +264,7 @@ Die Zuständigkeiten der Stimmberechtigten richten sich nach den Bestimmungen de
 
 In die Zuständigkeit der Stimmberechtigten fallen ausserdem:
 1.
-Beschlussfassung über Erweiterung oder Verminderung des Leistungsauftrags im Sinne von Art. 3 Abs. 2 des Personalgesetzes 3);
+Beschlussfassung über Erweiterung oder Verminderung des Leistungsauftrags im Sinne von Art. 3 Abs. 2 des Personalgesetzes3);
 2.
 Abschluss von Verträgen im Sinne von Art. 10 Abs. 2;
 3.
@@ -780,8 +781,7 @@ Art. 42
 Verfahren
 1. Abklärung
 
-Über eine sonderpädagogische Massnahme wird aufgrund einer Abklärung durch eine Schulpsychologin, einen Schulpsychologen oder
-eine sonderpädagogische Fachperson entschieden. Bei Bedarf können
+Über eine sonderpädagogische Massnahme wird aufgrund einer Abklärung durch eine Schulpsychologin, einen Schulpsychologen oder eine sonderpädagogische Fachperson entschieden. Bei Bedarf können
 weitere Fachleute beigezogen werden.
 1
 
@@ -1079,20 +1079,7 @@ Der Regierungsrat regelt in der Vollzugsverordnung das Absenzenwesen, die Dispen
 
 312.1
 2.6 Schulanlagen *
-Art. 61 *
-
-Anforderungen, Genehmigungsverfahren, Benützung
-und Unterhalt
-
-Der Regierungsrat legt die Anforderungen an Schulanlagen fest und
-regelt das Genehmigungsverfahren.
-1
-
-Die Baubewilligung darf erst erteilt werden, wenn die Genehmigung
-des Regierungsrates vorliegt.
-2
-
-Art. 62–64 *
+Art. 61–64 *
 
 …
 
@@ -1126,9 +1113,6 @@ Verfahren
 Der Entscheid über die Förderung in einer Sonderschule erfolgt aufgrund einer schulpsychologischen Abklärung.
 1
 
-19
-
-312.1
 Art. 67
 
 2. Erfordernis
@@ -1144,6 +1128,9 @@ Kann keine Einigung über die Unterbringung in einem Heim erzielt
 werden, stellt der Schulrat Antrag auf Anordnung der nötigen Kindesschutzmassnahmen. *
 2
 
+19
+
+312.1
 Art. 68
 
 3. Beschluss
@@ -1181,9 +1168,6 @@ Der Unterricht in der Heilpädagogischen Schule strebt eine ganzheitliche Förde
 nach Möglichkeit auf eine berufliche Eingliederung vor.
 2
 
-20
-
-312.1
 Art. 71
 
 2. Organisation
@@ -1199,11 +1183,27 @@ Im Übrigen regelt der Regierungsrat den Betrieb der Heilpädagogischen Schule, 
 in einer Vollzugsverordnung.
 3
 
+Art. 71a *
+
+3. Ausserschulische Betreuung
+
+Die Heilpädagogische Schule bietet eine ausserschulische Betreuung
+an.
+1
+
+20
+
+312.1
+Der Regierungsrat regelt in einer Verordnung das Betreuungsangebot
+und das An- und Abmeldeverfahren.
+2
+
 Art. 72 *
 
-Verpflegungskosten
+Beiträge *
 
-Die Eltern leisten an die Verpflegungskosten Beiträge, die vom Regierungsrat festgelegt werden.
+Die Eltern leisten an die Verpflegungskosten und die ausserschulische
+Betreuung Beiträge, die vom Regierungsrat in einer Verordnung festgelegt werden. *
 1
 
 4 Privatschulen
@@ -1230,9 +1230,6 @@ Direktion kann geeignete Anordnungen treffen, wenn begründete Zweifel bestehen,
 Die Direktion kann für Lehrpersonen an Privatschulen eine Fachaufsicht anordnen oder ihnen bei schweren Pflichtverletzungen das Unterrichten untersagen.
 2
 
-21
-
-312.1
 Art. 75
 
 Weitere Leistungen
@@ -1241,13 +1238,16 @@ Schülerinnen und Schüler, die eine Privatschule besuchen, können bei
 der Schulgemeinde ihres Wohnsitzes die in der Volksschule den Schülerinnen und Schülern abgegebenen obligatorischen Lehrmittel unentgeltlich beziehen.
 1
 
-Sie haben an ihrem Wohnort Anspruch auf Therapien gemäss Art. 39
-Abs. 4 einschliesslich der dafür nötigen Abklärungen. Der Schulrat entscheidet über Art und Umfang der Leistungen.
+Sie haben an ihrem Wohnort Anspruch auf Therapien gemäss Art. 40
+Abs. 3 einschliesslich der dafür nötigen Abklärungen. Der Schulrat entscheidet über Art und Umfang der Leistungen. *
 2
 
 Im Übrigen besteht kein Anspruch auf die von der öffentlichen Volksschule zur Verfügung gestellten Leistungen.
 3
 
+21
+
+312.1
 5 Kantonale Instanzen
 Art. 76
 1
@@ -1282,25 +1282,29 @@ die Niveaufächer der kooperativen und integrierten Orientierungsschule;
 9.
 das sonderpädagogische Angebot gemäss Art. 39–44;
 10. die Aufgaben der Schulärztlichen Dienste gemäss Art. 48;
-11. * die Anforderungen an Schulanlagen, das Genehmigungsverfahren, den Betrieb und Unterhalt gemäss Art. 61;
+11. * …
 12. den Betrieb der Heilpädagogischen Schule;
 13. die Elternbeiträge an die Verpflegungskosten der Sonderschulung
 gemäss Art. 72.
 3
 
-22
-
-312.1
 Er ist zuständig für:
 1.
 den Erlass der Leitideen und Lehrpläne sowie der Stundentafeln
 der öffentlichen Schulen;
-2. * die Beschlussfassung über die Projektgenehmigung der Schulanlagen der Gemeinden gemäss Art. 61.
+2. * …
 4
 
 Unter dem Vorbehalt abweichender Bestimmungen übt der Regierungsrat die Aufsicht gemäss den Bestimmungen des Gemeindegesetzes7) aus.
 5
 
+7)
+
+NG 171.1
+
+22
+
+312.1
 Art. 77
 
 Direktion
@@ -1347,18 +1351,9 @@ die fachliche Aufsicht über den Schulbetrieb und die Überwachung der Einhaltun
 die Beratung und Unterstützung der Schulen und der Schulbehörden bei der Erfüllung ihrer Aufgaben;
 4.
 die Sicherstellung eines Beratungsangebotes für die Lehrpersonen;
-2
-
-7)
-
-NG 171.1
-
-23
-
-312.1
 5.
-
 die Planung und Organisation der Lehrerinnen- und Lehrerweiterbildung.
+2
 
 Art. 79
 
@@ -1372,10 +1367,10 @@ Er ist insbesondere zuständig für die Begutachtung von Schülerinnen
 und Schülern sowie die Antragstellung betreffend Fördermassnahmen.
 2
 
-Eine schulpsychologische Abklärung bedarf der Zustimmung der Eltern. Verweigern die Eltern die Zustimmung in Fällen, in denen die Gesetzgebung eine schulpsychologische Abklärung voraussetzt, erfolgt
-eine Beurteilung durch den Schulpsychologischen Dienst aufgrund
-anderer Informationen, insbesondere aufgrund von Gesprächen mit den
-Beteiligten und Beobachtungen in der Schule.
+23
+
+312.1
+Eine schulpsychologische Abklärung bedarf der Zustimmung der Eltern. Verweigern die Eltern die Zustimmung in Fällen, in denen die Gesetzgebung eine schulpsychologische Abklärung voraussetzt, erfolgt eine Beurteilung durch den Schulpsychologischen Dienst aufgrund anderer Informationen, insbesondere aufgrund von Gesprächen mit den Beteiligten und Beobachtungen in der Schule.
 3
 
 6 Rechtsschutz und Strafbestimmungen
@@ -1397,19 +1392,10 @@ Strafbestimmung
 Wer vorsätzlich gegen Art. 60 dieses Gesetz oder dessen Ausführungsbestimmungen verstösst, wird mit Busse bis zu Fr. 5'000.– bestraft.
 1
 
-Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz 8)
+Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz8)
 und der Schweizerischen Strafprozessordnung (StPO)9). *
 2
 
-8)
-9)
-
-NG 261.1
-SR 312.0
-
-24
-
-312.1
 7 Übergangs- und Schlussbestimmungen
 Art. 83 *
 
@@ -1432,6 +1418,15 @@ Bis zur jeweiligen Einführung des zweijährigen Kindergartens ist
 Art. 33 Abs. 1 nicht anwendbar.
 2
 
+8)
+9)
+
+NG 261.1
+SR 312.0
+
+24
+
+312.1
 Art. 84a *
 
 3. Beiträge an Schulbauten der Gemeinden
@@ -1467,15 +1462,6 @@ Alle gestützt auf das Bildungsgesetz vom 30. April 1972 und die Bildungsverordn
 erlassenen Reglemente, Lehrpläne und weiteren Ausführungsbestimmungen bleiben bis zum Erlass neuer Bestimmungen in Kraft.
 2
 
-10)
-11)
-
-NG 311.1
-NG 311.1
-
-25
-
-312.1
 Art. 86
 1
 
@@ -1488,13 +1474,17 @@ Es tritt unter dem Vorbehalt des Inkrafttretens des Gesetzes vom
 1. August 2002 in Kraft.
 2
 
+NG 311.1
+NG 311.1
 12)
-
 A 2002, 583, 1178
+10)
+11)
 
-26
+25
 
 312.1
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -1856,7 +1846,7 @@ geändert
 
 A 2019, 1824; A 2020, 119
 
-27
+26
 
 312.1
 Beschluss
@@ -1889,9 +1879,90 @@ totalrevidiert
 
 A 2019, 1824; A 2020, 119
 
-28
+25.09.2024
+
+01.08.2025
+
+Ingress
+
+geändert
+
+2025-002
+
+25.09.2024
+
+01.08.2025
+
+Art. 61
+
+aufgehoben
+
+2025-002
+
+25.09.2024
+
+01.08.2025
+
+Art. 71a
+
+eingefügt
+
+2025-002
+
+25.09.2024
+
+01.08.2025
+
+Art. 72
+
+Titel geändert
+
+2025-002
+
+25.09.2024
+
+01.08.2025
+
+Art. 72 Abs. 1
+
+geändert
+
+2025-002
+
+25.09.2024
+
+01.08.2025
+
+Art. 75 Abs. 2
+
+geändert
+
+2025-002
+
+25.09.2024
+
+01.08.2025
+
+Art. 76 Abs. 3, 11.
+
+aufgehoben
+
+2025-002
+
+25.09.2024
+
+01.08.2025
+
+Art. 76 Abs. 4, 2.
+
+aufgehoben
+
+2025-002
+
+27
 
 312.1
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1922,6 +1993,16 @@ Erlasstitel
 geändert
 
 A 2010, 2221; A 2011, 324
+
+Ingress
+
+25.09.2024
+
+01.08.2025
+
+geändert
+
+2025-002
 
 Art. 14 Abs. 2, 3.
 
@@ -2133,6 +2214,16 @@ totalrevidiert
 
 A 2007, 1541, 1971
 
+Art. 61
+
+25.09.2024
+
+01.08.2025
+
+aufgehoben
+
+2025-002
+
 Art. 62
 
 19.09.2007
@@ -2183,6 +2274,16 @@ geändert
 
 A 2011, 1743; A 2012, 558
 
+Art. 71a
+
+25.09.2024
+
+01.08.2025
+
+eingefügt
+
+2025-002
+
 Art. 72
 
 24.10.2007
@@ -2192,6 +2293,49 @@ Art. 72
 totalrevidiert
 
 A 2007, 1734, A 2008, 92
+
+Art. 72
+
+25.09.2024
+
+01.08.2025
+
+Titel geändert
+
+2025-002
+
+Art. 72 Abs. 1
+
+25.09.2024
+
+01.08.2025
+
+geändert
+
+2025-002
+
+Art. 75 Abs. 2
+
+25.09.2024
+
+01.08.2025
+
+geändert
+
+2025-002
+
+28
+
+312.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 Art. 76 Abs. 3, 11.
 
@@ -2203,6 +2347,16 @@ geändert
 
 A 2007, 1541, 1971
 
+Art. 76 Abs. 3, 11.
+
+25.09.2024
+
+01.08.2025
+
+aufgehoben
+
+2025-002
+
 Art. 76 Abs. 4, 2.
 
 19.09.2007
@@ -2212,6 +2366,16 @@ Art. 76 Abs. 4, 2.
 geändert
 
 A 2007, 1541, 1971
+
+Art. 76 Abs. 4, 2.
+
+25.09.2024
+
+01.08.2025
+
+aufgehoben
+
+2025-002
 
 Art. 80
 
@@ -2253,19 +2417,6 @@ totalrevidiert
 
 A 2019, 1824; A 2020, 119
 
-29
-
-312.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 Art. 84a
 
 19.09.2007
@@ -2286,4 +2437,4 @@ eingefügt
 
 A 2010, 2221; A 2011, 324
 
-30
+29
