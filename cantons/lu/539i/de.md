@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539i"
 title: "Rahmenreglement für die Weiterbildung an der Universität Luzern"
 lang: "de"
-version: "2024-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/539i/versions/4235/show_as_json"
+version: "2025-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539i/versions/4506/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11603"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Rahmenreglement<br>für die Weiterbildung an der Universität Luzern
 
-vom 30.06.2022 (Stand 01.08.2024)
+vom 30.06.2022 (Stand 01.08.2025)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -296,9 +296,9 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Eine Änderung eines strukturierten Lehrgangs ist ohne erneute Antragstellung möglich, wenn die Änderung nicht der Einführung eines neuen Lehrgangs gleichkommt. § 26 bleibt vorbehalten. \*
 
-<sup>2</sup> Bei den eigenen Angeboten der Weiterbildungsakademie ist der Antrag an die Wei- terbildungskommission zu richten.
+<sup>2</sup> Bei den eigenen oder den Kooperationsangeboten der Weiterbildungsakademie, des Grants Office, der Graduate Academy, des Zentrums Lehre und der universitären Forschungszentren ist der Antrag an die Weiterbildungskommission zu richten. \*
 
-<sup>3</sup> Bei allen übrigen Angeboten ist der Antrag an die entsprechende Fakultätsversammlung zu richten. \*
+<sup>3</sup> Bei den eigenen oder den Kooperationsangeboten der Fakultäten sowie deren Instituten, Zentren und Akademien ist der Antrag an die entsprechende Fakultätsversammlung zu richten. \*
 
 <sup>4</sup> Unterstützte Anträge werden der Erweiterten Universitätsleitung, dem Senat und dem Universitätsrat zur Genehmigung vorgelegt.
 
@@ -315,6 +315,8 @@ beschliesst:
 ###### § 26 Erlass und Revision von Weiterbildungsreglementen
 
 <sup>1</sup> Strukturierte Lehrgänge bedürfen eines Weiterbildungsreglements. Dieses wird auf Antrag einer Fakultät oder der Weiterbildungskommission im Senat behandelt und dem Universitätsrat zum Erlass beantragt. \*
+
+<sup>1<sup>bis</sup></sup> Bei strukturierten Lehrgängen, die zusammen mit anderen Hochschulen erbracht werden, und bei welchen durch die Universität Luzern weder Lehrveranstaltungen angeboten noch Weiterbildungsteilnehmende eingeschrieben werden, kann das Reglement durch die andere Hochschule erlassen werden. Es wird als Teil des Antrags gemäss § 24 Absatz 1 der Erweiterten Universitätsleitung, dem Senat und dem Universitätsrat zur Genehmigung vorgelegt. \*
 
 <sup>2</sup> Weiterbildungskurse bedürfen keiner besonderen Regelung. Über deren Angebot entscheiden die Trägerschaften.
 
@@ -395,10 +397,13 @@ G 2022-043
 | § 24 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-042 |
 | § 24 Abs. 1, a. | 26.06.2024 | 01.08.2024 | geändert | G 2024-042 |
 | § 24 Abs. 1<sup>bis</sup> | 26.06.2024 | 01.08.2024 | eingefügt | G 2024-042 |
+| § 24 Abs. 2 | 25.06.2025 | 01.08.2025 | geändert | G 2025-060 |
 | § 24 Abs. 3 | 26.06.2024 | 01.08.2024 | geändert | G 2024-042 |
+| § 24 Abs. 3 | 25.06.2025 | 01.08.2025 | geändert | G 2025-060 |
 | § 25 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-042 |
 | § 25 Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | G 2024-042 |
 | § 26 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-042 |
+| § 26 Abs. 1<sup>bis</sup> | 25.06.2025 | 01.08.2025 | eingefügt | G 2025-060 |
 | § 27 Abs. 1, d. | 26.06.2024 | 01.08.2024 | geändert | G 2024-042 |
 | § 27 Abs. 1, e. | 26.06.2024 | 01.08.2024 | geändert | G 2024-042 |
 
@@ -464,6 +469,9 @@ G 2022-043
 | 26.06.2024 | 01.08.2024 | § 26 Abs. 1 | geändert | G 2024-042 |
 | 26.06.2024 | 01.08.2024 | § 27 Abs. 1, d. | geändert | G 2024-042 |
 | 26.06.2024 | 01.08.2024 | § 27 Abs. 1, e. | geändert | G 2024-042 |
+| 25.06.2025 | 01.08.2025 | § 24 Abs. 2 | geändert | G 2025-060 |
+| 25.06.2025 | 01.08.2025 | § 24 Abs. 3 | geändert | G 2025-060 |
+| 25.06.2025 | 01.08.2025 | § 26 Abs. 1<sup>bis</sup> | eingefügt | G 2025-060 |
 
 [^1]: SRL Nr. 539c
 [^2]: SRL Nr. 539c
