@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/244947/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gebühren an kantonalen Schulen, privaten
 Berufsfachschulen und den Hochschulen des
 Kantons Luzern
 (Schulgeldverordnung)
-vom 3. März 2015 (Stand 1. August 2024)
+vom 3. März 2015 (Stand 1. August 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 19931, auf die
@@ -89,6 +89,10 @@ Die übrigen Studierenden bzw. Doktorierenden haben eine zusätzliche Studiengeb
 3
 Es werden folgende Studiengebühren für Kooperationsstudiengänge mit anderen Hochschulen erhoben: Diese Gebühren entsprechen den ordentlichen Studiengebühren gemäss Absatz 2. Zur Angleichung der Studiengebühren an jene der Kooperationspartner
 kann der Regierungsrat abweichende Gebühren festlegen.
+3bis
+
+Bei Abmeldung vom Studium bis zum 15. Oktober im Herbstsemester oder bis zum
+15. März im Frühjahrssemester können geleistete Studiengebühren zurückerstattet werden. *
 4
 
 Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150
@@ -120,12 +124,6 @@ Fr. 750.–
 b.
 Den übrigen Teilnehmenden wird nebst dem allgemeinen Schulgeld eine Gebühr
 auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
-3
-Es werden pro Semester folgende Studiengebühren erhoben:
-a. * Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
-(Studierende, welche nur noch eine Projektarbeit Fachdidaktik oder eine Bachelor- oder Masterarbeit abgeben oder Abschlussprüfungen wiederholen müssen,
-ohne Module zu besuchen: Fr. 340.–).
-Fr. 695.–
 1
 
 7
@@ -136,6 +134,13 @@ Nr. 544
 
 3
 
+3
+
+Es werden pro Semester folgende Studiengebühren erhoben:
+a. * Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
+(Studierende, welche nur noch eine Projektarbeit Fachdidaktik oder eine Bachelor- oder Masterarbeit abgeben oder Abschlussprüfungen wiederholen müssen,
+ohne Module zu besuchen: Fr. 360.–).
+Fr. 720.–
 a.bis * Gaststudierenden, die den Unterricht ausserhalb eines Austauschprogramms besuchen, wird nebst der allgemeinen Anmeldegebühr eine Gebühr von 150 Franken
 pro ECTS-Punkt auferlegt.
 b.
@@ -180,8 +185,8 @@ Franken erhoben.
 5
 
 Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von der
-Prorektorin oder vom Prorektor Weiterbildung im Rahmen von 50 bis 60 000 Franken
-festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
+Prorektorin oder vom Prorektor Weiterbildung und Dienstleistungen im Rahmen von 50
+bis 60 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist. *
 6
 
 Bei Kooperationsstudiengängen können je nach anwendbarem Recht auch die Studiengebühren sowie weitere Abgaben der Kooperationspartner zur Anwendung kommen.
@@ -190,21 +195,22 @@ Bei Kooperationsstudiengängen können je nach anwendbarem Recht auch die Studie
 
 Gymnasien und Maturitätsschule für Erwachsene
 Es werden an Gymnasien folgende Gebühren und Schulgelder erhoben:
-a.
-Gebühr für Aufnahmeverfahren für Musik und Tanz in Sport- und Musikklassen
-Fr. 170.–
-b.
-Schulgelder pro Schuljahr:
-1.
-Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton, nach erfülltem 9. Schuljahr
-Fr. 465.–
+a. * Gebühr für Aufnahmeverfahren für Talentklassen
 1
+
+bis Fr. 180.–
 
 4
 
 Nr. 544
-2.
 
+b.
+
+Schulgelder pro Schuljahr:
+1.
+Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton, nach erfülltem 9. Schuljahr
+Fr. 465.–
+2.
 Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr
 auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 3. * …
@@ -216,9 +222,8 @@ auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 4.2. * …
 4.3. * …
 5. * …
-6.
-Mahlzeitenbeiträge (hauswirtschaftlicher Unterricht), pro Jahreskurs
-Fr. 140.–
+6. * Mahlzeitenbeiträge (hauswirtschaftlicher Unterricht), pro JahreskursFr. 90.–
+c. * In Talentklassen kann für die schulische Talentförderung eine Gebühr von höchstens 650 Franken pro Schuljahr erhoben werden.
 2
 Es werden an der Maturitätsschule für Erwachsene folgende Gebühren und Schulgelder
 erhoben:
@@ -257,7 +262,13 @@ Gebühr für die Aufnahmeprüfung
 Fr. 70.–
 b. * Gebühr für das gestalterische Aufnahmeverfahren in die Fachklasse Grafik
 Fr. 125.–
+
+Nr. 544
+
+5
+
 2
+
 Es werden pro Schuljahr sowie für einsemestrige Bildungsgänge folgende Schulgelder
 erhoben: *
 a.
@@ -265,19 +276,9 @@ Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
 Fr. 465.–
 b.
 Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
-
-Nr. 544
-
-5
-
-c. *
-d. *
-e.
-
-…
-…
-Vorbereitungskurs auf die Aufnahmeprüfung Berufsmaturität Fachklasse Grafik
-Fr. 150.–
+c. * …
+d. * …
+e. * …
 f. * Grundlagenkurs Grafik
 Fr. 580.–
 3
@@ -303,9 +304,9 @@ Es werden pro Woche folgende Gebühren für Unterkunft und Verpflegung erhoben:
 a. * intern
 Fr. 185.–
 b. * extern für Lernende (Mittagessen)
-Fr. 55.–
+Fr. 60.–
 c. * extern für Berufsleute (Mittagessen)
-Fr. 80.–
+Fr. 85.–
 
 § 6
 
@@ -329,7 +330,14 @@ im Kanton Luzern und einer Bewilligung der Dienststelle Berufs- und Weiterbildun
 unentgeltlich
 4. * übrige Lernende: Betrag pro Semester- oder Jahreswochenlektion der anwendbaren Schulgeldvereinbarung, sofern der zuständige Kanton diese
 Kosten nicht übernimmt.
+1
+
+6
+
+Nr. 544
+
 2
+
 Durch die Berufsfachschulen werden für die Berufsmaturität folgende Schulgelder und
 Gebühren erhoben: *
 a. * Vorbereitungskurse für die Aufnahmeprüfung: Die Gebühren werden je nach
@@ -339,15 +347,7 @@ festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
 2. * …
 2.1. * …
 2.2. * …
-1
-
-6
-
-Nr. 544
-
-b. *
-
-Aufnahmeprüfung
+b. * Aufnahmeprüfung
 Fr. 70.–
 1. * …
 2. * …
@@ -394,17 +394,20 @@ werden, beträgt:
 a. * für Lernende ohne Hilflosenentschädigung:
 1. * für Verpflegung und Betreuung am Mittag pro Monat
 Fr. 145.–
-2. * für Betreuung nach dem Unterricht in Tagesstrukturen pro Stunde
-Fr. 5.–
-b. * für Lernende mit Hilflosenentschädigung:
-1. * für Verpflegung und Betreuung am Mittag pro Monat
-Fr. 200.–
-2. * für Betreuung nach dem Unterricht in Tagesstrukturen pro Stunde Fr. 7.50
 1
 
 Nr. 544
 
+b. *
+
 7
+
+2. * für Betreuung nach dem Unterricht in Tagesstrukturen pro Stunde
+Fr. 5.–
+für Lernende mit Hilflosenentschädigung:
+1. * für Verpflegung und Betreuung am Mittag pro Monat
+Fr. 200.–
+2. * für Betreuung nach dem Unterricht in Tagesstrukturen pro Stunde Fr. 7.50
 
 § 8
 
@@ -471,19 +474,19 @@ Pädagogische Hochschule Luzern:
 1.
 Aufnahmeprüfung
 Fr. 250.– (im Wiederholungsfall: Fr. 125.–)
-2. * Bachelor-Abschlussprüfung, Master-Abschlussprüfung Sekundarstufe I
-Fr. 400.– (im Wiederholungsfall: Fr. 200.–)
-3. * übrige Master-Abschlussprüfungen, Prüfung Erweiterungsdiplom, Diplomprüfung Sekundarstufe II - gymnasiale Bildung, Abschlussprüfungen
-Berufsbildung
-Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
 1
 
 8
 
 Nr. 544
+2. *
 
+Bachelor-Abschlussprüfung, Master-Abschlussprüfung Sekundarstufe I
+Fr. 400.– (im Wiederholungsfall: Fr. 200.–)
+3. * übrige Master-Abschlussprüfungen, Prüfung Erweiterungsdiplom, Diplomprüfung Sekundarstufe II - gymnasiale Bildung, Abschlussprüfungen
+Berufsbildung
+Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
 c.
-
 Gymnasien und Maturitätsschule für Erwachsene:
 1.
 Maturitätsprüfung
@@ -537,7 +540,7 @@ Fr. 125.–
 
 Wohnsitz
 Als Wohnsitz im Sinn dieser Verordnung gilt bei mündigen Lernenden und Studierenden der stipendienrechtliche Wohnsitz, bei unmündigen Lernenden und Studierenden
-der zivilrechtliche Wohnsitz der gesetzlichen Vertreterinnen und Vertreter. Als Wohnsitz gilt auch ein unter der Schulgeldverordnung für das Schuljahr 2007/2008 begründeter Wohnsitz.
+der zivilrechtliche Wohnsitz der gesetzlichen Vertreterinnen und Vertreter. *
 1
 
 Nr. 544
@@ -567,10 +570,11 @@ höchstens 270 Franken erheben. *
 
 § 15
 
-Benützungsgebühren und Beiträge zur Schadendeckung
+Benützungsgebühren *
 Die Schulleitungen sind ermächtigt, von Lernenden, Studierenden und Auszubildenden
-einen Beitrag von höchstens 50 Franken pro Jahr zur Deckung von Schäden aus Diebstählen und Entwendungen in den Schulgebäuden, aus Beschädigungen von Brillen im
-Turn- und Sportbetrieb, aus Verlusten der Schulbibliothek sowie für allfällige Benützungsgebühren zu erheben. *
+einen pauschalen Beitrag von höchstens 60 Franken pro Jahr, bei den Hochschulen von
+höchstens 100 Franken pro Jahr, für die zusätzliche Benützung der Schulinfrastruktur,
+für allgemeine Lizenzen sowie für weitere Dienstleistungen zu erheben. *
 1
 
 § 16
@@ -624,8 +628,8 @@ In Härtefällen können die Rektorate der Universität Luzern und der Pädagogi
 Hochschule Luzern Zahlungspflichtigen das Schul- und Studiengeld ganz oder teilweise
 erlassen oder Teilzahlungen bewilligen. Bei den übrigen Schulen liegt diese Kompetenz
 bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei
-ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Werden
-Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden. *
+ausserkantonalen Zahlungspflichtigen bei der zuständigen Dienststelle. Werden Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren
+für Aufnahmeverfahren können nicht erlassen werden. *
 1
 
 § 21
@@ -640,7 +644,7 @@ gelten die Studiengeldregelungen der entsprechenden Abkommen.
 Gebühr für Mehraufwand
 Die Schulleitungen und die schulischen Dienste können von Lernenden, Studierenden
 und anderen Leistungsnachfragenden für schuldhaft verursachten Mehraufwand eine
-Gebühr von höchstens 50 Franken erheben, sofern dies im Voraus schriftlich angekündigt wurde.
+Gebühr von höchstens 100 Franken erheben, sofern dies im Voraus schriftlich angekündigt wurde. *
 1
 
 4 Schlussbestimmungen
@@ -675,7 +679,9 @@ Nr. 544
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 3bis
 § 2 Abs. 1, a.
+§ 2 Abs. 3, a.
 § 2 Abs. 3, a.
 § 2 Abs. 3, a.
 § 2 Abs. 3, a.bis
@@ -684,6 +690,8 @@ Erlass
 § 2 Abs. 3, c.bis
 § 2 Abs. 3bis
 § 2 Abs. 3ter
+§ 2 Abs. 5
+§ 3 Abs. 1, a.
 § 3 Abs. 1, b., 3.
 § 3 Abs. 1, b., 3.1.
 § 3 Abs. 1, b., 3.1.
@@ -697,6 +705,8 @@ Erlass
 § 3 Abs. 1, b., 4.2.
 § 3 Abs. 1, b., 4.3.
 § 3 Abs. 1, b., 5.
+§ 3 Abs. 1, b., 6.
+§ 3 Abs. 1, c.
 § 3 Abs. 3
 §4
 § 4 Abs. 1, b.
@@ -707,10 +717,13 @@ Erlass
 § 4 Abs. 2, d.
 § 4 Abs. 2, d., 1.
 § 4 Abs. 2, d., 2.
+§ 4 Abs. 2, e.
 § 4 Abs. 2, f.
 § 5 Abs. 1
 § 5 Abs. 2, a.
 § 5 Abs. 2, b.
+§ 5 Abs. 2, b.
+§ 5 Abs. 2, c.
 § 5 Abs. 2, c.
 § 6 Abs. 1
 § 6 Abs. 1, a.
@@ -725,27 +738,22 @@ Erlass
 § 6 Abs. 2, a.
 § 6 Abs. 2, a., 1.
 § 6 Abs. 2, a., 2.
-§ 6 Abs. 2, a., 2.1.
-§ 6 Abs. 2, a., 2.2.
-§ 6 Abs. 2, b.
-§ 6 Abs. 2, b., 1.
-§ 6 Abs. 2, b., 2.
-§ 6 Abs. 2, b., 2.1.
-§ 6 Abs. 2, b., 2.2.
-§ 6 Abs. 2, c.
-§ 6 Abs. 2, d.
 
 Beschlussdatum
 03.03.2015
+11.02.2025
 16.06.2017
 16.06.2017
 29.03.2022
+11.02.2025
 12.05.2015
 31.05.2016
 29.03.2022
 03.05.2024
 13.03.2018
 22.01.2021
+11.02.2025
+11.02.2025
 10.03.2020
 16.06.2017
 10.03.2020
@@ -759,6 +767,8 @@ Beschlussdatum
 10.03.2020
 10.03.2020
 10.03.2020
+11.02.2025
+11.02.2025
 16.06.2017
 14.02.2017
 13.03.2018
@@ -769,11 +779,14 @@ Beschlussdatum
 10.03.2020
 16.06.2017
 16.06.2017
+11.02.2025
 13.03.2018
 31.05.2016
 16.06.2017
 16.06.2017
+11.02.2025
 16.06.2017
+11.02.2025
 31.05.2016
 31.05.2016
 31.05.2016
@@ -783,15 +796,6 @@ Beschlussdatum
 18.05.2021
 19.09.2017
 18.05.2021
-31.05.2016
-31.05.2016
-31.05.2016
-31.05.2016
-31.05.2016
-31.05.2016
-31.05.2016
-31.05.2016
-31.05.2016
 31.05.2016
 31.05.2016
 31.05.2016
@@ -799,15 +803,19 @@ Beschlussdatum
 
 Inkrafttreten
 01.07.2015
+01.08.2025
 01.08.2017
 01.08.2017
 01.08.2022
+01.08.2025
 01.08.2015
 01.08.2016
 01.08.2022
 01.08.2024
 01.08.2018
 01.02.2021
+01.08.2025
+01.08.2025
 01.08.2020
 01.08.2017
 01.08.2020
@@ -821,6 +829,8 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2025
+01.08.2025
 01.08.2017
 01.03.2017
 01.08.2018
@@ -831,11 +841,14 @@ Inkrafttreten
 01.08.2020
 01.08.2017
 01.08.2017
+01.08.2025
 01.08.2018
 01.08.2016
 01.08.2017
 01.08.2017
+01.08.2025
 01.08.2017
+01.08.2025
 01.08.2016
 01.08.2016
 01.08.2016
@@ -845,15 +858,6 @@ Inkrafttreten
 01.08.2021
 01.08.2018
 01.08.2021
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
@@ -861,6 +865,8 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -870,6 +876,14 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 geändert
 aufgehoben
@@ -878,11 +892,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -893,8 +903,11 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -911,27 +924,22 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
 
 Fundstelle G
 G 2015 94
+G 2025-022
 G 2017-067
 G 2017-067
 G 2022-019
+G 2025-022
 G 2015 204
 G 2016 90
 G 2022-019
 G 2024-021
 G 2018-021
 G 2021-011
+G 2025-022
+G 2025-022
 G 2020-017
 G 2017-067
 G 2020-017
@@ -945,6 +953,8 @@ G 2017-067
 G 2020-017
 G 2020-017
 G 2020-017
+G 2025-022
+G 2025-022
 G 2017-067
 G 2017-041
 G 2018-021
@@ -955,11 +965,14 @@ G 2017-067
 G 2020-017
 G 2017-067
 G 2017-067
+G 2025-022
 G 2018-021
 G 2016 90
 G 2017-067
 G 2017-067
+G 2025-022
 G 2017-067
+G 2025-022
 G 2016 90
 G 2016 90
 G 2016 90
@@ -969,15 +982,6 @@ G 2017-095
 G 2021-036
 G 2017-095
 G 2021-036
-G 2016 90
-G 2016 90
-G 2016 90
-G 2016 90
-G 2016 90
-G 2016 90
-G 2016 90
-G 2016 90
-G 2016 90
 G 2016 90
 G 2016 90
 G 2016 90
@@ -985,6 +989,15 @@ G 2016 90
 
 Nr. 544
 Element
+§ 6 Abs. 2, a., 2.1.
+§ 6 Abs. 2, a., 2.2.
+§ 6 Abs. 2, b.
+§ 6 Abs. 2, b., 1.
+§ 6 Abs. 2, b., 2.
+§ 6 Abs. 2, b., 2.1.
+§ 6 Abs. 2, b., 2.2.
+§ 6 Abs. 2, c.
+§ 6 Abs. 2, d.
 § 6 Abs. 3
 § 6 Abs. 3, a.
 § 6 Abs. 3, b.
@@ -1008,19 +1021,33 @@ Element
 § 10 Abs. 1, c.bis
 § 10 Abs. 1, d.
 § 11 Abs. 1, b.
+§ 12 Abs. 1
 § 14 Abs. 1
 § 14a
 § 14a
+§ 15
+§ 15 Abs. 1
 § 15 Abs. 1
 § 16 Abs. 1
 § 19 Abs. 1
 § 20 Abs. 1
 § 20 Abs. 1
+§ 20 Abs. 1
+§ 22 Abs. 1
 § 22a
 § 22a
 
 13
 Beschlussdatum
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
+31.05.2016
 31.05.2016
 31.05.2016
 31.05.2016
@@ -1044,18 +1071,32 @@ Beschlussdatum
 13.03.2018
 16.05.2023
 13.03.2018
+11.02.2025
 16.06.2017
 16.06.2017
 10.03.2020
+11.02.2025
 13.03.2018
+11.02.2025
 31.05.2016
 10.03.2020
 13.03.2018
 10.03.2020
+11.02.2025
+11.02.2025
 19.09.2017
 18.05.2021
 
 Inkrafttreten
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
@@ -1079,18 +1120,32 @@ Inkrafttreten
 01.08.2018
 01.08.2023
 01.08.2018
+01.08.2025
 01.08.2017
 01.08.2017
 01.08.2020
+01.08.2025
 01.08.2018
+01.08.2025
 01.08.2016
 01.08.2020
 01.08.2018
 01.08.2020
+01.08.2025
+01.08.2025
 01.08.2018
 01.08.2021
 
 Änderung
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1115,8 +1170,13 @@ eingefügt
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1126,6 +1186,15 @@ eingefügt
 aufgehoben
 
 Fundstelle G
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
+G 2016 90
 G 2016 90
 G 2016 90
 G 2016 90
@@ -1149,14 +1218,19 @@ G 2024-021
 G 2018-021
 G 2023-050
 G 2018-021
+G 2025-022
 G 2017-067
 G 2017-067
 G 2020-017
+G 2025-022
 G 2018-021
+G 2025-022
 G 2016 90
 G 2020-017
 G 2018-021
 G 2020-017
+G 2025-022
+G 2025-022
 G 2017-095
 G 2021-036
 
@@ -1510,6 +1584,20 @@ Beschlussdatum
 03.05.2024
 03.05.2024
 03.05.2024
+11.02.2025
+11.02.2025
+11.02.2025
+11.02.2025
+11.02.2025
+11.02.2025
+11.02.2025
+11.02.2025
+11.02.2025
+11.02.2025
+11.02.2025
+11.02.2025
+11.02.2025
+11.02.2025
 
 15
 Inkrafttreten
@@ -1546,6 +1634,20 @@ Inkrafttreten
 01.08.2024
 01.08.2024
 01.08.2024
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
 
 Element
 § 3 Abs. 1, b., 4.
@@ -1581,6 +1683,20 @@ Element
 § 9 Abs. 1, b.
 § 9 Abs. 1, c.
 § 10 Abs. 1, b., 3.
+§ 1 Abs. 3bis
+§ 2 Abs. 3, a.
+§ 2 Abs. 5
+§ 3 Abs. 1, a.
+§ 3 Abs. 1, b., 6.
+§ 3 Abs. 1, c.
+§ 4 Abs. 2, e.
+§ 5 Abs. 2, b.
+§ 5 Abs. 2, c.
+§ 12 Abs. 1
+§ 15
+§ 15 Abs. 1
+§ 20 Abs. 1
+§ 22 Abs. 1
 
 Änderung
 aufgehoben
@@ -1613,6 +1729,20 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -1651,3 +1781,17 @@ G 2024-021
 G 2024-021
 G 2024-021
 G 2024-021
+G 2025-022
+G 2025-022
+G 2025-022
+G 2025-022
+G 2025-022
+G 2025-022
+G 2025-022
+G 2025-022
+G 2025-022
+G 2025-022
+G 2025-022
+G 2025-022
+G 2025-022
+G 2025-022
