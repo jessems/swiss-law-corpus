@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.316"
 title: "Reglement über Spesen und weitere Vergütungen"
 lang: "de"
-version: "2024-04-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.316/versions/2261/show_as_json"
+version: "2025-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.316/versions/2375/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1666"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über Spesen und weitere Vergütungen \*
 
 (Spesenreglement)
 
-vom 21.11.2017 (Stand 01.04.2024)
+vom 21.11.2017 (Stand 01.08.2025)
 
 Das Finanzdepartement des Kantons Appenzell I. Rh.,
 
@@ -28,6 +28,10 @@ beschliesst:
 <sup>1</sup> Die Mitarbeitenden haben für Geschäftsreisen Anspruch auf eine Entschädigung der Fahrspesen mit dem öffentlichen Verkehr für die 1. Klasse.
 
 <sup>2</sup> Wird für die Geschäftsreise aufgrund besonderer Verhältnisse ausnahmsweise ein privates Fahrzeug verwendet, werden 70 Rappen je Kilometer zuzüglich die Parkplatzgebühren vergütet.
+
+###### Art. 1a \* Private Nutzung von Geschäftsfahrzeugen
+
+<sup>1</sup> Geschäftsfahrzeuge dürfen nicht für private Zwecke genutzt werden. Ausgenommen sind direkte Fahrten zwischen Wohnort und Arbeitsort bei Pikettdienst.
 
 ###### Art. 2 Halbtaxabonnement
 
@@ -159,6 +163,7 @@ cGS -
 | 19.03.2024 | 01.04.2024 | Art. 12 Abs. 1 | geändert | 2024-4 |
 | 19.03.2024 | 01.04.2024 | Art. 12 Abs. 2 | geändert | 2024-4 |
 | 19.03.2024 | 01.04.2024 | Art. 12 Abs. 3 | eingefügt | 2024-4 |
+| 03.06.2025 | 01.08.2025 | Art. 1a | eingefügt | 2025-25 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -166,6 +171,7 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 21.11.2017 | 01.01.2018 | Erstfassung | - |
 | Erlasstitel | 19.03.2024 | 01.04.2024 | geändert | 2024-4 |
+| Art. 1a | 03.06.2025 | 01.08.2025 | eingefügt | 2025-25 |
 | Art. 7 Abs. 3 | 16.08.2021 | 16.08.2021 | eingefügt | 2021-24 |
 | Art. 10 Abs. 1 | 06.12.2022 | 01.01.2023 | geändert | 2022-47 |
 | Art. 10 Abs. 2 | 06.12.2022 | 01.01.2023 | geändert | 2022-47 |
