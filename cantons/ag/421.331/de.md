@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/3717/show_as_json"
+version: "2025-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/3831/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Förderung von Kindern und Jugendlichen mit besonderen s
 
 (V Förderung bei besonderen schulischen Bedürfnissen)
 
-Vom 28.06.2000 (Stand 01.01.2022)
+Vom 28.06.2000 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -183,7 +183,7 @@ beschliesst:
 
 ###### § 34a \* Zweck
 
-<sup>1</sup> Schülerinnen und Schüler mit disziplinarischen oder sozialen Auffälligkeiten erhalten in Spezialklassen die Möglichkeit, ihre schulische Situation zu verbessern, damit sie nach rund 20 Wochen wieder in ihre Herkunftsschule oder eine andere Regelklasse zurückkehren und ihre Grundausbildung abschliessen können.
+<sup>1</sup> Schülerinnen und Schüler, deren Integration in die Regelschule einen ordnungsgemässen Schulbetrieb überdurchschnittlich stark belastet, erhalten in Spezialklassen vorübergehend eine auf ihre Bedürfnisse angepasste und abgestimmte Schulung, damit sie nach rund 20 Wochen bis maximal einem Schuljahr wieder in ihre Herkunftsschule oder eine andere Regelklasse zurückkehren oder einer Sonderschule zugewiesen werden können. \*
 
 ###### § 34b \* Zuweisung
 
@@ -191,25 +191,29 @@ beschliesst:
 
 - a) Gesamtbericht der Schulleitung und der Klassenlehrperson zur aktuellen Lage mit einer Liste der bisher getroffenen Massnahmen, mit den laufenden oder geplanten therapeutischen oder medizinischen Behandlungen, mit den erzielten Wirkungen und mit einer Absichtserklärung zur Wiederaufnahme;
 - b) Bericht des Schulpsychologischen Dienstes zu den Auffälligkeiten, zu den möglichen Ursachen und zum Veränderungspotential;
-- c) schriftliche Erklärung der Eltern zur Kooperationsbereitschaft und Übernahme eines Elternbeitrags für die Verpflegung ihres Kindes im Rahmen der Tagesschule.
+- c) \* schriftliche Erklärung der Eltern zur Kooperationsbereitschaft sowie Übernahme eines Elternbeitrags für die Verpflegung ihres Kindes, falls die Beschulung im Rahmen einer Tagesschule erfolgt.
 
 <sup>2</sup> Er hat vorgängig beim Departement Bildung, Kultur und Sport die Zustimmung zur beabsichtigten Zuweisung einzuholen. \*
 
 ###### § 34c \* Organisation
 
-<sup>1</sup> Spezialklassen werden regional als Tagesschulen geführt, die bei der Gestaltung der Tagesstruktur auf die Mitarbeit und Mitverantwortung der Schülerinnen und Schüler aufbaut.
+<sup>1</sup> Spezialklassen werden regional geführt. Sie können als Tagesschulen organisiert werden. \*
 
-<sup>2</sup> Zeugnis und Promotionsentscheide bleiben in der Zuständigkeit der betreffenden Lehrpersonen und Instanzen der Herkunftsschule. Basis bildet der Lernbericht der Lehrpersonen der Spezialklasse.
+<sup>1<sup>bis</sup></sup> Tagesschulen können bei der Gestaltung der Tagesstruktur auf die Mitarbeit und Mitverantwortung der Schülerinnen und Schüler aufbauen. \*
+
+<sup>2</sup> Zeugnis und Promotionsentscheide bleiben in der Zuständigkeit der betreffenden Lehrpersonen und Instanzen der Herkunftsschule. Basis der Beurteilung bildet der Lernbericht der Lehrpersonen der Spezialklasse. \*
 
 ###### § 34d \* Unterricht
 
-<sup>1</sup> Der Unterricht umfasst die Kernfächer gemäss Lehrplan des jeweiligen Schuljahrs der Schülerin oder des Schülers. Erweiterungsfächer werden soweit möglich angeboten.
+<sup>1</sup> Der Unterricht umfasst die Kernfächer gemäss Lehrplan der jeweiligen Regelklasse der einzelnen Schülerinnen und Schüler. Erweiterungsfächer werden soweit möglich angeboten. \*
+
+<sup>1<sup>bis</sup></sup> Bei Schülerinnen und Schülern mit ausgewiesenem Sonderschulungsbedarf stehen die individuelle Förderung und die dem Sonderschulungsbedarf entsprechende schulische Begleitung im Zentrum. \*
 
 <sup>2</sup> Für Jugendliche ab vollendetem 14. Altersjahr dürfen Kooperationslösungen mit dem lokalen Gewerbe vereinbart werden.
 
 ###### § 34e \* Wiedereingliederung
 
-<sup>1</sup> Die Wiedereingliederung in die Herkunftsschule erfolgt nach rund 20 Wochen auf der Grundlage eines Austrittsgesprächs.
+<sup>1</sup> Die Wiedereingliederung in die Herkunftsschule oder in eine andere Regelklasse beziehungsweise die Zuweisung in eine Sonderschule erfolgt in der Regel nach rund 20 Wochen bis maximal einem Schuljahr auf der Grundlage einer Standortbestimmung. \*
 
 # 7. Übergangs- und Schlussbestimmungen
 
@@ -355,6 +359,14 @@ Pfirter
 | 07.04.2021 | 01.01.2022 | § 20 Abs. 2 | geändert | 2021/12-18 |
 | 07.04.2021 | 01.01.2022 | § 34b Abs. 1 | geändert | 2021/12-18 |
 | 07.04.2021 | 01.01.2022 | § 34b Abs. 2 | geändert | 2021/12-18 |
+| 18.06.2025 | 01.08.2025 | § 34a Abs. 1 | geändert | 2025/04-20 |
+| 18.06.2025 | 01.08.2025 | § 34b Abs. 1, lit. c) | geändert | 2025/04-20 |
+| 18.06.2025 | 01.08.2025 | § 34c Abs. 1 | geändert | 2025/04-20 |
+| 18.06.2025 | 01.08.2025 | § 34c Abs. 1<sup>bis</sup> | eingefügt | 2025/04-20 |
+| 18.06.2025 | 01.08.2025 | § 34c Abs. 2 | geändert | 2025/04-20 |
+| 18.06.2025 | 01.08.2025 | § 34d Abs. 1 | geändert | 2025/04-20 |
+| 18.06.2025 | 01.08.2025 | § 34d Abs. 1<sup>bis</sup> | eingefügt | 2025/04-20 |
+| 18.06.2025 | 01.08.2025 | § 34e Abs. 1 | geändert | 2025/04-20 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -469,13 +481,21 @@ Pfirter
 | § 34 | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 54 |
 | Titel 6<sup>bis</sup> | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
 | § 34a | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
+| § 34a Abs. 1 | 18.06.2025 | 01.08.2025 | geändert | 2025/04-20 |
 | § 34b | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
 | § 34b Abs. 1 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
+| § 34b Abs. 1, lit. c) | 18.06.2025 | 01.08.2025 | geändert | 2025/04-20 |
 | § 34b Abs. 2 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-31 |
 | § 34b Abs. 2 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 34c | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
+| § 34c Abs. 1 | 18.06.2025 | 01.08.2025 | geändert | 2025/04-20 |
+| § 34c Abs. 1<sup>bis</sup> | 18.06.2025 | 01.08.2025 | eingefügt | 2025/04-20 |
+| § 34c Abs. 2 | 18.06.2025 | 01.08.2025 | geändert | 2025/04-20 |
 | § 34d | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
+| § 34d Abs. 1 | 18.06.2025 | 01.08.2025 | geändert | 2025/04-20 |
+| § 34d Abs. 1<sup>bis</sup> | 18.06.2025 | 01.08.2025 | eingefügt | 2025/04-20 |
 | § 34e | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
+| § 34e Abs. 1 | 18.06.2025 | 01.08.2025 | geändert | 2025/04-20 |
 
 [^1]: SAR 401.100
 [^2]: AGS 1995 S. 36
