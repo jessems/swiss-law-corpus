@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Ordonnance du 7 novembre 2007 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière (OUMin)"
 short: "OUMin"
 lang: "fr"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2007-797-20211001-fr-xml-2.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2007-797-20250801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière
 
-(OUMin)**[^1]**
+(OUMin)[^1]
 
-du 7 novembre 2007 (Etat le 1<sup>er</sup> octobre 2021)
+du 7 novembre 2007 (État le 1<sup>er</sup> août 2025)
 
 Le Conseil fédéral suisse,
 
@@ -212,7 +212,7 @@ Les cantons dotés de routes principales dans les régions de montagne et les r�
 
 <sup>1</sup> Les infrastructures de transport qui rendent plus efficace et plus durable le système global des transports dans les villes et les agglomérations (art. 17*a* LUMin) sont soutenues dans le cadre d’un programme de développement (programme en faveur du trafic d’agglomération).
 
-<sup>2</sup> La preuve que les conditions prévues à l’art. 17*c* LUMin sont remplies doit être apportée au moyen d’un projet d’agglomération.
+<sup>2</sup> La preuve que les conditions prévues à l’art. 17*c* LUMin sont remplies doit être apportée au moyen d’un projet d’agglomération. Des priorités géographiques ou thématiques peuvent y être définies, à condition qu’il n’y ait pas de besoins plus importants pour d’autres espaces ou thèmes dans la ville ou l’agglomération ayant droit aux contributions.[^19]
 
 <sup>3</sup>
 
@@ -222,7 +222,7 @@ Le DETEC fixe les exigences requises pour les projets d’agglomération et règ
 - b. les critères d’examen des projets d’agglomération;
 - c. les droits et les obligations de coopération des organismes responsables.
 
-###### Art. 19[^19] Villes et agglomérations ayant droit aux contributions <br>et communes en faisant partie
+###### Art. 19[^20] Villes et agglomérations ayant droit aux contributions <br>et communes en faisant partie
 
 <sup>1</sup> Les villes et les agglomérations ayant droit à des contributions conformément à l’art. 17*b,* al. 2, LUMin sont déterminées à l’annexe 4.
 
@@ -236,9 +236,9 @@ Le DETEC fixe les exigences requises pour les projets d’agglomération et règ
 
 <sup>6</sup> Si, durant l’élaboration ou l’examen d’un projet d’agglomération, une commune ayant droit aux contributions fusionne avec une commune n’ayant pas droit aux contributions, la commune conserve le droit aux contributions pour ce projet d’agglomération.
 
-###### Art. 20[^20] Demandes
+###### Art. 20[^21] Demandes
 
-Les demandes de contributions destinées aux infrastructures de transport dans les villes et les agglomérations doivent être déposées auprès de l’Office fédéral du développement territorial dans le cadre du projet d’agglomération.
+Les demandes de contributions destinées aux infrastructures de transport dans les villes et les agglomérations doivent être déposées auprès de l’Office fédéral du développement territorial (ARE) dans le cadre du projet d’agglomération de la Confédération à un projet d’agglomération représente, en fonction de l’efficacité.
 
 ###### Art. 21 Frais imputables
 
@@ -247,7 +247,7 @@ Les demandes de contributions destinées aux infrastructures de transport dans l
 - a. les frais dus à la planification, à la direction des travaux et à la surveillance;
 - b. les frais d’acquisition de terrain et ceux de remembrement à imputer sur le projet;
 - c. les frais de construction et ceux des travaux d’adaptation nécessaires;
-- d. les frais relatifs aux mesures de protection de l’environnement et du paysage ainsi qu’aux mesures de protection contre les forces de la nature.
+- d.[^22] les frais relatifs aux mesures de protection de l’environnement, du climat et du paysage ainsi qu’aux mesures de protection contre les forces de la nature.
 
 <sup>2</sup>
 
@@ -257,26 +257,50 @@ Ne sont pas imputables:
 - b. les dédommagements versés à des autorités et à des commissions;
 - c. les frais d’acquisition et les intérêts des crédits de la construction.
 
-###### Art. 21a[^21] Contributions fédérales forfaitaires
+###### Art. 21a[^23] Contributions fédérales forfaitaires
 
 <sup>1</sup>
 
-S’agissant des catégories de mesures ci-après, les contributions fédérales sont versées sous forme forfaitaire pour les mesures dont les coûts d’investissement ne dépassent pas un certain montant:
+Pour les projets d’agglomération des troisième, quatrième et cinquième générations, les contributions fédérales sont versées de manière forfaitaire pour les mesures dont les frais d’investissement ne dépassent pas un certain montant dans les catégories suivantes[^24]:
 
-- a. mobilité douce;
+- a.[^25] mobilité douce (mobilité piétonne et trafic cycliste);
 - b. valorisation et sécurité de l’espace routier;
-- c. gestion du système de transport;
+- c.[^26] gestion du trafic;
 - d. valorisation des arrêts de tram et de bus.
 
-<sup>2</sup> Le DETEC fixe, en accord avec le Département fédéral des finances, le montant des coûts d’investissement jusqu’auquel les contributions fédérales sont versées sous forme forfaitaire.
+<sup>2</sup> Le DETEC fixe, en accord avec le Département fédéral des finances (DFF), le montant des coûts d’investissement jusqu’auquel les contributions fédérales sont versées sous forme forfaitaire.[^27]
 
 <sup>3</sup> Il règle le calcul des contributions fédérales forfaitaires ou en fixe les montants. Le calcul et la fixation des montants reposent sur la qualité de conception des mesures ainsi que sur des coûts standardisés par unité de prestation.
 
 <sup>4</sup> Dans des cas justifiés, le DETEC peut renoncer à la formule forfaitaire et calculer la contribution fédérale conformément à l’art. 21.
 
-###### Art. 22[^22] Taux de la participation
+###### Art. 21b[^28] Contributions fédérales pour les paquets de mesures modestes
 
-La participation de la Confédération aux projets d’agglomération représente, en fonction de leur efficacité globale, 30 à 50 % de la somme des frais imputables attestés visés à l’art. 21 et du montant global fixé par la Confédération pour les mesures visées à l’art. 21*a*, mais ne dépasse pas la contribution maximale fixée par l’Assemblée fédérale.
+<sup>1</sup>
+
+Pour les projets d’agglomération à partir de la sixième génération, les contributions fédérales sont versées pour des paquets de mesures dont les frais imputables ne dépassent pas un certain montant (mesures modestes) dans les catégories suivantes:
+
+- a. mobilité piétonne et trafic cycliste;
+- b. valorisation et sécurité de l’espace routier;
+- c. gestion du trafic;
+- d. valorisation des arrêts de tram et de bus;
+- e. construction de nouveaux arrêts de tram ou de bus.
+
+<sup>2</sup> Le DETEC fixe, en accord avec le DFF, le montant des frais imputables jusqu’à concurrence duquel une mesure est considérée comme modeste.
+
+<sup>3</sup> Dans des cas justifiés, le DETEC peut traiter conformément à l’art. 21 une mesure soumise avec un paquet de mesures modestes dans un projet d’agglomération.
+
+<sup>4</sup> L’organisme responsable peut remplacer une mesure modeste par une autre mesure modeste de la même catégorie, pour autant que la nouvelle mesure corresponde à la conception examinée par la Confédération. Le canton concerné veille à ce que les contributions fédérales allouées soient utilisées conformément au droit.
+
+###### Art. 22[^29] Montant des contributions fédérales
+
+La participation de la Confédération à un projet d’agglomération est limitée au montant maximal approuvé par l’Assemblée fédérale; elle représente, en fonction de l’efficacité globale du projet, 30 à 50 % de la somme des montants ci-après:
+
+- a. montants des frais imputables attestés visés à l’art. 21;
+- b.
+  montants du crédit d’engagement approuvé par l’Assemblée fédérale:
+  - 1. mesures visées à l’art. 21*a* pour les projets d’agglomération des troisième, quatrième et cinquième générations,
+  - 2. paquets de mesures modestes visés à l’art. 21*b* pour les projets d’agglomération à partir de la sixième génération.
 
 ###### Art. 23 Organisme responsable
 
@@ -290,24 +314,37 @@ La participation de la Confédération aux projets d’agglomération représent
 
 <sup>2</sup> Les points suivants doivent notamment être réglés dans l’accord sur les prestations: mesures et ensembles de mesures à prendre, calendrier, contribution fédérale, exigences liées aux rapports, compétences et responsabilités, modalités d’adaptation, réglementation en cas de violation de l’accord et durée de validité.
 
-<sup>3</sup> …[^23]
+<sup>3</sup> …[^30]
 
-<sup>4</sup> Sur la base de l’accord sur les prestations, l’office fédéral compétent convient avec l’organisme responsable, dans la convention de financement, des modalités de paiement pour les mesures de construction prêtes à être réalisées. Il peut convenir avec l’organisme responsable que celui-ci réalise les mesures et que la contribution fédérale soit versée ultérieurement (préfinancement par l’organisme responsable). Il n’est pas nécessaire que les mesures bénéficiant d’une contribution fédérale forfaitaire soient prêtes à être réalisées au moment de la conclusion de la convention de financement.[^24]
+<sup>4</sup> Sur la base de l’accord sur les prestations, l’office fédéral compétent convient avec l’organisme responsable, dans la convention de financement, des modalités de paiement pour les mesures de construction prêtes à être réalisées. Il peut convenir avec l’organisme responsable que celui-ci réalise les mesures et que la contribution fédérale soit versée ultérieurement (préfinancement par l’organisme responsable). Les mesures bénéficiant d’une contribution fédérale forfaitaire et les mesures modestes ne doivent pas nécessairement être prêtes à être réalisées au moment de la conclusion de la convention de financement.[^31]
 
-<sup>5</sup> Si la contribution est versée à une entreprise au sens de loi du 20 décembre 1957 sur les chemins de fer[^25], il est possible d’octroyer des prêts sans intérêts et remboursables sous certaines conditions.
+<sup>4bis</sup> Le dernier versement des contributions fédérales destinées aux paquets de mesures modestes doit être demandé au plus tard jusqu’au 30 novembre de la neuvième année suivant l’adoption de l’arrêté fédéral correspondant au programme en faveur du trafic d’agglomération.[^32]
 
-<sup>6</sup> …[^26]
+<sup>5</sup> Si la contribution est versée à une entreprise au sens de loi du 20 décembre 1957 sur les chemins de fer[^33], il est possible d’octroyer des prêts sans intérêts et remboursables sous certaines conditions.
 
-###### Art. 24a[^27] Préfinancement par l’organisme responsable
+<sup>6</sup> …[^34]
+
+###### Art. 24a[^35] Prolongation de l’accord sur les prestations pour les mesures des projets d’agglomération de la première ou de la deuxième génération
+
+<sup>1</sup>
+
+À la demande d’un canton, l’ARE peut prolonger la durée de validité de l’accord sur les prestations d’un projet d’agglomération de la première ou de la deuxième génération:
+
+- a. si cette mesure revêt une importance centrale pour le projet d’agglomération concerné; et
+- b. si la mise en œuvre de la mesure doit être coordonnée avec la planification d’une infrastructure de la Confédération, que cette planification est retardée et qu’il n’est donc pas possible de conclure une convention de financement pour la mesure avant fin 2027.
+
+<sup>2</sup> Une mesure revêt une importance centrale si elle améliore considérablement le système de transport de l’ensemble ou d’une partie importante de la ville ou de l’agglomération ayant droit aux contributions.
+
+###### Art. 24b[^36] Préfinancement par l’organisme responsable
 
 <sup>1</sup>
 
 Le préfinancement par l’organisme responsable peut être convenu:
 
-- a.[^28] si le projet d'agglomération contenu dans l’arrêté fédéral correspondant relatif au programme en faveur du trafic d'agglomération comprend la mesure;
+- a.[^37] si le projet d'agglomération contenu dans l’arrêté fédéral correspondant relatif au programme en faveur du trafic d'agglomération comprend la mesure;
 - b. si le préfinancement concerne la contribution fédérale d’une seule mesure ou d’un paquet de mesures;
 - c. si la mesure ou le paquet de mesures respecte la conception de base du projet d’agglomération et notamment l’ordre des priorités fixé dans le projet d’agglomération;
-- d.[^29] si la convention de financement prévoit que le terme du versement de la contribution fédérale dépend des conditions financières générales du fonds pour les routes nationales et le trafic d’agglomération, et
+- d.[^38] si la convention de financement prévoit que le terme du versement de la contribution fédérale dépend des conditions financières générales du fonds pour les routes nationales et le trafic d’agglomération, et
 - e. si la convention de financement prévoit que les intérêts qui en résultent pour l’organisme responsable ne sont pas pris en charge par la Confédération.
 
 <sup>2</sup> L’office fédéral compétent fixe le terme du versement de la contribution fédérale. Le terme est fixé dans la convention de financement.
@@ -353,7 +390,7 @@ Sont déterminantes pour la longueur des routes les données les plus récentes 
 
 ###### Art. 30 Charges routières
 
-<sup>1</sup> Sont considérées comme des charges routières les dépenses consenties par les cantons pour les routes principales et cantonales ainsi que pour les autres routes ouvertes aux véhicules à moteur, de même que les dépenses des cantons figurant à l’annexe 1 ORN[^30] pour l’achèvement du réseau des routes nationales tel qu’il a été décidé. Les chiffres déterminants sont ceux des trois dernières années pour lesquelles il existe des données statistiques.
+<sup>1</sup> Sont considérées comme des charges routières les dépenses consenties par les cantons pour les routes principales et cantonales ainsi que pour les autres routes ouvertes aux véhicules à moteur, de même que les dépenses des cantons figurant à l’annexe 1 ORN[^39] pour l’achèvement du réseau des routes nationales tel qu’il a été décidé. Les chiffres déterminants sont ceux des trois dernières années pour lesquelles il existe des données statistiques.
 
 <sup>2</sup> Les dépenses comprennent, selon le compte routier, les frais de personnel, d’administration, de construction et d’aménagement, d’exploitation et d’entretien, de signalisation routière et de réglementation de la circulation.
 
@@ -387,17 +424,17 @@ Les contributions allouées aux cantons dépourvus de routes nationales sont ré
 
 <sup>2</sup> Il édicte des directives notamment sur les spécificités du trafic des paiements, de la comptabilité ainsi que des tableaux financiers dans le cadre des dispositions se rapportant aux services de caisse, de paiement et de comptabilité au sein de l’administration fédérale.
 
-<sup>3</sup> Il gère le fonds pour les routes nationales et le trafic d’agglomération et détermine, en accord avec l’Administration fédérale des finances, l’index, la procédure et la preuve du renchérissement.[^31]
+<sup>3</sup> Il gère le fonds pour les routes nationales et le trafic d’agglomération et détermine, en accord avec l’Administration fédérale des finances, l’index, la procédure et la preuve du renchérissement.[^40]
 
-<sup>4</sup> Il édicte les directives nécessaires à l’exécution de la surveillance financière en collaboration avec le Département fédéral des finances ainsi que le Contrôle fédéral des finances et veille à la coordination des activités de contrôle.
+<sup>4</sup> Il édicte les directives nécessaires à l’exécution de la surveillance financière en collaboration avec le DFF ainsi que le Contrôle fédéral des finances et veille à la coordination des activités de contrôle.[^41]
 
-<sup>5</sup> L’Office fédéral du développement territorial examine les projets d’agglomération, prépare les accords sur les prestations et vérifie périodiquement qu’ils sont bien respectés.[^32]
+<sup>5</sup> L’ARE examine les projets d’agglomération, prépare les accords sur les prestations et vérifie périodiquement qu’ils sont bien respectés.[^42]
 
 ###### Art. 33 Dispositions transitoires
 
 <sup>1</sup>
 
-En ce qui concerne l’indemnisation relative aux terrains et ouvrages d’art qui n’ont pas changé de propriétaire au sens de l’art 56, al. 3 et 4, ORN[^33], la réglementation suivante est applicable:
+En ce qui concerne l’indemnisation relative aux terrains et ouvrages d’art qui n’ont pas changé de propriétaire au sens de l’art 56, al. 3 et 4, ORN[^43], la réglementation suivante est applicable:
 
 - a. pour ce qui est des terrains, la Confédération doit être indemnisée à hauteur de sa part versée lors de l’acquisition de la parcelle;
 - b. s’agissant des ouvrages d’art, l’indemnisation se fait proportionnellement à la part en pour-cent versée à l’époque sur les frais de construction dudit ouvrage, sa valeur actuelle faisant foi;
@@ -415,7 +452,7 @@ En ce qui concerne l’indemnisation relative aux terrains et ouvrages d’art q
 
 <sup>7</sup> La participation de la Confédération aux plans sociaux des cantons s’élève à 50 % des frais des cantons, toutefois au maximum à 50 % du salaire annuel de base par personne concernée. La participation maximale s’élève au maximum à 50 % du double du salaire annuel de base lors d’une retraite anticipée. Il n’y a aucune participation aux coûts engendrés avant le 1<sup>er</sup> juillet 2007 et après le 1<sup>er</sup> janvier 2011.
 
-###### Art. 33a[^34] Disposition transitoire relative à la modification du 22 novembre 2017
+###### Art. 33a[^44] Disposition transitoire relative à la modification du 22 novembre 2017
 
 L’Office fédéral des transports reste chargé du suivi des projets de transport ferroviaire et des projets de transports publics pour lesquels la Confédération a décidé de la libération des crédits avant le 1<sup>er</sup> janvier 2016.
 
@@ -423,15 +460,15 @@ L’Office fédéral des transports reste chargé du suivi des projets de transp
 
 Les ordonnances ci-après sont abrogées:
 
-- 1. ordonnance du 9 novembre 1965 concernant la surveillance de la construction et de l’entretien des routes nationales[^35];
-- 2. ordonnance du 8 avril 1987 sur les routes principales[^36];
-- 3. ordonnance du 25 avril 1990 concernant les contributions aux frais des mesures nécessitées par le trafic routier et prises en vertu de l’ordonnance sur la protection de l’air[^37];
-- 4. ordonnance du 9 décembre 1985 concernant la répartition des parts du produit de l’impôt sur les huiles minérales destinées au financement de mesures autres que techniques[^38];
-- 5. ordonnance du 6 novembre 1991 sur la séparation des courants de trafic[^39].
+- 1. ordonnance du 9 novembre 1965 concernant la surveillance de la construction et de l’entretien des routes nationales[^45];
+- 2. ordonnance du 8 avril 1987 sur les routes principales[^46];
+- 3. ordonnance du 25 avril 1990 concernant les contributions aux frais des mesures nécessitées par le trafic routier et prises en vertu de l’ordonnance sur la protection de l’air[^47];
+- 4. ordonnance du 9 décembre 1985 concernant la répartition des parts du produit de l’impôt sur les huiles minérales destinées au financement de mesures autres que techniques[^48];
+- 5. ordonnance du 6 novembre 1991 sur la séparation des courants de trafic[^49].
 
 ###### Art. 35 Modification du droit en vigueur
 
-…[^40]
+…[^50]
 
 ###### Art. 36 Entrée en vigueur
 
@@ -743,6 +780,8 @@ Lyss
 
 Martigny
 
+Mels-Sargans
+
 Monthey
 
 Neuchâtel
@@ -750,6 +789,8 @@ Neuchâtel
 Olten–Zofingen
 
 Rapperswil-Jona–Rüti
+
+Reinach (AG)
 
 Rheintal
 
@@ -809,6 +850,8 @@ Annexe 5
 | 2 Calcul: valeur individuelle «somme à répartir» * valeur individuelle «indice»/100 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 3 Calcul: valeur individuelle «coefficient»/total «coefficient» * total «somme à répartir» |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
+!
+
 Annexe 6
 
 (art. 15*a*, al. 1)
@@ -854,25 +897,35 @@ Annexe 6
 [^16]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
 [^18]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 25 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 512).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^21]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^23]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6801).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^25]: RS 742.101
-[^26]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6801).
-[^27]: Introduit par le ch. I de l’O du 12 janv. 2011, en vigueur depuis le 1er mars 2011 (RO 2011 491).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^30]: RS 725.111
-[^31]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^32]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^33]: RS 725.111
-[^34]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^35]: [RO 1965 1021]
-[^36]: [RO 1987 725 1278, 1996 2243 3393 annexe ch. 6 let. a, 1999 2204 ch. II 2387 ch. I3].
-[^37]: [RO 1990 695, 1996 3393 annexe ch. 6 let. b, 1997 1586, 2004 4623 ch. II].
-[^38]: [RO 1985 1967, 1995 1327, 1996 3393 annexe ch. 6 let. c].
-[^39]: [RO 1991 2404, 1996 3393 annexe ch. 6 let. d, 1997 1599, 2004 4625].
-[^40]: La mod. peut être consultée au RO 2007 5987.
+[^19]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 25 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 512).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^23]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^28]: Introduit par le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^30]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6801).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^32]: Introduit par le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^33]: RS 742.101
+[^34]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6801).
+[^35]: Introduit par le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^36]: Anciennement art. 24a. Introduit par le ch. I de l’O du 12 janv. 2011, en vigueur depuis le 1er mars 2011 (RO 2011 491).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
+[^39]: RS 725.111
+[^40]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^42]: Introduit par le ch. I de l’O du 22 nov. 2017 (RO 2017 6801). Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^43]: RS 725.111
+[^44]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
+[^45]: [RO 1965 1021]
+[^46]: [RO 1987 725 1278, 1996 2243 3393 annexe ch. 6 let. a, 1999 2204 ch. II 2387 ch. I3].
+[^47]: [RO 1990 695, 1996 3393 annexe ch. 6 let. b, 1997 1586, 2004 4623 ch. II].
+[^48]: [RO 1985 1967, 1995 1327, 1996 3393 annexe ch. 6 let. c].
+[^49]: [RO 1991 2404, 1996 3393 annexe ch. 6 let. d, 1997 1599, 2004 4625].
+[^50]: La mod. peut être consultée au RO 2007 5987.
