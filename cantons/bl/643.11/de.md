@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2024-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/3895/show_as_json"
+version: "2025-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/4294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Gymnasium (Maturitätsschule und Fachmittelschule) \*
 
-Vom 13.05.2003 (Stand 01.08.2024)
+Vom 13.05.2003 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -121,6 +121,12 @@ beschliesst:
 <sup>3</sup> … \*
 
 <sup>4</sup> … \*
+
+###### § 8b \* Altersgrenze
+
+<sup>1</sup> Schülerinnen und Schüler werden bis zum vollendeten 19. Altersjahr (Stichtag 31. Juli des Eintrittsjahrs) in eine 1. Klasse eines Gymnasiums (Maturitätsschule oder Fachmittelschule) regulär aufgenommen. Für die Aufnahme in eine höhere Klasse gilt das entsprechend höhere Altersjahr.
+
+<sup>2</sup> Ab dem vollendeten 19. Altersjahr entscheidet die Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH nach Rücksprache mit der jeweiligen Schulleitung über die Aufnahme. Sie orientiert sich am bisherigen Bildungsverlauf und den Bildungszielen der Gesuchstellerin bzw. des Gesuchstellers. Zieht die Hauptabteilung Berufs- und Mittelschulen der Dienststelle BMH eine Ablehnung des Gesuchs in Betracht, hört sie die Gesuchstellerin oder den Gesuchsteller vorgängig mündlich an.
 
 ###### § 9 Klassenbildung
 
@@ -787,6 +793,7 @@ GS 34.0985
 | 06.02.2024 | 01.08.2024 | § 21a | eingefügt | GS 2024.011 |
 | 06.02.2024 | 01.08.2024 | § 21b | eingefügt | GS 2024.011 |
 | 06.02.2024 | 01.08.2024 | § 21c | eingefügt | GS 2024.011 |
+| 17.06.2025 | 01.08.2025 | § 8b | eingefügt | GS 2025.028 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -831,6 +838,7 @@ GS 34.0985
 | § 8a Abs. 2<sup>bis</sup> | 15.09.2020 | 01.08.2020 | eingefügt | GS 2020.072 |
 | § 8a Abs. 3 | 22.12.2015 | 01.01.2016 | aufgehoben | GS 2015.098 |
 | § 8a Abs. 4 | 22.12.2015 | 01.01.2016 | aufgehoben | GS 2015.098 |
+| § 8b | 17.06.2025 | 01.08.2025 | eingefügt | GS 2025.028 |
 | § 9 Abs. 1 | 14.02.2012 | 01.03.2012 | geändert | GS 37.833 |
 | § 9 Abs. 1 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
 | § 9 Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | GS 2015.098 |
