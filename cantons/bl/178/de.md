@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "178"
 title: "Anwaltsgesetz Basel-Landschaft"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/178/versions/1748/show_as_json"
+version: "2025-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/178/versions/4519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2970"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Anwaltsgesetz Basel-Landschaft
 
-Vom 25.10.2001 (Stand 01.01.2013)
+Vom 25.10.2001 (Stand 01.08.2025)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:
 
@@ -37,9 +37,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Zur nicht berufsmässigen Vertretung vor den Gerichten des Kantons Basel-Landschaft sind Personen befugt, die folgende Voraussetzungen erfüllen:
 
-- a. sie müssen handlungsfähig sein;
-- b. \* es darf keine strafrechtliche Verurteilung vorliegen wegen Handlungen, die mit einer Vertretung vor den Gerichten nicht zu vereinbaren sind, es sei denn, diese Verurteilung erscheine nicht mehr im Strafregisterauszug für Privatpersonen;
-- c. es dürfen gegen sie keine Verlustscheine bestehen.
+- a. Sie müssen handlungsfähig sein.
+- b. \* Es darf keine strafrechtliche Verurteilung vorliegen wegen Handlungen, die mit einer Vertretung vor den Gerichten nicht zu vereinbaren sind, es sei denn, diese Verurteilung erscheine nicht mehr im Strafregisterauszug für Privatpersonen.
+- c. Es dürfen gegen sie keine Verlustscheine bestehen.
 
 <sup>2</sup> Im Interesse der vertretenen Person kann das Gericht im Einzelfall bei Unfähigkeit oder fehlender Vertrauenswürdigkeit die Vertretungsbefugnis entziehen.
 
@@ -47,20 +47,27 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 4 Berufsmässige Vertretung
 
-<sup>1</sup> Zur berufsmässigen Vertretung vor den Gerichten des Kantons Basel-Landschaft ist nur befugt, wer im Anwaltsregister eingetragen ist. Vorbehalten bleiben Absatz 3 und §§ 31 bis 33 dieses Gesetzes.
+<sup>1</sup> Zur berufsmässigen Vertretung vor den Gerichten des Kantons Basel-Landschaft ist befugt: \*
+
+- a. \* wer im Anwaltsregister eingetragen ist, wobei die §§ 31–33 dieses Gesetzes vorbehalten bleiben;
+- b. \* gestützt auf Art. 68 Abs. 2 ZPO[^1] in summarischen und vereinfachten Verfahren sowie in anschliessenden Rechtsmittelverfahren:
+  -  qualifizierte Vertreterinnen und Vertreter einer Mieter- oder Vermieterorganisation oder einer Liegenschaftsverwaltung in mietrechtlichen Verfahren;
+  -  qualifizierte Vertreterinnen und Vertreter einer Arbeitnehmer- oder Arbeitgeberorganisation in arbeitsrechtlichen Verfahren;
+- c. \* qualifizierte Vertreterinnen und Vertreter von Patienten- und Behindertenorganisationen in sozialversicherungsrechtlichen Verfahren;
+- d. \* wer handlungsfähig ist in Verfahren in Steuersachen vor dem Steuer- und Enteignungsgericht und in anschliessenden Rechtsmittelverfahren.
 
 <sup>2</sup> Als berufsmässig gilt die wiederkehrende Vertretung gegen Entgelt.
 
-<sup>3</sup> Im Verfahren in Steuersachen vor der Steuerrekurskommission[^1] und vor dem Kantonsgericht ist zur berufsmässigen Vertretung zugelassen, wer handlungsfähig ist und in bürgerlichen Ehren und Rechten steht. Für diese berufsmässige Vertretung gelten die für die Anwältinnen und Anwälte anwendbaren Berufsregeln sinngemäss.
+<sup>3</sup> Für die berufsmässige Vertretung gelten die für die Anwältinnen und Anwälte anwendbaren Berufsregeln sinngemäss. \*
 
 # 2 Anwaltspatent
 
 ###### § 5 Erteilung des Anwaltspatents \*
 
-<sup>1</sup> Die Anwaltsaufsichtskommission erteilt das Anwaltspatent Bewerberinnen und Bewerbern, die
+<sup>1</sup> Die Anwaltsaufsichtskommission erteilt das Anwaltspatent Bewerberinnen und Bewerbern, die:
 
-- a. das schweizerische Bürgerrecht oder die schweizerische Niederlassung besitzen,
-- b. die fachlichen Voraussetzungen gemäss Bundesanwaltsgesetz für den Eintrag ins Anwaltsregister erfüllen,
+- a. das schweizerische Bürgerrecht oder die schweizerische Niederlassung besitzen;
+- b. die fachlichen Voraussetzungen gemäss Bundesanwaltsgesetz für den Eintrag ins Anwaltsregister erfüllen;
 - c. die persönlichen Voraussetzungen mit Ausnahme der unabhängigen Berufsausübung gemäss Bundesanwaltsgesetz für den Eintrag ins Anwaltsregister erfüllen und
 - d. die Anwaltsprüfung des Kantons Basel-Landschaft bestanden haben.
 
@@ -95,7 +102,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>2</sup> Der Zulassungsentscheid obliegt dem Präsidium der Anwaltsprüfungskommission. Gegen einen ablehnenden Entscheid kann innert 5 Tagen seit der Mitteilung bei der Anwaltsprüfungskommission Beschwerde erhoben werden.
 
-<sup>3</sup> Die Anwaltsprüfung kann höchstens einmal wiederholt werden. Prüfungsversuche in anderen Kantonen werden mitgezählt.
+<sup>3</sup> Die Anwaltsprüfung kann höchstens 1-mal wiederholt werden. Prüfungsversuche in anderen Kantonen werden mitgezählt.
 
 ###### § 8 Anwaltsprüfung[^3]
 
@@ -137,7 +144,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 12 Inhalt des Anwaltsregisters
 
-<sup>1</sup> Der Inhalt des Anwaltsregisters richtet sich nach den Bestimmungen des Bundesanwaltsgesetzes.
+<sup>1</sup> Der Inhalt des Anwaltsregisters richtet sich nach den Bestimmungen des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA)[^5]. \*
 
 <sup>2</sup> Die Neueintragung einer Anwältin oder eines Anwaltes im Anwaltsregister ist im Amtsblatt zu publizieren.
 
@@ -158,7 +165,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> ... \*
 
-<sup>2</sup> Die Löschung kann auf Antrag der Anwältin oder des Anwalts, auf Antrag eines Dritten oder von Amtes wegen erfolgen. Das rechtliche Gehör ist zu wahren.
+<sup>2</sup> Die Löschung kann auf Antrag der Anwältin oder des Anwalts, auf Antrag eines Dritten oder von Amts wegen erfolgen. Das rechtliche Gehör ist zu wahren.
 
 <sup>3</sup> Eine Löschung des Eintrags der Anwältin oder des Anwalts im Anwaltsregister ist im Amtsblatt zu publizieren.
 
@@ -220,11 +227,11 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>3</sup> Die Anwaltsaufsichtskommission wählt aus ihrer Mitte das Präsidium und einen Ausschuss, dem 2 Richterinnen oder Richter und 1 Anwältin oder 1 Anwalt angehören.
 
-<sup>4</sup> Im übrigen konstituiert sich die Anwaltsaufsichtskommission selbst.
+<sup>4</sup> Im Übrigen konstituiert sich die Anwaltsaufsichtskommission selbst.
 
 ###### § 21 Beschlussfassung, Sekretariat und Protokoll
 
-<sup>1</sup> Die Beschlussfassung richtet sich nach den Bestimmungen des Gerichtsorganisationsgesetzes (GOG)[^5]. \*
+<sup>1</sup> Die Beschlussfassung richtet sich nach den Bestimmungen des Gerichtsorganisationsgesetzes (GOG)[^6]. \*
 
 <sup>2</sup> Das Sekretariat der Anwaltsaufsichtskommission wird vom Kantonsgericht geführt.
 
@@ -283,7 +290,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 27 Disziplinarverfahren
 
-<sup>1</sup> Der Ausschuss der Anwaltsaufsichtskommission leitet das Disziplinarverfahren von Amtes wegen oder auf Anzeige hin ein. In Bagatellfällen kann er von der Eröffnung eines Verfahrens absehen.
+<sup>1</sup> Der Ausschuss der Anwaltsaufsichtskommission leitet das Disziplinarverfahren von Amts wegen oder auf Anzeige hin ein. In Bagatellfällen kann er von der Eröffnung eines Verfahrens absehen.
 
 <sup>2</sup> Die betroffene Anwältin oder der betroffene Anwalt ist anzuhören und über den Entscheid zu orientieren.
 
@@ -307,7 +314,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 30 Gebührentarif
 
-<sup>1</sup> Es können Gebühren bis CHF 10'000 erhoben werden. \*
+<sup>1</sup> Es können Gebühren bis CHF 10'000.– erhoben werden. \*
 
 <sup>2</sup> Die Geschäftsleitung der Gerichte erlässt auf Antrag der Anwaltsaufsichtskommission einen Gebührentarif. \*
 
@@ -317,7 +324,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Die Gerichte des Kantons Basel-Landschaft verlangen im Falle der vorübergehenden Berufsausübung durch eine Anwältin oder einen Anwalt aus Mitgliedstaaten der EU den Nachweis der Eigenschaft als Anwältin oder Anwalt im Herkunftsstaat.
 
-<sup>2</sup> § 13 Absatz 1 Buchstabe b gilt sinngemäss. \*
+<sup>2</sup> § 13 Abs. 1 Bst. b gilt sinngemäss. \*
 
 <sup>3</sup> Die Anwaltsaufsichtskommission führt ein Verzeichnis dieser erfolgten Nachweise. \*
 
@@ -329,7 +336,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>3</sup> Das Präsidium der Anwaltsaufsichtskommission stellt den Kontakt mit der zuständigen Aufsichtsbehörde des Herkunftsstaates sicher. Das Präsidium kann diese Aufgabe anderen Mitgliedern der Anwaltsaufsichtskommission oder deren Schreiber oder Schreiberin übertragen.
 
-<sup>4</sup> § 13 Absatz 1 Buchstabe b gilt sinngemäss. \*
+<sup>4</sup> § 13 Abs. 1 Bst. b gilt sinngemäss. \*
 
 ###### § 33 Ständige Berufsausübung mit Eintragung im Anwaltsregister
 
@@ -339,7 +346,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>3</sup> Anwältinnen und Anwälte, welche die Eignungsprüfung bestanden oder das Gespräch absolviert haben, sind berechtigt, die Titel gemäss § 10 dieses Gesetzes zu führen.
 
-<sup>4</sup> § 13 Absatz 1 Buchstabe b gilt sinngemäss. \*
+<sup>4</sup> § 13 Abs. 1 Bst. b gilt sinngemäss. \*
 
 # 7 Übergangs- und Schlussbestimmungen
 
@@ -365,29 +372,29 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 38 Änderung des Verwaltungsverfahrensgesetzes
 
-<sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^6] wird wie folgt geändert: ...[^7]
+<sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^7] wird wie folgt geändert: ...[^8]
 
 ###### § 39 Änderung des Gesetzes über die Einführung des Schweizerischen Strafgesetzbuches
 
-<sup>1</sup> Das Gesetz vom 30. Oktober 1941[^8] betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...[^9]
+<sup>1</sup> Das Gesetz vom 30. Oktober 1941[^9] betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...[^10]
 
 ###### § 40 Neue Bezeichnung Kantonsgericht
 
-<sup>1</sup> Nach Inkrafttreten der Gerichtsreform[^10], welche unter anderem die Schaffung eines Kantonsgerichtes durch Vereinigung des Obergerichtes und des Verwaltungsgerichtes beinhaltet, werden durch Landratsbeschluss in den §§ 4, 8, 9, 13, 16, 20, 21, 28 und 30 dieses Gesetzes die Bezeichnungen 'Obergericht' und 'Verwaltungsgericht' jeweils durch die Bezeichnung 'Kantonsgericht' ersetzt.
+<sup>1</sup> Nach Inkrafttreten der Gerichtsreform[^11], welche unter anderem die Schaffung eines Kantonsgerichtes durch Vereinigung des Obergerichtes und des Verwaltungsgerichtes beinhaltet, werden durch Landratsbeschluss in den §§ 4, 8, 9, 13, 16, 20, 21, 28 und 30 dieses Gesetzes die Bezeichnungen 'Obergericht' und 'Verwaltungsgericht' jeweils durch die Bezeichnung 'Kantonsgericht' ersetzt.
 
 ###### § 41 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Advokaturgesetz vom 6. Dezember 1976[^11] wird aufgehoben[^12].
+<sup>1</sup> Das Advokaturgesetz vom 6. Dezember 1976[^12] wird aufgehoben[^13].
 
 ###### § 42 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^13].
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^14].
 
 GS 34.0523
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/2538)
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/28221)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -420,6 +427,13 @@ GS 34.0523
 | 21.06.2012 | 01.01.2013 | § 8 Abs. 4 | geändert | wg. GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | § 20 Abs. 1 | geändert | wg. GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | § 30 Abs. 2 | geändert | wg. GS 37.1049 |
+| 27.03.2025 | 01.08.2025 | § 4 Abs. 1 | geändert | GS 2025.033 |
+| 27.03.2025 | 01.08.2025 | § 4 Abs. 1, Bst. a. | eingefügt | GS 2025.033 |
+| 27.03.2025 | 01.08.2025 | § 4 Abs. 1, Bst. b. | eingefügt | GS 2025.033 |
+| 27.03.2025 | 01.08.2025 | § 4 Abs. 1, Bst. c. | eingefügt | GS 2025.033 |
+| 27.03.2025 | 01.08.2025 | § 4 Abs. 1, Bst. d. | eingefügt | GS 2025.033 |
+| 27.03.2025 | 01.08.2025 | § 4 Abs. 3 | geändert | GS 2025.033 |
+| 27.03.2025 | 01.08.2025 | § 12 Abs. 1 | geändert | GS 2025.033 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -427,6 +441,12 @@ GS 34.0523
 |---|---|---|---|---|
 | Erlass | 25.10.2001 | 01.06.2002 | Erstfassung | GS 34.0523 |
 | § 3 Abs. 1, Bst. b. | 12.12.2007 | 01.04.2008 | geändert | GS 36.534 |
+| § 4 Abs. 1 | 27.03.2025 | 01.08.2025 | geändert | GS 2025.033 |
+| § 4 Abs. 1, Bst. a. | 27.03.2025 | 01.08.2025 | eingefügt | GS 2025.033 |
+| § 4 Abs. 1, Bst. b. | 27.03.2025 | 01.08.2025 | eingefügt | GS 2025.033 |
+| § 4 Abs. 1, Bst. c. | 27.03.2025 | 01.08.2025 | eingefügt | GS 2025.033 |
+| § 4 Abs. 1, Bst. d. | 27.03.2025 | 01.08.2025 | eingefügt | GS 2025.033 |
+| § 4 Abs. 3 | 27.03.2025 | 01.08.2025 | geändert | GS 2025.033 |
 | § 5 | 22.09.2011 | 01.01.2012 | Titel geändert | GS 37.725 |
 | § 5a | 22.09.2011 | 01.01.2012 | eingefügt | GS 37.725 |
 | § 6 Abs. 1, Bst. a. | 12.12.2007 | 01.04.2008 | geändert | GS 36.534 |
@@ -434,6 +454,7 @@ GS 34.0523
 | § 8 Abs. 4 | 21.06.2012 | 01.01.2013 | geändert | wg. GS 37.1049 |
 | § 10 | 22.09.2011 | 01.01.2012 | totalrevidiert | GS 37.725 |
 | § 10a | 22.09.2011 | 01.01.2012 | eingefügt | GS 37.725 |
+| § 12 Abs. 1 | 27.03.2025 | 01.08.2025 | geändert | GS 2025.033 |
 | § 13 Abs. 1, Bst. b. | 12.12.2007 | 01.04.2008 | geändert | GS 36.534 |
 | § 14 Abs. 1 | 22.09.2011 | 01.01.2012 | aufgehoben | GS 37.725 |
 | § 18a | 12.12.2007 | 01.04.2008 | eingefügt | GS 36.534 |
@@ -453,16 +474,17 @@ GS 34.0523
 | § 32 Abs. 4 | 12.12.2007 | 01.04.2008 | eingefügt | GS 36.534 |
 | § 33 Abs. 4 | 12.12.2007 | 01.04.2008 | eingefügt | GS 36.534 |
 
-[^1]: Seit 1. April 2002 Steuer- und Enteignungsgericht (GS 34.161).
+[^1]: SR 272
 [^2]: In Kraft seit 1. Januar 2003.
 [^3]: In Kraft seit 1. Januar 2003.
 [^4]: In Kraft seit 1. Januar 2003.
-[^5]: GS 34.161, SGS 170
-[^6]: GS 29.677, SGS 175
-[^7]: GS 34.532
-[^8]: GS 18.592, SGS 214
-[^9]: GS 34.533
-[^10]: In Kraft seit 1. April 2002 (GS 34.161)
-[^11]: GS 29.306, SGS 178
-[^12]: §§ 6-8 des Advokaturgesetzes vom 6. Dezember 1976 werden auf den 1. Januar 2003 aufgehoben.
-[^13]: Vom Regierungsrat am 21. Mai 2002 auf den 1. Juni 2002 in Kraft gesetzt; §§ 7-9 treten am 1. Januar 2003 in Kraft (vgl. RRB Nr. 842 vom 21. Mai 2002).
+[^5]: SR 935.61
+[^6]: SGS 170
+[^7]: SGS 175
+[^8]: GS 34.532
+[^9]: GS 18.592, SGS 214
+[^10]: GS 34.533
+[^11]: In Kraft seit 1. April 2002 (GS 34.161)
+[^12]: GS 29.306, SGS 178
+[^13]: §§ 6-8 des Advokaturgesetzes vom 6. Dezember 1976 werden auf den 1. Januar 2003 aufgehoben.
+[^14]: Vom Regierungsrat am 21. Mai 2002 auf den 1. Juni 2002 in Kraft gesetzt; §§ 7-9 treten am 1. Januar 2003 in Kraft (vgl. RRB Nr. 842 vom 21. Mai 2002).
