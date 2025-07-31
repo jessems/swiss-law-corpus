@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2025-03-01"
-source: "https://www.lexfind.ch/tolv/251438/it"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254837/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.310
 Regolamento
 concernente le funzioni e le classificazioni dei dipendenti dello Stato
-dell’11 luglio 2017 (stato 1° marzo 2025)
+dell’11 luglio 2017 (stato 1° agosto 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017, in
@@ -1351,7 +1351,7 @@ Giurista II
 Orientatore/trice scolastico/a e professionale
 Capo servizio II
 Collaboratore/trice tecnico amministrativo/a
-Documentalista - redattore/trice
+Docente Centro federale d’asilo
 
 FD * 18
 FD
@@ -1369,11 +1369,12 @@ FD
 9
 7
 7
-6
+7
 
 9
 
 173.310
+Documentalista - redattore/trice
 Capo servizio III
 Segretario/a I
 Tecnico/a specialista
@@ -1399,7 +1400,6 @@ Analista programmatore/trice
 Bibliotecario/a responsabile di sede
 Consulente informatico/a III
 Capo servizio II
-Docente Centro federale d’asilo
 Bibliotecario/a I
 Caposervizio III
 Consulente informatico IV
@@ -1452,6 +1452,7 @@ Docente di lingua e integrazione
 10
 
 6
+6
 5
 5
 5
@@ -1473,7 +1474,6 @@ FD
 9
 8
 8
-7
 7
 7
 7
@@ -3411,6 +3411,6 @@ Pubblicato nel BU 2017, 253.
 Modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66, 142, 317,
 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143, 237, 273, 279,
 305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219, 231, 245, 246 e 247; BU 2023, 3, 27, 128, 193,
-259, 293, 317, 371 e 424; BU 2024, 24, 73, 126, 168, 263 e 325; BU 2025, 45, 53.
+259, 293, 317, 371 e 424; BU 2024, 24, 73, 126, 168, 263 e 325; BU 2025, 45, 53, 83.
 
 23
