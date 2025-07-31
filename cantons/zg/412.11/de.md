@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.11"
 title: "Schulgesetz"
 lang: "de"
-version: "2024-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.11/versions/2555/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.11/versions/2700/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20621"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Schulgesetz \*
 
 (SchulG)
 
-Vom 27. September 1990 (Stand 1. August 2024)
+Vom 27. September 1990 (Stand 1. August 2025)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -532,11 +532,26 @@ zu führen.
 - b) \* Schulärztlicher Dienst;
 - c) \* Schulzahnärztlicher Dienst;
 - d) Logopädietherapie;
-- e) psychomotorische Therapie.
+- e) \* psychomotorische Therapie;
+- f) \* schulergänzende Betreuung.
 
 <sup>2</sup> Die Personalaufwendungen für die Logopädietherapie und die psychomotorische Therapie werden vom Kanton mit der Normpauschale abgegolten. \*
 
-<sup>3</sup> Für die Berechnung des Gemeindebeitrags an die Kosten der zahnärztlichen Behandlung können die dazu notwendigen Steuerdaten zum Reineinkommen und -vermögen oder zum steuerbaren Einkommen und Vermögen der Eltern verwendet werden. Nach erfolgter Einwilligung der Eltern können die Gemeinden für diesen Zweck mittels elektronischen Zugriffs im Abrufverfahren auf die Steuerdaten der kantonalen Steuerverwaltung zugreifen. \*
+<sup>3</sup> Für die Berechnung des Gemeindebeitrags an die Kosten der zahnärztlichen Behandlung können die dazu notwendigen Steuerdaten zum Reineinkommen und -vermögen oder zum steuerbaren Einkommen und Vermögen der Erziehungsberechtigten verwendet werden. Nach erfolgter Einwilligung der Erziehungsberechtigten können die Gemeinden für diesen Zweck mittels elektronischen Zugriffs im Abrufverfahren die Steuerdaten der kantonalen Steuerverwaltung beziehen. \*
+
+<sup>4</sup> Die Gemeinden stellen ein bedarfsgerechtes Angebot an schulergänzender Betreuung ab dem Eintritt in den freiwilligen Kindergarten sicher. Der Besuch der schulergänzenden Betreuung ist freiwillig. \*
+
+<sup>5</sup> Der Schulunterricht und die schulergänzende Betreuung decken während der Schultage die Zeit von 7.00 Uhr bis 18.00 Uhr ab. Die Angebotspflicht der schulergänzenden Betreuung beschränkt sich auf der Oberstufe auf einen Aufenthaltsraum für die Mittagspause. \*
+
+<sup>6</sup> Die Gemeinden stellen ein bedarfsgerechtes Angebot an Ferienbetreuung während acht Wochen von 7.00 Uhr bis 18.00 Uhr für Kinder ab dem freiwilligen Kindergarten bis Ende Primarschule sicher. Die Gemeinden können das Angebot gemeindeübergreifend sicherstellen. \*
+
+<sup>7</sup> Der Kanton beteiligt sich mittels Pauschale an der Finanzierung der schulergänzenden Betreuungsangebote. Der Regierungsrat passt die Pauschale analog zur Teuerungszulage für das Staatspersonal an. \*
+
+<sup>8</sup> Der Regierungsrat kann die Pauschale anpassen, wenn der Kanton für alle Gemeinden Strukturänderungen verordnet. \*
+
+<sup>9</sup> Die Direktion für Bildung und Kultur übt die Aufsicht über die schulergänzende Betreuung bezüglich der Gewährleistung des garantierten Angebots und das Controlling aus. \*
+
+<sup>10</sup> Die Gemeinden leisten Beiträge an die Betreuungskosten. Beantragen die Erziehungsberechtigten einen reduzierten Elternbeitrag, sind die Gemeinden berechtigt, die für die Berechnung der Betreuungsbeiträge notwendigen Steuerdaten mittels elektronischen Zugriffs im Abrufverfahren bei der kantonalen Steuerverwaltung zu erheben. Der Regierungsrat bestimmt die Daten, die von den Gemeinden im Abrufverfahren bezogen werden dürfen. \*
 
 ###### § 44 \* Kantonale Schuldienste
 
@@ -985,6 +1000,10 @@ In diesen Fällen gelten die Bestimmungen über das Genehmigungsverfahren und di
 
 <sup>2</sup> ...[^20]
 
+###### § 89<sup>ter</sup> \* Übergangsbestimmung zur schulergänzenden Betreuung
+
+<sup>1</sup> Die Gemeinden setzen die Bestimmungen in § 43 Abs. 1 Bst. f, Abs. 4 bis 6 und 10, welche die schulergänzende Betreuung betreffen, bis spätestens zum Beginn des Schuljahrs 2030/31 um.
+
 ###### § 90 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung auf den 1. August 1991 in Kraft.
@@ -1398,6 +1417,18 @@ GS 23, 693
 | 25.01.2024 | 01.08.2024 | § 87 Abs. 2 | geändert | GS 2024/025 |
 | 25.01.2024 | 01.08.2024 | § 88 | aufgehoben | GS 2024/025 |
 | 25.01.2024 | 01.08.2024 | § 89 | aufgehoben | GS 2024/025 |
+| 30.01.2025 | 01.08.2025 | Ingress | geändert | GS 2025/022 |
+| 30.01.2025 | 01.08.2025 | § 43 Abs. 1, e) | geändert | GS 2025/022 |
+| 30.01.2025 | 01.08.2025 | § 43 Abs. 1, f) | eingefügt | GS 2025/022 |
+| 30.01.2025 | 01.08.2025 | § 43 Abs. 3 | geändert | GS 2025/022 |
+| 30.01.2025 | 01.08.2025 | § 43 Abs. 4 | eingefügt | GS 2025/022 |
+| 30.01.2025 | 01.08.2025 | § 43 Abs. 5 | eingefügt | GS 2025/022 |
+| 30.01.2025 | 01.08.2025 | § 43 Abs. 6 | eingefügt | GS 2025/022 |
+| 30.01.2025 | 01.08.2025 | § 43 Abs. 7 | eingefügt | GS 2025/022 |
+| 30.01.2025 | 01.08.2025 | § 43 Abs. 8 | eingefügt | GS 2025/022 |
+| 30.01.2025 | 01.08.2025 | § 43 Abs. 9 | eingefügt | GS 2025/022 |
+| 30.01.2025 | 01.08.2025 | § 43 Abs. 10 | eingefügt | GS 2025/022 |
+| 30.01.2025 | 01.08.2025 | § 89<sup>ter</sup> | eingefügt | GS 2025/022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1407,6 +1438,7 @@ GS 23, 693
 | Erlasstitel | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | Ingress | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
 | Ingress | 25.01.2024 | 01.01.2024 | geändert | GS 2024/025 |
+| Ingress | 30.01.2025 | 01.08.2025 | geändert | GS 2025/022 |
 | § 2 | 25.01.2024 | 01.08.2024 | aufgehoben | GS 2024/025 |
 | § 3 Abs. 3 | 03.05.2007 | 01.08.2007 | eingefügt | GS 29, 255 |
 | § 3 Abs. 3 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
@@ -1594,9 +1626,19 @@ GS 23, 693
 | § 43 | 02.06.2005 | 01.01.2006 | totalrevidiert | GS 28, 409 |
 | § 43 Abs. 1, b) | 25.01.2024 | 01.08.2024 | geändert | GS 2024/025 |
 | § 43 Abs. 1, c) | 25.01.2024 | 01.08.2024 | geändert | GS 2024/025 |
+| § 43 Abs. 1, e) | 30.01.2025 | 01.08.2025 | geändert | GS 2025/022 |
+| § 43 Abs. 1, f) | 30.01.2025 | 01.08.2025 | eingefügt | GS 2025/022 |
 | § 43 Abs. 2 | 30.08.2007 | 01.01.2008 | geändert | GS 29, 370 |
 | § 43 Abs. 2 | 25.01.2024 | 01.08.2024 | geändert | GS 2024/025 |
 | § 43 Abs. 3 | 25.01.2024 | 01.08.2024 | geändert | GS 2024/025 |
+| § 43 Abs. 3 | 30.01.2025 | 01.08.2025 | geändert | GS 2025/022 |
+| § 43 Abs. 4 | 30.01.2025 | 01.08.2025 | eingefügt | GS 2025/022 |
+| § 43 Abs. 5 | 30.01.2025 | 01.08.2025 | eingefügt | GS 2025/022 |
+| § 43 Abs. 6 | 30.01.2025 | 01.08.2025 | eingefügt | GS 2025/022 |
+| § 43 Abs. 7 | 30.01.2025 | 01.08.2025 | eingefügt | GS 2025/022 |
+| § 43 Abs. 8 | 30.01.2025 | 01.08.2025 | eingefügt | GS 2025/022 |
+| § 43 Abs. 9 | 30.01.2025 | 01.08.2025 | eingefügt | GS 2025/022 |
+| § 43 Abs. 10 | 30.01.2025 | 01.08.2025 | eingefügt | GS 2025/022 |
 | § 44 | 02.06.2005 | 01.01.2006 | totalrevidiert | GS 28, 409 |
 | § 44 Abs. 1, a) | 06.05.2010 | 17.07.2010 | geändert | GS 30, 531 |
 | § 44 Abs. 2 | 23.05.2013 | 01.08.2013 | eingefügt | GS 2013/046 |
@@ -1806,6 +1848,7 @@ GS 23, 693
 | § 89 | 27.09.2001 | 08.12.2001 | eingefügt | GS 27, 251 |
 | § 89 | 25.01.2024 | 01.08.2024 | aufgehoben | GS 2024/025 |
 | § 89<sup>bis</sup> | 30.08.2007 | 01.01.2008 | eingefügt | GS 29, 370 |
+| § 89<sup>ter</sup> | 30.01.2025 | 01.08.2025 | eingefügt | GS 2025/022 |
 
 [^1]: BGS 111.1
 [^2]: BGS 411.1
