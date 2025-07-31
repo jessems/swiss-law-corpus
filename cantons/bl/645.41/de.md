@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "645.41"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2021-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/645.41/versions/3060/show_as_json"
+version: "2025-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/645.41/versions/4169/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33535"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Berufs-, Studien- und Laufbahnberatung
 
-Vom 29.06.2021 (Stand 01.07.2021)
+Vom 29.06.2021 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -54,6 +54,7 @@ beschliesst:
 - g. Sie führt nach Bedarf zielgruppenspezifische Beratungsangebote und erweiterte Angebote durch und bietet Kurse und Veranstaltungen an.
 - h. Sie arbeitet in einem stufenübergreifenden Fachgremium für Laufbahnfragen mit.
 - i. Sie stimmt ihre Angebote mit anderen kantonalen Stellen, dem Bund und den Organisationen der Arbeit ab.
+- j. \* Sie führt das bikantonale Programm «Mentoring für Jugendliche» für die Begleitung von Jugendlichen durch freiwillige Berufsleute.
 
 ###### § 4 Qualitätssicherung
 
@@ -72,12 +73,14 @@ GS 2021.066
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 29.06.2021 | 01.07.2021 | Erlass | Erstfassung | GS 2021.066 |
+| 21.01.2025 | 01.08.2025 | § 3 Abs. 1, Bst. j. | eingefügt | GS 2025.003 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 29.06.2021 | 01.07.2021 | Erstfassung | GS 2021.066 |
+| § 3 Abs. 1, Bst. j. | 21.01.2025 | 01.08.2025 | eingefügt | GS 2025.003 |
 
 [^1]: SGS 100
 [^2]: SGS 640
