@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.110"
 title: "Règlement d’application de la loi sur les aides à la formation"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/254578/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/255506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11016"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d’application de la loi sur les aides à la formation (RLAF)1)
 
 Etat au
-1er janvier 2022
+1er août 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur les aides à la formation (LAF), du 19 février 20132);
@@ -425,7 +425,7 @@ logement
 
 Art. 2517) 1Les frais de logement, loyer ou intérêts hypothécaires, sont pris en
 compte jusqu'à concurrence du montant correspondant à 110% d’un loyer
-convenable, selon l'arrêté du Conseil d’État fixant les normes pour le calcul de
+convenable, selon l'arrêté du Conseil d’Etat fixant les normes pour le calcul de
 l'aide matérielle, du 4 novembre 199818).
 2
 
