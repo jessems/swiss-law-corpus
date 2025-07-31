@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Verordnung vom 3. Juni 2005 über die Gebühren des Bundesamtes für Umwelt (Gebührenverordnung BAFU, GebV-BAFU)"
 short: "GebV-BAFU"
 lang: "de"
-version: "2025-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250623/de/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250623-de-xml.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250801/de/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250801-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren des Bundesamtes für Umwelt
 
 (Gebührenverordnung BAFU, GebV-BAFU)[^1]
 
-vom 3. Juni 2005 (Stand am 23. Juni 2025)
+vom 3. Juni 2005 (Stand am 1. August 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -168,7 +168,7 @@ Anhang
 | 5. Bewilligungen nach der Jagdverordnung vom 29. Februar 1988[^31] | 500 |
 | 6. Bewilligung für das Einsetzen von landes- und standortfremden Fischen und Krebsen nach der Verordnung vom 24. November 1993[^32] zum Bundesgesetz über die Fischerei | 500 |
 | 7. Informations- und Weiterbildungsveranstaltungen je Person und Tag | 200 |
-| 8. Dienstleistungen im Bereich Hydrologie (Art. 57 des Gewässerschutzgesetzes vom 24. Jan. 1991[^33], Art. 13 des BG vom 21. Juni 1991[^34] über den Wasserbau sowie Art. 26 der Wasserbauverordnung vom 2. Nov. 1994[^35]): |  |
+| 8. Dienstleistungen im Bereich Hydrologie (Art. 57 des Gewässerschutzgesetzes vom 24. Jan. 1991[^33], Art. 13 des BG vom 21. Juni 1991[^34] über den Wasserbau sowie Art. 19 der Wasserbauverordnung vom 25. Juni 2025[^35]): |  |
 | 8.1Bezug von Daten direkt ab Messstation |  |
 | 8.1.1Installation Hochwassermeldung (einmalig) |  |
 | – wenn Meldegerät vorhanden | 500 |
