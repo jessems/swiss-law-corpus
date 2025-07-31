@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.501"
 title: "Verordnung zum Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249383/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/255466/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14256"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Schaffhausen
 Verordnung zum Altersbetreuungs- und
 Pflegegesetz
 (AbPV)
-Vom 10. Februar 2009 (Stand 1. Januar 2025)
+Vom 10. Februar 2009 (Stand 1. August 2025)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 18 des Altersbetreuungs- und Pflegegesetzes vom 2. Juli
 20071) (Gesetz) und auf das Bundesgesetz über die Krankenversicherung
@@ -36,8 +36,7 @@ c)
 § 2
 1
 
-2)
-
+Aufgaben des Regierungsrates
 Bezeichnung der im Sinne von Art. 39 Abs. 3 KVG zugelassenen Heime (Art. 2 Abs. 2 des Gesetzes)
 Abschluss von Leistungsverträgen mit Leistungserbringern, Beratungsstellen und speziellen Diensten im Sinne von Art. 2 Abs. 3 und 4
 des Gesetzes
@@ -48,14 +47,13 @@ Aufgaben des Departements des Innern
 
 Das Departement des Innern nimmt folgende Aufgaben wahr:
 
-a)
+a)–b) * …
+c)
+Genehmigung von Leistungsaufträgen und Verträgen der Gemeinden
+mit Heimen und Diensten im Sinne von Art. 6 des Gesetzes
 
 1)
-
-Aufgaben des Regierungsrates
-
-Oberaufsicht über die Heime und Organisationen der Hilfe und Pflege
-zu Hause (Art. 2 Abs. 1 des Gesetzes)
+2)
 
 SHR 813.500.
 SR 832.10.
@@ -64,17 +62,10 @@ SR 832.10.
 * Änderungstabellen am Schluss des Erlasses
 
 813.501
-b)
-c)
-
 § 3
 1
 
 Kanton Schaffhausen
-
-Erteilung von Betriebsbewilligungen für Heime und für Organisationen der Hilfe und Pflege zu Hause (Art. 4 des Gesetzes, § 43 der Medizinalverordnung [MedV]3))
-Genehmigung von Leistungsaufträgen und Verträgen der Gemeinden
-mit Heimen und Diensten im Sinne von Art. 6 des Gesetzes
 Aufgaben des Gesundheitsamtes
 
 Das Gesundheitsamt nimmt die folgenden Aufgaben wahr:
@@ -86,6 +77,9 @@ c)
 d)
 
 e)
+f) *
+g) *
+
 § 4
 
 Vorbereitung aller Geschäfte im Zusammenhang mit dem Vollzug
@@ -95,6 +89,10 @@ mit dem Vollzug des Gesetzes zusammenhängenden Fragen
 Erteilung von Kostengutsprachen für die Langzeitpflege von Personen im Sinne von Art. 2 Abs. 3 lit. c des Gesetzes in anderen Institutionen, wenn eine Betreuung in den kantonalen Spitälern nicht möglich oder nicht sinnvoll ist
 Bereitstellung einer Internet-Plattform, welche einen koordinierten öffentlichen Zugang sichert zu den relevanten verfügbaren Informationsangeboten aller in den Vollzug des Gesetzes involvierten Leistungserbringer der Altersbetreuung und Pflege
 Führung des Sekretariats der Alterskommission
+Oberaufsicht über die Heime und Organisationen der Hilfe und Pflege
+zu Hause (Art. 2 Abs. 1 des Gesetzes) sowie Aufsicht über die privat
+geführten Institutionen (Art. 2 Abs. 1bis des Gesetzes)
+Erteilung von Betriebsbewilligungen für Heime und für Organisationen der Hilfe und Pflege zu Hause (Art. 4 des Gesetzes)
 Aufgaben der Gemeinden
 
 Die Gemeinden bezeichnen die zuständigen Organe bzw. Personen zur
@@ -104,8 +102,6 @@ Wahrnehmung folgender Aufgaben:
 a)
 b)
 c)
-
-3)
 
 2
 
@@ -117,8 +113,6 @@ Sinne von Art. 6 des Gesetzes erteilt haben
 Anlaufstelle für Fragen betreffend Heimeintritte im Sinne von §§ 13–
 15 dieser Verordnung
 
-SHR 811.001.
-
 Kanton Schaffhausen
 
 813.501
@@ -128,7 +122,7 @@ Kanton Schaffhausen
 
 Bewilligungspflicht
 
-Der Bewilligungspflicht gemäss Art. 4 Abs. 1 des Gesetzes unterliegen Heime, die sich mehrheitlich der Betreuung von betagten Personen widmen, sowie Heime für Personen mit psychischen Behinderungen, die als Leistungserbringer im Sinne von Art. 39 Abs. 3 KVG anerkannt sind und nicht als Heime gemäss Sozialhilfegesetz4) gelten.
+Der Bewilligungspflicht gemäss Art. 4 Abs. 1 des Gesetzes unterliegen Heime, die sich mehrheitlich der Betreuung von betagten Personen widmen, sowie Heime für Personen mit psychischen Behinderungen, die als Leistungserbringer im Sinne von Art. 39 Abs. 3 KVG anerkannt sind und nicht als Heime gemäss Sozialhilfegesetz3) gelten.
 1
 
 Die Bewilligung wird erteilt, wenn die nachfolgenden räumlichen, personellen und betrieblichen Voraussetzungen erfüllt sind.
@@ -167,7 +161,7 @@ b)
 c)
 d)
 
-4)
+3)
 
 Personelle Voraussetzungen
 die verantwortliche Gesamtleitung durch eine persönlich und fachlich
@@ -418,7 +412,7 @@ Zusammenarbeit der Gemeinden
 
 In den Versorgungsregionen, die mehr als eine Gemeinde umfassen, wird
 die Zusammenarbeit der Gemeinden durch die Bildung eines Zweckverbandes oder durch den Abschluss von Verträgen im Sinne von Art. 100 ff. des
-Gemeindegesetzes5) geregelt.
+Gemeindegesetzes4) geregelt.
 1
 
 Die Regeln der Zusammenarbeit sind so auszugestalten, dass eine effiziente Entscheidfindung, eine sachgerechte periodische Überprüfung der
@@ -441,7 +435,7 @@ b)
 c)
 d)
 
-5)
+4)
 
 8
 
@@ -486,7 +480,7 @@ e)
 individuelle Beratung und Information sowie allgemeine Öffentlichkeitsarbeit über bestehende Angebote und Unterstützungsmöglichkeiten
 Bedarfsabklärung, Einsatzplanung und Koordination der Leistungserbringer der Hilfe und Pflege zu Hause
 Pflege zu Hause: Pflichtleistungen der Krankenversicherer gemäss
-Art. 7 ff. der Krankenpflege-Leistungsverordnung (KLV)6), inkl. psychiatrische und psychosoziale Pflege sowie Spezialpflege in Bereichen
+Art. 7 ff. der Krankenpflege-Leistungsverordnung (KLV)5), inkl. psychiatrische und psychosoziale Pflege sowie Spezialpflege in Bereichen
 wie Onkologie, Palliativpflege und Kinder
 Hilfe zu Hause: alle erforderlichen hauswirtschaftlichen und sozialbetreuerischen Dienstleistungen, die zur Erhaltung der Selbständigkeit
 und Eigenverantwortung beitragen und die Vermeidung oder Hinauszögerung stationärer Aufenthalte unterstützen
@@ -501,7 +495,7 @@ a)
 b)
 c)
 d)
-6)
+5)
 
 Psychiatrische Beratung und Krisenintervention (Spitäler Schaffhausen)
 Entlastungsdienste für betreuende Angehörige (Rotes Kreuz, Pro Senectute)
@@ -614,7 +608,7 @@ c)
 
 Bedarfsabklärung und Planung der notwendigen Massnahmen im
 Sinne von Art. 8 Abs. 1 der Krankenpflege-Leistungs-verordnung des
-Bundes (KLV)7)
+Bundes (KLV)6)
 Koordination der Leistungserbringung inkl. Regelung der Aufgabenteilung der beteiligten Partner
 Erbringung aller erforderlichen Leistungen, für die kein geeigneter
 Kooperationspartner zur Verfügung steht
@@ -626,7 +620,7 @@ Wird auf Wunsch der betroffenen Person bzw. des anordnenden Arztes
 oder der anordnenden Ärztin ein anderer hauptverantwortlicher Leistungserbringer bezeichnet, besteht für die Organisation mit öffentlichem Leistungsauftrag keine Mitwirkungspflicht.
 3
 
-7)
+6)
 
 SR 832.112.31.
 
@@ -1175,10 +1169,10 @@ Inkrafttreten
 
 Diese Verordnung tritt auf den 1. April 2009 in Kraft.
 
-Sie ist im Amtsblatt zu veröffentlichen 8) und in die kantonale Gesetzessammlung aufzunehmen.
+Sie ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
 2
 
-8)
+7)
 
 Amtsblatt 2009, S. 217.
 
@@ -1678,6 +1672,34 @@ eingefügt
 
 aufgehoben 2024-13
 
+01.07.2025 01.08.2025
+
+§ 2 Abs. 1, a)
+
+aufgehoben 2025-18
+
+01.07.2025 01.08.2025
+
+§ 2 Abs. 1, b)
+
+aufgehoben 2025-18
+
+01.07.2025 01.08.2025
+
+§ 3 Abs. 1, f)
+
+eingefügt
+
+2025-18
+
+01.07.2025 01.08.2025
+
+§ 3 Abs. 1, g)
+
+eingefügt
+
+2025-18
+
 22
 
 813.501
@@ -1696,6 +1718,34 @@ Erlass
 10.02.2009 01.04.2009
 
 Erstfassung Abl. 2009, S. 217
+
+§ 2 Abs. 1, a)
+
+01.07.2025 01.08.2025
+
+aufgehoben 2025-18
+
+§ 2 Abs. 1, b)
+
+01.07.2025 01.08.2025
+
+aufgehoben 2025-18
+
+§ 3 Abs. 1, f)
+
+01.07.2025 01.08.2025
+
+eingefügt
+
+2025-18
+
+§ 3 Abs. 1, g)
+
+01.07.2025 01.08.2025
+
+eingefügt
+
+2025-18
 
 § 14
 
@@ -1834,6 +1884,16 @@ geändert
 
 2024-13
 
+23
+
+813.501
+Element
+
+Kanton Schaffhausen
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § 29a Abs. 2, Tabelle, "2" / "Abre- 17.12.2024 01.01.2025
 chenbare Pflegekosten (Vollkosten
 pro Stunde)"
@@ -1848,16 +1908,6 @@ tenbeteiligung"
 geändert
 
 2024-13
-
-23
-
-813.501
-Element
-
-Kanton Schaffhausen
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § 29a Abs. 2, Tabelle, "2" / "Beitrag 17.12.2024 01.01.2025
 Gemeinden"
@@ -1979,6 +2029,17 @@ geändert
 
 2024-13
 
+24
+
+813.501
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § 29a Abs. 2, Tabelle, "10" / "Beitrag Gemeinden"
 
 17.12.2024 01.01.2025
@@ -1994,17 +2055,6 @@ pro Stunde)"
 geändert
 
 2024-13
-
-24
-
-813.501
-
-Kanton Schaffhausen
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § 29a Abs. 2, Tabelle, "11" / "Beitrag Gemeinden"
 
@@ -2173,3 +2223,9 @@ Abl. 2011, S.
 1553
 
 25
+
+813.501
+
+26
+
+Kanton Schaffhausen
