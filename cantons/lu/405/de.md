@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2024-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/405/versions/4147/show_as_json"
+version: "2025-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/405/versions/4514/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Volksschulbildung
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.01.2024)
+vom 16.12.2008 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -323,6 +323,8 @@ Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenp
 
 <sup>2</sup> Die Schulleitung legt nach Absprache mit der Lehrperson Art und Umfang ihrer Weiterbildung fest.
 
+<sup>3</sup> Fehlt es für bestimmte Funktionen an qualifizierten Lehr- oder Fachpersonen kann der Besuch entsprechender Weiterbildungsangebote durch finanzielle Zuwendungen an die Teilnehmenden gefördert werden. Die Dienststelle Volksschulbildung bestimmt im Rahmen der verfügbaren Mittel die Angebote, die Voraussetzungen für die Unterstützung sowie deren Umfang. \*
+
 ###### § 22b \* Finanzierung
 
 <sup>1</sup> Der Kanton und die Gemeinden finanzieren die Weiterbildung je zur Hälfte. \*
@@ -551,6 +553,7 @@ G 2008 478
 | § 21 Abs. 1 | 24.05.2011 | 01.08.2011 | geändert | G 2011 162 |
 | § 21 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 22a | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-037 |
+| § 22a Abs. 3 | 04.02.2025 | 01.08.2025 | eingefügt | G 2025-020 |
 | § 22b | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-037 |
 | § 22b Abs. 1 | 17.09.2019 | 01.01.2020 | geändert | G 2019-041 |
 | § 22b Abs. 2 | 17.09.2019 | 01.01.2020 | aufgehoben | G 2019-041 |
@@ -748,6 +751,7 @@ G 2008 478
 | 27.06.2023 | 01.01.2024 | § 28b Abs. 2 | eingefügt | G 2023-063 |
 | 27.06.2023 | 01.01.2024 | § 28b Abs. 3 | eingefügt | G 2023-063 |
 | 27.06.2023 | 01.01.2024 | § 29b | aufgehoben | G 2023-063 |
+| 04.02.2025 | 01.08.2025 | § 22a Abs. 3 | eingefügt | G 2025-020 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
