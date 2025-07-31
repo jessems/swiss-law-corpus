@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "fr"
-version: "2022-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/7520/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/8227/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'enseignement secondaire supérieur
 
 (RESS)
 
-du 26.05.2021 (version entrée en vigueur le 01.08.2022)
+du 26.05.2021 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -51,7 +51,7 @@ Arrête:
 
 ###### Art. 4 Formation en école de culture générale (art. 12 LESS)
 
-<sup>1</sup> La formation en école de culture générale prépare à l'obtention du certificat de culture générale et du certificat de maturité spécialisée dans les domaines de la santé, du travail social et de la pédagogie, conformément à la réglementation intercantonale sur la reconnaissance de ces certificats.
+<sup>1</sup> La formation en école de culture générale prépare à l'obtention du certificat de culture générale et du certificat de maturité spécialisée dans les domaines professionnels Santé/Sciences expérimentales, Travail social et Pédagogie, conformément à la réglementation intercantonale sur la reconnaissance de ces certificats.
 
 <sup>2</sup> L'organisation de la formation en école de culture générale, notamment la structure des études et les conditions de promotion, est précisée par le Conseil d'Etat.
 
@@ -63,7 +63,7 @@ Arrête:
 
 <sup>1</sup> La passerelle de la maturité professionnelle ou spécialisée aux hautes écoles universitaires dure une année.
 
-<sup>2</sup> Le cours préparatoire permettant l'accès à la procédure d'admission à la Haute Ecole pédagogique Fribourg (HEP-PH FR) dure une année.
+<sup>2</sup> La formation à l'examen complémentaire permettant l'accès à la procédure d'admission à la formation en enseignement primaire de l'Université de Fribourg dure une année.
 
 <sup>3</sup> L'organisation de ces formations, notamment les lieux de formation, la structure des études ainsi que les modalités et les conditions d'obtention des certificats, est précisée par le Conseil d'Etat.
 
@@ -207,7 +207,7 @@ Arrête:
 - b) certificat fédéral de capacité et de maturité professionnelle dans le domaine du commerce;
 - c) certificat de culture générale et de maturité spécialisée;
 - d) certificat de l'examen complémentaire Passerelle maturité professionnelle/spécialisée – hautes écoles universitaires;
-- e) attestation de l'examen complémentaire permettant l'accès à la procédure d'admission de la HEP-PH FR.
+- e) attestation de réussite de l'examen permettant l'accès à la procédure d'admission à la formation en enseignement primaire de l'Université de Fribourg.
 
 <sup>2</sup> Est réservée la réglementation relative à d'autres certificats en application de l'article 8 LESS.
 
@@ -1217,12 +1217,17 @@ Arrête:
 | 04.03.2022 | Art. 117 al. 2 | modifié | 01.02.2022 | 2022_026 |
 | 14.06.2022 | Art. 71 al. 2 | modifié | 01.08.2022 | 2022_066 |
 | 14.06.2022 | Art. 71 al. 2, g) | modifié | 01.08.2022 | 2022_066 |
+| 17.06.2025 | Art. 5 al. 2 | modifié | 01.08.2025 | 2025_038 |
+| 17.06.2025 | Art. 21 al. 1, e) | modifié | 01.08.2025 | 2025_038 |
+| 23.06.2025 | Art. 4 al. 1 | modifié | 01.08.2025 | 2025_044 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 4 al. 1 | modifié | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 5 al. 2 | modifié | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. 7 al. 4 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 8 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 9 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
@@ -1231,6 +1236,7 @@ Arrête:
 | Art. 12 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 12 al. 3 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 20 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 21 al. 1, e) | modifié | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. 22 al. 5 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 26 al. 3 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 27 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
