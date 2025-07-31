@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/7918/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/8213/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'enseignement secondaire supérieur
 
 (LESS)
 
-du 11.12.2018 (version entrée en vigueur le 01.01.2024)
+du 11.12.2018 (version entrée en vigueur le 01.08.2025)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -142,7 +142,7 @@ Décrète:
 
 ###### Art. 12 Formation en école de culture générale
 
-<sup>1</sup> La formation en école de culture générale a pour but de préparer à une formation dans une école supérieure, dans une haute école spécialisée ou dans une haute école pédagogique.
+<sup>1</sup> La formation en école de culture générale a pour but de préparer à une formation dans une école supérieure, dans une haute école spécialisée, dans une haute école pédagogique ou au cursus de formation à l'enseignement primaire à l'Université de Fribourg.
 
 <sup>2</sup> Cette formation conduit au certificat de culture générale ainsi qu'au certificat de maturité spécialisée.
 
@@ -747,6 +747,7 @@ Décrète:
 |---|---|---|---|---|
 | 11.12.2018 | Acte | acte de base | 01.08.2019 | 2018_121 |
 | 15.12.2020 | Art. 34 al. 1 | modifié | 01.08.2020 | 2020_191 |
+| 29.06.2023 | Art. 12 al. 1 | modifié | 01.08.2025 | 2023_059 |
 | 12.10.2023 | Art. 43 al. 3a | introduit | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. 43 al. 4 | modifié | 01.01.2024 | 2023_087 |
 
@@ -755,6 +756,7 @@ Décrète:
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 11.12.2018 | 01.08.2019 | 2018_121 |
+| Art. 12 al. 1 | modifié | 29.06.2023 | 01.08.2025 | 2023_059 |
 | Art. 34 al. 1 | modifié | 15.12.2020 | 01.08.2020 | 2020_191 |
 | Art. 43 al. 3a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 43 al. 4 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
