@@ -3,334 +3,133 @@ jurisdiction: "GR"
 number: "740.060"
 title: "Verordnung über die Jagdpatentgebühren"
 lang: "rm"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/245037/rm"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/263374/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9720"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-740.060
+Ordinaziun davart las taxas per las patentas da chatscha (OTPCh)
 
-Ordinaziun davart las taxas per las patentas da chatscha
-(OTPCh)
-dals 27-03-2007 (versiun dals 01-07-2019)
+dals 27-03-2007 (versiun dals 01-08-2025)
 
-sa basond sin l'art. 21c e sin l'art. 38 da la lescha chantunala da chatscha dals 4 da
-zercladur 19891)
+sa basond sin l'art. 21c e sin l'art. 38 da la lescha chantunala da chatscha dals 4 da zercladur 1989[^1]
+
 relaschada da la regenza ils 27 da mars 2007
-Art. 1 *
 
-Taxas da patenta per chatschadras e per chatschaders senza domicil
-en il chantun
-1
-Per chatschadras e per chatschaders senza domicil en il chantun importa la taxa da
-la patenta da chatscha auta e da chatscha bassa:
-a) * per burgais svizzers sco er per persunas estras domiciliadas en Svizra senza
-domicil en il chantun, che han dentant gì pli baud durant almain 10 onns lur
-domicil en il chantun Grischun:
-1. * chatscha auta
-1463.– francs
-2. * chatscha bassa
-522.– francs
-b) * per auters burgais svizzers sco er per persunas estras domiciliadas en Svizra
-senza domicil en il chantun:
-1. * chatscha auta
-2813.– francs
-2. * chatscha bassa
-1046.– francs
-c)
-per persunas estras cun dimora en il chantun:
-1. * chatscha auta
-6054.– francs
-2. * chatscha bassa
-2253.– francs
-d)
-per autras persunas estras:
-1. * chatscha auta
-14 629.– francs
-2. * chatscha bassa
-7035.– francs
+###### Art. 1 \* Taxas da patenta per chatschadras e per chatschaders senza domicil en il chantun
 
-1)
+<sup>1</sup> Per chatschadras e per chatschaders senza domicil en il chantun importa la taxa da la patenta da chatscha auta e da chatscha bassa:
 
-DG 740.000
+- a) \* per burgais svizzers sco er per persunas estras domiciliadas en Svizra senza domicil en il chantun, che han dentant gì pli baud durant almain 10 onns lur domicil en il chantun Grischun:
+  - 1. \* chatscha auta 1549.– francs
+  - 2. \* chatscha bassa 553.– francs
+- b) \* per auters burgais svizzers sco er per persunas estras domiciliadas en Svizra senza domicil en il chantun:
+  - 1. \* chatscha auta 2978.– francs
+  - 2. \* chatscha bassa 1107.– francs
+- c) per persunas estras cun dimora en il chantun:
+  - 1. \* chatscha auta 6409.– francs
+  - 2. \* chatscha bassa 2385.– francs
+- d) per autras persunas estras:
+  - 1. \* chatscha auta 15 486.– francs
+  - 2. \* chatscha bassa 7447.– francs
 
-* tabellas da las modificaziuns a la fin dal relasch
+###### Art. 2 Taxa da patenta da la chatscha da guetta \*
 
-1
+<sup>1</sup> Per ir a la chatscha da guetta sto la chatschadra u il chatschader pajar ina taxa da patenta da 30 francs, sch'ella u el n'ha betg prendì ina patenta da chatscha auta, ina patenta da chatscha da capricorns u ina patenta da chatscha bassa durant l'onn respectiv. \*
 
-740.060
-Art. 2
-Taxa da patenta da la chatscha da guetta *
-1
-Per ir a la chatscha da guetta sto la chatschadra u il chatschader pajar ina taxa da
-patenta da 30 francs, sch'ella u el n'ha betg prendì ina patenta da chatscha auta, ina
-patenta da chatscha da capricorns u ina patenta da chatscha bassa durant l'onn
-respectiv. *
-Art. 3
-Restituziun da taxas da patenta
-1
-Taxas da patenta ch'èn vegnidas pajadas a norma da la legislaziun chantunala da
-chatscha vegnan restituidas sin dumonda, sch'ina chatschadra u in chatschader è
-impedì d'ir a chatscha pervia da pussanza superiura, e quai avant il cumenzament da
-la chatscha respectiva.
-2
-Davart las dumondas correspundentas decida l'uffizi da chatscha e pestga.
-Art. 3a *
-Consegna da la patenta d'onur
-1
-La patenta d'onur vegn consegnada gratuitamain ina giada ad ina chatschadra u ad
-in chatschader, sche:
-a)
-ella u el ha prendì almain 50 patentas da chatscha auta u 50 patentas da
-chatscha bassa;
-b)
-ella u el n'è vegnì privà ni cundiziunadamain ni nuncundiziunadamain da la
-patenta da chatscha durant ils ultims 10 onns;
-c)
-ella u el n'è betg vegnì chastià pervia d'in delict da chatscha intenziunà durant
-ils ultims 10 onns.
-2
-La patenta d'onur vegn consegnada gratuitamain.
-Art. 4
-Taxas da chanzlia
-1
-Per mintga act uffizial en connex cun la consegna d'ina patenta da chatscha u cun
-l'emissiun d'ina permissiun da chatscha vegn incassada ina taxa da chanzlia da
-20 francs.
-2
-…*
-3
-La taxa per la controlla d'ina arma da chatscha importa 20 francs.
-Art. 5
-Entrada en vigur
-1
-Questa ordinaziun entra en vigur il 1. da zercladur 2007.
+###### Art. 3 Restituziun da taxas da patenta
 
-2
+<sup>1</sup> Taxas da patenta ch'èn vegnidas pajadas a norma da la legislaziun chantunala da chatscha vegnan restituidas sin dumonda, sch'ina chatschadra u in chatschader è impedì d'ir a chatscha pervia da pussanza superiura, e quai avant il cumenzament da la chatscha respectiva.
 
-740.060
+<sup>2</sup> Davart las dumondas correspundentas decida l'uffizi da chatscha e pestga.
+
+###### Art. 3a \* Consegna da la patenta d'onur
+
+<sup>1</sup> La patenta d'onur vegn consegnada gratuitamain ina giada ad ina chatschadra u ad in chatschader, sche:
+
+- a) ella u el ha prendì almain 50 patentas da chatscha auta u 50 patentas da chatscha bassa;
+- b) ella u el n'è vegnì privà ni cundiziunadamain ni nuncundiziunadamain da la patenta da chatscha durant ils ultims 10 onns;
+- c) ella u el n'è betg vegnì chastià pervia d'in delict da chatscha intenziunà durant ils ultims 10 onns.
+
+<sup>2</sup> La patenta d'onur vegn consegnada gratuitamain.
+
+###### Art. 4 Taxas da chanzlia
+
+<sup>1</sup> Per mintga act uffizial en connex cun la consegna d'ina patenta da chatscha u cun l'emissiun d'ina permissiun da chatscha vegn incassada ina taxa da chanzlia da 20 francs.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> La taxa per la controlla d'ina arma da chatscha importa 20 francs.
+
+###### Art. 5 Entrada en vigur
+
+<sup>1</sup> Questa ordinaziun entra en vigur il 1. da zercladur 2007.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-27-03-2007
-03-05-2011
-28-02-2017
-28-02-2017
-28-02-2017
-28-02-2017
-28-02-2017
-28-02-2017
-28-02-2017
-28-02-2017
-28-02-2017
-28-02-2017
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
 
-Entrada en vigur
-01-06-2007
-01-06-2011
-01-06-2017
-01-06-2017
-01-06-2017
-01-06-2017
-01-06-2017
-01-06-2017
-01-06-2017
-01-06-2017
-01-06-2017
-01-06-2017
-01-07-2019
-01-07-2019
-01-07-2019
-01-07-2019
-01-07-2019
-01-07-2019
-01-07-2019
-01-07-2019
-
-Element
-relasch
-Art. 1
-Art. 1 al. 1, a)
-Art. 1 al. 1, a), 1.
-Art. 1 al. 1, b)
-Art. 1 al. 1, b), 1.
-Art. 1 al. 1, c), 1.
-Art. 1 al. 1, d), 1.
-Art. 2
-Art. 2 al. 1
-Art. 3a
-Art. 4 al. 2
-Art. 1 al. 1, a), 1.
-Art. 1 al. 1, a), 2.
-Art. 1 al. 1, b), 1.
-Art. 1 al. 1, b), 2.
-Art. 1 al. 1, c), 1.
-Art. 1 al. 1, c), 2.
-Art. 1 al. 1, d), 1.
-Art. 1 al. 1, d), 2.
-
-Modificaziun
-emprima versiun
-revisiun totala
-midada
-midada
-midada
-midada
-midada
-midada
-midada dal titel
-midada
-integraziun
-aboliziun
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-
-Publicaziun en la CUL
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2019-007
-2019-007
-2019-007
-2019-007
-2019-007
-2019-007
-2019-007
-2019-007
-
-3
-
-740.060
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 27-03-2007 | 01-06-2007 | relasch | emprima versiun | - |
+| 03-05-2011 | 01-06-2011 | Art. 1 | revisiun totala | - |
+| 28-02-2017 | 01-06-2017 | Art. 1 al. 1, a) | midada | 2017-003 |
+| 28-02-2017 | 01-06-2017 | Art. 1 al. 1, a), 1. | midada | 2017-003 |
+| 28-02-2017 | 01-06-2017 | Art. 1 al. 1, b) | midada | 2017-003 |
+| 28-02-2017 | 01-06-2017 | Art. 1 al. 1, b), 1. | midada | 2017-003 |
+| 28-02-2017 | 01-06-2017 | Art. 1 al. 1, c), 1. | midada | 2017-003 |
+| 28-02-2017 | 01-06-2017 | Art. 1 al. 1, d), 1. | midada | 2017-003 |
+| 28-02-2017 | 01-06-2017 | Art. 2 | midada dal titel | 2017-003 |
+| 28-02-2017 | 01-06-2017 | Art. 2 al. 1 | midada | 2017-003 |
+| 28-02-2017 | 01-06-2017 | Art. 3a | integraziun | 2017-003 |
+| 28-02-2017 | 01-06-2017 | Art. 4 al. 2 | aboliziun | 2017-003 |
+| 25-06-2019 | 01-07-2019 | Art. 1 al. 1, a), 1. | midada | 2019-007 |
+| 25-06-2019 | 01-07-2019 | Art. 1 al. 1, a), 2. | midada | 2019-007 |
+| 25-06-2019 | 01-07-2019 | Art. 1 al. 1, b), 1. | midada | 2019-007 |
+| 25-06-2019 | 01-07-2019 | Art. 1 al. 1, b), 2. | midada | 2019-007 |
+| 25-06-2019 | 01-07-2019 | Art. 1 al. 1, c), 1. | midada | 2019-007 |
+| 25-06-2019 | 01-07-2019 | Art. 1 al. 1, c), 2. | midada | 2019-007 |
+| 25-06-2019 | 01-07-2019 | Art. 1 al. 1, d), 1. | midada | 2019-007 |
+| 25-06-2019 | 01-07-2019 | Art. 1 al. 1, d), 2. | midada | 2019-007 |
+| 10-06-2025 | 01-08-2025 | Art. 1 al. 1, a), 1. | midada | 2025-040 |
+| 10-06-2025 | 01-08-2025 | Art. 1 al. 1, a), 2. | midada | 2025-040 |
+| 10-06-2025 | 01-08-2025 | Art. 1 al. 1, b), 1. | midada | 2025-040 |
+| 10-06-2025 | 01-08-2025 | Art. 1 al. 1, b), 2. | midada | 2025-040 |
+| 10-06-2025 | 01-08-2025 | Art. 1 al. 1, c), 1. | midada | 2025-040 |
+| 10-06-2025 | 01-08-2025 | Art. 1 al. 1, c), 2. | midada | 2025-040 |
+| 10-06-2025 | 01-08-2025 | Art. 1 al. 1, d), 1. | midada | 2025-040 |
+| 10-06-2025 | 01-08-2025 | Art. 1 al. 1, d), 2. | midada | 2025-040 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 1
-Art. 1 al. 1, a)
-Art. 1 al. 1, a), 1.
-Art. 1 al. 1, a), 1.
-Art. 1 al. 1, a), 2.
-Art. 1 al. 1, b)
-Art. 1 al. 1, b), 1.
-Art. 1 al. 1, b), 1.
-Art. 1 al. 1, b), 2.
-Art. 1 al. 1, c), 1.
-Art. 1 al. 1, c), 1.
-Art. 1 al. 1, c), 2.
-Art. 1 al. 1, d), 1.
-Art. 1 al. 1, d), 1.
-Art. 1 al. 1, d), 2.
-Art. 2
-Art. 2 al. 1
-Art. 3a
-Art. 4 al. 2
 
-4
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 27-03-2007 | 01-06-2007 | emprima versiun | - |
+| Art. 1 | 03-05-2011 | 01-06-2011 | revisiun totala | - |
+| Art. 1 al. 1, a) | 28-02-2017 | 01-06-2017 | midada | 2017-003 |
+| Art. 1 al. 1, a), 1. | 28-02-2017 | 01-06-2017 | midada | 2017-003 |
+| Art. 1 al. 1, a), 1. | 25-06-2019 | 01-07-2019 | midada | 2019-007 |
+| Art. 1 al. 1, a), 1. | 10-06-2025 | 01-08-2025 | midada | 2025-040 |
+| Art. 1 al. 1, a), 2. | 25-06-2019 | 01-07-2019 | midada | 2019-007 |
+| Art. 1 al. 1, a), 2. | 10-06-2025 | 01-08-2025 | midada | 2025-040 |
+| Art. 1 al. 1, b) | 28-02-2017 | 01-06-2017 | midada | 2017-003 |
+| Art. 1 al. 1, b), 1. | 28-02-2017 | 01-06-2017 | midada | 2017-003 |
+| Art. 1 al. 1, b), 1. | 25-06-2019 | 01-07-2019 | midada | 2019-007 |
+| Art. 1 al. 1, b), 1. | 10-06-2025 | 01-08-2025 | midada | 2025-040 |
+| Art. 1 al. 1, b), 2. | 25-06-2019 | 01-07-2019 | midada | 2019-007 |
+| Art. 1 al. 1, b), 2. | 10-06-2025 | 01-08-2025 | midada | 2025-040 |
+| Art. 1 al. 1, c), 1. | 28-02-2017 | 01-06-2017 | midada | 2017-003 |
+| Art. 1 al. 1, c), 1. | 25-06-2019 | 01-07-2019 | midada | 2019-007 |
+| Art. 1 al. 1, c), 1. | 10-06-2025 | 01-08-2025 | midada | 2025-040 |
+| Art. 1 al. 1, c), 2. | 25-06-2019 | 01-07-2019 | midada | 2019-007 |
+| Art. 1 al. 1, c), 2. | 10-06-2025 | 01-08-2025 | midada | 2025-040 |
+| Art. 1 al. 1, d), 1. | 28-02-2017 | 01-06-2017 | midada | 2017-003 |
+| Art. 1 al. 1, d), 1. | 25-06-2019 | 01-07-2019 | midada | 2019-007 |
+| Art. 1 al. 1, d), 1. | 10-06-2025 | 01-08-2025 | midada | 2025-040 |
+| Art. 1 al. 1, d), 2. | 25-06-2019 | 01-07-2019 | midada | 2019-007 |
+| Art. 1 al. 1, d), 2. | 10-06-2025 | 01-08-2025 | midada | 2025-040 |
+| Art. 2 | 28-02-2017 | 01-06-2017 | midada dal titel | 2017-003 |
+| Art. 2 al. 1 | 28-02-2017 | 01-06-2017 | midada | 2017-003 |
+| Art. 3a | 28-02-2017 | 01-06-2017 | integraziun | 2017-003 |
+| Art. 4 al. 2 | 28-02-2017 | 01-06-2017 | aboliziun | 2017-003 |
 
-Conclus
-27-03-2007
-03-05-2011
-28-02-2017
-28-02-2017
-25-06-2019
-25-06-2019
-28-02-2017
-28-02-2017
-25-06-2019
-25-06-2019
-28-02-2017
-25-06-2019
-25-06-2019
-28-02-2017
-25-06-2019
-25-06-2019
-28-02-2017
-28-02-2017
-28-02-2017
-28-02-2017
-
-Entrada en vigur
-01-06-2007
-01-06-2011
-01-06-2017
-01-06-2017
-01-07-2019
-01-07-2019
-01-06-2017
-01-06-2017
-01-07-2019
-01-07-2019
-01-06-2017
-01-07-2019
-01-07-2019
-01-06-2017
-01-07-2019
-01-07-2019
-01-06-2017
-01-06-2017
-01-06-2017
-01-06-2017
-
-Modificaziun
-emprima versiun
-revisiun totala
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada dal titel
-midada
-integraziun
-aboliziun
-
-Publicaziun en la CUL
-2017-003
-2017-003
-2019-007
-2019-007
-2017-003
-2017-003
-2019-007
-2019-007
-2017-003
-2019-007
-2019-007
-2017-003
-2019-007
-2019-007
-2017-003
-2017-003
-2017-003
-2017-003
+[^1]: DG 740.000
