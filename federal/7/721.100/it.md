@@ -2,34 +2,34 @@
 jurisdiction: "CH"
 sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
-title: "Legge federale del 21 giugno 1991 sulla sistemazione dei corsi d'acqua"
+title: "Legge federale del 21 giugno 1991 sulla sistemazione dei corsi d'acqua (LSCA)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20220101-it-xml-5.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20250801/it/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20250801-it-xml-1.xml"
 format: "akn"
 ---
 
 721.100
 
-Legge federale<br>sulla sistemazione dei corsi d’acqua
+Legge federale <br>sulla sistemazione dei corsi d’acqua
 
-del 21 giugno 1991 (Stato 1° gennaio 2022)
+(LSCA)[^1]
+
+del 21 giugno 1991 (Stato 1° agosto 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 24 e 24<sup>bis</sup> della Costituzione federale[^1];
+visto l’articolo 76 capoverso 3 della Costituzione federale[^2];[^3]
 
-visto il messaggio del Consiglio federale del 25 maggio 1988[^2],
+visto il messaggio del Consiglio federale del 25 maggio 1988[^4],
 
 decreta:
 
-# Sezione 1: Scopo e campo d’applicazione
+# Sezione 1:[^5] Scopo
 
 ###### Art. 1
 
-<sup>1</sup> La presente legge ha lo scopo di proteggere persone e beni materiali importanti dall’azione dannosa delle acque, in particolare delle inondazioni, delle erosioni e delle alluvioni (protezione contro le piene).
-
-<sup>2</sup> Essa si applica a tutte le acque di superficie.
+La presente legge ha lo scopo di proteggere persone e beni materiali importanti dagli effetti dannosi delle acque sulla superficie terrestre, in particolare dalle inondazioni, dalle erosioni e dalle alluvioni (protezione contro le piene).
 
 # Sezione 2: Competenza e provvedimenti
 
@@ -37,29 +37,21 @@ decreta:
 
 La protezione contro le piene spetta ai Cantoni.
 
-###### Art. 3 Provvedimenti
+###### Art. 3[^6] Provvedimenti
 
-<sup>1</sup> I Cantoni garantiscono la protezione contro le piene in primo luogo tramite lavori di manutenzione e misure pianificatorie.
+<sup>1</sup> I Cantoni limitano l’entità e la probabilità di insorgenza di un danno causato da piene (rischio di piena) in primo luogo tramite la manutenzione delle acque secondo l’articolo 4 lettera n della legge del 24 gennaio 1991[^7] sulla protezione delle acque e tramite misure pianificatorie.
 
-<sup>2</sup> Non bastando tali misure, si eseguiranno correzioni, arginature, ripari, bacini di raccolta e di ritenzione, nonché altri lavori atti a prevenire i movimenti del terreno.
+<sup>2</sup> Se tali provvedimenti non sono sufficienti, i Cantoni adottano misure organizzative, tecniche e di ingegneria naturalistica atte a ridurre il rischio di piena.
 
-<sup>3</sup> Ogni intervento dev’essere valutato globalmente e nel suo interagire con misure simili, dipendenti da altri ambiti.
+<sup>3</sup> I provvedimenti sono pianificati in funzione dei rischi e in modo integrale e sono valutati globalmente, nella loro interazione con provvedimenti simili dipendenti da altri ambiti.
 
-###### Art. 4 Esigenze
+###### Art. 4[^8] Esigenze
 
-<sup>1</sup> Le acque, le rive e i ripari contro le piene vanno mantenuti in modo da garantire la protezione ad un livello costante, in particolare riguardo alla capacità di deflusso.
+<sup>1</sup> Le acque, le rive e le opere di protezione contro le piene sono mantenute in modo da garantire la protezione a un livello costante, in particolare riguardo alla capacità di deflusso.
 
-<sup>2</sup>
+<sup>2</sup> Gli interventi sui corsi d’acqua soddisfano le esigenze di cui all’articolo 37 della legge del 24 gennaio 1991[^9] sulla protezione delle acque.
 
-Gli interventi sui corsi d’acqua devono per quanto possibile rispettare o eventualmente ricostituire il tracciato naturale. Le acque e lo spazio riservato alle acque vanno sistemati in modo da:[^3]
-
-- a. offrire un biotopo adeguato a una fauna e una flora variate;
-- b. salvaguardare per quanto possibile l’interazione tra acque di superficie e acque sotterranee;
-- c. favorire la crescita di una vegetazione ripuaria stanziale.
-
-<sup>3</sup> Nelle zone abitate, l’autorità può autorizzare eccezioni al capoverso 2.
-
-<sup>4</sup> Il capoverso 2 si applica per analogia alla creazione di corsi d’acqua artificiali e alla ricostruzione di argini danneggiati.
+<sup>3</sup> In caso di progetti di protezione contro le piene, la nuova sistemazione dei tratti dello spazio riservato alle acque è garantita nel quadro del progetto durante i primi cinque anni.
 
 ###### Art. 5 Acque intercantonali
 
@@ -69,34 +61,82 @@ Gli interventi sui corsi d’acqua devono per quanto possibile rispettare o even
 
 # Sezione 3: Prestazioni finanziarie della Confederazione
 
-###### Art. 6[^4] Indennità per misure di protezione contro le piene
+###### Art. 6[^10] Indennità per l’acquisizione di dati di base e le misure di protezione contro le piene
 
-<sup>1</sup> Nei limiti dei crediti stanziati, la Confederazione promuove le misure atte a proteggere la vita umana e i beni materiali considerevoli dai pericoli delle acque.
+<sup>1</sup> Nei limiti dei crediti stanziati e sulla base di accordi di programma, la Confederazione accorda ai Cantoni indennità globali per l’acquisizione di dati di base e per le misure necessarie per la protezione contro le piene a livello pianificatorio, organizzativo, tecnico o di ingegneria naturalistica.
+
+<sup>2</sup> Per progetti particolarmente onerosi le indennità possono essere accordate singolarmente.
+
+<sup>3</sup>
+
+Essa accorda indennità in particolare per:
+
+- a. l’elaborazione di dati di base quali analisi degli eventi, catasti, valutazioni dei pericoli, panoramiche dei rischi e pianificazioni globali;
+- b. misure pianificatorie quali accertamenti per la limitazione dei rischi e spostamento in luoghi sicuri di costruzioni e impianti minacciati;
+- c. misure organizzative quali dispositivi di allarme, pianificazioni d’intervento e provvedimenti tecnici per gli interventi d’emergenza;
+- d. misure di ingegneria naturalistica e tecniche quali manutenzione, ripristino, sostituzione e realizzazione di opere e impianti di protezione;
+- e. misure per rimediare ai danni nelle aree di ritenzione in caso di evento e per i mancati ricavi a causa delle perdite di stoccaggio in relazione all’abbassamento preventivo dei bacini di accumulazione artificiali.
+
+<sup>4</sup> Le spese sono computabili se effettivamente sostenute e strettamente necessarie per adempiere in modo adeguato il compito.
+
+<sup>5</sup> Il contributo è del 50 per cento per le spese computabili relative all’acquisizione di dati di base e del 35 per cento per le spese relative alle misure.
+
+<sup>6</sup>
+
+Il contributo per le misure può essere incrementato:
+
+- a. fino al 10 per cento per prestazioni supplementari;
+- b. fino al 20 per cento qualora un Cantone debba adottare provvedimenti di protezione straordinari e particolarmente onerosi contro pericoli naturali, segnatamente in seguito a danni causati dal maltempo.
+
+###### Art. 7[^11] Aiuti finanziari per la formazione continua, la ricerca e l’informazione
+
+<sup>1</sup>
+
+Per promuovere procedure di esecuzione uniformi e un’efficace attuazione della gestione integrale dei rischi, la Confederazione può accordare aiuti finanziari per:
+
+- a. la formazione continua di specialisti;
+- b. progetti per lo studio e lo sviluppo di dati di base e misure di protezione contro le piene;
+- c. l’informazione al pubblico.
 
 <sup>2</sup>
 
-Essa accorda indennità segnatamente per:
+Gli aiuti finanziari possono essere accordati a:
 
-- a. l’esecuzione, il ripristino e la sostituzione di opere e installazioni di protezione;
-- b. l’allestimento di catasti e di carte dei pericoli, l’approntamento e l’esercizio di stazioni di misurazione, nonché la creazione di sistemi d’allarme per la sicurezza di centri abitati e vie di comunicazione.
+- a. istituti e associazioni per la formazione continua di specialisti;
+- b. associazioni professionali e di categoria nazionali;
+- c. Cantoni;
+- d. enti di diritto pubblico;
+- e. gestori di impianti.
 
-###### Art. 7[^5]
+<sup>3</sup> Gli aiuti finanziari ammontano al massimo al 45 per cento delle spese computabili e si basano sull’interesse della Confederazione all’adempimento dei compiti e sulle possibilità di finanziamento del destinatario.
 
-###### Art. 8[^6] Forma dei contributi
+<sup>4</sup> Possono essere accordati anche in modo forfettario sulla base di una precedente stima dei costi.
 
-<sup>1</sup> La Confederazione accorda le indennità ai Cantoni sotto forma di contributi globali sulla base di accordi di programma.
+###### Art. 8[^12]
 
-<sup>2</sup> Per progetti particolarmente onerosi, le indennità possono essere accordate singolarmente.
+###### Art. 9[^13] Condizioni per la concessione di contributi
 
-###### Art. 9[^7] Condizioni per la concessione dei contributi
+<sup>1</sup>
 
-<sup>1</sup> I contributi sono accordati solo per provvedimenti che si basano su un’adeguata pianificazione, adempiono le condizioni legali e presentano un buon rapporto costi-utilità.
+Le indennità di cui all’articolo 6 sono accordate se le misure:
 
-<sup>2</sup> Il Consiglio federale disciplina dettagliatamente le condizioni ed emana prescrizioni, segnatamente sull’ammontare dei contributi e sulle spese computabili.
+- a. si basano su una pianificazione integrale;
+- b. adempiono le esigenze legali; e
+- c. presentano un rapporto costi-benefici favorevole.
 
-###### Art. 10[^8] Stanziamento dei mezzi
+<sup>2</sup>
 
-<sup>1</sup> L’Assemblea federale stanzia di volta in volta mediante decreto federale semplice un credito d’impegno[^9] quadriennale per i provvedimenti di promozione ordinari.
+Gli aiuti finanziari di cui all’articolo 7 sono accordati se le attività o i progetti:
+
+- a. sono di interesse nazionale;
+- b. adempiono le esigenze legali; e
+- c. sono svolti in maniera professionale, orientati alla pratica e realizzati a costi contenuti.
+
+<sup>3</sup> Il Consiglio federale disciplina dettagliatamente le condizioni ed emana prescrizioni, segnatamente sull’ammontare dei contributi e sulle spese computabili.
+
+###### Art. 10[^14] Stanziamento dei mezzi
+
+<sup>1</sup> L’Assemblea federale stanzia di volta in volta mediante decreto federale semplice un credito d’impegno[^15] quadriennale per i provvedimenti di promozione ordinari.
 
 <sup>2</sup> I mezzi per contributi a provvedimenti straordinari di protezione contro le piene, necessari a causa di fenomeni naturali, sono stanziati mediante decreti specifici.
 
@@ -112,6 +152,8 @@ Essa accorda indennità segnatamente per:
 
 <sup>3</sup> Esso può vietare provvedimenti che pregiudichino la protezione contro le piene o esigerne lo smantellamento.
 
+<sup>4</sup> L’Ufficio federale dell’ambiente può organizzare corsi di formazione continua per specialisti.[^16]
+
 ###### Art. 12 Cantoni
 
 <sup>1</sup> I Cantoni eseguono la presente legge, per quanto non sia competente la Confederazione.
@@ -119,6 +161,10 @@ Essa accorda indennità segnatamente per:
 <sup>2</sup> Essi emanano le necessarie disposizioni.
 
 <sup>3</sup> Trattandosi di misure, giusta l’articolo 3 capoverso 2, in fase progettuale e purché non si tratti di misure di secondaria importanza, i Cantoni informano il servizio competente della Confederazione e gli danno la possibilità di esprimere un parere.
+
+###### Art. 12a[^17] Informazione e consulenza
+
+La Confederazione e i Cantoni provvedono all’informazione e alla consulenza delle autorità e del pubblico in merito ai dati di base e alle misure di protezione contro le piene.
 
 # Sezione 5: Studi di base
 
@@ -143,11 +189,11 @@ I Cantoni attuano gli altri rilevamenti necessari per l’esecuzione della prese
 
 ###### Art. 15 Ripartizione delle spese
 
-I costi derivanti dai rilevamenti e dalle ricerche effettuate sia nell’interesse nazionale che cantonale o di terzi sono ripartiti in funzione dell’interesse diretto per i singoli enti. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^10] (Dipartimento) decide in caso di disaccordo tra gli interessati.
+I costi derivanti dai rilevamenti e dalle ricerche effettuate sia nell’interesse nazionale che cantonale o di terzi sono ripartiti in funzione dell’interesse diretto per i singoli enti. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^18] (Dipartimento) decide in caso di disaccordo tra gli interessati.
 
 # Sezione 6: Procedura
 
-###### Art. 16[^11] Protezione giuridica
+###### Art. 16[^19] Protezione giuridica
 
 La protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
@@ -155,7 +201,7 @@ La protezione giuridica è retta dalle disposizioni generali sull’amministrazi
 
 <sup>1</sup> Se l’esecuzione della presente legge lo richiede, i Cantoni possono esercitare il diritto d’espropriazione o conferirlo a terzi.
 
-<sup>2</sup> Nelle loro disposizioni esecutive, i Cantoni possono dichiarare applicabile la legge federale del 20 giugno 1930[^12] sull’espropriazione. Essi prevedono che il Governo cantonale decide sulle opposizioni rimaste controverse.[^13]
+<sup>2</sup> Nelle loro disposizioni esecutive, i Cantoni possono dichiarare applicabile la legge federale del 20 giugno 1930[^20] sull’espropriazione. Essi prevedono che il Governo cantonale decide sulle opposizioni rimaste controverse.[^21]
 
 <sup>3</sup> La legislazione federale sull’espropriazione si applica alle opere eseguite da più Cantoni o situate sul territorio di più Cantoni. Il Dipartimento decide sulle espropriazioni.
 
@@ -163,9 +209,9 @@ La protezione giuridica è retta dalle disposizioni generali sull’amministrazi
 
 ###### Art. 18 Abrogazione e modificazione del diritto vigente
 
-...[^14]
+...[^22]
 
-###### Art. 19[^15]
+###### Art. 19[^23]
 
 ###### Art. 20 Referendum ed entrata in vigore
 
@@ -173,21 +219,29 @@ La protezione giuridica è retta dalle disposizioni generali sull’amministrazi
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1993[^16]
+Data dell’entrata in vigore: 1° gennaio 1993[^24]
 
-[^1]: [CS 1 3; RU 1976 715]. A queste disposizione corrisponde ora l’art. 76 della Cost. del 18 apr. 1999 (RS 101).
-[^2]: FF 1988 1149
-[^3]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033, 7069).
-[^4]: Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^5]: Abrogato dal n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), con effetto dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033, 7069
-[^6]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033, 7069
-[^7]: Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^8]: Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^9]: Nuova espr. giusta l’all. n. 4 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
-[^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^11]: Nuovo testo giusta l’all. n. 66 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197, 1069; FF 2001 3764).
-[^12]: RS 711
-[^13]: Nuovo testo giusta l’all. n. 7 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^14]: Le mod. possono essere consultate alla RU 1993 234.
-[^15]: Abrogato dal n. II 29 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^16]: DCF del 13 gen. 1993.
+[^1]: Nuovo testo giusta la cifra I della LF del 15 mar. 2024, in vigore dal 1° ago. 2025 (RU 2025 430; FF 2023 858).
+[^2]: RS 101
+[^3]: Nuovo testo giusta la cifra I della LF del 15 mar. 2024, in vigore dal 1° ago. 2025 (RU 2025 430; FF 2023 858).
+[^4]: FF 1988 1149
+[^5]: Nuovo testo giusta la cifra I della LF del 15 mar. 2024, in vigore dal 1° ago. 2025 (RU 2025 430; FF 2023 858).
+[^6]: Nuovo testo giusta la cifra I della LF del 15 mar. 2024, in vigore dal 1° ago. 2025 (RU 2025 430; FF 2023 858).
+[^7]: RS 814.20
+[^8]: Nuovo testo giusta la cifra I della LF del 15 mar. 2024, in vigore dal 1° ago. 2025 (RU 2025 430; FF 2023 858).
+[^9]: RS 814.20
+[^10]: Nuovo testo giusta la cifra I della LF del 15 mar. 2024, in vigore dal 1° ago. 2025 (RU 2025 430; FF 2023 858).
+[^11]: Nuovo testo giusta la cifra I della LF del 15 mar. 2024, in vigore dal 1° ago. 2025 (RU 2025 430; FF 2023 858).
+[^12]: Abrogato dalla cifra I della LF del 15 mar. 2024, con effetto dal 1° ago. 2025 (RU 2025 430; FF 2023 858).
+[^13]: Nuovo testo giusta la cifra I della LF del 15 mar. 2024, in vigore dal 1° ago. 2025 (RU 2025 430; FF 2023 858).
+[^14]: Nuovo testo giusta la cifra II n. 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^15]: Nuova espr. giusta l’all. n. 4 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^16]: Introdotto dalla cifra I della LF del 15 mar. 2024, in vigore dal 1° ago. 2025 (RU 2025 430; FF 2023 858).
+[^17]: Introdotto dalla cifra I della LF del 15 mar. 2024, in vigore dal 1° ago. 2025 (RU 2025 430; FF 2023 858).
+[^18]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^19]: Nuovo testo giusta l’all. n. 66 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197, 1069; FF 2001 3764).
+[^20]: RS 711
+[^21]: Nuovo testo giusta l’all. n. 7 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^22]: Le mod. possono essere consultate alla RU 1993 234.
+[^23]: Abrogato dalla cifra II n. 29 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^24]: DCF del 13 gen. 1993.
