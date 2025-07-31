@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée (LPMA)"
 short: "LPMA"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2000-554-20230701-fr-xml-4.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2000-554-20250801-fr-xml-2.xml"
 format: "akn"
 ---
 
 810.11
 
-Loi fédérale<br>sur la procréation médicalement assistée*[^1]
+Loi fédérale<br>sur la procréation médicalement assistée[^1]*[^2]
 
 (LPMA)
 
-du 18 décembre 1998 (État le 1<sup>er</sup> juillet 2023)
+du 18 décembre 1998 (État le 1<sup>er</sup> août 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 119, al. 2, et 122, al. 1, de la Constitution[^2],[^3] <br>vu le message du Conseil fédéral du 26 juin 1996[^4],
+vu les art. 119, al. 2, et 122, al. 1, de la Constitution[^3],[^4] <br>vu le message du Conseil fédéral du 26 juin 1996[^5],
 
 arrête:
 
@@ -65,27 +65,27 @@ Dans la présente loi, on entend par:
 
 Elle est réservée aux couples:
 
-- a. à l’égard desquels un rapport de filiation peut être établi (au sens des art. 252 à 263 du code civil, CC[^5]), et
-- b.[^6] qui, en considération de leur âge et de leur situation personnelle, paraissent être à même d’élever l’enfant jusqu’à sa majorité.
+- a. à l’égard desquels un rapport de filiation peut être établi (au sens des art. 252 à 263 du code civil, CC[^6]), et
+- b.[^7] qui, en considération de leur âge et de leur situation personnelle, paraissent être à même d’élever l’enfant jusqu’à sa majorité.
 
 <sup>3</sup> Seul un couple marié peut recourir à un don de sperme.
 
-<sup>4</sup> Il est interdit d’utiliser les gamètes d’une personne après sa mort. Font exception les spermatozoïdes provenant de donneurs de sperme.[^7]
+<sup>4</sup> Il est interdit d’utiliser les gamètes d’une personne après sa mort. Font exception les spermatozoïdes provenant de donneurs de sperme.[^8]
 
-<sup>5</sup> Il est interdit d’utiliser les ovules imprégnés et les embryons *in vitro* après la mort d’un des membres du couple concerné.[^8]
+<sup>5</sup> Il est interdit d’utiliser les ovules imprégnés et les embryons *in vitro* après la mort d’un des membres du couple concerné.[^9]
 
 ###### Art. 4 Pratiques interdites
 
 Le don d’ovules et d’embryons ainsi que la maternité de substitution sont interdits.
 
-###### Art. 5[^9] Conditions d’application de la procréation médicalement assistée
+###### Art. 5[^10] Conditions d’application de la procréation médicalement assistée
 
 La procréation médicalement assistée ne peut être appliquée que si elle satisfait à l’une des exigences suivantes:
 
 - a. elle permet de remédier à la stérilité d’un couple et les autres traitements ont échoué ou sont vains;
 - b. le risque de transmission d’une maladie grave aux descendants ne peut être écarté d’une autre manière.
 
-###### Art. 5a[^10] Analyse du patrimoine génétique de gamètes ou d’embryons in vitro et sélection des gamètes ou des embryons
+###### Art. 5a[^11] Analyse du patrimoine génétique de gamètes ou d’embryons in vitro et sélection des gamètes ou des embryons
 
 <sup>1</sup> L’analyse du patrimoine génétique de gamètes et leur sélection dans le but d’influer sur le sexe ou sur d’autres caractéristiques de l’enfant ne sont autorisées que pour détecter des caractéristiques chromosomiques susceptibles d’entraver la capacité de se développer du futur embryon ou si le risque de transmission d’une prédisposition à une maladie grave ne peut être écarté d’une autre manière. L’art. 22, al. 4, est réservé.
 
@@ -100,7 +100,7 @@ L’analyse du patrimoine génétique d’embryons *in vitro* et leur sélection
 
 <sup>3</sup> L’analyse du patrimoine génétique d’embryons *in vitro* et leur sélection en fonction du sexe ou d’autres caractéristiques sont également autorisées pour détecter des caractéristiques chromosomiques susceptibles d’entraver la capacité de se développer de l’embryon.
 
-###### Art. 5b[^11] Consentement du couple
+###### Art. 5b[^12] Consentement du couple
 
 <sup>1</sup> Une méthode de procréation médicalement assistée ne peut être appliquée que si le couple concerné a donné son consentement écrit après avoir été suffisamment informé et conseillé. Après trois cycles de traitement sans résultat, le couple doit renouveler son consentement; il doit disposer au préalable d’un temps de réflexion suffisant.
 
@@ -112,7 +112,7 @@ L’analyse du patrimoine génétique d’embryons *in vitro* et leur sélection
 
 <sup>1</sup>
 
-Avant l’application d’une méthode de procréation médicalement assistée, le médecin doit suffisamment informer le couple sur:[^12]
+Avant l’application d’une méthode de procréation médicalement assistée, le médecin doit suffisamment informer le couple sur:[^13]
 
 - a. les causes de la stérilité;
 - b. la pratique médicale employée, ses chances de réussite et ses risques;
@@ -126,7 +126,7 @@ Avant l’application d’une méthode de procréation médicalement assistée, 
 
 <sup>4</sup> Une assistance psychologique doit être offerte avant, pendant et après le traitement.
 
-###### Art. 6a[^13] Obligations supplémentaires d’informer et de conseiller
+###### Art. 6a[^14] Obligations supplémentaires d’informer et de conseiller
 
 <sup>1</sup>
 
@@ -137,7 +137,7 @@ Avant l’application d’une méthode de procréation médicalement assistée c
 - c. les projets de vie pouvant être envisagés avec un enfant atteint par cette maladie;
 - d. la valeur probante et le risque d’erreur de l’analyse du patrimoine génétique;
 - e. les risques que la méthode de procréation médicalement assistée peut présenter pour les descendants;
-- f.[^14] les associations de parents d’enfants handicapés, les groupes d’entraide ainsi que les services d’information et de conseil visés à l’art. 24 de la loi fédérale du 15 juin 2018 sur l’analyse génétique humaine (LAGH)[^15].
+- f.[^15] les associations de parents d’enfants handicapés, les groupes d’entraide ainsi que les services d’information et de conseil visés à l’art. 24 de la loi fédérale du 15 juin 2018 sur l’analyse génétique humaine (LAGH)[^16].
 
 <sup>2</sup> Le conseil porte uniquement sur la situation individuelle et familiale du couple concerné et ne prend pas en considération l’intérêt général de la société.
 
@@ -145,20 +145,20 @@ Avant l’application d’une méthode de procréation médicalement assistée c
 
 <sup>4</sup> Le médecin est tenu de consigner les entretiens qu’il a eus avec le couple.
 
-###### Art. 6b[^16] Dispositions applicables de la LAGH
+###### Art. 6b[^17] Dispositions applicables de la LAGH
 
-Les dispositions suivantes de la LAGH[^17] s’appliquent par analogie aux méthodes de procréation médicalement assistée qui comprennent une analyse du patrimoine génétique de gamètes ou d’embryons *in vitro*:
+Les dispositions suivantes de la LAGH[^18] s’appliquent par analogie aux méthodes de procréation médicalement assistée qui comprennent une analyse du patrimoine génétique de gamètes ou d’embryons *in vitro*:
 
 - a. art. 7 et 8 LAGH, en ce qui concerne le droit à l’information et le droit de ne pas être informé sur des données génétiques;
 - b. art. 9 LAGH, en ce qui concerne la limitation des informations excédentaires dans le cadre de la réalisation des analyses;
 - c. art. 10 à 12 LAGH, en ce qui concerne la protection des échantillons et des données génétiques, la durée de leur conservation et leur utilisation à une autre fin;
 - d. art. 39, let. b, 43, al. 3, et 45, LAGH, en ce qui concerne les opérations relatives aux données génétiques dans le cadre de rapports de travail ou de rapports d’assurance et dans les cas de responsabilité civile.
 
-###### Art. 7[^18]
+###### Art. 7[^19]
 
 ## Section 2 Autorisation
 
-###### Art. 8[^19] Principes
+###### Art. 8[^20] Principes
 
 <sup>1</sup>
 
@@ -167,46 +167,46 @@ Doit être en possession d’une autorisation cantonale toute personne qui:
 - a. pratique la procréation médicalement assistée;
 - b. conserve des gamètes, des ovules imprégnés ou des embryons *in vitro* ou pratique la cession de sperme provenant de dons sans mettre elle-même en œuvre les méthodes de procréation médicalement assistée.
 
-<sup>2</sup> Les laboratoires qui effectuent des analyses du patrimoine génétique dans le cadre de la procréation médicalement assistée en vertu de l’art. 5*a* doivent être titulaires de l’autorisation visée à l’art. 28, al. 1, LAGH[^20].[^21]
+<sup>2</sup> Les laboratoires qui effectuent des analyses du patrimoine génétique dans le cadre de la procréation médicalement assistée en vertu de l’art. 5*a* doivent être titulaires de l’autorisation visée à l’art. 28, al. 1, LAGH[^21].[^22]
 
 <sup>3</sup> L’insémination au moyen du sperme du partenaire n’est pas soumise à autorisation.
 
 ###### Art. 9 Application des méthodes de procréation médicalement assistée
 
-<sup>1</sup> L’autorisation visée à l’art. 8, al. 1, let. a, n’est délivrée qu’à des médecins.[^22]
+<sup>1</sup> L’autorisation visée à l’art. 8, al. 1, let. a, n’est délivrée qu’à des médecins.[^23]
 
 <sup>2</sup>
 
-Les médecins doivent à cet effet:[^23]
+Les médecins doivent à cet effet:[^24]
 
 - a. posséder la formation et l’expérience nécessaires pour appliquer les méthodes de procréation médicalement assistée;
 - b. garantir que leur activité sera exercée avec sérieux et conformément à la loi;
 - c. garantir qu’eux-mêmes et leurs collaborateurs conseilleront et accompagneront leurs patients sur les plans de la médecine, de la biologie de la procréation et de la psychologie sociale;
 - d. disposer de l’équipement de laboratoire nécessaire;
-- e.[^24] garantir que les gamètes, les ovules imprégnés et les embryons *in vitro* seront conservés conformément à l’état des connaissances scientifiques et techniques.
+- e.[^25] garantir que les gamètes, les ovules imprégnés et les embryons *in vitro* seront conservés conformément à l’état des connaissances scientifiques et techniques.
 
 <sup>3</sup>
 
 Si le patrimoine génétique de gamètes ou d’embryons *in vitro* est analysé dans le cadre d’une méthode de procréation médicalement assistée, ils doivent en outre:
 
 - a. prouver qu’ils disposent de connaissances suffisantes en génétique médicale, et
-- b. garantir que la procédure et la collaboration avec les laboratoires concernés sont conformes à l’état des connaissances scientifiques et techniques.[^25]
+- b. garantir que la procédure et la collaboration avec les laboratoires concernés sont conformes à l’état des connaissances scientifiques et techniques.[^26]
 
-###### Art. 10 Conservation et cession des gamètes, des ovules imprégnés ou des embryons in vitro[^26]
+###### Art. 10 Conservation et cession des gamètes, des ovules imprégnés ou des embryons in vitro[^27]
 
-<sup>1</sup> L’autorisation visée à l’art. 8, al. 1, let. b, n’est délivrée qu’à des médecins.[^27]
+<sup>1</sup> L’autorisation visée à l’art. 8, al. 1, let. b, n’est délivrée qu’à des médecins.[^28]
 
 <sup>2</sup>
 
-Les médecins doivent garantir:[^28]
+Les médecins doivent garantir:[^29]
 
 - a. que leur activité sera exercée avec sérieux et conformément à la loi;
 - b. qu’eux-mêmes et leurs collaborateurs choisiront avec soin les donneurs de sperme;
-- c.[^29] que les gamètes, les ovules imprégnés et les embryons *in vitro* seront conservés conformément à l’état des connaissances scientifiques et techniques.
+- c.[^30] que les gamètes, les ovules imprégnés et les embryons *in vitro* seront conservés conformément à l’état des connaissances scientifiques et techniques.
 
 ###### Art. 11 Rapport d’activité
 
-<sup>1</sup> Tout titulaire de l’autorisation visée à l’art. 8, al. 1, doit présenter un rapport d’activité annuel à l’autorité cantonale qui la lui a délivrée.[^30]
+<sup>1</sup> Tout titulaire de l’autorisation visée à l’art. 8, al. 1, doit présenter un rapport d’activité annuel à l’autorité cantonale qui la lui a délivrée.[^31]
 
 <sup>2</sup>
 
@@ -216,14 +216,14 @@ Le rapport doit mentionner:
 - b. le type d’indications;
 - c. les utilisations du sperme provenant de dons;
 - d. le nombre de grossesses obtenues et leur issue;
-- e.[^31] la conservation et l’utilisation des gamètes, des ovules imprégnés et des embryons *in vitro*;
+- e.[^32] la conservation et l’utilisation des gamètes, des ovules imprégnés et des embryons *in vitro*;
 - f. le nombre d’embryons en surnombre.
 
-<sup>3</sup> La déclaration ne doit contenir aucune indication susceptible de permettre d’identifier les personnes.[^32]
+<sup>3</sup> La déclaration ne doit contenir aucune indication susceptible de permettre d’identifier les personnes.[^33]
 
-<sup>4</sup> L’autorité cantonale qui délivre l’autorisation transmet les données à l’Office fédéral de la statistique afin qu’elles soient évaluées et publiées.[^33]
+<sup>4</sup> L’autorité cantonale qui délivre l’autorisation transmet les données à l’Office fédéral de la statistique afin qu’elles soient évaluées et publiées.[^34]
 
-###### Art. 12[^34] Surveillance
+###### Art. 12[^35] Surveillance
 
 <sup>1</sup>
 
@@ -238,13 +238,13 @@ L’autorité qui délivre l’autorisation contrôle que:
 
 <sup>4</sup> Le Conseil fédéral peut déléguer des tâches d’exécution, notamment des tâches de contrôle, à des organisations et à des personnes régies par le droit public ou par le droit privé. Il pourvoit à la rémunération des tâches déléguées.
 
-###### Art. 13[^35]
+###### Art. 13[^36]
 
 ###### Art. 14 Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution concernant l’octroi et le retrait de l’autorisation, le rapport d’activité et la surveillance.
 
-## Section 2a[^36] Évaluation
+## Section 2a[^37] Évaluation
 
 ###### Art. 14a
 
@@ -267,7 +267,7 @@ L’évaluation porte notamment sur:
 
 ###### Art. 15 Conservation des gamètes
 
-<sup>1</sup> Les gamètes d’une personne ne peuvent être conservés qu’avec son consentement écrit et pendant cinq ans au plus. Si la personne concernée en fait la demande, la durée de conservation est prolongée de cinq ans au plus.[^37]
+<sup>1</sup> Les gamètes d’une personne ne peuvent être conservés qu’avec son consentement écrit et pendant cinq ans au plus. Si la personne concernée en fait la demande, la durée de conservation est prolongée de cinq ans au plus.[^38]
 
 <sup>2</sup> Un délai plus long peut être convenu avec les personnes qui donnent leurs gamètes à conserver pour assurer leur propre descendance avant un traitement médical ou l’exercice d’une activité qui peut les rendre stériles ou endommager leur patrimoine héréditaire.
 
@@ -275,30 +275,30 @@ L’évaluation porte notamment sur:
 
 <sup>4</sup> En cas de révocation du consentement ou d’expiration du délai de conservation, les gamètes doivent être immédiatement détruits.
 
-###### Art. 16 Conservation des ovules imprégnés et des embryons in vitro[^38]
+###### Art. 16 Conservation des ovules imprégnés et des embryons in vitro[^39]
 
 <sup>1</sup>
 
-Les ovules imprégnés et les embryons *in vitro* ne peuvent être conservés qu’aux conditions suivantes:[^39]
+Les ovules imprégnés et les embryons *in vitro* ne peuvent être conservés qu’aux conditions suivantes:[^40]
 
 - a. le couple concerné a donné son consentement par écrit;
 - b. le seul but poursuivi est la procréation.
 
-<sup>2</sup> La durée de conservation est limitée à cinq ans. Si le couple concerné en fait la demande, la durée de conservation est prolongée de cinq ans au plus.[^40]
+<sup>2</sup> La durée de conservation est limitée à cinq ans. Si le couple concerné en fait la demande, la durée de conservation est prolongée de cinq ans au plus.[^41]
 
 <sup>3</sup> Chacun des membres du couple peut révoquer par écrit son consentement en tout temps.
 
-<sup>4</sup> En cas de révocation du consentement ou d’expiration du délai de conservation, les ovules imprégnés et les embryons *in vitro* doivent être immédiatement détruits. Les dispositions de la loi du 19 décembre 2003 relative à la recherche sur les cellules souches[^41] sont réservées.[^42]
+<sup>4</sup> En cas de révocation du consentement ou d’expiration du délai de conservation, les ovules imprégnés et les embryons *in vitro* doivent être immédiatement détruits. Les dispositions de la loi du 19 décembre 2003 relative à la recherche sur les cellules souches[^42] et de la loi du 8 octobre 2004 sur la transplantation[^43] sont réservées.[^44] [^45]
 
-<sup>5</sup> …[^43]
+<sup>5</sup> …[^46]
 
 ###### Art. 17 Développement des embryons
 
-<sup>1</sup> Durant un cycle de traitement, ne peut être développé hors du corps de la femme jusqu’au stade d’embryon que le nombre d’ovules humains nécessaire à la procréation médicalement assistée ou à l’analyse du patrimoine génétique des embryons; ce nombre ne peut toutefois être supérieur à douze.[^44]
+<sup>1</sup> Durant un cycle de traitement, ne peut être développé hors du corps de la femme jusqu’au stade d’embryon que le nombre d’ovules humains nécessaire à la procréation médicalement assistée ou à l’analyse du patrimoine génétique des embryons; ce nombre ne peut toutefois être supérieur à douze.[^47]
 
 <sup>2</sup> L’embryon ne peut être développé hors du corps de la femme que jusqu’au stade indispensable à la réussite de la nidation dans l’utérus.
 
-<sup>3</sup> …[^45]
+<sup>3</sup> …[^48]
 
 ## Section 4 Don de sperme
 
@@ -330,13 +330,13 @@ Le don de sperme ne peut donner lieu à rémunération.
 
 <sup>2</sup> Le sperme d’un même donneur ne peut être utilisé que pour la procréation de huit enfants au plus.
 
-<sup>3</sup> Aucun lien de parenté au sens de l’art. 95 CC[^46] ne doit exister entre les personnes dont proviennent les gamètes.
+<sup>3</sup> Aucun lien de parenté au sens de l’art. 95 CC[^49] ne doit exister entre les personnes dont proviennent les gamètes.
 
 <sup>4</sup> Seuls le groupe sanguin et la ressemblance physique du donneur avec l’homme à l’égard duquel un lien de filiation sera établi sont déterminants lors de la sélection des spermatozoïdes.
 
 ###### Art. 23 Lien de filiation
 
-<sup>1</sup> Si l’enfant a été conçu au moyen d’un don de sperme conformément aux dispositions de la présente loi, ni l’enfant, ni l’épouse ou l’époux de la mère ne peut contester le lien de filiation à l’égard de l’épouse ou de l’époux de la mère.[^47]
+<sup>1</sup> Si l’enfant a été conçu au moyen d’un don de sperme conformément aux dispositions de la présente loi, ni l’enfant, ni l’épouse ou l’époux de la mère ne peut contester le lien de filiation à l’égard de l’épouse ou de l’époux de la mère.[^50]
 
 <sup>2</sup> Lorsqu’un enfant a été conçu au moyen d’un don de sperme, l’action en paternité contre le donneur (art. 261 ss CC) est exclue; elle est toutefois admise si le donneur a sciemment fait don de son sperme à une personne qui n’est pas titulaire d’une autorisation de pratiquer la procréation médicalement assistée ou de conserver le sperme provenant de dons et d’en pratiquer la cession.
 
@@ -355,7 +355,7 @@ Les données à consigner relativement aux donneurs sont en particulier les suiv
 
 <sup>3</sup>
 
-En ce qui concerne la femme bénéficiaire du don de sperme et son époux ou son épouse, les données à consigner sont les suivantes:[^48]
+En ce qui concerne la femme bénéficiaire du don de sperme et son époux ou son épouse, les données à consigner sont les suivantes:[^51]
 
 - a. nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou nationalité;
 - b. date de l’utilisation du sperme.
@@ -382,7 +382,7 @@ L’office conserve les données pendant 80 ans.
 
 <sup>4</sup> Le Conseil fédéral peut confier le traitement des demandes à une commission fédérale.
 
-<sup>5</sup> …[^49]
+<sup>5</sup> …[^52]
 
 # Chapitre 3 Commission nationale d’éthique
 
@@ -405,7 +405,7 @@ Elle doit en particulier:
 
 # Chapitre 4 Dispositions pénales
 
-###### Art. 29[^50] Production abusive d’embryons
+###### Art. 29[^53] Production abusive d’embryons
 
 <sup>1</sup> Quiconque, à la suite d’une imprégnation, produit un embryon dans un autre but que celui d’induire ou de permettre d’induire une grossesse est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -413,29 +413,29 @@ Elle doit en particulier:
 
 ###### Art. 30 Développement d’un embryon hors du corps de la femme
 
-<sup>1</sup> Quiconque développe un embryon hors du corps de la femme au-delà du stade correspondant à celui de la nidation physiologique est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^51]
+<sup>1</sup> Quiconque développe un embryon hors du corps de la femme au-delà du stade correspondant à celui de la nidation physiologique est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^54]
 
-<sup>2</sup> Est puni de la même peine quiconque transfère un embryon humain à un animal.[^52]
+<sup>2</sup> Est puni de la même peine quiconque transfère un embryon humain à un animal.[^55]
 
 ###### Art. 31 Maternité de substitution
 
-<sup>1</sup> Quiconque applique une méthode de procréation médicalement assistée à une mère de substitution est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^53]
+<sup>1</sup> Quiconque applique une méthode de procréation médicalement assistée à une mère de substitution est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^56]
 
-<sup>2</sup> Est puni de la même peine quiconque sert d’intermédiaire à une maternité de substitution.[^54]
+<sup>2</sup> Est puni de la même peine quiconque sert d’intermédiaire à une maternité de substitution.[^57]
 
-###### Art. 32[^55] Utilisation abusive du patrimoine germinal
+###### Art. 32[^58] Utilisation abusive du patrimoine germinal
 
 <sup>1</sup> Quiconque procède à une imprégnation ou à un développement jusqu’au stade d’embryon en utilisant du matériel germinal provenant d’un embryon ou d’un fœtus est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 <sup>2</sup> Quiconque aliène ou acquiert à titre onéreux du matériel germinal humain et des produits résultant d’embryons ou de fœtus est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>3</sup> Si l’auteur agit par métier, la peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire.[^56]
+<sup>3</sup> Si l’auteur agit par métier, la peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire.[^59]
 
-###### Art. 33[^57] Analyse du patrimoine génétique et sélection de gamètes ou d’embryons in vitro
+###### Art. 33[^60] Analyse du patrimoine génétique et sélection de gamètes ou d’embryons in vitro
 
 Quiconque procède, lors de l’application d’une méthode de procréation médicalement assistée, à l’analyse du patrimoine génétique de gamètes ou d’embryons *in vitro* et à leur sélection en fonction du sexe ou d’autres caractéristiques dans un but autre que celui de remédier à la stérilité ou d’écarter le risque de transmission de la prédisposition à une maladie grave aux descendants, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-###### Art. 34[^58] Défaut de consentement ou d’autorisation
+###### Art. 34[^61] Défaut de consentement ou d’autorisation
 
 <sup>1</sup> Quiconque applique une méthode de procréation médicalement assistée sans avoir obtenu le consentement de la personne dont proviennent les gamètes ou du couple concerné est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -443,28 +443,28 @@ Quiconque procède, lors de l’application d’une méthode de procréation mé
 
 ###### Art. 35 Intervention dans le patrimoine germinal
 
-<sup>1</sup> Quiconque modifie le patrimoine héréditaire des cellules germinatives ou des cellules embryonnaires humaines est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^59]
+<sup>1</sup> Quiconque modifie le patrimoine héréditaire des cellules germinatives ou des cellules embryonnaires humaines est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^62]
 
-<sup>2</sup> Est puni de la même peine quiconque utilise, pour une imprégnation, des gamètes ayant subi une modification artificielle de leur patrimoine héréditaire ou utilise, pour le développer jusqu’au stade d’embryon, un ovule imprégné ayant subi une telle modification.[^60]
+<sup>2</sup> Est puni de la même peine quiconque utilise, pour une imprégnation, des gamètes ayant subi une modification artificielle de leur patrimoine héréditaire ou utilise, pour le développer jusqu’au stade d’embryon, un ovule imprégné ayant subi une telle modification.[^63]
 
 <sup>3</sup> L’al. 1 n’est pas applicable lorsque la modification du patrimoine héréditaire est un effet inévitable de la chimiothérapie, de la radiothérapie ou de tout autre traitement médical auquel la personne concernée s’est soumise.
 
 ###### Art. 36 Clonage, formation de chimères et d’hybrides
 
-<sup>1</sup> Quiconque crée un clone, une chimère ou un hybride est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^61]
+<sup>1</sup> Quiconque crée un clone, une chimère ou un hybride est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^64]
 
-<sup>2</sup> Est puni de la même peine quiconque transfère un embryon de chimère ou d’hybride à une femme ou à un animal.[^62]
+<sup>2</sup> Est puni de la même peine quiconque transfère un embryon de chimère ou d’hybride à une femme ou à un animal.[^65]
 
 ###### Art. 37 Contraventions
 
-Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:[^63]
+Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:[^66]
 
 - a. applique une méthode de procréation médicalement assistée, en violation de l’art. 3, al. 2, let. a, et al. 3;
-- b.[^64] utilise les gamètes d’une personne après sa mort, à l’exception de spermatozoïdes provenant d’un donneur de sperme décédé;
-- b<sup>bis</sup>.[^65] utilise les ovules imprégnés ou les embryons *in vitro* provenant d’un couple dont un des membres est décédé;
+- b.[^67] utilise les gamètes d’une personne après sa mort, à l’exception de spermatozoïdes provenant d’un donneur de sperme décédé;
+- b<sup>bis</sup>.[^68] utilise les ovules imprégnés ou les embryons *in vitro* provenant d’un couple dont un des membres est décédé;
 - c. utilise des ovules provenant de dons, développe un embryon conçu à la fois au moyen d’un ovule et de spermatozoïdes provenant d’un don ou transfère à une femme un embryon provenant d’un don;
 - d. applique une méthode de procréation médicalement assistée sans indication prévue par la loi;
-- e.[^66] …
+- e.[^69] …
 - f. conserve du matériel germinal en violation des art. 15, 16 et 42;
 - g. développe des embryons en violation de l’art. 17, al. 1;
 - h. donne son sperme à plusieurs personnes autorisées à le conserver conformément à l’art. 8, al. 1;
@@ -481,7 +481,7 @@ La poursuite et le jugement des infractions à la présente loi sont du ressort 
 
 ###### Art. 39
 
-…[^67]
+…[^70]
 
 ## Section 2 Dispositions transitoires
 
@@ -501,13 +501,13 @@ La poursuite et le jugement des infractions à la présente loi sont du ressort 
 
 <sup>1</sup> Toute personne qui, lors de l’entrée en vigueur de la présente loi, conserve des embryons doit le signaler à l’autorité qui délivre l’autorisation dans un délai de trois mois. L’art. 11 est applicable.
 
-<sup>2</sup> …[^68]
+<sup>2</sup> …[^71]
 
 ###### Art. 43 Lien de filiation
 
 L’art. 23 s’applique également aux enfants conçus avant l’entrée en vigueur de la présente loi au moyen d’une méthode de procréation médicalement assistée utilisant le sperme d’un donneur.
 
-###### Art. 43a[^69] Disposition transitoire relative à la modification du 12 décembre 2014
+###### Art. 43a[^72] Disposition transitoire relative à la modification du 12 décembre 2014
 
 Le rapport d’évaluation et les propositions visées à l’art. 14*a*, al. 4, sont présentés au Conseil fédéral pour la première fois dans les cinq ans qui suivent l’entrée en vigueur de la modification du 12 décembre 2014.
 
@@ -519,30 +519,30 @@ Le rapport d’évaluation et les propositions visées à l’art. 14*a*, al. 4,
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2001[^70]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2001[^73]
 
-[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. Note de pied de page introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^2]: RS 101
-[^3]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^4]: FF 1996 III 197
-[^5]: RS 210
-[^6]: La mod. selon l’annexe ch. 20 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013, ne concerne que le texte allemand (RO 2011 725; FF 2006 6635).
-[^7]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^8]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^9]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^10]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: Note de pied de page introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^3]: RS 101
+[^4]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^5]: FF 1996 III 197
+[^6]: RS 210
+[^7]: La mod. selon l’annexe ch. 20 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013, ne concerne que le texte allemand (RO 2011 725; FF 2006 6635).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^9]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^11]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^12]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^13]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^14]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 537; FF 2017 5253).
-[^15]: RS 810.12
-[^16]: Introduit par le ch. I de la LF du 12 déc. 2014 (RO 2017 3641; FF 2013 5253). Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 537; FF 2017 5253).
-[^17]: RS 810.12
-[^18]: Abrogé par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^19]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^20]: RS 810.12
-[^21]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 537; FF 2017 5253).
-[^22]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^12]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^13]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^14]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^15]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 537; FF 2017 5253).
+[^16]: RS 810.12
+[^17]: Introduit par le ch. I de la LF du 12 déc. 2014 (RO 2017 3641; FF 2013 5253). Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 537; FF 2017 5253).
+[^18]: RS 810.12
+[^19]: Abrogé par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^20]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^21]: RS 810.12
+[^22]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 juin 2018 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 537; FF 2017 5253).
 [^23]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^24]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^25]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
@@ -555,39 +555,42 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2001[^70]
 [^32]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^33]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^34]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^35]: Abrogé par l’annexe ch. 87 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^36]: Introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^37]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^35]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^36]: Abrogé par l’annexe ch. 87 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^37]: Introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^38]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^39]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^40]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^41]: RS 810.31
-[^42]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^43]: Abrogé par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^44]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^45]: Abrogé par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^46]: RS 210
-[^47]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
-[^48]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
-[^49]: Abrogé par l’annexe ch. 87 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^50]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^51]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^52]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^41]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^42]: RS 810.31
+[^43]: RS 810.21
+[^44]: Nouvelle teneur de la phrase selon l’annexe ch. 2 de la LF du 29 sept. 2023, en vigueur depuis le 1er août 2025 (RO 2025 421; FF 2023 721).
+[^45]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253)
+[^46]: Abrogé par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^47]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^48]: Abrogé par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^49]: RS 210
+[^50]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^51]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^52]: Abrogé par l’annexe ch. 87 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^53]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^54]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^55]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^56]: Nouvelle teneur selon le ch. I 26 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^56]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^57]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^58]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^59]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^59]: Nouvelle teneur selon le ch. I 26 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^60]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^61]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^62]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^63]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^64]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^65]: Introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^66]: Abrogée par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^67]: La mod. peut être consultée au RO 2000 3055.
-[^68]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur jusqu’au 31 déc. 2008 (RO 2003 3681; FF 2003 1065).
-[^69]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^70]: ACF du 4 déc. 2000 (RO 2000 3067)
+[^65]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^66]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^67]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^68]: Introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^69]: Abrogée par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^70]: La mod. peut être consultée au RO 2000 3055.
+[^71]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur jusqu’au 31 déc. 2008 (RO 2003 3681; FF 2003 1065).
+[^72]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^73]: ACF du 4 déc. 2000 (RO 2000 3067)

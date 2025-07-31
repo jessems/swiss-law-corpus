@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Legge federale del 18 dicembre 1998 concernente la procreazione con assistenza medica (Legge sulla medicina della procreazione, LPAM)"
 short: "LPAM"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2000-554-20230701-it-xml-4.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2000-554-20250801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente la procreazione con assistenza medica
 
 (Legge sulla medicina della procreazione, LPAM)
 
-del 18 dicembre 1998 (Stato 1° luglio 2023)
+del 18 dicembre 1998 (Stato 1° agosto 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -288,17 +288,17 @@ Gli oociti impregnati e gli embrioni *in vitro* si possono conservare solo se:[^
 
 <sup>3</sup> Ogni membro della coppia può, in qualsiasi momento, revocare per scritto il proprio consenso.[^41]
 
-<sup>4</sup> In caso di revoca del consenso o di scadenza del termine di conservazione gli oociti impregnati e gli embrioni *in vitro* vanno distrutti immediatamente. Sono fatte salve le disposizioni della legge del 19 dicembre 2003[^42] sulle cellule staminali.[^43]
+<sup>4</sup> In caso di revoca del consenso o di scadenza del termine di conservazione gli oociti impregnati e gli embrioni *in vitro* vanno distrutti immediatamente.[^42] Sono fatte salve le disposizioni della legge del 19 dicembre 2003[^43] sulle cellule staminali e della legge dell’8 ottobre 2004[^44] sui trapianti.[^45]
 
-<sup>5</sup> …[^44]
+<sup>5</sup> ...[^46]
 
 ###### Art. 17 Sviluppo degli embrioni
 
-<sup>1</sup> Durante un ciclo di trattamento, all’esterno del corpo materno può essere sviluppato al massimo il numero di oociti umani necessario ai fini della procreazione con assistenza medica o dell’esame del patrimonio genetico degli embrioni; non possono in ogni caso essere sviluppati più di 12 oociti.[^45]
+<sup>1</sup> Durante un ciclo di trattamento, all’esterno del corpo materno può essere sviluppato al massimo il numero di oociti umani necessario ai fini della procreazione con assistenza medica o dell’esame del patrimonio genetico degli embrioni; non possono in ogni caso essere sviluppati più di 12 oociti.[^47]
 
 <sup>2</sup> L’embrione deve svilupparsi all’esterno del corpo materno soltanto quanto indispensabile per potersi annidare nell’utero.
 
-<sup>3</sup> …[^46]
+<sup>3</sup> ...[^48]
 
 ## Sezione 4: Dono di sperma
 
@@ -330,13 +330,13 @@ Il dono di spermatozoi è di per sé gratuito.
 
 <sup>2</sup> Gli spermatozoi di un donatore si possono usare per la procreazione di otto figli al massimo.
 
-<sup>3</sup> Tra le persone che donano cellule germinali in vista dell’applicazione di un metodo di procreazione non possono sussistere impedimenti al matrimonio secondo l’articolo 95 del CC[^47].
+<sup>3</sup> Tra le persone che donano cellule germinali in vista dell’applicazione di un metodo di procreazione non possono sussistere impedimenti al matrimonio secondo l’articolo 95 del CC[^49].
 
 <sup>4</sup> Nella scelta degli spermatozoi donati si possono prendere in considerazione soltanto il gruppo sanguigno e la compatibilità delle caratteristiche fisiche dell’uomo con il quale va instaurato un rapporto di filiazione.
 
 ###### Art. 23 Rapporto di filiazione
 
-<sup>1</sup> Se il figlio è stato concepito mediante dono di spermatozoi secondo la presente legge, il rapporto di filiazione rispetto alla moglie o al marito della madre non può essere impugnato né dal figlio, né dalla moglie o dal marito della madre.[^48]
+<sup>1</sup> Se il figlio è stato concepito mediante dono di spermatozoi secondo la presente legge, il rapporto di filiazione rispetto alla moglie o al marito della madre non può essere impugnato né dal figlio, né dalla moglie o dal marito della madre.[^50]
 
 <sup>2</sup> L’azione di paternità (art. 261 segg. CC) contro il donatore è esclusa qualora il figlio sia stato concepito mediante dono di spermatozoi; l’azione è tuttavia ammissibile se il dono degli spermatozoi è effettuato scientemente presso una persona che non è titolare dell’autorizzazione per i metodi di procreazione o per la conservazione e la mediazione di spermatozoi donati.
 
@@ -355,7 +355,7 @@ In merito al donatore vanno registrati in particolare i dati seguenti:
 
 <sup>3</sup>
 
-In merito alla donna che riceve gli spermatozoi donati, nonché in merito al marito o alla moglie vanno registrati i dati seguenti:[^49]
+In merito alla donna che riceve gli spermatozoi donati, nonché in merito al marito o alla moglie vanno registrati i dati seguenti:[^51]
 
 - a. cognome e nome, data e luogo di nascita, luogo di domicilio, luogo d’origine o nazionalità;
 - b. data dell’uso degli spermatozoi.
@@ -382,7 +382,7 @@ L’Ufficio conserva i dati per la durata di 80 anni.
 
 <sup>4</sup> Il Consiglio federale può affidare il disbrigo delle domande d’informazione a una commissione federale specializzata.
 
-<sup>5</sup> …[^50]
+<sup>5</sup> …[^52]
 
 # Capitolo 3: Commissione nazionale di etica
 
@@ -405,7 +405,7 @@ Spettano alla Commissione segnatamente i compiti seguenti:
 
 # Capitolo 4: Disposizioni penali
 
-###### Art. 29[^51] Produzione abusiva di embrioni
+###### Art. 29[^53] Produzione abusiva di embrioni
 
 <sup>1</sup> Chiunque produce un embrione mediante impregnazione, nell’intento di usarlo o di permetterne l’uso per uno scopo diverso da quello di causare una gravidanza, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
@@ -413,29 +413,29 @@ Spettano alla Commissione segnatamente i compiti seguenti:
 
 ###### Art. 30 Sviluppo di embrioni all’esterno del corpo materno
 
-<sup>1</sup> Chiunque lascia sviluppare un embrione all’esterno del corpo materno per un periodo che eccede il tempo nel quale è ancora possibile l’annidamento nell’utero è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^52]
+<sup>1</sup> Chiunque lascia sviluppare un embrione all’esterno del corpo materno per un periodo che eccede il tempo nel quale è ancora possibile l’annidamento nell’utero è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^54]
 
 <sup>2</sup> È parimenti punibile chi trasferisce un embrione umano su un animale.
 
 ###### Art. 31 Maternità sostitutiva
 
-<sup>1</sup> Chiunque applica un metodo di procreazione a una madre sostitutiva è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^53]
+<sup>1</sup> Chiunque applica un metodo di procreazione a una madre sostitutiva è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^55]
 
 <sup>2</sup> È parimenti punibile chi fa da mediatore per maternità sostitutive.
 
-###### Art. 32[^54] Abuso di patrimonio germinale
+###### Art. 32[^56] Abuso di patrimonio germinale
 
 <sup>1</sup> Chiunque provoca un’impregnazione o un susseguente sviluppo fino allo stadio di embrione, usando patrimonio germinale ricavato da un embrione o feto, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
 <sup>2</sup> Chiunque aliena per compenso o acquista patrimonio germinale umano o prodotti di embrioni o feti è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-<sup>3</sup> Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a cinque anni o una pena pecuniaria.[^55]
+<sup>3</sup> Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a cinque anni o una pena pecuniaria.[^57]
 
-###### Art. 33[^56] Esame del patrimonio genetico e selezione di gameti o di embrioni in vitro
+###### Art. 33[^58] Esame del patrimonio genetico e selezione di gameti o di embrioni in vitro
 
 Chiunque, nell’ambito di un metodo di procreazione, esamina il patrimonio genetico di gameti o di embrioni *in vitro* e li seleziona in base al sesso o ad altre caratteristiche senza che si intenda, con tale procedura, rimediare alla sterilità o evitare di trasmettere ai discendenti la predisposizione a una malattia grave, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-###### Art. 34[^57] Applicazione senza consenso o autorizzazione
+###### Art. 34[^59] Applicazione senza consenso o autorizzazione
 
 <sup>1</sup> Chiunque applica un metodo di procreazione senza il consenso della persona dalla quale provengono i gameti, o della coppia interessata, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
@@ -443,7 +443,7 @@ Chiunque, nell’ambito di un metodo di procreazione, esamina il patrimonio gene
 
 ###### Art. 35 Interventi sulla via germinale
 
-<sup>1</sup> Chiunque interviene sul patrimonio genetico di una cellula della via germinale o di una cellula embrionale, modificandone l’informazione genetica, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^58]
+<sup>1</sup> Chiunque interviene sul patrimonio genetico di una cellula della via germinale o di una cellula embrionale, modificandone l’informazione genetica, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^60]
 
 <sup>2</sup> È parimenti punibile chi usa per un’impregnazione una cellula germinale il cui patrimonio genetico è stato artificialmente modificato, o un oocita impregnato, modificato nel medesimo modo, per l’ulteriore sviluppo fino a divenire un embrione.
 
@@ -451,27 +451,27 @@ Chiunque, nell’ambito di un metodo di procreazione, esamina il patrimonio gene
 
 ###### Art. 36 Clonazione, creazione di chimere e di ibridi
 
-<sup>1</sup> Chiunque produce un clone, una chimera o un ibrido è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^59]
+<sup>1</sup> Chiunque produce un clone, una chimera o un ibrido è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^61]
 
 <sup>2</sup> È parimenti punibile chi trasferisce una chimera o un ibrido in una donna o in un animale.
 
 ###### Art. 37 Contravvenzioni
 
-Chiunque intenzionalmente,
+Chiunque intenzionalmente:
 
 - a. in violazione dell’articolo 3 capoversi 2 lettera a e 3, applica a una donna un metodo di procreazione;
-- b.[^60] usa gameti provenienti da una persona defunta, salvo che si tratti di spermatozoi di un donatore defunto;
-- b<sup>bis</sup>.[^61] usa oociti impregnati o embrioni *in vitro* provenienti da una coppia di cui un membro è deceduto;
+- b.[^62] usa gameti provenienti da una persona defunta, salvo che si tratti di spermatozoi di un donatore defunto;
+- b<sup>bis</sup>.[^63] usa oociti impregnati o embrioni *in vitro* provenienti da una coppia di cui un membro è deceduto;
 - c. usa oociti donati, sviluppa un embrione mediante oociti e spermatozoi donati o trasferisce a una donna un embrione donato;
 - d. applica metodi di procreazione senza indicazione consentita;
-- e. [^62] …
+- e. [^64] …
 - f. in violazione degli articoli 15, 16 e 42, conserva patrimonio germinale;
 - g. in violazione dell’articolo 17 capoverso 1, sviluppa embrioni;
 - h. in qualità di donatore, mette spermatozoi a disposizione di diversi titolari di un’autorizzazione secondo l’articolo 8 capoverso 1;
 - i. in violazione dell’articolo 22 capoversi 1-3, usa spermatozoi donati;
 - j. non registra in modo corretto o sufficiente i dati prescritti dall’articolo 24,
 
-è punito con la multa sino a 100 000 franchi.[^63]
+è punito con la multa sino a 100 000 franchi.[^65]
 
 ###### Art. 38 Autorità competente
 
@@ -483,7 +483,7 @@ Il perseguimento e il giudizio dei reati secondo la presente legge spettano ai C
 
 ###### Art. 39
 
-… [^64]
+…[^66]
 
 ## Sezione 2: Disposizioni transitorie
 
@@ -503,13 +503,13 @@ Il perseguimento e il giudizio dei reati secondo la presente legge spettano ai C
 
 <sup>1</sup> Chiunque, all’entrata in vigore della presente legge, conserva embrioni deve comunicarlo entro tre mesi all’autorità preposta all’autorizzazione. È applicabile l’articolo 11.
 
-<sup>2</sup> …[^65]
+<sup>2</sup> ...[^67]
 
 ###### Art. 43 Rapporto di filiazione
 
 L’articolo 23 si applica anche ai figli concepiti, nell’ambito di un metodo di procreazione, con spermatozoi donati prima dell’entrata in vigore della presente legge.
 
-###### Art. 43a[^66] Disposizione transitoria della modifica del 12 dicembre 2014
+###### Art. 43a[^68] Disposizione transitoria della modifica del 12 dicembre 2014
 
 Il rapporto di valutazione e le proposte di cui all’articolo 14*a* capoverso 4 sono sottoposti al Consiglio federale per la prima volta al più tardi cinque anni dopo l’entrata in vigore della modifica del 12 dicembre 2014.
 
@@ -521,72 +521,74 @@ Il rapporto di valutazione e le proposte di cui all’articolo 14*a* capoverso 4
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2001[^67]
+Data dell’entrata in vigore: 1° gennaio 2001[^69]
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^2]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^3]: FF 1996 III 189
 [^4]: RS 210
 [^5]: La mod. giusta l’all. n. 20 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013, concerne soltanto il testo tedesco (RU 2011 725; FF 2006 6391).
-[^6]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^7]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^8]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^9]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^10]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^11]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^12]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^13]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
+[^6]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^7]: Introdotto dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^8]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^9]: Introdotto dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^10]: Introdotto dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^11]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^12]: Introdotto dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^13]: Nuovo testo giusta l’all. cifra II n. 2 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
 [^14]: RS 810.12
-[^15]: Introdotto dal n. I della LF del 12 dic. 2014 (RU 2017 3641; FF 2013 5041). Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
+[^15]: Introdotto dalla cifra I della LF del 12 dic. 2014 (RU 2017 3641; FF 2013 5041). Nuovo testo giusta l’all. cifra II n. 2 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
 [^16]: RS 810.12
-[^17]: Abrogato dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^18]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^17]: Abrogato dalla cifra I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^18]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^19]: RS 810.12
-[^20]: Nuovo testo giusta l’all. n. II 2 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
-[^21]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^22]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^23]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^24]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^25]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^26]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^27]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^28]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^29]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^30]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^31]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^32]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^33]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^20]: Nuovo testo giusta l’all. cifra II n. 2 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
+[^21]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^22]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^23]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^24]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^25]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^26]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^27]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^28]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^29]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^30]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^31]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^32]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^33]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^34]: Abrogato dall’all. n. 87 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^35]: Introdotta dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^36]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^37]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^38]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^39]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^40]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^35]: Introdotta dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^36]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^37]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^38]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^39]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^40]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^41]: Nuovo testo giusta l’all. n. 3 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^42]: RS 810.31
-[^43]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^44]: Abrogato dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^45]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^46]: Abrogato dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^47]: RS 210
-[^48]: Nuovo testo giusta l’all. n. 3 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^49]: Nuovo testo giusta l’all. n. 3 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^50]: Abrogato dall’all. n. 87 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^51]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^52]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^53]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^54]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^55]: Nuovo testo giusta il n. I 26 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^56]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^57]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^58]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^59]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^60]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^61]: Introdotta dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^62]: Abrogata dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^63]: Nuovo testo della comminatoria giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^64]: La mod. può essere consultata alla RU 2000 3055.
-[^65]: Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore fino al 31 dic. 2008 (RU 2003 3681; FF 2003 1045).
-[^66]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^67]: DCF del 4 dic. 2000.
+[^42]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^43]: RS 810.31
+[^44]: RS 810.21
+[^45]: Nuovo testo del secondo per. giusta l’all. n. 2 della LF del 29 set. 2023, in vigore dal 1° ago. 2025 (RU 2025 421; FF 2023 721).
+[^46]: Abrogato dalla cifra I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^47]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^48]: Abrogato dalla cifra I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^49]: RS 210
+[^50]: Nuovo testo giusta l’all. n. 3 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^51]: Nuovo testo giusta l’all. n. 3 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^52]: Abrogato dall’all. n. 87 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^53]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^54]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^55]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^56]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^57]: Nuovo testo giusta la cifra I n. 26 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^58]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^59]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^60]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^61]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^62]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^63]: Introdotta dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^64]: Abrogata dalla cifra I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^65]: Nuovo testo della comminatoria giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^66]: La mod. può essere consultata alla RU 2000 3055.
+[^67]: Nuovo testo giusta la cifra I della LF del 3 ott. 2003, in vigore fino al 31 dic. 2008 (RU 2003 3681; FF 2003 1045).
+[^68]: Introdotto dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^69]: DCF del 4 dic. 2000.
