@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Verfassung des Kantons Solothurn, vom 8. Juni 1986"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20250101-de-xml.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20250801-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Solothurn
 
-vom 8. Juni 1986 (Stand am 1. Januar 2025)[^1]
+vom 8. Juni 1986 (Stand am 1. August 2025)[^1]
 
 Das Volk des Kantons Solothurn,
 
@@ -614,11 +614,11 @@ Der Kantonsrat:
 
 Der Kantonsrat wählt:
 
-- a. den Staatsschreiber und seinen Stellvertreter;
+- a. ... [^41]
 - b. die Mitglieder und Ersatzrichter der Gerichte, soweit ihre Wahl nicht durch Verfassung oder Gesetz dem Volk übertragen ist;
-- c.[^41] den Oberstaatsanwalt und dessen Stellvertreter;
-- d.[^42] die Staatsanwälte;
-- e.[^43] den leitenden und die weiteren Jugendanwälte;
+- c.[^42] den Oberstaatsanwalt und dessen Stellvertreter;
+- d.[^43] die Staatsanwälte;
+- e.[^44] den leitenden und die weiteren Jugendanwälte;
 - f. den Chef der Finanzkontrolle.
 
 <sup>2</sup> Das Gesetz kann dem Kantonsrat weitere Wahlen übertragen. Es bestimmt, welche Stellen vor der Wahl auszuschreiben sind.
@@ -631,11 +631,11 @@ Der Kantonsrat:
 
 - a. übt die Oberaufsicht aus über alle Behörden und Organe, die kantonale Aufgaben wahrnehmen;
 - b. kann den Departementen ständige beratende Fachkommissionen beigeben;
-- c.[^44] …
+- c.[^45] …
 - d. übt das Recht der Amnestie und, soweit es durch Gesetz nicht dem Regierungsrat übertragen ist, der Begnadigung aus;
 - e. befindet über Beschwerden und Petitionen im Rahmen seiner Zuständigkeit;
 - f. entscheidet über Kompetenzkonflikte, soweit nicht ein Gericht zuständig ist;
-- g. übt die den Kantonen in der Bundesverfassung[^45] eingeräumten Mitwirkungsrechte aus (Art. 86, 89, 89<sup>bis</sup> und 93 BV);
+- g. übt die den Kantonen in der Bundesverfassung[^46] eingeräumten Mitwirkungsrechte aus (Art. 86, 89, 89<sup>bis</sup> und 93 BV);
 - h. kann zu den Vernehmlassungen, die der Regierungsrat an Bundesbehörden richtet, Stellung nehmen.
 
 <sup>2</sup> Weitere Zuständigkeiten können dem Kantonsrat durch Gesetz eingeräumt werden.
@@ -656,7 +656,7 @@ Der Kantonsrat:
 
 <sup>1</sup> Der Regierungsrat bestimmt, unter Vorbehalt der Volksrechte und der Rechte des Kantonsrates, die wichtigen Ziele und Mittel des staatlichen Handelns. Er plant und koordiniert die staatlichen Tätigkeiten.
 
-<sup>2</sup> Er erstellt zu Beginn jeder Amtsperiode einen Legislaturplan und einen integrierten Aufgaben- und Finanzplan.[^46] Am Ende der Amtsperiode berichtet er dem Kantonsrat über die Ausführung.
+<sup>2</sup> Er erstellt zu Beginn jeder Amtsperiode einen Legislaturplan und einen integrierten Aufgaben- und Finanzplan.[^47] Am Ende der Amtsperiode berichtet er dem Kantonsrat über die Ausführung.
 
 ###### Art. 79 Rechtsetzung
 
@@ -664,13 +664,13 @@ Der Kantonsrat:
 
 <sup>2</sup> Der Regierungsrat erlässt Verordnungen auf der Grundlage und im Rahmen der Gesetze, Staatsverträge und Konkordate.
 
-<sup>3</sup> 17 Kantonsräte können innert 60 Tagen gegen eine vom Regierungsrat beschlossene Verordnung oder Verordnungsänderung Einspruch einlegen. Wird der Einspruch durch die Mehrheit der anwesenden Kantonsräte bestätigt, so ist die Vorlage an den Regierungsrat zurückzuweisen. Das Kantonsratsgesetz regelt das nähere Verfahren.[^47]
+<sup>3</sup> 17 Kantonsräte können innert 60 Tagen gegen eine vom Regierungsrat beschlossene Verordnung oder Verordnungsänderung Einspruch einlegen. Wird der Einspruch durch die Mehrheit der anwesenden Kantonsräte bestätigt, so ist die Vorlage an den Regierungsrat zurückzuweisen. Das Kantonsratsgesetz regelt das nähere Verfahren.[^48]
 
 <sup>4</sup> Der Regierungsrat kann überdies Verordnungen erlassen, um eingetretenen oder unmittelbar drohenden Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen zu begegnen. Solche Verordnungen sind sofort durch den Kantonsrat genehmigen zu lassen. Sie fallen spätestens ein Jahr nach Inkrafttreten dahin.
 
 ###### Art. 80 Finanzbefugnisse
 
-<sup>1</sup> Der Regierungsrat kann neue einmalige Ausgaben bis zum Betrag von 250 000 Franken und jährlich wiederkehrende Ausgaben bis zum Betrag von 50 000 Franken beschliessen.[^48]
+<sup>1</sup> Der Regierungsrat kann neue einmalige Ausgaben bis zum Betrag von 250 000 Franken und jährlich wiederkehrende Ausgaben bis zum Betrag von 50 000 Franken beschliessen.[^49]
 
 <sup>2</sup> Er kann Anleihen aufnehmen und erneuern.
 
@@ -678,7 +678,7 @@ Der Kantonsrat:
 
 ###### Art. 81 Leitung der Verwaltung
 
-<sup>1</sup> Der Regierungsrat bestimmt im Rahmen von Verfassung und Gesetz die zweckmässige Organisation der Verwaltung. Er sorgt für einen rechtmässigen und wirkungsorientierten Dienst an der Öffentlichkeit.[^49]
+<sup>1</sup> Der Regierungsrat bestimmt im Rahmen von Verfassung und Gesetz die zweckmässige Organisation der Verwaltung. Er sorgt für einen rechtmässigen und wirkungsorientierten Dienst an der Öffentlichkeit.[^50]
 
 <sup>2</sup> Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden. Artikel 88 Absatz 3 gilt sinngemäss.
 
@@ -693,13 +693,13 @@ Der Regierungsrat:
 - c. schliesst Verwaltungsvereinbarungen und im Rahmen seiner Zuständigkeit Staatsverträge und Konkordate ab;
 - d. nimmt Stellung zu Vorlagen der Bundesbehörden;
 - e. nimmt Wahlen vor, soweit diese nicht anderen Organen übertragen sind;
-- f.[^50] verleiht das Kantonsbürgerrecht.
+- f.[^51] verleiht das Kantonsbürgerrecht.
 
 <sup>2</sup> Weitere Zuständigkeiten können dem Regierungsrat durch Gesetz eingeräumt werden.
 
 ###### Art. 83 Staatskanzlei
 
-Die Staatskanzlei ist die allgemeine Stabsstelle des Regierungsrates und des Kantonsrates.
+Die Staatskanzlei ist die Stabsstelle des Regierungsrates und gewährleistet die Verbindung zum Kantonsrat. Sie wird vom Staatsschreiber geleitet.[^52]
 
 ###### Art. 84 Kantonale Verwaltung
 
@@ -726,7 +726,7 @@ Nach Massgabe des Gesetzes kann der Kanton:
 Das Gesetz regelt:
 
 - a. die Grundlage der Organisation des Regierungsrates und der Departemente;
-- b.[^51] die Grundzüge des Dienstrechts;
+- b.[^53] die Grundzüge des Dienstrechts;
 - c. das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
 ## IV. Die Gerichte
@@ -754,9 +754,9 @@ Die Zivilgerichtsbarkeit wird ausgeübt durch:
 - a. die Friedensrichter;
 - b. die Amtsgerichtspräsidenten;
 - c. die Amtsgerichte;
-- d.[^52] …
+- d.[^54] …
 - e. das Obergericht;
-- f.[^53] weitere Gerichte und Schlichtungsbehörden nach Massgabe des Gesetzes.
+- f.[^55] weitere Gerichte und Schlichtungsbehörden nach Massgabe des Gesetzes.
 
 <sup>2</sup> Die Beurteilung von Streitfällen durch Schiedsgerichte ist im Rahmen der Gesetzgebung zulässig.
 
@@ -766,18 +766,18 @@ Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
 Die Strafgerichtsbarkeit wird ausgeübt durch:
 
-- [tab] a. und b. [^54] …
+- a. und b. [^56] …
 - c. die Jugendgerichtspräsidenten;
-- d.[^55] das Jugendgericht;
+- d.[^57] das Jugendgericht;
 - e. die Amtsgerichtspräsidenten;
 - f. die Amtsgerichte;
 - g. das Obergericht;
-- h.[^56] den Haftrichter;
-- i.[^57] …
+- h.[^58] den Haftrichter;
+- i.[^59] …
 
-<sup>2</sup> Strafverfolgungsbehörden sind die Staatsanwaltschaft, die Jugendanwaltschaft, die Polizei und die Friedensrichter.[^58]
+<sup>2</sup> Strafverfolgungsbehörden sind die Staatsanwaltschaft, die Jugendanwaltschaft, die Polizei und die Friedensrichter.[^60]
 
-<sup>3</sup> Das Gesetz regelt die Strafbefehlskompetenz des Oberstaatsanwalts, der Staatsanwälte, der Jugendanwälte, der Untersuchungsbeamten, der Friedensrichter sowie die Befugnis von Verwaltungsbehörden, Strafen zu verfügen.[^59]
+<sup>3</sup> Das Gesetz regelt die Strafbefehlskompetenz des Oberstaatsanwalts, der Staatsanwälte, der Jugendanwälte, der Untersuchungsbeamten, der Friedensrichter sowie die Befugnis von Verwaltungsbehörden, Strafen zu verfügen.[^61]
 
 ###### Art. 91 Verwaltungsgerichtsbarkeit
 
@@ -787,10 +787,10 @@ Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 - b. das Versicherungsgericht;
 - c. das Steuergericht;
 - d. die Schätzungskommission;
-- e.[^60] …
+- e.[^62] …
 - f. weitere Spezialgerichte nach Massgabe des Gesetzes.
 
-###### Art. 91<sup>bis</sup>[^61] Gerichtsverwaltung
+###### Art. 91<sup>bis</sup>[^63] Gerichtsverwaltung
 
 <sup>1</sup> Die Gerichtsverwaltung ist Sache der Gerichte.
 
@@ -854,7 +854,7 @@ Kanton und Gemeinden können:
 
 <sup>3</sup> Die Versicherung der Gebäude gegen Feuer und Elementarschäden ist obligatorisch und Sache der Solothurnischen Gebäudeversicherung. Der Kanton kann weitere Sachversicherungen durch Gesetz obligatorisch erklären.
 
-<sup>4</sup> Die Solothurnische Gebäudeversicherung kann im Gesetz zum Erlass von rechtsetzenden Reglementen ermächtigt werden, sofern die Regelung technischen Charakter hat oder rasch wechselnden Verhältnissen unterworfen ist. Sie legt im Rahmen des Gesetzes die von ihr zu erhebenden Prämien und Beiträge fest. Artikel 79 Absatz 3 gilt sinngemäss.[^62]
+<sup>4</sup> Die Solothurnische Gebäudeversicherung kann im Gesetz zum Erlass von rechtsetzenden Reglementen ermächtigt werden, sofern die Regelung technischen Charakter hat oder rasch wechselnden Verhältnissen unterworfen ist. Sie legt im Rahmen des Gesetzes die von ihr zu erhebenden Prämien und Beiträge fest. Artikel 79 Absatz 3 gilt sinngemäss.[^64]
 
 ## III. Gesundheit
 
@@ -896,11 +896,11 @@ Der Kanton kann ein Gesetz über Medien erlassen, das der Förderung der kulture
 
 ###### Art. 105 Öffentliche Schulen
 
-<sup>1</sup> Die Einwohnergemeinden errichten und führen die Volksschulen; der Kindergarten ist Teil der Volksschule.[^63] Der Kanton beteiligt sich an den Kosten.[^64]
+<sup>1</sup> Die Einwohnergemeinden errichten und führen die Volksschulen; der Kindergarten ist Teil der Volksschule.[^65] Der Kanton beteiligt sich an den Kosten.[^66]
 
-<sup>2</sup> Der Kanton errichtet und führt die sonderpädagogischen Institutionen. Er kann weitere kantonale Angebote auf der Volksschulstufe führen. Das Gesetz regelt die Einzelheiten.[^65]
+<sup>2</sup> Der Kanton errichtet und führt die sonderpädagogischen Institutionen. Er kann weitere kantonale Angebote auf der Volksschulstufe führen. Das Gesetz regelt die Einzelheiten.[^67]
 
-<sup>2bis</sup> Der Kanton errichtet und führt die übrigen öffentlichen Schulen. Das Gesetz regelt deren Aufgaben und Organisation.[^66]
+<sup>2bis</sup> Der Kanton errichtet und führt die übrigen öffentlichen Schulen. Das Gesetz regelt deren Aufgaben und Organisation.[^68]
 
 <sup>3</sup> Alle öffentlichen Schulen stehen unter der Aufsicht des Kantons.
 
@@ -934,7 +934,7 @@ Der Kanton beseitigt oder mindert wirtschaftliche, standortbedingte und andere E
 
 Der Kanton gewährt Ausbildungsbeiträge.
 
-###### Art. 111[^67]
+###### Art. 111[^69]
 
 ###### Art. 112 Staatsbürgerliche Bildung
 
@@ -964,7 +964,7 @@ Kanton und Gemeinden schützen und erhalten die Lebensräume der einheimischen T
 
 Kanton und Gemeinden sichern die Trink- und Brauchwasserversorgung zur Deckung des regionalen Wasserbedarfs.
 
-###### Art. 117[^68] Energieversorgung
+###### Art. 117[^70] Energieversorgung
 
 <sup>1</sup> Kanton und Gemeinden können Massnahmen treffen zu einer der Volkswirtschaft förderlichen, umweltgerechten, sicheren und wirtschaftlich betriebenen Versorgung mit Energie.
 
@@ -1000,7 +1000,7 @@ Der Kanton ordnet zum Schutz des Menschen und der Umwelt das Bauwesen.
 
 <sup>4</sup> Der Kanton richtet seine eigenen volkswirtschaftlich bedeutsamen Tätigkeiten auf die Ziele der kantonalen Wirtschafts- und Sozialpolitik aus.
 
-<sup>5</sup> Der Kanton trifft Massnahmen, um die Regelungsdichte und die administrative Belastung für Unternehmen, insbesondere für die kleinen und mittleren Unternehmen (KMU), so gering wie möglich zu halten.[^69]
+<sup>5</sup> Der Kanton trifft Massnahmen, um die Regelungsdichte und die administrative Belastung für Unternehmen, insbesondere für die kleinen und mittleren Unternehmen (KMU), so gering wie möglich zu halten.[^71]
 
 ###### Art. 122 Landwirtschaft
 
@@ -1030,7 +1030,7 @@ Dem Kanton steht die Hoheit über die öffentlichen Sachen zu. Er regelt insbeso
 
 <sup>2</sup> Die Regalien geben dem Kanton das ausschliessliche Recht zur wirtschaftlichen Betätigung und Nutzung. Er kann diese Rechte selber ausüben oder auf Dritte übertragen.
 
-###### Art. 127[^70]
+###### Art. 127[^72]
 
 ###### Art. 128 Wirtschaftspolizeiliche Vorschriften
 
@@ -1083,7 +1083,7 @@ Der Kanton kann folgende Steuern erheben:
 - i. Schiffssteuer;
 - k. Schenkungssteuer;
 - l. Hundesteuer;
-- m.[^71] Steuern von Gastwirtschafts-, Take-away/Imbiss-Betrieben, Beherbergungs- und Alkoholhandelsbetrieben sowie Betrieben der Sexarbeit.
+- m.[^73] Steuern von Gastwirtschafts-, Take-away/Imbiss-Betrieben, Beherbergungs- und Alkoholhandelsbetrieben sowie Betrieben der Sexarbeit.
 
 <sup>2</sup> Zweckgebundene Steuern dürfen nur so lange erhoben werden, als sie benötigt werden.
 
@@ -1091,9 +1091,9 @@ Der Kanton kann folgende Steuern erheben:
 
 ###### Art. 133 Grundsätze der Steuererhebung
 
-<sup>1</sup> Alle Steuerpflichtigen sollen im Verhältnis ihrer Mittel an die Ausgaben des Kantons beitragen. Ausserordentliche und nicht periodische Einkünfte können getrennt vom übrigen Einkommen besteuert werden.[^72] Der Leistungswille des einzelnen und die wirtschaftliche Leistungsfähigkeit müssen erhalten bleiben.
+<sup>1</sup> Alle Steuerpflichtigen sollen im Verhältnis ihrer Mittel an die Ausgaben des Kantons beitragen. Ausserordentliche und nicht periodische Einkünfte können getrennt vom übrigen Einkommen besteuert werden.[^74] Der Leistungswille des einzelnen und die wirtschaftliche Leistungsfähigkeit müssen erhalten bleiben.
 
-<sup>2</sup> Die Steuern der natürlichen Personen sind so zu bemessen, dass durch die Eheschliessung keine wesentliche Mehrbelastung entsteht; vorbehalten sind Steuererleichterungen nach Artikel 134.[^73]
+<sup>2</sup> Die Steuern der natürlichen Personen sind so zu bemessen, dass durch die Eheschliessung keine wesentliche Mehrbelastung entsteht; vorbehalten sind Steuererleichterungen nach Artikel 134.[^75]
 
 <sup>3</sup> Bei der Besteuerung von Einkommen und Vermögen sind die Grundsätze einer angemessenen Progression anzuwenden. Diese Grundsätze können auch auf andere Steuern angewendet werden. Die kalte Progression ist periodisch auszugleichen.
 
@@ -1160,7 +1160,7 @@ Diese Verfassung tritt am 1. Januar 1988 in Kraft.
 
 ###### Art. 141 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verfassung des Kantons Solothurn vom 23. Oktober 1887[^74] ist aufgehoben. Davon ausgenommen sind die Artikel 24, 26, 27 und 28, die längstens bis zur Gesamterneuerung des Kantonsrates im Jahre 1993 in Kraft bleiben.
+<sup>1</sup> Die Verfassung des Kantons Solothurn vom 23. Oktober 1887[^76] ist aufgehoben. Davon ausgenommen sind die Artikel 24, 26, 27 und 28, die längstens bis zur Gesamterneuerung des Kantonsrates im Jahre 1993 in Kraft bleiben.
 
 <sup>2</sup> Bestimmungen im bisherigen Recht, die der vorliegenden Verfassung widersprechen, sind aufgehoben.
 
@@ -1203,7 +1203,7 @@ Bis zur Anpassung des Gesetzes über die Gerichtsorganisation dürfen dem gleich
 - a. Personen, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt oder verschwägert sind;
 - b. Ehegatten sowie Ehegatten von Geschwistern.
 
-###### Art. 149[^75] Privatisierung der Kantonalbank
+###### Art. 149[^77] Privatisierung der Kantonalbank
 
 <sup>1</sup> Die Solothurner Kantonalbank wird in eine privatrechtliche Aktiengesellschaft überführt, an der sich der Kanton höchstens als Minderheitsaktionär beteiligen darf. Der Regierungsrat trifft abschliessend alle dazu notwendigen Entscheide.
 
@@ -1796,6 +1796,8 @@ Schulen
 
 **Staatskanzlei** 83
 
+**Staatsschreiber** 83
+
 **Staatsvermögen**, Nutzung 129
 
 **Staatsverträge** 72
@@ -2010,38 +2012,40 @@ Zweckverbände
 [^38]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
 [^39]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
 [^40]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
-[^41]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
+[^41]: Aufgehoben in der Volksabstimmung vom 22. Sept. 2024, mit Wirkung seit 1. Aug. 2025. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 3, 1707).
 [^42]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
 [^43]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
-[^44]: Aufgehoben in der Volksabstimmung vom 6. Juni 1993, mit Wirkung seit 18. Juni 1993. Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 1; 1993 IV 465).
-[^45]: [BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999 (SR 101).
-[^46]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
-[^47]: Angenommen in der Volksabstimmung vom 29. Juni 2003, in Kraft seit 3. März 2004. Gewährleistungsbeschluss vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 3, 2003 8087).
-[^48]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 5. Dez. 2008. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 1 195).
-[^49]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
-[^50]: Angenommen in der Volksabstimmung vom 6. Juni 1993, in Kraft seit 18. Juni 1993. Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 1; 1993 IV 465).
-[^51]: Angenommen in der Volksabstimmung vom 4. März 2001, in Kraft seit 1. Aug. 2001. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 4 4879).
-[^52]: Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
-[^53]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
+[^44]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
+[^45]: Aufgehoben in der Volksabstimmung vom 6. Juni 1993, mit Wirkung seit 18. Juni 1993. Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 1; 1993 IV 465).
+[^46]: [BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999 (SR 101).
+[^47]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
+[^48]: Angenommen in der Volksabstimmung vom 29. Juni 2003, in Kraft seit 3. März 2004. Gewährleistungsbeschluss vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 3, 2003 8087).
+[^49]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 5. Dez. 2008. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 1 195).
+[^50]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
+[^51]: Angenommen in der Volksabstimmung vom 6. Juni 1993, in Kraft seit 18. Juni 1993. Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 1; 1993 IV 465).
+[^52]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Aug. 2025. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 3, 1707).
+[^53]: Angenommen in der Volksabstimmung vom 4. März 2001, in Kraft seit 1. Aug. 2001. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 4 4879).
 [^54]: Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
-[^55]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
-[^56]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
-[^57]: Aufgehoben in der Volksabstimmung vom 16. Mai 2004, mit Wirkung seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
-[^58]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
-[^59]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
-[^60]: Aufgehoben in der Volksabstimmung vom 28. Nov 2004, mit Wirkung seit 1. Aug. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 2 2891).
-[^61]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 2 2891).
-[^62]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 3, 1707).
-[^63]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 3; 2022 2963).
-[^64]: Angenommen in der Volksabstimmung vom 14. April 2013, in Kraft seit 1. Jan. 2014. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 4 3723).
+[^55]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
+[^56]: Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
+[^57]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
+[^58]: Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
+[^59]: Aufgehoben in der Volksabstimmung vom 16. Mai 2004, mit Wirkung seit 1. Aug. 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
+[^60]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
+[^61]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
+[^62]: Aufgehoben in der Volksabstimmung vom 28. Nov 2004, mit Wirkung seit 1. Aug. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 2 2891).
+[^63]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Aug. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 2 2891).
+[^64]: Angenommen in der Volksabstimmung vom 22. Sept. 2024, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 3, 1707).
 [^65]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 3; 2022 2963).
-[^66]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 3; 2022 2963).
-[^67]: Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Aug. 2012. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
-[^68]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 3, 2014 9091).
-[^69]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 1 195).
-[^70]: Aufgehoben in der Volksabstimmung vom 4. Dez. 1994, mit Wirkung seit 16. Dez. 1994. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 5, 1995 III 1413).
-[^71]: Noch nicht in Kraft. Angenommen in der Volksabstimmung vom 8. März 2015. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 4, 2015 7615).
-[^72]: Fassung des zweiten Satzes angenommen in der Volksabstimmung vom 12. Juni 1994, in Kraft seit 12. Mai 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 2 I 969).
-[^73]: Angenommen in der Volksabstimmung vom 25. Sept. 1988, in Kraft seit 21. Juni 1989. Gewährleistungsbeschluss vom 21. Juni 1989 (BBl 1989 II 954 Art. 1 Ziff. 4 I 565).
-[^74]: Amtliche Sammlung der Gesetze und Verordnungen des Kantons Solothurn [GS 60 47]
-[^75]: Angenommen in der Volksabstimmung vom 4. Dez. 1994, in Kraft seit 14. März 1996. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 5, 1995 III 1413).
+[^66]: Angenommen in der Volksabstimmung vom 14. April 2013, in Kraft seit 1. Jan. 2014. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 4 3723).
+[^67]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 3; 2022 2963).
+[^68]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 3; 2022 2963).
+[^69]: Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Aug. 2012. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
+[^70]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 3, 2014 9091).
+[^71]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 1 195).
+[^72]: Aufgehoben in der Volksabstimmung vom 4. Dez. 1994, mit Wirkung seit 16. Dez. 1994. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 5, 1995 III 1413).
+[^73]: Noch nicht in Kraft. Angenommen in der Volksabstimmung vom 8. März 2015. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 4, 2015 7615).
+[^74]: Fassung des zweiten Satzes angenommen in der Volksabstimmung vom 12. Juni 1994, in Kraft seit 12. Mai 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 2 I 969).
+[^75]: Angenommen in der Volksabstimmung vom 25. Sept. 1988, in Kraft seit 21. Juni 1989. Gewährleistungsbeschluss vom 21. Juni 1989 (BBl 1989 II 954 Art. 1 Ziff. 4 I 565).
+[^76]: Amtliche Sammlung der Gesetze und Verordnungen des Kantons Solothurn [GS 60 47]
+[^77]: Angenommen in der Volksabstimmung vom 4. Dez. 1994, in Kraft seit 14. März 1996. Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 5, 1995 III 1413).
