@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "33.11"
 title: "Verordnung über kantons- und bundesrechtliche Ordnungsbussen"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249115/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254771/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33786"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 33.11
 Ordonnance sur les amendes d'ordre de droit cantonal et de
 droit fédéral (OCAO)
-du 23.11.2021 (version entrée en vigueur le 01.01.2025)
+du 23.11.2021 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 6 octobre 2021 sur les amendes d'ordre de droit cantonal et de
@@ -413,7 +413,8 @@ Fr. 50.–
 FR 210
 
 Recherche non autorisée (art. 29
-LCha / art. 49 al. 1 et 3 OCha)
+LCha / art. 49 al. 1 et 3 et art. 70 al.
+3 let. c OCha)
 
 Fr. 200.–
 
@@ -432,8 +433,7 @@ Fr. 150.–
 FR 213
 
 Information de recherche négative
-(art. 29 LCha / art. 70 al. 3 let. c
-OCha)
+(art. 29 LCha / art. 70 al. 5 OCha)
 
 Fr. 150.–
 
@@ -1175,10 +1175,9 @@ Elément touché
 01.10.2024
 
 Art. A1-5 al. 1
-Art. A1-5 al. 1, Tableau, "Infractions
-(art. 15 al. 2, 23, 24,
-27 al. 2, 34 et 35
-LPêche, art. 7 al. 1
+Art. A1-5 al. 1, Tableau, "FR 301" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
 let. a à e, 10, 11, 12
 al. 1 à 5, 13 à 15, 16
 al. 3, 17, 20 al. 1 let.
@@ -1189,9 +1188,10 @@ b et c, 29, 31 à 34, 36,
 OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
-Art. A1-5 al. 1, Tableau, "FR 301" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
+Art. A1-5 al. 1, Tableau, "Infractions
+(art. 15 al. 2, 23, 24,
+27 al. 2, 34 et 35
+LPêche, art. 7 al. 1
 let. a à e, 10, 11, 12
 al. 1 à 5, 13 à 15, 16
 al. 3, 17, 20 al. 1 let.
@@ -1236,7 +1236,7 @@ Art. A1-5 al. 1, Tableau, "FR 304" /
 Type de
 modification
 modifié
-renommé
+modifié
 
 Entrée en
 vigueur
@@ -1245,7 +1245,7 @@ vigueur
 
 Source (ROF depuis 2002)
 
-modifié
+renommé
 
 01.01.2025
 
@@ -1892,10 +1892,9 @@ Elément touché
 
 29.10.2024
 
-Art. A1-5 al. 1, Tableau, "Infractions
-(art. 15 al. 2, 23, 24,
-27 al. 2, 34 et 35
-LPêche, art. 7 al. 1
+Art. A1-5 al. 1, Tableau, "FR 301" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
 let. a à e, 10, 11, 12
 al. 1 à 5, 13 à 15, 16
 al. 3, 17, 20 al. 1 let.
@@ -1906,10 +1905,11 @@ b et c, 29, 31 à 34, 36,
 OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
-Art. A1-5 al. 1, Tamodifié
-bleau, "FR 301" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
+Art. A1-5 al. 1, Tarenommé
+bleau, "Infractions
+(art. 15 al. 2, 23, 24,
+27 al. 2, 34 et 35
+LPêche, art. 7 al. 1
 let. a à e, 10, 11, 12
 al. 1 à 5, 13 à 15, 16
 al. 3, 17, 20 al. 1 let.
@@ -1941,7 +1941,7 @@ OAff)"
 
 Type de
 modification
-renommé
+modifié
 
 20
 
@@ -2594,11 +2594,9 @@ b et c, 29, 31 à 34, 36,
 OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
-Art. A1-5 al. 1, Tamodifié
-bleau, "FR 321" /
+Art. A1-5 al. 1, Tableau, "FR 321" /
 "Montant forfaitaire"
-Art. A1-5 al. 1, Tamodifié
-bleau, "FR 322" / "Infractions (art. 15 al. 2,
+Art. A1-5 al. 1, Tableau, "FR 322" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
 let. a à e, 10, 11, 12
@@ -2611,13 +2609,25 @@ b et c, 29, 31 à 34, 36,
 OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
-Art. A1-5 al. 1, Taintroduit
-bleau, "FR 323"
+Art. A1-5 al. 1, Tableau, "FR 323"
+Art. A1-4 al. 1, Tableau, "FR 210" / "Infractions (art. 10 al. 1,
+24, 27, 29, 30 LCha
+et 26, 31, 35, 38 à 40,
+42, 43, 48, 49, 70 à
+74 OCha)"
+Art. A1-4 al. 1, Tableau, "FR 213" / "Infractions (art. 10 al. 1,
+24, 27, 29, 30 LCha
+et 26, 31, 35, 38 à 40,
+42, 43, 48, 49, 70 à
+74 OCha)"
 
 29.10.2024
 29.10.2024
 
 29.10.2024
+04.07.2025
+
+04.07.2025
 
 Type de
 modification
@@ -2629,72 +2639,56 @@ vigueur
 
 Source (ROF depuis 2002)
 
-01.01.2025
-
-2024_078
+modifié
 
 01.01.2025
 
 2024_078
 
+modifié
+
 01.01.2025
 
 2024_078
 
-Source (ROF depuis 2002)
+introduit
 
-23.11.2021
-13.06.2023
-13.06.2023
-
-Entrée en
-vigueur
-01.01.2022
-01.01.2024
-01.01.2024
-
-13.06.2023
-
-01.01.2024
-
-2023_051
+01.01.2025
 
 2024_078
 
+modifié
+
+01.08.2025
+
+2025_058
+
+modifié
+
+01.08.2025
+
+2025_058
+
+27
+
+2024_078
+
+33.11
+
+Amendes d'ordre – O
 Tableau des modifications – Par article
 Elément touché
-
-Type de
-modification
-acte de base
-modifié
-modifié
-
 Acte
 Art. A1-1 al. 1
 Art. A1-1 al. 1, Tableau, "FR 101" / "Infractions (art. 20 al. 2,
 35 al. 2, 36 al. 1 et 38
 al. 1 et 2 LDCh et
 art. 26 al. 1 RDCh)"
-Art. A1-1 al. 1, Tarenommé
-bleau, "Infractions
+Art. A1-1 al. 1, Tableau, "Infractions
 (art. 20 al. 2, 35 al. 2,
 36 al. 1 et 38 al. 1 et 2
 LDCh et art. 26 al. 1
 RDCh)"
-
-Adoption
-
-27
-
-2021_148
-2023_051
-2023_051
-
-33.11
-
-Amendes d'ordre – O
-Elément touché
 Art. A1-1 al. 1, Tableau, "FR 102" / "Infractions (art. 20 al. 2,
 35 al. 2, 36 al. 1 et 38
 al. 1 et 2 LDCh et
@@ -2722,32 +2716,42 @@ Art. A1-4 al. 1, Tableau, "Infractions
 OCha)"
 Art. A1-4 al. 1, Tableau, "FR 201" /
 "Montant forfaitaire"
-Art. A1-4 al. 1, Tableau, "FR 202" / "Infractions (art. 10 al. 1,
-24, 27, 29, 30 LCha
-et 26, 31, 35, 38 à 40,
-42, 43, 48, 49, 70 à
-74 OCha)"
-Art. A1-4 al. 1, Tableau, "FR 203" / "Infractions (art. 10 al. 1,
-24, 27, 29, 30 LCha
-et 26, 31, 35, 38 à 40,
-42, 43, 48, 49, 70 à
-74 OCha)"
-Art. A1-4 al. 1, Tableau, "FR 203" /
-"Montant forfaitaire"
 
 Type de
 modification
+acte de base
+modifié
 modifié
 
 Adoption
 
 Source (ROF depuis 2002)
 
+23.11.2021
+13.06.2023
 13.06.2023
 
 Entrée en
 vigueur
+01.01.2022
 01.01.2024
+01.01.2024
+
+renommé
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+modifié
+
+13.06.2023
+
+01.01.2024
+
+2023_051
 
 modifié
 
@@ -2797,38 +2801,28 @@ modifié
 
 2024_047
 
-modifié
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-modifié
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-modifié
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
 28
 
+2021_148
+2023_051
 2023_051
 
 33.11
 
 Amendes d'ordre – O
 Elément touché
+Art. A1-4 al. 1, Tableau, "FR 202" / "Infractions (art. 10 al. 1,
+24, 27, 29, 30 LCha
+et 26, 31, 35, 38 à 40,
+42, 43, 48, 49, 70 à
+74 OCha)"
+Art. A1-4 al. 1, Tableau, "FR 203" / "Infractions (art. 10 al. 1,
+24, 27, 29, 30 LCha
+et 26, 31, 35, 38 à 40,
+42, 43, 48, 49, 70 à
+74 OCha)"
+Art. A1-4 al. 1, Tableau, "FR 203" /
+"Montant forfaitaire"
 Art. A1-4 al. 1, Tableau, "FR 204" / "Infractions (art. 10 al. 1,
 24, 27, 29, 30 LCha
 et 26, 31, 35, 38 à 40,
@@ -2853,20 +2847,6 @@ Art. A1-4 al. 1, Tableau, "FR 210" / "Infractions (art. 10 al. 1,
 et 26, 31, 35, 38 à 40,
 42, 43, 48, 49, 70 à
 74 OCha)"
-Art. A1-4 al. 1, Tableau, "FR 211"
-Art. A1-4 al. 1, Tableau, "FR 211" / "Infractions (art. 10 al. 1,
-24, 27, 29, 30 LCha
-et 26, 31, 35, 38 à 40,
-42, 43, 48, 49, 70 à
-74 OCha)"
-Art. A1-4 al. 1, Tableau, "FR 211" /
-"Montant forfaitaire"
-Art. A1-4 al. 1, Tableau, "FR 212"
-Art. A1-4 al. 1, Tableau, "FR 212" / "Infractions (art. 10 al. 1,
-24, 27, 29, 30 LCha
-et 26, 31, 35, 38 à 40,
-42, 43, 48, 49, 70 à
-74 OCha)"
 
 Type de
 modification
@@ -2898,6 +2878,30 @@ modifié
 
 2024_047
 
+modifié
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+modifié
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+modifié
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
 introduit
 
 18.06.2024
@@ -2915,46 +2919,6 @@ introduit
 2024_047
 
 introduit
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-renommé
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-modifié
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-renommé
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-modifié
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-modifié
 
 18.06.2024
 
@@ -2986,9 +2950,33 @@ modifié
 
 Amendes d'ordre – O
 Elément touché
+Art. A1-4 al. 1, Tableau, "FR 210" / "Infractions (art. 10 al. 1,
+24, 27, 29, 30 LCha
+et 26, 31, 35, 38 à 40,
+42, 43, 48, 49, 70 à
+74 OCha)"
+Art. A1-4 al. 1, Tableau, "FR 211"
+Art. A1-4 al. 1, Tableau, "FR 211" / "Infractions (art. 10 al. 1,
+24, 27, 29, 30 LCha
+et 26, 31, 35, 38 à 40,
+42, 43, 48, 49, 70 à
+74 OCha)"
+Art. A1-4 al. 1, Tableau, "FR 211" /
+"Montant forfaitaire"
+Art. A1-4 al. 1, Tableau, "FR 212"
+Art. A1-4 al. 1, Tableau, "FR 212" / "Infractions (art. 10 al. 1,
+24, 27, 29, 30 LCha
+et 26, 31, 35, 38 à 40,
+42, 43, 48, 49, 70 à
+74 OCha)"
 Art. A1-4 al. 1, Tableau, "FR 212" /
 "Montant forfaitaire"
 Art. A1-4 al. 1, Tableau, "FR 213"
+Art. A1-4 al. 1, Tableau, "FR 213" / "Infractions (art. 10 al. 1,
+24, 27, 29, 30 LCha
+et 26, 31, 35, 38 à 40,
+42, 43, 48, 49, 70 à
+74 OCha)"
 Art. A1-4 al. 1, Tableau, "FR 213" / "Infractions (art. 10 al. 1,
 24, 27, 29, 30 LCha
 et 26, 31, 35, 38 à 40,
@@ -2999,6 +2987,133 @@ Art. A1-4 al. 1, Tableau, "FR 213" /
 Art. A1-4 al. 1, Tableau, "FR 214"
 Art. A1-4 al. 1, Tableau, "FR 215"
 Art. A1-4 al. 1, Tableau, "FR 216"
+
+Type de
+modification
+modifié
+
+Adoption
+
+Source (ROF depuis 2002)
+
+04.07.2025
+
+Entrée en
+vigueur
+01.08.2025
+
+renommé
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+modifié
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+modifié
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+renommé
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+modifié
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+modifié
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+renommé
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+modifié
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+modifié
+
+04.07.2025
+
+01.08.2025
+
+2025_058
+
+modifié
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+introduit
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+introduit
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+renommé
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+30
+
+2025_058
+
+33.11
+
+Amendes d'ordre – O
+Elément touché
 Art. A1-4 al. 1, Tableau, "FR 216" / "Infractions (art. 10 al. 1,
 24, 27, 29, 30 LCha
 et 26, 31, 35, 38 à 40,
@@ -3024,6 +3139,20 @@ b et c, 29, 31 à 34, 36,
 OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
+Art. A1-5 al. 1, Tableau, "Infractions
+(art. 15 al. 2, 23, 24,
+27 al. 2, 34 et 35
+LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
 
 Type de
 modification
@@ -3039,62 +3168,6 @@ Entrée en
 vigueur
 01.07.2024
 
-renommé
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-modifié
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-modifié
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-introduit
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-introduit
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-renommé
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-modifié
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
 modifié
 
 18.06.2024
@@ -3143,7 +3216,15 @@ modifié
 2024_067
 2024_067
 
-30
+renommé
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+31
 
 2024_047
 
@@ -3151,20 +3232,6 @@ modifié
 
 Amendes d'ordre – O
 Elément touché
-Art. A1-5 al. 1, Tableau, "Infractions
-(art. 15 al. 2, 23, 24,
-27 al. 2, 34 et 35
-LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
 Art. A1-5 al. 1, Tableau, "FR 301" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -3195,28 +3262,34 @@ OAff)"
 Art. A1-5 al. 1, Tableau, "FR 301" /
 "Montant forfaitaire"
 Art. A1-5 al. 1, Tableau, "FR 302"
+Art. A1-5 al. 1, Tableau, "FR 302" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
+Art. A1-5 al. 1, Tableau, "FR 303"
 
 Type de
 modification
-renommé
+modifié
 
 Adoption
 
 Source (ROF depuis 2002)
 
-01.10.2024
+29.10.2024
 
 Entrée en
 vigueur
 01.01.2025
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
 
 renommé
 
@@ -3242,28 +3315,30 @@ introduit
 
 2024_067
 
-31
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+introduit
+
+01.10.2024
+
+01.01.2025
 
 2024_067
+
+32
+
+2024_078
 
 33.11
 
 Amendes d'ordre – O
 Elément touché
-Art. A1-5 al. 1, Tableau, "FR 302" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
-Art. A1-5 al. 1, Tableau, "FR 303"
 Art. A1-5 al. 1, Tableau, "FR 303" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -3293,69 +3368,6 @@ b et c, 29, 31 à 34, 36,
 OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
-
-Type de
-modification
-modifié
-
-Adoption
-
-Source (ROF depuis 2002)
-
-29.10.2024
-
-Entrée en
-vigueur
-01.01.2025
-
-introduit
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-renommé
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-32
-
-2024_078
-
-33.11
-
-Amendes d'ordre – O
-Elément touché
 Art. A1-5 al. 1, Tableau, "FR 304" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -3374,33 +3386,6 @@ Art. A1-5 al. 1, Tableau, "FR 304" /
 Art. A1-5 al. 1, Tableau, "FR 304" /
 "Montant forfaitaire"
 Art. A1-5 al. 1, Tableau, "FR 305"
-Art. A1-5 al. 1, Tableau, "FR 305" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
-Art. A1-5 al. 1, Tableau, "FR 305" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
-Art. A1-5 al. 1, Tableau, "FR 306"
 
 Type de
 modification
@@ -3418,14 +3403,6 @@ vigueur
 
 modifié
 
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
 29.10.2024
 
 01.01.2025
@@ -3439,6 +3416,22 @@ renommé
 01.01.2025
 
 2024_067
+
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
 
 modifié
 
@@ -3472,53 +3465,54 @@ renommé
 
 Amendes d'ordre – O
 Elément touché
-Art. A1-5 al. 1, Tableau, "FR 306" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
-Art. A1-5 al. 1, Tableau, "FR 306" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
-Art. A1-5 al. 1, Tableau, "FR 306" /
-"Montant forfaitaire"
-Art. A1-5 al. 1, Tableau, "FR 306" /
-"Montant forfaitaire"
-Art. A1-5 al. 1, Tableau, "FR 307" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
 
 Type de
 modification
 modifié
+
+Art. A1-5 al. 1, Tableau, "FR 305" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
+Art. A1-5 al. 1, Tamodifié
+bleau, "FR 305" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
+Art. A1-5 al. 1, Tarenommé
+bleau, "FR 306"
+Art. A1-5 al. 1, Tamodifié
+bleau, "FR 306" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
 
 Adoption
 
@@ -3530,31 +3524,17 @@ Entrée en
 vigueur
 01.01.2025
 
-modifié
-
 29.10.2024
 
 01.01.2025
 
 2024_078
-
-modifié
 
 01.10.2024
 
 01.01.2025
 
 2024_067
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-modifié
 
 01.10.2024
 
@@ -3570,6 +3550,36 @@ modifié
 
 Amendes d'ordre – O
 Elément touché
+Art. A1-5 al. 1, Tableau, "FR 306" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
+Art. A1-5 al. 1, Tableau, "FR 306" /
+"Montant forfaitaire"
+Art. A1-5 al. 1, Tableau, "FR 306" /
+"Montant forfaitaire"
+Art. A1-5 al. 1, Tableau, "FR 307" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
 Art. A1-5 al. 1, Tableau, "FR 307" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -3587,6 +3597,77 @@ Art. A1-5 al. 1, Tableau, "FR 307" /
 "Montant forfaitaire"
 Art. A1-5 al. 1, Tableau, "FR 307" /
 "Montant forfaitaire"
+
+Type de
+modification
+modifié
+
+Adoption
+
+Source (ROF depuis 2002)
+
+29.10.2024
+
+Entrée en
+vigueur
+01.01.2025
+
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+35
+
+2024_078
+
+33.11
+
+Amendes d'ordre – O
+Elément touché
 Art. A1-5 al. 1, Tableau, "FR 308" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -3618,6 +3699,19 @@ Art. A1-5 al. 1, Tableau, "FR 308" /
 Art. A1-5 al. 1, Tableau, "FR 308" /
 "Montant forfaitaire"
 Art. A1-5 al. 1, Tableau, "FR 309"
+Art. A1-5 al. 1, Tableau, "FR 309" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
 
 Type de
 modification
@@ -3627,35 +3721,11 @@ Adoption
 
 Source (ROF depuis 2002)
 
-29.10.2024
+01.10.2024
 
 Entrée en
 vigueur
 01.01.2025
-
-modifié
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-modifié
-
-01.10.2024
-
-01.01.2025
-
-2024_067
 
 modifié
 
@@ -3689,96 +3759,6 @@ renommé
 
 2024_067
 
-35
-
-2024_078
-
-33.11
-
-Amendes d'ordre – O
-Elément touché
-Art. A1-5 al. 1, Tableau, "FR 309" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
-Art. A1-5 al. 1, Tableau, "FR 309" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
-Art. A1-5 al. 1, Tableau, "FR 309" /
-"Montant forfaitaire"
-Art. A1-5 al. 1, Tableau, "FR 309" /
-"Montant forfaitaire"
-Art. A1-5 al. 1, Tableau, "FR 310" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
-
-Type de
-modification
-modifié
-
-Adoption
-
-Source (ROF depuis 2002)
-
-01.10.2024
-
-Entrée en
-vigueur
-01.01.2025
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-modifié
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
 modifié
 
 01.10.2024
@@ -3795,6 +3775,36 @@ modifié
 
 Amendes d'ordre – O
 Elément touché
+Art. A1-5 al. 1, Tableau, "FR 309" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
+Art. A1-5 al. 1, Tableau, "FR 309" /
+"Montant forfaitaire"
+Art. A1-5 al. 1, Tableau, "FR 309" /
+"Montant forfaitaire"
+Art. A1-5 al. 1, Tableau, "FR 310" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
 Art. A1-5 al. 1, Tableau, "FR 310" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -3812,6 +3822,77 @@ Art. A1-5 al. 1, Tableau, "FR 310" /
 "Montant forfaitaire"
 Art. A1-5 al. 1, Tableau, "FR 310" /
 "Montant forfaitaire"
+
+Type de
+modification
+modifié
+
+Adoption
+
+Source (ROF depuis 2002)
+
+29.10.2024
+
+Entrée en
+vigueur
+01.01.2025
+
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+37
+
+2024_078
+
+33.11
+
+Amendes d'ordre – O
+Elément touché
 Art. A1-5 al. 1, Tableau, "FR 311" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -3843,6 +3924,19 @@ Art. A1-5 al. 1, Tableau, "FR 311" /
 Art. A1-5 al. 1, Tableau, "FR 311" /
 "Montant forfaitaire"
 Art. A1-5 al. 1, Tableau, "FR 312"
+Art. A1-5 al. 1, Tableau, "FR 312" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
 
 Type de
 modification
@@ -3852,35 +3946,11 @@ Adoption
 
 Source (ROF depuis 2002)
 
-29.10.2024
+01.10.2024
 
 Entrée en
 vigueur
 01.01.2025
-
-modifié
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-modifié
-
-01.10.2024
-
-01.01.2025
-
-2024_067
 
 modifié
 
@@ -3914,27 +3984,22 @@ renommé
 
 2024_067
 
-37
+modifié
 
-2024_078
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+38
+
+2024_067
 
 33.11
 
 Amendes d'ordre – O
 Elément touché
-Art. A1-5 al. 1, Tableau, "FR 312" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
 Art. A1-5 al. 1, Tableau, "FR 312" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -3964,61 +4029,6 @@ b et c, 29, 31 à 34, 36,
 OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
-
-Type de
-modification
-modifié
-
-Adoption
-
-Source (ROF depuis 2002)
-
-01.10.2024
-
-Entrée en
-vigueur
-01.01.2025
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-modifié
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-renommé
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-38
-
-2024_067
-
-33.11
-
-Amendes d'ordre – O
-Elément touché
 Art. A1-5 al. 1, Tableau, "FR 313" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -4033,37 +4043,6 @@ OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
 Art. A1-5 al. 1, Tableau, "FR 314"
-Art. A1-5 al. 1, Tableau, "FR 314" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
-Art. A1-5 al. 1, Tableau, "FR 314" / "Infractions (art. 15 al. 2,
-23, 24, 27 al. 2, 34 et
-35 LPêche, art. 7 al. 1
-let. a à e, 10, 11, 12
-al. 1 à 5, 13 à 15, 16
-al. 3, 17, 20 al. 1 let.
-b et c, 29, 31 à 34, 36,
-38, 39, 43, 44, 46, 48,
-49, 51, 53, 54, 55, 57,
-59 à 61, 63, 65 à 67
-OPêche, art. 9 al. 4,
-15 al. 2, 16 et 18 à 22
-OAff)"
-Art. A1-5 al. 1, Tableau, "FR 314" /
-"Montant forfaitaire"
-Art. A1-5 al. 1, Tableau, "FR 314" /
-"Montant forfaitaire"
-Art. A1-5 al. 1, Tableau, "FR 315"
 
 Type de
 modification
@@ -4079,6 +4058,14 @@ Entrée en
 vigueur
 01.01.2025
 
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
 renommé
 
 01.10.2024
@@ -4086,22 +4073,6 @@ renommé
 01.01.2025
 
 2024_067
-
-modifié
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
 
 modifié
 
@@ -4135,7 +4106,7 @@ renommé
 
 Amendes d'ordre – O
 Elément touché
-Art. A1-5 al. 1, Tableau, "FR 315" / "Infractions (art. 15 al. 2,
+Art. A1-5 al. 1, Tableau, "FR 314" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
 let. a à e, 10, 11, 12
@@ -4148,7 +4119,7 @@ b et c, 29, 31 à 34, 36,
 OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
-Art. A1-5 al. 1, Tableau, "FR 315" / "Infractions (art. 15 al. 2,
+Art. A1-5 al. 1, Tableau, "FR 314" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
 let. a à e, 10, 11, 12
@@ -4161,12 +4132,12 @@ b et c, 29, 31 à 34, 36,
 OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
-Art. A1-5 al. 1, Tableau, "FR 315" /
+Art. A1-5 al. 1, Tableau, "FR 314" /
 "Montant forfaitaire"
-Art. A1-5 al. 1, Tableau, "FR 315" /
+Art. A1-5 al. 1, Tableau, "FR 314" /
 "Montant forfaitaire"
-Art. A1-5 al. 1, Tableau, "FR 316"
-Art. A1-5 al. 1, Tableau, "FR 316" / "Infractions (art. 15 al. 2,
+Art. A1-5 al. 1, Tableau, "FR 315"
+Art. A1-5 al. 1, Tableau, "FR 315" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
 let. a à e, 10, 11, 12
@@ -4242,6 +4213,37 @@ modifié
 
 Amendes d'ordre – O
 Elément touché
+Art. A1-5 al. 1, Tableau, "FR 315" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
+Art. A1-5 al. 1, Tableau, "FR 315" /
+"Montant forfaitaire"
+Art. A1-5 al. 1, Tableau, "FR 315" /
+"Montant forfaitaire"
+Art. A1-5 al. 1, Tableau, "FR 316"
+Art. A1-5 al. 1, Tableau, "FR 316" / "Infractions (art. 15 al. 2,
+23, 24, 27 al. 2, 34 et
+35 LPêche, art. 7 al. 1
+let. a à e, 10, 11, 12
+al. 1 à 5, 13 à 15, 16
+al. 3, 17, 20 al. 1 let.
+b et c, 29, 31 à 34, 36,
+38, 39, 43, 44, 46, 48,
+49, 51, 53, 54, 55, 57,
+59 à 61, 63, 65 à 67
+OPêche, art. 9 al. 4,
+15 al. 2, 16 et 18 à 22
+OAff)"
 Art. A1-5 al. 1, Tableau, "FR 316" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -4258,6 +4260,85 @@ OAff)"
 Art. A1-5 al. 1, Tableau, "FR 316" /
 "Montant forfaitaire"
 Art. A1-5 al. 1, Tableau, "FR 317"
+
+Type de
+modification
+modifié
+
+Adoption
+
+Source (ROF depuis 2002)
+
+29.10.2024
+
+Entrée en
+vigueur
+01.01.2025
+
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+renommé
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+renommé
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+41
+
+2024_078
+
+33.11
+
+Amendes d'ordre – O
+Elément touché
 Art. A1-5 al. 1, Tableau, "FR 317" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -4289,85 +4370,6 @@ Art. A1-5 al. 1, Tableau, "FR 317" /
 Art. A1-5 al. 1, Tableau, "FR 317" /
 "Montant forfaitaire"
 Art. A1-5 al. 1, Tableau, "FR 318"
-
-Type de
-modification
-modifié
-
-Adoption
-
-Source (ROF depuis 2002)
-
-29.10.2024
-
-Entrée en
-vigueur
-01.01.2025
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-renommé
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-modifié
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-renommé
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-41
-
-2024_078
-
-33.11
-
-Amendes d'ordre – O
-Elément touché
 Art. A1-5 al. 1, Tableau, "FR 318" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -4381,6 +4383,69 @@ b et c, 29, 31 à 34, 36,
 OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
+
+Type de
+modification
+modifié
+
+Adoption
+
+Source (ROF depuis 2002)
+
+01.10.2024
+
+Entrée en
+vigueur
+01.01.2025
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+renommé
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+42
+
+2024_067
+
+33.11
+
+Amendes d'ordre – O
+Elément touché
 Art. A1-5 al. 1, Tableau, "FR 318" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -4415,85 +4480,6 @@ OAff)"
 Art. A1-5 al. 1, Tableau, "FR 319" /
 "Montant forfaitaire"
 Art. A1-5 al. 1, Tableau, "FR 320"
-
-Type de
-modification
-modifié
-
-Adoption
-
-Source (ROF depuis 2002)
-
-01.10.2024
-
-Entrée en
-vigueur
-01.01.2025
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-modifié
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-introduit
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-introduit
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-42
-
-2024_067
-
-33.11
-
-Amendes d'ordre – O
-Elément touché
 Art. A1-5 al. 1, Tableau, "FR 320" / "Infractions (art. 15 al. 2,
 23, 24, 27 al. 2, 34 et
 35 LPêche, art. 7 al. 1
@@ -4507,6 +4493,85 @@ b et c, 29, 31 à 34, 36,
 OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
+
+Type de
+modification
+modifié
+
+Adoption
+
+Source (ROF depuis 2002)
+
+29.10.2024
+
+Entrée en
+vigueur
+01.01.2025
+
+modifié
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+introduit
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+introduit
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+modifié
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+43
+
+2024_078
+
+33.11
+
+Amendes d'ordre – O
+Elément touché
 Art. A1-5 al. 1, Tableau, "FR 320" /
 "Montant forfaitaire"
 Art. A1-5 al. 1, Tableau, "FR 321"
@@ -4555,14 +4620,6 @@ Entrée en
 vigueur
 01.01.2025
 
-modifié
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
 introduit
 
 01.10.2024
@@ -4611,6 +4668,6 @@ introduit
 
 2024_078
 
-43
+44
 
 2024_078
