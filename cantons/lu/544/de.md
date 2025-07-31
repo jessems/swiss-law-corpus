@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2024-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/4241/show_as_json"
+version: "2025-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/4512/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schul- und Studiengelder sowie die Gebühren an kantonal
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2024)
+vom 03.03.2015 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -46,6 +46,8 @@ beschliesst:
 
 <sup>3</sup> Es werden folgende Studiengebühren für Kooperationsstudiengänge mit anderen Hochschulen erhoben: Diese Gebühren entsprechen den ordentlichen Studiengebühren gemäss Absatz 2. Zur Angleichung der Studiengebühren an jene der Kooperationspartner kann der Regierungsrat abweichende Gebühren festlegen.
 
+<sup>3<sup>bis</sup></sup> Bei Abmeldung vom Studium bis zum 15. Oktober im Herbstsemester oder bis zum 15. März im Frühjahrssemester können geleistete Studiengebühren zurückerstattet werden. \*
+
 <sup>4</sup> Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150 Franken erhoben (max. Fr. 800.– pro Semester).
 
 <sup>5</sup> Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang vom Rektorat im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
@@ -66,7 +68,7 @@ beschliesst:
 
 <sup>3</sup> Es werden pro Semester folgende Studiengebühren erhoben:
 
-- a. \* Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton (Studierende, welche nur noch eine Projektarbeit Fachdidaktik oder eine Bachelor- oder Masterarbeit abgeben oder Abschlussprüfungen wiederholen müssen, ohne Module zu besuchen: Fr. 340.–).
+- a. \* Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton (Studierende, welche nur noch eine Projektarbeit Fachdidaktik oder eine Bachelor- oder Masterarbeit abgeben oder Abschlussprüfungen wiederholen müssen, ohne Module zu besuchen: Fr. 360.–).
 - a.<sup>bis</sup> \* Gaststudierenden, die den Unterricht ausserhalb eines Austauschprogramms besuchen, wird nebst der allgemeinen Anmeldegebühr eine Gebühr von 150 Franken pro ECTS-Punkt auferlegt.
 - b. Den übrigen Studierenden oder solchen, welche ein Drittstudium absolvieren, wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 - c. Instrumental- oder Gesangsunterricht pro Lektion von 45 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
@@ -84,7 +86,7 @@ beschliesst:
 
 <sup>4</sup> Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150 Franken erhoben.
 
-<sup>5</sup> Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von der Prorektorin oder vom Prorektor Weiterbildung im Rahmen von 50 bis 60 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
+<sup>5</sup> Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von der Prorektorin oder vom Prorektor Weiterbildung und Dienstleistungen im Rahmen von 50 bis 60 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist. \*
 
 <sup>6</sup> Bei Kooperationsstudiengängen können je nach anwendbarem Recht auch die Studiengebühren sowie weitere Abgaben der Kooperationspartner zur Anwendung kommen.
 
@@ -92,7 +94,7 @@ beschliesst:
 
 <sup>1</sup> Es werden an Gymnasien folgende Gebühren und Schulgelder erhoben:
 
-- a. Gebühr für Aufnahmeverfahren für Musik und Tanz in Sport- und Musikklassen
+- a. \* Gebühr für Aufnahmeverfahren für Talentklassen
 - b. Schulgelder pro Schuljahr:
   -  Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton, nach erfülltem 9. Schuljahr
   -  Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
@@ -106,6 +108,7 @@ beschliesst:
   -  …
   -  …
   -  Mahlzeitenbeiträge (hauswirtschaftlicher Unterricht), pro Jahreskurs
+- c. \* In Talentklassen kann für die schulische Talentförderung eine Gebühr von höchstens 650 Franken pro Schuljahr erhoben werden.
 
 <sup>2</sup> Es werden an der Maturitätsschule für Erwachsene folgende Gebühren und Schulgelder erhoben:
 
@@ -134,7 +137,7 @@ beschliesst:
 - b. Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 - c. \* …
 - d. \* …
-- e. Vorbereitungskurs auf die Aufnahmeprüfung Berufsmaturität Fachklasse Grafik
+- e. \* …
 - f. \* Grundlagenkurs Grafik
 
 <sup>3</sup> Es werden für Schulmaterial für Lernende der Fachklasse Grafik folgende Gebühren erhoben:
@@ -268,7 +271,7 @@ beschliesst:
 
 ###### § 12 Wohnsitz
 
-<sup>1</sup> Als Wohnsitz im Sinn dieser Verordnung gilt bei mündigen Lernenden und Studierenden der stipendienrechtliche Wohnsitz, bei unmündigen Lernenden und Studierenden der zivilrechtliche Wohnsitz der gesetzlichen Vertreterinnen und Vertreter. Als Wohnsitz gilt auch ein unter der Schulgeldverordnung für das Schuljahr 2007/2008 begründeter Wohnsitz.
+<sup>1</sup> Als Wohnsitz im Sinn dieser Verordnung gilt bei mündigen Lernenden und Studierenden der stipendienrechtliche Wohnsitz, bei unmündigen Lernenden und Studierenden der zivilrechtliche Wohnsitz der gesetzlichen Vertreterinnen und Vertreter. \*
 
 ###### § 13 Weitere Kosten
 
@@ -280,9 +283,9 @@ beschliesst:
 
 ###### § 14a \* …
 
-###### § 15 Benützungsgebühren und Beiträge zur Schadendeckung
+###### § 15 Benützungsgebühren \*
 
-<sup>1</sup> Die Schulleitungen sind ermächtigt, von Lernenden, Studierenden und Auszubildenden einen Beitrag von höchstens 50 Franken pro Jahr zur Deckung von Schäden aus Diebstählen und Entwendungen in den Schulgebäuden, aus Beschädigungen von Brillen im Turn- und Sportbetrieb, aus Verlusten der Schulbibliothek sowie für allfällige Benützungsgebühren zu erheben. \*
+<sup>1</sup> Die Schulleitungen sind ermächtigt, von Lernenden, Studierenden und Auszubildenden einen pauschalen Beitrag von höchstens 60 Franken pro Jahr, bei den Hochschulen von höchstens 100 Franken pro Jahr, für die zusätzliche Benützung der Schulinfrastruktur, für allgemeine Lizenzen sowie für weitere Dienstleistungen zu erheben. \*
 
 ###### § 16 Rechnungstellung
 
@@ -302,7 +305,7 @@ beschliesst:
 
 ###### § 20 Erlass und Teilzahlung
 
-<sup>1</sup> In Härtefällen können die Rektorate der Universität Luzern und der Pädagogischen Hochschule Luzern Zahlungspflichtigen das Schul- und Studiengeld ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Bei den übrigen Schulen liegt diese Kompetenz bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Werden Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden. \*
+<sup>1</sup> In Härtefällen können die Rektorate der Universität Luzern und der Pädagogischen Hochschule Luzern Zahlungspflichtigen das Schul- und Studiengeld ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Bei den übrigen Schulen liegt diese Kompetenz bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei ausserkantonalen Zahlungspflichtigen bei der zuständigen Dienststelle. Werden Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden. \*
 
 ###### § 21 Gaststudierende
 
@@ -310,7 +313,7 @@ beschliesst:
 
 ###### § 22 Gebühr für Mehraufwand
 
-<sup>1</sup> Die Schulleitungen und die schulischen Dienste können von Lernenden, Studierenden und anderen Leistungsnachfragenden für schuldhaft verursachten Mehraufwand eine Gebühr von höchstens 50 Franken erheben, sofern dies im Voraus schriftlich angekündigt wurde.
+<sup>1</sup> Die Schulleitungen und die schulischen Dienste können von Lernenden, Studierenden und anderen Leistungsnachfragenden für schuldhaft verursachten Mehraufwand eine Gebühr von höchstens 100 Franken erheben, sofern dies im Voraus schriftlich angekündigt wurde. \*
 
 # 4 Schlussbestimmungen
 
@@ -331,15 +334,19 @@ G 2015 94
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 03.03.2015 | 01.07.2015 | Erstfassung | G 2015 94 |
+| § 1 Abs. 3<sup>bis</sup> | 11.02.2025 | 01.08.2025 | eingefügt | G 2025-022 |
 | § 2 Abs. 1, a. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 2 Abs. 3, a. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 2 Abs. 3, a. | 29.03.2022 | 01.08.2022 | geändert | G 2022-019 |
+| § 2 Abs. 3, a. | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
 | § 2 Abs. 3, a.<sup>bis</sup> | 12.05.2015 | 01.08.2015 | eingefügt | G 2015 204 |
 | § 2 Abs. 3, c.<sup>bis</sup> | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
 | § 2 Abs. 3, c.<sup>bis</sup> | 29.03.2022 | 01.08.2022 | geändert | G 2022-019 |
 | § 2 Abs. 3, c.<sup>bis</sup> | 03.05.2024 | 01.08.2024 | geändert | G 2024-021 |
 | § 2 Abs. 3<sup>bis</sup> | 13.03.2018 | 01.08.2018 | eingefügt | G 2018-021 |
 | § 2 Abs. 3<sup>ter</sup> | 22.01.2021 | 01.02.2021 | eingefügt | G 2021-011 |
+| § 2 Abs. 5 | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
+| § 3 Abs. 1, a. | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
 | § 3 Abs. 1, b., 3. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 3 Abs. 1, b., 3.1. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 3 Abs. 1, b., 3.1. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
@@ -353,6 +360,8 @@ G 2015 94
 | § 3 Abs. 1, b., 4.2. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 3 Abs. 1, b., 4.3. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 3 Abs. 1, b., 5. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
+| § 3 Abs. 1, b., 6. | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
+| § 3 Abs. 1, c. | 11.02.2025 | 01.08.2025 | eingefügt | G 2025-022 |
 | § 3 Abs. 3 | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 4 | 14.02.2017 | 01.03.2017 | Titel geändert | G 2017-041 |
 | § 4 Abs. 1, b. | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
@@ -363,11 +372,14 @@ G 2015 94
 | § 4 Abs. 2, d. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 4 Abs. 2, d., 1. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 4 Abs. 2, d., 2. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 4 Abs. 2, e. | 11.02.2025 | 01.08.2025 | aufgehoben | G 2025-022 |
 | § 4 Abs. 2, f. | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
 | § 5 Abs. 1 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
 | § 5 Abs. 2, a. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 5 Abs. 2, b. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 5 Abs. 2, b. | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
 | § 5 Abs. 2, c. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 5 Abs. 2, c. | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
 | § 6 Abs. 1 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
 | § 6 Abs. 1, a. | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
 | § 6 Abs. 1, b. | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
@@ -413,14 +425,19 @@ G 2015 94
 | § 10 Abs. 1, c.<sup>bis</sup> | 13.03.2018 | 01.08.2018 | eingefügt | G 2018-021 |
 | § 10 Abs. 1, d. | 16.05.2023 | 01.08.2023 | aufgehoben | G 2023-050 |
 | § 11 Abs. 1, b. | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
+| § 12 Abs. 1 | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
 | § 14 Abs. 1 | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 14a | 16.06.2017 | 01.08.2017 | eingefügt | G 2017-067 |
 | § 14a | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
+| § 15 | 11.02.2025 | 01.08.2025 | Titel geändert | G 2025-022 |
 | § 15 Abs. 1 | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
+| § 15 Abs. 1 | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
 | § 16 Abs. 1 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
 | § 19 Abs. 1 | 10.03.2020 | 01.08.2020 | geändert | G 2020-017 |
 | § 20 Abs. 1 | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
 | § 20 Abs. 1 | 10.03.2020 | 01.08.2020 | geändert | G 2020-017 |
+| § 20 Abs. 1 | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
+| § 22 Abs. 1 | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
 | § 22a | 19.09.2017 | 01.08.2018 | eingefügt | G 2017-095 |
 | § 22a | 18.05.2021 | 01.08.2021 | aufgehoben | G 2021-036 |
 
@@ -521,6 +538,20 @@ G 2015 94
 | 03.05.2024 | 01.08.2024 | § 9 Abs. 1, b. | geändert | G 2024-021 |
 | 03.05.2024 | 01.08.2024 | § 9 Abs. 1, c. | geändert | G 2024-021 |
 | 03.05.2024 | 01.08.2024 | § 10 Abs. 1, b., 3. | geändert | G 2024-021 |
+| 11.02.2025 | 01.08.2025 | § 1 Abs. 3<sup>bis</sup> | eingefügt | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 2 Abs. 3, a. | geändert | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 2 Abs. 5 | geändert | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 3 Abs. 1, a. | geändert | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 3 Abs. 1, b., 6. | geändert | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 3 Abs. 1, c. | eingefügt | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 4 Abs. 2, e. | aufgehoben | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 5 Abs. 2, b. | geändert | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 5 Abs. 2, c. | geändert | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 12 Abs. 1 | geändert | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 15 | Titel geändert | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 15 Abs. 1 | geändert | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 20 Abs. 1 | geändert | G 2025-022 |
+| 11.02.2025 | 01.08.2025 | § 22 Abs. 1 | geändert | G 2025-022 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 400a
