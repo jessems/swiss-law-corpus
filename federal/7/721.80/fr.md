@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/189_191_191"
 title: "Loi fédérale du 22 décembre 1916 sur l'utilisation des forces hydrauliques (Loi sur les forces hydrauliques, LFH)"
 short: "LFH"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-33-189_191_191-20230101-fr-xml-6.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-33-189_191_191-20250801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’utilisation des forces hydrauliques
 
 (Loi sur les forces hydrauliques[^1], LFH[^2])
 
-du 22 décembre 1916 (État le 1<sup>er</sup> janvier 2023)
+du 22 décembre 1916 (État le 1<sup>er</sup> août 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -216,9 +216,9 @@ La Confédération a le droit de régler le débit des lacs et des bassins d’a
 
 <sup>1</sup> L’utilisation des cours d’eau privés, ou l’utilisation des cours d’eau publics en vertu d’un droit privé des riverains (art. 2, al. 2) est subordonnée à l’autorisation du canton.
 
-<sup>2</sup> L’autorité cantonale veille à ce que les prescriptions fédérales et cantonales sur la police des eaux soient observées et à ce que les droits d’utilisation existants ne soient pas lésés.
+<sup>2</sup> L’autorité cantonale veille à ce que les dispositions fédérales et cantonales sur la protection contre les crues et la police des eaux soient observées et à ce que les droits d’utilisation existants ne soient pas lésés.[^26]
 
-<sup>3</sup> Les art. 5, 7*a*, 8 et 11 et le chap. II sont applicables par analogie.[^26]
+<sup>3</sup> Les art. 5, 7*a*, 8 et 11 et le chap. II sont applicables par analogie.[^27]
 
 ### II. Imposition des usines
 
@@ -228,7 +228,7 @@ Si le canton perçoit un impôt spécial sur l’énergie produite par des usine
 
 ### III. Expropriation de l’ayant droit
 
-###### Art. 19[^27]
+###### Art. 19[^28]
 
 <sup>1</sup> Si une entreprise d’intérêt public a besoin d’une force qui appartient aux riverains en vertu d’un droit privé (art. 17) et qu’elle n’obtienne pas du canton l’expropriation de la force ainsi que des terrains et des droits réels nécessaires, le département peut la lui accorder. L’expropriation est régie dans ce cas par le droit fédéral.
 
@@ -240,23 +240,23 @@ Si le canton perçoit un impôt spécial sur l’énergie produite par des usine
 
 <sup>1</sup> Lorsque la Confédération acquiert la force d’un cours d’eau public dont l’utilisation appartient aux riverains en vertu d’un droit privé (art. 2, al. 2), elle dédommage le canton de la perte de l’impôt spécial sur l’énergie électrique auquel il avait droit en vertu de sa législation (art. 18).
 
-<sup>2</sup> La Confédération doit verser en outre au canton, à titre de compensation pour la perte d’impôts cantonaux, communaux et autres, une indemnité de 11 francs par an et par kilowatt théorique installé; l’art. 14 est applicable par analogie.[^28]
+<sup>2</sup> La Confédération doit verser en outre au canton, à titre de compensation pour la perte d’impôts cantonaux, communaux et autres, une indemnité de 11 francs par an et par kilowatt théorique installé; l’art. 14 est applicable par analogie.[^29]
 
 # Chapitre II De l’utilisation des cours d’eau
 
-## A. Droit de surveillance des autorités
-
-### I. Police des eaux
+## I. Protection contre les crues et police des eaux[^30]
 
 ###### Art. 21
 
-<sup>1</sup> Les usines hydrauliques doivent être établies conformément aux prescriptions fédérales et cantonales sur la police des eaux.
+A. Droit de surveillance des autorités
+
+<sup>1</sup> Les usines hydrauliques doivent être établies conformément aux dispositions fédérales et cantonales sur la protection contre les crues et la police des eaux.[^31]
 
 <sup>2</sup> Avant le commencement des travaux, les plans des usines sont soumis à une enquête publique avec délai d’opposition convenable.
 
-<sup>3</sup> Sur les cours d’eau corrigés à l’aide de subventions fédérales, l’établissement des usines est subordonné à l’autorisation du département.[^29]
+<sup>3</sup> Sur les cours d’eau corrigés à l’aide de subventions fédérales, l’établissement des usines est subordonné à l’autorisation du département.[^32]
 
-### II. Protection des sites
+## II. Protection des sites
 
 ###### Art. 22
 
@@ -264,23 +264,23 @@ Si le canton perçoit un impôt spécial sur l’énergie produite par des usine
 
 <sup>2</sup> Les usines ne doivent pas déparer ou doivent déparer le moins possible le paysage.
 
-<sup>3</sup> La Confédération alloue aux collectivités concernées des montants compensatoires en vue de combler le manque à gagner résultant d’une restriction considérable de l’utilisation de forces hydrauliques en tant que celui-ci est imputable à la sauvegarde et à la protection de sites d’importance nationale dignes d’être protégés.[^30]
+<sup>3</sup> La Confédération alloue aux collectivités concernées des montants compensatoires en vue de combler le manque à gagner résultant d’une restriction considérable de l’utilisation de forces hydrauliques en tant que celui-ci est imputable à la sauvegarde et à la protection de sites d’importance nationale dignes d’être protégés.[^33]
 
-<sup>4</sup> …[^31]
+<sup>4</sup> …[^34]
 
-<sup>5</sup> Le Conseil fédéral fixe les modalités de l’indemnisation.[^32]
+<sup>5</sup> Le Conseil fédéral fixe les modalités de l’indemnisation.[^35]
 
-### III. Pêche
+## III. Pêche
 
 ###### Art. 23
 
 Les usiniers sont tenus d’établir les installations nécessaires pour la protection du poisson, de les améliorer, si le besoin s’en fait sentir, et de prendre toutes autres mesures à cet effet.
 
-### IV. Protection de la navigation
+## IV. Protection de la navigation
 
-#### 1. Sections de cours d’eau navigables
+### 1. Sections de cours d’eau navigables
 
-###### Art. 24[^33]
+###### Art. 24[^36]
 
 <sup>1</sup> Est navigable, au sens de la présente loi, le Rhin en aval de Rheinfelden, y compris les principaux sites portuaires de Birsfelden, Birsfelden-Au, Bâle-St. Johann et Bâle-Kleinhüningen.
 
@@ -293,41 +293,41 @@ La possibilité d’aménager les sections de cours d’eau suivantes pour la na
 
 <sup>3</sup> Pour le reste, les cantons déterminent, conformément à la législation sur la navigation intérieure, dans quelle mesure les eaux sont ouvertes à la navigation et quelles installations ils affectent ou autorisent à cette fin.
 
-#### 2. Planification en vue de la protection du tracé des voies navigables
+### 2. Planification en vue de la protection du tracé des voies navigables
 
-###### Art. 25[^34]
+###### Art. 25[^37]
 
-Dans la perspective d’aménager, pour la navigation, les cours d’eau cités à l’art. 24, al. 2, la Confédération établit un plan sectoriel selon la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^35]. Les plans directeurs cantonaux en tiennent compte conformément à la loi susmentionnée.
+Dans la perspective d’aménager, pour la navigation, les cours d’eau cités à l’art. 24, al. 2, la Confédération établit un plan sectoriel selon la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^38]. Les plans directeurs cantonaux en tiennent compte conformément à la loi susmentionnée.
 
-#### 3. Aménagements pour la navigation aux abords des usines hydrauliques
+### 3. Aménagements pour la navigation aux abords des usines hydrauliques
 
-###### Art. 26[^36]
+###### Art. 26[^39]
 
 <sup>1</sup> Les usines hydrauliques situées sur les cours d’eau mentionnés à l’art. 24, al. 1 et 2, doivent être conçues de manière à préserver la navigation actuelle et à permettre son extension, ou bien à permettre l’aménagement ultérieur de ces cours d’eau pour la navigation. En particulier, elles doivent réserver l’espace nécessaire à la construction d’installations pour la navigation à grand gabarit.
 
 <sup>2</sup> Le titulaire de droits d’utilisation de la force hydraulique a l’obligation de fournir la quantité d’eau nécessaire à l’exploitation des écluses. Si cette obligation restreint l’utilisation au-delà de ce qui est fixé dans la concession, la restriction doit être compensée par une indemnité. Si les parties ne parviennent pas à s’entendre, la concession doit être limitée par une expropriation proportionnelle à l’obligation du titulaire.
 
-#### 4. Décision d’aménager les voies navigables
+### 4. Décision d’aménager les voies navigables
 
-###### Art. 27[^37]
+###### Art. 27[^40]
 
 <sup>1</sup> L’aménagement des sections de cours d’eau mentionnées à l’art. 24, al. 2, pour la navigation doit faire l’objet d’un arrêté fédéral sujet au référendum facultatif.
 
 <sup>2</sup> Aucun traité international en la matière ne peut être approuvé avant l’entrée en vigueur de l’arrêté fédéral.
 
-### V. Flottage
+## V. Flottage
 
 ###### Art. 28
 
 <sup>1</sup> Celui qui construit une usine est tenu d’établir et de desservir les installations nécessaires au flottage, si les frais qui en résultent sont proportionnés à l’importance du flottage.
 
-<sup>2</sup> Le propriétaire d’une usine existante ne peut être astreint à construire des installations servant au flottage et à les desservir que moyennant une indemnité équitable. …[^38]
+<sup>2</sup> Le propriétaire d’une usine existante ne peut être astreint à construire des installations servant au flottage et à les desservir que moyennant une indemnité équitable. …[^41]
 
-### VI. Hydrométrie
+## VI. Hydrométrie
 
-#### 1. Collecte des données de base
+### 1. Collecte des données de base
 
-###### Art. 29[^39]
+###### Art. 29[^42]
 
 <sup>1</sup> La Confédération et les cantons ont le droit d’effectuer des relevés hydrométriques dans les cours d’eau privés et publics et d’exécuter les travaux nécessaires à cet effet, en particulier d’installer des stations de mesures. Si besoin est, ils peuvent acquérir les droits et les biens-fonds nécessaires par la voie de l’expropriation. Les cantons peuvent exproprier selon le droit fédéral.
 
@@ -335,11 +335,11 @@ Dans la perspective d’aménager, pour la navigation, les cours d’eau cités 
 
 <sup>3</sup> La Confédération peut effectuer les relevés prévus à l’al. 2 en accord avec le détenteur de l’installation. S’ils sont nécessaires du fait de l’installation, son détenteur en supporte les coûts; à défaut, les frais sont supportés par la collectivité publique qui les a ordonnés.
 
-<sup>4</sup> Les relevés prévus par la loi fédérale du 24 janvier 1991[^40] sur la protection des eaux demeurent réservés.
+<sup>4</sup> Les relevés prévus par la loi fédérale du 24 janvier 1991[^43] sur la protection des eaux demeurent réservés.
 
-#### 2. Statistiques et recherches
+### 2. Statistiques et recherches
 
-###### Art. 29a[^41]
+###### Art. 29a[^44]
 
 <sup>1</sup> La Confédération établit, en collaboration avec les cantons, les statistiques nécessaires à l’exécution de la présente loi. Elle élabore en particulier des tableaux sur l’ensemble des aménagements hydro-électriques existants ainsi que sur l’ensemble des prélèvements et restitutions d’eau.
 
@@ -353,19 +353,19 @@ Elle effectue des recherches:
 
 <sup>3</sup> Elle rend les résultats accessibles au public sous une forme appropriée.
 
-### VII. Droit d’accès des autorités
+## VII. Droit d’accès des autorités
 
-###### Art. 30
+###### Art. 30[^45]
 
-Les usiniers et les riverains sont tenus d’accorder le libre accès de leurs installations aux fonctionnaires cantonaux et fédéraux qui assurent la police des eaux, de la pêche et de la navigation, ainsi que le service hydrométrique.
+Les usiniers et les riverains sont tenus d’accorder le libre accès de leurs installations aux autorités qui assurent la police des eaux et de la navigation, la surveillance de la pêche ainsi que la protection contre les crues et le service hydrométrique.
 
-### VIII. Registre des droits d’eau
+## VIII. Registre des droits d’eau
 
 ###### Art. 31
 
 <sup>1</sup> Les cantons tiennent un registre des droits d’eau et des installations qui intéressent l’utilisation des forces hydrauliques.
 
-<sup>2</sup> Le département édicte les dispositions nécessaires à l’organisation et à la tenue de ce registre.[^42]
+<sup>2</sup> Le département édicte les dispositions nécessaires à l’organisation et à la tenue de ce registre.[^46]
 
 ## B. Rapports des usagers entre eux
 
@@ -377,9 +377,9 @@ Les usiniers et les riverains sont tenus d’accorder le libre accès de leurs i
 
 <sup>1</sup> Les usagers peuvent exiger que, dans la régularisation du niveau et du débit du cours d’eau, ainsi que dans l’exercice des droits d’utilisation, il soit tenu compte, autant que possible, des intérêts de chacun d’eux.
 
-<sup>2</sup> Les détails de l’utilisation des cours d’eau, spécialement la retenue des eaux et l’enlèvement des objets charriés, sont réglés par les cantons dans les limites des droits acquis; toutefois, si les installations intéressées empruntent le territoire de plusieurs cantons ou si les cours d’eau touchent à la frontière nationale, les prescriptions sont édictées par le département.[^43]
+<sup>2</sup> Les détails de l’utilisation des cours d’eau, spécialement la retenue des eaux et l’enlèvement des objets charriés, sont réglés par les cantons dans les limites des droits acquis; toutefois, si les installations intéressées empruntent le territoire de plusieurs cantons ou si les cours d’eau touchent à la frontière nationale, les prescriptions sont édictées par le département.[^47]
 
-<sup>3</sup> Si l’autorité n’arrive pas à concilier les intérêts des usagers sans toucher à des droits acquis, elle peut, sur demande, en restreindre l’exercice moyennant une indemnité à payer par les usagers qui sont avantagés de ce chef. La décision de l’autorité cantonale fixant l’indemnité peut être attaquée en dernière instance devant une autorité judiciaire, selon le droit cantonal.[^44]
+<sup>3</sup> Si l’autorité n’arrive pas à concilier les intérêts des usagers sans toucher à des droits acquis, elle peut, sur demande, en restreindre l’exercice moyennant une indemnité à payer par les usagers qui sont avantagés de ce chef. La décision de l’autorité cantonale fixant l’indemnité peut être attaquée en dernière instance devant une autorité judiciaire, selon le droit cantonal.[^48]
 
 #### b. Contribution obligatoire
 
@@ -387,7 +387,7 @@ Les usiniers et les riverains sont tenus d’accorder le libre accès de leurs i
 
 <sup>1</sup> Si des usiniers retirent un profit durable et important d’installations que des tiers ont établies à leurs frais, ils peuvent être astreints par ces tiers à contribuer aux frais de construction et d’entretien, à condition toutefois qu’ils profitent effectivement des avantages obtenus et que la contribution n’excède pas la valeur des bénéfices qu’ils réalisent. Elle peut consister en un capital ou en une redevance périodique.
 
-<sup>2</sup> Les contributions sont fixées par l’autorité cantonale ou, s’il s’agit d’usines intéressant plusieurs cantons, par le département.[^45]
+<sup>2</sup> Les contributions sont fixées par l’autorité cantonale ou, s’il s’agit d’usines intéressant plusieurs cantons, par le département.[^49]
 
 <sup>3</sup> L’autorité compétente peut, si les circonstances l’exigent, ordonner en tout temps la constitution d’une société de tous les intéressés.
 
@@ -407,7 +407,7 @@ Les usagers peuvent se constituer en société coopérative, pour établir en co
 
 <sup>1</sup> Tout usager qui justifie de son intérêt a le droit de faire partie de la société coopérative.
 
-<sup>2</sup> Les contestations relatives à l’admission d’un sociétaire, à sa participation aux charges, aux avantages et, le cas échéant, à la revision des statuts, relèvent de l’autorité cantonale ou, si les usines sont situées dans des cantons différents, du département.[^46]
+<sup>2</sup> Les contestations relatives à l’admission d’un sociétaire, à sa participation aux charges, aux avantages et, le cas échéant, à la revision des statuts, relèvent de l’autorité cantonale ou, si les usines sont situées dans des cantons différents, du département.[^50]
 
 <sup>3</sup> Les autres contestations entre sociétaires sont du ressort des tribunaux ordinaires.
 
@@ -417,7 +417,7 @@ Les usagers peuvent se constituer en société coopérative, pour établir en co
 
 ###### Art. 36
 
-<sup>1</sup> Si plusieurs usagers ont un avantage notable à former une société, l’autorité cantonale peut ordonner la constitution de la société. Ce droit appartient au département si les droits d’utilisation intéressent le territoire de plusieurs cantons et que ceux-ci ne puissent s’entendre.[^47]
+<sup>1</sup> Si plusieurs usagers ont un avantage notable à former une société, l’autorité cantonale peut ordonner la constitution de la société. Ce droit appartient au département si les droits d’utilisation intéressent le territoire de plusieurs cantons et que ceux-ci ne puissent s’entendre.[^51]
 
 <sup>2</sup> Cette mesure ne sera prise qu’à la requête de la majorité des intéressés, représentant la majeure partie de la force, et à la condition que les installations communes n’imposent à aucun des participants des charges excédant ses ressources.
 
@@ -445,9 +445,9 @@ Les usagers peuvent se constituer en société coopérative, pour établir en co
 
 <sup>1</sup> Les concessions de droits d’eau sont accordées par l’autorité compétente du canton dans le territoire duquel se trouve la section de cours d’eau à utiliser.
 
-<sup>2</sup> Si une section de cours d’eau emprunte le territoire de plusieurs cantons, les droits d’eau sont octroyés par les cantons intéressés. Si ceux-ci ne peuvent s’entendre dans un délai raisonnable, le département octroie la concession. Il statue de même sur les contestations qui s’élèvent entre cantons relativement à l’étendue des droits que la concession leur réserve et à la façon de les exercer en commun.[^48]
+<sup>2</sup> Si une section de cours d’eau emprunte le territoire de plusieurs cantons, les droits d’eau sont octroyés par les cantons intéressés. Si ceux-ci ne peuvent s’entendre dans un délai raisonnable, le département octroie la concession. Il statue de même sur les contestations qui s’élèvent entre cantons relativement à l’étendue des droits que la concession leur réserve et à la façon de les exercer en commun.[^52]
 
-<sup>3</sup> Enfin, le département octroie les droits d’eau sur les sections touchant à la frontière nationale.[^49]
+<sup>3</sup> Enfin, le département octroie les droits d’eau sur les sections touchant à la frontière nationale.[^53]
 
 ## B. Intérêt public
 
@@ -463,7 +463,7 @@ En statuant sur les demandes de concession, l’autorité tient compte de l’in
 
 <sup>1</sup> La concession est accordée à une personne physique ou morale nominalement désignée ou à une communauté de personnes.
 
-<sup>2</sup> à <sup>4</sup> …[^50]
+<sup>2 à <sup>4</sup></sup> …[^54]
 
 ### II. En cas de compétition
 
@@ -479,7 +479,7 @@ En cas de compétition, la préférence est donnée à l’entreprise qui sert l
 
 <sup>2</sup> L’agrément ne peut être refusé si l’acquéreur satisfait à toutes les exigences de la concession et si le transfert n’est pas contraire à l’intérêt public.
 
-<sup>3</sup> …[^51]
+<sup>3</sup> …[^55]
 
 ## D. Droit du concessionnaire
 
@@ -491,17 +491,17 @@ En cas de compétition, la préférence est donnée à l’entreprise qui sert l
 
 <sup>2</sup> Une fois concédé, le droit d’utilisation ne peut être retiré ou restreint sauf pour cause d’utilité publique et moyennant indemnité
 
-<sup>3</sup> …[^52]
+<sup>3</sup> …[^56]
 
 ### II. Restriction du fait de travaux publics
 
 ###### Art. 44
 
-<sup>1</sup> Si l’utilisation de la force est entravée de façon permanente par des travaux publics modifiant le cours d’eau, le concessionnaire a droit à une indemnité à moins qu’il ne puisse, sans frais excessifs, adapter son usine au cours d’eau modifié. L’autorité qui fait exécuter les travaux fixe l’indemnité en se fondant sur la prétention émise par le concessionnaire.[^53]
+<sup>1</sup> Si l’utilisation de la force est entravée de façon permanente par des travaux publics modifiant le cours d’eau, le concessionnaire a droit à une indemnité à moins qu’il ne puisse, sans frais excessifs, adapter son usine au cours d’eau modifié. L’autorité qui fait exécuter les travaux fixe l’indemnité en se fondant sur la prétention émise par le concessionnaire.[^57]
 
 <sup>2</sup> Si la construction ou l’exploitation d’une usine sont entravées ou interrompues temporairement par des travaux de correction du cours d’eau, ou par d’autres travaux de la police des eaux, le concessionnaire n’a droit à aucune indemnité, à moins que ces travaux ne soient prolongés sans nécessité.
 
-<sup>3</sup> …[^54]
+<sup>3</sup> …[^58]
 
 ### III. Rapports avec les tiers
 
@@ -519,17 +519,17 @@ La concession ne porte pas atteinte aux droits privés des tiers ou aux concessi
 
 <sup>1</sup> Si des motifs d’utilité publique l’exigent, l’autorité concédante doit accorder au concessionnaire le droit d’exproprier les biens-fonds et les droits réels nécessaires à la construction, à la transformation ou à l’agrandissement de son usine, ainsi que les droits d’utilisation qui s’y opposent.
 
-<sup>2</sup> Les contestations relatives à l’exercice du droit d’expropriation sont tranchées par l’autorité concédante, à moins qu’il ne s’agisse d’exproprier un droit d’utilisation qu’elle a concédé elle-même; dans ce cas, les contestations relèvent du département.[^55]
+<sup>2</sup> Les contestations relatives à l’exercice du droit d’expropriation sont tranchées par l’autorité concédante, à moins qu’il ne s’agisse d’exproprier un droit d’utilisation qu’elle a concédé elle-même; dans ce cas, les contestations relèvent du département.[^59]
 
-<sup>3</sup> Si des immeubles nécessaires à la réalisation des travaux sont situés dans un canton autre que celui qui a octroyé la concession, le droit d’expropriation est accordé par le département.[^56]
+<sup>3</sup> Si des immeubles nécessaires à la réalisation des travaux sont situés dans un canton autre que celui qui a octroyé la concession, le droit d’expropriation est accordé par le département.[^60]
 
-<sup>4</sup> Si la concession est accordée par le département, celui qui la requiert dispose du droit d’expropriation prévu par la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)[^57].[^58]
+<sup>4</sup> Si la concession est accordée par le département, celui qui la requiert dispose du droit d’expropriation prévu par la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)[^61].[^62]
 
 ##### b. Droit applicable
 
-###### Art. 47[^59]
+###### Art. 47[^63]
 
-La procédure d’expropriation et l’indemnisation sont régies par la LEx[^60]; les dispositions contraires fixées dans la présente loi sont réservées.
+La procédure d’expropriation et l’indemnisation sont régies par la LEx[^64]; les dispositions contraires fixées dans la présente loi sont réservées.
 
 ## E. Obligations du concessionnaire
 
@@ -543,19 +543,19 @@ La procédure d’expropriation et l’indemnisation sont régies par la LEx[^60
 
 <sup>2</sup> La totalité de ces prestations ne doit pas grever sensiblement l’utilisation de la force.
 
-<sup>3</sup> Si les prestations grèvent d’une façon excessive l’utilisation de la force, le département peut, après avoir entendu le canton, fixer le maximum des charges du concessionnaire en plus de la redevance annuelle et des taxes.[^61] Il peut en réserver l’augmentation pour le cas où les circonstances se modifieraient sensiblement en faveur du concessionnaire.
+<sup>3</sup> Si les prestations grèvent d’une façon excessive l’utilisation de la force, le département peut, après avoir entendu le canton, fixer le maximum des charges du concessionnaire en plus de la redevance annuelle et des taxes.[^65] Il peut en réserver l’augmentation pour le cas où les circonstances se modifieraient sensiblement en faveur du concessionnaire.
 
 #### 2. Taxes et redevance annuelle
 
 ##### a. En général
 
-###### Art. 49[^62]
+###### Art. 49[^66]
 
-<sup>1</sup> La redevance hydraulique annuelle ne peut excéder 110 francs par kilowatt théorique jusqu’à fin 2030. Sur ce montant, la Confédération peut percevoir au plus 1 franc par kilowatt théorique afin de financer les montants compensatoires alloués aux cantons et aux communes en vertu de l’art. 22, al. 3 à 5.[^63]
+<sup>1</sup> La redevance hydraulique annuelle ne peut excéder 110 francs par kilowatt théorique jusqu’à fin 2030. Sur ce montant, la Confédération peut percevoir au plus 1 franc par kilowatt théorique afin de financer les montants compensatoires alloués aux cantons et aux communes en vertu de l’art. 22, al. 3 à 5.[^67]
 
-<sup>1bis</sup> En temps utile, le Conseil fédéral soumet à l’Assemblée fédérale un projet d’acte fixant le taux maximal de la redevance hydraulique applicable à partir du 1<sup>er</sup> janvier 2031.[^64]
+<sup>1bis</sup> En temps utile, le Conseil fédéral soumet à l’Assemblée fédérale un projet d’acte fixant le taux maximal de la redevance hydraulique applicable à partir du 1<sup>er</sup> janvier 2031.[^68]
 
-<sup>2</sup> Les aménagements hydro-électriques faisant l’objet d’une concession et l’énergie qu’ils produisent ne peuvent être grevés d’impôts spéciaux.[^65] Toutefois, si la législation cantonale fixe une redevance maximum inférieure au taux admis par les prescriptions fédérales, le canton peut percevoir un impôt spécial, pourvu que les deux taxes réunies n’excèdent pas ce taux.
+<sup>2</sup> Les aménagements hydro-électriques faisant l’objet d’une concession et l’énergie qu’ils produisent ne peuvent être grevés d’impôts spéciaux.[^69] Toutefois, si la législation cantonale fixe une redevance maximum inférieure au taux admis par les prescriptions fédérales, le canton peut percevoir un impôt spécial, pourvu que les deux taxes réunies n’excèdent pas ce taux.
 
 <sup>3</sup> La taxe de concession, la redevance annuelle et les autres prestations ne seront pas plus élevées pour l’énergie dérivée dans d’autres cantons que pour l’énergie employée dans le canton même.
 
@@ -571,22 +571,22 @@ La procédure d’expropriation et l’indemnisation sont régies par la LEx[^60
 
 ##### b<sup>bis</sup>. Réduction en cas d’octroi de contributions d’investissement
 
-###### Art. 50a[^66]
+###### Art. 50a[^70]
 
 <sup>1</sup>
 
-Les réductions suivantes s’appliquent aux aménagements hydro-électriques pour lesquels une contribution d’investissement est versée conformément à l’art. 26 de la loi du 30 septembre 2016 sur l’énergie (LEne)[^67]:
+Les réductions suivantes s’appliquent aux aménagements hydro-électriques pour lesquels une contribution d’investissement est versée conformément à l’art. 26 de la loi du 30 septembre 2016 sur l’énergie (LEne)[^71]:
 
 - a. aucune redevance hydraulique ne peut être perçue sur la puissance théorique totale d’une nouvelle installation (art. 24, al. 1, let. b, ch. 1, LEne) pendant le délai accordé pour sa construction et pendant les dix ans qui suivent sa mise en service;
 - b. aucune redevance hydraulique ne peut être perçue sur la puissance théorique supplémentaire d’une installation existante qui a été notablement agrandie ou rénovée (art. 24, al. 1, let. b, ch. 2, LEne) pendant les dix ans qui suivent sa mise en service.
 
 <sup>2</sup> Les réductions s’appliquent aussi aux impôts spéciaux mentionnés à l’art. 49, al. 2.
 
-##### c. Calcul de la redevance maximum exigible[^68]
+##### c. Calcul de la redevance maximum exigible[^72]
 
 ###### Art. 51
 
-<sup>1</sup> La puissance théorique déterminante pour le calcul de la redevance est la puissance théorique moyenne de l’eau, calculée d’après les hauteurs de chute et les débits utilisables.[^69]
+<sup>1</sup> La puissance théorique déterminante pour le calcul de la redevance est la puissance théorique moyenne de l’eau, calculée d’après les hauteurs de chute et les débits utilisables.[^73]
 
 <sup>2</sup> La hauteur de chute utilisable est définie par la différence des niveaux d’eau mesurés entre la prise d’eau et le point de déversement dans le cours d’eau public.
 
@@ -596,13 +596,13 @@ Les réductions suivantes s’appliquent aux aménagements hydro-électriques po
 
 #### 3. Concessions fédérales
 
-###### Art. 52[^70]
+###### Art. 52[^74]
 
 Si la concession est accordée par le département, celui-ci fixe, après avoir entendu les cantons et en tenant compte équitablement de leur législation, les prestations dues à chacun d’eux.
 
 #### 4. émoluments en cas de concessions fédérales
 
-###### Art. 52a[^71]
+###### Art. 52a[^75]
 
 La Confédération perçoit des émoluments pour la surveillance exercée sur les aménagements hydro-électriques internationaux et pour la couverture des dépenses administratives.
 
@@ -618,7 +618,7 @@ La Confédération perçoit des émoluments pour la surveillance exercée sur le
 
 ### I. Dispositions obligatoires
 
-###### Art. 54[^72]
+###### Art. 54[^76]
 
 Toute concession doit indiquer:
 
@@ -644,7 +644,7 @@ Outre les dispositions obligatoires, les concessions peuvent contenir d’autres
 - b. sur la justification du capital de construction, ainsi que sur les comptes de construction et d’exploitation;
 - c. sur la participation de la communauté concédante à l’administration et sur sa part aux bénéfices;
 - d. sur les tarifs pour la vente de l’énergie, sur la cession de l’énergie à titre gratuit ou à prix réduit, sur la réduction des prix de vente en raison du rendement financier et sur l’alimentation d’une région en énergie;
-- e.[^73] …
+- e.[^77] …
 
 ### III. Comptabilité
 
@@ -664,13 +664,13 @@ Le Conseil fédéral peut établir, dans les limites de la présente loi, des di
 
 ## G. Durée de la concession
 
-###### Art. 58[^74]
+###### Art. 58[^78]
 
 La durée de la concession est de quatre-vingts ans au plus, à compter de la mise en service de l’aménagement. L’art. 58*a*, al. 2, demeure réservé.
 
 ## G<sup>bis</sup>. Renouvellement de la concession
 
-###### Art. 58a[^75]
+###### Art. 58a[^79]
 
 <sup>1</sup> Le renouvellement peut avoir lieu à l’expiration de la concession ou avant cette date.
 
@@ -680,7 +680,7 @@ La durée de la concession est de quatre-vingts ans au plus, à compter de la mi
 
 <sup>4</sup> La durée maximale d’une concession renouvelée avant son échéance se compte à partir du jour de l’entrée en vigueur convenue avec le concessionnaire. Cette dernière doit avoir lieu au plus tard 25 ans après la décision d’octroi de la concession.
 
-<sup>5</sup> L’état initial au sens de l’art. 10*b*, al. 2, let. a, de la loi du 7 octobre 1983 sur la protection de l’environnement[^76] à prendre en considération pour définir des mesures de protection, de reconstitution et de remplacement selon la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^77] est l’état existant au moment du dépôt de la demande.[^78]
+<sup>5</sup> L’état initial au sens de l’art. 10*b*, al. 2, let. a, de la loi du 7 octobre 1983 sur la protection de l’environnement[^80] à prendre en considération pour définir des mesures de protection, de reconstitution et de remplacement selon la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^81] est l’état existant au moment du dépôt de la demande.[^82]
 
 ## H. Immatriculation au registre foncier
 
@@ -700,9 +700,9 @@ Les concessions octroyées pour trente ans au moins peuvent être immatriculées
 
 <sup>3</sup> La publication ne peut entraîner la perte des droits qui n’auraient pas été déclarés en temps utile.
 
-<sup>3bis</sup> La concession peut être octroyée sans appel d’offres. La procédure d’octroi des concessions doit être transparente et non-discriminatoire.[^79]
+<sup>3bis</sup> La concession peut être octroyée sans appel d’offres. La procédure d’octroi des concessions doit être transparente et non-discriminatoire.[^83]
 
-<sup>3ter</sup> Une procédure simplifiée est prévue pour les projets qui affectent un espace limité, ne concernent qu’un ensemble restreint et clairement défini de personnes et dont les effets sont moindres. Lorsqu’ils renoncent à l’enquête publique visée à l’al. 2, les cantons garantissent que les personnes concernées peuvent néanmoins faire valoir leurs droits.[^80]
+<sup>3ter</sup> Une procédure simplifiée est prévue pour les projets qui affectent un espace limité, ne concernent qu’un ensemble restreint et clairement défini de personnes et dont les effets sont moindres. Lorsqu’ils renoncent à l’enquête publique visée à l’al. 2, les cantons garantissent que les personnes concernées peuvent néanmoins faire valoir leurs droits.[^84]
 
 <sup>4</sup> Le Conseil fédéral peut édicter d’autres dispositions de procédure.
 
@@ -712,19 +712,19 @@ Les concessions octroyées pour trente ans au moins peuvent être immatriculées
 
 <sup>1</sup> Si la concession intéresse plusieurs cantons, chacun d’eux appliquera sa propre procédure.
 
-<sup>2</sup> En cas de contestation, le département statue.[^81]
+<sup>2</sup> En cas de contestation, le département statue.[^85]
 
 ### III. Concessions fédérales
 
 #### 1. Compétences
 
-###### Art. 62[^82]
+###### Art. 62[^86]
 
 <sup>1</sup> Lorsqu’il octroie la concession, le département statue également sur l’approbation des plans nécessaires à la construction ou à la modification des installations.
 
-<sup>2</sup> La procédure de concession est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^83], pour autant que la présente loi n’en dispose pas autrement. Si une expropriation est nécessaire, la loi LEx[^84] s’applique au surplus.[^85]
+<sup>2</sup> La procédure de concession est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^87], pour autant que la présente loi n’en dispose pas autrement. Si une expropriation est nécessaire, la loi LEx[^88] s’applique au surplus.[^89]
 
-<sup>2bis</sup> La concession peut être octroyée sans appel d’offres. La procédure d’octroi des concessions doit être transparente et non-discriminatoire.[^86]
+<sup>2bis</sup> La concession peut être octroyée sans appel d’offres. La procédure d’octroi des concessions doit être transparente et non-discriminatoire.[^90]
 
 <sup>3</sup> La concession couvre toutes les autorisations requises par le droit fédéral.
 
@@ -734,13 +734,13 @@ Les concessions octroyées pour trente ans au moins peuvent être immatriculées
 
 ##### a. Ouverture
 
-###### Art. 62a[^87]
+###### Art. 62a[^91]
 
 La demande de concession doit être adressée avec les documents requis à l’office. Ce dernier vérifie si le dossier est complet et, au besoin, le fait compléter.
 
 ##### b. Piquetage
 
-###### Art. 62b[^88]
+###### Art. 62b[^92]
 
 <sup>1</sup> Avant la mise à l’enquête de la demande, le requérant doit marquer sur le terrain par un piquetage, et pour les bâtiments par des gabarits, les modifications requises par l’ouvrage projeté.
 
@@ -748,43 +748,43 @@ La demande de concession doit être adressée avec les documents requis à l’o
 
 ##### c. Consultation, publication et mise à l’enquête
 
-###### Art. 62c[^89]
+###### Art. 62c[^93]
 
 <sup>1</sup> L’office transmet la demande aux cantons concernés et les invite à se prononcer dans les trois mois. Si la situation le justifie, il peut exceptionnellement prolonger ce délai.
 
 <sup>2</sup> La demande doit être publiée dans les organes officiels des cantons et des communes concernés et mise à l’enquête pendant 30 jours.
 
-<sup>3</sup> …[^90]
+<sup>3</sup> …[^94]
 
 ##### d. …
 
-###### Art. 62d[^91]
+###### Art. 62d[^95]
 
 ##### e. Opposition
 
-###### Art. 62e[^92]
+###### Art. 62e[^96]
 
-<sup>1</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^93] peut faire opposition auprès de l’office pendant le délai de mise à l’enquête.[^94] Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
+<sup>1</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^97] peut faire opposition auprès de l’office pendant le délai de mise à l’enquête.[^98] Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
 
-<sup>2</sup> Quiconque a qualité de partie en vertu de la LEx[^95] peut faire valoir toutes les demandes visées à l’art. 33 LEx pendant le délai de mise à l’enquête.[^96]
+<sup>2</sup> Quiconque a qualité de partie en vertu de la LEx[^99] peut faire valoir toutes les demandes visées à l’art. 33 LEx pendant le délai de mise à l’enquête.[^100]
 
 <sup>3</sup> Les communes font valoir leurs droits par voie d’opposition.
 
 ##### f. élimination des divergences au sein de l’administration fédérale
 
-###### Art. 62f [^97]
+###### Art. 62f [^101]
 
-La procédure d’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^98].
+La procédure d’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^102].
 
 #### 3. Décision
 
-###### Art. 62g[^99]
+###### Art. 62g[^103]
 
 Lorsqu’il octroie la concession, le département statue également sur les oppositions en matière d’expropriation.
 
 #### 4. Procédure simplifiée
 
-###### Art. 62h[^100]
+###### Art. 62h[^104]
 
 <sup>1</sup>
 
@@ -800,19 +800,19 @@ La procédure simplifiée s’applique:
 
 <sup>4</sup> Au surplus, la procédure ordinaire d’octroi de la concession est applicable. En cas de doute, cette dernière est appliquée.
 
-#### 5. Procédures de conciliation et d’estimation; envoi en possession anticipé[^101]
+#### 5. Procédures de conciliation et d’estimation; envoi en possession anticipé[^105]
 
-###### Art. 62i[^102]
+###### Art. 62i[^106]
 
-<sup>1</sup> Après clôture de la procédure de concession, des procédures de conciliation et d’estimation sont ouvertes, au besoin, devant la commission fédérale d’estimation (commission d’estimation), conformément à la LEx[^103].[^104]
+<sup>1</sup> Après clôture de la procédure de concession, des procédures de conciliation et d’estimation sont ouvertes, au besoin, devant la commission fédérale d’estimation (commission d’estimation), conformément à la LEx[^107].[^108]
 
-<sup>2</sup> …[^105]
+<sup>2</sup> …[^109]
 
 <sup>3</sup> Le président de la commission d’estimation peut autoriser l’envoi en possession anticipé lorsque la décision d’octroi de la concession est exécutoire. L’expropriant est présumé subir un préjudice sérieux s’il ne bénéficie pas de l’entrée en possession anticipée. Au surplus, l’art. 76 LEx est applicable.
 
 #### 6. Participation des cantons
 
-###### Art. 62k[^106]
+###### Art. 62k[^110]
 
 <sup>1</sup> Lorsque la construction d’installations, notamment l’excavation de galeries et de cavernes, produit une quantité considérable de matériaux qui ne peuvent être ni recyclés ni entreposés à proximité de l’installation, les cantons concernés désignent les sites nécessaires à leur élimination.
 
@@ -822,7 +822,7 @@ La procédure simplifiée s’applique:
 
 ### I. Rachat
 
-###### Art. 63[^107]
+###### Art. 63[^111]
 
 <sup>1</sup> La communauté qui dispose de la force d’un cours d’eau peut se réserver un droit de rachat lors de l’octroi de la concession.
 
@@ -876,9 +876,9 @@ Lorsqu’une usine fait retour à la communauté concédante, celle-ci a le droi
 
 <sup>3</sup> Le concessionnaire est tenu de maintenir en état d’être exploitées, les installations soumises au droit de retour.
 
-<sup>4</sup> Lorsque l’installation fait retour à la communauté concédante, le concessionnaire est dédommagé des investissements de modernisation et d’agrandissement, pour autant qu’il ait procédé à la modernisation ou à l’agrandissement en accord avec la communauté titulaire du droit de retour. Le dédommagement correspond au plus à la valeur résiduelle de l’investissement, compte tenu des taux d’amortissement usuels dans la branche et des fluctuations monétaires.[^108]
+<sup>4</sup> Lorsque l’installation fait retour à la communauté concédante, le concessionnaire est dédommagé des investissements de modernisation et d’agrandissement, pour autant qu’il ait procédé à la modernisation ou à l’agrandissement en accord avec la communauté titulaire du droit de retour. Le dédommagement correspond au plus à la valeur résiduelle de l’investissement, compte tenu des taux d’amortissement usuels dans la branche et des fluctuations monétaires.[^112]
 
-<sup>5</sup> La communauté titulaire du droit de retour peut, avec l’assentiment du concessionnaire, apporter la valeur du droit de retour comme participation dans l’entreprise existante. Elle peut l’utiliser de toute autre façon conforme à l’intérêt public.[^109]
+<sup>5</sup> La communauté titulaire du droit de retour peut, avec l’assentiment du concessionnaire, apporter la valeur du droit de retour comme participation dans l’entreprise existante. Elle peut l’utiliser de toute autre façon conforme à l’intérêt public.[^113]
 
 ##### b. Cours d’eau intercantonaux
 
@@ -886,7 +886,7 @@ Lorsqu’une usine fait retour à la communauté concédante, celle-ci a le droi
 
 <sup>1</sup> Si les sections de cours d’eau utilisées empruntent le territoire de plusieurs cantons, les installations soumises au droit de retour deviennent la copropriété de ces cantons. La part de chaque canton est fixée dans la proportion où il contribue à créer la force.
 
-<sup>2</sup> Si les cantons ne peuvent s’entendre sur l’usage des installations et sur la part de chacun d’eux, le département statue (art. 6).[^110]
+<sup>2</sup> Si les cantons ne peuvent s’entendre sur l’usage des installations et sur la part de chacun d’eux, le département statue (art. 6).[^114]
 
 #### 3. Par suite d’expiration, de caducité ou de renonciation
 
@@ -900,7 +900,7 @@ Lorsqu’une usine fait retour à la communauté concédante, celle-ci a le droi
 
 ### V. Travaux de transformation avant l’expiration de la concession
 
-###### Art. 69a[^111]
+###### Art. 69a[^115]
 
 Au cours des dix années qui précèdent l’expiration de la concession, le concessionnaire doit, moyennant indemnité pleine et entière, entreprendre tous les travaux de transformation, en particulier de modernisation et d’agrandissement de l’installation, qui sont prescrits par l’autorité qui octroie ou qui approuve la concession, dans la perspective de la transmission de l’aménagement à un autre exploitant.
 
@@ -914,11 +914,11 @@ Les contestations entre le concessionnaire et d’autres usagers du même cours 
 
 ### II. Entre l’autorité concédante et le concessionnaire
 
-###### Art. 71[^112]
+###### Art. 71[^116]
 
 <sup>1</sup> Sauf disposition contraire de la présente loi ou de l’acte de concession, les contestations entre le concessionnaire et l’autorité concédante au sujet des droits et des obligations découlant de la concession relèvent en première instance de l’autorité judiciaire cantonale, en seconde instance du Tribunal fédéral.
 
-<sup>2</sup> Si la concession a été accordée par plusieurs cantons, par le Conseil fédéral ou par le département, ce dernier rend une décision en cas de litige. Cette décision est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^113]
+<sup>2</sup> Si la concession a été accordée par plusieurs cantons, par le Conseil fédéral ou par le département, ce dernier rend une décision en cas de litige. Cette décision est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^117]
 
 # Chapitre IV Dispositions d’exécution et dispositions transitoires
 
@@ -932,11 +932,11 @@ Les contestations entre le concessionnaire et d’autres usagers du même cours 
 
 <sup>2</sup> Il désigne par voie d’ordonnance les dispositions de la présente loi qui ne sont pas applicables aux petites usines hydrauliques.
 
-<sup>3</sup> …[^114]
+<sup>3</sup> …[^118]
 
 ### II. Commission d’économie des eaux
 
-###### Art. 73[^115]
+###### Art. 73[^119]
 
 Le département nomme une commission chargée d’étudier les questions d’ordre général ou particulier relatives à l’économie des eaux et de lui présenter des préavis; les attributions et l’organisation de cette commission sont déterminées par un règlement.
 
@@ -946,17 +946,17 @@ Le département nomme une commission chargée d’étudier les questions d’ord
 
 ###### Art. 74
 
-<sup>1</sup> Les art. 7*a*, 8, 9, 12 à 16 et le chapitre II sont applicables à tous les droits d’eau existants.[^116]
+<sup>1</sup> Les art. 7*a*, 8, 9, 12 à 16 et le chapitre II sont applicables à tous les droits d’eau existants.[^120]
 
 <sup>2</sup> Sont applicables aux droits d’eau constitués antérieurement au 25 octobre 1908, les dispositions du chapitre III concernant: les travaux publics entravant l’exploitation d’une usine (art. 44), le droit d’expropriation (art. 46, 47), la fourniture d’eau pour des services publics (art. 53) et les contestations (art. 70 et 71). Toutefois si, postérieurement à cette date, un supplément de force est concédé au propriétaire d’une ancienne usine, les dispositions de la présente loi sur les prestations périodiques sont applicables à la force supplémentaire.
 
-<sup>3</sup> …[^117]
+<sup>3</sup> …[^121]
 
-<sup>3bis</sup> L’art. 49, al. 1 est applicable dans la mesure où il ne porte pas atteinte à des droits acquis.[^118]
+<sup>3bis</sup> L’art. 49, al. 1 est applicable dans la mesure où il ne porte pas atteinte à des droits acquis.[^122]
 
 <sup>4</sup> L’art. 50 n’est pas applicable aux droits d’eau accordés entre le 25 octobre 1908 et l’entrée en vigueur de la présente loi.
 
-<sup>5</sup> …[^119]
+<sup>5</sup> …[^123]
 
 ### II. Mesures d’exécution des cantons
 
@@ -970,7 +970,7 @@ Le département nomme une commission chargée d’étudier les questions d’ord
 
 ### III. Dispositions transitoires relatives à la modification du 18 juin 1999
 
-###### Art. 75a[^120]
+###### Art. 75a[^124]
 
 Les anciennes règles de procédure s’appliquent:
 
@@ -983,7 +983,7 @@ Les anciennes règles de procédure s’appliquent:
 
 Le Conseil fédéral fixe l’époque de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1918[^121]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1918[^125]
 
 [^1]: Introduit par le ch. I 1 de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5061; FF 2009 1019, 1045; 2010 321).
 [^2]: Introduite par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
@@ -1010,99 +1010,103 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1918[^121]
 [^23]: Introduit par le ch. I de la LF du 21 déc. 1967, en vigueur depuis le 1er juil. 1968 (RO 1968 841; FF 1967 I 1037).
 [^24]: Abrogé par l’annexe ch. 29 de la LF du 4 oct. 1991, avec effet au 1er janv. 1994 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
 [^25]: Phrase abrogée par l’annexe ch. 29 de la LF du 4 oct. 1991, avec effet au 1er janv. 1994 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
-[^26]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^26]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur depuis le 1er août 2025 (RO 2025 430; FF 2023 858).
 [^27]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
 [^28]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
 [^29]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^30]: Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des eaux, en vigueur depuis le 1er nov. 1992 (RO 1992 1860; FF 1987 II 1081).
-[^31]: Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des eaux (RO 1992 1860; FF 1987 II 1081). Abrogé par le ch. II 15 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^32]: Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des eaux, en vigueur depuis le 1er nov. 1992 (RO 1992 1860; FF 1987 II 1081).
-[^33]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^34]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^35]: RS 700
+[^30]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur depuis le 1er août 2025 (RO 2025 430; FF 2023 858).
+[^31]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur depuis le 1er août 2025 (RO 2025 430; FF 2023 858).
+[^32]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^33]: Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des eaux, en vigueur depuis le 1er nov. 1992 (RO 1992 1860; FF 1987 II 1081).
+[^34]: Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des eaux (RO 1992 1860; FF 1987 II 1081). Abrogé par le ch. II 15 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^35]: Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des eaux, en vigueur depuis le 1er nov. 1992 (RO 1992 1860; FF 1987 II 1081).
 [^36]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
 [^37]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^38]: Phrase abrogée par l’annexe ch. 29 de la LF du 4 oct. 1991, avec effet au 1er janv. 1994 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
+[^38]: RS 700
 [^39]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^40]: RS 814.20
-[^41]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^40]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^41]: Phrase abrogée par l’annexe ch. 29 de la LF du 4 oct. 1991, avec effet au 1er janv. 1994 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
 [^42]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^43]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^44]: Nouvelle teneur de la phrase selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^45]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^43]: RS 814.20
+[^44]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^45]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur depuis le 1er août 2025 (RO 2025 430; FF 2023 858).
 [^46]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
 [^47]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^48]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^48]: Nouvelle teneur de la phrase selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
 [^49]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^50]: Abrogés par le ch. I de la LF du 13 déc. 1996, avec effet au 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^51]: Abrogé par le ch. I de la LF du 13 déc. 1996, avec effet au 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^52]: Abrogé par l’annexe ch. 29 de la LF du 4 oct. 1991, avec effet au 1er janv. 1994 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
-[^53]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
-[^54]: Abrogé par l’annexe ch. 29 de la LF du 4 oct. 1991 , avec effet au 1er janv. 1994 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
-[^55]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^56]: Nouvelle teneur selon le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^57]: RS 711
-[^58]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^59]: Nouvelle teneur selon le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^60]: RS 711
-[^61]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^62]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^63]: Nouvelle teneur selon le ch. II de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
-[^64]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (RO 2010 5061; FF 2009 1019, 1045; 2010 321). Nouvelle teneur selon le ch. II de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
-[^65]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3099; FF 2018 3539).
-[^66]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3099; FF 2018 3539).
-[^67]: RS 730.0
-[^68]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3099; FF 2018 3539).
+[^50]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^51]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^52]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^53]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^54]: Abrogés par le ch. I de la LF du 13 déc. 1996, avec effet au 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^55]: Abrogé par le ch. I de la LF du 13 déc. 1996, avec effet au 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^56]: Abrogé par l’annexe ch. 29 de la LF du 4 oct. 1991, avec effet au 1er janv. 1994 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
+[^57]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
+[^58]: Abrogé par l’annexe ch. 29 de la LF du 4 oct. 1991 , avec effet au 1er janv. 1994 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
+[^59]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^60]: Nouvelle teneur selon le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
+[^61]: RS 711
+[^62]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
+[^63]: Nouvelle teneur selon le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
+[^64]: RS 711
+[^65]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^66]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^67]: Nouvelle teneur selon le ch. II de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^68]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (RO 2010 5061; FF 2009 1019, 1045; 2010 321). Nouvelle teneur selon le ch. II de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
 [^69]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3099; FF 2018 3539).
-[^70]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^71]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^72]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^73]: Abrogée par le ch. I de la LF du 13 déc. 1996, avec effet au 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^70]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3099; FF 2018 3539).
+[^71]: RS 730.0
+[^72]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3099; FF 2018 3539).
+[^73]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3099; FF 2018 3539).
 [^74]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
 [^75]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^76]: RS 814.01
-[^77]: RS 451
-[^78]: Introduit par le ch. I de la LF du 20 déc. 2019, en vigueur depuis le 1er juil. 2020 (RO 2020 2049; FF 2019 5361 5571).
-[^79]: Introduit par le ch. I 1 de la LF du 23 déc. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 3229; FF 2011 2711 3659).
-[^80]: Introduit par l’annexe ch. II 6 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^81]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^82]: Nouvelle teneur selon le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^83]: RS 172.021
-[^84]: RS 711
-[^85]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^86]: Introduit par le ch. I 1 de la LF du 23 déc. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 3229; FF 2011 2711 3659).
-[^87]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^88]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^89]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^90]: Abrogé par l’annexe ch. 8 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^91]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision (RO 1999 3071; FF 1998 2221). Abrogé par l’annexe ch. 8 de la LF du 19 juin 2020 sur l’expropriation, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^76]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^77]: Abrogée par le ch. I de la LF du 13 déc. 1996, avec effet au 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^78]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^79]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^80]: RS 814.01
+[^81]: RS 451
+[^82]: Introduit par le ch. I de la LF du 20 déc. 2019, en vigueur depuis le 1er juil. 2020 (RO 2020 2049; FF 2019 5361 5571).
+[^83]: Introduit par le ch. I 1 de la LF du 23 déc. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 3229; FF 2011 2711 3659).
+[^84]: Introduit par l’annexe ch. II 6 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^85]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^86]: Nouvelle teneur selon le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
+[^87]: RS 172.021
+[^88]: RS 711
+[^89]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^90]: Introduit par le ch. I 1 de la LF du 23 déc. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 3229; FF 2011 2711 3659).
+[^91]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
 [^92]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^93]: RS 172.021
-[^94]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^95]: RS 711
-[^96]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^97]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^98]: RS 172.010
-[^99]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^100]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^101]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^102]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^103]: RS 711
-[^104]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^105]: Abrogé par l’annexe ch. 8 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^93]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
+[^94]: Abrogé par l’annexe ch. 8 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^95]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision (RO 1999 3071; FF 1998 2221). Abrogé par l’annexe ch. 8 de la LF du 19 juin 2020 sur l’expropriation, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^96]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
+[^97]: RS 172.021
+[^98]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^99]: RS 711
+[^100]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^101]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
+[^102]: RS 172.010
+[^103]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
+[^104]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
+[^105]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
 [^106]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^107]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^108]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^109]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^110]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^111]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^112]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^113]: Nouvelle teneur selon l’annexe ch. 67 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^114]: Abrogé par l’annexe ch. 67 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^115]: Nouvelle teneur selon l’annexe ch. II 4 de la LF du 22 mars 2002 sur l’adaptation des dip. du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003 (RO 2003 187; FF 2001 3657).
+[^107]: RS 711
+[^108]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^109]: Abrogé par l’annexe ch. 8 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^110]: Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
+[^111]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^112]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^113]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^114]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^115]: Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
 [^116]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^117]: Abrogé par le ch. I de la LF du 13 déc. 1996 , avec effet au 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^118]: Introduit par le ch. I de la LF du 8 oct. 1976 (RO 1977 171; FF 1975 II 2140). Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-[^119]: Disp. trans. sans objet.
-[^120]: Introduit par le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
-[^121]: ACF du 20 avril 1917
+[^117]: Nouvelle teneur selon l’annexe ch. 67 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^118]: Abrogé par l’annexe ch. 67 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^119]: Nouvelle teneur selon l’annexe ch. II 4 de la LF du 22 mars 2002 sur l’adaptation des dip. du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003 (RO 2003 187; FF 2001 3657).
+[^120]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^121]: Abrogé par le ch. I de la LF du 13 déc. 1996 , avec effet au 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^122]: Introduit par le ch. I de la LF du 8 oct. 1976 (RO 1977 171; FF 1975 II 2140). Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
+[^123]: Disp. trans. sans objet.
+[^124]: Introduit par le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071; FF 1998 2221).
+[^125]: ACF du 20 avril 1917
