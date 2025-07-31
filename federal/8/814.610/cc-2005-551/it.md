@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/551"
 title: "Ordinanza del 22 giugno 2005 sul traffico di rifiuti (OTRif)"
 short: "OTRif"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/551/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2005-551-20200101-it-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/551/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2005-551-20250801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul traffico di rifiuti
 
 (OTRif)
 
-del 22 giugno 2005 (Stato 1° gennaio 2020)
+del 22 giugno 2005 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -146,13 +146,13 @@ Le aziende fornitrici devono apporre sugli imballaggi adibiti al trasporto di ri
 
 <sup>2</sup>
 
-Sono esentate dall’obbligo d’autorizzazione:
+Sono esentati dall’obbligo d’autorizzazione:[^18]
 
 - a. le imprese che si limitano a raccogliere o a trasportare rifiuti speciali o altri rifiuti soggetti a controllo;
-- b. le imprese che ricevono esclusivamente pile o accumulatori che sono tenute a riprendere secondo l’allegato 2.15 dell’ordinanza del 18 maggio 2005[^18] sulla riduzione dei rischi inerenti ai prodotti chimici e che si limitano a depositare in modo provvisorio tali pile o accumulatori;
+- b. le imprese che ricevono esclusivamente pile o accumulatori che sono tenute a riprendere secondo l’allegato 2.15 dell’ordinanza del 18 maggio 2005[^19] sulla riduzione dei rischi inerenti ai prodotti chimici e che si limitano a depositare in modo provvisorio tali pile o accumulatori;
 - c. le imprese che si limitano a depositare in modo provvisorio altri rifiuti soggetti a controllo che sono tenute a riprendere in virtù di altre prescrizioni o che li riprendono nell’ambito di un accordo settoriale riconosciuto dall’autorità cantonale;
 - d. le imprese che riprendono come rifiuti dalle economie domestiche i prodotti che forniscono nella vendita al minuto e che si limitano a depositarli in modo provvisorio;
-- e. i posti di raccolta designati dalle autorità, che ricevono esclusivamente e si limitano a depositare in modo provvisorio oli per motori, oli commestibili, tubi fluorescenti o pile (esclusi gli accumulatori al piombo) oppure altri rifiuti soggetti a controllo.
+- e.[^20] i posti di raccolta designati dalle autorità, che ricevono esclusivamente e si limitano a depositare in modo provvisorio oli per motori, oli commestibili, tubi fluorescenti, pile portatili oppure altri rifiuti soggetti a controllo.
 
 ###### Art. 9 Domanda d’autorizzazione
 
@@ -177,28 +177,28 @@ Nell’autorizzazione l’autorità cantonale definisce in particolare:
 
 <sup>3</sup> L’autorità cantonale rilascia l’autorizzazione per un periodo massimo di cinque anni.
 
-<sup>4</sup> L’autorità cantonale inserisce le indicazioni di cui al capoverso 2 lettere a e b nella banca dati dell’Ufficio federale dell’ambiente (UFAM) (art. 41 cpv. 1).[^19]
+<sup>4</sup> L’autorità cantonale inserisce le indicazioni di cui al capoverso 2 lettere a e b nella banca dati dell’Ufficio federale dell’ambiente (UFAM) (art. 41 cpv. 1).[^21]
 
-###### Art. 11 Controllo al momento della ricezione di rifiuti con obbligo di modulo di accompagnamento[^20]
+###### Art. 11 Controllo al momento della ricezione di rifiuti con obbligo di modulo di accompagnamento[^22]
 
 <sup>1</sup>
 
 A ogni ricezione di rifiuti speciali e di altri rifiuti soggetti a controllo con obbligo di modulo di accompagnamento, prima di apporre la loro firma sui moduli di accompagnamento a conferma dell’avvenuta ricezione di tali rifiuti, le imprese di smaltimento verificano se:
 
 - a. sono autorizzate a ricevere i rifiuti;
-- b. i rifiuti corrispondono alle indicazioni riportate sui moduli di accompagnamento.[^21]
+- b. i rifiuti corrispondono alle indicazioni riportate sui moduli di accompagnamento.[^23]
 
 <sup>2</sup> Le imprese di smaltimento devono compilare i moduli di accompagnamento con le indicazioni richieste secondo l’allegato 1; d’intesa con l’azienda fornitrice, correggono le indicazioni palesemente erronee.
 
-<sup>3</sup> La ricezione avviene presso la sede dell’impresa di smaltimento. L’impresa di smaltimento può ricevere i rifiuti anche presso la sede dell’azienda fornitrice se si tratta di rifiuti di produzione di composizione nota e invariata, generati regolarmente preso detta sede.[^22]
+<sup>3</sup> La ricezione avviene presso la sede dell’impresa di smaltimento. L’impresa di smaltimento può ricevere i rifiuti anche presso la sede dell’azienda fornitrice se si tratta di rifiuti di produzione di composizione nota e invariata, generati regolarmente preso detta sede.[^24]
 
-<sup>4</sup> Se constata che non è autorizzata a ricevere i rifiuti speciali e gli altri rifiuti soggetti a controllo con obbligo di modulo di accompagnamento o che i rifiuti non corrispondono alle indicazioni riportate sui moduli di accompagnamento, l’impresa di smaltimento rispedisce i rifiuti all’azienda fornitrice o, d’intesa con tale azienda, si occupa della loro consegna a un terzo autorizzato. In caso di pericolo per l’ambiente, informa l’autorità cantonale.[^23]
+<sup>4</sup> Se constata che non è autorizzata a ricevere i rifiuti speciali e gli altri rifiuti soggetti a controllo con obbligo di modulo di accompagnamento o che i rifiuti non corrispondono alle indicazioni riportate sui moduli di accompagnamento, l’impresa di smaltimento rispedisce i rifiuti all’azienda fornitrice o, d’intesa con tale azienda, si occupa della loro consegna a un terzo autorizzato. In caso di pericolo per l’ambiente, informa l’autorità cantonale.[^25]
 
-###### Art. 12[^24] Obblighi di notifica
+###### Art. 12[^26] Obblighi di notifica
 
 <sup>1</sup>
 
-Le imprese di smaltimento che ricevono rifiuti speciali o altri rifiuti soggetti a controllo con obbligo di modulo di accompagnamento per i quali è richiesta un’autorizzazione devono notificare all’UFAM e all’autorità cantonale ogni ricezione di rifiuti muniti di moduli di accompagnamento o per i quali l’azienda fornitrice deve conservare un documento giustificativo, fornendo le seguenti indicazioni:[^25]
+Le imprese di smaltimento che ricevono rifiuti speciali o altri rifiuti soggetti a controllo con obbligo di modulo di accompagnamento per i quali è richiesta un’autorizzazione devono notificare all’UFAM e all’autorità cantonale ogni ricezione di rifiuti muniti di moduli di accompagnamento o per i quali l’azienda fornitrice deve conservare un documento giustificativo, fornendo le seguenti indicazioni:[^27]
 
 - a. il proprio numero d’esercizio e quello dell’azienda fornitrice;
 - b. la data di consegna;
@@ -208,21 +208,21 @@ Le imprese di smaltimento che ricevono rifiuti speciali o altri rifiuti soggetti
 
 <sup>2</sup>
 
-Le imprese di smaltimento che ricevono altri rifiuti soggetti a controllo senza obbligo di modulo di accompagnamento per i quali è richiesta un’autorizzazione devono notificarli all’UFAM e all’autorità cantonale fornendo le seguenti indicazioni:[^26]
+Le imprese di smaltimento che ricevono altri rifiuti soggetti a controllo senza obbligo di modulo di accompagnamento per i quali è richiesta un’autorizzazione devono notificarli all’UFAM e all’autorità cantonale fornendo le seguenti indicazioni:[^28]
 
 - a. il proprio numero d’esercizio;
 - b. i codici e le quantità annue di rifiuti ricevuti nonché i codici dei metodi di smaltimento a cui sono stati sottoposti;
 - c. la quantità annua dei rifiuti trasferiti e il numero d’esercizio dell’impresa di smaltimento a cui sono stati trasferiti.
 
-<sup>3</sup> La notifica va effettuata entro 30 giorni lavorativi dalla fine di ogni trimestre per i rifiuti speciali e gli altri rifiuti soggetti a controllo con obbligo di modulo di accompagnamento ed entro 30 giorni lavorativi dalla fine di ogni anno civile per gli altri rifiuti soggetti a controllo senza obbligo di modulo di accompagnamento, mediante la registrazione on line nella banca dati elettronica messa a disposizione dall’UFAM.[^27]
+<sup>3</sup> La notifica va effettuata entro 30 giorni lavorativi dalla fine di ogni trimestre per i rifiuti speciali e gli altri rifiuti soggetti a controllo con obbligo di modulo di accompagnamento ed entro 30 giorni lavorativi dalla fine di ogni anno civile per gli altri rifiuti soggetti a controllo senza obbligo di modulo di accompagnamento, mediante la registrazione on line nella banca dati elettronica messa a disposizione dall’UFAM.[^29]
 
-## Sezione 3: Trasporto di rifiuti con obbligo di modulo di accompagnamento[^28]
+## Sezione 3: Trasporto di rifiuti con obbligo di modulo di accompagnamento[^30]
 
 ###### Art. 13
 
 <sup>1</sup>
 
-I trasportatori possono trasportare rifiuti di cui conoscono o devono supporre la natura di rifiuti che devono essere consegnati con moduli di accompagnamento soltanto se:[^29]
+I trasportatori possono trasportare rifiuti di cui conoscono o devono supporre la natura di rifiuti che devono essere consegnati con moduli di accompagnamento soltanto se:[^31]
 
 - a. i moduli di accompagnamento richiesti secondo l’allegato 1 sono acclusi;
 - b. il nome dell’impresa di smaltimento è riportato sui moduli di accompagnamento;
@@ -244,7 +244,7 @@ I trasportatori possono trasportare rifiuti di cui conoscono o devono supporre l
 
 L’esportazione di rifiuti secondo la Convenzione di Basilea è consentita soltanto verso Stati che:
 
-- a.[^30] sono membri dell’OCSE o dell’UE; e
+- a.[^32] sono membri dell’OCSE o dell’UE; e
 - b. sono Parti alla Convenzione di Basilea o con i quali è stato concluso un accordo secondo l’articolo 11 della Convenzione di Basilea.
 
 <sup>2</sup> L’importazione di rifiuti secondo la Convenzione di Basilea è consentita soltanto da Stati che sono Parti alla Convenzione stessa o con i quali è stato concluso un accordo secondo l’articolo 11 della Convenzione di Basilea.
@@ -259,13 +259,15 @@ Sono considerati rifiuti secondo la Convenzione di Basilea:
   altri rifiuti che soddisfano una delle seguenti condizioni:
   - 1. appartengono a una categoria secondo l’allegato I della Convenzione di Basilea e presentano una proprietà pericolosa secondo l’allegato III di tale Convenzione,
   - 2. sono rifiuti secondo l’allegato II o l’allegato VIII della Convenzione di Basilea,
-  - 3.[^31] sono rifiuti secondo la lista ambra dei rifiuti della decisione del Consiglio dell’OCSE.
+  - 3.[^33] sono rifiuti secondo la lista ambra dei rifiuti della decisione del Consiglio dell’OCSE.
 
 ## Sezione 2: Esportazione
 
 ###### Art. 15 Obbligo d’autorizzazione
 
-<sup>1</sup> Chi esporta rifiuti necessita di un’autorizzazione dell’UFAM.[^32]
+<sup>1</sup> Chi esporta rifiuti necessita di un’autorizzazione dell’UFAM.[^34]
+
+<sup>1bis</sup> I Cantoni possono prevedere che, in deroga al capoverso 1, le autorità cantonali siano competenti per il rilascio dell’autorizzazione all’esportazione di materiale di scavo e di sgombero non inquinato dal loro Cantone nella regione di confine. In tal caso, gli articoli 15–21 si applicano per analogia alla procedura di autorizzazione cantonale.[^35]
 
 <sup>2</sup>
 
@@ -275,19 +277,19 @@ Non necessita di un’autorizzazione chi esporta rifiuti:
   ai fini del riciclaggio:
   - 1. in uno Stato membro dell’OCSE o dell’UE se sono rifiuti secondo la lista verde dei rifiuti della decisione del Consiglio dell’OCSE e non rifiuti secondo l’articolo 14 capoverso 3, o
   - 2. in uno Stato che non è membro dell’OCSE o dell’UE se sono rifiuti secondo l’allegato IX della Convenzione di Basilea e non rifiuti secondo l’articolo 14 capoverso 3;
-- b. in uno Stato membro dell’OCSE o dell’UE se si tratta di campioni di rifiuti esportati per verificare le possibilità tecniche di smaltimento; è consentita soltanto l’esportazione della quantità di campioni necessaria e i singoli campioni non possono superare 25 kg.[^33]
+- b. in uno Stato membro dell’OCSE o dell’UE se si tratta di campioni di rifiuti esportati per verificare le possibilità tecniche di smaltimento; è consentita soltanto l’esportazione della quantità di campioni necessaria e i singoli campioni non possono superare 25 kg.[^36]
 
 <sup>3</sup> Il DATEC stabilisce in un’ordinanza i metodi di smaltimento che vengono considerati come riciclaggio; a tal fine si basa sulla Convenzione di Basilea.
 
 <sup>4</sup> L’esportatore può effettuare un’esportazione non soggetta ad autorizzazione secondo il capoverso 2 soltanto se si è previamente procurato i documenti dai quali risulta che il riciclaggio previsto è rispettoso dell’ambiente. L’esportatore deve conservare i documenti per almeno un anno a decorrere dalla data d’esportazione.
 
-###### Art. 16[^34] Domanda
+###### Art. 16[^37] Domanda
 
 <sup>1</sup>
 
 La domanda di autorizzazione all’esportazione deve includere la documentazione seguente:
 
-- a.[^35] la prova che sono soddisfatte le condizioni per l’autorizzazione all’esportazione di cui all’articolo 17 lettere a–f;
+- a.[^38] la prova che sono soddisfatte le condizioni per l’autorizzazione all’esportazione di cui all’articolo 17 lettere a–f;
 - b. una copia del contratto concluso tra l’esportatore e l’impresa di smaltimento con sede all’estero secondo l’allegato 2 nonché, nel caso di trasferimento dei rifiuti ad altre imprese di smaltimento, una copia dei relativi contratti;
 - c. un modulo di notifica compilato nella banca dati elettronica dell’UFAM.
 
@@ -297,32 +299,34 @@ La domanda di autorizzazione all’esportazione deve includere la documentazione
 
 <sup>4</sup> L’UFAM informa della ricezione della domanda il Cantone in cui si trovano i rifiuti notificati per l’esportazione.
 
-###### Art. 17[^36] Condizioni per l’autorizzazione all’esportazione
+###### Art. 17[^39] Condizioni per l’autorizzazione all’esportazione
 
 L’UFAM autorizza l’esportazione se:
 
 - a. la via di smaltimento dei rifiuti da esportare è nota;
 - b. lo smaltimento è rispettoso dell’ambiente e corrisponde allo stato della tecnica;
-- c.[^37]
+- c.[^40]
   lo smaltimento dei rifiuti indicati qui di seguito non è possibile in Svizzera oppure ne è prevista l’esportazione nell’ambito di una collaborazione regionale transfrontaliera disciplinata contrattualmente:
-  - 1. rifiuti urbani e rifiuti di composizione analoga provenienti da imprese,
+  - 1.[^41] rifiuti combustibili non raccolti separatamente provenienti dalle economie domestiche e dalle imprese, come rifiuti solidi urbani e rifiuti ingombranti, nonché le relative frazioni trattate e da sottoporre a valorizzazione energetica,
   - 2. scorie provenienti da impianti in cui vengono inceneriti rifiuti urbani o rifiuti di composizione analoga,
   - 3. rifiuti provenienti dalla manutenzione pubblica delle strade e dagli impianti pubblici di depurazione delle acque di scarico,
-  - 4. rifiuti edili combustibili non selezionati;
+  - 4.[^42] rifiuti edili combustibili non selezionati e relative frazioni trattate e da sottoporre a valorizzazione energetica,
+  - 5.[^43] rifiuti biogeni raccolti separatamente provenienti dalle economie domestiche come pure scarti vegetali provenienti dalla manutenzione di giardini e parchi da parte di imprese; sono fatti salvi i rifiuti di legno;
 - d.
   i rifiuti non sono esportati per essere conferiti in discarica; è eccettuata l’esportazione di:
   - 1. rifiuti nell’ambito di una collaborazione regionale transfrontaliera disciplinata contrattualmente,
-  - 2. scorie dell’incenerimento dei rifiuti provenienti da rifiuti urbani importati la cui ripresa è stata richiesta nella domanda di importazione,
+  - 2.[^44] scorie dell’incenerimento dei rifiuti provenienti da rifiuti combustibili, importati e non raccolti separatamente provenienti dalle economie domestiche e dalle imprese, come rifiuti solidi urbani e rifiuti ingombranti, nonché le relative frazioni trattate e da sottoporre a valorizzazione energetica, la cui ripresa è stata richiesta nella domanda di importazione,
+  - 2<sup>bis</sup>.[^45] scorie dell’incenerimento di rifiuti edili importati, combustibili e non selezionati nonché le relative frazioni trattate e da sottoporre a valorizzazione energetica, la cui ripresa è stata richiesta nella domanda di importazione,
   - 3. rifiuti destinati a una discarica sotterranea,
   - 4. materiale di scavo e di sgombero non inquinato destinato a una discarica nella regione di confine;
 - e. sono stati rilasciati i consensi dello Stato importatore e degli Stati di transito necessari secondo la Convenzione di Basilea e la decisione OCSE;
-- f.[^38] è fornita una sufficiente garanzia finanziaria secondo l’articolo 20.
+- f.[^46] è fornita una sufficiente garanzia finanziaria secondo l’articolo 20.
 
 ###### Art. 18 Limitazione della durata delle autorizzazioni
 
-<sup>1</sup> L’UFAM[^39] rilascia l’autorizzazione per un periodo massimo di un anno.
+<sup>1</sup> L’UFAM[^47] rilascia l’autorizzazione per un periodo massimo di un anno.
 
-<sup>2</sup> Se l’impresa di smaltimento con sede nello Stato importatore dispone di un consenso preliminare di importazione secondo il capitolo II D cifra 2 caso 2 della decisione del Consiglio dell’OCSE, l’UFAM può rilasciare l’autorizzazione per un periodo massimo di tre anni.[^40]
+<sup>2</sup> Se l’impresa di smaltimento con sede nello Stato importatore dispone di un consenso preliminare di importazione secondo il capitolo II D cifra 2 caso 2 della decisione del Consiglio dell’OCSE, l’UFAM può rilasciare l’autorizzazione per un periodo massimo di tre anni.[^48]
 
 ###### Art. 19 Termini di disbrigo e informazione del Cantone interessato
 
@@ -332,7 +336,7 @@ L’UFAM autorizza l’esportazione se:
 
 <sup>3</sup> L’UFAM invia una copia della decisione al Cantone in cui si trovano i rifiuti notificati per l’esportazione.
 
-###### Art. 20[^41] Garanzia finanziaria
+###### Art. 20[^49] Garanzia finanziaria
 
 <sup>1</sup> Chi esporta rifiuti soggetti ad autorizzazione deve fornire una garanzia finanziaria sotto forma di garanzia bancaria o assicurativa a favore dell’UFAM.
 
@@ -358,7 +362,7 @@ Se un esportatore viene a conoscenza che lo smaltimento dei rifiuti da lui espor
 
 ###### Art. 22 Obbligo del consenso
 
-<sup>1</sup> I rifiuti possono essere importati soltanto con il consenso dell’UFAM. È considerato importazione anche lo stoccaggio in un deposito doganale aperto, in un deposito di merci di gran consumo o in un deposito franco doganale.[^42]
+<sup>1</sup> I rifiuti possono essere importati soltanto con il consenso dell’UFAM. È considerato importazione anche lo stoccaggio in un deposito doganale aperto, in un deposito di merci di gran consumo o in un deposito franco doganale.[^50]
 
 <sup>2</sup>
 
@@ -368,9 +372,9 @@ Non è necessario un consenso per l’importazione di rifiuti:
   destinati al riciclaggio:
   - 1. da uno Stato membro dell’OCSE o dell’UE se sono rifiuti secondo la lista verde dei rifiuti della decisione del Consiglio dell’OCSE e non rifiuti secondo l’articolo 14 capoverso 3, o
   - 2. da uno Stato che non è membro dell’OCSE o dell’UE se sono rifiuti secondo l’allegato IX della Convenzione di Basilea e non rifiuti secondo l’articolo 14 capoverso 3;
-- b. da uno Stato membro dell’OCSE o dell’UE se si tratta di campioni di rifiuti importati per verificare le possibilità tecniche di smaltimento; è consentita soltanto l’importazione della quantità di campioni necessaria e i singoli campioni non possono superare 25 kg.[^43]
+- b. da uno Stato membro dell’OCSE o dell’UE se si tratta di campioni di rifiuti importati per verificare le possibilità tecniche di smaltimento; è consentita soltanto l’importazione della quantità di campioni necessaria e i singoli campioni non possono superare 25 kg.[^51]
 
-###### Art. 23[^44] Condizioni per il rilascio del consenso
+###### Art. 23[^52] Condizioni per il rilascio del consenso
 
 <sup>1</sup>
 
@@ -386,7 +390,7 @@ L’UFAM rilascia il consenso all’importazione se:
 
 <sup>2</sup> L’UFAM chiede preliminarmente il parere dei Cantoni interessati.
 
-###### Art. 24[^45] Limitazione della durata del consenso
+###### Art. 24[^53] Limitazione della durata del consenso
 
 <sup>1</sup> L’UFAM rilascia il consenso per un periodo massimo di un anno.
 
@@ -408,20 +412,20 @@ Se l’importazione di rifiuti è soggetta a un controllo soltanto secondo il di
 
 <sup>2</sup> Se lo smaltimento di rifiuti importati non può essere eseguito conformemente alla notifica o se subisce un ritardo notevole, l’impresa di smaltimento deve informare senza indugio l’UFAM e l’autorità cantonale competente.
 
-###### Art. 28[^46]
+###### Art. 28[^54]
 
 ## Sezione 4: Transito
 
 ###### Art. 29 Controllo al momento del transito
 
-<sup>1</sup> I rifiuti possono transitare dalla Svizzera soltanto se il transito è stato notificato all’UFAM e se questi non lo ha vietato entro 30 giorni dalla conferma dell’avvenuta ricezione del modulo di notifica da parte dell’autorità competente dello Stato importatore.[^47]
+<sup>1</sup> I rifiuti possono transitare dalla Svizzera soltanto se il transito è stato notificato all’UFAM e se questi non lo ha vietato entro 5 giorni dalla conferma dell’avvenuta ricezione del modulo di notifica da parte dell’autorità competente dello Stato importatore.[^55]
 
 <sup>1bis</sup>
 
 Non è necessaria nessuna notifica per il transito:
 
 - a. di rifiuti destinati al riciclaggio secondo la lista verde dei rifiuti della decisione del Consiglio dell’OCSE o secondo l’allegato IX della Convenzione di Basilea;
-- b. di campioni di rifiuti che vengono fatti transitare per verificare le possibilità tecniche di smaltimento; è consentita soltanto il transito della quantità di campioni necessaria e i singoli campioni non possono superare 25 kg.[^48]
+- b. di campioni di rifiuti che vengono fatti transitare per verificare le possibilità tecniche di smaltimento; è consentita soltanto il transito della quantità di campioni necessaria e i singoli campioni non possono superare 25 kg.[^56]
 
 <sup>2</sup> L’UFAM conferma all’esportatore e alle autorità competenti all’estero, entro tre giorni lavorativi, l’avvenuta ricezione del modulo di notifica.
 
@@ -432,21 +436,21 @@ Vieta il transito dei rifiuti se vi sono motivi per ritenere che:
 - a. il previsto smaltimento dei rifiuti può rappresentare un pericolo per l’ambiente; o
 - b. si tratta di un traffico illecito secondo l’articolo 9 paragrafo 1 della Convenzione di Basilea.
 
-###### Art. 30[^49]
+###### Art. 30[^57]
 
-## Sezione 5: Moduli di notifica e di accompagnamento, etichettatura[^50]
+## Sezione 5: Moduli di notifica e di accompagnamento, etichettatura[^58]
 
 ###### Art. 31 Moduli di notifica e di accompagnamento
 
 <sup>1</sup>
 
-Per l’esportazione, l’importazione e il transito di rifiuti, fatto salvo il capoverso 7, devono essere utilizzati i relativi moduli di notifica e di accompagnamento internazionali previsti dai seguenti atti normativi:[^51]
+Per l’esportazione, l’importazione e il transito di rifiuti, fatto salvo il capoverso 7, devono essere utilizzati i relativi moduli di notifica e di accompagnamento internazionali previsti dai seguenti atti normativi:[^59]
 
 - a. Convenzione di Basilea;
-- b.[^52] allegato 8 della decisione del Consiglio dell’OCSE; o
-- c.[^53] allegato I A e I B del regolamento (CE) n. 1013/2006[^54].
+- b.[^60] allegato 8 della decisione del Consiglio dell’OCSE; o
+- c.[^61] allegato I A e I B del regolamento (CE) n. 1013/2006[^62].
 
-<sup>2</sup> L’UFAM mette a disposizione in una banca dati elettronica i moduli di notifica e di accompagnamento della Convenzione di Basilea e della decisione del Consiglio dell’OCSE.[^55]
+<sup>2</sup> L’UFAM mette a disposizione in una banca dati elettronica i moduli di notifica e di accompagnamento della Convenzione di Basilea e della decisione del Consiglio dell’OCSE.[^63]
 
 <sup>3</sup>
 
@@ -454,16 +458,16 @@ Chi esporta rifiuti deve:
 
 - a. compilare nella banca dati dell’UFAM, almeno tre giorni lavorativi prima dell’inizio del trasporto, il modulo di accompagnamento con le indicazioni richieste;
 - b. provvedere affinché al passaggio della dogana i rifiuti siano dichiarati come tali all’Amministrazione delle dogane e che siano portati con sé il modulo di accompagnamento stampato e firmato e una copia dell’autorizzazione all’esportazione;
-- c. conservare per almeno cinque anni il modulo di accompagnamento rispedito dall’impresa di smaltimento con sede all’estero, compresa la dichiarazione attestante lo smaltimento.[^56]
+- c. conservare per almeno cinque anni il modulo di accompagnamento rispedito dall’impresa di smaltimento con sede all’estero, compresa la dichiarazione attestante lo smaltimento.[^64]
 
 <sup>4</sup>
 
 Chi importa rifiuti deve provvedere affinché:
 
 - a. al passaggio della dogana i rifiuti siano dichiarati come tali all’Amministrazione delle dogane;
-- b. siano portati con sé il modulo di accompagnamento firmato e una copia del consenso dell’UFAM.[^57]
+- b. siano portati con sé il modulo di accompagnamento firmato e una copia del consenso dell’UFAM.[^65]
 
-<sup>4bis</sup> Chi fa transitare rifiuti deve dichiararli come tali nei documenti doganali di transito e portare con sé il modulo di accompagnamento firmato.[^58]
+<sup>4bis</sup> Chi fa transitare rifiuti deve dichiararli come tali nei documenti doganali di transito e portare con sé il modulo di accompagnamento firmato.[^66]
 
 <sup>5</sup>
 
@@ -472,9 +476,9 @@ Chi riceve rifiuti importati ai fini dello smaltimento deve:
 - a. confermare nel modulo di accompagnamento destinato all’esportatore, alle autorità competenti dello Stato esportatore e degli Stati di transito nonché all’UFAM, entro tre giorni lavorativi dal conferimento, la ricezione dei rifiuti;
 - b. confermare nel modulo di accompagnamento destinato all’esportatore, alle autorità competenti dello Stato esportatore e degli Stati di transito nonché all’UFAM entro 30 giorni dalla fine dello smaltimento, ma al più tardi entro un anno dal conferimento dei rifiuti, che lo smaltimento è avvenuto in modo rispettoso dell’ambiente;
 - c. inserire le indicazioni di cui alle lettere a e b nella banca dati dell’UFAM e, per quanto possibile e ammissibile, trasmetterle per via elettronica alle autorità competenti dello Stato esportatore e degli Stati di transito, nonché all’esportatore;
-- d. conservare il modulo di accompagnamento, compresa la dichiarazione attestante lo smaltimento, per almeno cinque anni.[^59]
+- d. conservare il modulo di accompagnamento, compresa la dichiarazione attestante lo smaltimento, per almeno cinque anni.[^67]
 
-<sup>6</sup> Chi trasporta rifiuti destinati all’esportazione o all’importazione deve portare con sé i moduli di accompagnamento necessari. Deve compilare il modulo di accompagnamento con le indicazioni richieste.[^60]
+<sup>6</sup> Chi trasporta rifiuti destinati all’esportazione o all’importazione deve portare con sé i moduli di accompagnamento necessari. Deve compilare il modulo di accompagnamento con le indicazioni richieste.[^68]
 
 <sup>7</sup>
 
@@ -482,9 +486,9 @@ I moduli di accompagnamento non sono necessari per:
 
 - a. l’esportazione di rifiuti secondo l’articolo 15 capoverso 2 senza autorizzazione;
 - b. l’importazione di rifiuti secondo l’articolo 22 capoverso 2 senza consenso;
-- c. il transito di rifiuti secondo l’articolo 29 capoverso 1<sup>bis</sup> senza notifica.[^61]
+- c. il transito di rifiuti secondo l’articolo 29 capoverso 1<sup>bis</sup> senza notifica.[^69]
 
-<sup>8</sup> Deve portare con sé il modulo debitamente compilato di cui all’allegato VII del regolamento (CE) n. 1013/2006 chi esporta, importa o fa transitare campioni di rifiuti secondo il capoverso 7 od oltre 20 kg di rifiuti.[^62]
+<sup>8</sup> Deve portare con sé il modulo debitamente compilato di cui all’allegato VII del regolamento (CE) n. 1013/2006 chi esporta, importa o fa transitare campioni di rifiuti secondo il capoverso 7 od oltre 20 kg di rifiuti.[^70]
 
 ###### Art. 32 Etichettatura dei rifiuti speciali
 
@@ -552,6 +556,10 @@ Chi, dalla Svizzera, organizza il traffico di rifiuti speciali tra Stati terzi o
 
 # Capitolo 4: Esecuzione
 
+###### Art. 36a[^71] Autorità competente e corrispondente per la Convenzione di Basilea
+
+L’UFAM è l’autorità competente e il corrispondente di cui all’articolo 5 della Convenzione di Basilea.
+
 ###### Art. 37 Esecuzione da parte dei Cantoni e della Confederazione
 
 L’esecuzione della presente ordinanza compete ai Cantoni, salvo che detta ordinanza non la deleghi alla Confederazione.
@@ -562,34 +570,34 @@ L’esecuzione della presente ordinanza compete ai Cantoni, salvo che detta ordi
 
 <sup>2</sup> In questi casi l’UFAM può rilasciare un’autorizzazione o un consenso secondo la presente ordinanza soltanto previa autorizzazione o consenso dell’altra autorità federale.
 
-###### Art. 39[^63] Aiuti all’esecuzione
+###### Art. 39[^72] Aiuti all’esecuzione
 
 L’UFAM elabora gli aiuti all’esecuzione della presente ordinanza in stretta collaborazione con altri servizi della Confederazione interessati, i Cantoni e le organizzazioni dell’economia interessate.
 
 ###### Art. 40 Compiti speciali dei Cantoni
 
-<sup>1</sup> I Cantoni inseriscono nella banca dati dell’UFAM, con il rispettivo numero d’esercizio, le aziende fornitrici di rifiuti speciali e di altri rifiuti soggetti a controllo con obbligo di modulo di accompagnamento, nonché le imprese di smaltimento che necessitano di un’autorizzazione secondo l’articolo 8.[^64]
+<sup>1</sup> I Cantoni inseriscono nella banca dati dell’UFAM, con il rispettivo numero d’esercizio, le aziende fornitrici di rifiuti speciali e di altri rifiuti soggetti a controllo con obbligo di modulo di accompagnamento, nonché le imprese di smaltimento che necessitano di un’autorizzazione secondo l’articolo 8.[^73]
 
 <sup>2</sup> Provvedono affinché le imprese di smaltimento che gestiscono unità locali nella loro regione adempiano ai loro obblighi di notifica.
 
-<sup>3</sup> Forniscono sostegno all’Amministrazione delle dogane nell’ambito del prelievo e dell’analisi di campioni di rifiuti.[^65]
+<sup>3</sup> Forniscono sostegno all’Amministrazione delle dogane nell’ambito del prelievo e dell’analisi di campioni di rifiuti.[^74]
 
-<sup>4</sup> Se è prevista la ripresa dei rifiuti secondo la presente ordinanza, i Cantoni competenti secondo il capoverso 5 provvedono allo smaltimento dei rifiuti rispettoso dell’ambiente.[^66]
+<sup>4</sup> Se è prevista la ripresa dei rifiuti secondo la presente ordinanza, i Cantoni competenti secondo il capoverso 5 provvedono allo smaltimento dei rifiuti rispettoso dell’ambiente.[^75]
 
 <sup>5</sup>
 
 La competenza per lo smaltimento dei rifiuti spetta:
 
 - a. al Cantone da cui provengono i rifiuti;
-- b. al Cantone in cui ha sede il detentore dei rifiuti se l’origine dei rifiuti è sconosciuta o se i rifiuti provengono da più Cantoni, oppure al Cantone di confine se il detentore ha sede all’estero.[^67]
+- b. al Cantone in cui ha sede il detentore dei rifiuti se l’origine dei rifiuti è sconosciuta o se i rifiuti provengono da più Cantoni, oppure al Cantone di confine se il detentore ha sede all’estero.[^76]
 
 ###### Art. 41 Banca dati elettronica e accesso ai dati
 
-<sup>1</sup> L’UFAM gestisce una banca dati per i dati che, ai sensi della presente ordinanza sul traffico di rifiuti, devono essere rilevati per via elettronica.[^68]
+<sup>1</sup> L’UFAM gestisce una banca dati per i dati che, ai sensi della presente ordinanza sul traffico di rifiuti, devono essere rilevati per via elettronica.[^77]
 
-<sup>2</sup> ...[^69]
+<sup>2</sup> ...[^78]
 
-<sup>3</sup> I Cantoni e l’Amministrazione delle dogane hanno accesso ai dati che li riguardano.[^70]
+<sup>3</sup> I Cantoni e l’Amministrazione delle dogane hanno accesso ai dati che li riguardano.[^79]
 
 ###### Art. 42 Statistica ed elenco delle aziende fornitrici e delle imprese di smaltimento
 
@@ -610,20 +618,20 @@ Pubblica su Internet un elenco:
 - a. delle aziende fornitrici in Svizzera che consegnano rifiuti speciali;
 - b. delle imprese di smaltimento in Svizzera che smaltiscono rifiuti speciali o altri rifiuti soggetti a controllo, con indicazione del tipo dei rifiuti che smaltiscono e dei metodi di smaltimento utilizzati.
 
-###### Art. 43 Compiti dell’Amministrazione delle dogane[^71]
+###### Art. 43 Compiti dell’Amministrazione delle dogane[^80]
 
-<sup>1</sup> L’Amministrazione delle dogane esamina a ogni esportazione, importazione o transito di rifiuti i moduli di accompagnamento e il modulo secondo l’articolo 31 capoverso 8 mediante controlli a campione.[^72]
+<sup>1</sup> L’Amministrazione delle dogane esamina a ogni esportazione, importazione o transito di rifiuti i moduli di accompagnamento e il modulo secondo l’articolo 31 capoverso 8 mediante controlli a campione.[^81]
 
 <sup>2</sup>
 
-Si oppone:[^73]
+Si oppone:[^82]
 
 - a. all’esportazione, all’importazione o al transito di rifiuti in assenza dei moduli di accompagnamento richiesti oppure se tali moduli non riportano indicazioni importanti;
 - b. all’esportazione o all’importazione di rifiuti in assenza dell’autorizzazione o del consenso dell’UFAM necessari secondo la presente ordinanza.
 
-<sup>3</sup> Se si oppone all’esportazione, all’importazione o al transito di rifiuti, l’Amministrazione delle dogane informa l’UFAM. Questi decide in merito alla ripresa o al respingimento dei rifiuti.[^74]
+<sup>3</sup> Se si oppone all’esportazione, all’importazione o al transito di rifiuti, l’Amministrazione delle dogane informa l’UFAM. Questi decide in merito alla ripresa o al respingimento dei rifiuti.[^83]
 
-<sup>4</sup> …[^75]
+<sup>4</sup> …[^84]
 
 # Capitolo 5: Disposizioni finali
 
@@ -637,8 +645,8 @@ L’abrogazione e la modifica del diritto previgente sono disciplinate nell’al
 
 Le seguenti autorizzazioni rilasciate prima dell’entrata in vigore della presente ordinanza rimangono valide fino alla loro scadenza:
 
-- a. le autorizzazioni secondo l’articolo 16 dell’ordinanza del 12 novembre 1986[^76] sul traffico dei rifiuti speciali;
-- b. le autorizzazioni secondo l’articolo 7 dell’ordinanza del 14 gennaio 1998[^77] concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici.
+- a. le autorizzazioni secondo l’articolo 16 dell’ordinanza del 12 novembre 1986[^85] sul traffico dei rifiuti speciali;
+- b. le autorizzazioni secondo l’articolo 7 dell’ordinanza del 14 gennaio 1998[^86] concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici.
 
 <sup>2</sup> Le autorizzazioni per l’esportazione di rifiuti rilasciate dall’UFAM prima dell’entrata in vigore della presente ordinanza rimangono valide fino alla loro scadenza, tuttavia non oltre il 31 dicembre 2006.
 
@@ -685,9 +693,9 @@ Allegato 1
 - 1.4 Le imprese di smaltimento devono rispedire all’azienda fornitrice un modulo di accompagnamento entro 25 giorni lavorativi dal conferimento dei rifiuti e conservare l’altro modulo di accompagnamento per almeno cinque anni.
 - 1.5 Le aziende fornitrici devono conservare per almeno cinque anni il modulo di accompagnamento compilato prima dell’inizio del trasporto e il modulo di accompagnamento rispedito dall’impresa di smaltimento.
 - 1.6 Se la protezione delle persone, dell’ambiente o delle cose richiede una procedura urgente, i moduli di accompagnamento possono essere emessi successivamente.
-- 1.7 L’UFAM stabilisce la forma dei moduli di accompagnamento[^78].
+- 1.7 L’UFAM stabilisce la forma dei moduli di accompagnamento[^87].
 
-### 2 Deroghe
+## 2 Deroghe
 
 - 2.1
   Si applicano le seguenti deroghe al numero 1:
@@ -752,13 +760,13 @@ Allegato 3
 
 I
 
-L’ordinanza del 12 novembre 1986[^79] sul traffico dei rifiuti speciali (OTRS) è abrogata.
+L’ordinanza del 12 novembre 1986[^88] sul traffico dei rifiuti speciali (OTRS) è abrogata.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^80]
+...[^89]
 
 [^1]: RS 814.01
 [^2]: RS 0.814.05
@@ -777,66 +785,75 @@ Le ordinanze qui appresso sono modificate come segue:
 [^15]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
 [^16]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
 [^17]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
-[^18]: RS 814.81
-[^19]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^20]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^18]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 454).
+[^19]: RS 814.81
+[^20]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 454).
 [^21]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^22]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
-[^23]: Introdotto dalla cifra I dell’O del 18 dic. 2013 (RU 2014 193). Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^24]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^25]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^26]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^22]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^23]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^24]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
+[^25]: Introdotto dalla cifra I dell’O del 18 dic. 2013 (RU 2014 193). Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^26]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
 [^27]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
 [^28]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
 [^29]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^30]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
-[^31]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^32]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^33]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
-[^34]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^35]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
-[^36]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^37]: Nuovo testo giusta l’all. 6 n. 8 dell’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
-[^38]: Introdotta dalla cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
-[^39]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è stato tenuto conto in tutto il presente testo.
-[^40]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^41]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
-[^42]: Nuovo testo giusta la cifra II 2 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
-[^43]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
-[^44]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^45]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^46]: Abrogato dalla cifra I dell’O del 23 mar. 2016, con effetto dal 1° lug. 2017 (RU 2016 1117).
-[^47]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^48]: Introdotto dalla cifra I dell’O del 11 nov. 2009 (RU 2009 6259). Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^49]: Abrogato dalla cifra I dell’O del 23 mar. 2016, con effetto dal 1° lug. 2016 (RU 2016 1117).
-[^50]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^51]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^30]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^31]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^32]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
+[^33]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
+[^34]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^35]: Introdotto dalla cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 454).
+[^36]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
+[^37]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
+[^38]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
+[^39]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
+[^40]: Nuovo testo giusta l’all. 6 n. 8 dell’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
+[^41]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 454).
+[^42]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 454).
+[^43]: Introdotto dalla cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 454).
+[^44]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 454).
+[^45]: Introdotto dalla cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 454).
+[^46]: Introdotta dalla cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
+[^47]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è stato tenuto conto in tutto il presente testo.
+[^48]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
+[^49]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
+[^50]: Nuovo testo giusta la cifra II 2 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
+[^51]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
 [^52]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^53]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
-[^54]: Regolamento (CE) n. 1013/2006 del Parlamento europeo e del Consiglio, del 14 giu. 2006, relativo alle spedizioni di rifiuti, GU L 190 del 12.7.2006, pag. 1; modificato da ultimo dal regolamento (UE) n. 255/2013, GU L 79 del 21.03.2013, pag. 19.
-[^55]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^56]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2017 (RU 2016 1117).
-[^57]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2017 (RU 2016 1117).
-[^58]: Introdotto dalla cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2017 (RU 2016 1117).
-[^59]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2017 (RU 2016 1117).
-[^60]: Nuovo testo giusta l’all. 3 n. 4 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
-[^61]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^62]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^53]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
+[^54]: Abrogato dalla cifra I dell’O del 23 mar. 2016, con effetto dal 1° lug. 2017 (RU 2016 1117).
+[^55]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 454).
+[^56]: Introdotto dalla cifra I dell’O del 11 nov. 2009 (RU 2009 6259). Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^57]: Abrogato dalla cifra I dell’O del 23 mar. 2016, con effetto dal 1° lug. 2016 (RU 2016 1117).
+[^58]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^59]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^60]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
+[^61]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 454).
+[^62]: Regolamento (CE) n. 1013/2006 del Parlamento europeo e del Consiglio, del 14 giugno 2006, relativo alle spedizioni di rifiuti, GU L 190 del 12.7.2006, pag. 1; modificato da ultimo dal regolamento (UE) n. 2020/2174, GU L 433 del 22.12.2020, pag. 19.
 [^63]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^64]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^65]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^66]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^67]: Introdotto dalla cifra I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-[^68]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^69]: Abrogato dalla cifra I dell’O del 23 mar. 2016, con effetto dal 1° lug. 2016 (RU 2016 1117).
+[^64]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2017 (RU 2016 1117).
+[^65]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2017 (RU 2016 1117).
+[^66]: Introdotto dalla cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2017 (RU 2016 1117).
+[^67]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2017 (RU 2016 1117).
+[^68]: Nuovo testo giusta l’all. 3 n. 4 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
+[^69]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
 [^70]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^71]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^72]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^71]: Introdotto dalla cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 454).
+[^72]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
 [^73]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
 [^74]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
-[^75]: Abrogato dalla cifra I dell’O del 11 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6259).
-[^76]: [RU 1987 55; 2005 2695 cifra II 12]
-[^77]: RS 814.620
-[^78]: Moduli prestampati possono essere richiesti presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna.
-[^79]: [RU 1987 55; 1991 196 art. 47 n. 1, 1981 cifra II 1; 1992 1749 cifra II 5; 1995 5505 cifra II 1; 1996 903; 2005 2695 cifra II 12]
-[^80]: Le mod. possono essere consultate alla RU 2005 4199.
+[^75]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
+[^76]: Introdotto dalla cifra I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
+[^77]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^78]: Abrogato dalla cifra I dell’O del 23 mar. 2016, con effetto dal 1° lug. 2016 (RU 2016 1117).
+[^79]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^80]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^81]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^82]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^83]: Nuovo testo giusta la cifra I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1117).
+[^84]: Abrogato dalla cifra I dell’O del 11 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6259).
+[^85]: [RU 1987 55; 2005 2695 cifra II 12]
+[^86]: RS 814.620
+[^87]: Moduli prestampati possono essere richiesti presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna.
+[^88]: [RU 1987 55; 1991 196 art. 47 n. 1, 1981 cifra II 1; 1992 1749 cifra II 5; 1995 5505 cifra II 1; 1996 903; 2005 2695 cifra II 12]
+[^89]: Le mod. possono essere consultate alla RU 2005 4199.

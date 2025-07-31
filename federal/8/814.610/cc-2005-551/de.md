@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/551"
 title: "Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen (VeVA)"
 short: "VeVA"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/551/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2005-551-20200101-de-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/551/20250801/de/xml/fedlex-data-admin-ch-eli-cc-2005-551-20250801-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über den Verkehr mit Abfällen
 
 (VeVA)
 
-vom 22. Juni 2005 (Stand am 1. Januar 2020)
+vom 22. Juni 2005 (Stand am 1. August 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 30*b* Absatz 1, 30*f* Absätze 1–3, 30*g* Absatz 1, 39 Absatz 1 und 46 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 1983[^1] (USG), <br>in Ausführung des Basler Übereinkommens vom 22. März 1989[^2] über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung (Basler Übereinkommen) und <br>des OECD-Ratsbeschlusses C(2001)107/FINAL vom 14. Juni 2001[^3] betreffend <br>die Änderung des Ratsbeschlusses C(92)39/FINAL vom 30. März 1992 <br>über die Kontrolle grenzüberschreitender Verbringungen von Abfällen, die <br>zur Verwertung bestimmt sind (OECD-Ratsbeschluss),[^4]
+gestützt auf die Artikel 30*b* Absatz 1, 30*f* Absätze 1–3, 30*g* Absatz 1, 39 Absatz 1 und 46 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 1983[^1] ( USG ), <br>in Ausführung des Basler Übereinkommens vom 22. März 1989[^2] über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung (Basler Übereinkommen) und <br>des OECD-Ratsbeschlusses C(2001)107/FINAL vom 14. Juni 2001[^3] betreffend <br>die Änderung des Ratsbeschlusses C(92)39/FINAL vom 30. März 1992 <br>über die Kontrolle grenzüberschreitender Verbringungen von Abfällen, die <br>zur Verwertung bestimmt sind (OECD-Ratsbeschluss),[^4]
 
 verordnet:
 
@@ -105,7 +105,8 @@ Die kantonale Behörde kann Abgeberbetrieben für die regelmässige Übergabe gr
 - a. dies nicht zu dem Zweck geschieht, dass die Abfälle durch die Herabsetzung des Schadstoffgehalts unter weniger strenge Vorschriften fallen;
 - b. dies aus betrieblichen Gründen sinnvoll ist; und
 - c. dadurch die Umwelt nicht stärker belastet wird.
-- [tab] <sup>4</sup> Entsorgungsunternehmen dürfen Sonderabfälle für die Übergabe vermischen oder verdünnen, wenn dies nicht zu dem Zweck geschieht, dass die Abfälle durch die Herabsetzung des Schadstoffgehalts unter weniger strenge Vorschriften fallen.
+
+<sup>4</sup> Entsorgungsunternehmen dürfen Sonderabfälle für die Übergabe vermischen oder verdünnen, wenn dies nicht zu dem Zweck geschieht, dass die Abfälle durch die Herabsetzung des Schadstoffgehalts unter weniger strenge Vorschriften fallen.
 
 <sup>5</sup> Für das Vermischen und Verdünnen von anderen kontrollpflichtigen Abfällen gelten die Vorschriften der Abfallverordnung vom 4. Dezember 2015[^13].[^14]
 
@@ -134,7 +135,8 @@ Abgeberbetriebe müssen Verpackungen für den Transport von Sonderabfällen mit 
 - a. mit den Aufschriften «Sonderabfälle», «déchets spéciaux» und «rifiuti speciali»;
 - b. mit dem Abfallcode oder der Bezeichnung der Abfälle nach dem Abfallverzeichnis;
 - c. mit der Nummer des Begleitscheins.
-- [tab] <sup>2</sup> Die Kennzeichnung ist nicht erforderlich, wenn die Sonderabfälle ohne Begleitscheine übergeben werden dürfen.
+
+<sup>2</sup> Die Kennzeichnung ist nicht erforderlich, wenn die Sonderabfälle ohne Begleitscheine übergeben werden dürfen.
 
 ## 2. Abschnitt: Entgegennahme von Abfällen
 
@@ -150,7 +152,7 @@ Von der Bewilligungspflicht ausgenommen sind:
 - b. Unternehmen, die ausschliesslich Batterien oder Akkumulatoren entgegennehmen, zu deren Rücknahme sie nach Anhang 2.15 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^17] verpflichtet sind und die diese Batterien oder Akkumulatoren lediglich zwischenlagern;
 - c. Unternehmen, die andere kontrollpflichtige Abfälle, die sie auf Grund anderer Vorschriften zurücknehmen müssen oder im Rahmen einer von der kantonalen Behörde anerkannten Branchenvereinbarung zurücknehmen, lediglich zwischenlagern;
 - d. Unternehmen, die Produkte, die sie im Kleinverkauf abgeben, von Haushalten als Abfälle zurücknehmen und lediglich zwischenlagern;
-- e. von Behörden bezeichnete Sammelstellen, die ausschliesslich Motorenöl, Speiseöl, Leuchtstoffröhren oder Batterien (mit Ausnahme von Bleiakkumulatoren) oder andere kontrollpflichtige Abfälle entgegennehmen und lediglich zwischenlagern.
+- e.[^18] von Behörden bezeichnete Sammelstellen, die ausschliesslich Motorenöl, Speiseöl, Leuchtstoffröhren, Gerätebatterien oder andere kontrollpflichtige Abfälle entgegennehmen und lediglich zwischenlagern.
 
 ###### Art. 9 Bewilligungsgesuch
 
@@ -172,30 +174,31 @@ Sie legt in der Bewilligung insbesondere fest:
 - a. welche Abfälle entgegengenommen werden dürfen;
 - b. wie die Abfälle entsorgt werden;
 - c. welche Auflagen für die umweltverträgliche Entsorgung der Abfälle einzuhalten sind, insbesondere Mengenbeschränkungen, Einsatz bestimmter Anlagen und Einrichtungen, Beizug von Fachleuten.
-- [tab] <sup>3</sup> Sie erteilt die Bewilligung für höchstens 5 Jahre.
 
-<sup>4</sup> Sie trägt die Angaben nach Absatz 2 Buchstaben a und b in die Datenbank des Bundesamts für Umwelt (BAFU) (Art. 41 Abs. 1) ein*.*[^18]
+<sup>3</sup> Sie erteilt die Bewilligung für höchstens 5 Jahre.
 
-###### Art. 11 Kontrolle bei der Entgegennahme von Abfällen mit<br>Begleitscheinpflicht[^19]
+<sup>4</sup> Sie trägt die Angaben nach Absatz 2 Buchstaben a und b in die Datenbank des Bundesamts für Umwelt (BAFU) (Art. 41 Abs. 1) ein*.*[^19]
+
+###### Art. 11 Kontrolle bei der Entgegennahme von Abfällen mit <br>Begleitscheinpflicht[^20]
 
 <sup>1</sup>
 
 Die Entsorgungsunternehmen prüfen bei jeder Entgegennahme von Sonderabfällen und anderen kontrollpflichtigen Abfällen mit Begleitscheinpflicht, bevor sie auf den Begleitscheinen mit ihrer Unterschrift die Entgegennahme bestätigen:
 
 - a. ob sie zur Entgegennahme berechtigt sind;
-- b. ob die Abfälle mit den Angaben auf den Begleitscheinen übereinstimmen.[^20]
+- b. ob die Abfälle mit den Angaben auf den Begleitscheinen übereinstimmen.[^21]
 
 <sup>2</sup> Sie müssen auf den Begleitscheinen die nach Anhang 1 erforderlichen Angaben eintragen; offensichtlich fehlerhafte Angaben korrigieren sie in Absprache mit dem Abgeberbetrieb.
 
-<sup>3</sup> Die Entgegennahme erfolgt am Standort des Entsorgungsunternehmens. Das Entsorgungsunternehmen kann die Entgegennahme auch am Standort des Abgeberbetriebs durchführen, sofern es sich um regelmässig an diesem Standort anfallende Produktionsabfälle mit bekannter und gleich bleibender Zusammensetzung handelt.[^21]
+<sup>3</sup> Die Entgegennahme erfolgt am Standort des Entsorgungsunternehmens. Das Entsorgungsunternehmen kann die Entgegennahme auch am Standort des Abgeberbetriebs durchführen, sofern es sich um regelmässig an diesem Standort anfallende Produktionsabfälle mit bekannter und gleich bleibender Zusammensetzung handelt.[^22]
 
-<sup>4</sup> Stellt ein Entsorgungsunternehmen fest, dass es nicht berechtigt ist, Sonderabfälle und andere kontrollpflichtige Abfälle mit Begleitscheinpflicht entgegenzunehmen oder dass die Abfälle nicht den Angaben auf den Begleitscheinen entsprechen, so weist es die Abfälle an den Abgeberbetrieb zurück oder sorgt in Absprache mit diesem für die Übergabe der Abfälle an einen berechtigten Dritten. Bei einer Umweltgefährdung informiert es die kantonale Behörde.[^22]
+<sup>4</sup> Stellt ein Entsorgungsunternehmen fest, dass es nicht berechtigt ist, Sonderabfälle und andere kontrollpflichtige Abfälle mit Begleitscheinpflicht entgegenzunehmen oder dass die Abfälle nicht den Angaben auf den Begleitscheinen entsprechen, so weist es die Abfälle an den Abgeberbetrieb zurück oder sorgt in Absprache mit diesem für die Übergabe der Abfälle an einen berechtigten Dritten. Bei einer Umweltgefährdung informiert es die kantonale Behörde.[^23]
 
-###### Art. 12[^23] Meldepflichten
+###### Art. 12[^24] Meldepflichten
 
 <sup>1</sup>
 
-Entsorgungsunternehmen, die Sonderabfälle oder andere kontrollpflichtige Abfälle mit Begleitscheinpflicht entgegennehmen und dafür eine Bewilligung benötigen, müssen jede Entgegennahme von Abfällen, bei denen Begleitscheine verwendet werden oder der Abgabebetrieb einen Beleg aufbewahren muss, dem BAFU und der kantonalen Behörde mit folgenden Angaben melden:[^24]
+Entsorgungsunternehmen, die Sonderabfälle oder andere kontrollpflichtige Abfälle mit Begleitscheinpflicht entgegennehmen und dafür eine Bewilligung benötigen, müssen jede Entgegennahme von Abfällen, bei denen Begleitscheine verwendet werden oder der Abgabebetrieb einen Beleg aufbewahren muss, dem BAFU und der kantonalen Behörde mit folgenden Angaben melden:[^25]
 
 - a. eigene Betriebsnummer und jene des Abgabebetriebs;
 - b. Datum der Anlieferung;
@@ -205,21 +208,21 @@ Entsorgungsunternehmen, die Sonderabfälle oder andere kontrollpflichtige Abfäl
 
 <sup>2</sup>
 
-Entsorgungsunternehmen, die andere kontrollpflichtige Abfälle ohne Begleitscheinpflicht entgegennehmen und dafür eine Bewilligung benötigen, müssen dem BAFU und der kantonalen Behörde über diese Abfälle folgende Angaben melden:[^25]
+Entsorgungsunternehmen, die andere kontrollpflichtige Abfälle ohne Begleitscheinpflicht entgegennehmen und dafür eine Bewilligung benötigen, müssen dem BAFU und der kantonalen Behörde über diese Abfälle folgende Angaben melden:[^26]
 
 - a. eigene Betriebsnummer;
 - b. Codes und Jahresmengen der entgegengenommenen Abfälle und die Codes der auf sie angewendeten Entsorgungsverfahren;
 - c. Jahresmenge der weitergeleiteten Abfälle und Betriebsnummer des Entsorgungsunternehmens, an das die Abfälle weitergeleitet wurden.
 
-<sup>3</sup> Die Meldung muss für Sonderabfälle und andere kontrollpflichtige Abfälle mit Begleitscheinpflicht innert 30 Arbeitstagen nach Ende jedes Quartals und für andere kontrollpflichtige Abfälle ohne Begleitscheinpflicht innert 30 Arbeitstagen nach Ende jedes Kalenderjahres durch eine Online-Eingabe in die vom BAFU zur Verfügung gestellte elektronische Datenbank erfolgen.[^26]
+<sup>3</sup> Die Meldung muss für Sonderabfälle und andere kontrollpflichtige Abfälle mit Begleitscheinpflicht innert 30 Arbeitstagen nach Ende jedes Quartals und für andere kontrollpflichtige Abfälle ohne Begleitscheinpflicht innert 30 Arbeitstagen nach Ende jedes Kalenderjahres durch eine Online-Eingabe in die vom BAFU zur Verfügung gestellte elektronische Datenbank erfolgen.[^27]
 
-## 3. Abschnitt: Transport von Abfällen mit Begleitscheinpflicht[^27]
+## 3. Abschnitt: Transport von Abfällen mit Begleitscheinpflicht[^28]
 
 ###### Art. 13
 
 <sup>1</sup>
 
-Transporteure dürfen Abfälle, von denen sie wissen oder annehmen müssen, dass es sich um Abfälle handelt, die mit Begleitscheinen übergeben werden müssen, nur transportieren, wenn:[^28]
+Transporteure dürfen Abfälle, von denen sie wissen oder annehmen müssen, dass es sich um Abfälle handelt, die mit Begleitscheinen übergeben werden müssen, nur transportieren, wenn:[^29]
 
 - a. die erforderlichen Begleitscheine nach Anhang 1 mitgeführt werden;
 - b. das Entsorgungsunternehmen auf den Begleitscheinen eingetragen ist;
@@ -241,7 +244,7 @@ Transporteure dürfen Abfälle, von denen sie wissen oder annehmen müssen, dass
 
 Die Ausfuhr von Abfällen nach dem Basler Übereinkommen ist nur erlaubt in Staaten, die:
 
-- a.[^29] Mitglied der OECD oder der EU sind; und
+- a.[^30] Mitglied der OECD oder der EU sind; und
 - b. Vertragsparteien des Basler Übereinkommens sind oder mit denen eine Übereinkunft nach Artikel 11 des Basler Übereinkommens besteht.
 
 <sup>2</sup> Die Einfuhr von Abfällen nach dem Basler Übereinkommen ist nur erlaubt aus Staaten, die Vertragsparteien des Basler Übereinkommens sind oder mit denen eine Übereinkunft nach Artikel 11 des Basler Übereinkommens besteht.
@@ -256,13 +259,15 @@ Als Abfälle nach dem Basler Übereinkommen gelten:
   weitere Abfälle, die eine der folgenden Voraussetzungen erfüllen:
   - 1. Sie gehören einer Gruppe nach Anlage I des Basler Übereinkommens an und weisen eine gefährliche Eigenschaft nach Anlage III des Übereinkommens auf.
   - 2. Sie sind Abfälle nach Anlage II oder VIII des Basler Übereinkommens.
-  - 3.[^30] Sie sind Abfälle nach der gelben Abfallliste des OECD-Ratsbeschlusses.
+  - 3.[^31] Sie sind Abfälle nach der gelben Abfallliste des OECD-Ratsbeschlusses.
 
 ## 2. Abschnitt: Ausfuhr
 
 ###### Art. 15 Bewilligungspflicht
 
-<sup>1</sup> Wer Abfälle ausführt, benötigt eine Bewilligung des BAFU.[^31]
+<sup>1</sup> Wer Abfälle ausführt, benötigt eine Bewilligung des BAFU.[^32]
+
+<sup>1bis</sup> Die Kantone können vorsehen, dass in Abweichung von Absatz 1 die kantonalen Behörden für die Erteilung der Bewilligung für die Ausfuhr von unverschmutztem Aushub- und Ausbruchsmaterial aus ihrem Kanton ins grenznahe Ausland zuständig sind. In diesem Fall gelten die Artikel 15–21 für das kantonale Bewilligungsverfahren sinngemäss. [^33]
 
 <sup>2</sup>
 
@@ -272,19 +277,19 @@ Keine Bewilligung benötigt, wer Abfälle ausführt:
   zur Verwertung:
   - 1. in einen Mitgliedstaat der OECD oder der EU, wenn es Abfälle nach der grünen Abfallliste des OECD-Ratsbeschlusses und nicht Abfälle nach Artikel 14 Absatz 3 sind, oder
   - 2. in einen Staat, der nicht Mitglied der OECD oder der EU ist, wenn es Abfälle nach Anlage IX des Basler Übereinkommens und nicht Abfälle nach Artikel 14 Absatz 3 sind;
-- b. in einen Mitgliedstaat der OECD oder der EU, wenn es sich um Proben von Abfällen handelt und diese ausgeführt werden, um die technische Möglichkeit ihrer Entsorgung abzuklären; es dürfen nur so viele Abfallproben wie nötig ausgeführt werden und eine Probe darf höchstens 25 kg wiegen.[^32]
+- b. in einen Mitgliedstaat der OECD oder der EU, wenn es sich um Proben von Abfällen handelt und diese ausgeführt werden, um die technische Möglichkeit ihrer Entsorgung abzuklären; es dürfen nur so viele Abfallproben wie nötig ausgeführt werden und eine Probe darf höchstens 25 kg wiegen.[^34]
 
 <sup>3</sup> Das UVEK legt in einer Verordnung fest, welche Entsorgungsverfahren als Verwertung gelten; es orientiert sich dabei am Basler Übereinkommen.
 
 <sup>4</sup> Der Exporteur darf einen bewilligungsfreien Export nach Absatz 2 nur dann durchführen, wenn er sich vorgängig Unterlagen beschafft hat, aus denen hervorgeht, dass die geplante Verwertung umweltverträglich ist. Der Exporteur muss die Unterlagen mindestens ein Jahr über das Datum der Ausfuhr hinaus aufbewahren.
 
-###### Art. 16[^33] Gesuch
+###### Art. 16[^35] Gesuch
 
 <sup>1</sup>
 
 Das Gesuch um eine Ausfuhrbewilligung muss die folgenden Unterlagen enthalten:
 
-- a.[^34] den Nachweis, dass die Voraussetzungen für die Ausfuhrbewilligung gemäss Artikel 17 Buchstaben a–f erfüllt sind;
+- a.[^36] den Nachweis, dass die Voraussetzungen für die Ausfuhrbewilligung gemäss Artikel 17 Buchstaben a–f erfüllt sind;
 - b. eine Kopie des Vertrages des Exporteurs mit dem Entsorgungsunternehmen im Ausland nach Anhang 2 sowie bei einer Weitergabe der Abfälle an andere Entsorgungsunternehmen eine Kopie der entsprechenden Verträge;
 - c. einen auf der elektronischen Datenbank des BAFU ausgefüllten Notifizierungsbogen.
 
@@ -294,32 +299,34 @@ Das Gesuch um eine Ausfuhrbewilligung muss die folgenden Unterlagen enthalten:
 
 <sup>4</sup> Das BAFU informiert denjenigen Kanton, in dem sich die zur Ausfuhr angemeldeten Abfälle befinden, über den Eingang des Gesuchs.
 
-###### Art. 17[^35] Voraussetzungen für die Ausfuhrbewilligung
+###### Art. 17[^37] Voraussetzungen für die Ausfuhrbewilligung
 
 Das BAFU bewilligt die Ausfuhr, wenn:
 
 - a. der Entsorgungsweg der auszuführenden Abfälle bekannt ist;
 - b. die Entsorgung umweltverträglich ist und dem Stand der Technik entspricht;
-- c.[^36]
+- c.[^38]
   für die folgenden Abfälle die Entsorgung in der Schweiz nicht möglich ist oder die Ausfuhr im Rahmen einer vertraglich vereinbarten regionalen grenzüberschreitenden Zusammenarbeit vorgesehen ist:
-  - 1. Siedlungsabfälle und Abfälle vergleichbarer Zusammensetzung aus Unternehmen,
+  - 1.[^39] gemischt gesammelte, brennbare Abfälle aus Haushalten und Unternehmen, wie Kehricht und Sperrgut, sowie deren behandelte und energetisch zu verwertende Anteile,
   - 2. Schlacke aus Anlagen, in denen Siedlungsabfälle oder Abfälle vergleichbarer Zusammensetzung verbrannt werden,
   - 3. Abfälle aus dem öffentlichen Strassenunterhalt und der öffentlichen Abwasserreinigung,
-  - 4. brennbare, vermischte Bauabfälle;
+  - 4.[^40] brennbare, vermischte Bauabfälle und deren behandelte und energetisch zu verwertende Anteile,
+  - 5.[^41] separat gesammelte biogene Abfälle aus Haushalten sowie pflanzliche Abfälle aus dem Unterhalt von Gärten und Pärken durch Unternehmen; davon ausgenommen sind Holzabfälle;
 - d.
   die Abfälle nicht zum Zweck der Ablagerung auf einer Deponie ausgeführt werden; ausgenommen ist die Ausfuhr von:
   - 1. Abfällen im Rahmen einer vertraglich vereinbarten regionalen grenzüberschreitenden Zusammenarbeit,
-  - 2. Kehrichtschlacke aus importierten Siedlungsabfällen, für welche die Rücknahme im Gesuch zur Einfuhr beantragt wurde,
+  - 2.[^42] Kehrichtschlacke aus importierten, gemischt gesammelten, brennbaren Abfällen aus Haushalten und Unternehmen, wie Kehricht und Sperrgut, sowie deren behandelte und energetisch zu verwertende Anteile, für welche die Rücknahme im Gesuch zur Einfuhr beantragt wurde,
+  - 2<sup>bis</sup>.[^43] Kehrichtschlacke aus importierten, brennbaren, vermischten Bauabfällen sowie deren behandelte und energetisch zu verwertende Anteile, für welche die Rücknahme im Gesuch zur Einfuhr beantragt wurde,
   - 3. Abfällen zur Ablagerung in einer Untertagedeponie,
-  - 4. unverschmutztem Aushub-, Abraum- und Ausbruchmaterial zur Ablagerung auf Deponien im grenznahen Ausland;
+  - 4.[^44] unverschmutztem Aushub- und Ausbruchmaterial zur Ablagerung auf Deponien im grenznahen Ausland;
 - e. die Zustimmungen des Einfuhrstaates und der Durchfuhrstaaten vorliegen, die nach dem Basler Übereinkommen und dem OECD-Ratsbeschluss erforderlich sind;
-- f.[^37] eine ausreichende Sicherheitsleistung nach Artikel 20 erbracht ist.
+- f.[^45] eine ausreichende Sicherheitsleistung nach Artikel 20 erbracht ist.
 
 ###### Art. 18 Befristung der Bewilligungen
 
-<sup>1</sup> Das BAFU[^38] befristet die Bewilligung auf höchstens ein Jahr.
+<sup>1</sup> Das BAFU[^46] befristet die Bewilligung auf höchstens ein Jahr.
 
-<sup>2</sup> Verfügt das Entsorgungsunternehmen im Einfuhrstaat über eine vorherige Zustimmung nach Kapitel II D Ziffer 2 Fall 2 des OECD-Ratsbeschlusses, so kann das BAFU die Bewilligung auf höchstens 3 Jahre befristen.[^39]
+<sup>2</sup> Verfügt das Entsorgungsunternehmen im Einfuhrstaat über eine vorherige Zustimmung nach Kapitel II D Ziffer 2 Fall 2 des OECD-Ratsbeschlusses, so kann das BAFU die Bewilligung auf höchstens 3 Jahre befristen.[^47]
 
 ###### Art. 19 Behandlungsfristen und Information des betroffenen Kantons
 
@@ -329,7 +336,7 @@ Das BAFU bewilligt die Ausfuhr, wenn:
 
 <sup>3</sup> Das BAFU sendet demjenigen Kanton, in dem sich die zur Ausfuhr angemeldeten Abfälle befinden, eine Kopie der Verfügung.
 
-###### Art. 20[^40] Sicherheitsleistung
+###### Art. 20[^48] Sicherheitsleistung
 
 <sup>1</sup> Wer bewilligungspflichtige Abfälle ausführt, muss eine Sicherheitsleistung in Form einer Bankgarantie oder einer Versicherung zugunsten des BAFU erbringen.
 
@@ -355,7 +362,7 @@ Erhält ein Exporteur Kenntnis, dass die Entsorgung seiner ausgeführten Abfäll
 
 ###### Art. 22 Zustimmungserfordernis
 
-<sup>1</sup> Abfälle dürfen nur mit Zustimmung des BAFU eingeführt werden. Als Einfuhr gilt auch die Einlagerung in ein offenes Zollager, in ein Lager für Massengüter oder in ein Zollfreilager.[^41]
+<sup>1</sup> Abfälle dürfen nur mit Zustimmung des BAFU eingeführt werden. Als Einfuhr gilt auch die Einlagerung in ein offenes Zollager, in ein Lager für Massengüter oder in ein Zollfreilager.[^49]
 
 <sup>2</sup>
 
@@ -365,9 +372,9 @@ Keine Zustimmung ist erforderlich, wenn Abfälle eingeführt werden sollen:
   zur Verwertung:
   - 1. aus einem Mitgliedstaat der OECD oder der EU, wenn es Abfälle nach der grünen Abfallliste des OECD-Ratsbeschlusses und nicht Abfälle nach Artikel 14 Absatz 3 sind, oder
   - 2. aus einem Staat, der nicht Mitglied der OECD oder der EU ist, wenn es Abfälle nach Anlage IX des Basler Übereinkommens und nicht Abfälle nach Artikel 14 Absatz 3 sind;
-- b. aus einem Mitgliedstaat der OECD oder der EU, wenn es sich um Proben von Abfällen handelt und diese eingeführt werden, um die technische Möglichkeit ihrer Entsorgung abzuklären; es dürfen nur so viele Abfallproben wie nötig eingeführt werden und eine Probe darf höchstens 25 kg wiegen.[^42]
+- b. aus einem Mitgliedstaat der OECD oder der EU, wenn es sich um Proben von Abfällen handelt und diese eingeführt werden, um die technische Möglichkeit ihrer Entsorgung abzuklären; es dürfen nur so viele Abfallproben wie nötig eingeführt werden und eine Probe darf höchstens 25 kg wiegen.[^50]
 
-###### Art. 23[^43] Voraussetzungen für die Zustimmung
+###### Art. 23[^51] Voraussetzungen für die Zustimmung
 
 <sup>1</sup>
 
@@ -383,7 +390,7 @@ Das BAFU stimmt der Einfuhr zu, wenn:
 
 <sup>2</sup> Das BAFU holt vorgängig eine Stellungnahme der betroffenen Kantone ein.
 
-###### Art. 24[^44] Befristung der Zustimmung
+###### Art. 24[^52] Befristung der Zustimmung
 
 <sup>1</sup> Das BAFU befristet die Zustimmung auf höchstens ein Jahr.
 
@@ -405,20 +412,20 @@ Unterliegt die Einfuhr von Abfällen nur nach schweizerischem Recht einer Kontro
 
 <sup>2</sup> Kann die Entsorgung von eingeführten Abfällen nicht gemäss der Notifizierung durchgeführt werden oder verzögert sich die Entsorgung wesentlich, so muss das Entsorgungsunternehmen dies dem BAFU und der zuständigen kantonalen Behörde umgehend mitteilen.
 
-###### Art. 28[^45]
+###### Art. 28[^53]
 
 ## 4. Abschnitt: Durchfuhr
 
 ###### Art. 29 Kontrolle bei der Durchfuhr
 
-<sup>1</sup> Abfälle dürfen nur durch die Schweiz durchgeführt werden, wenn die Durchfuhr dem BAFU notifiziert worden ist und dieses die Durchfuhr nicht innert 30 Tagen, nachdem die zuständige Behörde des Einfuhrstaates den Empfang des Notifizierungsbogens bestätigt hat, verboten hat.[^46]
+<sup>1</sup> Abfälle dürfen nur durch die Schweiz durchgeführt werden, wenn die Durchfuhr dem BAFU notifiziert worden ist und dieses die Durchfuhr nicht innert 5 Tagen, nachdem die zuständige Behörde des Einfuhrstaates den Empfang des Notifizierungsbogens bestätigt hat, verboten hat.[^54]
 
 <sup>1bis</sup>
 
 Keine Notifizierung ist notwendig für die Durchfuhr:
 
 - a. zur Verwertung von Abfällen nach der grünen Abfallliste des OECD-Ratsbeschlusses oder nach Anlage IX des Basler Übereinkommens;
-- b. von Proben von Abfällen, die durchgeführt werden, um die technische Möglichkeit ihrer Entsorgung abzuklären; es dürfen nur so viele Abfallproben wie nötig durchgeführt werden und eine Probe darf höchstens 25 kg wiegen.[^47]
+- b. von Proben von Abfällen, die durchgeführt werden, um die technische Möglichkeit ihrer Entsorgung abzuklären; es dürfen nur so viele Abfallproben wie nötig durchgeführt werden und eine Probe darf höchstens 25 kg wiegen.[^55]
 
 <sup>2</sup> Das BAFU bestätigt dem Exporteur sowie den zuständigen Behörden im Ausland innert 3 Arbeitstagen den Empfang des Notifizierungsbogens.
 
@@ -429,21 +436,21 @@ Es verbietet die Durchfuhr, wenn Anhaltspunkte dafür bestehen, dass:
 - a. die vorgesehene Entsorgung der Abfälle die Umwelt gefährden kann; oder
 - b. ein unerlaubter Verkehr nach Artikel 9 Absatz 1 des Basler Übereinkommens vorliegt.
 
-###### Art. 30[^48]
+###### Art. 30[^56]
 
-## 5. Abschnitt: Notifizierungsbögen, Begleitscheine und Kennzeichnung[^49]
+## 5. Abschnitt: Notifizierungsbögen, Begleitscheine und Kennzeichnung[^57]
 
 ###### Art. 31 Notifizierungsbogen und Begleitscheine
 
 <sup>1</sup>
 
-Für die Aus-, Ein- und Durchfuhr von Abfällen sind unter Vorbehalt von Absatz 7 die internationalen Notifizierungsbögen und Begleitscheine gemäss den folgenden Erlassen zu verwenden:[^50]
+Für die Aus-, Ein- und Durchfuhr von Abfällen sind unter Vorbehalt von Absatz 7 die internationalen Notifizierungsbögen und Begleitscheine gemäss den folgenden Erlassen zu verwenden:[^58]
 
 - a. Basler Übereinkommen;
-- b.[^51] Anhang 8 des OECD-Ratsbeschlusses; oder
-- c.[^52] Anhang IA und IB der Verordnung (EG) Nr. 1013/2006[^53].
+- b.[^59] Anhang 8 des OECD-Ratsbeschlusses; oder
+- c.[^60] Anhang IA und IB der Verordnung (EG) Nr. 1013/2006[^61].
 
-<sup>2</sup> Das BAFU stellt die Notifizierungsbögen und Begleitscheine des Basler Übereinkommens und des OECD-Ratsbeschlusses auf einer elektronischen Datenbank zur Verfügung.[^54]
+<sup>2</sup> Das BAFU stellt die Notifizierungsbögen und Begleitscheine des Basler Übereinkommens und des OECD-Ratsbeschlusses auf einer elektronischen Datenbank zur Verfügung.[^62]
 
 <sup>3</sup>
 
@@ -451,16 +458,16 @@ Wer Abfälle ausführt, muss:
 
 - a. mindestens 3 Arbeitstage vor dem Transportbeginn auf einem Begleitschein in der Datenbank des BAFU die erforderlichen Angaben eintragen;
 - b. dafür sorgen, dass beim Grenzübertritt der Zollverwaltung die Abfälle als solche deklariert werden sowie der ausgedruckte und unterschriebene Begleitschein und eine Kopie der Ausfuhrbewilligung mitgeführt werden;
-- c. den vom Entsorgungsunternehmen im Ausland zurückerhaltenen Begleitschein einschliesslich der Entsorgungsbestätigung während mindestens 5 Jahren aufbewahren.[^55]
+- c. den vom Entsorgungsunternehmen im Ausland zurückerhaltenen Begleitschein einschliesslich der Entsorgungsbestätigung während mindestens 5 Jahren aufbewahren.[^63]
 
 <sup>4</sup>
 
 Wer Abfälle einführt, muss dafür sorgen, dass:
 
 - a. der Zollverwaltung beim Grenzübertritt die Abfälle als solche deklariert werden;
-- b. der unterschriebene Begleitschein und eine Kopie der Zustimmung des BAFU mitgeführt werden.[^56]
+- b. der unterschriebene Begleitschein und eine Kopie der Zustimmung des BAFU mitgeführt werden.[^64]
 
-<sup>4bis</sup> Wer Abfälle durchführt, muss diese auf den Durchfuhrzolldokumenten als solche deklarieren und den unterschriebenen Begleitschein mitführen.[^57]
+<sup>4bis</sup> Wer Abfälle durchführt, muss diese auf den Durchfuhrzolldokumenten als solche deklarieren und den unterschriebenen Begleitschein mitführen.[^65]
 
 <sup>5</sup>
 
@@ -469,9 +476,9 @@ Wer eingeführte Abfälle zur Entsorgung entgegennimmt, muss:
 - a. dem Exporteur, den zuständigen Behörden des Ausfuhrstaates und der Durchfuhrstaaten sowie dem BAFU jeweils innert 3 Arbeitstagen nach Anlieferung den Eingang der Abfälle auf dem Begleitschein bestätigen;
 - b. dem Exporteur, den zuständigen Behörden des Ausfuhrstaates und der Durchfuhrstaaten sowie dem BAFU innert 30 Tagen nach Abschluss der Entsorgung, spätestens aber ein Jahr nach Anlieferung der Abfälle, die umweltverträgliche Entsorgung der Abfälle auf dem Begleitschein bestätigen;
 - c. die Angaben nach den Buchstaben a und b in die Datenbank des BAFU eintragen und den zuständigen Behörden des Ausfuhrstaates und der Durchfuhrstaaten sowie dem Exporteur elektronisch übermitteln, sofern dies zulässig und möglich ist;
-- d. den Begleitschein einschliesslich der Entsorgungsbestätigung während mindestens 5 Jahren aufbewahren.[^58]
+- d. den Begleitschein einschliesslich der Entsorgungsbestätigung während mindestens 5 Jahren aufbewahren.[^66]
 
-<sup>6</sup> Wer Abfälle, die aus- oder eingeführt werden, transportiert, muss die notwendigen Begleitscheine mitführen.[^59] Er muss auf dem Begleitschein die erforderlichen Angaben machen.
+<sup>6</sup> Wer Abfälle, die aus- oder eingeführt werden, transportiert, muss die notwendigen Begleitscheine mitführen.[^67] Er muss auf dem Begleitschein die erforderlichen Angaben machen.
 
 <sup>7</sup>
 
@@ -479,9 +486,9 @@ Keine Begleitscheine sind notwendig für:
 
 - a. die Ausfuhr von Abfällen nach Artikel 15 Absatz 2 ohne Bewilligung;
 - b. die Einfuhr von Abfällen nach Artikel 22 Absatz 2 ohne Zustimmung;
-- c. die Durchfuhr von Abfällen nach Artikel 29 Absatz 1<sup>bis</sup> ohne Notifizierung.[^60]
+- c. die Durchfuhr von Abfällen nach Artikel 29 Absatz 1<sup>bis</sup> ohne Notifizierung.[^68]
 
-<sup>8</sup> Das ausgefüllte Formular nach Anhang VII der Verordnung EG Nr. 1013/2006 hat mitzuführen, wer nach Absatz 7 Proben von Abfällen oder mehr als 20 kg Abfälle aus-, ein- oder durchführt. [^61]
+<sup>8</sup> Das ausgefüllte Formular nach Anhang VII der Verordnung EG Nr. 1013/2006 hat mitzuführen, wer nach Absatz 7 Proben von Abfällen oder mehr als 20 kg Abfälle aus-, ein- oder durchführt. [^69]
 
 ###### Art. 32 Kennzeichnung von Sonderabfällen
 
@@ -495,7 +502,8 @@ Für die Kennzeichnung muss sorgen:
 
 - a. bei der Ausfuhr: der Exporteur;
 - b. bei der Einfuhr: das Entsorgungsunternehmen in der Schweiz.
-- [tab] <sup>4</sup> Der Transporteur muss sich für den Transport auf schweizerischem Gebiet vergewissern, dass die Sonderabfälle gekennzeichnet sind.
+
+<sup>4</sup> Der Transporteur muss sich für den Transport auf schweizerischem Gebiet vergewissern, dass die Sonderabfälle gekennzeichnet sind.
 
 ## 6. Abschnitt: Rücknahme
 
@@ -548,6 +556,10 @@ Wer von der Schweiz aus den Verkehr mit Sonderabfällen zwischen Drittstaaten or
 
 # 4. Kapitel: Vollzug
 
+###### Art. 36a[^70] Für das Basler Übereinkommen zuständige Behörde und Anlaufstelle
+
+Das BAFU ist die zuständige Behörde und Anlaufstelle nach Artikel 5 des Basler Übereinkommens.
+
 ###### Art. 37 Vollzug durch die Kantone und den Bund
 
 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem Bund überträgt.
@@ -558,34 +570,34 @@ Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem Bund
 
 <sup>2</sup> Das BAFU darf in diesen Fällen eine Bewilligung oder Zustimmung nach dieser Verordnung nur erteilen, wenn die Bewilligung oder Zustimmung der anderen Bundesbehörde vorliegt.
 
-###### Art. 39[^62] Vollzugshilfen
+###### Art. 39[^71] Vollzugshilfen
 
-<sup>1</sup> Das BAFU erarbeitet die Vollzugshilfen zur Anwendung dieser Verordnung. Es arbeitet dabei eng mit anderen betroffenen Stellen des Bundes, den Kantonen und den betroffenen Organisationen der Wirtschaft zusammen.
+Das BAFU erarbeitet die Vollzugshilfen zur Anwendung dieser Verordnung. Es arbeitet dabei eng mit anderen betroffenen Stellen des Bundes, den Kantonen und den betroffenen Organisationen der Wirtschaft zusammen.
 
 ###### Art. 40 Besondere Aufgaben der Kantone
 
-<sup>1</sup> Die Kantone tragen die Abgeberbetriebe von Sonderabfällen und anderen kontrollpflichtigen Abfällen mit Begleitscheinpflicht sowie die Entsorgungsunternehmen, welche eine Bewilligung nach Art. 8 benötigen, mit der Betriebsnummer in die Datenbank des BAFU ein.[^63]
+<sup>1</sup> Die Kantone tragen die Abgeberbetriebe von Sonderabfällen und anderen kontrollpflichtigen Abfällen mit Begleitscheinpflicht sowie die Entsorgungsunternehmen, welche eine Bewilligung nach Art. 8 benötigen, mit der Betriebsnummer in die Datenbank des BAFU ein.[^72]
 
 <sup>2</sup> Sie sorgen dafür, dass die Entsorgungsunternehmen, die in ihrem Gebiet Betriebsstätten unterhalten, ihre Meldepflichten erfüllen.
 
-<sup>3</sup> Sie unterstützen die Zollverwaltung bei der Entnahme und Untersuchung von Abfallproben.[^64]
+<sup>3</sup> Sie unterstützen die Zollverwaltung bei der Entnahme und Untersuchung von Abfallproben.[^73]
 
-<sup>4</sup> Ist nach dieser Verordnung die Rücknahme von Abfällen erforderlich, so sorgen die nach Absatz 5 zuständigen Kantone für die umweltverträgliche Entsorgung der Abfälle.[^65]
+<sup>4</sup> Ist nach dieser Verordnung die Rücknahme von Abfällen erforderlich, so sorgen die nach Absatz 5 zuständigen Kantone für die umweltverträgliche Entsorgung der Abfälle.[^74]
 
 <sup>5</sup>
 
 Für die Entsorgung der Abfälle zuständig ist:
 
 - a. der Kanton, aus dem die Abfälle stammen;
-- b. falls die Herkunft der Abfälle unbekannt ist oder die Abfälle aus mehreren Kantonen stammen, der Kanton, in dem der Inhaber der Abfälle seinen Sitz hat oder, falls der Inhaber seinen Sitz im Ausland hat, der Grenzkanton.[^66]
+- b. falls die Herkunft der Abfälle unbekannt ist oder die Abfälle aus mehreren Kantonen stammen, der Kanton, in dem der Inhaber der Abfälle seinen Sitz hat oder, falls der Inhaber seinen Sitz im Ausland hat, der Grenzkanton.[^75]
 
 ###### Art. 41 Elektronische Datenbank und Datenzugriff
 
-<sup>1</sup> Das BAFU betreibt für die Daten, welche gemäss dieser Verordnung für den Verkehr mit Abfällen elektronisch erfasst werden müssen, eine Datenbank.[^67]
+<sup>1</sup> Das BAFU betreibt für die Daten, welche gemäss dieser Verordnung für den Verkehr mit Abfällen elektronisch erfasst werden müssen, eine Datenbank.[^76]
 
-<sup>2</sup> …[^68]
+<sup>2</sup> …[^77]
 
-<sup>3</sup> Die Kantone und die Zollverwaltung haben Zugriff auf die sie betreffenden Daten.[^69]
+<sup>3</sup> Die Kantone und die Zollverwaltung haben Zugriff auf die sie betreffenden Daten.[^78]
 
 ###### Art. 42 Statistik und Liste der Abgeberbetriebe und <br>Entsorgungsunternehmen
 
@@ -606,20 +618,20 @@ Es veröffentlicht auf dem Internet eine Liste:
 - a. der Abgeberbetriebe in der Schweiz, die Sonderabfälle übergeben;
 - b. der Entsorgungsunternehmen in der Schweiz, die Sonderabfälle oder andere kontrollpflichtige Abfälle entsorgen, mit Angabe der Art der Abfälle, die sie entsorgen, und der Art der Entsorgungsverfahren.
 
-###### Art. 43 Aufgaben der Zollverwaltung[^70]
+###### Art. 43 Aufgaben der Zollverwaltung[^79]
 
-<sup>1</sup> Die Zollverwaltung überprüft bei der Aus-, Ein- und Durchfuhr von Abfällen stichprobenweise die Begleitscheine sowie das Formular nach Artikel 31 Absatz 8.[^71]
+<sup>1</sup> Die Zollverwaltung überprüft bei der Aus-, Ein- und Durchfuhr von Abfällen stichprobenweise die Begleitscheine sowie das Formular nach Artikel 31 Absatz 8.[^80]
 
 <sup>2</sup>
 
-Sie verweigert:[^72]
+Sie verweigert:[^81]
 
 - a. die Aus-, Ein- oder Durchfuhr von Abfällen, wenn die notwendigen Begleitscheine nicht vorliegen oder darin wichtige Angaben fehlen;
 - b. die Aus- oder Einfuhr von Abfällen, wenn die nach dieser Verordnung notwendige Bewilligung oder Zustimmung des BAFU nicht vorliegt.
 
-<sup>3</sup> Verweigert die Zollverwaltung die Aus-, Ein- oder Durchfuhr von Abfällen, so informiert sie das BAFU. Dieses entscheidet über die Rücknahme oder Rückweisung der Abfälle.[^73]
+<sup>3</sup> Verweigert die Zollverwaltung die Aus-, Ein- oder Durchfuhr von Abfällen, so informiert sie das BAFU. Dieses entscheidet über die Rücknahme oder Rückweisung der Abfälle.[^82]
 
-<sup>4</sup> …[^74]
+<sup>4</sup> …[^83]
 
 # 5. Kapitel: Schlussbestimmungen
 
@@ -633,8 +645,8 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang 3 geregelt.
 
 Folgende Bewilligungen, die vor Inkrafttreten dieser Verordnung erteilt worden sind, bleiben bis zu ihrem Ablauf gültig:
 
-- a. Bewilligungen nach Artikel 16 der Verordnung vom 12. November 1986[^75] über den Verkehr mit Sonderabfällen;
-- b. Bewilligungen nach Artikel 7 der Verordnung vom 14. Januar 1998[^76] über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte.
+- a. Bewilligungen nach Artikel 16 der Verordnung vom 12. November 1986[^84] über den Verkehr mit Sonderabfällen;
+- b. Bewilligungen nach Artikel 7 der Verordnung vom 14. Januar 1998[^85] über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte.
 
 <sup>2</sup> Bewilligungen des BAFU zur Ausfuhr von Abfällen, die vor Inkrafttreten dieser Verordnung erteilt worden sind, bleiben bis zu ihrem Ablauf, längstens aber bis zum 31. Dezember 2006 gültig.
 
@@ -681,7 +693,7 @@ Anhang 1
 - 1.4 Die Entsorgungsunternehmen müssen innert 25 Arbeitstagen nach Anlieferung der Abfälle dem Abgeberbetrieb einen Begleitschein zurücksenden und den anderen Begleitschein während mindestens 5 Jahren aufbewahren.
 - 1.5 Die Abgeberbetriebe müssen den vor Transportbeginn ausgefüllten Begleitschein und den vom Entsorgungsunternehmen zurückerhaltenen Begleitschein während mindestens 5 Jahren aufbewahren.
 - 1.6 Wenn zum Schutz von Personen, der Umwelt oder von Sachen Dringlichkeit besteht, können die Begleitscheine nachträglich erstellt werden.
-- 1.7 Das BAFU bestimmt die Form der Begleitscheine.[^77]
+- 1.7 Das BAFU bestimmt die Form der Begleitscheine.[^86]
 
 ## 2 Ausnahmen
 
@@ -748,13 +760,13 @@ Anhang 3
 
 I
 
-Die Verordnung vom 12. November 1986[^78] über den Verkehr mit Sonderabfällen (VVS) wird aufgehoben.
+Die Verordnung vom 12. November 1986[^87] über den Verkehr mit Sonderabfällen (VVS) wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^79]
+…[^88]
 
 [^1]: SR 814.01
 [^2]: SR 0.814.05
@@ -773,65 +785,74 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^15]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
 [^16]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
 [^17]: SR 814.81
-[^18]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^18]: Fassung gemäss Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 454).
 [^19]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
 [^20]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^21]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
-[^22]: Eingefügt durch Ziff. I der V vom 18. Dez. 2013 (AS 2014 193). Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^23]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
-[^24]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^21]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^22]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
+[^23]: Eingefügt durch Ziff. I der V vom 18. Dez. 2013 (AS 2014 193). Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^24]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
 [^25]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
 [^26]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
 [^27]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
 [^28]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^29]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
-[^30]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
-[^31]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^32]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
-[^33]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
+[^29]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^30]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
+[^31]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
+[^32]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^33]: Eingefügt durch Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 454).
 [^34]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
 [^35]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
-[^36]: Fassung gemäss Anhang 6 Ziff. 8 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
-[^37]: Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
-[^38]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Erlass berücksichtigt.
-[^39]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
-[^40]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
-[^41]: Fassung gemäss Ziff. II 2 der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5963).
-[^42]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
-[^43]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
-[^44]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
-[^45]: Aufgehoben durch Ziff. I der V vom 23. März 2016, mit Wirkung seit 1. Juli 2017 (AS 2016 1117).
-[^46]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
-[^47]: Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259). Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^48]: Aufgehoben durch Ziff. I der V vom 23. März 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1117).
-[^49]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^50]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^36]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
+[^37]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
+[^38]: Fassung gemäss Anhang 6 Ziff. 8 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
+[^39]: Fassung gemäss Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 454).
+[^40]: Fassung gemäss Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 454).
+[^41]: Eingefügt durch Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 454).
+[^42]: Fassung gemäss Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 454).
+[^43]: Eingefügt durch Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 454).
+[^44]: Fassung gemäss Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 454).
+[^45]: Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
+[^46]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Erlass berücksichtigt.
+[^47]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
+[^48]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
+[^49]: Fassung gemäss Ziff. II 2 der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5963).
+[^50]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
 [^51]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
-[^52]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 1. Mai 2014 (AS 2014 193).
-[^53]: Verordnung (EG) Nr. 1013/2006 des Europäischen Parlaments und des Rates vom 14. Juni 2006 über die Verbringung von Abfällen, ABl. L 190 vom 12.7.2006, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 255/2013, ABI. L 79 vom 21.03.2013, S. 19.
-[^54]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^55]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2017 (AS 2016 1117).
-[^56]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2017 (AS 2016 1117).
-[^57]: Eingefügt durch Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2017 (AS 2016 1117).
-[^58]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2017 (AS 2016 1117).
-[^59]: Fassung gemäss Anhang Ziff. 4 der Ordnungsbussenverordnung vom 16.Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
-[^60]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^61]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^62]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
-[^63]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^64]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^65]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
-[^66]: Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
-[^67]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^68]: Aufgehoben durch Ziff. I der V vom 23. März 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1117).
+[^52]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
+[^53]: Aufgehoben durch Ziff. I der V vom 23. März 2016, mit Wirkung seit 1. Juli 2017 (AS 2016 1117).
+[^54]: Fassung gemäss Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 454).
+[^55]: Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259). Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^56]: Aufgehoben durch Ziff. I der V vom 23. März 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1117).
+[^57]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^58]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^59]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
+[^60]: Fassung gemäss Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 454).
+[^61]: Verordnung (EG) Nr. 1013/2006 des Europäischen Parlaments und des Rates vom 14. Juni 2006 über die Verbringung von Abfällen, ABI. L 190 vom 12.7.2006, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2020/2174, ABl. L 433 vom 22.12.2020, S. 19.
+[^62]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^63]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2017 (AS 2016 1117).
+[^64]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2017 (AS 2016 1117).
+[^65]: Eingefügt durch Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2017 (AS 2016 1117).
+[^66]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2017 (AS 2016 1117).
+[^67]: Fassung gemäss Anhang Ziff. 4 der Ordnungsbussenverordnung vom 16.Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
+[^68]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
 [^69]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^70]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^71]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^70]: Eingefügt durch Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 454).
+[^71]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
 [^72]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
 [^73]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
-[^74]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 6259).
-[^75]: [AS 1987 55, 2005 2695 Ziff. II 12]
-[^76]: SR 814.620
-[^77]: Vorgedruckte Formulare können beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, bezogen werden.
-[^78]: [AS 1987 55, 1991 169 Art. 47 Ziff. 1 1981 Ziff. II 1,1992 1749 Ziff. II 5,1995 5505 Ziff. II 1,1996 903,2005 2695 Ziff. II 12]
-[^79]: Die Änderungen können unter AS 2005 4199 konsultiert werden.
+[^74]: Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
+[^75]: Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6259).
+[^76]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^77]: Aufgehoben durch Ziff. I der V vom 23. März 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1117).
+[^78]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^79]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^80]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^81]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^82]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1117).
+[^83]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 6259).
+[^84]: [AS 1987 55, 2005 2695 Ziff. II 12]
+[^85]: SR 814.620
+[^86]: Vorgedruckte Formulare können beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, bezogen werden.
+[^87]: [AS 1987 55; 1991 169 Art. 47 Ziff. 1, 1981 Ziff. II 1;1992 1749 Ziff. II 5;1995 5505 Ziff. II 1;1996 903;2005 2695 Ziff. II 12]
+[^88]: Die Änderungen können unter AS 2005 4199 konsultiert werden.

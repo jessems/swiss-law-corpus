@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/551"
 title: "Ordonnance du 22 juin 2005 sur les mouvements de déchets (OMoD)"
 short: "OMoD"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/551/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-551-20200101-fr-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/551/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2005-551-20250801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>sur les mouvements de déchets
 
-(OMoD**[^1]**)
+(OMoD[^1])
 
-du 22 juin 2005 (Etat le 1<sup>er</sup> janvier 2020)
+du 22 juin 2005 (État le 1<sup>er</sup> août 2025)
 
 Le Conseil fédéral suisse,
 
@@ -152,7 +152,7 @@ Sont exemptés de cette obligation:
 - b. les entreprises qui réceptionnent uniquement des piles ou des accumulateurs qu’elles sont tenues de reprendre aux termes de l’annexe 2.15 de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^18] et qui se bornent à les stocker provisoirement;
 - c. les entreprises qui se bornent à stocker provisoirement d’autres déchets soumis à contrôle qu’elles sont tenues de reprendre en vertu d’autres prescriptions ou qu’elles reprennent dans le cadre d’un accord sectoriel reconnu par l’autorité cantonale;
 - d. les entreprises qui reprennent des ménages, en tant que déchets, les produits qu’elles vendent au détail, et qui se bornent à les stocker provisoirement;
-- e. les postes de collecte désignés par les autorités, qui réceptionnent uniquement des huiles moteur, des huiles alimentaires, des tubes fluorescents ou des piles (à l’exception des accumulateurs au plomb) ou d’autres déchets soumis à contrôle et qui se bornent à les stocker provisoirement.
+- e.[^19] les postes de collecte désignés par les autorités qui réceptionnent uniquement des huiles moteur, des huiles alimentaires, des tubes fluorescents, des piles portables ou d’autres déchets soumis à contrôle et qui se bornent à les stocker provisoirement.
 
 ###### Art. 9 Demande d’autorisation
 
@@ -177,52 +177,52 @@ Dans cette autorisation, elle définit notamment:
 
 <sup>3</sup> Elle octroie l’autorisation pour cinq ans au plus.
 
-<sup>4</sup> Elle saisit les données requises conformément à l’al. 2, let. a et b, dans la banque de données de l’Office fédéral de l’environnement (OFEV) (art. 41, al. 1).[^19]
+<sup>4</sup> Elle saisit les données requises conformément à l’al. 2, let. a et b, dans la banque de données de l’Office fédéral de l’environnement (OFEV) (art. 41, al. 1).[^20]
 
-###### Art. 11 Contrôle à la réception de déchets nécessitant un document de suivi[^20]
+###### Art. 11 Contrôle à la réception de déchets nécessitant un document de suivi[^21]
 
 <sup>1</sup>
 
 L’entreprise d’élimination vérifie pour toute réception de déchets spéciaux et d’autres déchets soumis à contrôle nécessitant un document de suivi, avant de confirmer cette réception en signant les documents de suivi:
 
 - a. si elle est autorisée à réceptionner les déchets;
-- b. si les déchets correspondent aux indications figurant dans le document de suivi.[^21]
+- b. si les déchets correspondent aux indications figurant dans le document de suivi.[^22]
 
 <sup>2</sup> Elle note dans les documents de suivi les indications requises au sens de l’annexe 1; elle corrige les indications manifestement erronées d’entente avec l’entreprise remettante.
 
-<sup>3</sup> La réception se fait auprès de l’entreprise d’élimination. Cette dernière peut aussi procéder à la réception auprès de l’entreprise remettante, à condition qu’il s’agisse de déchets de production générés régulièrement à cet endroit, dont la composition est connue et stable.[^22]
+<sup>3</sup> La réception se fait auprès de l’entreprise d’élimination. Cette dernière peut aussi procéder à la réception auprès de l’entreprise remettante, à condition qu’il s’agisse de déchets de production générés régulièrement à cet endroit, dont la composition est connue et stable.[^23]
 
-<sup>4</sup> Si une entreprise d’élimination constate qu’elle n’est pas habilitée à réceptionner les déchets spéciaux et autres déchets soumis à contrôle nécessitant un document de suivi ou que ceux-ci ne correspondent pas aux indications figurant dans le document de suivi, elle les renvoie à l’entreprise remettante ou se charge, d’entente avec cette entreprise, de les remettre à un tiers habilité. Si les déchets présentent un danger pour l’environnement, elle en informe l’autorité cantonale.[^23]
+<sup>4</sup> Si une entreprise d’élimination constate qu’elle n’est pas habilitée à réceptionner les déchets spéciaux et autres déchets soumis à contrôle nécessitant un document de suivi ou que ceux-ci ne correspondent pas aux indications figurant dans le document de suivi, elle les renvoie à l’entreprise remettante ou se charge, d’entente avec cette entreprise, de les remettre à un tiers habilité. Si les déchets présentent un danger pour l’environnement, elle en informe l’autorité cantonale.[^24]
 
-###### Art. 12[^24] Obligation de déclarer
+###### Art. 12[^25] Obligation de déclarer
 
 <sup>1</sup>
 
-Toute entreprise d’élimination qui réceptionne des déchets spéciaux ou d’autres déchets soumis à contrôle nécessitant un document de suivi et doit disposer pour cela d’une autorisation est tenue de déclarer à l’OFEV et à l’autorité cantonale la réception de déchets accompagnés de documents de suivi ou pour lesquels l’entreprise remettante doit conserver une pièce justificative, en fournissant les indications suivantes:[^25]
+Toute entreprise d’élimination qui réceptionne des déchets spéciaux ou d’autres déchets soumis à contrôle nécessitant un document de suivi et doit disposer pour cela d’une autorisation est tenue de déclarer à l’OFEV et à l’autorité cantonale la réception de déchets accompagnés de documents de suivi ou pour lesquels l’entreprise remettante doit conserver une pièce justificative, en fournissant les indications suivantes:[^26]
 
 - a. son propre numéro d’identification et celui de l’entreprise remettante;
 - b. la date de livraison des déchets;
 - c. la quantité de déchets réceptionnés et leurs codes;
 - d. les codes des procédés d’élimination utilisés;
-- e. le numéro du document de suivi[^26].
+- e. le numéro du document de suivi[^27].
 
 <sup>2</sup>
 
-Toute entreprise d’élimination qui réceptionne d’autres déchets soumis à contrôle ne nécessitant aucun document de suivi et doit disposer pour cela d’une autorisation est tenue de déclarer ces déchets à l’OFEV et à l’autorité cantonale, en fournissant les indications suivantes:[^27]
+Toute entreprise d’élimination qui réceptionne d’autres déchets soumis à contrôle ne nécessitant aucun document de suivi et doit disposer pour cela d’une autorisation est tenue de déclarer ces déchets à l’OFEV et à l’autorité cantonale, en fournissant les indications suivantes:[^28]
 
 - a. son propre numéro d’identification;
 - b. les codes et les quantités totales des déchets réceptionnés dans l’année, ainsi que les codes des procédés d’élimination appliqués;
 - c. la quantité totale des déchets transmis dans l’année, ainsi que le numéro d’identification de l’entreprise d’élimination à qui les déchets ont été remis.
 
-<sup>3</sup> La déclaration doit être saisie en ligne dans la banque de données électronique mise à disposition par l’OFEV, pour les déchets spéciaux et autres déchets soumis à contrôle nécessitant un document de suivi, dans les 30 jours ouvrables suivant la fin de chaque trimestre; pour les autres déchets soumis à contrôle ne nécessitant aucun document de suivi, dans les 30 jours suivant la fin de chaque année civile.[^28]
+<sup>3</sup> La déclaration doit être saisie en ligne dans la banque de données électronique mise à disposition par l’OFEV, pour les déchets spéciaux et autres déchets soumis à contrôle nécessitant un document de suivi, dans les 30 jours ouvrables suivant la fin de chaque trimestre; pour les autres déchets soumis à contrôle ne nécessitant aucun document de suivi, dans les 30 jours suivant la fin de chaque année civile.[^29]
 
-## Section 3 Transport de déchets nécessitant un document de suivi[^29]
+## Section 3 Transport de déchets nécessitant un document de suivi[^30]
 
 ###### Art. 13
 
 <sup>1</sup>
 
-Tout transporteur n’est autorisé à transporter des déchets dont il sait ou doit supposer qu’il s’agit de déchets à remettre avec des documents de suivi que si:[^30]
+Tout transporteur n’est autorisé à transporter des déchets dont il sait ou doit supposer qu’il s’agit de déchets à remettre avec des documents de suivi que si:[^31]
 
 - a. les documents de suivi requis au sens de l’annexe 1 sont joints;
 - b. le nom de l’entreprise d’élimination figure dans les documents de suivi;
@@ -244,7 +244,7 @@ Tout transporteur n’est autorisé à transporter des déchets dont il sait ou 
 
 L’exportation de déchets au sens de la Convention de Bâle n’est autorisée que vers des pays:
 
-- a.[^31] qui sont membres de l’OCDE ou de l’UE, et
+- a.[^32] qui sont membres de l’OCDE ou de l’UE, et
 - b. qui sont signataires de la Convention de Bâle ou avec lesquels il a été passé un accord au sens de l’art. 11 de la Convention de Bâle.
 
 <sup>2</sup> L’importation de déchets au sens de la Convention de Bâle n’est autorisée qu’à partir de pays qui sont signataires de la Convention de Bâle ou avec lesquels il a été passé un accord au sens de l’art. 11 de la Convention de Bâle.
@@ -259,13 +259,15 @@ Sont considérés comme des déchets au sens de la Convention de Bâle:
   d’autres déchets qui remplissent une des conditions suivantes:
   - 1. ils appartiennent à une catégorie figurant à l’annexe I de la Convention de Bâle et présentent une caractéristique de danger au sens de l’annexe III de cette convention,
   - 2. ils figurent à l’annexe II ou à l’annexe VIII de la Convention de Bâle,
-  - 3.[^32] ils figurent sur la liste orange de la Décision du Conseil de l’OCDE.
+  - 3.[^33] ils figurent sur la liste orange de la Décision du Conseil de l’OCDE.
 
 ## Section 2 Exportation
 
 ###### Art. 15 Autorisation obligatoire
 
-<sup>1</sup> Quiconque exporte des déchets doit disposer d’une autorisation de l’OFEV.[^33]
+<sup>1</sup> Quiconque exporte des déchets doit disposer d’une autorisation de l’OFEV.[^34]
+
+<sup>1bis</sup> En dérogation à l’al. 1, les cantons peuvent prévoir que leurs autorités sont compétentes pour l’octroi de l’autorisation d’exporter des matériaux d’excavation et de percement non pollués provenant de leurs territoires respectifs vers des zones frontalières. Dans ce cas, la procédure cantonale d’autorisation est réglée par analogie aux art. 15 à 21.[^35]
 
 <sup>2</sup>
 
@@ -275,19 +277,19 @@ Aucune autorisation n’est requise pour exporter des déchets:
   en vue de les valoriser:
   - 1. dans un pays membre de l’OCDE ou de l’UE, si ces déchets figurent sur la liste verte de la Décision du Conseil de l’OCDE et ne sont pas des déchets au sens de l’art. 14, al. 3, ou
   - 2. dans un pays non membre de l’OCDE ou de l’UE, si ces déchets figurent dans l’annexe IX de la Convention de Bâle et ne sont pas des déchets au sens de l’art. 14, al. 3;
-- b. dans un pays membre de l’OCDE ou de l’UE, s’il s’agit d’échantillons de déchets exportés pour vérifier les possibilités techniques de leur élimination; il n’est permis d’exporter que le nombre d’échantillons nécessaire et aucun ne doit peser plus de 25 kg.[^34]
+- b. dans un pays membre de l’OCDE ou de l’UE, s’il s’agit d’échantillons de déchets exportés pour vérifier les possibilités techniques de leur élimination; il n’est permis d’exporter que le nombre d’échantillons nécessaire et aucun ne doit peser plus de 25 kg.[^36]
 
 <sup>3</sup> Le DETEC définit dans une ordonnance les procédés d’élimination considérés comme une valorisation; il se fonde sur la Convention de Bâle.
 
 <sup>4</sup> L’exportateur ne peut effectuer une exportation de déchets non soumise à autorisation au sens de l’al. 2 que s’il s’est procuré au préalable des documents attestant que la valorisation prévue est respectueuse de l’environnement. Il est tenu de conserver les documents pendant un an au moins à compter de la date d’exportation.
 
-###### Art. 16[^35] Demande
+###### Art. 16[^37] Demande
 
 <sup>1</sup>
 
 La demande d’autorisation d’exporter doit comprendre les documents suivants:
 
-- a.[^36] la preuve que les conditions régissant l’autorisation d’exporter mentionnées à l’art. 17, let. a à f, sont remplies;
+- a.[^38] la preuve que les conditions régissant l’autorisation d’exporter mentionnées à l’art. 17, let. a à f, sont remplies;
 - b. une copie du contrat au sens de l’annexe 2 passé entre l’exportateur et l’entreprise d’élimination située à l’étranger et, en cas de transmission des déchets à d’autres entreprises d’élimination, une copie des contrats conclus à cet effet;
 - c. un formulaire de notification dûment rempli dans la banque de données électronique de l’OFEV.
 
@@ -297,30 +299,32 @@ La demande d’autorisation d’exporter doit comprendre les documents suivants:
 
 <sup>4</sup> L’OFEV informe le canton où les déchets à exporter se situent de la réception de la demande.
 
-###### Art. 17[^37] Conditions régissant l’autorisation d’exporter
+###### Art. 17[^39] Conditions régissant l’autorisation d’exporter
 
 L’OFEV autorise l’exportation:
 
 - a. si la filière d’élimination des déchets à exporter est connue;
 - b. si l’élimination est respectueuse de l’environnement et correspond à l’état de la technique;
-- c.[^38]
+- c.[^40]
   si les déchets ci-après ne peuvent pas être éliminés en Suisse ou si leur exportation est régie par un accord passé dans le cadre d’une collaboration régionale transfrontière:
-  - 1. les déchets urbains et les déchets de composition analogue provenant des entreprises,
+  - 1.[^41] les déchets combustibles collectés en mélange et provenant des ménages et des entreprises tels que les ordures et les déchets encombrants, de même que leurs fractions traitées devant faire l’objet d’une valorisation énergie,
   - 2. les mâchefers provenant d’installations où sont incinérés des déchets urbains ou des déchets de composition analogue,
   - 3. les déchets de la voirie et des stations publiques d’épuration des eaux usées,
-  - 4. les déchets de chantier combustibles non triés;
-- d.[^39]
+  - 4.[^42] les déchets de chantier combustibles non triés, de même que leurs fractions traitées devant faire l’objet d’une valorisation énergie,
+  - 5.[^43] les biodéchets collectés séparément et provenant des ménages ainsi que les déchets végétaux issus de l’entretien de jardins et de parcs par des entreprises; sont exceptés les déchets de bois;
+- d.[^44]
   si les déchets ne sont pas exportés en vue d’être stockés définitivement dans une décharge; font exception à cette disposition:
   - 1. les déchets exportés dans le cadre d’une collaboration régionale transfrontière régie par un contrat,
-  - 2. les mâchefers d’incinération de déchets urbains importés dont la reprise a été requise dans la demande d’importation,
+  - 2.[^45] les mâchefers d’incinération de déchets combustibles collectés en mélange et importés provenant des ménages et des entreprises, tels les ordures et les déchets encombrants, dont la reprise a été requise dans la demande d’importation, de même que leurs fractions traitées devant faire l’objet d’une valorisation énergie,
+  - 2<sup>bis</sup>.[^46] les mâchefers d’incinération de déchets de chantier combustibles non triés et importés dont la reprise a été requise dans la demande d’importation, de même que leurs fractions traitées devant faire l’objet d’une valorisation énergie,
   - 3. les déchets destinés à être mis en décharge souterraine,
-  - 4. les matériaux d’excavation et déblais de découverte et de percement non pollués destinés à être stockés dans des décharges des zones frontalières;
+  - 4.[^47] les matériaux d’excavation et de percement non pollués destinés à être stockés dans des décharges des zones frontalières;
 - e. s’il a reçu l’accord du pays d’importation et des pays de transit requis par la Convention de Bâle et la Décision du Conseil de l’OCDE;
-- f.[^40] si une garantie financière suffisante au sens de l’art. 20 a été fournie.
+- f.[^48] si une garantie financière suffisante au sens de l’art. 20 a été fournie.
 
 ###### Art. 18 Limitation de la validité de l’autorisation
 
-<sup>1</sup> L’OFEV[^41] limite la validité de l’autorisation à un an au plus.
+<sup>1</sup> L’OFEV[^49] limite la validité de l’autorisation à un an au plus.
 
 <sup>2</sup> Si l’entreprise d’élimination située dans le pays d’importation dispose d’un consentement préalable d’importation au sens du chapitre II D, ch. 2, cas 2, de la Décision du Conseil de l’OCDE, l’OFEV peut limiter la validité de l’autorisation à trois ans au plus.
 
@@ -328,11 +332,11 @@ L’OFEV autorise l’exportation:
 
 <sup>1</sup> L’OFEV rend sa décision au sujet de la demande dans les 30 jours suivant l’envoi, par l’autorité compétente du pays d’importation, d’un accusé de réception de la notification.
 
-<sup>2</sup> Si la législation du pays d’importation ou d’un pays de transit prévoit des délais prolongés pour envoyer l’accord à l’importation ou au transit, l’OFEV rend sa décision au plus tard cinq jours après avoir reçu l’avis de ce pays.[^42]
+<sup>2</sup> Si la législation du pays d’importation ou d’un pays de transit prévoit des délais prolongés pour envoyer l’accord à l’importation ou au transit, l’OFEV rend sa décision au plus tard cinq jours après avoir reçu l’avis de ce pays.[^50]
 
 <sup>3</sup> L’OFEV envoie une copie de la décision au canton dans lequel se trouvent les déchets qu’il est prévu d’exporter.
 
-###### Art. 20[^43] Garantie financière
+###### Art. 20[^51] Garantie financière
 
 <sup>1</sup> Quiconque exporte des déchets soumis à autorisation doit souscrire une garantie financière en faveur de l’OFEV, sous forme d’une garantie bancaire ou d’une assurance.
 
@@ -358,7 +362,7 @@ Si un exportateur apprend que les déchets qu’il a exportés ne peuvent pas ê
 
 ###### Art. 22 Nécessité d’un accord à l’importation
 
-<sup>1</sup> Toute importation de déchets suppose l’accord préalable de l’OFEV. La mise en entrepôt douanier ouvert, en entrepôt de marchandises de grande consommation ou en dépôt franc sous douane est également considérée comme une importation.[^44]
+<sup>1</sup> Toute importation de déchets suppose l’accord préalable de l’OFEV. La mise en entrepôt douanier ouvert, en entrepôt de marchandises de grande consommation ou en dépôt franc sous douane est également considérée comme une importation.[^52]
 
 <sup>2</sup>
 
@@ -368,9 +372,9 @@ Aucun accord n’est nécessaire pour importer des déchets:
   en vue de les valoriser:
   - 1. si ces déchets proviennent d’un pays membre de l’OCDE ou de l’UE, qu’ils figurent sur la liste verte de la Décision du Conseil de l’OCDE et qu’ils ne sont pas des déchets au sens de l’art. 14, al. 3, ou
   - 2. si ces déchets proviennent d’un pays non membre de l’OCDE ou de l’UE, qu’ils figurent dans l’annexe IX de la Convention de Bâle et ne sont pas des déchets au sens de l’art. 14, al. 3;
-- b. si ceux-ci proviennent d’un pays membre de l’OCDE ou de l’UE, s’il s’agit d’échantillons de déchets importés pour vérifier les possibilités techniques de leur élimination; il n’est permis d’importer que le nombre d’échantillons nécessaire et aucun ne doit peser plus de 25 kg.[^45]
+- b. si ceux-ci proviennent d’un pays membre de l’OCDE ou de l’UE, s’il s’agit d’échantillons de déchets importés pour vérifier les possibilités techniques de leur élimination; il n’est permis d’importer que le nombre d’échantillons nécessaire et aucun ne doit peser plus de 25 kg.[^53]
 
-###### Art. 23[^46] Conditions régissant l’accord
+###### Art. 23[^54] Conditions régissant l’accord
 
 <sup>1</sup>
 
@@ -386,7 +390,7 @@ L’OFEV donne son accord à l’importation:
 
 <sup>2</sup> L’OFEV consulte au préalable les cantons concernés.
 
-###### Art. 24[^47] Limitation de la validité de l’accord
+###### Art. 24[^55] Limitation de la validité de l’accord
 
 <sup>1</sup> L’OFEV limite la validité de son accord à un an au plus.
 
@@ -408,20 +412,20 @@ Si l’importation de déchets prévue n’est soumise à contrôle que selon le
 
 <sup>2</sup> Si des déchets importés ne peuvent pas être éliminés conformément à la notification ou que leur élimination est notablement retardée, l’entreprise d’élimination doit aussitôt en informer l’OFEV et l’autorité cantonale compétente.
 
-###### Art. 28[^48]
+###### Art. 28[^56]
 
 ## Section 4 Transit
 
 ###### Art. 29 Contrôle lors du transit
 
-<sup>1</sup> Le transit de déchets par la Suisse n’est admis que si ce transit a été notifié à l’OFEV et que celui-ci ne l’a pas interdit dans les 30 jours après que l’autorité compétente du pays d’importation a accusé réception du formulaire de notification.[^49]
+<sup>1</sup> Le transit de déchets par la Suisse n’est admis que s’il a été notifié à l’OFEV et que celui-ci ne l’a pas interdit dans les cinq jours après que l’autorité compétente du pays d’importation a accusé réception du formulaire de notification.[^57]
 
 <sup>1bis</sup>
 
 Aucune notification n’est nécessaire pour le transit:
 
 - a. de déchets destinés à être valorisés et qui figurent dans la liste verte de la Décision du Conseil de l’OCDE ou à l’annexe IX de la Convention de Bâle;
-- b. d’échantillons de déchets en transit pour vérifier les possibilités techniques de leur élimination; il n’est permis de faire transiter que le nombre d’échantillons nécessaire et aucun ne doit peser plus de 25 kg.[^50]
+- b. d’échantillons de déchets en transit pour vérifier les possibilités techniques de leur élimination; il n’est permis de faire transiter que le nombre d’échantillons nécessaire et aucun ne doit peser plus de 25 kg.[^58]
 
 <sup>2</sup> L’OFEV accuse réception du formulaire de notification, dans un délai de trois jours ouvrables, auprès de l’exportateur et des autorités étrangères compétentes.
 
@@ -432,21 +436,21 @@ Il interdit le transit des déchets lorsque des indices donnent à penser:
 - a. que l’élimination prévue peut présenter un danger pour l’environnement, ou
 - b. qu’il s’agit d’un trafic illicite au sens de l’art. 9, al. 1, de la Convention de Bâle.
 
-###### Art. 30[^51]
+###### Art. 30[^59]
 
-## Section 5 Formulaires de notification, documents de suivi et étiquetage[^52]
+## Section 5 Formulaires de notification, documents de suivi et étiquetage[^60]
 
 ###### Art. 31 Formulaires de notification et documents de suivi
 
 <sup>1</sup>
 
-L’exportation, l’importation et le transit de déchets requièrent, sous réserve des dispositions de l’al. 7, l’utilisation des formulaires de notification et des documents de suivi internationaux établis en vertu des actes législatifs suivants:[^53]
+L’exportation, l’importation et le transit de déchets requièrent, sous réserve des dispositions de l’al. 7, l’utilisation des formulaires de notification et des documents de suivi internationaux établis en vertu des actes législatifs suivants:[^61]
 
 - a. la Convention de Bâle;
-- b.[^54] l'appendice 8 de la Décision du Conseil de l’OCDE, ou
-- c.[^55] annexes IA et IB du règlement (CE) n<sup>o</sup> 1013/2006[^56].
+- b.[^62] l’appendice 8 de la Décision du Conseil de l’OCDE, ou
+- c.[^63] annexes IA et IB du règlement (CE) n<sup>o</sup> 1013/2006[^64].
 
-<sup>2</sup> L’OFEV met à disposition les formulaires de notification et les documents de suivi[^57] de la Convention de Bâle et de la Décision du Conseil de l’OCDE dans une banque de données électronique.[^58]
+<sup>2</sup> L’OFEV met à disposition les formulaires de notification et les documents de suivi[^65] de la Convention de Bâle et de la Décision du Conseil de l’OCDE dans une banque de données électronique.[^66]
 
 <sup>3</sup>
 
@@ -454,16 +458,16 @@ Quiconque exporte des déchets doit:
 
 - a. noter les indications requises dans un document de suivi, au minimum trois jours ouvrables avant le début du transport, en utilisant la banque de données de l’OFEV;
 - b. veiller, au passage de la frontière, à ce que les déchets soient déclarés comme tels à l’Administration des douanes et qu’un exemplaire imprimé et signé du document de suivi ainsi qu’une copie de l’autorisation d’exporter soient joints;
-- c. conserver, durant cinq ans au moins, le document de suivi renvoyé par l’entreprise d’élimination située à l’étranger, avec la confirmation de l’élimination.[^59]
+- c. conserver, durant cinq ans au moins, le document de suivi renvoyé par l’entreprise d’élimination située à l’étranger, avec la confirmation de l’élimination.[^67]
 
 <sup>4</sup>
 
 Quiconque importe des déchets doit:
 
 - a. veiller à ce que les déchets soient déclarés comme tels à l’Administration des douanes au passage de la frontière, et
-- b. veiller à ce que le document de suivi signé ainsi qu’une copie de l’accord de l’OFEV soient joints.[^60]
+- b. veiller à ce que le document de suivi signé ainsi qu’une copie de l’accord de l’OFEV soient joints.[^68]
 
-<sup>4bis</sup> Quiconque fait transiter des déchets doit les déclarer comme tels dans les documents douaniers de transit et veiller à ce que les déchets soient accompagnés du document de suivi signé.[^61]
+<sup>4bis</sup> Quiconque fait transiter des déchets doit les déclarer comme tels dans les documents douaniers de transit et veiller à ce que les déchets soient accompagnés du document de suivi signé.[^69]
 
 <sup>5</sup>
 
@@ -472,9 +476,9 @@ Quiconque reprend des déchets importés en vue de les éliminer doit:
 - a. confirmer la réception des déchets sur le document de suivi à l’intention de l’exportateur, des autorités compétentes du pays d’exportation et des pays de transit ainsi que de l’OFEV, dans les trois jours ouvrables qui suivent la livraison des déchets;
 - b. confirmer sur le document de suivi que les déchets ont été éliminés de manière respectueuse de l’environnement, à l’intention de l’exportateur, des autorités compétentes du pays d’exportation et des pays de transit ainsi que de l’OFEV, dans les 30 jours suivant l’achèvement de l’élimination, mais au plus tard un an après la livraison des déchets;
 - c. saisir les indications requises conformément aux let. a et b dans la banque de données de l’OFEV et les transmettre par voie électronique aux autorités compétentes du pays d’exportation et des pays de transit ainsi qu’à l’exportateur, pour peu que cela soit admis et possible;
-- d. conserver le document de suivi et la confirmation de l’élimination durant cinq ans au moins.[^62]
+- d. conserver le document de suivi et la confirmation de l’élimination durant cinq ans au moins.[^70]
 
-<sup>6</sup> Quiconque transporte des déchets destinés à être exportés ou importés doit être muni des documents de suivi nécessaires.[^63] Il doit noter dans le document de suivi les indications requises.
+<sup>6</sup> Quiconque transporte des déchets destinés à être exportés ou importés doit être muni des documents de suivi nécessaires.[^71] Il doit noter dans le document de suivi les indications requises.
 
 <sup>7</sup>
 
@@ -482,9 +486,9 @@ Aucun document de suivi n’est nécessaire pour:
 
 - a. exporter des déchets sans autorisation au sens de l’art. 15, al. 2;
 - b. importer des déchets sans accord au sens de l’art. 22, al. 2;
-- c. faire transiter des déchets sans notification au sens de l’art. 29, al. 1<sup>bis</sup>.[^64]
+- c. faire transiter des déchets sans notification au sens de l’art. 29, al. 1<sup>bis</sup>.[^72]
 
-<sup>8</sup> Quiconque exporte, importe ou fait transiter, conformément à al. 7, des échantillons de déchets ou des déchets pour autant que les déchets pèsent plus de 20 kg doit veiller à ce que les déchets soient accompagnés du formulaire figurant à l’annexe VII du règlement (CE) n<sup>o</sup> 1013/2006 dûment rempli.[^65]
+<sup>8</sup> Quiconque exporte, importe ou fait transiter, conformément à al. 7, des échantillons de déchets ou des déchets pour autant que les déchets pèsent plus de 20 kg doit veiller à ce que les déchets soient accompagnés du formulaire figurant à l’annexe VII du règlement (CE) n<sup>o</sup> 1013/2006 dûment rempli.[^73]
 
 ###### Art. 32 Étiquetage des déchets spéciaux
 
@@ -492,11 +496,12 @@ Aucun document de suivi n’est nécessaire pour:
 
 <sup>2</sup> Les déchets spéciaux destinés à être exportés doivent, pour leur transport en Suisse, être étiquetés au sens de l’art. 7.
 
-<sup>3</sup> La responsabilité de l’étiquetage incombe:
+<sup>3</sup>
 
-a. pour l’exportation: à l’exportateur;
+La responsabilité de l’étiquetage incombe:
 
-b. pour l’importation: à l’entreprise d’élimination située en Suisse.
+- a. pour l’exportation: à l’exportateur;
+- b. pour l’importation: à l’entreprise d’élimination située en Suisse.
 
 <sup>4</sup> Avant de transporter des déchets spéciaux en Suisse, le transporteur doit s’assurer que ces déchets sont dûment étiquetés.
 
@@ -551,6 +556,10 @@ Quiconque organise, à partir de la Suisse, des mouvements de déchets spéciaux
 
 # Chapitre 4 Exécution
 
+###### Art. 36a[^74] Autorité compétente et correspondant pour la Convention de Bâle
+
+L’OFEV est l’autorité compétente et le correspondant au sens de l’art. 5 de la Convention de Bâle.
+
 ###### Art. 37 Exécution par les cantons et par la Confédération
 
 Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie l’exécution à la Confédération.
@@ -561,34 +570,34 @@ Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie 
 
 <sup>2</sup> Dans ce cas, l’OFEV ne peut octroyer une autorisation ou donner son accord en vertu de la présente ordonnance que s’il a reçu l’autorisation ou l’accord de l’autre autorité fédérale.
 
-###### Art. 39[^66] Aides à l’exécution
+###### Art. 39[^75] Aides à l’exécution
 
 L’OFEV élabore les aides à l’exécution nécessaires pour l’application de la présente ordonnance. À cet effet, il travaille en étroite collaboration avec d’autres services de la Confédération concernés, avec les cantons et avec les organisations économiques intéressées.
 
 ###### Art. 40 Tâches spécifiques des cantons
 
-<sup>1</sup> Les cantons enregistrent dans la banque de données de l’OFEV, avec leur numéro d’identification, les entreprises qui remettent des déchets spéciaux et d’autres déchets soumis à contrôle nécessitant un document de suivi ainsi que les entreprises d’élimination qui requièrent une autorisation au sens de l’art. 8.[^67]
+<sup>1</sup> Les cantons enregistrent dans la banque de données de l’OFEV, avec leur numéro d’identification, les entreprises qui remettent des déchets spéciaux et d’autres déchets soumis à contrôle nécessitant un document de suivi ainsi que les entreprises d’élimination qui requièrent une autorisation au sens de l’art. 8.[^76]
 
 <sup>2</sup> Ils veillent à ce que les entreprises d’élimination qui entretiennent des sites d’exploitation sur leur territoire respectent l’obligation de déclarer.
 
-<sup>3</sup> Ils apportent leur concours à l’Administration des douanes pour le prélèvement et l’analyse d’échantillons de déchets.[^68]
+<sup>3</sup> Ils apportent leur concours à l’Administration des douanes pour le prélèvement et l’analyse d’échantillons de déchets.[^77]
 
-<sup>4</sup> Si une reprise des déchets est requise en vertu de la présente ordonnance, les cantons compétents au sens de l’al. 5 veillent à ce que les déchets soient éliminés dans le respect de l’environnement.[^69]
+<sup>4</sup> Si une reprise des déchets est requise en vertu de la présente ordonnance, les cantons compétents au sens de l’al. 5 veillent à ce que les déchets soient éliminés dans le respect de l’environnement.[^78]
 
 <sup>5</sup>
 
 Est compétent en matière d’élimination des déchets:
 
 - a. le canton d’où les déchets proviennent;
-- b. le canton où le détenteur de ces déchets a son siège, lorsque leur origine n’est pas connue ou qu’ils proviennent de plusieurs cantons, ou le canton frontalier concerné, lorsque le siège du détenteur des déchets est situé à l’étranger.[^70]
+- b. le canton où le détenteur de ces déchets a son siège, lorsque leur origine n’est pas connue ou qu’ils proviennent de plusieurs cantons, ou le canton frontalier concerné, lorsque le siège du détenteur des déchets est situé à l’étranger.[^79]
 
 ###### Art. 41 Banque de données électronique et accès aux données
 
-<sup>1</sup> L’OFEV exploite une banque de données pour gérer les informations relatives aux mouvements de déchets qui doivent être saisies de manière électronique en vertu de la présente ordonnance.[^71]
+<sup>1</sup> L’OFEV exploite une banque de données pour gérer les informations relatives aux mouvements de déchets qui doivent être saisies de manière électronique en vertu de la présente ordonnance.[^80]
 
-<sup>2</sup> …[^72]
+<sup>2</sup> …[^81]
 
-<sup>3</sup> Les cantons et l’Administration des douanes ont accès aux données qui les concernent.[^73]
+<sup>3</sup> Les cantons et l’Administration des douanes ont accès aux données qui les concernent.[^82]
 
 ###### Art. 42 Statistiques et liste des entreprises remettantes et des entreprises d’élimination
 
@@ -609,20 +618,20 @@ Il publie sur Internet une liste où figurent:
 - a. les entreprises remettantes de Suisse qui remettent des déchets spéciaux;
 - b. les entreprises d’élimination de Suisse qui éliminent des déchets spéciaux ou d’autres déchets soumis à contrôle, avec indication du type des déchets éliminés et des procédés d’élimination appliqués.
 
-###### Art. 43 Tâches de l’Administration des douanes[^74]
+###### Art. 43 Tâches de l’Administration des douanes[^83]
 
-<sup>1</sup> L’Administration des douanes contrôle par sondages les documents de suivi ainsi que le formulaire au sens de l’art. 31, al. 8, à chaque exportation, importation et transit de déchets.[^75]
+<sup>1</sup> L’Administration des douanes contrôle par sondages les documents de suivi ainsi que le formulaire au sens de l’art. 31, al. 8, à chaque exportation, importation et transit de déchets.[^84]
 
 <sup>2</sup>
 
-Elle s’oppose:[^76]
+Elle s’oppose:[^85]
 
 - a. à l’exportation, à l’importation ou au transit de déchets qui ne sont pas accompagnés des documents de suivi nécessaires ou dont les documents ne donnent pas certaines indications importantes;
 - b. à l’exportation ou à l’importation de déchets qui ne sont pas accompagnés de l’autorisation ou de l’accord de l’OFEV requis au sens de la présente ordonnance.
 
-<sup>3</sup> Si elle s’oppose à l’exportation, à l’importation ou au transit de déchets, elle en informe l’OFEV. Ce dernier prend alors une décision concernant la reprise ou le refoulement des déchets.[^77]
+<sup>3</sup> Si elle s’oppose à l’exportation, à l’importation ou au transit de déchets, elle en informe l’OFEV. Ce dernier prend alors une décision concernant la reprise ou le refoulement des déchets.[^86]
 
-<sup>4</sup> *…*[^78]
+<sup>4</sup> *…*[^87]
 
 # Chapitre 5 Dispositions finales
 
@@ -636,8 +645,8 @@ L’abrogation et la modification du droit en vigueur sont réglées à l’anne
 
 Les autorisations suivantes délivrées avant l’entrée en vigueur de la présente ordonnance restent valables dans les délais indiqués:
 
-- a. les autorisations délivrées en vertu de l’art. 16 de l’ordonnance du 12 novembre 1986 sur les mouvements de déchets spéciaux[^79];
-- b. les autorisations délivrées en vertu de l’art. 7 de l’ordonnance du 14 janvier 1998 sur la restitution, la reprise et l’élimination des appareils électriques et électroniques[^80].
+- a. les autorisations délivrées en vertu de l’art. 16 de l’ordonnance du 12 novembre 1986 sur les mouvements de déchets spéciaux[^88];
+- b. les autorisations délivrées en vertu de l’art. 7 de l’ordonnance du 14 janvier 1998 sur la restitution, la reprise et l’élimination des appareils électriques et électroniques[^89].
 
 <sup>2</sup> Les autorisations d’exporter délivrées par l’OFEV avant l’entrée en vigueur de la présente ordonnance restent valables dans les délais indiqués, mais au plus tard jusqu’au 31 décembre 2006.
 
@@ -684,7 +693,7 @@ Annexe 1
 - 1.4 L’entreprise d’élimination doit renvoyer un document de suivi à l’entreprise remettante dans les 25 jours ouvrables suivant la livraison des déchets et conserver l’autre document durant cinq ans au moins.
 - 1.5 L’entreprise remettante doit conserver durant cinq ans au moins le document de suivi rempli avant le début du transport et celui qui a été renvoyé par l’entreprise d’élimination.
 - 1.6 Lorsque la protection des personnes, de l’environnement ou des choses demande une procédure urgente, les documents de suivi peuvent être établis ultérieurement.
-- 1.7 L’OFEV définit la forme des documents de suivi[^81].
+- 1.7 L’OFEV définit la forme des documents de suivi[^90].
 
 ## 2 Exceptions
 
@@ -751,13 +760,13 @@ Annexe 3
 
 I
 
-L’ordonnance du 12 novembre 1986 sur les mouvements de déchets spéciaux (ODS)[^82] est abrogée.
+L’ordonnance du 12 novembre 1986 sur les mouvements de déchets spéciaux (ODS)[^91] est abrogée.
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^83]
+…[^92]
 
 [^1]: RO 2005 4423
 [^2]: RS 814.01
@@ -777,68 +786,77 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^16]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
 [^18]: RS 814.81
-[^19]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 454).
 [^20]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
-[^23]: Introduit par le ch. I de l’O du 18 déc. 2013 (RO 2014 193). Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^26]: Traduction adaptée en application de l’art. 12 al. 1 de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
+[^24]: Introduit par le ch. I de l’O du 18 déc. 2013 (RO 2014 193). Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^27]: Traduction adaptée en application de l’art. 12 al. 1 de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
 [^30]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^35]: Introduit par le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 454).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
-[^38]: Nouvelle teneur selon l’annexe 6 ch. 8 de l’O du 4 déc. 2015 sur les déchets, en vigueur depuis le 1er janv. 2016 (RO 2015 5699).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
-[^40]: Introduite par le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
-[^41]: Nouvelle abréviation selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette modification dans tout le texte.
-[^42]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
-[^44]: Nouvelle teneur selon le ch. II 2 de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5963).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
-[^48]: Abrogé par le ch. I de l’O du 23 mars 2016, avec effet au 1er juil. 2017 (RO 2016 1117).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
-[^50]: Introduit par le ch. I de l’O du 11 nov. 2009 (RO 2009 6259). Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^51]: Abrogé par le ch. I de l’O du 23 mars 2016, avec effet au 1er juil. 2016 (RO 2016 1117).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
+[^40]: Nouvelle teneur selon l’annexe 6 ch. 8 de l’O du 4 déc. 2015 sur les déchets, en vigueur depuis le 1er janv. 2016 (RO 2015 5699).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 454).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 454).
+[^43]: Introduit par le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 454).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 454).
+[^46]: Introduit par le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 454).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 454).
+[^48]: Introduite par le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
+[^49]: Nouvelle abréviation selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette modification dans tout le texte.
+[^50]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
+[^52]: Nouvelle teneur selon le ch. II 2 de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5963).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
 [^54]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014 (RO 2014 193).
-[^56]: Règlement (CE) no 1013/2006 du Parlement européen et du Conseil du 14 juin 2006 concernant les transferts de déchets, JO L 190 du 12.7.2006, p. 1; modifié en dernier lieu par le règlement (UE) no 255/2013 , JO L 79 du 21.03.2013, p. 19.
-[^57]: Traduction adaptée en application de l’art. 12 al. 1 de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 1117).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 1117).
-[^61]: Introduit par le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 1117).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 1117).
-[^63]: Nouvelle teneur selon l’annexe 3 ch. 4 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
+[^56]: Abrogé par le ch. I de l’O du 23 mars 2016, avec effet au 1er juil. 2017 (RO 2016 1117).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 454).
+[^58]: Introduit par le ch. I de l’O du 11 nov. 2009 (RO 2009 6259). Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^59]: Abrogé par le ch. I de l’O du 23 mars 2016, avec effet au 1er juil. 2016 (RO 2016 1117).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 454).
+[^64]: Règlement (CE) no 1013/2006 du Parlement européen et du Conseil du 14 juin 2006 concernant les transferts de déchets, JO L 190 du 12.7.2006, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2020/2174, JO L 433 du 22.12.2020, p. 19.
+[^65]: Traduction adaptée en application de l’art. 12 al. 1 de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^66]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
-[^70]: Introduit par le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^72]: Abrogé par le ch. I de l’O du 23 mars 2016, avec effet au 1er juil. 2016 (RO 2016 1117).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 1117).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 1117).
+[^69]: Introduit par le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 1117).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2017 (RO 2016 1117).
+[^71]: Nouvelle teneur selon l’annexe 3 ch. 4 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
 [^73]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^74]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^75]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^74]: Introduit par le ch. I de l’O du 25 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 454).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
 [^76]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
 [^77]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
-[^78]: Abrogé par le ch. I de l’O du 11 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6259).
-[^79]: [RO 1987 55, 2005 2695 ch. II 12]
-[^80]: RS 814.620
-[^81]: Les formulaires imprimés peuvent être retirés auprès de l’Office fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne.
-[^82]: [RO 1987 55, 1991 169 art. 47 ch. 1 1981 ch. II 1, 1992 1749 ch. II 5, 1995 5505 ch. II 1, 1996 903, 2005 2695 ch. II 12]
-[^83]: Les mod. peuvent être consultées au RO 2005 4199.
+[^78]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
+[^79]: Introduit par le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6259).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^81]: Abrogé par le ch. I de l’O du 23 mars 2016, avec effet au 1er juil. 2016 (RO 2016 1117).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^84]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^86]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1117).
+[^87]: Abrogé par le ch. I de l’O du 11 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6259).
+[^88]: [RO 1987 55, 2005 2695 ch. II 12]
+[^89]: RS 814.620
+[^90]: Les formulaires imprimés peuvent être retirés auprès de l’Office fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne.
+[^91]: [RO 1987 55, 1991 169 art. 47 ch. 1 1981 ch. II 1, 1992 1749 ch. II 5, 1995 5505 ch. II 1, 1996 903, 2005 2695 ch. II 12]
+[^92]: Les mod. peuvent être consultées au RO 2005 4199.
