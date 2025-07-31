@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.101"
 title: "Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen"
 lang: "fr"
-version: "2021-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.101/versions/2949/show_as_json"
+version: "2025-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.101/versions/3506/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18941"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant les congés et les mesures disciplinaires applicables dans les limites de la scolarité obligatoire
 
-du 14.07.2004 (état 01.08.2021)
+du 14.07.2004 (état 01.08.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -87,10 +87,12 @@ arrête:
 - b) de fumer;
 - c) de notamment détenir, vendre, distribuer ou consommer des stupéfiants au sens des dispositions spécifiques;
 - d) de détenir ou de distribuer des publications dont le contenu est prohibé par les dispositions spécifiques en la matière;
-- e) de détenir des objets et des produits dangereux;
-- f) d'utiliser un téléphone portable en classe.
+- e) \* de détenir des armes ou des répliques d’armes, des objets et des produits dangereux;
+- f) \* d'utiliser un téléphone portable ou tout autre appareil électronique à des fins privées durant le temps d'enseignement, sous réserve de l’alinéa 3 du présent article. Cette interdiction s’applique dans l’ensemble du périmètre de l’établissement scolaire (notamment les classes, cours d’école, locaux sanitaires, salles de sport). Elle s'applique également durant les pauses, durant les périodes précédant le début des cours et celles suivant la fin des cours, ainsi que lors de sorties ou d'événements scolaires.
 
 <sup>2</sup> La violation de ces interdictions est toujours motif de sanction.
+
+<sup>3</sup> Concernant les téléphones portables et les appareils électroniques privés, les enseignants peuvent autoriser leur utilisation pour certaines séquences pédagogiques dans le cadre de la mise en œuvre du plan d’études. Pour des raisons personnelles importantes, l’accord de la direction est requis. \*
 
 # 3 Dispenses, congés et absences
 
@@ -285,6 +287,9 @@ RCV BO/Abl. 36/2004
 | 20.01.2021 | 01.08.2021 | Art. 9 al. 1<sup>bis</sup> | introduit | RO/AGS 2021-006 |
 | 20.01.2021 | 01.08.2021 | Art. 9 al. 1<sup>ter</sup> | introduit | RO/AGS 2021-006 |
 | 01.09.2021 | 01.08.2021 | Art. 7 al. 2 | modifié | RO/AGS 2021-113 |
+| 20.08.2025 | 01.08.2025 | Art. 8 al. 1, e) | modifié | RO/AGS 2025-078 |
+| 20.08.2025 | 01.08.2025 | Art. 8 al. 1, f) | modifié | RO/AGS 2025-078 |
+| 20.08.2025 | 01.08.2025 | Art. 8 al. 3 | introduit | RO/AGS 2025-078 |
 
 # Tableau des modifications par disposition
 
@@ -294,6 +299,9 @@ RCV BO/Abl. 36/2004
 | Art. 1 al. 2 | 17.12.2015 | 01.08.2015 | modifié | BO/Abl. 52/2015 |
 | Art. 2 al. 2 | 17.12.2015 | 01.08.2015 | modifié | BO/Abl. 52/2015 |
 | Art. 7 al. 2 | 01.09.2021 | 01.08.2021 | modifié | RO/AGS 2021-113 |
+| Art. 8 al. 1, e) | 20.08.2025 | 01.08.2025 | modifié | RO/AGS 2025-078 |
+| Art. 8 al. 1, f) | 20.08.2025 | 01.08.2025 | modifié | RO/AGS 2025-078 |
+| Art. 8 al. 3 | 20.08.2025 | 01.08.2025 | introduit | RO/AGS 2025-078 |
 | Art. 9 al. 1 | 20.01.2021 | 01.08.2021 | modifié | RO/AGS 2021-006 |
 | Art. 9 al. 1<sup>bis</sup> | 20.01.2021 | 01.08.2021 | introduit | RO/AGS 2021-006 |
 | Art. 9 al. 1<sup>ter</sup> | 20.01.2021 | 01.08.2021 | introduit | RO/AGS 2021-006 |

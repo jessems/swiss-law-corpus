@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.101"
 title: "Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen"
 lang: "de"
-version: "2021-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.101/versions/2949/show_as_json"
+version: "2025-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.101/versions/3506/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18941"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen
 
-vom 14.07.2004 (Stand 01.08.2021)
+vom 14.07.2004 (Stand 01.08.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -87,10 +87,12 @@ beschliesst:
 - b) zu rauchen;
 - c) Betäubungsmittel im Sinne der einschlägigen Gesetzesbestimmungen zu besitzen, zu verkaufen, zu verteilen oder zu konsumieren;
 - d) Publikationen, deren Inhalt von den einschlägigen Gesetzesbestimmungen verboten ist, zu besitzen oder zu verteilen;
-- e) Gefährliche Gegenstände und gefährliche Produkte zu besitzen;
-- f) Mobiltelefone im Klassenzimmer zu benützen.
+- e) \* Waffen oder Nachbildungen von Waffen, gefährliche Gegenstände und gefährliche Produkte zu besitzen;
+- f) \* während der Unterrichtszeit Mobiltelefone oder andere elektronische Geräte für private Zwecke zu benutzen, vorbehaltlich Absatz 3 dieses Artikels. Dieses Verbot gilt auf dem gesamten Schulgelände (u.a. Klassenzimmer, Schulhof, Sanitäranlagen und Turnhallen). Es gilt auch während der Pausen, in der Zeit vor Unterrichtsbeginn und nach Unterrichtsende sowie bei Schulausflügen oder -veranstaltungen.
 
 <sup>2</sup> Die Nichteinhaltung dieser Verbote ist immer strafbar.
+
+<sup>3</sup> Was Mobiltelefone und private elektronische Geräte betrifft, so können die Lehrpersonen deren Nutzung für bestimmte Unterrichtseinheiten im Rahmen der Umsetzung des Lehrplans gestatten. Bei wichtigen persönlichen Gründen ist die Zustimmung der Schuldirektion erforderlich. \*
 
 # 3 Dispensen, Urlaube und Absenzen
 
@@ -285,6 +287,9 @@ CSW BO/Abl. 36/2004
 | 20.01.2021 | 01.08.2021 | Art. 9 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2021-006 |
 | 20.01.2021 | 01.08.2021 | Art. 9 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2021-006 |
 | 01.09.2021 | 01.08.2021 | Art. 7 Abs. 2 | geändert | RO/AGS 2021-113 |
+| 20.08.2025 | 01.08.2025 | Art. 8 Abs. 1, e) | geändert | RO/AGS 2025-078 |
+| 20.08.2025 | 01.08.2025 | Art. 8 Abs. 1, f) | geändert | RO/AGS 2025-078 |
+| 20.08.2025 | 01.08.2025 | Art. 8 Abs. 3 | eingefügt | RO/AGS 2025-078 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -294,6 +299,9 @@ CSW BO/Abl. 36/2004
 | Art. 1 Abs. 2 | 17.12.2015 | 01.08.2015 | geändert | BO/Abl. 52/2015 |
 | Art. 2 Abs. 2 | 17.12.2015 | 01.08.2015 | geändert | BO/Abl. 52/2015 |
 | Art. 7 Abs. 2 | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
+| Art. 8 Abs. 1, e) | 20.08.2025 | 01.08.2025 | geändert | RO/AGS 2025-078 |
+| Art. 8 Abs. 1, f) | 20.08.2025 | 01.08.2025 | geändert | RO/AGS 2025-078 |
+| Art. 8 Abs. 3 | 20.08.2025 | 01.08.2025 | eingefügt | RO/AGS 2025-078 |
 | Art. 9 Abs. 1 | 20.01.2021 | 01.08.2021 | geändert | RO/AGS 2021-006 |
 | Art. 9 Abs. 1<sup>bis</sup> | 20.01.2021 | 01.08.2021 | eingefügt | RO/AGS 2021-006 |
 | Art. 9 Abs. 1<sup>ter</sup> | 20.01.2021 | 01.08.2021 | eingefügt | RO/AGS 2021-006 |
