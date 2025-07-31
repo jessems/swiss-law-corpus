@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2024-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/8030/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/8258/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jagdverordnung
 
 (JaV)
 
-vom 06.06.2016 (Fassung in Kraft getreten am 01.07.2024)
+vom 06.06.2016 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -187,7 +187,7 @@ beschliesst:
 
 ###### Art. 15 Grundsatz
 
-<sup>1</sup> Wer ein allgemeines Jagdpatent erlangen will, muss innerhalb der 12 Monate vor der Ausstellung des Patents die obligatorische Schiessprüfung absolviert haben.
+<sup>1</sup> Wer ein allgemeines Jagdpatent erlangen will, muss im Jahr der Ausstellung des Patents die obligatorische Schiessprüfung absolviert haben.
 
 <sup>2</sup> Absatz 1 gilt nicht für den Bezug eines allgemeinen Jagdpatents ohne Berechtigung zum Tragen einer Waffe.
 
@@ -304,7 +304,7 @@ beschliesst:
 - e) in den Gebäuden, Gärten, Parks und Baumschulen ausserhalb des Waldes, ausser mit Zustimmung der Eigentümerin oder des Eigentümers oder der Bewirtschafterin oder des Bewirtschafters;
 - f) in den Rebbergen und Obstgärten vor Abschluss der Ernte;
 - g) auf den Rückhaltebecken der Autobahn;
-- h) auf den Teichen der Golfplätze, ausser mit der Zustimmung der Eigentümerin oder des Eigentümers oder der Betreiberin oder des Betreibers.
+- h) auf den Teichen der Golfplätze, ausser mit der Zustimmung der Eigentümerin oder des Eigentümers oder der Betreiberin oder des Betreibers;
 - i) in einem Umkreis von weniger als 200 m ab den Enden von Wildtierüberführungen.
 
 <sup>2</sup> Wo Personen oder Haustiere gefährdet werden können oder Schäden an Gütern Dritter möglich sind, ist jegliches Schiessen verboten, insbesondere:
@@ -380,7 +380,8 @@ beschliesst:
 - c) die Verfolgung der Spur eines jagdbaren Tiers ausserhalb der Jagdzeiten;
 - d) die Verwendung von künstlichen Mitteln zur Vertreibung oder Anlockung von Tieren, mit Ausnahme von künstlichen Lockvögeln (aus Kunststoff oder anderen Stoffen), die entweder Enten, für die Jagd auf Wasservögel, oder aber Krähen oder Hütten-Nachtgreifvögel für die Jagd auf die Rabenkrähen darstellen;
 - e) die Verwendung von Knallkörpern oder die Abgabe von Schüssen zur Vertreibung der Tiere;
-- f) das Ausgraben von Tieren, mit Ausnahme für die Nachsuche der Hunde; das Ausgraben darf aber nur mit Zustimmung der Grundeigentümerin oder des Grundeigentümers oder der Bewirtschafterin oder des Bewirtschafters erfolgen.
+- f) das Ausgraben von Tieren, mit Ausnahme für die Nachsuche der Hunde; das Ausgraben darf aber nur mit Zustimmung der Grundeigentümerin oder des Grundeigentümers oder der Bewirtschafterin oder des Bewirtschafters erfolgen;
+- g) die Verwendung von Kugelpatronen bei der Vogeljagd.
 
 <sup>2</sup> Die Verwendung von künstlichen Lichtquellen, Nachtsichtgeräten, Tonwiedergabegeräten oder anderen elektronischen Hilfsmitteln ist verboten.
 
@@ -523,6 +524,8 @@ beschliesst:
 
 <sup>7</sup> Die Baujagd mit mehr als einem Hund pro Bau ist verboten.
 
+<sup>8</sup> Wenn eine mehr als 15 cm dicke Schneedecke den Boden bedeckt, ist es verboten, Hunde frei laufen zu lassen; sie müssen unbedingt an der Leine gehalten werden[^1].
+
 ###### Art. 44 Jagdhunde – Von einem Hund verletzte oder getötete Tiere
 
 <sup>1</sup> Eine Jägerin oder ein Jäger, deren oder dessen Hund ein Tier irgendeiner Art während der Zeit, in der es gejagt werden darf, verletzt oder tötet, muss die Artikel 70–79 anwenden. Handelt es sich um ein Tier, dessen Abschuss zahlenmässig beschränkt ist, und hat die Jägerin oder der Jäger ihr oder sein Kontingent ausgeschöpft, so wird Schadenersatz geschuldet. Findet das Ereignis ausserhalb der Zeit statt, in der das Tier gejagt werden darf, oder handelt es sich um eine geschützte Art, so wird ebenfalls Schadenersatz geschuldet.
@@ -551,7 +554,7 @@ beschliesst:
 
 <sup>1</sup> Die Schweisshundeführerinnen oder -führer dürfen die für Jägerinnen und Jäger gesperrten Strassen und Wege befahren:
 
-- a) um am Tag vor der Eröffnung der Jagd zur Hütte zu fahren, in der sie vorübergehend wohnen;
+- a) in den Gebirgsgegenden, um am Tag vor der Eröffnung der Jagd zur Hütte zu fahren, in der sie vorübergehend wohnen;
 - b) wenn sie mit ihrem Hund im Einsatz sind;
 - c) wenn sie die Hütte endgültig verlassen und zu ihrem Wohnort zurückkehren.
 
@@ -715,7 +718,7 @@ beschliesst:
 
 <sup>1</sup> Das Patent C berechtigt die Inhaberin oder den Inhaber, in den für die Jagd offenen Gebieten (Gebirge und Flachland) den Hirsch (mit Ausnahme der führenden Hirschkuh) zu erlegen.
 
-<sup>2</sup> Der Hirsch darf während des Zeitraums gemäss der jährlichen Verordnung über die Planung der Jagd (Art. 56) gejagt werden, der zwischen dem 1. Oktober und 30. November liegen muss.
+<sup>2</sup> Der Hirsch darf während des Zeitraums gemäss der jährlichen Verordnung über die Planung der Jagd (Art. 56) gejagt werden, der zwischen dem Montag nach dem eidgenössischen Buss- und Bettag und dem 15. Dezember liegen muss.
 
 <sup>3</sup> Jägerinnen und Jäger, die einen Hirsch erlegen, müssen folgende Zusatztaxen, die vom Amt einkassiert werden, entrichten:
 
@@ -808,7 +811,8 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 - a) Waldschnepfen, vom 1. November bis 14. Dezember; es ist verboten, mehr als zwei Schnepfen pro Tag zu erlegen (maximal zehn während der gesamten Jagdsaison);
   -  …
   -  …
-- b) Stockenten, Krickenten und Kormorane, vom Montag des eidgenössischen Buss- und Bettages bis zum 31. Januar.
+- b) Stockenten und Krickenten, vom Montag des eidgenössischen Buss- und Bettages bis zum 31. Januar;
+- c) Kormorane, vom 1. September bis Ende Februar.
 
 <sup>2</sup> Wasserwild darf erlegt werden:
 
@@ -841,17 +845,19 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 
 <sup>1</sup> Jedes beschossene Tier muss nachgesucht werden.
 
-<sup>2</sup> Jägerinnen und Jäger, die ein verletztes Tier suchen, das in ein Gebiet geflüchtet ist, wo nicht gejagt werden darf, müssen ihm nachfolgen, nachdem sie Zustimmung der Wildhüterin-Fischereiaufseherin oder des Wildhüters-Fischereiaufsehers eingeholt haben.
+<sup>2</sup> …
 
 <sup>3</sup> Liegt das beschossene Tier nicht im Feuer, so muss die Jägerin oder der Jäger:
 
 - a) sofort nach dem Schuss ihren oder seinen Standort, den Standort des Tiers und dessen Fluchtrichtung deutlich kennzeichnen;
 - b) eine Schweisshundeführerin oder einen Schweisshundeführer beiziehen;
-- c) wenn die Nachsuche ergebnislos bleibt, gleichentags, sobald sie oder er den Standort verlässt, die Wildhüterin-Fischereiaufseherin oder den Wildhüter-Fischereiaufseher der Region, während der Jagdzeiten, aber spätestens innerhalb von vier Stunden nach dem Schuss, informieren.
+- c) für eine Suche an einem Ort, wo nicht gejagt werden darf, zuvor die Zustimmung der Wildhüterin-Fischereiaufseherin oder des Wildhüters-Fischereiaufsehers einholen.
 
 <sup>3<sup>bis</sup></sup> …
 
 <sup>4</sup> …
+
+<sup>5</sup> Wenn die Nachsuche ergebnislos bleibt, muss die Jägerin oder der Jäger während der Jagdzeiten, spätestens jedoch innerhalb von vier Stunden nach der Schussabgabe, die Wildhüterin-Fischereiaufseherin oder den Wildhüter-Fischereiaufseher der Region informieren, sobald sie oder er den Standort verlässt.
 
 ###### Art. 71 Erlegte Tiere, Eingeweide, Verstümmelung
 
@@ -877,7 +883,7 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 
 ###### Art. 74 Kontroll- und Statistikheft
 
-<sup>1</sup> Die Jägerin oder der Jäger muss noch im Jagdgebiet und bevor sie oder er ein Tier irgendeiner Art verschiebt, die Tierart sowie den Abschusstag und den Wildsektor, in dem das Tier erlegt wurde, in ihrem oder seinem Kontroll- und Statistikheft unauslöschlich eintragen.
+<sup>1</sup> Die Jägerin oder der Jäger muss noch im Jagdgebiet und bevor sie oder er ein Tier irgendeiner Art verschiebt, den Code der Kategorie, den Abschusstag sowie den Ortsnamen und den Wildsektor, in dem das Tier erlegt wurde, in ihrem oder seinem Kontroll- und Statistikheft unauslöschlich eintragen.
 
 ###### Art. 75 Abschuss für eine andere Jägerin oder einen anderen Jäger
 
@@ -892,15 +898,15 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 
 ###### Art. 76 Vorweisung, Änderung, Verlust und Rückgabe der Unterlagen
 
-<sup>1</sup> Die zur Ausübung der Jagd berechtigten Personen müssen auf Verlangen einer Wildhüterin-Fischereiaufseherin oder eines Wildhüters-Fischereiaufsehers jederzeit die erlegten Tiere, das Jagdpatent, die Kontrollmarken, das Kontroll- und Statistikheft und gegebenenfalls das ausgefüllte Kontrollformular für das erlegte Tier vorweisen.
+<sup>1</sup> Die zur Ausübung der Jagd berechtigten Personen müssen auf Verlangen einer Beamtin oder eines Beamten der Wildhut jederzeit die erlegten Tiere, das Jagdpatent, die Kontrollmarken, das Kontroll- und Statistikheft und gegebenenfalls das ausgefüllte Kontrollformular für das erlegte Tier vorweisen.
 
 <sup>2</sup> Es ist verboten, die Kontrollmarken oder das Kontroll- und Statistikheft in irgendeiner Weise zu ändern oder Kopien davon zu verwenden.
 
 <sup>3</sup> Im Falle eines Verlusts werden die Kontrollmarken und die Hefte gegen Bezahlung einer Verwaltungsgebühr von 10 Franken für jede Marke und 50 Franken für jedes Heft vom Amt ersetzt.
 
-<sup>4</sup> Das Kontroll- und Statistikheft muss spätestens am folgenden 1. März dem Oberamt zurückgegeben werden, von dem es ausgestellt wurde. Wird das Kontroll- und Statistikheft nicht fristgerecht zurückgegeben oder enthält es offensichtlich unvollständige oder falsche Angaben, so wird das bei der Ausstellung entrichtete Depotgeld der Inhaberin oder dem Inhaber nicht zurückerstattet, sondern dem Fonds für das Wild überwiesen.
+<sup>4</sup> Das Kontroll- und Statistikheft muss spätestens am folgenden 15. März dem Oberamt zurückgegeben werden, von dem es ausgestellt wurde. Wird das Kontroll- und Statistikheft nicht fristgerecht zurückgegeben oder enthält es offensichtlich unvollständige oder falsche Angaben, so wird das bei der Ausstellung entrichtete Depotgeld der Inhaberin oder dem Inhaber nicht zurückerstattet, sondern dem Fonds für das Wild überwiesen.
 
-<sup>5</sup> Nicht gebrauchte Kontrollmarken müssen spätestens am folgenden 1. März dem Oberamt zurückgegeben werden, das sie ausgehändigt hat.
+<sup>5</sup> Nicht gebrauchte Kontrollmarken müssen spätestens am folgenden 15. März dem Oberamt zurückgegeben werden, das sie ausgehändigt hat.
 
 ###### Art. 77 Kontrolle der erlegten Tiere
 
@@ -998,7 +1004,7 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 
 ###### Art. 85 Übertretungen
 
-<sup>1</sup> Als Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG gelten Widerhandlungen gegen die Bestimmungen folgender Artikel dieser Verordnung: Artikel 22–25, 27–29, 31 Abs. 2 und 2a, 32–34, 36, 37, 41, 42 Abs. 1–4, 43 Abs. 4, 45–47, 64 Abs. 4, 65 Abs. 3 und 4, 66, 70 Abs. 1 und 2, 75, 76 Abs. 1–4, 77 Abs. 2, 78 und 79.
+<sup>1</sup> Als Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG gelten Widerhandlungen gegen die Bestimmungen folgender Artikel dieser Verordnung: Artikel 22–25, 27–29, 31 Abs. 2 und 2a, 32–34, 36, 37, 41, 42 Abs. 1–4, 43 Abs. 4, 45–47, 64 Abs. 4, 65 Abs. 3 und 4, 66, 75, 76 Abs. 1–4, 77 Abs. 2, 78 und 79.
 
 <sup>2</sup> Widerhandlungen gegen diese Verordnung, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
 
@@ -1018,7 +1024,7 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 
 ###### Art. 88a Übergangsbestimmung zur Änderung vom 28. Juni 2022.
 
-<sup>1</sup> Die Verwendung von bleihaltiger Munition im Sinne der Artikel 34 Abs. 3 und 35 Abs. 3 ist für die Jagd bis zur Saison 2026-2027 erlaubt, mit Ausnahme der Jagd auf Wasservögel.
+<sup>1</sup> Die Verwendung von bleihaltiger Munition im Sinne der Artikel 34 Abs. 3 und 35 Abs. 3 ist für die Jagd bis 1. Januar 2030 erlaubt, mit Ausnahme der Jagd auf Wasservögel.
 
 ###### Art. 89 Aufhebung bisherigen Rechts
 
@@ -1045,6 +1051,16 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 ###### Art. 92 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt am 1. Juli 2016 in Kraft.
+
+**Genehmigung durch den Bund**
+
+—
+
+Der Artikel 43 Abs. 8 dieser Verordnung wurde am
+
+19. September 2025 vom das Eidgenössische Departement für Umwelt, Verkehr,
+
+Energie und Kommunikation (UVEK) genehmigt (ASF INFO 2025-38).
 
 2016_085
 
@@ -1245,6 +1261,21 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | 18.06.2024 | Art. 80 Abs. 1, b) | geändert | 01.07.2024 | 2024_047 |
 | 18.06.2024 | Art. 80 Abs. 1, c), 2. | geändert | 01.07.2024 | 2024_047 |
 | 18.06.2024 | Art. 85 Abs. 1 | geändert | 01.07.2024 | 2024_047 |
+| 04.07.2025 | Art. 15 Abs. 1 | geändert | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 31 Abs. 1, g) | eingefügt | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 43 Abs. 8 | eingefügt | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 48 Abs. 1, a) | geändert | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 62 Abs. 2 | geändert | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 67 Abs. 1, c) | eingefügt | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 70 Abs. 2 | aufgehoben | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 70 Abs. 3, c) | geändert | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 70 Abs. 5 | eingefügt | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 74 Abs. 1 | geändert | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 76 Abs. 1 | geändert | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 76 Abs. 4 | geändert | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 76 Abs. 5 | geändert | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 85 Abs. 1 | geändert | 01.08.2025 | 2025_058 |
+| 04.07.2025 | Art. 88a Abs. 1 | geändert | 01.08.2025 | 2025_058 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1268,6 +1299,7 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Abschnitt 3.6 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 15 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 15 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 15 Abs. 1 | geändert | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 15 Abs. 3 | eingefügt | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 16 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 16 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
@@ -1309,6 +1341,7 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 24 Abs. 2, b) | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 29 Abs. 1 | geändert | 17.08.2020 | 01.09.2020 | 2020_092 |
 | Art. 29 Abs. 3 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 31 Abs. 1, g) | eingefügt | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 31 Abs. 2a | eingefügt | 18.06.2024 | 01.07.2024 | 2024_047 |
 | Art. 32 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 32 Abs. 2 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
@@ -1335,10 +1368,12 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 43 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 43 Abs. 2 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 43 Abs. 3 | aufgehoben | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 43 Abs. 8 | eingefügt | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 47 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 47 Abs. 1 | geändert | 18.06.2024 | 01.07.2024 | 2024_047 |
 | Art. 48 Abs. 1, a) | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 48 Abs. 1, a) | geändert | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. 48 Abs. 1, a) | geändert | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 48 Abs. 1, c) | geändert | 18.06.2024 | 01.07.2024 | 2024_047 |
 | Art. 49 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 49 Abs. 3 | eingefügt | 26.05.2021 | 01.07.2021 | 2021_059 |
@@ -1361,6 +1396,7 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 61 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 61 Abs. 2 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 62 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 62 Abs. 2 | geändert | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 62 Abs. 3, a) | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 62 Abs. 3, e) | geändert | 18.06.2024 | 01.07.2024 | 2024_047 |
 | Art. 62 Abs. 3, f) | geändert | 18.06.2024 | 01.07.2024 | 2024_047 |
@@ -1387,6 +1423,7 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 67 Abs. 1, a), 2. | eingefügt | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 67 Abs. 1, a), 2. | aufgehoben | 18.06.2024 | 01.07.2024 | 2024_047 |
 | Art. 67 Abs. 1, b) | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 67 Abs. 1, c) | eingefügt | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 67 Abs. 2 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 67 Abs. 2, a) | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 67 Abs. 2, b) | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
@@ -1400,18 +1437,25 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 69 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 69 Abs. 2 | eingefügt | 17.08.2020 | 01.09.2020 | 2020_092 |
 | Art. 70 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
+| Art. 70 Abs. 2 | aufgehoben | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 70 Abs. 3 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 70 Abs. 3 | geändert | 18.06.2024 | 01.07.2024 | 2024_047 |
 | Art. 70 Abs. 3, a) | eingefügt | 18.06.2024 | 01.07.2024 | 2024_047 |
 | Art. 70 Abs. 3, b) | eingefügt | 18.06.2024 | 01.07.2024 | 2024_047 |
 | Art. 70 Abs. 3, c) | eingefügt | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. 70 Abs. 3, c) | geändert | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 70 Abs. 3<sup>bis</sup> | aufgehoben | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 70 Abs. 4 | aufgehoben | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 70 Abs. 5 | eingefügt | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 72 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 73 Abs. 1 | geändert | 18.06.2024 | 01.07.2024 | 2024_047 |
 | Art. 73 Abs. 2 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 74 Abs. 1 | geändert | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 75 Abs. 2, c) | geändert | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. 76 Abs. 1 | geändert | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 76 Abs. 3 | geändert | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. 76 Abs. 4 | geändert | 04.07.2025 | 01.08.2025 | 2025_058 |
+| Art. 76 Abs. 5 | geändert | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 78 Abs. 3 | eingefügt | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 79 Abs. 3 | eingefügt | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 80 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
@@ -1438,8 +1482,12 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 84 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 85 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 85 Abs. 1 | geändert | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. 85 Abs. 1 | geändert | 04.07.2025 | 01.08.2025 | 2025_058 |
 | Art. 85 Abs. 2 | eingefügt | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 86 Abs. 1 | aufgehoben | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 87 | aufgehoben | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Abschnitt 7 | geändert | 28.06.2022 | 08.07.2022 | 2022_078 |
 | Art. 88a | eingefügt | 28.06.2022 | 08.07.2022 | 2022_078 |
+| Art. 88a Abs. 1 | geändert | 04.07.2025 | 01.08.2025 | 2025_058 |
+
+[^1]: Dieser Absatz bedarf der Genehmigung durch die zuständige Bundesbehörde und tritt erst mit der Veröffentlichung der Genehmigung am 19.09.2025 in Kraft.
