@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.200"
 title: "Gesetz über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/250263/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254716/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Berufs- und Weiterbildung (GBW)
-Vom 6. März 2007 (Stand 1. Juli 2024)
+Vom 6. März 2007 (Stand 1. August 2025)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 66 des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 2002 1) sowie die §§ 30 Abs. 2–4 und 32 der
@@ -61,9 +61,8 @@ die Berufsbildung, die Weiterbildung und die Beratung laufend auf die Bedürfnis
 e)
 einem bestehenden oder sich abzeichnenden Ungleichgewicht auf dem Markt
 für berufliche Grundbildung entgegenwirken,
-f)
-die Bildungschancen ausgleichen und zur tatsächlichen Gleichstellung von
-Frau und Mann beitragen,
+f) * die Bildungschancen ausgleichen, zur tatsächlichen Gleichstellung von Frau
+und Mann beitragen, die Benachteiligungen von Menschen mit Behinderungen beseitigen sowie die Chancengleichheit und Integration von Ausländerinnen und Ausländern fördern,
 g)
 die interkantonale Harmonisierung und Zusammenarbeit fördern,
 h)
@@ -89,21 +88,22 @@ Der Regierungsrat regelt deren Zusammensetzung und Aufgaben.
 Das Departement Bildung, Kultur und Sport ernennt nach Anhörung der Partner
 der Berufs- und Weiterbildung die Berufsbildungskommission.
 § 5
-Leistungsvereinbarungen
+Leistungsverträge *
 1
-Der Kanton kann zur Wahrnehmung der Aufgaben in der Berufs- oder Weiterbildung Leistungsvereinbarungen abschliessen. Diese umfassen in der Regel mehrjährige Rahmenverträge und jährliche Leistungsverträge.
+Der Kanton kann zur Wahrnehmung der Aufgaben in der Berufs- oder Weiterbildung Leistungsverträge abschliessen. Diese umfassen in der Regel mehrjährige Rahmen- und Jahresverträge. *
 2
-Die Leistungsvereinbarungen regeln insbesondere Inhalt und Qualität des
-Angebots, Qualitätssicherung und Qualitätsentwicklung, Abteilungsgrössen in der
-beruflichen Grundbildung, Mitwirkung bei Qualifikationsverfahren, Verantwortlichkeiten der Beteiligten, Rechenschaftslegung sowie Leistungsabgeltung.
-3
-Der Regierungsrat legt Leistungsvereinbarungsperioden, Kontrollverfahren und Finanzierungsgrundsätze fest.
+Die Leistungsverträge regeln insbesondere Inhalt und Qualität des Angebots, Qualitätssicherung und Qualitätsentwicklung, Abteilungsgrössen in der beruflichen
+Grundbildung, Mitwirkung bei Qualifikationsverfahren, Verantwortlichkeiten der
+Beteiligten, Rechenschaftslegung sowie Leistungsabgeltung. *
 2
 
 422.200
-4
+3
 
-Das Departement Bildung, Kultur und Sport schliesst für den Kanton die Leistungsvereinbarungen ab.
+Der Regierungsrat regelt durch Verordnung Leistungsvertragsperioden, Controlling
+und Finanzierungsgrundsätze. *
+4
+Das Departement Bildung, Kultur und Sport schliesst für den Kanton die Leistungsverträge ab. *
 § 5a * Jahresrechnung, Kosten- und Leistungsrechnung, Rechnungsführung
 1
 Die gemäss § 15 bezeichneten Berufsfachschulen führen eine einheitliche Jahresrechnung und eine einheitliche Kosten- und Leistungsrechnung.
@@ -131,18 +131,19 @@ führen.
 Der Regierungsrat ist allein zuständig für den Abschluss von interkantonalen Vereinbarungen über Berufsbildungsangebote, deren Besuch sowie über die Abgeltung
 von Leistungen.
 
+3
+
+422.200
 2. Berufliche Grundbildung
 2.1. Allgemeines
 § 7
 Vorbereitung auf die berufliche Grundbildung
 1
 Zur Vorbereitung auf die berufliche Grundbildung führt der Kanton Brückenangebote für lern- und leistungsbereite Jugendliche mit individuellen Bildungsdefiziten.
-
-3
-
-422.200
+1bis
+Der Kanton kann Angebote zur Vorbereitung auf die berufliche Grundbildung für
+Erwachsene mit individuellen Bildungsdefiziten führen oder fördern, die wesentliche Teile oder die gesamte obligatorische Schulzeit nicht in der Schweiz absolvierten. *
 2
-
 Der Regierungsrat legt die Standorte fest und regelt Angebote, Organisation, Aufnahmekriterien und Aufsicht.
 § 8
 Ungleichgewicht auf dem Markt
@@ -150,11 +151,11 @@ Ungleichgewicht auf dem Markt
 Zeichnet sich ein Ungleichgewicht auf dem Markt für berufliche Grundbildung ab
 oder ist ein solches bereits eingetreten, trifft der Regierungsrat befristete Massnahmen zu dessen Bekämpfung.
 § 9
-Lernende mit besonderen bildungsrelevanten Bedürfnissen
+
+Lernende mit besonderen bildungsrelevanten Bedürfnissen oder Begabungen *
 1
-Für Lernende mit besonderen bildungsrelevanten Bedürfnissen kann der Kanton
-ein geeignetes, begabungsorientiertes oder nicht berufsspezifisches Angebot fördern
-oder führen.
+Für Lernende mit besonderen bildungsrelevanten Bedürfnissen oder Begabungen
+kann der Kanton ein geeignetes Angebot fördern oder führen. *
 2
 Der Kanton kann insbesondere folgende Angebote vorsehen:
 a)
@@ -162,8 +163,8 @@ Umwandlung des Lehrverhältnisses,
 b)
 Verlängerung beziehungsweise Verkürzung der Ausbildungszeit,
 c) * Bereitstellung fachkundiger individueller Begleitung (FIB),
-d)
-Ausstellung eines Kompetenznachweises bei nicht bestandenem Qualifikationsverfahren.
+d) * Ausstellung eines Kompetenznachweises bei nicht bestandenem Qualifikationsverfahren,
+e) * Begabtenförderung.
 2bis
 Die Angebote gemäss Absatz 2 sind für die Lernenden unentgeltlich. Ausgenommen ist die FIB für Lernende der drei- oder vierjährigen beruflichen Grundbildung,
 für die eine Gebühr erhoben werden kann. *
@@ -176,18 +177,20 @@ Schulärztlicher Dienst
 Der Regierungsrat regelt den schulärztlichen Dienst.
 2
 Die Kosten des schulärztlichen Diensts gehen zu Lasten der Schulbetriebsrechnung.
-§ 11
-Aufsicht
-1
-Die Aufsicht im Sinne von Art. 24 BBG über die Angebote der Bildung in beruflicher Praxis wird durch das Berufsinspektorat und von ihm beigezogene Fachpersonen wahrgenommen.
-2
-Das Departement Bildung, Kultur und Sport beaufsichtigt die schulischen Angebote.
-3
-Der Regierungsrat regelt die Aufsichtsmassnahmen; er kann namentlich Zwischenprüfungen vorsehen.
-
 4
 
 422.200
+§ 11
+Aufsicht
+1
+Das Departement Bildung, Kultur und Sport führt die Aufsicht über die Anbieter
+der beruflichen Grundbildung gemäss Art. 24 BBG. Bei Bedarf können externe
+Fachpersonen beigezogen werden. *
+2
+…*
+3
+Der Regierungsrat regelt die Aufsichtsmassnahmen; er kann namentlich Zwischenprüfungen vorsehen.
+
 2.2. Anbieter der beruflichen Grundbildung
 2.2.1. Anbieter der Bildung in beruflicher Praxis
 § 12
@@ -196,17 +199,17 @@ Bildungsbewilligung
 Das Departement Bildung, Kultur und Sport erteilt den Anbietern der Bildung in
 beruflicher Praxis eine Bildungsbewilligung.
 2
-Die Berufsbildungsbewilligung wird erteilt, wenn die bundesrechtlichen Anforderungen an die Berufsbildnerinnen und Berufsbildner sowie an die betrieblichen Ausbildungsinhalte erfüllt sind und eine angemessene, berufsfeldgerechte Infrastruktur
-vorhanden ist.
+Die Bildungsbewilligung wird erteilt, wenn die bundesrechtlichen Anforderungen
+an die Berufsbildnerinnen und -bildner sowie an die betrieblichen Ausbildungsinhalte erfüllt sind und eine angemessene, berufsfeldgerechte Infrastruktur vorhanden
+ist. *
 
-2.2.2. Öffentliche Anbieter der schulischen Bildung:
-Berufsfachschule, Berufsmaturitätsausbildung und Fachkurse
+2.2.2. Öffentliche Berufsfachschulen *
 § 13
 Standort
 1
 Der Grosse Rat entscheidet im Rahmen der kantonalen Richtplanung gemäss § 9
-Abs. 4 des Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz,
-BauG) vom 19. Januar 1993 2) über die Standorte der Berufsfachschulen.
+Abs. 4 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom
+19. Januar 1993 2) über die Standorte der Berufsfachschulen. *
 § 14
 Berufszuteilungsplanung
 1
@@ -214,6 +217,14 @@ Der Regierungsrat legt die Berufszuteilungsplanung fest, die namentlich die Zute
 Fachkurse an die öffentlichen Berufsfachschulen regelt.
 2
 Er berücksichtigt dabei namentlich die mit der kantonalen Richtplanung festgelegten Berufsfachschulstandorte, die Bedürfnisse der Anbieter der Bildung in beruflicher Praxis und die wirtschaftliche Struktur der Regionen.
+
+2)
+
+SAR 713.100
+
+5
+
+422.200
 § 15
 Trägerschaft
 1
@@ -225,14 +236,6 @@ Er kann die Übertragung widerrufen, sofern das Bedürfnis gemäss Berufszuteilu
 3
 Steht keine geeignete Trägerschaft zur Verfügung, führt der Kanton öffentliche
 Berufsfachschulen selbst.
-
-2)
-
-SAR 713.100
-
-5
-
-422.200
 § 16
 Organisation
 1
@@ -255,13 +258,32 @@ Der Schulvorstand ist insbesondere zuständig für den Erlass von Bestimmungen
 und des übrigen Personals.
 2
 Beim Erlass der Bestimmungen über die Anstellungsverhältnisse sind die Grundzüge der kantonalen Gesetzgebung über die Anstellung von Lehrpersonen, insbesondere die Arbeitszeitregelungen und die Schutznormen der Arbeitnehmenden, einzuhalten, oder es können die betreffenden Normen soweit wie möglich als sinngemäss anwendbar erklärt werden. Das Lohnsystem und die Löhne können frei geregelt werden.
-§ 18
-Berufsmaturität, Fachkurse
+§ 17a * Schuljahr und Schulferien
 1
-Berufsmaturitätsausbildungen und Fachkurse werden in der Regel an öffentlichen
-Berufsfachschulen angeboten.
+Beginn und Ende des Schuljahrs sowie die Schulferien richten sich nach den Bestimmungen für die Volksschule. Aus wichtigen Gründen kann das Departement
+Bildung, Kultur und Sport Abweichungen bewilligen.
+
+6
+
+422.200
+§ 17b * Unterricht, Lehrpläne und Promotionen
+1
+Der allgemeinbildende und berufskundliche Unterricht, der Sportunterricht, die
+Lehrpläne sowie die Promotionen richten sich nach dem Bundesrecht.
 2
-Der Regierungrat regelt Aufnahme, Unterricht, Abschluss, Organisation und Zuständigkeiten.
+Der Regierungsrat regelt durch Verordnung ergänzende Inhalte, die vom Bundesrecht den Kantonen zur Regelung überlassen werden.
+§ 18
+Berufsmaturität *
+1
+Berufsmaturitätsausbildungen werden in der Regel an öffentlichen Berufsfachschulen angeboten. *
+2
+Der Regierungsrat regelt durch Verordnung Aufnahme, Unterricht, Abschluss, Organisation und Zuständigkeiten. *
+§ 18a * Frei-, Fach- und Stützkurse
+1
+Frei-, Fach- und Stützkurse werden in der Regel an öffentlichen Berufsfachschulen
+angeboten.
+2
+Der Regierungsrat regelt durch Verordnung das Angebot und die Teilnahmevoraussetzungen.
 § 19
 Zuteilung des Schulorts
 1
@@ -273,10 +295,6 @@ Sport einzelne Abteilungen für maximal 2 Schuljahre einem von der Berufszuteilu
 3
 Bei wichtigen Gründen kann das Departement Bildung, Kultur und Sport einzelne
 Lernende einem von der Berufszuteilungsplanung abweichenden Schulort zuweisen.
-
-6
-
-422.200
 § 20
 Schulanlagen und -einrichtungen
 1
@@ -289,19 +307,25 @@ Beschaffung und Bewirtschaftung der Mittel zur Finanzierung der Berufsfachschulb
 3
 Räume und Einrichtungen von öffentlichen Berufsfachschulen sind für Kurse, Tagungen, Prüfungen oder Schlussfeiern, die vom Kanton im Berufsbildungsbereich
 organisiert oder angeordnet werden, unentgeltlich zur Verfügung zu stellen.
+
+7
+
+422.200
 § 21
 Informationsaustausch
 1
-Organe der öffentlichen Berufsfachschulen und Lehrpersonen sowie Lehrbetriebe
-sind zur gegenseitigen Information über die schulischen Leistungen und das Verhalten der Lernenden berechtigt und verpflichtet.
+Organe der öffentlichen Berufsfachschulen und Lehrpersonen sowie die Anbieter
+der Bildung in beruflicher Praxis sind zur gegenseitigen Information über die schulischen Leistungen und das Verhalten der Lernenden berechtigt und verpflichtet. *
 § 22
 Disziplinarmassnahmen
 1
 Bei schweren Verstössen gegen die Schulvorschriften kann die Schulleitung nach
-Rücksprache mit dem Lehrbetrieb eine bis 6 Wochen befristete Wegweisung von der
-Schule oder das Departement Bildung, Kultur und Sport einen Schulwechsel verfügen.
+Rücksprache mit dem Anbieter der Bildung in beruflicher Praxis eine bis 6 Wochen
+befristete Wegweisung von der Schule oder das Departement Bildung, Kultur und
+Sport einen Schulwechsel verfügen. *
 2
-Bei besonders schweren Verstössen gegen die Schulvorschriften kann das Departement Bildung, Kultur und Sport nach Rücksprache mit dem Lehrbetrieb die definitive Wegweisung von der Schule verfügen.
+Bei besonders schweren Verstössen gegen die Schulvorschriften kann das Departement Bildung, Kultur und Sport nach Rücksprache mit dem Anbieter der Bildung in
+beruflicher Praxis die definitive Wegweisung von der Schule verfügen. *
 3
 Der Regierungsrat regelt die weiteren Disziplinarmassnahmen und das Verfahren;
 er kann Bussen vorsehen.
@@ -317,15 +341,13 @@ Bildung, Kultur und Sport für deren Durchführung.
 3
 Für Angebote gemäss Absatz 2 regelt der Regierungsrat die Kostenbeteiligung der
 Anbieter der Bildung in beruflicher Praxis.
+4
+Die Kursleitung kann Disziplinarmassnahmen anordnen, wenn Lernende gegen Kursvorschriften verstossen. § 22 gilt sinngemäss. *
 § 24
 Vollzeitschulen
 1
 Der Kanton kann Vollzeitschulen der beruflichen Grundbildung führen.
-7
-
-422.200
 2
-
 Der Regierungsrat beschliesst über die Errichtung von Vollzeitschulen oder über
 die Übernahme von bereits bestehenden, legt die Standorte fest und regelt Angebote,
 Organisation und Betrieb.
@@ -337,7 +359,12 @@ Der Kanton kann Lehrwerkstätten führen.
 Der Regierungsrat beschliesst über die Errichtung von Lehrwerkstätten oder über
 die Übernahme von bereits bestehenden, sofern ein besonderes Bedürfnis besteht
 und keine geeignete Trägerschaft gefunden werden kann.
+
+8
+
+422.200
 3
+
 In besonderen Fällen kann der Regierungsrat Gemeinden oder Organisationen der
 Arbeitswelt die Führung von Lehrwerkstätten bewilligen.
 
@@ -345,13 +372,12 @@ Arbeitswelt die Führung von Lehrwerkstätten bewilligen.
 § 26
 Anerkennung und Mitwirkungspflicht
 1
-Private Anbieter, die Lernende auf das Qualifikationsverfahren zum eidgenössischen Fähigkeitszeugnis, eidgenössischen Berufsattest oder zur eidgenössischen
-Berufsmaturität vorbereiten, bedürfen einer Anerkennung durch das Departement
-Bildung, Kultur und Sport, sofern sie nicht in mindestens einem anderen Kanton anerkannt sind.
+Bildungsgänge privater Anbieter, die Lernende auf das Qualifikationsverfahren
+zum eidgenössischen Fähigkeitszeugnis, eidgenössischen Berufsattest oder zur eidgenössischen Berufsmaturität vorbereiten, bedürfen einer Anerkennung durch das
+Departement Bildung, Kultur und Sport. *
 2
-Die Anerkennung wird erteilt, wenn die bundesrechtlichen Anforderungen an die
-Lehrkräfte sowie an die Berufsbildnerinnen beziehungsweise Berufsbildner und die
-Ausbildungsinhalte erfüllt werden und ein Qualitätsmanagementkonzept vorliegt.
+Die Anerkennung des Bildungsgangs wird erteilt, wenn die bundesrechtlichen Anforderungen an die Lehrpersonen sowie an die Berufsbildnerinnen beziehungsweise
+Berufsbildner und die Ausbildungsinhalte erfüllt werden und ein Qualitätsmanagementkonzept vorliegt. *
 3
 Private Anbieter, die Lernende auf das Qualifikationsverfahren zum eidgenössischen Fähigkeitszeugnis, eidgenössischen Berufsattest oder zur eidgenössischen
 Berufsmaturität vorbereiten, sind verpflichtet, bei den Qualifikationsverfahren mitzuwirken.
@@ -365,27 +391,23 @@ Der Kanton überträgt grundsätzlich die Durchführung der höheren Berufsbildu
 Organisationen der Arbeitswelt.
 2
 Der Kanton berät die Organisationen der Arbeitswelt in Bezug auf Trägerschaftsfragen, Qualitäts- und Angebotsentwicklungen.
-
-8
-
-422.200
 3
-
 Kantonale Schulen können vorbereitende Kurse im Hinblick auf eidgenössische
 Berufsprüfungen und eidgenössische höhere Fachprüfungen anbieten, wenn diese
 den Bedürfnissen der Arbeitswelt entsprechen, einen längerfristigen Nutzen aufweisen und in zumutbarer Entfernung nicht oder nicht ausreichend angeboten werden.
 
 3.2. Öffentliche und private höhere Fachschulen
 § 28
-Anerkennung
+Aufsicht *
 1
-Das Departement Bildung, Kultur und Sport anerkennt öffentliche und private höhere Fachschulen.
+Das Departement Bildung, Kultur und Sport übt die Aufsicht über die öffentlichen
+und privaten höheren Fachschulen aus, soweit sie eidgenössisch anerkannte Bildungsgänge anbieten. *
+9
+
+422.200
 2
-Die Anerkennung wird erteilt, wenn mindestens ein eidgenössisch anerkannter
-oder kantonaler Bildungsgang angeboten wird, die Qualitätsentwicklung sowie im
-Gesundheits- und Sozialwesen der Gesundheits- und Präventionsdienst sichergestellt
-sind. Die Anerkennung in mindestens einem anderen Kanton gilt auch im Kanton
-Aargau.
+
+…*
 
 3.3. Kantonale höhere Fachschulen
 § 29
@@ -412,10 +434,6 @@ Gesundheits- und Präventionsdienst
 1
 Kantonale höhere Fachschulen im Gesundheits- und Sozialwesen sind verpflichtet,
 für die Studierenden Gesundheits- und Präventionsdienste zu führen.
-
-9
-
-422.200
 § 32
 Disziplinarmassnahmen
 1
@@ -435,7 +453,12 @@ Zulassungsbeschränkung
 diese Kapazitätsengpässe nicht durch andere Massnahmen überwinden, kann das
 Departement Bildung, Kultur und Sport mit einem Eignungsverfahren die Zulassung
 zu einzelnen Studiengängen beschränken.
+
+10
+
+422.200
 2
+
 Die Anordnung von Zulassungsbeschränkungen setzt voraus, dass
 a)
 zu wenig Studienplätze an den kantonalen höheren Fachschulen derselben
@@ -463,10 +486,6 @@ Kursangebote und angemessene Qualifikationsverfahren.
 3
 Ausserhalb der üblichen Bildungsgänge erworbene berufliche und ausserberufliche
 Praxiserfahrung und fachliche oder allgemeine Bildung sind angemessen an die Kriterien des Bestehens des Qualifikationsverfahrens anzurechnen.
-
-10
-
-422.200
 § 36
 Ausweise der beruflichen Grundbildung
 1
@@ -481,6 +500,9 @@ Diplome an höheren Fachschulen
 1
 Der Regierungsrat regelt Form und Inhalt für Diplome an kantonalen und anerkannten höheren Fachschulen.
 
+11
+
+422.200
 5. Weiterbildung
 § 38
 Ziel
@@ -513,9 +535,7 @@ Weiterbildungspflicht
 Das Departement Bildung, Kultur und Sport kann Berufsbildungsverantwortliche,
 namentlich Prüfungsexpertinnen und Prüfungsexperten, zu Kursen aufbieten, sofern
 sie dazu nicht vom Bund aufgeboten werden.
-11
 
-422.200
 7. Berufs-, Studien- und Laufbahnberatung
 § 42
 Kantonales Angebot
@@ -524,7 +544,13 @@ Die Berufs-, Studien- und Laufbahnberatung ist in § 61 des Schulgesetzes vom
 17. März 1981 3) geregelt. *
 2
 Zusätzlich zu den dort festgehaltenen Aufgaben kann sie Interessierte bei der Erstellung von individuellen Qualifikationsnachweisen unterstützen. Diese Dienstleistung ist gebührenpflichtig. *
+3)
 
+12
+
+SAR 401.100
+
+422.200
 8. Finanzierung
 8.1. Allgemeines
 § 43
@@ -538,8 +564,8 @@ an den Kanton eingerechnet.
 § 44
 Rückforderung und Anpassung des Pauschalbeitrags
 1
-Der Kanton kann die Beiträge ganz oder teilweise zurückfordern oder künftige Beiträge kürzen, wenn die in den Leistungsvereinbarungen festgelegten Leistungen
-nicht oder ungenügend erbracht worden sind. Eine Kompensation über eine entsprechende Erhöhung der Gemeindebeiträge ist nicht zulässig. *
+Der Kanton kann die Beiträge ganz oder teilweise zurückfordern oder künftige Beiträge kürzen, wenn die in den Leistungsverträgen festgelegten Leistungen nicht oder
+ungenügend erbracht worden sind. Eine Kompensation über eine entsprechende Erhöhung der Gemeindebeiträge ist nicht zulässig. *
 § 45
 Gebühren
 1
@@ -555,14 +581,6 @@ Zentrums Liebegg sowie für die Benutzung des Tagungszentrums.
 …*
 3
 …*
-
-3)
-
-12
-
-SAR 401.100
-
-422.200
 § 46
 Schul- und Kursgelder
 1
@@ -576,9 +594,25 @@ die Vollkosten decken. Werden solche Angebote mit Beiträgen des Kantons geförd
 3bis
 Liegt ein Weiterbildungsangebot weitestgehend im öffentlichen Interesse, kann
 der Regierungsrat die Unentgeltlichkeit durch Verordnung festlegen. *
+
+13
+
+422.200
 4
+
 Das Departement Bildung, Kultur und Sport kann in Härtefällen die Schul- und
 Kursgelder ganz oder teilweise erlassen.
+§ 46b * Finanzbeschlüsse für Bauvorhaben kantonaler Schulen
+1
+Der Grosse Rat ist endgültig zuständig für Ausgabenbeschlüsse ab Fr. 5 Mio. für
+Bauvorhaben und der dafür notwendigen Grundstücksgeschäfte sowie Mieten folgender kantonaler Schulen:
+a)
+Kantonale Schule für Berufsbildung in Aarau, Baden, Rheinfelden und Wohlen,
+b)
+Landwirtschaftliches Zentrum Liebegg in Gränichen.
+2
+Der Regierungsrat bewilligt Verpflichtungskredite für Vorhaben gemäss Absatz 1
+bis Fr. 5 Mio.
 § 46a * Auslagen
 1
 Berufslernende und Studierende haben die Ausbildungsauslagen, namentlich für
@@ -606,7 +640,7 @@ Der Regierungsrat kann für bestimmte kantonale Angebote Ausnahmen von der
 Berechnung des Pauschalbeitrags vorsehen, namentlich für die Berufsfachschulen an
 stationären Einrichtungen und Anstalten, für die Handelsmittelschulen und für die
 Vorbereitung auf die berufliche Grundbildung. *
-13
+14
 
 422.200
 § 48
@@ -630,8 +664,8 @@ Die Wohnsitzgemeinden der Lernenden in aargauischen Lehrverhältnissen bezahlen 
 aufgrund der Kosten- und Leistungsrechnung ermittelten Betriebskosten des dem
 Rechnungsjahr vorausgehenden Jahres, abzüglich des Kantonsbeitrags, weiterer Einnahmen und zuviel erwirtschafteten Betriebsüberschüssen gemäss § 50a. *
 1bis
-Für die Verzinsung der Amortisationskosten für grosszyklische Sanierungen sowie für Neu- und Umbauten ist der am 30. Juni des Rechnungsjahres geltende Zinsfuss der AKB für Darlehen an öffentlich-rechtliche Körperschaften abzüglich 0,25
-Prozentpunkte massgebend. *
+Für die Verzinsung der Amortisationskosten für grosszyklische Sanierungen sowie für Neu- und Umbauten ist der am 30. Juni des Rechnungsjahres geltende Zinsfuss der AKB für Darlehen an öffentlich-rechtliche Körperschaften abzüglich
+0,25 Prozentpunkte massgebend. *
 2
 Bei ausserkantonalem Wohnsitz der Lernenden in aargauischen Lehrverhältnissen
 treten die Lehrortsgemeinden an die Stelle der Wohnsitzgemeinden.
@@ -654,9 +688,9 @@ Der Regierungsrat passt den gemäss Absatz 6 errechneten Beitrag der Lohnentwick
 
 4)
 
-14
-
 SAR 411.210
+
+15
 
 422.200
 § 50
@@ -703,7 +737,7 @@ durch Vereinbarung mit anderen Kantonen festgelegten Schulgelder die verbleibend
 2
 Der Regierungsrat regelt Leistungsvoraussetzungen und Höhe der Beiträge.
 
-15
+16
 
 422.200
 § 53
@@ -720,7 +754,7 @@ Der Regierungsrat entscheidet nach Anhören des Schulvorstands über die Verwend
 § 54
 Kantonsbeitrag
 1
-Der Kanton gewährt Beiträge an grosszyklische Sanierungen, an Neu- und Umbauten sowie an Mieten von öffentlichen Berufsfachschulen. *
+Der Kanton gewährt Beiträge an grosszyklische Sanierungen, an Neu- und Umbauten sowie an Mieten von öffentlichen Berufsfachschulen gemäss § 15 GBW. *
 2
 Diese betragen 60 % der anrechenbaren Ausgaben. *
 3
@@ -734,7 +768,10 @@ wirtschaftlichen Schulbetrieb gewährleisten. *
 5
 Der Regierungsrat legt den Umfang und die anrechenbaren Ausgaben, das Bewilligungsverfahren und die Auszahlungsmodalitäten durch Verordnung fest. *
 6
-Der Regierungsrat bewilligt Verpflichtungskredite für grosszyklische Sanierungen sowie für Neu- und Umbauten beziehungsweise für Mieten bis zu einer Kreditkompetenzsumme von Fr. 5 Mio. *
+Der Grosse Rat ist endgültig zuständig für Ausgabenbeschlüsse ab Fr. 5 Mio. für
+Baubeiträge und der dafür notwendigen Grundstücksgeschäfte sowie Mieten. Der
+Regierungsrat bewilligt Verpflichtungskredite für entsprechende Vorhaben bis
+Fr. 5 Mio. *
 § 55
 Gemeindebeitrag
 1
@@ -749,8 +786,7 @@ Die nicht anrechenbaren Kosten für grosszyklische Sanierungen sowie für Neuund
 2
 Die nicht anrechenbaren Mieten von öffentlichen Berufsfachschulen werden von
 der Standortgemeinde übernommen.
-
-16
+17
 
 422.200
 § 56
@@ -779,11 +815,10 @@ Internate und Konferenzen
 § 58
 Kantonsbeiträge
 1
-Der Kanton leistet Beiträge gemäss Leistungsvereinbarungen an kantonale und
-ausserkantonale Lehrwerkstätten, an Anbieter von überbetrieblichen Kursen oder
-vergleichbaren Angeboten, an durchführende Organisationen von Kursen zur Bildung von Berufsbildungsverantwortlichen, an Internate sowie an kantonale und interkantonale Konferenzen.
+Der Kanton leistet Beiträge gemäss Leistungsverträgen an kantonale und ausserkantonale Lehrwerkstätten, an Anbieter von überbetrieblichen Kursen oder vergleichbaren Angeboten, an durchführende Organisationen von Kursen zur Bildung
+von Berufsbildungsverantwortlichen, an Internate sowie an kantonale und interkantonale Konferenzen. *
 
-17
+18
 
 422.200
 8.4. Höhere Berufsbildung
@@ -799,8 +834,7 @@ Kantonsbeiträge
 1
 Der Kanton kann erfolgreichen Absolventinnen und Absolventen mit stipendienrechtlichem Wohnsitz im Aargau Beiträge an die Prüfungsgebühren von eidgenössischen Berufsprüfungen oder höheren Fachprüfungen gewähren.
 2
-Der Kanton kann im Rahmen der bewilligten Kredite Beiträge an anerkannte höhere Fachschulen ausrichten, soweit hierfür eine Leistungsvereinbarung abgeschlossen
-wurde.
+Der Kanton kann im Rahmen der bewilligten Kredite Beiträge an anerkannte höhere Fachschulen ausrichten, soweit hierfür ein Leistungsvertrag abgeschlossen wurde. *
 3
 Der Regierungsrat erlässt die Ausführungsbestimmungen. Sehen interkantonale
 Vereinbarungen andere Beitragsregelungen vor, kann er die innerkantonale Beitragsleistung analog regeln.
@@ -824,7 +858,7 @@ Projekte fördern, die als volkswirtschaftlich oder gesellschaftspolitisch sinnv
 Der Regierungsrat legt die Kriterien für die Förderung der Weiterbildung und das
 Verfahren fest.
 
-18
+19
 
 422.200
 8.6. Weitere Aufgaben
@@ -838,14 +872,12 @@ b)
 besondere Leistungen im öffentlichen Interesse, namentlich
 1.
 Massnahmen, die der Sicherung und Erweiterung des Lehrstellenangebots dienen,
-2.
-Angebote für Lernende mit besonderen bildungsrelevanten Bedürfnissen,
+2. * Angebote für Lernende mit besonderen bildungsrelevanten Bedürfnissen oder Begabungen,
 3.
 Bildung von situationsbedingt benachteiligten Bevölkerungsgruppen
 und Bildungsungewohnten,
-4.
-Massnahmen zur Förderung der tatsächlichen Gleichstellung von Frau
-und Mann in der Berufs- und Weiterbildung,
+4. * Massnahmen in der Berufs- und Weiterbildung zur Förderung der tatsächlichen Gleichstellung von Frau und Mann, zur Beseitigung der Benachteiligungen von Menschen mit Behinderungen sowie zur Förderung
+der Chancengleichheit und Integration von Ausländerinnen und Ausländern,
 5.
 Massnahmen zur Verbesserung der berufsfeldbedingten Mehrsprachigkeit,
 6.
@@ -855,8 +887,7 @@ Information und Dokumentation, soweit sie der Transparenz des Systems und der Be
 Berufs- und Weiterbildungswesen dienen,
 8.
 Förderung anderer Qualifikationsverfahren,
-9.
-Angebote privater oder öffentlicher Anbieter mit Leistungsvereinbarung.
+9. * Angebote privater oder öffentlicher Anbieter mit Leistungsvertrag.
 2
 Die Beiträge werden nur gewährt, wenn die Leistungen längerfristig angelegt sind
 und eines besonderen Anreizes bedürfen.
@@ -869,6 +900,89 @@ Berufsbildungsfonds
 Der Kanton berät die aargauischen Organisationen der Arbeitswelt bei der Errichtung und Führung von branchenbezogenen Berufsbildungsfonds im Sinne von
 Art. 60 BBG.
 
+20
+
+422.200
+8bis. Bearbeitung und Bekanntgabe von Personendaten *
+§ 64a * Bearbeitung von Personendaten
+1
+Die Anbieter der beruflichen Grundbildung, die Organisationen der Arbeitswelt,
+die mit der Durchführung des Qualifikationsverfahrens Beauftragten, die Anbieter
+der Höheren Berufsbildung und Weiterbildung sowie das Departement Bildung,
+Kultur und Sport bearbeiten Personendaten von Lernenden oder Studierenden, einschliesslich besonders schützenswerter Personendaten, soweit dies zur Erfüllung der
+gesetzlichen und insbesondere der folgenden Aufgaben erforderlich ist:
+a)
+Organisation und Administration,
+b)
+Beurteilung der Leistung und des Verhaltens,
+c)
+Nachteilsausgleich und fachkundige individuelle Begleitung,
+d)
+Organisation und Durchführung von überbetrieblichen Kursen und Schulanlässen,
+e)
+Bearbeitung von Gesuchen betreffend Absenzen, Dispensationen und Urlaube,
+f)
+Anordnung von Disziplinarmassnahmen,
+g)
+Genehmigung von Lehrverträgen sowie Meldung von Praktika in Bildungsgängen der Mittelschulen,
+h)
+Vorbereitung und Durchführung des Qualifikationsverfahrens,
+i)
+Prämierung und Ehrung von Absolventinnen und Absolventen,
+j)
+Durchführung der Nachholbildung und der Validierung nicht formal erworbener Bildung,
+k)
+Unterstützungsmassnahmen für Lernende vor und während der Berufsbildung.
+§ 64b * Bild-, Ton- und Videoaufnahmen
+1
+Die Anbieter der beruflichen Grundbildung, die Organisationen der Arbeitswelt,
+die mit der Durchführung des Qualifikationsverfahrens Beauftragten sowie die Anbieter der Höheren Berufsbildung und Weiterbildung können im Unterricht und im
+Qualifikationsverfahren Bild-, Ton- und Videoaufnahmen von Lernenden oder Studierenden vornehmen, soweit sie der individuellen Förderung, Lernstandserhebung,
+Leistungsbeurteilung oder der Lehrpersonenausbildung dienen und die Betroffenen
+vorgängig über Ziel und Zweck sowie die konkrete Verwendung der Aufnahmen informiert wurden.
+2
+Die Aufnahmen sind wie folgt zu löschen:
+a)
+individuelle Förderung und Lernstandserhebung: nach Auswertung und Besprechung mit den Lernenden oder Studierenden,
+b)
+Leistungsbeurteilung: nach Rechtskraft der Promotions- oder Qualifikationsentscheide,
+c)
+Lehrpersonenausbildung: nach Auswertung und Besprechung mit den angehenden Lehrpersonen, spätestens nach Rechtskraft der Leistungsnachweise.
+
+21
+
+422.200
+3
+
+Für Aufnahmen von Lernenden oder Studierenden, die für andere Zwecke vorgenommen oder verwendet werden, namentlich im Rahmen von Schulanlässen, ist die
+Einwilligung der Lernenden oder Studierenden erforderlich.
+§ 64c * Bekanntgabe von Personendaten in der beruflichen Grundbildung
+1
+Die Anbieter der beruflichen Grundbildung und die Organisationen der Arbeitswelt
+bearbeiten und geben einander Personendaten von Lernenden bekannt, einschliesslich besonders schützenswerter Personendaten, soweit dies zur Erfüllung der gesetzlichen und folgender Aufgaben im Rahmen der Lernortkooperation erforderlich ist:
+a)
+Nachteilsausgleich,
+b)
+Absenzen, Dispensationen und Urlaube.
+2
+Betreffend Nachteilsausgleich sowie Absenzen im Qualifikationsverfahren der
+beruflichen Grundbildung finden Datenbekanntgaben zusätzlich zu Absatz 1 mit
+dem Departement Bildung, Kultur und Sport sowie den mit der Durchführung der
+Qualifikationsverfahren Beauftragten statt.
+3
+Bei den Unterstützungsmassnahmen für Lernende vor und während der Berufsbildung finden Datenbekanntgaben zwischen den Anbietern der beruflichen Grundbildung und dem Departement Bildung, Kultur und Sport statt.
+4
+Bei einem Schulwechsel gibt die bisherige Berufsfachschule der neuen Berufsfachschule diejenigen Personendaten von Lernenden bekannt, die zur Aufgabenerfüllung
+durch die neue Berufsfachschule aktuell erforderlich sind.
+5
+Darunter fallen auch Informationen über rechtskräftige Urteile betreffend Straftaten, bei denen die psychische, körperliche oder sexuelle Integrität einer anderen Person erheblich beeinträchtigt wurde. Keine Bekanntgabe erfolgt, wenn die Straftat
+mehr als drei Jahre zurückliegt.
+6
+Das Departement Bildung, Kultur und Sport oder die mit der Durchführung des
+Qualifikationsverfahrens Beauftragten teilen die Abschlussnoten von erfolgreichen
+Absolvierenden der beruflichen Grundbildung den Organisationen der Arbeitswelt
+zur Prämierung und Ehrung dieser Absolvierenden mit.
+
 9. Rechtsmittel, Strafverfolgung
 § 65
 Beschwerde
@@ -876,7 +990,8 @@ Beschwerde
 Gegen Entscheide der Anbieter der Berufsbildung kann innert 30 Tagen Beschwerde beim Regierungsrat geführt werden. *
 2
 Gegen Entscheide des Departements Bildung, Kultur und Sport kann innert 30 Tagen Beschwerde beim Regierungsrat geführt werden; vorbehalten bleibt § 66. *
-19
+
+22
 
 422.200
 § 66
@@ -886,10 +1001,10 @@ Gegen Entscheide des Departements Bildung, Kultur und Sport über Kantonsbeiträ
 § 67
 Rechtsschutz bei Leistungsverträgen
 1
-Können sich das Departement Bildung, Kultur und Sport und Dritte bei bestehendem Rahmenvertrag über Inhalt und Modalitäten des Leistungsvertrags nicht einigen, erlässt das Departement eine Verfügung, die mit Beschwerde an das Verwaltungsgericht weitergezogen werden kann.
+Können sich das Departement Bildung, Kultur und Sport und Dritte bei bestehendem Rahmenvertrag über Inhalt und Modalitäten des Jahresvertrags nicht einigen,
+erlässt das Departement eine Verfügung, die mit Beschwerde an das Verwaltungsgericht weitergezogen werden kann. *
 2
-Das Verwaltungsgericht entscheidet innert 2 Monaten. Eine Überprüfung des Ermessens des Departements ist ausgeschlossen. Der Entscheid des Verwaltungsgerichts ist abschliessend. Das übrige Verfahren richtet sich sinngemäss nach den Bestimmungen des Dekrets über das Verfahren gemäss § 18 Spitalgesetz (VD-SpiG)
-vom 2. Dezember 2003 5).
+…*
 § 68
 Strafverfolgung
 1
@@ -910,28 +1025,15 @@ geleistet hat. *
 § 71
 b) Finanzierung der Infrastruktur der beruflichen Grundbildung
 1
-Für bestehende Bauten von Berufsfachschulen und Lehrwerkstätten sowie für Neubauten, für die vor dem Inkrafttreten dieses Gesetzes ein Beitragsgesuch eingereicht
-worden ist, wird ein Kantonsbeitrag an die Verzinsung und Amortisation der Gebäuderestschuld bis zur vollständigen Amortisation nach bisherigem Recht bezahlt. Die
-Gemeindebeiträge für bestehende Bauten von Lehrwerkstätten entfallen.
-
-5)
-
-20
-
-SAR 331.210
-
-422.200
+…*
 1bis
-
-Die Gebäuderestschuld gemäss Absatz 1 wird mit Inkrafttreten der Änderung
-vom 5. Juni 2012 durch eine einmalige Überweisung getilgt. Der Kanton kann anstelle der Überweisung bestehende Darlehen übernehmen. *
+…*
 2
 …*
 3
 …*
 4
-Beitragsgesuche, die beim Kanton zwischen dem 1. Januar 2004 und dem Inkrafttreten dieses Gesetzes eingereicht worden sind, erfahren zur Bestimmung der anrechenbaren, zu amortisierenden Restschuld einen Abzug um den kalkulatorischen
-Bundesbeitrag, der in der Übergangsfrist nicht gewährt wird.
+…*
 4bis
 Der Amortisationsbeitrag für Bauten, für die ein Beitragsgesuch vor dem 1. Januar 2017 eingereicht worden ist, wird kalkulatorisch über eine Laufzeit von 25 Jahren
 ermittelt. *
@@ -940,7 +1042,9 @@ Die §§ 56 und 57 gelten sinngemäss.
 § 72 *
 
 …
+23
 
+422.200
 § 73
 Publikation und Inkrafttreten
 1
@@ -958,13 +1062,13 @@ i.V. OMMERLI
 
 Datum der Veröffentlichung: 16. April 2007
 Ablauf der Referendumsfrist: 16. Juli 2007
-Inkrafttreten: 1. Januar 2008 6)
+Inkrafttreten: 1. Januar 2008 5)
 
-6)
+5)
+
+24
 
 RRB vom 7. November 2007
-
-21
 
 422.200
 
@@ -1030,8 +1134,7 @@ Beschluss
 19.09.2023
 19.09.2023
 19.09.2023
-
-22
+05.11.2024
 
 Inkrafttreten
 01.01.2008
@@ -1094,6 +1197,7 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.07.2024
+01.08.2025
 
 Element
 Erlass
@@ -1156,6 +1260,7 @@ Erlass
 § 46 Abs. 2
 § 46 Abs. 3bis
 § 46a
+§ 3 Abs. 2, lit. f)
 
 Änderung
 Erstfassung
@@ -1218,6 +1323,7 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
 
 AGS Fundstelle
 2007 S. 289
@@ -1280,22 +1386,310 @@ AGS Fundstelle
 2024/04-01
 2024/04-01
 2024/04-01
+2025/04-04
+
+25
+
+422.200
+Beschluss
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+
+26
+
+Inkrafttreten
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+
+Element
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§ 7 Abs. 1bis
+§9
+§ 9 Abs. 1
+§ 9 Abs. 2, lit. d)
+§ 9 Abs. 2, lit. e)
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 12 Abs. 2
+Titel 2.2.2.
+§ 13 Abs. 1
+§ 17a
+§ 17b
+§ 18
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18a
+§ 21 Abs. 1
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 23 Abs. 4
+§ 26 Abs. 1
+§ 26 Abs. 2
+§ 28
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 44 Abs. 1
+§ 46b
+§ 54 Abs. 1
+§ 54 Abs. 6
+§ 58 Abs. 1
+§ 60 Abs. 2
+§ 63 Abs. 1, lit. b), 2.
+§ 63 Abs. 1, lit. b), 4.
+§ 63 Abs. 1, lit. b), 9.
+Titel 8bis.
+§ 64a
+§ 64b
+§ 64c
+§ 67 Abs. 1
+§ 67 Abs. 2
+§ 71 Abs. 1
+§ 71 Abs. 1bis
+§ 71 Abs. 4
+
+Änderung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
 
 422.200
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 3 Abs. 2, lit. f)
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
 § 5a
 § 5b
 § 5c
+§ 7 Abs. 1bis
+§9
+§ 9 Abs. 1
 § 9 Abs. 2, lit. c)
+§ 9 Abs. 2, lit. d)
+§ 9 Abs. 2, lit. e)
 § 9 Abs. 2bis
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 12 Abs. 2
+Titel 2.2.2.
+§ 13 Abs. 1
+§ 17a
+§ 17b
+§ 18
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18a
 § 20 Abs. 1
 § 20 Abs. 1bis
+§ 21 Abs. 1
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 23 Abs. 4
+§ 26 Abs. 1
+§ 26 Abs. 2
+§ 28
+§ 28 Abs. 1
+§ 28 Abs. 2
 § 42 Abs. 1
 § 42 Abs. 2
 § 42 Abs. 2
+§ 44 Abs. 1
 § 44 Abs. 1
 § 45 Abs. 1
 § 45 Abs. 1, lit. a)
@@ -1307,12 +1701,270 @@ Erlass
 § 45 Abs. 3
 § 46 Abs. 2
 § 46 Abs. 3bis
+§ 46b
 § 46a
 § 47 Abs. 1
 § 47 Abs. 3
 § 48 Abs. 3
 § 48 Abs. 3, lit. a)
 § 48 Abs. 3, lit. b)
+
+Beschluss
+06.03.2007
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+20.10.2015
+20.10.2015
+19.09.2023
+05.11.2024
+05.11.2024
+05.11.2024
+19.09.2023
+05.11.2024
+05.11.2024
+19.09.2023
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+20.10.2015
+20.10.2015
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+22.11.2016
+22.11.2016
+19.09.2023
+20.10.2015
+05.11.2024
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+19.09.2023
+05.11.2024
+19.09.2023
+26.06.2007
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+
+Inkrafttreten
+01.01.2008
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2016
+01.08.2016
+01.07.2024
+01.08.2025
+01.08.2025
+01.08.2025
+01.07.2024
+01.08.2025
+01.08.2025
+01.07.2024
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2016
+01.08.2016
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.01.2018
+01.01.2018
+01.07.2024
+01.08.2016
+01.08.2025
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.08.2025
+01.07.2024
+01.01.2008
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+
+Änderung
+Erstfassung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2007 S. 289
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2016/3-02
+2016/3-02
+2024/04-01
+2025/04-04
+2025/04-04
+2025/04-04
+2024/04-01
+2025/04-04
+2025/04-04
+2024/04-01
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2016/3-02
+2016/3-02
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2017/8-02
+2017/8-02
+2024/04-01
+2016/3-02
+2025/04-04
+2024/04-01
+2024/04-01
+2024/04-01
+2024/04-01
+2024/04-01
+2024/04-01
+2024/04-01
+2024/04-01
+2024/04-01
+2024/04-01
+2025/04-04
+2024/04-01
+2007 S. 332
+2016/3-02
+2016/3-02
+2016/3-02
+2016/3-02
+
+27
+
+422.200
+Element
 § 48 Abs. 3, lit. c)
 § 49 Abs. 1
 § 49 Abs. 1bis
@@ -1323,10 +1975,12 @@ Erlass
 § 50 Abs. 3
 § 50a
 § 54 Abs. 1
+§ 54 Abs. 1
 § 54 Abs. 2
 § 54 Abs. 3
 § 54 Abs. 4
 § 54 Abs. 5
+§ 54 Abs. 6
 § 54 Abs. 6
 § 54 Abs. 6
 § 55 Abs. 1
@@ -1334,47 +1988,35 @@ Erlass
 § 55a
 § 57 Abs. 1
 § 57 Abs. 3
+§ 58 Abs. 1
+§ 60 Abs. 2
+§ 63 Abs. 1, lit. b), 2.
+§ 63 Abs. 1, lit. b), 4.
+§ 63 Abs. 1, lit. b), 9.
+Titel 8bis.
+§ 64a
+§ 64b
+§ 64c
 § 65 Abs. 1
 § 65 Abs. 2
 § 66 Abs. 1
+§ 67 Abs. 1
+§ 67 Abs. 2
 § 68 Abs. 1
 § 69 Abs. 1
 § 70
+§ 71 Abs. 1
+§ 71 Abs. 1bis
 § 71 Abs. 1bis
 § 71 Abs. 2
 § 71 Abs. 3
+§ 71 Abs. 4
 § 71 Abs. 4bis
 § 72
 
+28
+
 Beschluss
-06.03.2007
-20.10.2015
-20.10.2015
-19.09.2023
-19.09.2023
-19.09.2023
-20.10.2015
-20.10.2015
-22.11.2016
-22.11.2016
-19.09.2023
-20.10.2015
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-26.06.2007
-20.10.2015
-20.10.2015
-20.10.2015
-20.10.2015
 20.10.2015
 20.10.2015
 20.10.2015
@@ -1385,58 +2027,46 @@ Beschluss
 20.10.2015
 20.10.2015
 20.10.2015
+05.11.2024
 20.10.2015
 20.10.2015
 20.10.2015
 20.10.2015
 05.06.2012
 20.10.2015
+05.11.2024
 20.10.2015
 20.10.2015
 20.10.2015
 20.10.2015
 20.10.2015
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
+05.11.2024
 20.10.2015
 20.10.2015
 20.10.2015
+05.11.2024
+05.11.2024
 16.03.2010
 26.06.2007
 20.10.2015
+05.11.2024
+05.06.2012
+05.11.2024
 05.06.2012
 05.06.2012
-05.06.2012
+05.11.2024
 20.10.2015
 20.10.2015
 
 Inkrafttreten
-01.01.2008
-01.08.2016
-01.08.2016
-01.07.2024
-01.07.2024
-01.07.2024
-01.08.2016
-01.08.2016
-01.01.2018
-01.01.2018
-01.07.2024
-01.08.2016
-01.07.2024
-01.07.2024
-01.07.2024
-01.07.2024
-01.07.2024
-01.07.2024
-01.07.2024
-01.07.2024
-01.07.2024
-01.07.2024
-01.07.2024
-01.01.2008
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
@@ -1447,58 +2077,46 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2025
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2013
 01.08.2016
+01.08.2025
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2025
+01.08.2025
 01.01.2011
 01.01.2008
 01.08.2016
+01.08.2025
+01.08.2013
+01.08.2025
 01.08.2013
 01.08.2013
-01.08.2013
+01.08.2025
 01.08.2016
 01.08.2016
 
 Änderung
-Erstfassung
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 eingefügt
 geändert
 eingefügt
@@ -1508,6 +2126,8 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1525,42 +2145,28 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
 
 AGS Fundstelle
-2007 S. 289
-2016/3-02
-2016/3-02
-2024/04-01
-2024/04-01
-2024/04-01
-2016/3-02
-2016/3-02
-2017/8-02
-2017/8-02
-2024/04-01
-2016/3-02
-2024/04-01
-2024/04-01
-2024/04-01
-2024/04-01
-2024/04-01
-2024/04-01
-2024/04-01
-2024/04-01
-2024/04-01
-2024/04-01
-2024/04-01
-2007 S. 332
-2016/3-02
-2016/3-02
-2016/3-02
-2016/3-02
 2016/3-02
 2016/3-02
 2016/3-02
@@ -1571,31 +2177,41 @@ AGS Fundstelle
 2016/3-02
 2016/3-02
 2016/3-02
+2025/04-04
 2016/3-02
 2016/3-02
 2016/3-02
 2016/3-02
 2013/1-09
 2016/3-02
+2025/04-04
 2016/3-02
 2016/3-02
 2016/3-02
 2016/3-02
 2016/3-02
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
+2025/04-04
 2016/3-02
 2016/3-02
 2016/3-02
+2025/04-04
+2025/04-04
 2010/5-03
 2007 S. 333
 2016/3-02
+2025/04-04
+2013/1-09
+2025/04-04
 2013/1-09
 2013/1-09
-2013/1-09
+2025/04-04
 2016/3-02
 2016/3-02
-
-23
-
-422.200
-
-24
