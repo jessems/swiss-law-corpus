@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.113.1"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2021-11-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.113.1/versions/5138/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.113.1/versions/5549/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16466"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Berufsmaturität
 
-Vom 05.06.2013 (Stand 01.11.2021)
+Vom 05.06.2013 (Stand 01.08.2025)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 
@@ -33,6 +33,8 @@ erlässt:
 
 <sup>1</sup> In den Berufsmaturitätsunterricht während der beruflichen Grundbildung (BM 1) wird aufgenommen, wer zum Zeitpunkt des Antritts über einen gültigen Lehrvertrag verfügt und die Aufnahmebedingungen erfüllt.\*
 
+<sup>1<sup>bis</sup></sup> Lernende im 1. Jahr der beruflichen Grundbildung ohne Berufsmaturität, welche die Aufnahmebedingungen für die BM 1 vor Antritt der beruflichen Grundbildung erfüllt haben, können auf Antrag und mit schriftlicher Zustimmung des Lehrbetriebs bis zum 31. Oktober in die BM 1 aufgenommen werden.\*
+
 <sup>2</sup> In die Berufsmaturitätslehrgänge nach Abschluss der beruflichen Grundbildung (BM 2) wird aufgenommen, wer über ein eidgenössisches Fähigkeitszeugnis (EFZ) verfügt und die Aufnahmebedingungen erfüllt.\*
 
 ###### § 3 Aufnahme ohne Prüfung
@@ -41,13 +43,13 @@ erlässt:
 
 <sup>2</sup> In die BM 2 wird prüfungsfrei aufgenommen, wer die folgenden Aufnahmebedingungen erfüllt:\*
 
-- a)\* Für die Berufsmaturitätsausrichtung Wirtschaft und Dienstleistungen (Typ Wirtschaft):
-  -  Gelernte Berufsleute mit EFZ als Kauffrau oder Kaufmann mit erweiterter Grundbildung (E-Profil): Schulische Gesamtnote von mindestens 4.7;
-  -  Gelernte Berufsleute mit anderem EFZ: Notendurchschnitt von mindestens 5.0.
-  -  Lernende Kauffrau oder Kaufmann EFZ mit erweiterter Grundbildung (E-Profil): Zeugnisnoten des 5. Semesters in den Fächern Deutsch (Gewichtung 1/5), Französisch (Gewichtung 1/5), Wirtschaft und Gesellschaft (Gewichtung 2/5) und Englisch (Gewichtung 1/5, Fachnote) mit einem Notendurchschnitt von mindestens 4.8.
+- a)\* Gelernte Berufsleute EFZ mit einem Notendurchschnitt von mindestens 5.0.
   -  …
-- b)\* Für die Berufsmaturitätsausrichtung Wirtschaft und Dienstleistungen (Typ Dienstleistungen) und alle anderen Berufsmaturitätsausrichtungen: Gelernte Berufsleute mit EFZ: Notendurchschnitt von mindestens 5.0.
-- c)\* Für die Berufsmaturitätsausrichtung Wirtschaft und Dienstleistungen (Typ Dienstleistungen): Lernende Detailhandelsfachfrau oder Detailhandelsfachmann EFZ: Zeugnisnoten des 5. Semesters in den Fächern Deutsch (Gewichtung 1/4), Französisch (Gewichtung 1/4), Englisch (Gewichtung 1/4) und Betriebswirtschaft (Gewichtung 1/4) mit einem Notendurchschnitt von mindestens 5.0.
+  -  …
+  -  …
+  -  …
+- b)\* Lernende Berufsleute EFZ, die direkt nach Erlangung des EFZ die BM 2 absolvieren wollen und einen Notendurchschnitt von mindestens 5.0 in den schulischen Noten (ohne Sportnoten) der ersten 5 Semester (3-jährige Lehre) beziehungsweise der ersten 7 Semester (4-jährige Lehre) aufweisen.
+- c)\* …
 
 Die Bestimmungen von § 3 Absatz 2 gelten unter Vorbehalt von § 27 Absatz 1 dieses Erlasses.
 
@@ -269,6 +271,13 @@ GS 2013, 21
 | 26.10.2021 | 01.11.2021 | § 27 | eingefügt | GS 2021, 49 |
 | 05.11.2021 | 01.11.2021 | § 3 Abs. 2, a), 4. | aufgehoben | GS 2021, 51 |
 | 05.11.2021 | 01.11.2021 | § 3 Abs. 2, c) | eingefügt | GS 2021, 51 |
+| 01.07.2025 | 01.08.2025 | § 2 Abs. 1<sup>bis</sup> | eingefügt | GS 2025, 19 |
+| 01.07.2025 | 01.08.2025 | § 3 Abs. 2, a) | geändert | GS 2025, 19 |
+| 01.07.2025 | 01.08.2025 | § 3 Abs. 2, a), 1. | aufgehoben | GS 2025, 19 |
+| 01.07.2025 | 01.08.2025 | § 3 Abs. 2, a), 2. | aufgehoben | GS 2025, 19 |
+| 01.07.2025 | 01.08.2025 | § 3 Abs. 2, a), 3. | aufgehoben | GS 2025, 19 |
+| 01.07.2025 | 01.08.2025 | § 3 Abs. 2, b) | geändert | GS 2025, 19 |
+| 01.07.2025 | 01.08.2025 | § 3 Abs. 2, c) | aufgehoben | GS 2025, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -276,18 +285,25 @@ GS 2013, 21
 |---|---|---|---|---|
 | Erlass | 05.06.2013 | 01.01.2014 | Erstfassung | GS 2013, 21 |
 | § 2 Abs. 1 | 26.10.2021 | 01.11.2021 | geändert | GS 2021, 49 |
+| § 2 Abs. 1<sup>bis</sup> | 01.07.2025 | 01.08.2025 | eingefügt | GS 2025, 19 |
 | § 2 Abs. 2 | 26.10.2021 | 01.11.2021 | geändert | GS 2021, 49 |
 | § 3 Abs. 1 | 26.10.2021 | 01.11.2021 | geändert | GS 2021, 49 |
 | § 3 Abs. 2 | 26.10.2021 | 01.11.2021 | geändert | GS 2021, 49 |
 | § 3 Abs. 2, a) | 26.10.2021 | 01.11.2021 | geändert | GS 2021, 49 |
+| § 3 Abs. 2, a) | 01.07.2025 | 01.08.2025 | geändert | GS 2025, 19 |
 | § 3 Abs. 2, a), 1. | 26.10.2021 | 01.11.2021 | eingefügt | GS 2021, 49 |
+| § 3 Abs. 2, a), 1. | 01.07.2025 | 01.08.2025 | aufgehoben | GS 2025, 19 |
 | § 3 Abs. 2, a), 2. | 26.10.2021 | 01.11.2021 | eingefügt | GS 2021, 49 |
+| § 3 Abs. 2, a), 2. | 01.07.2025 | 01.08.2025 | aufgehoben | GS 2025, 19 |
 | § 3 Abs. 2, a), 3. | 26.10.2021 | 01.11.2021 | eingefügt | GS 2021, 49 |
+| § 3 Abs. 2, a), 3. | 01.07.2025 | 01.08.2025 | aufgehoben | GS 2025, 19 |
 | § 3 Abs. 2, a), 4. | 26.10.2021 | 01.11.2021 | eingefügt | GS 2021, 49 |
 | § 3 Abs. 2, a), 4. | 05.11.2021 | 01.11.2021 | aufgehoben | GS 2021, 51 |
 | § 3 Abs. 2, b) | 31.03.2015 | 01.08.2015 | geändert | GS 2015, 14 |
 | § 3 Abs. 2, b) | 26.10.2021 | 01.11.2021 | geändert | GS 2021, 49 |
+| § 3 Abs. 2, b) | 01.07.2025 | 01.08.2025 | geändert | GS 2025, 19 |
 | § 3 Abs. 2, c) | 05.11.2021 | 01.11.2021 | eingefügt | GS 2021, 51 |
+| § 3 Abs. 2, c) | 01.07.2025 | 01.08.2025 | aufgehoben | GS 2025, 19 |
 | § 3 Abs. 3 | 31.03.2015 | 01.08.2015 | eingefügt | GS 2015, 14 |
 | § 3 Abs. 3 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021, 49 |
 | § 5 Abs. 2 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021, 49 |
