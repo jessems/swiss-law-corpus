@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2024-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/8095/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/8300/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la classification des fonctions du personnel de l'Etat
 
-du 29.11.2022 (version entrée en vigueur le 01.12.2024)
+du 29.11.2022 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -61,7 +61,7 @@ Arrête:
 
 ###### Art. 7 Modification de la classification
 
-<sup>1</sup> Les modifications de la classification telle qu'elle résulte du tableau de classification et des directives adoptées par le Conseil d'Etat sont soumises à la procédure prévue par le RECF.
+<sup>1</sup> Les modifications de la classification telle qu'elle résulte du tableau de classification et des directives adoptées par le Conseil d'Etat sont soumises à la procédure prévue par le RECF[^1].
 
 # A1 ANNEXE 1 – Classification des fonctions: explications préliminaires
 
@@ -92,7 +92,7 @@ Arrête:
   -  Ecoles professionnelles (EP)
   -  Ecoles supérieures (ES)
   -  Hautes écoles spécialisées (HEG-FR, HETS-FR, HEIA-FR, HEdS-FR)
-  -  Haute Ecole pédagogique Fribourg (HEP-PH FR)
+  -  …
   -  Ecoles du degré secondaire supérieur (DSS)
   -  Consultant/e/s – Inspectorat scolaire
   -  Conservatoire de Fribourg (COF)
@@ -163,10 +163,6 @@ Arrête:
 **HEG-FR** Haute Ecole de gestion Fribourg
 
 **HEIA-FR** Haute Ecole d'ingénierie et d'architecture Fribourg
-
-**HEP** Haute Ecole pédagogique
-
-**HEP-PH FR** Haute Ecole pédagogique Fribourg
 
 **HES** Hautes écoles spécialisées
 
@@ -525,22 +521,11 @@ Arrête:
 | 3 40 130 | Maître/sse d'enseignement HES | 25 |  |
 | 3 40 150 | Professeur/e HES assistant/e | 25 |  |
 | 3 40 170 | Professeur/e HES associé/e | 26–27 |  |
-| 3 40 190 | Professeur/e HES ordinaire | 28 + indemnité[^1] |  |
+| 3 40 190 | Professeur/e HES ordinaire | 28 + indemnité[^2] |  |
 
-### 3 45 Haute Ecole pédagogique Fribourg (HEP-PH FR)
+### 3 45 …
 
-###### Art. A2-19
-
-<sup>1</sup> La classification des fonctions du personnel de l'Etat du domaine «Enseignement» est la suivante pour le sous-domaine «Haute Ecole pédagogique Fribourg (HEP-PH FR)»:
-
-| Codes | Fonctions | Classes | Statut |
-|---|---|---|---|
-| 3 45 080 | Doyen/ne HEP | 28–29 |  |
-| 3 45 110 | Chargé/e de cours HEP | 23–25 |  |
-| 3 45 130 | Maître/sse d'enseignement HEP | 25 |  |
-| 3 45 150 | Professeur/e HEP assistant/e | 25 |  |
-| 3 45 170 | Professeur/e HEP associé/e | 26–27 |  |
-| 3 45 190 | Professeur/e HEP ordinaire | 28 |  |
+###### Art. A2-19 …
 
 ### 3 50 Ecoles du degré secondaire supérieur (DSS)
 
@@ -1040,6 +1025,9 @@ Arrête:
 | 12.12.2023 | Art. A2-40 al. 1, Tableau, "5 60 440" | abrogé | 01.01.2024 | 2023_118 |
 | 12.12.2023 | Art. A2-40 al. 1, Tableau, "5 60 490" | abrogé | 01.01.2024 | 2023_118 |
 | 12.12.2023 | Art. A2-40 al. 1, Tableau, "5 60 510" | abrogé | 01.01.2024 | 2023_118 |
+| 13.11.2024 | Art. A1-1 al. 1, 3 00, 3 45 | abrogé | 01.08.2025 | 2024_090 |
+| 13.11.2024 | Section 3 45 | abrogé | 01.08.2025 | 2024_090 |
+| 13.11.2024 | Art. A2-19 | abrogé | 01.08.2025 | 2024_090 |
 | 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 020" | introduit | 01.12.2024 | 2024_090 |
 | 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 040" / "Fonctions" | modifié | 01.12.2024 | 2024_090 |
 | 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 040" / "Classes" | modifié | 01.12.2024 | 2024_090 |
@@ -1049,6 +1037,7 @@ Arrête:
 | 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 140" | abrogé | 01.12.2024 | 2024_090 |
 | 13.11.2024 | Art. A2-23 al. 1, Tableau, "3 80 150" / "Fonctions" | modifié | 01.12.2024 | 2024_090 |
 | 10.12.2024 | Art. A2-23 al. 1, Tableau, "3 80 020" / "Classes" | modifié | 01.12.2024 | 2024_105 |
+| 17.06.2025 | Art. A1-2 al. 1 | modifié | 01.08.2025 | 2025_038 |
 
 # Tableau des modifications – Par article
 
@@ -1056,7 +1045,9 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 29.11.2022 | 01.01.2023 | 2022_122 |
 | Art. A1-1 al. 1, 3 00, 3 30 | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A1-1 al. 1, 3 00, 3 45 | abrogé | 13.11.2024 | 01.08.2025 | 2024_090 |
 | Art. A1-2 al. 1 | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A1-2 al. 1 | modifié | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. A2-1 al. 1 | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-1 al. 1, Tableau, "1 10 210" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-1 al. 1, Tableau, "1 10 230" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
@@ -1090,6 +1081,8 @@ Arrête:
 | Art. A2-16 al. 1, Tableau, "3 30 070" / "Fonctions" | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-16 al. 1, Tableau, "3 30 070" / "Classes" | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-16 al. 1, Tableau, "3 30 110" / "Fonctions" | modifié | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Section 3 45 | abrogé | 13.11.2024 | 01.08.2025 | 2024_090 |
+| Art. A2-19 | abrogé | 13.11.2024 | 01.08.2025 | 2024_090 |
 | Art. A2-21 al. 1, Tableau, "3 60 090" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-23 al. 1, Tableau, "3 80 020" | introduit | 13.11.2024 | 01.12.2024 | 2024_090 |
 | Art. A2-23 al. 1, Tableau, "3 80 020" / "Classes" | modifié | 10.12.2024 | 01.12.2024 | 2024_105 |
@@ -1119,4 +1112,5 @@ Arrête:
 | Art. A2-40 al. 1, Tableau, "5 60 490" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-40 al. 1, Tableau, "5 60 510" | abrogé | 12.12.2023 | 01.01.2024 | 2023_118 |
 
-[^1]: Voir le règlement de la HES-SO//FR sur l'accès à la fonction de professeur‑e HES ordinaire pour le corps professoral de la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//FR).
+[^1]: RSF 122.72.22
+[^2]: Voir le règlement de la HES-SO//FR sur l'accès à la fonction de professeur‑e HES ordinaire pour le corps professoral de la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//FR).
