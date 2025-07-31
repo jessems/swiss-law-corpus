@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.401"
 title: "Vollzugsverordnung zur Personalverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://zh.odat.ch/cc/181.401-127.html"
+version: "2025-08-01"
+source: "https://zh.odat.ch/cc/181.401-130.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23851"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -1291,17 +1291,19 @@ Für Arbeitszeit, die über die zeitliche Beanspruchung gemäss § 131 Abs. 2 hi
 
 <sup>5</sup> Die Anstellungsinstanzen können weitere Regelungen zur flexiblen Gestaltung der Arbeitszeit sowie zur Beschäftigungssicherung erlassen.
 
-###### § 137 Katechetinnen und Katecheten
+###### § 137[^22] Katechetinnen und Katecheten
 
 <sup>1</sup> Die Arbeitszeit von Angestellten im katechetischen Dienst richtet sich nach der ordnungsgemässen Erfüllung der Unterrichtsverpflichtung im Rahmen der religionspädagogischen Module, nach den weiteren Berufspflichten sowie nach der obligatorischen und freiwilligen Weiterbildung[^13].
 
-<sup>2</sup> Die Unterrichtsverpflichtung für ein volles Pensum umfasst 28 Wochenlektionen. Eine Lektion dauert 45 Minuten.
+<sup>2</sup> Die Unterrichtsverpflichtung für ein volles Pensum umfasst 20 Wochenlektionen. Sie entspricht einem vollen Pensum von brutto 2184 Stunden (52 Wochen × 42 Stunden). Eine Lektion dauert 45 Minuten.
 
 <sup>3</sup> Die Unterrichtsvorbereitung, die Zusammenarbeit in der Kirchgemeinde, mit den Eltern und anderen Erziehungsberechtigten sowie mit der Kirchenpflege und die Erledigung administrativer Arbeiten finden unabhängig vom Pensum in der unterrichtsfreien Zeit statt und bilden Bestandteile der Lektionen gemäss Abs. 2.
 
 <sup>4</sup> Die Weiterbildung[^13] ausserhalb der Unterrichtszeit im Umfang von bis zu vier Wochen pro Jahr berechtigt zu keinen zusätzlichen Lohnansprüchen.
 
-<sup>5</sup> §§ 136, 139 Abs. 2–4 und 140–151 sind nicht anwendbar.
+<sup>5</sup> Die Kirchgemeinden legen die Anzahl und die zeitliche Gestaltung der religionspädagogischen Module für das folgende Schuljahr jeweils bis zum 30. April fest und teilen die Stellenpensen zu. Eine Erhöhung des Pensums ist nur mit Zustimmung der Angestellten möglich. Unterschreitet das zugeteilte Stellenpensum den Beschäftigungsgrad gemäss der bestehenden Anstellungsverfügung, sind die Bestimmungen über die Beendigung des Anstellungsverhältnisses anwendbar.
+
+<sup>6</sup> §§ 136, 139 Abs. 2–4 und 140–151 sind nicht anwendbar.
 
 ###### § 138 Ruhetage – a. Grundsatz
 
@@ -1571,7 +1573,7 @@ Die Anstellungsinstanz legt den Zeitpunkt einer gemäss § 155 Abs. 1 und 2 bewi
 
 <sup>2</sup> Die Anstellungsinstanz legt im Einzelfall fest, welche Sachleistungen gemäss § 158 a Abs. 1 lit. e sie im Rahmen einer Weiterbildung gewährt.
 
-###### § 160a[^22] h. Umfang
+###### § 160a[^23] h. Umfang
 
 <sup>1</sup> Die Anstellungsinstanz beteiligt sich im Rahmen der Ansätze gemäss § 160 Abs. 1 an den Kosten einer Weiterbildung:
 
@@ -1651,7 +1653,7 @@ Der Kirchenrat bezeichnet eine Stelle, die Pfarrerinnen, Pfarrer und Angestellte
 - a. ein Plan vorliegt, aus dem sich die Inhalte und der zeitliche Ablauf des Weiterbildungsurlaubs ergeben,
 - b. die Inhalte des Weiterbildungsurlaubs sich auf die Handlungsfelder gemäss Art. 29 Abs. 1 der Kirchenordnung beziehen,
 - c. die Erfüllung der Weiterbildungspflicht gemäss § 163 Abs. 5 nachgewiesen ist,
-- d. Pfarrerinnen und Pfarrer, die über ein Wahlfähigkeitszeugnis gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^23] verfügen, die Weiterbildung in den ersten Amtsjahren besucht haben,
+- d. Pfarrerinnen und Pfarrer, die über ein Wahlfähigkeitszeugnis gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^24] verfügen, die Weiterbildung in den ersten Amtsjahren besucht haben,
 - e. das Einverständnis der Kirchenpflege zum beantragten Zeitpunkt des Weiterbildungsurlaubs vorliegt.
 
 <sup>3</sup> Pfarrerinnen und Pfarrer legen dem Gesuch für einen Weiterbildungsurlaub neben den Unterlagen gemäss Abs. 2 einen Vorschlag für die Regelung der Stellvertretung bei.
@@ -1700,7 +1702,7 @@ Der Kirchenrat bezeichnet eine Stelle, die Pfarrerinnen, Pfarrer und Angestellte
 
 <sup>5</sup> Ein Weiterbildungsurlaub beginnt unter Vorbehalt des tageweisen Bezugs gemäss § 165 Abs. 4 am ersten Tag eines Monats.
 
-<sup>6</sup> Die Anstellungsinstanz regelt die Stellvertretung während eines Weiterbildungsurlaubs. Diese erfolgt in erster Linie in kollegialer Absprache. Ist dies nicht möglich, so trägt die Anstellungsinstanz die Kosten der Stellvertretung.[^22]
+<sup>6</sup> Die Anstellungsinstanz regelt die Stellvertretung während eines Weiterbildungsurlaubs. Diese erfolgt in erster Linie in kollegialer Absprache. Ist dies nicht möglich, so trägt die Anstellungsinstanz die Kosten der Stellvertretung.[^23]
 
 <sup>7</sup> Während des Weiterbildungsurlaubs wird die Lohnzahlung weitergeführt. Pfarrerinnen, Pfarrern und Angestellten bleiben Rechte und Pflichten in Bezug auf das Pfarrhaus, die Pfarrwohnung oder die Dienstwohnung gewahrt.
 
@@ -1714,7 +1716,7 @@ Der Kirchenrat bezeichnet eine Stelle, die Pfarrerinnen, Pfarrer und Angestellte
 
 <sup>3</sup> Spesen im Zusammenhang mit Weiterbildungen im Rahmen oder während des Weiterbildungsurlaubs werden gemäss § 161 vergütet.
 
-###### § 169[^24]
+###### § 169[^25]
 
 # 10. Abschnitt: Weitere Rechte und Pflichten
 
@@ -1739,7 +1741,7 @@ Der Kirchenrat bezeichnet eine Stelle, die Pfarrerinnen, Pfarrer und Angestellte
 
 <sup>3</sup> Der Kirchenrat erlässt Bestimmungen über die Nutzung von Pfarrhäusern und Pfarrwohnungen durch in einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer.
 
-<sup>4</sup> Die Kirchenpflegen regeln die Nutzung von Dienstwohnungen durch ihre Angestellten. Soweit sie keine Regelungen treffen, sind die Bestimmungen die Bestimmungen des Obligationenrechts[^25] über die Miete anwendbar.
+<sup>4</sup> Die Kirchenpflegen regeln die Nutzung von Dienstwohnungen durch ihre Angestellten. Soweit sie keine Regelungen treffen, sind die Bestimmungen die Bestimmungen des Obligationenrechts[^26] über die Miete anwendbar.
 
 ###### § 172 Betriebliches Vorschlagswesen
 
@@ -1771,7 +1773,7 @@ Die Anstellungsinstanz kann Pfarrerinnen, Pfarrern und Angestellten für Vorschl
 
 <sup>3</sup> Einkünfte aus öffentlichen Ämtern, die abzüglich von Spesenentschädigungen den Betrag von insgesamt 8000 Franken im Jahr übersteigen, sind der Anstellungsinstanz abzuliefern, ausser wenn die beanspruchte Arbeitszeit ausgeglichen wird.
 
-###### § 175a[^26] c. Abrechnung
+###### § 175a[^27] c. Abrechnung
 
 <sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte, die für die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes gemäss §§ 94 Abs. 2, 95 Abs. 1 sowie 96 Abs. 1 und 3 PVO eine Bewilligung benötigen, reichen der Anstellungsinstanz jährlich bis Ende Februar eine Abrechnung über die im Vorjahr aus Nebenbeschäftigungen und öffentlichen Ämtern je erzielten Einkünfte und bezogenen Spesenentschädigungen ein.
 
@@ -1957,7 +1959,7 @@ Die Angestellten der Gesamtkirchlichen Dienste sowie die Pfarrerinnen und Pfarre
 
 <sup>2</sup> Beschlüsse des Kirchenrates und der Landeskirche betreffend die für die Angestellten der Gesamtkirchlichen Dienste sowie die Pfarrerinnen und Pfarrer in Institutionen zuständige Einrichtung der beruflichen Vorsorge bedürfen der Zustimmung der Personalvertretung.
 
-# 13.[^27] Abschnitt: Vollzug des Personalrechts
+# 13.[^28] Abschnitt: Vollzug des Personalrechts
 
 ###### § 189 Einheitliche Anwendung des Personalrechts
 
@@ -1974,7 +1976,7 @@ Dem Kirchenrat obliegen in Bezug auf den Vollzug des landeskirchlichen Personalr
 
 Der Kirchenrat kann die Lohnadministration für andere Anstellungsinstanzen übernehmen. Er setzt die von diesen zu leistende Entschädigung fest.
 
-# 14.[^27] Abschnitt: Besondere Bestimmungen für einzelne Personalgruppen
+# 14.[^28] Abschnitt: Besondere Bestimmungen für einzelne Personalgruppen
 
 ## A. Angestellte in den Gemeindediensten
 
@@ -2000,17 +2002,17 @@ Der Kirchenrat kann die Lohnadministration für andere Anstellungsinstanzen übe
 
 ###### § 194 Lernende
 
-<sup>1</sup> Lehrstellen gemäss der Bundesgesetzgebung über die Berufsbildung[^28] werden mit dem Stellenplan festgesetzt.
+<sup>1</sup> Lehrstellen gemäss der Bundesgesetzgebung über die Berufsbildung[^29] werden mit dem Stellenplan festgesetzt.
 
 <sup>2</sup> Die Anstellung erfolgt durch die Anstellungsinstanz. Diese setzt die Löhne für die Lernenden nach ortsüblichen Ansätzen fest.
 
-<sup>3</sup> Der Lehrvertrag untersteht vorbehältlich der zwingenden Bestimmungen des Schweizerischen Obligationenrechts[^25] dem öffentlichen Recht.
+<sup>3</sup> Der Lehrvertrag untersteht vorbehältlich der zwingenden Bestimmungen des Schweizerischen Obligationenrechts[^26] dem öffentlichen Recht.
 
 ###### § 195 Gastwirtschaftsbetriebe
 
 Kirchgemeinden, die über einen Gastwirtschaftsbetrieb verfügen, können die im Gastwirtschaftsbereich tätigen Angestellten hinsichtlich Beginn und Beendigung des Arbeitsverhältnisses, Lohn, Arbeitszeit und Freizeit den Bestimmungen des Landes-Gesamtarbeitsvertrages für das Gastgewerbe unterstellen.
 
-# 15.[^27] Abschnitt: Übergangs- und Schlussbestimmungen
+# 15.[^28] Abschnitt: Übergangs- und Schlussbestimmungen
 
 ###### § 196 Anpassungen – a. Bestehende Arbeitsverhältnisse
 
@@ -2024,7 +2026,7 @@ Kirchgemeinden, die über einen Gastwirtschaftsbetrieb verfügen, können die im
 
 Die Anstellungsinstanzen passen bestehende Personalakten und Personaldossiers binnen dreier Jahre ab Inkrafttreten dieser Verordnung an die Bestimmungen gemäss §§ 32 und 33 an.
 
-###### § 197a[^26] Einkünfte aus Nebenbeschäftigungen und öffentlichen Ämtern
+###### § 197a[^27] Einkünfte aus Nebenbeschäftigungen und öffentlichen Ämtern
 
 <sup>1</sup> Die Abrechnung über Einkünfte aus Nebenbeschäftigungen und öffentlichen Ämtern erfolgt für die im Vorjahr erzielten Einkünfte erstmals im Jahr 2015 gemäss § 175 a.
 
@@ -2046,7 +2048,7 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 Es werden aufgehoben:
 
 - a. §§ 11 und 13 der Verordnung über die reformierte Spitalseelsorge vom 26. Juni 2002,
-- b. § 41 der Verordnung über die religionspädagogischen Angebote vom 30. Januar 2008[^29].
+- b. § 41 der Verordnung über die religionspädagogischen Angebote vom 30. Januar 2008[^30].
 
 ###### § 200 Inkrafttreten
 
@@ -2070,6 +2072,12 @@ Der Anspruch gemäss § 82 Abs. 2 besteht ab dem Zeitpunkt des Inkrafttretens de
 
 - I. Auf Weiterbildungsurlaube, die im Zeitpunkt des Inkrafttretens dieser Änderung der Vollzugsverordnung zur Personalverordnung gemäss § 167 Abs. 2 beantragt sind, bleiben §§ 165 Abs. 1 lit. a und 166 Abs. 1 lit. a in der Fassung vom 6. Juli 2011 anwendbar.
 - II. Auf Weiterbildungsurlaube, die im Zeitpunkt des Inkrafttretens dieser Änderung der Vollzugsverordnung zur Personalverordnung gemäss § 167 Abs. 3 beantragt sind, ist § 167 Abs. 2 nicht anwendbar.
+
+# Übergangsbestimmung zur Änderung vom 7. Mai 2025
+
+(OS 80, 162)
+
+Die Kirchgemeinden setzen § 137 Abs. 2 Sätze 1 und 2 spätestens binnen zweier Jahre nach dem Inkrafttreten dieser Bestimmung um.
 
 # Anhang 1: Einreihungsplan
 
@@ -2377,7 +2385,7 @@ Mitglied des Kirchenrates
 
 Kirchenratspräsident/in
 
-# Anhang 2: Beträge der Lohnklassen[^30]
+# Anhang 2: Beträge der Lohnklassen[^31]
 
 | **LK** |  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2461,7 +2469,7 @@ Kirchenratspräsident/in
 | <sup>2</sup> B1 0 84 804 84 804 | 90 212 | 96 129 | 101 754 | 108 783 | 116 406 | 123 819 | 132 722 | 142 310 | 152 610 | 163 658 |
 | <sup>1</sup> AS 82 769 82 769 | 88 047 | 93 822 | 99 312 | 106 173 | 113 612 | 120 846 | 129 536 | 138 894 | 148 948 | 159 729 |
 
-# Anhang 3: Beträge der Lohnklassen 16 und 17 für Pfarrerinnen und Pfarrer in den Kirchgemeinden und in Institutionen[^30]
+# Anhang 3: Beträge der Lohnklassen 16 und 17 für Pfarrerinnen und Pfarrer in den Kirchgemeinden und in Institutionen[^31]
 
 | LK | 16 | 17 |
 |---|---|---|
@@ -2528,14 +2536,15 @@ Kirchenratspräsident/in
 [^19]: SR 822.11; Art. 35 ff.
 [^20]: LS 181.402.
 [^21]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 272; ABl 2016-06-10). In Kraft seit 1. September 2016.
-[^22]: Eingefügt durch B vom 20. September 2017 (OS 72, 604; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
-[^23]: LS 181.41.
-[^24]: Aufgehoben durch V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
-[^25]: SR 220.
-[^26]: Eingefügt durch V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
-[^27]: Nummerierung gemäss B vom 1. Juni 2016 (OS 71, 272; ABl 2016-06-10). In Kraft seit 1. September 2016.
-[^28]: SR 412.10 ff.
-[^29]: LS 181.17.
-[^30]: Fassung gemäss B vom 29. November 2023 (OS 78, 541). In Kraft seit 1. Januar 2024.
-[^31]: Nummerierung gemäss V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
-[^32]: Fassung gemäss B vom 28. November 2018 (OS 74, 12). In Kraft seit 1. Januar 2019.
+[^22]: Fassung gemäss B vom 7. Mai 2025 (OS 80, 162; ABl 2025-05-16). In Kraft seit 1. August 2025.
+[^23]: Eingefügt durch B vom 20. September 2017 (OS 72, 604; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
+[^24]: LS 181.41.
+[^25]: Aufgehoben durch V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
+[^26]: SR 220.
+[^27]: Eingefügt durch V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
+[^28]: Nummerierung gemäss B vom 1. Juni 2016 (OS 71, 272; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^29]: SR 412.10 ff.
+[^30]: LS 181.17.
+[^31]: Fassung gemäss B vom 29. November 2023 (OS 78, 541). In Kraft seit 1. Januar 2024.
+[^32]: Nummerierung gemäss V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
+[^33]: Fassung gemäss B vom 28. November 2018 (OS 74, 12). In Kraft seit 1. Januar 2019.
