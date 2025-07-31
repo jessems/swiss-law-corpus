@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220532/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/260117/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 415.0.11
 Règlement relatif au personnel enseignant de la Direction de
 la formation et des affaires culturelles (RPEns)
-du 14.03.2016 (version entrée en vigueur le 01.02.2022)
+du 14.03.2016 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers) et son règlement du 17 décembre 2002 (RPers);
@@ -38,7 +38,8 @@ Ce règlement s'applique au personnel enseignant dépendant de la Direction
 de la formation et des affaires culturelles (ci-après: la Direction) et qui est
 soumis à la législation sur le personnel de l'Etat.
 2
-Les membres du corps professoral de l'Université et de la Haute Ecole pédagogique ne sont pas soumis à ce règlement.
+Les membres du corps professoral de l'Université de Fribourg ne sont pas
+soumis à ce règlement.
 Art. 3
 Personnel enseignant
 1
@@ -68,8 +69,7 @@ Attributions des chef-fe-s de service et délégation de compétences
 1
 Les attributions dévolues aux chef-fe-s de service par les articles 67 al. 1 et
 2, 68 al. 1 let. a, 70 al. 1 let. a pour les congés jusqu'à un jour, 79 al. 2 et 123
-al. 2 RPers sont exercées par la direction de l'établissement scolaire (ci-après:
-la direction d'établissement).
+al. 2 RPers 1) sont exercées par la direction de l'établissement scolaire (ciaprès: la direction d'établissement).
 2
 Les autres attributions dévolues aux chef-fe-s de service par le règlement
 sur le personnel de l'Etat sont exercées par le ou la chef-fe de service concer né-e de la Direction, selon le degré d'enseignement.
@@ -100,6 +100,9 @@ Publication
 La mise au concours est publiée sur le site Internet de la Direction.
 2
 Elle peut être étendue à d'autres sites Internet, à des journaux ou à des revues spécialisées.
+1)
+
+RSF 122.70.11
 
 2
 
@@ -479,16 +482,14 @@ La formation continue prend les formes suivantes:
 a) une partie obligatoire, en principe collective, organisée par la Direction
 ou une institution mandatée par elle, ou par la direction d'établissement;
 le corps enseignant y est astreint, quel que soit le taux d'activité;
-
+b) une partie facultative, choisie individuellement parmi les cours proposés par le service de la formation continue de l'Université de Fribourg
+ou une autre institution de formation agréée par la Direction;
 9
 
 415.0.11
 
 Personnel enseignant – R
 
-b)
-
-une partie facultative, choisie individuellement parmi les cours proposés par le service de la formation continue de la Haute Ecole pédagogique Fribourg ou une autre institution de formation agréée par la Direction;
 c) une partie librement gérée par l'enseignant ou l'enseignante.
 2
 Les enseignants et enseignantes peuvent être autorisés à suivre une formation pendant le temps de classe. Une demande doit être adressée au moins
@@ -527,16 +528,15 @@ et l'enseignant ou l'enseignante.
 3
 Les heures supplémentaires ne peuvent dépasser deux unités d'enseignement
 hebdomadaire et durant une période qui ne peut excéder deux ans.
+4
+Les heures supplémentaires ne peuvent être attribuées au détriment d'un
+poste fixe à temps partiel.
 
 10
 
 415.0.11
 
 Personnel enseignant – R
-
-Les heures supplémentaires ne peuvent être attribuées au détriment d'un
-poste fixe à temps partiel.
-4
 
 Art. 35
 Compensation et rémunération de l'heure supplémentaire
@@ -577,7 +577,12 @@ Le personnel enseignant a droit à sept semaines de vacances au moins.
 Durant la première et/ou la dernière semaine de non-classe de l'été, les enseignants et enseignantes peuvent être astreints à participer à des cours de
 formation continue ou à des réunions organisés par la Direction ou la direction d'établissement.
 3
-L'article 62 RPers n'est pas applicable.
+L'article 62 RPers 2) n'est pas applicable.
+
+2)
+
+RSF 122.70.11
+
 11
 
 415.0.11
@@ -658,7 +663,7 @@ Le déplacement de service est le déplacement effectué par le personnel enseig
 travail autre que les lieux où il enseigne. Sont exceptés les déplacements au
 sein d'un même cercle scolaire primaire.
 2
-Le déplacement de service donne droit à l'indemnité de transport conformément aux articles 122 à 127 RPers.
+Le déplacement de service donne droit à l'indemnité de transport conformément aux articles 122 à 127 RPers 3).
 Art. 45
 
 Trajets aux lieux de travail du personnel enseignant itinérant
@@ -674,21 +679,26 @@ lieux de travail sont tous situés hors de la commune de domicile; les direction
 2
 L'indemnisation se fait par la prise en compte de la durée des trajets dans
 l'horaire d'enseignement et par le versement d'une indemnité de transport.
-Art. 46
-Prise en compte de la durée des trajets
-1
-La durée des trajets est convertie en unités d'enseignement de la façon suivante: (nombre de kilomètres effectués en 1 semaine x 0,5) / (60 km/h).
+
+3)
+
+RSF 122.70.11
+
 13
 
 415.0.11
 
 Personnel enseignant – R
 
+Art. 46
+Prise en compte de la durée des trajets
+1
+La durée des trajets est convertie en unités d'enseignement de la façon suivante: (nombre de kilomètres effectués en 1 semaine x 0,5) / (60 km/h).
 Art. 47
 Montant de l'indemnité
 1
 L'indemnité de transport est calculée selon le barème figurant dans l'annexe
-II RPers.
+II RPers 4).
 7
 
 Prise en compte d'une activité antérieure lors de la fixation du
@@ -713,14 +723,12 @@ Art. 49
 
 Prise en compte d'une activité d'enseignement antérieure dans un
 autre canton ou une institution spécialisée conventionnée
-
+1
 Les années d'enseignement dispensées dans une école publique d'un autre
 canton ou dans une école spécialisée conventionnée sont prises en compte
 aux mêmes conditions que celles qui sont mentionnées à l'article 48, dans la
 mesure où ces années sont attestées par le canton concerné ou par la direction
 de l'institution concernée.
-1
-
 Art. 50
 
 Prise en compte d'une activité d'enseignement antérieure dans
@@ -729,6 +737,9 @@ une école privée
 Les années d'enseignement dispensées dans une école privée peuvent être
 prises en compte. La Direction statue sur la base des diplômes et d'une attestation de travail de l'école privée précisant le type d'enseignement, le degré
 concerné, le taux d'activité et la durée.
+4)
+
+RSF 122.70.11
 
 14
 
@@ -753,7 +764,10 @@ Lors d'un réengagement, la direction d'établissement s'assure de l'actualité
 des connaissances et des compétences de l'enseignant ou de l'enseignante en
 exigeant de sa part, si nécessaire, une formation complémentaire. Les compléments de formation ainsi que les modalités financières font l'objet d'une
 convention entre la Direction et l'enseignant ou l'enseignante.
-8 Traitements du personnel enseignant remplaçant
+8
+
+Traitements du personnel enseignant remplaçant
+
 Art. 53
 
 Classification des traitements des remplaçants et remplaçantes
@@ -826,6 +840,7 @@ classe et le même palier que le degré pour lequel il ou elle est diplômé-e. 
 revanche, son horaire est celui du nouveau degré.
 3
 Lorsqu'un enseignant ou une enseignante enseigne à un degré précédant celui qui correspond à son diplôme, sa rémunération est fixée dans la classe attribuée à la fonction du nouveau degré, le palier acquis étant maintenu. En revanche, son horaire est celui du nouveau degré.
+
 16
 
 415.0.11
@@ -882,6 +897,8 @@ Elément touché
 30.11.2021
 04.03.2022
 04.03.2022
+17.06.2025
+17.06.2025
 
 Acte
 Art. 41
@@ -896,6 +913,8 @@ Art. 14 al. 1, e)
 Art. 14 al. 3
 Titre de l'acte
 Art. 2 al. 1
+Art. 2 al. 2
+Art. 31 al. 1, b)
 
 Type de
 modification
@@ -912,6 +931,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -928,6 +949,8 @@ vigueur
 01.01.2022
 01.02.2022
 01.02.2022
+01.08.2025
+01.08.2025
 
 Source (ROF depuis 2002)
 
@@ -936,10 +959,12 @@ vigueur
 01.03.2016
 01.02.2022
 01.02.2022
+01.08.2025
 01.08.2021
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2025
 01.05.2018
 01.05.2018
 01.05.2018
@@ -962,16 +987,20 @@ Source (ROF depuis 2002)
 2021_158
 2022_026
 2022_026
+2025_038
+2025_038
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Titre de l'acte
 Art. 2 al. 1
+Art. 2 al. 2
 Art. 3 al. 1, b)
 Art. 14 al. 1, d)
 Art. 14 al. 1, e)
 Art. 14 al. 3
+Art. 31 al. 1, b)
 Art. 37
 Art. 38
 Art. 39
@@ -985,7 +1014,9 @@ acte de base
 modifié
 modifié
 modifié
+modifié
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -999,10 +1030,12 @@ Adoption
 14.03.2016
 04.03.2022
 04.03.2022
+17.06.2025
 26.05.2021
 30.11.2021
 30.11.2021
 30.11.2021
+17.06.2025
 17.04.2018
 17.04.2018
 17.04.2018
@@ -1015,10 +1048,12 @@ Adoption
 2016_036
 2022_026
 2022_026
+2025_038
 2021_056
 2021_158
 2021_158
 2021_158
+2025_038
 2018_023
 2018_023
 2018_023

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220532/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/260117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 415.0.11
 Reglement für das Lehrpersonal, das der Direktion für
 Bildung und kulturelle Angelegenheiten untersteht (LPR)
-vom 14.03.2016 (Fassung in Kraft getreten am 01.02.2022)
+vom 14.03.2016 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 17. Oktober 2001 über das Staatspersonal (StPG)
@@ -39,8 +39,7 @@ Geltungsbereich
 Das vorliegende Reglement gilt für das Lehrpersonal, das der Direktion
 für Bildung und kulturelle Angelegenheiten (die Direktion) und der Gesetzgebung über das Staatspersonal untersteht.
 2
-Die Mitglieder des Lehrkörpers der Universität und der Pädagogischen
-Hochschule sind diesem Reglement nicht unterstellt.
+Die Mitglieder des Lehrkörpers der Universität Freiburg sind diesem Reglement nicht unterstellt.
 Art. 3
 Lehrpersonal
 1
@@ -68,7 +67,7 @@ Art. 5
 Befugnisse der Dienstchefinnen und Dienstchefs und Kompetenzübertragung
 1
 Die Befugnisse, die nach den Artikeln 67 Abs. 1 und 2, 68 Abs. 1 Bst. a, 70
-Abs. 1 Bst. a für Urlaube bis zu einem Tag, 79 Abs. 2 und 123 Abs. 2 StPR
+Abs. 1 Bst. a für Urlaube bis zu einem Tag, 79 Abs. 2 und 123 Abs. 2 StPR 1)
 den Dienstchefinnen und Dienstchefs zustehen, werden von der Schulleitung
 ausgeübt.
 2
@@ -97,6 +96,9 @@ Ausschreibung
 Die Stellen werden auf dem Internetportal der Direktion ausgeschrieben.
 2
 Sie können in weiteren Websites, Zeitungen oder Fachzeitschriften ausgeschrieben werden.
+1)
+
+SGF 122.70.11
 
 2
 
@@ -300,7 +302,10 @@ die gleichen Stellungnahmen ein, die für die Anstellung vorgesehen sind.
 
 Lehrpersonal – R
 
-3 Berufsauftrag
+3
+
+Berufsauftrag
+
 Art. 18
 Begriff
 1
@@ -339,6 +344,7 @@ c) Schulleben:
 5–10 %
 d) Weiterbildung:
 3–5 %.
+
 6
 
 415.0.11
@@ -474,13 +480,13 @@ Weiterbildung umfasst die folgenden Formen:
 a) einen verbindlichen Teil, der in der Regel in Kursform von der Direktion, von einer von ihr beauftragten Institution oder von der Schulleitung
 organisiert wird; er ist unabhängig vom Beschäftigungsgrad für alle
 Lehrpersonen verpflichtend;
-b) einen freiwilligen Teil, der individuell aus dem Kursangebot der Weiterbildungsstelle der Pädagogischen Hochschule Freiburg oder einer
-anderen von der Direktion anerkannten Weiterbildungsinstitution
-gewählt wird;
+b) einen freiwilligen Teil, der individuell aus dem Kursangebot der Weiterbildungsstelle der Universität Freiburg oder einer anderen von der
+Direktion anerkannten Weiterbildungsinstitution gewählt wird;
 c) einen von der Lehrperson selbst gestalteten Teil.
 2
 Den Lehrpersonen kann der Besuch einer Weiterbildung während der Unterrichtszeit erlaubt werden. Entsprechende Gesuche sind zwei Monate im
 Voraus an das zuständige Unterrichtsamt zu richten.
+
 9
 
 415.0.11
@@ -573,18 +579,23 @@ Das Lehrpersonal hat Anrecht auf mindestens sieben Wochen Ferien.
 Während der ersten und/oder der letzten Woche der unterrichtsfreien Zeit
 im Sommer können Lehrpersonen zu Weiterbildungskursen und zu Veranstaltungen, die von der Direktion oder von der Schulleitung organisiert werden, aufgeboten werden.
 3
-Artikel 62 StPR ist nicht anwendbar.
-Art. 38
-Ferienanspruch bei Abwesenheit
-1
-Bei Abwesenheit infolge von Krankheit, Unfall, Mutterschaft, Militär-, Zivildienst oder Zivilschutzkurs kann der betreffende Ferienanspruch während
-der unterrichtsfreien Wochen ausgeübt werden.
+Artikel 62 StPR 2) ist nicht anwendbar.
+
+2)
+
+SGF 122.70.11
+
 11
 
 415.0.11
 
 Lehrpersonal – R
 
+Art. 38
+Ferienanspruch bei Abwesenheit
+1
+Bei Abwesenheit infolge von Krankheit, Unfall, Mutterschaft, Militär-, Zivildienst oder Zivilschutzkurs kann der betreffende Ferienanspruch während
+der unterrichtsfreien Wochen ausgeübt werden.
 Art. 39
 
 ...
@@ -621,6 +632,13 @@ Urlaub bei Heirat oder Eintragung einer Partnerschaft
 Der Heiratsurlaub oder der Urlaub bei Eintragung einer Partnerschaft kann
 nur zum Zeitpunkt des betreffenden Ereignisses und an den vorhergehenden
 oder darauffolgenden Tagen bezogen werden.
+
+12
+
+415.0.11
+
+Lehrpersonal – R
+
 Art. 43
 Urlaub nach vollendetem 15. Dienstjahr
 1
@@ -629,20 +647,12 @@ Den Lehrpersonen der obligatorischen Schule wird nach dem vollendeten
 2
 Der Urlaub beträgt, je nach dem Beschäftigungsgrad im 15. Dienstjahr,
 zwei Wochen (zehn Schultage).
-
-12
-
-415.0.11
-
-Lehrpersonal – R
-
+3
 Der Urlaub kann in mehreren Tranchen bezogen werden. Der Zeitpunkt des
 Bezugs wird auf Antrag der Lehrperson von der Schulleitung nach den Bedürfnissen der Schule festgesetzt.
 4
 Bei Aufgabe der Arbeitstätigkeit wird der nicht bezogene Urlaub auf der
 Grundlage des letzten Monatsgehalts im entsprechenden Verhältnis ausbezahlt.
-3
-
 6
 
 Vergütung von Dienstfahrten
@@ -652,7 +662,7 @@ Dienstfahrten
 1
 Als Dienstfahrt gilt die von der Schulleitung angeordnete Fahrt der Lehrperson zu einem anderen Arbeitsort als dem Unterrichtsort. Ausgenommen davon sind die Fahrten innerhalb desselben Primarschulkreises.
 2
-Die Dienstfahrt gibt Anspruch auf Fahrkostenvergütung gemäss den Artikeln 122–127 StPR.
+Die Dienstfahrt gibt Anspruch auf Fahrkostenvergütung gemäss den Artikeln 122–127 StPR 3).
 Art. 45
 
 Fahrkosten der Lehrpersonen der Primarschule mit mehreren
@@ -669,10 +679,9 @@ Art. 46
 Anrechnung der Fahrzeit
 1
 Die Dauer der Fahrten wird wie folgt in Unterrichtseinheiten umgerechnet: (Anzahl zurückgelegte Kilometer in 1 Woche x 0,5) / (60 km/Std).
-Art. 47
-Höhe der Entschädigung
-1
-Die Vergütung der Fahrkosten wird nach der Tabelle in Anhang II StPR berechnet.
+3)
+
+SGF 122.70.11
 
 13
 
@@ -680,6 +689,11 @@ Die Vergütung der Fahrkosten wird nach der Tabelle in Anhang II StPR berechnet.
 
 Lehrpersonal – R
 
+Art. 47
+Höhe der Entschädigung
+1
+Die Vergütung der Fahrkosten wird nach der Tabelle in Anhang II StPR 4)
+berechnet.
 7
 
 Anerkennung einer früheren Tätigkeit bei der Besoldungseinstufung
@@ -714,13 +728,10 @@ Die Direktion entscheidet aufgrund der Diplome und einer schriftlichen
 Arbeitsbestätigung der Privatschule, die über die Art der Unterrichtstätigkeit,
 die Unterrichtsstufe, den Anstellungsgrad und die Anstellungsdauer Auskunft
 gibt.
-Art. 51
-Anerkennung anderer Tätigkeiten
-1
-Berufliche Erfahrungen, die ausserhalb des Unterrichtswesens gesammelt
-wurden und einem Beschäftigungsgrad von mindestens 50 % entsprachen,
-können bei der Festsetzung des Gehalts durch die Gewährung einer bis zu
-drei Gehaltsstufen ebenfalls berücksichtigt werden.
+
+4)
+
+SGF 122.70.11
 
 14
 
@@ -728,16 +739,25 @@ drei Gehaltsstufen ebenfalls berücksichtigt werden.
 
 Lehrpersonal – R
 
+Art. 51
+Anerkennung anderer Tätigkeiten
+1
+Berufliche Erfahrungen, die ausserhalb des Unterrichtswesens gesammelt
+wurden und einem Beschäftigungsgrad von mindestens 50 % entsprachen,
+können bei der Festsetzung des Gehalts durch die Gewährung einer bis zu
+drei Gehaltsstufen ebenfalls berücksichtigt werden.
+2
 Personen, die ihre berufliche Tätigkeit unterbrochen haben, um sich der Erziehung ihrer Kinder zu widmen (bis zum 16. Lebensjahr des jüngsten Kindes), oder die im Rahmen von öffentlichen oder als von öffentlichem Interesse anerkannten Einrichtungen eine Tätigkeit im sozialpädagogischen, soziokulturellen oder humanitären Bereich ausgeübt haben, wird eine Gehaltstufe
 pro drei vollständige Jahre bis zu maximal drei Gehaltsstufen gewährt.
-2
-
 Art. 52
 Ergänzende Ausbildung
 1
 Bei einer Wiederanstellung stellt die Schulleitung sicher, dass die Lehrperson über aktuelle Kenntnisse und Kompetenzen verfügt. Die Schulleitung
 kann, wenn nötig, eine ergänzende Ausbildung verlangen. Ausbildungsergänzungen und die finanziellen Modalitäten werden in einer Vereinbarung zwischen der Direktion und der Lehrperson festgelegt.
-8 Entschädigung von Stellvertretungen
+8
+
+Entschädigung von Stellvertretungen
+
 Art. 53
 
 Einreihung der Gehälter der Stellvertreterinnen
@@ -754,6 +774,13 @@ Dauer bezahlt, die der Anzahl erteilter Unterrichtstage entspricht, zuzüglich
 einer Anzahl Tage, die den Ferienanspruch, die Feiertage und die unterrichtsfreie Zeit berücksichtigt. Die Anzahl Tage, für die der Lohn bezahlt wird,
 wird wie folgt berechnet: (Anzahl erteilter Unterrichtstage x 7 x 52) / (Anzahl
 Schultage des laufenden Schuljahres).
+
+15
+
+415.0.11
+
+Lehrpersonal – R
+
 Art. 54
 Stellvertretungen für eine Dauer von unter drei Monaten
 1
@@ -763,16 +790,7 @@ Lohnklasse wie bisher eingereiht;
 b) Lehrpersonen, die in den Beruf einsteigen oder weniger als drei Jahre
 Unterrichtserfahrung haben, erhalten die der Funktion zugeordnete
 Lohnklasse Stufe 0;
-
-15
-
-415.0.11
-
-Lehrpersonal – R
-
-c)
-
-Lehrpersonen mit drei Jahren und mehr, aber weniger als sechs Jahren
+c) Lehrpersonen mit drei Jahren und mehr, aber weniger als sechs Jahren
 Unterrichtserfahrung erhalten die der Funktion zugeordnete Lohnklasse
 Stufe 4;
 d) Lehrpersonen mit mehr als sechs Jahren Unterrichtserfahrung erhalten
@@ -800,13 +818,6 @@ Art. 56
 Lehrpersonen mit einem Lehrdiplom für eine andere Unterrichtsstufe
 1
 Die Direktion kann Lehrpersonen mit einem für eine andere Schulstufe gültigen Lehrdiplom anstellen.
-2
-Unterrichtet eine Lehrperson auf einer ihrem Diplom nachfolgenden Unterrichtsstufe, so wird das Gehalt in derselben Lohnklasse und Gehaltsstufe festgelegt wie auf der Unterrichtsstufe, für die sie das Diplom besitzt. Die Lektionenzahl richtet sich nach dem Pensum der neuen Unterrichtsstufe.
-3
-Unterrichtet eine Lehrperson mit einem höheren Unterrichtsdiplom in einer
-tieferen Schulstufe, so entspricht ihr Gehalt bei gleicher Gehaltsstufe der
-Funktionsklasse der neuen Unterrichtsstufe. Die Lektionenzahl richtet sich
-nach dem Pensum der neuen Unterrichtsstufe.
 
 16
 
@@ -814,11 +825,21 @@ nach dem Pensum der neuen Unterrichtsstufe.
 
 Lehrpersonal – R
 
+Unterrichtet eine Lehrperson auf einer ihrem Diplom nachfolgenden Unterrichtsstufe, so wird das Gehalt in derselben Lohnklasse und Gehaltsstufe festgelegt wie auf der Unterrichtsstufe, für die sie das Diplom besitzt. Die Lektionenzahl richtet sich nach dem Pensum der neuen Unterrichtsstufe.
+3
+Unterrichtet eine Lehrperson mit einem höheren Unterrichtsdiplom in einer
+tieferen Schulstufe, so entspricht ihr Gehalt bei gleicher Gehaltsstufe der
+Funktionsklasse der neuen Unterrichtsstufe. Die Lektionenzahl richtet sich
+nach dem Pensum der neuen Unterrichtsstufe.
+4
 Nach einer von der Direktion verlangten Zusatzausbildung kann die Lehrperson eine Unterrichtsbewilligung erhalten. Diese Bewilligung kann der
 Person denselben Gehaltsanspruch geben wie dem diplomierten Lehrpersonal.
-4
+2
 
-10 Schlussbestimmungen
+10
+
+Schlussbestimmungen
+
 Art. 57
 Aufhebung bisherigen Rechts
 1
@@ -857,6 +878,8 @@ Beschluss
 30.11.2021
 04.03.2022
 04.03.2022
+17.06.2025
+17.06.2025
 
 Berührtes Element
 Erlass
@@ -872,6 +895,8 @@ Art. 14 Abs. 1, e)
 Art. 14 Abs. 3
 Erlasstitel
 Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 31 Abs. 1, b)
 
 Änderungstyp
 Grunderlass
@@ -887,6 +912,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 Inkrafttreten
 01.03.2016
@@ -902,6 +929,8 @@ Inkrafttreten
 01.01.2022
 01.02.2022
 01.02.2022
+01.08.2025
+01.08.2025
 
 Quelle (ASF seit 2002)
 2016_036
@@ -917,15 +946,19 @@ Quelle (ASF seit 2002)
 2021_158
 2022_026
 2022_026
+2025_038
+2025_038
 
 Inkrafttreten
 01.03.2016
 01.02.2022
 01.02.2022
+01.08.2025
 01.08.2021
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2025
 01.05.2018
 01.05.2018
 01.05.2018
@@ -937,10 +970,12 @@ Quelle (ASF seit 2002)
 2016_036
 2022_026
 2022_026
+2025_038
 2021_056
 2021_158
 2021_158
 2021_158
+2025_038
 2018_023
 2018_023
 2018_023
@@ -953,10 +988,12 @@ Berührtes Element
 Erlass
 Erlasstitel
 Art. 2 Abs. 1
+Art. 2 Abs. 2
 Art. 3 Abs. 1, b)
 Art. 14 Abs. 1, d)
 Art. 14 Abs. 1, e)
 Art. 14 Abs. 3
+Art. 31 Abs. 1, b)
 Art. 37
 Art. 38
 Art. 39
@@ -969,7 +1006,9 @@ Grunderlass
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -983,10 +1022,12 @@ Beschluss
 14.03.2016
 04.03.2022
 04.03.2022
+17.06.2025
 26.05.2021
 30.11.2021
 30.11.2021
 30.11.2021
+17.06.2025
 17.04.2018
 17.04.2018
 17.04.2018
