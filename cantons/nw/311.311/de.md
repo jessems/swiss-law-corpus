@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.311"
 title: "Regionales Schulabkommen Zentralschweiz"
 lang: "de"
-version: "2024-08-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/311.311/versions/1287/show_as_json"
+version: "2025-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/311.311/versions/1367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12952"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Regionales Schulabkommen Zentralschweiz
 
 (RSZ)
 
-vom 19.05.2011 (Stand 01.08.2024)
+vom 19.05.2011 (Stand 01.08.2025)
 
 Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug treffen folgendes Abkommen:
 
@@ -205,7 +205,7 @@ Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug treffe
 |---|---|---|
 | Fachschulen und Höhere Fachschulen, Vollzeitausbildungen | 11'330.– \* | Art. 4 dieser Vereinbarung \* |
 | Fachschulen und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion | 380.– \* | Art. 4 dieser Vereinbarung \* |
-| Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt | Je ECTS-Punkt 1/60 von 25'600.– \* | Interkantonale Fachhochschulvereinbarung \* |
+| Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt | Je ECTS-Punkt 1/60 von 25'800.– \* | Interkantonale Fachhochschulvereinbarung \* |
 
 # A2 Anhang 2: Liste der Schulen
 
@@ -243,6 +243,7 @@ A 2011, 1585, 1587, A 2012, 558
 | 19.02.2024 | 01.08.2024 | Art. 9 | Titel geändert | 2024-008 |
 | 19.02.2024 | 01.08.2024 | Art. 12 Abs. 3 | geändert | 2024-008 |
 | 19.02.2024 | 01.08.2024 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | geändert | 2024-008 |
+| 20.02.2025 | 01.08.2025 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | geändert | 2025-020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -270,6 +271,7 @@ A 2011, 1585, 1587, A 2012, 558
 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | 09.02.2020 | 01.08.2022 | geändert | 2022-014 |
 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | 09.02.2023 | 01.08.2023 | geändert | 2023-010 |
 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | 19.02.2024 | 01.08.2024 | geändert | 2024-008 |
+| Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | 20.02.2025 | 01.08.2025 | geändert | 2025-020 |
 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Anwendbare Wohnsitzregelung" | 06.03.2017 | 01.08.2017 | geändert | A 2017, 500; A 2018, 441 |
 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Anwendbare Wohnsitzregelung" | 09.02.2023 | 01.08.2023 | geändert | 2023-010 |
 
