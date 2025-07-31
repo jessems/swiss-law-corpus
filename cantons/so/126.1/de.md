@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2025-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/5478/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/5479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das Staatspersonal
 
-Vom 27.09.1992 (Stand 01.01.2025)
+Vom 27.09.1992 (Stand 01.08.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -232,7 +232,7 @@ beschliesst:
   -  die Beauftragte oder den Beauftragten für Information und Datenschutz;
 - b) der Regierungsrat für
   -  die Mitglieder des Regierungsrates,
-  -  den Staatsschreiber oder die Staatsschreiberin und dessen oder deren Stellvertreter oder Stellvertreterin,
+  -  …
   -  den Oberstaatsanwalt oder die Oberstaatsanwältin und dessen oder deren Stellvertreter oder Stellvertreterin,
   -  die leitenden Staatsanwälte oder die leitenden Staatsanwältinnen, die Staatsanwälte oder die Staatsanwältinnen, die leitenden Jugendanwälte oder leitenden Jugendanwältinnen sowie die Jugendanwälte oder Jugendanwältinnen;
 - c) die Gerichtsverwaltungskommission für alle Beamten oder Beamtinnen in richterlichen Funktionen.
@@ -285,7 +285,7 @@ beschliesst:
 
 <sup>4</sup> Zuständig zur Auflösung ist:
 
-- a)\* der Kantonsrat gegenüber Mitgliedern des Regierungsrates oder der letztinstanzlichen kantonalen Gerichte, gegenüber dem Staatsschreiber oder der Staatsschreiberin, gegenüber dem Ratssekretär oder der Ratssekretärin sowie gegenüber dem Chef oder der Chefin der Finanzkontrolle;
+- a)\* der Kantonsrat gegenüber Mitgliedern des Regierungsrates oder der letztinstanzlichen kantonalen Gerichte, gegenüber dem Ratssekretär oder der Ratssekretärin sowie gegenüber dem Chef oder der Chefin der Finanzkontrolle;
 - a<sup>bis</sup>)\* die Gerichtsverwaltungskommission gegenüber den Mitgliedern der Amtsgerichte und der unterinstanzlichen kantonalen Gerichte sowie gegenüber dem Personal der Gerichte.
 - a<sup>ter</sup>)\* das zuständige Organ oder der Direktor oder die Direktorin der Pensionskasse Kanton Solothurn gegenüber dem Personal der Pensionskasse Kanton Solothurn;
 - b) der Regierungsrat gegenüber allen übrigen Staatsbediensteten; er kann diese Kompetenz an die Anstellungsbehörde delegieren.
@@ -827,6 +827,8 @@ GS 92, 594
 | 09.05.2017 | 01.10.2017 | § 50<sup>ter</sup> Abs. 4 | eingefügt | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 50<sup>quater</sup> Abs. 3 | eingefügt | GS 2017, 19 |
 | 19.12.2018 | 01.06.2019 | § 28 Abs. 4, a) | geändert | GS 2018, 36 |
+| 19.03.2024 | 01.08.2025 | § 26<sup>bis</sup> Abs. 1, b), 2. | aufgehoben | GS 2024, 6 |
+| 19.03.2024 | 01.08.2025 | § 28 Abs. 4, a) | geändert | GS 2024, 6 |
 | 20.03.2024 | 01.01.2025 | § 19 Abs. 3 | geändert | GS 2024, 8 |
 | 20.03.2024 | 01.01.2025 | § 39 Abs. 4 | geändert | GS 2024, 8 |
 
@@ -873,6 +875,7 @@ GS 92, 594
 | § 26 Abs. 1 | 22.03.2011 | 01.09.2011 | geändert | GS 9, 2011 |
 | § 26 Abs. 2<sup>bis</sup> | 09.05.2017 | 01.07.2018 | eingefügt | GS 2017, 18 |
 | § 26<sup>bis</sup> | 22.03.2011 | 01.09.2011 | eingefügt | GS 9, 2011 |
+| § 26<sup>bis</sup> Abs. 1, b), 2. | 19.03.2024 | 01.08.2025 | aufgehoben | GS 2024, 6 |
 | § 27 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 27 Abs. 1 | 22.03.2011 | 01.09.2011 | geändert | GS 9, 2011 |
 | § 27 Abs. 2 | 22.03.2011 | 01.09.2011 | aufgehoben | GS 9, 2011 |
@@ -883,6 +886,7 @@ GS 92, 594
 | § 27<sup>ter</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
 | § 28 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 28 Abs. 4, a) | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 28 Abs. 4, a) | 19.03.2024 | 01.08.2025 | geändert | GS 2024, 6 |
 | § 28 Abs. 4, a<sup>bis</sup>) | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 28 Abs. 4, a<sup>ter</sup>) | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 29 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
