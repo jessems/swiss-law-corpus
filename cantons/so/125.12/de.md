@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2025-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/5486/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/5524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.01.2025)
+Vom 13.03.1977 (Stand 01.08.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -94,9 +94,15 @@ beschliesst:
 
 <sup>1</sup> Für jede Amtei wählen die Stimmberechtigten einen Amtsgerichtspräsidenten.
 
-<sup>2</sup> Der Kantonsrat kann für Amteien mit besonders grosser Geschäftslast beschliessen, dass 2 oder mehr Amtsgerichtspräsidenten zu wählen sind. Die Amtsgerichtspräsidenten können sich gegenseitig vertreten.
+<sup>2</sup> Der Kantonsrat kann für Amteien mit besonders grosser Geschäftslast beschliessen, dass 2 oder mehr Amtsgerichtspräsidenten zu wählen sind. Er legt zugleich die Summe der Stellenprozente aller Amtsgerichtspräsidenten der Amtei fest. Die Amtsgerichtspräsidenten können sich gegenseitig vertreten.\*
 
 <sup>3</sup> Der Amtsgerichtspräsident kann ausser durch die Statthalter durch einen Amtsrichter vertreten werden.
+
+###### § 8<sup>bis</sup>\* 1<sup>bis</sup>. Beschäftigungsgrad
+
+<sup>1</sup> Der Beschäftigungsgrad des Amtsgerichtspräsidenten beträgt mindestens 60 Prozent.
+
+<sup>2</sup> Die Gerichtsverwaltungskommission kann die Veränderung des Beschäftigungsgrades während der Amtsperiode auf Gesuch des Amtsgerichtspräsidenten bewilligen, wobei ausreichende Gründe vorliegen müssen, der Beschäftigungsgrad mindestens 60 Prozent betragen muss und die Summe der Stellenprozente aller Amtsgerichtspräsidenten der Amtei nicht überschritten werden darf.
 
 ###### § 9\* 2. Kompetenzen a) in Zivilsachen aa) Prozessleitung
 
@@ -183,11 +189,11 @@ beschliesst:
 
 ###### § 19\* 1. Bestand, Wahlart und Stellvertretung
 
-<sup>1</sup> Der Kantonsrat wählt den leitenden und die weiteren Haftrichter. Die Haftrichter sind zugleich Statthalter der Amtsgerichtspräsidenten.
+<sup>1</sup> Der Kantonsrat wählt den leitenden und höchstens 2 weitere Haftrichter. Er legt zugleich die Summe ihrer Stellenprozente fest. Die Haftrichter sind zugleich Statthalter der Amtsgerichtspräsidenten.\*
 
 <sup>2</sup> Die Haftrichter vertreten einander gegenseitig. Ausserordentliche Haftrichter sind die Amtsgerichtspräsidenten.
 
-<sup>3</sup> Teilamtliche Haftrichter dürfen andere berufliche Tätigkeiten ausüben, soweit diese die Erfüllung der Amtspflichten, die Unabhängigkeit und das Ansehen des Gerichts nicht beeinträchtigen; ausgeschlossen ist insbesondere die berufsmässige Vertretung Dritter vor Gericht.
+<sup>3</sup> …\*
 
 <sup>4</sup> Das Obergericht regelt die Organisation und die Geschäftsführung durch Verordnung.
 
@@ -794,6 +800,12 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 
 <sup>1</sup> Für die Anstellung des übrigen juristischen und nicht juristischen Personals der Gerichte, der Staatsanwaltschaft und der Jugendanwaltschaft gilt, soweit dieses Gesetz keine Regeln enthält, das allgemeine Personalrecht.
 
+# 6<sup>ter</sup>. Amtsperiode\*
+
+###### § 85<sup>quater</sup>\* Beginn und Ende der Amtsperiode
+
+<sup>1</sup> Die Amtsperiode der Beamten und Behörden gemäss diesem Gesetz beginnt jeweils am 1. August nach den Kantons- und Regierungsratswahlen und endet vier Jahre später am 31. Juli.
+
 # 7. Amtssitz
 
 ###### § 86 Amtssitz
@@ -838,11 +850,11 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 
 ###### § 91\* d) Gerichtsschreiber und Untersuchungsbeamte
 
-<sup>1</sup> Wahlerfordernis für den Obergerichtsschreiber, die Gerichtsschreiber des Obergerichtes, die Amtsgerichtsschreiber und ihre Stellvertreter, den Haftgerichtsschreiber und seine Stellvertreter, den Aktuar der Kantonalen Schätzungskommission und seinen Stellvertreter ist das solothurnische Gerichtsschreiberpatent oder eine an einer schweizerischen Hochschule abgeschlossene juristische Ausbildung.
+<sup>1</sup> Wahlerfordernis für den Obergerichtsschreiber, die Gerichtsschreiber des Obergerichtes, die Amtsgerichtsschreiber und ihre Stellvertreter, den Haftgerichtsschreiber und seine Stellvertreter sowie für den Aktuar der Kantonalen Schätzungskommission und seinen Stellvertreter ist eine an einer schweizerischen Hochschule abgeschlossene juristische Ausbildung.\*
 
-<sup>2</sup> Wahlerfordernis für die Untersuchungsbeamten der Staatsanwaltschaft und der Jugendanwaltschaft ist eine an einer schweizerischen Hochschule abgeschlossene juristische Ausbildung, eine entsprechende Fachausbildung, das solothurnische Gerichtsschreiberpatent oder die Stellung eines Verwaltungsbeamten einer Gerichtskanzlei.
+<sup>2</sup> Wahlerfordernis für die Untersuchungsbeamten der Staatsanwaltschaft und der Jugendanwaltschaft ist eine an einer schweizerischen Hochschule abgeschlossene juristische Ausbildung oder eine entsprechende Fachausbildung.\*
 
-<sup>3</sup> Das Gerichtsschreiberpatent wird vom Regierungsrat an Personen erteilt, die eine Prüfung bestanden haben. Der Regierungsrat regelt die Zulassungsvoraussetzungen, die erforderliche Ausbildung und die Prüfung in einer Verordnung.\*
+<sup>3</sup> …\*
 
 # 8<sup>bis</sup>. Nebenbeschäftigung\*
 
@@ -850,9 +862,11 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 
 <sup>1</sup> Für die Ausübung einer Nebenbeschäftigung bedürfen voll- und teilamtliche Richter einer Bewilligung der Gerichtsverwaltungskommission.
 
-<sup>2</sup> Die Nebenbeschäftigung darf die Erfüllung der Amtspflichten, die Unabhängigkeit und das Ansehen des Gerichts nicht beeinträchtigten. Ausgeschlossen ist insbesondere die berufsmässige Vertretung Dritter vor Gericht.
+<sup>2</sup> Die Nebenbeschäftigung darf die Erfüllung der Amtspflichten, die Unabhängigkeit und das Ansehen des Gerichts nicht beeinträchtigen. Ausgeschlossen ist insbesondere die berufsmässige Vertretung Dritter vor Gericht. Ausgeschlossen sind ebenfalls andere hauptamtliche Erwerbstätigkeiten, soweit das Gesetz nicht ausdrücklich eine Ausnahme vorsieht oder die Gerichtsverwaltungskommission eine Ausnahme bewilligt, wenn die Erwerbstätigkeit offensichtlich vereinbar ist mit dem Richteramt.\*
 
-<sup>3</sup> Nebenamtliche Richter dürfen vor demjenigen Gericht, an welchem sie richterlich tätig sind, keine Dritten vertreten. Richter am Kantonalen Steuergericht dürfen zudem keine Dritten in Einsprache- und Rechtsmittelverfahren vor den Veranlagungsbehörden und dem Kantonalen Steueramt vertreten.\*
+<sup>3</sup> Nebenamtliche Richter dürfen vor demjenigen Gericht, an welchem sie richterlich tätig sind, keine Dritten vertreten. Richter am Kantonalen Steuergericht dürfen zudem keine Dritten in Einsprache- und Rechtsmittelverfahren vor den Veranlagungsbehörden und dem Kantonalen Steueramt vertreten. Die nebenamtlichen Richter melden ihre Nebenbeschäftigungen bei Amtsantritt sowie unverzüglich nach jeder Änderung der Gerichtsverwaltungskommission.\*
+
+<sup>4</sup> Die Gerichtsverwaltungskommission publiziert sämtliche Nebenbeschäftigungen der haupt- und nebenamtlichen Richter in elektronischer Form.\*
 
 # 9. Ausstandsbestimmungen
 
@@ -1107,6 +1121,12 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 ###### § 122<sup>quater</sup>\* 6<sup>quater</sup>. Übergangsbestimmung zur Gesetzesänderung vom 12. Dezember 2012 (Anpassungen bei den Spezialverwaltungsgerichten [Steuergericht und Schätzungskommission])
 
 <sup>1</sup> Beschwerden betreffend öffentliche Beschaffungen, die bei Inkrafttreten dieses Gesetzes bei der Kantonalen Schätzungskommission hängig sind, werden an das Verwaltungsgericht zur Weiterbehandlung überwiesen.
+
+###### § 122<sup>quinquies</sup>\* Übergangsbestimmung zur Gesetzesänderung vom 27. März 2024 (Anpassungen bei den Amtsgerichten)
+
+<sup>1</sup> Die Amtsperiode aller auf eine Amtsperiode gewählten Beamten und Behörden gemäss diesem Gesetz endet am 31. Juli 2025.
+
+<sup>2</sup> Sind Beamte und Behörden gemäss diesem Gesetz bis zum 31. Juli 2024 oder einem späteren Zeitpunkt gewählt, so verlängert sich die Amtsperiode bis am 31. Juli 2025.
 
 ###### § 123 7. Anstände
 
@@ -1416,6 +1436,19 @@ GS 87, 195
 | 04.11.2020 | 01.11.2021 | § 12 Abs. 1, c<sup>bis</sup> | eingefügt | GS 2020, 73 |
 | 04.11.2020 | 01.11.2021 | § 15 Abs. 3 | eingefügt | GS 2020, 73 |
 | 31.08.2021 | 01.07.2022 | § 48 Abs. 1, c<sup>bis</sup>) | eingefügt | GS 2021, 38 |
+| 27.03.2024 | 01.08.2025 | § 8 Abs. 2 | geändert | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | § 8<sup>bis</sup> | eingefügt | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | § 19 Abs. 1 | geändert | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | § 19 Abs. 3 | aufgehoben | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | Titel 6<sup>ter</sup>. | eingefügt | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | § 85<sup>quater</sup> | eingefügt | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | § 91 Abs. 1 | geändert | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | § 91 Abs. 2 | geändert | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | § 91 Abs. 3 | aufgehoben | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | § 91<sup>bis</sup> Abs. 2 | geändert | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | § 91<sup>bis</sup> Abs. 3 | geändert | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | § 91<sup>bis</sup> Abs. 4 | eingefügt | GS 2024, 10 |
+| 27.03.2024 | 01.08.2025 | § 122<sup>quinquies</sup> | eingefügt | GS 2024, 10 |
 | 25.06.2024 | 01.01.2025 | § 5 Abs. 2, f) | geändert | GS 2024, 19 |
 | 25.06.2024 | 01.01.2025 | § 30 Abs. 2 | geändert | GS 2024, 19 |
 | 25.06.2024 | 01.01.2025 | § 30 Abs. 3 | eingefügt | GS 2024, 19 |
@@ -1442,6 +1475,8 @@ GS 87, 195
 | Titel 3.2. | 05.11.2003 | 01.08.2005 | aufgehoben | - |
 | § 7 | 05.11.2003 | 01.08.2005 | aufgehoben | - |
 | § 8 | 05.11.2003 | 01.08.2005 | totalrevidiert | - |
+| § 8 Abs. 2 | 27.03.2024 | 01.08.2025 | geändert | GS 2024, 10 |
+| § 8<sup>bis</sup> | 27.03.2024 | 01.08.2025 | eingefügt | GS 2024, 10 |
 | § 9 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 10 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 11 | 02.12.1990 | 01.04.1991 | aufgehoben | - |
@@ -1475,6 +1510,8 @@ GS 87, 195
 | § 18 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | Titel 3.7. | 05.11.2003 | 01.08.2005 | geändert | - |
 | § 19 | 05.11.2003 | 01.08.2005 | totalrevidiert | - |
+| § 19 Abs. 1 | 27.03.2024 | 01.08.2025 | geändert | GS 2024, 10 |
+| § 19 Abs. 3 | 27.03.2024 | 01.08.2025 | aufgehoben | GS 2024, 10 |
 | § 20 | 05.11.2003 | 01.08.2005 | totalrevidiert | - |
 | § 20 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 20 Abs. 2 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
@@ -1645,6 +1682,8 @@ GS 87, 195
 | § 85<sup>bis</sup> Abs. 3 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | Titel 6<sup>bis</sup>. | 05.11.2003 | 01.08.2005 | eingefügt | - |
 | § 85<sup>ter</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
+| Titel 6<sup>ter</sup>. | 27.03.2024 | 01.08.2025 | eingefügt | GS 2024, 10 |
+| § 85<sup>quater</sup> | 27.03.2024 | 01.08.2025 | eingefügt | GS 2024, 10 |
 | § 86 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 86 Abs. 3 | 23.06.2004 | 01.08.2005 | geändert | - |
 | § 87 Abs. 1, b) | 06.12.2006 | 01.05.2007 | geändert | - |
@@ -1656,11 +1695,17 @@ GS 87, 195
 | § 89 | 05.11.2003 | 01.08.2005 | totalrevidiert | - |
 | § 90 | 05.11.2003 | 01.08.2005 | aufgehoben | - |
 | § 91 | 05.11.2003 | 01.08.2005 | totalrevidiert | - |
+| § 91 Abs. 1 | 27.03.2024 | 01.08.2025 | geändert | GS 2024, 10 |
+| § 91 Abs. 2 | 27.03.2024 | 01.08.2025 | geändert | GS 2024, 10 |
 | § 91 Abs. 3 | 16.05.2006 | 01.01.2007 | eingefügt | - |
+| § 91 Abs. 3 | 27.03.2024 | 01.08.2025 | aufgehoben | GS 2024, 10 |
 | Titel 8<sup>bis</sup>. | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 91<sup>bis</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
+| § 91<sup>bis</sup> Abs. 2 | 27.03.2024 | 01.08.2025 | geändert | GS 2024, 10 |
 | § 91<sup>bis</sup> Abs. 3 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
 | § 91<sup>bis</sup> Abs. 3 | 08.09.2020 | 01.08.2021 | geändert | GS 2020, 49 |
+| § 91<sup>bis</sup> Abs. 3 | 27.03.2024 | 01.08.2025 | geändert | GS 2024, 10 |
+| § 91<sup>bis</sup> Abs. 4 | 27.03.2024 | 01.08.2025 | eingefügt | GS 2024, 10 |
 | Titel 9.1. | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 91<sup>ter</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
 | Titel 9.2. | 10.03.2010 | 01.01.2011 | eingefügt | - |
@@ -1709,6 +1754,7 @@ GS 87, 195
 | § 122<sup>bis</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 122<sup>ter</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
 | § 122<sup>quater</sup> | 12.12.2012 | 01.05.2013 | eingefügt | GS 2012, 84 |
+| § 122<sup>quinquies</sup> | 27.03.2024 | 01.08.2025 | eingefügt | GS 2024, 10 |
 
 [^1]: Aufgehoben. Es gilt die KV vom 8. Juni 1986.
 [^2]: BGS 113.111.
