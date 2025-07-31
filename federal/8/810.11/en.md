@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Federal Act of 18 December 1998 on Medically Assisted Reproduction (Reproductive Medicine Act, RMA)"
 short: "RMA"
 lang: "en"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2000-554-20230701-en-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20250801/en/xml/fedlex-data-admin-ch-eli-cc-2000-554-20250801-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Medically Assisted Reproduction
 
 (Reproductive Medicine Act, RMA)
 
-of 18 December 1998 (Status as of 1 July 2023)
+of 18 December 1998 (Status as of 1 August 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -292,17 +292,17 @@ Impregnated ova and embryos *in vitro* may only be preserved if:[^35]
 
 <sup>3</sup> Either partner may revoke his or her consent at any time in writing.[^38]
 
-<sup>4</sup> If consent is revoked and the preservation period expires, then the impregnated ova and the embryos *in vitro* shall be be destroyed immediately. The provisions of the Stem Cell Research Act of 19 December 2003[^39] are reserved.[^40]
+<sup>4</sup> If consent is revoked and the preservation period expires, then the impregnated ova and the embryos *in vitro* shall be be destroyed immediately. The provisions of the Stem Cell Research Act of 19 December 2003[^39] and the Transplantation Act of 8 October 2004[^40] are reserved.[^41]<sup>,</sup>[^42]
 
-<sup>5</sup> ...[^41]
+<sup>5</sup> ...[^43]
 
 ###### Art. 17 Development of embryos
 
-<sup>1</sup> The number of impregnated ova developed into embryos outside the woman’s body within one treatment cycle must not be greater than is required for medically assisted reproduction or for the analysis of the genetic material of the embryos; the maximum number shall be twelve.[^42]
+<sup>1</sup> The number of impregnated ova developed into embryos outside the woman’s body within one treatment cycle must not be greater than is required for medically assisted reproduction or for the analysis of the genetic material of the embryos; the maximum number shall be twelve.[^44]
 
 <sup>2</sup> The embryo may only be developed outside the woman’s body to the extent that is essential in order to permit implantation in the uterus.
 
-<sup>3</sup> ...[^43]
+<sup>3</sup> ...[^45]
 
 ## Section 4 Sperm Donation
 
@@ -334,13 +334,13 @@ No payment shall be made for sperm donation as such.
 
 <sup>2</sup> Sperm cells from one donor may be used to produce a maximum of eight children.
 
-<sup>3</sup> When an assisted reproductive technique is used, the relationship between the persons from whom the reproductive cells are obtained must not constitute an impediment to marriage in accordance with Article 95 CC[^44].
+<sup>3</sup> When an assisted reproductive technique is used, the relationship between the persons from whom the reproductive cells are obtained must not constitute an impediment to marriage in accordance with Article 95 CC[^46].
 
 <sup>4</sup> When donated sperm cells are selected, only the donor’s blood group and similarity in physical appearance to the man with whom filiation is to be established shall be taken into account.
 
 ###### Art. 23 Filiation
 
-<sup>1</sup> If a child is conceived through sperm donation in accordance with the provisions of this Act, neither the child nor the husband or wife of the mother can contest filiation with the husband or wife of the mother.[^45]
+<sup>1</sup> If a child is conceived through sperm donation in accordance with the provisions of this Act, neither the child nor the husband or wife of the mother can contest filiation with the husband or wife of the mother.[^47]
 
 <sup>2</sup> If a child has been conceived through sperm donation, a paternity action against the sperm donor (Art. 261 ff. CC) is not permitted; however, such an action is permissible if the donor knowingly donated sperm at the place of a person who was not licensed to use assisted reproductive techniques or to preserve and supply donated sperm cells.
 
@@ -359,7 +359,7 @@ In particular, the following data about the donor is to be recorded:
 
 <sup>3</sup>
 
-The following data concerning the woman for whom the donated sperm cells are used and her husband or wife shall be recorded:[^46]
+The following data concerning the woman for whom the donated sperm cells are used and her husband or wife shall be recorded:[^48]
 
 - a. family name and first name, date and place of birth, place of residence, place of origin in Switzerland or nationality;
 - b. date on which the sperm cells are used.
@@ -386,7 +386,7 @@ The Federal Office shall retain the data for 80 years.
 
 <sup>4</sup> The Federal Council may assign responsibility for handling requests for information to a specialised federal commission.
 
-<sup>5</sup> ...[^47]
+<sup>5</sup> ...[^49]
 
 # Chapter 3 National Ethics Commission
 
@@ -409,7 +409,7 @@ In particular, the commission shall have the following tasks:
 
 # Chapter 4 Criminal Provisions
 
-###### Art. 29[^48] Production of embryos for illegitimate purposes
+###### Art. 29[^50] Production of embryos for illegitimate purposes
 
 <sup>1</sup> Any person who produces an embryo by impregnation with the intention of using it or having it used for purposes other than the establishment of a pregnancy shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -417,29 +417,29 @@ In particular, the commission shall have the following tasks:
 
 ###### Art. 30 Development of embryos outside the woman’s body
 
-<sup>1</sup> Any person who allows an embryo to develop outside the woman’s body beyond the point at which implantation in the uterus remains possible shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^49]
+<sup>1</sup> Any person who allows an embryo to develop outside the woman’s body beyond the point at which implantation in the uterus remains possible shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^51]
 
 <sup>2</sup> The same penalty shall apply to any person who transfers a human embryo to an animal.
 
 ###### Art. 31 Surrogate motherhood
 
-<sup>1</sup> Any person who uses an assisted reproductive technique in a surrogate mother shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^50]
+<sup>1</sup> Any person who uses an assisted reproductive technique in a surrogate mother shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^52]
 
 <sup>2</sup> The same penalty shall apply to any person who acts as an intermediary for surrogate motherhood.
 
-###### Art. 32[^51] Misuse of reproductive material
+###### Art. 32[^53] Misuse of reproductive material
 
 <sup>1</sup> Any person who uses reproductive material obtained from an embryo or foetus to bring about impregnation or further development into an embryo shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 <sup>2</sup> Any person who purchases or sells human reproductive material or products derived from embryos or foetuses shall be liable to custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>3</sup> If the offender acts in a professional capacity, the penalty shall be a custodial sentence not exceeding five years or a monetary penalty.[^52]
+<sup>3</sup> If the offender acts in a professional capacity, the penalty shall be a custodial sentence not exceeding five years or a monetary penalty.[^54]
 
-###### Art. 33[^53] Analysis of the genetic material and selection of reproductive cells and embryos in vitro
+###### Art. 33[^55] Analysis of the genetic material and selection of reproductive cells and embryos in vitro
 
 Any person who in the course of a reproductive technique analyses the genetic material of reproductive cells or embryos *in vitro* and selects them according to their sex or according to other characteristics without overcoming infertility or avoiding the transmission of the predisposition to a serious disease to the offspring shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-###### Art. 34[^54] Acting without consent or a licence
+###### Art. 34[^56] Acting without consent or a licence
 
 <sup>1</sup> Any person who uses an assisted reproductive technique without the consent of the person from whom the reproductive cells are obtained or of the couple being treated shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -447,7 +447,7 @@ Any person who in the course of a reproductive technique analyses the genetic ma
 
 ###### Art. 35 Germ-line modifications
 
-<sup>1</sup> Any person who genetically modifies a germline cell or an embryonic cell shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^55]
+<sup>1</sup> Any person who genetically modifies a germline cell or an embryonic cell shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^57]
 
 <sup>2</sup> The same penalty shall apply to any person who uses a genetically modified reproductive cell for impregnation or uses a similarly modified impregnated ovum for further development into an embryo.
 
@@ -455,7 +455,7 @@ Any person who in the course of a reproductive technique analyses the genetic ma
 
 ###### Art. 36 Cloning, chimera and hybrid formation
 
-<sup>1</sup> Any person who creates a clone, a chimera or a hybrid shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^56]
+<sup>1</sup> Any person who creates a clone, a chimera or a hybrid shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^58]
 
 <sup>2</sup> The same penalty shall apply to any person who transfers a chimera or a hybrid to a woman or to an animal.
 
@@ -464,18 +464,18 @@ Any person who in the course of a reproductive technique analyses the genetic ma
 Any person who wilfully:
 
 - a. uses an assisted reproductive technique in a woman in contravention of Article 3 paragraph 2 letter a and paragraph 3;
-- b.[^57] uses reproductive cells obtained from a person who is deceased, with the exception of the sperm cells of a deceased sperm donor;
-- b<sup>bis</sup>.[^58] uses impregnated ova or embryos *in vitro* obtained from a couple one of whom is deceased;
+- b.[^59] uses reproductive cells obtained from a person who is deceased, with the exception of the sperm cells of a deceased sperm donor;
+- b<sup>bis</sup>.[^60] uses impregnated ova or embryos *in vitro* obtained from a couple one of whom is deceased;
 - c. uses donated ova, develops an embryo using donated ova and donated sperm cells, or transfers a donated embryo to a woman;
 - d. uses assisted reproductive techniques in the absence of a permissible indication;
-- e.[^59] ...
+- e.[^61] ...
 - f. preserves reproductive material in contravention of Articles 15, 16 and 42;
 - g. develops embryos in contravention of Article 17 paragraph 1;
 - h. donates sperm cells to several holders of licences under Article 8 paragraph 1;
 - i. uses donated sperm cells in contravention of Article 22 paragraphs 1–3;
 - j. incorrectly or incompletely records data required in accordance with Article 24;
 
-shall be liable to a fine not exceeding 100,000 francs.[^60]
+shall be liable to a fine not exceeding 100,000 francs.[^62]
 
 ###### Art. 38 Competent authority
 
@@ -487,7 +487,7 @@ The prosecution and adjudication of offences under this Act is the responsibilit
 
 ###### Art. 39
 
-…[^61]
+…[^63]
 
 ## Section 2 Transitional Provisions
 
@@ -507,13 +507,13 @@ The prosecution and adjudication of offences under this Act is the responsibilit
 
 <sup>1</sup> Any person who is storing embryos when this Act commences must inform the licensing authority accordingly within three months. Article 11 applies.
 
-<sup>2</sup> ...[^62]
+<sup>2</sup> ...[^64]
 
 ###### Art. 43 Filiation
 
 Article 23 also applies to children conceived before the commencement of this Act by means of an assisted reproductive technique using donor sperm.
 
-###### Art. 43a[^63] Transitional Provision to the Amendment of 12 December 2014
+###### Art. 43a[^65] Transitional Provision to the Amendment of 12 December 2014
 
 The submission of reports and proposals in accordance with Article 14*a* paragraph 4 shall take place for the first time five years after the Amendment of 12 December 2014 comes into force.
 
@@ -525,7 +525,7 @@ The submission of reports and proposals in accordance with Article 14*a* paragra
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2001[^64]
+Commencement date: 1 January 2001[^66]
 
 [^1]: SR 101
 [^2]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
@@ -566,28 +566,30 @@ Commencement date: 1 January 2001[^64]
 [^37]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^38]: Amended by Annex No 3 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
 [^39]: SR 810.31
-[^40]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^41]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^40]: SR 810.21
+[^41]: Second sentence amended by Annex No 2 of the FA of 29 Sept. 2023, in force since 1 Aug. 2025 (AS 2025 421; BBl 2023 721).
 [^42]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^43]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^44]: SR 210
-[^45]: Amended by Annex No 3 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^46]: Amended by Annex No 3 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^47]: Repealed by Annex No 87 of the FA on the Federal Administrative Court of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^48]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^49]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^44]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^45]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^46]: SR 210
+[^47]: Amended by Annex No 3 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^48]: Amended by Annex No 3 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^49]: Repealed by Annex No 87 of the FA on the Federal Administrative Court of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^50]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^51]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^52]: Amended by No I 26 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^52]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^53]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^54]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^54]: Amended by No I 26 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^55]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^56]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^57]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^58]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^59]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^60]: Sentence amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^61]: The amendment may be consulted under AS 2000 3055.
-[^62]: Amended by No I of the FA of 3 Oct. 2003, in force until 31 Dec. 2008 (AS 2003 3681; BBl 2003 1163).
-[^63]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^64]: FCD of 4 Dec. 2000.
+[^58]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^59]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^60]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^61]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^62]: Sentence amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^63]: The amendment may be consulted under AS 2000 3055.
+[^64]: Amended by No I of the FA of 3 Oct. 2003, in force until 31 Dec. 2008 (AS 2003 3681; BBl 2003 1163).
+[^65]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^66]: FCD of 4 Dec. 2000.
