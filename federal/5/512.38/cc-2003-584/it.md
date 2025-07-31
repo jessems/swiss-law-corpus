@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Ordinanza del 29 ottobre 2003 sullo sport militare"
 short: "OATFS"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2003-584-20230101-it-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2003-584-20250801-it-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Ordinanza<br>sullo sport militare[^1]
 
-del 29 ottobre 2003 (Stato 1° gennaio 2023)
+del 29 ottobre 2003 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -89,7 +89,7 @@ Per l’organizzazione di gare del CISM in Svizzera sono determinanti le disposi
 Sono considerate grandi manifestazioni internazionali di sport militare:
 
 - a. la Patrouille des Glaciers (PDG);
-- b.[^15] ...
+- b.[^15] la gara dell’esercito (GEs);
 - c. lo Swiss Tank Challenge (STC);
 - d. la Swiss Air Force Competition (SAFC).
 
@@ -325,44 +325,44 @@ L’ordinanza del 28 febbraio 1996[^41] sull’attività della truppa fuori del 
 
 La presente ordinanza entra in vigore il 1º gennaio 2004.
 
-[^1]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^1]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
 [^2]: RS 415.0
 [^3]: RS 510.10
 [^4]: Nuovo testo giusta l’all. 7 n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820).
-[^5]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^6]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^7]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^8]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2667).
-[^9]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^10]: Introdotto dal n. I dell’O del 4 giu. 2010 (RU 2010 2667). Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^11]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^12]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^5]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^6]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^7]: Introdotto dalla cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^8]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2667).
+[^9]: Introdotto dalla cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^10]: Introdotto dalla cifra I dell’O del 4 giu. 2010 (RU 2010 2667). Abrogato dalla cifra I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+[^11]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^12]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
 [^13]: Nuova espr. giusta l’all. 7 n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
-[^14]: Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^15]: Abrogata dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^16]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^17]: Introdotto dal n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 21).
-[^18]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^19]: Introdotto dal n. I dell’O del 21 ago. 2013 (RU 2013 2761). Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 21).
-[^20]: Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^21]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^22]: Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^23]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^24]: Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^25]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^26]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^27]: Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^28]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^14]: Abrogato dalla cifra I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+[^15]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 433).
+[^16]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^17]: Introdotto dalla cifra I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 21).
+[^18]: Introdotto dalla cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^19]: Introdotto dalla cifra I dell’O del 21 ago. 2013 (RU 2013 2761). Nuovo testo giusta la cifra I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 21).
+[^20]: Abrogato dalla cifra I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+[^21]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^22]: Abrogato dalla cifra I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+[^23]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^24]: Abrogato dalla cifra I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+[^25]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^26]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^27]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^28]: Introdotto dalla cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
 [^29]: RS 833.1
-[^30]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^31]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
+[^30]: Introdotto dalla cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^31]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
 [^32]: Nuovo testo giusta l’all. 7 n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820).
-[^33]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
-[^34]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
+[^33]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
+[^34]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
 [^35]: Introdotto dall’all. 7 n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820).
-[^36]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
-[^37]: Abrogato dal n. II 38 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^38]: Abrogata dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
-[^39]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
-[^40]: Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^36]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7493).
+[^37]: Abrogato dalla cifra II 38 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^38]: Abrogata dalla cifra I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+[^39]: Introdotto dalla cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+[^40]: Introdotto dalla cifra I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
 [^41]: [RU 1996 1026, 1999 1295]
