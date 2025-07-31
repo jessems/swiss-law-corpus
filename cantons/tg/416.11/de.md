@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "416.11"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/251440/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18464"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 416.11
 
 Stipendienverordnung * (StipV)
-vom 4. Dezember 1990 (Stand 1. August 2022)
+vom 4. Dezember 1990 (Stand 1. August 2025)
 
 1. Voraussetzungen für Ausbildungsbeiträge
 § 1*
@@ -107,12 +107,11 @@ spätestens bis zum 15. Mai für das Frühjahrssemester und spätestens bis zum
 15. November für das Herbstsemester eingereicht wurde. *
 § 9*
 Anrechenbare Ausbildungskosten
-1 Die anrechenbaren Ausbildungskosten richten sich nach Anhang 1. *
+1 Die anrechenbaren Ausbildungskosten richten sich nach § 9a. *
 2 Für Verheiratete und Bewerberinnen und Bewerber mit mindestens einem unterstützungsberechtigten Kind im eigenen Haushalt entsprechen die anrechenbaren
 Ausbildungskosten dem sozialen Existenzminimum zuzüglich der anrechenbaren
-Versicherungs- und übrigen Ausbildungskosten gemäss Anhang 1. Kosten, die sowohl im sozialen Existenzminimum als auch in den anrechenbaren Versicherungsund übrigen Ausbildungskosten enthalten sind, werden nur einmal berücksichtigt. *
-3 Entstehen der Bewerberin oder dem Bewerber aus triftigen Gründen nachweisbar
-höhere oder tiefere Kosten, kann von den Pauschalansätzen abgewichen werden. *
+Versicherungskosten und der übrigen Ausbildungskosten gemäss § 9a. Kosten, die
+sowohl im sozialen Existenzminimum als auch in den anrechenbaren Versicherungskosten und den übrigen Ausbildungskosten enthalten sind, werden nur einmal berücksichtigt. *
 
 3
 
@@ -120,9 +119,102 @@ höhere oder tiefere Kosten, kann von den Pauschalansätzen abgewichen werden. *
 
 StipV
 
-Die anrechenbaren Kosten basieren bei Ausbildungen auf der Sekundarstufe II stets
+Entstehen der Bewerberin oder dem Bewerber aus triftigen Gründen nachweisbar
+höhere oder tiefere Kosten, kann von den Pauschalansätzen abgewichen werden. *
+4 Die anrechenbaren Kosten basieren bei Ausbildungen auf der Sekundarstufe II stets
 auf den Kosten der günstigsten Ausbildungsvariante. *
+3
+
+§ 9a *
+Ausbildungskosten
+1 Kost und Logis zu Hause
+1.
+alle Ausbildungsrichtungen
+Fr. 2'800
+2.
+Verschiedenes
+2.1.
+Minderjährige
+Fr. 900
+2.2.
+Erwachsene
+Fr. 1'400
+3.
+Versicherungen
+3.1.
+Minderjährige
+Fr. 700
+3.2.
+Erwachsene
+Fr. 2'100
+2 Kost und Logis zu Hause mit auswärtigem Mittagessen
+1.
+alle Ausbildungsrichtungen
+Fr. 5'500
+2.
+Verschiedenes
+2.1.
+Minderjährige
+Fr. 1'000
+2.2.
+Volljährige
+Fr. 1'500
+3.
+Versicherungen
+3.1.
+Minderjährige
+Fr. 700
+3.2.
+Volljährige
+Fr. 2'100
+3 Kost und Logis ganz auswärts
+1.
+Ausbildungsrichtung
+1.1.
+kantonseigener Konvikt
+Fr. 7'000
+1.2.
+alle übrigen Ausbildungen
+Fr. 16'000
+2.
+Verschiedenes
+2.1.
+Minderjährige
+Fr. 1'300
+2.2.
+Volljährige
+Fr. 1'900
+3.
+Versicherungen
+3.1.
+Minderjährige
+Fr. 1'000
+3.2.
+Volljährige
+Fr. 2'400
+4 Für die übrigen Ausbildungskosten wird pauschal ein Betrag von Fr. 1'400 für
+Kleider, Schuhe und Wäsche berücksichtigt. Zusätzlich werden in der Stipendienberechnung, entweder als effektiver Betrag oder als ausbildungsspezifische Pauschale,
+folgende Kostenpunkte berücksichtigt:
+1.
+Schuldgeld (effektiver Betrag)
+2.
+Lehrmittel, Materialien
+3.
+Fahrtabonnemente (effektiver Betrag)
+4.
+Berufskleider
+5.
+Werkzeuge
+
 4
+
+StipV
+
+416.11
+
+Wenn sich der Landesindex der Konsumentenpreise (LIK) seit der letzten Anpassung um 5 Punkte verändert hat (Stand LIK 12.2024 106.9 [Basis Dezember
+2020=100]), beantragt das Amt dem Regierungsrat eine Anpassung der Ausbildungskosten.
+5
 
 § 10 *
 Zumutbare Eigenleistungen
@@ -157,22 +249,22 @@ Elternbeitrag nach § 12 Abs. 1 der Verordnung vorausgesetzt wird
 2. * Fr. 40'000 für verheiratete Bewerberinnen und Bewerber ohne Kinder und für
 nicht verheiratete Bewerberinnen oder Bewerber, bei denen nur gemäss
 § 7 Abs. 2 StipG und § 10 Abs. 4 ein Elternbeitrag vorausgesetzt wird
-3. * Fr. 10'000 zusätzlich für jedes Kind, sofern die Bewerberin oder der Bewerber
-für dessen Unterhalt aufzukommen hat
 
-4
-
-StipV
+5
 
 416.11
 
-Bei aussergewöhnlichem Vermögenszuwachs während der Ausbildung wird der
-Betrag nach Abs. 1 für die restliche Ausbildungszeit unter Berücksichtigung des Zuwachses neu festgelegt. *
-3
+StipV
 
+3. *
+
+Fr. 10'000 zusätzlich für jedes Kind, sofern die Bewerberin oder der Bewerber
+für dessen Unterhalt aufzukommen hat
+3 Bei aussergewöhnlichem Vermögenszuwachs während der Ausbildung wird der
+Betrag nach Abs. 1 für die restliche Ausbildungszeit unter Berücksichtigung des Zuwachses neu festgelegt. *
 § 12 *
 Anrechenbares Einkommen für die Bemessung des Elternbeitrages *
-1 Der Elternbeitrag wird auf der Grundlage des anrechenbaren Einkommens der Familie festgesetzt. Das anrechenbare Einkommen geht vom Total der Einkünfte gemäss dem Veranlagungsprotokoll zur Staatssteuer aus. Hinzu kommt ein Vermögenszuschlag von 10 % des Fr. 100'000 übersteigenden Reinvermögens. *
+1 Der Elternbeitrag wird auf der Grundlage des anrechenbaren Einkommens der Familie festgesetzt. Das anrechenbare Einkommen geht vom Total der Einkünfte gemäss dem Veranlagungsentscheid zur Staatssteuer aus. Hinzu kommt ein Vermögenszuschlag von 10 % des Fr. 100'000 übersteigenden Reinvermögens. *
 1bis Das Einkommen und Vermögen eines Stiefelternteils kann im anrechenbaren
 Einkommen mitberücksichtigt werden. *
 2 Nettoerträge aus selbstgenutzten Liegenschaften sowie negative Nettoerträge aus
@@ -190,18 +282,27 @@ Kind wird das anrechenbare Einkommen um Fr. 6'000 reduziert. *
 § 12a * Haushaltskosten für die Bemessung des Elternbeitrages *
 1 … *
 2 Als Haushaltskosten werden pauschal berücksichtigt: *
-1. * Ein Grundbedarf von Fr. 30'000
-2. * Wohnungskosten von Fr. 26'800
-3. * die auf dem anrechenbaren Einkommen anfallenden Steuern
-4. * die um allfällige Prämienverbilligungen reduzierten Krankenkassenprämien
-5. * für weitere Gesundheitskosten Fr. 4'000
-6. * für Versicherungskosten Fr. 2'000
+1. * Grundbedarf
+Fr. 31'800
+2. * Wohnungskosten
+Fr. 28'000
+3. * Steuern
+auf anfallendem Einkommen
+4. * Krankenkassenprämien
+reduziert um Prämienverbilligungen
+5. * Gesundheitskosten
+Fr. 4'000
+6. * Versicherungskosten 2 % des anrechenbaren Einkommens gemäss Anhang 2
 
-5
+6
 
 416.11
 
 StipV
+
+Wenn sich der LIK seit der letzten Anpassung um 5 Punkte verändert hat (Stand
+LIK 12.2024 106.9 [Basis Dezember 2020=100]), beantragt das Amt dem Regierungsrat eine Anpassung der Haushaltskosten und der Elternbeitragsskala. *
+3
 
 § 12b * Bemessung des Elternbeitrages
 1 Die Differenz zwischen dem anrechenbaren Einkommen gemäss § 12 und den
@@ -231,13 +332,15 @@ Bewerberinnen und Bewerber in eheähnlichen Verhältnissen *
 wie Verheiratete behandelt. *
 2 Eheähnliche Verhältnisse liegen vor, wenn der Bewerber oder die Bewerberin das
 25. Altersjahr vollendet hat und mit einer Partnerin oder einem Partner seit mindestens vier Jahren in einer gemeinsamen Wohnung zusammenlebt. *
-3 Führt die Anrechnung des Einkommens der Lebenspartnerin oder des Lebenspartners zu einem unbilligen Ergebnis, wird die Bewerberin oder der Bewerber als alleinstehende Person behandelt. *
 
-6
+7
+
+416.11
 
 StipV
 
-416.11
+Führt die Anrechnung des Einkommens der Lebenspartnerin oder des Lebenspartners zu einem unbilligen Ergebnis, wird die Bewerberin oder der Bewerber als alleinstehende Person behandelt. *
+3
 
 § 16 *
 Zusprache der Beiträge
@@ -275,11 +378,11 @@ oder der Bewerber kurz vor der Beendigung der Ausbildung steht, die übliche Aus
 3 … *
 3bis Bei der Bemessung des Darlehensanspruchs für Ausbildungen auf der Sekundarstufe II wird bei Erst- und Zweitausbildungen auf die kostengünstigste Ausbildungsvariante abgestellt. *
 
-7
-
-416.11
+8
 
 StipV
+
+416.11
 
 § 19 *
 Darlehensvertrag
@@ -303,7 +406,7 @@ Altrechtliche Beiträge
 Semesters den geänderten Bestimmungen anzupassen.
 § 22–23 * …
 
-8
+9
 
 416.11
 
@@ -351,10 +454,12 @@ Erlasstitel
 § 8 Abs. 3
 §9
 § 9 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 2
 § 9 Abs. 2
 § 9 Abs. 3
-§ 9 Abs. 4
-§ 10
+
+10
 
 Beschluss
 04.12.1990
@@ -397,10 +502,10 @@ Beschluss
 07.05.2013
 20.08.2007
 07.07.2004
+04.03.2025
 26.02.2019
+04.03.2025
 26.02.2019
-21.05.2019
-02.10.2001
 
 Inkrafttreten
 01.09.1990
@@ -443,10 +548,10 @@ Inkrafttreten
 01.08.2013
 25.08.2007
 01.08.2004
+01.08.2025
 01.08.2019
+01.08.2025
 01.08.2019
-25.05.2019
-06.10.2001
 
 Änderung
 Erstfassung
@@ -491,7 +596,7 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
 geändert
 
 Amtsblatt
@@ -535,15 +640,19 @@ ABl. 28/2004
 ABl. 20/2013
 ABl. 34/2007
 ABl. 28/2004
+ABl. 10/2025
 ABl. 9/2019
+ABl. 10/2025
 ABl. 9/2019
-ABl. 21/2019
-ABl. 40/2001
-
-9
 
 416.11
+
+StipV
+
 Element
+§ 9 Abs. 4
+§ 9a
+§ 10
 § 10 Abs. 1, 1.
 § 10 Abs. 1, 2.
 § 10 Abs. 1, 3.
@@ -562,6 +671,7 @@ Element
 § 11 Abs. 3
 § 12
 § 12
+§ 12 Abs. 1
 § 12 Abs. 1
 § 12 Abs. 1bis
 § 12 Abs. 2
@@ -586,16 +696,11 @@ Element
 § 12 Abs. 5
 § 12 Abs. 6
 § 12 Abs. 6
-§ 12a
-§ 12a
-§ 12a Abs. 1
-§ 12a Abs. 1
-
-10
-
-StipV
 
 Beschluss
+21.05.2019
+04.03.2025
+02.10.2001
 26.02.2019
 26.02.2019
 26.02.2019
@@ -615,6 +720,7 @@ Beschluss
 02.10.2001
 26.02.2019
 26.02.2019
+04.03.2025
 26.02.2019
 26.02.2019
 26.02.2019
@@ -638,12 +744,11 @@ Beschluss
 26.02.2019
 07.07.2004
 26.02.2019
-03.08.1999
-26.02.2019
-20.08.2007
-26.02.2019
 
 Inkrafttreten
+25.05.2019
+01.08.2025
+06.10.2001
 01.08.2019
 01.08.2019
 01.08.2019
@@ -663,6 +768,7 @@ Inkrafttreten
 06.10.2001
 01.08.2019
 01.08.2019
+01.08.2025
 01.08.2019
 01.08.2019
 01.08.2019
@@ -686,12 +792,11 @@ Inkrafttreten
 01.08.2019
 01.08.2004
 01.08.2019
-01.08.1999
-01.08.2019
-25.08.2007
-01.08.2019
 
 Änderung
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -711,35 +816,35 @@ geändert
 geändert
 Titel geändert
 geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
 geändert
 eingefügt
 geändert
 aufgehoben
-eingefügt
+aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
 eingefügt
-Titel geändert
+eingefügt
+eingefügt
+aufgehoben
 geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
 aufgehoben
 
 Amtsblatt
+ABl. 21/2019
+ABl. 10/2025
+ABl. 40/2001
 ABl. 9/2019
 ABl. 9/2019
 ABl. 9/2019
@@ -759,6 +864,7 @@ ABl. 34/2007
 ABl. 40/2001
 ABl. 9/2019
 ABl. 9/2019
+ABl. 10/2025
 ABl. 9/2019
 ABl. 9/2019
 ABl. 9/2019
@@ -782,23 +888,29 @@ ABl. 28/2004
 ABl. 9/2019
 ABl. 28/2004
 ABl. 9/2019
-ABl. 31/1999
-ABl. 9/2019
-ABl. 34/2007
-ABl. 9/2019
+
+11
 
 416.11
-
-StipV
-
 Element
+§ 12a
+§ 12a
+§ 12a Abs. 1
+§ 12a Abs. 1
 § 12a Abs. 2
 § 12a Abs. 2, 1.
+§ 12a Abs. 2, 1.
+§ 12a Abs. 2, 2.
 § 12a Abs. 2, 2.
 § 12a Abs. 2, 3.
+§ 12a Abs. 2, 3.
+§ 12a Abs. 2, 4.
 § 12a Abs. 2, 4.
 § 12a Abs. 2, 5.
+§ 12a Abs. 2, 5.
 § 12a Abs. 2, 6.
+§ 12a Abs. 2, 6.
+§ 12a Abs. 3
 § 12b
 § 12b Abs. 4
 § 13
@@ -827,26 +939,30 @@ Element
 § 18 Abs. 3
 § 18 Abs. 3bis
 § 19
-§ 19 Abs. 1
-§ 20 Abs. 1
-§ 20a
-§ 20a Abs. 2
-§ 20a Abs. 2
-§ 21
-§ 22
-§ 22
-Anhang 1
-Anhang 1
-Anhang 2
+
+12
+
+StipV
 
 Beschluss
+03.08.1999
+26.02.2019
+20.08.2007
 26.02.2019
 26.02.2019
 26.02.2019
+04.03.2025
 26.02.2019
+04.03.2025
 26.02.2019
+04.03.2025
 26.02.2019
+04.03.2025
 26.02.2019
+04.03.2025
+26.02.2019
+04.03.2025
+04.03.2025
 26.02.2019
 01.03.2022
 26.02.2019
@@ -875,26 +991,26 @@ Beschluss
 07.05.2013
 21.05.2019
 08.01.2001
-26.02.2019
-26.02.2019
-08.01.2001
-02.10.2001
-26.02.2019
-28.05.1996
-03.08.1999
-07.05.2013
-07.05.2013
-26.02.2019
-26.02.2019
 
 Inkrafttreten
+01.08.1999
+01.08.2019
+25.08.2007
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2025
 01.08.2019
+01.08.2025
 01.08.2019
+01.08.2025
 01.08.2019
+01.08.2025
 01.08.2019
+01.08.2025
+01.08.2019
+01.08.2025
+01.08.2025
 01.08.2019
 01.08.2022
 01.08.2019
@@ -923,25 +1039,25 @@ Inkrafttreten
 01.08.2013
 25.05.2019
 01.01.2001
-01.08.2019
-01.08.2019
-01.01.2001
-06.10.2001
-01.08.2019
-01.08.1996
-01.08.1999
-01.08.2013
-01.08.2013
-01.08.2019
-01.08.2019
 
 Änderung
+eingefügt
+Titel geändert
+geändert
+aufgehoben
 geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -971,26 +1087,26 @@ eingefügt
 aufgehoben
 eingefügt
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 Amtsblatt
+ABl. 31/1999
+ABl. 9/2019
+ABl. 34/2007
 ABl. 9/2019
 ABl. 9/2019
 ABl. 9/2019
+ABl. 10/2025
 ABl. 9/2019
+ABl. 10/2025
 ABl. 9/2019
+ABl. 10/2025
 ABl. 9/2019
+ABl. 10/2025
 ABl. 9/2019
+ABl. 10/2025
+ABl. 9/2019
+ABl. 10/2025
+ABl. 10/2025
 ABl. 9/2019
 ABl. 9/2022
 ABl. 9/2019
@@ -1019,6 +1135,72 @@ ABl. 22/2010
 ABl. 20/2013
 ABl. 21/2019
 ABl. 2/2001
+
+416.11
+
+StipV
+
+Element
+§ 19 Abs. 1
+§ 20 Abs. 1
+§ 20a
+§ 20a Abs. 2
+§ 20a Abs. 2
+§ 21
+§ 22
+§ 22
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 2
+Anhang 2
+
+Beschluss
+26.02.2019
+26.02.2019
+08.01.2001
+02.10.2001
+26.02.2019
+28.05.1996
+03.08.1999
+07.05.2013
+07.05.2013
+26.02.2019
+04.03.2025
+26.02.2019
+04.03.2025
+
+Inkrafttreten
+01.08.2019
+01.08.2019
+01.01.2001
+06.10.2001
+01.08.2019
+01.08.1996
+01.08.1999
+01.08.2013
+01.08.2013
+01.08.2019
+01.08.2025
+01.08.2019
+01.08.2025
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+
+Amtsblatt
 ABl. 9/2019
 ABl. 9/2019
 ABl. 2/2001
@@ -1029,259 +1211,188 @@ ABl. 31/1999
 ABl. 20/2013
 ABl. 20/2013
 ABl. 35/2019
+ABl. 10/2025
 ABl. 35/2019
+ABl. 10/2025
 
-11
+13
 
 416.11
-
-12
 
 StipV
 
-416.11
-Anhang 1
-Anrechenbare Ausbildungskosten
-1. Kost und Logis zu Hause
-Alle Ausbildungsrichtungen
-Verschiedenes
-– Minderjährige
-– Volljährige
-Versicherung
-– Minderjährige
-– Volljährige
-2. Kost und Logis zu Hause mit auswärtigem Mittagessen
-Alle Ausbildungsrichtungen
-Verschiedenes
-– Minderjährige
-– Volljährige
-Versicherung
-– Minderjährige
-– 18- bis 25-Jährige
-– über 25-Jährige
-3. Kost und Logis ganz auswärts
-a.
-Schüler im Konvikt kantonseigener Mittelschulen
-b.
-Alle übrigen Ausbildungen
-Verschiedenes
-– Minderjährige
-– Volljährige
-Versicherung
-– Minderjährige
-– 18- bis 25-Jährige
-– über 25-Jährige
-4. Übrige Ausbildungskosten
-Schulgeld
-Lehrmittel, Materialien
-Kleider, Schuhe, Wäsche
-Fahrtabonnemente
-Berufskleider (sofern nicht von Lehrfirma zur
-Verfügung gestellt)
-Werkzeuge (sofern nicht von Lehrfirma zur
-Verfügung gestellt)
-
-Fr. 2'600
-Fr. 800
-Fr. 1'300
-Fr. 600
-Fr. 1'900
-Fr. 5'300
-Fr. 900
-Fr. 1'400
-Fr. 600
-Fr. 1'900
-Fr. 2'400
-Fr. 7'000
-Fr. 15'000
-Fr. 1'200
-Fr. 1'800
-Fr. 900
-Fr. 2'200
-Fr. 2'700
-effektiver Betrag
-pauschale Beträge
-Fr. 1'200
-pauschale Beträge
-pauschale Beträge
-pauschale Beträge
-
-1
-
-416.11
-
 Anhang 2: Elternbeitrag pro Jahr
-Anrechenbares
+anrechenbares
 Einkommen
 
 Elternbeitrag
 
-Anrechenbares
+anrechenbares
 Einkommen
 
 Elternbeitrag
-
-Fr. 72'000
-
-Fr. 300
-
-Fr. 92'000
-
-Fr. 8'600
-
-Fr. 73'000
-
-Fr. 600
-
-Fr. 93'000
-
-Fr. 9'200
 
 Fr. 74'000
 
-Fr. 900
+Fr. 200
 
 Fr. 94'000
 
-Fr. 9'800
+Fr. 6'100
 
 Fr. 75'000
 
-Fr. 1'200
+Fr. 400
 
 Fr. 95'000
 
-Fr. 10'400
+Fr. 6'500
 
 Fr. 76'000
 
-Fr. 1'500
+Fr. 600
 
 Fr. 96'000
 
-Fr. 11'000
+Fr. 6'900
 
 Fr. 77'000
 
-Fr. 1'800
+Fr. 800
 
 Fr. 97'000
 
-Fr. 11'600
+Fr. 7'400
 
 Fr. 78'000
 
-Fr. 2'200
+Fr. 1'000
 
 Fr. 98'000
 
-Fr. 12'200
+Fr. 7'900
 
 Fr. 79'000
 
-Fr. 2'600
+Fr. 1'200
 
 Fr. 99'000
 
-Fr. 12'800
+Fr. 8'400
 
 Fr. 80'000
 
-Fr. 3'000
+Fr. 1'400
 
 Fr. 100'000
 
-Fr. 13'400
+Fr. 8'900
 
 Fr. 81'000
 
-Fr. 3'400
+Fr. 1'600
 
 Fr. 101'000
 
-Fr. 14'000
+Fr. 9'400
 
 Fr. 82'000
 
-Fr. 3'800
+Fr. 1'900
 
 Fr. 102'000
 
-Fr. 14'700
+Fr. 9'900
 
 Fr. 83'000
 
-Fr. 4'200
+Fr. 2'200
 
 Fr. 103'000
 
-Fr. 15'400
+Fr. 10'400
 
 Fr. 84'000
 
-Fr. 4'600
+Fr. 2'500
 
 Fr. 104'000
 
-Fr. 16'100
+Fr. 10'900
 
 Fr. 85'000
 
-Fr. 5'100
+Fr. 2'800
 
 Fr. 105'000
 
-Fr. 16'800
+Fr. 11'500
 
 Fr. 86'000
 
-Fr. 5'600
+Fr. 3'100
 
 Fr. 106'000
 
-Fr. 17'500
+Fr. 12'100
 
 Fr. 87'000
 
-Fr. 6'100
+Fr. 3'400
 
 Fr. 107'000
 
-Fr. 18'200
+Fr. 12'700
 
 Fr. 88'000
 
-Fr. 6'600
+Fr. 3'700
 
 Fr. 108'000
 
-Fr. 18'900
+Fr. 13'300
 
 Fr. 89'000
 
-Fr. 7'100
+Fr. 4'100
 
 Fr. 109'000
 
-Fr. 19'600
+Fr. 13'900
 
 Fr. 90'000
 
-Fr. 7'600
+Fr. 4'500
 
 Fr. 110'000
 
-Fr. 20'300
+Fr. 14'500
 
 Fr. 91'000
 
-Fr. 8'100
+Fr. 4'900
 
 Fr. 111'000
 
-Fr. 21'000
+Fr. 15'100
 
-Je weitere Fr. 1'000 anrechenbares Einkommen erhöht sich der Elternbeitrag um
-Fr. 700.
+Fr. 92'000
+
+Fr. 5'300
+
+Fr. 112'000
+
+Fr. 15'700
+
+Fr. 93'000
+
+Fr. 5'700
+
+Fr. 113'000
+
+Fr. 16'400
+
+Je weitere Fr. 1'000 anrechenbares Einkommen erhöht sich der
+Elternbeitrag um Fr. 700.
 
 1
