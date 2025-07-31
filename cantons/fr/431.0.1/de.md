@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "431.0.1"
 title: "Gesetz über die Universität"
 lang: "de"
-version: "2023-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.0.1/versions/7938/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.0.1/versions/8553/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6586"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Universität
 
 (UniG)
 
-vom 19.11.1997 (Fassung in Kraft getreten am 01.09.2023)
+vom 19.11.1997 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Grosse Rat des Kantons Freiburg[^1]
 
@@ -43,6 +43,7 @@ beschliesst:
 - b) Sie trägt mit Hilfe der Forschung und einer angemessenen Verbreitung der Resultate dazu bei, die wissenschaftlichen Erkenntnisse zu mehren.
 - c) Sie sorgt für wissenschaftlichen Nachwuchs.
 - d) Sie trägt zur Weiterbildung bei.
+- e) Sie sorgt für die Aus- und Weiterbildung von Lehrerinnen und Lehrern und erbringt Dienstleistungen für sie.
 
 <sup>2</sup> Die Universität fördert die Zusammenarbeit und die Interdisziplinarität in Forschung und Lehre sowie das Nachdenken über die Bedingungen und Folgen der wissenschaftlichen Forschung.
 
@@ -170,9 +171,9 @@ beschliesst:
 
 <sup>1</sup> Wer einen nach diesem Gesetz geschützten Titel trägt, ohne Inhaberin oder Inhaber des entsprechenden Grades zu sein, wird mit Busse bestraft.
 
-<sup>2</sup> Die Verfolgung und die Beurteilung dieser Übertretungen werden durch die Strafprozessordnung geregelt. Im Übrigen gelten die Bestimmungen der Spezialgesetzgebung.
+<sup>2</sup> Die Verfolgung und die Beurteilung dieser Übertretungen werden durch die Strafprozessordnung[^3] geregelt. Im Übrigen gelten die Bestimmungen der Spezialgesetzgebung.
 
-<sup>3</sup> Die Bestimmungen des schweizerischen Strafgesetzbuches bleiben vorbehalten.
+<sup>3</sup> Die Bestimmungen des schweizerischen Strafgesetzbuches[^4] bleiben vorbehalten.
 
 ###### Art. 11c Disziplinarmassnahmen
 
@@ -190,9 +191,9 @@ beschliesst:
 
 <sup>2</sup> Um den Besonderheiten in der Führung und Verwaltung der Universität Rechnung zu tragen, werden die folgenden Zuständigkeiten des Staatsrats vom Rektorat ausgeübt:
 
-- a) das Personalförderungssystem (Art. 19 StPG);
-- b) die Förderung von Erfindungen und Vorschlägen des Personals (Art. 23 StPG);
-- c) die Modalitäten der Ausschreibung offener Stellen (Art. 25 StPG).
+- a) das Personalförderungssystem (Art. 19 StPG[^5]);
+- b) die Förderung von Erfindungen und Vorschlägen des Personals (Art. 23 StPG[^6]);
+- c) die Modalitäten der Ausschreibung offener Stellen (Art. 25 StPG[^7]).
 
 <sup>3</sup> Das von der Universität erlassene Personalreglement bedarf der Genehmigung durch den Staatsrat.
 
@@ -397,7 +398,7 @@ beschliesst:
 
 ###### Art. 34 Rektorat – Zusammensetzung
 
-<sup>1</sup> Dem Rektorat gehören der Rektor und zwei bis vier Vizerektoren an. Die Statuten der Universität bestimmen die Anzahl der Vizerektoren.
+<sup>1</sup> Dem Rektorat gehören die Rektorin oder der Rektor und zwei bis fünf Vizerektorinnen und Vizerektoren an. Die Statuten der Universität bestimmen die Anzahl der Vizerektorinnen und Vizerektoren.
 
 <sup>2</sup> In der Regel wird die Rektorin oder der Rektor aus der Professorenschaft gewählt. Sie oder er wird für fünf Jahre gewählt und ist wiederwählbar. Sie oder er wird von ihren oder seinen Lehr- und Forschungsaufgaben vollständig oder teilweise befreit.
 
@@ -552,21 +553,21 @@ beschliesst:
 
 <sup>2</sup> Die Rekurskommission besteht aus einer Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder einem Vizepräsidenten, sechs Beisitzerinnen oder Beisitzern und sechs Ersatzbeisitzerinnen oder -beisitzern, die vom Grossen Rat auf Antrag des Justizrats gewählt werden.
 
-<sup>3</sup> Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident werden aus dem Kreis der Berufsrichterinnen und Berufsrichter im Sinne des Justizgesetzes gewählt; die übrigen Mitglieder der Kommission müssen im Besitz eines Lizentiats oder Masters sein. Die Berufsrichterinnen und Berufsrichter müssen entweder im Besitz eines Anwaltspatentes oder eines Lizentiates oder Masters der Rechtswissenschaften sein und genügende praktische Kenntnisse zur Ausübung des Amtes nachweisen.
+<sup>3</sup> Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident werden aus dem Kreis der Berufsrichterinnen und Berufsrichter im Sinne des Justizgesetzes[^8] gewählt; die übrigen Mitglieder der Kommission müssen im Besitz eines Lizentiats oder Masters sein. Die Berufsrichterinnen und Berufsrichter müssen entweder im Besitz eines Anwaltspatentes oder eines Lizentiates oder Masters der Rechtswissenschaften sein und genügende praktische Kenntnisse zur Ausübung des Amtes nachweisen.
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen des Justizgesetzes über das Amt der Richterin oder des Richters sinngemäss für die Mitglieder der Kommission.
+<sup>4</sup> Im Übrigen gelten die Bestimmungen des Justizgesetzes[^9] über das Amt der Richterin oder des Richters sinngemäss für die Mitglieder der Kommission.
 
 ###### Art. 47c Zuständigkeiten
 
 <sup>1</sup> Die Rekurskommission entscheidet über Beschwerden gegen letztinstanzliche Entscheide des Rektorats, einer Fakultät, einer anderen Lehr- und Forschungseinheit, einer universitären Kommission oder eines Organs einer universitären Körperschaft; Artikel 35 Abs. 1 Bst. d Ziff. 2 und die Gesetzgebung über das Staatspersonal bleiben vorbehalten.
 
-<sup>2</sup> Entscheide der Rekurskommission können nach dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde an das Kantonsgericht angefochten werden.
+<sup>2</sup> Entscheide der Rekurskommission können nach dem Gesetz über die Verwaltungsrechtspflege[^10] mit Beschwerde an das Kantonsgericht angefochten werden.
 
 ###### Art. 47d Arbeitsweise
 
 <sup>1</sup> Die Kommission tagt unter dem Vorsitz der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten mit vier von ihr oder ihm bestimmten Beisitzerinnen oder Beisitzern.
 
-<sup>2</sup> Die Rekurskommission ist in der Ausübung ihrer Zuständigkeiten unabhängig und untersteht der Aufsicht durch den Justizrat; die Bestimmungen des Justizgesetzes zur Aufsicht gelten sinngemäss.
+<sup>2</sup> Die Rekurskommission ist in der Ausübung ihrer Zuständigkeiten unabhängig und untersteht der Aufsicht durch den Justizrat; die Bestimmungen des Justizgesetzes[^11] zur Aufsicht gelten sinngemäss.
 
 <sup>3</sup> Die Kommission tagt so oft wie notwendig. Sie kann auf dem Zirkulationsweg entscheiden, sofern kein Mitglied sich dem widersetzt.
 
@@ -576,7 +577,7 @@ beschliesst:
 
 ###### Art. 47e Verfahren
 
-<sup>1</sup> Das Verfahren vor der Kommission richtet sich nach dem Gesetz über die Verwaltungsrechtspflege.
+<sup>1</sup> Das Verfahren vor der Kommission richtet sich nach dem Gesetz über die Verwaltungsrechtspflege[^12].
 
 <sup>2</sup> Es ist unentgeltlich; der unterliegenden Beschwerdeführerin oder dem unterliegenden Beschwerdeführer kann jedoch für das Verfahren vor der Rekurskommission eine Pauschalgebühr von höchstens 500 Franken auferlegt werden, wenn:
 
@@ -607,6 +608,12 @@ beschliesst:
 
 <sup>1</sup> Die Universität legt die für die Zusammenführung der Lehrpersonenausbildung notwendigen internen Übergangsbestimmungen zur Änderung vom 29. Juni 2023 (ASF 2023_059) fest.
 
+###### Art. 50b
+
+<sup>1</sup> Studierende, die ihre Ausbildung an der Pädagogischen Hochschule Freiburg begonnen haben, setzen ihre Ausbildung an der Universität fort.
+
+<sup>2</sup> Die unter dem Gesetz über die Pädagogische Hochschule Freiburg getroffenen Entscheide sind nach den in dieser Gesetzgebung vorgesehenen Rechtsmitteln anfechtbar.
+
 ###### Art. 51 Statuten und Reglemente
 
 <sup>1</sup> Die universitären Organe erlassen die Statuten und Reglemente, die zum Vollzug dieses Gesetzes notwendig sind.
@@ -625,7 +632,7 @@ beschliesst:
 
 ###### Art. 52 Vollzug und Inkrafttreten
 
-<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^3]
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^13]
 
 BL/AGS 1997 f 568 / d 553
 
@@ -697,6 +704,7 @@ BL/AGS 1997 f 568 / d 553
 | 10.09.2015 | Art. 31 | geändert | 01.01.2016 | 2015_089 |
 | 29.06.2023 | Art. 1 Abs. 1, b) | geändert | 01.09.2023 | 2023_059 |
 | 29.06.2023 | Art. 2 Abs. 1, d) | geändert | 01.09.2023 | 2023_059 |
+| 29.06.2023 | Art. 2 Abs. 1, e) | eingefügt | 01.08.2025 | 2023_059 |
 | 29.06.2023 | Art. 9 Abs. 5 | geändert | 01.09.2023 | 2023_059 |
 | 29.06.2023 | Art. 10b Abs. 3 | geändert | 01.09.2023 | 2023_059 |
 | 29.06.2023 | Art. 10c Abs. 1 | geändert | 01.09.2023 | 2023_059 |
@@ -751,6 +759,7 @@ BL/AGS 1997 f 568 / d 553
 | 29.06.2023 | Art. 33 Abs. 1, c), 2. | geändert | 01.09.2023 | 2023_059 |
 | 29.06.2023 | Art. 33 Abs. 1, d), 1. | geändert | 01.09.2023 | 2023_059 |
 | 29.06.2023 | Art. 33 Abs. 1, d), 2. | geändert | 01.09.2023 | 2023_059 |
+| 29.06.2023 | Art. 34 Abs. 1 | geändert | 01.08.2025 | 2023_059 |
 | 29.06.2023 | Art. 34 Abs. 2 | geändert | 01.09.2023 | 2023_059 |
 | 29.06.2023 | Art. 34 Abs. 3 | geändert | 01.09.2023 | 2023_059 |
 | 29.06.2023 | Art. 35 Abs. 1, a), 3. | geändert | 01.09.2023 | 2023_059 |
@@ -787,6 +796,7 @@ BL/AGS 1997 f 568 / d 553
 | 29.06.2023 | Art. 47e Abs. 2, a) | geändert | 01.09.2023 | 2023_059 |
 | 29.06.2023 | Art. 47e Abs. 2, b) | geändert | 01.09.2023 | 2023_059 |
 | 29.06.2023 | Art. 50a | eingefügt | 01.09.2023 | 2023_059 |
+| 29.06.2023 | Art. 50b | eingefügt | 01.08.2025 | 2023_059 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -795,6 +805,7 @@ BL/AGS 1997 f 568 / d 553
 | Erlass | Grunderlass | 19.11.1997 | 01.04.1998 | BL/AGS 1997 f 568 / d 553 |
 | Art. 1 Abs. 1, b) | geändert | 29.06.2023 | 01.09.2023 | 2023_059 |
 | Art. 2 Abs. 1, d) | geändert | 29.06.2023 | 01.09.2023 | 2023_059 |
+| Art. 2 Abs. 1, e) | eingefügt | 29.06.2023 | 01.08.2025 | 2023_059 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 9 | geändert | 27.06.2014 | 01.01.2015 | 2014_060 |
 | Art. 9 Abs. 5 | geändert | 29.06.2023 | 01.09.2023 | 2023_059 |
@@ -885,6 +896,7 @@ BL/AGS 1997 f 568 / d 553
 | Art. 33 Abs. 1, d), 1. | geändert | 29.06.2023 | 01.09.2023 | 2023_059 |
 | Art. 33 Abs. 1, d), 2. | geändert | 29.06.2023 | 01.09.2023 | 2023_059 |
 | Art. 34 | geändert | 27.06.2014 | 01.01.2015 | 2014_060 |
+| Art. 34 Abs. 1 | geändert | 29.06.2023 | 01.08.2025 | 2023_059 |
 | Art. 34 Abs. 2 | geändert | 29.06.2023 | 01.09.2023 | 2023_059 |
 | Art. 34 Abs. 3 | geändert | 29.06.2023 | 01.09.2023 | 2023_059 |
 | Art. 35 | geändert | 27.06.2014 | 01.01.2015 | 2014_060 |
@@ -944,9 +956,20 @@ BL/AGS 1997 f 568 / d 553
 | Art. 47e Abs. 2, b) | geändert | 29.06.2023 | 01.09.2023 | 2023_059 |
 | Art. 50 | geändert | 27.06.2014 | 01.01.2015 | 2014_060 |
 | Art. 50a | eingefügt | 29.06.2023 | 01.09.2023 | 2023_059 |
+| Art. 50b | eingefügt | 29.06.2023 | 01.08.2025 | 2023_059 |
 | Art. 51a | eingefügt | 27.06.2014 | 01.01.2015 | 2014_060 |
 | Art. 51b | eingefügt | 27.06.2014 | 01.01.2015 | 2014_060 |
 
 [^1]: Erlass bis 31.12.2015 unter 430.1 eingeordnet.
 [^2]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
-[^3]: Datum des Inkrafttretens: 1. April 1998 (StRB 17.03.1998).
+[^3]: SR 312.0
+[^4]: SR 311.0
+[^5]: SGF 122.70.1
+[^6]: SGF 122.70.1
+[^7]: SGF 122.70.1
+[^8]: SGF 130.1
+[^9]: SGF 130.1
+[^10]: SGF 150.1
+[^11]: SGF 130.1
+[^12]: SGF 130.1
+[^13]: Datum des Inkrafttretens: 1. April 1998 (StRB 17.03.1998).
