@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.21"
 title: "Verordnung über die Nachführung und die Veröffentlichung der Leistungskataloge"
 lang: "fr"
-version: "2009-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.21/versions/5047/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.21/versions/8225/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6354"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la gestion de la mise à jour et de la publication des catalogues de prestations
 
-du 09.06.2009 (version entrée en vigueur le 01.07.2009)
+du 09.06.2009 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -49,7 +49,7 @@ Arrête:
 
 <sup>1</sup> Les unités GpP (Gestion par prestations) présentent et mettent à jour leurs catalogues de prestations en conformité avec les règles de gestion validées par l'Administration des finances.
 
-<sup>2</sup> L'hôpital fribourgeois, le Réseau fribourgeois de soins en santé mentale, la Haute Ecole spécialisée de Suisse occidentale – Fribourg, la Haute Ecole pédagogique, l'Université, l'Etablissement cantonal des assurances sociales, l'Etablissement cantonal d'assurance des bâtiments et l'Office de la circulation et de la navigation présentent et mettent à jour leurs prestations sous une forme appropriée, soumise pour approbation à la Direction à laquelle ils sont rattachés ou subordonnés.
+<sup>2</sup> L'hôpital fribourgeois, le Réseau fribourgeois de soins en santé mentale, la Haute Ecole spécialisée de Suisse occidentale – Fribourg, l'Université de Fribourg, l'Etablissement cantonal des assurances sociales, l'Etablissement cantonal d'assurance des bâtiments et l'Office de la circulation et de la navigation présentent et mettent à jour leurs prestations sous une forme appropriée, soumise pour approbation à la Direction à laquelle ils sont rattachés ou subordonnés.
 
 ###### Art. 6 Entrée en vigueur
 
@@ -62,9 +62,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 09.06.2009 | Acte | acte de base | 01.07.2009 | 2009_064 |
+| 17.06.2025 | Art. 5 al. 2 | modifié | 01.08.2025 | 2025_038 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 09.06.2009 | 01.07.2009 | 2009_064 |
+| Art. 5 al. 2 | modifié | 17.06.2025 | 01.08.2025 | 2025_038 |

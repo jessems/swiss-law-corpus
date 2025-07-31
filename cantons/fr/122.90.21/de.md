@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.21"
 title: "Verordnung über die Nachführung und die Veröffentlichung der Leistungskataloge"
 lang: "de"
-version: "2009-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.21/versions/5047/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.21/versions/8225/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6354"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Nachführung und die Veröffentlichung der Leistungskataloge
 
-vom 09.06.2009 (Fassung in Kraft getreten am 01.07.2009)
+vom 09.06.2009 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>1</sup> Die LoF-Einheiten (Einheiten mit leistungsorientierter Führung) führen ihre Leistungskataloge nach den von der Finanzverwaltung validierten Führungsregeln und führen sie dementsprechend nach.
 
-<sup>2</sup> Das freiburger spital, das Freiburger Netz für die Pflege im Bereich psychische Gesundheit, die Fachhochschule Westschweiz – Freiburg, die Pädagogische Hochschule, die Universität, die Kantonale Sozialversicherungsanstalt, die Kantonale Gebäudeversicherung und das Amt für Strassenverkehr und Schifffahrt weisen ihre Leistungen in der ihnen eigenen, von der jeweiligen Direktion validierten Form aus und führen sie entsprechend nach.
+<sup>2</sup> Das freiburger spital, das Freiburger Netz für die Pflege im Bereich psychische Gesundheit, die Fachhochschule Westschweiz – Freiburg, die Universität Freiburg, die Kantonale Sozialversicherungsanstalt, die Kantonale Gebäudeversicherung und das Amt für Strassenverkehr und Schifffahrt weisen ihre Leistungen in der ihnen eigenen, von der jeweiligen Direktion validierten Form aus und führen sie entsprechend nach.
 
 ###### Art. 6 Inkrafttreten
 
@@ -62,9 +62,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 09.06.2009 | Erlass | Grunderlass | 01.07.2009 | 2009_064 |
+| 17.06.2025 | Art. 5 Abs. 2 | geändert | 01.08.2025 | 2025_038 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.06.2009 | 01.07.2009 | 2009_064 |
+| Art. 5 Abs. 2 | geändert | 17.06.2025 | 01.08.2025 | 2025_038 |
