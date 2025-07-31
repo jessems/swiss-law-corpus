@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "fr"
-version: "2023-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7873/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/8391/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur la gouvernance de la digitalisation et des systèmes d'informatio
 
 (OGDSI)
 
-du 28.06.2021 (version entrée en vigueur le 01.12.2023)
+du 28.06.2021 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -203,7 +203,7 @@ Arrête:
 
 <sup>1</sup> Les commissions spécialisées sont organisées conformément aux dispositions du règlement sur l'organisation et le fonctionnement des commissions de l'Etat.
 
-<sup>2</sup> Les membres des commissions spécialisées sont indemnisés conformément aux dispositions de l'ordonnance concernant la rémunération des membres des commissions de l'Etat.
+<sup>2</sup> Les membres des commissions spécialisées sont indemnisés conformément aux dispositions de l'ordonnance concernant la rémunération des membres des commissions de l'Etat[^1].
 
 ###### Art. 19 Bénéficiaires
 
@@ -221,7 +221,7 @@ Arrête:
 
 ###### Art. 20 Prestataires externes
 
-<sup>1</sup> L'externalisation du traitement de données et de la gestion d'outils informatiques au sens des articles 27 et suivants LCyb ainsi que l'appel à des prestataires externes sont mis en œuvre sous la responsabilité du SITel.
+<sup>1</sup> L'externalisation du traitement de données et de la gestion d'outils informatiques au sens des articles 27 et suivants LCyb[^2] ainsi que l'appel à des prestataires externes sont mis en œuvre sous la responsabilité du SITel.
 
 <sup>2</sup> La procédure d'acquisition des prestations externes en matière de digitalisation et de systèmes d'information est régie par le droit applicable en matière de marchés publics. Le SITel est le service organisateur.
 
@@ -348,7 +348,7 @@ Arrête:
 
 ###### Art. A1-1 Statut
 
-<sup>1</sup> La Commission informatique des autorités judiciaires (ci-après: la CIAJ) est une commission spécialisée au sens de l'article 15 dont le domaine de compétence s'étend à l'ensemble des autorités judiciaires telles qu'elles sont définies à l'article 3 de la loi du 31 mai 2010 sur la justice, à l'exception des préfets.
+<sup>1</sup> La Commission informatique des autorités judiciaires (ci-après: la CIAJ) est une commission spécialisée au sens de l'article 15 dont le domaine de compétence s'étend à l'ensemble des autorités judiciaires telles qu'elles sont définies à l'article 3 de la loi du 31 mai 2010 sur la justice[^3], à l'exception des préfets.
 
 <sup>2</sup> Elle est rattachée administrativement à la Direction de la sécurité, de la justice et du sport et est présidée par un ou une juge cantonal‑e.
 
@@ -391,7 +391,7 @@ Arrête:
 
 <sup>1</sup> Le domaine de compétence de la CIEns s'étend:
 
-- a) aux écoles secondaires du deuxième degré, aux écoles professionnelles, au Centre de perfectionnement interprofessionnel, à la section en charge de la formation de Grangeneuve, à la Haute Ecole pédagogique, au Conservatoire ainsi qu'aux autres écoles et services qui font usage des moyens informatiques mis à leur disposition par le SITel dans le domaine de l'enseignement;
+- a) aux écoles secondaires du deuxième degré, aux écoles professionnelles, au Centre de perfectionnement interprofessionnel, à la section en charge de la formation de Grangeneuve, au Conservatoire ainsi qu'aux autres écoles et services qui font usage des moyens informatiques mis à leur disposition par le SITel dans le domaine de l'enseignement;
 - b) aux enseignants et enseignantes, élèves, étudiants et étudiantes ainsi qu'au personnel technique ou administratif faisant usage des systèmes d'information des écoles de tous les degrés d'enseignement mentionnés à la lettre a ci-dessus.
 
 <sup>2</sup> Les domaines qui relèvent de la compétence des communes sont réservés.
@@ -574,6 +574,7 @@ Arrête:
 | 06.07.2023 | Art. A7-3 al. 1, a) | modifié | 01.08.2023 | 2023_062 |
 | 20.11.2023 | Titre de l'acte | modifié | 01.12.2023 | 2023_102 |
 | 20.11.2023 | Art. A3-3 al. 1, a1) | introduit | 01.12.2023 | 2023_102 |
+| 17.06.2025 | Art. A2-2 al. 1, a) | modifié | 01.08.2025 | 2025_038 |
 
 # Tableau des modifications – Par article
 
@@ -592,6 +593,11 @@ Arrête:
 | Art. A1-2 al. 1, g) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A2-1 al. 2 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A2-2 al. 1, a) | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. A2-2 al. 1, a) | modifié | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. A3-3 al. 1, a1) | introduit | 20.11.2023 | 01.12.2023 | 2023_102 |
 | Art. A6-1 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A7-3 al. 1, a) | modifié | 06.07.2023 | 01.08.2023 | 2023_062 |
+
+[^1]: RSF 122.8.41
+[^2]: RSF 184.1
+[^3]: RSF 130.1
