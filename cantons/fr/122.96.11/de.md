@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "de"
-version: "2023-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7873/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/8391/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Governance der Digitalisierung und der Informationssysteme 
 
 (GDISV)
 
-vom 28.06.2021 (Fassung in Kraft getreten am 01.12.2023)
+vom 28.06.2021 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -203,7 +203,7 @@ beschliesst:
 
 <sup>1</sup> Die IT-Fachkommissionen sind gemäss den Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates organisiert.
 
-<sup>2</sup> Die Vergütungen für die IT-Fachkommissionsmitglieder richten sich nach den Bestimmungen der Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates.
+<sup>2</sup> Die Vergütungen für die IT-Fachkommissionsmitglieder richten sich nach den Bestimmungen der Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates[^1].
 
 ###### Art. 19 Leistungsempfänger/innen
 
@@ -221,7 +221,7 @@ beschliesst:
 
 ###### Art. 20 Externe Leistungserbringer/innen
 
-<sup>1</sup> Die Auslagerung der Bearbeitung von Daten und der Verwaltung von Informatiktools im Sinne der Artikel 27 ff. E-GovG sowie der Beizug externer Leistungserbringer/innen erfolgen unter der Verantwortung des ITA.
+<sup>1</sup> Die Auslagerung der Bearbeitung von Daten und der Verwaltung von Informatiktools im Sinne der Artikel 27 ff. E-GovG[^2] sowie der Beizug externer Leistungserbringer/innen erfolgen unter der Verantwortung des ITA.
 
 <sup>2</sup> Das Verfahren zur Beschaffung von externen Leistungen im Bereich Digitalisierung und Informationssysteme richtet sich nach dem im öffentlichen Beschaffungswesen anwendbaren Recht. Beschaffungsstelle/Organisator ist das ITA.
 
@@ -348,7 +348,7 @@ beschliesst:
 
 ###### Art. A1-1 Status
 
-<sup>1</sup> Die Informatikkommission für die Gerichtsbehörden (IKGB) ist eine IT-Fachkommission im Sinne von Artikel 15. Ihr Zuständigkeitsbereich erstreckt sich auf alle Gerichtsbehörden, wie sie in Artikel 3 des Justizgesetzes vom 31. Mai 2010 definiert werden, mit Ausnahme der Oberamtspersonen.
+<sup>1</sup> Die Informatikkommission für die Gerichtsbehörden (IKGB) ist eine IT-Fachkommission im Sinne von Artikel 15. Ihr Zuständigkeitsbereich erstreckt sich auf alle Gerichtsbehörden, wie sie in Artikel 3 des Justizgesetzes vom 31. Mai 2010[^3] definiert werden, mit Ausnahme der Oberamtspersonen.
 
 <sup>2</sup> Sie ist administrativ der Sicherheits-, Justiz- und Sportdirektion zugewiesen und wird von einer Kantonsrichterin oder einem Kantonsrichter präsidiert.
 
@@ -391,7 +391,7 @@ beschliesst:
 
 <sup>1</sup> Der Zuständigkeitsbereich der IKU erstreckt sich auf:
 
-- a) die Schulen der Sekundarstufe 2, die Berufsfachschulen, das Interprofessionelle Weiterbildungszentrum, die für die Ausbildung zuständige Sektion von Grangeneuve, die Pädagogische Hochschule, das Konservatorium sowie die sonstigen Schulen und Dienststellen, die im Unterrichtswesen vom ITA bereitgestellte Informatikmittel nutzen;
+- a) die Schulen der Sekundarstufe 2, die Berufsfachschulen, das Interprofessionelle Weiterbildungszentrum, die für die Ausbildung zuständige Sektion von Grangeneuve, das Konservatorium sowie die sonstigen Schulen und Dienststellen, die im Unterrichtswesen vom ITA bereitgestellte Informatikmittel nutzen;
 - b) die Lehrpersonen, Schülerinnen und Schüler, Studierenden sowie auf die technischen und Verwaltungsangestellten, welche die Informationssysteme der Schulen aller Unterrichtsstufen nach Buchstabe a nutzen.
 
 <sup>2</sup> Die Bereiche in der Zuständigkeit der Gemeinden bleiben vorbehalten.
@@ -574,6 +574,7 @@ beschliesst:
 | 06.07.2023 | Art. A7-3 Abs. 1, a) | geändert | 01.08.2023 | 2023_062 |
 | 20.11.2023 | Erlasstitel | geändert | 01.12.2023 | 2023_102 |
 | 20.11.2023 | Art. A3-3 Abs. 1, a1) | eingefügt | 01.12.2023 | 2023_102 |
+| 17.06.2025 | Art. A2-2 Abs. 1, a) | geändert | 01.08.2025 | 2025_038 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -592,6 +593,11 @@ beschliesst:
 | Art. A1-2 Abs. 1, g) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A2-1 Abs. 2 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A2-2 Abs. 1, a) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. A2-2 Abs. 1, a) | geändert | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. A3-3 Abs. 1, a1) | eingefügt | 20.11.2023 | 01.12.2023 | 2023_102 |
 | Art. A6-1 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A7-3 Abs. 1, a) | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
+
+[^1]: SGF 122.8.41
+[^2]: SGF 184.1
+[^3]: SGF 130.1
