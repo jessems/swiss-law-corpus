@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.123"
 title: "Verordnung über die Mittelschule"
 lang: "de"
-version: "2024-09-15"
-source: "https://www.lexfind.ch/tolv/250044/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/260739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1738"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Mittelschule (Mittelschulverordnung)
-Vom 3. Juni 2015 (Stand 15. September 2024)
+Vom 3. Juni 2015 (Stand 1. August 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -373,7 +373,8 @@ des IB Diploma Programmes nicht erfüllt, wird einer anderen Abteilung zugeteilt
 Aufnahme in den Lehrgang für Leistungssportlerinnen und -sportler *
 1
 Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
-im Rahmen der verfügbaren Plätze den Lehrgang für Leistungssportlerinnen und sportler absolvieren, sofern sie die Eignungsabklärung erfolgreich durchlaufen. *
+im Rahmen der verfügbaren Plätze den Lehrgang für Leistungssportlerinnen und
+-sportler absolvieren, sofern sie die Eignungsabklärung erfolgreich durchlaufen. *
 
 8
 
@@ -1446,6 +1447,8 @@ Anhang 03b
 05.06.2024
 05.06.2024
 05.06.2024
+21.05.2025
+21.05.2025
 
 01.08.2022
 01.08.2022
@@ -1471,6 +1474,8 @@ Anhang 03b
 15.09.2024
 15.09.2024
 15.09.2024
+01.08.2025
+01.08.2025
 
 Anhang 03c
 Anhang 05
@@ -1496,6 +1501,8 @@ Anhang 12c
 § 36 Abs. 2
 Anhang 19
 Anhang 20
+Anhang 01b
+Anhang 10a
 
 Änderung
 Name und Inhalt geändert
@@ -1531,6 +1538,8 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+eingefügt
 
 AGS Fundstelle
 2022/10-04
@@ -1566,6 +1575,8 @@ AGS Fundstelle
 2024/07-03
 2024/07-03
 2024/07-03
+2025/04-15
+2025/04-15
 
 19
 
@@ -1899,6 +1910,7 @@ Anhang 01a
 Anhang 01b
 Anhang 01b
 Anhang 01b
+Anhang 01b
 Anhang 02
 Anhang 02
 Anhang 02a
@@ -1917,6 +1929,7 @@ Beschluss
 28.10.2015
 03.05.2017
 13.12.2023
+21.05.2025
 28.10.2015
 15.05.2019
 28.10.2015
@@ -1935,6 +1948,7 @@ Inkrafttreten
 01.08.2016
 01.08.2017
 01.08.2024
+01.08.2025
 01.08.2016
 01.08.2019
 01.08.2016
@@ -1966,6 +1980,7 @@ Anhang 09
 Anhang 10
 Anhang 10
 Anhang 10
+Anhang 10a
 Anhang 11
 Anhang 11
 Anhang 11a
@@ -1991,8 +2006,6 @@ Anhang 14a
 Anhang 14a
 Anhang 14a
 Anhang 14b
-Anhang 14b
-Anhang 14c
 
 04.05.2022
 28.10.2015
@@ -2016,6 +2029,7 @@ Anhang 14c
 28.10.2015
 15.05.2019
 04.05.2022
+21.05.2025
 09.12.2015
 15.05.2019
 09.12.2015
@@ -2041,8 +2055,6 @@ Anhang 14c
 09.05.2018
 15.05.2019
 09.05.2018
-15.05.2019
-15.05.2019
 
 01.08.2022
 01.08.2016
@@ -2066,6 +2078,7 @@ Anhang 14c
 01.08.2016
 01.08.2019
 01.08.2022
+01.08.2025
 01.08.2016
 01.08.2019
 01.08.2016
@@ -2091,8 +2104,6 @@ Anhang 14c
 01.08.2018
 01.08.2019
 01.08.2018
-01.08.2019
-01.08.2019
 
 Änderung
 eingefügt
@@ -2101,6 +2112,7 @@ Inhalt geändert
 Inhalt geändert
 aufgehoben
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2133,32 +2145,31 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-aufgehoben
-Inhalt geändert
-Inhalt geändert
-eingefügt
-aufgehoben
 eingefügt
 Inhalt geändert
 aufgehoben
-eingefügt
 Inhalt geändert
 Inhalt geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
-aufgehoben
-Inhalt geändert
-Inhalt geändert
-eingefügt
-Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+aufgehoben
 eingefügt
 
 AGS Fundstelle
@@ -2170,6 +2181,7 @@ AGS Fundstelle
 2016/3-03
 2017/5-21
 2024/03-07
+2025/04-15
 2016/3-03
 2019/3-14
 2016/3-03
@@ -2200,6 +2212,7 @@ AGS Fundstelle
 2016/3-03
 2019/3-14
 2022/12-05
+2025/04-15
 2016/3-12
 2019/3-14
 2016/3-12
@@ -2225,13 +2238,13 @@ AGS Fundstelle
 2018/4-18
 2019/3-14
 2018/4-18
-2019/3-14
-2019/3-14
 
 21
 
 423.123
 Element
+Anhang 14b
+Anhang 14c
 Anhang 15
 Anhang 15
 Anhang 15a
@@ -2253,6 +2266,8 @@ Anhang 18
 Anhang 19
 
 Beschluss
+15.05.2019
+15.05.2019
 03.05.2017
 09.05.2018
 09.05.2018
@@ -2274,6 +2289,8 @@ Beschluss
 27.10.2021
 
 Inkrafttreten
+01.08.2019
+01.08.2019
 01.08.2017
 01.08.2018
 01.08.2018
@@ -2349,6 +2366,8 @@ Anhang 27
 
 Änderung
 Inhalt geändert
+eingefügt
+Inhalt geändert
 Inhalt geändert
 eingefügt
 Inhalt geändert
@@ -2383,6 +2402,8 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+2019/3-14
+2019/3-14
 2017/5-21
 2018/4-19
 2018/4-19
@@ -2419,7 +2440,7 @@ AGS Fundstelle
 
 423.123
 
-Anhang 1b * (Stand 1. August 2024)
+Anhang 1b * (Stand 1. August 2025)
 1.
 
 Stundentafel Maturitätslehrgänge
@@ -2579,7 +2600,8 @@ Akzentfächer
 Ausschreibung:
 Alte Sprachen, Moderne Sprachen, Mathematik/Naturwissenschaften/Technik/
 Informatik und Geistes- und Sozialwissenschaften werden an allen KS
-ausgeschrieben.
+ausgeschrieben. Davon ausgenommen ist die Kantonsschule Stein, an der das
+Akzentfach Alte Sprachen nicht ausgeschrieben wird.
 Durchführung:
 Welche der ausgeschriebenen Akzentfachkurse durchgeführt werden, entscheidet die
 Rektorin beziehungsweise der Rektor.
@@ -2589,8 +2611,8 @@ Latein, Französisch, Italienisch, Spanisch, Physik und Anwendungen der Mathemat
 Biologie und Chemie, Wirtschaft und Recht, Philosophie/Pädagogik/ Psychologie,
 Bildnerisches Gestalten sowie Musik (mit Instrumentalunterricht) werden an allen KS
 ausgeschrieben. Davon ausgenommen ist die Kantonsschule Stein, an der die
-Schwerpunktfächer Latein, Italienisch, Bildnerisches Gestalten sowie Musik
-(mit Instrumentalunterricht) nicht ausgeschrieben werden.
+Schwerpunktfächer Französisch, Latein, Italienisch, Bildnerisches Gestalten sowie
+Musik (mit Instrumentalunterricht) nicht ausgeschrieben werden.
 Durchführung:
 Welche der ausgeschriebenen Schwerpunktfachkurse
 entscheidet die Rektorin beziehungsweise der Rektor.
@@ -141687,6 +141709,22685 @@ Konsum
 Darlehensvertrag und Konsumkreditverträge vergleichen.
 
 300
+
+Anhang 10a
+423.123
+
+Fachlehrpläne der
+Kantonsschule Stein
+Gymnasium
+August 2025
+
+Kantonsschule Stein
+Münchwilerstrasse 6
+4332 Stein
+062 835 50 75
+info@kantistein.ch
+
+Inhaltsverzeichnis
+Grundla enfach Bildnerisches Gestalten
+
+4
+
+Er änzun sfach Bildnerisches Gestalten
+
+13
+
+Grundla enfach Biolo ie
+
+17
+
+Er änzun sfach Biolo ie
+
+25
+
+Schwerpunktfach Biolo ie und Chemie
+
+29
+
+Grundla enfach Chemie
+
+43
+
+Er änzun sfach Chemie
+
+55
+
+Grundla enfach Deutsch
+
+59
+
+Grundla enfach En lisch
+
+73
+
+Grundla enfach Französisch
+
+88
+
+Grundla enfach Geo raﬁe
+
+102
+
+Er änzun sfach Geo raﬁe
+
+110
+
+Grundla enfach Geschichte
+
+112
+
+Er änzun sfach Geschichte
+
+122
+
+Obli atorisches Fach Informatik
+
+127
+
+Er änzun sfach Informatik
+
+135
+
+Grundla enfach Instrumentalmusik
+
+139
+
+Er änzun sfach Instrumentalunterricht
+
+151
+
+Grundla enfach Italienisch
+
+158
+
+Grundla enfach Mathematik
+
+172
+
+Er änzun sfach Anwendungen der Mathematik
+
+189
+
+Schwerpunktfach Physik und Anwendun der Mathematik
+
+192
+
+Grundla enfach Musik
+
+201
+
+Er änzun sfach Musik
+
+210
+
+Er änzun sfach Philosophie
+
+215
+
+Grundla enfach Physik
+
+220
+
+Er änzun sfach Physik
+
+231
+
+Schwerpunktfach Psycholo ie / Päda o ik / Philosophie (Kombifach)
+
+234
+
+Er änzun sfach Psycholo ie und Päda o ik
+
+248
+
+Er änzun sfach Reli ionslehre
+
+256
+
+Schwerpunktfach Spanisch
+
+263
+
+Obli atorisches Fach Sport
+
+273
+
+Er änzun sfach Sport
+
+277
+
+Obli atorisches Fach Einführung in Wirtschaft und Recht
+
+280
+
+Schwerpunktfach Wirtschaft und Recht
+
+285
+
+Er änzun sfach Wirtschaft und Recht
+
+294
+
+Lehrplan für das Grundla enfach Bildnerisches Gestalten
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+2
+
+3
+
+2
+
+0
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Bildnerisches Gestalten und Bildbetrachtun verknüpfen Wahrnehmen, Handeln, Reflektieren
+und Vermitteln. Sie befähi en die Schülerinnen und Schüler, sich in der visuellen Welt zu orientieren. Dem Lernen durch konkretes, an ewandtes Tun wird in der bildnerischen Gestaltun
+eine wichti e Rolle zu emessen.
+2.
+
+Wahrnehmen und verstehen
+
+Bilder sind in unserer multimedial beeinflussten Gesellschaft omnipräsent und prä en sowohl
+unsere Kommunikations- als auch Wahrnehmun sstrukturen. Schülerinnen und Schüler entwickeln die Fähi keit, Bilder, Architektur, Desi n und visuelle Phänomene bewusst wahrzunehmen.
+Wahrnehmen heisst, sich auf einen Betrachtun s e enstand zu konzentrieren, sich sowohl einer Systematik des Schauens zu bedienen als auch sinnlich-körperliche Empfindun en zu zulassen und zu nutzen. Die Schülerinnen und Schüler werden befähi t, ihr differenziertes Vorstellun svermö en und die erworbene Visualisierun skompetenz auch in anderen Fachbereichen
+einzusetzen. Sie erweitern ihr Wissen über Epochen, Kulturen und deren Bildsprache. Durch die
+Auseinandersetzun mit Ver an enem schärfen sie ihren Blick auf die Ge enwart.
+3.
+
+Planen und realisieren
+
+Im Rahmen ei en estalterischen Tuns und der planerischen Vorbereitun vertiefen die Lernenden ihre Fähi keiten Beobachtetes bildnerisch umzusetzen und visuell zu kommunizieren. Die
+Schülerinnen und Schüler durchlaufen komplexe Prozesse, in deren Verlauf sich Entwickeln und
+Reflektieren wechselseiti beeinflussen. Dabei spielen Ideen, Empfindun en, Fantasie, Vorstellun svermö en und Erinnerun en eine ebenso bedeutende Rolle wie das Sachwissen.
+Die Schülerinnen und Schüler erwerben handwerkliche Ferti keiten und entwickeln diese weiter. Im Um an mit Material und Werkzeu erfahren sie die physische Beschaffenheit der
+Stoffe, deren Mö lichkeiten und sinnlichen Qualitäten. Sie erkennen in der Anwendun unterschiedlicher Medien, dass sich analo e und di itale Verfahren er änzen und durchdrin en.
+Ausserdem erfahren die Schülerinnen und Schüler, dass sie aktiv an einer Belebun und Mit estaltun der Schulkultur teilhaben können.
+4.
+
+Sich orientieren und sich deﬁnieren
+
+Bildnerische Gestaltun trä t in besonderer Weise zur persönlichen und kulturellen Identitätsbildun bei. Die Schülerinnen und Schüler entwickeln die Fähi keit, sich mit Gestaltun
+
+4
+
+Lehrplan GF Bildnerisches Gestalten
+Seite 1 / 9
+
+auszudrücken und dies als Mö lichkeit zur Kommunikation zu verstehen und ezielt zu nutzen.
+Sie lernen dabei zwischen ei ener und fremder Wahrnehmun zu differenzieren und Andersarti keit zu respektieren
+
+5. Überfachliche Kompetenzen
+Das Grundla enfach Geschichte fördert besonders:
+Reflexive Fähi keit
+ durch Ausweiten des ästhetisch-kulturellen Horizonts das ei ene Werk, Wertehaltunen und Ansichten in einen rösseren Zusammenhan stellen
+Arbeits- und Lernverhalten
+ in der Planun und Durchführun eines estalterischen Projekts selbständi vor ehen
+ im prozesshaften Arbeiten Entstehendes prüfen und darauf rea ieren
+Bildkompetenz
+ Bilder formal und inhaltlich lesen und daraus ewonnene Erkenntnisse in der ei enen
+estalterischen Arbeit umsetzen. Visuelle Kommunikation bedeutet eine Strukturierun
+komplexer Zusammenhän e auch im esellschaftlichen Kontext.
+Interessen
+ Erfinderlust, Neu ier, Experimentier- und Gestaltun sfreude entwickeln und das Vertrauen in die ei ene erfinderische Fantasie stärken
+
+
+durch die Auseinandersetzun mit Kunst ein Interesse an persönlichen, esellschaftlichen und kulturellen Fra en entwickeln.
+
+IKT-Kompetenzen (Informations- und Kommunikationstechnolo ie)
+ Bildersammlun en und Medienan ebote nutzen
+
+
+mit di italen Medien in der alltä lichen Anwendun sach erecht um ehen
+
+Praktische Fähi keiten
+ manuelles Geschick und technisches Können verbessern
+
+6.
+
+eine verantwortun sbewusste Haltun in Bezu auf Materialien entwickeln
+
+Querverbindun zu anderen Fächern
+
+Querverbindun en sind zu vielen Fächern mö lich. Im Speziellen ist eine Zusammenarbeit in
+der ersten Klasse im Lern ebiet Farbe mit den Fächern Physik, Chemie und Biolo ie wünschbar.
+In der zweiten Klasse drän t sich im Lern ebiet Kunst eine Verbindun zum Fach Geschichte
+auf. In der dritten Klasse ist eine Verbindun zum Projektunterricht nahe lie end in welchem
+viele Momente selbständi er Recherchen und Realisationsphasen ebenfalls intensiv thematisiert werden
+7.
+
+Vorbereitun der Lernenden auf die Maturitätsarbeit
+
+Ei enständi e kreative Projekte über mehrere Projektphasen (Recherche, Themenein renzun ,
+Idee, Entwurf, Realisierun und Reflexion) entwickeln und umsetzen. Lernen, kreative Prozesse
+zu dokumentieren und in einen theoretischen Kontext zu stellen
+
+5
+
+Lehrplan GF Bildnerisches Gestalten
+Seite 2 / 9
+
+C. Klassenlehrpläne
+1. Klasse
+1.
+
+Lern ebiet: Bild
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Zeichnerische Grundla en
+
+Zeichnen nach der Vorstellun und
+Objekte nach Beobachtun linear und
+mit Tonwerten differenziert wieder e-
+
+
+
+ben.
+
+Entwerfen
+
+
+
+
+Assoziationen und Zufälle im eigenen
+Entwurfsprozess nutzen.
+innerhalb einer bildnerischen Technik
+verschiedene Anwendun smö lichkei-
+
+
+
+ten entdecken.
+
+Komposition
+
+
+
+
+einfache Kompositionsprinzipien auf
+der Bildfläche anwenden.
+Gestaltun als persönliches Ausdrucksmittel erfahren.
+
+2.
+
+Lern ebiet: Farbe
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Farbwahrnehmun
+
+ei ene Vorlieben für Farben benennen
+und sinnliche Wirkun von Farben er-
+
+
+
+fahren.
+
+Farbenlehre und Farbordnun ssys
+
+teme
+
+unterschiedliche Farbsysteme kennenlernen (z. B. nach Johannes Itten / H.
+
+
+
+
+Küppers).
+
+Farbkontraste
+
+
+
+Wirkun en von Farbkombinationen und
+Farbkontrasten erkennen und anwen-
+
+Maltechnik
+
+den.
+
+
+
+Maltechniken thematisch vertiefen und
+mindestens eine – dem Malmittel an epasste – Anwendun sart wie pastos,
+deckend, lasierend anwenden
+
+3. Lern ebiet: Raum und Körper
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Plastik und/oder Skulptur
+
+mit einer additiven oder subtraktiven
+Technik ein einfaches Objekt nach
+
+6
+
+Lehrplan GF Bildnerisches Gestalten
+Seite 3 / 9
+
+
+
+Raumbildende Mittel
+
+formalen Vor aben realisieren.
+
+
+elementare raumbildende Mittel benennen und anwenden (z.B. Ne ativ-
+
+
+
+Umwandlun / Übersetzun von 3D
+
+raum, Formkontraste, Anordnun im
+
+zu 2D oder um ekehrt
+
+Raum).
+
+
+Verschiedene Darstellun sarten
+dreidimensionaler Situationen anwenden (z.B. Plan, Foto rafie etc.)
+
+4. Lern ebiet: Visuelle Kommunikation und Medien
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Bildsprache
+
+
+
+Typo rafie
+
+
+
+
+
+
+inhaltliche Aussage, Information
+und Symbolik von Bildern benennen und in Bezug zu formalen Ordnungsprinzipien und bildnerische
+Darstellungsarten setzen.
+Schrift als Gestaltun smittel spielerisch und ezielt anwenden.
+
+Di itale Foto rafie
+
+
+Mö lichkeiten der di italen Bildbearbeitun erkennen, anwenden (z.B.
+Retuschieren, Tonwertkorrektur) und
+kritisch reflektieren.
+
+5. Lern ebiet: Kunst
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Bildbetrachtun
+
+
+
+
+
+durch projektbezogene Beispiele
+aus Kunst und Design Bezüge zur
+eigenen gestalterischen Arbeit
+herstellen.
+aktuelle Ausstellun en besuchen,
+Konzepte nachvollziehen und ihre
+Eindrücke formulieren.
+
+7
+
+Lehrplan GF Bildnerisches Gestalten
+Seite 4 / 9
+
+2. Klasse
+1.
+
+Lern ebiet: Bild
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Gestalterischer Prozess
+
+prozesshaftes Arbeiten in Einzelschritte wie Recherchieren, Ordnen,
+Auswerten, Entwerfen, Kombinieren,
+Realisieren, Reflektieren und Doku-
+
+
+
+Bildnerische Mitte
+
+mentieren unter- teilen.
+
+
+Anhand einer an ewandten Arbeit
+(z.B. Comic) bildnerische Mittel unterscheiden und ezielt anwenden
+
+
+
+(z.B. Komposition, perspektivische
+
+Zeichnerische Grundla e
+
+Standpunkte etc.)
+
+
+ihre zeichnerische Kompetenz sowohl aus der Vorstellun (z.B. Illustra-
+
+
+
+Bildnerische Techniken
+
+tion), als auch durch Naturstudium
+oder fi ürlichem Zeichnen vertiefen
+
+
+
+
+komplexere bildnerische Techniken wie z.B. Drucktechnik einsetzen und bewusst steuern.
+Vertrauen in die ei ene Bildsprache
+entwickeln
+
+2.
+
+Lern ebiet: Farbe
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Maltechnik
+
+Farbauftra sarten differenzieren, mit
+bildnerischen Mitteln kombinieren
+und ezielt einsetzen.
+
+
+
+
+
+Farbenlehre
+
+Aspekte der Farbenlehre (z.B. Sättiun und Kontrast, additive und subtraktive Farbmischun ) an einem anewandten Beispiel vertiefen.
+
+
+
+
+
+Farbfunktion
+
+Ge enstands- von Erscheinun sund Ausdrucksfarbe, Symbolfarbe
+und autonomer Farbe unterscheiden.
+
+
+
+
+
+Farbe als Material
+
+verschiedene Farbstoffe und Bindemittel unterscheiden (z.B. Öl-, Aquarell-, Gouache-, Temperafarbe).
+
+8
+
+Lehrplan GF Bildnerisches Gestalten
+Seite 5 / 9
+
+3.
+
+Lern ebiet: Raum und Körper
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Raumbildende Mittel
+
+eine Raumsituation mit Fluchtpunktperspektive auf der Bildfläche wie-
+
+
+
+Darstellun des Raums
+
+der eben.
+
+
+ihre Um ebun als estalteten Lebensraum erfahren.
+
+4.
+
+Lern ebiet: Visuelle Kommunikation und Medien
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Bildsprache
+
+
+
+
+
+Bezüge zwischen Inhalt und Form
+erkennen und Begriffe aus der
+Fachsprache verwenden.
+Wirkun sabsichten in verschiedenen
+Bildmedien (z.B. Foto rafie, Film, Comic, Interaktives Desi n) unterscheiden und einschätzen.
+
+
+
+Typo rafie und Layout
+
+
+
+
+eine Information oder Aussage verständlich gestalterisch formulieren.
+Kriterien zur Anordnun von Bild und
+Text in der praktischen Arbeit umset-
+
+
+
+Di itale Bildtechniken
+
+zen
+
+
+Werkzeu palette eines di italen
+Pro rammes (wahlweise z.B. Bildbearbeitun s- / Layout- / vektororientiertes und di itales Zeichnen- / Filmschnittpro ramm) erproben.
+
+5.
+
+Lern ebiet: Kunst
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Methoden der Bildbetrachtun
+
+
+
+Bilder durch Beschreibung, Analyse
+und Interpretation erfassen.
+
+
+
+ausgewählte Bilder vergangener
+Epochen und zeitgenössischer
+Kunst im Original betrachten.
+kulturelle Institutionen in der Um e-
+
+
+
+bun als Inspirationsquelle für ihre
+estalterische und künstlerische Ar
+
+Kunst eschichte
+
+beit nutzen.
+
+9
+
+Lehrplan GF Bildnerisches Gestalten
+Seite 6 / 9
+
+
+
+
+
+
+
+
+sich durch das Studium von Gemälden / Fotografien / Skulpturen
+/ Architektur exemplarisch in verschiedene Kunstepochen zwischen Renaissance und dem
+21. Jh. vertiefen.
+Exemplarisch ausgewählte Kunstepochen und -stile unterscheiden, zuordnen und diese Zuordnung begründen (z.B. Realismus /
+Impressionismus).
+sich aktiv auf Kunst und Kultur einlassen.
+
+10
+
+Lehrplan GF Bildnerisches Gestalten
+Seite 7 / 9
+
+3. Klasse
+In der dritten Klasse wird vermehrt in prozessorientierten Projekten gearbeitet. Es soll bei
+den Aufgabenstellungen darauf geachtet werden, dass die Schülerinnen und Schüler ihre
+gestalterischen Grundlagen in allen Lerngebieten weiter ausbauen und Gelerntes transferieren können. Dabei finden die Lern- gebiete Bild , Farbe und Raum und Körper in der
+Projektauswahl gleichermassen Beachtung. Projekte werden von der Lehrperson im Jahresprogramm so geplant, dass zeichnerische Prozesse und malerische Farbanwendungen
+selbstverständliche und logische Bestandteile einzelner Projektarbeiten bleiben.
+1.
+
+Lern ebiet: Prozessorientierte Visuelle Gestaltun : Bild, Farbe, Raum und Körper
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Gestalterischer Prozess
+
+
+
+inhaltliche / thematische Auseinandersetzung vertiefen und in
+gestalterischen Projekten umsetzen.
+
+
+
+verschiedene Ideenfindungsprozesse
+(z.B. Sammeln, Prinzip Zufall) erproben.
+
+
+
+eine selbstständig geplante Arbeit realisieren, präsentieren, reflektieren und dokumentieren.
+
+
+
+Abstraktionsprozesse nachvollziehen
+und in den Entwurfsprozess integrieren.
+Gesehenes und Erfahrenes in andere
+
+Bildnerische Mittel
+
+
+
+
+Zeichnun und Entwurf
+
+
+
+Bildnerische Technik
+
+ästhetische Ausdrucksformen übersetzen
+
+
+bildnerische Mittel in der ei enen
+Gestaltun adäquat und reflektiert
+anwenden.
+
+
+
+
+
+Dokumentieren
+
+Gestaltun sideen und Entwürfe in
+Skizze und Zeichnun visualisieren.
+
+
+
+verschiedene bildnerische Techniken und Materialien in ihren Ei enheiten ein- schätzen und an emessen und zweck erichtet einsetzen.
+
+
+
+ihren Gestaltun sprozess für Dritte
+nachvollziehbar strukturieren und
+dokumentieren.
+
+11
+
+Lehrplan GF Bildnerisches Gestalten
+Seite 8 / 9
+
+2.
+
+Lern ebiet: Visuelle Kommunikation und Medien
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Foto rafie / Film / Animation / Inter-
+
+
+
+aktives Desi n
+
+
+Menschen / Objekte mit Wirkun sabsichten inszenieren und abbilden.
+
+
+
+Aufnahmetechnik
+
+Grundla en der Aufnahmetechnik in
+Foto rafie / Film verstehen und anwenden (Blende, Verschluss, Iso).
+
+
+
+
+
+Visuelle Kommunikation
+
+Bildaussa en erkennen, kritisch beurteilen und in der ei enen Arbeit
+ezielt steuern (Semiotik).
+
+3.
+
+Lern ebiet: Kunst
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Kunst- und Bildbetrachtun
+
+
+
+
+
+Werke aus (wahlweise) Design/
+Kunst/ Film/ Architektur in ihren
+verschiedenen Erscheinungs-und
+Anwendungsformen betrachten
+und analysieren.
+sich auf Kunst und Kultur einlassen
+und ihre Haltun reflektiert formulieren.
+
+12
+
+Lehrplan GF Bildnerisches Gestalten
+Seite 9 / 9
+
+Lehrplan für das Er änzun sfach Bildnerisches Gestalten
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Das Er änzun sfach Bildnerisches Gestalten verknüpft Wahrnehmen, Handeln, Reflektieren und Vermitteln. Es befähi t die Schülerinnen und Schüler sich in der visuellen Welt zu orientieren. Im Er änzun sfach werden ei ene inhaltliche Schwerpunkte
+esetzt. Vertiefun en in Themen ebiete wie z. B. „Film und Foto raﬁe“, „Thematische
+Arbeiten mit anschliessender Ausstellun “, „Malereiprojekte im Grossformat“ oder
+„Desi n und Architektur“ sind denkbar.
+Wahrnehmen und verstehen
+Im Er änzun sfach vertiefen die Schülerinnen und Schüler die Fähi keit ihre alltä liche Um ebun , Kunst und Kultur sowohl sinnlich-körperlich wie auch analytisch-reflektierend wahrzunehmen. Sie richten ihre Aufmerksamkeit speziell auf zeit enössische und aktuelle Tendenzen in
+Kunst, Desi n, Architektur, neuen Medien und Ju endkultur. Die ewonnenen Erkenntnisse setzen sie in Bezu zur estalteten Umwelt (z.B. Kunst-, Desi n- und Architekturströmun en) aus
+verschiedenen Zeitepochen.
+Planen und realisieren
+Im Er änzun sfach werden prozesshafte Projekte eplant, entwickelt und realisiert. Es besteht
+Raum für ei enständi es, experimentelles und spielerisches Vor ehen und Forschen. Die Schülerinnen und Schüler erweitern ihre handwerklichen Ferti keiten und lernen, diese in Bezu auf
+ihre Bildidee zu bewerten und weiterzuentwickeln. Im Um an mit Material und Werkzeu erfahren sie die physische Bescha enheit der Sto e, deren Mö lichkeiten und sinnlichen Qualitäten. Dabei werden die vielseiti en kreativen Prozesse zwischen Idee und materieller Umsetzun
+besonders ewichtet. Die Schülerinnen und Schüler erkennen in der Anwendun unterschiedlicher Medien, dass sich analo e und di itale Verfahren er änzen und durchdrin en
+Sich orientieren und sich deﬁnieren
+Bildnerische Gestaltun trä t in besonderer Weise zur persönlichen und kulturellen
+Identitätsbildun als Mö lichkeit zur Kommunikation zu verstehen und ezielt zu nutzen. Sie lernen dabei zwischen ei ener und fremder Wahrnehmun zu di erenzieren
+und Andersarti keit zu respektieren.
+Nicht zuletzt ermö licht eine kritische Selbstwahrnehmun ei ene Stärken und
+Schwächen zu erkennen und darauf zu rea ieren. Zentral ist die Förderun des
+Selbstbewusstseins in Bezu auf die ei ene Bildsprache und die Freude am
+
+13
+
+Lehrplan EF Bildnerisches Gestalten
+
+persönlichen Ausdruck.
+
+2.
+
+Beitra des Fachs zu den überfachlichen Kompetenzen
+
+Reflexive Fähi keiten
+ die Umwelt, ei ene und fremde Wahrnehmun kritisch reflektieren und Sehkonventionen hinterfra en
+
+
+durch Ausweiten ihres ästhetisch-kulturellen Horizonts das ei ene Werk, Wertehaltunen und An- sichten in einen rösseren Zusammenhan stellen
+
+Arbeits- und Lernverhalten
+ durch Anwenden kreativer Strate ien konventionelle Vor ehensweisen hinterfra en
+und ei ene Lösun sansätze erproben
+
+
+im prozesshaften Arbeiten Entstehendes prüfen und darauf rea ieren
+
+
+
+ausdauernd an län er an ele ten Projekten arbeiten und ei eninitiativ vor ehen
+
+Bildkompetenz
+ Bilder formal und inhaltlich lesen und daraus ewonnene Erkenntnisse in der ei enen
+estalterischen Arbeit umsetzen. Visuelle Kommunikation bedeutet eine Strukturierun
+komplexer Zusammenhän e auch im esellschaftlichen Kontext.
+Interessen
+ Erﬁnderlust, Neu ier, Experimentier- und Gestaltun sfreude entwickeln und das Vertrauen in die ei ene erﬁnderische Fantasie stärken
+
+
+durch die Auseinandersetzun mit Kunst ein Interesse an persönlichen, esellschaftlichen und kulturellen Fra en entwickeln
+
+IKT-Kompetenzen (Informations- und Kommunikationstechnolo ie)
+ Fachliteratur, Bildersammlun en und Medienan ebote ezielt nutzen
+
+
+di itale Medien sowohl im Bereich der Produktion wie auch der Präsentation und Dokumentation einsetzen
+
+Praktische Fähi keiten
+ manuelles Geschick und technisches Können verbessern.
+
+
+eine Arbeit aufbereiten und präsentieren, z.B. in Form einer Ausstellun oder einer Dokumentation
+
+3.
+
+Leistun sbewertun
+
+Neben einzelnen Auf aben, die produktorientiert sind, soll auch das prozesshafte Arbeiten in
+der Bewertun entsprechend berücksichti t werden. Die Leistun sbewertun soll transparent
+und nachvollziehbar sein. Das heisst, den Schülerinnen und Schülern sind die Bewertun skriterien einer Arbeit bekannt und sie verstehen diese
+
+14
+
+Lehrplan EF Bildnerisches Gestalten
+
+C. Klassenlehrpläne
+4. Klasse
+1.
+
+Lern ebiet: Wahrnehmen und Verstehen
+Grobinhalte
+
+Fachliche Kompetenzen
+Schülerinnen und Schüler können
+
+Reflektieren, Verstehen, Verbalisieren
+und Umsetzen von Erfahrungen aus aktuellen Ausstellungen, Fachliteratur, Exkursionen (mind. eintägig)
+
+
+
+Wirkungen von Bildern beschreiben und
+Rückschlüsse auf Inhalte ziehen.
+
+
+
+Epochenwissen exemplarisch vertiefen.
+
+
+
+besprochene Kunstwerke kunsthistorisch
+richtig zuordnen.
+
+
+
+sich einen Sachtext erschliessen und darüber diskutieren.
+
+Mögliche Schwerpunkte zur Auswahl:
+
+
+Kunstgeschichte
+
+
+
+Zeitgenössische Kunst
+
+
+
+eine verfeinerte Fachsprache anwenden.
+
+
+
+Architektur
+
+
+
+
+
+Design
+
+
+
+Visuelle Kommunikation
+Film
+
+vor Originalwerken sowohl über inhaltliche als auch formale Gesichtspunkte diskutieren.
+Ausstellun skonzepte erkennen und be-
+
+
+
+
+
+schreiben.
+
+2.
+
+Lern ebiet: Planen und Realisieren
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Es werden beispielhafte Projekte durchgeführt, die alle kreativen Projektphasen
+durchlaufen (Recherchieren / Thema eingrenzen / Idee definieren / Konzipieren /
+Realisieren / Präsentieren und Dokumentieren / Reflektieren). Folgende Bereiche
+stehen zur Auswahl:
+
+
+Malerei / Zeichnung
+
+
+
+Film / Fotografie
+
+
+
+Architektur / Produkte- design
+
+
+
+Skulptur / Installation / Performance
+
+
+
+
+
+Visuelle Kommunikation (Grafikdesign, Typografie etc.)
+Druck rafik
+
+
+
+bildnerische Mittel und handwerkliche Techniken vertieft sowohl experimentell, spielerisch als auch in zielgerichteter Form nutzen.
+
+
+
+eine inhaltlich und formal definierte
+Aufgabe in einem begrenzten Zeitfenster lösen.
+
+
+
+ein künstlerisches / gestalterisches
+Produkt entwickeln mit Methoden
+wie Sammeln, Beobachten, Experimentieren, Recherchieren, Beurteilen
+und Rea- gieren.
+
+
+
+eine Arbeit selbständig über einen
+längeren Zeitraum planen, entwickeln,
+den Prozess dokumentieren und reflektieren.
+den We von der Idee bis zur Realisie-
+
+
+
+run auf unterschiedlichste Weise an ehen.
+
+15
+
+Lehrplan EF Bildnerisches Gestalten
+
+3.
+
+Lern ebiet: Sich orientieren und sich deﬁnieren
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Kontextualisierung und Verordnung der eigenen
+Arbeit / Vorgehensweise und Standpunkte
+
+
+
+Reflexion der ei enen Arbeit
+
+
+
+Präsentation (z.B. Ausstellun , Dokumentation, Portfolio)
+
+
+
+ihre eigene Arbeit reflektierend in Bezug zu Werken aus Kunst / Architektur
+/ angewandter Gestaltung setzen.
+
+
+
+eigene Arbeiten beurteilen, Lernfortschritte erkennen und Resultate wertschätzen.
+ei ene Resultate in passender Form präsen-
+
+
+
+tieren.
+
+16
+
+Lehrplan EF Bildnerisches Gestalten
+
+Lehrplan für das Grundla enfach Biolo ie
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+2
+
+2
+
+2
+
+0
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+ Der Biolo ieunterricht trä t dazu bei, die Natur bewusst wahrzunehmen.
+ Eine fra ende und experimentelle Annäherun an biolo ische Phänomene sowie das
+Wissen um historische Erkenntnisse der Biolo ie als Wissenschaft führen zu einem vertieften Verständnis des Lebendi en.
+
+
+Der Biolo ieunterricht fördert das verantwortun sbewusste Verhalten sich selbst und
+der Mitwelt e enüber.
+
+
+
+Die vertiefte Diskussion von Basiskonzepten (biolo ischen Prinzipien) in verschiedenen
+Lern ebieten ermö licht es den Studierenden, systemische Zusammenhän e zu erfassen und zu verstehen.
+
+
+
+Der Biolo ieunterricht vermittelt naturwissenschaftliche Grundla en zum Aufbau eines
+persönlichen Weltbilds und Orientierun shilfe für aktuelle Zeit- und Gesellschaftsfraen. Er liefert die Grundla en, um Risiken abschätzen zu lernen und Alternativen zu diskutieren.
+
+
+
+In seiner Inte rationsfunktion fördert der Biolo ieunterricht die Fähi keit, Erkenntnisse
+aus verschiedenen Disziplinen miteinander zu verknüpfen.
+
+2. Überfachliche Kompetenzen
+Das Grundla enfach Biolo ie fördert besonders:
+Reflexive Fähi keit
+ Respektvoll mit Lebewesen um ehen
+
+
+Ei enständi , di erenziert und kritisch denken
+
+Sozialkompetenz
+ Effektiv und zielorientiert in einem Team mitarbeiten
+Sprachkompetenz
+ Sich mündlich und schriftlich präzis und klar ausdrucken sowie Fachbe riffe korrekt
+verwenden
+Methodenkompetenz
+ Verschiedene technische Hilfsmittel (z.B. Mikroskop, Mess eräte) selbständi bedienen
+IKT-Kompetenz
+ Moderne Kommunikationsmittel sinnvoll nutzen, z.B. Datenbankrecherche
+Interesse
+ Neu ier und den Mut haben, ei ene Fra estellun en zu entwickeln
+
+17
+
+Lehrplan GF Biologie
+
+3.
+
+Querverbindun zu anderen Fächern
+ Chemie: Stoff ruppen, Biomoleküle, Diffusion und Osmose
+
+
+Geo rafie: Bodenkunde, Fossilien, Landwirtschaft, Geobotanik
+
+
+
+Geschichte: Wissenschaftstheorie, Stammbäume, Entwicklun en über rössere Zeiträume
+
+4.
+
+
+
+Mathematik: Wachstumsmodelle, Statistik, Kombinatorik, Wahrscheinlichkeitsrechnun
+
+
+
+Physik: Optik, Akustik, Biomechanik
+
+
+
+Sport: Bewe un sapparat, Kreislauf, Ener iestoffwechsel
+
+Vorbereitun der Lernenden auf die Maturitätsarbeit
+ beobachten, experimentieren, protokollieren und interpretieren von ewonnenen Daten
+
+18
+
+Lehrplan GF Biologie
+
+C. Klassenlehrpläne
+1. Klasse
+1.
+
+Lern ebiet: Erforschun des Lebens
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+Merkmale des Lebens
+Or anisationsebenen
+
+
+
+Merkmale des Lebens erklären
+
+
+
+die Faszination des Lebens erfahren
+
+
+
+anhand der Or anisationsebenen auf
+die verschiedenen Arbeitsweisen
+der Biolo ie rückschliessen
+
+
+
+
+
+Arbeitsweisen
+
+die Arbeitsweisen der Naturwissenschaft (Informationsbeschaffun ,
+Durchführun von Experimenten,
+Um an mit Quellen, Vermeiden von
+Pla iaten) anwenden.
+
+
+
+verschiedene technische Hilfsmittel
+selbständi bedienen sowie einfache Präparate selbst herstellen.
+
+
+
+Zellen im Mikroskop erkennen, beschreiben und charakterisieren.
+
+2.
+
+Lern ebiet: Anatomie, Physiolo ie, Patholo ie der Tiere, Schwer ewicht Mensch
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Übersicht Or ansysteme
+
+die wichti en Or ansysteme und
+deren e enseiti e Abhän i keiten
+erläutern.
+
+
+
+Anatomie und Physiolo ie der folenden Or ane/Or ansysteme in
+Zusammenhan brin en: Herz/Kreislauf, Atmun , Verdauun sor ane,
+Bewe un sapparat.
+
+
+
+anhand ei ener Beobachtun en
+o Rückschlüsse auf die physiolo ischen
+o
+
+
+
+Zusammenhän e ziehen.
+
+biolo ische Grundla en aus ewählter Krankheiten erklären.
+
+
+
+Mikroor anismen und Immunsystem
+
+
+
+Viren und Bakterien differenzieren.
+
+
+
+Grundla en der Anatomie und Physiolo ie der Mikroor anismen
+
+19
+
+Lehrplan GF Biologie
+
+verknüpfen.
+
+
+die unspezifische von der spezifischen Immunabwehr unterscheiden
+und die Abwehrmechanismen erläutern.
+
+3.
+
+Lern ebiet: Zellbiolo ie
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Aufbau einer Zelle
+
+Or anellen und Membranen sowohl
+strukturell als auch funktionell in den
+Grundzü en beschreiben.
+
+
+
+
+
+Transport
+
+die wichti sten Stofftransportformen
+(aktiv und passiv) beschreiben und
+verstehen.
+
+
+
+
+
+Inhaltsstoffe (Stoffe des Lebens)
+
+den Aufbau und die Funktion wichtier Inhaltsstoffe (Kohlenhydrate,
+Fette, Proteine) erläutern.
+
+
+
+das Basiskonzept von Form und
+Funktion anwenden.
+
+
+
+
+
+Stoffwechsel
+
+die zentralen katabolen Stoffwechselwe e (Zellatmun , Gärun ) erklären.
+
+
+
+die Zusammenhän e zur Ökolo ie
+aufzei en.
+
+
+
+
+
+Zellteilun
+
+Gemeinsamkeiten und Unterschiede
+von Mitose und Meiose erklären.
+
+
+
+die Bedeutun des Zellzyklus erklären.
+
+
+
+die biolo ische Bedeutun der Meiose (Genetik, Evolution) beurteilen.
+
+4.
+
+Lern ebiet: Evolution
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Entwicklun des Lebens
+
+die Entstehun der ersten Zelle erläutern.
+
+20
+
+Lehrplan GF Biologie
+
+2. Klasse
+1.
+
+Lern ebiet: Systematik
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Vielfalt der Lebewesen
+
+die Vielfalt der Lebewesen erkennen
+und Verwandtschaftsbeziehun en
+aufzei en.
+
+
+
+
+
+Systematische Kate orien
+
+die wichti sten systematischen Kate orien, deren historische Entwicklun sowie deren evolutionsbiolo ische Zusammenhän e erkennen.
+
+
+
+Aus ewählte Vertreter der Eukaryo-
+
+
+
+ten
+
+exemplarisch die Vielfalt der uns umebenden Lebewesen kennenlernen.
+
+
+
+sich über eine an emessene Artenkenntnis ausweisen.
+
+2.
+
+Lern ebiet: Anatomie, Physiolo ie, Patholo ie der Tiere, Schwer ewicht Mensch
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Fortpflanzun und Entwicklun
+
+die Entwicklun von Lebewesen darstellen (z.B. Amphibien).
+
+3.
+
+Lern ebiet: All emeine Botanik
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Or ane der Pflanzen
+
+Anatomie und Physiolo ie der wichti sten Pflanzenor ane (Wurzel,
+Sprossachse, Blätter, Blüten) miteinander in Beziehun brin en.
+
+
+
+
+
+Stoffwechsel, Fotosynthese
+
+die zentralen anabolen Stoffwechselwe e (Fotosynthese) erklären.
+
+4.
+
+Lern ebiet: Evolution
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Evolutionstheorie
+
+die Bedeutun der darwinschen
+Evolutionstheorie erfassen.
+
+
+
+Sichtweisen von Cuvier und Lamarck
+e enüber Darwins
+
+21
+
+Lehrplan GF Biologie
+
+Evolutionstheorie klar ab renzen.
+
+
+
+Evolutionsmechanismen / Methoden
+
+
+
+die Methoden der Stammes eschichtsforschun erfassen.
+
+
+
+die Er ebnisse derselben einordnen
+und beurteilen.
+
+
+
+Entwicklun des Lebens
+
+die wichti sten Entwicklun sschritte
+zeitlich einordnen.
+
+
+
+paläoanthropolo ische Fakten deuten und mit der aktuellen Sichtweise
+der Menschwerdun in Verbindun
+brin en.
+
+5.
+
+Lern ebiet: Ökolo ie
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Grundla en der Ökolo ie
+
+die Auswirkun en abiotischer und
+biotischer Faktoren sowie das Prinzip der Trophiestufen erklären.
+
+
+
+
+
+Aus ewählte Ökosysteme
+
+rundle ende Prinzipien (z.B. Stoffkreisläufe, Ener iefluss) anhand eines exemplarischen Ökosystems erklären.
+
+
+
+populationsdynamische Prozesse
+diskutieren.
+
+
+
+Fortpflanzun sstrate ien (z.B. r-/KStrate ie) deuten.
+
+
+
+mö liche Auswirkun en menschlichen Handelns auf Ökosysteme erkennen.
+
+22
+
+Lehrplan GF Biologie
+
+3. Klasse
+1.
+
+Lern ebiet: Genetik
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Klassische Genetik
+
+Er ebnisse von Kreuzun sversuchen
+interpretieren und beurteilen.
+
+
+
+die Bedeutun der Meiose als Voraussetzun für die Neukombination
+von Erbmerkmalen erkennen.
+
+
+
+einfache Stammbäume analysieren
+und Erb än e erkennen.
+
+
+
+
+
+Molekular enetik
+
+die Be riffe DNA, Chromosom und
+Genom in einen Zusammenhan
+brin en.
+
+
+
+die Abläufe und die Bedeutun der
+Replikation, Transkription und Translation aufzei en.
+
+
+
+Aufbau, Funktion und Bedeutun von
+Proteinen (insbesondere von Enzymen) erläutern.
+
+
+
+
+
+Gentechnolo ie
+
+die entechnischen Abläufe zur Herstellun eines trans enen Or anismus erläutern.
+
+
+
+Chancen und Risiken der Gentechnolo ie abwä en sowie rundsätzliche Fra en diskutieren.
+
+2.
+
+Lern ebiet: Anatomie, Physiolo ie, Patholo ie der Tiere, Schwer ewicht Mensch
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Interne und externe Kommunikation
+
+
+
+die Grundla en der Neurolo ie und
+Endokrinolo ie erfassen.
+
+
+
+den Bau von Nervenzellen und die
+Erre un sleitun erklären.
+
+
+
+am Beispiel von Zuckerre ulation
+und Sexualhormonen die Wirkun
+von Hormonen erklären.
+
+
+
+das Prinzip der Hormonre ulation erläutern.
+
+23
+
+Lehrplan GF Biologie
+
+3.
+
+Lern ebiet: Evolution
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Entwicklun des Lebens / Mechanismen
+
+die Prinzipien der Mutation und Selektion verstehen
+
+
+
+Mechanismen der Artbildun unterschieden.
+
+24
+
+Lehrplan GF Biologie
+
+Lehrplan für das Er änzun sfach Biolo ie
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Das Er änzun sfach Biolo ie ermö licht zusätzlich zu den Inhalten, die im Grundla enfach vermittelt
+werden, eine vertiefte Auseinandersetzun mit bestimmten Teil ebieten der Biolo ie.
+Der Unterricht soll den Schülerinnen und Schülern Gele enheit eben, sich intensiv mit der Biolo ie des Menschen zu beschäfti en und dabei mehr über sich selbst zu erfahren. Neben experimentellen Ansätzen wird enü end Raum elassen für eine intensive Auseinandersetzun
+mit aus ewählten Lern ebieten.
+Gesellschaftsrelevante Themenkreise wie Fra en um die Herkunft des Menschen, fehlerhafte
+Ernährun
+sowie problematischer Um an mit Suchtmitteln können im Rahmen des Er änzun sfachs vertieft diskutiert werden.
+2.
+
+Beitra des Fachs zu den überfachlichen Kompetenzen
+
+Reflexive Fähi keit
+ Respektvoll mit Lebewesen um ehen
+
+
+Ei enständi , di erenziert und kritisch denken
+
+Analytische Fähi keit
+ E ektiv und zielorientiert in einem Team mitarbeiten
+Sprachkompetenz
+ Sich mündlich und schriftlich präzis und klar ausdrücken sowie Fachbe ri e korrekt
+verwenden
+
+
+Naturwissenschaftliche Texte (z.B. Protokolle, Laborjournal, ei enständi e Arbeiten)
+erstellen
+
+
+
+Fachartikel verstehen und diskutieren
+
+Methodenkompetenz
+ Verschiedene technische Hilfsmittel (z.B. Mikroskop, Mess eräte, Gelelektrophorese,
+PCR) selbständi bedienen
+
+25
+
+Lehrplan EF Biologie
+
+
+
+Hypothesen selbständi formulieren, Experimente planen, durchführen, auswerten und
+diskutieren
+
+
+
+Ei ene Projekter ebnisse überzeu end präsentieren
+
+
+
+Modelle und Theorien kritisch beurteilen
+
+IKT-Kompetenzen
+
+
+Moderne Kommunikationsmittel sinnvoll nutzen, z.B. Datenbankrecherche
+
+
+
+Computer-unterstützt experimentieren
+
+
+
+Elektronische Mess eräte korrekt bedienen
+
+Interessen
+ Neu ier und den Mut haben, ei ene Fra estellun en zu entwickeln
+
+
+Intellektuelle Neu ierde für naturwissenschaftliche Phänomene und deren Erklärun
+entwickeln
+
+26
+
+Lehrplan EF Biologie
+
+C. Klassenlehrpläne
+4. Klasse
+Die Lern ebiete sind verbindlich. Die Grobinhalte und fachlichen Kompetenzen sind PflichtOptionen,
+aus denen die Lehrpersonen die deﬁnitive Auswahl tre en.
+1.
+
+Lern ebiet: Mensch und Umwelt
+Grobinhalte
+
+Fachliche Kompetenzen
+Schülerinnen und Schüler können
+
+
+
+
+
+Anthropolo ie
+
+über Grundkenntnisse der Menschwerdun (Paläoanthropolo ie) referieren.
+
+
+
+die wichti sten Vertreter der Primaten
+einordnen (Primatolo ie).
+
+
+
+
+
+Suchtmittel
+
+die biochemischen und physiolo ischen Wirkun en aus ewählter Suchtmittel erklären.
+
+
+
+
+
+Ernährun
+
+vertiefte Kenntnisse zur Anatomie,
+Physiolo ie und Biochemie der Verdauun erlan en.
+
+
+
+verschiedene Formen der Fehlernährun und deren Auswirkun en einordnen.
+
+
+
+
+
+Krankheiten
+
+die biolo ischen Grundla en aus ewählter Krankheiten verstehen.
+
+
+
+
+
+Gehirn
+
+verschiedene Hirnareale mit deren
+speziﬁschen Funktionen in Zusammenhan brin en.
+
+
+
+speziﬁsche Hirnfunktionen mit bestimmten Verhalten in eine Beziehun
+brin en.
+
+
+
+
+
+Sinnesor ane
+
+über Grundkenntnisse zum Aufbau und
+zur Funktion aus ewählter Sinnesorane Auskunft eben.
+
+
+
+das emeinsame Prinzip der Sinnesorane (Übersetzen eines adäquaten
+Reizes in eine Fol e von Aktionspotenzialen) verstehen.
+
+
+
+
+
+Immunolo ie
+
+vertiefte fachliche Kenntnisse zur Physiolo ie und Patholo ie des Immunsystems erlan en.
+
+27
+
+Lehrplan EF Biologie
+
+
+
+
+
+Ökolo ie
+
+Umwelteinflüsse auf Or anismen analysieren und beurteilen.
+
+2.
+
+Lern ebiet: Genetik
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Molekular enetik
+
+ein fundiertes Basiswissen der wichti sten molekularbiolo ischen Prozesse ausweisen.
+
+
+
+die esellschaftliche Relevanz der modernen enetischen Untersuchun smethoden sowie deren Resultate beurteilen.
+
+
+
+
+
+Medizinische Genetik
+
+Chancen und Risiken der personiﬁzierten Medizin beurteilen.
+
+3.
+
+Lern ebiet: Verhaltensbiolo ie
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Lern- und Sozialverhalten
+
+historische und moderne Erklärun sansätze zum Lernverhalten beurteilen.
+
+
+
+anhand von proximaten und ultimaten
+Ursachen aus ewählte Sozialverhalten
+erklären.
+
+
+
+
+
+Humanetholo ie
+
+ihr ei enes Verhalten in einen verhaltensbiolo ischen Kontext stellen
+
+28
+
+Lehrplan EF Biologie
+
+Lehrplan für das Schwerpunktfach Biolo ie und Chemie
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+6
+
+6
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Das Schwerpunktfach Biolo ie und Chemie ermö licht zusätzlich zu den Inhalten, die in den
+Grundla enfächern vermittelt werden, eine vertiefte Auseinandersetzun mit Chemie und Biolo ie als naturwissenschaftlichen Disziplinen. Eine wichti e Bedeutun nehmen dabei die so .
+Life Sciences ein.
+Der Unterricht zei t das theoretische und experimentelle Vor ehen zur Erkenntnis ewinnun
+auf und ermö licht die Auseinandersetzun mit komplexen Themen aus den Fächern Biolo ie
+und Chemie sowie mit Themen, die einen interdisziplinären Ansatz erfordern.
+In der praktischen Arbeit (Arbeit im Labor, Freilandversuche oder Feldbeobachtun en) erfahren
+die Schülerinnen und Schüler, dass das Naturphänomen Aus an spunkt und Prüfstein der Wissensausweitun
+und -sicherun in den Naturwissenschaften ist.
+Konkrete wissenschaftliche Fra estellun en in Forschun , Entwicklun und Technolo ie bedinen solide Fachkenntnisse in den beteili ten Disziplinen. Der Unterricht soll die Schülerinnen
+und Schüler befähi en, in Lebensbereichen, in denen naturwissenschaftliches und technisches
+Verständnis erforderlich sind, sachkompetent und verantwortun sbewusst zu handeln und zu
+entscheiden.
+Oft sind Fra estellun en so komplex, dass mehrere wissenschaftliche Disziplinen zusammenarbeiten
+müssen. Die Schülerinnen und Schüler sollen daher die interdisziplinäre Zusammenarbeit zwischen den Fächern Biolo ie und Chemie exemplarisch erfahren. Dabei soll auch die Notwendi keit
+des lebenslan en Lernens deutlich werden.
+Die Schülerinnen und Schüler sollen die Kompetenz erhalten, sich später im Berufsleben selbständi
+in chemische und biolo ische Gebiete einzuarbeiten und mit Fachleuten aus den Bereichen Biolo ie und Chemie zu kommunizieren. Zudem sollte der Unterricht auch eine Berufsfeldorientierun auf dem Gebiet der Naturwissenschaften ermö lichen.
+Die Schülerinnen und Schüler sollen sowohl Biolo ie als auch Chemie als Wissenschaften mit
+ihren ei enständi en Zielen und Methoden vertieft kennenlernen.
+
+29
+
+Lehrplan SPF Biologie und Chemie
+
+2.
+
+Überfachliche Kompetenzen
+
+Reflexive Fähi keit
+ Respektvoll mit Lebewesen um ehen
+
+
+Ei enständi , di erenziert und kritisch denken
+
+
+
+In Chemie und Biolo ie erworbene Kompetenzen zur Bearbeitun
+
+esellschaftlicher
+
+Fra estellun en beiziehen
+Sozialkompetenz
+ E ektiv und zielorientiert in einem Team mitarbeiten
+
+
+Das Fachwissen in einer Gruppe zielorientiert einbrin en
+
+Sprachkompetenz
+ Sich mündlich und schriftlich präzis und klar ausdrücken sowie Fachbe ri e korrekt
+verwenden
+
+
+Sicherheit zei en beim Erstellen von naturwissenschaftlichen Texten (z.B. Protokolle,
+Laborjournal, ei enständi e Arbeiten)
+
+
+
+Komplexere biolo ische und chemische Fachartikel, auch fremdsprachi e, verstehen,
+in ei enen Worten erklären und diskutieren
+
+
+
+Chemische und biolo ische Zusammenhän e fachlich korrekt erklären
+
+Methodenkompetenz
+ Naturwissenschaftliche Modelle anwenden
+
+
+Modelle und Theorien kritisch beurteilen
+
+
+
+Diverse biolo ische, chemische und biochemische Methoden anwenden und die technischen Hilfsmittel selbständi bedienen
+
+
+
+Mit Chemikalien sach erecht und mit Lebewesen respektvoll um ehen
+
+
+
+Hypothesen selbständi formulieren, Experimente planen, durchführen, auswerten und
+diskutieren
+
+
+
+Das vertiefte Wissen der beiden Disziplinen bei der Formulierun , Prüfun und Diskussion von Hypothesen beiziehen
+
+
+
+Ei ene Projekter ebnisse überzeu end präsentieren
+
+
+
+Modelle und Theorien kritisch beurteilen
+
+
+
+Die Anwendun einfacher statistischer Methoden kennen
+
+IKT-Kompetenz
+ Informationen zu biolo ischen und chemischen Sachverhalten mittels Internet recherchieren, darstellen und kritisch auswerten
+
+
+Experimentelle Resultate in einem Tabellenkalkulationspro ramm darstellen
+
+
+
+Computerunterstützt experimentieren
+
+
+
+Elektronische Apparaturen korrekt bedienen
+
+Interesse
+ Neu ier und den Mut haben, ei ene Fra estellun en zu entwickeln
+
+
+Intellektuelle Neu ierde für naturwissenschaftliche Phänomene und deren Erklärun
+entwickeln
+
+30
+
+Lehrplan SPF Biologie und Chemie
+
+
+
+Die Schönheit der Natur durch die Naturwissenschaften entdecken
+
+31
+
+Lehrplan SPF Biologie und Chemie
+
+C. Klassenlehrpläne
+3.Klasse
+3.1. Lern ebiete und fachliche Kompetenzen des Teilfachs Biolo ie
+1.
+
+Lern ebiet: Verhaltensbiolo ie
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Lernverhalten
+
+die speziﬁschen Verknüpfun en von
+Erfahrun und Verhalten erklären.
+
+
+
+die Grundelemente des Verhaltens
+und Lernens formulieren und in ihren
+wesentlichen Punkten unterscheiden.
+
+
+
+die Verhaltensweisen auf Basis von
+etholo ischen Untersuchun smethoden (z.B. Etho ramm) anwenden
+und deuten.
+
+
+
+
+
+Sozialverhalten (optional)
+
+anhand von proximaten und ultimaten Fra estellun en aus ewählte
+Sozialverhalten diskutieren und erklären.
+
+2.
+
+Lern ebiet: Ökolo ie
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Praktische Ökolo ie
+
+die Grundla en zur Untersuchun
+eines Ökosystems erwerben.
+
+
+
+exemplarisch in einem Ökosystem
+(z.B. Gewässer, Wiese, Wald oder
+Boden) Daten erheben, auswerten,
+darstellen und diskutieren.
+
+
+
+den anatomischen und ökolo ischen
+Zusammenhan zwischen den Or anismen und ihrem entsprechenden
+Lebensraum erkennen.
+
+32
+
+Lehrplan SPF Biologie und Chemie
+
+3.2. Lern ebiete und fachliche Kompetenzen des Teilfachs Chemie
+1.
+
+Lern ebiet: Praktische Laborarbeit
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Korrekter Um an mit Glaswaren
+und
+
+borhilfsmittel mit ihrem Fachaus-
+
+Apparaturen
+
+druck benennen.
+
+
+
+
+Sicherheit
+
+
+
+Korrekte Handhabun von Chemika-
+
+
+
+Sicherheitsvorschriften sinnvoll in-
+
+Sor fälti e Planun , Durchführun
+
+terpretieren und entsprechend han-
+
+und
+
+deln.
+
+
+Auswertun von Experimenten
+
+
+einfache Apparaturen selber zusammenbauen.
+
+
+
+lien
+
+
+die wichti sten Glaswaren und La-
+
+Warnhinweise zu Gefahrsto en ver-
+
+Führun eines Laborjournals und Er-
+
+stehen und sich über das Gefahren-
+
+stellun von Laborberichten
+
+potenzial der verwendeten Sto e informieren.
+
+Praktische Anwendun und Erweite
+
+run der im Theorieunterricht behandelten Themen
+
+auch mit leicht entzündlichen oder
+esundheits efährdenden Sto en
+richti um ehen.
+
+
+
+auch ohne schriftliche Vorschrift
+planen, wie ein chemisches Problem
+experimentell elöst werden kann.
+
+
+
+We e vorschla en, wie eine konkrete Fra estellun experimentell
+beantwortet werden könnte.
+
+
+
+sor fälti beobachten und die ei enen Beobachtun en nachvollziehbar
+protokollieren.
+
+
+
+aus experimentellen Beobachtun en
+selbständi Schlussfol erun en ziehen.
+
+33
+
+Lehrplan SPF Biologie und Chemie
+
+
+
+die ei ene praktische Arbeit an emessen protokollieren und daraus
+einen Laborbericht anferti en.
+
+
+
+anhand aus ewählter Experimente
+die im Theorieunterricht erworbenen
+Kenntnisse im Labor anwenden und
+vertiefen.
+
+2.
+
+Lern ebiet: Vertiefun der theoretischen chemischen Grundla en
+Physikalische Chemie Quantenchemie
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Welle-Teilchen-Dualismus
+
+
+
+
+
+Orbitalmodell
+
+und
+
+
+
+Hybridisierun
+
+Wellenerscheinun en deuten.
+
+
+
+Mesomerie
+
+
+
+MO-Modell
+
+
+
+Licht und Elektronen als Teilchen-
+
+die Bedeutun des Wellenmodells
+von
+Elektronen für die Struktur der Elektronenhülle erklären.
+
+
+
+die Grundzü e des Orbitalmodells
+für Atome erklären.
+
+
+
+die Anwendun sbereiche und Grenzen
+des Hybridisierun smodells kennen
+und
+es an einfachen Beispielen erklären
+und anwenden.
+
+
+
+die Anwendun sbereiche und Grenzen des Modells der Mesomerie an
+einfachen Beispielen erklären.
+
+
+
+die Bedeutun der Mesomerie für
+or anische Farbsto e erklären.
+
+
+
+die Anwendun sbereiche und Grenzen des MO-Modells kennen und es
+an einfachen Beispielen erklären und
+anwenden.
+
+3.
+
+Lern ebiet: Anwendun der Chemie im Allta und in der Technik
+
+Grobinhalte und fachliche Kompetenzen
+Gerade bei Anwendun en der Chemie im Allta und in der Technik ist der technische Fortschritt rasant und soll deshalb in die Unterrichts estaltun einfliessen, damit inhaltlich aktuelle
+Lern ebiete und deren Teil ebiete ebührend berücksichti t werden können. Die Grobziele
+
+34
+
+Lehrplan SPF Biologie und Chemie
+
+und die damit verbundenen fachlichen Kompetenzen dieses Lern ebietes sollen deshalb durch
+aktuelle und esellschaftlich relevante Inhalte erreicht werden.
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Anwendun en in der Technik
+
+
+
+Anwendun en im Allta
+
+
+
+schen chemischen Aspekten wie
+
+
+
+Gesellschaftliche Verantwortun
+
+Struktur, Ei enschaften oder chemi-
+
+komplexe Zusammenhän e zwi-
+
+scher Stabilität und technischen Anforderun en erklären, die für Anwendun en in der Technik oder im Allta
+relevant sind.
+
+
+Nutzen und Gefahren von Anwendun sfeldern der Chemie in der
+Technik oder im Allta anhand relevanter Beispiele erklären.
+
+3.3. Gemeinsame Lern ebiete und Fachliche Kompetenzen
+1.
+
+Lern ebiet: Ökolo ie / Chemie und Umwelt
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Gewässerökolo ie (optional)
+
+die chemische und biolo ische Gewässer üte bestimmen sowie die
+esammelten Daten erheben, auswerten, darstellen und diskutieren.
+
+
+
+mit analytischen Methoden qualitätsrelevante Inhaltssto e (wie z.B. Sauersto , Nitrat, Phosphat) selber bestimmen.
+
+
+
+die Funktion einer Abwasserreiniun sanla e erklären.
+
+
+
+
+
+Bodenanalyse (optional)
+
+den Aufbau und die Funktion von
+Böden beschreiben.
+
+
+
+Boden auf rund biolo ischer Methoden (Bestimmun von Bodenoranismen, Katalase-Versuch) und
+chemischer Methoden (wie z.B. Nitratnachweis) analysieren.
+
+
+
+Qualitative und quantitative Analytik
+
+
+
+Standardmethoden zur qualitativen
+und quantitativen Analyse von bioloisch relevanten Sto en anwenden
+
+35
+
+Lehrplan SPF Biologie und Chemie
+
+und deren Chemismus verstehen.
+
+
+Blutwerte interpretieren (z.B. Hämolobin, Blutzucker in Abhän i keit
+verschiedener Kohlenhydratquellen,
+Messwerte des Laktats in Abhän i keit unterschiedlicher Leistun ).
+
+
+
+exemplarisch einzelne Sto
+
+ruppen
+
+in verschiedenen Nahrun smitteln
+nachweisen (z.B. versteckte Fette
+oder Zucker, Proteine).
+
+
+Enzymaktivität messen.
+
+
+
+Experimente zur Enzymaktivität planen.
+
+
+
+Vitamine und Spurenelemente (opti-
+
+
+
+onal)
+
+Vorkommen und Bedeutun der Vitamine und Spurenelemente erfassen.
+
+
+
+Vitamine in Nahrun smitteln nachweisen (z.B. Vitamin-C Gehalt).
+
+
+
+Ei enschaften untersuchen (z.B.
+Löslichkeit, Hitze- und Lichtempﬁndlichkeit, antioxidative Wirkun ).
+
+4.Klasse
+4.1. Lern ebiete und fachliche Kompetenzen des Teilfachs Biolo ie
+1.
+
+Lern ebiet: Anatomie und Physiolo ie
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Lebewesen
+
+praktische Untersuchun en an Lebewesen planen, durchführen und
+auswerten.
+
+
+
+evolutive Entwicklun en erkennen
+und diskutieren.
+
+
+
+
+
+Sto wechsel
+
+Sto wechselwe e und deren Bedeutun für verschiedene Or anismenruppen verstehen.
+
+
+
+Re ulation und Steuerun (optional)
+
+
+
+die Steuerun von Re el rössen mit
+Hilfe eines Re elkreisschemas erläutern.
+
+
+
+die Funktion von Stress und die beteili ten physiolo ischen Vor än e
+
+36
+
+Lehrplan SPF Biologie und Chemie
+
+schildern.
+
+
+die Rolle des Nervensystems
+bezü lich Schmerzleitun verstehen
+und Wirkun sweisen von schmerzstillenden Mitteln ver leichen.
+
+
+
+die Wirkun sweisen von Dro en und
+Giften auf Körper und Gehirn verstehen und erläutern.
+
+
+
+die Zusammenhän e zwischen Gen,
+Genre ulation, Proteinherstellun
+und Hormonre ulation verstehen.
+
+
+
+
+
+Medizinische Dia nostik (optional)
+
+die aeroben und anaeroben Ener iebereitstelllun en am Beispiel des
+Menschen diskutieren.
+
+
+
+dia nostische Methoden wie z.B.
+EKG-Messun en durchführen und
+interpretieren und ihre Bedeutun
+für dia nostische Zwecke erkennen.
+
+
+
+
+
+Immunbiolo ie (optional)
+
+die molekularen Mechanismen der
+Immunabwehr erklären.
+
+
+
+die Methoden der Immunbiolo ie erläutern und anwenden.
+
+
+
+
+
+Histolo ie (optional)
+
+mikroskopische Präparate eines Orans herstellen und interpretieren.
+
+2.
+
+Lern ebiet: Molekularbiolo ie
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Makromoleküle
+
+Experimente mit Nukleinsäuren und
+Proteinen durchführen.
+
+
+
+
+
+Gentechnik (optional)
+
+sich mit Technolo ien der modernen
+Biolo ie (biotechnolo ischen Anwendun en, Restriktionsenzymen,
+PCR, Gelelektrophorese etc.) vertraut machen.
+
+
+
+die Bedeutun der DNA-Analytik zur
+Klärun
+
+esellschaftsrelevanter Fra-
+
+en (z.B. Dia nose von Krankheiten,
+Lebensmittelkontrollen, enetisch
+veränderte Or anismen (GVO)) verstehen.
+
+
+
+
+Phylo enie (optional)
+
+37
+
+die Bedeutun der DNA-Analytik zur
+
+Lehrplan SPF Biologie und Chemie
+
+Klärun
+
+esellschaftsrelevanter Fra-
+
+en (z.B. Artbildun , Völkerwanderun ) verstehen.
+
+
+Methoden der Phylo enie anwenden.
+
+
+
+
+
+Cyto enetik (optional)
+
+die Bedeutun der DNA-Analytik zur
+Klärun
+
+esellschaftsrelevanter Fra-
+
+en (z.B. Dia nose von Krankheiten)
+verstehen.
+
+
+Methoden der Cyto enetik anwenden, z.B. Karyo ramme erstellen und
+auswerten.
+
+
+
+
+
+Klassische Genetik (optional)
+
+einfache Erb än e der Drosophila
+(Kreuzun sversuche) auswerten und
+interpretieren.
+
+3.
+
+Lern ebiet: Mikrobiolo ie
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Mikrobiolo ische Untersuchun en
+(optional)
+
+wesentliche Sterilschritte der Mikrobiolo ie anwenden.
+
+
+
+die Wirkun von Antibiotika testen
+und deren Risiken abschätzen.
+
+
+
+die Bedeutun der Gärun experimentell erfahren.
+
+
+
+sich mit biotechnolo ischen Anwendun en vertraut machen.
+
+
+
+Experimente mit Bakterien (z.B. Beeinflussun des Bakterienwachstums) planen, durchführen, auswerten und diskutieren.
+
+4.2. Lern ebiete und fachliche Kompetenzen des Teilfachs Chemie
+1.
+
+Lern ebiet: Chemie und Umwelt
+
+Grobinhalte und fachliche Kompetenzen
+Das Ausmass und die Bedeutun der Emission und Immission von Sto en in der Umwelt sind
+rossen und raschen Veränderun en unterworfen. Waren beispielsweise vor eini en Jahren die
+Themen saurer Re en und Waldsterben sehr aktuell, sind heute Themen wie Ozon oder Klimawandel wesentlich drin licher. Die Grobziele und die damit verbundenen fachlichen
+
+38
+
+Lehrplan SPF Biologie und Chemie
+
+Kompetenzen dieses Lern ebietes sollen deshalb durch aktuelle und esellschaftlich relevante
+Inhalte erreicht werden.
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Sto e in der Umwelt
+
+
+
+Wirkun von Sto en auf Lebewesen
+
+
+
+Prinzipien der Umweltchemie wie
+Entstehun , Ausbreitun und Verhalten von Sto en in der Umwelt erklären.
+
+
+
+anhand aktueller Beispiele die Wirkun von chemischen Sto en auf
+Lebewesen erklären.
+
+2.
+
+Lern ebiet: Vertiefun der theoretischen chemischen Grundla en
+Or anische Chemie
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Besonderheiten der Atomsorte Koh-
+
+
+
+erklären, warum sich Kohlensto -
+
+lensto
+
+atome fast beliebi oft „mit sich
+
+
+
+Kohlenwassersto e als Grund-
+
+selbst“ verbinden können.
+
+
+
+Funktionelle Gruppen
+
+lo en Reihe der unverzwei ten e-
+
+
+
+Struktur funktioneller Gruppen und
+
+sätti ten Kohlenwassersto e mit Na-
+
+
+
+erüste or anischer Moleküle
+
+men und Formel an eben.
+
+Ei enschaften or anischer Sto klas
+
+sen
+
+
+
+
+Alkane, Alkene, Alkine und Arene sicher voneinander unterscheiden.
+
+Nomenklatur or anischer Verbin
+
+dun en
+
+
+die wichti sten Vertreter der homo-
+
+wichti e funktionelle Gruppen er-
+
+Struktur or anischer Moleküle und
+
+kennen und benennen, z.B. Hydro-
+
+das Wesen der Isomerie
+
+xyl-, Carbonyl-, Carboxyl- und
+
+Grundkonzept der Reaktionstypen
+
+Amino-Gruppe.
+
+
+Anwendun en
+
+anhand eei neter Beispiele die unterschiedlichen Ei enschaften von
+or anischen Sto klassen mit der unterschiedlichen Struktur der entsprechenden funktionellen Gruppen
+erklären.
+
+
+
+or anische Moleküle systematisch
+benennen.
+
+
+
+zwischen Konstitution, Konﬁ uration
+und Konformation eines or anischen
+Moleküls unterscheiden.
+
+
+
+die Bedeutun der Isomerie für Biolo ie, Medizin und Pharmakolo ie
+
+39
+
+Lehrplan SPF Biologie und Chemie
+
+verstehen.
+
+
+den Sinn der Einteilun or anischer
+Reaktionen in Reaktionstypenverstehen.
+
+
+
+wichti e or anische Reaktionstypen
+an einfachen Beispielen erklären.
+
+
+
+Zusammenhän e zwischen Struktur
+und Funktion wichti er Anwendunen or anischer Sto e aus Natur
+und Technik erklären, z.B. bei Proteinen, Fetten, Kohlenhydraten, Kunststo en.
+
+3.
+
+Lern ebiet: Vertiefun der theoretischen chemischen Grundla en
+Physikalische Chemie - Spektroskopie
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Prinzipien der Spektroskopie
+
+das Grundprinzip spektroskopischer
+Verfahren wie z.B. der NMR-, IRUV/
+Vis- und der Massenspektroskopie
+erklären.
+
+
+
+Spektren einfacher Moleküle interpretieren, z.B. im Hinblick auf deren
+Strukturaufklärun .
+
+4.3. Gemeinsame Lern ebiete und Fachliche Kompetenzen
+1.
+
+Lern ebiet: Makromoleküle / Gentechik / Biochemie
+
+Grobinhalte und fachliche Kompetenzen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Biochemisch relevante Sto e
+
+strukturelle und ener etische Aspekte der für den menschlichen Körper biochemisch relevanten Sto e
+erläutern (z.B. Zucker, Fette, Proteine).
+
+
+
+Funktion und Stellun von diversen
+Sto
+
+ruppen im Sto wechsel des
+
+Menschen beschreiben (z.B. Kohlenhydrate, Fette, Proteine, DNA und
+
+40
+
+Lehrplan SPF Biologie und Chemie
+
+Porphyrine).
+
+
+die Funktion von biochemisch relevanten Sto en der zu ehöri en
+Struktur derselben zuordnen.
+
+
+
+Aufbau und Biosynthese von Protei-
+
+
+
+nen
+
+Aminosäuren anhand funktioneller
+Gruppen erkennen.
+
+
+
+Ei enschaften der Aminosäuren anhand der zu ehöri en Seitenkette
+einschätzen. (optional)
+
+
+
+in der Raumstruktur eines Proteins
+primäre, sekundäre, tertiäre und
+quartäre Strukturbereiche voneinander unterscheiden.
+
+
+
+die zur Raumstruktur führenden
+Wechselwirkun en erklären.
+
+
+
+den We vom Gen zum funktionsfähi en Protein in seiner räumlichen
+Struktur erklären.
+
+
+
+die Mechanismen der Proteinfaltun
+in der Zelle erläutern (u.a. Chaperone). (optional)
+
+
+
+die Auswirkun einer Mutation auf
+die Funktionstüchti keit eines Enzyms erkennen. (optional)
+
+
+
+
+
+Molekularbiolo ie und Gentechnik
+
+aus Proben (z.B. von Lebensmitteln)
+DNA extrahieren.
+
+
+
+mittels des Polymerase-Ketten-Reaktion-(PCR)-Geräts ewünschte
+DNA-Sequenzen ampliﬁzieren (optional)
+
+
+
+die Funktionsweise von Restriktionsenzymen erläutern und diese zur
+Analytik oder Herstellun
+
+ewünsch-
+
+ter DNA-Fra mente verwenden. (optional)
+
+
+eine Probe korrekt auf einem Gelelektrophorese-Gerät auftra en und
+das Resultat korrekt auswerten.
+
+
+
+biotechnolo isch her estellte Proteine aus Bakterien ewinnen und
+aufreini en. (optional)
+
+
+
+die Vor- und Nachteile von verschiedenen Modellor anismen aufzei en.
+
+
+
+exemplarisch an einem Modellor anismus entechnische Experimente
+durchführen. (optional)
+
+41
+
+Lehrplan SPF Biologie und Chemie
+
+2.
+
+Lern ebiet: Anabole und katabole Prozesse / Pharmakolo ie
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Wirkun sweise von Antibiotika (opti-
+
+
+
+onal)
+
+die Wirkun sweise von Antibiotika
+erklären, modellieren und überprüfen.
+
+
+
+die kompetitive Hemmun erklären
+und zei en, weshalb der SulfonamidEinsatz für den Menschen unschädlich ist.
+
+
+
+
+
+Herstellun von Antibiotika (optional)
+
+ein Antibiotikum im Labor synthetisieren
+
+42
+
+Lehrplan SPF Biologie und Chemie
+
+Lehrplan für das Grundla enfach Chemie
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+2
+
+2
+
+2
+
+0
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Der Chemieunterricht vermittelt die rundle enden Kenntnisse über den Aufbau, die Ei enschaften und die Umwandlun der Stoffe der belebten und unbelebten Natur. Dem Experiment
+als Methode des naturwissenschaftlichen Erkenntnis ewinns kommt hierbei zentrale Bedeutun
+zu. Das Analysieren und Deuten der erhaltenen Er ebnisse fördern das Abstraktionsvermö en.
+Charakteristisch für die Denkweise der Chemie ist die Verknüpfun einer erfahrbaren Ebene
+der Stoffe und Stoffumwandlun en mit abstrakten Modellvorstellun en auf der Teilchenebene.
+Damit sollen alltä liche Erfahrun en edeutet und systematisiert werden. Dabei wird besondere
+Sor falt auf die Anwendun all emein akzeptierter, mechanistischer und bindun stheoretischer
+Modelle ele t. Die Einblicke in die Wechselbeziehun en zwischen Empirie und Theorie sind
+zu leich Anlass, über Mö lichkeiten und Grenzen naturwissenschaftlicher Erkenntnis nachzudenken.
+Der Chemieunterricht zei t die Bedeutun der Chemie für andere Wissenschaften wie Biolo ie
+oder Physik, für Gesellschaft, Wirtschaft und Umwelt auf. Er vermittelt die Kenntnis, dass Produkte der chemischen und verwandten Industrien die Lebensumstände der Menschen nachhalti beeinflussen, und soll für eine nachhalti e Nutzun der Ressourcen sensibilisieren.
+Weiter hilft der Chemieunterricht bei der fächerüber reifenden Zusammenarbeit. Der Überblick
+über rundle ende Kenntnisse aus Chemie, Biolo ie und Physik fördert das vernetzte Denken
+und unterstützt die Schülerinnen und Schüler darin, ein rationales, naturwissenschaftlich beründetes Weltbild aufzubauen. Bei der Diskussion aktueller Fra en und Probleme, wie etwa der
+Ener ieversor un , der Ernährun ssicherun , der Reinhaltun von Boden, Wasser und Luft,
+leistet der Chemieunterricht einen Beitra zur Einsicht, dass der Einbezu anderer Disziplinen
+erforderlich ist und dass die transdisziplinäre Zusammenarbeit zu neuen Erkenntnissen führt.
+Auf diese Weise soll der Chemieunterricht für diejeni en Schülerinnen und Schüler, die an einer
+Hochschule Chemie oder ein anderes Fach mit chemischem Schwerpunkt studieren wollen, die
+fachlichen Grundla en für ein erfol reiches Studium liefern. Für alle anderen hin e en – und
+somit für die Mehrheit – soll der ymnasiale Chemieunterricht das Fundament für die Kompetenz vermitteln, im späteren akademischen Berufsleben mit einer Chemikerin oder einem Chemiker fachlich zu kommunizieren und sich selbst in chemische Fra estellun en einzuarbeiten.
+
+2. Überfachliche Kompetenzen
+Das Grundla enfach Chemie fördert besonders:
+
+43
+
+Lehrplan GF Chemie
+
+Reflexive Fähi keit
+ Die Bedeutun chemischer Stoffei enschaften und chemischer Verfahren für das
+menschliche Leben und den Allta beurteilen
+ Die historische, philosophische und kulturelle Dimension der Chemie erfassen
+Sozialkompetenz
+ Sich an Gesprächen zu Themen mit chemischem Hinter rund beteili en und Stellun
+beziehen
+Sprachkompetenz
+ Chemische Sachverhalte in einfachen wissenschaftlichen Texten erschliessen und in
+ei enen Worten fachlich korrekt wieder eben
+ Laien einfache chemische Zusammenhän e fachlich korrekt erklären
+IKT-Kompetenz
+ Informationen zu Sachverhalten mittels Internet und Computer recherchieren und darstellen,
+ z.B. mit einem Textverarbeitun spro ramm Zusammenfassun en schreiben oder Daten
+rafisch auswerten
+Interesse
+ Intellektuelle Neu ierde für naturwissenschaftliche Phänomene und deren Erklärun
+entwickeln
+ Die Schönheit der Natur durch die Naturwissenschaften entdecken
+
+44
+
+Lehrplan GF Chemie
+
+C. Klassenlehrpläne
+1. Klasse
+1.
+
+Lern ebiet: Sto e und ihre Ei enschaften
+
+Grobinhalte
+
+
+Spezifische Ei enschaften zur Charakterisierun von Reinstoffen
+
+
+
+Konzept der kleinsten Teilchen:
+
+
+
+Stoffe und ihre Ei enschaften
+
+
+
+Reinstoffe, Gemische, Verbindun en
+und Elemente
+
+
+
+A
+
+
+
+Atomsymbole, Summenformeln
+
+
+
+Masse von Atomen und Molekülen
+
+re atzustände und ihre Änderun en
+
+45
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ Stoffe mit ihren Eigenschaften charakterisieren: Dichte, Farbe, Löslichkeit, Schmelztemperatur, Siedetemperatur …
+ erklären, dass es für jeden Stoff kleinste Teilchen gibt und diese die spezifischen Eigenschaften eines Reinstoffes bedingen.
+ das Konzept der kleinsten Teilchen an- wenden, um physikalische Vorgänge zu beschreiben.
+ die Aggregatzustände und ihre Änderungen
+mit dem Teilchenmodell beschreiben.
+ im Periodensystem der Elemente (PSE) Namen und Atomsymbol bekannter Elemente
+einander zuordnen.
+ von einigen ausgewählten Beispielen Summenformeln und Namen angeben.
+ für gegebene Atome und Summenformeln die
+Masse mit Hilfe des PSE berechnen.
+
+Lehrplan GF Chemie
+
+2.
+
+Lern ebiet: Atombau und Periodensystem
+
+Grobinhalte
+Elektrische Ladung und Coulomb-Gesetz
+
+Atom-Modelle
+
+Kern-Hülle-Modell:
+ Die Elementarteilchen Proton, Neutron, Elektron
+ Rutherford-Experiment
+ Bildung von einatomigen Ionen
+ Nukleonen, Ordnungszahl, Isotope
+
+Schalen-Modell der Atomhülle:
+ Atomrumpf und Valenzschale
+ Ionisierungsenergien
+ Energieniveauschema
+ Elektronenkonfiguration
+
+Periodensystem der Elemente (PSE):
+ Aufbau des PSE
+ Regelmässigkeiten innerhalb des PSE
+ PSE als Datensammlung
+
+3.
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ die elektrische Ladung als materiegebundene
+stoffliche Eigenschaft beschreiben.
+ Anziehungs- und Abstossungskräfte mit Hilfe
+des Coulomb-Gesetzes qualitativ beschreiben und vergleichen.
+ sich den Modellcharakter der Vorstellungen
+von Atomen bewusst machen und die Bedeutung von Modellen in den Naturwissenschaften erläutern.
+ die Elementarteilchen Proton, Neutron und
+Elektron und deren Eigenschaften aufzählen.
+ die Entwicklung des Kern-Hülle-Modells aufgrund des Streuversuchs von Rutherford verstehen.
+ die Bildung einatomiger Ionen durch Hinzufügen bzw. Wegnehmen von Elektronen aus der
+Atomhülle beschreiben.
+ die Begriffe Nukleonenzahl, Ordnungszahl
+und Isotope definieren.
+ für eine gegebene Atomsorte die sie aufbauenden Elementarteilchen angeben und vice
+versa.
+ mit Hilfe des Schalen-Modells die Hülle eines
+Atoms beschreiben und zeichnen, unter Berücksichtigung der Energieniveaus der darin
+enthaltenen Elektronen.
+ die Elektronenverteilung in der Atomhülle mit
+der Lage des entsprechenden Atomsymbols
+im PSE in Beziehung setzen.
+ die Ordnungskriterien für die Anordnung der
+Elemente im PSE aufzählen.
+ die Begriffe Metalle und Nichtmetalle definieren und deren Bedeutung für das chemische
+Verhalten von Elementen erklären.
+ erklären, dass die Anziehungskräfte zwischen
+Kern und Valenzelektronen für das Verhalten
+eines Atoms als Metall oder Nichtmetall entscheidend sind.
+ den Verlauf der Anziehungskräfte zwischen
+Kern und Valenzelektronen innerhalb von
+Gruppen und Perioden mit der Struktur der
+Atome deuten.
+
+Lern ebiet: Chemische Bindun und Sto klassen
+
+46
+
+Lehrplan GF Chemie
+
+3.1 Elektronenpaarbindun und molekular auf ebaute Sto e
+Grobinhalte
+Kugelwolken-Modell:
+ Elektronen als Ladungswolke
+ Räumliche Anordnung der Ladungswolken
+ Lewis-Formel für Atome
+ Elektronenpaarbindung
+Lewis-Formeln von Molekülen
+Keil-Strich-Schreibweise
+Skelettschreibweise
+Molekülgeometrien
+
+Elektronegativität (EN) und Polarität von
+kovalenten Bindungen
+Dipol-Charakter von Molekülen
+
+Zwischenmolekulare Kräfte:
+ Van-der-Waals-Kräfte
+ Wasserstoffbrücken
+ Dipol-Dipol-Wechselwirkungen
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ ein räumliches Modell der Atomhülle, in dem
+die Elektronen als Ladungswolken dargestellt
+werden, beschreiben.
+ für beliebige Atomsorten des PSE die entsprechende Lewis-Formel aufschreiben.
+ mit einem geeigneten Bindungsmodell das
+Wesen der Elektronenpaarbindung beschreiben.
+ mit Hilfe des PSE und der Oktettregel die
+Lewis-Formeln einfacher Moleküle selbständig herleiten.
+ die Gestalt von Molekülen mit der KeilStrich-Schreibweise dreidimensional darstellen.
+ für gegebene Moleküle die Skelettformel aufzeichnen bzw. aufgrund einer gegebenen
+Skelettformel die Struktur des Moleküls in
+der Lewis- bzw. Keil-Strich-Schreibweise angeben.
+ die Polarität einer Bindung anhand von ENWerten beurteilen.
+ die Bedeutung der Bindungspolarität für die
+Entstehung von zwischenmolekularen Kräften
+erklären.
+ mit Hilfe der Betrachtung aller relevanten zwischenmolekularen Kräfte bzw. Wechselwirkungen die Siedetemperaturen von molekularen Reinstoffen interpretieren.
+ die Mischbarkeit verschiedener molekular
+aufgebauter Stoffe interpretieren.
+
+2. Klasse
+3.2 Ionenbindun en und Salze
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Grobinhalte
+
+
+
+
+
+Bildung einatomiger Ionen
+
+47
+
+die Bildun einatomi er Ionen bei der Reaktion von Metallen und Nichtmetallen erklären.
+
+Lehrplan GF Chemie
+
+
+
+
+
+Ermitteln von Ionen-Ladungen
+
+
+
+
+
+Einatomige und mehratomige Ionen
+
+
+
+Ionen-Bindung
+
+
+
+Ionen-Gitter und Verhältnisformel
+
+
+
+
+
+Nomenklatur von Salzen
+
+
+
+
+
+Eigenschaften von Salzen
+
+
+
+Lösevorgang von Salzen in Wasser
+
+
+
+
+
+
+
+
+
+mit Hilfe des PSE für Haupt ruppenelemente die Ladun en des häufi sten Ions ableiten.
+bei Neben ruppenelementen mit Hilfe der im
+PSE verzeichneten Oxidationszahlen mö liche Ionen-Ladun en ableiten.
+die Namen und Formeln wichti er ein- und
+mehratomi er Ionen nennen.
+mit einem eei neten Modell das Wesen der
+Ionen-Bindun und des Ionen-Verbands beschreiben.
+bei e ebenen Ionen die Verhältnisformel
+eines Salzes ableiten.
+Reaktions leichun en für die Bildun von
+Salzen aus den Elementen fachlich korrekt
+aufstellen.
+Salze systematisch benennen.
+Ei enschaften wie z.B. Härte, Sprödi keit,
+hohe Schmelz- und Siedetemperaturen anhand des vor estellten Modells erklären.
+den Lösevor an eines Salzes in Wasser auf
+der Teilchenebene beschreiben.
+
+3.3 Metallische Bindun und Metalle
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Grobinhalte
+
+
+
+
+
+Metallbindung
+
+das für diesen Bindun styp charakteristische
+Modell von Atomrümpfen und frei bewe lichen Elektronen erklären.
+
+
+
+
+
+Ei enschaften wie z.B. elektrische Leitfähi keit, Duktilität, hohe Schmelz- und Siedetem-
+
+Eigenschaften von Metallen
+
+peraturen anhand des vor estellten Modells
+erklären.
+
+
+
+4.
+
+Legierungen
+
+
+
+den Be riff Le ierun en erklären und
+
+
+
+eini e aus ewählte Beispiele von Le ierunen nennen.
+
+Lern ebiet: Sto umwandlun en
+
+4.1 Quantitative Beschreibun von Stoffumwandlun en
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Grobinhalte
+
+48
+
+Lehrplan GF Chemie
+
+
+
+
+
+Quantitative Beschreibung von
+
+fol ende Be riffe definieren: Stoffmen e,
+molare Masse, molares Volumen von Gasen,
+
+Stoffumwandlungen
+
+Stoffmen enkonzentration.
+
+
+Massen in Stoffmen en und Teilchenzahlen
+umrechnen und um ekehrt.
+
+
+
+Reaktions leichun en aufstellen und
+
+
+
+für einfache Beispiele stöchiometrische Berechnun en anstellen.
+
+
+
+stöchiometrische Fra estellun en
+
+
+
+bearbeiten.
+
+4.2 Ener etik / Triebkräfte chemischer Reaktionen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Enthalpie
+
+ener etische Veränderun en bei exothermen und endothermen Vor än en aus der
+Struktur der Edukte und Produkte abschätzen.
+
+
+
+die Reaktionsenthalpie mit Hilfe von Tabellenwerten berechnen.
+
+
+
+Ener ieinhalte von Treibstoffen ver leichen.
+
+
+
+die Be riffe „Heizwert“ und „Brennwert“ definieren und die Unterschiede erklären.
+
+
+
+Entropie
+
+
+
+
+
+Gibbs-Helmholtz-Beziehung
+
+
+
+Reaktions-Entropieänderun en an Beispielen erklären.
+die Gibbs-Helmholtz-Beziehun zur Abschätzun der Spontaneität einfacher chemischer Vor än e verwenden.
+
+4.3 Reaktions eschwindi keit
+Grobinhalte
+
+
+Reaktionsgeschwindigkeit und de-
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ den Be riff Reaktions eschwindi keit defi-
+
+nieren.
+
+ren Beeinflussung
+
+
+die Abhän i keit der Reaktions eschwindi keit von Temperatur, Konzentration und
+Zerteilun s rad erklären.
+
+49
+
+Lehrplan GF Chemie
+
+
+
+die Reaktions eschwindi keit- Temperatur-Re el (RGT-Re el) anwenden.
+
+
+
+Katalysatoren
+
+
+
+erklären, dass eine Reaktion auf
+
+
+
+unterschiedlichen Reaktionswe en ablaufen kann.
+
+
+
+das Funktionsprinzip von Katalysatoren erklären.
+
+
+
+die Funktions- und Wirkweise eines Autoab as-Katalysators erklären.
+
+4.4 Gleich ewichtsreaktionen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Umkehrbarkeit chemischer Reaktionen
+
+erklären, dass chemische Reaktionen umkehrbar sein können.
+
+
+
+
+den Zusammenhan zwischen typischen
+Gleich ewichtsreaktionen und den Trieb-
+
+Das dynamische Gleichge-
+
+kräften chemischer Reaktionen erklären.
+
+wicht chemischer Reaktionen
+
+
+
+das dynamische chemische Gleich ewicht mit einem qualitativen Modell auf
+
+
+
+Stoff- und Teilchenebene beschreiben.
+Das Massenwirkungsgesetz
+
+
+
+aus einer e ebenen Reaktions leichun
+das Massenwirkun s esetz formulieren.
+
+
+
+Le-Châtelier-Prinzip
+
+
+
+voraussa en, wie sich Konzentrations-,
+
+
+
+Druck- und Temperaturänderun en auf
+ein chemisches Gleich ewicht auswirken.
+
+50
+
+Lehrplan GF Chemie
+
+3.Klasse
+4.5 Säure-Base-Reaktionen
+Fachliche Kompetenzen
+Grobinhalte
+
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Säure-Base-Reaktionen als Übertra un-
+
+
+
+die Be riffe Säure und Base definieren.
+
+
+
+für eine e ebene Säure und Base die
+
+Säuren und Basen; potentielle Säure
+
+en von Wasserstoff-Ionen erklären.
+
+und potentielle Base
+
+Protolyse-Reaktion formulieren.
+
+
+die Säurekonstante als Mass für die
+Stärke einer Säure nennen.
+
+
+
+die Gleich ewichtsla e von Protolysen
+auf rund der Säurestärke der beteili -
+
+
+
+Die Stärke potentieller Säuren
+
+ten Säuren qualitativ an eben.
+
+
+den pH-Wert definieren.
+
+
+
+für wässri e Lösun en einfache pHWert-Berechnun en durchführen.
+
+
+
+Der pH-Wert
+
+
+
+
+
+Der pH-Wert von Salzlösun en
+
+
+
+
+
+Die Bedeutun von Säure-Base- Reak-
+
+
+
+den pH-Wert von Salzlösun en qualitativ interpretieren.
+die Wirkweise von sauren bzw. alkalischen Reini ern erklären.
+den Kalkkreislauf in der Natur erklären.
+
+tionen
+
+51
+
+Lehrplan GF Chemie
+
+4.6 Redox-Reaktionen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Be riffe Reduktion und Oxidation
+
+
+
+
+
+
+Potentielle Reduktions- und Oxidationsmittel
+Oxidationszahlen
+
+
+
+
+
+
+
+Redox-Reaktionen
+
+
+
+
+Galvanische Elemente / Elektrolyse
+
+
+
+
+Brennstoffzelle
+
+
+
+52
+
+die Redox-Reaktion als Elektronenübertra un bzw. -verschiebun definieren.
+die Redox-Reihe anwenden, um die
+Stärke von potentiellen Reduktions- und
+Oxidationsmitteln abzuschätzen.
+die Oxidationszahlen von Atomen in
+Molekülen und mehratomi en Ionen ermitteln.
+mit Hilfe der Redox-Reihe die spontane
+Richtun von Redox-Vor än en unter
+Standardbedin un en qualitativ voraussa en.
+die elektrochemische Stromerzeu un
+(Prinzip der Batterie) und die Elektrolyse erklären.
+die Funktionsweise zweier konkreterBeispiele än i er Batterien erklären.
+die Funktionsweise und Bedeutun von
+Brennstoffzellen erklären.
+
+Lehrplan GF Chemie
+
+5.
+
+Lern ebiet: Or anische Chemie
+
+5.1 Systematik und Ei enschaften or anischer Stoffe
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Besonderheiten der Atomsorte Kohlenstoff
+
+
+
+
+
+Kohlenwasserstoffe als Grund erüste oranischer Moleküle
+
+
+
+
+
+Stoffklassen und funktionelle Gruppen
+
+
+
+
+
+Ei enschaften or anischer Stoffe
+
+
+
+die Vielfalt der Kohlenstoffverbindunen mit der Besonderheit des Kohlenstoffatoms erklären.
+die ersten zehn Vertreter der homolo en Reihe der unverzwei ten esätti ten Kohlenwasserstoffe (KW) mit
+Namen und Formeln aufzählen.
+eini e wichti e Stoffklassen mit deren funktionellen Gruppen, z.B. Alkohole, Carbonsäuren, ... aufzählen.
+typische Ei enschaften von or anischen Stoffen auf rund der Teilchenstruktur erklären, z.B. Fettlöslichkeit
+und hohen Ener ie ehalt.
+
+5.2 Charakteristische Umwandlun en or anischer Sto e
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Umwandlungen organischer Stoffe
+
+einfache Beispiele von Reaktionen
+or anischer Stoffe beschreiben.
+
+53
+
+Lehrplan GF Chemie
+
+Lern ebiet: Experimentieren
+Die fol enden Grobinhalte und fachlichen Kompetenzen elten exemplarisch, falls im GLF ein
+Halbklassenpraktikum durch eführt werden kann:
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Kenntnis von Glaswaren und Geräten
+
+
+
+
+
+Sicherheit
+
+
+
+Korrekte Handhabun
+
+
+
+Durchführun und Auswertun von ein- fachen Experimenten
+
+
+
+von Chemikalien
+
+
+
+
+
+
+
+54
+
+die einfachsten Glaswaren und Laborhilfsmittel mit ihrem Fachausdruck benennen.
+die Warnhinweise zu Gefahrstoffen
+verstehen.
+auch mit leicht entzündlichen Stoffen richti um ehen.
+ein einfaches Experiment anhand
+einer ausformulierten Arbeitsvorschrift sach erecht ausführen.
+sor fälti beobachten und die eienen Beobachtun en festhalten.
+aus experimentellen Beobachtunen selbständi Schlussfol erunen ziehen.
+
+Lehrplan GF Chemie
+
+Lehrplan für das Er änzun sfach Chemie
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Das Ergänzungsfach Chemie ermöglicht interessierten Schülerinnen und Schülern, ihre
+Kompetenz im Fach Chemie weiterzuentwickeln sowie ein vertieftes Verständnis chemischer Phänomene und Modelle zu erlangen. Es bietet Einblicke in chemische Fragestellungen und Methoden, die im Grundlagenunterricht nicht oder nur am Rande behandelt
+werden.
+Die praktische Laborarbeit soll dabei ein wesentlicher Bestandteil auf dem Weg des Erkenntnisgewinns sein.
+Das Ergänzungsfach Chemie eignet sich als Vorbereitung für Studienrichtungen, in denen
+chemische Fachkompetenzen wichtig sind, wie Medizin, Pharmazie, Chemie, weitere Naturwissenschaften oder Ingenieurwissenschaften. Es trägt aber in jedem Fall durch die
+Möglichkeit, sich in Theorie und praktischer Laborarbeit vertieft mit einem wissenschaftlichen Fach auseinanderzusetzen, zu einem erfolgreichen Studium bei.
+2.
+
+Überfachliche Kompetenzen
+
+Das Ergänzungsfach Chemie fördert besonders:
+
+Reflexive Fähigkeit
+
+In der Chemie erworbene Kompetenzen zur Bearbeitung gesellschaftsrelevanter Fragestellungen beiziehen
+
+Sozialkompetenz
+
+
+Sich an Gesprächen mit Fachleuten zu Themen mit chemischem Hintergrund beteiligen
+
+Sprachkompetenz
+
+Chemische Sachverhalte auch in komplexeren wissenschaftlichen Texten erschliessen
+und anwenden
+
+
+Laien chemische Zusammenhänge fachlich korrekt erklären
+
+
+
+Naturwissenschaftliche Texte (z.B. Protokolle, Laborjournal, Berichte) erstellen
+
+55
+
+Lehrplan EF Chemie
+
+IKT-Kompetenz
+
+Informationen zu biologischen und chemischen Sachverhalten mittels Internet und
+Computer recherchieren, darstellen und kritisch auswerten (z.B. experimentelle Resultate
+in einem Tabellenkalkulationsprogramm darstellen, mit einem Textverarbeitungsprogramm Berichte schreiben oder ein Molekülzeichnungsprogramm benützen)
+
+Interesse
+
+Intellektuelle Neugierde für naturwissenschaftliche Phänomene und deren Erklärung
+entwickeln
+Die Schönheit der Natur durch die Naturwissenschaften entdecken
+
+56
+
+Lehrplan EF Chemie
+
+C. Klassenlehrpläne
+4. Klasse
+1.
+
+Lern ebiet: Praktische Laborarbeit
+
+Grobinhalte zur Auswahl
+
+2.
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+1.1
+
+Durchführung von Experimenten
+
+
+
+Experimente sachgerecht durchführen.
+
+1.2
+
+Sicherheit
+
+
+
+Sicherheitsvorschriften sinnvoll interpretieren
+und entsprechend handeln.
+
+1.3
+
+Auswertung von Experimenten
+
+
+
+die eigene praktische Arbeit richtig protokollieren.
+
+Lern ebiet: Vertiefun der theoretischen chemischen Grundla en
+
+Grobinhalte zur Auswahl
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+2.1 Physikalische Chemie
+(z.B. spektroskopische Verfahren, Grenzflächen,
+Kalorimetrie)
+
+
+
+
+2.2 Anorganische Chemie
+(z.B. Komplexe, Leitfähigkeit von Lösungen, Mineralien, Erze, Gewinnung von Metallen)
+
+
+
+
+
+
+2.3 Organische Chemie
+(z.B. ausgewählte Reaktionsmechanismen, metallorganische Verbindungen, Chiralität)
+
+
+
+
+57
+
+über Grundkenntnisse der physikalischen
+Chemie referieren.
+die Bedeutung ausgewählter Themen für das
+Verständnis natürlicher Phänomene erkennen.
+
+vertiefte Zusammenhänge ausgewählter
+Bereiche der anorganischen Chemie erklären.
+über einige ausgewählte Beispiele von
+anorganischen Reaktionen in ihrer täglichen Umgebung Auskunft geben.
+die Verbindung zu Vorgängen in Natur und
+Technik herstellen.
+
+vertiefte fachliche Kenntnisse der
+organischen Chemie referieren.
+die Bedeutung der organischen Chemie für
+Biologie und Pharmazie erläutern.
+
+Lehrplan EF Chemie
+
+2.4 Toxikologie/Pharmakologie
+(z.B. Pharmakokinetik, Wirkung, Nebenwirkung und
+therapeutische Breite, Toxizität von Schwer- metallen, halogenierten Kohlenwasserstoffen oder anderen Stoffgruppen)
+
+
+
+die Grundlagen der Toxikologie /
+Pharmakologie erklären.
+
+
+
+anhand aktueller Beispiele vertiefte Zusammenhänge zwischen Physiologie, Anatomie,
+Chemie und Toxikologie beschreiben.
+
+2.5 Analytische Chemie
+(z.B. Instrumentalanalyse wie UV-, IR-, NMR- Spektrometrie, quantitative Analyse mittels Redox- Titration)
+
+
+
+das Grundprinzip spektroskopischer Verfahren wie z.B. NMR-, IR-, UV/Vis- und Massenspektroskopie erklären.
+Spektren einfacher Moleküle interpretieren,
+z.B. im Hinblick auf deren Strukturaufklärung.
+
+
+2.6 Umweltchemie
+(z.B. Verhalten von ausgewählten Chemikalien in
+Boden, Wasser und Luft, Anreicherung von Schadstoffen in der Nahrungskette, Abgasreinigung)
+
+3.
+
+
+
+anhand geeigneter aktueller Beispiele die
+Prinzipien der Umweltchemie wie Entstehung, Ausbreitung und Verhalten von Stoffen in der Umwelt erklären.
+
+
+
+anhand geeigneter aktueller Beispiele die Wirkung von chemischen Stoffen auf Lebewesen
+erklären.
+
+Lern ebiet: Anwendun en der Chemie im Allta und in der Technik
+
+Gerade bei Anwendungen der Chemie im Alltag und in der Technik ist der technische Fortschritt rasant und soll deshalb in der Unterrichtsgestaltung eine Rolle spielen, damit inhaltlich
+aktuelle Lerngebiete und Teillerngebiete gebührend berücksichtigt werden können. Die Grobziele und die damit verbundenen fachlichen Kompetenzen dieses Lerngebietes sollen deshalb
+durch aktuelle und gesellschaftlich relevante Inhalte erreicht werden.
+Grobinhalte zur Auswahl
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+3.1 Anwendungen in der Technik (z.B.
+Brennstoffzelle, Halbleiter)
+3.2 Anwendungen im Alltag
+(z.B. Textilfärbung, Kunstfasern)
+
+
+
+58
+
+Beispiele chemischer Anwendungen im Alltag oder in der Technik nennen und verstehen.
+Zusammenhänge zwischen Struktur, Eigenschaft oder chemischer Stabilität und Anforderungen für den Alltag oder die Technik
+erkennen.
+
+Lehrplan EF Chemie
+
+Lehrplan für das Grundla enfach Deutsch mit basalen Kompetenzen
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+4
+
+3
+
+3
+
+4
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Die deutsche Sprache sowie die deutschsprachi en Literaturen und Medien sind der Ge enstand des Deutschunterrichts. Die Schülerinnen und Schüler setzen sich vertieft mit eschriebener und esprochener Sprache auseinander, indem sie deren Analyse und Produktion wechselweise aufeinander beziehen. So lernen sie, anspruchsvolle Texte zu lesen und zu schreiben,
+anderen zuzuhören und vor bzw. mit anderen zu sprechen sowie die Sprache differenziert anzuwenden und zu reflektieren. In dieser Wechselwirkun von Textanalyse und Textproduktion ei nen sich die Schülerinnen und Schüler allmählich eine ei ene Schreib-, Lese-, Sprech- und Reflexionskompetenz an. Eine Kultur der kritischen Rückmeldun sowie die Fähi keit zur Selbstkritik und Selbstbeurteilun unterstützen sie darin, ihre Kompetenzen kontinuierlich zu verfeinern.
+Die Beschäfti un mit Literatur und ihren medialen Umsetzun en konfrontiert die Schülerinnen
+und Schüler mit Welten und Werten, Verhaltensweisen und Ästhetiken innerhalb und ausserhalb
+ihres Erfahrun sbereichs. Literatur wird dabei als zentrales Medium für die Reflexion und Vermittlun kulturellen Wissens verstanden. Diese Horizonterweiterun fordert und fördert den
+Aufbau einer sprachlich- kulturellen Identität sowie deren kontinuierliche Überprüfun .
+In einer Epoche des Wachstums medial verbreiteter Texte sor t der Deutschunterricht ausserdem dafür, dass die Schülerinnen und Schüler relevante Informationen suchen, abwä en und
+weiterverarbeiten so- wie sich kompetent und selbständi in der sich stets wandelnden Medienlandschaft bewe en können. Die Auseinandersetzun mit Sprach- und Kommunikationstheorien vervollständi t diese sprachliche Persönlichkeitsbildun .
+Damit le t der Deutschunterricht wichti e Grundla en für die all emeine Studierfähi keit in allen Fachbereichen, indem er die Schülerinnen und Schüler auf die wichti sten mündlichen wie
+schriftlichen Anforderun en des Hochschulstudiums vorbereitet. Insbesondere macht er sie
+vertraut mit der Analyse komplexer Texte, mit anspruchsvollen Formen des mündlichen Diskurses sowie mit den Grundtechniken der Ar umentation und des wissenschaftlichen Schreibens.
+
+2. Überfachliche Kompetenzen
+Das Grundla enfach Deutsch fördert besonders:
+
+59
+
+Lehrplan GF Deutsch
+
+Reflexive Fähi keit
+
+
+
+
+
+
+Sprache als Fundament der ei enen Persönlichkeit erfassen
+Literatur als Medium für die Reflexion und Vermittlun kulturellen Wissens be reifen
+fremdes wie ei enes Sprachhandeln kritisch durchleuchten
+kontinuierlich an den ei enen Sprachkompetenzen arbeiten
+
+Sozialkompetenz
+
+
+
+
+
+das menschliche Zusammenleben sprachlich aktiv mit estalten
+in kleineren und rösseren Teams lösun s- und er ebnisorientiert arbeiten
+ei ene Positionen entwickeln, vertreten und mit fremden Standpunkten an emessen
+um ehen
+
+Sprachkompetenz
+
+
+
+
+
+
+sich in unterschiedlichen Situationen kompetent äussern und überzeu end präsentieren
+adressaten-, situations- und medien erecht schreiben
+Grundformen der Wissenschaftssprache umsetzen
+anspruchsvolle Texte erarbeiten, verstehen und beurteilen
+
+IKT-Kompetenz
+
+
+
+
+
+effizient recherchieren
+Computer als Schreibmedium versiert einsetzen
+sich in der Welt der aktuellen Medien orientieren
+
+Interesse
+
+
+
+
+
+3.
+
+Lektüre als Quelle von Bildun und als eisti e Herausforderun pfle en
+ästhetische Dimensionen von Literatur und Kunst, Wissenschaft und Sprache wertschätzen
+ei ene Kreativität entwickeln, erweitern und ezielt nutzen
+mit intellektueller Neu ier Anteil nehmen am Zeit eschehen und am Kulturbetrieb
+
+Querverbindun zu anderen Fächern
+
+Die Inhalte und die an estrebten fachlichen Kompetenzen sind en und in verschiedener Weise
+mit anderen Fächern verbunden.
+Zunächst ist der wirkun svolle, korrekte und stilistisch enaue Einsatz der deutschen Sprache
+sowohl mündlich als auch schriftlich in allen nicht-immersiv unterrichteten Fächern von entscheidender Bedeutun . Aktive und passive Sprachbeherrschun beeinflussen den Lernerfol
+in rossem Masse. Durch den Einbezu sprachlicher Überle un en tra en deshalb auch viele
+andere Fächer dazu bei, dass die fachlichen Kompetenzen im Fach Deutsch erlan t und verbessert werden.
+
+60
+
+Lehrplan GF Deutsch
+
+Literarisch-ästhetische, kultur- und sprachwissenschaftliche, medientheoretische, psycholo ische und philosophische Inhalte des Faches Deutsch sind en verbunden mit einer Reihe von
+anderen Fächern. Zunächst ist der Sprachunterricht an der Mittelschule auch in den Fremdsprachen kulturwissenschaftlich eprä t; so er ibt sich eine Reihe von Überla erun en und Verbindun en. Weiter ist die ästhetische Bildun in den Grundla enfächern Bildnerisches Gestalten
+oder Musik zu nennen, zu denen sich wie auch zu den sozialwissenschaftlichen Fächern reichhalti e Querverbindun en er eben. In Bezu auf die Literatur eschichte und die sozialhistorische Einbettun von literarischen Texten sind insbesondere Transfers zum Fach Geschichte
+von herausra ender Bedeutun .
+Durch die Sprach- und Medienreflexion trä t der Deutschunterricht auch zu einem päda oisch-didaktischen Verständnis des Lernens und Lehrens bei.
+Der vorlie ende Lehrplan ist thematisch verwandt mit den Inhalten und Kompetenzen des Akzentfaches Moderne Sprachen, des Schwerpunktfaches Philosophie – Päda o ik – Psycholoie und einer Reihe von Er änzun sfächern (z.B. Reli ionswissenschaft, Geschichte, Päda o ik
+und Psycholo ie, Philosophie).
+
+4.
+
+Vorbereitun der Lernenden auf die Maturitätsarbeit
+
+Alle Inhalte und Kompetenzen des vorlie enden Lehrplans wirken sich direkt auf das Verfassen
+einer qualitativ hochstehenden Maturaarbeit aus.
+
+61
+
+Lehrplan GF Deutsch
+
+C. Klassenlehrpläne
+1. Klasse
+1.
+
+Lern ebiet: Lesen
+
+Grobinhalte
+
+Basale fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Grundla en
+
+
+
+
+
+
+
+
+
+
+Literarische Werke (je mindestens
+ein epischer, lyrischer und dramatischer Text)
+
+
+
+
+
+
+
+
+
+Sachtexte
+
+
+
+
+2.
+
+Texte enau lesen, verstehen und
+das ei ene Verständnis hinterfra en.
+unterschiedliche Lesestrate ien für
+fiktionale Texte und Sachtexte anwenden.
+die Zu ehöri keit eines Textes zu einer bestimmten Textsorte erkennen.
+den Standpunkt eines Verfassers erkennen und die beabsichti te Wirkun eines Textes einschätzen.
+den Inhalt, Aufbau und die sprachliche Gestaltun eines literarischen
+Textes analysieren.
+verschiedene Techniken der
+Textanalyse einsetzen und ei ene
+Interpretationsansätze entwickeln.
+ein Bewusstsein für den Nutzen und
+die Leistun von Fachterminolo ie
+im All emeinen entwickeln.
+den Informations ehalt von Sachtexten herausarbeiten und korrekt wieder eben.
+die Ar umentationsstruktur von
+Sachtexten analysieren.
+Verfahren zur stufenweisen Erschliessun anspruchsvoller
+Sachtexte situations erecht anwenden.
+
+Lern ebiet: Schreiben
+
+Grobinhalte
+
+Basale fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Grundla en
+
+62
+
+das Re elwerk von Grammatik,
+Rechtschreibun und Zeichensetzun korrekt anwenden.
+
+Lehrplan GF Deutsch
+
+
+
+
+
+
+
+
+
+
+Sachtexte
+
+
+
+
+
+
+ihr Schreiben bewusst als strukturierten Prozess or anisieren (Planun , Entwurf, Überarbeitun ,
+Schlussredaktion).
+Texte für unterschiedliche Zwecke
+adressaten erecht formulieren.
+ziel erichtet Notizen zu schriftlichen
+und mündlichen Texten machen.
+
+Besonderheiten und Re eln wichtier Sachtextsorten (z.B. Bericht, Zusammenfassun , Protokoll) umsetzen.
+überzeu end ar umentieren
+Grundtechniken der Wissenschaftssprache anwenden (z.B. Zitat, Paraphrase,
+Quellenan abe, Definition, Hypothese) und damit Pla iate vermeiden.
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+3.
+
+
+
+Kreatives Schreiben
+
+kreative Schreibprozesse durchführen und auswerten.
+
+Lern ebiet: Zuhören und Sprechen
+
+Grobinhalte
+
+Basale fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+
+
+Grundla en
+
+
+
+aktiv und kritisch zuhören.
+sich deutlich artikulieren.
+sich frei, flüssi und an emessen in
+Standarddeutsch ausdrücken.
+sich situations erecht mit adäquaten
+Be riffen ausdrücken.
+
+
+
+Sprechen
+
+
+
+komplexe Sachverhalte adressatenerecht aufbereiten und attraktiv vor
+Publikum präsentieren (z.B. Referat,
+Rede, Statement).
+
+
+
+Zuhören
+
+
+
+einem län eren Beitra inhaltlich folen.
+
+63
+
+Lehrplan GF Deutsch
+
+
+
+die Hauptaussa en und Hauptar umente identifizieren und verstehen.
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Ar umentieren
+
+
+
+
+
+
+
+
+
+Präsentations- und Vortra stechnik
+
+
+
+
+
+
+
+
+Diskussionsteilnahme und Gesprächsführun
+
+
+
+
+4.
+
+Ar umente auf ihre Qualität prüfen
+und ver leichen.
+ei ene Ar umente entwickeln und
+vertreten.
+sprachliche Mittel analysieren und
+Ar umentationsstrate ien beschreiben.
+
+Vorträ e und Präsentationen planen.
+die Wirkun en verschiedener Techniken beurteilen.
+das ei ene Auftreten und Sprechen
+bei Präsentationen reflektieren.
+Rückmeldun en zu Präsentationen
+eben.
+
+sich in Diskussionen mit themenbezo enen Voten einbrin en.
+ihre Haltun en verständlich machen.
+einfache Gesprächsformen leiten
+und strukturieren.
+
+Lern ebiet: Sprach- und Medienreflexion
+
+Grobinhalte
+
+Basale fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Grundla en
+
+
+
+
+
+64
+
+die rundle enden rammatischen
+Re eln korrekt anwenden.
+rammatische Phänomene mit Fachbe riffen präzise beschreiben.
+rammatische Probleme wie Kommasetzun , Flexion oder Zeitenfol e
+mit Hilfe sprachwissenschaftlicher
+Methoden (z.B. Proben) reflektieren
+und bewälti en.
+
+Lehrplan GF Deutsch
+
+2. Klasse
+1.
+
+Lern ebiet: Lesen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+
+Einführun in die Literatur eschichte
+am Beispiel der Aufklärun .
+Punktueller Einbezu von mindestens einer weiteren Epoche aus Antike, Mittelalter oder Barock.
+Auszü e aus theoretischen Texten
+Mindestens ein repräsentativer Text
+aus einer der drei Gattun en
+
+
+
+
+
+
+
+
+
+
+
+ein Verständnis für die eschichtliche Dimension von Literatur entwickeln.
+spezifische literarische und kultur eschichtliche Phänomene in ihren historischen Zusammenhän en verstehen.
+ältere Texte einerseits in ihrer
+sprachlichen und kulturellen Fremdheit würdi en und andererseits deren Bezu zu Problemen der Ge enwart erkennen.
+Texte einer aus ewählten Gattun in
+ihren attun stheoretischen Zusammenhän en einordnen und mit Fachbe riffen analysieren.
+unterschiedliche Interpretationsverfahren anwenden.
+
+2. Lern ebiet: Schreiben
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+ar umentative Textsorten
+
+
+
+fiktionale Texte
+
+
+
+
+
+
+
+65
+
+verschiedene ar umentative Textsorten voneinander unterscheiden
+und selbst hervorbrin en.
+einen ei enen literarischen Text erarbeiten und in Bezu auf den
+Schreibprozess und das entstandene Produkt kritisch reflektieren.
+Erkenntnisse aus der Auseinandersetzun mit Stilkunde (Lern ebiet
+Sprach- und Medienreflexion) in eienen Texten anwenden.
+
+Lehrplan GF Deutsch
+
+3.
+
+Lern ebiet: Zuhören und Sprechen
+
+Grobinhalte
+
+Fachlich Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Rhetorik
+
+
+
+
+
+
+
+
+Präsentation von literarischen Texten
+
+
+
+
+
+4.
+
+rhetorische Mittel situations erecht
+anwenden und reflektieren.
+die Anwendun und Wirkun rhetorischer Mittel beurteilen.
+Ar umentations än e und -strateien analysieren.
+
+sprachlich und stilistisch schwieriere Texte lesend vortra en.
+Ideen zu einer szenischen Präsentation oder einer alternativen medialen
+Umsetzun von literarischen Texten
+entwickeln.
+präzise Rückmeldun en auf die Präsentation von literarischen Texten
+eben.
+
+Lern ebiet: Zuhören und Sprechen
+
+Grobinhalte
+
+Basale fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Grundla en
+
+
+
+
+
+
+
+Medien
+
+
+
+Sprache und Medien als komplexe
+Systeme be reifen.
+die Vielfalt analo er und di italer
+Medien be reifen.
+
+Unterschiede der Informationen und
+der Kommunikation in verschiedenen Medien erkennen und reflektieren.
+die Nutzun und Wirkun analo er
+und di italer Medien kritisch hinterfra en.
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+66
+
+Lehrplan GF Deutsch
+
+
+
+
+
+Sprach eschichte und/oder Dialektolo ie
+
+
+
+
+
+
+
+
+
+
+Stilkunde
+
+
+
+
+
+
+
+Kommunikationstheorie
+
+
+
+67
+
+ein Verständnis für die eschichtliche und dialektale Dimension von
+Sprache entwickeln.
+das Verständnis eines einfacheren
+Textes aus einer älteren Sprachstufe
+oder einer ihnen nicht eläufi en
+Varietät erarbeiten.
+rundle ende Phänomene der
+Sprachbetrachtun bezeichnen.
+mit rundle enden Arbeitsinstrumenten (z.B. historischen Wörterbüchern, Sprachatlas) arbeiten.
+
+verschiedene Stilelemente und merkmale voneinander unterscheiden.
+die Verwendun verschiedener Stile
+hinsichtlich ihrer Wirkun und mö lichen semantischen Bedeutsamkeit
+erfassen.
+
+Kommunikationsvor än e anhand
+eines Kommunikationsmodells beschreiben.
+exemplarische Probleme der Kommunikationstheorie anhand von Beispielen erkennen.
+
+Lehrplan GF Deutsch
+
+3.Klasse
+1.
+
+Lern ebiet: Lesen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+
+Weiterführun der Literatur eschichte vom Ende des 18. bis zum
+Be inn des 20. Jahrhunderts anhand
+exemplarischer Fra estellun en und
+Texte
+Auszü e aus theoretischen Werken
+mindestens ein repräsentativer Text
+aus einer der drei Gattun en (nicht
+identisch mit der Gattun der 2.
+Klasse)
+
+
+
+
+
+
+
+
+
+
+
+2.
+
+aus ewählte literarhistorische Epochen und Bewe un en zwischen
+Aufklärun und Naturalismus kennen
+und literarische Texte und Phänomene entsprechend zuordnen.
+Texte in ihren spezifischen kulturund sozial eschichtlichen Zusammenhän en verstehen.
+Texte sowohl von ihren jeweili en
+Voraussetzun en her interpretieren
+als auch ihren Bezu zu Problemen
+der Ge enwart herausarbeiten.
+Texte einer weiteren aus ewählten
+Gattun in ihren attun stheoretischen Zusammenhän en einordnen
+und analysieren.
+mit unterschiedlichen Fra estellunen an einen Text heran ehen und
+die entsprechenden Interpretationsverfahren anwenden.
+
+Lern ebiet: Schreiben
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+für die schriftliche Auseinandersetzun mit literarischen Texten eei nete Textsorten, z.B.
+ Kommentar
+
+
+
+
+
+Rezension
+
+
+
+Erörterun
+
+
+
+
+
+Wissenschaftliches Schreiben
+
+
+
+68
+
+Formen des schriftlichen Zu an s zu
+literarischen Texten textsorten erecht anwenden.
+schriftlich Interpretationsansätze
+entwickeln.
+
+Grundprinzipien des wissenschaftlichen Schreibens verstehen und
+selbst anwenden.
+Fachliteratur nach wissenschaftlichen Prinzipien zitieren und nachweisen.
+
+Lehrplan GF Deutsch
+
+3.
+
+Lern ebiet: Zuhören und Sprechen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Ar umentieren
+
+
+
+
+
+
+
+Rhetorik
+
+Ar umente ver leichen, ewichten
+und in den Ar umentations an entsprechend einordnen.
+ei ene Ar umentationsstrate ien
+entwickeln und rhetorisch an emessen vertreten.
+rhetorische Mittel situations erecht
+anwenden und reflektieren.
+
+
+
+die Anwendun und Wirkun rhetorischer Mittel beurteilen.
+
+
+
+Ar umentations än e und -strateien analysieren.
+
+4.
+
+Lern ebiet: Sprach- und Medienreflexion
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+mindestens ein exemplarisches
+Thema aus der Sprachwissenschaft,
+
+hen und bearbeiten.
+
+Medientheorie oder Sprachphiloso-
+
+
+
+Pra matik
+
+
+
+Sprache und Gender
+
+
+
+Filmanalyse
+
+
+
+Di italisierun der Medien
+
+theoretische Ansätze durch ei ene
+Recherchen vertiefen, kontextuali-
+
+phie, z.B.
+ Semiotik
+
+
+einfache Fachaufsätze lesen, verste-
+
+sieren und hinterfra en.
+
+
+Fachbe riffe selbständi verstehen
+und anwenden.
+
+
+
+Problemstellun en anhand von Beispielen verdeutlichen.
+
+
+
+und sozialer Prozesse
+
+theoretische Ansätze zusammenfassen und mündlich oder schriftlich
+wieder eben.
+
+
+
+ei enständi wissenschaftliche Fraen entwerfen und ihre Bedeutun
+erörtern.
+
+69
+
+Lehrplan GF Deutsch
+
+4. Klasse
+1.
+
+Lern ebiet: Lesen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+
+Mindestens ein exemplarischer Text
+aus der literarischen Moderne (im
+weiten Sinne verstanden)
+Auszüge aus theoretischen Werken
+ein oder mehrere repräsentative
+Texte aus einer der drei literarischen
+Gattungen (nicht identisch mit der
+Gattung der 2. oder 3. Klasse)
+
+
+
+literatur- und wissenschafts eschichtliche Hinter ründe von literarischen Texten analysieren und in eienständi er Recherche vertiefen.
+
+
+
+exemplarische ästhetische Probleme
+der modernen Literatur beschreiben
+(z.B. Wertun von Literatur, Sprachkritik, moderne Subjektivität).
+
+
+
+über Bedeutun von Literatur, auch
+für die Wissenschaft und Philosophie
+des 20. Jahrhunderts nachdenken.
+
+
+
+analytische Konzepte aus der Theorie der Gattun anwenden.
+
+
+
+analytische Konzepte aus einfachen
+literaturwissenschaftlichen Ori inaltexten entnehmen und anwenden.
+
+
+
+Veränderun en in der Verwendun
+der Gattun durch die Autoren diachron beschreiben.
+
+
+
+Interpretationsansätze entwickeln
+und beurteilen.
+
+2.
+
+Lern ebiet: Schreiben
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+für die schriftliche Auseinanderset-
+
+
+
+Texte schriftlich interpretieren.
+
+zun mit literarischen Texten eei -
+
+
+
+wirkun svoll über Literatur und äs-
+
+nete Textsorten, z.B.
+ Erörterun
+
+
+Essay
+
+
+
+Interpretationsaufsatz
+
+thetische Fra estellun en schreiben.
+
+
+ihre Texte nach stilistischen Kriterien
+überarbeiten.
+
+
+
+schriftliche Formen ezielt aufbauen
+und den Aufbau reflektieren.
+
+70
+
+Lehrplan GF Deutsch
+
+3.
+
+Lern ebiet: Zuhören und Sprechen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Ar umentieren und Rhetorik
+
+theoretische Konzepte aus Ar umentationslehre und Rhetorik produktiv nutzen.
+
+
+
+Ar umente differenziert kritisieren
+und ver leichen.
+
+
+
+ei ene Ar umente mündlich wirkun svoll vorbrin en.
+
+
+
+Diskussionsteilnahme
+
+
+
+Gesprächsführun
+
+
+
+rhetorische Mittel erkennen.
+
+
+
+wechselseiti e Einflüsse von Formulierun en und Inhalten erkennen und
+produktiv nutzen.
+
+
+
+sich situationsan epasst in Diskussionen einbrin en und auch komplexe
+Standpunkte verständlich formulieren.
+
+
+
+Standpunkte wirkun svoll vertreten,
+die mit den ei enen nicht übereinstimmen.
+
+
+
+komplexere Gesprächsformate leiten und strukturieren.
+
+4.
+
+Lern ebiet: Sprach- und Medienreflexion
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+mindestens ein exemplarisches
+
+die Bedeutun von Sprache in Bezu
+
+Thema aus der Sprachwissenschaft,
+
+auf aus ewählte Aspekte theoreti-
+
+Medientheorie oder Sprachphiloso-
+
+scher Sprachbetrachtun verstehen.
+
+
+phie, z.B.
+ Hermeneutik
+
+
+einen Aspekt theoretischer Sprachoder Medienbetrachtun in seinen
+
+Massenmedien (Brechts Ra-
+
+rundle enden Zusammenhän en
+
+diotheorie)
+
+verstehen und hinsichtlich seiner
+
+
+
+Medienwandel
+
+Anwendun smö lichkeiten und,
+
+
+
+sprachlicher Relativismus
+
+wenn sinnvoll, in seinen esellschaft-
+
+
+
+Semantik
+
+lichen Auswirkun en reflektieren.
+
+
+
+noch nicht bearbeitetes
+
+
+
+ein vertieftes Verständnis von Kom-
+
+Thema aus der Liste der 3.
+
+munikation auf der Grundla e theo-
+
+Klasse
+
+retischer Überle un en entwickeln.
+
+
+Bezü e zwischen sprach- und medientheoretischen Problemen und
+
+71
+
+Lehrplan GF Deutsch
+
+literarischen Verfahren oder Texten
+aufzei en.
+
+72
+
+Lehrplan GF Deutsch
+
+Lehrplan für das Grundla enfach En lisch
+
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+3
+
+3
+
+3
+
+3
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Ge enstand des En lischunterrichts sind die en lische Sprache sowie die Literatur und Kultur
+der en lischsprachi en Welt. Der En lischunterricht fördert das sprachlich-kulturelle Verständnis und ermö licht eine situations erechte Interaktion auf En lisch. Der Unterricht entwickelt
+ein Bewusstsein für unterschiedliche Sprach- und Denkstrukturen und unterstützt ezielt den
+Erwerb der Grundferti keiten Hören, Sprechen, Lesen und Schreiben. En lisch ist eine Lin ua
+franca und das Erlernen dieser Fremdsprache hilft, Strate ien zu entwickeln, mit denen man
+sich in einer zunehmend mehrsprachi en, lobalisierten Welt orientieren kann.
+Die en lische Sprache spielt eine dominierende Rolle in der Werbun , im Sport, in den Unterhaltun smedien und in der Ju endkultur und bietet daher für Ju endliche ein rosses Identifikationspotential. Zudem hat En lisch eine zentrale Stellun in den Wissenschaften, in der modernen Berufswelt und in den neuen Informationstechnolo ien. So schafft der En lischunterricht wichti e sprachliche Grundla en dafür, dass die Schülerinnen und Schüler später den Anforderun en in Studium und Beruf erecht werden können.
+Durch die Auseinandersetzun mit einer Vielfalt von Texten und Medienbeiträ en aus dem anelsächsischen Sprachraum schulen die Schülerinnen und Schüler ihre ästhetische Wahrnehmun sowie den sprachlichen Ausdruck. Ausserdem be e nen sie Mö lichkeiten menschlichen
+Erlebens und Verhaltens, welche ihnen helfen, die ei ene Welt und die ei enen Wertvorstellunen zu reflektieren und sie als historisch und kulturell bedin t zu erfahren.
+
+2. Überfachliche Kompetenzen
+Das Grundla enfach En lisch fördert besonders:
+Reflexive Fähi keit
+
+
+
+
+
+Kontinuierlich die Sprach- und Fremdsprachkompetenzen reflektieren und verbessern
+Das Sprachbewusstsein entwickeln und es laufend schärfen
+Sprache als Zu an zur ei enen und zu anderen Identitäten, Überzeu un en und Interessen nut- zen
+
+Sozialkompetenz
+
+
+
+
+
+Mitverantwortun für den Verlauf einer sprachlichen Interaktion übernehmen
+Respektvoll miteinander um ehen
+Zur Zusammenarbeit im Team und zur Übernahme von Verantwortun bereit sein
+
+73
+
+Lehrplan GF Englisch
+
+
+
+Bereitschaft, die Fremdsprache selbstverständlich und situations ereicht einzusetzen
+
+Sprachkompetenz
+
+
+
+Sich in einem mehrsprachi en Umfeld zurechtfinden und Strate ien zur mündlichen
+und schriftli- chen Verständi un einsetzen
+
+
+
+Strukturelle, lexikalische und phonolo ische Unterschiede und Gemeinsamkeiten zwischen En - lisch, Deutsch und anderen Schulsprachen erkennen und für das ei ene
+Lernen nutzbar machen
+
+
+
+Kreativ mit Sprache um ehen
+
+Methodenkompetenz
+
+
+
+
+
+Verschiedene Lern- und Arbeitstechniken effizient anwenden
+Das ei ene Lernen planen, steuern und evaluieren
+Ein- und zweisprachi e Wörterbücher ezielt einsetzen
+
+IKT-Kompetenz
+
+
+
+
+Computer estützt ezielt recherchieren und Quellen kritisch nutzen
+Mit verschiedenen Medien kompetent und kritisch um ehen
+
+Interesse
+
+
+
+Interesse entwickeln für literarische, kulturelle und eschichtliche Aspekte der en lischsprachi en Welt einschliesslich der Länder des Commonwealth
+
+
+
+Mit intellektueller Neu ier Anteil nehmen am internationalen Zeit eschehen
+
+Querverbindun zu anderen Fächern
+In vielen Bereichen kommt dem En lischen heute die Rolle einer «lin ua franca» zu. Das Fach
+kann deshalb in vielfälti er Weise als Verbindun s lied zwischen den verschiedensten
+Wissens ebieten an esehen werden. Auch in den elektronischen Medien ist es häuﬁ
+Erstsprache, da Mitteilun en und Publikationen oft nur in En lisch verfasst werden. En lisch
+ei net sich daher besonders für fächerüber reifendes Arbeiten. Mö liche Vernetzun en:
+Alte Sprachen: Literarische Texte basierend auf klassischen Vorla en
+Moderne Sprachen, Geschichte und Geo raﬁe: Immi rationsproblematik, Commonwealth,
+Kulturwandel
+Musische Fächer: z.B. Jazz, zeit enössische Kunst, Werbun
+Naturwissenschaften und Mathematik: Fachliteratur, Umweltproblematik, Science-Fiction
+Philosophie und Reli ion: Ethik, Weltbilder, Utopien
+
+74
+
+Lehrplan GF Englisch
+
+C. Klassenlehrpläne
+1. Klasse
+Niveau: A2-B1*
+
+* emäss dem emeinsamen europäischen Referenzrahmen für Sprachen
+1. Lern ebiet: Sprachtrainin und Sprachreflexion
+Grobinhalt: Grammatik
+
+
+Grammatik der Stufe
+
+intermediate (z.B. tenses, state
+verbs, irre ular verbs, passives,
+adjectives and adverbs)
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+rammatikalische Strukturen erkennen und
+anwenden.
+
+
+rammatikalische Systeme in ihren Zusammenhän en verstehen (z.B. Zeitensystem).
+
+Grobinhalt: Wortschatz
+
+
+Wortschatz des Lehrmittels mit Die Schülerinnen und Schüler können
+punktuellen Er änzun en
+
+
+
+Fachliche Kompetenzen
+
+
+
+Phonetik
+
+den bereits erworbenen Wortschatz
+anwenden.
+
+
+
+den Wortschatz erweitern und den neu erlernten Wortschatz anwenden.
+
+
+
+ihre Sprachkompetenz im Bereich des Wortschatzes stei ern.
+
+
+
+Wörterbücher benutzen ( edruckt und
+online).
+
+
+
+die phonetische Schrift als Instrument für die
+enaue Aussprache nutzen.
+
+Grobinhalte: Sprachreflexion
+
+
+Sprachver leich
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ punktuelle Ei enheiten und Gemeinsamkeiten
+der en lischen Sprache im Ver leich mit
+anderen Sprachen erkennen und erklären.
+
+2. Lern ebiet: Kommunikation
+Grobinhalt: Hören
+
+
+Fachliche Kompetenzen
+
+Unterrichts espräche und
+
+Die Schülerinnen und Schüler können
+ den Unterrichts esprächen und
+Redebeiträ e von Schülerinnen
+und Schülern auf En lisch
+
+Redebeiträ en weit ehend fol en.
+
+75
+
+Lehrplan GF Englisch
+
+
+
+Einfache bis mittelschwere
+
+
+
+die Hauptpunkte von Hörbeispielen
+
+(authentische) Hörbeispiele
+
+verstehen, insbesondere wenn diese durch
+
+(z.B. Allta ssituationen, Son s,
+
+Bilder, Graﬁken, Schlüsselbe ri e etc. er änzt
+
+einfache Dialo e und
+
+werden.
+
+Informationstexte)
+
+Grobinhalt: Sprechen
+
+
+Fachliche Kompetenzen
+
+Redebeiträ e (z.B. Unterrichts- Die Schülerinnen und Schüler können
+espräche, Rollenspiele,
+
+
+
+Diskus- sionen, Präsentationen,
+Gesprä- che über literarische
+
+die behandelten Wörter, Ausdrücke und
+Strukturen korrekt anwenden.
+
+
+
+Werke)
+
+sich, ohne dass die Aussprache das
+Verständnis hemmt, ausdrücken.
+
+
+
+sich selbständi an einfachen,
+verschiedenarti en Gesprächen (z.B. in
+Allta ssituationen) beteili en.
+
+
+
+einen län eren Redebeitra über ein
+vertrautes Thema machen und auf Fra en
+ein ehen (z.B. über Hobby, Familie,
+persönliche Erlebnisse).
+
+Grobinhalt: Lesen
+
+
+Einfache literarische und nicht
+literarische Ori inaltexte
+
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ Texte verstehen, in ei enen Worten zusam-
+
+Lesestrate ien (z.B. Inhalte vorhersa en, Globalverstehen,
+
+menfassen und ihre Meinun dazu äussern.
+
+
+Mindmap)
+
+
+Vorlesen
+
+Grobinhalt: Schreiben
+
+
+Kohärente, einfache, auch
+kreative Texte verfassen (z.B.
+
+verschiedene Lesestrate ien unterscheiden
+und ezielt anwenden.
+
+
+
+korrekt und sinn emäss vorlesen.
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ die ihnen bekannten Wörter, Ausdrücke und
+
+persönliche Briefe, kurze
+
+Strukturen korrekt anwenden.
+
+Mitteilun en, kurze
+
+
+
+einfache kürzere Texte schreiben.
+
+Zusammenfassun en,
+
+
+
+Notizen erstellen.
+
+Kommentare)
+
+
+Notizen
+
+3. Lern ebiet: Literatur und Kultur
+Grobinhalt: Literaturanalyse und
+
+Fachliche Kompetenzen
+
+Interpretation
+
+76
+
+Lehrplan GF Englisch
+
+
+
+Textanalyse und Interpretation
+anhand von Lehrmitteltexten
+und stufen erechten
+Ori inaltexten (z.B.
+
+Die Schülerinnen und Schüler können
+ einfache Ori inaltexte lesen und verstehen.
+
+
+zusammenfassen, interpretieren und
+
+Ju endliteratur, kürzere
+Romane, Kurz eschichten,
+Artikel)
+
+
+Grundbe ri e der
+Literaturanaly- se (z.B. Erzähler,
+
+kommentieren.
+
+
+
+
+zwischen der ﬁktionalen und der ei enen Welt
+Bezü e scha en.
+
+
+
+einfache Grundbe ri e der Literaturanalyse
+verstehen und anwenden anhand der
+
+Handlun , Schauplatz)
+
+Grobinhalt: Kultur
+
+relevante Aspekte des Werkes
+
+jeweili en Lektüre.
+
+Fachliche Kompetenzen
+
+Kulturelle Aspekte (z.B. soziale, Die Schülerinnen und Schüler können
+ einfache Beiträ e (Text, Tondokument, Film)
+politische, esellschaftliche,
+wirtschaftliche oder
+
+über esellschaftliche Aspekte der
+
+historische)
+
+en lischsprachi en Welt verstehen, in
+ei enen Worten zusammenfassen und ihre
+Meinun dazu äussern.
+
+
+über Ähnlichkeiten und Unterschiede
+zwischen verschiedenen Ländern und
+Re ionen sprechen.
+
+77
+
+Lehrplan GF Englisch
+
+2. Klasse
+Niveau: B1
+1. Lern ebiet: Sprachtrainin und Sprachreflexion
+Grobinhalte: Grammatik
+
+
+
+Grammatik der Stufe
+
+intermediate: Vertiefun und
+Erweiterun (z.B. conditionals
+/ mixed conditionals, relative
+clauses, reported speech,
+modals, phrasal verbs, verb
+patterns ( erund / inﬁnitive))
+Grobinhalte: Wortschatz
+
+
+
+Wortschatz des Lehrmittels
+mit punktuellen Er änzun en
+
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+rammatikalische Strukturen reflektieren und
+anwenden, sowie Zusammenhän e im
+rammatikalischen System erkennen.
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+ihre Sprachkompetenz im Bereich des
+
+Lexikalische und
+morpholo ische Strukturen
+(z.B. verb patterns, word
+
+Wortschatzes erweitern.
+
+
+
+
+Wörterbücher benutzen.
+lexikalische und morpholo ische Strukturen
+
+formation)
+
+
+Idiomatische Strukturen (z.B.
+
+erkennen und ihre Erkenntnisse anwenden.
+
+
+
+idiomatische Strukturen erkennen und
+
+collocations, phrasal verbs)
+Grobinhalte: Sprachreflexion
+
+
+
+Gesellschaftliche,
+sprachver leichende und
+
+anwenden.
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+die Wirkun der en lischen Sprache in
+
+literarische Aspekte der
+
+literarischen wie auch in nicht literarischen
+
+Sprachreflexion
+
+Texten und mündlichen Beiträ en (z.B.
+politische Reden und Werbesprache)
+ansatzweise reflektieren und sich dazu in ein
+kritisches Verhältnis setzen.
+
+
+
+punktuelle Ei enheiten und Gemeinsamkeiten
+der en lischen Sprache im Ver leich mit
+anderen Sprachen erkennen und erklären.
+
+2. Lern ebiet: Kommunikation
+Grobinhalt: Hören
+
+Fachliche Kompetenzen
+
+78
+
+Lehrplan GF Englisch
+
+
+
+Unterrichts espräche auf
+En lisch
+
+
+
+Mittelschwere (authentische)
+
+Die Schülerinnen und Schüler können
+ dem Unterrichts espräch fol en.
+
+
+Hörbeispiele des im Klassenunterricht
+
+Hörbeispiele emäss
+Lehrmittel und andere (z.B.
+
+
+
+die Hauptpunkte der vom Lehrmittel
+
+Nachrichten- sendun en für
+
+unabhän i en Hörbeispiele verstehen, wenn
+
+Sprachlernende, Son s,
+
+Standardsprache klar und eher lan sam
+
+Ausschnitte aus TV- Shows)
+
+esprochen wird.
+
+Grobinhalt: Sprechen
+
+
+verwendeten Lehrmittels verstehen.
+
+Redebeiträ e (z.B.
+Unterrichts espräche,
+Rollenspiele, Diskussionen
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ relativ fliessend frei sprechen.
+
+
+die behandelten Wörter, Ausdrücke und
+
+über Literatur und andere
+Themen, Präsentationen,
+
+Strukturen korrekt anwenden.
+
+
+sich in Allta ssituationen ohne rössere
+
+län ere Redebeiträ e)
+
+Probleme verständi en.
+
+
+sich an einfachen (Unterrichts-) Gesprächen
+beteili en.
+
+
+Grobinhalt: Lesen
+
+
+Mittelschwere Texte im
+Rahmen des Lehrmittels,
+
+län ere Redebeiträ e halten.
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ Texte (meistens im Rahmen des Lehrmittels)
+
+mittelschwere authentische
+
+verstehen, in ei enen Worten zusammenfassen
+
+Sach- und literarische Texte
+
+
+Lesestrate ien (z.B.
+
+authentische Sachtexte und literarische Werke
+
+Überschriften,
+
+mithilfe verschiedener Lesestrate ien er-
+
+Schlüsselwörter)
+
+schliessen.
+
+Grobinhalt: Schreiben
+
+
+
+und ihre Meinun dazu äussern.
+
+
+Fachliche Kompetenzen
+
+Die Schülerinnen und Schüler können
+Kohärente, mittelschwere,
+auch kreative Texte (z.B. Kurz die behandelten Wörter, Ausdrücke und
+aufsätze, persönliche StelStrukturen korrekt anwenden.
+lun nahmen, Berichte über
+ unterschiedliche Textsorten schreiben.
+Umfra en)
+
+3. Lern ebiet: Literatur und Kultur
+Grobinhalt: Literaturanalyse und
+Interpretation
+
+Fachliche Kompetenzen
+
+79
+
+Lehrplan GF Englisch
+
+
+
+Textanalyse und
+Interpretation anhand von
+
+Die Schülerinnen und Schüler können
+
+
+
+mittelschwere Ori inaltexte lesen und
+
+stufen erechter Oriinalliteratur (z.B. kürzere Ro-
+
+verstehen.
+
+
+
+relevante Aspekte des Werkes verstehen,
+
+mane, Theaterstücke)
+
+
+
+Vertiefun der Be ri e der
+
+interpretieren und kommentieren.
+
+
+
+zwischen der ﬁktionalen und der ei enen Welt
+
+Lite- raturanalyse (z.B.
+Erzählper- spektive)
+
+Bezü e scha en.
+
+
+
+Be ri e der Literaturanalyse verstehen und
+anwenden.
+
+
+Grobinhalt: Kultur
+
+
+
+Kulturelle Aspekte (z.B.
+soziale, politische,
+
+einfache stilistische Mittel erkennen.
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Ei enheiten anderer Kulturen anhand en -
+
+esellschaftliche,
+
+lischsprachi er Beiträ e (Texte, Tondokumente,
+
+wirtschaftliche oder
+historische)
+
+Film) erkennen und benennen.
+
+
+
+ihre ei enen Wertvorstellun en reflektieren
+und so einen di erenzierten Um an mit
+‚Andersarti keit’ pfle en.
+
+80
+
+Lehrplan GF Englisch
+
+3. Klasse
+Niveau: B2
+1. Lern ebiet: Sprachtrainin und Sprachreflexion
+Grobinhalte: Grammatik
+
+
+
+Fachliche Kompetenzen
+
+Er änzun und Vertiefun der Die Schülerinnen und Schüler können
+Grammatik der ersten zwei
+
+
+
+rammatikalische Strukturen erkennen und
+anwenden.
+
+Jahre / Grammatikthemen der
+
+Stufe upper-intermediate /
+advanced (z.B. participle
+
+clauses, non- ﬁnite verb
+forms, articles, ad- verbs and
+their position)
+Grobinhalt: Wortschatz
+
+
+
+Wortschatz eines allenfalls
+vor- handenen Lehrmittels
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+ihren Wortschatz selbständi thematisch
+
+und im Zusammenhan mit
+Klassenlektüren und
+
+erweitern und anwenden.
+
+
+
+einsprachi e Wörterbücher benutzen (z.B.
+
+behandelten Themen
+Grobinhalt: Sprachreflexion
+
+
+
+
+
+OALD).
+Fachliche Kompetenzen
+
+Gesellschaftliche, sprachver- Die Schülerinnen und Schüler können
+leichende und literarische
+ die Wirkun der en lischen Sprache in
+Aspekte der Sprachreflexion
+literarischen wie auch in nicht literarischen
+Re ister (z.B. Verwendun des
+Texten und mündlichen Beiträ en (z.B.
+Passivs in formellen Briefen,
+politische Reden und Werbesprache)
+Gebrauch phrasal verbs)
+reflektieren und sich dazu in ein kritisches
+Verhältnis setzen.
+
+
+
+Ei enheiten und Gemeinsamkeiten der
+en lischen Sprache im Ver leich mit anderen
+Sprachen erkennen und erklären.
+
+
+
+verschiedene sprachliche Re ister
+unterscheiden.
+
+2. Lern ebiet: Kommunikation
+Grobinhalt: Hören
+
+
+
+Unterrichts espräche auf
+En lisch
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+dem Unterrichts espräch fol en.
+
+81
+
+Lehrplan GF Englisch
+
+
+
+Län ere authentische, auch
+
+
+
+Redebeiträ e verstehen und komplexer Ar-
+
+schwieri ere, Hörbeispiele
+
+umentation zu weni er vertrautem Thema
+
+aus Lehrmittel und anderen
+Quellen (z.B. Nachrichten-
+
+fol en.
+
+
+
+die Hauptpunkte von authentischen, an-
+
+sendun en, Ausschnitte aus
+
+spruchsvollen Hörbeispielen zu weni er
+
+TV-Beiträ en, Bild- und/oder
+
+vertrauten Themen weit ehend verstehen.
+
+Tonmaterial)
+Grobinhalt: Sprechen
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+relativ fliessend sprechen.
+in ausreichend breites Spektrum an
+Sprachmitteln einsetzen.
+
+Län ere Redebeiträ e (z.B. Unterrichts espräche, Rollenspiele,
+Diskussionen über ein literarisches
+Werk oder esellschaftliches Thema,
+Präsentationen, län ere Redebeiträ e)
+
+
+
+die behandelten Wörter, Ausdrücke und
+Strukturenkorrekt anwenden.
+
+
+
+sich ohne rössere Probleme an Gesprächen
+über im Unterricht elesene Texte beteili en.
+
+
+
+Redebeiträ e klar strukturiert und überzeu end
+präsentieren.
+
+
+
+die ei ene Ar umentation auf die
+Zuhörerschaft abstimmen, auf Rückfra en
+adäquat rea ieren und die ei ene Meinun auf
+einfache, aber schlüssi e Art be ründen.
+
+Grobinhalt: Lesen
+
+
+
+
+
+
+
+Fachliche Kompetenzen
+
+Aktuelle Medienbeiträ e (z.B. Die Schülerinnen und Schüler können
+Zeitun sartikel, Reporta en,
+ aktuelle Medienbeiträ e verstehen, auf rund
+Interviews)
+e ebener Kriterien (wie Hauptar umente)
+Mittelschwere bis anspruchsanalysieren und kritisch reflektieren.
+volle Sach- und literarische
+ Informationen aus verschiedenen Sachtexten
+T exte
+und literarischen Texten weit ehend
+Lesestrate ien (z.B. enaues
+selbständi zu neuen Zusammenhän en
+Lesen)
+verbinden.
+
+
+
+authentische Sachtexte und literarische Werke
+mithilfe verschiedener Lesestrate ien
+erschliessen.
+
+Grobinhalt: Schreiben
+
+
+
+Fachliche Kompetenzen
+
+Kohärente, eher formelle mit- Die Schülerinnen und Schüler können
+telschwere bis anspruchsvolle
+
+
+
+die behandelten Wörter, Ausdrücke und
+
+Texte (z.B. Berichte, Rezen-
+
+Strukturen korrekt anwenden.
+
+
+
+verschiedene Textsorten produzieren.
+
+82
+
+Lehrplan GF Englisch
+
+sionen, formelle Briefe, Le-
+
+
+
+klar auf ebaute, län ere Texte adressaten- und
+
+serbriefe, Aufsätze)
+
+situations erecht schreiben.
+
+3. Lern ebiet: Literatur und Kultur
+Grobinhalt: Literaturanalyse und
+Interpretation
+
+
+
+Weit ehend ei enständi e
+Lite- raturanalyse und
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+literarische Ori inaltexte verschiedener Länder,
+
+Interpretation anhand von
+stufen erechter Ori-
+
+sich anhand von literarischen Werken kritisch
+
+inalliteratur (aus
+
+mit der en lischsprachi en Welt
+
+verschiedenen Epochen
+
+auseinandersetzen und einen Bezu zu ihrer
+
+und/oder Genres) oder
+
+ei enen Welt herstellen.
+
+thematischer Literatur
+
+
+
+Genres und Epochen lesen und verstehen.
+
+
+
+
+
+in verschiedenen Sozialformen für andere
+
+Weitere Be ri e der Literatur-
+
+nachvollziehbare Interpretation eines Textes
+
+analyse (z.B. stilistische Mittel)
+
+erarbeiten.
+
+
+
+literarische Texte verstehen und
+literaturanalytische Aspekte erkennen und
+erklären können.
+
+
+
+Be ri e der Literaturanalyse verstehen und
+anwenden.
+
+Grobinhalt: Literatur im Kontext
+
+
+Literatur im Kontext
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+in einem literarischen Text verschiedene
+interpretationsrelevante Aspekte erkennen,
+benennen und beschreiben.
+
+Grobinhalt: Kultur
+•
+
+Kulturelle Aspekte (z.B.
+soziale, politische,
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+esellschaftliche Aspekte verstehen,
+
+esellschaftliche,
+
+kommentieren und mit ei enen
+
+wirtschaftliche oder
+
+Wertvorstellun en in Verbindun setzen.
+
+historische)
+
+
+
+en lischsprachi e Beiträ e (Fernsehen, Radio,
+Printmedien oder Filme) sowie literarische
+Texte im soziokulturellen und historischen
+Kontext verstehen und kritisch reflektieren.
+
+83
+
+Lehrplan GF Englisch
+
+4. Klasse
+Niveau: B2/C1
+1. Lern ebiet: Sprachtrainin und Sprachreflexion
+Grobinhalte: Grammatik
+
+
+Grammatik im Kontext /
+Gram- matikthemen der Stufe
+
+advanced (z.B. inversion,
+complex passive structures)
+Grobinhalt: Wortschatz
+
+
+Wortschatz eines allenfalls
+vor- handenen Lehrmittels /
+im Zusammenhan mit
+
+Fachliche Kompetenzen
+
+Die Schülerinnen und Schüler können
+ ihre Kenntnisse der en lischen Grammatik
+vertiefen und anwenden.
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ individuell ihren Wortschatz erweitern
+
+
+einen breiten Wortschatz di erenziert und
+
+Klassenlektüren und
+
+situations erecht anwenden.
+
+behandelten Themen
+Grobinhalt: Sprachreflexion
+
+
+Fachliche Kompetenzen
+
+Gesellschaftliche, sprachver- Die Schülerinnen und Schüler können
+leichende und literarische
+ die Wirkun der en lischen Sprache in
+Aspekte der Sprachreflexion
+literarischen und nicht literarischen Texten
+sowie mündlichen Beiträ en reflektieren und
+kritisch betrachten.
+
+
+Ei enheiten und Gemeinsamkeiten der
+en lischen Sprache im Ver leich mit anderen
+Sprachen erkennen und erklären.
+
+84
+
+Lehrplan GF Englisch
+
+2. Lern ebiet: Kommunikation
+Grobinhalt: Hören
+
+
+
+Fachliche Kompetenzen
+
+Unterrichts espräche auf
+Die Schülerinnen und Schüler können
+En lisch
+ dem Unterrichts espräch fol en
+Anspruchsvolle, authentische
+ län eren authentischen Redebeiträ en fol en,
+Hörbeispiele
+auch wenn diese nicht klar strukturiert sind und
+wenn Zusammenhän e nicht explizit
+aus edrückt sind.
+
+
+Hörbeispiele mit re ional oder sozial bedin ten
+Abweichun en von der Standardsprache rob
+einordnen und in den Hauptpunkten verstehen.
+
+Grobinhalt: Sprechen
+
+
+Fachliche Kompetenzen
+
+Län ere Redebeiträ e (z.B.
+Die Schülerinnen und Schüler können
+Un- terrichts espräche, Rol sich ohne rössere Probleme fliessend und der
+lenspiele, Diskussionen über
+Situation entsprechend relativ stilsicher
+ein literari- sches Werk oder
+ausdrücken.
+ein aktuelles kontroverses
+ eine breite Palette an Redemitteln klar und
+Thema, Präsenta- tionen,
+ohne sich stark einzuschränken einsetzen.
+län ere Redebeiträ e)
+ ein Thema mit hohem Informations ehalt
+selbstständi planen, klar strukturiert
+präsentieren und Fra en dazu kompetent
+beantworten.
+
+
+ihre Gedanken und Meinun en präzise
+ausdrücken und in Diskussionen ei ene
+Beiträ e eschickt mit denen anderer
+verknüpfen.
+
+Grobinhalt: Lesen
+
+
+Fachliche Kompetenzen
+
+Anspruchsvolle, authentische Die Schülerinnen und Schüler können
+ authentische Sachtexte aus verschiedenen
+Sachtexte (z.B. Zeitun en,
+Fachma azine oder
+
+Quellen ohne rössere Schwieri keiten
+
+Internetseiten)
+
+
+
+Anspruchsvolle, authentische
+
+verstehen und zusammenfassen.
+
+
+anspruchsvolle Sach- und literarische Texte mit
+
+literarische Texte
+
+den nöti en Hilfsmitteln selbstständi
+
+Lesestrate ien (Feinheiten)
+
+erarbeiten, interpretieren und sich kritisch
+damit auseinandersetzen.
+
+
+authentische Sachtexte und literarische Werke
+mithilfe verschiedener Lesestrate ien
+erschliessen.
+
+85
+
+Lehrplan GF Englisch
+
+Grobinhalt: Schreiben
+
+
+Fachliche Kompetenzen
+
+Kohärente, anspruchsvolle,
+Die Schülerinnen und Schüler können
+auch kreative Texte (z.B.
+ authentische Sachtexte aus verschiedenen
+Aufsätze, Rezensionen,
+Quellen ohne rössere Schwieri keiten
+Erörterun en, ﬁktionale Texte)
+verstehen und zusammenfassen.
+
+
+umfan reiche syntaktische Strukturen und ein
+breites Vokabular anwenden (unter
+Verwendun der entsprechenden Hilfsmittel).
+
+
+
+sich weit ehend korrekt und adressaten erecht
+ausdrücken.
+
+
+
+überzeu end ar umentieren.
+
+
+
+Informationen verarbeiten, um sie in klar
+strukturierter, kohärenter Form darzustellen.
+
+
+
+unterschiedliche län ere Texte schreiben.
+
+
+
+Stilmittel und Re ister anwenden.
+
+3. Lern ebiet: Literatur und Kultur
+Grobinhalt: Literaturanalyse und
+Interpretation
+
+
+
+Ei enständi e
+Literaturanalyse und
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+literarische Ori inaltexte verschiedener Länder,
+Genres und Epochen lesen und verstehen.
+
+Interpretation anhand von
+komplexen Ori inaltexten
+
+
+
+
+
+Texte anhand literatur- und
+
+(unter- schiedlicher Genres)
+
+kultur eschichtlicher Merkmale verstehen,
+
+aus ver- schiedenen Epochen
+
+interpretieren und verschiedene
+
+oder The- men ebieten
+
+Interpretationen zulassen und einen Bezu
+
+Be ri e der Literaturanalyse
+
+zwischen der ﬁktionalen und der ei enen Welt
+scha en.
+
+
+
+selbständi eine für andere nachvollziehbare
+Interpretation eines Textes erarbeiten.
+
+
+
+literarische Ori inaltexte analysieren,
+interpretieren und in ihren Kontext stellen.
+
+
+
+die für die Literaturanalyse relevanten
+Fachbe ri e sicher auf den literarischen Text
+anwenden.
+
+Grobinhalt: Literatur im Kontext
+
+
+
+Literatur im Kontext
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Texte anhand literatur- und
+kultur eschichtlicher Merkmale verstehen und
+interpretieren.
+
+86
+
+Lehrplan GF Englisch
+
+Grobinhalt: Kultur
+
+
+
+Kulturelle Aspekte (z.B.
+soziale, politische,
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+esellschaftliche Grundstrukturen und
+
+esellschaftliche,
+
+Wertvorstellun en aus ewählter Länder des
+
+wirtschaftliche oder
+
+en lischsprachi en Kulturraums, auch im
+
+historische)
+
+Ver leich, verstehen
+
+
+
+authentische en lischsprachi e Beiträ e
+(Fernsehen, Radio, Printmedien oder Filme)
+sowie literarische Texte im soziokulturellen und
+historischen Kontext verstehen und kritisch
+reflektieren.
+
+87
+
+Lehrplan GF Englisch
+
+Lehrplan für das Grundla enfach Französisch
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+3
+
+3
+
+3
+
+3
+
+B. Didaktische Konzeption
+1. Überfachliche Kompetenzen
+Das Grundla enfach Französisch fördert besonders:
+Reflexive Fähi keit
+ Sprache als Mittel zur Reflexion der ei enen und anderer Identitäten und Normen erkennen
+ die ei ene Fremdsprachenkompetenz reflektieren und einschätzen
+ das ei ene Lernen planen
+Sozialkompetenz
+
+e enüber anderen Sprachen und Kulturen offen sein
+ zur Zusammenarbeit im Team und zur Übernahme von Verantwortun bereit sein
+ Mitverantwortun für den Verlauf einer Diskussion übernehmen
+Sprachkompetenz
+ sich in einer Fremdsprache ausdrücken und verständi en
+ die Sprach- und Fremdsprachkompetenz kontinuierlich erweitern
+ ein Sprachbewusstsein entwickeln
+ ein ver leichendes Sprachdenken aufbauen
+IKT-Kompetenz
+ kompetent online recherchieren (z.B. Suchmaschinen, Bibliothekskatalo e)
+ Computer als Schreib-, Korrektur- und Präsentationsmedium versiert einsetzen
+ kritisch und bewusst die neuen Medien und Informationstechnolo ien nutzen
+Praktische Fähi keit
+ Wörterbücher und Lexika nutzen
+ korrekt mit Quellen und Medienerzeu nissen um ehen
+Interesse
+ ein Interesse für den Austausch mittels einer Fremdsprache entwickeln
+ Literatur und Kultur als Bereicherun erfahren
+
+2.
+
+Leistun sbewertun
+ Die mündliche Leistun an emessen einbeziehen
+
+88
+
+Lehrplan GF Französisch
+
+3.
+
+Querverbindun zu den anderen Fächern
+ Vernetztes Denken und Interdisziplinarität fördern
+
+4.
+
+Vorbereitun der Lernenden auf die Maturitätsarbeit
+ Impulse zu Themenfeldern eben
+
+89
+
+Lehrplan GF Französisch
+
+C. Klassenlehrpläne
+1. Klasse
+1.
+
+Lern ebiet: Sprache und Sprachreflexion
+
+Grobinhalte
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Grammatik
+Morpholo ische und syntaktische
+Grundstrukturen, z.B. Verben, Zeiten
+und Modi, Satzbau, Wortarten (je
+nach Wahl des Lehrmittels)
+
+
+
+
+
+
+
+
+Wortschatz
+Themen- und textbezo ener Grundwortschatz
+
+
+
+
+
+bereits erworbene morpholo ische
+und syntaktische Grundstrukturen
+anwenden.
+neu erlernte Grundstrukturen bilden
+und anwenden.
+diverse Übun sformen erproben
+und anwenden.
+
+den bereits erworbenen Wortschatz
+anwenden.
+den Wortschatz festi en und den
+neu erlernten Wortschatz anwenden.
+selbständi ihren Wortschatz aufbauen.
+
+Wortfamilien
+
+
+
+Sprachreflexion
+Selbstkorrektur
+
+
+
+mithilfe des bestehenden Wortschatzes Wörter der leichen Wortfamilie zuordnen.
+
+
+
+rundle ende Fehler in ihren
+Sprachstrukturen erkennen und verbessern.
+
+
+
+wichti e strukturelle Unterschiede
+zwischen der deutschen und der
+französischen Grammatik erkennen.
+
+Sprachver leich
+
+2.
+
+Kommunikation
+
+Grobinhalte
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Hören
+Deutlich und relativ lan sam esprochene einfache Redebeiträ e und
+Sprechsituationen in
+
+90
+
+
+
+die Hauptpunkte eines Redebeitra s
+verstehen.
+
+Lehrplan GF Französisch
+
+Standardsprache, z.B. Allta s espräch, Diskussionen, didaktisierte
+Hörverständnisübun en, didaktisierte Fernseh- und Radiosendunen, Film, Podcasts
+einfache, klar auf ebaute Präsentationen
+
+
+
+das Unterrichts espräch und die Anweisun en der Lehrperson in Französisch verstehen
+
+
+
+sich spontan und verständlich
+ausdrücken.
+
+Rollenspiele
+
+
+
+in Rollenspielen sprechen.
+
+Diskussionen
+
+
+
+an Diskussionen teilnehmen und ihre
+Meinun ausdrücken.
+
+Präsentationen, Kurzreferate
+
+
+
+eine erste strukturierte Präsentation
+halten.
+
+
+
+am Unterrichts espräch teilnehmen.
+
+
+
+Texte verstehen, zusammenfassen
+und erklären.
+die explizite Struktur eines Textes
+erkennen.
+weit ehend korrekt vorlesen.
+
+Unterrichts espräch in der Fremdsprache
+
+
+
+Sprechen
+Redebeiträ e mit einem weit ehend
+bekannten Wortschatz und weit ehend bekannten Strukturen
+
+Unterrichts espräch
+
+
+
+Lesen
+Einfache literarische und andere Oriinaltexte, z.B. didaktisierte Lektüre,
+einfache Medientexte
+
+
+
+
+Lesestrate ien
+
+
+Schreiben
+Einfache Texte zu bekannten Themen
+Verschiedene Textsorten, z.B. Kommentar, Interview, innerer Monolo ,
+Dialo e
+
+91
+
+
+
+Unverstandenes durch den Kontext
+erschliessen.
+
+
+
+kurze, kohärente Texte schreiben.
+
+
+
+schreibend kreativ mit Sprache und
+Texten um ehen.
+
+Lehrplan GF Französisch
+
+3.
+
+Lern ebiet: Literatur und Kultur
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Literaturanalyse und Interpretation
+Handlun sebene eines literarischen
+
+
+
+Textes
+
+die Fi uren, ihre Handlun en und
+ihre Beziehun en untereinander beschreiben und erklären.
+
+
+
+Themen- und Textanalyse
+
+die Entwicklun der Fi uren und der
+Handlun beschreiben.
+
+
+
+die Themen erkennen und beschreiben.
+
+
+
+Literatur eschichte
+
+
+Einfache literarische Texte aus dem
+
+vom literarischen Text aus ehend
+
+20. und 21. Jahrhundert:
+
+einen Bezu zur ei enen Lebens-
+
+einfaches textimmanentes Kontext-
+
+wirklichkeit herstellen.
+
+
+wissen
+
+den für das Textverständnis erforderlichen historischen Kontext mit
+ei enen Worten wieder eben.
+
+
+
+Civilisation und Kultur
+Einfache esellschaftsrelevante Themen aus der Francophonie: einfache
+
+
+
+aus ewählte Themen erarbeiten und
+mit ei enen Worten wieder eben.
+
+Chansons, Filme, Medientexte, Radio,
+Fernsehen und Internet, Werbespots,
+Musikclips
+
+92
+
+Lehrplan GF Französisch
+
+2. Klasse
+1.
+
+Lern ebiet: Sprache und Sprachreflexion
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Grammatik
+
+
+Morpholo ische und syntaktische
+
+bereits erworbene morpholo ische
+
+Grundstrukturen, z.B. Zeiten und
+
+und syntaktische Grundstrukturen
+
+Modi, Wortarten, Satzbau (je nach
+
+korrekt anwenden.
+
+
+Wahl des Lehrmittels)
+
+neu erlernte Strukturen bilden und
+korrekt anwenden.
+
+
+
+Übun sformen erproben und anwenden.
+
+
+
+Wortschatz
+Themen- und textbezo ener Grund-
+
+
+
+wortschatz
+
+den bereits erworbenen Wortschatz
+sicher anwenden.
+
+
+
+den Wortschatz erweitern und den
+neu erlernten Wortschatz anwenden.
+
+
+
+selbständi ihren Wortschatz erweitern.
+
+Wortfamilien
+
+
+mithilfe des bestehenden Wortschatzes Wörter der leichen Wortfamilie erschliessen.
+
+
+
+Sprachreflexion
+
+
+Selbstkorrektur
+
+Fehler in ihren Sprachstrukturen erkennen und verbessern.
+
+
+
+Verschiedene Sprachre ister, z.B.
+français familier
+
+2.
+
+verschiedene Sprachre ister unterscheiden.
+
+Lern ebiet: Kommunikation
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Hören
+Deutlich esprochene authentische
+Redebeiträ e und Sprechsituationen
+
+
+
+die Hauptpunkte eines Redebeitra s
+verstehen.
+
+in Standardsprache, z.B. Allta s espräch, Diskussionen, Hörverständnisübun en, Fernseh- und Radiosendun en, Film, Podcasts
+
+93
+
+Lehrplan GF Französisch
+
+einfache, klar auf ebaute Präsenta-
+
+
+
+kurze Präsentationen verstehen.
+
+
+
+das Unterrichts espräch und die An-
+
+tion
+
+
+
+Unterrichts espräch in der Fremd-
+
+weisun en der Lehrperson in Fran-
+
+sprache
+
+zösisch verstehen.
+
+Sprechen
+
+
+Redebeiträ e mit weit ehend bekanntem Wortschatz und weit e-
+
+sich spontan, zusammenhän end
+und weit ehend korrekt ausdrücken.
+
+hend bekannten und Strukturen
+Rollenspiele
+
+
+
+in Rollenspielen sprechen.
+
+Diskussionen
+
+
+
+an Diskussionen teilnehmen und ihre
+Meinun ausdrücken.
+
+
+
+Präsentationen
+
+Referate zu Themen mittleren
+Schwieri keits rades halten.
+
+Unterrichts espräch
+
+
+
+
+am Unterrichts espräch teilnehmen.
+
+
+
+Texte zusammenfassen und analy-
+
+Lesen
+Literarische und andere Ori inaltexte einfachen bis mittleren
+
+sieren.
+
+
+Schwieri keits rades, z.B. didakti-
+
+die Struktur eines Textes erkennen
+und beschreiben.
+
+sierte Lektüre, Medientexte
+
+
+län ere Lesepensen bewälti en.
+
+
+
+weit ehend korrekt und fliessend
+vorlesen.
+
+Lesestrate ien
+
+
+Unverstandenes durch den Kontext
+erschliessen.
+
+
+
+Schreiben
+
+
+Texte mit bekanntem Wortschatz
+und bekannten Strukturen
+
+Texte verständlich und kohärent
+schreiben.
+
+
+
+Texte strukturieren.
+
+Verschiedene Textsorten, z.B. Stel-
+
+
+
+schreibend kommunizieren.
+
+lun nahme, Kommentar, Journal,
+
+
+
+schreibend kreativ mit Sprache und
+
+Brief, innerer Monolo , Dialo , cahier
+
+Texten um ehen.
+
+de lecture
+
+94
+
+Lehrplan GF Französisch
+
+3.
+
+Lern ebiet: Literatur und Kultur
+
+Grobinhalte
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Literaturanalyse und Interpretation
+Handlun sebene eines literarischen
+Textes
+Erste Grundbe riffe der Literaturanalyse, z.B. Fi ur, Erzähler, narrative
+Struktur
+
+
+
+die Handlun sstruktur sinnvoll liedern und erklären.
+
+
+
+Fi uren und ihre Beziehun en untereinander analysieren und ihre Handlun smotive und deren Konsequenzen auf die Handlun erklären.
+die spezifische Erzählsituation eines
+Textes erkennen.
+
+
+
+
+
+die Themen erkennen und beschreiben einen literarischen Text selbständi oder in Gruppen lesen.
+
+
+
+eschichtliche Informationen zum
+Kontext des elesenen Textes mit
+ei enen Worten wieder eben.
+
+
+
+aus ewählte esellschaftliche und
+kulturelle Aspekte der französischsprachi en Welt in ei enen Worten
+beschreiben und dazu Stellun nehmen.
+
+Themen- und Textanalyse Klassifizierun von Materialien
+
+
+
+
+Literatur eschichte
+Literarische Ori inaltexte aus dem
+20. und 21. Jahrhundert von einfachem bis mittlerem Schwieri keitsrad
+Civilisation und Kultur
+Themen aus Gesellschaft und Kultur
+der Francophonie: Filme, Chansons,
+Medientexte, Radio, Fernsehen und
+Internet, Werbespots, Musikclips
+
+95
+
+Lehrplan GF Französisch
+
+3.Klasse
+1.
+
+Lern ebiet: Sprache und Sprachreflexion
+
+Grobinhalte
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Grammatik
+Morpholo ische und syntaktische
+Grund- und Aufbaustrukturen
+
+
+
+
+
+
+
+
+
+Wortschatz
+Themen- und textbezo ener Grundund Aufbauwortschatz
+
+
+
+
+
+
+Wortfamilien
+
+
+
+
+
+2.
+
+die bereits erworbenen morpholo ischen
+und syntaktischen Grundstrukturen
+sicher anwenden.
+neu erlernte komplexere Aufbaustrukturen bilden und anwenden.
+persönlich eei nete Übun sformen
+anwenden.
+
+den bereits erworbenen Wortschatz
+differenziert anwenden.
+den Wortschatz differenzieren und
+den neu erlernten Wortschatz anwenden.
+selbständi ihren Wortschatz festien.
+mithilfe des bestehenden Wortschatzes
+Wörter der leichen Wortfamilie bilden.
+
+Sprachreflexion
+Selbstkorrektur
+
+
+
+Fehler in ihren Sprachstrukturen erkennen und verbessern.
+
+Verschiedene Sprachre ister
+
+
+
+verschiedene Sprachre ister unterscheiden.
+
+Sprachver leich, z.B. sprach-verwandte Wörter und Strukturen (fauxamis)
+
+
+
+Bezü e zu anderen Sprachen herstellen.
+
+Kommunikation
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Hören
+
+
+Authentische, klar strukturierte
+
+96
+
+authentische Redebeiträ e in der
+
+Lehrplan GF Französisch
+
+län ere
+
+Standardsprache weit ehend ver-
+
+Redebeiträ e und Sprechsituationen
+
+stehen.
+
+in
+Standardsprache, z.B. Film, Nachrichten,
+Reporta en, Diskussionen, Fernseh
+
+und
+
+län ere und komplexere Präsentationen verstehen.
+
+Radiosendun en, Podcasts
+
+
+Län ere Präsentationen in Stan-
+
+das Unterrichts espräch über anspruchsvollere Themen verstehen.
+
+dardsprache
+
+
+Unterrichts espräch
+
+sich Verstehensstrate ien nutzbar machen.
+
+Verstehensstrate ien
+
+
+Sprechen
+Redebeiträ e zu all emeinen und li-
+
+
+
+und weit ehend korrekt ausdrücken.
+
+terarischen bzw. kulturellen Themen
+
+
+Diskussionen
+
+sich spontan, zusammenhän end
+
+sich kritisch äussern und ihre Meinun vertreten.
+
+
+
+Präsentationen
+
+an einer Diskussion teilnehmen und
+sie leiten.
+
+Unterrichts espräch
+
+
+
+Präsentationen halten.
+
+
+
+sich am Unterrichts espräch beteilien.
+
+
+
+Lesen
+Literarische und andere Ori inal-
+
+
+
+Texte zusammenfassen.
+
+texte mittleren bis anspruchsvolleren
+
+
+
+Texte und Textpassa en analysieren
+
+Schwieri keits rades, z.B. Erzählunen, kürzere Romane, Theaterstücke,
+
+und interpretieren.
+
+
+Sinn ebend vorlesen.
+
+
+
+Texte selbständi lesen und erarbei-
+
+Medientexte
+Lesestrate ien
+
+
+ten.
+
+Schreiben
+Län ere Texte zu all emeinen und li-
+
+
+
+terarischen bzw. kulturellen Themen
+
+Unterschiedliche Textsorten, z.B. ar-
+
+Texte verständlich und sprachlich
+weit ehend korrekt schreiben.
+
+
+
+Texte strukturieren.
+
+
+
+die Textsortenmerkmale auf den ei-
+
+umentative und fiktionale Texte
+
+enen Text anwenden.
+
+
+schreibend kreativ mit Sprache und
+Texten um ehen.
+
+97
+
+Lehrplan GF Französisch
+
+3.
+
+Lern ebiet: Literatur und Kultur
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Literaturanalyse und Interpretation
+
+
+Grundbe riffe der Literaturanalyse,
+
+Handlun sablauf, Fi urenkonstellati-
+
+z.B. Fi ur, Erzählsituation, wesentli-
+
+onen und Erzählsituation eines litera-
+
+che rhetorische Fi uren
+
+rischen Textes analysieren und deren Bedeutun erklären.
+
+
+die für die Literaturanalyse relevanten Grundbe riffe auf den literarischen Text anwenden.
+
+
+
+Themen- und Textanalyse
+
+einen literarischen Text selbständi
+lesen und interpretieren.
+
+
+
+Ver leich mit weiteren bekannten
+Texten herstellen.
+
+Verschiedene Gattun en, z.B. Komö-
+
+
+
+
+
+einen literarischen Text auf seine
+
+die, Fabeln, Erzählun , Roman, Poe-
+
+attun sspezifischen Merkmale hin
+
+sie
+
+analysieren.
+
+Literatur eschichte
+Literarische Ori inaltexte vom 17. bis
+
+
+
+den literatur eschichtlichen Kontext
+
+21.
+
+eines Textes mit ei enen Worten
+
+Jahrhundert mittleren Schwieri -
+
+wieder eben.
+
+keits- rades: literatur eschichtlicher
+Kontext
+
+
+Civilisation und Kultur
+
+
+komplexere Themen aus Gesell-
+
+aus ewählte esellschaftliche und
+
+schaft und Kultur der Francophonie:
+
+kulturelle Aspekte der französisch-
+
+Chansons, Filme, Medientexte, Ra-
+
+sprachi en Welt analysieren und
+
+dio, Fernsehen und Internet, Poetry
+
+dazu kritisch Stellun nehmen.
+
+Slam
+
+98
+
+Lehrplan GF Französisch
+
+4. Klasse
+1.
+
+Lern ebiet: Sprache und Sprachreflexion
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Grammatik
+Festi un und Vertiefun morpholo-
+
+
+
+die bereits erworbenen morphosyn-
+
+ischer und syntaktischer Grund-
+
+taktische Grundstrukturen sicher
+
+und Aufbaustrukturen
+
+und korrekt anwenden.
+
+
+neu erlernte komplexere morphosyntaktische Strukturen bilden und
+sicher und korrekt anwenden.
+
+
+
+persönlich eei nete Übun sformen
+anwenden
+
+
+
+Wortschatz
+
+
+Erweiterter themen- und textbezoener Grund- und Aufbauwortschatz
+
+den bereits erworbenen Wortschatz
+differenziert und nuanciert anwenden.
+
+
+
+den Wortschatz nuancieren und den
+neu erlernten Wortschatz anwenden.
+
+
+Wortfamilien
+
+selbständi ihren Wortschatz repetieren.
+
+
+
+mithilfe des bestehenden Wortschatzes Wörter der leichen Wortfamilie bilden.
+
+
+
+Sprachreflexion
+
+
+Selbstkorrektur
+
+Fehler in ihren Sprachstrukturen erkennen und verbessern.
+
+
+
+Verschiedene Sprachre ister und
+
+verschiedene Sprachre ister und
+Stilebenen unterscheiden.
+
+Stilebenen
+
+
+Sprachver leich, z.B. faux amis,
+sprachverwandte Wörter und Struk-
+
+Bezü e zu anderen Sprachen herstellen.
+
+turen
+2.
+
+Lern ebiet: Kommunikation
+
+Grobinhalte
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Hören
+Authentische, relativ schnell
+
+
+
+99
+
+authentische Redebeiträ e
+
+Lehrplan GF Französisch
+
+esprochene Redebeiträ e und
+Sprechsituationen in Standardsprache, z.B. Film, Fernseh- und Radiosendun en, Podcasts, Diskussionen
+
+
+
+weit ehend verstehen.
+
+Komplexere Präsentationen in Standardsprache
+
+
+
+län ere komplexere Präsentationen
+verstehen.
+
+Unterrichts espräch
+
+
+
+das Unterrichts espräch über anspruchsvollere Themen verstehen
+
+
+
+sich sach-, adressaten- und situations erecht ausdrücken
+
+
+
+sich kritisch zu Texten und aktuellen
+Themen äussern und überzeu end
+ar umentieren.
+an einer Diskussion teilnehmen und
+sie leiten.
+
+Sprechen
+Redebeiträ e zu verschiedenen allemeinen und literarischen bzw. kulturellen Themen
+Diskussionen
+
+
+
+
+
+Präsentationen
+
+
+
+Präsentationen halten.
+
+Unterrichts espräch
+
+
+
+sich am Unterrichts espräch beteilien.
+
+
+
+die Struktur und die Ar umentation
+in einem Text analysieren.
+Texte interpretieren bzw. kritisch reflektieren.
+Sinn ebend vorlesen.
+
+Lesen
+Literarische und andere Ori inaltexte mittleren bis anspruchsvollen
+Schwieri keits rades, z.B. Erzählunen, Romane, Theaterstücke, Sekundärliteratur, Medientexte, Sachtexte
+Lesestrate ien
+
+
+
+
+
+
+
+Texte selbständi lesen und erarbeiten.
+
+
+
+Texte verständlich und lo isch, der
+
+Schreiben
+Län ere Texte zu all emeinen und li-
+
+Textsorte an emessen und sprach-
+
+terarischen bzw. kulturellen Themen
+
+lich weit ehend korrekt schreiben.
+Unterschiedliche Textsorten, z.B. ar-
+
+
+
+schreibend kreativ mit Sprache und
+Texten um ehen.
+
+umentative und fiktionale Texte
+
+
+Schreibstrate ie
+
+100
+
+das Schreiben von Texten sinnvoll
+planen.
+
+Lehrplan GF Französisch
+
+3.
+
+Lern ebiet: Literatur und Kultur
+
+Grobinhalte
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Literaturanalyse und Interpretation
+Grundbe riffe der Literaturanalyse,
+z.B. Fi ur, Erzählsituation, wesentliche rhetorische Fi uren
+
+
+
+einen literarischen Text inhaltlich
+und formal analysieren und interpretieren.
+
+
+
+einen län eren literarischen Text
+selbständi lesen und interpretieren.
+Ver leich mit weiteren bekannten
+Texten herstellen.
+
+Themen- und Textanalyse
+
+
+Verschiedene Gattun en, z.B. Komödie, Fabeln, Erzählun , Roman, Autobio rafie
+
+
+
+
+
+Literatur eschichte
+Literarische Ori inaltexte vom 17. bis
+21.
+Jahrhundert mittleren bis anspruchsvollen Schwieri keits rades:
+literatur- bzw. kultur eschichtlicher
+Kontext
+Civilisation und Kultur
+Komplexere Themen aus Gesellschaft und Kultur der Francophonie:
+Chansons, Filme, Medientexte und
+Sachtexte, Radio, Fernsehen und Internet, Poetry Slam
+
+101
+
+
+
+einen literarischen Text auf seine
+attun s- und formspezifischen
+Merkmale hin analysieren.
+
+
+
+den literatur- bzw. kultur eschichtlichen Kontext eines Textes mit ei enen Worten wieder eben und den
+Bezu zum Text erläutern.
+
+
+
+aus ewählte esellschaftliche und
+kulturelle Aspekte der französischsprachi en Welt analysieren und
+dazu kritisch Stellun nehmen.
+
+Lehrplan GF Französisch
+
+Lehrplan für das Grundla enfach Geo rafie
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+2
+
+1
+
+2
+
+0
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Die Geo rafie befasst sich mit der Vielfalt natürlicher und esellschaftlicher Prozesse, die unsere Welt estalten. Dabei steht die räumliche Dimension im Vorder rund. Das Fach vermittelt
+sowohl Zu än e zur Analyse dieser Prozesse, Methodenkenntnisse wie auch Orientierun swissen. Es bietet darüber hinaus Raum zur Reflexion der ei enen Einbindun in die Welt und zur
+Entwicklun emotionaler Bezü e zu dieser Welt. Die Geo rafie fördert damit die Verantwortun
+e enüber der physischen Umwelt, aber auch Verständnis und Toleranz e enüber anderen
+Kulturen und Sensibilität in ethischen Belan en.
+Diese raumbezo ene Verhaltenskompetenz befähi t die Schülerinnen und Schüler, zu erkennen, dass Lebensansprüche, Normen und Haltun en der Menschen raumprä end sind und wir
+Menschen für den Erhalt der Umwelt und den nachhalti en Um an mit den natürlichen Ressourcen verantwortlich sind. Mithilfe des vernetzten Denkens werden die Schlüsselprobleme
+der modernen Welt erfahrbar emacht und naturwissenschaftliche Themen mit sozialwissenschaftlichen Fra en verbunden. Damit trä t die Geo rafie als Querschnittfach Wesentliches zur
+ymnasialen All emeinbildun bei und fördert damit die Studierfähi keit der Schülerinnen und
+Schüler.
+2.
+
+Überfachliche Kompetenzen
+
+Das Grundla enfach Geo rafie fördert besonders:
+Reflexive und analytische Fähi keiten:
+ Theoriebezo en Räume und Prozesse analysieren
+
+
+Naturräumliche und esellschaftliche Zusammenhän e analysieren und bewerten
+
+
+
+Komplexe Zusammenhän e mithilfe von Modellen verstehen
+
+
+
+Vernetzt und interdisziplinär denken, insbesondere Abhän i keiten zwischen naturwissenschaftlichen und sozialwissenschaftlichen Sachverhalten erkennen
+
+
+
+Die Schlüsselprobleme der modernen Welt erkennen und in ihrer Tra weite erfassen
+
+
+
+Raum- und umweltrelevantes Verhalten hinterfra en
+
+
+
+Die Relativität von Perspektiven und Positionen erkennen
+
+
+
+Wertende Ansichten systematisch be ründen, kritisieren sowie Lösun en abwä en
+
+
+
+Die ei ene Rolle und die Konsequenzen des ei enen Handelns reflektieren und Handlun salternativen entwickeln
+
+102
+
+Lehrplan GF Geografie
+
+Medien-/IKT-Kompetenz:
+ Karto rafische und andere raumbezo ene Daten lesen, interpretieren, bewerten (z.B.
+Luft- und Satellitenbilder) und selber erstellen (z.B. thematische Karten)
+
+
+Daten in vielfälti en Darstellun sformen (Text, Ton, Bild, Film, Dia ramme) erfassen,
+verarbeiten, interpretieren, präsentieren und bewerten
+
+
+
+Elektronische Informationsmittel (z.B. Web-Datenbanken) nutzen, insbesondere spezifische Pro ramme der Geoinformatik
+
+
+
+Zusammenhän e mittels Wirkun s efü en, Flussdia rammen, Mindmaps oder Modellen darstellen
+
+Sozialkompetenz:
+ Verständnis für andere Kulturen und Werthaltun en entwickeln • Zu verantwortun svollem Um an mit Mensch und Umwelt beitra en
+3.
+
+Querverbindun zu anderen Fächern
+
+Als Fach an der Schnittstelle zwischen den klassischen Naturwissenschaften Physik, Biolo ie
+und Chemie verbindet die Geo rafie wichti e Bezü e der physischen Welt mit jenen der
+Sozialwissenschaften, insbesondere der Ökonomie und der Geschichte. Durch diese
+inte rative, systemische Sichtweise schafft sie einen Mehrwert.
+
+103
+
+Lehrplan GF Geografie
+
+C. Klassenlehrpläne
+1. Klasse
+1. Lern ebiet: Methoden und Informationsmittel
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+1.1 Topo raﬁsches Grundwissen
+
+
+
+1.2 Karto raﬁe
+
+
+
+Karten lesen und interpretieren.
+
+1.3 Orientierun auf der Erde
+
+
+
+sich auf der Erde orientieren und ak-
+
+Mö lichkeiten der karto raﬁschen
+Darstellun beschreiben.
+
+tuelle Erei nisse mit eo raﬁschen
+Informationsmitteln einordnen.
+1.4 Erhebun , Analyse und Darstellun räum-
+
+
+
+Daten erheben, analysieren und die
+Er ebnisse in Form von Karten, Tex-
+
+licher Informationen
+
+ten und Graﬁken präsentieren.
+
+2. Lern ebiet: Die Erde als Himmelskörper
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+2.1 Entstehun von Weltall, Sonnensystem &
+
+
+
+die Entstehun von Sternen und Planeten nachvollziehen.
+
+Erde
+
+2.2 Rotation der Erde
+
+die Rotation der Erde im Sonnensystem beschreiben und die Konsequenzen für die Erde erklären.
+
+
+2.3 Revolution der Erde
+
+die Revolution der Erde im Sonnensystem beschreiben und die Konsequenzen für die Erde erklären.
+
+3. Lern ebiet: Meteorolo ie und Klimatolo ie I
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+3.1 Aufbau der Atmosphäre
+
+den Aufbau der Atmosphäre beschreiben und ihre Bedeutun für
+
+3.2 Klimaelemente und Klimafaktoren
+
+Wetter und Klima erklären.
+
+
+3.3 Wetterphänomene
+
+beschreiben, welche Klimaelemente
+und Faktoren das Klima bestimmen.
+
+
+
+104
+
+Wetterphänomene beschreiben und
+
+Lehrplan GF Geografie
+
+erklären.
+
+4. Lern ebiet: Geolo ie und Oberflächenprozesse I
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+4.1 Aufbau der Erde
+
+
+
+den Aufbau der Erde beschreiben
+
+4.2 Plattentektonik
+
+
+
+die plattentektonischen Prozesse er-
+
+4.3 Vulkanismus und Erdbeben
+
+klären
+
+
+Vulkanismus und Erdbeben beschreiben und erklären.
+
+4.
+
+Lern ebiet: Wirtschaft und Ressourcen I
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+5.1 Ressourcen und Reserven
+
+die wirtschaftliche und eopolitische
+Bedeutun von Ressourcen analy-
+
+5.2 Umweltprobleme und Umweltpolitik
+
+sieren und bewerten.
+
+
+aus ewählte Umweltprobleme verstehen und Mö lichkeiten der Umweltpolitik beurteilen.
+
+2. Klasse
+1. Lern ebiet: Gesellschaft und Raum
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+1. Gesellschaft und Raum
+
+wichti e demo raﬁsche Prozesse
+analysieren, ursächlich erklären, Fol-
+
+1.1 Demograﬁsche Faktoren und
+demo raﬁsche Transformation
+
+en abschätzen und Massnahmen
+beurteilen.
+
+
+1.2 Mi ration und Inte ration
+
+soziale Ursachen und Fol en von
+Mi ration erkennen sowie darauf bezo ene Massahmen beurteilen.
+
+1.3 Kulturen und Raum
+
+
+
+105
+
+Lebensweisen in ihren Grundzü en
+
+Lehrplan GF Geografie
+
+verstehen und Veränderun sprozesse erklären.
+
+2. Lern ebiet: Meteorolo ie und Klimatolo ie II
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+2.1 Wetterla en Europas
+
+Wetterphänomene interpretieren
+und mit Grosswetterla en in Verbin-
+
+2.2 Globale Zirkulation
+
+dun brin en.
+
+
+2.3 Klima- und Ve etationszonen
+
+die jahreszeitliche lobale Verteilun
+von Zyklonen und Antizyklonen erklären.
+
+
+
+2.4 Natürliche Klimaänderungen und
+anthropo ene Beeinflussun
+
+den Zusammenhan zwischen Klima
+und Ve etation bzw. Landnutzun
+verstehen.
+
+
+
+die natürliche und die durch den
+Menschen bedin te Klimaänderun
+verstehen und beurteilen.
+
+3. Lern ebiet: Geolo ie und Oberflächenprozesse II
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+3.1 Kreislauf der Gesteine, Lagerstätten und
+Rohsto e
+
+
+
+3.2 Mineralien und Gesteine
+
+
+
+Wetterphänomene interpretieren
+und mit Grosswetterla en in Verbindun brin en.
+den Kreislauf der Gesteine beschreiben und den Zusammenhan mit ih-
+
+3.3 Geologische Geschichte und tektonischer
+Aufbau eines Grossraumes
+
+rer Struktur und Zusammensetzun
+verstehen.
+
+
+aus ewählte Mineralien und Gesteine bestimmen.
+
+
+
+die eolo ische Geschichte und
+den tektonischen Aufbau eines
+Grossraumes nachvollziehen.
+
+3.4 Verwitterung, Erosion, Akkumulation:
+Landschaftsformen
+
+
+
+die Landschaftsformen der Erdoberfläche erkennen und die sie formenden Prozesse beschreiben.
+
+3.5 Bodenkunde
+
+
+
+Aufbau von Böden und Prozesse ihrer Bildun erklären und ihre Bedeutun für Natur und Landwirtschaft
+erkennen.
+
+106
+
+Lehrplan GF Geografie
+
+4. Lern ebiet: Methoden und Informationsmittel
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+4.1 Erhebung, Analyse und Darstellung räumlicher Informationen
+
+
+
+Daten erheben, analysieren und die
+Er ebnisse in Form von Karten, Texten und Graﬁken präsentieren.
+
+4.2 Arbeitsmethoden
+
+
+
+aus ewählte Arbeitsmethoden anwenden.
+
+3. Klasse
+1. Lern ebiet: Entwicklun der Welt esellschaft
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+1.1 Globale Verteilung von Wohlstand und
+Armut
+
+
+
+1.2 Landflucht und Verstädterun
+
+
+
+die lobale Urbanisierun erklären.
+
+
+
+Entwicklun stheorien erläutern und
+
+räumliche und soziale Un leichheiten auf re ionaler bis lobaler Ebene
+beschreiben.
+
+1.3 Entwicklun stheorien
+
+ver leichend beurteilen.
+
+
+1.4 Entwicklun szusammenarbeit
+
+unterschiedliche Ansätze der Entwicklun szusammenarbeit und Projektbeispiele ver leichen und be-
+
+1.5 Welthandelsbeziehungen und
+Weltwirtschaftspolitik
+
+werten.
+
+
+die Aktivitäten von Ländern in lobalen Märkten beschreiben und ihre
+Rolle in der Welthandelspolitik erklären.
+
+2. Lern ebiet: Siedlun und Mobilität
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+2.1 Landschaftswandel
+
+die Strukturveränderun en der
+Landschaft in der Schweiz seit der
+
+107
+
+Lehrplan GF Geografie
+
+Industrialisierun beschreiben und
+2.2 Urbanisierung, Entstehung von
+A lomerationen
+
+die Fol en beurteilen.
+
+
+die Siedlun sentwicklun der
+Schweiz seit der Industrialisierun
+
+2.3 Entwicklun der Verkehrsnetzwerke
+
+beschreiben und die Fol en beurteilen.
+
+
+2.4 Räumliche Nutzungskonflikte
+
+die Verkehrsentwicklun in Ver anenheit, Ge enwart und naher Zukunft beschreiben und die Fol en für
+
+2.5 Raumplanung in der Schweiz
+
+die Siedlun sstruktur erklären.
+
+
+räumliche Nutzun skonflikte erkennen und analysieren.
+
+
+
+die Grundzü e der schweizerischen
+Raumplanun verstehen sowie ihre
+Mö lichkeiten und Grenzen beurteilen.
+
+3. Lern ebiet: Zusammenwirken von Gesellschaft und Natur
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+3.1 Naturgefahren
+
+die Entstehun aus ewählter Naturefahren erklären.
+
+
+
+3.2 Um an mit Natur efahren
+
+den Um an mit Natur efahren
+nachvollziehen und Beispiele beur-
+
+3.3 Umweltprobleme und Umweltpolitik
+
+teilen.
+
+
+3.4 Nachhaltige Entwicklung
+
+zu Umweltproblemen Lösun sansätze entwickeln.
+
+
+
+Konzepte der nachhalti en Entwicklun und ihre räumlichen Bezü e
+verstehen.
+
+4. Lern ebiet: Wirtschaft und Ressourcen II
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+4.1 Fossile Energieträger
+
+
+
+4.2 Alternativenergien
+
+
+
+die Bedeutun und das Potential der
+
+
+
+Alternativener ien erkennen.
+
+
+
+Formen der Ener ienutzun bezü -
+
+die Bedeutun und Reichweite der
+fossilen Ener ieträ er erkennen.
+
+lich ihrer esellschaftlichen und
+
+108
+
+Lehrplan GF Geografie
+
+ökolo ischen Bedeutun beurteilen.
+
+5. Methoden und Informationsmittel
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+5.1 Erhebung, Analyse und Darstellung
+räumlicher Informationen
+
+
+
+5.2 Arbeitsmethoden
+
+
+
+Daten erheben, analysieren und die Erebnisse in Form von Karten, Texten
+und Graﬁken präsentieren.
+aus ewählte Arbeitsmethoden anwenden.
+
+109
+
+Lehrplan GF Geografie
+
+Lehrplan für das Er änzun sfach Geo raﬁe
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+C. Klassenlehrpläne
+4. Klasse
+1. Lern ebiet: Aus ewählte Themen mit Bezu zur physischen Geo raﬁe
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+1.1 Vertiefung ausgewählter Themen der
+physischen Geograﬁe
+Zum Beispiel:
+ Geomorphologie
+ Hydrologie
+ Klimatologie
+ Naturgefahren
+ Ressourcen
+
+
+
+physisch-geograﬁsche Sachverhalte unter Anwendung naturwissenschaftlicher
+Theorien erklären.
+
+
+
+Verbindungen zur Humangeograﬁe erkennen sowie gesellschaftliche Folgen
+physischer Prozesse einschätzen und
+beurteilen.
+
+
+
+in Zusammenhängen denken, Typen und
+Modelle bilden und damit argumentieren.
+
+
+
+Geograﬁsche Informationsmittel wie Karten, Luft- und Satellitenbilder verarbeiten, analysieren und interpretieren.
+
+
+
+Lösun sansätze für ökolo ische Prob-
+
+1.2 Schnittfelder zur Human eo raﬁe
+
+leme erarbeiten.
+
+2. Lern ebiet: Aus ewählte Themen mit Bezu zur Human eo raﬁe
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+2.1 Vertiefung ausgewählter Themen der
+Humangeograﬁe
+
+110
+
+Humangeograﬁsche Sachverhalte unter
+Anwendung sozialwissenschaftlicher
+Theorien erklären.
+
+Lehrplan EF Geograﬁe
+
+Zum Beispiel:
+ Tourismus
+ Siedlungsentwicklung
+ Entwicklungszusammenarbeit
+ Ethnologie
+ Demographie
+
+
+
+Verbindungen zur physischen Geograﬁe
+erkennen sowie physische Folgen gesellschaftlicher Prozesse einschätzen und
+beurteilen.
+
+
+
+in Zusammenhängen von Handlungen
+und Interaktionen denken, Typen und
+Modelle bilden und damit argumentieren.
+
+
+
+den Gehalt von Aussagen und Argumenten kritisch beurteilen.
+
+
+
+Geograﬁsche Informationsmittel wie
+Karten, Luft- und Satellitenbilder verarbeiten, analysieren und interpretieren.
+
+2.2. Schnittfelder zur physischen Geo raﬁe
+
+111
+
+Lehrplan EF Geograﬁe
+
+Lehrplan für das Grundla enfach Geschichte
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+2
+
+2
+
+2
+
+2
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Die Schülerinnen und Schüler erkennen durch den Geschichtsunterricht, dass Friede, Demokratie, Rechtsstaatlichkeit, Menschenrechte und Wohlstand nicht selbstverständlich sind und von
+jeder Generation neu auf ebaut, efesti t und erhalten werden müssen. Der Geschichtsunterricht lässt Ge enwartsphänomene als Fol e von historischen Erei nissen, Prozessen und Strukturen verstehen. Die Schülerinnen und Schüler können sich in einer komplexen Welt orientieren,
+indem sie auf ihre historischen Kenntnisse in Politik, Gesellschaft, Wirtschaft und Kultur zurückreifen. Sie sind fähi , differenziert persönliche und kollektive Haltun en e enüber Fra en im
+politischen und esellschaftlichen Leben nachzuvollziehen und zu beurteilen. Sie erlernen einen reflektierten Um an mit Informationen aus der und über die Ver an enheit, weil sie erkennen, dass alle Informationen ihre ei ene Entstehun s eschichte haben und von dieser beeinflusst sind.
+Der Geschichtsunterricht ermö licht Schülerinnen und Schülern, ihre Aufmerksamkeit auf die
+Ver an enheit zu richten, diese wahrzunehmen und zu rekonstruieren mit dem Ziel, ihr Geschichtsbewusst-sein weiterzuentwickeln und eine Basis zu haben, um in der Zukunft anspruchsvolle Auf aben in der Gesellschaft übernehmen zu können.
+
+2. Überfachliche Kompetenzen
+Das Grundla enfach Geschichte fördert besonders:
+Reflexive Fähi keit
+ Die politischen, wirtschaftlichen, sozialen und kulturellen Ge ebenheiten unserer Geenwart als Fol e einer eschichtlichen Entwicklun verstehen
+
+
+Die wissenschaftliche Befra un und Deutun der Ver an enheit an Beispielen nachvollziehen und kritisch beurteilen
+
+
+
+Die Wandelbarkeit historischer Be riffe erkennen und deuten
+
+Sozialkompetenz
+ Verantwortun übernehmen für das ei ene Handeln
+ Differenzierun svermö en und Respekt beweisen e enüber anderen Kulturen
+
+
+Ein ethisches Urteilsvermö en e enüber allen Formen von Machtausübun entwickeln
+
+112
+
+Lehrplan GF Geschichte
+
+Sprachkompetenz
+ Komplexe Sachverhalte mit einer fachspezifischen Terminolo ie beschreiben und darstellen
+
+
+Ein kritisches Bewusstsein dafür entwickeln, dass Sprache und Be riffe manipulativ verwendet werden können
+
+IKT-Kompetenz
+ Ei enständi e Recherchen durchführen und Informationen kritisch beurteilen
+
+
+Informationen in einen rösseren historischen Zusammenhan einordnen
+
+
+
+Informationen hinsichtlich der Interessenla e der beteili ten Akteure kritisch beurteilen
+
+Interesse
+ Bereitschaft zei en, die Weiterentwicklun von Staat und Gesellschaft aktiv mitzu estalten
+
+3. Vorbereitun der Lernenden auf die Maturitätsarbeit
+ PU-Modul in der 1. Klasse zum Um an mit Quellen sowie eine Zusammenstellun zur
+Quellenanalyse im PU-Handbuch.
+
+113
+
+Lehrplan GF Geschichte
+
+C. Klassenlehrpläne
+1. Klasse
+1.
+
+Lern ebiet: Um an mit Materialien
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Klassifizierun von Materialien
+
+den Unterschied zwischen Quellen
+und Darstellun en erläutern.
+
+
+
+
+
+Analyse von Materialien
+
+aus Materialien (Quellen und Darstellun en) die zentralen Informationen
+herauslesen und nach Prioritäten
+ordnen.
+
+
+
+
+
+Interpretation von Materialien
+
+die Absicht des Verfassers kritisch
+hinterfra en.
+
+
+
+
+
+Um an mit Information
+
+aus vor e ebenen Fra estellun en
+historisch relevante Schlüsse ziehen.
+
+2.
+
+Lern ebiet: Fakten und Zusammenhän e
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Vormodernes Denken und Handeln
+
+Ei enheiten vormoderner Welterklärun sansätze darle en.
+
+
+
+den Wandel des Welt- und Menschenbildes beschreiben.
+
+
+
+die esellschaftspolitische Bedeutun der Reli ion be ründen.
+
+
+
+
+
+Wirtschaft und Gesellschaft in der
+vormodernen Welt
+
+vorindustrielle Formen der Produktion, Arbeitsteilun und Technik in
+ihrem weiteren historischen Kontext
+erklären.
+
+
+
+rundle ende Formen sozialer Ordnun en analysieren.
+
+
+
+Mechanismen der Ein- und Aus renzun evaluieren.
+
+
+
+
+
+Vormoderne Herrschaftsformen im
+
+Formen vormoderner Staatlichkeit
+im Hinblick auf Ursachen, Merkmale,
+
+Wandel
+
+Stärken und Schwächen ver leichen.
+
+
+vormoderne Herrschaftsle itimation
+erläutern und werten.
+
+
+
+
+
+Historische Hinter ründe aktueller
+Probleme und Schauplätze
+
+politische, wirtschaftliche, esellschaftliche und kulturelle Wurzeln
+aktueller Probleme und Schauplätze
+
+114
+
+Lehrplan GF Geschichte
+
+in Zusammenhän en darle en.
+
+3.
+
+Lern ebiet: Nachdenken über Geschichte
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Funktionsweise der Geschichtswis-
+
+
+
+senschaft
+
+erklären, wie die Geschichtswissenschaft verschiedene Themen erschliesst.
+
+
+
+
+
+Wirkun sweisen der Ver an enheitsdeutun (Geschichtsbild)
+
+aufzei en, wie das Geschichtsbild
+einer Epoche deren Kultur prä t.
+
+
+
+durch Perspektivenwechsel die Bedeutun einer historischen Epoche
+kritisch beurteilen.
+
+
+
+
+
+Methodische Zu än e der Ge-
+
+den rundsätzlichen Unterschied
+zwischen Erei nis- und Struktur e-
+
+schichtswissenschaft
+
+schichte darle en.
+
+115
+
+Lehrplan GF Geschichte
+
+2. Klasse
+1.
+
+Lern ebiet: Um an mit Materialien
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Klassifizierun von Materialien
+
+die Quellen attun en nennen und
+deren Hauptmerkmale im Hinblick
+auf die Quellenkritik und Quelleninterpretation erläutern.
+
+
+
+
+
+Analyse von Materialien
+
+die Absicht und den Informationsstand des Verfassers von Quellen
+kritisch hinterfra en.
+
+
+
+
+
+Interpretation von Materialien
+
+aus vor e ebenen Fra estellun en
+Schlüsse ziehen und unter Anleitun
+Bezü e zu anderen historischen
+Themen herstellen.
+
+
+
+
+
+Um an mit Information
+
+Materialien selbständi finden, die
+zentralen Informationen herauslesen
+und deren Informations ehalt beurteilen.
+
+2.
+
+Lern ebiet: Fakten und Zusammenhän e
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Aufklärun
+
+die zentralen Errun enschaften der
+Aufklärun darstellen und deren
+Chancen und Gefahren diskutieren.
+
+
+
+
+
+Bür erliche Revolutionen
+
+die historischen Hinter ründe der
+bür erlichen Revolutionen lokalisieren.
+
+
+
+die von den bür erlichen Revolutionen aus elösten esellschaftlichen
+und kulturellen Umwälzun en kateorisieren.
+
+
+
+Industrialisierun und Soziale Fra e
+
+
+
+das Wesen der Industrialisierun
+veranschaulichen.
+
+
+
+Antworten auf die soziale Fra e kate orisieren und werten.
+
+
+
+Nationalismus und Nationalstaaten-
+
+
+
+bildun
+
+das historische Umfeld, in dem der
+Nationalismus edeihen konnte, bestimmen.
+
+
+
+das Wesen der bür erlichen Gesellschaft beurteilen.
+
+
+
+Das Werden der modernen Schweiz
+
+116
+
+
+
+den We zur Gründun der
+
+Lehrplan GF Geschichte
+
+modernen Schweiz 1848 analysieren.
+
+
+die Herausforderun en der modernen Schweiz in der Ver an enheit
+evaluieren.
+
+
+
+
+
+Politische Bildun
+
+Ursachen aktueller Probleme und
+Schauplätze analysieren und deren
+Wechselwirkun aufzei en.
+
+
+
+die zentralen Grundvoraussetzun en
+einer
+
+
+
+Demokratie am Beispiel der Schweiz
+ableiten.
+
+
+
+
+
+Historische Hinter ründe aktueller
+Probleme und Schauplätze
+
+die Hinter ründe aktueller Probleme
+und Schauplätze erörtern und Chancen, Gefahren und Dilemmata analysieren.
+
+3.
+
+Lern ebiet: Nachdenken über Geschichte
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Mö lichkeiten und Grenzen der Ge-
+
+
+
+schichtswissenschaft
+
+erläutern, wie die Quellenla e die
+Mö lichkeiten und Grenzen der Geschichtswissenschaft beeinflusst.
+
+
+
+
+
+Wirkun sweisen der Ver an enheitsdeutun (Geschichtsbild)
+
+darle en, wie die Deutun der Veran enheit ezielt für esellschaftliche und politische Zwecke ein esetzt werden kann.
+
+
+
+
+
+Methodische Zu än e der Geschichtswissenschaft
+
+die Besonderheiten der Verfassun s eschichte, Kultur-, Wirtschafts- und Sozial eschichte unterscheiden.
+
+117
+
+Lehrplan GF Geschichte
+
+3.Klasse
+1.
+
+Lern ebiet: Um an mit Materialien
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Klassifizierun von Materialien
+
+Materialien (Quellen, Darstellun en,
+nichtwissenschaftliche Annäherunen an die Geschichte wie Belletristik oder Filme) einordnen und deren
+Besonderheiten im Hinblick auf deren Interpretation erläutern.
+
+
+
+
+
+Analyse von Materialien
+
+die Absicht, den Informationsstand
+und die Ideolo ie des Verfassers
+von Materialien kritisch hinterfra en.
+
+
+
+
+
+Interpretation von Materialien
+
+aus vor e ebenen Fra estellun en
+Schlüsse ziehen und selbständi Bezü e zu anderen historischen Themen herstellen.
+
+
+
+
+
+Informationen finden
+
+selbständi umfassende Materialien
+finden, die wesentlichen Informationen herausarbeiten und deren Gehalt beurteilen.
+
+2.
+
+Fakten und Zusammenhän e
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Imperialismus
+
+Ursachen, Wesen und Auswirkun en
+des Imperialismus sowie die Probleme des Aufeinanderprallens von
+unterschiedlichen Kulturen formulieren.
+
+
+
+
+
+Erster Weltkrie und Neuordnun
+der internationalen Beziehun en
+
+Ursachen, Merkmale und Verlauf des
+Ersten Weltkrie s erläutern.
+
+
+
+die Neuordnun der internationalen
+Beziehun en nach dem Ersten Weltkrie erläutern, deren Chancen und
+Gefahren einschätzen.
+
+
+
+Wurzel und Wesen des Totalitaris-
+
+
+
+die ideolo ischen, politischen und
+
+mus
+
+
+
+esellschaftlichen Wurzeln des Totalitarismus analysieren.
+
+
+
+die Merkmale, Wirkun sweisen und
+Fol en totalitärer Systeme beurteilen.
+
+
+
+
+
+Zweiter Weltkrie
+
+118
+
+Verlauf, Merkmale und Auswirkun en
+
+Lehrplan GF Geschichte
+
+des Zweiten Weltkrie es erklären.
+
+
+
+
+Holocaust
+
+Voraussetzun en, Ablauf und Bedeutun des Holocaust darstellen und
+beurteilen.
+
+
+
+
+
+Historische Hinter ründe aktueller
+Probleme und Schauplätze
+
+aktuelle politische Herausforderunen analysieren, mö liche Handlun soptionen skizzieren.
+
+3.
+
+Lern ebiet: Nachdenken über Geschichte
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Mö lichkeiten und Grenzen der Ge-
+
+
+
+schichtswissenschaft
+
+erläutern, wie die Quellenla e sowie
+die Zeit- und Kultur ebundenheit
+der Geschichtswissenschaftler die
+Mö lichkeiten und Grenzen der Geschichtswissenschaft beeinflussen.
+
+
+
+
+
+Wirkun sweisen der Ver an enheitsdeutun (Geschichtsbild)
+
+darle en, wie die Deutun der Veran enheit den impliziten Rahmen
+für politische und esellschaftliche
+Prozesse bildet.
+
+
+
+
+
+Methodische Zu än e der Geschichtswissenschaft
+
+die Besonderheiten und die Bedeutun der Geschlechter-, Umwelt-,
+und Mi rations eschichte formulieren.
+
+119
+
+Lehrplan GF Geschichte
+
+4. Klasse
+1.
+
+Lern ebiet: Um an mit Materialien
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Klassifizierun von Materialien
+
+Materialien (Quellen, Darstellun en,
+nicht-wissenschaftliche Annäherunen an die Geschichte wie Belletristik oder Filme) einordnen und deren
+Einfluss auf das ei ene Geschichtsbild reflektieren.
+
+
+
+
+
+Analyse von Materialien
+
+die Absicht, den Informationsstand,
+die Ideolo ie und den Bildun sstand
+des Verfassers von Materialien kritisch hinterfra en.
+
+
+
+
+
+Interpretation von Materialien
+
+selbständi Fra estellun en entwickeln und Bezü e zu historischen
+Kontexten herstellen.
+
+
+
+
+
+Informationen finden
+
+selbständi Materialien finden, deren
+Informations ehalt beurteilen und
+anhand ei ener Fra estellun en bearbeiten und evaluieren.
+
+2.
+
+Lern ebiet: Fakten und Zusammenhän e
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Kalter Krie
+
+die zentralen Erei nisse, Strukturen
+und Ideolo ien des Kalten Krie es
+erläutern.
+
+
+
+Hinter ründe des Zusammenbruchs
+des Ostblocks analysieren.
+
+
+
+
+
+Län sschnitt aussereuropäischer
+
+die zentralen Elemente und Grundstrukturen der betreffenden Kultur
+
+Re ionen
+
+erklären.
+
+
+Ursachen, Verlauf und Fol en der
+
+
+
+wichti sten Entwicklun sphasen illustrieren.
+
+
+
+aktuelle Herausforderun en der Reion analysieren und Lösun sansätze diskutieren.
+
+
+
+Herausforderun en um die Jahrtau-
+
+
+
+eini e zentrale lobale Herausforderun en analysieren, Lösun swe e
+
+sendwende
+
+erarbeiten und diese beurteilen.
+
+120
+
+Lehrplan GF Geschichte
+
+
+
+
+
+Gesellschaftliche Umbrüche im
+Zwanzi sten Jahrhundert
+
+Hinter ründe, Wesen und Auswirkun en esellschaftlicher Umbrüche
+diskutieren.
+
+
+
+
+
+Historische Hinter ründe aktueller
+Probleme und Schauplätze
+
+die Hinter ründe aktueller Probleme
+und Schauplätze analysieren, Lösun svorschlä e erarbeiten und
+diese bewerten.
+
+3.
+
+Lern ebiet: Nachdenken über Geschichte
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Mö lichkeiten und Grenzen der Ge-
+
+
+
+schichtswissenschaft
+
+formulieren, wie Quellenla e, die
+Zeit- und Kultur ebundenheit der
+Geschichtswissenschaft sowie die
+beschränkte Informationsbewältiun s-kapazität des Menschen die
+Mö lichkeiten und Grenzen der Geschichtswissenschaft beeinflusst.
+
+
+
+
+
+Wirkun sweisen der Ver an en-
+
+
+
+die Eckwerte des ei enen Geschichtsbewusstseins reflektieren.
+
+heitsdeutun (Geschichtsbild)
+
+
+Methodische Zu än e der Geschichtswissenschaft
+
+die Ge enwart aus vielen (z.B. erei nis-, wirtschafts-, kultur-, umweltoder eschlechter eschichtlicher)
+Perspektiven befra en.
+
+121
+
+Lehrplan GF Geschichte
+
+Lehrplan für das Er änzun sfach Geschichte
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Die all emeinen Bildun sziele des Er änzun sfachs Geschichte beruhen auf denjeni en des
+Grundla enfachs. Es vermittelt die Einsicht, dass die Geschichtsschreibun von Menschen verfasst und deshalb politischen, esellschaftlichen, wirtschaftlichen und kulturellen Einflüssen unterworfen ist (Konstruktivität historischer Narration). Aspekte von Macht und Herrschaft sowie
+von Kontinuität und Wandel werden in ihrer Komplexität an aus ewählten Themen und Räumen
+untersucht und beurteilt.
+Das Er änzun sfach leistet eine analytische Vertiefun historischer Inhalte und historio raphischen Aspekten. Es vermittelt verstärkt methodisch-theoretische Kompetenzen.
+
+2.
+
+Überfachliche Kompetenzen
+
+Das Er änzun sfach Geschichte fördert besonders:
+Reflexive Fähi keiten
+ Wertende Aussa en di erenziert diskutieren und kritisch beurteilen
+
+
+Ge enwärti e Erei nisse, Prozesse und Strukturen als Resultat komplexer historischer
+Vor än e be reifen
+
+Methodenkompetenz
+ Verschiedene hermeneutische Verfahren praktizieren
+
+
+Theorien und Modelle beurteilen und auf Einzelfälle anwenden
+
+
+
+Vernetzt und interdisziplinär denken
+
+
+
+Ar umentationsstrate ien dekonstruieren
+
+Sprachkompetenz
+ Eine Vertrautheit mit dem wissenschaftlichen Vokabular und Diskurs entwickeln
+IKT-Kompetenz
+ Daten und Informationen ei enständi sammeln, verarbeiten und deuten
+ Elektronische Informationsmittel nutzen
+
+122
+
+Lehrplan EF Geschichte
+
+3.
+
+Leistun sbewertun
+
+Die Vorschla snote beruht auf der Leistun sbewertun der im Er änzun sfach Geschichte
+aus ewählten behandelten Themen (schriftliche Prüfun en und/ oder Projekt- oder
+Vortra sbewertun ). Die mündliche Maturaprüfun stützt sich auf mindestens zwei Themen aus
+unterschiedlichen Lern ebieten, wobei eines davon als Schwerpunkt ewählt werden kann.
+
+123
+
+Lehrplan EF Geschichte
+
+C. Klassenlehrpläne
+4. Klasse
+1.
+
+Lern ebiet: Um an mit Materialien
+Grobinhalte
+
+Fachliche Kompetenzen
+Schülerinnen und Schüler können
+
+z.B.
+
+
+
+
+Film als historische Quelle
+
+das Aussa epotential von historischen
+Materialien einschätzen und dieses für
+
+
+
+eine historische Analyse korrekt bear-
+
+Malerei und Foto raﬁe als historische Quellen
+
+beiten.
+
+
+
+
+Entstehun historischer Mythen
+
+historische Materialien (z.B. Archivquellen) auf eine ei ene Fra estellun
+hin bearbeiten und die ezo enen
+
+
+
+Schlüsse reflektieren.
+
+Heranführun an die Arbeit mit Ar
+
+chivalien
+
+erkennen, inwieweit zeit eschichtliche
+Erei nisse Lebensläufe von Menschen
+
+
+
+Geschichtsbilder, -diskurse und -
+
+beeinflusst haben.
+
+
+debatten
+
+eschichtswissenschaftliche Debatten
+nachvollziehen.
+
+
+
+
+
+Geschichtstheorien
+
+den Entstehun sprozess der Geschichtsschreibun analysieren und
+das Gewicht der verschiedenen Einflüsse (politische Rahmenbedin unen, kulturelle Traditionen, wissenschaftliche Strömun en, Vorhandensein und Einsehbarkeit von Quellen)
+beurteilen.
+
+124
+
+Lehrplan EF Geschichte
+
+2.
+
+Lern ebiet: Macht und Herrschaft
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+z.B.
+
+die komplexen Ursachen historischer
+
+
+
+Aktuelle Konflikte
+
+und aktueller Entwicklun en erklären
+
+
+
+Globalisierun und neue Weltord-
+
+und deren Interdependenzen aufzeien.
+
+nun
+
+
+
+
+
+Aktuelle Schweizer Politik und Ge-
+
+die Ei enheiten nationaler und evtl.
+
+sellschaft
+
+re ionaler Entwicklun en erklären und
+
+Aussereuropäische Geschichte
+
+deren Chancen, Gefahren und Dilem-
+
+(z.B. Volksrepublik China, Indien,
+
+mata analysieren.
+
+
+Lateinamerika, Afrika)
+
+die komplexen Fol en lobaler Ent-
+
+
+
+Totalitäre Systeme
+
+wicklun en erläutern und Interdepen-
+
+
+
+Internationale Or anisationen und
+
+denzen zwischen den Bereichen Poli-
+
+die Herausforderun en des 21.
+
+tik, Gesellschaft, Wirtschaft und Kultur
+
+Jahrhunderts
+
+diskutieren.
+
+
+
+
+
+Aussenpolitik und humanitäre Tra-
+
+die Kate orien Macht und Herrschaft
+
+dition der Schweiz
+
+als eschichtsbildende Kräfte erken-
+
+
+
+Protestbewe un en
+
+nen und an Beispielen sichtbar ma-
+
+
+
+Reli ions- und Philosophie e-
+
+chen.
+
+
+schichte
+
+
+den Einfluss von Weltanschauun en,
+
+Entdeckun s eschichte: Selbst-
+
+Ideen und Ideolo ien auf die histori-
+
+wahrnehmun im Spie el der
+
+schen Entwicklun en beurteilen.
+
+Fremdbe e nun
+
+
+Weltbilder
+
+
+
+Medien eschichte
+
+
+
+Struktur, Dynamik und Bruchstellen
+von Gesellschaften im eschichtlichen Überblick
+
+125
+
+Lehrplan EF Geschichte
+
+3.
+
+Lern ebiet: Kontinuität und Wandel
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+z.B.
+
+
+Kontinuität und Wandel historischer Pro-
+
+Geschichte des Völkerrechts, Men-
+
+zesse beschreiben und ihre Auswirkun-
+
+schenrechte und der Demokratie
+
+en erklären.
+
+
+
+
+Län sschnitt Orient - Okzident
+
+
+
+Entkolonialisierun und Neokolonialis-
+
+nomischer Prä un en im historischen
+
+mus
+
+Prozess darle en und beurteilen.
+
+
+die Bedeutun kultureller und sozioöko-
+
+
+
+Freizeit, Bildun , Kultur und Sport
+
+
+
+Armut und Wohlstand
+
+sche oder kulturhistorische Fra estel-
+
+
+
+Ernährun s eschichte
+
+lun hin methodisch korrekt bearbeiten,
+
+
+
+Umwelt- und Klima eschichte
+
+analysieren und beurteilen.
+
+
+
+Gesundheit und Krankheit
+
+
+
+Gender
+
+
+
+Materialien auf eine speziﬁsche histori-
+
+Politische, soziale, wirtschaftliche und
+kulturelle Phänomene der Ge enwart auf
+ihre historische Entstehun untersuchen
+und ihre Bedeutun beurteilen.
+
+126
+
+Lehrplan EF Geschichte
+
+Lehrplan für das obli atorische Fach Informatik
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+2
+
+1
+
+0
+
+0
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Im Kern beruht die Informatik auf der Erkenntnis, dass je liche Informationen in Form von di italen Daten repräsentiert und mithilfe pro rammierbarer Automaten beliebi manipuliert und
+weiterverarbeitet werden können. Auf rund der All emein ülti keit dieser Grundidee und der
+All e enwärti keit di italer Geräte ist es nicht verwunderlich, dass die Informatik zunehmend in
+allen Bereichen des Lebens sowie in allen wissenschaftlichen Fachrichtun en Einzu hält. Das
+obli atorische Fach Informatik vermittelt ein rundle endes Verständnis der automatischen
+Verarbeitun di italer Informationen und damit die Fähi keit, Charakteristika und Stellenwert
+der Informatik zu erkennen und einzuordnen sowie Einsatzmö lichkeiten der Informatik zu nutzen und zu beurteilen.
+Im obli atorischen Fach Informatik kommt dem Pro rammieren in einer höheren Pro rammiersprache ein zentraler Stellenwert zu. Indem die Schülerinnen und Schüler den Computer als
+pro rammierbaren Automaten kennen lernen, erlan en sie praktische Fähi keiten im Um an
+mit al orithmischer Problemlösun und Projektor anisation und erfahren Modellierun und Simulation als dritte wissenschaftliche Methode neben Theorie und Experiment. Dadurch fördert
+der Informatikunterricht universelle Kompetenzen wie systematische Problemlösun sstrateien, strukturiertes Denken und präzises Arbeiten, lässt aber auch Raum für Kreativität und eröffnet neue Gestaltun smö lichkeiten. Diese praktischen Erfahrun en bilden zudem die Basis
+für vertiefte Einblicke in die technischen Hinter ründe der modernen Informations esellschaft,
+beispielsweise die Repräsentation und Verwaltun di italer Daten, den Zusammenhan zwischen Hardware und Software, die Kommunikation zwischen di italen Geräten, die di itale Modellbildun und die Or anisation und Absicherun vernetzter Systeme.
+Diese Kenntnisse vermitteln einerseits die Kompetenz, existierende Softwarelösun en effektiv,
+aber auch kritisch zu nutzen, und ermö lichen andererseits eine fundierte Beurteilun von
+Chancen und Gefahren di italer Technolo ien. Der Informatikunterricht leistet damit einen
+wichti en Beitra sowohl zur all emeinen Studierfähi keit als auch zur Gesellschaftsreife.
+
+2. Überfachliche Kompetenzen
+Das Fach Informatik fördert besonders:
+
+127
+
+Lehrplan OF Informatik
+
+Reflexive Fähi keit
+
+
+Strukturiert denken
+
+
+
+Mit unterschiedlichen Abstraktionsebenen um ehen
+
+
+
+Ei ene Lösun swe e formal beschreiben und kritisch analysieren
+
+
+
+Erkennen, welche Vorteile und Schwieri keiten exaktes Arbeiten mit sich brin t
+
+Sozialkompetenz
+
+
+Lösun en in Gruppen erarbeiten
+
+
+
+Bereit sein, Problemstellun en von verschiedenen Seiten zu betrachten und kritisch zu
+beurteilen
+
+Sprachkompetenz
+
+
+Um an ssprache in eine formale Sprache übersetzen
+
+
+
+Sachverhalte und Abläufe präzise beschreiben
+
+IKT-Kompetenz
+
+3.
+
+
+
+Sich in Informatikanwendun en selbständi und rasch zurechtfinden
+
+
+
+Ursachen von Problemen und Fehlern systematisch und ziel erichtet eruieren
+
+
+
+Mit Informatikmitteln verantwortun sbewusst um ehen
+
+Querverbindun zu anderen Fächern
+
+
+Mathematik: z.B. Codierun (binäre Zahlen und Hexadezimalzahlen), Al orithmen, Datenstrukturen, Pro rammieren, Verschlüsselun und Sicherheit
+
+
+
+Recht und Wirtschaft: z.B. Di itale Ecosysteme (Kunden/Lieferantenbeziehun en, Produkte und Dienstleistun en), Datenschutz-Rechte, Interessen des Staates sowie von
+kommerziellen Partnern und von Kriminellen im Internet bewerten und darauf rea ieren
+
+
+
+Geschichte: z.B. Informationsspeicherun , Geheimhaltun und Kryptolo ie, Einfluss der
+Informationstechnolo ie auf soziale und politische Entwicklun en und Erei nisse
+
+
+
+Physik, Chemie, Biolo ie, Geo rafie: z.B. Prozesse simulieren, Al orithmen, Informationsspeicherun und -übertra un
+
+
+
+Sport: z.B. Al orithmen und di itale Geräte in Sport und Gesundheit, Einfluss auf sportliche Leistun
+
+
+
+Sprachen (Deutsch, Französisch, En lisch, Italienisch): z.B. Repräsentation von Information, Informations ehalt von Wörtern, Syntax und Semantik, formale Sprachen
+
+
+
+Bildnerisches Gestalten, Musik: z.B. Repräsentation von Information (woraus besteht
+Musik und Kunst), Muster, Al orithmen, Nutzun Künstlicher Intelli enz für kreatives
+Schaffen
+
+
+
+Projektunterricht: z.B. Nutzun der Informatik in Projekten, Umsetzun von InformatikProjekten
+
+128
+
+Lehrplan OF Informatik
+
+4.
+
+Vorbereitun der Lernenden auf die Maturitätsarbeit
+
+
+Entwicklun eines Pro ramms oder einer Simulation, welche ein Modell oder eine Optimierun der realen Welt darstellt
+
+
+
+Bestehende Literatur, Texte und Pro ramme kritisch hinterfra en und zu Rate ziehen
+können
+
+
+
+Fachbe riffe der Informatik kennen und anwenden können
+
+129
+
+Lehrplan OF Informatik
+
+C. Klassenlehrpläne
+1. Klasse
+1.
+
+Lern ebiet: Al orithmen und Pro rammieren
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+
+
+
+
+2.
+
+Al orithmen
+
+
+
+definieren, was ein Al orithmus ist.
+
+
+
+einen Al orithmus auf verschiedene
+Arten beschreiben.
+
+
+
+einfache Al orithmen wie Greedy-,
+Such- oder Sortieral orithmen interpretieren.
+
+
+
+einfache Probleme wie kürzester
+We mit ei enen Al orithmen lösen.
+
+
+
+elementare und strukturierte Datentypen verstehen, wie zum Beispiel
+Arrays, Graphen oder Bäume.
+
+
+
+für einfache Probleme eei nete
+Datenstrukturen verwenden.
+
+
+
+die wesentlichen Strukturelemente
+einer Pro rammiersprache wie Python oder Java anwenden.
+
+
+
+Al orithmen in einer höheren Prorammiersprache implementieren.
+
+
+
+modular und objektorientiert prorammieren.
+
+
+
+syntaktische und semantische Fehler
+in einem Pro ramm erkennen und
+korri ieren.
+
+Datenstrukturen
+
+Pro rammieren I
+
+Pro rammieren II
+
+Lern ebiet: Daten, Information, Wissen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Repräsentation von Information
+
+130
+
+di itale und analo e Datenverarbeitun unterscheiden.
+
+Lehrplan OF Informatik
+
+
+
+3.
+
+
+
+Information und Daten voneinander
+ab- renzen.
+
+
+
+Code, Syntax, Semantik voneinander
+ab renzen.
+
+
+
+verschiedene Dateiformate wie z.B.
+JPEG oder PNG anhand einfacher
+Beispiele erklären.
+
+
+
+binäre Zahlen und andere Zeichendarstellun en verstehen und einfache Operationen (Addieren und
+Subtrahieren) durchführen.
+
+
+
+verschiedene Codierun en wie Pixel- und Zeichencodierun verstehen und anwenden.
+
+Codierun
+
+Lern ebiet: Systeme, Vernetzun und Sicherheit
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+4.
+
+Computersystem
+
+
+
+die Architektur (z.B. die VonNeumann-Architektur) eines Computers und die Funktionsweise der
+wichti sten Komponenten beschreiben.
+
+
+
+das Zusammenspiel zwischen Hardware, Betriebssystem und Anwendun spro rammen erklären.
+
+Lern ebiet: Modellierun und Simulation
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Modellierun
+
+131
+
+einfache nicht-deterministische Systeme und Prozesse als Modell beschreiben und für eine entsprechende Simulation eei nete Methoden ermitteln.
+
+Lehrplan OF Informatik
+
+2. Klasse
+1.
+
+Lern ebiet: Al orithmen und Pro rammieren
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+2.
+
+Pro rammieren III
+
+
+
+ein kleines Projekt pro rammieren.
+
+
+
+persistent speichern.
+
+Lern ebiet: Daten, Information, Wissen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+3.
+
+Datenbanken
+
+
+
+eine Datenbankabfra esprache
+(SQL) einsetzen.
+
+
+
+Datenbanken als Or anisationsform
+rosser Datenmen en verstehen.
+
+Lern ebiet: Systeme, Vernetzun und Sicherheit
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Computernetzwerke
+
+
+
+den Unterschied zwischen lokalen
+und lobalen Netzwerken erklären.
+
+
+
+verschiedene Ebenen der Kommunikation unterscheiden.
+
+
+
+die Übermittlun und Adressierun
+von Daten in Computernetzwerken
+beschreiben.
+
+
+
+eine Netzwerkum ebun analysieren.
+
+
+
+Verschlüsselun sprinzipien und Zertifikate erklären (ohne auf die mathematischen Hinter ründe einzu ehen).
+
+
+
+die Sicherheit von Verschlüsselun sverfahren und Passwörtern kennen.
+
+Verschlüsselun
+
+132
+
+Lehrplan OF Informatik
+
+
+
+4.
+
+Sicherheit
+
+
+
+eei nete Verschlüsselun smethoden wie z.B. Diffie-Hellmann, OTP,
+AES verwenden.
+
+
+
+Sicherheitsrisiken (Trojaner, Viren,
+Spoofin , DDoS usw.) erkennen und
+erklären.
+
+
+
+eei nete Schutzmassnahmen
+(Stärke von Passwörtern beurteilen,
+di itale Zertifikate anwenden etc.)
+treffen.
+
+Lern ebiet: Modellierun und Simulation
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+5.
+
+
+
+Simulation und Visualisierun
+
+Simulationen planen, durchführen
+und die Er ebnisse an emessen visualisieren.
+
+Lern ebiet: Aspekte der Informations esellschaft
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+
+
+Projektentwicklun
+
+Kollaboration
+
+Recht und Wirtschaft
+
+133
+
+
+
+kleine Informatiklösun en planen
+und umsetzen.
+
+
+
+Grenzen, Chancen und Risiken der
+Automatisierun einschätzen.
+
+
+
+verschiedene Mö lichkeiten der
+elektronischen Kommunikation und
+Kollaboration ezielt einsetzen.
+
+
+
+die Bedeutun von Metadaten (z.B.
+eines Browsers etc.) in Kommunikationssystemen erklären.
+
+
+
+wichti e Datennutzun s-Rechte und
+deren Grenzen verstehen, Datenschutz-Rechte einfordern.
+
+
+
+Interessen der Gesellschaft, aber
+auch von kommerziellen Akteuren
+
+Lehrplan OF Informatik
+
+und von Kriminellen im Internet bewerten und darauf rea ieren.
+
+134
+
+Lehrplan OF Informatik
+
+Lehrplan für das Er änzun sfach Informatik
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Informatik ist aus unserem Allta nicht we zudenken: ohne Informatik keine Informations esellschaft. Die Lernenden erhalten im Er änzun sfach Informatik einen Einblick in das Wesen der
+Informatik und in die Täti keit von Informatikern und Informatikerinnen. Dabei lernen sie einerseits theoretische Aspekte der Informatik kennen, andererseits werden konkrete Fähi keiten der
+Lösun
+
+von Informatikproblemen vermittelt. Das Er änzun sfach soll dabei insbesondere mit
+
+dem Vorurteil aufräumen, Informatik sei ledi lich pro rammieren und ein Gefühl für die Vielfalt
+der Informatik vermitteln.
+
+2.
+
+Beitra des Fachs zu den überfachlichen Kompetenzen
+
+Das Er änzun sfach Informatik fördert besonders:
+Reflexive Fähi keit
+ Probleme analysieren, strukturieren und lösen
+Sozialkompetenz
+ Zu Team- und Projektarbeit bereit sein
+Sprachkompetenz
+ Lösun sstrate ien unter Verwendun der korrekten Fachbe ri e mündlich und schriftlich verständlich formulieren
+IKT-Kompetenz
+ Das Internet zur ezielten Suche nach eei neten Informationen zur Unterstützun bei
+der Realisierun von ei enen Lösun en nutzen
+Interesse
+ Bereitschaft, Informatiklösun en in verschiedenen Anwendun s ebieten enau zu analysieren und zu hinterfra en
+
+135
+
+Lehrplan EF Informatik
+
+3.
+
+Querverbindun zu anderen Fächern
+
+
+Mathematik: z.B. Codierun (binäre Zahlen und Hexadezimalzahlen), Al orithmen, Datenstrukturen, Pro rammieren, Verschlüsselun und Sicherheit
+
+
+
+Recht und Wirtschaft: z.B. Di itale Ecosysteme (Kunden/Lieferantenbeziehun en, Produkte und Dienstleistun en), Datenschutz-Rechte, Interessen des Staates sowie von
+kommerziellen Partnern und von Kriminellen im Internet bewerten und darauf rea ieren
+
+
+
+Geschichte: z.B. Informationsspeicherun , Geheimhaltun und Kryptolo ie, Einfluss der
+Informationstechnolo ie auf soziale und politische Entwicklun en und Erei nisse
+
+
+
+Physik, Chemie, Biolo ie, Geo raﬁe: z.B. Prozesse simulieren, Al orithmen, Informationsspeicherun und -übertra un
+
+
+
+Sport: z.B. Al orithmen und di itale Geräte in Sport und Gesundheit, Einfluss auf sportliche Leistun
+
+
+
+Sprachen (Deutsch, Französisch, En lisch, Italienisch): z.B. Repräsentation von Information, Informations ehalt von Wörtern, Syntax und Semantik, formale Sprachen
+
+
+
+Bildnerisches Gestalten, Musik: z.B. Repräsentation von Information (woraus besteht
+Musik und Kunst), Muster, Al orithmen, Nutzun Künstlicher Intelli enz für kreatives
+Scha en
+
+
+
+Projektunterricht: z.B. Nutzun der Informatik in Projekten, Umsetzun von InformatikProjekten
+
+4.
+
+Vorbereitun der Lernenden auf die Maturitätsarbeit
+
+
+Entwicklun eines Pro ramms oder einer Simulation, welche ein Modell oder eine Optimierun der realen Welt darstellt
+
+
+
+Bestehende Literatur, Texte und Pro ramme kritisch hinterfra en und zu Rate ziehen
+können
+
+
+
+Fachbe ri e der Informatik kennen und anwenden können
+
+136
+
+Lehrplan EF Informatik
+
+C. Klassenlehrpläne
+4. Klasse
+Die Lern ebiete sind verbindlich. Die Grobinhalte und fachlichen Kompetenzen sind PflichtOptionen als Beispiele, aus denen die Lehrpersonen die deﬁnitive Auswahl tre en
+
+1.
+
+Lern ebiet: Grundla en und Konzepte
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Theoretische Informatik (z.B. endliche
+
+
+
+Aus den behandelten Themen die funda-
+
+Automaten, re uläre Ausdrücke, Gra-
+
+mentalen Konzepte in ei enen Worten er-
+
+phen, Grenzen der Berechenbarkeit)
+
+klären
+
+Informationsrepräsentation (e.B. Infor-
+
+
+
+Aus den behandelten Themen Probleme lösen
+
+mations ehalt, Komprimierun , Kodierun )
+
+
+Netzwerke (z.B. Netzwerkkarten, Routin , Protokolle der PCP/IP-Suite, synchrone vs. Asynchrone Kommunikation)
+
+
+
+Lo ik (z.B. Boole‘sche Al ebra, Aussaelo ik, Prädikatenlo ik)
+
+
+
+Di italtechnik und Rechnerstruktur (z.B.
+elementare Schaltal ebra, Aufbau eines
+Prozessors, Lo ikschaltun en)
+
+2.
+
+Lern ebiet: Information
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Datenstrukturen (z.B. elementare Da-
+
+
+
+tentypen, strukturierte und dynamische
+Datentypen, Bäume)
+
+
+
+Datenmodelle entwerfen
+
+
+Datenbanken (z.B. Entity-RelationshipModell, Skalierbarkeit, E zienz)
+
+Für einfache Problemstellun en an epasst
+Ge ebene komplexe Datenmodelle verstehen, erklären und anwenden
+
+
+
+Aus den behandelten Themen die funda-
+
+Datensicherheit (z.B. fehlererkennende
+
+mentalen Konzepte in ei enen Worten er-
+
+und fehlerkorri ierende Codes, Prüf-
+
+klären
+
+summen)
+
+
+
+Aus den behandelten Themen Probleme lösen
+
+137
+
+Lehrplan EF Informatik
+
+3.
+
+Lern ebiet: Automation
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Al orithmen aus aus ewählen Berei-
+
+Aus den behandelten Themen die fundamentalen Konzepte in ei enen Worten er-
+
+Spannin Tree, Minimax, MD4/5, RSA,
+
+klären
+
+LZW, Schedulin , Pa in )
+
+
+
+
+chen (z.B. Shortest Path, Minimum
+
+
+Pro rammieren, Lösen von an emessenen Auf abenstellun en mit e e-
+
+sun swe e formulieren
+
+
+benen Werkzeu en, ev. exemplarische
+Implementierun von Al orithmen (z.B.
+Sortieren, Rekursion, Suchbäume, Cli-
+
+Probleme strukturieren und sinnvolle LöEin Problem mit einer Pro rammiersprache
+lösen
+
+
+
+Ein e ebenes Pro ramm verstehen, auf
+Korrektheit prüfen, erweitern oder e e-
+
+ent-Server-Applikationen)
+
+bene Pro rammteile vervollständi en.
+
+138
+
+Lehrplan EF Informatik
+
+Lehrplan für das Grundla enfach Instrumentalmusik
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0.5
+
+0.5
+
+0.5
+
+0
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Der Instrumentalunterricht vermittelt gemeinsam mit dem Fach Musik vertiefte Kenntnisse des
+Kulturgutes Musik, seiner theoretischen Grundlagen und seiner Geschichte mit instrumentalspezifischer Akzentuierung. Durch die Auseinandersetzung mit dem sinnlich wahrnehmbaren Medium
+Musik und dessen Kontextualisierung leistet er einen wichtigen Beitrag zum Aufbau eines kulturellen und historischen Bewusstseins. Gemeinsam mit dem Grundlagenfach Musik spielt der Instrumentalunterricht eine wichtige Rolle bei der Entwicklung von Elementen der ästhetischen Bildung wie Wahrnehmung, Sensibilität, Kreativität und Urteilsvermögen.
+Der Instrumentalunterricht ist innerhalb des gymnasialen Fächerkanons in besonderer Weise in
+der Lage, intellektuelle, emotionale und motorische Kompetenzen (Kopf, Herz und Hand) zu integrieren und harmonisch zu entwickeln.
+Instrumentales Üben und Musizieren fördert die persönliche Reife (Selbstkompetenz) in Hinsicht
+auf Haltungen wie Genauigkeit, Fleiss, Durchhaltevermögen, kritische Selbstwahrnehmung, Auftrittskompetenz, Umgang mit Erfolg und Misserfolg. Der Instrumentalunterricht fördert die Entwicklung wirksamer Erarbeitungs- und Übtechniken und in besonderem Masse die Fähigkeit, länger dauernde Lernprozesse selbständig zu steuern und termingerecht zu Ende zu führen. Er fördert die Selbstwahrnehmung und den bewussten, physiologisch angemessenen Umgang mit Körper und Atmung sowohl beim Lernen als auch vor Publikum.
+Gemeinsames Musizieren in Chor, Orchester und Ensemble fördert soziale Kompetenzen wie
+aufeinander hören, führen, sich einordnen, gemeinsam auf ein Ziel hinarbeiten und konstruktiv mit
+unterschiedlichen Leistungsniveaus umgehen. Die Schülerinnen und Schüler lernen das eigene
+Musizieren als Teil einer sinnvollen Freizeitgestaltung schätzen und das Instrument in ihren Alltag
+einzubeziehen.
+2.
+
+Überfachliche Kompetenzen
+
+Das Grundla enfach Instrumentalunterricht/Solo esan in seiner speziellen Form des Einzelunterrichts fördert besonders:
+
+Reflexive Fähigkeiten
+
+
+Eine ganzheitliche Wahrnehmung und ein integrierendes Verständnis von intellektuellen Inhalten, emotionaler Erfahrung und praktischer Tätigkeit entwickeln
+
+139
+
+Lehrplan GF Instrumentalunterricht
+Seite 1 / 12
+
+Erarbeitungskompetenz
+
+
+
+
+Einen Text detailgenau lesen, verstehen und praktisch umsetzen
+Lernprozesse selbständig steuern
+Mnemotechnische Kompetenzen entwickeln
+
+Sozialkompetenz
+
+
+
+
+Mit anderen Menschen ein gemeinsames Projekt erarbeiten und zu einem erfolgreichen Ende führen
+Sich in eine Gruppe gleichberechtigter Personen einordnen bzw. in einer hierarchisch organisierten Gruppe eine definierte Funktion ausüben
+In einem Team und mit dem Publikum kommunizieren
+
+Sprachkompetenz
+
+
+Sich in reflektierter Form verbal über sinnliche und emotionale Inhalte ausdrücken
+können
+
+Selbstkompetenz
+
+
+
+
+
+
+
+3.
+
+Den eigenen Interessenshorizont erkennen und die kreative und intellektuelle Neugier weiterentwickeln
+Das differenzierende Hören und die emotionale Ausdrucksfähigkeit weiterentwickeln
+Die eigene Körperhaltung und Atmung bewusst wahrnehmen und kontrollieren
+Die eigenen Stärken und Schwächen erkennen und konsequent an der eigenen Weiterentwicklung arbeiten
+Eine eigene Leistung beurteilen und mit Erfolg und Misserfolg umgehen lernen
+Beharrlichkeit und Durchhaltevermögen entwickeln
+
+Querverbindun zu anderen Fächern
+
+Der Instrumentalunterricht fördert Querverbindun en zu Fachbereichen wie Bildende Kunst,
+Literatur und Sprache, Geschichte, Geo raﬁe, Physik, Biolo ie und Sport, Philosophie und
+Reli ion. Als Beispiel mö e die Bildende Kunst dienen: historische Parallelen,
+Scha ensprozesse von Kunstwerken (Material, Ideen, Ausführun ), Formbewusstsein,
+Kommunikationsebenen, Farbbewusstsein, Fra en des esellschaftlichen Stellenwertes von
+Kunst.
+
+140
+
+Lehrplan GF Instrumentalunterricht
+Seite 2 / 12
+
+C. Klassenlehrpläne
+Der Instrumentalunterricht wird grundsätzlich im Einzelunterricht abgehalten. Lerninhalte
+und Kompetenzen, die von allen Lernenden eines Instrumentes oder einer Instrumentengruppe gleichzeitig und gleichermassen zu erarbeiten sind, werden nach Möglichkeit im
+Gruppenunterricht vermittelt (verschiedene Module, die Teilnahme kann nach individuellem Bedarf erfolgen).
+Die Lerngebiete 3. und 4. ergänzen die entsprechenden Lerngebiete im Schulfach Musik
+nach instrumentenspezifischem Bedarf.
+
+1. Klasse
+1.
+
+Lern ebiet: Instrumentalspiel
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Instrumentaltechnik
+
+auf eine entwicklun sfähi e instrumentaltechnische Basis zurück rei-
+
+
+
+fen.
+
+Erarbeitun s- und Übtechniken
+
+
+elementare Erarbeitun s- und Üb-
+
+
+
+Körper und Atmun
+
+techniken beschreiben und anwen-
+
+
+
+Textumsetzun , Stilbewusstsein, In-
+
+den.
+
+
+terpretation, Ausdrucksfähi keit
+
+Körper und Atmun bewusst einsetzen.
+
+
+
+
+Selbstwahrnehmun
+
+einen ihrem instrumentaltechnischen
+Stand entsprechenden Notentext
+korrekt lesen, verstehen und stilistisch an epasst auf dem Instrument
+wieder eben.
+
+
+
+ihrem ei enen Spiel aufmerksam zuhören und es beurteilen.
+
+
+
+über ihren aktuellen technischen
+Stand und die anvisierten Lernziele
+Auskunft eben.
+
+2.
+
+Lern ebiet: Musizierpraxis
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Stilistische Vielfalt
+
+auf die Erarbeitun von Musikstücken aus unterschiedlichen Stilen
+und Epochen zurückblicken.
+
+
+
+
+
+Repertoireaufbau und -pfle e
+
+ein Repertoire von mindestens zwei
+erarbeiteten Musikstücken
+
+141
+
+Lehrplan GF Instrumentalunterricht
+Seite 3 / 12
+
+
+
+Zusammenspiel
+
+vorweisen.
+
+
+ihrem instrumentalen Stand entsprechende Musikstücke mit ihrer Lehr-
+
+
+
+person zusammen spielen.
+
+Vorspielen
+
+
+Musikstücke in einem passenden
+Rahmen (z.B. Klassenstunde, Musi-
+
+
+
+Prima Vista-Spiel
+
+zierstunde) vortra en.
+
+
+
+
+Improvisation
+
+
+
+Ste reifspiel
+
+
+
+Auswendi spiel
+
+Musikstücke auf einem für sie einfacheren Niveau ab Blatt realisieren.
+
+
+
+niveau erecht improvisierend musizieren.
+
+
+
+einfache Melodien nach Gehör spielen.
+
+
+
+kürzere Musikstücke auf einem für
+sie einfachen Niveau im Unterricht
+auswendi vortra en.
+
+3.
+
+Lern ebiet: Instrumentenspeziﬁsche theoretische Grundla en
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Melodik
+
+
+
+
+
+Harmonik
+
+
+
+einfache Melodien ab Notentext realisieren.
+Intervalle und Tonleitern nach instrumentenspezifischem Bedarf hören,
+erkennen und spielen.
+
+
+
+Dur/moll/verminderte/übermässi e
+Dreiklän e erkennen.
+
+
+
+
+
+Rhythmik
+
+einfache rhythmische Muster mit allen Notenwerten, Pausen, Triolen,
+Punktierun en und Synkopen klatschend, sprechend und auf ihrem Instrument realisieren.
+
+
+
+
+
+Klan
+
+Klan farben wahrnehmen, verbal beschreiben und auf ihrem Instrument
+ansatzweise umsetzen.
+
+4.
+
+Lern ebiet: Instrumentenspeziﬁsche Kenntnisse
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+KomponistInnen, Hauptwerke
+
+die wichti sten bio rafischen Daten
+und eini e Hauptwerke der von
+ihnen espielten KomponistInnen
+
+142
+
+Lehrplan GF Instrumentalunterricht
+Seite 4 / 12
+
+
+
+Historisches Umfeldwissen
+
+benennen.
+
+
+die für ihr Instrument zentralen Stile
+und Epochen der Musik eschichte
+benennen und zeitlich einordnen,
+sowie die bedeutendsten Komponis-
+
+
+
+Instrumentenpfle e
+
+tInnen der richti en Epoche zuordnen.
+
+
+
+
+Instrumentenkunde
+
+ihr Instrument sach erecht pfle en,
+die einzelnen Teile ihres Instruments
+benennen und ihre Funktion erklären.
+
+
+
+über die Funktionsweise und die
+wichti sten physikalischen Grundlaen der Klan erzeu un ihres Instrumentes Auskunft eben.
+
+143
+
+Lehrplan GF Instrumentalunterricht
+Seite 5 / 12
+
+2. Klasse
+1.
+
+Lern ebiet: Instrumentalspiel
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Instrumentaltechnik
+
+einen instrumentaltechnischen Fortschritt von mindestens einer Kompetenzstufe e enüber dem Be inn
+der 1. Klasse vorweisen.
+
+
+
+
+
+Erarbeitun s- und Übtechniken
+
+die wesentlichsten Erarbeitun sund Übtechniken beschreiben und
+im Übprozess anwenden.
+
+
+
+
+
+Körper und Atmun
+
+ihr Instrument bzw. ihre Stimme physiolo isch an emessen betäti en.
+
+
+
+
+
+Textumsetzun
+
+einen ihrem instrumentaltechnischen
+Stand entsprechenden Notentext
+korrekt lesen, verstehen und auf
+dem Instrument wieder eben.
+
+
+
+Stilbewusstsein, Interpretation
+
+
+
+Ausdrucksfähi keit
+
+
+
+Selbstwahrnehmun
+
+
+
+die notwendi en stilistischen Grundkenntnisse in ihr Spiel einfliessen
+lassen.
+
+
+
+die von ihnen espielte Musik mit
+persönlichem Ausdruck und En aement spielen.
+
+
+
+ihrem ei enen Spiel aufmerksam zuhören und Differenzen zwischen Intention und Realisierun wahrnehmen.
+
+
+
+über ihren aktuellen technischen
+Stand und die anvisierten Lernziele
+Auskunft eben.
+
+2.
+
+Lern ebiet: Formen des Musizierens
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Stilistische Vielfalt
+
+auf die Erarbeitun von Werken aus
+unterschiedlichen Stilen und Epochen zurückblicken.
+
+
+
+Repertoireaufbau und -pfle e
+
+
+
+Zusammenspiel
+
+
+
+ein Repertoire von mindestens drei
+erarbeiteten Musikstücken vorweisen.
+
+
+
+ihrem instrumentalen Stand entsprechende Musikstücke mit ihrer
+
+144
+
+Lehrplan GF Instrumentalunterricht
+Seite 6 / 12
+
+Lehrperson und mit anderen SchülerInnen von mindestens leichem
+technischem Niveau zusammen
+spielen.
+
+
+
+
+Vorspielen
+
+in einem Ensemble/Chor/Orchester
+der Schule mitwirken.
+
+
+
+
+
+Prima Vista-Spiel
+
+vor einer schulinternen Gruppe von
+ZuhörerInnen auftreten.
+
+
+
+
+Improvisation
+
+Musikstücke auf einem für sie einfacheren Niveau (zwei Kompetenzstufen tiefer) ab Blatt spielen bzw. sin-
+
+
+
+Ste reifspiel
+
+
+
+Auswendi spiel
+
+en.
+
+
+fort eschrittenere Improvisationsauf aben lösen.
+
+
+
+komplexere ihnen bekannte Melodien nach Gehör spielen.
+
+
+
+kürzere Musikstücke im Unterricht
+auswendi vortra en.
+
+3.
+
+Lern ebiet: Instrumentenspeziﬁsche Grundla en
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Melodik
+
+komplexere Melodien ab Notentext
+sin en bzw. spielen.
+
+
+
+
+
+Harmonik
+
+Dur-, Moll-, halbtonlos pentatonische, chromatische und Ganztonleitern erkennen und auf ihrem Instrument realisieren.
+
+
+
+Intervalle aufwärts und abwärts lesend und hörend erkennen und auf
+ihrem Instrument bzw. dem Klavier
+realisieren.
+
+
+
+
+Dreiklän e erkennen und auf ihrem
+Instrument realisieren.
+
+Rhythmik
+
+
+komplexere rhythmische Muster mit
+allen Notenwerten, Pausen, Triolen,
+Punktierun en und Synkopen klatschend, sprechend und auf ihrem In-
+
+
+
+strument realisieren.
+
+Klan
+
+
+Klan farben wahrnehmen, verbal beschreiben und auf ihrem Instrument
+umsetzen.
+
+145
+
+Lehrplan GF Instrumentalunterricht
+Seite 7 / 12
+
+4.
+
+Lern ebiet: Instrumentenspeziﬁsche Kenntnisse
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+KomponistInnen, Hauptwerke
+
+die wichti sten bio rafischen Daten
+und eini e Hauptwerke der von
+ihnen espielten KomponistInnen
+
+
+
+benennen.
+
+Gattun en
+
+
+verschiedene musikalische Gattunen aus dem Repertoire ihres Instru-
+
+
+
+Historisches Umfeldwissen
+
+mentes benennen.
+
+
+zentrale Fakten der Geschichte sowie einzelne Werke der bildenden
+Kunst und Literatur aus der Zeit der
+
+
+
+Instrumentenkunde und - eschichte
+
+von ihnen erarbeiteten Musik benennen.
+
+
+die eläufi sten instrumentenspezifischen Vortra sbezeichnun en und
+Fachtermini verstehen und korrekt
+anwenden.
+
+
+
+die Entstehun und Weiterentwicklun ihres Instruments in den wesentlichen Grundzü en erklären.
+
+146
+
+Lehrplan GF Instrumentalunterricht
+Seite 8 / 12
+
+3.Klasse
+1.
+
+Lern ebiet: Instrumentalspiel
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Instrumentaltechnik
+
+über eine fort eschrittene Instrumentaltechnik (mindestens zwei
+Kompetenzstufen über dem individuellen Stand zu Be inn der 1.
+
+
+
+Erarbeitun s- und Übtechniken
+
+Klasse) verfü en.
+
+
+verschiedene Üb- und Erarbeitun stechniken beschreiben und im Üb-
+
+
+
+prozess erfol reich anwenden.
+
+Körper und Atmun
+
+
+ihren Körper und ihre Atmun bewusst und physiolo isch an emes-
+
+
+
+sen zu unsten der musikalischen
+
+Textumsetzun
+
+Aussa e einsetzen.
+
+
+einen ihrem instrumentaltechnischen
+Stand entsprechenden Notentext
+
+
+
+Stilbewusstsein
+
+korrekt lesen, verstehen und auf
+dem Instrument wieder eben.
+
+
+
+
+Interpretation
+
+über die notwendi en stilistischen
+Grundkenntnisse der für ihr Instrument wichti sten Stile und Epochen
+
+
+
+verfü en.
+Ausdrucksfähi keit
+
+
+
+für ein zu erarbeitendes Stück interpretatorische Ideen formulieren.
+
+
+
+
+
+Klan vorstellun en differenziert umo setzen.
+
+
+
+einen musikalischen Text mit per-
+
+Selbstwahrnehmun , Selbständi keit
+
+sönlichem Ausdruck und En a ement vortra en.
+
+
+Differenzen zwischen Intention und
+Realisierun beim Musizieren wahrnehmen und ihre ei ene Leistun
+beschreiben und einordnen.
+
+2.
+
+Lern ebiet: Formen des Musizierens
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Stilistische Vielfalt
+
+auf die Erarbeitun von Musik aus
+mö lichst allen fol enden Epochen
+und Stilbereichen zurückblicken:
+
+147
+
+Lehrplan GF Instrumentalunterricht
+Seite 9 / 12
+
+1. „Renaissance/Barock“
+2. „Klassik“
+3. „Romantik“
+4. „Neuere Musik in klassisch-romantischer Tradition“
+5. „Klassische Moderne“
+6. „Neue Musik nach 1945“
+7. „Jazz/Blues“
+8. „Rock/Pop“
+9. „Folk/Volksmusik“
+
+
+
+
+Repertoireaufbau und -pfle e
+
+ein Repertoire von mindestens drei
+früher erarbeiteten Musikstücken
+aus unterschiedlichen Stilen und
+Epochen vorweisen.
+
+
+
+
+
+Zusammenspiel
+
+ihrem instrumentalen Stand entsprechende Musikstücke mit ihrer Lehrperson und anderen InstrumentalpartnerInnen spielen.
+
+
+
+in einem Ensemble/Chor/Orchester
+der Schule mitwirken.
+
+
+
+
+
+Vorspielen
+
+an Musizierstunden und (z.B. im Rahmen von Ensembles) an öffentlichen
+Veranstaltun en ihrer Schule auftre-
+
+
+
+Prima Vista-Spiel
+
+ten.
+
+
+Musikstücke auf einem für sie einfacheren Niveau (zwei Kompetenzstu-
+
+
+
+Improvisation
+
+
+
+Ste reifspiel
+
+fen tiefer) ab Blatt spielen bzw. sinen.
+
+
+komplexere Improvisationsauf aben
+lösen.
+
+
+
+ihnen bekannte Melodien in den
+ihnen technisch mö lichen Tonarten
+
+
+
+Auswendi spiel
+
+
+
+Zukunftsperspektiven
+
+nach Gehör spielen und einfachere
+Melodien nachspielen.
+
+
+Musikstücke im Unterricht auswendi vortra en.
+
+
+
+über ihren aktuellen technischen
+Stand, ihre Stärken und Schwächen
+sowie über ihre weiteren Mö lichkeiten (Unterricht, Ensembles etc.)
+nach Beendi un des Grundla enfachs Auskunft eben.
+
+148
+
+Lehrplan GF Instrumentalunterricht
+Seite 10 / 12
+
+3.
+
+Lern ebiet: Instrumentenspeziﬁsche theoretische Grundla en
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Melodik
+
+
+
+
+
+Harmonik
+
+
+
+komplexere Melodien ab Notentext
+sin en bzw. spielen.
+Dreiklän e und aus ewählte Vierklän e und ihre Umkehrun en lesend und hörend erkennen und instrumental realisieren.
+
+
+
+
+Klan
+
+die harmonischen Hauptstufen erkennen.
+
+
+
+Klan farben differenziert wahrnehmen, verbal beschreiben und auf ihrem Instrument erkennbar umsetzen.
+
+4.
+
+Lern ebiet: Instrumentenspeziﬁsche Kenntnisse
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+KomponistInnen, Hauptwerke
+
+die wichti sten bio rafischen Daten
+und eini e Hauptwerke der von
+ihnen espielten KomponistInnen
+sowie enerell der für ihr Instrument
+wichti sten KomponistInnen benennen.
+
+
+
+sich über die Kenntnis eini er bedeutender Werke für ihr Instrument
+und über ein elementares historisches Umfeldwissen zu diesen Werken sowie zu den von ihnen selbst
+
+
+
+erarbeiteten Kompositionen auswei-
+
+Historisches Umfeldwissen
+
+sen.
+
+
+die für ihr Instrument zentralen Stile
+und Epochen der Musik eschichte
+benennen und zeitlich einordnen,
+ihre Hauptcharakteristika benennen
+und die bedeutendsten KomponistInnen der richti en Epoche zuordnen.
+
+
+
+
+charakteristische Werke der für ihr
+Instrument wichti sten KomponistIn-
+
+Interdisziplinäre Anknüpfun
+
+nen nach Gehör hinsichtlich Stil bzw.
+Epoche korrekt zuordnen.
+
+
+zentrale Fakten der politischen Geschichte sowie eini e Werke der
+
+149
+
+Lehrplan GF Instrumentalunterricht
+Seite 11 / 12
+
+
+
+Grundla en der Klan erzeu un
+
+Bildenden Kunst und der Literatur
+aus der Zeit der von ihnen erarbeiteten Musik benennen.
+
+
+in Bezu auf ihr ei enes Instrument
+über mathematische Grundla en der
+Musik (z.B. Intervallverhältnisse,
+Stimmun ssysteme, Fla eolett etc.)
+Auskunft eben.
+
+150
+
+Lehrplan GF Instrumentalunterricht
+Seite 12 / 12
+
+Lehrplan für das Er änzun sfach Instrumentalunterricht
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+1*
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Der Instrumentalunterricht vermittelt gemeinsam mit dem Fach Musik vertiefte Kenntnisse des
+Kulturgutes Musik, seiner theoretischen Grundlagen und seiner Geschichte mit instrumentalspeziﬁscher Akzentuierung. Durch die Auseinandersetzung mit dem sinnlich wahrnehmbaren Medium
+Musik und dessen Kontextualisierung leistet er einen wichtigen Beitrag zum Aufbau eines kulturellen und historischen Bewusstseins. Gemeinsam mit dem Grundlagenfach Musik spielt der Instrumentalunterricht eine wichtige Rolle bei der Entwicklung von Elementen der ästhetischen Bildung
+wie
+Wahrnehmung,
+Sensibilität,
+Kreativität
+und
+Urteilsvermögen.
+Der Instrumentalunterricht ist innerhalb des gymnasialen Fächerkanons in besonderer Weise in
+der Lage, intellektuelle, emotionale und motorische Kompetenzen (Kopf, Herz und Hand) zu integrieren und harmonisch zu entwickeln.
+Instrumentales Üben und Musizieren fördert die persönliche Reife (Selbstkompetenz) in Hinsicht
+auf Haltungen wie Genauigkeit, Fleiss, Durchhaltevermögen, kritische Selbstwahrnehmung, Auftrittskompetenz, Umgang mit Erfolg und Misserfolg. Der Instrumentalunterricht fördert die Entwicklung wirksamer Erarbeitungs- und Übtechniken und in besonderem Masse die Fähigkeit, länger dauernde Lernprozesse selbständig zu steuern und termingerecht zu Ende zu führen. Er fördert
+die Selbstwahrnehmung und den bewussten, physiologisch angemessenen Umgang mit Körper
+und Atmung sowohl beim Lernen als auch vor Publikum.
+Gemeinsames Musizieren in Chor, Orchester und Ensemble fördert soziale Kompetenzen wie
+aufeinander hören, führen, sich einordnen, emeinsam auf ein Ziel hin arbeiten und konstruktiv
+mit unterschiedlichen Leistun sniveaus um ehen. Die Schülerinnen und Schüler lernen das eiene Musizieren als Teil einer sinnvollen Freizeit estaltun schätzen und das Instrument in ihren Allta einzubeziehen.
+2.
+
+Beitra des Fachs zu den überfachlichen Kompetenzen
+
+Das Ergänzungsfach Instrumentalunterricht/Sologesang in seiner speziellen Form des Einzelunterrichts fördert besonders:
+Reflexive Fähigkeiten
+ Eine ganzheitliche Wahrnehmung und ein integrierendes Verständnis von intellektuellen
+Inhalten, emotionaler Erfahrung und praktischer Tätigkeit entwickeln
+*Die Schülerinnen und Schüler bele en zusätzlich drei Lektionen Musikunterricht
+
+151
+
+Lehrplan EF Instrumentalunterricht
+Seite 1 / 7
+
+Erarbeitungskompetenz
+ Einen Text detailgenau lesen, verstehen und praktisch umsetzen
+ Lernprozesse selbständig steuern
+ Mnemotechnische Kompetenzen entwickeln
+Sozialkompetenz
+ Mit anderen Menschen ein gemeinsames Projekt erarbeiten und zu einem erfolgreichen
+Ende führen
+ Sich in eine Gruppe gleichberechtigter Personen einordnen bzw. in einer hierarchisch
+organisierten Gruppe eine deﬁnierte Funktion ausüben
+ In einem Team und mit dem Publikum kommunizieren
+Sprachkompetenz
+ Sich in reflektierter Form verbal über sinnliche und emotionale Inhalte ausdrücken können
+Selbstkompetenz
+ Den eigenen Interessenshorizont erkennen und die kreative und intellektuelle Neugier
+weiterentwickeln
+ Das di erenzierende Hören und die emotionale Ausdrucksfähigkeit weiterentwickeln
+ Die eigene Körperhaltung und Atmung bewusst wahrnehmen und kontrollieren
+ Die eigenen Stärken und Schwächen erkennen und konsequent an der eigenen Weiterentwicklung arbeiten
+ Eine eigene Leistung beurteilen und mit Erfolg und Misserfolg umgehen lernen
+ Beharrlichkeit und Durchhaltevermögen entwickeln
+
+3.
+
+Leistun sbewertun
+
+Der Instrumentalunterricht erlaubt und verlangt die Bewertung zweifelsfrei individuell erbrachter Leistungen auf mehreren Ebenen: kleine Schritte (Aufgabenerfüllung von Woche
+zu Woche), länger dauernde Prozesse (Erarbeitung eines Musikstücks, der Körper- und Instrumentenhaltung, einer Spieltechnik, Entwicklung des musikalischen Ausdrucks und Stilbewusstseins etc.) sowie Resultate (schulisch organisierte Vorspiele) anhand transparenter
+und im Voraus deklarierbarer individueller Leistungsanforderungen. Die Entwicklung überfachlicher Kompetenzen und Haltungen fliesst in die Bewertung ein.
+Die Beurteilun im Bereich des Instrumentalspiels (Lern ebiete 1 und 2) orientiert sich am
+individuellen Lernfortschritt (Individualnorm), wobei bis Ende 4. Klasse mindestens die
+Kompetenzstufe 3 zu erreichen ist. In den übri en Lernbereichen orientiert sich die Bewertun
+an transparenten Erfahrun swerten (Sozialnorm). Vorspiele im Schulrahmen fliessen in die
+Beurteilun ein.
+
+152
+
+Lehrplan EF Instrumentalunterricht
+Seite 2 / 7
+
+4.
+
+Querverbindun zu anderen Fächern
+
+Der Instrumentalunterricht fördert Querverbindungen zu Fachbereichen wie Bildende
+Kunst, Literatur und Sprache, Geschichte, Geografie, Physik, Biologie und Sport, Philosophie und Religion. Als Beispiel möge die Bildende Kunst dienen: historische Parallelen,
+Schaffensprozesse von Kunstwerken (Material, Ideen, Ausführung), Formbewusstsein,
+Kommunikationsebenen, Farbbewusstsein, Fragen des gesellschaftlichen Stellenwertes
+von Kunst.
+
+153
+
+Lehrplan EF Instrumentalunterricht
+Seite 3 / 7
+
+C. Klassenlehrpläne
+4. Klasse
+Die Lerngebiete sind verbindlich. Die Grobinhalte und fachlichen Kompetenzen sind Pflicht-Optionen, aus denen die Lehrpersonen die definitive Auswahl treffen.
+Die Lerngebiete 3. und 4. ergänzen die entsprechenden Lerngebiete im Schulfach Musik nach
+instrumentenspezifischem Bedarf.
+
+1.
+
+Lern ebiet: Instrumentalspiel
+Grobinhalte
+
+Fachliche Kompetenzen
+Schülerinnen und Schüler können
+
+
+
+Instrumentaltechnik
+
+
+
+
+
+Erarbeitungs- und
+Übtechniken
+
+über eine fortgeschrittene
+Instrumentaltechnik
+(Kompetenzstufe 3) verfügen.
+
+
+
+verschiedene Erarbeitungs- und
+Übtechniken einsetzen.
+
+
+
+Körper und Atmung
+
+
+
+ihren Körper und ihre Atmung
+bewusst und physiologisch
+angemessen zugunsten der
+musikalischen Aussage
+einsetzen.
+
+
+
+Textumsetzung
+
+
+
+
+
+Stilbewusstsein
+
+einen musikalischen Text von
+fortgeschrittenem
+Schwierigkeitsgrad
+(Kompetenzstufe 3) fehlerfrei
+lesen, verstehen und umsetzen.
+
+
+
+sich über fortgeschrittene
+stilistische Kenntnisse bezüglich
+der für ihr Instrument wichtigsten
+Stile und Epochen ausweisen.
+
+
+
+Klangvorstellungen differenziert
+umsetzen.
+
+
+
+die wichtigsten der für ein zu
+erarbeitendes Musikstück
+notwendigen interpretatorischen
+Parameter formulieren.
+
+
+
+einen musikalischen Text
+stilbewusst umsetzen und die
+von ihnen gespielte Musik mit
+
+
+
+
+
+Interpretation
+
+Ausdrucksfähigkeit
+
+154
+
+Lehrplan EF Instrumentalunterricht
+Seite 4 / 7
+
+
+
+Selbständigkeit,
+Selbstwahrnehmung
+
+persönlichem Ausdruck und
+Engagement vortragen.
+
+
+2.
+
+Differenzen zwischen Intention
+und Realisierung beim Musizieren
+wahrnehmen und ihre eigene
+Leistung beschreiben und
+einordnen.
+
+Lern ebiet: Musizierpraxis
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+
+Stilistische Vielfalt
+
+auf die Vertiefun in zwei aus ewählten
+Epochen und Stilbereichen zurückblicken.
+
+
+
+Repertoireaufbau und -pflege
+
+
+
+ein vorspielreifes Repertoire von
+mindestens drei Musikstücken aus
+unterschiedlichen Stilen bzw.
+Epochen vorweisen.
+
+
+
+Zusammenspielen
+
+
+
+sich über eine fortgeschrittene
+Zusammenspielkompetenz in
+Chor/Orchester/Big Band oder
+einer Kammermusikformation
+ausweisen.
+
+
+
+Vorspielen
+
+
+
+an Musizierstunden und
+öffentlichen Auftritten ihrer Schule
+mitwirken.
+
+
+
+sich musizierend und bei Bedarf
+auch verbal an das jeweilige
+Publikum richten.
+
+
+
+Prima Vista-Spiel
+
+
+
+Musikstücke von einem für sie
+mittelschweren
+Anforderungsniveau (zwei
+Kompetenzstufen tiefer) vom Blatt
+vortragen.
+
+
+
+Improvisation
+
+
+
+verschiedene
+instrumentalspezifisch sinnvolle
+Improvi-sationsansätze und techniken erfolgreich anwenden.
+
+
+
+Stegreifspiel
+
+
+
+ihnen bekannte Melodien auf ihrem
+Instrument nach Gehör in
+verschiedenen Tonarten spielen.
+
+155
+
+Lehrplan EF Instrumentalunterricht
+Seite 5 / 7
+
+
+
+Auswendi spiel
+
+
+
+einen Teil ihres Repertoires
+auswendig vortragen.
+
+
+
+Zukunftsperspektiven
+
+
+
+über ihren aktuellen technischen Stand,
+ihre Stärken und Schwächen sowie ihre
+instrumentalen Entwicklun sperspektiven (Fortsetzun des Unterrichts, Ensembletäti keit, Musikstudium, Berufschancen etc.) nach Austritt aus der Mittelschule Auskunft eben.
+
+3.
+
+Lern ebiet: Instrumentenspeziﬁsche theoretische Grundla en
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Melodik
+
+
+
+komplexere Melodien ab Notentext
+singen und spielen.
+
+
+
+Harmonik
+
+
+
+Drei- und ausgewählte Vierklänge
+und ihre Umkehrungen lesend und
+hörend erkennen, singend und
+instrumental realisieren.
+
+
+
+die harmonischen Hauptstufen
+erkennen.
+komplexere rhythmische Muster erken-
+
+
+
+Rhythmik
+
+
+
+
+
+Klang
+
+
+
+nen und umsetzen.
+Klan farben di erenziert wahrnehmen,
+verbal beschreiben und auf ihrem Instrument klar erkennbar umsetzen.
+
+4.
+
+Lern ebiet: Vertiefen instrumentenspeziﬁscher Kenntnisse
+
+156
+
+Lehrplan EF Instrumentalunterricht
+Seite 6 / 7
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+KomponistInnen, Hauptwerke
+
+
+
+Historisches Umfeldwissen
+
+
+
+
+
+die wichtigsten biografischen
+Daten und einige Hauptwerke der
+von ihnen gespielten
+KomponistInnen sowie der für ihr
+Instrument wichtigsten
+KomponistInnen benennen
+(Repetition sowie Vertiefung in
+zwei selbst gewählten Gebieten).
+
+
+
+die für ihr Instrument zentralen
+Stile und Epochen der
+Musikgeschichte benennen und
+zeitlich einordnen und ihre
+Hauptcharakteristika benennen.
+
+
+
+die bedeutendsten
+KomponistInnen der richtigen
+Epoche zuordnen (Repetition
+sowie Vertiefung in zwei selbst
+gewählten Gebieten).
+
+
+
+charakteristische Werke der für ihr
+Instrument wichtigsten
+KomponistInnen nach Gehör
+hinsichtlich Stil bzw. Epoche
+korrekt zuordnen (Repetition sowie
+Vertiefung in zwei selbst gewählten
+Gebieten).
+
+Instrumentenkunde und geschichte
+
+157
+
+Lehrplan EF Instrumentalunterricht
+Seite 7 / 7
+
+Lehrplan für das Grundla enfach Italienisch
+
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+3
+
+3
+
+3
+
+3
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Der Italienischunterricht macht den Schülerinnen und Schülern Sprache als Erkenntnismittel,
+Kommunikationsmittel und als künstlerisches Ausdrucksmittel bewusst. Er trä t dazu bei,
+Persönlichkeiten heranzubilden, die kompetent, selbstkritisch und verantwortun sbewusst mit
+Sprache und mit Menschen fremder Kulturen um ehen. Der Italienischunterricht vermittelt
+mehr als die vier Grundferti keiten (Hör- und Leseverstehen, mündlicher und schriftlicher Ausdruck). Die Schülerinnen und Schüler entwickeln ihre ästhetische Wahrnehmun s- und Urteilsfähi keit in der kreativen Auseinandersetzun mit literarischen respektive nicht-literarischen Texten sowie im Dialo mit anderen Kunst- und Kulturformen. Am Ende des Lehr an es
+verfü en sie über erweiterte Sprachkenntnisse sowie über eine interkulturelle Kompetenz, die
+es ihnen ermö lichen, mit Menschen italienischer Sprache zu kommunizieren. Diese Kompetenz
+erleichtert den Austausch und die Zusammenarbeit besonders in den Bereichen Bildun und
+Arbeit innerhalb und ausserhalb der Landes renzen. Italienisch ist eine der vier Landes- und
+Amtssprachen der Schweiz. Somit leistet der Italienischunterricht einen wesentlichen Beitra
+zur mehrsprachi en und kulturell vielfälti en Identität unseres Landes. Er fördert das Interesse,
+die Neu ierde und die Sensibilität für die italienischsprachi en Landesre ionen und die in der
+anzen Schweiz wohnhaften italienischsprachi en Menschen. Fremdsprachen- und Literaturunterricht le en überdies den Grundstein für ein an emessenes Verständnis der komplexen
+Strukturen Italiens und der historisch bedeutsamen Rolle des Italienischen als einer europäischen Kultursprache. Somit trä t der Italienischunterricht zur all emeinen Studierfähi keit bei.
+
+2. Überfachliche Kompetenzen
+Das Grundla enfach Italienisch fördert besonders:
+Reflexive Fähi keiten
+
+
+Sprache als Mittel zu Reflexion der ei enen und anderer Identitäten und Normen erkennen
+
+
+
+Die ei ene Fremdsprachenkompetenz reflektieren und einschätzen
+
+
+
+Das ei ene Lernen planen
+
+
+
+Erkenntnisse aus verschiedenen Fächern in einen lo ischen Zusammenhan brin en
+
+158
+
+Lehrplan GF Italienisch
+
+Sozialkompetenz
+
+
+Sprache als Kommunikationsmittel sozialen Handelns erkennen
+
+
+
+Ge enüber anderen Sprachen und Kulturen offen sein
+
+
+
+Zur Zusammenarbeit im Team und zur Übernahme von Verantwortun bereit sein
+
+Sprachkompetenz
+
+
+Sich in einer Fremdsprache ausdrücken und verständi en
+
+
+
+Die Sprach- und Fremdsprachenkompetenz kontinuierlich erweitern und vertiefen
+
+
+
+Ein Sprachbewusstsein entwickeln
+
+
+
+Ein ver leichendes Sprachdenken aufbauen
+
+Praktische Fähi keiten und IKT-Kompetenzen
+ Wörterbücher und Lexika nutzen
+
+
+Korrekt mit Quellen und Medienerzeu nissen um ehen
+
+
+
+Recherchen und Texterfassun mittels Computer durchführen
+
+
+
+Den Computer als Schreib- und Präsentationsmedium versiert einsetzen
+
+
+
+Kritisch und bewusst die neuen Medien und Informationstechnolo ien nutzen
+
+Interessen
+ Ein Interesse für Literatur und Kultur sowie esellschaftliche und politische Aspekte
+und Zusammenhän e entwickeln
+
+
+3.
+
+Ein Interesse für den Austausch mittels einer Fremdsprache entwickeln
+
+Querverbindun en zu verschiedenen Fächern, wie Geschichte, Geo raphie, Deutsch,
+andere Fremdsprachen, Musik
+
+Deutsch, Französisch, Spanisch, En lisch, moderne Sprachen, Latein, Griechisch, Russisch: literarische Epochen, literarische Gattun en (z. B. das Sonett), literarischer Transfer, Intertextualität, für mehrere Sprach- und Kulturräume esellschaftlich oder historisch relevante Themen (z.
+B. Ju end, Zweiter Weltkrie , Industrialisierun , Emi ration, Amerika, Renaissance), Mehrsprachi keit der Schweiz, Sprachver leich (z. B. Vokabular, Etymolo ie, falsi amici, Syntax), Film
+Geschichte: Epochen und historische Erei nisse (z. B. Römer, Kaiser und Päpste,
+Aufklärun , Italienische Eini un , Weltkrie e, Kolonialismus)
+Geo raﬁe: Industrialisierun , Kolonialismus, Vulkanismus, Erdbeben, Emi ration
+Philosophie: Italienischsprachi e Philosophen, Renaissance, Machiavelli
+Psycholo ie: Psycholo ische Interpretation von literarischen Texten, Svevo, Trieste
+(Freud)
+
+159
+
+Lehrplan GF Italienisch
+
+Reli ion: Kirchen eschichte, reli iöse Darstellun en und Fra estellun en in der Literatur
+und im Film, Stellenwert der Reli ion in der heuti en italienischen Gesellschaft (Bräuche,
+Traditionen, Dante)
+Bildnerisches Gestalten: Kunst eschichte, Text-Bild-Beziehun , Film eschichte und
+Filmanalyse, Architektur, Desi n, Made in Italy
+Musik: Sprache und Vokabular der Musik, vertonte Literatur (Libretti (z. B. Aida, Ri oletto,
+Don Giovanni), Musik eschichte, Oper
+Wirtschaft und Recht: Armut, Emi ration, aktuelle wirtschaftliche La e, Banksprache und
+italienische Konzerne (Benetton, Fiat)
+Mathematik, Physik, Chemie, Biolo ie: Lektüre von Texten mit naturwissenschaftlichem
+Bezu (z. B. Majorana, Volta, Leonardo da Vinci), Darstellun naturwissenschaftlicher
+Phänomene in literarischen Texten
+Sport: Vokabular des Körpers und der Spielre eln, Calcio (Sprache, Phänomenolo ie und
+Mentalität)
+Literarisches Schreiben: Erzählsituationen, narrative und dramatur ische Struktur, Rhetorik,
+literarische Gattun en, kreativer Um an mit Sprache
+
+160
+
+Lehrplan GF Italienisch
+
+C. Klassenlehrpläne
+1. Klasse
+Niveau: A1-A2
+1. Lern ebiet: Sprache und Sprachreflexion
+
+Grobinhalte Grammatik
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ diese rundle enden Bereiche des
+
+Elementare morpholo ische und
+syntaktische Strukturen und Re eln,
+
+rammatikalischen Basiswissens an-
+
+z.B. Verbformen des Präsens, des
+
+wenden.
+
+passato prossimo und des imperfetto, Pluralbildun der Artikel, Nomen und Adjektive
+
+Grobinhalte Wortschatz
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ Allta ssituationen mit Hilfe eines
+
+Grundwortschatz
+
+aus ewählten und be renzten Vokabulars problemlos meistern.
+
+
+ihren Grundwortschatz zu ausewählten Wortfeldern wie Allta ,
+Beruf, Freizeit, Reisen etc. in
+selbständi er Arbeit festi en und erweitern.
+
+
+
+Grobinhalte Sprachreflexion
+
+
+1000 Wörter (A1-A2) anwenden.
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ die rundle enden Re eln der Kom-
+
+Soziolin uistische Normen
+
+munikation (Anreden, Be rüssen,
+
+
+Übersetzen
+
+Duzen und Siezen, mit Ausnahme
+des höflichen Imperativs, usw.) in All-
+
+
+
+Ver leichende Sprachanalyse
+
+ta ssituationen adäquat umsetzen.
+
+
+einfache Sätze aus ihrer Muttersprache ins Italienische übersetzen.
+
+
+
+relevante Gemeinsamkeiten und Unter- schiede zwischen Mutter- und
+Zielsprache erkennen.
+
+161
+
+Lehrplan GF Italienisch
+
+2. Lern ebiet: Kommunikation
+Grobinhalte
+
+
+
+Fachliche Kompetenzen
+
+Hören: einfache Texte, Allta ssituati-
+
+Die Schülerinnen und Schüler können
+ einfache Texte (im Lehrmittel) ver-
+
+onen, Unterricht
+
+stehen und deren Inhalt wieder e-
+
+Lesen: einfache Texte, Allta ssituati-
+
+ben.
+
+
+onen
+
+
+Sprechen: Rollenspiele, Unterrichts-
+
+
+
+Schreiben: z.B. Dialo e, Postkarten
+
+einfache Anweisun en und Erklärunen verstehen sowie Allta s e-
+
+espräch
+
+sprächen fol en.
+
+
+einfache Texte (Speisekarten, Fahrpläne, Mitteilun en und Wetterbericht, einfache literarische Texte, z.B.
+
+Mafia, amore e polizia) phonetisch
+korrekt vorlesen und verstehen.
+
+
+sich kurz vorstellen und einfache Allta s espräche führen.
+
+
+
+Personen und Situationen in einfachen Worten an emessen beschreiben.
+
+
+
+kurze Texte verfassen (z.B. Postkarten und Dialo e); Personen und Situationen in einfachen Worten an emessen beschreiben.
+
+3. Lern ebiet: Literatur und Kultur
+Grobinhalte
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ einfache Texte verstehen und deren
+
+Lesestrate ien: einfache zeitenössische Texte aus dem Lehrmit-
+
+Inhalt wieder eben; s. auch 2. Lern-
+
+tel und didaktisierte Texte
+
+
+ebiet, Lesen.
+
+
+La civiltà italiana
+
+die italienischsprachi en Gebiete
+der Schweiz benennen und die
+Wichti keit dieser Gebiete resp. der
+italienischen Sprache für die
+Schweiz erkennen.
+
+
+
+elementare eo raphische Kenntnisse der Südschweiz und Italiens
+(Re ionen, Provinzen, Städte, Flüsse
+usw.) anwenden.
+
+
+
+je nach persönlichem Interesse über
+unterschiedliche Aspekte der italienischsprachi en Welt (Musik, Kunst,
+Architektur, Geo raphie, Land und
+
+162
+
+Lehrplan GF Italienisch
+
+Leute usw.) elementar Auskunft eben.
+
+
+den Inhalt aus ewählter stufen erechter Canzoni und Filmsequenzen
+im Grossen und Ganzen verstehen.
+
+163
+
+Lehrplan GF Italienisch
+
+2. Klasse
+Niveau: A1-A2
+1.
+
+Lern ebiet: Sprache und Sprachreflexion
+
+Grobinhalte Grammatik
+
+
+Fachliche Kompetenzen
+
+Weiterführende morpholo ische und
+
+Die Schülerinnen und Schüler können
+ anspruchsvollere rammatikalische
+
+syntaktische Strukturen und Re eln,
+
+Kenntnisse anwenden.
+
+z.B. Anwendun des imperfetto, pas-
+
+sato prossimo und trapassato prossimo, Formen und Gebrauch des futuro und des condizionale, Passiv,
+Pronomen, Adjektiv und Adverb
+Grobinhalte Wortschatz
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ einfache Re eln der Wortbildun in
+
+
+
+Grund- und Aufbauwortschatz
+
+
+
+Klassenvokabular (besonders im Zusammenhan mit Lektüre)
+
+die Praxis umsetzen.
+
+
+Be riffe einfach umschreiben.
+
+
+
+aus ewählte typische Redewendun-
+
+
+
+2000 Wörter aktiv und korrekt an-
+
+en verwenden.
+wenden.
+
+Grobinhalte Sprachreflexion
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ Wörterbücher (auch elektronische)
+
+Einführun in den Gebrauch von
+Hilfsmitteln
+
+
+
+Wortfeldarbeit
+
+
+
+Übersetzen
+
+kompetent verwenden.
+
+
+semantische Strate ien (Synonyme,
+Antonyme, Wortfamilien usw.) zur
+Festi un und Erweiterun ihres
+Wortschatzes entwickeln und einsetzen.
+
+
+
+anspruchsvollere Sätze aus ihrer
+Muttersprache ins Italienische übersetzen.
+
+2. Lern ebiet: Kommunikation
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+164
+
+Lehrplan GF Italienisch
+
+
+
+
+
+Hören: Dialo e und Ori inalaussaen oder aus ewählte Canzoni bzw.
+Filme, komplexere Unterrichtsspra-
+
+
+
+
+im Wesentlichen verstehen.
+
+
+zunehmend zusammenhän end
+
+che
+
+sprechen, sich spontan unterhalten,
+
+Sprechen: Rollenspiele, Unterrichts-
+
+sich vorstellen, über Hobbys, Inte-
+
+espräch, erste einfache Vorträ e
+
+ressen und Erfahrun en sprechen,
+
+Lesen: vereinfachte und einfache
+
+kurze Geschichten erzählen.
+
+
+Texte
+
+
+aus ewählte einfachere Dokumente
+
+einfachere Referate zu verschiede-
+
+Schreiben: Briefe, E-Mails (Privatkor-
+
+nen Themen halten, u.a. zu wichti en
+
+respondenz) sowie Zusammenfas-
+
+Namen und Be riffen der italienisch-
+
+sun en und Stellun nahmen
+
+sprachi en Welt (Politik, Mode, Gesellschaft, Kunst, Film, Wirtschaft
+usw.).
+
+
+den Inhalt von Büchern und Filmen
+zusammenfassend wieder eben und
+die ei ene Meinun dazu äussern.
+
+
+
+Kurz eschichten, kleine Romane, Artikel aus Zeitun en und Zeitschriften
+verstehen.
+
+
+
+Texte zu vertrauten Themen verfassen.
+
+3.
+
+Lern ebiet: Literatur und Kultur
+
+Grobinhalte
+
+
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ Fi uren und ihre Beziehun en unter-
+
+Literatur eschichte: didaktisierte
+Texte und Kurz eschichten in Ori i-
+
+einander analysieren, Handlun smo-
+
+nalfassun , z.B. Calvino
+
+tive und deren Konsequenzen für die
+
+Aus ewählte literatur eschichtliche
+
+Handlun erklären.
+
+
+Kenntnisse
+
+
+La civiltà italiana
+
+erste wichti e Namen der italienischsprachi en Literatur einordnen.
+
+
+
+esellschaftliche und kulturelle Themen der Südschweiz und Italiens besprechen und dazu eine ei ene Meinun äussern.
+
+
+
+zu eini en bedeutenden Vertretern
+der italienischen Musik und des italienischen Films einen persönlichen
+Bezu herstellen und zum Ausdruck
+brin en.
+
+165
+
+Lehrplan GF Italienisch
+
+3.Klasse
+Niveau: A2-B1
+1.
+
+Lern ebiet: Sprache und Sprachreflexion
+
+Grobinhalte Grammatik
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ vertiefte rammatikalische Kennt-
+
+Komplexere morpholo ische und
+syntaktische Strukturen und Re eln,
+
+nisse anwenden.
+
+z.B. Formen und Anwendun des
+
+con iuntivo und concordanza dei
+tempi
+
+Grobinhalte Wortschatz
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ nebst dem Grundwortschatz einen
+
+Themen- und textbezo ener Aufbauwortschatz
+
+erweiterten Wortschatz zu aus-
+
+
+
+Wortfamilien
+
+ewählten Bereichen anwenden und
+
+
+
+Synonyme und Antonyme
+
+diesen selbständi festi en.
+
+
+2500 Wörter (B1) aktiv und korrekt
+anwenden.
+
+Grobinhalte Sprachreflexion
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ verschiedene Sprachebenen identi-
+
+Stil und Re ister
+
+fizieren.
+
+
+
+
+Verwendun von Hilfsmitteln
+
+ewisse Abweichun en von der
+Standardsprache erkennen.
+
+
+
+Übersetzen
+
+
+
+sich notwendi e Informationen aus
+
+
+
+komplexe Sätze aus der Mutterspra-
+
+ver-schiedenen Quellen beschaffen.
+che ins Italienische übersetzen.
+
+166
+
+Lehrplan GF Italienisch
+
+2.
+
+Lern ebiet: Kommunikation
+
+Grobinhalte
+
+
+
+Fachliche Kompetenzen
+
+Hören: Ori inalbeiträ e (Radio- oder
+
+Die Schülerinnen und Schüler können
+ den Gesprächen und Gedan-
+
+Fernsehnachrichten) oder Spielfilme
+
+ken än en von Muttersprachlichen
+
+Sprechen: Diskussionen, Vorträ e zu
+
+im Wesentlichen fol en und sie sinn-
+
+literarischen und nicht-literarischen
+
+
+emäss verstehen.
+
+
+Themen
+
+äussern.
+
+Lesen: verschiedene Text attun en
+
+
+(Novellen, Kurz eschichten, Romane, Theaterstücke, Lyrik, Opernli-
+
+sich zu diversen Themen äussern
+(Vorbereitun auf eine allfälli e Ma-
+
+bretti)
+
+
+spontan und klar die ei ene Meinun
+
+turitätsprüfun ).
+
+Schreiben: unterschiedliche Textsor-
+
+
+
+Texte lesen und verstehen.
+
+ten, z.B. ar umentative und fiktionale
+
+
+
+sich selbständi mit ersten individuellen Lektüren auseinandersetzen
+
+Texte, Schreibstrate ien
+
+(Vorbereitun auf eine allfälli e Maturitätsprüfun ).
+
+
+Briefe, Buchbesprechun en und
+kürzere Aufsätze verfassen.
+
+3.
+
+Lern ebiet: Literatur und Kultur
+
+Grobinhalte
+
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ einen an emessenen Fachwort-
+
+Methoden der Literaturanalyse und
+interpretation
+
+schatz einsetzen, um literarische
+
+Grundbe riffe der Literaturanalyse,
+
+Werke zu analysieren und zu inter-
+
+z.B. Fi ur, Erzählsituation, elementare
+
+pretieren.
+
+
+rhetorische Fi uren
+
+
+tion, Erzählsituation eines literari-
+
+Erzählun en, Romane des 20. bis 21.
+
+schen Textes analysieren und deren
+
+Jahrhunderts mittleren Schwieri -
+
+Bedeutun erklären.
+
+
+keits rades z.B. Ginzbur , Moravia,
+Benni, Pirandello, Baricco
+
+
+Handlun sablauf, Fi urenkonstella-
+
+Literatur eschichte: Kurztexte,
+
+sich selbständi mit einem literarischen Werk auseinandersetzen.
+
+
+
+La civiltà italiana
+
+eini e wichti e Autorinnen und Autoren resp. Werke des 20. und 21.
+Jahrhunderts benennen, verstehen
+und einordnen.
+
+
+
+aus ewählte Momente der Geschichte der Südschweiz und Italiens
+erklären.
+
+
+
+sich die Bedeutun der italienischen
+Einwanderun und deren Auswirkunen auf die Schweizer Gesellschaft
+
+167
+
+Lehrplan GF Italienisch
+
+bewusst machen.
+
+
+sich zum Inhalt von Zeitun sartikeln,
+
+Canzoni, Filmen etc. äussern und
+dazu Stellun nehmen.
+
+168
+
+Lehrplan GF Italienisch
+
+4. Klasse
+Niveau: B1-B2
+1.
+
+Lern ebiet: Sprache und Sprachreflexion
+
+Grobinhalte Grammatik
+
+
+Fachliche Kompetenzen
+
+Komplexe morpholo ische und syn-
+
+Die Schülerinnen und Schüler können
+ selbständi die Re eln der italieni-
+
+taktische Strukturen und Re eln, z.B.
+
+schen Sprache repetieren, auch im
+
+Nebensatzsyntax, Infinitivstrukturen,
+
+Hinblick auf die Maturitätsprüfun en.
+
+das Verb und seine Er änzun en
+Grobinhalte Wortschatz
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ ihren Wortschatz selbständi festi-
+
+
+
+Erweiterter Wortschatz
+
+
+
+Vernetzun des Wortschatzes, z.B. in
+
+en und vertiefen, auch im Hinblick
+auf die Maturitätsprüfun en.
+
+Wortfamilien, Synonyme und Antonyme, Definitionen, Paraphrasen etc.
+
+
+
+den Wortschatz differenzieren und
+den neu erlernten Wortschatz anwenden.
+
+
+
+mit Hilfe des bestehenden Wortschatzes Wörter der leichen Wortfamilie erschliessen.
+
+
+
+mindestens 3000 Wörter (B2) aktiv
+und korrekt anwenden.
+
+Grobinhalte Sprachreflexion
+
+
+Stil und Re ister
+
+
+
+Selbstkorrektur
+
+
+
+Rhetorik
+
+
+
+Übersetzen
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ unterschiedliche Sprachebenen
+identifizieren.
+
+
+Fehler in ihren Sprachstrukturen erkennen und verbessern.
+
+
+
+ebräuchliche rhetorische Abweichun en von der Standardsprache
+erkennen.
+
+
+
+Sätze auf dem Schwieri keitsniveau
+einer Maturitätsprüfun aus ihrer
+Muttersprache ins Italienische übersetzen.
+
+169
+
+Lehrplan GF Italienisch
+
+2.
+
+Lern ebiet: Kommunikation
+
+Grobinhalte
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ re ional oder dialektal efärbtes Ita-
+
+Hören: authentische, relativ schnell
+esprochene Redebeiträ e, kom-
+
+lienisch identifizieren.
+
+plexe Präsentationen
+
+
+
+
+Sprechen: Redebeiträ e zu ver-
+
+ehend mühelos fol en.
+
+schiedenen all emeinen und literari
+
+schen bzw. kulturellen Themen, z.B.
+
+
+
+
+schen Themen
+Lesen
+
+
+
+Schreiben: Aufsätze, Erörterun en,
+
+das Unterrichts espräch über anspruchsvollere Themen verstehen.
+
+(Maturalektüre) und nicht-literari
+
+län ere, komplexe Präsentationen
+verstehen.
+
+Gespräch mit Italienischsprachi en,
+komplexere Vorträ e zu literarischen
+
+authentischen Redebeiträ en weit-
+
+sich sach-, adressaten- und situations erecht ausdrücken.
+
+
+
+die ei ene Meinun und Gefühle
+spontan und fliessend äussern.
+
+Kommentare, Stellun nahmen, Briefe
+
+
+sich zu diversen Themen ewandt
+und kompetent äussern.
+
+
+
+sich mittels individueller Lektüren
+selbständi auf allfälli e Maturitätsprüfun en vorbereiten.
+
+
+
+aus ewählte Texte früherer Epochen
+(mit Hilfsmitteln) selbständi lesen
+und zusammenfassen.
+
+
+
+komplexe, län ere Texte verfassen,
+auch als Vorbereitun auf die schriftlichen Maturitätsprüfun en.
+
+3.
+
+Lern ebiet: Literatur und Kultur
+
+Grobinhalte
+
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+ aus ewählte Ansätze der Textinter-
+
+Methoden der Literaturanalyse und
+interpretation
+
+
+
+Literatur eschichte: Texte aller Gattun en, auch aus Epochen vor dem
+
+pretation anwenden.
+
+
+sche Mittel identifizieren.
+
+20. Jahrhundert (exemplarisch), z.B.
+
+
+Dante, Goldoni, Manzoni
+
+
+
+wesentliche stilistische und rhetoriTexte aus Epochen vor dem 20.
+
+Literatur- bzw. kultur eschichtlicher
+
+Jahrhundert anhand von charakteris-
+
+Kontext
+
+tischen Themen und Ausdrucksmit-
+
+La civiltà italiana: typische kulturelle
+
+teln erkennen und analysieren.
+
+Ge ebenheiten der italienischspra-
+
+
+
+den literatur- bzw. kultur eschichtli-
+
+chi en Welt, z.B. Stereotypen der
+
+chen Kontext eines Textes mit ei e-
+
+italianità, Einwanderun ; wichti e
+
+nen Worten wieder eben und den
+
+Epochen der italienischen Ge-
+
+Bezu zum Text erläutern.
+
+
+schichte, z.B. Rinascimento,
+
+170
+
+aus ewählte Aspekte der
+
+Lehrplan GF Italienisch
+
+Risor imento, Questione Meridionale, Fascismo, Berlusconismo
+
+italienischsprachi en Welt kontextualisieren und erörtern, z.B. in den Bereichen Kunst, Architektur, Film (bedeutende Re isseure), Musik.
+
+171
+
+Lehrplan GF Italienisch
+
+Lehrplan für das Grundla enfach Mathematik mit basalen Kompetenzen
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+4
+
+3
+
+3
+
+4
+
+B. Didaktische Konzeption
+1.
+
+Überfachliche Kompetenzen
+
+Das Grundla enfach Mathematik fördert besonders:
+Reflexive Fähi keit
+ Können ausdauernd, konzentriert und zuverlässi arbeiten, und sie wissen um die Notwendi keit Wissenslücken immer sofort zu schliessen.
+
+
+Können den Grad an Sicherheit von Aussa en kritisch beurteilen. Insbesondere ist
+ihnen klar, wie Vermutun en entstehen und überprüft werden können, was beweisende
+und widerle ende Ar umente sind und dass die Sicherheit von Aussa en stets relativ
+zu den im System vereinbarten Axiomen und Re eln sind. In diesem Sinne sind sie wissenschaftlichem Denken verpflichtet.
+
+Sozialkompetenz
+ Gehen vorurteilslos auf Ar umente anderer ein und kontrastieren sie kritisch mit ihrem
+ei enen Denken. Es ist überdies ihr Anlie en, andere bei der Suche nach Einsicht und
+wichti en Erkenntnissen tatkräfti zu unterstützen.
+Sprachkompetenz
+ Beherrschen die universelle, unzweideuti e und stren formalisierte Sprache der Mathematik und tra en damit zur Vermeidun von Missverständnissen und zur reibun slosen Verständi un in der wissenschaftlichen Welt bei.
+
+
+Sind in der La e, Um an ssprache in Formelsprache umzuwandeln und korrekt und
+verständlich über abstrakte Sachverhalte zu sprechen.
+
+IKT-Kompetenz
+ Setzen unterstützende Technolo ie ein, wann immer das sinnvoll ist. Der Einsatz von
+Informatikmitteln (z.B. rafikfähi e Taschenrechner, Computer Al ebra Systeme), von
+Formelsammlun en und von Al orithmen für numerische Verfahren und zu Simulationszwecken sind in allen mathematischen Themen inte rierender Bestandteil.
+
+Interesse
+ Erleben die Mathematik als Problemlösun smethode, als Instrument zur Modellierun
+
+172
+
+Lehrplan GF Mathematik
+
+von Ausschnitten der Wirklichkeit, als Wissenschaft zur Erarbeitun von Lösun en zu
+Praxisproblemen und als ästhetisches Prinzip. Sie be e nen der Mathematik mit Interesse, schon deswe en, weil sie um die Bedeutun wissen.
+
+
+Sind bereit, sich auf Probleme einzulassen und die mit Einfallsreichtum, Beharrlichkeit
+und Selbstvertrauen zu lösen.
+
+2.
+
+Querverbindun zu anderen Fächern
+
+Die Querverbindun en zwischen Mathematik und allen Naturwissenschaften sind zahllos; überall kommen mathematische Formalisierun en, Modellbildun en, Simulationen und Berechnunen zur Anwendun . Beispiele: Datenanalyse, Re ression, Schwin un en, Optimierun , Wachstum und Zerfall, Reaktionskinetik, CAD oder dynamische Systeme. Auch zu nicht-naturwissenschaftlichen Fächern ibt es vielfälti e Querbezü e. Beispiele: Töne und Klan synthese, Kunst
+und Architektur, Darstellun räumlicher Objekte, Statistische Analysen, Grammatiken, Lo ik und
+Philosophie, historisch-ori inale Be e nun en oder Al orithmen in den unterschiedlichsten
+Bereichen.
+
+173
+
+Lehrplan GF Mathematik
+
+C. Klassenlehrpläne
+1. Klasse
+1.
+
+Lern ebiet: Zahlen
+
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+
+
+Zahlbereiche
+
+Resultate mit Überschla srechnun en schätzen, mit sinnvoller
+Genaui keit an eben und auf
+Plausibilität prüfen.
+
+
+
+natürliche, anze, rationale, irrationale und reelle Zahlen erkennen
+und unterscheiden.
+
+
+
+einfache mathematische Symbole
+korrekt anwenden.
+
+
+
+Primzahlen
+
+definieren, was Primzahlen sind
+und die wichti sten Ei enschaften
+von Primzahlen benennen.
+
+
+Irrationalität
+
+zei en, dass es irrationale Zahlen ibt
+und diese als nichtabbrechende, nichtperiodische Dezimalzahlen charakterisieren.
+
+Aus der Bezirksschule:
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+Zahlen
+
+
+
+einfache Kopfrechnun en ausführen und beherrschen die Klammerre eln.
+
+
+
+einfache Rechnun en mit Brüchen
+(+,-,∙,:) ausführen.
+
+
+
+einfache Prozentauf aben lösen
+und den direkten Dreisatz
+
+174
+
+Lehrplan GF Mathematik
+
+anwenden.
+
+
+einfache lo ische Ar umentationen über natürliche, anze, rationale, irrationale und reelle Zahlen
+(z.B. Teilbarkeit, erade/un erade
+rösser/kleiner) führen.
+
+2.
+
+Lern ebiet: Funktionen
+
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+Der Be riff der
+
+
+
+„Funktion“
+
+
+erklären, was man unter einer
+
+unterschiedliche
+
+Funktion versteht.
+
+Schreibweisen von
+
+einfache Merkmale eines Graphen
+
+Funktionszuordnun-
+
+erkennen (Nullstellen, y-Achsen-
+
+en benutzen.
+
+abschnitt, Positivität/Ne ativität,
+
+
+
+
+
+
+Funktionen auswer-
+
+Monotonie, Symmetrien).
+
+ten und rafisch dar-
+
+erklären, welche formalen Verän-
+
+stellen.
+
+derun en des Funktionsterms welche Veränderun en des Graphen
+nach sich ziehen.
+
+
+insbesondere die Notation y=f(x)
+korrekt verwenden.
+
+
+
+das zweidimensionale kartesische
+Koordinatensystem korrekt benutzen.
+
+
+
+eine Funktion raphisch darstellen
+(mithilfe einer Wertetabelle).
+
+
+
+die Termdarstellun einer Funktion
+anhand des Graphen rekonstruieren (nur in einfachen Fällen).
+
+
+Lineare Funktionen
+
+lineare Funktionen
+als Geraden rafisch
+darstellen.
+
+
+
+die Stei un und den
+Stei un swinkel einer Geraden an eben.
+
+
+
+die Gleichun der
+Geraden aufstellen,
+wenn zwei Punkte
+oder ein Punkt und
+
+175
+
+Lehrplan GF Mathematik
+
+die Stei un
+
+e e-
+
+ben sind.
+
+
+Quadratische
+Funktionen
+
+quadratische Funktionen als Parabeln
+rafisch darstellen.
+
+
+
+den Scheitelpunkt
+einer Parabel bestimmen.
+
+
+
+die Gleichun en verschobener, axial estreckter und espie elter Parabeln
+aufstellen.
+
+3.
+
+Lern ebiet: Gleichun en
+
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+Gleichun en
+
+
+
+erklären, was man unter einer Lö-
+
+und Glei-
+
+sun einer Gleichun (auch mit
+
+chun ssys-
+
+mehreren Unbekannten) versteht
+
+teme
+
+und Lösun en rechnerisch nachprüfen.
+
+
+erklären, was man unter einer Lösun eines Gleichun ssystems
+versteht und Lösun en rechnerisch nachprüfen
+
+
+
+verschiedene Typen von Gleichun en unterscheiden.
+
+Lineare Glei-
+
+
+
+chun en
+
+eei nete in Texten vorlie ende
+Problemstellun en durch Gleichun en formalisieren und lösen.
+
+Lineare Glei-
+
+
+
+lineare Gleichun en lösen.
+
+
+
+das Prinzip der Elimination von
+
+
+
+Gleichun en und
+
+chun ssys-
+
+Unbekannten in Gleichun ssys-
+
+Gleichun ssysteme
+
+teme
+
+teme erläutern
+
+äquivalent umfor-
+
+lineare 2x2-Gleichun ssysteme
+
+men.
+
+
+
+mit verschiedenen Methoden lö-
+
+
+
+
+
+Methoden zur Lö-
+
+sen (z.B. Gleichsetzun smethode,
+
+sun linearer Glei-
+
+Substitutionsmethode, Additions-
+
+chun ssysteme er-
+
+methode) und diese miteinander
+
+klären und anwen-
+
+ver leichen.
+
+den.
+
+lineare 2x2-Gleichun ssysteme
+
+176
+
+
+
+lineare
+
+Lehrplan GF Mathematik
+
+
+
+eometrisch interpretieren und
+
+Gleichun ssysteme
+
+ihre Lösun smen en rafisch dar-
+
+mit drei Unbekann-
+
+stellen.
+
+ten auflösen und e-
+
+die Lösbarkeit von linearen Glei-
+
+ometrisch interpre-
+
+chun ssystemen untersuchen.
+
+tieren.
+
+
+
+eei nete in Texten vorlie ende
+Problemstellun en durch lineare
+Gleichun ssysteme formalisieren
+und lösen.
+
+Quadratische
+
+
+
+Gleichun en
+
+quadratische Gleichun en mit ver-
+
+
+
+quadratische Glei-
+
+torzerle un , Auflösun sformel)
+
+chun ist.
+
+und diese miteinander ver leichen
+
+
+
+in Bezu auf ihre Effizienz.
+
+
+einen quadratischen
+Term in Linearfakto-
+
+die Anzahl der Lösun en einer
+quadratischen Gleichun bestim-
+
+
+
+erklären, was eine
+
+schiedenen Methoden lösen (Fak-
+
+ren zerle en.
+
+
+die Lösun en der
+
+men.
+
+quadratischen Glei-
+
+einfache Gleichun en mit Wurzel-
+
+chun in Zusammen-
+
+und Bruchtermen lösen und
+
+han mit den Null-
+
+Scheinlösun en erkennen.
+
+stellen der quadratischen Funktion brinen.
+
+4.
+
+Lern ebiet: Geometrie
+
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+Strahlensätze
+
+
+
+in entsprechenden eometrischen
+
+und Ähnlich-
+
+Fi uren die Strahlensätze oder
+
+keit
+
+Ähnlichkeit erkennen und anwenden.
+
+Ähnlichkeit
+
+
+
+
+den Unterschied zwischen Ähn-
+
+
+
+die bestimmten Ele-
+
+lichkeit und Kon ruenz erklären.
+
+mente einer zentri-
+
+in entsprechenden eometrischen
+
+schen Streckun
+
+Fi uren die Strahlensätze oder
+Ähnlichkeit erkennen und anwenden.
+
+nennen.
+
+
+mit Hilfe von ähnlichen Dreiecken Beweise führen.
+
+177
+
+Lehrplan GF Mathematik
+
+Aus der Bezirksschule:
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+Satz de Pytha-
+
+
+
+oras
+
+den Satz des Pytha oras erklären
+und anwenden.
+
+2. Klasse
+1.
+
+Lern ebiet: Zahlen
+
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+Potenz esetze
+
+
+
+die Potenz esetze in einfachen
+
+
+
+Beispielen anwenden.
+
+die Grundrechenoperationen und die
+Potenz esetze zur
+Umformun von Termen anwenden.
+
+
+
+die Wirkun von rationalen Exponenten
+in Potenzen erklären.
+
+Lo arithmen
+
+
+
+
+erklären, wie der Lo arithmus defi-
+
+
+
+Lo arithmus esetze
+
+niert ist.
+
+anwenden und Lo a-
+
+die Lo arithmus esetze in einfa-
+
+rithmen zu beliebi-
+
+chen Beispielen anwenden.
+
+en Basen berechnen.
+
+2.
+
+Lern ebiet: Funktionen
+
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+Funktionsberiff all emein
+
+
+
+Funktionale Zuordnun en erkennen, typisieren und rechnerisch
+bearbeiten.
+
+178
+
+Lehrplan GF Mathematik
+
+
+
+verschiedene Darstellun sformen
+von Funktionen miteinander verleichen
+
+
+
+die Termdarstellun einer Funktion
+anhand des Graphen rekonstruieren (nur in einfachen Fällen).
+
+
+Potenzfunktionen
+
+Potenzfunktionen an
+ihrer rafischen Darstellun erkennen.
+
+Exponential-
+
+
+
+funktionen
+
+
+
+die Termdarstellun einer Expo-
+
+
+
+das exponentielle
+
+nentialfunktion anhand des Gra-
+
+Wachstum in ver-
+
+phen rekonstruieren (nur in einfa-
+
+schiedenen Berei-
+
+chen Fällen).
+
+chen anwenden (z.B.
+
+exponentielle Wachstums- und
+
+Kapitalentwicklun
+
+Zerfallsprozesse durch eei nete
+Funktionen modellieren.
+
+mit Zinseszins).
+
+
+die Bedeutun der
+Euler‘schen Zahl e
+erklären.
+
+
+
+Umkehrfunktionen
+
+die Bedin un en dafür an eben, dass die
+Umkehrun einer
+Funktion wieder eine
+Funktion ist
+
+
+
+zu e ebenen Funktionen Umkehrfunktionen bestimmen.
+
+
+
+die Beziehun der
+Graphen einer Funktion und ihrer Umkehrfunktion erklären.
+
+
+
+Lo arithmusfunktionen
+
+eine Lo arithmusfunktion als Umkehrfunktion einer Exponentialfunktion erkennen.
+
+Tri onometri-
+
+
+
+die tri onometrischen Funktionen
+
+sche Funktio-
+
+für beliebi e Winkel raphisch
+
+nen
+
+darstellen und ihre Periodizität erklären.
+
+
+den Zusammenhan zwischen der
+Definition am Einheitskreis und
+den Graphen der tri onometrischen Funktionen erklären.
+
+179
+
+Lehrplan GF Mathematik
+
+3.
+
+Lern ebiet: Gleichun en
+
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+Exponential-
+
+
+
+leichun en
+
+einfache Exponential leichun en
+
+
+
+lösen.
+
+
+en mit Hilfe von Lo-
+
+eei nete in Texten vorlie ende
+Problemstellun en durch Glei-
+
+
+
+Exponential leichunarithmen lösen.
+
+
+
+die Verdoppelun s-
+
+chun en formalisieren und lösen.
+
+zeit bzw. die Halb-
+
+erklären, was man unter einer Lö-
+
+wertszeit bei Expo-
+
+sun einer Exponential leichun
+
+nentialfunktionen be-
+
+versteht und Lösun en rechne-
+
+rechnen.
+
+risch nachprüfen.
+Lo arithmus-
+
+
+
+leichun en
+
+erklären, was man unter einer Lösun einer Lo arithmus leichun
+versteht und Lösun en rechnerisch nachprüfen.
+
+
+
+einfache Lo arithmus leichun en
+lösen.
+
+Tri onometri-
+
+
+
+sche Gleichun-
+
+einfache tri onometrische Gleichun en lösen.
+
+
+
+alle Winkel zum vore ebenen Funkti-
+
+en
+
+onswert einer Winkelfunktion finden.
+
+4.
+
+Lern ebiet: Geometrie
+
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kom-
+
+Die Schülerinnen und Schüler können
+
+petenzen:
+Die Schülerinnen und
+Schüler können
+
+Tri onometrie
+
+
+
+
+
+die tri onometrischen Funktionen im
+
+
+
+Seitenlän en
+
+rechtwinkli en Dreieck erklären sowie
+
+und Winkel von
+
+Län en und Winkel im rechtwinkli en
+
+all emeinen
+
+Dreieck berechnen.
+
+Dreiecken be-
+
+die Darstellun der tri onometrischen
+
+rechnen.
+
+Funktionswerte am Einheitskreis (als
+Koordinaten) erklären.
+
+
+die tri onometrischen Funktionswerte
+für spezielle Winkel ohne Hilfsmittel
+berechnen.
+
+180
+
+Lehrplan GF Mathematik
+
+
+
+die Beziehun en sin (x) + cos (x) = 1
+und tan(x) =
+
+( )
+( )
+
+erklären und in ent-
+
+sprechenden Situationen anwenden.
+
+
+Winkel im Gradmass und im Bo enmass messen und sicher damit um ehen.
+
+Vektoren
+
+
+
+
+den Be riff des „Vektors“ erklären.
+einen Vektor R bzw. R als eordnetes
+Zahlenpaar bzw. Zahlentripel verstehen
+und eometrisch in der Ebene bzw. im
+Raum deuten.
+
+
+
+die Norm eines Vektors im R bzw. R
+berechnen und eometrisch deuten.
+
+
+
+Vektoren im R bzw. R rechnerisch wie
+eometrisch addieren und subtrahieren.
+
+
+
+Vektoren des R bzw. R mit einem Skalar multiplizieren und das Resultat eometrisch deuten.
+
+
+
+in der Ebene einfache vektorielle Grössen, wie etwa Kräfte, in Teil rössen zerle en bzw. zu einer Gesamt rösse addieren.
+
+
+
+einen Vektor im R rechnerisch und eometrisch als Linearkombination zweier
+vor e ebenen Vektoren darstellen.
+
+
+
+in der Ebene einfache vektorielle Grössen, wie etwa Kräfte, in Teil rössen zerle en bzw. zu einer Gesamt rösse addieren.
+
+
+
+das Skalarprodukt zwischen zwei Vektoren im R bzw. R berechnen.
+
+
+
+den Winkel zwischen zwei Vektoren
+des R bzw. R mit Hilfe des Skalarprodukts berechnen.
+
+181
+
+Lehrplan GF Mathematik
+
+3. Klasse
+1.
+
+Lern ebiet: Zahlen
+
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+Zahlenfol en
+
+
+
+
+die Korrektheit einer Formel für
+
+
+
+die explizite und die
+
+eine e ebene Fol e überprüfen.
+
+rekursive Definition
+
+Summenzeichen benutzen.
+
+eini er Zahlenfol en
+aufschreiben.
+
+
+erklären, was eine
+Reihe ist.
+
+Arithmetische
+
+
+
+Fol e
+
+Zahlenfol en, welche eine lineare
+
+
+
+arithmetische Fol en
+
+Entwicklun zei en, erkennen und
+
+erster Ordnun den
+
+unterscheiden.
+
+linearen Funktionen
+zuordnen sowie ihre
+Glieder und Teilsummen berechnen.
+
+Geometrische
+
+
+
+Fol en
+
+Zahlenfol en, welche eine expo-
+
+
+
+eometrische Fol en
+
+nentielle Entwicklun zei en, er-
+
+den exponentiellen
+
+kennen und unterscheiden.
+
+Funktionen zuordnen
+sowie ihre Glieder
+und Teilsummen berechnen.
+
+
+den Barwert bei periodischen Zahlun en
+in der Finanzmathematik.
+
+Grenzwerte
+
+
+
+den Grenzwert einer konver en-
+
+
+
+an Beispielen erklä-
+
+von Zahlenfol-
+
+ten Zahlenfol e als diejeni e Zahl
+
+ren, dass die Summe
+
+en
+
+verstehen, welcher sich die Fol-
+
+unendlich vieler
+
+en lieder beliebi
+
+Summanden endlich
+
+enau annä-
+
+hern.
+
+
+
+sein kann.
+
+einfache diver ente Zahlenfol en
+
+
+
+die Be riffe „konver-
+
+erkennen.
+
+ent“, „diver ent“
+
+in einfachen Beispielen die Kon-
+
+und „Grenzwert“ er-
+
+ver enz bzw. Diver enz einer Zah-
+
+klären.
+
+lenfol e erkennen.
+
+
+
+die Grenzwerte einier konver enter
+Zahlenfol en kennen.
+
+182
+
+Lehrplan GF Mathematik
+
+2.
+
+Lern ebiet: Analysis
+
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+
+Grenzwerte
+
+Grenzwerte von
+
+von Funktio-
+
+Funktionen berech-
+
+nen
+
+nen.
+
+
+die im Zusammenhan mit Grenzwerten wichti sten Notationen anwenden.
+
+
+
+Erkennun smerkmale für steti e
+Funktionen an eben.
+
+Der Be riff der
+
+
+
+„Ableitun “
+
+die Ableitun als Tan entenstei-
+
+
+
+die Ableitun als mo-
+
+un , d.h. als Grenzwert von Se-
+
+mentane Änderun s-
+
+kantenstei un en interpretieren.
+
+rate erklären.
+
+
+zu einem e ebenen
+Funktions raphen
+qualitativ richti den
+Graphen der Ableitun sfunktion zeichnen.
+
+Rechnen mit
+
+
+
+Ableitun en
+
+die Ableitun als Differenzenquo-
+
+
+
+tienten berechnen.
+
+renzenquotienten, definieren.
+
+
+die Ableitun en elementarer Funktionen, wie etwa x , x
+
+
+
+
+
+, e , ln(x),
+
+sin(x) oder cos(x) an eben.
+
+Funktionen sowie zu-
+
+die Summen-, Faktor-, Produkt-,
+
+sammen esetzte
+
+einfache Funktionen anwenden.
+
+
+
+
+
+Summen, Produkte
+und Quotienten von
+
+Quotienten- und Kettenre el auf
+
+
+Ableitun en mit Hilfe
+von Differentialquo-
+
+tient, d.h. als Grenzwert von Diffe-
+
+Polynome a x + a
+
+x
+
+Funktionen ableiten.
+
+
++⋯+
+
+die notwendi en und
+hinreichenden Be-
+
+a x + a mit Hilfe der Summen-
+
+din un en für rela-
+
+und der Faktorre el ableiten.
+
+tive Extrema und
+
+die all emeine Exponentialfunk-
+
+Wendepunkte von
+
+tion a = e ( )∙ mit Hilfe der Kettenre el.
+
+Funktions raphen
+nennen.
+
+die Gleichun einer Tan ente an
+Funktions raphen aufstellen.
+
+Aus ezeichnete
+
+
+
+die Graphen von elementaren
+Funktionen wie etwa x , x
+
+183
+
+,e ,
+
+
+
+Intervalle berechnen,
+auf denen der
+
+Lehrplan GF Mathematik
+
+Kurvenpunkte
+
+
+Extremwertprobleme
+
+
+
+ln(x), sin(x) oder cos(x) skizzieren.
+
+Funktions raph mo-
+
+die Graphen von Polynomen skiz-
+
+noton wächst oder
+
+zieren, falls nöti mit Elementen
+
+fällt bzw. links- oder
+
+einer Kurvendiskussion.
+
+rechts ekrümmt ist.
+
+einfache Optimierun sauf aben
+
+
+
+in an ewandten Auf-
+
+ohne und mit einer Nebenbedin-
+
+aben Extremwerte
+
+un lösen.
+
+bestimmen.
+
+
+weitere An-
+
+Parameter in Funkti-
+
+wendun en
+
+ons leichun en aus
+
+der Differenti-
+
+e ebenen Bedin-
+
+alrechnun
+
+un en bestimmen.
+
+
+Schnittwinkel von
+Funktions raphen
+berechnen.
+
+
+
+die Differentialrechnun zur Problemlösun in verschiedenen Wissens ebieten einsetzen.
+
+3.
+
+Lern ebiet: Vektor eometrie
+
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+
+Punkt, Gerade,
+Ebene
+
+mit Hilfe von Vektoren Punkte, Geraden
+und Ebenen beschreiben.
+
+
+
+räumliche Situationen anschaulich darstellen.
+
+
+
+dreidimensionale
+Darstellun en interpretieren.
+
+
+
+die Ebene im Raum
+mit Hilfe einer Koordinaten leichun
+beschreiben.
+
+
+
+Ge enseiti e
+La e
+
+die e enseiti e
+La e von Geraden
+und Ebenen beschreiben.
+
+184
+
+Lehrplan GF Mathematik
+
+
+
+Schnittprobleme
+
+Schnittpunkte und
+Schnittwinkel von
+Geraden und Ebenen
+berechnen.
+
+185
+
+Lehrplan GF Mathematik
+
+4. Klasse
+1. Lern ebiet: Analysis
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+Der Be riff des
+
+
+
+„Inte rals“
+
+den Hauptsatz der Differential-
+
+das bestimmte Inte -
+
+und Inte ralrechnun (Fundamen-
+
+ral als Grenzwert ei-
+
+talsatz der Analysis) erkennen und
+
+ner Summe definie-
+
+ihn zur Berechnun einfacher be-
+
+ren.
+
+stimmter Inte rale einsetzen.
+
+
+
+
+
+
+das unbestimmte In-
+
+mithilfe des Hauptsatzes der Diffe-
+
+te ral als Men e aller
+
+rential- und Inte ralrechnun
+
+Stammfunktionen
+
+(Fundamentalsatz der Analysis)
+
+definieren.
+
+den Zusammenhan zwischen Inte rieren und Differenzieren erkennen und einfache bestimmte
+Inte rale berechnen.
+Berechnun
+
+
+
+von Inte ralen
+
+Stammfunktionen von elementa-
+
+
+
+die wichti sten In-
+
+ren Funktionen, wie etwa kon-
+
+te rationsre eln an-
+
+stante Funktionen x , x
+
+wenden.
+
+, e , ln(x),
+
+sin(x) oder cos(x) an eben.
+
+
+einfache Funktionen, wie etwa Polynome, mit Hilfe der Summen-,
+und der Faktorre el inte rieren.
+
+
+Näherun sverfahren
+
+einen Al orithmus,
+der bestimmte Inte rale approximativ berechnet, an eben
+und erklären.
+
+Flächen- und
+
+
+
+Rauminhalte
+
+endliche Flächen unter den Gra-
+
+
+
+mit dem bestimmten
+
+phen einfacher Funktionen be-
+
+Inte ral Flächenin-
+
+rechnen.
+
+halte berechnen.
+
+
+das Volumen von Rotationskörpern berechnen.
+
+Anwendun en
+
+
+
+bei einfachen Beispielen den zeit-
+
+
+
+die Inte ralrechnun
+
+der Inte ral-
+
+lichen Verlauf einer Grösse aus ih-
+
+zur Problemlösun in
+
+rechnun
+
+rem Anfan swert und ihrer Ände-
+
+den verschiedenen
+
+run srate bestimmen.
+
+Wissens ebieten
+einsetzen.
+
+186
+
+Lehrplan GF Mathematik
+
+2. Lern ebiet: Stochastik
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+Kombinatorik
+
+
+
+
+
+die Additionsre el und die Multi-
+
+die Anzahl Mö lichkeiten berechnen,
+
+Summenzeichen und Fakultäten
+
+wenn eine Anzahl
+
+benutzen.
+
+von Elementen auf
+
+die wichti sten Darstellun sfor-
+
+eine Anzahl von Plät-
+
+men (Tabelle, Balkendia ramm,
+
+zen an eordnet wird,
+
+Kreisdia ramm, Histo ramm, Kur-
+
+mit oder ohne Be-
+
+vendia ramm, Boxplot) von Statis-
+
+rücksichti un der
+
+tiken interpretieren und ver lei-
+
+Reihenfol e.
+
+
+chen.
+
+
+
+
+plikationsre el anwenden.
+
+die wichti sten Dar-
+
+die än i en Kennzahlen der La e
+
+stellun sformen von
+
+und der Streuun (arithmetisches
+
+Statistiken beschrei-
+
+Mittel, Median, Modus, Stan-
+
+ben.
+
+dardabweichun ) interpretieren,
+ver leichen und für kleine Datensätze berechnen.
+Der Be riff der
+
+
+
+„Wahrscheinlichkeit“
+
+
+
+charakterisieren, was man unter ei-
+
+
+
+abhän i e und unab-
+
+nem „Zufallsexperiment“ versteht.
+
+hän i e Erei nisse
+
+erklären, was man unter der relati-
+
+unterscheiden.
+
+ven Häufi keit und was man unter
+der Wahrscheinlichkeit eines Erei nisses versteht.
+Berechnun
+
+
+
+von Wahrscheinlichkei-
+
+
+
+ten
+
+Wahrscheinlichkeiten mit Gleich-
+
+
+
+bei mehrstufi en
+
+verteilun berechnen.
+
+Versuchen Baumdia-
+
+bedin te Wahrscheinlichkeiten
+
+ramme zeichnen
+
+berechnen.
+
+oder Mehrfeldertafeln einsetzen.
+
+
+das Ge enerei nis
+anwenden.
+
+Wahrschein-
+
+
+
+erklären, was man unter einer Zu-
+
+lichkeitsvertei-
+
+falls rösse und was man unter ei-
+
+lun
+
+ner Verteilun versteht.
+
+
+die Binomialverteilun erklären
+und anwenden
+
+
+
+den Einsatzbereich der Normalverteilun erklären und die
+Gauss‘sche Glockenkurve
+
+187
+
+Lehrplan GF Mathematik
+
+beschreiben.
+
+
+die Grundidee von Vertrauensintervallen beschreiben.
+
+3. Lern ebiet: Vektor eometrie
+Grobinhalte
+
+Basale Kompetenzen
+
+weitere fachliche Kompe-
+
+Die Schülerinnen und Schüler können
+
+tenzen:
+Die Schülerinnen und Schüler
+können
+
+
+Vektorprodukt
+
+Normalen und Normalenebenen an eben können.
+
+
+
+das vektorielle Produkt definieren und
+berechnen.
+
+Abstandsprobleme
+
+
+
+den Abstand zwischen zwei Punk-
+
+
+
+ten im R bzw. R berechnen.
+
+Abstände zwischen
+Punkten, Geraden
+und Ebenen berechnen.
+
+
+
+Kreis und Kuel
+
+Kreise in der Grundebene und Ku eln im
+Raum mit Koordinaten leichun en beschreiben.
+
+
+
+eine Tan entialebene an eine Ku el
+in einem Ku elpunkt
+berechnen.
+
+
+
+Flächen- und
+Rauminhalt
+
+Flächeninhalte von
+räumlichen Dreiecken berechnen.
+
+
+
+Rauminhalte von Tetraedern berechnen.
+
+188
+
+Lehrplan GF Mathematik
+
+Lehrplan für das Er änzun sfach Anwendungen der Mathematik
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+C. Klassenlehrpläne
+4. Klasse
+1.
+
+Lern ebiet: Di erential leichun en
+Grobinhalte
+
+Fachliche Kompetenzen
+Schülerinnen und Schüler können
+
+
+Deﬁnition
+
+erklären, was eine Di erential leichun
+ist.
+
+
+
+nachvollziehen, dass eine Gleichun
+auch Funktionen als Lösun en haben
+kann.
+
+
+
+Interpretation
+
+Di erential leichun en klassiﬁzieren
+(Ordnun , ewöhnlich, homo en und
+inhomo en, linear, nicht-linear).
+
+
+
+Erklären, dass viele Vor än e in der
+Natur und Gesellschaft mit Hilfe von
+Di erential leichun en beschreibbar
+sind.
+
+
+
+In einfachen Problemstellun en die
+Methode der Variablenseparation und
+die Methode der Variation der Konstanten anwenden.
+
+
+
+Lineare Di erential leichun erster Ordnun
+
+lineare Di erential leichun en erster
+Ordnun mit konstanten Koe zienten
+lösen.
+
+
+
+Richtun sfeld und Kurvenschar
+
+eei nete Di erential leichun en mit
+Richtun sfeldern eometrisch beschreiben.
+
+
+
+Approximatives Lösun sverfahren
+
+einen Al orithmus an eben, der ein
+Anfan swertproblem näherun sweise
+löst.
+
+189
+
+Lehrplan EF Mathematik
+
+
+
+Modellbildun
+
+nachvollziehen, dass bei der Modellierun der Wirklichkeit Vereinfachun en
+notwendi sind.
+
+
+
+eini e Probleme aus der Physik oder
+aus anderen Wissenschaften mit Hilfe
+von Di erential leichun en darstellen
+und lösen.
+
+2.
+
+Lern ebiet: Lineare Al ebra
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Matrizen
+
+
+
+erklären, was Matrizen sind.
+
+
+
+Matrizen nach den Be ri en „Einheitsmatrix“, „Dreiecksmatrix“, „Dia onalmatrix“, „transponierte Matrix“ und „re uläre Matrix“ unterscheiden.
+
+
+
+Matrixoperationen
+
+Matrizen addieren, multiplizieren, invertieren, deren Ran an eben und die
+Determinante berechnen.
+
+
+
+Matrizen zum Lösen von linearen Gleichun ssystemen einsetzen.
+
+
+
+Ei enwerte und Ei envektoren
+
+Ei enwerte und Ei envektoren von
+Matrizen bestimmen und deuten
+
+
+
+Anwendun en der Matrizenrechnun
+
+Matrizen zur Lösun an ewandter Aufaben einsetzen (z.B. stochastische
+Prozesse, Populationsentwicklun en).
+
+
+
+A ne Abbildun en
+
+A nitäts-, Ähnlichkeits- und Kon ruenzabbildun en mit Hilfe von Matrizen
+beschreiben.
+
+3.
+
+Lern ebiet: Komplexe Zahlen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+i
+
+
+
+die komplexe Einheit deﬁnieren.
+
+kartesische Koordinaten und Polarkoordinaten
+
+
+
+verschiedene Schreibweisen für
+komplexe Zahlen anwenden.
+
+
+
+Gauss’sche Zahlenebene
+
+komplexe Zahlen in der
+Gauss’schen Zahlenebene darstellen.
+
+190
+
+Lehrplan EF Mathematik
+
+
+
+Grundoperationen
+
+die Grundoperationen auf die
+komplexen Zahlen anwenden
+und eometrisch interpretieren.
+
+
+
+Gleichun en
+
+im Komplexen Gleichun en lösen (Einheitswurzeln, quadratische Gleichun en).
+
+
+
+Polynome
+
+reelle Polynome vollständi in
+reelle Faktoren zerle en.
+
+
+
+Eulerformel
+
+komplexe Zahlen mit Hilfe der
+Euler’schen Zahl e darstellen.
+
+191
+
+Lehrplan EF Mathematik
+
+Lehrplan für das Schwerpunktfach Physik und Anwendun en der
+Mathematik (Kombifach)
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+6
+
+6
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Fachs zu den überfachlichen Kompetenzen
+
+Reflexive Fähi keit
+ Die Schülerinnen und Schüler können ausdauernd, konzentriert und zuverlässig arbeiten, und sie wissen um die Notwendigkeit, Wissenslücken immer sofort zu schliessen.
+ Die Schülerinnen und Schüler können den Grad an Sicherheit von Aussagen kritisch beurteilen. Insbesondere ist ihnen klar, wie Vermutungen entstehen und überprüft werden
+können, was beweisende und widerlegende Argumente sind und dass die Sicherheit
+von Aussagen stets relativ zu den im System vereinbarten Axiomen und Regeln sind. In
+diesem Sinne sind sie wissenschaftlichem Denken verpflichtet.
+Sozialkompetenz
+ Die Schülerinnen und Schüler ehen vorurteilslos auf die Ar umente anderer ein und
+kontrastieren sie kritisch mit ihrem ei enen Denken. Es ist überdies ihr Anlie en,
+andere bei der Suche nach Einsicht und wichti en Erkenntnissen tatkräfti zu
+unterstützen.
+Sprachkompetenz
+ Die Mathematik ist eine universelle, unzweideuti e und stren formalisierte Sprache.
+Die Schülerinnen und Schüler beherrschen diese und tra en damit zur Vermeidun von
+Missverständnissen bei und zur reibun slosen Verständi un in der wissenschaftlichen
+Welt.
+
+
+Sie sind in der La e, Um an ssprache in Formelsprache umzuwandeln und korrekt und
+verständlich über abstrakte Sachverhalte zu sprechen.
+
+IKT-Kompetenz
+ Die Schülerinnen und Schüler setzen unterstützende Technolo ie ein, wann immer das
+sinnvoll ist. Der Einsatz von Informatikmitteln (z.B. raﬁkfähi er Taschenrechner, Computer Al ebra Systeme), von Formelsammlun en und von Al orithmen für numerische
+Verfahren und zu Simulationszwecken sind in allen mathematischen Themen inte rierender Bestandteil.
+
+192
+
+Lehrplan SPF Mathematik Physik
+
+Interesse
+ Die Schülerinnen und Schüler erleben die Mathematik als Problemlösun smethode, als
+Instrument zur Modellierun von Ausschnitten der Wirklichkeit, als Wissenschaft zur Erarbeitun von Lösun en zu Praxisproblemen und als ästhetisches Prinzip. Sie be e nen der Mathematik mit Interesse, schon deswe en, weil sie um ihre Bedeutun wissen.
+
+
+Sie sind bereit, sich auf Probleme einzulassen und sie mit Einfallsreichtum, Beharrlichkeit und Selbstvertrauen zu lösen.
+
+Querverbindun en zu anderen Fächern
+Die Querverbindun en zwischen Mathematik und allen Naturwissenschaften sind zahllos; überall kommen mathematische Formalisierun en, Modellbildun en, Simulationen und Berechnunen zur Anwendun . Beispiele: Datenanalyse, Re ression, Schwin un en, Optimierun , Wachstum und Zerfall, Reaktionskinetik, CAD oder dynamische Systeme. Auch zu nicht-naturwissenschaftlichen Fächern ibt es vielfälti e Querbezü e. Beispiele: Töne und Klan synthese, Kunst
+und Architektur, Darstellun räumlicher Objekte, Statistische Analysen, Grammatiken, Lo ik und
+Philosophie, historisch-ori inale Be e nun en oder Al orithmen in den unterschiedlichsten
+Bereichen.
+
+193
+
+Lehrplan SPF Mathematik Physik
+
+C. Klassenlehrpläne
+3.Klasse
+3.1. Lern ebiete und fachliche Kompetenzen des Teilfachs Mathematik
+1.
+
+Lern ebiet: Komplexe Zahlen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+i
+
+
+
+die komplexe Einheit deﬁnieren.
+
+kartesische Koordinaten und Polarkoordi-
+
+
+
+verschiedene Schreibweisen für kom-
+
+naten
+
+plexe Zahlen anwenden.
+
+
+Gauss’sche Zahlenebene
+
+komplexe Zahlen in der Gauss’schen
+Zahlenebene darstellen.
+
+
+
+Grundoperationen (Option: Physik: Wechselströme, Schwin un en)
+
+die Grundoperationen auf die komplexen Zahlen anwenden und eometrisch
+interpretieren.
+
+
+
+Gleichun en
+
+im Komplexen Gleichun en lösen (Einheitswurzeln, quadratische Gleichunen)
+
+2.
+
+Lern ebiet: Lineare Al ebra
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Matrizen
+
+
+
+erklären, was Matrizen sind.
+
+
+
+Matrizen nach den Be ri en „Einheitsmatrix“, „Dreiecksmatrix“, „Dia onalmatrix“, „transponierte Matrix“ und „re uläre Matrix“ unterscheiden.
+
+
+
+Matrixoperationen
+
+Matrizen addieren, multiplizieren, invertieren, deren Ran an eben und die
+Determinante berechnen.
+
+
+
+Matrizen zum Lösen von linearen Gleichun ssystemen einsetzen.
+
+
+
+Ei enwerte und Ei envektoren
+
+Ei enwerte und Ei envektoren von
+Matrizen bestimmen und deuten.
+
+
+
+Anwendun en der Matrizenrechnun
+
+Matrizen zur Lösun an ewandter Aufaben einsetzen (z.B. stochastische
+Prozesse, Populationsentwicklun en).
+
+194
+
+Lehrplan SPF Mathematik Physik
+
+
+
+A ne Abbildun en
+
+A nitäts-, Ähnlichkeits- und Kon ruenzabbildun en mit Hilfe von Matrizen
+beschreiben.
+
+
+
+Fixpunkte und Fix eraden eini er A nitäten bestimmen.
+
+3.
+
+Lern ebiet: weitere Anwendun en
+
+Grobinhalte zur Auswahl (mindestens ein
+
+Fachliche Kompetenzen
+
+Teil ebiet aus den fol enden Teil ebie-
+
+Die Schülerinnen und Schüler können
+
+ten)
+
+
+Analysis
+
+vertieft Auskunft eben über eini e
+
+(z.B. Inte rationsmethoden, Anwendun en
+
+aus ewählte Konzepte und Methoden
+
+der Inte ralrechnun , numerische Metho-
+
+der Analysis.
+
+den, Parameterdarstellun von Kurven,
+Reihenentwicklun en, Fouriertransformation, Funktionen mehrerer Variablen, dynamische Systeme)
+
+
+Geometrie
+
+vertieft Auskunft eben über eini e
+
+(z.B. Ke elschnitte, Sphärische Geometrie,
+
+aus ewählte Konzepte und Methoden
+
+Bezierkurven)
+
+der Geometrie.
+
+
+Stochastik
+
+vertieft Auskunft eben über eini e
+
+(z.B. Vertrauensintervalle und Irrtumswahr-
+
+aus ewählte Konzepte und Methoden
+
+scheinlichkeiten, Hypothesentests, Monte-
+
+der Stochastik.
+
+Carlo-Tests)
+
+
+Al ebra
+
+vertieft Auskunft eben über eini e
+
+(z.B. Boole’sche Al ebra, Lo ik, Gruppen-
+
+aus ewählte Konzepte und Methoden
+
+theorie)
+
+der Al ebra.
+
+(Option: Physik: Elektronik, lo ische Schaltun en)
+
+3.2 Lern ebiete und fachliche Kompetenzen des Teilfachs Physik
+1.
+
+Lern ebiet: Grundle ende Methoden und Werkzeu e
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Wissensbescha un und Um an mit Medien
+
+sich selbstständi Kenntnisse zu einem
+Themenkreis erarbeiten.
+
+
+
+Experimente und Datenanalyse
+
+anspruchsvolle Experimente planen
+und aufbauen.
+
+195
+
+Lehrplan SPF Mathematik Physik
+
+
+
+Mess eräte zweckmässi einsetzen
+(z.B. Oszillokop, Multimeter, Interfaces,
+Sensoren).
+
+
+
+Analyse von Problemstellun en aus Natur
+und Technik
+
+eine komplexe Auf abenstellun mit
+den Mitteln der Mathematik (z.B. Analysis) formalisieren.
+
+2.
+
+Lern ebiet: Mechanik
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Impuls und Stösse
+
+die Impulserhaltun einsetzen, um
+Stossvor än e zu beschreiben und zu
+berechnen.
+
+
+
+Starrer Körper, Drehmoment, Drehimpuls,
+
+Drehbewe un en und deren Ursache in
+aus ewählten Situationen erklären.
+
+Rotationsener ie
+
+
+(Option: Mathematik: Inte ralrechnun )
+
+(Option: Mathematik: Trä heitsmoment
+mit Hilfe der Inte ralrechnun berechnen).
+
+Mechanische Schwin un en
+
+
+
+(Option: Kreisel)
+
+
+
+die funktionalen Abhän i keiten zwischen Schwin un sdauer und charakteristischen Grössen eines Oszillators erklären.
+
+
+
+(Option: Mathematik: Di erential leichun en, Komplexe Zahlen)
+
+(Option: Mathematik: die Auslenkun als
+Funktion der Zeit aus einer Di erentialleichun bestimmen)
+
+3.
+
+Lern ebiet: Relativitätstheorie
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Relativität und Gleichzeiti keit
+
+Erklären, weshalb es keine absolute
+Gleichzeiti keit ibt.
+
+
+
+Zeitdilatation und Län enkontraktion
+
+die relativistischen E ekte auf bewe te
+Körper berechnen.
+
+
+
+Minkowski-Dia ramme
+
+Minkonwski-Dia ramme zeichnen und
+interpretieren.
+
+196
+
+Lehrplan SPF Mathematik Physik
+
+4.Klasse
+4.1. Lern ebiete und fachliche Kompetenzen des Teilfachs Mathematik
+1.
+
+Lern ebiet: Di erential leichun en
+Grobinhalte
+
+Fachliche Kompetenzen
+Schülerinnen und Schüler können
+
+
+Deﬁnition
+
+erklären, was eine Di erential leichun
+ist.
+
+
+
+nachvollziehen, dass eine Gleichun
+auch Funktionen als Lösun en haben
+kann.
+
+
+
+Interpretation
+
+Di erential leichun en klassiﬁzieren
+(Ordnun , ewöhnlich, homo en und inhomo en, linear, nicht-linear).
+
+
+
+erklären, dass viele Vor än e in der Natur und Gesellschaft mit Hilfe von Di erential leichun en beschreibbar sind.
+
+
+
+in einfachen Problemstellun en die Methode der Variablenseparation und die
+Methode der Variation der Konstanten
+anwenden.
+
+
+
+Lineare Di erential leichun erster Ordnun
+
+lineare Di erential leichun en erster
+Ordnun mit konstanten Koe zienten
+lösen.
+
+
+
+Eini e lineare Di erential leichun en
+zweiter Ordnun lösen und Anwendunen dazu erklären (z.B. Federpendel
+oder RCL-Schaltkreis)
+
+
+
+Richtun sfeld und Kurvenschar
+
+eei nete Di erential leichun en mit
+Richtun sfeldern eometrisch beschreiben.
+
+
+
+Approximatives Lösun sverfahren
+
+einen Al orithmus an eben, der ein Anfan swertproblem näherun sweise löst.
+
+
+
+Modellbildun
+
+nachvollziehen, dass bei der Modellierun der Wirklichkeit Vereinfachun en
+notwendi sind.
+
+
+
+eini e Probleme aus der Physik oder aus
+anderen Wissenschaften mit Hilfe von
+Di erential leichun en darstellen und
+lösen.
+
+197
+
+Lehrplan SPF Mathematik Physik
+
+2.
+
+Lern ebiet: weitere Anwendun en
+
+Grobinhalte zur Auswahl (mindestens ein
+
+Fachliche Kompetenzen
+
+Teil ebiet aus den fol enden Teil ebieten)
+
+Die Schülerinnen und Schüler können
+
+
+Analysis
+
+vertieft Auskunft eben über eini e
+
+(z.B. Inte rationsmethoden, Anwendun en
+
+aus ewählte Konzepte und Metho-
+
+der Inte ralrechnun , numerische Methoden,
+
+den der Analysis.
+
+Parameterdarstellun von Kurven, Reihenentwicklun en, Fouriertransformation, Funktionen mehrerer Variablen, dynamische Systeme)
+
+
+Geometrie
+
+vertieft Auskunft eben über eini e
+
+(z.B. Ke elschnitte, Sphärische Geometrie,
+
+aus ewählte Konzepte und Metho-
+
+Bezierkurven)
+
+den der Geometrie.
+
+
+Stochastik
+
+vertieft Auskunft eben über eini e
+
+(z.B. Vertrauensintervalle und Irrtumswahr-
+
+aus ewählte Konzepte und Metho-
+
+scheinlichkeiten, Hypothesentests, Monte-
+
+den der Stochastik.
+
+Carlo-Tests)
+
+
+Al ebra
+
+vertieft Auskunft eben über eini e
+
+(z.B. Boole’sche Al ebra, Lo ik, Gruppenthe-
+
+aus ewählte Konzepte und Metho-
+
+orie)
+
+den der Al ebra.
+
+(Option: Physik: Elektronik, lo ische Schaltun en)
+
+4.2 Lern ebiete und fachliche Kompetenzen des Teilfachs Physik
+1.
+
+Lern ebiet: Elektroma netismus
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Potential, Kondensatoren, Gauss esetz
+
+Erklären, wie ein Kondensator Ladun bzw. Ener ie speichert.
+
+
+
+mit Hilfe von Dia rammen und Di erential leichun en berechnen, wie
+sich ein Kondensator auf- und entlädt.
+
+Vertiefun Elektrizitätslehre
+
+
+
+elektrische Netzwerke berechnen.
+
+(Option: Mathematik: Matrizenrechnun )
+
+
+
+(Option: Mathematik: mit Hilfe von
+Matrizen Ströme berechnen.)
+
+198
+
+Lehrplan SPF Mathematik Physik
+
+Vertiefun Ma netismus, Induktion, Selbstin-
+
+
+
+duktion
+
+den Aufbau und die Funktionsweise
+von Kondensatoren erklären.
+
+
+
+das Induktions esetz auf aus ewählte Situationen anwenden.
+
+
+
+Wechselströme
+
+das Verhalten von Spulen und Kondensatoren in Gleich- und Wechselstromschaltun en beschreiben und
+berechnen.
+
+(Option: Mathematik: Di erential leichun en,
+
+
+Komplexe Zahlen)
+
+(Option: Mathematik: den Strom als
+Funktion der Zeit aus einer Di erential leichun bestimmen)
+
+
+
+Elektronik (optional)
+
+das Verhalten von elektronischen
+Bauteilen beschreiben.
+
+
+
+(Option: Mathematik: Bool’sche Al ebra)
+
+(Option: Mathematik: mit Hilfe der
+Bool’schen Al ebra bei lo ischen
+Schaltun en die Anzahl der Gatter
+verrin ern.)
+
+2.
+
+Lern ebiet: Schwin un en und Wellen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Di erentialrechnun des harmonischen Os-
+
+
+
+zillators
+
+Pendelschwin un en mathematisch
+beschreiben.
+
+
+
+Überla erun von Schwin un en/Fourieranalyse
+
+von komplizierten Schwin un en
+eine Fourieranalyse durchführen und
+diese interpretieren.
+
+
+
+die efundenen Gesetzmässi keiten
+experimentell überprüfen.
+
+Wellenphänomene
+
+
+
+Wellen mathematisch beschreiben.
+
+
+
+Beu un und Interferenz in korrekter
+Fachsprache erklären.
+
+
+
+Aus ewählte Phänomene aus der
+Technik erklären.
+
+
+
+die efundenen Gesetzmässi keiten
+experimentell überprüfen.
+
+199
+
+Lehrplan SPF Mathematik Physik
+
+3.
+
+Lern ebiet: Neuere Physik
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Strahlun s esetze
+
+Die Strahlun sphänomene mit Hilfe
+der Gesetze von Kirchho , Planck
+und Wien beschreiben.
+
+
+
+Photoe ekt und Wirkun squantum
+
+die wissenschaftshistorische und
+physikalische Bedeutun des Photoe ekts erklären.
+
+
+
+Comptone ekt/Materiewellen
+
+die Elektronenbeu un mittels der
+Hypothese von De Bro lie erklären.
+
+
+
+Unschärferelation
+
+die Genaui keit eines Messvor an s
+auf rund der Unschärferelation abschätzen.
+
+
+
+(Optional: die efundenen Gesetzmässi keiten überprüfen.)
+
+200
+
+Lehrplan SPF Mathematik Physik
+
+Lehrplan für das Grundla enfach Musik
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+2
+
+2
+
+2
+
+0
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Das
+
+Grundla enfach
+
+Musik
+
+–
+
+bestehend
+
+aus
+
+den
+
+beiden
+
+Fächern
+
+Musik
+
+Instrumentalunterricht – le t besonderen Wert auf eine aus ewo ene Bildun
+
+und
+
+von Kopf
+
+(intellektuelle Kompetenz), Herz (emotionale Kompetenz) und Hand (handelnde und umsetzende
+Kompetenz) und fördert sie in
+Weckun
+
+und Entwicklun
+
+anzheitlicher Weise. Dadurch übernimmt das Fach bei der
+
+von wesentlichen Bildun selementen wie Sensibilität, Fantasie,
+
+Kreativität und Urteilsvermö en eine wichti e Rolle.
+Das Fach Musik schärft den Hörsinn, erzieht zur O enheit und Neu ierde e enüber akustischen
+Phänomenen und entwickelt die Fähi keit zum Verstehen, Einordnen, Werten und Auswählen von
+musikalischen Produkten. Der reflektierende Um an mit Musik vollzieht sich im Wechselspiel
+von der Erarbeitun solider theoretischer Grundla en und praktischem Musizieren in der Gruppe.
+Hierbei fördert das Ensemble-Spiel die musikalische wie auch soziale Interaktion und A ilität.
+Neben dem Aufbau eines stilistisch breiten, adäquat um esetzten, aktiven Repertoires im
+Vokalbereich und dem bewussten Um an mit der ei enen Sin - und Sprechstimme pfle t der
+Musikunterricht auch die haptischen Grundferti keiten und Techniken zum Erlernen weiterer
+Instrumente.
+Mit der Anla e einer breiten musikalischen All emeinbildun und der Durchdrin un von Theorie
+und Praxis bietet das Fach Orientierun shilfen in der heute nahezu unüberschaubaren Vielfalt
+von massenmedial ständi präsenter Musik. Es zei t auch Perspektiven für die ei ene Ausübun
+und das aktive Hören von Musik auf und erö net zudem Handlun sspielräume für die
+Mit estaltun des musikalischen Lebens im ei enen sozialen Umfeld und in der Gesellschaft.
+
+2.
+
+Überfachliche Kompetenzen
+
+Das Grundla enfach Musik (Schulfach Musik) fördert besonders fol ende überfachlichen
+Fähi keiten:
+Reflexive Fähi keit:
+ aktuelles Scha en in verschiedenen Kunstsparten sowie den Um an mit überlieferten
+Kunstwerken und -formen wahrnehmen und deren esellschaftliche Relevanz erfassen
+
+
+massenmediale Einflüsse erkennen, prüfen und Kriterien zur bewussten Auswahl
+entwickeln
+
+
+
+die Geschichtlichkeit von Überlieferun en einer an den zeitlichen Ablauf ebundenen
+Kunstform berücksichti en
+
+201
+
+Lehrplan GF Musik
+
+
+
+das ei ene Abstraktions- und Vorstellun svermö en anhand musikalischer Notate
+verfeinern
+
+
+
+mit Materialan eboten und Fachliteratur bewusst um ehen
+
+Sozialkompetenz:
+ authentische soziale Erfahrun en durch praktische musikalische Arbeit in einer von
+virtuellen Medienwelten eprä ten Gesellschaft mit estalten
+
+
+ein
+
+emeinsames Projekt mit anderen Menschen erarbeiten und erfol reich
+
+abschliessen
+
+
+in einer Gruppe verantwortun svoll mitwirken und eine deﬁnierte Funktion ausüben
+
+Sprachkompetenz:
+ sich überle t und sprachlich an emessen über die im Fach Musik besonders wichti en
+nonverbalen Aspekte äussern
+
+
+die ei ene Stimme bewusst im Zusammenhan mit (ö entlicher) Präsentation einsetzen
+
+Methodenkompetenz:
+ Übun s- / Trainin smodi hinsichtlich des Formstandes (Ist-Zustand) und des PhasenZiels (Soll-Zustand) bewusst und be ründet wählen
+IKT-Kompetenz:
+ mit elektronischen Quellen, Online-Lexika und Suchmaschinen selbstverständlich
+um ehen
+
+
+die Mö lichkeiten speziﬁscher Software (z.B. anhand Audiodesi n-, Gehörbildun s- und
+Notationspro rammen) ezielt nutzen
+
+Interesse:
+ den ei enen Interessenhorizont kennenlernen und erweitern
+
+
+das Grundinteresse strin ent weiterverfol en
+
+
+
+ei ene Stärken und Schwächen erkennen und konsequent an der ei enen
+Weiterentwicklun arbeiten
+
+3.
+
+Leistun sbewertun
+
+Die Leistun sbewertun erfol t in der Re el mit zwei bis drei Prüfun sanlässen pro Semester.
+Diese ﬁnden in Form von praktischen Prüfun en (z.B. Bandpraxis, Solfè e, Vorsin en,
+Wieder abe rhythmischer Verläufe, Kompositionsprojekte etc.) wie auch von schriftlichen
+Prüfun en (z.B. Theorieprüfun en, Bewertun von Handouts etc.) statt. Das En a ement bzw. die
+mündliche Beteili un im Unterricht wird ebenfalls zur Leistun sbewertun heran ezo en.
+
+4.
+
+Querverbindun en zu anderen Fächern
+
+Bezü e sind mö lich zu Sprachfächern (u.a. Rhythmisierun von Sprache, Musiktheater/Oper,
+Epochenbe ri e, Wortschatz, Diktion, Stimmhy iene), zu Geschichte, Philosophie, Psycholo ie
+und Reli ion (u.a. historisches Kontextwissen, Epochenbe ri e, Weltanschauun smodelle,
+Funktionen von Musik), zu Wirtschaft (u.a. Musik als Ware), zu Mathematik und Physik (u.a. Akustik,
+
+202
+
+Lehrplan GF Musik
+
+Ton- und Rhythmussysteme), zu Biolo ie und Sport (u.a. Körperhaltun , Gehör, Stimme, Tanz) und
+zu bildnerischem Gestalten (u.a. bildende Künste, Epochenbe ri e, spartenüber reifende
+Kunst attun en und -projekte).
+
+5.
+
+Vorbereitun der Lernenden auf die Maturitätsarbeit
+
+Im Hinblick auf einen an emessen kritischen Um an mit Quellen ei nen sich Ver leiche und
+Recherchen in der Fachliteratur mit an emessener Aufbereitun und Präsentation. Für kreative
+Arbeiten (z.B. Kompositionen) wird eine musikhandwerkliche Basis ele t.
+
+203
+
+Lehrplan GF Musik
+
+C. Klassenlehrpläne
+1. Klasse
+1. Lern ebiet: Analyse (Konstruktion, analytisches Hören und Sin en)
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Tonhöhe
+
+Die Schülerinnen und Schüler können
+ absolute Tonhöhen fliessend in
+Bass- und Violinschlüssel lesen und
+notieren.
+
+Tonskalen
+
+
+Dur- und Moll-Skalen mit Varianten
+lesen, schreiben und sin en.
+
+
+
+im Tonraum 1-5 Melodieverläufe
+hörend erkennen.
+
+
+
+erweiterte Skalen (Pentatonik,
+Ganztonleiter und Chromatik) lesend
+und hörend erkennen.
+
+
+
+Harmonik
+
+anhand des Quintenzirkels Tonarten,
+Grundtöne und Vorzeichen eruieren.
+
+
+
+die Intervalle lesen und schreiben.
+
+
+
+alle Dreiklän e lesen, notieren und
+auf der Klaviatur wieder eben.
+
+
+
+Tondauer, Metrik, Rhythmus
+
+Akkordsymbolschrift, Stufen- und
+Funktionstheorie nachvollziehen.
+
+
+
+Puls/Beat, Metrum, Taktart und
+Tempo adäquat beschreiben.
+
+
+
+Noten- / Pausenwerte lesen und
+schreiben.
+
+
+
+einfache binäre und ternäre
+Rhythmen instrumental/sprachlich
+umsetzen.
+
+Musikalische Intensität
+
+
+
+Form
+
+
+
+metrische Betonun sverhältnisse
+verschiedener Taktarten erkennen.
+rhythmische und artikulatorische
+Phänomene erkennen und
+benennen.
+
+
+
+dynamische und artikulatorische
+Elemente einer Musikpartitur
+wieder eben.
+
+
+
+Motivverarbeitun en und
+kleinräumi e Modelle lesen und
+spielen.
+
+204
+
+Lehrplan GF Musik
+
+2. Reflexion und Rezeption (Lesen, Hören und Wahrnehmen)
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Instrumentenkunde
+
+Die Schülerinnen und Schüler können
+ die Instrumente den
+Instrumenten ruppen und
+Formationen zuordnen.
+
+
+Klaviersysteme sowie
+Notenpartituren für kleines
+Orchester lesen und erfassen.
+
+
+
+Werkkenntnis und Stilkunde
+
+ehörphysiolo ische Grundsätze
+verstehen und in ihrem Hörverhalten
+berücksichti en.
+
+
+
+Musikwerke den verschiedenen
+Musikarten Volksmusik, Kunstmusik,
+Jazz, Rock, Pop anhand stilistischer
+Merkmale zuordnen.
+
+
+
+ihr ei enes Musikrepertoire
+Musikarten, Stilen und Epochen
+zuordnen.
+
+3. Lern ebiet: Produktion und Reproduktion
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Vokale Interpretation
+
+Die Schülerinnen und Schüler können
+ ihre Atmun , Körperhaltun und
+Stimm ebun bewusst einsetzen.
+
+
+Vokalstücke unterschiedlicher
+Musikstile und in unterschiedlichen
+(Landes-)Sprachen adäquat
+interpretieren.
+
+
+
+Zu einer Sin stimme eine zweite
+Vokalstimme interpretieren.
+
+Bandspiel
+
+
+eine 4-Chord-Abfol e auf dem
+Klavier interpretieren.
+
+
+Komposition/Producin
+
+spieltechnische Grundferti keiten
+auf dem Schla zeu und auf dem EBass ausüben.
+
+
+
+mit Bodypercussion-Klän en
+Grooves nachspielen und selbst
+entwickeln.
+
+
+
+einen Beat ästhetisch ansprechend
+und variabel mit di italen Hilfsmitteln
+produzieren.
+
+205
+
+Lehrplan GF Musik
+
+2. Klasse
+1. Lern ebiet: Analyse (Konstruktion, analytisches Hören und Sin en)
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Tonhöhe
+
+Die Schülerinnen und Schüler können
+ im Tonraum 1-5 Melodieverläufe
+hörend erkennen und ab Blatt
+sin en.
+
+Harmonik
+
+
+Intervalle und Dreiklän e (in
+Grundstellun ) sin en.
+
+
+
+die Ei enschaften Konsonanz und
+Dissonanz lesend und hörend
+unterscheiden.
+
+
+
+Leittöne und ihre (dominantische)
+Auflösun sbestrebun bewusst
+wahrnehmen.
+
+
+
+Stimmführun sre eln im
+vierstimmi en Satz nachvollziehen
+und anwenden.
+
+
+Form
+
+vierstimmi e Kadenzen unter
+Anwendun der
+Stimmführun sre eln schreiben.
+
+
+
+Klassische und popularmusikalische
+Melodieverläufe harmonisieren.
+
+
+
+Melodische Formprinzipien
+erkennen und benennen (Periode,
+Satz nach Ratz).
+
+2. Reflexion und Rezeption (Lesen, Hören und Wahrnehmen)
+Grobinhalte
+
+-
+
+Werkkenntnis und Stilkunde
+
+Die Schülerinnen und Schüler können
+ motivische Verarbeitun sprinzipen
+
+Fachliche Kompetenzen
+
+sowie melodische Strukturmodelle
+im Notentext erkennen und
+interpretieren.
+
+
+sich mit Aspekten der Dur-Molltonalen klassischen Musik
+auseinandersetzen (Stilwechsel um
+1600, aufklärerische Dialektik der
+Wiener Klassik, Kunstlied,
+Richtun sstreit Absolute vs.
+Pro rammmusik).
+
+206
+
+Lehrplan GF Musik
+
+
+
+rössere Musikwerke hörend und
+lesend formal ordnen.
+
+
+
+die Entwicklun der
+afroamerikanischen Popularmusik
+(Blues, Jazz, Swin ) und
+Klan ästhetik beschreiben.
+
+
+
+Musikstücke mit einem
+rundle enden Orientierun swissen
+(z.B. bezü lich Musikart, Stil,
+Gattun , Form, Komponist/-in oder
+des historischen Kontexts)
+verknüpfen.
+
+3. Lern ebiet: Produktion und Reproduktion
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Vokale Interpretation
+
+Die Schülerinnen und Schüler können
+ Vokalstücke unterschiedlicher
+Musikstile und in unterschiedlichen
+(Landes-)Sprachen adäquat
+interpretieren.
+
+
+Vokalstücke textlich und melodisch
+phrasieren.
+
+
+
+Vokalstücke mit passender Stimmund Klan
+
+ebun (z.B. clean vs. soul)
+
+interpretieren.
+
+Bandspiel
+
+in mehrstimmi en Liedsätzen,
+Kanons und Mash-Ups musikalisch
+intera ieren.
+
+
+
+Komposition
+
+ternäre Blues- und Swin -Stücke mit
+Band-Instrumenten interpretieren.
+
+
+
+kurze Melodieverläufe anhand
+melodischer Strukturmodelle
+(Periode, Satz nach Ratz)
+komponieren.
+
+
+
+einfache vokale Be leitstimmen zu
+Pop-Liedern und klassischen
+Kadenzmodellen entwickeln.
+
+207
+
+Lehrplan GF Musik
+
+3. Klasse
+1. Lern ebiet: Analyse (Konstruktion, analytisches Hören und Sin en)
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Tonhöhe
+
+Die Schülerinnen und Schüler können
+ im Tonraum 1-8 Melodieverläufe
+hörend erkennen und ab Blatt
+sin en.
+
+Harmonik
+
+
+Septakkorde in Grundstellun
+notieren, lesen, benennen und auf
+der Klaviatur wieder eben.
+
+
+
+Vorhaltsakkorde notieren, lesen,
+benennen und auf der Klaviatur
+wieder eben.
+
+
+
+Tonale Schlusswendun en und
+idiomatische harmonische
+Phänomene erkennen und
+interpretieren.
+
+
+
+den Dominantseptakkord im
+vierstimmi en Satz einbauen.
+
+
+
+Zwischendominanten erkennen und
+benennen.
+
+
+
+akkordfremde Töne erkennen und
+benennen.
+
+2. Reflexion und Rezeption (Lesen, Hören und Wahrnehmen)
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Werkkenntnis und Stilkunde
+
+Die Schülerinnen und Schüler können
+ Entwicklun en und Veränderun en
+des 19./20. Jahrhunderts
+nachvollziehen und in einen
+soziolo ischen Kontext einordnen
+(Auflösun der Dur-Moll-Tonalität
+am Ende 19. Jahrhundert,
+
+Musiksoziolo ie, Musikanthropolo ie
+
+Popkulturelle Strömun en, Black
+Music).
+
+
+sich einen rudimentären Überblick
+über die Funktionen von Musik
+verscha en.
+
+
+
+eine musiksoziolo ische
+Fra estellun entwickeln und mittels
+
+208
+
+Lehrplan GF Musik
+
+Recherchearbeit fundiert
+beantworten.
+Musikerzeu nisse und Instrumente anderer
+Kulturkreise erschliessen.
+3. Lern ebiet: Produktion und Reproduktion
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Vokale Interpretation
+
+Die Schülerinnen und Schüler können
+ in einfacher mehrstimmi er Vokalmusik eine Stimme (auch Mittelstimme resp. Bassstimme) selbstständi sin en.
+
+
+Bandspiel
+
+einfache Lied-/Son be leitun en
+schreiben.
+
+
+
+rhythmische Grooves mit Synkopierun en auf erweiterter Perkussion
+(Latin Percussion) spielen.
+
+
+
+Komposition/Producin
+
+Stücke mit Septakkorden auf BandInstrumenten interpretieren.
+
+
+
+eine adaptive Musikkreation planen
+und ausführen (Arran ement, Stilkopie, formalisierter Pop-Son ).
+
+
+
+komplexere audio-visuelle Projekte
+mit di italen Hilfsmitteln umsetzen.
+
+209
+
+Lehrplan GF Musik
+
+Lehrplan für das Er änzun sfach Musik
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+3*
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Das Er änzun sfach Musik – bestehend aus den beiden Fächern Musik und Instrumentalunterricht – erweitert den musikalischen Erfahrun shorizont und vertieft die Erlebnisfähi keit durch
+das ei ene Musizieren und Kreieren, durch di erenzierte Hörerfahrun en und den Zu an
+
+zu
+
+musikalischen Veranstaltun en.
+Im Anschluss an das Grundla enfach Musik werden die hier erworbenen Kompetenzen weiterentwickelt und exemplarisch vertieft. Dazu werden im Rahmen von Werkkenntnis und Stilkunde
+repräsentative Werke unter besonderer Berücksichti un von sowohl musikalischen Aspekten
+(wie Klan bild, Material und Form) als auch soziokulturellen Parametern (wie Au ührun spraxis,
+soziale Funktion) betrachtet und in einem historischen, sozialen und lobalen Kontext verortet.
+Daneben wird das im Grundla enfach erarbeitete Ensemble-Spiel weiterentwickelt und die musikalische wie auch soziale Interaktion eschult.
+Mit der Durchführun eines künstlerisch und inhaltlich strin enten performativen Musikprojekts
+– zum Beispiel in Form eines Musiktheaters oder einer Revue – soll einerseits eine ei ene Spezialisierun und Akzentsetzun in einem musikalischen Themenfeld und andererseits die kreative
+Entwicklun und or anisatorische Planun eines kulturellen Anlasses efördert werden. Eine Verknüpfun mit dem Instrumentalunterricht ist sinnvoll.
+Durch die vertiefte Durchdrin un von Theorie und Praxis bietet das Fach Unterstützun für die
+bewusste Wahl von musikalischen An eboten in deren heute nahezu unüberschaubaren Vielfalt
+und leitet damit seinen Beitra auf dem We zur Mündi keit. Es zei t Perspektiven für die ei ene
+Ausübun und das aktive Hören von Musik auf und erö net zudem Handlun sspielräume für die
+Mit estaltun des musikalischen Lebens im ei enen sozialen Umfeld und in der Gesellschaft.
+
+2.
+
+Beitra des Fachs zu den überfachlichen Kompetenzen
+
+Das Grundla enfach Musik (Schulfach Musik) fördert besonders fol ende überfachlichen
+Fähi keiten:
+
+*Die Schülerinnen und Schüler bele en zusätzlich eine Lektion Instrumentalunterricht
+
+210
+
+Lehrplan EF Musik
+
+Reflexive Fähi keit:
+ aktuelles Scha en in verschiedenen Kunstsparten sowie den Um an mit überlieferten
+Kunstwerken und -formen wahrnehmen und deren esellschaftliche Relevanz erfassen
+
+
+massenmediale Einflüsse erkennen, prüfen und Kriterien zur bewussten Auswahl
+entwickeln
+
+
+
+die Geschichtlichkeit von Überlieferun en einer an den zeitlichen Ablauf ebundenen
+Kunstform berücksichti en
+
+
+
+das ei ene Abstraktions- und Vorstellun svermö en anhand musikalischer Notate
+verfeinern
+
+
+
+mit Materialan eboten und Fachliteratur bewusst um ehen
+
+Sozialkompetenz:
+ ein
+emeinsames Projekt mit anderen Menschen erarbeiten und erfol reich
+abschliessen
+
+
+in einer Gruppe verantwortun svoll mitwirken und eine deﬁnierte Funktion ausüben
+
+Sprachkompetenz:
+ sich überle t und sprachlich an emessen über die im Fach Musik besonders wichti en
+nonverbalen Aspekte äussern
+Methodenkompetenz:
+ verschiedene Analyseansätze kennen lernen und je nach Untersuchun s e enstand
+adäquat anwenden
+
+
+Übun s- / Trainin smodi hinsichtlich des Formstandes (Ist-Zustand) und des PhasenZiels (Soll-Zustand) bewusst und be ründet wählen
+
+IKT-Kompetenz:
+ mit elektronischen Quellen, Online-Lexika und Suchmaschinen selbstverständlich
+um ehen
+
+
+die Mö lichkeiten speziﬁscher Software (z.B. anhand Audiodesi n-, Gehörbildun s- und
+Notationspro rammen) ezielt nutzen
+
+Interesse:
+ den ei enen Interessenhorizont kennenlernen und erweitern
+
+
+ei ene Stärken und Schwächen erkennen und konsequent an der ei enen
+Weiterentwicklun arbeiten
+
+3.
+
+Leistun sbewertun
+
+Die Leistun sbewertun erfol t in der Re el mit drei bis vier Prüfun sanlässen. Diese ﬁnden in
+Form von praktischen Prüfun en (z.B. Bandpraxis, Kompositionsprojekte etc.) wie auch von
+schriftlichen
+
+Prüfun en
+
+(z.B.
+
+schriftliche
+
+Papers,
+
+Werkanalyse
+
+etc.)
+
+statt.
+
+Grössere
+
+kompositorische und/oder performative Projekte können im Sinne von Semesterarbeiten auch
+mit einer mehrfach
+
+ewichteten Note bewertet werden. Das En a ement bzw. die mündliche
+
+Beteili un im Unterricht wird ebenfalls zur Leistun sbewertun heran ezo en.
+
+211
+
+Lehrplan EF Musik
+
+4.
+
+Querverbindun zu anderen Fächern
+
+Bezü e
+
+sind
+
+mö lich
+
+zu
+
+Sprachfächern
+
+(u.a.
+
+Sprachkompetenz,
+
+Musiktheater/Oper,
+
+Epochenbe ri e, Wortschatz, Diktion, Stimmhy iene), zu Geschichte, Philosophie, Psycholo ie
+und Reli ion (u.a. historisches Kontextwissen, Epochenbe ri e, Weltanschauun smodelle,
+Funktionen von Musik), zu Wirtschaft (u.a. Musik als Ware), zu Biolo ie und Sport (u.a.
+Körperhaltun , Stimme, Tanz) und zu bildnerischem Gestalten (u.a. bildende Künste,
+Epochenbe ri e, spartenüber reifende Kunst attun en und -projekte).
+
+212
+
+Lehrplan EF Musik
+
+C. Klassenlehrpläne
+4. Klasse
+1. Lern ebiet: Reflexion und Rezeption (Lesen, Hören und Wahrnehmen)
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Werkkenntnis und Stilkunde
+
+Die Schülerinnen und Schüler können
+
+Parameter zur strukturellen, formalen
+und historischen Beschreibun von
+Musik aus dem Grundla enfach Musik
+abrufen.
+
+
+ihre Werkkenntnis erweitern und mit
+einem Orientierun swissen hinsichtlich
+Arten, Stilen, Gattun en, Formen und
+Strömun en verknüpfen.
+
+
+
+exemplarische Kompositions- und
+Arran ierkonzepte nachvollziehen.
+
+Ö entliches Kulturleben
+
+
+die zeit enössische / aktuelle
+Konzertpraxis mitverfol en, einordnen
+
+Musiksoziolo ie, Musikanthropolo ie
+
+und kommentieren.
+
+
+für sie neue musikalische Phänomene
+mit lobaleren, unabhän i eren Kriterien
+deskriptiv und wissenschaftlich
+beschreiben.
+
+
+
+eine musiksoziolo ische Fra estellun
+entwickeln und mittels Recherchearbeit
+fundiert beantworten.
+
+2. Lern ebiet: Produktion – Reproduktion – Performance
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Arran ement und Komposition
+
+Die Schülerinnen und Schüler können
+
+existierende Musikstücke für eine bestimmte Besetzun adaptieren und arran ieren.
+
+
+die kennen elernten Kompositions- und
+Arran ierkonzepte anwenden.
+
+
+
+ein ei enes Musikstück selbstreflektierend verfassen und adäquat notieren.
+
+
+Musikalische Performance
+
+komplexere audio-visuelle Projekte mit
+di italen Hilfsmitteln umsetzen.
+
+
+
+im Rahmen einer Musik-Performance
+solistisch oder im Ensemble künstlerisch
+
+213
+
+Lehrplan EF Musik
+
+auftreten.
+
+
+in der Gruppe eine künstlerisch und inhaltlich strin ente Musik-Performance
+konzipieren, or anisieren, bewerben und
+durchführen.
+
+214
+
+Lehrplan EF Musik
+
+Lehrplan für das Er änzun sfach Philosophie
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+B. Didaktische Konzeption
+Das Er änzun sfach Philosophie fördert besonders
+Reflexive Fähi keiten
+ Fähi keit, sich zu wundern und o ene Fra en zu sehen
+
+
+Kritisch-forschendes Denken
+
+
+
+Kritik- und Urteilsfähi keit
+
+
+
+Fähi keit, Erkenntnisse und Standpunkte in rössere Zusammenhän e zu stellen
+
+
+
+Intellektuelle Kreativität
+
+
+
+Selbstständi keit und Verantwortun
+
+Sozialkompetenz
+ Sich eine ei ene Meinun bilden, die nicht nur die ei enen Interessen im Blick hat
+ Den ei enen Standpunkt vertreten, sich für Anlie en einsetzen
+
+
+O en sein, andere Standpunkte respektieren und in Betracht ziehen
+
+
+
+Die ei ene Meinun auf rund be ründeter Überle un en di erenzieren
+
+
+
+Im Sinne einer uten Gesprächs- und Streitkultur diskutieren
+
+Sprachkompetenz
+ Mündliche und schriftliche Ausdrucksfähi keit, insbesondere Präzision in Formulierun
+und Be ri lichkeit
+
+
+Fähi keit zu ar umentieren und zu erörtern
+
+
+
+Sich zurechtﬁnden in der Lektüre schwieri er und sehr unterschiedlicher Texte
+
+
+
+Bewusstsein für den komplexen Zusammenhan zwischen Wirklichkeit und Sprache
+
+IKT- Kompetenzen
+ Quellenbewusstsein
+
+
+Kritischer Um an mit der Informations- und Bilderflut der IK-Technolo ien
+
+
+
+Bewusstsein für die Auswirkun en der IK-Technolo ien auf das esellschaftliche Zusammenleben und auf die Wahrnehmun der Welt
+
+
+
+Einsicht in die Auswirkun en der IK-Technolo ien auf Politik und Wirtschaft
+
+Interesse
+ Interesse an menschlichen Grundfra en
+
+
+Bedürfnis, philosophischen und damit auch unbeantwortbaren Fra en so weit wie mö lich auf den Grund zu ehen
+
+215
+
+Lehrplan EF Philosophie
+
+
+
+Bedürfnis, Erkenntnisse und Standpunkte zu hinterfra en
+
+
+
+Intellektuelle Neu ier
+
+Arbeits- und Lernverhalten
+ Konzentrationsfähi keit
+
+
+Ausdauer, Beharrlichkeit, Durchhaltewillen
+
+
+
+Fähi keit, sich nicht deﬁnitiv beantwortbaren Fra en zu stellen und ihnen nachzu ehen
+
+
+
+Fähi keit, das neu Erarbeitete auf kritische Art zu bereits Gelerntem in Bezu zu stellen
+
+
+
+Methodenbewusstsein
+
+Querverbindun zu anderen Fächern
+
+
+Bildnerisches Gestalten: z. B. Ästhetik, Erkenntnistheorie
+
+
+
+Biolo ie, Chemie: z. B. Erkenntnistheorie, Ethik
+
+
+
+Deutsch: z. B. wichti e Fra estellun en der philosophischen Tradition, Methoden der
+Textinterpretation
+
+
+
+Geschichte: z. B. Ursprün e des Philosophierens, philosophische Texte
+
+
+
+Wirtschaft und Recht: z. B. Anthropolo ie, Ethik
+
+216
+
+Lehrplan EF Philosophie
+
+C. Klassenlehrplan
+4. Klasse
+1.
+
+Lern ebiet: Ursprün e des Philosophierens
+
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Philosophische Fra en und Disziplinen im
+
+Die Schülerinnen und Schüler können
+ die Ei enart philosophischen Fra ens und
+
+Überblick
+
+Reflektierens erklären.
+
+
+rundle ende Fra estellun en philosophischer Disziplinen verstehen (z.B. Anthropolo ie: Worin unterschieden sich
+Menschen von Tieren und technischen
+Apparaten?).
+
+
+
+Motive des Philosophierens (z.B. Staunen,
+Zweifeln, nach einem Sinn fra en) nachvollziehen.
+
+
+Entstehun der Philosophie in der Antike
+
+die Anfän e philosophischen Denkens in Indien, China und Griechenland im Ver leich würdi en.
+
+2.
+
+Lern ebiet: Grundle ende Themen und Be ri e der Philosophie
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Praktische Philosophie: Ethik
+
+
+
+Grundbe ri e der Ethik erklären und
+sach erecht anwenden (z.B. Moral vs.
+Ethik, Freiheit).
+
+
+
+Grundpositionen der Ethik erklären und
+zur Beurteilun moralischer Fra en anwenden (z.B. Utilitarismus, Pflichtethik).
+
+Theoretische Philosophie: Erkenntnistheorie
+
+
+
+einen ei enen ethischen Standpunkt dif-
+
+
+
+ferenziert be ründen.
+Grundbe ri e der Erkenntnistheorie erklären und sach erecht anwenden (z.B.
+Wissen, Wahrheit). Grundpositionen der
+Erkenntnistheorie erklären (z.B. Rationalismus, Empirismus).
+
+
+
+die Gülti keit von Ar umentationen überprüfen.
+
+217
+
+Lehrplan EF Philosophie
+
+
+
+Ein weiteres Grundthema der Philosophie:
+
+einschlä i e Grundbe ri e und -positio-
+
+(z.B. politische Philosophie, Sprachphiloso-
+
+nen erklären,
+
+phie, Ästhetik)
+
+auf Phänomene der Lebenswelt anwenden und einen be ründeten ei enen
+Standpunkt einnehmen.
+
+3.
+
+Lern ebiet: Philosophische Texte
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Textauszü e von den Vorsokratikern
+bis zur Ge enwart (mit epochenty-
+
+Die Schülerinnen und Schüler können
+ philosophischen Texten in beharrlicher Ana-
+
+pischer Fra estellun oder mit e-
+
+lyse nach ehen und Verständnisschwieri kei-
+
+meinsamem Thema)
+
+ten überwinden.
+
+
+den Inhalt eines anspruchsvollen Textes
+strukturiert zusammenfassen.
+
+
+
+den Ar umentationszusammenhan eines
+Textes herausarbeiten
+
+4.
+
+Lern ebiet: Methoden der philosophischen Auseinandersetzun
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Philosophischer Dialo
+
+
+
+Die Schülerinnen und Schüler können Sokrates‘
+Methode der Dialo führun verstehen und anwenden.
+
+
+
+philosophische Fra en und Themen im Dialo
+
+e-
+
+meinsam entwickeln.
+Philosophischer Essay
+
+
+
+eine Fra e bzw. ein Thema der Philosophie in einem ar umentierenden Essay selbstständi entwickeln und (so weit wie mö lich) klären.
+
+
+
+Ar umente entwickeln, auf ihre Stichhalti keit
+und Überzeu un skraft prüfen und e eneinander abwä en, zu einem (vorläuﬁ en) Er ebnis elan en.
+
+218
+
+Lehrplan EF Philosophie
+
+5.
+
+Lern ebiet: Ei enes Philosophieren
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Anwenden philosophischer Inhalte
+
+Die Schülerinnen und Schüler können
+ philosophische Inhalte (Theorien, Be ri e, Me-
+
+auf konkrete Fälle und Lebensbereiche
+
+thoden) sach erecht ebrauchen.
+
+
+Fra en und Phänomene der Lebenswelt, auch der
+persönlichen Lebenswelt, mit Hilfe philosophischer Hinsichten verstehen und einordnen.
+
+
+
+ei enes Nachdenken mit philosophischen Inhalten verknüpfen.
+
+Beurteilun des Gelernten und
+
+
+
+selbstständi es Weiterdenken
+
+eine Fra e bzw. ein Thema der Philosophie in einem ar umentierenden Essay selbstständi entwickeln und (so weit wie mö lich) klären.
+
+
+
+Ar umente entwickeln, auf ihre Stichhalti keit
+und Überzeu un skraft prüfen und e eneinander abwä en, zu einem (vorläuﬁ en) Er ebnis elan en.
+
+219
+
+Lehrplan EF Philosophie
+
+Lehrplan für das Grundla enfach Physik
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+2
+
+2
+
+2
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Der Unterricht im Grundla enfach Physik vermittelt einen Überblick über die experimentellen
+und theoretischen Methoden zur Erforschun der Natur. Er ermö licht Einblicke in die technischen Anwendun en der Physik.
+Die Schülerinnen und Schüler werden befähi t, Naturphänomene und Prozesse der Technik
+mathematisch und sprachlich zu beschreiben. Sie lernen mit Modellvorstellun en umzu ehen,
+in kausalen Zusammenhän en zu denken und Experimente zur Erkenntnis ewinnun einzusetzen.
+Der Unterricht schafft inhaltliche und arbeitstechnische Voraussetzun en, um ein Studium aufzunehmen. Er vermittelt all emeinbildende Aspekte und zei t die Bedeutun von Physik und
+Technik für die moderne Gesellschaft auf. Er befähi t die Schülerinnen und Schüler, bei technischen Fra en sachkompetent an esellschaftlichen und politischen Diskussionen teilzunehmen.
+Schliesslich ibt der Unterricht auch Einblick in die historische Entwicklun des physikalischen
+Denkens. Er befähi t dazu, Mö lichkeiten und Grenzen der Naturwissenschaften zu erkennen.
+
+2. Überfachliche Kompetenzen
+Das Grundla enfach Physik fördert besonders:
+Reflexive Fähi keit
+ Hypothesen bilden und überprüfen
+
+
+Sachverhalte auf das Wesentliche reduzieren und mathematisch formalisieren
+
+
+
+Grössenordnun en richti abschätzen und Resultate auf Plausibilität prüfen
+
+Sozialkompetenz
+ Bewusstsein für naturwissenschaftliche Aspekte im Allta
+
+
+Reflektierter Um an mit Ressourcen, insbesondere Ener ie, im Allta
+
+
+
+Urteilsvermö en e enüber pseudowissenschaftlichen Aussa en und Fol erun en
+entwickeln
+
+Sprachkompetenz
+ Sachverhalte verständlich formulieren und erklären
+
+
+Gesetze und Dia ramme als Kommunikationsmittel sinnvoll einsetzen
+
+
+
+Sich präzise in der Fachsprache ausdrücken
+
+220
+
+Lehrplan GF Physik
+
+IKT-Kompetenz
+ Experimente planvoll aufbauen und durchführen
+
+
+Messwerte manuell oder mithilfe von Rechnern auswerten
+
+Interesse
+ Messwerte manuell oder mithilfe von Rechnern auswerten
+
+
+3.
+
+Interesse für die kulturelle Bedeutun der Technik
+
+Querverbindun zu anderen Fächern
+ Mathematik: z.B. Tri onometrie, Vektoren, Differential- und Inte ralrechnun
+
+
+Chemie:
+
+z.B. Coulomb esetz, Ener iebilanz
+
+
+
+Biolo ie:
+
+z.B. Au e, Gehör, Reizübermittlun , Ener ie
+
+
+
+Geo rafie:
+
+z.B. Wetter, Klimaerwärmun , Strömun , Ener ie
+
+
+
+Sprachen:
+
+z.B. Bio rafien, Literatur mit physikalischem Inhalt
+
+
+
+Geschichte: z.B. Dampfmaschine, Erdöl, Kernener ie
+
+221
+
+Lehrplan GF Physik
+
+C. Klassenlehrpläne
+2. Klasse
+1.
+
+Lern ebiet: Grundle ende Methoden und Werkzeu e
+
+Die Inhalte dieses Lern ebiets sind Arbeitsmethoden. Sie werden nicht isoliert vermittelt, sondern fliessen in der Bearbeitun des Stoffes im Anwendun sfall ein.
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Naturwissenschaftliche Arbeitsme-
+
+eine Problemstellun aus Natur oder
+Technik analysieren und sie mit Hilfe
+
+thode
+
+der Mathematik formalisieren.
+
+
+formale Lösun en erstellen, die nur
+noch von e ebenen Grössen abhän en.
+
+
+
+Physikalische Grössen und Einheiten
+
+
+
+physikalische Grössen und Einheiten
+unterscheiden.
+
+
+
+die Darstellun in 10er-Potenzen lesen und schreiben.
+
+
+
+Auf aben lösen
+
+
+
+aus Auf abenstellun en Gleichun-
+
+
+
+die Genaui keit einer Berechnun
+
+en ableiten und lösen.
+abschätzen und Resultate mit sinnvoller Genaui keit an eben.
+
+
+Experimente
+
+
+
+Experimente verstehen und erklären.
+
+
+
+Datenanalyse
+
+
+
+Daten interpretieren, auswerten und
+zweckmässi darstellen.
+
+2.
+
+Lern ebiet: Optik
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Farben
+
+𝜆 ∙ 𝑓 = 𝑐 interpretieren und anwen-
+
+den.
+
+
+
+Reflexion
+
+nen.
+
+
+
+
+wichti e Wellenlän enbereiche nen-
+
+Brechun
+
+das Reflexions esetz in einer Konstruktion anwenden.
+
+222
+
+Lehrplan GF Physik
+
+
+
+
+Linsen
+
+den We des Lichts bei Brechun an
+einer Grenzfläche bestimmen.
+
+
+
+die Ausbreitun von Lichtstrahlen
+und Abbildun durch Sammel- und
+evtl. Streulinse konstruieren.
+
+
+
+223
+
+das Bild eines Objektes berechnen.
+
+Lehrplan GF Physik
+
+3.
+
+Lern ebiet: Bewe un slehre (Kinematik)
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Geradlini e Bewe un ( leichförmi
+
+
+
+Bewe un en mathematisch beschreiben.
+
+und leichmässi beschleuni t)
+
+
+aus einer Auf abenstellun die Bewe un s leichun en ableiten und
+
+
+
+t-s-, t-v- und t-a-Dia ramme
+
+lösen.
+
+
+Dia ramme interpretieren und erstellen.
+
+
+
+
+
+freier Fall
+
+die Bedeutun der Stei un und der
+Fläche in den Dia rammen interpretieren.
+
+
+
+den freien fall als vertikal beschleuni te Bewe un mathematisch und
+mit Dia rammen beschreiben.
+
+
+
+den Wert der Fallbeschleuni un an
+der Erdoberfläche auswendi .
+
+4.
+
+Lern ebiet: Masse und Kraft (Dynamik)
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Masse und Trä heit
+
+
+
+das Konzept der schweren und trä-
+
+
+
+den Effekt der Trä heit in Allta ssi-
+
+en Masse erklären.
+tuationen erklären.
+
+
+
+
+Kräfte als Vektoren, Masse, Beschleuni un
+
+ein System wählen und die Kräfte
+einzeichnen.
+
+
+
+Kräfte, die auf verschiedene Systeme wirken, unterscheiden und das
+Wechselwirkun s esetz (drittes
+Newton’sches Gesetz) benennen.
+
+
+
+den Zusammenhan zwischen der
+Bewe un und den wirkenden Kräften herstellen (erstes und zweites
+Newton’sches Gesetz).
+
+
+
+Kräfte als vektorielle Grössen handhaben.
+
+224
+
+Lehrplan GF Physik
+
+5.
+
+Lern ebiet: Ener ie und Impuls (Erhaltun ssätze)
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Arbeit, Ener ie und Leistun
+
+Zusammenhan zwischen Arbeit und
+Ener ie verstehen.
+
+
+
+Berechnun en mit den verschiedenen Arbeits- und Ener ieformen
+durchführen.
+
+
+
+Ener iebilanz, Ener ieerhaltun
+
+
+die Ener iebilanz in konkreten Situationen formulieren.
+
+
+
+die Bedeutun des Ener ieerhaltun ssatzes erklären.
+
+
+
+Wirkun s rad
+
+
+den Wirkun s rad einer Maschine
+ermitteln.
+
+
+
+Impuls
+
+
+den Impuls erklären und damit Berechnun en durchführen.
+
+
+
+die Impulserhaltun und den Unterschied zur Ener ieerhaltun erklä-
+
+
+
+ren.
+
+Kraftstoss
+
+
+erklären, welche Materialei enschaften die Kraftwirkun während eines
+Stosses beeinflussen.
+
+
+
+die Kraft eines Stosses und die Auswirkun auf die Bewe un szustände
+berechnen.
+
+225
+
+Lehrplan GF Physik
+
+3. Klasse
+1.
+
+Lern ebiet: Elektrizitätslehre (Elektrostatik, Ströme)
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Ladun
+
+die Wechselwirkun elektrischer Ladun en untereinander phänomenolo isch erklären.
+
+
+
+
+
+Coulomb esetz, elektrisches Feld
+
+den Zusammenhan zwischen Kraft
+und Feld erklären.
+
+
+
+Auf aben im Feld von Ku elladunen lösen.
+
+
+
+
+
+Stromkreis
+
+die phänomenolo ischen Zusammenhän e zwischen Spannun und
+Stromstärke erklären.
+
+
+
+
+
+Widerstände
+
+verschiedene Typen von Widerständen anhand der Kennlinie erklären.
+
+
+
+
+
+Schaltun en
+
+Serie- und Parallelschaltun en erklären, berechnen, evtl. aufbauen und
+ausmessen.
+
+
+
+elektrische Ener ie und Leistun
+
+
+
+Ersatzwiderstand berechnen.
+
+
+
+die elektrische Ener ie als weitere
+Ener ieform in Berechnun en anwenden.
+
+2.
+
+Lern ebiet: Ma netismus
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Permanentma nete
+
+die Definition der phänomenolo ische Grössen anhand eines Stabma neten erklären.
+
+
+
+Strom erzeu t ein Ma netfeld
+
+
+
+Das Erdma netfeld erklären.
+
+
+
+das Ma netfeld um einen stromführenden Draht skizzieren.
+
+
+
+
+
+Lorentzkraft
+
+den Betra und die Richtun der Lorentzkraft bestimmen.
+
+226
+
+Lehrplan GF Physik
+
+
+
+aus ewählte technische Anwendunen und Phänomene wie Elektromotor, Generator und Wechselstrom
+qualitativ erklären.
+
+
+
+
+
+Induktion
+
+Das Prinzip der Stromerzeu un ,
+evtl. Spannun stransformation qualitativ erklären.
+
+3.
+
+Lern ebiet: Kreisbewe un
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Kinematische Grössen der Kreisbe-
+
+
+
+we un
+
+Grössen wie Frequenz, Periode und
+Winkel eschwindi keit erklären und
+anwenden.
+
+
+
+
+
+Zentripetalbeschleuni un und kraft
+
+4.
+
+die Dynamik der Kreisbewe un anhand dieser Be riffe erklären.
+
+Lern ebiet: Gravitation
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Weltbilder
+
+die Grundzü e des aktuellen Weltbildes verstehen und erklären.
+
+
+
+
+
+Gravitations esetz
+
+das Gravitations esetz anwenden,
+um die Bewe un von Himmelskörpern zu berechnen.
+
+
+
+
+
+Fallbeschleuni un 𝑔(𝑟)
+
+den Zusammenhan zwischen der
+Fallbeschleuni un und dem Gravitations esetz erklären.
+
+5.
+
+Lern ebiet: Schwin un en
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+harmonischen Oszillator
+
+Schwin un en in Dia rammen darstellen.
+
+
+
+Amplitude, Elon ation, Frequenz,
+Winkel eschwindi keit und Phase
+anwenden.
+
+227
+
+Lehrplan GF Physik
+
+
+
+Pendel
+
+
+die Ei enschaften von Feder- und
+Fadenpendel erklären und deren
+Schwin un en berechnen.
+
+
+
+edämpfte und erzwun ene Schwinun sowie Resonanzphänomene
+erklären.
+
+228
+
+Lehrplan GF Physik
+
+4. Klasse
+
+1.
+
+Lern ebiet: Wellen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Grundbe riffe
+
+
+
+ein- und zweidimensionale Wellen
+
+
+
+den Unterschied zwischen Transver-
+
+rafisch darstellen.
+sal- und Lon itudinalwellen erklären.
+
+
+mit Wellenlän e, Ausbreitun s eschwindi keit, Amplitude, Elon ation, Frequenz, Winkel eschwindi keit und Phase arbeiten.
+
+
+
+
+
+Wellenphänomene
+
+aus ewählte Wellenphänomene mathematisch oder in Worten beschreiben.
+
+2.
+
+Lern ebiet: Wärmelehre
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Temperatur und Ausdehnun ,
+
+die Bedeutun der Temperatur erklären.
+
+
+
+Ausdehnun fester und flüssi er
+Stoffe berechnen.
+
+
+
+ideales Gas
+
+
+p, V und T eines idealen Gases in Beziehun setzen und in Dia rammen
+darstellen.
+
+
+
+Temperatur und Ener ie
+
+
+die Be riffe Wärme und Temperatur
+unterscheiden.
+
+
+
+die Hauptsätze der Wärmelehre mathematisch formulieren und in konkreten Situationen anwenden.
+
+
+
+Wärmekapazität und Phasenüber
+
+än e
+
+die Grössenordnun en der Wärmemen en für Schmelzen, Erwärmen
+und Verdampfen von Wasser benennen.
+
+
+
+Wärmearbeitsmaschinen, Ener ie
+
+
+und Gesellschaft
+
+229
+
+die Umsetzun von Wärme in
+
+Lehrplan GF Physik
+
+mechanische Arbeit, und deren
+Grenzen, in Kreisprozessen erklären.
+
+
+die wirtschaftliche Bedeutun der
+Wärmearbeitsmaschine aufzei en.
+
+
+
+die physikalischen Grundla en für
+einen verantwortun sbewussten
+Um an mit Ressourcen erläutern.
+
+3.
+
+Lern ebiet: Neuere Physik
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Kernphysik
+
+die drei Strahlun sarten und deren
+Unterschiede erklären.
+
+
+
+
+
+Grundla en
+
+rundle ende Zusammenhän e (z. B.
+in der Relativitätstheorie, Quanten-,
+Astro- oder Teilchenphysik) mathematisch oder mit Worten formulieren.
+
+
+
+Anwendun en
+
+
+aus ewählte Phänomene der neueren Physik erklären.
+
+230
+
+Lehrplan GF Physik
+
+Lehrplan für das Er änzun sfach Physik
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+C. Klassenlehrpläne
+4. Klasse
+1.
+
+Lern ebiet: Wissenschaftliche Arbeitsmethodik
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Wissensbeschaffun und Um an
+mit Medien
+
+sich selbstständi Kenntnisse zu einem Themenkreis erarbeiten.
+
+
+
+Experimente und Datenanalyse
+
+
+
+
+
+Analyse von Problemstellun en aus
+
+und aufbauen.
+
+
+Natur und Technik
+
+anspruchsvolle Experimente planen
+Mess eräte zweckmässi einsetzen
+(z. B. Oszilloskop, Multimeter, Interfaces, Sensoren).
+
+
+
+eine komplexe Auf abenstellun mit
+den Mitteln der Mathematik (z. B.
+Analysis) formalisieren.
+
+
+
+die Unsicherheit eines Resultates mit
+Hilfe der Fehlerfortpflanzun ermitteln.
+
+
+
+Ableitun en und Inte rale in aus ewählten Situationen berechnen.
+
+
+
+Verfahren zum Lösen von Differenzial leichun en anwenden.
+
+2.
+
+Lern ebiet: Mechanik
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Fluidmechanik
+
+physikalische Anwendun en und
+Phänomene erklären (z. B. im Bereich
+der Medizin).
+
+
+
+technische Berechnun en aus der
+Fluiddynamik durchführen.
+
+231
+
+Lehrplan EF Physik
+
+
+
+
+
+Starrer Körper
+
+das Hebel esetz in konkreten Situationen anwenden.
+
+
+
+die an einem Körper wirkenden
+Drehmomente sowie ihre Wirkun
+bestimmen.herstellen (erstes und
+zweites Newton’sches Gesetz)
+Kräfte als vektorielle Grössen handhaben.
+
+3.
+
+Lern ebiet: Elektrizität
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Elektrisches Potenzial
+
+den Zusammenhan zwischen Spannun und elektrischem Potenzial erklären.
+
+
+
+Induktion
+
+
+das Induktionsphänomen erklären.
+
+
+
+technische Anwendun en der Elektrizität erklären (z.B. im Bereich der
+
+
+
+Medizin).
+
+Elektronik
+
+
+elektronische Schaltun en analysieren.
+
+4.
+
+Lern ebiet: Technik
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Schwin un en und Wellen
+
+rundle ende Zusammenhän e mathematisch oder mit Worten formulieren.
+
+
+
+Aktuelle Entwicklun en in der Tech
+
+nik
+5.
+
+aus ewählte Anwendun en erklären.
+
+Lern ebiet: Wärmelehre
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Wärmetransport
+
+die verschiedenen Wärmetransportmechanismen erklären.
+
+
+
+
+
+Kinetische Gastheorie
+
+Zusammenhän e zwischen Ei enschaften der Gasteilchen und
+
+232
+
+Lehrplan EF Physik
+
+thermodynamischen Grössen wie
+Druck und Temperatur erklären.
+
+
+technische Anwendun en der Wärmelehre erklären (z.B. in den Bereichen Bauwesen oder Atmosphärenphysik).
+
+6.
+
+Lern ebiet: Neuere Physik
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Quantenphysik
+
+
+
+
+
+Astronomie / -physik
+
+
+
+Relativitätstheorie
+
+
+
+Kern- und Teilchenphysik
+
+
+
+Simulation und Modellbildun
+
+
+
+Aktuelle Entwicklun en in der Physik
+
+exemplarisch den Wandel unseres
+Verständnisses der Natur aufzei en.
+
+
+
+rundle ende Zusammenhän e in
+den Teil ebieten in Worten und mathematisch formulieren.
+
+233
+
+
+
+aus ewählte Anwendun en erklären.
+
+Lehrplan EF Physik
+
+Lehrplan für das Schwerpunktfach Psycholo ie/ Päda o ik/ Philosophie (Kombifach)
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+6
+
+6
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Der Unterricht im Schwerpunktfach Philosophie/ Psycholo ie/ Päda o ik vermittelt ein breites
+und
+vertieftes Orientierun swissen, das den Schülerinnen und Schülern hilft, sich in der Vielfalt von
+Informationen, Wertsetzun en und Sinnan eboten zurechtzuﬁnden und einen ei enen, kohärenten und be ründeten
+Standpunkt zu entwickeln.
+In der Auseinandersetzun mit den drei Disziplinen werden die überfachlichen und fachlichen
+Kompetenzen efördert und entwickelt, mit dem über eordneten Ziel, die Schülerinnen und
+Schüler zu selbständi en, verantwortun sbewussten und kritischen Menschen heranzubilden
+und ihnen dabei Raum
+für die Entfaltun der ei enen Persönlichkeit zu eben.
+Die ein ehende Beschäfti un mit philosophischen, päda o ischen und psycholo ischen Fraen und Erkenntnissen unterstützt die Schülerinnen und Schüler, menschliches Verhalten und
+Erleben im weitesten
+Sinn nicht eindimensional zu beurteilen, sondern es aus dem Blickwinkel verschiedenster Erklärun sansätze
+zu verstehen und unvorein enommen einzuschätzen.
+In den drei Fachbereichen können Themen zur Sprache kommen, die ö entlich und kontrovers
+diskutiert
+werden und zu denen die Schülerinnen und Schüler ein beachtliches Vorwissen mitbrin en.
+Vorwissen
+und ö entliche Diskussionen werden in den drei Teildisziplinen er änzt, systematisch vertieft
+und
+kritisch hinterfra t.
+2.
+
+Beitra des Fachs zu den überfachlichen Kompetenzen
+
+Das Schwerpunktfach Psycholo ie/ Päda o ik/ Philosophie fördert besonders:
+
+234
+
+Lehrplan SPF PPP
+
+Reflexive Fähi keit
+ Di erenziert, kritisch-forschend denken und be ründet urteilen
+
+
+Sich in komplexen Zusammenhän en zurechtﬁnden und Erkenntnisse und Standpunkte
+in rössere Kontexte stellen
+
+Analytische Fähi keit
+ Die fachlichen und methodischen Standards für sozialwissenschaftlich aus erichtete
+Arbeiten erfüllen
+Selbst- und Sozialkompetenz:
+ Das Selbstkonzept reflektieren
+
+
+Sich der Verantwortun für die ei ene Gesundheit und Entwicklun (z. B.
+Identitätsbildun als Ju endliche) bewusst werden
+
+
+
+Sich mit Aspekten der ei enen Sozialisation auseinandersetzen
+
+
+
+Für den ei enen Lernprozess Verantwortun übernehmen
+
+Sprachkompetenz
+ Sich di erenziert und präzise ausdrücken
+
+
+Aus sprachlichen Äusserun en auch Feinheiten heraushören
+
+
+
+Konstruktiv kommunizieren und einen ekonnten Um an mit Kommunikationsschwieri keiten
+
+IKT-Kompetenz
+ Daten und Informationen ei enständi sammeln, verarbeiten und deuten
+ Verantwortun svoll und kritisch mit der Informations- und Kommunikations-Technoloie um ehen
+Interesse
+ Sich für die Vielfalt der menschlichen Existenz interessieren und diese auf der Grundla e der drei Disziplinen untersuchen
+
+
+Das Bedürfnis, Erkenntnisse und Standpunkte zu hinterfra en
+
+235
+
+Lehrplan SPF PPP
+
+C. Klassenlehrpläne
+3.Klasse
+3.1. Lern ebiete und fachliche Kompetenzen des Teilfachs Psycholo ie und Päda o ik
+1.
+
+Lern ebiet: Grundla en der Fach ebiete Psycholo ie und Päda o ik
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Einführun (obli atorisch)
+
+erläutern, mit welchem Ge enstand
+und mit welchen Zielen sich die
+Fach ebiete Päda o ik und Psycholo ie beschäfti en
+(inkl. der dazu ehöri en Terminoloie).
+
+
+
+Allta stheorien von wissenschaftlichen Theorien unterscheiden.
+
+
+
+Modellvorstellun en (obli atorisch)
+
+
+
+mit Hilfe einfacher Modellvorstellunen (z.B. das Modell despsychischen
+Geschehens nach Noltin ) psychische Prozesse
+und die Erziehun swirklichkeit beschreiben und analysieren.
+
+
+
+Wissenschaftliches Arbeiten (obli a-
+
+
+
+torisch)
+
+hermeneutische und empirische Methoden der Päda o ik und Psycholo ie im exemplarischen Kontext
+verstehen, anwenden und reflektieren.
+
+
+
+Untersuchun en im Hinblick auf das
+methodische Vor ehen analysieren
+und dazu Stellun nehmen
+
+2.
+
+Lern ebiet: All emeine Psycholo ie
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+A
+
+
+
+ression/Antisoziales Verhalten;
+
+prosoziales Verhalten (obli atorisch)
+
+236
+
+Einflussfaktoren auf das pro- und antisoziale Verhalten von Menschen
+
+Lehrplan SPF PPP
+
+aufzei en und an Fallbeispielen
+exemplarisch ana- lysieren.
+
+
+Mö lichkeiten zur Reduktion von antisozialem Verhalten/Förderun von
+prosozialem Verhalten aufzei en.
+
+
+
+durch ihr Wissen aktuelle esellschaftliche Phänomene interpretieren (z.B. Mobbin /Cybermobbin ,
+Ju end ewalt, häusliche Gewalt)
+und Handlun svorschlä e einbrinen.
+
+
+
+
+
+Wahrnehmun (obli atorisch)
+
+rundle ende Prozesse der Wahrnehmun erläutern.
+
+
+
+die Tatsache, dass Wahrnehmun
+nicht eine tatsächliche Wirklichkeit
+abbildet (sondern selektiv und konstruktiv wirkt) erkennen und die Konsequenzen auf die soziale Wahrnehmun beschreiben.
+
+
+
+die Entstehun , Funktion und Beeinflussbarkeit von Vorurteilen und Stereotypen (z.B. mit Hilfe der Hypothesentheorie der Wahrnehmun oder
+Self-Fulﬁllin Prophecy) in der sozialen Wahrnehmun diskutieren.
+
+
+
+
+
+Ko nitionen (optional)
+
+exemplarisch wichti e Funktionsweisen von ko nitiven Prozessen aufzei en (z.B. an Gedächtnis, Intellienz, Entscheiden, Problemlösen,
+Sprache).
+
+
+
+dieses Wissen zu anderen Lernbereichen (z.B. Testpsycholo ie, ko nitive Entwicklun , Lerntheorien) in
+Beziehun setzen.
+
+
+
+Emotionen und Motivationen (optio-
+
+
+
+nal)
+
+zentrale Aspekte psycholo ischer
+Emotionstheorien erläutern.
+
+
+
+die Bedin un en und Auswirkun en
+aus ewählter emotionaler Prozesse
+erläutern.
+
+
+
+die Bedeutun und Wirkun einzelner Emotionen abschätzen und verschiedene Um an sformen davon
+ableiten.
+
+
+
+
+
+Umsetzun theoretisches Wissen
+(obli atorisch)
+
+in aus ewählten Beispielen aus dem
+Allta typische Wahrnehmun s- und
+Denkmuster identiﬁzieren (z. B. in
+
+237
+
+Lehrplan SPF PPP
+
+Situationen von Stress und Erleben
+von Erfol /Misserfol ).
+
+
+Erkenntnisse aus der all emeinen
+Psycholo ie zur adäquaten Erklärun
+von Erleben und Verhalten des Menschen beiziehen
+
+3.
+
+Lern ebiet: Erziehun stheorie und Erziehun spraxis
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Grundla en der Erziehun (obli ato-
+
+
+
+risch)
+
+Auf aben, Ziele und Inhalte der Erziehun als System be reifen und
+zueinander in Beziehun setzen.
+
+
+
+Enkulturation, Sozialisation und Personalisation als rundle ende Aufaben der Erziehun darstellen
+
+
+
+Päda o ische Anthropolo ie (obli-
+
+
+
+atorisch)
+
+anthropolo ische Voraussetzun en
+(Erziehbarkeit und Erziehun sbedürfti keit) der Erziehun erläutern,
+auf historische und aktuelle Beispiele
+anwenden und damit die Notwendi keit von Erziehun be ründen.
+
+
+
+
+
+Erziehun smassnahmen (obli atorisch)
+
+verschiedene Erziehun smassnahmen bezü lich ihrer Wirkun beurteilen.
+
+
+
+entsprechende Beispiele aus dem
+Erziehun sallta analysieren und kritisch reflektieren.
+
+
+
+Erziehun sstile- und Erziehun sziele
+
+
+
+(obli atorisch)
+
+die historische Entwicklun der Erziehun sstile (z.B. Lewin, Tausch und
+Tausch) aufzei en und Erziehun sstile kritisch reflektieren.
+
+
+
+den Zusammenhan zwischen Erziehun sstilen und Erziehun szielen erkennen.
+
+
+
+
+
+Umsetzun theoretisches Wissen
+(obli atorisch)
+
+verschiedene Merkmale der Erziehun aufeinander beziehen und an
+Beispielen anwenden.
+
+
+
+fachlich be ründete Handlun svorschlä e entwickeln.
+
+
+
+Sich mit der ei enen Erziehun s eschichte auseinandersetzen.
+
+238
+
+Lehrplan SPF PPP
+
+4.
+
+Lern ebiet: Der Mensch im sozialen Kontext
+
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Mindestens zwei der unten enannten
+
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Psycholo ie der Gruppe (obli atorisch)
+
+verschiedene Merkmale von Gruppen und von Gruppenprozessen (z.B.
+Phasen der Gruppenbildun nach
+Tuckman) darle en.
+
+
+
+theoretisches Wissen in Bezu auf
+ei ene Gruppenerfahrun en reflektieren.
+
+
+
+Sozialpsycholo ische Experimente
+
+
+
+wichti e sozialpsycholo ische Experimente (z.B. Asch, Moscovici, Mil-
+
+(obli atorisch)
+
+ram, Zimbardo) anhand ihrer Fra estellun , Er ebnissen und Schlussfol erun en darstellen und in Bezu
+auf ruppendynamische Prozesse
+analysieren.
+
+
+
+die sozialpsycholo ischen Experimente kritisieren aber auch deren
+Bedeutun für esellschaftliche Phänomene und die weitere Forschun
+erkennen.
+
+
+
+Kommunikationstheorien (optional)
+
+ Modelle der Kommunikation
+(z.B. Watzlawick, Schulz von
+Thun) erläutern und diese
+miteinander ver leichen.
+ ihr theoretisches Wissen über Kommunikation praktisch umsetzen.
+
+Querverbindun en zu anderen Fächern
+ Verbindun en zum Fach Geschichte mö lich. Analyse der Taten des 2. Weltkrie es.
+
+
+Verbindun zum Fach Wirtschaft und Recht mö lich. Beeinflussun und Manipulierun
+von Konsumenten/ Konsumentenpsycholo ie.
+
+
+
+Verbindun zum Fach Deutsch. Kommunikationstheorien di erenziert/ sprachlich betrachtet.
+
+3.2. Lern ebiete und fachliche Kompetenzen des Teilfachs Philosophie
+1.
+
+Lern ebiet: Ursprün e des Philosophierens
+
+239
+
+Lehrplan SPF PPP
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Philosophische Fra en und Diszipli-
+
+
+
+nen im Überblick (obli atorisch)
+
+die Ei enart philosophischen Fraens und Reflektierens erklären.
+
+
+
+rundle ende Fra estellun en philosophischer Disziplinen verstehen
+(z.B. Anthropolo ie: Worin unterschieden sich Menschen von Tieren
+und technischen Apparaten?).
+
+
+
+Motive des Philosophierens (z.B.
+Staunen, Zweifeln, nach einem Sinn
+fra en) nachvollziehen.
+
+
+
+
+
+Entstehun der Philosophie in der
+Antike (obli atorisch)
+
+die Anfän e philosophischen Denkens in Indien, China und Griechenland im Ver leich würdi en.
+
+2.
+
+Lern ebiet: Grundle ende Themen und Be ri e der Philosophie
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+Grundbe ri e der Ethik erklären und
+sach erecht anwenden (z.B. Moral
+
+Praktische Philosophie: Ethik (obli atorisch)
+
+vs. Ethik, Freiheit).
+
+
+Grundpositionen der Ethik erklären
+und zur Beurteilun moralischer Fraen anwenden (z.B. Utilitarismus,
+Pflichtethik).
+
+
+
+einen ei enen ethischen Standpunkt
+di erenziert be ründen.
+
+
+
+
+
+Theoretische Philosophie: Erkenntnistheorie (obli atorisch)
+
+Probleme der Erkenntnis und der
+Be ründun von Wissen verstehen
+(z.B. Woher wissen wir, dass unser
+Wissen der Welt entspricht? Was
+zeichnet wissenschaftliches Wissen
+aus?).
+
+
+
+Grundpositionen der Erkenntnistheorie erklären und auf konkrete Beründun en von Wissen anwenden
+(z.B. Rationalismus, Empirismus, Kohärenztheorie).
+
+240
+
+Lehrplan SPF PPP
+
+
+
+
+
+Theoretische Philosophie: Sprachphilosophie (optional)
+
+verschiedene Erklärun sansätze zur
+Funktionsweise der Sprache erklären
+(z.B. Sprache als Zeichensystem, Gebrauchstheorie der Bedeutun ).
+
+
+
+das komplexe Verhältnis von Sprache und Wirklichkeit verstehen (z.B.
+Inwieweit sind Denken und Erkennen
+durch Strukturen der Sprache determiniert?).
+
+3.
+
+Lern ebiet: Philosophische Texte
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+Textauszü e von den Vorsokratikern
+bis zur Ge enwart (mit epochentypischer Fra estellun oder mit e
+
+meinsamem Thema) (obli atorisch)
+
+
+
+philosophischen Fra en und
+Texten in beharrlicher Analyse nach ehen und Verständnisschwieri keiten
+überwinden.
+den Inhalt eines anspruchsvollen
+Textes strukturiert zusammen- fassen.
+den Ar umentationszusammenhan
+eines Textes herausarbeiten.
+
+4.
+
+Lern ebiet: Methoden der philosophischen Auseinandersetzun
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Der philosophische Dialo (obli ato-
+
+
+
+risch)
+
+
+
+Sokrates‘ Methode der Dialo führun verstehen und anwenden.
+philosophische Fra en und Themen im Dialo emeinsam entwickeln.
+
+3.3 Gemeinsame Lern ebiete
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Menschenbilder
+
+241
+
+in der Auseinandersetzun mit
+exemplarischen Texten der
+
+Lehrplan SPF PPP
+
+
+
+
+
+Glücksvorstellun en
+
+philosophischen und päda o ischen und / oder psycholo ischen Tradition verschiedene
+anthropolo ische Grundannahmen
+zum Wesen Mensch erkennen und
+entsprechende Menschenbilder
+im ideen eschichtlichen und esellschaftlichen Kontext einordnen
+und einschätzen.
+unterschiedliche Vorstellun en
+und Formen des Glücks erkennen
+und miteinander
+ver leichen ein Bewusstsein für
+die ei ene Glücksvorstellun entwickeln.
+
+4.Klasse
+4.1. Lern ebiete und fachliche Kompetenzen des Teilfachs Psycholo ie und Päda o ik
+1.
+
+Lern ebiet: Entwicklun und Persönlichkeit
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Entwicklun stheorien und Entwicklun sstadien (obli atorisch)
+
+anhand von mindestens zwei Modellen der Entwicklun Veränderun en
+des menschlichen Erlebens und Verhaltens erläutern, entsprechende
+Fallbeispiele analysieren und pädao ische und psycholo ische Konsequenzen ableiten.
+
+
+
+
+
+Lernen (obli atorisch)
+
+Lern- und Veränderun sprozesse
+(z.B. Lerntheorien: Klassisches und
+operantes Konditionieren, sozialko nitives Lernen, Lernen durch Einsicht) beschreiben sowie Mö lichkeiten zu deren Beeinflussun (z.B.
+Lernstrate ien) aufzei en.
+
+
+
+
+
+Persönlichkeitstheorien (optional)
+
+verschiedene Persönlichkeitstheorien zueinander in Beziehun setzen
+und sich mit den Stärken und Schwächen der unterschiedlichen Ansätze
+auseinandersetzen.
+
+242
+
+Lehrplan SPF PPP
+
+Querverbindun en zu anderen Fächern
+ Verbindun en zu den Fächern Geo raﬁe oder auch Geschichte mö lich. Persönlichkeit/Identität aus interdisziplinärer Perspektive betrachtet.
+
+2.
+
+Lern ebiet: Vertiefun des Fach ebiets Päda o ik
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Historische Päda o ik (obli atorisch)
+
+Konzepte verschiedener Päda o innen und Päda o en aus unterschiedlichen Epochen (z.B.
+Pestalozzi, Montessori, Steiner, Vertreter aktueller Strömun en) darleen und miteinander ver leichen.
+
+
+
+eine zeit enössische Entwicklun in
+der Päda o ik erarbeiten (z.B. durch
+Lektüre).
+
+
+
+Päda o ische Institutionen (optional)
+
+
+
+päda o ische Institutionen (z.B. öffentliche Schule/Privatschule, Sonderschulen, Heime, Kinderta esstätten, Hochschulen) miteinander verleichen und in Bezu auf ihren, von
+der Gesellschaft e ebenen Auftra
+beurteilen.
+
+
+
+Päda o ische Auf abenfelder (opti-
+
+
+
+onal)
+
+exemplarisch päda o ische Auf abenfelder (z.B. Casemana ement, Inte ration, Elternberatun ) erläutern
+und in ihrem esellschaftlichen Wandel be reifen.
+
+
+
+
+
+Über reifend
+
+die historische Entwicklun von Theorien und Strömun en im esellschaftlichen Kontext wahrnehmen.
+
+
+
+päda o ische Konzepte adäquat zur
+Erklärun von Verhalten und Erleben
+und zwischenmenschlichem Geschehen beiziehen.
+
+3.
+
+Lern ebiet: Grundla en des Fach ebietes Psycholo ie
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Psycholo ische Schulen (obli atorisch)
+
+einen Überblick eben über wichti e
+Richtun en der Psycholo ie (z.B.
+
+243
+
+Lehrplan SPF PPP
+
+Tiefenpsycholo ie, Behaviorismus,
+ko nitive Psycho- lo ie, Neuropsycholo ie, aktuelle Strömun en) und
+diese im Hinblick auf ihre Grundannahmen zueinander in Beziehun
+setzen.
+
+
+die historische Entwicklun von Theorien und Strömun en im esellschaftlichen Kontext wahrnehmen.
+
+
+
+psycholo ische Schulen adäquat zur
+Erklärun von Verhalten und Erleben
+und zwischenmenschlichem Geschehen beiziehen.
+
+4.
+
+Lern ebiet: Psychische Gesundheit und psychische Störun en
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Grundla en (obli atorisch)
+
+menschliches Erleben und Verhalten
+unter Berücksichti un der Normproblematik beurteilen.
+
+
+
+sich mit der Problematik der Normenrelativität, Etikettierun und
+Krankenrolle auseinandersetzen.
+
+
+
+Kriterien für eine psychische Störun nennen und konkretisieren.
+
+
+
+Psychische Störun en (obli atorisch,
+
+
+
+Auswahl)
+
+die zentralen Symptome von aus ewählten psychischen Störun en erläutern.
+
+
+
+erkennen, dass psychische Störunen im Rahmen eines komplexen Zusammenspiels von biolo ischen,
+psycholo ischen und sozialen Faktoren entstehen.
+
+
+
+
+
+Behandlun und Prävention (obli atorisch, Auswahl)
+
+verschiedene störun sspeziﬁsche
+Therapiekonzepte (z.B. Verhaltenstherapie bei An ststörun en, ko nitive Verfahren bei Depressionen) in
+ihren Grundzü en wieder eben und
+miteinander ver leichen.
+
+
+
+Präventionsansätze psychischer Störun en aufzei en.
+
+
+
+
+
+Psychische Gesundheit
+
+244
+
+Schutzfaktoren/Ressourcen für die
+
+Lehrplan SPF PPP
+
+(obli atorisch)
+
+psychische Gesundheit aufzei en
+und be ründete Handlun svorschlä e entwickeln.
+
+
+Fallbeispiele analysieren und fachlich be ründete Vorschlä e zur Gesundheitsförderun entwickeln.
+
+4.2. Lern ebiete und fachliche Kompetenzen des Teilfachs Philosophie
+1.
+
+Lern ebiet: Grundle ende Themen und Be ri e der Philosophie
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Philosophische Anthropolo ie* (obli-
+
+
+
+atorisch)
+
+die Stellun der menschlichen Existenz im Spannun sfeld von Natur,
+Kultur, Technik und Transzendenz
+bedenken (z.B. Handeln vs. instinktives Verhalten, Leib-Seele-Problem,
+Vernunft und Ge- fühl, technische
+„Verbesserun “ des Menschen).
+
+
+
+das ei ene Menschsein im Lichte
+anthropolo ischer Perspektiven reflektieren.
+
+
+
+2.
+
+Ein rundle endes Thema der Philo-
+
+
+
+einschlä i e Be ri e und Gedanken
+
+sophie, ekoppelt mit der Lektüre
+
+erklären, auf Phänomene der Le-
+
+einer Ganzschrift (v l. 2. Lern ebiet
+
+benswelt beziehen und einen be-
+
+„Philosophische Texte“) (obli ato-
+
+ründeten Standpunkt dazu einneh-
+
+risch)
+
+men.
+
+Lern ebiet: Philosophische Texte
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Ein län eres Werk der philosophi-
+
+Inhalt und Ar umentationszusam-
+
+schen Tradition oder eine aktuelle
+
+menhan : einen anspruchsvollen
+
+Gesamtdarstellun eines philosophi-
+
+philosophischen Lan textes selb-
+
+schen Themas (z.B. Demokratie*,
+
+ständi verstehen.
+
+Gefühle*, Das Böse*) (obli atorisch)
+
+
+
+die Erklärun sleistun eines Textes
+di erenziert würdi en.
+
+245
+
+Lehrplan SPF PPP
+
+3.
+
+Lern ebiet: Methoden der philosophischen Auseinandersetzun
+Grobinhalte und fachliche Kompetenzen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Der philosophische Essay (obli ato-
+
+
+
+risch)
+
+eine Fra e bzw. ein Thema der Philosophie in einem ar umentierenden
+Essay selbständi entwickeln und
+(so weit wie mö lich) klären.
+
+
+
+Ar umente entwickeln, auf ihre
+Stichhalti keit und Überzeu un skraft prüfen und e eneinander abwä en, zu einem (vorläuﬁ en) Erebnis elan en.
+
+4.
+
+Lern ebiet: Methoden der philosophischen Auseinandersetzun
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+
+Anwenden philosophischer Inhalte
+auf konkrete Fälle und Lebensberei-
+
+philosophische Inhalte (Theorien,
+Be ri e, Methoden) sach erecht
+
+che* (obli atorisch)
+
+ebrauchen.
+
+
+Fra en und Phänomene der Lebenswelt – auch der persönliche Lebenswelt –] mit Hilfe philosophischer Hinsichten verstehen und einordnen.
+
+
+
+ei enes Nachdenken mit philosophischen Inhalten verknüpfen.
+
+
+
+Beurteilun des Gelernten und selb-
+
+
+
+ständi es Weiterdenken (obli atorisch)
+
+
+246
+
+Konsequenzen philosophischer Positionen und Theorien würdi en /
+abschätzen.
+eine ei enständi e Reflexion an einen philosophischen Gedanken anknüpfen.
+
+Lehrplan SPF PPP
+
+4.3
+Gemeinsame Lern ebiete
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+Eine
+
+
+
+rundle ende Fra estellun
+
+oder ein Phänomen der Lebenswelt,
+nach Mö lichkeit anknüpfend an den
+Gemein- samen Inhalt der 3. Klasse
+(z.B. Der Mensch zwischen Gut und
+Böse, Was sind Emotionen? Was ist
+Glück? Krankheit und Gesundheit,
+Geist und Gehirn, Identität)
+
+
+
+
+
+247
+
+Theorien / Überle un en / Beri e aus Philosophie, Päda o ik
+und Psycholo ie verknüpfen, um
+eine lebensweltliche Fra estellun
+oder ein Fallbeispiel besser zu verstehen und Lösun sansätze zu formulieren (= synthetischer Gesichtspunk).
+die Leistun en und Grenzen
+der drei Teildisziplinen in Bezu
+auf wissenschaftstheoretische
+Grundbe ri e beschreiben.
+die Vorzü e der Verknüpfun der
+drei Teildisziplinen bei der Auseinandersetzun mit lebensweltlichen Fra en würdi en.
+
+Lehrplan SPF PPP
+
+Lehrplan für das Er änzun sfach Psycholo ie und Päda o ik
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Der Unterricht im Er änzun sfach Psycholo ie/ Päda o ik vermittelt ein breites und
+vertieftes Orientierun swissen, das den Schülerinnen und Schülern hilft, sich in der Vielfalt von
+Informationen, Wertsetzun en und Sinnan eboten zurechtzuﬁnden und einen ei enen, kohärenten und be ründeten
+Standpunkt zu entwickeln.
+In der Auseinandersetzun mit den zwei Disziplinen werden die überfachlichen und fachlichen
+Kompetenzen efördert und entwickelt, mit dem über eordneten Ziel, die Schülerinnen und
+Schüler zu selbständi en, verantwortun sbewussten und kritischen Menschen heranzubilden
+und ihnen dabei Raum
+für die Entfaltun der ei enen Persönlichkeit zu eben.
+Die ein ehende Beschäfti un mit päda o ischen und psycholo ischen Fra en und Erkenntnissen unterstützt die Schülerinnen und Schüler, menschliches Verhalten und Erleben im weitesten
+Sinn nicht eindimensional zu beurteilen, sondern es aus dem Blickwinkel verschiedenster Erklärun sansätze
+zu verstehen und unvorein enommen einzuschätzen.
+2.
+
+Beitra des Fachs zu den überfachlichen Kompetenzen
+
+Das Er änzun sfach Psycholo ie und Päda o ik fördert insbesondere:
+Reflexive Fähi keit
+ Di erenziert, kritisch-forschend denken und be ründet urteilen
+
+
+Sich in komplexen Zusammenhän en zurechtﬁnden und Erkenntnisse und Standpunkte
+in
+rössere Kontexte stellen
+
+Analytische Fähi keit
+ Die fachlichen und methodischen Standards für sozialwissenschaftlich aus erichtete
+Arbeiten
+
+248
+
+Lehrplan EF Psychologie und Pädagogik
+
+erfüllen
+Selbst- und Sozialkompetenz:
+ Das Selbstkonzept reflektieren
+
+
+Sich der Verantwortun für die ei ene Gesundheit und Entwicklun (z. B.
+Identitätsbildun als
+Ju endliche) bewusst werden
+
+
+
+Sich mit Aspekten der ei enen Sozialisation auseinandersetzen
+
+
+
+Für den ei enen Lernprozess Verantwortun übernehmen
+
+Sprachkompetenz
+ Sich di erenziert und präzise ausdrücken
+
+
+Konstruktiv kommunizieren und einen ekonnten Um an mit Kommunikationsschwieri keiten
+
+IKT-Kompetenz
+ Daten und Informationen ei enständi sammeln, verarbeiten und deuten
+ Verantwortun svoll und kritisch mit der Informations- und Kommunikations-Technoloie um ehen
+Interesse
+ Sich für die Vielfalt der menschlichen Existenz interessieren und diese auf der Grundla e der drei Disziplinen untersuchen
+
+
+Das Bedürfnis, Erkenntnisse und Standpunkte zu hinterfra en
+
+249
+
+Lehrplan EF Psychologie und Pädagogik
+
+C. Klassenlehrpläne
+4. Klasse
+1.
+
+Lern ebiet: Grundla en der Fach ebiete Päda o ik und Psycholo ie
+Grobinhalte
+
+Fachliche Kompetenzen
+Schülerinnen und Schüler können
+
+
+
+
+
+Einführun (obli atorisch)
+
+erläutern, mit welchem Ge enstand
+sich die Fach ebiete Päda o ik und
+Psycholo ie beschäfti en (inkl. der
+dazu ehöri en Terminolo ie).
+
+
+
+Allta stheorien von wissenschaftlichen
+Theorien unterscheiden.
+
+
+
+
+
+Modellvorstellun en (optional)
+
+mit Hilfe einfacher Modellvorstellunen (z.B. das Modell des psychischen
+Geschehens nach Noltin ) psychische
+Prozesse und die Erziehun swirklichkeit beschreiben und analysieren.
+
+
+
+Wissenschaftliches Arbeiten (opti-
+
+
+
+onal)
+
+hermeneutische und empirische Methoden der Päda o ik und Psycholoie im exemplarischen Kontext verstehen, an- wenden und reflektieren.
+
+2.
+
+Lern ebiet: All emeine Psycholo ie
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+A
+
+ression/Anti- und prosoziales
+
+Einflussfaktoren auf das pro- und antisoziale Verhalten von Menschen auf-
+
+Verhalten (obli atorisch)
+
+zei en und an Fallbeispielen exemplarisch analysieren.
+
+
+Mö lichkeiten zur Reduktion von antisozialem Verhalten/Förderun von
+prosozialem Verhalten aufzei en.
+
+
+
+Wahrnehmun (optional
+
+
+rundle ende Prozesse der Wahrnehmun und ihre Auswirkun en auf Erleben und Verhalten erläutern.
+
+250
+
+Lehrplan EF Psychologie und Pädagogik
+
+
+
+
+
+Emotionstheorien (optional)
+
+
+
+Ko nition (optional)
+
+
+
+
+
+typische Phänomene der sozialen
+Wahrnehmun theorie- eleitet (z.B.
+mit Hilfe der Hypothesentheorie der
+Wahrnehmun oder Self-Fulﬁllin Prophecy) analysieren.
+die Bedin un en und Auswirkun en
+aus ewählter emotionaler Prozesse
+erläutern.
+exemplarisch wichti e Funktionsweisen von ko nitiven Prozessen aufzeien (z.B. an Gedächtnis, Intelli enz,
+Entscheiden, Problemlösen, Sprache)
+
+
+
+Gesellschaftliche Relevanz (obli a-
+
+und ihre Bedeutun für das menschli-
+
+torisch)
+
+che Erleben und Verhalten darle en.
+
+
+durch ihr Wissen aktuelle esellschaftliche Phänomene interpretieren
+(z.B. Mobbin /Cybermobbin , Juend ewalt, häusliche Gewalt) und
+Handlun svorschlä e einbrin en.
+
+3.
+
+Lern ebiet: Erziehun stheorie und Erziehun spraxis
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+Auf aben, Ziele und Inhalte der
+
+Auf aben, Ziele und Inhalte der Erzie-
+
+Erziehun als System be reifen
+
+hun (optional)
+
+und zueinander in Beziehun setzen.
+
+
+den esellschaftlichen, kulturellen und individuellen Einfluss auf
+enannte Bereiche der Erziehun
+erkennen und analysieren.
+
+
+
+Päda o ische Anthropolo ie (obli ato
+
+risch)
+
+anthropolo ische Voraussetzunen (Erziehbarkeit und Erziehun sbedürfti keit) der Erziehun erläutern, auf historische
+und aktuelle Beispiele anwenden
+und damit die Notwendi keit von
+Erziehun be ründen.
+
+
+
+Päda o ische Strömun en (optional,
+
+
+Auswahl)
+
+Konzepte verschiedener Pädao innen und Päda o en aus
+
+251
+
+Lehrplan EF Psychologie und Pädagogik
+
+unterschiedlichen Epochen (z.B.
+Pestalozzi, Montessori, Steiner,
+Vertreter aktueller Strömun en)
+darle en und miteinander ver
+
+leichen.
+
+Erziehun sstile und Erziehun smassnahmen (optional)
+
+
+verschiedene Erziehun sstile
+und/oder Erziehun smassnahmen bezü lich ihrer Wirkun beurteilen.
+
+
+
+
+entsprechende Beispiele aus
+dem Erziehun sallta analysieren
+
+Päda o ische Institutionen (optional)
+
+und kritisch reflektieren.
+
+
+päda o ische Institutionen (z.B.
+ö entliche Schule/Privatschule,
+Sonderschulen, Heime, Kindertaesstätten, Hochschulen) miteinander ver leichen und in Bezu
+
+
+
+auf ihren, von der Gesellschaft
+
+Päda o ische Auf abenfelder (optional)
+
+e ebenen Auftra beurteilen.
+
+
+exemplarisch päda o ische Aufabenfelder (z.B. Casemana e-
+
+
+
+ment, Inte ration, Elternbera-
+
+Gesellschaftliche Relevanz
+
+tun ) erläutern und in ihrem esellschaftlichen Wandel be reifen.
+
+
+aktuelle, esellschaftlich relevante päda o ische Fra en diskutieren.
+
+
+
+eine zeit enössische Entwicklun in der Päda o ik erarbeiten
+(z.B. durch Lektüre).
+
+252
+
+Lehrplan EF Psychologie und Pädagogik
+
+4.
+
+Lern ebiet: Individuum und Gesellschaft
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+Entwicklun (optional, Auswahl)
+
+für aus ewählte Entwicklun sstadien (Altersbereiche) exemplarisch wichti e Entwicklun sbereiche (z.B. Bindun , ko nitive Entwicklun , moralische Entwicklun ,
+Identitätsentwicklun , intime Beziehun en, Pension) mit Hilfe der
+entsprechenden Entwicklun stheorien (z.B. Bowlby, Pia et, Kohlber , Erikson) darstellen.
+
+
+
+die Entwicklun beeinflussende
+Faktoren (z.B. Anla e, Umwelt,
+Selbstbestimmun oder Reifun
+und Lernen) auf verschiedene
+Entwicklun sstadien anwenden.
+
+
+
+die Bedeutun entwicklun spsycholo ischer Erkenntnisse für andere Lern ebiete (z.B. Erziehun ,
+Persönlichkeit) diskutieren.
+
+
+
+Sozialpsycholo ie (obli atorisch, Auswahl)
+
+
+
+verschiedene Merkmale von
+Gruppen und von Gruppenprozessen (z.B. Phasen der Gruppenbildun nach Tuck- man) darle en.
+
+
+
+theoretisches Wissen in Bezu auf
+ei ene Gruppenerfahrun en reflektieren.
+
+
+
+wichti e sozialpsycholo ische Experimente (z.B. Asch, Moscovici,
+Mil ram, Zimbardo) anhand ihrer
+Fra estellun , Er ebnissen und
+Schlussfol erun en darstellen und
+kritisieren.
+
+
+
+Psycholo ie Schulen (optional, Auswahl)
+
+253
+
+Lehrplan EF Psychologie und Pädagogik
+
+
+
+einen Überblick eben über wichti e Richtun en der Psycholo ie
+(z.B. Tiefenpsycholo ie, Behaviorismus, ko nitive Psycholo ie,
+Neuropsycholo ie, aktuelle Strömun en) und diese im Hinblick auf
+ihre Grundannahmen zueinander
+in Beziehun setzen.
+
+
+
+psycholo ische Schulen adäquat
+zur Erklärun von Verhalten und
+Erleben und zwischenmenschlichem Geschehen beiziehen.
+
+
+
+Psychische Gesundheit und psychische
+Störun (obli atorisch, Auswahl)
+
+
+
+menschliches Erleben und Verhalten unter Berücksichti un der
+Normproblematik und der Kriterien einer psychischen Störun
+beurteilen.
+
+
+
+die Grundla en von Dia nostik
+darstellen.
+
+
+
+die zentralen Symptome aus ewählter psychischer Störun en
+(z.B. An ststörun en, Depressionen, Psychosen/Schizophrenie,
+Essstörun en, Sucht) darle en
+und in Fallbeispielen erkennen.
+
+
+
+verschiedene störun sspeziﬁsche
+Therapiekonzepte (z.B. Verhaltenstherapie bei An ststörun en,
+ko nitive Verfahren bei Depressionen) in ihren Grundzü en wieder eben und miteinander verleichen.
+
+
+
+die störun sspeziﬁsche und all emeine Wirksamkeit der Therapiekonzepte beurteilen
+
+
+
+die Bedeutun der verschiedenen
+Schulen der Psycholo ie für die
+Therapiekonzepte verstehen.
+
+254
+
+Lehrplan EF Psychologie und Pädagogik
+
+
+
+Gesellschaftliche Relevanz (obli atorisch)
+
+
+
+die Relevanz der Entwicklun spsycholo ie für esellschaftliche
+und politische Entscheidun en
+(z.B. Schulpolitik) verstehen.
+
+
+
+die Bedeutun der Sozialpsycholo ie für esellschaftliche Phänomene und die weitere Forschun
+erkennen.
+
+
+
+ihr Wissen um psychische Gesundheit und Krankheit im Uman mit sich selbst und Anderen
+verantwortun svoll einsetzen.
+
+255
+
+Lehrplan EF Psychologie und Pädagogik
+
+Lehrplan für das Er änzun sfach Reli ionslehre
+
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+B. Didaktische Konzeption
+(1) Beitra des Faches zur ymnasialen Bildun
+Das Er änzun sfach Reli ionslehre an unserer Schule stützt sich auf die im fächerbezo enen
+kantonalen Lehrplanteil formulierten all emeinen Bildun sziele des Faches. Um diese Ziele zu
+erreichen, ist der Besuch einer Syna o e, Moschee und eines buddhistischen Tempels mit Teilnahme an einem Ritual vor esehen.
+(2) Überfachliche Kompetenzen
+Reflexive Fähi keiten
+
+
+Kritik- und Urteilsvermö en
+
+Sozialkompetenz
+
+
+Toleranz und Dialo bereitschaft
+
+Sprachkompetenz
+
+
+mündliche und schriftliche Ausdrucks- und Ar umentationsfähi keit
+
+IKT- und Medienkompetenz
+
+
+Durchführen von Recherchen und Beurteilen der Informationsquellen auf ihre Verlässlichkeit
+
+
+
+Kritischer Um an mit Filmdokumenten und Bildern als Quellen
+
+
+
+Inhaltlich und formal korrekte und di erenzierte Präsentation umfan reicher Informationen
+mit Hilfe elektronischer Geräte und Präsentationspro rammen unter Einhaltun der Urheberrechte
+
+Interesse
+
+
+Interesse an menschlichen Grundfra en, Neu ier
+
+(3) Querverbindun zu anderen Fächern
+
+
+Bildnerisches Gestalten: sakrale Kunst, Kirchenbau, Symbole, Reli iöse Inhalte in der Kunst-
+
+
+
+Biolo ie: Genetik, Sexualität, Evolution und Schöpfun , biolo ische Anthropolo ie, Ökolo-
+
+eschichte
+ie, Leben und Tod, Gehirnforschun , Fortpflanzun smedizin, Pränatale Dia nostik, Gentechnolo ie, Entstehun des Lebens
+
+256
+
+Lehrplan EF Religionslehre
+
+
+
+Deutsch: Literatur attun en, Shoa (Holocaust) als Grundla enwissen für deutsche Literatur
+nach dem 2. Weltkrie , Mythos als literarische Form in der Reli ion, biblische Narration als
+Teil unserer Kultur
+
+
+
+Geschichte: Quelleninterpretation, Staat und Kirche, Reformation, christliche Menschenrechte, Befreiun sbewe un en, Ausbreitun des Islam / Osmanisches Reich / Islamismus,
+Israel-Palästina- Konflikt, Macht von Symbolen
+
+
+
+Musik: sakrale Musik, Inspiration, Meditation, Reli iöses in der Popmusik
+
+
+
+Philosophie: Atheismus und Reli ionskritik, Wissen und Glauben, Erkenntnis- und Wissenschaftstheorie, reli iöses Sprachverständnis, Metaphysik, Ethik, Reli ionskritik
+
+
+
+Psycholo ie: Symbol, Individuation und Sozialisation, Meditation, Tiefenpsycholo ie und
+Weltbilder, Sinnfra e, der Schatten und das Böse, Reli ionskritik, Grenzerfahrun en
+
+
+
+Physik: physikalische und reli iöse Weltbilder, Galilei und Kepler, Natur esetze und Wunder, Entstehun des Alls
+
+
+
+Sport: Körperlichkeit und Spiritualität, ethisch verantwortbarer Um an mit A
+
+
+
+Sprachen: reli iöse Fra estellun en in der Literatur, Aufklärun , Text attun en und Sprach-
+
+ressionen
+
+formen, Symbol
+
+
+Wirtschaft und Recht: Dritt-Welt-Problematik, Berufsethik, Reli ionsfreiheit und Gewissensfreiheit, Recht und Scharia, Zinsnehmen und Wirtschaft in islamischen Staaten
+
+257
+
+Lehrplan EF Religionslehre
+
+C. Klassenlehrpläne
+4. Klasse
+1.
+
+Lern ebiet: Reli ion und Kultur
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Reli ionsbe ri e
+ Wissen der Reli ionen
+
+Schülerinnen und Schüler können
+ den Be ri Reli ion herleiten, inhaltlich
+
+
+
+Wirkun der Reli ionen
+
+problematisieren und vor diesem Hinter-
+
+
+
+Herkunft der Reli ionen
+
+rund ihr ei enes Reli ionsverständnis
+bedenken.
+
+
+die verschiedenen Dimensionen von Reliion und die verschiedenen Au assun en
+von weltanschaulichen Konzepten (z.B.
+Atheismus, Monismus, Deismus) unterscheiden. ne ative wie positive Funktionen und Wirkun en von Reli ion darleen.
+
+
+
+die Positionen der Reli ionskritik (z.B. von
+Feuerbach, Marx, Freud u.a.) einschätzen
+und hinterfra en.
+
+
+
+die eo rafische und numerische Verbreitun der Reli ionen einschätzen.
+
+
+
+den ei enen reli iösen/ weltanschaulichen Standpunkt be ründen und vertreten.
+
+
+
+die ei ene reli iöse / weltanschauliche
+Sozialisierun sowie positive und ne ative
+Erfahrun en mit Reli ion kritisch reflektieren.
+
+Rituale, Brauchtum und Allta sreli iosität
+ Reli ion im Allta
+
+
+
+Kult und Ritus als eine Dimension von Reli ion wahrnehmen und im reli iösen Allta in der Schweiz erkennen.
+
+
+
+
+
+Reli ion im ö entlichen Raum
+
+reli iöse oder quasireli iöse Elemente im
+ö entlichen Raum als solche erkennen
+und einordnen.
+
+258
+
+Lehrplan EF Religionslehre
+
+
+
+Reli ion in der Gesellschaft
+
+
+
+Verhältnis von Reli ion und Staat
+
+die Verschränkun von Reli ion und Staat
+im lobalen Wettstreit der Reli ionen erfassen, analysieren und beurteilen.
+
+
+
+den Anteil kultureller und reli iöser Hinter ründe von politischen Konflikten abwä en.
+
+
+
+Verhältnis von Reli ion und Individuum
+
+
+
+die reli iösen Prä un en von säkularen
+Gesellschaften verstehen (z.B. der chinesischen vom Konfuzianismus und Taoismus, konfessionelle Prä un en in der
+Schweiz).
+
+
+
+stereotype Vorurteile e enüber Reli ionen (Bsp. Antisemitismus) hinterfra en.
+wissenschaftliche Kriterien zur Beurteilun reli iöser Sonder ruppen und -formen («Sekten») anwenden.
+
+
+
+die Mechanismen von totalitären reli iösen Gruppierun en erkennen und die Eienheiten von Fundamentalismus beschreiben.
+
+Wirkun s eschichte reli iöser Texte in der
+
+
+
+Gesellschaft
+
+Symbolsprache im ei enen Allta erkennen und im reli iösen, künstlerischen oder
+psycholo ischen Kontext verstehen, deuten und interpretieren.
+
+
+
+
+
+Reli ion in Kultur und Texten
+
+Beispiele unterschiedlicher Rezeptionen
+reli iöser Texte mit ihren lebensbejahenden, aber auch efährlichen Traditionen
+darle en. be ründen, warum Reli ion
+symbolische Sprache verwendet.
+
+
+
+
+
+Reli ion und Sprache
+
+die Bedeutun und Ei enart mytholo ischer Texte erkennen und diese von Texten mit historischem oder wissenschaftlichem Anspruch unterscheiden.
+
+259
+
+Lehrplan EF Religionslehre
+
+
+
+Ethische Entwürfe in der Gesellschaft
+
+die Herausforderun neuer ethischer Fraestellun en (z.B. Or antransplantation,
+
+
+
+Gentechnolo ie, u.a.) für die Reli ionen
+
+Grundla en der Ethik
+
+benennen. Grundbe riffe wie Ethik und
+Moral, normative und deskriptive Ethik unterscheiden.
+
+
+
+
+Ethische Ar umentation
+
+Ziele, Grenzen und Auswirkun en der
+Ethik einschätzen.
+
+
+
+Be ründun smodelle ethischer Ar umentation erläutern und ethische Ar umentationsmuster erkennen.
+
+
+
+die Zusammenhän e zwischen ethischen
+Wertvorstellun en und dem entsprechenden Menschen- und Weltbild erkennen.
+
+
+
+
+
+Ei enes ethisches Urteil
+
+ethische Fra en mit der ei enen Erfahrun und mit reli iösen und philosophischen Vorstellun en in einen Dialo brinen.
+
+
+
+aktuelle ethische Debatten führen und ein
+Urteil bilden, das den Besonderheiten ihres Glaubens und den damit verbundenen
+Grundwerten Rechnun trä t.
+
+260
+
+Lehrplan EF Religionslehre
+
+2.
+
+Lern ebiet: Weltreli ionen
+Grobinhalte
+
+Fachliche Kompetenzen
+
+Sinn-/Existenzfra en
+
+Die Schülerinnen und Schüler können
+ menschliche Urfra en selbst formulieren
+
+
+
+und auf mö liche Relevanz für das ei ene
+
+Bedeutun reli iöser Traditionen heute
+
+Leben überprüfen.
+
+
+Reli iöse Traditionen in deren Bezü en
+
+
+
+Reli ionsstifter reli iöser Traditionen
+
+
+
+mit der nöti en O enheit und zu leich
+kritischen Distanz der Weltdeutun und
+reli iösen Praxis fremder Reli ionen bee nen und
+
+
+
+
+
+eine ei ene Position formulieren.
+
+
+
+wesentliche Elemente reli iöser Tradition
+im Judentum, Christentum, Islam, Hinduis-
+
+Reli iöse Riten in deren Bezü en
+
+mus, und Buddhismus wieder eben.
+
+
+die Person der Reli ionsstifter in deren
+historischen Kontext einbetten, daraus
+deren Be-deutun erschliessen und von
+deren ei enen theolo ischen Deutun
+ab renzen. aus ewählte reli iöse Feierta e charakterisieren und ursprün lichen
+Sinn verstehen.
+
+
+
+die speziﬁsche Architektur reli iöser
+Heili tümer darle en.
+
+
+
+Heili e Schriften
+ Unterschiedliche Deutun Heili er
+
+wichti e Texte den jeweili en Reli ionen
+zuordnen und sich in ihnen zurechtﬁnden.
+
+Schriften
+
+verschiedene Übersetzun skriterien und
+methodische Zu än e beschreiben.
+
+
+
+Historischer Hinter rund Heili er Schriften
+
+
+
+die Situationsbezo enheit reli iöser Texte
+erkennen und die Schlüsse für eine zeitemässe Ausle un daraus ziehen.
+
+261
+
+Lehrplan EF Religionslehre
+
+
+
+Interreli iöser Dialo
+
+Übereinstimmun en, Parallelen und Unterschiede zwischen den Weltreli ionen
+
+
+
+Wahrnehmun im interreli iösen Dialo
+
+feststellen und aufzei en.
+
+
+
+
+Stärken und Schwächen der verschiedenen Reli ionen für die Verbreitun in der
+
+Methode des interreli iösen Dialo s
+
+lobalen Welt beurteilen.
+
+
+
+sachlich di erenziert und respektvoll ei-
+
+Konsequenzen des interreli iösen Dia-
+
+nen Dialo zu kontroversen reli iösen
+
+lo s
+
+Themen führen und eine Gesprächskultur
+pfle en. Re eln für einen sinnvollen Verleich von Reli ionen formulieren und anwenden.
+
+
+aus reli iösen Vorstellun en persönliche
+Konsequenzen für ihren ei enen Um an
+mit Leuten aus anderen Kulturen ableiten
+
+262
+
+Lehrplan EF Religionslehre
+
+Lehrplan für das Schwerpunktfach Spanisch
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+6
+
+6
+
+B. Didaktische Konzeption
+(1) Beitra des Faches zur ymnasialen Bildun
+Der Spanischunterricht ermö licht den Schülerinnen und Schülern, eine vielfälti e kulturelle
+Welt kennenzulernen, die einen Bo en vom arabischen über den westlichen bis zum amerikanischen Kulturraum spannt. Die spanische Sprache ö net Türen zu einer immer stärker vernetzten und lobalisierten Arbeits- und Lebenswelt. Im Hinblick auf diese neuen Kommunikationsbedürfnisse scha t der Spanischunterricht die dafür notwendi en sprachlich-kulturellen Grundla en. Gefördert werden im Besonderen die all emeine Kommunikationsfähi keit in
+der spanischen Sprache sowie die sprachliche Kompetenz, beispielsweise für die Wirtschaft,
+die Politik, die Diplomatie und die internationalen Beziehun en.
+Als Sprachfach befasst sich der Spanischunterricht intensiv mit Texten unterschiedlicher
+Gattun en, aber auch mit verschiedenen anderen Kunstformen wie Malerei und Film. Die ästhetische Wahrnehmun s- und Urteilsfähi keit der Schülerinnen und Schüler wird bewusst eschult; dabei werden ihnen Mö lichkeiten der künstlerischen Umsetzun menschlichen Erlebens und Verhaltens ezei t, was zu einem umfassenderen Verständnis der persönlichen Lebens estaltun
+
+beiträ t. Der Spanischunterricht im Schwerpunktfach unterstützt die Schüle-
+
+rinnen und Schüler bei der Erlan un der all emeinen Studierfähi keit und erleichtert den Einstie ins Fachstudium.
+Ins esamt werden die Schülerinnen und Schüler durch die Auseinandersetzun mit der hispanischen Kulturwelt und Denkweise an ehalten, ei ene Werte und Normen kritisch zu hinterfra en und eine facettenreiche Persönlichkeit zu entfalten.
+(2) Überfachliche Kompetenzen
+Das Schwerpunktfach Spanisch fördert besonders:
+Reflexive Fähi keiten
+ Durch Sprache Identität, Überzeu un en und Interessen reflektieren
+
+
+Die ei enen weltanschaulichen Horizonte erweitern und das ei ene Weltverständnis
+relativieren
+
+263
+
+Lehrplan SPF Spanisch
+
+
+
+Die ei enen Stärken und Schwächen der Sprachkompetenz erkennen und das Lernen
+entsprechend estalten
+
+Sozialkompetenz
+ Die all emeine Kommunikationsfähi keit, O enheit und Toleranz in Gesprächssituationen erweitern
+Sprachkompetenz
+ Mit der spanischen Sprache kreativ um ehen
+
+
+Die spanische Sprache als Verständi un sbrücke zwischen der Schweiz und Spanien,
+zwischen
+
+
+
+Europa und dem spanischsprachi en Amerika nutzen
+
+
+
+Wichti e Strukturunterschiede zwischen dem Deutschen und dem Spanischen erkennen und erklären
+
+IKT-Kompetenzen
+ Online-Wörterbücher ezielt nutzen
+ Kompetent online recherchieren (z.B. Suchmaschinen, Bibliothekskatalo e)
+
+
+Computer als Arbeits-, Kommunikations- und Präsentationsmedium versiert einsetzen
+
+
+
+Die neuen Medien und Informationstechnolo ien kritisch und bewusst nutzen
+
+
+
+Interessen
+
+
+
+O enheit und Kritikfähi keit e enüber der Kultur und den wichti sten eschichtlichen
+Erei nissen Lateinamerikas und Spaniens entwickeln
+
+
+
+Literatur und Kultur als Bereicherun erfahren
+
+264
+
+Lehrplan SPF Spanisch
+
+C. Klassenlehrpläne
+3. Klasse
+Niveau: B1-B2 emäss dem emeinsamen europäischen Referenzrahmen für Sprachen
+1. Lern ebiet: Sprachkompetenz (B1.2-B2)
+
+Grobinhalt: Grammatik
+
+Fachliche Kompetenzen
+
+Grammatikalische Grundstrukturen
+ Verbalkonju ation in allen Zeiten
+
+Die Schülerinnen und Schüler können
+ bereits erworbene morpholo ische und syntak-
+
+und Modi (Indikativ, Konditional I
+und II, Subjuntivo, Imperativ)
+
+
+tische Grundstrukturen anwenden.
+
+
+neu erlernte Grundstrukturen anwenden.
+
+Einfache Verbalperiphrasen mit
+
+Gerundio und Inﬁnitiv
+
+
+Ver an enheitszeiten im Indikativ
+
+
+
+Subjuntivo in Hauptsätzen und in
+
+
+
+adverbialen Nebensätzen (temporal, ﬁnal, konzessiv, modal) sowie in
+Relativsätzen
+
+
+
+Adjektiv und Adverb
+
+
+
+Passiv
+
+Grobinhalt: Wortschatz
+
+Fachliche Kompetenzen
+
+Wortfeldarbeit
+
+Die Schülerinnen und Schüler können
+ den bereits erworbenen Wortschatz anwenden.
+
+(ca. 2500 Wörter)
+
+
+
+den Wortschatz erweitern und den neu erlernten
+Wortschatz anwenden.
+
+
+
+Herleitun sstrate ien zur Bedeutun serschlies-
+
+
+
+der Stufe entsprechende Wörterbücher benüt-
+
+sun von unbekanntem Wortschatz anwenden.
+zen.
+Grobinhalt: Sprachreflexion
+
+Fachliche Kompetenzen
+
+265
+
+Lehrplan SPF Spanisch
+
+
+
+Selbstkorrektur & Fremdkorrektur
+
+
+
+Sprachver leiche
+
+Die Schülerinnen und Schüler können
+ elementare Fehler in ihren Sprachstrukturen
+
+
+erkennen und verbessern.
+
+
+
+rundle ende Gemeinsamkeiten in den
+
+
+
+Bereichen Grammatik und Wortschatz zwischen
+Spanisch und anderen Fremdsprachen erkennen
+und nutzen.
+
+2. Lern ebiet: Verstehen (B1.2)
+
+Grobinhalt: Hören
+
+Fachliche Kompetenzen
+
+
+
+Die Schülerinnen und Schüler können
+ einen Redebeitra lobal verstehen.
+
+Kürzere, einfache Redebeiträ e
+und Sprechsituationen in Standardsprache (z.B. Allta s espräche, Diskussionen, didaktisch aufbereitetes Bild- und/oder Tonmaterial, einfache, klar auf ebaute
+Präsentationen)
+
+
+
+Relativ lan sam esprochene authentische mediale Beiträ e (Radio-
+
+
+
+authentischen medialen Beiträ en sowie Filmen
+
+und Fernsehsendun en) sowie
+
+über Themen aus ihrem Interessen ebiet die
+
+Filme über Themen aus dem Inte-
+
+Hauptinformation entnehmen.
+
+ressen ebiet der Schülerinnen und
+Schüler
+
+
+Unterrichts espräch in der Fremdsprache
+
+
+
+das Unterrichts espräch und die Anweisun en
+der Lehrperson in Spanisch verstehen.
+
+
+
+Verstehensstrate ien (z.B. W-Fraen, Vorkenntnisse)
+
+Grobinhalt: Lesen
+
+Fachliche Kompetenzen
+
+266
+
+Lehrplan SPF Spanisch
+
+
+
+Einfache literarische und nicht literarische Texte (z.B. didaktisch auf-
+
+Die Schülerinnen und Schüler können
+ einfache literarische und nicht literarische Texte
+
+bereitete Lektüren, stufen erechte
+
+lobal verstehen, analysieren und einordnen
+
+Ori inallektüren, Medientexte,
+
+(Textsortenzu ehöri keit).
+
+Briefe)
+
+
+Lesestrate ien (z.B. Globalverste-
+
+
+
+weit ehend korrekt vorlesen.
+
+hen, Mindmap)
+
+
+
+Unverstandenes durch den Kontext erschliessen.
+
+
+
+Texte rob zusammenfassen.
+
+3. Lern ebiet: Sprechen (B1.2)
+
+Grobinhalt: mdl. Kommunikation
+
+Fachliche Kompetenzen
+
+
+
+Allta s espräche
+
+
+
+Verschiedene Sprechsituationen
+
+Die Schülerinnen und Schüler können
+
+die meisten Allta ssituationen, denen man auf
+
+und
+
+Reisen im Sprach ebiet be e net, an emes-
+
+
+
+einfachere Redebeiträ e (z.B.
+
+sen bewälti en.
+
+
+
+Rollenspiele, Diskussionen, Präsen-
+
+men teilnehmen, die ihnen vertraut sind, die sie
+
+tationen und Kurzreferate, einfache
+
+persönlich interessieren oder die sich auf The-
+
+
+
+ohne Vorbereitun an Gesprächen über The-
+
+men des Allta s beziehen.
+
+Stellun nahmen, Inhaltswieder aben bei Texten und Filmen, Unter-
+
+
+
+in einfachen, zusammenhän enden Sätzen
+
+richts espräch)
+
+sprechen, um Erfahrun en und Erei nisse oder
+ihre Träume, Ho nun en und Ziele zu beschreiben.
+
+
+kurz die Hauptpunkte eines Sachverhalts erläutern und ihre Meinun en dazu erklären und beründen.
+
+
+
+eine Geschichte erzählen oder die Handlun
+eines Buches oder Films wieder eben und ihre
+Reaktionen beschreiben.
+
+267
+
+Lehrplan SPF Spanisch
+
+4. Lern ebiet: Schreiben (B1.2)
+
+Grobinhalt: schriftl.
+Kommunikation
+ Verschiedene Textsorten (z.B. Be-
+
+Fachliche Kompetenzen
+
+schreibun en, kurze Kommentare,
+
+Die Schülerinnen und Schüler können
+ über Themen, die ihnen vertraut sind oder
+
+Interviews, innere Monolo e, Dia-
+
+
+
+lo e, Briefe, Emails, Erörterun en,
+
+die sie persönlich interessieren, einfache, zusammenhän ende Texte schreiben.
+
+kreative Texte wie Gedichte und
+
+
+
+einfache kreative Texte verfassen
+
+Kurz eschichten)
+
+
+
+persönliche Briefe und Emails schreiben
+
+
+
+und darin von Erfahrun en und Eindrücken berichten.
+
+
+
+Zusammenfassun en von einfachen Texten
+schreiben.
+
+
+
+zu einem einfacheren Sachverhalt Stellun
+
+
+
+nehmen.
+
+
+
+eine einfache Bildbeschreibun verfassen.
+
+5. Lern ebiet: Literatur, Kultur, Film
+
+Grobinhalt: Literatur
+
+Fachliche Kompetenzen
+
+
+
+Die Schülerinnen und Schüler können
+ einfachere literarische Ori inaltexte verstehen
+
+Ori inaltexte (Prosa, Drama, Lyrik)
+aus Spanien und Lateinamerika
+
+und auf der Basis literaturwissenschaftlicher Interpretationsmethoden deuten.
+
+
+einfachere literarische Ori inaltexte auf speziﬁsche Fra estellun en hin miteinander ver leichen.
+
+
+
+ihre ei enständi e Auseinandersetzun mit der
+Lektüre mündlich und schriftlich darle en.
+
+Grobinhalt: Kultur
+
+Fachliche Kompetenzen
+
+268
+
+Lehrplan SPF Spanisch
+
+
+
+Verschiedene Themen aus der
+Gesellschaft und Kultur der spa-
+
+Die Schülerinnen und Schüler können
+
+ewisse soziokulturelle, historische, politische,
+
+nischsprachi en Welt (z.B. Re io-
+
+eo raﬁsche und wirtschaftliche Phänomene
+
+nen Spaniens oder Länder Latein-
+
+und Ge ebenheiten der hispanischen Welt er-
+
+amerikas und ihre Besonderheiten,
+die Lebenswirklichkeit spanisch-
+
+kennen und beschreiben.
+
+
+sprachi er Ju endlicher)
+
+einzelne esellschaftliche Grundstrukturen und
+Wertvorstellun en sowie aktuelle Strömun en in
+der spanischsprachi en Welt verstehen.
+
+
+
+Grobinhalt: Film
+
+Fachliche Kompetenzen
+
+Verschiedene Filme aus Spanien
+
+Die Schülerinnen und Schüler können
+ Filme als authentische ästhetische Kunst-
+
+und Lateinamerika
+
+
+
+Filmanalyse, Filmsprache
+
+
+
+werke beschreiben.
+
+
+
+Filme anhand ﬁlmsprachlicher Kriterien (z.B.
+
+
+
+Handlun sablauf, Fi urenkonstellationen, Struktur, Musik, Kameraführun , Perspektive, Licht)
+analysieren und interpretieren.
+
+
+
+Filme unter speziﬁschen Fra estellun en miteinander ver leichen.
+
+4. Klasse
+Niveau: B2-C1
+1. Lern ebiet: Sprachkompetenz (B2)
+
+Grobinhalt: Grammatik
+
+Fachliche Kompetenzen
+
+
+
+Die Schülerinnen und Schüler können
+ die rundle enden syntaktischen und morpho-
+
+Komplexere rammatikalische
+Grundstrukturen
+
+
+
+Konkordanz der Zeiten
+
+lo ischen Strukturen auf fort eschrittenem Ni-
+
+
+
+Indirekte Rede
+
+veau sicher und korrekt anwenden.
+
+
+
+Komplexe Satz efü e und Verbalperiphrasen
+
+Strukturen in der mündlichen und schriftlichen
+
+
+
+Relativsätze, Adverbialsätze
+
+Kommunikation korrekt und spontan anwenden
+
+
+
+ein eübte morpholo ische und syntaktische
+
+sowie die Korrektheit ihrer Äusserun en an emessen kontrollieren.
+Grobinhalt: Wortschatz
+
+Fachliche Kompetenzen
+
+269
+
+Lehrplan SPF Spanisch
+
+Wortfeldarbeit
+(ca. 3500 Wörter)
+
+Die Schülerinnen und Schüler können
+ den bereits erworbenen Wortschatz und
+
+
+aus ewählte Idiomatismen dazu sicher anwenden.
+
+
+
+den Wortschatz di erenzieren und den neu er-
+
+
+
+lernten Wortschatz anwenden.
+mithilfe des bestehenden Wortschatzes
+
+
+
+Wörter der leichen Wortfamilie erschliessen
+sowie Synonyme und Antonyme ableiten.
+
+
+
+mithilfe des bestehenden Wortschatzes Paraphrasen und Deﬁnitionen formulieren.
+
+Grobinhalt: Sprachreflexion
+
+Fachliche Kompetenzen
+
+
+
+Die Schülerinnen und Schüler können
+ Fehler in ihren Sprachstrukturen erkennen und
+
+Selbstkorrektur & Fremdkorrektur
+
+verbessern.
+
+
+das Lesen zur Erweiterun und Festi un der
+Sprachkompetenz nutzen.
+
+
+
+
+Sprachre ister
+
+
+
+Sprachver leich
+
+
+
+Sprachbewusstsein
+
+verschiedene Sprachre ister unterscheiden und
+sich selbst stilsicher ausdrücken.
+
+
+
+lexikalische und strukturelle Bezü e zu anderen
+Sprachen herstellen.
+
+
+
+das Sprachbewusstsein zur Analyse und Erschliessun von Texten einsetzen.
+
+2. Lern ebiet: Verstehen (B2-C1)
+
+Grobinhalt: Hören
+
+Fachliche Kompetenzen
+
+
+
+Die Schülerinnen und Schüler können
+ Redebeiträ e weit ehend umfassend verstehen.
+
+Authentische, relativ schnell esprochene Redebeiträ e und
+Sprechsituationen in Standardsprache (z.B. verschiedene Bild- und /
+oder Tonquellen, komplexere Präsentationen)
+
+
+
+Unterrichts espräch in der Fremd-
+
+
+
+das Unterrichts espräch über anspruchsvolle
+Themen verstehen.
+
+sprache
+Grobinhalt: Lesen
+
+Fachliche Kompetenzen
+
+270
+
+Lehrplan SPF Spanisch
+
+
+
+Literarische und nicht literarische
+
+
+
+Ori inaltexte (z.B. Erzählun en, Ro-
+
+Die Schülerinnen und Schüler können
+ selbständi literarische und nicht literarische
+
+mane, Theaterstücke, Sekundärlite-
+
+
+
+ratur, Medientexte, Sachtexte)
+
+
+Texte erschliessen, analysieren und einordnen
+(Textsortenzu ehöri keit).
+
+Lesestrate ien (z.B. Kontext, Struk-
+
+
+
+sinn ebend vorlesen.
+
+tur, Verknüpfun en)
+
+
+
+anhand von verschiedensten Lesestrate ien unbekannte Inhalte erschliessen.
+
+3. Lern ebiet: Sprechen (B2)
+
+Grobinhalt: mdl. Kommunikation
+
+Fachliche Kompetenzen
+
+
+
+Die Schülerinnen und Schüler können
+ mit einer muttersprachi en Person spontan und
+
+Allta s espräche
+
+fliessend ein Allta s espräch führen.
+
+
+
+Redebeiträ e zu verschiedenen all-
+
+aktiv beteili en und ihre Ansichten be ründen
+
+emeinen und literarischen bzw.
+kulturellen Themen (z.B. Diskussio-
+
+sich in Diskussionen zu verschiedenen Themen
+und vertreten.
+
+
+
+zu verschiedenen Themen in län eren
+
+nen, Präsentationen, Unterrichts e-
+
+Sprechsequenzen eine klare und vertiefte Dar-
+
+spräch)
+
+stellun
+
+eben, einen Standpunkt zu einer kont-
+
+roversen Fra e erläutern und Vor- und Nachteile
+verschiedener Sichtweisen an eben.
+
+
+di erenzierte Gedanken zu literarischen Texten
+strukturiert und fliessend ausdrücken.
+
+4. Lern ebiet: Schreiben (B2)
+Grobinhalt: schriftl.
+
+Fachliche Kompetenzen
+
+Kommunikation
+
+
+
+Verschiedene Textsorten (z.B. Berichte, Kommentare, Interview,
+
+Die Schülerinnen und Schüler können
+ über eine Vielzahl von Themen pointierte,
+
+innerer Monolo , Dialo , Briefe,
+
+
+
+Emails, Erörterun en, kreative
+
+facettenreiche und klar strukturierte Texte
+schreiben.
+
+Texte wie Gedichte und Kurz e-
+
+
+
+Ar umente und Ge enar umente zu einem
+
+schichten)
+
+
+
+bestimmten Problem darle en.
+
+
+
+literarische Analysen verfassen.
+
+
+
+ﬁktionale Texte wirkun svoll schreiben und
+
+
+
+dabei das ästhetische Zusammenspiel von Form
+und Inhalt realisieren.
+
+271
+
+Lehrplan SPF Spanisch
+
+5. Lern ebiet: Literatur, Kultur, Film
+Grobinhalt: Literatur
+
+Fachliche Kompetenzen
+
+
+
+Die Schülerinnen und Schüler können
+ komplexe literarische Ori inaltexte (Prosa,
+
+Ori inaltexte (Prosa, Drama, Lyrik)
+aus Spanien und Lateinamerika aus
+verschiedenen Epochen
+
+Drama, Lyrik) aus Spanien und Lateinamerika aus
+verschiedenen Epochen verstehen.
+
+
+literarische Texte auf der Basis literaturwissenschaftlicher Interpretationsmethoden deuten.
+
+
+
+historisch-soziale Hinter ründe und bio raphische Informationen über den Autor / die Autorin
+zur Textanalyse beiziehen.
+
+
+
+ihre ei enständi e Auseinandersetzun mit
+
+
+
+der Lektüre mündlich und schriftlich darle en.
+
+
+
+literarische Werke auf speziﬁsche Fra estellunen hin miteinander ver leichen.
+
+
+
+anhand exemplarisch aus ewählter Lektüren
+
+
+
+verschiedene Epochen der spanischsprachi en
+Geistes- und Literatur eschichte charakterisieren.
+
+
+
+Grobinhalt: Kultur
+
+Fachliche Kompetenzen
+
+Exemplarische Be e nun en mit
+
+Die Schülerinnen und Schüler können
+ verschiedene zentrale soziokulturelle, histori-
+
+der Gesellschaft und Kultur der
+spanischsprachi en Welt (z.B. Ku-
+
+sche, politische, eo raﬁsche und wirtschaftli-
+
+banische Revolution, Ju endar-
+
+che Phänomene und Ge ebenheiten der hispa-
+
+beitslosi keit in Spanien, Grenzkonflikt USA – Mexiko)
+
+nischen Welt beschreiben und analysieren.
+
+
+unterschiedliche esellschaftliche Grundstrukturen und Wertvorstellun en sowie aktuelle
+Strömun en in der spanischsprachi en Welt
+verstehen.
+
+Grobinhalt: Film
+
+Fachliche Kompetenzen
+
+
+
+Die Schülerinnen und Schüler können
+ Filme als authentische ästhetische Kunstwerke
+
+Verschiedene Filme aus Spanien
+
+
+
+und Lateinamerika
+
+
+
+Filmanalyse, Filmsprache
+
+beschreiben.
+
+
+Filme anhand ﬁlmsprachlicher Kriterien (z.B.
+Handlun sablauf, Fi urenkonstellationen, Struktur, Musik, Kameraführun , Perspektive, Licht)
+analysieren und interpretieren.
+
+
+
+Filme unter speziﬁschen Fra estellun en miteinander ver leichen.
+
+272
+
+Lehrplan SPF Spanisch
+
+Lehrplan für das obli atorische Fach Sport
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+3
+
+3
+
+3
+
+3
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Der Sportunterricht leistet einen Beitra zu einer mehrdimensionalen Bildun : Er erweitert die
+Bewe un serfahrun , fördert das Bewe un slernen, verbessert die körperliche Leistun s-,
+Ausdrucks- und Spielfähi keit und ermö licht intensives emotionales Erleben. Er fördert die
+Schülerinnen und Schüler in deren Persönlichkeitsentwicklun und in deren sozialem Verhalten.
+Mit vielseiti er Beanspruchun dient er der Gesundheitserziehun .
+Der Sportunterricht re t weiterführende sportliche Aktivitäten an: Mit über reifenden Anlässen
+prä t er die Schulkultur mit; durch eine ezielte und aktuelle Auswahl von Sportarten lernen die
+Ju endlichen Mö lichkeiten für eine lebenslan e sportliche Betäti un kennen
+
+2. Überfachliche Kompetenzen
+Reflexive Fähi keit
+ Die sportliche Leistun sfähi keit als Teil der Gesundheit und des Wohlbefindens erkennen und verinnerlichen
+ Den ei enen Körper in Bewe un ssituationen einschätzen
+Sozialkompetenz
+ Sich in ein Sport- oder Spielteam inte rieren und eine unterstützende oder tra ende
+Rolle übernehmen
+ Sich in Sport- und Spielhandlun en fair verhalten
+Sprachkompetenz
+ Sportspezifische Bezeichnun en und Ausdrücke kennen und korrekt anwenden
+ Bewe un s- und Spielhandlun en richti beschreiben
+ In Sport- und Spielhandlun en an epasst kommunizieren
+Arbeits- und Lernverhalten
+ Zielorientiert und ausdauernd an einem Thema arbeiten
+Methodenkompetenz
+ Die sportliche Leistun sfähi keit mit an epassten, zielorientierten Massnahmen erhalten oder verbessern
+ Sich selbstständi auf sportliche Leistun stests vorbereiten
+
+273
+
+Lehrplan OF Sport
+
+Praktische Fähi keit und IKT-Kompetenz
+ Sich in or anisatorische Abläufe ein liedern, sich in ihnen zurechtfinden und sie mit estalten
+ Den korrekten Um an mit technischen Hilfsmitteln beherrschen
+ Die richti en Hand riffe bei Geräteaufbau und Hilfestellun en kennen und anwenden
+Interesse
+ Bewe un , Sport und Spiel als Teil des esellschaftlichen und kulturellen Lebens wahrnehmen
+ • Veränderun en, Tendenzen und Neuerun en verfol en
+
+274
+
+Lehrplan OF Sport
+
+C. Klassenlehrpläne
+Grundla en
+Lern ebiete
+
+Fachliche Kompetenzen
+
+1.
+
+Die Schülerinnen und Schüler können
+
+Ener etische Faktoren, Steuerun der
+Motorik
+
+
+
+1.1 Ausdauer
+
+ihre Ausdauerleistun sfähi keit erhalten oder verbessern.
+
+
+
+sich selbstständi auf einen Ausdauertest vorbereiten
+
+
+
+1.2 Kraft
+
+das ei ene Körper ewicht hän end
+und stützend halten und ziel erichtet einsetzen.
+
+
+
+Kräfti un sübun en mit dem ei enen Körper ewicht und an Kraft eräten korrekt ausführen.
+
+
+
+1.3 Schnelli keit
+
+Reaktions-, Beschleuni un s-, Aktions- und Handlun sschnelli keit
+adäquat einsetzen.
+
+
+
+1.4 Bewe lichkeit
+
+ihre Bewe lichkeit erhalten oder
+verbessern.
+
+
+
+Bewe lichkeitsübun en korrekt ausführen.
+
+2.
+
+Bewe un slehren
+
+Die Schülerinnen und Schüler können
+
+2.1 Aufnehmen, verarbeiten, umsetzen
+
+
+
+2.2 Beobachten, beurteilen, beraten
+
+
+
+durch ezielte Analysen die ei ene
+Bewe un s-qualität verbessern
+bei Beobachtun saufträ en präzise
+Rückmeldun en zur Bewe un sausführun
+
+eben.
+
+Bewe un sbereiche
+3.
+
+Tanzen, Darstellen
+
+Die Schülerinnen und Schüler können
+
+
+3.1 Tanzen
+
+Rhythmische Fol en und/oder Tanzstile an eleitet und selbstständi
+umsetzen.
+
+
+
+3.2 Darstellen
+
+den ei enen Körper als Ausdrucksund Gestaltun smittel einsetzen.
+
+
+
+im Team eine Gestaltun erarbeiten
+und vorstellen.
+
+4.
+
+Balancieren, Klettern, Drehen
+
+Die Schülerinnen und Schüler können
+
+
+4.1 An und mit Geräten
+
+spezifische Bewe un en an verschiedenen Geräten ausführen (z.B.
+
+275
+
+Lehrplan OF Sport
+
+Schwin en, Stütz- und Kippbeweun en, Rotationen, Klettern) und so
+das ei ene Bewe un srepertoire mit
+rundle enden Bewe un smustern
+erweitern
+
+
+4.2 Helfen und Sichern
+
+Verantwortun bei Bewe un saufaben übernehmen.
+
+
+
+die richti en Hilfestellun en anwenden.
+
+5.
+
+Laufen, Sprin en, Werfen
+
+Die Schülerinnen und Schüler können
+
+
+5.1 Grundferti keiten und -fähi keiten
+
+in den Bereichen Laufen, Sprin en,
+Werfen ihre Grundferti keiten und fähi keiten erweitern.
+
+5.2 Anwendun en in verschiedenen Diszipli-
+
+
+
+nen
+6.
+
+ihre Grundferti keiten disziplinspezifisch anpassen und einsetzen.
+
+Spielen
+
+Die Schülerinnen und Schüler können
+
+
+6.1 Techniken und Re eln
+
+in aus ewählten rossen Sportspielen korrekt mitspielen und sich reelkonform verhalten.
+
+
+
+6.2 Spieltaktik
+
+in spezifischen Spielsituationen individuell- und kollektivtaktisch an emessen handeln.
+
+
+
+6.3 Spielrepertoire
+
+neue und/oder fremde Spiele korrekt spielen.
+
+7.
+
+Sport im Wasser
+
+Die Schülerinnen und Schüler können
+
+
+Wassersportarten
+
+Grobformen von aus ewählten Disziplinen anwenden.
+
+8.
+
+Trendsportarten
+
+Die Schülerinnen und Schüler können
+
+
+8.1 Sportarten
+
+ein aus ewähltes Set von Trendsportarten ausüben.
+
+
+
+8.2 Anforderun en und Risiken
+
+verantwortun svoll mit den entsprechenden Anforderun en und Risiken
+um ehen.
+
+9.
+
+Outdoorsport
+
+Die Schülerinnen und Schüler können
+
+
+Sich im Freien bewe en und aufhalten
+
+sich in der jeweili en Um ebun orientieren und adäquat verhalten.
+
+
+
+e enüber der Gruppe, der Um ebun und der Natur Verantwortun
+übernehmen.
+
+276
+
+Lehrplan OF Sport
+
+Lehrplan für das Ergänzungsfach Sport
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+B. Didaktische Konzeption
+1. Beitrag des Fachs zu den überfachlichen Kompetenzen
+Das Ergänzungsfach Sport fördert besonders:
+Reflexive Fähigkeit
+ die Bedeutung von Bewegung und Sport erfassen und hinterfragen
+ die eigene körperliche Leistungsfähigkeit einschätzen und Rückmeldungen zielgerichtet verarbeiten
+Sozialkompetenz
+ sportpraktische und theoretische Präsentationen und Gestaltungen gemeinsam entwickeln, in Gruppen aktiv mitarbeiten und Verantwortung übernehmen
+Sprachkompetenz
+ Bewegungsabläufe, Spielsituationen sowie fachspeziﬁsche Theorien und Modelle
+sprachlich differenziert erfassen und wiedergeben und die sportspeziﬁsche Terminologie korrekt anwenden
+Arbeits- und Lernverhalten
+ fachspeziﬁsche Projekte und Aufgabenstellungen zielorientiert und zuverlässig bearbeiten und lösen
+ körperliche und kognitive Anforderungen mit Ausdauer und hoher Konzentration bewältigen
+Praktische Fähigkeiten und IKT-Kompetenz
+ die persönlichen sportpraktischen Fähigkeiten und Fertigkeiten bewusst verbessern
+ sportpraktische Abläufe planen und in der Praxis sachgerecht umsetzen
+ sportliche Leitungstests selbständig durchführen und auswerten
+Interesse
+ sich in Sport-Handlungsfeldern einbringen und sportliches Handeln mitgestalten
+
+277
+
+C. Klassenlehrpläne
+4. Klasse
+Die Lerngebiete sind verbindlich. Die Grobinhalte und fachlichen Kompetenzen sind PflichtOptionen als Beispiele, aus denen die Lehrpersonen die deﬁnitive Auswahl treffen
+1.
+
+Lerngebiet: Trainingslehre
+Grobinhalte
+
+
+
+
+
+
+
+Sportanatomie und -physiologie
+Energetische Faktoren
+Steuerung der Motorik
+Trainingssteuerung
+Sportpsychologie
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+
+
+Sporternährung und -verletzung
+
+
+
+im Zusammenhang mit Bewegung und
+Kraft die Funktion des aktiven und passiven Bewegungsapparates beschreiben
+die Möglichkeiten der Energiebereitstellung bei unterschiedlichen Bewegungsanforderungen erklären
+das neuromuskuläre Funktionssystem und
+die Sensomotorik erklären
+die koordinativen Fähigkeiten im Kontext
+erläutern
+
+
+
+Tests der Leistungsdiagnostik durchführen
+und auswerten
+
+
+
+Methoden des Trainings verstehen und
+zielgerichtet anwenden
+in einem ausgewählten Bereich einen Trainingsplan erstellen, anwenden und auswer-
+
+
+
+
+
+
+
+ten und so die eigene sportliche Leistungsfähigkeit gezielt verbessern
+kognitive Prozesse der sportlichen Lernund Leistungsfähigkeit nennen, erklären
+und gezielt einsetzen (z.B. WahrnehmungEntscheidung-Handeln; Antizipation, Feedbackprozesse, mentales Training).
+Den Einfluss von Freude, Angst, Aggression und Motivation auf sportliche Handlungen erklären.
+
+
+
+
+2.
+
+Die bedarfsgerechte Ernährung erläutern.
+Erste-Hilfe-Massnahmen bei Sportverletzungen ergreifen können.
+
+Lerngebiet: Bewegungslernen
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Erwerben, Anwenden, Gestalten
+
+
+
+278
+
+Modelle der Bewegungslehre erklären
+
+Analysieren
+
+
+
+
+
+
+
+
+die unterschiedlichen Wahrnehmungskanäle unterscheiden
+Bewegungsabläufe in verschiedenen Formen analysieren
+Feedback geben und erhaltene Feedbackinformationen verarbeiten
+ihre sportlichen Fertigkeiten und Fähigkeiten mit speziﬁschen Aufbaureihen verbessern
+Bewegungen durch Einsatz von Rhythmus,
+Dynamik und Ausdruck gestalten und variieren
+
+3.
+
+Lerngebiet: Sportspiele
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+In mindestens 2 ausgewählten Sportspielen
+ Korrekte Techniken anwenden und/
+
+
+
+oder taktische Elemente anwenden
+
+
+
+
+
+
+Spielregeln vertiefen
+
+
+
+4.
+
+die Grundtechniken von ausgewählten
+Sportspielen anwenden
+taktische Elemente und Spielsysteme
+in ausgewählten Sportspielen anwenden
+und mitgestalten
+ausgewählte Sportspiele als Schiedsrichter
+angemessen leiten
+
+Lerngebiet: Sport und Gesellschaft
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+Ausgewählte Bereiche aus:
+ Wechselwirkung zwischen Bewegung
+
+
+
+die Auswirkungen von sportlicher Betätigung auf die Gesundheit erklären
+
+und Gesundheit
+Leitmotive für sportliches Handeln
+Umfeldeinflüsse auf sportliches Handeln
+Ein aktuelles Themenfeld aufarbeiten
+
+
+
+Leitmotive für das Sporttreiben nennen
+und hinterfragen
+
+
+
+zum gewählten Themenbereich kritisch
+Stellung nehmen.
+
+
+
+
+
+(z.B. sportliche Grossanlässe, Sport
+und Gewalt, Sport und Umwelt)
+
+279
+
+Lehrplan für das obligatorische Fach Einführung in Wirtschaft und Recht
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+1
+
+2
+
+0
+
+0
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Das Fach Einführun in Wirtschaft und Recht untersucht den Um an des Menschen mit Knappheit an Gütern, Zeit und Geld. Diese Knappheit zwin t uns zu Entscheidun en: Würden wir im
+Überfluss leben, bräuchten wir uns nicht um solche Fra en zu kümmern. So aber muss der
+Mensch mit Ressourcen sparsam um ehen und darf diese nicht verschwenden. Diese Überleun en bilden einen zentralen Ansatzpunkt der Mikroökonomie und befähi en die Schülerinnen
+und Schüler, sachlich fundierte Entscheide zu fällen und zu be ründen.
+Wo Menschen zusammenleben, können auf allen Ebenen Konflikte entstehen: Das Recht ist eine
+Mö lichkeit, Konflikte zu lösen oder zu vermeiden. Das Fach vermittelt in exemplarischer Weise
+Einblicke in die rechtlichen Rahmenbedin un en des menschlichen Zusammenlebens. Die Schülerinnen und Schüler können mit einfachen Rechtsfra en des Allta s um ehen und bei aktuellen,
+die Rechtsordnun betreffenden esellschaftlichen Fra en mitdiskutieren.
+Die Schülerinnen und Schüler werden ausserdem befähi t,
+
+esamtwirtschaftliche Zusammen-
+
+hän e zu erkennen sowie verschiedene Standpunkte hinsichtlich wirtschaftspolitischer Probleme zu charakterisieren. Aktuelle Beiträ e und anschauliche Beispiele er änzen die erarbeitete
+Theorie. Die Schülerinnen und Schüler lernen, wie persönliche, volkswirtschaftliche und rechtliche Fra estellun en miteinander verflochten sind und auf unterschiedlichen Werthaltun en basieren. Sie werden an ere t, ökonomische und rechtliche Aspekte im Allta bewusst wahrzunehmen. Die Einführun in Wirtschaft und Recht bildet für sich ein eschlossenes Ganzes. Für die
+besonders interessierten Schülerinnen und Schüler ist es leichzeiti die Basis für das Schwerpunkt- oder für das Er änzun sfach.
+
+2. Überfachliche Kompetenzen
+Das Fach Einführun in Wirtschaft und Recht fördert besonders:
+Reflexive Fähi keit
+ Sich in die Sichtweise verschiedener wirtschaftlicher und politischer Akteure (z.B. Arbeitnehmer und Arbeit eber) hineinversetzen
+
+
+Modelle als vereinfachte Darstellun en der Wirklichkeit verstehen und anwenden
+
+
+
+Alternative Problemlösun en finden, bewerten und abwä end entscheiden
+
+
+
+Datenmaterial kritisch auswerten, insbesondere in Form von Dia rammen und Tabellen
+
+280
+
+Lehrplan OF Wirtschaft und Recht
+
+Sozialkompetenz
+ Unterschiedliche Perspektiven einnehmen
+
+
+Die ei ene Position erarbeiten und sachlich vertreten
+
+Sprachkompetenz
+ Sprachtexte sowie auch Gesetzestexte in der Gesamtaussa e und in den Einzelheiten
+korrekt erfassen
+IKT-Kompetenz
+ Quantitative Probleme numerisch aufbereiten sowie rafisch darstellen und lösen
+Interesse
+ Im ei enen Umfeld wirtschaftliche Prozesse beobachten und rechtliche Fra estellunen erkennen
+3.
+
+4.
+
+Querverbindun zu anderen Fächern
+ Geo rafie
+
+
+Chemie
+
+
+
+Physik
+
+
+
+Mathematik
+
+Vorbereitun der Lernenden auf die Maturitätsarbeit
+ Im Rahmen des Projektunterrichts
+
+281
+
+Lehrplan OF Wirtschaft und Recht
+
+C. Klassenlehrpläne
+1. Klasse
+1.
+
+Lern ebiet: Recht
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Einführun ins Recht
+
+die Grundla en des Rechtssystems
+und ihre Rolle darin verstehen und erkennen.
+
+
+
+mit unterschiedlichen Rechtsquellen
+arbeiten.
+
+
+
+rechtliche Problemstellun en einem
+bestimmten Rechtsbereich zuordnen.
+
+
+
+einfache Rechtsfälle aus ihrem Lebensbereich lösen.
+
+
+
+staatsrechtliche Grundla en (beispielsweise Menschenrechte, Gewaltentrennun , Stimm- und Wahlrecht)
+und den Entstehun sprozess von Gesetzen verstehen und anwenden.
+
+
+
+Zivilrecht: Personenrecht/Obli ationenrecht
+
+Verknüpfun spunkte zwischen ihrem
+Lebenslauf und den Gesetz ebun en
+des Zivilrechts erkennen und analysieren.
+
+
+
+mit Hilfe ihres erworbenen Wissens ihr
+Leben in rechtlichen Belan en aktiv
+steuern.
+
+Weitere Rechts ebiete
+
+
+
+Aktualitäten
+
+
+
+aktuelle Geschehnisse verstehen, einordnen und beurteilen.
+anhand von aktuellen Rechtsfällen, Abstimmun svorla en oder Rechtsänderun en etc. eine ei ene Meinun bilden und Diskussionen führen.
+
+282
+
+Lehrplan OF Wirtschaft und Recht
+
+2. Klasse
+
+1. Lern ebiet: Volkswirtschaftslehre
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Mikroökonomie
+
+die Handlun sweisen der Menschen
+anhand ökonomischer Modelle erkennen, beschreiben und beurteilen.
+
+
+
+die wirtschaftlichen Konsequenzen
+des ei enen Handelns erkennen und
+kritisch beurteilen.
+
+
+
+Marktmechanismen, Preisbildun und
+Staatsein riffe erklären, verstehen und
+deren Fol en beurteilen.
+
+
+
+die wichti sten Marktversa en erkennen, erklären und adäquate Ge enmassnahmen nennen.
+
+
+
+aktuellen Geschehnisse ökonomisch
+analysieren und beurteilen.
+
+
+
+die ewonnenen wirtschaftlichen Erkenntnisse anwenden und aktiv vertiefen.
+
+
+
+Makroökonomie
+
+esamtwirtschaftliche Daten und Fakten kennen, erklären und anwenden.
+
+
+
+Problemstellun en und Konzepte wie
+beispielsweise aus den Bereichen
+Konjunktur, Wachstum, Geldpolitik, Arbeitslosi keit, Staatsfinanzen, Globalisierun oder Aussenhandel erfassen,
+analysieren und beurteilen.
+
+
+
+Tabellen und Graphiken lesen, analysieren, kommentieren und interpretieren.
+
+2.
+
+Lern ebiet: Betriebswirtschaftslehre
+
+Grobinhalte und fachliche Kompetenzen
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Unternehmensfunktionen
+
+unternehmerische Aktivitäten wie beispielsweise Bud etierun , Marketin
+
+283
+
+Lehrplan OF Wirtschaft und Recht
+
+oder Or anisation verstehen und aktiv
+anwenden.
+
+
+Unternehmensmodell
+
+Umweltsphären und Anspruchs ruppen eines Unternehmens kennen und
+identifizieren sowie anhand aktueller
+Beispiele mö liche Zielkonflikte aufzei en.
+
+
+
+Haushalte
+
+einfache Bud ets erklären und erstellen.
+
+
+
+die wichti sten Positionen der Einkommens- und Aus abenseite eines
+Haushalts verstehen und analysieren.
+
+Hinweis: Die Finanzbuchhaltun ist ausführlicher Bestandteil des Lehrplans Schwerpunktfach
+
+284
+
+Lehrplan OF Wirtschaft und Recht
+
+Lehrplan für das Schwerpunktfach Wirtschaft und Recht
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+6
+
+6
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Das Schwerpunktfach Wirtschaft und Recht baut auf den im Fach Einführun in Wirtschaft und
+Recht erworbenen Grundla en auf. Es vermittelt in vertieftem Masse Kompetenzen im Zusammenhan mit der Nutzun von knappen Ressourcen, mit der Herstellun und Verteilun von Gütern sowie mit den esellschaftlichen und rechtlichen Rahmenbedin un en des menschlichen
+Zusammenlebens. Die Schüler werden befähi t, esamtwirtschaftliche Zusammenhän e zu erkennen und zu beurteilen, sowie sich zu wirtschaftspolitischen Problemen und deren Lösun svorschlä en eine ei ene Meinun zu bilden. Sie analysieren die Wechselwirkun en zwischen Unternehmen und deren Umwelt und ewinnen dabei Einsicht in Entscheidun sprozesse und Zielkonflikte. Die Schülerinnen und Schüler erhalten systematische rechtliche Grundkenntnisse und
+Zu än e zu aus ewählten juristischen Methoden und Arbeitstechniken. Diese wenden sie an, um
+rechtliche Problemstellun en zu bearbeiten und in esellschaftlichen Kontroversen Stellun zu
+beziehen. Die Schülerinnen und Schüler lernen, wie betriebs- und volkswirtschaftliche sowie
+rechtliche Fra estellun en miteinander verflochten sind. Sie werden an ere t, in ihrem Allta im
+Wirtschafts- und Sozialleben verantwortlich zu handeln. In Exkursionen und einer Schwerpunktfachwoche erhalten sie dabei vertiefte Einblicke in reale Institutionen und Abläufe.
+
+2.
+
+Beitra des Fachs zu den überfachlichen Kompetenzen
+
+Das Schwerpunktfach Wirtschaft und Recht fördert besonders:
+Reflexive Fähi keit
+ Sachaussa en, Werturteile sowie Ziel-/Mittelaussa en unterscheiden
+
+
+Modelle in raﬁscher, verbaler und mathematischer Form als vereinfachte Darstellunen der Wirklichkeit beschreiben und analysieren
+
+
+
+Alternative Problemlösun en ﬁnden, bewerten und abwä end entscheiden
+
+
+
+Einblick in die empirische Sozialforschun
+
+
+
+Datenmaterial kritisch auswerten, insbesondere in Form von Dia rammen und Tabellen
+
+
+
+Das ei ene Verhalten unter sozialen, ökolo ischen und ethischen Gesichtspunkten kri-
+
+ewinnen
+
+tisch hinterfra en.
+
+285
+
+Lehrplan SPF Wirtschaft und Recht
+
+Analytische Fähi keit
+ Teamarbeit so or anisieren, dass die speziﬁschen Fähi keiten der Teammit lieder ein
+e zientes und arbeitsteili es Arbeiten ermö lichen
+
+
+Exaktes Arbeiten und Frustrationstoleranz für formalisierte Abläufe, z.B. im Rechnun swesen, entwickeln
+
+Sprachkompetenz
+ Fach- und Gesetzestexte und anspruchsvolle Zeitun sartikel in der Gesamtaussa e
+und in den Einzelheiten korrekt erfassen
+IKT-Kompetenz
+ Quantitative Probleme numerisch aufbereiten sowie raﬁsch darstellen und lösen
+ Datenan ebote wichti er Institutionen und Behörden ezielt nutzen
+Interesse
+ Die Beteili un an wirtschaftlichen und politischen Prozessen üben (z.B. Konsumentscheide fällen, produzieren, anle en, wählen, Re eln setzen)
+
+3.
+
+Kreativitätstechniken beschreiben und systematisch anwenden
+
+Querverbindun zu anderen Fächern
+ Geo raﬁe
+ Chemie
+
+
+Physik
+
+
+
+Mathematik
+
+
+
+Geschichte
+
+Vorbereitun der Lernenden auf die Maturitätsarbeit
+ Im Rahmen des Projektunterrichts
+
+286
+
+Lehrplan SPF Wirtschaft und Recht
+
+C. Klassenlehrpläne
+3. Klasse
+1.
+
+Lern ebiet: Betriebswirtschaftslehre
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Finanzielles Rechnun swesen
+
+ﬁnanzielle Vor än e in Unternehmen
+unter Zuhilfenahme der Finanzbuchhaltun abbilden.
+
+
+
+spezielle Vor än e wie beispielsweise
+Abschreibun en, Bestandesänderunen, Mehrwertsteuer oder fremde
+Währun en bearbeiten.
+
+
+
+eine Erfol srechnun und eine Bilanz
+aufstellen, analysieren und interpretieren.
+
+
+
+Unternehmensmodell
+
+Betriebe unterschiedlicher Sektoren,
+Branchen, Grösse, Rechtsform, Trä erschaft etc. unterscheiden und zuordnen.
+
+
+
+verschiedene Umweltsphären der Unternehmun beschreiben und Wechselbeziehun en aufzei en.
+
+
+
+Interessen- und Zielkonflikte unterschiedlicher Anspruchs ruppen aufzei en und Lösun soptionen erarbeiten.
+
+
+
+Grundstrate ie, Leitbild und Unternehmun skonzept anhand praktischer Beispiele unterscheiden und anwenden.
+
+287
+
+Lehrplan SPF Wirtschaft und Recht
+
+2.
+
+Lern ebiet: Volkswirtschaftslehre
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Produktionsfaktoren und Kapitalbildun
+
+die verschiedenen Produktionsfaktoren und deren Ei enschaften beschreiben sowie Implikationen derselben erläutern.
+
+
+
+die besondere Bedeutun des Humankapitals erkennen und be ründen.
+
+
+
+verschiedene Prozesse der Kapitalbildun beschreiben und anwenden.
+
+
+
+Volkswirtschaftliche Gesamtrechnun
+
+die Inhalte und die Entstehun des BIP
+und des VE verstehen und anwenden
+sowie einen Bezu zwischen diesen
+Grössen herstellen.
+
+
+
+Probleme der Einkommens-verteilun
+erkennen, beschreiben und eine eiene Meinun dazu bilden.
+
+
+
+sich zur Fra e der Grenzen des
+Wachstums kritisch äussern.
+
+
+
+Märkte und Marktformen
+
+verschiedene Aspekte der ö entlichen
+Haushalte verstehen, erklären und analysieren.
+
+
+
+verschiedene Marktformen erkennen
+und deren Charakteristika identiﬁzieren.
+
+
+
+den Verlauf und Besonderheiten der
+Nachfra e- und An ebotsfunktionen
+darstellen sowie be ründen.
+
+
+
+die Preisbildun auf dem Markt für verschiedene Marktformen erklären und
+anwenden.
+
+
+
+Formen der Elastizitäten unterscheiden, berechnen und deren Konsequenzen beurteilen.
+
+
+
+Kennzahlen berechnen und diese im
+Hinblick auf ihre Aussa ekraft beurteilen.
+
+
+
+Marktversa en und deren Konsequenzen erkennen sowie Lösun sstrate ien
+erarbeiten.
+
+
+
+Marktein ri e des Staates in verschiedener Hinsicht beurteilen.
+
+288
+
+Lehrplan SPF Wirtschaft und Recht
+
+
+
+Aktualitäten
+
+aktuelle Vorfälle im Bereich der Volkswirtschafts- und Betriebswirtschaftslehre verstehen, einordnen, diskutieren
+und beurteilen.
+
+
+
+eine ei ene Meinun zu aktuellen Geschehnissen bilden und diese vertreten.
+
+3.
+
+Lern ebiet: Recht
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Vertra srecht
+
+sich beim Lösen von Rechtsfällen an
+einer Falllösun smethodik orientieren.
+
+
+
+Entstehun , Erfüllun , Erlöschen sowie
+Verjährun von Obli ationen erkennen
+und analysieren.
+
+
+
+die wichti sten Haftun sbestimmunen und deren Tatbestandsmerkmale
+kennen, analysieren und in konkreten
+Fallbeispielen anwenden.
+
+
+
+praktische und konkrete Rechtsfälle
+analysieren und lösen.
+
+
+Mindestens ein weiteres Teil ebiet aus anderen Rechts ebieten, so beispielsweise:
+ Sachenrecht
+
+
+Immaterial üterrecht
+
+
+
+Strafrecht
+
+
+
+Schuldbetreibun s- und Konkurs-
+
+Ziele und Kern edanken des Rechtsebietes beschreiben und hinterfraen
+
+
+
+einfache Fälle aus dem jeweili en
+Gebiet lösen
+
+recht
+
+
+Staatsrecht
+
+
+
+Steuerrecht
+
+
+
+Wettbewerbsrecht
+
+
+Aktualitäten
+
+aktuelle Geschehnisse im Bereich
+des Rechts (Abstimmun svorla en,
+Gesetzesänderun en, we weisende
+Urteile, laufende Prozesse, aktuelle
+Straftaten etc.) verstehen, einordnen,
+diskutieren und beurteilen.
+
+
+
+sich in Bezu auf allenfalls vorzunehmende Gesetzesänderun en oder
+neue rechtliche Re elun en eine eiene Meinun bilden und diese auch
+vertreten.
+
+289
+
+Lehrplan SPF Wirtschaft und Recht
+
+4. Klasse
+1.
+
+Lern ebiet: Betriebswirtschaftslehre
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Leistun swirtschaft
+
+strate ische und operative Konzepte
+der Unternehmensführun beschreiben, analysieren und anwenden.
+
+
+
+Aufbau- und Ablaufor ani ramme interpretieren und für einen e ebenen
+Sachverhalt aufstellen.
+
+
+
+verschiedene Aspekte der Personalmana ements beschreiben, anwenden
+sowie sich zu den Fol en des Uman s mit Mitarbeitern eine ei ene
+Meinun bilden.
+
+
+
+Finanzwirtschaft
+
+verschiedene Aspekte unterschiedlicher Finanzierun sarten und –modelle
+kennen, verstehen und anwenden.
+
+
+
+verschiedene Kennzahlen der Unternehmun sführun und zu rundelieende Konzepte verstehen und interpretieren
+
+
+
+Finanzintermediäre
+
+rundle ende Funktionsweisen sowie
+die wichti sten Charakteristika von Finanzintermediären verstehen und erklären.
+
+
+
+verschiedene Versicherun slösun en
+in ihren Grundzü en erklären und applizieren können.
+
+
+
+Anla e rundsätze und Anla estrateien verstehen und anwenden.
+
+2.
+
+Lern ebiet: Volkswirtschaftslehre
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Märkte und Marktformen
+
+verschiedene Marktformen erkennen
+und deren Charakteristika identiﬁzieren.
+
+
+
+Verläufe und Besonderheiten der
+Nachfra e- und An ebotskurve
+
+290
+
+Lehrplan SPF Wirtschaft und Recht
+
+erklären sowie die beiden Kurven anwenden.
+
+
+die Preisbildun auf dem Markt für
+verschiedene Marktformen erklären
+und anwenden.
+
+
+
+Formen der Elastizitäten unterscheiden und berechnen.
+
+
+
+Kennzahlen berechnen und diese im
+Fachlehrpläne | 309 22. Februar 2013
+Hinblick auf ihre Aussa ekraft beurteilen.
+
+
+
+Marktversa en und deren Konsequenzen erkennen sowie Lösun sstrate ien erarbeiten.
+
+
+
+Marktein ri e des Staates in verschiedener Hinsicht beurteilen und
+sich eine ei ene Meinun dazu bilden.
+
+
+
+Geld und Währun
+
+verschiedene Arten von Geld unterscheiden und Implikationen beschreiben sowie verstehen.
+
+
+
+Geldmen ena
+
+re ate deﬁnieren
+
+und anwenden.
+
+
+den Prozess der (multiplen) Geldschöpfun beschreiben und Fol en
+herleiten.
+
+
+
+Vor- und Nachteile unterschiedlicher
+Wechselkursre ime und deren Probleme kennen sowie Lösun sansätze
+entwickeln.
+
+
+
+Geldwertänderun en analysieren
+und Konsequenzen ableiten.
+
+
+
+Mindestens ein weiteres Teil ebiet aus der
+
+den Konjunkturzyklus sowie dazu e-
+
+(mö liche Beispiele rechts):
+
+höri e Indikatoren beschreiben und
+
+- Konjunkturpolitik
+
+anwenden.
+
+
+- Wirtschaftspolitik
+
+verschiedene Bereiche der Wirtschaftspolitik identiﬁzieren und
+
+- Umweltpolitik
+- Geldpolitik
+
+We e zur Zielerreichun aufzei en.
+
+
+- Fiskalpolitik
+
+verschiedene Aspekte und Elemente
+
+- Aussenwirtschaftspolitik
+
+der Aussenwirtschafts-politik be-
+
+- Beschäfti un s- und Arbeitsmarktpolitik
+
+schreiben, analysieren sowie vor-
+
+- Wachstums- und Strukturpolitik
+
+und nachteili e Entwicklun en identiﬁzieren.
+
+
+die Gefährdun der Umwelt als Fol e
+des wirtschaftlichen Handelns
+
+291
+
+Lehrplan SPF Wirtschaft und Recht
+
+erkennen und Instrumente der Umweltpolitik anwenden.
+
+
+ei enes ethisches Handeln anhand
+umweltbewussten A ierens identiﬁzieren, kritisch reflektieren und bewerten.
+
+
+
+Aktualitäten
+
+aktuelle Vorfälle im Bereich der
+Volkswirtschafts- und Betriebswirtschaftslehre verstehen, einordnen,
+diskutieren und beurteilen.
+
+
+
+eine ei ene Meinun zu aktuellen
+Geschehnissen bilden und diese vertreten.
+
+3.
+
+Lern ebiet: Recht
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Vertra srecht
+
+sich beim Lösen von Rechtsfällen an
+einer Falllösun smethodik orientieren.
+
+
+
+die wichti sten Vertra stypen (v.a.
+Kaufvertra , Mietvertra und Arbeitsvertra ) (er-)kennen und voneinander
+ab renzen
+
+
+
+wichti e Fakten und Verhaltensweisen
+erkennen, analysieren und reflektieren,
+die für Abschlüsse solcher Verträ e in
+der persönlichen Zukunft der Schülerinnen und Schüler von Bedeutun
+sein können.
+
+
+
+praktische und konkrete Rechtsfälle
+analysieren und lösen.
+
+
+
+Gesellschaftsrecht und Unternehmenszusammenschlüsse
+
+die verschiedenen Rechtsformen voneinander unterscheiden und systematisieren sowie die Vor- und Nachteile
+der einzelnen Rechtsformen erfassen.
+
+
+
+über die Wahl der Rechtsform von Betrieben anhand der fachlich einschlä ien Kriterien entscheiden.
+
+
+
+Ziele, Ursachen und Ausprä un en
+von Unternehmenszusammenschlüssen erläutern und realen Beispielen zuordnen.
+
+292
+
+Lehrplan SPF Wirtschaft und Recht
+
+
+
+Mindestens ein weiteres Teil ebiet aus anderen Rechts ebieten, so beispielsweise:
+ Sachenrecht
+
+
+Immaterial üterrecht
+
+
+
+Strafrecht
+
+
+
+Schuldbetreibun s- und Konkurs-
+
+Ziele und Kern edanken des Rechtsebietes beschreiben und hinterfraen
+
+
+
+einfache Fälle aus dem jeweili en Gebiet lösen.
+
+recht
+
+
+Staatsrecht
+
+
+
+Steuerrecht
+
+
+
+Wettbewerbsrecht
+
+
+Aktualitäten
+
+aktuelle Geschehnisse im Bereich des
+Rechts (Abstimmun svorla en, Gesetzesänderun en, we weisende Urteile,
+laufende Prozesse, aktuelle Straftaten
+etc.) verstehen, einordnen, diskutieren
+und beurteilen.
+
+
+
+sich in Bezu auf allenfalls vorzunehmende Gesetzesänderun en oder
+neue rechtliche Re elun en eine eiene Meinun bilden und diese auch
+vertreten.
+
+293
+
+Lehrplan SPF Wirtschaft und Recht
+
+Lehrplan für das Er änzun sfach Wirtschaft und Recht
+A. Stundendotation
+Klasse
+
+1.
+
+2.
+
+3.
+
+4.
+
+Wochenstunden
+
+0
+
+0
+
+0
+
+4
+
+B. Didaktische Konzeption
+1.
+
+Beitra des Faches zur ymnasialen Bildun
+
+Das Er änzun sfach Wirtschaft und Recht baut auf den im Fach Einführun in Wirtschaft und
+Recht vermittelten Grundla en auf. Der Unterricht erfol t dabei vorwie end themenzentriert und
+le t besonderen Wert auf einen anzheitlichen Blick auf aus ewählte Probleme aus den Perspektiven der drei Teil ebiete Recht, Betriebs- und Volkswirtschaft. Typische Themen, von denen
+mindestens drei im Unterricht behandelt werden, sind zum Beispiel: Arbeiten: Hier eht es unter
+anderem um Besonderheiten und Re ulierun en des Arbeitsmarktes, Interpretation von Arbeitsmarkt-Daten, Arten und Ursachen von Arbeitslosi keit, Arbeitslosenversicherun , ö entliches
+und privates Arbeitsrecht, Human Ressource Mana ement (Personalwesen). Steuern, Konsum,
+internationaler Handel, Bank und Börse, Unternehmensmodell, betriebliche Leistun serstellun ,
+Marketin , Marktforschun , Preisbildun , Marktversa en, staatliche Ein ri e in den Markt, Handels- und Gesellschaftsrecht, all emeines und spezielles Vertra srecht sind weitere mö liche
+Themen. Die Schülerinnen und Schüler werden befähi t, esamtwirtschaftliche Zusammenhän e
+zu erkennen und zu beurteilen sowie sich zu wirtschaftspolitischen Problemen und deren Lösun svorschlä en eine ei ene Meinun zu bilden. Sie analysieren die Wechselwirkun en zwischen Unternehmen und ihrer Umwelt und ewinnen dabei Einsicht in Entscheidun sprozesse
+und Zielkonflikte. Die Schülerinnen und Schüler erkennen die rechtlichen Aspekte der behandelten Themen und können einschlä i e Bestimmun en anwenden. Mit diesen Grundla en besitzen
+sie wichti e Voraussetzun en, um in der Gesellschaft verantwortun svolle Auf aben zu übernehmen
+2.
+
+Beitra des Fachs zu den überfachlichen Kompetenzen
+
+Das Er änzun sfach Wirtschaft und Recht fördert besonders:
+Reflexive Fähi keit
+ Modelle in raﬁscher und verbaler Form als vereinfachte Darstellun en der Wirklichkeit
+beschreiben und analysieren
+
+
+In Alternativen denken und abwä end entscheiden
+
+
+
+Datenmaterial kritisch auswerten, insbesondere Dia ramme und Tabellen
+
+
+
+Die Qualität von Quellen kritisch einschätzen und deren Aussa ekraft beurteilen
+
+
+
+Das ei ene Verhalten unter sozialen, ökolo ischen und ethischen Gesichtspunkten kritisch hinterfra en
+
+294
+
+Lehrplan EF Wirtschaft und Recht
+
+Sozialkompetenz
+ Teamarbeit so or anisieren, dass die speziﬁschen Fähi keiten der Teammit lieder ein
+e zientes und arbeitsteili es Arbeiten ermö lichen
+
+
+Widersprüche und Kompromisse aushalten
+
+Sprachkompetenz
+ Fach- und Gesetzestexte und anspruchsvolle Zeitun sartikel in der Gesamtaussa e
+und in den Einzelheiten korrekt erfassen
+IKT-Kompetenz
+ Quantitative Probleme numerisch aufbereiten sowie raﬁsch darstellen und lösen
+ Datenan ebote wichti er Institutionen und Behörden ezielt nutzen
+Interesse
+ Die Beteili un an wirtschaftlichen oder politischen Prozessen üben (z.B. Konsumentscheide fällen, produzieren, anle en, wählen, Re eln setzen)
+3.
+
+Querverbindun zu anderen Fächern
+ Geo raﬁe
+ Chemie
+
+
+Physik
+
+
+
+Mathematik
+
+
+
+Geschichte
+
+295
+
+Lehrplan EF Wirtschaft und Recht
+
+C. Klassenlehrpläne
+4. Klasse
+Die Lern ebiete sind verbindlich. Die Grobinhalte und fachlichen Kompetenzen sind PflichtOptionen als Beispiele, aus denen die Lehrpersonen die deﬁnitive Auswahl tre en
+
+1.
+
+Lern ebiet: Volkswirtschaftslehre
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Arbeit
+
+verschiedene Märkte und Marktformen beschreiben, verstehen und
+analysieren.
+
+
+
+Wohnen
+
+wirtschaftspolitische Massnahmen
+am Beispiel des Wohnun smarktes
+verstehen, erklären und anwenden
+
+
+
+Steuern
+
+verschiedene Aspekte der ö entlichen Haushalte verstehen, erklären
+und analysieren.
+
+
+
+Konsum
+
+die Bedeutun des Konsums im Hinblick auf verschiedene volkswirtschaftliche Funktionen verstehen, erklären, analysieren und anhand von
+Fallbeispielen vertiefen.
+
+2.
+
+Lern ebiet: Betriebswirtschaftslehre
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Arbeit
+
+Betriebe als Arbeit eber mit den zusammenhän enden Elementen beschreiben, erklären, verstehen und
+analysieren.
+
+
+
+Wohnen
+
+Entscheidun en privater Haushalte
+als Mieter oder Wohnei entümer
+verstehen, erklären und mit Hilfe von
+Fallbeispielen vertiefen.
+
+
+
+Steuern
+
+verschiedene Aspekte der privaten
+Haushalte und Unternehmen verstehen, erklären und analysieren
+
+
+
+Konsum
+
+die Bedeutun des Konsums im Hinblick auf verschiedene
+
+296
+
+Lehrplan EF Wirtschaft und Recht
+
+betriebswirtschaftliche Funktionen
+verstehen, erklären, analysieren und
+in Fallbeispielen anwenden.
+3.
+
+Lern ebiet: Recht
+
+Grobinhalte
+
+Fachliche Kompetenzen
+Die Schülerinnen und Schüler können
+
+
+Arbeit
+
+rechtliche Elemente des Anstellun sverhältnisses mit den verbundenen Elementen beschreiben, erklären und verstehen.
+
+
+
+Wohnen
+
+rechtliche Aspekte der Miete oder
+des Hauskaufs verstehen, erklären
+und anwenden.
+
+
+
+Steuern
+
+verschiedene Aspekte der Steuer esetz ebun verstehen, be ründen
+und analysieren
+
+
+
+Konsum
+
+rechtliche Konsequenzen des Konsums verstehen, erklären, analysieren
+und anwenden.
+
+297
+
+Lehrplan EF Wirtschaft und Recht
 
 423.123
 Anhang 11a 1 (Stand 1. August 2023)
