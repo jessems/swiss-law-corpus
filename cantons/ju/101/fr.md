@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "101"
 title: "Constitution de la République et Canton du Jura"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253084/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254927/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8442"
 format: "pdf"
 ---
@@ -87,23 +87,23 @@ Libertés
 
 Art. 8 La liberté individuelle est garantie.
 Le sont notamment :
-le droit à la vie et à l'intégrité physique et morale;
-le droit au respect de la vie privée et du domicile;
-le droit de contracter mariage et celui d'avoir une vie de famille;
-le droit d'élever et d'éduquer ses enfants;
-la liberté de pensée, de conscience et de religion;
-la liberté d'avoir, d'exprimer et de diffuser des opinions, en particulier la
+a) le droit à la vie et à l'intégrité physique et morale;
+b) le droit au respect de la vie privée et du domicile;
+c) le droit de contracter mariage et celui d'avoir une vie de famille;
+d) le droit d'élever et d'éduquer ses enfants;
+e) la liberté de pensée, de conscience et de religion;
+f) la liberté d'avoir, d'exprimer et de diffuser des opinions, en particulier la
 liberté de presse;
-la liberté d'association, de réunion et de manifestation publique;
-la liberté d'étude et d'enseignement;
-la liberté de l'art et de la recherche;
-la liberté de choisir et d'exercer une profession;
+g) la liberté d'association, de réunion et de manifestation publique;
+h) la liberté d'étude et d'enseignement;
+i) la liberté de l'art et de la recherche;
+j) la liberté de choisir et d'exercer une profession;
 2
 
 101
-la liberté de commerce et d'industrie;
-la liberté d'établissement;
-la liberté d'accéder aux charges publiques.
+k) la liberté de commerce et d'industrie;
+l) la liberté d'établissement;
+m) la liberté d'accéder aux charges publiques.
 Protection
 juridique en
 général
@@ -259,9 +259,7 @@ Organisation du
 système
 hospitalier
 
-et contrôle l'exercice
-
-des professions médicales et
+et contrôle l'exercice des professions médicales et
 
 Art. 264) 1 L'Etat organise et coordonne l'ensemble du système hospitalier et
 des services médicaux annexes.
@@ -723,9 +721,9 @@ de lois.7)13)
 
 Cinq mille électeurs peuvent demander en termes généraux que le
 Parlement exerce le droit d'initiative de l'Etat en matière fédérale.
-3 L'initiative
+3 L'initiative doit être conforme au droit
 
-doit être conforme au droit supérieur, ne concerner qu'un seul
+supérieur, ne concerner qu'un seul
 domaine et n'être pas impossible, faute de quoi le Parlement l'écarte pour
 cause de nullité.7)
 4 L'initiative peut être retirée aux conditions fixées par la loi.
@@ -1099,8 +1097,8 @@ Art. 108 1 Les districts sont des circonscriptions administratives du Canton.5)
 Nombre et
 étendue
 
-Art. 109 1 Le territoire du Canton est divisé en trois districts : Delémont, Les
-Franches-Montagnes, Porrentruy.
+Art. 109 1 Le territoire du Canton est divisé en quatre districts : Delémont,
+Les Franches-Montagnes, Porrentruy, Moutier.16)
 2 Les districts sont délimités par la loi.
 
 2. Les communes
@@ -1156,9 +1154,8 @@ communes
 Art. 113 1 Pour certaines tâches d'intérêt commun, les communes ont le droit
 de se grouper en syndicats qui peuvent comprendre des communes
 extérieures au Canton.
-2 L'acte constitutif et le règlement du syndicat
+2 L'acte constitutif et le règlement du syndicat doivent être adoptés par les
 
-doivent être adoptés par les
 communes en cause et approuvés par le Gouvernement.
 3
 
@@ -1649,9 +1646,7 @@ Garantie fédérale accordée le 29 février/6 mars 2012.
 Acceptée en votation populaire le 24 novembre 2013.
 Garantie fédérale accordée le 5 mars / 11 mars 2015.
 
-13) Modifications des articles 75, alinéa 1, et 78, phrase introductive (Droit
-
-d'initiative et de
+13) Modifications des articles 75, alinéa 1, et 78, phrase introductive (Droit d'initiative et de
 
 référendum des communes).
 Acceptée en votation populaire le 5 juin 2016.
@@ -1669,6 +1664,11 @@ Garantie fédérale accordée le 10 septembre / 18 septembre 2024.
 
 Acceptée en votation populaire le 22 septembre 2024
 Entrée en vigueur le 1er janvier 2025.
+Procédure de garantie fédérale en cours.
+16) Modification de l'article 109, alinéa 1 (Création du district de Moutier)
+
+Acceptée en votation populaire le 24 novembre 2024
+Entrée en vigueur le 1er août 2025.
 Procédure de garantie fédérale en cours.
 
 33
