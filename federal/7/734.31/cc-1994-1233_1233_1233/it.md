@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233"
 title: "Ordinanza del 30 marzo 1994 sulle linee elettriche (OLEl)"
 short: "OLEl"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20210701-it-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20250801/it/xml/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20250801-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Ordinanza<br>sulle linee elettriche
 
-(OLEl**[^1]**)
+(OLEl[^1])
 
-del 30 marzo 1994 (Stato 1° luglio 2021)
+del 30 marzo 1994 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 3, 15*b* capoverso 3 e 15*c* capoversi 2 e 3 della legge del 24 giugno 1902[^2] sugli impianti elettrici (LIE),[^3]
+visti gli articoli 13, 15*b* capoverso 3 e 15*c* capoversi 2 e 3 della legge del 24 giugno 1902[^2] sugli impianti elettrici;<br>visto l’articolo 26 della legge federale del 1° luglio 1966[^3] sulla protezione della natura e del paesaggio;<br>visto l’articolo 24 della legge del 20 giugno 1986[^4] sulla caccia,[^5]
 
 ordina
 
@@ -45,17 +45,17 @@ Le disposizioni relative alla costruzione valgono per le linee esistenti quando:
 - c. esse presentano un pericolo incombente per l’uomo e l’ambiente o perturbano in modo grave altri impianti elettrici;
 - d. in seguito alla costruzione di altri impianti, vengono a crearsi vicinanze, parallelismi ed incroci.
 
-<sup>3</sup> Se singole disposizioni della presente ordinanza possono essere rispettate solo con difficoltà straordinarie, o se esse si rivelano di ostacolo all’evoluzione tecnica o alla protezione dell’ambiente, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^4] (Dipartimento) o, in casi meno importanti, l’organo di controllo competente (art. 21 della legge sull’elettricità) può, su richiesta motivata, autorizzare deroghe.
+<sup>3</sup> Se singole disposizioni della presente ordinanza possono essere rispettate solo con difficoltà straordinarie, o se esse si rivelano di ostacolo all’evoluzione tecnica o alla protezione dell’ambiente, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^6] (Dipartimento) o, in casi meno importanti, l’organo di controllo competente (art. 21 della legge sull’elettricità) può, su richiesta motivata, autorizzare deroghe.
 
 <sup>4</sup> Per i cavi a fibre ottiche trovano applicazione, per analogia, le disposizioni relative alle linee a corrente debole.
 
-<sup>5</sup> La presente ordinanza non si applica agli impianti elettrici secondo l’articolo 42 capoverso 1 dell’ordinanza del 23 novembre 1983[^5] sulle ferrovie.[^6]
+<sup>5</sup> La presente ordinanza non si applica agli impianti elettrici secondo l’articolo 42 capoverso 1 dell’ordinanza del 23 novembre 1983[^7] sulle ferrovie.[^8]
 
 ###### Art. 3 Altre prescrizioni
 
-<sup>1</sup> Per la costruzione, l’esercizio e la manutenzione delle linee elettriche valgono inoltre le disposizioni dell’ordinanza del 30 marzo 1994[^7] sugli impianti elettrici a corrente forte e dell’ordinanza del 30 marzo 1994[^8] sugli impianti elettrici a corrente debole.
+<sup>1</sup> Per la costruzione, l’esercizio e la manutenzione delle linee elettriche valgono inoltre le disposizioni dell’ordinanza del 30 marzo 1994[^9] sugli impianti elettrici a corrente forte e dell’ordinanza del 30 marzo 1994[^10] sugli impianti elettrici a corrente debole.
 
-<sup>2</sup> …[^9]
+<sup>2</sup> …[^11]
 
 ###### Art. 4 Definizioni
 
@@ -71,9 +71,9 @@ Le linee elettriche, se esercite conformemente al loro scopo o in presenza di gu
 
 <sup>1</sup> Laddove la presente ordinanza non contiene prescrizioni, valgono le regole riconosciute della tecnica.
 
-<sup>2</sup> Per regole riconosciute della tecnica si intendono in particolare le norme della CEI[^10] e del CENELEC[^11]. In mancanza di norme armonizzate a livello internazionale si applicano le norme svizzere[^12].[^13]
+<sup>2</sup> Per regole riconosciute della tecnica si intendono in particolare le norme della CEI[^12] e del CENELEC[^13]. In mancanza di norme armonizzate a livello internazionale si applicano le norme svizzere[^14].[^15]
 
-<sup>3</sup> Se non esistono norme tecniche specifiche, si prendono in considerazione le norme applicabili per analogia o eventuali istruzioni tecniche.[^14]
+<sup>3</sup> Se non esistono norme tecniche specifiche, si prendono in considerazione le norme applicabili per analogia o eventuali istruzioni tecniche.[^16]
 
 ###### Art. 7 Protezione dalle perturbazioni
 
@@ -83,7 +83,7 @@ Le linee elettriche, se esercite conformemente al loro scopo o in presenza di gu
 
 <sup>3</sup> Se, malgrado l’osservanza delle regole riconosciute della tecnica, si manifestano perturbazioni inammissibili, eliminabili solo con grande dispendio, le parti in causa cercano di mettersi d’accordo. Se nessun accordo può essere raggiunto, decide il Dipartimento. In precedenza, questi consulta gli organi di controllo interessati.
 
-<sup>4</sup> Per la compatibilità elettromagnetica vigono le disposizioni dell’ordinanza del 9 aprile 1997[^15] sulla compatibilità elettromagnetica.[^16]
+<sup>4</sup> Per la compatibilità elettromagnetica vigono le disposizioni dell’ordinanza del 9 aprile 1997[^17] sulla compatibilità elettromagnetica.[^18]
 
 ###### Art. 8 Interferenze esercitate dalle linee elettriche
 
@@ -111,7 +111,7 @@ Le linee elettriche, se esercite conformemente al loro scopo o in presenza di gu
 
 <sup>2</sup> L’esercente della linea annuncia il caso all’organo di controllo e comunica le misure di protezione concordate.
 
-###### Art. 11[^17] Protezione del paesaggio e dell’ambiente
+###### Art. 11[^19] Protezione del paesaggio e dell’ambiente
 
 <sup>1</sup>
 
@@ -128,20 +128,20 @@ Le deturpazioni del paesaggio, della natura e dell’ambiente provocate da linee
 
 <sup>4</sup> Tutti gli svantaggi derivanti al terzo dal provvedimento di sostituzione devono essere interamente indennizzati previa detrazione dei vantaggi.
 
-###### Art. 11a[^18] Protezione dalle radiazioni non ionizzanti per le linee esistenti
+###### Art. 11a[^20] Protezione dalle radiazioni non ionizzanti per le linee esistenti
 
 Prima di rilasciare un permesso di costruzione o approvare modifiche all’utilizzazione di fondi, l’autorità comunale o cantonale competente deve consultare il gestore di una linea ad alta tensione nel caso in cui:
 
-- a. l’utilizzazione autorizzata di superfici in zone edificabili esistenti venga estesa o modificata in modo tale da rendere possibili nuovi luoghi a utilizzazione sensibile (art. 3 cpv. 3 lett. a e b dell’O del 23 dic. 1999[^19] sulla protezione dalle radiazioni non ionizzanti, ORNI) nel perimetro di una linea ad alta tensione esistente nel quale è raggiunto o superato il valore limite dell’impianto (all. 1 n. 14 ORNI) nello stato di esercizio determinante (all. 1 n. 13 ORNI);
+- a. l’utilizzazione autorizzata di superfici in zone edificabili esistenti venga estesa o modificata in modo tale da rendere possibili nuovi luoghi a utilizzazione sensibile (art. 3 cpv. 3 lett. a e b dell’O del 23 dic. 1999[^21] sulla protezione dalle radiazioni non ionizzanti, ORNI) nel perimetro di una linea ad alta tensione esistente nel quale è raggiunto o superato il valore limite dell’impianto (all. 1 n. 14 ORNI) nello stato di esercizio determinante (all. 1 n. 13 ORNI);
 - b. vengano costruiti o modificati edifici in modo tale da creare nuovi luoghi a utilizzazione sensibile (art. 3 cpv. 3 lett. a e b ORNI) nel perimetro di una linea ad alta tensione esistente nel quale è raggiunto o superato il valore limite dell’impianto (all. 1 n. 14 ORNI) nello stato di esercizio determinante (all. 1 n. 13 ORNI).
 
 # Titolo 2: Prescrizioni costruttive
 
-## Capitolo 1:[^20] Tecnologia di trasporto da impiegare
+## Capitolo 1:[^22] Tecnologia di trasporto da impiegare
 
 ###### Art. 11b Principio
 
-<sup>1</sup> La decisione se eseguire un progetto riguardante una linea con tensione nominale inferiore a 220 kV e una frequenza di 50 Hz come cavo interrato o come linea aerea è determinata in particolare secondo l’articolo 15*c* della legge sugli impianti elettrici e le disposizioni del presente capitolo.[^21]
+<sup>1</sup> La decisione se eseguire un progetto riguardante una linea con tensione nominale inferiore a 220 kV e una frequenza di 50 Hz come cavo interrato o come linea aerea è determinata in particolare secondo l’articolo 15*c* della legge sugli impianti elettrici e le disposizioni del presente capitolo.[^23]
 
 <sup>2</sup> Il fattore dei costi aggiuntivi conformemente all’articolo 15*c* capoverso 2 della legge sugli impianti elettrici ammonta a 2,0.
 
@@ -165,7 +165,7 @@ I costi complessivi previsti comprendono i costi di progetto relativi a:
 
 <sup>3</sup> I costi complessivi previsti sono determinati per un periodo che corrisponde alla durata di vita dei componenti più longevi delle varianti da confrontare.
 
-<sup>4</sup> I costi di cui al capoverso 2 sono valutati attraverso il metodo del valore attuale netto. Nel fare ciò si applica un tasso di attualizzazione corrispondente al costo medio ponderato del capitale secondo l’articolo 13 capoverso 3 lettera b dell’ordinanza del 14 marzo 2008[^22] sull’approvvigionamento elettrico, dedotto il tasso di rincaro dei prezzi al consumo applicabile al momento del confronto.
+<sup>4</sup> I costi di cui al capoverso 2 sono valutati attraverso il metodo del valore attuale netto. Nel fare ciò si applica un tasso di attualizzazione corrispondente al costo medio ponderato del capitale secondo l’articolo 13 capoverso 3 lettera b dell’ordinanza del 14 marzo 2008[^24] sull’approvvigionamento elettrico, dedotto il tasso di rincaro dei prezzi al consumo applicabile al momento del confronto.
 
 <sup>5</sup> I costi provocati dalle perdite di energia sono determinati sulla base del prezzo del prodotto *future* a lungo termine per i contratti di fornitura di elettricità sul mercato svizzero a termine.
 
@@ -180,13 +180,13 @@ Il progetto è eseguito con linee aeree nonostante il rispetto del fattore dei c
 - a. riguarda una linea aerea esistente e comprende non più di quattro campate; oppure
 - b. la linea interessata dal progetto può essere raggruppata con una linea aerea esistente, la cui tensione nominale è uguale o superiore a quella della linea interessata dal progetto.
 
-###### Art. 11e[^23] Superamento del fattore dei costi aggiuntivi
+###### Art. 11e[^25] Superamento del fattore dei costi aggiuntivi
 
 Un progetto concreto può essere eseguito parzialmente o interamente con cavi interrati nonostante il superamento del fattore dei costi aggiuntivi, se nell’ambito della procedura d’approvazione dei piani l’esercente dimostra che un terzo si assume l’importo eccedente il fattore dei costi aggiuntivi.
 
-## Capitolo 1a:[^24] Linee elettriche aeree
+## Capitolo 1a:[^26] Linee elettriche aeree
 
-### Sezione 1: Linee aeree a corrente debole[^25]
+### Sezione 1: Linee aeree a corrente debole[^27]
 
 ###### Art. 12 Tracciato
 
@@ -323,11 +323,11 @@ Per sollecitazione massima si intende la combinazione più sfavorevole di tutte 
 
 Per le linee ad alta tensione ed i loro elementi costruttivi valgono i valori di protezione riportati nell’appendice 5.
 
-###### Art. 30 Protezione dei volatili
+###### Art. 30[^28] Protezione dei volatili
 
-<sup>1</sup> Se le condizioni locali lo richiedono, vanno adottati provvedimenti sui sostegni a protezione degli uccelli, affinché questi non possano provocare messe a terra o cortocircuiti.
+<sup>1</sup> Le nuove linee devono essere costruite in modo da ridurre al minimo il rischio di collisione per gli uccelli. I sostegni devono essere concepiti in modo che gli uccelli non possano provocare su di essi messe a terra o cortocircuiti.
 
-<sup>2</sup> Le nuove linee attraverso regioni a forte densità di volatili vanno pianificate e costruite in modo che il rischio di collisione per gli uccelli sia il più basso possibile.
+<sup>2</sup> Sui sostegni esistenti di linee con una tensione da 1 a 150 kV che, per il modo in cui sono costruiti, rappresentano un pericolo per gli uccelli, devono essere adottate misure affinché, per quanto possibile, i volatili non possano provocare su di essi messe a terra o cortocircuiti.
 
 ###### Art. 31 Istruzioni di comportamento
 
@@ -700,7 +700,7 @@ Ai terminali e nei luoghi accessibili, i cavi devono essere identificati in modo
 
 <sup>2</sup>
 
-La profondità di interramento delle linee in cavo deve essere:[^26]
+La profondità di interramento delle linee in cavo deve essere:[^29]
 
 - a. almeno pari a 0,4 m per i cavi a corrente debole;
 - b. almeno pari a 0,6 m per i cavi a bassa tensione;
@@ -708,7 +708,7 @@ La profondità di interramento delle linee in cavo deve essere:[^26]
 
 <sup>3</sup> Laddove le profondità di interramento di cui al capoverso 2 non possono essere rispettate, vanno prese misure protettive supplementari, in particolare contro i danni meccanici.
 
-<sup>4</sup> L’organo di controllo può autorizzare deroghe.[^27]
+<sup>4</sup> L’organo di controllo può autorizzare deroghe.[^30]
 
 ###### Art. 69 Posa in tubi di protezione
 
@@ -746,9 +746,9 @@ La profondità di interramento delle linee in cavo deve essere:[^26]
 
 <sup>3</sup> Occorre rispettare le distanze di sicurezza imposte dalle tensioni presenti negli involucri metallici dei cavi messi a terra da un lato o in croce.
 
-<sup>4</sup> Le terre delle linee a corrente debole in cavo devono rispondere alle disposizioni dell’ordinanza del 30 marzo 1994[^28] sulla corrente debole.
+<sup>4</sup> Le terre delle linee a corrente debole in cavo devono rispondere alle disposizioni dell’ordinanza del 30 marzo 1994[^31] sulla corrente debole.
 
-<sup>5</sup> Le terre delle linee a corrente forte in cavo devono rispondere alle disposizioni dell’ordinanza del 30 marzo 1994[^29] sulla corrente forte.
+<sup>5</sup> Le terre delle linee a corrente forte in cavo devono rispondere alle disposizioni dell’ordinanza del 30 marzo 1994[^32] sulla corrente forte.
 
 ### Sezione 2: Disposizioni speciali per le linee ad alta tensione in cavo
 
@@ -786,12 +786,12 @@ Il tracciato delle linee ad alta tensione in cavo deve essere contrassegnato (ad
 
 <sup>1</sup>
 
-Vicinanze, parallelismi e incroci delle linee aeree tra loro su sostegni in comune sono ammessi solo se:[^30]
+Vicinanze, parallelismi e incroci delle linee aeree tra loro su sostegni in comune sono ammessi solo se:[^33]
 
 - a. tutte le linee sono sottoposte allo stesso esercente;
 - b. gli esercenti interessati hanno concordato per iscritto le modalità concernenti la costruzione, l’esercizio e la manutenzione.
 
-<sup>2</sup> …[^31]
+<sup>2</sup> …[^34]
 
 <sup>3</sup> Le linee aeree devono essere progettate e costruite in modo da ridurre al minimo il numero degli incroci con altre linee aeree.
 
@@ -840,7 +840,7 @@ I punti di ancoraggio delle linee a bassa tensione a opere murarie o a fabbricat
 
 ###### Art. 85 Parallelismi di linee a corrente debole e linee ad alta tensione su sostegni in comune
 
-<sup>1</sup> …[^32]
+<sup>1</sup> …[^35]
 
 <sup>2</sup> Lungo tutto il percorso del parallelismo, i conduttori nudi ad alta tensione devono essere dotati di fissaggi rigidi. I conduttori a corrente debole devono rispondere alle esigenze di sicurezza meccanica imposte ai conduttori ad alta tensione.
 
@@ -850,7 +850,7 @@ I punti di ancoraggio delle linee a bassa tensione a opere murarie o a fabbricat
 
 ###### Art. 86 Incroci di linee a corrente debole e linee ad alta tensione su sostegni in comune
 
-<sup>1</sup> …[^33]
+<sup>1</sup> …[^36]
 
 <sup>2</sup> Gli incroci delle linee a corrente debole con cavi aerei ad alta tensione su sostegni in comune sono ammessi.
 
@@ -1035,7 +1035,7 @@ Le distanze tra le linee in cavo e la suola della rotaia devono essere pari:
 
 <sup>3</sup> La protezione meccanica del cavo non deve pregiudicare le proprietà della sovrastruttura ferroviaria.
 
-<sup>4</sup> In prossimità dei binari, i mantelli protettivi metallici e le armature dei cavi devono soddisfare gli articoli 42‒46 dell’ordinanza del 23 novembre 1983[^34] sulle ferrovie.[^35]
+<sup>4</sup> In prossimità dei binari, i mantelli protettivi metallici e le armature dei cavi devono soddisfare gli articoli 42‒46 dell’ordinanza del 23 novembre 1983[^37] sulle ferrovie.[^38]
 
 ###### Art. 104 Passaggi di linee aeree ad alta tensione sotto i ponti ferroviari
 
@@ -1163,7 +1163,7 @@ Le linee elettriche devono essere progettate e costruite in modo da non ostacola
 
 <sup>2</sup> I sostegni devono essere protetti in modo particolare quando esiste pericolo di danneggiamento da parte degli autoveicoli. La distanza orizzontale degli zoccoli di fondazione e degli steli dalla linea di corsia più esterna non deve scendere al disotto di 5 m.
 
-###### Art. 116[^36] Autorizzazione supplementare
+###### Art. 116[^39] Autorizzazione supplementare
 
 Le parti della linea aerea all’interno degli allineamenti delle strade nazionali devono essere approvate anche dall’Ufficio federale delle strade.
 
@@ -1216,13 +1216,13 @@ Nel caso che una linea aerea ad alta tensione debba sottopassare un ponte strada
 
 ### Sezione 5: Vicinanze, parallelismi ed incroci delle linee elettriche con gli impianti di trasporto in condotta
 
-###### Art. 123[^37] Condotte interrate e impianti accessori
+###### Art. 123[^40] Condotte interrate e impianti accessori
 
 <sup>1</sup>
 
-Per la costruzione di linee elettriche a una distanza inferiore a 30 metri da condotte sottoposte alla legge del 4 ottobre 1963[^38] sugli impianti di trasporto in condotta occorre accertare:
+Per la costruzione di linee elettriche a una distanza inferiore a 30 metri da condotte sottoposte alla legge del 4 ottobre 1963[^41] sugli impianti di trasporto in condotta occorre accertare:
 
-- a. se nell’impianto di trasporto in condotta non sono superate le tensioni ammissibili secondo l’appendice 4 dell’ordinanza del 30 marzo 1994[^39] sulla corrente forte;
+- a. se nell’impianto di trasporto in condotta non sono superate le tensioni ammissibili secondo l’appendice 4 dell’ordinanza del 30 marzo 1994[^42] sulla corrente forte;
 - b. le misure di protezione da adottare.
 
 <sup>2</sup>
@@ -1237,11 +1237,11 @@ L’accertamento va limitato agli impianti di telecomunicazione e di comando a d
 
 <sup>4</sup> Occorre prendere in considerazione il pericolo di corrosione da corrente continua e da corrente alternata.
 
-<sup>5</sup> Nel perimetro di protezione di un impianto accessorio secondo l’articolo 2 dell’ordinanza del 4 giugno 2021[^40] sulla sicurezza degli impianti di trasporto in condotta, non si possono costruire impianti elettrici ad alta tensione.
+<sup>5</sup> Nel perimetro di protezione di un impianto accessorio secondo l’articolo 2 dell’ordinanza del 4 giugno 2021[^43] sulla sicurezza degli impianti di trasporto in condotta, non si possono costruire impianti elettrici ad alta tensione.
 
 <sup>6</sup> La prova del rispetto delle tensioni di contatto ammissibili deve essere trasmessa all’organo di controllo nel quadro della domanda di approvazione dei piani o su richiesta.
 
-###### Art. 124[^41]
+###### Art. 124[^44]
 
 ###### Art. 125 Condotte in superficie
 
@@ -1269,7 +1269,7 @@ Le disposizioni della presente ordinanza si applicano, per analogia, all’incon
 
 <sup>2</sup> Le cisterne di olio da riscaldamento negli edifici ed i piccoli impianti similari non sono considerati impianti di cisterne.
 
-###### Art. 130[^42] Distanze dagli impianti di cisterne interrati
+###### Art. 130[^45] Distanze dagli impianti di cisterne interrati
 
 <sup>1</sup> La distanza orizzontale tra gli impianti di cisterne interrati e le linee aeree deve essere almeno di 10 metri.
 
@@ -1302,7 +1302,7 @@ La distanza orizzontale tra le linee aeree e gli impianti di cisterne allo scope
 
 <sup>3</sup> Le linee elettriche indispensabili nel caso di catastrofe negli impianti di cisterne devono essere particolarmente protette.
 
-###### Art. 133[^43]
+###### Art. 133[^46]
 
 ###### Art. 134 Impianti di messa a terra
 
@@ -1344,7 +1344,7 @@ Gli esercenti delle linee aeree a corrente forte destinate all’alimentazione d
 
 ###### Art. 139 Lavori alle linee a corrente forte
 
-Per i lavori alle linee a corrente forte valgono le disposizioni dell’ordinanza del 30 marzo 1994[^44] sugli impianti elettrici a corrente forte.
+Per i lavori alle linee a corrente forte valgono le disposizioni dell’ordinanza del 30 marzo 1994[^47] sugli impianti elettrici a corrente forte.
 
 ###### Art. 140 Lavori alle linee in cavo
 
@@ -1372,19 +1372,26 @@ Per i lavori alle linee a corrente forte valgono le disposizioni dell’ordinanz
 
 # Titolo 4: Disposizioni finali
 
-###### Art. 143[^45]
+###### Art. 143[^48]
 
 ###### Art. 144 Diritto previgente: abrogazione
 
-L’ordinanza del 7 luglio 1933[^46] sui parallelismi e gli incroci delle linee elettriche tra esse e con le ferrovie è abrogata.
+L’ordinanza del 7 luglio 1933[^49] sui parallelismi e gli incroci delle linee elettriche tra esse e con le ferrovie è abrogata.
 
 ###### Art. 145 Modificazione del diritto vigente
 
-…[^47]
+…[^50]
 
 ###### Art. 146 Disposizione transitoria
 
 I progetti di piani per linee elettriche già presentati alle autorità di approvazione al momento dell’entrata in vigore della presente ordinanza sono esaminati in conformità alle esigenze del diritto previgente. Nel caso di rielaborazione completa o importante dei piani, essi saranno esaminati conformemente al nuovo diritto.
+
+###### Art. 146a[^51] Disposizione transitoria
+
+Sulle linee seguenti devono essere realizzati gli adattamenti per la protezione dei volatili di cui all’articolo 30 capoverso 2:
+
+- a. linee con una tensione da 1 a 36 kV: entro la fine del 2035;
+- b. linee con una tensione da 36 a 150 kV: entro la fine del 2040.
 
 ###### Art. 147 Entrata in vigore
 
@@ -1435,7 +1442,7 @@ Appendice 1
 - 19 *Fissaggio a spostamento vincolato dei conduttori:* impedisce lo scorrimento sotto l’azione della risultante teorica dei tiri dei conduttori al punto di fissaggio (ad es. morsetti di fissaggio, legature). Permette però lo scorrimento del conduttore o dell’elemento portante del cavo aereo ed il conseguente aumento unilaterale delle campata in presenza di tiri più grandi e non prevedibili dei conduttori.
 - 20 *Freccia:* distanza verticale tra la retta congiungente i punti di fissaggio del conduttore e la catenaria. La freccia massima si determina tirando la tangente alla catenaria parallelamente alla congiungente i punti di fissaggio.
 - 21 *Fune composita:*conduttore costituito da fili attorcigliati di materiale diverso.
-- 22 *Impianto di trazione elettrica:* impianto elettrico secondo l’allegato 4 lettera c dell’ordinanza del 23 novembre 1983[^48] sulle ferrovie.
+- 22 *Impianto di trazione elettrica:* impianto elettrico secondo l’allegato 4 lettera c dell’ordinanza del 23 novembre 1983[^52] sulle ferrovie.
 - 23 *Isolatore rigido a base:*isolatore montato direttamente su un sostegno o parte di sostegno.
 - 24 *Isolatore rigido a perno:* isolatore composto di una parte isolante fissata rigidamente ad un perno che penetra all’interno dell’isolatore.
 - 25 *Linea aerea:*linea elettrica tesata all’aperto con i conduttori sospesi in aria tra i punti di attacco.
@@ -1605,7 +1612,7 @@ Appendice 5
 | *) valore medio dell’intensità di campo misurata con antenna a telaio, riferita ad una distanza di 20 m dal conduttore più vicino |  |  |
 
 - 2. Essendo il potere di perturbazione dipendente, tra l’altro, dalle condizioni locali e climatiche, i dettagli relativi alle misurazioni devono essere concordati, caso per caso, tra i circoli interessati e la Direzione generale delle PTT.
-- 3. Disposizione e metodi di misurazione sono regolati nella pubblicazione CISPR 16[^49], cifra 21.
+- 3. Disposizione e metodi di misurazione sono regolati nella pubblicazione CISPR 16[^53], cifra 21.
 
 Appendice 6
 
@@ -1636,13 +1643,13 @@ Appendice 6
 - 2.2 Distanze tra i conduttori in campata aperta
 - 2.2.1 Distanza diretta z tra due conduttori in campata aperta:
 
-– all’interno dello stesso circuito elettrico:[Bild]– tra circuiti elettrici diversi:[Bild]
+– all’interno dello stesso circuito elettrico: [Bild] – tra circuiti elettrici diversi: [Bild]
 
 - 2.2.2 Tra i conduttori inclinati dal vento, devono essere almeno osservate le distanze C3 e C4. L’inclinazione dei conduttori deve essere, in tal caso, determinata considerando spinte del vento differenziate fino al 40 per cento. Rispetto ai conduttori ed ai sostegni di linee vicine, occorre in ogni caso rispettare le distanze di cui alle cifre 1.2 o 2.1.3.
 - 2.2.3 In presenza di conduttori di diversa sezione, di materiale diverso o aventi frecce diverse, la distanza deve essere calcolata separatamente per ogni conduttore; la distanza da adottare sarà la più grande tra quelle così calcolate.
 - 2.2.4 In presenza di distanziatori di fase tra conduttori, la distanza diretta z non deve scendere al disotto dei seguenti valori:
 
-– all’interno dello stesso circuito elettrico:[Bild]– tra circuiti elettrici diversi:[Bild]
+– all’interno dello stesso circuito elettrico: [Bild] – tra circuiti elettrici diversi: [Bild]
 
 - In ogni caso, la distanza non può essere inferiore a 0,90 m.
 - 2.3 Per le linee con circuiti elettrici di tensione nominale diversa, determinante per le distanze secondo la tabella 4.1 è sempre la tensione nominale più elevata.
@@ -1864,8 +1871,8 @@ Coefficienti dei materiali più usati per i conduttori
 | Lega di<br>alluminio<br>E-AlMgSi 0,5 (Aldrey) | fune |  | 2,75 · 10<sup>–6</sup> | 57 | 23 · 10<sup>–6</sup> |  | 295 | 190 |
 | Acciaio | filo | A ≤ 50 mm<sup>2</sup> | 7,8 · 10<sup>–6</sup> | 200 | 11,5 · 10<sup>–6</sup> | 1150<sup>2)</sup> | 1200 | 800 |
 | Acciaio | fune |  | 8,0 · 10<sup>–6</sup> | 185 | 11,5 · 10<sup>–6</sup> |  | 1180 | 780 |
-| <sup>1)</sup>Sollecitazione ammissibile per l’alluminio ≤ 130 N/mm<sup>2</sup> nelle funi acciaio/alluminio |  |  |  |  |  |  |  |  |
-| <sup>2)</sup>Limite di elasticità 1 per cento |  |  |  |  |  |  |  |  |
+| <sup>1)</sup> Sollecitazione ammissibile per l’alluminio ≤ 130 N/mm<sup>2</sup> nelle funi acciaio/alluminio |  |  |  |  |  |  |  |  |
+| <sup>2)</sup> Limite di elasticità 1 per cento |  |  |  |  |  |  |  |  |
 
 Appendice 12
 
@@ -2052,7 +2059,6 @@ Appendice 14
 - 4.4 *Sostegni di amarraggio*
 - 4.4.1 Sul sostegno agisce l’intero tiro orizzontale unilaterale del conduttore di terra a 0 °C, con sovraccarico, escludendo qualsiasi fattore di riduzione.
 - 4.4.2 Sul sostegno agisce una quota del tiro orizzontale unilaterale dei conduttori a 0 °C, con sovraccarico, conformemente alla seguente tabella, escludendo qualsiasi fattore di riduzione.
-- [tab]
 
 | Numero di conduttori o di conduttori parziali | Quota del tiro orizzontale unilaterale da prendere <br>in considerazione (in %) |
 |---|---|
@@ -2166,7 +2172,7 @@ Appendice 17
 
 | disposizione delle linee | linea No a |  | Linea No b |  | distanza |  |
 |---|---|---|---|---|---|---|
-| [Bild] | nudo | cavo | nudo | cavo |  | y = distanza verticale |
+|  | nudo | cavo | nudo | cavo |  | y = distanza verticale |
 |  |  | N |  | S | y ≥ 0,5 m per linee ordinarie e a grandi campate |  |
 |  |  | N | S |  | y≥ 0,5 m per linee ordinarie |  |
 |  |  | N | S |  | y ≥ 1,0 m per linee a grandi campate |  |
@@ -2187,7 +2193,7 @@ H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corren
 
 | disposizione delle linee | Linea No a |  | Linea No b |  | distanza |  |
 |---|---|---|---|---|---|---|
-| [Bild] | nudo | cavo | nudo | cavo |  | y = distanza verticale |
+|  | nudo | cavo | nudo | cavo |  | y = distanza verticale |
 | 6 |  | N | S | S | y ≥ 0,5 m |  |
 |  | N |  | S | S | y ≥ 1,5 m |  |
 |  | H |  | S | S | z ≥ append. 6 ,≥. 1,5 m, y ≥ 1,5 m, solo S proprie all’azienda |  |
@@ -2203,7 +2209,7 @@ H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corren
 | disposizione delle linee | linea No a |  |  |  | linea No b |  |  |  | distanza | a = campata massima in m |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  | nudo | cavo | campata |  | nudo | cavo | campata |  |  | x = distanza orizzontale |
-| [Bild] |  |  | ≤ 60 m | > 60 m |  |  | ≤ 60 m | >60 m |  | z = distanza diretta |
+|  |  |  | ≤ 60 m | > 60 m |  |  | ≤ 60 m | >60 m |  | z = distanza diretta |
 |  |  | N | [F06C] |  | S | S | [F06C] |  | x ≥ 1,0 m |  |
 |  |  | N | [F06C] |  |  | S |  | [F06C] | x ≥ 2,0 m + 0,02 a |  |
 |  |  | N |  | [F06C] |  | S | [F06C] | [F06C] | x ≥ 2,0 m + 0,02 a |  |
@@ -2233,7 +2239,7 @@ H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corren
 | disposizione delle linee | linea No a |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  | nudo | cavo | campata |  | nudo | cavo | campata |  |  | x = distanza orizzontale |
-| [Bild] |  |  | ≤ 60 m | > 60 m |  |  | ≤ 60 m | >60 m |  | z = distanza diretta |
+|  |  |  | ≤ 60 m | > 60 m |  |  | ≤ 60 m | >60 m |  | z = distanza diretta |
 |  |  | N |  | [F06C] | N |  | [F06C] | [F06C] | x ≥ 2,0 m + 0,02 a; z ≥ append. 6 |  |
 |  | N |  | [F06C] |  |  | N | [F06C] |  | x ≥ 2,0 m |  |
 |  | N |  | [F06C] | [F06C] |  | N |  | [F06C] | x ≥ 2,0 m + 0,02 a; z ≥ append. 6 |  |
@@ -2263,7 +2269,7 @@ H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corren
 | disposizione delle linee | linea No a |  |  |  | linea No b |  |  |  | distanza | y = distanza verticale z = distanza diretta |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  | nudo | cavo | campata |  | nudo | cavo | campata |  |  | b = m/kV della tensione nominale più elevata r = distanza in m dal sostegno più vicino dal punto d’incrocio<br> della linea 1 |
-| [Bild] |  |  | ≤ 60 m | > 60 m |  |  | ≤ 60 m | >60 m |  | s = distanza in m dal sostegno più vicino al punto d’incrocio<br> della linea 2 |
+|  |  |  | ≤ 60 m | > 60 m |  |  | ≤ 60 m | >60 m |  | s = distanza in m dal sostegno più vicino al punto d’incrocio<br> della linea 2 |
 |  |  | N | [F06C] |  |  | S | [F06C] |  | z ≥ 0,5 m |  |
 |  |  | N | [F06C] |  | S |  | [F06C] |  | z ≥1,0 m |  |
 |  |  | N |  | [F06C] | S | S | [F06C] | [F06C] | z ≥1,0 m + 0,02 r |  |
@@ -2285,7 +2291,7 @@ H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corren
 | disposizione delle linee | linea No a |  |  |  | linea No b |  |  |  | distanza | y = distanza verticale z = distanza diretta |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  | nudo | cavo | campata |  | nudo | cavo | campata |  |  | b = m/kV della tensione nominale più elevata r = distanza in m dal sostegno più vicino dal punto d’incrocio<br> della linea 1 |
-| [Bild] |  |  | ≤ 60 m | > 60 m |  |  | ≤ 60 m | >60 m |  | s = distanza in m dal sostegno più vicino al punto d’incrocio<br> della linea 2 |
+|  |  |  | ≤ 60 m | > 60 m |  |  | ≤ 60 m | >60 m |  | s = distanza in m dal sostegno più vicino al punto d’incrocio<br> della linea 2 |
 |  |  | N | [F06C] | [F06C] |  | N | [F06C] | [F06C] | z ≥ 0,5 m |  |
 |  |  | N | [F06C] |  | N |  | [F06C] |  | z ≥ 1,5 m |  |
 |  |  | N |  | [F06C] | N |  | [F06C] |  | z ≥ 1,0 m + 0,02 r, ≥. 1,5 m |  |
@@ -2313,7 +2319,7 @@ H = linea ad alta tensione – N = linea a bassa tensione – S = linea a corren
 | disposizione delle linee | linea No a |  |  |  | linea No b |  |  |  | distanza | x = distanza orizzontale |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  | nudo | cavo | campata |  | nudo | cavo | campata |  |  | z = distanza diretta |
-| [Bild] |  |  | ≤ 60 m | > 60 m |  |  | ≤ 60 m | >60 m |  | b = m/kV della tensione nominale della linea 2 |
+|  |  |  | ≤ 60 m | > 60 m |  |  | ≤ 60 m | >60 m |  | b = m/kV della tensione nominale della linea 2 |
 |  |  |  |  |  | S | S | [F06C] | [F06C] | x ≥ 1,5 m |  |
 |  |  |  |  |  | N | N | [F06C] | [F06C] | x ≥ append. 6 ≥ 1,5 m |  |
 |  |  |  |  |  | H | H | [F06C] | [F06C] | x ≥ append. 6 ≥ 1,5 m + 0,01 b |  |
@@ -2392,50 +2398,54 @@ Appendici:
 
 [^1]: Nuova abbreviazione giusta l’art. 2 lett. h dell’O del 10 gen. 1996 che rettifica alcune abbreviazioni di titoli di atti normativi, in vigore dal 1° feb. 1996 (RU 1996 208).
 [^2]: RS 734.0
-[^3]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1377).
-[^4]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-[^5]: RS 742.141.1
-[^6]: Introdotto dall’annesso 2 n. II 4 dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
-[^7]: RS 734.2
-[^8]: RS 734.1
-[^9]: Abrogato dall’annesso 2 n. II 4 dell’O del 16 nov. 2011, con effetto dal 1° lug. 2012 (RU 2011 6233).
-[^10]: Commissione elettrotecnica internazionale.
-[^11]: Comitato europeo di normalizzazione elettrotecnica.
-[^12]: L’elenco dei titoli delle norme e i relativi testi possono essere richiesti all’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^13]: Nuovo testo giusta l’all. n. 5 dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
-[^14]: Nuovo testo giusta l’all. n. 5 dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
-[^15]: [RU 1997 1008, 2000 I n. 6 3012 I art. 34 cpv. 3. RU 2011 6243 all. 3]. Vedi ora l’O del 25 nov. 2015 (RS 734.5).
-[^16]: Introdotto dall’all. n. 4 dell’O del 9 apr. 1997 sulla compatibilità elettromagnetica, in vigore dal 1° mag. 1997 (RU 1997 1008).
-[^17]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1377).
-[^18]: Introdotto dal n. II 2 dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
-[^19]: RS 814.710
-[^20]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2020 (RU 2019 1377).
-[^21]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 330).
-[^22]: RS 734.71
-[^23]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 330).
-[^24]: Originario Cap.1.
-[^25]: RU 1996 2376
-[^26]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
-[^27]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
-[^28]: RS 734.1
-[^29]: RS 734.2
-[^30]: Nuovo testo giusta l’all. n. 5 dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
-[^31]: Abrogato dall’all. n. 5 dell’O dell’8 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 54).
-[^32]: Abrogato dall’all. n. 5 dell’O dell’8 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 54).
-[^33]: Abrogato dall’all. n. 5 dell’O dell’8 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 54).
-[^34]: RS 742.141.1
-[^35]: Nuovo testo giusta dell’annesso 2 n. II 4 dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
-[^36]: Nuovo testo giusta l’all. dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
-[^37]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
-[^38]: RS 746.1
-[^39]: RS 734.2
-[^40]: RS 746.12
-[^41]: Abrogato dall’all. 2 n. 2 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, con effetto dal 1° lug. 2021 (RU 2021 348).
-[^42]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
-[^43]: Abrogato dall’all. 2 n. 2 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, con effetto dal 1° lug. 2021 (RU 2021 348).
-[^44]: RS 734.2
-[^45]: Abrogato dal n. IV 25 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^46]: [CS 4 861]
-[^47]: La mod. può essere consultata alla RU 1994 1233.
-[^48]: RS 742.141.1
-[^49]: Comité International Spécial des Perturbations Radioélectriques.
+[^3]: RS 451
+[^4]: RS 922.0
+[^5]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 451).
+[^6]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+[^7]: RS 742.141.1
+[^8]: Introdotto dall’annesso 2 cifra II n. 4 dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
+[^9]: RS 734.2
+[^10]: RS 734.1
+[^11]: Abrogato dall’annesso 2 cifra II n. 4 dell’O del 16 nov. 2011, con effetto dal 1° lug. 2012 (RU 2011 6233).
+[^12]: Commissione elettrotecnica internazionale.
+[^13]: Comitato europeo di normalizzazione elettrotecnica.
+[^14]: L’elenco dei titoli delle norme e i relativi testi possono essere richiesti all’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^15]: Nuovo testo giusta l’all. n. 5 dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
+[^16]: Nuovo testo giusta l’all. n. 5 dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
+[^17]: [RU 1997 1008, 2000 I n. 6 3012 I art. 34 cpv. 3. RU 2011 6243 all. 3]. Vedi ora l’O del 25 nov. 2015 (RS 734.5).
+[^18]: Introdotto dall’all. n. 4 dell’O del 9 apr. 1997 sulla compatibilità elettromagnetica, in vigore dal 1° mag. 1997 (RU 1997 1008).
+[^19]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1377).
+[^20]: Introdotto dalla cifra II n. 2 dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
+[^21]: RS 814.710
+[^22]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2020 (RU 2019 1377).
+[^23]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 330).
+[^24]: RS 734.71
+[^25]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 330).
+[^26]: Originario Cap.1.
+[^27]: RU 1996 2376
+[^28]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 451).
+[^29]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
+[^30]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
+[^31]: RS 734.1
+[^32]: RS 734.2
+[^33]: Nuovo testo giusta l’all. n. 5 dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
+[^34]: Abrogato dall’all. n. 5 dell’O dell’8 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 54).
+[^35]: Abrogato dall’all. n. 5 dell’O dell’8 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 54).
+[^36]: Abrogato dall’all. n. 5 dell’O dell’8 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 54).
+[^37]: RS 742.141.1
+[^38]: Nuovo testo giusta dell’annesso 2 cifra II n. 4 dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
+[^39]: Nuovo testo giusta l’all. dell’O del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2263).
+[^40]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
+[^41]: RS 746.1
+[^42]: RS 734.2
+[^43]: RS 746.12
+[^44]: Abrogato dall’all. 2 n. 2 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, con effetto dal 1° lug. 2021 (RU 2021 348).
+[^45]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
+[^46]: Abrogato dall’all. 2 n. 2 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, con effetto dal 1° lug. 2021 (RU 2021 348).
+[^47]: RS 734.2
+[^48]: Abrogato dalla cifra IV n. 25 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^49]: [CS 4 861]
+[^50]: La mod. può essere consultata alla RU 1994 1233.
+[^51]: Introdotto dalla cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 451).
+[^52]: RS 742.141.1
+[^53]: Comité International Spécial des Perturbations Radioélectriques.
