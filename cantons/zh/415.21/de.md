@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.21"
 title: "Personalverordnung der Universität Zürich"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/415.21-119.html"
+version: "2025-08-01"
+source: "https://zh.odat.ch/cc/415.21-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22762"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -263,11 +263,13 @@ Hilfsassistierende werden in Lohnklasse 10 eingereiht. Verfügen sie über einen
 
 <sup>2</sup> Die Einreihung der Rektorin oder des Rektors sowie der Verwaltungsdirektorinnen und -direktoren erfolgt durch den Universitätsrat.[^5]
 
-###### § 32a[^10] Pikettdienst
+###### § 32a[^10] Samstags-, Sonntags-, Nacht- und Pikettdienst
 
-<sup>1</sup> Der Universitätsrat regelt die Entschädigung für die Leistung von Pikettdienst. Die Ansätze können von den Vorgaben nach § 133 Abs. 3 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^11] abweichen.
+<sup>1</sup> Der Universitätsrat regelt die Vergütungen und den Ausgleich für die Arbeitsleistungen an Samstagen, Sonntagen, Feiertagen und in der Nacht sowie den Pikettdienst.
 
-<sup>2</sup> Die Universitätsleitung legt fest, wer innerhalb der Universität befugt ist, Pikettdienst im Sinne von § 133 Abs. 2 VVO anzuordnen.
+<sup>2</sup> Er kann von den geltenden Bestimmungen der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^11] abweichen. Die Vergütungen für die Leistungen gemäss Abs. 1 entsprechen mindestens den kantonalen Ansätzen.
+
+<sup>3</sup> Die Universitätsleitung legt fest, in welchen Einheiten Pikettdienst zu leisten ist.
 
 ## B. Übrige Rechte und Pflichten des Universitätspersonals
 
@@ -694,11 +696,12 @@ Hilfsassistierende, die im Zeitpunkt des Inkrafttretens dieser Verordnung in die
 [^7]: LS 177.10.
 [^8]: Eingefügt durch URB vom 9. Juni 2022 (OS 77, 523; ABl 2022-06-17). In Kraft seit 1. Januar 2023.
 [^9]: LS 415.16.
-[^10]: Eingefügt durch URB vom 29. August 2016 (OS 72, 2; ABl 2016-09-16). In Kraft seit 1. August 2017.
+[^10]: Fassung gemäss URB vom 27. Januar 2025 (OS 80, 147; ABl 2025-03-21). In Kraft seit 1. August 2025.
 [^11]: LS 177.111.
 [^12]: Eingefügt durch URB vom 24. August 2020 (OS 75, 581; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
 [^13]: Aufgehoben durch URB vom 24. August 2020 (OS 75, 581; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
 [^14]: LS 415.437.
 [^15]: LS 415.111.2.
 [^16]: LS 415.211.
-[^17]: Fassung gemäss URB vom 9. Juni 2022 (OS 77, 523; ABl 2022-06-17). In Kraft seit 1. Januar 2023.
+[^17]: Eingefügt durch URB vom 29. August 2016 (OS 72, 2; ABl 2016-09-16). In Kraft seit 1. August 2017.
+[^18]: Fassung gemäss URB vom 9. Juni 2022 (OS 77, 523; ABl 2022-06-17). In Kraft seit 1. Januar 2023.
