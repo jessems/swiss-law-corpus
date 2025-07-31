@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/253715/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le statut du corps enseignant (OSE)
-du 28.03.2007 (état au 01.08.2024)
+du 28.03.2007 (état au 01.08.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant
@@ -117,7 +117,7 @@ membres de la direction d’école qui assument la responsabilité générale de
 5
 
 Les membres des directions d’école qui assument la responsabilité générale
-des écoles cantonales du degré secondaire II et des écoles supérieures engagent les autres membres des directions d’école et le corps enseignant. *
+des écoles cantonales du degré secondaire II et des écoles supérieures engagent les autres membres des directions d’école et le corps enseignant. L’Office des écoles moyennes et de la formation professionnelle définit la procédure d’engagement. *
 6
 
 Dans les écoles subventionnées par le canton gérées en vertu de la loi du 14
@@ -1546,19 +1546,22 @@ d’école. *
 
 Les membres du corps enseignant qui sont rétribués pour l’accomplissement
 de tâches spéciales se voient appliquer la classe de traitement ainsi que les
-échelons préliminaires et les échelons dont ils bénéficient en tant qu’enseignant ou enseignante. Lorsque des classes de traitement différentes sont attribuées pour leur activité d’enseignement, c’est la classe de traitement la plus
-élevée qui est applicable. *
+échelons préliminaires et les échelons dont ils bénéficient en tant qu’enseignante ou enseignant. Lorsque des classes de traitement différentes sont attribuées pour leur activité d’enseignement, est applicable, *
+a * pour l'accomplissement de l'activité de maîtresse ou maître de classe, la
+classe de traitement du degré scolaire auquel est exercée l'activité de
+maîtresse ou maître de classe,
+b * pour l'accomplissement des autres tâches spéciales, la classe de traitement la plus élevée.
+
+430.251.0
+
+34
+
 4
 
 L’alinéa 3 de la présente ordonnance s’applique par analogie aux enseignants et enseignantes des établissements du degré secondaire II ou des
 écoles supérieures qui ne disposent pas d’un diplôme d’enseignement pour le
 degré d’enseignement concerné et exercent une fonction au sein de la direction ou accomplissent des tâches spéciales. La Section du personnel de l’Office des services centralisés de la Direction de l’instruction publique et de la
 culture statue sur leur classement. *
-
-430.251.0
-
-34
-
 5
 
 Si des pourcentages de degré d’occupation provenant du pool de direction
@@ -1583,6 +1586,15 @@ de commerce rattachées aux écoles de maturité
 1
 Les dispositions actuelles relatives aux compétences en matière d’engagement dans les écoles supérieures de commerce rattachées à une école de maturité restent applicables jusqu’à l’entrée en vigueur de la loi du 27 mars 2007
 sur les écoles moyennes9).
+
+9)
+
+RSB 433.12
+
+35
+
+430.251.0
+
 Art. 99 Autorisations accordées en vertu de l’ancienne législation
 1
 Les autorisations accordées en vertu de l’ancienne législation restent en vigueur. Si elles ont été délivrées pour une durée déterminée, elles seront reconsidérées selon la nouvelle législation à l’expiration du délai pour lequel elles ont
@@ -1593,14 +1605,7 @@ Les membres du corps enseignant qui ont atteint l’âge de cinquante ans au
 moment de l’entrée en vigueur du décret du 8 septembre 1994 sur le statut du
 corps enseignant (DSE)10) bénéficient jusqu’à la retraite d’une décharge horaire
 selon l’ancienne réglementation.
-9)
-
-RSB 433.12
-
-35
 2
-
-430.251.0
 
 Au surplus, l’article 48, alinéas 2, 3, 4 et 5, est applicable.
 
@@ -1627,9 +1632,18 @@ pour le mois suivant si:
 a
 b
 
+10)
+
 l’expérience professionnelle en tant qu’assistant ou assistante auxiliaire
 peut leur être imputée selon l’article 30 par l’entrée en vigueur de la présente ordonnance,
 la déduction du traitement de base selon l’annexe 1 est modifiée par l’entrée en vigueur de la présente ordonnance.
+
+Abrogé par la modification du 25. 9. 2005 de la L sur le statut du corps enseignant (LSE); RSB
+430.250; ROB 07–53
+
+430.251.0
+
+36
 
 Art. 102 Déduction d’échelons préliminaires pour les fonctions de direction
 d’école
@@ -1641,16 +1655,6 @@ Art. 103 Actes législatifs communaux
 Les communes adaptent leurs actes législatifs à la nouvelle législation sur le
 statut du corps enseignant au plus tard avant le début de l'année scolaire
 2009/2010.
-
-10)
-
-Abrogé par la modification du 25. 9. 2005 de la L sur le statut du corps enseignant (LSE); RSB
-430.250; ROB 07–53
-
-430.251.0
-
-36
-
 Art. 104 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
@@ -1677,24 +1681,7 @@ Art. 106 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er août 2007.
 
-T1 Dispositions transitoires de la modification du 03.03.2010 *
-Art. T1-1 *
-1
-Les membres du corps enseignant qui, à l'entrée en vigueur de la présente
-ordonnance, doivent être affectés à une classe de traitement inférieure conformément aux annexes 1 et 2 restent affectés à l'ancienne classe de traitement.
-2
-
-Le classement des membres du corps enseignant n'est pas corrigé si la réduction de leur traitement de base au sens de l'annexe 1 est augmentée à l'entrée en vigueur de la présente ordonnance.
-3
-
-Le classement des membres du corps enseignant est adapté sur demande à
-partir du mois suivant si
-a
-
 11)
-
-leur traitement de base subit une réduction plus faible conformément à
-l'annexe 1 après l'entrée en vigueur de la présente ordonnance,
 
 RSB 152.221.181
 Abrogée par O du 10.1.2013 sur l'école obligatoire (OEO); RSB 432.211.1
@@ -1712,8 +1699,23 @@ Abrogée par O du 7.11.2007 sur les écoles moyennes (OEM); RSB 433.121
 
 430.251.0
 
+T1 Dispositions transitoires de la modification du 03.03.2010 *
+Art. T1-1 *
+1
+Les membres du corps enseignant qui, à l'entrée en vigueur de la présente
+ordonnance, doivent être affectés à une classe de traitement inférieure conformément aux annexes 1 et 2 restent affectés à l'ancienne classe de traitement.
+2
+
+Le classement des membres du corps enseignant n'est pas corrigé si la réduction de leur traitement de base au sens de l'annexe 1 est augmentée à l'entrée en vigueur de la présente ordonnance.
+3
+
+Le classement des membres du corps enseignant est adapté sur demande à
+partir du mois suivant si
+a
 b
 
+leur traitement de base subit une réduction plus faible conformément à
+l'annexe 1 après l'entrée en vigueur de la présente ordonnance,
 l'entrée en vigueur de la présente ordonnance permet de leur imputer l'expérience professionnelle acquise dans les institutions de prise en charge,
 d'éducation ou de formation au sens de l'article 30.
 
@@ -1733,6 +1735,11 @@ réduction sera d'office revue à la baisse en une ou deux fois et au plus tard 
 Les enseignants et enseignantes dont le traitement de base n'est pas suffisamment réduit à l'entrée en vigueur de la modification de l'article 29 bénéficient d'une garantie nominale des droits acquis pendant une durée maximale
 de huit années après l'entrée en vigueur de cette modification. Ils ne bénéficieront de la progression individuelle et de la progression générale de leur traitement que lorsque leur classement sera de nouveau conforme aux dispositions
 de l'article 29. *
+
+430.251.0
+
+38
+
 4
 
 La classe de traitement et les échelons préliminaires attribués sont modifiés
@@ -1749,11 +1756,6 @@ d'enseignement, ne peuvent voir leur engagement assorti de conditions en rapport
 Les rapports de travail des enseignants et enseignantes qui ne sont pas titulaires d'un diplôme d'enseignement spécialisé mais qui ont été engagés pour
 une durée indéterminée dans le cadre de la mise en oeuvre de l'article 17 de la
 loi du 19 mars 1992 sur l'école obligatoire sont maintenus sans changement. *
-
-430.251.0
-
-38
-
 7
 
 Les enseignants et les enseignantes dont les rapports de travail sont résiliés
@@ -1773,19 +1775,21 @@ Les membres du corps enseignant des établissements particuliers de la scolarit�
 le personnel sont engagés à partir du 1er août 2024 selon la législation sur le
 statut du corps enseignant.
 
-Berne, le 28 mars 2007
-
 17)
 
 RSB 862.61
 
+39
+Berne, le 28 mars 2007
+
+430.251.0
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 
-39
-
 430.251.0
+
+40
 
 Tableau des modifications par date de décision
 Décision
@@ -2006,7 +2010,7 @@ modifié
 10-27
 10-27
 
-430.251.0
+41
 Décision
 03.03.2010
 03.03.2010
@@ -2053,7 +2057,7 @@ Décision
 10.01.2013
 10.01.2013
 
-40
+430.251.0
 Entrée en vigueur
 01.08.2010
 01.08.2010
@@ -2241,7 +2245,7 @@ modifié
 13-9
 13-9
 
-41
+430.251.0
 Décision
 10.01.2013
 10.01.2013
@@ -2288,7 +2292,7 @@ Décision
 26.02.2014
 26.02.2014
 
-430.251.0
+42
 Entrée en vigueur
 01.08.2013
 01.08.2013
@@ -2453,241 +2457,6 @@ introduit
 13-9
 13-9
 13-9
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-
-430.251.0
-Décision
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-
-42
-Entrée en vigueur
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2015
-01.08.2015
-01.08.2015
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 18 al. 1
-Art. 18 al. 2
-Art. 19
-Art. 20
-Art. 21 al. 1
-Art. 22 al. 1
-Titre 2.2.3
-Art. 23 al. 1
-Art. 23 al. 3
-Titre 2.2.4
-Art. 24
-Art. 28 al. 1
-Art. 28 al. 2
-Art. 28 al. 3
-Art. 29 al. 1
-Art. 29 al. 2
-Art. 29 al. 3
-Art. 30 al. 2, b
-Art. 30 al. 2, c
-Art. 30 al. 3
-Titre 3.2a
-Art. 31
-Art. 32 al. 1
-Art. 33 al. 6
-Art. 35
-Art. 35 al. 2
-Art. 35 al. 3
-Art. 35 al. 4
-Art. 35 al. 5
-Art. 35a
-Art. 36 al. 1
-Art. 36a
-Art. 37 al. 2
-Art. 37 al. 3
-Art. 43 al. 5
-Art. 49 al. 1, a
-Art. 49 al. 5
-Art. 61 al. 1
-Art. 72 al. 5
-Titre 7.2.2a
-Art. 72a
-Titre 9
-Titre 9.2
-Art. 90
-
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-abrogé
-titre modifié
-
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
-14-31
 14-31
 14-31
 14-31
@@ -2748,6 +2517,241 @@ Décision
 26.02.2014
 26.02.2014
 26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+
+430.251.0
+Entrée en vigueur
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 19
+Art. 20
+Art. 21 al. 1
+Art. 22 al. 1
+Titre 2.2.3
+Art. 23 al. 1
+Art. 23 al. 3
+Titre 2.2.4
+Art. 24
+Art. 28 al. 1
+Art. 28 al. 2
+Art. 28 al. 3
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 30 al. 2, b
+Art. 30 al. 2, c
+Art. 30 al. 3
+Titre 3.2a
+Art. 31
+Art. 32 al. 1
+Art. 33 al. 6
+Art. 35
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 35 al. 4
+Art. 35 al. 5
+Art. 35a
+Art. 36 al. 1
+Art. 36a
+Art. 37 al. 2
+Art. 37 al. 3
+Art. 43 al. 5
+Art. 49 al. 1, a
+Art. 49 al. 5
+Art. 61 al. 1
+Art. 72 al. 5
+Titre 7.2.2a
+Art. 72a
+Titre 9
+Titre 9.2
+Art. 90
+
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+titre modifié
+
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+14-31
+
+430.251.0
+Décision
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
 22.10.2014
 22.10.2014
 29.10.2014
@@ -2758,7 +2762,7 @@ Décision
 26.10.2016
 26.10.2016
 
-430.251.0
+44
 Entrée en vigueur
 01.08.2015
 01.08.2015
@@ -2946,7 +2950,7 @@ modifié
 16-071
 16-071
 
-430.251.0
+45
 Décision
 26.10.2016
 26.10.2016
@@ -2993,7 +2997,7 @@ Décision
 01.09.2021
 01.09.2021
 
-44
+430.251.0
 Entrée en vigueur
 01.08.2017
 01.08.2017
@@ -3181,7 +3185,7 @@ modifié
 21-067
 21-067
 
-45
+430.251.0
 Décision
 01.09.2021
 01.09.2021
@@ -3228,7 +3232,7 @@ Décision
 01.09.2021
 01.09.2021
 
-430.251.0
+46
 Entrée en vigueur
 01.11.2021
 01.11.2021
@@ -3416,7 +3420,7 @@ modifié
 21-067
 21-067
 
-430.251.0
+47
 Décision
 01.09.2021
 01.09.2021
@@ -3463,7 +3467,7 @@ Décision
 22.11.2023
 29.11.2023
 
-46
+430.251.0
 Entrée en vigueur
 01.11.2021
 01.11.2021
@@ -3651,7 +3655,47 @@ introduit
 23-088
 23-089
 
-47
+430.251.0
+Décision
+11.12.2024
+11.12.2024
+11.12.2024
+11.12.2024
+11.12.2024
+
+48
+Entrée en vigueur
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 5 al. 5
+Art. 95 al. 3
+Art. 95 al. 3, a
+Art. 95 al. 3, b
+Annexe 4
+
+modifié
+modifié
+introduit
+introduit
+Contenu modifié
+
+24-072
+24-072
+24-072
+24-072
+24-072
+
+49
 
 430.251.0
 
@@ -3690,6 +3734,7 @@ Art. 5 al. 4
 Art. 5 al. 4
 Art. 5 al. 5
 Art. 5 al. 5
+Art. 5 al. 5
 Art. 5 al. 6
 Art. 5 al. 7
 Art. 8 al. 2
@@ -3699,7 +3744,6 @@ Art. 9 al. 1
 Art. 9 al. 2
 Art. 9 al. 2, a
 Art. 9 al. 2, a
-Art. 9 al. 2, b
 Art. 9 al. 2, b
 
 28.03.2007
@@ -3732,6 +3776,7 @@ Art. 9 al. 2, b
 01.09.2021
 10.01.2013
 26.02.2014
+11.12.2024
 01.09.2021
 01.09.2021
 10.01.2013
@@ -3742,7 +3787,6 @@ Art. 9 al. 2, b
 10.01.2013
 26.02.2014
 26.02.2014
-01.09.2021
 
 Entrée en vigueur
 01.08.2007
@@ -3775,6 +3819,7 @@ Entrée en vigueur
 01.11.2021
 01.08.2013
 01.08.2014
+01.08.2025
 01.11.2021
 01.11.2021
 01.08.2013
@@ -3785,7 +3830,6 @@ Entrée en vigueur
 01.08.2013
 01.08.2014
 01.08.2014
-01.11.2021
 
 Modification
 
@@ -3825,8 +3869,8 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -3863,6 +3907,7 @@ modifié
 21-067
 13-9
 14-31
+24-072
 21-067
 21-067
 13-9
@@ -3873,16 +3918,16 @@ modifié
 13-9
 14-31
 14-31
-21-067
 
 430.251.0
 
-48
+50
 
 Elément
 
 Décision
 
+Art. 9 al. 2, b
 Art. 9 al. 3
 Art. 9 al. 4
 Art. 9 al. 5
@@ -3926,8 +3971,8 @@ Art. 24
 Titre 2.2.5
 Art. 25 al. 1
 Art. 27
-Art. 28 al. 1
 
+01.09.2021
 26.02.2014
 26.02.2014
 10.01.2013
@@ -3971,9 +4016,9 @@ Art. 28 al. 1
 16.09.2020
 16.09.2020
 03.03.2010
-10.01.2013
 
 Entrée en vigueur
+01.11.2021
 01.08.2014
 01.08.2014
 01.08.2013
@@ -4017,12 +4062,12 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.08.2010
-01.08.2013
 
 Modification
 
 Référence ROB
 
+modifié
 abrogé
 abrogé
 modifié
@@ -4066,8 +4111,8 @@ abrogé
 abrogé
 abrogé
 modifié
-modifié
 
+21-067
 14-31
 14-31
 13-9
@@ -4111,9 +4156,8 @@ modifié
 20-099
 20-099
 10-27
-13-9
 
-49
+51
 
 430.251.0
 
@@ -4121,6 +4165,7 @@ Elément
 
 Décision
 
+Art. 28 al. 1
 Art. 28 al. 1
 Art. 28 al. 1
 Art. 28 al. 2
@@ -4164,8 +4209,8 @@ Art. 35 al. 2
 Art. 35 al. 3
 Art. 35 al. 3
 Art. 35 al. 3
-Art. 35 al. 4
 
+10.01.2013
 26.02.2014
 01.09.2021
 10.01.2013
@@ -4209,9 +4254,9 @@ Art. 35 al. 4
 26.02.2014
 06.11.2019
 01.09.2021
-26.02.2014
 
 Entrée en vigueur
+01.08.2013
 01.08.2014
 01.11.2021
 01.08.2013
@@ -4255,7 +4300,6 @@ Entrée en vigueur
 01.08.2014
 01.01.2020
 01.11.2021
-01.08.2014
 
 Modification
 
@@ -4273,6 +4317,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -4299,13 +4344,13 @@ modifié
 titre modifié
 modifié
 titre modifié
-modifié
 modifié
 modifié
 modifié
 modifié
 modifié
 
+13-9
 14-31
 21-067
 13-9
@@ -4349,16 +4394,16 @@ modifié
 14-31
 19-066
 21-067
-14-31
 
 430.251.0
 
-50
+52
 
 Elément
 
 Décision
 
+Art. 35 al. 4
 Art. 35 al. 4
 Art. 35 al. 5
 Art. 35 al. 6
@@ -4402,8 +4447,8 @@ Art. 48 al. 3
 Art. 48 al. 4
 Art. 48 al. 5
 Art. 49 al. 1
-Art. 49 al. 1, a
 
+26.02.2014
 01.09.2021
 26.02.2014
 29.11.2023
@@ -4447,9 +4492,9 @@ Art. 49 al. 1, a
 03.03.2010
 01.09.2021
 17.10.2012
-17.10.2012
 
 Entrée en vigueur
+01.08.2014
 01.11.2021
 01.08.2014
 01.01.2024
@@ -4493,41 +4538,23 @@ Entrée en vigueur
 01.08.2010
 01.11.2021
 01.01.2013
-01.01.2013
 
 Modification
 
 Référence ROB
 
 modifié
-abrogé
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 abrogé
+introduit
+introduit
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+introduit
 modifié
 introduit
 modifié
@@ -4536,14 +4563,32 @@ modifié
 modifié
 modifié
 modifié
-introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
 modifié
 modifié
 
+14-31
 21-067
 14-31
 23-089
@@ -4587,9 +4632,8 @@ modifié
 10-27
 21-067
 12-93
-12-93
 
-51
+53
 
 430.251.0
 
@@ -4597,6 +4641,7 @@ Elément
 
 Décision
 
+Art. 49 al. 1, a
 Art. 49 al. 1, a
 Art. 49 al. 1, a
 Art. 49 al. 1, a1
@@ -4640,8 +4685,8 @@ Art. 70 al. 2
 Art. 70 al. 2
 Art. 70 al. 3
 Art. 71 al. 1
-Art. 72 al. 2
 
+17.10.2012
 26.02.2014
 23.11.2022
 23.11.2022
@@ -4685,9 +4730,9 @@ Art. 72 al. 2
 10.01.2013
 01.09.2021
 01.09.2021
-03.03.2010
 
 Entrée en vigueur
+01.01.2013
 01.08.2014
 01.01.2023
 01.01.2023
@@ -4731,12 +4776,12 @@ Entrée en vigueur
 01.08.2013
 01.11.2021
 01.11.2021
-01.08.2010
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 modifié
 introduit
@@ -4780,8 +4825,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 
+12-93
 14-31
 22-110
 22-110
@@ -4825,16 +4870,16 @@ modifié
 13-9
 21-067
 21-067
-10-27
 
 430.251.0
 
-52
+54
 
 Elément
 
 Décision
 
+Art. 72 al. 2
 Art. 72 al. 2
 Art. 72 al. 3
 Art. 72 al. 3
@@ -4878,8 +4923,8 @@ Art. 89 al. 1
 Titre 9.2
 Art. 90
 Art. 90 al. 1
-Art. 90 al. 2
 
+03.03.2010
 01.09.2021
 03.03.2010
 01.09.2021
@@ -4923,9 +4968,9 @@ Art. 90 al. 2
 26.02.2014
 26.02.2014
 26.02.2014
-26.02.2014
 
 Entrée en vigueur
+01.08.2010
 01.11.2021
 01.08.2010
 01.11.2021
@@ -4969,12 +5014,12 @@ Entrée en vigueur
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2015
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 modifié
 modifié
@@ -5018,8 +5063,8 @@ modifié
 abrogé
 titre modifié
 modifié
-modifié
 
+10-27
 21-067
 10-27
 21-067
@@ -5063,9 +5108,8 @@ modifié
 14-31
 14-31
 14-31
-14-31
 
-53
+55
 
 430.251.0
 
@@ -5073,6 +5117,7 @@ Elément
 
 Décision
 
+Art. 90 al. 2
 Titre 9.2a
 Art. 91
 Art. 91 al. 1
@@ -5113,11 +5158,11 @@ Art. 95 al. 1
 Art. 95 al. 2
 Art. 95 al. 2
 Art. 95 al. 3
-Art. 95 al. 4
-Art. 95 al. 4
-Art. 95 al. 4
-Art. 95 al. 5
+Art. 95 al. 3
+Art. 95 al. 3, a
+Art. 95 al. 3, b
 
+26.02.2014
 26.02.2014
 26.02.2014
 03.03.2010
@@ -5158,12 +5203,12 @@ Art. 95 al. 5
 10.01.2013
 01.09.2021
 26.02.2014
-10.01.2013
-26.02.2014
-01.09.2021
-26.02.2014
+11.12.2024
+11.12.2024
+11.12.2024
 
 Entrée en vigueur
+01.08.2015
 01.08.2015
 01.08.2015
 01.08.2010
@@ -5204,15 +5249,15 @@ Entrée en vigueur
 01.08.2013
 01.11.2021
 01.08.2015
-01.08.2013
-01.08.2015
-01.11.2021
-01.08.2015
+01.08.2025
+01.08.2025
+01.08.2025
 
 Modification
 
 Référence ROB
 
+modifié
 introduit
 titre modifié
 modifié
@@ -5254,10 +5299,10 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
+introduit
+introduit
 
+14-31
 14-31
 14-31
 10-27
@@ -5298,19 +5343,22 @@ modifié
 13-9
 21-067
 14-31
-13-9
-14-31
-21-067
-14-31
+24-072
+24-072
+24-072
 
 430.251.0
 
-54
+56
 
 Elément
 
 Décision
 
+Art. 95 al. 4
+Art. 95 al. 4
+Art. 95 al. 4
+Art. 95 al. 5
 Art. 96 al. 1
 Art. 97 al. 1
 Titre T1
@@ -5351,11 +5399,11 @@ Annexe 3B
 Annexe 4
 Annexe 4
 Annexe 4
-Annexe 4
-Annexe 4
-Annexe 4
-Annexe 4
 
+10.01.2013
+26.02.2014
+01.09.2021
+26.02.2014
 01.09.2021
 01.09.2021
 03.03.2010
@@ -5396,12 +5444,12 @@ Annexe 4
 18.09.2007
 28.05.2008
 03.03.2010
-26.02.2014
-26.10.2016
-19.09.2018
-22.11.2023
 
 Entrée en vigueur
+01.08.2013
+01.08.2015
+01.11.2021
+01.08.2015
 01.11.2021
 01.11.2021
 01.08.2010
@@ -5442,10 +5490,6 @@ Entrée en vigueur
 01.01.2008
 01.08.2008
 01.08.2010
-01.08.2015
-01.08.2017
-01.08.2019
-01.08.2024
 
 Modification
 
@@ -5453,6 +5497,10 @@ Référence ROB
 
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -5474,10 +5522,6 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -5496,6 +5540,10 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+13-9
+14-31
+21-067
+14-31
 21-067
 21-067
 10-27
@@ -5536,14 +5584,49 @@ Contenu modifié
 07-99
 08-63
 10-27
+
+57
+
+430.251.0
+
+Elément
+
+Décision
+
+Annexe 4
+Annexe 4
+Annexe 4
+Annexe 4
+Annexe 4
+
+26.02.2014
+26.10.2016
+19.09.2018
+22.11.2023
+11.12.2024
+
+Entrée en vigueur
+01.08.2015
+01.08.2017
+01.08.2019
+01.08.2024
+01.08.2025
+
+Modification
+
+Référence ROB
+
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+
 14-31
 16-071
 18-067
 23-088
-
-55
-
-430.251.0
+24-072
 
 1
 
@@ -6475,28 +6558,35 @@ est augmenté conformément à l’ordonnance de Direction.
 430.251.0-A4
 
 Annexe 4 aux articles 91 et 92
-(état au 01.08.2024)
+(état au 01.08.2025)
 
 Pools de l’école obligatoire: calcul et principe
 1. Pool de direction
 1.1 La commune définit quelles sont les classes et unités d’enseignement qui
 doivent être dirigées à l’aide d’un pool de direction.
-1.2 La direction de l’école est tenue d’accomplir, à l’aide des ressources du
-pool de direction, ses tâches individuelles dans les domaines relevant de
-ses responsabilités ; ces tâches sont définies en détail par la commission
-scolaire dans un descriptif de poste.
-1.3 Le pool de direction est exprimé en pourcentage de degré d’occupation.
-Son volume est calculé à l’aide de la formule suivante: a × 0,062 + b ×
-0,106 + c × 0,194 = pool de direction en pourcentage de degré
-d’occupation
+1.2 La direction de l’école est tenue d’accomplir, à l’aide des ressources du pool
+de direction, ses tâches individuelles dans les domaines relevant de ses
+responsabilités; ces tâches sont définies en détail par la commission scolaire dans un descriptif de poste.
+1.3 Le pool de direction est exprimé en pourcentage de degré d’occupation. Son
+volume
+est
+calculé
+à
+l’aide
+de
+la
+formule
+suivante:
+a × 0,104 + b × 0,106 + c × 0,194 + 5 = pool de direction en pourcentage de
+degré d’occupation
 a = nombre d’élèves par école
 b = nombre de leçons selon la communication des programmes par
-école (à l’excl. des leçons d’enseignement spécialisé et de la leçon
-du maître ou de la maîtresse de classe)
+école (à l’excl. des leçons d’enseignement spécialisé)
 c = nombre d’enseignants et d’enseignantes selon la communication
 des programmes par école (à l’excl. des enseignants et enseignantes spécialisés et d’une personne dotée de fonctions de direction d’école).
-Les chiffres rapportés au 1 er juin pour le 1er août suivant sont déterminants
-pour le calcul du volume du pool de direction.
+Les chiffres rapportés au 1er juin pour le 1er août suivant sont déterminants
+pour le calcul du volume du pool de direction. L’Office de l’école obligatoire
+et du conseil édicte des directives concernant la communication des programmes.
 Le pourcentage de degré d’occupation du pool de direction obtenu au
 moyen de cette formule est arrondi aux cinq pour cent inférieurs ou supérieurs, sauf s’il est inférieur à 2,5 pour cent.
 Le pourcentage de degré d’occupation du pool de direction est calculé et
@@ -6517,16 +6607,18 @@ pool de direction si le nombre de semaines d’école par an est différent.
 1.4 L’Office de l’école obligatoire et du conseil peut augmenter le pool de direction des écoles bilingues en relevant le facteur a de 0,03.
 1.5 Sur proposition de la direction de l’école, la commission scolaire décide de
 la répartition des ressources disponibles entre les différents membres de la
-direction d’école. Toujours sur proposition de la direction de l’école, elle
-peut transférer au pool destiné aux tâches spéciales les pourcentages de
-degré d’occupation attribués au pool de direction. Les pourcentages transférés sont multipliés par le facteur 1,3. Un tel transfert peut être autorisé ou
-annulé pour le début d’un semestre.
+direction d’école. Toujours sur proposition de la direction de l’école, elle peut
+transférer au pool destiné aux tâches spéciales les pourcentages de degré
+d’occupation attribués au pool de direction. Les pourcentages transférés
+sont multipliés par le facteur 1,3. Un tel transfert peut être autorisé ou annulé
+pour le début d’un semestre.
 1.6 Le pool de direction est calculé indépendamment de la décharge horaire
 pour raison d’âge.
 
 2. Pool de direction de l’enseignement spécialisé
-2.1 Les ressources attribuées au pool de direction de l’enseignement spécialisé doivent permettre aux directions d’école d’accomplir les tâches relevant
-de cet enseignement dans les domaines dont ils ont la responsabilité.
+2.1 Les ressources attribuées au pool de direction de l’enseignement spécialisé
+doivent permettre aux directions d’école d’accomplir les tâches relevant de
+cet enseignement dans les domaines dont ils ont la responsabilité.
 2.2 Ces tâches sont définies par la commission scolaire compétente dans un
 descriptif de poste ou dans un cahier des charges.
 
@@ -6539,26 +6631,23 @@ suivante: = d × 0,106 + e × 0,194 = pool de direction de l’enseignement
 spécialisé en pourcentage de degré d’occupation
 d = nombre de leçons attribuées à l’enseignement spécialisé selon la
 communication des programmes
-e = nombre de membres du corps enseignant chargés de
-l’enseignement spécialisé selon la communication des programmes
+e = nombre de membres du corps enseignant chargés de l’enseignement
+spécialisé
+selon
+la
+communication
+des
+programmes
 (à l’excl. d’une personne dotée de fonctions de direction d’école)
-Les chiffres rapportés au 1 er juin pour le 1er août suivant sont déterminants
+Les chiffres rapportés au 1er juin pour le 1er août suivant sont déterminants
 pour le calcul du volume du pool de direction de l’enseignement spécialisé.
 Le pourcentage de degré d’occupation du pool de direction obtenu au
 moyen de cette formule est arrondi aux cinq pour cent inférieurs ou supérieurs, sauf s’il est inférieur à 2,5 pour cent.
 Le pourcentage du degré d’occupation du pool de direction est calculé et
 établi pour quatre ans.
-Durant cette période, le pourcentage de degré d’occupation du pool de direction de l’enseignement spécialisé est ajusté pour le début de l’année
-scolaire suivante si l’écart entre le pourcentage de degré d’occupation non
-arrondi établi pour l’année scolaire suivante et le pourcentage de degré
-d’occupation arrondi établi pour l’année scolaire en cours est supérieur aux
-valeurs ci-après:
-3 pour cent de degré d’occupation pour les pools de direction de
-l’enseignement spécialisé égaux ou inférieurs à 60 pour cent de degré
-d’occupation.
-6 pour cent de degré d’occupation pour les pools de direction de
-l’enseignement spécialisé supérieurs à 60 pour cent de degré
-d’occupation.
+Durant cette période, le pourcentage de degré d’occupation du pool de direction de l’enseignement spécialisé est ajusté pour le début de l’année scolaire suivante si l’écart entre le pourcentage de degré d’occupation non arrondi établi pour l’année scolaire suivante et le pourcentage de degré d’occupation arrondi établi pour l’année scolaire en cours est supérieur aux valeurs ci-après:
+3 pour cent de degré d’occupation pour les pools de direction de l’enseignement spécialisé égaux ou inférieurs à 60 pour cent de degré d’occupation.
+6 pour cent de degré d’occupation pour les pools de direction de l’enseignement spécialisé supérieurs à 60 pour cent de degré d’occupation.
 La formule porte sur 39 semaines d’école par an. L’Office de l’école obligatoire et du conseil fixe le facteur de conversion à appliquer pour calculer le
 pool de direction de l’enseignement spécialisé si le nombre de semaines
 d’école par an est différent.
@@ -6567,54 +6656,49 @@ d’école par an est différent.
 
 430.251.0-A4
 
-2.4 L’Office de l’école obligatoire et du conseil fixe les détails concernant
-l’attribution et la demande de pourcentages de degré d’occupation pour le
-pool de direction de l’enseignement spécialisé.
+2.4 L’Office de l’école obligatoire et du conseil fixe les détails concernant l’attribution et la demande de pourcentages de degré d’occupation pour le pool
+de direction de l’enseignement spécialisé.
 
 3. Pool destiné aux tâches spéciales
 3.1 Le pool destiné aux tâches spéciales représente 60 pour cent du pool de
 direction défini au point 1.3.
 3.1a L’Office de l’école obligatoire et du conseil augmente le pool destiné aux
-tâches spéciales sur demande de la direction d’école pour rétribuer
-l’activité de maîtrise de classe de cinq pour cent de degré d’occupation par
-classe.
+tâches spéciales sur demande de la direction d’école pour rétribuer l’activité
+de maîtrise de classe de cinq pour cent de degré d’occupation par classe.
 3.1b Sur la base d’une demande de la direction d’école qui a été approuvée par
 une inspectrice ou une inspecteur scolaire, l’Office de l’école obligatoire et
 du conseil augmente le pool destiné aux tâches spéciales pour rétribuer le
 soutien apporté aux membres du corps enseignant en début de carrière ou
 reprenant l’activité d’enseignement:
- de 3 pour cent de degré d’occupation pour les personnes bénéficiant
-du soutien,
- de 3 pour cent de degré d’occupation par personne soutenue pour les
+− de 3 pour cent de degré d’occupation pour les personnes bénéficiant du
+soutien,
+− de 3 pour cent de degré d’occupation par personne soutenue pour les
 personnes apportant leur soutien.
-Les membres du corps enseignant en début de carrière sont des personnes qui enseignent pour la première fois de manière autonome et qui
-sont engagées pour un semestre au minimum.
+Les membres du corps enseignant en début de carrière sont des personnes
+qui enseignent pour la première fois de manière autonome et qui sont engagées pour un semestre au minimum.
 Les membres du corps enseignant reprenant l’activité d’enseignement sont
 des personnes qui reprennent l’activité d’enseignement après une pause
 d’au moins deux ans et qui sont engagées pour un semestre au minimum.
+Le soutien apporté aux membres du corps enseignant en début de carrière
+ou reprenant l’activité d’enseignement peut être rétribué pendant la première année d’enseignement autonome. Il est apporté par des membres du
+corps enseignant qui enseignent dans la même école. Pour de justes motifs,
+il peut être apporté par des membres du corps enseignant qui enseignent
+dans une autre école. En règle générale, il est rétribué pendant un semestre.
+Dans des cas motivés, la rétribution peut être prolongée d’un semestre.
 
 5
 
 430.251.0-A4
-Le soutien apporté aux membres du corps enseignant en début de carrière
-ou reprenant l’activité d’enseignement peut être rétribué pendant la première année d’enseignement autonome. Il est apporté par des membres
-du corps enseignant qui enseignent dans la même école. Pour de justes
-motifs, il peut être apporté par des membres du corps enseignant qui enseignent dans une autre école. En règle générale, il est rétribué pendant
-un semestre. Dans des cas motivés, la rétribution peut être prolongée d’un
-semestre.
 
 3.2 L’Office de l’école obligatoire et du conseil peut augmenter le pool destiné
 aux tâches spéciales dans les écoles dont l’enseignement est dispensé
 dans l’autre langue nationale que la langue d’enseignement dans certaines
 disciplines ou dans celles qui organisent des échanges avec des classes
 dont l’enseignement est dispensé dans une autre langue nationale:
-– de 3,5 pour cent supplémentaires par école si neuf classes ou moins
-sont concernées,
+– de 3,5 pour cent supplémentaires par école si neuf classes ou moins sont
+concernées,
 – de 7 pour cent supplémentaires par école si dix classes ou plus sont
 concernées.
-3.3 Tout transfert, dans le pool de direction, de pourcentages de degré
-d’occupation attribués au pool destiné aux tâches spéciales est exclu.
-3.4 La direction d’école décide de la répartition des pourcentages de degré
-d’occupation entre les différents membres du corps enseignant et définit
-leurs tâches dans des descriptifs de poste. Les pourcentages de degré
-d’occupation prévus aux chiffres 3.1a et 3.1b sont exclus.
+3.3 Tout transfert, dans le pool de direction, de pourcentages de degré d’occupation attribués au pool destiné aux tâches spéciales est exclu.
+3.4 La direction d’école décide de la répartition des pourcentages de degré d’occupation entre les différents membres du corps enseignant et définit leurs
+tâches dans des descriptifs de poste. Les pourcentages de degré d’occupation prévus aux chiffres 3.1a et 3.1b sont exclus.

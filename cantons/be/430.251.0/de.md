@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/253715/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung der Lehrkräfte (LAV)
-vom 28.03.2007 (Stand 01.08.2024)
+vom 28.03.2007 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 des Gesetzes vom 20. Januar 1993 über die Anstellung
@@ -96,7 +96,7 @@ Schulleitungsmitglieder an. *
 5
 
 Die gesamtverantwortlichen Schulleitungsmitglieder von kantonalen Schulen
-der Sekundarstufe II und der höheren Fachschulen stellen die weiteren Schulleitungsmitglieder und die Lehrkräfte an. *
+der Sekundarstufe II und der höheren Fachschulen stellen die weiteren Schulleitungsmitglieder und die Lehrkräfte an. Das Mittelschul- und Berufsbildungsamt legt das Anstellungsverfahren fest. *
 
 3
 
@@ -1438,9 +1438,10 @@ Bei komplexen Strukturen in den Schulen der Sekundarstufe II und in den höheren
 
 Für Lehrkräfte, die für die Erfüllung von Spezialaufgaben entschädigt werden,
 gelten die gleiche Gehaltsklasse und die gleichen Vor- und Gehaltsstufen, die
-für sie als Lehrkraft gelten. Sind Lehrkräfte für ihre Lehrtätigkeit in verschiedene Gehaltsklassen eingestuft, gilt die höhere Gehaltsklasse. *
+für sie als Lehrkraft gelten. Sind Lehrkräfte für ihre Lehrtätigkeit in verschiedene Gehaltsklassen eingestuft, gilt *
+a * für die Erfüllung der Tätigkeit als Klassenlehrkraft die Gehaltsklasse derjenigen Schulstufe, auf der die Tätigkeit als Klassenlehrkraft ausgeübt wird,
+b * für die Erfüllung der übrigen Spezialaufgaben die höhere Gehaltsklasse.
 4
-
 Für Personen, die nicht über eine Lehrbefähigung der betreffenden Stufe verfügen und in einer Schule der Sekundarstufe II oder einer höheren Fachschule
 eine Funktion in der Schulleitung ausüben oder Spezialaufgaben erfüllen, gilt
 Absatz 3 sinngemäss. Die Abteilung Personaldienstleistungen des Amtes für
@@ -1456,15 +1457,15 @@ Art. 96
 Für in den Anhängen sowie in der besonderen Gesetzgebung nicht erwähnte
 Schulen und Schultypen legt die zuständige Stelle der Bildungs- und Kulturdirektion die Ressourcen im Rahmen der verfügbaren Mittel und die Gehaltsklasse in Anlehnung an die Bestimmungen dieser Verordnung oder der besonderen Gesetzgebung im Einzelfall fest. *
 
+33
+
+430.251.0
+
 10 Vollzug
 Art. 97
 1
 Über vermögensrechtliche Ansprüche verfügt das Amt für zentrale Dienste
 der Bildungs- und Kulturdirektion. *
-
-33
-
-430.251.0
 
 11 Übergangs- und Schlussbestimmungen
 Art. 98 Anstellungskompetenz in an Maturitätsschulen angeschlossenen
@@ -1492,6 +1493,18 @@ eine andere Gehaltsklasse einzustufen sind, werden neu eingestuft.
 
 Lehrkräfte, die nach Artikel 18 der Verordnung vom 21. Dezember 1994 über
 die Anstellung der Lehrkräfte (LAV) keinen Erfahrungsstufenanstieg mehr erhalten haben, werden in die ihrer gesamten beruflichen Erfahrung entsprechende Gehaltsstufe überführt.
+
+8)
+9)
+
+BSG 433.12
+Aufgehoben durch Änderung vom 25.9.2005 des Gesetzes über die Anstellung der Lehrkräfte,
+BSG 430.250, BAG 07–53
+
+430.251.0
+
+34
+
 3
 
 Die übrigen Lehrkräfte werden in der bisherigen Gehaltsklasse vom bisherigen in das neue Gehaltssystem überführt. Die zutreffende Vor- bzw. Gehaltsstufe ist die im Vergleich zur bisherigen Bruttobesoldung gleich hohe oder
@@ -1501,22 +1514,9 @@ nächsthöhere Vor- oder Gehaltsstufe.
 Die Einreihung von Lehrkräften wird auf Gesuch hin auf den folgenden Monat
 angepasst, wenn
 a
-
-ihnen mit Inkrafttreten dieser Verordnung die Berufserfahrung als Hilfsassistenz im Sinne von Artikel 30 angerechnet werden kann,
-
-8)
-
-BSG 433.12
-Aufgehoben durch Änderung vom 25.9.2005 des Gesetzes über die Anstellung der Lehrkräfte,
-BSG 430.250, BAG 07–53
-
-9)
-
-430.251.0
 b
 
-34
-
+ihnen mit Inkrafttreten dieser Verordnung die Berufserfahrung als Hilfsassistenz im Sinne von Artikel 30 angerechnet werden kann,
 ihr Abzug vom Grundgehalt gemäss Anhang 1 mit Inkrafttreten dieser
 Verordnung ändert.
 
@@ -1538,6 +1538,7 @@ Folgende Erlasse werden geändert:
 4.
 5.
 6.
+10)
 
 Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ, OrV
 ERZ10)):
@@ -1547,16 +1548,6 @@ Maturitätsschulverordnung vom 27. November 1996 (MaSV13)):
 Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV14)):
 Verordnung vom 5. April 2005 über die kantonalen Fachmittelschulen mit
 Fachmaturität (FMSV15)):
-
-Art. 105 Aufhebung eines Erlasses
-1
-Die Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte
-(LAV; BSG 430.251.0) wird aufgehoben.
-Art. 106 Inkrafttreten
-1
-Diese Verordnung tritt am 1. August 2007 in Kraft.
-
-10)
 
 BSG 152.221.181
 Aufgehoben durch Volksschulverordnung vom 10.1.2013, BSG 432.211.1
@@ -1573,6 +1564,14 @@ BSG 433.515
 35
 
 430.251.0
+
+Art. 105 Aufhebung eines Erlasses
+1
+Die Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte
+(LAV; BSG 430.251.0) wird aufgehoben.
+Art. 106 Inkrafttreten
+1
+Diese Verordnung tritt am 1. August 2007 in Kraft.
 
 T1 Übergangsbestimmungen der Änderung vom 03.03.2010 *
 Art. T1-1 *
@@ -1608,15 +1607,15 @@ Lehrkräften, deren bisheriger Abzug vom Grundgehalt mit Inkrafttreten der
 Änderung von Artikel 29 zu tief ist, wird in der betreffenden Anstellung während
 höchstens acht Jahren nach Inkrafttreten dieser Änderung der nominelle
 Besitzstand gewährt. Der individuelle und der generelle Gehaltsaufstieg werden bis zum Erreichen der Einstufung gemäss Artikel 29 nicht gewährt *
-4
-
-Die Einreihung in Gehalts- und Vorstufen wird auf Gesuch der Lehrkräfte hin
-auf den folgenden Monat angepasst, wenn ihnen mit Inkrafttreten der Änderung von Artikel 30 zusätzliche Berufserfahrung beziehungsweise mit Inkrafttreten von Artikel 14 Absatz 2 LAG eine qualifizierte Zusatzausbildung angerechnet werden kann. *
 
 430.251.0
 
 36
 
+4
+
+Die Einreihung in Gehalts- und Vorstufen wird auf Gesuch der Lehrkräfte hin
+auf den folgenden Monat angepasst, wenn ihnen mit Inkrafttreten der Änderung von Artikel 30 zusätzliche Berufserfahrung beziehungsweise mit Inkrafttreten von Artikel 14 Absatz 2 LAG eine qualifizierte Zusatzausbildung angerechnet werden kann. *
 5
 
 Lehrkräften, die nach bisherigem Recht die stufengerechte Lehr- und Fachkompetenz erfüllten, dürfen bei einer Neuanstellung auf derselben Stufe keine
@@ -3338,6 +3337,11 @@ Beschluss
 22.11.2023
 22.11.2023
 29.11.2023
+11.12.2024
+11.12.2024
+11.12.2024
+11.12.2024
+11.12.2024
 
 44
 Inkrafttreten
@@ -3378,6 +3382,11 @@ Inkrafttreten
 01.08.2024
 01.08.2024
 01.01.2024
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
 
 Element
 Art. 95 Abs. 1
@@ -3417,6 +3426,11 @@ Anhang 1A
 Anhang 2
 Anhang 4
 Art. 35 Abs. 6
+Art. 5 Abs. 5
+Art. 95 Abs. 3
+Art. 95 Abs. 3, a
+Art. 95 Abs. 3, b
+Anhang 4
 
 Änderung
 geändert
@@ -3456,6 +3470,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
 
 BAG-Fundstelle
 21-067
@@ -3495,6 +3514,11 @@ BAG-Fundstelle
 23-088
 23-088
 23-089
+24-072
+24-072
+24-072
+24-072
+24-072
 
 45
 
@@ -3532,6 +3556,7 @@ Art. 5 Abs. 4
 Art. 5 Abs. 4
 Art. 5 Abs. 5
 Art. 5 Abs. 5
+Art. 5 Abs. 5
 Art. 5 Abs. 6
 Art. 5 Abs. 7
 Art. 8 Abs. 2
@@ -3543,7 +3568,6 @@ Art. 9 Abs. 2, a
 Art. 9 Abs. 2, a
 Art. 9 Abs. 2, b
 Art. 9 Abs. 2, b
-Art. 9 Abs. 3
 
 Beschluss
 28.03.2007
@@ -3576,6 +3600,7 @@ Beschluss
 01.09.2021
 10.01.2013
 26.02.2014
+11.12.2024
 01.09.2021
 01.09.2021
 10.01.2013
@@ -3587,7 +3612,6 @@ Beschluss
 26.02.2014
 26.02.2014
 01.09.2021
-26.02.2014
 
 Inkrafttreten
 01.08.2007
@@ -3620,6 +3644,7 @@ Inkrafttreten
 01.11.2021
 01.08.2013
 01.08.2014
+01.08.2025
 01.11.2021
 01.11.2021
 01.08.2013
@@ -3631,7 +3656,6 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.11.2021
-01.08.2014
 
 Änderung
 Erstfassung
@@ -3668,6 +3692,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -3675,7 +3700,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
 BAG-Fundstelle
 07-57
@@ -3708,6 +3732,7 @@ BAG-Fundstelle
 21-067
 13-9
 14-31
+24-072
 21-067
 21-067
 13-9
@@ -3719,10 +3744,10 @@ BAG-Fundstelle
 14-31
 14-31
 21-067
-14-31
 
 430.251.0
 Element
+Art. 9 Abs. 3
 Art. 9 Abs. 4
 Art. 9 Abs. 5
 Art. 9 Abs. 5
@@ -3767,11 +3792,11 @@ Art. 25 Abs. 1
 Art. 27
 Art. 28 Abs. 1
 Art. 28 Abs. 1
-Art. 28 Abs. 1
 
 46
 Beschluss
 26.02.2014
+26.02.2014
 10.01.2013
 26.02.2014
 26.02.2014
@@ -3815,10 +3840,10 @@ Beschluss
 03.03.2010
 10.01.2013
 26.02.2014
-01.09.2021
 
 Inkrafttreten
 01.08.2014
+01.08.2014
 01.08.2013
 01.08.2014
 01.08.2014
@@ -3862,9 +3887,9 @@ Inkrafttreten
 01.08.2010
 01.08.2013
 01.08.2014
-01.11.2021
 
 Änderung
+aufgehoben
 aufgehoben
 geändert
 aufgehoben
@@ -3909,10 +3934,10 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
 14-31
+14-31
 13-9
 14-31
 14-31
@@ -3956,10 +3981,10 @@ BAG-Fundstelle
 10-27
 13-9
 14-31
-21-067
 
 47
 Element
+Art. 28 Abs. 1
 Art. 28 Abs. 2
 Art. 28 Abs. 2
 Art. 28 Abs. 3
@@ -4004,10 +4029,10 @@ Art. 35 Abs. 3
 Art. 35 Abs. 4
 Art. 35 Abs. 4
 Art. 35 Abs. 5
-Art. 35 Abs. 6
 
 430.251.0
 Beschluss
+01.09.2021
 10.01.2013
 26.02.2014
 26.02.2014
@@ -4052,9 +4077,9 @@ Beschluss
 26.02.2014
 01.09.2021
 26.02.2014
-29.11.2023
 
 Inkrafttreten
+01.11.2021
 01.08.2013
 01.08.2014
 01.08.2014
@@ -4099,7 +4124,6 @@ Inkrafttreten
 01.08.2014
 01.11.2021
 01.08.2014
-01.01.2024
 
 Änderung
 geändert
@@ -4112,6 +4136,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -4146,9 +4171,9 @@ geändert
 geändert
 geändert
 aufgehoben
-eingefügt
 
 BAG-Fundstelle
+21-067
 13-9
 14-31
 14-31
@@ -4193,10 +4218,10 @@ BAG-Fundstelle
 14-31
 21-067
 14-31
-23-089
 
 430.251.0
 Element
+Art. 35 Abs. 6
 Art. 35a
 Art. 35a Abs. 1
 Art. 35a Abs. 2
@@ -4241,10 +4266,10 @@ Art. 49 Abs. 1, a
 Art. 49 Abs. 1, a
 Art. 49 Abs. 1, a
 Art. 49 Abs. 1, a1
-Art. 49 Abs. 1, b
 
 48
 Beschluss
+29.11.2023
 26.02.2014
 01.09.2021
 01.09.2021
@@ -4289,9 +4314,9 @@ Beschluss
 26.02.2014
 23.11.2022
 23.11.2022
-22.10.2014
 
 Inkrafttreten
+01.01.2024
 01.08.2014
 01.11.2021
 01.11.2021
@@ -4336,10 +4361,10 @@ Inkrafttreten
 01.08.2014
 01.01.2023
 01.01.2023
-01.01.2015
 
 Änderung
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -4383,9 +4408,9 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 BAG-Fundstelle
+23-089
 14-31
 21-067
 21-067
@@ -4430,10 +4455,10 @@ BAG-Fundstelle
 14-31
 22-110
 22-110
-14-96
 
 49
 Element
+Art. 49 Abs. 1, b
 Art. 49 Abs. 1, b
 Art. 49 Abs. 1, b
 Art. 49 Abs. 1, c
@@ -4478,10 +4503,10 @@ Art. 72 Abs. 2
 Art. 72 Abs. 3
 Art. 72 Abs. 3
 Art. 72 Abs. 3, a
-Art. 72 Abs. 3, a
 
 430.251.0
 Beschluss
+22.10.2014
 11.11.2020
 23.11.2022
 11.11.2020
@@ -4526,9 +4551,9 @@ Beschluss
 03.03.2010
 01.09.2021
 03.03.2010
-01.09.2021
 
 Inkrafttreten
+01.01.2015
 01.01.2021
 01.01.2023
 01.01.2021
@@ -4573,9 +4598,9 @@ Inkrafttreten
 01.08.2010
 01.11.2021
 01.08.2010
-01.11.2021
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -4620,9 +4645,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
+14-96
 20-117
 22-110
 20-117
@@ -4667,10 +4692,10 @@ BAG-Fundstelle
 10-27
 21-067
 10-27
-21-067
 
 430.251.0
 Element
+Art. 72 Abs. 3, a
 Art. 72 Abs. 3, b
 Art. 72 Abs. 4
 Art. 72 Abs. 5
@@ -4715,10 +4740,10 @@ Art. 91
 Art. 91 Abs. 1
 Art. 91 Abs. 1
 Art. 91 Abs. 1
-Art. 91 Abs. 2
 
 50
 Beschluss
+01.09.2021
 03.03.2010
 03.03.2010
 26.02.2014
@@ -4763,9 +4788,9 @@ Beschluss
 03.03.2010
 10.01.2013
 26.02.2014
-10.01.2013
 
 Inkrafttreten
+01.11.2021
 01.08.2010
 01.08.2010
 01.08.2014
@@ -4810,9 +4835,9 @@ Inkrafttreten
 01.08.2010
 01.08.2013
 01.08.2015
-01.08.2013
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -4857,9 +4882,9 @@ Titel geändert
 geändert
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
+21-067
 10-27
 10-27
 14-31
@@ -4904,10 +4929,10 @@ BAG-Fundstelle
 10-27
 13-9
 14-31
-13-9
 
 51
 Element
+Art. 91 Abs. 2
 Art. 91 Abs. 2
 Art. 91 Abs. 3
 Art. 91 Abs. 3
@@ -4942,6 +4967,9 @@ Art. 95 Abs. 1
 Art. 95 Abs. 2
 Art. 95 Abs. 2
 Art. 95 Abs. 3
+Art. 95 Abs. 3
+Art. 95 Abs. 3, a
+Art. 95 Abs. 3, b
 Art. 95 Abs. 4
 Art. 95 Abs. 4
 Art. 95 Abs. 4
@@ -4949,13 +4977,10 @@ Art. 95 Abs. 5
 Art. 96 Abs. 1
 Art. 97 Abs. 1
 Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1 Abs. 1
-Art. T2-1 Abs. 2
 
 430.251.0
 Beschluss
+10.01.2013
 26.02.2014
 01.09.2021
 10.11.2021
@@ -4990,6 +5015,9 @@ Beschluss
 10.01.2013
 01.09.2021
 26.02.2014
+11.12.2024
+11.12.2024
+11.12.2024
 10.01.2013
 26.02.2014
 01.09.2021
@@ -4997,12 +5025,9 @@ Beschluss
 01.09.2021
 01.09.2021
 03.03.2010
-03.03.2010
-26.02.2014
-26.02.2014
-26.02.2014
 
 Inkrafttreten
+01.08.2013
 01.08.2015
 01.11.2021
 01.01.2022
@@ -5037,6 +5062,9 @@ Inkrafttreten
 01.08.2013
 01.11.2021
 01.08.2015
+01.08.2025
+01.08.2025
+01.08.2025
 01.08.2013
 01.08.2015
 01.11.2021
@@ -5044,12 +5072,9 @@ Inkrafttreten
 01.11.2021
 01.11.2021
 01.08.2010
-01.08.2010
-01.08.2014
-01.08.2015
-01.08.2015
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -5085,18 +5110,18 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 BAG-Fundstelle
+13-9
 14-31
 21-067
 21-114
@@ -5131,6 +5156,9 @@ BAG-Fundstelle
 13-9
 21-067
 14-31
+24-072
+24-072
+24-072
 13-9
 14-31
 21-067
@@ -5138,13 +5166,13 @@ BAG-Fundstelle
 21-067
 21-067
 10-27
-10-27
-14-31
-14-31
-14-31
 
 430.251.0
 Element
+Art. T1-1
+Titel T2
+Art. T2-1 Abs. 1
+Art. T2-1 Abs. 2
 Art. T2-1 Abs. 3
 Art. T2-1 Abs. 4
 Art. T2-1 Abs. 5
@@ -5182,9 +5210,14 @@ Anhang 4
 Anhang 4
 Anhang 4
 Anhang 4
+Anhang 4
 
 52
 Beschluss
+03.03.2010
+26.02.2014
+26.02.2014
+26.02.2014
 26.02.2014
 26.02.2014
 26.02.2014
@@ -5222,8 +5255,13 @@ Beschluss
 26.10.2016
 19.09.2018
 22.11.2023
+11.12.2024
 
 Inkrafttreten
+01.08.2010
+01.08.2014
+01.08.2015
+01.08.2015
 01.08.2015
 01.08.2014
 01.08.2014
@@ -5261,6 +5299,7 @@ Inkrafttreten
 01.08.2017
 01.08.2019
 01.08.2024
+01.08.2025
 
 Änderung
 eingefügt
@@ -5271,6 +5310,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -5279,6 +5322,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -5302,6 +5346,10 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+10-27
+14-31
+14-31
+14-31
 14-31
 14-31
 14-31
@@ -5339,6 +5387,7 @@ BAG-Fundstelle
 16-071
 18-067
 23-088
+24-072
 
 1
 
@@ -6118,20 +6167,22 @@ gegenüber privaten Angeboten konkurrenzfähig sind.
 430.251.0-A4
 
 Anhang 4 zu den Artikeln 91 und 92
-(Stand 01.08.2024)
+(Stand 01.08.2025)
 
 Berechnung und Grundsätze für die Pools für die Volksschule
 1. Ressourcen für Schulleitungen (Schulleitungspool)
 1.1 Die Gemeinde definiert, welche Klassen und Unterrichtseinheiten mithilfe eines Schulleitungspools geleitet werden.
 1.2 Mithilfe der Ressourcen des Schulleitungspools sind die individuellen Aufgaben und Verantwortungsbereiche der Schulleitung zu erfüllen. Die Schulkommission umschreibt die Einzelheiten in einer Stellenbeschreibung.
 1.3 Der Schulleitungspool wird in Beschäftigungsgradprozenten festgelegt. Die
-Berechnung erfolgt anhand folgender Formel: a × 0,062 + b × 0,106 + c ×
-0,194 = Schulleitungspool in Beschäftigungsgradprozenten
+Berechnung erfolgt anhand folgender Formel: a × 0,104 + b × 0,106 + c ×
+0,194 + 5 = Schulleitungspool in Beschäftigungsgradprozenten
 a = Anzahl Auszubildende pro Schule
-b = Anzahl Lektionen gemäss Pensenmeldung pro Schule (exkl. Lektionen für Spezialunterricht und Klassenlehrerlektion)
+b = Anzahl Lektionen gemäss Pensenmeldung pro Schule (exkl. Lektionen für Spezialunterricht)
 c = Anzahl Lehrkräfte gemäss Pensenmeldung pro Schule (exkl. Lehrkräfte für Spezialunterricht und exkl. eine Person mit Schulleitungsfunktion)
 Massgebend für die Berechnung der Grösse des Schulleitungspools sind
-die am 1. Juni per 1. August gemeldeten Werte der Pensenmeldung.
+die am 1. Juni per 1. August gemeldeten Werte der Pensenmeldung. Das
+Amt für Kindergarten, Volksschule und Beratung erlässt Vorgaben für die
+Pensenmeldung.
 Die nach dieser Formel berechneten Beschäftigungsgradprozente des
 Schulleitungspools werden mathematisch auf 5 Prozent auf- oder abgerundet. Ausgenommen sind Beschäftigungsgradprozente unter 2,5 Prozent.
 Die Beschäftigungsgradprozente dieser Schulleitungspools werden jeweils
@@ -6144,7 +6195,7 @@ des neuen Schuljahres gegenüber den gerundeten des aktuellen Schuljahres folgen
 
 430.251.0-A4
 +/– 3 Beschäftigungsgradprozente für Schulleitungspools bis 60 Beschäftigungsgradprozente,
-+/– 6Beschäftigungsgradprozente für Schulleitungspools ab 60 Beschäftigungsgradprozente.
++/– 6 Beschäftigungsgradprozente für Schulleitungspools ab 60 Beschäftigungsgradprozente.
 Die Formel bezieht sich auf 39 Schulwochen pro Jahr. Das Amt für Kindergarten, Volksschule und Beratung gibt den Umrechnungsfaktor zur Berechnung der Grösse des Schulleitungspools bei einer anderen Anzahl Schulwochen pro Jahr vor.
 
 1.4 Das Amt für Kindergarten, Volksschule und Beratung kann den Schulleitungspool bei zweisprachigen Schulen durch eine Erhöhung des Faktors a um 0,03
@@ -6163,13 +6214,12 @@ erfüllen.
 2.3 Der Leitungspool Spezialunterricht wird in Beschäftigungsgradprozenten festgelegt. Die Berechnung erfolgt anhand folgender Formel: d × 0,106 + e ×
 0,194 = Leitungspool Spezialunterricht in Beschäftigungsgradprozenten
 d = Anzahl Lektionen für Spezialunterricht gemäss Pensenmeldung
-e = Anzahl Lehrkräfte für Spezialunterricht gemäss Pensenmeldung
-(exkl. eine Person mit Schulleitungsfunktion)
 
 3
 
 430.251.0-A4
-
+e = Anzahl Lehrkräfte für Spezialunterricht gemäss Pensenmeldung
+(exkl. eine Person mit Schulleitungsfunktion)
 Massgebend für die Berechnung der Grösse des Leitungspools Spezialunterricht sind die am 1. Juni per 1. August gemeldeten Werte der Pensenmeldung.
 Die nach dieser Formel berechneten Beschäftigungsgradprozente des Leitungspools Spezialunterricht werden mathematisch auf 5 Prozent auf- oder
 abgerundet. Ausgenommen sind Beschäftigungsgradprozente unter 2,5 Prozent.
@@ -6183,6 +6233,7 @@ Beschäftigungsgradprozente,
 +/– 6 Beschäftigungsgradprozente für Leitungspools Spezialunterricht ab 60
 Beschäftigungsgradprozente.
 Die Formel bezieht sich auf 39 Schulwochen pro Jahr. Das Amt für Kindergarten, Volksschule und Beratung gibt den Umrechnungsfaktor zur Berechnung der Grösse des Leitungspools Spezialunterricht bei einer anderen Anzahl Schulwochen pro Jahr vor.
+
 2.4 Den näheren Ablauf bezüglich Freigabe und Beanspruchung der Beschäftigungsgradprozente des Leitungspools Spezialunterricht legt das Amt für Kindergarten, Volksschule und Beratung fest.
 
 3. Ressourcen für Spezialaufgaben (Pool für Spezialaufgaben)
