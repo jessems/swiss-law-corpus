@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.17"
 title: "Beschluss über die Gebühren für die Schlussprüfungen an den Schulen der Sekundarstufe 2"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214698/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5521"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.0.17
 Beschluss über die Gebühren für die Schlussprüfungen an
 den Schulen der Sekundarstufe 2
-vom 16.01.1990 (Fassung in Kraft getreten am 01.02.2022)
+vom 16.01.1990 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 14. Februar 1951 über den Mittelschul- und Sekundarunterricht;
@@ -70,19 +70,27 @@ Die Gebühren werden angepasst, sobald der Landesindex der Konsumentenpreise um 
 Art. 3
 1
 Die Direktion kann im Einzelfall und auf begründetes Gesuch hin die Prüfungsgebühr anpassen, wenn besondere Umstände dies rechtfertigen.
+2
+Die Prüfungsgebühr wird zurückerstattet, wenn der Rückzug mehr als zehn
+Tage vor Prüfungsbeginn eingereicht wurde, und in den übrigen Fällen, wenn
+die Kandidatin oder der Kandidat einen stichhaltigen Grund für den Rückzug
+nach dieser Frist geltend machen kann.
 Art. 4
 1
 Aufgehoben sind:
 a) der Beschluss vom 27. September 1976 betreffend die Prüfungsgebühren zur Erlangung der Diplome für den Unterricht auf der Primarstufe
 und in den Kindergärten;
-b) der Beschluss vom 19. Oktober 1976 betreffend die Festsetzung der
-Einschreibegebühren für die Prüfungen in den kantonalen Mittelschulen
-zur Erlangung des kantonalen und eidgenössischen Maturitätsausweises, des Handelsdiploms sowie des Verkehrsschuldiploms.
 2
 
 Schulen der Sekundarstufe 2, Gebühren für die Schlussprüfungen – B
 
+b)
+
 412.0.17
+
+der Beschluss vom 19. Oktober 1976 betreffend die Festsetzung der
+Einschreibegebühren für die Prüfungen in den kantonalen Mittelschulen
+zur Erlangung des kantonalen und eidgenössischen Maturitätsausweises, des Handelsdiploms sowie des Verkehrsschuldiploms.
 
 Art. 5
 1
@@ -107,6 +115,7 @@ Beschluss
 16.12.2003
 13.12.2011
 04.03.2022
+23.06.2025
 
 Berührtes Element
 Erlass
@@ -117,6 +126,7 @@ Erlasstitel
 Art. 1
 Art. 1
 Art. 1 Abs. 1
+Art. 3 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -127,6 +137,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Inkrafttreten
 01.01.1991
@@ -137,6 +148,7 @@ Inkrafttreten
 01.09.2004
 01.04.2012
 01.02.2022
+01.08.2025
 
 Quelle (ASF seit 2002)
 BL/AGS 1990 f 20 / d 20
@@ -147,6 +159,7 @@ BL/AGS 1995 f 256 / d 257
 2003_187
 2011_142
 2022_026
+2025_044
 
 Inkrafttreten
 01.01.1991
@@ -157,6 +170,7 @@ Inkrafttreten
 01.04.2012
 01.02.2022
 01.01.2003
+01.08.2025
 
 Quelle (ASF seit 2002)
 BL/AGS 1990 f 20 / d 20
@@ -167,6 +181,7 @@ BL/AGS 1995 f 256 / d 257
 2011_142
 2022_026
 2002_120
+2025_044
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -178,6 +193,7 @@ Art. 1
 Art. 1
 Art. 1 Abs. 1
 Art. 3
+Art. 3 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -188,6 +204,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Beschluss
 16.01.1990
@@ -198,5 +215,6 @@ Beschluss
 13.12.2011
 04.03.2022
 14.11.2002
+23.06.2025
 
 4

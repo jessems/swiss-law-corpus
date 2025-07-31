@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.17"
 title: "Beschluss über die Gebühren für die Schlussprüfungen an den Schulen der Sekundarstufe 2"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214698/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5521"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.0.17
 Arrêté fixant les taxes d'examens finals des écoles du
 secondaire du deuxième degré
-du 16.01.1990 (version entrée en vigueur le 01.02.2022)
+du 16.01.1990 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 14 février 1951 sur l'enseignement secondaire;
@@ -33,13 +33,14 @@ délivrés par l'Ecole normale cantonale, le diplôme cantonal de secrétariat, 
 l'Ecole cantonale de degré diplôme, ne sont pas mentionnés dans les arrêtés
 en vigueur, soit parce que ces diplômes étaient auparavant délivrés par une
 école privée, soit parce qu'ils sont postérieurs aux arrêtés.
-Il y a donc lieu d'établir une base réglementaire fixant les taxes d'examens
+
 1
 
 Ecoles du secondaire du deuxième degré, taxes des examens finals – A
 
 412.0.17
 
+Il y a donc lieu d'établir une base réglementaire fixant les taxes d'examens
 pour chacun des diplômes actuellement délivrés par les écoles du degré secondaire supérieur et de les adapter partiellement par rapport aux montants
 arrêtés en 1976, l'indice suisse des prix à la consommation ayant augmenté de
 45 % entre 1976 et 1989.
@@ -70,29 +71,30 @@ Art. 3
 1
 La Direction peut, dans des cas particuliers et sur requête motivée, adapter
 le montant de la taxe d'examens, si des circonstances spéciales le justifient.
-Art. 4
-1
-Sont abrogés:
-a) l'arrêté du 27 septembre 1976 fixant les taxes d'examens en vue de l'obtention des diplômes d'enseignement dans les écoles primaires et dans
-les écoles enfantines;
+2
+La taxe d'examen est restituée lorsque le désistement a lieu plus de dix jours
+avant le début des épreuves et, dans les autres cas, si la personne candidate a
+un motif valable de se désister passé ce délai.
 
 2
 
 Ecoles du secondaire du deuxième degré, taxes des examens finals – A
 
-b)
-
 412.0.17
 
-l'arrêté du 19 octobre 1976 fixant les taxes d'inscription aux examens de
+Art. 4
+1
+Sont abrogés:
+a) l'arrêté du 27 septembre 1976 fixant les taxes d'examens en vue de l'obtention des diplômes d'enseignement dans les écoles primaires et dans
+les écoles enfantines;
+b) l'arrêté du 19 octobre 1976 fixant les taxes d'inscription aux examens de
 baccalauréat et de maturité, de diplôme d'études commerciales ainsi que
 de diplôme d'études administratives dans les écoles secondaires cantonales du degré supérieur.
-
 Art. 5
 1
 Cet arrêté entre en vigueur le 1er janvier 1991.
 2
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et im primé en livrets.
 
 3
 
@@ -113,6 +115,7 @@ Elément touché
 16.12.2003
 13.12.2011
 04.03.2022
+23.06.2025
 
 Acte
 Art. 1
@@ -122,6 +125,7 @@ Titre de l'acte
 Art. 1
 Art. 1
 Art. 1 al. 1
+Art. 3 al. 2
 
 Type de
 modification
@@ -133,6 +137,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 
 Entrée en
 vigueur
@@ -144,6 +149,7 @@ vigueur
 01.09.2004
 01.04.2012
 01.02.2022
+01.08.2025
 
 Source (ROF depuis 2002)
 
@@ -157,6 +163,7 @@ vigueur
 01.04.2012
 01.02.2022
 01.01.2003
+01.08.2025
 
 Source (ROF depuis 2002)
 
@@ -168,6 +175,7 @@ BL/AGS 1995 f 256 / d 257
 2003_187
 2011_142
 2022_026
+2025_044
 
 Tableau des modifications – Par article
 Elément touché
@@ -179,6 +187,7 @@ Art. 1
 Art. 1
 Art. 1 al. 1
 Art. 3
+Art. 3 al. 2
 
 Type de
 modification
@@ -190,6 +199,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 
 Adoption
 16.01.1990
@@ -200,6 +210,7 @@ Adoption
 13.12.2011
 04.03.2022
 14.11.2002
+23.06.2025
 
 4
 
@@ -211,3 +222,4 @@ BL/AGS 1995 f 256 / d 257
 2011_142
 2022_026
 2002_120
+2025_044
