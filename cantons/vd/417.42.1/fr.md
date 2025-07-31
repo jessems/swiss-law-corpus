@@ -3,714 +3,417 @@ jurisdiction: "VD"
 number: "417.42.1"
 title: "RÈGLEMENT relatif aux formations gymnasiales pour adultes"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/255860/fr"
+version: "2025-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/417.42.1?id=31067d7b-38a6-4cef-8bf4-d83179d94a1b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34007"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.08.2023 (Actuelle)
-Document généré le : 09.10.2025
-
 RÈGLEMENT
+
 relatif aux formations gymnasiales pour adultes
+
 (RGyPAd)
 
-417.42.1
-
 du 6 juillet 2022
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi sur l'enseignement secondaire supérieur du 17 septembre 1985 [A]
-vu l'ordonnance sur la reconnaissance des certificats de maturité gymnasiale du 15 février
-1995 [B]
-vu l'ordonnance relative à l'examen complémentaire permettant aux titulaires d'un certificat
-fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au
-niveau suisse d'être admis aux hautes écoles universitaires du 2 février 2011 [C]
-vu le règlement des gymnases du 6 juillet 2022 [D]
-vu le règlement de l'Ecole de maturité du 6 juillet 2022 [E]
-vu le règlement de l'Ecole de culture générale du 6 juillet 2022 [F]
-vu le règlement de la CDIP concernant la reconnaissance des certificats délivrés par les Écoles
-de culture générale du 25 octobre 2018 [G]
-vu le règlement de la CDIP sur la reconnaissance des certificats de maturité gymnasiale du 16
-janvier 1995 [H]
+
+vu la loi sur l'enseignement secondaire supérieur du 17 septembre 1985[^1]
+
+vu l'ordonnance sur la reconnaissance des certificats de maturité gymnasiale du 15 février 1995[^2]
+
+vu l'ordonnance relative à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis aux hautes écoles universitaires du 2 février 2011[^3]
+
+vu le règlement des gymnases du 6 juillet 2022[^4]
+
+vu le règlement de l'Ecole de maturité du 6 juillet 2022[^5]
+
+vu le règlement de l'Ecole de culture générale du 6 juillet 2022[^6]
+
+vu le règlement de la CDIP concernant la reconnaissance des certificats délivrés par les Écoles de culture générale du 25 octobre 2018[^7]
+
+vu le règlement de la CDIP sur la reconnaissance des certificats de maturité gymnasiale du 16 janvier 1995[^8]
+
 vu le préavis du Département de la formation, de la jeunesse et de la culture
+
 arrête
 
-1
+# Chapitre I Dispositions générales
 
-[A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-[B] Ordonnance du 15.02.1995 sur la reconnaissance des certificats de maturité gymnasiale, RS
+###### Art. 1 Champ d'application
 
-413.11
-[C] Ordonnance du 02.02.2011 relative à l'examen complémentaire permettant aux titulaires d'un
+<sup>1</sup> Les dispositions du règlement des gymnases[^4] (ci-après : RGY), du règlement de l'Ecole de maturité[^5] (ci-après : REM) et du règlement de l'Ecole de culture générale[^6] (RECG) s'appliquent aux voies de formation de l'enseignement secondaire supérieur destinées aux adultes.
 
-certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au
-niveau suisse d'être admis aux hautes écoles universitaires (RS 413.14)
-[D] Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
-[E] Règlement du 06.07.2022 de l'École de maturité
+<sup>2</sup> Le présent règlement fixe les dispositions spéciales qui dérogent aux règlements mentionnés à l'alinéa précédent.
 
-(BLV 412.12.1)
+<sup>3</sup> La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
 
-[F] Règlement du 06.07.2022 de l'École de culture générale (BLV 413.05.1)
-[G] Règlement de la CDIP du 25.10.2018 concernant la reconnaissance des certificats délivrés par
+###### Art. 2 Gymnase Pour Adultes
 
-les écoles de culture générale
-[H] Règlement de la CDIP du 16.01.1995 sur la reconnaissance des certificats de maturité
+<sup>1</sup> Le Gymnase Pour Adultes (ci-après : GyPAd) est un établissement de droit public proposant des voies de formation de l'enseignement secondaire supérieur destinées aux adultes.
 
-gymnasiale
+<sup>2</sup> Il comprend une Ecole de maturité pour adultes, une Ecole de culture générale pour adultes et la Voie passerelle permettant l'accès aux Hautes écoles universitaires (ci-après : la Voie passerelle).
 
-Chapitre I
-Art. 1
+<sup>3</sup> Il dispense des cours préparatoires en vue de l'entrée en Ecole de maturité pour adultes, en Ecole de culture générale pour adultes et à l'admission à la formation menant à la maturité professionnelle.
 
-Dispositions générales
-Champ d'application
+<sup>4</sup> Le GyPAd a sa propre organisation et élabore un règlement interne qu'il soumet pour approbation au chef du Département en charge de la formation[^9] (ci-après : le Département).
 
-1 Les dispositions du règlement des gymnases[D] (ci-après : RGY), du règlement de l'Ecole de maturité[E]
+###### Art. 3 Directeur
 
-(ci-après : REM) et du règlement de l'Ecole de culture générale[I] (RECG) s'appliquent aux voies de
-formation de l'enseignement secondaire supérieur destinées aux adultes.
-2 Le présent règlement fixe les dispositions spéciales qui dérogent aux règlements mentionnés à
+<sup>1</sup> Le directeur est l'autorité compétente en matière d'admission.
 
-l'alinéa précédent.
+###### Art. 4 Conseiller de classe
 
-3 La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
+<sup>1</sup> L'activité du conseiller de classe correspond à celle du maître de classe telle que définie à l'article 13 RGY.
 
-[D] Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
-[E] Règlement du 06.07.2022 de l'École de maturité
+###### Art. 5 Répondant de file
 
-(BLV 412.12.1)
+<sup>1</sup> L'activité du répondant de file correspond à celle du chef de file telle que définie à l'article 17 RGY.
 
-[I] Règlement du 06.07.2022 de l'École de culture générale (BLV 413.05.1)
+<sup>2</sup> Le répondant de file peut assister à la Conférence cantonale des chefs de file, avec voix consultative.
 
-Art. 2
+###### Art. 6 Séances de la Conférence des maîtres
 
-Gymnase Pour Adultes
+<sup>1</sup> La Conférence des maîtres se réunit au moins trois fois par année.
 
-Le Gymnase Pour Adultes (ci-après : GyPAd) est un établissement de droit public proposant des
-voies de formation de l'enseignement secondaire supérieur destinées aux adultes.
-1
+###### Art. 7 Age d'admission[^10]
 
-2 Il comprend une Ecole de maturité pour adultes, une Ecole de culture générale pour adultes et la Voie
+<sup>1</sup> Pour être admis en Ecole de maturité ou en Ecole de culture générale pour adultes, le candidat doit être âgé de 20 ans révolus au moins. Cette condition ne s'applique pas à l'admission à l'année additionnelle.
 
-passerelle permettant l'accès aux Hautes écoles universitaires (ci-après : la Voie passerelle).
+<sup>2</sup> Pour être admis aux cours préparatoires, le candidat doit être âgé de 19 ans révolus au moins.
 
-3 Il dispense des cours préparatoires en vue de l'entrée en Ecole de maturité pour adultes, en Ecole de
+###### Art. 8 Expérience préalable[^11]
 
-culture générale pour adultes et à l'admission à la formation menant à la maturité professionnelle.
+<sup>1</sup> A l'exception de la Voie passerelle et de l'année additionnelle, le candidat doit en principe pouvoir justifier d'une expérience professionnelle de deux ans au moins ou de toute autre expérience jugée équivalente.
 
-4 Le GyPAd a sa propre organisation et élabore un règlement interne qu'il soumet pour approbation au
+<sup>2</sup> En outre, il doit en principe observer un délai de deux ans entre l'interruption d'une formation dans une école à plein temps et le début de la formation au GyPAd.
 
-chef du Département en charge de la formation[J] (ci-après : le Département).
-[J]
+###### Art. 9 Dossier d'inscription[^12]
 
-Voir l'organigramme de l'Etat de Vaud
-2
+<sup>1</sup> A l'exception de la Voie passerelle et de l'année additionnelle, l'admission d'un candidat se fait sur la base du dossier d'inscription, de son projet professionnel, de son niveau scolaire et des places disponibles dans la voie de formation envisagée.
 
-Art. 3
+<sup>2</sup> Lorsque le niveau scolaire du candidat ne peut être établi sur la base du dossier d'inscription, il est soumis à des tests d'orientation.
 
-Directeur
+###### Art. 10 Cours préparatoires
 
-1 Le directeur est l'autorité compétente en matière d'admission.
+<sup>1</sup> Des cours préparatoires d'une durée d'une année sont organisés pour les candidats qui ne disposent pas des connaissances suffisantes pour être admis en 1<sup>re</sup> année de l'Ecole de maturité ou de l'Ecole de culture générale pour adultes, ainsi que pour ceux qui souhaitent se préparer à l'admission à la formation menant à la maturité professionnelle.
 
-Art. 4
+<sup>2</sup> Des passages entre les cours préparatoires de l'Ecole de maturité et ceux de l'Ecole culture générale sont possibles durant le 1<sup>er</sup> semestre de l'année scolaire, en fonction des résultats de l'étudiant.
 
-Conseiller de classe
+<sup>3</sup> Le Département fixe les modalités ainsi que les conditions de réussite des cours préparatoires.
 
-1 L'activité du conseiller de classe correspond à celle du maître de classe telle que définie à l'article 13
+###### Art. 11 Horaire des cours[^13]
 
-RGY.
+<sup>1</sup> Les cours sont en principe dispensés en fin de journée et le soir.
 
-Art. 5
+<sup>2</sup> ...
 
-Répondant de file
+<sup>3</sup> Le Département arrête la répartition horaire des disciplines pour toutes les voies de formation du GyPAd après consultation de la Conférence des directeurs des gymnases vaudois.
 
-1 L'activité du répondant de file correspond à celle du chef de file telle que définie à l'article 17 RGY.
-2 Le répondant de file peut assister à la Conférence cantonale des chefs de file, avec voix consultative.
+###### Art. 12 Plan d'études
 
-Art. 6
+<sup>1</sup> Le Département arrête le plan d'étude de chaque discipline sur proposition du répondant de file et sur préavis du directeur.
 
-Séances de la Conférence des maîtres
+###### Art. 13 Fréquentation des cours[^14]
 
-1 La Conférence des maîtres se réunit au moins trois fois par année.
+<sup>1</sup> L'étudiant est tenu de suivre tous les enseignements avec régularité et ponctualité.
 
-Art. 7
+<sup>2</sup> Un contrôle régulier des absences et des arrivées tardives des étudiants est effectué.
 
-Age d'admission
+<sup>3</sup> L'étudiant n'est pas tenu de justifier ses absences, sous réserve de l'article 54 RGY.
 
-1 Pour être admis en Ecole de maturité ou en Ecole de culture générale pour adultes, le candidat doit
+<sup>4</sup> Lorsque le taux de présence aux cours est inférieur à 75%, le directeur peut, sur préavis du Conseil de l'étudiant, prononcer l'exclusion de l'étudiant ou lui interdire l'accès aux examens finaux. L'année ainsi interrompue est réputée échouée.
 
-être âgé de 20 ans révolus au moins.
+###### Art. 14 Réduction du montant de l'écolage
 
-2 Pour être admis aux cours préparatoires, le candidat doit être âgé de 19 ans révolus au moins.
+<sup>1</sup> Le montant de l'écolage est réduit d'un tiers pour les étudiants de moins de 25 ans dont les parents ont deux ou trois enfants à charge. Il est réduit de moitié lorsque les parents ont plus de trois enfants à charge.
 
-Art. 8
+<sup>2</sup> Pour les étudiants ayant eux-mêmes des enfants à charge, le montant de l'écolage est réduit selon les mêmes règles que celles prévues à l'alinéa précédent.
 
-Expérience préalable
+# Chapitre II Ecole de maturité pour adultes
 
-1 A l'exception de la Voie passerelle, le candidat doit en principe pouvoir justifier d'une expérience
+###### Art. 15 Définition[^15]
 
-professionnelle de deux ans au moins ou de toute autre expérience jugée équivalente.
+<sup>1</sup> L'Ecole de maturité pour adultes est une école à temps partiel du degré Secondaire II qui délivre le certificat de maturité gymnasiale et le baccalauréat au terme du cursus d'études.
 
-2 En outre, il doit en principe observer un délai de deux ans entre l'interruption d'une formation dans une
+<sup>2</sup> Le GyPAd peut mettre en œuvre une modalité en quatre ans qui comporte une partie d'enseignement à distance (variante bimodale).
 
-école à plein temps et le début de la formation au GyPAd.
+###### Art. 16 Durée de la formation
 
-Art. 9
+<sup>1</sup> La formation pour adultes menant au certificat de maturité gymnasiale dure trois ans.
 
-Dossier d'inscription
+<sup>2</sup> Sur demande écrite et motivée de l'étudiant, le directeur peut autoriser le fractionnement d'une année scolaire sur deux années consécutives. Dans ce cas, les résultats obtenus au terme de la première année sont pris en compte pour établir le bulletin annuel au terme de la seconde année du fractionnement.
 
-1 A l'exception de la Voie passerelle, l'admission d'un candidat se fait sur la base du dossier
+###### Art. 17 Admission
 
-d'inscription, de son projet professionnel, de son niveau scolaire et des places disponibles dans la voie
-de formation envisagée.
-2 Lorsque le niveau scolaire du candidat ne peut être établi sur la base du dossier d'inscription, il est
+<sup>1</sup> Pour être admis à l'Ecole de maturité pour adultes, le candidat doit être au bénéfice d'un niveau de connaissances équivalent à celui atteint au terme de la scolarité obligatoire en voie prégymnasiale. Ce niveau est notamment réputé atteint lorsque le candidat a suivi et réussi les cours préparatoires à l'entrée en Ecole de maturité pour adultes.
 
-soumis à des tests de connaissances.
+<sup>2</sup> Le candidat détenteur d'un certificat de l'Ecole de culture générale ou d'un certificat de maturité professionnelle peut être admis en 2<sup>e</sup> année de l'Ecole de maturité pour adultes.
 
-Art. 10
+<sup>3</sup> A titre exceptionnel et sur demande écrite et motivée, un candidat peut être dispensé d'effectuer la 1<sup>re</sup> année de l'Ecole de maturité pour adultes et être admis directement en 2<sup>e</sup> année, lorsqu'il bénéficie d'un niveau de connaissances avancé.
 
-Cours préparatoires
+###### Art. 18 Dispense de suivi des cours
 
-1 Des cours préparatoires d'une durée d'une année sont organisés pour les candidats qui ne disposent
+<sup>1</sup> L'étudiant qui dispose des connaissances et aptitudes requises dans une discipline peut être dispensé de tout ou partie de l'enseignement correspondant.
 
-pas des connaissances suffisantes pour être admis en 1re année de l'Ecole de maturité ou de l'Ecole de
-culture générale pour adultes, ainsi que pour ceux qui souhaitent se préparer à l'admission à la
-formation menant à la maturité professionnelle.
-2 Des passages entre les cours préparatoires de l'Ecole de maturité et ceux de l'Ecole culture générale
+<sup>2</sup> L'étudiant au bénéfice d'une dispense de suivi des cours demeure tenu d'effectuer l'ensemble des évaluations de la discipline.
 
-sont possibles durant le 1er semestre de l'année scolaire, en fonction des résultats de l'étudiant.
+<sup>3</sup> Le directeur statue sur l'octroi de la dispense, sur préavis de l'enseignant en charge du cours.
 
-3
+###### Art. 19 Passage à l'issue de la 1<sup>re</sup> année de l'Ecole de culture générale pour adultes à l'Ecole de maturité pour adultes
 
-3 Le Département fixe les modalités ainsi que les conditions de réussite des cours préparatoires.
+<sup>1</sup> L'étudiant qui achève la 1<sup>re</sup> année de l'Ecole de culture générale pour adultes peut être admis en 1<sup>re</sup> année de l'Ecole de maturité pour adultes s'il remplit les conditions suivantes :
 
-Art. 11
+- a. ne pas répéter son année ni avoir suivi, même partiellement, la 1<sup>re</sup> année de l'Ecole de maturité pour adultes ;
+- b. avoir obtenu un bulletin annuel suffisant ;
+- c. avoir obtenu un total de 20 points à la fin de l'année scolaire dans les disciplines suivantes : français, mathématiques, anglais et deuxième langue nationale.
 
-Horaire des cours
+###### Art. 20 Passage à l'issue de la 3<sup>e</sup> année de l'École de culture générale pour adultes à l'École de maturité pour adultes
 
-1 Les cours sont en principe dispensés en fin de journée et le soir.
-2 La durée journalière des cours ne peut compter plus de quatre périodes.
-3 Le Département arrête la répartition horaire des disciplines pour toutes les voies de formation du
+<sup>1</sup> L'article 7 REM ne s'applique pas aux étudiants de l'Ecole de maturité pour adultes.
 
-GyPAd après consultation de la Conférence des directeurs des gymnases vaudois.
+###### Art. 21 Disciplines[^16]
 
-Art. 12
+<sup>1</sup> Pour le début de sa 2<sup>e</sup> année de formation, respectivement de sa 3<sup>e</sup> année en variante bimodale, l'étudiant choisit l'une des options spécifiques proposées.
 
-Plan d'études
+<sup>2</sup> Le directeur décide des options spécifiques et complémentaires proposées, puis de leur ouverture en fonction du nombre d'inscriptions.
 
-1 Le Département arrête le plan d'étude de chaque discipline sur proposition du répondant de file et sur
+###### Art. 21a Travail de maturité[^17]
 
-préavis du directeur.
+<sup>1</sup> Dans la variante bimodale, l'étudiant effectue, en 3<sup>e</sup> année, un travail de maturité qui donne lieu à une note de maturité en 4<sup>e</sup> année.
 
-Art. 13
+###### Art. 22 Nombre de notes[^18]
 
-Fréquentation des cours
+<sup>1</sup> Le nombre minimum de notes requis pour établir la note annuelle d'une discipline correspond, en principe, au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 2.
 
-1 L'étudiant est tenu de suivre tous les enseignements avec régularité et ponctualité.
-2 Un contrôle régulier des absences et des arrivées tardives des étudiants est effectué.
-3 L'étudiant n'est pas tenu de justifier ses absences, sous réserve de l'article 53 RGY.
-4 Lorsque le taux de présence aux cours est inférieur à 75%, le directeur peut, sur préavis du Conseil de
+###### Art. 23 Promotion annuelle[^19]
 
-l'étudiant, prononcer l'exclusion de l'étudiant ou lui interdire l'accès aux examens finaux. L'année ainsi
-interrompue est réputée échouée.
+<sup>1</sup> Pour qu'un bulletin soit suffisant au sens de l'article 13 alinéa 1 REM, l'étudiant doit remplir les conditions suivantes :
 
-Art. 14
+- a. obtenir un total des notes égal à au moins autant de fois 4 points qu'il y a de notes ;
+- b. obtenir au moins 16 points dans un groupe constitué des disciplines suivantes :
+  - 1. en 1<sup>re</sup> année : du français, de la deuxième langue nationale, de l'anglais et des mathématiques ;
+  - 2. en 2<sup>e</sup> année : du français, de la moyenne des moyennes des notes de la deuxième langue nationale et de l'anglais, arrondie à la note ou à la note au demi-point, des mathématiques et de l'option spécifique ;
+- c. ne pas avoir plus de quatre notes inférieures à 4.
 
-Réduction du montant de l'écolage
+<sup>2</sup> Dans la variante bimodale, pour qu'un bulletin soit suffisant au sens de l'article 13, alinéa 1 REM, l'étudiant doit remplir les conditions suivantes :
 
-1 Le montant de l'écolage est réduit d'un tiers pour les étudiants de moins de 25 ans dont les parents
+- a. obtenir un total des notes égal à au moins autant de fois 4 points qu'il y a de notes ;
+- b. en 2<sup>e</sup> et 3<sup>e</sup> année : obtenir au moins 16 points dans un groupe constitué des disciplines suivantes :
+  - 1. 2<sup>e</sup> année : du français, de la deuxième langue nationale, de l'anglais et des mathématiques ;
+  - 2. 3<sup>e</sup> année : du français, de la moyenne des moyennes de la deuxième langue nationale et de l'anglais arrondie à la note ou à la note au demi-point, des mathématiques et de l'option spécifique ;
+- c. ne pas avoir plus de quatre notes inférieures à 4.
 
-ont deux ou trois enfants à charge. Il est réduit de moitié lorsque les parents ont plus de trois enfants à
-charge.
-2 Pour les étudiants ayant eux-mêmes des enfants à charge, le montant de l'écolage est réduit selon les
+###### Art. 23a Redoublement[^20]
 
-mêmes règles que celles prévues à l'alinéa précédent.
+<sup>1</sup> Dans la variante bimodale, l'étudiant qui a déjà redoublé peut effectuer la 4<sup>e</sup> année une seconde fois.
 
-Chapitre II
-Art. 15
+###### Art. 24 Conditions lors du redoublement
 
-Ecole de maturité pour adultes
+<sup>1</sup> L'article 16 alinéa 1 REM ne s'applique pas à l'étudiant de l'Ecole de maturité pour adultes.
 
-Définition
+# Chapitre III Ecole de culture générale pour adultes
 
-1 L'Ecole de maturité pour adultes est une école à temps partiel du degré Secondaire II qui délivre le
+###### Art. 25 Définition
 
-certificat de maturité gymnasiale et le baccalauréat au terme du cursus d'études.
+<sup>1</sup> L'Ecole de culture générale pour adultes est une école à temps partiel du degré Secondaire II qui délivre le certificat d'école de culture générale et le certificat de maturité spécialisée dans une orientation de domaine professionnel précis au terme du cursus d'études.
 
-Art. 16
-1
+###### Art. 26 Durée de la formation[^21]
 
-Durée de la formation
+<sup>1</sup> A l'exception de l'année additionnelle, la formation pour adultes menant au certificat d'Ecole de culture générale dure trois ans.
 
-La formation pour adultes menant au certificat de maturité gymnasiale dure trois ans.
+<sup>2</sup> Sur demande écrite et motivée de l'étudiant, le directeur peut autoriser le fractionnement d'une année scolaire sur deux années consécutives. Dans ce cas, les résultats obtenus au terme de la première année sont pris en compte pour établir le bulletin annuel au terme de la seconde année du fractionnement.
 
-2 Sur demande écrite et motivée de l'étudiant, le directeur peut autoriser le fractionnement d'une année
+###### Art. 27 Organisation de la formation
 
-scolaire sur deux années consécutives. Dans ce cas, les résultats obtenus au terme de la première
-année sont pris en compte pour établir le bulletin annuel au terme de la seconde année du
-fractionnement.
+<sup>1</sup> Les deux premières années de la formation de l'Ecole de culture générale pour adultes sont consacrées à l'enseignement des disciplines fondamentales.
 
-4
+<sup>2</sup> La 3<sup>e</sup> année de la formation est consacrée à l'enseignement relatif au domaine professionnel choisi.
 
-Art. 17
+###### Art. 28 Domaines professionnels[^22]
 
-Admission
+<sup>1</sup> Le choix du domaine professionnel s'effectue durant la 2<sup>e</sup> année de la formation.
 
-1 Pour être admis à l'Ecole de maturité pour adultes, le candidat doit être au bénéfice d'un niveau de
+<sup>2</sup> L'étudiant qui répète la 3<sup>e</sup> année de la formation peut changer de domaine professionnel au début de l'année. Ce changement n'est pas autorisé en cas de répétition de l'année additionnelle.
 
-connaissances équivalent à celui atteint au terme de la scolarité obligatoire en voie prégymnasiale. Ce
-niveau est notamment réputé atteint lorsque le candidat a suivi et réussi les cours préparatoires à
-l'entrée en Ecole de maturité pour adultes.
-2 Le candidat détenteur d'un certificat de l'Ecole de culture générale ou d'un certificat de maturité
+<sup>3</sup> Le directeur décide de l'ouverture des domaines professionnels en fonction du nombre d'inscriptions.
 
-professionnelle peut être admis en 2e année de l'Ecole de maturité pour adultes.
+###### Art. 29 Admission[^23]
 
-3 A titre exceptionnel et sur demande écrite et motivée, un candidat peut être dispensé d'effectuer la 1re
+<sup>1</sup> Pour être admis à l'Ecole de culture générale pour adultes, le candidat doit être au bénéfice d'un niveau de connaissances équivalent à celui atteint au terme de la scolarité obligatoire en voie générale en niveau 2. Ce niveau est notamment réputé atteint lorsque le candidat a suivi et réussi les cours préparatoires à l'entrée en Ecole de culture générale pour adultes.
 
-année de l'Ecole de maturité pour adultes et être admis directement en 2e année, lorsqu'il bénéficie d'un
-niveau de connaissances avancé.
+<sup>2</sup> A titre exceptionnel et sur demande écrite et motivée, un candidat peut être dispensé d'effectuer la 1<sup>re</sup> année de l'Ecole de culture générale pour adultes et être admis directement en 2<sup>e</sup> année, lorsqu'il bénéficie d'un niveau avancé de connaissances.
 
-Art. 18
+<sup>3</sup> L'admission en 3<sup>e</sup> année de l'Ecole de culture générale pour adultes dans le cadre de l'année additionnelle fait en règle générale directement suite à l'obtention du certificat d'Ecole de culture générale. Une interruption de deux ans au maximum depuis l'obtention du certificat d'Ecole de culture générale peut être admise pour des justes motifs.
 
-Dispense de suivi des cours
+###### Art. 30 Prise en compte des acquis et dispense de suivi des cours
 
-1 L'étudiant qui dispose des connaissances et aptitudes requises dans une discipline peut être
+<sup>1</sup> L'étudiant qui dispose des connaissances et des aptitudes requises dans une discipline peut être dispensé de tout ou partie de l'enseignement ainsi que des épreuves et examens correspondants.
 
-dispensé de tout ou partie de l'enseignement correspondant.
+<sup>2</sup> Lorsque l'étudiant est dispensé d'effectuer les épreuves et les examens, la mention « dispensé » est inscrite sur les bulletins semestriels et annuels et la mention « acquis » sur le certificat de l'Ecole de culture générale pour adultes.
 
-2 L'étudiant au bénéfice d'une dispense de suivi des cours demeure tenu d'effectuer l'ensemble des
+<sup>3</sup> Le directeur statue sur l'octroi de la dispense, sur préavis de l'enseignant en charge du cours.
 
-évaluations de la discipline.
+###### Art. 31 Nombre de notes[^24]
 
-3 Le directeur statue sur l'octroi de la dispense, sur préavis de l'enseignant en charge du cours.
+<sup>1</sup> Le nombre minimum de notes requis pour établir la note annuelle d'une discipline correspond, en principe, au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 2.
 
-Art. 19
+###### Art. 32 Stage extrascolaire[^25]
 
-Passage à l'issue de la 1re année de l'Ecole de culture générale pour adultes à
-l'Ecole de maturité pour adultes
+<sup>1</sup> Le stage extrascolaire prévu à l'article 11 RECG est en principe réalisé au cours de la 2<sup>e</sup> ou de la 3<sup>e</sup> année.
 
-1 L'étudiant qui achève la 1re année de l'Ecole de culture générale pour adultes peut être admis en 1re
+<sup>2</sup> L'étudiant peut être dispensé d'effectuer le stage extrascolaire s'il justifie d'une expérience professionnelle préalable, en lien avec le domaine professionnel choisi, acquise avant son entrée en Ecole de culture générale pour adultes.
 
-année de l'Ecole de maturité pour adultes s'il remplit les conditions suivantes :
-a.
+<sup>3</sup> Le directeur statue sur l'octroi de la dispense.
 
-ne pas répéter son année ni avoir suivi, même partiellement, la 1re année de l'Ecole de maturité pour
-adultes ;
+###### Art. 33 Travail personnel
 
-b.
+<sup>1</sup> Le travail personnel s'effectue au cours du second semestre de la 2e année et du premier semestre de la 3e année.
 
-avoir obtenu un bulletin annuel suffisant ;
+###### Art. 34 Conditions lors du redoublement
 
-c.
+<sup>1</sup> L'article 16 alinéa 1 RECG ne s'applique pas à l'étudiant de l'Ecole de culture générale pour adultes.
 
-avoir obtenu un total de 20 points à la fin de l'année scolaire dans les disciplines suivantes : français,
-mathématiques, anglais et deuxième langue nationale.
+###### Art. 34a Redoublement de l'année additionnelle[^26]
 
-Art. 20
+<sup>1</sup> L'étudiant ayant redoublé au cours de la formation ayant conduit à l'obtention de son premier certificat d'Ecole de culture générale n'est pas autorisé à redoubler l'année additionnelle.
 
-Passage à l'issue de la 3e année de l'École de culture générale pour adultes à
-l'École de maturité pour adultes
+###### Art. 35 Passage de l'Ecole de maturité pour adultes à l'Ecole de culture générale pour adultes
 
-1 L'article 7 REM ne s'applique pas aux étudiants de l'Ecole de maturité pour adultes.
+<sup>1</sup> L'article 6 alinéa 2 lettre b RECG ne s'applique pas à l'étudiant de l'Ecole de maturité pour adultes.
 
-Art. 21
+###### Art. 36 Examens anticipés
 
-Disciplines
+<sup>1</sup> A la fin de la 2<sup>e</sup> année, des examens sont organisés dans les disciplines fondamentales suivantes :
 
-1 Pour le début de sa 2e année de formation, l'étudiant choisit l'une des options spécifiques proposées.
-2 Le directeur décide des options spécifiques et complémentaires proposées, puis de leur ouverture en
+- a. français : examens écrit et oral ;
+- b. deuxième langue nationale : examens écrit et oral ;
+- c. anglais : examens écrit et oral ;
+- d. mathématiques : examen écrit ;
+- e. histoire : examen oral.
 
-fonction du nombre d'inscriptions.
+<sup>2</sup> Les examens portent sur le programme des deux premières années de la formation.
 
-5
+###### Art. 37 Promotion en 3<sup>e</sup> année
 
-Art. 22
+<sup>1</sup> Pour être promu en 3<sup>e</sup> année, l'étudiant doit obtenir un bulletin annuel suffisant.
 
-Nombre de notes 1
+<sup>2</sup> Pour qu'un bulletin annuel soit suffisant, l'étudiant doit remplir les conditions suivantes :
 
-1 Le nombre minimum de notes requis pour établir la note annuelle d'une discipline correspond, en
+- a. obtenir un total des notes définitives égal à au moins autant de fois 4 points qu'il y a de notes ;
+- b. avoir une somme des écarts des notes insuffisantes (points négatifs) ne dépassant pas 2 points ;
+- c. ne pas avoir plus de trois notes inférieures à 4.
 
-principe, au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 2.
+<sup>3</sup> La Conférence des maîtres apprécie les cas limites ou les circonstances particulières, sur préavis du Conseil de l'étudiant.
 
-Art. 23
+###### Art. 38 Session de rattrapage en fin de 2<sup>e</sup> année
 
-Promotion annuelle
+<sup>1</sup> L'étudiant dont l'échec n'est dû qu'aux examens peut se présenter à une session de rattrapage dont les modalités sont fixées par le Département. Dans ce cas, seules les disciplines dont la note définitive est insuffisante font l'objet d'un examen. Les résultats des disciplines réussies restent acquis.
 
-1 Pour qu'un bulletin soit suffisant au sens de l'article 13 alinéa 1 REM, l'étudiant doit remplir les
+<sup>2</sup> La Conférence des maîtres apprécie les cas limites ou les circonstances particulières, sur préavis du Conseil de l'étudiant.
 
-conditions suivantes :
-a.
+###### Art. 39 Examens de 3<sup>e</sup> année
 
-obtenir un total des notes égal à au moins autant de fois 4 points qu'il y a de notes ;
+<sup>1</sup> A la fin de la 3<sup>e</sup> année, des examens sont organisés dans les disciplines en relation avec le domaine professionnel.
 
-b.
+###### Art. 40 Critères de réussite
 
-obtenir au moins 16 points dans un groupe constitué des disciplines suivantes :
+<sup>1</sup> Pour obtenir le certificat d'Ecole de culture générale pour adultes, l'étudiant doit remplir les conditions suivantes :
 
-c.
+- a. obtenir un total des notes égal à au moins autant de fois 4 points qu'il y a de notes ;
+- b. avoir une somme des écarts vers le bas par rapport à la note 4 (points négatifs) ne dépassant pas 2 points ;
+- c. avoir au maximum trois notes insuffisantes.
 
-1.
+###### Art. 41 Session de rattrapage en fin de 3<sup>e</sup> année
 
-en 1re année : du français, de la deuxième langue nationale, de l'anglais et des mathématiques ;
+<sup>1</sup> Au terme de la 3<sup>e</sup> année, l'étudiant dont l'échec n'est dû qu'aux examens des disciplines en relation avec le domaine professionnel peut se présenter à une session de rattrapage dont les modalités sont fixées par le Département. Dans ce cas, seules les disciplines dont la note définitive est insuffisante font l'objet d'un examen de rattrapage.
 
-2.
+# Chapitre IV Voie passerelle
 
-en 2e année : du français, de la moyenne des moyennes des notes de la deuxième langue
-nationale et de l'anglais, arrondie à la note ou à la demi-note, des mathématiques et de l'option
-spécifique ;
+###### Art. 42 Définition
 
-ne pas avoir plus de quatre notes inférieures à 4.
+<sup>1</sup> La Voie passerelle est un cursus à temps partiel du degré secondaire II, d'une durée d'une année, qui aboutit au certificat d'examen complémentaire pour l'admission aux Hautes écoles universitaires.
 
-Art. 24
-1
+###### Art. 43 Admission et titres
 
-Conditions lors du redoublement
+<sup>1</sup> Sont admissibles en Voie passerelle les candidats détenteurs d'un certificat de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse.
 
-L'article 16 alinéa 1 REM ne s'applique pas à l'étudiant de l'Ecole de maturité pour adultes.
+<sup>2</sup> Le directeur admet le candidat sur la base d'un dossier d'inscription et en fonction du nombre de places disponibles.
 
-Chapitre III
-Art. 25
+<sup>3</sup> Le Département peut fixer des conditions d'admission supplémentaires.
 
-Ecole de culture générale pour adultes
+###### Art. 44 Disciplines et domaines étudiés
 
-Définition
+<sup>1</sup> Les cours ont lieu dans les disciplines et domaines suivants :
 
-L'Ecole de culture générale pour adultes est une école à temps partiel du degré Secondaire II qui
-délivre le certificat d'école de culture générale et le certificat de maturité spécialisée dans une
-orientation de domaine professionnel précis au terme du cursus d'études.
-1
+- a. français ;
+- b. allemand ou anglais ou italien ;
+- c. mathématiques ;
+- d. sciences expérimentales (biologie, chimie et physique) ;
+- e. sciences humaines (géographie et histoire).
 
-Art. 26
+###### Art. 45 Examen complémentaire
 
-Durée de la formation
+<sup>1</sup> L'examen complémentaire se déroule en une seule session, au terme de l'année scolaire.
 
-1 La formation pour adultes menant au certificat de culture générale dure trois ans.
-2 Sur demande écrite et motivée de l'étudiant, le directeur peut autoriser le fractionnement d'une année
+<sup>2</sup> Tout étudiant suivant la Voie passerelle est tenu de se présenter à la session d'examen organisée au terme de l'année scolaire. Le directeur statue sur les exceptions dûment motivées.
 
-scolaire sur deux années consécutives. Dans ce cas, les résultats obtenus au terme de la première
-année sont pris en compte pour établir le bulletin annuel au terme de la seconde année du
-fractionnement.
+###### Art. 46 Critères de réussite
 
-Art. 27
+<sup>1</sup> Les critères de réussite de l'examen complémentaire sont fixés à l'article 11 de l'ordonnance du 2 février 2011 relative à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis aux hautes écoles universitaires[^3].
 
-Organisation de la formation
+###### Art. 47 Session de rattrapage[^27]
 
-1 Les deux premières années de la formation de l'Ecole de culture générale pour adultes sont
+<sup>1</sup> En cas d'échec à l'examen, les cours de la Voie passerelle ne peuvent en principe pas être répétés. Uniquement dans des cas de rigueur, le directeur peut consentir des exceptions, sur demande écrite et motivée de l'étudiant.
 
-consacrées à l'enseignement des disciplines fondamentales.
+<sup>2</sup> L'étudiant peut repasser une fois l'examen en cas d'échec, lors d'une session de rattrapage qui se déroule au mois d'août suivant la première tentative. Le directeur statue sur les exceptions dûment motivées.
 
-2 La 3e année de la formation est consacrée à l'enseignement relatif au domaine professionnel choisi.
+<sup>3</sup> Les disciplines pour lesquelles le candidat a obtenu au moins la note de 5.0 lors de la première tentative sont considérées comme acquises.
 
-1
+# Chapitre V Dispositions transitoires et finales
 
-Modifié par le règlement du 28.06.2023 entré en vigueur le 01.08.2023
+###### Art. 48 Dispositions transitoires
 
-6
+<sup>1</sup> Dès la rentrée scolaire 2022-2023, l'étudiant ayant commencé sa formation en Ecole de culture générale pour adultes à la rentrée scolaire 2021-2022 est soumis au présent règlement.
 
-Art. 28
+<sup>2</sup> Pour l'année scolaire 2022-2023, l'étudiant qui a commencé l'Ecole de culture générale pour adultes avant l'année scolaire 2021-2022 l'achève selon l'ancien droit.
 
-Domaines professionnels
+<sup>3</sup> Dès l'année scolaire 2023-2024, l'ensemble des étudiants de l'Ecole de culture générale pour adultes est soumis au présent règlement.
 
-1 Le choix du domaine professionnel s'effectue durant la 2e année de la formation.
-2 L'étudiant qui répète la 3e année de la formation peut changer de domaine professionnel au début de
+###### Art. 48a Dispositions transitoires de la modification du 5 novembre 2025[^28]
 
-l'année.
+<sup>1</sup> Les modifications de l'article 32 (stage extrascolaire) introduites par la révision du 5 novembre 2025 s'appliquent aux étudiants qui entament ou répètent leur 3<sup>e</sup> année de l'Ecole de culture générale pour adultes ou l'année additionnelle à compter de la rentrée scolaire 2027-2028. Les étudiants qui achèvent leur formation avant cette date sont soumis à l'ancien droit et ne sont pas soumis à l'obligation d'effectuer le stage extrascolaire.
 
-3 Le directeur décide de l'ouverture des domaines professionnels en fonction du nombre d'inscriptions.
+###### Art. 49 Entrée en vigueur
 
-Art. 29
+<sup>1</sup> Le Département en charge de la formation est chargé de l'exécution du présent règlement qui entre en vigueur le 1<sup>er</sup> août 2022.
 
-Admission
-
-1 Pour être admis à l'Ecole de culture générale pour adultes, le candidat doit être au bénéfice d'un
-
-niveau de connaissances équivalent à celui atteint au terme de la scolarité obligatoire en voie générale
-en niveau 2. Ce niveau est notamment réputé atteint lorsque le candidat a suivi et réussi les cours
-préparatoires à l'entrée en Ecole de culture générale pour adultes.
-2 A titre exceptionnel et sur demande écrite et motivée, un candidat peut être dispensé d'effectuer la 1re
-
-année de l'Ecole de culture générale pour adultes et être admis directement en 2e année, lorsqu'il
-bénéficie d'un niveau avancé de connaissances.
-
-Art. 30
-
-Prise en compte des acquis et dispense de suivi des cours
-
-1 L'étudiant qui dispose des connaissances et des aptitudes requises dans une discipline peut être
-
-dispensé de tout ou partie de l'enseignement ainsi que des épreuves et examens correspondants.
-
-2 Lorsque l'étudiant est dispensé d'effectuer les épreuves et les examens, la mention « dispensé » est
-
-inscrite sur les bulletins semestriels et annuels et la mention « acquis » sur le certificat de l'Ecole de
-culture générale pour adultes.
-3 Le directeur statue sur l'octroi de la dispense, sur préavis de l'enseignant en charge du cours.
-
-Art. 31
-
-Nombre de notes 1
-
-1 Le nombre minimum de notes requis pour établir la note annuelle d'une discipline correspond, en
-
-principe, au nombre de périodes d'enseignement hebdomadaires dans la discipline considérée, plus 2.
-
-Art. 32
-
-Stage extrascolaire
-
-1 L'étudiant de l'Ecole de culture générale pour adultes est dispensé d'effectuer le stage extrascolaire
-
-prévu par l'article 11 RECG.
-
-Art. 33
-
-Travail personnel
-
-1 Le travail personnel s'effectue au cours du second semestre de la 2e année et du premier semestre de
-
-la 3e année.
-
-Art. 34
-
-Conditions lors du redoublement
-
-1 L'article 16 alinéa 1 RECG ne s'applique pas à l'étudiant de l'Ecole de culture générale pour adultes.
-
-1
-
-Modifié par le règlement du 28.06.2023 entré en vigueur le 01.08.2023
-
-7
-
-Art. 35
-
-Passage de l'Ecole de maturité pour adultes à l'Ecole de culture générale pour
-adultes
-
-1 L'article 6 alinéa 2 lettre b RECG ne s'applique pas à l'étudiant de l'Ecole de maturité pour adultes.
-
-Art. 36
-
-Examens anticipés
-
-1 A la fin de la 2e année, des examens sont organisés dans les disciplines fondamentales suivantes :
-
-a.
-
-français : examens écrit et oral ;
-
-b.
-
-deuxième langue nationale : examens écrit et oral ;
-
-c.
-
-anglais : examens écrit et oral ;
-
-d.
-
-mathématiques : examen écrit ;
-
-e.
-
-histoire : examen oral.
-
-2 Les examens portent sur le programme des deux premières années de la formation.
-
-Art. 37
-
-Promotion en 3e année
-
-1 Pour être promu en 3e année, l'étudiant doit obtenir un bulletin annuel suffisant.
-2 Pour qu'un bulletin annuel soit suffisant, l'étudiant doit remplir les conditions suivantes :
-
-a.
-
-obtenir un total des notes définitives égal à au moins autant de fois 4 points qu'il y a de notes ;
-
-b.
-
-avoir une somme des écarts des notes insuffisantes (points négatifs) ne dépassant pas 2 points ;
-
-c.
-
-ne pas avoir plus de trois notes inférieures à 4.
-
-3 La Conférence des maîtres apprécie les cas limites ou les circonstances particulières, sur préavis du
-
-Conseil de l'étudiant.
-
-Art. 38
-
-Session de rattrapage en fin de 2e année
-
-1 L'étudiant dont l'échec n'est dû qu'aux examens peut se présenter à une session de rattrapage dont
-
-les modalités sont fixées par le Département. Dans ce cas, seules les disciplines dont la note définitive
-est insuffisante font l'objet d'un examen. Les résultats des disciplines réussies restent acquis.
-2 La Conférence des maîtres apprécie les cas limites ou les circonstances particulières, sur préavis du
-
-Conseil de l'étudiant.
-
-Art. 39
-
-Examens de 3e année
-
-1 A la fin de la 3e année, des examens sont organisés dans les disciplines en relation avec le domaine
-
-professionnel.
-
-8
-
-Art. 40
-
-Critères de réussite
-
-1 Pour obtenir le certificat d'Ecole de culture générale pour adultes, l'étudiant doit remplir les conditions
-
-suivantes :
-a.
-
-obtenir un total des notes égal à au moins autant de fois 4 points qu'il y a de notes ;
-
-b.
-
-avoir une somme des écarts vers le bas par rapport à la note 4 (points négatifs) ne dépassant pas 2
-points ;
-
-c.
-
-avoir au maximum trois notes insuffisantes.
-
-Art. 41
-
-Session de rattrapage en fin de 3e année
-
-1 Au terme de la 3e année, l'étudiant dont l'échec n'est dû qu'aux examens des disciplines en relation
-
-avec le domaine professionnel peut se présenter à une session de rattrapage dont les modalités sont
-fixées par le Département. Dans ce cas, seules les disciplines dont la note définitive est insuffisante
-font l'objet d'un examen de rattrapage.
-
-Chapitre IV
-Art. 42
-
-Voie passerelle
-
-Définition
-
-1 La Voie passerelle est un cursus à temps partiel du degré secondaire II, d'une durée d'une année, qui
-
-aboutit au certificat d'examen complémentaire pour l'admission aux Hautes écoles universitaires.
-
-Art. 43
-
-Admission et titres
-
-1 Sont admissibles en Voie passerelle les candidats détenteurs d'un certificat de maturité
-
-professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse.
-
-2 Le directeur admet le candidat sur la base d'un dossier d'inscription et en fonction du nombre de
-
-places disponibles.
-
-3 Le Département peut fixer des conditions d'admission supplémentaires.
-
-Art. 44
-
-Disciplines et domaines étudiés
-
-1 Les cours ont lieu dans les disciplines et domaines suivants :
-
-a.
-
-français ;
-
-b.
-
-allemand ou anglais ou italien ;
-
-c.
-
-mathématiques ;
-
-d.
-
-sciences expérimentales (biologie, chimie et physique) ;
-
-e.
-
-sciences humaines (géographie et histoire).
-
-Art. 45
-
-Examen complémentaire
-
-1 L'examen complémentaire se déroule en une seule session, au terme de l'année scolaire.
-
-9
-
-2 Tout étudiant suivant la Voie passerelle est tenu de se présenter à la session d'examen organisée au
-
-terme de l'année scolaire. Le directeur statue sur les exceptions dûment motivées.
-
-Art. 46
-
-Critères de réussite
-
-1 Les critères de réussite de l'examen complémentaire sont fixés à l'article 11 de l'ordonnance du 2
-
-février 2011 relative à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de
-maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être
-admis aux hautes écoles universitaires[K].
-[K]
-
-Ordonnance du 02.02.2011 relative à l'examen complémentaire permettant aux titulaires d'un
-certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au
-niveau suisse d'être admis aux hautes écoles universitaires (RS 413.14)
-
-Art. 47
-
-Session de rattrapage
-
-1 En cas d'échec à l'examen, les cours de la Voie passerelle ne peuvent en principe pas être répétés. Le
-
-directeur peut consentir des exceptions, sur demande écrite et motivée de l'étudiant.
-
-2 L'étudiant peut repasser une fois l'examen en cas d'échec, lors d'une session de rattrapage qui se
-
-déroule au mois d'août suivant la première tentative. Le directeur statue sur les exceptions dûment
-motivées.
-3 Les disciplines pour lesquelles le candidat a obtenu au moins la note de 5.0 lors de la première
-
-tentative sont considérées comme acquises.
-
-Chapitre V
-Art. 48
-
-Dispositions transitoires et finales
-
-Dispositions transitoires
-
-1 Dès la rentrée scolaire 2022-2023, l'étudiant ayant commencé sa formation en Ecole de culture
-
-générale pour adultes à la rentrée scolaire 2021-2022 est soumis au présent règlement.
-
-2 Pour l'année scolaire 2022-2023, l'étudiant qui a commencé l'Ecole de culture générale pour adultes
-
-avant l'année scolaire 2021-2022 l'achève selon l'ancien droit.
-
-3 Dès l'année scolaire 2023-2024, l'ensemble des étudiants de l'Ecole de culture générale pour adultes
-
-est soumis au présent règlement.
-
-Art. 49
-
-Entrée en vigueur
-
-1 Le Département en charge de la formation est chargé de l'exécution du présent règlement qui entre en
-
-vigueur le 1er août 2022.
-
-10
+[^1]: Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
+[^2]: Ordonnance du 15.02.1995 sur la reconnaissance des certificats de maturité gymnasiale, RS 413.11
+[^3]: Ordonnance du 02.02.2011 relative à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis aux hautes écoles universitaires (RS 413.14)
+[^4]: Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
+[^5]: Règlement du 06.07.2022 de l'École de maturité (BLV 412.12.1)
+[^6]: Règlement du 06.07.2022 de l'École de culture générale (BLV 413.05.1)
+[^7]: Règlement de la CDIP du 25.10.2018 concernant la reconnaissance des certificats délivrés par les écoles de culture générale
+[^8]: Règlement de la CDIP du 16.01.1995 sur la reconnaissance des certificats de maturité gymnasiale
+[^9]: Voir l'organigramme de l'Etat de Vaud
+[^10]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 1; entrée en vigueur au 01.08.2025)
+[^11]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 1; entrée en vigueur au 01.08.2025)
+[^12]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 1-2; entrée en vigueur au 01.08.2025)
+[^13]: Historique: Modif. 2 du 05.11.2025 (Abrogation Al. 2; entrée en vigueur au 01.08.2025)
+[^14]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 3; entrée en vigueur au 01.08.2025)
+[^15]: Historique: Modif. 2 du 05.11.2025 (Introduction Al. 2; entrée en vigueur au 01.08.2025)
+[^16]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 1; entrée en vigueur au 01.08.2025)
+[^17]: Historique: Modif. 2 du 05.11.2025 (Introduction tArt; entrée en vigueur au 01.08.2025; Introduction Al. 1; entrée en vigueur au 01.08.2025; Introduction Art. 21a; entrée en vigueur au 01.08.2025)
+[^18]: Historique: Modif. 1 du 28.06.2023 (Modification Al. 1; entrée en vigueur au 01.08.2023)
+[^19]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 1, b, 2; entrée en vigueur au 01.08.2025; Introduction Al. 2; entrée en vigueur au 01.08.2025)
+[^20]: Historique: Modif. 2 du 05.11.2025 (Introduction Art. 23a; entrée en vigueur au 01.08.2025)
+[^21]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 1; entrée en vigueur au 01.08.2025)
+[^22]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 2; entrée en vigueur au 01.08.2025)
+[^23]: Historique: Modif. 2 du 05.11.2025 (Introduction Al. 3; entrée en vigueur au 01.08.2025)
+[^24]: Historique: Modif. 1 du 28.06.2023 (Modification Al. 1; entrée en vigueur au 01.08.2023)
+[^25]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 1; entrée en vigueur au 01.08.2025; Introduction Al. 2-3; entrée en vigueur au 01.08.2025)
+[^26]: Historique: Modif. 2 du 05.11.2025 (Introduction Art. 34a; entrée en vigueur au 01.08.2025)
+[^27]: Historique: Modif. 2 du 05.11.2025 (Modification Al. 1; entrée en vigueur au 01.08.2025)
+[^28]: Historique: Modif. 2 du 05.11.2025 (Introduction Art. 48a; entrée en vigueur au 01.08.2025)
