@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Accordo multilaterale del 27 gennaio 2016 tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese"
 lang: "it"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2017-785-20250601-it-xml.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2017-785-20250801-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo multilaterale <br>tra autorità competenti concernente lo scambio <br>di
 
 Concluso il 27 gennaio 2016<br>Approvato dall’Assemblea federale il 16 giugno 2017[^1]<br>Entrato in vigore il 1° dicembre 2017
 
-(Stato 1° giugno 2025)
+(Stato 1° agosto 2025)
 
 Considerato che le Giurisdizioni dei firmatari dell’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese («Accordo») sono le Parti della Convenzione sulla reciproca assistenza amministrativa in materia fiscale o della stessa Convenzione sulla reciproca assistenza amministrativa in materia fiscale così come emendata dal Protocollo («Convenzione»)[^2] oppure i territori compresi da questa Convenzione o che hanno firmato o espresso la loro intenzione di firmare la Convenzione e riconosciuto che la Convenzione deve essere in vigore ed effettiva nei loro confronti prima che vi sia il primo scambio automatico delle rendicontazioni Paese per Paese;
 
@@ -148,7 +148,7 @@ Salvo se stabilito diversamente nell’Accordo, il Segretariato dell’Organo di
 
 Fatto in francese e in inglese, entrambi i testi facenti ugualmente fede.
 
-Campo d’applicazione il 1° aprile 2025
+Campo d’applicazione il 1° agosto 2025
 
 La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese verso gli Stati e i territori seguenti conformemente al paragrafo 2 della sezione 8 del presente Accordo:
 
@@ -249,7 +249,7 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Svezia | 1° gennaio 2018** |
 | Thailandia | 1° gennaio 2023 |
 | Trinidad e Tobago | 1° gennaio 2025* |
-| Tunisia | 1° gennaio 2018* |
+| Tunisia | 1° gennaio 2024 |
 | Turchia | 1° gennaio 2019 |
 | Turks e Caicos, Isole | 1° gennaio 2018* |
 | Ucraina | 1° gennaio 2024 |
