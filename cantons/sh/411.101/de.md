@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.101"
 title: "Verordnung des Erziehungsrates betreffend die Schulordnung der Primar- und Orientierungsschulen des Kantons Schaffhausen"
 lang: "de"
-version: "2023-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/411.101/versions/949/show_as_json"
+version: "2025-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/411.101/versions/1990/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14261"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Erziehungsrates betreffend die Schulordnung der Primar- und Orientierungsschulen des Kantons Schaffhausen
 
-Vom 31.03.1988 (Stand 01.08.2023)
+Vom 31.03.1988 (Stand 01.08.2025)
 
 Der Erziehungsrat des Kantons Schaffhausen,
 
@@ -155,6 +155,11 @@ beschliesst:
 
 <sup>3</sup> Über die Dispensation eines Schülers von einzelnen Lektionen oder Fächern im Zusammenhang mit einer Entlastung für Leistungssportler befindet die Schulbehörde bzw. Schulleitung auf Gesuch hin nach Abklärung und auf Antrag des Turninspektorates.
 
+<sup>4</sup> Schülerinnen und Schüler, die am Förderprogramm «Junge Talente Musik» teilnehmen, haben nach Rücksprache mit der Schulbehörde bzw. Schulleitung Anrecht auf \*
+
+- a) wiederkehrende Dispensationen im Umfang von zwei Wochenlektionen;
+- b) partielle Dispensationen insbesondere für Konzerte, Projekte, Wettbewerbe oder individuelles Üben für wichtige Vorspiele.
+
 ###### § 17 Massnahmen gegen Schüler
 
 <sup>1</sup> Liegt der Grund für eine unentschuldigte Absenz beim Schüler, so ist nach § 7 und 8 vorzugehen.
@@ -232,6 +237,7 @@ Abl. 1988, S. 291
 | 24.05.2017 | 01.08.2017 | § 20 Abs. 1 | geändert | Abl. 2017, S. 1003 |
 | 27.06.2018 | 01.08.2018 | § 7 Abs. 2 | geändert | Abl. 2018, S. 1152 |
 | 14.12.2022 | 01.08.2023 | § 14a Abs. 1 | geändert | Abl. 2022, S. 2378 |
+| 14.05.2025 | 01.08.2025 | § 16 Abs. 4 | eingefügt | 2025-09 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -262,6 +268,7 @@ Abl. 1988, S. 291
 | § 14a | 09.11.2005 | 01.12.2005 | eingefügt | Abl. 2005, S. 1563 |
 | § 14a Abs. 1 | 14.12.2022 | 01.08.2023 | geändert | Abl. 2022, S. 2378 |
 | § 16 | 24.05.2017 | 01.08.2017 | totalrevidiert | Abl. 2017, S. 1003 |
+| § 16 Abs. 4 | 14.05.2025 | 01.08.2025 | eingefügt | 2025-09 |
 | § 18 | 25.06.2014 | 01.08.2014 | totalrevidiert | Abl. 2014, S. 966 |
 | § 18 Abs. 1 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1003 |
 | § 18 Abs. 1, b) | 25.06.2014 | 01.08.2014 | aufgehoben | Abl. 2014, S. 966 |
