@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Ordinanza del 30 novembre 1992 sulle foreste (Ofo)"
 short: "OFo"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20250101-it-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20250801/it/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20250801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle foreste
 
 (OFo)
 
-del 30 novembre 1992 (Stato 1° gennaio 2025)
+del 30 novembre 1992 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -196,46 +196,78 @@ L’autorizzazione è rilasciata solo se:
 
 # Capitolo 3: Protezione dalle catastrofi naturali
 
-###### Art. 15 Documenti di base
+###### Art. 15[^31] Gestione dei rischi legati a catastrofi naturali
+
+<sup>1</sup> I Cantoni riducono i rischi legati a catastrofi naturali a un livello accettabile e li limitano nel lungo termine, rilevando e valutando i dati di base necessari nonché pianificando i provvedimenti in modo integrale e attuandoli; in tale ambito, prendono segnatamente in considerazione le conseguenze dei cambiamenti climatici e l’evoluzione dell’utilizzo del territorio.
+
+<sup>2</sup> Nella pianificazione integrale occorre coinvolgere le cerchie interessate, combinare i provvedimenti in maniera ottimale e ponderare gli interessi, in particolare quelli connessi alla gestione delle foreste, alla protezione della natura e del paesaggio, alla sistemazione dei corsi d’acqua, all’agricoltura e alla pianificazione del territorio.
+
+###### Art. 16[^32] Dati di base
 
 <sup>1</sup>
 
-I Cantoni elaborano i documenti di base per la protezione dalle catastrofi naturali. Essi:
+L’UFAM elabora i dati di base di interesse nazionale per la protezione dalle catastrofi naturali. A tale scopo:
 
-- a. tengono inventari riguardanti opere e installazioni importanti per la protezione dalle catastrofi naturali (catasto delle opere di protezione);
-- b. documentano gli eventi dannosi (catasto degli eventi) e, se necessario, analizzano gli eventi dannosi di maggiore entità;
-- c. allestiscono carte dei pericoli e pianificazioni d’emergenza in caso di eventi dannosi e le aggiornano periodicamente.[^31]
+- a. rileva i dati riguardanti la protezione dalle catastrofi naturali;
+- d. tiene un inventario delle misure cofinanziate dalla Confederazione;
+- c. analizza gli eventi;
+- d. allestisce panoramiche.
 
-<sup>2</sup> Nell’elaborazione dei documenti di base, i Cantoni tengono conto dei lavori svolti dai servizi specializzati della Confederazione e delle loro direttive tecniche.
+<sup>2</sup>
 
-<sup>3</sup> I Cantoni tengono conto dei documenti di base in ogni attività d’incidenza territoriale, segnatamente nella pianificazione direttrice e d’utilizzazione.
+I Cantoni elaborano i dati di base per la protezione dalle catastrofi naturali sul loro territorio. A tale scopo:
 
-<sup>4</sup> Su richiesta, i Cantoni mettono i documenti di base a disposizione dell’UFAM e li rendono accessibili al pubblico in forma adeguata..[^32]
+- a. documentano e analizzano gli eventi;
+- b. documentano e valutano le opere di protezione;
+- c. tengono un catasto degli eventi e delle opere di protezione;
+- d. registrano pericoli e rischi;
+- e. allestiscono valutazioni dei pericoli e panoramiche dei rischi;
+- f. allestiscono pianificazioni globali e, se del caso, pianificazioni di livello superiore.
 
-###### Art. 16 Servizi di preallarme
+<sup>3</sup> Designano le zone di pericolo.
 
-<sup>1</sup> Se la protezione della vita umana o di beni materiali considerevoli lo esige, i Cantoni istituiscono servizi di preallarme. Essi provvedono all’allestimento e alla gestione delle pertinenti stazioni di misurazione e sistemi d’informazione.
+<sup>4</sup> Tengono conto dei dati di base rilevati dalla Confederazione e dei suoi aiuti all’esecuzione.
 
-<sup>2</sup> Nell’istituzione e nella gestione dei servizi di preallarme, i Cantoni tengono conto dei lavori svolti dai servizi specializzati della Confederazione e delle loro direttive tecniche.
+<sup>5</sup> Presentano periodicamente all’UFAM le panoramiche dei rischi e le pianificazioni globali conformemente alle disposizioni.
 
-<sup>3</sup> I Cantoni provvedono affinché i dati delle stazioni di misurazione e dei sistemi d’informazione siano messi a disposizione dell’UFAM, se quest’ultimo li richiede, e resi accessibili al pubblico in forma adeguata.[^33]
+## <sup>6</sup> Mettono gratuitamente a disposizione di tutti gli interessati i dati di base elaborati.
 
-###### Art. 17 Premunizione di zone soggette a catastrofi naturali (art. 19 LFo)
+###### Art. 17[^33] Provvedimenti di pianificazione del territorio
 
 <sup>1</sup>
 
-La premunizione di zone soggette a catastrofi naturali comprende:
+I Cantoni tengono conto delle zone di pericolo e dei rischi nei piani direttori e di utilizzazione nonché nelle altre attività d’incidenza territoriale. Nelle zone di pericolo, assicurano in particolare:
 
-- a. provvedimenti selvicolturali;
-- b. provvedimenti edilizi per impedire danni causati da valanghe e, eccezionalmente, l’istallazione d’impianti per lo stacco preventivo di valanghe;
-- c. provvedimenti concomitanti negli alvei, in relazione alla conservazione della foresta (sistemazione idraulico-forestale);
-- d. opere contro frane e scoscendimenti di terreno, corrispondenti drenaggi nonché provvedimenti di protezione contro l’erosione;
-- e. opere contro la caduta di pietre o massi, incluse le opere di contenimento ed eccezionalmente il brillamento preventivo di materiale pericolante;
-- f. spostamento d’edifici ed impianti minacciati in luoghi sicuri.
+- a. una limitazione dei rischi in caso di azzonamenti, aumento della densità edificatoria e cambiamento di destinazione di una zona, come pure nel rilascio di permessi di costruzione per edifici e impianti;
+- b. una riduzione dei rischi inaccettabili attraverso il cambiamento di destinazione di una zona, la diminuzione della densità edificatoria e il dezonamento o lo spostamento in luoghi sicuri di costruzioni e impianti minacciati.
 
-<sup>2</sup> I lavori vanno combinati possibilmente con provvedimenti selvicolturali e di bioingegneria.
+<sup>2</sup> Nei loro piani direttori e di utilizzazione, definiscono gli spazi liberi in cui possono verificarsi catastrofi naturali, in modo da proteggere altre zone. Negli spazi liberi il rischio deve essere limitato attraverso il tipo e il grado di utilizzazione.
 
-<sup>3</sup> I Cantoni provvedono ad assicurare una pianificazione integrale che tenga conto segnatamente degli interessi di gestione della foresta, di protezione della natura e del paesaggio, della sistemazione dei corsi d’acqua, dell’agricoltura e della pianificazione del territorio.
+###### Art. 17a[^34] Provvedimenti organizzativi
+
+I Cantoni adottano provvedimenti organizzativi per salvare vite umane e limitare l’entità dei danni in caso di evento. A tale scopo:
+
+- a. assicurano che vengano allestiti i piani d’intervento, che gli organi di condotta e le forze d’intervento civili li conoscano, e che si tengano le relative esercitazioni;
+- b. assicurano che gli organi di condotta e le forze d’intervento civili ricevano una consulenza specializzata per la preparazione e la gestione di catastrofi naturali;
+- c. allestiscono e gestiscono i dispositivi di allarme necessari a proteggere gli insediamenti e le vie di comunicazione da catastrofi naturali;
+- d. adottano provvedimenti tecnici per supportare le forze d’intervento nella gestione di catastrofi naturali.
+
+###### Art. 17b[^35] Provvedimenti biologici e tecnici e aree di ritenzione
+
+<sup>1</sup>
+
+I Cantoni adottano provvedimenti biologici e tecnici per limitare il rischio di catastrofi naturali. Questi provvedimenti comprendono:
+
+- a. la delimitazione della foresta di protezione e la realizzazione di foreste con funzione protettiva nonché la cura dei popolamenti giovani;
+- b. provvedimenti selvicolturali;
+- c. provvedimenti edilizi per prevenire danni causati da valanghe e installazione di impianti per lo stacco preventivo di valanghe;
+- d. opere contro la caduta di sassi o massi, incluse le opere di contenimento, e lo sgombero di materiale pericolante;
+- e. opere contro frane e scoscendimenti di terreno, corrispondenti drenaggi nonché provvedimenti di protezione contro l’erosione;
+- f. provvedimenti concomitanti negli alvei, in relazione alla conservazione della foresta (opere forestali per la correzione dei torrenti).
+
+<sup>2</sup> Progettano nuove opere e impianti di protezione resistenti. Verificano la capacità di sovraccarico e la sicurezza del sistema di opere e impianti di protezione esistenti, adeguandole se necessario.
+
+<sup>3</sup> Designano aree di ritenzione che danno diritto a indennità, nelle quali, mediante provvedimenti di protezione, le catastrofi naturali vengono convogliate e fatte defluire, in modo da caricare tali aree con maggiore frequenza o intensità e proteggere così altre zone.
 
 # Capitolo 4: Cura ed utilizzazione della foresta
 
@@ -263,8 +295,7 @@ Nel caso di pianificazioni d’importanza sovraziendale, i Cantoni provvedono af
 - a. sia informata sugli scopi e sul decorso della pianificazione;
 - b. possa partecipare adeguatamente;
 - c. possa prenderne visione.
-
-<sup>4</sup> Nei loro piani direttori, i Cantoni tengono conto dei risultati d’incidenza territoriale della pianificazione forestale.[^34]
+- [tab] <sup>4</sup> Nei loro piani direttori, i Cantoni tengono conto dei risultati d’incidenza territoriale della pianificazione forestale.[^36]
 
 ###### Art. 19 Provvedimenti selvicolturali (art. 20 LFo)
 
@@ -274,7 +305,7 @@ Nel caso di pianificazioni d’importanza sovraziendale, i Cantoni provvedono af
 
 I provvedimenti di cura dei popolamenti giovani comprendono:
 
-- a.[^35] la cura del novelleto e delle spessine, come pure il dirado delle perticaie al fine di ottenere popolamenti adatti alle condizioni stazionali, resistenti e capaci di adattarsi ai cambiamenti;
+- a.[^37] la cura del novelleto e delle spessine, come pure il dirado delle perticaie al fine di ottenere popolamenti adatti alle condizioni stazionali, resistenti e capaci di adattarsi ai cambiamenti;
 - b. i provvedimenti specifici alla cura del novellame nella foresta giardinata e nelle altre foreste a più strati, nella foresta cedua composta o semplice come pure nel margine stratificato della foresta;
 - c. i provvedimenti di protezione contro i danni causati dalla selvaggina;
 - d. la costruzione di sentieri nelle zone di difficile accesso.
@@ -326,9 +357,9 @@ L’autorizzazione è rilasciata se:
 - a. il materiale di riproduzione forestale è idoneo alla coltura e la sua provenienza è attestata da certificato ufficiale; o
 - b. l’importatore dichiara per scritto che il materiale di riproduzione forestale è utilizzato esclusivamente fuori della foresta.
 
-<sup>2bis</sup> Per l’autorizzazione dell’importazione di materiale di riproduzione forestale geneticamente modificato si applicano le disposizioni dell’ordinanza del 10 settembre 2008[^36] sull’emissione deliberata nell’ambiente; in questi casi sono tenute in considerazione pure le disposizioni della presente ordinanza.[^37]
+<sup>2bis</sup> Per l’autorizzazione dell’importazione di materiale di riproduzione forestale geneticamente modificato si applicano le disposizioni dell’ordinanza del 10 settembre 2008[^38] sull’emissione deliberata nell’ambiente; in questi casi sono tenute in considerazione pure le disposizioni della presente ordinanza.[^39]
 
-<sup>3</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC)[^38] emana disposizioni concernenti la stesura di documenti d’esportazione di materiale di riproduzione forestale.
+<sup>3</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC)[^40] emana disposizioni concernenti la stesura di documenti d’esportazione di materiale di riproduzione forestale.
 
 ###### Art. 23 Gestione aziendale (art. 24 LFo)
 
@@ -346,15 +377,15 @@ L’autorizzazione è rilasciata se:
 
 ## Sezione 3: Impiego di Sostanze pericolose per l’ambiente
 
-###### Art. 25[^39]
+###### Art. 25[^41]
 
-L’impiego eccezionale di sostanze pericolose per l’ambiente nelle foreste è retto dall’ordinanza del 18 maggio 2005[^40] sulla riduzione dei rischi inerenti ai prodotti chimici.
+L’impiego eccezionale di sostanze pericolose per l’ambiente nelle foreste è retto dall’ordinanza del 18 maggio 2005[^42] sulla riduzione dei rischi inerenti ai prodotti chimici.
 
-###### Art. 26 e 27[^41]
+###### Art. 26 e 27[^43]
 
 ## Sezione 4: Prevenzione e riparazione dei danni alla foresta
 
-###### Art. 28[^42] Principi (art. 26 LFo)
+###### Art. 28[^44] Principi (art. 26 LFo)
 
 <sup>1</sup>
 
@@ -363,9 +394,9 @@ Per danni alla foresta si intendono danni che possono mettere in grave pericolo 
 - a. eventi naturali quali tempeste, incendi o siccità;
 - b. organismi nocivi quali determinati virus, batteri, vermi, insetti, funghi o piante.
 
-<sup>2</sup> La vigilanza e la lotta contro gli organismi nocivi particolarmente pericolosi è disciplinata dall’ordinanza del 31 ottobre 2018[^43] sulla salute dei vegetali.[^44]
+<sup>2</sup> La vigilanza e la lotta contro gli organismi nocivi particolarmente pericolosi è disciplinata dall’ordinanza del 31 ottobre 2018[^45] sulla salute dei vegetali.[^46]
 
-###### Art. 29[^45] Prevenzione e riparazione dei danni alla foresta (art. 27 cpv. 1 LFo)
+###### Art. 29[^47] Prevenzione e riparazione dei danni alla foresta (art. 27 cpv. 1 LFo)
 
 I Cantoni provvedono a prevenire e a riparare i danni alla foresta in particolare mediante:
 
@@ -373,7 +404,7 @@ I Cantoni provvedono a prevenire e a riparare i danni alla foresta in particolar
 - b. provvedimenti per la riduzione del carico fisico sul suolo;
 - c. provvedimenti di vigilanza e di lotta contro gli organismi nocivi allo scopo di eliminarli, di contenerli o di limitare i danni.
 
-###### Art. 30[^46] Competenze della Confederazione (art. 26 cpv. 3 e 27a cpv. 2 LFo)
+###### Art. 30[^48] Competenze della Confederazione (art. 26 cpv. 3 e 27a cpv. 2 LFo)
 
 <sup>1</sup> L’UFAM provvede alle basi per la prevenzione e la riparazione dei danni alla foresta. Coordina i provvedimenti di portata intercantonale e li stabilisce, se necessario.
 
@@ -393,15 +424,15 @@ L’Istituto federale di ricerca per la foresta, la neve e il paesaggio (FNP) ad
 
 <sup>1</sup> Se si producono danni causati dalla selvaggina nonostante la regolazione degli effettivi, si stabilisce un relativo piano di prevenzione.
 
-<sup>2</sup> Il piano di prevenzione comprende provvedimenti forestali, provvedimenti venatori e provvedimenti per migliorare e acquietare gli spazi vitali, nonché un controllo dell’efficacia dei provvedimenti assunti.[^47]
+<sup>2</sup> Il piano di prevenzione comprende provvedimenti forestali, provvedimenti venatori e provvedimenti per migliorare e acquietare gli spazi vitali, nonché un controllo dell’efficacia dei provvedimenti assunti.[^49]
 
 <sup>3</sup> Il piano di prevenzione costituisce parte integrante della pianificazione forestale.
 
-# Capitolo 5: Formazione e documenti di base[^48]
+# Capitolo 5: Formazione e documenti di base[^50]
 
-## Sezione 1: Formazione e formazione continua[^49]
+## Sezione 1: Formazione e formazione continua[^51]
 
-###### Art. 32[^50] Formazione e formazione continua sul piano teorico e pratico (art. 29 cpv. 1 e 2 LFo)
+###### Art. 32[^52] Formazione e formazione continua sul piano teorico e pratico (art. 29 cpv. 1 e 2 LFo)
 
 <sup>1</sup> L’UFAM, in collaborazione con le scuole universitarie, i Cantoni e altre organizzazioni interessate, provvede al mantenimento delle conoscenze e delle capacità acquisite durante gli studi, come pure all’introduzione d’innovazioni teoriche e pratiche.
 
@@ -413,7 +444,7 @@ I Cantoni offrono un numero sufficiente di posti per la formazione continua sul 
 - b. promuovere le competenze dirigenziali e le conoscenze amministrative;
 - c. essere certificata da un attestato che provi le competenze e le conoscenze acquisite.
 
-###### Art. 33[^51] Personale forestale (art. 29 cpv. 4 e 51 cpv. 2 LFo)
+###### Art. 33[^53] Personale forestale (art. 29 cpv. 4 e 51 cpv. 2 LFo)
 
 <sup>1</sup>
 
@@ -422,9 +453,9 @@ I Cantoni curano:
 - a. la formazione professionale superiore dei forestali e gestiscono le scuole specializzate superiori necessarie a tale scopo;
 - b. la formazione professionale continua del personale forestale in collaborazione con le organizzazioni competenti del mondo del lavoro.
 
-<sup>2</sup> Prima dell’emanazione o dell’approvazione di prescrizioni sulla formazione dei forestali ai sensi degli articoli 19 capoverso 1, 28 capoverso 2 e 29 capoverso 3 della legge del 13 dicembre 2002[^52] sulla formazione professionale è consultato l’UFAM.
+<sup>2</sup> Prima dell’emanazione o dell’approvazione di prescrizioni sulla formazione dei forestali ai sensi degli articoli 19 capoverso 1, 28 capoverso 2 e 29 capoverso 3 della legge del 13 dicembre 2002[^54] sulla formazione professionale è consultato l’UFAM.
 
-###### Art. 34[^53] Sicurezza sul lavoro (art. 21a e 30 LFo)
+###### Art. 34[^55] Sicurezza sul lavoro (art. 21a e 30 LFo)
 
 <sup>1</sup> In collaborazione con organizzazioni specializzate, i Cantoni provvedono affinché alla manodopera forestale non qualificata siano offerti corsi per migliorare la sicurezza durante i lavori di raccolta del legname nella foresta.
 
@@ -432,17 +463,17 @@ I Cantoni curano:
 
 ###### Art. 35 Coordinazione e documentazione (art. 29 cpv. 1 LFo)
 
-<sup>1</sup> ...[^54]
+<sup>1</sup> ...[^56]
 
 <sup>2</sup> L’UFAM gestisce un servizio centrale di coordinazione e documentazione per la formazione forestale.
 
 ## Sezione 2: ...
 
-###### Art. 36 e 37[^55]
+###### Art. 36 e 37[^57]
 
-## Sezione 3:[^56] Rilevamenti
+## Sezione 3:[^58] Rilevamenti
 
-###### Art. 37a[^57] (art. 33 e 34 LFo)
+###### Art. 37a[^59] (art. 33 e 34 LFo)
 
 <sup>1</sup> L’UFAM è competente per i rilevamenti dei dati sulle foreste.
 
@@ -457,7 +488,7 @@ In collaborazione con l’FNP, rileva:
 
 <sup>4</sup> L’UFAM informa le autorità e la popolazione in merito ai rilevamenti.
 
-## Sezione 4:[^58] Promozione del legno
+## Sezione 4:[^60] Promozione del legno
 
 ###### Art. 37b Vendita e utilizzazione del legno derivante da produzione sostenibile (art. 34a LFo)
 
@@ -473,9 +504,9 @@ In collaborazione con l’FNP, rileva:
 
 <sup>2</sup> Per la valutazione della sostenibilità del legno e dei prodotti in legno occorre tenere conto delle linee guida e delle raccomandazioni esistenti, come quelle, ad esempio, emanate dalla Conferenza di coordinamento degli organi della costruzione e degli immobili dei committenti pubblici.
 
-# Capitolo 6:[^59] Aiuti finanziari (senza crediti d’investimento) e indennità
+# Capitolo 6:[^61] Aiuti finanziari (senza crediti d’investimento) e indennità
 
-## Sezione 1: Disposizioni generali[^60]
+## Sezione 1: Disposizioni generali[^62]
 
 (art. 35 LFo)
 
@@ -490,68 +521,100 @@ Gli aiuti finanziari e le indennità della Confederazione sono accordati soltant
 - e. il coordinamento con i pubblici interessi di altri settori è garantito;
 - f. la manutenzione successiva è garantita.
 
-###### Art. 38a[^61] Costi computabili
+###### Art. 38a[^63] Costi computabili
 
-<sup>1</sup> Per le indennità di cui all’articolo 39 capoversi 1 e 2 e all’articolo 40 capoverso 1 lettera c sono computabili unicamente i costi effettivamente sostenuti e strettamente necessari per adempiere in modo adeguato il compito sussidiabile. Vi rientrano le spese per la progettazione, l’acquisto del terreno, l’esecuzione e la terminazione.
+<sup>1</sup> Per le indennità sono imputabili soltanto i costi effettivamente sostenuti e strettamente necessari per adempiere in modo adeguato il compito sussidiabile.
 
-<sup>2</sup> Non sono computabili in particolare le tasse e le imposte nonché i costi che possono essere addossati a terzi che, in modo determinante, sono usufruttuari o responsabili di danni.
+<sup>2</sup>
+
+Per le indennità di cui agli articoli 39 capoversi 1 e 2 e 40 capoverso 1 lettera c, sono computabili i costi relativi a:
+
+- a. l’elaborazione dei dati di base e la pianificazione dei provvedimenti;
+- b. l’esecuzione e l’attuazione;
+- c. l’acquisto di terreni, le servitù nonché l’espropriazione formale e materiale;
+- d. la terminazione.
+
+<sup>3</sup>
+
+Non sono imputabili per le indennità di cui all’articolo 39 capoversi 1 e 2 in particolare:
+
+- a. gli emolumenti dovuti;
+- b. i costi che possono essere trasferiti ai responsabili dei danni;
+- c. i costi per la creazione di valori aggiunti rilevanti che derivano dalle misure, indipendentemente dalla protezione da catastrofi naturali;
+- d. i costi per i provvedimenti che apportano alle strade nazionali un miglioramento della protezione contro le piene e che sono già coperti dalla partecipazione ai costi dell’Ufficio federale delle strade;
+- e. i costi per le spese amministrative.
+
+<sup>4</sup>
+
+Non sono computabili per le indennità di cui all’articolo 40 capoverso 1 lettera c e capoverso 3 in particolare:
+
+- a. gli emolumenti dovuti;
+- b. i costi che possono essere trasferiti a terzi che, in modo determinante, sono beneficiari o responsabili dei danni.
 
 ## Sezione 2: Provvedimenti
 
-###### Art. 39[^62] Protezione da catastrofi naturali (art. 36 LFo)
+###### Art. 39[^64] Protezione da catastrofi naturali
 
 <sup>1</sup>
 
-Le indennità per i provvedimenti e per l’allestimento dei documenti di base sui pericoli sono di norma accordate globalmente. L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interessato ed è stabilito in base:
+Le indennità per l’acquisizione di dati di base e per i provvedimenti sono accordate globalmente fatta eccezione per il capoverso 2. L’ammontare delle indennità globali è stabilito tra l’UFAM e il Cantone interessato nel quadro degli accordi programmatici in base a:
 
-- a. al potenziale di pericolo e di danno;
-- b. all’entità e alla qualità dei provvedimenti e della pianificazione.
+- a. il rischio di catastrofi naturali;
+- b. l’entità, l’efficacia e la qualità dei provvedimenti.
 
 <sup>2</sup>
 
 Le indennità possono essere accordate nel singolo caso se i provvedimenti:
 
 - a. interessano più di un Cantone;
-- b. riguardano zone protette od oggetti registrati in inventari nazionali;
+- b. riguardano zone protette od oggetti iscritti in inventari nazionali;
 - c. richiedono una valutazione tecnica particolarmente complessa o specifica a causa delle possibili alternative o per altri motivi; oppure
 - d. non erano prevedibili.
 
-<sup>3</sup>
+<sup>3</sup> Il contributo per i costi computabili dell’acquisizione di dati di base è del 50 per cento.
 
-I contributi ai costi dei provvedimenti secondo il capoverso 2 sono compresi tra il 35 e il 45 per cento e sono stabiliti in base:
+<sup>4</sup>
 
-- a. al potenziale di pericolo e di danno;
-- b. al grado di attuazione di un esame completo dei rischi;
-- c. all’entità e alla qualità dei provvedimenti e della pianificazione.
+Il contributo per i costi dei provvedimenti è compreso tra il 35 e il 45 per cento ed è stabilito in funzione di:
 
-<sup>4</sup> Qualora un Cantone debba adottare provvedimenti di protezione straordinari e particolarmente onerosi, segnatamente in seguito a danni causati dal maltempo, il contributo della Confederazione secondo il capoverso 3 può, in via eccezionale, essere aumentato sino a un massimo del 65 per cento dei costi dei provvedimenti.
+- a. il grado di attuazione dei dati di base;
+- b. l’entità, l’efficacia e la qualità dei provvedimenti.
 
 <sup>5</sup>
 
+Qualora un Cantone debba adottare provvedimenti di protezione straordinari e particolarmente onerosi contro le catastrofi naturali, segnatamente in seguito a danni causati dal maltempo, il contributo di cui al capoverso 4 può, in via eccezionale, essere aumentato del 20 per cento. Il contributo è stabilito in base a:
+
+- a. la necessità dei provvedimenti a seguito di una situazione straordinaria;
+- b. il notevole onere finanziario a carico del Cantone interessato in relazione ai provvedimenti di protezione contro i pericoli naturali;
+- c. la visione d’insieme della pianificazione.
+
+<sup>6</sup>
+
 Non è accordata alcuna indennità per:
 
-- a.[^63]
-  provvedimenti necessari per proteggere costruzioni e impianti che al momento della loro realizzazione:
-  - 1. sono stati edificati in zone già delimitate quali pericolose o in regioni notoriamente pericolose, e
-  - 2. non erano necessariamente legati a tale ubicazione;
-- b. provvedimenti volti a proteggere costruzioni e impianti turistici come teleferiche, sciovie, piste da sci e sentieri che si trovano al di fuori degli insediamenti.
+- a. provvedimenti volti a proteggere opere e impianti che al momento della loro realizzazione sono stati edificati in zone di pericolo già designate o in aree notoriamente pericolose e che non erano necessariamente vincolati a tale ubicazione;
+- b. provvedimenti volti a proteggere costruzioni e impianti turistici come teleferiche, sciovie, piste da sci o sentieri che si trovano al di fuori degli insediamenti;
+- c. l’attuazione dei dati di base e dei provvedimenti nei piani direttori e di utilizzazione nonché nelle altre attività d’incidenza territoriale;
+- d. l’esercizio di provvedimenti tecnici per interventi d’emergenza e le spese di organi di condotta e forze d’intervento coperte dal mandato di base;
+- e. l’esercizio di provvedimenti tecnici;
+- f. l’elaborazione di strumenti di lavoro, direttive e linee guida cantonali.
 
-###### Art. 40 Foresta di protezione[^64] (art. 37 LFo)
+###### Art. 40 Foresta di protezione[^65] (art. 37 LFo)
 
 <sup>1</sup>
 
-L’ammontare delle indennità globali destinate a provvedimenti necessari per garantire la funzione della foresta di protezione è stabilito in base:[^65]
+L’ammontare delle indennità globali destinate a provvedimenti necessari per garantire la funzione della foresta di protezione è stabilito in base:[^66]
 
 - a. al potenziale di pericolo e di danno;
-- b.[^66] al numero di ettari di foresta di protezione da curare;
-- c.[^67] all’entità e alla pianificazione dell’infrastruttura necessaria per la cura della foresta di protezione;
+- b.[^67] al numero di ettari di foresta di protezione da curare;
+- c.[^68] all’entità e alla pianificazione dell’infrastruttura necessaria per la cura della foresta di protezione;
 - d. alla qualità della fornitura della prestazione.
 
 <sup>2</sup> L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interessato.
 
-<sup>3</sup> Il contributo, accordato tramite decisione formale, ai progetti scaturiti da eventi naturali eccezionali ammonta al massimo al 40 per cento dei costi ed è stabilito in base al capoverso 1 lettere a, c e d.[^68]
+<sup>3</sup> Il contributo, accordato tramite decisione formale, ai progetti scaturiti da eventi naturali eccezionali ammonta al massimo al 40 per cento dei costi ed è stabilito in base al capoverso 1 lettere a, c e d.[^69]
 
-###### Art. 40a[^69] Provvedimenti contro i danni alla foresta al di fuori della foresta di protezione (art. 37a LFo)
+###### Art. 40a[^70] Provvedimenti contro i danni alla foresta al di fuori della foresta di protezione (art. 37a LFo)
 
 <sup>1</sup>
 
@@ -565,7 +628,7 @@ L’ammontare delle indennità globali destinate a provvedimenti per la prevenzi
 
 <sup>3</sup> Le indennità possono essere accordate singolarmente se i provvedimenti non erano prevedibili e sono particolarmente onerosi. Il contributo ammonta al massimo al 40 per cento dei costi ed è stabilito in base al capoverso 1 lettere a e c.
 
-###### Art. 40b[^70] Indennità per costi (art. 37b LFo)
+###### Art. 40b[^71] Indennità per costi (art. 37b LFo)
 
 <sup>1</sup> Un’indennità può essere versata nei casi di rigore se singoli hanno subito un pregiudizio particolarmente grave e non si può ragionevolmente pretendere che essi abbiano a sopportare il danno da sé.
 
@@ -575,17 +638,17 @@ L’ammontare delle indennità globali destinate a provvedimenti per la prevenzi
 
 <sup>4</sup> La Confederazione rimborsa ai Cantoni, nel quadro delle indennità globali di cui all’articolo 40*a*, dal 35 al 50 per cento delle spese cagionate dal versamento delle indennità.
 
-###### Art. 41 Diversità biologica nella foresta (art. 38 cpv. 1 LFo)[^71]
+###### Art. 41 Diversità biologica nella foresta (art. 38 cpv. 1 LFo)[^72]
 
 <sup>1</sup>
 
 L’ammontare degli aiuti finanziari globali destinati a provvedimenti che contribuiscono alla conservazione e al miglioramento della diversità biologica nella foresta è stabilito in base:
 
 - a. al numero di ettari occupati da riserve forestali da delimitare e da curare;
-- b.[^72] ...
+- b.[^73] ...
 - c. al numero di ettari occupati da spazi vitali, in particolare da margini forestali che servono per l’interconnessione;
 - d. all’entità e alla qualità dei provvedimenti di promozione delle specie animali e vegetali che devono essere conservate in maniera prioritaria per la diversità biologica;
-- e.[^73] al numero di ettari di superficie da delimitare al di fuori delle riserve forestali con un’alta percentuale di soprassuolo vecchio e di legno morto o con sufficienti alberi che presentano caratteristiche di particolare valore per la biodiversità nella foresta (alberi-biotopo);
+- e.[^74] al numero di ettari di superficie da delimitare al di fuori delle riserve forestali con un’alta percentuale di soprassuolo vecchio e di legno morto o con sufficienti alberi che presentano caratteristiche di particolare valore per la biodiversità nella foresta (alberi-biotopo);
 - f. al numero di ettari occupati da superfici coltivate secondo forme tradizionali di gestione forestale da curare, come i pascoli alberati, le foreste cedue composte e semplici e le selve;
 - g. alla qualità della fornitura della prestazione.
 
@@ -593,26 +656,26 @@ L’ammontare degli aiuti finanziari globali destinati a provvedimenti che contr
 
 <sup>3</sup> Gli aiuti finanziari possono essere accordati soltanto se la protezione delle superfici ecologiche di cui al capoverso 1 lettere a e c–f è assicurata mediante contratti o altre soluzioni adeguate.
 
-<sup>4</sup> ...[^74]
+<sup>4</sup> ...[^75]
 
-###### Art. 42[^75]
+###### Art. 42[^76]
 
-###### Art. 43 Gestione forestale (art. 38a LFo)[^76]
+###### Art. 43 Gestione forestale (art. 38a LFo)[^77]
 
 <sup>1</sup>
 
-L’ammontare degli aiuti finanziari globali destinati a provvedimenti volti a migliorare la redditività della gestione forestale è stabilito:[^77]
+L’ammontare degli aiuti finanziari globali destinati a provvedimenti volti a migliorare la redditività della gestione forestale è stabilito:[^78]
 
-- a.[^78] per le basi della pianificazione cantonale: secondo l’estensione della superficie forestale cantonale e della superficie forestale presa in considerazione nella pianificazione o in un’analisi dell’effetto dei provvedimenti;
-- b.[^79] per il miglioramento delle condizioni di gestione delle aziende dell’economia forestale: in base all’entità e alla qualità dei provvedimenti di ottimizzazione previsti e attuati dal Cantone;
+- a.[^79] per le basi della pianificazione cantonale: secondo l’estensione della superficie forestale cantonale e della superficie forestale presa in considerazione nella pianificazione o in un’analisi dell’effetto dei provvedimenti;
+- b.[^80] per il miglioramento delle condizioni di gestione delle aziende dell’economia forestale: in base all’entità e alla qualità dei provvedimenti di ottimizzazione previsti e attuati dal Cantone;
 - c. per il deposito di legname in caso di sovrapproduzione straordinaria: in base alla quantità di legname che il mercato non è al momento in grado di assorbire;
 - d. in base alla qualità della fornitura della prestazione;
-- e.[^80] per la promozione della formazione professionale degli operai forestali: secondo il numero delle giornate di corso frequentate presso un organizzatore di corsi riconosciuto dalla Confederazione;
-- f.[^81] per la formazione pratica degli operatori forestali con un titolo universitario: secondo il numero delle giornate di formazione frequentate;
-- g.[^82] per la cura dei popolamenti giovani: secondo il numero di ettari di popolamenti giovani da curare;
-- h.[^83] per l’adeguamento mirato dei popolamenti forestali alle condizioni climatiche in mutamento: secondo il numero di ettari di superficie interessati da provvedimenti;
-- i.[^84] per la produzione di materiale di riproduzione forestale: secondo l’infrastruttura e l’equipaggiamento degli essicatoi forestali nonché il numero delle specie arboree importanti per la diversità genetica nelle piantagioni da seme;
-- j.[^85] per l’adattamento o il ripristino di strutture di raccordo: secondo il numero di ettari di superficie forestale raccordata.
+- e.[^81] per la promozione della formazione professionale degli operai forestali: secondo il numero delle giornate di corso frequentate presso un organizzatore di corsi riconosciuto dalla Confederazione;
+- f.[^82] per la formazione pratica degli operatori forestali con un titolo universitario: secondo il numero delle giornate di formazione frequentate;
+- g.[^83] per la cura dei popolamenti giovani: secondo il numero di ettari di popolamenti giovani da curare;
+- h.[^84] per l’adeguamento mirato dei popolamenti forestali alle condizioni climatiche in mutamento: secondo il numero di ettari di superficie interessati da provvedimenti;
+- i.[^85] per la produzione di materiale di riproduzione forestale: secondo l’infrastruttura e l’equipaggiamento degli essicatoi forestali nonché il numero delle specie arboree importanti per la diversità genetica nelle piantagioni da seme;
+- j.[^86] per l’adattamento o il ripristino di strutture di raccordo: secondo il numero di ettari di superficie forestale raccordata.
 
 <sup>2</sup> L’ammontare degli aiuti finanziari globali è negoziato tra l’UFAM e il Cantone interessato.
 
@@ -624,19 +687,19 @@ Gli aiuti finanziari globali per il miglioramento delle condizioni di gestione d
 - b. è utilizzata e smistata congiuntamente una quantità di legname significativa dal punto di vista economico; e
 - c. è tenuta una contabilità commerciale.
 
-<sup>4</sup> Gli aiuti finanziari globali per la cura dei popolamenti giovani e per l’adeguamento mirato dei popolamenti forestali alle condizioni climatiche in mutamento sono accordati solo se i relativi provvedimenti soddisfano i requisiti della selvicoltura naturalistica.[^86]
+<sup>4</sup> Gli aiuti finanziari globali per la cura dei popolamenti giovani e per l’adeguamento mirato dei popolamenti forestali alle condizioni climatiche in mutamento sono accordati solo se i relativi provvedimenti soddisfano i requisiti della selvicoltura naturalistica.[^87]
 
-<sup>5</sup> Gli aiuti finanziari globali per la produzione di materiale di riproduzione forestale sono accordati solo se è stato presentato un progetto di costruzione o un piano di gestione approvato dal Cantone, corredato di preventivo e garanzia del finanziamento.[^87]
+<sup>5</sup> Gli aiuti finanziari globali per la produzione di materiale di riproduzione forestale sono accordati solo se è stato presentato un progetto di costruzione o un piano di gestione approvato dal Cantone, corredato di preventivo e garanzia del finanziamento.[^88]
 
 ###### Art. 44 Promovimento della formazione professionale (art. 39 LFo)
 
-<sup>1</sup> ...[^88]
+<sup>1</sup> ...[^89]
 
 <sup>2</sup> A titolo di compensazione per i costi professionali della formazione pratica in loco del personale forestale, la Confederazione accorda aiuti finanziari nel singolo caso sotto forma di importi forfettari pari al 10 per cento dei costi di formazione delle scuole forestali e dei corsi.
 
 <sup>3</sup> Per l’allestimento di materiale didattico destinato al personale forestale, la Confederazione accorda aiuti finanziari nel singolo caso sino a un massimo del 50 per cento dei costi riconosciuti.
 
-<sup>4</sup> ...[^89]
+<sup>4</sup> ...[^90]
 
 ###### Art. 45 Ricerca e sviluppo (art. 31 LFo)
 
@@ -705,7 +768,7 @@ L’UFAM sospende totalmente o in parte i pagamenti rateali nel corso del progra
 
 <sup>3</sup> Se impianti o installazioni per i quali sono stati accordati aiuti finanziari o indennità sono sottratti al loro scopo, l’UFAM può esigere che il Cantone ordini, entro un termine adeguato, la cessazione della sottrazione allo scopo o il suo annullamento.
 
-<sup>4</sup> Se le lacune non sono colmate o la sottrazione allo scopo non cessa o non è annullata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 1990[^90] sui sussidi (LSu).
+<sup>4</sup> Se le lacune non sono colmate o la sottrazione allo scopo non cessa o non è annullata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 1990[^91] sui sussidi (LSu).
 
 ## Sezione 4: Procedura per la concessione di indennità o aiuti finanziari nel singolo caso
 
@@ -727,7 +790,7 @@ L’UFAM sospende totalmente o in parte i pagamenti rateali nel corso del progra
 
 <sup>1</sup> Se, nonostante un’intimazione, il beneficiario di indennità o aiuti finanziari assegnati non esegue i provvedimenti previsti o lo fa solo in modo parziale, le indennità o gli aiuti finanziari non sono pagati o sono ridotti.
 
-<sup>2</sup> Se sono stati pagati aiuti finanziari o indennità e il beneficiario, nonostante un’intimazione, non esegue la misura prevista o lo fa solo in modo insufficiente, la restituzione è retta dall’articolo 28 LSu[^91].
+<sup>2</sup> Se sono stati pagati aiuti finanziari o indennità e il beneficiario, nonostante un’intimazione, non esegue la misura prevista o lo fa solo in modo insufficiente, la restituzione è retta dall’articolo 28 LSu[^92].
 
 <sup>3</sup> Se impianti o installazioni per i quali sono stati accordati indennità o aiuti finanziari sono sottratti al loro scopo, l’UFAM esigere che il Cantone ordini la cessazione della sottrazione allo scopo o il suo annullamento, stabilendo un termine adeguato.
 
@@ -756,11 +819,11 @@ Crediti d’investimento sono concessi se:
 
 <sup>3</sup> Il richiedente deve esaurire le proprie capacità finanziarie e avvalersi delle prestazioni ricevute da terzi.
 
-<sup>4</sup> I crediti d’investimento non devono essere cumulati con crediti secondo la legge federale del 23 marzo 1962[^92] sui crediti agricoli d’investimento e gli aiuti per la conduzione aziendale agricola o secondo la legge federale del 28 giugno 1974[^93] sull’aiuto agli investimenti nelle regioni montane.
+<sup>4</sup> I crediti d’investimento non devono essere cumulati con crediti secondo la legge federale del 23 marzo 1962[^93] sui crediti agricoli d’investimento e gli aiuti per la conduzione aziendale agricola o secondo la legge federale del 28 giugno 1974[^94] sull’aiuto agli investimenti nelle regioni montane.
 
 <sup>5</sup> I Cantoni non ricevono alcun credito per i propri investimenti.
 
-<sup>6</sup> ...[^94]
+<sup>6</sup> ...[^95]
 
 ###### Art. 61 Crediti federali
 
@@ -768,7 +831,7 @@ Crediti d’investimento sono concessi se:
 
 <sup>2</sup> Il Cantone notifica annualmente all’UFAM le proprie occorrenze per l’anno successivo.
 
-<sup>3</sup> I mezzi a disposizione sono ripartiti in base al fabbisogno.[^95]
+<sup>3</sup> I mezzi a disposizione sono ripartiti in base al fabbisogno.[^96]
 
 ###### Art. 62 Domande (art. 40 cpv. 3 LFo)
 
@@ -791,7 +854,7 @@ Alla domanda si allegano:
 I crediti d’investimento sono concessi:
 
 - a. come crediti di costruzione sino a concorrenza dell’80 per cento dei costi di costruzione;
-- b.[^96] per il finanziamento dei costi residui di provvedimenti secondo gli articoli 39, 40 e 43.
+- b.[^97] per il finanziamento dei costi residui di provvedimenti secondo gli articoli 39, 40 e 43.
 - c. per l’acquisto di veicoli, macchine e attrezzi forestali, sino a concorrenza dell’80 per cento dei costi;
 - d. per la costruzione di impianti per l’esercizio forestale, sino a concorrenza dell’80 per cento dei costi.
 
@@ -814,7 +877,7 @@ Il rimborso inizia:
 
 <sup>4</sup> Il debitore può, in ogni tempo e senza previa disdetta, rimborsare il mutuo parzialmente o interamente.
 
-<sup>5</sup> ...[^97]
+<sup>5</sup> ...[^98]
 
 <sup>6</sup> Il rimborso di crediti o rate d’ammortamento esigibili sono addebitati di un interesse moratorio del 5 per cento.
 
@@ -826,17 +889,17 @@ Il rimborso inizia:
 
 <sup>1</sup> Il DATEC è autorizzato a svolgere autonomamente le pratiche concernenti l’esecuzione della LFo.
 
-<sup>2</sup> Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono in tal ambito anche la presente ordinanza. La collaborazione dell’UFAM e dei Cantoni è retta dall’articolo 49 capoverso 2 LFo; sono salve le disposizioni legali sull’obbligo di tutela del segreto.[^98]
+<sup>2</sup> Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono in tal ambito anche la presente ordinanza. La collaborazione dell’UFAM e dei Cantoni è retta dall’articolo 49 capoverso 2 LFo; sono salve le disposizioni legali sull’obbligo di tutela del segreto.[^99]
 
 ###### Art. 66 Esecuzione da parte dei Cantoni (art. 50 LFo)
 
 <sup>1</sup> I Cantoni emanano le disposizioni d’esecuzione della LFo e della presente ordinanza entro cinque anni dall’entrata in vigore della legge.
 
-<sup>2</sup> Essi comunicano all’UFAM le disposizioni e le decisioni in merito ai dissodamenti.[^99]
+<sup>2</sup> Essi comunicano all’UFAM le disposizioni e le decisioni in merito ai dissodamenti.[^100]
 
-###### Art. 66a[^100] Geoinformazione
+###### Art. 66a[^101] Geoinformazione
 
-L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^101] sulla geoinformazione.
+L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^102] sulla geoinformazione.
 
 ## Sezione 2: Diritto previgente; abrogazione e modificazione
 
@@ -844,16 +907,16 @@ L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi 
 
 Sono abrogati:
 
-- a. l’ordinanza del 1° ottobre 1965[^102] concernente l’alta vigilanza della Confederazione sulla polizia delle foreste;
-- b. l’ordinanza del 23 maggio 1973[^103] concernente l’eleggibilità dei funzionari forestali superiori;
-- c. l’ordinanza del 28 novembre 1988[^104] sui provvedimenti straordinari per la conservazione della foresta;
-- d. gli articoli 2–5 dell’ordinanza del 16 ottobre 1956[^105] sulla protezione delle foreste;
-- e. il decreto del Consiglio federale del 16 ottobre 1956[^106] concernente la provenienza e l’utilizzazione delle sementi forestali e delle piante forestali;
-- f. l’ordinanza del 22 giugno 1970[^107] sui crediti forestali d’investimento nelle regioni di montagna.
+- a. l’ordinanza del 1° ottobre 1965[^103] concernente l’alta vigilanza della Confederazione sulla polizia delle foreste;
+- b. l’ordinanza del 23 maggio 1973[^104] concernente l’eleggibilità dei funzionari forestali superiori;
+- c. l’ordinanza del 28 novembre 1988[^105] sui provvedimenti straordinari per la conservazione della foresta;
+- d. gli articoli 2–5 dell’ordinanza del 16 ottobre 1956[^106] sulla protezione delle foreste;
+- e. il decreto del Consiglio federale del 16 ottobre 1956[^107] concernente la provenienza e l’utilizzazione delle sementi forestali e delle piante forestali;
+- f. l’ordinanza del 22 giugno 1970[^108] sui crediti forestali d’investimento nelle regioni di montagna.
 
 ###### Art. 68 Modificazioni
 
-...[^108]
+...[^109]
 
 ## Sezione 3: Entrata in vigore
 
@@ -863,15 +926,19 @@ Sono abrogati:
 
 <sup>2</sup> Gli articoli 60 a 64 e 67 lettera f entrano in vigore il 1° gennaio 1994.
 
-# Disposizione transitoria della modifica del 2 febbraio 2000[^109]
+###### Art. 70[^110] Disposizione transitoria
+
+I Cantoni presentano per la prima volta all’UFAM entro il 1° dicembre 2031 le panoramiche dei rischi e le pianificazioni globali ai sensi dell’articolo 16 capoverso 2 lettere e ed f.
+
+# Disposizione transitoria della modifica del 2 febbraio 2000[^111]
 
 Le domande di dissodamento per le opere di competenza cantonale, pendenti il 1° gennaio 2000, sono giudicate in base al diritto previgente.
 
-# Disposizione transitoria della modifica del 17 agosto 2016[^110]
+# Disposizione transitoria della modifica del 17 agosto 2016[^112]
 
-<sup>1</sup> Invece dei criteri di cui all’articolo 40*a* capoverso 1, l’ammontare delle indennità destinate a provvedimenti contro i danni alla foresta al di fuori della foresta di protezione realizzati prima del 31 dicembre 2028 può essere stabilito in funzione dell’entità e della qualità dei provvedimenti.[^111]
+<sup>1</sup> Invece dei criteri di cui all’articolo 40*a* capoverso 1, l’ammontare delle indennità destinate a provvedimenti contro i danni alla foresta al di fuori della foresta di protezione realizzati prima del 31 dicembre 2028 può essere stabilito in funzione dell’entità e della qualità dei provvedimenti.[^113]
 
-<sup>2</sup> L’ammontare degli aiuti finanziari per le strutture di raccordo adattate o ripristinate prima del 31 dicembre 2024 può essere stabilito in base all’entità e alla qualità dei provvedimenti invece che secondo i criteri di cui all’articolo 43 capoverso 1 lettera j.[^112]
+<sup>2</sup> L’ammontare degli aiuti finanziari per le strutture di raccordo adattate o ripristinate prima del 31 dicembre 2024 può essere stabilito in base all’entità e alla qualità dei provvedimenti invece che secondo i criteri di cui all’articolo 43 capoverso 1 lettera j.[^114]
 
 Allegato
 
@@ -879,111 +946,113 @@ Allegato
 [^2]: RS 814.01
 [^3]: RU 1993 706
 [^4]: RS 700
-[^5]: Nuovo testo giusta il n. II 17 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani), in vigore dal 1° mar. 2000 (RU 2000 703).
+[^5]: Nuovo testo giusta la cifra II n. 17 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani), in vigore dal 1° mar. 2000 (RU 2000 703).
 [^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^7]: Nuova espr. giusta n. I 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427). Di detta mod.è stato tenuto conto in tutto il presente testo.
-[^8]: Nuovo testo giusta il n. II 17 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^9]: Introdotto dal n. II 17 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani), in vigore dal 1° mar. 2000 (RU 2000 703).
-[^10]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
-[^11]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
-[^12]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
-[^13]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
+[^7]: Nuova espr. giusta cifra I n. 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427). Di detta mod.è stato tenuto conto in tutto il presente testo.
+[^8]: Nuovo testo giusta la cifra II n. 17 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^9]: Introdotto dalla cifra II n. 17 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani), in vigore dal 1° mar. 2000 (RU 2000 703).
+[^10]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
+[^11]: Introdotto dalla cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
+[^12]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
+[^13]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
 [^14]: RS 451
 [^15]: [RU 1977 1962, 1983 1942, 1996 3264, 1998 788, 2010 1593 all. n. 2. RU 2017 2815 art. 11]. Vedi ora l’O del 29 mar. 2017 (RS 451.11).
 [^16]: [CS 1 3; RU 1988 352]. Questa disp. corrisponde ora all’art. 78 cpv. 5 della Cost. federale del 18 apr. 1999 (RS 101).
-[^17]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
-[^18]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1983).
+[^17]: Introdotto dalla cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
+[^18]: Abrogato dalla cifra I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1983).
 [^19]: RU 1993 706
-[^20]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^21]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
-[^22]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
-[^23]: Introdotta dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
-[^24]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
-[^25]: Nuovo testo giusta il n. II 61 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^26]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
-[^27]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
+[^20]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^21]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
+[^22]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
+[^23]: Introdotta dalla cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
+[^24]: Introdotto dalla cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
+[^25]: Nuovo testo giusta la cifra II n. 61 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^26]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
+[^27]: Introdotto dalla cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
 [^28]: RS 700
-[^29]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 294).
-[^30]: Introdotta dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
-[^31]: Nuovo testo giusta il n. I 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427).
-[^32]: Introdotto dal n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (RU 2007 5823). Nuovo testo giusta l’all. 2 n. 13 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^33]: Introdotto dal n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (RU 2007 5823). Nuovo testo giusta l’all. 2 n. 13 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^34]: Introdotto dal n. I 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
-[^35]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^36]: RS 814.911
-[^37]: Introdotto dall’art. 51 n. 3 dell’O del 28 feb. 2001 sulla protezione dei vegetali (RU 2001 1191). Nuovo testo giusta l’all. 5 n. 16 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-[^38]: Nuova espr. giusta n. I 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427). Di detta mod.è stato tenuto conto in tutto il presente testo.
-[^39]: Nuovo testo giusta il n. II 21 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della L sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005 2695).
-[^40]: RS 814.81
-[^41]: Abrogati dal n. II 21 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della L sui prodotti chimici, con effetto dal 1° ago. 2005 (RU 2005 2695).
-[^42]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^43]: RS 916.20
-[^44]: Nuovo testo giusta l’all. 8 n. 7 dell’O del 31 ott. 2018 sulla protezione dei vegetali da organismi nocivi particolarmente pericolosi, in vigore dal 1° gen. 2020 (RU 2018 4209).
-[^45]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^46]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^47]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^48]: Nuovo testo giusta l’all. 2 n. 13 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^49]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2018 (RU 2016 3215).
-[^50]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2018 (RU 2016 3215).
-[^51]: Nuovo testo giusta l’all. n. II 2 dell’O del 19 nov. 2003 sulla formazione professionale, in vigore dal 1° gen. 2004 (RU 2003 5047).
-[^52]: RS 412.10
-[^53]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^54]: Abrogato dal n. I 7.4 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
-[^55]: Abrogati dal n. I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2018 (RU 2016 3215).
-[^56]: Introdotta dall’all. 2 n. 13 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^57]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^58]: Introdotta dal n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^59]: Nuovo testo giusta il n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^60]: Nuovo testo giusta il n. I 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427).
-[^61]: Introdotto dal n. I 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427).
-[^62]: Nuovo testo giusta il n. I 3 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
-[^63]: Nuovo testo giusta il n. I 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427).
-[^64]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^65]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^66]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^67]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^68]: Introdotta dal n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^69]: Introdotto dal n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^70]: Introdotto dal n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^71]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^72]: Abrogata dal n. I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2017 (RU 2016 3215).
-[^73]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^74]: Abrogato dal n. I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2017 (RU 2016 3215).
-[^75]: Abrogato dal n. I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2017 (RU 2016 3215).
-[^76]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^77]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^78]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^79]: Nuovo testo giusta il n. I 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427).
-[^80]: Introdotta dal n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^81]: Introdotta dal n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^82]: Introdotta dal n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^83]: Introdotta dal n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^84]: Introdotta dal n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^85]: Introdotta dal n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^86]: Introdotto dal n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^87]: Introdotto dal n. I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
-[^88]: Abrogato dal n. I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2017 (RU 2016 3215).
-[^89]: Abrogato dal n. I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2017 (RU 2016 3215).
-[^90]: RS 616.1
+[^29]: Nuovo testo giusta la cifra I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 294).
+[^30]: Introdotta dalla cifra I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1983).
+[^31]: Nuovo testo giusta l’all. n. 4 dell’O del 25 giu. 2025 sulla sistemazione dei corsi d’acqua, in vigore dal 1° ago. 2025 (RU 2025 450).
+[^32]: Nuovo testo giusta l’all. n. 4 dell’O del 25 giu. 2025 sulla sistemazione dei corsi d’acqua, in vigore dal 1° ago. 2025 (RU 2025 450).
+[^33]: Nuovo testo giusta l’all. n. 4 dell’O del 25 giu. 2025 sulla sistemazione dei corsi d’acqua , in vigore dal 1° ago. 2025 (RU 2025 450).
+[^34]: Introdotto dall’all. n. 4 dell’O del 25 giu. 2025 sulla sistemazione dei corsi d’acqua, in vigore dal 1° ago. 2025 (RU 2025 450).
+[^35]: Introdotto dall’all. n. 4 dell’O del 25 giu. 2025 sulla sistemazione dei corsi d’acqua, in vigore dal 1° ago. 2025 (RU 2025 450).
+[^36]: Introdotto dalla cifra I n. 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
+[^37]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^38]: RS 814.911
+[^39]: Introdotto dall’art. 51 n. 3 dell’O del 28 feb. 2001 sulla protezione dei vegetali (RU 2001 1191). Nuovo testo giusta l’all. 5 n. 16 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+[^40]: Nuova espr. giusta cifra I n. 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427). Di detta mod.è stato tenuto conto in tutto il presente testo.
+[^41]: Nuovo testo giusta la cifra II n. 21 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della L sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005 2695).
+[^42]: RS 814.81
+[^43]: Abrogati dalla cifra II n. 21 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della L sui prodotti chimici, con effetto dal 1° ago. 2005 (RU 2005 2695).
+[^44]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^45]: RS 916.20
+[^46]: Nuovo testo giusta l’all. 8 n. 7 dell’O del 31 ott. 2018 sulla protezione dei vegetali da organismi nocivi particolarmente pericolosi, in vigore dal 1° gen. 2020 (RU 2018 4209).
+[^47]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^48]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^49]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^50]: Nuovo testo giusta l’all. 2 n. 13 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^51]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2018 (RU 2016 3215).
+[^52]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2018 (RU 2016 3215).
+[^53]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 19 nov. 2003 sulla formazione professionale, in vigore dal 1° gen. 2004 (RU 2003 5047).
+[^54]: RS 412.10
+[^55]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^56]: Abrogato dalla cifra I n. 7.4 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
+[^57]: Abrogati dalla cifra I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2018 (RU 2016 3215).
+[^58]: Introdotta dall’all. 2 n. 13 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^59]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^60]: Introdotta dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^61]: Nuovo testo giusta la cifra I n. 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^62]: Nuovo testo giusta la cifra I n. 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427).
+[^63]: Introdotto dalla cifra I n. 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019 (RU 2015 427). Nuovo testo giusta l’all. n. 4 dell’O del 25 giu. 2025 sulla sistemazione dei corsi d’acqua, in vigore dal 1° ago. 2025 (RU 2025 450).
+[^64]: Nuovo testo giusta l’all. n. 4 dell’O del 25 giu. 2025 sulla sistemazione dei corsi d’acqua, in vigore dal 1° ago. 2025 (RU 2025 450).
+[^65]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^66]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^67]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^68]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^69]: Introdotta dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^70]: Introdotto dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^71]: Introdotto dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^72]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^73]: Abrogata dalla cifra I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2017 (RU 2016 3215).
+[^74]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^75]: Abrogato dalla cifra I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2017 (RU 2016 3215).
+[^76]: Abrogato dalla cifra I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2017 (RU 2016 3215).
+[^77]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^78]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^79]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^80]: Nuovo testo giusta la cifra I n. 5 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427).
+[^81]: Introdotta dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^82]: Introdotta dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^83]: Introdotta dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^84]: Introdotta dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^85]: Introdotta dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^86]: Introdotta dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^87]: Introdotto dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^88]: Introdotto dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016 3215).
+[^89]: Abrogato dalla cifra I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2017 (RU 2016 3215).
+[^90]: Abrogato dalla cifra I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2017 (RU 2016 3215).
 [^91]: RS 616.1
-[^92]: [RU 1962 1323; 1967 806; 1972 2532; 1977 2249 n. I 961; 1991 362 n. II 52, 857 all. n. 27; 1992 288 all. n. 47, 2104. RU 1998 3033 all. lett. f]
-[^93]: [RU 1975 392, 1980 1798, 1985 387, 1991 857 all. n. 24, 1992 288 all. n. 43. RU 1997 2995 art. 25]. Vedi ora: la LF del 6 ott. 2006 sulla politica regionale (RS 901.0)
-[^94]: Abrogato dal n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^95]: Nuovo testo giusta il n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^96]: Nuovo testo giusta il n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^97]: Abrogato dal n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^98]: Introdotto dal n. II 17 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani), in vigore dal 1° mar. 2000 (RU 2000 703).
-[^99]: Introdotto dal n. II 17 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani), in vigore dal 1° mar. 2000 (RU 2000 703).
-[^100]: Introdotto dall’all. 2 n. 13 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^101]: RS 510.620
-[^102]: [RU 1965 862; 1971 1192; 1977 n. I 18.1; 1985 670 n. I 3, 685 n. I 6, 2022]
-[^103]: [RU 1973 964, 1987 608 art. 16 cpv. 1 lett. e]
-[^104]: [RU 1988 2057 1990 874 n. I, II]
-[^105]: [RU 1956 1317, 1959 1680, 1977 2325 n. I 19, 1986 1254 art. 70 n. 3, 1987 2538, 1989 1124 art. 2 n. 2, 1992 1749 n. II 4. RU 1993 104 art. 42 lett. a]
-[^106]: [RU 1956 1325, 1959 1682, 1975 402 n. I 15, 1987 2538]
-[^107]: [RU 1970 764, 1978 1819]
-[^108]: Le mod. possono essere consultate alla RU 1992 2538.
-[^109]: RU 2000 703
-[^110]: RU 2016 3215
-[^111]: Nuovo testo giusta il n. I 2 dell’O del 31 mag. 2024 che adegua ordinanze in materia ambientale all’ulteriore sviluppo degli accordi programmatici del periodo programmatico 2025–2028, in vigore dal 1° gen. 2025 (RU 2024 252).
-[^112]: Nuovo testo giusta il n. I 2 dell’O del 17 apr. 2019 che adegua ordinanze in materia ambientale all’ulteriore sviluppo degli accordi programmatici del periodo programmatico 2020–2024, in vigore dal 1° gen. 2020 (RU 2019 1487).
+[^92]: RS 616.1
+[^93]: [RU 1962 1323; 1967 806; 1972 2532; 1977 2249 cifra I n. 961; 1991 362 cifra II n. 52, 857 all. n. 27; 1992 288 all. n. 47, 2104. RU 1998 3033 all. lett. f]
+[^94]: [RU 1975 392, 1980 1798, 1985 387, 1991 857 all. n. 24, 1992 288 all. n. 43. RU 1997 2995 art. 25]. Vedi ora: la LF del 6 ott. 2006 sulla politica regionale (RS 901.0)
+[^95]: Abrogato dalla cifra I n. 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^96]: Nuovo testo giusta la cifra I n. 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^97]: Nuovo testo giusta la cifra I n. 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^98]: Abrogato dalla cifra I n. 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^99]: Introdotto dalla cifra II n. 17 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani), in vigore dal 1° mar. 2000 (RU 2000 703).
+[^100]: Introdotto dalla cifra II n. 17 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani), in vigore dal 1° mar. 2000 (RU 2000 703).
+[^101]: Introdotto dall’all. 2 n. 13 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^102]: RS 510.620
+[^103]: [RU 1965 862; 1971 1192; 1977 cifra I n. 18.1; 1985 670 cifra I n. 3, 685 cifra I n. 6, 2022]
+[^104]: [RU 1973 964, 1987 608 art. 16 cpv. 1 lett. e]
+[^105]: [RU 1988 2057 1990 874 cifra I, II]
+[^106]: [RU 1956 1317, 1959 1680, 1977 2325 cifra I n. 19, 1986 1254 art. 70 n. 3, 1987 2538, 1989 1124 art. 2 n. 2, 1992 1749 cifra II n. 4. RU 1993 104 art. 42 lett. a]
+[^107]: [RU 1956 1325, 1959 1682, 1975 402 cifra I n. 15, 1987 2538]
+[^108]: [RU 1970 764, 1978 1819]
+[^109]: Le mod. possono essere consultate alla RU 1992 2538.
+[^110]: Introdotto dall’all. n. 4 dell’O del 25 giu. 2025 sulla sistemazione dei corsi d’acqua, in vigore dal 1° ago. 2025 (RU 2025 450).
+[^111]: RU 2000 703
+[^112]: RU 2016 3215
+[^113]: Nuovo testo giusta la cifra I n. 2 dell’O del 31 mag. 2024 che adegua ordinanze in materia ambientale all’ulteriore sviluppo degli accordi programmatici del periodo programmatico 2025–2028, in vigore dal 1° gen. 2025 (RU 2024 252).
+[^114]: Nuovo testo giusta la cifra I n. 2 dell’O del 17 apr. 2019 che adegua ordinanze in materia ambientale all’ulteriore sviluppo degli accordi programmatici del periodo programmatico 2020–2024, in vigore dal 1° gen. 2020 (RU 2019 1487).
