@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.213"
 title: "Verordnung über die Allgemeinbildung in der beruflichen Grundbildung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/244120/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34008"
 format: "pdf"
 ---
@@ -14,12 +14,11 @@ format: "pdf"
 Verordnung
 über die Allgemeinbildung in der beruflichen
 Grundbildung (V ABU)
-Vom 15. Dezember 2021 (Stand 1. August 2022)
+Vom 15. Dezember 2021 (Stand 1. August 2025)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 91 Abs. 2bis lit. a der Kantonsverfassung und die §§ 16 Abs. 4 und 35
-Abs. 1 und 3 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März
-2007 1),
+gestützt auf die §§ 16 Abs. 4, 17b Abs. 2 und 35 Abs. 1 und 3 des Gesetzes über die
+Berufs- und Weiterbildung (GBW) vom 6. März 2007 1), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -39,6 +38,7 @@ Kantonale Lehrpläne
 Die Anhänge 1–3 regeln die kantonalen Lehrpläne im Fach Allgemeinbildung in
 den zwei-, drei- und vierjährigen beruflichen Grundbildungen. Sie gelten auch für
 die Nachholbildung.
+
 1)
 2)
 
@@ -192,18 +192,23 @@ Diese Grundlagen können unter www.ag.ch/abu abgerufen werden.
 Änderungstabelle - Nach Beschluss
 Beschluss
 15.12.2021
+21.05.2025
 
 Inkrafttreten
 01.08.2022
+01.08.2025
 
 Element
 Erlass
+Ingress
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
 2022/05-03
+2025/04-14
 
 5
 
@@ -212,20 +217,25 @@ AGS Fundstelle
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Ingress
 
 6
 
 Beschluss
 15.12.2021
+21.05.2025
 
 Inkrafttreten
 01.08.2022
+01.08.2025
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
 2022/05-03
+2025/04-14
 
 Aargauer Schullehrplan
 Allgemeinbildung
