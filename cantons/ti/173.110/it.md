@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2024-12-20"
-source: "https://www.lexfind.ch/tolv/248186/it"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/255707/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 dei dipendenti dello Stato
 (RDSt)1
-dell’11 luglio 2017 (stato 20 dicembre 2024)
+dell’11 luglio 2017 (stato 1° agosto 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 viste la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (LORD)
@@ -242,12 +242,11 @@ Pretura di Lugano, dal presidente della Pretura di Lugano, dal Magistrato dei mi
 Gestione della documentazione del dipendente pubblico deceduto o scomparso
 Art. 15a7 1Al capo area e/o ai capi servizio dell’Area della gestione amministrativa della Sezione
 delle risorse umane, al servizio giuridico del DECS per i docenti cantonali e al segretario comunale
-o – dove presente – al responsabile delle risorse umane del comune, al segretario generale del
-Ministero pubblico, al Cancelliere del Tribunale d’Appello, al Segretario generale del Ministero
-pubblico, al Presidente del Tribunale cantonale di espropriazione, al Presidente della Pretura
-penale, al Presidente dell’Ufficio del Giudice dei provvedimenti coercitivi, al Presidente della Pretura
-di Lugano, ai Pretori dei distretti, al Magistrato dei minorenni è conferito il ruolo di responsabili della
-gestione della documentazione.
+o - dove presente - al responsabile delle risorse umane del comune, al segretario generale del
+Tribunale d’appello, al Segretario generale del Ministero pubblico, al Presidente del Tribunale
+cantonale di espropriazione, al Presidente della Pretura penale, al Presidente dell’Ufficio del Giudice
+dei provvedimenti coercitivi, al Presidente della Pretura di Lugano, ai Pretori dei distretti, al
+Magistrato dei minorenni è conferito il ruolo di responsabili della gestione della documentazione.8
 2I responsabili della gestione della documentazione garantiscono in particolare autonomia,
 imparzialità e confidenzialità.
 3Al momento del decesso o della scomparsa di un dipendente pubblico, il funzionario dirigente o il
@@ -261,10 +260,12 @@ sostituto.
 responsabili della gestione della documentazione, congiuntamente con il funzionario dirigente o il
 
 7
+8
 
 4
 
 Art. introdotto dal R 21.12.2022; in vigore dal 1.1.2023 - BU 2022, 328.
+Cpv. modificato dal R 9.7.2025; in vigore dal 1.8.2025 - BU 2025, 148.
 
 173.110
 suo sostituto, accedono all’ufficio e alla postazione di lavoro elettronica in questione e suddividono
@@ -333,7 +334,7 @@ a) doni
 Art. 20
 indipendenza o capacità di agire.
 2È ammessa da parte del dipendente l’accettazione di piccoli doni o altri profitti pecuniari rientranti
-negli usi sociali il cui valore non supera fr. 100.–.8
+negli usi sociali il cui valore non supera fr. 100.–.9
 3Ai dipendenti che partecipano a un processo di acquisto o decisionale è vietato accettare anche
 piccoli doni, altri profitti o inviti se:
 a) sono proposti da un offerente effettivo o potenziale o da una persona che partecipa al processo
@@ -389,7 +390,7 @@ Medico del personale
 Art. 24
 amministrativa:
 a) autorizzano eccezioni ai divieti prescritti all’art. 26 cpv. 1 lett. b);
-8
+9
 
 6
 
@@ -435,7 +436,7 @@ guarigione e/o lo stato di salute, completo delle date di partenza e ritorno. La
 interrompe il conteggio dei giorni di malattia e/o infortunio e pertanto i giorni di assenza per il
 periodo di vacanza sono computati quali giorni interi (sia di vacanza o gratifica che di scalo ore
 o eccedenze mensili) anche in caso di inabilità lavorativa parziale. Per i docenti con il termine
-vacanza si intende gratifica per anzianità;9
+vacanza si intende gratifica per anzianità;10
 d) deve, se l’assenza supera tre giorni consecutivi (festivi compresi), esibire un certificato
 d’inabilità lavorativa su modulo ufficiale redatto da un medico autorizzato a esercitare in
 Svizzera. Impiegati e docenti devono far pervenire il modulo ufficiale al Servizio medico del
@@ -457,7 +458,7 @@ arbitrarie.
 2La competenza a stabilire l’assenza arbitraria spetta al funzionario dirigente.
 3Il dipendente deve essere sentito.
 4Le assenze arbitrarie sono computate sullo stipendio del mese successivo all’accertamento.
-9
+10
 
 Lett. modificata dal R 2.12.2020; in vigore dal 4.12.2020 - BU 2020, 377.
 7
@@ -472,13 +473,13 @@ devono essere preventivamente autorizzate dal funzionario dirigente tenuto conto
 servizio e dei desideri dell’interessato.
 2Le vacanze non possono essere compensate in denaro riservati i casi di cessazione del rapporto
 d’impiego ove, per esigenze di servizio, le vacanze maturate e non ancora estinte, non hanno potuto
-essere godute.10
+essere godute.11
 3La riduzione delle vacanze nei casi previsti dall’art. 43 LORD avviene, nella misura in cui non vi è
 colpa del dipendente, sul diritto dell’anno in cui si è verificato l’evento che comporta la riduzione.
 Nel caso in cui il dipendente, per sua colpa o negligenza, abbia superato il limite dei giorni di vacanza
 di diritto previsto dall’art. 41 LORD, la compensazione avviene entro l’anno successivo con
-corrispondente riduzione del nuovo diritto.11
-4…12
+corrispondente riduzione del nuovo diritto.12
+4…13
 5Nel caso di sospensione dalla funzione il dipendente non matura il diritto alle vacanze.
 Vacanze docenti
 1La cessazione del rapporto d’impiego del docente coincide di regola con la fine dell’anno
@@ -490,7 +491,7 @@ a) nel corso del primo anno d’impiego;
 b) da aprile a giugno negli anni successivi.
 3Agli operatori scolastici specializzati sono applicabili i disposti di cui all’art. 79b LORD. Richiamato
 l’art. 59 cpv. 4 LORD, il rapporto di lavoro cessa di regola il 31 luglio. Nel calcolo dello stipendio
-viene conteggiato il rimborso delle vacanze maturate fino al 15 agosto13.
+viene conteggiato il rimborso delle vacanze maturate fino al 15 agosto14.
 Capitolo settimo
 Congedi
 Congedi in generale
@@ -504,7 +505,7 @@ degli stipendi e delle assicurazioni.
 4La concessione è subordinata alle esigenze di servizio.
 5L’eventuale congedo non pagato giusta l’art. 47 cpv. 3 LORD inizia a decorrere dal termine del
 congedo maternità. Il posticipo di tale congedo è concesso per il consumo di diritti maturati, che
-decadrebbero nel corso del congedo.14
+decadrebbero nel corso del congedo.15
 6Il dipendente può beneficiare di un congedo non pagato totale di tre anni al massimo nell’arco
 dell’intero rapporto d’impiego o, in via eccezionale previa autorizzazione dei servizi centrali,
 l’equivalente per un massimo di 6 anni se il congedo è preso parzialmente.
@@ -520,11 +521,11 @@ ragionevole anticipo al proprio funzionario dirigente, accompagnata dalla relati
 dirigenti, rispettivamente, per le Magistrature permanenti, dalla Commissione amministrativa per il
 Cpv. modificato dal R 2.12.2020; in vigore dal 4.12.2020 - BU 2020, 377.
 Cpv. modificato dal R 2.12.2020; in vigore dal 4.12.2020 - BU 2020, 377.
-12 Cpv. abrogato dal R 2.12.2020; in vigore dal 4.12.2020 - BU 2020, 377.
-13 Cpv. modificato dal R 5.6.2024; in vigore dal 1.6.2024 - BU 2024, 137.
-14 Cpv. modificato dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 62.
-10
+13 Cpv. abrogato dal R 2.12.2020; in vigore dal 4.12.2020 - BU 2020, 377.
+14 Cpv. modificato dal R 5.6.2024; in vigore dal 1.6.2024 - BU 2024, 137.
+15 Cpv. modificato dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 62.
 11
+12
 
 8
 
@@ -541,15 +542,15 @@ dal Direttore dell’istituto scolastico della sede di servizio o per i docenti 
 su preavviso del Direttore scolastico o dell’Ispettorato scolastico.
 6Le assenze giustificate dei congedi pagati di cui agli art. 46 cpv. 1 lett. e), f), fbis), g), h), ibis), l), m),
 n), 47 e 48 LORD devono essere comunicate tempestivamente al proprio funzionario dirigente o al
-Direttore dell’istituto scolastico.15
+Direttore dell’istituto scolastico.16
 7Per gli impiegati i congedi di cui agli art. 46 cpv. 1 lett. a), b), c), d), f), fbis), g), h), m) LORD sono
 godibili anche in ore, mentre il congedo di cui all’art. 46 cpv. 1 lett. ibis LORD (congedo di assistenza
 a un figlio con gravi problemi di salute dovuti a malattia o infortunio) è godibile solo in giorni
-consecutivi o in singole giornate.16
+consecutivi o in singole giornate.17
 8Per i docenti i congedi di cui agli art. 46 cpv. 1 lett. a), b), c), d), f), fbis), g), h), m) LORD sono godibili
 solo in giorni consecutivi, in singole giornate o in mezze giornate, mentre il congedo di cui all’art. 46
 cpv. 1 lett. ibis LORD (congedo di assistenza a un figlio con gravi problemi di salute dovuti a malattia
-o infortunio) è godibile solo in giorni consecutivi o in singole giornate.17
+o infortunio) è godibile solo in giorni consecutivi o in singole giornate.18
 Congedi pagati per affari sindacali
 1Per gli impiegati i congedi per affari o per formazione sindacale riconosciuti sono
 Art. 32
@@ -586,9 +587,9 @@ Congedi pagati per matrimonio, unione registrata, decessi, nascite figli
 
 Cpv. modificato dal R 27.4.2022; in vigore dal 1.7.2021 - BU 2022, 111.
 Cpv. introdotto dal R 27.4.2022; in vigore dal 1.7.2021 - BU 2022, 111.
-17 Cpv. introdotto dal R 27.4.2022; in vigore dal 1.7.2021 - BU 2022, 111.
-15
+18 Cpv. introdotto dal R 27.4.2022; in vigore dal 1.7.2021 - BU 2022, 111.
 16
+17
 
 9
 
@@ -596,19 +597,19 @@ Cpv. introdotto dal R 27.4.2022; in vigore dal 1.7.2021 - BU 2022, 111.
 1Per gli impiegati i congedi pagati di cui agli art. 46 cpv. 1 lett. e), g) e h) LORD devono
 Art. 35
 essere consumati entro 30 giorni dall’evento. Il congedo pagato di cui all’art. 46 cpv. 1 lett. l LORD
-(congedo di paternità) deve essere consumato, in settimane o in giorni, entro sei mesi dall’evento.18
+(congedo di paternità) deve essere consumato, in settimane o in giorni, entro sei mesi dall’evento.19
 2Per i docenti i congedi pagati di cui all’art. 46 cpv. 1 lett. e), g), h) e l) LORD vengono di principio
 consumati subito. Se non si oppongono esigenze di servizio, previa autorizzazione del servizio
 centrale, i congedi pagati di cui all’art. 46 cpv. 1 lett. e), g), h) e l) LORD possono essere consumati
 successivamente, in ogni caso entro 30 giorni dall’evento per i congedi pagati di cui all’art. 46 cpv.
 1 lett. e), g), h), entro 6 mesi dall’evento per il congedo pagato di cui all’art. 46 cpv. 1 lett. l) (congedo
-di paternità).19
+di paternità).20
 3Per i docenti il diritto al recupero decade se l’evento si verifica durante le vacanze scolastiche e i
 giorni di diritto si estinguono all’interno delle stesse. Se i giorni di diritto non si estinguono, i giorni
 rimanenti prolungano le vacanze scolastiche.
 
 Congedi pagati per malattia grave in famiglia e assistenza ai familiari
-Art. 35a20 1Per malattia grave ai sensi dell’art. 46 cpv. 1 lett. f LORD (congedo per malattia grave
+Art. 35a21 1Per malattia grave ai sensi dell’art. 46 cpv. 1 lett. f LORD (congedo per malattia grave
 in famiglia) s’intende una situazione medica grave con pericolo imminente di vita, come ad esempio
 il ricovero in un reparto di cure intense, un’operazione ad alto rischio, una fase terminale di una
 grave malattia. Non costituisce malattia grave una malattia a decorso cronico, ad eccezione di un
@@ -652,9 +653,9 @@ riqualificazione professionale, valgono le disposizioni dello specifico regolame
 Altri congedi non pagati per gli impiegati
 Cpv. modificato dal R 26.5.2021; in vigore dal 1.1.2021 - BU 2021, 176.
 Cpv. modificato dal R 26.5.2021; in vigore dal 1.1.2021 - BU 2021, 176.
-20 Art. introdotto dal R 27.4.2022; in vigore dal 1.7.2021 - BU 2022, 111.
-18
+21 Art. introdotto dal R 27.4.2022; in vigore dal 1.7.2021 - BU 2022, 111.
 19
+20
 
 10
 
@@ -756,7 +757,7 @@ specificità delle attività e le condizioni di esercizio della funzione.
 amministrativa del DECS tenuto conto della formazione e dell’esperienza nell’ambito formativo e/o
 professionale.
 3Per i docenti delle scuole comunali la classe di stipendio è stabilita dalla Sezione delle scuole
-comunali.21
+comunali.22
 Modalità di pagamento dello stipendio
 Art. 46
 Lo stipendio viene accreditato su di un conto corrente personale postale o bancario in
@@ -764,27 +765,27 @@ Svizzera. L’Ufficio degli stipendi e delle assicurazioni, rispettivamente la D
 unità amministrativa, possono accordare eccezioni.
 Art. 47
 
-...22
+...23
 
 Indennità di refezione per docenti
 1Ai docenti di scuola elementare e media per l’assistenza alla refezione degli allievi è
 Art. 48
-riconosciuto, oltre al pasto gratuito, un supplemento di stipendio di 16 franchi all’ora.23
+riconosciuto, oltre al pasto gratuito, un supplemento di stipendio di 16 franchi all’ora.24
 2Ai docenti di scuola speciale per l’assistenza alla refezione degli allievi è riconosciuto, oltre al pasto
 gratuito, un supplemento di stipendio di 16 franchi all’ora se gli allievi godono di sufficiente
 autonomia e di 45 franchi all’ora nel caso opposto. La definizione del grado di autonomia è affidata
-al servizio competente.24
+al servizio competente.25
 3Lo stipendio di 16 franchi all’ora può essere riconosciuto anche a terze persone (sorveglianti)
-chiamate ad assistere gli allievi durante le pause pranzo del mezzogiorno.25
+chiamate ad assistere gli allievi durante le pause pranzo del mezzogiorno.26
 Supplementi di stipendio
 
 Denominazione dell’unità amministrativa adattata d’ufficio il 21.12.2019; in vigore dal 1.1.2018 - BU
 2017, 462.
-22 Art. abrogato dal R 28.5.2019; in vigore dal 1.9.2019 - BU 2019, 193.
-23 Cpv. modificato dal R 22.8.2018; in vigore dal 1.9.2018 - BU 2018, 330.
-24 Cpv. introdotto dal R 22.8.2018; in vigore dal 1.9.2018 - BU 2018, 330.
-25 Cpv. introdotto dal R 8.7.2020; in vigore dal 1.8.2020 - BU 2020, 230.
-21
+23 Art. abrogato dal R 28.5.2019; in vigore dal 1.9.2019 - BU 2019, 193.
+24 Cpv. modificato dal R 22.8.2018; in vigore dal 1.9.2018 - BU 2018, 330.
+25 Cpv. introdotto dal R 22.8.2018; in vigore dal 1.9.2018 - BU 2018, 330.
+26 Cpv. introdotto dal R 8.7.2020; in vigore dal 1.8.2020 - BU 2020, 230.
+22
 
 12
 
@@ -823,10 +824,10 @@ Stipendio iniziale
 Art. 51
 8 e 9 oppure le circostanze speciali nel quadro dell’art. 9 cpv. 4 LStip, sono inseriti nella classe di
 riferimento con zero aumenti; fanno eccezione gli impiegati attribuiti alla classe 1, che sono inseriti
-al secondo aumento.26
+al secondo aumento.27
 2L’autorità di nomina può riconoscere, ai candidati con esperienza professionale, degli aumenti
 annuali calcolati secondo i criteri indicati nei cpv. seguenti, riservate le circostanze speciali secondo
-l’art. 9 cpv. 4 LStip.27
+l’art. 9 cpv. 4 LStip.28
 3Gli anni interi di esperienza utile alla funzione determinano il numero degli aumenti a partire dal
 minimo salariale previsto per la classe di riferimento.
 4Per gli impiegati gli anni di esperienza utile sono conteggiati nel seguente modo:
@@ -835,13 +836,13 @@ esperienza analoga alla funzione: coefficiente 1;
 –
 esperienza parzialmente analoga alla funzione: coefficiente 0,4 - 0,6 in base alla valutazione del
 servizio centrale; riservate specifiche disposizioni del Consiglio di Stato, gli anni di esperienza senza
-relazione alla funzione sono ponderati con un coefficiente 0.28
+relazione alla funzione sono ponderati con un coefficiente 0.29
 5Gli anni di esperienza pregressa riconosciuti danno diritto ad un numero corrispondente di aumenti
 rispetto allo stipendio iniziale valido di cui al cpv. 8.
 5bisPer le funzioni sottoelencate, il conteggio del numero di aumenti calcolati in base all’esperienza
 utile riconosciuta avviene nella rispettiva funzione di II. I candidati ai quali, in applicazione dei cpv.
 2-5 sono riconosciuti almeno 15 aumenti, possono essere immediatamente promossi alla funzione
-di I se soddisfano i requisiti dell’art. 7:29
+di I se soddisfano i requisiti dell’art. 7:30
 Funzione
 Classe
 Ispettore/trice giurista II
@@ -850,24 +851,25 @@ Segretario/a assessore II
 10
 Segretario/a giudiziario/a II
 10
-Vice cancelliere/a II
+Cancelliere/a II
 10
 Segretario/a redattore/trice II
 10
-Capo équipe II
-9
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-28 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-29 Cpv. introdotto dal R 2.12.2020; in vigore dal 4.12.2020 - BU 2020, 377.
-26
+29 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+30 Cpv. modificato dal R 9.7.2025; in vigore dal 1.8.2025 - BU 2025, 148; precedente modifica: BU 2020,
+377.
 27
+28
 
 13
 
 173.110
 Funzione
 Classe
+Capo équipe II
+9
 Capo progetto II
 9
 Capo settore II
@@ -876,7 +878,7 @@ Collaboratore/trice scientifico/a II
 9
 Consulente informatico II
 9
-Delegato/a cantonale per la protezione antincendio II
+Coordinatore/trice cantonale per la protezione antincendio II
 9
 Economista II
 9
@@ -952,7 +954,7 @@ Tecnico/a in analisi biomediche
 Operatore/trice sociale I
 6
 5
-9Il salario iniziale dei docenti senza esperienza è definito secondo la tabella sottostante:30
+9Il salario iniziale dei docenti senza esperienza è definito secondo la tabella sottostante:31
 Funzione
 Classe
 Aumenti
@@ -995,10 +997,7 @@ Docente Centro federale d’asilo
 Docente SP senza titolo
 7
 5
-Docente SSS senza titolo
-8
-4
-30 Cpv. modificato dal R 19.10.2022; in vigore dal 1.8.2023 - BU 2022, 244 e 247; precedenti modifiche:
+31 Cpv. modificato dal R 19.10.2022; in vigore dal 1.8.2023 - BU 2022, 244 e 247; precedenti modifiche:
 BU 2017, 483; BU 2020, 204, 377 e 379.
 
 14
@@ -1007,6 +1006,9 @@ BU 2017, 483; BU 2020, 204, 377 e 379.
 Funzione
 Classe
 Aumenti
+Docente SSS senza titolo
+8
+4
 Docente per unità scolastiche differenziate con master
 8
 4
@@ -1131,23 +1133,25 @@ settori ove quest’ultimo è requisito di assunzione, e più in generale nel ca
 dell’art. 12 cpv. 4 LORD. Gli anni di esperienza pregressa riconosciuti danno diritto ad un numero
 corrispondente di aumenti rispetto allo stipendio iniziale valido per i docenti senza esperienza di cui
 al cpv. 9. Il Consiglio di Stato fissa tramite risoluzione governativa i dettagli di applicazione della
-norma.31
+norma.32
 Riduzione stipendio iniziale dei docenti
-1Per i docenti l’assenza di un titolo di studio pedagogico così come definito dalla
-Art. 52
-Conferenza svizzera dei direttori cantonali della pubblica educazione comporta una riduzione
-31
+
+32
 
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 15
 
 173.110
+1Per i docenti l’assenza di un titolo di studio pedagogico così come definito dalla
+Art. 52
+Conferenza svizzera dei direttori cantonali della pubblica educazione comporta una riduzione
 corrispondente a due aumenti di stipendio per rapporto a quanto indicato nell’art. 51 cpv. 9 per i
 settori ove il titolo è requisito di assunzione.
 2Nel caso la funzione prevedesse una classe di stipendio minima con meno di due aumenti, la
 riduzione di cui al cpv. 1 va applicata ricercando l’importo in una classe di riferimento inferiore.
 3L’autorità di nomina fissa il termine entro il quale il docente deve acquisire il necessario titolo di
 studio pedagogico.
+
 Valutazione periodica
 1La valutazione periodica degli impiegati, giusta l’art. 21 LORD, è applicata unicamente
 Art. 53
@@ -1164,7 +1168,7 @@ concessione dell’aumento annuo all’impiegato e alle promozioni di cui all’
 valutazioni; il rapporto di valutazione è elemento determinante per la decisione in merito alla
 mancata concessione dell’aumento annuo al docente e alle promozioni di cui all’art. 54.
 Promozioni
-Art. 5432 1Il passaggio a una funzione superiore può avvenire tramite concorso oppure
+Art. 5433 1Il passaggio a una funzione superiore può avvenire tramite concorso oppure
 promozione di carriera. Il passaggio a una funzione superiore basato sul numero di aumenti è
 definito promozione di carriera per anzianità. Il passaggio a una funzione superiore basato sulle
 responsabilità e sui compiti è definito promozione di carriera per ruolo.
@@ -1186,38 +1190,39 @@ Magistrato dei minorenni.
 3…
 4In caso di promozione, riservate specifiche disposizioni del Consiglio di Stato, il nuovo stipendio è
 calcolato in base all’importo dell’ultimo stipendio annuale maggiorato di un aumento, poi arrotondato
-all’aumento superiore previsto dalla nuova classe.33
+all’aumento superiore previsto dalla nuova classe.34
 5La Sezione delle risorse umane per gli impiegati, della Sezione amministrativa per i docenti,
 rispettivamente della Direzione IAS per la propria unità amministrativa, in base alla proposta del
 funzionario dirigente, determinano nei casi di promozione lo stipendio all’indirizzo dell’autorità di
-nomina competente.34
+nomina competente.35
 6Le promozioni di carriera hanno luogo unicamente al 1° gennaio.
 6bisPer le promozioni di carriera relative agli agenti di polizia è considerata la data di nomina al
-termine della Scuola di polizia.35
+termine della Scuola di polizia.36
 7Le condizioni di promozione della Divisione delle contribuzioni, della Polizia cantonale, delle
 Strutture carcerarie cantonali e dell’Istituto delle assicurazioni sociali sono fissate in base a specifica
 regolamentazione del Consiglio di Stato.
-8Il passaggio dalla funzione di II alla funzione di I, sia su concorso sia a seguito della promozione di
-carriera, può avvenire se cumulativamente sono soddisfatti – per le funzioni sottoelencate – i
-seguenti principi:
+
 Art. modificato dal R 2.12.2020; in vigore dal 4.12.2020 - BU 2020, 377; precedenti modifiche: BU 2017,
 401; BU 2019, 108.
-33 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 34 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-35 Cpv. introdotto dal R 27.3.2019; in vigore dal 1.1.2018 - BU 2019, 108.
-32
+35 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+36 Cpv. introdotto dal R 27.3.2019; in vigore dal 1.1.2018 - BU 2019, 108.
+33
 
 16
 
 173.110
-–
-–
-–
+8Il passaggio dalla funzione di II alla funzione di I, sia su concorso sia a seguito della promozione di
 
+carriera, può avvenire se cumulativamente sono soddisfatti – per le funzioni sottoelencate – i
+seguenti principi:
+–
 il collaboratore soddisfa i requisiti dell’art. 7 del presente regolamento,
+–
 il collaboratore ha raggiunto almeno 15 aumenti,
+–
 il collaboratore ha raggiunto in modo particolarmente soddisfacente i risultati attesi dalla
-funzione e ha assunto un comportamento corretto.36
+funzione e ha assunto un comportamento corretto.37
 Funzione
 Classe
 Ispettore/trice giurista II
@@ -1226,7 +1231,7 @@ Segretario/a assessore II
 10
 Segretario/a giudiziario/a II
 10
-Vice cancelliere/a II
+Cancelliere/a II
 10
 Segretario/a redattore/trice
 10
@@ -1240,7 +1245,7 @@ Collaboratore/trice scientifico/a II
 9
 Consulente informatico/a II
 9
-Delegato/a cantonale per la protezione antincendio II
+Coordinatore/trice cantonale per la protezione antincendio II
 9
 Economista II
 9
@@ -1281,25 +1286,20 @@ Trasferimento a funzione inferiore
 Art. 55
 riorganizzazione interna o da un trasferimento del compito all’esterno dell’Amministrazione
 cantonale, oppure in caso di situazioni conflittuali o di inabilità lavorativa, il titolare che viene
-trasferito a funzione di classe inferiore mantiene lo stipendio precedente per un massimo di 2 anni.37
-2…38
+trasferito a funzione di classe inferiore mantiene lo stipendio precedente per un massimo di 2 anni.38
+2…39
 Premio per prestazioni eccezionali
-1In caso di soppressione di posto, derivante dall’abbandono del compito, da
+1…40
 Art. 56
-riorganizzazione interna o da un trasferimento del compito all’esterno dell’Amministrazione
-cantonale, oppure in caso di situazioni conflittuali o di inabilità lavorativa, il titolare che viene
-39
-trasferito a funzione di classe inferiore mantiene lo stipendio precedente per un massimo di 2 anni.
 2Il Consiglio di Stato può stabilire annualmente l’importo complessivo disponibile a scopo di premio
 per prestazioni eccezionali.
 
-Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-Cpv. modificato dal R 18.12.2024; in vigore dal 20.12.2024 - BU 2024, 349; precedente modifica: BU
+Cpv. modificato dal R 9.7.2025; in vigore dal 1.8.2025 - BU 2025, 148; precedente modifica: BU 2019,
+108.
+38 Cpv. modificato dal R 18.12.2024; in vigore dal 20.12.2024 - BU 2024, 349; precedente modifica: BU
 2019, 108.
-38 Cpv. abrogato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-39 Cpv. reintrodotto al R 18.12.2024; in vigore dal 20.12.2024 - BU 2024, 349; precedente modifica: BU
-2019, 108.
-36
+39 Cpv. abrogato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+40 Cpv. abrogato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 37
 
 17
@@ -1329,8 +1329,8 @@ diritto.
 2Per i docenti il congedo pagato per gratifica può essere frazionato, al massimo, in 4 blocchi di una
 settimana ed è da consumare entro i 5 anni successivi.
 3La decisione relativa alla concessione del congedo pagato compete ai servizi centrali.
-4…40
-5…41
+4…41
+5…42
 Lavoro straordinario
 1Il diritto al ricupero del lavoro straordinario per gli impiegati è riconosciuto dal funzionario
 Art. 59
@@ -1369,8 +1369,8 @@ Indennità d’uscita in caso di scioglimento del rapporto d’impiego
 Cpv. abrogato dal R 10.4.2024; in vigore dal 1.1.2024 - BU 2024, 108.
 Cpv. abrogato dal R 10.4.2024; in vigore dal 1.1.2024 - BU 2024, 108; precedente modifica: BU 2019,
 108.
-40
 41
+42
 
 18
 
@@ -1397,10 +1397,10 @@ adeguato l’indennità è ridotta fino ad un massimo del 50%, tenendo conto del
 Diritto allo stipendio in caso di assenza per malattia o infortunio non professionale
 1Il computo dei giorni di assenza inizia a partire dal primo giorno di inabilità lavorativa
 Art. 63
-totale o parziale, causata da malattia, infortunio non professionale o cura medica autorizzata.42
+totale o parziale, causata da malattia, infortunio non professionale o cura medica autorizzata.43
 2Durante il periodo di osservazione sono computate tutte le inabilità lavorative, anche parziali, degli
 ultimi 900 giorni; ogni evento di malattia, infortunio non professionale come pure ogni cura medica
-autorizzata dal Servizio medico del personale corrispondono a un giorno di assenza.43
+autorizzata dal Servizio medico del personale corrispondono a un giorno di assenza.44
 3Il diritto allo stipendio viene determinato in base alla differenza tra il massimo dei giorni di
 pagamento previsti dalla legge e i giorni calcolati in base al cpv. 1. La decisione di riduzione del
 diritto allo stipendio secondo l’art. 34 LStip spetta ai servizi centrali; la stessa è applicata alla parte
@@ -1435,8 +1435,8 @@ sottoscrivere transazioni di risarcimento senza il preventivo consenso scritto d
 stipendi e delle assicurazioni e, se richiesto, la cessione dei propri diritti allo Stato fino a concorrenza
 dello stipendio ricevuto.
 
-42
 43
+44
 
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
@@ -1478,7 +1478,7 @@ Art. 69
 Il periodo di osservazione inizia con il primo evento di malattia, dalla data di entrata in
 vigore della LStip.
 Promozioni in nuova funzione
-Art. 7044 In caso di promozione del dipendente con cambio di funzione, su concorso, in seguito
+Art. 7045 In caso di promozione del dipendente con cambio di funzione, su concorso, in seguito
 alla rivalutazione della funzione e secondo regolamenti specifici della Polizia cantonale, della
 Divisione delle contribuzioni, delle Strutture carcerarie cantonali e dell’Istituto delle assicurazioni
 sociali, il dipendente è agganciato alla nuova funzione e classe corrispondente.
@@ -1491,7 +1491,7 @@ Art. 72
 L’ultimo salario versato costituisce lo stipendio determinante per posizionare il
 dipendente nella nuova scala stipendi.
 Congedo per anzianità di servizio
-Art. 72a45 Ai collaboratori che andranno in pensione nel corso del 2024 e che per esigenze di
+Art. 72a46 Ai collaboratori che andranno in pensione nel corso del 2024 e che per esigenze di
 servizio non sono riusciti a consumare l’intero o una parte del congedo per anzianità di servizio,
 quest’ultimo verrà riconosciuto in denaro.
 Abrogazione
@@ -1500,8 +1500,8 @@ Art. 73
 Il regolamento dei dipendenti dello Stato del 2 luglio 2014 è abrogato.
 
 Entrata in vigore
-44
 45
+46
 
 20
 
