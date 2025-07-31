@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "de"
-version: "2022-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/7520/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/8227/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Mittelschulunterricht
 
 (MSR)
 
-vom 26.05.2021 (Fassung in Kraft getreten am 01.08.2022)
+vom 26.05.2021 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### Art. 4 Fachmittelschulausbildung (Art. 12 MSG)
 
-<sup>1</sup> Die Fachmittelschulausbildung bereitet entsprechend den interkantonalen Bestimmungen über die Anerkennung dieser Ausweise auf die Erlangung des Fachmittelschulausweises sowie des Fachmaturitätszeugnisses in den Berufsfeldern Gesundheit, Soziale Arbeit und Pädagogik vor.
+<sup>1</sup> Die Fachmittelschulausbildung bereitet entsprechend den interkantonalen Bestimmungen über die Anerkennung dieser Ausweise auf die Erlangung des Fachmittelschulausweises und des Fachmaturitätszeugnisses in den Berufsfeldern Gesundheit/Naturwissenschaften, Soziale Arbeit und Pädagogik vor.
 
 <sup>2</sup> Die Organisation der Fachmittelschulausbildung, namentlich die Gliederung des Unterrichts und die Promotionsbedingungen, werden vom Staatsrat näher ausgeführt.
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>1</sup> Die Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen dauert ein Jahr.
 
-<sup>2</sup> Der Vorbereitungskurs zur Aufnahme zum Zulassungsverfahren der Pädagogischen Hochschule Freiburg (HEP-PH FR) dauert ein Jahr.
+<sup>2</sup> Die Ausbildung zur Ergänzungsprüfung für das Zulassungsverfahren zur Ausbildung zur Lehrperson für die Primarstufe der Universität Freiburg dauert ein Jahr.
 
 <sup>3</sup> Die Organisation dieser Bildungsgänge, namentlich die Ausbildungsorte und die Gliederung des Unterrichts, sowie die Modalitäten und Bedingungen zur Erlangung der Ausweise werden vom Staatsrat näher ausgeführt.
 
@@ -207,7 +207,7 @@ beschliesst:
 - b) eidgenössisches Fähigkeitszeugnis als Kauffrau/Kaufmann und eidgenössischer kaufmännischer Berufsmaturitätsausweis,
 - c) Fachmittelschulausweis und Fachmaturitätszeugnis,
 - d) Ausweis über die Ergänzungsprüfung Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen,
-- e) Bestätigung über die Ergänzungsprüfung, welche die Zulassung zum Aufnahmeverfahren an die HEP-PH FR ermöglicht.
+- e) Bescheinigung der bestandenen Prüfung für das Zulassungsverfahren zur Ausbildung zur Lehrperson für die Primarstufe der Universität Freiburg.
 
 <sup>2</sup> Die Bestimmungen über weitere Ausweise nach Artikel 8 MSG bleiben vorbehalten.
 
@@ -1217,12 +1217,17 @@ beschliesst:
 | 04.03.2022 | Art. 117 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
 | 14.06.2022 | Art. 71 Abs. 2 | geändert | 01.08.2022 | 2022_066 |
 | 14.06.2022 | Art. 71 Abs. 2, g) | geändert | 01.08.2022 | 2022_066 |
+| 17.06.2025 | Art. 5 Abs. 2 | geändert | 01.08.2025 | 2025_038 |
+| 17.06.2025 | Art. 21 Abs. 1, e) | geändert | 01.08.2025 | 2025_038 |
+| 23.06.2025 | Art. 4 Abs. 1 | geändert | 01.08.2025 | 2025_044 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 4 Abs. 1 | geändert | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 5 Abs. 2 | geändert | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. 7 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 8 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 9 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
@@ -1231,6 +1236,7 @@ beschliesst:
 | Art. 12 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 12 Abs. 3 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 20 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 21 Abs. 1, e) | geändert | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. 22 Abs. 5 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 26 Abs. 3 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 27 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
