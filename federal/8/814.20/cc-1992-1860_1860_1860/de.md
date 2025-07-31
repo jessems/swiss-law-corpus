@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Bundesgesetz vom 24. Januar 1991 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)"
 short: "GSchG"
 lang: "de"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20230201/de/xml/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20230201-de-xml-5.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20250801-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Schutz der Gewässer
 
 (Gewässerschutzgesetz, GSchG)
 
-vom 24. Januar 1991 (Stand am 1. Februar 2023)
+vom 24. Januar 1991 (Stand am 1. August 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -66,7 +66,8 @@ In diesem Gesetz bedeuten:
 - i. *Ständige Wasserführung*: Abflussmenge Q<sub>347</sub>, die grösser als Null ist;
 - k. *Restwassermenge*: Abflussmenge eines Fliessgewässers, die nach einer oder mehreren Entnahmen von Wasser verbleibt;
 - l. *Dotierwassermenge*: Wassermenge, die zur Sicherstellung einer bestimm-ten Restwassermenge bei der Wasserentnahme im Gewässer belassen wird;
-- m.[^5] *Revitalisierung*: Wiederherstellung der natürlichen Funktionen eines verbauten, korrigierten, überdeckten oder eingedolten oberirdischen Gewässers mit baulichen Massnahmen.
+- m.[^5] *Revitalisierung*: Wiederherstellung der natürlichen Funktionen eines verbauten, korrigierten, überdeckten oder eingedolten oberirdischen Gewässers mit baulichen Massnahmen;
+- n.[^6] *Gewässerunterhalt**:* Regelmässig oder nach Schadenereignissen erforderliche Massnahmen für den Erhalt und die Wiederherstellung der natürlichen Funktionen der Gewässer und für den Erhalt des Hochwasserschutzes.
 
 ###### Art. 5 Ausnahmen für Gesamtverteidigung und Notlagen
 
@@ -88,11 +89,11 @@ Soweit die Gesamtverteidigung oder Notlagen es erfordern, kann der Bundesrat dur
 
 <sup>1</sup> Verschmutztes Abwasser muss behandelt werden. Man darf es nur mit Bewilligung der kantonalen Behörde in ein Gewässer einleiten oder versickern lassen.
 
-<sup>2</sup> Nicht verschmutztes Abwasser ist nach den Anordnungen der kantonalen Behörde versickern zu lassen. Erlauben die örtlichen Verhältnisse dies nicht, so kann es in ein oberirdisches Gewässer eingeleitet werden; dabei sind nach Möglichkeit Rückhaltemassnahmen zu treffen, damit das Wasser bei grossem Anfall gleichmässig abfliessen kann. Einleitungen, die nicht in einer vom Kanton genehmigten kommunalen Entwässerungsplanung ausgewiesen sind, bedürfen der Bewilligung der kantonalen Behörde.[^6]
+<sup>2</sup> Nicht verschmutztes Abwasser ist nach den Anordnungen der kantonalen Behörde versickern zu lassen. Erlauben die örtlichen Verhältnisse dies nicht, so kann es in ein oberirdisches Gewässer eingeleitet werden; dabei sind nach Möglichkeit Rückhaltemassnahmen zu treffen, damit das Wasser bei grossem Anfall gleichmässig abfliessen kann. Einleitungen, die nicht in einer vom Kanton genehmigten kommunalen Entwässerungsplanung ausgewiesen sind, bedürfen der Bewilligung der kantonalen Behörde.[^7]
 
-<sup>3</sup> Die Kantone sorgen für eine kommunale und, soweit notwendig, für eine regionale Entwässerungsplanung.[^7]
+<sup>3</sup> Die Kantone sorgen für eine kommunale und, soweit notwendig, für eine regionale Entwässerungsplanung.[^8]
 
-###### Art. 8[^8]
+###### Art. 8[^9]
 
 ###### Art. 9 Vorschriften des Bundesrates über das Einleiten und Versickern <br>von Stoffen
 
@@ -111,13 +112,13 @@ Er erlässt Vorschriften über:
 Eine Zulassung für Pflanzenschutzmittel und Biozidprodukte (Pestizide) muss überprüft werden, wenn:
 
 - a. in Gewässern, die der Trinkwassernutzung dienen oder dafür vorgesehen sind, der Grenzwert von 0,1 µg/l für Pestizide oder für deren Abbauprodukte wiederholt und verbreitet überschritten wird; oder
-- b. in Oberflächengewässern die ökotoxikologisch begründeten Grenzwerte für Pestizide wiederholt und verbreitet überschritten werden.[^9]
+- b. in Oberflächengewässern die ökotoxikologisch begründeten Grenzwerte für Pestizide wiederholt und verbreitet überschritten werden.[^10]
 
-<sup>4</sup> Der neue Zulassungsentscheid muss sicherstellen, dass die Grenzwerte eingehalten werden.[^10]
+<sup>4</sup> Der neue Zulassungsentscheid muss sicherstellen, dass die Grenzwerte eingehalten werden.[^11]
 
-<sup>5</sup> Ist es nicht möglich, durch Anwendungsauflagen zu erreichen, dass die Grenzwerte eingehalten werden, so muss den entsprechenden Pestiziden die Zulassung oder im Fall von Pflanzenschutzmitteln dem Wirkstoff die Genehmigung entzogen werden.[^11]
+<sup>5</sup> Ist es nicht möglich, durch Anwendungsauflagen zu erreichen, dass die Grenzwerte eingehalten werden, so muss den entsprechenden Pestiziden die Zulassung oder im Fall von Pflanzenschutzmitteln dem Wirkstoff die Genehmigung entzogen werden.[^12]
 
-<sup>6</sup> Würde durch eine Massnahme nach Absatz 5 die Inlandversorgung durch wichtige landwirtschaftliche Kulturen stark beeinträchtigt, so kann der Bundesrat für eine begrenzte Zeit von einem Entzug der Zulassung oder der Genehmigung absehen.[^12]
+<sup>6</sup> Würde durch eine Massnahme nach Absatz 5 die Inlandversorgung durch wichtige landwirtschaftliche Kulturen stark beeinträchtigt, so kann der Bundesrat für eine begrenzte Zeit von einem Entzug der Zulassung oder der Genehmigung absehen.[^13]
 
 ### 2. Abschnitt: Behandlung des Abwassers und Verwertung des Hofdüngers
 
@@ -130,13 +131,13 @@ Die Kantone sorgen für die Erstellung öffentlicher Kanalisationen und zentrale
 - a. aus Bauzonen;
 - b. aus bestehenden Gebäudegruppen ausserhalb von Bauzonen, für welche die besonderen Verfahren der Abwasserbeseitigung (Art. 13) keinen ausreichenden Schutz der Gewässer gewährleisten oder nicht wirtschaftlich sind.
 
-<sup>1bis</sup> Sie sorgen für einen wirtschaftlichen Betrieb dieser Anlagen.[^13]
+<sup>1bis</sup> Sie sorgen für einen wirtschaftlichen Betrieb dieser Anlagen.[^14]
 
 <sup>2</sup> In abgelegenen oder in dünn besiedelten Gebieten ist das verschmutzte Abwasser durch andere Systeme als durch zentrale Abwasserreinigungsanlagen zu behandeln, wenn der Schutz der ober- und unterirdischen Gewässer gewährleistet ist.
 
 <sup>3</sup> Kann eine private Kanalisation auch öffentlichen Zwecken dienen, so ist sie der öffentlichen Kanalisation gleichgestellt.
 
-<sup>4</sup> …[^14]
+<sup>4</sup> …[^15]
 
 ###### Art. 11 Anschluss- und Abnahmepflicht
 
@@ -183,9 +184,9 @@ In einem Landwirtschaftsbetrieb mit erheblichem Rindvieh- und Schweinebestand da
 
 <sup>3</sup> Im Betrieb müssen dafür Lagereinrichtungen mit einer Kapazität von mindestens drei Monaten vorhanden sein. Die kantonale Behörde kann jedoch für Betriebe im Berggebiet oder in ungünstigen klimatischen oder besonderen pflanzenbaulichen Verhältnissen eine grössere Lagerkapazität anordnen. Für Ställe, die nur für kurze Zeit mit Tieren belegt sind, kann sie eine kleinere Lagerkapazität bewilligen.
 
-<sup>4</sup> Auf 1 ha Nutzfläche darf der Dünger von höchstens drei Düngergrossvieheinheiten ausgebracht werden. Wird ein Teil des im Betrieb anfallenden Hofdüngers ausserhalb des ortsüblichen Bewirtschaftungsbereichs verwertet, so dürfen nur so viele Nutztiere gehalten werden, dass mindestens die Hälfte des im Betrieb anfallenden Hofdüngers auf der eigenen oder gepachteten Nutzfläche verwertet werden kann.[^15]
+<sup>4</sup> Auf 1 ha Nutzfläche darf der Dünger von höchstens drei Düngergrossvieheinheiten ausgebracht werden. Wird ein Teil des im Betrieb anfallenden Hofdüngers ausserhalb des ortsüblichen Bewirtschaftungsbereichs verwertet, so dürfen nur so viele Nutztiere gehalten werden, dass mindestens die Hälfte des im Betrieb anfallenden Hofdüngers auf der eigenen oder gepachteten Nutzfläche verwertet werden kann.[^16]
 
-<sup>5</sup> Betriebe, die Dünger abgeben, müssen jede Abgabe im Informationssystem nach Artikel 165*f* des Landwirtschaftsgesetzes vom 29. April 1998[^16] erfassen.[^17]
+<sup>5</sup> Betriebe, die Dünger abgeben, müssen jede Abgabe im Informationssystem nach Artikel 165*f* des Landwirtschaftsgesetzes vom 29. April 1998[^17] erfassen.[^18]
 
 <sup>6</sup> Die kantonale Behörde setzt die pro ha zulässigen Düngergrossvieheinheiten herab, soweit Bodenbelastbarkeit, Höhenlage und topographische Verhältnisse dies erfordern.
 
@@ -198,9 +199,9 @@ Der Bundesrat kann Ausnahmen von den Anforderungen an die Nutzfläche vorsehen f
 
 <sup>8</sup> Eine Düngergrossvieheinheit entspricht dem durchschnittlichen jährlichen Anfall von Gülle und Mist einer 600 kg schweren Kuh.
 
-###### Art. 15 Erstellung und Kontrolle von Anlagen und Einrichtungen[^18]
+###### Art. 15 Erstellung und Kontrolle von Anlagen und Einrichtungen[^19]
 
-<sup>1</sup> Die Inhaber von Abwasseranlagen, Lagereinrichtungen und technischen Aufbereitungsanlagen für Hofdünger und flüssiges Gärgut sowie von Raufuttersilos sorgen dafür, dass diese sachgemäss erstellt, bedient, gewartet und unterhalten werden.[^19] Die Funktionstüchtigkeit von Abwasser- und Düngeraufbereitungsanlagen muss regelmässig überprüft werden.
+<sup>1</sup> Die Inhaber von Abwasseranlagen, Lagereinrichtungen und technischen Aufbereitungsanlagen für Hofdünger und flüssiges Gärgut sowie von Raufuttersilos sorgen dafür, dass diese sachgemäss erstellt, bedient, gewartet und unterhalten werden.[^20] Die Funktionstüchtigkeit von Abwasser- und Düngeraufbereitungsanlagen muss regelmässig überprüft werden.
 
 <sup>2</sup> Die kantonale Behörde sorgt dafür, dass die Anlagen periodisch kontrolliert werden.
 
@@ -236,7 +237,7 @@ Baubewilligungen für Neu- und Umbauten dürfen nur erteilt werden, wenn:
 
 <sup>1</sup> Die Kantone teilen ihr Gebiet nach der Gefährdung der ober- und der unterirdischen Gewässer in Gewässerschutzbereiche ein. Der Bundesrat erlässt die erforderlichen Vorschriften.
 
-<sup>2</sup> In den besonders gefährdeten Bereichen bedürfen die Erstellung und die Änderung von Bauten und Anlagen sowie Grabungen, Erdbewegungen und ähnliche Arbeiten einer kantonalen Bewilligung, wenn sie die Gewässer gefährden können.[^20]
+<sup>2</sup> In den besonders gefährdeten Bereichen bedürfen die Erstellung und die Änderung von Bauten und Anlagen sowie Grabungen, Erdbewegungen und ähnliche Arbeiten einer kantonalen Bewilligung, wenn sie die Gewässer gefährden können.[^21]
 
 ###### Art. 20 Grundwasserschutzzonen
 
@@ -258,7 +259,7 @@ Die Inhaber von Grundwasserfassungen müssen:
 
 ### 5. Abschnitt: Umgang mit wassergefährdenden Flüssigkeiten
 
-###### Art. 22[^21] Allgemeine Anforderungen
+###### Art. 22[^22] Allgemeine Anforderungen
 
 <sup>1</sup> Die Inhaber von Anlagen mit wassergefährdenden Flüssigkeiten müssen dafür sorgen, dass die zum Schutz der Gewässer erforderlichen baulichen und apparativen Vorrichtungen erstellt, regelmässig kontrolliert und einwandfrei betrieben und gewartet werden. Bewilligungspflichtige Lageranlagen (Art. 19 Abs. 2) müssen mindestens alle zehn Jahre kontrolliert werden; je nach Gefährdung der Gewässer legt der Bundesrat Kontrollintervalle für weitere Anlagen fest.
 
@@ -274,7 +275,7 @@ Die Inhaber von Grundwasserfassungen müssen:
 
 <sup>7</sup> Die Absätze 2–5 gelten nicht für Anlagen, welche die Gewässer nicht oder nur in geringem Masse gefährden können.
 
-###### Art. 23[^22]
+###### Art. 23[^23]
 
 ###### Art. 24 Kavernenspeicher
 
@@ -284,7 +285,7 @@ Wassergefährdende Flüssigkeiten dürfen nicht in unterirdischen Kavernenspeich
 
 Die Artikel 22 und 24 gelten sinngemäss für Stoffe, die vermischt mit Flüssigkeiten zu wassergefährdenden Flüssigkeiten werden.
 
-###### Art. 26[^23]
+###### Art. 26[^24]
 
 ### 6. Abschnitt: Bodenbewirtschaftung und Massnahmen am Gewässer
 
@@ -292,7 +293,7 @@ Die Artikel 22 und 24 gelten sinngemäss für Stoffe, die vermischt mit Flüssig
 
 <sup>1</sup> Böden sind entsprechend dem Stand der Technik so zu bewirtschaften, dass die Gewässer nicht beeinträchtigt werden, namentlich nicht durch Abschwemmung und Auswaschung von Düngern und Pflanzenbehandlungsmitteln.
 
-<sup>1bis</sup> Im Zuströmbereich von Trinkwasserfassungen dürfen nur Pflanzenschutzmittel eingesetzt werden, deren Verwendung im Grundwasser nicht zu Konzentrationen von Wirkstoffen und Abbauprodukten über 0,1 µg/l führen.[^24]
+<sup>1bis</sup> Im Zuströmbereich von Trinkwasserfassungen dürfen nur Pflanzenschutzmittel eingesetzt werden, deren Verwendung im Grundwasser nicht zu Konzentrationen von Wirkstoffen und Abbauprodukten über 0,1 µg/l führen.[^25]
 
 <sup>2</sup> Der Bundesrat kann die notwendigen Vorschriften erlassen.
 
@@ -323,7 +324,7 @@ Die Entnahme kann bewilligt werden, wenn:
 
 | bis 60 l/s Abflussmenge Q<sub>347</sub> | 50 l/s |  |
 |---|---|---|
-| und für je weitere 10 l/s Abflussmenge Q<sub>347</sub> | 8 l/s |  |
+| und für je weitere 10 l/s Abflussmenge Q<sub>347</sub> | 8 l/s | mehr, |
 | für 160 l/s Abflussmenge Q<sub>347</sub> | 130 l/s |  |
 | und für je weitere 10 l/s Abflussmenge Q<sub>347</sub> | 4,4 l/s | mehr, |
 | für 500 l/s Abflussmenge Q<sub>347</sub> | 280 l/s |  |
@@ -348,9 +349,9 @@ Die nach Absatz 1 berechnete Restwassermenge muss erhöht werden, wenn folgende 
 
 Die Kantone können in folgenden Fällen die Mindestrestwassermengen tiefer ansetzen:
 
-- a.[^25] wenn die Abflussmenge Q<sub>347</sub> des Gewässers kleiner als 50 l/s ist: auf einer Strecke von 1000 m unterhalb einer Wasserentnahme aus einem Gewässer, das höher als 1700 m ü. M. liegt, oder aus einem Nichtfischgewässer, das zwischen 1500 und 1700 m ü. M. liegt;
+- a.[^26] wenn die Abflussmenge Q<sub>347</sub> des Gewässers kleiner als 50 l/s ist: auf einer Strecke von 1000 m unterhalb einer Wasserentnahme aus einem Gewässer, das höher als 1700 m ü. M. liegt, oder aus einem Nichtfischgewässer, das zwischen 1500 und 1700 m ü. M. liegt;
 - b. bei Wasserentnahmen aus Nichtfischgewässern bis zu einer Restwasserführung von 35 Prozent der Abflussmenge Q<sub>347</sub>;
-- b<sup>bis</sup>.[^26] auf einer Strecke von 1000 m unterhalb einer Wasserentnahme in Gewässerabschnitten mit geringem ökologischem Potenzial, soweit die natürlichen Funktionen des Gewässers nicht wesentlich beeinträchtigt werden;
+- b<sup>bis</sup>.[^27] auf einer Strecke von 1000 m unterhalb einer Wasserentnahme in Gewässerabschnitten mit geringem ökologischem Potenzial, soweit die natürlichen Funktionen des Gewässers nicht wesentlich beeinträchtigt werden;
 - c. im Rahmen einer Schutz- und Nutzungsplanung für ein begrenztes, topographisch zusammenhängendes Gebiet, sofern ein entsprechender Ausgleich durch geeignete Massnahmen, wie Verzicht auf andere Wasserentnahmen, im gleichen Gebiet stattfindet; die Schutz- und Nutzungsplanung bedarf der Genehmigung des Bundesrates;
 - d. in Notsituationen für befristete Entnahmen, insbesondere zur Trinkwasserversorgung, für Löschzwecke oder zur landwirtschaftlichen Bewässerung.
 
@@ -402,9 +403,9 @@ Wird einem See oder einem Grundwasservorkommen Wasser entnommen und dadurch die 
 
 <sup>2</sup> Weist er nach, dass die zufliessende Wassermenge zeitweise geringer ist als die festgelegte Dotierwassermenge, so muss er während dieser Zeit nur so viel Dotierwasser abgeben, wie Wasser zufliesst.
 
-## 3. Kapitel: Verhinderung und Behebung anderer nachteiliger Einwirkungen <br>auf Gewässer[^27]
+## 3. Kapitel: Verhinderung und Behebung anderer nachteiliger Einwirkungen <br>auf Gewässer[^28]
 
-###### Art. 36a[^28] Gewässerraum
+###### Art. 36a[^29] Gewässerraum
 
 <sup>1</sup>
 
@@ -416,30 +417,32 @@ Die Kantone legen nach Anhörung der betroffenen Kreise den Raumbedarf der oberi
 
 <sup>2</sup> Der Bundesrat regelt die Einzelheiten.
 
-<sup>3</sup> Die Kantone sorgen dafür, dass der Gewässerraum bei der Richt- und Nutzungsplanung berücksichtigt sowie extensiv gestaltet und bewirtschaftet wird. Der Gewässerraum gilt nicht als Fruchtfolgefläche. Für einen Verlust an Fruchtfolgeflächen ist nach den Vorgaben der Sachplanung des Bundes nach Artikel 13 des Raumplanungsgesetzes vom 22. Juni 1979[^29] Ersatz zu leisten.
+<sup>3</sup> Die Kantone sorgen dafür, dass der Gewässerraum bei der Richt- und Nutzungsplanung berücksichtigt sowie extensiv gestaltet und bewirtschaftet wird. Der Gewässerraum gilt nicht als Fruchtfolgefläche. Für einen Verlust an Fruchtfolgeflächen ist nach den Vorgaben der Sachplanung des Bundes nach Artikel 13 des Raumplanungsgesetzes vom 22. Juni 1979[^30] Ersatz zu leisten.
 
-###### Art. 37 Verbauung und Korrektion von Fliessgewässern
+###### Art. 37[^31] Eingriffe in oberirdische Gewässer
 
 <sup>1</sup>
 
-Fliessgewässer dürfen nur verbaut oder korrigiert werden, wenn:
+Oberirdische Gewässer dürfen nur verbaut und korrigiert werden, wenn:
 
-- a.[^30] der Schutz von Menschen oder erheblichen Sachwerten es erfordert (Art. 3 Abs. 2 des BG vom 21. Juni 1991[^31] über den Wasserbau);
+- a. der Hochwasserschutz es erfordert (Art. 3 Abs. 1−3 des Wasserbaugesetzes vom 21. Juni 1991[^32]);
 - b. es für die Schiffbarmachung oder für eine im öffentlichen Interesse liegende Nutzung der Wasserkraft nötig ist;
-- b<sup>bis</sup>.[^32] es für die Errichtung einer Deponie nötig ist, die nur am vorgesehenen Standort errichtet werden kann und auf der ausschliesslich unverschmutztes Aushub-, Abraum- und Ausbruchmaterial abgelagert wird;
-- c. dadurch der Zustand eines bereits verbauten oder korrigierten Gewässers im Sinn dieses Gesetzes verbessert werden kann.
+- c. es für die Errichtung einer Deponie nötig ist, die nur am vorgesehenen Standort errichtet werden kann und auf der ausschliesslich unverschmutztes Aushub- und Ausbruchmaterial abgelagert wird; oder
+- d. dadurch der Zustand eines bereits verbauten oder korrigierten oberirdischen Gewässers im Sinn dieses Gesetzes verbessert werden kann.
 
-<sup>2</sup>
+<sup>2</sup> Bei Eingriffen in das oberirdische Gewässer muss dessen natürlicher Verlauf möglichst beibehalten oder wiederhergestellt werden.
 
-Dabei muss der natürliche Verlauf des Gewässers möglichst beibehalten oder wiederhergestellt werden. Gewässer und Gewässerraum müssen so gestaltet werden, dass:[^33]
+<sup>3</sup>
+
+Oberirdische Gewässer und Gewässerraum müssen so gestaltet und unterhalten werden, dass:
 
 - a. sie einer vielfältigen Tier- und Pflanzenwelt als Lebensraum dienen können;
-- b. die Wechselwirkungen zwischen ober- und unterirdischem Gewässer weitgehend erhalten bleiben;
+- b. die Wechselwirkungen zwischen ober- und unterirdischen Gewässern so weit als möglich erhalten bleiben;
 - c. eine standortgerechte Ufervegetation gedeihen kann.
 
-<sup>3</sup> In überbauten Gebieten kann die Behörde Ausnahmen von Absatz 2 bewilligen.
+<sup>4</sup> In überbauten Gebieten kann die Behörde Ausnahmen von den Absätzen 2 und 3 bewilligen.
 
-<sup>4</sup> Für die Schaffung künstlicher Fliessgewässer gilt Absatz 2 sinngemäss.
+<sup>5</sup> Für die Schaffung künstlicher Gewässer, die Instandstellung und die Verstärkung bestehender Schutzbauten nach Schadenereignissen gelten die Absätze 2 und 3 sinngemäss.
 
 ###### Art. 38 Überdecken oder Eindolen von Fliessgewässern
 
@@ -455,11 +458,11 @@ Die Behörde kann Ausnahmen bewilligen für:
 - d. kleine Entwässerungsgräben mit zeitweiser Wasserführung;
 - e. den Ersatz bestehender Eindolungen und Überdeckungen, sofern eine offene Wasserführung nicht möglich ist oder für die landwirtschaftliche Nutzung erhebliche Nachteile mit sich bringt.
 
-###### Art. 38a[^34] Revitalisierung von Gewässern
+###### Art. 38a[^33] Revitalisierung von Gewässern
 
 <sup>1</sup> Die Kantone sorgen für die Revitalisierung von Gewässern. Sie berücksichtigen dabei den Nutzen für die Natur und die Landschaft sowie die wirtschaftlichen Auswirkungen, die sich aus der Revitalisierung ergeben.
 
-<sup>2</sup> Sie planen die Revitalisierungen und legen den Zeitplan dafür fest. Sie sorgen dafür, dass diese Planung bei der Richt- und Nutzungsplanung berücksichtigt wird. Für einen Verlust an Fruchtfolgeflächen ist nach den Vorgaben der Sachplanung des Bundes nach Artikel 13 des Raumplanungsgesetzes vom 22. Juni 1979[^35] Ersatz zu leisten.
+<sup>2</sup> Sie planen die Revitalisierungen und legen den Zeitplan dafür fest. Sie sorgen dafür, dass diese Planung bei der Richt- und Nutzungsplanung berücksichtigt wird. Für einen Verlust an Fruchtfolgeflächen ist nach den Vorgaben der Sachplanung des Bundes nach Artikel 13 des Raumplanungsgesetzes vom 22. Juni 1979[^34] Ersatz zu leisten.
 
 ###### Art. 39 Einbringen fester Stoffe in Seen
 
@@ -474,7 +477,7 @@ Die kantonale Behörde kann Schüttungen bewilligen:
 
 <sup>3</sup> Die Schüttungen sind so natürlich wie möglich zu gestalten, und zerstörte Ufervegetation ist zu ersetzen.
 
-###### Art. 39a[^36] Schwall und Sunk
+###### Art. 39a[^35] Schwall und Sunk
 
 <sup>1</sup> Kurzfristige künstliche Änderungen des Wasserabflusses in einem Gewässer (Schwall und Sunk), welche die einheimischen Tiere und Pflanzen sowie deren Lebensräume wesentlich beeinträchtigen, müssen von den Inhabern von Wasserkraftwerken mit baulichen Massnahmen verhindert oder beseitigt werden. Auf Antrag des Inhabers eines Wasserkraftwerks kann die Behörde anstelle von baulichen Massnahmen betriebliche anordnen.
 
@@ -526,7 +529,7 @@ Die Massnahmen richten sich nach:
 
 <sup>6</sup> Die Entwässerung eines Gebiets, durch die der Grundwasserspiegel auf einer grossen Fläche abgesenkt wird, ist nur zulässig, wenn die landwirtschaftliche Nutzung anders nicht gesichert werden kann.
 
-###### Art. 43a[^37] Geschiebehaushalt
+###### Art. 43a[^36] Geschiebehaushalt
 
 <sup>1</sup> Der Geschiebehaushalt im Gewässer darf durch Anlagen nicht so verändert werden, dass die einheimischen Tiere und Pflanzen, deren Lebensräume, der Grundwasserhaushalt und der Hochwasserschutz wesentlich beeinträchtigt werden. Die Inhaber der Anlagen treffen dazu geeignete Massnahmen.
 
@@ -556,7 +559,7 @@ Die Bewilligung für solche Arbeiten darf nicht erteilt werden:
 
 <sup>3</sup> Bei einem Grundwasservorkommen, das sich nach Menge und Qualität für die Wassergewinnung eignet, kann die Ausbeutung oberhalb des Grundwasserspiegels bewilligt werden, wenn über dem höchstmöglichen Grundwasserspiegel eine schützende Materialschicht belassen wird. Diese ist nach den örtlichen Gegebenheiten zu bemessen.
 
-# 3. Titel: Vollzug, Grundlagenbeschaffung, Finanzierung, Förderung und Verfahren[^38]
+# 3. Titel: Vollzug, Grundlagenbeschaffung, Finanzierung, Förderung und Verfahren[^37]
 
 ## 1. Kapitel: Vollzug
 
@@ -584,11 +587,11 @@ Der Bundesrat regelt die Koordination:
 
 <sup>1</sup> Der Bundesrat erlässt die Ausführungsvorschriften.
 
-<sup>2</sup> …[^39]
+<sup>2</sup> …[^38]
 
-###### Art. 48[^40] Vollzugskompetenzen des Bundes
+###### Art. 48[^39] Vollzugskompetenzen des Bundes
 
-<sup>1</sup> Die Bundesbehörde, die ein anderes Bundesgesetz oder einen Staatsvertrag vollzieht, ist bei der Erfüllung dieser Aufgabe auch für den Vollzug des Gewässerschutzgesetzes zuständig. Sie hört vor ihrem Entscheid die betroffenen Kantone an. Das Bundesamt für Umwelt[^41] (Bundesamt)[^42] und die übrigen betroffenen Bundesstellen wirken nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^43] beim Vollzug mit.
+<sup>1</sup> Die Bundesbehörde, die ein anderes Bundesgesetz oder einen Staatsvertrag vollzieht, ist bei der Erfüllung dieser Aufgabe auch für den Vollzug des Gewässerschutzgesetzes zuständig. Sie hört vor ihrem Entscheid die betroffenen Kantone an. Das Bundesamt für Umwelt[^40] (Bundesamt)[^41] und die übrigen betroffenen Bundesstellen wirken nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^42] beim Vollzug mit.
 
 <sup>2</sup> Eignet sich das Verfahren nach Absatz 1 für bestimmte Aufgaben nicht, so regelt der Bundesrat den Vollzug durch die betroffenen Bundesstellen.
 
@@ -606,7 +609,7 @@ Der Bundesrat regelt die Koordination:
 
 <sup>3</sup> Bund und Kantone können für den Vollzug öffentlich-rechtliche Körperschaften und Private beiziehen, insbesondere für die Kontrolle und Überwachung.
 
-###### Art. 50[^44] Information und Beratung
+###### Art. 50[^43] Information und Beratung
 
 <sup>1</sup>
 
@@ -629,11 +632,11 @@ Die Kantone sorgen dafür, dass zum Vollzug der Artikel 14 und 27 eine Beratung 
 
 <sup>2</sup> Die mit dem Vollzug dieses Gesetzes beauftragten Personen sowie Experten und Mitglieder von Kommissionen und Fachausschüssen unterstehen dem Amtsgeheimnis.
 
-<sup>3</sup> …[^45]
+<sup>3</sup> …[^44]
 
 ###### Art. 53 Zwangsmassnahmen
 
-Die Behörden können die von ihnen angeordneten Massnahmen zwangsweise durchsetzen. Soweit das kantonale Recht keine oder keine strengeren Vorschriften enthält, ist im kantonalen Verfahren Artikel 41 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^46] anwendbar.
+Die Behörden können die von ihnen angeordneten Massnahmen zwangsweise durchsetzen. Soweit das kantonale Recht keine oder keine strengeren Vorschriften enthält, ist im kantonalen Verfahren Artikel 41 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^45] anwendbar.
 
 ###### Art. 54 Kosten von Sicherungs- und Behebungsmassnahmen
 
@@ -686,9 +689,9 @@ Liegen für ein Gewässer unzureichende Messergebnisse vor, so wird die Abflussm
 
 Bevor eine Behörde einen Eingriff bewilligt, der sich auf ein Gewässer in der Nähe einer Station für hydrologische oder andere Erhebungen auswirken kann, unterrichtet sie die für die Station zuständige Stelle.
 
-## 3. Kapitel:[^47] Finanzierung
+## 3. Kapitel:[^46] Finanzierung
 
-###### Art. 60a Abwasserabgaben der Kantone[^48]
+###### Art. 60a Abwasserabgaben der Kantone[^47]
 
 <sup>1</sup>
 
@@ -705,7 +708,7 @@ Die Kantone sorgen dafür, dass die Kosten für Bau, Betrieb, Unterhalt, Sanieru
 
 <sup>4</sup> Die Grundlagen für die Berechnung der Abgaben sind öffentlich zugänglich.
 
-###### Art. 60b[^49] Abwasserabgabe des Bundes
+###### Art. 60b[^48] Abwasserabgabe des Bundes
 
 <sup>1</sup> Der Bund erhebt bei den Inhabern von zentralen Abwasserreinigungsanlagen eine Abgabe für die Finanzierung der Abgeltung von Massnahmen zur Elimination von organischen Spurenstoffen nach Artikel 61*a*, einschliesslich der Vollzugskosten des Bundes.
 
@@ -717,9 +720,9 @@ Die Kantone sorgen dafür, dass die Kosten für Bau, Betrieb, Unterhalt, Sanieru
 
 <sup>5</sup> Die Inhaber der Anlagen überbinden die Abgabe auf die Verursacher.
 
-## 4. Kapitel:[^50] Förderung
+## 4. Kapitel:[^49] Förderung
 
-###### Art. 61[^51] Stickstoffelimination bei Abwasseranlagen[^52]
+###### Art. 61[^50] Stickstoffelimination bei Abwasseranlagen[^51]
 
 <sup>1</sup>
 
@@ -730,7 +733,7 @@ Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite und auf der Gru
 
 <sup>2</sup> Die Höhe der Abgeltungen richtet sich nach der Menge Stickstoff, die durch die Massnahmen nach Absatz 1 eliminiert wird.
 
-###### Art. 61a[^53] Elimination von organischen Spurenstoffen bei Abwasseranlagen
+###### Art. 61a[^52] Elimination von organischen Spurenstoffen bei Abwasseranlagen
 
 <sup>1</sup>
 
@@ -743,7 +746,7 @@ Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite und der verfüg
 
 <sup>3</sup> Die Abgeltungen betragen 75 Prozent der anrechenbaren Kosten.
 
-###### Art. 62[^54] Abfallanlagen
+###### Art. 62[^53] Abfallanlagen
 
 <sup>1</sup> Der Bund leistet den Kantonen im Rahmen der bewilligten Kredite Abgeltungen an die Erstellung und Beschaffung von Anlagen und Einrichtungen zur Entsorgung von Sonderabfällen, wenn diese Anlagen und Einrichtungen von gesamtschweizerischem Interesse sind.
 
@@ -756,18 +759,18 @@ Der Anspruch auf Bundesbeiträge nach Absatz 2 bleibt erhalten, wenn:
 - a. der erstinstanzliche Entscheid über die Erstellung einer Anlage innerhalb der verlängerten Frist getroffen wurde;
 - b. aus technischen Gründen, die nicht dem Kanton angelastet werden können, eine neue Anlage bewilligt werden muss;
 - c. der neue erstinstanzliche Entscheid vor dem 1. November 2005 getroffen wird; und
-- d. mit dem Bau vor dem 1. November 2006 begonnen wird.[^55]
+- d. mit dem Bau vor dem 1. November 2006 begonnen wird.[^54]
 
-<sup>3</sup> …[^56]
+<sup>3</sup> …[^55]
 
 <sup>4</sup>
 
 Die Abgeltungen betragen:
 
 - a. 25 Prozent der anrechenbaren Kosten für Anlagen und Einrichtungen nach den Absätzen 1 und 2;
-- b.[^57] …
+- b.[^56] …
 
-###### Art. 62a[^58] Massnahmen der Landwirtschaft
+###### Art. 62a[^57] Massnahmen der Landwirtschaft
 
 <sup>1</sup>
 
@@ -777,19 +780,21 @@ Der Bund leistet im Rahmen der bewilligten Kredite Abgeltungen an Massnahmen der
 - b. der betreffende Kanton die Gebiete, in denen die Massnahmen erforderlich sind, bezeichnet und die vorgesehenen Massnahmen aufeinander abgestimmt hat;
 - c. die Massnahmen wirtschaftlich nicht tragbar sind.
 
-<sup>2</sup> Die Höhe der Abgeltungen richtet sich nach den Eigenschaften und der Menge der Stoffe, deren Abschwemmung und Auswaschung verhindert wird, sowie nach den Kosten der Massnahmen, die nicht durch Beiträge nach dem Landwirtschaftsgesetz vom 29. April 1998[^59] oder nach dem Bundesgesetz vom 1. Juli 1966[^60] über den Natur- und Heimatschutz abgegolten werden.[^61]
+<sup>2</sup> Die Höhe der Abgeltungen richtet sich nach den Eigenschaften und der Menge der Stoffe, deren Abschwemmung und Auswaschung verhindert wird, sowie nach den Kosten der Massnahmen, die nicht durch Beiträge nach dem Landwirtschaftsgesetz vom 29. April 1998[^58] oder nach dem Bundesgesetz vom 1. Juli 1966[^59] über den Natur- und Heimatschutz abgegolten werden.[^60]
 
-<sup>3</sup> …[^62]
+<sup>3</sup> …[^61]
 
-<sup>4</sup> Das Bundesamt für Landwirtschaft gewährt die Abgeltungen als globale Beiträge auf der Grundlage von Programmvereinbarungen, die mit den Kantonen für jedes Gebiet abgeschlossen werden, in dem Massnahmen erforderlich sind. Für die Beurteilung, ob die Programme einen sachgemässen Gewässerschutz gewährleisten, hört es das Bundesamt für Umwelt an. Die Kantone sprechen die Abgeltungen den einzelnen Anspruchsberechtigten zu.[^63]
+<sup>4</sup> Das Bundesamt für Landwirtschaft gewährt die Abgeltungen als globale Beiträge auf der Grundlage von Programmvereinbarungen, die mit den Kantonen für jedes Gebiet abgeschlossen werden, in dem Massnahmen erforderlich sind. Für die Beurteilung, ob die Programme einen sachgemässen Gewässerschutz gewährleisten, hört es das Bundesamt für Umwelt an. Die Kantone sprechen die Abgeltungen den einzelnen Anspruchsberechtigten zu.[^62]
 
-###### Art. 62b[^64] Revitalisierung von Gewässern
+###### Art. 62b[^63] Revitalisierung von Gewässern
 
 <sup>1</sup> Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite und auf der Grundlage von Programmvereinbarungen Abgeltungen als globale Beiträge an die Planung und Durchführung von Massnahmen zur Revitalisierung von Gewässern.
 
 <sup>2</sup> Für besonders aufwendige Projekte können den Kantonen die Abgeltungen einzeln gewährt werden.
 
 <sup>3</sup> Die Höhe der Abgeltungen richtet sich nach der Bedeutung der Massnahmen für die Wiederherstellung der natürlichen Funktionen der Gewässer sowie nach der Wirksamkeit der Massnahmen.
+
+<sup>3bis</sup> Bei Revitalisierungsprojekten ist die Gestaltung der Gewässerraumabschnitte nach Artikel 37 Absatz 3 in den ersten fünf Jahren über das Projekt zu finanzieren.[^64]
 
 <sup>4</sup> Keine Beiträge werden an den Rückbau einer Anlage geleistet, wenn der Inhaber dazu verpflichtet ist.
 
@@ -1015,65 +1020,65 @@ Datum des Inkrafttretens: 1. November 1992[^105]
 [^3]: BBl 1987 II 1061
 [^4]: Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
 [^5]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^6]: Fassung gemäss Ziff. I 3 des BG vom 21. Dez 2007 über die Aufhebung und die Ver-einfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
-[^7]: Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
-[^8]: Aufgehoben durch Anhang Ziff. 2 des BG vom 21. Dez. 1995, mit Wirkung seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^9]: Eingefügt durch Ziff. I 2 des BG vom 19. März 2021 (Änderung des Chemikaliengesetzes, des Gewässerschutzgesetzes und des Landwirtschaftsgesetzes), in Kraft seit 1. Febr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
+[^6]: Eingefügt durch Anhang Ziff. 4 des BG vom 15. März 2024, in Kraft seit 1. Aug. 2025 (AS 2025 430; BBl 2023 858).
+[^7]: Fassung gemäss Ziff. I 3 des BG vom 21. Dez 2007 über die Aufhebung und die Ver-einfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
+[^8]: Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
+[^9]: Aufgehoben durch Anhang Ziff. 2 des BG vom 21. Dez. 1995, mit Wirkung seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^10]: Eingefügt durch Ziff. I 2 des BG vom 19. März 2021 (Änderung des Chemikaliengesetzes, des Gewässerschutzgesetzes und des Landwirtschaftsgesetzes), in Kraft seit 1. Febr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
 [^11]: Eingefügt durch Ziff. I 2 des BG vom 19. März 2021 (Änderung des Chemikaliengesetzes, des Gewässerschutzgesetzes und des Landwirtschaftsgesetzes), in Kraft seit 1. Febr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
 [^12]: Eingefügt durch Ziff. I 2 des BG vom 19. März 2021 (Änderung des Chemikaliengesetzes, des Gewässerschutzgesetzes und des Landwirtschaftsgesetzes), in Kraft seit 1. Febr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
-[^13]: Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
-[^14]: Aufgehoben durch Ziff. I des BG vom 20. Juni 1997, mit Wirkung seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
-[^15]: Fassung gemäss Anhang Ziff. 6 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^16]: SR 910.1
-[^17]: Fassung gemäss Anhang Ziff. 6 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^18]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4287; BBl 2005 937).
-[^19]: Fassung gemäss Anhang Ziff. 6 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^20]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4287; BBl 2005 937).
+[^13]: Eingefügt durch Ziff. I 2 des BG vom 19. März 2021 (Änderung des Chemikaliengesetzes, des Gewässerschutzgesetzes und des Landwirtschaftsgesetzes), in Kraft seit 1. Febr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
+[^14]: Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
+[^15]: Aufgehoben durch Ziff. I des BG vom 20. Juni 1997, mit Wirkung seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
+[^16]: Fassung gemäss Anhang Ziff. 6 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^17]: SR 910.1
+[^18]: Fassung gemäss Anhang Ziff. 6 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^19]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4287; BBl 2005 937).
+[^20]: Fassung gemäss Anhang Ziff. 6 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
 [^21]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4287; BBl 2005 937).
-[^22]: Aufgehoben durch Ziff. I des BG vom 24. März 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4287; BBl 2005 937).
+[^22]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4287; BBl 2005 937).
 [^23]: Aufgehoben durch Ziff. I des BG vom 24. März 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4287; BBl 2005 937).
-[^24]: Eingefügt durch Ziff. I 2 des BG vom 19. März 2021 (Änderung des Chemikaliengesetzes, des Gewässerschutzgesetzes und des Landwirtschaftsgesetzes), in Kraft seit 1. Febr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
-[^25]: Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^26]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^27]: Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^28]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^29]: SR 700
-[^30]: Fassung gemäss Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2339; BBl 2012 9407 9415).
-[^31]: SR 721.100
-[^32]: Eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2339; BBl 2012 9407 9415).
-[^33]: Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^34]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^35]: SR 700
+[^24]: Aufgehoben durch Ziff. I des BG vom 24. März 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4287; BBl 2005 937).
+[^25]: Eingefügt durch Ziff. I 2 des BG vom 19. März 2021 (Änderung des Chemikaliengesetzes, des Gewässerschutzgesetzes und des Landwirtschaftsgesetzes), in Kraft seit 1. Febr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
+[^26]: Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^27]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^28]: Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^29]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^30]: SR 700
+[^31]: Fassung gemäss Anhang Ziff. 4 des BG vom 15. März 2024, in Kraft seit 1. Aug. 2025 (AS 2025 430; BBl 2023 858).
+[^32]: SR 721.100
+[^33]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^34]: SR 700
+[^35]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 [^36]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^37]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^38]: Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
-[^39]: Aufgehoben durch Art. 12 Ziff. 3 des Vernehmlassungsgesetzes vom 18. März 2005, mit Wirkung seit 1. Sept. 2005 (AS 2005 4099; BBl 2004 533).
-[^40]: Fassung gemäss Ziff. I 15 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^41]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^42]: Ausdruck gemäss Anhang Ziff. 5 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^43]: SR 172.010
-[^44]: Fassung gemäss Art. 2 Ziff. 2 des BB vom 27. Sept. 2013 (Aarhus-Konvention), in Kraft seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
-[^45]: Aufgehoben durch Art. 2 Ziff. 2 des BB vom 27. Sept. 2013(Aarhus-Konvention), mit Wirkung seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
-[^46]: SR 172.021
-[^47]: Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
+[^37]: Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
+[^38]: Aufgehoben durch Art. 12 Ziff. 3 des Vernehmlassungsgesetzes vom 18. März 2005, mit Wirkung seit 1. Sept. 2005 (AS 2005 4099; BBl 2004 533).
+[^39]: Fassung gemäss Ziff. I 15 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^40]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^41]: Ausdruck gemäss Anhang Ziff. 5 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^42]: SR 172.010
+[^43]: Fassung gemäss Art. 2 Ziff. 2 des BB vom 27. Sept. 2013 (Aarhus-Konvention), in Kraft seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
+[^44]: Aufgehoben durch Art. 2 Ziff. 2 des BB vom 27. Sept. 2013(Aarhus-Konvention), mit Wirkung seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
+[^45]: SR 172.021
+[^46]: Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
+[^47]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Jan. 2016 (AS 2014 3327; BBl 2013 5549).
 [^48]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Jan. 2016 (AS 2014 3327; BBl 2013 5549).
-[^49]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Jan. 2016 (AS 2014 3327; BBl 2013 5549).
-[^50]: Ursprünglich 3. Kap.
-[^51]: Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^52]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Jan. 2016 (AS 2014 3327; BBl 2013 5549).
-[^53]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Jan. 2016 (AS 2014 3327; BBl 2013 5549).
-[^54]: Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-[^55]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. Okt. 2006 (AS 2006 3859; BBl 2003 8025 8043).
+[^49]: Ursprünglich 3. Kap.
+[^50]: Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^51]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Jan. 2016 (AS 2014 3327; BBl 2013 5549).
+[^52]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Jan. 2016 (AS 2014 3327; BBl 2013 5549).
+[^53]: Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+[^54]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. Okt. 2006 (AS 2006 3859; BBl 2003 8025 8043).
+[^55]: Aufgehoben durch Ziff. II 33 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 [^56]: Aufgehoben durch Ziff. II 33 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^57]: Aufgehoben durch Ziff. II 33 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^58]: Eingefügt durch Anhang Ziff. 6 des Landwirtschaftsgesetzes vom 29. April 1998, in Kraft seit. 1. Jan. 1999 (AS 1998 3033; BBl 1996 IV 1).
-[^59]: SR 910.1
-[^60]: SR 451
-[^61]: Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^62]: Aufgehoben durch Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^63]: Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^64]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^57]: Eingefügt durch Anhang Ziff. 6 des Landwirtschaftsgesetzes vom 29. April 1998, in Kraft seit. 1. Jan. 1999 (AS 1998 3033; BBl 1996 IV 1).
+[^58]: SR 910.1
+[^59]: SR 451
+[^60]: Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^61]: Aufgehoben durch Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^62]: Fassung gemäss Ziff. II 23 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^63]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^64]: Eingefügt durch Anhang Ziff. 4 des BG vom 15. März 2024, in Kraft seit 1. Aug. 2025 (AS 2025 430; BBl 2023 858).
 [^65]: SR 910.1
 [^66]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 [^67]: Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
