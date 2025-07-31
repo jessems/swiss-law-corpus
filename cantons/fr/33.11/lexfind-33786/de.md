@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "33.11"
 title: "Verordnung über kantons- und bundesrechtliche Ordnungsbussen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249115/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33786"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 33.11
 Verordnung über kantons- und bundesrechtliche
 Ordnungsbussen (KOBV)
-vom 23.11.2021 (Fassung in Kraft getreten am 01.01.2025)
+vom 23.11.2021 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 6. Oktober 2021 über kantons- und bundesrechtliche Ordnungsbussen (KOBG);
@@ -404,7 +404,8 @@ Fr. 50.–
 FR 210
 
 Unerlaubte Nachsuche (Art. 29 JaG / Art. Fr. 200.–
-49 Abs. 1 und 3 JaV)
+49 Abs. 1 und 3 und Art. 70 Abs. 3 Bst. c
+JaV)
 
 FR 211
 
@@ -419,7 +420,7 @@ Schweisshundeführer (Art. 29 JaG / Art.
 FR 213
 
 Meldung ergebnislose Nachsuche (Art. 29 Fr. 150.–
-JaG / Art. 70 Abs. 3 Bst. c JaV)
+JaG / Art. 70 Abs. 5 JaV)
 
 FR 214
 
@@ -1150,9 +1151,11 @@ Art. A1-4 Abs. 1, Tabelle, "FR 218"
 Art. A1-4 Abs. 1, Tabelle, "FR 219"
 Art. A1-4 Abs. 2
 Art. A1-5 Abs. 1
-Art. A1-5 Abs. 1, Tabelle, "Widerhandlungen (Art. 15 Abs. 2,
-23, 24, 27 Abs. 2, 34
-und 35 FischG, Art. 7
+Art. A1-5 Abs. 1, Tabelle, "FR 301" /
+"Widerhandlungen
+(Art. 15 Abs. 2, 23,
+24, 27 Abs. 2, 34 und
+35 FischG, Art. 7
 Abs. 1 Bst. a–e, 10,
 11, 12 Abs. 1–5, 13–
 15, 16 Abs. 3, 17, 20
@@ -1164,11 +1167,9 @@ Abs. 1 Bst. b und c,
 Art. 9 Abs. 4, 15 Abs.
 2, 16 und 18–22
 PachtV)"
-Art. A1-5 Abs. 1, Tabelle, "FR 301" /
-"Widerhandlungen
-(Art. 15 Abs. 2, 23,
-24, 27 Abs. 2, 34 und
-35 FischG, Art. 7
+Art. A1-5 Abs. 1, Tabelle, "Widerhandlungen (Art. 15 Abs. 2,
+23, 24, 27 Abs. 2, 34
+und 35 FischG, Art. 7
 Abs. 1 Bst. a–e, 10,
 11, 12 Abs. 1–5, 13–
 15, 16 Abs. 3, 17, 20
@@ -1218,7 +1219,7 @@ eingefügt
 
 geändert
 geändert
-umbenannt
+geändert
 
 01.07.2024
 01.01.2025
@@ -1228,7 +1229,7 @@ umbenannt
 2024_067
 2024_067
 
-geändert
+umbenannt
 
 01.01.2025
 
@@ -1911,9 +1912,11 @@ Beschluss
 29.10.2024
 
 Berührtes Element
-Art. A1-5 Abs. 1, Tabelle, "Widerhandlungen (Art. 15 Abs. 2,
-23, 24, 27 Abs. 2, 34
-und 35 FischG, Art. 7
+Art. A1-5 Abs. 1, Tabelle, "FR 301" /
+"Widerhandlungen
+(Art. 15 Abs. 2, 23,
+24, 27 Abs. 2, 34 und
+35 FischG, Art. 7
 Abs. 1 Bst. a–e, 10,
 11, 12 Abs. 1–5, 13–
 15, 16 Abs. 3, 17, 20
@@ -1925,11 +1928,9 @@ Abs. 1 Bst. b und c,
 Art. 9 Abs. 4, 15 Abs.
 2, 16 und 18–22
 PachtV)"
-Art. A1-5 Abs. 1, Tabelle, "FR 301" /
-"Widerhandlungen
-(Art. 15 Abs. 2, 23,
-24, 27 Abs. 2, 34 und
-35 FischG, Art. 7
+Art. A1-5 Abs. 1, Tabelle, "Widerhandlungen (Art. 15 Abs. 2,
+23, 24, 27 Abs. 2, 34
+und 35 FischG, Art. 7
 Abs. 1 Bst. a–e, 10,
 11, 12 Abs. 1–5, 13–
 15, 16 Abs. 3, 17, 20
@@ -1959,13 +1960,13 @@ Art. 9 Abs. 4, 15 Abs.
 PachtV)"
 
 Änderungstyp
-umbenannt
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2025
 2024_078
 
-geändert
+umbenannt
 
 01.01.2025
 
@@ -2615,6 +2616,9 @@ Beschluss
 29.10.2024
 
 29.10.2024
+04.07.2025
+
+04.07.2025
 
 Berührtes Element
 Art. A1-5 Abs. 1, Tabelle, "FR 321" /
@@ -2652,6 +2656,20 @@ Art. 9 Abs. 4, 15 Abs.
 2, 16 und 18–22
 PachtV)"
 Art. A1-5 Abs. 1, Tabelle, "FR 323"
+Art. A1-4 Abs. 1, Tabelle, "FR 210" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 213" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
 
 Änderungstyp
 geändert
@@ -2678,16 +2696,23 @@ eingefügt
 
 2024_078
 
-Inkrafttreten
-01.01.2022
-01.01.2024
-01.01.2024
+geändert
 
-Quelle (ASF seit 2002)
-2021_148
-2023_051
-2023_051
+01.08.2025
 
+2025_058
+
+geändert
+
+01.08.2025
+
+2025_058
+
+28
+
+33.11
+
+Ordnungsbussen – V
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
@@ -2699,23 +2724,6 @@ Abs. 2, 36 Abs. 1 und
 38 Abs. 1 und 2 HHG
 und Art. 26 Abs. 1
 HHR)"
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-
-Beschluss
-23.11.2021
-13.06.2023
-13.06.2023
-
-28
-
-33.11
-
-Ordnungsbussen – V
-Berührtes Element
 Art. A1-1 Abs. 1, Tabelle, "Widerhandlungen (Art. 20 Abs. 2,
 35 Abs. 2, 36 Abs. 1
 und 38 Abs. 1 und 2
@@ -2751,71 +2759,66 @@ Art. A1-4 Abs. 1, Tabelle, "FR 201" /
 26, 31, 35, 38‒40, 42,
 43, 48, 49, 70‒74
 JaV)"
-Art. A1-4 Abs. 1, Tabelle, "Widerhandlungen (Art. 10 Abs. 1,
-24, 27, 29, 30 JaG
-und 26, 31, 35, 38‒
-40, 42, 43, 48, 49,
-70‒74 JaV)"
-Art. A1-4 Abs. 1, Tabelle, "FR 201" /
-"Pauschalbetrag"
 
 Änderungstyp
-umbenannt
+Grunderlass
+geändert
+geändert
 
 Beschluss
+23.11.2021
+13.06.2023
 13.06.2023
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
+01.01.2022
 01.01.2024
-2023_051
-
-geändert
-
-13.06.2023
-
 01.01.2024
 
+Quelle (ASF seit 2002)
+2021_148
 2023_051
-
-geändert
-
-13.06.2023
-
-01.01.2024
-
 2023_051
-
-geändert
-
-13.06.2023
-
-01.01.2024
-
-2023_051
-
-geändert
-
-13.06.2023
-
-01.01.2024
-
-2023_051
-
-geändert
-
-18.06.2024
-
-01.07.2024
-
-2024_047
 
 umbenannt
 
-18.06.2024
+13.06.2023
 
-01.07.2024
+01.01.2024
 
-2024_047
+2023_051
+
+geändert
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+geändert
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+geändert
+
+13.06.2023
+
+01.01.2024
+
+2023_051
+
+geändert
+
+13.06.2023
+
+01.01.2024
+
+2023_051
 
 geändert
 
@@ -2831,6 +2834,13 @@ geändert
 
 Ordnungsbussen – V
 Berührtes Element
+Art. A1-4 Abs. 1, Tabelle, "Widerhandlungen (Art. 10 Abs. 1,
+24, 27, 29, 30 JaG
+und 26, 31, 35, 38‒
+40, 42, 43, 48, 49,
+70‒74 JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 201" /
+"Pauschalbetrag"
 Art. A1-4 Abs. 1, Tabelle, "FR 202" /
 "Widerhandlungen
 (Art. 10 Abs. 1, 24,
@@ -2871,17 +2881,9 @@ JaV)"
 Art. A1-4 Abs. 1, Tabelle, "FR 207"
 Art. A1-4 Abs. 1, Tabelle, "FR 208"
 Art. A1-4 Abs. 1, Tabelle, "FR 209"
-Art. A1-4 Abs. 1, Tabelle, "FR 210"
-Art. A1-4 Abs. 1, Tabelle, "FR 210" /
-"Widerhandlungen
-(Art. 10 Abs. 1, 24,
-27, 29, 30 JaG und
-26, 31, 35, 38‒40, 42,
-43, 48, 49, 70‒74
-JaV)"
 
 Änderungstyp
-geändert
+umbenannt
 
 Beschluss
 18.06.2024
@@ -2930,31 +2932,7 @@ geändert
 
 2024_047
 
-eingefügt
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-eingefügt
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-eingefügt
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-umbenannt
+geändert
 
 18.06.2024
 
@@ -2970,12 +2948,51 @@ geändert
 
 2024_047
 
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
 30
 
 33.11
 
 Ordnungsbussen – V
 Berührtes Element
+Art. A1-4 Abs. 1, Tabelle, "FR 210"
+Art. A1-4 Abs. 1, Tabelle, "FR 210" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 210" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
 Art. A1-4 Abs. 1, Tabelle, "FR 211"
 Art. A1-4 Abs. 1, Tabelle, "FR 211" /
 "Widerhandlungen
@@ -3004,21 +3021,6 @@ Art. A1-4 Abs. 1, Tabelle, "FR 213" /
 26, 31, 35, 38‒40, 42,
 43, 48, 49, 70‒74
 JaV)"
-Art. A1-4 Abs. 1, Tabelle, "FR 213" /
-"Pauschalbetrag"
-Art. A1-4 Abs. 1, Tabelle, "FR 214"
-Art. A1-4 Abs. 1, Tabelle, "FR 215"
-Art. A1-4 Abs. 1, Tabelle, "FR 216"
-Art. A1-4 Abs. 1, Tabelle, "FR 216" /
-"Widerhandlungen
-(Art. 10 Abs. 1, 24,
-27, 29, 30 JaG und
-26, 31, 35, 38‒40, 42,
-43, 48, 49, 70‒74
-JaV)"
-Art. A1-4 Abs. 1, Tabelle, "FR 216" /
-"Pauschalbetrag"
-Art. A1-4 Abs. 1, Tabelle, "FR 217"
 
 Änderungstyp
 umbenannt
@@ -3040,6 +3042,30 @@ geändert
 
 geändert
 
+04.07.2025
+
+01.08.2025
+
+2025_058
+
+umbenannt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
 18.06.2024
 
 01.07.2024
@@ -3079,62 +3105,6 @@ umbenannt
 2024_047
 
 geändert
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-geändert
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-eingefügt
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-eingefügt
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-umbenannt
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-geändert
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-geändert
-
-18.06.2024
-
-01.07.2024
-
-2024_047
-
-eingefügt
 
 18.06.2024
 
@@ -3148,6 +3118,28 @@ eingefügt
 
 Ordnungsbussen – V
 Berührtes Element
+Art. A1-4 Abs. 1, Tabelle, "FR 213" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 213" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 214"
+Art. A1-4 Abs. 1, Tabelle, "FR 215"
+Art. A1-4 Abs. 1, Tabelle, "FR 216"
+Art. A1-4 Abs. 1, Tabelle, "FR 216" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 216" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 217"
 Art. A1-4 Abs. 1, Tabelle, "FR 218"
 Art. A1-4 Abs. 1, Tabelle, "FR 219"
 Art. A1-4 Abs. 2
@@ -3168,45 +3160,23 @@ Abs. 1 Bst. b und c,
 Art. 9 Abs. 4, 15 Abs.
 2, 16 und 18–22
 PachtV)"
-Art. A1-5 Abs. 1, Tabelle, "Widerhandlungen (Art. 15 Abs. 2,
-23, 24, 27 Abs. 2, 34
-und 35 FischG, Art. 7
-Abs. 1 Bst. a–e, 10,
-11, 12 Abs. 1–5, 13–
-15, 16 Abs. 3, 17, 20
-Abs. 1 Bst. b und c,
-29, 31–34, 36, 38, 39,
-43, 44, 46, 48, 49, 51,
-53, 54, 55, 57, 59–61,
-63, 65–67 FischV,
-Art. 9 Abs. 4, 15 Abs.
-2, 16 und 18–22
-PachtV)"
-Art. A1-5 Abs. 1, Tabelle, "FR 301" /
-"Widerhandlungen
-(Art. 15 Abs. 2, 23,
-24, 27 Abs. 2, 34 und
-35 FischG, Art. 7
-Abs. 1 Bst. a–e, 10,
-11, 12 Abs. 1–5, 13–
-15, 16 Abs. 3, 17, 20
-Abs. 1 Bst. b und c,
-29, 31–34, 36, 38, 39,
-43, 44, 46, 48, 49, 51,
-53, 54, 55, 57, 59–61,
-63, 65–67 FischV,
-Art. 9 Abs. 4, 15 Abs.
-2, 16 und 18–22
-PachtV)"
 
 Änderungstyp
-eingefügt
+geändert
 
 Beschluss
-18.06.2024
+04.07.2025
 
 Inkrafttreten Quelle (ASF seit 2002)
+01.08.2025
+2025_058
+
+geändert
+
+18.06.2024
+
 01.07.2024
+
 2024_047
 
 eingefügt
@@ -3217,37 +3187,77 @@ eingefügt
 
 2024_047
 
-geändert
-geändert
-geändert
+eingefügt
 
 18.06.2024
-01.10.2024
-01.10.2024
 
 01.07.2024
-01.01.2025
-01.01.2025
 
 2024_047
-2024_067
-2024_067
 
 umbenannt
 
-01.10.2024
+18.06.2024
 
-01.01.2025
+01.07.2024
 
-2024_067
+2024_047
 
 geändert
 
-29.10.2024
+18.06.2024
 
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+geändert
+geändert
+
+18.06.2024
+01.10.2024
+01.10.2024
+
+01.07.2024
+01.01.2025
 01.01.2025
 
-2024_078
+2024_047
+2024_067
+2024_067
 
 32
 
@@ -3270,8 +3280,87 @@ Art. 9 Abs. 4, 15 Abs.
 2, 16 und 18–22
 PachtV)"
 Art. A1-5 Abs. 1, Tabelle, "FR 301" /
+"Widerhandlungen
+(Art. 15 Abs. 2, 23,
+24, 27 Abs. 2, 34 und
+35 FischG, Art. 7
+Abs. 1 Bst. a–e, 10,
+11, 12 Abs. 1–5, 13–
+15, 16 Abs. 3, 17, 20
+Abs. 1 Bst. b und c,
+29, 31–34, 36, 38, 39,
+43, 44, 46, 48, 49, 51,
+53, 54, 55, 57, 59–61,
+63, 65–67 FischV,
+Art. 9 Abs. 4, 15 Abs.
+2, 16 und 18–22
+PachtV)"
+Art. A1-5 Abs. 1, Tabelle, "Widerhandlungen (Art. 15 Abs. 2,
+23, 24, 27 Abs. 2, 34
+und 35 FischG, Art. 7
+Abs. 1 Bst. a–e, 10,
+11, 12 Abs. 1–5, 13–
+15, 16 Abs. 3, 17, 20
+Abs. 1 Bst. b und c,
+29, 31–34, 36, 38, 39,
+43, 44, 46, 48, 49, 51,
+53, 54, 55, 57, 59–61,
+63, 65–67 FischV,
+Art. 9 Abs. 4, 15 Abs.
+2, 16 und 18–22
+PachtV)"
+Art. A1-5 Abs. 1, Tabelle, "FR 301" /
 "Pauschalbetrag"
 Art. A1-5 Abs. 1, Tabelle, "FR 302"
+
+Änderungstyp
+umbenannt
+
+Beschluss
+01.10.2024
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2025
+2024_067
+
+geändert
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+umbenannt
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+geändert
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+eingefügt
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+33
+
+33.11
+
+Ordnungsbussen – V
+Berührtes Element
 Art. A1-5 Abs. 1, Tabelle, "FR 302" /
 "Widerhandlungen
 (Art. 15 Abs. 2, 23,
@@ -3307,71 +3396,6 @@ Art. 9 Abs. 4, 15 Abs.
 PachtV)"
 Art. A1-5 Abs. 1, Tabelle, "FR 303" /
 "Pauschalbetrag"
-
-Änderungstyp
-umbenannt
-
-Beschluss
-29.10.2024
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2025
-2024_078
-
-geändert
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-eingefügt
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-geändert
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-eingefügt
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-geändert
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-geändert
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
-33
-
-33.11
-
-Ordnungsbussen – V
-Berührtes Element
 Art. A1-5 Abs. 1, Tabelle, "FR 304"
 Art. A1-5 Abs. 1, Tabelle, "FR 304" /
 "Widerhandlungen
@@ -3389,6 +3413,63 @@ Abs. 1 Bst. b und c,
 Art. 9 Abs. 4, 15 Abs.
 2, 16 und 18–22
 PachtV)"
+
+Änderungstyp
+geändert
+
+Beschluss
+29.10.2024
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2025
+2024_078
+
+eingefügt
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+geändert
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+geändert
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+umbenannt
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+geändert
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+34
+
+33.11
+
+Ordnungsbussen – V
+Berührtes Element
 Art. A1-5 Abs. 1, Tabelle, "FR 304" /
 "Widerhandlungen
 (Art. 15 Abs. 2, 23,
@@ -3410,31 +3491,47 @@ Art. A1-5 Abs. 1, Tabelle, "FR 304" /
 Art. A1-5 Abs. 1, Tabelle, "FR 304" /
 "Pauschalbetrag"
 Art. A1-5 Abs. 1, Tabelle, "FR 305"
+Art. A1-5 Abs. 1, Tabelle, "FR 305" /
+"Widerhandlungen
+(Art. 15 Abs. 2, 23,
+24, 27 Abs. 2, 34 und
+35 FischG, Art. 7
+Abs. 1 Bst. a–e, 10,
+11, 12 Abs. 1–5, 13–
+15, 16 Abs. 3, 17, 20
+Abs. 1 Bst. b und c,
+29, 31–34, 36, 38, 39,
+43, 44, 46, 48, 49, 51,
+53, 54, 55, 57, 59–61,
+63, 65–67 FischV,
+Art. 9 Abs. 4, 15 Abs.
+2, 16 und 18–22
+PachtV)"
+Art. A1-5 Abs. 1, Tabelle, "FR 305" /
+"Widerhandlungen
+(Art. 15 Abs. 2, 23,
+24, 27 Abs. 2, 34 und
+35 FischG, Art. 7
+Abs. 1 Bst. a–e, 10,
+11, 12 Abs. 1–5, 13–
+15, 16 Abs. 3, 17, 20
+Abs. 1 Bst. b und c,
+29, 31–34, 36, 38, 39,
+43, 44, 46, 48, 49, 51,
+53, 54, 55, 57, 59–61,
+63, 65–67 FischV,
+Art. 9 Abs. 4, 15 Abs.
+2, 16 und 18–22
+PachtV)"
 
 Änderungstyp
-umbenannt
+geändert
 
 Beschluss
-01.10.2024
+29.10.2024
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2025
-2024_067
-
-geändert
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-geändert
-
-29.10.2024
-
-01.01.2025
-
 2024_078
 
 geändert
@@ -3461,44 +3558,28 @@ umbenannt
 
 2024_067
 
-34
+geändert
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+geändert
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
+35
 
 33.11
 
 Ordnungsbussen – V
 Berührtes Element
-Art. A1-5 Abs. 1, Tabelle, "FR 305" /
-"Widerhandlungen
-(Art. 15 Abs. 2, 23,
-24, 27 Abs. 2, 34 und
-35 FischG, Art. 7
-Abs. 1 Bst. a–e, 10,
-11, 12 Abs. 1–5, 13–
-15, 16 Abs. 3, 17, 20
-Abs. 1 Bst. b und c,
-29, 31–34, 36, 38, 39,
-43, 44, 46, 48, 49, 51,
-53, 54, 55, 57, 59–61,
-63, 65–67 FischV,
-Art. 9 Abs. 4, 15 Abs.
-2, 16 und 18–22
-PachtV)"
-Art. A1-5 Abs. 1, Tabelle, "FR 305" /
-"Widerhandlungen
-(Art. 15 Abs. 2, 23,
-24, 27 Abs. 2, 34 und
-35 FischG, Art. 7
-Abs. 1 Bst. a–e, 10,
-11, 12 Abs. 1–5, 13–
-15, 16 Abs. 3, 17, 20
-Abs. 1 Bst. b und c,
-29, 31–34, 36, 38, 39,
-43, 44, 46, 48, 49, 51,
-53, 54, 55, 57, 59–61,
-63, 65–67 FischV,
-Art. 9 Abs. 4, 15 Abs.
-2, 16 und 18–22
-PachtV)"
 Art. A1-5 Abs. 1, Tabelle, "FR 306"
 Art. A1-5 Abs. 1, Tabelle, "FR 306" /
 "Widerhandlungen
@@ -3516,111 +3597,52 @@ Abs. 1 Bst. b und c,
 Art. 9 Abs. 4, 15 Abs.
 2, 16 und 18–22
 PachtV)"
+Art. A1-5 Abs. 1, Tabelle, "FR 306" /
+"Widerhandlungen
+(Art. 15 Abs. 2, 23,
+24, 27 Abs. 2, 34 und
+35 FischG, Art. 7
+Abs. 1 Bst. a–e, 10,
+11, 12 Abs. 1–5, 13–
+15, 16 Abs. 3, 17, 20
+Abs. 1 Bst. b und c,
+29, 31–34, 36, 38, 39,
+43, 44, 46, 48, 49, 51,
+53, 54, 55, 57, 59–61,
+63, 65–67 FischV,
+Art. 9 Abs. 4, 15 Abs.
+2, 16 und 18–22
+PachtV)"
+Art. A1-5 Abs. 1, Tabelle, "FR 306" /
+"Pauschalbetrag"
+Art. A1-5 Abs. 1, Tabelle, "FR 306" /
+"Pauschalbetrag"
+Art. A1-5 Abs. 1, Tabelle, "FR 307" /
+"Widerhandlungen
+(Art. 15 Abs. 2, 23,
+24, 27 Abs. 2, 34 und
+35 FischG, Art. 7
+Abs. 1 Bst. a–e, 10,
+11, 12 Abs. 1–5, 13–
+15, 16 Abs. 3, 17, 20
+Abs. 1 Bst. b und c,
+29, 31–34, 36, 38, 39,
+43, 44, 46, 48, 49, 51,
+53, 54, 55, 57, 59–61,
+63, 65–67 FischV,
+Art. 9 Abs. 4, 15 Abs.
+2, 16 und 18–22
+PachtV)"
 
 Änderungstyp
-geändert
-
-Beschluss
-01.10.2024
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2025
-2024_067
-
-geändert
-
-29.10.2024
-
-01.01.2025
-
-2024_078
-
 umbenannt
 
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-geändert
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-35
-
-33.11
-
-Ordnungsbussen – V
-Berührtes Element
-Art. A1-5 Abs. 1, Tabelle, "FR 306" /
-"Widerhandlungen
-(Art. 15 Abs. 2, 23,
-24, 27 Abs. 2, 34 und
-35 FischG, Art. 7
-Abs. 1 Bst. a–e, 10,
-11, 12 Abs. 1–5, 13–
-15, 16 Abs. 3, 17, 20
-Abs. 1 Bst. b und c,
-29, 31–34, 36, 38, 39,
-43, 44, 46, 48, 49, 51,
-53, 54, 55, 57, 59–61,
-63, 65–67 FischV,
-Art. 9 Abs. 4, 15 Abs.
-2, 16 und 18–22
-PachtV)"
-Art. A1-5 Abs. 1, Tabelle, "FR 306" /
-"Pauschalbetrag"
-Art. A1-5 Abs. 1, Tabelle, "FR 306" /
-"Pauschalbetrag"
-Art. A1-5 Abs. 1, Tabelle, "FR 307" /
-"Widerhandlungen
-(Art. 15 Abs. 2, 23,
-24, 27 Abs. 2, 34 und
-35 FischG, Art. 7
-Abs. 1 Bst. a–e, 10,
-11, 12 Abs. 1–5, 13–
-15, 16 Abs. 3, 17, 20
-Abs. 1 Bst. b und c,
-29, 31–34, 36, 38, 39,
-43, 44, 46, 48, 49, 51,
-53, 54, 55, 57, 59–61,
-63, 65–67 FischV,
-Art. 9 Abs. 4, 15 Abs.
-2, 16 und 18–22
-PachtV)"
-Art. A1-5 Abs. 1, Tabelle, "FR 307" /
-"Widerhandlungen
-(Art. 15 Abs. 2, 23,
-24, 27 Abs. 2, 34 und
-35 FischG, Art. 7
-Abs. 1 Bst. a–e, 10,
-11, 12 Abs. 1–5, 13–
-15, 16 Abs. 3, 17, 20
-Abs. 1 Bst. b und c,
-29, 31–34, 36, 38, 39,
-43, 44, 46, 48, 49, 51,
-53, 54, 55, 57, 59–61,
-63, 65–67 FischV,
-Art. 9 Abs. 4, 15 Abs.
-2, 16 und 18–22
-PachtV)"
-Art. A1-5 Abs. 1, Tabelle, "FR 307" /
-"Pauschalbetrag"
-
-Änderungstyp
-geändert
-
 Beschluss
-29.10.2024
+01.10.2024
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2025
-2024_078
+2024_067
 
 geändert
 
@@ -3669,6 +3691,24 @@ geändert
 Ordnungsbussen – V
 Berührtes Element
 Art. A1-5 Abs. 1, Tabelle, "FR 307" /
+"Widerhandlungen
+(Art. 15 Abs. 2, 23,
+24, 27 Abs. 2, 34 und
+35 FischG, Art. 7
+Abs. 1 Bst. a–e, 10,
+11, 12 Abs. 1–5, 13–
+15, 16 Abs. 3, 17, 20
+Abs. 1 Bst. b und c,
+29, 31–34, 36, 38, 39,
+43, 44, 46, 48, 49, 51,
+53, 54, 55, 57, 59–61,
+63, 65–67 FischV,
+Art. 9 Abs. 4, 15 Abs.
+2, 16 und 18–22
+PachtV)"
+Art. A1-5 Abs. 1, Tabelle, "FR 307" /
+"Pauschalbetrag"
+Art. A1-5 Abs. 1, Tabelle, "FR 307" /
 "Pauschalbetrag"
 Art. A1-5 Abs. 1, Tabelle, "FR 308" /
 "Widerhandlungen
@@ -3704,9 +3744,6 @@ Art. 9 Abs. 4, 15 Abs.
 PachtV)"
 Art. A1-5 Abs. 1, Tabelle, "FR 308" /
 "Pauschalbetrag"
-Art. A1-5 Abs. 1, Tabelle, "FR 308" /
-"Pauschalbetrag"
-Art. A1-5 Abs. 1, Tabelle, "FR 309"
 
 Änderungstyp
 geändert
@@ -3750,7 +3787,7 @@ geändert
 
 2024_078
 
-umbenannt
+geändert
 
 01.10.2024
 
@@ -3764,6 +3801,9 @@ umbenannt
 
 Ordnungsbussen – V
 Berührtes Element
+Art. A1-5 Abs. 1, Tabelle, "FR 308" /
+"Pauschalbetrag"
+Art. A1-5 Abs. 1, Tabelle, "FR 309"
 Art. A1-5 Abs. 1, Tabelle, "FR 309" /
 "Widerhandlungen
 (Art. 15 Abs. 2, 23,
@@ -3800,40 +3840,24 @@ Art. A1-5 Abs. 1, Tabelle, "FR 309" /
 "Pauschalbetrag"
 Art. A1-5 Abs. 1, Tabelle, "FR 309" /
 "Pauschalbetrag"
-Art. A1-5 Abs. 1, Tabelle, "FR 310" /
-"Widerhandlungen
-(Art. 15 Abs. 2, 23,
-24, 27 Abs. 2, 34 und
-35 FischG, Art. 7
-Abs. 1 Bst. a–e, 10,
-11, 12 Abs. 1–5, 13–
-15, 16 Abs. 3, 17, 20
-Abs. 1 Bst. b und c,
-29, 31–34, 36, 38, 39,
-43, 44, 46, 48, 49, 51,
-53, 54, 55, 57, 59–61,
-63, 65–67 FischV,
-Art. 9 Abs. 4, 15 Abs.
-2, 16 und 18–22
-PachtV)"
 
 Änderungstyp
 geändert
 
 Beschluss
-01.10.2024
+29.10.2024
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2025
-2024_067
+2024_078
 
-geändert
+umbenannt
 
-29.10.2024
+01.10.2024
 
 01.01.2025
 
-2024_078
+2024_067
 
 geändert
 
@@ -3858,6 +3882,14 @@ geändert
 01.01.2025
 
 2024_067
+
+geändert
+
+29.10.2024
+
+01.01.2025
+
+2024_078
 
 38
 
@@ -3882,6 +3914,22 @@ Art. 9 Abs. 4, 15 Abs.
 2, 16 und 18–22
 PachtV)"
 Art. A1-5 Abs. 1, Tabelle, "FR 310" /
+"Widerhandlungen
+(Art. 15 Abs. 2, 23,
+24, 27 Abs. 2, 34 und
+35 FischG, Art. 7
+Abs. 1 Bst. a–e, 10,
+11, 12 Abs. 1–5, 13–
+15, 16 Abs. 3, 17, 20
+Abs. 1 Bst. b und c,
+29, 31–34, 36, 38, 39,
+43, 44, 46, 48, 49, 51,
+53, 54, 55, 57, 59–61,
+63, 65–67 FischV,
+Art. 9 Abs. 4, 15 Abs.
+2, 16 und 18–22
+PachtV)"
+Art. A1-5 Abs. 1, Tabelle, "FR 310" /
 "Pauschalbetrag"
 Art. A1-5 Abs. 1, Tabelle, "FR 310" /
 "Pauschalbetrag"
@@ -3901,41 +3949,15 @@ Abs. 1 Bst. b und c,
 Art. 9 Abs. 4, 15 Abs.
 2, 16 und 18–22
 PachtV)"
-Art. A1-5 Abs. 1, Tabelle, "FR 311" /
-"Widerhandlungen
-(Art. 15 Abs. 2, 23,
-24, 27 Abs. 2, 34 und
-35 FischG, Art. 7
-Abs. 1 Bst. a–e, 10,
-11, 12 Abs. 1–5, 13–
-15, 16 Abs. 3, 17, 20
-Abs. 1 Bst. b und c,
-29, 31–34, 36, 38, 39,
-43, 44, 46, 48, 49, 51,
-53, 54, 55, 57, 59–61,
-63, 65–67 FischV,
-Art. 9 Abs. 4, 15 Abs.
-2, 16 und 18–22
-PachtV)"
-Art. A1-5 Abs. 1, Tabelle, "FR 311" /
-"Pauschalbetrag"
 
 Änderungstyp
 geändert
 
 Beschluss
-29.10.2024
+01.10.2024
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2025
-2024_078
-
-geändert
-
-01.10.2024
-
-01.01.2025
-
 2024_067
 
 geändert
@@ -3977,6 +3999,24 @@ geändert
 Ordnungsbussen – V
 Berührtes Element
 Art. A1-5 Abs. 1, Tabelle, "FR 311" /
+"Widerhandlungen
+(Art. 15 Abs. 2, 23,
+24, 27 Abs. 2, 34 und
+35 FischG, Art. 7
+Abs. 1 Bst. a–e, 10,
+11, 12 Abs. 1–5, 13–
+15, 16 Abs. 3, 17, 20
+Abs. 1 Bst. b und c,
+29, 31–34, 36, 38, 39,
+43, 44, 46, 48, 49, 51,
+53, 54, 55, 57, 59–61,
+63, 65–67 FischV,
+Art. 9 Abs. 4, 15 Abs.
+2, 16 und 18–22
+PachtV)"
+Art. A1-5 Abs. 1, Tabelle, "FR 311" /
+"Pauschalbetrag"
+Art. A1-5 Abs. 1, Tabelle, "FR 311" /
 "Pauschalbetrag"
 Art. A1-5 Abs. 1, Tabelle, "FR 312"
 Art. A1-5 Abs. 1, Tabelle, "FR 312" /
@@ -4011,9 +4051,6 @@ Abs. 1 Bst. b und c,
 Art. 9 Abs. 4, 15 Abs.
 2, 16 und 18–22
 PachtV)"
-Art. A1-5 Abs. 1, Tabelle, "FR 312" /
-"Pauschalbetrag"
-Art. A1-5 Abs. 1, Tabelle, "FR 313"
 
 Änderungstyp
 geändert
@@ -4025,6 +4062,22 @@ Inkrafttreten Quelle (ASF seit 2002)
 01.01.2025
 2024_078
 
+geändert
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+geändert
+
+29.10.2024
+
+01.01.2025
+
+2024_078
+
 umbenannt
 
 01.10.2024
@@ -4049,28 +4102,15 @@ geändert
 
 2024_078
 
-geändert
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
-umbenannt
-
-01.10.2024
-
-01.01.2025
-
-2024_067
-
 40
 
 33.11
 
 Ordnungsbussen – V
 Berührtes Element
+Art. A1-5 Abs. 1, Tabelle, "FR 312" /
+"Pauschalbetrag"
+Art. A1-5 Abs. 1, Tabelle, "FR 313"
 Art. A1-5 Abs. 1, Tabelle, "FR 313" /
 "Widerhandlungen
 (Art. 15 Abs. 2, 23,
@@ -4129,6 +4169,22 @@ Beschluss
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2025
+2024_067
+
+umbenannt
+
+01.10.2024
+
+01.01.2025
+
+2024_067
+
+geändert
+
+01.10.2024
+
+01.01.2025
+
 2024_067
 
 geändert
