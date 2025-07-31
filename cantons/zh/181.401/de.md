@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.401"
 title: "Vollzugsverordnung zur Personalverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249561/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23851"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ a. als Arbeitstage die Arbeitstage der massgebenden 5-, 5½- oder 6Tage-Woche,
 b. als Wochen oder Monate volle Wochen zu sieben Tagen oder volle
 tatsächliche Kalendermonate.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 1
 
@@ -142,7 +142,7 @@ Pfarrer und Angestellte ungeachtet der Zahl der Arbeitsverhältnisse Eintrittsda
 ein fiktives Eintrittsdatum festgesetzt. Dieses bezeichnet den Zeitpunkt (§ 25 PVO)
 des Beginns der ersten, für die Berechnung der Dienstjahre zu berücksichtigenden Tätigkeit.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 3
 
@@ -232,7 +232,7 @@ Kirchenpflege gleichzeitig eine Kopie ihres Gesuchs zu.
 2 Der Kirchenrat entscheidet über den Zeitpunkt der Entlassung
 aus dem Amt und regelt die Stellvertretung.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 5
 
@@ -342,7 +342,7 @@ entwicklung,
 Gegenstand
 b. der Überprüfung von Leistung und Verhalten sowie der Arbeitssituation der Angestellten,
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 7
 
@@ -435,7 +435,7 @@ vertreterinnen und Stellvertretern gemäss Art. 121 Abs. 1 der Kirchen- (§ 85 A
 ordnung, die seit mindestens einem Jahr in der Kirchgemeinde tätig PVO)
 sind.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 9
 
@@ -521,7 +521,7 @@ j. Jahresabrechnungen der persönlichen Zeitbuchhaltung,
 k. Korrespondenzen zwischen der Anstellungsinstanz sowie Pfarrerinnen, Pfarrern und Angestellten,
 l. Akten über besondere Ereignisse und Verfahren.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 11
 
@@ -606,7 +606,7 @@ Lohnstatistiken.
 und Angestellten bearbeitet werden:
 a. Name, Adresse, Telefonnummer, E-Mail-Adresse, Geburtsdatum
 und Zivilstand,
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 13
 
@@ -696,7 +696,7 @@ erweitert.
 3 Die Beträge dieser Lohnklassen und die Stufen sind im Anhang 3
 zu dieser Verordnung festgelegt.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 15
 
@@ -788,7 +788,7 @@ der bisherigen Stufe in eine Lohnklasse überführt, die der Einreihungsplan fü
 und Pfarrer
 men von § 50 eine individuelle Lohnerhöhung gewähren.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 17
 
@@ -885,7 +885,7 @@ Höhe des Dienstaltersgeschenks nach dem durchschnittlichen Beschäf- (§ 69 Abs
 PVO)
 tigungsgrad der letzten zehn beziehungsweise fünf Jahre.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 19
 
@@ -963,7 +963,7 @@ bewilligten Kredite gewähren.
 sind nicht an die Termine für individuelle Lohnerhöhungen gemäss
 § 53 Abs. 1 gebunden.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 21
 
@@ -1050,7 +1050,7 @@ von Lunch-Checks.
 amtlichen oder dienstlichen Tätigkeiten werden vergütet, wenn die
 Verpflegungsart nicht gewählt werden kann.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 23
 
@@ -1139,7 +1139,7 @@ in einer Kirchgemeinde
 Ferien während der örtlichen Schulferien. §§ 83–90 sind nicht anwend- und Katecheten
 bar.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 25
 
@@ -1237,7 +1237,7 @@ Trägerschaft
 und in Pfarrämtern der
 Gesamtkirchlichen Dienste
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 27
 
@@ -1333,7 +1333,7 @@ b. Stellensuche in gekündigter Stellung die notwendige Zeit, in der
 Regel höchstens fünf Arbeitstage,
 c. Wohnungswechsel ein Arbeitstag,
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 29
 
@@ -1420,7 +1420,7 @@ Weiterbildungsveranstaltungen.23
 2 Eine Abordnung bedarf der Bewilligung durch die Anstellungsinstanz, wenn sie im Einzelfall mehr als fünf Arbeitstage beansprucht.
 Der Kirchenrat nimmt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern vorgängig Rücksprache mit der Kirchenpflege.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 31
 
@@ -1508,7 +1508,7 @@ Monat, so reichen Pfarrerinnen, Pfarrer und Angestellte jeweils zu
 Beginn der folgenden Monate oder gemäss besonderer Weisung der
 Anstellungsinstanz weitere ärztliche Zeugnisse ein.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 33
 
@@ -1595,7 +1595,7 @@ der Lohnfortzahlung bei Krankheit oder Unfall wieder vollständig
 arbeitsfähig waren, erneut teilweise arbeitsunfähig, so wird ihnen der
 volle Lohn während längstens dreier Monate weiter ausgerichtet.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 35
 
@@ -1679,7 +1679,7 @@ versicherten Lohn ausrichten.
 2 Komplementärrenten von Einrichtungen der beruflichen Vorsorge
 werden auf die Leistungen gemäss Abs. 1 angerechnet.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 37
 
@@ -1752,7 +1752,7 @@ ununterbrochen bestanden,
 3. die gegenseitige Unterstützungspflicht wurde schriftlich vereinbart und die Vereinbarung wurde innert dreier Monate nach
 dem Todesfall der Anstellungsinstanz eingereicht,
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 39
 
@@ -1839,7 +1839,7 @@ Freitag endet,
 d. einen Freisonntag unmittelbar nach der Leitung eines Lagers oder
 einer vergleichbaren Veranstaltung im Rahmen der religionspädagogischen Module, sofern diese ununterbrochen mindestens fünf Tage
 dauern und erst am vorangehenden Freitag enden.
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 41
 
@@ -1919,7 +1919,7 @@ Sonntagen und kirchlichen Feiertagen zu leisten haben.
 2 Die Arbeitszeit wird nach Massgabe der nachfolgenden Bestimmungen flexibel gestaltet. Vorbehalten bleiben abweichende Beschlüsse
 der Anstellungsinstanz.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 43
 
@@ -1937,22 +1937,31 @@ Abzug gebracht.
 Katechetinnen
 und Katecheten
 
-§ 137. 1 Die Arbeitszeit von Angestellten im katechetischen Dienst
+§ 137.33 1 Die Arbeitszeit von Angestellten im katechetischen Dienst
 richtet sich nach der ordnungsgemässen Erfüllung der Unterrichtsverpflichtung im Rahmen der religionspädagogischen Module, nach den
 weiteren Berufspflichten sowie nach der obligatorischen und freiwilligen Weiterbildung23.
-2 Die Unterrichtsverpflichtung für ein volles Pensum umfasst 28 Wochenlektionen. Eine Lektion dauert 45 Minuten.
+2 Die Unterrichtsverpflichtung für ein volles Pensum umfasst 20 Wochenlektionen. Sie entspricht einem vollen Pensum von brutto 2184 Stunden (52 Wochen × 42 Stunden). Eine Lektion dauert 45 Minuten.
 3 Die Unterrichtsvorbereitung, die Zusammenarbeit in der Kirchgemeinde, mit den Eltern und anderen Erziehungsberechtigten sowie
 mit der Kirchenpflege und die Erledigung administrativer Arbeiten
 finden unabhängig vom Pensum in der unterrichtsfreien Zeit statt und
 bilden Bestandteile der Lektionen gemäss Abs. 2.
 4 Die Weiterbildung23 ausserhalb der Unterrichtszeit im Umfang von
 bis zu vier Wochen pro Jahr berechtigt zu keinen zusätzlichen Lohnansprüchen.
-5 §§ 136, 139 Abs. 2–4 und 140–151 sind nicht anwendbar.
+5 Die Kirchgemeinden legen die Anzahl und die zeitliche Gestaltung der religionspädagogischen Module für das folgende Schuljahr
+jeweils bis zum 30. April fest und teilen die Stellenpensen zu. Eine
+Erhöhung des Pensums ist nur mit Zustimmung der Angestellten möglich. Unterschreitet das zugeteilte Stellenpensum den Beschäftigungsgrad
+gemäss der bestehenden Anstellungsverfügung, sind die Bestimmungen
+über die Beendigung des Anstellungsverhältnisses anwendbar.
+6 §§ 136, 139 Abs. 2–4 und 140–151 sind nicht anwendbar.
 
-Ruhetage
-a. Grundsatz
+44
 
-§ 138. 1 Sofern der Kirchenrat in besonderen Fällen keine abweichende Regelung trifft, gelten neben den Samstagen und Sonntagen
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+181.401
+
+§ 138. 1 Sofern der Kirchenrat in besonderen Fällen keine abwei- Ruhetage
+chende Regelung trifft, gelten neben den Samstagen und Sonntagen a. Grundsatz
 a. als zusätzliche ganze oder halbe Ruhetage Neujahrstag, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, 1. August, Nachmittag des 24. Dezember, erster und zweiter Weihnachtstag sowie weitere Tage nach örtlichem Gebrauch,
 b. als Arbeitstage mit einer reduzierten Sollzeit von sechs Stunden:
 die Tage vor Karfreitag und Auffahrt sowie der Silvester; an diesen
@@ -1960,12 +1969,6 @@ Tagen wird der Arbeitsschluss, vorbehältlich abweichender Regelungen, auf 15.00
 2 Für die Ruhetage von Angestellten, die ihren Dienst regelmässig an
 Sonntagen und kirchlichen Feiertagen leisten, gelten Abs. 1 lit. b und
 § 132 a Abs. 1.30
-44
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
-181.401
-
 § 139. 1 Zusätzliche ganze oder halbe Ruhetage, die auf Samstage b. Nachoder Sonntage fallen, werden nicht nachgewährt. Die gleiche Rege- gewährung
 lung gilt sinngemäss für Anstellungsverhältnisse, in denen am Samstag
 oder Sonntag voll- oder teilzeitlich gearbeitet wird.
@@ -1986,21 +1989,24 @@ arbeitszeit
 Beschäftigungsgrad im Durchschnitt pro Woche zu leisten ist. Die tägliche Sollzeit dient zur Berechnung des Arbeitszeitsaldos und darf
 8 Stunden 24 Minuten nicht überschreiten.
 3 Als Regelarbeitszeit gilt die für den Regelfall vereinbarte Aufteilung der wöchentlichen Arbeitszeit.
-4 Die Regelarbeitszeit wird innerhalb des Tagesrahmens unter
-Berücksichtigung der dienstlichen und persönlichen Verhältnisse vereinbart. Die Vereinbarung kann sich auf die tägliche Sollzeit beschränken oder durch feste zeitliche Einteilungen ergänzt werden.
-§ 141. 1 Bei einem Tagespensum von mehr als sechs Stunden ist Pausen
-eine Pause von mindestens 30 Minuten einzuhalten. Sie gilt nicht als
-Arbeitszeit.
-2 Für zusätzliche Pausen können pro halben Arbeitstag höchstens
-15 Minuten auf die Arbeitszeit angerechnet werden.
-
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 45
 
 181.401
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+4 Die Regelarbeitszeit wird innerhalb des Tagesrahmens unter
+Berücksichtigung der dienstlichen und persönlichen Verhältnisse vereinbart. Die Vereinbarung kann sich auf die tägliche Sollzeit beschränken oder durch feste zeitliche Einteilungen ergänzt werden.
+
+Pausen
+
+§ 141. 1 Bei einem Tagespensum von mehr als sechs Stunden ist
+eine Pause von mindestens 30 Minuten einzuhalten. Sie gilt nicht als
+Arbeitszeit.
+2 Für zusätzliche Pausen können pro halben Arbeitstag höchstens
+15 Minuten auf die Arbeitszeit angerechnet werden.
 
 Arbeitszeitsaldo
 a. Grundsatz
@@ -2038,14 +2044,6 @@ d. Ausgleich
 durch den Bezug von ganzen und halben Tagen ausgeglichen werden.
 2 Pro Kalenderjahr dürfen insgesamt höchstens 15 ganze Arbeitstage ausgeglichen werden. Der Ausgleichsanspruch besteht bei einem
 teilzeitlichen Pensum anteilmässig.
-3 Die Anstellungsinstanz kann einen höheren Kompensationsrahmen vorsehen oder diesen nach Massgabe der dienstlichen Verhältnisse einschränken.
-
-e. Übertragung,
-Ausgleich und
-Vergütung
-
-§ 146. 1 Der Arbeitszeitsaldo ist nach Möglichkeit innerhalb des
-Kalenderjahres auszugleichen. Mit dem Jahreswechsel darf ein positiver oder negativer Arbeitszeitsaldo im Umfang der Sollzeit von höchstens zwei Arbeitswochen übertragen werden.
 
 46
 
@@ -2053,6 +2051,12 @@ VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
+3 Die Anstellungsinstanz kann einen höheren Kompensationsrahmen vorsehen oder diesen nach Massgabe der dienstlichen Verhältnisse einschränken.
+
+§ 146. 1 Der Arbeitszeitsaldo ist nach Möglichkeit innerhalb des e. Übertragung,
+Kalenderjahres auszugleichen. Mit dem Jahreswechsel darf ein positi- Ausgleich und
+ver oder negativer Arbeitszeitsaldo im Umfang der Sollzeit von höchs- Vergütung
+tens zwei Arbeitswochen übertragen werden.
 2 Ein den Umfang gemäss Abs. 1 übersteigender positiver Arbeitszeitsaldo verfällt am Jahresende. Die Anstellungsinstanz kann dessen
 Übertragung oder Auszahlung bewilligen, wenn ein Ausgleich innerhalb
 des Kalenderjahres aus zwingenden dienstlichen oder triftigen persönlichen Gründen nicht möglich war. Angestellten ab Lohnklasse 15 wird
@@ -2061,7 +2065,6 @@ ein positiver Arbeitszeitsaldo nur ausbezahlt, wenn er mehr als 120 Stunden betr
 4 Bei Auflösung des Anstellungsverhältnisses ist der Arbeitszeitsaldo auf den Zeitpunkt des Austritts auszugleichen. Die Auszahlung
 eines positiven Arbeitszeitsaldos richtet sich nach Abs. 2. Sie erfolgt
 ohne Zuschlag. Die Anstellungsinstanz kann einen negativen Arbeitszeitsaldo mit dem Lohn verrechnen.16
-
 § 147. 1 Überstunden sind Arbeitszeit, die über die vereinbarte Überstunden
 Regelarbeitszeit hinaus für bestimmte, klar abgegrenzte Zeiten und a. Begriff
 ausserordentliche Aufträge geleistet wird, wenn dadurch die Sollzeit
@@ -2079,19 +2082,19 @@ möglich, werden Überstunden ausnahmsweise vergütet.
 § 149. 1 Angestellten bis Lohnklasse 11 wird für Überstunden bei c. Zuschlag und
 Zeitausgleich ein Zeitzuschlag und bei Barvergütung ein Geldzuschlag Vergütung
 von 25% gewährt.
-2 Der massgebende Stundenansatz für die Vergütung beträgt bei
-einer wöchentlichen Arbeitszeit von 42 Stunden 1앛2184 des Jahreslohns.
-3 Pro Kalenderjahr werden höchstens 120 Überstunden vergütet.
-Die Anstellungsinstanz kann ausnahmsweise eine höhere Stundenzahl
-vergüten.
-
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 47
 
 181.401
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+2 Der massgebende Stundenansatz für die Vergütung beträgt bei
+einer wöchentlichen Arbeitszeit von 42 Stunden 1앛2184 des Jahreslohns.
+3 Pro Kalenderjahr werden höchstens 120 Überstunden vergütet.
+Die Anstellungsinstanz kann ausnahmsweise eine höhere Stundenzahl
+vergüten.
 
 Zeitbuchhaltung
 a. Grundsatz29
@@ -2130,17 +2133,14 @@ Im Übrigen werden sie auf den Arbeitszeitsaldo angerechnet.
 4 Die Anstellungsinstanz kann für Bereitschaftsdienste ausserhalb
 des Arbeitsortes eine Entschädigung ausrichten.20
 
-Öffnungszeiten
-
-§ 152. 1 Die Kirchenpflegen regeln die Öffnungszeiten der Dienste
-der Kirchgemeinde, der Kirchenrat jene der Gesamtkirchlichen Dienste.
-
 48
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
+§ 152. 1 Die Kirchenpflegen regeln die Öffnungszeiten der Dienste Öffnungszeiten
+der Kirchgemeinde, der Kirchenrat jene der Gesamtkirchlichen Dienste.
 2 Die Kirchenpflegen und der Kirchenrat können die Dienste der
 Kirchgemeinde beziehungsweise die Gesamtkirchlichen Dienste während allgemeinen Festtagspausen, insbesondere über Weihnacht und
 Neujahr, oder in Ferienzeiten ganz oder teilweise schliessen. Die während solchen Schliessungen ausfallende Arbeitszeit unterliegt grundsätzlich dem Zeitausgleich.
@@ -2164,7 +2164,7 @@ Pfarrerinnen und Pfarrern der Kirchenpflege bei Bedarf vorgängig
 Gelegenheit zur Stellungnahme.
 2 Die Bewilligungspflicht gemäss Abs. 1 gilt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern auch im Fall einer Kostenbeteiligung der Kirchgemeinde.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 49
 
@@ -2246,7 +2246,7 @@ Verpflegung.
 4 Bei Fortbildungen kann die Anstellungsinstanz anstelle eines Gesuchs gemäss Abs. 1 die vorgängige schriftliche Information auf dem
 vom Kirchenrat zur Verfügung gestellten Formular als ausreichend erklären. Abs. 2 und 3 gelten sinngemäss.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 51
 
@@ -2334,7 +2334,7 @@ im Interesse der Anstellungsinstanz liegt,
 b. zu 50%, wenn die Weiterbildung teilweise im Zusammenhang mit
 den amtlichen oder dienstlichen Tätigkeiten von Pfarrerinnen, Pfarrern und Angestellten steht und deshalb oder aus anderen Gründen teilweise im Interesse der Anstellungsinstanz liegt,
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 53
 
@@ -2413,7 +2413,7 @@ sofern sie über längere Zeit betrieben und durch Vorlesungen oder
 Veröffentlichungen ausgewiesen wird.
 3 Pfarrerinnen und Pfarrer widmen sich unabhängig von der Weiterbildungspflicht gemäss § 163 Abs. 5 in einem angemessenen Umfang dem persönlichen Literaturstudium.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 55
 
@@ -2504,7 +2504,7 @@ Anstellungsinstanz mindestens sechs Monate vor dessen Beginn einzureichen.
 Bezugs gemäss § 165 Abs. 4 am ersten Tag eines Monats.
 6 Die Anstellungsinstanz regelt die Stellvertretung während eines
 Weiterbildungsurlaubs. Diese erfolgt in erster Linie in kollegialer Absprache. Ist dies nicht möglich, so trägt die Anstellungsinstanz die Kosten der Stellvertretung.22
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 57
 
@@ -2584,7 +2584,7 @@ informieren über Änderungen.
 kostenlosen Bezug von neuen Ausgaben und Nachträgen der Verordnungen und Regelungen gemäss Abs. 1. Sie beziehen diese bei der
 Anstellungsinstanz.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 59
 
@@ -2673,7 +2673,7 @@ Fotokopien
 üblichen Umfang übersteigt.
 2 Fotokopien für private Zwecke sind zu vergüten.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 61
 
@@ -2742,7 +2742,7 @@ der Kirchgemeinde nutzen,
 b. der betreffenden Institution gegenüber Pfarrerinnen und Pfarrern
 in Institutionen, soweit diese die technische Infrastruktur der Institution nutzen.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 63
 
@@ -2825,7 +2825,7 @@ dessen Änderung.
 unter den Angestellten der Gesamtkirchlichen Dienste sowie den
 Pfarrerinnen und Pfarrern in Institutionen.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 65
 
@@ -2909,7 +2909,7 @@ Hinsicht zu erfüllen haben.
 2 Er bezeichnet die Ausbildungen, welche die Angestellten als Voraussetzung für die Zulassung zum kirchenmusikalischen, diakonischen
 und katechetischen Dienst sowie zum Dienst im Sekretariat einer Kirchgemeinde, als Sigristin oder Sigrist sowie als Hauswartin oder Hauswart vorzuweisen haben.
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 67
 
@@ -3002,7 +3002,7 @@ Inkrafttreten
 (OS 72, 604)
 § 160 a ist auf die im Zeitpunkt von dessen Inkrafttreten bereits
 bewilligten Weiterbildungen nicht anwendbar.
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 69
 
@@ -3022,6 +3022,10 @@ Abs. 1 lit. a in der Fassung vom 6. Juli 2011 anwendbar.
 II. Auf Weiterbildungsurlaube, die im Zeitpunkt des Inkrafttretens
 dieser Änderung der Vollzugsverordnung zur Personalverordnung gemäss § 167 Abs. 3 beantragt sind, ist § 167 Abs. 2 nicht anwendbar.
 
+Übergangsbestimmung zur Änderung vom 7. Mai 2025 (OS 80, 162)
+Die Kirchgemeinden setzen § 137 Abs. 2 Sätze 1 und 2 spätestens
+binnen zweier Jahre nach dem Inkrafttreten dieser Bestimmung um.
+
 1
 
 OS 66, 680; Begründung siehe ABl 2011, 2129.
@@ -3036,12 +3040,6 @@ LS 181.10.
 10 SR 822.11; Art. 35 ff.
 11 SR 832.20.
 12 SR 834.1.
-13 Eingefügt durch B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In
-Kraft seit 1. Januar 2014.
-14 Fassung gemäss B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In
-Kraft seit 1. Januar 2014.
-15 Eingefügt durch V über das Pfarramt in der Landeskirche vom 3. September
-2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
 2
 
 70
@@ -3050,9 +3048,15 @@ VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
-16
+13
 
-Fassung gemäss V über das Pfarramt in der Landeskirche vom 3. September
+Eingefügt durch B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In
+Kraft seit 1. Januar 2014.
+14 Fassung gemäss B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In
+Kraft seit 1. Januar 2014.
+15 Eingefügt durch V über das Pfarramt in der Landeskirche vom 3. September
+2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
+16 Fassung gemäss V über das Pfarramt in der Landeskirche vom 3. September
 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
 17 Aufgehoben durch V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
 18 Nummerierung gemäss V über das Pfarramt in der Landeskirche vom 3. September 2014 (OS 69, 410; ABl 2014-09-19). In Kraft seit 1. Januar 2015.
@@ -3084,7 +3088,9 @@ seit 1. Januar 2025.
 seit 1. Januar 2025.
 32 Nummerierung gemäss B vom 12. Juni 2024 (OS 79, 379; ABl 2024-06-28). In
 Kraft seit 1. Januar 2025.
-1. 1. 25 - 127
+33 Fassung gemäss B vom 7. Mai 2025 (OS 80, 162; ABl 2025-05-16). In Kraft seit
+1. August 2025.
+1. 10. 25 - 130
 
 71
 
@@ -3167,7 +3173,7 @@ Sachbearbeiter/in
 Sozialarbeiter/in HF
 Sozialdiakon/in HF
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 73
 
@@ -3261,7 +3267,7 @@ Gemeindepfarrer/in
 Geschäftsleiter/in
 Pfarrer/in in Institutionen
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 75
 
@@ -4125,7 +4131,7 @@ AS
 
 77 965
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 99 855 105 765
 
@@ -4551,6 +4557,6 @@ LK
 125 305
 123 819
 
-1. 1. 25 - 127
+1. 10. 25 - 130
 
 79
