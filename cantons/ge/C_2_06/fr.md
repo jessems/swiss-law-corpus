@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 06"
 title: "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles)"
 lang: "fr"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242084/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254909/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31791"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la fo
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er août 2024
+Dernières modifications au 1er août 2025
 
 Accord intercantonal sur les
 contributions dans le domaine de
@@ -203,13 +203,13 @@ Principauté du Liechtenstein
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors
 les mêmes droits et les mêmes obligations que les cantons signataires.
 
-Annexe pour l’année scolaire 2024/2025
+Annexe pour l’année scolaire 2025/2026
 1.
 Offres
 Formations
 transitoires
 
-(11)
+(12)
 
 Offres et tarifs
 Volume
@@ -220,7 +220,7 @@ semaine
 Remarques
 
 Tarif1 annuel
-8 100 francs
+8 200 francs
 
 Source SILGENEVE PUBLIC, 3
 
@@ -258,7 +258,7 @@ Procédures de
 qualification7
 
 Tarif1 annuel
-15 700 francs
+15 800 francs
 
 1 à 7 leçon(s)
 
@@ -277,14 +277,14 @@ année
 d'apprentissage
 de base
 
-8 100 francs
+8 200 francs
 
-15 700 francs
+15 800 francs
 
 Plein temps sur
 1 an5
 
-15 700 francs
+15 800 francs
 
 En emploi, sur
 2 ans5
@@ -293,7 +293,7 @@ et par
 participant au
 CIE6
 
-8 100 francs
+8 200 francs
 
 Tarif fixé sur la
 base des
@@ -311,8 +311,8 @@ par phase8
 Remarques
 
 Règlement du
-16 septembre
-2010 sur le
+20 février 2018
+sur le
 subventionnement
 des cours
 interentreprises
@@ -337,7 +337,7 @@ www.csfp.ch
 par
 procédure
 max.
-8 100 francs
+8 200 francs
 par
 procédure
 
@@ -365,7 +365,7 @@ rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la fo
 1
 
 Les contributions se fondent sur les résultats du relevé du SEFRI et de l’OFS pour
-les années 2018 à 2020. Ces contributions incluent pour les frais d'infrastructure un
+les années 2019 à 2021. Ces contributions incluent pour les frais d'infrastructure un
 forfait correspondant à 10% du montant net des frais d'exploitation (conformément à
 l'art. 5, al. 2, lettre b).
 2
@@ -385,7 +385,7 @@ est exigible tout au plus le tarif ordinaire. Les cantons concernés règlent la
 des contributions.
 5
 Autres types de formation : contribution au prorata de la durée (contribution pour
-toute la durée : 15 700 francs).
+toute la durée : 15 800 francs).
 6
 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2007.
 7
@@ -492,6 +492,13 @@ voir art. 10
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la formation ...
+12. n.t. : annexe pour l’année scolaire
+2025/2026
+
+26.10.2023
+
+01.08.2025
+
 1. Zoug
 2. Neuchâtel
 3. Appenzell Rhodes-Intérieures
