@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/7301/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/8549/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement für das Lehrpersonal, das der Direktion für Bildung und kulturelle A
 
 (LPR)
 
-vom 14.03.2016 (Fassung in Kraft getreten am 01.02.2022)
+vom 14.03.2016 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>1</sup> Das vorliegende Reglement gilt für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) und der Gesetzgebung über das Staatspersonal untersteht.
 
-<sup>2</sup> Die Mitglieder des Lehrkörpers der Universität und der Pädagogischen Hochschule sind diesem Reglement nicht unterstellt.
+<sup>2</sup> Die Mitglieder des Lehrkörpers der Universität Freiburg sind diesem Reglement nicht unterstellt.
 
 ###### Art. 3 Lehrpersonal
 
@@ -56,7 +56,7 @@ beschliesst:
 
 ###### Art. 5 Befugnisse der Dienstchefinnen und Dienstchefs und Kompetenzübertragung
 
-<sup>1</sup> Die Befugnisse, die nach den Artikeln 67 Abs. 1 und 2, 68 Abs. 1 Bst. a, 70 Abs. 1 Bst. a für Urlaube bis zu einem Tag, 79 Abs. 2 und 123 Abs. 2 StPR den Dienstchefinnen und Dienstchefs zustehen, werden von der Schulleitung ausgeübt.
+<sup>1</sup> Die Befugnisse, die nach den Artikeln 67 Abs. 1 und 2, 68 Abs. 1 Bst. a, 70 Abs. 1 Bst. a für Urlaube bis zu einem Tag, 79 Abs. 2 und 123 Abs. 2 StPR[^1] den Dienstchefinnen und Dienstchefs zustehen, werden von der Schulleitung ausgeübt.
 
 <sup>2</sup> Die übrigen Befugnisse der Dienstchefinnen und Dienstchefs nach dem Reglement über das Staatspersonal werden je nach Unterrichtsstufe von den zuständigen Dienstchefinnen und Dienstchefs der Direktion ausgeübt.
 
@@ -277,7 +277,7 @@ beschliesst:
 <sup>1</sup> Weiterbildung umfasst die folgenden Formen:
 
 - a) einen verbindlichen Teil, der in der Regel in Kursform von der Direktion, von einer von ihr beauftragten Institution oder von der Schulleitung organisiert wird; er ist unabhängig vom Beschäftigungsgrad für alle Lehrpersonen verpflichtend;
-- b) einen freiwilligen Teil, der individuell aus dem Kursangebot der Weiterbildungsstelle der Pädagogischen Hochschule Freiburg oder einer anderen von der Direktion anerkannten Weiterbildungsinstitution gewählt wird;
+- b) einen freiwilligen Teil, der individuell aus dem Kursangebot der Weiterbildungsstelle der Universität Freiburg oder einer anderen von der Direktion anerkannten Weiterbildungsinstitution gewählt wird;
 - c) einen von der Lehrperson selbst gestalteten Teil.
 
 <sup>2</sup> Den Lehrpersonen kann der Besuch einer Weiterbildung während der Unterrichtszeit erlaubt werden. Entsprechende Gesuche sind zwei Monate im Voraus an das zuständige Unterrichtsamt zu richten.
@@ -335,7 +335,7 @@ beschliesst:
 
 <sup>2</sup> Während der ersten und/oder der letzten Woche der unterrichtsfreien Zeit im Sommer können Lehrpersonen zu Weiterbildungskursen und zu Veranstaltungen, die von der Direktion oder von der Schulleitung organisiert werden, aufgeboten werden.
 
-<sup>3</sup> Artikel 62 StPR ist nicht anwendbar.
+<sup>3</sup> Artikel 62 StPR[^2] ist nicht anwendbar.
 
 ###### Art. 38 Ferienanspruch bei Abwesenheit
 
@@ -381,7 +381,7 @@ beschliesst:
 
 <sup>1</sup> Als Dienstfahrt gilt die von der Schulleitung angeordnete Fahrt der Lehrperson zu einem anderen Arbeitsort als dem Unterrichtsort. Ausgenommen davon sind die Fahrten innerhalb desselben Primarschulkreises.
 
-<sup>2</sup> Die Dienstfahrt gibt Anspruch auf Fahrkostenvergütung gemäss den Artikeln 122–127 StPR.
+<sup>2</sup> Die Dienstfahrt gibt Anspruch auf Fahrkostenvergütung gemäss den Artikeln 122–127 StPR[^3].
 
 ###### Art. 45 Fahrkosten der Lehrpersonen der Primarschule mit mehreren Arbeitsorten
 
@@ -398,7 +398,7 @@ beschliesst:
 
 ###### Art. 47 Höhe der Entschädigung
 
-<sup>1</sup> Die Vergütung der Fahrkosten wird nach der Tabelle in Anhang II StPR berechnet.
+<sup>1</sup> Die Vergütung der Fahrkosten wird nach der Tabelle in Anhang II StPR[^4] berechnet.
 
 # 7 Anerkennung einer früheren Tätigkeit bei der Besoldungseinstufung
 
@@ -507,6 +507,8 @@ beschliesst:
 | 30.11.2021 | Art. 14 Abs. 3 | geändert | 01.01.2022 | 2021_158 |
 | 04.03.2022 | Erlasstitel | geändert | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 17.06.2025 | Art. 2 Abs. 2 | geändert | 01.08.2025 | 2025_038 |
+| 17.06.2025 | Art. 31 Abs. 1, b) | geändert | 01.08.2025 | 2025_038 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -515,13 +517,20 @@ beschliesst:
 | Erlass | Grunderlass | 14.03.2016 | 01.03.2016 | 2016_036 |
 | Erlasstitel | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 2 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 2 Abs. 2 | geändert | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. 3 Abs. 1, b) | geändert | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 14 Abs. 1, d) | aufgehoben | 30.11.2021 | 01.01.2022 | 2021_158 |
 | Art. 14 Abs. 1, e) | geändert | 30.11.2021 | 01.01.2022 | 2021_158 |
 | Art. 14 Abs. 3 | geändert | 30.11.2021 | 01.01.2022 | 2021_158 |
+| Art. 31 Abs. 1, b) | geändert | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. 37 | geändert | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 38 | geändert | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 39 | aufgehoben | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 39a | eingefügt | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 41 | geändert | 14.03.2016 | 01.08.2016 | 2016_036 |
 | Art. 53 | geändert | 14.03.2016 | 01.08.2016 | 2016_036 |
+
+[^1]: SGF 122.70.11
+[^2]: SGF 122.70.11
+[^3]: SGF 122.70.11
+[^4]: SGF 122.70.11

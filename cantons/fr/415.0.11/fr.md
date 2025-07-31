@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/7301/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/8549/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement relatif au personnel enseignant de la Direction de la formation et de
 
 (RPEns)
 
-du 14.03.2016 (version entrée en vigueur le 01.02.2022)
+du 14.03.2016 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -39,7 +39,7 @@ Arrête:
 
 <sup>1</sup> Ce règlement s'applique au personnel enseignant dépendant de la Direction de la formation et des affaires culturelles (ci-après: la Direction) et qui est soumis à la législation sur le personnel de l'Etat.
 
-<sup>2</sup> Les membres du corps professoral de l'Université et de la Haute Ecole pédagogique ne sont pas soumis à ce règlement.
+<sup>2</sup> Les membres du corps professoral de l'Université de Fribourg ne sont pas soumis à ce règlement.
 
 ###### Art. 3 Personnel enseignant
 
@@ -56,7 +56,7 @@ Arrête:
 
 ###### Art. 5 Attributions des chef-fe-s de service et délégation de compétences
 
-<sup>1</sup> Les attributions dévolues aux chef-fe-s de service par les articles 67 al. 1 et 2, 68 al. 1 let. a, 70 al. 1 let. a pour les congés jusqu'à un jour, 79 al. 2 et 123 al. 2 RPers sont exercées par la direction de l'établissement scolaire (ci-après: la direction d'établissement).
+<sup>1</sup> Les attributions dévolues aux chef-fe-s de service par les articles 67 al. 1 et 2, 68 al. 1 let. a, 70 al. 1 let. a pour les congés jusqu'à un jour, 79 al. 2 et 123 al. 2 RPers[^1] sont exercées par la direction de l'établissement scolaire (ci-après: la direction d'établissement).
 
 <sup>2</sup> Les autres attributions dévolues aux chef-fe-s de service par le règlement sur le personnel de l'Etat sont exercées par le ou la chef-fe de service concerné-e de la Direction, selon le degré d'enseignement.
 
@@ -277,7 +277,7 @@ Arrête:
 <sup>1</sup> La formation continue prend les formes suivantes:
 
 - a) une partie obligatoire, en principe collective, organisée par la Direction ou une institution mandatée par elle, ou par la direction d'établissement; le corps enseignant y est astreint, quel que soit le taux d'activité;
-- b) une partie facultative, choisie individuellement parmi les cours proposés par le service de la formation continue de la Haute Ecole pédagogique Fribourg ou une autre institution de formation agréée par la Direction;
+- b) une partie facultative, choisie individuellement parmi les cours proposés par le service de la formation continue de l'Université de Fribourg ou une autre institution de formation agréée par la Direction;
 - c) une partie librement gérée par l'enseignant ou l'enseignante.
 
 <sup>2</sup> Les enseignants et enseignantes peuvent être autorisés à suivre une formation pendant le temps de classe. Une demande doit être adressée au moins deux mois avant le début de la formation au service d'enseignement concerné.
@@ -335,7 +335,7 @@ Arrête:
 
 <sup>2</sup> Durant la première et/ou la dernière semaine de non-classe de l'été, les enseignants et enseignantes peuvent être astreints à participer à des cours de formation continue ou à des réunions organisés par la Direction ou la direction d'établissement.
 
-<sup>3</sup> L'article 62 RPers n'est pas applicable.
+<sup>3</sup> L'article 62 RPers[^2] n'est pas applicable.
 
 ###### Art. 38 Droit aux vacances en cas d'absence
 
@@ -381,7 +381,7 @@ Arrête:
 
 <sup>1</sup> Le déplacement de service est le déplacement effectué par le personnel enseignant, sur ordre de la direction d'établissement, pour se rendre à un lieu de travail autre que les lieux où il enseigne. Sont exceptés les déplacements au sein d'un même cercle scolaire primaire.
 
-<sup>2</sup> Le déplacement de service donne droit à l'indemnité de transport conformément aux articles 122 à 127 RPers.
+<sup>2</sup> Le déplacement de service donne droit à l'indemnité de transport conformément aux articles 122 à 127 RPers[^3].
 
 ###### Art. 45 Trajets aux lieux de travail du personnel enseignant itinérant de l'école primaire
 
@@ -398,7 +398,7 @@ Arrête:
 
 ###### Art. 47 Montant de l'indemnité
 
-<sup>1</sup> L'indemnité de transport est calculée selon le barème figurant dans l'annexe II RPers.
+<sup>1</sup> L'indemnité de transport est calculée selon le barème figurant dans l'annexe II RPers[^4].
 
 # 7 Prise en compte d'une activité antérieure lors de la fixation du traitement
 
@@ -507,6 +507,8 @@ Arrête:
 | 30.11.2021 | Art. 14 al. 3 | modifié | 01.01.2022 | 2021_158 |
 | 04.03.2022 | Titre de l'acte | modifié | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 17.06.2025 | Art. 2 al. 2 | modifié | 01.08.2025 | 2025_038 |
+| 17.06.2025 | Art. 31 al. 1, b) | modifié | 01.08.2025 | 2025_038 |
 
 # Tableau des modifications – Par article
 
@@ -515,13 +517,20 @@ Arrête:
 | Acte | acte de base | 14.03.2016 | 01.03.2016 | 2016_036 |
 | Titre de l'acte | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 2 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 2 al. 2 | modifié | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. 3 al. 1, b) | modifié | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 14 al. 1, d) | abrogé | 30.11.2021 | 01.01.2022 | 2021_158 |
 | Art. 14 al. 1, e) | modifié | 30.11.2021 | 01.01.2022 | 2021_158 |
 | Art. 14 al. 3 | modifié | 30.11.2021 | 01.01.2022 | 2021_158 |
+| Art. 31 al. 1, b) | modifié | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. 37 | modifié | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 38 | modifié | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 39 | abrogé | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 39a | introduit | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 41 | modifié | 14.03.2016 | 01.08.2016 | 2016_036 |
 | Art. 53 | modifié | 14.03.2016 | 01.08.2016 | 2016_036 |
+
+[^1]: RSF 122.70.11
+[^2]: RSF 122.70.11
+[^3]: RSF 122.70.11
+[^4]: RSF 122.70.11
