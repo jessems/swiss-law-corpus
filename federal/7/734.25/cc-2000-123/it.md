@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/123"
 title: "Ordinanza del 2 febbraio 2000 sulla procedura d'approvazione dei piani di impianti elettrici (OPIE)"
 short: "OPIE"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2000-123-20240101-it-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2000-123-20250801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla procedura d’approvazione dei piani<br>di impianti elettrici
 
 (OPIE)
 
-del 2 febbraio 2000 (Stato 1° gennaio 2024)
+del 2 febbraio 2000 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -38,7 +38,7 @@ La presente ordinanza disciplina*:*
   la procedura d’approvazione dei piani per la costruzione e la modifica di:
   - 1. impianti ad alta tensione,
   - 2.[^3] ...
-- 3. impianti a bassa tensione nella misura in cui sono sottoposti all’obbligo d’approvazione conformemente all’articolo 8*a*capoverso 1 dell’ordinanza del 30 marzo 1994[^4] sulla corrente debole.[^5]
+  - 3. impianti a bassa tensione nella misura in cui sono sottoposti all’obbligo d’approvazione conformemente all’articolo 8*a*capoverso 1 dell’ordinanza del 30 marzo 1994[^4] sulla corrente debole.[^5]
 
 <sup>2</sup> Essa è applicabile in tutta la sua estensione alla costruzione e alla modifica di reti di distribuzione a bassa tensione sempreché si tratti di impianti situati in zone protette secondo il diritto federale o cantonale. Gli altri impianti a bassa tensione sono autorizzati dall’Ispettorato degli impianti a corrente forte (Ispettorato) in occasione delle ispezioni periodiche. A questo scopo i proprietari aggiornano costantemente i piani e la documentazione.
 
@@ -108,7 +108,10 @@ Alla domanda devono essere allegati i seguenti documenti:
 
 <sup>3</sup> L’UFE trasmette i documenti agli uffici rappresentati nella Conferenza sull’assetto del territorio affinché presentino un primo parere entro due mesi.
 
-- [tab] <sup>4</sup> Una volta ricevuti i pareri, entro due mesi l’UFE istituisce un gruppo di accompagnamento specifico al progetto nel quale sono rappresentati, con un voto ciascuno, i seguenti servizi e organizzazioni:
+<sup>4</sup>
+
+Una volta ricevuti i pareri, entro due mesi l’UFE istituisce un gruppo di accompagnamento specifico al progetto nel quale sono rappresentati, con un voto ciascuno, i seguenti servizi e organizzazioni:
+
 - a. l’Ufficio federale dello sviluppo territoriale;
 - b. l’Ufficio federale dell’ambiente;
 - c. altri uffici federali coinvolti;
@@ -274,7 +277,8 @@ Sono considerate modifiche tecniche di lieve entità, se non si altera in manier
 - b. le misure di ottimizzazione delle fasi nonché di riduzione delle perdite e dell’inquinamento fonico delle linee, fintanto che la corrente determinante di cui all’allegato 1 numero 13 capoverso 2 ORNI<sup>[^43]</sup> non viene aumentata in modo permanente;
 - c. la sostituzione del modello di costruzione degli isolatori;
 - d. la sostituzione del modello di costruzione dei cavi in tubazioni esistenti, fintanto che non viene modificata la disposizione all’interno delle tubazioni e la corrente determinante di cui all’allegato 1 numero 13 capoverso 2 ORNI non viene aumentata in modo permanente;
-- e. la sostituzione di trasformatori delle stazioni esistenti con trasformatori dello stesso tipo aventi una potenza superiore.
+- e. la sostituzione di trasformatori delle stazioni esistenti con trasformatori dello stesso tipo aventi una potenza superiore;
+- f.[^44] l’attuazione di misure per la protezione dei volatili secondo l’articolo 30 dell’ordinanza del 30 marzo 1994[^45] sulle linee elettriche.
 
 <sup>4</sup> In caso di dubbio circa l’obbligo d’approvazione dei piani per lavori di manutenzione decide l’Ispettorato.
 
@@ -282,19 +286,19 @@ Sono considerate modifiche tecniche di lieve entità, se non si altera in manier
 
 <sup>6</sup> Il gestore documenta all’Ispettorato i lavori di manutenzione e le modifiche eseguiti.
 
-###### Art. 9b[^44] Zone riservate e allineamenti
+###### Art. 9b[^46] Zone riservate e allineamenti
 
 <sup>1</sup> La presente sezione si applica per analogia alla determinazione delle zone riservate e degli allineamenti.
 
 <sup>2</sup> L’UFE è competente per la determinazione delle zone riservate.
 
-###### Art. 9c[^45] Facilitazioni procedurali
+###### Art. 9c[^47] Facilitazioni procedurali
 
 Per un progetto riguardante un impianto con una tensione nominale pari o inferiore a 36 kV che si trova al di fuori di una zona di protezione secondo il diritto federale o secondo un accordo internazionale e che non necessita di una deroga secondo il diritto ambientale, l’autorità competente per l’approvazione rinuncia in linea di massima a consultare i servizi della Confederazione se può valutare il progetto sulla base del parere cantonale.
 
-###### Art. 9d[^46] Acquisto e rinnovo di servitù e altri diritti
+###### Art. 9d[^48] Acquisto e rinnovo di servitù e altri diritti
 
-Se per un impianto esistente per il quale è stata rilasciata un’autorizzazione definitiva devono essere rinnovati o acquistati diritti, senza alcuna modifica edilizia all’impianto, la procedura è determinata esclusivamente dalla legge federale del 20 giugno 1930[^47] sulla espropriazione e non è richiesta l’approvazione dei piani.
+Se per un impianto esistente per il quale è stata rilasciata un’autorizzazione definitiva devono essere rinnovati o acquistati diritti, senza alcuna modifica edilizia all’impianto, la procedura è determinata esclusivamente dalla legge federale del 20 giugno 1930[^49] sulla espropriazione e non è richiesta l’approvazione dei piani.
 
 # Sezione 3: Inizio dei lavori e attivazione
 
@@ -308,7 +312,7 @@ Una volta approvati i piani, l’autorità competente può autorizzare l’inizi
 
 - a. non vi siano opposizioni pendenti;
 - b. non sussistano obiezioni da parte dei Cantoni interessati e dei servizi competenti della Confederazione; e
-- c. l’inizio dei lavori non comporti modifiche irreversibili.[^48]
+- c. l’inizio dei lavori non comporti modifiche irreversibili.[^50]
 
 <sup>2</sup> Se durante i lavori di costruzione si presentano motivi imperativi per divergere dal piano approvato, occorre informare immediatamente l’Ispettorato. Nel caso di divergenze che potrebbero essere approvate con la procedura semplificata, l’Ispettorato decide senza avviare una nuova procedura d’approvazione.
 
@@ -322,7 +326,7 @@ Se l’esecuzione di un piano di costruzione iniziato entro i termini previsti �
 
 <sup>1</sup> L’impresa deve notificare per scritto all’Ispettorato il completamento dell’impianto e allegare una conferma del costruttore dalla quale risulti che l’impianto soddisfa i requisiti legali e le norme tecniche riconosciute.
 
-<sup>2</sup> Deve informare il servizio cantonale di vigilanza sulle misurazioni in merito a modifiche di impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale. Conferma l’esecuzione di tale informazione con la notifica secondo il capoverso 1.[^49]
+<sup>2</sup> Deve informare il servizio cantonale di vigilanza sulle misurazioni in merito a modifiche di impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale. Conferma l’esecuzione di tale informazione con la notifica secondo il capoverso 1.[^51]
 
 ###### Art. 13 Controllo
 
@@ -344,17 +348,17 @@ Entro un anno dal completamento l’Ispettorato controlla se l’impianto è sta
 
 <sup>3</sup> Le misure prese o previste in seguito alla modifica delle condizioni e i relativi documenti devono essere sottoposti per approvazione all’Ispettorato.
 
-# Sezione 5: Spese di pubblicazione[^50]
+# Sezione 5: Spese di pubblicazione[^52]
 
-###### Art. 16[^51]
+###### Art. 16[^53]
 
-###### Art. 17 ...[^52]
+###### Art. 17 ...[^54]
 
 Le spese di pubblicazione della domanda sono a carico del richiedente. L’organo preposto alla pubblicazione le incassa direttamente dal richiedente.
 
 # Sezione 6: Disposizioni finali
 
-###### Art. 17a[^53] Disposizioni transitorie della modifica del 9 ottobre 2013
+###### Art. 17a[^55] Disposizioni transitorie della modifica del 9 ottobre 2013
 
 <sup>1</sup> Gli articoli 1*b*–1*d* si applicano unicamente alle procedure settoriali i cui documenti di cui all’articolo 1*b* capoverso 3 della presente ordinanza sono inoltrati dopo l’entrata in vigore della presente modifica. Tutte le altre procedure settoriali sono condotte secondo il diritto previgente.
 
@@ -362,68 +366,70 @@ Le spese di pubblicazione della domanda sono a carico del richiedente. L’organ
 
 ###### Art. 18 Diritto previgente: abrogazione
 
-<sup>1</sup> L’ordinanza del 26 giugno 1991[^54] sulla procedura d’approvazione dei piani d’impianti a corrente forte è abrogata.
+L’ordinanza del 26 giugno 1991[^56] sulla procedura d’approvazione dei piani d’impianti a corrente forte è abrogata.
 
 ###### Art. 19 Modifica del diritto vigente
 
-...[^55]
+...[^57]
 
 ###### Art. 20 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2000.
 
 [^1]: RS 734.0
-[^2]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^3]: Abrogato dal n. I dell’O del 4 giu. 2021, con effetto dal 1° lug. 2021 (RU 2021 371).
+[^2]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^3]: Abrogato dalla cifra I dell’O del 4 giu. 2021, con effetto dal 1° lug. 2021 (RU 2021 371).
 [^4]: RS 734.1
-[^5]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^6]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 371).
+[^5]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^6]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 371).
 [^7]: RS 734.27
-[^8]: [RU 1997 1016; 2000 734 art. 19 n. 2 762; 2007 4477 n. IV 23; 2009 6243 all. 3 n. II 4; 2010 2583 all. 4 n. II, 12749; 2013 3509. RU 2016 105 art. 29]. Vedi ora l’O del 25 nov. 2015 (RS 734.26).
-[^9]: [RU 1998 963; 2007 4477 n. IV 26; 2010 2583 all. 4 n. II 2, 2749 n. I 2; 2013 3509 all. n. 4. RU 2016 143 art. 23]. Vedi ora l’O del 25 nov. 2015 sugli apparecchi e i sistemi di protezione destinati a essere utilizzati in atmosfera potenzialmente esplosiva (RS 734.6).
+[^8]: [RU 1997 1016; 2000 734 art. 19 n. 2 762; 2007 4477 cifra IV 23; 2009 6243 all. 3 cifra II 4; 2010 2583 all. 4 cifra II, 12749; 2013 3509. RU 2016 105 art. 29]. Vedi ora l’O del 25 nov. 2015 (RS 734.26).
+[^9]: [RU 1998 963; 2007 4477 cifra IV 26; 2010 2583 all. 4 cifra II 2, 2749 cifra I 2; 2013 3509 all. n. 4. RU 2016 143 art. 23]. Vedi ora l’O del 25 nov. 2015 sugli apparecchi e i sistemi di protezione destinati a essere utilizzati in atmosfera potenzialmente esplosiva (RS 734.6).
 [^10]: RS 742.142.1
-[^11]: Introdotta dal n. I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
-[^12]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^13]: Introdotto dal n. I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^11]: Introdotta dalla cifra I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
+[^12]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^13]: Introdotto dalla cifra I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
 [^14]: RS 814.710
-[^15]: Introdotto dal n. I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^15]: Introdotto dalla cifra I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
 [^16]: RS 734.7
-[^17]: Introdotto dal n. I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^18]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^19]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^17]: Introdotto dalla cifra I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^18]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^19]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
 [^20]: RS 700.1
-[^21]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^21]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
 [^22]: RS 700.1
-[^23]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 807).
-[^24]: Nuovo testo giusta il n. I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^25]: Nuovo testo giusta il n. I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^26]: Introdotta dal n. I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
-[^27]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^23]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 807).
+[^24]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^25]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^26]: Introdotta dalla cifra I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
+[^27]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
 [^28]: RS 711
-[^29]: Introdotto dal n. I 5 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^29]: Introdotto dalla cifra I 5 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
 [^30]: RS 734.1
-[^31]: Abrogati dal n. I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 807).
-[^32]: Introdotto dal n. I dell’O del 24 giu. 2009 (RU 2009 3507). Abrogato dal n. I dell’O del 9 ott. 2013, con effetto dal 1° dic. 2013 (RU 2013 3509).
-[^33]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 807).
-[^34]: Nuovo testo giusta il n. I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^35]: Nuovo testo giusta il n. I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^36]: Introdotto dal n. I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^37]: Abrogata dal n. I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 807).
-[^38]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 807).
-[^39]: Introdotto dal n. I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^40]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^41]: Abrogato dal n. I dell’O del 3 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1367).
-[^42]: Introdotto dal n. I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^31]: Abrogati dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 807).
+[^32]: Introdotto dalla cifra I dell’O del 24 giu. 2009 (RU 2009 3507). Abrogato dalla cifra I dell’O del 9 ott. 2013, con effetto dal 1° dic. 2013 (RU 2013 3509).
+[^33]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 807).
+[^34]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^35]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^36]: Introdotto dalla cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^37]: Abrogata dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 807).
+[^38]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 807).
+[^39]: Introdotto dalla cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^40]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^41]: Abrogato dalla cifra I dell’O del 3 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1367).
+[^42]: Introdotto dalla cifra I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
 [^43]: RS 814.710
-[^44]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^45]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^46]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^47]: RS 711
-[^48]: Introdotto dal n. I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^49]: Introdotto dall’all. n. 11 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
-[^50]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, in vigore dal 1° gen. 2007 (RU 2006 4889).
-[^51]: Abrogato dall’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
-[^52]: Abrogata dall’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
-[^53]: Introdotto dal n. I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^54]: [RU 1991 1476; 1992 2499 art. 15 n. 2; 1997 1016 all. n. 4; 1998 54 all. n. 3; 1999 704 II 19, 754 all. n. 2]
-[^55]: Le mod. possono essere consultate alla RU 2000 734.
+[^44]: Introdotta dalla cifra II dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 451).
+[^45]: RS 734.31
+[^46]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^47]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^48]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^49]: RS 711
+[^50]: Introdotto dalla cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^51]: Introdotto dall’all. n. 11 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^52]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, in vigore dal 1° gen. 2007 (RU 2006 4889).
+[^53]: Abrogato dall’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
+[^54]: Abrogata dall’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
+[^55]: Introdotto dalla cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^56]: [RU 1991 1476; 1992 2499 art. 15 n. 2; 1997 1016 all. n. 4; 1998 54 all. n. 3; 1999 704 II 19, 754 all. n. 2]
+[^57]: Le mod. possono essere consultate alla RU 2000 734.
