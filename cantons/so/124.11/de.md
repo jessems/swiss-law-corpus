@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.11"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2023-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/124.11/versions/5262/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/124.11/versions/5523/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15377"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Rechtsschutz in Verwaltungssachen
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 15.11.1970 (Stand 01.01.2023)
+Vom 15.11.1970 (Stand 01.08.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -490,9 +490,7 @@ beschliesst:
 
 <sup>2</sup> Die besonderen Vorschriften der Spezialgesetzgebung bleiben vorbehalten.
 
-###### § 59\* VIII. Aufbewahrung von Akten
-
-<sup>1</sup> Die Akten der Verwaltungsprozesse und Beschwerdeentscheide werden von der betreffenden Verwaltungsgerichtsbehörde aufbewahrt.
+###### § 59\* …
 
 ## 4.4. Verwaltungsgerichtliche Klage
 
@@ -887,6 +885,7 @@ GS 85, 244
 | 06.07.2021 | 01.07.2022 | § 21<sup>ter</sup> | eingefügt | GS 2021, 27 |
 | 31.08.2021 | 01.07.2022 | § 67 Abs. 1 | geändert | GS 2021, 38 |
 | 28.06.2022 | 01.01.2023 | § 67<sup>bis</sup> Abs. 3 | geändert | GS 2022, 22 |
+| 27.03.2024 | 01.08.2025 | § 59 | aufgehoben | GS 2024, 10 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -964,6 +963,7 @@ GS 85, 244
 | § 57<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 36 |
 | § 58 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 59 | 05.12.2007 | 01.04.2008 | totalrevidiert | - |
+| § 59 | 27.03.2024 | 01.08.2025 | aufgehoben | GS 2024, 10 |
 | § 61 | 04.05.1997 | 01.07.1997 | totalrevidiert | - |
 | § 61 Abs. 3 | 05.12.2007 | 01.04.2008 | aufgehoben | - |
 | § 62 Abs. 2 | 05.12.2007 | 01.04.2008 | aufgehoben | - |
