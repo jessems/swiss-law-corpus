@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233371/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254787/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "pdf"
 ---
 
 412.0.1
 Loi sur l'enseignement secondaire supérieur (LESS)
-du 11.12.2018 (version entrée en vigueur le 01.01.2024)
+du 11.12.2018 (version entrée en vigueur le 01.08.2025)
 
 Le Grand Conseil du canton de Fribourg
 Vu les dispositions relatives aux écoles de commerce et à la maturité professionnelle contenues dans la législation fédérale sur la formation professionnelle;
@@ -201,8 +201,9 @@ Enseignement secondaire supérieur - L
 Art. 12
 Formation en école de culture générale
 1
-La formation en école de culture générale a pour but de préparer à une for mation dans une école supérieure, dans une haute école spécialisée ou dans
-une haute école pédagogique.
+La formation en école de culture générale a pour but de préparer à une for mation dans une école supérieure, dans une haute école spécialisée, dans une
+haute école pédagogique ou au cursus de formation à l'enseignement primaire
+à l'Université de Fribourg.
 2
 Cette formation conduit au certificat de culture générale ainsi qu'au certificat de maturité spécialisée.
 3
@@ -242,18 +243,19 @@ Art. 16
 Jours de congé, congés spéciaux et absences
 1
 Les élèves ont congé le samedi, le dimanche et les jours légalement fériés.
-2
-Lorsque des circonstances spéciales le justifient, des élèves et des membres
-du corps enseignant peuvent être exceptionnellement appelés en classe le samedi.
+
 5
 
 412.0.1
 
 Enseignement secondaire supérieur - L
 
+Lorsque des circonstances spéciales le justifient, des élèves et des membres
+du corps enseignant peuvent être exceptionnellement appelés en classe le samedi.
+3
 Le Conseil d'Etat édicte des dispositions sur l'octroi de congés spéciaux aux
 écoles, à des classes ou à des élèves ainsi que sur le régime des absences.
-3
+2
 
 Art. 17
 Plans d'études
@@ -291,9 +293,6 @@ Projets de développement de l'école
 Afin de maintenir et développer la qualité des écoles du degré secondaire
 supérieur et de répondre à l'évolution de la société, la Direction peut autoriser
 ou mettre en œuvre des projets pédagogiques destinés notamment à expérimenter des moyens d'enseignement, des méthodes ou des structures scolaires.
-2
-Le projet doit être limité dans le temps, suivi et évalué.
-
 2)
 
 Actuellement: Service de l'enseignement secondaire du deuxième degré.
@@ -304,9 +303,11 @@ Actuellement: Service de l'enseignement secondaire du deuxième degré.
 
 Enseignement secondaire supérieur - L
 
+Le projet doit être limité dans le temps, suivi et évalué.
 Lorsqu'un projet déroge à des dispositions réglementaires, l'autorisation
 préalable du Conseil d'Etat est requise. Celui-ci en détermine alors le but, le
 contenu, le champ d'application, la durée ainsi que les modalités d'évaluation.
+2
 3
 
 Art. 22
@@ -350,7 +351,6 @@ Chaque école se dote d'un règlement interne contenant les prescriptions
 complémentaires relatives au fonctionnement de l'école et à l'ordre intérieur.
 2
 Le règlement d'école est adopté par le directeur ou la directrice, sur le préavis de la commission d'école. Il est soumis à l'approbation de la Direction.
-
 7
 
 412.0.1
@@ -391,7 +391,10 @@ cette dernière sur les projets de lois ou de règlements qui présentent un int
 particulier pour les parents.
 2
 Les associations de parents d'élèves sont informées, par le directeur ou la directrice, sur la marche générale de l'établissement.
-4.2 Elèves
+4.2
+
+Elèves
+
 Art. 31
 Admission – En général
 1
@@ -588,7 +591,10 @@ Indépendamment de toute procédure disciplinaire, le directeur ou la directrice
 ne peut pas pénétrer dans l'aire de l'école lorsque son bien, celui de ses camarades ou du personnel de l'école, leur sécurité ou le maintien d'un bon fonctionnement de l'école l'exigent.
 2
 L'interdiction provisoire ne peut pas durer plus de dix jours de classe.
-5 Enseignants et enseignantes
+5
+
+Enseignants et enseignantes
+
 Art. 46
 Fonction
 1
@@ -914,7 +920,10 @@ Les dispositions des accords intercantonaux demeurent réservées.
 
 Enseignement secondaire supérieur - L
 
-8 Ecoles privées
+8
+
+Ecoles privées
+
 Art. 70
 Surveillance
 1
@@ -947,7 +956,10 @@ rémunération, à l'admission des élèves et à la surveillance de l'Etat.
 Si l'Etat participe aux coûts d'une école privée, la Direction conclut avec les
 prestataires privés des conventions de prestations qui règlent l'offre de formation à fournir, les prescriptions qui y sont liées en matière de qualité ainsi que
 les rapports et contrôles nécessaires.
-9 Services de conseil
+9
+
+Services de conseil
+
 Art. 73
 Orientation scolaire et professionnelle
 1
@@ -1151,17 +1163,20 @@ Elément touché
 
 11.12.2018
 15.12.2020
+29.06.2023
 12.10.2023
 12.10.2023
 
 Acte
 Art. 34 al. 1
+Art. 12 al. 1
 Art. 43 al. 3a
 Art. 43 al. 4
 
 Type de
 modification
 acte de base
+modifié
 modifié
 introduit
 modifié
@@ -1170,6 +1185,7 @@ Entrée en
 vigueur
 01.08.2019
 01.08.2020
+01.08.2025
 01.01.2024
 01.01.2024
 
@@ -1178,6 +1194,7 @@ Source (ROF depuis 2002)
 Entrée en
 vigueur
 01.08.2019
+01.08.2025
 01.08.2020
 01.01.2024
 01.01.2024
@@ -1186,12 +1203,14 @@ Source (ROF depuis 2002)
 
 2018_121
 2020_191
+2023_059
 2023_087
 2023_087
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 12 al. 1
 Art. 34 al. 1
 Art. 43 al. 3a
 Art. 43 al. 4
@@ -1200,11 +1219,13 @@ Type de
 modification
 acte de base
 modifié
+modifié
 introduit
 modifié
 
 Adoption
 11.12.2018
+29.06.2023
 15.12.2020
 12.10.2023
 12.10.2023
@@ -1212,6 +1233,7 @@ Adoption
 24
 
 2018_121
+2023_059
 2020_191
 2023_087
 2023_087

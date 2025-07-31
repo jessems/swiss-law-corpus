@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233371/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254787/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "pdf"
 ---
 
 412.0.1
 Gesetz über den Mittelschulunterricht (MSG)
-vom 11.12.2018 (Fassung in Kraft getreten am 01.01.2024)
+vom 11.12.2018 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Bestimmungen der Bundesgesetzgebung über die Berufsbildung, welche die Handelsmittelschulen und die Berufsmaturität betreffen;
@@ -200,7 +200,7 @@ Fachmittelschulausbildung
 1
 Die Fachmittelschulausbildung hat zum Ziel, die Schülerinnen und Schüler
 auf eine höhere berufliche Fachausbildung oder auf ein Studium an einer
-Fachhochschule oder einer pädagogischen Hochschule vorzubereiten.
+Fachhochschule, an einer pädagogischen Hochschule oder auf den Studiengang für die Primarstufe an der Universität Freiburg vorzubereiten.
 2
 Der Bildungsgang führt zur Erlangung des Fachmittelschulausweises und
 zur Fachmaturität.
@@ -357,8 +357,12 @@ Genehmigung durch die Direktion.
 
 Mittelschulunterricht - G
 
-4 Eltern, Schülerinnen und Schüler
-4.1 Eltern
+4
+4.1
+
+Eltern, Schülerinnen und Schüler
+Eltern
+
 Art. 28
 Begriff
 1
@@ -387,7 +391,10 @@ Die von der Direktion anerkannten Elternvereinigungen werden von dieser
 zu den Gesetzes- oder Reglementsentwürfen, die für die Eltern von besonderem Interesse sind, angehört.
 2
 Die Elternvereinigungen werden von der Schuldirektorin oder vom Schuldirektor über den allgemeinen Gang der Schule informiert.
-4.2 Schülerinnen und Schüler
+4.2
+
+Schülerinnen und Schüler
+
 Art. 31
 Aufnahme – Im Allgemeinen
 1
@@ -595,7 +602,10 @@ Das vorläufige Schulhausverbot darf nicht für länger als 10 Schultage ausgesp
 
 Mittelschulunterricht - G
 
-5 Lehrpersonen
+5
+
+Lehrpersonen
+
 Art. 46
 Funktion
 1
@@ -943,7 +953,10 @@ Bildungsangebot, die damit verbundenen Qualitätsvorgaben sowie das notwendige B
 
 Mittelschulunterricht - G
 
-9 Beratungsdienste
+9
+
+Beratungsdienste
+
 Art. 73
 Studien- und Berufsberatung
 1
@@ -1105,7 +1118,10 @@ Mittelschulgesetzgebung nicht ausdrücklich einer anderen Behörde vorbehalten s
 Zur Erfüllung ihrer Aufgaben steht der Direktion das Amt zur Verfügung.
 6
 
-12 Schlussbestimmungen
+12
+
+Schlussbestimmungen
+
 Art. 86
 Administratives Schuljahr (Art. 15)
 1
@@ -1141,17 +1157,20 @@ Mittelschulunterricht - G
 Beschluss
 11.12.2018
 15.12.2020
+29.06.2023
 12.10.2023
 12.10.2023
 
 Berührtes Element
 Erlass
 Art. 34 Abs. 1
+Art. 12 Abs. 1
 Art. 43 Abs. 3a
 Art. 43 Abs. 4
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 eingefügt
 geändert
@@ -1159,23 +1178,27 @@ geändert
 Inkrafttreten
 01.08.2019
 01.08.2020
+01.08.2025
 01.01.2024
 01.01.2024
 
 Quelle (ASF seit 2002)
 2018_121
 2020_191
+2023_059
 2023_087
 2023_087
 
 Inkrafttreten
 01.08.2019
+01.08.2025
 01.08.2020
 01.01.2024
 01.01.2024
 
 Quelle (ASF seit 2002)
 2018_121
+2023_059
 2020_191
 2023_087
 2023_087
@@ -1183,6 +1206,7 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 12 Abs. 1
 Art. 34 Abs. 1
 Art. 43 Abs. 3a
 Art. 43 Abs. 4
@@ -1190,11 +1214,13 @@ Art. 43 Abs. 4
 Änderungstyp
 Grunderlass
 geändert
+geändert
 eingefügt
 geändert
 
 Beschluss
 11.12.2018
+29.06.2023
 15.12.2020
 12.10.2023
 12.10.2023
