@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "412.112"
 title: "Ausführungsbestimmungen über die Stundentafel für die Volksschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/227788/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12748"
 format: "pdf"
 ---
@@ -12,54 +12,60 @@ format: "pdf"
 412.112
 Ausführungsbestimmungen
 über die Stundentafel für die Volksschule
-vom 1. September 2015 (Stand 1. August 2017)
+vom 18. Juni 2024 (Stand 1. August 2025)
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 91 und Art. 121 Absatz 3 Buchstabe c des Bildungsgesetzes vom 16. März 20061),
+gestützt auf Artikel 121 Absatz 3 Buchstabe c des Bildungsgesetzes vom
+16. März 20061),
 beschliesst:
 Art. 1
 
 Stundentafel für die Volksschule
 
-Für die Volksschule gilt die Stundentafel gemäss Anhang. Sie bestehen
-aus der Teilstundentafel für den Kindergarten und die Primarschule (Anhang 1) sowie der Teilstundentafel für die Orientierungsschule (Anhang
-2).
 1
 
+Diese Ausführungsbestimmungen regeln die Stundentafel für die Volksschule. Es gibt eine Stundentafel für den Kindergarten und die Primarschule (Anhang 1) sowie eine Stundentafel für die Orientierungsschule
+(Anhang 2).
 Art. 2
 
-Vollzugsrichtlinien
+Umsetzung
 
-Das Bildungs- und Kulturdepartement kann die notwendigen Vollzugsrichtlinien erlassen, insbesondere zu den einzelnen Fächern, zu den
-Wahlfächern, zur Unterrichtszeit und -organisation, zur Stundenplangestaltung, zu den Dispensationen und zur musikalischen Grundschulung.
 1
 
+Die Vorgaben der Stundentafel können mit pädagogisch begründeten,
+offenen Unterrichtsformen in Jahreslektionen umgesetzt werden.
 Art. 3
+1
 
 Übergangsbestimmungen
 
-Das Bildungs- und Kulturdepartement hat für Schülerinnen und Schüler,
-die im Schuljahr 2017/18 die 6. Primarschule oder die 1. Orientierungsschule besuchen, Vollzugsrichtlinien für das Tastaturschreiben zu erlassen.
-1
-
+Die Änderungen in der Stundentafel für die Volksschule werden wie folgt
+eingeführt:
+a.
+auf das Schuljahr 2025/2026: Erhöhung um je eine Lektion im Fach
+Mathematik in der 3. Klasse der Primarschule und im Fach Deutsch
+in der 4. Klasse der Primarschule sowie Reduktion um zwei Lektionen im Fach Wirtschaft, Arbeit, Haushalt in der 1. Klasse der Orientierungsschule;
+b.
+auf das Schuljahr 2027/2028: Erhöhung um zwei Lektionen im Fach
+Wirtschaft, Arbeit, Haushalt sowie Reduktion der Anzahl der zu wählenden Lektionen im Wahlpflichtbereich von acht auf sechs in der 3.
+Klasse der Orientierungsschule;
 1)
 
 GBD 410.1
 
-OGS 2015, 45 und 47
+OGS 2024, 12
 
 412.112
-Art. 4
+c.
 
-Wirkungsüberprüfung
+auf das Schuljahr 2029/2030: Reduktion um eine Lektion im Fach
+Mathematik in der 1. Klasse der Orientierungsschule.
 
-Das Bildungs- und Kulturdepartement hat die Stundentafel für die Volksschule fünf Jahre nach Inkraftsetzung, d.h. im Schuljahr 2022/23, auf ihre
-Wirksamkeit zu überprüfen und dem Regierungsrat anschliessend Bericht
-zu erstatten und allenfalls Anträge zu unterbreiten.
-1
-
-Informationen zum Erlass
-Ursprüngliche Fundstelle: OGS 2015, 45, OGS 2015, 47
-Ursprüngliches Inkrafttreten: 1. August 2015
+Information zum Erlass
+Ursprüngliche Fundstelle: OGS 2024, 12
+Ursprüngliches Inkrafttreten: 1. August 2025
+Aufgehobener Erlass:
+AB über die Stundentafel für die Volksschule vom 1. September 2015
+(OGS 2015, 45 und 47)
 
 2
 
@@ -76,16 +82,15 @@ Element
 
 Fundstelle
 
-01.09.2015
+18.06.2024
 
-01.08.2017
+01.08.2025
 
 Erlass
 
 Erstfassung
 
-OGS 2015, 45
-und 47
+OGS 2024, 12
 
 3
 
@@ -104,21 +109,22 @@ Fundstelle
 
 Erlass
 
-01.09.2015
+18.06.2024
 
-01.08.2017
+01.08.2025
 
 Erstfassung
 
-OGS 2015, 45
-und 47
+OGS 2024, 12
 
 4
 
-412.112
-
-Anhang 1:
+Anhang 1
 Stundentafel für den Kindergarten KG und die Primarschule PS
+Ab Schuljahr 2025/2026
+KG
+
+Primarschule
 Zyklus 1
 
 Zyklus 2
@@ -128,22 +134,26 @@ Fachbereiche
 
 Fächer
 
+1.
+KG
+
+2.
 KG
 
 Deutsch
 Sprachen
 
-1
+1.
 
-2
+2.
 
-3
+3.
 
-4
+4.
 
-5
+5.
 
-6
+6.
 
 Total
 PS
@@ -154,13 +164,13 @@ PS
 
 5
 
-5
-
 6
 
 6
 
-32
+6
+
+33
 
 3
 
@@ -183,18 +193,13 @@ Französisch
 
 Mathematik
 
-Natur, Mensch,
-Gesellschaft
-
-Gestalten
-
 Mathematik
 
 5
 
 5
 
-5
+6
 
 5
 
@@ -202,7 +207,10 @@ Mathematik
 
 5
 
-30
+31
+
+Natur, Mensch,
+Gesellschaft
 
 Natur, Mensch,
 Gesellschaft
@@ -222,7 +230,7 @@ Gesellschaft
 32
 
 Bildnerisches
-Gestalten.
+Gestalten
 
 2
 
@@ -239,7 +247,8 @@ Gestalten.
 12
 
 Textiles und
-Technisches Gestalten
+Technisches
+Gestalten1)
 
 2
 
@@ -257,6 +266,8 @@ Technisches Gestalten
 
 Musik
 
+Musik
+
 2
 
 2
@@ -270,6 +281,12 @@ Musik
 1
 
 10
+
+Bewegung und
+Sport
+
+Bewegung und
+Sport
 
 3
 
@@ -289,75 +306,71 @@ Musik
 
 24
 
-27
+28
 
-27
-
-30
+28
 
 30
 
-162
+30
 
-1
+164 5)
 
-1
-
-1
-
-1
-
-1
-
-5
-
-1)
-
-Musik
-
-Bewegung und
-Sport
-
-Bewegung und Sport
-
-2)
-
-19 24
+Gestalten
 
 Total
 
-Konfessioneller Religionsunterricht
-
 1)
-
-Im Fach Textiles und Technisches Gestalten wird der Unterricht i.d.R. in Halbklassen geführt.
+2)
+3)
+4)
+5)
 
 2)
 
-Im Kindergarten ist mindestens eine Lektion Bewegung und Sport in der Sporthalle durchzuführen.
+2)
+
+1022
+
+1924
 
 3)
 
+4)
+
+Im Fach Textiles und Technisches Gestalten wird der Unterricht i.d.R. in Halbklassen geführt.
+Im Kindergarten ist mindestens eine Lektion Bewegung und Sport in der Sporthalle durchzuführen.
+Im 1. Kindergartenjahr wird eine Spanne vorgegeben, innerhalb welcher die Schule ihr Angebot definiert.
+Im 2. Kindergartenjahr bieten die Schulen 24 Lektionen an. Fünf Lektionen davon (Eingangszeiten) können die Kinder besuchen.
 Summe ohne Kindergarten-Lektionen.
 
-3)
-
-412.112
-
-Anhang 2:
+Anhang 2
 Stundentafel für die Orientierungsschule OS
+Ab Schuljahr 2025/2026
+Orientierungsschule
 Zyklus 3
 Klasse
 Fachbereiche
 
-Fächer
+Sprachen
+
+Mathematik
+
+Natur, Mensch,
+Gesellschaft
+
+Wahlpflicht1)
 
 Total
 OS
 
-8
+Fächer
 
-9
+1.
+
+2.
+
+3.
 
 Deutsch
 
@@ -373,9 +386,7 @@ Englisch
 
 2
 
-3
-
-6)
+3 6)
 
 4-7
 
@@ -385,15 +396,13 @@ Französisch
 
 3
 
-3
-
-6)
+3 6)
 
 6-9
 
 Mathematik
 
-6
+5
 
 6
 
@@ -417,9 +426,6 @@ Räume, Zeiten, Gesellschaften
 
 9
 
-- Ethik, Religionen, Gemeinschaft
-- Berufliche Orientierung
-
 2
 
 3
@@ -428,45 +434,60 @@ Räume, Zeiten, Gesellschaften
 
 6
 
-3)
+4
 
 2
 
-4
+Lebenskunde 2)
+- Ethik, Religionen, Gemeinschaft
+- Berufliche Orientierung
+
+Wirtschaft, Arbeit, Haushalt 3)
 
 Bildnerisches Gestalten
 
+15
+
+17
+2 7)
+
 2
 
-Sprachen
+8 - 10
 
-Mathematik
+2 7)
 
-Natur, Mensch,
-Gesellschaft
+6-8
 
-Wahl1)
-pflicht
+2 7)
 
-7
+2-6
 
-Lebenskunde
+2 7)
 
-Wirtschaft, Arbeit, Haushalt
+3-7
+
+2 7)
+
+2-4
+
+2 5)
 
 Gestalten
+Textiles und Technisches Gestalten 4)
 
-Bewegung und
-Sport
-
-2
 3
+
+Musik
 
 Musik
 
 1
 
 1
+
+Bewegung und
+Sport
 
 Bewegung und Sport
 
@@ -480,118 +501,47 @@ Bewegung und Sport
 
 Medien und Informatik
 
-18
-2
+3
+
+2 7)
 
 Projektunterricht und Abschlussarbeit
 
-8 - 10
-
 2
-
-7)
-
-6–8
-
-2
-
-7)
-
-2-6
-
-2
-
-7)
-
-3-7
-
-2
-
-7)
-
-2-4
-
-5)
-
-3
-
-9
-2
-
-7)
-
-2
-
-2-4
-2
-
-3 - 6 6)
 
 Total
-36
+
+25
+
+33
 
 35
 
-Total
-Konfessioneller Religionsunterricht
+9
 
-7)
+2-4
 
-2)
-
-Textiles und Technisches
-4)
-Gestalten
-
-Musik
-
-15
-
-8 - 6 7)
-
-23
-
-105 106
-
+2
+3 - 6 6)
+6 - 4 7)
 34 - 35
-1
 
-1
+102 103
 
-1
-
-3
-
-1)
-
-Die Schule ist verpflichtet, die Fächer aus dem Wahlpflichtbereich zu führen, wenn sich 6 Lernende dafür interessieren.
-
+Wahlpflichtbereich: Die Schule ist verpflichtet, die Wahlpflichtfächer „Wirtschaft, Arbeit, Haushalt“, „Textiles und Technisches Gestalten“, „Bildnerisches Gestalten“, „Musik“, „Natur und Technik“ und „Medien und Informatik“ zu führen, wenn sich sechs Schülerinnen und Schüler dafür interessieren. Es steht ihnen frei, zusätzliche Wahlpflichtfächer anzubieten.
 2)
-
-Im Fach «Lebenskunde» werden Kompetenzen gemäss dem Lehrplan Ethik, Religionen, Gemeinschaft und dem Modullehrplan
-Berufliche Orientierung gefördert. Für die «Berufliche Orientierung» sind während der drei Schuljahre in der Orientierungsschule insgesamt 76 Lektionen vorzusehen.
-
+Im Fach „Lebenskunde“ werden Kompetenzen gemäss dem Lehrplan Ethik, Religionen, Gemeinschaft und dem Modullehrplan
+Berufliche Orientierung gefördert. Für die „Berufliche Orientierung“ sind während der 1. bis 3. Klasse der Orientierungsschule insgesamt 76 Lektionen vorzusehen.
 3)
-
-«Wirtschaft, Arbeit, Haushalt»: In der 8. und 9. Klasse wird für den Bereich der Nahrungszubereitung der Unterricht i.d.R. im
-Halbklassenunterricht geführt. Im 7. Schuljahr ist der Unterricht ohne Nahrungszubereitung zu planen und im Klassenunterricht
-zu führen.
-
+„Wirtschaft, Arbeit, Haushalt“: In der 2. Klasse der Orientierungsschule wird für den Bereich der Nahrungszubereitung der Unterricht i.d.R. im Halbklassenunterricht geführt. In der 3. Klasse der Orientierungsschule ist der Unterricht ohne Nahrungszubereitung
+zu planen und im Klassenunterricht zu führen. Im Wahlpflichtfach ist Nahrungszubereitung möglich.
 4)
-
-Im Fach «Textiles und Technisches Gestalten» wird der Unterricht i.d.R. in Halbklassen geführt.
-
+Im Fach „Textiles und Technisches Gestalten“ wird der Unterricht i.d.R. in Halbklassen geführt.
 5)
-
-Schülerinnen und Schüler wählen im 8. Schuljahr 2 Lektionen aus «Textiles und Technisches Gestalten» oder «Bildnerisches
-Gestalten».
-
+Schülerinnen und Schüler wählen in der 2. Klasse der Orientierungsschule zwei Lektionen aus „Textiles und Technisches Gestalten“ oder „Bildnerisches Gestalten“.
 6)
-
-Im 9. Schuljahr muss mindestens eine Fremdsprache belegt werden.
-
+In der 3. Klasse der Orientierungsschule muss mindestens eine Fremdsprache belegt werden.
 7)
-
-Schülerinnen und Schüler wählen im 9. Schuljahr 8 Lektionen aus «Wirtschaft, Arbeit, Haushalt»; «Textiles und Technisches
-Gestalten»; «Bildnerisches Gestalten»; «Musik»; «Natur und Technik»; «Medien und Informatik». Falls beide Fremdsprachen
-gewählt werden, müssen nur 6 weitere Lektionen aus dem Wahlbereich gewählt werden.
+Schülerinnen und Schüler wählen in der 3. Klasse der Orientierungsschule sechs Lektionen aus dem Wahlpflichtbereich aus. Falls
+beide Fremdsprachen gewählt werden, müssen nur vier weitere Lektionen aus dem Wahlpflichtbereich gewählt werden.
+1)
