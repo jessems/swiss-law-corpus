@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordinanza del 28 ottobre 1998 sulla protezione delle acque (OPAc)"
 short: "OPAc"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20250101-it-xml-4.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20250801/it/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20250801-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione delle acque
 
 (OPAc)
 
-del 28 ottobre 1998 (Stato 1° gennaio 2025)
+del 28 ottobre 1998 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -608,8 +608,8 @@ La larghezza dello spazio riservato alle acque calcolata secondo i capoversi 1 e
 
 Purché sia garantita la protezione contro le piene, la larghezza dello spazio riservato alle acque può essere adeguata:
 
-- a. alla situazione di edificazione nelle zone densamente edificate;
-- b.
+- alla situazione di edificazione nelle zone densamente edificate;
+-
   alle condizioni topografiche nei tratti di corsi d’acqua:
   - 1. in cui le acque riempiono quasi interamente il fondovalle, e
   - 2. che sono fiancheggiati su entrambi i lati da pendii la cui ripidità non ne consente l’utilizzazione a scopo agricolo.[^49]
@@ -681,6 +681,22 @@ Non si applicano:
 
 <sup>2</sup> Le superfici coltive idonee aventi la qualità di superfici per l’avvicendamento delle colture all’interno dello spazio riservato alle acque, necessarie per attuare provvedimenti edilizi di protezione contro le piene o di rivitalizzazione, devono essere compensate conformemente alle disposizioni del piano settoriale per l’avvicendamento delle colture (art. 29 dell’ordinanza del 28 giugno 2000 sulla pianificazione del territorio).
 
+###### Art. 41c<sup>ter</sup>[^61] Rispetto o ricostituzione del tracciato naturale
+
+Gli interventi nelle acque superficiali devono per quanto possibile rispettare o ricostituire il tracciato naturale del corso d’acqua, caratterizzato da aspetti quali la posizione nella sezione di valle, la pendenza longitudinale, la forma dell’alveo, la larghezza del fondo dell’alveo, nonché dalle strutture morfologiche e dai processi dinamici.
+
+###### Art. 41c<sup>quater</sup>[^62] Sistemazione e manutenzione ecologiche
+
+<sup>1</sup>
+
+Le acque e lo spazio riservato alle acque devono essere sistemati e sottoposti a manutenzione in modo da consentire la conservazione o lo sviluppo di biotopi tipici per il luogo. I biotopi tipici per il luogo si basano su:
+
+- a. una vegetazione che si sviluppa naturalmente e si rinnova in modo spontaneo;
+- b. processi dinamici caratteristici;
+- c. strutture caratteristiche quali banchi di ghiaia, sponde naturali e variabili, legno morto.
+
+<sup>2</sup> Nella sistemazione e nella manutenzione delle acque e dello spazio riservato alle acque occorre evitare il loro riscaldamento eccessivo. Occorre favorire in particolare l’ombreggiamento naturale.
+
 ###### Art. 41d Pianificazione di rivitalizzazioni
 
 <sup>1</sup>
@@ -699,11 +715,11 @@ Nell’ambito di una pianificazione per un periodo di 20 anni, i Cantoni definis
 - b. sono considerevoli rispetto ai costi prevedibili;
 - c. sono potenziati dall’interazione con altre misure di tutela dei biotopi naturali o di protezione contro le piene.
 
-<sup>3</sup> I Cantoni adottano la pianificazione di cui al capoverso 2 entro il 31 dicembre 2014 per i corsi d’acqua ed entro il 31 dicembre 2022 per le acque stagnanti. Un anno prima dell’adozione, la sottopongono all’UFAM per parere.[^61]
+<sup>3</sup> I Cantoni adottano la pianificazione di cui al capoverso 2 entro il 31 dicembre 2014 per i corsi d’acqua ed entro il 31 dicembre 2022 per le acque stagnanti. Un anno prima dell’adozione, la sottopongono all’UFAM per parere.[^63]
 
 <sup>4</sup> I Cantoni rinnovano ogni 12 anni per un periodo di 20 anni la pianificazione di cui al capoverso 2 e un anno prima dell’adozione la sottopongono all’UFAM per parere.
 
-## Sezione 2:[^62] Deflussi discontinui
+## Sezione 2:[^64] Deflussi discontinui
 
 ###### Art. 41e Pregiudizio sensibile arrecato dai deflussi discontinui
 
@@ -730,13 +746,13 @@ I detentori di centrali idroelettriche devono consentire l’accesso all’autor
 
 <sup>1</sup> Sulla base della pianificazione delle misure, l’autorità cantonale dispone i risanamenti dei deflussi discontinui e impone ai detentori di centrali idroelettriche di esaminare diverse varianti di misure di risanamento in vista dell’attuazione della pianificazione.
 
-<sup>2</sup> Prima di prendere una decisione in merito al progetto di risanamento, l’autorità consulta l’UFAM. In vista della domanda di cui all’articolo 30 capoverso 1 dell’ordinanza del 1° novembre 2017[^63] sull’energia (OEn), l’UFAM verifica l’adempimento dei requisiti di cui all’allegato 3 numero 2 OEn.[^64]
+<sup>2</sup> Prima di prendere una decisione in merito al progetto di risanamento, l’autorità consulta l’UFAM. In vista della domanda di cui all’articolo 30 capoverso 1 dell’ordinanza del 1° novembre 2017[^65] sull’energia (OEn), l’UFAM verifica l’adempimento dei requisiti di cui all’allegato 3 numero 2 OEn.[^66]
 
 <sup>3</sup> Su richiesta dell’autorità, i detentori di centrali idroelettriche esaminano l’efficacia delle misure adottate.
 
-## Sezione 3: Spurgo e svuotamento dei bacini di accumulazione[^65]
+## Sezione 3: Spurgo e svuotamento dei bacini di accumulazione[^67]
 
-###### Art. 42 ...[^66]
+###### Art. 42 ...[^68]
 
 <sup>1</sup> Prima di autorizzare un’operazione di spurgo o di svuotamento di un bacino di accumulazione, l’autorità accerta che i sedimenti vengano asportati in altro modo che per dilavamento, se ciò è rispettoso dell’ambiente ed economicamente sopportabile.
 
@@ -750,13 +766,13 @@ In caso di dilavamento dei sedimenti, l’autorità si assicura che il danno arr
 
 <sup>3</sup> I capoversi 1 e 2 non si applicano agli abbassamenti immediati del livello delle acque dovuti a eventi straordinari (art. 40 cpv. 3 LPAc).
 
-## Sezione 4: Bilancio in materiale detritico[^67]
+## Sezione 4: Bilancio in materiale detritico[^69]
 
-###### Art. 42a[^68] Pregiudizio sensibile arrecato da una modifica del bilancio in materiale detritico
+###### Art. 42a[^70] Pregiudizio sensibile arrecato da una modifica del bilancio in materiale detritico
 
 Un pregiudizio arrecato dalla modifica del bilancio in materiale detritico alla fauna e alla flora indigene nonché ai loro biotopi è considerato sensibile quando le strutture o la dinamica morfologiche delle acque sono alterate in modo pregiudizievole da impianti quali centrali idroelettriche, prelievi di ghiaia, piazze di deposito o opere di sistemazione dei corsi d'acqua.
 
-###### Art. 42b[^69] Pianificazione delle misure di risanamento del bilancio in materiale detritico
+###### Art. 42b[^71] Pianificazione delle misure di risanamento del bilancio in materiale detritico
 
 <sup>1</sup> I Cantoni presentano all’UFAM, secondo la procedura descritta nell’allegato 4*a* numero 3, una pianificazione delle misure di risanamento del bilancio in materiale detritico.
 
@@ -770,13 +786,13 @@ I detentori di impianti devono consentire l’accesso all’autorità incaricata
 - d. i risultati delle indagini condotte sul bilancio in materiale detritico;
 - e. le previste modifiche edili e d’esercizio dell’impianto.
 
-###### Art. 42c[^70] Misure di risanamento del bilancio in materiale detritico
+###### Art. 42c[^72] Misure di risanamento del bilancio in materiale detritico
 
 <sup>1</sup> Per gli impianti che secondo la pianificazione richiedono l’adozione di misure di risanamento del bilancio in materiale detritico, i Cantoni elaborano uno studio sulla tipologia e sull’entità delle misure necessarie.
 
 <sup>2</sup> Sulla base dello studio di cui al capoverso 1, l’autorità cantonale ordina i risanamenti da attuare. Nel caso delle centrali idroelettriche, il materiale detritico deve essere fatto transitare nella misura del possibile attraverso l’impianto.
 
-<sup>3</sup> Prima di prendere una decisione in merito al progetto di risanamento di centrali idroelettriche, l’autorità consulta l’UFAM. In vista della domanda di cui all’articolo 30 capoverso 1 OEn[^71], l’UFAM verifica l’adempimento dei requisiti di cui all’allegato 3 numero 2 OEn.[^72]
+<sup>3</sup> Prima di prendere una decisione in merito al progetto di risanamento di centrali idroelettriche, l’autorità consulta l’UFAM. In vista della domanda di cui all’articolo 30 capoverso 1 OEn[^73], l’UFAM verifica l’adempimento dei requisiti di cui all’allegato 3 numero 2 OEn.[^74]
 
 <sup>4</sup> Su richiesta dell’autorità, i detentori di centrali idroelettriche esaminano l’efficacia delle misure adottate.
 
@@ -793,9 +809,9 @@ Per evitare che in caso di estrazione di sabbia, ghiaia e altri materiali sia pr
 
 <sup>2</sup> Le attività estrattive di cui al capoverso 1 non devono provocare intorbidimenti che possano arrecare danno alle acque ittiche.
 
-## Sezione 5: Acqua di drenaggio proveniente da opere sotterranee[^73]
+## Sezione 5: Acqua di drenaggio proveniente da opere sotterranee[^75]
 
-###### Art. 44 ... [^74]
+###### Art. 44 ... [^76]
 
 <sup>1</sup> L’acqua di drenaggio proveniente da opere sotterranee deve essere captata ed evacuata in modo che non possa essere inquinata dall’esercizio di dette opere, in particolare da eventi straordinari; questa disposizione non si applica a piccole quantità d’acqua di drenaggio, se con misure di ritenuta si impedisce che un ricettore naturale possa essere inquinato.
 
@@ -804,7 +820,7 @@ Per evitare che in caso di estrazione di sabbia, ghiaia e altri materiali sia pr
 Per l’immissione di acque di drenaggio provenienti da opere sotterranee in corsi d’acqua vale quanto segue:
 
 - a. il dispositivo d’immissione deve assicurare una rapida miscelazione delle acque;
-- b.[^75] il riscaldamento del corso d’acqua non deve superare di più di 3 °C la temperatura più prossima allo stato naturale; nei tratti di corsi d’acqua della zona della trota, il riscaldamento non deve superare tale temperatura di più di 1,5 °C;
+- b.[^77] il riscaldamento del corso d’acqua non deve superare di più di 3 °C la temperatura più prossima allo stato naturale; nei tratti di corsi d’acqua della zona della trota, il riscaldamento non deve superare tale temperatura di più di 1,5 °C;
 - c. l’immissione non deve far salire la temperatura del corso d’acqua al di sopra dei 25°C.
 
 <sup>3</sup>
@@ -816,7 +832,7 @@ L’autorità stabilisce in base alla situazione locale:
 
 # Capitolo 8: Esecuzione
 
-###### Art. 45[^76] Esecuzione da parte dei Cantoni e della Confederazione
+###### Art. 45[^78] Esecuzione da parte dei Cantoni e della Confederazione
 
 <sup>1</sup> I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribuiti alla Confederazione.
 
@@ -826,17 +842,17 @@ L’autorità stabilisce in base alla situazione locale:
 
 <sup>4</sup> Se emanano ordinanze amministrative, come direttive o istruzioni, riguardanti la protezione delle acque, le autorità federali consultano l’UFAM.
 
-<sup>5</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento) può, in caso di necessità, modificare gli elenchi dei parametri e delle esigenze relative alla qualità delle acque, espresse in valori numerici, di cui all’allegato 2 numero 11 capoverso 3, numero 12 capoverso 5 e numero 22 capoverso 2.[^77]
+<sup>5</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento) può, in caso di necessità, modificare gli elenchi dei parametri e delle esigenze relative alla qualità delle acque, espresse in valori numerici, di cui all’allegato 2 numero 11 capoverso 3, numero 12 capoverso 5 e numero 22 capoverso 2.[^79]
 
-###### Art. 46 Coordinamento[^78]
+###### Art. 46 Coordinamento[^80]
 
-<sup>1</sup> Se necessario, i Cantoni provvedono affinché le misure di cui alla presente ordinanza siano coordinate tra di loro e con provvedimenti di altri settori. Provvedono inoltre al coordinamento delle misure con i Cantoni limitrofi.[^79]
+<sup>1</sup> Se necessario, i Cantoni provvedono affinché le misure di cui alla presente ordinanza siano coordinate tra di loro e con provvedimenti di altri settori. Provvedono inoltre al coordinamento delle misure con i Cantoni limitrofi.[^81]
 
-<sup>1bis</sup> Nell’allestimento dei piani direttori e di utilizzazione, i Cantoni tengono conto delle pianificazioni di cui alla presente ordinanza.[^80]
+<sup>1bis</sup> Nell’allestimento dei piani direttori e di utilizzazione, i Cantoni tengono conto delle pianificazioni di cui alla presente ordinanza.[^82]
 
 <sup>2</sup> Nell’allestimento dei piani di approvvigionamento d’acqua potabile, rilevano le acque sotterranee utilizzate e quelle destinate ad esserlo e provvedono affinché i prelievi d’acqua siano coordinati in modo da evitare prelievi eccessivi e assicurare un’utilizzazione parsimoniosa delle acque sotterranee esistenti.
 
-<sup>3</sup> Nel concedere autorizzazioni d’immissione o d’infiltrazione ai sensi degli articoli 6 a 8, l’autorità tiene conto anche delle esigenze della legge del 7 ottobre 1983[^81] sulla protezione dell’ambiente riguardo alla protezione della popolazione dalle immissioni di odori, nonché delle esigenze della legge del 13 marzo 1964[^82] sul lavoro e della legge del 20 marzo 1981[^83] sull’assicurazione contro gli infortuni in merito alla protezione della salute del personale addetto agli impianti di smaltimento delle acque di scarico.
+<sup>3</sup> Nel concedere autorizzazioni d’immissione o d’infiltrazione ai sensi degli articoli 6 a 8, l’autorità tiene conto anche delle esigenze della legge del 7 ottobre 1983[^83] sulla protezione dell’ambiente riguardo alla protezione della popolazione dalle immissioni di odori, nonché delle esigenze della legge del 13 marzo 1964[^84] sul lavoro e della legge del 20 marzo 1981[^85] sull’assicurazione contro gli infortuni in merito alla protezione della salute del personale addetto agli impianti di smaltimento delle acque di scarico.
 
 ###### Art. 47 Procedura in caso di acque inquinate
 
@@ -851,7 +867,7 @@ Se constata che le acque non corrispondono alle esigenze fissate nell’allegato
 
 <sup>2</sup> Se le fonti dell’inquinamento sono diverse, occorre armonizzare tra loro le misure che i responsabili sono tenuti ad adottare.
 
-###### Art. 47a[^84] Controllo delle aree di riempimento e dei piazzali di lavaggio
+###### Art. 47a[^86] Controllo delle aree di riempimento e dei piazzali di lavaggio
 
 <sup>1</sup> I Cantoni rilevano e controllano almeno una volta nell’arco di quattro anni le aree di riempimento e i piazzali di lavaggio professionale o commerciale degli utenti di prodotti fitosanitari in cui vengono riempiti o puliti irroratrici e nebulizzatori.
 
@@ -861,13 +877,13 @@ Se constata che le acque non corrispondono alle esigenze fissate nell’allegato
 
 ###### Art. 48 Analisi e accertamenti
 
-<sup>1</sup> Le analisi e gli accertamenti devono essere eseguiti secondo le regole riconosciute della tecnica; sono in particolare considerate tali le relative norme della CEN (Comitato europeo di normazione)[^85] o altre norme che permettano di ottenere risultati equivalenti.
+<sup>1</sup> Le analisi e gli accertamenti devono essere eseguiti secondo le regole riconosciute della tecnica; sono in particolare considerate tali le relative norme della CEN (Comitato europeo di normazione)[^87] o altre norme che permettano di ottenere risultati equivalenti.
 
 <sup>2</sup> Nella misura in cui la presente ordinanza non contiene prescrizioni sul genere e la frequenza dei prelievi di campioni e sugli accertamenti in merito all’adempimento delle esigenze, l’autorità fissa le prescrizioni di caso in caso.
 
-<sup>3</sup> Entro il 1° giugno di ogni anno, i Cantoni comunicano all’UFAM, secondo le modalità prescritte da quest’ultimo, i risultati delle analisi e degli accertamenti sulla presenza di pesticidi nelle acque.[^86]
+<sup>3</sup> Entro il 1° giugno di ogni anno, i Cantoni comunicano all’UFAM, secondo le modalità prescritte da quest’ultimo, i risultati delle analisi e degli accertamenti sulla presenza di pesticidi nelle acque.[^88]
 
-###### Art. 48a[^87] Segnalazione del superamento di valori limite
+###### Art. 48a[^89] Segnalazione del superamento di valori limite
 
 <sup>1</sup>
 
@@ -898,29 +914,29 @@ Un valore limite secondo l’articolo 9 capoverso 3 LPAc è considerato superato
 
 <sup>1</sup> L’UFAM informa sullo stato delle acque e sulla loro protezione, nella misura in cui ciò interessi l’intera Svizzera; in particolare, pubblica rapporti sullo stato della protezione delle acque in Svizzera. I Cantoni gli mettono a disposizione i dati necessari.
 
-<sup>2</sup> I Cantoni informano sullo stato e sulla protezione delle acque nel loro territorio; a tal fine danno indicazioni sulle misure adottate e la relativa efficacia nonché sui luoghi di balneazione che non adempiono le condizioni richieste per la balneazione (all. 2 n. 11 cpv. 1 lett. e).[^88]
+<sup>2</sup> I Cantoni informano sullo stato e sulla protezione delle acque nel loro territorio; a tal fine danno indicazioni sulle misure adottate e la relativa efficacia nonché sui luoghi di balneazione che non adempiono le condizioni richieste per la balneazione (all. 2 n. 11 cpv. 1 lett. e).[^90]
 
-###### Art. 49a[^89] Geoinformazione
+###### Art. 49a[^91] Geoinformazione
 
-L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^90] sulla geoinformazione.
+L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^92] sulla geoinformazione.
 
-###### Art. 50[^91]
+###### Art. 50[^93]
 
-###### Art. 51 Risoluzioni, raccomandazioni e commissioni internazionali[^92]
+###### Art. 51 Risoluzioni, raccomandazioni e commissioni internazionali[^94]
 
 <sup>1</sup>
 
-Il Dipartimento è abilitato ad approvare, con l’accordo del Dipartimento federale dell’economia, della formazione e della ricerca, le risoluzioni e raccomandazioni derivanti dai seguenti accordi internazionali:[^93]
+Il Dipartimento è abilitato ad approvare, con l’accordo del Dipartimento federale dell’economia, della formazione e della ricerca, le risoluzioni e raccomandazioni derivanti dai seguenti accordi internazionali:[^95]
 
-- a. Convenzione del 22 settembre 1992[^94] per la protezione dell’ambiente marino dell’Atlantico del Nord-Est (Convenzione OSPAR);
-- b. Accordo del 29 aprile 1963[^95] concernente la Commissione internazionale per la protezione del Reno dall’inquinamento;
-- c. Convenzione del 3 dicembre 1976[^96] sulla protezione del Reno contro l’inquinamento chimico.
+- a. Convenzione del 22 settembre 1992[^96] per la protezione dell’ambiente marino dell’Atlantico del Nord-Est (Convenzione OSPAR);
+- b. Accordo del 29 aprile 1963[^97] concernente la Commissione internazionale per la protezione del Reno dall’inquinamento;
+- c. Convenzione del 3 dicembre 1976[^98] sulla protezione del Reno contro l’inquinamento chimico.
 
 <sup>2</sup> Su richiesta, l’UFAM federale mette a disposizione di terzi le risoluzioni e raccomandazioni approvate.
 
-<sup>3</sup> Il Dipartimento nomina i membri delle delegazioni svizzere presso le commissioni internazionali per la protezione delle acque.[^97]
+<sup>3</sup> Il Dipartimento nomina i membri delle delegazioni svizzere presso le commissioni internazionali per la protezione delle acque.[^99]
 
-# Capitolo 8a:[^98] Tassa federale sulle acque di scarico
+# Capitolo 8a:[^100] Tassa federale sulle acque di scarico
 
 ###### Art. 51a Aliquota della tassa
 
@@ -939,7 +955,7 @@ I Cantoni devono devono trasmettere all’UFAM:
 
 <sup>2</sup> Su domanda del Cantone, l’UFAM può fatturare la tassa al Cantone a condizione che quest’ultimo dimostri di riscuotere la tassa presso le stazioni di depurazione sul proprio territorio secondo le stesse modalità applicate dall’UFAM. La domanda deve essere presentata all’UFAM entro il 31 marzo.
 
-<sup>3</sup> Il termine di pagamento è di 60 giorni a partire dall’esigibilità. La tassa diventa esigibile al momento della ricezione della fattura oppure, qualora la fattura sia contestata, con il passaggio in giudicato della decisione relativa all’emolumento di cui al capoverso 1. In caso di pagamento ritardato viene addebitato un interesse di mora del 5 per cento.[^99]
+<sup>3</sup> Il termine di pagamento è di 60 giorni a partire dall’esigibilità. La tassa diventa esigibile al momento della ricezione della fattura oppure, qualora la fattura sia contestata, con il passaggio in giudicato della decisione relativa all’emolumento di cui al capoverso 1. In caso di pagamento ritardato viene addebitato un interesse di mora del 5 per cento.[^101]
 
 ###### Art. 51d Prescrizione
 
@@ -956,9 +972,9 @@ Il termine di prescrizione s’interrompe e decorre da capo:
 
 # Capitolo 9: Concessione di sussidi federali
 
-## Sezione 1:[^100] Misure
+## Sezione 1:[^102] Misure
 
-###### Art. 52 Eliminazione dell’azoto negli impianti per le acque di scarico[^101]
+###### Art. 52 Eliminazione dell’azoto negli impianti per le acque di scarico[^103]
 
 <sup>1</sup> L’ammontare delle indennità globali per gli impianti e le installazioni per l’eliminazione dell’azoto (art. 61 cpv. 1 LPAc) è fissato in base alla quantità di tonnellate di azoto eliminata ogni anno.
 
@@ -966,7 +982,7 @@ Il termine di prescrizione s’interrompe e decorre da capo:
 
 <sup>3</sup> L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interessato.
 
-###### Art. 52a[^102] Eliminazione delle sostanze organiche in tracce negli impianti per le acque di scarico
+###### Art. 52a[^104] Eliminazione delle sostanze organiche in tracce negli impianti per le acque di scarico
 
 <sup>1</sup> Le indennità per le misure destinate a eliminare le sostanze organiche in tracce di cui all’articolo 61*a* capoverso 1 LPAc sono accordate ai singoli Cantoni.
 
@@ -988,13 +1004,13 @@ Sono accordate indennità nel singolo caso per la pianificazione, la costruzione
 
 <sup>3</sup> L’ammontare delle indennità globali è negoziato tra l’Ufficio federale dell’agricoltura (UFAG) e il Cantone interessato.
 
-###### Art. 54a[^103] Pianificazione di misure di rivitalizzazione
+###### Art. 54a[^105] Pianificazione di misure di rivitalizzazione
 
 <sup>1</sup> L’ammontare delle indennità globali per la pianificazione di misure di rivitalizzazione delle acque (art. 62*b* cpv. 1 LPAc) è stabilito in base alla lunghezza dei corsi d’acqua e delle rive di acque stagnanti incluse nella pianificazione.
 
 <sup>2</sup> L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interessato.
 
-###### Art. 54b[^104] Attuazione di misure di rivitalizzazione
+###### Art. 54b[^106] Attuazione di misure di rivitalizzazione
 
 <sup>1</sup>
 
@@ -1021,9 +1037,9 @@ Le indennità possono essere concesse nel singolo caso se le misure:
 
 <sup>4</sup> Il contributo ai costi computabili delle misure di cui al capoverso 3 è compreso tra il 35 e l’80 per cento ed è definito in base ai criteri di cui al capoverso 1.
 
-<sup>5</sup> Le indennità per le rivitalizzazioni sono concesse esclusivamente se il Cantone interessato ha elaborato una pianificazione delle rivitalizzazioni conforme ai requisiti definiti nell’articolo 41*d*.[^105]
+<sup>5</sup> Le indennità per le rivitalizzazioni sono concesse esclusivamente se il Cantone interessato ha elaborato una pianificazione delle rivitalizzazioni conforme ai requisiti definiti nell’articolo 41*d*.[^107]
 
-<sup>6</sup> Le indennità di cui all’articolo 62*b* capoverso 1 LPAc non sono concesse per le misure che risultano necessarie in applicazione dell’articolo 4 della legge federale del 21 giugno 1991[^106] sulla sistemazione dei corsi d’acqua.
+<sup>6</sup> Le indennità di cui all’articolo 62*b* capoverso 1 LPAc non sono concesse per le misure che risultano necessarie in applicazione dell’articolo 4 della legge federale del 21 giugno 1991[^108] sulla sistemazione dei corsi d’acqua.
 
 ###### Art. 55 Studi di base
 
@@ -1066,13 +1082,40 @@ Gli aiuti finanziari destinati all’informazione della popolazione ammontano:
 
 <sup>4</sup> Ai fini della procedura si applicano per analogia gli articoli 61*c* e 61*d*.
 
-###### Art. 58[^107] Costi computabili
+###### Art. 58[^109] Costi computabili
 
-<sup>1</sup> Sono computabili unicamente i costi realmente sostenuti e strettamente necessari per adempiere in modo adeguato il compito sussidiabile. Vi rientrano anche i costi per gli impianti pilota e, nel caso di rivitalizzazioni di acque, i costi per l’acquisto del terreno necessario.
+<sup>1</sup> Sono computabili unicamente i costi realmente sostenuti e strettamente necessari per adempiere in modo adeguato il compito sussidiabile.
 
-<sup>2</sup> Non sono computabili in particolare le tasse e le imposte.
+<sup>2</sup>
 
-## Sezione 2:[^108] Procedura per la concessione di indennità globali
+Per le indennità di cui agli articoli 52 e 52*a*, sono computabili i costi relativi a:
+
+- a. la realizzazione di impianti e installazioni per l’eliminazione dell’azoto;
+- b. le misure per l’eliminazione delle sostanze organiche in tracce;
+- c. la realizzazione e l’esercizio di impianti pilota per l’attuazione di misure per l’eliminazione dell’azoto o delle sostanze organiche in tracce;
+- d. la realizzazione di canalizzazioni costruite al posto di impianti e installazioni per l’eliminazione dell’azoto o delle sostanze organiche in tracce.
+
+<sup>3</sup> Non sono computabili secondo gli articoli 52 e 52*a* in particolare le tasse e le imposte nonché i costi per l’acquisto di terreni.
+
+<sup>4</sup>
+
+Per le indennità di cui all’articolo 54*b*, sono computabili i costi relativi a:
+
+- a. l’elaborazione delle basi e la pianificazione delle misure;
+- b. l’esecuzione e l’attuazione;
+- c. l’acquisto di terreni, le servitù nonché l’espropriazione formale e materiale;
+- d. la terminazione.
+
+<sup>5</sup>
+
+Non sono computabili per le indennità di cui all’articolo 54*b* in particolare:
+
+- a. gli emolumenti dovuti;
+- b. i costi per la creazione di valori aggiunti rilevanti che derivano dalla misura, indipendentemente dalla rivitalizzazione;
+
+### c. i costi per le spese amministrative.
+
+## Sezione 2:[^110] Procedura per la concessione di indennità globali
 
 ###### Art. 59 Domanda
 
@@ -1092,7 +1135,7 @@ La domanda deve contenere informazioni concernenti:
 
 La stipula dell’accordo programmatico compete:
 
-- a.[^109] all’UFAM per le indennità destinate agli impianti per le acque di scarico, nonché alla pianificazione e all’attuazione di misure di rivitalizzazione delle acque;
+- a.[^111] all’UFAM per le indennità destinate agli impianti per le acque di scarico, nonché alla pianificazione e all’attuazione di misure di rivitalizzazione delle acque;
 - <sup>b.</sup> <sup>all’UFAG per le indennità destinate ai provvedimenti presi dall’agricoltura.</sup>
 
 <sup>2</sup>
@@ -1109,7 +1152,7 @@ L’accordo programmatico è stipulato per le singole zone. Oggetto dell’accor
 L’accordo programmatico è stipulato per una durata di:
 
 - a. sei anni, di norma, per le indennità destinate ai provvedimenti presi dall’agricoltura;
-- b. quattro anni per le indennità destinate ad altre misure.[^110]
+- b. quattro anni per le indennità destinate ad altre misure.[^112]
 
 <sup>4</sup> L’Ufficio federale competente emana direttive relative alla procedura in materia di accordi programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto dell’accordo programmatico.
 
@@ -1141,9 +1184,9 @@ L’Ufficio federale competente sospende totalmente o in parte i pagamenti ratea
 
 <sup>3</sup> Se impianti o installazioni per i quali sono state accordate indennità sono sottratti al loro scopo, l’Ufficio federale competente può esigere che il Cantone ordini, entro un termine adeguato, la cessazione della sottrazione allo scopo o il suo annullamento.
 
-<sup>4</sup> Se le lacune non sono colmate o la sottrazione allo scopo non cessa o non è annullata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 1990[^111] sui sussidi (LSu).
+<sup>4</sup> Se le lacune non sono colmate o la sottrazione allo scopo non cessa o non è annullata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 1990[^113] sui sussidi (LSu).
 
-## Sezione 3:[^112] Procedura per la concessione di indennità o aiuti finanziari nel singolo caso
+## Sezione 3:[^114] Procedura per la concessione di indennità o aiuti finanziari nel singolo caso
 
 ###### Art. 61c Domanda
 
@@ -1161,7 +1204,7 @@ L’Ufficio federale competente sospende totalmente o in parte i pagamenti ratea
 
 <sup>1</sup> Se, malgrado un’intimazione, il beneficiario di un’indennità o di un aiuto finanziario assegnati non esegue la misura prevista o lo fa solo in modo parziale, l’indennità o l’aiuto finanziario non saranno versati o saranno ridotti.
 
-<sup>2</sup> Se sono stati pagati indennità o aiuti finanziari e il beneficiario, nonostante un’intimazione, non esegue la misura prevista o lo fa solo in modo parziale, la restituzione è retta dall’articolo 28 LSu[^113].
+<sup>2</sup> Se sono stati pagati indennità o aiuti finanziari e il beneficiario, nonostante un’intimazione, non esegue la misura prevista o lo fa solo in modo parziale, la restituzione è retta dall’articolo 28 LSu[^115].
 
 <sup>3</sup> Se impianti o installazioni per i quali sono stati accordati indennità o aiuti finanziari sono sottratti al loro scopo, l’UFAM può esigere che il Cantone ordini, entro un termine adeguato, la cessazione della sottrazione allo scopo o il suo annullamento.
 
@@ -1177,11 +1220,11 @@ Per la rendicontazione e il controllo nel quadro delle indennità e degli aiuti 
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-# Disposizione transitoria concernente la modifica del 18 ottobre 2006[^114]
+# Disposizione transitoria concernente la modifica del 18 ottobre 2006[^116]
 
 Gli impianti e gli elementi d’impianto costruiti conformemente alle prescrizioni prima dell’entrata in vigore della presente modifica possono essere mantenuti in esercizio se sono funzionanti e non rappresentano alcun pericolo concreto per le acque; i contenitori interrati a parete semplice adibiti al deposito di liquidi nocivi alle acque possono essere mantenuti in esercizio al più tardi fino al 31 dicembre 2014.
 
-# Disposizioni transitorie della modifica del 4 maggio 2011[^115]
+# Disposizioni transitorie della modifica del 4 maggio 2011[^117]
 
 <sup>1</sup> I Cantoni determinano entro il 31 dicembre 2018 lo spazio riservato alle acque conformemente agli articoli 41*a* e 41*b*.
 
@@ -1191,15 +1234,15 @@ Gli impianti e gli elementi d’impianto costruiti conformemente alle prescrizio
 - b. 20 metri, per i corsi d’acqua con un fondo dell’alveo di larghezza superiore ai 12 metri;
 - c. 20 metri, per le acque stagnanti con una superficie superiore a 0,5 ettari.
 
-<sup>3</sup> Invece dei criteri di cui all’articolo 54*b* capoverso 1 lettere a e b, l’ammontare delle indennità per le rivitalizzazioni di acque realizzate prima del 31 dicembre 2028 può essere stabilito in funzione dell’entità delle misure.[^116]
+<sup>3</sup> Invece dei criteri di cui all’articolo 54*b* capoverso 1 lettere a e b, l’ammontare delle indennità per le rivitalizzazioni di acque realizzate prima del 31 dicembre 2028 può essere stabilito in funzione dell’entità delle misure.[^118]
 
 <sup>4</sup> L’articolo 54*b* capoverso 5 non si applica alle rivitalizzazioni realizzate prima del 31 dicembre 2015.
 
-# Disposizione transitoria relativa alla modifica del 25 maggio 2011[^117]
+# Disposizione transitoria relativa alla modifica del 25 maggio 2011[^119]
 
 L’autorità cantonale può concedere, sino al 31 dicembre 2015, una deroga secondo l’articolo 25 capoverso 1 alle aziende che, a causa del divieto di usare sottoprodotti di macelli o di macellerie e resti alimentari a scopo foraggero, non soddisfano più le esigenze secondo l’articolo 25 capoverso 3 lettere c e d, se tali aziende dimostrano che fino ad allora hanno usato sottoprodotti di macelli e di macellerie o resti alimentari a scopo foraggero e non hanno potuto compensare questa soppressione con altri sottoprodotti.
 
-# Disposizioni transitorie della modifica del 4 novembre 2015[^118]
+# Disposizioni transitorie della modifica del 4 novembre 2015[^120]
 
 <sup>1</sup> I Cantoni provvedono affinché l’attuazione di tutte le misure necessarie all’adempimento delle esigenze di cui all’allegato 3.1 numero 2 n. 8 inizi al più tardi il 31 dicembre 2035. Fissano il termine ultimo per l’attuazione delle misure secondo l’urgenza, tenendo conto:
 
@@ -1210,7 +1253,7 @@ L’autorità cantonale può concedere, sino al 31 dicembre 2015, una deroga sec
 
 <sup>2</sup> Per le captazioni d’acqua sotterranea e gli impianti di ravvenamento della falda freatica negli acquiferi in roccia carsica o fessurata fortemente eterogenei, non è necessario delimitare le zone S<sub>h</sub> e S<sub>m</sub> secondo l’allegato 4 numero 125 se le zone di protezione delle acque sotterranee e i settori di alimentazione sono stati delimitati conformemente al diritto vigente e se non sono oggetto di una modifica rilevante.
 
-# Disposizione transitoria della modifica del 16 dicembre 2022[^119]
+# Disposizione transitoria della modifica del 16 dicembre 2022[^121]
 
 I Cantoni effettuano un rilevamento e un controllo delle aree di riempimento e dei piazzali di lavaggio secondo l’articolo 47*a* per la prima volta entro il 31 dicembre 2026. Le lacune riscontrate devono essere colmate immediatamente, ma al più tardi entro il 31 dicembre 2028, a seconda della gravità del pericolo per le acque. Fino alla conclusione di questo primo controllo, la presentazione del rapporto (art. 47*a* cpv. 2) avviene annualmente.
 
@@ -1422,7 +1465,7 @@ Allegato
 - a. le acque di scarico delle economie domestiche (acque provenienti dalle economie domestiche e acque di qualità analoga);
 - b. l’acqua piovana che scorre da superfici edificate o rinforzate che viene evacuata con le acque di scarico delle economie domestiche.
 
-<sup>2</sup> Le seguenti esigenze valgono per le acque di scarico comunali provenienti da impianti di depurazione a partire da 200 abitanti-equivalenti (AE[^120]). Queste esigenze valgono nel punto di immissione e in condizioni d’esercizio normali; restano riservate situazioni eccezionali come precipitazioni estremamente intense.
+<sup>2</sup> Le seguenti esigenze valgono per le acque di scarico comunali provenienti da impianti di depurazione a partire da 200 abitanti-equivalenti (AE[^122]). Queste esigenze valgono nel punto di immissione e in condizioni d’esercizio normali; restano riservate situazioni eccezionali come precipitazioni estremamente intense.
 
 <sup>3</sup> Per le acque di scarico comunali provenienti da impianti di depurazione di 200 AE o più piccoli nonché per le acque di scolmatura provenienti da sistemi misti, l’autorità fissa le esigenze di caso in caso tenendo conto delle condizioni locali.
 
@@ -1444,7 +1487,7 @@ Allegato
 |  |  | In questi casi si deve eseguire una nitrificazione durante tutto l’anno. *Nota:*il valore dell’azoto ottenuto con il metodo di Kjeldahl corrisponde alla somma dell’azoto contenuto nei sali di ammonio, nell’ammoniaca e nei composti organici azotati. |
 | 6 | Nitrito *(NO**<sub>2</sub>*<sup>–</sup> -*N)* | 0.3 mg/l N (valore indicativo) |
 | 7 | Composti organici alogenati adsorbibili *(AOX)* | 0.08 mg/l X<br>Se il valore non è rispettato, l’autorità valuta la sostanza, ne determina l’origine e stabilisce se del caso le misure necessarie secondo gli allegati 3.2 e 3.3. |
-| 8 | Sostanze organiche che già a basse concentrazioni sono suscettibili di inquinare le acque *(sostanze organiche in tracce)* | L’efficienza depurativa, riferita alle acque di scarico non trattate e misurata in base a determinate sostanze, deve essere dell’80 % per le acque di scarico di:– impianti con più di 80 000 abitanti allacciati;– impianti con più di 24 000 abitanti allacciati nel bacino imbrifero di laghi; il Cantone può autorizzare deroghe se il beneficio di una depurazione è esiguo per l’ambiente e per l’approvvigionamento di acqua potabile;– impianti con più di 8000 abitanti allacciati che immettono acque di scarico inquinate in un corso d’acqua con una quota di oltre il 10 % di acque di scarico che non sono state trattate per eliminare le sostanze organiche in tracce; il Cantone designa gli impianti, che devono adottare misure, nel quadro di una pianificazione nel bacino imbrifero;– altri impianti con più di 8000 abitanti allacciati se la depurazione è necessaria a causa di particolari condizioni idrogeologiche;–[^121] ... Il Dipartimento stabilisce in un’ordinanza le sostanze sulla base delle quali misurare l’efficienza depurativa e le modalità di calcolo. |
+| 8 | Sostanze organiche che già a basse concentrazioni sono suscettibili di inquinare le acque *(sostanze organiche in tracce)* | L’efficienza depurativa, riferita alle acque di scarico non trattate e misurata in base a determinate sostanze, deve essere dell’80 % per le acque di scarico di:– impianti con più di 80 000 abitanti allacciati;– impianti con più di 24 000 abitanti allacciati nel bacino imbrifero di laghi; il Cantone può autorizzare deroghe se il beneficio di una depurazione è esiguo per l’ambiente e per l’approvvigionamento di acqua potabile;– impianti con più di 8000 abitanti allacciati che immettono acque di scarico inquinate in un corso d’acqua con una quota di oltre il 10 % di acque di scarico che non sono state trattate per eliminare le sostanze organiche in tracce; il Cantone designa gli impianti, che devono adottare misure, nel quadro di una pianificazione nel bacino imbrifero;– altri impianti con più di 8000 abitanti allacciati se la depurazione è necessaria a causa di particolari condizioni idrogeologiche;–[^123] ... Il Dipartimento stabilisce in un’ordinanza le sostanze sulla base delle quali misurare l’efficienza depurativa e le modalità di calcolo. |
 | 9 | Richiesta di ossigeno biochimica *(**BOD**<sub>5</sub>**con inibizione della nitrificazione)* | Per acque di scarico da impianti di meno di 10 000 AE, le cui concentrazioni di BOD<sub>5</sub> nelle acque di scarico hanno effetti pregiudizievoli sulla qualità di un corso d’acqua:– concentrazione in uscita: 20 mg/l O<sub>2</sub> ed – efficienza depurativa, riferita alle acque di scarico non trattate: 90 % Per acque di scarico da impianti di 10 000 AE e più, le cui concentrazioni di BOD<sub>5</sub> nelle acque di scarico hanno effetti pregiudizievoli sulla qualità di un corso d’acqua:– concentrazione in uscita: 15 mg/l O<sub>2</sub> ed – efficienza depurativa, riferita alle acque di scarico non trattate: 90 % |
 
 ## 3 Esigenze supplementari relative all’immissione di acque di scarico in acque sensibili
@@ -1544,7 +1587,7 @@ Allegato 3.2
 
 ## 3 Esigenze particolari relative a determinate sostanze provenienti da determinati settori industriali
 
-Oltre alle seguenti esigenze, in Svizzera vigono le risoluzioni e le raccomandazioni stabilite sulla base di accordi internazionali ed approvate dal Consiglio federale o dal Dipartimento in virtù dell’articolo 51[^122].
+Oltre alle seguenti esigenze, in Svizzera vigono le risoluzioni e le raccomandazioni stabilite sulla base di accordi internazionali ed approvate dal Consiglio federale o dal Dipartimento in virtù dell’articolo 51[^124].
 
 ### 31 Trasformazione di derrate alimentari
 
@@ -1811,7 +1854,7 @@ Le aree di protezione delle acque sotterranee devono essere delimitate in modo d
 
 Se la coltivazione del suolo nei settori di alimentazione Z<sub>u</sub> e Z<sub>o</sub> può inquinare le acque a causa del ruscellamento o del dilavamento di sostanze come i prodotti fitosanitari o i concimi, i Cantoni stabiliscono le misure necessarie alla protezione delle acque. Sono per esempio considerate tali:
 
-- a. l’introduzione di limitazioni d’impiego per prodotti fitosanitari e concimi secondo gli allegati 2.5 numero 1.1 capoverso 4 e 2.6 numero 3.3.1 capoverso 3 dell’ordinanza del 18 maggio 2005[^123] sulla riduzione dei rischi inerenti ai prodotti chimici (ORRPChim);
+- a. l’introduzione di limitazioni d’impiego per prodotti fitosanitari e concimi secondo gli allegati 2.5 numero 1.1 capoverso 4 e 2.6 numero 3.3.1 capoverso 3 dell’ordinanza del 18 maggio 2005[^125] sulla riduzione dei rischi inerenti ai prodotti chimici (ORRPChim);
 - b. la limitazione delle superfici destinate alla produzione agricola e orticola;
 - c. la limitazione nella scelta delle colture, della loro rotazione e dei metodi di coltivazione;
 - d. la rinuncia a rivoltare i prati in autunno;
@@ -1829,11 +1872,11 @@ Se la coltivazione del suolo nei settori di alimentazione Z<sub>u</sub> e Z<sub>
 - b. costruzioni che riducono il volume d’accumulazione o la sezione di deflusso della falda freatica; per motivi importanti l’autorità può concedere deroghe se può essere esclusa una minaccia allo sfruttamento dell’acqua potabile;
 - c. l’infiltrazione di acque di scarico, ad eccezione dell’infiltrazione di acque di scarico non inquinate (art. 3 cpv. 3) attraverso uno strato del suolo biologicamente attivo;
 - d. riduzioni pregiudizievoli della funzione protettiva del rivestimento (suolo e strato di copertura);
-- e. le condotte che sottostanno alla legge del 4 ottobre 1963[^124] sugli impianti di trasporto in condotta; fanno eccezione le condotte per il gas;
+- e. le condotte che sottostanno alla legge del 4 ottobre 1963[^126] sugli impianti di trasporto in condotta; fanno eccezione le condotte per il gas;
 - f. circuiti che sottraggono o restituiscono calore al sottosuolo;
 - g. contenitori e condotte interrati contenenti liquidi nocivi alle acque;
 - h. contenitori per il deposito per liquidi nocivi alle acque, aventi un volume utile di oltre 450 l per opera di protezione; sono esclusi i contenitori accessibili da ogni parte adibiti al deposito di olio da riscaldamento o diesel per l’approvvigionamento energetico di edifici o di aziende per una durata massima di due anni; il volume utile complessivo può corrispondere a un massimo di 30 m<sup>3</sup> per opera di protezione;
-- i. impianti d’esercizio contenenti liquidi nocivi alle acque, aventi un volume utile di oltre 2000 l; fanno eccezione gli impianti che sono autorizzati nella zona S3 conformemente all’articolo 7 capoverso 2 dell’ordinanza del 30 marzo 1994[^125] sulla corrente debole o all’articolo 7 capoverso 2 dell’ordinanza del 30 marzo 1994[^126] sulla corrente forte.
+- i. impianti d’esercizio contenenti liquidi nocivi alle acque, aventi un volume utile di oltre 2000 l; fanno eccezione gli impianti che sono autorizzati nella zona S3 conformemente all’articolo 7 capoverso 2 dell’ordinanza del 30 marzo 1994[^127] sulla corrente debole o all’articolo 7 capoverso 2 dell’ordinanza del 30 marzo 1994[^128] sulla corrente forte.
 
 <sup>2</sup> Per l’impiego di prodotti per la protezione del legno, prodotti fitosanitari e concimi si applicano gli allegati 2.4 numero 1, 2.5 e 2.6 ORRPChim.
 
@@ -1937,141 +1980,143 @@ Allegato 5
 
 Sono abrogati:
 
-- a. l’ordinanza generale del 19 giugno 1972[^127] sulla protezione delle acque;
-- b. l’ordinanza dell’8 dicembre 1975[^128] sull’immissione delle acque di rifiuto;
-- c. l’ordinanza del 22 ottobre 1981[^129] concernente le carte d’azzonamento per la protezione delle acque;
-- d. il regolamento del 9 agosto 1972[^130] per la Commissione federale della protezione delle acque.
+- a. l’ordinanza generale del 19 giugno 1972[^129] sulla protezione delle acque;
+- b. l’ordinanza dell’8 dicembre 1975[^130] sull’immissione delle acque di rifiuto;
+- c. l’ordinanza del 22 ottobre 1981[^131] concernente le carte d’azzonamento per la protezione delle acque;
+- d. il regolamento del 9 agosto 1972[^132] per la Commissione federale della protezione delle acque.
 
-## 2.–5. …[^131]
+## 2.–5. …[^133]
 
 [^1]: RS 814.20
-[^2]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^3]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^4]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^2]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^3]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^4]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
 [^5]: RS 814.12
-[^6]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^7]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^8]: Abrogata dal n. I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4791).
+[^6]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^7]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^8]: Abrogata dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4791).
 [^9]: RS 814.12
 [^10]: RS 814.012
-[^11]: [RU 1991 2517; 2017 3179 n. I 2. RU 2020 3671 art. 15]. Vedi ora l’O del 19 ago. 2020 sulla garanzia dell’approvvigionamento di acqua potabile in situazioni di grave penuria (RS 531.32).
-[^12]: Abrogato dal n. I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4791).
+[^11]: [RU 1991 2517; 2017 3179 cifra I n. 2. RU 2020 3671 art. 15]. Vedi ora l’O del 19 ago. 2020 sulla garanzia dell’approvvigionamento di acqua potabile in situazioni di grave penuria (RS 531.32).
+[^12]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4791).
 [^13]: Nuovo testo giusta l’all. n. 1 dell’O del 9 giu. 1986, in vigore dal 1° ott. 2006 (RU 2003 940).
 [^14]: Abrogato dall’all. n. 1 dell’O del 9 giu. 1986, con effetto dal 1° ott. 2006 (RU 2003 940).
-[^15]: Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4291).
-[^16]: Abrogato dal n. I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4791).
-[^17]: Abrogato dal n. I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4791).
-[^18]: Abrogato dall’all. 3 n. II 4 dell’O del 22 giu. 2005 sul traffico di rifiuti, in vigore dal 1° gen. 2006 (RU 2005 4199).
+[^15]: Abrogato dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4291).
+[^16]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4791).
+[^17]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4791).
+[^18]: Abrogato dall’all. 3 cifra II n. 4 dell’O del 22 giu. 2005 sul traffico di rifiuti, in vigore dal 1° gen. 2006 (RU 2005 4199).
 [^19]: Nuovo testo giusta l’all. 9 n. 2 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
 [^20]: Vedi anche la disp. trans. della mod. del 25 mag. 2011 alla fine del presente testo.
 [^21]: Nuovo testo giusta l’all. 9 n. 2 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
 [^22]: Abrogato dall’all. 9 n. 2 dell’O del 23 ott. 2013 sui pagamenti diretti, con effetto dal 1° gen. 2014 (RU 2013 4145).
-[^23]: Nuovo testo giusta il n. II dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5881).
-[^24]: Nuovo testo giusta il n. III dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2407). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^25]: Introdotta dal n. III dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2407). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^23]: Nuovo testo giusta la cifra II dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5881).
+[^24]: Nuovo testo giusta la cifra III dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2407). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^25]: Introdotta dalla cifra III dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2407). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
 [^26]: Nuovo testo giusta l’all. 9 n. 2 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
 [^27]: Nuovo testo giusta l’all. 9 n. 2 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
 [^28]: Abrogati dall’all. 9 n. 2 dell’O del 23 ott. 2013 sui pagamenti diretti, con effetto dal 1° gen. 2014 (RU 2013 4145).
 [^29]: Nuovo testo giusta l’all. 9 n. 2 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
 [^30]: Nuovo testo l’all. 9 n. 2 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
-[^31]: Nuova espr. giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585). Di detta mod. é tenuto conto in tutto il presente testo.
-[^32]: Nuovo testo giusta il n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005 2695).
-[^33]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
-[^34]: Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4291).
-[^35]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
-[^36]: Introdotta dal n. I dell’O del 18 ott. 2006 (RU 2006 4291). Nuovo testo giusta l’all. 9 n. 2 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
-[^37]: Introdotta dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
-[^38]: Introdotta dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
-[^39]: Introdotta dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
-[^40]: Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
-[^41]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
+[^31]: Nuova espr. giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585). Di detta mod. é tenuto conto in tutto il presente testo.
+[^32]: Nuovo testo giusta la cifra II n. 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005 2695).
+[^33]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
+[^34]: Abrogato dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4291).
+[^35]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
+[^36]: Introdotta dalla cifra I dell’O del 18 ott. 2006 (RU 2006 4291). Nuovo testo giusta l’all. 9 n. 2 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^37]: Introdotta dalla cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
+[^38]: Introdotta dalla cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
+[^39]: Introdotta dalla cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
+[^40]: Introdotto dalla cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
+[^41]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
 [^42]: RS 451
 [^43]: RS 923.0
-[^44]: Introdotto dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^45]: Nuova denominazione giusta il n. I 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823). Di detta mod. é tenuto conto in tutto il presente testo.
-[^46]: Nuovo testo giusta il n. I 1 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze nel settore ambientale, in vigore dal 1° ago. 2011 (RU 2011 3379).
-[^47]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^48]: Introdotta dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955). Vedi anche le disp. trans. della mod. del 4 mag. 2011 alla fine del presente testo.
-[^49]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
-[^50]: Introdotta dal n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
-[^51]: Introdotta dal n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
-[^52]: Introdotta dal n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
-[^53]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
+[^44]: Introdotto dalla cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^45]: Nuova denominazione giusta la cifra I n. 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823). Di detta mod. é tenuto conto in tutto il presente testo.
+[^46]: Nuovo testo giusta la cifra I n. 1 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze nel settore ambientale, in vigore dal 1° ago. 2011 (RU 2011 3379).
+[^47]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^48]: Introdotta dalla cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955). Vedi anche le disp. trans. della mod. del 4 mag. 2011 alla fine del presente testo.
+[^49]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
+[^50]: Introdotta dalla cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
+[^51]: Introdotta dalla cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
+[^52]: Introdotta dalla cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
+[^53]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
 [^54]: RS 910.91
-[^55]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
+[^55]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
 [^56]: RS 910.13
-[^57]: Nuovo testo giusta il n. IV dell’O del 3 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
-[^58]: Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
-[^59]: Introdotto dal n. I dell’O del 4 nov. 2015 (RU 2015 4791). Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
+[^57]: Nuovo testo giusta la cifra IV dell’O del 3 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
+[^58]: Introdotto dalla cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
+[^59]: Introdotto dalla cifra I dell’O del 4 nov. 2015 (RU 2015 4791). Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
 [^60]: RS 700.1
-[^61]: Nuovo testo giusta il n. I 4 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427).
-[^62]: Introdotta dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^63]: RS 730.01
-[^64]: Nuovo testo del per. giusta il n. II 2 dell’all. 7 all’O del 1° nov. 2017 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6889).
-[^65]: Introdotto dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^66]: Abrogata dal n. I dell’O del 4 mag. 2011, con effetto dal 1° giu. 2011 (RU 2011 1955).
-[^67]: Introdotta dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^68]: Introdotto dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^69]: Introdotto dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^70]: Introdotto dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^71]: RS 730.01
-[^72]: Nuovo testo del per. giusta il n. II 2 dell’all. 7 all’O del 1° nov. 2017 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6889).
-[^73]: Introdotta dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^74]: Abrogata dal n. I dell’O del 4 mag. 2011, con effetto dal 1° giu. 2011 (RU 2011 1955).
-[^75]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1685).
-[^76]: Nuovo testo giusta il n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^77]: Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
-[^78]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^79]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^80]: Introdotto dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^81]: RS 814.01
-[^82]: RS 822.11
-[^83]: RS 832.20
-[^84]: Introdotto dal n. I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2023 3). Vedi anche le disp. trans. di detta mod. qui avanti.
-[^85]: Le norme possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^86]: Introdotto dal n. I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2023 3).
-[^87]: Introdotto dal n. I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2023 3).
-[^88]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^89]: Introdotto dall’all. 2 n. 7 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^90]: RS 510.620
-[^91]: Abrogato dal n. III 2 dell’O del 12 ago. 2015, con effetto dal 1° ott. 2015 (RU 2015 2903).
-[^92]: Nuovo testo giusta il n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^93]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
-[^94]: FF 1993 III 722
-[^95]: [RU 1965 395, 1979 93 art. 2. RU 2003 1934 art. 19 n. 1 lett. a]. Vedi ora la Conv. del 12 apr. 1999 per la protezione del Reno (RS 0.814.284).
-[^96]: [RU 1979 96, 1983 323, 1989 161. RU 2003 1934 art. 19 n. 1 lett. c]
-[^97]: Introdotto dal n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^98]: Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
-[^99]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
-[^100]: Nuovo testo giusta il n. I 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^101]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
-[^102]: Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
-[^103]: Introdotto dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^104]: Introdotto dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^105]: Vedi anche le disp. trans. della mod. del 4 mag. 2011 alla fine del presente testo.
-[^106]: RS 721.100
-[^107]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^108]: Nuovo testo giusta il n. I 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^109]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^110]: Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-[^111]: RS 616.1
-[^112]: Introdotta dal n. I 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^61]: Introdotto dall’all. n. 3 dell’O del 25 giu. 2025 sulla sistemazione dei corsi d’acqua, in vigore dal 1° ago. 2025 (RU 2025 450).
+[^62]: Introdotto dall’all. n. 3 dell’O del 25 giu. 2025 sulla sistemazione dei corsi d’acqua, in vigore dal 1° ago. 2025 (RU 2025 450).
+[^63]: Nuovo testo giusta la cifra I n. 4 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° gen. 2016 (RU 2015 427).
+[^64]: Introdotta dalla cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^65]: RS 730.01
+[^66]: Nuovo testo del per. giusta la cifra II n. 2 dell’all. 7 all’O del 1° nov. 2017 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6889).
+[^67]: Introdotto dalla cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^68]: Abrogata dalla cifra I dell’O del 4 mag. 2011, con effetto dal 1° giu. 2011 (RU 2011 1955).
+[^69]: Introdotta dalla cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^70]: Introdotto dalla cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^71]: Introdotto dalla cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^72]: Introdotto dalla cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^73]: RS 730.01
+[^74]: Nuovo testo del per. giusta la cifra II n. 2 dell’all. 7 all’O del 1° nov. 2017 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6889).
+[^75]: Introdotta dalla cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^76]: Abrogata dalla cifra I dell’O del 4 mag. 2011, con effetto dal 1° giu. 2011 (RU 2011 1955).
+[^77]: Nuovo testo giusta la cifra I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1685).
+[^78]: Nuovo testo giusta la cifra II n. 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^79]: Introdotto dalla cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
+[^80]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^81]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^82]: Introdotto dalla cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^83]: RS 814.01
+[^84]: RS 822.11
+[^85]: RS 832.20
+[^86]: Introdotto dalla cifra I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2023 3). Vedi anche le disp. trans. di detta mod. qui avanti.
+[^87]: Le norme possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^88]: Introdotto dalla cifra I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2023 3).
+[^89]: Introdotto dalla cifra I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2023 3).
+[^90]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^91]: Introdotto dall’all. 2 n. 7 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^92]: RS 510.620
+[^93]: Abrogato dalla cifra III n. 2 dell’O del 12 ago. 2015, con effetto dal 1° ott. 2015 (RU 2015 2903).
+[^94]: Nuovo testo giusta la cifra II n. 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^95]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
+[^96]: FF 1993 III 722
+[^97]: [RU 1965 395, 1979 93 art. 2. RU 2003 1934 art. 19 n. 1 lett. a]. Vedi ora la Conv. del 12 apr. 1999 per la protezione del Reno (RS 0.814.284).
+[^98]: [RU 1979 96, 1983 323, 1989 161. RU 2003 1934 art. 19 n. 1 lett. c]
+[^99]: Introdotto dalla cifra II n. 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^100]: Introdotto dalla cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
+[^101]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2585).
+[^102]: Nuovo testo giusta la cifra I n. 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^103]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
+[^104]: Introdotto dalla cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
+[^105]: Introdotto dalla cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^106]: Introdotto dalla cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^107]: Vedi anche le disp. trans. della mod. del 4 mag. 2011 alla fine del presente testo.
+[^108]: RS 721.100
+[^109]: Nuovo testo giusta l’all. n. 3 dell’O del 25 giu. 2025 sulla sistemazione dei corsi d’acqua, in vigore dal 1° ago. 2025 (RU 2025 450).
+[^110]: Nuovo testo giusta la cifra I n. 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^111]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+[^112]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
 [^113]: RS 616.1
-[^114]: RU 2006 4291
-[^115]: RU 2011 1955
-[^116]: Nuovo testo giusta il n. I 1 dell’O del 31 mag. 2024 che adegua ordinanze in materia ambientale all’ulteriore sviluppo degli accordi programmatici del periodo programmatico 2025–2028, in vigore dal 1° gen. 2025 (RU 2024 252).
-[^117]: RU 2011 2407
-[^118]: RU 2015 4791
-[^119]: RU 2023 3
-[^120]: Un AE corrisponde a un carico organico inquinante biologicamente degradabile, la cui richiesta biochimica di ossigeno misurata durante cinque giorni è di 60 g O2 al giorno.
-[^121]: In vigore dal 1° gen. 2028 (RU 2019 1489).
-[^122]: Tali documenti possono essere richiesti all’Ufficio federale dell’ambiente, delle foreste e del paesaggio, 3003 Berna.
-[^123]: RS 814.81
-[^124]: RS 746.1
-[^125]: RS 734.1
-[^126]: RS 734.2
-[^127]: [RU 1972 967; 1980 48; 1986 1254 n. II 2; 1991 370 all. n. 6; 1993 3022 n. I, II]
-[^128]: [RU 1975 2403, 1989 2048, 1993 3022 n. IV 5]
-[^129]: [RU 1981 1738]
-[^130]: [RU 1972 1708]
-[^131]: Le mod. possono essere consultate alla RU 1998 2863.
+[^114]: Introdotta dalla cifra I n. 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^115]: RS 616.1
+[^116]: RU 2006 4291
+[^117]: RU 2011 1955
+[^118]: Nuovo testo giusta la cifra I n. 1 dell’O del 31 mag. 2024 che adegua ordinanze in materia ambientale all’ulteriore sviluppo degli accordi programmatici del periodo programmatico 2025–2028, in vigore dal 1° gen. 2025 (RU 2024 252).
+[^119]: RU 2011 2407
+[^120]: RU 2015 4791
+[^121]: RU 2023 3
+[^122]: Un AE corrisponde a un carico organico inquinante biologicamente degradabile, la cui richiesta biochimica di ossigeno misurata durante cinque giorni è di 60 g O2 al giorno.
+[^123]: In vigore dal 1° gen. 2028 (RU 2019 1489).
+[^124]: Tali documenti possono essere richiesti all’Ufficio federale dell’ambiente, delle foreste e del paesaggio, 3003 Berna.
+[^125]: RS 814.81
+[^126]: RS 746.1
+[^127]: RS 734.1
+[^128]: RS 734.2
+[^129]: [RU 1972 967; 1980 48; 1986 1254 cifra II n. 2; 1991 370 all. n. 6; 1993 3022 cifra I, II]
+[^130]: [RU 1975 2403, 1989 2048, 1993 3022 cifra IV n. 5]
+[^131]: [RU 1981 1738]
+[^132]: [RU 1972 1708]
+[^133]: Le mod. possono essere consultate alla RU 1998 2863.
