@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "614.211"
 title: "Verordnung über die kantonalen Spezialdienste der Volksschule"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/251664/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/260330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16850"
 format: "pdf-layout"
 ---
@@ -31,8 +31,8 @@ beschliesst:
 
 <sup>1</sup> Zur Anmeldung bei der Abteilung Schulpsychologie oder bei der Abteilung Logopädie berechtigt sind:
 
-- - Erziehungsberechtigte;
-- - Lehrpersonen, Ärzte und Ärztinnen, Schul- und Kindesschutzbehörden.
+- – Erziehungsberechtigte;
+- – Lehrpersonen, Ärzte und Ärztinnen, Schul- und Kindesschutzbehörden.
 
 <sup>2</sup> Die Einwilligung der Erziehungsberechtigten ist Voraussetzung für die Anmeldung eines Kindes. Verweigern diese die Zustimmung, kann die Schulbehörde eine Begutachtung anordnen.
 
@@ -59,7 +59,7 @@ Die Abteilung Schulpsychologie erfüllt in Zusammenhang mit Kindern und Jugendli
 
 <sup>1</sup> Die Abteilung Logopädie erfüllt folgende Aufgaben:
 
-- a) Durchführung der Abklärung, Diagnose-Stellung und Therapie bei Kindern mit Sprach-, Sprech- und Stimmstörungen, Schluck- und Essstörungen so- wie Störungen des Lesens und Schreibens;
+- a) Durchführung der Abklärung, Diagnose-Stellung und Therapie bei Kindern mit Sprach-, Sprech- und Stimmstörungen, Schluck- und Essstörungen sowie Störungen des Lesens und Schreibens;
 - b) Beratung von Erziehungsberechtigten, weiteren Bezugspersonen, Fachpersonen im Vorschul- und Schulbereich sowie Behörden und Institutionen bei Fragen zur Prävention und Rehabilitation der sprachlichen Kommunikationsfähigkeit;
 - c) Durchführung von Reihenerfassungen in den Kindergärten;
 - d) Einleitung und Begleitung von verstärkten Massnahmen in Sprachheilinstitutionen in Zusammenarbeit mit Erziehungsberechtigten und Schulbehörden;
@@ -115,7 +115,7 @@ Schulärztliche Reihenuntersuchungen werden regelmässig durchgeführt. Sie sind
 - a) wöchentlich 21.75 Stunden Arbeit mit dem Kind bzw. therapeutische Tätigkeit während der vom Erziehungsrat festgelegten Schulwochen;
 - b) der erforderlichen Zeit für Vor- und Nachbereitungen, Kontakte mit Eltern, Lehrpersonen und Behörden, den therapeutischen Einbezug der Eltern, interdisziplinäre Zusammenarbeit, Weiterbildung, Berichte und Gutachten, Administration sowie für alles, was der zweckmässigen Erfüllung der Aufgabe dient.
 
-<sup>2</sup> Bei einem Vollpensum ist eine Lektion für Besprechungsaufwand anzurechnen.
+<sup>2</sup> Bei einem Vollpensum sind zwei Lektionen für Besprechungsaufwand anzurechnen.
 
 ###### § 15 Altersentlastung
 
@@ -169,17 +169,17 @@ Mit dem Inkrafttreten dieses Erlasses wird das Reglement über die kantonalen Th
 
 Funktion:
 
-- − Erteilung von Logopädie
-- − Erteilung von Psychomotorik-Therapie an der Volksschule
-- − Erteilung von Ergotherapie an den Sonderschulen
+- – Erteilung von Logopädie
+- – Erteilung von Psychomotorik-Therapie an der Volksschule
+- – Erteilung von Ergotherapie an den Sonderschulen
 
 Ausbildung:
 
-- − Diplom für Logopädie
-- − Diplom für Psychomotorik-Therapie
-- − Diplom für Ergotherapie
+- – Diplom für Logopädie
+- – Diplom für Psychomotorik-Therapie
+- – Diplom für Ergotherapie
 
-[^1]: GS 21-76 mit Änderungen vom 4. Dezember 2007 (VVzPBV; GS 21-155c), vom 17. Juni 2008 (GS 22-14), vom 19. Juni 2012 (GS 23-40), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63h), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Juni 2024 (GS 27-40).
+[^1]: GS 21-76 mit Änderungen vom 4. Dezember 2007 (VVzPBV; GS 21-155c), vom 17. Juni 2008 (GS 22-14), vom 19. Juni 2012 (GS 23-40), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63h), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Juni 2024 (GS 27-40) und vom 25. März 2025 (GS 27-70).
 [^2]: SRSZSRSZ 611.210.
 [^3]: SRSZ 612.110.
 [^4]: Abs. 1 in der Fassung vom 17. Juni 2008.
@@ -194,7 +194,7 @@ Ausbildung:
 [^13]: Abs. 1 in der Fassung vom 19. Juni 2012.
 [^14]: Aufgehoben am 19. Juni 2012.
 [^15]: Aufgehoben am 19. Juni 2012.
-[^16]: Abs. 1 Bst. a in der Fassung vom und Abs. 2 neu eingefügt am 19. Juni 2012.
+[^16]: Abs. 1 Bst. a in der Fassung vom und Abs. 2 neu eingefügt am 19. Juni 2012; Abs. 2 in der Fassung vom 25. März 2025.
 [^17]: Fassung vom 17. Dezember 2013.
 [^18]: Aufgehoben am 19. Juni 2012.
 [^19]: Fassung vom 19. Juni 2012.
@@ -204,6 +204,6 @@ Ausbildung:
 [^23]: Fassung vom 17. Dezember 2013.
 [^24]: GS 20-348.
 [^25]: Fassung vom 17. Dezember 2013.
-[^26]: Abl 2006 1068; Änderungen vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2387), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1327), vom 19. Juni 2012 am 1. August 2012 (Abl 2012 1561), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Juni 2024 am 1. August 2024 (Abl 2024 1655) in Kraft getreten.
+[^26]: Abl 2006 1068; Änderungen vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2387), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1327), vom 19. Juni 2012 am 1. August 2012 (Abl 2012 1561), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Juni 2024 am 1. August 2024 (Abl 2024 1655) und vom 25. März 2025 am 1. August 2025 (Abl 2025 867) in Kraft getreten.
 [^27]: SRSZ 612.110.
 [^28]: Fassung vom 17. Dezember 2013.
