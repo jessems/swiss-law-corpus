@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2024-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/2579/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/2701/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Schulgesetz \*
 
 (Schulverordnung; SchulV)
 
-Vom 7. Juli 1992 (Stand 1. August 2024)
+Vom 7. Juli 1992 (Stand 1. August 2025)
 
 Der Regierungsrat des Kantons Zug,
 
-in Vollziehung des Schulgesetzes (SchulG) vom 27. September 1990[^1], \*
+gestützt auf § 47 Abs. 1 Bst. d der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1], \*
 
 beschliesst:
 
@@ -319,6 +319,40 @@ beschliesst:
 
 <sup>2</sup> Die fachtechnische Aufsicht über den schulzahnärztlichen Dienst liegt bei der Gesundheitsdirektion. \*
 
+## 3.3. Schulergänzende Betreuung \*
+
+###### § 17b \* Modulare Betreuungsangebote während der Schulwochen
+
+<sup>1</sup> Die Gemeinden stellen die schulergänzende Betreuung wie folgt sicher:
+
+- a) von 7.00 Uhr bis Schulbeginn;
+- b) über den Mittag, wobei das Mittagessen nicht inbegriffen sein muss;
+- c) am Nachmittag bis 18.00 Uhr, wobei die Hausaufgabenbetreuung integriert ist.
+
+###### § 17c \* Betreuung während der Weihnachtsferien und Feiertage
+
+<sup>1</sup> Während der Weihnachtsferien und an Feiertagen findet keine schulergänzende Betreuung statt.
+
+###### § 17d \* Qualitätsvorgaben und Aufsicht
+
+<sup>1</sup> Bezüglich der Qualitätsvorgaben und der Aufsicht gelten die Bestimmungen der Verordnung zum Gesetz über die familienergänzende Kinderbetreuung (Kinderbetreuungsverordnung, KiBeV) vom 14. November 2006[^4] und des entsprechenden Anhangs[^5].
+
+###### § 17e \* Pauschalen
+
+<sup>1</sup> Der Kanton beteiligt sich mit folgenden Pauschalbeiträgen an den Kosten der Gemeinden für die schulergänzende Betreuung:
+
+- a) Stundenpauschale für die Morgen-, Mittags oder Nachmittagsbetreuung während der Schulwochen: 3.33 Franken pro Schülerin oder Schüler;
+- b) Tagespauschale für die Betreuung während der Schulferien: 36.67 Franken pro Schülerin oder Schüler;
+- c) Pauschalen für die integrative Sonderschulung: Stundenpauschale von 6.67 Franken pro Schülerin oder Schüler; Tagespauschale während der Schulferien von 73.37 Franken pro Schülerin oder Schüler.
+
+<sup>2</sup> Die Pauschalen entsprechen einem Stand von 105,2 Indexpunkten (September 2024; Dezember 2010 = 100) des Landesindexes der Konsumentenpreise.
+
+<sup>3</sup> Die Gemeinden können die Höhe des Elternbeitrags für die schulergänzende Betreuung von Regelschülerinnen und -schülern sowie von integrativ beschulten Sonderschülerinnen und -schülern festlegen.
+
+<sup>4</sup> Die Direktion für Bildung und Kultur zahlt den Gemeinden jährlich die Pauschalen aufgrund der von den Gemeinden gemeldeten Anzahl von Betreuungsstunden während der Schulwochen sowie von Betreuungstagen während der Schulferien.
+
+<sup>5</sup> Die Direktion für Bildung und Kultur prüft periodisch die Korrektheit der gemeldeten Anzahl von Betreuungsstunden. Sie ist berechtigt, die für die Kontrolltätigkeit notwendigen Unterlagen von den zuständigen Abteilungen der Gemeinden einzuverlangen.
+
 # 4. Kantonale Schuldienste
 
 ###### § 18 Schulpsychologischer Dienst
@@ -406,7 +440,7 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Die Direktion für Bildung und Kultur gibt nach Rechtskraft ihres Entscheids im Sinne von Art. 12<sup>bis</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^4] dem Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren dazu folgende Personendaten bekannt: \*
+<sup>2</sup> Die Direktion für Bildung und Kultur gibt nach Rechtskraft ihres Entscheids im Sinne von Art. 12<sup>bis</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^6] dem Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren dazu folgende Personendaten bekannt: \*
 
 - a) Name der Lehrperson
 - b) Datum des Lehrdiploms
@@ -434,7 +468,7 @@ beschliesst:
 
 <sup>2</sup> Die Intensivweiterbildung wird in erster Linie als institutionalisierter Kurs mit Mitgestaltungsmöglichkeit der Teilnehmer angeboten. In zweiter Linie kann sie auch für ein individuell zusammengestelltes Programm gewährt werden.
 
-<sup>3</sup> Die Einzelheiten sind in einem separaten Reglement[^5] festgelegt.
+<sup>3</sup> Die Einzelheiten sind in einem separaten Reglement[^7] festgelegt.
 
 # 6. Kommissionen und Beauftragte
 
@@ -492,7 +526,7 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Die Direktion für Bildung und Kultur zahlt den zugerischen Privatschulen, die einen Kantonsbeitrag gemäss § 78 Abs. 2 des Schulgesetzes (SchulG) vom 27. September 1990[^6] anbegehren, per 1. April die Beiträge aufgrund einer von den betreffenden Schulen auf amtlichem Formular eingereichten Namensliste der Zuger Schülerinnen und Schüler (Stichtag 15. November des Vorjahrs). Die Auswirkung des Kantonsbeitrags auf das Schulgeld der Zuger Schülerinnen und Schüler ist nachzuweisen, wobei zu beachten ist, dass mindestens 50 % des Kantonsbeitrags den Zuger Schülerinnen und Schülern zugute kommen muss. \*
+<sup>2</sup> Die Direktion für Bildung und Kultur zahlt den zugerischen Privatschulen, die einen Kantonsbeitrag gemäss § 78 Abs. 2 des Schulgesetzes (SchulG) vom 27. September 1990[^8] anbegehren, per 1. April die Beiträge aufgrund einer von den betreffenden Schulen auf amtlichem Formular eingereichten Namensliste der Zuger Schülerinnen und Schüler (Stichtag 15. November des Vorjahrs). Die Auswirkung des Kantonsbeitrags auf das Schulgeld der Zuger Schülerinnen und Schüler ist nachzuweisen, wobei zu beachten ist, dass mindestens 50 % des Kantonsbeitrags den Zuger Schülerinnen und Schülern zugute kommen muss. \*
 
 <sup>3</sup> … \*
 
@@ -538,27 +572,13 @@ beschliesst:
 
 <sup>1</sup> Die Direktion für Bildung und Kultur entscheidet über die Gewährung von Kantonsbeiträgen im Rahmen des vom Kantonsrat beschlossenen Budgetkredits. \*
 
-# 11. Übergangs- und Schlussbestimmungen
+# 11. … \*
 
-###### § 39 Aufgehobene Erlasse
+###### § 39 \* …
 
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden folgende Erlasse aufgehoben:
+###### § 40 \* …
 
-- a) die Verordnung II zum Schulgesetz (Schulanlagen und Schulmobiliar) vom 28. April 1970[^7];
-- b) die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August 1979[^8];
-- c) das Reglement über den schulärztlichen Dienst an den Schulen im Kanton Zug vom 29. März 1966[^9];
-- d) die Verordnung über die Schulzahnpflege und den Schulzahnarzt-Dienst vom 8. Juli 1986[^10];
-- e) die Vollziehungsverordnung betreffend Beiträge an ausserkantonale höhere Schulen vom 29. August 1978[^11].
-
-###### § 40 Übergangsbestimmungen
-
-<sup>1</sup> … \*
-
-<sup>2</sup> … \*
-
-###### § 41 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt auf den 1. August 1992 in Kraft.
+###### § 41 \* …
 
 GS 24, 55
 
@@ -823,6 +843,16 @@ GS 24, 55
 | 04.06.2024 | 01.08.2024 | § 38 Abs. 1 | geändert | GS 2024/037 |
 | 04.06.2024 | 01.08.2024 | § 40 Abs. 1 | aufgehoben | GS 2024/037 |
 | 04.06.2024 | 01.08.2024 | § 40 Abs. 2 | aufgehoben | GS 2024/037 |
+| 01.07.2025 | 01.08.2025 | Ingress | geändert | GS 2025/023 |
+| 01.07.2025 | 01.08.2025 | Titel 3.3. | eingefügt | GS 2025/023 |
+| 01.07.2025 | 01.08.2025 | § 17b | eingefügt | GS 2025/023 |
+| 01.07.2025 | 01.08.2025 | § 17c | eingefügt | GS 2025/023 |
+| 01.07.2025 | 01.08.2025 | § 17d | eingefügt | GS 2025/023 |
+| 01.07.2025 | 01.08.2025 | § 17e | eingefügt | GS 2025/023 |
+| 01.07.2025 | 01.08.2025 | Titel 11. | aufgehoben | GS 2025/023 |
+| 01.07.2025 | 01.08.2025 | § 39 | aufgehoben | GS 2025/023 |
+| 01.07.2025 | 01.08.2025 | § 40 | aufgehoben | GS 2025/023 |
+| 01.07.2025 | 01.08.2025 | § 41 | aufgehoben | GS 2025/023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -832,6 +862,7 @@ GS 24, 55
 | Erlasstitel | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | Erlasstitel | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
 | Ingress | 04.06.2024 | 01.01.2024 | geändert | GS 2024/037 |
+| Ingress | 01.07.2025 | 01.08.2025 | geändert | GS 2025/023 |
 | § 1 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 1 Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 2 Abs. 1 | 04.06.2024 | 01.08.2024 | aufgehoben | GS 2024/037 |
@@ -972,6 +1003,11 @@ GS 24, 55
 | § 17a | 21.09.2021 | 01.10.2021 | eingefügt | GS 2021/047 |
 | § 17a Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
 | § 17a Abs. 2 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| Titel 3.3. | 01.07.2025 | 01.08.2025 | eingefügt | GS 2025/023 |
+| § 17b | 01.07.2025 | 01.08.2025 | eingefügt | GS 2025/023 |
+| § 17c | 01.07.2025 | 01.08.2025 | eingefügt | GS 2025/023 |
+| § 17d | 01.07.2025 | 01.08.2025 | eingefügt | GS 2025/023 |
+| § 17e | 01.07.2025 | 01.08.2025 | eingefügt | GS 2025/023 |
 | § 18 Abs. 1, a) | 12.07.2011 | 01.08.2011 | geändert | GS 31, 197 |
 | § 18 Abs. 1, a) | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 18 Abs. 1, a) | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
@@ -1082,18 +1118,19 @@ GS 24, 55
 | § 37 Abs. 2, g) | 04.06.2024 | 01.08.2024 | eingefügt | GS 2024/037 |
 | § 38 | 08.04.1997 | 01.01.1998 | totalrevidiert | GS 25, 563 |
 | § 38 Abs. 1 | 04.06.2024 | 01.08.2024 | geändert | GS 2024/037 |
+| Titel 11. | 01.07.2025 | 01.08.2025 | aufgehoben | GS 2025/023 |
+| § 39 | 01.07.2025 | 01.08.2025 | aufgehoben | GS 2025/023 |
+| § 40 | 01.07.2025 | 01.08.2025 | aufgehoben | GS 2025/023 |
 | § 40 Abs. 1 | 04.06.2024 | 01.08.2024 | aufgehoben | GS 2024/037 |
 | § 40 Abs. 2 | 12.07.2016 | 01.08.2016 | eingefügt | GS 2016/027 |
 | § 40 Abs. 2 | 04.06.2024 | 01.08.2024 | aufgehoben | GS 2024/037 |
+| § 41 | 01.07.2025 | 01.08.2025 | aufgehoben | GS 2025/023 |
 
-[^1]: GS 412.11
+[^1]: BGS 111.1
 [^2]: SR 210
 [^3]: BGS 861.52
-[^4]: BGS 411.2
-[^5]: BGS 412.35
-[^6]: BGS 412.11
-[^7]: GS 19, 739
-[^8]: GS 21, 315
-[^9]: GS 19, 145
-[^10]: GS 22, 773
-[^11]: GS 21, 151
+[^4]: BGS 213.42
+[^5]: BGS 213.42-A1
+[^6]: BGS 411.2
+[^7]: BGS 412.35
+[^8]: BGS 412.11
