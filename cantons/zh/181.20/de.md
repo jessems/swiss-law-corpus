@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.20"
 title: "Verordnung über die Wahl der Kirchensynode"
 lang: "de"
-version: "2013-10-01"
-source: "https://zh.odat.ch/cc/181.20-082.html"
+version: "2025-08-01"
+source: "https://zh.odat.ch/cc/181.20-130.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23774"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,9 +32,9 @@ Diese Verordnung regelt das Verfahren für die Wahl der Kirchensynode.
 
 <sup>2</sup> Der Kirchenrat kann die Aufgabe der Wahlleitung der zuständigen Stelle des Kantons übertragen.
 
-###### § 3 Wahlkreise – a. Einteilung
+###### § 3[^3] Wahlkreise – a. Einteilung
 
-Die Wahlen in die Kirchensynode erfolgen in den Wahlkreisen, die gemäss dem Gesetz über die politischen Rechte[^3] für die Kantonsratswahlen bestehen.
+Die Wahlen in die Kirchensynode erfolgen unter Berücksichtigung der Grenzen der kirchlichen Bezirke in den Wahlkreisen, die gemäss dem Gesetz über die politischen Rechte[^4] für die Kantonsratswahlen bestehen.
 
 ###### § 4 b. Sitzzuteilung
 
@@ -70,15 +70,24 @@ Die Mitgliedschaft in der Kirchensynode ist unvereinbar mit:
 
 # 2. Abschnitt: Anordnung der Wahlen
 
-###### § 9 Anordnung
+###### § 9[^3] Anordnung
 
 <sup>1</sup> Der Kirchenrat ordnet die Erneuerungswahlen und Ersatzwahlen in die Kirchensynode unter Berücksichtigung der kantonalen Wahl- und Abstimmungstermine an.
 
-<sup>2</sup> Die Anordnung wird mindestens sieben Wochen vor dem Wahltag amtlich veröffentlicht.
+<sup>2</sup> Die Anordnung der Wahl wird mindestens zwölf Wochen vor dem Wahltag amtlich veröffentlicht.
+
+<sup>3</sup> Sie umfasst insbesondere:
+
+- a. den Gegenstand der Wahl,
+- b. den Wahltag,
+- c. den Ort und die Frist zur Einreichung von Wahlvorschlägen,
+- d. das Datum für den zweiten Wahlgang sowie den Ort und die Frist zum Rückzug von bestehenden Wahlvorschlägen oder zur Einreichung von neuen Wahlvorschlägen gemäss § 23.
 
 ###### § 10 Wahlunterlagen
 
-Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunterlagen sind subsidiär anwendbar.
+<sup>1</sup> Die Bestimmungen des Gesetzes über die politischen Rechte[^4] über die Wahlunterlagen sind subsidiär anwendbar.
+
+<sup>2</sup> Wird ein Beiblatt verwendet, wird auf diesem darauf hingewiesen, dass das Beiblatt nicht als Wahlzettel verwendet werden darf und die Stimme auch anderen wahlfähigen Personen gegeben werden kann.[^5]
 
 # 3. Abschnitt: Vorverfahren
 
@@ -88,7 +97,7 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 
 <sup>2</sup> Die Wahlvorschläge können eingesehen werden.
 
-###### § 12[^4] b. Inhalt
+###### § 12[^6] b. Inhalt
 
 <sup>1</sup> Auf einem Wahlvorschlag dürfen höchstens so viele wählbare Personen genannt sein, als im Wahlkreis Sitze zu besetzen sind.
 
@@ -96,7 +105,7 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 
 <sup>3</sup> Vorgeschlagene erklären auf dem entsprechenden Wahlvorschlag unterschriftlich, ob sie als Pfarrerin, Pfarrer, Angestellte oder Angestellter im Dienste einer Kirchgemeinde oder der Landeskirche stehen.
 
-###### § 13[^4] c. Gestaltung
+###### § 13[^6] c. Gestaltung
 
 <sup>1</sup> Auf dem Wahlvorschlag wird für jede vorgeschlagene Person aufgeführt:
 
@@ -123,7 +132,7 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 
 ###### § 15 e. Prüfung
 
-<sup>1</sup> Der Kirchenrat prüft, ob die Wahlvorschläge den massgebenden Vorschriften entsprechen, insbesondere ob die vorgeschlagenen Personen gemäss Art. 20 Abs. 2 der Kirchenordnung[^2] wählbar sind, die Angaben gemäss § 13 Abs. 1 lit. a, b und e dieser Verordnung mit jenen im Stimmregister übereinstimmen und die Unterzeichnenden stimmberechtigt sind.[^4]
+<sup>1</sup> Der Kirchenrat prüft, ob die Wahlvorschläge den massgebenden Vorschriften entsprechen, insbesondere ob die vorgeschlagenen Personen gemäss Art. 20 Abs. 2 der Kirchenordnung[^2] wählbar sind, die Angaben gemäss § 13 Abs. 1 lit. a, b und e dieser Verordnung mit jenen im Stimmregister übereinstimmen und die Unterzeichnenden stimmberechtigt sind.[^6]
 
 <sup>2</sup> Bei einem Mangel setzt der Kirchenrat eine Frist von vier Tagen zur Verbesserung an. Wird ein Mangel binnen Frist nicht behoben, ist der Wahlvorschlag ganz oder teilweise ungültig.
 
@@ -131,7 +140,7 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 
 ###### § 16 f. Zweite Frist
 
-<sup>1</sup> Der Kirchenrat veröffentlicht die Namen der vorgeschlagenen Personen geordnet nach Wahlkreisen und in alphabetischer Reihenfolge amtlich und setzt eine Frist von sieben Tagen an, binnen welcher frühere Wahlvorschläge geändert oder zurückgezogen oder neue Wahlvorschläge eingereicht werden können.[^4]
+<sup>1</sup> Der Kirchenrat veröffentlicht die Namen der vorgeschlagenen Personen geordnet nach Wahlkreisen und in alphabetischer Reihenfolge amtlich und setzt eine Frist von sieben Tagen an, binnen welcher frühere Wahlvorschläge geändert oder zurückgezogen oder neue Wahlvorschläge eingereicht werden können.[^6]
 
 <sup>2</sup> Nach Ablauf der zweiten Frist können die Wahlvorschläge nicht mehr verändert werden.
 
@@ -149,7 +158,7 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 
 ###### § 18 Wahlzettel
 
-<sup>1</sup> Sind gleich viele oder weniger Personen zur Wahl vorgeschlagen, wie Sitze im Wahlkreis zu besetzen sind, werden alle vorgeschlagenen Personen in alphabetischer Reihenfolge auf einen amtlichen Wahlzettel gedruckt.[^4]
+<sup>1</sup> Sind gleich viele oder weniger Personen zur Wahl vorgeschlagen, wie Sitze im Wahlkreis zu besetzen sind, werden alle vorgeschlagenen Personen in alphabetischer Reihenfolge auf einen amtlichen Wahlzettel gedruckt.[^6]
 
 <sup>2</sup> Auf dem Wahlzettel werden für jede vorgeschlagene Person angegeben:
 
@@ -157,15 +166,15 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 - b. Geburtsjahr,
 - c. Wohnort,
 - d. Beruf,
-- e. [^4] die Angaben gemäss § 13 Abs. 1 lit. f sowie § 13 Abs. 2 und 4 dieser Verordnung.
+- e. [^6] die Angaben gemäss § 13 Abs. 1 lit. f sowie § 13 Abs. 2 und 4 dieser Verordnung.
 
-<sup>3</sup> Sind mehr Personen zur Wahl vorgeschlagen, als Sitze zu besetzen sind, wird ein leerer Wahlzettel verwendet und dazu ein Beiblatt verschickt, auf dem die Vorgeschlagenen in alphabetischer Reihenfolge sowie die allfällige Bezeichnung des Wahlvorschlages gemäss § 13 Abs. 4 dieser Verordnung aufgeführt sind. Das Beiblatt ist so zu gestalten, dass eine Verwechslung mit dem amtlichen Wahlzettel ausgeschlossen werden kann.
+<sup>3</sup> Sind mehr Personen zur Wahl vorgeschlagen, als Sitze zu besetzen sind, wird ein leerer Wahlzettel mit einem Beiblatt verwendet. Die Namen der Vorgeschlagenen werden mit einer allfälligen Bezeichnung des Wahlvorschlages gemäss § 13 Abs. 4 ergänzt.[^3]
 
 <sup>4</sup> Die Stimmberechtigten erhalten eine Wahlanleitung.
 
 ###### § 19 Stimmabgabe, Auswertung der Wahlzettel, Ermittlung des Wahlergebnisses
 
-Auf die Stimmabgabe, die Auswertung der Wahlzettel und die Ermittlung des Wahlergebnisses sind die Bestimmungen des Gesetzes und der Verordnung über die politischen Rechte[^5] subsidiär anwendbar.
+Auf die Stimmabgabe, die Auswertung der Wahlzettel und die Ermittlung des Wahlergebnisses sind die Bestimmungen des Gesetzes und der Verordnung über die politischen Rechte[^7] subsidiär anwendbar.
 
 ###### § 20 Mitteilung und Veröffentlichung
 
@@ -187,20 +196,15 @@ Auf die Stimmabgabe, die Auswertung der Wahlzettel und die Ermittlung des Wahler
 
 <sup>2</sup> Können auf diese Weise nicht alle Sitze besetzt werden, so findet für die freien Sitze ein Wahlgang gemäss § 23 dieser Verordnung statt.
 
-###### § 22[^4] Nicht besetzte Stellen
+###### § 22[^6] Nicht besetzte Stellen
 
 <sup>1</sup> Lehnt eine Person die Wahl ab, so gilt diejenige Person als gewählt, die in diesem Wahlkreis unter den gewählten, aber als überzählig ausgeschiedenen Personen das beste Resultat erzielt hat.
 
 <sup>2</sup> Kann ein Sitz nicht besetzt werden, findet ein zweiter Wahlgang statt.
 
-###### § 23 Zweiter Wahlgang
+###### § 23[^3] Zweiter Wahlgang
 
-Beim zweiten Wahlgang gelten die Vorschriften für den ersten Wahlgang mit folgenden Abweichungen und Besonderheiten:
-
-- a. Die Anordnung des zweiten Wahlganges wird mindestens 22 Tage vor dem Wahlgang amtlich veröffentlicht.
-- b. Das Vorverfahren gemäss §§ 11–17 dieser Verordnung findet nicht statt. Die stille Wahl ist ausgeschlossen. Die Stimmberechtigten erhalten einen leeren Wahlzettel.
-- c. Es können auch Personen gewählt werden, die im ersten Wahlgang nicht zur Wahl standen.
-- d. Entscheidend ist das relative Mehr.
+Auf den zweiten Wahlgang sind die Bestimmungen des Gesetzes über die politischen Rechte über den zweiten Wahlgang subsidiär anwendbar. Bis 30 Tage nach der amtlichen Publikation der Ergebnisse des ersten Wahlganges können gültige Wahlvorschläge zurückgezogen oder neue Wahlvorschläge eingereicht werden.
 
 ###### § 24 Erwahrung
 
@@ -230,7 +234,7 @@ Beim zweiten Wahlgang gelten die Vorschriften für den ersten Wahlgang mit folge
 - a. gleich viele oder weniger Personen vorgeschlagen wurden, als Sitze zu besetzen sind, und
 - b. die zunächst Vorgeschlagenen mit den definitiv Vorgeschlagenen übereinstimmen.
 
-<sup>2</sup> Für die nicht besetzten Sitze wird ein Wahlgang mit einem leeren Wahlzettel durchgeführt.
+<sup>2</sup> Für die nicht besetzten Sitze wird ein Wahlgang mit einem leeren Wahlzettel und einem Beiblatt durchgeführt.[^3]
 
 ###### § 28 d. Erwahrung
 
@@ -281,21 +285,29 @@ Rekurskosten werden nur dann erhoben, wenn der Rekurs offensichtlich aussichtslo
 
 Dieser Verordnung widersprechende Verordnungen, Richtlinien, Weisungen und Beschlüsse der Kirchensynode und des Kirchenrates werden mit dem Inkrafttreten dieser Verordnung aufgehoben.
 
-###### § 36[^6]
+###### § 36[^8]
 
 ###### § 37 Ersatzwahlen
 
-1 ... 6
+<sup>1</sup> . . .[^8]
 
-<sup>2</sup> Im Zeitpunkt des Inkrafttretens dieser Verordnung und ihrer Änderungen laufende Ersatzwahlen werden nach bisherigem Recht zu Ende geführt.[^4]
+<sup>2</sup> Im Zeitpunkt des Inkrafttretens dieser Verordnung und ihrer Änderungen laufende Ersatzwahlen werden nach bisherigem Recht zu Ende geführt.[^6]
 
 ###### § 38 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2010 in Kraft.
 
+# Übergangsbestimmung zur Änderung vom 25. März 2025
+
+(OS 80, 159)
+
+Auf Ersatzwahlen, die binnen dreier Monate nach dem Inkrafttreten dieser Verordnungsänderung durchgeführt werden, ist das bisherige Recht anwendbar.
+
 [^1]: OS 65, 172.
 [^2]: LS 181.10.
-[^3]: LS 161.
-[^4]: Fassung gemäss B vom 12. März 2013 (OS 68, 306; ABl 2013-04-26). In Kraft seit 1. Oktober 2013.
-[^5]: LS 161.1.
-[^6]: Aufgehoben durch B vom 12. März 2013 (OS 68, 306; ABl 2013-04-26). In Kraft seit 1. Oktober 2013.
+[^3]: Fassung gemäss B vom 25. März 2025 (OS 80, 159; ABl 2025-03-28). In Kraft seit 1. August 2025 (ABl 2025-05-23).
+[^4]: LS 161.
+[^5]: Eingefügt durch B vom 25. März 2025 (OS 80, 159; ABl 2025-03-28). In Kraft seit 1. August 2025 (ABl 2025-05-23).
+[^6]: Fassung gemäss B vom 12. März 2013 (OS 68, 306; ABl 2013-04-26). In Kraft seit 1. Oktober 2013.
+[^7]: LS 161.1.
+[^8]: Aufgehoben durch B vom 12. März 2013 (OS 68, 306; ABl 2013-04-26). In Kraft seit 1. Oktober 2013.
