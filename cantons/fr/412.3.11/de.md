@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.3.11"
 title: "Reglement über die Vollzeit-Handelsmittelschule"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.3.11/versions/7296/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.3.11/versions/8207/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4603"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Vollzeit-Handelsmittelschule
 
 (VHR)
 
-vom 21.06.2016 (Fassung in Kraft getreten am 01.02.2022)
+vom 21.06.2016 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -608,11 +608,11 @@ beschliesst:
 
 <sup>1</sup> Gegen die Verweigerung des EFZ und/oder des BM-Zeugnisses und den Ausschluss von den Prüfungen kann innert fünf Tagen nach Mitteilung der Resultate bei der Präsidentin oder beim Präsidenten der Prüfungskommission Einsprache erhoben werden. Diese Einsprache muss schriftlich erfolgen und begründet werden.
 
-<sup>2</sup> Abgesehen von besonderen Umständen, die der Einsprecherin oder dem Einsprecher mitgeteilt werden müssen, erlässt der Prüfungsausschuss innerhalb von zwanzig Tagen, nachdem er die beteiligten Examinatorinnen und Examinatoren und Expertinnen und Experten angehört hat, einen neuen Entscheid.
+<sup>2</sup> Abgesehen von besonderen Umständen, die der Einsprecherin oder dem Einsprecher mitgeteilt werden müssen, fällt die Präsidentin oder der Präsident der Prüfungskommission innerhalb von 20 Tagen einen neuen Entscheid und hört vorgängig die beteiligten Examinatorinnen und Examinatoren sowie Expertinnen und Experten an.
 
 ###### Art. 76 Entscheid gegen die Erteilung der Zeugnisse – Beschwerde
 
-<sup>1</sup> Gegen den Einspracheentscheid des Prüfungsausschusses kann innert zehn Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden.
+<sup>1</sup> Gegen den Einspracheentscheid der Präsidentin oder des Präsidenten der Prüfungskommission kann innert zehn Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden.
 
 <sup>2</sup> Der Entscheid der Direktion kann innert 30 Tagen ab Mitteilung mit Beschwerde beim Kantonsgericht angefochten werden.
 
@@ -645,6 +645,8 @@ beschliesst:
 | 26.05.2021 | Art. 36 | aufgehoben | 01.08.2021 | 2021_056 |
 | 26.05.2021 | Art. 37 | aufgehoben | 01.08.2021 | 2021_056 |
 | 04.03.2022 | Art. 2 Abs. 6 | geändert | 01.02.2022 | 2022_026 |
+| 23.06.2025 | Art. 75 Abs. 2 | geändert | 01.08.2025 | 2025_044 |
+| 23.06.2025 | Art. 76 Abs. 1 | geändert | 01.08.2025 | 2025_044 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -654,3 +656,5 @@ beschliesst:
 | Art. 2 Abs. 6 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 36 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 37 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 75 Abs. 2 | geändert | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 76 Abs. 1 | geändert | 23.06.2025 | 01.08.2025 | 2025_044 |

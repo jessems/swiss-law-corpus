@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.3.11"
 title: "Reglement über die Vollzeit-Handelsmittelschule"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.3.11/versions/7296/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.3.11/versions/8207/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4603"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'école de commerce à plein temps
 
 (RECPT)
 
-du 21.06.2016 (version entrée en vigueur le 01.02.2022)
+du 21.06.2016 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -608,11 +608,11 @@ Arrête:
 
 <sup>1</sup> Le refus du CFC et/ou du certificat de MP et l'exclusion de la session peuvent, dans un délai de cinq jours dès la communication des résultats, faire l'objet d'une réclamation écrite et motivée adressée au président ou à la présidente du jury.
 
-<sup>2</sup> A moins de circonstances spéciales, dont le réclamant ou la réclamante doit être avisé-e, le bureau des examens rend sa nouvelle décision dans un délai de vingt jours, après avoir consulté les examinateurs ou examinatrices et les experts ou expertes concernés.
+<sup>2</sup> A moins de circonstances spéciales, dont le réclamant ou la réclamante doit être avisé‑e, le président ou la présidente du jury rend sa nouvelle décision dans un délai de vingt jours, après avoir consulté les examinateurs ou examinatrices et les experts ou expertes concernés.
 
 ###### Art. 76 Décision refusant le certificat – Recours
 
-<sup>1</sup> La décision sur réclamation du bureau des examens peut, dans les dix jours dès sa communication, faire l'objet d'un recours à la Direction.
+<sup>1</sup> La décision sur réclamation du président ou de la présidente du jury peut, dans les dix jours dès sa communication, faire l'objet d'un recours à la Direction.
 
 <sup>2</sup> La décision de la Direction peut, dans les trente jours dès sa communication, faire l'objet d'un recours au Tribunal cantonal.
 
@@ -645,6 +645,8 @@ Arrête:
 | 26.05.2021 | Art. 36 | abrogé | 01.08.2021 | 2021_056 |
 | 26.05.2021 | Art. 37 | abrogé | 01.08.2021 | 2021_056 |
 | 04.03.2022 | Art. 2 al. 6 | modifié | 01.02.2022 | 2022_026 |
+| 23.06.2025 | Art. 75 al. 2 | modifié | 01.08.2025 | 2025_044 |
+| 23.06.2025 | Art. 76 al. 1 | modifié | 01.08.2025 | 2025_044 |
 
 # Tableau des modifications – Par article
 
@@ -654,3 +656,5 @@ Arrête:
 | Art. 2 al. 6 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 36 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 37 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 75 al. 2 | modifié | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 76 al. 1 | modifié | 23.06.2025 | 01.08.2025 | 2025_044 |
