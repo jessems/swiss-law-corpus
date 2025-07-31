@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.14"
 title: "Reglement über die Passerelle Berufsmaturität / Fachmaturität – universitäre Hochschulen"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.14/versions/7290/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.14/versions/8514/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6497"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Passerelle Berufsmaturität / Fachmaturität – universitäre Hochschulen
 
-vom 13.12.2011 (Fassung in Kraft getreten am 01.02.2022)
+vom 13.12.2011 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -93,7 +93,7 @@ beschliesst:
 
 ###### Art. 10 Aufsicht
 
-<sup>1</sup> Die Prüfungsaufsicht, insbesondere was die Prüfungskommission sowie die Kantonale Prüfungskommission der Sekundarstufe 2 betrifft, erfolgt nach den Bestimmungen des Reglements vom 17. September 2001 über die Maturitätsprüfungen (MPR).
+<sup>1</sup> Die Prüfungsaufsicht, insbesondere was die Prüfungskommission sowie die Kantonale Prüfungskommission der Sekundarstufe 2 betrifft, erfolgt nach den Bestimmungen des Reglements vom 17. September 2001 über die Maturitätsprüfungen (MPR)[^1].
 
 ###### Art. 11 Rahmen
 
@@ -275,11 +275,11 @@ beschliesst:
 
 <sup>1</sup> Gegen die Verweigerung des Zeugnisses und den Ausschluss von den Prüfungen kann innert fünf Tagen nach Mitteilung der Resultate bei der Präsidentin oder beim Präsidenten der Prüfungskommission Einsprache erhoben werden. Diese Einsprache muss schriftlich erfolgen und begründet werden.
 
-<sup>2</sup> Der Prüfungsausschuss fällt seinen neuen Entscheid innerhalb von zwanzig Tagen, sofern keine besonderen Umstände vorliegen, von denen die Einsprecherin oder der Einsprecher benachrichtigt werden muss.
+<sup>2</sup> Abgesehen von besonderen Umständen, die der Einsprecherin oder dem Einsprecher mitgeteilt werden müssen, fällt die Präsidentin oder der Präsident der Prüfungskommission innerhalb von 20 Tagen einen neuen Entscheid und hört vorgängig die beteiligten Examinatorinnen und Examinatoren sowie Expertinnen und Experten an.
 
 ###### Art. 36 Beschwerde
 
-<sup>1</sup> Gegen den Einspracheentscheid des Prüfungsausschusses kann innert zehn Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden.
+<sup>1</sup> Gegen den Einspracheentscheid der Präsidentin oder des Präsidenten der Prüfungskommission kann innert zehn Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden.
 
 <sup>2</sup> Gegen den Entscheid der Direktion kann innert dreissig Tagen ab Mitteilung mit Beschwerde beim Kantonsgericht Beschwerde erhoben werden.
 
@@ -311,6 +311,8 @@ beschliesst:
 | 13.06.2017 | Art. 29 | geändert | 01.08.2017 | 2017_046 |
 | 04.03.2022 | Art. 2 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 29 Abs. 1, a) | geändert | 01.02.2022 | 2022_026 |
+| 23.06.2025 | Art. 35 Abs. 2 | geändert | 01.08.2025 | 2025_044 |
+| 23.06.2025 | Art. 36 Abs. 1 | geändert | 01.08.2025 | 2025_044 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -326,3 +328,7 @@ beschliesst:
 | Art. 6 | geändert | 13.06.2017 | 01.08.2017 | 2017_046 |
 | Art. 29 | geändert | 13.06.2017 | 01.08.2017 | 2017_046 |
 | Art. 29 Abs. 1, a) | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 35 Abs. 2 | geändert | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 36 Abs. 1 | geändert | 23.06.2025 | 01.08.2025 | 2025_044 |
+
+[^1]: SGF 412.1.31

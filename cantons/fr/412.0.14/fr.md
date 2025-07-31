@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.14"
 title: "Reglement über die Passerelle Berufsmaturität / Fachmaturität – universitäre Hochschulen"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.14/versions/7290/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.14/versions/8514/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6497"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant la passerelle de la maturité professionnelle ou spécialisée aux hautes écoles universitaires
 
-du 13.12.2011 (version entrée en vigueur le 01.02.2022)
+du 13.12.2011 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -93,7 +93,7 @@ Arrête:
 
 ###### Art. 10 Surveillance
 
-<sup>1</sup> La surveillance de l'examen, en ce qui concerne le jury des examens et la Commission cantonale des examens de l'enseignement secondaire du deuxième degré, se fait conformément aux dispositions du règlement du 17 septembre 2001 concernant les examens de maturité gymnasiale (REMG).
+<sup>1</sup> La surveillance de l'examen, en ce qui concerne le jury des examens et la Commission cantonale des examens de l'enseignement secondaire du deuxième degré, se fait conformément aux dispositions du règlement du 17 septembre 2001 concernant les examens de maturité gymnasiale (REMG)[^1].
 
 ###### Art. 11 Cadre
 
@@ -275,11 +275,11 @@ Arrête:
 
 <sup>1</sup> Le refus du certificat et l'exclusion de la session peuvent faire l'objet d'une réclamation écrite et motivée adressée à la présidence du jury, dans un délai de cinq jours dès la communication des résultats.
 
-<sup>2</sup> A moins de circonstances spéciales, dont le réclamant doit être avisé, le bureau des examens rend sa nouvelle décision dans un délai de vingt jours, après avoir consulté les examinateurs ou examinatrices et les experts ou expertes concernés.
+<sup>2</sup> A moins de circonstances spéciales, dont le réclamant doit être avisé, le président ou la présidente du jury rend sa nouvelle décision dans un délai de vingt jours, après avoir consulté les examinateurs ou examinatrices et les experts ou expertes concernés.
 
 ###### Art. 36 Recours
 
-<sup>1</sup> La décision sur réclamation du bureau des examens peut, dans les dix jours dès sa communication, faire l'objet d'un recours à la Direction.
+<sup>1</sup> La décision sur réclamation du président ou de la présidente du jury peut, dans les dix jours dès sa communication, faire l'objet d'un recours à la Direction.
 
 <sup>2</sup> La décision de la Direction peut, dans les trente jours dès sa communication, faire l'objet d'un recours au Tribunal cantonal.
 
@@ -311,6 +311,8 @@ Arrête:
 | 13.06.2017 | Art. 29 | modifié | 01.08.2017 | 2017_046 |
 | 04.03.2022 | Art. 2 al. 2 | modifié | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 29 al. 1, a) | modifié | 01.02.2022 | 2022_026 |
+| 23.06.2025 | Art. 35 al. 2 | modifié | 01.08.2025 | 2025_044 |
+| 23.06.2025 | Art. 36 al. 1 | modifié | 01.08.2025 | 2025_044 |
 
 # Tableau des modifications – Par article
 
@@ -326,3 +328,7 @@ Arrête:
 | Art. 6 | modifié | 13.06.2017 | 01.08.2017 | 2017_046 |
 | Art. 29 | modifié | 13.06.2017 | 01.08.2017 | 2017_046 |
 | Art. 29 al. 1, a) | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 35 al. 2 | modifié | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 36 al. 1 | modifié | 23.06.2025 | 01.08.2025 | 2025_044 |
+
+[^1]: RSF 412.1.31
