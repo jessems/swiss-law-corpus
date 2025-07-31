@@ -1,462 +1,1191 @@
 ---
 jurisdiction: "FR"
 number: "412.4.21"
-title: "Reglement über die Ausbildung an Fachmittelschulen"
+title: "Reglement über die Fachmittelschulausbildung"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220530/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6312"
 format: "pdf"
 ---
 
 412.4.21
-Reglement über die Ausbildung an Fachmittelschulen
-(FMSR)
-vom 10.06.2008 (Fassung in Kraft getreten am 01.02.2022)
+Reglement über die Fachmittelschulausbildung (FMSR)
+vom 23.06.2025 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 11. April 1991 über den Mittelschulunterricht
-(MSG);
-gestützt auf den Artikel 14 des Reglements vom 27. Juni 1995 über den Mittelschulunterricht (MSR);
+gestützt auf das Gesetz vom 11. Dezember 2018 über den Mittelschulunterricht (MSG), insbesondere den Artikel 12;
+gestützt auf das Reglement vom 26. Mai 2021 über den Mittelschulunterricht
+(MSR), insbesondere den Artikel 4;
 gestützt auf das Reglement der Schweizerischen Konferenz der kantonalen
-Erziehungsdirektoren (EDK) vom 12. Juni 2003 über die Anerkennung der
-Abschlüsse von Fachmittelschulen;
-gestützt auf den Rahmenlehrplan der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) vom 9. September 2004 für die Fachmittelschulen;
-auf Antrag der Direktion für Erziehung, Kultur und Sport,
+Erziehungsdirektoren (EDK) vom 25. Oktober 2018 über die Anerkennung
+der Abschlüsse von Fachmittelschulen;
+gestützt auf den Rahmenlehrplan für Fachmittelschulen der Schweizerischen
+Konferenz der kantonalen Erziehungsdirektoren (EDK) vom 25. Oktober
+2018;
+auf Antrag der Direktion für Bildung und kulturelle Angelegenheiten,
 
 beschliesst:
-1 Zweck und Geltungsbereich
-Art. 1
 1
-Dieses Reglement legt die Bestimmungen über die Ausbildung an den Fachmittelschulen (FMS) des Kantons fest, namentlich an der Fachmittelschule
-Freiburg (FMSF) und der FMS des Kollegiums des Südens in Bulle.
+
+Allgemeine Bestimmungen
+
+Art. 1
+Zweck und Geltungsbereich
+1
+Dieses Reglement regelt die Ausbildung und die Prüfungen an den Fachmittelschulen (FMS) des Kantons, namentlich an der Fachmittelschule Freiburg
+(FMSF) und der FMS des Kollegiums des Südens in Bulle, zur Erlangung:
+a) des Fachmittelschulausweises;
+b) des Fachmaturitätszeugnisses;
+c) der Bescheinigung der bestandenen Prüfung für das Zulassungsverfahren zur Ausbildung zur Lehrperson für die Primarstufe der Universität
+Freiburg.
 2
-Es gilt für drei Berufsfelder: das Berufsfeld Gesundheit, das Berufsfeld
-Soziale Arbeit und das Berufsfeld Pädagogik.
+Es gilt für drei Berufsfelder: das Berufsfeld Gesundheit/Naturwissenschaften, das Berufsfeld Soziale Arbeit und das Berufsfeld Pädagogik.
 3
-Es hat zum Zweck, in gegenseitiger Rücksicht und Toleranz die besten zwischenmenschlichen Beziehungen und Arbeitsbedingungen zu schaffen.
+Die besondere Situation des Interkantonalen Gymnasiums der Region Broye
+(Art. 8 Abs. 2) bleibt vorbehalten.
 
 1
 
 412.4.21
 
-Ausbildung an Fachmittelschulen – R
-
-2
-
-Aufnahme und Aufteilung der Schülerinnen und Schüler
+Fachmittelschulausbildung - R
 
 Art. 2
-Aufnahme- und Übertrittsbedingungen
+Zweisprachige Ausbildung
 1
-Aufgenommen werden Schülerinnen und Schüler, die die Bedingungen
-nach den besonderen Bestimmungen über die Aufnahme und den Übertritt
-von den Orientierungsschulen in die Mittelschulen erfüllen.
+Die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion)
+regelt die Bedingungen für die Aufnahme in den zweisprachigen Ausbildungsweg und die Bedingungen zur Erlangung eines zweisprachigen Fachmittelschulausweises und Fachmaturitätszeugnisses.
 2
-Schülerinnen und Schüler aus öffentlichen Schulen anderer Kantone können
-aufgenommen werden, wenn sie die Bedingungen für den Übertritt in die entsprechende Klasse ihres Kantons erfüllen; ein allfälliger Nachholunterricht
-bleibt vorbehalten.
-3
-Wer aus einer Privatschule übertreten will, muss eine Aufnahmeprüfung bestehen; besondere Vereinbarungen bleiben vorbehalten.
-4
-Schülerinnen und Schüler, deren Eltern nicht im Kanton wohnhaft sind,
-können aufgenommen werden, wenn damit nicht eine Klasseneröffnung verbunden ist; besondere Vereinbarungen bleiben vorbehalten.
+
+Aufnahme und Ausbildungsorte
+
 Art. 3
-Gesuche
+Aufnahme – Fachmittelschulausbildung
+1
+Die Aufnahmebedingungen für die Fachmittelschulausbildung werden von
+der Direktion festgelegt (Art. 31 Abs. 4 MSG 1)).
+Art. 4
+Aufnahme – Fachmaturität
+1
+Zur Fachmaturität zugelassen werden Inhaberinnen und Inhaber eines Fachmittelschulausweises des entsprechenden Berufsfeldes. Für ein anderes
+Berufsfeld muss das dritte FMS-Studienjahr im gewünschten Berufsfeld wiederholt werden. Die Direktion bestimmt die Modalitäten.
+2
+Wer für die Fachmaturität bei Ablauf der Anmeldefrist, die vom Amt für
+Unterricht der Sekundarstufe 2 (das Amt) festgelegt wird, den Ausweis noch
+nicht erhalten hat, wird unter Vorbehalt des Erhalts des erforderlichen Ausweises zugelassen.
+3
+Der Erwerb des Fachmaturitätszeugnisses erfolgt in der Regel unmittelbar
+nach Erhalt des Fachmittelschulausweises. In begründeten Fällen kann ein
+zeitlicher Unterbruch von höchstens drei Jahren nach Erhalt des Fachmittelschulausweises akzeptiert werden.
+Art. 5
+Aufnahme – Ausbildung zur Ergänzungsprüfung
+1
+Für die Ausbildung zur Ergänzungsprüfung für das Zulassungsverfahren zur
+Ausbildung zur Lehrperson für die Primarstufe der Universität Freiburg
+(Ausbildung zur Ergänzungsprüfung) können Personen mit folgenden
+Abschlüssen zugelassen werden:
+a) einem vor dem 31. Dezember 2009 erlangten Diplom einer von der
+EDK anerkannten FMS;
+b) einem Diplom einer dreijährigen, von der EDK anerkannten Diplommittelschule;
+c) einem Abschluss einer von der EDK anerkannten Handelsmittelschule;
+d) einem eidgenössisch anerkannten Berufsmaturitätsausweis;
+1)
+
+SGF 412.0.1
+
+2
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+e)
+
+einem Zeugnis einer anerkannten mindestens dreijährigen Berufsausbildung mit mehrjähriger Berufserfahrung.
+2
+Wer nach einer vergleichbaren Ausbildung an einer anderen Bildungsstätte
+der Sekundarstufe 2 einen definitiven Misserfolg erlitten hat, kann zur Ausbildung zur Ergänzungsprüfung nicht zugelassen werden.
+3
+Wer den Abschluss bei Ablauf der Anmeldefrist zur Ausbildung zur Ergänzungsprüfung noch nicht vorweisen kann, wird unter Vorbehalt zugelassen,
+dass der erforderliche Abschluss vor Beginn der Ausbildung erlangt wird.
+Art. 6
+Aufnahme – Gesuche
 1
 Die Aufnahmegesuche müssen an die Direktion der betreffenden FMS gerichtet werden.
 2
-Informationen über die Aufnahmegesuche, insbesondere was die Anmeldefrist betrifft, werden im Januar von der Direktion für Bildung und kulturelle
-Angelegenheiten (die Direktion) im Amtsblatt veröffentlicht.
-Art. 4
-Entscheid
+Informationen über die Aufnahmegesuche, namentlich die Angabe der Anmeldefrist, werden auf der Website des Amtes veröffentlicht.
+Art. 7
+Aufnahme – Entscheid
 1
-Die Direktorin oder der Direktor der FMSF bzw. die Rektorin oder der Rektor des Kollegiums des Südens entscheidet über die Aufnahme der Schülerinnen und Schüler.
+Die Direktorin oder der Direktor der FMS entscheidet über die Aufnahme
+der Schülerinnen und Schüler.
 2
-Sie teilen den Eltern, der gesetzlichen Vertreterin oder dem gesetzlichen
-Vertreter und der volljährigen Kandidatin oder dem volljährigen Kandidaten
-den Entscheid über die Aufnahme oder Nichtaufnahme mit und geben das
-Berufsfeld an, für das die Schülerin oder der Schüler aufgenommen wurde.
-Art. 5
-Verteilung
+Sie oder er teilt den Eltern, der gesetzlichen Vertreterin oder dem gesetzlichen Vertreter und der volljährigen Kandidatin oder dem volljährigen Kandidaten den Entscheid über die Aufnahme oder Nichtaufnahme mit und gibt
+das Berufsfeld an, für das die Schülerin oder der Schüler aufgenommen wurde.
+Art. 8
+Ausbildungsorte
 1
 Die aufgenommenen Schülerinnen und Schüler werden wie folgt auf die
 Fachmittelschulen verteilt:
 a) Die Schülerinnen und Schüler des südlichen Kantonsteils besuchen
 grundsätzlich die FMS des Kollegiums des Südens, wo der Unterricht
 auf Französisch erteilt wird.
-
-2
-
-412.4.21
-
-Ausbildung an Fachmittelschulen – R
-
-b)
-
-Die übrigen Schülerinnen und Schüler besuchen die FMSF, wo der Unterricht in beiden Amtssprachen des Kantons erteilt wird.
+b) Die übrigen Schülerinnen und Schüler besuchen die FMSF, an der der
+Unterricht in beiden Amtssprachen des Kantons erteilt wird.
 2
 Die Schülerinnen und Schüler, die im Einzugsgebiet des Interkantonalen
-Gymnasiums der Region Broye (GYB) wohnhaft sind, besuchen die Handelsund Fachmittelschule dieser Institution. Das vorliegende Reglement gilt nicht
-für sie.
-3 Lehrpläne
-Art. 6
-Unterrichtsfächer
-1
-Der Lehrplan der FMS umfasst Fächer und integrierte Fächer (mehrere Fächer ergeben eine gemeinsame Note), die in fünf Lernbereiche unterteilt werden.
-2
-Der Lernbereich der Sprachen umfasst folgende Fächer:
-a) erste Landessprache (1. Sprache), welche die Unterrichtssprache ist und
-entweder Deutsch oder Französisch sein kann;
-1.
-…
-2.
-…
-b) eine zweite Landessprache (2. Sprache), die entweder Französisch oder
-Deutsch sein kann;
-1.
-…
-2.
-…
-c) Englisch (3. Sprache);
-d) …
-3
-Der Lernbereich der Mathematik, der Naturwissenschaften und der Informatik umfasst folgende Fächer:
-a) Mathematik;
-b) Biologie;
-1.
-…
-2.
-…
-3.
-…
-4.
-…
-c) Chemie;
-d) Physik;
-e) Informatik.
+Gymnasiums der Region Broye (GYB) wohnhaft sind, besuchen diese Institution. Dieses Reglement gilt für sie nicht.
+
 3
 
 412.4.21
 
-Ausbildung an Fachmittelschulen – R
+Fachmittelschulausbildung - R
 
-Der Lernbereich Geistes- und Sozialwissenschaften umfasst folgende Fächer:
-a) Geografie;
-1.
-…
-2.
-…
-3.
-…
-b) Geschichte;
-1.
-…
-2.
-…
-3.
-…
-4.
-…
-c) Wirtschaft und Recht;
-d) Psychologie;
-e) Philosophie;
-f)
-Soziologie.
-5
-Der Lernbereich der Musischen Fächer umfasst folgende Fächer:
-a) Bildnerisches Gestalten;
-b) Musik;
-c) Theater.
-6
-Der Lernbereich Sport umfasst Turnen und Sport.
+Die Fachmaturität wird an den Fachmittelschulen des Kantons angeboten,
+mit Ausnahme der Module, die von der Hochschule für Gesundheit Freiburg
+oder der Hochschule für Technik und Architektur Freiburg im Berufsfeld Gesundheit/Naturwissenschaften angeboten werden und des berufsspezifischen
+Praktikums in einer Institution oder einem Unternehmen im Berufsfeld Gesundheit/Naturwissenschaften oder im Berufsfeld Soziale Arbeit.
 4
-
-Art. 7
-Berufsfeldbezogener Unterricht
-1
-Die Direktion legt die Anzahl Unterrichtseinheiten nach Stufe und Berufsfeld in der Stundentafel fest.
-2
-…
+Den Klassenbeständen entsprechend kann ein Fachmaturitätslehrgang oder
+die Ausbildung zur Ergänzungsprüfung auch nur an einer der kantonalen
+Fachmittelschulen angeboten werden.
 3
-…
-Art. 8
-Selbstständige Arbeit
-1
-Die selbständige Arbeit ermöglicht es den Schülerinnen und Schülern, ihre
-Fähigkeiten unter Beweis zu stellen, komplexe Aufgaben im gewählten
-Berufsfeld selbstständig zu lösen und zu präsentieren.
-2
-Die Kriterien für die Beurteilung dieser selbstständigen Arbeit sind im Reglement über die Abschlussprüfungen festgehalten.
 
-4
+3
 
-412.4.21
+Ausbildung
 
-Ausbildung an Fachmittelschulen – R
+3.1
+3.1.1
+
+FMS-Ausbildung
+Ausbildungsinhalte
 
 Art. 9
-Freifächer
+Unterrichtsfächer
 1
-Die Direktorin oder der Direktor bzw. die Rektorin oder der Rektor der
-betreffenden FMS entscheidet über die Durchführung von Freifächern.
-2
-Die Note wird ins Zeugnis eingetragen, zählt aber nicht für die Promotion.
-Art. 10
-Künstler und Spitzensportler
-1
-Die Direktorin oder der Direktor bzw. die Rektorin oder der Rektor der
-betreffenden FMS trifft gemäss den Richtlinien der Direktion Massnahmen,
-damit künstlerisch oder sportlich besonders talentierte Schülerinnen und
-Schüler die Ausübung einer hochstehenden künstlerischen oder sportlichen
-Tätigkeit besser mit der Ausbildung vereinbaren können.
-4 Beförderung im Fachmittelschulunterricht
-Art. 11
-Fächer, die für die Promotion zählen
-1
-Die Fächer und die integrierten Fächer sowie deren Gewichtung werden im
-Anhang 1 aufgeführt.
-a) …
-b) …
-c) …
-d) …
-e) …
-f)
-…
-g) …
-h) …
-i)
-…
-j)
-…
-k) …
-2
-Die Noten der integrierten Fächer entsprechen dem auf die halbe Note aufgerundeten Durchschnitt der Zehntelsnoten der einzelnen Fächer.
-3
-Der Sport wird benotet; diese Note steht im Zeugnis, wird jedoch weder für
-die Beförderung noch für die Berechnung des Gesamtdurchschnitts aller für
-den Ausweis erforderlichen Noten berücksichtigt.
+Der Lehrplan der FMS umfasst Fächer und integrierte Fächer (mehrere Fächer ergeben eine gemeinsame Note), die in fünf Lernbereiche unterteilt werden:
+a) Der Lernbereich der Sprachen umfasst folgende Fächer:
+1.
+erste Landessprache (1. Sprache), welche die Unterrichtssprache
+ist und entweder Deutsch oder Französisch sein kann;
+2.
+eine zweite Landessprache (2. Sprache), die entweder Französisch
+oder Deutsch sein kann;
+3.
+Englisch (3. Sprache).
+b) Der Lernbereich der Mathematik, der Naturwissenschaften und der Informatik umfasst folgende Fächer:
+1.
+Mathematik;
+2.
+Biologie;
+3.
+Chemie;
+4.
+Physik;
+5.
+Informatik.
+c) Der Lernbereich Geistes- und Sozialwissenschaften umfasst folgende
+Fächer:
+1.
+Geografie;
+2.
+Geschichte;
 4
-…
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+d)
+
+e)
+
+3.
+Wirtschaft und Recht;
+4.
+Psychologie;
+5.
+Philosophie;
+6.
+Soziologie.
+Der Lernbereich der Musischen Fächer umfasst folgende Fächer:
+1.
+Bildnerisches Gestalten;
+2.
+Musik;
+3.
+Theater.
+Der Lernbereich Sport.
+
+Art. 10
+Berufsfeldbezogener Unterricht
+1
+Der berufsfeldbezogene Unterricht vermittelt die für das Berufsfeld notwendigen Kenntnisse und ermöglicht eine Auseinandersetzung mit allgemeinen
+Gegebenheiten der Berufssituation. Er sensibilisiert für berufsspezifische Fragestellungen und ermöglicht erste konkrete Erfahrungen mit der beruflichen
+Tätigkeit.
+2
+Das berufsfeldbezogene Unterrichtsangebot beinhaltet hauptsächlich auf
+den Beruf ausgerichtete Angebote, welche die Schülerinnen und Schüler je
+nach gewähltem Berufsfeld zu absolvieren haben.
+3
+Die Direktion legt die Anzahl Unterrichtseinheiten nach Stufe und Berufsfeld in der Stundentafel unter Berücksichtigung der Bestimmungen von Artikel 7 des Reglements der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) vom 25. Oktober 2018 über die Anerkennung der
+Abschlüsse von Fachmittelschulen fest.
+Art. 11
+Selbstständige Arbeit
+1
+Im Laufe der zwei Jahre vor den Abschlussprüfungen muss jede Kandidatin
+und jeder Kandidat eine Arbeit eines gewissen Umfangs selbstständig ausführen, mit der sie oder er die Fähigkeit nachweist, komplexe Aufgaben im
+gewählten Berufsfeld zu lösen und zu präsentieren. Die Arbeit besteht aus einem schriftlichen Teil und einer mündlichen Präsentation vor einer zweiköpfigen Prüfungskommission.
+2
+Bei der Benotung der selbstständigen Arbeit werden sowohl die schriftliche
+Arbeit als auch die mündliche Präsentation berücksichtigt. Die Note zählt für
+die Erlangung des Fachmittelschulausweises.
+3
+Die Modalitäten für die Durchführung und Bewertung der selbstständigen
+Arbeit werden vom Amt festgelegt.
 
 5
 
 412.4.21
 
-Ausbildung an Fachmittelschulen – R
+Fachmittelschulausbildung - R
 
 Art. 12
+Freifächer
+1
+Die Direktorin oder der Direktor der FMS entscheidet über die Durchführung von Freifächern.
+2
+Die Note wird ins Zeugnis eingetragen, zählt aber nicht für die Promotion.
+3.1.2
+
+Promotion
+
+Art. 13
+Fächer, die für die Promotion zählen
+1
+Die Fächer und integrierten Fächer und ihre jeweilige Gewichtung werden
+im Anhang 1 aufgeführt.
+2
+Die Noten der integrierten Fächer entsprechen dem auf die halbe Note aufgerundeten Durchschnitt der Zehntelnoten der einzelnen Fächer.
+3
+Der Sport wird benotet; diese Note steht im Zeugnis, wird jedoch weder für
+die Promotion noch für die Berechnung des Gesamtdurchschnitts aller für
+den Ausweis erforderlichen Noten berücksichtigt.
+Art. 14
 Bewertung
 1
-Die Leistungen und die Arbeit der Schülerinnen und Schüler werden kontinuierlich anhand von Noten bewertet, wobei Zehntelnoten möglich sind. Die
-beste Note ist 6 (sehr gut), die schlechteste 1 (sehr schwach).
+Die Leistungen und die Arbeit der Schülerinnen und Schüler werden kontinuierlich anhand von Noten bewertet, wobei Zehntelnoten gemäss der in Artikel 60 Abs.1 des MSR 2) vorgesehenen Notenskala möglich sind.
 2
-Die Noten 4,0 und darüber sind genügend; Noten unter 4,0 sind ungenügend.
-3
-Alle Fächer nach Artikel 6 dieses Reglements werden mit Noten bewertet.
-Art. 13
+Alle Fächer nach Artikel 9 dieses Reglements werden mit Noten bewertet.
+Art. 15
 Semester- und Jahreszeugnisse
 1
 In jedem Fach ist die Jahresnote der Durchschnitt aller von der Schülerin
 oder vom Schüler während des Jahres erzielten Resultate. Sie wird in ganzen
 und halben Punkten ausgedrückt.
 2
-…
+Für die jährliche Promotion wird eine Note für jedes unterrichtete Fach erteilt.
 3
-Für die jährliche Beförderung wird eine Note für jedes unterrichtete Fach
-erteilt.
-4
 Jede FMS stellt ein Semesterzeugnis und ein Jahreszeugnis aus.
-Art. 14
-Beförderungsbedingungen
+Art. 16
+Promotionsbedingungen
 1
-Die Beförderung am Ende des 1. und 2. Jahres in die nächsthöhere Stufe ist
-erreicht, wenn:
-a) der Gesamtdurchschnitt aller Fächer und integrierter Fächer mindestens
-4,00 beträgt;
-b) der Durchschnitt folgender drei Gruppen, aufgerundet auf Zehntelsnoten, mindestens 4,0 beträgt: Die Gruppe 1 umfasst die Fächer des Lernbereichs Sprachen, die Gruppe 2 die des Lernbereichs Mathematik, Naturwissenschaften und Informatik und die Gruppe 3 die der anderen
-Lernbereiche;
-c) bei allen Noten, die für den Gesamtdurchschnitt zählen, nicht mehr als
-drei Noten unter 4,0 liegen;
-d) die Summe aller Notenabweichungen von 4,0 nach unten höchstens 2.5
-Punkte beträgt;
-e) bei allen Noten, die für den Gesamtdurchschnitt zählen, keine Note unter 2,0 liegt.
-2
-…
+Die Promotion am Ende des 1. und 2. Jahres in die nächsthöhere Stufe ist
+erreicht, wenn bei allen Noten, die für den Gesamtdurchschnitt zählen, folgende Bedingungen gleichzeitig erfüllt sind:
+a) der Gesamtdurchschnitt der Noten aller Fächer und integrierter Fächer
+beträgt mindestens 4,00;
+
+2)
+
+SGF 412.0.11
 
 6
 
 412.4.21
 
-Ausbildung an Fachmittelschulen – R
+Fachmittelschulausbildung - R
 
-Art. 15
+b)
+
+c)
+d)
+e)
+
+der Notendurchschnitt folgender drei Gruppen, aufgerundet auf Zehntelnoten, beträgt mindestens 4,0: Die Gruppe 1 umfasst die Fächer des
+Lernbereichs Sprachen, die Gruppe 2 die des Lernbereichs Mathematik,
+Naturwissenschaften und Informatik und die Gruppe 3 die der anderen
+Lernbereiche;
+nicht mehr als drei Noten liegen unter 4,0;
+die Summe aller Notenabweichungen von 4,0 nach unten beträgt höchstens 2,5 Punkte;
+keine Note liegt unter 2,0.
+
+Art. 17
 Entscheidungsbefugnis
 1
-Am Ende des Schuljahres entscheidet die Direktorin oder der Direktor bzw.
-die Rektorin oder der Rektor im Einvernehmen mit allen Lehrpersonen der
-Klasse über die Beförderung oder Nichtbeförderung der Schülerin oder des
-Schülers.
-Art. 16
+Am Ende des Schuljahres entscheidet die Direktorin oder der Direktor der
+FMS im Einvernehmen mit allen Lehrpersonen der Klasse über die Promotion oder Nichtpromotion der Schülerin oder des Schülers.
+Art. 18
 Ausserordentliche Umstände
 1
-Die Direktorin oder der Direktor bzw. die Rektorin oder der Rektor kann die
-Beförderung bewilligen, wenn die schulischen Resultate wegen Krankheit
-oder Unfall oder wegen Umständen, auf die die Schülerin oder der Schüler
-keinen Einfluss hatte, den Bedingungen von Artikel 14 nicht entsprechen.
-Art. 17
+Die Direktorin oder der Direktor der FMS kann die Promotion bewilligen,
+wenn die schulischen Resultate wegen Krankheit oder Unfall oder wegen
+Umständen, auf welche die Schülerin oder der Schüler keinen Einfluss hatte,
+den Bedingungen von Artikel 16 nicht entsprechen.
+Art. 19
 Wiederholen einer Klasse
 1
 Jede Stufe kann nur einmal wiederholt werden. Die Wiederholung von zwei
-aufeinander folgenden Stufen ist nicht erlaubt. Bei Misserfolg an der Schlussprüfung kann die letzte Stufe wiederholt werden, auch wenn die Schülerin
-oder der Schüler die vorletzte Stufe bereits wiederholt hat.
+aufeinanderfolgenden Stufen ist nicht erlaubt. Bei Misserfolg an der Abschlussprüfung kann die gesamte letzte Stufe wiederholt werden, auch wenn
+die Schülerin oder der Schüler die vorletzte Stufe bereits wiederholt hat.
 2
-…
-3
-Die Direktorin oder der Direktor bzw. die Rektorin oder der Rektor entscheidet über Fälle höherer Gewalt, namentlich bei Krankheit und Unfall.
-Art. 17a Definitiver Misserfolg
+Die Direktorin oder der Direktor der FMS entscheidet über Fälle höherer
+Gewalt, namentlich bei Krankheit und Unfall.
+Art. 20
+Definitiver Misserfolg
 1
 Ein Misserfolg ist definitiv, wenn:
-a) am Ende des ersten Semesters des ersten Studienjahres, der Gesamtnotendurchschnitt oder der Durchschnitt einer Gruppe im Sinne von Artikel 14 Abs. 1 Bst. b tiefer ist als 3,25;
-b) am Ende des Schuljahres, der Gesamtdurchschnitt oder der Durchschnitt einer Gruppe im Sinne von Artikel 14 Abs. 1 Bst. b tiefer ist als
+a) am Ende des ersten Semesters des ersten Studienjahres, der Gesamtnotendurchschnitt oder der Durchschnitt einer Gruppe im Sinne von Artikel 16 Abs. 1 Bst. b tiefer ist als 3,25;
+b) am Ende des Schuljahres, der Gesamtdurchschnitt oder der Durchschnitt einer Gruppe im Sinne von Artikel 16 Abs. 1 Bst. b tiefer ist als
 3,50;
-c) am Ende des ersten Semesters der Stufe, die wiederholt wird, die Promotionsbedingungen nicht erfüllt sind, unter Vorbehalt von Artikel 17
-Abs.1, 2. Satz.
-Art. 18
+
+7
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+c)
+
+am Ende des ersten Semesters der Stufe, die wiederholt wird, die Promotionsbedingungen nicht erfüllt sind; Artikel 19 Abs.1, 3. Satz, bleibt
+vorbehalten.
+
+Art. 21
 Wechsel des Berufsfeldes
 1
 Ein Wechsel des Berufsfeldes ist nur am Ende des Schuljahrs möglich; besondere Umstände bleiben vorbehalten.
-
-7
-
-412.4.21
-
-Ausbildung an Fachmittelschulen – R
-
-Um in den Bildungsgang für eine Fachmaturität aufgenommen zu werden,
-muss die Schülerin, der Schüler den Fachmittelschulausweis des entsprechenden Berufsfeldes erwerben. Für die Einschreibung in eine andere Fachmaturität muss die Schülerin, der Schüler einen neuen Fachmittelschulausweis im
-entsprechenden Berufsfeld erwerben; die Noten der Fächer im Rahmen der
-Allgemeinbildung von 5.0 und mehr werden vom ersten Fachmittelschulausweis übernommen.
 2
-
-5 Selbstständigkeit und Verantwortung
-Art. 19
-Verhalten der Schülerinnen und Schüler
-1
-Die Fachmittelschulen und die FMS-Ausbildung werden so organisiert, dass
-die Selbstständigkeit der Schülerinnen und Schüler und ihr Sinn für Verantwortung und Solidarität gefördert werden. Besondere Aufmerksamkeit wird
-ihrer Fähigkeit zur Gruppenarbeit gewidmet.
-2
-In diesem Sinn nimmt jede Schülerin und jeder Schüler aktiv am Schulleben
-teil, unterstützt die Aufrechterhaltung einer arbeitsfördernden Atmosphäre
-und engagiert sich, ihre oder seine Pflichten mit gewissenhafter und regelmässiger Arbeit zu erfüllen.
-3
-Jede Schülerin und jeder Schüler verpflichtet sich, ein Verhalten an den Tag
-zu legen, das der Achtung vor sich selbst, vor dem Mitmenschen und der
-Umwelt entspricht.
-4
-Disziplinlosigkeit, ungerechtfertigtes Fernbleiben vom Unterricht und
-Betrug werden bestraft.
-Art. 20
-Internes Reglement
-1
-Jede FMS erlässt ein internes Reglement, das der Genehmigung der Direktion bedarf.
-6
+Die Direktion bestimmt die Modalitäten.
+3.1.3
 
 Praktika
 
-Art. 21
+Art. 22
+Ausserschulisches obligatorisches Praktikum
 1
 Ein obligatorisches ausserschulisches Praktikum von mindestens zwei Wochen unter fachkundiger Verantwortung verstärkt die persönlichen und sozialen Fähigkeiten und verleiht eine berufliche Einsicht zur Festigung des
 Berufsfeldes.
+3.2
+
+Fachmaturität
+
+Art. 23
+Ziel
+1
+Ziel der Fachmaturität ist es, die während der Ausbildung zum Fachmittelschulausweis erworbenen Kenntnisse, die soziale Kompetenz und die Persönlichkeitsbildung im Rahmen von zusätzlichen Leistungen weiterzuentwickeln, und dabei insbesondere:
+a) eine vertiefte Vorstellung von der Arbeitswelt des gewählten Berufsfeldes zu erhalten;
+b) grundlegende Kenntnisse und praktische Erfahrungen im Umgang mit
+Menschen und Themen zu erwerben;
+c) Erfahrungen mit alltäglichen, fächerübergreifenden Fragestellungen zu
+Organisation, Administration und Teamarbeit zu sammeln;
+d) im Umgang mit anspruchsvollen und komplexen Situationen zu wachsen und die eigenen Reaktionen in solchen Situationen kennenzulernen;
+e) Zusammenhänge zwischen den erlangten theoretischen Kenntnissen
+und in der Praxis beobachteten Situationen zu erkennen;
+f)
+bei der Fachmaturität Pädagogik die allgemeinbildenden Fächer, die für
+die weiterführende pädagogische Ausbildung relevant sind, zu vertiefen.
 
 8
 
 412.4.21
 
-Ausbildung an Fachmittelschulen – R
+Fachmittelschulausbildung - R
 
-7
-
-Warenverkauf und Veröffentlichungen
-
-Art. 22
-Bewilligungen
-1
-Wollen Schülerinnen und Schüler, Lehrpersonen der FMS oder Drittpersonen Waren verkaufen, Schriften verbreiten oder Anschläge anbringen, so
-müssen sie vorgängig von der Direktorin oder vom Direktor bzw. von der
-Rektorin oder vom Rektor eine Bewilligung einholen.
-2
-Jegliche Veröffentlichung, die verteilt oder aufgehängt wird, muss von den
-Urheberinnen oder Urhebern unterschrieben werden. Sie darf weder verletzend noch beleidigend, noch verleumdend sein.
-3
-Ideologische Propaganda und kommerzielle Werbung sind auf dem Schulgelände untersagt.
-8
-
-Rechtsmittel
-
-Art. 23
-Zulassungsentscheid
-1
-Gegen den Entscheid der Nichtaufnahme einer Schülerin oder eines Schülers kann innert 10 Tagen nach Mitteilung bei der Direktorin oder beim Direktor bzw. bei der Rektorin oder beim Rektor der betreffenden FMS Einsprache erhoben werden.
-2
-Gegen den neuen Entscheid der Direktorin oder des Direktors bzw. der Rektorin oder des Rektors kann innert 10 Tagen ab Mitteilung bei der Direktion
-Beschwerde eingereicht werden. Die Direktion entscheidet unter Vorbehalt
-einer Beschwerde an das Kantonsgericht.
 Art. 24
-Nichtbeförderungsentscheid
+Lehrpläne
 1
-Gegen den Entscheid über die Nichtbeförderung kann innert 10 Tagen ab
-Mitteilung bei der Direktorin oder beim Direktor bzw. bei der Rektorin oder
-beim Rektor der betreffenden FMS Einsprache erhoben werden.
-2
-Gegen den neuen Entscheid der Direktorin oder des Direktors bzw. der Rektorin oder des Rektors kann innert 10 Tagen ab Mitteilung eine Beschwerde
-bei der Direktion eingereicht werden; diese entscheidet unter Vorbehalt einer
-Beschwerde an das Kantonsgericht.
-3
-…
+Die Direktion erstellt einen kantonalen Lehrplan, der sich auf den Rahmenlehrplan für Fachmittelschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) stützt.
+Art. 25
+
+Inhalt der Fachmaturität Berufsfeld Gesundheit/Naturwissenschaften
+1
+Die einjährige Ausbildung beinhaltet:
+a) für das Berufsfeld Gesundheit/Naturwissenschaften, Ausrichtung Gesundheit, bei dem die Fachmittelschulen auf Basis eines Leistungsvertrags mit der Hochschule für Gesundheit Freiburg zusammenarbeiten:
+1.
+14 Wochen theoretische Grundlagen und Vorbereitung auf die
+Praktika, davon 10 Wochen praktische Kurse, die den Kandidatinnen und Kandidaten den Erwerb von theoretischen Voraussetzungen und praktischen Kompetenzen ermöglichen;
+2.
+8 Wochen Berufspraxis und Annäherung an die Arbeitswelt in Organisationen und Institutionen des Sozial- und Gesundheitswesens
+(spezifisches Praktikum);
+3.
+6 Wochen Praxis in der Arbeitswelt im weitesten Sinne (nicht
+spezifisches Praktikum). Dieses wird nach vom Amt festgelegten
+Kriterien begleitet und bewertet;
+4.
+4 Wochen Fachmaturitätsarbeit;
+b) für das Berufsfeld Gesundheit/Naturwissenschaften, Ausrichtung Naturwissenschaften, bei dem die Fachmittelschulen auf Basis eines Leistungsvertrags mit der Hochschule für Technik und Architektur Freiburg
+zusammenarbeiten:
+1.
+6 Wochen Vorbereitung auf das Praktikum in der Hochschule für
+Technik und Architektur Freiburg;
+2.
+26 Wochen Berufspraxis und Annäherung an die Arbeitswelt in
+Unternehmungen und Institutionen der Naturwissenschaften. Dieses wird nach vom Amt festgelegten Kriterien begleitet und bewertet;
+3.
+4 Wochen Fachmaturitätsarbeit.
 
 9
 
 412.4.21
 
-Ausbildung an Fachmittelschulen – R
+Fachmittelschulausbildung - R
 
-9 Schlussbestimmungen
-Art. 24a Übergangsrecht betreffend die Änderung vom 7. Januar 2020
-1
-Mit Ausnahme der Repetentinnen und Repetenten des ersten Studienjahres
-im Schuljahr 2020/21 oder des zweiten Studienjahres im Schuljahr 2021/22,
-bleiben die Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr
-2020/21 begonnen haben, dem bisherigen Recht unterstellt.
-2
-Schülerinnen oder Schüler, die ihre Ausbildung nach einer Unterbrechung
-wiederaufnehmen, sind dem Recht unterstellt, das für die Jahrgangsklasse, in
-die sie eintreten, gilt.
-3
-Die Studienmodalitäten der Schülerinnen und Schüler, die ihr drittes Studienjahr nach bisherigem Recht wiederholen, werden von den Direktorinnen
-und Direktoren der Fachmittelschulen in gemeinsamer Absprache festgelegt.
-Art. 25
-Änderung bisherigen Rechts
-1
-Das Reglement vom 27. Juni 1995 über den Mittelschulunterricht (MSR)
-(SGF 412.0.11) wird wie folgt geändert:
-...
 Art. 26
-Aufhebung bisherigen Rechts
+Inhalt der Fachmaturität Berufsfeld Soziale Arbeit
 1
-Das Reglement vom 17. Januar 1989 für die Schüler der Kantonalen Diplommittelschule (RSF 412.4.23) wird aufgehoben.
+Die einjährige Ausbildung beinhaltet 40 Wochen Berufserfahrung, davon
+mindestens 24 Wochen als berufsspezifisches Praktikum in sozial oder erzieherisch ausgerichteten Institutionen. Letzteres wird nach vom Amt festgelegten Kriterien begleitet und bewertet. Während dieses Praktikums wird eine
+Fachmaturitätsarbeit verfasst.
 Art. 27
-Inkrafttreten
+Inhalt der Fachmaturität Berufsfeld Pädagogik
 1
-Dieses Reglement wird rückwirkend auf den 1. März 2008 in Kraft gesetzt.
+Die einjährige Ausbildung beinhaltet Kurse im Bereich der Sprachen, der
+Mathematik, der Natur- und Sozialwissenschaften, des bildnerischen Gestaltens, der Musik und des Sports und das Verfassen einer Fachmaturitätsarbeit.
+Das Ausbildungsprogramm richtet sich nach den Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik, im Anhang
+des Anerkennungsreglements der EDK.
+Art. 28
+Fachmaturitätsarbeit
+1
+Die Fachmaturitätsarbeit bezieht sich:
+a) im Berufsfeld Gesundheit/Naturwissenschaften: auf den Berufsbereich
+und das spezifische Praktikum;
+b) im Berufsfeld Soziale Arbeit: auf den Berufsbereich und die spezifische
+Berufserfahrung in einer Institution;
+c) im Berufsfeld Pädagogik: auf ein allgemeinbildendes Thema mit Bezug
+zur Schulbildung oder Pädagogik.
+2
+Sie wird selbstständig erarbeitet und besteht aus einer schriftlichen Arbeit
+und einer mündlichen Präsentation.
+3
+Das Amt bestimmt den allgemeinen Rahmen, den Inhalt, die Bewertungskriterien und die spezifischen Modalitäten für die drei Berufsfelder.
+3.3
+
+Ausbildung zur Ergänzungsprüfung
+
+Art. 29
+Inhalt der Ausbildung
+1
+Das Ausbildungsprogramm richtet sich nach den Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik, die im
+Anhang des Anerkennungsreglements der EDK zu finden sind.
+2
+Der einjährige Studiengang beinhaltet einen Unterricht in den Bereichen
+Sprachen, Mathematik, Naturwissenschaften, Geistes- und Sozialwissenschaften, Bildnerisches Gestalten, Musik und Sport.
+
+10
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+Die Schülerinnen und Schüler in Ausbildung zur Ergänzungsprüfung besuchen das gleiche Ausbildungsprogramm wie die Schülerinnen und Schüler
+der Fachmaturität im Berufsfeld Pädagogik sowie eine pädagogische Zusatzausbildung im Umfang einer Wochenlektion.
+4
+Sie werden in die Klassen der Fachmaturität Pädagogik aufgenommen.
+5
+Wer sich für die Ausbildung zur Ergänzungsprüfung anmeldet, besucht
+grundsätzlich alle unterrichteten Fächer und nimmt an allen schulischen Anlässen teil.
+6
+Der Direktionsrat kann auf Grundlage des Anmeldedossiers eine Unterrichtsdispens für bestimmte Fächer erteilen, sofern die Schülerin oder der
+Schüler genügende Kenntnisse für die Abschlussprüfung nachweisen kann.
+Für Fächer, in denen keine Abschlussprüfungen stattfinden, muss eine Prüfung auf der Basis des Jahresprogramms organisiert werden (Art. 62).
+3
+
+4
+
+Prüfungen und Ausweise
+
+4.1
+4.1.1
+
+Gemeinsame Bestimmungen
+Prüfungskommission
+
+Art. 30
+Bildung und Befugnisse der Präsidentin oder des Präsidenten
+1
+In jeder Fachmittelschule wird eine Prüfungskommission gebildet, deren
+Präsidentin oder Präsident von der Direktion bezeichnet wird.
+2
+Die Präsidentin oder der Präsident der Prüfungskommission:
+a) sorgt für eine gute Prüfungsorganisation und ergreift die notwendigen
+Massnahmen für deren Durchführung und zur Verhinderung von
+Betrug;
+b) bezeichnet im Einverständnis mit der Direktorin oder dem Direktor der
+FMS die Sekretärin oder den Sekretär der Prüfungskommission;
+c) wählt im Einverständnis mit der Direktorin oder dem Direktor der FMS
+die Expertinnen und Experten;
+d) bildet die Prüfungskommission und beruft sie ein;
+e) erstellt nach Abschluss jeder Session einen Bericht über den Prüfungsverlauf zuhanden der Direktion.
+3
+Die Direktion bezeichnet für die Präsidentin oder den Präsidenten der Prüfungskommission eine stellvertretende Person.
+
+11
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+Art. 31
+Zusammensetzung der Prüfungskommission
+1
+Der Prüfungskommission gehören an:
+a) die Direktorin oder der Direktor der FMS, die verantwortlichen Vorsteherinnen und Vorsteher der Abschlussklassen und die Sekretärin oder
+der Sekretär der Prüfungskommission;
+b) die Examinatorinnen und Examinatoren und die Expertinnen und Experten der einzelnen Fächer.
+Art. 32
+
+Wahl der Examinatorinnen und Examinatoren und der Expertinnen und Experten
+1
+Examinatorin oder Examinator ist grundsätzlich die Lehrperson, die den
+Unterricht während des letzten Studienjahres erteilt hat.
+2
+Die Expertin oder der Experte ist, soweit möglich, entweder eine Lehrperson, die das gleiche Fach auf mindestens der gleichen Stufe an einer anderen
+öffentlichen Schule des Kantons unterrichtet, oder eine fachkundige Person,
+die über einen akademischen Titel verfügt, der mindestens demjenigen entspricht, der von der Examinatorin oder vom Examinator verlangt wird.
+Art. 33
+Prüfungsausschuss
+1
+Die Präsidentin oder der Präsident der Prüfungskommission, die Direktorin
+oder der Direktor der FMS, die verantwortlichen Vorsteherinnen oder Vorsteher der betreffenden Abschlussklassen und die Sekretärin oder der Sekretär
+der Prüfungskommission bilden den Prüfungsausschuss.
+Art. 34
+Ausstand
+1
+Ist ein Mitglied der Prüfungskommission in gerader Linie in allen Graden
+und in Seitenlinie bis und mit dem 4. Grad mit einer Kandidatin oder einem
+Kandidaten verwandt oder verschwägert, ist es ihr oder sein Vormund oder
+Beistand, so muss es in den Ausstand treten.
+2
+Lassen ernsthafte Gründe an der Unparteilichkeit eines Mitglieds der Prüfungskommission zweifeln, so muss dieses Mitglied in den Ausstand treten.
+3
+Tritt ein Mitglied der Prüfungskommission in den Ausstand oder ist es an
+der Ausübung seines Amtes verhindert, so bezeichnet die Präsidentin oder
+der Präsident eine Stellvertreterin oder einen Stellvertreter.
+4
+Will eine Kandidatin oder ein Kandidat den Ausstand eines Kommissionsmitglieds beantragen, so muss sie oder er ein entsprechendes Gesuch einreichen, sobald sie oder er die Zusammensetzung der Prüfungskommission
+kennt.
+
+12
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+Art. 35
+Schweigepflicht
+1
+Die Mitglieder der Prüfungskommission sind für alles, was die Prüfungen
+betrifft, an die Schweigepflicht gebunden, namentlich bei den Prüfungsfragen, den Beratungen der Prüfungskommission und den Zwischenresultaten
+der Kandidatinnen und Kandidaten.
+4.1.2
+
+Verlauf der Abschlussprüfungen
+
+Art. 36
+Prüfungsort
+1
+Die Kandidatinnen und Kandidaten legen ihre Prüfung an der FMS ab, an
+der sie zum Zeitpunkt der Prüfungssession den Unterricht regelmässig besuchen.
+Art. 37
+Ordentliche Prüfungssession – Bekanntmachung
+1
+Die Daten der ordentlichen jährlichen Prüfungssession, die am Ende des
+zweiten Semesters des Schuljahres stattfindet, werden vor dem 31. Januar des
+Prüfungsjahrs auf der Website des Amtes veröffentlicht.
+Art. 38
+Ordentliche Prüfungssession – Anmeldung
+1
+Die Prüfungskandidatin oder der Prüfungskandidat meldet sich bis zum 15.
+Februar des Prüfungsjahres mit dem offiziellen Formular bei der Direktion
+der FMSF oder beim Kollegium des Südens an.
+2
+Die Teilnahme an den Prüfungen ist obligatorisch, ausser es gebe eine gerechtfertigte Begründung.
+Art. 39
+Vorverlegte mündliche Prüfungen
+1
+Ist die Kandidatin oder der Kandidat an der Teilnahme an einzelnen oder allen ordentlichen mündlichen Prüfungen verhindert, so kann sie oder er bei
+der Präsidentin oder beim Präsidenten der Prüfungskommission schriftlich eine Vorverlegung der mündlichen Prüfungen beantragen.
+2
+Das Gesuch um Vorverlegung der mündlichen Prüfungen muss spätestens
+drei Wochen vor Beginn der ordentlichen Prüfungen eingereicht werden.
+3
+Die Präsidentin oder der Präsident entscheidet über die Organisation vorzeitiger mündlicher Prüfungen je nach Vorhersehbarkeit oder Nichtvorhersehbarkeit (höhere Gewalt) des von der Kandidatin oder vom Kandidaten angeführten Grundes zur Rechtfertigung des Gesuchs.
+
+13
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+Art. 40
+Ausserordentliche Prüfungssession
+1
+Ist eine Kandidatin oder ein Kandidat aus einem triftigen Grund verhindert,
+an den ordentlichen Prüfungen teilzunehmen, oder hat sie oder er aus einem
+solchen Grund die Anmeldung zurückgezogen, so kann sie oder er bei der
+Präsidentin oder beim Präsidenten der Prüfungskommission bis zum 31. Juli
+die Durchführung einer ausserordentlichen Prüfungssession beantragen.
+2
+Im Fall eines triftigen Verhinderungsgrundes muss die Kandidatin oder der
+Kandidat für die Kosten der ausserordentlichen Prüfungen aufkommen. Im
+Falle von höherer Gewalt gehen die Kosten zu Lasten des Staates.
+Art. 41
+
+Anzahl Expertinnen oder Experten und Examinatorinnen oder
+Examinatoren
+1
+In jedem Prüfungsfach bewerten mindestens eine Examinatorin oder ein Examinator und eine Expertin oder ein Experte die schriftlichen und mündlichen Prüfungen der Kandidatinnen und Kandidaten.
+Art. 42
+Schriftliche Prüfungen – Themenwahl
+1
+Die Themen und Fragen der schriftlichen Prüfungen werden von den Examinatorinnen oder Examinatoren ausgewählt und den Expertinnen oder Experten des jeweiligen Fachs unterbreitet.
+2
+Den Kandidatinnen und Kandidaten von Parallelklassen des gleichen
+Berufsfeldes und der gleichen sprachlichen Abteilung müssen die gleichen
+Fragen vorgelegt werden.
+3
+Die Themen und Fragen werden der Präsidentin oder dem Präsidenten der
+Prüfungskommission vorgelegt, die oder der sich, gegebenenfalls mit Hilfe
+Dritter, ihrer Qualität versichert.
+Art. 43
+Schriftliche Prüfungen – Bewertung der Prüfungen
+1
+Jede Arbeit wird von zwei Mitgliedern der Prüfungskommission, d. h. von
+der Examinatorin oder vom Examinator und von der Expertin oder vom Experten korrigiert und bewertet; diese legen die Note fest.
+2
+Die Darstellung und die sprachliche Formulierung der Prüfungsarbeit werden berücksichtigt.
+3
+Die Noten der schriftlichen Prüfungen werden der Sekretärin oder dem Sekretär der Prüfungskommission übergeben.
+
+14
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+Art. 44
+Mündliche Prüfungen – Prüfungsfragen
+1
+Die Prüfungsfragen werden von der beauftragten Examinatorin oder vom
+beauftragten Examinator im Voraus vorbereitet und auf Zettel geschrieben,
+die von der Kandidatin oder dem Kandidaten gezogen werden. Die Prüfungsfragen werden vorgängig mit der Expertin oder dem Experten des jeweiligen
+Fachs besprochen.
+2
+Die Examinatorin oder der Examinator kann jedoch während der Prüfung
+Fragen über den gesamten Prüfungsstoff stellen.
+Art. 45
+Mündliche Prüfungen – Bewertung
+1
+Die Note der mündlichen Prüfung wird von den beiden Mitgliedern der Prüfungskommission, welche die Prüfung abgenommen haben, im gegenseitigen
+Einvernehmen festgelegt. Beide bewahren ein Jahr lang ein kurzes Prüfungsprotokoll auf, das Anfangs- und Endzeit der Prüfung, die gestellten Fragen
+und eine allgemeine Beurteilung der Antworten der Kandidatin oder des Kandidaten enthalten muss.
+Art. 46
+Mitteilung der Resultate
+1
+Nach jeder Prüfungssession erstellt und unterzeichnet die Präsidentin oder
+der Präsident der Prüfungskommission für jede Kandidatin oder jeden Kandidaten ein Prüfungsprotokoll, das die einzelnen Prüfungsnoten enthält. Die
+Übergabe dieses Protokolls an die Kandidatin oder den Kandidaten ist zugleich die Mitteilung der erzielten Resultate.
+2
+Die Prüfungsnoten dürfen den Kandidatinnen und Kandidaten während der
+Prüfungssession nicht mitgeteilt werden.
+Art. 47
+Betrug, Nichtteilnahme an den Prüfungen und Aufgeben
+1
+Kandidatinnen und Kandidaten, die bei den schriftlichen oder mündlichen
+Prüfungen betrügerische Mittel anwenden, werden von der Präsidentin oder
+vom Präsidenten der Prüfungskommission von den Prüfungen ausgeschlossen.
+2
+Eine Nichtteilnahme an den Prüfungen ohne gerechtfertigte Begründung,
+das Aufgeben während der Prüfungen ohne triftigen Grund oder der Ausschluss wegen Betrugs entspricht einem Misserfolg.
+
+15
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+4.2
+
+Fachmittelschulausweis
+
+Art. 48
+Zulassungsbedingungen zu den Prüfungen
+1
+Um zu den Prüfungen zugelassen zu werden, muss die Kandidatin oder der
+Kandidat:
+a) den Unterricht während der drei Ausbildungsjahre in einer FMS oder
+einer gleichwertigen anerkannten Schule regelmässig besucht haben;
+b) mindestens das dritte Ausbildungsjahr in der FMSF oder in der FMS
+des Kollegiums des Südens absolviert haben;
+c) eine eigene, selbstständige Arbeit abgegeben haben;
+d) ein ausserschulisches Praktikum von mindestens zwei Wochen absolviert und validiert haben;
+e) ein Gesuch um Zulassung zu den Prüfungen eingereicht haben.
+2
+Der Prüfungsausschuss entscheidet über die Zulassungen zu den Prüfungen.
+Art. 49
+
+Prüfungsfächer und integrierte Fächer, deren Noten für die Erlangung des Ausweises zählen
+1
+Die Fächer und integrierten Fächer, die für den FMS-Ausweis zählen und
+geprüft werden, werden für die drei folgenden Berufsfelder im Anhang 2 aufgeführt: Berufsfeld Gesundheit/Naturwissenschaften, Berufsfeld Soziale
+Arbeit und Berufsfeld Pädagogik.
+2
+Die Note für Sport wird im Ausweis aufgeführt, sie zählt aber nicht zu seiner Erlangung.
+3
+Die Note des Freifachs wird im Ausweis aufgeführt, sie zählt aber nicht zu
+seiner Erlangung.
+Art. 50
+Prüfungsprogramm
+1
+Die Prüfungen beziehen sich hauptsächlich auf den Stoff der zwei letzten
+Unterrichtsjahre. Sie müssen den von den Studienplänen bestimmten Zielen
+entsprechen.
+Art. 51
+Ausweisnoten – Erlangung des Ausweises
+1
+Die Erlangung des Fachmittelschulausweises hängt ab von:
+a) der schulischen Leistung im letzten Unterrichtsjahr und den Abschlussprüfungen in den obligatorischen Prüfungsfächern;
+b) der schulischen Leistung im letzten Unterrichtsjahr in den anderen Fächern;
+c) der Note der selbstständigen Arbeit (Art. 11).
+16
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+Art. 52
+Ausweisnoten – Berechnung der Noten
+1
+Die Ausweisnote eines nicht integrierten Fachs entspricht der Fachabschlussnote. Die Ausweisnote eines integrierten Fachs entspricht dem Durchschnitt der Abschlussnote der einzelnen Fächer.
+2
+Für die geprüften Fächer entspricht die Fachabschlussnote dem Durchschnitt aus der Jahresnote und der Prüfungsnote. In allen anderen Fächern
+entspricht sie der Jahresnote.
+3
+Die Jahresnote ergibt sich aus dem Durchschnitt der Ergebnisse des letzten
+Jahres, in dem das Fach unterrichtet wurde.
+4
+In Fächern mit mündlicher und schriftlicher Prüfung entspricht die Prüfungsnote dem Durchschnitt der Note der mündlichen und der schriftlichen
+Prüfung. In Fächern mit einer einzigen mündlichen oder schriftlichen Prüfung entspricht die erzielte Note allein der Prüfungsnote.
+Art. 53
+Ausweisnoten – Rundungen
+1
+Die Ausweisnote jedes Fachs und jedes integrierten Fachs kann keinen
+anderen Bruchteil als halbe Noten enthalten. Ab 0,25 wird auf die nächste
+halbe Note und ab 0,75 auf die nächste ganze Note aufgerundet.
+2
+Die Fachabschlussnote eines geprüften Fachs wird in Hundertsteln angegeben.
+3
+Die Jahresnote wird in Zehnteln angegeben.
+4
+Die Bewertung der mündlichen und schriftlichen Prüfungen wird in ganzen
+und halben Noten ausgedrückt.
+5
+Bei einer mündlichen und schriftlichen Prüfung wird die Prüfungsnote in
+Hundertsteln angegeben.
+6
+Die Note der selbstständigen Arbeit wird in ganzen und halben Noten angegeben.
+Art. 54
+Bestehensnormen
+1
+Der Fachmittelschulausweis wird erlangt, wenn folgende Bedingungen
+gleichzeitig erfüllt sind:
+a) der Gesamtdurchschnitt aller für den Ausweis erforderlichen Noten ist
+mindestens 4,00;
+b) höchstens drei der für den Ausweis erforderlichen Noten liegen unter
+4,0;
+c) die Summe der Abweichungen gegen unten gegenüber der Note 4,0 beträgt höchstens zwei Punkte.
+
+17
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+4.3
+4.3.1
+
+Fachmaturität
+Berufsfeld Gesundheit/Naturwissenschaften
+
+Art. 55
+Bestehensnormen
+1
+Die Fachmaturität Gesundheit/Naturwissenschaften, Ausrichtung Gesundheit, wird erlangt, wenn folgende Bedingungen gleichzeitig erfüllt sind:
+a) die Note im Schlussexamen ist mindestens 4,0;
+b) die Note der Fachmaturitätsarbeit ist mindestens 4,0;
+c) das spezifische Praktikum ist positiv bewertet;
+d) das nicht spezifische Praktikum ist positiv bewertet.
+2
+Die Fachmaturität Gesundheit/Naturwissenschaften, Ausrichtung Naturwissenschaften, wird erlangt, wenn folgende Bedingungen gleichzeitig erfüllt
+sind:
+a) die Vorbereitung auf das Praktikum ist positiv bewertet;
+b) das spezifische Praktikum in einer Institution oder einem Unternehmen
+ist positiv bewertet;
+c) die Note der Fachmaturitätsarbeit ist mindestens 4,0.
+3
+Ein Abbruch ohne gerechtfertigte Begründung während des Studienjahres
+wird als Misserfolg gewertet.
+4.3.2
+
+Berufsfeld Soziale Arbeit
+
+Art. 56
+Bestehensnormen
+1
+Die Fachmaturität Soziale Arbeit wird erlangt, wenn:
+a) das berufsspezifische Praktikum positiv bewertet ist, und
+b) die Note der Fachmaturitätsarbeit mindestens 4,0 ist.
+2
+Ein Abbruch ohne gerechtfertigte Begründung während des Studienjahres
+wird als Misserfolg gewertet.
+4.3.3
+
+Berufsfeld Pädagogik
+
+Art. 57
+Aufnahme
+1
+Für eine Zulassung zu den Fachmaturitätsprüfungen Pädagogik muss die
+Fachmaturitätsarbeit mindestens mit «genügend» bewertet sein.
+
+18
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+Art. 58
+Prüfungsfächer
+1
+An den Abschlussprüfungen im Berufsfeld Pädagogik werden folgende Fächer geprüft:
+a) Erstsprache: 180 Minuten schriftlich und 15 Minuten mündlich;
+b) 3. Sprache: 120 Minuten schriftlich und 15 Minuten mündlich;
+c) Mathematik: 120 Minuten schriftlich und 15 Minuten mündlich;
+d) Naturwissenschaften: 60 Minuten schriftlich in Physik, 15 Minuten
+mündlich in Biologie, 15 Minuten mündlich in Chemie;
+e) Geistes- und Sozialwissenschaften: 15 Minuten mündlich in Geschichte
+und 15 Minuten in Geografie.
+2
+Die folgenden Fächer werden an den Abschlussprüfungen im Berufsfeld Pädagogik nicht geprüft: die zweite Landessprache, Bildnerisches Gestalten,
+Musik und Sport. Die Kompetenzen in der zweiten Landessprache müssen
+durch einen vom Amt anerkannten Test nachgewiesen werden, der mindestens dem Niveau B2 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen entspricht. Das Diplom wird entsprechend den üblichen
+Umrechnungsstandards in eine Prüfungsnote umgewandelt.
+Art. 59
+Bestehensnormen
+1
+Massgebend für die Erteilung des Fachmaturitätszeugnisses im Berufsfeld
+Pädagogik sind die Noten der Fachmaturitätsprüfungen in den Prüfungsfächern, für die 2. Sprache der Abschluss eines Tests mindestens auf Niveau
+B2 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen
+und in den übrigen Fächern die Ergebnisse des Schuljahres.
+2
+Die Fachmaturität Pädagogik wird erlangt, wenn folgende Bedingungen
+gleichzeitig erfüllt sind:
+a) der Notendurchschnitt aller fünf Prüfungsfächer und der Fachmaturitätsarbeit beträgt mindestens 4,00;
+b) die Summe der Notenabweichung der fünf Prüfungsfächer von 4,0 nach
+unten beträgt nicht mehr als 1,0 Punkt und höchstens zwei Noten der
+Prüfungsfächer sind ungenügend;
+c) die Abschlussnote in der Erstsprache, in Bildnerischem Gestalten, in
+Musik sowie der Fachmaturitätsarbeit beträgt mindestens 4,0;
+d) der Gesamtdurchschnitt aller Fächer und der Fachmaturitätsarbeit, ausser für das Fach Sport, beträgt mindestens 4,00;
+e) die Note des Sprachentests auf Niveau B2 gemäss dem Gemeinsamen
+europäischen Referenzrahmen für Sprachen für die 2. Sprache beträgt
+mindestens 4,00.
+
+19
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+Die Prüfungsergebnisse in den Naturwissenschaften sowie in den Geistesund Sozialwissenschaften bestimmen zu gleichen Teilen die Noten dieser Fächer.
+4
+Wer in den Fächern Bildnerisches Gestalten und Musik eine ungenügende
+Jahresnote erreicht hat, kann um eine Ergänzungsprüfung ersuchen. In diesem Fall zählt für die Fachmaturanote der Durschnitt der Prüfungsnote (auf
+die halbe oder ganze Note aufgerundet) und der bereits erlangten Jahresnote
+(auf Zehntelnote aufgerundet).
+5
+Vor Abschluss der Prüfungssession muss in der 2. Sprache und/oder der 3.
+Sprache (sofern dieses Fach von der Direktion der FMS von einer Prüfung
+befreit wird) mindestens der Nachweis eines Niveaus auf Stufe B2 gemäss
+dem Gemeinsamen Europäischen Referenzrahmen für Sprachen erbracht
+werden; dieser wird entsprechend den üblichen Umrechnungsstandards in die
+Prüfungsnote übernommen. Ansonsten endet die letzte Frist für die Erbringung dieses Nachweises, um das Fachmaturitätszeugnis zu erhalten, am 1.
+Juli zwei Jahre nachdem die Examen absolviert wurden.
+6
+Ein Abbruch ohne rechtmässige Begründung während des Jahres wird als
+Misserfolg gewertet.
+3
+
+4.4
+
+Bestätigung der bestandenen Ergänzungsprüfung
+
+Art. 60
+Gegenstand
+1
+Die Prüfung für das Zulassungsverfahren zur Ausbildung zur Lehrperson
+für die Primarstufe der Universität Freiburg dient der Feststellung des allgemeinen Bildungsstands, wie er üblicherweise auf der Stufe der Fachmaturität
+im Berufsfeld Pädagogik erworben wird.
+Art. 61
+Zulassung zu den Abschlussprüfungen
+1
+Am Ende des Lehrgangs werden an der FMS im Rahmen einer ordentlichen
+Prüfungssession Abschlussprüfungen organisiert. Die Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik, im Anhang des Anerkennungsreglements der EDK, sind anwendbar.
+2
+Für die Zulassung zu den Abschlussprüfungen müssen die Jahresnoten für
+Musik und für Bildnerisches Gestalten sowie für die pädagogische Zusatzausbildung mindestens 4,00 betragen.
+
+20
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+Art. 62
+Prüfungsprogramm
+1
+Wer in den Fächern Bildnerisches Gestalten, Musik oder pädagogische Zusatzausbildung eine ungenügende Jahresnote erreicht hat, kann um eine Zusatzprüfung ersuchen. In diesem Fall zählen für die Bestätigung der bestandenen Ergänzungsprüfung die Prüfungsnote (auf die halbe oder ganze Note aufgerundet) und die Jahresnote (auf Zehntelnote aufgerundet) je zur Hälfte.
+2
+An den Abschlussprüfungen werden folgende Fächer geprüft:
+a) Erstsprache: 180 Minuten schriftlich und 15 Minuten mündlich;
+b) 3. Sprache: 120 Minuten schriftlich und 15 Minuten mündlich;
+c) Mathematik: 120 Minuten schriftlich und 15 Minuten mündlich;
+d) Naturwissenschaften: 60 Minuten schriftlich in Physik, 15 Minuten
+mündlich in Biologie, 15 Minuten mündlich in Chemie;
+e) Geistes- und Sozialwissenschaften: 15 Minuten mündlich in Geschichte
+und 15 Minuten mündlich in Geografie.
+3
+Die folgenden Fächer werden an den Abschlussprüfungen nicht geprüft: die
+zweite Landessprache, Bildnerisches Gestalten, Musik, Sport und die
+pädagogische Zusatzausbildung. Die Kompetenzen in der zweiten Landessprache müssen durch einen vom Amt anerkannten Test nachgewiesen werden, der mindestens dem Niveau B2 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen entspricht. Das Diplom wird entsprechend den üblichen Umrechnungsstandards in eine Prüfungsnote umgewandelt.
+4
+Wer in der 3. Sprache das Niveau B2 gemäss dem Gemeinsamen Europäischen Referenzrahmen nachweisen kann, kann von dieser Abschlussprüfung
+befreit werden. Das Diplom wird entsprechend den üblichen Regeln in die
+Prüfungsnote umgerechnet.
+5
+Die in den Teilbereichen erreichten Ergebnisse der Abschlussprüfungen
+werden zu gleichen Teilen zur Ermittlung der Noten in den Naturwissenschaften sowie in den Geistes- und Sozialwissenschaften herangezogen.
+Art. 63
+Bestehensnormen
+1
+Massgebend für die Erteilung der Bestätigung sind die Jahresnoten für Musik, Bildnerisches Gestalten und für die pädagogische Zusatzausbildung. Die
+Jahresnoten, gegebenenfalls ergänzt durch die Noten der Ergänzungsprüfungen (Art. 62 Abs. 1), müssen mindestens 4,00 betragen. Ebenfalls massgebend sind die Noten der Abschlussprüfungen in den Prüfungsfächern und für
+die 2. Sprache das Ergebnis des Tests für das Niveau B2 gemäss dem
+Gemeinsamen Europäischen Referenzrahmen.
+
+21
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+Die Prüfung für das Zulassungsverfahren zur Ausbildung zur Lehrperson
+für die Primarstufe der Universität Freiburg ist bestanden, wenn folgende Bedingungen gleichzeitig erfüllt sind:
+a) der Durchschnitt aller fünf Noten der Prüfungsfächer beträgt mindestens 4,00;
+b) die Summe der Notenabweichungen in den fünf Prüfungsfächern von
+4,0 nach unten beträgt nicht mehr als 1,0 Punkt und höchstens zwei
+Noten der Prüfungsfächer sind ungenügend;
+c) die Abschlussnote in der Erstsprache, in Bildnerischem Gestalten, in
+Musik und in der pädagogischen Zusatzausbildung beträgt mindestens
+4,0;
+d) der Gesamtdurchschnitt aller Fächer, ausser für das Fach Sport, beträgt
+mindestens 4,00;
+e) die Note des Sprachentests auf Niveau B2 gemäss dem Gemeinsamen
+europäischen Referenzrahmen für Sprachen für die 2. Sprache beträgt
+mindestens 4,00.
+3
+Ein Abbruch ohne gerechtfertigte Begründung während des Studienjahres
+wird als Misserfolg gewertet.
+4
+Vor Abschluss der Prüfungssession muss in der 2. Sprache und/oder der 3.
+Sprache (sofern dieses Fach von der Direktion der FMS von einer Prüfung
+befreit wird) mindestens der Nachweis des Niveaus B2 des Gemeinsamen
+Europäischen Referenzrahmens erbracht werden; dieser wird entsprechend
+den üblichen Regeln in die Prüfungsnote umgerechnet. Ansonsten endet die
+letzte Frist für die Erbringung dieses Nachweises, um die Bestätigung der bestandenen Ergänzungsprüfung zu erhalten, am 1. Juli zwei Jahre nachdem die
+Abschlussprüfungen erfolgreich absolviert wurden. Während diesen zwei
+Jahren ist kein Studienbeginn möglich.
+2
+
+4.5
+
+Nachbesserung, Misserfolg, Wiederholung und definitiver
+Misserfolg
+
+Art. 64
+Nachbesserung
+1
+Das Amt bestimmt die Voraussetzungen für eine Nachbesserung.
+Art. 65
+Misserfolg und Wiederholung
+1
+Wer eine Ausbildung mit Abschlussprüfungen nicht bestanden hat, kann die
+Prüfungen nur einmal wiederholen.
+
+22
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+Kandidatinnen und Kandidaten, welche die Erfolgskriterien zum Fachmittelschulausweis nicht bestanden haben, können nur dann ein zweites Mal zur
+Prüfung zugelassen werden, wenn sie den Unterricht des letzten Schuljahrs in
+allen Fächern wiederholt haben.
+3
+In der Fachmaturität Gesundheit/Naturwissenschaften ist nur eine Wiederholung möglich. Bereits bestandene Teile werden für eine Dauer von zwei
+Jahren anerkannt.
+4
+In der Fachmaturität Soziale Arbeit ist nur eine Wiederholung möglich. Nur
+eine nicht spezifische praktische Berufserfahrung mit einer positiven Bewertung muss nicht wiederholt werden.
+5
+In der Fachmaturität Pädagogik ist die betreffende Person beim zweiten
+Versuch von den Prüfungsfächern dispensiert, in denen sie die Note 5,0 und
+höher erreicht hat, ebenso von den übrigen Fächern (einschliesslich der 2.
+Sprache und der Fachmaturitätsarbeit), in denen sie eine genügende Note erreicht hat.
+6
+Für die Prüfung für das Zulassungsverfahren zur Ausbildung zur Lehrperson für die Primarstufe der Universität Freiburg ist die betreffende Person
+beim zweiten Versuch von den Prüfungsfächern dispensiert, in denen sie die
+Note 5,0 und höher erreicht hat, ebenso von den übrigen Fächern (einschliesslich der 2. Sprache), in denen sie eine genügende Note erreicht hat.
+2
+
+Art. 66
+Definitiver Misserfolg
+1
+Wenn die Bedingungen zur Erlangung des Fachmittelschulausweises, des
+Fachmaturitätszeugnisses oder der Bescheinigung der bestandenen Prüfung
+für das Zulassungsverfahren zur Ausbildung zur Lehrperson für die Primarstufe der Universität Freiburg ein zweites Mal nicht erfüllt werden, gilt dies
+als definitiver Misserfolg.
+2
+Die von der Direktion festgelegten Modalitäten für den Wechsel des Berufsfeldes bleiben vorbehalten.
+4.6
+
+Ausstellung der Ausweise
+
+Art. 67
+Verleihung der Ausweise
+1
+Der Prüfungsausschuss nimmt die Resultate entgegen, kontrolliert und protokolliert sie. Er bestätigt offiziell den Erfolg oder Misserfolg der Kandidatinnen und Kandidaten.
+
+23
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+Der Fachmittelschulausweis, das Fachmaturitätszeugnis oder die Bescheinigung der bestandenen Prüfung für das Zulassungsverfahren zur Ausbildung
+zur Lehrperson für die Primarstufe der Universität Freiburg wird von der Direktion auf der Grundlage des Prüfungsberichts der Präsidentin oder des Präsidenten der Prüfungskommission ausgestellt.
+2
+
+Art. 68
+Formeller Ausweisinhalt
+1
+Der Fachmittelschulausweis oder das Fachmaturitätszeugnis enthält folgende Angaben:
+a) die Bezeichnung des Kantons, also die Erwähnung: «Direktion für Bildung und kulturelle Angelegenheiten des Kantons Freiburg»;
+b) die Bezeichnung der Schule, also entweder Fachmittelschule Freiburg
+oder FMS des Kollegiums des Südens;
+c) die Angabe des gewählten Berufsfeldes;
+d) gegebenenfalls einen Hinweis auf die Zweisprachigkeit des Ausweises
+mit Angabe der zweiten Sprache und der entsprechenden Fächer;
+e) die Personalien der Absolventin oder des Absolventen, also Name und
+Vorname, Geburtsdatum und Heimatort;
+f)
+die Bestätigung und Bewertung der allgemeinbildenden Fächer (Anhang 2) sowie die Bestätigung und Bewertung der berufsfeldbezogenen
+Fächer;
+g) das Thema und die Bewertung der selbstständigen Arbeit oder der
+Fachmaturitätsarbeit;
+h) den Ort und das Datum;
+i)
+die Unterschriften der Vorsteherin oder des Vorstehers der Direktion
+für Bildung und kulturelle Angelegenheiten sowie der Direktorin oder
+des Direktors der FMS;
+j)
+einen Vermerk, der bestätigt, dass der Fachmittelschulausweis oder das
+Fachmaturitätszeugnis schweizerisch anerkannt ist und dass die Ausbildung dem Anerkennungsreglement der EDK entspricht.
+2
+Die Bescheinigung der bestandenen Prüfung für das Zulassungsverfahren
+zur Ausbildung zur Lehrperson für die Primarstufe der Universität Freiburg
+enthält folgende Angaben:
+a) die Bezeichnung des Kantons, also die Erwähnung: «Direktion für Bildung und kulturelle Angelegenheiten des Kantons Freiburg»;
+b) die Bezeichnung der Schule, also entweder Fachmittelschule Freiburg
+oder FMS des Kollegiums des Südens;
+
+24
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
+c)
+d)
+e)
+f)
+
+5
+
+die Personalien der Absolventin oder des Absolventen, also Name und
+Vorname, Geburtsdatum und Heimatort;
+die Bestätigung der Bewertung der Fächer der Allgemeinbildung;
+den Ort und das Datum;
+die Unterschriften der Vorsteherin oder des Vorstehers der Direktion
+für Bildung und kulturelle Angelegenheiten sowie der Direktorin oder
+des Direktors der FMS.
+Rechtsmittel
+
+Art. 69
+Einsprache
+1
+Gegen den Entscheid der Nichtaufnahme oder der Nichtpromotion einer
+Schülerin oder eines Schülers der Fachmittelschule kann innert zehn Tagen
+nach Mitteilung bei der Direktorin oder beim Direktor der FMS schriftlich
+und begründet Einsprache erhoben werden.
+2
+Gegen verweigerte Fachmittelschulausweise, Fachmaturitätszeugnisse oder
+Bescheinigungen der bestandenen Prüfung für das Zulassungsverfahren zur
+Ausbildung zur Lehrperson für die Primarstufe der Universität Freiburg und
+den Ausschluss von den Prüfungen kann innert fünf Tagen nach Mitteilung
+der Resultate bei der Präsidentin oder beim Präsidenten der Prüfungskommission Einsprache erhoben werden. Die Einsprache muss schriftlich erfolgen
+und begründet werden.
+3
+Abgesehen von besonderen Umständen, die der Einsprecherin oder dem
+Einsprecher mitgeteilt werden müssen, fällt die Direktorin oder der Direktor
+der FMS bzw. die Präsidentin oder der Präsident der Prüfungskommission innerhalb von 20 Tagen einen neuen Entscheid und hört vorgängig die beteiligten Lehrpersonen, Vorsteherinnen oder Vorsteher bzw. Examinatorinnen und
+Examinatoren sowie Expertinnen und Experten an.
+Art. 70
+Beschwerde
+1
+Gegen den Einspracheentscheid der Direktorin oder des Direktors der FMS
+oder der Präsidentin oder des Präsidenten der Prüfungskommission kann innert zehn Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden.
+2
+Der Entscheid der Direktion kann innert 30 Tagen ab Mitteilung beim
+Kantonsgericht angefochten werden.
+
+25
+
+412.4.21
+
+Fachmittelschulausbildung - R
+
 A1
 
-ANHANG 1 – Fächer, die für die Promotion zählen (Art. 11)
+ANHANG 1 – Fächer, die für die Promotion für die
+Fachmittelschulausbildung zählen (Art. 13)
 
-Art. A1-1 Berufsfeld GESUNDHEIT
+Art. A1-1 Berufsfeld GESUNDHEIT/NATURWISSENSCHAFTEN
 1
-Die Fächer des Berufsfelds Gesundheit und deren Gewichtung sind:
+Die Fächer des Berufsfeldes Gesundheit/Naturwissenschaften und deren
+Gewichtung sind:
 Gruppen und Unterrichtsfächer
 
 1. Jahr – Gewichtung 2. Jahr – Gewichtung
@@ -479,16 +1208,6 @@ GRUPPE 1 – Sprachen
 1
 
 1
-
-GRUPPE 2 – Mathematik, Naturwissenschaften und Informatik
-10
-
-412.4.21
-
-Ausbildung an Fachmittelschulen – R
-Gruppen und Unterrichtsfächer
-
-1. Jahr – Gewichtung 2. Jahr – Gewichtung
 
 > Mathematik
 
@@ -535,6 +1254,8 @@ Gruppen und Unterrichtsfächer
 > Wirtschaft und Recht
 
 1
+
+GRUPPE 2 – Mathematik, Naturwissenschaften und Informatik
 
 GRUPPE 3 – Geistes- und Sozialwissenschaften, musische Fächer, Sport
 
@@ -554,18 +1275,27 @@ GRUPPE 3 – Geistes- und Sozialwissenschaften, musische Fächer, Sport
 
 Art. A1-2 Berufsfeld SOZIALE ARBEIT
 1
-Die Fächer und die integrierten Fächer des Berufsfelds Soziale Arbeit sowie
+Die Fächer und integrierten Fächer des Berufsfeldes Soziale Arbeit sowie
 deren Gewichtung sind:
 Gruppen und Unterrichtsfächer
 
 1. Jahr – Gewichtung 2. Jahr – Gewichtung
 
-GRUPPE 1 – Sprachen
+GRUPPE 1 - Sprachen
 > Erste Landessprache
 
 1
 
+26
+
 1
+
+412.4.21
+
+Fachmittelschulausbildung - R
+Gruppen und Unterrichtsfächer
+
+1. Jahr – Gewichtung 2. Jahr – Gewichtung
 
 > Zweite Landessprache
 
@@ -609,18 +1339,6 @@ GRUPPE 1 – Sprachen
 
 0,5**
 
-GRUPPE 2 – Mathematik, Naturwissenschaften und Informatik
-
-GRUPPE 3 – Geistes- und Sozialwissenschaften, musische Fächer, Sport
-11
-
-412.4.21
-
-Ausbildung an Fachmittelschulen – R
-Gruppen und Unterrichtsfächer
-
-1. Jahr – Gewichtung 2. Jahr – Gewichtung
-
 > Geografie
 
 1
@@ -637,14 +1355,20 @@ Gruppen und Unterrichtsfächer
 
 1
 
+GRUPPE 2 - Mathematik, Naturwissenschaften und Informatik
+
+GRUPPE 3 - Geistes- und Sozialwissenschaften, musische Fächer , Sport
+
 > Psychologie
 
 1
 
 > Soziologie
-> Bildnerisches Gestalten
 
 1
+
+> Bildnerisches Gestalten
+
 1
 
 > Musik
@@ -660,12 +1384,13 @@ Note.
 ** Physik und Informatik sind integrierte Fächer und ergeben eine gemeinsame Note.
 Art. A1-3 Berufsfeld PÄDAGOGIK
 1
-Die Fächer und die integrierten Fächer des Berufsfelds Pädagogik sowie deren Gewichtung sind:
+Die Fächer und integrierten Fächer des Berufsfeldes Pädagogik sowie deren
+Gewichtung sind:
 Gruppen und Unterrichtsfächer
 
 1. Jahr – Gewichtung 2. Jahr – Gewichtung
 
-GRUPPE 1 – Sprachen
+GRUPPE 1 - Sprachen
 > Erste Landessprache
 
 1
@@ -684,6 +1409,16 @@ GRUPPE 1 – Sprachen
 
 1
 
+27
+
+412.4.21
+
+Fachmittelschulausbildung - R
+Gruppen und Unterrichtsfächer
+
+1. Jahr – Gewichtung 2. Jahr – Gewichtung
+
+GRUPPE 2 - Mathematik, Naturwissenschaften und Informatik
 > Mathematik
 
 1
@@ -726,1015 +1461,410 @@ GRUPPE 1 – Sprachen
 
 1
 
-GRUPPE 2 – Mathematik, Naturwissenschaften und Informatik
-
-GRUPPE 3 – Geistes- und Sozialwissenschaften, musische Fächer, Sport
-
-12
-
-412.4.21
-
-Ausbildung an Fachmittelschulen – R
-Gruppen und Unterrichtsfächer
-
-1. Jahr – Gewichtung 2. Jahr – Gewichtung
-
 > Wirtschaft und Recht
 
 1
+
+GRUPPE 3 - Geistes- und Sozialwissenschaften, musische Fächer, Sport
 
 > Psychologie
 
 1
 
 > Soziologie
+
+1
+
 > Bildnerisches Gestalten
 
 1
-1
 
 > Musik
-> Sport
 
 1
+
+> Sport
+
 0
 
 0
 
 * Biologie und Chemie sind integrierte Fächer und ergeben eine gemeinsame
 Note.
-** Physik und Informatik sind integrierte Fächer und ergeben eine gemeinsame Note
+** Physik und Informatik sind integrierte Fächer und ergeben eine gemeinsame Note.
+A2
 
-13
+ANHANG 2 – Unterrichtsfächer für die Erlangung des
+Fachmittelschulausweises im 3. Jahr (Art. 49)
+
+Art. A2-1 Berufsfeld GESUNDHEIT/NATURWISSENSCHAFTEN
+1
+Die Fächer und integrierten Fächer für das Berufsfeld Gesundheit/Naturwissenschaften, die für den Fachmittelschulausweis im 3. Jahr zählen, sind:
+Unterrichtsfächer
+
+Schriftliche Prüfung Mündliche Prüfung Note im letzten Unterrichtsjahr
+
+Erste Landessprache x
+
+x
+
+x
+
+Zweite Landessprache
+
+x
+
+x
+
+x
+
+28
 
 412.4.21
 
-Ausbildung an Fachmittelschulen – R
+Fachmittelschulausbildung - R
+Unterrichtsfächer
+
+Schriftliche Prüfung Mündliche Prüfung Note im letzten Unterrichtsjahr
+
+Englisch
+
+x
+
+x
+
+x
+
+Mathematik
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Biologie
+Chemie
+
+x
+
+x
+
+Physik
+
+x
+
+Informatik
+
+x
+
+Geografie*
+
+x
+
+Geschichte*
+
+x
+
+x
+
+Psychologie**
+
+x
+
+Philosophie**
+
+x
+
+Soziologie**
+
+x
+
+Bildnerisches Gestalten
+
+x
+
+Sport
+
+0
+
+Selbstständige Arbeit
+
+x
+
+* Geografie und Geschichte sind integrierte Fächer und ergeben eine gemeinsame Note.
+** Psychologie, Philosophie und Soziologie sind integrierte Fächer und ergeben eine gemeinsame Note.
+Art. A2-2 Berufsfeld SOZIALE ARBEIT
+1
+Die Fächer und integrierten Fächer für das Berufsfeld Soziale Arbeit, die für
+den Fachmittelschulausweis im 3. Jahr zählen, sind:
+Unterrichtsfächer
+
+Schriftliche Prüfung Mündliche Prüfung Note im letzten Unterrichtsjahr
+
+Erste Landessprache x
+
+x
+
+x
+
+Zweite Landessprache
+
+x
+
+x
+
+x
+
+Englisch
+
+x
+
+x
+
+x
+
+Mathematik
+
+x
+
+x
+
+x
+
+Biologie*
+
+x
+
+Chemie*
+
+x
+
+Physik**
+
+x
+
+29
+
+412.4.21
+
+Fachmittelschulausbildung - R
+Unterrichtsfächer
+
+Schriftliche Prüfung Mündliche Prüfung Note im letzten Unterrichtsjahr
+
+Informatik**
+
+x
+
+Geografie***
+
+x
+
+Geschichte***
+
+x
+
+x
+
+Wirtschaft und Recht
+
+x
+
+x
+
+Psychologie
+
+x
+
+x
+
+Philosophie****
+
+x
+
+Soziologie****
+
+x
+
+Bildnerisches Gestalten*****
+
+x
+
+Musik*****
+
+x
+
+Theater*****
+
+x
+
+Sport
+
+0
+
+Selbstständige Arbeit
+
+x
+
+* Biologie und Chemie sind integrierte Fächer und ergeben eine gemeinsame
+Note.
+** Physik und Informatik sind integrierte Fächer und ergeben eine gemeinsame Note.
+*** Geografie und Geschichte sind integrierte Fächer und ergeben eine
+gemeinsame Note.
+**** Philosophie und Soziologie sind integrierte Fächer und ergeben eine
+gemeinsame Note.
+***** Bildnerisches Gestalten, Musik und Theater sind integrierte Fächer
+und ergeben eine gemeinsame Note.
+Art. A2-3 Berufsfeld PÄDAGOGIK
+1
+Die Fächer und integrierten Fächer für das Berufsfeld Pädagogik, die für
+den Fachmittelschulausweis im 3. Jahr zählen, sind:
+Unterrichtsfächer
+
+Schriftliche Prüfung Mündliche Prüfung Note im letzten Unterrichtsjahr
+
+Erste Landessprache x
+
+x
+
+x
+
+Zweite Landessprache
+
+x
+
+x
+
+x
+
+Englisch
+
+x
+
+x
+
+x
+
+Mathematik
+
+x
+
+x
+
+x
+
+30
+
+412.4.21
+
+Fachmittelschulausbildung - R
+Unterrichtsfächer
+
+Schriftliche Prüfung Mündliche Prüfung Note im letzten Unterrichtsjahr
+
+Biologie*
+
+x
+
+Chemie*
+
+x
+
+Physik**
+
+x
+
+Informatik**
+
+x
+
+Geografie
+
+x
+
+Geschichte
+Psychologie
+
+x
+x
+
+x
+x
+
+Philosophie***
+
+x
+
+Soziologie***
+
+x
+
+Bildnerisches Gestalten****
+
+x
+
+Musik****
+
+x
+
+x
+
+Theater****
+
+x
+
+Sport
+
+0
+
+Selbstständige Arbeit
+
+x
+
+* Biologie und Chemie sind integrierte Fächer und ergeben eine gemeinsame
+Note.
+** Physik und Informatik sind integrierte Fächer und ergeben eine gemeinsame Note.
+*** Philosophie und Soziologie sind integrierte Fächer und ergeben eine
+gemeinsame Note.
+**** Bildnerisches Gestalten, Musik und Theater sind integrierte Fächer und
+ergeben eine gemeinsame Note.
+
+31
+
+412.4.21
+
+Fachmittelschulausbildung - R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-10.06.2008
-03.11.2008
-18.12.2012
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
+23.06.2025
 
 Berührtes Element
 Erlass
-Art. 24
-Art. 4
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Art. 5 Abs. 1, a)
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 6 Abs. 2, a)
-Art. 6 Abs. 2, a), 1.
-Art. 6 Abs. 2, a), 2.
-Art. 6 Abs. 2, b)
-Art. 6 Abs. 2, b), 1.
-Art. 6 Abs. 2, b), 2.
-Art. 6 Abs. 2, d)
-Art. 6 Abs. 3
-Art. 6 Abs. 3, b)
-Art. 6 Abs. 3, b), 1.
-Art. 6 Abs. 3, b), 2.
-Art. 6 Abs. 3, b), 3.
-Art. 6 Abs. 3, b), 4.
-Art. 6 Abs. 3, c)
-Art. 6 Abs. 3, d)
-Art. 6 Abs. 3, e)
-Art. 6 Abs. 4
-Art. 6 Abs. 4, a)
-Art. 6 Abs. 4, a), 1.
-Art. 6 Abs. 4, a), 2.
-Art. 6 Abs. 4, a), 3.
-Art. 6 Abs. 4, b)
-Art. 6 Abs. 4, b), 1.
-Art. 6 Abs. 4, b), 2.
-Art. 6 Abs. 4, b), 3.
-Art. 6 Abs. 4, b), 4.
-Art. 6 Abs. 4, c)
-Art. 6 Abs. 4, d)
-Art. 6 Abs. 4, e)
-Art. 6 Abs. 4, f)
-Art. 6 Abs. 5
-Art. 6 Abs. 5, a)
-Art. 6 Abs. 5, b)
-Art. 6 Abs. 5, c)
-Art. 6 Abs. 6
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 8 Abs. 1
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
 
-14
-
-Inkrafttreten
-01.03.2008
-01.01.2009
-01.01.2013
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-
-Quelle (ASF seit 2002)
-2008_059
-2008_123
-2012_129
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-
-412.4.21
-
-Ausbildung an Fachmittelschulen – R
-Beschluss
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-04.03.2022
-
-Berührtes Element
-Art. 9
-Art. 9 Abs. 1
-Art. 9 Abs. 2
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 1, a)
-Art. 11 Abs. 1, b)
-Art. 11 Abs. 1, c)
-Art. 11 Abs. 1, d)
-Art. 11 Abs. 1, e)
-Art. 11 Abs. 1, f)
-Art. 11 Abs. 1, g)
-Art. 11 Abs. 1, h)
-Art. 11 Abs. 1, i)
-Art. 11 Abs. 1, j)
-Art. 11 Abs. 1, k)
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 12 Abs. 3
-Art. 13 Abs. 2
-Art. 14 Abs. 1, a)
-Art. 14 Abs. 1, b)
-Art. 14 Abs. 1, c)
-Art. 14 Abs. 1, d)
-Art. 14 Abs. 1, e)
-Art. 14 Abs. 2
-Art. 15 Abs. 1
-Art. 17 Abs. 2
-Art. 17a
-Art. 18
-Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 24 Abs. 1
-Art. 24a
-Abschnitt A1
-Art. A1-1
-Art. A1-2
-Art. A1-3
-Art. 3 Abs. 2
-
-Änderungstyp
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-
-Inkrafttreten
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.02.2022
-
-Quelle (ASF seit 2002)
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2022_026
-
-Inkrafttreten
-01.03.2008
-01.08.2020
-01.08.2020
-01.08.2020
-01.02.2022
-
-Quelle (ASF seit 2002)
-2008_059
-2020_003
-2020_003
-2020_003
-2022_026
+Inkrafttreten Quelle (ASF seit 2002)
+01.08.2025
+2025_044
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Art. 3 Abs. 1
-Art. 3 Abs. 2
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
 
 Beschluss
-10.06.2008
-07.01.2020
-07.01.2020
-07.01.2020
-04.03.2022
+23.06.2025
 
-15
+32
 
-412.4.21
-
-Ausbildung an Fachmittelschulen – R
-Berührtes Element
-Art. 4
-Art. 4 Abs. 1
-Art. 5 Abs. 1, a)
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 6 Abs. 2, a)
-Art. 6 Abs. 2, a), 1.
-Art. 6 Abs. 2, a), 2.
-Art. 6 Abs. 2, b)
-Art. 6 Abs. 2, b), 1.
-Art. 6 Abs. 2, b), 2.
-Art. 6 Abs. 2, d)
-Art. 6 Abs. 3
-Art. 6 Abs. 3, b)
-Art. 6 Abs. 3, b), 1.
-Art. 6 Abs. 3, b), 2.
-Art. 6 Abs. 3, b), 3.
-Art. 6 Abs. 3, b), 4.
-Art. 6 Abs. 3, c)
-Art. 6 Abs. 3, d)
-Art. 6 Abs. 3, e)
-Art. 6 Abs. 4
-Art. 6 Abs. 4, a)
-Art. 6 Abs. 4, a), 1.
-Art. 6 Abs. 4, a), 2.
-Art. 6 Abs. 4, a), 3.
-Art. 6 Abs. 4, b)
-Art. 6 Abs. 4, b), 1.
-Art. 6 Abs. 4, b), 2.
-Art. 6 Abs. 4, b), 3.
-Art. 6 Abs. 4, b), 4.
-Art. 6 Abs. 4, c)
-Art. 6 Abs. 4, d)
-Art. 6 Abs. 4, e)
-Art. 6 Abs. 4, f)
-Art. 6 Abs. 5
-Art. 6 Abs. 5, a)
-Art. 6 Abs. 5, b)
-Art. 6 Abs. 5, c)
-Art. 6 Abs. 6
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 8 Abs. 1
-Art. 9
-Art. 9 Abs. 1
-Art. 9 Abs. 2
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 1, a)
-Art. 11 Abs. 1, b)
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-
-Beschluss
-18.12.2012
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-
-16
-
-Inkrafttreten
-01.01.2013
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-
-Quelle (ASF seit 2002)
-2012_129
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-
-412.4.21
-
-Ausbildung an Fachmittelschulen – R
-Berührtes Element
-Art. 11 Abs. 1, c)
-Art. 11 Abs. 1, d)
-Art. 11 Abs. 1, e)
-Art. 11 Abs. 1, f)
-Art. 11 Abs. 1, g)
-Art. 11 Abs. 1, h)
-Art. 11 Abs. 1, i)
-Art. 11 Abs. 1, j)
-Art. 11 Abs. 1, k)
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 12 Abs. 3
-Art. 13 Abs. 2
-Art. 14 Abs. 1, a)
-Art. 14 Abs. 1, b)
-Art. 14 Abs. 1, c)
-Art. 14 Abs. 1, d)
-Art. 14 Abs. 1, e)
-Art. 14 Abs. 2
-Art. 15 Abs. 1
-Art. 17 Abs. 2
-Art. 17a
-Art. 18
-Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 24
-Art. 24 Abs. 1
-Art. 24a
-Abschnitt A1
-Art. A1-1
-Art. A1-2
-Art. A1-3
-
-Änderungstyp
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Beschluss
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-03.11.2008
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-
-17
-
-Inkrafttreten
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.01.2009
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-
-Quelle (ASF seit 2002)
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2008_123
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
+Inkrafttreten Quelle (ASF seit 2002)
+01.08.2025
+2025_044

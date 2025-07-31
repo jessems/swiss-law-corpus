@@ -1,469 +1,1192 @@
 ---
 jurisdiction: "FR"
 number: "412.4.21"
-title: "Reglement über die Ausbildung an Fachmittelschulen"
+title: "Reglement über die Fachmittelschulausbildung"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220530/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254776/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6312"
 format: "pdf"
 ---
 
 412.4.21
-Règlement concernant les études en écoles de culture
-générale (RECG)
-du 10.06.2008 (version entrée en vigueur le 01.02.2022)
+Règlement sur la formation en école de culture générale
+(RECG)
+du 23.06.2025 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi du 11 avril 1991 sur l'enseignement secondaire supérieur (LESS);
-Vu l'article 14 du règlement du 27 juin 1995 sur l'enseignement secondaire
-supérieur (RESS);
-Vu le règlement du 12 juin 2003 de la Conférence suisse des Directeurs cantonaux de l'instruction publique (CDIP) concernant la reconnaissance des certificats délivrés par les écoles de culture générale;
-Vu le plan d'études cadre pour les écoles de culture générale du 9 septembre
-2004 de la Conférence suisse des Directeurs cantonaux de l'instruction publique (CDIP);
-Sur la proposition de la Direction de l'instruction publique, de la culture et du
-sport,
+Vu la loi du 11 décembre 2018 sur l'enseignement secondaire supérieur
+(LESS), notamment son article 12;
+Vu le règlement du 26 mai 2021 sur l'enseignement secondaire supérieur
+(RESS), notamment son article 4;
+Vu le règlement du 25 octobre 2018 de la Conférence suisse des directeurs
+cantonaux de l'instruction publique (CDIP) concernant la reconnaissance des
+certificats délivrés par les écoles de culture générale;
+Vu le plan d'études cadre pour les écoles de culture générale du 25 octobre
+2018 de la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP);
+Sur la proposition de la Direction de la formation et des affaires culturelles,
 
 Arrête:
-1 But et champ d'application
-Art. 1
 1
-Le présent règlement fixe les dispositions régissant les études dans les
-écoles de culture générale (ci-après: ECG) du canton, à savoir l'Ecole de
-culture générale de Fribourg (ci-après: ECGF) et l'ECG du Collège du Sud, à
-Bulle.
+
+Dispositions générales
+
+Art. 1
+But et champ d'application
+1
+Le présent règlement régit les études et les examens dans les écoles de
+culture générale (ci-après: ECG) du canton, à savoir l'Ecole de culture générale de Fribourg (ci-après: ECGF) et l'ECG du Collège du Sud, à Bulle, en
+vue de l'obtention:
+a) du certificat d'école de culture générale;
+b) du certificat de maturité spécialisée;
+c) de l'attestation de réussite de l'examen permettant l'accès à la procédure
+d'admission à la formation en enseignement primaire de l'Université de
+Fribourg.
 2
-Il concerne trois domaines professionnels d'études: le domaine santé, le domaine travail social et le domaine pédagogie.
-3
-Il a pour but de créer, dans le respect et la tolérance réciproques, les relations humaines et les conditions de travail les meilleures.
+Il concerne trois domaines professionnels d'études: le domaine Santé/
+Sciences expérimentales, le domaine Travail social et le domaine Pédagogie.
 
 1
 
 412.4.21
 
-Etudes en écoles de culture générale – R
+Formation en école de culture générale - R
 
-2
-
-Admission et répartition des élèves
+La situation particulière du Gymnase intercantonal de la Broye (art. 8 al. 2)
+est réservée.
+3
 
 Art. 2
-Conditions d'admission et de passage
+Formation bilingue
 1
-Sont admissibles les élèves qui satisfont aux conditions prévues par les dispositions particulières d'admission et de passage des écoles du cycle d'orientation aux écoles secondaires du deuxième degré.
+La Direction de la formation et des affaires culturelles (ci-après: la Direction) fixe les conditions d'admission à la formation bilingue et les modalités
+d'obtention du certificat bilingue d'école de culture générale et de maturité
+spécialisée.
 2
-Les élèves provenant d'écoles publiques d'autres cantons peuvent être admis
-s'ils ou si elles remplissent les conditions de passage dans les classes ana logues de leur canton, sous réserve de rattrapages éventuels.
-3
-L'admission d'élèves provenant d'écoles privées est soumise à la condition
-de la réussite d'un examen d'admission, sous réserve de convention particulière.
-4
-L'admission d'élèves dont les parents ne sont pas domiciliés dans le canton
-peut être prononcée si elle ne provoque pas l'ouverture d'une classe. Les
-conventions particulières sont réservées.
+
+Admission et lieux de formation
+
 Art. 3
-Demandes
+Admission – Etudes de culture générale
+1
+Les conditions d'admission aux études de culture générale sont fixées par la
+Direction (art. 31 al. 4 LESS 1)).
+Art. 4
+Admission – Maturité spécialisée
+1
+Sont admissibles à la maturité spécialisée les personnes titulaires d'un certificat d'école de culture générale du domaine professionnel correspondant.
+Pour être admis dans un autre domaine professionnel, la troisième année
+ECG doit être répétée dans le domaine professionnel souhaité. La Direction
+en fixe les modalités.
+2
+Les personnes candidates à la maturité spécialisée qui n'ont pas encore obtenu leur certificat à l'échéance du délai d'inscription, fixé par le Service de
+l'enseignement secondaire du deuxième degré (ci-après: le Service), sont admissibles sous réserve de l'obtention du titre requis.
+3
+Le certificat de maturité spécialisée s'acquiert en règle générale directement
+après l'obtention du certificat d'école de culture générale. Une interruption de
+trois ans au maximum pour justes motifs après le certificat d'école de culture
+générale est admissible.
+Art. 5
+Admission – Formation à l'examen complémentaire
+1
+Sont admissibles à la formation à l'examen complémentaire permettant l'accès à la procédure d'admission à la formation en enseignement primaire de
+l'Université de Fribourg (ci-après: formation à l'examen complémentaire):
+a) les personnes titulaires d'un diplôme d'une ECG reconnue par la CDIP,
+obtenu avant le 31 décembre 2009;
+b) les personnes titulaires d'un diplôme d'une école de degré diplôme reconnue par la CDIP, obtenu après une formation de trois ans;
+1)
+
+RSF 412.0.1
+
+2
+
+412.4.21
+
+Formation en école de culture générale - R
+
+c)
+
+les personnes titulaires d'un diplôme d'une école supérieure de commerce reconnue par la CDIP;
+d) les personnes titulaires d'un certificat fédéral de maturité professionnelle reconnu par la Confédération;
+e) les personnes titulaires d'un certificat obtenu après une formation professionnelle reconnue d'au moins trois ans et suivie d'une activité professionnelle de plusieurs années.
+2
+Les personnes ayant subi un échec définitif au terme d'une formation semblable effectuée dans une autre institution du degré secondaire supérieur ne
+sont pas admissibles à la formation à l'examen complémentaire.
+3
+Les personnes candidates à la formation à l'examen complémentaire qui
+n'ont pas obtenu l'un des titres requis à l'échéance du délai d'inscription sont
+admissibles sous réserve de son obtention avant le début de la formation.
+Art. 6
+Admission – Demandes
 1
 Les demandes d'admission sont adressées à la direction de l'ECG concernée.
 2
 Les indications relatives aux demandes d'admission, notamment le délai
-d'inscription, sont publiées dans la Feuille officielle, en janvier, par la Direction de la formation et des affaires culturelles (ci-après: la Direction).
-Art. 4
-Décision
+d'inscription, sont publiées sur le site internet du Service.
+Art. 7
+Admission – Décision
 1
-Le directeur ou la directrice de l'ECGF ou le recteur ou la rectrice du Collège du Sud a compétence pour décider de l'admission des élèves.
+Le directeur ou la directrice de l'ECG a compétence pour décider de l'admission des élèves.
 2
-Ils communiquent aux parents, au représentant ou à la représentante légal-e
-ou à la personne candidate majeure la décision d'admission ou de non-admission avec, en cas d'admission, l'indication du domaine auquel appartiendra
-l'élève.
-Art. 5
-Répartition
+Il ou elle communique aux parents, au représentant ou à la représentante légal-e ou à la personne candidate majeure la décision d'admission ou de nonadmission avec, en cas d'admission, l'indication du domaine professionnel auquel appartiendra l'élève.
+Art. 8
+Lieux de formation
 1
 Les élèves admis sont répartis de la manière suivante entre les établissements scolaires de type ECG:
 a) les élèves de la partie sud du canton fréquentent en principe l'ECG du
 Collège du Sud où l'enseignement est donné en français;
 b) les autres élèves fréquentent l'ECGF où l'enseignement est donné dans
 les deux langues officielles du canton.
-
 2
-
-412.4.21
-
-Etudes en écoles de culture générale – R
-
 Les élèves domiciliés dans l'aire de recrutement du Gymnase intercantonal
-de la Broye (GYB) fréquentent l'Ecole de commerce et de culture générale de
-cet établissement. Le présent règlement ne leur est pas applicable.
-2
+de la Broye (GYB) fréquentent cet établissement. Le présent règlement ne
+leur est pas applicable.
 
 3
 
-Plan d'études
+412.4.21
 
-Art. 6
+Formation en école de culture générale - R
+
+La maturité spécialisée a lieu dans les ECG du canton, à l'exception des modules dispensés par la Haute école de santé Fribourg ou par la Haute école
+d'ingénierie et d'architecture Fribourg pour le domaine professionnel Santé/
+Sciences expérimentales et des expériences pratiques effectuées en institution
+ou en entreprise pour le domaine professionnel Santé/Sciences expérimentales ou pour le domaine professionnel Travail social.
+4
+En fonction des effectifs, une filière de maturité spécialisée ou la formation
+à l'examen complémentaire peut être proposée dans seulement une des ECG
+cantonales.
+3
+
+3
+
+Etudes
+
+3.1
+
+Etudes de culture générale
+
+3.1.1
+
+Contenu de la formation
+
+Art. 9
 Disciplines d'enseignement
 1
 Le plan d'études des ECG comprend des disciplines et des disciplines intégrées (plusieurs disciplines comptant pour une seule note) réparties en cinq
-domaines d'études.
-2
-Le domaine d'études des langues comprend les disciplines suivantes:
-a) la première langue nationale (langue 1), qui est la langue d'enseignement et qui peut être soit le français, soit l'allemand;
+domaines d'études:
+a) le domaine d'études des langues qui comprend les disciplines suivantes:
 1.
-…
+la première langue nationale (langue 1), qui est la langue d'enseignement et qui peut être soit le français, soit l'allemand;
 2.
-…
-b) une deuxième langue nationale (langue 2), qui peut être soit l'allemand,
-soit le français;
-1.
-…
-2.
-…
-c) l'anglais (langue 3);
-d) …
-3
-Le domaine d'études des mathématiques, des sciences expérimentales et de
-l'informatique comprend les disciplines suivantes:
-a) les mathématiques;
-b) la biologie;
-1.
-…
-2.
-…
+une deuxième langue nationale (langue 2), qui peut être soit l'allemand, soit le français;
 3.
-…
+l'anglais (langue 3).
+b) le domaine d'études des mathématiques, des sciences expérimentales et
+de l'informatique qui comprend les disciplines suivantes:
+1.
+les mathématiques;
+2.
+la biologie;
+3.
+la chimie;
 4.
-…
-c) la chimie;
-d) la physique;
-e) l'informatique.
-
-3
+la physique;
+5.
+l'informatique.
+c) le domaine d'études des sciences humaines et sociales qui comprend les
+disciplines suivantes:
+1.
+la géographie;
+2.
+l'histoire;
+4
 
 412.4.21
 
-Etudes en écoles de culture générale – R
+Formation en école de culture générale - R
 
-Le domaine d'études des sciences humaines et sociales comprend les disciplines suivantes:
-a) la géographie;
-1.
-…
-2.
-…
+d)
+
+e)
+
 3.
-…
-b) l'histoire;
-1.
-…
-2.
-…
-3.
-…
+l'économie et le droit;
 4.
-…
-c) l'économie et le droit;
-d) la psychologie;
-e) la philosophie;
-f)
+la psychologie;
+5.
+la philosophie;
+6.
 la sociologie.
-5
-Le domaine d'études des disciplines artistiques comprend les disciplines suivantes:
-a) les arts visuels;
-b) la musique;
-c) le théâtre.
-6
-Le domaine d'étude du sport comprend l'éducation physique.
-4
+le domaine d'études des disciplines artistiques qui comprend les disciplines suivantes:
+1.
+les arts visuels;
+2.
+la musique;
+3.
+le théâtre.
+le domaine d'étude du sport.
 
-Art. 7
+Art. 10
 Enseignement en relation avec le domaine professionnel
 1
-La Direction fixe le nombre d'unités d'enseignement par degré et par domaine professionnel dans la grille horaire hebdomadaire.
+L'enseignement en relation avec le domaine professionnel permet aux élèves
+d'acquérir les connaissances nécessaires à celui-ci, de se pencher sur les différentes facettes de la vie professionnelle, de se familiariser avec les problématiques typiques de la profession et de faire leurs premières expériences
+concrètes dans l'exercice de celle-ci.
 2
-…
+Il comprend essentiellement des disciplines ciblées que les élèves doivent
+suivre en fonction du domaine choisi.
 3
-…
-Art. 8
+La Direction fixe le nombre d'unités d'enseignement par degré et par domaine professionnel dans la grille horaire hebdomadaire en respectant les dispositions de l'article 7 du règlement de la CDIP du 25 octobre 2018 concernant la reconnaissance des certificats délivrés par les écoles de culture générale.
+Art. 11
 Travail personnel
 1
-Le travail personnel permet à l'élève de démontrer sa capacité à résoudre et
-à présenter de façon autonome des tâches complexes dans le domaine professionnel choisi.
+Au cours des deux années qui précèdent l'examen final, chaque personne
+candidate doit effectuer un travail autonome d'une certaine importance, démontrant sa capacité à résoudre et à présenter des tâches complexes dans le
+domaine professionnel choisi. Il est constitué d'un document écrit et d'une
+présentation orale faite devant un jury composé de deux membres.
 2
-Les conditions relatives à l'évaluation de ce travail personnel sont fixées
-dans la réglementation concernant les examens.
+La note finale du travail personnel tient compte du travail écrit et de la présentation orale; elle compte pour l'obtention du certificat d'école de culture
+générale.
+3
+Les modalités de la réalisation et de l'évaluation du travail personnel sont
+fixées par le Service.
 
-4
+5
 
 412.4.21
 
-Etudes en écoles de culture générale – R
+Formation en école de culture générale - R
 
-Art. 9
+Art. 12
 Cours facultatifs
 1
-Le directeur ou la directrice ou le recteur ou la rectrice décide de l'organisation de cours facultatifs.
+Le directeur ou la directrice de l'ECG décide de l'organisation de cours facultatifs.
 2
 La note obtenue apparaît dans le bulletin scolaire mais ne compte pas pour
 la promotion.
-Art. 10
-Artistes et sportifs de haut niveau
-1
-Pour les artistes de talent ainsi que les sportifs et sportives d'élite, des mesures permettant de mieux concilier la pratique d'activités artistiques et sportives de haut niveau avec les études sont prises par le directeur ou la directrice de l'établissement scolaire concerné, conformément aux directives de la
-Direction.
-4
+3.1.2
 
-Promotion dans l'enseignement de culture générale
+Promotion
 
-Art. 11
+Art. 13
 Disciplines déterminantes pour la promotion
 1
 Les disciplines et les disciplines intégrées ainsi que leur pondération figurent dans l'Annexe 1.
-a) …
-b) …
-c) …
-d) …
-e) …
-f)
-…
-g) …
-h) …
-i)
-…
-j)
-…
-k) …
 2
 Les notes des disciplines intégrées correspondent à la moyenne, arrondie au
 demi, des notes de chaque discipline exprimées au dixième.
 3
 Le sport fait l'objet d'une note figurant dans le bulletin mais ne comptant ni
 pour la promotion ni pour la moyenne de toutes les notes de certificat.
-4
-…
-
-5
-
-412.4.21
-
-Etudes en écoles de culture générale – R
-
-Art. 12
+Art. 14
 Evaluation
 1
 Les performances et le travail de l'élève sont évalués de façon continue au
-moyen de notes, qui peuvent être fractionnées en dixièmes. La meilleure note
-est 6 (très bien), la plus mauvaise 1 (très faible).
+moyen de notes, qui peuvent être fractionnées en dixièmes, conformément à
+l'échelle de notation prévue à l'article 60 al. 1 RESS 2).
 2
-Les notes égales ou supérieures à 4,0 sont suffisantes; les notes inférieures à
-4,0 sont insuffisantes.
-3
-Les disciplines mentionnées à l'article 6 du présent règlement font l'objet
+Les disciplines mentionnées à l'article 9 du présent règlement font l'objet
 d'une évaluation notée.
-Art. 13
+Art. 15
 Bulletins de notes annuel et semestriel
 1
 Dans chaque discipline, la note annuelle est la moyenne établie sur l'ensemble des résultats obtenus par l'élève au cours de l'année. Elle est exprimée
 en points ou en demi-points.
 2
-…
-3
 Pour la promotion annuelle, une note est attribuée à chaque discipline enseignée.
-4
+3
 Chaque établissement scolaire délivre un bulletin de notes semestriel et un
 bulletin de notes annuel.
-Art. 14
-Conditions de promotion
-1
-La promotion en fin de première et de deuxième année au degré supérieur
-est obtenue si:
-a) la moyenne générale de toutes les disciplines et disciplines intégrées est
-de 4,00 au minimum;
-b) la moyenne de chacun des trois groupes suivants, arrondie au dixième,
-est de 4,0 au minimum: le groupe 1 est composé des disciplines du domaine d'études langues, le groupe 2 de celles du domaine d'études mathématiques, sciences expérimentales et informatique et le groupe 3 des
-disciplines des autres domaines d'études;
-c) l'élève n'a pas, dans l'ensemble des notes comptant pour la moyenne générale, plus de trois notes inférieures à 4,0;
-d) la somme des écarts vers le bas par rapport à la note 4,0 n'est pas supérieure à 2,5 points;
-e) l'élève n'a pas, dans l'ensemble des notes comptant pour la moyenne générale, une note inférieure à 2,0.
-2
-…
+
+2)
+
+RSF 412.0.11
 
 6
 
 412.4.21
 
-Etudes en écoles de culture générale – R
+Formation en école de culture générale - R
 
-Art. 15
+Art. 16
+Conditions de promotion
+1
+La promotion en fin de première et de deuxième année au degré supérieur
+est obtenue si, dans l'ensemble des notes comptant pour la moyenne générale,
+les conditions cumulatives suivantes sont remplies:
+a) la moyenne générale des notes de toutes les disciplines et disciplines intégrées est de 4,00 au minimum;
+b) la moyenne des notes de chacun des trois groupes suivants, arrondie au
+dixième, est de 4,0 au minimum: le groupe 1 est composé des disciplines du domaine d'études langues, le groupe 2 de celles du domaine
+d'études mathématiques, sciences expérimentales et informatique et le
+groupe 3 des disciplines des autres domaines d'études;
+c) l'élève n'a pas plus de trois notes inférieures à 4,0;
+d) la somme des écarts vers le bas par rapport à la note 4,0 n'est pas supérieure à 2,5 points;
+e) l'élève n'a pas une note inférieure à 2,0.
+Art. 17
 Pouvoir de décision
 1
 En fin d'année scolaire, après délibérations des enseignants et enseignantes
-de la classe, le directeur ou la directrice ou le recteur ou la rectrice décide de
-la promotion ou de la non-promotion de l'élève.
-Art. 16
+de la classe, le directeur ou la directrice de l'ECG décide de la promotion ou
+de la non-promotion de l'élève.
+Art. 18
 Circonstances exceptionnelles
 1
-Le directeur ou la directrice ou le recteur ou la rectrice peut accorder la promotion lorsque, pour cause de maladie ou d'accident ou en raison de circonstances indépendantes de la volonté de l'élève, les résultats ne répondraient pas
-aux conditions prévues à l'article 14.
-Art. 17
-Redoublement d'une classe
+Le directeur ou la directrice de l'ECG peut accorder la promotion lorsque,
+pour cause de maladie ou d'accident ou en raison de circonstances indépendantes de la volonté de l'élève, les résultats ne répondraient pas aux conditions prévues à l'article 16.
+Art. 19
+Répétition d'une classe
 1
-L'élève ne peut redoubler un degré d'études qu'une fois. Il ne peut redoubler
-deux degrés successifs. Toutefois, lorsque l'élève a échoué aux examens finals, le redoublement du dernier degré est possible, même si l'avant-dernier
-degré a déjà été répété.
+L'élève ne peut répéter un degré d'études qu'une fois. Il ne peut répéter deux
+degrés successifs. Toutefois, lorsque l'élève a échoué aux examens finals, la
+répétition de l'entier du dernier degré est possible, même si l'avant-dernier degré a déjà été répété.
 2
-…
-3
-Le directeur ou la directrice ou le recteur ou la rectrice statue sur les cas de
-force majeure causés, notamment, par la maladie ou un accident.
-Art. 17a Echec définitif
-1
-L'élève est en échec définitif:
-a) si, à la fin du premier semestre de la première année d'études, la
-moyenne générale ou la moyenne d'un groupe, au sens de l'article 14
-al. 1 let. b, est inférieure à 3,25;
-b) si, en fin d'année scolaire, la moyenne générale ou la moyenne d'un
-groupe, au sens de l'article 14 al. 1 let. b, est inférieure à 3,50;
-c) si, à la fin du premier semestre de l'année de redoublement, les conditions de promotion ne sont pas remplies, sous réserve de l'article 17
-al. 1, 2e phr.
-Art. 18
-Changement de domaine professionnel
-1
-Sauf circonstances exceptionnelles, l'élève qui désire changer de domaine
-professionnel ne peut le faire qu'au terme d'une année scolaire.
+Le directeur ou la directrice de l'ECG statue sur les cas de force majeure
+causés, notamment, par la maladie ou un accident.
 
 7
 
 412.4.21
 
-Etudes en écoles de culture générale – R
+Formation en école de culture générale - R
 
-Pour une admission en formation de maturité spécialisée, l'élève doit avoir
-obtenu le certificat ECG dans le domaine professionnel correspondant. Pour
-une inscription dans une autre maturité spécialisée, l'élève doit obtenir un
-nouveau certificat ECG dans le domaine professionnel correspondant; les
-notes des branches de la formation générale supérieures ou égales à 5,0, obtenues avec le premier certificat ECG, sont acquises.
-2
-
-5
-
-Autonomie et responsabilité
-
-Art. 19
-Comportement des élèves
-1
-Les établissements scolaires et les études de culture générale sont organisés
-de façon à promouvoir l'autonomie des élèves et leur sens des responsabilités
-et de la solidarité. Une attention particulière est portée à leur capacité de tra vailler en groupe.
-2
-Dans cet esprit, chaque élève prend une part active à la vie de l'école, favorise le maintien d'un climat propice à l'étude et assume ses responsabilités en
-travaillant avec sérieux et régularité.
-3
-Chaque élève s'engage à adopter un comportement conforme au respect de
-sa personne, au respect d'autrui et au respect de l'environnement.
-4
-L'indiscipline, l'absentéisme injustifié et la tricherie sont sanctionnés.
 Art. 20
-Règlement interne
+Echec définitif
 1
-Chaque établissement scolaire édicte, sous réserve de l'approbation de la Direction, un règlement interne.
-6 Stages
+L'élève est en échec définitif:
+a) si, à la fin du premier semestre de la première année d'études, la
+moyenne générale ou la moyenne d'un groupe, au sens de l'article 16 al.
+1 let. b, est inférieure à 3,25;
+b) si, en fin d'année scolaire, la moyenne générale ou la moyenne d'un
+groupe, au sens de l'article 16 al. 1 let. b, est inférieure à 3,50;
+c) si, à la fin du premier semestre de l'année de répétition, les conditions
+de promotion ne sont pas remplies, sous réserve de l'article 19 al. 1, 3 e
+phrase.
 Art. 21
+Changement de domaine professionnel
+1
+Sauf circonstances exceptionnelles, l'élève qui désire changer de domaine
+professionnel ne peut le faire qu'au terme d'une année scolaire.
+2
+La Direction en fixe les modalités.
+3.1.3
+
+Stages
+
+Art. 22
+Stage extrascolaire obligatoire
 1
 Un stage pratique obligatoire extrascolaire de deux semaines au minimum,
 sous la responsabilité d'un ou d'une professionnel-le qualifié-e, consolide les
 compétences personnelles et sociales de l'élève et lui permet d'orienter ou
 d'étayer le choix de sa profession.
-7
+3.2
 
-Vente de marchandises et publications
+Maturité spécialisée
 
-Art. 22
-Autorisations
+Art. 23
+Objectif
 1
-La vente de marchandises, la diffusion d'écrits et la pose d'affiches, par des
-élèves, par des personnes enseignant dans l'établissement scolaire ou par des
-tiers, sont soumises à une autorisation préalable du directeur ou de la directrice ou du recteur ou de la rectrice.
+L'objectif de la maturité spécialisée est d'étendre les connaissances acquises
+durant la formation clôturée par le certificat d'école de culture générale, de
+développer les compétences sociales et de poursuivre le développement personnel à travers une formation complémentaire, à savoir en particulier:
+a) se faire une idée plus précise du monde du travail correspondant au domaine professionnel choisi;
+b) acquérir des connaissances de base et des expériences pratiques sur les
+relations humaines et sur les thèmes traités;
+c) recueillir des expériences sur les problématiques interdisciplinaires fréquentes en matière d'organisation, d'administration et de travail
+d'équipe;
+
 8
 
 412.4.21
 
-Etudes en écoles de culture générale – R
+Formation en école de culture générale - R
 
-Toute publication, distribuée ou affichée, doit être nommément signée par
-son ou ses auteur-e-s. Elle ne doit présenter aucun caractère injurieux, calomnieux ou diffamatoire.
+d)
+e)
+f)
+
+évoluer en se confrontant à des situations exigeantes et complexes et
+apprendre à connaître ses réactions dans de telles situations;
+établir des liens entre le savoir théorique acquis et des situations
+concrètes de travail observées;
+pour le domaine professionnel Pédagogie, approfondir les disciplines de
+formation générale qui entrent en compte dans les études pédagogiques
+supérieures.
+
+Art. 24
+Plans d'études
+1
+La Direction adopte un plan d'études cantonal, qui se base sur le plan
+d'études cadre pour les écoles de culture générale de la CDIP.
+Art. 25
+
+Contenu de la maturité spécialisée domaine professionnel
+Santé/Sciences expérimentales
+1
+La formation d'une année comprend:
+a) pour le domaine professionnel Santé/Sciences expérimentales, spécialisation Santé, pour lequel les ECG collaborent avec la Haute école de
+santé Fribourg sous la forme d'un mandat de prestation:
+1.
+14 semaines de bases théoriques et préparation aux stages, dont 10
+semaines de cours pratiques, permettant aux personnes candidates
+l'acquisition de prérequis théoriques et de compétences pratiques;
+2.
+8 semaines de pratique professionnelle et approche du monde du
+travail dans des organisations et institutions socio-sanitaires (stage
+spécifique);
+3.
+6 semaines pratiques dans le monde du travail au sens large (stage
+non spécifique) encadrées et évaluées selon des modalités fixées
+par le Service;
+4.
+4 semaines de travail de maturité spécialisée;
+b) pour le domaine professionnel Santé/Sciences expérimentales, spécialisation Sciences expérimentales, pour lequel les ECG collaborent avec la
+Haute école d'ingénierie et d'architecture Fribourg sous la forme d'un
+mandat de prestation:
+1.
+6 semaines de préparation au stage, à la Haute école d'ingénierie
+et d'architecture Fribourg;
+2.
+26 semaines de pratique professionnelle et approche du monde du
+travail dans des entreprises et institutions du domaine des sciences
+expérimentales encadrées et évaluées selon des modalités fixées
+par le Service;
+3.
+4 semaines de travail de maturité spécialisée.
+9
+
+412.4.21
+
+Formation en école de culture générale - R
+
+Art. 26
+
+Contenu de la maturité spécialisée domaine professionnel Travail
+social
+1
+La formation d'une année comprend une expérience pratique de 40 semaines
+dont au moins 24 semaines spécifiques dans des institutions du domaine social ou éducatif encadrées et évaluées selon des modalités fixées par le Service durant laquelle un travail de maturité spécialisée est élaboré
+Art. 27
+
+Contenu de la maturité spécialisée domaine professionnel Pédagogie
+1
+La formation d'une année comprend des cours de langues, de mathématiques, de sciences expérimentales, de sciences humaines, d'arts et de sport et
+l'élaboration d'un travail de maturité spécialisée. Le programme de formation
+se base sur les directives concernant les prestations complémentaires requises
+pour l'obtention de la maturité spécialisée, orientation pédagogie, qui constituent une annexe au règlement de reconnaissance de la CDIP.
+Art. 28
+Travail de maturité spécialisée
+1
+Le travail de maturité spécialisée porte:
+a) dans le domaine professionnel Santé/Sciences expérimentales: sur une
+question en relation avec le domaine professionnel et l'expérience pratique spécifique;
+b) dans le domaine professionnel Travail social: sur une question en relation avec le domaine professionnel et l'expérience pratique spécifique
+en institution;
+c) dans le domaine professionnel Pédagogie: sur une question de culture
+générale en lien avec la pédagogie ou l'éducation.
+2
+Il est préparé de manière autonome et consiste en un document écrit et une
+présentation orale.
 3
-La propagande idéologique et la publicité commerciale sont interdites sur le
-territoire de l'école.
+Le Service fixe le cadre général, le contenu et les conditions d'évaluation
+ainsi que les modalités d'encadrement, spécifiques aux trois domaines professionnels.
+3.3
+
+Formation à l'examen complémentaire
+
+Art. 29
+Contenu de la formation
+1
+Le programme de formation se base sur les directives concernant les prestations complémentaires requises pour l'obtention de la maturité spécialisée,
+orientation pédagogie, qui constituent une annexe au règlement de la CDIP
+concernant la reconnaissance des certificats délivrés par les écoles de culture
+générale.
+10
+
+412.4.21
+
+Formation en école de culture générale - R
+
+La formation d'une année comprend des cours de langues, de mathématiques, de sciences expérimentales, de sciences humaines, d'arts visuels, de
+musique et de sport.
+3
+Les élèves de la formation à l'examen complémentaire suivent les mêmes
+cours que ceux dispensés dans le cadre de la maturité spécialisée domaine
+professionnel Pédagogie, ainsi qu'un cours supplémentaire en pédagogie
+d'une leçon hebdomadaire.
+4
+Ils ou elles sont intégrés dans les classes de maturité spécialisée domaine
+professionnel Pédagogie.
+5
+En cas d'inscription à la formation à l'examen complémentaire, l'élève suit
+en principe toutes les disciplines enseignées et activités scolaires.
+6
+Le conseil de direction de l'école peut, lors de l'étude des dossiers d'admission, dispenser des cours de certaines disciplines l'élève pouvant attester des
+compétences suffisantes pour se présenter à l'examen. Pour les disciplines où
+il n'y a pas d'examen final, un examen doit être organisé sur la base du pro gramme annuel (art. 62).
 2
 
-8
+4
+
+Examens et certificats
+
+4.1
+4.1.1
+
+Dispositions communes
+Jury d'examens
+
+Art. 30
+Constitution et compétences du président ou de la présidente
+1
+Dans chaque école de culture générale est constitué un jury des examens
+dont le président ou la présidente est désigné-e par la Direction.
+2
+Le président ou la présidente du jury:
+a) veille à la bonne organisation des examens et prend les mesures nécessaires pour en assurer le déroulement et l'absence de fraude;
+b) choisit le ou la secrétaire du jury, en accord avec le directeur ou la directrice de l'ECG;
+c) procède, en accord avec le directeur ou la directrice de l'ECG, au choix
+des experts et expertes;
+d) constitue et convoque le jury;
+e) adresse à la Direction, à la fin de chaque session, un rapport sur le déroulement des examens.
+3
+La Direction désigne une personne suppléant le président ou la présidente
+du jury.
+11
+
+412.4.21
+
+Formation en école de culture générale - R
+
+Art. 31
+Composition du jury
+1
+Font partie du jury des examens:
+a) le directeur ou la directrice de l'ECG, les proviseur-e-s responsables des
+classes concernées et le ou la secrétaire du jury;
+b) les examinateurs ou examinatrices et les experts ou expertes de chaque
+discipline.
+Art. 32
+
+Choix des examinateurs ou examinatrices et des experts ou expertes
+1
+L'examinateur ou l'examinatrice est, en principe, la personne qui a donné
+l'enseignement au cours de la dernière année d'études.
+2
+L'expert ou l'experte est, dans la mesure du possible, soit une personne enseignant la même discipline au moins au même niveau dans une autre école
+publique, soit une personne compétente dans la discipline et possédant un
+titre universitaire équivalant au moins à celui qui est exigé de l'examinateur
+ou de l'examinatrice.
+Art. 33
+Bureau des examens
+1
+Le président ou la présidente du jury, le directeur ou la directrice de l'ECG,
+les proviseur-e-s responsables des classes concernées et le ou la secrétaire du
+jury constituent le bureau des examens.
+Art. 34
+Récusation d'un membre du jury
+1
+Lorsqu'un membre du jury est parent ou allié d'une personne candidate en
+ligne directe à tous les degrés et en ligne collatérale jusqu'au quatrième degré
+inclusivement ou qu'il est son tuteur ou son curateur, il doit se récuser.
+2
+Lorsqu'un motif sérieux rend douteuse l'impartialité d'un membre du jury,
+celui-ci doit se récuser.
+3
+Si un membre du jury se récuse ou ne peut exercer sa fonction, le président
+ou la présidente désigne un remplaçant ou une remplaçante.
+4
+La personne candidate qui entend demander la récusation doit formuler sa
+requête dès qu'elle a connaissance de la composition du jury.
+Art. 35
+Secret de fonction
+1
+Les membres du jury sont tenus de garder le secret sur tout ce qui concerne
+les examens, notamment les questions des épreuves, les délibérations du jury
+et les résultats intermédiaires des personnes candidates.
+
+12
+
+412.4.21
+
+Formation en école de culture générale - R
+
+4.1.2
+
+Déroulement des examens finals
+
+Art. 36
+Lieu des examens
+1
+Les personnes candidates passent leurs examens dans l'établissement scolaire où elles sont élèves régulières au moment de la session.
+Art. 37
+Session ordinaire – Publication
+1
+Les dates de la session annuelle ordinaire d'examens, qui a lieu à la fin du
+second semestre de l'année scolaire, sont publiées sur le site internet du Service avant le 31 janvier de l'année des examens.
+Art. 38
+Session ordinaire – Inscription
+1
+La personne candidate aux examens s'inscrit auprès de la direction de
+l'ECGF ou du Collège du Sud jusqu'au 15 février de l'année des examens au
+moyen de la formule officielle.
+2
+Sauf motif valable, la participation aux examens est obligatoire.
+Art. 39
+Epreuves orales anticipées
+1
+Lorsque la personne candidate est empêchée de prendre part à tout ou partie
+des épreuves orales de la session ordinaire, elle peut demander, par écrit, au
+président ou à la présidente du jury, l'anticipation des épreuves orales.
+2
+La demande éventuelle d'organisation d'une session anticipée d'épreuves
+orales doit être présentée au plus tard trois semaines avant le début de la session ordinaire.
+3
+Le président ou la présidente décide de l'organisation anticipée d'épreuves
+orales selon le caractère prévisible ou imprévisible (cas de force majeure) du
+motif invoqué par la personne candidate à l'appui de sa demande.
+Art. 40
+Session extraordinaire
+1
+La personne candidate qui est empêchée pour un motif valable de se présenter à une session ordinaire, ou qui a retiré son inscription pour un tel motif,
+peut demander au président ou à la présidente du jury, jusqu'au 31 juillet,
+d'organiser une session extraordinaire.
+2
+En cas de motif valable d'empêchement, les frais de la session extraordinaire sont mis à la charge de la personne candidate. En cas de force majeure,
+les frais sont à la charge de l'Etat.
+
+13
+
+412.4.21
+
+Formation en école de culture générale - R
+
+Art. 41
+Nombre d'experts ou expertes et d'examinateurs ou examinatrices
+1
+Dans chaque discipline soumise à examen, au moins un examinateur ou une
+examinatrice et un expert ou une experte procèdent à l'évaluation des
+épreuves écrites et orales de la personne candidate.
+Art. 42
+Epreuves écrites – Choix des sujets
+1
+Les sujets et les questions des épreuves écrites sont choisis par les examinateurs ou examinatrices et soumis aux experts ou expertes des disciplines respectives.
+2
+Les personnes candidates appartenant à des classes parallèles du même domaine professionnel et de la même section linguistique doivent recevoir les
+mêmes questions.
+3
+Les sujets et les questions sont soumis au président ou à la présidente du jury, qui en vérifie la qualité en faisant appel, au besoin, à des avis de tiers.
+Art. 43
+Epreuves écrites – Evaluation des épreuves
+1
+Chaque travail est corrigé et évalué par deux membres du jury, l'examinateur ou l'examinatrice et l'expert ou l'experte, qui en établissent la note.
+2
+Il est tenu compte de la présentation et de la rédaction des travaux d'exa men.
+3
+Les notes des épreuves écrites sont remises au ou à la secrétaire du jury.
+Art. 44
+Epreuves orales – Questions d'examen
+1
+Les questions sont préparées par l'examinateur ou l'examinatrice chargé-e
+de l'interrogation et inscrites à l'avance sur des billets tirés au sort par la per sonne candidate. Au préalable, elles sont discutées avec l'expert ou l'experte
+de la discipline.
+2
+L'examinateur ou l'examinatrice garde toutefois la possibilité d'interroger
+durant l'épreuve sur toute la matière d'examen.
+Art. 45
+Epreuves orales – Evaluation
+1
+La note de l'examen oral est fixée en accord entre les deux membres du jury
+qui ont fait passer l'examen. Chacun d'eux conserve pendant une année un
+bref procès-verbal de l'examen qui doit indiquer l'heure du début et de la fin
+de l'examen, les questions posées et une appréciation générale des réponses
+de la personne candidate.
+
+14
+
+412.4.21
+
+Formation en école de culture générale - R
+
+Art. 46
+Communication des résultats
+1
+A la fin de chaque session, le président ou la présidente du jury établit et
+signe pour chaque personne candidate un procès-verbal des résultats obtenus
+contenant le détail des notes d'examens. La remise de ce procès-verbal à la
+personne candidate constitue la communication des résultats.
+2
+Les notes des épreuves d'examens ne doivent pas être communiquées à la
+personne candidate en cours de session.
+Art. 47
+Fraude, non-participation aux examens et abandon
+1
+En cas de fraude lors d'une épreuve écrite ou orale, la personne candidate
+est exclue de la session par le président ou la présidente du jury.
+2
+La non-participation aux examens sans motif valable, l'abandon sans motif
+valable au cours des examens ou l'exclusion pour fraude équivaut à un échec.
+4.2
+
+Certificat d'école de culture générale
+
+Art. 48
+Conditions d'admission aux examens
+1
+Pour être admise aux examens, la personne candidate doit:
+a) avoir suivi régulièrement les trois degrés d'études dans une ECG ou une
+école de niveau jugé équivalent;
+b) avoir suivi au moins le troisième degré d'études à l'ECGF ou à l'ECG du
+Collège du Sud;
+c) avoir déposé son travail personnel;
+d) avoir effectué et validé un stage extrascolaire d'au moins deux semaines;
+e) avoir présenté une demande d'admission aux examens.
+2
+Le bureau des examens décide des admissions aux examens.
+Art. 49
+
+Disciplines et disciplines intégrées dont la note compte pour l'obtention du certificat
+1
+Les disciplines et les disciplines intégrées qui comptent pour le certificat
+d'école de culture générale et qui sont soumises à examen sont énumérées
+dans l'Annexe 2 pour les trois domaines professionnels d'études suivants: domaine Santé/Sciences expérimentales, domaine Travail social et domaine Pédagogie.
+2
+La note de sport figure dans le certificat mais ne compte pas pour son obtention.
+
+15
+
+412.4.21
+
+Formation en école de culture générale - R
+
+La note du cours facultatif figure dans le certificat mais ne compte pas pour
+son obtention.
+3
+
+Art. 50
+Programme d'examens
+1
+Les examens portent essentiellement sur le programme des deux dernières
+années d'études. Ils doivent être conformes aux objectifs définis par les plans
+d'études.
+Art. 51
+Notes de certificat – Obtention du certificat
+1
+L'obtention du certificat d'école de culture générale dépend:
+a) des résultats du travail scolaire de la dernière année enseignée et de
+ceux des examens de certificat dans les disciplines qui font l'objet d'un
+examen;
+b) des résultats de la dernière année enseignée dans les autres disciplines;
+c) de la note du travail personnel (art. 11).
+Art. 52
+Notes de certificat – Calcul des notes
+1
+Hors discipline intégrée, la note de certificat d'une discipline correspond à la
+note finale de cette discipline. La note de certificat d'une discipline intégrée
+correspond à la moyenne des notes finales de chaque discipline la composant.
+2
+Dans les disciplines qui font l'objet d'un examen final, la note finale de la
+discipline correspond à la moyenne entre la note annuelle et la note de l'examen. Dans toutes les autres disciplines, elle correspond à la note annuelle.
+3
+La note annuelle s'obtient en calculant la moyenne des résultats de la dernière année où la discipline était enseignée.
+4
+Dans les disciplines où il y a un examen oral et écrit, la note d'examen correspond à la moyenne entre la note de l'épreuve orale et celle de l'épreuve
+écrite. Dans les disciplines où il y a un unique examen, oral ou écrit, la note
+obtenue constitue à elle seule la note d'examen.
+Art. 53
+Notes de certificat – Arrondis
+1
+La note de certificat de chaque discipline et de chaque discipline intégrée ne
+peut comprendre d'autre fraction que la demie. A partir de 0,25, on arrondit
+au demi-point supérieur et, à partir de 0,75, on arrondit au point supérieur.
+2
+La note finale d'une discipline qui fait l'objet d'un examen final est exprimée
+en centièmes.
+3
+La note annuelle est exprimée en dixièmes.
+4
+Les notes des examens oraux et écrits sont exprimées en entiers ou en demis.
+16
+
+412.4.21
+
+Formation en école de culture générale - R
+5
+6
+
+S'il y a un examen oral et écrit, la note d'examen est exprimée en centièmes.
+La note du travail personnel est exprimée en entiers ou en demis.
+
+Art. 54
+Conditions de réussite
+1
+Le certificat d'école de culture générale est obtenu si les conditions cumulatives suivantes sont remplies:
+a) la moyenne de toutes les notes de certificat est supérieure ou égale à
+4,00;
+b) pour l'ensemble des notes de certificat, il n'y a pas plus de trois notes inférieures à 4,0;
+c) la somme des écarts vers le bas par rapport à la note 4,0 n'est pas supérieure à deux points.
+4.3
+4.3.1
+
+Maturité spécialisée
+Domaine professionnel Santé/Sciences expérimentales
+
+Art. 55
+Conditions de réussite
+1
+La maturité spécialisée dans le domaine professionnel Santé/Sciences expérimentales, spécialisation Santé, est obtenue si les conditions cumulatives suivantes sont remplies:
+a) la note de l'examen final est supérieure ou égale à 4,0;
+b) la note du travail de maturité spécialisée est supérieure ou égale à 4,0;
+c) l'expérience pratique spécifique est réussie;
+d) l'expérience pratique non spécifique est réussie.
+2
+La maturité spécialisée dans le domaine professionnel Santé/Sciences expérimentales, spécialisation Sciences expérimentales, est obtenue si les conditions cumulatives suivantes sont remplies:
+a) la préparation au stage est réussie;
+b) l'expérience pratique spécifique en institution ou entreprise est réussie;
+c) la note du travail de maturité spécialisée est supérieure ou égale à 4,0.
+3
+L'abandon sans motif valable en cours d'année équivaut à un échec.
+
+17
+
+412.4.21
+
+Formation en école de culture générale - R
+
+4.3.2
+
+Domaine professionnel Travail social
+
+Art. 56
+Conditions de réussite
+1
+La maturité spécialisée dans le domaine professionnel Travail social est obtenue:
+a) si l'expérience pratique est réussie et
+b) si la note du travail de maturité spécialisée est supérieure ou égale à 4,0.
+2
+L'abandon sans motif valable en cours d'année équivaut à un échec.
+4.3.3
+
+Domaine professionnel Pédagogie
+
+Art. 57
+Admission
+1
+Pour être admis aux examens de maturité spécialisée dans le domaine professionnel Pédagogie, le travail de maturité spécialisée doit être jugé suffisant.
+Art. 58
+Disciplines soumises à examens
+1
+Les disciplines suivantes sont soumises à examens finals pour le domaine
+professionnel Pédagogie:
+a) langue 1: écrit de 180 minutes et oral de 15 minutes;
+b) langue 3: écrit de 120 minutes et oral de 15 minutes;
+c) mathématiques: écrit de 120 minutes et oral de 15 minutes;
+d)
+
+sciences expérimentales: écrit de 60 minutes en physique, oral de 15
+minutes en biologie, oral de 15 minutes en chimie;
+e) sciences humaines: oral de 15 minutes en histoire et de 15 minutes en
+géographie.
+2
+Les disciplines suivantes ne font pas l'objet d'examens finals pour le domaine professionnel Pédagogie: la langue 2, les arts visuels, la musique et le
+sport. Les compétences dans la deuxième langue nationale doivent être attestées par un test, reconnu par le Service, réussi au minimum de niveau B2 selon le Cadre européen commun de référence pour les langues. Le diplôme est
+converti en note d'examen selon les normes usuelles de conversion.
+
+18
+
+412.4.21
+
+Formation en école de culture générale - R
+
+Art. 59
+Conditions de réussite
+1
+L'obtention du certificat de maturité spécialisée dans le domaine professionnel Pédagogie dépend des notes obtenues aux examens de maturité spécialisée dans les disciplines faisant l'objet d'un examen, de la passation d'un test
+de niveau B2 selon le Cadre européen commun de référence pour les langues
+au minimum pour la langue 2 et, dans les autres disciplines, des résultats de
+l'année enseignée.
+2
+La maturité spécialisée dans le domaine professionnel Pédagogie est obtenue si les conditions cumulatives suivantes sont remplies:
+a) la moyenne des 5 disciplines soumises à examen et du travail de maturité spécialisée est égale ou supérieure à 4,00;
+b) dans les 5 disciplines soumises à examen, la somme des écarts vers le
+bas par rapport à la note 4,0 n'est pas supérieure à un point et s'il n'y a
+pas plus de deux notes inférieures à 4,0;
+c) la note en langue 1, en arts visuels, en musique et du travail de maturité
+spécialisée est égale ou supérieure à 4,0;
+d) la moyenne générale comprenant toutes les disciplines et le travail de
+maturité spécialisée, sauf le sport, est égale ou supérieure à 4,00;
+e) la note du test de niveau B2 selon le Cadre européen commun de réfé rence pour les langues pour la langue 2 est égale ou supérieure à 4,00.
+3
+Les résultats des examens dans les disciplines des sciences expérimentales
+et des sciences humaines déterminent à parts égales les notes de ces disciplines.
+4
+En cas d'insuffisance de la note annuelle des disciplines arts visuels ou musique, la personne candidate peut demander à passer un examen complémentaire. Dans ce cas, la moyenne de la note d'examen (arrondie au demi ou à
+l'entier) et de la note annuelle (arrondie au dixième) compte pour note de maturité spécialisée.
+5
+La note en langue 2 et/ou en langue 3 (si cette discipline est dispensée
+d'examen par la direction de l'ECG) d'un test au minimum de niveau B2 selon
+le Cadre européen commun de référence pour les langues doit être obtenue
+avant la fin de la session d'examens et est reprise dans le certificat selon les
+normes usuelles de conversion. Si tel n'est pas le cas, l'ultime délai pour la
+présenter afin d'obtenir le certificat de maturité spécialisée échoit au 1 er juillet
+deux ans après avoir passé les examens.
+6
+L'abandon sans motif valable en cours d'année équivaut à un échec.
+
+19
+
+412.4.21
+
+Formation en école de culture générale - R
+
+4.4
+
+Attestation de réussite de la formation à l'examen complémentaire
+
+Art. 60
+Objet
+1
+L'examen permettant l'accès à la procédure d'admission à la formation en
+enseignement primaire de l'Université de Fribourg est destiné à vérifier le niveau de compétences en culture générale tel que normalement acquis au
+terme de la maturité spécialisée, domaine professionnel pédagogie.
+Art. 61
+Admission aux examens finals
+1
+A la fin de la formation, des examens finals sont organisés au sein de l'ECG
+dans le cadre d'une session ordinaire d'examens. Les directives concernant les
+prestations complémentaires requises pour l'obtention de la maturité spécialisée, orientation pédagogie, qui constituent une annexe au règlement de la
+CDIP concernant la reconnaissance des certificats délivrés par les écoles de
+culture générale, sont applicables.
+2
+Pour être admis aux examens finals, les notes annuelles de musique et des
+arts visuels ainsi que celle de la formation pédagogique complémentaire
+doivent être égales ou supérieures à 4,00.
+Art. 62
+Programme d'examen
+1
+Celui ou celle qui a obtenu une note annuelle insuffisante dans les disciplines arts visuels, musique ou dans la formation pédagogique complémentaire peut demander à passer un examen supplémentaire. Dans ce cas, la note
+d'examen (arrondie au demi ou à l'entier) et la note annuelle (arrondie au
+dixième) comptent à parts égales pour la confirmation de la réussite de l'examen complémentaire.
+2
+Les disciplines suivantes sont soumises à examens finals:
+a) langue 1: écrit de 180 minutes et oral de 15 minutes;
+b) langue 3: écrit de 120 minutes et oral de 15 minutes;
+c) mathématiques: écrit de 120 minutes et oral de 15 minutes;
+d) sciences expérimentales: écrit de 60 minutes en physique, oral de 15
+minutes en biologie, oral de 15 minutes en chimie;
+e) sciences humaines: oral de 15 minutes en histoire et de 15 minutes en
+géographie.
+3
+Les disciplines suivantes ne font pas l'objet d'examens finals: la langue 2,
+les arts visuels, la musique, le sport ainsi que la formation pédagogique complémentaire. Les compétences dans la deuxième langue nationale doivent être
+attestées par un test, reconnu par le Service, réussi au minimum de niveau B2
+selon le Cadre européen commun de référence pour les langues. Le diplôme
+est converti en note d'examen selon les normes usuelles de conversion.
+20
+
+412.4.21
+
+Formation en école de culture générale - R
+
+Les personnes pouvant justifier d'un niveau B2 selon le cadre européen
+commun de référence dans la langue 3 peuvent être dispensées de cet examen
+final. Le diplôme est converti en note d'examen conformément aux règles habituelles.
+5
+Les résultats obtenus dans les examens partiels des examens finals déterminent à parts égales les notes des disciplines sciences expérimentales et
+sciences humaines.
+4
+
+Art. 63
+Conditions de réussite
+1
+Les notes annuelles de musique, d'arts visuels et de formation pédagogique
+complémentaire sont déterminantes pour l'octroi de l'attestation. Les notes annuelles, complétées le cas échéant par les notes d'examens complémentaires
+(art. 62 al. 1), doivent être de 4,00 au minimum. Sont également déterminantes les notes des examens finals dans les disciplines d'examen et pour la
+langue 2 le résultat du test de niveau B2 selon le Cadre européen commun de
+référence pour les langues.
+2
+L'examen permettant l'accès à la procédure d'admission à la formation en
+enseignement primaire de l'Université de Fribourg est réussi si les conditions
+cumulatives suivantes sont remplies:
+a) la moyenne des 5 disciplines soumises à examen est égale ou supérieure
+à 4,00;
+b) dans les 5 disciplines soumises à examen, la somme des écarts vers le
+bas par rapport à la note 4,0 n'est pas supérieure à un point et s'il n'y a
+pas plus de deux notes inférieures à 4,0;
+c) la note en langue 1, en arts visuels, en musique et en formation pédagogique complémentaire est égale ou supérieure à 4,0;
+d) la moyenne générale comprenant toutes les disciplines, sauf le sport, est
+égale ou supérieure à 4,00;
+e) la note du test de niveau B2 selon le Cadre européen commun de réfé rence pour les langues pour la langue 2 est égale ou supérieure à 4,00.
+3
+L'abandon sans motif valable en cours d'année équivaut à un échec.
+4
+La note en langue 2 et/ou en langue 3 (si cette discipline est dispensée
+d'examen par la direction de l'ECG) d'un test au minimum de niveau B2 selon
+le Cadre européen commun de référence pour les langues doit être obtenue
+avant la fin de la session d'examens et est reprise dans le certificat selon les
+normes usuelles de conversion. Si tel n'est pas le cas, l'ultime délai pour présenter le résultat du test précité afin d'obtenir attestation de la réussite de
+l'examen complémentaire échoit au 1 er juillet deux ans après avoir passé les
+examens finals. Durant cette période, un début des études n'est pas possible.
+
+21
+
+412.4.21
+
+Formation en école de culture générale - R
+
+4.5
+
+Remédiation, échec, répétition et échec définitif
+
+Art. 64
+Remédiation
+1
+Le Service fixe les conditions de remédiation.
+Art. 65
+Echec et répétition
+1
+En cas d'échec dans une formation avec des examens finals, la personne
+candidate ne peut répéter les examens qu'une seule fois.
+2
+La personne candidate qui a échoué au certificat d'école de culture générale
+ne peut être admise à une seconde session que lorsqu'elle a répété la dernière
+année scolaire dans toutes les disciplines.
+3
+En maturité spécialisée domaine professionnel Santé/Sciences expérimentales, une seule répétition est possible. Les parties réussies sont considérées
+comme acquises pour une période de deux ans.
+4
+En maturité spécialisée domaine professionnel Travail social, une seule répétition est possible. Seule l'expérience pratique non spécifique réussie ne
+doit pas être répétée.
+5
+En maturité spécialisée domaine professionnel Pédagogie, la personne candidate est dispensée, lors du deuxième essai, des disciplines soumises à un
+examen pour lesquelles elle a obtenu une note finale égale ou supérieure à 5,0
+et, dans les autres disciplines (y compris la langue 2 et le travail de maturité
+spécialisée), si elle a obtenu une note suffisante.
+6
+Pour l'examen permettant l'accès à la procédure d'admission à la formation
+en enseignement primaire de l'Université de Fribourg, la personne candidate
+est dispensée, lors du deuxième essai, des disciplines soumises à un examen
+pour lesquelles elle a obtenu une note finale égale ou supérieure à 5,0 et, dans
+les autres disciplines (y compris la langue 2), si elle a obtenu une note suffisante.
+Art. 66
+Echec définitif
+1
+La personne candidate qui ne répond pas aux conditions d'obtention du certificat d'école de culture générale, du certificat de maturité spécialisée ou de
+l'attestation de réussite de l'examen permettant l'accès à la procédure d'admission à la formation en enseignement primaire de l'Université de Fribourg une
+seconde fois se trouve en échec définitif.
+2
+Sont réservées les modalités de changement de domaine professionnel
+fixées par la Direction.
+
+22
+
+412.4.21
+
+Formation en école de culture générale - R
+
+4.6
+
+Délivrance des certificats
+
+Art. 67
+Octroi des certificats
+1
+Le bureau des examens reçoit, contrôle et prend acte des résultats. Il entérine la réussite ou l'échec de toutes les personnes candidates.
+2
+Le certificat d'école de culture générale, le certificat de maturité spécialisée
+ou l'attestation de réussite de l'examen permettant l'accès à la procédure d'admission à la formation en enseignement primaire de l'Université de Fribourg
+est délivré par la Direction, sur rapport du président ou de la présidente du jury.
+Art. 68
+Contenu formel du certificat
+1
+Le certificat d'école de culture générale ou de maturité spécialisée porte les
+indications suivantes:
+a) la dénomination du canton, soit la mention: «Direction de la formation
+et des affaires culturelles du canton de Fribourg»;
+b) la dénomination de l'école, soit Ecole de culture générale de Fribourg
+ou Collège du Sud;
+c) l'indication du domaine professionnel choisi;
+d) le cas échéant, la mention «bilingue» ainsi que l'indication de la
+deuxième langue et des disciplines concernées;
+e) les données personnelles de la personne certifiée, soit ses nom, prénom,
+date de naissance et lieu d'origine;
+f)
+la validation et l'appréciation des disciplines de la formation générale
+(Annexe 2) ainsi que la validation et l'appréciation des disciplines en relation avec le domaine professionnel;
+g) le sujet et l'évaluation du travail personnel ou du travail de maturité spécialisée;
+h) le lieu et la date;
+i)
+la signature du conseiller d'Etat-Directeur ou de la conseillère d'Etat-Directrice et celle du directeur ou de la directrice de l'ECG;
+j)
+la mention indiquant que le certificat d'école de culture générale ou de
+maturité spécialisée est reconnu à l'échelon national et qu'il atteste la
+conformité des études au règlement de reconnaissance de la CDIP.
+
+23
+
+412.4.21
+
+Formation en école de culture générale - R
+
+L'attestation de réussite de l'examen permettant l'accès à la procédure d'admission à la formation en enseignement primaire de l'Université de Fribourg
+porte les indications suivantes:
+a) la dénomination du canton, soit la mention: «Direction de la formation
+et des affaires culturelles du canton de Fribourg»;
+b) la dénomination de l'école, soit Ecole de culture générale de Fribourg
+ou Collège du Sud;
+c) les données personnelles de la personne certifiée, soit ses nom, prénom,
+date de naissance et lieu d'origine;
+d) la confirmation de l'évaluation des disciplines de la culture générale;
+e) le lieu et la date;
+f)
+la signature du conseiller d'Etat-Directeur ou de la conseillère d'Etat-Directrice et celle du directeur ou de la directrice de l'ECG.
+2
+
+5
 
 Voies de droit
 
-Art. 23
-Décision concernant l'admission
+Art. 69
+Réclamation
 1
-La décision de non-admission d'un ou d'une élève peut, dans les dix jours
-dès sa notification, faire l'objet d'une réclamation adressée au directeur ou à
-la directrice ou au recteur ou à la rectrice de l'établissement scolaire concerné.
+La décision de non-admission ou refusant la promotion d'un ou d'une élève
+à l'école de culture générale peut, dans les dix jours dès sa notification, faire
+l'objet d'une réclamation écrite et motivée adressée au directeur ou à la directrice de l'ECG.
 2
-La nouvelle décision du directeur ou de la directrice ou du recteur ou de la
-rectrice peut, dans les dix jours dès sa notification, faire l'objet d'un recours à
-la Direction, laquelle statue sous réserve de recours au Tribunal cantonal.
-Art. 24
-Décision refusant la promotion
-1
-La décision refusant la promotion peut, dans les dix jours dès sa communication, faire l'objet d'une réclamation auprès du directeur ou de la directrice
-ou du recteur ou de la rectrice de l'établissement scolaire concerné.
-2
-La nouvelle décision du directeur ou de la directrice ou du recteur ou de la
-rectrice peut, dans les dix jours dès sa communication, faire l'objet d'un recours à la Direction, laquelle statue sous réserve de recours au Tribunal cantonal.
+Le refus du certificat d'école de culture générale, du certificat de maturité
+spécialisée ou de l'attestation de réussite de l'examen permettant l'accès à la
+procédure d'admission à la formation en enseignement primaire de l'Université de Fribourg et l'exclusion de la session d'examens peuvent, dans les cinq
+jours dès la communication, faire l'objet d'une réclamation écrite et motivée
+adressée au président ou à la présidente du jury.
 3
-…
-9
-
-Dispositions finales
-
-Art. 24a Droit transitoire relatif à la modification du 7 janvier 2020
+A moins de circonstances spéciales, dont le réclamant ou la réclamante doit
+être avisé-e, le directeur ou la directrice de l'ECG respectivement le président
+ou la présidente du jury rend sa nouvelle décision dans les vingt jours, après
+avoir consulté les enseignants ou les enseignantes et le proviseur ou la provi seure concerné-e respectivement les examinateurs ou examinatrices et les experts ou expertes concernés.
+Art. 70
+Recours
 1
-A l'exception des élèves redoublant la première année en 2020/21 ou la
-deuxième année en 2021/22, les personnes ayant commencé leur formation
-avant l'année scolaire 2020/21 sont soumises à l'ancien droit.
-2
-L'élève qui reprend sa formation après une interruption est soumis-e au droit
-applicable à la volée qu'il ou elle intègre.
-3
-Les modalités d'études pour les élèves de troisième année redoublant selon
-l'ancien droit sont définies de concert par les directeurs et directrices des
-écoles de culture générale.
+La décision sur réclamation du directeur ou de la directrice de l'ECG ou du
+président ou de la présidente du jury peut, dans les dix jours dès sa communication, faire l'objet d'un recours à la Direction.
 
-9
+24
 
 412.4.21
 
-Etudes en écoles de culture générale – R
+Formation en école de culture générale - R
 
-Art. 25
-Modifications
-1
-Le règlement du 27 juin 1995 sur l'enseignement secondaire supérieur
-(RESS) (RSF 412.0.11) est modifié comme il suit:
-Art. 26
-Abrogation
-1
-Le règlement du 17 janvier 1989 concernant les élèves de l'Ecole cantonale
-de degré diplôme (RSF 412.4.23) est abrogé.
-Art. 27
-Entrée en vigueur
-1
-Le présent règlement entre en vigueur avec effet rétroactif au 1er mars 2008.
+La décision de la Direction peut, dans les trente jours dès sa communication, faire l'objet d'un recours au Tribunal cantonal.
+2
+
 A1
 
-ANNEXE 1 – Disciplines déterminantes pour la promotion (art. 11)
+ANNEXE 1 – Disciplines déterminantes pour la promotion dans les
+études de culture générale (art. 13)
 
-Art. A1-1 Domaine SANTÉ
+Art. A1-1 Domaine SANTÉ/SCIENCES EXPÉRIMENTALES
 1
-Les disciplines du domaine professionnel d'études santé et leur pondération
-sont les suivantes:
+Les disciplines du domaine professionnel d'études Santé/Sciences expérimentales et leur pondération sont les suivantes:
 Groupes et disciplines d'enseignement
 
 1re année – Pondération 2e année – Pondération
@@ -536,18 +1259,9 @@ GROUPE 1 – Langues
 GROUPE 2 – Mathématiques,
 sciences expérimentales, informatique
 
-GROUPE 3 – Sciences humaines et
-sociales, disciplines artistiques, sport
-
-10
-
-Etudes en écoles de culture générale – R
-
-412.4.21
-
-Groupes et disciplines d'enseignement
-
-1re année – Pondération 2e année – Pondération
+GROUPE 3 – Sciences humaines
+et sociales, disciplines artistiques,
+sport
 
 > Sociologie
 
@@ -562,6 +1276,12 @@ Groupes et disciplines d'enseignement
 0
 
 0
+
+25
+
+412.4.21
+
+Formation en école de culture générale - R
 
 Art. A1-2 Domaine TRAVAIL SOCIAL
 1
@@ -600,25 +1320,25 @@ GROUPE 1 – Langues
 
 1
 
-0,5*
+0.5*
 
 > Chimie
 
 1
 
-0,5*
+0.5*
 
 > Physique
 
 1
 
-0,5**
+0.5**
 
 > Informatique
 
 1
 
-0,5**
+0.5**
 
 > Géographie
 
@@ -639,8 +1359,9 @@ GROUPE 1 – Langues
 GROUPE 2 – Mathématiques,
 sciences expérimentales, informatique
 
-GROUPE 3 – Sciences humaines et
-sociales, disciplines artistiques, sport
+GROUPE 3 – Sciences humaines
+et sociales, disciplines artistiques,
+sport
 
 > Psychologie
 
@@ -660,16 +1381,17 @@ sociales, disciplines artistiques, sport
 
 0
 
-* Biologie et chimie sont des disciplines intégrées et comptent pour une
-seule note.
-11
+* Biologie et chimie sont des disciplines intégrées et comptent pour une seule
+note.
+** Physique et informatique sont des disciplines intégrées et comptent pour
+une seule note.
+
+26
 
 412.4.21
 
-Etudes en écoles de culture générale – R
+Formation en école de culture générale - R
 
-** Physique et informatique sont des disciplines intégrées et comptent pour
-une seule note.
 Art. A1-3 Domaine PÉDAGOGIE
 1
 Les disciplines et disciplines intégrées du domaine professionnel d'études
@@ -707,25 +1429,25 @@ GROUPE 1 – Langues
 
 1
 
-0,5*
+0.5*
 
 > Chimie
 
 1
 
-0,5*
+0.5*
 
 > Physique
 
 1
 
-0,5**
+0.5**
 
 > Informatique
 
 1
 
-0,5**
+0.5**
 
 > Géographie
 
@@ -746,8 +1468,9 @@ GROUPE 1 – Langues
 GROUPE 2 – Mathématiques,
 sciences expérimentales, informatique
 
-GROUPE 3 – Sciences humaines et
-sociales, disciplines artistiques, sport
+GROUPE 3 – Sciences humaines
+et sociales, disciplines artistiques,
+sport
 
 > Psychologie
 
@@ -767,997 +1490,392 @@ sociales, disciplines artistiques, sport
 
 0
 
-* Biologie et chimie sont des disciplines intégrées et comptent pour une
-seule note.
+* Biologie et chimie sont des disciplines intégrées et comptent pour une seule
+note.
 ** Physique et informatique sont des disciplines intégrées et comptent pour
 une seule note.
 
-12
+27
 
 412.4.21
 
-Etudes en écoles de culture générale – R
+Formation en école de culture générale - R
+
+A2
+
+ANNEXE 2 – Disciplines d'enseignement pour l'obtention du
+certificat d'école de culture générale en 3e année (art. 49)
+
+Art. A2-1 Domaine SANTÉ/SCIENCES EXPÉRIMENTALES
+1
+Les disciplines et les disciplines intégrées comptant pour le certificat d'école
+de culture générale en 3e année pour le domaine professionnel d'études
+Santé/Sciences expérimentales sont les suivantes:
+Disciplines d'enseignement
+
+Examen écrit Examen oral Note de la dernière année
+enseignée
+
+Première langue nationale
+
+x
+
+x
+
+x
+
+Deuxième langue nationale x
+
+x
+
+x
+
+Anglais
+
+x
+
+x
+
+x
+
+Mathématiques
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Biologie
+Chimie
+
+x
+
+x
+
+Physique
+
+x
+
+Informatique
+
+x
+
+Géographie*
+Histoire*
+
+x
+x
+
+x
+
+Psychologie**
+
+x
+
+Philosophie**
+
+x
+
+Sociologie**
+
+x
+
+Arts visuels
+
+x
+
+Sport
+
+0
+
+Travail personnel
+
+x
+
+* Géographie et histoire sont des disciplines intégrées et comptent pour une
+seule note.
+** Psychologie, philosophie et sociologie sont des disciplines intégrées et
+comptent pour une seule note.
+Art. A2-2 Domaine TRAVAIL SOCIAL
+1
+Les disciplines et les disciplines intégrées comptant pour le certificat d'école
+de culture générale en 3e année pour le domaine professionnel d'études travail
+social sont les suivantes:
+
+28
+
+412.4.21
+
+Formation en école de culture générale - R
+Disciplines d'enseignement
+
+Examen écrit Examen oral Note de la dernière année
+enseignée
+
+Première langue nationale
+
+x
+
+x
+
+x
+
+Deuxième langue nationale x
+
+x
+
+x
+
+Anglais
+
+x
+
+x
+
+x
+
+Mathématiques
+
+x
+
+x
+
+x
+
+Biologie*
+
+x
+
+Chimie*
+
+x
+
+Physique**
+
+x
+
+Informatique**
+
+x
+
+Géographie***
+
+x
+
+Histoire***
+Economie et droit
+Psychologie
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Philosophie****
+
+x
+
+Sociologie****
+
+x
+
+Arts visuels*****
+
+x
+
+Musique*****
+
+x
+
+Théâtre*****
+
+x
+
+Sport
+
+0
+
+Travail personnel
+
+x
+
+* Biologie et chimie sont des disciplines intégrées et comptent pour une seule
+note.
+** Physique et informatique sont des disciplines intégrées et comptent pour
+une seule note.
+*** Géographie et histoire sont des disciplines intégrées et comptent pour
+une seule note.
+**** Philosophie et sociologie sont des disciplines intégrées et comptent
+pour une seule note.
+***** Arts visuels, musique et théâtre sont des disciplines intégrées et
+comptent pour une seule note.
+Art. A2-3 Domaine PÉDAGOGIE
+1
+Les disciplines et les disciplines intégrées comptant pour le certificat d'école
+de culture générale en 3e année pour le domaine professionnel d'études pédagogie sont les suivantes:
+29
+
+412.4.21
+
+Formation en école de culture générale - R
+Disciplines d'enseignement
+
+Examen écrit Examen oral Note de la dernière année
+enseignée
+
+Première langue nationale
+
+x
+
+x
+
+x
+
+Deuxième langue nationale x
+
+x
+
+x
+
+Anglais
+
+x
+
+x
+
+x
+
+Mathématiques
+
+x
+
+x
+
+x
+
+Biologie*
+
+x
+
+Chimie*
+
+x
+
+Physique**
+
+x
+
+Informatique**
+
+x
+
+Géographie
+
+x
+
+Histoire
+Psychologie
+
+x
+x
+
+x
+x
+
+Philosophie***
+
+x
+
+Sociologie***
+
+x
+
+Arts visuels****
+
+x
+
+Musique****
+
+x
+
+x
+
+Théâtre****
+
+x
+
+Sport
+
+0
+
+Travail personnel
+
+x
+
+* Biologie et chimie sont des disciplines intégrées et comptent pour une seule
+note.
+** Physique et informatique sont des disciplines intégrées et comptent pour
+une seule note.
+*** Philosophie et sociologie sont des disciplines intégrées et comptent pour
+une seule note.
+**** Arts visuels, musique et théâtre sont des disciplines intégrées et
+comptent pour une seule note.
+
+30
+
+412.4.21
+
+Formation en école de culture générale - R
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-10.06.2008
-03.11.2008
-18.12.2012
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
+23.06.2025
 
 Acte
-Art. 24
-Art. 4
-Art. 1 al. 1
-Art. 1 al. 2
-Art. 3 al. 1
-Art. 4 al. 1
-Art. 5 al. 1, a)
-Art. 6 al. 1
-Art. 6 al. 2
-Art. 6 al. 2, a)
-Art. 6 al. 2, a), 1.
-Art. 6 al. 2, a), 2.
-Art. 6 al. 2, b)
-Art. 6 al. 2, b), 1.
-Art. 6 al. 2, b), 2.
-Art. 6 al. 2, d)
-Art. 6 al. 3
-Art. 6 al. 3, b)
-Art. 6 al. 3, b), 1.
-Art. 6 al. 3, b), 2.
-Art. 6 al. 3, b), 3.
-Art. 6 al. 3, b), 4.
-Art. 6 al. 3, c)
-Art. 6 al. 3, d)
-Art. 6 al. 3, e)
-Art. 6 al. 4
-Art. 6 al. 4, a)
-Art. 6 al. 4, a), 1.
-Art. 6 al. 4, a), 2.
-Art. 6 al. 4, a), 3.
-Art. 6 al. 4, b)
-Art. 6 al. 4, b), 1.
-Art. 6 al. 4, b), 2.
-Art. 6 al. 4, b), 3.
-Art. 6 al. 4, b), 4.
-Art. 6 al. 4, c)
-Art. 6 al. 4, d)
-Art. 6 al. 4, e)
-Art. 6 al. 4, f)
-Art. 6 al. 5
-Art. 6 al. 5, a)
-Art. 6 al. 5, b)
-Art. 6 al. 5, c)
-Art. 6 al. 6
-Art. 7
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 7 al. 3
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-introduit
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-abrogé
-abrogé
-
-13
 
 Entrée en
 vigueur
-01.03.2008
-01.01.2009
-01.01.2013
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-
-Source (ROF depuis 2002)
-2008_059
-2008_123
-2012_129
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-
-412.4.21
-
-Etudes en écoles de culture générale – R
-Adoption
-
-Elément touché
-
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-04.03.2022
-
-Art. 8 al. 1
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 11
-Art. 11 al. 1
-Art. 11 al. 1, a)
-Art. 11 al. 1, b)
-Art. 11 al. 1, c)
-Art. 11 al. 1, d)
-Art. 11 al. 1, e)
-Art. 11 al. 1, f)
-Art. 11 al. 1, g)
-Art. 11 al. 1, h)
-Art. 11 al. 1, i)
-Art. 11 al. 1, j)
-Art. 11 al. 1, k)
-Art. 11 al. 2
-Art. 11 al. 3
-Art. 11 al. 4
-Art. 12 al. 3
-Art. 13 al. 2
-Art. 14 al. 1, a)
-Art. 14 al. 1, b)
-Art. 14 al. 1, c)
-Art. 14 al. 1, d)
-Art. 14 al. 1, e)
-Art. 14 al. 2
-Art. 15 al. 1
-Art. 17 al. 2
-Art. 17a
-Art. 18
-Art. 18 al. 1
-Art. 18 al. 2
-Art. 24 al. 1
-Art. 24a
-Section A1
-Art. A1-1
-Art. A1-2
-Art. A1-3
-Art. 3 al. 2
-
-Type de
-modification
-modifié
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-abrogé
-introduit
-titre modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-
-Entrée en
-vigueur
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.02.2022
+01.08.2025
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.03.2008
-01.08.2020
+01.08.2025
 
 Source (ROF depuis 2002)
 
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2022_026
+2025_044
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 1 al. 1
 
 Type de
 modification
 acte de base
-modifié
 
 Adoption
-10.06.2008
-07.01.2020
+23.06.2025
 
-14
+31
 
-2008_059
-2020_003
-
-412.4.21
-
-Etudes en écoles de culture générale – R
-Elément touché
-Art. 1 al. 2
-Art. 3 al. 1
-Art. 3 al. 2
-Art. 4
-Art. 4 al. 1
-Art. 5 al. 1, a)
-Art. 6 al. 1
-Art. 6 al. 2
-Art. 6 al. 2, a)
-Art. 6 al. 2, a), 1.
-Art. 6 al. 2, a), 2.
-Art. 6 al. 2, b)
-Art. 6 al. 2, b), 1.
-Art. 6 al. 2, b), 2.
-Art. 6 al. 2, d)
-Art. 6 al. 3
-Art. 6 al. 3, b)
-Art. 6 al. 3, b), 1.
-Art. 6 al. 3, b), 2.
-Art. 6 al. 3, b), 3.
-Art. 6 al. 3, b), 4.
-Art. 6 al. 3, c)
-Art. 6 al. 3, d)
-Art. 6 al. 3, e)
-Art. 6 al. 4
-Art. 6 al. 4, a)
-Art. 6 al. 4, a), 1.
-Art. 6 al. 4, a), 2.
-Art. 6 al. 4, a), 3.
-Art. 6 al. 4, b)
-Art. 6 al. 4, b), 1.
-Art. 6 al. 4, b), 2.
-Art. 6 al. 4, b), 3.
-Art. 6 al. 4, b), 4.
-Art. 6 al. 4, c)
-Art. 6 al. 4, d)
-Art. 6 al. 4, e)
-Art. 6 al. 4, f)
-Art. 6 al. 5
-Art. 6 al. 5, a)
-Art. 6 al. 5, b)
-Art. 6 al. 5, c)
-Art. 6 al. 6
-Art. 7
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 7 al. 3
-Art. 8 al. 1
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 2
-
-Type de
-modification
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-introduit
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-abrogé
-abrogé
-modifié
-titre modifié
-modifié
-modifié
-
-Adoption
-07.01.2020
-07.01.2020
-04.03.2022
-18.12.2012
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-
-15
-
-Entrée en
-vigueur
-01.08.2020
-01.08.2020
-01.02.2022
-01.01.2013
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-
-Source (ROF depuis 2002)
-2020_003
-2020_003
-2022_026
-2012_129
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-
-412.4.21
-
-Etudes en écoles de culture générale – R
-Elément touché
-Art. 11
-Art. 11 al. 1
-Art. 11 al. 1, a)
-Art. 11 al. 1, b)
-Art. 11 al. 1, c)
-Art. 11 al. 1, d)
-Art. 11 al. 1, e)
-Art. 11 al. 1, f)
-Art. 11 al. 1, g)
-Art. 11 al. 1, h)
-Art. 11 al. 1, i)
-Art. 11 al. 1, j)
-Art. 11 al. 1, k)
-Art. 11 al. 2
-Art. 11 al. 3
-Art. 11 al. 4
-Art. 12 al. 3
-Art. 13 al. 2
-Art. 14 al. 1, a)
-Art. 14 al. 1, b)
-Art. 14 al. 1, c)
-Art. 14 al. 1, d)
-Art. 14 al. 1, e)
-Art. 14 al. 2
-Art. 15 al. 1
-Art. 17 al. 2
-Art. 17a
-Art. 18
-Art. 18 al. 1
-Art. 18 al. 2
-Art. 24
-Art. 24 al. 1
-Art. 24a
-Section A1
-Art. A1-1
-Art. A1-2
-Art. A1-3
-
-Type de
-modification
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-abrogé
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-
-Adoption
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-03.11.2008
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-
-16
-
-Entrée en
-vigueur
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.01.2009
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-
-Source (ROF depuis 2002)
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2008_123
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
-2020_003
+2025_044
