@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Federal Act of 28 September 2012 on Controlling Communicable Human Diseases (Epidemics Act, EpidA)"
 short: "EpidA"
 lang: "en"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20240701/en/xml/fedlex-data-admin-ch-eli-cc-2015-297-20240701-en-xml-7.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20250801/en/xml/fedlex-data-admin-ch-eli-cc-2015-297-20250801-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Controlling Communicable Human Diseases
 
 (Epidemics Act, EpidA)
 
-of 28 September 2012 (Status as of 1 July 2024)
+of 28 September 2012 (Status as of 1 August 2025) [3]
 
 *The Federal Assembly of the Swiss Confederation,*
 
@@ -236,6 +236,8 @@ The Federal Council may issue the following regulations:
 - d. It may require public and private institutions that have a special obligation to protect the health of people in their care to take suitable preventive measures.
 - e. It may make technical installations that can spread communicable diseases subject to a registration requirement.
 
+<sup>3</sup> The Federal Council may prohibit the transplantation of human dura mater.[^4]
+
 ## Section 2 Vaccinations
 
 ###### Art. 20 National vaccination plan
@@ -269,7 +271,7 @@ The cantons may declare vaccinations to be mandatory for population groups at hi
 
 ###### Art. 23 International certificate of vaccination or other prophylaxis
 
-<sup>1</sup> The Federal Council may introduce a registration or licensing obligation for vaccinations for which an international certificate of vaccination or other prophylaxis under Article 36 of the International Health Regulations (2005) of 23 May 2005[^4] is required.
+<sup>1</sup> The Federal Council may introduce a registration or licensing obligation for vaccinations for which an international certificate of vaccination or other prophylaxis under Article 36 of the International Health Regulations (2005) of 23 May 2005[^5] is required.
 
 <sup>2</sup>
 
@@ -319,7 +321,7 @@ The Federal Council may issue the following regulations:
 
 - a. It may regulate the transport of pathogens and introduce a licensing requirement for their import, export and transit.
 - b. It may restrict or prohibit the handling of specific pathogens.
-- c.[^5] It may specify requirements for contained system equipment and the training of persons handling pathogens.
+- c.[^6] It may specify requirements for contained system equipment and the training of persons handling pathogens.
 - d. It may require the marking of containers that hold pathogens.
 
 # Chapter 5 Disease Control
@@ -432,7 +434,7 @@ If required to prevent the spread of a communicable disease, the FOPH may requir
 
 <sup>1</sup> Operators of ports and airports shall make the required operational preparations for implementing the measures under Article 41. They shall have their own emergency plans.
 
-<sup>2</sup> The Federal Council shall designate the operators of ports and airports that must provide the required capacities in accordance with Annex 1 B of the International Health Regulations (2005) of 23 May 2005[^6].
+<sup>2</sup> The Federal Council shall designate the operators of ports and airports that must provide the required capacities in accordance with Annex 1 B of the International Health Regulations (2005) of 23 May 2005[^7].
 
 ###### Art. 43 Duty to cooperate
 
@@ -452,7 +454,7 @@ Companies that transport persons by rail, bus, ship or air internationally, airp
 
 ###### Art. 44 Supply of therapeutic products
 
-<sup>1</sup> The Federal Council shall ensure that the population is supplied with the most important therapeutic products that are suitable for controlling communicable diseases, insofar as it is unable to guarantee supply by means of measures under the National Economic Supply Act of 8 October 1982[^7].
+<sup>1</sup> The Federal Council shall ensure that the population is supplied with the most important therapeutic products that are suitable for controlling communicable diseases, insofar as it is unable to guarantee supply by means of measures under the National Economic Supply Act of 8 October 1982[^8].
 
 <sup>2</sup>
 
@@ -647,9 +649,9 @@ The information system shall be used to:
 
 <sup>8</sup> The Federal Council shall stipulate the requirements for safeguarding and deleting data and regulate the access rights.
 
-<sup>9</sup> The right to receive information on the data in the information system and the right to have the data corrected are governed by Articles 25 and 41 of the Data Protection Act of 25 September 2020[^8].[^9] Requests for information on personal data and for corrections to be made to the data must be sent to the FOPH.
+<sup>9</sup> The right to receive information on the data in the information system and the right to have the data corrected are governed by Articles 25 and 41 of the Data Protection Act of 25 September 2020[^9].[^10] Requests for information on personal data and for corrections to be made to the data must be sent to the FOPH.
 
-###### Art. 60a[^10]
+###### Art. 60a[^11]
 
 ###### Art. 61 Statistical data
 
@@ -661,8 +663,8 @@ The Swiss Federal Statistical Office shall, for statistical purposes, provide th
 
 In order to implement this Act, the FOPH and the competent cantonal authorities may provide foreign authorities that have corresponding tasks and supranational and international organisations with personal data, including data on health, provided the state concerned and in particular its legislation or the supranational or international organisation guarantees an appropriate level of privacy protection for the person concerned:
 
-- a. the legislation of the state concerned or the supranational or international organisation guarantees an appropriate level of data protection in accordance with Article 16 paragraph 1 FADP[^11]; or
-- b. the personal data are disclosed with specific guarantees in accordance with Article 16 paragraph 2 letter c FADP.[^12]
+- a. the legislation of the state concerned or the supranational or international organisation guarantees an appropriate level of data protection in accordance with Article 16 paragraph 1 FADP[^12]; or
+- b. the personal data are disclosed with specific guarantees in accordance with Article 16 paragraph 2 letter c FADP.[^13]
 
 <sup>2</sup>
 
@@ -677,14 +679,14 @@ In particular the following data may be disclosed:
 
 <sup>3</sup>
 
-In derogation from paragraph 1, personal data may only be disclosed abroad if:[^13]
+In derogation from paragraph 1, personal data may only be disclosed abroad if:[^14]
 
-- a.[^14] ...
+- a.[^15] ...
 - b. the person concerned has consented in the given case;
 - c. disclosure in the given case is essential in order to safeguard public health; or
-- d.[^15] disclosure in the given case is required to protect the life or physical integrity of the person concerned and it is not possible to obtain consent from the person concerned within a reasonable time.
+- d.[^16] disclosure in the given case is required to protect the life or physical integrity of the person concerned and it is not possible to obtain consent from the person concerned within a reasonable time.
 
-###### Art. 62a[^16]
+###### Art. 62a[^17]
 
 # Chapter 8 Compensation
 
@@ -704,7 +706,7 @@ The ordering authority may compensate persons who suffer loss or damage as a res
 
 ###### Art. 65 Satisfaction
 
-<sup>1</sup> Any person who is harmed by an officially ordered or officially recommended vaccination has the right to satisfaction if the harm is sufficiently serious to justify this; Articles 47 and 49 of the Code of Obligations[^17] apply by analogy.
+<sup>1</sup> Any person who is harmed by an officially ordered or officially recommended vaccination has the right to satisfaction if the harm is sufficiently serious to justify this; Articles 47 and 49 of the Code of Obligations[^18] apply by analogy.
 
 <sup>2</sup> The satisfaction is determined by the seriousness of the harm.
 
@@ -772,9 +774,9 @@ The proprietor of a mode of transport, an installation or a product shall bear t
 
 If therapeutic products are supplied, the costs shall be borne according to the requirements:
 
-- a. of the Federal Act of 18 March 1994[^18] on Health Insurance;
-- b. of the Federal Act of 20 March 1981[^19] on Accident Insurance;
-- c. of the Federal Act of 19 June 1992[^20] on Military Insurance.
+- a. of the Federal Act of 18 March 1994[^19] on Health Insurance;
+- b. of the Federal Act of 20 March 1981[^20] on Accident Insurance;
+- c. of the Federal Act of 19 June 1992[^21] on Military Insurance.
 
 <sup>3</sup> If the costs are not or not completely assumed in accordance with paragraph 2, they shall be borne by the Confederation.
 
@@ -840,11 +842,11 @@ The Federal Council may enter into international agreements on:
 - c. immediate notification where there is an imminent risk of communicable diseases crossing the national border;
 - d. the harmonisation of measures for detecting, monitoring, preventing and controlling communicable diseases;
 - e. the transport of dead bodies beyond the national border;
-- f.[^21] …
+- f.[^22] …
 
 <sup>2</sup> The competent federal agencies shall work with foreign authorities and institutions and with international organisations.
 
-<sup>3</sup> The FOPH shall carry out the tasks of the National IHR Focal Point in accordance with the International Health Regulations (2005) of 23 May 2005[^22]. In particular, it shall report events to the WHO that could lead to a public health emergency of international concern.
+<sup>3</sup> The FOPH shall carry out the tasks of the National IHR Focal Point in accordance with the International Health Regulations (2005) of 23 May 2005[^23]. In particular, it shall report events to the WHO that could lead to a public health emergency of international concern.
 
 ###### Art. 81 Evaluation
 
@@ -856,7 +858,7 @@ The Federal Council shall periodically review the effectiveness, appropriateness
 
 <sup>1</sup>
 
-Unless a more serious offence under the Swiss Criminal Code[^23] has been committed, any person who wilfully commits any of the following acts shall be liable to a custodial sentence not exceeding three years or to a monetary penalty:
+Unless a more serious offence under the Swiss Criminal Code[^24] has been committed, any person who wilfully commits any of the following acts shall be liable to a custodial sentence not exceeding three years or to a monetary penalty:
 
 - a. failing to take the required containment measures when working with dangerous pathogens in contained systems (Art. 26);
 - b. releasing or marketing pathogens for experimental purposes without a licence (Art. 27);
@@ -884,7 +886,7 @@ Any person who wilfully commits any of the following acts shall be liable to a f
 - k. failing to comply with regulations relating to entering or leaving Switzerland (Art. 41);
 - l. failing to comply with obligations to cooperate (Arts 43, 47 para. 2 and 48 para. 2);
 - m. failing to comply with regulations on transport or on the import, export and transit of goods (Art. 45);
-- n.[^24] …
+- n.[^25] …
 
 <sup>2</sup> A person acting through negligence shall be liable to a fine not exceeding 5,000 francs for contraventions under paragraph 1.
 
@@ -892,7 +894,7 @@ Any person who wilfully commits any of the following acts shall be liable to a f
 
 <sup>1</sup> The prosecution and adjudication of offences is a matter for the cantons.
 
-<sup>2</sup> Articles 6, 7 (offences by businesses) and 15 (forgery of documents, obtaining a false certificate by fraud) of the Federal Act of 22 March 1974[^25] on Administrative Criminal Law also apply to the cantonal authorities.
+<sup>2</sup> Articles 6, 7 (offences by businesses) and 15 (forgery of documents, obtaining a false certificate by fraud) of the Federal Act of 22 March 1974[^26] on Administrative Criminal Law also apply to the cantonal authorities.
 
 # Chapter 12 Final Provisions
 
@@ -900,18 +902,18 @@ Any person who wilfully commits any of the following acts shall be liable to a f
 
 The following Federal Acts are repealed:
 
-- 1. Federal Act of 18 December 1970[^26] on the Control of Communicable Human Diseases;
-- 2. Federal Act of 13 June 1928[^27] on Measures against Tuberculosis.
+- 1. Federal Act of 18 December 1970[^27] on the Control of Communicable Human Diseases;
+- 2. Federal Act of 13 June 1928[^28] on Measures against Tuberculosis.
 
 ###### Art. 86 Amendment of current legislation
 
 The following federal acts are amended as follows:
 
-...[^28]
+...[^29]
 
 ###### Art. 87 Transitional provisions
 
-<sup>1</sup> Licences under Articles 5 paragraph 1<sup>bis</sup>, 29*a* paragraph 1 and 29*c* paragraph 2 of the Epidemics Act of 18 December 1970[^29] remain valid until their expiry date or for for five years after this Act comes into force, whichever is earlier.
+<sup>1</sup> Licences under Articles 5 paragraph 1<sup>bis</sup>, 29*a* paragraph 1 and 29*c* paragraph 2 of the Epidemics Act of 18 December 1970[^30] remain valid until their expiry date or for for five years after this Act comes into force, whichever is earlier.
 
 <sup>2</sup> Recognitions under Article 5 paragraph 1 of the Epidemics Act of 18 December 1970 remain valid until their expiry date or for five years after this Act comes into force, whichever is earlier.
 
@@ -923,35 +925,36 @@ The following federal acts are amended as follows:
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2016[^30]
+Commencement date: 1 January 2016[^31]
 
 [^1]: SR 101
 [^2]: BBl 2011 311
 [^3]: SR 832.10
-[^4]: SR 0.818.103
-[^5]: Amended by Annex No 34 of the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^6]: SR 0.818.103
-[^7]: [AS 1983 931; 1992 288 Annex No 24; 1995 1018, 1794; 1996 3371 Annex 2 No 1; 2001 1439; 2006 2197 Annex No 48; 2010 1881 Annex 1 No II 18; 2012 3655 No I 15. AS 2017 3097 Annex 2 No I]. See now: the National Economic Supply Act of 17 June 2016 (SR 531).
-[^8]: SR 235.1
-[^9]: Amended by Annex 1 No II 75 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^10]: Inserted by No I of the FA of 19 June 2020 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515). Amended by Annex No 2 of the FA of 16 Dec. 2022, in force from 1 Jan. 2023 to 30 June 2024 (AS 2022 817; BBl 2022 1549).
-[^11]: SR 235.1
-[^12]: Amended by Annex 1 No II 75 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^4]: Inserted by Annex No 6 of the FA of 29 Sept. 2023, in force since 1 Aug. 2025 (AS 2025 421; BBl 2023 721).
+[^5]: SR 0.818.103
+[^6]: Amended by Annex No 34 of the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^7]: SR 0.818.103
+[^8]: [AS 1983 931; 1992 288 Annex No 24; 1995 1018, 1794; 1996 3371 Annex 2 No 1; 2001 1439; 2006 2197 Annex No 48; 2010 1881 Annex 1 No II 18; 2012 3655 No I 15. AS 2017 3097 Annex 2 No I]. See now: the National Economic Supply Act of 17 June 2016 (SR 531).
+[^9]: SR 235.1
+[^10]: Amended by Annex 1 No II 75 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^11]: Inserted by No I of the FA of 19 June 2020 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515). Amended by Annex No 2 of the FA of 16 Dec. 2022, in force from 1 Jan. 2023 to 30 June 2024 (AS 2022 817; BBl 2022 1549).
+[^12]: SR 235.1
 [^13]: Amended by Annex 1 No II 75 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^14]: Repealed by Annex 1 No II 75 of the Data Protection Act of 25 Sept. 2020, with effect from 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^15]: Amended by Annex 1 No II 75 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^16]: Inserted by No I of the FA of 19 June 2020 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515). Amended by Annex No 2 of the FA of 16 Dec. 2022, in force from 1 Jan. 2023 to 30 June 2024 (AS 2022 817; BBl 2022 1549).
-[^17]: SR 220
-[^18]: SR 832.10
-[^19]: SR 832.20
-[^20]: SR 833.1
-[^21]: Inserted by No I of the FA of 19 June 2020 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515). Amended by Annex No 2 of the FA of 16 Dec. 2022, in force from 1 Jan. 2023 to 30 June 2024 (AS 2022 817; BBl 2022 1549).
-[^22]: SR 0.818.103
-[^23]: SR 311.0
-[^24]: Inserted by No I of the FA of 19 June 2020 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515). Amended by Annex No 2 of the FA of 16 Dec. 2022, in force from 1 Jan. 2023 to 30 June 2024 (AS 2022 817; BBl 2022 1549).
-[^25]: SR 313.0
-[^26]: [AS 1974 1071; 1985 1992 No I 2; 1991 362 No II 405; 1997 1155 Annex No 5; 2000 1891 No III 2; 2001 2790 Annex No 6; 2003 4803 Annex No 7; 2004 4763 Annex No II 3; 2005 2293; 2006 2197 Annex No 95 4137; 2008 3437 No II 34; 2012 7281]
-[^27]: [BS 4 363; AS 1964 965 No IV let a; 1974 1071 Art. 37; 1985 1992 No I 3; 1991 362 No II 406; 2006 2197 Annex No 96]
-[^28]: The amendments may be consulted under AS 2015 1435.
-[^29]: AS 1997 1155; 2001 2790
-[^30]: FCD of 29 April 2015.
+[^14]: Amended by Annex 1 No II 75 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^15]: Repealed by Annex 1 No II 75 of the Data Protection Act of 25 Sept. 2020, with effect from 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^16]: Amended by Annex 1 No II 75 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^17]: Inserted by No I of the FA of 19 June 2020 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515). Amended by Annex No 2 of the FA of 16 Dec. 2022, in force from 1 Jan. 2023 to 30 June 2024 (AS 2022 817; BBl 2022 1549).
+[^18]: SR 220
+[^19]: SR 832.10
+[^20]: SR 832.20
+[^21]: SR 833.1
+[^22]: Inserted by No I of the FA of 19 June 2020 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515). Amended by Annex No 2 of the FA of 16 Dec. 2022, in force from 1 Jan. 2023 to 30 June 2024 (AS 2022 817; BBl 2022 1549).
+[^23]: SR 0.818.103
+[^24]: SR 311.0
+[^25]: Inserted by No I of the FA of 19 June 2020 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515). Amended by Annex No 2 of the FA of 16 Dec. 2022, in force from 1 Jan. 2023 to 30 June 2024 (AS 2022 817; BBl 2022 1549).
+[^26]: SR 313.0
+[^27]: [AS 1974 1071; 1985 1992 No I 2; 1991 362 No II 405; 1997 1155 Annex No 5; 2000 1891 No III 2; 2001 2790 Annex No 6; 2003 4803 Annex No 7; 2004 4763 Annex No II 3; 2005 2293; 2006 2197 Annex No 95 4137; 2008 3437 No II 34; 2012 7281]
+[^28]: [BS 4 363; AS 1964 965 No IV let a; 1974 1071 Art. 37; 1985 1992 No I 3; 1991 362 No II 406; 2006 2197 Annex No 96]
+[^29]: The amendments may be consulted under AS 2015 1435.
+[^30]: AS 1997 1155; 2001 2790
+[^31]: FCD of 29 April 2015.

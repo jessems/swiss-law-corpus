@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Legge federale del 28 settembre 2012 sulla lotta contro le malattie trasmissibili dell'essere umano (Legge sulle epidemie, LEp)"
 short: "LEp"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2015-297-20240701-it-xml-8.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2015-297-20250801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla lotta contro le malattie trasmissibili<br>dell’essere 
 
 (Legge sulle epidemie, LEp)
 
-del 28 settembre 2012 (Stato 1° luglio 2024)
+del 28 settembre 2012 (Stato 1° agosto 2025)
 
 *L’Assemblea federale della Confederazione Svizzera,*
 
@@ -234,6 +234,8 @@ Il Consiglio federale può:
 - d. obbligare le istituzioni pubbliche e private che hanno un dovere particolare di proteggere la salute delle persone in loro custodia ad adottare provvedimenti di prevenzione appropriati;
 - e. sottoporre all’obbligo di registrazione gli impianti tecnici che possono propagare malattie trasmissibili.
 
+<sup>3</sup> Può vietare il trapianto di dura madre di origine umana.[^5]
+
 ## Sezione 2: Vaccinazioni
 
 ###### Art. 20 Piano nazionale di vaccinazione
@@ -267,7 +269,7 @@ Se esiste un pericolo considerevole, i Cantoni possono dichiarare obbligatorie l
 
 ###### Art. 23 Certificato internazionale di vaccinazione o di profilassi
 
-<sup>1</sup> Il Consiglio federale può prevedere un obbligo di dichiarazione o di autorizzazione per le vaccinazioni che necessitano di un certificato internazionale di vaccinazione o di profilassi secondo l’articolo 36 del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^5].
+<sup>1</sup> Il Consiglio federale può prevedere un obbligo di dichiarazione o di autorizzazione per le vaccinazioni che necessitano di un certificato internazionale di vaccinazione o di profilassi secondo l’articolo 36 del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^6].
 
 <sup>2</sup>
 
@@ -317,7 +319,7 @@ Il Consiglio federale può:
 
 - a. disciplinare il trasporto di agenti patogeni e subordinare ad autorizzazione l’importazione, l’esportazione e il transito degli stessi;
 - b. limitare o vietare l’utilizzazione di determinati agenti patogeni;
-- c.[^6] stabilire i requisiti per l’equipaggiamento dei sistemi chiusi nonché la formazione e la formazione continua delle persone che utilizzano agenti patogeni;
+- c.[^7] stabilire i requisiti per l’equipaggiamento dei sistemi chiusi nonché la formazione e la formazione continua delle persone che utilizzano agenti patogeni;
 - d. prescrivere l’etichettatura dei contenitori di agenti patogeni.
 
 # Capitolo 5: Provvedimenti di lotta
@@ -430,7 +432,7 @@ Se necessario per evitare la propagazione di una malattia trasmissibile, l’UFS
 
 <sup>1</sup> Gli esercenti di impianti portuali e di aeroporti prendono le disposizioni necessarie per attuare i provvedimenti di cui all’articolo 41. Dispongono di propri piani d’emergenza.
 
-<sup>2</sup> Il Consiglio federale designa gli esercenti di impianti portuali e di aeroporti che devono approntare le capacità necessarie secondo l’allegato 1 B del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^7].
+<sup>2</sup> Il Consiglio federale designa gli esercenti di impianti portuali e di aeroporti che devono approntare le capacità necessarie secondo l’allegato 1 B del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^8].
 
 ###### Art. 43 Obbligo di collaborare
 
@@ -450,7 +452,7 @@ Le imprese che trasportano persone nel traffico internazionale per ferrovia, aut
 
 ###### Art. 44 Approvvigionamento con agenti terapeutici
 
-<sup>1</sup> Il Consiglio federale assicura l’approvvigionamento della popolazione con gli agenti terapeutici più importanti per lottare contro le malattie trasmissibili, per quanto non lo possa garantire con i provvedimenti previsti nella legge dell’8 ottobre 1982[^8] sull’approvvigionamento del Paese.
+<sup>1</sup> Il Consiglio federale assicura l’approvvigionamento della popolazione con gli agenti terapeutici più importanti per lottare contro le malattie trasmissibili, per quanto non lo possa garantire con i provvedimenti previsti nella legge dell’8 ottobre 1982[^9] sull’approvvigionamento del Paese.
 
 <sup>2</sup>
 
@@ -645,9 +647,9 @@ Il sistema d’informazione serve a:
 
 <sup>8</sup> Il Consiglio federale stabilisce le condizioni per la conservazione e la cancellazione dei dati e disciplina i diritti d’accesso.
 
-<sup>9</sup> Il diritto di ottenere informazioni relative ai dati che figurano nel sistema d’informazione e il diritto di farli rettificare sono retti dagli articoli 25 e 41 della legge federale del 25 settembre 2020[^9] sulla protezione dei dati (LPD).[^10] Le domande di accesso ai dati personali e di rettifica devono essere indirizzate all’UFSP.
+<sup>9</sup> Il diritto di ottenere informazioni relative ai dati che figurano nel sistema d’informazione e il diritto di farli rettificare sono retti dagli articoli 25 e 41 della legge federale del 25 settembre 2020[^10] sulla protezione dei dati (LPD).[^11] Le domande di accesso ai dati personali e di rettifica devono essere indirizzate all’UFSP.
 
-###### Art. 60a[^11]
+###### Art. 60a[^12]
 
 ###### Art. 61 Dati statistici
 
@@ -659,8 +661,8 @@ L’Ufficio federale di statistica mette ogni anno a disposizione dell’UFSP, p
 
 Ai fini dell’esecuzione della presente legge, l’UFSP e le autorità cantonali competenti possono comunicare alle autorità estere incaricate di compiti corrispondenti, nonché a organizzazioni sopranazionali e internazionali, dati personali, inclusi dati concernenti la salute, se:
 
-- a. la legislazione dello Stato in questione oppure l’organizzazione sopranazionale o internazionale garantisce una protezione adeguata dei dati conformemente all’articolo 16 capoverso 1 LPD[^12]; o
-- b. i dati personali sono comunicati con le garanzie specifiche di cui all’articolo 16 capoverso 2 lettera c LPD.[^13]
+- a. la legislazione dello Stato in questione oppure l’organizzazione sopranazionale o internazionale garantisce una protezione adeguata dei dati conformemente all’articolo 16 capoverso 1 LPD[^13]; o
+- b. i dati personali sono comunicati con le garanzie specifiche di cui all’articolo 16 capoverso 2 lettera c LPD.[^14]
 
 <sup>2</sup>
 
@@ -675,14 +677,14 @@ Possono essere comunicati in particolare i dati seguenti:
 
 <sup>3</sup>
 
-In deroga al capoverso 1, i dati personali possono essere comunicati all’estero se:[^14]
+In deroga al capoverso 1, i dati personali possono essere comunicati all’estero se:[^15]
 
-- a.[^15] *...*
+- a.[^16] *...*
 - b. la persona interessata ha dato il suo consenso nel caso specifico;
 - c. nel caso specifico, la comunicazione è indispensabile per tutelare la salute pubblica; o
-- d.[^16] nel caso specifico, la comunicazione è indispensabile per proteggere la vita o l’integrità fisica della persona interessata e non è possibile ottenere il suo consenso entro un termine ragionevole.
+- d.[^17] nel caso specifico, la comunicazione è indispensabile per proteggere la vita o l’integrità fisica della persona interessata e non è possibile ottenere il suo consenso entro un termine ragionevole.
 
-###### Art. 62a[^17]
+###### Art. 62a[^18]
 
 # Capitolo 8: Indennizzo
 
@@ -702,7 +704,7 @@ L’autorità che ha ordinato un provvedimento secondo gli articoli 33–38 nonc
 
 ###### Art. 65 Riparazione morale
 
-<sup>1</sup> Chi subisce un danno in seguito a una vaccinazione ordinata o raccomandata dalle autorità ha diritto a una riparazione morale se la gravità della lesione lo giustifica; gli articoli 47 e 49 del Codice delle obbligazioni[^18] si applicano per analogia.
+<sup>1</sup> Chi subisce un danno in seguito a una vaccinazione ordinata o raccomandata dalle autorità ha diritto a una riparazione morale se la gravità della lesione lo giustifica; gli articoli 47 e 49 del Codice delle obbligazioni[^19] si applicano per analogia.
 
 <sup>2</sup> La riparazione morale è calcolata in base alla gravità della lesione.
 
@@ -770,9 +772,9 @@ Il proprietario di un mezzo di trasporto, di un impianto o di merci assume le sp
 
 In caso di distribuzione di agenti terapeutici, l’assunzione delle spese si conforma alle condizioni previste:
 
-- a. nella legge federale del 18 marzo 1994[^19] sull’assicurazione malattie;
-- b. nella legge federale del 20 marzo 1981[^20] sull’assicurazione contro gli infortuni;
-- c. nella legge federale del 19 giugno 1992[^21] sull’assicurazione militare.
+- a. nella legge federale del 18 marzo 1994[^20] sull’assicurazione malattie;
+- b. nella legge federale del 20 marzo 1981[^21] sull’assicurazione contro gli infortuni;
+- c. nella legge federale del 19 giugno 1992[^22] sull’assicurazione militare.
 
 <sup>3</sup> Se non sono assunte, in tutto o in parte, secondo il capoverso 2, le spese sono a carico della Confederazione.
 
@@ -838,11 +840,11 @@ Il Consiglio federale può concludere accordi internazionali concernenti:
 - c. l’informazione immediata nel caso in cui vi sia un pericolo imminente che malattie trasmissibili si propaghino oltre i confini nazionali;
 - d. l’armonizzazione dei provvedimenti atti ad individuare, sorvegliare, prevenire le malattie trasmissibili e a lottare contro di esse;
 - e. il trasporto transfrontaliero di cadaveri;
-- f.[^22] ...
+- f.[^23] ...
 
 <sup>2</sup> I servizi federali competenti collaborano con autorità e istituzioni estere, nonché con organizzazioni internazionali.
 
-<sup>3</sup> L’UFSP assume i compiti del Centro nazionale previsto dal Regolamento sanitario internazionale (2005) del 23 maggio 2005[^23]. In particolare comunica all’OMS gli eventi che possono costituire una situazione d’emergenza sanitaria di portata internazionale.
+<sup>3</sup> L’UFSP assume i compiti del Centro nazionale previsto dal Regolamento sanitario internazionale (2005) del 23 maggio 2005[^24]. In particolare comunica all’OMS gli eventi che possono costituire una situazione d’emergenza sanitaria di portata internazionale.
 
 ###### Art. 81 Valutazione
 
@@ -854,7 +856,7 @@ Il Consiglio federale esamina periodicamente l’efficacia, l’adeguatezza e l�
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché non si tratti di un reato più grave secondo il Codice penale[^24], chiunque intenzionalmente:
+È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché non si tratti di un reato più grave secondo il Codice penale[^25], chiunque intenzionalmente:
 
 - a. non ha preso le necessarie misure di confinamento in caso di utilizzazione di agenti patogeni pericolosi in sistemi chiusi (art. 26);
 - b. senza autorizzazione immette nell’ambiente a titolo sperimentale o mette in commercio agenti patogeni (art. 27);
@@ -882,7 +884,7 @@ Il Consiglio federale esamina periodicamente l’efficacia, l’adeguatezza e l�
 - k. viola le disposizioni sull’entrata o l’uscita dalla Svizzera (art. 41);
 - l. viola l’obbligo di collaborare (art. 43, 47 cpv. 2 e 48 cpv. 2);
 - m. viola le disposizioni sul trasporto, l’importazione, l’esportazione e il transito di merci (art. 45);
-- n.[^25] ...
+- n.[^26] ...
 
 <sup>2</sup> Se ha agito per negligenza, per i reati di cui al capoverso 1 l’autore è punito con la multa fino a 5000 franchi.
 
@@ -890,7 +892,7 @@ Il Consiglio federale esamina periodicamente l’efficacia, l’adeguatezza e l�
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-<sup>2</sup> Gli articoli 6 e 7 (Infrazioni commesse nell’azienda), nonché 15 (Falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^26] sul diritto penale amministrativo si applicano anche alle autorità cantonali.
+<sup>2</sup> Gli articoli 6 e 7 (Infrazioni commesse nell’azienda), nonché 15 (Falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^27] sul diritto penale amministrativo si applicano anche alle autorità cantonali.
 
 # Capitolo 12: Disposizioni finali
 
@@ -898,18 +900,18 @@ Il Consiglio federale esamina periodicamente l’efficacia, l’adeguatezza e l�
 
 Le seguenti leggi federali sono abrogate:
 
-- 1. legge federale del 18 dicembre 1970[^27] per la lotta contro le malattie trasmissibili dell’uomo;
-- 2. legge federale del 13 giugno 1928[^28] per la lotta contro la tubercolosi.
+- 1. legge federale del 18 dicembre 1970[^28] per la lotta contro le malattie trasmissibili dell’uomo;
+- 2. legge federale del 13 giugno 1928[^29] per la lotta contro la tubercolosi.
 
 ###### Art. 86 Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^29]
+…[^30]
 
 ###### Art. 87 Disposizioni transitorie
 
-<sup>1</sup> Le autorizzazioni di cui agli articoli 5 capoverso 1<sup>bis</sup>, 29*a* capoverso 1 e 29*c* capoverso 2 della legge del 18 dicembre 1970[^30] sulle epidemie restano valide sino alla loro scadenza, ma al massimo fino a cinque anni dopo l’entrata in vigore della presente legge.
+<sup>1</sup> Le autorizzazioni di cui agli articoli 5 capoverso 1<sup>bis</sup>, 29*a* capoverso 1 e 29*c* capoverso 2 della legge del 18 dicembre 1970[^31] sulle epidemie restano valide sino alla loro scadenza, ma al massimo fino a cinque anni dopo l’entrata in vigore della presente legge.
 
 <sup>2</sup> I riconoscimenti di cui all’articolo 5 capoverso 1 della legge del 18 dicembre 1970 sulle epidemie restano validi fino allo loro scadenza, ma al massimo fino a cinque anni dopo l’entrata in vigore della presente legge.
 
@@ -921,36 +923,37 @@ Le leggi federali qui appresso sono modificate come segue:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2016[^31]
+Data dell’entrata in vigore: 1° gennaio 2016[^32]
 
 [^1]: RS 101
 [^2]: FF 2011 283
 [^3]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^4]: RS 832.10
-[^5]: RS 0.818.103
-[^6]: Nuovo testo giusta l’all. n. 34 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^7]: RS 0.818.103
-[^8]: [RU 1983 931; 1992 288 all. n. 24; 1995 1018, 1794; 1996 3371 all. 2 n. 1; 2001 1439; 2006 2197 all. n. 48; 2010 1881 all. 1 n. II 18; 2012 3655 I 15. RU 2017 3097 all. 2 n. I]. Vedi ora l’O del 17 giu. 2016 (RS 531).
-[^9]: RS 235.1
-[^10]: Nuovo testo giusta l’all. 1 n. II 75 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^11]: Introdotto dal n. I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
-[^12]: RS 235.1
-[^13]: Nuovo testo giusta l’all. 1 n. II 75 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^14]: Nuovo testo giusta l’all. 1 n. II 75 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^15]: Abrogata dall’all. 1 n. II 75 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^16]: Nuovo testo giusta l’all. 1 n. II 75 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^17]: Introdotto dal n. I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
-[^18]: RS 220
-[^19]: RS 832.10
-[^20]: RS 832.20
-[^21]: RS 833.1
-[^22]: Introdotta dal n. I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
-[^23]: RS 0.818.103
-[^24]: RS 311.0
-[^25]: Introdotta dal n. I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
-[^26]: RS 313.0
-[^27]: [RU 1974 1071, 1985 1992 n. I 2, 1991 362 n. II 405, 1997 1155 all. n. 5, 2000 1891 n. III 2, 2001 2790 all. n. 6, 2003 4803 all. n. 7, 2004 4763 all. n. II 3, 2005 2293, 2006 2197 all. n. 95 4137, 2008 3437 n. II 34, 2012 7281]
-[^28]: [CS 4 367; RU 1964 981 n. IV lett. a, 1974 1071 art. 37, 1985 1992 n. I 3, 1991 362 n. II 406, 2006 2197 all. n. 96]
-[^29]: Le mod. possono essere consultate alla RU 2015 1435.
-[^30]: RU 1997 1155, 2001 2790
-[^31]: DCF del 29 apr. 2015.
+[^5]: Introdotto dall’all. n. 6 della LF del 29 set. 2025, in vigore dal 1° ago. 2025 (RU 2025 421; FF 2023 721).
+[^6]: RS 0.818.103
+[^7]: Nuovo testo giusta l’all. n. 34 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^8]: RS 0.818.103
+[^9]: [RU 1983 931; 1992 288 all. n. 24; 1995 1018, 1794; 1996 3371 all. 2 n. 1; 2001 1439; 2006 2197 all. n. 48; 2010 1881 all. 1 cifra II n. 18; 2012 3655 cifra I n. 15. RU 2017 3097 all. 2 cifra I]. Vedi ora l’O del 17 giu. 2016 (RS 531).
+[^10]: RS 235.1
+[^11]: Nuovo testo giusta l’all. 1 cifra II n. 75 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^12]: Introdotto dalla cifra I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 cifra III n. 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
+[^13]: RS 235.1
+[^14]: Nuovo testo giusta l’all. 1 cifra II n. 75 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^15]: Nuovo testo giusta l’all. 1 cifra II n. 75 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^16]: Abrogata dall’all. 1 cifra II n. 75 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^17]: Nuovo testo giusta l’all. 1 cifra II n. 75 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^18]: Introdotto dalla cifra I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 cifra III n. 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
+[^19]: RS 220
+[^20]: RS 832.10
+[^21]: RS 832.20
+[^22]: RS 833.1
+[^23]: Introdotta dalla cifra I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 cifra III n. 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
+[^24]: RS 0.818.103
+[^25]: RS 311.0
+[^26]: Introdotta dalla cifraI della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 cifra III n. 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
+[^27]: RS 313.0
+[^28]: [RU 1974 1071; 1985 1992 cifra I n. 2; 1991 362 cifra II n. 405; 1997 1155 all. n. 5; 2000 1891 cifra III n. 2; 2001 2790 all. n. 6; 2003 4803 all. n. 7; 2004 4763 all. cifra II n. 3; 2005 2293; 2006 2197 all. n. 95, 4137; 2008 3437 cifra II n. 34; 2012 7281]
+[^29]: [CS 4 367; RU 1964 981 cifra IV lett. a; 1974 1071 art. 37; 1985 1992 cifra I n. 3; 1991 362 cifra II, 406; 2006 2197 all. n. 96]
+[^30]: Le mod. possono essere consultate alla RU 2015 1435.
+[^31]: RU 1997 1155, 2001 2790
+[^32]: DCF del 29 apr. 2015.
