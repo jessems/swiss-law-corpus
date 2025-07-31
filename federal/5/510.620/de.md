@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20250101-de-xml-2.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20250801/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20250801-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Geoinformation
 
 (Geoinformationsverordnung, GeoIV)
 
-vom 21. Mai 2008 (Stand am 1. Januar 2025)
+vom 21. Mai 2008 (Stand am 1. August 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -659,8 +659,8 @@ Anhang 1
 | Landwirtschaft (Grundlagendaten) | SR *700.1* Art. 14 | BLW |  |  | A | X | 77 |
 | Sachplan geologische Tiefenlager | SR *732.11* Art. 5 SR *700.1* Art. 14 ff. | BFE [ARE] |  |  | A | X | 78 |
 | Fuss- und Wanderwegnetze | SR *704* Art. 4, 16 | Kantone <br>[ASTRA] |  |  | A | X | 79 |
-| Hochwasserschutz (Erhebungen von gesamtschweizerischem Interesse) | SR *721.100* Art. 13 SR *721.100.1* Art. 26 | BAFU |  |  | A |  | 80 |
-| Schutz vor Naturereignissen (weitere Erhebungen) | SR *721.100* Art. 14 SR *721.100.1* Art. 24, 27 Abs. 1 Bst. a, d und f SR*921.0* Art. 36 SR*921.01* Art. 15 Abs. 1 Bst. a, Art. 16 Abs. 1 | Kantone [BAFU] |  |  | A |  | 81 |
+| Schutz vor Naturereignissen (Erhebungen von gesamtschweizerischem Interesse) | SR *721.100* Art. 13 SR *721.100.1* Art. 4 SR *921.01* Art. 16 Abs. 1 | BAFU |  |  | A | X | 80 |
+| Schutz vor Naturereignissen (weitere Erhebungen) | SR *721.100* Art. 14 SR *721.100.1* Art. 5 SR *921.01* Art. 16 Abs. 2 | Kantone [BAFU] |  |  | A | X | 81 |
 | Übersicht Wasserkraftanlagen (WASTA) | SR *721.80* <br>Art. 29*a* | BFE |  |  | A | X | 82 |
 | VAEW-Gebiete | SR *721.821* Art. 5 | BFE |  |  | A | X | 85 |
 | Nationalstrassen | SR *725.11* Art. 11 BBl *2017*7807 Anhang | ASTRA | X |  | A | X | 86 |
@@ -731,8 +731,8 @@ Anhang 1
 | Schweizerisches Landesforstinventar (Grundlagen) | SR *921.0*<br>Art. 33, 34 SR *921.01* <br>Art. 37*a* | WSL <br>[BAFU] |  |  | B |  | 163 |
 | Schweizerisches Landesforstinventar (Ergebnisbericht) | SR *921.0*<br>Art. 33, 34 SR *921.01* <br>Art. 37*a* | WSL <br>[BAFU] |  |  | A |  | 164 |
 | Langfristige Wald-Ökosystemforschung und Sanasilva-Inventur | SR *921.0*<br>Art. 33, 34 SR *921.01* <br>Art. 37*a* | WSL <br>[BAFU] |  |  | B |  | 165 |
-| Gefahrenkarten | SR *921.0* Art. 36 SR *721.100* Art. 6 SR *921.01* Art. 15 Abs. 1 Bst. c SR *721.100.1* Art. 21, 27 Abs. 1 Bst. c | Kantone [BAFU] |  |  | A |  | 166 |
-| Gefahrenkataster (Ereigniskataster) | SR *921.0* Art. 36 SR *721.100* Art. 6 SR *921.01* Art. 15 Abs. 1 Bst. b SR *721.100.1* Art. 21, 27 Abs. 1 Bst. b | Kantone [BAFU] |  |  | A |  | 167 |
+| Gefahrengebiete | SR *721.100.1* Art. 5 Abs. 2 SR *921.01* Art. 16 Abs. 3 | Kantone [BAFU] |  |  | A | X | 166 |
+| Ereigniskataster Naturgefahren | SR *721.100.1* Art. 5 Abs. 1 Bst. b und Bst. d SR *921.01* Art. 16 Abs. 2 Bst. a und Bst. c | Kantone [BAFU] |  |  | A | X | 167 |
 | Jagdbanngebiete kantonal | SR *922.0*<br>Art. 3, 11 | Kantone <br>[BAFU] |  |  | A | X | 168 |
 | Steinbockkolonien | SR *922.0* Art. 7 Abs. 3 SR *922.27* <br>Art. 1, 2 | BAFU |  |  | A | X | 169 |
 | Bundesinventar der <br>Eidg. Jagdbanngebiete (inkl. Routennetz) | SR *922.0**<br>*Art. 11 SR *922.31*<br>Art. 1 ff | BAFU <br> |  |  | A | X | 170 |
@@ -795,6 +795,13 @@ Anhang 1
 | Projekte für Photovoltaik-Grossanlagen nach Art. 71*a* EnG | SR *730.01* Art. 9*h* | BFE |  |  | A | X | 229 |
 | Projekte für Windenergieanlagen nach Artikel 71*c* EnG | SR *730.01* Art. 9*k* | BFE |  |  | A | X | 230 |
 | Produktionsanlagen, die erneuerbare Brenn- und Treibstoffe sowie Wasserstoff herstellen | SR *730.01* <br>Art. 69*b* SR *730.010.2* Art. 4 | BFE |  |  | A | X | 231 |
+| Schutzbautenkataster | SR *721.100.1* Art. 5 Abs. 1 Bst. c und Bst. d SR *921.01* Art. 16 Abs. 2 Bst. b und Bst. c | Kantone [BAFU] |  |  | A | X | 232 |
+| Kantonale Risikoübersichten Naturgefahren | SR *721.100.1* Art. 5 Abs. 1 Bst. f SR *921.01* Art. 16 Abs. 2 Bst. e | Kantone [BAFU] |  |  | A | X | 233 |
+| Warneinrichtungen Naturgefahren | SR *721.100.1* Art. 7 Abs. 1 Bst. c SR *921.01* Art. 17*a* Abs. 1 Bst. c | Kantone [BAFU] |  |  | A | X | 234 |
+| Entschädigungsberechtigte Entlastungsräume | SR *721.100.1* Art. 8 Abs. 4 SR *921.01* Art. 17*b* Abs. 3 | Kantone [BAFU] |  |  | A | X | 235 |
+| Vermessung von Fliessgewässern | SR *721.100.1* Art. 4 Abs. 1 Bst. b | BAFU |  |  | A | X | 236 |
+| Kantonale Vermessung von Fliessgewässern | SR *721.100.1* Art. 5 Abs. 1 Bst. a | Kantone [BAFU] |  |  | A | X | 237 |
+| Nationale Risikoübersichten | SR *721.100.1* Art. 4 Abs. 1 Bst. f SR *921.01* Art. 16 Abs. 1 Bst. d | BAFU |  |  | A | X | 238 |
 
 Anhang 2
 
