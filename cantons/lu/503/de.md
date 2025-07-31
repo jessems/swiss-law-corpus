@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "503"
 title: "Verordnung über die Benützung kantonaler Schulanlagen durch Dritte"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/184737/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10032"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 503
 Verordnung
 über die Benützung kantonaler Schulanlagen
 durch Dritte
-vom 24. November 1995 (Stand 1. September 2014)
+vom 24. November 1995 (Stand 1. August 2025)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 19931,
 auf Antrag des Erziehungs- und Kulturdepartementes und des Baudepartementes,
 beschliesst:
 
@@ -34,7 +34,7 @@ Schulzwecke nutzen.
 3
 
 Werden Schulanlagen durch kantonale Amtsstellen und Organe benützt, richten sich
-die Ansätze für die Benützung nach den Vorgaben der Dienststelle Immobilien 2.
+die Ansätze für die Benützung nach den Vorgaben der Dienststelle Immobilien2.
 
 § 2
 
@@ -150,8 +150,8 @@ Sofern mit der Benützung kantonaler Schulanlagen gewinnbringende Einnahmen erzi
 
 2
 
-Umfangreiche Vorbereitungs- und Abräumarbeiten, Apparatebedienung, die Anwesenheit des Hauswarts nach 22 Uhr sowie an Samstagen, Sonn- und Feiertagen werden nach
-Zeitaufwand in Rechnung gestellt.
+Umfangreiche Vorbereitungs- und Abräumarbeiten, Apparatebedienung, die Anwesenheit des Hauswarts nach 17 Uhr sowie an Samstagen, Sonn- und Feiertagen werden nach
+Zeitaufwand in Rechnung gestellt. *
 
 § 9
 
@@ -170,19 +170,9 @@ auf Gesuch hin die Entrichtung von Gebühren erlassen werden, wenn keine Gewinne
 Gebührenerhebung
 Die zuständige Schulleitung erhebt die Gebühren.
 
-§ 11
+§ 11 *
 
-Indexierung
-Die Gebührenansätze entsprechen einem Indexstand von 102,9 Punkten per Ende Oktober 2003 gemäss Landesindex der Konsumentenpreise (Stand Mai 2000 = 100 Punkte). *
-1
-
-2
-
-Wenn sich der Index um fünf Punkte verändert, werden die Ansätze auf den folgenden
-1. August der Teuerung angepasst, wobei die Ansätze jeweils auf die nächsten fünf Franken aufgerundet werden.
-3
-
-Die Dienststelle Immobilien weist die Schulleitungen schriftlich auf einen Anpassungsbedarf bei den Gebühren hin. *
+…
 
 § 12
 
@@ -195,47 +185,44 @@ beim Finanzdepartement nach den Vorschriften des Gesetzes über die Verwaltungsr
 
 Entscheide über die Gebührenfestsetzung sind gemäss den § 22 und 27 des Gebührengesetzes4 anfechtbar.
 
-3
-4
-
-SRL Nr. 40
-SRL Nr. 680
-
-4
-
-Nr. 503
-
 § 13
 
 Aufhebung eines Erlasses
-Das Reglement über die Benützung von Räumen und Einrichtungen der Kantonsschulen sowie der kantonalen Seminarien durch Vereine, Gesellschaften usw. vom 9. Oktober
-19755 wird aufgehoben.
+Das Reglement über die Benützung von Räumen und Einrichtungen der Kantonsschulen sowie der kantonalen Seminarien durch Vereine, Gesellschaften usw. vom 9. Oktober 19755 wird aufgehoben.
 1
 
 § 14
 1
 
+3
+4
 5
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 1996 in Kraft. Sie ist zu veröffentlichen.
 
+SRL Nr. 40
+SRL Nr. 680
 Das Reglement (SRL Nr. 503) wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert.
 
-Nr. 503
+4
 
-5
+Nr. 503
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 §1
 §3
+§ 8 Abs. 2
 § 9 Abs. 1
+§ 11
 § 11 Abs. 1
 § 11 Abs. 3
 § 12 Abs. 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 3
 Anhang 4
@@ -245,12 +232,16 @@ Beschlussdatum
 24.11.1995
 16.12.2003
 16.12.2003
+11.02.2025
 16.12.2003
+11.02.2025
 16.12.2003
 16.12.2003
 28.11.2008
 16.04.2013
+11.02.2025
 04.12.2012
+11.02.2025
 04.12.2012
 04.12.2012
 19.08.2014
@@ -259,12 +250,16 @@ Inkrafttreten
 01.01.1996
 01.01.2004
 01.01.2004
+01.08.2025
 01.01.2004
+01.08.2025
 01.01.2004
 01.01.2004
 01.01.2009
 01.08.2013
+01.08.2025
 01.08.2013
+01.08.2025
 01.01.2013
 01.01.2013
 01.09.2014
@@ -275,8 +270,12 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
+geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 aufgehoben
@@ -287,19 +286,23 @@ Fundstelle G
 G 1995 454
 G 2003 413
 G 2003 413
+G 2025-023
 G 2003 413
+G 2025-023
 G 2003 413
 G 2003 413
 G 2008 425
 G 2013 158
+G 2025-023
 G 2012 385
+G 2025-023
 G 2012 368
 G 2012 368
 G 2014 332
 
-6
-
 Nr. 503
+
+5
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -315,6 +318,10 @@ Beschlussdatum
 04.12.2012
 16.04.2013
 19.08.2014
+11.02.2025
+11.02.2025
+11.02.2025
+11.02.2025
 
 Inkrafttreten
 01.01.1996
@@ -329,6 +336,10 @@ Inkrafttreten
 01.01.2013
 01.08.2013
 01.09.2014
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2025
 
 Element
 Erlass
@@ -343,6 +354,10 @@ Anhang 3
 Anhang 4
 Anhang 1
 Anhang 5
+§ 8 Abs. 2
+§ 11
+Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
@@ -357,6 +372,10 @@ aufgehoben
 aufgehoben
 Inhalt geändert
 aufgehoben
+geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 1995 454
@@ -371,93 +390,93 @@ G 2012 368
 G 2012 368
 G 2013 158
 G 2014 332
+G 2025-023
+G 2025-023
+G 2025-023
+G 2025-023
 
 Nr. 503-A1
 
 1
 Anhang 1
-(Stand 01.08.2013)
+(Stand 01.08.2025)
 
 Gebührentarif für die Benützung
 kantonaler Schulanlagen
 1. Schulzimmer (Benützung bis 4 Stunden)
-Schulzimmer bis 25 Arbeitsplätze (inkl. Hellraum- und Diaprojektor)
+Schulzimmer bis 25 Arbeitsplätze (inkl. Infrastruktur)
 jedes zusätzliche gleich grosse Schulzimmer
 (Benützung zur gleichen Zeit)
 
 Fr.
 
-60.–
-45.–
+65.–
+50.–
 
-Schulzimmer ab 26 Arbeitsplätze (inkl. Hellraum- und Diaprojektor)
+Schulzimmer ab 26 Arbeitsplätze (inkl. Infrastruktur)
 jedes zusätzliche gleich grosse Schulzimmer
 (Benützung zur gleichen Zeit)
 
-85.–
-70.–
+90.–
+75.–
 
 Informatikzimmer bis 15 Arbeitsplätze (inkl. Informatikausstattung,
 ohne Demonstrationsmaterial)
 
-160.–
+170.–
 
 Informatikzimmer ab 16 Arbeitsplätze (inkl. Informatikausstattung,
 ohne Demonstrationsmaterial)
 
-260.–
+275.–
 
 Fachzimmer für naturwissenschaftliche Fächer (inkl. Ausstattung)
 
-85.–
+90.–
 
 Fachraum für Hauswirtschaft, Handarbeit oder Werken
 (inkl. Ausstattung)
 
-110.–
-
-Sprachlabor (inkl. Ausstattung)
-
-135.–
+115.–
 
 Schulküche
 
-200.–
+215.–
 
 Konferenz- und Sitzungszimmer
 
-110.–
+115.–
 
 Bei der Benützung für je weitere 4 Stunden ermässigen sich diese
 Gebühren um jeweils 25 Prozent.
 2. Säle (Benützung bis 4 Stunden)
-Hörsaal bis 75 Arbeitsplätze (inkl. Hellraum- und Diaprojektor)
+Hörsaal bis 75 Arbeitsplätze (inkl. Infrastruktur)
 
-110.–
+115.–
 
-Hörsaal ab 76 Arbeitsplätze (inkl. Hellraum- und Diaprojektor)
+Hörsaal ab 76 Arbeitsplätze (inkl. Infrastruktur)
 
-160.–
+170.–
 
 Zeichensaal
 
-85.–
+90.–
 
 Singsaal
 
-85.–
+90.–
 
 Aula bis 200 Sitzplätze, ohne Bühne
 Aula bis 200 Sitzplätze, mit Bühne
 
-200.–
-260.–
+215.–
+275.–
 
 Aula ab 201 Sitzplätze, ohne Bühne
 Aula ab 201 Sitzplätze, mit Bühne
 
-375.–
-500.–
+400.–
+530.–
 
 2
 
@@ -467,16 +486,16 @@ Fr.
 Bühne klein
 Bühne gross
 
-135.–
-260.–
+145.–
+275.–
 
 Mensa/Kantine
 Foyer
 andere Säle
 
-260.–
-200.–
-200.–
+275.–
+215.–
+215.–
 
 Bei der Benützung für je weitere 4 Stunden ermässigen sich diese
 Gebühren um jeweils 25 Prozent.
@@ -485,22 +504,22 @@ Benützung bis 2 Stunden
 Benützung 2–4 Stunden
 Benützung 4–8 Stunden
 
-110.–
-190.–
-300.–
+115.–
+200.–
+320.–
 
 Kraftraum, pro 2 Stunden
 
-85.–
+90.–
 
 4. Schwimmhallen (inkl. Garderoben/Duschen)
 Benützung bis 2 Stunden
 Benützung 2–4 Stunden
 Benützung 4–8 Stunden
 
-135.–
-235.–
-400.–
+145.–
+250.–
+425.–
 
 5. Aussensportanlagen (inkl. Garderoben/Duschen)
 Rasenspielfeld, Benützung bis 2 Stunden
@@ -514,14 +533,14 @@ Benützung bis 4 Stunden
 gesamte Sportanlage der Kantonsschule Luzern,
 Benützung 4–8 Stunden
 
-110.–
-190.–
-300.–
-110.–
-190.–
-300.–
-750.–
-1400.–
+115.–
+200.–
+320.–
+115.–
+200.–
+320.–
+800.–
+1500.–
 
 6. Apparate und Aussengegenstände (zusätzlich zu den Raumgebühren, wenn nicht ausdrücklich in diesen inbegriffen)
 Orgel
@@ -529,40 +548,32 @@ Konzertflügel (Instrumentenstimmung zu Lasten
 der benützenden Person)
 Klavier (Instrumentenstimmung zu Lasten
 der benützenden Person)
-Musikabspielgeräte
 Beschallungsanlage (Aula)
-Computer (inkl. Drucker)
+Projektionsanlage
 
-110.–
-70.–
-45.–
-30.– bis 45.–
-135.–
-85.–
+115.–
+75.–
+50.–
+145.–
+50.– bis 90.–
 
 Nr. 503-A1
 
-Projektionsanlage
-TV-/Video-Anlage
-
 3
-Fr.
-
-45.– bis 85.–
-70.–
 
 Weitere Geräte und Anlagen nach spezieller Vereinbarung.
 7. Zuschläge
 Erhebt die gesuchstellende Person von den benützenden oder besuchenden Personen
 Eintrittsgelder oder betreibt sie während der Benützungsdauer einen Wirtschaftsbetrieb, wird ein Zuschlag bis Fr. 1000.– pro Tag erhoben. Wird mit der Benützung ein
-kommerzieller Zweck verfolgt, wird ein Zuschlag bis Fr. 5500.– pro Tag erhoben.
-Aufwendungen für umfangreiche Vorbereitungs- und Abräumarbeiten, für die Apparatebedienung und für die Anwesenheit des Hauswarts nach 22 Uhr sowie an Samstagen, Sonn- und Feiertagen werden pro Stunde mit Fr. 70.– in Rechnung gestellt.
+kommerzieller Zweck verfolgt, wird ein Zuschlag bis Fr. 6000.– pro Tag erhoben.
+Aufwendungen für umfangreiche Vorbereitungs- und Abräumarbeiten, für die Apparateinstruktion oder -bedienung und für die Anwesenheit des Hauswarts nach 17 Uhr
+sowie an Samstagen, Sonn- und Feiertagen werden pro Stunde mit Fr. 75.– in Rechnung gestellt.
 
 Nr. 503-A2
 
 1
 Anhang 2
-(Stand 01.08.2013)
+(Stand 01.08.2025)
 
 Gebührentarif für die Dauerbenützung kantonaler
 Schulanlagen durch Sportvereine, kulturelle Vereine
@@ -573,7 +584,6 @@ zu entrichten:
 1. Benützung von Schulanlagen während der Woche
 Schulzimmer
 Informatik- und Fachzimmer
-Sprachlabor
 Schulküche
 Hörsaal
 Aula
@@ -582,20 +592,18 @@ Turnhalle (mit Garderobe/Duschen)
 Schwimmhalle (mit Garderobe/Duschen)
 
 15.–
-35.–
-35.–
-35.–
-35.–
-35.–
+40.–
+40.–
+40.–
+40.–
 20.–
 20.–
-45.–
+50.–
 
 2. Benützung von Schulanlagen an Wochenenden und
 Feiertagen und für Wettkämpfe während der Woche
 Schulzimmer
 Informatik- und Fachzimmer
-Sprachlabor
 Schulküche
 Hörsaal
 Aula
@@ -604,15 +612,14 @@ Einfach-Turnhalle (mit Garderobe/Duschen)
 Mehrfach-Turnhalle (mit Garderobe/Duschen)
 Schwimmhalle (mit Garderobe/Duschen)
 
-25.–
-65.–
-65.–
-65.–
-65.–
-65.–
-40.–
-40.–
-80.–
-90.–
+30.–
+70.–
+70.–
+70.–
+70.–
+45.–
+45.–
+85.–
+95.–
 
 Fr.
