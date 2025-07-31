@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.114"
 title: "Reglement betreffend Lohneinreihung und Entschädigungen von Mitarbeitenden der Gebäudeversicherung Zug"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/243808/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/255713/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34500"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ betreffend Lohneinreihung und Entschädigungen von
 Mitarbeitenden der Gebäudeversicherung Zug
 (Lohneinreihungs- und Entschädigungsreglement GVZG;
 LER GVZG)
-Vom 23. November 2023 (Stand 1. Januar 2024)
+Vom 23. November 2023 (Stand 1. August 2025)
 
 Der Verwaltungsrat der Gebäudeversicherung Zug,
 gestützt auf § 7 Abs. 2 Bst. f des Gesetzes über die Gebäudeversicherung
@@ -102,18 +102,23 @@ BGS 154.221
 Änderungstabelle - Nach Beschluss
 Beschluss
 23.11.2023
+11.06.2025
 
 Inkrafttreten
 01.01.2024
+01.08.2025
 
 Element
 Erlass
+Anhang 722.114-A1
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 GS Fundstelle
 GS 2023/078
+GS 2025/045
 
 3
 
@@ -122,20 +127,25 @@ GS 2023/078
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Anhang 722.114-A1
 
 4
 
 Beschluss
 23.11.2023
+11.06.2025
 
 Inkrafttreten
 01.01.2024
+01.08.2025
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 GS Fundstelle
 GS 2023/078
+GS 2025/045
 
 Kanton Zug
 
@@ -143,7 +153,7 @@ Kanton Zug
 
 Anhang LER GVZG: Zuordnung Funktionen GVZG zu
 Referenzfunktionen LEVO gemäss § 3 Abs. 1 LER GVZG
-(Stand 23. November 2023)
+(Stand 11. Juni 2025)
 
 Referenzfunktionen
 LEVO
@@ -156,6 +166,9 @@ Administrative
 Sachbearbeitung 2
 Administrative
 Sachbearbeitung 3
+Fachbearbeitung 1
+
+Fachbearbeitung 2
 
 Funktionen LER GVZG
 
@@ -178,10 +191,13 @@ Sachbearbeitung, Kundendienst
 
 12
 
- Direktions-Assistenz
- Spezialisierte Sachbearbeitung
+• Direktions-Assistenz
+• Spezialisierte Sachbearbeitung
 Finanz- und Rechnungswesen
-Fachbearbeitung in Schätzungswesen, Prävention oder Intervention, ohne Spezialaufgaben
+Fachbearbeitung in Schätzungswesen, Prävention oder Intervention, ohne Spezialaufgaben,
+Informatik / Applikationsbetreuung ohne Spezialaufgaben, Immobilien-Projektleiter ohne Spezialaufgaben
+Fachbearbeitung in Schätzungswesen, Prävention oder Intervention, mit Spezialaufgaben,
+Informatik / Applikationsbetreuung mit Spezialaufgaben,
 
 11
 
@@ -195,6 +211,13 @@ Fachbearbeitung in Schätzungswesen, Prävention oder Intervention, ohne Spezial
 
 18
 
+1
+
+722.114-A1
+Immobilien-Projektleitung mit
+Spezialaufgaben
+Fachbearbeitung 3
+
 17
 
 20
@@ -207,43 +230,28 @@ Fachbearbeitung 4
 
 Leitung
 Sachbereich 1
+Leitung
+Sachbereich 2
 
 10
 
 13
 
-Fachbearbeitung 1
-
-Fachbearbeitung 2
-
-Fachbearbeitung 3
-
-Fachbearbeitung in Schätzungswesen, Prävention oder Intervention, mit Spezialaufgaben
-Spezialisierte Fachbearbeitung
-Recht; Mitglied der Geschäftsleitung
-
-1
-
-722.114-A1
-Leitung
-Sachbereich 2
-
-Leitung eines Bereichs mit an12
-spruchsvollen Aufgaben aus einem Fachgebiet
-Leitung einer Abteilung mit an- 16
-spruchsvollen Aufgaben aus einem Fachgebiet; in der Regel
-Mitglied der Geschäftsleitung
-Leitung einer Abteilung mit an- 18
-spruchsvollen Aufgaben aus
-mehreren Fachgebieten und/oder
-mit grossen, komplexen Projekten aus mehreren Fachgebieten
-oder mit zahlreichen GVZG-externen Beteiligten; Mitglied der
-Geschäftsleitung
-20
+12
 
 16
 
-Direktor/-in; Vorsitz der Geschäftsleitung
+16
+
+18
+
+18
+
+21
+
+20
+
+23
 
 21
 
@@ -259,6 +267,41 @@ Mitarbeit Handwerk,
 Technik und Betrieb
 Handwerk, Technik
 und Betrieb 1
+
+4
+
+7
+
+7
+
+10
+
+Leitung
+Fachbereich 1
+
+Leitung
+Fachbereich 2
+
+Leitung
+Fachbereich 3
+Leitung Amt 1
+
+2
+
+Spezialisierte Fachbearbeitung
+Recht; kann Mitglied der Geschäftsleitung sein
+
+Leitung eines Bereichs mit anspruchsvollen Aufgaben aus einem Fachgebiet
+Leitung einer Abteilung mit anspruchsvollen Aufgaben aus einem Fachgebiet; kann Mitglied
+der Geschäftsleitung sein
+Leitung einer Abteilung mit anspruchsvollen Aufgaben aus
+mehreren Fachgebieten und/oder
+mit grossen, komplexen Projekten aus mehreren Fachgebieten
+oder mit zahlreichen GVZG-externen Beteiligten; kann Mitglied der Geschäftsleitung sein
+
+Direktor/-in; Vorsitz der Geschäftsleitung
+
+722.114-A1
 Handwerk, Technik
 und Betrieb 2
 Handwerk, Technik
@@ -268,14 +311,24 @@ Technik und
 Betrieb 1
 Leitung Handwerk,
 Technik und
+Betrieb 2
+Leitung Handwerk,
+Technik und
+Betrieb 3
+Technische
+Sachbearbeitung 1
+Technische
+Sachbearbeitung 2
+Technische
+Sachbearbeitung 3
+Mitarbeit
+Betreuung 1
+Mitarbeit
+Betreuung 2
+Strafvollzug
 
-4
-
-7
-
-7
-
-10
+Sachbearbeitung Material- und
+Zentrumswartung
 
 9
 
@@ -292,41 +345,6 @@ Technik und
 10
 
 14
-
-Leitung
-Fachbereich 1
-
-Leitung
-Fachbereich 2
-
-Leitung
-Fachbereich 3
-Leitung Amt 1
-
-2
-
-18
-
-21
-
-23
-
-722.114-A1
-Betrieb 2
-Leitung Handwerk,
-Technik und
-Betrieb 3
-Technische
-Sachbearbeitung 1
-Technische
-Sachbearbeitung 2
-Technische
-Sachbearbeitung 3
-Mitarbeit
-Betreuung 1
-Mitarbeit
-Betreuung 2
-Strafvollzug
 
 13
 
@@ -384,7 +402,6 @@ Gerichtsschreiber/-in
 1
 Gerichtsschreiber/-in
 2
-Kanzleivorsteher/in
 
 18
 
@@ -393,6 +410,17 @@ Kanzleivorsteher/in
 19
 
 23
+
+Technische Sachbearbeitung
+Brand- und/oder Blitzschutz
+
+3
+
+722.114-A1
+
+4
+
+Kanzleivorsteher/in
 
 20
 
@@ -414,8 +442,3 @@ Leitender Staatsanwalt/Leitende Staatsanwältin
 24
 
 26
-
-Technische Sachbearbeitung
-Brand- und/oder Blitzschutz
-
-3
