@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Constitution du canton de Soleure, du 8 juin 1986"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20250101-fr-xml.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20250801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution <br>du canton de Soleure
 
-du 8 juin 1986 (État le 1<sup>er</sup> janvier 2025)[^2]
+du 8 juin 1986 (État le 1<sup>er</sup> août 2025)[^2]
 
 Le peuple du canton de Soleure,
 
@@ -616,11 +616,11 @@ Le Grand Conseil:
 
 Le Grand Conseil désigne:
 
-- a. le chancelier d’État ou son suppléant;
+- a.[^43] …
 - b. les juges et les suppléants des tribunaux, dans la mesure où la constitution ou la loi ne confie pas leur élection au peuple;
-- c.[^43] le procureur principal et son suppléant;
-- d.[^44] les procureurs;
-- e.[^45] l’avocat en chef des mineurs et les autres avocats des mineurs;
+- c.[^44] le procureur principal et son suppléant;
+- d.[^45] les procureurs;
+- e.[^46] l’avocat en chef des mineurs et les autres avocats des mineurs;
 - f. le chef du contrôle des finances.
 
 <sup>2</sup> La loi peut confier d’autres nominations au Grand Conseil. Elle détermine les postes qui doivent être mis au concours.
@@ -633,11 +633,11 @@ Le Grand Conseil:
 
 - a. exerce la haute surveillance sur toutes les autorités et tous les organes assumant des tâches cantonales;
 - b. peut adjoindre de façon permanente aux départements des commissions d’experts consultatives;
-- c.[^46] …
+- c.[^47] …
 - d. exerce le droit d’amnistie et, dans la mesure ou la loi ne l’attribue pas au Conseil d’État, le droit de grâce;
 - e. statue sur les recours et les pétitions dans les limites de ses attributions;
 - f. tranche les conflits de compétences, dans la mesure où cette tâche ne relève pas d’un tribunal;
-- g. exerce les droits de participation que la Constitution fédérale accorde aux cantons (art. 86, 89, 89<sup>bis</sup> et 93 cst.[^47]);
+- g. exerce les droits de participation que la Constitution fédérale accorde aux cantons (art. 86, 89, 89<sup>bis</sup> et 93 cst.[^48]);
 - h. peut se prononcer sur les avis que le Conseil d’État dresse aux autorités fédérales.
 
 <sup>2</sup> La loi peut conférer d’autres attributions au Grand Conseil.
@@ -658,7 +658,7 @@ Le Grand Conseil:
 
 <sup>1</sup> Le Conseil d’État détermine, sous réserve des droits populaires et des compétences du Grand Conseil, les buts et les moyens principaux de l’action de l’État. Il planifie et coordonne les activités de l’État.
 
-<sup>2</sup> Il élabore au début de chaque période législative un programme de la législature et un plan intégré des tâches et des finances.[^48] À la fin de la législature, il fait rapport au Grand Conseil sur leur réalisation.
+<sup>2</sup> Il élabore au début de chaque période législative un programme de la législature et un plan intégré des tâches et des finances.[^49] À la fin de la législature, il fait rapport au Grand Conseil sur leur réalisation.
 
 ###### Art. 79 Législation
 
@@ -666,13 +666,13 @@ Le Grand Conseil:
 
 <sup>2</sup> Le Conseil d’État édicte des ordonnances sur la base et dans les limites des lois, des traités internationaux et des concordats.
 
-<sup>3</sup> 17 députés au Grand Conseil peuvent, dans un délai de 60 jours, faire opposition à une ordonnance ou à une modification d’ordonnance décidées par le Conseil d’État. Lorsqu’une telle opposition est confirmée par la majorité des députés présents au Grand Conseil, le projet est renvoyé au Conseil d’État. Le règlement du Grand Conseil fixe les détails de la procédure.[^49]
+<sup>3</sup> 17 députés au Grand Conseil peuvent, dans un délai de 60 jours, faire opposition à une ordonnance ou à une modification d’ordonnance décidées par le Conseil d’État. Lorsqu’une telle opposition est confirmée par la majorité des députés présents au Grand Conseil, le projet est renvoyé au Conseil d’État. Le règlement du Grand Conseil fixe les détails de la procédure.[^50]
 
 <sup>4</sup> Le Conseil d’État peut en outre édicter des ordonnances pour prévenir ou faire cesser des troubles actuels ou imminents de l’ordre ou de la sécurité publics ou pour faire face à des situations de nécessité. De telles ordonnances doivent être soumises immédiatement à l’approbation du Grand Conseil. Elles cessent d’avoir effet au plus tard une année après être entrées en vigueur.
 
 ###### Art. 80 Compétences financières
 
-<sup>1</sup> Le Conseil d’État est autorisé à décider des dépenses nouvelles et uniques jusqu’à un montant de 250 000 francs et des dépenses se répétant annuellement jusqu’à un montant de 50 000 francs.[^50]
+<sup>1</sup> Le Conseil d’État est autorisé à décider des dépenses nouvelles et uniques jusqu’à un montant de 250 000 francs et des dépenses se répétant annuellement jusqu’à un montant de 50 000 francs.[^51]
 
 <sup>2</sup> Il peut contracter et renouveler des emprunts.
 
@@ -680,7 +680,7 @@ Le Grand Conseil:
 
 ###### Art. 81 Direction de l’administration
 
-<sup>1</sup> Le Conseil d’État détermine, conformément à la Constitution et à la loi, l’organisation judicieuse de l’administration. Il veille à assurer un service public conforme au droit et axé sur l’efficacité.[^51]
+<sup>1</sup> Le Conseil d’État détermine, conformément à la Constitution et à la loi, l’organisation judicieuse de l’administration. Il veille à assurer un service public conforme au droit et axé sur l’efficacité.[^52]
 
 <sup>2</sup> Il statue dans la mesure prévue par la loi sur les recours administratifs. L’art. 88, al. 3, est applicable par analogie.
 
@@ -695,13 +695,13 @@ Le Conseil d’État:
 - c. conclut des accords administratifs et, dans les limites de ses compétences, des traités internationaux et des concordats;
 - d. se prononce sur les projets des autorités fédérales;
 - e. procède aux élections ou nominations, dans la mesure où celles-ci ne sont pas de la compétence d’autres organes;
-- f.[^52] accorde le droit de cité cantonal.
+- f.[^53] accorde le droit de cité cantonal.
 
 <sup>2</sup> La loi peut conférer d’autres attributions au Conseil d’État.
 
 ###### Art. 83 Chancellerie d’État
 
-La Chancellerie d’État est le service général de coordination du Conseil d’État et du Grand Conseil.
+La Chancellerie d’État est le service de coordination du Conseil d’État et assure la liaison avec le Grand Conseil. Elle est dirigée par le chancelier d’État.[^54]
 
 ###### Art. 84 Administration cantonale
 
@@ -728,7 +728,7 @@ Dans la mesure fixée par la loi, le canton peut:
 La loi règle:
 
 - a. les fondements de l’organisation du Conseil d’État et des départements;
-- b.[^53] les grandes lignes du droit régissant les rapports de service du personnel de l’État;
+- b.[^55] les grandes lignes du droit régissant les rapports de service du personnel de l’État;
 - c. la procédure et la justice administratives.
 
 ## IV. Les tribunaux
@@ -756,28 +756,30 @@ La juridiction civile est exercée par:
 - a. les juges de paix;
 - b. les présidents des tribunaux de district;
 - c. les tribunaux de district;
-- d.[^54] …
+- d.[^56] …
 - e. le Tribunal cantonal;
-- f.[^55] d’autres tribunaux et autorités de conciliation, dans les limites prévues par la loi.
+- f.[^57] d’autres tribunaux et autorités de conciliation, dans les limites prévues par la loi.
 
 <sup>2</sup> Les litiges peuvent être jugés par des tribunaux arbitraux dans les limites fixées par la législation.
 
 ###### Art. 90 Juridiction pénale
 
-<sup>1</sup> La juridiction pénale est exercée par
+<sup>1</sup>
 
-- [tab] a. et b.[^56] …
+La juridiction pénale est exercée par:
+
+- a. et b.[^58] …
 - c. les présidents des tribunaux des mineurs;
-- d.[^57] le tribunal des mineurs;
+- d.[^59] le tribunal des mineurs;
 - e. les présidents des tribunaux de district;
 - f. les tribunaux de district;
 - g. le Tribunal cantonal;
-- h.[^58] le juge de l’arrestation.
-- i.[^59] …
+- h.[^60] le juge de l’arrestation.
+- i.[^61] …
 
-<sup>2</sup> Les autorités chargées de la poursuite pénale sont le ministère public, le ministère public des mineurs, la police et les juges de paix.[^60]
+<sup>2</sup> Les autorités chargées de la poursuite pénale sont le ministère public, le ministère public des mineurs, la police et les juges de paix.[^62]
 
-<sup>3</sup> La loi règle, en matière de décisions pénales, les compétences du procureur principal, des procureurs, des avocats des mineurs, des fonctionnaires de l’instruction et des juges de paix ainsi que la compétence des autorités administratives d’infliger des peines.[^61]
+<sup>3</sup> La loi règle, en matière de décisions pénales, les compétences du procureur principal, des procureurs, des avocats des mineurs, des fonctionnaires de l’instruction et des juges de paix ainsi que la compétence des autorités administratives d’infliger des peines.[^63]
 
 ###### Art. 91 Juridiction administrative
 
@@ -787,10 +789,10 @@ La juridiction administrative est exercée par:
 - b. le Tribunal des Assurances;
 - c. le Tribunal des impôts;
 - d. la Commission d’estimation;
-- e.[^62] …
+- e.[^64] …
 - f. d’autres tribunaux spéciaux dans la mesure où ils sont prévus par la loi.
 
-###### Art. 91<sup>bis</sup>[^63] Administration judiciaire
+###### Art. 91<sup>bis</sup>[^65] Administration judiciaire
 
 <sup>1</sup> L’administration judiciaire est l’affaire des tribunaux.
 
@@ -854,7 +856,7 @@ Le canton et les communes peuvent:
 
 <sup>3</sup> Les bâtiments doivent être assurés contre les dommages causés par le feu et par les éléments auprès de l’Assurance immobilière soleuroise. Le canton peut, par voie légale, déclarer obligatoires d’autres assurances de choses.
 
-<sup>4</sup> L’Assurance immobilière soleuroise peut être autorisée par la loi à adopter des règlements instituant des règles de droit si celles-ci ont un caractère technique ou sont soumises à des circonstances changeant rapidement. Elle fixe dans le cadre de la loi les primes et cotisations qu’elle prélève. L’art. 79, al. 3, s’applique par analogie.[^64]
+<sup>4</sup> L’Assurance immobilière soleuroise peut être autorisée par la loi à adopter des règlements instituant des règles de droit si celles-ci ont un caractère technique ou sont soumises à des circonstances changeant rapidement. Elle fixe dans le cadre de la loi les primes et cotisations qu’elle prélève. L’art. 79, al. 3, s’applique par analogie.[^66]
 
 ## III. Santé
 
@@ -896,11 +898,11 @@ Le canton peut édicter une loi sur les médias qui doit promouvoir les particul
 
 ###### Art. 105 Écoles publiques
 
-<sup>1</sup> Les communes politiques créent et gèrent les écoles primaires; les écoles enfantines font partie des écoles primaires.[^65] Le canton participe aux coûts.[^66]
+<sup>1</sup> Les communes politiques créent et gèrent les écoles primaires; les écoles enfantines font partie des écoles primaires.[^67] Le canton participe aux coûts.[^68]
 
-<sup>2</sup> Le canton crée et gère les écoles de pédagogie curative. Il peut gérer d’autre offres au niveau des écoles primaires. La loi règle les détails.[^67]
+<sup>2</sup> Le canton crée et gère les écoles de pédagogie curative. Il peut gérer d’autre offres au niveau des écoles primaires. La loi règle les détails.[^69]
 
-<sup>2bis</sup> Le canton crée et gère les autres écoles publiques. La loi règle leurs tâches et leur organisation.[^68]
+<sup>2bis</sup> Le canton crée et gère les autres écoles publiques. La loi règle leurs tâches et leur organisation.[^70]
 
 <sup>3</sup> Le canton exerce la surveillance sur toutes les écoles publiques.
 
@@ -934,7 +936,7 @@ Le canton supprime ou réduit les barrières d’ordre économique, géographiqu
 
 Le canton accorde des subsides de formation.
 
-###### Art. 111[^69]
+###### Art. 111[^71]
 
 ###### Art. 112 Instruction civique
 
@@ -964,7 +966,7 @@ Le canton et les communes protègent et conservent l’espace vital de la faune 
 
 Le canton et les communes assurent un approvisionnement en eau qui satisfasse les besoins régionaux.
 
-###### Art. 117[^70] Approvisionnement en énergie
+###### Art. 117[^72] Approvisionnement en énergie
 
 <sup>1</sup> Le canton et les communes peuvent prendre des mesures pour assurer un approvisionnement énergétique propre à promouvoir l’économie, respectueux de l’environnement, sûr et géré selon des principes économiques.
 
@@ -1000,7 +1002,7 @@ Le canton réglemente les constructions en vue de protéger l’homme et l’env
 
 <sup>4</sup> Le canton aligne celles de ses activités qui ont une importance économique sur les buts de la politique économique et sociale cantonale.
 
-<sup>5</sup> Le canton prend des mesures pour limiter autant que possible la densité de la réglementation et la charge administrative auxquelles sont soumises les entreprises, en particulier les petites et moyennes entreprises (PME).[^71]
+<sup>5</sup> Le canton prend des mesures pour limiter autant que possible la densité de la réglementation et la charge administrative auxquelles sont soumises les entreprises, en particulier les petites et moyennes entreprises (PME).[^73]
 
 ###### Art. 122 Agriculture
 
@@ -1030,7 +1032,7 @@ Le canton exerce la souveraineté sur les choses publiques. Il établit en parti
 
 <sup>2</sup> Les régales assurent au canton le droit exclusif à l’activité et à l’exploitation économiques. Il peut exercer lui-même ces droits ou les transférer à des tiers.
 
-###### Art. 127[^72]
+###### Art. 127[^74]
 
 ###### Art. 128 Prescriptions de police économique
 
@@ -1083,7 +1085,7 @@ Le canton peut percevoir les impôts suivants:
 - i. la taxe sur les bateaux;
 - k. l’impôt sur les donations;
 - l. la taxe sur les chiens;
-- m.[^73] l’impôt sur la restauration classique, rapide et à emporter, sur l’hôtellerie, sur la vente d’alcool et sur le commerce du sexe.
+- m.[^75] l’impôt sur la restauration classique, rapide et à emporter, sur l’hôtellerie, sur la vente d’alcool et sur le commerce du sexe.
 
 <sup>2</sup> Les impôts affectés à des dépenses déterminées ne peuvent être prélevés qu’aussi longtemps qu’ils sont nécessaires.
 
@@ -1091,9 +1093,9 @@ Le canton peut percevoir les impôts suivants:
 
 ###### Art. 133 Principes régissant la perception des impôts
 
-<sup>1</sup> Tous les contribuables sont tenus de participer aux dépenses du canton en proportion de leurs moyens. Les revenus extraordinaires et non périodiques peuvent être imposés séparément.[^74] Il convient de préserver la volonté d’entreprendre chez l’individu et le dynamisme de l’économie.
+<sup>1</sup> Tous les contribuables sont tenus de participer aux dépenses du canton en proportion de leurs moyens. Les revenus extraordinaires et non périodiques peuvent être imposés séparément.[^76] Il convient de préserver la volonté d’entreprendre chez l’individu et le dynamisme de l’économie.
 
-<sup>2</sup> Les impôts des personnes physiques doivent être calculés de façon à qu’aucune charge supplémentaire importante ne soit entraînée par le mariage; les allégements fiscaux selon l’art. 134 sont réservés.[^75]
+<sup>2</sup> Les impôts des personnes physiques doivent être calculés de façon à qu’aucune charge supplémentaire importante ne soit entraînée par le mariage; les allégements fiscaux selon l’art. 134 sont réservés.[^77]
 
 <sup>3</sup> Le principe de la progressivité doit être équitablement appliqué lors de l’imposition du revenu et de la fortune. Ce principe peut aussi être appliqué à d’autres formes d’impôt. La progression à froid doit être périodiquement compensée.
 
@@ -1160,7 +1162,7 @@ La présente Constitution entre en vigueur le 1<sup>er</sup> janvier 1988.
 
 ###### Art. 141 Abrogation de dispositions en vigueur
 
-<sup>1</sup> La Constitution du canton de Soleure, du 23 octobre 1887[^76], est abrogée. Ses art. 24, 26, 27 et 28 demeurent toutefois en vigueur jusqu’au renouvellement complet du Grand Conseil, soit au plus tard jusqu’en 1993.
+<sup>1</sup> La Constitution du canton de Soleure, du 23 octobre 1887[^78], est abrogée. Ses art. 24, 26, 27 et 28 demeurent toutefois en vigueur jusqu’au renouvellement complet du Grand Conseil, soit au plus tard jusqu’en 1993.
 
 <sup>2</sup> Les dispositions du droit en vigueur dont le contenu est contraire à la présente Constitution sont abrogées.
 
@@ -1203,7 +1205,7 @@ Jusqu’à l’adaptation de la loi sur l’organisation judiciaire, ne peuvent 
 - a. les personnes parentes par le sang ou alliées, en ligne directe ou collatérale, jusqu’au troisième degré y compris;
 - b. les époux, ainsi que les conjoints des frères et sœurs.
 
-###### Art. 149[^77] Privatisation de la Banque cantonale
+###### Art. 149[^79] Privatisation de la Banque cantonale
 
 <sup>1</sup> La Banque cantonale soleuroise est transformée en une société anonyme de droit privé, dont le canton ne peut être qu’un actionnaire minoritaire. Le Conseil d’État prend toutes les décisions nécessaires; celles-ci sont définitives.
 
@@ -2013,38 +2015,40 @@ Tribunaux
 [^40]: Acceptée en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 [^41]: Accepté en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 [^42]: Accepté en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-[^43]: Acceptée en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
+[^43]: Abrogée en votation populaire du 22 sept. 2024, avec effet au 1er août 2025. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 3, 1707).
 [^44]: Acceptée en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 [^45]: Acceptée en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-[^46]: Abrogée en votation populaire du 6 juin 1993, avec effet au 18 juin 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 1, 1993 IV 473).
-[^47]: [RS 1 3; RO 1949 614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avr. 1999 (RS 101).
-[^48]: Acceptée en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-[^49]: Accepté en votation populaire du 29 juin 2003, en vigueur depuis le 3 mars 2004. Garantie de l’Ass. féd. du 10 mars 2004 (FF 2004 1273 art. 1 ch. 3, 2003 7377).
-[^50]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 5 déc. 2008. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 1 193).
-[^51]: Accepté en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-[^52]: Acceptée en votation populaire du 6 juin 1993, en vigueur depuis le 18 juin 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 1, 1993 IV 473).
-[^53]: Acceptée en votation populaire du 4 mars 2001, en vigueur depuis le 1er août 2001. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 4 4659).
-[^54]: Abrogée en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
-[^55]: Acceptée en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
-[^56]: Abrogées en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
-[^57]: Acceptée en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-[^58]: Acceptée en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-[^59]: Abrogée en votation populaire du 16 mai 2004, avec effet au 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-[^60]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
-[^61]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
-[^62]: Abrogée en votation populaire du 28 nov. 2004, avec effet au 1er août 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 2 2715).
-[^63]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 2 2715).
-[^64]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 3, 1707).
-[^65]: Acceptée en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
-[^66]: Accepté en votation populaire du 14 avr. 2013, en vigueur depuis le 1er janv. 2014. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 4 3573).
-[^67]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
-[^68]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
-[^69]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er août 2012. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
-[^70]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 3, 2014 8899).
-[^71]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 1 193).
-[^72]: Abrogé en votation populaire du 4 déc. 1994, avec effet au 16 déc. 1994. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
-[^73]: Cette lettre n’est pas encore en vigueur. Acceptée en votation populaire du 8 mars 2015. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 4, 2015 6959).
-[^74]: Nouvelle teneur de la phrase acceptée en votation populaire du 12 juin 1994, en vigueur depuis le 12 mai 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 2 I 957).
-[^75]: Accepté en votation populaire du 25 sept. 1988, en vigueur depuis le 21 juin 1989. Garantie de l’Ass. féd. du 21 juin 1989 (FF 1989 II 882 art. 1 ch. 4 I 545).
-[^76]: Recueil officiel des lois et ordonnances du canton de Soleure [GS 60 47]
-[^77]: Accepté en votation populaire du 4 déc. 1994, en vigueur depuis le 14 mars 1996. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
+[^46]: Acceptée en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
+[^47]: Abrogée en votation populaire du 6 juin 1993, avec effet au 18 juin 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 1, 1993 IV 473).
+[^48]: [RS 1 3; RO 1949 614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avr. 1999 (RS 101).
+[^49]: Acceptée en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
+[^50]: Accepté en votation populaire du 29 juin 2003, en vigueur depuis le 3 mars 2004. Garantie de l’Ass. féd. du 10 mars 2004 (FF 2004 1273 art. 1 ch. 3, 2003 7377).
+[^51]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 5 déc. 2008. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 1 193).
+[^52]: Accepté en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
+[^53]: Acceptée en votation populaire du 6 juin 1993, en vigueur depuis le 18 juin 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 1, 1993 IV 473).
+[^54]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er août 2025. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 3, 1707).
+[^55]: Acceptée en votation populaire du 4 mars 2001, en vigueur depuis le 1er août 2001. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 4 4659).
+[^56]: Abrogée en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
+[^57]: Acceptée en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
+[^58]: Abrogées en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
+[^59]: Acceptée en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
+[^60]: Acceptée en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
+[^61]: Abrogée en votation populaire du 16 mai 2004, avec effet au 1er août 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
+[^62]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
+[^63]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
+[^64]: Abrogée en votation populaire du 28 nov. 2004, avec effet au 1er août 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 2 2715).
+[^65]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 2 2715).
+[^66]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 3, 1707).
+[^67]: Acceptée en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
+[^68]: Accepté en votation populaire du 14 avr. 2013, en vigueur depuis le 1er janv. 2014. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 4 3573).
+[^69]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
+[^70]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
+[^71]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er août 2012. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
+[^72]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 3, 2014 8899).
+[^73]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 1 193).
+[^74]: Abrogé en votation populaire du 4 déc. 1994, avec effet au 16 déc. 1994. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
+[^75]: Cette lettre n’est pas encore en vigueur. Acceptée en votation populaire du 8 mars 2015. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 4, 2015 6959).
+[^76]: Nouvelle teneur de la phrase acceptée en votation populaire du 12 juin 1994, en vigueur depuis le 12 mai 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 2 I 957).
+[^77]: Accepté en votation populaire du 25 sept. 1988, en vigueur depuis le 21 juin 1989. Garantie de l’Ass. féd. du 21 juin 1989 (FF 1989 II 882 art. 1 ch. 4 I 545).
+[^78]: Recueil officiel des lois et ordonnances du canton de Soleure [GS 60 47]
+[^79]: Accepté en votation populaire du 4 déc. 1994, en vigueur depuis le 14 mars 1996. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).

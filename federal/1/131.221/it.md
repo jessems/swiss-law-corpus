@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Costituzione del Cantone di Soletta, dell'8 giugno 1986"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20250101-it-xml.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20250801/it/xml/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20250801-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione<br>del Cantone di Soletta
 
-dell’8 giugno 1986 (Stato 1° gennaio 2025)[^2]
+dell’8 giugno 1986 (Stato 1° agosto 2025)[^2]
 
 Il Popolo del Cantone di Soletta,
 
@@ -612,11 +612,11 @@ Il Gran Consiglio:
 
 Il Gran Consiglio nomina:
 
-- a. il cancelliere dello Stato e il suo supplente;
+- a.[^42] …
 - b. i membri e i giudici supplenti dei tribunali, per quanto la Costituzione o la legge non ne affidi l’elezione al Popolo;
-- c.[^42] il procuratore pubblico superiore e il suo sostituto;
-- d.[^43] i procuratori pubblici;
-- e.[^44] il procuratore in capo dei minorenni e gli altri procuratori dei minorenni;
+- c.[^43] il procuratore pubblico superiore e il suo sostituto;
+- d.[^44] i procuratori pubblici;
+- e.[^45] il procuratore in capo dei minorenni e gli altri procuratori dei minorenni;
 - f. il capo del Controllo delle finanze.
 
 <sup>2</sup> La legge può affidare altre nomine al Gran Consiglio. Essa determina i posti che devono essere messi a concorso.
@@ -629,11 +629,11 @@ Il Gran Consiglio:
 
 - a. esercita l’alta vigilanza su tutte le autorità e su tutti gli organi che svolgono compiti cantonali;
 - b. può aggregare ai dipartimenti commissioni peritali consultive permanenti;
-- c.[^45] …
+- c.[^46] …
 - d. esercita il diritto di amnistia e, per quanto la legge non l’attribuisca al Consiglio di Stato, il diritto di grazia;
 - e. pronuncia su ricorsi e petizioni nei limiti delle sue competenze;
 - f. risolve i conflitti di competenza, per quanto questo compito non spetti a un tribunale;
-- g. esercita i diritti di partecipazione che la Costituzione federale accorda ai Cantoni (art. 86, 89, 89<sup>bis</sup> e 93 Cost.[^46]);
+- g. esercita i diritti di partecipazione che la Costituzione federale accorda ai Cantoni (art. 86, 89, 89<sup>bis</sup> e 93 Cost.[^47]);
 - h. può pronunciarsi sui pareri che il Consiglio di Stato indirizza alle autorità federali in sede di procedure di consultazione.
 
 <sup>2</sup> La legge può conferire al Gran Consiglio ulteriori competenze.
@@ -654,7 +654,7 @@ Il Gran Consiglio:
 
 <sup>1</sup> Fatti salvi i diritti popolari e i diritti del Gran Consiglio, il Consiglio di Stato determina gli obiettivi e i mezzi principali dell’operato statale. Pianifica e coordina le attività dello Stato.
 
-<sup>2</sup> All’inizio di ogni legislatura, il Consiglio di Stato elabora un programma di legislatura e un piano integrato dei compiti e delle finanze.[^47] Alla fine della legislatura, fa rapporto al Gran Consiglio sulla loro realizzazione.
+<sup>2</sup> All’inizio di ogni legislatura, il Consiglio di Stato elabora un programma di legislatura e un piano integrato dei compiti e delle finanze.[^48] Alla fine della legislatura, fa rapporto al Gran Consiglio sulla loro realizzazione.
 
 ###### Art. 79 Attività normativa
 
@@ -662,13 +662,13 @@ Il Gran Consiglio:
 
 <sup>2</sup> Il Consiglio di Stato emana ordinanze sulla scorta e nei limiti delle leggi, dei trattati internazionali e dei trattati intercantonali.
 
-<sup>3</sup> 17 membri del Gran Consiglio possono, entro 60 giorni, opporsi a un’ordinanza o a una modifica di ordinanza decisa dal Consiglio di Stato. Se l’opposizione è confermata dalla maggioranza dei membri presenti del Gran Consiglio, il testo contestato è rinviato al Consiglio di Stato. La legge sul Gran Consiglio precisa la procedura.[^48]
+<sup>3</sup> 17 membri del Gran Consiglio possono, entro 60 giorni, opporsi a un’ordinanza o a una modifica di ordinanza decisa dal Consiglio di Stato. Se l’opposizione è confermata dalla maggioranza dei membri presenti del Gran Consiglio, il testo contestato è rinviato al Consiglio di Stato. La legge sul Gran Consiglio precisa la procedura.[^49]
 
 <sup>4</sup> Il Consiglio di Stato può altresì emanare ordinanze per far fronte ai disordini già in atto o imminenti che minaccino l’ordine e la sicurezza pubblici, nonché a situazioni di emergenza sociale. Tali ordinanze devono essere immediatamente sottoposte per approvazione al Gran Consiglio. Decadono il più tardi un anno dopo essere entrate in vigore.
 
 ###### Art. 80 Attribuzioni finanziarie
 
-<sup>1</sup> Il Consiglio di Stato può decidere nuove spese uniche sino a un importo di 250 000 franchi e spese annue ricorrenti sino a un importo di 50 000 franchi.[^49]
+<sup>1</sup> Il Consiglio di Stato può decidere nuove spese uniche sino a un importo di 250 000 franchi e spese annue ricorrenti sino a un importo di 50 000 franchi.[^50]
 
 <sup>2</sup> Esso può assumere e rinnovare prestiti.
 
@@ -676,7 +676,7 @@ Il Gran Consiglio:
 
 ###### Art. 81 Direzione dell’amministrazione
 
-<sup>1</sup> Il Consiglio di Stato determina l’organizzazione appropriata dell’amministrazione, nei limiti fissati dalla Costituzione e dalla legge. Provvede ad assicurare un servizio pubblico conforme al diritto e improntato all’efficienza.[^50]
+<sup>1</sup> Il Consiglio di Stato determina l’organizzazione appropriata dell’amministrazione, nei limiti fissati dalla Costituzione e dalla legge. Provvede ad assicurare un servizio pubblico conforme al diritto e improntato all’efficienza.[^51]
 
 <sup>2</sup> Il Consiglio di Stato pronuncia sui ricorsi amministrativi laddove previsto dalla legge. L’articolo 88 capoverso 3 è applicabile per analogia.
 
@@ -691,13 +691,13 @@ Il Consiglio di Stato:
 - c. conclude accordi amministrativi e, nei limiti delle sue competenze, trattati internazionali e trattati intercantonali;
 - d. si pronuncia sui progetti delle autorità federali;
 - e. procede a nomine, per quanto esse non siano di competenza di altri organi;
-- f.[^51] conferisce la cittadinanza cantonale.
+- f.[^52] conferisce la cittadinanza cantonale.
 
 <sup>2</sup> La legge può conferire al Consiglio di Stato ulteriori competenze.
 
 ###### Art. 83 Cancelleria dello Stato
 
-La Cancelleria dello Stato è il segretariato generale del Consiglio di Stato e del Gran Consiglio.
+La Cancelleria dello Stato è il segretariato del Consiglio di Stato e garantisce il collegamento con il Gran Consiglio. È diretta dal cancelliere dello Stato.[^53]
 
 ###### Art. 84 Amministrazione cantonale
 
@@ -724,7 +724,7 @@ Nei limiti fissati dalla legge, il Cantone può:
 La legge disciplina:
 
 - a. i fondamenti dell’organizzazione del Consiglio di Stato e dei dipartimenti;
-- b.[^52] le linee fondamentali della normativa applicabile ai rapporti di servizio del personale dello Stato;
+- b.[^54] le linee fondamentali della normativa applicabile ai rapporti di servizio del personale dello Stato;
 - c. la procedura e la giustizia amministrative.
 
 ## IV. Tribunali
@@ -752,9 +752,9 @@ La giurisdizione civile è esercitata da:
 - a. i giudici di pace;
 - b. i presidenti dei tribunali circondariali;
 - c. i tribunali circondariali;
-- d.[^53] …
+- d.[^55] …
 - e. il Tribunale cantonale;
-- f.[^54] altri tribunali e autorità di conciliazione ai sensi della legge.
+- f.[^56] altri tribunali e autorità di conciliazione ai sensi della legge.
 
 <sup>2</sup> Nei limiti fissati dalla legislazione, le controversie possono essere deferite al giudizio di tribunali arbitrali.
 
@@ -764,18 +764,18 @@ La giurisdizione civile è esercitata da:
 
 La giurisdizione penale è esercitata da:
 
-- a. e b.[^55] …
+- a. e b.[^57] …
 - c. i presidenti dei tribunali dei minorenni;
-- d.[^56] il tribunale dei minorenni;
+- d.[^58] il tribunale dei minorenni;
 - e. i presidenti dei tribunali circondariali;
 - f. i tribunali circondariali;
 - g. il Tribunale cantonale;
-- h.[^57] il giudice dell’arresto;
-- i.[^58] …
+- h.[^59] il giudice dell’arresto;
+- i.[^60] …
 
-<sup>2</sup> Le autorità incaricate del perseguimento penale sono il pubblico ministero, il pubblico ministero dei minorenni, la polizia e i giudici di pace.[^59]
+<sup>2</sup> Le autorità incaricate del perseguimento penale sono il pubblico ministero, il pubblico ministero dei minorenni, la polizia e i giudici di pace.[^61]
 
-<sup>3</sup> La legge disciplina la competenza decisionale penale del procuratore pubblico superiore, dei procuratori pubblici, dei procuratori dei minorenni, dei funzionari istruttori e dei giudici di pace, nonché la facoltà delle autorità amministrative d’infliggere pene.[^60]
+<sup>3</sup> La legge disciplina la competenza decisionale penale del procuratore pubblico superiore, dei procuratori pubblici, dei procuratori dei minorenni, dei funzionari istruttori e dei giudici di pace, nonché la facoltà delle autorità amministrative d’infliggere pene.[^62]
 
 ###### Art. 91 Giurisdizione amministrativa
 
@@ -785,10 +785,10 @@ La giurisdizione amministrativa è esercitata da:
 - b. il Tribunale delle assicurazioni;
 - c. il Tribunale fiscale;
 - d. la Commissione di stima;
-- e.[^61] …
+- e.[^63] …
 - f. altri tribunali speciali, per quanto previsti dalla legge.
 
-###### Art. 91<sup>bis</sup>[^62] Amministrazione giudiziaria
+###### Art. 91<sup>bis</sup>[^64] Amministrazione giudiziaria
 
 <sup>1</sup> L’amministrazione giudiziaria compete ai tribunali.
 
@@ -852,7 +852,7 @@ Il Cantone e i Comuni possono:
 
 <sup>3</sup> Gli edifici devono essere assicurati contro il fuoco e contro gli elementi naturali presso l’Assicurazione immobiliare solettese. Il Cantone può, per legge, dichiarare obbligatorie altre assicurazioni di cose.
 
-<sup>4</sup> L’Assicurazione immobiliare solettese può essere autorizzata dalla legge ad adottare regolamenti contenenti norme di diritto sempre che queste ultime abbiano un carattere tecnico o siano soggette a circostanze in rapida evoluzione. L’Assicurazione immobiliare solettese determina i premi e i contributi da riscuotere nei limiti fissati dalla legge. L’articolo 79 capoverso 3 si applica per analogia.[^63]
+<sup>4</sup> L’Assicurazione immobiliare solettese può essere autorizzata dalla legge ad adottare regolamenti contenenti norme di diritto sempre che queste ultime abbiano un carattere tecnico o siano soggette a circostanze in rapida evoluzione. L’Assicurazione immobiliare solettese determina i premi e i contributi da riscuotere nei limiti fissati dalla legge. L’articolo 79 capoverso 3 si applica per analogia.[^65]
 
 ## III. Sanità
 
@@ -894,11 +894,11 @@ Il Cantone può emanare una legge sui mezzi di comunicazione sociale che promuov
 
 ###### Art. 105 Scuole pubbliche
 
-<sup>1</sup> I Comuni politici istituiscono e gestiscono le scuole di base; la scuola d’infanzia è parte integrante della scuola di base.[^64] Il Cantone partecipa alle spese.[^65]
+<sup>1</sup> I Comuni politici istituiscono e gestiscono le scuole di base; la scuola d’infanzia è parte integrante della scuola di base.[^66] Il Cantone partecipa alle spese.[^67]
 
-<sup>2</sup> Il Cantone istituisce e gestisce gli istituti pedagogici speciali. Può gestire altre offerte cantonali a livello di scuola di base. La legge disciplina i particolari.[^66]
+<sup>2</sup> Il Cantone istituisce e gestisce gli istituti pedagogici speciali. Può gestire altre offerte cantonali a livello di scuola di base. La legge disciplina i particolari.[^68]
 
-<sup>2bis</sup> Il Cantone istituisce e gestisce le altre scuole pubbliche. La legge disciplina i loro compiti e la loro organizzazione.[^67]
+<sup>2bis</sup> Il Cantone istituisce e gestisce le altre scuole pubbliche. La legge disciplina i loro compiti e la loro organizzazione.[^69]
 
 <sup>3</sup> Tutte le scuole pubbliche sottostanno alla vigilanza del Cantone.
 
@@ -932,7 +932,7 @@ Il Cantone rimuove o riduce le difficoltà d’ordine economico, geografico o d�
 
 Il Cantone accorda sussidi alla formazione.
 
-###### Art. 111[^68]
+###### Art. 111[^70]
 
 ###### Art. 112 Istruzione civica
 
@@ -964,7 +964,7 @@ i caratteristici.
 
 Il Cantone e i Comuni assicurano un approvvigionamento con acqua potabile e industriale che soddisfi al fabbisogno idrico regionale.
 
-###### Art. 117[^69] Approvvigionamento energetico
+###### Art. 117[^71] Approvvigionamento energetico
 
 <sup>1</sup> Il Cantone e i Comuni possono prendere provvedimenti per assicurare un approvvigionamento energetico che promuova lo sviluppo economico, che sia rispettoso dell’ambiente, sicuro e gestito in modo economico.
 
@@ -1000,7 +1000,7 @@ Il Cantone disciplina le costruzioni in vista di proteggere l’essere umano e l
 
 <sup>4</sup> Il Cantone impronta agli obiettivi della politica economica e sociale cantonale le sue proprie attività che rivestano un’importanza economica.
 
-<sup>5</sup> Esso prende provvedimenti per limitare quanto possibile la densità normativa e l’onere amministrativo per le imprese, segnatamente le piccole e medie imprese (PMI).[^70]
+<sup>5</sup> Esso prende provvedimenti per limitare quanto possibile la densità normativa e l’onere amministrativo per le imprese, segnatamente le piccole e medie imprese (PMI).[^72]
 
 ###### Art. 122 Agricoltura
 
@@ -1030,7 +1030,7 @@ Il Cantone esercita la sovranità sulle cose pubbliche. Ne disciplina in partico
 
 <sup>2</sup> Le regalìe conferiscono al Cantone il diritto esclusivo di esercitare e sfruttare economicamente l’attività di cui si tratta. Il Cantone può esercitare esso stesso questi diritti o delegarli a terzi.
 
-###### Art. 127[^71]
+###### Art. 127[^73]
 
 ###### Art. 128 Prescrizioni di polizia economica
 
@@ -1083,7 +1083,7 @@ Il Cantone può riscuotere le seguenti imposte:
 - i. la tassa sui natanti;
 - k. l’imposta sulle donazioni;
 - l. la tassa sui cani,
-- m.[^72] imposta sull’esercizio di ristoranti, take-away, tavole calde e strutture alberghiere, sul commercio di bevande alcoliche nonché sull’esercizio della prostituzione.
+- m.[^74] imposta sull’esercizio di ristoranti, take-away, tavole calde e strutture alberghiere, sul commercio di bevande alcoliche nonché sull’esercizio della prostituzione.
 
 <sup>2</sup> Imposte a destinazione vincolata possono essere riscosse soltanto finché sono necessarie.
 
@@ -1091,9 +1091,9 @@ Il Cantone può riscuotere le seguenti imposte:
 
 ###### Art. 133 Principi per la riscossione delle imposte
 
-<sup>1</sup> Tutti i contribuenti sono tenuti a partecipare alle spese del Cantone proporzionalmente ai loro mezzi. I redditi straordinari e non periodici possono essere tassati separatamente.[^73] Occorre preservare la volontà produttiva del singolo e l’efficienza dell’economia.
+<sup>1</sup> Tutti i contribuenti sono tenuti a partecipare alle spese del Cantone proporzionalmente ai loro mezzi. I redditi straordinari e non periodici possono essere tassati separatamente.[^75] Occorre preservare la volontà produttiva del singolo e l’efficienza dell’economia.
 
-<sup>2</sup> Le imposte delle persone fisiche devono essere calcolate in modo da non comportare oneri supplementari importanti in caso di matrimonio; sono fatti salvi gli sgravi fiscali di cui all’articolo 134.[^74]
+<sup>2</sup> Le imposte delle persone fisiche devono essere calcolate in modo da non comportare oneri supplementari importanti in caso di matrimonio; sono fatti salvi gli sgravi fiscali di cui all’articolo 134.[^76]
 
 <sup>3</sup> Nell’imposizione del reddito e della sostanza devono essere applicati i principi di un’adeguata progressività. Questi principi possono essere applicati anche ad altre imposte. La progressione a freddo dev’essere compensata periodicamente.
 
@@ -1160,7 +1160,7 @@ La presente Costituzione entra in vigore il 1° gennaio 1988.
 
 ###### Art. 141 Abrogazioni
 
-<sup>1</sup> La Costituzione del Cantone di Soletta del 23 ottobre 1887[^75] è abrogata. I suoi articoli 24, 26, 27 e 28 rimangono tuttavia applicabili a titolo transitorio, ma al massimo fino al rinnovo integrale del Gran Consiglio nel 1993.
+<sup>1</sup> La Costituzione del Cantone di Soletta del 23 ottobre 1887[^77] è abrogata. I suoi articoli 24, 26, 27 e 28 rimangono tuttavia applicabili a titolo transitorio, ma al massimo fino al rinnovo integrale del Gran Consiglio nel 1993.
 
 <sup>2</sup> Le disposizioni del diritto attualmente in vigore il cui contenuto risulti contrario alla presente Costituzione sono abrogate.
 
@@ -1203,7 +1203,7 @@ Fino all’adattamento della legge sull’organizzazione giudiziaria, non posson
 - a. i parenti consanguinei e gli affini in linea retta, o collaterale fino al terzo grado compreso;
 - b. i coniugi, nonché mogli e mariti di fratelli e sorelle.
 
-###### Art. 149[^76] Privatizzazione della Banca cantonale
+###### Art. 149[^78] Privatizzazione della Banca cantonale
 
 <sup>1</sup> La Banca cantonale solettese è trasformata in una società anonima di diritto privato cui il Cantone può partecipare soltanto come azionista minoritario. Il Consiglio di Stato prende definitivamente tutte le decisioni necessarie.
 
@@ -1297,8 +1297,6 @@ Bisogno
 - [tab] – persone bisognose 22
 
 Cancelleria dello Stato 83
-
-- [tab] – cancelliere 75
 
 Cantone 1
 
@@ -1774,7 +1772,6 @@ Garanzia (e)
 - [tab] – mandati 70
 - [tab] – modifiche dell’effettivo, del territorio e dei confini dei Comuni 47
 - [tab] – nomine 75
-  - [tab] – cancelliere 75
   - [tab] – giudici supplenti dei tribunali 75
   - [tab] – membri dei Tribunali 75
   - [tab] – procuratore in capo dei minorenni 75
@@ -1954,7 +1951,6 @@ Nomine
 - [tab] – dei giudici supplenti dei tribunali 75
 - [tab] – dei membri dei tribunali 75
 - [tab] – dei procuratori pubblici 75
-- [tab] – del cancelliere dello Stato 75
 - [tab] – del capo del Controllo delle finanze 75
 - [tab] – del procuratore
   - [tab] – in capo dei minorenni 75
@@ -2198,7 +2194,6 @@ Soletta ingresso
   - – informazioni giuridiche 98
 - [tab] – compiti straordinari dello 135
 - [tab] – imposta dello 46
-- [tab] – nomina del cancelliere dello 75
 - [tab] – organi dello 5
 - [tab] – patrimonio dello 129
 - [tab] – pianificazione e coordinazione delle attività dello 78
@@ -2389,38 +2384,40 @@ Voto
 [^39]: Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
 [^40]: Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
 [^41]: Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-[^42]: Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+[^42]: Abrogata nella votazione popolare del 22 set. 2024, con effetto dal 1° ago. 2025. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 3, 1707).
 [^43]: Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
 [^44]: Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-[^45]: Abrogata nella votazione popolare del 6 giu. 1993, con effetto dal 18 giu. 1993. Garanzia dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 1, 1993 IV 473).
-[^46]: [CS 1 3; RO 1949 614 ediz. franc., RU 1977 I 807 II 2228]. Alle disp. menzionate corrispondono attualmente gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. del 18 apr. 1999 (RS 101).
-[^47]: Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-[^48]: Accettato nella votazione popolare del 29 giu. 2003, in vigore dal 3 mar. 2004. Garanzia dell’AF del 10 mar. 2004 (FF 2004 1203 art. 1 n. 3, 2003 7009).
-[^49]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 5 dic. 2008. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 1 195).
-[^50]: Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-[^51]: Accettata nella votazione popolare del 6 giu. 1993, in vigore dal 18 giu. 1993. Garanzia dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 1, 1993 IV 473).
-[^52]: Accettata nella votazione popolare del 4 mar. 2001, in vigore dal 1° ago. 2001. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 4 4365).
-[^53]: Abrogata nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
-[^54]: Accettata nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
-[^55]: Abrogate nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
-[^56]: Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-[^57]: Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-[^58]: Abrogata nella votazione popolare del 16 mag. 2004, con effetto dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-[^59]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
-[^60]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
-[^61]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° ago. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 2 2579).
-[^62]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 2 2579).
-[^63]: Accettato nella votazione popolare del 22 set. 2024, in vigore dal 1° gen. 2025. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 3, 1707).
-[^64]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° ago. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 3; 2022 2963).
-[^65]: Accettato nella votazione popolare del 14 apr. 2013, in vigore dal 1° gen. 2014. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 4 3183).
+[^45]: Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+[^46]: Abrogata nella votazione popolare del 6 giu. 1993, con effetto dal 18 giu. 1993. Garanzia dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 1, 1993 IV 473).
+[^47]: [CS 1 3; RO 1949 614 ediz. franc., RU 1977 I 807 II 2228]. Alle disp. menzionate corrispondono attualmente gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. del 18 apr. 1999 (RS 101).
+[^48]: Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+[^49]: Accettato nella votazione popolare del 29 giu. 2003, in vigore dal 3 mar. 2004. Garanzia dell’AF del 10 mar. 2004 (FF 2004 1203 art. 1 n. 3, 2003 7009).
+[^50]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 5 dic. 2008. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 1 195).
+[^51]: Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+[^52]: Accettata nella votazione popolare del 6 giu. 1993, in vigore dal 18 giu. 1993. Garanzia dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 1, 1993 IV 473).
+[^53]: Accettato nella votazione popolare del 22 set. 2024, in vigore dal 1° ago. 2025. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 3, 1707).
+[^54]: Accettata nella votazione popolare del 4 mar. 2001, in vigore dal 1° ago. 2001. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 4 4365).
+[^55]: Abrogata nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
+[^56]: Accettata nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
+[^57]: Abrogate nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
+[^58]: Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+[^59]: Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+[^60]: Abrogata nella votazione popolare del 16 mag. 2004, con effetto dal 1° ago. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+[^61]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
+[^62]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
+[^63]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° ago. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 2 2579).
+[^64]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 2 2579).
+[^65]: Accettato nella votazione popolare del 22 set. 2024, in vigore dal 1° gen. 2025. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 3, 1707).
 [^66]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° ago. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 3; 2022 2963).
-[^67]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° ago. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 3; 2022 2963).
-[^68]: Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° ago. 2012. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
-[^69]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 7 lug. 2015. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 3, 2014 7845).
-[^70]: Accettato nella votazione popolare dell’11 mar. 2009, in vigore dall’11 mar. 2009. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 1 195).
-[^71]: Abrogato nella votazione popolare del 4 dic. 1994, con effetto dal 16 dic. 1994. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
-[^72]: La lett. m non é ancora in vigore. Accettato in votazione popolare dell’8 mar. 2015. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 4, 2015 6231).
-[^73]: Accettato nella votazione popolare del 12 giu. 1994, in vigore dal 12 mag. 1995. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 2, I 804).
-[^74]: Accettato nella votazione popolare del 25 set. 1988, in vigore dal 21 giu. 1989. Garanzia dell’AF del 21 giu. 1989 (FF 1989 II 776 art. 1 n. 4, I 457).
-[^75]: Raccolta ufficiale delle leggi e delle ordinanze del Canton Soletta [GS 60 47]
-[^76]: Accettato nella votazione popolare del 4 dic. 1994, in vigore dal 14 mar. 1996. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
+[^67]: Accettato nella votazione popolare del 14 apr. 2013, in vigore dal 1° gen. 2014. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 4 3183).
+[^68]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° ago. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 3; 2022 2963).
+[^69]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° ago. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 3; 2022 2963).
+[^70]: Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° ago. 2012. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
+[^71]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 7 lug. 2015. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 3, 2014 7845).
+[^72]: Accettato nella votazione popolare dell’11 mar. 2009, in vigore dall’11 mar. 2009. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 1 195).
+[^73]: Abrogato nella votazione popolare del 4 dic. 1994, con effetto dal 16 dic. 1994. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
+[^74]: La lett. m non é ancora in vigore. Accettato in votazione popolare dell’8 mar. 2015. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 4, 2015 6231).
+[^75]: Accettato nella votazione popolare del 12 giu. 1994, in vigore dal 12 mag. 1995. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 2, I 804).
+[^76]: Accettato nella votazione popolare del 25 set. 1988, in vigore dal 21 giu. 1989. Garanzia dell’AF del 21 giu. 1989 (FF 1989 II 776 art. 1 n. 4, I 457).
+[^77]: Raccolta ufficiale delle leggi e delle ordinanze del Canton Soletta [GS 60 47]
+[^78]: Accettato nella votazione popolare del 4 dic. 1994, in vigore dal 14 mar. 1996. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
