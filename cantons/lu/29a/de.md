@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "29a"
 title: "Geoinformationsverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250266/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10328"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 29a
 Geoinformationsverordnung *
 (GIV)
-vom 13. Februar 2004 (Stand 1. Januar 2025)
+vom 13. Februar 2004 (Stand 1. August 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 4, 7 Absatz 2, 9 Absatz 4, 10 Absatz 2, 12 Absatz 4, 16 Absatz 3, 17
@@ -1114,6 +1114,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 2
+Anhang 2
 
 Beschlussdatum
 13.02.2004
@@ -1168,6 +1169,7 @@ Beschlussdatum
 16.11.2021
 07.01.2025
 16.11.2021
+01.07.2025
 
 Inkrafttreten
 01.04.2004
@@ -1222,6 +1224,7 @@ Inkrafttreten
 01.01.2022
 01.01.2025
 01.01.2022
+01.08.2025
 
 Änderung
 Erstfassung
@@ -1276,6 +1279,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+Inhalt geändert
 
 Fundstelle G
 G 2004 54
@@ -1330,6 +1334,7 @@ G 2020-099
 G 2021-078
 G 2025-002
 G 2021-078
+G 2025-058
 
 20
 
@@ -1389,6 +1394,7 @@ Beschlussdatum
 16.11.2021
 16.11.2021
 07.01.2025
+01.07.2025
 
 Inkrafttreten
 01.04.2004
@@ -1443,6 +1449,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2025
+01.08.2025
 
 Element
 Erlass
@@ -1497,6 +1504,7 @@ Erlasstitel
 Anhang 1
 Anhang 2
 Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
@@ -1550,6 +1558,7 @@ geändert
 aufgehoben
 Inhalt geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
@@ -1605,6 +1614,7 @@ G 2021-078
 G 2021-078
 G 2021-078
 G 2025-002
+G 2025-058
 
 Nr. 29a-A1
 
@@ -1633,7 +1643,7 @@ II. …
 III. ...
 
 Anhang 2
-(Stand 01.01.2022)
+(Stand 01.08.2025)
 
 Kantonaler Geobasisdatenkatalog
 1. Nach Bundesrecht
@@ -2242,9 +2252,11 @@ SRL 29 § 23 Abs. 1
 SR 700 Art. 6 Abs. 2 Bst. a
 SR 700.1 Art. 26 ff., Art. 28 Abs.
 2
+SRL 735 § 39c
 SRL 736 §§ 3, 5 Abs. 3e
 
 64
+
 68
 
 Bezeichnung Geobasisdatensatz
@@ -2276,7 +2288,7 @@ SRL 736 §§ 19, 20
 
 74
 
-Planungszonen (kantonal/kommunal)
+Planungszonen kantonal
 
 Raum und Wirtschaft
 
@@ -2285,9 +2297,22 @@ A (öffentlich)
 ja
 
 SR 700 Art. 27
-SRL 735 81, 82 Abs. 2
+SRL 735 §§ 81, 82 Abs. 2
 
-76
+76a
+
+Planungszonen kommunal
+
+Raum und Wirtschaft
+
+A (öffentlich)
+
+ja
+
+SR 700 Art. 27
+SRL 735 §§ 81, 82 Abs. 2
+
+76b
 
 Fuss- und Wanderwegnetze
 
@@ -2307,6 +2332,8 @@ Gewässerraum
 
 Raum und Wirtschaft
 
+Gemeinden
+
 A (öffentlich)
 
 ja
@@ -2317,14 +2344,16 @@ SRL 703 §§ 2, 11a-e
 
 190
 
-Inventar Trinkwasserversorgung in Notlagen
-
-Umwelt und Energie
+Gemeinden
 
 B (beschränkt
 öffentlich)
 
 nein
+
+Inventar Trinkwasserversorgung in Notlagen
+
+Umwelt und Energie
 
 Risikokataster (Erhebungen der Kantone)
 
@@ -2343,17 +2372,6 @@ A (öffentlich)
 
 nein
 
-Kataster der belasteten
-Standorte
-
-Umwelt und Energie
-
-A (öffentlich)
-
-ja
-
-Gemeinden
-
 SR 531.32 Art. 8
 SR 814.20 Art. 58
 SRL 396 § 4 Abs. 1 lit. b
@@ -2367,10 +2385,6 @@ SR 814.01 Art. 31
 SR 814.600 Art. 4, 6
 SRL 700 §§ 21-30
 SRL 701 § 20
-SR 814.01 Art. 32c
-SR 814.680 Art. 5
-SRL 700 §§ 31-32
-SRL 701 §§ 4, 29
 
 ID
 
@@ -2378,7 +2392,6 @@ ID
 
 113
 114
-116
 
 Bezeichnung Geobasisdatensatz
 
@@ -2387,6 +2400,19 @@ Zugangsberechtigung
 ÖREB
 
 Rechtsgrundlagen
+
+Umwelt und Energie
+
+A (öffentlich)
+
+ja
+
+SR 814.01 Art. 32c
+SR 814.680 Art. 5
+SRL 700 §§ 31-32
+SRL 701 §§ 4, 29
+
+116
 
 Umwelt und Energie
 
@@ -2459,16 +2485,8 @@ A (öffentlich)
 
 ja
 
-Wasserqualität (weitere
-Erhebungen)
-
-Umwelt und Energie
-
-B (beschränkt
-öffentlich)
-
-nein
-
+Kataster der belasteten
+Standorte
 Kantonale Erhebungen
 der Luftbelastung (Messnetze)
 Ergebnisse Kantonale
@@ -2497,11 +2515,6 @@ SRL 703 § 8 Abs. 2 lit c, § 24
 SR 814.20 Art. 21
 SR 814.201 Art. 29, 30, Anhang
 4
-SRL 702 § 13
-SRL 703 § 8 Abs. 2 lit c, § 26
-SR 814.20 Art. 58
-SRL 702 § 5
-SRL 703 § 9
 
 ID
 
@@ -2513,21 +2526,39 @@ ID
 
 132
 
-134
-
 Bezeichnung Geobasisdatensatz
 
+Wasserqualität (weitere
+Erhebungen)
+
 Zuständige Fachstelle
+
+Umwelt und Energie
 
 Delegation
 
 Zugangsberechtigung
+
+B (beschränkt
+öffentlich)
 
 ÖREB
 
 Rechtsgrundlagen
 
 ID
+
+SRL 702 § 13
+SRL 703 § 8 Abs. 2 lit c, § 26
+
+nein
+
+SR 814.20 Art. 58
+SRL 702 § 5
+SRL 703 § 9
+
+134
+136
 
 Hydrologische Verhältnisse (weitere Erhebungen)
 
@@ -2541,8 +2572,6 @@ SR 721.100 Art. 14
 SR 814.20 Art. 58
 SRL 702 § 5
 SRL 703 § 9
-
-136
 
 Trinkwasserversorgung
 (weitere Erhebungen)
@@ -2588,41 +2617,15 @@ A (öffentlich)
 
 nein
 
-Umwelt und Energie
-
-A (öffentlich)
-
-nein
-
-A (öffentlich)
-
-ja
-
-SR 814.41 Art. 43
-SRL 700 §§ 16, 17
-
-145
-
-B (beschränkt
-öffentlich)
-
-nein
-
-SR 814.501 Art. 162
-SRL 736 § 44
-
-182
-
 Lärmbelastungskataster
 für Haupt- und übrige
 Strassen
-Lärmempfindlichkeitsstufen (in Nutzungszonen)
-Radondatenbank
 
 Umwelt und Energie
-Umwelt und Energie
 
-Gemeinden
+A (öffentlich)
+
+nein
 
 SR 721.80 Art. 29a
 SR 814.20 Art. 82
@@ -2647,13 +2650,42 @@ Zuständige Fachstelle
 
 Delegation
 
-Zugangsberechtigung
-
 ÖREB
 
 Rechtsgrundlagen
 
+Lärmempfindlichkeitsstufen (in Nutzungszonen)
+
+Zugangsberechtigung
+
 ID
+
+Umwelt und Energie
+
+Gemeinden
+
+A (öffentlich)
+
+ja
+
+SR 814.41 Art. 43
+SRL 700 §§ 16, 17
+
+145
+
+Radondatenbank
+
+Umwelt und Energie
+
+B (beschränkt
+öffentlich)
+
+nein
+
+SR 814.501 Art. 162
+SRL 736 § 44
+
+182
 
 Stromversorgungssicherheit: Netzgebiete
 
@@ -2681,7 +2713,6 @@ SR 814.201 Art. 41d
 SRL 703 §§ 11, 11e
 
 191
-199
 
 Nutzungseinschränkungen bei belasteten Böden
 Lage und angrenzende
@@ -2698,6 +2729,8 @@ SR 814.01 Art. 34 Abs. 2
 SR 814.12 Art. 9 Abs. 2, Art. 10
 Abs. 1
 SRL 701 § 33
+
+199
 
 Umwelt und Energie
 
@@ -2725,16 +2758,6 @@ Velowegnetze
 
 Verkehr und Infrastruktur
 
-A (öffentlich)
-
-nein
-
-Hochwasserschutz und sicherheit (weitere Erhebungen)
-
-Verkehr und Infrastruktur
-
-A (öffentlich)
-
 nein
 
 SR 172.217.1 Art. 10 Abs. 3 Bst.
@@ -2743,17 +2766,10 @@ SR 700 Art. 3 Abs. 3 Bst. c, Art.
 6 Abs. 3
 SRL 735 § 10a
 SRL 758a §§ 6, 22
-SR 721.100 Art. 14
-SR 721.100.1 Art. 24, 27 Abs. 1
-Bst. a, d und f
-SR 921.0 Art. 36
-SR 921.01 Art. 15 Abs. 1 Bst. a,
-Art. 16 Abs. 1
-SRL 760a § 6
 
 67
 
-81
+A (öffentlich)
 
 Bezeichnung Geobasisdatensatz
 
@@ -2767,6 +2783,13 @@ Zugangsberechtigung
 
 Rechtsgrundlagen
 
+SR 721.100 Art. 14
+SR 721.100.1 Art. 24, 27 Abs. 1
+Bst. a, d und f
+SR 921.0 Art. 36
+SR 921.01 Art. 15 Abs. 1 Bst. a,
+Art. 16 Abs. 1
+SRL 760a § 6
 SR 721.100 Art. 6
 SR 721.100.1 Art. 21, 27 Abs. 1
 Bst. c
@@ -2780,11 +2803,19 @@ SR 721.100.1 Art. 21, 27 Abs. 1
 Bst. b
 SR 921.0 Art. 36
 SR 921.01 Art. 15 Abs. 1 Bst. b
-SRL 735 §§ 57
+SRL 735 § 57
 SRL 945 § 17
 SRL 946 § 12
 
 ID
+
+Schutz vor Naturereignissen (weitere Erhebungen)
+
+Verkehr und Infrastruktur
+
+A (öffentlich)
+
+nein
 
 Gefahrenkarten
 
@@ -2794,7 +2825,7 @@ A (öffentlich)
 
 nein
 
-Gefahrenkataster
+Gefahrenkataster (Ereigniskataster)
 
 Verkehr und Infrastruktur
 
@@ -2814,17 +2845,6 @@ SR 741.11 Art. 78 ff.
 
 184
 
-192
-
-194
-
-Planung und Berichterstattung der Sanierung
-Wasserkraft
-
-Verkehr und Infrastruktur
-
-A (öffentlich)
-
 nein
 
 SR 814.20 Art. 83b
@@ -2834,25 +2854,29 @@ SRL 760 § 35
 SRL 770 §§ 1, 7, 15
 SRL 771 §§ 3, 9
 
-Stauanlagen unter kantonaler Aufsicht
+192
+
+Planung und Berichterstattung der Sanierung
+Wasserkraft
 
 Verkehr und Infrastruktur
 
 A (öffentlich)
 
-nein
-
-SR 721.101 Art. 2, 23, 24
+81
 
 166
 
 167
 
 Bezeichnung Geobasisdatensatz
+Stauanlagen unter kantonaler Aufsicht
 Grundbuch: Grundstücksbezeichnung,
 Grundstücksbeschreibung, Eigentümer, Eigentumsform, Erwerbsdatum
 
 Zuständige Fachstelle
+
+Verkehr und Infrastruktur
 
 Delegation
 
@@ -2861,6 +2885,14 @@ Zugangsberechtigung
 ÖREB
 
 Rechtsgrundlagen
+
+A (öffentlich)
+
+nein
+
+SR 721.101 Art. 2, 23, 24
+
+194
 
 nein
 
@@ -2990,7 +3022,7 @@ SRL 835 §§ 2, 3b
 
 102-LU
 
-Basisdatensatz Wald
+Wald
 
 Landwirtschaft und Wald
 
@@ -3018,8 +3050,6 @@ Zugangsberechtigung
 
 Rechtsgrundlagen
 
-ID
-
 A (öffentlich)
 
 nein
@@ -3029,6 +3059,8 @@ SRL 709a § 17
 41-LU
 
 42-LU
+
+43-LU
 
 Schutzverordnungen Natur- und Landschaftsschutz
 
@@ -3040,7 +3072,26 @@ ja
 
 SRL 709a § 22 Abs. 1 lit. b,
 Abs. 3, §§ 23, 25, 26, 44 ff.
+SRL 711
+SRL 711b
+SRL 711c
+SRL 711d
+SRL 711e
+SRL 711g
+SRL 712
+SRL 712a
+SRL 712b
+SRL 712c
+SRL 712d
+SRL 713
+SRL 713a
+SRL 713b
+SRL 713c
+SRL 714a
+SRL 714b
+SRL 714c
 SRL 715
+SRL 715c § 3
 SRL 716
 SRL 716a
 
@@ -3055,19 +3106,21 @@ ja
 SRL 709a § 12, Abs. 1 lit. b
 SRL 712c §§ 3, 6-10
 
-43-LU
+ID
 
-Pilzschutzgebiete
+Bezeichnung Geobasisdatensatz
 
-Landwirtschaft und Wald
+Zuständige Fachstelle
 
-A (öffentlich)
+Delegation
 
-ja
+Zugangsberechtigung
 
-SRL 715c § 3
+ÖREB
 
-44-LU
+Rechtsgrundlagen
+
+ID
 
 Fischereireviere, Pachtund Patentgewässer
 
@@ -3127,21 +3180,7 @@ SRL 903 §§ 31 ff., § 58
 
 78-LU
 
-Bezeichnung Geobasisdatensatz
-
-Zuständige Fachstelle
-
 Gesamtmeliorationen
-
-Delegation
-
-Zugangsberechtigung
-
-ÖREB
-
-Rechtsgrundlagen
-
-ID
 
 Landwirtschaft und Wald
 
@@ -3205,7 +3244,19 @@ SRL 709a § 17
 
 89-LU
 
+Bezeichnung Geobasisdatensatz
+
+Zuständige Fachstelle
+
 Fischereistatistik
+
+Delegation
+
+Zugangsberechtigung
+
+ÖREB
+
+Rechtsgrundlagen
 
 Landwirtschaft und Wald
 
@@ -3260,27 +3311,9 @@ SRL 371 § 12 Abs. 3
 
 211-LU
 
-Bezeichnung Geobasisdatensatz
-
-Zuständige Fachstelle
-
 Gebäudemodelle
 
 Raum und Wirtschaft
-
-Leitungskataster
-
-Raum und Wirtschaft
-
-Ortsplan
-
-Delegation
-
-Zugangsberechtigung
-
-ÖREB
-
-Rechtsgrundlagen
 
 A (öffentlich)
 
@@ -3290,6 +3323,10 @@ SRL 29 § 16
 
 100-LU
 
+Leitungskataster
+
+Raum und Wirtschaft
+
 B (beschränkt
 öffentlich)
 
@@ -3298,6 +3335,8 @@ nein
 SRL 29 § 16
 
 106-LU
+
+Ortsplan
 
 Raum und Wirtschaft
 
@@ -3334,6 +3373,28 @@ nein
 SRL 29 § 16
 
 111-LU
+
+Gemeinden /
+Werke
+
+Gemeinden /
+Werke
+
+ID
+
+Bezeichnung Geobasisdatensatz
+
+Zuständige Fachstelle
+
+Delegation
+
+Zugangsberechtigung
+
+ÖREB
+
+Rechtsgrundlagen
+
+ID
 
 Fixpunkte LFP2, HFP2,
 LFP3, HFP3 (amtliche
@@ -3389,28 +3450,6 @@ SRL 29 § 23 Abs. 2
 SRL 29a § 41
 
 14-LU
-
-Gemeinden /
-Werke
-
-Gemeinden /
-Werke
-
-ID
-
-Bezeichnung Geobasisdatensatz
-
-Zuständige Fachstelle
-
-Delegation
-
-Zugangsberechtigung
-
-ÖREB
-
-Rechtsgrundlagen
-
-ID
 
 Nomenklatur (amtliche
 Vermessung)
@@ -3481,6 +3520,20 @@ SRL 151
 
 1-LU
 
+Bezeichnung Geobasisdatensatz
+
+Zuständige Fachstelle
+
+Delegation
+
+Zugangsberechtigung
+
+ÖREB
+
+Rechtsgrundlagen
+
+ID
+
 Gerichts- und Verwaltungseinteilungen
 
 Raum und Wirtschaft
@@ -3519,11 +3572,6 @@ SRL 736 § 20
 
 48-LU
 
-Kantonaler Nutzungsplan, Erweiterungen
-nach kantonalem Recht
-
-Raum und Wirtschaft
-
 A (öffentlich)
 
 ja
@@ -3534,22 +3582,21 @@ SRL 736 § 2
 
 49-LU
 
-Gemeinden
+SRL 735 § 15 Abs. 1 lit b,
+Abs. 2, §§ 34-64
+SRL 736 §§ 6, 12, 20, 52,
+A1-12
 
-Bezeichnung Geobasisdatensatz
+50-LU
 
-Zuständige Fachstelle
-
-Delegation
-
-ÖREB
-
-Rechtsgrundlagen
-
+Kantonaler Nutzungsplan, Erweiterungen
+nach kantonalem Recht
 Nutzungsplanung (kantonal/ kommunal), Erweiterungen nach kantonalem
 Recht
 
-Zugangsberechtigung
+Gemeinden
+
+Raum und Wirtschaft
 
 Raum und Wirtschaft
 
@@ -3558,11 +3605,6 @@ Gemeinden
 A (öffentlich)
 
 ja
-
-SRL 735 § 15 Abs. 1 lit b,
-Abs. 2, §§ 34-64
-SRL 736 §§ 6, 12, 20, 52,
-A1-12
 
 Bebauungsplan
 
@@ -3595,13 +3637,35 @@ A (öffentlich)
 
 nein
 
+SRL 735 § 15 Abs. 1 lit c,
+Abs. 2, §§ 65-71
+SRL 736 §§ 7, 12, 13, 52,
+A1-12
+SRL 735 § 15 Abs. 1 lit d,
+Abs. 2, §§ 72-80
+SRL 736 §§ 7, 8, 12, 64,
+A1-12
 SRL 735 §§ 184-205
 SRL 736 §§ 60-68
 SRL 739 § 9
 
+51-LU
+52-LU
 53-LU
 
+Bezeichnung Geobasisdatensatz
+
+Zuständige Fachstelle
+
 Orthofotos (kantonal)
+
+Delegation
+
+Zugangsberechtigung
+
+ÖREB
+
+Rechtsgrundlagen
 
 Raum und Wirtschaft
 
@@ -3651,35 +3715,7 @@ SRL 29 § 16
 
 80-LU
 
-SRL 735 § 15 Abs. 1 lit c,
-Abs. 2, §§ 65-71
-SRL 736 §§ 7, 12, 13, 52,
-A1-12
-SRL 735 § 15 Abs. 1 lit d,
-Abs. 2, §§ 72-80
-SRL 736 §§ 7, 8, 12, 64,
-A1-12
-
-ID
-
-50-LU
-
-51-LU
-52-LU
-
-Bezeichnung Geobasisdatensatz
-
-Zuständige Fachstelle
-
 Unüberbaute Bauzonen
-
-Delegation
-
-Zugangsberechtigung
-
-ÖREB
-
-Rechtsgrundlagen
 
 Raum und Wirtschaft
 
@@ -3742,7 +3778,25 @@ SRL 736 §§ 16, 31h
 
 95-LU
 
+Gemeinden
+
+ID
+
+Bezeichnung Geobasisdatensatz
+
+Zuständige Fachstelle
+
 Plan für das Grundbuch
+
+Delegation
+
+Zugangsberechtigung
+
+ÖREB
+
+Rechtsgrundlagen
+
+ID
 
 Raum und Wirtschaft
 
@@ -3754,6 +3808,20 @@ SRL 29 § 23 Abs. 2
 
 9-LU
 
+Agglomerationsprogramm
+
+Raum und Wirtschaft
+
+A (öffentlich)
+
+nein
+
+SRL 735 § 7
+SRL 755 §§ 83, 83a
+SRL 775 § 26
+
+217-LU
+
 Landwerte
 
 Steuern
@@ -3762,7 +3830,7 @@ A (öffentlich)
 
 nein
 
-SRL 627 § 7
+SRL 620 §§ 44, 48a, 48b
 
 101-LU
 
@@ -3776,8 +3844,7 @@ C (nicht öffentlich)
 
 nein
 
-SRL 626 §§ 1, 3-27
-SRL 627 §§ 1 ff., 40 Abs. 1
+SRL 620 §§ 48a, 48b
 
 26-LU
 
@@ -3794,9 +3861,55 @@ SRL 701 §§ 4, 38
 
 103-LU
 
-Gemeinden
+Energie-GIS
 
-ID
+Umwelt und Energie
+
+A (öffentlich)
+
+nein
+
+SRL 773 §§ 1, 4, 5, 33
+
+221-LU
+
+Energiequelle Heizungen
+
+Umwelt und Energie
+
+A (öffentlich)
+
+nein
+
+SRL 773 §§ 1, 4, 5, 8, 12,
+24,30, 33, 34
+
+222-LU
+
+Energiepotenzialanalyse
+
+Umwelt und Energie
+
+B (beschränkt
+öffentlich)
+
+nein
+
+SRL 773 §§ 1, 4, 5, 33
+
+223-LU
+
+Siedlungsentwässerungskataster
+
+Umwelt und Energie
+
+A (öffentlich)
+
+nein
+
+SRL 702 § 3 Abs. 3 lit. b
+
+37-LU
 
 Bezeichnung Geobasisdatensatz
 
@@ -3811,19 +3924,6 @@ Zugangsberechtigung
 Rechtsgrundlagen
 
 ID
-
-Kant. Energieinformationssystem (kEIS)
-
-Umwelt und Energie
-
-B (beschränkt
-öffentlich)
-
-nein
-
-SRL 773 §§ 27-29
-
-104-LU
 
 Klimaschutz und -adaption
 
@@ -3929,13 +4029,7 @@ SRL 701 § 4
 
 34-LU
 
-Bezeichnung Geobasisdatensatz
-
-Zugangsberechtigung
-
-ÖREB
-
-Rechtsgrundlagen
+Kataster der Feuerungsanlagen
 
 Umwelt und Energie
 
@@ -3949,6 +4043,14 @@ SRL 740 §§ 22, 79
 SRL 740a
 
 35-LU
+
+Bezeichnung Geobasisdatensatz
+
+Zugangsberechtigung
+
+ÖREB
+
+Rechtsgrundlagen
 
 Umwelt und Energie
 
@@ -4029,7 +4131,18 @@ SRL 773 § 10
 
 98-LU
 
-Kataster der Feuerungsanlagen
+Hinweisflächen anthropogene Böden
+
+Umwelt und Energie
+
+A (öffentlich)
+
+nein
+
+SRL 735 § 39c
+
+99-LU
+
 Inventar der Einleitungen
 von verschmutztem Abwasser in ein Gewässer
 Inventar der Abwasservorbehandlungsanlagen
@@ -4057,18 +4170,6 @@ Zugangsberechtigung
 Rechtsgrundlagen
 
 ID
-
-Hinweisflächen anthropogene Böden
-
-Umwelt und Energie
-
-A (öffentlich)
-
-nein
-
-SRL 735 § 39c
-
-99-LU
 
 Eignungsgebiete für Bodenverbesserungen
 
@@ -4116,7 +4217,6 @@ nein
 
 SRL 755 § 4 lit b, §§ 6, 15
 SRL 757 Anhang
-SRL 757a Anhang
 
 55-LU
 
@@ -4164,32 +4264,9 @@ SRL 756 § 10 Abs. 1
 
 58-LU
 
-Bezeichnung Geobasisdatensatz
-
-Zuständige Fachstelle
-
 Baulinien kantonal
 
 Verkehr und Infrastruktur
-
-Baulinien kommunal
-
-Verkehr und Infrastruktur
-
-Perimeter Strassengenossenschaften
-
-Verkehr und Infrastruktur
-
-Entwässerungs- und
-Werkleitungsplan Kantonsstrassen
-
-Delegation
-
-Zugangsberechtigung
-
-ÖREB
-
-Rechtsgrundlagen
 
 A (öffentlich)
 
@@ -4200,6 +4277,22 @@ SRL 755 §§ 62, 64
 SRL 756 § 10 Abs. 2 lit b
 
 60-LU
+
+Bezeichnung Geobasisdatensatz
+
+Zuständige Fachstelle
+
+Delegation
+
+Zugangsberechtigung
+
+ÖREB
+
+Rechtsgrundlagen
+
+Baulinien kommunal
+
+Verkehr und Infrastruktur
 
 Gemeinden
 
@@ -4213,6 +4306,10 @@ SRL 756 § 10 Abs. 2 lit b
 
 61-LU
 
+Perimeter Strassengenossenschaften
+
+Verkehr und Infrastruktur
+
 Gemeinden
 
 A (öffentlich)
@@ -4222,6 +4319,9 @@ nein
 SRL 756 § 9
 
 62-LU
+
+Entwässerungs- und
+Werkleitungsplan Kantonsstrassen
 
 Verkehr und Infrastruktur
 
@@ -4243,7 +4343,6 @@ nein
 
 SRL 756 § 10 Abs. 2 lit f
 SRL 777 §§ 17, 26b
-SRL 777a
 
 64-LU
 
@@ -4257,7 +4356,6 @@ nein
 
 SRL 756 § 10 Abs. 2 lit f
 SRL 777 §§ 18, 26b
-SRL 777a
 
 65-LU
 
@@ -4286,6 +4384,20 @@ ja
 SRL 760 § 21
 
 69-LU
+
+Enteignungsplan Wasserbau
+
+Verkehr und Infrastruktur
+
+A (öffentlich)
+
+ja
+
+SRL 730 § 26
+SRL 760 §§ 5, 15, 19, 25
+SRL 760a § 1 Abs. 2 lit. g
+
+70-LU
 
 Wuhrgenossenschaften
 
@@ -4361,6 +4473,19 @@ SRL 760a § 5
 SRL 945 §§ 17, 17a
 SRL 946 § 12
 
+Bauprogramm
+
+Verkehr und Infrastruktur
+
+A (öffentlich)
+
+nein
+
+SRL 755 §§ 45, 46
+SRL 756 § 13
+
+220-LU
+
 Tierkörpersammelstellen
 
 Veterinärdienst
@@ -4369,7 +4494,7 @@ A (öffentlich)
 
 nein
 
-SRL 845 § 19
+SRL 845 § 16
 
 86-LU
 
@@ -4385,6 +4510,18 @@ SRL 845 § 11
 
 213-LU
 
+Wasenplätze
+
+Veterinärdienst
+
+A (öffentlich)
+
+nein
+
+SRL 845 § 19
+
+215-LU
+
 Feuerwehrstützpunkte
 
 Gebäudeversicherung Luzern
@@ -4397,10 +4534,21 @@ SRL 740 § 90
 
 54-LU
 
-Katastrophenschutz: Öl-,
-Chemie- und Strahlenwehrstützpunkte
+Gemeinden
 
-Gebäudeversicherung Luzern
+Bezeichnung Geobasisdatensatz
+
+Zuständige Fachstelle
+
+Delegation
+
+Zugangsberechtigung
+
+ÖREB
+
+Rechtsgrundlagen
+
+ID
 
 A (öffentlich)
 
@@ -4410,6 +4558,23 @@ SRL 700 §§ 36, 37
 SRL 701 § 42
 
 36-LU
+
+A (öffentlich)
+
+nein
+
+SRL 740 § 95, 96
+
+216-LU
+
+Katastrophenschutz: Öl-,
+Chemie- und Strahlenwehrstützpunkte
+
+Gebäudeversicherung Luzern
+
+Löschanlagen/Hydrantenanlagen GVL
+
+Gebäudeversicherung Luzern
 
 Kantonales Gebäudeund Wohnungsregister
 
@@ -4423,16 +4588,6 @@ nein
 SRL 25 § 10
 
 3-LU
-
-Gemeinden
-
-Bezeichnung Geobasisdatensatz
-
-Zugangsberechtigung
-
-ÖREB
-
-Rechtsgrundlagen
 
 Lustat Statistik Luzern
 
@@ -4492,6 +4647,27 @@ SRL 787 § 7
 
 75-LU
 
+Raumbezogene statistische Daten und Register
+(öffentliche Informationen)
+Raumbezogene statistische Daten und Register
+(nicht öffentliche Informationen)
+
+Gemeinden
+
+Bezeichnung Geobasisdatensatz
+
+Zuständige Fachstelle
+
+Delegation
+
+Zugangsberechtigung
+
+ÖREB
+
+Rechtsgrundlagen
+
+ID
+
 Luzerner Seen: Zonen
 für Wassersport
 
@@ -4531,40 +4707,9 @@ SRL 775 § 13
 
 73-LU
 
-Raumbezogene statistische Daten und Register
-(öffentliche Informationen)
-Raumbezogene statistische Daten und Register
-(nicht öffentliche Informationen)
-
-Zuständige Fachstelle
-
-Delegation
-
-ID
-
-Bezeichnung Geobasisdatensatz
-
-Zuständige Fachstelle
-
 Finanzausgleich
 
 Departementssekretariat FD
-
-Friedhöfe
-
-Departementssekretariat GSD
-
-Delegation
-
-Gemeinden
-
-Zugangsberechtigung
-
-ÖREB
-
-Rechtsgrundlagen
-
-ID
 
 A (öffentlich)
 
@@ -4575,6 +4720,10 @@ SRL 611 §§ 1 ff., 5
 
 25-LU
 
+Friedhöfe
+
+Departementssekretariat GSD
+
 B (beschränkt
 öffentlich)
 
@@ -4584,3 +4733,17 @@ SRL 800 § 59
 SRL 840 §§ 9-19
 
 77-LU
+
+Notfalltreffpunkte
+
+Justiz- und Sicherheitsdepartement
+
+A (öffentlich)
+
+nein
+
+SRL 371 § 8
+
+214-LU
+
+Gemeinden
