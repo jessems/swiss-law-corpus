@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/537"
 title: "Legge federale del 15 giugno 2018 concernente gli esami genetici sull’essere umano (LEGU)"
 short: "LEGU"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/537/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2022-537-20221201-it-xml-5.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/537/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2022-537-20250801-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>concernente gli esami genetici sull’essere umano
 
 (LEGU)
 
-del 15 giugno 2018 (Stato 1° dicembre 2022)
+del 15 giugno 2018 (Stato 1° agosto 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -58,15 +58,15 @@ Agli esami genetici volti a determinare caratteristiche del patrimonio genetico 
 
 <sup>2</sup>
 
-Agli esami genetici per la tipizzazione di gruppi sanguigni o di caratteristiche ematiche o tissutali eseguiti nell’ambito di trasfusioni di sangue e di trapianti di organi, tessuti e cellule si applicano gli articoli 3–12, 27, 33 e 56–58. Il Consiglio federale, sentita la Commissione, può:
+Agli esami genetici per la tipizzazione di gruppi sanguigni o di caratteristiche ematiche o tissutali eseguiti nell’ambito di trasfusioni di sangue e di trapianti di organi, tessuti e cellule si applicano gli articoli 3–12, 16 capoverso 2 lettera b, 17 capoversi 1 lettere b e c, 2 lettera b e 3, 27, 33 e 56–58. Il Consiglio federale, sentita la Commissione, può:[^3]
 
-- a. escludere tali esami dal campo d’applicazione della presente legge se dalla loro esecuzione non risultano informazioni eccedenti su caratteristiche trasmesse ai discendenti;
+- a.[^4] stabilire che sono applicabili soltanto gli articoli 16 capoverso 2 lettera b e 17 capoversi 1 lettere b e c, 2 lettera b e 3 se dall’esecuzione di tali esami non risultano informazioni eccedenti su caratteristiche trasmesse ai discendenti;
 - b. prevedere disposizioni derogatorie sull’informazione di cui all’articolo 6;
 - c. dichiarare applicabili anche agli esami genetici nell’ambito delle cure post-trapianto le disposizioni relative agli esami per la tipizzazione di gruppi sanguigni o di caratteristiche ematiche o tissutali.
 
-<sup>3</sup> All’allestimento di profili del DNA volti a determinare la filiazione o l’identità di una persona si applicano, oltre al capitolo 5, soltanto gli articoli 3–5, 7–13, 15 e 56–58. L’utilizzo di profili del DNA nel procedimento penale o per l’identificazione di persone sconosciute o scomparse è disciplinato dalla legge del 20 giugno 2003[^3] sui profili del DNA.
+<sup>3</sup> All’allestimento di profili del DNA volti a determinare la filiazione o l’identità di una persona si applicano, oltre al capitolo 5, soltanto gli articoli 3–5, 7–13, 15 e 56–58. L’utilizzo di profili del DNA nel procedimento penale o per l’identificazione di persone sconosciute o scomparse è disciplinato dalla legge del 20 giugno 2003[^5] sui profili del DNA.
 
-<sup>4</sup> Gli esami genetici e prenatali nell’ambito della ricerca sulle malattie umane nonché sulla morfologia e sulla funzione del corpo umano sono disciplinati dalla legge del 30 settembre 2011[^4] sulla ricerca umana.
+<sup>4</sup> Gli esami genetici e prenatali nell’ambito della ricerca sulle malattie umane nonché sulla morfologia e sulla funzione del corpo umano sono disciplinati dalla legge del 30 settembre 2011[^6] sulla ricerca umana.
 
 ###### Art. 3 Definizioni
 
@@ -185,7 +185,7 @@ Gli esami genetici e prenatali devono essere eseguiti conformemente allo stato d
 In deroga al capoverso 1, un esame genetico può essere eseguito se il rischio e l’incomodo per la persona incapace di discernimento sono minimi, se tale persona non si oppone all’esame in modo ravvisabile, né verbalmente né attraverso comportamenti particolari, e se:
 
 - a. non è possibile accertare in altro modo una grave malattia ereditaria nella famiglia o lo stato di portatore di una tale malattia e il risultato dell’esame comporta un notevole beneficio per la salute dei membri della famiglia o fornisce informazioni essenziali per la pianificazione familiare; o
-- b. l’esame serve a determinare se i tessuti, le cellule o il sangue della persona incapace di discernimento sono idonei, in base ai gruppi sanguigni o alle caratteristiche ematiche o tissutali, per essere trasferiti a un ricevente secondo la legge dell’8 ottobre 2004[^5] sui trapianti o la legge del 15 dicembre 2000[^6] sugli agenti terapeutici.
+- b [^7] l’esame è necessario nell’ambito di un trapianto o di una trasfusione consentiti secondo la legge dell’8 ottobre 2004[^8] sui trapianti o la legge del 15 dicembre 2000[^9] sugli agenti terapeutici.
 
 ###### Art. 17 Esami prenatali
 
@@ -301,7 +301,7 @@ Prima dell’esecuzione di un esame prenatale volto a valutare un rischio, la do
 
 <sup>2</sup> I centri d’informazione e i consultori informano e forniscono consulenza generale sugli esami prenatali e, su richiesta, fungono da intermediari con le associazioni di genitori di bambini disabili o con i gruppi di mutua assistenza.
 
-<sup>3</sup> I Cantoni possono delegare i compiti di cui al capoverso 2 ai consultori secondo la legge federale del 9 ottobre 1981[^7] sui consultori di gravidanza.
+<sup>3</sup> I Cantoni possono delegare i compiti di cui al capoverso 2 ai consultori secondo la legge federale del 9 ottobre 1981[^10] sui consultori di gravidanza.
 
 ###### Art. 25 Forma del consenso
 
@@ -313,7 +313,7 @@ Il consenso a un esame genetico presintomatico o prenatale o a un esame nell’a
 
 <sup>2</sup> Se la persona interessata è incapace di discernimento, la persona autorizzata a rappresentarla non può rifiutare di prendere conoscenza del risultato dell’esame, qualora ciò sia necessario per tutelare la salute della persona incapace di discernimento.
 
-<sup>3</sup> Se la comunicazione del risultato ai familiari o ad altre persone vicine è necessaria per tutelarne gli interessi e manca il consenso della persona interessata, il medico può chiedere all’autorità cantonale competente di essere sciolto dal segreto professionale secondo l’articolo 321 numero 2 del Codice penale[^8]. L’autorità può chiedere il parere della Commissione.
+<sup>3</sup> Se la comunicazione del risultato ai familiari o ad altre persone vicine è necessaria per tutelarne gli interessi e manca il consenso della persona interessata, il medico può chiedere all’autorità cantonale competente di essere sciolto dal segreto professionale secondo l’articolo 321 numero 2 del Codice penale[^11]. L’autorità può chiedere il parere della Commissione.
 
 ###### Art. 27 Comunicazione di informazioni eccedenti
 
@@ -495,14 +495,14 @@ Fatto salvo l’articolo 40, né il datore di lavoro né un medico incaricato da
 Il medico incaricato dal datore di lavoro può prescrivere un esame genetico presintomatico in relazione a un rapporto di lavoro se, oltre alle disposizioni applicabili agli esami genetici in ambito medico, sono soddisfatte le seguenti condizioni:
 
 - a. il posto di lavoro è assoggettato, in virtù di una decisione dell’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI), alle norme sulla prevenzione nel settore della medicina del lavoro oppure per l’attività in questione occorre eseguire, sulla base di altre disposizioni federali, un esame medico di idoneità a causa di un rischio di malattia professionale o di un grave danno ambientale oppure di un alto rischio di infortunio o per la salute di terzi;
-- b. le misure da prendere sul posto di lavoro secondo l’articolo 82 della legge federale del 20 marzo 1981[^9] sull’assicurazione contro gli infortuni o altre disposizioni legali non sono sufficienti a escludere il rischio di cui alla lettera a;
+- b. le misure da prendere sul posto di lavoro secondo l’articolo 82 della legge federale del 20 marzo 1981[^12] sull’assicurazione contro gli infortuni o altre disposizioni legali non sono sufficienti a escludere il rischio di cui alla lettera a;
 - c. in base allo stato della scienza, la predisposizione genetica in questione è rilevante per la malattia professionale, il rischio di danno ambientale oppure il rischio di infortunio o per la salute di terzi; la Commissione ha confermato la rilevanza e ha riconosciuto l’attendibilità del metodo di esame adottato per determinare la predisposizione genetica.
 
 <sup>2</sup> Per eseguire un esame genetico volto a prevenire una malattia professionale è necessaria l’approvazione dell’INSAI.
 
 ###### Art. 41 Vigilanza
 
-La vigilanza sul rispetto degli articoli 37–40 da parte del datore di lavoro è disciplinata dalle disposizioni della legge del 13 marzo 1964[^10] sul lavoro e della legge federale del 20 marzo 1981[^11] sull’assicurazione contro gli infortuni.
+La vigilanza sul rispetto degli articoli 37–40 da parte del datore di lavoro è disciplinata dalle disposizioni della legge del 13 marzo 1964[^13] sul lavoro e della legge federale del 20 marzo 1981[^14] sull’assicurazione contro gli infortuni.
 
 ## Sezione 3: Esami genetici nell’ambito di rapporti assicurativi
 
@@ -516,7 +516,7 @@ Gli istituti di assicurazione non possono esigere, in vista della costituzione d
 
 Gli istituti di assicurazione non possono né chiedere né utilizzare dati genetici relativi alla persona da assicurare risultanti da precedenti esami presintomatici per le seguenti assicurazioni:
 
-- a. assicurazioni rette interamente o parzialmente dalla legge federale del 6 ottobre 2000[^12] sulla parte generale del diritto delle assicurazioni sociali;
+- a. assicurazioni rette interamente o parzialmente dalla legge federale del 6 ottobre 2000[^15] sulla parte generale del diritto delle assicurazioni sociali;
 - b. previdenza professionale in ambito obbligatorio e sovraobbligatorio;
 - c. assicurazioni concernenti il pagamento obbligatorio del salario in caso di malattia o maternità;
 - d. assicurazioni sulla vita con una somma assicurata fino a 400 000 franchi;
@@ -579,7 +579,7 @@ Se la persona di cui si deve determinare il rapporto di filiazione è deceduta, 
 
 ###### Art. 49 Procedura civile
 
-<sup>1</sup> Nell’ambito di un procedimento civile, il profilo del DNA di una delle parti o di terzi può essere allestito soltanto su ordine del giudice o con il consenso scritto della persona interessata. Per il resto si applicano le disposizioni del Codice di procedura civile[^13].
+<sup>1</sup> Nell’ambito di un procedimento civile, il profilo del DNA di una delle parti o di terzi può essere allestito soltanto su ordine del giudice o con il consenso scritto della persona interessata. Per il resto si applicano le disposizioni del Codice di procedura civile[^16].
 
 <sup>2</sup> Il laboratorio deve conservare i campioni prelevati nell’ambito del procedimento e i dati risultanti fino al passaggio in giudicato della sentenza. Il giudice che ha ordinato l’esame informa il laboratorio sul passaggio in giudicato.
 
@@ -597,7 +597,7 @@ Se la persona di cui si deve determinare il rapporto di filiazione è deceduta, 
 
 <sup>2</sup> Un bambino incapace di discernimento di cui deve essere determinato il rapporto di filiazione con una determinata persona non può essere rappresentato da tale persona.
 
-<sup>3</sup> Per i profili del DNA volti a determinare la filiazione, prima dell’esame il laboratorio che allestisce i profili del DNA deve informare le persone interessate sulle disposizioni del Codice civile[^14] relative al sorgere della filiazione e sulle possibili ripercussioni psichiche e sociali dell’esame. L’informazione avviene per scritto.
+<sup>3</sup> Per i profili del DNA volti a determinare la filiazione, prima dell’esame il laboratorio che allestisce i profili del DNA deve informare le persone interessate sulle disposizioni del Codice civile[^17] relative al sorgere della filiazione e sulle possibili ripercussioni psichiche e sociali dell’esame. L’informazione avviene per scritto.
 
 ###### Art. 52 Disposizioni complementari sugli accertamenti prenatali della paternità
 
@@ -705,7 +705,7 @@ La Commissione adempie in particolare i seguenti compiti:
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati di cui alla presente legge incombono ai Cantoni.
 
-<sup>2</sup> Sono applicabili gli articoli 6 e 7 sulle infrazioni commesse nell’azienda nonché l’articolo 15 sulla falsità in documenti e il conseguimento fraudolento di una falsa attestazione della legge federale del 22 marzo 1974[^15] sul diritto penale amministrativo.
+<sup>2</sup> Sono applicabili gli articoli 6 e 7 sulle infrazioni commesse nell’azienda nonché l’articolo 15 sulla falsità in documenti e il conseguimento fraudolento di una falsa attestazione della legge federale del 22 marzo 1974[^18] sul diritto penale amministrativo.
 
 # Capitolo 9: Disposizioni finali
 
@@ -719,7 +719,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Le autorizzazioni a eseguire esami genetici e i riconoscimenti per l’allestimento di profili del DNA rilasciati secondo il diritto anteriore restano validi.
 
-<sup>3</sup> Per i programmi di depistaggio in esecuzione già prima dell’entrata in vigore della legge federale dell’8 ottobre 2004[^16] sugli esami genetici sull’essere umano non è necessaria alcuna autorizzazione.
+<sup>3</sup> Per i programmi di depistaggio in esecuzione già prima dell’entrata in vigore della legge federale dell’8 ottobre 2004[^19] sugli esami genetici sull’essere umano non è necessaria alcuna autorizzazione.
 
 <sup>4</sup> Le autorizzazioni dei programmi di depistaggio rilasciate secondo il diritto anteriore restano valide.
 
@@ -729,7 +729,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° dicembre 2022[^17]
+Data dell’entrata in vigore: 1° dicembre 2022[^20]
 
 Allegato
 
@@ -739,30 +739,33 @@ Allegato
 
 I
 
-La legge federale dell’8 ottobre 2004[^18] sugli esami genetici sull’essere umano è abrogata.
+La legge federale dell’8 ottobre 2004[^21] sugli esami genetici sull’essere umano è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^19]
+...[^22]
 
 [^1]: RS 101
 [^2]: FF 2017 4807
-[^3]: RS 363
-[^4]: RS 810.30
-[^5]: RS 810.21
-[^6]: RS 812.21
-[^7]: RS 857.5
-[^8]: RS 311.0
-[^9]: RS 832.20
-[^10]: RS 822.11
-[^11]: RS 832.20
-[^12]: RS 830.1
-[^13]: RS 272
-[^14]: RS 210
-[^15]: RS 313.0
-[^16]: RU 2007 635; 2013 3215
-[^17]: DCF del 23 settembre 2022
-[^18]: [RU 2007 635; 2013 3215 all. n. 3]
-[^19]: Le mod. possono essere consultate alla RU 2022 537.
+[^3]: Nuovo testo giusta l’all. n. 3 della LF del 29 set. 2023, in vigore dal 1° ago. 2025 (RU 2025 421; FF 2023 721).
+[^4]: Nuovo testo giusta l’all. n. 3 della LF del 29 set. 2023, in vigore dal 1° ago. 2025 (RU 2025 421; FF 2023 721).
+[^5]: RS 363
+[^6]: RS 810.30
+[^7]: Nuovo testo giusta l’all. n. 3 della LF del 29 set. 2023, in vigore dal 1° ago. 2025 (RU 2025 421; FF 2023 721).
+[^8]: RS 810.21
+[^9]: RS 812.21
+[^10]: RS 857.5
+[^11]: RS 311.0
+[^12]: RS 832.20
+[^13]: RS 822.11
+[^14]: RS 832.20
+[^15]: RS 830.1
+[^16]: RS 272
+[^17]: RS 210
+[^18]: RS 313.0
+[^19]: RU 2007 635; 2013 3215
+[^20]: DCF del 23 set. 2022.
+[^21]: [RU 2007 635; 2013 3215 all. n. 3]
+[^22]: Le mod. possono essere consultate alla RU 2022 537.
