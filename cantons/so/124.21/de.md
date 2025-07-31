@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.21"
 title: "Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter"
 lang: "de"
-version: "2022-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/124.21/versions/5185/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/124.21/versions/5480/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15932"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen
 
 (Verantwortlichkeitsgesetz)
 
-Vom 26.06.1966 (Stand 01.07.2022)
+Vom 26.06.1966 (Stand 01.08.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -178,7 +178,7 @@ beschliesst:
 
 <sup>1</sup> Disziplinarbehörden sind:
 
-- a)\* der Kantonsrat gegenüber den Mitgliedern des Regierungsrates und der letztinstanzlichen kantonalen Gerichte, gegenüber dem Ratssekretär oder der Ratssekretärin und dem Staatsschreiber oder der Staatsschreiberin. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim Verwaltungsgericht Beschwerde eingereicht werden.
+- a)\* der Kantonsrat gegenüber den Mitgliedern des Regierungsrates und der letztinstanzlichen kantonalen Gerichte sowie gegenüber dem Ratssekretär oder der Ratssekretärin. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim Verwaltungsgericht Beschwerde eingereicht werden.
 - a<sup>bis</sup>\* die Gerichtsverwaltungskommission gegenüber den Mitgliedern der Amtsgerichte und der unterinstanzlichen kantonalen Gerichte. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim Verwaltungsgericht Beschwerde eingereicht werden.
 - b)\* der Regierungsrat gegenüber den übrigen Mitgliedern staatlicher Behörden und dem diesem Gesetz unterstellten Staatspersonal. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim Verwaltungsgericht Beschwerde eingereicht werden.
 - c)\* die in den §§ 70, 92 und 97 des Gemeindegesetzes bezeichneten Behörden gegenüber den diesem Gesetz unterstellten Personen. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim zuständigen Departement Beschwerde eingereicht werden. Der Entscheid des Departementes kann innert 10 Tagen an das Verwaltungsgericht weitergezogen werden.
@@ -318,6 +318,7 @@ GS 83, 299
 | 31.08.2021 | 01.07.2022 | § 5 Abs. 1 | geändert | GS 2021, 38 |
 | 31.08.2021 | 01.07.2022 | § 18 Abs. 2 | geändert | GS 2021, 38 |
 | 31.08.2021 | 01.07.2022 | § 18 Abs. 5 | eingefügt | GS 2021, 38 |
+| 19.03.2024 | 01.08.2025 | § 24 Abs. 1, a) | geändert | GS 2024, 6 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -344,6 +345,7 @@ GS 83, 299
 | § 24 | 05.04.1981 | 01.01.1982 | totalrevidiert | - |
 | § 24 Abs. 1, a) | 27.09.1982 | 01.08.1993 | geändert | - |
 | § 24 Abs. 1, a) | 29.10.2008 | 01.01.2009 | geändert | - |
+| § 24 Abs. 1, a) | 19.03.2024 | 01.08.2025 | geändert | GS 2024, 6 |
 | § 24 Abs. 1, a<sup>bis</sup> | 24.06.2004 | 01.08.2005 | eingefügt | - |
 | § 24 Abs. 1, b) | 24.06.2004 | 01.08.2005 | geändert | - |
 | § 24 Abs. 1, c) | 16.02.1992 | 01.07.1992 | geändert | - |
