@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordinance of 26 August 1998 on the Remediation of Polluted Sites (Contaminated Sites Ordinance, CSO)"
 short: "CSO"
 lang: "en"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20240701/en/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20240701-en-xml-2.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20250801/en/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20250801-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Remediation of Polluted Sites
 
 (Contaminated Sites Ordinance, CSO)
 
-of 26 August 1998 (Status as of 1 July 2024)
+of 26 August 1998 (Status as of 1 August 2025)
 
 The Swiss Federal Council,
 
@@ -388,7 +388,7 @@ Annex 1
 |---|---|
 | Inorganic substances |  |
 | Antimony | 0.01 mg Sb/l |
-| Arsenic | 0.05 mg As/l |
+| Arsenic | 0.01 mg As/l |
 | Lead | 0.05 mg Pb/l |
 | Cadmium | 0.005 mg Cd/l |
 | Chromium (VI) | 0.02 mg CrVI/l |
@@ -412,17 +412,17 @@ Annex 1
 | – 4-aniline chloride | 0.1 mg/l |
 | Halogenated hydrocarbons |  |
 | – 1,2-Dibromoethane (EDB) | 0.05 μg/l<sup>a</sup> |
-| – 1,1-Dichloroethane* | 3 mg/l |
+| – 1,1-Dichloroethene* | 2 mg/l |
 | – 1,2-Dichloroethane (EDC)* | 0.003 mg/l |
 | – 1,1-Dichloroethene* | 0.03 mg/l |
 | – 1,2-Dichloroethene (cis and trans)* | 0.05 mg/l |
-| – Dichloromethane (methylene chloride, DCM)* | 0.02 mg/l |
+| – Dichloromethane (methylene chloride, DCM)* | 0.2 mg/l |
 | – 1,2-Dichloropropane* | 0.005 mg/l |
 | – 1,1,2,2-Tetrachloroethane | 0.001 mg/l |
 | – Tetrachloroethene (PERC) | 0.04 mg/l |
 | – Tetrachloromethane (carbon tetrachloride)* | 0.002 mg/l |
 | – 1,1,1-Trichloroethane* | 2 mg/l |
-| – Trichloroethene (TCE)* | 0.07 mg/l |
+| – Trichloroethene (TCE)* | 0.01 mg/l |
 | – Trichloromethane (chloroform)* | 0.04 mg/l |
 | – Vinyl chloride* | 0.5 μg/l |
 | – Chlorobenzene | 0.7 mg/l |
@@ -434,7 +434,7 @@ Annex 1
 | Monocyclic aromatic hydrocarbons (BTEX) |  |
 | – Benzene* | 0.01 mg/l |
 | – Toluene | 7 mg/l |
-| – Ethylbenzene | 3 mg/l |
+| – Ethylbenzene | 0.8 mg/l |
 | – Xylenes | 10 mg/l |
 | Nitro compounds |  |
 | – 2,4-Dinitrophenol | 0.05 mg/l |
@@ -452,15 +452,15 @@ Annex 1
 | Polycyclic aromatic hydrocarbons (PAK) |  |
 | – Acenaphthene | 2 mg/l |
 | – Anthracene | 10 mg/l<sup>c</sup> |
-| – Benz[a]anthracene | 0.5 μg/l |
-| – Benzo[b]fluoranthene | 0.5 μg/l |
-| – Benzo[k]fluoranthene | 0.005 mg/l |
-| – Benzo[a]pyrene | 0.05 μg/l |
-| – Chrysene | 0.05 mg/l |
-| – Dibenz[a,h]anthracene | 0.05 μg/l |
+| – Benz[a]anthracene | 4 μg/l |
+| – Benzo[b]fluoranthene | 4 μg/l |
+| – Benzo[k]fluoranthene | 0.04 mg/l |
+| – Benzo[a]pyrene | 0.4 μg/l |
+| – Chrysene | 0.4 mg/l |
+| – Dibenz[a,h]anthracene | 0.4 μg/l |
 | – Fluoranthene | 1 mg/l<sup>3</sup> |
 | – Fluorene | 1 mg/l |
-| – Indeno[1,2,3-cd]pyrene | 0.5 μg/l<sup>3</sup> |
+| – Indeno[1,2,3-cd]pyrene | 4μg/l<sup>3</sup> |
 | – Naphthalene | 1 mg/l |
 | – Pyrene | 1 mg/l<sup>3</sup> |
 | <sup>a</sup> Detection threshold |  |
