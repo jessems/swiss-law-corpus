@@ -4,14 +4,14 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocollo del 1978 relativo alla Convenzione internazionale del 1973 per la prevenzione dell'inquinamento da parte delle navi, del 17 febbraio 1978 (con allegati)"
 lang: "it"
-version: "2024-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20241120/it/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20241120-it-xml-1.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20250801/it/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20250801-it-xml.xml"
 format: "akn"
 ---
 
 0.814.288.2
 
-RU **1988**1652; FF **1986**II 541<sup></sup>
+<sup></sup>RU **1988**1652; FF **1986**II 541<sup></sup>
 
 Traduzione
 
@@ -19,7 +19,7 @@ Protocollo del 1978 relativo alla Convenzione internazionale del 1973 per la pre
 
 Concluso a Londra il 17 febbraio 1978<br>Approvato dall’Assemblea federale il 9 marzo 1987[^1]<br>Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987<br>Entrato in vigore per la Svizzera il 15 marzo 1988
 
-(Stato 20 novembre 2024)
+(Stato 1° agosto 2025)
 
 Le Parti contraenti del presente Protocollo,
 
@@ -121,6 +121,8 @@ Fatto a Londra il 7 febbraio 1978.
 (Seguono le firme)
 
 Convenzione internazionale del 1973 per la prevenzione dell’inquinamento causato da navi
+
+Conclusa a Londra il 2 novembre 1973
 
 Le Parti della Convenzione,
 
@@ -390,11 +392,11 @@ Campo d’applicazione il 20 novembre 2024
 | * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Tali informazioni, così come quelle relative all’accettazione degli allegati facoltativi I−VI da parte degli Stati partecipanti, possono essere consultate in inglese sul sito Internet dell’Organizzazione marittima internazionale (IMO): www.imo.org/fr > Qui nous sommes > Conventions > État des conventions > Status Book oppure ottenute presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 [^1]: Art. 3 lett. a del DF del 17 feb. 1978 (RU 1988 1240).
-[^2]: Questo all. e i suoi emendamenti, non sono pubblicati nella RU (RU 1989 636; 1993 2522; 2024 618). Può essere consultato in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 31, 4010 Basilea.
+[^2]: Questo all. e i suoi emendamenti, non sono pubblicati nella RU (RU 1989 636; 1993 2522; 2024 618; 2025 286). Può essere consultato in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Lì viene aggiornato nelle risoluzioni del comitato competente dell’OMI. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 33, 4010 Basilea.
 [^3]: Dopo il 22 mag. 1982, l’Organizzazione porta il nome di: «Organizzazione Marittima Internazionale».
 [^4]: RS 0.120
 [^5]: RS 0.814.288.1
-[^6]: Questi all. e i loro emendamenti, non sono pubblicati nella RU (vedi RU 1989 866, 1990 1366, 1991 2077, 1992 937, 1996 943, 2003 3229, 2013 5525; 2024 618). Possono essere consultati in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 31, 4010 Basilea.
+[^6]: Questi all. e i loro emendamenti, non sono pubblicati nella RU (vedi RU 1989 866, 1990 1366, 1991 2077, 1992 937, 1996 943, 2003 3229, 2013 5525; 2024 618). Possono essere consultati in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 31, 4010 Basilea.
 [^7]: RS 0.814.287
 [^8]: Dopo il 22 mag. 1982, l’Organizzazione porta il nome d’«Organizzazione Marittima Internazionale».
 [^9]: Vedi anche l’art. III del Prot. del 1978 all’inizio.
