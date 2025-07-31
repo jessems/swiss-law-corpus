@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.1"
 title: "Verordnung über die einfachen sonderpädagogischen und unterstützenden Massnahmen im Regelschulangebot"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/253709/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254746/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die einfachen sonderpädagogischen und unterstützenden
 Massnahmen im Regelschulangebot * (VMR)
-vom 19.09.2007 (Stand 01.01.2023)
+vom 19.09.2007 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 17 Absatz 3 des Volksschulgesetzes vom 19. März 19921) ,
@@ -169,7 +169,7 @@ der Schülerin oder des Schülers erteilt.
 4
 
 2.3 Besondere Klassen
-Art. 8 Formen, Organisation und Definition von besonderen Klassen
+Art. 8 Formen und Organisation *
 1
 Besondere Klassen sind
 a
@@ -179,14 +179,10 @@ Klassen zur besonderen Förderung,
 Einschulungsklassen.
 2
 Sie sind in Bezug auf die Regelklassen kooperativ und durchlässig zu organisieren. *
-3
+3–4
 
-Eine besondere Klasse gilt für die Berechtigung des Bezugs der Klassenlehrerlektion und für die Berechnung des Lastenausgleichs dann als Klasse, wenn
-Schülerinnen und Schüler in dieser durchschnittlich mindestens 16 Wochenlektionen belegen.
-4
+…*
 
-Bei der Durchschnittsberechnung nach Absatz 3 werden Schülerinnen und
-Schüler mit weniger als acht Wochenlektionen nicht berücksichtigt.
 Art. 9 Klassen zur besonderen Förderung
 1
 Klassen zur besonderen Förderung dienen der Förderung von Schülerinnen
@@ -210,14 +206,14 @@ Art. 10a *
 Begriff und Voraussetzungen
 1
 Das Co-Teaching ist eine klassenorientierte Massnahme, bei der zwei Lehrkräfte den Unterricht gemeinsam vorbereiten, durchführen und auswerten.
+2
+
+Es kann in Klassen mit ausserordentlich grosser Heterogenität und einer erhöhten Anzahl an Schülerinnen und Schülern mit besonderen Lernvoraussetzungen eingesetzt werden, sofern der individuelle besondere Unterstützungsund Förderbedarf der Schülerinnen und Schüler gedeckt werden kann.
 
 5
 
 432.271.1
 
-2
-
-Es kann in Klassen mit ausserordentlich grosser Heterogenität und einer erhöhten Anzahl an Schülerinnen und Schülern mit besonderen Lernvoraussetzungen eingesetzt werden, sofern der individuelle besondere Unterstützungsund Förderbedarf der Schülerinnen und Schüler gedeckt werden kann.
 Art. 10b *
 Zweck
 1
@@ -258,15 +254,16 @@ individuelle Lernziele in mehr als zwei Fächern.
 2
 Sie verfügt auf Antrag der Lehrkräfte *
 a * die Massnahmen zur Integration Fremdsprachiger (Art. 2 Abs. 1a Bst. a),
+b * den Besuch der Rhythmik (Art. 5 Abs. 2 Bst. f),
+c * die Zuweisung von Schülerinnen und Schülern zum Spezialunterricht (Art.
+6 Abs. 3) für die Dauer von höchstens vier Semestern.
 
 432.271.1
 
 6
 
-b * den Besuch der Rhythmik (Art. 5 Abs. 2 Bst. f),
-c * die Zuweisung von Schülerinnen und Schülern zum Spezialunterricht (Art.
-6 Abs. 3) für die Dauer von höchstens vier Semestern.
 3
+
 Sie verfügt auf Antrag der kantonalen Erziehungsberatung und auf Bericht einer Abklärungsstelle hin *
 a
 die zweijährige Einschulung (Art. 5 Abs. 2 Bst. d),
@@ -306,15 +303,16 @@ Das Amt für Kindergarten, Volksschule und Beratung teilt den Gemeinden,
 die Träger der Volksschule sind (Art. 5 Abs. 3 VSG), die finanziellen Mittel in
 Form eines Lektionenpools zu *
 a * für die Begabtenförderung (Art. 2 Abs. 1a Bst. b),
+b * für die einfachen sonderpädagogischen Massnahmen (Art. 5 Abs. 2, Art. 6
+unter Vorbehalt von Art. 7a, Art. 8 und Art. 10a) und die Integration
+Fremdsprachiger (Art. 2 Abs. 1a Bst. a).
 
 7
 
 432.271.1
 
-b * für die einfachen sonderpädagogischen Massnahmen (Art. 5 Abs. 2, Art. 6
-unter Vorbehalt von Art. 7a, Art. 8 und Art. 10a) und die Integration
-Fremdsprachiger (Art. 2 Abs. 1a Bst. a).
 2
+
 Die Berechnung des Lektionenpools (Sollwert) erfolgt nach den Formeln A
 und D in Anhang 2. *
 3
@@ -353,11 +351,6 @@ Der Faktor Klassengrösse wird durch die in Anhang 2 wiedergegebenen Formel C1 b
 
 Die Berechnung des Lektionenpools für die einfachen sonderpädagogischen
 Massnahmen und die Integration Fremdsprachiger erfolgt gemäss der in Anhang 2 wiedergegebenen Formel C. *
-
-432.271.1
-
-8
-
 5
 
 Das Amt für Kindergarten, Volksschule und Beratung kann die zugeteilten
@@ -366,6 +359,10 @@ oder um mehr als fünf Prozent unterschritten wird. *
 6
 
 Es kann in begründeten Ausnahmefällen zusätzliche Lektionen bewilligen. *
+
+432.271.1
+
+8
 
 Art. 17 Verwendung der zugeteilten Mittel
 1
@@ -389,16 +386,16 @@ Die Anzahl der Lektionen, die den Gemeinden bis am 31. Juli 2009 für die übrig
 
 Das Amt für Kindergarten, Volksschule und Beratung kann Gemeinden, die
 im Rahmen von Schul- oder Unterrichtsentwicklungsprojekten integrativ ausgerichtete Schulformen realisieren, bereits ab Inkrafttreten dieser Verordnung eine Erhöhung der zugewiesenen Lektionen bis zum Erreichen des Sollwerts gemäss Artikel 23 Buchstabe a bewilligen. *
-
-9
-
-432.271.1
-
 Art. 22 Reduktion der bis anhin zur Verfügung stehenden Lektionen für die
 übrigen besonderen Massnahmen
 1
 Die Gemeinden, deren Anzahl Lektionen für die übrigen besonderen Massnahmen (Art. 14 Abs. 1 Bst. b) den Sollwert gemäss Artikel 16 überschreitet,
 haben ihren Lektionenbedarf bis am 1. August 2009 auf ein Mass zu reduzieren, das höchstens 122 Prozent des Sollwerts gemäss Artikel 16 beträgt. *
+
+9
+
+432.271.1
+
 Art. 23 Erhöhung der bis anhin zur Verfügung stehenden Lektionen für die
 übrigen besonderen Massnahmen
 1
@@ -429,16 +426,16 @@ Art. 27 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-432.271.1
-
-10
-
 T1 Übergangsbestimmung der Änderung vom 15.05.2013 *
 Art. T1-1 *
 1
 Die Zuweisung von Schülerinnen und Schülern zum Spezialunterricht erfolgt
 gemäss den Bestimmungen dieser Änderung erstmals auf den 1. Oktober
 2013.
+
+432.271.1
+
+10
 
 T2 Übergangsbestimmung der Änderung vom 10.11.2021 *
 Art. T2-1 *
@@ -996,14 +993,23 @@ Anhang 2
 16.11.2022
 16.11.2022
 16.11.2022
+11.12.2024
+11.12.2024
+11.12.2024
 
 01.01.2023
 01.01.2023
 01.01.2023
+01.08.2025
+01.08.2025
+01.08.2025
 
 Art. 13 Abs. 1
 Art. 15 Abs. 1, a
 Art. 16 Abs. 1, a
+Art. 8
+Art. 8 Abs. 3
+Art. 8 Abs. 4
 
 Änderung
 geändert
@@ -1033,6 +1039,9 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 21-114
@@ -1061,6 +1070,9 @@ BAG-Fundstelle
 22-099
 22-099
 22-099
+24-072
+24-072
+24-072
 
 432.271.1
 
@@ -1109,7 +1121,7 @@ Art. 6 Abs. 3, b
 Art. 6 Abs. 3, c
 Art. 7 Abs. 1
 Art. 7a
-Art. 8 Abs. 2
+Art. 8
 
 Beschluss
 19.09.2007
@@ -1153,7 +1165,7 @@ Beschluss
 10.11.2021
 10.11.2021
 10.11.2021
-10.11.2021
+11.12.2024
 
 Inkrafttreten
 01.01.2008
@@ -1197,7 +1209,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
+01.08.2025
 
 Änderung
 Erstfassung
@@ -1241,7 +1253,7 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
+Titel geändert
 
 BAG-Fundstelle
 07-99
@@ -1285,10 +1297,13 @@ BAG-Fundstelle
 21-114
 21-114
 21-114
-21-114
+24-072
 
 15
 Element
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 4
 Art. 9 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 3
@@ -1331,12 +1346,12 @@ Art. 14 Abs. 1, b
 Art. 14 Abs. 2
 Art. 14 Abs. 3
 Art. 14 Abs. 3
-Art. 14 Abs. 4
-Art. 14 Abs. 4
-Art. 15 Abs. 1, a
 
 432.271.1
 Beschluss
+10.11.2021
+11.12.2024
+11.12.2024
 10.11.2021
 10.11.2021
 10.11.2021
@@ -1379,12 +1394,12 @@ Beschluss
 18.01.2012
 30.05.2018
 10.11.2021
-18.01.2012
-29.01.2020
-16.11.2022
 
 Inkrafttreten
 01.01.2022
+01.08.2025
+01.08.2025
+01.01.2022
 01.01.2022
 01.01.2022
 01.08.2013
@@ -1426,11 +1441,11 @@ Inkrafttreten
 01.04.2012
 01.08.2018
 01.01.2022
-01.04.2012
-01.03.2020
-01.01.2023
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1473,11 +1488,11 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+21-114
+24-072
+24-072
 21-114
 21-114
 21-114
@@ -1520,15 +1535,15 @@ BAG-Fundstelle
 12-19
 18-044
 21-114
-12-19
-20-015
-22-099
 
 432.271.1
 
 16
 
 Element
+Art. 14 Abs. 4
+Art. 14 Abs. 4
+Art. 15 Abs. 1, a
 Art. 16
 Art. 16 Abs. 1
 Art. 16 Abs. 1, a
@@ -1556,6 +1571,9 @@ Anhang 2
 Anhang 2
 
 Beschluss
+18.01.2012
+29.01.2020
+16.11.2022
 10.11.2021
 10.11.2021
 16.11.2022
@@ -1583,6 +1601,9 @@ Beschluss
 10.11.2021
 
 Inkrafttreten
+01.04.2012
+01.03.2020
+01.01.2023
 01.01.2022
 01.01.2022
 01.01.2023
@@ -1616,6 +1637,9 @@ Anhang 3
 01.01.2012
 
 Änderung
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1645,6 +1669,9 @@ geändert
 Inhalt geändert
 
 BAG-Fundstelle
+12-19
+20-015
+22-099
 21-114
 21-114
 22-099
