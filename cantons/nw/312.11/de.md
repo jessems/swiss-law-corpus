@@ -1,19 +1,19 @@
 ---
 jurisdiction: "NW"
 number: "312.11"
-title: "Vollzugsverordnung zum Gesetz über die Volksschule"
+title: "Verordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/229316/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "pdf"
 ---
 
 312.11
-Vollzugsverordnung
+Verordnung
 zum Gesetz über die Volksschule *
 (Volksschulverordnung, VSV)
-vom 1. Juli 2003 (Stand 1. August 2020)
+vom 1. Juli 2003 (Stand 1. August 2025)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
@@ -21,6 +21,7 @@ von Art. 76 des Gesetzes vom 17. April 2002 über die Volksschule
 (Volksschulgesetz, VSG)1) und von Art. 26 des Gesetzes vom 17. April
 2002 über das Bildungswesen (Bildungsgesetz, BiG)2),
 beschliesst:
+
 1 Allgemeine Bestimmungen
 § 1*
 
@@ -36,18 +37,18 @@ Elternbeiträge
 Elternbeiträge je Schülerin beziehungsweise je Schüler können einverlangt werden:
 1. * für die Verpflegung im Rahmen des Fachs Wirtschaft, Arbeit,
 Haushalt höchstens Fr. 160.– je Schuljahr;
-2.
-für die Verpflegung anlässlich von Exkursionen, Schulreisen und
-Schulverlegungen höchstens Fr. 10.– pro Tag;
-3.
-für übrige Kosten je Schuljahr insgesamt höchstens Fr. 100.– auf
-der Kindergarten- beziehungsweise Primarschulstufe und
-Fr. 200.– an der Orientierungsschule.
+2. * für die Verpflegung anlässlich von Exkursionen, Schulreisen und
+Schulverlegungen höchstens Fr. 16.– pro Tag;
+3. * …
 1
 
-Höhere Beiträge können nur im Einvernehmen mit den Eltern erhoben
-werden.
+Höhere Beiträge können nur für freiwillige Schulanlässe und im Einvernehmen mit den Eltern erhoben werden. *
 2
+
+Die Elternbeiträge für die Verpflegung und die ausserschulische
+Betreuung im Rahmen der separativen Sonderschulung richten sich
+nach § 35n. *
+3
 
 1)
 2)
@@ -643,8 +644,7 @@ In der 1. bis 4. Klasse kann der Unterricht in einzelnen Lektionen alterniert we
 Lektionen.
 1
 
-Für die individuelle Förderung kann in der 1. bis 4. Klasse je Woche
-eine Lektion vorgesehen werden, während der die Lehrperson mit einzelnen Schülerinnen und Schülern oder mit einer Gruppe arbeitet. *
+Für die individuelle Förderung kann in der 1. bis 4. Klasse je Woche eine Lektion vorgesehen werden, während der die Lehrperson mit einzelnen Schülerinnen und Schülern oder mit einer Gruppe arbeitet. *
 2
 
 Die Schulleitung entscheidet mit der Genehmigung des Stundenplans
@@ -989,7 +989,7 @@ Sport
 
 Zusätzliche Schulsportangebote, insbesondere Sporttage, Sportlager
 und Projektwochen zum Thema Sport, können in der 2. und 3. Klasse
-der Orientierungsschule gemäss Art. 1a der eidgenössischen Verordnung über die Förderung von Turnen und Sport 10) höchstens zur Hälfte
+der Orientierungsschule gemäss Art. 1a der eidgenössischen Verordnung über die Förderung von Turnen und Sport10) höchstens zur Hälfte
 an den Unterricht angerechnet werden.
 1
 
@@ -1057,7 +1057,8 @@ Sie berät und unterstützt die Gemeinden bei der integrierten Sonderschulung im
 
 § 35f *
 
-Schulkommission
+Organisation
+1. Schulkommission *
 
 Die Schulkommission für die Heilpädagogische Schule begleitet und
 berät die Schulleitung.
@@ -1083,7 +1084,7 @@ Die Schulleitung nimmt an den Sitzungen der Schulkommission mit beratender Stimm
 
 § 35g *
 
-Schulleitung
+2. Schulleitung *
 
 Die Schulleitung ist für die pädagogische, betriebliche und personelle
 Leitung und Entwicklung der Schule verantwortlich. Sie vertritt die Schule im Rahmen ihrer Zuständigkeit und in Abstimmung mit der Schulkommission nach aussen.
@@ -1119,7 +1120,7 @@ den Klassen;
 
 § 35h *
 
-Schulkonferenz
+3. Schulkonferenz *
 
 Alle an der Heilpädagogischen Schule unterrichtenden Lehrpersonen
 sowie Therapeutinnen und Therapeuten bilden die Schulkonferenz.
@@ -1174,20 +1175,32 @@ einer Einigung oder eines Entscheides gemäss Art. 68 Abs. 2 des
 Volksschulgesetzes13) den Transport.
 2
 
-3 Sonderpädagogische Massnahmen und schulische
-Fördermassnahmen *
-3.1 Allgemeine Bestimmungen *
-§ 36 *
+§ 35l *
 
-Organisation
+Ausserschulische Betreuung und Verpflegung
+1. Angebot
 
-Das Zentrum für Sonderpädagogik untersteht dem Amt für Volksschulen und Sport.
+Das Angebot der ausserschulischen Betreuung umfasst:
+1.
+Morgenbetreuung: 07.00-08.00 Uhr;
+2.
+Mittagsbetreuung einschliesslich Mittagessen: 12.00-13.30 Uhr;
+3.
+Nachmittagsbetreuung: 15.00-18.00 Uhr.
 1
 
-Das Zentrum für Sonderpädagogik umfasst die Heilpädagogische
-Schule einschliesslich dem Heilpädagogischen Kindergarten, die
-Heilpädagogische Früherziehung sowie die Logopädie und die Psychomotorik.
 2
+
+Die Nutzung des Angebots ist freiwillig.
+
+Die ausserschulische Betreuung steht von Montag bis Freitag zur Verfügung. Sie wird nicht angeboten:
+1.
+mittwochs am Mittag und am Nachmittag;
+2.
+an kantonalen Feiertagen;
+3.
+während den Ferien gemäss dem Ferienplan des Kantons Nidwalden.
+3
 
 12)
 13)
@@ -1198,9 +1211,79 @@ NG 312.1
 16
 
 312.11
-Der Heilpädagogische Kindergarten ist der Heilpädagogischen Schule
-angegliedert.
+Die Schulleitung kann die ausserschulische Betreuung auch Schülerinnen und Schülern der Gemeindeschulen anbieten, wenn genügend Kapazitäten vorhanden sind.
+4
+
+§ 35m *
+
+2. Anmeldung
+
+Die Eltern haben die Anmeldung für das kommende Schuljahr bis spätestens am 16. Juni einzureichen.
+1
+
+Die Anmeldung ist für ein Schuljahr verbindlich. In begründeten Fällen
+können die Eltern ihr Kind dauerhaft vom Angebot abmelden.
+2
+
+Eine Anmeldung während des Schuljahrs ist möglich, sofern genügend
+Kapazitäten vorhanden sind.
 3
+
+§ 35n *
+
+3. Elternbeiträge
+
+Die Beiträge der Eltern betragen:
+1.
+Fr. 10.- je Tag und Kind für die Morgenbetreuung;
+2.
+Fr. 7.- je Tag und Kind für das Mittagessen;
+3.
+Fr. 20.- je Tag und Kind für die Nachmittagsbetreuung.
+1
+
+Die Schulleitung kann auf begründetes Gesuch die Beiträge reduzieren, wenn die Bezahlung für die Eltern eine finanzielle Härte bedeuten
+würde.
+2
+
+Die Elternbeiträge werden am Ende eines Semesters in Rechnung gestellt.
+3
+
+§ 35o *
+
+4. Absenzen
+
+Absenzen sind dem Schulsekretariat zu melden:
+1.
+aufgrund schulischer Ereignisse: durch die Lehrpersonen;
+2.
+bei kurzfristigen Absenzen: durch die Eltern.
+1
+
+Bei unentschuldigten Absenzen gemäss Abs. 1 Ziff. 2 werden die Beiträge in Rechnung gestellt.
+2
+
+17
+
+312.11
+3 Sonderpädagogische Massnahmen und schulische
+Fördermassnahmen *
+3.1 Allgemeine Bestimmungen *
+§ 36 *
+
+Organisation
+
+Der Bereich Sonderpädagogik untersteht dem Amt für Volksschule und
+Sport und umfasst zwei Abteilungen: *
+1. * das Zentrum für Sonderpädagogik mit der Heilpädagogischen
+Schule, der Heilpädagogischen Früherziehung und der integrierten Sonderschulung;
+2. * die Abteilung Schuldienste mit dem Schulpsychologischen Dienst,
+der Psychomotorik und der Logopädie.
+1
+
+2–3
+
+…*
 
 § 36a *
 
@@ -1230,6 +1313,13 @@ Förderlehrpersonen für Begabungsförderung benötigen keinen Abschluss in Schu
 
 Vorbehalten bleibt Art. 21 Abs. 3 des Bildungsgesetzes14).
 
+14)
+
+NG 311.1
+
+18
+
+312.11
 § 36b *
 
 Besondere pädagogische Bedürfnisse
@@ -1252,13 +1342,6 @@ pädagogischen Bedürfnis in der Regelklasse unterrichtet werden kann,
 ist nach den konkreten Umständen zu beurteilen.
 2
 
-14)
-
-NG 311.1
-
-17
-
-312.11
 § 36c *
 
 Verstärkte sonderpädagogische Massnahmen
@@ -1297,6 +1380,9 @@ In dieser Angebotsverpflichtung sind Massnahmen bei Lern- und Verhaltensschwieri
 enthalten; ausgenommen sind verstärkte sonderpädagogische Massnahmen und Deutsch als Zweitsprache.
 2
 
+19
+
+312.11
 Je Schülerin oder Schüler, die in einer Kleinklasse oder Werkschulklasse unterrichtet werden, verkleinert sich das höchst mögliche
 Angebot von Förderlektionen der integrativen Förderung um pauschal
 1.75 Lektionen eines Lehrpensums.
@@ -1314,9 +1400,6 @@ Für die Heilpädagogische Früherziehung setzt der Kanton je 750–800
 Kinder im Vorschulalter eine Vollzeitstelle ein. Als Berechnungsgrundlage gelten die kantonalen Geburtenzahlen der vier jüngsten vollständigen Kalenderjahre.
 6
 
-18
-
-312.11
 Kinder, die aufgrund ihrer Beeinträchtigung behindertenspezifischen
 Früherziehungsstellen zugewiesen werden müssen, werden in der Berechnung nicht berücksichtigt.
 7
@@ -1349,6 +1432,9 @@ Wird auch nach durchgeführter schulpsychologischer Abklärung keine
 Einigung erzielt, entscheidet die Direktion.
 2
 
+20
+
+312.11
 § 36g *
 
 Integrative Förderung
@@ -1374,9 +1460,6 @@ Schulrat entscheidet über die Anzahl der Lektionen und deren Zuteilung
 an die Lehrpersonen. *
 3
 
-19
-
-312.11
 § 36h *
 
 2. persönliche Lernziele
@@ -1419,7 +1502,9 @@ geplant, durchgeführt und ausgewertet.
 3
 
 Logopädie findet einzeln oder in Kleingruppen statt.
+21
 
+312.11
 § 36k *
 
 2. Psychomotorik
@@ -1435,9 +1520,6 @@ geplant, durchgeführt und ausgewertet.
 
 Psychomotorik findet einzeln oder in Kleingruppen statt.
 
-20
-
-312.11
 § 36l *
 
 Sonderschulung
@@ -1476,6 +1558,13 @@ Teilnahme am Unterricht zu ermöglichen. Diese Betreuungsaufgaben
 umfassen je nach persönlichem Bedarf unterrichtsbegleitende, unterstützende oder pflegerische Tätigkeiten.
 1
 
+15)
+
+NG 312.1
+
+22
+
+312.11
 Art und Umfang der persönlichen Assistenz werden im Rahmen des
 Abklärungsverfahrens festgelegt.
 2
@@ -1489,13 +1578,6 @@ Lektionen für die persönliche Assistenz werden bei der Berechnung
 von verstärkten Massnahmen als halbe Lektionen gezählt.
 4
 
-15)
-
-NG 312.1
-
-21
-
-312.11
 § 36o *
 
 4. Audio- und Visiopädagogik
@@ -1535,6 +1617,13 @@ von wöchentlich vier bis acht Lektionen. Danach wird die Förderung in
 angemessener Intensität fortgeführt.
 1
 
+16)
+
+NG 312.1
+
+23
+
+312.11
 4 Beurteilung und Promotion
 4.1 Beurteilung
 § 37
@@ -1544,13 +1633,6 @@ Grundsatz
 
 Die Beurteilung der Schülerinnen und Schüler erfolgt ganzheitlich.
 
-16)
-
-NG 312.1
-
-22
-
-312.11
 § 38 *
 
 Standortgespräch
@@ -1589,8 +1671,7 @@ Die Leistungsbeurteilung in den einzelnen Fächern erfolgt im Rahmen
 von Beurteilungsanlässen mit Noten.
 1
 
-Die Anzahl der Beurteilungsanlässe muss genügend gross sein, um
-eine aussagekräftige und ausgewogene Beurteilung zu gewährleisten.
+Die Anzahl der Beurteilungsanlässe muss genügend gross sein, um eine aussagekräftige und ausgewogene Beurteilung zu gewährleisten.
 2
 
 Als Beurteilungsanlässe gelten schriftliche, mündliche und praktische
@@ -1604,6 +1685,9 @@ Leistungserhebungen sowie Schülerprojekte.
 Die Beurteilungen müssen rechtsgleich und nachvollziehbar sein sowie sich nach vorgegebenen Kriterien richten.
 1
 
+24
+
+312.11
 2
 
 Die Bildungsdirektion erlässt Richtlinien zur Leistungsbeurteilung
@@ -1617,9 +1701,6 @@ Im Arbeitsverhalten werden die Lernziele «selbständig arbeiten»,
 Fähigkeiten realistisch einschätzen» beurteilt.
 1
 
-23
-
-312.11
 Im Sozialverhalten werden die Lernziele «mit anderen Zusammenarbeiten», «konstruktiv mit Kritik umgehen», «respektvoll mit anderen umgehen» und «Regeln einhalten» beurteilt.
 2
 
@@ -1667,6 +1748,9 @@ Orientierungsschule.
 Gegen den Promotionsentscheid kann bei der Schulbehörde Einsprache erhoben werden. *
 4
 
+25
+
+312.11
 § 42 *
 
 Zeugnisabgabe
@@ -1678,9 +1762,6 @@ In der 3. bis 9. Klasse wird das Zeugnis jeweils am Ende des 1. und
 des 2. Semesters abgegeben.
 2
 
-24
-
-312.11
 § 43
 
 Einsichtnahme ins Zeugnis
@@ -1737,6 +1818,9 @@ Die Beurteilung des Arbeits- und Sozialverhaltens richtet sich nach
 § 40.
 3
 
+26
+
+312.11
 § 47 *
 
 Fächer ohne Noten
@@ -1744,9 +1828,6 @@ Fächer ohne Noten
 Im Zeugnis der Primarschule werden für das Modul Medien und Informatik sowie für den konfessionellen Religionsunterricht keine Beurteilungen ausgewiesen.
 1
 
-25
-
-312.11
 Im Zeugnis der Orientierungsschule werden für das Fach Lebenskunde sowie für den konfessionellen Religionsunterricht keine Beurteilungen ausgewiesen.
 2
 
@@ -1797,14 +1878,14 @@ In der Rubrik «Bemerkungen» erfolgen administrative Eintragungen
 sowie der Vermerk zu den persönlichen Lernzielen.
 1
 
+27
+
+312.11
 Administrative Eintragungen umfassen beispielsweise die Begründung
 längerer Absenzen, den Ein- oder Austritt während des Schuljahres,
 Fremdsprachigkeit, den Besuch des Deutschunterrichts für Fremdsprachige.
 2
 
-26
-
-312.11
 § 51
 
 Absenzen
@@ -1856,6 +1937,13 @@ Auf der Primarstufe gibt es die Promotionsbereiche Deutsch, Mathematik sowie Nat
 Schülerinnen und Schüler der Primarstufe, die am Ende des 2. Semesters eines Schuljahres in zwei der drei Promotionsbereiche genügende Beurteilungen vorweisen, steigen in die nächste Klasse auf.
 1
 
+17)
+
+NG 312.1
+
+28
+
+312.11
 § 56
 
 3. Ausnahmen
@@ -1864,13 +1952,6 @@ Schülerinnen und Schüler, die durch Deutschunterricht für Fremdsprachige oder
 werden und die Voraussetzungen für die Promotion nicht erfüllen, können durch Entscheid der Klassenlehrperson und der Schulleitung dennoch promovieren.
 1
 
-17)
-
-NG 312.1
-
-27
-
-312.11
 Schülerinnen und Schüler, die durch heilpädagogische Schulungsformen mit persönlichen Lernzielen gefördert werden, steigen in der Regel
 in die nächste Klasse auf.
 2
@@ -1918,18 +1999,21 @@ Damit ein Promotionsbereich als erfüllt gilt, muss:
 1.
 im Promotionsbereich Deutsch eine genügende Note erreicht
 werden;
-2.
-im Promotionsbereich Fremdsprachen mindestens in einer obligatorischen Fremdsprache eine genügende Note erreicht werden;
-3.
-im Promotionsbereich Mathematik eine genügende Note erreicht
-werden;
-4. * im Promotionsbereich Natur, Mensch, Gesellschaft im Durchschnitt der Fächer Geografie, Geschichte sowie Natur und Technik eine genügende Note erreicht werden, wobei der Durchschnitt
-auf halbe Noten zu runden ist.
 2
 
-28
+29
 
 312.11
+2.
+3.
+4. *
+
+im Promotionsbereich Fremdsprachen mindestens in einer obligatorischen Fremdsprache eine genügende Note erreicht werden;
+im Promotionsbereich Mathematik eine genügende Note erreicht
+werden;
+im Promotionsbereich Natur, Mensch, Gesellschaft im Durchschnitt der Fächer Geografie, Geschichte sowie Natur und Technik eine genügende Note erreicht werden, wobei der Durchschnitt
+auf halbe Noten zu runden ist.
+
 Schülerinnen und Schüler der Stammklasse A beziehungsweise des
 Niveaus A mit ungenügenden Leistungen gemäss § 89 und § 92 steigen
 in die nächste Klasse auf, werden jedoch in die Stammklasse B beziehungsweise ins Niveau B versetzt.
@@ -1975,7 +2059,7 @@ wenn besondere Umstände, insbesondere längere Krankheit der Schülerin oder de
 Fremdsprachigkeit, vorliegen.
 2
 
-29
+30
 
 312.11
 4.3 Übertritt in die Kooperative und die Integrierte
@@ -2029,7 +2113,7 @@ sie prüft jährlich die anteilsmässige Verteilung auf die verschiedenen Schult
 
 NG 314
 
-30
+31
 
 312.11
 § 66 *
@@ -2089,7 +2173,7 @@ Die Lehrperson orientiert die Eltern spätestens bis zum 1. November
 der 5. Klasse im Rahmen eines Elternabends über das Übertrittsverfahren.
 1
 
-31
+32
 
 312.11
 Die Lehrperson informiert die Eltern bis Ende November der 6. Klasse
@@ -2149,7 +2233,7 @@ Schülerinnen und Schüler, die diese Bedingung nicht erfüllen, treten in
 die Stammklasse B ein; vorbehalten bleibt § 74.
 3
 
-32
+33
 
 312.11
 § 77
@@ -2204,7 +2288,7 @@ Der Übertrittskommission sind die Kopien der Zeugnisse der letzten
 drei Schuljahre sowie ein Bericht der Lehrperson beizulegen.
 2
 
-33
+34
 
 312.11
 § 81
@@ -2269,7 +2353,7 @@ der Orientierungsschule mit den im vorangegangenen Schuljahr unterrichtenden Leh
 der Schülerinnen und Schüler.
 1
 
-34
+35
 
 312.11
 4.4 Wechsel der Stammklasse und des Niveaus in der
@@ -2341,11 +2425,10 @@ Wechsel ins Niveau B erfolgen. Das Einverständnis der Eltern wird
 schriftlich festgehalten.
 1
 
-35
+36
 
 312.11
-Nach einer nicht genügenden Note in einem Semesterzeugnis, folgt
-eine Bewährungsphase von zehn Schulwochen. Werden in dieser Zeit
+Nach einer nicht genügenden Note in einem Semesterzeugnis, folgt eine Bewährungsphase von zehn Schulwochen. Werden in dieser Zeit
 mindestens genügende Leistungen erbracht, verbleibt die Schülerin
 oder der Schüler im Niveau A.
 2
@@ -2405,11 +2488,12 @@ Ein Wechsel ist den Eltern bis spätestens drei Monate vor Ende des
 Schuljahres schriftlich anzukündigen.
 2
 
-36
+37
 
 312.11
 5 Lehrpersonen
 § 93–113 * …
+
 6 Schulärztlicher und Schulzahnärztlicher Dienst
 6.1 Allgemeine Bestimmungen
 § 114
@@ -2463,7 +2547,7 @@ Fragebogen für die Untersuchung im 9. Schuljahr;
 Schulzahnpflegeheft.
 1
 
-37
+38
 
 312.11
 6.2 Schulärztlicher Dienst
@@ -2531,7 +2615,7 @@ Die Lehrpersonen wirken bei der Organisation und Durchführung von
 schulärztlichen Massnahmen mit.
 1
 
-38
+39
 
 312.11
 Sie haben insbesondere: *
@@ -2585,7 +2669,7 @@ für eine ärztliche Untersuchung ihres Kindes.
 Die Ärztin oder der Arzt rechnet spätestens bis zum 31. Mai den Gutschein zu Handen der zuständigen Schulleitung ab.
 2
 
-39
+40
 
 312.11
 § 122b *
@@ -2643,7 +2727,7 @@ Aus dem Ausland zuziehende Kinder
 Die Schulleitung meldet Schülerinnen und Schüler, die aus dem Ausland kommend neu in die Schule eintreten, umgehend dem schulärztlichen Dienst zur Untersuchung an. Die Erstuntersuchung umfasst zusätzlich zur Untersuchung gemäss Untersuchungskarte eine Tuberkulinprobe sowie eine Kontrolle der Impfungen.
 1
 
-40
+41
 
 312.11
 § 125 *
@@ -2709,11 +2793,10 @@ Der schulzahnärztliche Dienst ist der Schulbehörde unterstellt.
 
 Aufgabe
 
-Der schulzahnärztliche Dienst führt während der obligatorischen Kindergarten- und Schulzeit jährlich bei allen Schülerinnen und Schülern
-eine Detailuntersuchung durch.
+Der schulzahnärztliche Dienst führt während der obligatorischen Kindergarten- und Schulzeit jährlich bei allen Schülerinnen und Schülern eine Detailuntersuchung durch.
 1
 
-41
+42
 
 312.11
 In der 3. Klasse der Orientierungsschule findet eine Schulabschlussuntersuchung statt. Diese umfasst eine Bestandsaufnahme und zwei Röntgenbilder. Die Schülerinnen und Schüler erhalten für die Schulabschlussuntersuchung einen Gutschein, welcher bei einer Zahnarztpraxis
@@ -2771,7 +2854,7 @@ Schulbehörden folgende Massnahmen veranlassen:
 Zähne und ihre Funktion, über die Zahn- und Zahnfleischkrankheiten sowie über die Mund- und Zahnpflege durch entsprechende Fachpersonen;
 1
 
-42
+43
 
 312.11
 2. *
@@ -2838,7 +2921,7 @@ Die Vergütung eines ärztlichen Individualgesprächs im 9. Schuljahr
 über das Gutschein-System beträgt 65 Franken.
 3
 
-43
+44
 
 312.11
 Für die Durchführung von Reihenimpfungen gelten die zwischen den
@@ -2850,12 +2933,10 @@ einzelnen Krankenversicherern und der Gesundheits- und Sozialdirektion vertragli
 2. schulzahnärztliche Untersuchungen
 
 Für die schulzahnärztlichen Untersuchungen gelten folgende Taxpunkte (TP):
-1.
-Reihenuntersuchung: Triage in der Praxis einschliesslich Dentalassistenz je ¼ Std.:
-77.00 TP
-2.
-Schulabschlussuntersuchung in der Praxis je Schülerin oder Schüler:
-74.10 TP
+1. * Reihenuntersuchung: Triage in der Praxis einschliesslich Dentalassistenz je ¼ Std.:
+90.60 TP
+2. * Schulabschlussuntersuchung in der Praxis je Schülerin oder Schüler:
+87.20 TP
 1
 
 2
@@ -2900,7 +2981,7 @@ das Schuljahr 2011/2012 richten sich nach den Bestimmungen der bisherigen §§ 6
 
 A 2003, 847
 
-44
+45
 
 312.11
 § 144
@@ -2968,7 +3049,7 @@ A 2001, 654
 20)
 21)
 
-45
+46
 
 312.11
 6.
@@ -2990,9 +3071,10 @@ Diese Verordnung tritt auf den 1. August 2003 in Kraft.
 A 2002, 1556
 A 2002, 1560
 
-46
+47
 
 312.11
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -3354,7 +3436,7 @@ aufgehoben
 
 A 2008, 1527
 
-47
+48
 
 312.11
 Beschluss
@@ -3747,7 +3829,7 @@ eingefügt
 
 A 2010, 1253
 
-48
+49
 
 312.11
 Beschluss
@@ -4140,7 +4222,7 @@ geändert
 
 A 2015, 1771
 
-49
+50
 
 312.11
 Beschluss
@@ -4533,7 +4615,7 @@ geändert
 
 A 2018, 1963
 
-50
+51
 
 312.11
 Beschluss
@@ -4636,9 +4718,200 @@ totalrevidiert
 
 A 2019, 2233
 
-51
+25.03.2025
+
+01.08.2025
+
+§ 139 Abs. 1, 1.
+
+geändert
+
+2025-023
+
+25.03.2025
+
+01.08.2025
+
+§ 139 Abs. 1, 2.
+
+geändert
+
+2025-023
+
+10.06.2025
+
+01.08.2025
+
+Erlasstitel
+
+geändert
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 2 Abs. 1, 2.
+
+geändert
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 2 Abs. 1, 3.
+
+aufgehoben
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 2 Abs. 2
+
+geändert
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 2 Abs. 3
+
+eingefügt
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 35f
+
+Titel geändert
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 35g
+
+Titel geändert
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 35h
+
+Titel geändert
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 35l
+
+eingefügt
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 35m
+
+eingefügt
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 35n
+
+eingefügt
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 35o
+
+eingefügt
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 36 Abs. 1
+
+geändert
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 36 Abs. 1, 1.
+
+eingefügt
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 36 Abs. 1, 2.
+
+eingefügt
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 36 Abs. 2
+
+aufgehoben
+
+2025-028
+
+10.06.2025
+
+01.08.2025
+
+§ 36 Abs. 3
+
+aufgehoben
+
+2025-028
+
+52
 
 312.11
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -4670,6 +4943,16 @@ geändert
 
 A 2010, 1253
 
+Erlasstitel
+
+10.06.2025
+
+01.08.2025
+
+geändert
+
+2025-028
+
 §1
 
 22.06.2010
@@ -4689,6 +4972,46 @@ A 2010, 1253
 geändert
 
 A 2016, 151
+
+§ 2 Abs. 1, 2.
+
+10.06.2025
+
+01.08.2025
+
+geändert
+
+2025-028
+
+§ 2 Abs. 1, 3.
+
+10.06.2025
+
+01.08.2025
+
+aufgehoben
+
+2025-028
+
+§ 2 Abs. 2
+
+10.06.2025
+
+01.08.2025
+
+geändert
+
+2025-028
+
+§ 2 Abs. 3
+
+10.06.2025
+
+01.08.2025
+
+eingefügt
+
+2025-028
 
 § 12 Abs. 1
 
@@ -4950,6 +5273,19 @@ eingefügt
 
 A 2010, 1253
 
+53
+
+312.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Titel 2.5
 
 22.06.2010
@@ -4980,6 +5316,16 @@ eingefügt
 
 A 2010, 1253
 
+§ 35f
+
+10.06.2025
+
+01.08.2025
+
+Titel geändert
+
+2025-028
+
 § 35g
 
 22.06.2010
@@ -4989,6 +5335,16 @@ A 2010, 1253
 eingefügt
 
 A 2010, 1253
+
+§ 35g
+
+10.06.2025
+
+01.08.2025
+
+Titel geändert
+
+2025-028
 
 § 35h
 
@@ -5000,18 +5356,15 @@ eingefügt
 
 A 2010, 1253
 
-52
+§ 35h
 
-312.11
-Element
+10.06.2025
 
-Beschluss
+01.08.2025
 
-Inkrafttreten
+Titel geändert
 
-Änderung
-
-Fundstelle
+2025-028
 
 § 35i
 
@@ -5032,6 +5385,46 @@ A 2010, 1253
 eingefügt
 
 A 2010, 1253
+
+§ 35l
+
+10.06.2025
+
+01.08.2025
+
+eingefügt
+
+2025-028
+
+§ 35m
+
+10.06.2025
+
+01.08.2025
+
+eingefügt
+
+2025-028
+
+§ 35n
+
+10.06.2025
+
+01.08.2025
+
+eingefügt
+
+2025-028
+
+§ 35o
+
+10.06.2025
+
+01.08.2025
+
+eingefügt
+
+2025-028
 
 Titel 3
 
@@ -5062,6 +5455,56 @@ A 2010, 1253
 totalrevidiert
 
 A 2010, 1253
+
+§ 36 Abs. 1
+
+10.06.2025
+
+01.08.2025
+
+geändert
+
+2025-028
+
+§ 36 Abs. 1, 1.
+
+10.06.2025
+
+01.08.2025
+
+eingefügt
+
+2025-028
+
+§ 36 Abs. 1, 2.
+
+10.06.2025
+
+01.08.2025
+
+eingefügt
+
+2025-028
+
+§ 36 Abs. 2
+
+10.06.2025
+
+01.08.2025
+
+aufgehoben
+
+2025-028
+
+§ 36 Abs. 3
+
+10.06.2025
+
+01.08.2025
+
+aufgehoben
+
+2025-028
 
 § 36a
 
@@ -5222,6 +5665,19 @@ A 2010, 1253
 eingefügt
 
 A 2010, 1253
+
+54
+
+312.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 36m Abs. 2
 
@@ -5392,19 +5848,6 @@ A 2012, 371
 geändert
 
 A 2012, 371
-
-53
-
-312.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 44
 
@@ -5616,6 +6059,19 @@ totalrevidiert
 
 A 2016, 151
 
+55
+
+312.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 76
 
 19.01.2016
@@ -5785,19 +6241,6 @@ A 2008, 1527
 aufgehoben
 
 A 2008, 1527
-
-54
-
-312.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 97
 
@@ -6009,6 +6452,19 @@ geändert
 
 A 2005, 973
 
+56
+
+312.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 122
 
 14.06.2005
@@ -6179,19 +6635,6 @@ aufgehoben
 
 A 2005, 973
 
-55
-
-312.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 138
 
 14.06.2005
@@ -6231,6 +6674,26 @@ A 2019, 2120
 totalrevidiert
 
 A 2019, 2120
+
+§ 139 Abs. 1, 1.
+
+25.03.2025
+
+01.08.2025
+
+geändert
+
+2025-023
+
+§ 139 Abs. 1, 2.
+
+25.03.2025
+
+01.08.2025
+
+geändert
+
+2025-023
 
 § 140
 
@@ -6282,4 +6745,4 @@ eingefügt
 
 A 2016, 151
 
-56
+57
