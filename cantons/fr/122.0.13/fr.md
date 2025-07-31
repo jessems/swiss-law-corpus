@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/250423/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Ordonnance désignant les unités administratives des
 Directions du Conseil d'Etat et de la Chancellerie d'Etat
-du 09.07.2002 (version entrée en vigueur le 01.02.2025)
+du 09.07.2002 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 71 al. 1 let. b et c et 51 al. 3 de la loi du 16 octobre 2001 sur
@@ -45,7 +45,7 @@ m) le Service des ressources (SRess).
 2
 Lui sont rattachées administrativement les unités suivantes:
 a) l'Université (Uni);
-b) la Haute Ecole pédagogique (HEP);
+b) …
 c) …
 1
 
@@ -811,22 +811,26 @@ Elément touché
 07.01.2025
 07.01.2025
 07.01.2025
+17.06.2025
 
 Art. 4 al. 1, g)
 Art. 9 al. 1, h)
 Annexe 1
+Art. 1 al. 2, b)
 
 Type de
 modification
 modifié
 introduit
 contenu modifié
+abrogé
 
 Entrée en
 vigueur
 01.02.2025
 01.02.2025
 01.02.2025
+01.08.2025
 
 Source (ROF depuis 2002)
 
@@ -842,6 +846,7 @@ vigueur
 01.02.2022
 01.02.2022
 01.02.2022
+01.08.2025
 01.01.2003
 01.01.2003
 01.01.2005
@@ -870,14 +875,13 @@ vigueur
 01.04.2019
 01.01.2022
 01.01.2003
-01.01.2012
-01.01.2015
 
 Source (ROF depuis 2002)
 
 2025_003
 2025_003
 2025_003
+2025_038
 
 Tableau des modifications – Par article
 Elément touché
@@ -891,6 +895,7 @@ Art. 1
 Art. 1 al. 1
 Art. 1 al. 1, a)
 Art. 1 al. 1, i)
+Art. 1 al. 2, b)
 Art. 2
 Art. 2
 Art. 2
@@ -919,8 +924,6 @@ Art. 3 al. 1, d)
 Art. 3 al. 1, g)
 Art. 3 al. 2, c)
 Art. 4
-Art. 4
-Art. 4
 
 Type de
 modification
@@ -933,6 +936,7 @@ modifié
 titre modifié
 modifié
 modifié
+abrogé
 abrogé
 modifié
 modifié
@@ -962,8 +966,6 @@ abrogé
 modifié
 modifié
 modifié
-modifié
-modifié
 
 Adoption
 09.07.2002
@@ -976,6 +978,7 @@ Adoption
 31.01.2022
 18.02.2022
 31.01.2022
+17.06.2025
 03.12.2002
 03.12.2002
 21.12.2004
@@ -1004,8 +1007,6 @@ Adoption
 02.04.2019
 14.12.2021
 03.12.2002
-06.12.2011
-14.12.2015
 
 9
 
@@ -1019,6 +1020,7 @@ Adoption
 2022_009
 2022_018
 2022_009
+2025_038
 2002_131
 2002_132
 2004_166
@@ -1047,13 +1049,13 @@ Adoption
 2019_023
 2021_186
 2002_131
-2011_135
-2015_137
 
 122.0.13
 
 Unités administratives des Directions et de la Chancellerie – O
 Elément touché
+Art. 4
+Art. 4
 Art. 4
 Art. 4
 Art. 4 al. 1
@@ -1103,11 +1105,11 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
-Annexe 1
-Annexe 1
 
 Type de
 modification
+modifié
+modifié
 titre modifié
 titre modifié
 modifié
@@ -1157,10 +1159,10 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
-contenu modifié
-contenu modifié
 
 Adoption
+06.12.2011
+14.12.2015
 31.01.2022
 18.02.2022
 31.01.2022
@@ -1210,13 +1212,13 @@ Adoption
 28.02.2012
 13.03.2012
 27.05.2014
-16.03.2015
-16.06.2015
 
 10
 
 Entrée en
 vigueur
+01.01.2012
+01.01.2015
 01.02.2022
 01.02.2022
 01.02.2022
@@ -1266,10 +1268,10 @@ vigueur
 01.01.2012
 15.03.2012
 01.07.2014
-01.04.2015
-01.01.2016
 
 Source (ROF depuis 2002)
+2011_135
+2015_137
 2022_009
 2022_018
 2022_009
@@ -1319,13 +1321,13 @@ Source (ROF depuis 2002)
 2012_017
 2012_023
 2014_052
-2015_025
-2015_054
 
 122.0.13
 
 Unités administratives des Directions et de la Chancellerie – O
 Elément touché
+Annexe 1
+Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -1344,6 +1346,8 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
+contenu modifié
+contenu modifié
 titre et contenu modifiés
 contenu modifié
 contenu modifié
@@ -1356,6 +1360,8 @@ Adoption
 
 Source (ROF depuis 2002)
 
+16.03.2015
+16.06.2015
 07.12.2015
 14.12.2015
 08.11.2016
@@ -1364,6 +1370,8 @@ Source (ROF depuis 2002)
 
 Entrée en
 vigueur
+01.04.2015
+01.01.2016
 01.01.2016
 01.01.2015
 01.01.2017
@@ -1393,6 +1401,8 @@ vigueur
 
 11
 
+2015_025
+2015_054
 2015_134
 2015_137
 2016_149

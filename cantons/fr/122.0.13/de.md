@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/250423/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254778/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Verordnung zur Bezeichnung der Verwaltungseinheiten der
 Direktionen des Staatsrats und der Staatskanzlei
-vom 09.07.2002 (Fassung in Kraft getreten am 01.02.2025)
+vom 09.07.2002 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 71 Abs. 1 Bst. b und c und 51 Abs. 3 des Gesetzes
@@ -44,7 +44,7 @@ m) das Amt für Ressourcen (RA).
 2
 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) die Universität (Uni);
-b) die Pädagogische Hochschule (PH);
+b) …
 c) …
 1
 
@@ -808,18 +808,23 @@ Quelle (ASF seit 2002)
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 Beschluss
 07.01.2025
+17.06.2025
 
 Berührtes Element
 Anhang 1
+Art. 1 Abs. 2, b)
 
 Änderungstyp
 Inhalt geändert
+aufgehoben
 
 122.0.13
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.02.2025
 2025_003
+01.08.2025
+2025_038
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -833,6 +838,7 @@ Art. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 1, a)
 Art. 1 Abs. 1, i)
+Art. 1 Abs. 2, b)
 Art. 2
 Art. 2
 Art. 2
@@ -865,8 +871,6 @@ Art. 4
 Art. 4
 Art. 4
 Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
@@ -878,6 +882,7 @@ geändert
 Titel geändert
 geändert
 geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -911,8 +916,6 @@ geändert
 geändert
 Titel geändert
 Titel geändert
-geändert
-geändert
 
 Beschluss
 09.07.2002
@@ -925,6 +928,7 @@ Beschluss
 31.01.2022
 18.02.2022
 31.01.2022
+17.06.2025
 03.12.2002
 03.12.2002
 21.12.2004
@@ -957,8 +961,6 @@ Beschluss
 14.12.2015
 31.01.2022
 18.02.2022
-31.01.2022
-18.02.2022
 
 9
 
@@ -973,6 +975,7 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.02.2022
+01.08.2025
 01.01.2003
 01.01.2003
 01.01.2005
@@ -1005,8 +1008,6 @@ Inkrafttreten
 01.01.2015
 01.02.2022
 01.02.2022
-01.02.2022
-01.02.2022
 
 Quelle (ASF seit 2002)
 2002_078
@@ -1019,6 +1020,7 @@ Quelle (ASF seit 2002)
 2022_009
 2022_018
 2022_009
+2025_038
 2002_131
 2002_132
 2004_166
@@ -1051,11 +1053,11 @@ Quelle (ASF seit 2002)
 2015_137
 2022_009
 2022_018
-2022_009
-2022_018
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 Berührtes Element
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, g)
 Art. 4 Abs. 2, c)
 Art. 5
@@ -1106,9 +1108,10 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
-Anhang 1
 
 Änderungstyp
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -1159,9 +1162,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 Beschluss
+31.01.2022
+18.02.2022
 07.01.2025
 31.08.2021
 03.12.2002
@@ -1212,11 +1216,12 @@ Beschluss
 07.12.2015
 14.12.2015
 08.11.2016
-05.12.2017
 
 10
 
 Inkrafttreten
+01.02.2022
+01.02.2022
 01.02.2025
 01.10.2020
 01.01.2003
@@ -1267,10 +1272,11 @@ Inkrafttreten
 01.01.2016
 01.01.2015
 01.01.2017
-01.01.2018
 
 122.0.13
 Quelle (ASF seit 2002)
+2022_009
+2022_018
 2025_003
 2021_103
 2002_131
@@ -1321,7 +1327,6 @@ Quelle (ASF seit 2002)
 2015_134
 2015_137
 2016_149
-2017_107
 
 122.0.13
 
@@ -1334,8 +1339,10 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
+Inhalt geändert
 Titel und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1345,9 +1352,12 @@ Inhalt geändert
 Inhalt geändert
 
 Beschluss
+05.12.2017
 02.04.2019
 
 Inkrafttreten Quelle (ASF seit 2002)
+01.01.2018
+2017_107
 01.04.2019
 2019_023
 
