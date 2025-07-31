@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.1"
 title: "Verordnung über die einfachen sonderpädagogischen und unterstützenden Massnahmen im Regelschulangebot"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/253709/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 régissant les mesures de pédagogie spécialisée ordinaires et les
 mesures de soutien relevant de l'offre ordinaire de l'école obligatoire *
 (OMO)
-du 19.09.2007 (état au 01.01.2023)
+du 19.09.2007 (état au 01.08.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 17, alinéa 3 de la loi du 19 mars 1992 sur l’école obligatoire (LEO)1),
@@ -177,7 +177,7 @@ stabilité et de continuité.
 Elle est délivrée au plus tard jusqu’à la fin de la première année du degré primaire.
 
 2.3 Classes spéciales
-Art. 8 Formes, organisation et définition des classes spéciales
+Art. 8 Formes et organisation *
 1
 On entend par classes spéciales
 a
@@ -188,15 +188,10 @@ les classes d’introduction.
 2
 Elles sont organisées de manière à assurer la coopération et la perméabilité
 avec les classes ordinaires. *
-3
+3–4
 
-Une classe spéciale est reconnue comme classe pour l’octroi d’une leçon au
-maître de classe et pour le calcul de la compensation des charges si les élèves
-de cette classe suivent au moins seize leçons hebdomadaires en moyenne.
-4
+…*
 
-Les élèves qui suivent moins de huit leçons hebdomadaires ne sont pas pris
-en compte dans le calcul de la moyenne selon l’alinéa 3.
 Art. 9 Classes de soutien
 1
 Les classes de soutien assurent le soutien d’élèves présentant des troubles
@@ -209,11 +204,6 @@ peuvent être scolarisés dans des classes d’introduction. *
 2
 
 L’élève ne peut être scolarisé dans une classe d’introduction que si cela n’entrave pas son intégration sociale sur le lieu de résidence.
-
-5
-
-432.271.1
-
 3
 
 Dans les classes d’introduction, le programme scolaire de la première année
@@ -221,6 +211,10 @@ du degré primaire est réparti sur deux ans. *
 4
 
 …*
+
+5
+
+432.271.1
 
 2.4 Co-enseignement *
 Art. 10a *
@@ -1068,14 +1062,23 @@ Annexe 2
 16.11.2022
 16.11.2022
 16.11.2022
+11.12.2024
+11.12.2024
+11.12.2024
 
 01.01.2023
 01.01.2023
 01.01.2023
+01.08.2025
+01.08.2025
+01.08.2025
 
 Art. 13 al. 1
 Art. 15 al. 1, a
 Art. 16 al. 1, a
+Art. 8
+Art. 8 al. 3
+Art. 8 al. 4
 
 introduit
 introduit
@@ -1108,10 +1111,16 @@ modifiés
 modifié
 modifié
 modifié
+titre modifié
+abrogé
+abrogé
 
 22-099
 22-099
 22-099
+24-072
+24-072
+24-072
 
 432.271.1
 
@@ -1345,7 +1354,10 @@ Décision
 
 Art. 7 al. 1
 Art. 7a
+Art. 8
 Art. 8 al. 2
+Art. 8 al. 3
+Art. 8 al. 4
 Art. 9 al. 1
 Art. 10 al. 1
 Art. 10 al. 3
@@ -1384,13 +1396,13 @@ Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1, a
 Art. 14 al. 1, b
-Art. 14 al. 1, b
-Art. 14 al. 2
-Art. 14 al. 3
 
 10.11.2021
 10.11.2021
+11.12.2024
 10.11.2021
+11.12.2024
+11.12.2024
 10.11.2021
 10.11.2021
 10.11.2021
@@ -1429,14 +1441,14 @@ Art. 14 al. 3
 10.11.2021
 10.11.2021
 30.05.2018
-10.11.2021
-18.01.2012
-30.05.2018
 
 Entrée en vigueur
 01.01.2022
 01.01.2022
+01.08.2025
 01.01.2022
+01.08.2025
+01.08.2025
 01.01.2022
 01.01.2022
 01.01.2022
@@ -1475,9 +1487,6 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.08.2018
-01.01.2022
-01.04.2012
-01.08.2018
 
 Modification
 
@@ -1485,7 +1494,10 @@ Référence ROB
 
 modifié
 introduit
+titre modifié
 modifié
+abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -1524,13 +1536,13 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
 
 21-114
 21-114
+24-072
 21-114
+24-072
+24-072
 21-114
 21-114
 21-114
@@ -1569,9 +1581,6 @@ modifié
 21-114
 21-114
 18-044
-21-114
-12-19
-18-044
 
 432.271.1
 
@@ -1581,6 +1590,9 @@ Elément
 
 Décision
 
+Art. 14 al. 1, b
+Art. 14 al. 2
+Art. 14 al. 3
 Art. 14 al. 3
 Art. 14 al. 4
 Art. 14 al. 4
@@ -1613,6 +1625,9 @@ Annexe 2
 
 10.11.2021
 18.01.2012
+30.05.2018
+10.11.2021
+18.01.2012
 29.01.2020
 16.11.2022
 10.11.2021
@@ -1642,6 +1657,9 @@ Annexe 2
 10.11.2021
 
 Entrée en vigueur
+01.01.2022
+01.04.2012
+01.08.2018
 01.01.2022
 01.04.2012
 01.03.2020
@@ -1686,6 +1704,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -1714,6 +1735,9 @@ Titre et contenu
 modifiés
 Contenu modifié
 
+21-114
+12-19
+18-044
 21-114
 12-19
 20-015
