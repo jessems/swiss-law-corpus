@@ -3,19 +3,19 @@ jurisdiction: "SO"
 number: "416.113.1"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/210168/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16466"
 format: "pdf"
 ---
 
 416.113.1
 Reglement über die Berufsmaturität
-Vom 5. Juni 2013 (Stand 1. November 2021)
+Vom 5. Juni 2013 (Stand 1. August 2025)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf die Artikel 8 Absatz 2, 14 Absatz 1, 20 Absatz 1, 27 Absatz 2
-und 34 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) 1) sowie § 44 Absatz 1 Buchstabe a des Gesetzes über die Berufsbildung (GBB) vom 3. September 2008 2)
+und 34 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)1) sowie § 44 Absatz 1 Buchstabe a des Gesetzes über die Berufsbildung (GBB) vom 3. September 20082)
 erlässt:
 
 1. Allgemeine Bestimmungen
@@ -32,6 +32,8 @@ Voraussetzungen für die Aufnahme
 In den Berufsmaturitätsunterricht während der beruflichen Grundbildung
 (BM 1) wird aufgenommen, wer zum Zeitpunkt des Antritts über einen
 gültigen Lehrvertrag verfügt und die Aufnahmebedingungen erfüllt.*
+1bis
+Lernende im 1. Jahr der beruflichen Grundbildung ohne Berufsmaturität, welche die Aufnahmebedingungen für die BM 1 vor Antritt der beruflichen Grundbildung erfüllt haben, können auf Antrag und mit schriftlicher Zustimmung des Lehrbetriebs bis zum 31. Oktober in die BM 1 aufgenommen werden.*
 2
 In die Berufsmaturitätslehrgänge nach Abschluss der beruflichen Grundbildung (BM 2) wird aufgenommen, wer über ein eidgenössisches Fähigkeitszeugnis (EFZ) verfügt und die Aufnahmebedingungen erfüllt.*
 § 3
@@ -40,15 +42,7 @@ Aufnahme ohne Prüfung
 In die BM 1 wird prüfungsfrei aufgenommen, wer im Zeugnis des ersten
 Semesters des dritten Schuljahres der Sekundarschule E die Promotionsbedingungen erfüllt und in den Fächern Deutsch, Fremdsprachen (ungerundeter Durchschnitt aus Französisch und Englisch) und Mathematik (doppelt
 gezählt) einen Notendurchschnitt von mindestens 4,7 aufweist.*
-2
-In die BM 2 wird prüfungsfrei aufgenommen, wer die folgenden Aufnahmebedingungen erfüllt:*
-a)*
-Für die Berufsmaturitätsausrichtung Wirtschaft und Dienstleistungen
-(Typ Wirtschaft):
-1.*
-Gelernte Berufsleute mit EFZ als Kauffrau oder Kaufmann mit
-erweiterter Grundbildung (E-Profil): Schulische Gesamtnote
-von mindestens 4.7;
+
 1)
 2)
 
@@ -60,30 +54,27 @@ GS 2013, 21
 1
 
 416.113.1
+In die BM 2 wird prüfungsfrei aufgenommen, wer die folgenden Aufnahmebedingungen erfüllt:*
+a)*
+Gelernte Berufsleute EFZ mit einem Notendurchschnitt von mindestens 5.0.
+1.*
+…
 2.*
-
-Gelernte Berufsleute mit anderem EFZ: Notendurchschnitt von
-mindestens 5.0.
+…
 3.*
-Lernende Kauffrau oder Kaufmann EFZ mit erweiterter
-Grundbildung (E-Profil): Zeugnisnoten des 5. Semesters in den
-Fächern Deutsch (Gewichtung 1/5), Französisch (Gewichtung
-1/5), Wirtschaft und Gesellschaft (Gewichtung 2/5) und Englisch (Gewichtung 1/5, Fachnote) mit einem Notendurchschnitt
-von mindestens 4.8.
+…
 4.*
 …
-b)*
-Für die Berufsmaturitätsausrichtung Wirtschaft und Dienstleistungen
-(Typ Dienstleistungen) und alle anderen Berufsmaturitätsausrichtungen: Gelernte Berufsleute mit EFZ: Notendurchschnitt von mindestens 5.0.
+b)* Lernende Berufsleute EFZ, die direkt nach Erlangung des EFZ die BM
+2 absolvieren wollen und einen Notendurchschnitt von mindestens
+5.0 in den schulischen Noten (ohne Sportnoten) der ersten 5 Semester (3-jährige Lehre) beziehungsweise der ersten 7 Semester (4-jährige Lehre) aufweisen.
 c)*
-Für die Berufsmaturitätsausrichtung Wirtschaft und Dienstleistungen
-(Typ Dienstleistungen): Lernende Detailhandelsfachfrau oder Detailhandelsfachmann EFZ: Zeugnisnoten des 5. Semesters in den Fächern
-Deutsch (Gewichtung 1/4), Französisch (Gewichtung 1/4), Englisch
-(Gewichtung 1/4) und Betriebswirtschaft (Gewichtung 1/4) mit einem
-Notendurchschnitt von mindestens 5.0.
+…
 Die Bestimmungen von § 3 Absatz 2 gelten unter Vorbehalt von § 27 Absatz 1 dieses Erlasses.
 3
 …*
+2
+
 § 4
 Aufnahme mit Prüfung
 1
@@ -117,24 +108,23 @@ Bestehen der Aufnahmeprüfung
 Die Prüfung besteht, wer in den Fächern Deutsch, Fremdsprachen (ungerundeter Durchschnitt aus Französisch und Englisch) und Mathematik (doppelt gezählt) zusammen mit der Empfehlung der bisherigen Schule mindestens 16 Punkte erreicht.
 2
 …*
-2
-
-416.113.1
 3
-
 …*
-
 § 8
 Zeitpunkt und Wiederholung der Aufnahmeprüfung*
 1
 Die Aufnahmeprüfung wird im Frühling durchgeführt.
 2
+
+416.113.1
 Es kann im gleichen Jahr nur eine Aufnahmeprüfung absolviert werden,
 entweder für den Berufsmaturitätsunterricht oder die Fachmittelschule.
 3
 Eine nicht bestandene Aufnahmeprüfung kann einmal wiederholt werden. Dies ist frühestens nach einem Jahr möglich.
 4
 …*
+2
+
 § 9
 Aufnahmeverfahren in Zusammenarbeit mit der Fachmittelschule
 1
@@ -178,6 +168,11 @@ Sprachfächer im Grundlagenbereich
 Die Sprachfächer im Grundlagenbereich sind:
 a)
 Deutsch (erste Landessprache);
+b)
+Französisch (zweite Landessprache);
+c)
+Englisch (dritte Sprache).
+
 1)
 
 SR 412.103.1.
@@ -185,12 +180,6 @@ SR 412.103.1.
 3
 
 416.113.1
-b)
-c)
-
-Französisch (zweite Landessprache);
-Englisch (dritte Sprache).
-
 § 14
 Promotion
 1
@@ -235,6 +224,11 @@ Prüfungswegleitung.
 Die Wegleitung erklärt
 a)
 die Organisation der Prüfungen;
+b)
+den Prüfungsablauf mit Bezeichnung der Prüfungsfächer und einer
+Fachwegleitung für jedes Fach mit Angaben über Form, Dauer und
+Inhalt der Prüfung, erlaubte Hilfsmittel, Bewertungsgrundsätze und
+Notengebung.
 
 1)
 2)
@@ -245,13 +239,6 @@ SR 412.103.1.
 SR 412.103.1.
 
 416.113.1
-b)
-
-den Prüfungsablauf mit Bezeichnung der Prüfungsfächer und einer
-Fachwegleitung für jedes Fach mit Angaben über Form, Dauer und
-Inhalt der Prüfung, erlaubte Hilfsmittel, Bewertungsgrundsätze und
-Notengebung.
-
 § 20
 Verhinderung
 1
@@ -302,6 +289,11 @@ beruflichen Grundbildung richten sich nach Artikel 27 der Verordnung vom
 Die Ermittlung der Note für das Fach Allgemeinbildung richtet sich nach
 dem Reglement über das Qualifikationsverfahren im Fach Allgemeinbildung in der beruflichen Grundbildung (ABU-Prüfungsreglement) vom
 17. Mai 20133).
+3
+Lernende der Berufsgruppe Kaufleute, welche die Bedingungen für den
+Erwerb des eidgenössischen Fähigkeitszeugnisses nicht erfüllen, können
+auf Gesuch hin anstelle der Wiederholung der Berufsmaturitätsprüfung die
+nächstfolgende ordentliche Abschlussprüfung der beruflichen Grundbildung ablegen. Das zuständige Rektorat entscheidet über das Gesuch.
 
 1)
 2)
@@ -314,12 +306,6 @@ BGS 416.144.
 5
 
 416.113.1
-Lernende der Berufsgruppe Kaufleute, welche die Bedingungen für den
-Erwerb des eidgenössischen Fähigkeitszeugnisses nicht erfüllen, können
-auf Gesuch hin anstelle der Wiederholung der Berufsmaturitätsprüfung die
-nächstfolgende ordentliche Abschlussprüfung der beruflichen Grundbildung ablegen. Das zuständige Rektorat entscheidet über das Gesuch.
-3
-
 § 25
 Wiederholung
 1
@@ -340,7 +326,7 @@ Die §§ 12–25 gelten für die Lehrgänge, welche ab dem 1. August 2015 beginn
 2
 Für die Lehrgänge, welche vor dem 1. August 2015 beginnen, gelten noch
 die §§ 1 Absätze 1 und 2, 2, 7, 14 Absätze 1 und 2 sowie 15–28 der alten
-Verordnung über die Berufsmaturität vom 7. Juli 2000 2).
+Verordnung über die Berufsmaturität vom 7. Juli 20002).
 § 27*
 
 Übergangsregelung für Lernende und gelernte Berufsleute mit im
@@ -355,6 +341,9 @@ Für Lernende der beruflichen Grundbildung und gelernte Berufsleute mit
 EFZ, welche den von der Berufsmaturitätskonferenz anerkannten vorbereitenden Lehrgang (Vorbereitungskurs für Weiterbildungen VWB) im Schuljahr 2020/2021 erfolgreich absolviert haben oder bis 2022/2023 erfolgreich
 abschliessen werden, behält dieser die Gültigkeit bis zur Aufnahme in die
 BM 2.
+Beschlossen vom Departement für Bildung und Kultur am 5. Juni 2013.
+Inkrafttreten am 1. Januar 2014.
+Publiziert im Amtblatt vom 21. Juni 2013.
 
 1)
 2)
@@ -363,13 +352,6 @@ BM 2.
 
 SR 412.103.1.
 BGS 416.113.
-
-416.113.1
-Beschlossen vom Departement für Bildung und Kultur am 5. Juni 2013.
-Inkrafttreten am 1. Januar 2014.
-Publiziert im Amtblatt vom 21. Juni 2013.
-
-7
 
 416.113.1
 * Änderungstabelle - Nach Beschluss
@@ -394,8 +376,8 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
-18.05.2020
 01.09.2020
+18.05.2020
 18.05.2020
 01.09.2020
 01.11.2021
@@ -442,10 +424,28 @@ Inkrafttreten
 01.11.2021
 
 05.11.2021
+01.07.2025
+01.07.2025
+01.07.2025
 
 01.11.2021
+01.08.2025
+01.08.2025
+01.08.2025
 
-8
+01.07.2025
+
+01.08.2025
+
+01.07.2025
+
+01.08.2025
+
+01.07.2025
+01.07.2025
+
+01.08.2025
+01.08.2025
 
 Element
 § 3 Abs. 2, b)
@@ -481,14 +481,24 @@ Titel 4bis.
 § 3 Abs. 2, a),
 4.
 § 3 Abs. 2, c)
+§ 2 Abs. 1bis
+§ 3 Abs. 2, a)
+§ 3 Abs. 2, a),
+1.
+§ 3 Abs. 2, a),
+2.
+§ 3 Abs. 2, a),
+3.
+§ 3 Abs. 2, b)
+§ 3 Abs. 2, c)
 
 Änderung
 geändert
 eingefügt
 geändert
 eingefügt
-eingefügt
 aufgehoben
+eingefügt
 eingefügt
 aufgehoben
 geändert
@@ -547,25 +557,55 @@ GS 2021, 49
 GS 2021, 49
 
 eingefügt
+eingefügt
+geändert
+aufgehoben
 
 GS 2021, 51
+GS 2025, 19
+GS 2025, 19
+GS 2025, 19
+
+aufgehoben
+
+GS 2025, 19
+
+aufgehoben
+
+GS 2025, 19
+
+geändert
+aufgehoben
+
+GS 2025, 19
+GS 2025, 19
 
 GS 2021, 49
 GS 2021, 49
 GS 2021, 51
+
+7
 
 416.113.1
 * Änderungstabelle - Nach Artikel
 Element
 § 2 Abs. 1
+§ 2 Abs. 1bis
 § 2 Abs. 2
 § 3 Abs. 1
 § 3 Abs. 2
 § 3 Abs. 2, a)
+§ 3 Abs. 2, a)
+§ 3 Abs. 2, a),
+1.
 § 3 Abs. 2, a),
 1.
 § 3 Abs. 2, a),
 2.
+§ 3 Abs. 2, a),
+2.
+§ 3 Abs. 2, a),
+3.
 § 3 Abs. 2, a),
 3.
 § 3 Abs. 2, a),
@@ -574,6 +614,8 @@ Element
 4.
 § 3 Abs. 2, b)
 § 3 Abs. 2, b)
+§ 3 Abs. 2, b)
+§ 3 Abs. 2, c)
 § 3 Abs. 2, c)
 § 3 Abs. 3
 § 3 Abs. 3
@@ -585,21 +627,27 @@ Element
 
 Beschluss
 26.10.2021
+01.07.2025
 26.10.2021
 26.10.2021
 26.10.2021
 26.10.2021
+01.07.2025
 26.10.2021
 
 Inkrafttreten
 01.11.2021
+01.08.2025
 01.11.2021
 01.11.2021
 01.11.2021
 01.11.2021
+01.08.2025
 01.11.2021
 
 Änderung
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -609,11 +657,21 @@ eingefügt
 
 GS Fundstelle
 GS 2021, 49
+GS 2025, 19
 GS 2021, 49
 GS 2021, 49
 GS 2021, 49
 GS 2021, 49
+GS 2025, 19
 GS 2021, 49
+
+01.07.2025
+
+01.08.2025
+
+aufgehoben
+
+GS 2025, 19
 
 26.10.2021
 
@@ -623,6 +681,14 @@ eingefügt
 
 GS 2021, 49
 
+01.07.2025
+
+01.08.2025
+
+aufgehoben
+
+GS 2025, 19
+
 26.10.2021
 
 01.11.2021
@@ -630,6 +696,14 @@ GS 2021, 49
 eingefügt
 
 GS 2021, 49
+
+01.07.2025
+
+01.08.2025
+
+aufgehoben
+
+GS 2025, 19
 
 26.10.2021
 
@@ -649,7 +723,9 @@ GS 2021, 51
 
 31.03.2015
 26.10.2021
+01.07.2025
 05.11.2021
+01.07.2025
 31.03.2015
 26.10.2021
 26.10.2021
@@ -660,7 +736,9 @@ GS 2021, 51
 
 01.08.2015
 01.11.2021
+01.08.2025
 01.11.2021
+01.08.2025
 01.08.2015
 01.11.2021
 01.11.2021
@@ -671,7 +749,9 @@ GS 2021, 51
 
 GS 2015, 14
 GS 2021, 49
+GS 2025, 19
 GS 2021, 51
+GS 2025, 19
 GS 2015, 14
 GS 2021, 49
 GS 2021, 49
@@ -703,13 +783,15 @@ Titel 4bis.
 01.08.2015
 18.05.2020
 01.09.2020
-01.09.2020
 18.05.2020
+01.09.2020
 01.11.2021
 
 geändert
 geändert
+geändert
 eingefügt
+aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
@@ -723,9 +805,11 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 aufgehoben
 eingefügt
-eingefügt
+
+8
 
 GS 2021, 49
 GS 2015, 14
@@ -735,5 +819,3 @@ GS 2020, 23
 GS 2020, 23
 GS 2020, 23
 GS 2021, 49
-
-9
