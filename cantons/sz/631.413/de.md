@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.413"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz"
 lang: "de"
-version: "2023-11-01"
-source: "https://www.lexfind.ch/tolv/245246/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/260345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17532"
 format: "pdf-layout"
 ---
@@ -78,12 +78,12 @@ Vorleistungen können angerechnet werden.
 - e) Geistes- und Sozialwissenschaften: Geographie und Geschichte
 - f) Musischer Fachbereich: zwei Bereiche aus den Fächern Sport, Musik und Gestalten (technisches und bildnerisches Gestalten).
 
-<sup>4</sup> Die Zulassungsprüfung besteht aus mündlichen, schriftlichen und praktischen Elementen. In allen 6 Fachbereichen (a–f) wird je eine Note gesetzt, gerundet auf Zehntel. Die Prüfung hat bestanden, wer folgende Bedingungen erfüllt:
+<sup>4</sup> Die Zulassungsprüfung besteht aus mündlichen, schriftlichen und praktischen Elementen. In allen 6 Fachbereichen (a bis f) wird je eine Note gesetzt, gerundet auf Zehntel. Die Prüfung hat bestanden, wer folgende Bedingungen erfüllt:
 
 - a) eine Durchschnittsnote von mindestens 4.0 in allen Fachbereichen;
 - b) höchstens zwei Fachbereichsnoten unter 4.0;
 - c) nicht mehr als 1 Punkt unter 4.0.
-- d) Erst- und Zweitsprache mindestens je 4.0.
+- d) Deutsch mindestens 4.0.
 
 <sup>5</sup> Die Zulassungsprüfung kann einmal zum ordentlichen Termin wiederholt werden. Bei Nichtbestehen der Prüfung ist eine Wiederholung der gesamten Prüfung frühestens nach zwei Jahren möglich.
 
@@ -126,7 +126,7 @@ Vorleistungen können angerechnet werden.
 
 <sup>1</sup> Alle Ausbildungsteile der Bachelorstudiengänge werden gemäss dem European Credit Transfer System mittels Credit Points (CP) erfasst.
 
-<sup>2</sup> Ein CP entspricht einer Studienleistung von 25–30 Arbeitsstunden. Das Studienjahr entspricht im Vollzeitstudium einem Arbeitspensum von annähernd 1800 Stunden bzw. 60 CP. Im Teilzeitstudium und im Fernstudium umfasst ein Studienjahr entsprechend weniger CP und Arbeitszeit.
+<sup>2</sup> Ein CP entspricht einer Studienleistung von 25 bis 30 Arbeitsstunden. Das Studienjahr entspricht im Vollzeitstudium einem Arbeitspensum von annähernd 1800 Stunden bzw. 60 CP. Im Teilzeitstudium und im Fernstudium umfasst ein Studienjahr entsprechend weniger CP und Arbeitszeit.
 
 <sup>3</sup> Die Anzahl CP bzw. der zeitliche Aufwand pro Ausbildungsteil wird im Studienplan bzw. Ausbildungsplan ausgewiesen.
 
@@ -136,7 +136,7 @@ Vorleistungen können angerechnet werden.
 
 <sup>1</sup> Der Umfang des Studiums zum Erwerb eines Lehrdiploms für die Primarstufe entspricht jenem eines Bachelors gemäss den Bologna-Richtlinien und umfasst 180 CP.
 
-<sup>2</sup> Das Studienjahr setzt sich aus 2 Semestern und 2 Zwischensemestern zusammen. Die Semester dauern 14 bis 15 Wochen. Sie setzen sich aus 13 Wochen Lehrveranstaltungen und 1–2 Blockwochen zusammen.
+<sup>2</sup> Das Studienjahr setzt sich aus 2 Semestern und 2 Zwischensemestern zusammen. Die Semester dauern 14 bis 15 Wochen. Sie setzen sich aus 13 Wochen Lehrveranstaltungen und 1 bis 2 Blockwochen zusammen.
 
 <sup>3</sup> Die Bachelorstudiengänge des regulären Studiums und des flexiblen Studiums dauern im Vollzeitpensum 6 Semester bzw. 3 Jahre und können im Teilzeitpensum oder bei Beurlaubung bis auf max. 12 Semester bzw. 6 Jahre verlängert werden. Der Bachelorstudiengang des Fernstudiums dauert 8 Semester bzw. 4 Jahre und kann bei Beurlaubung bis auf max. 12 Semester bzw. 6 Jahre verlängert werden. Die Rektorin oder der Rektor kann in begründeten Fällen (Studienunterbruch wegen Unfall oder Krankheit, Verpflichtungen in Beruf, Familie, Militär- oder Zivildienst etc.) Ausnahmen bewilligen.
 
@@ -291,7 +291,7 @@ F entspricht den Noten unter 4.
 
 <sup>2</sup> Mindestens 60 CP inkl. Bachelorarbeit müssen an der PHSZ erworben worden sein.
 
-<sup>3</sup> Nach erfolgreichem Abschluss des Studiums wird das Lehrdiplom gemäss Art. 17 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der EDK erteilt. Die Diplomurkunde enthält die in Art. 17 des Reglements genannten Punkte und trägt den Diplomtitel «Lehrdiplom für die Primarstufe» unter Angabe der jeweiligen Schuljahre (1–8) für welche das Diplom gilt. Zudem wird der akademische Titel eines «Bachelor of Arts in Primary Education» verliehen.
+<sup>3</sup> Nach erfolgreichem Abschluss des Studiums wird das Lehrdiplom gemäss Art. 17 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der EDK erteilt. Die Diplomurkunde enthält die in Art. 17 des Reglements genannten Punkte und trägt den Diplomtitel «Lehrdiplom für die Primarstufe» unter Angabe der jeweiligen Schuljahre (1 bis 8) für welche das Diplom gilt. Zudem wird der akademische Titel eines «Bachelor of Arts in Primary Education» verliehen.
 
 <sup>4</sup> Gleichzeitig mit dem Lehrdiplom und der Bachelorurkunde werden ausgehändigt:
 
@@ -363,25 +363,29 @@ Zum Studienprogramm Stufenerweiterung wird zugelassen, wer über ein Lehrdiplom 
 
 Die Studiengebühren betragen gemäss Verordnung über die Pädagogische Hochschule Schwyz:
 
-| a) Einschreibegebühr | Fr. | 200.-- |
-|---|---|---|
-| b) Gebühr für Zulassungsprüfung | Fr. | 250.-- |
-| c) Studiensemestergebühr | Fr. | 650.-- |
-| d) Gebühr für Diplomprüfung | Fr. | 400.-- |
-| e) Gebühr für Vorbereitungskurs | Fr. | 500.-- |
-| f) Gebühr für Eignungsabklärung | Fr. | 200.-- |
-| g) Gebühr für erneute Eignungsabklärung | Fr. | 200.-- |
-| h) Gebühr für Aufnahme «sur dossier» | Fr. | 515.-- |
+| a) Einschreibegebühr | Fr. 200.-- |
+|---|---|
+| b) Gebühr für Zulassungsprüfung | Fr. 250.-- |
+| c) Studiensemestergebühr | Fr. 650.-- |
+| d) Gebühr für Diplomprüfung | Fr. 400.-- |
+| e) Gebühr für Vorbereitungskurs | Fr. 500.-- |
+| f) Gebühr für Eignungsabklärung | Fr. 200.-- |
+| g) Gebühr für erneute Eignungsabklärung | Fr. 200.-- |
+| h) Gebühr für Aufnahme «sur dossier» | Fr. 515.-- |
 
 ###### § 24[^33] Weitere Gebühren
 
 <sup>1</sup> Es gelten folgende weitere Gebühren an der PHSZ:
 
-| a) Einschreibegebühr Vorbereitungskurs | Fr. 200.-- |
+| a) Einschreibegebühr Vorbereitungskur | Fr. 200.-- |
 |---|---|
-| b) Vorbereitungskurs für Teilnehmer mit mind. 2 Jahren Wohnsitz im Kanton Schwyz oder einem Kanton, der Vereinbarungskanton eines regionalen oder bilateralen Abkommens ist. | Fr. 500.-- |
+
+- b) Vorbereitungskurs für Teilnehmer mit mind. 2 Jahren Wohnsitz im Kanton Schwyz oder einem Kanton, der Vereinbarungskanton eines regionalen oder bilateralen
+
+| Abkommens ist. | Fr. 500.-- |
+|---|---|
 | c) Vorbereitungskurs für alle übrigen Teilnehmer | Fr. 10 100.-- |
-| d) Wiederholung Vorbereitungskurs, unabhängig vom Wohnsitz | Fr. 4200.-- |
+| d) Wiederholung Vorbereitungskurs, unabhängig vom Wohnsitz | Fr. 4 200.-- |
 | e) Wiederholung Zulassungsprüfung | Fr. 125.-- |
 | f) Gasthörer pro Semesterwochenstunde | Fr. 150.-- |
 | g) Freiwilliger Instrumentalunterricht pro Semester | Fr. 900.-- |
@@ -467,7 +471,7 @@ Für Zulassungsprüfungen, die vor dem 1. Januar 2017 durchgeführt werden und f
 
 Für Studierende, die vor dem Studienjahr 2021/2022 den Studiengang gestartet haben, gilt bis zum Abschluss des Studiums das bisherige Studien- und Prüfungsreglement.
 
-[^1]: GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99), vom 22. Mai 2014 (GS 24-11), vom 18. Juni 2015 (GS 24-38). vom 8. Juli 2021 (GS 26-54) und vom 23. November 2023 (GS 27-22).
+[^1]: GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99), vom 22. Mai 2014 (GS 24-11), vom 18. Juni 2015 (GS 24-38). vom 8. Juli 2021 (GS 26-54), vom 23. November 2023 (GS 27-22) und vom 3. Juli 2025 (GS 27-71).
 [^2]: SRSZ 631.410.
 [^3]: Abs. 2 in der Fassung vom 23. November 2023.
 [^4]: Aufgehoben am 8. Juli 2021.
@@ -475,7 +479,7 @@ Für Studierende, die vor dem Studienjahr 2021/2022 den Studiengang gestartet ha
 [^6]: Überschrift in der Fassung vom 8. Juli 2021; Bst. g neu eingefügt am 23. November 2023.
 [^7]: Überschrift, Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 8. Juli 2021.
 [^8]: Überschrift in der Fassung vom 8. Juli 2021.
-[^9]: Abs. 3 und 4 in der Fassung vom 18. Juni 2015; Abs. 1 in der Fassung vom 8. Juli 2021.
+[^9]: Abs. 3 und 4 in der Fassung vom 18. Juni 2015; Abs. 1 in der Fassung vom 8. Juli 2021; Abs. 4 Bst. d in der Fassung vom 3. Juli 2025.
 [^10]: Neu eingefügt am 23. November 2023.
 [^11]: Abs. 1, 2 und 4 in der Fassung vom 8. Juli 2021.
 [^12]: Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 23. November 2023.
@@ -509,4 +513,4 @@ Für Studierende, die vor dem Studienjahr 2021/2022 den Studiengang gestartet ha
 [^40]: Abs. 1 in der Fassung vom 29. November 2013.
 [^41]: In Kraft getreten am 1. August 2013 als Verordnung über die Hochschulen.
 [^42]: Fassung vom 8. Juli 2021.
-[^43]: Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3), vom 22. Mai 2014 am 1. August 2014 (Abl 2014 1315), vom 18. Juni 2015 am 1. August 2015 (Abl 2015 1434), vom 8. Juli 2021 am 1. August 2021 (Abl 2021 2158) und vom 23. November 2023 am 1. November 2023 (Abl 2023 2766) in Kraft getreten.
+[^43]: Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3), vom 22. Mai 2014 am 1. August 2014 (Abl 2014 1315), vom 18. Juni 2015 am 1. August 2015 (Abl 2015 1434), vom 8. Juli 2021 am 1. August 2021 (Abl 2021 2158), vom 23. November 2023 am 1. November 2023 (Abl 2023 2766) und vom 3. Juli 2025 am 1. August 2025 (Abl 2025 1797) in Kraft getreten.
