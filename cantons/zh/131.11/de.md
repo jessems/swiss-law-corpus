@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.11"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2024-05-01"
-source: "https://www.lexfind.ch/tolv/239279/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254889/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24059"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ tel und Schreibzeug. Die Versammlungsleitung stellt die Anzahl ausgegebener Stim
 einer Urne. Die Versammlungsleitung stellt die Anzahl eingegangener
 Stimmzettel fest, sorgt für die Auszählung der Stimmen und gibt das
 Ergebnis bekannt.
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 1
 
@@ -131,7 +131,7 @@ B. Budget
 § 13. Das Budget zeigt einen Vergleich mit dem Budget des Vor- Darstellung
 jahres und mit der letzten Jahresrechnung.
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 3
 
@@ -229,7 +229,7 @@ d. der Gesamtbetrag die Wesentlichkeitsgrenze übersteigt.
 2 Die Wesentlichkeitsgrenze entspricht der Aktivierungsgrenze gemäss § 21.
 3 Die Bildung, Verwendung und Auflösung von Rückstellungen werden über die Aufwand- und Ausgabenkonten verbucht.
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 5
 
@@ -327,7 +327,7 @@ ordnungsgemässen Buchführung und Aufbewahrung einzuhalten.
 formationsträger zulässig, namentlich Papier, Bildträger und Daten- a. Zulässigkeit
 träger.
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 7
 
@@ -407,13 +407,13 @@ f. Einwohnerzahl.
 3 Sie übermitteln die Daten elektronisch über die für den Austausch der Gemeindefinanzstatistik verwendete Schnittstelle.
 
 5. Abschnitt: Rechnungs- und Buchprüfung
-§ 39. Die finanztechnische Prüfung richtet sich nach den Schwei- Anwendbare
-Normen
-zerischen Prüfungsstandards der EXPERTsuisse*.
+§ 39.21 1 Die finanztechnische Prüfung richtet sich nach den Schwei- Anwendbare
+zer Standards zur Abschlussprüfung (SA-CH) von EXPERTsuisse*. Normen
+2 Sie erfolgt nach den massgeblichen beruflichen Standards für Abschlussprüfungen von Gemeinderechnungen.
 
 *Bezugsquelle: www.expertsuisse.ch. Einsehbar beim Gemeindeamt des Kantons
 Zürich.
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 9
 
@@ -501,7 +501,7 @@ und
 b. die den beteiligten Gemeinden unter der Annahme ihres Zusammenschlusses auf der Grundlage eines rechnerischen Steuerfusses
 gemäss Abs. 2 in den vier Jahren vor dem Zusammenschluss durchschnittlich zugestanden hätten.
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 11
 
@@ -593,7 +593,9 @@ Kraft seit 1. Mai 2024 (ABl 2024-03-08).
 Kraft seit 1. Mai 2024 (ABl 2024-03-08).
 20 Aufgehoben durch RRB vom 30. August 2023 (OS 79, 77; ABl 2023-09-15). In
 Kraft seit 1. Mai 2024 (ABl 2024-03-08).
-1. 7. 24 - 125
+21 Fassung gemäss RRB vom 21. August 2024 (OS 80, 157; ABl 2024-09-06). In
+Kraft seit 1. August 2025 (ABl 2025-05-30).
+1. 10. 25 - 130
 
 13
 
@@ -675,12 +677,12 @@ Gemeindeverordnung (VGG)
 Bildung
 21
 Obligatorische Schule
-211
-Eingangsstufe
-212
-Primarstufe
-213
-Sekundarstufe
+21121
+Primarstufe 1–2 (Kindergarten)
+21221
+Primarstufe 3–8
+21321
+Sekundarstufe I
 214
 Musikschulen
 217
@@ -742,7 +744,7 @@ Medien
 Film und Kino
 Massenmedien
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 15
 
@@ -904,7 +906,7 @@ Strassen, Übriges
 Regional- und Agglomerationsverkehr
 Öffentlicher Verkehr, Übriges
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -1060,7 +1062,7 @@ Fernwärmebetrieb nichtelektrische Energie (Gemeindebetrieb)
 8730
 8731
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 19
 
@@ -1179,7 +1181,7 @@ Sachgruppe Bezeichnung
 1043.2
 1044
 1045
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 Bilanz
 Aktiven
@@ -1335,7 +1337,7 @@ Gemeindeverordnung (VGG)
 1441.1–9
 1442
 1442.0
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -1424,10 +1426,10 @@ Eigenwirtschaftsbetriebe
 Darlehen an öffentliche Sozialversicherungen
 Allgemeiner Haushalt
 Eigenwirtschaftsbetriebe
-Darlehen an öffentliche Unternehmungen
+Darlehen an öffentliche Unternehmen21
 Allgemeiner Haushalt
 Eigenwirtschaftsbetriebe
-Darlehen an private Unternehmungen
+Darlehen an private Unternehmen21
 Allgemeiner Haushalt
 Eigenwirtschaftsbetriebe
 Darlehen an private Organisationen ohne Erwerbszweck
@@ -1452,10 +1454,10 @@ Eigenwirtschaftsbetriebe
 Beteiligungen an öffentlichen Sozialversicherungen
 Allgemeiner Haushalt
 Eigenwirtschaftsbetriebe
-Beteiligungen an öffentlichen Unternehmungen
+Beteiligungen an öffentlichen Unternehmen21
 Allgemeiner Haushalt
 Eigenwirtschaftsbetriebe
-Beteiligungen an privaten Unternehmungen
+Beteiligungen an privaten Unternehmen21
 Allgemeiner Haushalt
 
 24
@@ -1464,56 +1466,6 @@ Gemeindeverordnung (VGG)
 
 1455.1–9
 1456
-
-131.11
-
-1466.0
-1466.1–9
-1467
-1467.0
-1467.1–9
-
-Eigenwirtschaftsbetriebe
-Beteiligungen an privaten Organisationen ohne Erwerbszweck
-Allgemeiner Haushalt
-Eigenwirtschaftsbetriebe
-Beteiligungen an privaten Haushalten
-Allgemeiner Haushalt
-Eigenwirtschaftsbetriebe
-Beteiligungen im Ausland
-Allgemeiner Haushalt
-Eigenwirtschaftsbetriebe
-Investitionsbeiträge
-Investitionsbeiträge an den Bund
-Allgemeiner Haushalt
-Eigenwirtschaftsbetriebe
-Investitionsbeiträge an Kantone und Konkordate
-Allgemeiner Haushalt
-Eigenwirtschaftsbetriebe
-Investitionsbeiträge an Gemeinden und Zweckverbände
-Allgemeiner Haushalt
-Eigenwirtschaftsbetriebe
-Investitionsbeiträge an öffentliche Sozialversicherungen
-Allgemeiner Haushalt
-Eigenwirtschaftsbetriebe
-Investitionsbeiträge an öffentliche Unternehmungen
-Allgemeiner Haushalt
-Eigenwirtschaftsbetriebe
-Investitionsbeiträge an private Unternehmungen
-Allgemeiner Haushalt
-Eigenwirtschaftsbetriebe
-Investitionsbeiträge an private Organisationen ohne
-Erwerbszweck
-Allgemeiner Haushalt
-Eigenwirtschaftsbetriebe
-Investitionsbeiträge an private Haushalte
-Allgemeiner Haushalt
-Eigenwirtschaftsbetriebe
-
-1. 7. 24 - 125
-
-25
-
 1456.0
 1456.1–9
 1457
@@ -1542,6 +1494,54 @@ Eigenwirtschaftsbetriebe
 1465.0
 1465.1–9
 1466
+1466.0
+1466.1–9
+1467
+1467.0
+1467.1–9
+
+1. 10. 25 - 130
+
+131.11
+
+Eigenwirtschaftsbetriebe
+Beteiligungen an privaten Organisationen ohne Erwerbszweck
+Allgemeiner Haushalt
+Eigenwirtschaftsbetriebe
+Beteiligungen an privaten Haushalten
+Allgemeiner Haushalt
+Eigenwirtschaftsbetriebe
+Beteiligungen im Ausland
+Allgemeiner Haushalt
+Eigenwirtschaftsbetriebe
+Investitionsbeiträge
+Investitionsbeiträge an den Bund
+Allgemeiner Haushalt
+Eigenwirtschaftsbetriebe
+Investitionsbeiträge an Kantone und Konkordate
+Allgemeiner Haushalt
+Eigenwirtschaftsbetriebe
+Investitionsbeiträge an Gemeinden und Zweckverbände
+Allgemeiner Haushalt
+Eigenwirtschaftsbetriebe
+Investitionsbeiträge an öffentliche Sozialversicherungen
+Allgemeiner Haushalt
+Eigenwirtschaftsbetriebe
+Investitionsbeiträge an öffentliche Unternehmen21
+Allgemeiner Haushalt
+Eigenwirtschaftsbetriebe
+Investitionsbeiträge an private Unternehmen21
+Allgemeiner Haushalt
+Eigenwirtschaftsbetriebe
+Investitionsbeiträge an private Organisationen ohne
+Erwerbszweck
+Allgemeiner Haushalt
+Eigenwirtschaftsbetriebe
+Investitionsbeiträge an private Haushalte
+Allgemeiner Haushalt
+Eigenwirtschaftsbetriebe
+
+25
 
 131.11
 
@@ -1655,7 +1655,7 @@ Gemeindeverordnung (VGG)
 2083
 2084
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -1812,7 +1812,7 @@ Gemeindeverordnung (VGG)
 3053
 3054
 3055
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -1970,7 +1970,7 @@ Gemeindeverordnung (VGG)
 3180
 3181
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -2113,7 +2113,7 @@ Gemeindeverordnung (VGG)
 3320.1
 3320.9
 3321
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -2269,7 +2269,7 @@ Gemeindeverordnung (VGG)
 3638
 3630
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -2294,13 +2294,13 @@ Ertragsanteile an den Bund
 Ertragsanteile an Kantone und Konkordate
 Ertragsanteile an Gemeinden und Zweckverbände
 Ertragsanteile an öffentliche Sozialversicherungen
-Ertragsanteile an öffentliche Unternehmungen
+Ertragsanteile an öffentliche Unternehmen21
 Entschädigungen an öffentliche Gemeinwesen
 Entschädigungen an den Bund
 Entschädigungen an Kantone und Konkordate
 Entschädigungen an Gemeinden und Zweckverbände
 Entschädigungen an öffentliche Sozialversicherungen
-Entschädigungen an öffentliche Unternehmungen
+Entschädigungen an öffentliche Unternehmen21
 Finanz- und Lastenausgleich
 Finanz- und Lastenausgleich an Kanton
 Finanzausgleichsbeiträge an Kanton
@@ -2351,9 +2351,10 @@ Gemeindeverordnung (VGG)
 Beiträge an Kantone und Konkordate
 Beiträge an Gemeinden und Zweckverbände
 Beiträge an öffentliche Sozialversicherungen
-Beiträge an öffentliche Unternehmungen
-Beiträge an private Unternehmungen
-Prämienverbilligungen: Beiträge an private Unternehmungen
+Beiträge an öffentliche Unternehmen21
+Beiträge an private Unternehmen21
+Prämienverbilligungen: Beiträge an private
+Unternehmen21
 Beiträge an obligatorische Krankenpflegeversicherung
 (Krankenkassen) für Sozialhilfebeziehende
 Beiträge an private Organisationen ohne Erwerbszweck
@@ -2413,7 +2414,7 @@ Gemeindeverordnung (VGG)
 366015
 3660.0
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -2440,9 +2441,9 @@ Zweckverbänden
 Wertberichtigungen Beteiligungen VV an öffentlichen
 Sozialversicherungen
 Wertberichtigungen Beteiligungen VV an öffentlichen
-Unternehmungen
+Unternehmen21
 Wertberichtigungen Beteiligungen VV an privaten
-Unternehmungen
+Unternehmen21
 Wertberichtigungen Beteiligungen VV an privaten
 Organisationen ohne Erwerbszweck
 Wertberichtigungen Beteiligungen VV an privaten
@@ -2489,9 +2490,9 @@ an Gemeinden und Zweckverbände
 Planmässige Abschreibungen Investitionsbeiträge
 an öffentliche Sozialversicherungen
 Planmässige Abschreibungen Investitionsbeiträge
-an öffentliche Unternehmungen
+an öffentliche Unternehmen21
 Planmässige Abschreibungen Investitionsbeiträge
-an private Unternehmungen
+an private Unternehmen21
 Planmässige Abschreibungen Investitionsbeiträge
 an private Organisationen ohne Erwerbszweck
 Planmässige Abschreibungen Investitionsbeiträge
@@ -2508,9 +2509,9 @@ an Gemeinden und Zweckverbände
 Ausserplanmässige Abschreibungen Investitionsbeiträge
 an öffentliche Sozialversicherungen
 Ausserplanmässige Abschreibungen Investitionsbeiträge
-an öffentliche Unternehmungen
+an öffentliche Unternehmen21
 Ausserplanmässige Abschreibungen Investitionsbeiträge
-an private Unternehmungen
+an private Unternehmen21
 Ausserplanmässige Abschreibungen Investitionsbeiträge
 an private Organisationen ohne Erwerbszweck
 Ausserplanmässige Abschreibungen Investitionsbeiträge
@@ -2556,7 +2557,7 @@ Gemeindeverordnung (VGG)
 3950
 398
 3980
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -2565,8 +2566,8 @@ Durchlaufende Beiträge an den Bund
 Durchlaufende Beiträge an Kantone und Konkordate
 Durchlaufende Beiträge an Gemeinden und Zweckverbände
 Durchlaufende Beiträge an öffentliche Sozialversicherungen
-Durchlaufende Beiträge an öffentliche Unternehmungen
-Durchlaufende Beiträge an private Unternehmungen
+Durchlaufende Beiträge an öffentliche Unternehmen21
+Durchlaufende Beiträge an private Unternehmen21
 Durchlaufende Beiträge an private Organisationen ohne
 Erwerbszweck
 Durchlaufende Beiträge an private Haushalte
@@ -2710,7 +2711,7 @@ Gemeindeverordnung (VGG)
 423
 4230
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -2852,7 +2853,7 @@ Gemeindeverordnung (VGG)
 440
 4400
 4401
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -3000,23 +3001,23 @@ Gemeindeverordnung (VGG)
 46011
 4600
 4600.5
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
 Finanzertrag aus Darlehen und Beteiligungen des
 Verwaltungsvermögens
 Erträge aus Darlehen VV
-Erträge aus Beteiligungen VV ohne öffentliche Unternehmungen
-Finanzertrag von öffentlichen Unternehmungen (VV)
+Erträge aus Beteiligungen VV ohne öffentliche Unternehmen21
+Finanzertrag von öffentlichen Unternehmen21 (VV)
 Öffentliche Betriebe des Bundes
 Öffentliche Unternehmen der Kantone mit öffentlichrechtlicher Rechtsform, Konkordate
 Zweckverbände, selbstständige und unselbstständige
 Gemeindebetriebe
 Öffentliche Unternehmen als Aktiengesellschaft oder
 andere privatrechtliche Organisationsform
-Öffentliche Unternehmungen im Ausland
-Übrige öffentliche Unternehmungen
+Öffentliche Unternehmen21 im Ausland
+Übrige öffentliche Unternehmen21
 Liegenschaftenertrag Verwaltungsvermögen
 Pacht- und Mietzinse Liegenschaften VV
 Vergütung Dienstwohnungen VV
@@ -3086,13 +3087,13 @@ Anteil an kantonalen Gebühren
 Anteil an übrigen kantonalen Erträgen
 Anteil an Erträgen von Gemeinden und Zweckverbänden
 Anteil an Erträgen öffentlicher Sozialversicherungsanstalten
-Anteil an Erträgen öffentlicher Unternehmungen
+Anteil an Erträgen öffentlicher Unternehmen21
 Entschädigungen von öffentlichen Gemeinwesen
 Entschädigungen vom Bund
 Entschädigungen von Kantonen und Konkordaten
 Entschädigungen von Gemeinden und Zweckverbänden
 Entschädigungen von öffentlichen Sozialversicherungen
-Entschädigungen von öffentlichen Unternehmungen
+Entschädigungen von öffentlichen Unternehmen21
 Finanz- und Lastenausgleich
 Finanz- und Lastenausgleich vom Kanton
 Finanzausgleichsbeiträge vom Kanton
@@ -3142,15 +3143,15 @@ Gemeindeverordnung (VGG)
 4637.2814
 4637.2914
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
 Kostenerstattungen von Gemeinden für ausländische
 Staatsangehörige mit vollem Kostenersatz
 Beiträge von öffentlichen Sozialversicherungen
-Beiträge von öffentlichen Unternehmungen
-Beiträge von privaten Unternehmungen
+Beiträge von öffentlichen Unternehmen21
+Beiträge von privaten Unternehmen21
 Beiträge von privaten Organisationen ohne Erwerbszweck
 Beiträge von privaten Haushalten
 Prämienverbilligungen: Rückerstattungen Dritter
@@ -3214,6 +3215,7 @@ bezogene Leistungen)
 489
 4892
 4893
+4894
 48
 
 Gemeindeverordnung (VGG)
@@ -3238,8 +3240,8 @@ Durchlaufende Beiträge vom Bund
 Durchlaufende Beiträge von Kantonen und Konkordaten
 Durchlaufende Beiträge von Gemeinden und Zweckverbänden
 Durchlaufende Beiträge von öffentlichen Sozialversicherungen
-Durchlaufende Beiträge von öffentlichen Unternehmungen
-Durchlaufende Beiträge von privaten Unternehmungen
+Durchlaufende Beiträge von öffentlichen Unternehmen21
+Durchlaufende Beiträge von privaten Unternehmen21
 Durchlaufende Beiträge von privaten Organisationen
 ohne Erwerbszweck
 Durchlaufende Beiträge von privaten Haushalten
@@ -3248,10 +3250,10 @@ Ausserordentlicher Ertrag
 Entnahmen aus dem Eigenkapital
 Entnahmen aus Rücklagen der Globalbudgetbereiche
 Entnahmen aus Vorfinanzierungen des EK
+Entnahmen aus finanzpolitischer Reserve
 
 Gemeindeverordnung (VGG)
 
-4894
 49
 490
 4900
@@ -3267,7 +3269,6 @@ Gemeindeverordnung (VGG)
 499
 4990
 
-Entnahmen aus finanzpolitischer Reserve
 Interne Verrechnungen
 Material- und Warenbezüge
 Interne Verrechnung von Material- und Warenbezügen
@@ -3300,6 +3301,7 @@ Interne Übertragungen
 504
 5040
 505
+5050
 
 Investitionsrechnung Verwaltungsvermögen
 Investitionsausgaben
@@ -3315,6 +3317,7 @@ Wasserbau
 Hochbauten
 Hochbauten
 Waldungen
+Waldungen
 
 493
 4930
@@ -3323,12 +3326,11 @@ Waldungen
 495
 4950
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 49
 
 131.11
-5050
 506
 5060
 509
@@ -3361,11 +3363,11 @@ Waldungen
 540
 5400
 541
+5410
 50
 
 Gemeindeverordnung (VGG)
 
-Waldungen
 Mobilien
 Mobilien
 Übrige Sachanlagen
@@ -3403,10 +3405,10 @@ Darlehen
 Bund
 Darlehen an den Bund
 Kantone und Konkordate
+Darlehen an Kantone und Konkordate
 
 Gemeindeverordnung (VGG)
 
-5410
 542
 5420
 543
@@ -3442,19 +3444,19 @@ Gemeindeverordnung (VGG)
 5580
 56
 560
-1. 7. 24 - 125
+5600
+1. 10. 25 - 130
 
 131.11
 
-Darlehen an Kantone und Konkordate
 Gemeinden und Zweckverbände
 Darlehen an Gemeinden und Zweckverbände
 Öffentliche Sozialversicherungen
 Darlehen an öffentliche Sozialversicherungen
-Öffentliche Unternehmungen
-Darlehen an öffentliche Unternehmungen
-Private Unternehmungen
-Darlehen an private Unternehmungen
+Öffentliche Unternehmen21
+Darlehen an öffentliche Unternehmen21
+Private Unternehmen21
+Darlehen an private Unternehmen21
 Private Organisationen ohne Erwerbszweck
 Darlehen an private Organisationen ohne Erwerbszweck
 Private Haushalte
@@ -3470,10 +3472,10 @@ Gemeinden und Zweckverbände
 Beteiligungen an Gemeinden und Zweckverbänden
 Öffentliche Sozialversicherungen
 Beteiligungen an öffentlichen Sozialversicherungen
-Öffentliche Unternehmungen
-Beteiligungen an öffentlichen Unternehmungen
-Private Unternehmungen
-Beteiligungen an privaten Unternehmungen
+Öffentliche Unternehmen21
+Beteiligungen an öffentlichen Unternehmen21
+Private Unternehmen21
+Beteiligungen an privaten Unternehmen21
 Private Organisationen ohne Erwerbszweck
 Beteiligungen an privaten Organisationen ohne Erwerbszweck
 Private Haushalte
@@ -3482,10 +3484,10 @@ Ausland
 Beteiligungen im Ausland
 Eigene Investitionsbeiträge
 Bund
+Investitionsbeiträge an den Bund
 51
 
 131.11
-5600
 561
 5610
 562
@@ -3521,17 +3523,16 @@ Bund
 
 Gemeindeverordnung (VGG)
 
-Investitionsbeiträge an den Bund
 Kantone und Konkordate
 Investitionsbeiträge an Kantone und Konkordate
 Gemeinden und Zweckverbände
 Investitionsbeiträge an Gemeinden und Zweckverbände
 Öffentliche Sozialversicherungen
 Investitionsbeiträge an öffentliche Sozialversicherungen
-Öffentliche Unternehmungen
-Investitionsbeiträge an öffentliche Unternehmungen
-Private Unternehmungen
-Investitionsbeiträge an private Unternehmungen
+Öffentliche Unternehmen21
+Investitionsbeiträge an öffentliche Unternehmen21
+Private Unternehmen21
+Investitionsbeiträge an private Unternehmen21
 Private Organisationen ohne Erwerbszweck
 Investitionsbeiträge an private Organisationen ohne
 Erwerbszweck
@@ -3550,10 +3551,10 @@ Durchlaufende Investitionsbeiträge an Gemeinden
 und Zweckverbände
 Öffentliche Sozialversicherungen
 Durchlaufende Investitionsbeiträge an öffentliche Sozialversicherungen
-Öffentliche Unternehmungen
-Durchlaufende Investitionsbeiträge an öffentliche Unternehmungen
-Private Unternehmungen
-Durchlaufende Investitionsbeiträge an private Unternehmungen
+Öffentliche Unternehmen21
+Durchlaufende Investitionsbeiträge an öffentliche Unternehmen21
+Private Unternehmen21
+Durchlaufende Investitionsbeiträge an private Unternehmen21
 Private Organisationen ohne Erwerbszweck
 
 Gemeindeverordnung (VGG)
@@ -3592,7 +3593,7 @@ Gemeindeverordnung (VGG)
 612
 6120
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -3701,10 +3702,10 @@ Gemeinden und Zweckverbände
 Investitionsbeiträge von Gemeinden und Zweckverbänden
 Öffentliche Sozialversicherungen
 Investitionsbeiträge von öffentlichen Sozialversicherungen
-Öffentliche Unternehmungen
-Investitionsbeiträge von öffentlichen Unternehmungen
-Private Unternehmungen
-Investitionsbeiträge von privaten Unternehmungen
+Öffentliche Unternehmen21
+Investitionsbeiträge von öffentlichen Unternehmen21
+Private Unternehmen21
+Investitionsbeiträge von privaten Unternehmen21
 
 Gemeindeverordnung (VGG)
 
@@ -3740,7 +3741,7 @@ Gemeindeverordnung (VGG)
 651
 6510
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -3761,10 +3762,10 @@ Gemeinden und Zweckverbände
 Rückzahlung von Darlehen an Gemeinden und Zweckverbände
 Öffentliche Sozialversicherungen
 Rückzahlung von Darlehen an öffentliche Sozialversicherungen
-Öffentliche Unternehmungen
-Rückzahlung von Darlehen an öffentliche Unternehmungen
-Private Unternehmungen
-Rückzahlung von Darlehen an private Unternehmungen
+Öffentliche Unternehmen21
+Rückzahlung von Darlehen an öffentliche Unternehmen21
+Private Unternehmen21
+Rückzahlung von Darlehen an private Unternehmen21
 Private Organisationen ohne Erwerbszweck
 Rückzahlung von Darlehen an private Organisationen
 ohne Erwerbszweck
@@ -3819,10 +3820,10 @@ Gemeinden und Zweckverbände
 Zweckverbänden ins FV
 Öffentliche Sozialversicherungen
 Übertragung von Beteiligungen an öffentlichen Sozialversicherungen ins FV
-Öffentliche Unternehmungen
-Übertragung von Beteiligungen an öffentlichen Unternehmungen ins FV
-Private Unternehmungen
-Übertragung von Beteiligungen an privaten Unternehmungen ins FV
+Öffentliche Unternehmen21
+Übertragung von Beteiligungen an öffentlichen Unternehmen21 ins FV
+Private Unternehmen21
+Übertragung von Beteiligungen an privaten Unternehmen21 ins FV
 Private Organisationen ohne Erwerbszweck
 Übertragung von Beteiligungen an privaten Organisationen ohne Erwerbszweck ins FV
 Private Haushalte
@@ -3842,11 +3843,11 @@ Zweckverbände
 Öffentliche Sozialversicherungen
 Rückzahlung von Investitionsbeiträgen an öffentliche
 Sozialversicherungen
-Öffentliche Unternehmungen
+Öffentliche Unternehmen21
 Rückzahlung von Investitionsbeiträgen an öffentliche
-Unternehmungen
-Private Unternehmungen
-Rückzahlung von Investitionsbeiträgen an private Unternehmungen
+Unternehmen21
+Private Unternehmen21
+Rückzahlung von Investitionsbeiträgen an private Unternehmen21
 
 Gemeindeverordnung (VGG)
 
@@ -3879,7 +3880,7 @@ Gemeindeverordnung (VGG)
 690
 6900
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -3901,12 +3902,12 @@ und Zweckverbänden
 Öffentliche Sozialversicherungen
 Durchlaufende Investitionsbeiträge von öffentlichen
 Sozialversicherungen
-Öffentliche Unternehmungen
+Öffentliche Unternehmen21
 Durchlaufende Investitionsbeiträge von öffentlichen
-Unternehmungen
-Private Unternehmungen
+Unternehmen21
+Private Unternehmen21
 Durchlaufende Investitionsbeiträge von privaten
-Unternehmungen
+Unternehmen21
 Private Organisationen ohne Erwerbszweck
 Durchlaufende Investitionsbeiträge von privaten Organisationen ohne Erwerbszweck
 Private Haushalte
@@ -4021,7 +4022,7 @@ Gemeindeverordnung (VGG)
 8217
 820
 8200
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -4139,7 +4140,7 @@ Gemeindeverordnung (VGG)
 9000
 9001
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 131.11
 
@@ -4225,7 +4226,7 @@ Eigenkapitalquote (in %) =
 (299 + 294 + 2961) × 100
 2 – 209 – 290 – 291 – 292 – 293
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 63
 
@@ -4290,7 +4291,7 @@ Einwohnerbestand
 Der Einwohnerbestand richtet sich nach der Einwohnerzahl gemäss § 8 lit. e des Finanzausgleichsgesetzes vom 12. Juli 20104 und § 1
 FAV5.
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 65
 
@@ -4449,7 +4450,7 @@ BKP-Nr. 9)
 BKP = Baukostenplan
 WBFV = Wohnbauförderungsverordnung vom 1. Juni 2005
 
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 67
 
@@ -4582,7 +4583,7 @@ H+ Die Spitäler der Schweiz
 Betriebliches Rechnungswesen im Spital
 
 * Einsehbar beim Gemeindeamt des Kantons Zürich.
-1. 7. 24 - 125
+1. 10. 25 - 130
 
 69
 
