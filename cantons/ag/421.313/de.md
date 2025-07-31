@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254016/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254720/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. Juli 2025)
+Vom 27. Juni 2012 (Stand 1. August 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -138,11 +138,14 @@ könnte. Sie gehen sorgsam mit Ausstattung und Material um.
 a)
 Alkohol, Raucherwaren und andere Suchtmittel in die Schulanlagen und an
 schulische Anlässe mitzubringen und dort zu konsumieren,
-b)
-Waffen und Waffenattrappen in die Schulanlagen oder an schulische Anlässe
-mitzubringen.
+b) * Waffen und Waffenattrappen in die Schulanlagen oder an schulische Anlässe
+mitzubringen,
+c) * private elektronische Geräte zu den Unterrichtszeiten, einschliesslich Pausen,
+in den Schulanlagen oder an schulischen Anlässen zu benutzen.
 3 Der Gemeinderat kann eine Schulordnung erlassen, die weitere allgemeine Weisungen zum Verhalten im Schulhaus, auf dem Schulareal und bei schulischen Anlässen
 auch ausserhalb der Schule enthält. *
+4 Die Lehrpersonen erlauben den Gebrauch privater elektronischer Geräte für einzelne
+Unterrichtssequenzen zur Umsetzung des Lehrplans sowie aus wichtigen persönlichen, insbesondere gesundheitlichen Gründen. *
 § 13
 Urlaub *
 1 Der Gemeinderat beurlaubt auf entsprechendes Gesuch hin Schülerinnen und Schüler vom Unterrichtsbesuch. Er berücksichtigt dabei einerseits den Grundsatz der
@@ -154,18 +157,18 @@ b)
 besondere Anlässe im persönlichen Umfeld der Schülerinnen und Schüler,
 c)
 hohe religiöse Feiertage oder entsprechende besondere Anlässe,
+
+4
+
+421.313
 d)
+
 Vorbereitung und aktive Teilnahme an bedeutenden wissenschaftlichen, kulturellen und sportlichen Anlässen,
 e) * aussergewöhnlicher Förderbedarf von besonderen Begabungen,
 f)
 Schnupperlehren und ähnliche Anlässe für die Berufsvorbereitung.
 3…*
-
-4
-
-421.313
 4 Auf Gesuche, mit denen ein Urlaub von mehr als 30 Unterrichtstagen beantragt wird,
-
 darf nur eingetreten werden, wenn vorab für die betreffende Zeit eine Unterrichtsplanung mit Lerninhalten gemäss dem geltenden Lehrplan vorgelegt wird. *
 § 14
 Dispensation *
@@ -198,17 +201,15 @@ Schulgesetzes zusammengefasst bezogen werden dürfen,
 b)
 bei besonderen Schulanlässen oder an Prüfungstagen keine freien Schulhalbtage bezogen werden dürfen.
 2 Die Eltern teilen den Bezug mindestens zwei Schultage davor der Schulleitung mit.
+5
+
+421.313
 § 17
 Schulausschluss
 1 Der Gemeinderat hat dem BKS im Zeitpunkt eines geplanten Schulausschlusses
 Meldung zu erstatten und demselben die Akten über die Schülerin beziehungsweise
 den Schüler zur Einsichtnahme zur Verfügung zu stellen. *
-5
-
-421.313
-2 Der Entscheid über den Schulausschluss muss zusätzlich zu den sich aus der Ver-
-
-waltungsverfahrensgesetzgebung ergebenden Vorgaben folgende Angaben enthalten:
+2 Der Entscheid über den Schulausschluss muss zusätzlich zu den sich aus der Verwaltungsverfahrensgesetzgebung ergebenden Vorgaben folgende Angaben enthalten:
 a)
 Vorkommnisse,
 b)
@@ -240,8 +241,6 @@ Schulleitung hat in der Regel den Vorsitz.
 § 2 Abs. 1 der Verordnung über die Qualitätssicherung der Volksschule (V QS) vom
 7. April 2021 3) beteiligt, bespricht zusammen mit der Schulleitung alle weiteren Geschäfte, die für die gesamte Schule von Bedeutung sind und hat ein Antragsrecht an
 Schulleitung und Gemeinderat.
-3 Die Schulleitung unterbreitet dem Gemeinderat regelmässig die Anliegen der Konferenz der Lehrpersonen. Bei Meinungsdifferenzen zwischen Schulleitung und der
-Konferenz der Lehrpersonen hat diese das Recht, ihre Anliegen direkt durch eine Vertretung in der Sitzung des Gemeinderats einbringen zu lassen.
 
 3)
 
@@ -250,6 +249,11 @@ Konferenz der Lehrpersonen hat diese das Recht, ihre Anliegen direkt durch eine 
 SAR 401.116
 
 421.313
+3 Die Schulleitung unterbreitet dem Gemeinderat regelmässig die Anliegen der Kon-
+
+ferenz der Lehrpersonen. Bei Meinungsdifferenzen zwischen Schulleitung und der
+Konferenz der Lehrpersonen hat diese das Recht, ihre Anliegen direkt durch eine Vertretung in der Sitzung des Gemeinderats einbringen zu lassen.
+
 2.4. Eltern
 § 21
 Orientierung und Information
@@ -279,9 +283,6 @@ c)
 unter geeigneten Bedingungen die Hausaufgaben erledigen können.
 2 Sie unterstützen und verstärken die Bildungs- und Erziehungsbestrebungen der
 Schule, arbeiten mit den Lehrpersonen, der Schulleitung und dem Gemeinderat zusammen und verhalten sich kooperativ. *
-§ 25
-Absenzen der Lehrperson
-1 Bei Absenzen von Lehrpersonen dürfen Schülerinnen und Schüler nur unter vorgehender Information der Eltern vorzeitig nach Hause geschickt werden.
 
 4)
 
@@ -290,6 +291,10 @@ SR 210
 7
 
 421.313
+§ 25
+Absenzen der Lehrperson
+1 Bei Absenzen von Lehrpersonen dürfen Schülerinnen und Schüler nur unter vorgehender Information der Eltern vorzeitig nach Hause geschickt werden.
+
 2.5. Kantonale Leistungstests
 § 26
 Durchführung und Verwendungszweck
@@ -309,7 +314,8 @@ Information der Lehrperson, der Schülerin oder des Schülers und der Eltern
 1 Die Lehrperson erhält die individuellen Testergebnisse der einzelnen Schülerinnen
 und Schüler ihrer Klasse, die Testergebnisse ihrer Klasse sowie die anonymisierten
 Testergebnisse aller anderen teilnehmenden Klassen desselben Schuljahrs.
-2 Die Lehrperson teilt den Schülerinnen und Schülern und deren Eltern die individuellen Testergebnisse in geeigneter Form mit.
+2
+Die Lehrperson teilt den Schülerinnen und Schülern und deren Eltern die individuellen Testergebnisse in geeigneter Form mit.
 § 28
 Information der Schulleitung
 1 Die Schulleitung erhält die Testergebnisse der Klassen ihrer Schule, das Gesamtergebnis ihrer Schule und die anonymisierten Testergebnisse der anderen teilnehmenden Schulen.
@@ -323,7 +329,6 @@ Information des Gemeinderats *
 Information des zuständigen Departements
 1 Das BKS erhält die anonymisierten Testergebnisse aller teilnehmenden Klassen sowie aller teilnehmenden Schulen und informiert die Öffentlichkeit in angemessener
 Weise.
-
 8
 
 421.313
@@ -887,6 +892,9 @@ Beschluss
 27.03.2024
 18.09.2024
 07.05.2025
+21.05.2025
+21.05.2025
+21.05.2025
 
 Inkrafttreten
 01.08.2019
@@ -938,6 +946,9 @@ Inkrafttreten
 01.05.2024
 01.11.2024
 01.07.2025
+01.08.2025
+01.08.2025
+01.08.2025
 
 Element
 § 34 Abs. 1, lit. c)
@@ -989,6 +1000,9 @@ Anhang 5
 § 18
 Anhang 5
 Anhang 5
+§ 12 Abs. 2, lit. b)
+§ 12 Abs. 2, lit. c)
+§ 12 Abs. 4
 
 Änderung
 geändert
@@ -1040,6 +1054,9 @@ Inhalt geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2018/7-18
@@ -1091,6 +1108,9 @@ AGS Fundstelle
 2024/03-12
 2024/08-09
 2025/04-11
+2025/04-13
+2025/04-13
+2025/04-13
 
 15
 
@@ -1118,7 +1138,10 @@ Erlass
 § 7 Abs. 1
 § 9 Abs. 2
 § 9 Abs. 3
+§ 12 Abs. 2, lit. b)
+§ 12 Abs. 2, lit. c)
 § 12 Abs. 3
+§ 12 Abs. 4
 § 13
 § 13 Abs. 1
 § 13 Abs. 1
@@ -1158,9 +1181,6 @@ Titel 2.6.
 § 32a Abs. 3
 § 32b
 § 32c
-§ 32d
-§ 34 Abs. 1
-§ 34 Abs. 1, lit. abis)
 
 16
 
@@ -1186,7 +1206,10 @@ Beschluss
 07.04.2021
 07.04.2021
 14.09.2016
+21.05.2025
+21.05.2025
 07.04.2021
+21.05.2025
 26.10.2016
 26.10.2016
 07.04.2021
@@ -1226,9 +1249,6 @@ Beschluss
 07.04.2021
 02.07.2014
 02.07.2014
-02.07.2014
-07.04.2021
-07.11.2018
 
 Inkrafttreten
 01.08.2013
@@ -1252,7 +1272,10 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.08.2017
+01.08.2025
+01.08.2025
 01.01.2022
+01.08.2025
 01.01.2017
 01.01.2017
 01.01.2022
@@ -1292,9 +1315,6 @@ Inkrafttreten
 01.01.2022
 01.08.2015
 01.08.2015
-01.08.2015
-01.01.2022
-01.08.2019
 
 Änderung
 Erstfassung
@@ -1319,6 +1339,9 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -1357,9 +1380,6 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
-eingefügt
-eingefügt
-geändert
 eingefügt
 
 AGS Fundstelle
@@ -1384,7 +1404,10 @@ AGS Fundstelle
 2021/12-18
 2021/12-18
 2017/5-09
+2025/04-13
+2025/04-13
 2021/12-18
+2025/04-13
 2016/7-30
 2016/7-30
 2021/12-18
@@ -1424,12 +1447,12 @@ AGS Fundstelle
 2021/12-18
 2015/3-03
 2015/3-03
-2015/3-03
-2021/12-18
-2018/7-18
 
 421.313
 Element
+§ 32d
+§ 34 Abs. 1
+§ 34 Abs. 1, lit. abis)
 § 34 Abs. 1, lit. ater)
 § 34 Abs. 1, lit. c)
 § 34 Abs. 1, lit. cbis)
@@ -1481,6 +1504,9 @@ Anhang 5
 Anhang 5
 
 Beschluss
+02.07.2014
+07.04.2021
+07.11.2018
 07.11.2018
 07.11.2018
 07.11.2018
@@ -1532,6 +1558,9 @@ Beschluss
 07.05.2025
 
 Inkrafttreten
+01.08.2015
+01.01.2022
+01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -1586,6 +1615,9 @@ Inkrafttreten
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1634,6 +1666,9 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2015/3-03
+2021/12-18
+2018/7-18
 2018/7-18
 2018/7-18
 2018/7-18
