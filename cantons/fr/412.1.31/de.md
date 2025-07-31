@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.31/versions/7295/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.31/versions/8206/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Maturitätsprüfungen
 
 (MPR)
 
-vom 17.09.2001 (Fassung in Kraft getreten am 01.02.2022)
+vom 17.09.2001 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -108,15 +108,15 @@ beschliesst:
 
 <sup>1</sup> Die Prüfungskandidatin oder der Prüfungskandidat muss sich im Prüfungsjahr bis zum 15. Februar bei der Direktion seines Kollegiums mit dem kantonalen Formular anmelden.
 
-###### Art. 12 Ordentliche Prüfungen – Anmeldegebühr
+###### Art. 12 Ordentliche Prüfungen – Prüfungsgebühr
 
-<sup>1</sup> Die Kandidatinnen oder die Kandidaten müssen die Anmeldegebühr vor Prüfungsbeginn beim Sekretariat ihres Kollegiums einzahlen.
+<sup>1</sup> Die Kandidatinnen oder die Kandidaten müssen die Prüfungsgebühr vor Prüfungsbeginn beim Sekretariat ihres Kollegiums einzahlen.
 
 ###### Art. 13 Ordentliche Prüfungen – Rücktritt von der Anmeldung und Rückerstattung der Anmeldegebühr
 
 <sup>1</sup> Eine Anmeldung kann spätestens bis vor Beginn der schriftlichen Prüfungen mit einer schriftlichen Erklärung an die Präsidentin oder den Präsidenten der Prüfungskommission zurückgezogen werden.
 
-<sup>2</sup> Die Anmeldegebühr wird zurückerstattet, wenn der Rückzug mehr als acht Tage vor Prüfungsbeginn erfolgte und in den anderen Fällen, wenn die Kandidatin oder der Kandidat einen stichhaltigen Grund für den Rückzug nach dieser Frist geltend machen kann.
+<sup>2</sup> …
 
 ###### Art. 14 Vorgezogene mündliche Prüfungen
 
@@ -350,13 +350,13 @@ beschliesst:
 
 <sup>1</sup> Gegen die Verweigerung des Ausweises und den Ausschluss von den Prüfungen kann innert fünf Tagen nach Mitteilung der Resultate bei der Präsidentin oder beim Präsidenten der Prüfungskommission Einsprache erhoben werden. Diese Einsprache muss schriftlich erfolgen und begründet werden.
 
-<sup>2</sup> Abgesehen von besonderen Umständen, die der Einsprecherin oder dem Einsprecher mitgeteilt werden müssen, erlässt der Prüfungsausschuss innerhalb von zwanzig Tagen, nachdem er die beteiligten Examinatorinnen und Examinatoren und Expertinnen und Experten angehört hat, einen neuen Entscheid.
+<sup>2</sup> Abgesehen von besonderen Umständen, die der Einsprecherin oder dem Einsprecher mitgeteilt werden müssen, fällt die Präsidentin oder der Präsident der Prüfungskommission innerhalb von 20 Tagen einen neuen Entscheid und hört vorgängig die beteiligten Examinatorinnen und Examinatoren sowie Expertinnen und Experten an.
 
 <sup>3</sup> …
 
 ###### Art. 42 Rechtsmittel – Beschwerde
 
-<sup>1</sup> Gegen den Einspracheentscheid des Prüfungsausschusses kann innert 10 Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden. Die Direktion entscheidet unter Vorbehalt der Beschwerde an das Kantonsgericht.
+<sup>1</sup> Gegen den Einspracheentscheid der Präsidentin oder des Präsidenten der Prüfungskommission kann innert zehn Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden. Die Direktion entscheidet unter Vorbehalt der Beschwerde an das Kantonsgericht.
 
 ###### Art. 43 Amtliche Urkunden
 
@@ -429,6 +429,11 @@ BL/AGS 2001 f 380 / d 384
 | 26.05.2021 | Art. 8 | aufgehoben | 01.08.2021 | 2021_056 |
 | 26.05.2021 | Art. 9 | aufgehoben | 01.08.2021 | 2021_056 |
 | 04.03.2022 | Art. 1 Abs. 3 | geändert | 01.02.2022 | 2022_026 |
+| 23.06.2025 | Art. 12 | Titel geändert | 01.08.2025 | 2025_044 |
+| 23.06.2025 | Art. 12 Abs. 1 | geändert | 01.08.2025 | 2025_044 |
+| 23.06.2025 | Art. 13 Abs. 2 | aufgehoben | 01.08.2025 | 2025_044 |
+| 23.06.2025 | Art. 41 Abs. 2 | geändert | 01.08.2025 | 2025_044 |
+| 23.06.2025 | Art. 42 Abs. 1 | geändert | 01.08.2025 | 2025_044 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -443,6 +448,9 @@ BL/AGS 2001 f 380 / d 384
 | Art. 8 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 9 | geändert | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 9 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 12 | Titel geändert | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 12 Abs. 1 | geändert | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 13 Abs. 2 | aufgehoben | 23.06.2025 | 01.08.2025 | 2025_044 |
 | Abschnitt 3 | geändert | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 17 | geändert | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 18 | geändert | 20.01.2004 | 01.01.2004 | 2004_014 |
@@ -467,7 +475,9 @@ BL/AGS 2001 f 380 / d 384
 | Art. 41 | geändert | 20.01.2004 | 01.01.2003 | 2004_014 |
 | Art. 41 | geändert | 03.11.2008 | 01.01.2009 | 2008_123 |
 | Art. 41 | geändert | 13.06.2017 | 01.08.2017 | 2017_047 |
+| Art. 41 Abs. 2 | geändert | 23.06.2025 | 01.08.2025 | 2025_044 |
 | Art. 42 | geändert | 20.01.2004 | 01.01.2003 | 2004_014 |
 | Art. 42 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 42 Abs. 1 | geändert | 23.06.2025 | 01.08.2025 | 2025_044 |
 | Art. 48 | aufgehoben | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 48a | eingefügt | 09.12.2009 | 01.01.2010 | 2009_135 |
