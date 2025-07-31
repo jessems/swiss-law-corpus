@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.115"
 title: "Verordnung über die Verwendung der Mittel des Swisslos-Fonds"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/3251/show_as_json"
+version: "2025-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/3820/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Verwendung der Mittel des Swisslos-Fonds \*
 
 (Swisslos-Fonds-Verordnung, SLFV)
 
-Vom 13.09.1999 (Stand 01.01.2023)
+Vom 13.09.1999 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -43,7 +43,7 @@ beschliesst:
 - d) \* für den Natur- und Umweltschutz;
 - e) \* für die Katastrophenhilfe, die humanitäre Hilfe und für Vorhaben der Entwicklungszusammenarbeit;
 - f) \* für wissenschaftliche und für soziale Vorhaben von allgemeinem Interesse;
-- g) \* zur subsidiären Abfederung der durch die Bekämpfung des Coronavirus (COVID-19) entstandenen finanziellen Schäden von natürlichen und juristischen Personen, die gemeinnützigen und wohltätigen Zwecken dienende Vorhaben realisieren und die grundsätzlich die übrigen Voraussetzungen dieser Verordnung erfüllen.
+- g) \* …
 
 ###### § 3 Grundsätze für die Ausrichtung von Beiträgen
 
@@ -138,7 +138,7 @@ beschliesst:
 
 ###### § 11 Zuständigkeit des BKS \*
 
-<sup>1</sup> Das BKS \*
+<sup>1</sup> Das BKS verwaltet den Swisslos-Fonds und \*
 
 - a) \* entscheidet über die Ausrichtung von Beiträgen bis Fr. 20'000.– im Einzelfall;
 - b) \* stellt dem Regierungsrat Antrag um Ausrichtung von Beiträgen über Fr. 20'000.– im Einzelfall; bei Beiträgen bis Fr. 250'000.– im Einzelfall kann dies mittels Sammelvortrag erfolgen;
@@ -146,21 +146,18 @@ beschliesst:
 - d) \* prüft die Abrechnungen, legt die definitive Beitragshöhe für Fälle gemäss den §§ 6 Abs. 3 und 7 Abs. 2 fest und veranlasst die Auszahlung der bewilligten Beiträge;
 - e) \* weist ungenügend dokumentierte Gesuche zur Vervollständigung an die Gesuchstellenden zurück;
 - f) \* lehnt Gesuche, welche die lotterierechtlichen Vorgaben nicht erfüllen, ab;
-- g) \* holt bei den betroffenen Departementen oder der Staatskanzlei eine Stellungnahme ein.
+- g) \* holt bei den betroffenen Departementen oder der Staatskanzlei eine Stellungnahme ein;
+- h) \* stellt dem Regierungsrat Antrag über die Festlegung der Jahresschwerpunkte und des Rahmenbudgets;
+- i) \* legt jeweils zum Jahresbeginn dem Regierungsrat eine Gesamtübersicht über die geplanten Erträge und Aufwendungen sowie über die hängigen Verpflichtungen vor;
+- j) \* erstellt die Jahresrechnung, lässt sie durch die Finanzkontrolle prüfen und unterbreitet sie dem Regierungsrat zusammen mit dem Jahresbericht zur Genehmigung.
 
 <sup>2</sup> In begründeten Einzelfällen, namentlich bei Differenzen in der Beurteilung zwischen dem BKS und den Departementen beziehungsweise der Staatskanzlei, bei besonderer politischer Tragweite, bei besonderer Bedeutung oder in Fällen mit grosser präjudizierender Wirkung wird die Angelegenheit dem Regierungsrat zum Entscheid unterbreitet. \*
 
-###### § 12 Zuständigkeit des Departements Finanzen und Ressourcen \*
-
-<sup>1</sup> Das Departement Finanzen und Ressourcen verwaltet den Swisslos-Fonds und \*
-
-- a) stellt dem Regierungsrat Antrag über die Festlegung der Jahresschwerpunkte und des Rahmenbudgets;
-- b) \* legt jeweils zum Jahresbeginn dem Regierungsrat eine Gesamtübersicht über die geplanten Erträge und Aufwendungen sowie über die hängigen Verpflichtungen vor;
-- c) \* erstellt die Jahresrechnung, lässt sie durch die Finanzkontrolle prüfen und unterbreitet sie dem Regierungsrat zusammen mit dem Jahresbericht zur Genehmigung.
+###### § 12 \* … \*
 
 ###### § 12a \* Mitberichtsverfahren
 
-<sup>1</sup> Bei Beiträgen über Fr. 20'000.– ist ein Mitberichtsverfahren mit dem Departement Finanzen und Ressourcen sowie dem Rechtsdienst des Regierungsrats durchzuführen; bei Differenzen in der Beurteilung ist auch das jeweilige Departement beziehungsweise die Staatskanzlei in das Mitberichtsverfahren miteinzubeziehen.
+<sup>1</sup> Bei der Ausrichtung von Beiträgen über Fr. 20'000.– ist ein Mitberichtsverfahren mit dem Departement Finanzen und Ressourcen (DFR) sowie dem Rechtsdienst des Regierungsrats (RDRR) durchzuführen; bei Differenzen in der Beurteilung ist auch das jeweilige Departement beziehungsweise die Staatskanzlei in das Mitberichtsverfahren miteinzubeziehen. \*
 
 # 4. Schluss- und Übergangsbestimmungen
 
@@ -284,6 +281,14 @@ Pfirter
 | 22.12.2021 | 01.01.2023 | § 12 | Titel geändert | 2022/18-01 |
 | 22.12.2021 | 01.01.2023 | § 12a | eingefügt | 2022/18-01 |
 | 22.12.2021 | 01.01.2023 | § 14b | eingefügt | 2022/18-01 |
+| 14.05.2025 | 01.08.2025 | § 2 Abs. 2, lit. g) | aufgehoben | 2025/04-12 |
+| 14.05.2025 | 01.08.2025 | § 11 Abs. 1 | geändert | 2025/04-12 |
+| 14.05.2025 | 01.08.2025 | § 11 Abs. 1, lit. g) | geändert | 2025/04-12 |
+| 14.05.2025 | 01.08.2025 | § 11 Abs. 1, lit. h) | eingefügt | 2025/04-12 |
+| 14.05.2025 | 01.08.2025 | § 11 Abs. 1, lit. i) | eingefügt | 2025/04-12 |
+| 14.05.2025 | 01.08.2025 | § 11 Abs. 1, lit. j) | eingefügt | 2025/04-12 |
+| 14.05.2025 | 01.08.2025 | § 12 | aufgehoben | 2025/04-12 |
+| 14.05.2025 | 01.08.2025 | § 12a Abs. 1 | geändert | 2025/04-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -314,6 +319,7 @@ Pfirter
 | § 2 Abs. 2, lit. f) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 2 Abs. 2, lit. f) | 15.04.2020 | 20.04.2020 | geändert | 2020/5--10 |
 | § 2 Abs. 2, lit. g) | 15.04.2020 | 20.04.2020 | eingefügt | 2020/5--10 |
+| § 2 Abs. 2, lit. g) | 14.05.2025 | 01.08.2025 | aufgehoben | 2025/04-12 |
 | § 3 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 3 Abs. 1, lit. a) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 3 Abs. 2 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
@@ -351,6 +357,7 @@ Pfirter
 | § 11 | 22.12.2021 | 01.01.2023 | Titel geändert | 2022/18-01 |
 | § 11 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 11 Abs. 1 | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
+| § 11 Abs. 1 | 14.05.2025 | 01.08.2025 | geändert | 2025/04-12 |
 | § 11 Abs. 1, lit. a) | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
 | § 11 Abs. 1, lit. b) | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
 | § 11 Abs. 1, lit. c) | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
@@ -358,14 +365,20 @@ Pfirter
 | § 11 Abs. 1, lit. e) | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
 | § 11 Abs. 1, lit. f) | 22.12.2021 | 01.01.2023 | geändert | 2022/18-01 |
 | § 11 Abs. 1, lit. g) | 22.12.2021 | 01.01.2023 | eingefügt | 2022/18-01 |
+| § 11 Abs. 1, lit. g) | 14.05.2025 | 01.08.2025 | geändert | 2025/04-12 |
+| § 11 Abs. 1, lit. h) | 14.05.2025 | 01.08.2025 | eingefügt | 2025/04-12 |
+| § 11 Abs. 1, lit. i) | 14.05.2025 | 01.08.2025 | eingefügt | 2025/04-12 |
+| § 11 Abs. 1, lit. j) | 14.05.2025 | 01.08.2025 | eingefügt | 2025/04-12 |
 | § 11 Abs. 2 | 22.12.2021 | 01.01.2023 | eingefügt | 2022/18-01 |
 | § 12 | 23.11.2005 | 01.01.2006 | Titel geändert | 2005 S. 761 |
 | § 12 | 22.12.2021 | 01.01.2023 | Titel geändert | 2022/18-01 |
+| § 12 | 14.05.2025 | 01.08.2025 | aufgehoben | 2025/04-12 |
 | § 12 Abs. 1 | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 345 |
 | § 12 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 12 Abs. 1, lit. b) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
 | § 12 Abs. 1, lit. c) | 29.06.2005 | 01.09.2005 | geändert | 2005 S.345 |
 | § 12a | 22.12.2021 | 01.01.2023 | eingefügt | 2022/18-01 |
+| § 12a Abs. 1 | 14.05.2025 | 01.08.2025 | geändert | 2025/04-12 |
 | § 13 Abs. 1 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 14 | 22.01.2014 | 01.03.2014 | aufgehoben | 2014/1-04 |
 | § 14a | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
