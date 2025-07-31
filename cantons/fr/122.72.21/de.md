@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2024-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/8095/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/8300/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Einreihung der Funktionen des Staatspersonals
 
-vom 29.11.2022 (Fassung in Kraft getreten am 01.12.2024)
+vom 29.11.2022 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### Art. 7 Änderung der Einreihung
 
-<sup>1</sup> Für Änderungen der Einreihung gemäss Einreihungsverzeichnis und den vom Staatsrat genehmigten Richtlinien ist das Verfahren gemäss BEFR anwendbar.
+<sup>1</sup> Für Änderungen der Einreihung gemäss Einreihungsverzeichnis und den vom Staatsrat genehmigten Richtlinien ist das Verfahren gemäss BEFR[^1] anwendbar.
 
 # A1 ANHANG 1 – Einreihung der Funktionen: Erläuterungen
 
@@ -92,7 +92,7 @@ beschliesst:
   -  Berufsfachschulen
   -  Höhere Fachschulen (HF)
   -  Fachhochschulen (HSW-FR, HSA-FR, HTA-FR, HfG-FR)
-  -  Pädagogische Hochschule Freiburg (HEP-PH FR)
+  -  …
   -  Mittelschulen
   -  Berater/innen – Schulinspektorat
   -  Konservatorium Freiburg (KF)
@@ -148,8 +148,6 @@ beschliesst:
 
 **H** Harmonisierung der obligatorischen Schule (HarmoS)
 
-**HEP-PH FR** Pädagogische Hochschule Freiburg
-
 **HES-SO//FR** Fachhochschule Westschweiz//Freiburg
 
 **HF** Höhere Fachschulen
@@ -179,8 +177,6 @@ beschliesst:
 **NDS** Nachdiplomstudium
 
 **OS** Orientierungsschule
-
-**PH** Pädagogische Hochschule
 
 **Pol SiAss** Polizeiliche Sicherheitsassistentin/Polizeilicher Sicherheitsassistent
 
@@ -523,22 +519,11 @@ beschliesst:
 | 3 40 130 | Dozent/in FH | 25 |  |
 | 3 40 150 | Assistenzprofessor/in FH | 25 |  |
 | 3 40 170 | Assoziierte Professorin/Assoziierter Professor FH | 26–27 |  |
-| 3 40 190 | Ordentliche Professorin/Ordentlicher Professor FH | 28 + Entschädigung[^1] |  |
+| 3 40 190 | Ordentliche Professorin/Ordentlicher Professor FH | 28 + Entschädigung[^2] |  |
 
-### 3 45 Pädagogische Hochschule Freiburg (HEP-PH FR)
+### 3 45 …
 
-###### Art. A2-19
-
-<sup>1</sup> Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Pädagogische Hochschule Freiburg (HEP-PH-FR)»:
-
-| Kodierungen | Funktionen | Klassen | Status |
-|---|---|---|---|
-| 3 45 080 | Abteilungsleiter/in PH | 28–29 |  |
-| 3 45 110 | Lehrbeauftragte/r PH | 23–25 |  |
-| 3 45 130 | Dozent/in PH | 25 |  |
-| 3 45 150 | Assistenzprofessor/in PH | 25 |  |
-| 3 45 170 | Assoziierte Professorin/Assoziierter Professor PH | 26–27 |  |
-| 3 45 190 | Ordentliche Professorin/Ordentlicher Professor PH | 28 |  |
+###### Art. A2-19 …
 
 ### 3 50 Mittelschulen
 
@@ -1038,6 +1023,9 @@ beschliesst:
 | 12.12.2023 | Art. A2-40 Abs. 1, Tabelle, "5 60 440" | aufgehoben | 01.01.2024 | 2023_118 |
 | 12.12.2023 | Art. A2-40 Abs. 1, Tabelle, "5 60 490" | aufgehoben | 01.01.2024 | 2023_118 |
 | 12.12.2023 | Art. A2-40 Abs. 1, Tabelle, "5 60 510" | aufgehoben | 01.01.2024 | 2023_118 |
+| 13.11.2024 | Art. A1-1 Abs. 1, 3 00, 3 45 | aufgehoben | 01.08.2025 | 2024_090 |
+| 13.11.2024 | Abschnitt 3 45 | aufgehoben | 01.08.2025 | 2024_090 |
+| 13.11.2024 | Art. A2-19 | aufgehoben | 01.08.2025 | 2024_090 |
 | 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 020" | eingefügt | 01.12.2024 | 2024_090 |
 | 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 040" / "Funktionen" | geändert | 01.12.2024 | 2024_090 |
 | 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 040" / "Klassen" | geändert | 01.12.2024 | 2024_090 |
@@ -1047,6 +1035,7 @@ beschliesst:
 | 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 140" | aufgehoben | 01.12.2024 | 2024_090 |
 | 13.11.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 150" / "Funktionen" | geändert | 01.12.2024 | 2024_090 |
 | 10.12.2024 | Art. A2-23 Abs. 1, Tabelle, "3 80 020" / "Klassen" | geändert | 01.12.2024 | 2024_105 |
+| 17.06.2025 | Art. A1-2 Abs. 1 | geändert | 01.08.2025 | 2025_038 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1054,7 +1043,9 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 29.11.2022 | 01.01.2023 | 2022_122 |
 | Art. A1-1 Abs. 1, 3 00, 3 30 | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A1-1 Abs. 1, 3 00, 3 45 | aufgehoben | 13.11.2024 | 01.08.2025 | 2024_090 |
 | Art. A1-2 Abs. 1 | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A1-2 Abs. 1 | geändert | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. A2-1 Abs. 1 | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-1 Abs. 1, Tabelle, "1 10 210" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-1 Abs. 1, Tabelle, "1 10 230" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
@@ -1088,6 +1079,8 @@ beschliesst:
 | Art. A2-16 Abs. 1, Tabelle, "3 30 070" / "Funktionen" | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-16 Abs. 1, Tabelle, "3 30 070" / "Klassen" | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-16 Abs. 1, Tabelle, "3 30 110" / "Funktionen" | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Abschnitt 3 45 | aufgehoben | 13.11.2024 | 01.08.2025 | 2024_090 |
+| Art. A2-19 | aufgehoben | 13.11.2024 | 01.08.2025 | 2024_090 |
 | Art. A2-21 Abs. 1, Tabelle, "3 60 090" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-23 Abs. 1, Tabelle, "3 80 020" | eingefügt | 13.11.2024 | 01.12.2024 | 2024_090 |
 | Art. A2-23 Abs. 1, Tabelle, "3 80 020" / "Klassen" | geändert | 10.12.2024 | 01.12.2024 | 2024_105 |
@@ -1117,4 +1110,5 @@ beschliesst:
 | Art. A2-40 Abs. 1, Tabelle, "5 60 490" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-40 Abs. 1, Tabelle, "5 60 510" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
 
-[^1]: Siehe Reglement der HES-SO//FR über den Zugang zur Funktion Ordentliche Professorin/Ordentlicher Professor FH für den Lehrkörper der Fachhochschule Westschweiz//Freiburg (HES-SO//FR).
+[^1]: SGF 122.72.22
+[^2]: Siehe Reglement der HES-SO//FR über den Zugang zur Funktion Ordentliche Professorin/Ordentlicher Professor FH für den Lehrkörper der Fachhochschule Westschweiz//Freiburg (HES-SO//FR).
