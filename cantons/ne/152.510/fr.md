@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.510"
 title: "Loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250221/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/255497/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11530"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur le statut de la fonction publique (LSt)
 
 Etat au
-1er janvier 2025
+1er août 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 mai 1995,
@@ -161,7 +161,7 @@ a) ont l'exercice des droits civils;
 2
 
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011 et L du 1er
-octobre 2024 (RSN 152.100; FO 2024 N° 43) avec effet au 1er janvier 2025
+octobre 2024 (RSN 152.100; FO 2024 N° 43) avec effet au 1 er janvier 2025
 Teneur selon L du 22 février 2022 (FO 2022 N° 10) avec effet au 1er mai 2022
 
 152.510
@@ -428,7 +428,7 @@ Teneur selon L du 25 avril 2000 (FO 2000 N° 34) et L du 30 octobre 2012 (RSN 15
 2012 N° 45) avec effet au 28 mai 2013
 8) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 9) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-10) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011 et L du 22
+10) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011 et L du 22
 février 2022 (FO 2022 N° 10) avec effet au 1er mai 2022
 
 5
@@ -634,62 +634,57 @@ g) la démission résultant d'une incompatibilité de fonction.
 Mise à la retraite
 a) en général
 
-Art. 38 1Les titulaires de fonctions publiques sont mis d'office à la retraite à la
-fin du mois au cours duquel ils atteignent l'âge fixé par la loi fédérale sur
-l'assurance-vieillesse et survivants (LAVS), du 20 décembre 194614), pour
+Art. 3814) 1Les titulaires de fonctions publiques sont mis d'office à la retraite à
+la fin du mois au cours duquel ils atteignent l'âge fixé par la loi fédérale sur
+l'assurance-vieillesse et survivants (LAVS), du 20 décembre 194615), pour
 l'ouverture du droit à une rente de vieillesse simple.
 2
 
-Pour autant que la situation du marché de l'emploi ne s'y oppose pas, selon
-l'appréciation du Conseil d'Etat, et dans la mesure où elles font ajourner le
-versement de leur rente de vieillesse, les femmes sont admises à poursuivre
-leur activité jusqu'à la fin du mois au cours duquel elles atteignent l'âge de 65
-ans.
-b) directeurs et
-membres du
+Abrogé.
+
+b) membres de la Art. 3916) 1Les membres de direction et du personnel enseignant des
+direction et du établissements d'enseignement public sont mis d’office à la retraite au 31 juillet
 personnel
-enseignant et
-administratif des
-établissements
-d'enseignement
+enseignant des de l’année scolaire qui se termine durant l’année civile au cours de laquelle ils
+établissements atteignent l’âge indiqué à l’article précédent.
+d’enseignement 2
+En dérogation à l’article 38 LSt et à leur demande faite six mois à l’avance, les
 public
 
+membres de direction et du personnel enseignant né-e-s après le 31 juillet
+peuvent ajourner la fin des rapports de service jusqu’au 31 juillet de l’année
+suivante.
 c) catégories
 particulières
 
-Art. 39 1Les directeurs et les membres du personnel enseignant ou
-administratif des établissements d'enseignement public sont mis d'office à la
-retraite à la clôture de l'année scolaire qui se termine durant l'année civile au
-cours de laquelle ils atteignent l'âge indiqué à l'article précédent.
-2
-
-L'article 38, alinéa 2, est applicable par analogie.
-
-Art. 4015) 1Le Conseil d'Etat peut fixer un âge de la retraite inférieur à celui
+Art. 4017) 1Le Conseil d'Etat peut fixer un âge de la retraite inférieur à celui
 découlant de l'article 38 pour des catégories particulières de titulaires de
 fonctions publiques.
 2
 
 Abrogé.
 
-Retraite anticipée
-décidée par
-l'autorité de
-nomination
 13)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
-RS 831.10
-15) Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+Teneur selon L du 3 décembre 2024 (FO 2024 N° 51) avec effet au 1er août 2025
+15) RS 831.10
+16) Teneur selon L du 3 décembre 2024 (FO 2024 N° 51) avec effet au 1 er août 2025
+17) Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
 14)
 
 8
 
 152.510
-Art. 4116) 1L'autorité de nomination peut mettre à la retraite anticipée, totale ou
+Retraite anticipée
+décidée par
+l'autorité de
+nomination
+
+Art. 4118) 1L'autorité de nomination peut mettre à la retraite anticipée, totale ou
 partielle, dès la fin du mois au cours duquel ils atteignent l'âge de 58 ans, les
 titulaires de fonctions publiques qui, sans être invalides au sens de la loi fédérale
-sur l'assurance-invalidité (LAI), du 19 juin 195917), ne sont plus à même de
+sur l'assurance-invalidité (LAI), du 19 juin 195919), ne sont plus à même de
 remplir convenablement leurs fonctions, sans qu'il y ait faute de leur part.
 2
 
@@ -712,15 +707,15 @@ L'octroi d'une rente entière d'invalidité en application de la loi fédérale 
 l'assurance-invalidité (LAI), du 19 juin 1959, met toutefois toujours fin aux
 rapports de service.
 Démission et
-Art. 43 1En cas de démission ou de départ anticipé à la retraite, les titulaires
+Art. 4320) 1En cas de démission ou de départ anticipé à la retraite, les titulaires
 départ anticipé à la de fonctions publiques avertissent par écrit l'autorité qui les a nommés:
 retraite
 
-a) six mois à l'avance pour la fin d'un semestre scolaire, dans le cas des
-directeurs des établissements d'enseignement public et du personnel
-enseignant de l'université;
-b) trois mois à l'avance pour la fin d'une année scolaire, dans le cas des autres
-membres du personnel enseignant;
+a) six mois à l’avance pour le 31 janvier, respectivement le 31 juillet, dans le cas
+des membres de direction des établissements d’enseignement public et du
+personnel enseignant de l’université;
+b) trois mois à l’avance pour le 31 juillet, dans le cas des autres membres du
+personnel enseignant;
 c) trois mois à l'avance pour la fin d'un mois dans les autres cas.
 2
 
@@ -733,14 +728,14 @@ L'article 12 est réservé.
 Suppression de
 poste
 
-Art. 4418) 1La décision par laquelle l'autorité de nomination supprime un poste
+Art. 4421) 1La décision par laquelle l'autorité de nomination supprime un poste
 n'est pas susceptible de recours.
 1bis
 
 Lorsqu'un poste est supprimé, l'autorité de nomination met fin aux rapports
 de service moyennant un avertissement écrit donné six mois à l'avance:
-a) pour la fin d'un semestre scolaire s'agissant des membres du personnel
-enseignant;
+a) pour le 31 janvier, respectivement le 31 juillet s’agissant des membres du
+personnel enseignant;
 b) pour la fin d'un mois dans les autres cas.
 2
 
@@ -748,12 +743,14 @@ Le Conseil d'Etat prend toutes mesures utiles pour offrir à l'intéressé un em
 de nature équivalente au service de l'Etat, d'une commune, d'une institution
 paraétatique ou d'une entreprise privée.
 
-16)
+18)
 
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 26 mai 2015 (FO 2015 N° 23) avec
 effet au 1er octobre 2015
-17) RS 831.20
-18) Teneur selon L du 5 novembre 2008 (FO 2008 N° 52)
+19) RS 831.20
+20) Teneur selon L du 3 décembre 2024 (FO 2024 N° 51) avec effet au 1 er août 2025
+21) Teneur selon L du 5 novembre 2008 (FO 2008 N° 52) et L du 3 décembre 2024 (FO 2024 N°
+51) avec effet au 1er août 2025
 
 9
 
@@ -801,7 +798,7 @@ Il en informe par écrit l'intéressé en mentionnant les faits ou omissions qui
 sont reprochés.
 c) procédure
 
-Art. 4719) Avant de prendre sa décision, l'autorité de nomination entend
+Art. 4722) Avant de prendre sa décision, l'autorité de nomination entend
 l'intéressé en lui indiquant les faits ou omissions qui lui sont reprochés, ainsi que
 les moyens de défense dont il dispose, conformément à la loi sur la procédure
 et la juridiction administratives (LPJA), du 27 juin 1979, en particulier son droit
@@ -829,7 +826,7 @@ Pour autant que l'état des fonctions le permette et que la mesure lui paraisse
 opportune au vu des faits pris en compte, l'autorité de nomination peut ordonner
 le déplacement dans un autre poste ou une autre fonction.
 
-19)
+22)
 
 10
 
@@ -842,7 +839,7 @@ personnel
 enseignant ou de
 direction
 
-Art. 4920) 1Toute décision de renvoi d'un membre du personnel enseignant ou
+Art. 4923) 1Toute décision de renvoi d'un membre du personnel enseignant ou
 de direction d'un établissement d'enseignement public est communiquée
 immédiatement au Conseil d'Etat, lorsqu’il pourrait être justifié de destituer la
 personne concernée du droit d'enseigner dans les écoles publiques du canton.
@@ -872,7 +869,7 @@ résultant d'une
 incompatibilité de
 fonction
 
-Art. 49a21) 1En cas d'incompatibilité de fonction avec la qualité de député-e ou
+Art. 49a24) 1En cas d'incompatibilité de fonction avec la qualité de député-e ou
 de député-e suppléant-e du Grand Conseil, le ou la titulaire de fonction publique
 est réputé-e démissionnaire de facto de son poste.
 2
@@ -905,7 +902,7 @@ après l'écoulement d'un laps de temps de cinq ans à compter du jour où ils o
 Suspension
 provisoire
 
-Art. 5122) 1Lorsque la bonne marche de l'administration ou des établissements
+Art. 5125) 1Lorsque la bonne marche de l'administration ou des établissements
 d'enseignement public l'exige, l'autorité de nomination peut, à titre provisoire,
 ordonner à un titulaire de fonction publique de suspendre immédiatement son
 activité.
@@ -914,12 +911,12 @@ activité.
 Si les faits invoqués paraissent constituer une violation grave des devoirs de
 service, la suspension d'activité peut être accompagnée de la privation partielle
 ou totale du traitement.
-20)
+23)
 
 Teneur selon L du 22 février 2022 (FO 2022 N° 10) avec effet au 1er mai 2022
 Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
-22) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-21)
+25) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+24)
 
 11
 
@@ -1008,7 +1005,7 @@ Section 2: Allocations diverses
 Allocation de
 renchérissement
 
-Art. 5623) 1Le Conseil d'Etat verse annuellement aux titulaires de fonctions
+Art. 5626) 1Le Conseil d'Etat verse annuellement aux titulaires de fonctions
 publiques une allocation de renchérissement adaptée à l'indice suisse des prix
 à la consommation sur la base de cet indice au 31 mai précédent.
 2Lorsque la situation économique et la situation financière du canton l'exigent ou
@@ -1031,7 +1028,7 @@ par la législation cantonale sur les allocations familiales.
 Allocation
 complémentaire
 
-Art. 5824) 1Les titulaires de fonctions publiques qui assument une obligation
+Art. 5827) 1Les titulaires de fonctions publiques qui assument une obligation
 légale d'entretien pour leurs enfants ont droit à une allocation complémentaire
 par enfant dont le montant est fixé par le Conseil d'Etat.
 2
@@ -1050,7 +1047,7 @@ travail lorsque le début ou la cessation d'activité intervient au cours d'un m
 5
 
 L'article 3, alinéa 1, de la loi fédérale sur les allocations familiales (LAFam), du
-24 mars 200625), est applicable par analogie.
+24 mars 200628), est applicable par analogie.
 6
 
 L'allocation n'est pas versée aux maîtres de l'Ecole d'ingénieurs ETS, des
@@ -1058,18 +1055,18 @@ L'allocation n'est pas versée aux maîtres de l'Ecole d'ingénieurs ETS, des
 principale dans l'industrie, l'artisanat et le commerce.
 Prime de fidélité
 
-Art. 5926) 1Les titulaires de fonctions publiques ont droit à une prime de fidélité
+Art. 5929) 1Les titulaires de fonctions publiques ont droit à une prime de fidélité
 après 20, 30 et 40 ans d’activité au service de l’Etat, d’un établissement de l’Etat
 ou d’un établissement d’enseignement public.
 
-23)
+26)
 
 Teneur selon L du 7 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011 et L du 3
 décembre 2013 (FO 2013 N° 51) avec effet au 1er janvier 2014
-24) Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 er janvier
+27) Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 er janvier
 2009
-25) RS 836.2
-26) Teneur selon L du 22 février 2022 (FO 2022 N° 10) avec effet au 1 er mai 2022
+28) RS 836.2
+29) Teneur selon L du 22 février 2022 (FO 2022 N° 10) avec effet au 1 er mai 2022
 
 13
 
@@ -1108,17 +1105,17 @@ Section 4: Assurances
 Prévoyance
 professionnelle
 
-Art. 6227) Les titulaires de fonctions publiques sont assurés contre les
+Art. 6230) Les titulaires de fonctions publiques sont assurés contre les
 conséquences économiques de la retraite, du décès et de l'invalidité
 conformément à la loi sur la Caisse de pensions pour la fonction publique du
-canton de Neuchâtel (LCPFPub), du 24 juin 200828).
+canton de Neuchâtel (LCPFPub), du 24 juin 200831).
 
 Accidents
 
 Art. 63 1Les titulaires de fonctions publiques sont assurés contre les accidents
 professionnels et non professionnels et contre les maladies professionnelles
 conformément aux prescriptions de la loi fédérale sur l'assurance-accidents
-(LAA), du 20 mars 198129).
+(LAA), du 20 mars 198132).
 2
 
 Les primes de l'assurance contre les accidents non professionnels sont à leur
@@ -1134,29 +1131,29 @@ la participation de l'employeur au paiement des primes.
 Frais de
 remplacement
 
-Art. 6530)
+Art. 6533)
 
-27)
+30)
 
 Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
 RSN 152.550
-29) RS 832.20
-30) Abrogé par L du 15 décembre 2016 (FO 2016 N° 51) avec effet au 1 er août 2017
-28)
+32) RS 832.20
+33) Abrogé par L du 15 décembre 2016 (FO 2016 N° 51) avec effet au 1 er août 2017
+31)
 
 14
 
 152.510
-CHAPITRE 531)
+CHAPITRE 534)
 Pension de retraite
 En général
 
-Art. 6632)
+Art. 6635)
 
 Professions
 pénibles
 
-Art. 6733)
+Art. 6736)
 
 En cas de départ
 anticipé à la
@@ -1166,7 +1163,7 @@ anticipée décidée
 par l'autorité de
 nomination
 
-Art. 6834)
+Art. 6837)
 
 Vacances
 a) en général
@@ -1175,7 +1172,7 @@ Art. 70 1Les titulaires de fonctions publiques ont droit à des vacances
 annuelles, dont la durée est fixée par le Conseil d'Etat en fonction de l'âge et du
 nombre d'années de service.
 
-Art. 6935)
+Art. 6938)
 
 CHAPITRE 6
 Autres droits
@@ -1220,19 +1217,19 @@ Toute décision prise en vertu du présent article doit être approuvée par le
 Conseil d'Etat.
 c) de maternité
 
-31)
+34)
 
 Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
-Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1er octobre 2015
-33) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
-34) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
-35) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
-32)
+Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+36) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+37) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+38) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+35)
 
 15
 
 152.510
-Art. 7436) 1En cas de grossesse, un congé de quatre mois est accordé à la
+Art. 7439) 1En cas de grossesse, un congé de quatre mois est accordé à la
 mère avec le maintien du traitement. Le congé débute le jour de l’accouchement.
 2
 
@@ -1240,7 +1237,7 @@ Lorsqu'il s'agit d'un couple relevant du budget de l'Etat, le congé pourra êtr
 partagé avec le père pour autant que la mère y consente.
 d) parental
 
-Art. 74a37) 1Les titulaires de fonctions publiques ont le droit d’obtenir du ou de
+Art. 74a40) 1Les titulaires de fonctions publiques ont le droit d’obtenir du ou de
 la chef-fe de service un congé parental non payé d’une durée maximale de trois
 mois.
 D’entente avec le ou la chef-fe de service, le ou la titulaire de fonction publique
@@ -1250,18 +1247,18 @@ parental.
 
 e) de paternité
 
-Art. 74b38) Un congé paternité de 20 jours est accordé au père durant l’année
+Art. 74b41) Un congé paternité de 20 jours est accordé au père durant l’année
 qui suit la naissance, dans les limites de l’organisation de l’entité, avec maintien
 du traitement.
 
 f) d'adoption
 
-Art. 7539) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
+Art. 7542) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
 congé de quatre mois avec maintien du traitement est accordé à la mère ou au
 père. Lorsqu’il s’agit d’un couple relevant du budget de l’Etat, le congé peut, le
 cas échéant, être partagé entre les conjoints.
 
-g) sabbatique pour Art. 75a40) 1Après cinq années d'activité ininterrompue, les membres de la
+g) sabbatique pour Art. 75a43) 1Après cinq années d'activité ininterrompue, les membres de la
 les membres de direction et du personnel enseignant d'un établissement d'enseignement public
 la direction et
 ont le droit d'obtenir de l'autorité de nomination dont ils dépendent directement
@@ -1287,25 +1284,25 @@ réglementaire.
 Temps consacré à
 l'allaitement
 
-Art. 75b41) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
+Art. 75b44) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
 temps consacré à l'allaitement est réputé temps de travail.
 2
 
 Lorsque la mère quitte son lieu de travail pour allaiter son enfant, la moitié du
 temps consacré à l'allaitement est réputé temps de travail.
 
-36)
+39)
 
-Teneur selon L du 25 janvier 2022 (FO 2022 N° 6) avec effet au 1 er avril 2022
+Teneur selon L du 25 janvier 2022 (FO 2022 N° 6) avec effet au 1er avril 2022
 Introduit par L du 19 février 2008 (FO 2008 N° 16)
-38) Introduit par L du 22 janvier 2019 (FO 2019 N° 6) avec effet au 1 er mai 2019
-39) Teneur selon L du 19 février 2008 (FO 2008 N° 16) et L du 22 janvier 2019 (FO 2019 N° 6)
+41) Introduit par L du 22 janvier 2019 (FO 2019 N° 6) avec effet au 1 er mai 2019
+42) Teneur selon L du 19 février 2008 (FO 2008 N° 16) et L du 22 janvier 2019 (FO 2019 N° 6)
 avec effet au 1er mai 2019
-40) Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1 er janvier 2006, modifié
+43) Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1 er janvier 2006, modifié
 par L du 19 février 2008 (FO 2008 N° 16) et L du 22 janvier 2019 (FO 2019 N° 6) avec effet
 au 1er mai 2019
-41) Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-37)
+44) Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+40)
 
 16
 
@@ -1314,7 +1311,7 @@ Conséquences
 d’un congé longue
 durée
 
-Art. 75c42) Les mesures nécessaires pour pallier les conséquences du congé
+Art. 75c45) Les mesures nécessaires pour pallier les conséquences du congé
 non payé dans le domaine des assurances sociales et de la prévoyance
 professionnelle incombent au ou à la titulaire de fonction publique, qui en
 assume également les coûts.
@@ -1393,7 +1390,7 @@ d'adoption (art. 75).
 Pour les fonctions qui ne comprennent pas de chef de service, les pouvoirs qui
 sont normalement dévolus à ce dernier sont exercés:
 
-42)
+45)
 
 Introduit par L du 19 février 2008 (FO 2008 N° 16)
 
@@ -1411,7 +1408,7 @@ autre autorité.
 
 Recours
 
-Art. 8243) 1Toute décision prise en vertu de la présente loi par une autorité
+Art. 8246) 1Toute décision prise en vertu de la présente loi par une autorité
 subordonnée ou par un chef de service concernant la situation d'un titulaire de
 fonction publique peut faire l'objet d'un recours au département compétent, puis
 au Tribunal cantonal conformément à la LPJA et à la loi sur l'organisation du
@@ -1430,7 +1427,7 @@ au Tribunal cantonal.
 
 Procédure
 
-Art. 8344) Sous réserve des dispositions particulières de la présente loi, la LPJA
+Art. 8347) Sous réserve des dispositions particulières de la présente loi, la LPJA
 est applicable.
 
 TITRE IV
@@ -1438,7 +1435,7 @@ Dispositions transitoires et finales
 Anciens rapports
 de service
 
-Art. 8445) 1Dès l'entrée en vigueur de la présente loi, les rapports de service
+Art. 8448) 1Dès l'entrée en vigueur de la présente loi, les rapports de service
 existants se poursuivent conformément au nouveau droit.
 2
 
@@ -1448,12 +1445,12 @@ Abrogé.
 
 Abrogé.
 
-Art. 8546)
+Art. 8549)
 Ancienne
 allocation de
 ménage
 
-Art. 8647)
+Art. 8650)
 
 1
 
@@ -1466,15 +1463,15 @@ l'entrée en vigueur de la présente loi recevront, en sus de l'allocation
 complémentaire mentionnée à l'article 58, l'allocation mensuelle prévue à
 l'alinéa 1 du présent article.
 
-43)
+46)
 
 Teneur selon L du 5 novembre 2008 (FO 2008 N° 52), L du 27 janvier 2010 (FO 2010 N° 5)
-avec effet au 1er janvier 2011 et L du 22 février 2022 (FO 2022 N° 10) avec effet au 1 er mai
+avec effet au 1er janvier 2011 et L du 22 février 2022 (FO 2022 N° 10) avec effet au 1er mai
 2022
-44) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-45) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-46) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 47) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+48) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+49) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+50) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 
 18
 
@@ -1484,19 +1481,22 @@ transitoire relative
 à la modification
 du 26 mai 2015
 
-Art. 8748) Pour les titulaires de fonctions publiques prenant leur retraite entre le
+Art. 8751) Pour les titulaires de fonctions publiques prenant leur retraite entre le
 1er janvier 2014 et l'entrée en vigueur de la présente modification, le report de
 l'âge ordinaire de retraite de 62 à 64 ans (art. 32b LCPFPub introduit par la loi
 du 26 juin 2013, avec effet au 1er janvier 2014) n'est pas pris en considération
 s'il mène à une amélioration des conditions de retraite de l'intéressé.
-Art. 8849)
 
-Abrogation du droit Art. 89
+Réforme AVS 21
+
+Art. 87a52) A leur demande faite six mois à l’avance, les enseignantes nées
+entre 1961 et 1963 peuvent partir à la retraite au 31 janvier de l’année au cours
+de laquelle elles atteignent 65 ans.
+Art. 8853)
+
+Abrogation du droit Art. 89 La loi concernant le statut général du personnel relevant du budget de
 antérieur
-
-La loi concernant le statut général du personnel relevant du budget de
-l'Etat, du 4 février 198150), est abrogée.
-
+l'Etat, du 4 février 198154), est abrogée.
 Référendum
 
 Art. 90 La présente loi est soumise au référendum facultatif.
@@ -1517,17 +1517,18 @@ articles 27, 49 à 68a, 75 à 78, 104b et 104f, alinéa 2.
 Par arrêté du 18 décembre 1996, le Conseil d'Etat a fixé au 1er janvier 1997
 l'entrée en vigueur des articles 34, 40, 52 à 55, 67 et 87 (FO 1996 N° 97).
 
-48)
+51)
 
 Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
-50) RLN VII 984
-49)
+Introduit par L du 3 décembre 2024 (FO 2024 N° 51) avec effet au 1er août 2025
+53) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+54) RLN VII 984
+52)
 
 19
 
 152.510
-Tableau des traitements versés par l'Etat51)
+Tableau des traitements versés par l'Etat55)
 aux titulaires de fonctions publiques
 (art. 53 de la loi sur le statut de la fonction publique)
 
@@ -1541,7 +1542,7 @@ Traitements annuels de base au 1er janvier 2013
 – professeur à l'Université
 5. Supplément extraordinaire ..............................
 
-51)
+55)
 
 20
 
@@ -1668,8 +1669,8 @@ Causes .........................................................................
 152.510
 Mise à la retraite
 a) en général ......................................................................................
-b) directeurs et membres du personnel enseignant et administratif
-des établissements d'enseignement public .....................................
+b) membres de la direction et du personnel enseignant des
+établissements d'enseignement public ...........................................
 c) professions pénibles .......................................................................
 Retraite anticipée décidée par l'autorité de nomination .......................
 Invalidité ..............................................................................................
@@ -1832,39 +1833,30 @@ TITRE IV
 
 Dispositions transitoires et finales
 
-Anciens rapports de service
-..........................................................................................................
-Abrogé
-..........................................................................................................
-Ancienne allocation de ménage
-..........................................................................................................
-Disposition transitoire relative à la modification du 26 mai
-2015
-..........................................................................................................
-Abrogé
-..........................................................................................................
-Abrogation du droit antérieur
-..........................................................................................................
-Référendum
-..........................................................................................................
+Anciens rapports de service .............................................................
+Abrogé ..............................................................................................
+Ancienne allocation de ménage .......................................................
+Disposition transitoire relative à la modification du 26 mai 2015 ........
+Réforme AVS 21 ...............................................................................
+Abrogé ..............................................................................................
+Abrogation du droit antérieur ............................................................
+Référendum .....................................................................................
 Promulgation et entrée en vigueur
-..........................................................................................................
 
 84
+85
+86
+87
+87a
+88
+89
+90
+91
 
 Tableau des traitements versés par l'Etat aux titulaires de
 fonctions publiques
 
 Page
 20
-
-85
-86
-87
-
-88
-89
-90
-91
 
 23
