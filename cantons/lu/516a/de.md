@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516a"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2023-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/516a/versions/4114/show_as_json"
+version: "2025-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/516a/versions/4511/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11843"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Studienreglement<br>über die Ausbildung der Pädagogischen Hochschule Luzern
 
 (PH-Ausbildungsreglement)
 
-vom 20.09.2013 (Stand 01.08.2023)
+vom 20.09.2013 (Stand 01.08.2025)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -100,10 +100,12 @@ beschliesst:
 
 - a. einen universitären Lizentiats-, Master-, oder Bachelorabschluss in der entsprechenden Studienrichtung sowie fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 60 ECTS-Punkten im Fach der entsprechenden Studienrichtung oder
 - b. \* bei Bewerberinnen und Bewerbern, welche einen Bachelorabschluss in Primary Education oder in Secondary Education oder einen universitären Bachelorabschluss in Erziehungswissenschaften vorweisen:
-  -  für die Studienrichtung Geschichtsdidaktik und öffentliche Geschichtsvermittlung fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 36 ECTS-Punkten im Fach der entsprechenden Studienrichtung oder
+  -  für die Studienrichtung Geschichtsdidaktik und Public History fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 36 ECTS-Punkten im Fach der entsprechenden Studienrichtung.
   -  …
 
 <sup>2</sup> Bewerberinnen und Bewerber ohne Abschluss gemäss Absatz 1 können aufgenommen werden, wenn sie einen gleichwertigen und anerkannten Abschluss vorweisen.
+
+<sup>3</sup> Führt die PH Luzern den Studiengang Fachdidaktik in Kooperation mit anderen anerkannten Hochschulen durch, können deren Aufnahmevoraussetzungen als anwendbar erklärt werden. \*
 
 ###### Art. 8 \* Sprachennachweis
 
@@ -182,7 +184,7 @@ beschliesst:
 - a. \* der ungerundete Durchschnitt der Noten aller Fachbereiche mindestens 4,0 beträgt,
 - b. \* höchstens zwei Noten der Fachbereiche unter 4,0 liegen,
 - c. \* die Summe der Notenabweichungen aller Fachbereiche von 4,0 nach unten nicht mehr als 1 Punkt beträgt,
-- d. \* die Fachbereiche Deutsch und Französisch oder Englisch je mit mindestens der Note 4,0 bewertet wurden und
+- d. \* der Fachbereich Deutsch mit mindestens der Note 4,0 bewertet wurde und
 - e. \* die Vertiefungsarbeit im erweiterten Aufnahmeverfahren für die Sekundarstufe I mit mindestens der Note 4,0 bewertet wurde.
 
 <sup>1<sup>bis</sup></sup> Die Aufnahmeprüfung «sur dossier» ist bestanden, wenn das Bewerbungsdossier, die Einzelarbeit und die Prüfungsgespräche mit «erfüllt» bewertet wurden. \*
@@ -210,7 +212,7 @@ beschliesst:
 
 <sup>2</sup> Die Regelstudiendauer beträgt für die Studiengänge Kindergarten/Unterstufe, Primarstufe und für das berufsbegleitende Studium im Studiengang Schulische Heilpädagogik je sechs Semester, für den Studiengang Sekundarstufe I neun Semester sowie für den Studiengang Sekundarstufe II - gymnasiale Bildung zwei Semester. Das Studium muss spätestens ein Jahr nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden von der PH Luzern ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden. \*
 
-<sup>3</sup> Für den Studiengang Fachdidaktik beträgt die Regelstudiendauer in der Studienrichtung Geschichtsdidaktik und öffentliche Geschichtsvermittlung drei Semester und in der Studienrichtung Natur, Mensch, Gesellschaft und Nachhaltige Entwicklung vier Semester. Das Studium muss spätestens ein Jahr nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden aus dem Studiengang ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden. \*
+<sup>3</sup> Für den Studiengang Fachdidaktik beträgt die Regelstudiendauer vier Semester. Das Studium muss spätestens ein Jahr nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden aus dem Studiengang ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden. \*
 
 ###### Art. 17 Gliederung der Studiengänge
 
@@ -332,7 +334,7 @@ beschliesst:
 
 <sup>8</sup> Die Abschlussprüfung im Studiengang Schulische Heilpädagogik besteht aus \*
 
-- a. \* einer Prüfung in den Studienbereichen «Bildungs- und Sozialwissenschaften» oder «Fachwissenschaften und Fachdidaktiken»,
+- a. \* einer Prüfung in den Studienbereichen «Bildungs- und Sozialwissenschaften» und «Fachwissenschaften und Fachdidaktiken»,
 - b. \* …
 - c. \* einer Prüfung im Studienbereich «Berufsstudien» und
 - d. der Masterarbeit.
@@ -368,7 +370,7 @@ beschliesst:
 
 <sup>1<sup>quater</sup></sup> Die Erteilung des Diploms im Studiengang Fachdidaktik setzt voraus: \*
 
-- a. \* in der Studienrichtung Geschichtsdidaktik und öffentliche Geschichtsvermittlung: nachgewiesene fachwissenschaftliche und fachdidaktische Studienleistungen im Fach der entsprechenden Studienrichtung im Umfang von mindestens 60 ECTS-Punkten.
+- a. \* in der Studienrichtung Geschichtsdidaktik und Public History: nachgewiesene fachwissenschaftliche und fachdidaktische Studienleistungen im Fach der entsprechenden Studienrichtung im Umfang von mindestens 60 ECTS-Punkten.
 - b. \* in der Studienrichtung Natur, Mensch, Gesellschaft und Nachhaltige Entwicklung: nachgewiesene fachwissenschaftliche und fachdidaktische Studienleistungen im Fach der entsprechenden Studienrichtung im Umfang von mindestens 90 ECTS-Punkten.
 
 <sup>2</sup> Der Titel, der mit dem Diplom für EDK-anerkannte Studiengänge verliehen wird, richtet sich nach den massgebenden Anerkennungsreglementen und nach dem Titelreglement[^7] der EDK. Der Titel, der mit dem Diplom für die übrigen Studiengänge verliehen wird, wird in den Ausführungsbestimmungen festgelegt. \*
@@ -481,6 +483,12 @@ beschliesst:
 
 <sup>2</sup> Der Prorektorin oder dem Prorektor Ausbildung stehen alle Disziplinarkompetenzen zu. \*
 
+###### Art. 41a \* Anwendbarkeit auf erweitertes Aufnahmeverfahren
+
+<sup>1</sup> Die Bestimmungen zum Disziplinarwesen gelten sinngemäss für Bewerberinnen und Bewerber im erweiterten Aufnahmeverfahren.
+
+<sup>2</sup> Der Leiterin oder dem Leiter erweitertes Aufnahmeverfahren stehen die gleichen Disziplinarkompetenzen zu wie einer Studiengangsleiterin oder einem Studiengangsleiter.
+
 # 6 Schlussbestimmungen
 
 ###### Art. 42 Verhinderung
@@ -572,7 +580,9 @@ G 2013 452
 | Art. 7a | 29.05.2017 | 01.08.2017 | eingefügt | G 2017-074 |
 | Art. 7a Abs. 1, b. | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 7a Abs. 1, b. | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
+| Art. 7a Abs. 1, b., 1. | 22.05.2025 | 01.08.2025 | geändert | G 2025-049 |
 | Art. 7a Abs. 1, b., 2. | 01.06.2021 | 01.08.2021 | aufgehoben | G 2021-049 |
+| Art. 7a Abs. 3 | 22.05.2025 | 01.08.2025 | eingefügt | G 2025-049 |
 | Art. 8 | 07.01.2015 | 01.02.2015 | geändert | G 2015 40 |
 | Art. 8 Abs. 1 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 8 Abs. 1 | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
@@ -602,6 +612,7 @@ G 2013 452
 | Art. 15 Abs. 1, b. | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
 | Art. 15 Abs. 1, c. | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
 | Art. 15 Abs. 1, d. | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
+| Art. 15 Abs. 1, d. | 22.05.2025 | 01.08.2025 | geändert | G 2025-049 |
 | Art. 15 Abs. 1, e. | 20.11.2015 | 01.02.2016 | eingefügt | G 2015 353 |
 | Art. 15 Abs. 1, e. | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 15 Abs. 1<sup>bis</sup> | 04.07.2014 | 01.04.2014 | eingefügt | G 2014 296 |
@@ -624,6 +635,7 @@ G 2013 452
 | Art. 16 Abs. 2 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 16 Abs. 3 | 30.05.2018 | 01.08.2018 | eingefügt | G 2018-040 |
 | Art. 16 Abs. 3 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
+| Art. 16 Abs. 3 | 22.05.2025 | 01.08.2025 | geändert | G 2025-049 |
 | Art. 17 Abs. 1 | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 17 Abs. 3 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 17 Abs. 3 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
@@ -658,6 +670,7 @@ G 2013 452
 | Art. 26 Abs. 8 | 07.01.2015 | 01.02.2015 | geändert | G 2015 40 |
 | Art. 26 Abs. 8 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 26 Abs. 8, a. | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
+| Art. 26 Abs. 8, a. | 22.05.2025 | 01.08.2025 | geändert | G 2025-049 |
 | Art. 26 Abs. 8, b. | 01.06.2021 | 01.08.2021 | aufgehoben | G 2021-049 |
 | Art. 26 Abs. 8, c. | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 26 Abs. 9 | 29.05.2017 | 01.08.2017 | eingefügt | G 2017-074 |
@@ -679,6 +692,7 @@ G 2013 452
 | Art. 30 Abs. 1<sup>quater</sup> | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 30 Abs. 1<sup>quater</sup> | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 30 Abs. 1<sup>quater</sup>, a. | 01.06.2021 | 01.08.2021 | eingefügt | G 2021-049 |
+| Art. 30 Abs. 1<sup>quater</sup>, a. | 22.05.2025 | 01.08.2025 | geändert | G 2025-049 |
 | Art. 30 Abs. 1<sup>quater</sup>, b. | 01.06.2021 | 01.08.2021 | eingefügt | G 2021-049 |
 | Art. 30 Abs. 2 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 30 Abs. 2 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
@@ -709,6 +723,7 @@ G 2013 452
 | Art. 40 Abs. 1, d. | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 41 Abs. 1 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 41 Abs. 2 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
+| Art. 41a | 22.05.2025 | 01.08.2025 | eingefügt | G 2025-049 |
 | Art. 42 Abs. 1 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 43 Abs. 1 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
 | Art. 43 Abs. 2 | 01.06.2021 | 01.08.2021 | geändert | G 2021-049 |
@@ -894,6 +909,13 @@ G 2013 452
 | 27.04.2023 | 01.08.2023 | Art. 7 Abs. 1 | aufgehoben | G 2023-049 |
 | 27.04.2023 | 01.08.2023 | Art. 7 Abs. 2 | aufgehoben | G 2023-049 |
 | 27.04.2023 | 01.08.2023 | Art. 25 Abs. 1 | geändert | G 2023-049 |
+| 22.05.2025 | 01.08.2025 | Art. 7a Abs. 1, b., 1. | geändert | G 2025-049 |
+| 22.05.2025 | 01.08.2025 | Art. 7a Abs. 3 | eingefügt | G 2025-049 |
+| 22.05.2025 | 01.08.2025 | Art. 15 Abs. 1, d. | geändert | G 2025-049 |
+| 22.05.2025 | 01.08.2025 | Art. 16 Abs. 3 | geändert | G 2025-049 |
+| 22.05.2025 | 01.08.2025 | Art. 26 Abs. 8, a. | geändert | G 2025-049 |
+| 22.05.2025 | 01.08.2025 | Art. 30 Abs. 1<sup>quater</sup>, a. | geändert | G 2025-049 |
+| 22.05.2025 | 01.08.2025 | Art. 41a | eingefügt | G 2025-049 |
 
 [^1]: SRL Nr. 515
 [^2]: SRL Nr. 516
