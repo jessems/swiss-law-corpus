@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Ordinanza del 7 novembre 2007 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale (OUMin)"
 short: "OUMin"
 lang: "it"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2007-797-20211001-it-xml-2.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2007-797-20250801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale
 
-(OUMin)**[^1]**
+(OUMin)[^1]
 
-del 7 novembre 2007 (Stato 1° ottobre 2021)
+del 7 novembre 2007 (Stato 1° agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -164,7 +164,7 @@ Rientrano nei costi di manutenzione correntee per interventi di manutenzione edi
 
 <sup>2</sup> L’organo cantonale di controllo finanziario vigila in particolare affinché tutti gli organi esecutivi rispettino l’obbligo di impiegare economicamente i mezzi messi a disposizione.
 
-<sup>3</sup> Su richiesta, i rapporti di revisione degli organi cantonali di controllo finanziario devono essere messi a disposizione dell’USTRA e del Controllo federale delle finanze.
+<sup>3</sup> Su richiesta, i rapporti di revisione degli organi cantonali di controllo finanziario devono essere messi a disposizione dell’USTRA e del Controllo federale delle finanze (CDF).[^14]
 
 <sup>4</sup> Possono essere inclusi nella fatturazione delle strade nazionali, nella misura del tempo di lavoro impiegato, le spese direttamente collegate all’attività di revisione da parte di agenti e incaricati cantonali.
 
@@ -176,11 +176,11 @@ Rientrano nei costi di manutenzione correntee per interventi di manutenzione edi
 
 <sup>3</sup> La non accettazione di spese conteggiate è comunicata ai Cantoni mediante decisione dell’USTRA.
 
-###### Art. 15 Competenze del Controllo federale delle finanze
+###### Art. 15[^15] Competenze del Controllo federale delle finanze
 
-Il Controllo federale delle finanze è l’autorità superiore di revisione nell’ambito delle sue competenze. Esso ha segnatamente il diritto di procedere a ispezioni.
+Il CDF è l’autorità superiore di revisione nell’ambito delle sue competenze. Esso ha segnatamente il diritto di procedere a ispezioni.
 
-## Sezione 5: [^14] Contributi dei Cantoni a compensazione delle spese supplementari derivanti dall’integrazione di nuovi tratti nella rete delle strade nazionali
+## Sezione 5:[^16] Contributi dei Cantoni a compensazione delle spese supplementari derivanti dall’integrazione di nuovi tratti nella rete delle strade nazionali
 
 ###### Art. 15a
 
@@ -198,21 +198,21 @@ Le strade principali cui la Confederazione accorda contributi globali sono elenc
 
 <sup>1</sup> Le quote percentuali dei Cantoni al credito annuo sono fissate nell’allegato 2.
 
-<sup>2</sup> Esse sono calcolate in base alla lunghezza ponderata della strada, nella quale il criterio volume di traffico è valutato, in funzione della quantità di traffico, fino a un livello otto, mentre il criterio altitudine e carattere di strada di montagna è valutato, in funzione della topografia, fino a un livello sei.[^15]
+<sup>2</sup> Esse sono calcolate in base alla lunghezza ponderata della strada, nella quale il criterio volume di traffico è valutato, in funzione della quantità di traffico, fino a un livello otto, mentre il criterio altitudine e carattere di strada di montagna è valutato, in funzione della topografia, fino a un livello sei.[^17]
 
 <sup>3</sup> Se singoli fattori subiscono modifiche di limitata entità, il DATEC può adeguare l’allegato 2.
 
-###### Art. 18[^16] Strade principali nelle regioni di montagna e nelle regioni periferiche
+###### Art. 18[^18] Strade principali nelle regioni di montagna e nelle regioni periferiche
 
 I Cantoni con strade principali nelle regioni di montagna e nelle regioni periferiche che ricevono contributi forfetari conformemente all’articolo 14 LUMin sono indicati nell’allegato 3.
 
-# Capitolo 4: Infrastrutture di trasporto nelle città e negli agglomerati[^17]
+# Capitolo 4: Infrastrutture di trasporto nelle città e negli agglomerati[^19]
 
-###### Art. 18a[^18] Programma traffico d’agglomerato
+###### Art. 18a[^20] Programma traffico d’agglomerato
 
-<sup>1</sup> Le infrastrutture che rendono più efficiente e durevole il sistema globale dei trasporti nelle città e negli agglomerati (art. 17*a* LUMin) sono sostenute nel quadro di un programma di sviluppo (programma traffico d’agglomerato).
+<sup>1</sup> Le infrastrutture che rendono più efficiente e durevole il sistema globale dei trasporti nelle città e negli agglomerati (art. 17a LUMin) sono sostenute nel quadro di un programma di sviluppo (programma traffico d’agglomerato).
 
-<sup>2</sup> La prova che le condizioni di cui all’articolo 17*c* LUMin sono adempiute deve essere fornita mediante un programma d’agglomerato.
+<sup>2</sup> La prova che le condizioni di cui all’articolo 17*c* LUMin sono adempiute deve essere fornita mediante un programma d’agglomerato. In tale programma possono essere definite priorità geografiche o tematiche, purché non vi sia una necessità d’intervento prioritaria per altri spazi o temi nella città o nell’agglomerato avente diritto ai contributi in questione.[^21]
 
 <sup>3</sup>
 
@@ -222,7 +222,7 @@ Il DATEC stabilisce i requisiti dei programmi d’agglomerato e disciplina in pa
 - b. i criteri per l’esame dei programmi;
 - c. i diritti e gli obblighi di collaborazione degli enti responsabili.
 
-###### Art. 19[^19] Città e agglomerati aventi diritto ai contributi e rispettivi Comuni
+###### Art. 19[^22] Città e agglomerati aventi diritto ai contributi e rispettivi Comuni
 
 <sup>1</sup> Le città e gli agglomerati aventi diritto a contributi conformemente all’articolo 17*b* capoverso 2 LUMin sono designati nell’allegato 4.
 
@@ -236,9 +236,9 @@ Il DATEC stabilisce i requisiti dei programmi d’agglomerato e disciplina in pa
 
 <sup>6</sup> Se durante l’elaborazione o l’esame di un programma d’agglomerato un Comune avente diritto ai contributi si aggrega con un Comune che non ha diritto ai contributi, il Comune mantiene il diritto ai contributi per il programma d’agglomerato in questione.
 
-###### Art. 20[^20] Richieste
+###### Art. 20[^23] Richieste
 
-Le richieste di contributi per infrastrutture di trasporto nelle città e negli agglomerati devono essere presentate all’Ufficio federale dello sviluppo territoriale nel quadro del programma d’agglomerato.
+Le richieste di contributi per infrastrutture di trasporto nelle città e negli agglomerati devono essere presentate all’Ufficio federale dello sviluppo territoriale (ARE) nel quadro del programma d’agglomerato.
 
 ###### Art. 21 Costi computabili
 
@@ -249,7 +249,7 @@ Per il calcolo dei contributi federali sono computabili i seguenti costi:
 - a. i costi inerenti alla pianificazione, alla direzione lavori e alla sorveglianza;
 - b. i costi d’acquisto del terreno e quelli inerenti alla rilottizzazione dovuti al progetto;
 - c. i costi di costruzione e dei lavori di adattamento necessari;
-- d. i costi relativi alle misure di protezione dell’ambiente e del paesaggio, nonché alle misure di protezione contro i pericoli naturali.
+- d.[^24] i costi relativi alle misure di protezione dell’ambiente, del clima e del paesaggio, nonché alle misure di protezione contro i pericoli naturali.
 
 <sup>2</sup>
 
@@ -259,26 +259,50 @@ Non sono computabili:
 - b. indennità versate ad autorità e commissioni;
 - c. i costi d’acquisto e gli interessi dei crediti edilizi.
 
-###### Art. 21a[^21] Contributi federali forfetari
+###### Art. 21a[^25] Contributi federali forfetari
 
 <sup>1</sup>
 
-Nelle seguenti categorie, i contributi federali per provvedimenti con costi d’investimento fino a un determinato importo vengono versati a forfait:
+Per i programmi d’agglomerato di terza, quarta e quinta generazione, nelle seguenti categorie i contributi federali per provvedimenti con costi d’investimento fino a un determinato importo vengono versati a forfait:[^26]
 
-- a. traffico lento;
+- a.[^27] traffico lento (traffico pedonale e ciclistico);
 - b. riqualifica e sicurezza dello spazio stradale;
-- c. gestione del sistema dei trasporti;
+- c.[^28] gestione dei trasporti;
 - d. riqualifica di fermate di tram e autobus.
 
-<sup>2</sup> Il DATEC, d’intesa con il Dipartimento federale delle finanze, disciplina l’importo dei costi d’investimento fino al quale i contributi federali sono versati a forfait.
+<sup>2</sup> Il DATEC, d’intesa con il Dipartimento federale delle finanze (DFF), disciplina l’importo dei costi d’investimento fino al quale i contributi federali sono versati a forfait.[^29]
 
 <sup>3</sup> Disciplina il calcolo dei contributi federali forfetari o ne determina le aliquote. Il calcolo e la determinazione delle aliquote si basano sulla qualità concettuale dei provvedimenti e sui costi standardizzati per unità di prestazione.
 
 <sup>4</sup> In casi giustificati, il DATEC può rinunciare alla forfetizzazione e calcolare il contributo federale secondo l’articolo 21.
 
-###### Art. 22[^22] Entità dei contributi
+###### Art. 21b[^30] Contributi federali per i pacchetti di provvedimenti di modesta entità
 
-La partecipazione della Confederazione ai programmi d’agglomerato ammonta, in funzione della loro efficacia globale, al 30–50 per cento della somma dei costi computabili documentati secondo l’articolo 21 e dell’importo complessivo stabilito dalla Confederazione per i provvedimenti secondo l’articolo 21*a*, ma non supera il contributo massimo fissato dall’Assemblea federale.
+<sup>1</sup>
+
+Per i programmi d’agglomerato a partire dalla sesta generazione, i contributi federali vengono versati per i pacchetti di provvedimenti i cui costi computabili non superano un determinato importo (provvedimenti di modesta entità) nelle seguenti categorie:
+
+- a. traffico pedonale e ciclistico;
+- b. riqualifica e sicurezza dello spazio stradale;
+- c. gestione dei trasporti;
+- d. riqualifica di fermate di tram e autobus;
+- e. nuova costruzione di fermate di tram e autobus.
+
+<sup>2</sup> Il DATEC, d’intesa con il DFF, stabilisce l’importo dei costi computabili fino al quale un provvedimento è considerato di modesta entità.
+
+<sup>3</sup> In casi giustificati, il DATEC può calcolare secondo l’articolo 21 il contributo federale per un provvedimento presentato in un pacchetto di provvedimenti di modesta entità in un programma d’agglomerato.
+
+<sup>4</sup> L’ente responsabile può sostituire un provvedimento di modesta entità con un altro provvedimento di modesta entità della stessa categoria, a condizione che la nuova misura sia conforme alla concezione esaminata dalla Confederazione. Il Cantone interessato provvede affinché i contributi federali siano utilizzati conformemente alla legge.
+
+###### Art. 22[^31] Entità dei contributi federali
+
+La partecipazione della Confederazione a un programma d’agglomerato non supera l’importo massimo stanziato dall’Assemblea federale e ammonta, in funzione dell’efficacia globale del programma, al 30–50 per cento della somma dei seguenti importi:
+
+- a. importi dei costi computabili documentati secondo l’articolo 21;
+- b.
+  importi del credito d’impegno stanziato dall’Assemblea federale per:
+  - 1. provvedimenti secondo l’articolo 21*a* di programmi d’agglomerato di terza, quarta e quinta generazione,
+  - 2. pacchetti di provvedimenti di modesta entità secondo l’articolo 21*b* di programmi d’agglomerato a partire dalla sesta generazione.
 
 ###### Art. 23 Ente responsabile
 
@@ -292,24 +316,37 @@ La partecipazione della Confederazione ai programmi d’agglomerato ammonta, in 
 
 <sup>2</sup> Nella convenzione sulle prestazioni vanno disciplinati in particolare: i provvedimenti e i pacchetti di provvedimenti da realizzare, lo scadenzario, il contributo federale, le esigenze per l’allestimento dei rapporti, le competenze e le responsabilità, le modalità d’adeguamento, le composizioni in caso di mancato adempimento della convenzione, come anche la durata di validità.
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^32]
 
-<sup>4</sup> In base alla convenzione sulle prestazioni, l’Ufficio federale competente stabilisce con l’ente responsabile, nell’accordo sul finanziamento, le modalità di pagamento dei provvedimenti pronti per essere realizzati. Può convenire con l’ente responsabile che quest’ultimo realizzi i provvedimenti e che il contributo federale sia versato in un secondo tempo (prefinanziamento da parte dell’ente responsabile). Al momento della conclusione dell’accordo sul finanziamento non è necessario che i provvedimenti con contributo federale forfetario siano già pronti per essere realizzati.[^24]
+<sup>4</sup> In base alla convenzione sulle prestazioni, l’Ufficio federale competente stabilisce con l’ente responsabile, nell’accordo sul finanziamento, le modalità di pagamento dei provvedimenti pronti per essere realizzati. Può convenire con l’ente responsabile che quest’ultimo realizzi i provvedimenti e che il contributo federale sia versato in un secondo tempo (prefinanziamento da parte dell’ente responsabile). Al momento della conclusione dell’accordo sul finanziamento non è necessario che i provvedimenti con contributo federale forfetario e i provvedimenti di modesta entità siano già pronti per essere realizzati.[^33]
 
-<sup>5</sup> Se a ricevere il pagamento è un’impresa ai sensi della legge federale del 20 dicembre 1957[^25] sulle ferrovie, possono essere accordati prestiti rimborsabili condizionalmente, senza interessi.
+<sup>4bis</sup> L’ultimo versamento dei contributi federali per pacchetti di provvedimenti di modesta entità deve essere richiesto entro il 30 novembre del nono anno dopo l’approvazione del relativo decreto federale concernente il programma Traffico d’agglomerato.[^34]
 
-<sup>6</sup> ...[^26]
+<sup>5</sup> Se a ricevere il pagamento è un’impresa ai sensi della legge federale del 20 dicembre 1957[^35] sulle ferrovie, possono essere accordati prestiti rimborsabili condizionalmente, senza interessi.
 
-###### Art. 24a[^27] Prefinanziamento da parte dell’ente responsabile
+<sup>6</sup> ...[^36]
+
+###### Art. 24a[^37] Proroga della validità della convenzione sulle prestazioni per provvedimenti di programmi d’agglomerato di prima o seconda generazione
+
+<sup>1</sup>
+
+Su richiesta di un Cantone, l’ARE può prorogare la validità della convenzione sulle prestazioni di un programma d’agglomerato di prima o seconda generazione per un provvedimento, se:
+
+- a. tale provvedimento è di fondamentale importanza per il relativo programma d’agglomerato; e
+- b. l’attuazione del provvedimento necessita del coordinamento con la pianificazione di un’infrastruttura della Confederazione, tale pianificazione subisce un ritardo e pertanto non può essere concluso un accordo sul finanziamento per tale provvedimento entro la fine del 2027.
+
+<sup>2</sup> Un provvedimento è di fondamentale importanza se migliora notevolmente il sistema dei trasporti dell’insieme o di parti significative della città o dell’agglomerato avente diritto ai contributi.
+
+###### Art. 24b[^38] Prefinanziamento da parte dell’ente responsabile
 
 <sup>1</sup>
 
 Il prefinanziamento da parte dell’ente responsabile può essere convenuto se:
 
-- a.[^28] il provvedimento da realizzare è previsto nel corrispondente decreto federale relativo al programma Traffico d’agglomerato;
+- a.[^39] il provvedimento da realizzare è previsto nel corrispondente decreto federale relativo al programma Traffico d’agglomerato;
 - b. il prefinanziamento concerne il contributo federale per un solo provvedimento o un pacchetto di provvedimenti;
 - c. il provvedimento o il pacchetto di provvedimenti rispetta i principi di base del programma d’agglomerato, in particolare l’ordine di priorità ivi previsto;
-- d.[^29] l’accordo sul finanziamento prevede che il termine di versamento del contributo federale dipenda dalle condizioni quadro finanziarie del Fondo per le strade nazionali e il traffico d’agglomerato; e
+- d.[^40] l’accordo sul finanziamento prevede che il termine di versamento del contributo federale dipenda dalle condizioni quadro finanziarie del Fondo per le strade nazionali e il traffico d’agglomerato; e
 - e. l’accordo sul finanziamento prevede che gli interessi che ne risultano per l’ente responsabile non siano assunti dalla Confederazione.
 
 <sup>2</sup> L’Ufficio federale competente stabilisce il termine di versamento del contributo federale. Il termine è fissato nell’accordo sul finanziamento.
@@ -355,7 +392,7 @@ Per la lunghezza delle strade sono determinanti i dati più recenti su:
 
 ###### Art. 30 Oneri stradali
 
-<sup>1</sup> Per oneri stradali s’intendono le spese sostenute dai Cantoni per le strade principali e cantonali e per le altre strade aperte al traffico motorizzato nonché le spese sostenute dai Cantoni secondo l’allegato 1 OSN[^30] per il completamento della rete delle strade nazionali approvata. Sono determinanti gli ultimi tre anni per i quali sono disponibili dati statistici.
+<sup>1</sup> Per oneri stradali s’intendono le spese sostenute dai Cantoni per le strade principali e cantonali e per le altre strade aperte al traffico motorizzato nonché le spese sostenute dai Cantoni secondo l’allegato 1 OSN[^41] per il completamento della rete delle strade nazionali approvata. Sono determinanti gli ultimi tre anni per i quali sono disponibili dati statistici.
 
 <sup>2</sup> Per spese s’intendono le spese di personale, d’amministrazione, di costruzione, d’esercizio e di manutenzione, di segnaletica e di regolazione del traffico secondo il conto stradale.
 
@@ -389,17 +426,17 @@ I contributi ai Cantoni privi di strade nazionali sono ripartiti come segue:
 
 <sup>2</sup> Emana istruzioni segnatamente sui particolari del traffico dei pagamenti, della contabilità e dei bilanci nel quadro delle disposizioni sui servizi di cassa, pagamento e contabilità nell’Amministrazione federale.
 
-<sup>3</sup> Amministra il Fondo per le strade nazionali e il traffico d’agglomerato e, d’intesa con l’Amministrazione federale delle finanze, fissa l’indice, la procedura e la prova del rincaro.[^31]
+<sup>3</sup> Amministra il Fondo per le strade nazionali e il traffico d’agglomerato e, d’intesa con l’Amministrazione federale delle finanze, fissa l’indice, la procedura e la prova del rincaro.[^42]
 
-<sup>4</sup> D’intesa con il Dipartimento federale delle finanze e il Controllo federale delle finanze emana le istruzioni necessarie per l’esecuzione della vigilanza finanziaria e provvede al coordinamento dell’attività di controllo.
+<sup>4</sup> D’intesa con il DFF e il CDF emana le istruzioni necessarie per l’esecuzione della vigilanza finanziaria e provvede al coordinamento dell’attività di controllo.[^43]
 
-<sup>5</sup> L’Ufficio federale dello sviluppo territoriale esamina i programmi d’agglomerato, prepara le convenzioni sulle prestazioni e ne verifica periodicamente il rispetto.[^32]
+<sup>5</sup> L’ARE esamina i programmi d’agglomerato, prepara le convenzioni sulle prestazioni e ne verifica periodicamente il rispetto.[^44]
 
 ###### Art. 33 Disposizioni transitorie
 
 <sup>1</sup>
 
-Ai fondi e alle opere non trasferiti conformemente all’articolo 56 capoversi 3 e 4 OSN[^33] si applica, riguardo all’indennizzo, il seguente disciplinamento:
+Ai fondi e alle opere non trasferiti conformemente all’articolo 56 capoversi 3 e 4 OSN[^45] si applica, riguardo all’indennizzo, il seguente disciplinamento:
 
 - a. per i fondi, la Confederazione è risarcita secondo l’entità della sua partecipazione all’acquisto;
 - b. per le opere, il risarcimento avviene in funzione della partecipazione percentuale ai loro costi di costruzione. È determinante il valore venale dell’opera;
@@ -417,7 +454,7 @@ Ai fondi e alle opere non trasferiti conformemente all’articolo 56 capoversi 3
 
 <sup>7</sup> La partecipazione della Confederazione ai piani sociali dei Cantoni si eleva al 50 per cento dei costi sostenuti dai Cantoni, tuttavia al massimo al 50 per cento del salario annuo di base per persona interessata. In caso di pensionamento anticipato, la partecipazione è pari al massimo al 50 per cento del doppio del salario annuo di base. Non vi è alcuna partecipazione ai costi relativi al periodo precedente il 1° luglio 2007 e successivo al 1° gennaio 2011.
 
-###### Art. 33a[^34] Disposizione transitoria della modifica del 22 novembre 2017
+###### Art. 33a[^46] Disposizione transitoria della modifica del 22 novembre 2017
 
 L’Ufficio federale dei trasporti rimane competente per l’accompagnamento dei progetti ferroviari e dei progetti dei trasporti pubblici per i quali la Confederazione ha deciso lo sblocco dei crediti prima del 1° gennaio 2016.
 
@@ -425,15 +462,15 @@ L’Ufficio federale dei trasporti rimane competente per l’accompagnamento dei
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. Ordinanza del 9 novembre 1965[^35] sulla costruzione e manutenzione delle strade nazionali;
-- 2. Ordinanza dell’8 aprile 1987[^36] sulle strade principali;
-- 3. Ordinanza del 25 aprile 1990[^37] sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l’ordinanza contro l’inquinamento atmosferico;
-- 4. Ordinanza del 9 dicembre 1985[^38] sulla ripartizione delle quote dell’imposta sugli oli minerali non direttamente vincolate alle opere;
-- 5. Ordinanza del 6 novembre 1991[^39] sulla separazione dei modi di traffico.
+- 1. Ordinanza del 9 novembre 1965[^47] sulla costruzione e manutenzione delle strade nazionali;
+- 2. Ordinanza dell’8 aprile 1987[^48] sulle strade principali;
+- 3. Ordinanza del 25 aprile 1990[^49] sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l’ordinanza contro l’inquinamento atmosferico;
+- 4. Ordinanza del 9 dicembre 1985[^50] sulla ripartizione delle quote dell’imposta sugli oli minerali non direttamente vincolate alle opere;
+- 5. Ordinanza del 6 novembre 1991[^51] sulla separazione dei modi di traffico.
 
 ###### Art. 35 Modifica del diritto vigente
 
-…[^40]
+…[^52]
 
 ###### Art. 36 Entrata in vigore
 
@@ -745,6 +782,8 @@ Lyss
 
 Martigny
 
+Mels-Sargans
+
 Monthey
 
 Neuchâtel
@@ -752,6 +791,8 @@ Neuchâtel
 Olten–Zofingen
 
 Rapperswil-Jona–Rüti
+
+Reinach (AG)
 
 Rheintal
 
@@ -838,43 +879,55 @@ Allegato 6
 | JU | 1,26 |
 | Totale | **60,00** |
 
-[^1]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^1]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
 [^2]: RS 725.11
 [^3]: RS 725.116.2
-[^4]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^5]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^6]: Nuovo testo giusta il n. I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4605).
+[^4]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^5]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^6]: Nuovo testo giusta la cifra I dell’O del 22 ago. 2012, in vigore dal 1° ott. 2012 (RU 2012 4605).
 [^7]: RS 451
-[^8]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^8]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
 [^9]: RS 725.13
 [^10]: RS 725.111
-[^11]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^11]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
 [^12]: RS 725.111
 [^13]: RS 814.318.142.1
-[^14]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2020 (RU 2017 6801).
-[^15]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^16]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^17]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^18]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^19]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 512).
-[^20]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^21]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^22]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^23]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6801).
-[^24]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^25]: RS 742.101
-[^26]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6801).
-[^27]: Introdotto dal n. I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 491).
-[^28]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^29]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^30]: RS 725.111
-[^31]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^32]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^33]: RS 725.111
-[^34]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^35]: [RU 1965 1007]
-[^36]: [RU 1987 725 1278, 1996 2243 3393 app. n. 6 lett. a, 1999 2204 n. II 2387 n. I 3]
-[^37]: [RU 1990 695, 1996 3393 app. n. 6 lett. b, 1997 1586, 2004 4623 n. II]
-[^38]: [RU 1985 1967, 1995 1327, 1996 3393 app. n. 6 lett. c]
-[^39]: [RU 1991 2404, 1996 3393 app. n. 6 lett. d, 1997 1599, 2004 4625]
-[^40]: La mod. può essere consultata alla RU 2007 5987.
+[^14]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^15]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^16]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2020 (RU 2017 6801).
+[^17]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^18]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^19]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^20]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^21]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^22]: Nuovo testo giusta la cifra I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 512).
+[^23]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^24]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^25]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^26]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^27]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^28]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^29]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^30]: Introdotto dalla cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^31]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^32]: Abrogato dalla cifra I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6801).
+[^33]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^34]: Introdotto dalla cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^35]: RS 742.101
+[^36]: Abrogato dalla cifra I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6801).
+[^37]: Introdotto dalla cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^38]: Originario art. 24a. Introdotto dalla cifra I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 491).
+[^39]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^40]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^41]: RS 725.111
+[^42]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^43]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^44]: Introdotto dalla cifra I dell’O del 22 nov. 2017 (RU 2017 6801). Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^45]: RS 725.111
+[^46]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^47]: [RU 1965 1007]
+[^48]: [RU 1987 725, 1278; 1996 2243, 3393 app. n. 6 lett. a; 1999 2204 cifra II, 2387 cifra I 3]
+[^49]: [RU 1990 695; 1996 3393 app. n. 6 lett. b; 1997 1586; 2004 4623 cifra II]
+[^50]: [RU 1985 1967; 1995 1327; 1996 3393 app. n. 6 lett. c]
+[^51]: [RU 1991 2404; 1996 3393 app. n. 6 lett. d; 1997 1599; 2004 4625]
+[^52]: La mod. può essere consultata alla RU 2007 5987.
