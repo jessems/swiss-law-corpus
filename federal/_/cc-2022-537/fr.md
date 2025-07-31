@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/537"
 title: "Loi fédérale du 15 juin 2018 sur l’analyse génétique humaine (LAGH)"
 short: "LAGH"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/537/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2022-537-20221201-fr-xml-5.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/537/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2022-537-20250801-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale<br>sur l’analyse génétique humaine[^1]*
 
 (LAGH)
 
-du 15 juin 2018 (État le 1<sup>er</sup> décembre 2022)
+du 15 juin 2018 (État le 1<sup>er</sup> août 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -58,15 +58,15 @@ Les analyses génétiques réalisées dans le but de déterminer des caractéris
 
 <sup>2</sup>
 
-Les art. 3 à 12, 27, 33 et 56 à 58 s’appliquent aux analyses génétiques visant la typisation des groupes sanguins ou des caractéristiques sanguines ou tissulaires réalisées dans le cadre de transfusions sanguines et de transplantations d’organes, de tissus et de cellules. Le Conseil fédéral peut, après avoir entendu la commission:
+Les art. 3 à 12, 16, al. 2, let. b, 17, al. 1, let. b et c, 2, let. b, et 3, ainsi que les art. 27, 33 et 56 à 58 s’appliquent aux analyses génétiques visant la typisation des groupes sanguins ou des caractéristiques sanguines ou tissulaires réalisées dans le cadre de transfusions sanguines et de transplantation d’organes, de tissus et de cellules. Le Conseil fédéral peut, après avoir entendu la commission d’experts:[^4]
 
-- a. exclure du champ d’application de la présente loi de telles analyses lorsque leur réalisation ne génère pas d’informations excédentaires concernant des caractéristiques qui sont transmises aux descendants;
+- a.[^5] disposer que seuls les art. 16, al. 2, let. b, et 17, al. 1, let. b et c, 2, let. b, et 3, s’appliquent lorsque la réalisation de tels examens ne génère pas d’informations excédentaires concernant des caractéristiques qui sont transmises aux descendants;
 - b. prévoir des dispositions dérogatoires concernant l’information visée à l’art. 6;
 - c. déclarer les dispositions qui régissent les analyses visant la typisation des groupes sanguins ou des caractéristiques sanguines ou tissulaires également applicables aux analyses génétiques réalisées dans le cadre du suivi d’une transplantation.
 
-<sup>3</sup> Outre le chapitre 5, seuls les art. 3 à 5, 7 à 13, 15 et 56 à 58 s’appliquent à l’établissement de profils d’ADN visant à déterminer la filiation ou l’identité d’une personne. L’utilisation de profils d’ADN dans les procédures pénales et pour l’identification de personnes inconnues ou disparues est régie par la loi du 20 juin 2003 sur les profils d’ADN[^4].
+<sup>3</sup> Outre le chapitre 5, seuls les art. 3 à 5, 7 à 13, 15 et 56 à 58 s’appliquent à l’établissement de profils d’ADN visant à déterminer la filiation ou l’identité d’une personne. L’utilisation de profils d’ADN dans les procédures pénales et pour l’identification de personnes inconnues ou disparues est régie par la loi du 20 juin 2003 sur les profils d’ADN[^6].
 
-<sup>4</sup> Les analyses génétiques et prénatales réalisées dans le cadre de la recherche sur les maladies humaines et sur la structure et le fonctionnement du corps humain se conforment à la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^5].
+<sup>4</sup> Les analyses génétiques et prénatales réalisées dans le cadre de la recherche sur les maladies humaines et sur la structure et le fonctionnement du corps humain se conforment à la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^7].
 
 ###### Art. 3 Définitions
 
@@ -185,7 +185,7 @@ Les analyses génétiques et prénatales doivent être réalisées conformément
 Une analyse génétique peut être réalisée en dérogation à l’al. 1 si le risque et l’atteinte à la personne incapable de discernement sont minimes et que celle-ci n’exprime pas de manière identifiable, verbalement ou par un comportement particulier, son refus de l’analyse et:
 
 - a. s’il n’existe pas d’autre moyen de détecter, au sein de la famille, une grave maladie héréditaire ou le statut de porteur d’une telle maladie et que le résultat de l’analyse est d’une grande utilité pour la santé des membres de la famille ou fournit des informations essentielles pour leur *planning* familial, ou
-- b. si l’analyse a pour but de déterminer si des tissus, des cellules ou le sang d’une personne incapable de discernement conviennent, compte tenu de ses groupes sanguins ou de ses caractéristiques sanguines ou tissulaires, à un transfert chez un receveur au sens de la loi du 8 octobre 2004 sur la transplantation[^6] ou de la loi du 15 décembre 2000 sur les produits thérapeutiques[^7].
+- b.[^8] si l’analyse en rapport avec une transplantation ou une transfusion autorisées en vertu de la loi du 8 octobre 2004 sur la transplantation[^9] ou la loi du 15 décembre 2000 sur les produits thérapeutiques[^10] est nécessaire.
 
 ###### Art. 17 Analyses prénatales
 
@@ -283,7 +283,7 @@ Le conseil dispensé doit contenir, en sus de l’information visée à l’art.
 
 <sup>3</sup> Si la femme enceinte envisage un avortement dans le cadre de l’analyse, elle doit également être informée des autres solutions et de l’existence d’associations de parents d’enfants handicapés et de groupes d’entraide.
 
-<sup>4</sup> Le conjoint ou le partenaire de la femme enceinte est si possible associé au conseil génétique.
+<sup>4</sup> Le mari ou l’épouse ou le ou la partenaire de la femme enceinte est si possible associé au conseil génétique.[^11]
 
 ###### Art. 23 Information en cas d’analyse prénatale visant à évaluer un risque
 
@@ -301,7 +301,7 @@ Avant toute analyse prénatale visant à évaluer un risque, la femme enceinte d
 
 <sup>2</sup> Ces services donnent des informations et des conseils généraux en matière d’analyses prénatales et, sur demande, servent d’intermédiaires avec les associations de parents d’enfants handicapés ou les groupes d’entraide.
 
-<sup>3</sup> Les cantons peuvent confier les tâches prévues à l’al. 2 aux centres de consultation au sens de la loi fédérale du 9 octobre 1981 sur les centres de consultation en matière de grossesse[^8].
+<sup>3</sup> Les cantons peuvent confier les tâches prévues à l’al. 2 aux centres de consultation au sens de la loi fédérale du 9 octobre 1981 sur les centres de consultation en matière de grossesse[^12].
 
 ###### Art. 25 Forme du consentement
 
@@ -313,7 +313,7 @@ Le consentement à une analyse génétique présymptomatique, à une analyse gé
 
 <sup>2</sup> Lorsque la personne concernée est incapable de discernement, la personne habilitée à la représenter ne peut pas refuser de prendre connaissance des résultats de l’analyse si cela est nécessaire pour protéger la santé de la personne incapable de discernement.
 
-<sup>3</sup> Si la communication du résultat à des membres de la famille ou à d’autres proches est indispensable à la protection de leurs intérêts et que le consentement de la personne concernée à la communication fait défaut, le médecin peut demander à l’autorité cantonale compétente de lever le secret professionnel, conformément à l’art. 321, ch. 2, du code pénal[^9]. L’autorité peut solliciter l’avis de la commission.
+<sup>3</sup> Si la communication du résultat à des membres de la famille ou à d’autres proches est indispensable à la protection de leurs intérêts et que le consentement de la personne concernée à la communication fait défaut, le médecin peut demander à l’autorité cantonale compétente de lever le secret professionnel, conformément à l’art. 321, ch. 2, du code pénal[^13]. L’autorité peut solliciter l’avis de la commission.
 
 ###### Art. 27 Communication des informations excédentaires
 
@@ -495,14 +495,14 @@ Sous réserve de l’art. 40, ni l’employeur ni un médecin mandaté par l’e
 En lien avec des rapports de travail, le médecin mandaté par l’employeur peut prescrire une analyse génétique présymptomatique lorsque, outre les dispositions applicables aux analyses génétiques dans le domaine médical, les conditions suivantes sont remplies:
 
 - a. le poste est soumis aux dispositions sur la prévention dans le domaine de la médecine du travail en vertu d’une décision de la Caisse nationale suisse d’assurance en cas d’accidents (CNA) ou à d’autres dispositions fédérales qui prescrivent une analyse médicale pour évaluer l’aptitude de la personne concernée à exercer l’activité en question en raison de risques susceptibles de provoquer une maladie professionnelle ou une atteinte grave à l’environnement, ou de causer un accident important à des tiers ou une atteinte importante à la santé de tiers;
-- b. les mesures prises sur le lieu de travail au sens de l’art. 82 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^10] ou d’autres dispositions légales ne suffisent pas à écarter les risques visés à la let. a;
+- b. les mesures prises sur le lieu de travail au sens de l’art. 82 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^14] ou d’autres dispositions légales ne suffisent pas à écarter les risques visés à la let. a;
 - c. la prédisposition génétique considérée est pertinente, selon l’état des connaissances scientifiques, pour la maladie professionnelle, le risque d’atteinte à l’environnement ou le risque d’accident de tiers ou d’atteinte à la santé de tiers; la commission a confirmé la pertinence et reconnu la fiabilité de la méthode d’analyse utilisée pour détecter la prédisposition.
 
 <sup>2</sup> Si l’analyse génétique doit être réalisée pour prévenir une maladie professionnelle, l’autorisation de la CNA est requise.
 
 ###### Art. 41 Surveillance
 
-La surveillance du respect des art. 37 à 40 par l’employeur est régie par les dispositions de la loi du 13 mars 1964 sur le travail[^11] et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^12].
+La surveillance du respect des art. 37 à 40 par l’employeur est régie par les dispositions de la loi du 13 mars 1964 sur le travail[^15] et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^16].
 
 ## Section 3 Analyses génétiques dans le cadre de rapports d’assurance
 
@@ -516,7 +516,7 @@ Une institution d’assurance ne peut exiger, en vue de l’établissement d’u
 
 Une institution d’assurance ne peut ni demander ni utiliser les données génétiques relatives au preneur d’assurance qui proviennent d’analyses génétiques présymptomatiques réalisées antérieurement, lorsque l’assurance:
 
-- a. est entièrement ou partiellement régie par la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales[^13];
+- a. est entièrement ou partiellement régie par la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales[^17];
 - b. relève de la prévoyance professionnelle dans les domaines obligatoire et surobligatoire;
 - c. a été contractée au titre de l’obligation de verser le salaire en cas de maladie ou de maternité;
 - d. est une assurance-vie portant sur une somme d’assurance de 400 000 francs au plus;
@@ -579,7 +579,7 @@ Lorsque la personne avec laquelle un lien de filiation doit être déterminé es
 
 ###### Art. 49 En procédure civile
 
-<sup>1</sup> Dans une procédure civile, le profil d’ADN d’une partie ou d’un tiers ne peut être établi que sur ordre du juge ou avec le consentement écrit de la personne concernée. Pour le reste, les dispositions du code de procédure civile[^14] s’appliquent.
+<sup>1</sup> Dans une procédure civile, le profil d’ADN d’une partie ou d’un tiers ne peut être établi que sur ordre du juge ou avec le consentement écrit de la personne concernée. Pour le reste, les dispositions du code de procédure civile[^18] s’appliquent.
 
 <sup>2</sup> Les échantillons prélevés dans le cadre de la procédure et les données provenant de ces échantillons doivent être conservés par le laboratoire jusqu’à l’entrée en force du jugement. Le juge qui a ordonné l’analyse informe le laboratoire de l’entrée en force.
 
@@ -597,7 +597,7 @@ Lorsque la personne avec laquelle un lien de filiation doit être déterminé es
 
 <sup>2</sup> Un enfant incapable de discernement dont le lien de filiation doit être déterminé ne peut être représenté par la personne avec laquelle l’existence de ce lien est examinée.
 
-<sup>3</sup> Dans le cas des profils d’ADN visant à déterminer la filiation, le laboratoire qui établit le profil d’ADN doit, avant de procéder à l’analyse, informer la personne concernée des dispositions du code civil[^15] relatives à l’établissement de la filiation et des possibles répercussions psychiques et sociales de l’analyse. L’information doit être transmise par écrit.
+<sup>3</sup> Dans le cas des profils d’ADN visant à déterminer la filiation, le laboratoire qui établit le profil d’ADN doit, avant de procéder à l’analyse, informer la personne concernée des dispositions du code civil[^19] relatives à l’établissement de la filiation et des possibles répercussions psychiques et sociales de l’analyse. L’information doit être transmise par écrit.
 
 ###### Art. 52 Dispositions supplémentaires pour les profils d’ADN prénatals visant à déterminer la paternité
 
@@ -705,7 +705,7 @@ Est puni de l’amende quiconque, intentionnellement:
 
 <sup>1</sup> La poursuite et le jugement des infractions à la présente loi incombent aux cantons.
 
-<sup>2</sup> Les art. 6 et 7, qui régissent les infractions commises dans une entreprise, et l’art. 15, qui régit les faux dans les titres et l’obtention frauduleuse d’une constatation fausse, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^16] sont applicables.
+<sup>2</sup> Les art. 6 et 7, qui régissent les infractions commises dans une entreprise, et l’art. 15, qui régit les faux dans les titres et l’obtention frauduleuse d’une constatation fausse, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^20] sont applicables.
 
 # Chapitre 9 Dispositions finales
 
@@ -719,7 +719,7 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 <sup>2</sup> Les autorisations délivrées pour la réalisation d’analyses génétiques et les reconnaissances pour l’établissement de profils d’ADN en vertu de l’ancien droit restent valables.
 
-<sup>3</sup> Les programmes de dépistage en cours lors de l’entrée en vigueur de la loi fédérale du 8 octobre 2004 sur l’analyse génétique humaine[^17] ne requièrent pas d’autorisation.
+<sup>3</sup> Les programmes de dépistage en cours lors de l’entrée en vigueur de la loi fédérale du 8 octobre 2004 sur l’analyse génétique humaine[^21] ne requièrent pas d’autorisation.
 
 <sup>4</sup> Les autorisations délivrées pour les programmes de dépistage en vertu de l’ancien droit restent valables.
 
@@ -729,7 +729,7 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> décembre 2022[^18]
+Date de l’entrée en vigueur: 1<sup>er</sup> décembre 2022[^22]
 
 Annexe
 
@@ -739,31 +739,35 @@ Annexe
 
 I
 
-La loi fédérale du 8 octobre 2004 sur l’analyse génétique humaine[^19] est abrogée.
+La loi fédérale du 8 octobre 2004 sur l’analyse génétique humaine[^23] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^20]
+…[^24]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2017 5253
-[^4]: RS 363
-[^5]: RS 810.30
-[^6]: RS 810.21
-[^7]: RS 812.21
-[^8]: RS 857.5
-[^9]: RS 311.0
-[^10]: RS 832.20
-[^11]: RS 822.11
-[^12]: RS 832.20
-[^13]: RS 830.1
-[^14]: RS 272
-[^15]: RS 210
-[^16]: RS 313.0
-[^17]: RO 2007 635; 2013 3215
-[^18]: ACF du 23 sept. 2022
-[^19]: [RO 2007 635; 2013 3215 annexe ch. 3]
-[^20]: Les mod. peuvent être consultées au RO 2022 537.
+[^4]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 29 sept. 2023, en vigueur depuis le 1er août 2025 (RO 2025 421; FF 2023 721).
+[^5]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 29 sept. 2023, en vigueur depuis le 1er août 2025 (RO 2025 421; FF 2023 721).
+[^6]: RS 363
+[^7]: RS 810.30
+[^8]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 29 sept. 2023, en vigueur depuis le 1er août 2025 (RO 2025 421; FF 2023 721).
+[^9]: RS 810.21
+[^10]: RS 812.21
+[^11]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 29 sept. 2023, en vigueur depuis le 1er août 2025 (RO 2025 421; FF 2023 721).
+[^12]: RS 857.5
+[^13]: RS 311.0
+[^14]: RS 832.20
+[^15]: RS 822.11
+[^16]: RS 832.20
+[^17]: RS 830.1
+[^18]: RS 272
+[^19]: RS 210
+[^20]: RS 313.0
+[^21]: RO 2007 635; 2013 3215
+[^22]: ACF du 23 sept. 2022
+[^23]: [RO 2007 635; 2013 3215 annexe ch. 3]
+[^24]: Les mod. peuvent être consultées au RO 2022 537.
