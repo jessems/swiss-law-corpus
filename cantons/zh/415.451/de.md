@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.451"
 title: "Organisationsreglement der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2024-08-01"
-source: "https://zh.odat.ch/cc/415.451-126.html"
+version: "2025-08-01"
+source: "https://zh.odat.ch/cc/415.451-130.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22265"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -80,7 +80,8 @@ Die Seminare der Fakultät sind Instituten gleichgestellt. Die Bestimmungen des 
 - 6. die Wahl oder Nominierung der Delegierten der Fakultät in gesamtuniversitäre und ausseruniversitäre Ämter und Kommissionen,
 - 7. die Wahl der Delegierten der Fakultät für besondere Aufgaben,
 - 8. den Erlass des Organisationsreglements der Fakultät, der Verordnung über die Titularprofessur, der Habilitationsordnung, der Studienordnungen und der Verordnungen über die Weiterbildungsstudiengänge, jeweils unter Vorbehalt der Genehmigung durch die Erweiterte Universitätsleitung,
-- 9. den Erlass der Doktoratsordnung.
+- 9. den Erlass der Doktoratsordnung,
+- 10. [^5] den Erlass von weiteren Richtlinien und Reglementen, die von Ziff. 8 und 9 nicht erfasst werden.
 
 ###### § 6 Delegation
 
@@ -189,7 +190,7 @@ Der Fakultätsvorstand
 
 ###### § 16 Zuständigkeit
 
-<sup>1</sup> Die Dekanin oder der Dekan erfüllt die ihr oder ihm zugewiesenen Aufgaben und Verantwortlichkeiten insbesondere gemäss Universitätsgesetz, Universitätsordnung der Universität Zürich, Finanzhandbuch der Universität Zürich\* und Personalverordnung der Universität Zürich vom 29. September 2014[^5].
+<sup>1</sup> Die Dekanin oder der Dekan erfüllt die ihr oder ihm zugewiesenen Aufgaben und Verantwortlichkeiten insbesondere gemäss Universitätsgesetz, Universitätsordnung der Universität Zürich, Finanzhandbuch der Universität Zürich\* und Personalverordnung der Universität Zürich vom 29. September 2014[^6].
 
 <sup>2</sup> Sie oder er ist insbesondere zuständig für:
 
@@ -396,4 +397,5 @@ Das Dekanat bewahrt Akten für einen Zeitraum von zehn Jahren auf. Danach werden
 [^2]: Inkrafttreten: 1. August 2024.
 [^3]: LS 415.11.
 [^4]: LS 415.111.
-[^5]: LS 415.21.
+[^5]: Eingefügt durch B vom 21. Februar 2025 (OS 80, 176; ABl 2025-05-16). In Kraft seit 1. August 2025.
+[^6]: LS 415.21.
