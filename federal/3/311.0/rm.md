@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Cudesch penal svizzer dals 21 da december 1937"
 short: "CP"
 lang: "rm"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20250101/rm/xml/fedlex-data-admin-ch-eli-cc-54-757_781_799-20250101-rm-xml.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20250801/rm/xml/fedlex-data-admin-ch-eli-cc-54-757_781_799-20250801-rm-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Cudesch penal svizzer
 
-dals 21 da december 1937 (versiun dal 1. da schaner 2025)
+dals 21 da december 1937 (versiun dal 1. d’avust 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1038,7 +1038,7 @@ Independentamain da l’autezza dal chasti expulsescha la dretgira la persuna es
 
 ##### b. Expulsiun betg obligatorica
 
-###### Art. 66a<sup>bis</sup><sup>[^87]</sup>
+###### Art. 66a<sup>bis</sup><sup></sup><sup>[^87]</sup>
 
 La dretgira po expulsar ina persuna estra per ina durada da 3–15 onns da la Svizra, sch’ella vegn sentenziada ad in chasti u sch’i vegn ordinada cunter ella ina mesira tenor ils artitgels 59–61 u 64 pervia d’in crim u d’in delict betg previs en l’artitgel 66*a*.
 
@@ -2027,7 +2027,7 @@ vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 #### Fauss alarm
 
-###### Art. 128<sup>bis</sup>[^188]
+###### Art. 128<sup>bis</sup><sup></sup>[^188]
 
 Tgi che alarmescha cunter meglier savair e senza motiv in servetsch da segirezza public u d’utilitad publica, in servetsch da salvament u in servetsch d’agid, en spezial la polizia, ils pumpiers u la sanitad, vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
@@ -2168,7 +2168,7 @@ Tgi che dovra illegalmain valurs da facultad, da las qualas el è vegnì en poss
 
 #### Access illegal ad in sistem d’elavuraziun da datas
 
-###### Art. 143<sup>bis</sup>[^202]
+###### Art. 143<sup>bis</sup><sup></sup>[^202]
 
 <sup>1</sup> Tgi che penetrescha illegalmain tras indrizs da transmissiun da datas en in sistem d’elavuraziun da datas ester ch’è segirà spezialmain cunter ses access, vegn chastià, sin plant, cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
@@ -2260,7 +2260,7 @@ vegn chastià, sin plant, cun in chasti da detenziun da fin 3 onns u cun in chas
 
 #### Fabritgar e metter en circulaziun materialias per decodar nunautorisadamain purschidas codadas
 
-###### Art. 150<sup>bis</sup>[^210]
+###### Art. 150<sup>bis</sup><sup></sup>[^210]
 
 <sup>1</sup> Tgi che fabritga, importa, exporta, transporta, metta en circulaziun u installescha apparats, dals quals las parts u ils programs per elavurar datas èn previs u adattads per decodar nunautorisadamain programs da radiodiffusiun u servetschs da telecommunicaziun, vegn chastià, sin plant, cun multa.[^211]
 
@@ -2385,7 +2385,7 @@ Sch’il malfatg precedent è in delict che vegn persequità sin plant, vegn la 
 
 ###### Art. 161[^221]
 
-###### Art. 161<sup>bis</sup>[^222]
+###### Art. 161<sup>bis</sup><sup></sup>[^222]
 
 ### 2. Violaziun dal secret da fabricaziun u da fatschenta
 
@@ -2505,7 +2505,7 @@ vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 <sup>2</sup> …[^226]
 
-###### Art. 171<sup>bis</sup>[^227]
+###### Art. 171<sup>bis</sup><sup></sup>[^227]
 
 ### 4. Disposiziuns generalas
 
@@ -2513,7 +2513,7 @@ vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 ###### Art. 172[^228]
 
-###### Art. 172<sup>bis</sup><sup>[^229]</sup>
+###### Art. 172<sup>bis</sup><sup></sup><sup>[^229]</sup>
 
 #### Delicts da facultad minimals
 
@@ -2605,7 +2605,7 @@ vegn chastià, sin plant, cun multa.
 
 #### Tadlar u registrar discurs esters
 
-###### Art. 179<sup>bis</sup>[^239]
+###### Art. 179<sup>bis</sup><sup></sup>[^239]
 
 Tgi che taidla cun in apparat per tadlar zuppà u registrescha sin in portatun in discurs ester betg public senza il consentiment da tut ils participads,
 
@@ -2617,7 +2617,7 @@ vegn chastià, sin plant, cun in chasti da detenziun da fin 3 onns u cun in chas
 
 #### Registraziun betg autorisada d’ina conversaziun
 
-###### Art. 179<sup>ter</sup>[^240]
+###### Art. 179<sup>ter</sup><sup></sup>[^240]
 
 Tgi che, sco participant d’ina conversaziun, registrescha sin in portatun ina conversaziun betg publica senza il consentiment dals auters participads,
 
@@ -2627,7 +2627,7 @@ vegn chastià, sin plant, cun in chasti da detenziun da fin 1 onn u cun in chast
 
 #### Violaziun da la sfera secreta u privata tras apparats da registraziun
 
-###### Art. 179<sup>quater</sup>[^241]
+###### Art. 179<sup>quater</sup><sup></sup>[^241]
 
 Tgi che observa cun in apparat da registraziun u registrescha sin in purtader da maletgs in fatg or da la sfera secreta u in fatg che n’è betg senza auter accessibel a mintgin or da la sfera privata d’ina autra persuna senza il consentiment da quella,
 
@@ -2639,7 +2639,7 @@ vegn chastià, sin plant, cun in chasti da detenziun da fin 3 onns u cun in chas
 
 #### Registraziuns betg chastiablas
 
-###### Art. 179<sup>quinquies</sup>[^242]
+###### Art. 179<sup>quinquies</sup><sup></sup>[^242]
 
 <sup>1</sup>
 
@@ -2652,7 +2652,7 @@ Betg chastiabel, ni tenor l’artitgel 179<sup>bis</sup> alinea 1 ni tenor l’a
 
 #### Metter en circulaziun e far reclama per apparats per tadlar zuppads, per apparats da registraziun dal tun e da maletgs
 
-###### Art. 179<sup>sexies</sup>[^244]
+###### Art. 179<sup>sexies</sup><sup></sup>[^244]
 
 <sup>1.</sup> Tgi che producescha, importa, exporta, acquista, depositescha, posseda, dat vinavant, surlascha ad in auter, venda, dat en locaziun, empresta u metta en in’autra moda en circulaziun apparats tecnics che servan particularmain per tadlar u per registrar illegalmain tun e maletg ubain fa reclama per tals apparats u dat instrucziuns per la construcziun da quests apparats,
 
@@ -2664,13 +2664,13 @@ Sche la terza persuna è ina persuna giuridica, ina societad collectiva u ina so
 
 #### Abus d’in indriz da telecommunicaziun
 
-###### Art. 179<sup>septies</sup>[^246]
+###### Art. 179<sup>septies</sup><sup></sup>[^246]
 
 Tgi che fa abus d’in indriz da telecommunicaziun per inquietar u per mulestar autras persunas, vegn chastià, sin plant, cun in chasti da detenziun da fin 1 onn u cun in chasti pecuniar.
 
 #### Surveglianza uffiziala, nunchastiabladad
 
-###### Art. 179<sup>octies</sup>[^247]
+###### Art. 179<sup>octies</sup><sup></sup>[^247]
 
 <sup>1</sup> Tgi che ordinescha u fa, cun l’explicita autorisaziun legala, la surveglianza da la correspundenza postala e dal traffic da telecommunicaziun d’ina persuna ubain fa diever d’apparats tecnics da surveglianza (art. 179<sup>bis</sup> ss.), n’è betg chastiabel, sch’el dumonda immediatamain l’approvaziun da la dretgira cumpetenta.
 
@@ -2678,13 +2678,13 @@ Tgi che fa abus d’in indriz da telecommunicaziun per inquietar u per mulestar 
 
 #### Procuraziun nunautorisada da datas da persunas
 
-###### Art. 179<sup>novies</sup>[^249]
+###### Art. 179<sup>novies</sup> [^249]
 
 Tgi che sa procura senza autorisaziun datas persunalas spezialmain sensiblas, che n’èn betg accessiblas per mintgin, vegn chastià, sin plant, cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 #### Abus d’identitad
 
-###### Art. 179<sup>decies</sup>[^250]
+###### Art. 179<sup>decies</sup> [^250]
 
 Tgi che dovra l’identitad d’ina autra persuna senza ses consentiment, cun l’intent da donnegiar tala u da procurar in avantatg illegal a sasez u ad in terz, vegn chastià, sin plant, cun in chasti da detenziun da fin 1 onn u cun in chasti pecuniar.
 
@@ -2776,7 +2776,7 @@ vegn chastià cun in chasti da detenziun d’almain 1 onn.
 
 ### Spariziun sfurzada
 
-###### Art. 185<sup>bis</sup><sup>[^263]</sup>
+###### Art. 185<sup>bis</sup><sup></sup><sup>[^263]</sup>
 
 <sup>1</sup>
 
@@ -3086,7 +3086,7 @@ Sch’igl ha dà mo in pitschen donn, po il delinquent vegnir chastià cun in ch
 
 ### Periclitaziun tras energia nucleara, tras radioactivitad e tras radis ionisants
 
-###### Art. 226<sup>bis</sup>[^306]
+###### Art. 226<sup>bis</sup><sup></sup>[^306]
 
 <sup>1</sup> Tgi che metta, tras energia nucleara, tras materias radioactivas u tras radis ionisants, en privel intenziunadamain la vita u la sanadad d’umans ubain proprietad estra d’ina valur considerabla, vegn chastià cun in chasti da detenziun u cun in chasti pecuniar.
 
@@ -3094,7 +3094,7 @@ Sch’igl ha dà mo in pitschen donn, po il delinquent vegnir chastià cun in ch
 
 ### Acziuns preparatoricas chastiablas
 
-###### Art. 226<sup>ter</sup>[^307]
+###### Art. 226<sup>ter</sup><sup></sup>[^307]
 
 <sup>1</sup> Tgi che fa sistematicamain preparaziuns concretas tecnicas u organisatoricas per metter en privel tras energia nucleara, tras materias radioactivas u tras radis ionisants la vita u la sanadad d’umans ubain proprietad estra d’ina valur considerabla, vegn chastià cun in chasti da detenziun da fin 5 onns u cun in chasti pecuniar.
 
@@ -3148,7 +3148,7 @@ vegn chastià cun in chasti da detenziun da fin 5 onns u cun in chasti pecuniar.
 
 ### Periclitaziun tras organissems modifitgads geneticamain u tras organissems patogens
 
-###### Art. 230<sup>bis</sup>[^311]
+###### Art. 230<sup>bis</sup><sup></sup>[^311]
 
 <sup>1</sup>
 
@@ -3449,7 +3449,7 @@ Tgi che tementa la populaziun tras smanatschar u tras simular in privel per il c
 
 ### Acziuns preparatoricas chastiablas
 
-###### Art. 260<sup>bis</sup><sup>[^338]</sup>
+###### Art. 260<sup>bis</sup><sup></sup><sup>[^338]</sup>
 
 <sup>1</sup>
 
@@ -3474,7 +3474,7 @@ Tgi che prenda sistematicamain mesiras tecnicas u organisatoricas concretas, veg
 
 ### Organisaziuns criminalas e terroristicas
 
-###### Art. 260<sup>ter</sup>[^343]
+###### Art. 260<sup>ter</sup><sup></sup>[^343]
 
 <sup>1</sup>
 
@@ -3496,13 +3496,13 @@ Cun in chasti da detenziun da fin 10 onns u cun in chasti pecuniar vegn chastià
 
 ### Periclitaziun da la segirezza publica cun armas
 
-###### Art. 260<sup>quater</sup>[^345]
+###### Art. 260<sup>quater</sup><sup></sup>[^345]
 
 Tgi che venda, dat en locaziun, regala, metta a disposiziun u intermediescha ad insatgi armas da fieu, armas scumandadas tenor la lescha, parts essenzialas d’armas, accessoris d’armas, muniziun u elements da muniziun, malgrà ch’el sa u ch’el sto supponer che quai duai servir a commetter in delict u in crim, vegn chastià cun in chasti da detenziun da fin 5 onns u cun in chasti pecuniar, nun ch’i saja ademplì in causal penal pli grev.[^346]
 
 ### Finanziaziun dal terrorissem
 
-###### Art. 260<sup>quinquies</sup>[^347]
+###### Art. 260<sup>quinquies</sup><sup></sup>[^347]
 
 <sup>1</sup> Tgi che rimna u metta a disposiziun valurs da facultad cun l’intenziun da finanziar in crim da violenza, cun il qual la populaziun duai vegnir tementada u cun il qual in stadi u in’organisaziun internaziunala duai vegnir sfurzada da far u da tralaschar insatge, vegn chastià cun in chasti da detenziun da fin 5 onns u cun in chasti pecuniar.
 
@@ -3514,7 +3514,7 @@ Tgi che venda, dat en locaziun, regala, metta a disposiziun u intermediescha ad 
 
 ### Recrutaziun, instrucziun e viadis en vista ad in malfatg terroristic
 
-###### Art. 260<sup>sexies</sup>[^348]
+###### Art. 260<sup>sexies</sup> [^348]
 
 <sup>1</sup>
 
@@ -3542,7 +3542,7 @@ vegn chastià cun in chasti pecuniar.<sup>[^349]</sup>
 
 ### Discriminaziun ed incitaziun a l’odi
 
-###### Art. 261<sup>bis</sup>[^350]
+###### Art. 261<sup>bis</sup> [^350]
 
 Tgi che incitescha publicamain d’odiar u da discriminar ina persuna u ina gruppa da persunas pervia da sia razza, pervia da sia etnia, pervia da sia religiun u pervia da sia orientaziun sexuala,
 
@@ -3848,7 +3848,7 @@ En cas grevs po la dretgira pronunziar in chasti da detenziun per vita duranta.[
 
 #### Interpresas e stentas estras cunter la segirezza da la Svizra
 
-###### Art. 266<sup>bis</sup>[^372]
+###### Art. 266<sup>bis</sup><sup></sup>[^372]
 
 <sup>1</sup> Tgi ch’entra en contact cun in pajais ester, cun partidas da l’exteriur ubain cun autras organisaziuns da l’exteriur u cun lur agents ubain tgi che furma u derasa pretensiuns faussas u sfalsifitgantas cun l’intent da provocar u da sustegnair interpresas u stentas estras cunter la segirezza da la Svizra, vegn chastià cun in chasti da detenziun da fin 5 onns u cun in chasti pecuniar.
 
@@ -3950,7 +3950,7 @@ En cas grevs è il chasti in chasti da detenziun d’almain 1 onn.[^382]
 
 Tgi che commetta in act cun l’intent da disturbar u da midar illegalmain l’urden constituziunal da la Confederaziun[^384] u dals chantuns[^385], vegn chastià cun in chasti da detenziun da fin 5 onns u cun in chasti pecuniar.
 
-###### Art. 275<sup>bis</sup> e 275<sup>ter</sup>[^386]
+###### Art. 275<sup>bis</sup> e 275<sup>ter</sup><sup></sup>[^386]
 
 ### 4. Disturbi da la segirezza militara.
 
@@ -4034,7 +4034,7 @@ vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 ### Chatscha sin vuschs
 
-###### Art. 282<sup>bis</sup>[^390]
+###### Art. 282<sup>bis</sup><sup></sup>[^390]
 
 Tgi che rimna, emplenescha u mida sistematicamain cedels electorals u cedels da votar u tgi che distribuescha tals cedels electorals u tals cedels da votar, vegn chastià cun multa.
 
@@ -4230,7 +4230,7 @@ vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 ### Lavada da daners suspectus
 
-###### Art. 305<sup>bis</sup>[^421]
+###### Art. 305<sup>bis</sup><sup></sup>[^421]
 
 <sup>1.</sup> Tgi che commetta in act ch’è adattà per impedir d’eruir l’origin, da chattar u da confiscar valurs da facultad che, sco ch’el sa u sto supponer, derivan d’in crim u d’in delict fiscal qualifitgà, vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.[^422]
 
@@ -4248,7 +4248,7 @@ Il cas è grev en spezial, cura ch’il delinquent:
 
 ### Mancanza da premura en fatschentas da finanzas ed en il dretg d’annunzia<sup>[^430]</sup>
 
-###### Art. 305<sup>ter</sup>[^431]
+###### Art. 305<sup>ter</sup><sup></sup>[^431]
 
 <sup>1</sup> Tgi che accepta, tegna en salv, gida professiunalmain ad investir u a transferir valurs da facultad d’autras persunas e tralascha da constatar, cun tut la premura che correspunda a las circumstanzas, l’identitad da la persuna ch’è autorisada economicamain, vegn chastià cun in chasti da detenziun da fin 1 onn u cun in chasti pecuniar.[^432]
 
@@ -4358,7 +4358,7 @@ vegnan chastiads cun in chasti da detenziun da fin 5 onns u cun in chasti pecuni
 
 ### Acts betg chastiabels
 
-###### Art. 317<sup>bis</sup>[^448]
+###### Art. 317<sup>bis</sup><sup></sup>[^448]
 
 <sup>1</sup> Tgi che producescha, mida u utilisescha documents cun l’approvaziun da la dretgira per constituir u per mantegnair sia legenda en il rom d’ina investigaziun secreta u tgi che producescha, mida u utilisescha documents cun la permissiun dal Servetsch d’infurmaziun da la Confederaziun (SIC) tenor l’artitgel 17 LSI[^449] u cun la permissiun dal schef dal Departament federal da defensiun, protecziun da la populaziun e sport tenor l’artitgel 18 LSI per constituir u per mantegnair sia legenda u sia identitad da finta per pratitgar activitads d’infurmaziun, n’è betg chastiabel tenor ils artitgels 251, 252, 255 e 317.[^450]
 
@@ -4408,7 +4408,7 @@ La violaziun dal secret professiunal resta chastiabla er suenter la finiziun da 
 
 ### Secret professiunal en la perscrutaziun vi da l’uman
 
-###### Art. 321<sup>bis</sup>[^460]
+###### Art. 321<sup>bis</sup><sup></sup>[^460]
 
 <sup>1</sup> Tgi che revelescha senza dretg in secret professiunal ch’el ha percepì tras sia activitad en la perscrutaziun vi da l’uman tenor la Lescha federala dals 30 da settember 2011[^461] davart la perscrutaziun vi da l’uman, vegn chastià tenor l’artitgel 321.
 
@@ -4416,7 +4416,7 @@ La violaziun dal secret professiunal resta chastiabla er suenter la finiziun da 
 
 ### Violaziun dal secret da posta e da telecommunicaziun
 
-###### Art. 321<sup>ter</sup>[^462]
+###### Art. 321<sup>ter</sup><sup></sup>[^462]
 
 <sup>1</sup> Tgi che sco funcziunari, sco emploià u sco persuna auxiliara d’ina organisaziun che furnescha servetschs da posta u da telecommunicaziun, fa indicaziuns ad ina terza persuna davart il traffic da posta, da pajaments u da telecommunicaziun da la clientella, avra ina spediziun serrada ubain emprova da savair tge ch’ella cuntegna u permetta ad ina terza persuna da commetter in tal act, vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
@@ -4470,13 +4470,13 @@ vegn chastià cun in chasti da detenziun da fin 5 onns u cun in chasti pecuniar.
 
 #### Conceder in avantatg
 
-###### Art. 322<sup>quinquies</sup>[^469]
+###### Art. 322<sup>quinquies</sup> [^469]
 
 Tgi che porscha, empermetta u conceda in avantatg betg duì ad in commember d’ina autoritad giudiziala u d’ina autra autoritad, ad in funcziunari, ad in expert, translatur u interpret incumbensà d’ina autoritad, ad in arbiter u ad in appartegnent da l’armada per ch’el adempleschia ses uffizi a sia favur u a favur d’ina terza persuna, vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 #### Acceptar in avantatg
 
-###### Art. 322<sup>sexies</sup>[^470]
+###### Art. 322<sup>sexies</sup> [^470]
 
 Tgi che pretenda, sa lascha empermetter u accepta sco commember d’ina autoritad giudiziala u d’ina autra autoritad, sco funcziunari, sco expert, translatur u interpret incumbensà d’ina autoritad ubain sco arbiter per sai u per ina terza persuna in avantatg betg duì per ademplir ses uffizi, vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
@@ -4494,7 +4494,7 @@ vegn chastià cun in chasti da detenziun da fin 5 onns u cun in chasti pecuniar.
 
 #### Corrupziun activa
 
-###### Art. 322<sup>octies</sup>[^472]
+###### Art. 322<sup>octies</sup> [^472]
 
 <sup>1</sup> Tgi che porscha, empermetta u conceda in avantatg betg duì ad in lavurant, ad in associà, ad in mandatari u ad in’autra persuna auxiliara d’ina terza persuna en il sectur privat – a sia favur u a favur d’ina terza persuna – en connex cun sia activitad da servetsch u da fatschenta per in’acziun u per in’omissiun che na correspunda betg a sias obligaziuns u che dependa da ses appreziar, vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
@@ -4567,7 +4567,7 @@ vegn chastià cun multa.
 
 ### Violaziun da las prescripziuns concernent il rapport davart ils pajaments a posts statals
 
-###### Art. 325<sup>bis</sup>[^483]
+###### Art. 325<sup>bis</sup><sup></sup>[^483]
 
 Cun ina multa vegn chastià, tgi che fa sapientivamain il suandant:
 
@@ -4589,7 +4589,7 @@ Cun ina multa da fin 100 000 francs vegn chastià, tgi che fa intenziunadamain i
 
 ### Cuntravenziuns cunter las disposiziuns per la protecziun da locataris da localitads d’abitar e da fatschenta
 
-###### Art. 325<sup>quater</sup>[^487]
+###### Art. 325<sup>quater</sup><sup></sup>[^487]
 
 Tgi che impedescha u emprova d’impedir il locatari da contestar tschains da locaziun u autras pretensiuns dal locatur, smanatschond dischavantatgs, en spezial la disditga posteriura da la relaziun da locaziun,
 
@@ -4605,9 +4605,9 @@ vegn chastià, sin plant dal locatari, cun multa.
 
 ###### Art. 326[^490]
 
-#### 2. En cas da l’artitgel 325<sup>quater</sup>[^491]
+#### 2. En cas da l’artitgel 325<sup>quater</sup><sup></sup>[^491]
 
-###### Art. 326<sup>bis</sup>[^492]
+###### Art. 326<sup>bis</sup> [^492]
 
 <sup>1</sup> Sch’ils malfatgs tenor l’artitgel 325<sup>quater</sup> vegnan commess cun exequir ina fatschenta d’ina persuna giuridica, d’ina societad collectiva u commanditara u d’ina firma singula[^493] u uschiglio tar l’execuziun da fatschentas u da servetschs per in auter, vegnan las disposiziuns penalas applitgadas vers quellas persunas natiralas che han commess quests malfatgs.[^494]
 
@@ -4617,7 +4617,7 @@ vegn chastià, sin plant dal locatari, cun multa.
 
 ### Surpassament da las disposiziuns davart il dretg commerzial
 
-###### Art. 326<sup>ter</sup>[^496]
+###### Art. 326<sup>ter</sup> [^496]
 
 Tgi che dovra per in subject giuridic inscrit en il register da commerzi u per ina filiala inscritta en il register da commerzi ina denominaziun che na correspunda betg a quella ch’è inscritta e che po chaschunar errurs,
 
@@ -4629,7 +4629,7 @@ vegn chastià cun multa[^497].
 
 ### Infurmaziun nunvaira tras ina instituziun da provediment en favur dal persunal
 
-###### Art. 326<sup>quater</sup>[^498]
+###### Art. 326<sup>quater</sup> [^498]
 
 Tgi ch’è, tenor la lescha, obligà sco organ d’ina instituziun da provediment en favur dal persunal d’infurmar ils favurisads u las autoritads da surveglianza e na dat betg las infurmaziuns u dat infurmaziuns nunvairas, vegn chastià cun multa.
 
@@ -4938,8 +4938,8 @@ Las suandantas autoritads pon cumparegliar ed elavurar datas tenor l’alinea 1:
 
 Las datas dastgan vegnir duvradas:
 
-- a. fin a la scadenza dals termins per stizzar ils profils dal DNA tenor ils artitgels 16–19 da la Lescha dals 20 da zercladur 2003[^550] davart ils profils dal DNA; u
-- b.[^551] en cas d’ina condemnaziun pervia d’in surpassament: durant 5 onns a partir da la data da la sentenzia, sche quella ha survegnì forza legala.[^552]<sup><br></sup>
+- a. fin a la scadenza dals termins per stizzar ils profils dal DNA tenor ils artitgels 16–19 da la Lescha dals 20 da zercladur 2003[^550] davart ils profils dal DNA; u<br>
+- b.[^551] en cas d’ina condemnaziun pervia d’in surpassament: durant 5 onns a partir da la data da la sentenzia, sche quella ha survegnì forza legala.[^552]
 
 <sup>5</sup> Il Cussegl federal regla ils detagls, en spezial la durada da la conservaziun da las datas ch’èn vegnidas registradas ordaifer ina procedura penala, la procedura per stizzar las datas e la collavuraziun cun ils chantuns. El regla la transmissiun da las datas dal servetsch d’identificaziun tras las autoritads federalas cumpetentas e tras ils chantuns.[^553]
 
@@ -4957,7 +4957,7 @@ Las datas dastgan vegnir duvradas:
 
 <sup>1</sup> Il fedpol ed il Servetsch d’infurmaziun da la Confederaziun (SIC) pon dar vinavant a l’Uffizi europeic da polizia (Europol) datas da persunas, inclusiv datas persunalas spezialmain sensiblas.[^558]
 
-<sup>2</sup> Per dar vinavant questas datas valan en spezial las premissas tenor ils artitgels 3 e 10–13 da la Cunvegna dals 24 da settember 2004[^559] tranter la Confederaziun svizra e l’Uffizi europeic da polizia.<sup><br></sup>
+<sup>2</sup> Per dar vinavant questas datas valan en spezial las premissas tenor ils artitgels 3 e 10–13 da la Cunvegna dals 24 da settember 2004[^559] tranter la Confederaziun svizra e l’Uffizi europeic da polizia.
 
 <sup>3</sup> Cun dar vinavant datas orientescha l’Uffizi federal da polizia a medem temp Europol davart l’intent da las datas sco er davart tut las restricziuns areguard lur elavuraziun, a las qualas el sez è suttamess a norma da la legislaziun federala u chantunala.
 
@@ -4991,29 +4991,69 @@ Ils organs da polizia da la Confederaziun e dals chantuns exequeschan las dispos
 
 ###### Art. 355f e 355g[^569]
 
-###### Art. 356–361[^570]
+### 5<sup>quinquies</sup>. Cooperaziun en il rom da la cunvegna da participaziun a Prüm.
+
+#### a. Cumparegliaziun da datas dactiloscopicas sco er da datas davart vehichels e davart lur possessurs
+
+###### Art. 356[^570]
+
+<sup>1</sup> Cun cumparegliar sistems d’infurmaziun che cuntegnan datas dactiloscopicas, datas davart vehichels e davart lur possessurs sco er cun barattar infurmaziuns sustegnan la Confederaziun ed ils chantuns ils stadis participants en spezial en il cumbat cunter il terrorissem e cunter la criminalitad transcunfinala.
+
+<sup>2</sup> Sin basa da l’artitgel 9 alinea 1 dal Conclus 2008/615/JI[^571] pon ils posts da contact naziunals dals stadis participants cumparegliar, en il cas singul, datas dactiloscopicas cun las unitads da datas indexadas en ils sistems d’infurmaziun da la Svizra, per impedir e persequitar malfatgs.
+
+<sup>3</sup> Per persequitar malfatgs cumpareglia il post da contact naziunal tenor l’artitgel 357 alinea 1 – sin dumonda – las datas dactiloscopicas en ils sistems d’infurmaziun dals stadis contractants.
+
+#### b. Posts da contact naziunals
+
+###### Art. 357[^572]
+
+<sup>1</sup> Il fedpol è il post da contact naziunal per il barat da datas dactiloscopicas e da datas persunalas tenor ils artitgels 6, 11, 15 sco er 16 alinea 3 dal Conclus 2008/615/JI[^573].
+
+<sup>2</sup>
+
+Sco post da contact ha il fedpol en spezial las suandantas incumbensas:
+
+- a. far la cumparegliaziun cun las datas dactiloscopicas ch’èn cuntegnidas en il sistem d’infurmaziun d’auters stadis participants;
+- b. controllar las concordanzas ch’igl ha dà sin basa d’ina cumparegliaziun da la Svizra en il sistem d’infurmaziun d’in stadi participant che cuntegna datas dactiloscopicas;
+- c. transmetter al stadi participant consultant, sin dumonda, las datas persunalas e, sche quai è previs tenor il dretg svizzer, ulteriuras indicaziuns disponiblas tenor l’artitgel 10 dal Conclus 2008/615/JI;
+- d. transmetter, sin dumonda u da sai anora, datas persunalas e betg persunalas tenor ils artitgels 13 e 14 (occurrenzas grondas) sco er 16 (impediment da malfatgs terroristics) dal Conclus 2008/615/JI;
+- e. fixar las capacitads da consultaziun maximalas per datas dactiloscopicas.
+
+<sup>3</sup>
+
+Las suandantas autoritads pon dumandar ina cumparegliaziun tenor l’alinea 2 en il rom da lur incumbensas legalas:
+
+- a. il fedpol;
+- b. la Procura publica federala;
+- c. las autoritads chantunalas da polizia e da persecuziun penala.
+
+<sup>4</sup> L’Uffizi federal da vias è il post da contact naziunal tenor l’artitgel 12 alinea 2 dal Conclus 2008/615/JI per il barat da datas davart vehichels sco er davart proprietaris u possessurs da vehichels. Sco post da contact permetta l’Uffizi federal da vias al stadi contractant consultant d’acceder a las datas davart vehichels e davart lur possessurs en il subsistem SIAC Vehichels per ils intents tenor l’artitgel 12 alinea 1 dal Conclus 2008/615/JI. L’access a las datas ha lieu tenor l’artitgel 15 sco er tenor il chapitel 3 da l’agiunta dal Conclus 2008/616/JI[^574].
+
+<sup>5</sup> Sco malfatgs terroristics en il senn da l’artitgel 16 dal Conclus 2008/615/JI valan ils crims e delicts numnads en l’artitgel 111j alinea 6 litera a da la Lescha federala dals 16 da december 2005[^575] davart las persunas estras e l’integraziun.
+
+###### Art. 358–361[^576]
 
 ### 6. Communicaziun en cas da pornografia
 
-###### Art. 362[^571]
+###### Art. 362[^577]
 
 Sch’ina autoritad d’inquisiziun constatescha che objects pornografics (art. 197 al. 4) èn vegnids fabritgads en in stadi ester u èn vegnids importads da là, infurmescha ella immediatamain il post central da la Confederaziun ch’è incumbensà per cumbatter la pornografia.
 
 ## Tschintgavel titel: …
 
-###### Art. 363[^572]
+###### Art. 363[^578]
 
-###### Art. 364[^573]
+###### Art. 364[^579]
 
 ## Sisavel titel: …
 
-###### Art. 365–369[^574]
+###### Art. 365–369[^580]
 
-###### Art. 369a[^575]
+###### Art. 369a[^581]
 
-###### Art. 370 e 371[^576]
+###### Art. 370 e 371[^582]
 
-###### Art. 371a[^577]
+###### Art. 371a[^583]
 
 ## Settavel titel: Execuziun da chastis e da mesiras, assistenza da reabilitaziun, stabiliments ed instituziuns
 
@@ -5025,7 +5065,7 @@ Sch’ina autoritad d’inquisiziun constatescha che objects pornografics (art. 
 
 <sup>2</sup> Las decisiuns penalas decretadas d’autoritads da la polizia e d’autras autoritads cumpetentas sco er ils conclus da las autoritads d’accusaziun han il medem status sco las sentenzias.
 
-<sup>3</sup> Ils chantuns garanteschan che las sancziuns penalas vegnan exequidas en moda unitara.[^578]
+<sup>3</sup> Ils chantuns garanteschan che las sancziuns penalas vegnan exequidas en moda unitara.[^584]
 
 ### 2. Chastis pecuniars, multas, custs e confiscaziuns.
 
@@ -5041,11 +5081,11 @@ Las decisiuns legalmain valaivlas ch’èn vegnidas prendidas da la Confederaziu
 
 <sup>1</sup> Ils chantuns disponan dals chastis pecuniars, da las multas e da las confiscaziuns ch’èn vegnids pronunziads sin basa da questa lescha.
 
-<sup>2</sup> En ils cas giuditgads da la Chombra penala u da la Chombra d’appellaziun dal Tribunal penal federal dispona la Confederaziun en chaussa.[^579]
+<sup>2</sup> En ils cas giuditgads da la Chombra penala u da la Chombra d’appellaziun dal Tribunal penal federal dispona la Confederaziun en chaussa.[^585]
 
 <sup>3</sup> L’utilisaziun a favur da la persuna donnegiada tenor l’artitgel 73 resta resalvada.
 
-<sup>4</sup> Resalvadas èn las disposiziuns da la Lescha federala dals 19 da mars 2004[^580] davart la partiziun da valurs da facultad confiscadas.[^581]
+<sup>4</sup> Resalvadas èn las disposiziuns da la Lescha federala dals 19 da mars 2004[^586] davart la partiziun da valurs da facultad confiscadas.[^587]
 
 ### 3. Lavur d’utilitad publica
 
@@ -5116,19 +5156,19 @@ Il sentenzià sto sa participar en moda adequata als custs da l’execuziun:
 
 - a. tras la scuntrada da sia prestaziun da lavur en l’execuziun da chastis u da mesiras;
 - b. a norma da sias entradas e da sia facultad, sch’el refusa ina lavur ch’è vegnida attribuida ad el, malgrà che quella lavur ademplescha las prescripziuns dals artitgels 81 u 90 alinea 3; u
-- c.<sup>[^582]</sup> tras ina deducziun d’ina part da las entradas ch’el survegn sin basa da sia activitad en il rom da la mesa-praschunia, da l’execuziun tras la surveglianza electronica, da la lavur en l’externat u da l’alloschi e da la lavur en l’externat.
+- c.<sup>[^588]</sup> tras ina deducziun d’ina part da las entradas ch’el survegn sin basa da sia activitad en il rom da la mesa-praschunia, da l’execuziun tras la surveglianza electronica, da la lavur en l’externat u da l’alloschi e da la lavur en l’externat.
 
 <sup>3</sup> Ils chantuns decreteschan prescripziuns pli detagliadas davart la participaziun dal sentenzià als custs.
 
-## Settavel titel a:[^583] Responsabladad en cas da l’annullaziun da l’internament per vita duranta
+## Settavel titel a:[^589] Responsabladad en cas da l’annullaziun da l’internament per vita duranta
 
 ###### Art. 380a
 
 <sup>1</sup> Sch’ina persuna ch’è internada per vita duranta vegn relaschada cundiziunadamain u sche ses internament vegn annullà e sche questa persuna commetta da nov in crim tenor l’artitgel 64 alinea 1<sup>bis</sup>, è l’instituziun publica cumpetenta responsabla per il donn chaschunà.
 
-<sup>2</sup> Per prender regress sin il delinquent e per la surannaziun dal dretg da survegnir ina indemnisaziun dal donn u ina satisfacziun valan las disposiziuns dal DO[^584] davart ils acts illegals.
+<sup>2</sup> Per prender regress sin il delinquent e per la surannaziun dal dretg da survegnir ina indemnisaziun dal donn u ina satisfacziun valan las disposiziuns dal DO[^590] davart ils acts illegals.
 
-<sup>3</sup> Per prender regress sin commembers da l’autoritad ordinanta è decisiv il dretg chantunal respectivamain la lescha da responsabladad dals 14 da mars 1958[^585].
+<sup>3</sup> Per prender regress sin commembers da l’autoritad ordinanta è decisiv il dretg chantunal respectivamain la lescha da responsabladad dals 14 da mars 1958[^591].
 
 ## Otgavel titel: Grazia, amnestia, revisiun da la procedura
 
@@ -5140,14 +5180,14 @@ Il sentenzià sto sa participar en moda adequata als custs da l’execuziun:
 
 Il dretg da far grazia concernent sentenzias ch’èn vegnidas pronunziadas sin basa da questa lescha u d’ina autra lescha federala, vegn exequì:
 
-- a.[^586] da l’Assamblea federala en ils cas, nua ch’ina sentenzia è vegnida pronunziada da la Chombra penala u da la Chombra d’appellaziun dal Tribunal penal federal u d’ina autoritad administrativa da la Confederaziun;
+- a.[^592] da l’Assamblea federala en ils cas, nua ch’ina sentenzia è vegnida pronunziada da la Chombra penala u da la Chombra d’appellaziun dal Tribunal penal federal u d’ina autoritad administrativa da la Confederaziun;
 - b. da l’autoritad da grazia dal chantun en ils cas, nua ch’ina sentenzia è vegnida pronunziada d’ina autoritad chantunala.
 
 #### Dumonda da grazia
 
 ###### Art. 382
 
-<sup>1</sup> La dumonda da grazia po vegnir fatga dal sentenzià, da ses represchentant legal e, cun il consentiment dal sentenzià, da ses defensur, da ses conjugal, da ses partenari registrà.[^587]
+<sup>1</sup> La dumonda da grazia po vegnir fatga dal sentenzià, da ses represchentant legal e, cun il consentiment dal sentenzià, da ses defensur, da ses conjugal, da ses partenari registrà.[^593]
 
 <sup>2</sup> En cas da crims e da delicts politics ed en cas da malfatgs che stattan en connex cun in crim u cun in delict politic è ultra da quai er il Cussegl federal u la regenza chantunala cumpetent d’introducir la procedura da grazia.
 
@@ -5179,7 +5219,7 @@ Ils chantuns ston prevair la pussaivladad d’ina revisiun da la procedura a fav
 
 ### 1. Mesiras da prevenziun
 
-###### Art. 386[^588]
+###### Art. 386[^594]
 
 <sup>1</sup> La Confederaziun po prender mesiras da scleriment, mesiras d’educaziun ed ulteriuras mesiras che han l’intent d’evitar malfatgs e da prevegnir a la criminalitad.
 
@@ -5203,11 +5243,11 @@ Il Cussegl federal è autorisà – suenter avair tadlà ils chantuns – da dec
 - d. l’expiaziun da chastis e da mesiras tras dunnas tenor l’artitgel 80;
 - e. l’indemnisaziun da lavur dal praschunier tenor l’artitgel 83.
 
-<sup>1bis</sup> Il Cussegl federal decretescha las disposiziuns ch’èn necessarias per installar la Cumissiun federala spezialisada per il giudicament da las pussaivladads da delinquents internads per vita duranta, en spezial davart la tscherna dals commembers da la cumissiun, davart lur indemnisaziun, davart la procedura e davart l’organisaziun da la cumissiun (art. 64*c* al. 1).[^589]
+<sup>1bis</sup> Il Cussegl federal decretescha las disposiziuns ch’èn necessarias per installar la Cumissiun federala spezialisada per il giudicament da las pussaivladads da delinquents internads per vita duranta, en spezial davart la tscherna dals commembers da la cumissiun, davart lur indemnisaziun, davart la procedura e davart l’organisaziun da la cumissiun (art. 64*c* al. 1).[^595]
 
 <sup>2</sup> Sin dumonda da l’autoritad chantunala cumpetenta po il Cussegl federal decretar disposiziuns spezialas davart la separaziun da las instituziuns dal chantun Tessin.
 
-<sup>3</sup> …[^590]
+<sup>3</sup> …[^596]
 
 <sup>4</sup>
 
@@ -5260,42 +5300,42 @@ Ils chantuns communitgeschan a la Confederaziun las disposiziuns introductivas n
 
 Questa lescha entra en vigur il 1. da schaner 1942.
 
-# Disposiziuns finalas da la midada dals 18 da mars 1971[^591]
+# Disposiziuns finalas da la midada dals 18 da mars 1971[^597]
 
-# Disposiziuns finalas da la midada dals 13 da december 2002[^592]
+# Disposiziuns finalas da la midada dals 13 da december 2002[^598]
 
 1. Execuziun da chastis
 
 <sup>1</sup> L’artitgel 46 è applitgabel per la revocaziun da l’execuziun cundiziunada ch’è vegnida ordinada tenor il dretg vertent. Empè d’in chasti da detenziun po la dretgira ordinar in chasti pecuniar (art. 34–36) u lavur d’utilitad publica (art. 37–39).
 
-<sup>2</sup> Ils chastis accessorics ch’èn vegnids pronunziads tenor il dretg vertent, numnadamain l’inabilitad d’uffizi (art. 51 vegl[^593]), la retratga da la tgira genituriala e da l’avugadia (art. 53 vegl[^594]), l’exiliaziun sin basa d’ina sentenzia penala (art. 55 vegl[^595]) ed il scumond d’ustaria (art. 56 vegl[^596]) ston vegnir abolids cun l’entrada en vigur dal dretg nov.
+<sup>2</sup> Ils chastis accessorics ch’èn vegnids pronunziads tenor il dretg vertent, numnadamain l’inabilitad d’uffizi (art. 51 vegl[^599]), la retratga da la tgira genituriala e da l’avugadia (art. 53 vegl[^600]), l’exiliaziun sin basa d’ina sentenzia penala (art. 55 vegl[^601]) ed il scumond d’ustaria (art. 56 vegl[^602]) ston vegnir abolids cun l’entrada en vigur dal dretg nov.
 
 <sup>3</sup> Las disposiziuns dal dretg nov davart l’execuziun da chastis da detenziun (art. 74–85, 91 e 92) sco er davart l’assistenza da reabilitaziun, davart las directivas e davart l’assistenza sociala facultativa (art. 93–96) èn applitgablas er per ils delinquents ch’èn vegnids sentenziads tenor il dretg vertent.
 
-2.[^597] Ordinaziun ed execuziun da mesiras
+2.[^603] Ordinaziun ed execuziun da mesiras
 
 <sup>1</sup> Las disposiziuns dal dretg nov davart las mesiras (art. 56–65) e davart l’execuziun da mesiras (art. 90) pon er vegnir applitgadas per ils delinquents che han commess in malfatg u ch’èn vegnids sentenziads avant l’entrada en vigur da questas disposiziuns. I vala dentant:
 
 - a. L’ordinaziun posteriura da l’internament tenor l’artitgel 65 alinea 2 è mo admissibla, sche l’internament fiss er stà pussaivel sin basa da l’artitgel 42 u 43 cifra 1 alinea 2 dal dretg vertent.
-- b. La collocaziun da persunas giuvnas creschidas en ina chasa d’educaziun da lavur (art. 100<sup>bis</sup> en la versiun dals 18 da mars 1971[^598]) ed ina mesira per persunas giuvnas creschidas (art. 61) na dastgan betg durar pli ditg che 4 onns.
+- b. La collocaziun da persunas giuvnas creschidas en ina chasa d’educaziun da lavur (art. 100<sup>bis</sup> en la versiun dals 18 da mars 1971[^604]) ed ina mesira per persunas giuvnas creschidas (art. 61) na dastgan betg durar pli ditg che 4 onns.
 
 <sup>2</sup> Fin il pli tard 12 mais suenter l’entrada en vigur dal dretg nov examinescha la dretgira, sche las premissas per ina mesira terapeutica (art. 59–61 u 63) èn ademplidas per persunas ch’èn vegnidas internadas tenor ils artitgels 42 u 43 cifra 1 alinea 2 dal dretg vertent. Sche quai è il cas, ordinescha la dretgira las mesiras correspundentas; cas cuntrari vegn l’internament cuntinuà tenor il dretg nov.
 
-3.[^599] …
+3.[^605] …
 
 4. Instituziuns per l’execuziun da mesiras
 
 Ils chantuns installeschan fin il pli tard 10 onns suenter l’entrada en vigur da questas midadas instituziuns per l’execuziun da mesiras tenor ils artitgels 59 alinea 3 e 64 alinea 3.
 
-# Disposiziun transitorica da la midada dals 12 da december 2014[^600]
+# Disposiziun transitorica da la midada dals 12 da december 2014[^606]
 
 L’artitgel 305<sup>bis</sup> n’è betg applitgabel per delicts fiscals qualifitgads en il senn da l’artitgel 305<sup>bis</sup> cifra 1<sup>bis</sup> ch’èn vegnids commess avant l’entrada en vigur da la midada dals 12 da december 2014.
 
-# Disposiziun transitorica da la midada dals 26 da settember 2014[^601]
+# Disposiziun transitorica da la midada dals 26 da settember 2014[^607]
 
 Il dretg d’infurmaziun tenor l’artitgel 92*a* è applitgabel er per l’execuziun ch’è vegnida ordinada tenor il dretg vertent.
 
-# Disposiziun transitorica da la midada dals 19 da zercladur 2015<sup>[^602]</sup>
+# Disposiziun transitorica da la midada dals 19 da zercladur 2015<sup>[^608]</sup>
 
 Sch’il delinquent è vegnì sentenzià entaifer ils ultims 5 onns avant il malfatg tenor il dretg vertent ad in chasti pecuniar da passa 180 taxas per di, è la suspensiun da l’execuziun d’in chasti (art. 42 al. 1) mo admissibla, sch’i èn avant maun motivs spezialmain favuraivels.
 
@@ -5868,36 +5908,42 @@ Sch’il delinquent è vegnì sentenzià entaifer ils ultims 5 onns avant il mal
 [^567]: Integrà tras l’art. 3 cifra 4 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi il 1. da zer. 2008 (AS 2008 447 2179 2227; BBl 2004 5965).
 [^568]: Versiun tenor la cifra 4 da l’agiunta 1 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 22 da nov. 2022 (AS 2021 365; 2022 638; BBl 2020 3465).
 [^569]: Integrà tras la cifra 4 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas (AS 2010 3387; BBl 2009 6749). Abolì tras la cifra II 2 da la LF dals 28 da sett. 2018 davart la realisaziun da la directiva (UE) 2016/680 concernent la protecziun da persunas natiralas en connex cun l’elavuraziun da datas persunalas per la prevenziun, l’investigaziun, la scuvrida u la persecuziun da malfatgs u per l’execuziun penala, cun effect dapi il 1. da mars 2019 (AS 2019 625; BBl 2017 6941).
-[^570]: Abolì tras la cifra II 8 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^571]: Versiun tenor la cifra 1 da l’agiunta dal COF dals 27 da sett. 2013 (Convenziun da Lanzarote), en vigur dapi il 1. da fan. 2014 (AS 2014 1159; BBl 2012 7571).
-[^572]: Abolì tras la cifra II 8 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085). Rectifitgà da la Cumissiun da redacziun da la AF ils 20 da favr. 2013 (AS 2013 845).
-[^573]: Abolì tras la cifra 1 da l’agiunta da la LF dals 15 da dec. 2017 (protecziun d’uffants), cun effect dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^574]: Abolì tras la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
-[^575]: Integrà tras la cifra I 1 da la LF dals 13 da dec. 2013 davart il scumond d’activitad e davart il scumond da contact e d’areal (AS 2014 2055; BBl 2012 8819). Abolì tras la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
-[^576]: Abolì tras la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
-[^577]: Integrà tras la cifra I 1 da la LF dals 13 da dec. 2013 davart il scumond d’activitad e davart il scumond da contact e d’areal (AS 2014 2055; BBl 2012 8819). Abolì tras la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
-[^578]: Integrà tras la cifra II 2 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^579]: Versiun tenor la cifra II 2 da la LF dals 17 da mars 2017 (installaziun d’ina Chombra d’appellaziun al TAF), en vigur dapi il 1. da schan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
-[^580]: SR 312.4
-[^581]: Integrà tras la cifra 1 da l’agiunta da la LF dals 19 da mars 2004 davart la partiziun da valurs da facultad confiscadas, en vigur dapi il 1. d’avust 2004 (AS 2004 3503; BBl 2002 441).
-[^582]: Versiun tenor la cifra I 1 da la LF dals 19 da zer. 2015 (midadas dal dretg da sancziuns), en vigur dapi il 1. da schan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^583]: Integrà tras la cifra I da la LF dals 21 da dec. 2007 (internament da delinquents fitg privlus per vita duranta), en vigur dapi il 1. d’avust 2008 (AS 2008 2961; BBl 2006 889).
-[^584]: SR 220
-[^585]: SR 170.32
-[^586]: Versiun tenor la cifra II 2 da la LF dals 17 da mars 2017 (installaziun d’ina Chombra d’appellaziun al TAF), en vigur dapi il 1. da schan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
-[^587]: Versiun tenor la cifra 18 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^588]: En vigur dapi il 1. da schan. 2006 tenor l’ordinaziun dals 2 da dec. 2005 (AS 2005 5723).
-[^589]: Integrà tras la cifra I da la LF dals 21 da dec. 2007 (internament da delinquents privlus per vita duranta), en vigur dapi il 1. d’avust 2008 (AS 2008 2961; BBl 2006 889).
-[^590]: Abolì tras la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
-[^591]: LF dals 18 da mars 1971, cun effect dapi il 1. da fan. 1971 (AS 1971 777; BBl 1965 I 561) e per ils art. 49 cifra 4 al. 2, 82–99, 370, 372, 373, 379 cifra 1 al. 2, 385 e 391 cun effect dapi il 1. da schan. 1974 (AS 1973 1840). Abolì tras la cifra IV da la LF dals 13 da dec. 2002, cun effect dapi il 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^592]: AS 2006 3459; BBl 1999 1979.
-[^593]: AS 1971 777
-[^594]: BS 3 203
-[^595]: AS 1951 1
-[^596]: BS 3 203
-[^597]: Versiun tenor la cifra I da la LF dals 24 da mars 2006 (correcturas concernent las sancziuns ed il register penal), en vigur dapi il 1. da schan. 2007 (AS 2006 3539; BBl 2005 4689).
-[^598]: AS 1971 777
-[^599]: Abolì tras la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
-[^600]: AS 2015 1389; BBl 2014 605
-[^601]: AS 2015 1623; BBl 2014 889 913
-[^602]: AS 2016 1249; BBl 2012 4721
+[^570]: Versiun tenor la cifra 3 da l’agiunta dal COF dal 1. d’oct 2021 davart l’approvaziun e la realisaziun da la cunvegna tranter la Svizra e la UE concernent l’approfundaziun da la cooperaziun transcunfinala (cooperaziun Prüm) e dal Protocol Eurodac tranter la Svizra, la UE ed il Principadi da Liechtenstein concernent l’access ad Eurodac per intents da la prevenziun da privels e da la persecuziun penala, en vigur dapi il 1. d’avust 2025 (AS 2025 348, 401; BBl 2021 738).
+[^571]: Conclus 2008/615/JI dal Cussegl dals 23 da zer. 2008 concernent l’approfundaziun da la cooperaziun transcunfinala, en spezial per cumbatter il terrorissem e la criminalitad transcunfinala, versiun tenor ABl. L 210 dals 6 d’avust 2008, p. 1.
+[^572]: Versiun tenor la cifra 3 da l’agiunta dal COF dal 1. d’oct 2021 davart l’approvaziun e la realisaziun da la cunvegna tranter la Svizra e la UE concernent l’approfundaziun da la cooperaziun transcunfinala (cooperaziun Prüm) e dal Protocol Eurodac tranter la Svizra, la UE ed il Principadi da Liechtenstein concernent l’access ad Eurodac per intents da la prevenziun da privels e da la persecuziun penala, en vigur dapi il 1. d’avust 2025 (AS 2025 348, 401; BBl 2021 738).
+[^573]: Conclus 2008/615/JI dal Cussegl dals 23 da zer. 2008 concernent l’approfundaziun da la cooperaziun transcunfinala, en spezial per cumbatter il terrorissem e la criminalitad transcunfinala, versiun tenor ABl. L 210 dals 6 d’avust 2008, p. 1.
+[^574]: Conclus 2008/616/JI dal Cussegl dals 23 da zer. 2008 pertutgant la realisaziun dal Conclus 2008/615/JI concernent l’approfundaziun da la cooperaziun transcunfinala, en spezial per cumbatter il terrorissem e la criminalitad transcunfinala, ABl. L 210 dals 6 d’avust 2008, p. 12.
+[^575]: SR 142.20
+[^576]: Abolì tras la cifra II 8 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^577]: Versiun tenor la cifra 1 da l’agiunta dal COF dals 27 da sett. 2013 (Convenziun da Lanzarote), en vigur dapi il 1. da fan. 2014 (AS 2014 1159; BBl 2012 7571).
+[^578]: Abolì tras la cifra II 8 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085). Rectifitgà da la Cumissiun da redacziun da la AF ils 20 da favr. 2013 (AS 2013 845).
+[^579]: Abolì tras la cifra 1 da l’agiunta da la LF dals 15 da dec. 2017 (protecziun d’uffants), cun effect dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^580]: Abolì tras la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
+[^581]: Integrà tras la cifra I 1 da la LF dals 13 da dec. 2013 davart il scumond d’activitad e davart il scumond da contact e d’areal (AS 2014 2055; BBl 2012 8819). Abolì tras la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
+[^582]: Abolì tras la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
+[^583]: Integrà tras la cifra I 1 da la LF dals 13 da dec. 2013 davart il scumond d’activitad e davart il scumond da contact e d’areal (AS 2014 2055; BBl 2012 8819). Abolì tras la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
+[^584]: Integrà tras la cifra II 2 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^585]: Versiun tenor la cifra II 2 da la LF dals 17 da mars 2017 (installaziun d’ina Chombra d’appellaziun al TAF), en vigur dapi il 1. da schan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^586]: SR 312.4
+[^587]: Integrà tras la cifra 1 da l’agiunta da la LF dals 19 da mars 2004 davart la partiziun da valurs da facultad confiscadas, en vigur dapi il 1. d’avust 2004 (AS 2004 3503; BBl 2002 441).
+[^588]: Versiun tenor la cifra I 1 da la LF dals 19 da zer. 2015 (midadas dal dretg da sancziuns), en vigur dapi il 1. da schan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^589]: Integrà tras la cifra I da la LF dals 21 da dec. 2007 (internament da delinquents fitg privlus per vita duranta), en vigur dapi il 1. d’avust 2008 (AS 2008 2961; BBl 2006 889).
+[^590]: SR 220
+[^591]: SR 170.32
+[^592]: Versiun tenor la cifra II 2 da la LF dals 17 da mars 2017 (installaziun d’ina Chombra d’appellaziun al TAF), en vigur dapi il 1. da schan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^593]: Versiun tenor la cifra 18 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^594]: En vigur dapi il 1. da schan. 2006 tenor l’ordinaziun dals 2 da dec. 2005 (AS 2005 5723).
+[^595]: Integrà tras la cifra I da la LF dals 21 da dec. 2007 (internament da delinquents privlus per vita duranta), en vigur dapi il 1. d’avust 2008 (AS 2008 2961; BBl 2006 889).
+[^596]: Abolì tras la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
+[^597]: LF dals 18 da mars 1971, cun effect dapi il 1. da fan. 1971 (AS 1971 777; BBl 1965 I 561) e per ils art. 49 cifra 4 al. 2, 82–99, 370, 372, 373, 379 cifra 1 al. 2, 385 e 391 cun effect dapi il 1. da schan. 1974 (AS 1973 1840). Abolì tras la cifra IV da la LF dals 13 da dec. 2002, cun effect dapi il 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^598]: AS 2006 3459; BBl 1999 1979.
+[^599]: AS 1971 777
+[^600]: BS 3 203
+[^601]: AS 1951 1
+[^602]: BS 3 203
+[^603]: Versiun tenor la cifra I da la LF dals 24 da mars 2006 (correcturas concernent las sancziuns ed il register penal), en vigur dapi il 1. da schan. 2007 (AS 2006 3539; BBl 2005 4689).
+[^604]: AS 1971 777
+[^605]: Abolì tras la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
+[^606]: AS 2015 1389; BBl 2014 605
+[^607]: AS 2015 1623; BBl 2014 889 913
+[^608]: AS 2016 1249; BBl 2012 4721
