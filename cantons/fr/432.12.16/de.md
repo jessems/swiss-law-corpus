@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "432.12.16"
 title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Fachhochschule Westschweiz//Freiburg"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.16/versions/7308/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.16/versions/8173/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6679"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren und Beiträge von Studierenden an der Fachhochschule Westschweiz//Freiburg
 
-vom 19.12.2017 (Fassung in Kraft getreten am 01.02.2022)
+vom 19.12.2017 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -69,7 +69,10 @@ beschliesst:
 
 ###### Art. 5
 
-<sup>1</sup> Die Studiengebühr beträgt 500 Franken pro Semester. Diese Gebühr wird von allen Studierenden geschuldet, die an einer Hochschule der HES-SO//FR eingeschrieben sind.
+<sup>1</sup> Die Gebühr für das Studium an der HES-SO beträgt ab dem Studienjahr 2025/26 pro Semester:
+
+- a) 700 Franken (1400 Franken pro Jahr) für Schweizer Studierende im Sinne der interkantonalen Fachhochschulvereinbarung (FHV);
+- b) 1050 Franken (2100 Franken pro Jahr ) für ausländische Studierende im Sinne der interkantonalen Fachhochschulvereinbarung (FHV).
 
 <sup>2</sup> Sie kann im Falle eines Semesterurlaubs auf 150 Franken pro Semester herabgesetzt werden.
 
@@ -228,10 +231,16 @@ beschliesst:
 |---|---|---|---|---|
 | 19.12.2017 | Erlass | Grunderlass | 01.01.2018 | 2017_122 |
 | 04.03.2022 | Art. 13 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 15.04.2025 | Art. 5 Abs. 1 | geändert | 01.08.2025 | 2025_022 |
+| 15.04.2025 | Art. 5 Abs. 1, a) | eingefügt | 01.08.2025 | 2025_022 |
+| 15.04.2025 | Art. 5 Abs. 1, b) | eingefügt | 01.08.2025 | 2025_022 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 19.12.2017 | 01.01.2018 | 2017_122 |
+| Art. 5 Abs. 1 | geändert | 15.04.2025 | 01.08.2025 | 2025_022 |
+| Art. 5 Abs. 1, a) | eingefügt | 15.04.2025 | 01.08.2025 | 2025_022 |
+| Art. 5 Abs. 1, b) | eingefügt | 15.04.2025 | 01.08.2025 | 2025_022 |
 | Art. 13 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |

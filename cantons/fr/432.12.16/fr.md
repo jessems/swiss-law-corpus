@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "432.12.16"
 title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Fachhochschule Westschweiz//Freiburg"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.16/versions/7308/show_as_json"
+version: "2025-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.16/versions/8173/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6679"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant les taxes et les contributions dues par les étudiants et étudiantes immatriculés à la Haute Ecole spécialisée de Suisse occidentale//Fribourg
 
-du 19.12.2017 (version entrée en vigueur le 01.02.2022)
+du 19.12.2017 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -69,7 +69,10 @@ Arrête:
 
 ###### Art. 5
 
-<sup>1</sup> Le montant de la taxe d'études est de 500 francs par semestre. Cette taxe est due par tous les étudiants et toutes les étudiantes dans une haute école de la HES-SO//FR.
+<sup>1</sup> La taxe d'études semestrielle à la HES-SO dès la rentrée académique 2025/26 est fixée à:
+
+- a) 700 francs (1400 francs par an) pour les étudiants et étudiantes suisses au sens de l'accord intercantonal sur les hautes écoles spécialisées;
+- b) 1050 francs (2100 francs par an) pour les étudiants et étudiantes étrangers au sens de l'accord intercantonal sur les hautes écoles spécialisées.
 
 <sup>2</sup> Elle peut être réduite à 150 francs par semestre dans les cas de congés semestriels.
 
@@ -228,10 +231,16 @@ Arrête:
 |---|---|---|---|---|
 | 19.12.2017 | Acte | acte de base | 01.01.2018 | 2017_122 |
 | 04.03.2022 | Art. 13 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 15.04.2025 | Art. 5 al. 1 | modifié | 01.08.2025 | 2025_022 |
+| 15.04.2025 | Art. 5 al. 1, a) | introduit | 01.08.2025 | 2025_022 |
+| 15.04.2025 | Art. 5 al. 1, b) | introduit | 01.08.2025 | 2025_022 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 19.12.2017 | 01.01.2018 | 2017_122 |
+| Art. 5 al. 1 | modifié | 15.04.2025 | 01.08.2025 | 2025_022 |
+| Art. 5 al. 1, a) | introduit | 15.04.2025 | 01.08.2025 | 2025_022 |
+| Art. 5 al. 1, b) | introduit | 15.04.2025 | 01.08.2025 | 2025_022 |
 | Art. 13 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
