@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2025-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/5579/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/5580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfassung des Kantons Solothurn
 
 (KV)
 
-Vom 08.06.1986 (Stand 01.01.2025)
+Vom 08.06.1986 (Stand 01.08.2025)
 
 Das Volk des Kantons Solothurn,
 
@@ -604,7 +604,7 @@ gibt sich folgende Verfassung:
 
 <sup>1</sup> Der Kantonsrat wählt
 
-- a) den Staatsschreiber und seinen Stellvertreter;
+- a)\* …
 - b) die Mitglieder und Ersatzrichter der Gerichte, soweit ihre Wahl nicht durch Verfassung oder Gesetz dem Volk übertragen ist;
 - c)\* den Oberstaatsanwalt und dessen Stellvertreter;
 - d)\* die Staatsanwälte;
@@ -685,7 +685,7 @@ gibt sich folgende Verfassung:
 
 ###### Art. 83 Staatskanzlei
 
-<sup>1</sup> Die Staatskanzlei ist die allgemeine Stabsstelle des Regierungsrates und des Kantonsrates.
+<sup>1</sup> Die Staatskanzlei ist die Stabsstelle des Regierungsrates und gewährleistet die Verbindung zum Kantonsrat. Sie wird vom Staatsschreiber geleitet.\*
 
 ###### Art. 84 Kantonale Verwaltung
 
@@ -1315,6 +1315,8 @@ GS 90, 453
 | 15.05.2022 | 01.08.2022 | Art. 105 Abs. 1 | geändert | GS 2022, 14 |
 | 15.05.2022 | 01.08.2022 | Art. 105 Abs. 2 | geändert | GS 2022, 14 |
 | 15.05.2022 | 01.08.2022 | Art. 105 Abs. 2<sup>bis</sup> | eingefügt | GS 2022, 14 |
+| 22.09.2024 | 01.08.2025 | Art. 75 Abs. 1, a) | aufgehoben | GS 2024, 34 |
+| 22.09.2024 | 01.08.2025 | Art. 83 Abs. 1 | geändert | GS 2024, 34 |
 | 22.09.2024 | 01.01.2025 | Art. 99 Abs. 4 | eingefügt | GS 2024, 33 |
 
 # \* Änderungstabelle - Nach Artikel
@@ -1361,6 +1363,7 @@ GS 90, 453
 | Art. 74 Abs. 1, c) | 16.05.2004 | 01.08.2005 | geändert | - |
 | Art. 74 Abs. 2 | 16.05.2004 | 01.08.2005 | eingefügt | - |
 | Art. 74 Abs. 3 | 16.05.2004 | 01.08.2005 | eingefügt | - |
+| Art. 75 Abs. 1, a) | 22.09.2024 | 01.08.2025 | aufgehoben | GS 2024, 34 |
 | Art. 75 Abs. 1, c) | 16.05.2004 | 01.08.2005 | geändert | - |
 | Art. 75 Abs. 1, d) | 16.05.2004 | 01.08.2005 | geändert | - |
 | Art. 75 Abs. 1, e) | 16.05.2004 | 01.08.2005 | geändert | - |
@@ -1371,6 +1374,7 @@ GS 90, 453
 | Art. 80 Abs. 1 | 30.11.2008 | 05.12.2008 | geändert | - |
 | Art. 81 Abs. 1 | 16.05.2004 | 01.08.2005 | geändert | - |
 | Art. 82 Abs. 1, f) | 06.06.1993 | 18.06.1993 | geändert | - |
+| Art. 83 Abs. 1 | 22.09.2024 | 01.08.2025 | geändert | GS 2024, 34 |
 | Art. 86 Abs. 1, b) | 04.03.2001 | 01.08.2001 | geändert | - |
 | Art. 89 Abs. 1, d) | 26.09.2010 | 01.01.2011 | aufgehoben | - |
 | Art. 89 Abs. 1, f) | 26.09.2010 | 01.01.2011 | eingefügt | - |
