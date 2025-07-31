@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/239493/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-Vom 11. April 2000 (Stand 1. Januar 2024)
+Vom 11. April 2000 (Stand 1. August 2025)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -360,6 +360,12 @@ Anhang 1
 
 Anhang 1
 
+29.10.2024
+
+01.08.2025
+
+Anhang 1
+
 Änderung
 geändert
 aufgehoben
@@ -392,6 +398,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2011,12
@@ -406,6 +413,7 @@ GS 2020, 32
 GS 2020, 44
 GS 2020, 82
 GS 2023, 31
+GS 2024, 36
 
 5
 
@@ -534,6 +542,12 @@ Anhang 1
 
 01.08.2023
 
+Anhang 1
+
+29.10.2024
+
+01.08.2025
+
 6
 
 Änderung
@@ -568,6 +582,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2015, 31
@@ -582,6 +597,7 @@ GS 2020, 32
 GS 2020, 44
 GS 2020, 82
 GS 2023, 31
+GS 2024, 36
 
 122.112
 Anhang zur RVOV
@@ -591,31 +607,35 @@ DEPARTEMENT
 
 Aufgaben
 
-S TAATS KANZLEI (S TK)
+STAATSKANZLEI (STK)
 
-- Planung und Controlling, Koordination und Dokumentation auf
-Regierungs- und Kantonsratsebene
-- Organisation der Sitzungen und Anlässe des Regierungsrates
-und des Kantonsrates, Protokollführung
-- Ausfertigung und Versand von Beschlüssen und Schreiben, Geschäftskontrolle
-- Information, Datenschutz und Kommunikation1)
+- Planung und Controlling, Koordination und Dokumentation
+auf Regierungsebene 1)
+- Organisation der Sitzungen und Anlässe des Regierungsrates,
+Protokollführung 2)
+- Gewährleistung der Verbindung zwischen Regierungs- und
+Kantonsrat3)
+- Ausfertigung und Versand von Beschlüssen und Schreiben,
+Geschäftskontrolle
+- Information, Datenschutz und Kommunikation4)
 - Legalisationen
 - Politische Rechte, Wahlen und Abstimmungen
 - Gesetzessammlung und amtliche Publikationen
 - Vorprüfung und redaktionelle Bereinigung von Erlassen und
-Erlassänderungen2)
-- Koordination, Beratung und Schulung im Bereich der Rechtsetzung3)
-- Rechtsanwälte und Notare (inkl. Ausbildung und Aufsicht), juristische Grundausbildung4)
-- Gerichtsorganisation, Zivil-, Straf- und Verwaltungsverfahrensrecht5)
+Erlassänderungen5)
+- Koordination, Beratung und Schulung im Bereich der Rechtsetzung6)
+- Rechtsanwälte und Notare (inkl. Ausbildung und Aufsicht),
+juristische Grundausbildung7)
+- Gerichtsorganisation, Zivil-, Straf- und Verwaltungsverfahrensrecht8)
 - Staatshaftung, Regress und Schadenersatzverfahren gegen
-Staatsbedienstete gemäss Verantwortlichkeitsgesetz6)
-- Öffentliches Beschaffungsrecht7)
-- Begnadigungen8)
+Staatsbedienstete gemäss Verantwortlichkeitsgesetz9)
+- Öffentliches Beschaffungsrecht10)
+- Begnadigungen11)
 - Einkauf, Verkauf und Vertrieb von Druckerzeugnissen
 - Beschaffung von Lehrmitteln, Büchern und Büromaterial
 - Aufbewahrung und Pflege von Archivgut
-- Auskünfte aus der Kantonalen Einwohnerregisterplattform9)
-- E-Government10)
+- Auskünfte aus der Kantonalen Einwohnerregisterplattform 12)
+- E-Government13)
 
 1)
 2)
@@ -625,20 +645,25 @@ Staatsbedienstete gemäss Verantwortlichkeitsgesetz6)
 6)
 7)
 8)
-
 9)
 10)
+11)
+12)
+10)
 
-STK Lemma 4 Fassung vom 21. Oktober 2003.
-STK Lemma 8 eingefügt am 28. September 2010.
+STK Lemma 1 Fassung vom 29. Oktober 2024.
+STK Lemma 2 Fassung vom 29. Oktober 2024.
+STK Lemma 3 eingefügt am 29. Oktober 2024.
+STK Lemma 5 Fassung vom 21. Oktober 2003.
 STK Lemma 9 eingefügt am 28. September 2010.
 STK Lemma 10 eingefügt am 28. September 2010.
 STK Lemma 11 eingefügt am 28. September 2010.
 STK Lemma 12 eingefügt am 28. September 2010.
 STK Lemma 13 eingefügt am 28. September 2010.
 STK Lemma 14 eingefügt am 28. September 2010.
-STK Lemma 18 eingefügt am 10. November 2015.
-STK Lemma 19 eingefügt am 24. August 2020.
+STK Lemma 15 eingefügt am 28. September 2010.
+STK Lemma 19 eingefügt am 10. November 2015.
+STK Lemma 20 eingefügt am 24. August 2020.
 
 1
 
@@ -647,7 +672,7 @@ DEPARTEMENT
 
 Aufgaben
 
-BAU- UND JUS TIZDEPARTEMENT (BJD)
+BAU- UND JUSTIZDEPARTEMENT (BJD)
 
 - Raumplanung
 - Natur-, Heimat- und Landschaftsschutz
@@ -656,17 +681,17 @@ BAU- UND JUS TIZDEPARTEMENT (BJD)
 - Bau, Betrieb und Unterhalt der Kantons- und Nationalstrassen
 - Planung, Bestellung und Abgeltung der Leistungen des öffentlichen Verkehrs
 - Wasserbau und Wassernutzung
-- Umweltschutz1)
+- Umweltschutz 1)
 - Geologie und Bergbauregal
-- Strafverfolgungsbehörden (finanziell, personell)2)
+- Strafverfolgungsbehörden (finanziell, personell) 2)
 - ...3)
 - ...4)
 - ...5)
 - ...6)
 - ...7)
-- Amtliche Vermessung; SO!GIS-Koordination8)
-- Denkmalpflege, Archäologie, Kulturgüterschutz9)
-- Verkehrssicherheit bei Strassen10)
+- Amtliche Vermessung; SO!GIS-Koordination 8)
+- Denkmalpflege, Archäologie, Kulturgüterschutz 9)
+- Verkehrssicherheit bei Strassen 10)
 - Verkehrssicherheit bei Motorfahrzeugen und Führern11)
 
 DEPARTEMENT FÜR
@@ -786,8 +811,7 @@ Dienste, Sozialhilfe, Sozialprojekte und soziale Dienstleistungen)
 - Aufrechterhaltung der öffentlichen Sicherheit und Ordnung
 - Verhütung und Verfolgung von Straftaten
 - ...4)
-- Kontrollen im Bereich Lebensmittel und Gebrauchsgegenstände
-inkl. Führung eines Laboratoriums5)
+- Kontrollen im Bereich Lebensmittel und Gebrauchsgegenstände inkl. Führung eines Laboratoriums5)
 - Behandlung von Beitragsgesuchen an den Swisslos-Fonds und
 an den Swisslos-Sportfonds6)
 
@@ -796,7 +820,6 @@ an den Swisslos-Sportfonds6)
 3)
 4)
 5)
-
 6)
 
 4
@@ -813,7 +836,7 @@ DEPARTEMENT
 
 Aufgaben
 
-VOLKS WIRTS CHAFTS DEPARTEMENT (VWD)
+VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 
 - Interkantonale und grenzüberschreitendende Zusammenarbeit
 - Europafachstelle
@@ -822,19 +845,19 @@ VOLKS WIRTS CHAFTS DEPARTEMENT (VWD)
 - Ausländische Arbeitnehmer
 - Arbeitnehmerschutz
 - Wirtschaftsförderung
-- Energie und Klima1)
+- Energie und Klima 1)
 - Landwirtschaft
 - Veterinärwesen
 - Bäuerliches Bildungszentrum Wallierhof
 - Schutz und Nutzung Wald und Staatsforstbetriebe
 - Verteidigung
-- Bevölkerungsschutz2)
+Bevölkerungsschutz2)
 - Sozialversicherungen (AHV/IV/EL/EO/FAK/IPV)
 - Gebäudeversicherung, Feuerwehr, Brandschutz
 - Aufsicht über berufliche Vorsorge und Stiftungen3)
 - Gemeinden (inkl. Zivilstand und Bürgerrecht, Finanzausgleich)
 - Kontrollen im Bereich Primärproduktion und Schlachtung4)
-- Schiesswesen5)
+- Schiesswesen 5)
 
 1)
 2)
