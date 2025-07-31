@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.711.1"
 title: "Organisationsreglement der Staatsanwaltschaft"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/253793/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254750/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23659"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 162.711.1
 
 Organisationsreglement der Staatsanwaltschaft (OrR StAw)
-vom 15.10.2010 (Stand 01.01.2024)
+vom 15.10.2010 (Stand 01.08.2025)
 
 Die Generalstaatsanwaltschaft des Kantons Bern,
 gestützt auf Artikel 12 des Gesetzes vom 11. Juni 2009 über die Organisation
@@ -361,8 +361,9 @@ der Pflege der Kollegialität.
 4 Regionale und kantonale Staatsanwaltschaften
 Art. 21 Leitende Staatsanwältinnen und Staatsanwälte
 1
-Jede regionale oder kantonale Staatsanwaltschaft steht unter der Leitung einer leitenden Staatsanwältin oder eines leitenden Staatsanwalts. Die Generalstaatsanwaltschaft ernennt sie nach Anhörung der Konferenz der regionalen
-oder der kantonalen Staatsanwältinnen und Staatsanwälte.
+Jede regionale oder kantonale Staatsanwaltschaft steht unter der Leitung einer leitenden Staatsanwältin oder eines leitenden Staatsanwalts. Diese oder
+dieser wird von der Generalstaatsanwaltschaft ernannt, die dazu die Konferenz
+der regionalen oder der kantonalen Staatsanwältinnen und Staatsanwälte anhören kann. *
 2
 
 Die leitenden Staatsanwältinnen und Staatsanwälte sind von Gesetzes wegen
@@ -407,8 +408,8 @@ Art. 23 Stellvertretende leitende Staatsanwältinnen und Staatsanwälte
 1
 Jede leitende Staatsanwältin und jeder leitende Staatsanwalt hat je nach
 Grösse und Besonderheiten, insbesondere sprachlicher Art, eine, einen oder
-zwei Stellvertreterinnen oder Stellvertreter. Die Generalstaatsanwaltschaft ernennt diese nach Anhörung der Konferenz der regionalen oder der kantonalen
-Staatsanwältinnen und Staatsanwälte.
+zwei Stellvertreterinnen oder Stellvertreter. Diese werden von der Generalstaatsanwaltschaft ernannt, die dazu die Konferenz der regionalen oder der
+kantonalen Staatsanwältinnen und Staatsanwälte anhören kann. *
 2
 
 Sie nehmen die Leitung im Verhinderungsfall wahr.
@@ -644,6 +645,8 @@ Beschluss
 07.11.2023
 07.11.2023
 07.11.2023
+05.05.2025
+05.05.2025
 
 Inkrafttreten
 01.01.2011
@@ -671,6 +674,8 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.08.2025
+01.08.2025
 
 Element
 Erlass
@@ -698,6 +703,8 @@ Art. 24a
 Art. 25 Abs. 1a
 Art. 26 Abs. 3, b
 Art. 28 Abs. 1
+Art. 21 Abs. 1
+Art. 23 Abs. 1
 
 Änderung
 Erstfassung
@@ -723,6 +730,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 
@@ -752,6 +761,8 @@ BAG-Fundstelle
 23-116
 23-116
 23-116
+25-056
+25-056
 
 162.711.1
 
@@ -772,6 +783,7 @@ Art. 13
 Art. 13 Abs. 1, a1
 Art. 14 Abs. 2, d
 Art. 20 Abs. 1
+Art. 21 Abs. 1
 Art. 22
 Art. 22 Abs. 1
 Art. 22 Abs. 1, a
@@ -780,6 +792,7 @@ Art. 22 Abs. 2
 Art. 22 Abs. 3
 Art. 22 Abs. 4
 Art. 22 Abs. 5
+Art. 23 Abs. 1
 Art. 24a
 Art. 25 Abs. 1a
 Art. 26 Abs. 3, b
@@ -799,6 +812,7 @@ Beschluss
 07.11.2023
 07.11.2023
 07.11.2023
+05.05.2025
 06.12.2022
 06.12.2022
 06.12.2022
@@ -807,6 +821,7 @@ Beschluss
 06.12.2022
 06.12.2022
 06.12.2022
+05.05.2025
 07.11.2023
 07.11.2023
 07.11.2023
@@ -826,6 +841,7 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.08.2025
 01.02.2023
 01.02.2023
 01.02.2023
@@ -834,6 +850,7 @@ Inkrafttreten
 01.02.2023
 01.02.2023
 01.02.2023
+01.08.2025
 01.01.2024
 01.01.2024
 01.01.2024
@@ -853,6 +870,7 @@ Titel geändert
 eingefügt
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -861,6 +879,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -880,6 +899,7 @@ BAG-Fundstelle
 23-116
 23-116
 23-116
+25-056
 23-001
 23-001
 23-001
@@ -888,6 +908,7 @@ BAG-Fundstelle
 23-001
 23-001
 23-001
+25-056
 23-116
 23-116
 23-116
