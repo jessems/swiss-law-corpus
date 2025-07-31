@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2024-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/3893/show_as_json"
+version: "2025-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/4290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für den Kindergarten und die Primarschule
 
-Vom 13.05.2003 (Stand 01.08.2024)
+Vom 13.05.2003 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -614,6 +614,12 @@ beschliesst:
 
 <sup>1</sup> Die Erziehungsberechtigten eines Drittels der Schülerinnen und Schüler einer Klasse können von der Klassenlehrerin oder dem Klassenlehrer die Durchführung eines Elternabends verlangen.
 
+<sup>2</sup> Sie nehmen an Elternveranstaltungen und Gesprächen teil, die von einer Lehr- oder Fachperson oder von der Schulleitung angeordnet werden. Verpflichtende Veranstaltungen und ordentliche Gespräche werden frühzeitig angekündigt. \*
+
+###### § 58a \* Vereinbarungen
+
+<sup>1</sup> Die Schulleitung kann mit den Erziehungsberechtigten und den Schülerinnen und Schülern Vereinbarungen zur Erreichung gemeinsamer Bildungs- und Erziehungsziele schliessen.
+
 ###### § 59 Informationspflicht
 
 <sup>1</sup> Die Erziehungsberechtigten sind verpflichtet, die Klassenlehrerin oder den Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
@@ -1104,6 +1110,8 @@ GS 34.0947
 | 06.02.2024 | 01.08.2024 | § 54a | eingefügt | GS 2024.011 |
 | 06.02.2024 | 01.08.2024 | § 54b | eingefügt | GS 2024.011 |
 | 06.02.2024 | 01.08.2024 | § 54c | eingefügt | GS 2024.011 |
+| 17.06.2025 | 01.08.2025 | § 58 Abs. 2 | eingefügt | GS 2025.026 |
+| 17.06.2025 | 01.08.2025 | § 58a | eingefügt | GS 2025.026 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1323,6 +1331,8 @@ GS 34.0947
 | § 54c | 06.02.2024 | 01.08.2024 | eingefügt | GS 2024.011 |
 | § 55 Abs. 2, Bst. b. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 55 Abs. 2, Bst. c. | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 58 Abs. 2 | 17.06.2025 | 01.08.2025 | eingefügt | GS 2025.026 |
+| § 58a | 17.06.2025 | 01.08.2025 | eingefügt | GS 2025.026 |
 | § 61 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 61 Abs. 1, Bst. b. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 61 Abs. 1, Bst. c. | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
