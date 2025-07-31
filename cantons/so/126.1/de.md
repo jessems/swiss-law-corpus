@@ -3,2339 +3,984 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249394/de"
+version: "2025-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/5479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
-format: "pdf"
+format: "lexwork"
 ---
 
 126.1
+
 Gesetz über das Staatspersonal
-Vom 27. September 1992 (Stand 1. Januar 2025)
+
+Vom 27.09.1992 (Stand 01.08.2025)
 
 Der Kantonsrat von Solothurn
+
 gestützt auf Artikel 86 und 98 der Kantonsverfassung vom 8. Juni 1986
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-26. März 1991
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 26. März 1991
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-§ 1
-Zweck
-1
-Das Gesetz regelt das Dienstverhältnis des solothurnischen Staatspersonals.
-§ 2
-Geltungsbereich
-1
-Das Gesetz gilt für das voll- und für das teilzeitlich beschäftigte Personal
-der kantonalen Verwaltung, der Gerichte, der kantonalen Schulen, der
-kantonalen Anstalten und des kantonalen Polizeikorps sowie unter Vorbehalt eines abweichenden Gesamtarbeitsvertrages für das Personal des
-kantonalen Spitals (im folgenden Staatsbedienstete oder Staatspersonal
-genannt).*
-2
-Für Gerichtspersonen bleiben die besonderen Bestimmungen der Gerichtsorganisation1), für Lehrkräfte diejenigen der Schulgesetzgebung2) und
-für das kantonale Polizeikorps das Gesetz über die Kantonspolizei3) vorbehalten.
-3
-Das kantonale Spital kann mit den Chefärzten oder den Chefärztinnen
-sowie den leitenden Ärzten oder den leitenden Ärztinnen zusätzlich vertragliche Regelungen treffen.*
-4
-Für das Dienstverhältnis der Mitglieder des Regierungsrates gilt, soweit
-nicht besondere Vorschriften anwendbar sind, das Gesetz sinngemäss.
-5
-Auf nebenamtliche staatliche Fachgremien findet das Gesetz Anwendung, soweit dies ausdrücklich bestimmt ist.
-6
-…*
-§ 2bis* Zuständigkeit Vollzug Pensionskasse Kanton Solothurn
-1
-Das oberste Organ der Pensionskasse Kanton Solothurn ist in Bezug auf
-das Dienstverhältnis zu ihrem Personal für den Vollzug des Gesetzes zuständig, wo das Gesetz dieses dazu ermächtigt.
-1)
-2)
-3)
+# 1. Allgemeine Bestimmungen
 
-BGS 125.12.
-Gesetz über die Kantonsschule Solothurn (BGS 414.111); Gesetz über die Berufsbildung und die Erwachsenenbildung (BGS 416.111).
-BGS 511.11.
+###### § 1 Zweck
+
+<sup>1</sup> Das Gesetz regelt das Dienstverhältnis des solothurnischen Staatspersonals.
+
+###### § 2 Geltungsbereich
+
+<sup>1</sup> Das Gesetz gilt für das voll- und für das teilzeitlich beschäftigte Personal der kantonalen Verwaltung, der Gerichte, der kantonalen Schulen, der kantonalen Anstalten und des kantonalen Polizeikorps sowie unter Vorbehalt eines abweichenden Gesamtarbeitsvertrages für das Personal des kantonalen Spitals (im folgenden Staatsbedienstete oder Staatspersonal genannt).\*
+
+<sup>2</sup> Für Gerichtspersonen bleiben die besonderen Bestimmungen der Gerichtsorganisation[^1], für Lehrkräfte diejenigen der Schulgesetzgebung[^2] und für das kantonale Polizeikorps das Gesetz über die Kantonspolizei[^3] vorbehalten.
+
+<sup>3</sup> Das kantonale Spital kann mit den Chefärzten oder den Chefärztinnen sowie den leitenden Ärzten oder den leitenden Ärztinnen zusätzlich vertragliche Regelungen treffen.\*
+
+<sup>4</sup> Für das Dienstverhältnis der Mitglieder des Regierungsrates gilt, soweit nicht besondere Vorschriften anwendbar sind, das Gesetz sinngemäss.
+
+<sup>5</sup> Auf nebenamtliche staatliche Fachgremien findet das Gesetz Anwendung, soweit dies ausdrücklich bestimmt ist.
+
+<sup>6</sup> …\*
+
+###### § 2<sup>bis</sup>\* Zuständigkeit Vollzug Pensionskasse Kanton Solothurn
+
+<sup>1</sup> Das oberste Organ der Pensionskasse Kanton Solothurn ist in Bezug auf das Dienstverhältnis zu ihrem Personal für den Vollzug des Gesetzes zuständig, wo das Gesetz dieses dazu ermächtigt.
+
+<sup>2</sup> Die Kompetenz kann von diesem im Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^4] delegiert werden.
+
+###### § 3 Subsidiäres Recht
+
+<sup>1</sup> Für die Lehrkräfte der Volksschule gilt das Gesetz, soweit die einschlägige Gesetzgebung oder das Gemeinderecht keine Regelungen enthalten, als subsidiäres Recht.\*
+
+###### § 4 Gleiche Rechte für Mann und Frau
+
+<sup>1</sup> Die Vorschriften des Gesetzes gelten grundsätzlich in gleicher Weise für das männliche und für das weibliche Staatspersonal, insbesondere für die Begründung und die Auflösung des Dienstverhältnisses, die Besoldungen und die Beförderungen.
+
+<sup>2</sup> Der Regierungsrat fördert durch geeignete Massnahmen die Gleichstellung der Geschlechter im öffentlichen Dienst.
+
+###### § 5 Aufgaben
+
+<sup>1</sup> Staatsbedienstete nehmen die Aufgaben wahr, die ihnen nach Verfassung, Gesetz und Pflichtenheft zukommen.
+
+<sup>2</sup> Sie sind der Bevölkerung im Rahmen ihres Zuständigkeitsbereiches mit Auskünften und Ratschlägen behilflich.
+
+###### § 6 Grundsätze
+
+<sup>1</sup> Staatsbedienstete üben ihre Aufgaben im öffentlichen Interesse nach den Grundsätzen der Gesetzmässigkeit, der Rechtsgleichheit und der Verhältnismässigkeit aus.
+
+<sup>2</sup> Sie wahren die schutzwürdigen öffentlichen und privaten Interessen und wägen sie gegeneinander ab.
+
+<sup>3</sup> Sie beachten bei der Erfüllung ihrer Aufgaben die volkswirtschaftlichen und die sozialen Auswirkungen ihres Handelns.
+
+<sup>4</sup> Innerhalb des öffentlichen Dienstes sorgen sie für ein vertrauensvolles gegenseitiges Verhältnis.
+
+###### § 7 Aus-, Fort- und Weiterbildung
+
+<sup>1</sup> Der Regierungsrat fördert die Aus-, Fort- und Weiterbildung des Staatspersonals. Er führt zu diesem Zwecke und zur Vorbereitung auf den Staatsdienst Kurse und sonstige Veranstaltungen durch oder unterstützt sie.\*
+
+<sup>2</sup> Staatsbedienstete sind berechtigt, im Rahmen der dienstlichen Bedürfnisse Kurse und Veranstaltungen während der Dienstzeit oder unter Anrechnung an die Dienstzeit zu besuchen; im Rahmen von § 35 sind sie dazu verpflichtet.
+
+<sup>3</sup> Mit der Bewilligung von Aus- und Weiterbildungen kann die Pflicht zur befristeten Fortsetzung des Dienstverhältnisses und/oder die Pflicht zur ganzen oder teilweisen Kostenübernahme verbunden werden.\*
+
+###### § 8\* Verantwortlichkeit
+
+<sup>1</sup> Verantwortlichkeit und Haftung richten sich nach dem Verantwortlichkeitsgesetz. Die Bestimmungen über die disziplinarische Verantwortlichkeit sind nur auf die Beamten oder Beamtinnen anwendbar.
+
+###### § 9 Rechtsbeistand
+
+<sup>1</sup> Der Regierungsrat regelt in einer Verordnung, in welchen Fällen dem Staatspersonal Rechtsbeistand zu gewähren ist.
+
+###### § 10 Rechtsnatur
+
+<sup>1</sup> Das Dienstverhältnis des Staatspersonals untersteht unter Vorbehalt von Absatz 2 dem öffentlichen Recht. Kann diesem keine Vorschrift entnommen werden, so sind die anerkannten Grundsätze des öffentlichen Dienstrechts und, wo auch solche fehlen, sinngemäss die Bestimmungen des Obligationenrechts anwendbar.\*
+
+<sup>2</sup> Der Regierungsrat kann in begründeten Fällen für einzelne Personen oder ganze Personengruppen Anstellungen beschliessen, die ausschliesslich dem Zivilrecht unterstehen.
+
+###### § 11\* Beamte und Beamtinnen
+
+<sup>1</sup> Die vom Volk oder vom Kantonsrat auf eine Amtsperiode gewählten Personen sind Beamte oder Beamtinnen.
+
+###### § 12 Angestellte
+
+<sup>1</sup> Angestellte sind Personen, die auf bestimmte oder unbestimmte Zeit in Dienst genommen werden und deren Dienstverhältnis gegenseitig gekündigt werden kann.
+
+###### § 13\* Infrastruktur
+
+<sup>1</sup> Der Kantonsrat bewilligt die zur ordnungsgemässen Erfüllung der staatlichen Aufgaben nötigen Ausgaben für das Personal, die Räumlichkeiten und die Einrichtungen nach den Vorschriften des Gesetzes über die wirkungsorientierte Verwaltungsführung vom 3. September 2003[^5]. Für den Bau von Verwaltungsgebäuden und die Beteiligung an solchen Bauten bleiben die Vorschriften über das Finanzreferendum vorbehalten.
+
+# 2. Das öffentliche Dienstverhältnis
+
+## 2.1. Begründung des Dienstverhältnisses
+
+###### § 14\* Grundsatz
+
+<sup>1</sup> Niemand hat Anspruch, in ein öffentliches Dienstverhältnis gewählt oder angestellt zu werden.
+
+###### § 15\* Ausschreibung
+
+<sup>1</sup> Neu zu besetzende Stellen sind bei Bedarf öffentlich auszuschreiben.
+
+<sup>2</sup> Die Wahl- oder Anstellungsbehörde kann eine Stelle durch Berufung besetzen, soweit die Wahl nicht durch Verfassung oder Gesetz dem Volk übertragen ist.
+
+<sup>3</sup> In der Ausschreibung sind die gesetzlichen oder die von der Wahl- oder Anstellungsbehörde verlangten Erfordernisse aufzuführen.
+
+###### § 16\* Voraussetzung der Wahl oder Anstellung
+
+<sup>1</sup> Voraussetzung für eine Wahl oder Anstellung ist das Schweizer Bürgerrecht oder für ausländische Staatsangehörige die Niederlassungsbewilligung.
+
+<sup>2</sup> Andere ausländische Staatsangehörige können als Beamte, Beamtinnen oder Angestellte in Dienst genommen werden, sofern für die fragliche Stelle keine geeigneten schweizerische Staatsangehörige oder ausländische Staatsangehörige mit Niederlassungsbewilligung verfügbar sind oder internationale Freizügigkeitsabkommen bestehen.
+
+###### § 17\* …
+
+###### § 18\* Entstehung und Dauer des Dienstverhältnisses
+
+<sup>1</sup> Die Wahl- oder die Anstellungsbehörde entscheidet auf Grund der Eignung für die fraglichen Aufgaben. Nach Möglichkeit sind die verschiedenen Bevölkerungskreise, namentlich die Geschlechter, die Regionen und die politischen Richtungen, angemessen zu berücksichtigen.
+
+<sup>2</sup> Den Vorgesetzten steht das Vorschlagsrecht zu, ausgenommen bei Wahlen durch das Volk oder durch den Kantonsrat.
+
+<sup>3</sup> Das Dienstverhältnis entsteht durch schriftlichen öffentlich-rechtlichen Vertrag, sofern Verfassung oder Gesetz nicht die Wahl durch das Volk oder durch den Kantonsrat vorsehen. Der Anstellungsvertrag kann auf befristete oder unbefristete Zeit abgeschlossen werden.
+
+<sup>4</sup> Befristete Anstellungsverträge dürfen längstens für vier Jahre abgeschlossen werden. Dauern sie insgesamt länger, so gelten sie als unbefristet. Für Assistenzärzte und Assistenzärztinnen sowie Oberärzte oder Oberärztinnen ohne Fachausweis FMH gilt eine Frist von fünf Jahren.\*
+
+###### § 18<sup>bis</sup>\* Probezeit und Kündigung während der Probezeit
+
+<sup>1</sup> Die ersten drei Monate der unbefristeten Anstellung gelten als Probezeit. Im befristeten Anstellungsverhältnis gilt eine Probezeit nur, wenn sie im Anstellungsvertrag vereinbart ist.
+
+<sup>2</sup> Die Probezeit kann vertraglich um höchstens drei Monate verlängert werden.
+
+<sup>3</sup> …\*
+
+<sup>4</sup> Während der Probezeit kann das Anstellungsverhältnis beidseitig jederzeit mit einer Kündigungsfrist von einem Monat gekündigt werden. Die Anstellungsbehörde hat die Kündigung zu begründen.
+
+<sup>5</sup> Für die Beamten oder Beamtinnen gilt keine Probezeit.
+
+###### § 19\* Wahl- und Anstellungsbehörde
+
+<sup>1</sup> Der Kantonsrat wählt ausser den in der Kantonsverfassung genannten Personen den Ratssekretär oder die Ratssekretärin.
+
+<sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> ist Anstellungsbehörde.\*
+
+<sup>3</sup> Der Regierungsrat kann Anstellungen an die Departemente, an das Personalamt sowie an die Solothurner Spitäler AG und an die Solothurnische Gebäudeversicherung delegieren.\*
+
+<sup>4</sup> Die Gerichtsverwaltungskommission ist Anstellungsbehörde nach Massgabe des Gesetzes über die Gerichtsorganisation. Sie kann Anstellungen an das kantonale Personalamt delegieren.\*
+
+###### § 20 Dauer des Dienstverhältnisses der Beamten und Beamtinnen\*
+
+<sup>1</sup> Für Beamte und Beamtinnen entspricht die Dauer des Dienstverhältnisses der Dauer der jeweiligen Amtsperiode. Das Dienstverhältnis beginnt jeweils am 1. August nach der Wahl des Kantonsrates und endet mit dem Tag des Ablaufs der Amtsperiode (31. Juli).
+
+<sup>2</sup> Wenn das Dienstverhältnis nicht erneuert wird, kann der Regierungsrat gewählten Beamten oder Beamtinnen eine Abgangsentschädigung nach § 33 Absatz 2 zusprechen. Einzelheiten regelt die Verordnung.
+
+###### § 21\* …
+
+###### § 22\* Berufliche Unvereinbarkeiten
+
+<sup>1</sup> Die Mitglieder des Regierungsrates dürfen weder einen andern Beruf noch ein Gewerbe ausüben.
+
+<sup>2</sup> Sie dürfen in Organisationen des öffentlichen oder privaten Rechts nicht die Stellung von Direktoren und Direktorinnen oder Geschäftsführerinnen und Geschäftsführern oder von Mitgliedern der Verwaltung, der Aufsichtsstelle oder der Kontrollstelle einnehmen. Vorbehalten bleiben die Mitgliedschaft in der Verwaltung von Organisationen des öffentlichen oder privaten Rechts mit gemeinnützigem oder ideellem Zweck sowie Vertretungen des Kantons in Organisationen des öffentlichen und privaten Rechts, wenn das Gesetz oder Vereinbarungen zwischen diesen Organisationen und dem Kanton Solothurn solche Vertretungen vorsehen oder der Regierungsrat eine Vertretung beschliesst.
+
+###### § 23 Familiäre Unvereinbarkeiten\*
+
+<sup>1</sup> Weder dem Regierungsrat noch dem Obergericht oder den Amtsgerichten dürfen gleichzeitig Verwandte in direkter Linie sowie verschwägerte Personen angehören.
+
+<sup>2</sup> Im gleichen Verwandtschafts- oder Schwägerschaftsverhältnis zu einem Mitglied des Regierungsrates dürfen nicht stehen:
+
+- a) der Staatsschreiber oder die Staatsschreiberin;
+- b) der Chef oder die Chefin der Finanzverwaltung;
+- c) der Chef oder die Chefin der Finanzkontrolle.
+
+<sup>3</sup> Das gleiche gilt im gegenseitigen Verhältnis für:
+
+- a) den Chef oder die Chefin der Finanzverwaltung und den Chef oder die Chefin der Finanzkontrolle;
+- b) die Vorsteher oder die Vorsteherinnen des Oberamtes, die Amtsgerichtspräsidenten oder die Amtsgerichtspräsidentinnen und die Amtschreiber oder die Amtschreiberinnen des gleichen Bezirkes oder der gleichen Amtei und ihre Stellvertreter oder ihre Stellvertreterinnen;
+- c) die Mitglieder des Obergerichtes und den Obergerichtsschreiber oder die Obergerichtsschreiberin sowie
+- d) die Gerichtsschreiber oder die Gerichtsschreiberinnen und die Amtsgerichtspräsidenten oder die Amtsgerichtspräsidentinnen der gleichen Amtei.
+
+<sup>4</sup> Für Ehegatten, eingetragene Partner und eingetragene Partnerinnen sowie bei faktischer Lebensgemeinschaft gelten die Ausschlussbestimmungen sinngemäss.\*
+
+## 2.2. Freistellung und Beendigung des Dienstverhältnisses\*
+
+###### § 24\* Freistellung
+
+<sup>1</sup> Die Anstellungsbehörde kann Angestellte jederzeit freistellen, wenn gewichtige öffentliche oder betriebliche Interessen oder eine Administrativuntersuchung dies erfordern.
+
+<sup>2</sup> Die Anstellungsbehörde entscheidet über die Weiterausrichtung, die Kürzung oder den Entzug der Besoldung. Bei einer Freistellung aus betrieblichen Gründen ist in jedem Fall die volle Besoldung auszurichten.
+
+<sup>3</sup> Über eine Nachzahlung wird spätestens mit dem Entscheid über die Fortsetzung oder die Kündigung des Dienstverhältnisses entschieden.
+
+###### § 25\* …
+
+###### § 26\* Demission und Kündigung; Fristen, Termine und Form\*
+
+<sup>1</sup> Die Beamten und Beamtinnen können auf ihr Gesuch hin und ohne Angabe von Gründen während der Amtsperiode auf das Ende eines Monates aus dem Dienstverhältnis entlassen werden. Die Demissionsfrist beträgt drei Monate.\*
+
+<sup>2</sup> Die Frist für die Kündigung des Anstellungsverhältnisses nach Ablauf der Probezeit beträgt beidseitig drei Monate. Wenn das Anstellungsverhältnis bis zu einem Jahr eingegangen wird, beträgt die Kündigungsfrist beidseitig einen Monat. Wird eine Stelle aufgehoben und kann der betroffenen Person kein anderer Arbeitsbereich zugewiesen werden, beträgt die Kündigungsfrist für den Arbeitgeber sechs Monate. Vorbehalten bleibt Absatz 3.
+
+<sup>2<sup>bis</sup></sup> Bei einer Kündigung gemäss § 27 Absatz 4 Buchstabe d beträgt die Kündigungsfrist für den Arbeitgeber sechs Monate.\*
+
+<sup>3</sup> Im Anstellungsvertrag kann eine längere Kündigungsfrist vereinbart werden. Sie darf sechs Monate nicht übersteigen.
+
+<sup>4</sup> Die Kündigung wird auf Ende eines Monats ausgesprochen. Sie hat beidseits schriftlich zu erfolgen.
+
+###### § 26<sup>bis</sup>\* Genehmigung der Demission und Nichtwiederwahl
+
+<sup>1</sup> Zuständige Behörde zur Genehmigung einer Demission während der Amtsdauer ist
+
+- a) die Ratsleitung des Kantonsrates für
+  -  den Ratssekretär oder die Ratssekretärin,
+  -  den Chef oder die Chefin Finanzkontrolle,
+  -  die Beauftragte oder den Beauftragten für Information und Datenschutz;
+- b) der Regierungsrat für
+  -  die Mitglieder des Regierungsrates,
+  -  …
+  -  den Oberstaatsanwalt oder die Oberstaatsanwältin und dessen oder deren Stellvertreter oder Stellvertreterin,
+  -  die leitenden Staatsanwälte oder die leitenden Staatsanwältinnen, die Staatsanwälte oder die Staatsanwältinnen, die leitenden Jugendanwälte oder leitenden Jugendanwältinnen sowie die Jugendanwälte oder Jugendanwältinnen;
+- c) die Gerichtsverwaltungskommission für alle Beamten oder Beamtinnen in richterlichen Funktionen.
+
+<sup>2</sup> Das Demissionsgesuch wird genehmigt, wenn dadurch nicht wesentliche Interessen des Kantons beeinträchtigt werden.
+
+<sup>3</sup> Der Kantonsrat kann ohne Angabe von Gründen auf die Wiederwahl von Beamten und Beamtinnen verzichten.
+
+###### § 27\* Ordentliche Kündigung
+
+<sup>1</sup> Die Angestellten können das Dienstverhältnis ohne Angabe von Gründen kündigen. Die Anstellungsbehörde hat die Kündigung zu begründen.\*
+
+<sup>2</sup> …\*
+
+<sup>3</sup> Die Anstellungsbehörde kann das Anstellungsverhältnis nach Ablauf der Probezeit kündigen, wenn wesentliche Gründe diesen Schritt rechtfertigen.
+
+<sup>4</sup> Wesentliche Gründe liegen vor, wenn
+
+- a)\* die Arbeitsstelle ganz oder teilweise aufgehoben wird und die Zuweisung eines andern Arbeitsbereiches nicht möglich ist;
+- b) der oder die Angestellte wegen mangelnder Eignung (Fach-, Führungs- oder Sozialkompetenz) nicht in der Lage ist, seine oder ihre Aufgaben zu erfüllen oder wenn er oder sie ungenügende Leistungen erbringt oder sein oder ihr Verhalten zu berechtigten Klagen Anlass gibt;
+- c)\* der oder die Angestellte eine strafbare Handlung begangen hat, die nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht vereinbar ist;
+- d)\* dem oder der Angestellten geänderte Anstellungsbedingungen gemäss § 35<sup>bis</sup> unterbreitet werden und dieser oder diese sich innert Monatsfrist damit nicht einverstanden erklärt.
+
+<sup>5</sup> Eine Kündigung durch die Anstellungsbehörde nach Absatz 4 Buchstabe b kann nur ausgesprochen werden, wenn dem oder der Angestellten vorgängig eine angemessene Bewährungsfrist eingeräumt und für den Fall der Nichtbewährung die Kündigung angedroht worden ist. Die Verordnung regelt das Verfahren.
+
+<sup>6</sup> Das Kündigungsverfahren richtet sich nach dem Verwaltungsrechtspflegegesetz.
+
+<sup>7</sup> Die Kündigung zivilrechtlicher Anstellungsverhältnisse richtet sich nach dem Obligationenrecht.
+
+###### § 27<sup>bis</sup>\* Kündigung zur Unzeit
+
+<sup>1</sup> Nach Ablauf der Probezeit gilt bei Arbeitsverhinderung wegen Krankheit oder Unfall eine Sperrfrist von zwölf Monaten. Im Übrigen sind die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit sinngemäss anzuwenden.
+
+###### § 27<sup>ter</sup>\* Missbräuchliche und nichtige Kündigung
+
+<sup>1</sup> Jede Kündigung ohne wesentlichen Grund ist missbräuchlich.
+
+<sup>2</sup> Die Kündigung des Anstellungsverhältnisses durch die Anstellungsbehörde ist nichtig, wenn sie
+
+- a) im Zusammenhang steht mit der ordnungsgemässen Aufgabenerfüllung und Durchsetzung gesetzlicher oder behördlicher Erlasse oder mit der Tätigkeit als Personalvertreter oder -vertreterin;
+- b) während der Dauer der Fortzahlung der Besoldung nach § 47 Absatz 1 Buchstabe b verfügt wird.
+
+###### § 28\* Fristlose Auflösung aus wichtigen Gründen
+
+<sup>1</sup> Das Dienstverhältnis der Staatsbediensteten kann aus wichtigen Gründen beidseitig jederzeit ohne Einhaltung von Fristen aufgelöst werden.
+
+<sup>2</sup> Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu und Glauben die Fortsetzung des Dienstverhältnisses unzumutbar ist. Der Wegfall der Wahl- oder Anstellungserfordernisse gilt auch als wichtiger Grund.
+
+<sup>3</sup> Bei Wegfall der Wahl- oder Anstellungserfordernisse kann die Wahl- oder Anstellungsbehörde das Dienstverhältnis um längstens drei Monate verlängern, falls die Umstände dies rechtfertigen.
+
+<sup>4</sup> Zuständig zur Auflösung ist:
+
+- a)\* der Kantonsrat gegenüber Mitgliedern des Regierungsrates oder der letztinstanzlichen kantonalen Gerichte, gegenüber dem Ratssekretär oder der Ratssekretärin sowie gegenüber dem Chef oder der Chefin der Finanzkontrolle;
+- a<sup>bis</sup>)\* die Gerichtsverwaltungskommission gegenüber den Mitgliedern der Amtsgerichte und der unterinstanzlichen kantonalen Gerichte sowie gegenüber dem Personal der Gerichte.
+- a<sup>ter</sup>)\* das zuständige Organ oder der Direktor oder die Direktorin der Pensionskasse Kanton Solothurn gegenüber dem Personal der Pensionskasse Kanton Solothurn;
+- b) der Regierungsrat gegenüber allen übrigen Staatsbediensteten; er kann diese Kompetenz an die Anstellungsbehörde delegieren.
+
+<sup>5</sup> Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz.
+
+###### § 29\* Beendigung im gegenseitigen Einvernehmen
+
+<sup>1</sup> Das Anstellungsverhältnis kann im gegenseitigen Einvernehmen beendet werden.
+
+###### § 30\* Arbeitsunfähigkeit infolge Krankheit, Unfall oder Invalidität
+
+<sup>1</sup> Das Dienstverhältnis endet, wenn der oder die Angestellte längerfristig oder dauernd an der Aufgabenerfüllung verhindert ist, mit dem Erlöschen des Anspruchs auf Lohnfortzahlung (§ 47 Absätze 1 und 2).
+
+###### § 31\* Erreichen der Altersgrenze
+
+<sup>1</sup> Das Dienstverhältnis der Beamten und Beamtinnen und der Angestellten endet mit dem Erreichen der vom Regierungsrat festgesetzten Altersgrenze.
+
+<sup>2</sup> Absatz 1 findet auf die Pensionskasse Kanton Solothurn keine Anwendung.\*
+
+###### § 32\* Disziplinarische Entlassung eines Beamten oder einer Beamtin
+
+<sup>1</sup> Für die disziplinarische Entlassung gilt das Verantwortlichkeitsgesetz.
+
+###### § 33\* Entschädigung bei missbräuchlicher Kündigung; Abgangsentschädigung
+
+<sup>1</sup> Wenn das Gericht die Auflösung des Anstellungsverhältnisses als missbräuchlich beurteilt hat und eine Weiterbeschäftigung am bisherigen Arbeitsplatz oder an einem andern möglichst gleichwertigen Arbeitsplatz nicht möglich ist, hat der oder die Angestellte Anspruch auf eine Entschädigung von mindestens sechs Monatslöhnen und höchstens einem Jahreslohn.
+
+<sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> kann eine Abgangsentschädigung von höchstens einem Jahreslohn zusprechen:\*
+
+- a) wenn die Zuweisung eines andern Arbeitsbereiches nach § 27 Absatz 4 Buchstabe a nicht möglich ist;
+- b) ausnahmsweise und soweit es im Interesse des Kantons liegt, wenn ein Anstellungsverhältnis im gegenseitigen Einvernehmen beendet wird.
+
+<sup>3</sup> Die Höhe der Entschädigung nach den Absätzen 1 und 2 richtet sich insbesondere nach:
+
+- a) der Dauer des Dienstverhältnisses;
+- b) dem Alter der Arbeitnehmerin oder des Arbeitnehmers;
+- c) der Schwere der Missbräuchlichkeit;
+- d) der sozialen Lage der oder des Angestellten;
+
+Einzelheiten regelt der Regierungsrat in der Verordnung.
+
+<sup>4</sup> …\*
+
+## 2.3. Inhalt des Dienstverhältnisses
+
+### 2.3.1. Pflichten und Umgestaltung des Anstellungsverhältnisses\*
+
+###### § 34\* …
+
+###### § 35 Amtspflichten
+
+<sup>1</sup> Staatsbedienstete sind verpflichtet, ihre dienstlichen Aufgaben gewissenhaft zu erfüllen und sich den aktuellen Wissensstand in ihrem Fachgebiet anzueignen.\*
+
+<sup>2</sup> Sie können verpflichtet werden, vorübergehend oder dauernd andere zumutbare Aufgaben innerhalb des Staatsdienstes zu erfüllen.
+
+###### § 35<sup>bis</sup>\* Umgestaltung des Anstellungsverhältnisses
+
+<sup>1</sup> Der Arbeitgeber kann Staatsbediensteten im Zusammenhang mit einer Reorganisation die Umgestaltung des Anstellungsverhältnisses mit zumutbar geänderten Arbeitsbedingungen anbieten, welche spätestens nach Ablauf einer Frist von sieben Monaten auf den Ersten des darauffolgenden Monats in Kraft treten soll.
+
+###### § 36\* Arbeitszeit
+
+<sup>1</sup> Der Regierungsrat bestimmt die Arbeitszeit. Bei ausserordentlicher Geschäftslast kann er vorübergehend Überzeit anordnen.
+
+<sup>2</sup> Absatz 1 findet auf die Pensionskasse Kanton Solothurn keine Anwendung.\*
+
+###### § 37\* Wohnsitzpflicht
+
+<sup>1</sup> Beamte und Beamtinnen sind verpflichtet, im Kanton Wohnsitz zu nehmen. Aus wichtigen privaten Gründen kann der Regierungsrat Ausnahmen bewilligen.
+
+<sup>2</sup> Die Anstellungsbehörde kann aus betrieblichen Gründen den Wohnsitz von Angestellten an einem bestimmten Ort oder in einem bestimmten Gebiet oder den Bezug einer Dienstwohnung vorschreiben.
+
+###### § 38 Amtsgeheimnis
+
+<sup>1</sup> Staatsbedienstete sind verpflichtet, über Angelegenheiten, die ihnen in ihrer dienstlichen Stellung zur Kenntnis gelangt sind oder die nach ihrer Natur oder nach besonderer Vorschrift geheim zu halten sind, Stillschweigen zu bewahren.
+
+<sup>2</sup> Diese Verpflichtung bleibt nach Auflösung des Dienstverhältnisses bestehen.
+
+<sup>3</sup> Das Amtsgeheimnis gilt auch für die Mitglieder nebenamtlicher staatlicher Fachgremien.
+
+<sup>4</sup> Dem Amtsgeheimnis unterliegen Informationen nicht, die nach dem Informations- und Datenschutzgesetz[^6] öffentlich zugänglich sind.\*
+
+###### § 39 Aussage vor Gericht
+
+<sup>1</sup> Staatsbedienstete dürfen sich vor Gericht über Angelegenheiten, die ihnen auf Grund ihrer dienstlichen Stellung zur Kenntnis gelangt sind, nur mit Ermächtigung des Regierungsrates äussern.
+
+<sup>2</sup> Die Ermächtigung ist zu verweigern, wenn wichtige öffentliche Interessen dies rechtfertigen.
+
+<sup>3</sup> Das gleiche gilt für gerichtliche Aufforderungen zur Herausgabe von Verwaltungsakten.
+
+<sup>4</sup> Der Regierungsrat kann die Ermächtigung an die zuständigen Departemente sowie an die Solothurner Spitäler AG und an die Solothurnische Gebäudeversicherung delegieren.\*
+
+<sup>4<sup>bis</sup></sup> Die Ermächtigung von Angestellten der Pensionskasse Kanton Solothurn obliegt dem zuständigen Organ nach § 2<sup>bis</sup>.\*
+
+<sup>5</sup> Die Spezialgesetzgebung bleibt vorbehalten.
+
+###### § 40 Verbot der Annahme von Geschenken
+
+<sup>1</sup> Es ist Staatsbediensteten untersagt, für amtliche Verrichtungen Geschenke oder andere Vorteile anzunehmen oder sich Vorteile versprechen zu lassen.
+
+<sup>2</sup> Ausgenommen sind Zuwendungen von geringem Wert als Anerkennung für geleistete Dienste.
+
+###### § 41 Ausstand
+
+<sup>1</sup> Staatsbedienstete haben in den Ausstand zu treten bei der Behandlung von Sachgeschäften, die ihre persönlichen Rechte und Pflichten, ihre materiellen Interessen oder diejenigen von Personen unmittelbar berühren, denen sie im Sinne von § 23 verbunden sind.
+
+<sup>2</sup> Die Spezialgesetzgebung bleibt vorbehalten.
+
+###### § 42\* Nebenbeschäftigungen; öffentliche Ämter
+
+<sup>1</sup> Nebenbeschäftigungen und öffentliche Ämter müssen vor deren Annahme bewilligt werden.
+
+<sup>2</sup> Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Nebenamtes kann untersagt werden, wenn sie die Aufgabenerfüllung nachteilig beeinflussen. Die Ausübung kann von der Anstellungsbehörde mit oder ohne Auflage zur Kompensation beanspruchter Arbeitszeit oder zur Abgabe von Nebeneinnahmen bewilligt werden.
+
+###### § 43\* Rückerstattung von Entschädigungen
+
+<sup>1</sup> Mitglieder des Regierungsrates und Staatsbedienstete, welche in Vertretung des Kantons in Unternehmen des öffentlichen oder privaten Rechts tätig sind, haben mit Ausnahme der Spesenvergütungen alle Entschädigungen an die Staatskasse abzugeben.\*
+
+### 2.3.2. Rechte
+
+###### § 44\* Offenlegung von Interessenbindungen
+
+<sup>1</sup> Die Mitglieder des Regierungsrates müssen ihre Verbindungen zu Unternehmungen und Interessenorganisationen, soweit sie nach § 22 mit dem Amt als Mitglied des Regierungsrates vereinbar sind, in einem durch die Staatskanzlei nachgeführten Register offen legen. Darunter fallen insbesondere:
+
+- a) wirtschaftlich beherrschende Beteiligungen an einem Unternehmen des privaten Rechts;
+- b) Mitgliedschaften in kommunalen, kantonalen, schweizerischen und ausländischen Interessengruppen;
+- c) Mitgliedschaften in der Verwaltung von Organisationen mit gemeinnützigem oder ideellem Zweck;
+- d) Vertretungen des Kantons in Organisationen des öffentlichen und privaten Rechts.
+
+###### § 45\* Besoldungen und Entschädigungen
+
+<sup>1</sup> Staatsbedienstete haben Anspruch auf eine Besoldung, die ihren Aufgaben, den damit verbundenen Anforderungen und Verantwortlichkeiten sowie ihrer Leistung entspricht.
+
+<sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> regelt\*
+
+- a) die Besoldungen;
+- b) die Ausrichtung von Dienstalters-, Sozial- und Teuerungszulagen;
+- c) alle übrigen Entschädigungen sowie
+- d) den Besoldungsanspruch bei Militär-, Zivilschutz- und Ersatzdienstleistungen.
+
+<sup>3</sup> Chefärzte oder Chefärztinnen sowie leitende Ärzte oder leitende Ärztinnen von Spitälern (§ 2 Abs. 3), denen das Recht eingeräumt wird, Privatpatienten im Spital zu behandeln, haben einen Teil des daraus resultierenden Einkommens dem Spital abzuliefern. Die Abgabe kann linear oder progressiv festgesetzt werden und beträgt höchstens 85 Prozent dieses Einkommens. Einzelheiten beschliesst der Regierungsrat.
+
+<sup>4</sup> Der Kantonsrat regelt auf Antrag der Finanzkommission die Besoldungen und die Entschädigungen für die Mitglieder des Regierungsrates.\*
+
+<sup>5</sup> …\*
+
+###### § 45<sup>bis</sup>\* Gesamtarbeitsvertrag
+
+<sup>1</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> kann mit den Personalverbänden für das Staatspersonal einen Gesamtarbeitsvertrag (GAV) abschliessen. Die Personalverbände können die Aufnahme von Verhandlungen beantragen. Die beim Abschluss des GAV geltenden minimalen Grundbesoldungen nach den kantonsrätlichen Besoldungsverordnungen dürfen im GAV nicht unterschritten werden.\*
+
+<sup>2</sup> Der GAV gilt grundsätzlich für sämtliches Personal. Der Regierungsrat kann Funktionen oder Personen vom Gesamtarbeitsvertrag ausnehmen.
+
+<sup>3</sup> Der GAV sieht ein von den Parteien vereinbartes Schiedsgericht vor. Dieses entscheidet bei Uneinigkeit der Vertragsparteien endgültig über die Beilegung von Vollzugsstreitigkeiten. Ausgenommen sind Lohnveränderungen, insbesondere infolge Anpassung an die Teuerungs- und Reallohnentwicklung.\*
+
+<sup>4</sup> Die Vertragsparteien sehen im GAV die Erhebung von Beiträgen für den Vollzug und die Weiterentwicklung des GAV vor. Bis zum Abschluss eines GAV sind die Beiträge für dessen Vorbereitung in einer besonderen Vereinbarung festzulegen. Die monatlichen Beiträge für die Vorbereitung des GAV dürfen höchstens 5 Franken pro Mitarbeiter und pro Mitarbeiterin betragen und können längstens bis zum Dezember 2004 erhoben werden.\*
+
+<sup>5</sup> Kommt nach Aufnahme von Vertragsverhandlungen oder nach Kündigung des Vertrags zwischen den Sozialpartnern kein GAV zu Stande, so rufen sie bezüglich der strittigen Fragen eine von den Parteien vereinbarte Schlichtungskommission an. Diese unterbreitet ihnen Lösungsvorschläge.
+
+<sup>6</sup> Wird der GAV von einer Partei gekündigt und können sich die Vertragsparteien bis zum Ablauf der vertraglichen Kündigungsfrist nicht auf einen neuen Vertrag einigen, gilt er während eines Jahres nach Ablauf der vertraglichen Kündigungsfrist weiter. Der Kantonsrat kann den Vertrag um höchstens zwei Jahre verlängern. Verweigert er die Verlängerung, kann er den Regierungsrat ermächtigen, das Dienstrecht im Rahmen der gesetzlichen Kompetenzen durch Verordnung zu regeln. Verweigert er diese Ermächtigung, kann er die an den Regierungsrat delegierten Kompetenzen wieder an sich ziehen.
+
+<sup>7</sup> Verfügungen der Anstellungsbehörden, welche im Einzelfall gestützt auf den GAV erlassen werden, können nach § 53 Absatz 1 dieses Gesetzes angefochten werden.
+
+###### § 45<sup>ter</sup>\* Rückforderung ungerechtfertigter Leistungen
+
+<sup>1</sup> Der Kanton ist berechtigt, ungerechtfertigte, irrtümlich erbrachte Leistungen an Staatsbedienstete aus dem Dienstverhältnis zurückzufordern, selbst wenn die von der Rückforderung betroffenene Person nicht mehr bereichert ist. Der Kanton darf seine Forderung mit Leistungen aus dem Dienstverhältnis verrechnen.
+
+<sup>2</sup> Die Verjährung richtet sich nach Artikel 67 Absatz 1 OR.
+
+###### § 45<sup>quater</sup>\* Verjährung von Forderungen aus dem Dienstverhältnis
+
+<sup>1</sup> Die Verjährung von Forderungen aus dem Dienstverhältnis richtet sich nach den Artikeln 127 und 128 OR.
+
+###### § 46\* Berufliche Vorsorge\*
+
+<sup>1</sup> Der Kanton versichert die Arbeitnehmer und Arbeitnehmerinnen gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod.\*
+
+<sup>2</sup> …\*
+
+###### § 47 Anspruch auf Lohnfortzahlung\*
+
+<sup>1</sup> Arbeitnehmer und Arbeitnehmerinnen im unbefristeten Anstellungsverhältnis haben bei Krankheit und Unfall unter Vorbehalt von Absatz 2 Anspruch auf den vollen Lohn\*
+
+- a) während der Probezeit für die Dauer von sechs Monaten;
+- b) nach Ablauf der Probezeit für die Dauer von zwölf Monaten.
+
+<sup>2</sup> Während krankheits- oder unfallbedingten Absenzen besteht Anspruch auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten oder Sondereinsätze. Der Anspruch auf Lohnfortzahlung kann gekürzt werden, wenn der Arbeitnehmer oder die Arbeitnehmerin die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.\*
+
+<sup>3</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> regelt den Anspruch auf Lohnfortzahlung für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.\*
+
+<sup>4</sup> …\*
+
+<sup>5</sup> …\*
+
+<sup>6</sup> …\*
+
+###### § 47<sup>bis</sup>\* Anspruch auf Taggeldleistungen
+
+<sup>1</sup> Nach Ablauf der Lohnfortzahlung nach § 47 Absatz 1 Buchstabe b haben Arbeitnehmer und Arbeitnehmerinnen im unbefristeten Anstellungsverhältnis Anspruch auf Taggeldleistungen in der Höhe von 80 Prozent des im letzten Jahr der Anstellung ausgerichteten durchschnittlichen Bruttomonatslohnes inkl. Anteil 13. Monatslohn ohne Leistungsbonus. § 47 Absatz 2 ist anwendbar. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen.
+
+Der Anspruch auf Taggeld besteht:
+
+- a) bei krankheitsbedingter Arbeitsunfähigkeit von mindestens 25 Prozent während 12 Monaten;
+- b) bei unfallbedingter Arbeitsunfähigkeit längstens bis zum Beginn einer Rente.
+
+<sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> regelt den Anspruch auf Taggeldleistungen für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.\*
+
+###### § 47<sup>ter</sup>\* Verrechnung
+
+<sup>1</sup> Im Umfang der Lohnfortzahlung nach § 47 Absätze 1 und 3 sowie im Umfang der Taggeldleistungen nach § 47<sup>bis</sup> gehen die Ansprüche der Arbeitnehmer und Arbeitnehmerinnen gegenüber einer staatlichen Sozialversicherung, einer vom Arbeitgeber mitfinanzierten Kranken- oder Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Arbeitgeber über.
+
+###### § 47<sup>quater</sup>\* Krankentaggeldversicherung
+
+<sup>1</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> kann eine Krankentaggeldversicherung abschliessen, welche im Krankheitsfall mindestens die Leistungen gemäss § 47<sup>bis</sup> erbringt.\*
+
+<sup>2</sup> Die Versicherungsprämien sind je zur Hälfte durch die Arbeitgeber und die versicherten Arbeitnehmer und Arbeitnehmerinnen zu finanzieren. Der Anteil der Arbeitgeber ist im Verhältnis der Lohnsummen der versicherten Arbeitnehmer und Arbeitnehmerinnen auf den Kanton und die Einwohnergemeinden aufzuteilen.
+
+###### § 47<sup>quinquies</sup>\* Mitwirkungspflicht bei Krankheit und Unfall
+
+<sup>1</sup> Die Arbeitnehmer und Arbeitnehmerinnen sind zur Zusammenarbeit mit dem Arbeitgeber beziehungsweise mit dem Unfall- oder Krankentaggeldversicherer verpflichtet. Sie sind insbesondere verpflichtet, sich von einem Vertrauensarzt oder einer Vertrauensärztin untersuchen zu lassen beziehungsweise ihren Arzt oder ihre Ärztin im Einzelfall zu ermächtigen, dem Vertrauensarzt oder der Vertrauensärztin des Unfall- oder Krankentaggeldversicherers Auskünfte zu erteilen, die für die Abklärung von Leistungsansprüchen erforderlich sind.
+
+<sup>2</sup> Bei schuldhafter Verletzung der Mitwirkungspflicht nach Absatz 1, welche das Ausmass oder die Feststellung der Arbeitsunfähigkeit nachteilig beeinflusst, kann der Anspruch auf Lohnfortzahlung beziehungsweise Taggeldleistungen gekürzt werden.
+
+###### § 47<sup>sexies</sup>\* Case Management bei Krankheit und Unfall
+
+<sup>1</sup> Der Arbeitgeber kann gesundheitlich beeinträchtigten Arbeitnehmer und Arbeitnehmerinnen ein Case Management (Fallbegleitung) anbieten.
+
+<sup>2</sup> Ziele des Case Managements sind die rasche Rückkehr an den bisherigen oder an einen neuen Arbeitsplatz und die Verhinderung einer ganzen oder teilweisen Invalidität.
+
+###### § 47<sup>septies</sup>\* Voraussetzungen für Case Management
+
+<sup>1</sup> Ein Case Management wird insbesondere bei Arbeitnehmern und Arbeitnehmerinnen geprüft, die
+
+- a) voraussichtlich längere Zeit ganz oder teilweise arbeitsunfähig sind oder;
+- b) wegen Krankheit oder Unfall möglicherweise über längere Zeit vermindert leistungsfähig sind.
+
+###### § 47<sup>octies</sup>\* Datenschutz im Case Management
+
+<sup>1</sup> Die mit dem Case Management betraute Person bearbeitet Personendaten der oder des betroffenen Arbeitnehmers und Arbeitnehmerin, soweit dies zur Durchführung des Case Managements notwendig ist.
+
+<sup>2</sup> Die mit dem Case Management betraute Person gibt weder der Arbeitgeberseite noch Dritten Personendaten aus dem Case Management bekannt, ausser wenn der oder die betroffene Arbeitnehmer und Arbeitnehmerin ausdrücklich eingewilligt hat.
+
+###### § 47<sup>novies</sup>\* Übertragung des Case Managements
+
+<sup>1</sup> Der Arbeitgeber kann die Durchführung des Case Managements dem Unfall- oder Krankentaggeldversicherer oder einer externen Fachstelle übertragen.
+
+###### § 48 Mutterschaftsurlaub
+
+<sup>1</sup> Das weibliche Staatspersonal hat Anspruch auf einen bezahlten Mutterschaftsurlaub von 16 Wochen. Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> regelt die Dauer des Mutterschaftsurlaubs für das befristet angestellte Personal.\*
+
+<sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> kann den Anspruch auf Mutterschaftsurlaub erweitern, wenn im privaten oder öffentlichen Dienstverhältnis ein höherer Anspruch als 16 Wochen üblich ist.\*
+
+###### § 49 Besoldungsnachgenuss
+
+<sup>1</sup> Beim Tode eines Beamten, einer Beamtin sowie eines oder einer Angestellten ist den Erben die Besoldung für den laufenden und den folgenden Monat auszurichten.
+
+<sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> kann in Härtefällen Familienangehörigen eines Verstorbenen, die von ihm finanziell abhängig waren, einen Besoldungsnachgenuss von höchstens drei weiteren Monaten gewähren.\*
+
+###### § 50\* Ferienanspruch
+
+<sup>1</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> regelt den Ferienanspruch des Staatspersonals.\*
+
+###### § 50<sup>bis</sup>\* Administrative Untersuchung
+
+<sup>1</sup> Staatsbedienstete, denen Dritte eine Verletzung von Dienstpflichten zur Last legen, haben das Recht, die Vorwürfe untersuchen zu lassen, wenn diese zu einer Kündigung des Dienstverhältnisses oder zu einer Auflösung aus wichtigen Gründen führen könnten.
+
+<sup>2</sup> Das Verfahren richtet sich sinngemäss nach den Vorschriften des Verantwortlichkeitsgesetzes über das Disziplinarverfahren.
+
+<sup>3</sup> Für administrative Untersuchungen gegenüber Gerichtspersonen ist die Gerichtsverwaltungskommission zuständig.\*
+
+<sup>4</sup> Für administrative Untersuchungen gegenüber dem Personal der Pensionskasse Kanton Solothurn (PKSO) ist das zuständige Organ nach § 2<sup>bis</sup> zuständig.\*
+
+###### § 50<sup>ter</sup>\* Sozialmassnahmen
+
+<sup>1</sup> Der Regierungsrat erlässt nach Anhören der Personalverbände einen Sozialplan, wenn infolge wirtschaftlicher oder betrieblicher Massnahmen grösseren Personalbeständen gekündigt werden muss.
+
+<sup>2</sup> Er kann weitere Massnahmen und Leistungen zur sozialen Sicherung des Staatspersonals vorsehen, insbesondere die Unterstützung bei beruflicher Umorientierung oder Überbrückungsleistungen bei vorzeitiger Pensionierung.
+
+<sup>3</sup> Der Kantonsrat bewilligt die nötigen Kredite.
+
+<sup>4</sup> Die Absätze 1 bis 3 finden auf die Pensionskasse Kanton Solothurn keine Anwendung.\*
+
+###### § 50<sup>quater</sup>\* Unterstützung der familienergänzenden Kinderbetreuung
+
+<sup>1</sup> Der Regierungsrat kann die familienergänzende Betreuung von Kindern unterstützen.
+
+<sup>2</sup> Der Kantonsrat bewilligt die dafür nötigen Mittel.
+
+<sup>3</sup> Die Absätze 1 und 2 finden auf die Pensionskasse Kanton Solothurn keine Anwendung.\*
+
+### 2.3.3. Sozialpartnerschaft\*
+
+###### § 51\* Personalverbände
+
+<sup>1</sup> Die Staatsbediensteten haben ein Mitspracherecht zu allen sie betreffenden Fragen. Sie nehmen dieses Recht durch die Personalverbände oder persönlich wahr.
+
+<sup>2</sup> Die Personalverbände sind das Bindeglied zwischen den Staatsbediensteten und dem Regierungsrat. Sie haben das Recht, zu allen Entwürfen personalrechtlicher Erlasse Stellung zu nehmen und dem Regierungsrat Anträge über Erlass oder Vollzug solcher Bestimmungen zu stellen.
+
+###### § 51<sup>bis</sup>\* Kommission für Besoldungs- und Personalfragen
+
+<sup>1</sup> Der Regierungsrat wählt auf Vorschlag der Personalverbände eine Kommission zur Vorberatung von Besoldungs- und Personalfragen grundsätzlicher Art. Der Vorsteher oder die Vorsteherin des Finanzdepartementes führt den Vorsitz. Der Chef oder die Chefin des Personalamtes gehört ihr mit beratender Stimme an.
+
+<sup>2</sup> Der Regierungsrat stellt das Pflichtenheft der Kommission auf.
+
+###### § 52 Personalkommission
+
+<sup>1</sup> Der Regierungsrat wählt zur Mitwirkung des Personals beim Vollzug des Gesetzes auf Vorschlag der Personalverbände eine Personalkommission. Der Vorsteher oder die Vorsteherin des kantonalen Personalamtes gehört ihr als Mitglied mit beratender Stimme an. Bei der Wahl der Kommission sind die verschiedenen Personalgruppen angemessen zu berücksichtigen.
+
+<sup>2</sup> Der Regierungsrat stellt das Pflichtenheft der Kommission auf.
+
+## 2.4. Rechtsschutz
+
+###### § 53\* Rechtsmittel
+
+<sup>1</sup> Über Anstände aus dem Anstellungsvertrag, die nicht vermögensrechtlicher Natur sind, erlässt die Anstellungsbehörde eine Verfügung. Diese Verfügung kann beim Regierungsrat angefochten werden, sofern er nicht selber Anstellungsbehörde ist. Der Beschluss des Regierungsrates kann beim Verwaltungsgericht angefochten werden.\*
+
+<sup>1<sup>bis</sup></sup> Verfügungen des Personalamtes nach § 19 Absatz 4 (Satz 2) können bei der Gerichtsverwaltungskommission und Verfügungen der Gerichtsverwaltungskommission beim Verwaltungsgericht angefochten werden.\*
+
+<sup>2</sup> Ein Entscheid über die Auflösung des Dienstverhältnisses nach § 28 Absatz 4 Buchstabe a kann beim Verwaltungsgericht angefochten werden.\*
+
+<sup>3</sup> Das erstinstanzliche Verfahren und das Beschwerdeverfahren vor dem Regierungsrat sind kostenlos.
+
+<sup>4</sup> Der Rechtsschutz zivilrechtlicher Anstellungsverhältnisse richtet sich nach dem Zivilrecht.
+
+# 3. Schluss- und Übergangsbestimmungen
+
+###### § 54\* Vollzug
+
+<sup>1</sup> Der Regierungsrat ist mit dem Vollzug des Gesetzes beauftragt, soweit nicht andere Behörden zuständig sind.
+
+###### § 55\* …
+
+###### § 56 Praktikanten, insbesondere Rechtspraktikanten
+
+<sup>1</sup> Das zuständige Departement kann Praktikanten auf beschränkte Zeit in staatliche Stellen zur Ausbildung oder zur Vorbereitung auf staatliche Prüfungen aufnehmen. Der Regierungsrat regelt die Voraussetzungen und die Entschädigung.
+
+###### § 57\* …
+
+###### § 58 Änderung des Verantwortlichkeitsgesetzes
+
+<sup>1</sup> Die Änderungen wurden im entsprechenden Erlass nachgeführt.
+
+###### § 59 Änderung des Gesetzes über die Gerichtsorganisation
+
+<sup>1</sup> Die Änderungen wurden im entsprechenden Erlass nachgeführt.
+
+###### § 60 Änderung des Gesetzes über den Weibeldienst
+
+<sup>1</sup> Die Änderungen wurden im entsprechenden Erlass nachgeführt.
+
+###### § 61 Genehmigung durch Bundesbehörden
+
+<sup>1</sup> § 53 und die Änderung von § 24 Buchstabe a) Satz 1 des Verantwortlichkeitsgesetzes (§ 58) bedürfen der Genehmigung durch die Bundesversammlung.
+
+###### § 62 Aufhebung widersprechenden Rechts
+
+<sup>1</sup> Durch dieses Gesetz werden alle widersprechenden früheren Erlasse aufgehoben.
+
+<sup>2</sup> Insbesondere sind aufgehoben:
+
+- a) das Gesetz vom 23. November 1941 über das Staatspersonal[^7];
+- b) § 27 des Gesetzes über die Kantonsschule Solothurn vom 29. August 1909[^8].
+
+###### § 63 Inkrafttreten
+
+<sup>1</sup> Das Gesetz tritt nach Annahme durch das Volk in dem vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
+
+## 3.1. Schluss- und Übergangsbestimmungen der Teilrevision vom 8. November 2000
+
+###### § 64 Übergang vom Beamten- in das Anstellungsverhältnis
+
+<sup>1</sup> Alle am 31. Juli 2001 bestehenden Dienstverhältnisse der Beamten und Beamtinnen, ausgenommen die vom Volk oder vom Kantonsrat gewählten, werden am 1. August 2001 in Anstellungsverhältnisse nach diesem Gesetz überführt. Das Dienstverhältnis der davon betroffenen Staatsbediensteten richtet sich ab diesem Zeitpunkt nach den für die Angestellten geltenden Vorschriften.
+
+<sup>2</sup> Das Dienstverhältnis von Beamten oder Beamtinnen, welche gestützt auf die vor dem 1. August 2001 geltenden Gesetzesvorschriften für die Amtsdauer 2001-2005 provisorisch wiedergewählt worden sind, wird am 1. August 2001 in ein Anstellungsverhältnis mit Probezeit überführt. Die Probezeit beginnt am 1. August 2001 und dauert mindestens drei Monate. Die Anstellungsbehörde kann diese im Sinne von § 18bis um drei Monate verlängern. Die Kündigung des Anstellungsverhältnisses richtet sich nach §18bis Absatz 4 dieses Gesetzes. § 28 dieses Gesetzes bleibt vorbehalten.
+
+###### § 65 Anrechnung der Dauer der Befristung laufender befristeter Anstellungsverhältnisse
+
+<sup>1</sup> Die Dauer der Befristung laufender befristeter Anstellungsverhältnisse ist an die Dauer befristeter Anstellungsverhältnisse nach § 18 Absatz 4 dieses Gesetzes anzurechnen.
+
+###### § 66 Vorrang dieses Gesetzes über die Begründung eines Dienstverhältnisses
+
+<sup>1</sup> Die Bestimmungen dieses Gesetzes über die Begründung von Dienstverhältnissen durch Wahl oder Anstellung gehen jenen in Spezialgesetzen vor.
+
+###### § 67 Änderung von Gesetzen
+
+<sup>1</sup> Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+
+## 3.2. Schluss- und Übergangsbestimmung zur Teilrevision vom 21. Februar 2001
+
+###### § 68 Änderung von Gesetzen
+
+<sup>1</sup> Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+
+## 3.3. Übergangsbestimmungen der Teilrevision vom 28. Juni 2006
+
+###### § 69
+
+<sup>1</sup> Das Ausschlussverhältnis der faktischen Lebensgemeinschaft ist erst bei der vollständigen oder teilweisen Neubestellung von Behörden zu beachten.
+
+Inkrafttreten am 1. August 1993.
 
 GS 92, 594
 
-1
-
-126.1
-Die Kompetenz kann von diesem im Rahmen des Bundesgesetzes über
-die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom
-25. Juni 19824) delegiert werden.
-2
-
-§ 3
-Subsidiäres Recht
-1
-Für die Lehrkräfte der Volksschule gilt das Gesetz, soweit die einschlägige
-Gesetzgebung oder das Gemeinderecht keine Regelungen enthalten, als
-subsidiäres Recht.*
-§ 4
-Gleiche Rechte für Mann und Frau
-1
-Die Vorschriften des Gesetzes gelten grundsätzlich in gleicher Weise für
-das männliche und für das weibliche Staatspersonal, insbesondere für die
-Begründung und die Auflösung des Dienstverhältnisses, die Besoldungen
-und die Beförderungen.
-2
-Der Regierungsrat fördert durch geeignete Massnahmen die Gleichstellung der Geschlechter im öffentlichen Dienst.
-§ 5
-Aufgaben
-1
-Staatsbedienstete nehmen die Aufgaben wahr, die ihnen nach Verfassung, Gesetz und Pflichtenheft zukommen.
-2
-Sie sind der Bevölkerung im Rahmen ihres Zuständigkeitsbereiches mit
-Auskünften und Ratschlägen behilflich.
-§ 6
-Grundsätze
-1
-Staatsbedienstete üben ihre Aufgaben im öffentlichen Interesse nach den
-Grundsätzen der Gesetzmässigkeit, der Rechtsgleichheit und der Verhältnismässigkeit aus.
-2
-Sie wahren die schutzwürdigen öffentlichen und privaten Interessen und
-wägen sie gegeneinander ab.
-3
-Sie beachten bei der Erfüllung ihrer Aufgaben die volkswirtschaftlichen
-und die sozialen Auswirkungen ihres Handelns.
-4
-Innerhalb des öffentlichen Dienstes sorgen sie für ein vertrauensvolles gegenseitiges Verhältnis.
-§ 7
-Aus-, Fort- und Weiterbildung
-1
-Der Regierungsrat fördert die Aus-, Fort- und Weiterbildung des Staatspersonals. Er führt zu diesem Zwecke und zur Vorbereitung auf den Staatsdienst Kurse und sonstige Veranstaltungen durch oder unterstützt sie.*
-2
-Staatsbedienstete sind berechtigt, im Rahmen der dienstlichen Bedürfnisse Kurse und Veranstaltungen während der Dienstzeit oder unter Anrechnung an die Dienstzeit zu besuchen; im Rahmen von § 35 sind sie dazu verpflichtet.
-3
-Mit der Bewilligung von Aus- und Weiterbildungen kann die Pflicht zur
-befristeten Fortsetzung des Dienstverhältnisses und/oder die Pflicht zur
-ganzen oder teilweisen Kostenübernahme verbunden werden.*
-
-4)
-
-2
-
-SR 831.40.
-
-126.1
-§ 8*
-Verantwortlichkeit
-1
-Verantwortlichkeit und Haftung richten sich nach dem Verantwortlichkeitsgesetz. Die Bestimmungen über die disziplinarische Verantwortlichkeit
-sind nur auf die Beamten oder Beamtinnen anwendbar.
-§ 9
-Rechtsbeistand
-1
-Der Regierungsrat regelt in einer Verordnung, in welchen Fällen dem
-Staatspersonal Rechtsbeistand zu gewähren ist.
-§ 10
-Rechtsnatur
-1
-Das Dienstverhältnis des Staatspersonals untersteht unter Vorbehalt von
-Absatz 2 dem öffentlichen Recht. Kann diesem keine Vorschrift entnommen werden, so sind die anerkannten Grundsätze des öffentlichen Dienstrechts und, wo auch solche fehlen, sinngemäss die Bestimmungen des Obligationenrechts anwendbar.*
-2
-Der Regierungsrat kann in begründeten Fällen für einzelne Personen
-oder ganze Personengruppen Anstellungen beschliessen, die ausschliesslich
-dem Zivilrecht unterstehen.
-§ 11* Beamte und Beamtinnen
-1
-Die vom Volk oder vom Kantonsrat auf eine Amtsperiode gewählten Personen sind Beamte oder Beamtinnen.
-§ 12
-Angestellte
-1
-Angestellte sind Personen, die auf bestimmte oder unbestimmte Zeit in
-Dienst genommen werden und deren Dienstverhältnis gegenseitig gekündigt werden kann.
-§ 13* Infrastruktur
-1
-Der Kantonsrat bewilligt die zur ordnungsgemässen Erfüllung der staatlichen Aufgaben nötigen Ausgaben für das Personal, die Räumlichkeiten
-und die Einrichtungen nach den Vorschriften des Gesetzes über die wirkungsorientierte Verwaltungsführung vom 3. September 20031). Für den
-Bau von Verwaltungsgebäuden und die Beteiligung an solchen Bauten
-bleiben die Vorschriften über das Finanzreferendum vorbehalten.
-
-2. Das öffentliche Dienstverhältnis
-2.1. Begründung des Dienstverhältnisses
-§ 14* Grundsatz
-1
-Niemand hat Anspruch, in ein öffentliches Dienstverhältnis gewählt oder
-angestellt zu werden.
-§ 15* Ausschreibung
-1
-Neu zu besetzende Stellen sind bei Bedarf öffentlich auszuschreiben.
-1)
-
-BGS 115.1.
-
-3
-
-126.1
-Die Wahl- oder Anstellungsbehörde kann eine Stelle durch Berufung besetzen, soweit die Wahl nicht durch Verfassung oder Gesetz dem Volk
-übertragen ist.
-3
-In der Ausschreibung sind die gesetzlichen oder die von der Wahl- oder
-Anstellungsbehörde verlangten Erfordernisse aufzuführen.
-2
-
-§ 16* Voraussetzung der Wahl oder Anstellung
-1
-Voraussetzung für eine Wahl oder Anstellung ist das Schweizer Bürgerrecht oder für ausländische Staatsangehörige die Niederlassungsbewilligung.
-2
-Andere ausländische Staatsangehörige können als Beamte, Beamtinnen
-oder Angestellte in Dienst genommen werden, sofern für die fragliche
-Stelle keine geeigneten schweizerische Staatsangehörige oder ausländische Staatsangehörige mit Niederlassungsbewilligung verfügbar sind oder
-internationale Freizügigkeitsabkommen bestehen.
-§ 17*
-
-…
-
-§ 18* Entstehung und Dauer des Dienstverhältnisses
-1
-Die Wahl- oder die Anstellungsbehörde entscheidet auf Grund der Eignung für die fraglichen Aufgaben. Nach Möglichkeit sind die verschiedenen Bevölkerungskreise, namentlich die Geschlechter, die Regionen und
-die politischen Richtungen, angemessen zu berücksichtigen.
-2
-Den Vorgesetzten steht das Vorschlagsrecht zu, ausgenommen bei
-Wahlen durch das Volk oder durch den Kantonsrat.
-3
-Das Dienstverhältnis entsteht durch schriftlichen öffentlich-rechtlichen
-Vertrag, sofern Verfassung oder Gesetz nicht die Wahl durch das Volk oder
-durch den Kantonsrat vorsehen. Der Anstellungsvertrag kann auf befristete oder unbefristete Zeit abgeschlossen werden.
-4
-Befristete Anstellungsverträge dürfen längstens für vier Jahre abgeschlossen werden. Dauern sie insgesamt länger, so gelten sie als unbefristet. Für
-Assistenzärzte und Assistenzärztinnen sowie Oberärzte oder Oberärztinnen ohne Fachausweis FMH gilt eine Frist von fünf Jahren.*
-§ 18bis* Probezeit und Kündigung während der Probezeit
-1
-Die ersten drei Monate der unbefristeten Anstellung gelten als Probezeit.
-Im befristeten Anstellungsverhältnis gilt eine Probezeit nur, wenn sie im
-Anstellungsvertrag vereinbart ist.
-2
-Die Probezeit kann vertraglich um höchstens drei Monate verlängert werden.
-3
-…*
-4
-Während der Probezeit kann das Anstellungsverhältnis beidseitig jederzeit mit einer Kündigungsfrist von einem Monat gekündigt werden. Die
-Anstellungsbehörde hat die Kündigung zu begründen.
-5
-Für die Beamten oder Beamtinnen gilt keine Probezeit.
-§ 19* Wahl- und Anstellungsbehörde
-1
-Der Kantonsrat wählt ausser den in der Kantonsverfassung genannten
-Personen den Ratssekretär oder die Ratssekretärin.
-
-4
-
-126.1
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis ist
-Anstellungsbehörde.*
-3
-Der Regierungsrat kann Anstellungen an die Departemente, an das Personalamt sowie an die Solothurner Spitäler AG und an die Solothurnische Gebäudeversicherung delegieren.*
-4
-Die Gerichtsverwaltungskommission ist Anstellungsbehörde nach Massgabe des Gesetzes über die Gerichtsorganisation. Sie kann Anstellungen an
-das kantonale Personalamt delegieren.*
-2
-
-§ 20
-Dauer des Dienstverhältnisses der Beamten und Beamtinnen*
-1
-Für Beamte und Beamtinnen entspricht die Dauer des Dienstverhältnisses
-der Dauer der jeweiligen Amtsperiode. Das Dienstverhältnis beginnt jeweils am 1. August nach der Wahl des Kantonsrates und endet mit dem
-Tag des Ablaufs der Amtsperiode (31. Juli).
-2
-Wenn das Dienstverhältnis nicht erneuert wird, kann der Regierungsrat
-gewählten Beamten oder Beamtinnen eine Abgangsentschädigung nach
-§ 33 Absatz 2 zusprechen. Einzelheiten regelt die Verordnung.
-§ 21*
-
-…
-
-§ 22* Berufliche Unvereinbarkeiten
-1
-Die Mitglieder des Regierungsrates dürfen weder einen andern Beruf
-noch ein Gewerbe ausüben.
-2
-Sie dürfen in Organisationen des öffentlichen oder privaten Rechts nicht
-die Stellung von Direktoren und Direktorinnen oder Geschäftsführerinnen
-und Geschäftsführern oder von Mitgliedern der Verwaltung, der Aufsichtsstelle oder der Kontrollstelle einnehmen. Vorbehalten bleiben die Mitgliedschaft in der Verwaltung von Organisationen des öffentlichen oder
-privaten Rechts mit gemeinnützigem oder ideellem Zweck sowie Vertretungen des Kantons in Organisationen des öffentlichen und privaten
-Rechts, wenn das Gesetz oder Vereinbarungen zwischen diesen Organisationen und dem Kanton Solothurn solche Vertretungen vorsehen oder der
-Regierungsrat eine Vertretung beschliesst.
-§ 23
-Familiäre Unvereinbarkeiten*
-1
-Weder dem Regierungsrat noch dem Obergericht oder den Amtsgerichten dürfen gleichzeitig Verwandte in direkter Linie sowie verschwägerte
-Personen angehören.
-2
-Im gleichen Verwandtschafts- oder Schwägerschaftsverhältnis zu einem
-Mitglied des Regierungsrates dürfen nicht stehen:
-a)
-der Staatsschreiber oder die Staatsschreiberin;
-b)
-der Chef oder die Chefin der Finanzverwaltung;
-c)
-der Chef oder die Chefin der Finanzkontrolle.
-3
-Das gleiche gilt im gegenseitigen Verhältnis für:
-a)
-den Chef oder die Chefin der Finanzverwaltung und den Chef oder
-die Chefin der Finanzkontrolle;
-b)
-die Vorsteher oder die Vorsteherinnen des Oberamtes, die Amtsgerichtspräsidenten oder die Amtsgerichtspräsidentinnen und die Amtschreiber oder die Amtschreiberinnen des gleichen Bezirkes oder der
-gleichen Amtei und ihre Stellvertreter oder ihre Stellvertreterinnen;
-
-5
-
-126.1
-c)
-
-die Mitglieder des Obergerichtes und den Obergerichtsschreiber
-oder die Obergerichtsschreiberin sowie
-d)
-die Gerichtsschreiber oder die Gerichtsschreiberinnen und die Amtsgerichtspräsidenten oder die Amtsgerichtspräsidentinnen der gleichen Amtei.
-4
-Für Ehegatten, eingetragene Partner und eingetragene Partnerinnen sowie bei faktischer Lebensgemeinschaft gelten die Ausschlussbestimmungen
-sinngemäss.*
-
-2.2. Freistellung und Beendigung des
-Dienstverhältnisses*
-§ 24* Freistellung
-1
-Die Anstellungsbehörde kann Angestellte jederzeit freistellen, wenn
-gewichtige öffentliche oder betriebliche Interessen oder eine Administrativuntersuchung dies erfordern.
-2
-Die Anstellungsbehörde entscheidet über die Weiterausrichtung, die Kürzung oder den Entzug der Besoldung. Bei einer Freistellung aus betrieblichen Gründen ist in jedem Fall die volle Besoldung auszurichten.
-3
-Über eine Nachzahlung wird spätestens mit dem Entscheid über die Fortsetzung oder die Kündigung des Dienstverhältnisses entschieden.
-§ 25*
-
-…
-
-§ 26* Demission und Kündigung; Fristen, Termine und Form*
-1
-Die Beamten und Beamtinnen können auf ihr Gesuch hin und ohne Angabe von Gründen während der Amtsperiode auf das Ende eines Monates
-aus dem Dienstverhältnis entlassen werden. Die Demissionsfrist beträgt
-drei Monate.*
-2
-Die Frist für die Kündigung des Anstellungsverhältnisses nach Ablauf der
-Probezeit beträgt beidseitig drei Monate. Wenn das Anstellungsverhältnis
-bis zu einem Jahr eingegangen wird, beträgt die Kündigungsfrist beidseitig einen Monat. Wird eine Stelle aufgehoben und kann der betroffenen
-Person kein anderer Arbeitsbereich zugewiesen werden, beträgt die Kündigungsfrist für den Arbeitgeber sechs Monate. Vorbehalten bleibt Absatz
-3.
-2bis
-Bei einer Kündigung gemäss § 27 Absatz 4 Buchstabe d beträgt die Kündigungsfrist für den Arbeitgeber sechs Monate.*
-3
-Im Anstellungsvertrag kann eine längere Kündigungsfrist vereinbart werden. Sie darf sechs Monate nicht übersteigen.
-4
-Die Kündigung wird auf Ende eines Monats ausgesprochen. Sie hat beidseits schriftlich zu erfolgen.
-§ 26bis* Genehmigung der Demission und Nichtwiederwahl
-1
-Zuständige Behörde zur Genehmigung einer Demission während der
-Amtsdauer ist
-a)
-die Ratsleitung des Kantonsrates für
-1.
-den Ratssekretär oder die Ratssekretärin,
-6
-
-126.1
-2.
-3.
-
-den Chef oder die Chefin Finanzkontrolle,
-die Beauftragte oder den Beauftragten für Information und
-Datenschutz;
-b)
-der Regierungsrat für
-1.
-die Mitglieder des Regierungsrates,
-2.
-den Staatsschreiber oder die Staatsschreiberin und dessen
-oder deren Stellvertreter oder Stellvertreterin,
-3.
-den Oberstaatsanwalt oder die Oberstaatsanwältin und dessen oder deren Stellvertreter oder Stellvertreterin,
-4.
-die leitenden Staatsanwälte oder die leitenden Staatsanwältinnen, die Staatsanwälte oder die Staatsanwältinnen, die
-leitenden Jugendanwälte oder leitenden Jugendanwältinnen
-sowie die Jugendanwälte oder Jugendanwältinnen;
-c)
-die Gerichtsverwaltungskommission für alle Beamten oder Beamtinnen in richterlichen Funktionen.
-2
-Das Demissionsgesuch wird genehmigt, wenn dadurch nicht wesentliche
-Interessen des Kantons beeinträchtigt werden.
-3
-Der Kantonsrat kann ohne Angabe von Gründen auf die Wiederwahl von
-Beamten und Beamtinnen verzichten.
-§ 27* Ordentliche Kündigung
-1
-Die Angestellten können das Dienstverhältnis ohne Angabe von Gründen
-kündigen. Die Anstellungsbehörde hat die Kündigung zu begründen.*
-2
-…*
-3
-Die Anstellungsbehörde kann das Anstellungsverhältnis nach Ablauf der
-Probezeit kündigen, wenn wesentliche Gründe diesen Schritt rechtfertigen.
-4
-Wesentliche Gründe liegen vor, wenn
-a)*
-die Arbeitsstelle ganz oder teilweise aufgehoben wird und die Zuweisung eines andern Arbeitsbereiches nicht möglich ist;
-b)
-der oder die Angestellte wegen mangelnder Eignung (Fach-, Führungs- oder Sozialkompetenz) nicht in der Lage ist, seine oder ihre
-Aufgaben zu erfüllen oder wenn er oder sie ungenügende Leistungen erbringt oder sein oder ihr Verhalten zu berechtigten Klagen
-Anlass gibt;
-c)*
-der oder die Angestellte eine strafbare Handlung begangen hat, die
-nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht
-vereinbar ist;
-d)* dem oder der Angestellten geänderte Anstellungsbedingungen gemäss § 35bis unterbreitet werden und dieser oder diese sich innert
-Monatsfrist damit nicht einverstanden erklärt.
-5
-Eine Kündigung durch die Anstellungsbehörde nach Absatz 4 Buchstabe b
-kann nur ausgesprochen werden, wenn dem oder der Angestellten vorgängig eine angemessene Bewährungsfrist eingeräumt und für den Fall
-der Nichtbewährung die Kündigung angedroht worden ist. Die Verordnung regelt das Verfahren.
-6
-Das Kündigungsverfahren richtet sich nach dem Verwaltungsrechtspflegegesetz.
-7
-Die Kündigung zivilrechtlicher Anstellungsverhältnisse richtet sich nach
-dem Obligationenrecht.
-7
-
-126.1
-§ 27bis* Kündigung zur Unzeit
-1
-Nach Ablauf der Probezeit gilt bei Arbeitsverhinderung wegen Krankheit
-oder Unfall eine Sperrfrist von zwölf Monaten. Im Übrigen sind die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit sinngemäss anzuwenden.
-§ 27ter* Missbräuchliche und nichtige Kündigung
-1
-Jede Kündigung ohne wesentlichen Grund ist missbräuchlich.
-2
-Die Kündigung des Anstellungsverhältnisses durch die Anstellungsbehörde ist nichtig, wenn sie
-a)
-im Zusammenhang steht mit der ordnungsgemässen Aufgabenerfüllung und Durchsetzung gesetzlicher oder behördlicher Erlasse oder
-mit der Tätigkeit als Personalvertreter oder -vertreterin;
-b)
-während der Dauer der Fortzahlung der Besoldung nach § 47 Absatz
-1 Buchstabe b verfügt wird.
-§ 28* Fristlose Auflösung aus wichtigen Gründen
-1
-Das Dienstverhältnis der Staatsbediensteten kann aus wichtigen Gründen
-beidseitig jederzeit ohne Einhaltung von Fristen aufgelöst werden.
-2
-Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach
-Treu und Glauben die Fortsetzung des Dienstverhältnisses unzumutbar ist.
-Der Wegfall der Wahl- oder Anstellungserfordernisse gilt auch als wichtiger Grund.
-3
-Bei Wegfall der Wahl- oder Anstellungserfordernisse kann die Wahl- oder
-Anstellungsbehörde das Dienstverhältnis um längstens drei Monate verlängern, falls die Umstände dies rechtfertigen.
-4
-Zuständig zur Auflösung ist:
-a)*
-der Kantonsrat gegenüber Mitgliedern des Regierungsrates oder der
-letztinstanzlichen kantonalen Gerichte, gegenüber dem Staatsschreiber oder der Staatsschreiberin, gegenüber dem Ratssekretär oder
-der Ratssekretärin sowie gegenüber dem Chef oder der Chefin der
-Finanzkontrolle;
-abis)* die Gerichtsverwaltungskommission gegenüber den Mitgliedern der
-Amtsgerichte und der unterinstanzlichen kantonalen Gerichte sowie
-gegenüber dem Personal der Gerichte.
-ater)* das zuständige Organ oder der Direktor oder die Direktorin der Pensionskasse Kanton Solothurn gegenüber dem Personal der Pensionskasse Kanton Solothurn;
-b)
-der Regierungsrat gegenüber allen übrigen Staatsbediensteten; er
-kann diese Kompetenz an die Anstellungsbehörde delegieren.
-5
-Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz.
-§ 29* Beendigung im gegenseitigen Einvernehmen
-1
-Das Anstellungsverhältnis kann im gegenseitigen Einvernehmen beendet
-werden.
-§ 30* Arbeitsunfähigkeit infolge Krankheit, Unfall oder Invalidität
-1
-Das Dienstverhältnis endet, wenn der oder die Angestellte längerfristig
-oder dauernd an der Aufgabenerfüllung verhindert ist, mit dem Erlöschen
-des Anspruchs auf Lohnfortzahlung (§ 47 Absätze 1 und 2).
-8
-
-126.1
-§ 31* Erreichen der Altersgrenze
-1
-Das Dienstverhältnis der Beamten und Beamtinnen und der Angestellten
-endet mit dem Erreichen der vom Regierungsrat festgesetzten Altersgrenze.
-2
-Absatz 1 findet auf die Pensionskasse Kanton Solothurn keine Anwendung.*
-§ 32* Disziplinarische Entlassung eines Beamten oder einer Beamtin
-1
-Für die disziplinarische Entlassung gilt das Verantwortlichkeitsgesetz.
-§ 33*
-
-Entschädigung bei missbräuchlicher Kündigung; Abgangsentschädigung
-1
-Wenn das Gericht die Auflösung des Anstellungsverhältnisses als missbräuchlich beurteilt hat und eine Weiterbeschäftigung am bisherigen
-Arbeitsplatz oder an einem andern möglichst gleichwertigen Arbeitsplatz
-nicht möglich ist, hat der oder die Angestellte Anspruch auf eine Entschädigung von mindestens sechs Monatslöhnen und höchstens einem Jahreslohn.
-2
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis
-kann eine Abgangsentschädigung von höchstens einem Jahreslohn zusprechen:*
-a)
-wenn die Zuweisung eines andern Arbeitsbereiches nach § 27 Absatz
-4 Buchstabe a nicht möglich ist;
-b)
-ausnahmsweise und soweit es im Interesse des Kantons liegt, wenn
-ein Anstellungsverhältnis im gegenseitigen Einvernehmen beendet
-wird.
-3
-Die Höhe der Entschädigung nach den Absätzen 1 und 2 richtet sich insbesondere nach:
-a)
-der Dauer des Dienstverhältnisses;
-b)
-dem Alter der Arbeitnehmerin oder des Arbeitnehmers;
-c)
-der Schwere der Missbräuchlichkeit;
-d)
-der sozialen Lage der oder des Angestellten;
-Einzelheiten regelt der Regierungsrat in der Verordnung.
-4
-…*
-
-2.3. Inhalt des Dienstverhältnisses
-2.3.1. Pflichten und Umgestaltung des Anstellungsverhältnisses*
-§ 34*
-
-…
-
-§ 35
-Amtspflichten
-1
-Staatsbedienstete sind verpflichtet, ihre dienstlichen Aufgaben gewissenhaft zu erfüllen und sich den aktuellen Wissensstand in ihrem Fachgebiet
-anzueignen.*
-2
-Sie können verpflichtet werden, vorübergehend oder dauernd andere zumutbare Aufgaben innerhalb des Staatsdienstes zu erfüllen.
-9
-
-126.1
-§ 35bis* Umgestaltung des Anstellungsverhältnisses
-1
-Der Arbeitgeber kann Staatsbediensteten im Zusammenhang mit einer
-Reorganisation die Umgestaltung des Anstellungsverhältnisses mit zumutbar geänderten Arbeitsbedingungen anbieten, welche spätestens nach Ablauf einer Frist von sieben Monaten auf den Ersten des darauffolgenden
-Monats in Kraft treten soll.
-§ 36* Arbeitszeit
-1
-Der Regierungsrat bestimmt die Arbeitszeit. Bei ausserordentlicher Geschäftslast kann er vorübergehend Überzeit anordnen.
-2
-Absatz 1 findet auf die Pensionskasse Kanton Solothurn keine Anwendung.*
-§ 37* Wohnsitzpflicht
-1
-Beamte und Beamtinnen sind verpflichtet, im Kanton Wohnsitz zu nehmen. Aus wichtigen privaten Gründen kann der Regierungsrat Ausnahmen
-bewilligen.
-2
-Die Anstellungsbehörde kann aus betrieblichen Gründen den Wohnsitz
-von Angestellten an einem bestimmten Ort oder in einem bestimmten Gebiet oder den Bezug einer Dienstwohnung vorschreiben.
-§ 38
-Amtsgeheimnis
-1
-Staatsbedienstete sind verpflichtet, über Angelegenheiten, die ihnen in
-ihrer dienstlichen Stellung zur Kenntnis gelangt sind oder die nach ihrer
-Natur oder nach besonderer Vorschrift geheim zu halten sind, Stillschweigen zu bewahren.
-2
-Diese Verpflichtung bleibt nach Auflösung des Dienstverhältnisses bestehen.
-3
-Das Amtsgeheimnis gilt auch für die Mitglieder nebenamtlicher staatlicher Fachgremien.
-4
-Dem Amtsgeheimnis unterliegen Informationen nicht, die nach dem Informations- und Datenschutzgesetz1) öffentlich zugänglich sind.*
-§ 39
-Aussage vor Gericht
-1
-Staatsbedienstete dürfen sich vor Gericht über Angelegenheiten, die ihnen auf Grund ihrer dienstlichen Stellung zur Kenntnis gelangt sind, nur
-mit Ermächtigung des Regierungsrates äussern.
-2
-Die Ermächtigung ist zu verweigern, wenn wichtige öffentliche Interessen
-dies rechtfertigen.
-3
-Das gleiche gilt für gerichtliche Aufforderungen zur Herausgabe von Verwaltungsakten.
-4
-Der Regierungsrat kann die Ermächtigung an die zuständigen Departemente sowie an die Solothurner Spitäler AG und an die Solothurnische Gebäudeversicherung delegieren.*
-4bis
-Die Ermächtigung von Angestellten der Pensionskasse Kanton Solothurn
-obliegt dem zuständigen Organ nach § 2bis.*
-5
-Die Spezialgesetzgebung bleibt vorbehalten.
-
-1)
-
-10
-
-BGS 114.1.
-
-126.1
-§ 40
-Verbot der Annahme von Geschenken
-1
-Es ist Staatsbediensteten untersagt, für amtliche Verrichtungen Geschenke oder andere Vorteile anzunehmen oder sich Vorteile versprechen zu lassen.
-2
-Ausgenommen sind Zuwendungen von geringem Wert als Anerkennung
-für geleistete Dienste.
-§ 41
-Ausstand
-1
-Staatsbedienstete haben in den Ausstand zu treten bei der Behandlung
-von Sachgeschäften, die ihre persönlichen Rechte und Pflichten, ihre materiellen Interessen oder diejenigen von Personen unmittelbar berühren, denen sie im Sinne von § 23 verbunden sind.
-2
-Die Spezialgesetzgebung bleibt vorbehalten.
-§ 42* Nebenbeschäftigungen; öffentliche Ämter
-1
-Nebenbeschäftigungen und öffentliche Ämter müssen vor deren Annahme bewilligt werden.
-2
-Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Nebenamtes kann untersagt werden, wenn sie die Aufgabenerfüllung nachteilig
-beeinflussen. Die Ausübung kann von der Anstellungsbehörde mit oder
-ohne Auflage zur Kompensation beanspruchter Arbeitszeit oder zur Abgabe von Nebeneinnahmen bewilligt werden.
-§ 43* Rückerstattung von Entschädigungen
-1
-Mitglieder des Regierungsrates und Staatsbedienstete, welche in Vertretung des Kantons in Unternehmen des öffentlichen oder privaten Rechts
-tätig sind, haben mit Ausnahme der Spesenvergütungen alle Entschädigungen an die Staatskasse abzugeben.*
-2.3.2. Rechte
-§ 44* Offenlegung von Interessenbindungen
-1
-Die Mitglieder des Regierungsrates müssen ihre Verbindungen zu Unternehmungen und Interessenorganisationen, soweit sie nach § 22 mit dem
-Amt als Mitglied des Regierungsrates vereinbar sind, in einem durch die
-Staatskanzlei nachgeführten Register offen legen. Darunter fallen insbesondere:
-a)
-wirtschaftlich beherrschende Beteiligungen an einem Unternehmen
-des privaten Rechts;
-b)
-Mitgliedschaften in kommunalen, kantonalen, schweizerischen und
-ausländischen Interessengruppen;
-c)
-Mitgliedschaften in der Verwaltung von Organisationen mit gemeinnützigem oder ideellem Zweck;
-d)
-Vertretungen des Kantons in Organisationen des öffentlichen und
-privaten Rechts.
-
-11
-
-126.1
-§ 45* Besoldungen und Entschädigungen
-1
-Staatsbedienstete haben Anspruch auf eine Besoldung, die ihren Aufgaben, den damit verbundenen Anforderungen und Verantwortlichkeiten sowie ihrer Leistung entspricht.
-2
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis regelt*
-a)
-die Besoldungen;
-b)
-die Ausrichtung von Dienstalters-, Sozial- und Teuerungszulagen;
-c)
-alle übrigen Entschädigungen sowie
-d)
-den Besoldungsanspruch bei Militär-, Zivilschutz- und Ersatzdienstleistungen.
-3
-Chefärzte oder Chefärztinnen sowie leitende Ärzte oder leitende Ärztinnen von Spitälern (§ 2 Abs. 3), denen das Recht eingeräumt wird, Privatpatienten im Spital zu behandeln, haben einen Teil des daraus resultierenden
-Einkommens dem Spital abzuliefern. Die Abgabe kann linear oder progressiv festgesetzt werden und beträgt höchstens 85 Prozent dieses Einkommens. Einzelheiten beschliesst der Regierungsrat.
-4
-Der Kantonsrat regelt auf Antrag der Finanzkommission die Besoldungen
-und die Entschädigungen für die Mitglieder des Regierungsrates.*
-5
-…*
-§ 45bis* Gesamtarbeitsvertrag
-1
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis
-kann mit den Personalverbänden für das Staatspersonal einen Gesamtarbeitsvertrag (GAV) abschliessen. Die Personalverbände können die Aufnahme von Verhandlungen beantragen. Die beim Abschluss des GAV geltenden minimalen Grundbesoldungen nach den kantonsrätlichen Besoldungsverordnungen dürfen im GAV nicht unterschritten werden.*
-2
-Der GAV gilt grundsätzlich für sämtliches Personal. Der Regierungsrat
-kann Funktionen oder Personen vom Gesamtarbeitsvertrag ausnehmen.
-3
-Der GAV sieht ein von den Parteien vereinbartes Schiedsgericht vor. Dieses entscheidet bei Uneinigkeit der Vertragsparteien endgültig über die
-Beilegung von Vollzugsstreitigkeiten. Ausgenommen sind Lohnveränderungen, insbesondere infolge Anpassung an die Teuerungs- und Reallohnentwicklung.*
-4
-Die Vertragsparteien sehen im GAV die Erhebung von Beiträgen für den
-Vollzug und die Weiterentwicklung des GAV vor. Bis zum Abschluss eines
-GAV sind die Beiträge für dessen Vorbereitung in einer besonderen Vereinbarung festzulegen. Die monatlichen Beiträge für die Vorbereitung des
-GAV dürfen höchstens 5 Franken pro Mitarbeiter und pro Mitarbeiterin betragen und können längstens bis zum Dezember 2004 erhoben werden.*
-5
-Kommt nach Aufnahme von Vertragsverhandlungen oder nach Kündigung des Vertrags zwischen den Sozialpartnern kein GAV zu Stande, so rufen sie bezüglich der strittigen Fragen eine von den Parteien vereinbarte
-Schlichtungskommission an. Diese unterbreitet ihnen Lösungsvorschläge.
-
-12
-
-126.1
-Wird der GAV von einer Partei gekündigt und können sich die Vertragsparteien bis zum Ablauf der vertraglichen Kündigungsfrist nicht auf einen
-neuen Vertrag einigen, gilt er während eines Jahres nach Ablauf der vertraglichen Kündigungsfrist weiter. Der Kantonsrat kann den Vertrag um
-höchstens zwei Jahre verlängern. Verweigert er die Verlängerung, kann er
-den Regierungsrat ermächtigen, das Dienstrecht im Rahmen der gesetzlichen Kompetenzen durch Verordnung zu regeln. Verweigert er diese Ermächtigung, kann er die an den Regierungsrat delegierten Kompetenzen
-wieder an sich ziehen.
-7
-Verfügungen der Anstellungsbehörden, welche im Einzelfall gestützt auf
-den GAV erlassen werden, können nach § 53 Absatz 1 dieses Gesetzes
-angefochten werden.
-6
-
-§ 45ter* Rückforderung ungerechtfertigter Leistungen
-1
-Der Kanton ist berechtigt, ungerechtfertigte, irrtümlich erbrachte Leistungen an Staatsbedienstete aus dem Dienstverhältnis zurückzufordern,
-selbst wenn die von der Rückforderung betroffenene Person nicht mehr
-bereichert ist. Der Kanton darf seine Forderung mit Leistungen aus dem
-Dienstverhältnis verrechnen.
-2
-Die Verjährung richtet sich nach Artikel 67 Absatz 1 OR.
-§ 45quater* Verjährung von Forderungen aus dem Dienstverhältnis
-1
-Die Verjährung von Forderungen aus dem Dienstverhältnis richtet sich
-nach den Artikeln 127 und 128 OR.
-§ 46* Berufliche Vorsorge*
-1
-Der Kanton versichert die Arbeitnehmer und Arbeitnehmerinnen gegen
-die wirtschaftlichen Folgen von Alter, Invalidität und Tod.*
-2
-…*
-§ 47
-Anspruch auf Lohnfortzahlung*
-1
-Arbeitnehmer und Arbeitnehmerinnen im unbefristeten Anstellungsverhältnis haben bei Krankheit und Unfall unter Vorbehalt von Absatz 2 Anspruch auf den vollen Lohn*
-a)
-während der Probezeit für die Dauer von sechs Monaten;
-b)
-nach Ablauf der Probezeit für die Dauer von zwölf Monaten.
-2
-Während krankheits- oder unfallbedingten Absenzen besteht Anspruch
-auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste,
-unregelmässige Arbeitszeiten oder Sondereinsätze. Der Anspruch auf
-Lohnfortzahlung kann gekürzt werden, wenn der Arbeitnehmer oder die
-Arbeitnehmerin die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.*
-3
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis regelt den Anspruch auf Lohnfortzahlung für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.*
-4
-…*
-5
-…*
-6
-…*
-
-13
-
-126.1
-§ 47bis* Anspruch auf Taggeldleistungen
-1
-Nach Ablauf der Lohnfortzahlung nach § 47 Absatz 1 Buchstabe b haben
-Arbeitnehmer und Arbeitnehmerinnen im unbefristeten Anstellungsverhältnis Anspruch auf Taggeldleistungen in der Höhe von 80 Prozent des im
-letzten Jahr der Anstellung ausgerichteten durchschnittlichen Bruttomonatslohnes inkl. Anteil 13. Monatslohn ohne Leistungsbonus. § 47 Absatz 2
-ist anwendbar. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen.
-Der Anspruch auf Taggeld besteht:
-a)
-bei krankheitsbedingter Arbeitsunfähigkeit von mindestens 25 Prozent während 12 Monaten;
-b)
-bei unfallbedingter Arbeitsunfähigkeit längstens bis zum Beginn einer Rente.
-2
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis regelt den Anspruch auf Taggeldleistungen für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.*
-§ 47ter* Verrechnung
-1
-Im Umfang der Lohnfortzahlung nach § 47 Absätze 1 und 3 sowie im Umfang der Taggeldleistungen nach § 47bis gehen die Ansprüche der Arbeitnehmer und Arbeitnehmerinnen gegenüber einer staatlichen Sozialversicherung, einer vom Arbeitgeber mitfinanzierten Kranken- oder Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Arbeitgeber
-über.
-§ 47quater* Krankentaggeldversicherung
-1
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis
-kann eine Krankentaggeldversicherung abschliessen, welche im Krankheitsfall mindestens die Leistungen gemäss § 47bis erbringt.*
-2
-Die Versicherungsprämien sind je zur Hälfte durch die Arbeitgeber und
-die versicherten Arbeitnehmer und Arbeitnehmerinnen zu finanzieren. Der
-Anteil der Arbeitgeber ist im Verhältnis der Lohnsummen der versicherten
-Arbeitnehmer und Arbeitnehmerinnen auf den Kanton und die
-Einwohnergemeinden aufzuteilen.
-§ 47quinquies* Mitwirkungspflicht bei Krankheit und Unfall
-1
-Die Arbeitnehmer und Arbeitnehmerinnen sind zur Zusammenarbeit mit
-dem Arbeitgeber beziehungsweise mit dem Unfall- oder Krankentaggeldversicherer verpflichtet. Sie sind insbesondere verpflichtet, sich von einem
-Vertrauensarzt oder einer Vertrauensärztin untersuchen zu lassen beziehungsweise ihren Arzt oder ihre Ärztin im Einzelfall zu ermächtigen, dem
-Vertrauensarzt oder der Vertrauensärztin des Unfall- oder Krankentaggeldversicherers Auskünfte zu erteilen, die für die Abklärung von Leistungsansprüchen erforderlich sind.
-2
-Bei schuldhafter Verletzung der Mitwirkungspflicht nach Absatz 1, welche das Ausmass oder die Feststellung der Arbeitsunfähigkeit nachteilig
-beeinflusst, kann der Anspruch auf Lohnfortzahlung beziehungsweise Taggeldleistungen gekürzt werden.
-
-14
-
-126.1
-§ 47sexies*
-Case Management bei Krankheit und Unfall
-1
-Der Arbeitgeber kann gesundheitlich beeinträchtigten Arbeitnehmer und
-Arbeitnehmerinnen ein Case Management (Fallbegleitung) anbieten.
-2
-Ziele des Case Managements sind die rasche Rückkehr an den bisherigen
-oder an einen neuen Arbeitsplatz und die Verhinderung einer ganzen oder
-teilweisen Invalidität.
-§ 47septies* Voraussetzungen für Case Management
-1
-Ein Case Management wird insbesondere bei Arbeitnehmern und Arbeitnehmerinnen geprüft, die
-a)
-voraussichtlich längere Zeit ganz oder teilweise arbeitsunfähig sind
-oder;
-b)
-wegen Krankheit oder Unfall möglicherweise über längere Zeit vermindert leistungsfähig sind.
-§ 47octies*
-Datenschutz im Case Management
-1
-Die mit dem Case Management betraute Person bearbeitet Personendaten der oder des betroffenen Arbeitnehmers und Arbeitnehmerin, soweit
-dies zur Durchführung des Case Managements notwendig ist.
-2
-Die mit dem Case Management betraute Person gibt weder der Arbeitgeberseite noch Dritten Personendaten aus dem Case Management bekannt,
-ausser wenn der oder die betroffene Arbeitnehmer und Arbeitnehmerin
-ausdrücklich eingewilligt hat.
-§ 47novies* Übertragung des Case Managements
-1
-Der Arbeitgeber kann die Durchführung des Case Managements dem Unfall- oder Krankentaggeldversicherer oder einer externen Fachstelle übertragen.
-§ 48
-Mutterschaftsurlaub
-1
-Das weibliche Staatspersonal hat Anspruch auf einen bezahlten Mutterschaftsurlaub von 16 Wochen. Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis regelt die Dauer des Mutterschaftsurlaubs für
-das befristet angestellte Personal.*
-2
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis
-kann den Anspruch auf Mutterschaftsurlaub erweitern, wenn im privaten
-oder öffentlichen Dienstverhältnis ein höherer Anspruch als 16 Wochen
-üblich ist.*
-§ 49
-Besoldungsnachgenuss
-1
-Beim Tode eines Beamten, einer Beamtin sowie eines oder einer Angestellten ist den Erben die Besoldung für den laufenden und den folgenden
-Monat auszurichten.
-2
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis
-kann in Härtefällen Familienangehörigen eines Verstorbenen, die von ihm
-finanziell abhängig waren, einen Besoldungsnachgenuss von höchstens
-drei weiteren Monaten gewähren.*
-§ 50* Ferienanspruch
-1
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis regelt den Ferienanspruch des Staatspersonals.*
-15
-
-126.1
-§ 50bis* Administrative Untersuchung
-1
-Staatsbedienstete, denen Dritte eine Verletzung von Dienstpflichten zur
-Last legen, haben das Recht, die Vorwürfe untersuchen zu lassen, wenn
-diese zu einer Kündigung des Dienstverhältnisses oder zu einer Auflösung
-aus wichtigen Gründen führen könnten.
-2
-Das Verfahren richtet sich sinngemäss nach den Vorschriften des Verantwortlichkeitsgesetzes über das Disziplinarverfahren.
-3
-Für administrative Untersuchungen gegenüber Gerichtspersonen ist die
-Gerichtsverwaltungskommission zuständig.*
-4
-Für administrative Untersuchungen gegenüber dem Personal der Pensionskasse Kanton Solothurn (PKSO) ist das zuständige Organ nach § 2bis zuständig.*
-§ 50ter* Sozialmassnahmen
-1
-Der Regierungsrat erlässt nach Anhören der Personalverbände einen
-Sozialplan, wenn infolge wirtschaftlicher oder betrieblicher Massnahmen
-grösseren Personalbeständen gekündigt werden muss.
-2
-Er kann weitere Massnahmen und Leistungen zur sozialen Sicherung des
-Staatspersonals vorsehen, insbesondere die Unterstützung bei beruflicher
-Umorientierung oder Überbrückungsleistungen bei vorzeitiger Pensionierung.
-3
-Der Kantonsrat bewilligt die nötigen Kredite.
-4
-Die Absätze 1 bis 3 finden auf die Pensionskasse Kanton Solothurn keine
-Anwendung.*
-§ 50quater* Unterstützung der familienergänzenden Kinderbetreuung
-1
-Der Regierungsrat kann die familienergänzende Betreuung von Kindern
-unterstützen.
-2
-Der Kantonsrat bewilligt die dafür nötigen Mittel.
-3
-Die Absätze 1 und 2 finden auf die Pensionskasse Kanton Solothurn keine
-Anwendung.*
-2.3.3. Sozialpartnerschaft*
-§ 51* Personalverbände
-1
-Die Staatsbediensteten haben ein Mitspracherecht zu allen sie betreffenden Fragen. Sie nehmen dieses Recht durch die Personalverbände oder persönlich wahr.
-2
-Die Personalverbände sind das Bindeglied zwischen den Staatsbediensteten und dem Regierungsrat. Sie haben das Recht, zu allen Entwürfen personalrechtlicher Erlasse Stellung zu nehmen und dem Regierungsrat Anträge über Erlass oder Vollzug solcher Bestimmungen zu stellen.
-§ 51bis* Kommission für Besoldungs- und Personalfragen
-1
-Der Regierungsrat wählt auf Vorschlag der Personalverbände eine Kommission zur Vorberatung von Besoldungs- und Personalfragen grundsätzlicher Art. Der Vorsteher oder die Vorsteherin des Finanzdepartementes
-führt den Vorsitz. Der Chef oder die Chefin des Personalamtes gehört ihr
-mit beratender Stimme an.
-16
-
-126.1
-2
-
-Der Regierungsrat stellt das Pflichtenheft der Kommission auf.
-
-§ 52
-Personalkommission
-1
-Der Regierungsrat wählt zur Mitwirkung des Personals beim Vollzug des
-Gesetzes auf Vorschlag der Personalverbände eine Personalkommission.
-Der Vorsteher oder die Vorsteherin des kantonalen Personalamtes gehört
-ihr als Mitglied mit beratender Stimme an. Bei der Wahl der Kommission
-sind die verschiedenen Personalgruppen angemessen zu berücksichtigen.
-2
-Der Regierungsrat stellt das Pflichtenheft der Kommission auf.
-
-2.4. Rechtsschutz
-§ 53* Rechtsmittel
-1
-Über Anstände aus dem Anstellungsvertrag, die nicht vermögensrechtlicher Natur sind, erlässt die Anstellungsbehörde eine Verfügung. Diese Verfügung kann beim Regierungsrat angefochten werden, sofern er nicht selber Anstellungsbehörde ist. Der Beschluss des Regierungsrates kann beim
-Verwaltungsgericht angefochten werden.*
-1bis
-Verfügungen des Personalamtes nach § 19 Absatz 4 (Satz 2) können bei
-der Gerichtsverwaltungskommission und Verfügungen der Gerichtsverwaltungskommission beim Verwaltungsgericht angefochten werden.*
-2
-Ein Entscheid über die Auflösung des Dienstverhältnisses nach § 28 Absatz 4 Buchstabe a kann beim Verwaltungsgericht angefochten werden.*
-3
-Das erstinstanzliche Verfahren und das Beschwerdeverfahren vor dem Regierungsrat sind kostenlos.
-4
-Der Rechtsschutz zivilrechtlicher Anstellungsverhältnisse richtet sich nach
-dem Zivilrecht.
-
-3. Schluss- und Übergangsbestimmungen
-§ 54* Vollzug
-1
-Der Regierungsrat ist mit dem Vollzug des Gesetzes beauftragt, soweit
-nicht andere Behörden zuständig sind.
-§ 55*
-
-…
-
-§ 56
-Praktikanten, insbesondere Rechtspraktikanten
-1
-Das zuständige Departement kann Praktikanten auf beschränkte Zeit in
-staatliche Stellen zur Ausbildung oder zur Vorbereitung auf staatliche Prüfungen aufnehmen. Der Regierungsrat regelt die Voraussetzungen und die
-Entschädigung.
-§ 57*
-
-…
-
-§ 58
-Änderung des Verantwortlichkeitsgesetzes
-1
-Die Änderungen wurden im entsprechenden Erlass nachgeführt.
-
-17
-
-126.1
-§ 59
-Änderung des Gesetzes über die Gerichtsorganisation
-1
-Die Änderungen wurden im entsprechenden Erlass nachgeführt.
-§ 60
-Änderung des Gesetzes über den Weibeldienst
-1
-Die Änderungen wurden im entsprechenden Erlass nachgeführt.
-§ 61
-Genehmigung durch Bundesbehörden
-1
-§ 53 und die Änderung von § 24 Buchstabe a) Satz 1 des Verantwortlichkeitsgesetzes (§ 58) bedürfen der Genehmigung durch die Bundesversammlung.
-§ 62
-Aufhebung widersprechenden Rechts
-1
-Durch dieses Gesetz werden alle widersprechenden früheren Erlasse aufgehoben.
-2
-Insbesondere sind aufgehoben:
-a)
-das Gesetz vom 23. November 1941 über das Staatspersonal1);
-b)
-§ 27 des Gesetzes über die Kantonsschule Solothurn vom 29. August
-19092).
-§ 63
-Inkrafttreten
-1
-Das Gesetz tritt nach Annahme durch das Volk in dem vom Regierungsrat
-zu bestimmenden Zeitpunkt in Kraft.
-
-3.1. Schluss- und Übergangsbestimmungen der
-Teilrevision vom 8. November 2000
-§ 64
-Übergang vom Beamten- in das Anstellungsverhältnis
-1
-Alle am 31. Juli 2001 bestehenden Dienstverhältnisse der Beamten und
-Beamtinnen, ausgenommen die vom Volk oder vom Kantonsrat gewählten, werden am 1. August 2001 in Anstellungsverhältnisse nach diesem Gesetz überführt. Das Dienstverhältnis der davon betroffenen Staatsbediensteten richtet sich ab diesem Zeitpunkt nach den für die Angestellten geltenden Vorschriften.
-2
-Das Dienstverhältnis von Beamten oder Beamtinnen, welche gestützt auf
-die vor dem 1. August 2001 geltenden Gesetzesvorschriften für die Amtsdauer 2001-2005 provisorisch wiedergewählt worden sind, wird am 1. August 2001 in ein Anstellungsverhältnis mit Probezeit überführt. Die Probezeit beginnt am 1. August 2001 und dauert mindestens drei Monate. Die
-Anstellungsbehörde kann diese im Sinne von § 18bis um drei Monate verlängern. Die Kündigung des Anstellungsverhältnisses richtet sich nach
-§18bis Absatz 4 dieses Gesetzes. § 28 dieses Gesetzes bleibt vorbehalten.
-
-1)
-2)
-
-18
-
-GS 75, 337; 80, 102; 82, 138; 85, 138.
-GS 64, 484; 77, 61.
-
-126.1
-§ 65
-
-Anrechnung der Dauer der Befristung laufender befristeter Anstellungsverhältnisse
-1
-Die Dauer der Befristung laufender befristeter Anstellungsverhältnisse ist
-an die Dauer befristeter Anstellungsverhältnisse nach § 18 Absatz 4 dieses
-Gesetzes anzurechnen.
-§ 66
-
-Vorrang dieses Gesetzes über die Begründung eines Dienstverhältnisses
-1
-Die Bestimmungen dieses Gesetzes über die Begründung von Dienstverhältnissen durch Wahl oder Anstellung gehen jenen in Spezialgesetzen
-vor.
-§ 67
-Änderung von Gesetzen
-1
-Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
-
-3.2. Schluss- und Übergangsbestimmung zur Teilrevision
-vom 21. Februar 2001
-§ 68
-Änderung von Gesetzen
-1
-Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
-
-3.3. Übergangsbestimmungen der Teilrevision vom 28.
-Juni 2006
-§ 69
-1
-Das Ausschlussverhältnis der faktischen Lebensgemeinschaft ist erst bei
-der vollständigen oder teilweisen Neubestellung von Behörden zu beachten.
-Inkrafttreten am 1. August 1993.
-
-19
-
-126.1
-* Änderungstabelle - Nach Beschluss
-Beschluss
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-
-Inkrafttreten
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-
-Element
-§ 7 Abs. 1
-§ 7 Abs. 3
-§8
-§ 10 Abs. 1
-§ 11
-§ 14
-§ 15
-§ 16
-§ 17
-§ 18
-§ 18bis
-§ 19
-§ 20
-
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-21.02.2001
-21.02.2001
-21.02.2001
-21.02.2001
-21.02.2001
-21.02.2001
-21.02.2001
-21.02.2001
-21.02.2001
-
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.01.2005
-01.01.2004
-01.01.2005
-01.01.2003
-01.08.2001
-01.01.2003
-01.01.2005
-01.01.2003
-01.01.2003
-
-§ 21
-§ 22
-Titel 2.2.
-§ 26
-§ 27
-§ 27bis
-§ 27ter
-§ 28
-§ 29
-§ 30
-§ 32
-§ 33
-§ 34
-§ 35 Abs. 1
-§ 37
-§ 42
-§ 47 Abs. 1
-§ 47 Abs. 2
-§ 50bis
-§ 50ter
-Titel 2.3.3.
-§ 51
-§ 51bis
-§ 53
-§ 55
-§ 57
-§ 31
-§ 36
-§ 38 Abs. 4
-§ 45
-§ 45bis
-§ 45ter
-§ 45quater
-§ 46
-§ 50
-
-20
-
-Änderung
-geändert
-eingefügt
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-eingefügt
-totalrevidiert
-Sachüberschrift
-geändert
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-aufgehoben
-aufgehoben
-totalrevidiert
-totalrevidiert
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-
-GS Fundstelle
--
-
-126.1
-Beschluss
-21.02.2001
-19.06.2002
-12.05.2004
-12.05.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-
-Inkrafttreten
-01.01.2005
-01.07.2002
-01.01.2006
-01.01.2006
-01.01.2005
-01.01.2005
-01.01.2005
-01.08.2005
-01.01.2005
-01.01.2005
-01.08.2005
-
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-28.06.2006
-28.06.2006
-31.01.2007
-31.01.2007
-31.01.2007
-31.01.2007
-
-01.08.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.08.2005
-01.08.2005
-01.01.2007
-01.01.2007
-25.05.2007
-25.05.2007
-25.05.2007
-25.05.2007
-
-Element
-§ 54
-§ 45bis Abs. 4
-§ 2 Abs. 1
-§ 2 Abs. 3
-§ 13
-§ 18 Abs. 4
-§ 18bis Abs. 3
-§ 19 Abs. 4
-§ 24
-§ 25
-§ 28 Abs. 4,
-abis)
-§ 45bis Abs. 3
-§ 47 Abs. 3
-§ 47 Abs. 4
-§ 48 Abs. 1
-§ 50bis Abs. 3
-§ 53 Abs. 1bis
-§ 23 Abs. 4
-§ 50quater
-§ 2 Abs. 6
-§ 19 Abs. 3
-§ 22
-§ 23
-
-31.01.2007
-31.01.2007
-31.01.2007
-31.01.2007
-31.01.2007
-31.01.2007
-29.10.2008
-29.10.2008
-22.03.2011
-
-25.05.2007
-25.05.2007
-25.05.2007
-25.05.2007
-25.05.2007
-25.05.2007
-01.01.2009
-01.01.2009
-01.09.2011
-
-§ 39 Abs. 4
-§ 43
-§ 44
-§ 45 Abs. 4
-§ 45 Abs. 5
-§ 46 Abs. 2
-§ 53 Abs. 1
-§ 53 Abs. 2
-§ 26
-
-22.03.2011
-22.03.2011
-22.03.2011
-22.03.2011
-24.01.2012
-03.07.2013
-18.03.2014
-08.12.2015
-27.01.2016
-
-01.09.2011
-01.09.2011
-01.09.2011
-01.09.2011
-01.08.2012
-01.01.2014
-01.07.2014
-01.01.2016
-01.06.2016
-
-§ 26 Abs. 1
-§ 26bis
-§ 27 Abs. 1
-§ 27 Abs. 2
-§ 3 Abs. 1
-§ 47 Abs. 3
-§ 43 Abs. 1
-§ 45 Abs. 5
-§ 47
-
-27.01.2016
-27.01.2016
-27.01.2016
-27.01.2016
-27.01.2016
-27.01.2016
-27.01.2016
-27.01.2016
-27.01.2016
-
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-
-§ 47 Abs. 1
-§ 47 Abs. 2
-§ 47 Abs. 3
-§ 47 Abs. 4
-§ 47 Abs. 5
-§ 47 Abs. 6
-§ 47bis
-§ 47ter
-§ 47quater
-
-Änderung
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-eingefügt
-totalrevidiert
-aufgehoben
-eingefügt
-
-GS Fundstelle
--
-
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-
-GS 9, 2011
-GS 9, 2011
-GS 9, 2011
-GS 9, 2011
-GS 9, 2011
-GS 2012, 5
-GS 2013, 29
-GS 2014, 12
-GS 2015, 58
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-
-21
-
-126.1
-Beschluss
-27.01.2016
-27.01.2016
-27.01.2016
-27.01.2016
-27.01.2016
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-
-Inkrafttreten
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.10.2017
-01.10.2017
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.10.2017
-
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-
-01.10.2017
-01.10.2017
-01.10.2017
-01.07.2018
-01.07.2018
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-19.12.2018
-20.03.2024
-20.03.2024
-
-01.10.2017
-01.10.2017
-01.07.2018
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.06.2019
-01.01.2025
-01.01.2025
-
-22
-
-Element
-§ 47quinquies
-§ 47sexies
-§ 47septies
-§ 47octies
-§ 47novies
-§ 2bis
-§ 19 Abs. 2
-§ 26 Abs. 2bis
-§ 27 Abs. 4, a)
-§ 27 Abs. 4, c)
-§ 27 Abs. 4, d)
-§ 28 Abs. 4,
-ater)
-§ 31 Abs. 2
-§ 33 Abs. 2
-§ 33 Abs. 4
-Titel 2.3.1.
-§ 35bis
-§ 36 Abs. 2
-§ 39 Abs. 4bis
-§ 45 Abs. 2
-§ 45bis Abs. 1
-§ 46
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-
-eingefügt
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-Sachüberschrift
-geändert
-§ 46 Abs. 1
-geändert
-§ 46 Abs. 2
-aufgehoben
-§ 47 Abs. 2
-geändert
-§ 47 Abs. 3
-geändert
-§ 47bis Abs. 2
-geändert
-§ 47quater Abs. 1 geändert
-§ 48 Abs. 1
-geändert
-§ 48 Abs. 2
-geändert
-§ 49 Abs. 2
-geändert
-§ 50 Abs. 1
-geändert
-§ 50bis Abs. 4
-eingefügt
-§ 50ter Abs. 4
-eingefügt
-§ 50quater Abs. 3 eingefügt
-§ 28 Abs. 4, a) geändert
-§ 19 Abs. 3
-geändert
-§ 39 Abs. 4
-geändert
-
-GS Fundstelle
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2017, 19
-GS 2017, 19
-GS 2017, 18
-GS 2017, 18
-GS 2017, 18
-GS 2017, 18
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 18
-GS 2017, 18
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 18
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2018, 36
-GS 2024, 8
-GS 2024, 8
-
-126.1
-* Änderungstabelle - Nach Artikel
-Element
-§ 2 Abs. 1
-§ 2 Abs. 3
-§ 2 Abs. 6
-§ 2bis
-§ 3 Abs. 1
-§ 7 Abs. 1
-§ 7 Abs. 3
-§8
-§ 10 Abs. 1
-§ 11
-§ 13
-§ 14
-§ 15
-§ 16
-§ 17
-§ 18
-§ 18 Abs. 4
-§ 18bis
-§ 18bis Abs. 3
-§ 19
-§ 19 Abs. 2
-§ 19 Abs. 3
-§ 19 Abs. 3
-§ 19 Abs. 4
-§ 20
-
-Beschluss
-12.05.2004
-12.05.2004
-31.01.2007
-09.05.2017
-24.01.2012
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-23.06.2004
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-23.06.2004
-08.11.2000
-23.06.2004
-08.11.2000
-09.05.2017
-31.01.2007
-20.03.2024
-23.06.2004
-08.11.2000
-
-Inkrafttreten
-01.01.2006
-01.01.2006
-25.05.2007
-01.10.2017
-01.08.2012
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.01.2005
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.01.2005
-01.08.2001
-01.01.2005
-01.08.2001
-01.10.2017
-25.05.2007
-01.01.2025
-01.08.2005
-01.08.2001
-
-§ 21
-§ 22
-§ 22
-§ 23
-
-08.11.2000
-08.11.2000
-31.01.2007
-31.01.2007
-
-01.08.2001
-01.08.2001
-25.05.2007
-25.05.2007
-
-§ 23 Abs. 4
-Titel 2.2.
-§ 24
-§ 25
-§ 26
-§ 26
-
-28.06.2006
-08.11.2000
-23.06.2004
-23.06.2004
-08.11.2000
-22.03.2011
-
-01.01.2007
-01.08.2001
-01.01.2005
-01.01.2005
-01.08.2001
-01.09.2011
-
-§ 26 Abs. 1
-§ 26 Abs. 2bis
-§ 26bis
-§ 27
-§ 27 Abs. 1
-§ 27 Abs. 2
-§ 27 Abs. 4, a)
-§ 27 Abs. 4, c)
-§ 27 Abs. 4, d)
-§ 27bis
-§ 27ter
-§ 28
-
-22.03.2011
-09.05.2017
-22.03.2011
-08.11.2000
-22.03.2011
-22.03.2011
-09.05.2017
-09.05.2017
-09.05.2017
-08.11.2000
-08.11.2000
-08.11.2000
-
-01.09.2011
-01.07.2018
-01.09.2011
-01.08.2001
-01.09.2011
-01.09.2011
-01.07.2018
-01.07.2018
-01.07.2018
-01.08.2001
-01.08.2001
-01.08.2001
-
-Änderung
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-geändert
-eingefügt
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-Sachüberschrift
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-totalrevidiert
-aufgehoben
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-
-GS Fundstelle
-GS 2017, 19
-GS 2012, 5
-GS 2017, 19
-GS 2024, 8
-GS 9, 2011
-GS 9, 2011
-GS 2017, 18
-GS 9, 2011
-GS 9, 2011
-GS 9, 2011
-GS 2017, 18
-GS 2017, 18
-GS 2017, 18
--
-
-23
-
-126.1
-Element
-§ 28 Abs. 4, a)
-§ 28 Abs. 4,
-abis)
-§ 28 Abs. 4,
-ater)
-§ 29
-§ 30
-§ 31
-§ 31 Abs. 2
-§ 32
-§ 33
-§ 33 Abs. 2
-§ 33 Abs. 4
-Titel 2.3.1.
-§ 34
-§ 35 Abs. 1
-§ 35bis
-§ 36
-§ 36 Abs. 2
-§ 37
-§ 38 Abs. 4
-§ 39 Abs. 4
-§ 39 Abs. 4
-§ 39 Abs. 4bis
-§ 42
-§ 43
-§ 43 Abs. 1
-§ 44
-§ 45
-§ 45 Abs. 2
-§ 45 Abs. 4
-§ 45 Abs. 5
-§ 45 Abs. 5
-§ 45bis
-§ 45bis Abs. 1
-§ 45bis Abs. 3
-§ 45bis Abs. 4
-§ 45ter
-§ 45quater
-§ 46
-§ 46
-
-Beschluss
-19.12.2018
-23.06.2004
-
-Inkrafttreten
-01.06.2019
-01.08.2005
-
-Änderung
-geändert
-eingefügt
-
-GS Fundstelle
-GS 2018, 36
--
-
-09.05.2017
-
-01.10.2017
-
-eingefügt
-
-GS 2017, 19
-
-08.11.2000
-08.11.2000
-21.02.2001
-09.05.2017
-08.11.2000
-08.11.2000
-09.05.2017
-09.05.2017
-09.05.2017
-08.11.2000
-08.11.2000
-09.05.2017
-21.02.2001
-09.05.2017
-08.11.2000
-21.02.2001
-31.01.2007
-20.03.2024
-09.05.2017
-08.11.2000
-31.01.2007
-18.03.2014
-31.01.2007
-21.02.2001
-09.05.2017
-31.01.2007
-31.01.2007
-08.12.2015
-21.02.2001
-09.05.2017
-23.06.2004
-19.06.2002
-21.02.2001
-21.02.2001
-21.02.2001
-09.05.2017
-
-01.08.2001
-01.08.2001
-01.01.2005
-01.10.2017
-01.08.2001
-01.08.2001
-01.10.2017
-01.10.2017
-01.07.2018
-01.08.2001
-01.08.2001
-01.07.2018
-01.01.2004
-01.10.2017
-01.08.2001
-01.01.2005
-25.05.2007
-01.01.2025
-01.10.2017
-01.08.2001
-25.05.2007
-01.07.2014
-25.05.2007
-01.01.2003
-01.10.2017
-25.05.2007
-25.05.2007
-01.01.2016
-01.08.2001
-01.10.2017
-01.08.2005
-01.07.2002
-01.01.2003
-01.01.2005
-01.01.2003
-01.10.2017
-
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 18
-GS 2017, 18
-GS 2017, 19
-GS 2024, 8
-GS 2017, 19
-GS 2014, 12
-GS 2017, 19
-GS 2015, 58
-GS 2017, 19
-GS 2017, 19
-
-§ 46 Abs. 1
-§ 46 Abs. 2
-§ 46 Abs. 2
-§ 47
-
-09.05.2017
-31.01.2007
-09.05.2017
-27.01.2016
-
-01.10.2017
-25.05.2007
-01.10.2017
-01.06.2016
-
-§ 47 Abs. 1
-§ 47 Abs. 1
-§ 47 Abs. 2
-§ 47 Abs. 2
-§ 47 Abs. 2
-§ 47 Abs. 3
-
-08.11.2000
-27.01.2016
-08.11.2000
-27.01.2016
-09.05.2017
-23.06.2004
-
-01.08.2001
-01.06.2016
-01.08.2001
-01.06.2016
-01.07.2018
-01.01.2005
-
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-totalrevidiert
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-24
-
-GS 2017, 19
-GS 2017, 19
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2017, 18
--
-
-126.1
-Element
-§ 47 Abs. 3
-§ 47 Abs. 3
-§ 47 Abs. 3
-§ 47 Abs. 4
-§ 47 Abs. 4
-§ 47 Abs. 5
-§ 47 Abs. 6
-§ 47bis
-§ 47bis Abs. 2
-§ 47ter
-§ 47quater
-§ 47quater Abs. 1
-§ 47quinquies
-§ 47sexies
-§ 47septies
-§ 47octies
-§ 47novies
-§ 48 Abs. 1
-§ 48 Abs. 1
-§ 48 Abs. 2
-§ 49 Abs. 2
-§ 50
-§ 50 Abs. 1
-§ 50bis
-§ 50bis Abs. 3
-§ 50bis Abs. 4
-§ 50ter
-§ 50ter Abs. 4
-§ 50quater
-§ 50quater Abs. 3
-Titel 2.3.3.
-§ 51
-§ 51bis
-§ 53
-§ 53 Abs. 1
-§ 53 Abs. 1bis
-§ 53 Abs. 2
-§ 54
-§ 55
-§ 57
-
-Beschluss
-03.07.2013
-27.01.2016
-09.05.2017
-23.06.2004
-27.01.2016
-27.01.2016
-27.01.2016
-27.01.2016
-09.05.2017
-27.01.2016
-27.01.2016
-09.05.2017
-27.01.2016
-27.01.2016
-27.01.2016
-27.01.2016
-27.01.2016
-23.06.2004
-09.05.2017
-09.05.2017
-09.05.2017
-21.02.2001
-09.05.2017
-08.11.2000
-23.06.2004
-09.05.2017
-08.11.2000
-09.05.2017
-28.06.2006
-09.05.2017
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-29.10.2008
-23.06.2004
-29.10.2008
-21.02.2001
-08.11.2000
-08.11.2000
-
-Inkrafttreten
-01.01.2014
-01.06.2016
-01.10.2017
-01.01.2005
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.10.2017
-01.06.2016
-01.06.2016
-01.10.2017
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.01.2005
-01.10.2017
-01.10.2017
-01.10.2017
-01.01.2003
-01.10.2017
-01.08.2001
-01.08.2005
-01.10.2017
-01.08.2001
-01.10.2017
-01.01.2007
-01.10.2017
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2001
-01.01.2009
-01.08.2005
-01.01.2009
-01.01.2005
-01.08.2001
-01.08.2001
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-
-GS Fundstelle
-GS 2013, 29
-GS 2016, 3
-GS 2017, 19
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2017, 19
-GS 2016, 3
-GS 2016, 3
-GS 2017, 19
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
--
-
-25
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 27.09.1992 | 01.08.1993 | Erlass | Erstfassung | GS 92, 594 |
+| 08.11.2000 | 01.08.2001 | § 7 Abs. 1 | geändert | - |
+| 08.11.2000 | 01.08.2001 | § 7 Abs. 3 | eingefügt | - |
+| 08.11.2000 | 01.08.2001 | § 8 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 10 Abs. 1 | geändert | - |
+| 08.11.2000 | 01.08.2001 | § 11 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 14 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 15 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 16 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 17 | aufgehoben | - |
+| 08.11.2000 | 01.08.2001 | § 18 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 18<sup>bis</sup> | eingefügt | - |
+| 08.11.2000 | 01.08.2001 | § 19 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 20 | Sachüberschrift geändert | - |
+| 08.11.2000 | 01.08.2001 | § 21 | aufgehoben | - |
+| 08.11.2000 | 01.08.2001 | § 22 | aufgehoben | - |
+| 08.11.2000 | 01.08.2001 | Titel 2.2. | geändert | - |
+| 08.11.2000 | 01.08.2001 | § 26 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 27 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 27<sup>bis</sup> | eingefügt | - |
+| 08.11.2000 | 01.08.2001 | § 27<sup>ter</sup> | eingefügt | - |
+| 08.11.2000 | 01.08.2001 | § 28 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 29 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 30 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 32 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 33 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 34 | aufgehoben | - |
+| 08.11.2000 | 01.08.2001 | § 35 Abs. 1 | geändert | - |
+| 08.11.2000 | 01.08.2001 | § 37 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 42 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 47 Abs. 1 | geändert | - |
+| 08.11.2000 | 01.08.2001 | § 47 Abs. 2 | geändert | - |
+| 08.11.2000 | 01.08.2001 | § 50<sup>bis</sup> | eingefügt | - |
+| 08.11.2000 | 01.08.2001 | § 50<sup>ter</sup> | eingefügt | - |
+| 08.11.2000 | 01.08.2001 | Titel 2.3.3. | geändert | - |
+| 08.11.2000 | 01.08.2001 | § 51 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 51<sup>bis</sup> | eingefügt | - |
+| 08.11.2000 | 01.08.2001 | § 53 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 55 | aufgehoben | - |
+| 08.11.2000 | 01.08.2001 | § 57 | aufgehoben | - |
+| 21.02.2001 | 01.01.2005 | § 31 | totalrevidiert | - |
+| 21.02.2001 | 01.01.2004 | § 36 | totalrevidiert | - |
+| 21.02.2001 | 01.01.2005 | § 38 Abs. 4 | eingefügt | - |
+| 21.02.2001 | 01.01.2003 | § 45 | totalrevidiert | - |
+| 21.02.2001 | 01.08.2001 | § 45<sup>bis</sup> | eingefügt | - |
+| 21.02.2001 | 01.01.2003 | § 45<sup>ter</sup> | eingefügt | - |
+| 21.02.2001 | 01.01.2005 | § 45<sup>quater</sup> | eingefügt | - |
+| 21.02.2001 | 01.01.2003 | § 46 | totalrevidiert | - |
+| 21.02.2001 | 01.01.2003 | § 50 | totalrevidiert | - |
+| 21.02.2001 | 01.01.2005 | § 54 | totalrevidiert | - |
+| 19.06.2002 | 01.07.2002 | § 45<sup>bis</sup> Abs. 4 | geändert | - |
+| 12.05.2004 | 01.01.2006 | § 2 Abs. 1 | geändert | - |
+| 12.05.2004 | 01.01.2006 | § 2 Abs. 3 | geändert | - |
+| 23.06.2004 | 01.01.2005 | § 13 | totalrevidiert | - |
+| 23.06.2004 | 01.01.2005 | § 18 Abs. 4 | geändert | - |
+| 23.06.2004 | 01.01.2005 | § 18<sup>bis</sup> Abs. 3 | aufgehoben | - |
+| 23.06.2004 | 01.08.2005 | § 19 Abs. 4 | eingefügt | - |
+| 23.06.2004 | 01.01.2005 | § 24 | totalrevidiert | - |
+| 23.06.2004 | 01.01.2005 | § 25 | aufgehoben | - |
+| 23.06.2004 | 01.08.2005 | § 28 Abs. 4, a<sup>bis</sup>) | eingefügt | - |
+| 23.06.2004 | 01.08.2005 | § 45<sup>bis</sup> Abs. 3 | geändert | - |
+| 23.06.2004 | 01.01.2005 | § 47 Abs. 3 | geändert | - |
+| 23.06.2004 | 01.01.2005 | § 47 Abs. 4 | geändert | - |
+| 23.06.2004 | 01.01.2005 | § 48 Abs. 1 | geändert | - |
+| 23.06.2004 | 01.08.2005 | § 50<sup>bis</sup> Abs. 3 | eingefügt | - |
+| 23.06.2004 | 01.08.2005 | § 53 Abs. 1<sup>bis</sup> | eingefügt | - |
+| 28.06.2006 | 01.01.2007 | § 23 Abs. 4 | geändert | - |
+| 28.06.2006 | 01.01.2007 | § 50<sup>quater</sup> | eingefügt | - |
+| 31.01.2007 | 25.05.2007 | § 2 Abs. 6 | aufgehoben | - |
+| 31.01.2007 | 25.05.2007 | § 19 Abs. 3 | geändert | - |
+| 31.01.2007 | 25.05.2007 | § 22 | eingefügt | - |
+| 31.01.2007 | 25.05.2007 | § 23 | Sachüberschrift geändert | - |
+| 31.01.2007 | 25.05.2007 | § 39 Abs. 4 | geändert | - |
+| 31.01.2007 | 25.05.2007 | § 43 | totalrevidiert | - |
+| 31.01.2007 | 25.05.2007 | § 44 | totalrevidiert | - |
+| 31.01.2007 | 25.05.2007 | § 45 Abs. 4 | geändert | - |
+| 31.01.2007 | 25.05.2007 | § 45 Abs. 5 | eingefügt | - |
+| 31.01.2007 | 25.05.2007 | § 46 Abs. 2 | geändert | - |
+| 29.10.2008 | 01.01.2009 | § 53 Abs. 1 | geändert | - |
+| 29.10.2008 | 01.01.2009 | § 53 Abs. 2 | geändert | - |
+| 22.03.2011 | 01.09.2011 | § 26 | Sachüberschrift geändert | GS 9, 2011 |
+| 22.03.2011 | 01.09.2011 | § 26 Abs. 1 | geändert | GS 9, 2011 |
+| 22.03.2011 | 01.09.2011 | § 26<sup>bis</sup> | eingefügt | GS 9, 2011 |
+| 22.03.2011 | 01.09.2011 | § 27 Abs. 1 | geändert | GS 9, 2011 |
+| 22.03.2011 | 01.09.2011 | § 27 Abs. 2 | aufgehoben | GS 9, 2011 |
+| 24.01.2012 | 01.08.2012 | § 3 Abs. 1 | geändert | GS 2012, 5 |
+| 03.07.2013 | 01.01.2014 | § 47 Abs. 3 | geändert | GS 2013, 29 |
+| 18.03.2014 | 01.07.2014 | § 43 Abs. 1 | geändert | GS 2014, 12 |
+| 08.12.2015 | 01.01.2016 | § 45 Abs. 5 | aufgehoben | GS 2015, 58 |
+| 27.01.2016 | 01.06.2016 | § 47 | Sachüberschrift geändert | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47 Abs. 1 | geändert | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47 Abs. 2 | geändert | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47 Abs. 3 | geändert | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47 Abs. 4 | aufgehoben | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47 Abs. 5 | aufgehoben | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47 Abs. 6 | aufgehoben | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>bis</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>ter</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>quater</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>quinquies</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>sexies</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>septies</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>octies</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>novies</sup> | eingefügt | GS 2016, 3 |
+| 09.05.2017 | 01.10.2017 | § 2<sup>bis</sup> | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 19 Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.07.2018 | § 26 Abs. 2<sup>bis</sup> | eingefügt | GS 2017, 18 |
+| 09.05.2017 | 01.07.2018 | § 27 Abs. 4, a) | geändert | GS 2017, 18 |
+| 09.05.2017 | 01.07.2018 | § 27 Abs. 4, c) | geändert | GS 2017, 18 |
+| 09.05.2017 | 01.07.2018 | § 27 Abs. 4, d) | eingefügt | GS 2017, 18 |
+| 09.05.2017 | 01.10.2017 | § 28 Abs. 4, a<sup>ter</sup>) | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 31 Abs. 2 | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 33 Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 33 Abs. 4 | aufgehoben | GS 2017, 19 |
+| 09.05.2017 | 01.07.2018 | Titel 2.3.1. | geändert | GS 2017, 18 |
+| 09.05.2017 | 01.07.2018 | § 35<sup>bis</sup> | eingefügt | GS 2017, 18 |
+| 09.05.2017 | 01.10.2017 | § 36 Abs. 2 | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 39 Abs. 4<sup>bis</sup> | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 45 Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 45<sup>bis</sup> Abs. 1 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 46 | Sachüberschrift geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 46 Abs. 1 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 46 Abs. 2 | aufgehoben | GS 2017, 19 |
+| 09.05.2017 | 01.07.2018 | § 47 Abs. 2 | geändert | GS 2017, 18 |
+| 09.05.2017 | 01.10.2017 | § 47 Abs. 3 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 47<sup>bis</sup> Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 47<sup>quater</sup> Abs. 1 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 48 Abs. 1 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 48 Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 49 Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 50 Abs. 1 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 50<sup>bis</sup> Abs. 4 | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 50<sup>ter</sup> Abs. 4 | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 50<sup>quater</sup> Abs. 3 | eingefügt | GS 2017, 19 |
+| 19.12.2018 | 01.06.2019 | § 28 Abs. 4, a) | geändert | GS 2018, 36 |
+| 19.03.2024 | 01.08.2025 | § 26<sup>bis</sup> Abs. 1, b), 2. | aufgehoben | GS 2024, 6 |
+| 19.03.2024 | 01.08.2025 | § 28 Abs. 4, a) | geändert | GS 2024, 6 |
+| 20.03.2024 | 01.01.2025 | § 19 Abs. 3 | geändert | GS 2024, 8 |
+| 20.03.2024 | 01.01.2025 | § 39 Abs. 4 | geändert | GS 2024, 8 |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.09.1992 | 01.08.1993 | Erstfassung | GS 92, 594 |
+| § 2 Abs. 1 | 12.05.2004 | 01.01.2006 | geändert | - |
+| § 2 Abs. 3 | 12.05.2004 | 01.01.2006 | geändert | - |
+| § 2 Abs. 6 | 31.01.2007 | 25.05.2007 | aufgehoben | - |
+| § 2<sup>bis</sup> | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
+| § 3 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 7 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 7 Abs. 3 | 08.11.2000 | 01.08.2001 | eingefügt | - |
+| § 8 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 10 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 11 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 13 | 23.06.2004 | 01.01.2005 | totalrevidiert | - |
+| § 14 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 15 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 16 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 17 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
+| § 18 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 18 Abs. 4 | 23.06.2004 | 01.01.2005 | geändert | - |
+| § 18<sup>bis</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
+| § 18<sup>bis</sup> Abs. 3 | 23.06.2004 | 01.01.2005 | aufgehoben | - |
+| § 19 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 19 Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 19 Abs. 3 | 31.01.2007 | 25.05.2007 | geändert | - |
+| § 19 Abs. 3 | 20.03.2024 | 01.01.2025 | geändert | GS 2024, 8 |
+| § 19 Abs. 4 | 23.06.2004 | 01.08.2005 | eingefügt | - |
+| § 20 | 08.11.2000 | 01.08.2001 | Sachüberschrift geändert | - |
+| § 21 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
+| § 22 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
+| § 22 | 31.01.2007 | 25.05.2007 | eingefügt | - |
+| § 23 | 31.01.2007 | 25.05.2007 | Sachüberschrift geändert | - |
+| § 23 Abs. 4 | 28.06.2006 | 01.01.2007 | geändert | - |
+| Titel 2.2. | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 24 | 23.06.2004 | 01.01.2005 | totalrevidiert | - |
+| § 25 | 23.06.2004 | 01.01.2005 | aufgehoben | - |
+| § 26 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 26 | 22.03.2011 | 01.09.2011 | Sachüberschrift geändert | GS 9, 2011 |
+| § 26 Abs. 1 | 22.03.2011 | 01.09.2011 | geändert | GS 9, 2011 |
+| § 26 Abs. 2<sup>bis</sup> | 09.05.2017 | 01.07.2018 | eingefügt | GS 2017, 18 |
+| § 26<sup>bis</sup> | 22.03.2011 | 01.09.2011 | eingefügt | GS 9, 2011 |
+| § 26<sup>bis</sup> Abs. 1, b), 2. | 19.03.2024 | 01.08.2025 | aufgehoben | GS 2024, 6 |
+| § 27 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 27 Abs. 1 | 22.03.2011 | 01.09.2011 | geändert | GS 9, 2011 |
+| § 27 Abs. 2 | 22.03.2011 | 01.09.2011 | aufgehoben | GS 9, 2011 |
+| § 27 Abs. 4, a) | 09.05.2017 | 01.07.2018 | geändert | GS 2017, 18 |
+| § 27 Abs. 4, c) | 09.05.2017 | 01.07.2018 | geändert | GS 2017, 18 |
+| § 27 Abs. 4, d) | 09.05.2017 | 01.07.2018 | eingefügt | GS 2017, 18 |
+| § 27<sup>bis</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
+| § 27<sup>ter</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
+| § 28 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 28 Abs. 4, a) | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 28 Abs. 4, a) | 19.03.2024 | 01.08.2025 | geändert | GS 2024, 6 |
+| § 28 Abs. 4, a<sup>bis</sup>) | 23.06.2004 | 01.08.2005 | eingefügt | - |
+| § 28 Abs. 4, a<sup>ter</sup>) | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
+| § 29 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 30 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 31 | 21.02.2001 | 01.01.2005 | totalrevidiert | - |
+| § 31 Abs. 2 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
+| § 32 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 33 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 33 Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 33 Abs. 4 | 09.05.2017 | 01.10.2017 | aufgehoben | GS 2017, 19 |
+| Titel 2.3.1. | 09.05.2017 | 01.07.2018 | geändert | GS 2017, 18 |
+| § 34 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
+| § 35 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 35<sup>bis</sup> | 09.05.2017 | 01.07.2018 | eingefügt | GS 2017, 18 |
+| § 36 | 21.02.2001 | 01.01.2004 | totalrevidiert | - |
+| § 36 Abs. 2 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
+| § 37 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 38 Abs. 4 | 21.02.2001 | 01.01.2005 | eingefügt | - |
+| § 39 Abs. 4 | 31.01.2007 | 25.05.2007 | geändert | - |
+| § 39 Abs. 4 | 20.03.2024 | 01.01.2025 | geändert | GS 2024, 8 |
+| § 39 Abs. 4<sup>bis</sup> | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
+| § 42 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 43 | 31.01.2007 | 25.05.2007 | totalrevidiert | - |
+| § 43 Abs. 1 | 18.03.2014 | 01.07.2014 | geändert | GS 2014, 12 |
+| § 44 | 31.01.2007 | 25.05.2007 | totalrevidiert | - |
+| § 45 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
+| § 45 Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 45 Abs. 4 | 31.01.2007 | 25.05.2007 | geändert | - |
+| § 45 Abs. 5 | 31.01.2007 | 25.05.2007 | eingefügt | - |
+| § 45 Abs. 5 | 08.12.2015 | 01.01.2016 | aufgehoben | GS 2015, 58 |
+| § 45<sup>bis</sup> | 21.02.2001 | 01.08.2001 | eingefügt | - |
+| § 45<sup>bis</sup> Abs. 1 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 45<sup>bis</sup> Abs. 3 | 23.06.2004 | 01.08.2005 | geändert | - |
+| § 45<sup>bis</sup> Abs. 4 | 19.06.2002 | 01.07.2002 | geändert | - |
+| § 45<sup>ter</sup> | 21.02.2001 | 01.01.2003 | eingefügt | - |
+| § 45<sup>quater</sup> | 21.02.2001 | 01.01.2005 | eingefügt | - |
+| § 46 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
+| § 46 | 09.05.2017 | 01.10.2017 | Sachüberschrift geändert | GS 2017, 19 |
+| § 46 Abs. 1 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 46 Abs. 2 | 31.01.2007 | 25.05.2007 | geändert | - |
+| § 46 Abs. 2 | 09.05.2017 | 01.10.2017 | aufgehoben | GS 2017, 19 |
+| § 47 | 27.01.2016 | 01.06.2016 | Sachüberschrift geändert | GS 2016, 3 |
+| § 47 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 47 Abs. 1 | 27.01.2016 | 01.06.2016 | geändert | GS 2016, 3 |
+| § 47 Abs. 2 | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 47 Abs. 2 | 27.01.2016 | 01.06.2016 | geändert | GS 2016, 3 |
+| § 47 Abs. 2 | 09.05.2017 | 01.07.2018 | geändert | GS 2017, 18 |
+| § 47 Abs. 3 | 23.06.2004 | 01.01.2005 | geändert | - |
+| § 47 Abs. 3 | 03.07.2013 | 01.01.2014 | geändert | GS 2013, 29 |
+| § 47 Abs. 3 | 27.01.2016 | 01.06.2016 | geändert | GS 2016, 3 |
+| § 47 Abs. 3 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 47 Abs. 4 | 23.06.2004 | 01.01.2005 | geändert | - |
+| § 47 Abs. 4 | 27.01.2016 | 01.06.2016 | aufgehoben | GS 2016, 3 |
+| § 47 Abs. 5 | 27.01.2016 | 01.06.2016 | aufgehoben | GS 2016, 3 |
+| § 47 Abs. 6 | 27.01.2016 | 01.06.2016 | aufgehoben | GS 2016, 3 |
+| § 47<sup>bis</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>bis</sup> Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 47<sup>ter</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>quater</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>quater</sup> Abs. 1 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 47<sup>quinquies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>sexies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>septies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>octies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>novies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 48 Abs. 1 | 23.06.2004 | 01.01.2005 | geändert | - |
+| § 48 Abs. 1 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 48 Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 49 Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 50 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
+| § 50 Abs. 1 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 50<sup>bis</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
+| § 50<sup>bis</sup> Abs. 3 | 23.06.2004 | 01.08.2005 | eingefügt | - |
+| § 50<sup>bis</sup> Abs. 4 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
+| § 50<sup>ter</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
+| § 50<sup>ter</sup> Abs. 4 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
+| § 50<sup>quater</sup> | 28.06.2006 | 01.01.2007 | eingefügt | - |
+| § 50<sup>quater</sup> Abs. 3 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
+| Titel 2.3.3. | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 51 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 51<sup>bis</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
+| § 53 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 53 Abs. 1 | 29.10.2008 | 01.01.2009 | geändert | - |
+| § 53 Abs. 1<sup>bis</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
+| § 53 Abs. 2 | 29.10.2008 | 01.01.2009 | geändert | - |
+| § 54 | 21.02.2001 | 01.01.2005 | totalrevidiert | - |
+| § 55 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
+| § 57 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
+
+[^1]: BGS 125.12.
+[^2]: Gesetz über die Kantonsschule Solothurn (BGS 414.111); Gesetz über die Berufsbildung und die Erwachsenenbildung (BGS 416.111).
+[^3]: BGS 511.11.
+[^4]: SR 831.40.
+[^5]: BGS 115.1.
+[^6]: BGS 114.1.
+[^7]: GS 75, 337; 80, 102; 82, 138; 85, 138.
+[^8]: GS 64, 484; 77, 61.
