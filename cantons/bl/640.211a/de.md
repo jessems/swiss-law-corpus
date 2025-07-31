@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "640.211a"
-title: "Reglement betreffend Durchführung der Leistungstests (Check P3, P6, S2 und S3) für die Volksschule Basel-Landschaft"
+title: "Reglement betreffend Durchführung der Leistungstests (Check P3, P5, S2 und S3) für die Volksschule Basel-Landschaft"
 lang: "de"
-version: "2016-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.211a/versions/4511/show_as_json"
+version: "2025-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.211a/versions/4512/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35212"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement betreffend Durchführung der Leistungstests (Check P3, P5, S2 und S3) für die Volksschule Basel-Landschaft
 
-Vom 25.08.2016 (Stand 01.08.2016)
+Vom 25.08.2016 (Stand 01.08.2025)
 
 Die Bildungs-, Kultur- und Sportdirektion des Kantons Basel-Landschaft,
 
@@ -128,6 +128,10 @@ beschliesst:
 
 <sup>5</sup> Die Herausgabe von Ergebnissen an andere Personen oder Stellen ist untersagt.
 
+###### § 10a \* Amt für Daten und Statistik
+
+<sup>1</sup> Das Amt für Daten und Statistik erhält die für die Erstellung der Statistik der Checks in der Volksschule erforderlichen Daten.
+
 ###### § 11 Information der Öffentlichkeit
 
 <sup>1</sup> Die Bildungs-, Kultur- und Sportdirektion informiert die Öffentlichkeit über das kantonale Ergebnis (Durchschnitt) mit Angabe des 4-kantonalen Durchschnitts aller Lernenden.
@@ -149,12 +153,14 @@ GS 2025.045
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 25.08.2016 | 01.08.2016 | Erlass | Erstfassung | GS 2025.045 |
+| 27.08.2025 | 01.08.2025 | § 10a | eingefügt | GS 2025.048 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 25.08.2016 | 01.08.2016 | Erstfassung | GS 2025.045 |
+| § 10a | 27.08.2025 | 01.08.2025 | eingefügt | GS 2025.048 |
 
 [^1]: SGS 640.21
 [^2]: Der BRNW setzt sich zusammen aus den 4 Kantonen Solothurn, Basel-Stadt, Basel-Landschaft und Aargau, siehe auch https://www.bildungsraum-nw.ch/bildungsraum_nordwestschweiz.
