@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/131/versions/3452/show_as_json"
+version: "2025-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/131/versions/4303/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3217"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Geschäftsführung des Landrats
 
 (Landratsgesetz)
 
-Vom 21.11.1994 (Stand 01.01.2023)
+Vom 21.11.1994 (Stand 01.08.2025)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -640,9 +640,22 @@ beschliesst[^2]:
 
 <sup>2</sup> Der Landrat kann der Geschäftsprüfungskommission weitere Aufgaben übertragen.
 
-<sup>3</sup> Die Geschäftsprüfungskommission kann vom Regierungsrat, vom Kantonsgericht, von der Ombudsperson und von der Aufsichtsstelle Datenschutz besondere Berichte anfordern. \*
+<sup>3</sup> Die Geschäftsprüfungskommission: \*
 
-<sup>4</sup> Die Geschäftsprüfungskommission kann jederzeit von allen Behörden und Amtsstellen Auskünfte und Einsicht in die Akten verlangen.
+- a. \* kann vom Regierungsrat, vom Kantonsgericht, von der Landeskanzlei, von der Ombudsstelle, von der Finanzkontrolle und von der Aufsichtsstelle Datenschutz besondere Berichte anfordern;
+- b. \* kann direkt von allen Behörden und Amtsstellen mündliche oder schriftliche Auskünfte einholen sowie Akten einverlangen oder einsehen;
+- c. \* kann Personen, die bei Behörden nach Bst. a tätig sind, auch nach dem Ausscheiden aus dem Dienstverhältnis, befragen und von ihnen Informationen entgegennehmen sowie mündliche oder schriftliche Auskünfte einholen;
+- d. \* orientiert die Direktionsvorsteherin oder den Direktionsvorsteher, das Präsidium des Kantonsgerichts, die Landschreiberin oder den Landschreiber, die Ombudsperson, die Vorsteherin oder den Vorsteher der Finanzkontrolle oder die Leitung der Aufsichtsstelle Datenschutz rechtzeitig über ihre diesbezüglichen Tätigkeiten;
+- e. \* informiert die Betroffenen über ihre Rechte und Pflichten.
+
+<sup>3<sup>bis</sup></sup> Befragte Personen: \*
+
+- a. sind verpflichtet, der Geschäftsprüfungskommission über Wahrnehmungen, die sie in Ausübung ihrer Arbeit gemacht haben, vollständig Auskunft zu erteilen und ihr alle Akten zu nennen, die den Gegenstand der Untersuchung betreffen;
+- b. können auf Aussagen verzichten, die sie strafrechtlich belasten könnten;
+- c. dürfen aufgrund ihrer Äusserungen gegenüber der Geschäftsprüfungskommission keine Nachteile erleiden;
+- d. können sich von einer vorgesetzten Stelle zur Befragung durch die Geschäftsprüfungskommission begleiten lassen.
+
+<sup>4</sup> Führt die Geschäftsprüfungskommission Untersuchungen gemäss Abs. 1 Bst. c durch, so ist § 68 analog anwendbar. \*
 
 <sup>5</sup> Der Landrat legt die Mitgliederzahl in der Geschäftsordnung fest.
 
@@ -679,7 +692,7 @@ beschliesst[^2]:
 
 <sup>3</sup> Der Landrat kann der Finanzkommission weitere Aufgaben übertragen.
 
-<sup>4</sup> Die Finanzkommission kann jederzeit von allen Behörden und Amtsstellen Auskünfte und Einsicht in die Akten verlangen.
+<sup>4</sup> Die Finanzkommission hat die gleichen Auskunfts- und Einsichtsrechte wie die Geschäftsprüfungskommission (§ 61 Abst. 3, 3<sup>bis</sup> und 4). \*
 
 <sup>5</sup> Der Landrat legt die Mitgliederzahl in der Geschäftsordnung fest.
 
@@ -706,7 +719,7 @@ beschliesst[^2]:
 - d. Sachverständige beiziehen;
 - e. Augenscheine durchführen.
 
-<sup>3</sup> Die befragten Personen sind verpflichtet, der PUK über Wahrnehmungen, die sie kraft ihres Amts oder in Ausübung ihres Dienstes gemacht haben, vollständig Auskunft zu erteilen und ihr alle Akten zu nennen, die den Gegenstand der Untersuchung betreffen.
+<sup>3</sup> Die befragten Personen sind verpflichtet, der PUK über Wahrnehmungen, die sie kraft ihres Amts oder in Ausübung ihres Diensts gemacht haben, vollständig Auskunft zu erteilen und ihr alle Akten zu nennen, die den Gegenstand der Untersuchung betreffen. Ihnen dürfen aufgrund ihrer Äusserungen gegenüber der PUK keine Nachteile erwachsen. \*
 
 ###### § 65 Die Stellung der unmittelbar betroffenen Personen, des Regierungsrats, des Kantonsgerichts, der Ombudsperson und der Aufsichtsstelle Datenschutz \*
 
@@ -780,7 +793,7 @@ GS 32.58
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13514)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/24275)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -955,6 +968,16 @@ GS 32.58
 | 30.06.2022 | 01.01.2023 | § 59 Abs. 2, Bst. e. | eingefügt | GS 2022.088 |
 | 30.06.2022 | 01.01.2023 | § 59 Abs. 3 | geändert | GS 2022.088 |
 | 30.06.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.088 |
+| 27.03.2025 | 01.08.2025 | § 61 Abs. 3 | geändert | GS 2025.034 |
+| 27.03.2025 | 01.08.2025 | § 61 Abs. 3, Bst. a. | eingefügt | GS 2025.034 |
+| 27.03.2025 | 01.08.2025 | § 61 Abs. 3, Bst. b. | eingefügt | GS 2025.034 |
+| 27.03.2025 | 01.08.2025 | § 61 Abs. 3, Bst. c. | eingefügt | GS 2025.034 |
+| 27.03.2025 | 01.08.2025 | § 61 Abs. 3, Bst. d. | eingefügt | GS 2025.034 |
+| 27.03.2025 | 01.08.2025 | § 61 Abs. 3, Bst. e. | eingefügt | GS 2025.034 |
+| 27.03.2025 | 01.08.2025 | § 61 Abs. 3<sup>bis</sup> | eingefügt | GS 2025.034 |
+| 27.03.2025 | 01.08.2025 | § 61 Abs. 4 | geändert | GS 2025.034 |
+| 27.03.2025 | 01.08.2025 | § 62 Abs. 4 | geändert | GS 2025.034 |
+| 27.03.2025 | 01.08.2025 | § 64 Abs. 3 | geändert | GS 2025.034 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1096,6 +1119,14 @@ GS 32.58
 | § 61 Abs. 1, Bst. b. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 61 Abs. 3 | 10.02.2011 | 01.01.2013 | geändert | wg. GS 37.1165 |
 | § 61 Abs. 3 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
+| § 61 Abs. 3 | 27.03.2025 | 01.08.2025 | geändert | GS 2025.034 |
+| § 61 Abs. 3, Bst. a. | 27.03.2025 | 01.08.2025 | eingefügt | GS 2025.034 |
+| § 61 Abs. 3, Bst. b. | 27.03.2025 | 01.08.2025 | eingefügt | GS 2025.034 |
+| § 61 Abs. 3, Bst. c. | 27.03.2025 | 01.08.2025 | eingefügt | GS 2025.034 |
+| § 61 Abs. 3, Bst. d. | 27.03.2025 | 01.08.2025 | eingefügt | GS 2025.034 |
+| § 61 Abs. 3, Bst. e. | 27.03.2025 | 01.08.2025 | eingefügt | GS 2025.034 |
+| § 61 Abs. 3<sup>bis</sup> | 27.03.2025 | 01.08.2025 | eingefügt | GS 2025.034 |
+| § 61 Abs. 4 | 27.03.2025 | 01.08.2025 | geändert | GS 2025.034 |
 | § 61a | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
 | § 62 Abs. 1, Bst. a. | 28.10.2010 | 01.07.2011 | geändert | GS 37.382 |
 | § 62 Abs. 1, Bst. a. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
@@ -1105,9 +1136,11 @@ GS 32.58
 | § 62 Abs. 1, Bst. e. | 15.06.2017 | 01.01.2018 | geändert | GS 2017.077 |
 | § 62 Abs. 1, Bst. f. | 15.06.2017 | 01.01.2018 | eingefügt | GS 2017.077 |
 | § 62 Abs. 2, Bst. c. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
+| § 62 Abs. 4 | 27.03.2025 | 01.08.2025 | geändert | GS 2025.034 |
 | § 64 Abs. 1 | 22.02.2001 | 01.04.2002 | geändert | GS 34.181 |
 | § 64 Abs. 2, Bst. b. | 10.02.2011 | 01.01.2013 | geändert | GS 37.1165 |
 | § 64 Abs. 2, Bst. b. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
+| § 64 Abs. 3 | 27.03.2025 | 01.08.2025 | geändert | GS 2025.034 |
 | § 65 | 10.02.2011 | 01.01.2013 | Titel geändert | wg. GS 37.1165 |
 | § 65 | 13.01.2022 | 01.04.2022 | Titel geändert | GS 2022.043 |
 | § 65 Abs. 2, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
