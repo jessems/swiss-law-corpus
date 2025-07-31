@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV)"
 short: "NHV"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20170601/de/xml/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20170601-de-xml-12.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20250801-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Natur- und Heimatschutz
 
 (NHV)
 
-vom 16. Januar 1991 (Stand am 1. Juni 2017)
+vom 16. Januar 1991 (Stand am 1. August 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -40,11 +40,17 @@ Bei der Erfüllung von Bundesaufgaben nach Artikel 2 NHG und bei der Schaffung u
 
 <sup>4</sup> Das BAFU, das BAK und das ASTRA (Abs. 2) sowie die kantonalen Fachstellen für Naturschutz, Heimatschutz und Denkmalpflege (Abs. 3) beurteilen im Rahmen ihrer Mitwirkung, ob nach Artikel 7 NHG ein Gutachten der zuständigen Fachkommission des Bundes (Art. 23 Abs. 2) notwendig ist.[^13]
 
-###### Art. 3[^14]
+###### Art. 3[^14] Kulturdenkmäler
 
-# 2. Abschnitt: Unterstützung von Naturschutz, Heimatschutz und Denkmalpflege durch den Bund[^15]
+Als Kulturdenkmäler nach Artikel 12 Absatz 1<sup>bis</sup> Buchstabe a NHG gelten:
 
-###### Art. 4[^16] Globale Finanzhilfen
+- a. Kulturgüter nach Artikel 1 Absatz 1 Buchstaben a und b der Verordnung vom 29. Oktober 2014[^15] über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen;
+- b. Kulturdenkmäler von nationaler oder regionaler Bedeutung, die in anderen Inventaren als dem Bundesinventar der schützenswerten Ortsbilder der Schweiz von nationaler Bedeutung verzeichnet sind, die der Bund gestützt auf das NHG erstellt und führt;
+- c. Kulturdenkmäler von nationaler oder regionaler Bedeutung, für die Bundesbeiträge im Sinne von Artikel 13 NHG zugesprochen wurden.
+
+# 2. Abschnitt: Unterstützung von Naturschutz, Heimatschutz und Denkmalpflege durch den Bund[^16]
+
+###### Art. 4[^17] Globale Finanzhilfen
 
 <sup>1</sup> Finanzhilfen für Massnahmen zur Erhaltung von schützenswerten Objekten nach Artikel 13 NHG werden in der Regel auf der Grundlage einer Programmvereinbarung global gewährt.
 
@@ -61,7 +67,7 @@ Gegenstand der Programmvereinbarung sind insbesondere:
 
 <sup>4</sup> Das BAFU, das BAK und das ASTRA erlassen Richtlinien über das Vorgehen bei Programmvereinbarungen sowie über die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
 
-###### Art. 4a[^17] Finanzhilfen im Einzelfall
+###### Art. 4a[^18] Finanzhilfen im Einzelfall
 
 <sup>1</sup>
 
@@ -75,7 +81,7 @@ Ausnahmsweise können Finanzhilfen einzeln gewährt werden, wenn die Massnahmen:
 
 <sup>3</sup> Das BAFU, das BAK und das ASTRA erlassen Richtlinien über das Vorgehen bei der Gewährung von Finanzhilfen im Einzelfall sowie über die Angaben und Unterlagen zum Gesuch.
 
-###### Art. 4b[^18] Gesuch
+###### Art. 4b[^19] Gesuch
 
 <sup>1</sup> Der Kanton reicht das Gesuch um Finanzhilfen beim BAFU, BAK oder ASTRA ein.
 
@@ -87,7 +93,7 @@ Das Gesuch um eine globale Finanzhilfe muss Angaben enthalten über:
 - b. die zur Zielerreichung voraussichtlich notwendigen Massnahmen und deren Durchführung;
 - c. die Wirksamkeit der Massnahmen.
 
-###### Art. 5[^19] Beitragsbemessung
+###### Art. 5[^20] Beitragsbemessung
 
 <sup>1</sup>
 
@@ -110,7 +116,7 @@ In den Bereichen Denkmalpflege, Archäologie, Ortsbildschutz und Schutz der hist
 
 <sup>4</sup> Ausnahmsweise kann der Prozentsatz nach Absatz 3 bis auf höchstens 45 Prozent erhöht werden, wenn nachgewiesen wird, dass die unerlässlichen Massnahmen andernfalls nicht finanziert werden können.
 
-###### Art. 6[^20] Beitragsberechtigte Aufwendungen
+###### Art. 6[^21] Beitragsberechtigte Aufwendungen
 
 Beitragsberechtigt sind nur Aufwendungen, die tatsächlich entstanden und für die zweckmässige Erfüllung der Massnahmen erforderlich sind.
 
@@ -123,34 +129,34 @@ Die Zusicherung einer Finanzhilfe für ein Objekt kann insbesondere mit den Aufl
 - a. es dauernd oder für eine bestimmte Zeit unter Schutz gestellt wird;
 - b. es in einem dem Beitragszweck entsprechenden Zustand erhalten wird und Änderungen des Zustandes der Zustimmung des BAFU, des BAK oder des ASTRA bedürfen;
 - c. der Beitragsempfänger periodisch über dessen Zustand Bericht erstattet;
-- d.[^21] einer vom BAFU, dem BAK oder dem ASTRA bezeichneten Person während der Ausführung von Arbeiten am Objekt jede gewünschte Einsicht gewährt wird;
-- e.[^22] …
-- f.[^23] alle verlangten Berichte, zeichnerischen und fotografischen Aufnahmen dem BAFU, dem BAK oder dem ASTRA kostenlos überlassen werden;
-- g.[^24] am Objekt eine dauerhafte Inschrift über die Mithilfe und den Schutz des Bundes angebracht wird;
+- d.[^22] einer vom BAFU, dem BAK oder dem ASTRA bezeichneten Person während der Ausführung von Arbeiten am Objekt jede gewünschte Einsicht gewährt wird;
+- e.[^23] …
+- f.[^24] alle verlangten Berichte, zeichnerischen und fotografischen Aufnahmen dem BAFU, dem BAK oder dem ASTRA kostenlos überlassen werden;
+- g.[^25] am Objekt eine dauerhafte Inschrift über die Mithilfe und den Schutz des Bundes angebracht wird;
 - h. die nötigen Unterhaltsarbeiten ausgeführt werden;
 - i. Handänderungen oder andere rechtliche Veränderungen dem BAFU, dem BAK oder dem ASTRA sofort zu melden sind;
 - k. sein Zustand überwacht werden darf;
 - l. es in einem mit seiner Zweckbestimmung vereinbaren Masse für die Allgemeinheit zugänglich gemacht wird.
 
-<sup>2</sup> Das BAFU, das BAK und das ASTRA können auf die Ablieferung einer Dokumentation nach Absatz 1 Buchstabe f verzichten, wenn eine sachgerechte Archivierung und die Zugänglichkeit beim Kanton gewährleistet sind.[^25]
+<sup>2</sup> Das BAFU, das BAK und das ASTRA können auf die Ablieferung einer Dokumentation nach Absatz 1 Buchstabe f verzichten, wenn eine sachgerechte Archivierung und die Zugänglichkeit beim Kanton gewährleistet sind.[^26]
 
-###### Art. 8[^26] Ausnahmen von der Anmerkungspflicht
+###### Art. 8[^27] Ausnahmen von der Anmerkungspflicht
 
 In der Zusicherung entbinden das BAFU, das BAK oder das ASTRA die Grundeigentümerin oder den Grundeigentümer von der Anmerkungspflicht, falls die Schutz- und Unterhaltsmassnahmen auf andere Weise gleichwertig abgesichert werden. Sie berücksichtigen dabei die Bedeutung des Objekts, seine potentielle Gefährdung sowie die vorhandenen kantonalen rechtlichen Schutzmöglichkeiten.
 
-###### Art. 9[^27] Kompetenz zur Beitragsgewährung[^28]
+###### Art. 9[^28] Kompetenz zur Beitragsgewährung[^29]
 
-<sup>1</sup> Für die Gewährung der Finanzhilfen ist das BAFU, das BAK oder das ASTRA zuständig.[^29]
+<sup>1</sup> Für die Gewährung der Finanzhilfen ist das BAFU, das BAK oder das ASTRA zuständig.[^30]
 
 <sup>2</sup> Diese Bestimmung gilt auch für die Artikel 14, 14*a* und, soweit es sich nicht um die Einleitung eines Enteignungsverfahrens handelt, 15 NHG.
 
-###### Art. 10[^30] Auszahlung
+###### Art. 10[^31] Auszahlung
 
 <sup>1</sup> Globale Finanzhilfen werden in Tranchen ausbezahlt.
 
 <sup>2</sup> Finanzhilfen im Einzelfall werden aufgrund der von der kantonalen Fachstelle geprüften und genehmigten Abrechnungen ausbezahlt.
 
-###### Art. 10a[^31] Berichterstattung und Kontrolle
+###### Art. 10a[^32] Berichterstattung und Kontrolle
 
 <sup>1</sup> Der Kanton erstattet dem BAFU, dem BAK oder dem ASTRA jährlich Bericht über die Verwendung der globalen Finanzhilfen.
 
@@ -161,7 +167,7 @@ Das BAFU, das BAK oder das ASTRA kontrolliert stichprobenweise:
 - a. die Ausführung einzelner Massnahmen gemäss Programmvereinbarung, Verfügung oder Vertrag;
 - b. die Verwendung der ausbezahlten Beiträge.
 
-###### Art. 11[^32] Mangelhafte Erfüllung
+###### Art. 11[^33] Mangelhafte Erfüllung
 
 <sup>1</sup>
 
@@ -172,20 +178,20 @@ Bei globalen Finanzhilfen hält das BAFU, das BAK oder das ASTRA die Tranchenzah
 
 <sup>2</sup> Stellt sich bei globalen Finanzhilfen nach der Programmdauer heraus, dass die Leistung mangelhaft ist, so verlangt das BAFU, das BAK oder das ASTRA vom Kanton Nachbesserung; es setzt ihm dafür eine angemessene Frist.
 
-<sup>3</sup> Die Rechtsfolgen von Leistungsstörungen bei zugesicherten Finanzhilfen im Einzelfall und die Rückforderung bereits ausbezahlter Finanzhilfen richten sich nach Artikel 28 des Subventionsgesetzes vom 5. Oktober 1990[^33].
+<sup>3</sup> Die Rechtsfolgen von Leistungsstörungen bei zugesicherten Finanzhilfen im Einzelfall und die Rückforderung bereits ausbezahlter Finanzhilfen richten sich nach Artikel 28 des Subventionsgesetzes vom 5. Oktober 1990[^34].
 
-###### Art. 12 Beiträge an Organisationen[^34]
+###### Art. 12 Beiträge an Organisationen[^35]
 
-<sup>1</sup> Organisationen des Naturschutzes, des Heimatschutzes und der Denkmalpflege von gesamtschweizerischer Bedeutung, die Anspruch auf eine Finanzhilfe nach Artikel 14 NHG erheben, haben dem BAFU, dem BAK oder dem ASTRA ein begründetes Gesuch einzureichen.[^35] Dem Gesuch sind detaillierte Unterlagen (Rechnungen und Berichte) über die Tätigkeit der Vereinigung beizulegen, aus denen ersichtlich ist, in welchem Masse beitragsberechtigte Leistungen im öffentlichen Interesse erbracht werden.
+<sup>1</sup> Organisationen des Naturschutzes, des Heimatschutzes und der Denkmalpflege von gesamtschweizerischer Bedeutung, die Anspruch auf eine Finanzhilfe nach Artikel 14 NHG erheben, haben dem BAFU, dem BAK oder dem ASTRA ein begründetes Gesuch einzureichen.[^36] Dem Gesuch sind detaillierte Unterlagen (Rechnungen und Berichte) über die Tätigkeit der Vereinigung beizulegen, aus denen ersichtlich ist, in welchem Masse beitragsberechtigte Leistungen im öffentlichen Interesse erbracht werden.
 
 <sup>2</sup>
 
 Finanzhilfen für Tätigkeiten, die im gesamtschweizerischen Interesse liegen, können auch ausgerichtet werden an:
 
 - a. internationale Organisationen für Naturschutz, Heimatschutz und Denkmalpflege;
-- b. Sekretariate internationaler Übereinkommen für Naturschutz, Heimatschutz und Denkmalpflege.[^36]
+- b. Sekretariate internationaler Übereinkommen für Naturschutz, Heimatschutz und Denkmalpflege.[^37]
 
-###### Art. 12a[^37] Forschung, Ausbildung, Öffentlichkeitsarbeit
+###### Art. 12a[^38] Forschung, Ausbildung, Öffentlichkeitsarbeit
 
 <sup>1</sup> Gesuche um Finanzhilfen nach Artikel 14*a* Absatz 1 NHG sind dem BAFU, dem BAK oder dem ASTRA einzureichen.
 
@@ -195,11 +201,11 @@ Finanzhilfen für Tätigkeiten, die im gesamtschweizerischen Interesse liegen, k
 
 # 3. Abschnitt: Schutz der einheimischen Pflanzen- und Tierwelt
 
-###### Art. 13[^38] Grundsatz
+###### Art. 13[^39] Grundsatz
 
 Der Schutz der einheimischen Pflanzen und Tiere soll wenn möglich durch angepasste land- und forstwirtschaftliche Nutzung ihrer Lebensräume (Biotope) erreicht werden. Diese Aufgabe erfordert die Zusammenarbeit zwischen den Fachorganen der Land- und Forstwirtschaft, des Natur- und Heimatschutzes, des Umweltschutzes sowie der Raumplanung.
 
-###### Art. 14[^39] Biotopschutz
+###### Art. 14[^40] Biotopschutz
 
 <sup>1</sup> Der Biotopschutz soll insbesondere zusammen mit dem ökologischen Ausgleich (Art. 15) und den Artenschutzbestimmungen (Art. 20) den Fortbestand der wildlebenden einheimischen Pflanzen- und Tierwelt sicherstellen.
 
@@ -242,7 +248,7 @@ Ein technischer Eingriff, der schützenswerte Biotope beeinträchtigen kann, dar
 
 <sup>1</sup> Der ökologische Ausgleich (Art. 18*b* Abs. 2 NHG) bezweckt insbesondere, isolierte Biotope miteinander zu verbinden, nötigenfalls auch durch die Neuschaffung von Biotopen, die Artenvielfalt zu fördern, eine möglichst naturnahe und schonende Bodennutzung zu erreichen, Natur in den Siedlungsraum einzubinden und das Landschaftsbild zu beleben.
 
-<sup>2</sup> Für Beiträge für besondere ökologische Leistungen in der Landwirtschaft gilt <br>der Begriff Biodiversitätsbeiträge, wie er in der Direktzahlungsverordnung vom 23. Oktober 2013[^40] verwendet wird.[^41]
+<sup>2</sup> Für Beiträge für besondere ökologische Leistungen in der Landwirtschaft gilt <br>der Begriff Biodiversitätsbeiträge, wie er in der Direktzahlungsverordnung vom 23. Oktober 2013[^41] verwendet wird.[^42]
 
 ###### Art. 16 Bezeichnung der Biotope von nationaler Bedeutung
 
@@ -254,9 +260,9 @@ Ein technischer Eingriff, der schützenswerte Biotope beeinträchtigen kann, dar
 
 <sup>1</sup> Für die Biotope von nationaler Bedeutung regeln die Kantone nach Anhören des BAFU die Schutz- und Unterhaltsmassnahmen sowie deren Finanzierung.
 
-<sup>2</sup> und <sup>3</sup> …[^42]
+<sup>2 und <sup>3</sup></sup> …[^43]
 
-###### Art. 18[^43] Abgeltungen für Biotope und den ökologischen Ausgleich
+###### Art. 18[^44] Abgeltungen für Biotope und den ökologischen Ausgleich
 
 <sup>1</sup>
 
@@ -268,15 +274,15 @@ Die Höhe der globalen Abgeltungen für Schutz und Unterhalt der Biotope und fü
 - d. dem Grad der Gefährdung der zu schützenden Objekte;
 - e. der Bedeutung der Massnahmen für die Vernetzung von schützenswerten Biotopen und von Beständen schützenswerter Arten;
 - f. der Qualität der Leistungserbringung;
-- g. der Belastung des Kantons durch den Moorlandschafts- und den Biotopschutz. [^44]
+- g. der Belastung des Kantons durch den Moorlandschafts- und den Biotopschutz. [^45]
 
 <sup>2</sup> Sie wird zwischen dem BAFU und dem betroffenen Kanton ausgehandelt.
 
 <sup>3</sup> Im Übrigen gelten die Artikel 4–4*b* und 6–11.
 
-###### Art. 19[^45] Verhältnis zu den ökologischen Leistungen in der Landwirtschaft
+###### Art. 19[^46] Verhältnis zu den ökologischen Leistungen in der Landwirtschaft
 
-Die Abgeltungen nach Artikel 18 werden um die Beiträge gekürzt, die für die gleiche ökologische Leistung auf der landwirtschaftlichen Nutzfläche oder der Betriebsfläche nach den Artikeln 55–62 der Direktzahlungsverordnung vom 23. Oktober 2013[^46] gewährt werden.
+Die Abgeltungen nach Artikel 18 werden um die Beiträge gekürzt, die für die gleiche ökologische Leistung auf der landwirtschaftlichen Nutzfläche oder der Betriebsfläche nach den Artikeln 55–62 der Direktzahlungsverordnung vom 23. Oktober 2013[^47] gewährt werden.
 
 ###### Art. 20 Artenschutz
 
@@ -284,7 +290,7 @@ Die Abgeltungen nach Artikel 18 werden um die Beiträge gekürzt, die für die g
 
 <sup>2</sup>
 
-Zusätzlich zu den im Bundesgesetz vom 20. Juni 1986[^47] über die Jagd und den Schutz wildlebender Säugetiere und Vögel genannten gelten die wildlebenden Tiere der im Anhang 3 aufgeführten Arten als geschützt. Es ist untersagt, Tiere dieser Arten:
+Zusätzlich zu den im Bundesgesetz vom 20. Juni 1986[^48] über die Jagd und den Schutz wildlebender Säugetiere und Vögel genannten gelten die wildlebenden Tiere der im Anhang 3 aufgeführten Arten als geschützt. Es ist untersagt, Tiere dieser Arten:
 
 - a. zu töten, zu verletzen oder zu fangen, sowie ihre Eier, Larven, Puppen, Nester oder Brutstätten zu beschädigen, zu zerstören oder wegzunehmen;
 - b. lebend oder tot, einschliesslich der Eier, Larven, Puppen oder Nester, mit- zuführen, zu versenden, anzubieten, auszuführen, andern zu überlassen, zu erwerben, in Gewahrsam zu nehmen oder bei solchen Handlungen mitzuwirken.
@@ -296,25 +302,25 @@ Die zuständige Behörde kann zusätzlich zu den Ausnahmebewilligungen nach Arti
 - a. wenn dies der Erhaltung der biologischen Vielfalt dient;
 - b. für technische Eingriffe, die standortgebunden sind und einem überwiegenden Bedürfnis entsprechen. Ihr Verursacher ist zu bestmöglichen Schutz- oder ansonst angemessenen Ersatzmassnahmen zu verpflichten.
 
-<sup>4</sup> Die Kantone regeln nach Anhören des BAFU den angemessenen Schutz der im Anhang 4 aufgeführten Pflanzen- und Tierarten.[^48]
+<sup>4</sup> Die Kantone regeln nach Anhören des BAFU den angemessenen Schutz der im Anhang 4 aufgeführten Pflanzen- und Tierarten.[^49]
 
-<sup>5</sup> Wer gegen die Bestimmungen der Absätze 1 und 2 verstösst, ist strafbar nach Artikel 24*a*NHG.[^49]
+<sup>5</sup> Wer gegen die Bestimmungen der Absätze 1 und 2 verstösst, ist strafbar nach Artikel 24*a*NHG.[^50]
 
 ###### Art. 21 Wiederansiedlung von Pflanzen und Tieren
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) kann im Einvernehmen mit den betroffenen Kantonen die Wiederansiedlung von Arten, Unterarten und Rassen, die in der Schweiz wild lebend nicht mehr vorkommen, bewilligen, sofern:[^50]
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) kann im Einvernehmen mit den betroffenen Kantonen die Wiederansiedlung von Arten, Unterarten und Rassen, die in der Schweiz wild lebend nicht mehr vorkommen, bewilligen, sofern:[^51]
 
 - a. ein genügend grosser artspezifischer Lebensraum vorhanden ist;
 - b. entsprechende rechtliche Vorkehren zum Schutz der Art getroffen sind;
 - c. keine Nachteile für die Erhaltung der Artenvielfalt und ihrer genetischen Eigenart entstehen.
 
-# 3a. Abschnitt: Moore und Moorlandschaften von besonderer Schönheit und<br>von nationaler Bedeutung[^51]
+# 3a. Abschnitt: Moore und Moorlandschaften von besonderer Schönheit und<br>von nationaler Bedeutung[^52]
 
-###### Art. 21a[^52] Schutz der Moore
+###### Art. 21a[^53] Schutz der Moore
 
 Die Bezeichnung der Moore von besonderer Schönheit und von nationaler Bedeutung sowie ihr Schutz und Unterhalt richtet sich nach den Artikeln 16–19.
 
-###### Art. 22[^53] Schutz der Moorlandschaften
+###### Art. 22[^54] Schutz der Moorlandschaften
 
 <sup>1</sup> Die Bezeichnung der Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung sowie die Festlegung der Schutzziele werden in einer besonderen Verordnung (Inventar) geregelt.
 
@@ -327,15 +333,15 @@ Die Höhe der globalen Abgeltungen für Schutz und Unterhalt der Moorlandschafte
 - a. dem Umfang, der Qualität und der Komplexität der Massnahmen;
 - b. dem Grad der Gefährdung der zu schützenden Objekte;
 - c. der Qualität der Leistungserbringung;
-- d. der Belastung des Kantons durch den Moorlandschafts- und den Biotopschutz.[^54]
+- d. der Belastung des Kantons durch den Moorlandschafts- und den Biotopschutz.[^55]
 
-<sup>3bis</sup> Sie wird zwischen dem BAFU und dem betroffenen Kanton ausgehandelt. Im Übrigen gelten für die Gewährung der Abgeltungen die Artikel 4–4*b*, 6–11 und 18 und 19.[^55]
+<sup>3bis</sup> Sie wird zwischen dem BAFU und dem betroffenen Kanton ausgehandelt. Im Übrigen gelten für die Gewährung der Abgeltungen die Artikel 4–4*b*, 6–11 und 18 und 19.[^56]
 
-<sup>4</sup> Die globalen Abgeltungen für Biotope von nationaler Bedeutung, die sich innerhalb von Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung befinden, richten sich nach den Artikeln 18 und 19.[^56]
+<sup>4</sup> Die globalen Abgeltungen für Biotope von nationaler Bedeutung, die sich innerhalb von Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung befinden, richten sich nach den Artikeln 18 und 19.[^57]
 
 # 4. Abschnitt: Vollzug
 
-###### Art. 23[^57] Bundesorgane
+###### Art. 23[^58] Bundesorgane
 
 <sup>1</sup>
 
@@ -345,54 +351,54 @@ Die Fachstellen des Bundes für Natur-, Heimatschutz und Denkmalpflege sind:
 - b. das BAK für die Bereiche Denkmalpflege, Archäologie und Ortsbildschutz;
 - c. das ASTRA für den Bereich Schutz der historischen Verkehrswege.
 
-<sup>2</sup> Sie vollziehen das NHG, soweit nicht andere Bundesbehörden zuständig sind. Bei der Erfüllung von Bundesaufgaben nach den Artikeln 2–6 NHG sorgen sie für eine koordinierte Information und Beratung der Behörden und der Öffentlichkeit.[^58]
+<sup>2</sup> Sie vollziehen das NHG, soweit nicht andere Bundesbehörden zuständig sind. Bei der Erfüllung von Bundesaufgaben nach den Artikeln 2–6 NHG sorgen sie für eine koordinierte Information und Beratung der Behörden und der Öffentlichkeit.[^59]
 
 <sup>3</sup> Sind andere Bundesbehörden für den Vollzug zuständig, so wirken das BAFU, das BAK und das ASTRA nach Artikel 3 Absatz 4 NHG mit.
 
 <sup>4</sup> Die Eidgenössische Natur- und Heimatschutzkommission (ENHK) und die Eidgenössische Kommission für Denkmalpflege (EKD) sind die beratenden Fachkommissionen des Bundes für Angelegenheiten des Naturschutzes, des Heimatschutzes und der Denkmalpflege.
 
-###### Art. 24[^59] Organisation der ENHK und der EKD
+###### Art. 24[^60] Organisation der ENHK und der EKD
 
 <sup>1</sup> Die ENHK und die EKD bestehen aus je höchstens 15 Mitgliedern. Bei ihrer Zusammensetzung werden das Fachwissen sowie die einzelnen Aufgabenbereiche und Sprachgebiete berücksichtigt. Der Bundesrat wählt die Mitglieder und bezeichnet die Präsidentin oder den Präsidenten. Im Übrigen organisieren sich die Kommissionen selber.
 
 <sup>2</sup> Auf Antrag der ENHK und der EKD können das BAFU, das BAK und das ASTRA Personen mit Spezialkenntnissen zu ständigen Konsulentinnen oder Konsulenten ernennen. Sie beraten in ihren Spezialgebieten die Kommissionen sowie das BAFU, das BAK und das ASTRA.
 
-<sup>3</sup> Das UVEK genehmigt das Geschäftsreglement der ENHK und das Eidgenössische Departement des Innern (EDI) dasjenige der EKD.[^60]
+<sup>3</sup> Das UVEK genehmigt das Geschäftsreglement der ENHK und das Eidgenössische Departement des Innern (EDI) dasjenige der EKD.[^61]
 
 <sup>4</sup> Das BAFU und das BAK führen die Sekretariate. BAFU, BAK und ASTRA entschädigen sie anteilsmässig zulasten der Sachkredite.
 
-<sup>5</sup> Die ENHK und die EKD erstatten dem UVEK beziehungsweise dem EDI jährlich Bericht über ihre Tätigkeit.[^61]
+<sup>5</sup> Die ENHK und die EKD erstatten dem UVEK beziehungsweise dem EDI jährlich Bericht über ihre Tätigkeit.[^62]
 
-###### Art. 25 Aufgaben der ENHK und der EKD[^62]
+###### Art. 25 Aufgaben der ENHK und der EKD[^63]
 
 <sup>1</sup>
 
 Die ENHK und die EKD haben insbesondere folgende Aufgaben:
 
-- a.[^63] sie beraten die Departemente in grundsätzlichen Fragen des Naturschutzes, des Heimatschutzes und der Denkmalpflege;
+- a.[^64] sie beraten die Departemente in grundsätzlichen Fragen des Naturschutzes, des Heimatschutzes und der Denkmalpflege;
 - b. sie wirken beratend mit beim Vollzug des NHG;
 - c. sie wirken mit bei der Vorbereitung und Nachführung der Inventare von Objekten von nationaler Bedeutung;
-- d.[^64] sie begutachten Fragen des Naturschutzes, des Heimatschutzes und der Denkmalpflege zuhanden der Behörden des Bundes und der Kantone, die Bundesaufgaben nach Artikel 2 NHG zu erfüllen haben (Art. 7 und 8 NHG);
-- e.[^65] sie erstatten besondere Gutachten (Art. 17*a* NHG), sofern ein Vorhaben, das keine Bundesaufgabe nach Artikel 2 NHG darstellt, ein Objekt beeinträchtigen könnte, das in einem Inventar des Bundes nach Artikel 5 NHG aufgeführt oder anderweitig von besonderer Bedeutung ist.
+- d.[^65] sie begutachten Fragen des Naturschutzes, des Heimatschutzes und der Denkmalpflege zuhanden der Behörden des Bundes und der Kantone, die Bundesaufgaben nach Artikel 2 NHG zu erfüllen haben (Art. 7 und 8 NHG);
+- e.[^66] sie erstatten besondere Gutachten (Art. 17*a* NHG), sofern ein Vorhaben, das keine Bundesaufgabe nach Artikel 2 NHG darstellt, ein Objekt beeinträchtigen könnte, das in einem Inventar des Bundes nach Artikel 5 NHG aufgeführt oder anderweitig von besonderer Bedeutung ist.
 
 <sup>2</sup>
 
 Die EKD hat zudem folgende Aufgaben:
 
 - a. sie nimmt auf Ersuchen des BAK zu Gesuchen um Finanzhilfen im Bereich der Denkmalpflege Stellung;
-- b. sie pflegt die Zusammenarbeit und den wissenschaftlichen Austausch mit allen interessierten Kreisen und fördert die praktische und theoretische Grundlagenarbeit.[^66]
+- b. sie pflegt die Zusammenarbeit und den wissenschaftlichen Austausch mit allen interessierten Kreisen und fördert die praktische und theoretische Grundlagenarbeit.[^67]
 
-<sup>3</sup> Mitglieder der EKD, Konsulentinnen oder Konsulenten sowie weitere ausgewiesene Personen können vom BAK als Expertinnen und Experten mit der fachlichen Beratung und Begleitung der Kantone bei der Ausführung von Massnahmen beauftragt werden.[^67]
+<sup>3</sup> Mitglieder der EKD, Konsulentinnen oder Konsulenten sowie weitere ausgewiesene Personen können vom BAK als Expertinnen und Experten mit der fachlichen Beratung und Begleitung der Kantone bei der Ausführung von Massnahmen beauftragt werden.[^68]
 
 ###### Art. 26 Aufgaben der Kantone
 
-<sup>1</sup> Die Kantone sorgen für einen sachgerechten und wirksamen Vollzug von Verfassungs- und Gesetzesauftrag. Sie bezeichnen dazu Amtsstellen als Fachstellen für Naturschutz, Heimatschutz und Denkmalpflege und geben diese dem BAFU, dem BAK oder dem ASTRA bekannt.[^68]
+<sup>1</sup> Die Kantone sorgen für einen sachgerechten und wirksamen Vollzug von Verfassungs- und Gesetzesauftrag. Sie bezeichnen dazu Amtsstellen als Fachstellen für Naturschutz, Heimatschutz und Denkmalpflege und geben diese dem BAFU, dem BAK oder dem ASTRA bekannt.[^69]
 
-<sup>2</sup> Die Kantone berücksichtigen bei ihren raumwirksamen Tätigkeiten (Art. 1 der V vom 2. Okt. 1989[^69] über die Raumplanung) die Massnahmen, für die der Bund Finanzhilfen oder Abgeltungen nach der vorliegenden Verordnung ausrichtet. Sie sorgen insbesondere dafür, dass die Pläne und Vorschriften, welche die zulässige Nutzung des Bodens im Sinne der Raumplanungsgesetzgebung regeln, den Schutzmassnahmen Rechnung tragen.
+<sup>2</sup> Die Kantone berücksichtigen bei ihren raumwirksamen Tätigkeiten (Art. 1 der V vom 2. Okt. 1989[^70] über die Raumplanung) die Massnahmen, für die der Bund Finanzhilfen oder Abgeltungen nach der vorliegenden Verordnung ausrichtet. Sie sorgen insbesondere dafür, dass die Pläne und Vorschriften, welche die zulässige Nutzung des Bodens im Sinne der Raumplanungsgesetzgebung regeln, den Schutzmassnahmen Rechnung tragen.
 
 ###### Art. 27 Mitteilung von Erlassen und Verfügungen
 
-<sup>1</sup> Die Kantone teilen dem BAFU, dem BAK oder dem ASTRA ihre Erlasse über den Naturschutz, den Heimatschutz und die Denkmalpflege mit.[^70]
+<sup>1</sup> Die Kantone teilen dem BAFU, dem BAK oder dem ASTRA ihre Erlasse über den Naturschutz, den Heimatschutz und die Denkmalpflege mit.[^71]
 
 <sup>2</sup>
 
@@ -402,20 +408,20 @@ Die zuständigen Behörden teilen dem BAFU folgende Verfügungen mit:
 - b. Beseitigung von Ufervegetation (Art. 22 Abs. 2 und 3 NHG);
 - c. Feststellungsverfügungen im Biotop- und Artenschutz (Art. 14 Abs. 4);
 - d. Wiederherstellungsverfügungen (Art. 24e NHG);
-- e.[^71] Verfügungen, die Bauten, Anlagen und Bodenveränderungen in Biotopen von nationaler Bedeutung (Art. 18*a* NHG) oder in Moorlandschaften (Art. 23*b* NHG) betreffen;
-- f.[^72] Genehmigungen von Nutzungsplanungen (Art. 26 des Raumplanungsgesetzes vom 22. Juni 1979[^73]), wenn Landschaften, Naturdenkmäler, Biotope und Moorlandschaften von nationaler Bedeutung beeinträchtigt werden.
+- e.[^72] Verfügungen, die Bauten, Anlagen und Bodenveränderungen in Biotopen von nationaler Bedeutung (Art. 18*a* NHG) oder in Moorlandschaften (Art. 23*b* NHG) betreffen;
+- f.[^73] Genehmigungen von Nutzungsplanungen (Art. 26 des Raumplanungsgesetzes vom 22. Juni 1979[^74]), wenn Landschaften, Naturdenkmäler, Biotope und Moorlandschaften von nationaler Bedeutung beeinträchtigt werden.
 
 <sup>3</sup> Haben die ENHK, die EKD, das BAFU, das BAK oder das ASTRA bei einem Vorhaben im Sinne von Artikel 2 mitgewirkt, so teilt die zuständige Behörde ihnen auf Begehren die entsprechende Verfügung mit.
 
-###### Art. 27a[^74] Überwachung und Erfolgskontrolle
+###### Art. 27a[^75] Überwachung und Erfolgskontrolle
 
 <sup>1</sup> Das BAFU sorgt für die Überwachung der biologischen Vielfalt und stimmt sie mit anderen Massnahmen zur Umweltbeobachtung ab. Die Kantone können diese Überwachung ergänzen. Sie stimmen sie mit dem BAFU ab und stellen diesem ihre Unterlagen zur Verfügung.
 
 <sup>2</sup> Das BAFU, das BAK und das ASTRA führen Erfolgskontrollen durch, um den Vollzug der gesetzlichen Massnahmen und deren Eignung zu überprüfen. Sie arbeiten eng mit den betroffenen Bundesämtern und Kantonen zusammen.
 
-###### Art. 27b[^75] Geoinformation
+###### Art. 27b[^76] Geoinformation
 
-Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^76] als Fachstelle des Bundes bezeichnet ist.
+Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^77] als Fachstelle des Bundes bezeichnet ist.
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -423,8 +429,8 @@ Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasi
 
 Es werden aufgehoben:
 
-- a. die Vollziehungsverordnung vom 27. Dezember 1966[^77] zum Bundesgesetz über den Natur- und Heimatschutz;
-- b. der Bundesratsbeschluss vom 6. Juni 1988[^78] über die Anwendung von Artikel 18*d* NHG.
+- a. die Vollziehungsverordnung vom 27. Dezember 1966[^78] zum Bundesgesetz über den Natur- und Heimatschutz;
+- b. der Bundesratsbeschluss vom 6. Juni 1988[^79] über die Anwendung von Artikel 18*d* NHG.
 
 ###### Art. 29 Übergangsbestimmung
 
@@ -433,12 +439,12 @@ Es werden aufgehoben:
 Bis der Bundesrat die Biotope von nationaler Bedeutung (Art. 16) und die Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Art. 22) bezeichnet hat und solange die einzelnen Inventare nicht abgeschlossen sind:
 
 - a. sorgen die Kantone mit geeigneten Sofortmassnahmen dafür, dass sich der Zustand von Biotopen, denen aufgrund der vorhandenen Erkenntnisse und Unterlagen nationale Bedeutung zukommt, nicht verschlechtert;
-- b.[^79] bestimmt das BAFU im Einzelfall aufgrund der vorhandenen Erkenntnisse und Unterlagen bei Beitragsgesuchen die Bedeutung eines Biotops oder einer Moorlandschaft;
-- c.[^80] sorgen die Kantone mit geeigneten Sofortmassnahmen dafür, dass sich der Zustand von Moorlandschaften, denen aufgrund der vorhandenen Erkenntnisse und Unterlagen besondere Schönheit und nationale Bedeutung zukommt, nicht verschlechtert.
+- b.[^80] bestimmt das BAFU im Einzelfall aufgrund der vorhandenen Erkenntnisse und Unterlagen bei Beitragsgesuchen die Bedeutung eines Biotops oder einer Moorlandschaft;
+- c.[^81] sorgen die Kantone mit geeigneten Sofortmassnahmen dafür, dass sich der Zustand von Moorlandschaften, denen aufgrund der vorhandenen Erkenntnisse und Unterlagen besondere Schönheit und nationale Bedeutung zukommt, nicht verschlechtert.
 
-<sup>2</sup> Die Finanzierung gemäss Absatz 1 Buchstaben a und b richtet sich nach den Artikeln 17 und 18, jene gemäss Absatz 1 Buchstabe c nach Artikel 22.[^81]
+<sup>2</sup> Die Finanzierung gemäss Absatz 1 Buchstaben a und b richtet sich nach den Artikeln 17 und 18, jene gemäss Absatz 1 Buchstabe c nach Artikel 22.[^82]
 
-<sup>3</sup> Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe treffen dort, wo sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind, die Sofortmassnahmen nach Absatz 1 Buchstaben a und c.[^82]
+<sup>3</sup> Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe treffen dort, wo sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind, die Sofortmassnahmen nach Absatz 1 Buchstaben a und c.[^83]
 
 ###### Art. 30 Inkrafttreten
 
@@ -904,72 +910,73 @@ Anhang 4
 [^11]: Fassung gemäss Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
 [^12]: Fassung gemäss Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
 [^13]: Fassung gemäss Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^14]: Aufgehoben durch Ziff. I der V vom 18. Dez. 1995, mit Wirkung seit 1. Febr. 1996 (AS 1996 225).
-[^15]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^16]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^17]: Eingefügt durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^14]: Fassung gemäss Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 449).
+[^15]: SR 520.31
+[^16]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^17]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
 [^18]: Eingefügt durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^19]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^19]: Eingefügt durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
 [^20]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^21]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^22]: Aufgehoben durch Ziff. I der V vom 18. Dez. 1995, mit Wirkung seit 1. Febr. 1996 (AS 1996 225).
-[^23]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^21]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^22]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^23]: Aufgehoben durch Ziff. I der V vom 18. Dez. 1995, mit Wirkung seit 1. Febr. 1996 (AS 1996 225).
 [^24]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^25]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^26]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^25]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^26]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
 [^27]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^28]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^28]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
 [^29]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
 [^30]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^31]: Eingefügt durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^32]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^33]: SR 616.1
-[^34]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^31]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^32]: Eingefügt durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^33]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^34]: SR 616.1
 [^35]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
 [^36]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^37]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995 (AS 1996 225). Fassung gemäss Ziff. I 1 der V vom 2. Febr. 2011 (Weiterentwicklung der Programmvereinbarungen im Umweltbereich), in Kraft seit 1. März 2011 (AS 2011 649).
-[^38]: Fassung gemäss Ziff. I 2 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
-[^39]: Fassung gemäss Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1869).
-[^40]: SR 910.13
-[^41]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995 (AS 1996 225). Fassung gemäss Anhang 9 Ziff. 3 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
-[^42]: Aufgehoben durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^43]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^44]: Fassung gemäss Ziff. I 1 der V vom 2. Febr. 2011 (Weiterentwicklung der Programmvereinbarungen im Umweltbereich), in Kraft seit 1. März 2011 (AS 2011 649).
-[^45]: Fassung gemäss Anhang 9 Ziff. 3 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
-[^46]: SR 910.13
-[^47]: SR 922.0
-[^48]: Fassung gemäss Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1869).
-[^49]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^50]: Fassung gemäss Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^51]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^52]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995 (AS 1996 225). Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^53]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^54]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^55]: Eingefügt durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^56]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^57]: Bereinigt gemäss Ziff. I der V vom 18. Dez. 1995 (AS 1996 225), Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703) und Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4937).
-[^58]: Fassung gemäss Anhang 2 Ziff. 1 der V vom 29. März 2017 über das Bundesinventar der Landschaften und Naturdenkmäler, in Kraft seit 1. Juni 2017 (AS 2017 2815).
-[^59]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^60]: Fassung gemäss Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^37]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^38]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995 (AS 1996 225). Fassung gemäss Ziff. I 1 der V vom 2. Febr. 2011 (Weiterentwicklung der Programmvereinbarungen im Umweltbereich), in Kraft seit 1. März 2011 (AS 2011 649).
+[^39]: Fassung gemäss Ziff. I 2 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
+[^40]: Fassung gemäss Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1869).
+[^41]: SR 910.13
+[^42]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995 (AS 1996 225). Fassung gemäss Anhang 9 Ziff. 3 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
+[^43]: Aufgehoben durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^44]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^45]: Fassung gemäss Ziff. I 1 der V vom 2. Febr. 2011 (Weiterentwicklung der Programmvereinbarungen im Umweltbereich), in Kraft seit 1. März 2011 (AS 2011 649).
+[^46]: Fassung gemäss Anhang 9 Ziff. 3 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
+[^47]: SR 910.13
+[^48]: SR 922.0
+[^49]: Fassung gemäss Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1869).
+[^50]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^51]: Fassung gemäss Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^52]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^53]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995 (AS 1996 225). Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^54]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^55]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^56]: Eingefügt durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^57]: Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^58]: Bereinigt gemäss Ziff. I der V vom 18. Dez. 1995 (AS 1996 225), Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703) und Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4937).
+[^59]: Fassung gemäss Anhang 2 Ziff. 1 der V vom 29. März 2017 über das Bundesinventar der Landschaften und Naturdenkmäler, in Kraft seit 1. Juni 2017 (AS 2017 2815).
+[^60]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
 [^61]: Fassung gemäss Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^62]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^63]: Fassung gemäss Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^62]: Fassung gemäss Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^63]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
 [^64]: Fassung gemäss Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^65]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^65]: Fassung gemäss Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
 [^66]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
 [^67]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^68]: Fassung des Satzes gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^69]: [AS 1989 1985, 1996 1534. AS 2000 2047 Art. 50]. Siehe heute die Raumplanungsverordnung vom 28. Juni 2000 (SR 700.1).
-[^70]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^71]: Eingefügt durch Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^72]: Eingefügt durch Ziff. II der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^73]: SR 700
-[^74]: Eingefügt durch Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1869).
-[^75]: Eingefügt durch Anhang 2 Ziff. 2 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^76]: SR 510.620
-[^77]: [AS 1966 1646, 1977 2273 Ziff. I 41, 1985 670 Ziff. I 5, 1986 988]
-[^78]: In der AS nicht veröffentlicht.
-[^79]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^68]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^69]: Fassung des Satzes gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^70]: [AS 1989 1985, 1996 1534. AS 2000 2047 Art. 50]. Siehe heute die Raumplanungsverordnung vom 28. Juni 2000 (SR 700.1).
+[^71]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^72]: Eingefügt durch Ziff. II 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^73]: Eingefügt durch Ziff. II der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^74]: SR 700
+[^75]: Eingefügt durch Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1869).
+[^76]: Eingefügt durch Anhang 2 Ziff. 2 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^77]: SR 510.620
+[^78]: [AS 1966 1646, 1977 2273 Ziff. I 41, 1985 670 Ziff. I 5, 1986 988]
+[^79]: In der AS nicht veröffentlicht.
 [^80]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
-[^81]: Fassung gemäss Ziff. I 2 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
-[^82]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^81]: Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
+[^82]: Fassung gemäss Ziff. I 2 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
+[^83]: Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996 (AS 1996 225).
