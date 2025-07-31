@@ -1,140 +1,98 @@
 ---
 jurisdiction: "AI"
 number: "412.014"
-title: "Weisung des Erziehungsdepartements betreffend die Nebenaufgaben des Lehrpersonals am Gymnasium Appenzell"
+title: "Weisung des Erziehungsdepartements betreffend besondere Tätigkeiten der Mitarbeitenden am Gymnasium St.Antonius Appenzell (Nebenaufgaben)"
 lang: "de"
-version: "1999-08-01"
-source: "https://www.lexfind.ch/tolv/5973/de"
+version: "2025-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/412.014/versions/2367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1568"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 412.014
 
-Weisung des Erziehungsdepartements
-betreffend die Nebenaufgaben des
-Lehrpersonals am Gymnasium Appenzell
-vom 25. Mai 1999 (Stand 1. August 1999)
+Weisung des Erziehungsdepartements betreffend besondere Tätigkeiten der Mitarbeitenden am Gymnasium St.Antonius Appenzell (Nebenaufgaben)
+
+(Weisung Nebenaufgaben)
+
+vom 25.04.2025 (Stand 01.08.2025)
+
 Das Erziehungsdepartement des Kantons Appenzell I. Rh.,
-in Ausführung von Art. 14 Abs. 1 der Gymnasialverordnung vom 30. November 1998 und in Anwendung von Art. 7 des Standeskommissionsbeschlusses über die Besoldung der Lehrer am Gymnasium St. Antonius Appenzell
-vom 11. Mai 1999,
+
+in Ausführung von Art. 14 Abs. 1 der Gymnasialverordnung vom 30. November 1998 und von Art. 20 des Standeskommissionsbeschlusses zur Gymnasialverordnung vom 12. April 2016,
+
 erlässt folgende Weisung:
-Art. 1
-Als Nebenaufgaben, deren Erfüllung nicht entschädigungsberechtigt ist,
-gelten insbesondere:
-1
 
-1.
+###### Art. 1 Begriff
 
-2.
+<sup>1</sup> Besondere Tätigkeiten sind die Übernahme von zeitintensiven Nebenaufgaben, welche im Interesse des Schulbetriebs stehen.
 
-folgende auf Anweisung der Schulleitung zu übernehmende Aufgaben:
-a)
-Mitarbeit an der Vorbereitung und Durchführung von Aufnahme- und Abschlussprüfungen;
-b)
-Übernahme einzelner Aufsichtsaufgaben in Pausen und Studium im Umfange von höchstens zwei Stunden pro Woche;
-c)
-Übernahme einzelner Unterrichtsstunden für einen Kollegen;
-fächerspezifische Aufgaben, wie
-a)
-die Verantwortung für die ordnungsgemässe Verwendung und
-Benützung von Lehrmitteln, Apparaten, Instrumenten, Geräten, Kunstwerken und Büchern;
-b)
-die Verantwortung für die entsprechenden Spezialräumlichkeiten.
+<sup>2</sup> Entschädigte Nebenaufgaben sind von der Schulleitung beim Erziehungsdepartement zu beantragen.
 
-Art. 2
-Als Nebenaufgaben, deren Erfüllung auch von Nichtlehrkräften übernommen werden können und daher in der Regel entschädigungsberechtigt ist,
-gilt die von der Schulleitung übertragene Betreuung:
-1
+<sup>3</sup> Es wird zwischen folgenden Nebenaufgaben unterschieden:
 
-a)
+a) gemäss gesetzlichem Auftrag
 
-der Schulbibliothek,
-1
+Die Entschädigungen werden vom Erziehungsdepartement festgelegt.
 
-* vgl. Änderungstabelle am Schluss des Erlasses
+b) gemäss Auftrag der Schulleitung
 
-412.014
-b)
-c)
-d)
-e)
-f)
+Die Schulleitung beantragt beim Erziehungsdepartement die Höhe der entsprechenden Entschädigung.
 
-Kanton Appenzell Innerrhoden
+<sup>4</sup> Tätigkeiten in Kommissionen und Arbeitsgruppen werden separat ausgewiesen.
 
-des Schultheaters,
-des Sprachlabors,
-der Theatergarderobe,
-der Informatik und
-der Hauszeitschrift.
+###### Art. 2 Nebenaufgaben im Auftrag der Schulleitung
 
-Für besonders zeitaufwendige Tätigkeiten, wie die Teilnahme an umfangreichen Kommissionsarbeiten (Rektoratskommission etc.) kann bei der
-Schulleitung eine Entschädigung (z.B. in Form eines Sitzungsgeldes) beantragt werden.
-2
+<sup>1</sup> Die Schulleitung kann Kommissionen und Arbeitsgruppen einsetzen. Die diesbezüglichen Entschädigungen sind im Rahmen des Budgets vom Erziehungsdepartement zu bewilligen.
 
-3
+<sup>2</sup> Entschädigungen anderer Nebenaufgaben sind separat auszuweisen und im Rahmen des Budgets vom Erziehungsdepartement zu bewilligen.
 
-Auf jeden Fall werden die notwendigen Spesen ersetzt.
+###### Art. 3 Beschrieb der Nebenaufgaben
 
-Art. 3
-Diese Weisung tritt am 1. August 1999 in Kraft und ersetzt alle bestehenden Weisungen über die Nebenpflichten der Lehrer am Gymnasium St. Antonius Appenzell.
-1
+<sup>1</sup> Das Erziehungsdepartement genehmigt die von der Schulleitung erstellten Beschriebe der einzelnen Nebenaufgaben. Diese weisen mindestens folgenden Inhalt auf:
 
-2
+a) Bezeichnung der Tätigkeit
 
-412.014
+b) persönliche Voraussetzungen zu Leistungserbringung
 
-Kanton Appenzell Innerrhoden
+c) vorgesetzte Stelle
 
-Änderungstabelle – Nach Beschluss
-Beschluss
+d) verantwortliche Person
 
-Inkrafttreten
+e) Stellvertretung
 
-Element
+f) Aufgabenbeschreibung
 
-Änderung
+g) Zeitaufwand
 
-cGS Publikation
+h) Entschädigung
 
-25.05.1999
+<sup>2</sup> Nebenaufgaben, welche ohne pädagogische Ausbildung verrichtet werden können, können im Rahmen des Arbeitsvertrags an Mitarbeitenden des Gymnasiums übertragen werden.
 
-01.08.1999
+###### Art. 4 Leistungsabgeltung
 
-Erlass
+<sup>1</sup> Die Vergütungen erfolgen in der Regel in Form einer Pauschale oder von Sitzungsgeldern. In begründeten Fällen kann eine Lektionenentlastung gewährt werden.
 
-Erstfassung
+<sup>2</sup> Von Behörden gewählte oder von der Schulleitung bestimmte Lehrpersonen in Kommissionen und Arbeitsgruppen sowie abgeordnete Delegierte erhalten ein Sitzungsgeld gemäss kantonaler Regelung.
 
--
+<sup>3</sup> Die Vergütung kann monatlich, semesterweise oder jährlich erfolgen.
 
-3
+<sup>4</sup> Aufgrund von Nebenaufgaben entstehende Spesen werden gemäss Reglement über Spesen und weitere Vergütungen des Kantons entschädigt.
 
-412.014
+###### Art. 5 Inkraftsetzung
 
-Kanton Appenzell Innerrhoden
+<sup>1</sup> Diese Weisung tritt am 1. August 2025 in Kraft und ersetzt die Weisungen des Erziehungsdepartements betreffend die Nebenaufgaben des Lehrpersonals am Gymnasium Appenzell vom 25. Mai 1999.
 
-Änderungstabelle – Nach Artikel
-Element
+cGS 2025-19
 
-Beschluss
+# Änderungstabelle – Nach Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.04.2025 | 01.08.2025 | Erlass | Erstfassung | 2025-19 |
 
-Änderung
+# Änderungstabelle – Nach Artikel
 
-cGS Publikation
-
-Erlass
-
-25.05.1999
-
-01.08.1999
-
-Erstfassung
-
--
-
-4
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.04.2025 | 01.08.2025 | Erstfassung | 2025-19 |
