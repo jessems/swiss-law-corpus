@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2024-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/3947/show_as_json"
+version: "2025-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/4168/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Berufsbildung
 
-Vom 17.03.2009 (Stand 01.08.2024)
+Vom 17.03.2009 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -33,7 +33,7 @@ beschliesst:
 - d. \* die Angebote, die auf die berufliche Grundbildung vorbereiten (Integrationsangebot zur Vorbereitung auf die Sekundarstufe II, Brückenangebote) und die nachhaltige Integration in die berufliche Grundbildung unterstützen (Berufsintegration);
 - e. die Massnahmen für die Fort- und Weiterbildung in der Berufsbildung;
 - f. \* …
-- g. die Aufgaben der Berufs- und Studienberatung.
+- g. \* …
 
 <sup>2</sup> Für die Berufsfachschulen von privatrechtlichen Trägerschaften sind die mit dem Kanton abgeschlossenen Verträge massgebend.
 
@@ -87,12 +87,12 @@ beschliesst:
 
 <sup>1</sup> Das Angebot des Zentrums für Berufsintegration umfasst:
 
-- a. die Anlauf- und Aufnahmestelle zur Zuweisung in die passenden Angebot der Berufsintegration beziehungsweise Überweisung an externe Fachstellen;
+- a. \* die Anlauf- und Aufnahmestelle zur Abklärung der Anspruchsberechtigung und Zuweisung an eine Beratungsperson;
 - b. die Abklärung im Hinblick auf die berufsintegrativen Möglichkeiten;
 - c. die Beratung und Begleitung (Berufsintegrationscoaching) für die nachhaltige, berufliche Integration;
 - d. das Case Management zur Koordination des Helfersystems bei Mehrfachproblematik;
 - e. die Schulung zur Aufarbeitung schulischer Defizite und praktische Hinführung zur Arbeitswelt;
-- f. das Mentoring durch Begleitung von Jugendlichen durch freiwillige Berufsleute.
+- f. \* …
 
 <sup>2</sup> Zudem können weitere berufsintegrierende Programme zur Deckung eines spezifischen Bedarfs angeboten werden.
 
@@ -321,17 +321,17 @@ beschliesst:
 
 - a. Unterricht in den Pflicht- und Berufsmaturitätsschulfächern der 3- und 4-jährigen beruflichen Grundbildungen: 22;
 - b. 2-jährige berufliche Grundbildungen:
-  -  Anlehre: 12;
+  -  …
   -  Berufsattest gewerblich-industrieller und landwirtschaftlicher Richtung: 12;
   -  Berufsattest anderer Richtung: 14;
 - c. Stützkurse und Freikurse: 12;
 - d. \* Brückenangebote:
-  -  schulisches Profil: 14;
-  -  kombiniertes Profil: 14;
-  -  integratives Profil: 14;
+  -  schulisches Profil: 16;
+  -  kombiniertes Profil: 16;
+  -  integratives Profil: 16;
 - e. \* Integrationsangebot zur Vorbereitung auf die Sekundarstufe II:
-  -  regulärer Kurs: 14;
-  -  Kurs für Jugendliche mit Analphabetismus: 8.
+  -  regulärer Kurs: 16;
+  -  Kurs für Jugendliche mit Analphabetismus: 10.
 
 <sup>3</sup> Über Ausnahmen entscheidet die Hauptabteilung Berufsbildung der Dienststelle BMH auf Antrag der Schulleitung. \*
 
@@ -1018,6 +1018,15 @@ GS 36.1022
 | 25.06.2024 | 01.08.2024 | § 25 Abs. 2, Bst. e. | eingefügt | GS 2024.034 |
 | 25.06.2024 | 01.08.2024 | § 63 Abs. 1, Bst. g. | geändert | GS 2024.034 |
 | 25.06.2024 | 01.08.2024 | § 63 Abs. 1, Bst. h. | eingefügt | GS 2024.034 |
+| 21.01.2025 | 01.08.2025 | § 1 Abs. 1, Bst. g. | aufgehoben | GS 2025.003 |
+| 21.01.2025 | 01.08.2025 | § 3b Abs. 1, Bst. a. | geändert | GS 2025.003 |
+| 21.01.2025 | 01.08.2025 | § 3b Abs. 1, Bst. f. | aufgehoben | GS 2025.003 |
+| 21.01.2025 | 01.08.2025 | § 25 Abs. 2, Bst. b., 1. | aufgehoben | GS 2025.003 |
+| 21.01.2025 | 01.08.2025 | § 25 Abs. 2, Bst. d., 1. | geändert | GS 2025.003 |
+| 21.01.2025 | 01.08.2025 | § 25 Abs. 2, Bst. d., 2. | geändert | GS 2025.003 |
+| 21.01.2025 | 01.08.2025 | § 25 Abs. 2, Bst. d., 3. | geändert | GS 2025.003 |
+| 21.01.2025 | 01.08.2025 | § 25 Abs. 2, Bst. e., 1. | geändert | GS 2025.003 |
+| 21.01.2025 | 01.08.2025 | § 25 Abs. 2, Bst. e., 2. | geändert | GS 2025.003 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1027,6 +1036,7 @@ GS 36.1022
 | § 1 Abs. 1, Bst. d. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.033 |
 | § 1 Abs. 1, Bst. d. | 25.06.2024 | 01.08.2024 | geändert | GS 2024.034 |
 | § 1 Abs. 1, Bst. f. | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
+| § 1 Abs. 1, Bst. g. | 21.01.2025 | 01.08.2025 | aufgehoben | GS 2025.003 |
 | § 3 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 3 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | Titel 1a | 25.06.2024 | 01.08.2024 | eingefügt | GS 2024.034 |
@@ -1035,6 +1045,8 @@ GS 36.1022
 | § 3a | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.035 |
 | Titel 1<sup>ter</sup> | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.033 |
 | § 3b | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.033 |
+| § 3b Abs. 1, Bst. a. | 21.01.2025 | 01.08.2025 | geändert | GS 2025.003 |
+| § 3b Abs. 1, Bst. f. | 21.01.2025 | 01.08.2025 | aufgehoben | GS 2025.003 |
 | § 3c | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.033 |
 | § 4 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 4 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
@@ -1079,13 +1091,19 @@ GS 36.1022
 | § 22 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 23 | 01.03.2016 | 01.08.2016 | aufgehoben | GS 2016.006 |
 | § 25 Abs. 2 | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
+| § 25 Abs. 2, Bst. b., 1. | 21.01.2025 | 01.08.2025 | aufgehoben | GS 2025.003 |
 | § 25 Abs. 2, Bst. d. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
 | § 25 Abs. 2, Bst. d., 1. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
 | § 25 Abs. 2, Bst. d., 1. | 15.11.2022 | 01.01.2023 | geändert | GS 2022.087 |
+| § 25 Abs. 2, Bst. d., 1. | 21.01.2025 | 01.08.2025 | geändert | GS 2025.003 |
 | § 25 Abs. 2, Bst. d., 2. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
+| § 25 Abs. 2, Bst. d., 2. | 21.01.2025 | 01.08.2025 | geändert | GS 2025.003 |
 | § 25 Abs. 2, Bst. d., 3. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
 | § 25 Abs. 2, Bst. d., 3. | 25.06.2024 | 01.08.2024 | geändert | GS 2024.034 |
+| § 25 Abs. 2, Bst. d., 3. | 21.01.2025 | 01.08.2025 | geändert | GS 2025.003 |
 | § 25 Abs. 2, Bst. e. | 25.06.2024 | 01.08.2024 | eingefügt | GS 2024.034 |
+| § 25 Abs. 2, Bst. e., 1. | 21.01.2025 | 01.08.2025 | geändert | GS 2025.003 |
+| § 25 Abs. 2, Bst. e., 2. | 21.01.2025 | 01.08.2025 | geändert | GS 2025.003 |
 | § 25 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 26 Abs. 2 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 26 Abs. 2, Bst. a. | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
