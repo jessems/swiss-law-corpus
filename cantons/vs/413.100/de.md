@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "413.100"
 title: "Allgemeines Reglement über die Mittelschulen"
 lang: "de"
-version: "2012-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/413.100/versions/1738/show_as_json"
+version: "2025-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.100/versions/3507/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19294"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Allgemeines Reglement über die Mittelschulen
 
-vom 17.12.2003 (Stand 01.09.2012)
+vom 17.12.2003 (Stand 01.08.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -181,12 +181,15 @@ beschliesst:
 - b) im Schulgebäude und auf dem Schulareal zu rauchen, ausser in den hierzu besonders vorgesehenen Örtlichkeiten;
 - c) Publikationen, deren Inhalt von den spezifischen Gesetzgebungen verboten ist, zu besitzen oder zu verteilen;
 - d) Betäubungsmittel im Sinne der spezifischen Gesetze zu besitzen, zu verkaufen, zu verteilen oder zu konsumieren;
-- e) gefährliche Gegenstände und Produkte zu besitzen.
+- e) \* Waffen oder Nachbildungen von Waffen, gefährliche Gegenstände und gefährliche Produkte zu besitzen;
+- e<sup>bis</sup>) \* während der Unterrichtszeit Mobiltelefone oder andere elektronische Geräte für private Zwecke zu benutzen, vorbehaltlich Absatz 4 dieses Artikels. Dieses Verbot gilt auf dem gesamten Schulgelände (u.a. Klassenzimmer, Sanitäranlagen und Turnhallen). Es gilt auch während der Zwischenstunden sowie bei Schulausflügen oder -veranstaltungen.
 - f) \* …
 
 <sup>2</sup> Die Nichteinhaltung dieser Verbote hat immer Strafen zur Folge.
 
 <sup>3</sup> … \*
+
+<sup>4</sup> Was Mobiltelefone und private elektronische Geräte betrifft, so können die Lehrpersonen deren Nutzung für Unterrichtseinheiten gestatten. Die Schuldirektion legt Bereiche fest, in denen die Nutzung von Mobiltelefonen oder private elektronische Geräte gestattet ist. \*
 
 ###### Art. 23 Verantwortung der Schüler
 
@@ -285,6 +288,9 @@ CSW BO/Abl. 3/2004
 | 20.07.2012 | 01.09.2012 | Art. 23 Abs. 3 | eingefügt | BO/Abl. 31/2012 |
 | 20.07.2012 | 01.09.2012 | Art. 25 Abs. 1, c), 3. | geändert | BO/Abl. 31/2012 |
 | 20.07.2012 | 01.09.2012 | Art. 26 Abs. 1 | geändert | BO/Abl. 31/2012 |
+| 20.08.2025 | 01.08.2025 | Art. 22 Abs. 1, e) | geändert | RO/AGS 2025-078 |
+| 20.08.2025 | 01.08.2025 | Art. 22 Abs. 1, e<sup>bis</sup>) | eingefügt | RO/AGS 2025-078 |
+| 20.08.2025 | 01.08.2025 | Art. 22 Abs. 4 | eingefügt | RO/AGS 2025-078 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -311,8 +317,11 @@ CSW BO/Abl. 3/2004
 | Art. 19 | 20.07.2012 | 01.09.2012 | Titel geändert | BO/Abl. 31/2012 |
 | Art. 19 Abs. 2 | 20.07.2012 | 01.09.2012 | eingefügt | BO/Abl. 31/2012 |
 | Art. 21 Abs. 3 | 20.07.2012 | 01.09.2012 | eingefügt | BO/Abl. 31/2012 |
+| Art. 22 Abs. 1, e) | 20.08.2025 | 01.08.2025 | geändert | RO/AGS 2025-078 |
+| Art. 22 Abs. 1, e<sup>bis</sup>) | 20.08.2025 | 01.08.2025 | eingefügt | RO/AGS 2025-078 |
 | Art. 22 Abs. 1, f) | 20.07.2012 | 01.09.2012 | aufgehoben | BO/Abl. 31/2012 |
 | Art. 22 Abs. 3 | 20.07.2012 | 01.09.2012 | aufgehoben | BO/Abl. 31/2012 |
+| Art. 22 Abs. 4 | 20.08.2025 | 01.08.2025 | eingefügt | RO/AGS 2025-078 |
 | Art. 23 Abs. 2 | 20.07.2012 | 01.09.2012 | eingefügt | BO/Abl. 31/2012 |
 | Art. 23 Abs. 3 | 20.07.2012 | 01.09.2012 | eingefügt | BO/Abl. 31/2012 |
 | Art. 25 Abs. 1, c), 3. | 20.07.2012 | 01.09.2012 | geändert | BO/Abl. 31/2012 |
