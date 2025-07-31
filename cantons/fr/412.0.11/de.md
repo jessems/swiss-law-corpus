@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/220527/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254777/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "pdf"
 ---
 
 412.0.11
 Reglement über den Mittelschulunterricht (MSR)
-vom 26.05.2021 (Fassung in Kraft getreten am 01.08.2022)
+vom 26.05.2021 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 11. Dezember 2018 über den Mittelschulunterricht (MSG);
@@ -66,7 +66,7 @@ Fachmittelschulausbildung (Art. 12 MSG)
 1
 Die Fachmittelschulausbildung bereitet entsprechend den interkantonalen
 Bestimmungen über die Anerkennung dieser Ausweise auf die Erlangung des
-Fachmittelschulausweises sowie des Fachmaturitätszeugnisses in den Berufsfeldern Gesundheit, Soziale Arbeit und Pädagogik vor.
+Fachmittelschulausweises und des Fachmaturitätszeugnisses in den Berufsfeldern Gesundheit/Naturwissenschaften, Soziale Arbeit und Pädagogik vor.
 2
 Die Organisation der Fachmittelschulausbildung, namentlich die Gliederung
 des Unterrichts und die Promotionsbedingungen, werden vom Staatsrat näher
@@ -83,8 +83,8 @@ Zusätzliche Bildungsgänge (Art. 13 MSG)
 Die Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen
 dauert ein Jahr.
 2
-Der Vorbereitungskurs zur Aufnahme zum Zulassungsverfahren der
-Pädagogischen Hochschule Freiburg (HEP-PH FR) dauert ein Jahr.
+Die Ausbildung zur Ergänzungsprüfung für das Zulassungsverfahren zur
+Ausbildung zur Lehrperson für die Primarstufe der Universität Freiburg dauert ein Jahr.
 3
 Die Organisation dieser Bildungsgänge, namentlich die Ausbildungsorte
 und die Gliederung des Unterrichts, sowie die Modalitäten und Bedingungen
@@ -98,28 +98,24 @@ Formen der Förderung der Zweisprachigkeit
 1
 Die Schulen fördern die Zusammenarbeit und den Austausch zwischen den
 Sprachgemeinschaften des Kantons und die Zweisprachigkeit ihrer Schülerinnen und Schüler sowie ihres Personals.
-2
-Die Massnahmen zur Förderung der Zweisprachigkeit können namentlich
-folgende Formen annehmen:
-a) Zusammenarbeit unter den Schulen und den Sprachabteilungen,
+
 2
 
 412.0.11
 
 Mittelschulunterricht – R
 
-b)
-c)
-d)
-e)
-f)
-
-gemeinsame Lektionen oder vollständige Immersion,
-Besuch von Wahlfächern in der Partnersprache,
-gemeinsame kulturelle und sportliche Aktivitäten oder solche in der
+Die Massnahmen zur Förderung der Zweisprachigkeit können namentlich
+folgende Formen annehmen:
+a) Zusammenarbeit unter den Schulen und den Sprachabteilungen,
+b) gemeinsame Lektionen oder vollständige Immersion,
+c) Besuch von Wahlfächern in der Partnersprache,
+d) gemeinsame kulturelle und sportliche Aktivitäten oder solche in der
 Partnersprache,
-zweisprachige Klassen,
+e) zweisprachige Klassen,
+f)
 Sprach- und Kulturaustausche.
+2
 
 Art. 7
 Zweisprachige Klassen
@@ -147,20 +143,24 @@ Die Schuldirektorin oder der Schuldirektor genehmigt den Aufenthalt, entsprechen
 
 Allgemeiner Schulbetrieb
 
-3.1 Schuljahr (Art. 15 MSG)
+3.1
+
+Schuljahr (Art. 15 MSG)
+
 Art. 9
 Schulkalender
 1
 Im Schulkalender werden der Anfang und das Ende des Schuljahres, die
 Schulferien und allfällige besondere Veranstaltungen festgelegt.
-2
-Die BKAD sorgt gemäss den diesbezüglichen gesetzlichen und reglementarischen Bestimmungen für die Koordination des Schulkalenders der Mittelschulen mit denjenigen der anderen Bildungsstufen.
 
 3
 
 412.0.11
 
 Mittelschulunterricht – R
+
+Die BKAD sorgt gemäss den diesbezüglichen gesetzlichen und reglementarischen Bestimmungen für die Koordination des Schulkalenders der Mittelschulen mit denjenigen der anderen Bildungsstufen.
+2
 
 Art. 10
 Zahl und Dauer der Lektionen
@@ -182,8 +182,7 @@ Sicherheit der Schülerinnen und Schüler sowie der Nachhaltigkeit gewidmet.
 Die Eltern minderjähriger Schülerinnen und Schüler werden über die schulischen Aktivitäten ausserhalb des Stundenplans informiert.
 4
 Sämtliche Schülerinnen und Schüler nehmen daran teil, es sei denn, die
-Schuldirektorin oder der Schuldirektor gewährt aus stichhaltigen Gründen
-eine individuelle Dispens.
+Schuldirektorin oder der Schuldirektor gewährt aus stichhaltigen Gründen eine individuelle Dispens.
 3.2
 
 Urlaube und unvorhergesehene Absenzen (Art. 16 MSG)
@@ -296,7 +295,10 @@ Die Schuldirektorenkonferenz kann eine Mindestpräsenzzeit festlegen.
 
 Mittelschulunterricht – R
 
-3.3 Lehrplan (Art. 17 MSG)
+3.3
+
+Lehrplan (Art. 17 MSG)
+
 Art. 20
 Inhalt
 1
@@ -321,8 +323,8 @@ c) Fachmittelschulausweis und Fachmaturitätszeugnis,
 d)
 
 Ausweis über die Ergänzungsprüfung Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen,
-e) Bestätigung über die Ergänzungsprüfung, welche die Zulassung zum
-Aufnahmeverfahren an die HEP-PH FR ermöglicht.
+e) Bescheinigung der bestandenen Prüfung für das Zulassungsverfahren
+zur Ausbildung zur Lehrperson für die Primarstufe der Universität Freiburg.
 2
 Die Bestimmungen über weitere Ausweise nach Artikel 8 MSG bleiben vorbehalten.
 3.5
@@ -500,7 +502,10 @@ Im Notfall müssen die Schülerinnen und die Schüler sowie das Personal der
 Schule in der Lage sein, adäquat zu reagieren. Zu diesem Zweck erarbeitet
 die Schuldirektorin oder der Schuldirektor ein Verfahren, das die Sicherheit
 der Schülerinnen und Schüler sowie des Schulpersonals gewährleistet.
-3.8 Benützung der Schulräumlichkeiten durch Dritte (Art. 26 MSG)
+3.8
+
+Benützung der Schulräumlichkeiten durch Dritte (Art. 26 MSG)
+
 Art. 32
 Grundsätze
 1
@@ -539,7 +544,10 @@ Tarife und Weisungen
 1
 Die BKAD legt in Abstimmung mit dem Hochbauamt die Gebührentarife
 und Weisungen für die Nutzung der Schulräumlichkeiten durch Dritte fest.
-4 Eltern (Art. 28–30 MSG)
+4
+
+Eltern (Art. 28–30 MSG)
+
 Art. 36
 Elterninformation – Grundsätze
 1
@@ -581,9 +589,10 @@ Art. 39
 Elternvereine
 1
 Die Direktionsräte unterhalten regelmässige Kontakte mit den Elternvereinen, insbesondere in Zusammenhang mit dem allgemeinen Schulbetrieb.
-5 Schülerinnen und Schüler
+5
 5.1
 
+Schülerinnen und Schüler
 Aufnahme (Art. 31–35 MSG)
 
 Art. 40
@@ -849,7 +858,10 @@ Art. 57
 Weitere Unterstützungsmassnahmen
 1
 Die Gewährung von pädagogisch-therapeutischen oder verstärkten sonderpädagogischen Massnahmen wird in der Spezialgesetzgebung geregelt.
-5.5 Beurteilung der Schularbeit (Art. 39 MSG)
+5.5
+
+Beurteilung der Schularbeit (Art. 39 MSG)
+
 Art. 58
 Ziele der Beurteilung
 1
@@ -984,8 +996,11 @@ Zustand der Schulräumlichkeiten
 1
 Die Schuldirektorin oder der Schuldirektor überprüft regelmässig, ob die
 Räumlichkeiten, das Mobiliar und bestimmte Lehrmaterialien den Anforderungen von Artikel 41 Abs. 2 MSG entsprechen, und informiert das zuständige Amt über allfällige Mängel.
-5.8 Bearbeiten von Personendaten der Schülerinnen und Schüler (Art.
+5.8
+
+Bearbeiten von Personendaten der Schülerinnen und Schüler (Art.
 43 MSG)
+
 Art. 68
 Inhalte der Datenbanken oder Schülerdateien
 1
@@ -998,6 +1013,7 @@ c)
 d)
 e)
 f)
+
 g)
 h)
 i)
@@ -1145,13 +1161,17 @@ Sanktionen vorbehalten.
 5
 Die BKAD kann Bestimmungen, namentlich zum obligatorischen Inhalt des
 Internetauftritts und zur Publikation von Personendaten, erlassen.
+
 25
 
 412.0.11
 
 Mittelschulunterricht – R
 
-5.9 Erzieherische und disziplinarische Massnahmen (Art. 44 MSG)
+5.9
+
+Erzieherische und disziplinarische Massnahmen (Art. 44 MSG)
+
 Art. 75
 Erzieherische Massnahmen
 1
@@ -1253,10 +1273,11 @@ c) die Verfügung einer Disziplinarmassnahme im Sinne von Artikel 76,
 d) die Nichtzulassung zu den Abschlussprüfungen oder den Misserfolg an
 letzteren.
 6
+6.1
 
 Organisation der Schulen
+Schulkommission (Art. 53–55 MSG)
 
-6.1 Schulkommission (Art. 53–55 MSG)
 Art. 82
 Ernennung und Absetzung der Mitglieder
 1
@@ -1306,6 +1327,7 @@ Sie genehmigt die Statuten des Schülerrates.
 Direktionsrat (Art. 56 MSG)
 
 e)
+
 f)
 
 Art. 85
@@ -1337,6 +1359,7 @@ h) Auswahl der Bewerbungen für die Anstellung des Lehrpersonals sowie
 des administrativen und technischen Personals,
 i)
 obligatorische Weiterbildung des Lehrpersonals,
+
 29
 
 412.0.11
@@ -1364,7 +1387,10 @@ die Präsidentin oder der Präsident der Schuldirektorenkonferenz mindestens
 einmal jährlich eine Versammlung der Direktionsräte aller Mittelschulen ein.
 2
 Das Amt nimmt an den Sitzungen teil.
-6.3 Schuldirektorinnen und Schuldirektoren (Art. 57 und 58 MSG)
+6.3
+
+Schuldirektorinnen und Schuldirektoren (Art. 57 und 58 MSG)
+
 Art. 88
 Befugnisse (Art. 58 MSG)
 1
@@ -1529,6 +1555,7 @@ oder des Schuldirektors, für einen effizienten Ressourceneinsatz.
 Mittelschulunterricht – R
 
 b)
+
 c)
 d)
 e)
@@ -1578,11 +1605,7 @@ a) kontrolliert die Anwendung der Studienreglemente der Bildungsgänge,
 Mittelschulunterricht – R
 
 b)
-c)
-d)
-e)
-f)
-g)
+
 h)
 
 bestimmt, welche Hilfs- und Arbeitsmittel bei den schriftlichen Prüfungen erlaubt sind,
@@ -1596,7 +1619,18 @@ entscheidet über Ausnahmebewilligungen und bewilligt besondere
 Massnahmen,
 kann Expertinnen und Experten beiziehen.
 
-6.7 Lehrpersonenkonferenz (Art. 64 MSG)
+6.7
+
+Lehrpersonenkonferenz (Art. 64 MSG)
+
+c)
+
+d)
+
+e)
+f)
+g)
+
 Art. 96
 Zusammensetzung und Arbeitsweise
 1
@@ -1673,7 +1707,10 @@ Hochschulen sicher.
 
 Mittelschulunterricht – R
 
-6.9 Besondere Aufgaben
+6.9
+
+Besondere Aufgaben
+
 Art. 100 Klassenlehrperson
 1
 Die Klassenlehrerin oder der Klassenlehrer hat die Verantwortung für die
@@ -1799,10 +1836,11 @@ die Bedingungen für die Aufnahme von Schülerinnen und Schülern,
 Mittelschulunterricht – R
 
 g)
+9
 
 die Modalitäten der staatlichen Aufsicht.
+Beratungsdienste (Art. 73–75 MSG)
 
-9 Beratungsdienste (Art. 73–75 MSG)
 Art. 112 Psychologischer Beratungsdienst
 1
 Der psychologische Beratungsdienst ist administrativ dem Amt zugeordnet;
@@ -2188,20 +2226,125 @@ Quelle (ASF seit 2002)
 Mittelschulunterricht – R
 Beschluss
 14.06.2022
+17.06.2025
+17.06.2025
+23.06.2025
 
 Berührtes Element
 Art. 71 Abs. 2, g)
+Art. 5 Abs. 2
+Art. 21 Abs. 1, e)
+Art. 4 Abs. 1
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.08.2022
+01.08.2025
+01.08.2025
+01.08.2025
+
+Quelle (ASF seit 2002)
 2022_066
+2025_038
+2025_038
+2025_044
+
+Inkrafttreten
+01.08.2021
+01.08.2025
+01.08.2025
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.08.2025
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2022
+01.02.2022
+01.08.2022
+01.08.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2021_056
+2025_044
+2025_038
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2025_038
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_010
+2022_026
+2022_066
+2022_066
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 4 Abs. 1
+Art. 5 Abs. 2
 Art. 7 Abs. 4
 Art. 8 Abs. 2
 Art. 9 Abs. 2
@@ -2210,6 +2353,7 @@ Art. 10 Abs. 2
 Art. 12 Abs. 2
 Art. 12 Abs. 3
 Art. 20 Abs. 1
+Art. 21 Abs. 1, e)
 Art. 22 Abs. 5
 Art. 26 Abs. 3
 Art. 27 Abs. 1
@@ -2239,12 +2383,6 @@ Art. 82 Abs. 2
 Art. 83 Abs. 2
 Art. 88 Abs. 3
 Art. 94 Abs. 1, d)
-Art. 95 Abs. 1, f)
-Art. 96 Abs. 3
-Art. 101 Abs. 1, c)
-Art. 108 Abs. 1
-Art. 110 Abs. 1
-Art. 111 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -2288,12 +2426,11 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 
 Beschluss
 26.05.2021
+23.06.2025
+17.06.2025
 04.03.2022
 04.03.2022
 04.03.2022
@@ -2302,6 +2439,7 @@ Beschluss
 04.03.2022
 04.03.2022
 04.03.2022
+17.06.2025
 04.03.2022
 04.03.2022
 04.03.2022
@@ -2331,111 +2469,19 @@ Beschluss
 04.03.2022
 04.03.2022
 04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
-04.03.2022
 
 44
-
-Inkrafttreten
-01.08.2021
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.01.2022
-01.02.2022
-01.08.2022
-01.08.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-
-Quelle (ASF seit 2002)
-2021_056
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_010
-2022_026
-2022_066
-2022_066
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
-2022_026
 
 412.0.11
 
 Mittelschulunterricht – R
 Berührtes Element
+Art. 95 Abs. 1, f)
+Art. 96 Abs. 3
+Art. 101 Abs. 1, c)
+Art. 108 Abs. 1
+Art. 110 Abs. 1
+Art. 111 Abs. 1
 Art. 112 Abs. 1
 Art. 113 Abs. 3
 Art. 113 Abs. 4
@@ -2452,8 +2498,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 04.03.2022
 04.03.2022
 04.03.2022
@@ -2472,8 +2530,20 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
 2022_026
 2022_026
 2022_026
