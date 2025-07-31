@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "406"
 title: "Verordnung über die Förderangebote der Volksschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/406/versions/2754/show_as_json"
+version: "2025-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/406/versions/4515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10134"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Förderangebote der Volksschule
 
-vom 12.04.2011 (Stand 01.08.2015)
+vom 12.04.2011 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>2</sup> Die IF-Lehrperson unterstützt auf Entscheid der Schulleitung Lernende mit einer vom schulpsychologischen Dienst diagnostizierten Teilleistungsschwäche, auch wenn diese die Stammklasse im Niveau A oder B oder die Niveaufächer A oder B besuchen.
 
-<sup>3</sup> Die Begabtenförderung erfolgt in der Sekundarschule in der Regel durch den Besuch von Fächern in den Stammklassen des Niveaus A und durch den Besuch von Niveaufächern A.
+<sup>3</sup> Die Begabungs- und Begabtenförderung wird in der Sekundarschule in allen Niveaus umgesetzt. \*
 
 ###### § 7 Massnahmen
 
@@ -183,13 +183,15 @@ beschliesst:
 
 <sup>1</sup> Nachhilfeunterricht wird Lernenden mit schulischen Defiziten erteilt, welche in der Regel durch längere krankheits- oder unfallbedingte Abwesenheiten oder durch einen Wechsel des Schulortes entstanden sind und innert kürzerer Zeit aufgeholt werden können. Damit wird diesen Lernenden der weitere Besuch der Regelklasse ermöglicht.
 
-###### § 20 Spezielle Angebote zur Förderung von Begabten
+###### § 20 Spezielle Angebote zur Begabungs- und Begabtenförderung \*
 
-<sup>1</sup> Zusätzlich zur Begabtenförderung im Rahmen der Integrativen Förderung können spezielle Angebote zur Förderung von Begabten bereitgestellt werden.
+<sup>1</sup> Zusätzlich zur Begabungs- und Begabtenförderung im Rahmen der Integrativen Förderung werden spezielle Angebote zur Förderung von Begabungen und Begabten bereitgestellt. \*
 
 <sup>2</sup> Die Angebote richten sich an Lernende mit besonderen Fähigkeiten oder besonders hoher Leistungsbereitschaft. Sie finden als speziell organisierte Angebote in Gruppen oder Klassen statt.
 
 <sup>3</sup> Sie können auch als regionale Angebote von einer Gemeinde, einem Verbund von Gemeinden oder von Privaten im Auftrag des Kantons geführt werden.
+
+<sup>3<sup>bis</sup></sup> Für die speziellen Angebote der Begabungs- und Begabtenförderung wird ein Pensum von 1 Lektion pro Klasse eingesetzt. \*
 
 <sup>4</sup> Im Rahmen der verfügbaren kantonalen Mittel kann die Dienststelle Volksschulbildung auf Gesuch der Wohngemeinde die Finanzierung der speziellen Förderung von Höchstbegabten im Einzelfall gemäss den Bestimmungen über die Sonderschulung bewilligen. \*
 
@@ -255,11 +257,11 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung über die Förderangebote der Volksschule vom 21. Dezember 1999[^10] wird aufgehoben.
 
-###### § 28 Übergangsbestimmungen
+###### § 28 \* …
 
-<sup>1</sup> Kleinklassen, die im Schuljahr 2011/2012 schon bestehen, können bis Ende Primarstufe, das Niveau D bis Ende Sekundarstufe I weitergeführt werden. Für sie gilt das bisherige Recht, insbesondere die Bestimmungen zu den Kleinklassen der Verordnung über die Förderangebote der Volksschule vom 21. Dezember 1999[^11] und für die Klassenbestände der bisherige § 7 der Volksschulbildungsverordnung vom 16. Dezember 2008[^12]. Auf das Schuljahr 2012/2013 werden keine neuen Kleinklassen mehr errichtet und keine neuen Lernenden mehr einer Kleinklasse zugewiesen.
+###### § 28a \* Übergangsbestimmung zur Änderung vom 4. Februar 2025.
 
-<sup>2</sup> Die Förderkonzepte der Gemeinden sind der Dienststelle Volksschulbildung bis spätestens Ende Schuljahr 2013/2014 zur Genehmigung zu unterbreiten.
+<sup>1</sup> Die Gemeinden haben die speziellen Angebote zur Begabungs- und Begabtenförderung bis zum 1. August 2027 einzuführen.
 
 ###### § 29 Inkrafttreten
 
@@ -272,8 +274,14 @@ G 2011 135
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 12.04.2011 | 01.08.2011 | Erstfassung | G 2011 135 |
+| § 6 Abs. 3 | 04.02.2025 | 01.08.2025 | geändert | G 2025-020 |
 | § 17 | 20.01.2015 | 01.08.2015 | geändert | G 2015 44 |
+| § 20 | 04.02.2025 | 01.08.2025 | Titel geändert | G 2025-020 |
+| § 20 Abs. 1 | 04.02.2025 | 01.08.2025 | geändert | G 2025-020 |
+| § 20 Abs. 3<sup>bis</sup> | 04.02.2025 | 01.08.2025 | eingefügt | G 2025-020 |
 | § 20 Abs. 4 | 20.01.2015 | 01.08.2015 | eingefügt | G 2015 44 |
+| § 28 | 04.02.2025 | 01.08.2025 | aufgehoben | G 2025-020 |
+| § 28a | 04.02.2025 | 01.08.2025 | eingefügt | G 2025-020 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -282,6 +290,12 @@ G 2011 135
 | 12.04.2011 | 01.08.2011 | Erlass | Erstfassung | G 2011 135 |
 | 20.01.2015 | 01.08.2015 | § 17 | geändert | G 2015 44 |
 | 20.01.2015 | 01.08.2015 | § 20 Abs. 4 | eingefügt | G 2015 44 |
+| 04.02.2025 | 01.08.2025 | § 6 Abs. 3 | geändert | G 2025-020 |
+| 04.02.2025 | 01.08.2025 | § 20 | Titel geändert | G 2025-020 |
+| 04.02.2025 | 01.08.2025 | § 20 Abs. 1 | geändert | G 2025-020 |
+| 04.02.2025 | 01.08.2025 | § 20 Abs. 3<sup>bis</sup> | eingefügt | G 2025-020 |
+| 04.02.2025 | 01.08.2025 | § 28 | aufgehoben | G 2025-020 |
+| 04.02.2025 | 01.08.2025 | § 28a | eingefügt | G 2025-020 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 405a
@@ -293,5 +307,3 @@ G 2011 135
 [^8]: SRL Nr. 408
 [^9]: SRL Nr. 409
 [^10]: G 1999 378 (SRL Nr. 406)
-[^11]: G 1999 378 (SRL Nr. 406)
-[^12]: SRL Nr. 405
