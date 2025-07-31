@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "700.100"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/246292/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14709"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gesetz
 über die Raumplanung und das öffentliche
 Baurecht
 (Baugesetz)
-Vom 1. Dezember 1997 (Stand 1. Januar 2023)
+Vom 1. Dezember 1997 (Stand 1. August 2025)
 Der Grosse Rat des Kantons Schaffhausen,
 beschliesst:
 
@@ -143,37 +143,36 @@ Standorte von verkehrsintensiven Einrichtungen sind im Richtplan zu bezeichnen. 
 bei denen wegen ihrer Grösse oder Bedeutung zu erwarten ist, dass sie erhebliche Auswirkungen auf die Siedlungs-, Verkehrs- oder Versorgungsstrukturen haben oder erhebliche Umweltbelastungen mit sich bringen. *
 4
 
-Art. 5
-
-Zone für Abfallanlagen
-
-Der Regierungsrat bestimmt im Rahmen der Abfallplanung die Standorte
-der erforderlichen Deponien und anderen Entsorgungsanlagen in Übereinstimmung mit dem kantonalen Richtplan. Für die vorgesehenen Abfallanlagen kann das Baudepartement in Zusammenarbeit mit der Anlagenbetreiberin oder dem Anlagenbetreiber Nutzungszonen erlassen. Es sind nur Bauten
-und Anlagen zulässig, die dem Betrieb der Abfallanlagen dienen.
-1
-
 3
 
 700.100
+Art. 5
 
 Kanton Schaffhausen
+Kantonale Zone für Abfallanlagen und kantonale Zone für Anlagen für erneuerbare Energien *
 
-Das Baudepartement erlässt die erforderlichen Nutzungsvorschriften. Diese regeln insbesondere Zweck, Lage, Grösse, Erschliessung und Gestaltung
-der Bauten und Anlagen. Im Rahmen eines Gesamtkonzeptes enthalten die
-Nutzungsvorschriften zudem Angaben über den Betrieb der Abfallanlagen,
-die allfällige Wiederherstellung und Nachnutzung des Geländes sowie weitere, für die Beurteilung der Umweltverträglichkeit erforderliche Informationen.
+Der Regierungsrat bestimmt basierend auf der kantonalen Abfallplanung
+die Standorte der erforderlichen Deponien und anderen Entsorgungsanlagen
+in Übereinstimmung mit dem kantonalen Richtplan. Ebenso bestimmt er basierend auf der kantonalen Energiestrategie die Standorte für Energieversorgungsanlagen von kantonalem Interesse und in Übereinstimmung mit dem
+kantonalen Richtplan. Für diese Anlagen kann das Baudepartement kantonale Nutzungszonen erlassen. Es sind nur Bauten und Anlagen zulässig, die
+der Produktion, Verteilung oder Speicherung von erneuerbaren Energien
+oder dem Betrieb der Abfallanlagen dienen. *
+1
+
+Das Baudepartement erlässt die erforderlichen Bau- und Nutzungsvorschriften. Diese regeln insbesondere Zweck, Lage, Grösse, Erschliessung
+und Gestaltung der Bauten und Anlagen und enthalten Angaben über den
+Betrieb der Anlagen, die allfällige Wiederherstellung und Nachnutzung des
+Geländes. Der zugehörige Planungsbericht zeigt das Gesamtkonzept auf
+und enthält weitere, für die Beurteilung der Umweltverträglichkeit erforderliche Informationen. *
 2
 
 Das Baudepartement hört die betroffenen Gemeinden vorgängig an und
-legt die Planentwürfe samt den dazugehörigen Vorschriften öffentlich auf.
-Das Verfahren richtet sich sinngemäss nach Art. 11. Die Planfestsetzung
-kann mit der Erteilung einer Baubewilligung verbunden werden, sofern dabei
-die Vorschriften des Bewilligungsverfahrens eingehalten werden.
+legt die Planentwürfe samt den dazugehörigen Bau- und Nutzungsvorschriften öffentlich auf. Soweit erforderlich kann das Baudepartement Landumlegungen anordnen. Das Verfahren für den Erlass einer kantonalen Nutzungszone entspricht sinngemäss jenem für die kommunalen Bau- und Zonenordnungen. Art. 11 folgende sind sinngemäss anwendbar. Die Planfestsetzung
+wird in der Regel mit der Erteilung einer Baubewilligung verbunden, sofern
+dabei die Vorschriften des Bewilligungsverfahrens eingehalten werden. *
 3
 
-Mit der Genehmigung der Zone für Abfallanlagen durch den Regierungsrat
-sind die kommunalen Bauvorschriften und Planungen für das betreffende
-Gebiet aufgehoben.
+Mit der Genehmigung der Zone für Abfallanlagen oder einer Zone für erneuerbare Energien durch den Regierungsrat sind die kommunalen Bauvorschriften und Planungen für das betreffende Gebiet aufgehoben. *
 4
 
 3 Vorschriften und Planungen der Gemeinden
@@ -184,6 +183,12 @@ Nutzungsplanung
 Die Gemeinden ordnen die Nutzung ihres Gebietes im Rahmen der übergeordneten Vorschriften und Planungsgrundsätze durch den Erlass von
 Bauordnungen, Zonenplänen, Baulinien-, Quartier- und Landumlegungsplänen.
 1
+
+4
+
+Kanton Schaffhausen
+
+700.100
 
 Die Bauordnungen und Zonenpläne der Gemeinden bedürfen zu ihrer Verbindlichkeit der Genehmigung des Regierungsrates, dem volle Überprüfungsbefugnis zukommt. Sie sind vor dem Beschluss durch die Gemeinde
 dem Baudepartement zur Vorprüfung einzureichen.
@@ -201,16 +206,6 @@ können die Gemeinden in den Bauordnungen Vorschriften aufstellen über: *
 1.
 2.
 3. *
-
-4
-
-die Information und Mitwirkung der Bevölkerung bei kommunalen Planungsvorhaben
-Richtpläne des Gemeinderates über die angestrebte Siedlungs- und
-Landschaftsentwicklung
-die Gesamthöhen und Geschosszahlen sowie die Gebäudelängen
-und Gebäudebreiten
-
-Kanton Schaffhausen
 4.
 5. *
 
@@ -220,16 +215,12 @@ Kanton Schaffhausen
 9.
 10.
 11. *
-12.
 
-13.
-14.
-15.
-16.
-17.
-
-700.100
-
+die Information und Mitwirkung der Bevölkerung bei kommunalen Planungsvorhaben
+Richtpläne des Gemeinderates über die angestrebte Siedlungs- und
+Landschaftsentwicklung
+die Gesamthöhen und Geschosszahlen sowie die Gebäudelängen
+und Gebäudebreiten
 die Abstände zu anderen Gebäuden sowie zu den Grenzen privaten
 Grundeigentums
 die Höchst- und Mindestausnützung des Baugrundes, die Stellung
@@ -244,6 +235,20 @@ Naturobjekte und Schutzgebiete
 Einfriedungen und Geländeveränderungen
 Solaranlagen, Mobilfunk- und Aussenantennen, Art und Standort von
 Reklamen und Firmenschildern
+
+5
+
+700.100
+12.
+
+13.
+14.
+15.
+16.
+17.
+
+Kanton Schaffhausen
+
 die Anlegung von Einstellräumen für Fahr- und Motorfahrräder auf
 privatem Grund bei Neu-, Umbauten und Zweckänderungen und über
 die Pflicht zur Erstellung von Abstellplätzen für Motorfahrzeuge auf
@@ -263,12 +268,8 @@ Ausserdem erlassen die Gemeinden die Ausführungsbestimmungen, für
 die sie aufgrund ausdrücklicher Gesetzesvorschrift zuständig sind.
 2
 
-5
-
-700.100
 Art. 8
 
-Kanton Schaffhausen
 Zonenplan: Allgemeines
 
 Mit dem Zonenplan unterteilen die Gemeinden ihr Gebiet durch das Ausscheiden von Bauzonen und Landwirtschaftszonen in Baugebiet und Nichtbaugebiet und legen die erforderlichen Schutzzonen fest.
@@ -288,6 +289,12 @@ für die Wiederherstellung des ursprünglichen Zustands verlangen. Der
 Gemeinderat erlässt einen Feststellungsentscheid über das Dahinfallen der
 Zonenplanänderung und publiziert diesen. *
 3
+
+6
+
+Kanton Schaffhausen
+
+700.100
 
 Die Gemeinden sind verpflichtet, die Geodaten im Planungsbereich digital
 so zu führen, dass sie den durch den Kanton vorgegebenen Daten- und Darstellungsmodellen entsprechen. Die Gemeinden können Erweiterungen vorsehen. *
@@ -311,12 +318,7 @@ und den Gemeinden je zur Hälfte getragen. Die Gemeinden sind verpflichtet,
 gestützt auf die Gefahrenkarten die erforderlichen Gefahrenzonen und entsprechenden Schutzbestimmungen festzulegen.
 2
 
-6
-
-Kanton Schaffhausen
 Art. 9
-
-700.100
 
 Zonenplan: Zone für öffentliche Bauten, Anlagen und Grünflächen
 
@@ -341,8 +343,12 @@ Enteignungsgesetz durchzuführen. Das Enteignungsverfahren beschränkt
 sich auf die Behandlung der angemeldeten Forderungen.
 5
 
+7
+
+700.100
 Art. 10
 
+Kanton Schaffhausen
 Zonenplan: Materialabbauzone
 
 Gemeinden, die über nutzbare Bodenschätze wie Stein, Kies, Sand, Lehm
@@ -363,12 +369,6 @@ Die Gemeinden können im Zonenplan Gebiete ausscheiden, in welchen
 Mobilfunkanlagen grundsätzlich zulässig oder unzulässig sind (Positiv- oder
 Negativplanung) oder nur der Quartierversorgung dienen dürfen.
 1
-
-7
-
-700.100
-
-Kanton Schaffhausen
 
 Vorbehalten bleiben Ausnahmebewilligungen aufgrund überwiegender Interesse an der Versorgung mit Mobilfunkdiensten im Rahmen des Bundesrechts, wenn diese auf andere Weise nicht sichergestellt werden kann.
 2
@@ -395,6 +395,12 @@ Zonenplanes ein vereinfachtes Verfahren vorsehen und den Gemeinderat
 zur Beschlussfassung für zuständig erklären.
 4
 
+8
+
+Kanton Schaffhausen
+
+700.100
+
 Gegen die Änderung von Zonenplänen kann Rekurs beim Regierungsrat
 erheben, wer davon berührt ist und ein schutzwürdiges Interesse an der Aufhebung oder Änderung des Beschlusses dartut. Das Verfahren richtet sich
 nach dem Gesetz über den Rechtsschutz in Verwaltungssachen.
@@ -420,12 +426,7 @@ Der Gemeinderat ist ausserdem befugt, unter Angabe des besonderen
 Zwecks, andere Baulinien wie Innenbaulinien, Sekundärbaulinien oder Katastrophenbaulinien festzulegen.
 4
 
-8
-
-Kanton Schaffhausen
 Art. 13
-
-700.100
 
 Baulinienplan: Inhalt
 
@@ -447,6 +448,12 @@ Baulinienplan: Verfahren
 Die Baulinienpläne sind mit den notwendigen Erläuterungen im Amtsblatt
 auszuschreiben und während 20 Tagen zur Einsicht aufzulegen. Die betroffenen Grundeigentümerinnen und Grundeigentümer sind davon mit eingeschriebenem Brief in Kenntnis zu setzen.
 1
+
+9
+
+700.100
+
+Kanton Schaffhausen
 
 Innerhalb der Auflagefrist können gegen die Baulinienpläne beim Gemeinderat schriftlich Einsprachen erhoben werden.
 2
@@ -472,12 +479,8 @@ Bei kleinen Änderungen kann mit Zustimmung der von der Änderung
 Betroffenen und mit Genehmigung des Baudepartementes auf die öffentliche Planauflage verzichtet werden.
 2
 
-9
-
-700.100
 Art. 16
 
-Kanton Schaffhausen
 Baulinienplan: Wirkungen
 
 Bauten und Anlagen sind an die Baulinie zu stellen, soweit der Zweck der
@@ -498,7 +501,12 @@ Abs. 3 ohne Anspruch auf Entschädigung zu entfernen. Die Beseitigungspflicht is
 Grundeigentümers im Grundbuch anmerken zu lassen.
 4
 
+10
+
+Kanton Schaffhausen
 Art. 17
+
+700.100
 
 Quartierplan: Grundsatz und Zweck
 
@@ -519,12 +527,7 @@ Unternehmen abgebaut werden sollen, erlässt der Gemeinderat einen Quartierplan,
 Erschliessung, Abbau und Wiederherstellung enthält.
 4
 
-10
-
-Kanton Schaffhausen
 Art. 18
-
-700.100
 
 Quartierplan: Besonderer Inhalt und Verfahren
 
@@ -549,8 +552,12 @@ Im Übrigen finden die Verfahrensbestimmungen über den Baulinienplan
 auf das Quartierplanverfahren sinngemäss Anwendung.
 5
 
+11
+
+700.100
 Art. 19
 
+Kanton Schaffhausen
 Landumlegung: Grundsätze
 
 Der Gemeinderat kann eine Landumlegung anordnen, wenn die Durchführung einer Planung oder die zweckmässige Nutzung oder Erschliessung eines Gebiets gemäss Bauordnung, Zonen-, Baulinien- oder Quartierplan
@@ -572,12 +579,8 @@ Gründen nicht zweckmässig ist. Sie ist von jenen Grundeigentümerinnen
 und Grundeigentümern zu entrichten, die bei der Neuzuteilung der Grundstücke besondere Vorteile erlangen.
 4
 
-11
-
-700.100
 Art. 20
 
-Kanton Schaffhausen
 Landumlegung: Verfahren
 
 Die Anordnung der Landumlegung, die über die Ausdehnung des in die
@@ -601,6 +604,12 @@ Die Kosten der Landumlegung sind von den Grundeigentümerinnen und
 Grundeigentümern im Verhältnis ihres Vorteils an der Umlegung zu tragen.
 2
 
+12
+
+Kanton Schaffhausen
+
+700.100
+
 Nach Durchführung des Einspracheverfahrens kann gegen den Entscheid
 des Gemeinderates innert 30 Tagen die Kommission für Enteignungen, Gebäudeversicherung und Brandschutz angerufen werden. Das Verfahren richtet sich nach den Bestimmungen des kantonalen Enteignungsgesetzes 1). *
 3
@@ -620,16 +629,7 @@ Lasten desjenigen Grundstückes einzutragen ist, für welches die Kosten und
 Entschädigungen geschuldet sind.
 2
 
-1)
-
-12
-
-SHR 711.100.
-
-Kanton Schaffhausen
 Art. 23
-
-700.100
 
 Grenzbereinigung
 
@@ -644,8 +644,16 @@ Die aus einer Grenzbereinigung entstehenden Vor- und Nachteile sind auszugleiche
 Die Verfahrensgrundsätze der Landumlegung sind sinngemäss anwendbar.
 3
 
+1)
+
+SHR 711.100.
+
+13
+
+700.100
 Art. 24
 
+Kanton Schaffhausen
 Planungen aus privater Initiative
 
 Verlangt die Mehrheit der Grundeigentümerinnen und Grundeigentümer eines Planungsgebietes oder verlangen mehrere Grundeigentümerinnen und
@@ -672,12 +680,8 @@ In begründeten Fällen kann das Baudepartement auf Gesuch hin die Wirkung der P
 Den Rekursen gegen die Verfügung einer Planungszone kommt nur aufschiebende Wirkung zu, wenn die Rekursinstanz sie gewährt.
 4
 
-13
-
-700.100
 Art. 26
 
-Kanton Schaffhausen
 Planungszone (Bausperre): durch das Baudepartement
 
 Das Baudepartement kann zur Sicherung kantonaler Planungen und
@@ -689,6 +693,12 @@ Ist eine Gemeinde mit dem Erlass oder der Anpassung der Nutzungspläne
 im Rückstand, kann das Baudepartement zur Durchsetzung wichtiger Anliegen der Raumplanung ersatzweise eine Planungszone verfügen, welcher
 die Wirkungen gemäss Art. 25 Abs. 1 zukommen.
 2
+
+14
+
+Kanton Schaffhausen
+
+700.100
 
 Die Planungszone ist vom Baudepartement aufzuheben, sobald kantonale
 oder kommunale Bestimmungen vorliegen, die dem Planungsziel entsprechen. Die Dauer der Planungszone beträgt längstens drei Jahre; sie kann in
@@ -723,18 +733,11 @@ Art. 27a * Baureife und Erschliessung: Grundsatz
 Bauten und Anlagen dürfen nur bewilligt werden, wenn:
 
 a)
-
-14
+b)
 
 das Grundstück sich nach Lage, Form und Grösse für die geplante
 Überbauung eignet und die erforderlichen Planungen im Sinne von
 Art. 6 bestehen
-
-Kanton Schaffhausen
-b)
-
-700.100
-
 eine hinreichende, rechtlich gesicherte Zufahrt, eine ausreichende
 Versorgung mit Energie, Trink- und Löschwasser sowie eine
 einwandfreie Abwasser- und Abfallbeseitigung gewährleistet sind
@@ -746,8 +749,12 @@ haushälterische Nutzung des Bodens und der Energie erzielt werden kann.
 Die Anforderungen an Erschliessungsanlagen und Erschliessungsplanungen werden in einer Verordnung des Regierungsrates näher umschrieben.
 3
 
+15
+
+700.100
 Art. 28
 
+Kanton Schaffhausen
 Baureife und Erschliessung: Aufgaben der Gemeinden
 
 Die Gemeinden erlassen Richtpläne über die technische, finanzielle und
@@ -786,12 +793,6 @@ Kostenanteile der Gemeinde und der übrigen Grundeigentümerinnen und
 Grundeigentümer, durch Verordnung.
 3
 
-15
-
-700.100
-
-Kanton Schaffhausen
-
 Art. 29a * Bauverpflichtung und Kaufrecht: Vertragliche Bauverpflichtung
 Zur Steigerung der Baulandverfügbarkeit kann die Gemeinde mit den
 Grundeigentümern und den Grundeigentümerinnen verwaltungsrechtliche
@@ -803,6 +804,12 @@ zu beachten.
 In Ausübung des Kaufrechts erworbene Grundstücke führt die Gemeinde
 so bald als möglich einer Überbauung zu.
 2
+
+16
+
+Kanton Schaffhausen
+
+700.100
 
 Art. 29b * Bauverpflichtung und Kaufrecht: Überbauungsverpflichtung und
 gesetzliches Kaufrecht der Gemeinden
@@ -829,12 +836,7 @@ das Kaufrecht ausüben, so erlässt sie eine entsprechende Verfügung mit
 dem zum Zeitpunkt der Verfügung amtlich geschätzten Verkehrswert. So erworbene Grundstücke sind innert nützlicher Frist der Überbauung zuzuführen.
 5
 
-16
-
-Kanton Schaffhausen
 Art. 30
-
-700.100
 
 Abstandsvorschriften: Gegenüber öffentlichem Grund, Landesgrenze und Gewässern
 
@@ -855,8 +857,12 @@ Die Gemeinden können gegen Entschädigung ihre schriftliche Zustimmung
 zu einer Unterschreitung des Abstandes nach Abs. 1 lit. a gegenüber öffentlichem Grund geben, sofern es sich nicht um eine Verkehrsfläche handelt. *
 2
 
+17
+
+700.100
 Art. 31 *
 
+Kanton Schaffhausen
 Abstandsvorschriften: Ausnahmen
 
 Die Bewilligungsbehörde kann Ausnahmen gewähren, allenfalls mit Bedingungen und Auflagen gemäss Art. 71:
@@ -890,12 +896,6 @@ Aus Gründen des Ortsbildschutzes und der Erhaltung der Bausubstanz
 können die Gemeinden in ihrer Bauordnung geringere Grenzabstände vorsehen. *
 4
 
-17
-
-700.100
-
-Kanton Schaffhausen
-
 Stützmauern bis zu einer Höhe von 1.5 m können an die Grenze gestellt
 werden. Sie dürfen bis zu einer Höhe von 1.0 m hinterfüllt oder freigelegt
 werden. Höhere Stützmauern haben einen Abstand von der Hälfte der Höhe
@@ -915,6 +915,12 @@ und verdichtete Siedlungsformen
 Bei geschlossener Bauweise muss in der Regel an die Seitenmauer der
 Nachbarbaute angebaut werden.
 1
+
+18
+
+Kanton Schaffhausen
+
+700.100
 
 Wurde bei offener Bauweise eine Baute an die Grenze gestellt, hat die
 Nachbarin oder der Nachbar das Recht, an die dem eigenen Grundstück zugewandte Seite im gleichen Ausmass anzubauen. Dies gilt nicht bei bestehenden Bauten in gestaffelter Bauweise.
@@ -939,12 +945,7 @@ massgeblichen Höhenmasse ohne Anrechnung an die Ausnützungsziffer
 ausgebaut und genutzt werden.
 1
 
-18
-
-Kanton Schaffhausen
 Art. 35
-
-700.100
 
 Gestaltung der Bauten: Grundsatz
 
@@ -965,8 +966,12 @@ An die Baubewilligung kann die Auflage geknüpft werden, dass Bäume bestehen bl
 erhalten oder geschaffen werden.
 4
 
+19
+
+700.100
 Art. 36
 
+Kanton Schaffhausen
 Gestaltung der Bauten: Besondere Gestaltungsvorschriften: Abstellplätze
 
 Die Gemeinden können in der Bauordnung oder durch besondere Bauvorschriften bestimmen, dass:
@@ -994,12 +999,8 @@ Schulhäusern, Spitälern und anderen Anlagen sind je nach Zweckbestimmung der B
 Spielplätze oder Grün- und Ruheflächen zu schaffen.
 1
 
-19
-
-700.100
 Art. 38 *
 
-Kanton Schaffhausen
 Gestaltung der Bauten: Besondere Gestaltungsvorschriften:
 Rücksicht auf Behinderte
 
@@ -1019,7 +1020,12 @@ und eingerichtet werden, dass sie im Bedarfsfall auf Bedürfnisse Behinderter
 anpassbar sind.
 3
 
+20
+
+Kanton Schaffhausen
 Art. 39
+
+700.100
 
 Weitere Anforderungen an Bauten und Anlagen: Bauliche Sicherheit und Schutz der Gesundheit
 
@@ -1048,14 +1054,9 @@ nachzurüsten.
 
 3
 
-20
-
 Der Regierungsrat regelt die Einzelheiten und die Ausnahmen.
 
-Kanton Schaffhausen
 Art. 40
-
-700.100
 
 Weitere Anforderungen an Bauten und Anlagen: Ausmündungen und Garagevorplätze
 
@@ -1075,8 +1076,12 @@ Garagevorplätze und Besucherparkplätze sind so anzulegen, dass die öffentlich
 
 Im Übrigen gelten die Vorschriften des Strassengesetzes.
 
+21
+
+700.100
 Art. 41
 
+Kanton Schaffhausen
 Weitere Anforderungen an Bauten und Anlagen: Einwirkungen
 
 Bauten und Anlagen sind unzulässig, wenn aus ihrer bestimmungsgemässen Benützung schädliche oder lästige Einwirkungen wie Lärm, Erschütterungen, Geruch, Abgase, Rauch, Russ, Dünste, Staub oder Strahlen auf die
@@ -1108,12 +1113,6 @@ bei Neuinstallationen sowie bei Ersatz und wesentlichen Änderungen
 haustechnischer Anlagen oder Anlagen im Freien wie Heizungs-,
 Wassererwärmungs-, Lüftungs-, Klima- und Kühlanlagen
 
-21
-
-700.100
-
-Kanton Schaffhausen
-
 Sofern kein Baubewilligungsverfahren erforderlich ist, sorgt die Eigentümerin bzw. der Eigentümer oder die bzw. der Nutzungsberechtigte selbst für die
 Einhaltung der energierechtlichen Vorschriften.
 2
@@ -1123,6 +1122,12 @@ Abweichungen von Grenzabstand, Baulinie, Ausnützungsziffer und Gebäudeabmessun
 den Minergie-, MuKEn-Standard oder einen vergleichbaren Baustandard erreichen, wird die Überschreitung von maximal 20 cm für die Wärmedämmung oder Anlage zur besseren Nutzung einheimischer erneuerbarer Energien bei der Berechnung insbesondere der Gebäudehöhe, der Gebäude-,
 Grenz-, Gewässer-, Strassen- oder Parkplatzabstände und bei den Baulinien nicht mitgezählt. *
 3
+
+22
+
+Kanton Schaffhausen
+
+700.100
 
 Der Regierungsrat erlässt die näheren Vorschriften und legt die zulässigen
 Energiebedarfswerte sowie die Wärme- und Kälteverluste fest. Die Einhaltung dieser Vorschriften kann der privaten Kontrolle unterstellt werden. Das
@@ -1151,12 +1156,6 @@ Bestehende Gebäude mit zentraler Wärmeversorgung für fünf oder mehr
 Nutzeinheiten sind bei einer Gesamterneuerung des Heizungs- oder Warmwassersystems inkl. Verteilung mit den Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten. *
 2
 
-22
-
-Kanton Schaffhausen
-
-700.100
-
 Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind pro
 Gebäude mit den Geräten zur Erfassung des Wärmeverbrauchs für Heizung
 auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle
@@ -1170,6 +1169,12 @@ Regulierung des individuellen Wärmeverbrauchs für Heizung und Warmwasser zu in
 Der Regierungsrat regelt die Einzelheiten und die Ausnahmen durch eine
 Verordnung. *
 5
+
+23
+
+700.100
+
+Kanton Schaffhausen
 
 Art. 42c * Weitere Anforderungen an Bauten und Anlagen: Energiehaushalt: Elektrizitätserzeugungsanlagen
 Die Erstellung von Elektrizitätserzeugungsanlagen mit fossilen Brennstoffen ist zulässig, wenn die im Betrieb entstehende Wärme fachgerecht und
@@ -1200,12 +1205,6 @@ Betreibern von gemeinschaftlichen, noch nicht voll ausgelasteten Energieerzeugun
 gewährt werden.
 3
 
-23
-
-700.100
-
-Kanton Schaffhausen
-
 Der Gesamtbetrag der jährlich zu vergebenden Beiträge und Darlehen
 hängt von der Ausgabenbewilligung durch den Kantonsrat auf dem Budgetweg ab. Auf Beiträge oder Darlehen besteht kein Rechtsanspruch. *
 4
@@ -1216,12 +1215,19 @@ Art. 42ebis *Energie- und Klimafonds
 Der Kanton errichtet einen Energie- und Klimafonds. Dieser bezweckt:
 
 a)
+
+24
+
+Die Förderung erneuerbarer Energien, der Energieeffizienz und die
+Reduktion klimaschädlicher Gase. Dazu wird ein Fonds für den Teilbereich «Energie / Klimaschutz» geführt
+
+Kanton Schaffhausen
 b)
 
 2
 
-Die Förderung erneuerbarer Energien, der Energieeffizienz und die
-Reduktion klimaschädlicher Gase. Dazu wird ein Fonds für den Teilbereich «Energie / Klimaschutz» geführt
+700.100
+
 Die Förderung von Massnahmen zur Anpassung an den Klimawandel. Dazu wird ein Fonds für den Teilbereich «Klimaanpassung» geführt
 
 Der Fonds wird durch allgemeine Staatsmittel geäufnet.
@@ -1256,17 +1262,11 @@ b)
 
 c)
 
-24
-
 eine effiziente Energienutzung ermöglichen, eine Senke von klimaschädlichen Gasen fördern oder den Ausstoss von klimaschädlichen
 Gasen reduzieren oder
 die Nutzung von erneuerbaren und umweltverträglich produzierten
 Energien, insbesondere Elektrizität aus Neuanlagen, welche Sonnenenergie, Biomasse, Geothermie, Windenergie und Wasserkraft verwenden oder
 die Nutzung von Abwärme ermöglichen
-
-Kanton Schaffhausen
-
-700.100
 
 Art. 42equater * Finanzhilfen Klimaanpassung
 Finanzhilfen können an direkte oder indirekte Massnahmen zur Anpassung
@@ -1282,8 +1282,12 @@ den Gleichschritt in der Anpassung in den verschiedenen Gemeinden
 ermöglichen oder
 Anreize für ökologisch sinnvolle Vorhaben schaffen
 
+25
+
+700.100
 Art. 42f *
 
+Kanton Schaffhausen
 Weitere Anforderungen an Bauten und Anlagen: Energiehaushalt: Ortsfeste elektrische Widerstandsheizungen
 
 Die Neuinstallation ortsfester elektrischer Widerstandsheizungen zur Gebäudebeheizung ist nicht zulässig. Notheizungen sind in begrenztem Umfang zulässig.
@@ -1315,12 +1319,6 @@ Wassererwärmer zu ersetzen, welche den Anforderungen dieses Gesetzes
 entsprechen.
 1
 
-25
-
-700.100
-
-Kanton Schaffhausen
-
 Bestehende dezentrale, ortsfeste Wassererwärmer, welche ausschliesslich
 direkt elektrisch beheizt werden, sind im Rahmen eines tiefgreifenden Umbaus durch Systeme zu ersetzen, welche den Anforderungen dieses Gesetzes entsprechen.
 2
@@ -1334,7 +1332,12 @@ Für Neuanlagen und beim Ersatz für bestehende Anlagen für die Kühlung,
 Be- und Entfeuchtung von Räumen sind besonders effiziente Anlagen einzusetzen oder diese sind mit erneuerbarer Energie zu betreiben.
 1
 
+26
+
+Kanton Schaffhausen
 2
+
+700.100
 
 Der Regierungsrat regelt die Einzelheiten.
 
@@ -1365,12 +1368,7 @@ Freien sind nur zulässig, wenn sie mit erneuerbarer Energie oder mit nicht
 anderweitig nutzbarer Abwärme betrieben werden.
 1
 
-26
-
-Kanton Schaffhausen
 2
-
-700.100
 
 Ausnahmen können bewilligt werden, wenn:
 
@@ -1383,6 +1381,12 @@ Einrichtungen den Betrieb einer Heizung im Freien erfordert und
 bauliche und betriebliche Massnahmen nicht ausführbar oder unverhältnismässig sind und
 die Heizung im Freien mit einer temperatur- und feuchteabhängigen
 Regelung ausgerüstet ist
+
+27
+
+700.100
+
+Kanton Schaffhausen
 
 Art. 42k * Weitere Anforderungen an Bauten und Anlagen: Energiehaushalt: Optimierungsmassnahmen in Betriebsstätten *
 Betriebsstätten mit einem jährlichen Wärmeverbrauch von mehr als fünf Gigawattstunden oder einem jährlichen Elektrizitätsverbrauch von mehr als
@@ -1413,21 +1417,13 @@ Der Regierungsrat legt diesen Anteil zwischen 20 Prozent und 50 Prozent
 fest.
 2
 
-27
-
-700.100
-
-Kanton Schaffhausen
-
 Der Bezug erneuerbarer oder mit erneuerbaren Energien hergestellter synthetischer Brennstoffe ist als Ersatzlösung zulässig sofern:
 3
 
 1.
 2.
-3.
-4.
 
-4
+28
 
 beim Bezug von gasförmigen Brennstoffen der Energielieferant die
 Umsetzung gegenüber den Vollzugsbehörden gewährleisten kann
@@ -1435,6 +1431,15 @@ und in die entsprechenden Daten Einsicht gewährt
 beim Bezug von flüssigen Brennstoffen für die Baubewilligung des
 Wärmeerzeugerersatzes der Nachweis für die einmalige Hinterlegung
 von Zertifikaten für die Lebensdauer von 20 Jahren erbracht wurde
+
+Kanton Schaffhausen
+3.
+4.
+
+4
+
+700.100
+
 diese in der Schweiz aus grösstenteils schweizerischen Rohstoffen
 produziert wurden und
 die Zertifizierung und Bilanzierung durch eine unabhängige zentrale
@@ -1467,12 +1472,7 @@ der Bewilligung durch eine von der Behörde festzusetzende Garantieleistung
 sicherzustellen.
 2
 
-28
-
-Kanton Schaffhausen
 Art. 45
-
-700.100
 
 Besondere Bestimmungen: Campingplätze
 
@@ -1481,8 +1481,12 @@ erschlossenen Grundstücken in den dafür ausgeschiedenen Zonen bewilligt
 werden.
 1
 
+29
+
+700.100
 Art. 46
 
+Kanton Schaffhausen
 Besondere Bestimmungen: Parzellierung und Grenzverlegung
 
 Begehren auf Unterteilung von Grundstücken und Grenzverlegungen in
@@ -1521,11 +1525,11 @@ Die Bewilligungsbehörde kann von den Mobilfunkbetreibern für die Bewilligung v
 Standortevaluation durchführen.
 3
 
-29
-
-700.100
+30
 
 Kanton Schaffhausen
+
+700.100
 
 5 Altrechtliche Bauten und Anlagen, Ausnahmebewilligungen
 Art. 48
@@ -1577,13 +1581,12 @@ Aus wichtigen Gründen können Ausnahmen von einzelnen Vorschriften
 gewährt werden, wenn dadurch keine überwiegenden öffentlichen oder privaten Interessen verletzt werden.
 1
 
-30
-
-Kanton Schaffhausen
-Art. 52
+31
 
 700.100
+Art. 52
 
+Kanton Schaffhausen
 Ausnahmebewilligungen: Ausserhalb der Bauzonen: Neubau
 und Zweckänderung
 
@@ -1627,6 +1630,8 @@ b) *
 c)
 d) *
 
+32
+
 die Errichtung neuer und die Erneuerung, Änderung und Erweiterung
 bestehender Hoch- und Tiefbauten, inkl. kulturhistorisch sowie gesundheits- oder baupolizeilich und energetisch bedeutsame bauliche
 Massnahmen im Freien, an der Aussenhülle und im Innern bestehender Bauten
@@ -1636,15 +1641,13 @@ den Abbruch oder die Wiederherstellung einer Baute oder eines Teils
 davon
 die Errichtung von Jauchegruben sowie von Mauern und Einfriedungen, wenn sie die Höhe von 1.5 m übersteigen
 
-31
-
-700.100
+Kanton Schaffhausen
 e)
 f)
 g) *
 h)
 
-Kanton Schaffhausen
+700.100
 
 die Einrichtung von Abstellflächen für Motorfahrzeuge, Lagerungsplätzen, Ablagerungs- und Materialentnahmestellen, Zelt- und Campingplätzen
 Antennen- und Reklameanlagen
@@ -1681,13 +1684,12 @@ Bauten und Anlagen werden bewilligt, wenn sie den Vorschriften und Planungen von
 Der Abbruch von Bauten und Anlagen wird bewilligt, wenn nicht überwiegende Interessen des Ortsbildschutzes oder der Erhaltung kulturell wertvoller Bausubstanz entgegenstehen.
 2
 
-32
-
-Kanton Schaffhausen
-Art. 56
+33
 
 700.100
+Art. 56
 
+Kanton Schaffhausen
 Zuständige Behörde: Gemeinderat
 
 Zuständig für die Erteilung der Bewilligung ist mit Ausnahme der in Art. 57
@@ -1733,12 +1735,13 @@ Gemeinden als zuständig erklären, die eine fachlich qualifizierte Beurteilung
 gewährleisten.
 2
 
-33
-
-700.100
-Art. 58
+34
 
 Kanton Schaffhausen
+Art. 58
+
+700.100
+
 Verfahren: Gesuchsunterlagen und Einreichung des Gesuchs
 
 Das Baugesuch hat in doppelter, in den Fällen von Art. 57 in dreifacher
@@ -1784,13 +1787,12 @@ Das Baugesuch ist beim Gemeinderat einzureichen. Erfordert das Vorhaben Bewillig
 Eine in allen Gemeindekanzleien aufliegende und an Bauwillige abzugebende Weisung des Baudepartementes umschreibt die Einzelheiten.
 4
 
-34
-
-Kanton Schaffhausen
-Art. 59
+35
 
 700.100
+Art. 59
 
+Kanton Schaffhausen
 Verfahren: Aussteckung
 
 Mit der Einreichung des Baugesuches ist auf dem Baugrundstück eine
@@ -1842,12 +1844,13 @@ Anlagen ausserhalb der Bauzonen beträgt die Auflagefrist ausnahmslos
 30 Tage. *
 4
 
-35
-
-700.100
-Art. 62
+36
 
 Kanton Schaffhausen
+Art. 62
+
+700.100
+
 Wahrung von Ansprüchen Dritter: Geltendmachung
 
 Gegen das Bauvorhaben können innert der Auflagefrist mit schriftlicher Begründung beim Gemeinderat Einwendungen erhoben oder die Zustellung
@@ -1897,11 +1900,11 @@ Einwendungen, den Zustellungsbegehren und einer allfälligen Stellungnahme der B
 das Baudepartement weiterzuleiten.
 2
 
-36
-
-Kanton Schaffhausen
+37
 
 700.100
+
+Kanton Schaffhausen
 
 Das Baudepartement hat das Gesuch innert drei Monaten ab Eingang des
 gemeinderätlichen Antrages zu behandeln. Soweit die Zuständigkeit bei
@@ -1955,11 +1958,11 @@ der Gesuchstellerin oder dem Gesuchsteller davon Mitteilung zu machen. Es
 ist eine neue Frist für die Erledigung anzugeben.
 2
 
-37
-
-700.100
+38
 
 Kanton Schaffhausen
+
+700.100
 
 Bauvorhaben sind – vorbehältlich der Bestimmungen über Planungszonen
 (Art. 25 und 26) – nach dem zur Zeit des Entscheides über das Baugesuch
@@ -2013,13 +2016,12 @@ Privatrechtlich begründete Einsprachen gegen ein Bauvorhaben sind innert
 20 Tagen ab Erhalt des Baurechtsentscheides zur Erwirkung eines Bauverbotes schriftlich beim zuständigen Richter zu erheben.
 5
 
-38
-
-Kanton Schaffhausen
-Art. 70
+39
 
 700.100
+Art. 70
 
+Kanton Schaffhausen
 Vereinfachtes Verfahren
 
 Geringfügige Vorhaben, die keine wesentlichen nachbarlichen und öffentlichen Interessen berühren, können vom Gemeinderat nach schriftlicher Anzeige an die direkt betroffenen Anstösserinnen und Anstösser im vereinfachten Verfahren ohne Auflage, Aussteckung und öffentliche Ausschreibung bewilligt werden.
@@ -2069,12 +2071,13 @@ Bei einem Vorentscheid erlischt jede Verbindlichkeit, wenn nicht vor Ablauf
 dreier Jahre nach Eintritt der Rechtskraft ein Baugesuch eingereicht wird.
 2
 
-39
-
-700.100
-Art. 73
+40
 
 Kanton Schaffhausen
+Art. 73
+
+700.100
+
 Änderung der Pläne
 
 Nach Bekanntmachung des Baugesuches sind Planänderungen zulässig,
@@ -2127,11 +2130,11 @@ Grundeigentümerinnen und Grundeigentümer, deren Grundstücke durch
 Erschliessungswerke neu oder besser erschlossen werden und dadurch eine Wertvermehrung erfahren, sind zur Leistung von angemessenen Beiträgen an sämtliche dem Gemeinwesen erwachsende Kosten verpflichtet.
 1
 
-40
-
-Kanton Schaffhausen
+41
 
 700.100
+
+Kanton Schaffhausen
 
 Werden unüberbaute Grundstücke nachträglich eingezont und an bestehende Erschliessungswerke angeschlossen, ist ebenfalls ein angemessener
 Kostenbeitrag zu leisten.
@@ -2187,13 +2190,13 @@ der Fertigstellung des Erschliessungswerkes fällig. *
 
 2)
 
+42
+
 SHR 711.100.
 
-41
+Kanton Schaffhausen
 
 700.100
-
-Kanton Schaffhausen
 
 Nach Beginn der Bauarbeiten können die Gemeinden von den Grundeigentümerinnen und Grundeigentümern Akontobeiträge verlangen. Voraussetzung ist, dass Perimeterplan und Kostenverteiler mindestens in ihrer provisorischen Ausgestaltung bekannt sind.
 2
@@ -2244,13 +2247,12 @@ Die Organe der Baupolizei treffen im Rahmen ihrer Zuständigkeit alle
 Massnahmen, die zur Durchführung dieses Gesetzes und der gestützt darauf erlassenen Vorschriften und Verfügungen erforderlich sind.
 2
 
-42
-
-Kanton Schaffhausen
-Art. 82
+43
 
 700.100
+Art. 82
 
+Kanton Schaffhausen
 Vollzug: Übertragung von Vollzugsaufgaben
 
 Die Vollzugsbehörden können gemeinschaftliche Verwaltungsorgane oder
@@ -2303,11 +2305,11 @@ In schweren Fällen, insbesondere bei Ausführung von Bauvorhaben trotz
 Verweigerung der Bewilligung, bei Verletzung von Vorschriften aus Gewinnstreben und bei Rückfall kann die Busse bis auf Fr. 100'000.00 erhöht werden.
 2
 
-43
-
-700.100
+44
 
 Kanton Schaffhausen
+
+700.100
 
 Zuständig ist die Baubewilligungsbehörde, deren Strafbefugnis jedoch auf
 die Hälfte der Maximalstrafe begrenzt ist. Hält sie eine höhere Busse für geboten, überweist sie den Fall gemäss Art. 30 Abs. 4 EG zum StGB3) an die
@@ -2359,13 +2361,13 @@ noch nicht rechtskräftig bewilligt oder genehmigt sind.
 
 3)
 
-44
-
 Berichtigung durch das Büro des Kantonsrates infolge eines sinnstörenden Versehens (analog Art. 28 Abs. 3 des Gesetzes über den Kantonsrat).
 
-Kanton Schaffhausen
+45
 
 700.100
+
+Kanton Schaffhausen
 
 Das Gesetz ist anwendbar auf die Erhebung von Grundeigentümerbeiträgen an Erschliessungsanlagen, wenn bei Inkrafttreten dieses Gesetzes noch
 kein definitiver Kostenverteiler vorliegt.
@@ -2419,12 +2421,13 @@ Amtsblatt 1998, S. 1579.
 4)
 5)
 
-45
-
-700.100
-Art. T1 *
+46
 
 Kanton Schaffhausen
+Art. T1 *
+
+700.100
+
 Übergangsbestimmung zur Änderung vom 6. September 2010
 
 Die Baubegriffe und Messweisen der Bauordnungen der Gemeinden bleiben so lange in Kraft, bis die betreffende Gemeinde die Bauordnung und allenfalls den Zonenplan angepasst hat. Dies hat innert drei Jahren ab Inkrafttreten dieses Gesetzes zu erfolgen. Der Regierungsrat kann diese Frist in
@@ -2462,13 +2465,12 @@ gewachsene Geländeverlauf. Kann dieser infolge früherer Abgrabungen und
 Aufschüttungen nicht mehr festgestellt werden, ist vom natürlichen Geländeverlauf der Umgebung auszugehen. Aus planerischen oder erschliessungstechnischen Gründen kann das massgebende Terrain in einem Planungsoder im Baubewilligungsverfahren abweichend festgelegt werden.
 1
 
-46
-
-Kanton Schaffhausen
-Art. A1-2
+47
 
 700.100
+Art. A1-2
 
+Kanton Schaffhausen
 Gebäude
 
 Gebäude: Gebäude sind ortsfeste Bauten, die zum Schutz von Menschen,
@@ -2519,12 +2521,13 @@ Fassadenabschnitts nicht überschreiten.
 Rückspringende Gebäudeteile: Rückspringende Gebäudeteile sind gegenüber der Hauptfassade zurückversetzt.
 5
 
-47
-
-700.100
-Art. A1-4
+48
 
 Kanton Schaffhausen
+Art. A1-4
+
+700.100
+
 Längenbegriffe, Längenmasse
 
 Gebäudelänge: Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.
@@ -2571,11 +2574,11 @@ Dachgeschosse: Dachgeschosse sind Geschosse, deren Kniestockhöhen
 tiefere Kniestockhöhen vorsehen.
 3
 
-48
-
-Kanton Schaffhausen
+49
 
 700.100
+
+Kanton Schaffhausen
 
 Attikageschosse: Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das Attikageschoss muss bei mindestens einer ganzen Fassade gegenüber dem darunter liegenden Geschoss um mindestens
 3 m zurückversetzt sein.
@@ -2612,9 +2615,6 @@ a)
 b)
 2
 
-Die Flächen der Hauszufahrten werden angerechnet
-Nicht angerechnet werden die Flächen der Grund-, Grob- und Feinerschliessung
-
 Geschossflächenziffer:
 
 a)
@@ -2622,6 +2622,10 @@ b)
 
 c)
 
+50
+
+Die Flächen der Hauszufahrten werden angerechnet
+Nicht angerechnet werden die Flächen der Grund-, Grob- und Feinerschliessung
 Die Geschossflächenziffer (GFZ) ist das Verhältnis der Summe aller
 Geschossflächen (GF) zur anrechenbaren Grundstücksfläche
 Die Summe aller Geschossflächen besteht aus folgenden Komponenten:
@@ -2637,31 +2641,14 @@ Konstruktionsflächen KF
 Funktionsflächen FF
 Nicht angerechnet werden Flächen, deren lichte Höhe unter einem
 Mindestmass von 1.5 m liegt
-49
 
-700.100
+Kanton Schaffhausen
 d)
 3
 
 b)
 c)
 d)
-
-b)
-c)
-
-Die Überbauungsziffer (ÜZ) ist das Verhältnis der anrechenbaren Gebäudefläche (aGbF) zur anrechenbaren Grundstücksfläche
-Überbauungsziffer = (anrechenbare Gebäudefläche) / (anrechenbare
-Grundstücksfläche)
-Als anrechenbare Gebäudefläche gilt die Fläche innerhalb der projizierten Fassadenlinie
-
-Grünflächenziffer:
-
-a)
-b)
-c)
-
-50
 
 Die Baumassenziffer (BMZ) ist das Verhältnis des Bauvolumens über
 dem massgebenden Terrain (BVm) zur anrechenbaren Grundstücksfläche
@@ -2675,7 +2662,8 @@ Baumassenziffer = (Bauvolumen über massgebendem Terrain) / (anrechenbare Grunds
 Überbauungsziffer:
 
 a)
-
+b)
+c)
 5
 
 Geschossflächenziffer = (Summe aller Geschossflächen) / (anrechenbare Grundstücksfläche)
@@ -2686,7 +2674,18 @@ a)
 
 4
 
-Kanton Schaffhausen
+700.100
+
+Die Überbauungsziffer (ÜZ) ist das Verhältnis der anrechenbaren Gebäudefläche (aGbF) zur anrechenbaren Grundstücksfläche
+Überbauungsziffer = (anrechenbare Gebäudefläche) / (anrechenbare
+Grundstücksfläche)
+Als anrechenbare Gebäudefläche gilt die Fläche innerhalb der projizierten Fassadenlinie
+
+Grünflächenziffer:
+
+a)
+b)
+c)
 
 Die Grünflächenziffer (GZ) ist das Verhältnis der anrechenbaren
 Grünfläche (aGrF) zur anrechenbaren Grundstücksfläche
@@ -2695,6 +2694,8 @@ Bodenflächen eines Grundstücks, die nicht versiegelt sind und die
 nicht als Abstellflächen dienen
 Grünflächenziffer = (anrechenbare Grünfläche) / (anrechenbare
 Grundstücksfläche)
+
+51
 
 700.100
 
@@ -2855,9 +2856,7 @@ Abl. 2010, S. 1303, S. 1816
 
 06.09.2010 01.01.2011
 
-Art. 7 Abs. 1, 11.
-
-geändert
+Art. 7 Abs. 1, 11. geändert
 
 Abl. 2010, S. 1303, S. 1816
 
@@ -2957,12 +2956,11 @@ geändert
 
 Abl. 2010, S. 1303, S. 1816
 
-51
+52
 
 700.100
 
 Kanton Schaffhausen
-
 Beschluss Inkrafttreten Element
 
 Änderung
@@ -3239,11 +3237,12 @@ geändert
 
 Abl. 2012, S. 1869, 2013, S. 724
 
-52
+53
 
 700.100
 
 Kanton Schaffhausen
+
 Beschluss Inkrafttreten Element
 
 Änderung
@@ -3252,9 +3251,7 @@ Fundstelle
 
 10.12.2012 01.06.2013
 
-Art. 30 Abs. 1, c)
-
-aufgehoben
+Art. 30 Abs. 1, c) aufgehoben
 
 Abl. 2012, S. 1869, 2013, S. 724
 
@@ -3520,12 +3517,11 @@ eingefügt
 
 Abl. 2020, S. 1885
 
-53
+54
 
 700.100
 
 Kanton Schaffhausen
-
 Beschluss Inkrafttreten Element
 
 Änderung
@@ -3535,6 +3531,8 @@ Beschluss Inkrafttreten Element
 Art. 42a
 
 Titel geändert Abl. 2020, S. 1885
+
+Fundstelle
 
 26.10.2020 01.04.2021
 
@@ -3546,9 +3544,7 @@ Abl. 2020, S. 1885
 
 26.10.2020 01.04.2021
 
-Art. 42a Abs. 1bis
-
-eingefügt
+Art. 42a Abs. 1bis eingefügt
 
 Abl. 2020, S. 1885
 
@@ -3678,9 +3674,50 @@ eingefügt
 
 Abl. 2022, S. 153, S. 1768
 
-54
+16.12.2024 01.08.2025
 
-Fundstelle
+Art. 5
+
+Titel geändert Abl. 20.12.2024, S. 15, Abl.
+27.06.2025, S. 15
+
+16.12.2024 01.08.2025
+
+Art. 5 Abs. 1
+
+geändert
+
+Abl. 20.12.2024, S. 15, Abl.
+27.06.2025, S. 15
+
+16.12.2024 01.08.2025
+
+Art. 5 Abs. 2
+
+geändert
+
+Abl. 20.12.2024, S. 15, Abl.
+27.06.2025, S. 15
+
+16.12.2024 01.08.2025
+
+Art. 5 Abs. 3
+
+geändert
+
+Abl. 20.12.2024, S. 15, Abl.
+27.06.2025, S. 15
+
+16.12.2024 01.08.2025
+
+Art. 5 Abs. 4
+
+geändert
+
+Abl. 20.12.2024, S. 15, Abl.
+27.06.2025, S. 15
+
+55
 
 700.100
 
@@ -3781,6 +3818,49 @@ eingefügt
 
 Abl. 2011, S. 759, S. 1436
 
+Art. 5
+
+16.12.2024 01.08.2025
+
+Titel geändert Abl. 20.12.2024, S. 15, Abl.
+27.06.2025, S. 15
+
+Art. 5 Abs. 1
+
+16.12.2024 01.08.2025
+
+geändert
+
+Abl. 20.12.2024, S. 15, Abl.
+27.06.2025, S. 15
+
+Art. 5 Abs. 2
+
+16.12.2024 01.08.2025
+
+geändert
+
+Abl. 20.12.2024, S. 15, Abl.
+27.06.2025, S. 15
+
+Art. 5 Abs. 3
+
+16.12.2024 01.08.2025
+
+geändert
+
+Abl. 20.12.2024, S. 15, Abl.
+27.06.2025, S. 15
+
+Art. 5 Abs. 4
+
+16.12.2024 01.08.2025
+
+geändert
+
+Abl. 20.12.2024, S. 15, Abl.
+27.06.2025, S. 15
+
 Art. 7 Abs. 1
 
 06.09.2010 01.01.2011
@@ -3805,9 +3885,7 @@ geändert
 
 Abl. 2010, S. 1303, S. 1816
 
-Art. 7 Abs. 1, 11.
-
-06.09.2010 01.01.2011
+Art. 7 Abs. 1, 11. 06.09.2010 01.01.2011
 
 geändert
 
@@ -3885,6 +3963,17 @@ geändert
 
 Abl. 2010, S. 1303, S. 1816
 
+56
+
+700.100
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Art. 16 Abs. 2
 
 06.09.2010 01.01.2011
@@ -3949,18 +4038,6 @@ eingefügt
 
 Abl. 2018, S. 1141, S. 2122
 
-55
-
-700.100
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
 Art. 29b
 
 02.07.2018 01.01.2019
@@ -3983,9 +4060,7 @@ geändert
 
 Abl. 2018, S. 1141, S. 2122
 
-Art. 30 Abs. 1, c)
-
-10.12.2012 01.06.2013
+Art. 30 Abs. 1, c) 10.12.2012 01.06.2013
 
 aufgehoben
 
@@ -4131,9 +4206,7 @@ geändert
 
 Abl. 2020, S. 1885
 
-Art. 42a Abs. 1bis
-
-26.10.2020 01.04.2021
+Art. 42a Abs. 1bis 26.10.2020 01.04.2021
 
 eingefügt
 
@@ -4170,6 +4243,18 @@ Art. 42b Abs. 2
 geändert
 
 Abl. 2010, S. 1303, S. 1816
+
+57
+
+700.100
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 Art. 42b Abs. 3
 
@@ -4235,17 +4320,6 @@ geändert
 
 Abl. 2022, S. 153, S. 1768
 
-56
-
-700.100
-
-Kanton Schaffhausen
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
 Art. 42ebis
 
 24.01.2022 01.01.2023
@@ -4278,7 +4352,7 @@ eingefügt
 
 Abl. 2010, S. 1303, S. 1816
 
-bis
+Art. 42f Abs. 3bis
 
 26.10.2020 01.04.2021
 
@@ -4452,6 +4526,17 @@ geändert
 
 Abl. 2004, S. 1199, S. 1880
 
+58
+
+700.100
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Art. 54 Abs. 4
 
 02.07.2018 01.01.2019
@@ -4502,23 +4587,11 @@ Abl. 2018, S. 1141, S. 2122
 
 Art. 57 Abs. 1, i)
 
+31.10.2016 01.03.2017
+
 eingefügt
 
 Abl. 2016 S. 1743, 2017 S. 282
-
-Art. 42f Abs. 3
-
-31.10.2016 01.03.2017
-
-57
-
-700.100
-Element
-
-Kanton Schaffhausen
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Art. 58 Abs. 1, b) 06.09.2010 01.01.2011
 
@@ -4662,6 +4735,6 @@ eingefügt
 
 Abl. 2010, S. 1303, S. 1816
 
-58
-
 Abl. 2010, S. 546, S. 549
+
+59
