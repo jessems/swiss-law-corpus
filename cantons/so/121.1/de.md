@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2022-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/5263/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/5550/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsgesetz
 
-Vom 24.09.1989 (Stand 01.09.2022)
+Vom 24.09.1989 (Stand 01.08.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -36,6 +36,107 @@ beschliesst:
 <sup>2</sup> Das älteste bisherige Mitglied führt bis zur Wahl des Präsidenten den Vorsitz.
 
 ###### § 3\* …
+
+# 1<sup>bis</sup>. Digitaler Ratsbetrieb\*
+
+###### § 3<sup>bis</sup>\* 1. Grundsätze Digitales Primat
+
+<sup>1</sup> Die Verbreitung von Informationen und Dokumenten sowie der Geschäftsverkehr des Kantonsrats und seiner Organe erfolgt digital.
+
+<sup>2</sup> Bestimmungen dieses Gesetzes und den zugehörigen Ausführungsvorschriften, die eine Zustellung, eine Einreichung, Überweisungen oder Veröffentlichung von Dokumenten oder Informationen vorsehen, wird dadurch Genüge getan, dass der Vorgang digital erfolgt und insbesondere die Dokumente und Informationen in digitaler Form abrufbar sind.
+
+<sup>3</sup> Rechtlich massgebend ist die digitale Form von Dokumenten.
+
+###### § 3<sup>ter</sup>\* Digitale Form
+
+<sup>1</sup> Als digital gilt jede Form der elektronischen Informationsübermittlung, die den Nachweis durch Text erlaubt.
+
+<sup>2</sup> Dieses Gesetz und die zugehörigen Ausführungsvorschriften können für einzelne Geschäftsvorgänge den Gebrauch einer bestimmten digitalen Form, insbesondere die Abwicklung über das Ratsinformationssystem, vorsehen.
+
+<sup>3</sup> Die im Ratsplenum und den Kommissionen zur Beratung gelangenden Vorlagen und zugehörigen Akten werden im Format PDF veröffentlicht.
+
+###### § 3<sup>quater</sup>\* 2. Ratsinformationssystem Allgemeines
+
+<sup>1</sup> Der Kantonsrat und die Parlamentsdienste setzen zur digitalen Verbreitung von Informationen und Dokumenten, zur digitalen Abwicklung des Geschäftsverkehrs und zur digitalen Geschäftsverwaltung ein Ratsinformationssystem ein.
+
+<sup>2</sup> Das Ratsinformationssystem besteht aus einer über das Internet öffentlich zugänglichen Online-Plattform (öffentliches Ratsinformationssystem) und einem geschützten Informatiksystem für Kantonsratsmitglieder (geschütztes Informatiksystem).
+
+<sup>3</sup> Das Ratsinformationssystem hat insbesondere zu gewährleisten, dass
+
+- a) Veränderungen von Dokumenten datiert und nachvollziehbar sind;
+- b) Dokumente und ihre Veränderungen sicher dem Autor zugeordnet werden;
+- c) durch die Zugangs- und Zugriffsberechtigungen die Einhaltung der Amts- und Sitzungsgeheimnisse jederzeit sichergestellt ist;
+- e) verhindert wird, dass Dokumente verloren gehen oder unbefugt eingesehen, verändert oder gelöscht werden.
+
+<sup>4</sup> Das Geschäftsreglement regelt die Einzelheiten zum Ratsinformationssystem, insbesondere den Zugang zum geschützten Informatiksystem sowie die Zugriffsberechtigungen und -beschränkungen auf Grundlage der gesetzlichen Amts- und Sitzungsgeheimnisse.
+
+###### § 3<sup>quinquies</sup>\* Öffentliches Ratsinformationssystem
+
+<sup>1</sup> Im öffentlichen Ratsinformationssystems werden die nach diesem Gesetz und den zugehörigen Ausführungsvorschriften als öffentlich bezeichneten Informationen und Dokumente des Kantonsrats bearbeitet und veröffentlicht, insbesondere:
+
+- a) allgemeine Informationen zum Kantonsrat, seinen Organen und zum Sitzungsbetrieb;
+- b) die im Ratsplenum zur Beratung gelangenden Vorlagen und zugehörigen Akten;
+- c) Aufzeichnungen von öffentlichen Beratungen und Beschlussfassungen des Ratsplenums;
+- d) die Stimmabgabe der einzelnen Ratsmitglieder im Ratsplenum;
+- e) Informationen der Bevölkerung von Kommissionen gemäss § 18;
+- f) Interessenbindungen von Ratsmitgliedern gemäss § 25;
+- g) Kontaktangaben von Ratsmitgliedern gemäss § 26;
+- h) Vorlagen und zugehörige Akten, die gemäss § 17 Absatz 1 e contrario von Kommissionen in öffentlicher Beratung verhandelt wurden.
+
+<sup>2</sup> Im öffentlichen Ratsinformationssystem nicht veröffentlicht werden:
+
+- a) Vorlagen und zugehörige Akten zu Beratungsgegenständen, die gemäss § 7 Absatz 1 in geheimer Beratung im Ratsplenum verhandelt werden;
+- b) Dokumente und Informationen, deren Veröffentlichung schützenswerte private oder wichtige öffentliche Interessen entgegen stehen.
+
+<sup>3</sup> Im Streitfall entscheidet die Ratsleitung über die Veröffentlichung von Informationen und Dokumenten im öffentlichen Ratsinformationssystem.
+
+<sup>4</sup> Die Dokumente gelten als amtlich veröffentlicht, sobald sie im öffentlichen Ratsinformationssystem abrufbar sind.
+
+###### § 3<sup>sexies</sup>\* Geschütztes Informatiksystem des Kantonsrats
+
+<sup>1</sup> Im geschützten Informatiksystem werden alle Informationen und Dokumente des Kantonsrats und seiner Organe bearbeitet und zugänglich gemacht, insbesondere:
+
+- a) alle gemäss diesem Gesetz und den zugehörigen Ausführungsvorschriften öffentlichen Informationen und Unterlagen des Kantonsrats;
+- b) alle Vorlagen und zugehörigen Akten zu nicht öffentlichen Beratungsgegenständen des Ratsplenums;
+- c) allgemeine Informationen zu Kommissionen, insbesondere zum Sitzungsbetrieb;
+- d) Vorlagen und zugehörige Akten zu Kommissionsgeschäften;
+- e) Aufzeichnungen von Beratungen und Beschlussfassungen der Kommissionen;
+- f) sonstige gemäss § 17 unter das Sitzungsgeheimnis oder gemäss § 34 unter ein Amtsgeheimnis fallende Informationen und Dokumente.
+
+<sup>2</sup> Im geschützten Informatiksystem nicht bearbeitet und zugänglich gemacht werden:
+
+- a) Akten zu Tätigkeiten von Parlamentarischen Untersuchungskommissionen gemäss § 52 ff.;
+- b) Daten und Dokumente der internen Geschäftsverwaltung der Parlamentsdienste.
+
+<sup>3</sup> Die Dokumente gelten als den Kantonsratsmitgliedern zugestellt, sobald sie im geschützten Informatiksystem abrufbar sind.
+
+<sup>4</sup> Für den Zugang zum geschützten Informatiksystem haben die Ratsmitglieder ein privates Gerät, mit dem ein sicherer Internetzugang gewährleistet ist, zu verwenden. Die Authentifizierung setzt den Gebrauch einer privaten E-Mail-Adresse und einer privaten Mobiltelefonnummer voraus.
+
+###### § 3<sup>septies</sup>\* Verfügbarkeit der Daten im Ratsinformationssystem
+
+<sup>1</sup> Alle gemäss diesem Gesetz und den zugehörigen Ausführungsvorschriften als öffentlich geltenden Daten des Kantonsrats sind unter Vorbehalt der Absätze 3 und 4 zeitlich uneingeschränkt über das Ratsinformationssystem abrufbar.
+
+<sup>2</sup> Daten mit besonders schützenswertem Inhalt, wie Vorlagen und zugehörige Akten von Beratungsgegenständen, die Amtsgeheimnisse enthalten oder von der Kommission gemäss § 17 Absatz 2 in geheimer Beratung beschlossen wurden, bleiben längstens bis zum Beginn der 12 Jahre nach Geschäftserledigung folgenden Legislatur im geschützten Informatiksystem zugänglich.
+
+<sup>3</sup> Das Präsidium des Kantonsrats kann zur Wahrung schützenswerter privater oder wichtiger öffentlicher Interessen den Zugriff auf einzelne Daten jederzeit einschränken oder eine Löschung anordnen.
+
+<sup>4</sup> Interessenbindungen und Kontaktangaben von Ratsmitgliedern sind bei Austritt aus dem Kantonsrat aus dem Ratsinformationssystem zu löschen.
+
+###### § 3<sup>octies</sup>\* 3. Live-Stream des Kantonsrates
+
+<sup>1</sup> Die öffentlichen Beratungen und Beschlussfassungen des Ratsplenums werden in Echtzeit mit Bild und Ton als Live-Stream ins Internet übertragen.
+
+<sup>2</sup> Die Videodaten werden nicht und die Audiodaten nur zur Erstellung des Protokolls gespeichert.
+
+<sup>3</sup> Akkreditierten Medienschaffenden kann der direkte Anschluss an die Audioanlage ermöglicht werden.
+
+###### § 3<sup>nonies</sup>\* 4. Bezug digitaler Dokumente in gedruckter Form
+
+<sup>1</sup> Die Parlamentsdienste stellen Stimmberechtigten auf Gesuch hin Akten zu referendumspflichtigen Vorlagen in gedruckter Form zur Verfügung.
+
+<sup>2</sup> Die "Verhandlungen des Kantonsrates" werden auch in gedruckter Form zur Verfügung gestellt.
+
+<sup>3</sup> Die Ratsleitung kann einzelne Dokumente bezeichnen, die den Ratsmitgliedern auf Gesuch hin zusätzlich zur digitalen Aktenzustellung in gedruckter Form zur Verfügung gestellt werden.
 
 # 2. Sessionen
 
@@ -99,15 +200,7 @@ beschliesst:
 
 <sup>2</sup> Im Kantonsratssaal sind Bild- und Tonaufnahmen der Kantonsratsverhandlungen mit Bewilligung des Präsidenten zulässig.\*
 
-###### § 7<sup>bis</sup>\* Publikation
-
-<sup>1</sup> Die öffentlichen Beratungen und Beschlussfassungen werden in Echtzeit mit Bild und Ton ins Internet übertragen. Die Videodaten werden nicht und die Audiodaten nur zur Erstellung des Protokolls gespeichert. Akkreditierten Medienschaffenden kann der direkte Anschluss an die Audioanlage ermöglicht werden.
-
-<sup>2</sup> Schriftliche Aufzeichnungen von öffentlichen Beratungen und Beschlussfassungen werden, soweit keine schützenswerten privaten oder wichtigen öffentlichen Interessen entgegenstehen, im Internet publiziert.
-
-<sup>3</sup> Die Stimmabgabe der einzelnen Ratsmitglieder wird im Internet publiziert, soweit diese im Kantonsrat öffentlich erfolgt ist.
-
-<sup>4</sup> Die zur Beratung gelangenden Vorlagen und zugehörigen Akten werden im Internet publiziert und den Medienvertretern zugestellt, soweit keine schützenswerten privaten oder wichtigen öffentlichen Interessen entgegenstehen. Im Streitfall entscheidet die Ratsleitung.
+###### § 7<sup>bis</sup>\* …
 
 # 3. Organisation
 
@@ -261,7 +354,7 @@ beschliesst:
 
 <sup>1</sup> Die Parlamentsdienste[^3] sammeln die Angaben der Ratsmitglieder.
 
-<sup>2</sup> Die Parlamentsdienste sorgen dafür, dass die Angaben öffentlich zugänglich sind; diese sowie Angaben zur Parteizugehörigkeit und zur Erreichbarkeit der Mitglieder des Kantonsrats können auch in elektronischer Form publiziert werden.\*
+<sup>2</sup> Die Parlamentsdienste sorgen dafür, dass die Angaben öffentlich zugänglich sind; diese sowie Angaben zur Parteizugehörigkeit und zur Erreichbarkeit der Mitglieder des Kantonsrats werden im öffentlichen Ratsinformationssystem publiziert.\*
 
 ###### § 26<sup>bis</sup>\* Folgen der Unvereinbarkeit
 
@@ -446,7 +539,7 @@ beschliesst:
 
 ###### § 44 4. Verordnungsveto
 
-<sup>1</sup> Hat der Regierungsrat eine Verordnung oder Verordnungsänderung beschlossen, stellt er den Text den Ratsmitgliedern zu.
+<sup>1</sup> Hat der Regierungsrat eine Verordnung oder Verordnungsänderung beschlossen, stellt die Staatskanzlei den Text den Parlamentsdiensten zu. Die Parlamentsdienste sorgen für die Bekanntmachung in digitaler Form bei den Kantonsratsmitgliedern.\*
 
 <sup>2</sup> Innert 60 Tagen seit Beschlussdatum kann jedes Ratsmitglied gegen die Verordnung oder Verordnungsänderung schriftlich Einspruch erheben. Findet in dieser Zeit keine Session statt, verlängert sich die Einspruchsfrist bis zum letzten Tag der nächsten Session. Der Einspruch ist kurz zu begründen.\*
 
@@ -759,6 +852,18 @@ GS 91, 464
 | 28.06.2022 | 01.09.2022 | § 5 Abs. 1 | geändert | GS 2022, 23 |
 | 28.06.2022 | 01.09.2022 | § 5<sup>bis</sup> | eingefügt | GS 2022, 23 |
 | 28.06.2022 | 01.09.2022 | § 5<sup>ter</sup> | eingefügt | GS 2022, 23 |
+| 06.11.2024 | 01.08.2025 | Titel 1<sup>bis</sup>. | eingefügt | GS 2024, 41 |
+| 06.11.2024 | 01.08.2025 | § 3<sup>bis</sup> | eingefügt | GS 2024, 41 |
+| 06.11.2024 | 01.08.2025 | § 3<sup>ter</sup> | eingefügt | GS 2024, 41 |
+| 06.11.2024 | 01.08.2025 | § 3<sup>quater</sup> | eingefügt | GS 2024, 41 |
+| 06.11.2024 | 01.08.2025 | § 3<sup>quinquies</sup> | eingefügt | GS 2024, 41 |
+| 06.11.2024 | 01.08.2025 | § 3<sup>sexies</sup> | eingefügt | GS 2024, 41 |
+| 06.11.2024 | 01.08.2025 | § 3<sup>septies</sup> | eingefügt | GS 2024, 41 |
+| 06.11.2024 | 01.08.2025 | § 3<sup>octies</sup> | eingefügt | GS 2024, 41 |
+| 06.11.2024 | 01.08.2025 | § 3<sup>nonies</sup> | eingefügt | GS 2024, 41 |
+| 06.11.2024 | 01.08.2025 | § 7<sup>bis</sup> | aufgehoben | GS 2024, 41 |
+| 06.11.2024 | 01.08.2025 | § 26 Abs. 2 | geändert | GS 2024, 41 |
+| 06.11.2024 | 01.08.2025 | § 44 Abs. 1 | geändert | GS 2024, 41 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -766,6 +871,15 @@ GS 91, 464
 |---|---|---|---|---|
 | Erlass | 24.09.1989 | 01.01.1990 | Erstfassung | GS 91, 464 |
 | § 3 | 02.02.2005 | 01.05.2005 | aufgehoben | - |
+| Titel 1<sup>bis</sup>. | 06.11.2024 | 01.08.2025 | eingefügt | GS 2024, 41 |
+| § 3<sup>bis</sup> | 06.11.2024 | 01.08.2025 | eingefügt | GS 2024, 41 |
+| § 3<sup>ter</sup> | 06.11.2024 | 01.08.2025 | eingefügt | GS 2024, 41 |
+| § 3<sup>quater</sup> | 06.11.2024 | 01.08.2025 | eingefügt | GS 2024, 41 |
+| § 3<sup>quinquies</sup> | 06.11.2024 | 01.08.2025 | eingefügt | GS 2024, 41 |
+| § 3<sup>sexies</sup> | 06.11.2024 | 01.08.2025 | eingefügt | GS 2024, 41 |
+| § 3<sup>septies</sup> | 06.11.2024 | 01.08.2025 | eingefügt | GS 2024, 41 |
+| § 3<sup>octies</sup> | 06.11.2024 | 01.08.2025 | eingefügt | GS 2024, 41 |
+| § 3<sup>nonies</sup> | 06.11.2024 | 01.08.2025 | eingefügt | GS 2024, 41 |
 | § 4 | 19.06.2002 | 03.05.2005 | totalrevidiert | - |
 | § 5 Abs. 1 | 28.06.2022 | 01.09.2022 | geändert | GS 2022, 23 |
 | § 5<sup>bis</sup> | 28.06.2022 | 01.09.2022 | eingefügt | GS 2022, 23 |
@@ -775,6 +889,7 @@ GS 91, 464
 | § 7 Abs. 1 | 12.12.2012 | 12.12.2012 | geändert | GS 2012, 83 |
 | § 7 Abs. 2 | 12.12.2012 | 12.12.2012 | geändert | GS 2012, 83 |
 | § 7<sup>bis</sup> | 12.12.2012 | 12.12.2012 | eingefügt | GS 2012, 83 |
+| § 7<sup>bis</sup> | 06.11.2024 | 01.08.2025 | aufgehoben | GS 2024, 41 |
 | § 8 Abs. 1 | 15.12.2021 | 01.01.2022 | geändert | GS 2021, 66 |
 | § 8 Abs. 5 | 15.12.2021 | 01.01.2022 | eingefügt | GS 2021, 66 |
 | § 8 Abs. 6 | 15.12.2021 | 01.01.2022 | eingefügt | GS 2021, 66 |
@@ -794,6 +909,7 @@ GS 91, 464
 | § 18 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
 | § 25 Abs. 1, e) | 21.02.2001 | 01.01.2003 | geändert | - |
 | § 26 Abs. 2 | 21.02.2001 | 01.01.2003 | geändert | - |
+| § 26 Abs. 2 | 06.11.2024 | 01.08.2025 | geändert | GS 2024, 41 |
 | § 26<sup>bis</sup> | 19.05.2010 | 03.09.2010 | eingefügt | - |
 | § 27 | 07.11.2006 | 02.03.2007 | totalrevidiert | - |
 | § 28 Abs. 1 | 04.12.2007 | 01.01.2008 | geändert | - |
@@ -825,6 +941,7 @@ GS 91, 464
 | § 40 Abs. 2 | 11.05.2016 | 01.01.2017 | eingefügt | GS 2016, 17 |
 | § 40<sup>bis</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
 | § 43 | 03.09.2003 | 01.01.2005 | totalrevidiert | - |
+| § 44 Abs. 1 | 06.11.2024 | 01.08.2025 | geändert | GS 2024, 41 |
 | § 44 Abs. 2 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
 | § 44 Abs. 3 | 19.06.2002 | 03.05.2005 | geändert | - |
 | § 45<sup>bis</sup> | 03.09.2003 | 01.01.2005 | eingefügt | - |
