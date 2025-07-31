@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.21"
 title: "Verordnung über die Nachführung und die Veröffentlichung der Leistungskataloge"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/220173/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6354"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.90.21
 Verordnung über die Nachführung und die
 Veröffentlichung der Leistungskataloge
-vom 09.06.2009 (Fassung in Kraft getreten am 01.07.2009)
+vom 09.06.2009 (Fassung in Kraft getreten am 01.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 55a Abs. 3 des Gesetzes vom 16. Oktober 2001 über
@@ -59,10 +59,9 @@ Sonderfälle
 Die LoF-Einheiten (Einheiten mit leistungsorientierter Führung) führen ihre
 Leistungskataloge nach den von der Finanzverwaltung validierten Führungsregeln und führen sie dementsprechend nach.
 2
-Das freiburger spital, das Freiburger Netz für die Pflege im Bereich psychische Gesundheit, die Fachhochschule Westschweiz – Freiburg, die Pädagogische Hochschule, die Universität, die Kantonale Sozialversicherungsanstalt,
-die Kantonale Gebäudeversicherung und das Amt für Strassenverkehr und
-Schifffahrt weisen ihre Leistungen in der ihnen eigenen, von der jeweiligen
-Direktion validierten Form aus und führen sie entsprechend nach.
+Das freiburger spital, das Freiburger Netz für die Pflege im Bereich psychische Gesundheit, die Fachhochschule Westschweiz – Freiburg, die Universität Freiburg, die Kantonale Sozialversicherungsanstalt, die Kantonale Gebäudeversicherung und das Amt für Strassenverkehr und Schifffahrt weisen ihre
+Leistungen in der ihnen eigenen, von der jeweiligen Direktion validierten
+Form aus und führen sie entsprechend nach.
 Art. 6
 Inkrafttreten
 1
@@ -74,29 +73,39 @@ Diese Verordnung tritt am 1. Juli 2009 in Kraft.
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 09.06.2009
+17.06.2025
 
 Berührtes Element
 Erlass
+Art. 5 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.07.2009
 2009_064
+01.08.2025
+2025_038
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 09.06.2009
+17.06.2025
 
 3
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.07.2009
 2009_064
+01.08.2025
+2025_038

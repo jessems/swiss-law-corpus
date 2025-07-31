@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.21"
 title: "Verordnung über die Nachführung und die Veröffentlichung der Leistungskataloge"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/220173/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254775/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6354"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.90.21
 Ordonnance relative à la gestion de la mise à jour et de la
 publication des catalogues de prestations
-du 09.06.2009 (version entrée en vigueur le 01.07.2009)
+du 09.06.2009 (version entrée en vigueur le 01.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 55a al. 3 de la loi du 16 octobre 2001 sur l'organisation du
@@ -64,11 +64,8 @@ catalogues de prestations en conformité avec les règles de gestion validées
 par l'Administration des finances.
 2
 L'hôpital fribourgeois, le Réseau fribourgeois de soins en santé mentale, la
-Haute Ecole spécialisée de Suisse occidentale – Fribourg, la Haute Ecole pédagogique, l'Université, l'Etablissement cantonal des assurances sociales,
-l'Etablissement cantonal d'assurance des bâtiments et l'Office de la circulation
-et de la navigation présentent et mettent à jour leurs prestations sous une
-forme appropriée, soumise pour approbation à la Direction à laquelle ils sont
-rattachés ou subordonnés.
+Haute Ecole spécialisée de Suisse occidentale – Fribourg, l'Université de Fribourg, l'Etablissement cantonal des assurances sociales, l'Etablissement cantonal d'assurance des bâtiments et l'Office de la circulation et de la navigation
+présentent et mettent à jour leurs prestations sous une forme appropriée, soumise pour approbation à la Direction à laquelle ils sont rattachés ou subordonnés.
 Art. 6
 Entrée en vigueur
 1
@@ -83,38 +80,48 @@ Adoption
 Elément touché
 
 09.06.2009
+17.06.2025
 
 Acte
+Art. 5 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.07.2009
+01.08.2025
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.2009
+01.08.2025
 
 Source (ROF depuis 2002)
 
 2009_064
+2025_038
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 5 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 09.06.2009
+17.06.2025
 
 3
 
 2009_064
+2025_038
