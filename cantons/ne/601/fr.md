@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250222/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/255507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11630"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les finances de l'Etat et des communes (LFinEC)
 
 Etat au
-1er janvier 2025
+1er août 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 28 août 2013,
@@ -79,7 +79,7 @@ d’assurance et de prévention (ECAP) et au Bureau de contrôle des ouvrages en
 métaux précieux (BCMP).
 
 FO 2014 No 26
-1) Teneur selon L du 3 septembre 2024 (RSN 941.2 ; FO 2024 N° 37) avec effet au 1er janvier
+1) Teneur selon L du 3 septembre 2024 (RSN 941.2 ; FO 2024 N° 37) avec effet au 1 er janvier
 2025
 
 1
@@ -327,7 +327,7 @@ prestations;
 
 Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne
 s’applique pas aux comptes de l’exercice 2019)
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 
 601
 c) les charges et revenus planifiés;
@@ -874,8 +874,8 @@ longtemps qu'un crédit complémentaire n'a pas été accordé par le législati
 13)
 14)
 
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 
 11
 
@@ -963,7 +963,7 @@ compensés par:
 
 Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
-17) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017 et L du 29
+17) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 29
 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 16)
 
@@ -1276,7 +1276,7 @@ la comptabilité d'exercice, de la continuité, de l'importance, de la clarté, 
 fiabilité, de la comparabilité et de la permanence des méthodes comptables.
 21)
 
-Teneur selon L du 30 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+Teneur selon L du 30 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 23) Introduit par L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 22)
@@ -1318,12 +1318,12 @@ Les immobilisations du patrimoine financier sont évaluées au coût d'acquisiti
 lors du premier établissement du bilan. En l’absence de charges, l’établissement
 du bilan se fait à la valeur vénale au moment de l’entrée. Des évaluations
 ultérieures se font à la valeur vénale à la date de clôture du bilan, les placements
-financiers étant ajustés systématiquement chaque année et les autres
-immobilisations périodiquement, au minimum tous les cinq ans.
+financiers étant ajustés systématiquement chaque année. Les autres
+immobilisations peuvent être réévaluées périodiquement.
 3
 
-Si une diminution durable de la valeur est prévisible sur une position du
-patrimoine financier, la valeur portée au bilan sera ajustée.
+Si une diminution durable de la valeur est constatée sur une position du
+patrimoine financier, la valeur portée au bilan est ajustée.
 Evaluation et
 amortissement du
 patrimoine
@@ -1337,26 +1337,28 @@ d'acquisition. Les participations détenues dans les institutions visées par l'
 nominale.
 2
 
-Les immobilisations du patrimoine administratif dont la valeur diminue en raison
-de l'utilisation sont amorties par catégorie de placements en fonction de leur
-durée d’utilité. Les amortissements sont linéaires et prennent effet dès la mise
-en exploitation de l’investissement. La tenue d’une comptabilité des
-immobilisations est obligatoire. Le Conseil d’Etat en règle les modalités.
+Les immobilisations du patrimoine financier sont évaluées au coût d’acquisition
+lors du premier établissement du bilan. En l’absence de charges, l’établissement
+du bilan se fait à la valeur vénale au moment de l’entrée. Des évaluations
+ultérieures se font à la valeur vénale à la date de clôture du bilan, les placements
+financiers étant ajustés systématiquement chaque année. Les autres
+immobilisations peuvent être réévaluées périodiquement.
 3
 
-Les amortissements supplémentaires sont prohibés.
-
+Si une diminution durable de la valeur est constatée sur une position du
+patrimoine financier, la valeur portée au bilan est ajustée.
 4
 
-Si une diminution durable de la valeur est prévisible sur un poste du patrimoine
-administratif, sa valeur au bilan sera ajustée.
+Si une diminution durable de la valeur est constatée sur un poste du patrimoine
+administratif, sa valeur au bilan est ajustée.
 
 24)
-25)
 
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
-Teneur selon L du 6 novembre 2018 (FO 2018 N° 47) avec effet au 1er janvier 2019 et L du 29
-mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022 et L du 24 juin
+2025 (FO 2025 N° 27) avec effet au 1er août 2025
+25) Teneur selon L du 6 novembre 2018 (FO 2018 N° 47) avec effet au 1 er janvier 2019, L du 29
+mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022 et L du 24 juin 2025 (FO 2025 N° 27)
+avec effet au 1er août 2025
 
 17
 
@@ -1429,9 +1431,6 @@ L'exécutif prend les mesures nécessaires pour protéger le patrimoine, garanti
 une utilisation appropriée des fonds, prévenir et déceler les erreurs et les
 irrégularités dans la tenue des comptes et garantir que les comptes sont établis
 en bonne et due forme et que les rapports sont fiables.
-3
-
-Il tient compte des risques encourus et du rapport coût-utilité.
 
 26)
 
@@ -1443,6 +1442,10 @@ Abrogé par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 202
 18
 
 601
+3
+
+Il tient compte des risques encourus et du rapport coût-utilité.
+
 4
 
 Les responsables des unités administratives sont responsables de
@@ -1514,17 +1517,18 @@ enveloppe budgétaire et mandat de prestations (unités administratives GEM).
 
 Les activités des unités administratives GEM sont classées par groupe de
 prestations et par prestation.
-3
-
-Le contrôle de gestion est obligatoire pour les unités administratives GEM.
 
 29)
 
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 
 19
 
 601
+3
+
+Le contrôle de gestion est obligatoire pour les unités administratives GEM.
+
 4
 
 Une comptabilité analytique par groupe de prestations et prestation est
@@ -1598,7 +1602,6 @@ a) de l’élaboration des projets de budget, de crédits d’engagement, de cr�
 complémentaires et supplémentaires et de comptes à l’intention du législatif;
 b) de l’élaboration du plan financier et des tâches;
 c) de l’ouverture de crédits d’engagement dans les limites de ses compétences;
-
 20
 
 601
@@ -1866,7 +1869,7 @@ juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas
 de l’exercice 2019) et L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 35) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019)
-36) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne s’applique
+36) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019)
 37) Teneur selon L du 4 décembre 2018 (FO 2018 N° 50) avec effet au 1 er janvier 2019
 
@@ -1930,7 +1933,7 @@ et la BNS, ne sont attribués à aucune réserve.
 38)
 
 Abrogé par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
-Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
 40) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne s’applique
 pas aux comptes de l’exercice 2019)
 41) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
