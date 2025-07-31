@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Lescha federala dals 24 da schaner 1991 davart la protecziun da las auas (Lescha davart la protecziun da las auas, LPAuas)"
 short: "LPAuas"
 lang: "rm"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20230201/rm/xml/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20230201-rm-xml-2.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20250801/rm/xml/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20250801-rm-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la protecziun da las auas
 
 (Lescha davart la protecziun da las auas, LPAuas)
 
-dals 24 da schaner 1991 (versiun dal 1. da favrer 2023)
+dals 24 da schaner 1991 (versiun dal 1. d'avust 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -68,7 +68,8 @@ En questa lescha signifitgan las suandantas noziuns il sequent:
 - i. *Deflussiun permanenta*: quantitad da deflussiun Q<sub>347</sub> ch’è pli gronda che nulla.
 - k. *Quantitad d’aua restanta*: quantitad da deflussiun d’ina aua currenta che resta suenter ina u pliras prelevaziuns d’aua.
 - l. *Quantitad d’aua da dotaziun*: quantitad d’aua ch’è necessaria per garantir ina tscherta quantitad d’aua restanta en cas d’ina prelevaziun d’aua.
-- m.[^5] *Revitalisaziun*: restabiliment da las funcziuns natiralas d’ina aua sur terra, ch’era vegnida messa en rempars, curregida, cuvrida u chanalisada, cun agid da mesiras architectonicas.
+- m.[^5] *Revitalisaziun*: restabiliment da las funcziuns natiralas d’ina aua sur terra, ch’era vegnida messa en rempars, curregida, cuvrida u chanalisada, cun agid da mesiras architectonicas;
+- n.[^6] *mantegniment da las auas:* mesiras ch’èn necessarias regularmain u suenter eveniments cun donns per mantegnair e restabilir las funcziuns natiralas da las auas sco er per mantegnair la protecziun cunter aua gronda.
 
 ###### Art. 5 Excepziuns per la defensiun generala e per situaziuns d’urgenza
 
@@ -90,11 +91,11 @@ Sche la defensiun generala u situaziuns d’urgenza pretendan quai, po il Cusseg
 
 <sup>1</sup> L’aua persa smerdada sto vegnir tractada. Per l’inducir en in’aua u per la laschar sfundrar dovri ina permissiun da l’autoritad chantunala.
 
-<sup>2</sup> Aua persa nunsmerdada è da laschar sfundrar tenor las ordinaziuns da l’autoritad chantunala. Sche las relaziuns localas na permettan betg quai, po l’aua vegnir inducida en in’aua sur terra; en quest connex ston sche pussaivel vegnir prendidas mesiras da retegn, per che l’aua possia defluir en moda constanta en cas da grondas deflussiuns. Per inducziuns che na figureschan betg en ina planisaziun communala da l’allontanament da l’aua approvada dal chantun dovri ina permissiun da l’autoritad chantunala.[^6]
+<sup>2</sup> Aua persa nunsmerdada è da laschar sfundrar tenor las ordinaziuns da l’autoritad chantunala. Sche las relaziuns localas na permettan betg quai, po l’aua vegnir inducida en in’aua sur terra; en quest connex ston sche pussaivel vegnir prendidas mesiras da retegn, per che l’aua possia defluir en moda constanta en cas da grondas deflussiuns. Per inducziuns che na figureschan betg en ina planisaziun communala da l’allontanament da l’aua approvada dal chantun dovri ina permissiun da l’autoritad chantunala.[^7]
 
-<sup>3</sup> Ils chantuns procuran per ina planisaziun communala e sche necessari per ina planisaziun regiunala da l’allontanament da l’aua.[^7]
+<sup>3</sup> Ils chantuns procuran per ina planisaziun communala e sche necessari per ina planisaziun regiunala da l’allontanament da l’aua.[^8]
 
-###### Art. 8[^8]
+###### Art. 8[^9]
 
 ###### Art. 9 Prescripziuns dal Cussegl federal davart l’inducziun e la sfundrada da substanzas
 
@@ -113,13 +114,13 @@ El decretescha prescripziuns:
 In'admissiun da products fitosanitars e da products da biocid (pesticids) sto vegnir examinada, sche:
 
 - a. la limita da 0,1 µg/l per pesticids u per ses products da decumposiziun vegn surpassada repetidamain ed en moda extendida, en auas che servan al provediment d'aua da baiver u ch'èn previsas per quest intent; u
-- b. las limitas per pesticids giustifitgadas tras l'ecotoxicologia vegnan surpassadas repetidamain ed en moda extendida, en auas da surfatscha.[^9]
+- b. las limitas per pesticids giustifitgadas tras l'ecotoxicologia vegnan surpassadas repetidamain ed en moda extendida, en auas da surfatscha.[^10]
 
-<sup>4</sup> La nova decisiun d'admissiun sto garantir che las limitas vegnian observadas.[^10]
+<sup>4</sup> La nova decisiun d'admissiun sto garantir che las limitas vegnian observadas.[^11]
 
-<sup>5</sup> Sch'i n'è betg pussaivel da cuntanscher cun cundiziuns d'utilisaziun che las limitas vegnan observadas, sto vegnir retratga l'admissiun dals pesticids correspundents u en cas da products fitosanitars l'approvaziun da la substanza activa.[^11]
+<sup>5</sup> Sch'i n'è betg pussaivel da cuntanscher cun cundiziuns d'utilisaziun che las limitas vegnan observadas, sto vegnir retratga l'admissiun dals pesticids correspundents u en cas da products fitosanitars l'approvaziun da la substanza activa.[^12]
 
-<sup>6</sup> Sch'il provediment dal pajais tras culturas agriculas impurtantas vegniss restrenschì fermamain tras ina mesira tenor l'alinea 5, po il Cussegl federal desister per in temp limità da retrair l'admissiun u l'approvaziun.[^12]
+<sup>6</sup> Sch'il provediment dal pajais tras culturas agriculas impurtantas vegniss restrenschì fermamain tras ina mesira tenor l'alinea 5, po il Cussegl federal desister per in temp limità da retrair l'admissiun u l'approvaziun.[^13]
 
 ### 2. secziun Tractament da l’aua persa e reutilisaziun dal ladim natiral
 
@@ -132,13 +133,13 @@ Ils chantuns procuran per la construcziun da chanalisaziuns publicas e da stabil
 - a. da zonas da construcziun;
 - b. da gruppas d’edifizis existents ordaifer las zonas da construcziun, per las qualas las proceduras spezialas da l’allontanament da l’aua persa (art. 13) na porschan betg ina protecziun suffizienta da las auas u n’èn betg economicas.
 
-<sup>1bis</sup> Els procuran per in manaschi economic da quests stabiliments[^13]
+<sup>1bis</sup> Els procuran per in manaschi economic da quests stabiliments[^14]
 
 <sup>2</sup> En territoris periferics u pauc populads è l’aua persa smerdada da tractar tras auters sistems che tras sereneras centralas, sche la protecziun da las auas sur e sut terra è garantida.
 
 <sup>3</sup> Sch’ina chanalisaziun privata po er servir ad intents publics, ha ella il medem status sco la chanalisaziun publica.
 
-<sup>4</sup> …[^14]
+<sup>4</sup> …[^15]
 
 ###### Art. 11 Obligaziun da colliaziun ed obligaziun da surpigliar l’aua persa
 
@@ -185,9 +186,9 @@ Sin in manaschi agricul cun in effectiv considerabel d’arments e da portgs das
 
 <sup>3</sup> Sin il manaschi ston esser avant maun per quest intent installaziuns da magasinaziun cun ina capacitad d’almain 3 mais. L’autoritad chantunala po dentant ordinar ina capacitad da magasinaziun pli gronda per manaschis en il territori da muntogna ubain per manaschis cun relaziuns climaticas disfavuraivlas u cun cundiziuns particularas en quai che reguarda la cultivaziun da plantas. Per stallas ch’èn occupadas cun animals mo durant in curt temp po ella permetter ina capacitad da magasinaziun pli pitschna.
 
-<sup>4</sup> Pro hectara surfatscha utilisada dastga vegnir sternì il ladim da maximalmain trais envernantas da ladim. Sch’ina part dal ladim natiral che resulta sin il manaschi vegn duvrà ordaifer l’areal da cultivaziun usità al lieu, dastgan vegnir tegnids mo tants animals da niz che almain la mesadad dal ladim natiral che resulta sin il manaschi po vegnir reutilisà sin l’atgna surfatscha utilisada u sin la surfatscha utilisada prendida a fittanza.[^15]
+<sup>4</sup> Pro hectara surfatscha utilisada dastga vegnir sternì il ladim da maximalmain trais envernantas da ladim. Sch’ina part dal ladim natiral che resulta sin il manaschi vegn duvrà ordaifer l’areal da cultivaziun usità al lieu, dastgan vegnir tegnids mo tants animals da niz che almain la mesadad dal ladim natiral che resulta sin il manaschi po vegnir reutilisà sin l’atgna surfatscha utilisada u sin la surfatscha utilisada prendida a fittanza.[^16]
 
-<sup>5</sup> Manaschis che distribueschan ladim ston registrar mintga distribuziun en il sistem d’infurmaziun tenor l’artitgel 165*f* da la Lescha d’agricultura dals 29 d’avrigl 1998[^16].[^17]
+<sup>5</sup> Manaschis che distribueschan ladim ston registrar mintga distribuziun en il sistem d’infurmaziun tenor l’artitgel 165*f* da la Lescha d’agricultura dals 29 d’avrigl 1998[^17].[^18]
 
 <sup>6</sup> L’autoritad chantunala reducescha il dumber d’envernantas da ladim admessas pro hectara, sche la contaminaziun dal terren, l’autezza sur mar e las relaziuns topograficas pretendan quai.
 
@@ -200,9 +201,9 @@ Il Cussegl federal po prevair excepziuns da las pretensiuns envers la surfatscha
 
 <sup>8</sup> Cun envernanta da ladim è manegiada la quantitad media annuala da puschina e da grascha che vegn producida d’ina vatga da 600 kg.
 
-###### Art. 15 Construcziun e controlla da stabiliments e d’installaziuns[^18]
+###### Art. 15 Construcziun e controlla da stabiliments e d’installaziuns[^19]
 
-<sup>1</sup> Ils possessurs da stabiliments d’aua persa, d’installaziuns da magasinaziun e da stabiliments per la preparaziun tecnica dal ladim natiral e dal material digerì liquid sco er da silos da pavel setg procuran che quests stabiliments vegnian construids, utilisads, tgirads e mantegnids adequatamain.[^19] Il funcziunament da stabiliments d’aua persa e da stabiliments per la preparaziun tecnica da ladim sto vegnir controllà regularmain.
+<sup>1</sup> Ils possessurs da stabiliments d’aua persa, d’installaziuns da magasinaziun e da stabiliments per la preparaziun tecnica dal ladim natiral e dal material digerì liquid sco er da silos da pavel setg procuran che quests stabiliments vegnian construids, utilisads, tgirads e mantegnids adequatamain.[^20] Il funcziunament da stabiliments d’aua persa e da stabiliments per la preparaziun tecnica da ladim sto vegnir controllà regularmain.
 
 <sup>2</sup> L’autoritad chantunala procura che quests stabiliments vegnian controllads periodicamain.
 
@@ -238,7 +239,7 @@ Permissiuns per construir u per midar edifizis dastgan mo vegnir dadas, sche:
 
 <sup>1</sup> Ils chantuns dividan lur territori en secturs da protecziun da las auas tenor la periclitaziun da las auas sur e sut terra. Il Cussegl federal decretescha las prescripziuns necessarias.
 
-<sup>2</sup> En ils secturs spezialmain periclitads dovri ina permissiun chantunala per construir e per midar edifizis e stabiliments sco er per far lavurs da stgavament, da moviment da terratsch e lavurs sumegliantas, sche quai pudess periclitar las auas.[^20]
+<sup>2</sup> En ils secturs spezialmain periclitads dovri ina permissiun chantunala per construir e per midar edifizis e stabiliments sco er per far lavurs da stgavament, da moviment da terratsch e lavurs sumegliantas, sche quai pudess periclitar las auas.[^21]
 
 ###### Art. 20 Zonas da protecziun da l’aua sutterrana
 
@@ -260,7 +261,7 @@ Ils possessurs da tschiffadas d’aua sutterrana ston:
 
 ### 5. secziun Tractament da liquids che pericliteschan las auas
 
-###### Art. 22[^21] Pretensiuns generalas
+###### Art. 22[^22] Pretensiuns generalas
 
 <sup>1</sup> Ils possessurs da stabiliments che cuntegnan liquids che pericliteschan las auas ston procurar che las ovras ed ils apparats necessaris per proteger las auas vegnian construids, controllads regularmain sco er utilisads e tgirads en moda irreproschabla. Stabiliments da magasinaziun ch’èn suttamess a l’obligaziun da dumandar ina permissiun (art. 19 al. 2) ston vegnir controllads almain mintga 10 onns; tut tenor la periclitaziun da las auas fixescha il Cussegl federal intervals da controlla per ulteriurs stabiliments.
 
@@ -276,7 +277,7 @@ Ils possessurs da tschiffadas d’aua sutterrana ston:
 
 <sup>7</sup> Ils alineas 2–5 na valan betg per stabiliments che na pon betg periclitar las auas u che pon periclitar mo minimalmain las auas.
 
-###### Art. 23[^22]
+###### Art. 23[^23]
 
 ###### Art. 24 Reservuars da caverna
 
@@ -286,7 +287,7 @@ Liquids che pericliteschan las auas na dastgan betg vegnir deponids en reservuar
 
 Ils artitgels 22 e 24 valan tenor il senn per substanzas che pon daventar liquids che pericliteschan las auas, sch’ellas vegnan maschadadas cun liquids.
 
-###### Art. 26[^23]
+###### Art. 26[^24]
 
 ### 6. secziun Cultivaziun dal terren e mesiras a favur da las auas
 
@@ -294,7 +295,7 @@ Ils artitgels 22 e 24 valan tenor il senn per substanzas che pon daventar liquid
 
 <sup>1</sup> Ils terrens ston vegnir cultivads tenor il stadi da la tecnica uschia, che las auas na vegnan betg donnegiadas, en spezial betg tras il schlavament e l’erosiun da ladims e da meds per tractar plantas.
 
-<sup>1bis</sup> En la zona d'affluenza da las tschiffadas d'aua da baiver dastgan vegnir utilisads mo products fitosanitars che na chaschunan tras lur utilisaziun naginas concentraziuns da substanzas activas e da products da decumposiziun da pli che 0,1 µg/l en l'aua sutterrana.[^24]
+<sup>1bis</sup> En la zona d'affluenza da las tschiffadas d'aua da baiver dastgan vegnir utilisads mo products fitosanitars che na chaschunan tras lur utilisaziun naginas concentraziuns da substanzas activas e da products da decumposiziun da pli che 0,1 µg/l en l'aua sutterrana.[^25]
 
 <sup>2</sup> Il Cussegl federal po decretar las prescripziuns necessarias.
 
@@ -350,9 +351,9 @@ La quantitad d’aua restanta calculada tenor l’alinea 1 sto vegnir augmentada
 
 En ils suandants cas pon ils chantuns fixar quantitads minimalas d’aua restanta pli bassas:
 
-- a.[^25] sche la quantitad da deflussiun Q<sub>347</sub> da l’aua è pli pitschna che 50 l/s: sin in traject da 1000 m sut il lieu da prelevaziun or d’ina aua ch’è situada sur 1700 m sur mar u or d’ina aua senza peschs ch’è situada tranter 1500 e 1700 m sur mar;
+- a.[^26] sche la quantitad da deflussiun Q<sub>347</sub> da l’aua è pli pitschna che 50 l/s: sin in traject da 1000 m sut il lieu da prelevaziun or d’ina aua ch’è situada sur 1700 m sur mar u or d’ina aua senza peschs ch’è situada tranter 1500 e 1700 m sur mar;
 - b. en cas da prelevaziuns or d’auas senza peschs fin ad ina deflussiun d’aua restanta da 35 pertschient da la quantitad da deflussiun Q<sub>347</sub>;
-- b<sup>bis</sup>.[^26] sin in traject da 1000 m sut il lieu da prelevaziun or da trajects d’aua cun in pitschen potenzial ecologic, uschenavant che las funcziuns natiralas da l’aua vegnan disturbadas mo minimalmain;
+- b<sup>bis</sup>.[^27] sin in traject da 1000 m sut il lieu da prelevaziun or da trajects d’aua cun in pitschen potenzial ecologic, uschenavant che las funcziuns natiralas da l’aua vegnan disturbadas mo minimalmain;
 - c. en il rom d’ina planisaziun da protecziun e d’utilisaziun per in territori limità e topograficamain coerent, uschenavant ch’igl ha lieu ina cumpensaziun correspundenta en il medem territori tras mesiras adattadas, sco la renunzia ad autras prelevaziuns d’aua; la planisaziun da protecziun e d’utilisaziun sto vegnir approvada dal Cussegl federal;
 - d. per prelevaziuns da durada limitada en cas d’urgenza, en spezial per il provediment d’aua da baiver, per stizzar fieu u per la sauaziun agricula.
 
@@ -404,9 +405,9 @@ Sch’i vegn prelevà aua d’in lai u d’ina resursa d’aua sutterrana e sche
 
 <sup>2</sup> Sch’el cumprova che la quantitad d’aua affluenta è temporarmain pli pitschna che la quantitad d’aua da dotaziun fixada, sto el restituir durant quest temp mo tanta aua da dotaziun sco quai ch’igl affluescha.
 
-## 3. chapitel Impediment ed eliminaziun d’autras influenzas nuschaivlas sin las auas[^27]
+## 3. chapitel Impediment ed eliminaziun d’autras influenzas nuschaivlas sin las auas[^28]
 
-###### Art. 36a[^28] Spazi d’auas
+###### Art. 36a[^29] Spazi d’auas
 
 <sup>1</sup>
 
@@ -418,30 +419,32 @@ Suenter avair consultà ils circuls pertutgads fixeschan ils chantuns il basegn 
 
 <sup>2</sup> Il Cussegl federal regla ils detagls.
 
-<sup>3</sup> Ils chantuns procuran ch’il spazi d’auas vegnia resguardà en la planisaziun directiva ed en la planisaziun d’utilisaziun e ch’el vegnia furmà e cultivà en moda extensiva. Il spazi d’auas na vala betg sco surfatscha cun culturas alternantas. Ina perdita da surfatschas cun culturas alternantas vegn cumpensada tenor las prescripziuns da la planisaziun secturiala da la Confederaziun confurm a l’artitgel 13 da la Lescha dals 22 da zercladur 1979[^29] davart la planisaziun dal territori.
+<sup>3</sup> Ils chantuns procuran ch’il spazi d’auas vegnia resguardà en la planisaziun directiva ed en la planisaziun d’utilisaziun e ch’el vegnia furmà e cultivà en moda extensiva. Il spazi d’auas na vala betg sco surfatscha cun culturas alternantas. Ina perdita da surfatschas cun culturas alternantas vegn cumpensada tenor las prescripziuns da la planisaziun secturiala da la Confederaziun confurm a l’artitgel 13 da la Lescha dals 22 da zercladur 1979[^30] davart la planisaziun dal territori.
 
-###### Art. 37 Construir rempars e curreger auas currentas
+###### Art. 37[^31] Intervenziuns en auas sur terra
 
 <sup>1</sup>
 
-Auas currentas dastgan mo vegnir messas en rempars u curregidas:
+Auas sur terra dastgan mo vegnir messas en rempars e curregidas:
 
-- a.[^30] sche la protecziun d’umans e da valurs materialas considerablas pretenda quai (art. 3 al. 2 da la Lescha federala dals 21 da zercladur 1991[^31] davart la correcziun dals curs d’aua);
+- a. sche la protecziun cunter aua gronda pretenda quai (art. 3 al. 1−3 da la Lescha dals 21 da zercladur 1991[^32] davart la correcziun dals curs d’aua);
 - b. sche quai è necessari per far navigabels curs d’aua u per utilisar las forzas idraulicas en l’interess public;
-- b<sup>bis</sup>.[^32] sche quai è necessari per endrizzar ina deponia che po vegnir endrizzada mo al lieu previs e sin la quala i vegn deponì mo material da stgavament, da rumida e d’exchavaziun nunsmerdà;
-- c. sch’il stadi d’ina aua ch’è gia messa en rempars u curregida po vegnir meglierà en il senn da questa lescha.
+- c. sche quai è necessari per endrizzar ina deponia che po vegnir endrizzada mo al lieu previs e sin la quala i vegn deponì mo material da stgavament e d’exchavaziun nunsmerdà; u
+- d. sch’il stadi d’ina aua sur terra ch’è gia messa en rempars u curregida, po vegnir meglierà en il senn da questa lescha.
 
-<sup>2</sup>
+<sup>2</sup> Sch’i vegnan fatgas intervenziuns en auas sur terra, sto il decurs natiral da quellas vegnir mantegnì u restabilì tant sco pussaivel.
 
-En il rom da questas intervenziuns sto il curs natiral da l’aua sche pussaivel vegnir mantegnì u restabilì. Las auas ed il spazi d’auas ston vegnir furmads uschia:[^33]
+<sup>3</sup>
+
+Las auas sur terra ed il spazi d’auas ston vegnir concepids e mantegnids da maniera:
 
 - a. ch’els pon servir sco biotops per ina fauna e flora multifara;
-- b. che las interacziuns tranter las auas sur e sut terra vegnan mantegnidas per gronda part;
+- b. che las interacziuns tranter las auas sur e sut terra vegnan mantegnidas uschè bain sco pussaivel;
 - c. che la vegetaziun da las rivas po sa sviluppar confurm al lieu.
 
-<sup>3</sup> En territoris surbajegiads po l’autoritad permetter excepziuns da l’alinea 2.
+<sup>4</sup> En territoris surbajegiads po l’autoritad permetter excepziuns dals alineas 2 e 3.
 
-<sup>4</sup> Per stgaffir auas currentas artifizialas vala l’alinea 2 tenor il senn.
+<sup>5</sup> Per stgaffir auas artifizialas sco er per reparar e rinforzar ovras da protecziun existentas suenter eveniments da donns valan ils alineas 2 e 3 tenor il senn.
 
 ###### Art. 38 Cuvrir u chanalisar auas currentas
 
@@ -457,11 +460,11 @@ L’autoritad po permetter excepziuns per:
 - d. pitschens foss d’allontanament da l’aua cun deflussiun temporara;
 - e. remplazzar cuvertas u chanals existents, premess ch’ina deflussiun averta na saja betg pussaivla u portia dischavantatgs considerabels per l’utilisaziun agricula.
 
-###### Art. 38a[^34] Revitalisaziun da las auas
+###### Art. 38a[^33] Revitalisaziun da las auas
 
 <sup>1</sup> Ils chantuns procuran per la revitalisaziun da las auas. En quest connex resguardan els il niz per la natira e per la cuntrada sco er las consequenzas economicas che resultan da la revitalisaziun.
 
-<sup>2</sup> Els planiseschan las revitalisaziuns e fixeschan in urari per realisar quellas. Els procuran che questa planisaziun vegnia resguardada en la planisaziun directiva ed en la planisaziun d’utilisaziun. Ina perdita da surfatschas cun culturas alternantas vegn cumpensada tenor las prescripziuns da la planisaziun secturiala da la Confederaziun confurm a l’artitgel 13 da la Lescha dals 22 da zercladur 1979[^35] davart la planisaziun dal territori.
+<sup>2</sup> Els planiseschan las revitalisaziuns e fixeschan in urari per realisar quellas. Els procuran che questa planisaziun vegnia resguardada en la planisaziun directiva ed en la planisaziun d’utilisaziun. Ina perdita da surfatschas cun culturas alternantas vegn cumpensada tenor las prescripziuns da la planisaziun secturiala da la Confederaziun confurm a l’artitgel 13 da la Lescha dals 22 da zercladur 1979[^34] davart la planisaziun dal territori.
 
 ###### Art. 39 Deposit da substanzas solidas en ils lais
 
@@ -476,7 +479,7 @@ L’autoritad chantunala po permetter mantunadas:
 
 <sup>3</sup> Las mantunadas ston vegnir furmadas en moda uschè natirala sco pussaivel, e la vegetaziun da las rivas destruida sto vegnir remplazzada.
 
-###### Art. 39a[^36] Undadas e sbassaments
+###### Art. 39a[^35] Undadas e sbassaments
 
 <sup>1</sup> Midadas artifizialas andetgas da la deflussiun da l’aua (undadas e sbassaments), che han consequenzas considerablas per la fauna e la flora indigena sco er per lur biotops, ston vegnir impedidas u eliminadas dals possessurs d’ovras idraulicas cun agid da mesiras architectonicas. Sin dumonda dal possessur d’ina ovra idraulica po l’autoritad er ordinar mesiras da manaschi empè da mesiras architectonicas.
 
@@ -528,7 +531,7 @@ Las mesiras sa drizzan tenor:
 
 <sup>6</sup> Sche l’allontanament da l’aua d’in territori chaschuna in sbassament dal livel da l’aua sutterrana sin ina gronda surfatscha, è quest allontanament mo admissibel, sche l’utilisaziun agricula na po betg vegnir garantida autramain.
 
-###### Art. 43a[^37] Bilantscha da gera
+###### Art. 43a[^36] Bilantscha da gera
 
 <sup>1</sup> Stabiliments na dastgan betg midar la bilantscha da gera en l’aua uschia, che quai ha consequenzas considerablas per la fauna e la flora indigena, per lur biotops, per la bilantscha da l’aua sutterrana e per la protecziun cunter aua gronda. Ils possessurs dals stabiliments prendan mesiras adequatas en quest connex.
 
@@ -558,7 +561,7 @@ La permissiun per talas lavurs na dastga betg vegnir dada:
 
 <sup>3</sup> Tar ina resursa d’aua sutterrana ch’è adattada quantitativamain u qualitativamain da vegnir explotada po l’explotaziun vegnir permessa sur il livel da l’aua sutterrana, sch’ina stresa protectiva da material vegn laschada sur il livel maximal da l’aua sutterrana. La grossezza da questa stresa sto vegnir fixada tenor las relaziuns localas.
 
-# 3. titel Execuziun, procuraziun da las premissas, finanziaziun, promoziun e procedura[^38]
+# 3. titel Execuziun, procuraziun da las premissas, finanziaziun, promoziun e procedura[^37]
 
 ## 1. chapitel Execuziun
 
@@ -586,11 +589,11 @@ Il Cussegl federal regla la coordinaziun:
 
 <sup>1</sup> Il Cussegl federal decretescha las prescripziuns executivas.
 
-<sup>2</sup> ...[^39]
+<sup>2</sup> ...[^38]
 
-###### Art. 48[^40] Cumpetenzas executivas da la Confederaziun
+###### Art. 48[^39] Cumpetenzas executivas da la Confederaziun
 
-<sup>1</sup> L’autoritad federala che exequescha in’autra lescha federala u in contract internaziunal è cumpetenta – ademplind questa incumbensa – er per exequir la Lescha federala davart la protecziun da las auas. Avant che prender ina decisiun lascha ella vegnir a pled ils chantuns pertutgads. L’Uffizi federal d’ambient[^41] (uffizi federal)[^42] ed ils ulteriurs posts federals coopereschan a l’execuziun tenor ils artitgels 62*a* e 62*b* da la Lescha federala dals 21 da mars 1997[^43] davart l’organisaziun da la regenza e da l’administraziun.
+<sup>1</sup> L’autoritad federala che exequescha in’autra lescha federala u in contract internaziunal è cumpetenta – ademplind questa incumbensa – er per exequir la Lescha federala davart la protecziun da las auas. Avant che prender ina decisiun lascha ella vegnir a pled ils chantuns pertutgads. L’Uffizi federal d’ambient[^40] (uffizi federal)[^41] ed ils ulteriurs posts federals coopereschan a l’execuziun tenor ils artitgels 62*a* e 62*b* da la Lescha federala dals 21 da mars 1997[^42] davart l’organisaziun da la regenza e da l’administraziun.
 
 <sup>2</sup> Sche la procedura tenor l’alinea 1 n’è betg adattada per tschertas incumbensas, regla il Cussegl federal l’execuziun tras ils posts federals pertutgads.
 
@@ -608,7 +611,7 @@ Il Cussegl federal regla la coordinaziun:
 
 <sup>3</sup> La Confederaziun ed ils chantuns pon engaschar corporaziuns da dretg public e persunas privatas per l’execuziun, en spezial per la controlla e per la surveglianza.
 
-###### Art. 50[^44] Infurmaziun e cussegliaziun
+###### Art. 50[^43] Infurmaziun e cussegliaziun
 
 <sup>1</sup>
 
@@ -631,11 +634,11 @@ Per exequir ils artitgels 14 e 27 procuran ils chantuns ch’i vegnia endrizzada
 
 <sup>2</sup> Las persunas ch’èn incumbensadas cun l’execuziun da questa lescha sco er ils experts ed ils commembers da cumissiuns e da comités spezialisads suttastattan al secret d’uffizi.
 
-<sup>3</sup> ...[^45]
+<sup>3</sup> ...[^44]
 
 ###### Art. 53 Mesiras da sforz
 
-Las autoritads pon far valair per forza las mesiras ch’ellas han ordinà. Sch’il dretg chantunal na cuntegna naginas prescripziuns u naginas prescripziuns pli severas, è applitgabel en la procedura chantunala l’artitgel 41 da la Lescha federala dals 20 da december 1968[^46] davart la procedura administrativa.
+Las autoritads pon far valair per forza las mesiras ch’ellas han ordinà. Sch’il dretg chantunal na cuntegna naginas prescripziuns u naginas prescripziuns pli severas, è applitgabel en la procedura chantunala l’artitgel 41 da la Lescha federala dals 20 da december 1968[^45] davart la procedura administrativa.
 
 ###### Art. 54 Custs per mesiras da segirezza e da reparaziun
 
@@ -688,9 +691,9 @@ Sch’i mancan resultats suffizients per eruir la quantitad da deflussiun Q<sub>
 
 Avant ch’ina autoritad permetta ina intervenziun che po avair effects sin in’aua en la vischinanza d’in indriz per retschertgas idrologicas u per autras retschertgas, sto ella infurmar il post ch’è cumpetent per l’indriz.
 
-## 3. chapitel[^47] Finanziaziun
+## 3. chapitel[^46] Finanziaziun
 
-###### Art. 60a Taxas chantunalas sin auas persas[^48]
+###### Art. 60a Taxas chantunalas sin auas persas[^47]
 
 <sup>1</sup>
 
@@ -707,7 +710,7 @@ Ils chantuns procuran ch’ils custs per la construcziun, per la gestiun, per il
 
 <sup>4</sup> La basa per calcular las taxas è accessibla publicamain.
 
-###### Art. 60b[^49] Taxa federala sin auas persas
+###### Art. 60b[^48] Taxa federala sin auas persas
 
 <sup>1</sup> Dals possessurs da sereneras centralas incassescha la Confederaziun ina taxa per finanziar l’indemnisaziun da mesiras per eliminar microsubstanzas organicas tenor l’artitgel 61*a*, inclusiv ils custs d’execuziun da la Confederaziun.
 
@@ -719,9 +722,9 @@ Ils chantuns procuran ch’ils custs per la construcziun, per la gestiun, per il
 
 <sup>5</sup> Ils possessurs da las sereneras adosseschan la taxa als chaschunaders.
 
-## 4. chapitel[^50] Promoziun
+## 4. chapitel[^49] Promoziun
 
-###### Art. 61[^51] Eliminaziun da nitrogen en stabiliments d’aua persa[^52]
+###### Art. 61[^50] Eliminaziun da nitrogen en stabiliments d’aua persa[^51]
 
 <sup>1</sup>
 
@@ -732,7 +735,7 @@ La Confederaziun conceda als chantuns en il rom dals credits deliberads e sin ba
 
 <sup>2</sup> L’import da las indemnisaziuns sa drizza tenor la quantitad da nitrogen che vegn eliminada cun las mesiras tenor l’alinea 1.
 
-###### Art. 61a[^53] Eliminaziun da microsubstanzas organicas en stabiliments d’aua persa
+###### Art. 61a[^52] Eliminaziun da microsubstanzas organicas en stabiliments d’aua persa
 
 <sup>1</sup>
 
@@ -745,7 +748,7 @@ La Confederaziun conceda als chantuns en il rom dals credits deliberads e dals m
 
 <sup>3</sup> Las indemnisaziuns importan 75 pertschient dals custs imputabels.
 
-###### Art. 62[^54] Stabiliments per dismetter ruments
+###### Art. 62[^53] Stabiliments per dismetter ruments
 
 <sup>1</sup> La Confederaziun indemnisescha ils chantuns en il rom dals credits deliberads per construir ed acquistar stabiliments ed indrizs per dismetter ruments spezials, sche quests stabiliments ed indrizs èn d’interess naziunal.
 
@@ -758,18 +761,18 @@ Il dretg da survegnir contribuziuns federalas tenor l’alinea 2 vegn mantegnì,
 - a. la decisiun da l’emprima instanza davart la construcziun d’in stabiliment è vegnida prendida entaifer il termin prolungà;
 - b. i sto vegnir permess in nov stabiliment per motivs tecnics che na pon betg vegnir adossads al chantun;
 - c. la nova decisiun da l’emprima instanza è vegnida prendida avant il 1. da november 2005;
-- d. las lavurs da construcziun han cumenzà avant il 1. da november 2006.[^55]
+- d. las lavurs da construcziun han cumenzà avant il 1. da november 2006.[^54]
 
-<sup>3</sup> ...[^56]
+<sup>3</sup> ...[^55]
 
 <sup>4</sup>
 
 Las indemnisaziuns importan:
 
 - a. 25 pertschient dals custs imputabels per stabiliments ed indrizs tenor ils alineas 1 e 2;
-- b.[^57] ...
+- b.[^56] ...
 
-###### Art. 62a[^58] Mesiras da l’agricultura
+###### Art. 62a[^57] Mesiras da l’agricultura
 
 <sup>1</sup>
 
@@ -779,19 +782,21 @@ En il rom dals credits deliberads indemnisescha la Confederaziun mesiras da l’
 - b. il chantun pertutgà ha designà ils territoris, nua ch’igl èn necessarias las mesiras previsas, las qualas el ha accordà ina cun l’autra;
 - c. las mesiras n’èn economicamain betg supportablas.
 
-<sup>2</sup> L’import da las indemnisaziuns sa drizza tenor las caracteristicas e tenor la quantitad da las substanzas, da las qualas vegn impedì il schlavament e l’erosiun, sco er tenor ils custs da las mesiras che na vegnan betg indemnisadas tras contribuziuns tenor la Lescha d’agricultura dals 29 d’avrigl 1998[^59] u tenor la Lescha federala dal 1. da fanadur 1966[^60] davart la protecziun da la natira e da la patria.[^61]
+<sup>2</sup> L’import da las indemnisaziuns sa drizza tenor las caracteristicas e tenor la quantitad da las substanzas, da las qualas vegn impedì il schlavament e l’erosiun, sco er tenor ils custs da las mesiras che na vegnan betg indemnisadas tras contribuziuns tenor la Lescha d’agricultura dals 29 d’avrigl 1998[^58] u tenor la Lescha federala dal 1. da fanadur 1966[^59] davart la protecziun da la natira e da la patria.[^60]
 
-<sup>3</sup> ...[^62]
+<sup>3</sup> ...[^61]
 
-<sup>4</sup> L’Uffizi federal d’agricultura conceda las indemnisaziuns sco contribuziuns globalas sin basa da cunvegnas da program che vegnan fatgas cun ils chantuns per mintga territori, nua ch’igl èn necessarias mesiras. Per giuditgar, sch’ils programs garanteschan ina protecziun adequata da las auas, consultescha el l’Uffizi federal d’ambient. Ils chantuns repartan las indemnisaziuns als singuls posts che han il dretg da survegnir talas.[^63]
+<sup>4</sup> L’Uffizi federal d’agricultura conceda las indemnisaziuns sco contribuziuns globalas sin basa da cunvegnas da program che vegnan fatgas cun ils chantuns per mintga territori, nua ch’igl èn necessarias mesiras. Per giuditgar, sch’ils programs garanteschan ina protecziun adequata da las auas, consultescha el l’Uffizi federal d’ambient. Ils chantuns repartan las indemnisaziuns als singuls posts che han il dretg da survegnir talas.[^62]
 
-###### Art. 62b[^64] Revitalisaziun da las auas
+###### Art. 62b[^63] Revitalisaziun da las auas
 
 <sup>1</sup> En il rom dals credits deliberads e sin basa da las cunvegnas da program conceda la Confederaziun als chantuns indemnisaziuns sco contribuziuns globalas per planisar e per realisar mesiras per revitalisar auas.
 
 <sup>2</sup> Per projects che chaschunan spezialmain gronds custs pon vegnir concedidas indemnisaziuns da cas a cas als chantuns.
 
 <sup>3</sup> L’import da las indemnisaziuns sa drizza tenor l’impurtanza da las mesiras per restabilir las funcziuns natiralas da las auas sco er tenor l’efficacitad da las mesiras.
+
+<sup>3bis</sup> En cas da projects da revitalisaziun sto la concepziun dals trajects dals spazis d’aua tenor l’artitgel 37 alinea 3 vegnir finanziada durant ils emprims 5 onns en il rom dal project.[^64]
 
 <sup>4</sup> Sch’il possessur è obligà da renatiralisar in stabiliment, na survegn el naginas contribuziuns.
 
@@ -1017,65 +1022,65 @@ Data da l’entrada en vigur: 1. da november 1992[^105]
 [^3]: BBl 1987 II 1061
 [^4]: Integrà tras la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
 [^5]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^6]: Versiun tenor la cifra I 3 da la LF dals 21 da dec. 2007 davart l’aboliziun e la simplificaziun da proceduras da permissiun, en vigur dapi il 1. da zer. 2008 (AS 2008 2265; BBl 2007 315).
-[^7]: Integrà tras la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
-[^8]: Abolì tras la cifra 2 da l’agiunta da la LF dals 21 da dec. 1995, cun effect dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^9]: Integrà tras la cifra I 2 da la LF dals 19 da mars 2021 (midada da la Lescha davart las substanzas chemicas, da la Lescha davart la protecziun da las auas e da la Lescha d’agricultura), en vigur dapi il 1. da favr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
+[^6]: Integrà tras la cifra 4 da l’agiunta da la LF dals 15 da mars 2024, en vigur dapi il 1. d’avust 2025 (AS 2025 430; BBl 2023 858).
+[^7]: Versiun tenor la cifra I 3 da la LF dals 21 da dec. 2007 davart l’aboliziun e la simplificaziun da proceduras da permissiun, en vigur dapi il 1. da zer. 2008 (AS 2008 2265; BBl 2007 315).
+[^8]: Integrà tras la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
+[^9]: Abolì tras la cifra 2 da l’agiunta da la LF dals 21 da dec. 1995, cun effect dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^10]: Integrà tras la cifra I 2 da la LF dals 19 da mars 2021 (midada da la Lescha davart las substanzas chemicas, da la Lescha davart la protecziun da las auas e da la Lescha d’agricultura), en vigur dapi il 1. da favr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
 [^11]: Integrà tras la cifra I 2 da la LF dals 19 da mars 2021 (midada da la Lescha davart las substanzas chemicas, da la Lescha davart la protecziun da las auas e da la Lescha d’agricultura), en vigur dapi il 1. da favr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
 [^12]: Integrà tras la cifra I 2 da la LF dals 19 da mars 2021 (midada da la Lescha davart las substanzas chemicas, da la Lescha davart la protecziun da las auas e da la Lescha d’agricultura), en vigur dapi il 1. da favr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
-[^13]: Integrà tras la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
-[^14]: Abolì tras la cifra I da la LF dals 20 da zer. 1997, cun effect dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
-[^15]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^16]: SR 910.1
-[^17]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^18]: Versiun tenor la cifra I da la LF dals 24 da mars 2006, en vigur dapi il 1. da schan. 2007 (AS 2006 4287; BBl 2005 937).
-[^19]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^20]: Versiun tenor la cifra I da la LF dals 24 da mars 2006, en vigur dapi il 1. da schan. 2007 (AS 2006 4287; BBl 2005 937).
+[^13]: Integrà tras la cifra I 2 da la LF dals 19 da mars 2021 (midada da la Lescha davart las substanzas chemicas, da la Lescha davart la protecziun da las auas e da la Lescha d’agricultura), en vigur dapi il 1. da favr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
+[^14]: Integrà tras la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
+[^15]: Abolì tras la cifra I da la LF dals 20 da zer. 1997, cun effect dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
+[^16]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^17]: SR 910.1
+[^18]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^19]: Versiun tenor la cifra I da la LF dals 24 da mars 2006, en vigur dapi il 1. da schan. 2007 (AS 2006 4287; BBl 2005 937).
+[^20]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
 [^21]: Versiun tenor la cifra I da la LF dals 24 da mars 2006, en vigur dapi il 1. da schan. 2007 (AS 2006 4287; BBl 2005 937).
-[^22]: Abolì tras la cifra I da la LF dals 24 da mars 2006, cun effect dapi il 1. da schan. 2007 (AS 2006 4287; BBl 2005 937).
+[^22]: Versiun tenor la cifra I da la LF dals 24 da mars 2006, en vigur dapi il 1. da schan. 2007 (AS 2006 4287; BBl 2005 937).
 [^23]: Abolì tras la cifra I da la LF dals 24 da mars 2006, cun effect dapi il 1. da schan. 2007 (AS 2006 4287; BBl 2005 937).
-[^24]: Integrà tras la cifra I 2 da la LF dals 19 da mars 2021 (midada da la Lescha davart las substanzas chemicas, da la Lescha davart la protecziun da las auas e da la Lescha d’agricultura), en vigur dapi il 1. da favr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
-[^25]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^26]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^27]: Oriundamain art. 37. Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^28]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^29]: SR 700
-[^30]: Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. d’avust 2013 (AS 2013 2339; BBl 2012 9407 9415).
-[^31]: SR 721.100
-[^32]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. d’avust 2013 (AS 2013 2339; BBl 2012 9407 9415).
-[^33]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^34]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^35]: SR 700
+[^24]: Abolì tras la cifra I da la LF dals 24 da mars 2006, cun effect dapi il 1. da schan. 2007 (AS 2006 4287; BBl 2005 937).
+[^25]: Integrà tras la cifra I 2 da la LF dals 19 da mars 2021 (midada da la Lescha davart las substanzas chemicas, da la Lescha davart la protecziun da las auas e da la Lescha d’agricultura), en vigur dapi il 1. da favr. 2023 (AS 2022 263; 2023 2; BBl 2020 6523, 6785).
+[^26]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^27]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^28]: Oriundamain art. 37. Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^29]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^30]: SR 700
+[^31]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 15 da mars 2024, en vigur dapi il 1. d’avust 2025 (AS 2025 430; BBl 2023 858).
+[^32]: SR 721.100
+[^33]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^34]: SR 700
+[^35]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 [^36]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^37]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^38]: Versiun tenor la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
-[^39]: Abolì tras l’art. 12 cifra 3 da la LF dals 18 da mars 2005 davart la procedura da consultaziun, cun effect dapi il 1. da sett. 2005 (AS 2005 4099; BBl 2004 533).
-[^40]: Versiun tenor la cifra I 15 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^41]: La designaziun da l’unitad administrativa è vegnida adattada applitgond l’art. 16 al. 3 da l’Ordinaziun dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937).
-[^42]: Noziun tenor la cifra 5 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391). Questa midada è resguardada en l’entir decret.
-[^43]: SR 172.010
-[^44]: Versiun tenor l’art. 2 cifra 2 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), en vigur dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
-[^45]: Abolì tras l’art. 2 cifra 2 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), cun effect dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
-[^46]: SR 172.021
-[^47]: Integrà tras la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
+[^37]: Versiun tenor la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
+[^38]: Abolì tras l’art. 12 cifra 3 da la LF dals 18 da mars 2005 davart la procedura da consultaziun, cun effect dapi il 1. da sett. 2005 (AS 2005 4099; BBl 2004 533).
+[^39]: Versiun tenor la cifra I 15 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^40]: La designaziun da l’unitad administrativa è vegnida adattada applitgond l’art. 16 al. 3 da l’Ordinaziun dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937).
+[^41]: Noziun tenor la cifra 5 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391). Questa midada è resguardada en l’entir decret.
+[^42]: SR 172.010
+[^43]: Versiun tenor l’art. 2 cifra 2 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), en vigur dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
+[^44]: Abolì tras l’art. 2 cifra 2 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), cun effect dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
+[^45]: SR 172.021
+[^46]: Integrà tras la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
+[^47]: Integrà tras la cifra I da la LF dals 21 da mars 2014, en vigur dapi il 1. da schan. 2016 (AS 2014 3327; BBl 2013 5549).
 [^48]: Integrà tras la cifra I da la LF dals 21 da mars 2014, en vigur dapi il 1. da schan. 2016 (AS 2014 3327; BBl 2013 5549).
-[^49]: Integrà tras la cifra I da la LF dals 21 da mars 2014, en vigur dapi il 1. da schan. 2016 (AS 2014 3327; BBl 2013 5549).
-[^50]: Oriundamain 3. chapitel
-[^51]: Versiun tenor la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^52]: Versiun tenor la cifra I da la LF dals 21 da mars 2014, en vigur dapi il 1. da schan. 2016 (AS 2014 3327; BBl 2013 5549).
-[^53]: Integrà tras la cifra I da la LF dals 21 da mars 2014, en vigur dapi il 1. da schan. 2016 (AS 2014 3327; BBl 2013 5549).
-[^54]: Versiun tenor la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217). Guardar er la disp. fin. da questa midada a la fin da questa lescha.
-[^55]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004, en vigur dapi il 1. d’oct. 2006 (AS 2006 3859; BBl 2003 8025 8043).
+[^49]: Oriundamain 3. chapitel
+[^50]: Versiun tenor la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^51]: Versiun tenor la cifra I da la LF dals 21 da mars 2014, en vigur dapi il 1. da schan. 2016 (AS 2014 3327; BBl 2013 5549).
+[^52]: Integrà tras la cifra I da la LF dals 21 da mars 2014, en vigur dapi il 1. da schan. 2016 (AS 2014 3327; BBl 2013 5549).
+[^53]: Versiun tenor la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217). Guardar er la disp. fin. da questa midada a la fin da questa lescha.
+[^54]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004, en vigur dapi il 1. d’oct. 2006 (AS 2006 3859; BBl 2003 8025 8043).
+[^55]: Abolì tras la cifra II 33 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
 [^56]: Abolì tras la cifra II 33 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^57]: Abolì tras la cifra II 33 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^58]: Integrà tras la cifra 6 da l’agiunta da la Lescha d’agricultura dals 29 d’avr. 1998, en vigur dapi il 1. da schan. 1999 (AS 1998 3033; BBl 1996 IV 1).
-[^59]: SR 910.1
-[^60]: SR 451
-[^61]: Versiun tenor la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^62]: Abolì tras la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), cun effect dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^63]: Versiun tenor la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^64]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^57]: Integrà tras la cifra 6 da l’agiunta da la Lescha d’agricultura dals 29 d’avr. 1998, en vigur dapi il 1. da schan. 1999 (AS 1998 3033; BBl 1996 IV 1).
+[^58]: SR 910.1
+[^59]: SR 451
+[^60]: Versiun tenor la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^61]: Abolì tras la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), cun effect dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^62]: Versiun tenor la cifra II 23 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^63]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^64]: Integrà tras la cifra 4 da l’agiunta da la LF dals 15 da mars 2024, en vigur dapi il 1. d’avust 2025 (AS 2025 430; BBl 2023 858).
 [^65]: SR 910.1
 [^66]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 [^67]: Versiun tenor la cifra I da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
