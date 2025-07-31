@@ -1,21 +1,21 @@
 ---
 jurisdiction: "NW"
 number: "312.11"
-title: "Vollzugsverordnung zum Gesetz über die Volksschule"
+title: "Verordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/312.11/versions/1073/show_as_json"
+version: "2025-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/312.11/versions/1395/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "lexwork"
 ---
 
 312.11
 
-Vollzugsverordnung<br>zum Gesetz über die Volksschule \*
+Verordnung<br>zum Gesetz über die Volksschule \*
 
 (Volksschulverordnung, VSV)
 
-vom 01.07.2003 (Stand 01.08.2020)
+vom 01.07.2003 (Stand 01.08.2025)
 
 Der Regierungsrat von Nidwalden,
 
@@ -34,10 +34,12 @@ beschliesst:
 <sup>1</sup> Elternbeiträge je Schülerin beziehungsweise je Schüler können einverlangt werden:
 
 - 1. \* für die Verpflegung im Rahmen des Fachs Wirtschaft, Arbeit, Haushalt höchstens Fr. 160.– je Schuljahr;
-- 2. für die Verpflegung anlässlich von Exkursionen, Schulreisen und Schulverlegungen höchstens Fr. 10.– pro Tag;
-- 3. für übrige Kosten je Schuljahr insgesamt höchstens Fr. 100.– auf der Kindergarten- beziehungsweise Primarschulstufe und Fr. 200.– an der Orientierungsschule.
+- 2. \* für die Verpflegung anlässlich von Exkursionen, Schulreisen und Schulverlegungen höchstens Fr. 16.– pro Tag;
+- 3. \* …
 
-<sup>2</sup> Höhere Beiträge können nur im Einvernehmen mit den Eltern erhoben werden.
+<sup>2</sup> Höhere Beiträge können nur für freiwillige Schulanlässe und im Einvernehmen mit den Eltern erhoben werden. \*
+
+<sup>3</sup> Die Elternbeiträge für die Verpflegung und die ausserschulische Betreuung im Rahmen der separativen Sonderschulung richten sich nach § 35n. \*
 
 ###### § 3 Entschädigungspflicht
 
@@ -369,7 +371,7 @@ beschliesst:
 
 <sup>2</sup> Sie berät und unterstützt die Gemeinden bei der integrierten Sonderschulung im Rahmen der Gemeindeschulen.
 
-###### § 35f \* Schulkommission
+###### § 35f \* Organisation 1. Schulkommission \*
 
 <sup>1</sup> Die Schulkommission für die Heilpädagogische Schule begleitet und berät die Schulleitung.
 
@@ -381,7 +383,7 @@ beschliesst:
 
 <sup>3</sup> Die Schulleitung nimmt an den Sitzungen der Schulkommission mit beratender Stimme teil.
 
-###### § 35g \* Schulleitung
+###### § 35g \* 2. Schulleitung \*
 
 <sup>1</sup> Die Schulleitung ist für die pädagogische, betriebliche und personelle Leitung und Entwicklung der Schule verantwortlich. Sie vertritt die Schule im Rahmen ihrer Zuständigkeit und in Abstimmung mit der Schulkommission nach aussen.
 
@@ -401,7 +403,7 @@ beschliesst:
 - 12. Kontrolle und Genehmigung der Stundenpläne;
 - 13. Entscheid über die Nutzung von Schulräumen durch Dritte.
 
-###### § 35h \* Schulkonferenz
+###### § 35h \* 3. Schulkonferenz \*
 
 <sup>1</sup> Alle an der Heilpädagogischen Schule unterrichtenden Lehrpersonen sowie Therapeutinnen und Therapeuten bilden die Schulkonferenz.
 
@@ -426,17 +428,65 @@ beschliesst:
 
 <sup>2</sup> Die Schulleitung organisiert nach erfolgter Kostengutsprache aufgrund einer Einigung oder eines Entscheides gemäss Art. 68 Abs. 2 des Volksschulgesetzes[^13] den Transport.
 
+###### § 35l \* Ausserschulische Betreuung und Verpflegung 1. Angebot
+
+<sup>1</sup> Das Angebot der ausserschulischen Betreuung umfasst:
+
+- 1. Morgenbetreuung: 07.00-08.00 Uhr;
+- 2. Mittagsbetreuung einschliesslich Mittagessen: 12.00-13.30 Uhr;
+- 3. Nachmittagsbetreuung: 15.00-18.00 Uhr.
+
+<sup>2</sup> Die Nutzung des Angebots ist freiwillig.
+
+<sup>3</sup> Die ausserschulische Betreuung steht von Montag bis Freitag zur Verfügung. Sie wird nicht angeboten:
+
+- 1. mittwochs am Mittag und am Nachmittag;
+- 2. an kantonalen Feiertagen;
+- 3. während den Ferien gemäss dem Ferienplan des Kantons Nidwalden.
+
+<sup>4</sup> Die Schulleitung kann die ausserschulische Betreuung auch Schülerinnen und Schülern der Gemeindeschulen anbieten, wenn genügend Kapazitäten vorhanden sind.
+
+###### § 35m \* 2. Anmeldung
+
+<sup>1</sup> Die Eltern haben die Anmeldung für das kommende Schuljahr bis spätestens am 16. Juni einzureichen.
+
+<sup>2</sup> Die Anmeldung ist für ein Schuljahr verbindlich. In begründeten Fällen können die Eltern ihr Kind dauerhaft vom Angebot abmelden.
+
+<sup>3</sup> Eine Anmeldung während des Schuljahrs ist möglich, sofern genügend Kapazitäten vorhanden sind.
+
+###### § 35n \* 3. Elternbeiträge
+
+<sup>1</sup> Die Beiträge der Eltern betragen:
+
+- 1. Fr. 10.- je Tag und Kind für die Morgenbetreuung;
+- 2. Fr. 7.- je Tag und Kind für das Mittagessen;
+- 3. Fr. 20.- je Tag und Kind für die Nachmittagsbetreuung.
+
+<sup>2</sup> Die Schulleitung kann auf begründetes Gesuch die Beiträge reduzieren, wenn die Bezahlung für die Eltern eine finanzielle Härte bedeuten würde.
+
+<sup>3</sup> Die Elternbeiträge werden am Ende eines Semesters in Rechnung gestellt.
+
+###### § 35o \* 4. Absenzen
+
+<sup>1</sup> Absenzen sind dem Schulsekretariat zu melden:
+
+- 1. aufgrund schulischer Ereignisse: durch die Lehrpersonen;
+- 2. bei kurzfristigen Absenzen: durch die Eltern.
+
+<sup>2</sup> Bei unentschuldigten Absenzen gemäss Abs. 1 Ziff. 2 werden die Beiträge in Rechnung gestellt.
+
 # 3 Sonderpädagogische Massnahmen und schulische Fördermassnahmen \*
 
 ## 3.1 Allgemeine Bestimmungen \*
 
 ###### § 36 \* Organisation
 
-<sup>1</sup> Das Zentrum für Sonderpädagogik untersteht dem Amt für Volksschulen und Sport.
+<sup>1</sup> Der Bereich Sonderpädagogik untersteht dem Amt für Volksschule und Sport und umfasst zwei Abteilungen: \*
 
-<sup>2</sup> Das Zentrum für Sonderpädagogik umfasst die Heilpädagogische Schule einschliesslich dem Heilpädagogischen Kindergarten, die Heilpädagogische Früherziehung sowie die Logopädie und die Psychomotorik.
+- 1. \* das Zentrum für Sonderpädagogik mit der Heilpädagogischen Schule, der Heilpädagogischen Früherziehung und der integrierten Sonderschulung;
+- 2. \* die Abteilung Schuldienste mit dem Schulpsychologischen Dienst, der Psychomotorik und der Logopädie.
 
-<sup>3</sup> Der Heilpädagogische Kindergarten ist der Heilpädagogischen Schule angegliedert.
+<sup>2–3</sup> … \*
 
 ###### § 36a \* Besondere Ausbildung
 
@@ -1235,8 +1285,8 @@ beschliesst:
 
 <sup>1</sup> Für die schulzahnärztlichen Untersuchungen gelten folgende Taxpunkte (TP):
 
-- 1. Reihenuntersuchung: Triage in der Praxis einschliesslich Dentalassistenz je ¼ Std.:
-- 2. Schulabschlussuntersuchung in der Praxis je Schülerin oder Schüler:
+- 1. \* Reihenuntersuchung: Triage in der Praxis einschliesslich Dentalassistenz je ¼ Std.:
+- 2. \* Schulabschlussuntersuchung in der Praxis je Schülerin oder Schüler:
 
 <sup>2</sup> Der Wert eines Taxpunktes beträgt Fr. 1.–.
 
@@ -1456,6 +1506,25 @@ A 2003, 847
 | 03.12.2019 | 01.08.2020 | § 138 Abs. 4 | geändert | A 2019, 2120 |
 | 03.12.2019 | 01.08.2020 | § 139 | totalrevidiert | A 2019, 2120 |
 | 10.12.2019 | 01.01.2020 | § 140 | totalrevidiert | A 2019, 2233 |
+| 25.03.2025 | 01.08.2025 | § 139 Abs. 1, 1. | geändert | 2025-023 |
+| 25.03.2025 | 01.08.2025 | § 139 Abs. 1, 2. | geändert | 2025-023 |
+| 10.06.2025 | 01.08.2025 | Erlasstitel | geändert | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 2 Abs. 1, 2. | geändert | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 2 Abs. 1, 3. | aufgehoben | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 2 Abs. 2 | geändert | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 2 Abs. 3 | eingefügt | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 35f | Titel geändert | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 35g | Titel geändert | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 35h | Titel geändert | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 35l | eingefügt | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 35m | eingefügt | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 35n | eingefügt | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 35o | eingefügt | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 36 Abs. 1 | geändert | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 36 Abs. 1, 1. | eingefügt | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 36 Abs. 1, 2. | eingefügt | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 36 Abs. 2 | aufgehoben | 2025-028 |
+| 10.06.2025 | 01.08.2025 | § 36 Abs. 3 | aufgehoben | 2025-028 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1463,8 +1532,13 @@ A 2003, 847
 |---|---|---|---|---|
 | Erlass | 01.07.2003 | 01.08.2003 | Erstfassung | A 2003, 847 |
 | Erlasstitel | 22.06.2010 | 01.08.2010 | geändert | A 2010, 1253 |
+| Erlasstitel | 10.06.2025 | 01.08.2025 | geändert | 2025-028 |
 | § 1 | 22.06.2010 | 01.08.2010 | totalrevidiert | A 2010, 1253 |
 | § 2 Abs. 1, 1. | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 2 Abs. 1, 2. | 10.06.2025 | 01.08.2025 | geändert | 2025-028 |
+| § 2 Abs. 1, 3. | 10.06.2025 | 01.08.2025 | aufgehoben | 2025-028 |
+| § 2 Abs. 2 | 10.06.2025 | 01.08.2025 | geändert | 2025-028 |
+| § 2 Abs. 3 | 10.06.2025 | 01.08.2025 | eingefügt | 2025-028 |
 | § 12 Abs. 1 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
 | § 14 Abs. 1 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
 | § 14 Abs. 2 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
@@ -1494,13 +1568,25 @@ A 2003, 847
 | Titel 2.5 | 22.06.2010 | 01.08.2010 | geändert | A 2010, 1253 |
 | § 35e | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
 | § 35f | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 35f | 10.06.2025 | 01.08.2025 | Titel geändert | 2025-028 |
 | § 35g | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 35g | 10.06.2025 | 01.08.2025 | Titel geändert | 2025-028 |
 | § 35h | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 35h | 10.06.2025 | 01.08.2025 | Titel geändert | 2025-028 |
 | § 35i | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
 | § 35k | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 35l | 10.06.2025 | 01.08.2025 | eingefügt | 2025-028 |
+| § 35m | 10.06.2025 | 01.08.2025 | eingefügt | 2025-028 |
+| § 35n | 10.06.2025 | 01.08.2025 | eingefügt | 2025-028 |
+| § 35o | 10.06.2025 | 01.08.2025 | eingefügt | 2025-028 |
 | Titel 3 | 22.06.2010 | 01.08.2010 | geändert | A 2010, 1253 |
 | Titel 3.1 | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
 | § 36 | 22.06.2010 | 01.08.2010 | totalrevidiert | A 2010, 1253 |
+| § 36 Abs. 1 | 10.06.2025 | 01.08.2025 | geändert | 2025-028 |
+| § 36 Abs. 1, 1. | 10.06.2025 | 01.08.2025 | eingefügt | 2025-028 |
+| § 36 Abs. 1, 2. | 10.06.2025 | 01.08.2025 | eingefügt | 2025-028 |
+| § 36 Abs. 2 | 10.06.2025 | 01.08.2025 | aufgehoben | 2025-028 |
+| § 36 Abs. 3 | 10.06.2025 | 01.08.2025 | aufgehoben | 2025-028 |
 | § 36a | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
 | § 36b | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
 | § 36c | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
@@ -1614,6 +1700,8 @@ A 2003, 847
 | § 138 Abs. 1 | 03.12.2019 | 01.08.2020 | geändert | A 2019, 2120 |
 | § 138 Abs. 4 | 03.12.2019 | 01.08.2020 | geändert | A 2019, 2120 |
 | § 139 | 03.12.2019 | 01.08.2020 | totalrevidiert | A 2019, 2120 |
+| § 139 Abs. 1, 1. | 25.03.2025 | 01.08.2025 | geändert | 2025-023 |
+| § 139 Abs. 1, 2. | 25.03.2025 | 01.08.2025 | geändert | 2025-023 |
 | § 140 | 10.12.2019 | 01.01.2020 | totalrevidiert | A 2019, 2233 |
 | § 143 | 22.06.2010 | 01.08.2010 | totalrevidiert | A 2010, 1266 |
 | § 144a | 27.03.2007 | 01.08.2007 | eingefügt | A 2007, 501 |
