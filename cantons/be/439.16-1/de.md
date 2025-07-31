@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.16-1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/253725/de"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24017"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten
 in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV)
-vom 22.06.2006 (Stand 01.08.2024)
+vom 22.06.2006 (Stand 01.08.2025)
 
 1 Allgemeine Bestimmungen
 Art. 1 Zweck
@@ -347,9 +347,22 @@ Kasernenstrasse 27
 Sie ist auch auf Internet verfügbar unter: http://www.edk.ch > Themen > Bildungsfinanzierung > Berufsfachschulen
 
 9
-Bern, 22. Juni 2006
 
 439.16-1
+
+Art. A1-8 *
+1
+Die Änderung vom 26. Oktober 2023 des Anhangs zur BFSV wird nur in Form
+eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Bildungs- und Kulturdirektion des Kantons Bern
+Mittelschul- und Berufsbildungsamt
+Kasernenstrasse 27
+3000 Bern 22
+Sie ist auch auf Internet verfügbar unter: http://www.edk.ch > Themen > Bildungsfinanzierung > Berufsfachschulen
+
+Bern, 22. Juni 2006
+
 Im Namen der Schweizerischen Konferenz
 der kantonalen Erziehungsdirektoren
 Der Präsident: Hans Ulrich Stöckling
@@ -370,6 +383,7 @@ Beschluss
 30.10.2020
 21.10.2021
 28.10.2022
+26.10.2023
 
 Inkrafttreten
 01.08.2007
@@ -381,6 +395,7 @@ Inkrafttreten
 01.08.2022
 01.08.2023
 01.08.2024
+01.08.2025
 
 Element
 Erlass
@@ -392,11 +407,13 @@ Art. A1-4
 Art. A1-5
 Art. A1-6
 Art. A1-7
+Art. A1-8
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -414,6 +431,7 @@ BAG-Fundstelle
 21-086
 22-017
 24-005
+24-051
 
 11
 
@@ -430,6 +448,7 @@ Art. A1-4
 Art. A1-5
 Art. A1-6
 Art. A1-7
+Art. A1-8
 
 Beschluss
 22.06.2006
@@ -441,6 +460,7 @@ Beschluss
 30.10.2020
 21.10.2021
 28.10.2022
+26.10.2023
 
 Inkrafttreten
 01.08.2007
@@ -452,11 +472,13 @@ Inkrafttreten
 01.08.2022
 01.08.2023
 01.08.2024
+01.08.2025
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -474,3 +496,4 @@ BAG-Fundstelle
 21-086
 22-017
 24-005
+24-051

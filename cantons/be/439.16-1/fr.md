@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.16-1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "fr"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/253725/fr"
+version: "2025-08-01"
+source: "https://www.lexfind.ch/tolv/254752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24017"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Accord intercantonal sur les contributions dans le domaine de la
 formation professionnelle initiale (accord sur les écoles professionnelles,
 AEPr)
-du 22.06.2006 (état au 01.08.2024)
+du 22.06.2006 (état au 01.08.2025)
 
 1 Dispositions générales
 Art. 1 Objectifs
@@ -421,6 +421,21 @@ Kasernenstrasse 27
 3000 Berne 22
 Elle est également disponible sur Internet à l'adresse suivante:
 http://www.edk.ch > Thèmes > Financement > Ecoles professionnelles
+Art. A1-8 *
+1
+La modification du 26 octobre 2023 de l'annexe à l'AEPr est publiée uniquement sous la forme d'un renvoi.
+Elle peut être obtenue à l'adresse suivante:
+Direction de l'instruction publique et de la culture du canton de Berne
+
+439.16-1
+
+10
+
+Office des écoles moyennes et de la formation professionnelle
+Kasernenstrasse 27
+3000 Berne 22
+Elle est également disponible sur Internet à l'adresse suivante:
+http://www.edk.ch > Thèmes > Financement > Ecoles professionnelles
 
 Berne, le 22 juin 2006
 
@@ -429,9 +444,9 @@ directeurs cantonaux de l'instruction publique
 Le président: Hans Ulrich Stöckling
 Le secrétaire: Hans Ambühl
 
-439.16-1
+11
 
-10
+439.16-1
 
 Tableau des modifications par date de décision
 Décision
@@ -444,6 +459,7 @@ Décision
 30.10.2020
 21.10.2021
 28.10.2022
+26.10.2023
 
 Entrée en vigueur
 01.08.2007
@@ -455,6 +471,7 @@ Entrée en vigueur
 01.08.2022
 01.08.2023
 01.08.2024
+01.08.2025
 
 Elément
 
@@ -471,10 +488,12 @@ Art. A1-4
 Art. A1-5
 Art. A1-6
 Art. A1-7
+Art. A1-8
 
 première version
 modifié
 modifié
+introduit
 introduit
 introduit
 introduit
@@ -491,10 +510,11 @@ introduit
 21-086
 22-017
 24-005
-
-11
+24-051
 
 439.16-1
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -510,6 +530,7 @@ Art. A1-4
 Art. A1-5
 Art. A1-6
 Art. A1-7
+Art. A1-8
 
 22.06.2006
 25.10.2013
@@ -520,6 +541,7 @@ Art. A1-7
 30.10.2020
 21.10.2021
 28.10.2022
+26.10.2023
 
 Entrée en vigueur
 01.08.2007
@@ -531,6 +553,7 @@ Entrée en vigueur
 01.08.2022
 01.08.2023
 01.08.2024
+01.08.2025
 
 Modification
 
@@ -539,6 +562,7 @@ Référence ROB
 première version
 modifié
 modifié
+introduit
 introduit
 introduit
 introduit
@@ -555,3 +579,4 @@ introduit
 21-086
 22-017
 24-005
+24-051
