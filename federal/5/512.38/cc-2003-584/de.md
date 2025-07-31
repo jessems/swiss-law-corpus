@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Verordnung vom 29. Oktober 2003 über den Militärsport"
 short: "VATT"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2003-584-20230101-de-xml-3.xml"
+version: "2025-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20250801/de/xml/fedlex-data-admin-ch-eli-cc-2003-584-20250801-de-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Verordnung<br>über den Militärsport<sup>[^1]</sup>
 
-vom 29. Oktober 2003 (Stand am 1. Januar 2023)
+vom 29. Oktober 2003 (Stand am 1. August 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -89,7 +89,7 @@ Für die Durchführung von Wettkämpfen des CISM in der Schweiz sind dessen Wett
 Als internationale militärsportliche Grossanlässe gelten:
 
 - a. Patrouille des Glaciers (PDG);
-- b.[^15] …
+- b. [^15] Armeewettkampf (AWK);
 - c. Swiss Tank Challenge (STC);
 - d. Swiss Air Force Competition (SAFC).
 
@@ -339,7 +339,7 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 [^12]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
 [^13]: Ausdruck gemäss Anhang 7 Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 820). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^14]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
-[^15]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
+[^15]: Fassung gemäss Ziff. I der V vom 25. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 433).
 [^16]: Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 2761).
 [^17]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 21).
 [^18]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 21).
