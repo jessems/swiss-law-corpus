@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.321"
 title: "Weisung über die Leistung des Amtsgelübdes"
 lang: "de"
-version: "2016-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.321/versions/4536/show_as_json"
+version: "2025-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.321/versions/5489/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14909"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Weisung über die Leistung des Amtsgelübdes
 
-Vom 19.04.2005 (Stand 01.07.2016)
+Vom 19.04.2005 (Stand 01.08.2025)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -40,8 +40,8 @@ beschliesst:
   -  Staatsanwälte oder Staatsanwältinnen;
   -  Leitender Jugendanwalt oder leitende Jugendanwältin;
   -  Jugendanwälte oder Jugendanwältinnen;
-  -  Staatsschreiber oder Staatsschreiberin;
-  -  Stellvertreter oder Stellvertreterin des Staatsschreibers oder der Staatsschreiberin;
+  -  …
+  -  …
   -  Chef oder Chefin der Finanzkontrolle;
   -  Beauftragte oder Beauftragter für Information und Datenschutz.
 - c) Vor dem Präsidenten oder der Präsidentin des Obergerichtes
@@ -99,6 +99,8 @@ GS 100, 109
 | 13.05.2011 | 01.08.2011 | § 2 Abs. 1, i) | aufgehoben | GS 2011,22 |
 | 31.05.2016 | 01.07.2016 | § 2 Abs. 1, b), 10. | eingefügt | GS 2016, 19 |
 | 31.05.2016 | 01.07.2016 | § 4 Abs. 1 | geändert | GS 2016, 19 |
+| 29.10.2024 | 01.08.2025 | § 2 Abs. 1, b), 7. | aufgehoben | GS 2024, 37 |
+| 29.10.2024 | 01.08.2025 | § 2 Abs. 1, b), 8. | aufgehoben | GS 2024, 37 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -106,6 +108,8 @@ GS 100, 109
 |---|---|---|---|---|
 | Erlass | 19.04.2005 | 01.08.2005 | Erstfassung | GS 100, 109 |
 | § 1 Abs. 1 | 13.05.2011 | 01.08.2011 | geändert | GS 2011,22 |
+| § 2 Abs. 1, b), 7. | 29.10.2024 | 01.08.2025 | aufgehoben | GS 2024, 37 |
+| § 2 Abs. 1, b), 8. | 29.10.2024 | 01.08.2025 | aufgehoben | GS 2024, 37 |
 | § 2 Abs. 1, b), 10. | 31.05.2016 | 01.07.2016 | eingefügt | GS 2016, 19 |
 | § 2 Abs. 1, i) | 13.05.2011 | 01.08.2011 | aufgehoben | GS 2011,22 |
 | § 4 Abs. 1 | 31.05.2016 | 01.07.2016 | geändert | GS 2016, 19 |
