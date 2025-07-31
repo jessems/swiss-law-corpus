@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.455.1"
 title: "Rahmenverordnung über die Bachelor- und Masterstudiengänge an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2022-08-01"
-source: "https://zh.odat.ch/cc/415.455.1-117.html"
+version: "2025-08-01"
+source: "https://zh.odat.ch/cc/415.455.1-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23353"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -38,13 +38,14 @@ Einzelheiten werden in der Studienordnung geregelt.
 
 <sup>2</sup> In allen anderen Bereichen gelten die Bestimmungen der das jeweilige Modul oder das jeweilige Minor-Studienprogramm anbietenden Fakultät.
 
-###### § 4 Studienangebot
+###### § 4[^3] Studienangebot
 
 <sup>1</sup> Die Fakultät bietet folgende Bachelorstudiengänge im Umfang von 180 ECTS Credits an:
 
 - Bachelor of Arts,
 - Bachelor of Arts in Sozialwissenschaften,
-- Bachelor of Science in Psychologie.
+- Bachelor of Science in Psychologie,
+- Bachelor of Science in Computerlinguistik.
 
 <sup>2</sup> Die Fakultät bietet auf Bachelorstufe Liberal Arts Options im Umfang von 30 ECTS Credits für Studierende anderer Fakultäten an.
 
@@ -52,33 +53,38 @@ Einzelheiten werden in der Studienordnung geregelt.
 
 - Master of Arts,
 - Master of Arts in Sozialwissenschaften,
-- Master of Science in Psychologie.
+- Master of Science in Psychologie,
+- Master of Science in Computerlinguistik,
+- Master of Science in Evolutionary Language Science.
 
-###### § 5 Bezeichnung und Abschlüsse
+###### § 5[^3] Bezeichnung und Abschlüsse
 
 <sup>1</sup> Die Fakultät verleiht für einen erfolgreich abgeschlossenen Bachelorstudiengang Grade mit folgenden Bezeichnungen:
 
 - Bachelor of Arts UZH,
 - Bachelor of Arts UZH in Sozialwissenschaften,
-- Bachelor of Science UZH in Psychologie.
+- Bachelor of Science UZH in Psychologie,
+- Bachelor of Science UZH in Computerlinguistik.
 
 <sup>2</sup> Die Fakultät verleiht für einen erfolgreich abgeschlossenen Masterstudiengang Grade mit folgenden Bezeichnungen:
 
 - Master of Arts UZH,
 - Master of Arts UZH in Sozialwissenschaften,
-- Master of Science UZH in Psychologie.
+- Master of Science UZH in Psychologie,
+- Master of Science UZH in Computerlinguistik,
+- Master of Science UZH in Evolutionary Language Science.
 
 <sup>3</sup> Die Grade werden wie folgt abgekürzt:
 
-- Bachelor of Arts UZH
-
-|  | BA UZH |
-|---|---|
-| – Bachelor of Arts UZH in Sozialwissenschaften | BA UZH |
-| – Bachelor of Science UZH in Psychologie | BSc UZH |
-| – Master of Arts UZH | MA UZH |
-| – Master of Arts UZH in Sozialwissenschaften | MA UZH |
-| – Master of Science UZH in Psychologie | MSc UZH |
+- Bachelor of Arts UZH BA UZH
+- Bachelor of Arts UZH in Sozialwissenschaften BA UZH
+- Bachelor of Science UZH in Psychologie BSc UZH
+- Bachelor of Science UZH in Computerlinguistik BSc UZH
+- Master of Arts UZH MA UZH
+- Master of Arts UZH in Sozialwissenschaften MA UZH
+- Master of Science UZH in Psychologie MSc UZH
+- Master of Science UZH in Computerlinguistik MSc UZH
+- Master of Science UZH in Evolutionary MSc UZH Language Science
 
 ## B. Allgemeines zum Studium
 
@@ -100,7 +106,7 @@ Einzelheiten werden in der Studienordnung geregelt.
 
 ###### § 8 Zulassung
 
-Für die Zulassung zu den Studiengängen ist die Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS) vom 27. August 2018[^3] massgebend.
+Für die Zulassung zu den Studiengängen ist die Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS) vom 27. August 2018[^4] massgebend.
 
 ###### § 9 Studium mit Behinderung
 
@@ -136,7 +142,7 @@ Für die Zulassung zu den Studiengängen ist die Verordnung über die Zulassung 
 
 Studentische Arbeiten können zum Zweck der Überprüfung auf Plagiate unter Einsatz entsprechender Software bearbeitet werden. Zu diesem Zweck können geeignete Dienstleister im In- oder Ausland beauftragt werden.
 
-§§ 13 und 14.[^4]
+§§ 13 und 14.[^5]
 
 ###### § 15 Informationspflicht
 
@@ -330,7 +336,7 @@ Die Masterstudiengänge vermitteln den Studierenden vertiefte fachliche Kenntnis
 
 ###### § 40 Konsekutive und spezialisierte Masterprogramme
 
-<sup>1</sup> Die Studienprogramme der Masterstufe sind entweder konsekutiv oder spezialisiert. Es gelten die entsprechenden Bestimmungen der VZS[^3].
+<sup>1</sup> Die Studienprogramme der Masterstufe sind entweder konsekutiv oder spezialisiert. Es gelten die entsprechenden Bestimmungen der VZS[^4].
 
 <sup>2</sup> Die Studienordnung regelt die spezifischen Zulassungsvoraussetzungen der spezialisierten Masterstudienprogramme.
 
@@ -500,5 +506,6 @@ Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlus
 
 [^1]: OS 73, 503; Begründung siehe ABl 2018-09-14.
 [^2]: Inkrafttreten: 1. August 2019.
-[^3]: LS 415.31.
-[^4]: Aufgehoben durch URB vom 28. Februar 2022 (OS 77, 217; ABl 2022-03-18). In Kraft seit 1. August 2022.
+[^3]: Fassung gemäss URB vom 16. September 2024 (OS 80, 32; ABl 2024-12-20). In Kraft seit 1. August 2025.
+[^4]: LS 415.31.
+[^5]: Aufgehoben durch URB vom 28. Februar 2022 (OS 77, 217; ABl 2022-03-18). In Kraft seit 1. August 2022.
