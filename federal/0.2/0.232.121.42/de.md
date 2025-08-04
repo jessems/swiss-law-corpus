@@ -4,8 +4,8 @@ sr: "0.232.121.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/236"
 title: "Ausführungsordnung vom 30. September 2003 der Genfer Akte (1999) des Haager Abkommens betreffend die internationale Eintragung gewerblicher Muster und Modelle (mit Gebührenverzeichnis)"
 lang: "de"
-version: "2025-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20250723/de/xml/fedlex-data-admin-ch-eli-cc-2006-236-20250723-de-xml.xml"
+version: "2025-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20250805/de/xml/fedlex-data-admin-ch-eli-cc-2006-236-20250805-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,11 +21,11 @@ Angenommen von der Versammlung des Haager Verbands am 30. September 2003
 
 In Kraft getreten am 1. April 2004
 
-(Stand am 23. Juli 2025)
+(Stand am 5. August 2025)
 
 # Kapitel 1 Allgemeine Bestimmungen
 
-## Regel 1[^2]Begriffsbestimmungen
+###### Regel 1[^2] Begriffsbestimmungen
 
 Im Sinne dieser Ausführungsordnung bedeutet:
 
@@ -40,11 +40,11 @@ Im Sinne dieser Ausführungsordnung bedeutet:
 - viii) «vorgeschriebene Gebühr» die im Gebührenverzeichnis festgesetzte geltende Gebühr;
 - ix) «Bulletin» das in regelmässigen Abständen erscheinende Bulletin, in dem das Internationale Büro die Veröffentlichung in der Fassung oder in dieser Ausführungsordnung vornimmt, unabhängig von dem benutzten Medium.
 
-## Regel 2Mitteilungen an das Internationale Büro
+###### Regel 2 Mitteilungen an das Internationale Büro
 
 Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschriften angegebenen Weise vorzunehmen.
 
-## Regel 3Vertretung vor dem Internationalen Büro
+###### Regel 3 Vertretung vor dem Internationalen Büro
 
 1) [*Vertreter; Vertreteranzahl*]
 
@@ -75,7 +75,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 - b) Die Löschung ist ab dem Datum des Eingangs der entsprechenden Mitteilung beim Internationalen Büro wirksam.
 - c) Das Internationale Büro unterrichtet den Vertreter, dessen Eintragung gelöscht wurde, und den Anmelder oder Inhaber über die Löschung und das Datum des Wirksamwerdens der Löschung.
 
-## Regel 4Berechnung der Fristen
+###### Regel 4 Berechnung der Fristen
 
 1) [*Nach Jahren bemessene Fristen*] Jede nach Jahren bemessene Frist endet im massgeblichen folgenden Jahr in dem Monat, der dieselbe Bezeichnung, und an dem Tag, der dieselbe Zahl trägt wie der Monat und der Tag des Ereignisses, an dem die Frist begann; hat sich das Ereignis jedoch am 29. Februar zugetragen und endet der Monat Februar des massgeblichen folgenden Jahres am 28., so endet die Frist am 28. Februar.
 
@@ -85,7 +85,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 4) [*Ablauf an einem Tag, an dem das Internationale Büro oder ein Amt für die Öffentlichkeit nicht geöffnet ist*] Endet eine Frist an einem Tag, an dem das Internationale Büro oder das betreffende Amt für die Öffentlichkeit nicht geöffnet ist, so endet die Frist, unbeschadet der Absätze 1 bis 3, am ersten darauf folgenden Tag, an dem das Internationale Büro oder das betreffende Amt für die Öffentlichkeit geöffnet ist.
 
-## Regel 5[^8]Entschuldigung von Fristüberschreitungen
+###### Regel 5[^8] Entschuldigung von Fristüberschreitungen
 
 1) [*Entschuldigung der Fristversäumnis aufgrund von höherer Gewalt*] Versäumt ein Beteiligter eine in der Ausführungsordnung vorgesehene Frist für die Vornahme einer Handlung, die an das Internationale Büro gerichtet ist, so wird dies entschuldigt, wenn der Beteiligte dem Internationalen Büro überzeugend nachweist, dass die Fristversäumnis durch einen Krieg, eine Revolution, eine Störung der öffentlichen Ordnung, einen Streik, eine Naturkatastrophe, eine Epidemie, eine Störung der Postdienste, des Postversands oder der elektronischen Kommunikation infolge von Umständen, auf die der Beteiligte keinen Einfluss hat, oder aus einem anderen Grund höherer Gewalt verursacht wurde.
 
@@ -93,7 +93,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 3) [*Einschränkung der Entschuldigung*] Ein Fristversäumnis wird aufgrund dieser Regel nur entschuldigt, wenn der Nachweis nach Absatz 1) oder die Mitteilung nach Absatz 2) sobald als vernunftgemäss möglich und spätestens sechs Monate nach Ablauf der anwendbaren Frist beim Internationalen Büro eingeht beziehungsweise die entsprechende Handlung vorgenommen wird.
 
-## Regel 6[^9]Sprachen
+###### Regel 6[^9] Sprachen
 
 1) [*Internationale Anmeldung*] Die internationale Anmeldung ist in englischer, französischer oder spanischer Sprache abzufassen.
 
@@ -109,7 +109,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 # Kapitel 2 Internationale Anmeldungen und Internationale Eintragungen
 
-## Regel 7[^10]Erfordernisse bezüglich der internationalen Anmeldung
+###### Regel 7[^10] Erfordernisse bezüglich der internationalen Anmeldung
 
 1) [*Formular und Unterschrift*] Die internationale Anmeldung ist auf dem amtlichen Formular einzureichen. Die internationale Anmeldung ist vom Anmelder zu unterzeichnen.
 
@@ -144,7 +144,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 7) [*Zugehörigkeit aller Erzeugnisse zu derselben Klasse*] Alle Erzeugnisse, die die gewerblichen Muster oder Modelle darstellen, auf die sich eine internationale Anmeldung bezieht, oder für welche die gewerblichen Muster oder Modelle verwendet werden sollen, müssen derselben Klasse der Internationalen Klassifikation angehören.
 
-## Regel 8[^11]Besondere Erfordernisse bezüglich des Anmelders
+###### Regel 8[^11] Besondere Erfordernisse bezüglich des Anmelders
 
 1) [*Unterrichtung über besondere Erfordernisse bezüglich des Anmelders und des Schöpfers*]
 
@@ -159,7 +159,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 3) [*Identität des Schöpfers und Eidesaussage oder Bestätigung des Schöpfers*] Enthält eine internationale Anmeldung die Bestimmung einer Vertragspartei, welche die Erklärung nach Absatz 1 Buchstabe a Ziffer ii) abgegeben hat, so muss sie auch Angaben zur Identität des Schöpfers des gewerblichen Musters oder Modells enthalten.
 
-## Regel 9[^12]Abbildungen des gewerblichen Musters oder Modells
+###### Regel 9[^12] Abbildungen des gewerblichen Musters oder Modells
 
 1) [*Form und Anzahl der Abbildungen des gewerblichen Musters oder Modells*]
 
@@ -178,7 +178,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 4) [*Schutzverweigerung aufgrund der Abbildungen des gewerblichen Musters oder Modells*] Eine Vertragspartei kann die Wirkungen der internationalen Eintragung nicht deshalb verweigern, weil Erfordernisse bezüglich der Form der Abbildungen des gewerblichen Musters oder Modells nach ihrem Recht nicht erfüllt sind, wenn es sich um Ergänzungen zu oder Abweichungen von den von dieser Vertragspartei nach Absatz 3 Buchstabe a bekannt gegebenen Erfordernissen handelt. Jedoch kann eine Vertragspartei die Wirkungen einer internationalen Eintragung mit der Begründung verweigern, dass die in der internationalen Eintragung enthaltenen Abbildungen zur vollständigen Offenbarung des gewerblichen Musters oder Modells nicht ausreichen.
 
-## Regel 10[^13]Musterabschnitte (Exemplare) bei einem Gesuch auf Aufschub <br>der Veröffentlichung
+###### Regel 10[^13] Musterabschnitte (Exemplare) bei einem Gesuch auf Aufschub <br>der Veröffentlichung
 
 1) [*Anzahl der Musterabschnitte*] Enthält eine internationale Anmeldung einen Antrag auf Aufschub der Veröffentlichung hinsichtlich eines flächenmässigen gewerblichen Musters und sind diesem Antrag anstelle der Abbildungen nach Regel 9 Musterabschnitte beigefügt, so sind der internationalen Anmeldung die folgende Anzahl von Musterabschnitten beizufügen:
 
@@ -187,7 +187,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 2) [*Musterabschnitte*] Alle Musterabschnitte müssen in einem einzigen Paket enthalten sein. Sie können gefaltet werden. Die Höchstmasse und das Höchstgewicht des Pakets werden in den Verwaltungsvorschriften angegeben.
 
-## Regel 11[^14]Identität des Schöpfers; Beschreibung; Anspruch
+###### Regel 11[^14] Identität des Schöpfers; Beschreibung; Anspruch
 
 1) [*Identität des Schöpfers*] Enthält die internationale Anmeldung Angaben bezüglich der Identität des Schöpfers des gewerblichen Musters oder Modells, so sind sein Name und seine Anschrift nach den Verwaltungsvorschriften anzugeben.
 
@@ -195,17 +195,23 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 3) [*Anspruch*] Eine Erklärung nach Artikel 5 Absatz 2 Buchstabe a, dass nach dem Recht einer Vertragspartei ein Anspruch verlangt wird, damit einem Gesuch um Schutzerteilung für ein gewerbliches Muster oder Modell nach diesem Recht ein Anmeldedatum zuerkannt wird, hat den genauen Wortlaut des erforderlichen Anspruchs anzugeben. Enthält die internationale Anmeldung einen Anspruch, so ist er entsprechend dem in der Erklärung angegebenen Wortlaut abzufassen.
 
-## Regel 12[^15]Gebühren für die internationale Anmeldung
+###### Regel 12[^15] Gebühren für die internationale Anmeldung
 
 1) [*Vorgeschriebene Gebühren*]
 
 - a)
   Für die internationale Anmeldung sind die folgenden Gebühren zu entrichten:
   - i) eine Grundgebühr;
-  - ii) eine Standard-Bestimmungsgebühr für jede bestimmte Vertragspartei, die keine Erklärung nach Artikel 7 Absatz 2 oder nach Regel 36 Absatz 1 abgegeben hat;
-  - iii)[^16] eine individuelle Bestimmungsgebühr für jede bestimmte Vertragspartei, die eine Erklärung nach Artikel 7 Absatz 2 abgegeben hat;
+  - ii) eine Standard-Bestimmungsgebühr für jede bestimmte Vertragspartei, die keine Erklärung nach Artikel 7 Absatz 2 des Abkommens in der Fassung von 1999 abgegeben hat, deren Stufe von der Erklärung in Buchstabe c abhängt;
+  - iii) eine individuelle Bestimmungsgebühr für jede bestimmte Vertragspartei, die eine Erklärung nach Artikel 7 Absatz 2 des Abkommens in der Fassung von 1999 abgegeben hat;
   - iv) eine Veröffentlichungsgebühr.
-- b) Die Höhe der in den Ziffern i, ii, und iv bezeichneten Gebühren ergibt sich aus dem Gebührenverzeichnis.
+- b)
+  Die Stufe der Standard-Bestimmungsgebühr in Buchstabe a Ziffer ii) ist die Folgende:
+  - i) Stufe eins für Vertragsparteien deren Amt keine materielle Prüfung durchführt,
+  - ii) Stufe zwei für Vertragsparteien deren Amt eine materielle Prüfung durchführt, die keine Neuheitsprüfung ist,
+  - iii) Stufe drei für Vertragsparteien deren Amt eine materielle Prüfung und eine Neuheitsprüfung oder eine Neuheitsprüfung infolge eines Widerspruchs von Dritten durchführt.
+- c) i) Jede Vertragspartei deren Recht sie ermächtigt, die in Buchstabe b aufgeführten Stufen zwei oder drei anzuwenden, kann den Generaldirektor hiervon in einer Erklärung in Kenntnis setzen. Eine Vertragspartei kann in ihrer Erklärung auch festhalten, dass sie Stufe zwei anwendet, obschon sie das Recht hätte, Stufe drei anzuwenden.
+  - ii) Jede Erklärung auf die in Ziffer i) verwiesen wird, wird drei Monate nachdem sie der Generaldirektor erhalten hat, wirksam oder zu jedem späteren Datum, das in der Erklärung angegeben ist. Sie kann auch jederzeit durch Mitteilung an den Generaldirektor zurückgezogen werden. In diesem Fall wird die Zurücknahme einen Monat nach Eingang der Mitteilung beim Generaldirektor oder zu einem späteren, in der Mitteilung angegebenen Datum wirksam. Bleibt eine solche Erklärung aus oder wird zurückgenommen, gilt für die betreffende Vertragspartei die Stufe eins als anwendbar auf die Standard-Bestimmungsgebühr.[^16]
 
 2) [*Vorgeschriebener Zeitpunkt für die Entrichtung der Gebühren*] Die in Absatz 1 genannten Gebühren sind, vorbehaltlich des Absatzes 3, zum Zeitpunkt der Einreichung der internationalen Anmeldung zu entrichten; enthält die internationale Anmeldung jedoch einen Antrag auf Aufschub der Veröffentlichung, so kann die Veröffentlichungsgebühr nach Regel 16 Absatz 3 zu einem späteren Zeitpunkt entrichtet werden.
 
@@ -216,7 +222,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 - c) Der zweite Teilbetrag der individuellen Bestimmungsgebühr kann nach Wahl des Anmelders entweder unmittelbar an das betreffende Amt oder durch das Internationale Büro entrichtet werden. Wird er unmittelbar an das betreffende Amt entrichtet, so unterrichtet das Amt das Internationale Büro entsprechend und das Internationale Büro trägt diese Mitteilung in das internationale Register ein. Erfolgt die Zahlung durch das Internationale Büro, so trägt das Internationale Büro die Zahlung in das internationale Register ein und unterrichtet das betreffende Amt entsprechend.
 - d) Wird der zweite Teilbetrag der individuellen Bestimmungsgebühr nicht innerhalb der geltenden Frist entrichtet, so unterrichtet das betreffende Amt das Internationale Büro und fordert das Internationale Büro auf, die internationale Eintragung im internationalen Register für die betreffende Vertragspartei zu löschen. Das Internationale Büro handelt entsprechend und unterrichtet den Inhaber hiervon.
 
-## Regel 13[^17]Einreichung der internationalen Anmeldung durch ein Amt
+###### Regel 13[^17] Einreichung der internationalen Anmeldung durch ein Amt
 
 1) [*Datum des Eingangs beim Amt und Übermittlung an das Internationale Büro*] Wird eine internationale Anmeldung durch das Amt der Vertragspartei des Anmelders eingereicht, so teilt dieses Amt dem Anmelder das Datum mit, an dem die Anmeldung bei ihm eingegangen ist. Bei Übermittlung der internationalen Anmeldung an das Internationale Büro teilt das Amt dem Internationalen Büro mit, an welchem Tag die Anmeldung bei ihm eingegangen ist. Das Amt teilt dem Anmelder mit, dass es die internationale Anmeldung dem Internationalen Büro übermittelt hat
 
@@ -229,7 +235,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 4) [*Datum der Einreichung, wenn die Vertragspartei des Anmelders eine Sicherheitsüberprüfung fordert*] Unbeschadet des Absatzes 3 kann eine Vertragspartei, deren Recht zum Zeitpunkt ihres Beitritts zu dem Abkommen eine Sicherheitsüberprüfung verlangt, dem Generaldirektor in einer Erklärung notifizieren, dass die in Absatz 3 angegebene Frist von einem Monat durch eine Frist von sechs Monaten zu ersetzen ist.
 
-## Regel 14[^18]Prüfung durch das Internationale Büro
+###### Regel 14[^18] Prüfung durch das Internationale Büro
 
 1) [*Frist für die Beseitigung von Mängeln*] Stellt das Internationale Büro fest, dass die internationale Anmeldung im Zeitpunkt des Eingangs beim Internationalen Büro den geltenden Erfordernissen nicht entspricht, so fordert es den Hinterleger zur Beseitigung der Mängel auf. Die Frist für die Beseitigung von Mängeln beträgt drei Monate ab dem Datum der Aufforderung durch das Internationale Büro.
 
@@ -246,7 +252,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 3) [*Als zurückgenommen geltende internationale Anmeldung;* *Gebührenrückerstattung*] Wird ein Mangel, mit Ausnahme eines Mangels nach Artikel 8 Absatz 2 Buchstabe b, nicht innert Frist nach Absatz 1 Buchstaben a und b beseitigt, gilt die internationale Anmeldung als zurückgenommen. Das Internationale Büro erstattet die für diese Anmeldung entrichteten Gebühren nach Abzug eines Betrages in Höhe der Grundgebühr.
 
-## Regel 15Eintragung des gewerblichen Musters oder Modells in das <br>internationale Register
+###### Regel 15 Eintragung des gewerblichen Musters oder Modells in das <br>internationale Register
 
 1) [*Eintragung des gewerblichen Musters oder Modells in das internationale Regis**ter*] Stellt das Internationale Büro fest, dass die internationale Anmeldung den geltenden Erfordernissen entspricht, so trägt es das gewerbliche Muster oder Modell in das internationale Register ein und übersendet dem Inhaber eine Bescheinigung.
 
@@ -258,7 +264,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 - iv) die Nummer der internationalen Eintragung;
 - v) die massgebliche Klasse der Internationalen Klassifikation entsprechend der Festlegung durch das Internationale Büro.
 
-## Regel 16[^19]Aufschub der Veröffentlichung
+###### Regel 16[^19] Aufschub der Veröffentlichung
 
 1) [*Maximaler Aufschiebungszeitraum*] Der vorgeschriebene Zeitraum für den Aufschub der Veröffentlichung beträgt 30 Monate ab dem Anmeldedatum oder, sofern eine Priorität in Anspruch genommen wird, 30 Monate ab dem Prioritätsdatum der betreffenden Anmeldung.
 
@@ -276,7 +282,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 5) [*Nicht erfüllte Erfordernisse*] Werden die Erfordernisse der Absätze 3 und 4 nicht erfüllt, so wird die internationale Eintragung gelöscht und nicht veröffentlicht.
 
-## Regel 17Veröffentlichung der internationalen Eintragungen[^20]
+###### Regel 17 Veröffentlichung der internationalen Eintragungen[^20]
 
 1) [*Zeitpunkt der Veröffentlichung*] Die Veröffentlichung der internationalen Eintragung erfolgt:
 
@@ -293,7 +299,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 # Kapitel 3 Schutzverweigerungen und Ungültigerklärungen
 
-## Regel 18[^22]Mitteilung der Schutzverweigerung
+###### Regel 18[^22] Mitteilung der Schutzverweigerung
 
 1) [*Frist für die Mitteilung der Schutzverweigerung*]
 
@@ -335,7 +341,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 6) [*Übermittlung von Kopien von Mitteilungen*] Das Internationale Büro übermittelt dem Inhaber Kopien von Mitteilungen, die bei ihm nach Absatz 1 Buchstabe c Ziffer ii, Absatz 2 oder 4 eingegangen sind.
 
-## Regel 18<sup>bis</sup>[^23]Erklärung über die Schutzerteilung
+###### Regel 18<sup>bis</sup>[^23] Erklärung über die Schutzerteilung
 
 1) [*Erklärung über die Schutzerteilung, wenn keine Mitteilung über die Schutzverweigerung übermittelt wurde*]
 
@@ -365,7 +371,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 3) [*Eintragung, Benachrichtigung des Inhabers und Übermittlung von Kopien*] Das Internationale Büro trägt alle nach dieser Regel erhaltenen Erklärungen ins internationale Register ein, unterrichtet den Inhaber entsprechend und übersendet, sofern die Erklärung in Form eines getrennten Dokuments übermittelt wurde oder wiedergegeben werden kann, dem Inhaber eine Kopie dieses Dokuments.
 
-## Regel 19Nicht vorschriftsmässige Schutzverweigerungen
+###### Regel 19 Nicht vorschriftsmässige Schutzverweigerungen
 
 1) [*Mitteilung, die nicht also solche betrachtet wird*]
 
@@ -384,7 +390,7 @@ Mitteilungen an das Internationale Büro sind in der in den Verwaltungsvorschrif
 
 Auf Verlangen des Inhabers fordert das Internationale Büro das Amt, welches die Schutzverweigerung übermittelt hat, auf, seine Mitteilung unverzüglich zu berichtigen.
 
-## Regel 20Ungültigerklärung in den bestimmten Vertragsparteien
+###### Regel 20 Ungültigerklärung in den bestimmten Vertragsparteien
 
 1) [*Inhalt der Mitteilung der Ungültigerklärung*] Werden die Wirkungen einer internationalen Eintragung innerhalb einer bestimmten Vertragspartei für ungültig erklärt und kann die Ungültigerklärung nicht mehr Gegenstand einer Überprüfung oder einer Beschwerde sein, so unterrichtet das Amt der Vertragspartei, deren zuständige Behörde die Ungültigerklärung ausgesprochen hat, wenn es von der Ungültigerklärung Kenntnis hat, das Internationale Büro entsprechend. Die Mitteilung hat folgendes anzugeben:
 
@@ -398,7 +404,7 @@ Auf Verlangen des Inhabers fordert das Internationale Büro das Amt, welches die
 
 # Kapitel 4 Änderungen und Berichtigungen
 
-## Regel 21[^26]Eintragung einer Änderung
+###### Regel 21[^26] Eintragung einer Änderung
 
 1) [*Einreichung des Gesuches*]
 
@@ -444,7 +450,7 @@ Auf Verlangen des Inhabers fordert das Internationale Büro das Amt, welches die
 
 Eintragung, gegebenenfalls mit einem Grossbuchstaben.
 
-## Regel 21<sup>bis</sup>[^27]Erklärung, dass eine Änderung des Inhabers ohne Wirkung ist
+###### Regel 21<sup>bis</sup>[^27] Erklärung, dass eine Änderung des Inhabers ohne Wirkung ist
 
 1) [*Erklärung und ihre Wirkungen*] Das Amt einer bestimmten Vertragspartei kann erklären, dass eine Änderung des ins internationale Register eingetragenen Inhabers in dieser Vertragspartei ohne Wirkung ist. Diese Erklärung hat zur Folge, dass die betreffende internationale Eintragung hinsichtlich dieser Vertragspartei weiterhin auf den Namen des Zedenten lautet.
 
@@ -461,7 +467,7 @@ Eintragung, gegebenenfalls mit einem Grossbuchstaben.
 
 5) [*Zurücknahme einer Erklärung*] Eine Erklärung nach Absatz 3 kann ganz oder teilweise zurückgenommen werden. Die Zurücknahme der Erklärung wird dem Internationalen Büro mitgeteilt und von diesem ins internationale Register eingetragen. Das Internationale Büro ändert das internationale Register entsprechend und teilt dies dem früheren Inhaber (Zedenten) und dem neuen Inhaber (Zessionar) mit.
 
-## Regel 22Berichtigungen im internationalen Register
+###### Regel 22 Berichtigungen im internationalen Register
 
 1) [*Berichtigung*] Ist das Internationale Büro, das von Amts wegen oder auf Antrag des Inhabers tätig wird, der Auffassung, dass in Bezug auf eine internationale Eintragung ein Fehler im internationalen Register vorliegt, so ändert es das Register und unterrichtet den Inhaber entsprechend.
 
@@ -469,11 +475,11 @@ Eintragung, gegebenenfalls mit einem Grossbuchstaben.
 
 # Kapitel 5 Verlängerungen
 
-## Regel 23Inoffizielle Mitteilung über den Schutzablauf
+###### Regel 23 Inoffizielle Mitteilung über den Schutzablauf
 
 Sechs Monate vor Ablauf einer Schutzfrist von fünf Jahren übersendet das Internationale Büro dem Inhaber und gegebenenfalls dem Vertreter eine Mitteilung, in der das Datum des Ablaufs der internationalen Eintragung angegeben wird. Die Tatsache, dass diese Mitteilung nicht eingegangen ist, stellt keine Entschuldigung für die Nichteinhaltung einer Frist nach Regel 24 dar.
 
-## Regel 24[^29]Einzelheiten hinsichtlich der Verlängerung
+###### Regel 24[^29] Einzelheiten hinsichtlich der Verlängerung
 
 1) [*Gebühren*]
 
@@ -501,7 +507,7 @@ Sechs Monate vor Ablauf einer Schutzfrist von fünf Jahren übersendet das Inter
 - a) Liegt der eingegangene Betrag unter dem zur Verlängerung erforderlichen Gebührenbetrag, so teilt das Internationale Büro dies gleichzeitig dem Inhaber und gegebenenfalls dem Vertreter umgehend mit. In der Mitteilung ist der Fehlbetrag anzugeben.
 - b) Liegt der eingegangene Betrag bei Ablauf der Frist von sechs Monaten nach Absatz 1 Buchstabe c unter dem zur Verlängerung erforderlichen Gebührenbetrag, so trägt das Internationale Büro die Verlängerung nicht ein, erstattet den eingegangenen Betrag zurück und teilt dies gleichzeitig dem Inhaber und gegebenenfalls dem Vertreter mit.
 
-## Regel 25Eintragung der Verlängerung; Bescheinigung
+###### Regel 25 Eintragung der Verlängerung; Bescheinigung
 
 1) [*Eintragung und Datum des Wirksamwerdens der Verlängerung*] Die Verlängerung wird mit dem Datum ihrer Fälligkeit in das internationale Register eingetragen, selbst wenn die für die Verlängerung erforderlichen Gebühren innerhalb der Nachfrist nach Regel 24 Absatz 1 Buchstabe c entrichtet worden sind.
 
@@ -509,7 +515,7 @@ Sechs Monate vor Ablauf einer Schutzfrist von fünf Jahren übersendet das Inter
 
 # Kapitel 6[^30] Veröffentlichung
 
-## Regel 26Veröffentlichung
+###### Regel 26 Veröffentlichung
 
 1) [*Informationen über internationale Eintragungen*] Das Internationale Büro veröffentlicht im Bulletin die massgeblichen Daten über:
 
@@ -530,7 +536,7 @@ Sechs Monate vor Ablauf einer Schutzfrist von fünf Jahren übersendet das Inter
 
 # Kapitel 7[^31] Gebühren
 
-## Regel 27Höhe und Zahlung der Gebühren
+###### Regel 27 Höhe und Zahlung der Gebühren
 
 1) [*Höhe der Gebühren*] Mit Ausnahme der individuellen Bestimmungsgebühren nach Regel 12 Absatz 1 Buchstabe a Ziffer iii ergeben sich die Beträge der nach dieser Ausführungsordnung zu entrichtenden Gebühren aus dem Gebührenverzeichnis, das im Anhang dieser Ausführungsordnung erscheint und Bestandteil derselben ist.
 
@@ -557,7 +563,7 @@ Sechs Monate vor Ablauf einer Schutzfrist von fünf Jahren übersendet das Inter
 - b) Ändert sich der zur Verlängerung einer internationalen Eintragung zu entrichtende Gebührenbetrag zwischen dem Datum der Zahlung und dem Datum der Fälligkeit der Verlängerung, so findet die Gebühr Anwendung, die am Tag der Zahlung oder an dem Tag gültig war, der nach Regel 24 Absatz 1 Buchstabe d als Tag der Zahlung gilt. Erfolgt die Zahlung nach dem Fälligkeitsdatum, so findet die am Fälligkeitsdatum geltende Gebühr Anwendung.
 - c) Ändert sich die Höhe anderer als der in den Buchstaben a und b genannten Gebühren, so findet der am Tag des Eingangs der Gebühr beim Internationalen Büro geltende Betrag Anwendung.
 
-## Regel 28Währung, in der die Zahlungen zu entrichten sind
+###### Regel 28 Währung, in der die Zahlungen zu entrichten sind
 
 1) [*Verpflichtung zur Zahlung in Schweizer Währung*] Alle Zahlungen, die nach dieser Ausführungsordnung an das Internationale Büro geleistet werden, sind in Schweizer Währung zu entrichten, unabhängig davon, ob die Gebühren im Falle einer Zahlung durch ein Amt von diesem Amt in einer anderen Währung entgegengenommen worden sind.
 
@@ -568,17 +574,17 @@ Sechs Monate vor Ablauf einer Schutzfrist von fünf Jahren übersendet das Inter
 - c) Liegt der amtliche Wechselkurs der Vereinten Nationen für die Schweizer Währung und die Währung, in der eine Vertragspartei den Betrag einer individuellen Bestimmungsgebühr angegeben hat, länger als drei Monate in Folge mindestens 5 Prozent unter oder über dem letzten Wechselkurs, der bei der Festsetzung des Gebührenbetrages in Schweizer Währung zugrunde gelegt wurde, so kann das Amt dieser Vertragspartei den Generaldirektor auffordern, einen neuen Betrag dieser Gebühr in Schweizer Währung auf der Grundlage des am Vortag der Einreichung des Antrags geltenden amtlichen Wechselkurses der Vereinten Nationen festzusetzen. Der Generaldirektor handelt entsprechend. Der neue Betrag gilt von einem vom Generaldirektor festgelegten Datum an, welches jedoch zwischen einem und zwei Monaten nach dem Datum der Veröffentlichung dieses Betrages auf der Internetseite der Organisation liegen muss.
 - d) Liegt der amtliche Wechselkurs der Vereinten Nationen für die Schweizer Währung und die Währung, in der eine Vertragspartei den Betrag einer individuellen Bestimmungsgebühr angegeben hat, länger als drei Monate in Folge mindestens 10 Prozent unter dem letzten Wechselkurs, der bei der Festsetzung des Gebührenbetrages in Schweizer Währung zugrunde gelegt wurde, so setzt der Generaldirektor einen neuen Betrag der Gebühr in Schweizer Währung entsprechend dem aktuellen amtlichen Wechselkurs der Vereinten Nationen fest. Der neue Betrag gilt von einem vom Generaldirektor festgelegten Datum an, welches jedoch zwischen einem und zwei Monaten nach dem Datum der Veröffentlichung dieses Betrages auf der Internetseite der Organisation liegen muss.
 
-## Regel 29Gutschrift von Gebühren auf den Konten der betroffenen <br>Vertragsparteien
+###### Regel 29 Gutschrift von Gebühren auf den Konten der betroffenen <br>Vertragsparteien
 
 Jede in Bezug auf eine Vertragspartei an das Internationale Büro entrichtete Standard-Bestimmungsgebühr oder individuelle Bestimmungsgebühr wird dem Konto dieser Vertragspartei beim Internationalen Büro im Laufe des Monats gutgeschrieben, der auf den Monat folgt, in dem die Registrierung der internationalen Eintragung oder die Verlängerung vorgenommen wurde, für die diese Gebühr entrichtet wurde; im Falle des zweiten Teilbetrags der individuellen Bestimmungsgebühr erfolgt die Gutschrift unmittelbar nach Eingang beim Internationalen Büro.
 
 # Kapitel 9[^32] Verschiedenes
 
-## Regel 30 [Gelöscht]
+###### Regel 30 [Gelöscht]
 
-## Regel 31 [Gelöscht]
+###### Regel 31 [Gelöscht]
 
-## Regel 32Auszüge, Kopien und Auskünfte betreffend publizierte <br>internationale Eintragungen
+###### Regel 32 Auszüge, Kopien und Auskünfte betreffend publizierte <br>internationale Eintragungen
 
 1) [*Einzelheiten*] Gegen Zahlung einer Gebühr, deren Betrag im Gebührenverzeichnis festgelegt ist, kann jede Person beim Internationalen Büro zugunsten aller veröffentlichten internationalen Eintragungen erhalten:
 
@@ -590,14 +596,14 @@ Jede in Bezug auf eine Vertragspartei an das Internationale Büro entrichtete St
 
 2) [*Befreiung der Authentifizierung, der Beglaubigung oder anderer Bescheinigungen*] Ist ein Dokument nach Absatz 1 Ziffern i und ii mit dem Siegel des Internationalen Büros versehen und trägt es die Unterschrift des Generaldirektors oder einer in seinem Namen handelnden Person, kann keine Behörde einer Vertragspartei eine Authentifizierung, Beglaubigung oder andere Bescheinigung dieses Dokumentes, ein Siegel oder eine Unterschrift einer anderen Person oder anderen Behörde verlangen. Der vorliegende Absatz ist sinngemäss anwendbar auf das Zertifikat der internationalen Eintragung nach Regel 15 Absatz 1.
 
-## Regel 33Änderung bestimmter Regeln
+###### Regel 33 Änderung bestimmter Regeln
 
 1) [*Erfordernis der Einstimmigkeit*] Die Änderung der folgenden Bestimmungen dieser Ausführungsordnung setzt Einstimmigkeit der durch das Abkommen gebundenen Vertragsparteien voraus:
 
 - i) Regel 13 Absatz 4;
 - ii) Regel 18 Absatz 1.
 
-(2) [*Erfordernis einer Mehrheit von vier Fünfteln*] Die Änderung der folgenden Bestimmungen dieser Ausführungsordnung und des Absatzes 3 der vorliegenden Regel setzt eine Mehrheit von vier Fünfteln der durch das Abkommen gebundenen Vertragsparteien voraus:
+2) [*Erfordernis einer Mehrheit von vier Fünfteln*] Die Änderung der folgenden Bestimmungen dieser Ausführungsordnung und des Absatzes 3 der vorliegenden Regel setzt eine Mehrheit von vier Fünfteln der durch das Abkommen gebundenen Vertragsparteien voraus:
 
 - i) Regel 7 Absatz 7;
 - ii) Regel 9 Absatz 3 Buchstabe b;
@@ -606,7 +612,7 @@ Jede in Bezug auf eine Vertragspartei an das Internationale Büro entrichtete St
 
 3) [*Verfahren*] Jeder Vorschlag zur Änderung einer der in Absatz 1 oder 2 genannten Bestimmungen ist allen Vertragsparteien mindestens zwei Monate vor Beginn der Sitzung der Versammlung zu übersenden, auf der über den Vorschlag entschieden werden soll.
 
-## Regel 34Verwaltungsvorschriften
+###### Regel 34 Verwaltungsvorschriften
 
 1) [*Erlass von Verwaltungsvorschriften; in den Verwaltungsvorschriften geregelte Angelegenheiten*]
 
@@ -622,15 +628,15 @@ Jede in Bezug auf eine Vertragspartei an das Internationale Büro entrichtete St
 
 4) [*Mangelnde Übereinstimmung zwischen den Verwaltungsvorschriften und dem vorliegenden Abkommen, dem Abkommen in der Fassung von 1960 oder dieser Ausführungsordnung*] Im Falle mangelnder Übereinstimmung einer Bestimmung der Verwaltungsvorschriften und einer Bestimmung des vorliegenden Abkommens, des Abkommens in der Fassung von 1960 oder dieser Ausführungsordnung haben Letztere Vorrang.
 
-## Regel 35Erklärungen der Vertragsparteien
+###### Regel 35 Erklärungen der Vertragsparteien
 
 1) [*Abgabe und Wirksamwerden von Erklärungen*] Artikel 30 Absatz 1 und 2 findet sinngemäss auf die Abgabe von Erklärungen nach Regel 8 Absatz 1, Regel 9 Absatz 3 Buchstabe a, Regel 13 Absatz 4 oder Regel 18 Absatz 1 Buchstabe b und ihr Wirksamwerden Anwendung.
 
 2) [*Zurücknahme von Erklärungen*] Eine Erklärung nach Absatz 1 kann jederzeit durch Mitteilung an den Generaldirektor zurückgenommen werden. Die Zurücknahme wird am Tag des Eingangs der Mitteilung der Zurücknahme beim Generaldirektor oder zu einem späteren, in der Mitteilung angegebenen Datum wirksam. Im Falle einer Erklärung nach Regel 18 Absatz 1 Buchstabe b hat die Zurücknahme keine Auswirkung auf eine internationale Eintragung, die vor dem Wirksamwerden der Zurücknahme erfolgte.
 
-## Regel 3 [Gelöscht]
+###### Regel 36 [Gelöscht]
 
-## Regel 37Übergangsbestimmungen
+###### Regel 37 Übergangsbestimmungen
 
 1) [*Begriffsbestimmungen*]
 
@@ -747,7 +753,7 @@ Gebührenverzeichnis
 [^13]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
 [^14]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
 [^15]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
-[^16]: Berichtigung vom 23. Juli 2025 (AS 2025 479).
+[^16]: Berichtigung vom 5. Aug. 2025 (AS 2025 491).
 [^17]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
 [^18]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
 [^19]: Fassung gemäss Beschluss der Versammlung des Haager Verbands vom 17. Juli 2024, in Kraft seit 1. Jan. 2025 (AS 2025 20).
