@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/6479/show_as_json"
+version: "2025-08-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/6641/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 1. Februar 2025)
+Vom 29. Juni 2006 (Stand 11. August 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -156,11 +156,11 @@ erlässt folgendes Gesetz:
 
 ###### § 17 Wahl des Ratsbüros
 
-<sup>1</sup> Das Ratsbüro wird in der ersten Sitzung einer Amtsperiode für deren Dauer gewählt. Es besteht aus der jeweiligen Präsidentin oder dem jeweiligen Präsidenten, der Statthalterin oder dem Statthalter sowie fünf weiteren Mitgliedern.
+<sup>1</sup> Das Ratsbüro wird in der ersten Sitzung einer Amtsperiode für deren Dauer gewählt. Es besteht aus gleich vielen Mitgliedern wie es Fraktionen gibt und der Grosse Rat wählt aus jeder Fraktion ein Mitglied in das Ratsbüro. Die jeweilige Präsidentin oder der jeweilige Präsident sowie die Statthalterin oder der Statthalter sind zwingend Mitglieder des Ratsbüros. \*
 
-<sup>2</sup> Die abtretende Präsidentin oder der abtretende Präsident bleibt nach Ablauf des Amtsjahrs Mitglied des Ratsbüros. Wird im Verlauf der Amtsperiode ein Ratsmitglied für das Präsidium oder das Statthalteramt gewählt, das dem Ratsbüro nicht angehört, so müssen die fünf übrigen Mitglieder neu gewählt werden.
+<sup>2</sup> Die abtretende Präsidentin oder der abtretende Präsident bleibt nach Ablauf des Amtsjahres Mitglied des Ratsbüros, es sei denn, das nächste Amtsjahr falle in die neue Amtsperiode. Wird im Verlauf der Amtsperiode ein Ratsmitglied für das Präsidium oder das Statthalteramt gewählt, das dem Ratsbüro nicht angehört, so müssen alle übrigen Mitglieder neu gewählt werden. \*
 
-<sup>3</sup> Bei der Wahl in das Ratsbüro besteht kein Anspruch der Fraktionen auf eine Vertretung nach ihrer Stärke.
+<sup>3</sup> … \*
 
 ###### § 18 Aufgaben des Ratsbüros
 
@@ -895,6 +895,9 @@ KB 05.07.2006
 | 08.02.2023 | 01.08.2023 | § 82 Abs. 2<sup>bis</sup> | eingefügt | KB 11.02.2023 |
 | 16.10.2024 | 16.12.2024 | § 18 Abs. 2, lit. k) | geändert | KB 19.10.2024 |
 | 16.10.2024 | 16.12.2024 | § 18 Abs. 2, lit. l) | eingefügt | KB 19.10.2024 |
+| 11.06.2025 | 11.08.2025 | § 17 Abs. 1 | geändert | KB 14.06.2025 |
+| 11.06.2025 | 11.08.2025 | § 17 Abs. 2 | geändert | KB 14.06.2025 |
+| 11.06.2025 | 11.08.2025 | § 17 Abs. 3 | aufgehoben | KB 14.06.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -915,6 +918,9 @@ KB 05.07.2006
 | § 14 Abs. 3 | 11.05.2011 | 01.02.2013 | aufgehoben | - |
 | § 15 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 16 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 17 Abs. 1 | 11.06.2025 | 11.08.2025 | geändert | KB 14.06.2025 |
+| § 17 Abs. 2 | 11.06.2025 | 11.08.2025 | geändert | KB 14.06.2025 |
+| § 17 Abs. 3 | 11.06.2025 | 11.08.2025 | aufgehoben | KB 14.06.2025 |
 | § 18 Abs. 1 | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 18 Abs. 2, lit. f) | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 18 Abs. 2, lit. i) | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
