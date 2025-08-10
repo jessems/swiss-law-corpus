@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.110"
 title: "Verordnung zum Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.110/versions/5082/show_as_json"
+version: "2025-08-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.110/versions/6642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3246"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über Wahlen und Abstimmungen[^1][^2][^3]
 
 (Wahlverordnung)
 
-Vom 3. Januar 1995 (Stand 1. Januar 2021)
+Vom 3. Januar 1995 (Stand 11. August 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -139,11 +139,11 @@ beschliesst:
 
 ###### § 9 \* Wahllokale
 
-<sup>1</sup> In der Stadt Basel befinden sich Wahllokale
+<sup>1</sup> In der Stadt Basel stehen drei Wahllokale zur Verfügung. \*
 
-- a) im Rathaus,
-- b) im Bahnhof SBB und
-- c) auf der Polizeiwache Clara.
+- a) \* …
+- b) \* …
+- c) \* …
 
 <sup>2</sup> An den Abstimmungswochenenden sind die Wahllokale in der Stadt Basel wie folgt geöffnet:[^5]
 
@@ -469,6 +469,10 @@ KB 07.01.1995
 | 08.09.2020 | 01.10.2020 | § 8a Abs. 2 | geändert | KB 23.09.2020 |
 | 08.09.2020 | 01.10.2020 | § 14 Abs. 1 | geändert | KB 23.09.2020 |
 | 08.09.2020 | 01.10.2020 | § 22 Abs. 4 | geändert | KB 23.09.2020 |
+| 10.06.2025 | 11.08.2025 | § 9 Abs. 1 | geändert | KB 14.06.2025 |
+| 10.06.2025 | 11.08.2025 | § 9 Abs. 1, lit. a) | aufgehoben | KB 14.06.2025 |
+| 10.06.2025 | 11.08.2025 | § 9 Abs. 1, lit. b) | aufgehoben | KB 14.06.2025 |
+| 10.06.2025 | 11.08.2025 | § 9 Abs. 1, lit. c) | aufgehoben | KB 14.06.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -500,6 +504,10 @@ KB 07.01.1995
 | § 8a Abs. 2 | 08.09.2020 | 01.10.2020 | geändert | KB 23.09.2020 |
 | § 8b | 26.02.2019 | 07.03.2019 | eingefügt | KB 02.03.2019 |
 | § 9 | 31.05.2011 | 12.07.2011 | totalrevidiert | - |
+| § 9 Abs. 1 | 10.06.2025 | 11.08.2025 | geändert | KB 14.06.2025 |
+| § 9 Abs. 1, lit. a) | 10.06.2025 | 11.08.2025 | aufgehoben | KB 14.06.2025 |
+| § 9 Abs. 1, lit. b) | 10.06.2025 | 11.08.2025 | aufgehoben | KB 14.06.2025 |
+| § 9 Abs. 1, lit. c) | 10.06.2025 | 11.08.2025 | aufgehoben | KB 14.06.2025 |
 | § 10 | 31.05.2011 | 12.07.2011 | totalrevidiert | - |
 | § 10 Abs. 2 | 26.02.2019 | 07.03.2019 | geändert | KB 02.03.2019 |
 | § 11 | 31.05.2011 | 12.07.2011 | totalrevidiert | - |
