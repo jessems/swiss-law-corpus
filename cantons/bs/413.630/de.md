@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "413.630"
 title: "Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt"
 lang: "de"
-version: "2025-04-24"
-source: "https://www.lexfind.ch/tolv/251840/de"
+version: "2025-08-11"
+source: "https://www.lexfind.ch/tolv/255014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4126"
 format: "pdf"
 ---
 
-Abschlussverordnung FMS
-
 413.630
+
+Mittelschulen
 
 Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt
 (Abschlussverordnung FMS)
-Vom 5. April 2005 (Stand 24. April 2025)
+Vom 5. April 2005 (Stand 11. August 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 des Schulgesetzes vom 4. April 1929 1), auf Antrag des Erziehungsrates,
 beschliesst:
@@ -31,6 +31,24 @@ Die Verordnung regelt die Abschlüsse und die Abschlussprüfungen sowie die sons
 3
 …*
 1
+
+§ 1a *
+
+Qualifikation der Lehrpersonen
+
+1
+
+Der Unterricht an der Fachmaturitätsschule Basel-Stadt ist von Lehrpersonen zu erteilen:
+a)
+die über ein von der Schweizerischen Konferenz der Kantonalen Erziehungsdirektorinnen
+und -direktoren (EDK) anerkanntes Diplom für das höhere Lehramt im entsprechenden
+Fach oder
+b)
+über ein von der EDK als gleichwertig anerkanntes Diplom verfügen.
+
+2
+
+Über begründete Ausnahmen entscheidet die Leitung Mittelschulen und Berufsbildung.
 
 II. Abschlussprüfungen, selbstständige Arbeit und Fachmaturitätsarbeit sowie
 zusätzliche Leistungen für die Fachmaturität *
@@ -48,15 +66,25 @@ Geographie möglich.
 
 Zulassung *
 
-Zu den Abschlussprüfungen werden Schülerinnen und Schüler zugelassen, die den Unterricht der
-letzten beiden Jahre vor dem Fachmittelschulabschluss regelmässig besucht haben.
+Zu den Abschlussprüfungen werden Schülerinnen und Schüler zugelassen, die in den letzten beiden
+Jahren vor dem Fachmittelschulabschluss bis zu dem von der Schulleitung festgelegten Stichtag je weils mindestens 80 % des Unterrichts des Schuljahres besucht haben. *
 2
-Die Prüfungsleitung entscheidet über die Nichtzulassung zu den Abschlussprüfungen. Sie kann in begründeten Fällen von der Voraussetzung des regelmässigen Unterrichtsbesuchs absehen.
+Die Prüfungsleitung entscheidet über die Nichtzulassung zu den Abschlussprüfungen. Sie kann in begründeten Fällen von der Voraussetzung des Unterrichtsbesuchs nach Abs. 1 absehen. *
 3
 Die Nichtzulassung gilt als erster gescheiterter Versuch, den Fachmittelschulabschluss zu erlangen.
 4
-Schülerinnen und Schüler, die nicht zu den Abschlussprüfungen zugelassen werden, können frühestens nach dem erneuten Besuch des zweiten Semesters des dritten Schuljahrs zu den Abschlussprüfungen des nächsten Termins zugelassen werden.
+Schülerinnen und Schüler, die nicht zu den Abschlussprüfungen zugelassen werden, können frühestens nach dem erneuten Besuch der 3. Klasse zu den Abschlussprüfungen des nächsten Termins zuge lassen werden. *
 1
+
+1)
+
+SG 410.100.
+
+1
+
+413.630
+
+Mittelschulen
 
 § 3
 
@@ -69,17 +97,7 @@ der Fachmaturitätsarbeit sowie die detaillierten Anforderungen an die zusätzli
 Fachmaturität in einem Reglement fest. *
 1
 
-1)
-
-SG 410.100.
-
-1
-
-Abschlussverordnung FMS
-
 § 4
-
-413.630
 
 Examinatorinnen und Examinatoren
 
@@ -135,41 +153,50 @@ Kandidaten erst nach der Abschlusskonferenz mitgeteilt werden.
 Die Noten der selbstständigen Arbeit bzw. der Fachmaturitätsarbeit dürfen erst zum von der Prüfungsleitung festgesetzten Termin den Kandidatinnen und Kandidaten bekanntgegeben werden.
 1
 
+2
+
+413.630
+
+Mittelschulen
+
 § 8
+1
+2
 
 Prüfungsfächer
 
-In allen Fachrichtungen werden sechs Fächer geprüft, aus allen fünf Lernbereichen «Sprachen»,
-«Mathematik, Naturwissenschaften, Informatik», «Geistes- und Sozialwissenschaften», «Musische Fächer» und «Sport» mindestens ein Fach. *
-2
-Die Prüfung umfasst in allen Fachrichtungen: Deutsch, eine weitere mindestens zwei Jahre belegte
-Sprache, Mathematik, ein berufsfeldbezogenes Fach und zwei weitere Fächer, wovon eines ein weiteres berufsfeldbezogenes Fach gemäss der Liste der Prüfungsfächer im Anhang sein kann. *
-1
-
-2
-
-Abschlussverordnung FMS
+In allen Fachrichtungen werden sechs Fächer geprüft. *
+Die Prüfung umfasst: *
+a) *
+Deutsch;
+b) *
+eine weitere mindestens zwei Jahre belegte Sprache;
+c) *
+Mathematik;
+d) *
+ein berufsfeldbezogenes Fach und
+e) *
+zwei weitere Fächer, wovon mindestens eines ein nicht-berufsfeldbezogenes Fach sein
+muss («2. Sprache» oder «Weitere Fächer» gemäss der Liste der Prüfungsfächer im Anhang).
 
 § 9
-
-413.630
 
 Prüfungsart
 
 Die Fächer Deutsch, Französisch, Englisch, Italienisch, Spanisch und Türkisch werden schriftlich
 und mündlich geprüft. *
 2
-Die Fächer Anwendungen der Mathematik, Betriebswirtschaftslehre, Biologie, Ernährungslehre, Gesundheitsfragen, Mathematik, Physik/Chemie, Naturwissenschaftliches Arbeiten, Recht und Gesellschaft (in der Fachrichtung Soziale Arbeit), Pädagogik/Psychologie, Umweltbildung und Visuelle
-Kommunikation werden schriftlich geprüft. *
+Die Fächer Anwendungen der Mathematik, Betriebswirtschaftslehre, Biologie, Mathematik,
+Physik/Chemie sowie Recht und Gesellschaft (in der Fachrichtung Soziale Arbeit) werden schriftlich
+geprüft. *
 3
-Die Fächer Geografie, Geschichte, Humanbiologie, Kommunikation, Kunstbetrachtung,
-Philosophie/Ethik, Politische Bildung, Psychologie sowie Recht und Gesellschaft (ausser in der Fachrichtung Soziale Arbeit) werden mündlich geprüft. *
+Die Fächer Ernährungslehre, Geografie, Geschichte, Gesundheitsfragen, Humanbiologie, Kommunikation, Kunstbetrachtung, Medienwissen, Pädagogik/Psychologie, Philosophie/Ethik, Politische Bildung, Psychologie, Recht und Gesellschaft (ausser in der Fachrichtung Soziale Arbeit), Trainingslehre
+sowie Umweltbildung werden mündlich geprüft. *
 4
-Die Fächer Bildnerisches Gestalten, Bildnerisches/Räumliches Gestalten, Film, Fotografie, Grafisches Gestalten, Informatikprojekte, Körper/Stimme/Bewegung, Medienwissen, Musik, Räumliches
-Gestalten, Sport, Tanz, Textiles Gestalten, Theater Werkstatt, Trainingslehre sowie der individuelle
-Unterricht in Musik oder Tanz oder Theater werden praktisch geprüft. *
+Die Fächer Bildnerisches Gestalten, Bildnerisches/Räumliches Gestalten, Film, Fotografie, Grafisches Gestalten, Informatikprojekte, Körper/Stimme/Bewegung, Musik, Naturwissenschaftliches
+Arbeiten, Räumliches Gestalten, Sport, Tanz, Textiles Gestalten, Theater Werkstatt, Visuelle Kommunikation sowie der individuelle Unterricht in Musik oder Tanz oder Theater werden praktisch geprüft. *
 5
-Schriftliche Prüfungen werden unter ständiger Aufsicht geschrieben.
+…*
 6
 Die Prüfungsleitung legt vor Beginn des Prüfungssemesters fest, unter welchen Rahmenbedingungen
 und in welchen Fächern Gruppenprüfungen zulässig sind, und sorgt für die rechtzeitige Bekanntgabe
@@ -202,12 +229,22 @@ Leistungsbewertung
 
 Die Noten der Abschlussprüfungen, die Noten im Fachmittelschulausweis und im Fachmaturitätszeugnis werden durch ganze Noten (6 = sehr gut; 5 = gut; 4 = genügend; 3 = ungenügend, 2 =
 schlecht; 1 = sehr schlecht) und durch halbe Noten (5,5; 4,5; 3,5; 2,5; 1,5) bewertet. Noten unter 4 ste hen für ungenügende Leistungen.
-2
+1bis
+International anerkannte Sprachzertifikate können angerechnet werden. Die Prüfungsleitung legt die
+Modalitäten der Anrechnung fest. *
+1
+
+3
+
+413.630
+
+Mittelschulen
+
 Bei Besonderen Schulanlässen ohne notenmässige Beurteilung (Projektwoche, Kulturprojekt, Studienreise, fachrichtungsspezifisches Praktikum) lauten die Bewertungen: «mit Auszeichnung erfüllt»,
 «erfüllt» oder «nicht erfüllt». Das Prädikat «nicht erfüllt» steht für ungenügende Leistungen.
 3
 Das berufsfeldbezogene Praktikum der 2. Klasse wird mit dem Prädikat «absolviert» bestätigt.
-1
+2
 
 § 13
 
@@ -221,13 +258,7 @@ Für die geprüften Fächerkombinationen wird im Fachmittelschulausweis eine Not
 …*
 1
 
-3
-
-Abschlussverordnung FMS
-
 § 14
-
-413.630
 
 Zustandekommen der Noten der geprüften Fächer *
 
@@ -276,6 +307,12 @@ eines Faches oder einer Fächerkombination dispensiert, wird bei nicht geprüfte
 Zeugnisnote im betreffenden Fach als Note in den Fachmittelschulausweis gesetzt. Bei geprüften Fächern wird die letzte Zeugnisnote im betreffenden Fach zur Erfahrungsnote.
 1
 
+4
+
+413.630
+
+Mittelschulen
+
 § 18
 
 Selbstständige Arbeit/Fachmaturitätsarbeit
@@ -297,21 +334,14 @@ Arbeit bzw. die Fachmaturitätsarbeit selbstständig, ohne Verwendung unerlaubte
 korrekter Angabe der benutzten Quellen und unter Nennung der beigezogenen Auskunftspersonen erstellt wurde.
 1
 
-4
-
-Abschlussverordnung FMS
-
 § 19
-
-413.630
 
 Bewertung der selbstständigen Arbeit/Fachmaturitätsarbeit
 
 Die selbstständige Arbeit bzw. die Fachmaturitätsarbeit wird mit einer Note bewertet. Die Note der
 Fachmaturitätsarbeit setzt sich zusammen aus je einer Note für den schriftlichen/praktischen Teil so wie für die Präsentation. *
 2
-Bei Teamarbeiten vereinbaren Prüfungsleitung und Teammitglieder vor Arbeitsbeginn schriftlich, ob
-die selbstständige Arbeit bzw. die Fachmaturitätsarbeit individuell bewertet wird, oder ob alle Teammitglieder die gleiche Note und den gleichen Beurteilungskommentar erhalten. Bei Uneinigkeit entscheidet die Prüfungsleitung.
+…*
 3
 Wer den Abgabetermin aus triftigem Grunde nicht einhalten kann, hat vor Ablauf des Abgabetermins
 ein Gesuch um Fristverlängerung an die Prüfungsleitung einzureichen. Nicht oder zu spät eingereichte
@@ -330,9 +360,8 @@ Bestehen des Fachmittelschulabschlusses *
 1
 
 Der Fachmittelschulausweis wird erteilt, wenn 2): *
-a)
-der Durchschnitt aus allen Abschlussnoten inkl. der Note der selbstständigen Arbeit 4,0
-erreicht
+a) *
+der Durchschnitt aus allen Abschlussnoten inkl. der Note der selbstständigen Arbeit mindestens 4,0 beträgt
 b)
 höchstens drei Noten ungenügend sind
 c) *
@@ -348,6 +377,8 @@ Dispensationen haben keinen Einfluss auf das Bestehen.
 § 21
 1
 
+2)
+
 Bestehen der Fachmaturität *
 
 Das Fachmaturitätszeugnis wird erteilt, wenn: *
@@ -359,6 +390,13 @@ mindestens mit genügend bewertet wurden und
 c) *
 der schriftliche/praktische Teil sowie die Präsentation der Fachmaturitätsarbeit jeweils
 mindestens mit genügend bewertet wurden.
+Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
+
+5
+
+413.630
+
+Mittelschulen
 
 § 22
 
@@ -371,17 +409,7 @@ An der Abschlusskonferenz werden die Leistungsbewertungen für den Fachmittelsch
 Eine Aussprache hat über all jene Kandidatinnen und Kandidaten zu erfolgen, deren Fachmittelschulabschluss in Frage gestellt ist.
 1
 
-2)
-
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
-
-5
-
-Abschlussverordnung FMS
-
 § 23
-
-413.630
 
 Fachmaturitätskonferenz, Validierung der Noten *
 
@@ -402,8 +430,8 @@ Unerlaubte Hilfsmittel und andere Unredlichkeiten
 
 Die erlaubten Hilfsmittel werden von den prüfenden Lehrkräften rechtzeitig bekanntgegeben.
 Bei der selbstständigen Arbeit bzw. der Fachmaturitätsarbeit und den Abschlussprüfungen können
-die Benutzung unerlaubter Hilfsmittel, die versuchte Benützung unerlaubter Hilfsmittel sowie jede
-andere Unredlichkeit zu Massnahmen bis zur Verweigerung des Fachmittelschulausweises bzw. Fachmaturitätszeugnisses führen.
+die Benutzung unerlaubter Hilfsmittel, die versuchte Benutzung unerlaubter Hilfsmittel sowie jede
+andere Unredlichkeit zu Massnahmen bis zur Verweigerung des Fachmittelschulausweises bzw. Fachmaturitätszeugnisses führen. *
 3
 Über Massnahmen bis zur Verweigerung des Fachmittelschulausweises bzw. des Fachmaturitätszeugnisses entscheidet die Prüfungsleitung.
 4
@@ -436,7 +464,14 @@ Wer die Bedingungen für die Erlangung des Fachmittelschulausweises nicht erfül
 wiederholen.
 2
 Werden nur die Prüfungen wiederholt, werden die letztmaligen Erfahrungsnoten, die Note der selbstständigen Arbeit und die Noten der Prüfungsfächer von 5 und besser übernommen.
-3
+1
+
+6
+
+413.630
+
+Mittelschulen
+
 Wird die 3. Klasse wiederholt, sind für die Abschlussnoten die neuen Erfahrungsnoten massgebend.
 Es ist keine neue selbstständige Arbeit zu erstellen, wenn in der bisherigen mindestens die Note 4 erreicht wurde.
 4
@@ -445,15 +480,9 @@ Wird nur die selbstständige Arbeit wiederholt, werden die Erfahrungs- und Prüf
 Zur Erlangung des Fachmittelschulausweises sind nur zwei Versuche zulässig.
 6
 Erfolgt in der 3. Klasse eine freiwillige Repetition nach dem 1. Semester, so gilt dies als erster gescheiterter Versuch, den Fachmittelschulausweis zu erlangen.
-1
-
-6
-
-Abschlussverordnung FMS
+3
 
 § 27
-
-413.630
 
 Wiederholung von Prüfungsleistungen zur Erlangung der Fachmaturität *
 
@@ -519,31 +548,31 @@ f)
 den Titel und die Note der selbstständigen Arbeit,
 g)
 den Titel und die Note der Fachmaturitätsarbeit,
-h) *
-den Ausweis von weiteren Leistungen:
-1. *
-Informatik (2. Klasse),
-2. *
-die Besonderen Schulanlässe (Projektwoche, Kulturprojekt, Studienreise) mit Prädikat,
-3. *
-die Bestätigung der absolvierten allgemeinen Praxiswochen,
-4. *
-die Bestätigung des berufsfeldbezogenen Praktikums,
-i) *
-…
-j) *
-die Bestätigung und Beurteilung der absolvierten zusätzlichen Leistungen,
-k) *
-…
 7
-
-Abschlussverordnung FMS
-
-l)
-m)
 
 413.630
 
+Mittelschulen
+
+h) *
+1. *
+2. *
+3. *
+4. *
+i) *
+j) *
+k) *
+l)
+m)
+
+den Ausweis von weiteren Leistungen:
+Informatik (2. Klasse),
+die Besonderen Schulanlässe (Projektwoche, Kulturprojekt, Studienreise) mit Prädikat,
+die Bestätigung der absolvierten allgemeinen Praxiswochen,
+die Bestätigung des berufsfeldbezogenen Praktikums,
+…
+die Bestätigung und Beurteilung der absolvierten zusätzlichen Leistungen,
+…
 das Ausstellungsdatum der Fachmaturität,
 die Unterschriften der Vorsteherin bzw. des Vorstehers des Erziehungsdepartementes und
 der Rektorin oder des Rektors der Fachmaturitätsschule.
@@ -574,7 +603,7 @@ Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schuljahres 2005/20
 
 413.630
 
-Abschlussverordnung FMS
+Mittelschulen
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1061,7 +1090,7 @@ KB 29.05.2021
 
 413.630
 
-Abschlussverordnung FMS
+Mittelschulen
 Beschluss
 
 Inkrafttreten
@@ -1104,6 +1133,166 @@ KB 29.05.2021
 
 15.04.2025
 
+11.08.2025
+
+§ 1a
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 2a Abs. 1
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 2a Abs. 2
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 2a Abs. 4
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 8 Abs. 1
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 8 Abs. 2
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 8 Abs. 2, lit. a)
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 8 Abs. 2, lit. b)
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 8 Abs. 2, lit. c)
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 8 Abs. 2, lit. d)
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 8 Abs. 2, lit. e)
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 9 Abs. 2
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 9 Abs. 3
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 9 Abs. 4
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 9 Abs. 5
+
+aufgehoben
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 12 Abs. 1
+
+eingefügt
+
+KB 19.04.2025
+
+15.04.2025
+
 24.04.2025
 
 § 13 Abs. 3
@@ -1117,6 +1306,36 @@ KB 19.04.2025
 24.04.2025
 
 § 15 Abs. 1
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 19 Abs. 2
+
+aufgehoben
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 20 Abs. 1, lit. a)
+
+geändert
+
+KB 19.04.2025
+
+15.04.2025
+
+11.08.2025
+
+§ 24 Abs. 2
 
 geändert
 
@@ -1252,11 +1471,23 @@ aufgehoben
 
 KB 19.04.2025
 
+15.04.2025
+
+11.08.2025
+
+Anhang 1
+
+Name und Inhalt geändert
+
+KB 19.04.2025
+
+bis
+
 10
 
 413.630
 
-Abschlussverordnung FMS
+Mittelschulen
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1319,6 +1550,16 @@ aufgehoben
 
 KB 07.03.2015
 
+§ 1a
+
+15.04.2025
+
+11.08.2025
+
+eingefügt
+
+KB 19.04.2025
+
 Titel II.
 
 25.05.2021
@@ -1349,6 +1590,36 @@ Titel geändert
 
 KB 29.05.2021
 
+§ 2a Abs. 1
+
+15.04.2025
+
+11.08.2025
+
+geändert
+
+KB 19.04.2025
+
+§ 2a Abs. 2
+
+15.04.2025
+
+11.08.2025
+
+geändert
+
+KB 19.04.2025
+
+§ 2a Abs. 4
+
+15.04.2025
+
+11.08.2025
+
+geändert
+
+KB 19.04.2025
+
 § 3 Abs. 2
 
 25.05.2021
@@ -1369,6 +1640,16 @@ geändert
 
 KB 29.05.2021
 
+§ 8 Abs. 1
+
+15.04.2025
+
+11.08.2025
+
+geändert
+
+KB 19.04.2025
+
 § 8 Abs. 2
 
 25.05.2021
@@ -1378,6 +1659,66 @@ KB 29.05.2021
 geändert
 
 KB 29.05.2021
+
+§ 8 Abs. 2
+
+15.04.2025
+
+11.08.2025
+
+geändert
+
+KB 19.04.2025
+
+§ 8 Abs. 2, lit. a)
+
+15.04.2025
+
+11.08.2025
+
+eingefügt
+
+KB 19.04.2025
+
+§ 8 Abs. 2, lit. b)
+
+15.04.2025
+
+11.08.2025
+
+eingefügt
+
+KB 19.04.2025
+
+§ 8 Abs. 2, lit. c)
+
+15.04.2025
+
+11.08.2025
+
+eingefügt
+
+KB 19.04.2025
+
+§ 8 Abs. 2, lit. d)
+
+15.04.2025
+
+11.08.2025
+
+eingefügt
+
+KB 19.04.2025
+
+§ 8 Abs. 2, lit. e)
+
+15.04.2025
+
+11.08.2025
+
+eingefügt
+
+KB 19.04.2025
 
 § 9 Abs. 1
 
@@ -1409,7 +1750,37 @@ geändert
 
 KB 29.05.2021
 
+§ 9 Abs. 2
+
+15.04.2025
+
+11.08.2025
+
+geändert
+
+KB 19.04.2025
+
 § 9 Abs. 3
+
+25.05.2021
+
+14.08.2023
+
+geändert
+
+KB 29.05.2021
+
+§ 9 Abs. 3
+
+15.04.2025
+
+11.08.2025
+
+geändert
+
+KB 19.04.2025
+
+§ 9 Abs. 4
 
 25.05.2021
 
@@ -1421,13 +1792,33 @@ KB 29.05.2021
 
 § 9 Abs. 4
 
-25.05.2021
+15.04.2025
 
-14.08.2023
+11.08.2025
 
 geändert
 
-KB 29.05.2021
+KB 19.04.2025
+
+§ 9 Abs. 5
+
+15.04.2025
+
+11.08.2025
+
+aufgehoben
+
+KB 19.04.2025
+
+§ 12 Abs. 1
+
+15.04.2025
+
+11.08.2025
+
+eingefügt
+
+KB 19.04.2025
 
 § 13 Abs. 3
 
@@ -1489,6 +1880,16 @@ geändert
 
 KB 07.03.2015
 
+§ 19 Abs. 2
+
+15.04.2025
+
+11.08.2025
+
+aufgehoben
+
+KB 19.04.2025
+
 § 19 Abs. 4
 
 25.05.2021
@@ -1518,6 +1919,16 @@ KB 29.05.2021
 geändert
 
 KB 29.05.2021
+
+§ 20 Abs. 1, lit. a)
+
+15.04.2025
+
+11.08.2025
+
+geändert
+
+KB 19.04.2025
 
 § 20 Abs. 1, lit. c)
 
@@ -1558,6 +1969,23 @@ KB 29.05.2021
 geändert
 
 KB 29.05.2021
+
+bis
+
+11
+
+413.630
+
+Mittelschulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 21 Abs. 1, lit. b)
 
@@ -1618,6 +2046,16 @@ KB 29.05.2021
 geändert
 
 KB 29.05.2021
+
+§ 24 Abs. 2
+
+15.04.2025
+
+11.08.2025
+
+geändert
+
+KB 19.04.2025
 
 § 24 Abs. 4
 
@@ -1738,21 +2176,6 @@ KB 29.05.2021
 aufgehoben
 
 KB 19.04.2025
-
-11
-
-413.630
-
-Abschlussverordnung FMS
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 28 Abs. 1, lit. i)
 
@@ -1884,6 +2307,16 @@ eingefügt
 
 KB 29.05.2021
 
+Anhang 1
+
+15.04.2025
+
+11.08.2025
+
+Name und Inhalt geändert
+
+KB 19.04.2025
+
 Anhang 413.630
 
 25.05.2021
@@ -1936,7 +2369,7 @@ KB 29.05.2021
 
 12
 
-Anhang 413.630
+Anhang 1 413.630
 
 Abschlussverordnung FMS
 
@@ -1999,8 +2432,9 @@ Räumliches Gestalten
 – Recht und Gesellschaft
 – Pädagogik / Psychologie
 
-Weitere berufsfeld-be- – Ernährungslehre
-zogene Fächer
+Weitere berufsfeldbezogene Fächer
+
+– Ernährungslehre
 – Naturwissenschaftliches Arbeiten
 – Informatikprojekte
 – Anwendungen der Mathematik
@@ -2015,11 +2449,13 @@ zogene Fächer
 – Psychologie
 
 – Gesundheitsfragen
+– Ernährungslehre
 – Philosophie
 – Kommunikation
 – Politische Bildung
-– Fotografie
+– Textiles Gestalten
 – Musik
+– Fotografie
 – Theater Werkstatt
 – Bildnerisches Gestalten
 
@@ -2027,6 +2463,25 @@ Weitere Fächer
 
 – Geografie
 – Geschichte
+– Sport
+– Psychologie
+– Philosophie
+– Recht und Gesellschaft
+– Politische Bildung
+– Textiles Gestalten
+– Bildnerisches
+Gestalten
+– Grafisches Gestalten
+– Kunstbetrachtung
+– Film
+– Musik
+– Tanz
+– Fotografie
+– Theater Werkstatt
+
+– Geografie
+– Geschichte
+– Sport
 – Ernährungslehre
 – Naturwissenschaftliches
 Arbeiten
@@ -2039,7 +2494,6 @@ Arbeiten
 – Recht und Gesellschaft
 – Kommunikation
 – Politische Bildung
-– Bildnerisches Gestalten
 – Grafisches Gestalten
 – Textiles Gestalten
 – Kunstbetrachtung
@@ -2047,13 +2501,12 @@ Arbeiten
 – Film
 – Tanz
 – Theater Werkstatt
-– Sport
 – Trainingslehre
 
 – Geografie
 – Geschichte
+– Sport
 – Physik / Chemie
-– Ernährungslehre
 – Naturwissenschaftliches
 Arbeiten
 – Informatikprojekte
@@ -2061,56 +2514,39 @@ Arbeiten
 – Humanbiologie
 – Umweltbildung
 – Grafisches Gestalten
-– Textiles Gestalten
 – Kunstbetrachtung
 – Film
 – Tanz
-
-– Geografie
-– Geschichte
-– Psychologie
-– Philosophie
-– Recht und Gesellschaft
-– Bildnerisches
-Gestalten
-– Grafisches Gestalten
-– Textiles Gestalten
-– Kunstbetrachtung
-– Fotografie
-– Film
-– Musik
-– Tanz
-– Theater Werkstatt
-– Politische Bildung
-– Sport
+– Trainingslehre
 
 Erläuterung zur Tabelle:
-Es müssen sechs Prüfungsfächer aus folgenden Lernbereichen gewählt werden:
-- erste Landessprache (Deutsch)
-- zweite Landessprache oder Fremdsprache
-- Mathematik
-- berufsfeldbezogenes Fach
-- zwei weitere Fächer, wovon eines ein berufsfeldbezogenes Fach sein kann.
+In allen Fachrichtungen werden sechs Fächer geprüft. Die Prüfung umfasst:
+a) erste Landessprache (Deutsch)
+b) eine weitere mindestens zwei Jahre belegte Sprache
+c) Mathematik
+d) ein berufsfeldbezogenes Fach
+e) zwei weitere Fächer, wovon mindestens eines ein nicht-berufsfeldbezogenes Fach sein muss («2. Sprache» oder «Weitere Fächer»).
 Geprüfte Sprachen müssen mindestens zwei Jahre belegt worden sein.
-Das Prüfungsfach muss im dritten Schuljahr belegt worden sein (ausser Geografie, das vorgezogen am Ende des 2. Schuljahrs geprüft wird).
+Das Prüfungsfach muss im 3. Schuljahr belegt worden sein (ausser Geografie, das vorgezogen am Ende des 2. Schuljahrs geprüft wird).
+
 1)
 
-Fassung vom 25. Mai 2021, in Kraft seit 14. August 2023 (KB 29.05.2021)
+Fassung vom 15. April 2025, in Kraft seit 11. August 2025 (KB 19.04.2025)
 
 1
 
-Anhang 413.630
+Anhang 1 413.630
 
 Abschlussverordnung FMS
+Fachrichtung
+Gestaltung und Kunst
 
 Fachrichtung
-Gestaltung / Kunst
+Musik und Theater
 
 Fachrichtung
-Musik / Theater
-
-Fachrichtung
-Kommunikation und Information
+Kommunikation
+und Information
 
 1. Sprache
 
@@ -2156,23 +2592,24 @@ Gestalten
 Kommunikation
 
 – Musik
-– Medienwissen
 – Körper / Stimme /
-– Betriebswirtschaftslehre
 Bewegung
-– Instrumental- / Gesangs- /
-Tanzunterricht
+
+– Medienwissen
+– Betriebswirtschaftslehre
 
 Weitere berufsfeldbezogene Fächer
 
-– Informatikprojekte
+– Räumliches Gestalten
+Informatikprojekte
 – Textiles Gestalten
-– Theater Werkstatt
-– Fotografie
 – Film
+– Fotografie
+– Theater Werkstatt
 – Kunstbetrachtung
 – Grafisches Gestalten
 
+– Instrumental- / Gesangs/ Tanzunterricht
 – Grafisches Gestalten
 – Textiles Gestalten
 – Film
@@ -2185,21 +2622,17 @@ Weitere berufsfeldbezogene Fächer
 –
 –
 
+Grafisches Gestalten
 Informatikprojekte
 Psychologie
 Recht und Gesellschaft
 Politische Bildung
-Grafisches Gestalten
 
 Weitere Fächer
 
 – Geografie
 – Geschichte
-– Psychologie
-– Philosophie
-– Recht und Gesellschaft
-– Kommunikation
-– Politische Bildung
+– Sport
 – Physik / Chemie
 – Ernährungslehre
 – Naturwissenschaftliches Arbeiten
@@ -2207,18 +2640,18 @@ Weitere Fächer
 – Humanbiologie
 – Gesundheitsfragen
 – Umweltbildung
-– Musik
-– Tanz
-– Sport
-– Trainingslehre
-
-– Geografie
-– Geschichte
 – Psychologie
 – Philosophie
 – Recht und Gesellschaft
 – Kommunikation
 – Politische Bildung
+– Musik
+– Tanz
+– Trainingslehre
+
+– Geografie
+– Geschichte
+– Sport
 – Physik / Chemie
 – Ernährungslehre
 – Naturwissenschaftliches
@@ -2228,10 +2661,14 @@ Arbeiten
 – Humanbiologie
 – Gesundheitsfragen
 – Umweltbildung
+– Psychologie
+– Philosophie
+– Recht und Gesellschaft
+– Kommunikation
+– Politische Bildung
 – Bildnerisches Gestalten
 – Kunstbetrachtung
 – Fotografie
-– Sport
 – Trainingslehre
 
 –
@@ -2243,7 +2680,7 @@ Arbeiten
 
 Geografie
 Geschichte
-Philosophie
+Sport
 Physik / Chemie
 Ernährungslehre
 Naturwissenschaftliches
@@ -2252,6 +2689,7 @@ Anwendungen der Mathematik
 Gesundheitsfragen
 Humanbiologie
 Umweltbildung
+Philosophie
 Bildnerisches Gestalten
 Textiles Gestalten
 Kunstbetrachtung
@@ -2260,7 +2698,6 @@ Film
 Musik
 Tanz
 Theater Werkstatt
-Sport
 Trainingslehre
 
 –
@@ -2279,13 +2716,13 @@ Trainingslehre
 –
 
 Erläuterung zur Tabelle:
-Es müssen sechs Prüfungsfächer aus folgenden Lernbereichen gewählt werden:
-- erste Landessprache (Deutsch)
-- zweite Landessprache oder Fremdsprache
-- Mathematik
-- berufsfeldbezogenes Fach
-- zwei weitere Fächer, wovon eines ein berufsfeldbezogenes Fach sein kann.
+In allen Fachrichtungen werden sechs Fächer geprüft. Die Prüfung umfasst:
+a) erste Landessprache (Deutsch)
+b) eine weitere mindestens zwei Jahre belegte Sprache
+c) Mathematik
+d) ein berufsfeldbezogenes Fach
+e) zwei weitere Fächer, wovon mindestens eines ein nicht-berufsfeldbezogenes Fach sein muss («2. Sprache» oder «Weitere Fächer»).
 Geprüfte Sprachen müssen mindestens zwei Jahre belegt worden sein.
-Das Prüfungsfach muss im dritten Schuljahr belegt worden sein (ausser Geografie, das vorgezogen am Ende des 2. Schuljahrs geprüft wird).
+Das Prüfungsfach muss im 3. Schuljahr belegt worden sein (ausser Geografie, das vorgezogen am Ende des 2. Schuljahrs geprüft wird).
 
 2
