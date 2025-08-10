@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.300"
 title: "Verordnung über die Volksschulleitung"
 lang: "de"
-version: "2024-08-12"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.300/versions/6400/show_as_json"
+version: "2025-08-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.300/versions/6633/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4709"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Volksschulleitung
 
-Vom 26. Juni 2012 (Stand 12. August 2024)
+Vom 26. Juni 2012 (Stand 11. August 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -25,9 +25,13 @@ beschliesst:
 
 ###### § 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Aufgaben der Leitung Volksschulen, der Volksschulleitungsmitglieder und der für die Leitung der von den Gemeinden geführten Schulen zuständigen Stelle der Gemeinden, soweit für diese kantonale Vorgaben bestehen. \*
+<sup>1</sup> Diese Verordnung regelt die Organisation, die Aufgaben und die Verantwortung der Volksschulleitung sowie die Aufgaben und die Verantwortung der für die Leitung der von den Gemeinden geführten Schulen zuständigen Stelle der Gemeinden, soweit für diese kantonale Vorgaben bestehen. \*
 
 <sup>2</sup> Für die von den Gemeinden geführten Schulen sind die §§ 4–7, 9–10a und 14–16 nicht anwendbar. \*
+
+###### § 1a \* Zusammensetzung der Volksschulleitung
+
+<sup>1</sup> Die Volksschulleitung setzt sich aus der Leitung Volksschulen und den von ihr bezeichneten Volksschulleitungsmitgliedern zusammen.
 
 # II. Leitung Volksschulen
 
@@ -37,9 +41,9 @@ beschliesst:
 
 <sup>2</sup> Für die vom Kanton geführten Schulen hat sie ausserdem die Gesamtverantwortung für das Budget.
 
-###### § 3 Leitung der Volksschulleitungskonferenz und der Gesamtkonferenz der Schulleitungen
+###### § 3 Leitung der Konferenzen der Volksschulleitung und der Gesamtkonferenz der Schulleitungen \*
 
-<sup>1</sup> Die Leitung Volksschulen leitet die Volksschulleitungskonferenz und bezeichnet deren Mitglieder. Sie legt die in der Volksschulleitungskonferenz jeweils zu beratenden Geschäfte fest und berücksichtigt dabei die Anträge der Mitglieder.
+<sup>1</sup> Die Leitung Volksschulen leitet die Konferenzen der Volksschulleitung und bezeichnet deren Mitglieder. Sie legt die in den Konferenzen jeweils zu beratenden Geschäfte fest. \*
 
 <sup>2</sup> Sie leitet die Gesamtkonferenz der Schulleitungen der Volksschulen.
 
@@ -64,7 +68,7 @@ beschliesst:
 
 <sup>1</sup> Die Leitung Volksschulen entscheidet auf Antrag des zuständigen Volksschulleitungsmitglieds: \*
 
-- a) über die Versetzung von Lehr- und Fachpersonen innerhalb der Volksschule;
+- a) \* …
 - b) bei Lehr- und Fachpersonen über die Genehmigung von Massnahmen nach den §§ 24 und 25 des Personalgesetzes und die Genehmigung der Beendigung des Arbeitsverhältnisses nach den §§ 30 Abs. 2, 32, 33 und 34 des Personalgesetzes.
 
 ###### § 8 Beurteilung sowie Aufnahmeprüfungen und Leistungstests
@@ -92,22 +96,24 @@ beschliesst:
 
 <sup>2</sup> Die Leitung Volksschulen weist folgende Aufgaben einem oder mehreren Volksschulleitungsmitgliedern zu:
 
-- a) die Stellvertretung der Leitung Volksschulen;
+- a) \* …
 - b) die Verantwortung für die Primarstufe;
 - c) die Verantwortung für die Sekundarschule;
-- d) die Personalverantwortung für Schulleitungen;
-- e) die Verantwortung für pädagogische Themen;
-- f) die Verantwortung für administrative Themen;
-- g) die Personalverantwortung für die Leitungen der pädagogischen und administrativen Dienste.
+- d) \* die Verantwortung für die Sonderpädagogik;
+- e) \* die Verantwortung für das Personal;
+- f) \* die Verantwortung für die Pädagogik;
+- g) \* die Verantwortung für die Administration;
+- h) \* die Verantwortung für die Tagesstrukturen;
+- i) \* die Verantwortung für den Stab.
 
-# III. Die Volksschulleitungsmitglieder mit der Verantwortung für die Primarstufe und die Sekundarschule \*
+# III. Die Volksschulleitungsmitglieder mit Verantwortung für die Primarstufe, die Sekundarschule und die Sonderpädagogik \*
 
 ###### § 11
 
 <sup>1</sup> Die zuständigen Volksschulleitungsmitglieder haben insbesondere die folgenden Aufgaben: \*
 
-- a) \* Sie sind für die Qualität und die Entwicklung der jeweiligen Schulstufe und deren Kohärenz verantwortlich;
-- b) \* Sie leiten die Schulleitungskonferenzen der jeweiligen Schulstufe;
+- a) \* Sie sind für die Qualität und die Entwicklung der jeweiligen Schulstufe bzw. der Spezialangebote und weitere sonderpädagogische Angebote und deren Kohärenz verantwortlich;
+- b) \* Sie leiten die Schulleitungskonferenzen;
 - c) \* Sie sind in den vom Kanton geführten Schulen für die Schulzuweisungen und -wechsel der Schülerinnen und Schüler verantwortlich;
 - d) \* Sie sind in den vom Kanton geführten Schulen für die vorzeitige Einschulung in den Kindergarten und die Rückstellung vom Kindergarteneintritt nach § 56 Schulgesetz verantwortlich.
 
@@ -137,7 +143,7 @@ beschliesst:
 
 ###### § 14 Personalrechtliche Aufgaben in Bezug auf die Schulleitungsmitglieder
 
-<sup>1</sup> Die zuständigen Volksschulleitungsmitglieder stellen nach Anhörung des Vorstands der Schulkonferenz und des Präsidiums des Schulrats und nach Beratung in der Volksschulleitungskonferenz die Schulleitungsmitglieder an (§ 97b Schulgesetz). Die Anstellung unterliegt der Genehmigung durch die Leitung Volksschulen. \*
+<sup>1</sup> Die zuständigen Volksschulleitungsmitglieder stellen nach Anhörung des Vorstands der Schulkonferenz und des Präsidiums des Schulrats die Schulleitungsmitglieder nach § 97b des Schulgesetzes an. Die Anstellung unterliegt der Genehmigung durch die Leitung Volksschulen. \*
 
 <sup>2</sup> Die zuständigen Volksschulleitungsmitglieder haben in Bezug auf die Schulleitungen namentlich die folgenden Aufgaben: \*
 
@@ -152,7 +158,8 @@ beschliesst:
 - a) Sie geben für die Lehr- und Fachpersonen, die Mitarbeitenden des Schulsekretariats und die Leitung der Tagesstrukturen die Stellen oder die Veränderung des Beschäftigungsgrades frei.
 - b) Sie genehmigen die Anstellungen der Lehr- und Fachpersonen.
 - c) Sie bewilligen bei Lehrpersonen bezahlte Entlastungen und bei Lehr- und Fachpersonen Beurlaubungen für die Übernahme von schulübergreifenden Aufgaben.
-- d) Sie stellen die Anträge an die Leitung Volksschulen nach § 7 dieser Verordnung.
+- d) \* Sie stellen die Anträge an die Leitung Volksschulen nach § 7 dieser Verordnung;
+- e) \* Sie entscheiden auf Antrag der zuständigen Schulleitung über die Versetzung von Lehr- und Fachpersonen innerhalb der Volksschule.
 
 ###### § 16 \* …
 
@@ -162,7 +169,7 @@ beschliesst:
 
 <sup>1</sup> Bei der Erfüllung ihrer Aufgaben beachten die Leitung Volksschulen, die zuständigen Volksschulleitungsmitglieder und die zuständige Stelle der Gemeinden die Teilautonomie der Schulleitungen, die diese zur Erfüllung des Bildungs-, Erziehungs- und Betreuungsauftrags in pädagogischen, personellen, organisatorischen und finanziellen Bereichen in Anspruch nehmen können. \*
 
-Schlussbestimmung
+*Schlussbestimmung*
 
 Diese Verordnung ist zu publizieren. Sie wird auf Beginn des Schuljahres 2012/13 am 13. August 2012 wirksam. Auf den gleichen Zeitpunkt wird die Ordnung für die Volksschulleitung vom 17. November 2008 aufgehoben.
 
@@ -205,6 +212,24 @@ KB 30.06.2012
 | 11.04.2017 | 14.08.2017 | § 16 | aufgehoben | KB 20.04.2017 |
 | 11.04.2017 | 14.08.2017 | § 17 Abs. 1 | geändert | KB 20.04.2017 |
 | 09.01.2024 | 12.08.2024 | § 8 Abs. 1, lit. a) | geändert | KB 13.01.2024 |
+| 24.06.2025 | 11.08.2025 | § 1 Abs. 1 | geändert | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 1a | eingefügt | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 3 | Titel geändert | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 3 Abs. 1 | geändert | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 7 Abs. 1, lit. a) | aufgehoben | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 10a Abs. 2, lit. a) | aufgehoben | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 10a Abs. 2, lit. d) | geändert | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 10a Abs. 2, lit. e) | geändert | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 10a Abs. 2, lit. f) | geändert | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 10a Abs. 2, lit. g) | geändert | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 10a Abs. 2, lit. h) | eingefügt | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 10a Abs. 2, lit. i) | eingefügt | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | Titel III. | geändert | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 11 Abs. 1, lit. a) | geändert | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 11 Abs. 1, lit. b) | geändert | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 14 Abs. 1 | geändert | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 15 Abs. 1, lit. d) | geändert | KB 28.06.2025 |
+| 24.06.2025 | 11.08.2025 | § 15 Abs. 1, lit. e) | eingefügt | KB 28.06.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -212,19 +237,34 @@ KB 30.06.2012
 |---|---|---|---|---|
 | Erlass | 26.06.2012 | 13.08.2012 | Erstfassung | KB 30.06.2012 |
 | § 1 Abs. 1 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
+| § 1 Abs. 1 | 24.06.2025 | 11.08.2025 | geändert | KB 28.06.2025 |
 | § 1 Abs. 2 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
+| § 1a | 24.06.2025 | 11.08.2025 | eingefügt | KB 28.06.2025 |
+| § 3 | 24.06.2025 | 11.08.2025 | Titel geändert | KB 28.06.2025 |
+| § 3 Abs. 1 | 24.06.2025 | 11.08.2025 | geändert | KB 28.06.2025 |
 | § 5 Abs. 1 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
 | § 6 Abs. 1, lit. b) | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
 | § 6 Abs. 2 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
 | § 7 Abs. 1 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
+| § 7 Abs. 1, lit. a) | 24.06.2025 | 11.08.2025 | aufgehoben | KB 28.06.2025 |
 | § 8 Abs. 1, lit. a) | 09.01.2024 | 12.08.2024 | geändert | KB 13.01.2024 |
 | § 9 Abs. 1 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
 | Titel II<sup>bis</sup>. | 11.04.2017 | 14.08.2017 | eingefügt | KB 20.04.2017 |
 | § 10a | 11.04.2017 | 14.08.2017 | eingefügt | KB 20.04.2017 |
+| § 10a Abs. 2, lit. a) | 24.06.2025 | 11.08.2025 | aufgehoben | KB 28.06.2025 |
+| § 10a Abs. 2, lit. d) | 24.06.2025 | 11.08.2025 | geändert | KB 28.06.2025 |
+| § 10a Abs. 2, lit. e) | 24.06.2025 | 11.08.2025 | geändert | KB 28.06.2025 |
+| § 10a Abs. 2, lit. f) | 24.06.2025 | 11.08.2025 | geändert | KB 28.06.2025 |
+| § 10a Abs. 2, lit. g) | 24.06.2025 | 11.08.2025 | geändert | KB 28.06.2025 |
+| § 10a Abs. 2, lit. h) | 24.06.2025 | 11.08.2025 | eingefügt | KB 28.06.2025 |
+| § 10a Abs. 2, lit. i) | 24.06.2025 | 11.08.2025 | eingefügt | KB 28.06.2025 |
 | Titel III. | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
+| Titel III. | 24.06.2025 | 11.08.2025 | geändert | KB 28.06.2025 |
 | § 11 Abs. 1 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
 | § 11 Abs. 1, lit. a) | 11.04.2017 | 14.08.2017 | eingefügt | KB 20.04.2017 |
+| § 11 Abs. 1, lit. a) | 24.06.2025 | 11.08.2025 | geändert | KB 28.06.2025 |
 | § 11 Abs. 1, lit. b) | 11.04.2017 | 14.08.2017 | eingefügt | KB 20.04.2017 |
+| § 11 Abs. 1, lit. b) | 24.06.2025 | 11.08.2025 | geändert | KB 28.06.2025 |
 | § 11 Abs. 1, lit. c) | 11.04.2017 | 14.08.2017 | eingefügt | KB 20.04.2017 |
 | § 11 Abs. 1, lit. d) | 11.04.2017 | 14.08.2017 | eingefügt | KB 20.04.2017 |
 | § 11 Abs. 2 | 11.04.2017 | 14.08.2017 | aufgehoben | KB 20.04.2017 |
@@ -238,9 +278,12 @@ KB 30.06.2012
 | § 13 Abs. 1 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
 | § 13 Abs. 2 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
 | § 14 Abs. 1 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
+| § 14 Abs. 1 | 24.06.2025 | 11.08.2025 | geändert | KB 28.06.2025 |
 | § 14 Abs. 2 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
 | § 14 Abs. 2, lit. b) | 11.04.2017 | 14.08.2017 | aufgehoben | KB 20.04.2017 |
 | § 15 Abs. 1 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
+| § 15 Abs. 1, lit. d) | 24.06.2025 | 11.08.2025 | geändert | KB 28.06.2025 |
+| § 15 Abs. 1, lit. e) | 24.06.2025 | 11.08.2025 | eingefügt | KB 28.06.2025 |
 | § 16 | 11.04.2017 | 14.08.2017 | aufgehoben | KB 20.04.2017 |
 | § 17 Abs. 1 | 11.04.2017 | 14.08.2017 | geändert | KB 20.04.2017 |
 
