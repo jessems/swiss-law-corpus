@@ -4,8 +4,8 @@ sr: "0.343.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/795"
 title: "Protokoll vom 22. November 2017 zur Änderung des Zusatzprotokolls zum Übereinkommen über die Überstellung verurteilter Personen"
 lang: "de"
-version: "2023-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/795/20230718/de/xml/fedlex-data-admin-ch-eli-cc-2019-795-20230718-de-xml-2.xml"
+version: "2025-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/795/20250811/de/xml/fedlex-data-admin-ch-eli-cc-2019-795-20250811-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. November 2019
 
 Provisorisch anwendbar ab 1. Januar 2020
 
-(Stand am 18. Juli 2023)
+(Stand am 11. August 2025)
 
 Präambel
 
@@ -74,7 +74,7 @@ Eine nach diesem Artikel überstellte Person darf wegen einer anderen vor der Ü
 - a) wenn der Urteilsstaat dies genehmigt; zu diesem Zweck ist ein Ersuchen zu stellen, dem alle zweckdienlichen Unterlagen und ein gerichtliches Protokoll über alle Erklärungen der verurteilten Person beizufügen sind; die Genehmigung wird erteilt, wenn die strafbare Handlung, derentwegen darum ersucht wird, nach dem Recht des Urteilsstaats zur Auslieferung Anlass geben könnte oder die Auslieferung nur wegen des Strafmasses ausgeschlossen wäre. Die Entscheidung wird so bald wie möglich, spätestens jedoch 90 Tage nach Eingang des Ersuchens um Zustimmung getroffen. Ist es dem Urteilsstaat nicht möglich, die in diesem Absatz vorgesehene Frist einzuhalten, so teilt er dies dem Vollstreckungsstaat mit und gibt dabei die Gründe für die Verzögerung und die Zeit, die voraussichtlich für die Entscheidung benötigt wird, an;
 - b) wenn die verurteilte Person, obwohl sie dazu die Möglichkeit hatte, das Hoheitsgebiet des Vollstreckungsstaats innerhalb von 30 Tagen nach ihrer endgültigen Freilassung nicht verlassen hat oder wenn sie nach Verlassen dieses Gebiets dorthin zurückgekehrt ist.»
 
-Schlussbestimmungen
+## Schlussbestimmungen
 
 ###### Art. 3 Unterzeichnung und Ratifikation
 
@@ -110,18 +110,21 @@ Geschehen zu Strassburg am 22. November 2017 in englischer und französischer Sp
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 18. Juli 2023
+Geltungsbereich am 11. August 2025
 
-Die folgenden Staaten haben gemäss Artikel 5 des Protokolls erklärt, dass die <br>Bestimmungen des Protokolls für sie in ihren Beziehungen zu Staaten, die eine ähnliche Erklärung zu diesem Zweck abgegeben haben, provisorisch anwendbar sind.
+Die folgenden Staaten haben gemäss Artikel 5 des Protokolls erklärt, dass die Bestimmungen des Protokolls für sie in ihren Beziehungen zu Staaten, die eine ähnliche Erklärung zu diesem Zweck abgegeben haben, provisorisch anwendbar sind.
 
 | Provisorisch anwendbar zwischen den folgenden Staaten: | seit: |
 |---|---|
 | Italien | 15.06.2021 |
+| Lettland | 01.01.2025 |
 | Litauen | 01.01.2020 |
 | Österreich | 08.07.2020 |
 | Heiliger Stuhl | 01.01.2020 |
 | Schweiz | 01.01.2020 |
+| Ukraine | 01.02.2021 |
 | Ungarn | 13.02.2023 |
+| Vereinigtes Königreich | 01.10.2023 |
 
 [^1]: AS 2019 5023
 [^2]: SR 0.343.1
