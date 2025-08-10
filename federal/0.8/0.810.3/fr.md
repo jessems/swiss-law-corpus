@@ -4,8 +4,8 @@ sr: "0.810.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1067"
 title: "Convention du Conseil de l'Europe du 25 mars 2015 contre le trafic d'organes humains"
 lang: "fr"
-version: "2025-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1067/20250213/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1067-20250213-fr-xml-1.xml"
+version: "2025-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1067/20250811/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1067-20250811-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 21 octobre 2020
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> février 2021
 
-(État le 13 février 2025)
+(État le 11 août 2025)
 
 *Préambule*
 
@@ -409,11 +409,12 @@ Fait à Saint-Jacques-de-Compostelle, le 25 mars 2015, en français et en anglai
 
 (Suivent les signatures)
 
-Champ d’application le 13 février 2025
+Champ d’application le 11 août 2025
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 6 juin | 2016 | 1<sup>er</sup> mars | 2018 |
+| Belgique* | 22 février | 2022 | 1<sup>er</sup> juin | 2022 |
 | Costa Rica | 24 novembre | 2021 | 1<sup>er</sup> mars | 2022 |
 | Croatie* | 16 mai | 2019 | 1<sup>er</sup> septembre | 2019 |
 | Espagne* | 15 décembre | 2020 | 1<sup>er</sup> avril | 2021 |
@@ -425,6 +426,7 @@ Champ d’application le 13 février 2025
 | Norvège | 12 septembre | 2017 | 1<sup>er</sup> mars | 2018 |
 | Portugal | 8 novembre | 2018 | 1<sup>er</sup> mars | 2019 |
 | République tchèque* | 21 septembre | 2017 | 1<sup>er</sup> mars | 2018 |
+| Slovénie* | 3 mai | 2022 | 1<sup>er</sup> septembre | 2022 |
 | Suisse | 21 octobre | 2020 | 1<sup>er</sup> février | 2021 |
 | * Réserves et déclarations<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
