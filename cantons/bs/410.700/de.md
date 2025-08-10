@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.700"
 title: "Verordnung über die Beurteilung und die Schullaufbahnentscheide der Schülerinnen und Schüler der Volksschule und der weiterführenden Schulen"
 lang: "de"
-version: "2025-01-16"
-source: "https://www.lexfind.ch/tolv/250137/de"
+version: "2025-08-11"
+source: "https://www.lexfind.ch/tolv/259508/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5172"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung über die Beurteilung und die Schullaufbahnentscheide der
 Schülerinnen und Schüler der Volksschule und der weiterführenden
 Schulen *
 (Schullaufbahnverordnung, SLV)
-Vom 11. September 2012 (Stand 16. Januar 2025)
+Vom 11. September 2012 (Stand 11. August 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 Abs. 2 lit. a und b des Schulgesetzes vom 4. April 1929 1), auf Antrag des Erziehungsrates,
 beschliesst:
@@ -473,7 +473,8 @@ BM auf Antrag der Lernberatung, die Massnahmen zum Nachteilsausgleich fest. *
 Anzahl der Zeugnisse
 
 Ab dem 2. Schuljahr erhalten die Schülerinnen und Schüler am Ende jedes Schuljahres ein Zeugnis.
-Zusätzlich zum Zeugnis am Schuljahresende erhalten die Schülerinnen und Schüler am Ende des ers ten Semesters des 8. – 11. Schuljahres sowie in der WMS, IMS und BM ein Zeugnis. *
+Zusätzlich zum Zeugnis am Schuljahresende erhalten die Schülerinnen und Schüler am Ende des ers ten Semesters des 9. – 11. Schuljahres sowie in der WMS, IMS, BM und den Brückenangeboten ein
+Zeugnis. *
 a) *
 …
 b) *
@@ -481,12 +482,11 @@ b) *
 1
 2
 
-In den Brückenangeboten erhalten die Schülerinnen und Schüler am Ende des ersten und zweiten Trimesters, im Brückenangebot integratives Profil des 12. Schuljahres am Ende des zweiten Trimesters,
-ein Zwischenzeugnis. *
-4
+…*
 In der FMS erhalten die Schülerinnen und Schüler am Ende des ersten Semesters des 12. Schuljahres
 ein Zwischenzeugnis. *
 3
+4
 
 § 26
 
@@ -519,22 +519,23 @@ In den Brückenangeboten werden die Leistungen in den Schwerpunktfächern Bildun
 1
 
 § 28
-1
 
 Pflichtfächer, Wahlpflichtfächer und Freifächer *
 
 Pflichtfächer sind Fächer, die besucht werden müssen.
+Wahlpflichtfächer sind in Gruppen geordnete Fächer, von denen eine bestimmte Auswahl besucht
+werden muss.
+1
+2
+
 7
 
 410.700
 
 Schulen
-
-Wahlpflichtfächer sind in Gruppen geordnete Fächer, von denen eine bestimmte Auswahl besucht
-werden muss.
 3
+
 Freifächer sind Fächer, die freiwillig besucht werden können. *
-2
 
 § 29
 
@@ -600,6 +601,9 @@ Lernbericht
 
 In den Volksschulen, den Brückenangeboten, vom 12. – 14. Schuljahr in den Gymnasien und vom
 13. – 14. Schuljahr in der FMS erhalten die Schülerinnen und Schüler einen Lernbericht. *
+2
+Im 1. Schuljahr wird der Lernbericht am Ende des Schuljahres, vom 2. – 14. Schuljahr am Ende des
+ersten Semesters ausgestellt.
 1
 
 8
@@ -608,11 +612,8 @@ In den Volksschulen, den Brückenangeboten, vom 12. – 14. Schuljahr in den Gym
 
 Schulen
 
-Im 1. Schuljahr wird der Lernbericht am Ende des Schuljahres, vom 2. – 14. Schuljahr am Ende des
-ersten Semesters ausgestellt.
-3
 Der Lernbericht dient der Förderung des eigenverantwortlichen Lernverhaltens sowie der Orientierung der Schülerinnen und Schüler und deren Erziehungsberechtigten.
-2
+3
 
 § 35
 
@@ -620,7 +621,7 @@ Inhalt des Lernberichts
 
 1
 
-Vom 1. – 7. Schuljahr enthält der Lernbericht:
+Vom 1. – 8. Schuljahr enthält der Lernbericht: *
 a) *
 den Zwischenstand zur Sachkompetenz in den Fachbereichen oder Fächern und die
 Einschätzung der Leistungen in den Kompetenzbereichen und Handlungsaspekten der Fächer Deutsch und Mathematik;
@@ -631,7 +632,7 @@ die Festlegung von einem oder zwei Förderzielen.
 
 2
 
-Vom 8. – 11. Schuljahr enthält der Lernbericht:
+Vom 9. – 11. Schuljahr enthält der Lernbericht: *
 a) *
 die Einschätzung der Leistungen in den Kompetenzbereichen und Handlungsaspekten der
 Fächer Deutsch und Mathematik;
@@ -692,6 +693,7 @@ die Erziehungsberechtigten: bis zum 12. Schuljahr immer, ab dem 13. Schuljahr au
 Wunsch der Schülerinnen und Schüler oder des Lehrpersonenteams;
 d) *
 in der BM für die lehrbegleitende Ausbildung (BM 1) die Berufsbildnerinnen und -bildner.
+
 9
 
 410.700
@@ -829,11 +831,22 @@ Stundentafeln der Lehrpläne ausgewiesen.
 Die Beförderungsfächer der BM richten sich nach den Rahmenlehrplänen des Bundes. *
 1
 
+§ 42a *
+
+Beförderung in den Brückenangeboten
+
+In den Brückenangeboten werden die Schülerinnen und Schüler unabhängig von der Beurteilung im
+Zeugnis in das nächste Semester befördert.
+1
+
 11
 
 410.700
 
 Schulen
+2
+
+Im Zeugnis wird «befördert» eingetragen.
 
 § 43
 
@@ -878,8 +891,8 @@ In das Zeugnis wird «nicht befördert» eingetragen.
 
 Beförderung in der IMS, WMS und BM *
 
-In der FMS, IMS und BM werden die Schülerinnen und Schüler in das nächste Semester befördert,
-wenn im Zeugnis die folgenden Voraussetzungen erfüllt sind: *
+In der IMS und BM werden die Schülerinnen und Schüler in das nächste Semester befördert, wenn
+im Zeugnis die folgenden Voraussetzungen erfüllt sind: *
 a) *
 der Durchschnitt der Zeugnisnoten aller Beförderungsfächer, in der BM aller unterrichteten Fächer, ergibt mindestens 4,0;
 b) *
@@ -914,8 +927,6 @@ Schülerinnen und Schüler, welche die Voraussetzungen nach den Abs. 1 – 1 bis
 provisorisch in das nächste Semester befördert. Davon ausgenommen sind Schülerinnen und Schüler
 der BM, die die Ausbildung nach der beruflichen Grundbildung in einem Jahr absolvieren (BM 2
 Vollzeit) (§ 50). *
-3
-Im Zeugnis wird «befördert» oder «provisorisch befördert» eingetragen.
 1ter
 
 12
@@ -923,6 +934,9 @@ Im Zeugnis wird «befördert» oder «provisorisch befördert» eingetragen.
 410.700
 
 Schulen
+3
+
+Im Zeugnis wird «befördert» oder «provisorisch befördert» eingetragen.
 
 § 46a *
 
@@ -1087,11 +1101,10 @@ Die Schülerinnen und Schüler der Primarschule treten nach dem 8. Schuljahr in 
 
 Verfahren für den Übertritt in einen der drei Leistungszüge
 
-Schülerinnen und Schüler können in denjenigen Leistungszug übertreten, für den sie in den beiden
-Zeugnissen des 8. Schuljahres die Berechtigung nach den §§ 56 – 58 erreicht haben. *
+Schülerinnen und Schüler können in denjenigen Leistungszug übertreten, für den sie im Zeugnis des
+8. Schuljahres die Berechtigung nach den §§ 56 – 58 erreicht haben. *
 2
-Weicht die mit dem zweiten Zeugnis des 8. Schuljahres erreichte Berechtigung von derjenigen des
-ersten Zeugnisses ab, ist für den Übertritt die Berechtigung für den Leistungszug mit den tieferen An forderungen massgebend. *
+…*
 3
 Schülerinnen und Schüler, welche die freiwillige Aufnahmeprüfung nach § 57b Abs. 2 des Schulgesetzes bestanden haben, können in den entsprechenden Leistungszug übertreten. Die freiwillige Aufnahmeprüfung findet am Ende des zweiten Semesters des 8. Schuljahres statt. *
 4
@@ -1132,6 +1145,9 @@ Die Summe der dreifach gezählten Zeugnisnoten in den Fächern Deutsch, Mathemat
 Mensch/Gesellschaft und der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und
 Englisch und der einfach gezählten Zeugnisnoten in den Fächern Gestalten, Musik und Bewegung/
 Sport ergibt mindestens den Wert 78,75
+(3 · D + 3 · M + 3 · NMG + 1,5 · F + 1,5 · E + G + Mu + B/Sp ≥ 78,75). *
+2
+In das Zeugnis wird «Berechtigung für den Übertritt in den P-, den E- und den A-Zug» eingetragen.
 1
 
 15
@@ -1139,10 +1155,6 @@ Sport ergibt mindestens den Wert 78,75
 410.700
 
 Schulen
-
-(3 · D + 3 · M + 3 · NMG + 1,5 · F + 1,5 · E + G + Mu + B/Sp ≥ 78,75). *
-2
-In das Zeugnis wird «Berechtigung für den Übertritt in den P-, den E- und den A-Zug» eingetragen.
 
 VI. Wechsel der Leistungszüge und zusätzliche individuelle Förderung im Leistungszug
 in der Sekundarschule *
@@ -4210,11 +4222,81 @@ KB 13.01.2024
 
 07.01.2025
 
+11.08.2025
+
+§ 25 Abs. 2
+
+geändert
+
+KB 11.01.2025
+
+07.01.2025
+
+11.08.2025
+
+§ 25 Abs. 3
+
+aufgehoben
+
+KB 11.01.2025
+
+07.01.2025
+
+11.08.2025
+
+§ 35 Abs. 1
+
+geändert
+
+KB 11.01.2025
+
+07.01.2025
+
+11.08.2025
+
+§ 35 Abs. 2
+
+geändert
+
+KB 11.01.2025
+
+07.01.2025
+
+11.08.2025
+
+§ 42a
+
+eingefügt
+
+KB 11.01.2025
+
+07.01.2025
+
 16.01.2025
 
 § 47 Abs. 1
 
 geändert
+
+KB 11.01.2025
+
+07.01.2025
+
+11.08.2025
+
+§ 55 Abs. 1
+
+geändert
+
+KB 11.01.2025
+
+07.01.2025
+
+11.08.2025
+
+§ 55 Abs. 2
+
+aufgehoben
 
 KB 11.01.2025
 
@@ -4738,6 +4820,16 @@ geändert
 
 KB 13.01.2024
 
+§ 25 Abs. 2
+
+07.01.2025
+
+11.08.2025
+
+geändert
+
+KB 11.01.2025
+
 § 25 Abs. 2, lit. a)
 
 18.06.2019
@@ -4767,6 +4859,16 @@ KB 22.06.2019
 geändert
 
 KB 22.06.2019
+
+§ 25 Abs. 3
+
+07.01.2025
+
+11.08.2025
+
+aufgehoben
+
+KB 11.01.2025
 
 § 25 Abs. 4
 
@@ -4968,6 +5070,16 @@ geändert
 
 KB 13.01.2024
 
+§ 35 Abs. 1
+
+07.01.2025
+
+11.08.2025
+
+geändert
+
+KB 11.01.2025
+
 § 35 Abs. 1, lit. a)
 
 30.06.2015
@@ -4977,6 +5089,16 @@ KB 13.01.2024
 geändert
 
 KB 08.07.2015
+
+§ 35 Abs. 2
+
+07.01.2025
+
+11.08.2025
+
+geändert
+
+KB 11.01.2025
 
 § 35 Abs. 2, lit. a)
 
@@ -5188,6 +5310,31 @@ geändert
 
 KB 08.07.2017
 
+32
+
+410.700
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 42a
+
+07.01.2025
+
+11.08.2025
+
+eingefügt
+
+KB 11.01.2025
+
 § 43 Abs. 1, lit. a)
 
 18.06.2019
@@ -5227,21 +5374,6 @@ KB 08.07.2017
 Titel geändert
 
 KB 13.01.2024
-
-32
-
-410.700
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 46 Abs. 1
 
@@ -5303,7 +5435,7 @@ eingefügt
 
 KB 08.07.2017
 
-§ 46 Abs. 1
+§ 46 Abs. 1bis
 
 04.07.2017
 
@@ -5313,7 +5445,9 @@ geändert
 
 KB 08.07.2017
 
-§ 46 Abs. 1bis, lit. a)
+bis
+
+§ 46 Abs. 1 , lit. a)
 
 06.06.2023
 
@@ -5323,7 +5457,7 @@ geändert
 
 KB 17.06.2023
 
-§ 46 Abs. 1 , lit. a), ac)
+§ 46 Abs. 1bis, lit. a), ac)
 
 06.06.2023
 
@@ -5333,7 +5467,9 @@ geändert
 
 KB 17.06.2023
 
-§ 46 Abs. 1bis, lit. b)
+bis
+
+§ 46 Abs. 1 , lit. b)
 
 06.06.2023
 
@@ -5343,11 +5479,7 @@ aufgehoben
 
 KB 17.06.2023
 
-§ 46 Abs. 1
-
-bis
-
-bis
+§ 46 Abs. 1ter
 
 04.07.2017
 
@@ -5357,7 +5489,9 @@ eingefügt
 
 KB 08.07.2017
 
-§ 46 Abs. 1quater
+§ 46 Abs. 1
+
+quater
 
 18.06.2019
 
@@ -5367,9 +5501,7 @@ eingefügt
 
 KB 22.06.2019
 
-§ 46 Abs. 1
-
-ter
+§ 46 Abs. 1quater
 
 09.01.2024
 
@@ -5649,6 +5781,16 @@ geändert
 
 KB 14.07.2018
 
+§ 55 Abs. 1
+
+07.01.2025
+
+11.08.2025
+
+geändert
+
+KB 11.01.2025
+
 § 55 Abs. 2
 
 26.06.2018
@@ -5658,6 +5800,16 @@ KB 14.07.2018
 geändert
 
 KB 14.07.2018
+
+§ 55 Abs. 2
+
+07.01.2025
+
+11.08.2025
+
+aufgehoben
+
+KB 11.01.2025
 
 § 55 Abs. 3
 
@@ -5678,6 +5830,21 @@ KB 14.07.2018
 aufgehoben
 
 KB 14.07.2018
+
+33
+
+410.700
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 57 Abs. 1
 
@@ -5748,23 +5915,6 @@ KB 13.01.2024
 geändert
 
 KB 22.06.2019
-
-quater
-
-33
-
-410.700
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 60 Abs. 3
 
@@ -5906,7 +6056,7 @@ eingefügt
 
 KB 18.06.2016
 
-§ 63 Abs. 1
+§ 63 Abs. 1bis
 
 09.01.2024
 
@@ -6196,6 +6346,21 @@ eingefügt
 
 KB 08.07.2015
 
+34
+
+410.700
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 74 Abs. 1, lit. a)
 
 18.06.2019
@@ -6265,23 +6430,6 @@ KB 14.07.2018
 geändert
 
 KB 14.07.2018
-
-bis
-
-34
-
-410.700
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 79 Abs. 2
 
