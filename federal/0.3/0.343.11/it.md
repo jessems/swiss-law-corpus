@@ -4,28 +4,22 @@ sr: "0.343.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/795"
 title: "Protocollo del 22 novembre 2017 di emendamento del Protocollo addizionale alla Convenzione sul trasferimento dei condannati"
 lang: "it"
-version: "2023-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/795/20230718/it/xml/fedlex-data-admin-ch-eli-cc-2019-795-20230718-it-xml-2.xml"
+version: "2025-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/795/20250811/it/xml/fedlex-data-admin-ch-eli-cc-2019-795-20250811-it-xml.xml"
 format: "akn"
 ---
 
 0.343.11
 
-RU **2019** 5025; FF **2018** 3175
+<sup></sup>RU **2019** 5025; FF **2018** 3175
 
 Traduzione
 
 Protocollo <br>di emendamento del Protocollo addizionale alla Convenzione sul trasferimento dei condannati
 
-Concluso a Strasburgo il 22 novembre 2017
+Concluso a Strasburgo il 22 novembre 2017<br>Approvato dall’Assemblea federale il 21 giugno 2019[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 21 novembre 2019<br>Applicato provvisoriamente dal 1° gennaio 2020
 
-Approvato dall’Assemblea federale il 21 giugno 2019[^1]
-
-Ratificato con strumenti depositati dalla Svizzera il 21 novembre 2019
-
-Applicato provvisoriamente dal 1° gennaio 2020
-
-(Stato 18 luglio 2023)
+(Stato 11 agosto 2025)
 
 *Preambolo*
 
@@ -110,7 +104,7 @@ Fatto a Strasburgo, il 22 novembre 2017, in francese e in inglese, i due testi f
 
 (Seguono le firme)
 
-Campo d’applicazione il 18 Iuglio 2023
+Campo d’applicazione l’11 agosto 2025
 
 I seguenti Stati hanno dichiarato, conformemente all’articolo 5 del presente Protocollo, che le disposizioni del Protocollo sono loro applicabili a titolo provvisorio nelle loro relazioni con gli Stati che hanno rilasciato una dichiarazione analoga in tal senso.
 
@@ -118,9 +112,12 @@ I seguenti Stati hanno dichiarato, conformemente all’articolo 5 del presente P
 |---|---|
 | Austria | 08.07.2020 |
 | Italia | 15.06.2021 |
+| Lettonia | 01.01.2025 |
 | Lituania | 01.01.2020 |
+| Regno Unito | 01.10.2023 |
 | Santa Sede | 01.01.2020 |
 | Svizzera | 01.01.2020 |
+| Ucraina | 01.02.2021 |
 | Ungheria | 13.02.2023 |
 
 [^1]: RU 2019 5023
