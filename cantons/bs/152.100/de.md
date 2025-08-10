@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/250415/de"
+version: "2025-08-11"
+source: "https://www.lexfind.ch/tolv/255012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung des Grossen Rates
 
 Gesetz über die Geschäftsordnung des Grossen Rates
 (GO)
-Vom 29. Juni 2006 (Stand 1. Februar 2025)
+Vom 29. Juni 2006 (Stand 11. August 2025)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 99 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), nach Einsichtnahme in den Bericht der Spezialkommission für die Umsetzung der neuen Verfassung Nr. 06.5165.02
 vom 23. Mai 2006,
@@ -248,14 +248,15 @@ Geschäftsordnung des Grossen Rates
 Wahl des Ratsbüros
 
 Das Ratsbüro wird in der ersten Sitzung einer Amtsperiode für deren Dauer gewählt. Es besteht aus
-der jeweiligen Präsidentin oder dem jeweiligen Präsidenten, der Statthalterin oder dem Statthalter sowie fünf weiteren Mitgliedern.
+gleich vielen Mitgliedern wie es Fraktionen gibt und der Grosse Rat wählt aus jeder Fraktion ein Mit glied in das Ratsbüro. Die jeweilige Präsidentin oder der jeweilige Präsident sowie die Statthalterin
+oder der Statthalter sind zwingend Mitglieder des Ratsbüros. *
 2
-Die abtretende Präsidentin oder der abtretende Präsident bleibt nach Ablauf des Amtsjahrs Mitglied
-des Ratsbüros. Wird im Verlauf der Amtsperiode ein Ratsmitglied für das Präsidium oder das Statthalteramt gewählt, das dem Ratsbüro nicht angehört, so müssen die fünf übrigen Mitglieder neu gewählt
-werden.
+Die abtretende Präsidentin oder der abtretende Präsident bleibt nach Ablauf des Amtsjahres Mitglied
+des Ratsbüros, es sei denn, das nächste Amtsjahr falle in die neue Amtsperiode. Wird im Verlauf der
+Amtsperiode ein Ratsmitglied für das Präsidium oder das Statthalteramt gewählt, das dem Ratsbüro
+nicht angehört, so müssen alle übrigen Mitglieder neu gewählt werden. *
 3
-Bei der Wahl in das Ratsbüro besteht kein Anspruch der Fraktionen auf eine Vertretung nach ihrer
-Stärke.
+…*
 1
 
 § 18
@@ -2497,6 +2498,36 @@ eingefügt
 
 KB 19.10.2024
 
+11.06.2025
+
+11.08.2025
+
+§ 17 Abs. 1
+
+geändert
+
+KB 14.06.2025
+
+11.06.2025
+
+11.08.2025
+
+§ 17 Abs. 2
+
+geändert
+
+KB 14.06.2025
+
+11.06.2025
+
+11.08.2025
+
+§ 17 Abs. 3
+
+aufgehoben
+
+KB 14.06.2025
+
 bis
 
 22
@@ -2666,6 +2697,36 @@ geändert
 
 KB 11.02.2023
 
+§ 17 Abs. 1
+
+11.06.2025
+
+11.08.2025
+
+geändert
+
+KB 14.06.2025
+
+§ 17 Abs. 2
+
+11.06.2025
+
+11.08.2025
+
+geändert
+
+KB 14.06.2025
+
+§ 17 Abs. 3
+
+11.06.2025
+
+11.08.2025
+
+aufgehoben
+
+KB 14.06.2025
+
 § 18 Abs. 1
 
 13.03.2013
@@ -2746,7 +2807,9 @@ eingefügt
 
 KB 19.10.2024
 
-§ 20 Abs. 1bis
+§ 20 Abs. 1
+
+bis
 
 08.02.2023
 
@@ -2866,9 +2929,7 @@ Titel geändert
 
 KB 12.09.2015
 
-§ 29 Abs. 1
-
-bis
+§ 29 Abs. 1bis
 
 09.09.2015
 
@@ -2938,8 +2999,6 @@ geändert
 
 KB 11.02.2023
 
-§ 38 Abs. 1bis
-
 09.09.2015
 
 25.10.2015
@@ -2948,8 +3007,6 @@ eingefügt
 
 KB 12.09.2015
 
-§ 38 Abs. 2
-
 09.09.2015
 
 25.10.2015
@@ -2957,6 +3014,28 @@ KB 12.09.2015
 geändert
 
 KB 12.09.2015
+
+§ 38 Abs. 1
+§ 38 Abs. 2
+
+bis
+
+bis
+
+23
+
+152.100
+
+Geschäftsordnung des Grossen Rates
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 38 Abs. 3
 
@@ -2978,7 +3057,7 @@ geändert
 
 KB 12.09.2015
 
-§ 42 Abs. 1bis
+§ 42 Abs. 1
 
 09.09.2015
 
@@ -2987,23 +3066,6 @@ KB 12.09.2015
 eingefügt
 
 KB 12.03.2016
-
-bis
-
-23
-
-152.100
-
-Geschäftsordnung des Grossen Rates
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 42 Abs. 2
 
@@ -3025,7 +3087,7 @@ geändert
 
 KB 09.12.2017
 
-bis
+§ 43 Abs. 4bis
 
 06.12.2017
 
@@ -3035,7 +3097,9 @@ eingefügt
 
 KB 09.12.2017
 
-§ 43 Abs. 4bis
+§ 43 Abs. 4
+
+bis
 
 08.02.2023
 
@@ -3345,7 +3409,9 @@ geändert
 
 KB 11.02.2023
 
-§ 64 Abs. 1bis
+§ 64 Abs. 1
+
+bis
 
 06.12.2017
 
@@ -3475,6 +3541,23 @@ geändert
 
 KB 06.06.2015
 
+bis
+
+24
+
+152.100
+
+Geschäftsordnung des Grossen Rates
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 82 Abs. 2
 
 11.05.2011
@@ -3504,23 +3587,6 @@ Titel 4.III.c)
 eingefügt
 
 KB 09.12.2017
-
-§ 43 Abs. 4
-
-24
-
-152.100
-
-Geschäftsordnung des Grossen Rates
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 84a
 
