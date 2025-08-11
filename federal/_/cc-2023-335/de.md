@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/335"
 title: "Verordnung vom 28. Juni 2023 über Massnahmen betreffend Moldau"
 lang: "de"
-version: "2024-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20241108/de/xml/fedlex-data-admin-ch-eli-cc-2023-335-20241108-de-xml-2.xml"
+version: "2025-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20250812/de/xml/fedlex-data-admin-ch-eli-cc-2023-335-20250812-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen betreffend Moldau
 
-vom 28. Juni 2023 (Stand am 8. November 2024)
+vom 28. Juni 2023 (Stand am 12. August 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -57,7 +57,7 @@ Das Staatssekretariat für Wirtschaft (SECO) kann ausnahmsweise Zahlungen aus ge
 - d. Erfüllung amtlicher Tätigkeiten von diplomatischen oder konsularischen Vertretungen oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen; oder
 - e. Wahrung schweizerischer Interessen.
 
-<sup>5</sup> <sup></sup>Es kann Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen für Finanztransaktionen, die für die Durchführung humanitärer Aktivitäten in Moldau erforderlich sind.
+<sup>5<sup></sup></sup> Es kann Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen für Finanztransaktionen, die für die Durchführung humanitärer Aktivitäten in Moldau erforderlich sind.
 
 <sup>6</sup> Es bewilligt Ausnahmen nach den Absätzen 4 und 5 nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements.
 
@@ -123,4 +123,4 @@ Anhang
 # Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^2]
 
 [^1]: SR 946.231
-[^2]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/619> Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^2]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/496 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
