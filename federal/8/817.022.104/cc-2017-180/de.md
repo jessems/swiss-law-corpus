@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/180"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel für Personen mit besonderem Ernährungsbedarf (VLBE)"
 short: "VLBE"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-180-20250701-de-xml-1.xml"
+version: "2025-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20250814/de/xml/fedlex-data-admin-ch-eli-cc-2017-180-20250814-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über Lebensmittel für Personen<br>mit besonderem Ernähr
 
 (VLBE)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2025)
+vom 16. Dezember 2016 (Stand am 14. August 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
