@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/180"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali (ODPPE)"
 short: "ODPPE"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2017-180-20250701-it-xml-1.xml"
+version: "2025-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20250814/it/xml/fedlex-data-admin-ch-eli-cc-2017-180-20250814-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle derrate alimentari destinate<br>alle persone con part
 
 (ODPPE)
 
-del 16 dicembre 2016 (Stato 1° luglio 2025)
+del 16 dicembre 2016 (Stato 14 agosto 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -1477,29 +1477,29 @@ Allegato 4
 |---|---|---|---|
 |  |  | Alimenti di proseguimento | Alimenti a base di cereali e altre pappe di complemento |
 | Acido pantotenico | (mg) | 3 | – |
-| Biotina | (μg) | 10 | – |
+| Biotina | (µg) | 10 | – |
 | Calcio | (mg) | 550 | 400 |
 | Cloruro | (mg) | 500 | – |
 | Ferro | (mg) | 8 | 6 |
-| Folato | (μg-DFE)[^59] | 125 | 100 |
+| Folato | (µg-DFE)[^59] | 125 | 100 |
 | Fosforo | (mg) | 550 | – |
-| Iodio | (μg) | 80 | 70 |
+| Iodio | (µg) | 80 | 70 |
 | Magnesio | (mg) | 80 | – |
 | Manganese | (mg) | 1,2 | – |
 | Niacina | (mg) | 7 | 9 |
 | Potassio | (mg) | 1000 | – |
 | Rame | (mg) | 0,5 | 0,4 |
-| Selenio | (μg) | 20 | 10 |
+| Selenio | (µg) | 20 | 10 |
 | Sodio | (mg) | 400 | – |
-| Vitamina A | (μg-ER)[^60] | 400 | 400 |
+| Vitamina A | (µg-ER)[^60] | 400 | 400 |
 | Vitamina B<sub><sub>1</sub></sub> (tiamina) | (mg) | 0,5 | 0,5 |
 | Vitamina B<sub><sub>2</sub></sub> (riboflavina) | (mg) | 0,7 | 0,8 |
-| Vitamina B<sub><sub>12</sub></sub> | (μg) | 0,8 | 0,7 |
+| Vitamina B<sub><sub>12</sub></sub> | (µg) | 0,8 | 0,7 |
 | Vitamina B<sub><sub>6</sub></sub> | (mg) | 0,7 | 0,7 |
 | Vitamina C | (mg) | 45 | 25 |
-| Vitamina D | (μg) | 7 | 10 |
+| Vitamina D | (µg) | 7 | 10 |
 | Vitamina E | (mg-α-ET)[^61] | 5 | – |
-| Vitamina K | (μg) | 12 | – |
+| Vitamina K | (µg) | 12 | – |
 | Zinco | (mg) | 5 | 4 |
 
 Allegato 5
@@ -1845,15 +1845,15 @@ I sostituti dell’intera razione alimentare giornaliera per il controllo del pe
 |---|---|---|
 | Folato | (µg-EFA[^94]) | 330 |
 | Acido pantotenico | (mg) | 5 |
-| Biotina | (μg) | 40 |
+| Biotina | (µg) | 40 |
 | Niacina | (mg EN[^95]) | 17 |
-| Vitamina A | (μg ER[^96]) | 700 |
+| Vitamina A | (µg ER[^96]) | 700 |
 | Vitamina B<sub>1</sub>(tiamina) | (mg) | 0,8 |
 | Vitamina B<sub>2</sub> (riboflavina) | (mg) | 1,6 |
 | Vitamina B<sub>6</sub> | (mg) | 1,6 |
-| Vitamina B<sub>12</sub> | (μg) | 3 |
+| Vitamina B<sub>12</sub> | (µg) | 3 |
 | Vitamina C | (mg) | 110 |
-| Vitamina D | (μg) | 10 |
+| Vitamina D | (µg) | 10 |
 | Vitamina E | (mg[^97]) | 10 |
 | Vitamina K | (µg) | 70 |
 | Calcio | (mg) | 950 |
@@ -1922,34 +1922,34 @@ Si applicano i criteri di purezza specifici stabiliti per gli additivi nell’al
 |---|---|---|
 | 1 Vitamine e sali minerali |  |  |
 | 1.1 Vitamine |  |  |
-| Acido folico | 750 μg |  |
+| Acido folico | 750 µg |  |
 | Acido pantotenico | nessuna |  |
 | Biotina | nessuna |  |
 | Niacina | 600 mg; |  |
 |  | di cui 10 mg come acido nicotinico ed esanicotinato di inositolo (totale) |  |
 | Riboflavina (vitamina B<sub>2</sub>) | nessuna |  |
 | Tiamina (vitamina B<sub>1</sub>) | nessuna |  |
-| Vitamina A | 1360 μg[^101] (equivalenti a 8,2 mg di β-carotene) | Solo come β-carotene |
+| Vitamina A | 1360 µg[^101] (equivalenti a 8,2 mg di β-carotene) | Solo come β-carotene |
 | Vitamina B<sub>6</sub> | 15 mg |  |
 | Vitamina B<sub>12</sub> | nessuna |  |
 | Vitamina C | 750 mg |  |
-| Vitamina D | 70 μg |  |
+| Vitamina D | 70 µg |  |
 | Vitamina E | 205 mg |  |
 | Vitamina K | 225 µg | A partire da una dose giornaliera di 25 µg:*«I pazienti che assumono anticoagulanti devono consultare il loro medico prima di assumere preparati a base di vitamina K».* |
 | 1.2 Sali minerali |  |  |
 | Boro | 1 mg |  |
 | Calcio | 750 mg |  |
 | Cloruro | Solo come ione di accompagnamento |  |
-| Cromo | 188 μg |  |
+| Cromo | 188 µg |  |
 | Ferro | 21 mg |  |
 | Fosforo | Solo come ione di accompagnamento |  |
-| Iodio | 200 μg |  |
+| Iodio | 200 µg |  |
 | Magnesio | 375 mg | A partire da una dose giornaliera di >250 mg: *«I preparati a base di magnesio possono avere un effetto lassativo.»* |
 | Manganese | 3 mg |  |
-| Molibdeno | 300 μg |  |
+| Molibdeno | 300 µg |  |
 | Potassio | 2250 mg |  |
 | Rame | 1,6 mg |  |
-| Selenio | 165 μg |  |
+| Selenio | 165 µg |  |
 | Silicio | nessuna |  |
 | Sodio | 550 mg |  |
 |  | nessuna | Alimenti per sportivi sviluppati specificatamente per gli sport di resistenza estrema. |
@@ -2729,7 +2729,7 @@ Allegato 14
 [^91]: Per i prodotti destinati ai bambini da 1 a 10 anni.
 [^92]: Per i prodotti destinati ai bambini da 1 a 10 anni.
 [^93]: Joint FAO/WHO/UNU Expert Consultation on Protein and Amino Acid Requirements in Human Nutrition (‎2002: Geneva, Switzerland)‎, Food and Agriculture Organization of the United Nations, World Health Organization & United Nations University. (‎2007)‎. Protein and amino acid requirements in human nutrition: report of a joint FAO/WHO/UNU expert consultation. Geneva: World Health Organization. (WHO Technical Report Series, 935, 284 p), il documento può essere consultato in inglese al seguente indirizzo: https://apps.who.int/iris/handle/10665/43411?locale-attribute=fr&
-[^94]: Folati equivalenti: 1 μg DFE = 1 μg di folato alimentare = 0,6 μg di acido folico nei prodotti sostitutivi dell’intera razione giornaliera per un’alimentazione mirante al controllo del peso.
+[^94]: Folati equivalenti: 1 µg DFE = 1 µg di folato alimentare = 0,6 µg di acido folico nei prodotti sostitutivi dell’intera razione giornaliera per un’alimentazione mirante al controllo del peso.
 [^95]: Niacina equivalenti.
 [^96]: Retinolo equivalenti.
 [^97]: Attività della vitamina E per il RRR-α-tocoferolo.
