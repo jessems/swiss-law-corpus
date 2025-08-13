@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/180"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers (OBNP)"
 short: "OBNP"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-180-20250701-fr-xml-1.xml"
+version: "2025-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20250814/fr/xml/fedlex-data-admin-ch-eli-cc-2017-180-20250814-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les denrées alimentaires destinées aux personnes ayan
 
 (OBNP)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> juillet 2025)
+du 16 décembre 2016 (État le 14 août 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1566,7 +1566,7 @@ Annexe 5
 
 ## 6 Vitamines
 
-- 6.1 S’agissant des préparations à base de céréales, la quantité de thiamine ne peut pas être inférieure à 25 μg/100 kJ (100 μg/100 kcal).
+- 6.1 S’agissant des préparations à base de céréales, la quantité de thiamine ne peut pas être inférieure à 25 µg/100 kJ (100 µg/100 kcal).
 - 6.2 S’agissant des produits visés à l’art. 19, al. 1, let. b, les teneurs suivantes sont applicables:
 
 | Vitamines | par 100 kJ | par 100 kcal |  |  |
@@ -2708,7 +2708,7 @@ Annexe 14
 [^62]: ER = équivalents rétinol tout-trans
 [^63]: sous forme de cholécalciférol ou d’ergocalciférol dont 10 µg = 400 UI de vitamine D
 [^64]: ER = tous les équivalents trans rétinol
-[^65]: Teneur maximale applicable aux produits visés à l’art. 19, al. 1, let. a.
+[^65]: Teneur maximale applicable aux produits visés à l’art. 19, al. 1, let. a et b.
 [^66]: Teneur maximale applicable aux produits visés à l’art. 19, al. 1, let. d.
 [^67]: Conformément aux dispositions des annexes 5 et 6.
 [^68]: Teneur maximale applicable aux préparations à base de céréales.
@@ -2737,7 +2737,7 @@ Annexe 14
 [^91]: Pour les produits destinés aux enfants de 1 à 10 ans
 [^92]: Pour les produits destinés aux enfants de 1 à 10 ans
 [^93]: Joint FAO/WHO/UNU Expert Consultation on Protein and Amino Acid Requirements in Human Nutrition (‎2002: Geneva, Switzerland)‎, Food and Agriculture Organization of the United Nations, World Health Organization & United Nations University. (‎2007)‎. Protein and amino acid requirements in human nutrition: report of a joint FAO/WHO/UNU expert consultation. Geneva: World Health Organization. (WHO Technical Report Series, 935, 284 p); le document peut être consulté en anglais à l’adresse suivante: https://apps.who.int/iris/handle/10665/43411?locale-attribute=fr& .
-[^94]: Équivalents en folate alimentaire: 1 μg EFA = 1 μg de folate alimentaire = 0,6 μg d’acide folique dans les substituts de la ration journalière totale pour contrôle du poids
+[^94]: Équivalents en folate alimentaire: 1 µg EFA = 1 µg de folate alimentaire = 0,6 µg d’acide folique dans les substituts de la ration journalière totale pour contrôle du poids
 [^95]: Équivalents niacine
 [^96]: Équivalents rétinol
 [^97]: Activité de la vitamine E pour le RRR-α-tocophérol
