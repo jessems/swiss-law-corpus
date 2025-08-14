@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Ordinanza del 20 settembre 2013 sulle sperimentazioni cliniche ad eccezione delle sperimentazioni cliniche con dispositivi medici (Ordinanza sulle sperimentazioni cliniche, OSRUm)"
 short: "OSRUm"
 lang: "it"
-version: "2025-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250520/it/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250520-it-xml-2.xml"
+version: "2025-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250815/it/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250815-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle sperimentazioni cliniche ad eccezione delle sperimentazioni c
 
 (Ordinanza sulle sperimentazioni cliniche, OSRUm)
 
-del 20 settembre 2013 (Stato 20 maggio 2025)
+del 20 settembre 2013 (Stato 15 agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1117,7 +1117,7 @@ Allegato 1
 
 Quali regole della Buona prassi clinica sono applicabili:
 
-- 1. per le sperimentazioni cliniche con medicamenti ed espianti standardizzati, la direttiva sulla Buona prassi clinica della Conferenza internazionale di armonizzazione nella versione del 9 novembre 2016<sup>[^164]</sup> (Linea guida ICH);
+- 1. per le sperimentazioni cliniche con medicamenti ed espianti standardizzati, la direttiva sulla Buona prassi clinica del Consiglio internazionale di armonizzazione dei requisiti tecnici per i farmaci a uso umano nella versione del 6 gennaio 2025[^164] (Direttiva ICH GCP E6 [R3]);
 - 2. per le sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer, gli allegati VIII e X della direttiva 93/42/CEE[^165] nonché gli allegati 6 e 7 della direttiva 90/385/CEE[^166] e la concretizzazione mediante la norma EN ISO 14155: 2011[^167]. La definizione di *«Serious Adverse Event»* di cui all’articolo 42 è retta dalle *Guidelines on Medical Devices* (MEDDEV 2.7/3) del maggio 2015<sup>[^168]</sup>;
 - 3. per le sperimentazioni cliniche di cui ai capitoli 3 e 4, per analogia la Linea guida ICH.
 
@@ -1543,7 +1543,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^161]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
 [^162]: Abrogato dalla cifra I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
 [^163]: www.akademien-schweiz.ch > Publications > Autres publications
-[^164]: Il testo della direttiva può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.ich.org > Work Products > ICH Guidelines > Efficacy Guidelines.
+[^164]: Il testo della direttiva può essere scaricato gratuitamente nel sito www.ich.org > Work Products > ICH Guidelines > Efficacy Guideline > E6 (R3) Good Clinical Practice.
 [^165]: Direttiva 93/42/CEE del Consiglio, del 14 giugno 1993, concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
 [^166]: Direttiva 90/385/CEE del Consiglio, del 20 giugno 1990, per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
 [^167]: Questa norma può essere consultata gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, e Swissmedic, 3003 Berna. Può essere inoltre ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
