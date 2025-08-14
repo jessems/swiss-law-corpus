@@ -3,636 +3,326 @@ jurisdiction: "SH"
 number: "811.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250035/de"
+version: "2025-08-15"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/811.111/versions/2001/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34873"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 811.111
 
-Verordnung zum Einführungsgesetz zum
-Bundesgesetz über die Förderung der
-Ausbildung im Bereich der Pflege
+Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege
+
 (VEG FAP)
-Vom 27. August 2024 (Stand 1. Januar 2025)
+
+Vom 27.08.2024 (Stand 15.08.2025)
+
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 19 des Einführungsgesetzes zum Bundesgesetz über die
-Förderung der Ausbildung im Bereich der Pflege vom 1. Juli 2024 (EG FAP),
+
+gestützt auf Art. 19 des Einführungsgesetzes zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 1. Juli 2024 (EG FAP),
+
 beschliesst:
 
-1 Ausbildungsverpflichtung
-§ 1
-1
+# 1 Ausbildungsverpflichtung
 
-Begriffe
+###### § 1 Begriffe
 
-Im Sinne dieser Verordnung bedeuten:
+<sup>1</sup> Im Sinne dieser Verordnung bedeuten:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+- a) Vorgabewert: Der Umfang der Ausbildungsverpflichtung pro Kalenderjahr. Für Pflegefachpersonen FH/HF gemäss Art. 1 Abs. 2 EG FAP wird dieser in Anzahl Wochen festgelegt.
+- b) Toleranzwert: Die prozentuale Abweichung vom Vorgabewert, bis zu welcher eine Untererfüllung des Vorgabewerts keine Pflicht zur Leistung einer Ersatzabgabe gemäss Art. 8 Abs. 1 EG FAP begründet.
+- c) Ist-Wert: Berechnungsfaktor für die Ausbildungskapazität einer Einrichtung.
+- d) Normwert: Anzahl der zu erbringenden Ausbildungswochen pro Einheit des Ist-Werts.
+- e) Erfüllungsgrad: Prozentuale Erfüllung des durchschnittlichen kantonalen Ausbildungsziels.
+- f) Steuerungsfaktor: Berechnungsfaktor für den Vorgabewert zur Angleichung an das kantonale Ausbildungsziel.
+- g) Ausbildungskapazität: Die Multiplikation des Ist-Werts mit dem Normwert.
 
-Vorgabewert: Der Umfang der Ausbildungsverpflichtung pro Kalenderjahr. Für Pflegefachpersonen FH/HF gemäss
-Art. 1 Abs. 2 EG FAP wird dieser in Anzahl Wochen festgelegt.
-Toleranzwert: Die prozentuale Abweichung vom Vorgabewert, bis zu
-welcher eine Untererfüllung des Vorgabewerts keine Pflicht zur Leistung einer Ersatzabgabe gemäss Art. 8 Abs. 1 EG FAP begründet.
-Ist-Wert: Berechnungsfaktor für die Ausbildungskapazität einer Einrichtung.
-Normwert: Anzahl der zu erbringenden Ausbildungswochen pro Einheit des Ist-Werts.
-Erfüllungsgrad: Prozentuale Erfüllung des durchschnittlichen kantonalen Ausbildungsziels.
-Steuerungsfaktor: Berechnungsfaktor für den Vorgabewert zur Angleichung an das kantonale Ausbildungsziel.
-Ausbildungskapazität: Die Multiplikation des Ist-Werts mit dem Normwert.
+###### § 2 Kantonales Ausbildungsziel
 
-1
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die kantonale Bedarfsplanung gemäss Art. 2 des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege vom 16. Dezember 2022 (FAP)[^1] sieht für die Bildungsgänge gemäss Art. 1 Abs. 2 EG FAP bis 2032 pro Jahr ein durchschnittliches Ausbildungsziel von 3'400 praktischen Ausbildungswochen vor.
 
-811.111
-§ 2
+###### § 3 Ausnahme von der Ausbildungsverpflichtung
 
-Kanton Schaffhausen
-Kantonales Ausbildungsziel
+<sup>1</sup> Einrichtungen im Sinne von Art. 3 Abs. 1 EG FAP, die nicht als Leistungserbringer zulasten der Obligatorischen Krankenpflegeversicherung (OKP) gemäss Art. 35 Abs. 2 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^2] zugelassen sind, unterliegen nicht der Ausbildungsverpflichtung.
 
-Die kantonale Bedarfsplanung gemäss Art. 2 des Bundesgesetzes über die
-Förderung der Ausbildung im Bereich der Pflege vom 16. Dezember 2022
-(FAP)1) sieht für die Bildungsgänge gemäss Art. 1 Abs. 2 EG FAP bis 2032
-pro Jahr ein durchschnittliches Ausbildungsziel von 3'400 praktischen Ausbildungswochen vor.
-1
+###### § 4 Berechnung des Vorgabewerts
 
-§ 3
-
-Ausnahme von der Ausbildungsverpflichtung
-
-Einrichtungen im Sinne von Art. 3 Abs. 1 EG FAP, die nicht als Leistungserbringer zulasten der Obligatorischen Krankenpflegeversicherung (OKP)
-gemäss Art. 35 Abs. 2 des Bundesgesetzes über die Krankenversicherung
-vom 18. März 1994 (KVG)2) zugelassen sind, unterliegen nicht der Ausbildungsverpflichtung.
-1
-
-§ 4
-
-Berechnung des Vorgabewerts
-
-Das Gesundheitsamt berechnet den Vorgabewert einer Einrichtung für ein
-Kalenderjahr wie folgt:
-1
+<sup>1</sup> Das Gesundheitsamt berechnet den Vorgabewert einer Einrichtung für ein Kalenderjahr wie folgt:
 
 Vorgabewert = Ausbildungskapazität x Steuerungsfaktor
-Bei der Berechnung des Vorgabewerts wird kaufmännisch auf volle Wochen gerundet.
-2
 
-3
+<sup>2</sup> Bei der Berechnung des Vorgabewerts wird kaufmännisch auf volle Wochen gerundet.
 
-Der Vorgabewert wird jährlich ermittelt.
+<sup>3</sup> Der Vorgabewert wird jährlich ermittelt.
 
-Liegen besondere Umstände vor, kann das Departement des Innern den
-Vorgabewert für einzelne Einrichtungen reduzieren.
-4
+<sup>4</sup> Liegen besondere Umstände vor, kann das Departement des Innern den Vorgabewert für einzelne Einrichtungen reduzieren.
 
-1)
-2)
+###### § 5 Berechnung des Ist-Werts
 
-2
+<sup>1</sup> Der Ist-Wert einer Einrichtung für ein Kalenderjahr wird wie folgt bestimmt:
 
-SR 811.22.
-SR 832.10.
+1. Spitäler und Pflegeheime: Anzahl aller Vollzeitäquivalente (VZÄ) von Mitarbeitenden mit Abschluss in dem Bildungsgang, für den ein Vorgabewert festgelegt wird. \*
 
-Kanton Schaffhausen
-§ 5
-1
+- a) In die Berechnung des Ist-Werts für den Bildungsgang gemäss Art. 1 Abs. 2 EG FAP einbezogen werden die gemäss Art. 8 der Verordnung über die Anerkennung ausländischer und die Gleichstellung inländischer Bildungsabschlüsse nach bisherigem Recht in den Gesundheitsberufen nach dem GesBG vom 13. Dezember 2019 (Ges-BAV)[^3] gleichgestellten Bildungsabschlüsse.
+- b) Poolstellen sind mit den effektiv im Berichtszeitraum besetzten VZÄ einzubeziehen.
+- c) Nicht einberechnet wird Personal in Funktionsbereichen ohne praktischen Bezug zu den Lernfeldern der Ausbildung oder mit sonstigen, im Umfang vergleichbaren Ausbildungstätigkeiten auf der gleichen Bildungsstufe.
 
-811.111
+2. Organisationen, die Pflegefachpersonen beschäftigen (Spitex-Organisationen): Anzahl der gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29. September 1995 (KLV)[^4] zulasten der OKP abgerechneten Stunden geteilt durch 1'000 Stunden.
 
-Berechnung des Ist-Werts
+<sup>2</sup> Der Ist-Wert wird auf Basis des Kalenderjahres bestimmt, das der Berechnung des jeweiligen Vorgabewertes vorangeht. Für den im Kalenderjahr 2025 geltenden Vorgabewert gilt abweichend das Kalenderjahr 2023 als Basis, für den 2026 geltenden Vorgabewert das Kalenderjahr 2024.
 
-Der Ist-Wert einer Einrichtung für ein Kalenderjahr wird wie folgt bestimmt:
+<sup>3</sup> Der Ist-Wert gemäss Abs. 1 Ziff. 1 für das Kalenderjahr 2023 ist zum Stichtag 31. Dezember 2023 auszuweisen. Für alle weiteren Kalenderjahre sind die effektiv im Jahresverlauf besetzten VZÄ auszuweisen.
 
-1. Spitäler und Pflegeheime: Anzahl aller Vollzeitäquivalente (VZÄ) von Mitarbeitenden mit Abschluss in dem Bildungsgang, für den ein Vorgabewert
-festgelegt wird.
-a)
+<sup>4</sup> Für unterjährig eröffnete Einrichtungen wird abweichend von Abs. 3 der Ist-Wert gemäss Abs. 1 Ziff. 1 zum Stichtag 31. Dezember herangezogen. Ist-Werte gemäss Abs. 1 Ziff. 2 werden auf das Gesamtjahr hochgerechnet.
 
-b)
-c)
+<sup>5</sup> Bei der Ermittlung der VZÄ wird kaufmännisch auf eine Nachkommastelle gerundet.
 
-In die Berechnung des Ist-Werts für den Bildungsgang gemäss
-Art. 1 Abs. 2 EG FAP einbezogen werden die gemäss Art. 8 der Verordnung über die Anerkennung ausländischer und die Gleichstellung
-inländischer Bildungsabschlüsse nach bisherigem Recht in den Gesundheitsberufen nach dem GesBG vom 13. Dezember 2019 (GesBAV)3) gleichgestellten Bildungsabschlüsse.
-Poolstellen sind mit den effektiv im Berichtszeitraum besetzten VZÄ
-einzubeziehen.
-Nicht einberechnet wird Personal in Funktionsbereichen ohne praktischen Bezug zu den Lernfeldern der Ausbildung oder mit sonstigen,
-im Umfang vergleichbaren Ausbildungstätigkeiten auf der gleichen
-Bildungsstufe.
+<sup>6</sup> Bei der Ermittlung der KLV-Stunden wird kaufmännisch auf volle Stunden gerundet.
 
-2. Organisationen, die Pflegefachpersonen beschäftigen (Spitex-Organisationen): Anzahl der gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29. September 1995 (KLV)4)
-zulasten der OKP abgerechneten Stunden geteilt durch 1'000.
-Der Ist-Wert wird auf Basis des Kalenderjahres bestimmt, das der Berechnung des jeweiligen Vorgabewertes vorangeht. Für den im Kalenderjahr
-2025 geltenden Vorgabewert gilt abweichend das Kalenderjahr 2023 als Basis, für den 2026 geltenden Vorgabewert das Kalenderjahr 2024.
-2
+###### § 6 Berechnung des Normwerts
 
-Der Ist-Wert gemäss Abs. 1 Ziff. 1 für das Kalenderjahr 2023 ist zum Stichtag 31. Dezember 2023 auszuweisen. Für alle weiteren Kalenderjahre sind
-die effektiv im Jahresverlauf besetzten VZÄ auszuweisen.
-3
-
-Für unterjährig eröffnete Einrichtungen wird abweichend von Abs. 3 der IstWert gemäss Abs. 1 Ziff. 1 zum Stichtag 31. Dezember herangezogen. IstWerte gemäss Abs. 1 Ziff. 2 werden auf das Gesamtjahr hochgerechnet.
-4
-
-Bei der Ermittlung der VZÄ wird kaufmännisch auf eine Nachkommastelle
-gerundet.
-5
-
-Bei der Ermittlung der KLV-Stunden wird kaufmännisch auf volle Stunden
-gerundet.
-6
-
-3)
-4)
-
-SR 811.214.
-SR 832.112.31.
-
-3
-
-811.111
-§ 6
-1
-
-Kanton Schaffhausen
-Berechnung des Normwerts
-
-Der Normwert wird wie folgt bestimmt:
+<sup>1</sup> Der Normwert wird wie folgt bestimmt:
 
 Normwert = (Durchschnittliche Ausbildungsleistung aller ausbildenden Einrichtungen in Wochen) / (Durchschnittlicher Ist-Wert aller ausbildenden Einrichtungen)
-Die Festlegung des Normwerts für ein Kalenderjahr erfolgt auf Basis des
-Durchschnitts der vorangehenden drei Kalenderjahre.
-2
 
-Der Normwert wird pro Kalenderjahr separat für Spitex-Organisationen, für
-Spitäler und für Pflegeheime ermittelt. Er gilt jeweils für den gesamten Versorgungsbereich.
-3
+<sup>2</sup> Die Festlegung des Normwerts für ein Kalenderjahr erfolgt auf Basis des Durchschnitts der vorangehenden drei Kalenderjahre.
 
-Bei der Berechnung des Normwerts wird kaufmännisch auf eine Nachkommastelle gerundet.
-4
+<sup>3</sup> Der Normwert wird pro Kalenderjahr separat für Spitex-Organisationen, für Spitäler und für Pflegeheime ermittelt. Er gilt jeweils für den gesamten Versorgungsbereich.
 
-Abweichend von Abs. 1 bis 4 beträgt der Normwert für die Jahre 2025 und
-2026:
-5
+<sup>4</sup> Bei der Berechnung des Normwerts wird kaufmännisch auf eine Nachkommastelle gerundet.
 
-a)
-b)
-c)
-§ 7
-1
+<sup>5</sup> Abweichend von Abs. 1 bis 4 beträgt der Normwert für das Kalenderjahr 2025: \*
 
-Erfüllungsgrad
+- a) Für Spitäler: 6.5 Wochen
+- b) Für Pflegeheime: 4.5 Wochen
+- c) Für Spitex-Organisationen: 1.5 Wochen
 
-Der Erfüllungsgrad wird wie folgt festgelegt:
+<sup>6</sup> Abweichend von Abs. 1 bis 4 beträgt der Normwert für das Kalenderjahr 2026: \*
 
-a)
-b)
-c)
-d)
-2
+- a) Für Spitäler: 8.5 Wochen
+- b) Für Pflegeheime: 4.5 Wochen
+- c) Für Spitex-Organisationen: 1.5 Wochen
 
-Für Spitäler: 6.5 Wochen
-Für Pflegeheime: 4.5 Wochen
-Für Spitex-Organisationen: 1.5 Wochen
+###### § 7 Erfüllungsgrad
 
-Für 2025: 2'210 Wochen (65 Prozent des kantonalen Ausbildungsziels)
-Für 2026: 2'380 Wochen (70 Prozent des kantonalen Ausbildungsziels)
-Für 2027: 2'550 Wochen (75 Prozent des kantonalen Ausbildungsziels)
-Für 2028: 2'720 Wochen (80 Prozent des kantonalen Ausbildungsziels)
+<sup>1</sup> Der Erfüllungsgrad wird wie folgt festgelegt:
 
-Der Regierungsrat legt die Erfüllungsgrade für die Folgejahre fest.
+- a) Für 2025: 2'210 Wochen (65 Prozent des kantonalen Ausbildungsziels)
+- b) Für 2026: 2'380 Wochen (70 Prozent des kantonalen Ausbildungsziels)
+- c) Für 2027: 2'550 Wochen (75 Prozent des kantonalen Ausbildungsziels)
+- d) Für 2028: 2'720 Wochen (80 Prozent des kantonalen Ausbildungsziels)
 
-Das Departement des Innern überprüft die Höhe der Erfüllungsgrade periodisch anhand der Abweichung von den Ausbildungskapazitäten.
-3
+<sup>2</sup> Der Regierungsrat legt die Erfüllungsgrade für die Folgejahre fest.
 
-§ 8
-1
+<sup>3</sup> Das Departement des Innern überprüft die Höhe der Erfüllungsgrade periodisch anhand der Abweichung von den Ausbildungskapazitäten.
 
-4
+###### § 8 Berechnung des Steuerungsfaktors
 
-Berechnung des Steuerungsfaktors
+<sup>1</sup> Der Steuerungsfaktor beträgt 1.
 
-Der Steuerungsfaktor beträgt 1.
-
-Kanton Schaffhausen
-
-811.111
-
-Wenn die Summe der Ausbildungskapazitäten aller Einrichtungen in einem
-Kalenderjahr unterhalb des nach § 7 festgelegten Erfüllungsgrads liegt, wird
-der Steuerungsfaktor abweichend von Abs. 1 wie folgt berechnet:
-2
+<sup>2</sup> Wenn die Summe der Ausbildungskapazitäten aller Einrichtungen in einem Kalenderjahr unterhalb des nach § 7 festgelegten Erfüllungsgrads liegt, wird der Steuerungsfaktor abweichend von Abs. 1 wie folgt berechnet:
 
 Steuerungsfaktor = (Erfüllungsgrad in Wochen) / (Summe der Ausbildungskapazitäten aller Einrichtungen in Wochen)
-Der Steuerungsfaktor wird kaufmännisch auf drei Nachkommastellen gerundet.
-3
 
-§ 9
+<sup>3</sup> Der Steuerungsfaktor wird kaufmännisch auf drei Nachkommastellen gerundet.
 
-Geltungsbeginn des Vorgabewerts
+###### § 9 Geltungsbeginn des Vorgabewerts
 
-Der jeweilige Vorgabewert gilt ab Beginn des zweiten Kalenderjahres nach
-seiner Bekanntgabe.
-1
+<sup>1</sup> Der jeweilige Vorgabewert gilt ab Beginn des zweiten Kalenderjahres nach seiner Bekanntgabe.
 
-Abweichend von Abs. 1 gelten die Vorgabewerte für das Kalenderjahr 2025
-ab dem 1. Januar 2025 und für das Kalenderjahr 2026 ab dem 1. Januar 2026.
-2
+<sup>2</sup> Abweichend von Abs. 1 gelten die Vorgabewerte für das Kalenderjahr 2025 ab dem 1. Januar 2025 und für das Kalenderjahr 2026 ab dem 1. Januar 2026.
 
-§ 10
+###### § 10 Besondere Bestimmungen
 
-Besondere Bestimmungen
+<sup>1</sup> Beträgt die Ausbildungskapazität weniger als sechs Wochen für die Bildungsgänge gemäss Art. 1 Abs. 2 EG FAP, verfügt die betreffende Einrichtung über keine Ausbildungskapazitäten im Sinne des EG FAP.
 
-Beträgt die Ausbildungskapazität weniger als sechs Wochen für die Bildungsgänge gemäss Art. 1 Abs. 2 EG FAP, verfügt die betreffende Einrichtung über keine Ausbildungskapazitäten im Sinne des EG FAP.
-1
+<sup>2</sup> Abs. 1 gilt nicht für Einrichtungen mit mehr als 50 Prozent der Mit-arbeitenden mit Bildungsabschlüssen gemäss Art. 1 Abs. 2 EG FAP respektive Art. 8 GesBAV. Diese können in den ausbildenden Einrichtungen ihre Expertise auch tageweise einbringen, in vergleichbarem Umfang zu ihrem Vorgabewert.
 
-Abs. 1 gilt nicht für Einrichtungen mit mehr als 50 Prozent der Mit-arbeitenden mit Bildungsabschlüssen gemäss Art. 1 Abs. 2 EG FAP respektive Art. 8
-GesBAV. Diese können in den ausbildenden Einrichtungen ihre Expertise
-auch tageweise einbringen, in vergleichbarem Umfang zu ihrem Vorgabewert.
-2
+<sup>3</sup> Neu eröffnete Einrichtungen verfügen erst ab dem dritten Kalenderjahr ab Eröffnung über Ausbildungskapazitäten im Sinne des EG FAP.
 
-Neu eröffnete Einrichtungen verfügen erst ab dem dritten Kalenderjahr ab
-Eröffnung über Ausbildungskapazitäten im Sinne des EG FAP.
-3
+###### § 11 Berichterstattung der Einrichtungen
 
-§ 11
+<sup>1</sup> Einrichtungen nach Art. 3 Abs. 1 EG FAP erstatten dem Gesundheitsamt jährlich Bericht. Das Gesundheitsamt legt die Art und Weise der Berichterstattung fest.
 
-Berichterstattung der Einrichtungen
+<sup>2</sup> Es werden insbesondere die folgenden Informationen erhoben:
 
-Einrichtungen nach Art. 3 Abs. 1 EG FAP erstatten dem Gesundheitsamt
-jährlich Bericht. Das Gesundheitsamt legt die Art und Weise der Berichterstattung fest.
-1
+- a) Zur Erfüllung des eigenen Vorgabewerts selbst erbrachte Ausbildungsleistungen
+- b) Erbrachte Ausbildungsleistungen für Dritte
+- c) Erbrachte Ausbildungsleistungen durch Dritte
+- d) Anzahl VZÄ pro Bildungsabschluss
 
-2
+<sup>3</sup> Bei der Berichterstattung zur Ausbildungsleistung für die Bildungsgänge nach Art. 1 Abs. 2 EG FAP ist kaufmännisch auf volle Wochen zu runden.
 
-Es werden insbesondere die folgenden Informationen erhoben:
+<sup>4</sup> Das Gesundheitsamt kann auch Informationen über Berufsgruppen abfragen, für die keine Ausbildungsverpflichtung besteht.
 
-a)
-b)
-c)
+<sup>5</sup> Der Bericht ist bis zum 31. März des auf den Berichtszeitraum folgenden Kalenderjahres beim Gesundheitsamt einzureichen.
 
-Zur Erfüllung des eigenen Vorgabewerts selbst erbrachte Ausbildungsleistungen
-Erbrachte Ausbildungsleistungen für Dritte
-Erbrachte Ausbildungsleistungen durch Dritte
-5
+# 2 Unter- und Übererfüllung der Ausbildungsverpflichtung
 
-811.111
-d)
+###### § 12 Ersatzabgabe
 
-Kanton Schaffhausen
+<sup>1</sup> Ist die im jährlichen Bericht nach § 11 gemeldete Ausbildungsleistung kleiner als der nach § 4 berechnete Vorgabewert (Untererfüllung), ist eine Ersatzabgabe zu entrichten.
 
-Anzahl VZÄ pro Bildungsabschluss
+<sup>2</sup> Die Ersatzabgabe ist pro nicht erfüllter praktischer Ausbildungswoche geschuldet.
 
-Bei der Berichterstattung zur Ausbildungsleistung für die Bildungsgänge
-nach Art. 1 Abs. 2 EG FAP ist kaufmännisch auf volle Wochen zu runden.
-3
+<sup>3</sup> Die Ersatzabgabe ist nicht geschuldet, wenn die Differenz gemäss Abs. 1 zehn Prozent und weniger beträgt.
 
-Das Gesundheitsamt kann auch Informationen über Berufsgruppen abfragen, für die keine Ausbildungsverpflichtung besteht.
-4
+###### § 13 Verzicht und Reduktion
 
-Der Bericht ist bis zum 31. März des auf den Berichtszeitraum folgenden
-Kalenderjahres beim Gesundheitsamt einzureichen.
-5
+<sup>1</sup> Als begründete Fälle zur Ausnahme von der Ersatzabgabe im Sinne von Art. 8 Abs. 3 EG FAP gelten insbesondere:
 
-2 Unter- und Übererfüllung der Ausbildungsverpflichtung
-§ 12
+- a) Die auszubildende Person kündigt den Ausbildungsvertrag kurz vor Beginn der Ausbildung und es kann kein Ersatz gefunden werden
+- b) Die auszubildende Person bricht die Ausbildung ab
+- c) Die auszubildende Person besteht die erforderlichen Prüfungen nicht
+- d) Erhebliche Rekrutierungsbemühungen bleiben erfolglos
 
-Ersatzabgabe
+<sup>2</sup> Auf die Erhebung einer Ersatzabgabe wird nur dann vollständig verzichtet, wenn die ausbildende Einrichtung kein Mitverschulden an der Untererfüllung trifft.
 
-Ist die im jährlichen Bericht nach § 11 gemeldete Ausbildungsleistung kleiner als der nach § 4 berechnete Vorgabewert (Untererfüllung), ist eine
-Ersatzabgabe zu entrichten.
-1
+<sup>3</sup> Ein Gesuch um Verzicht auf die Erhebung von Ersatzgaben ist zeitgleich mit dem jährlichen Bericht nach § 11 einzureichen.
 
-Die Ersatzabgabe ist pro nicht erfüllter praktischer Ausbildungswoche geschuldet.
-2
+<sup>4</sup> Das Gesundheitsamt legt die Höhe der Ersatzabgabe durch Verfügung fest.
 
-Die Ersatzabgabe ist nicht geschuldet, wenn die Differenz gemäss Abs. 1
-zehn Prozent und weniger beträgt.
-3
+###### § 14 Übererfüllung der Ausbildungsverpflichtung
 
-§ 13
+<sup>1</sup> Ist die im jährlichen Bericht nach § 11 gemeldete Ausbildungsleistung höher als der nach § 4 berechnete Vorgabewert, liegt eine Übererfüllung vor.
 
-Verzicht und Reduktion
+<sup>2</sup> Die Ausrichtung der aus der Ersatzabgabe geäufneten Mittel an die übererfüllenden Einrichtungen erfolgt jährlich und nach Massgabe ihres prozentualen Anteils an der Übererfüllung aller Einrichtungen.
 
-Als begründete Fälle zur Ausnahme von der Ersatzabgabe im Sinne von
-Art. 8 Abs. 3 EG FAP gelten insbesondere:
-1
+<sup>3</sup> Der ausgerichtete Betrag pro übererfüllter Woche entspricht höchstens dem Betrag der Ersatzabgabe gemäss Art. 8 Abs. 2 EG FAP.
 
-a)
-b)
-c)
-d)
+<sup>4</sup> Das Gesundheitsamt legt die Höhe des Anspruchs durch Verfügung fest.
 
-Die auszubildende Person kündigt den Ausbildungsvertrag kurz vor
-Beginn der Ausbildung und es kann kein Ersatz gefunden werden
-Die auszubildende Person bricht die Ausbildung ab
-Die auszubildende Person besteht die erforderlichen Prüfungen nicht
-Erhebliche Rekrutierungsbemühungen bleiben erfolglos
+###### § 15 Überschuss aus der Ersatzabgabe
 
-Auf die Erhebung einer Ersatzabgabe wird nur dann vollständig verzichtet,
-wenn die ausbildende Einrichtung kein Mitverschulden an der Untererfüllung
-trifft.
-2
+<sup>1</sup> Allfällige Überschüsse aus der Ersatzabgabe sind auf das Folgejahr vorzutragen.
 
-Ein Gesuch um Verzicht auf die Erhebung von Ersatzgaben ist zeitgleich
-mit dem jährlichen Bericht nach § 11 einzureichen.
-3
+<sup>2</sup> Mit Ablauf der Geltungsdauer des EG FAP ist ein allfälliger Überschuss für Massnahmen oder Projekte zur Förderung der Ausbildungstätigkeit im Bereich der Pflege einzusetzen.
 
-Das Gesundheitsamt legt die Höhe der Ersatzabgabe durch Verfügung
-fest.
-4
+# 3 Beiträge an die praktische Ausbildung
 
-6
+###### § 16 Geltendmachung von Bundesbeiträgen an die praktische Ausbildung
 
-Kanton Schaffhausen
-§ 14
+<sup>1</sup> Das Gesundheitsamt ist zuständig für die Geltendmachung von Bundesbeiträgen für Massnahmen gemäss Art. 6 und Art. 7 EG FAP.
 
-811.111
+###### § 17 Beiträge an die Kosten der praktischen Ausbildung
 
-Übererfüllung der Ausbildungsverpflichtung
+<sup>1</sup> Der Pauschalbetrag nach Art. 6 Abs. 1 EG FAP beträgt Fr. 450.-- pro praktischer Ausbildungswoche und auszubildender Person.
 
-Ist die im jährlichen Bericht nach § 11 gemeldete Ausbildungsleistung höher als der nach § 4 berechnete Vorgabewert, liegt eine Übererfüllung vor.
-1
+<sup>2</sup> Das Gesundheitsamt gewährt die Beiträge jährlich und nach Massgabe des Berichts nach § 11 für das zurückliegende Kalenderjahr.
 
-Die Ausrichtung der aus der Ersatzabgabe geäufneten Mittel an die übererfüllenden Einrichtungen erfolgt jährlich und nach Massgabe ihres prozentualen Anteils an der Übererfüllung aller Einrichtungen.
-2
+###### § 18 Beiträge an Massnahmen zur Erhöhung der Qualität und/oder der Ausbildungskapazität sowie für innovative Projekte
 
-Der ausgerichtete Betrag pro übererfüllter Woche entspricht höchstens
-dem Betrag der Ersatzabgabe gemäss Art. 8 Abs. 2 EG FAP.
-3
+<sup>1</sup> Das Gesundheitsamt kann im Rahmen der verfügbaren Mittel Beiträge im Sinne von Art. 7 EG FAP an Einrichtungen oder an Zusammenschlüsse von Einrichtungen entrichten.
 
-4
+<sup>2</sup> Gesuche nach Art. 7 EG FAP sind schriftlich beim Gesundheitsamt einzureichen. Sie beinhalten einen Beschrieb der geplanten Massnahmen, insbesondere:
 
-Das Gesundheitsamt legt die Höhe des Anspruchs durch Verfügung fest.
+- a) Art und Umfang der Massnahme
+- b) Erwartete Kosten
+- c) Geplante Dauer
+- d) Erwartete Wirkung
 
-§ 15
+<sup>3</sup> Dem Gesundheitsamt ist nach Abschluss der Massnahme unaufgefordert innert einer Frist von zwei Monaten ein schriftlicher Tätigkeitsbericht mit Angabe der effektiven Kosten einzureichen. Erstreckt sich diese über mehrere Jahre, ist ein jährlicher Tätigkeitsbericht einzureichen.
 
-Überschuss aus der Ersatzabgabe
+<sup>4</sup> Die Gesuche werden grundsätzlich in der Reihenfolge ihres Eingangs berücksichtigt.
 
-Allfällige Überschüsse aus der Ersatzabgabe sind auf das Folgejahr vorzutragen.
-1
+<sup>5</sup> Das Gesundheitsamt kann einen Teil der zur Verfügung stehenden Mittel für eine bestimmte Kategorie von Massnahmen oder für Einzelprojekte reservieren.
 
-Mit Ablauf der Geltungsdauer des EG FAP ist ein allfälliger Überschuss für
-Massnahmen oder Projekte zur Förderung der Ausbildungstätigkeit im Bereich der Pflege einzusetzen.
-2
+# 4 Beiträge an Höhere Fachschulen
 
-3 Beiträge an die praktische Ausbildung
-§ 16
+###### § 19 Geltendmachung von Bundesbeiträgen für Höhere Fachschulen
 
-Geltendmachung von Bundesbeiträgen an die praktische Ausbildung
+<sup>1</sup> Die Dienststelle Berufsbildung und Berufsberatung ist zuständig für die Geltendmachung von Bundesbeiträgen für Massnahmen nach Art. 10 EG FAP. Sie orientiert sich an den Anforderungen des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) im Sinne von Art. 9 FAP.
 
-Das Gesundheitsamt ist zuständig für die Geltendmachung von Bundesbeiträgen für Massnahmen gemäss Art. 6 und Art. 7 EG FAP.
-1
+<sup>2</sup> Sie kann diese Aufgabe an das Berufsbildungszentrum des Kantons Schaffhausen (BBZ) und die dort angegliederte Höhere Fachschule delegieren, jedoch nicht an private Bildungsanbieter.
 
-§ 17
+###### § 20 Berichterstattung der Bildungsinstitutionen
 
-Beiträge an die Kosten der praktischen Ausbildung
+<sup>1</sup> Die Bildungsinstitutionen im Sinne von Art. 10 EG FAP erstatten der Dienststelle Berufsbildung und Berufsberatung jährlich schriftlich Bericht.
 
-Der Pauschalbetrag nach Art. 6 Abs. 1 EG FAP beträgt Fr. 450.-- pro praktischer Ausbildungswoche und auszubildender Person.
-1
+<sup>2</sup> Der Bericht enthält Informationen über den Fortgang der Massnahmen bzw. Grad der Zielerreichung anhand der im Gesuch festgelegten Indikatoren sowie über die eingesetzten Mittel im vergangenen Studienjahr (August bis Juli).
 
-Das Gesundheitsamt gewährt die Beiträge jährlich und nach Massgabe
-des Berichts nach § 11 für das zurückliegende Kalenderjahr.
-2
+<sup>3</sup> Die Einreichung des Berichts erfolgt jeweils bis Ende August.
 
-7
+<sup>4</sup> Mit Abschluss der Gesamtmassnahmen ist ein Abschlussbericht über den gesamten Tätigkeitszeitraum zu erstellen.
 
-811.111
-§ 18
+# 5 Ausbildungsbeiträge
 
-Kanton Schaffhausen
-Beiträge an Massnahmen zur Erhöhung der Qualität und/oder
-der Ausbildungskapazität sowie für innovative Projekte
+###### § 21 Geltendmachung von Bundesbeiträgen für Ausbildungsbeiträge
 
-Das Gesundheitsamt kann im Rahmen der verfügbaren Mittel Beiträge im
-Sinne von Art. 7 EG FAP an Einrichtungen oder an Zusammenschlüsse von
-Einrichtungen entrichten.
-1
+<sup>1</sup> Das Gesundheitsamt ist zuständig für die Geltendmachung von Bundesbeiträgen für Massnahmen gemäss Art. 12 EG FAP.
 
-Gesuche nach Art. 7 EG FAP sind schriftlich beim Gesundheitsamt einzureichen. Sie beinhalten einen Beschrieb der geplanten Massnahmen, insbesondere:
-2
+###### § 22 Beitragsberechtigung
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Beitragsberechtigt für Ausbildungsbeiträge im Sinne des EG FAP sind Personen, die ergänzend zu den Voraussetzungen gemäss Art. 12 EG FAP mindestens eine der folgenden Voraussetzungen erfüllen:
 
-Art und Umfang der Massnahme
-Erwartete Kosten
-Geplante Dauer
-Erwartete Wirkung
+- a) Die gesuchstellende Person hat das 25. Lebensjahr vollendet, oder
+- b) es besteht eine Unterhaltspflicht gegenüber Kindern
 
-Dem Gesundheitsamt ist nach Abschluss der Massnahme unaufgefordert
-innert einer Frist von zwei Monaten ein schriftlicher Tätigkeitsbericht mit Angabe der effektiven Kosten einzureichen. Erstreckt sich diese über mehrere
-Jahre, ist ein jährlicher Tätigkeitsbericht einzureichen.
-3
+<sup>2</sup> Die Beitragsberechtigung beginnt mit Aufnahme der Ausbildung.
 
-Die Gesuche werden grundsätzlich in der Reihenfolge ihres Eingangs berücksichtigt.
-4
+<sup>3</sup> Die Beitragsberechtigung erlöscht mit Abschluss der Ausbildung, spätestens jedoch zwei Semester nach Ablauf der Regelstudiendauer.
 
-Das Gesundheitsamt kann einen Teil der zur Verfügung stehenden Mittel
-für eine bestimmte Kategorie von Massnahmen oder für Einzelprojekte reservieren.
-5
+###### § 23 Beitragshöhe
 
-4 Beiträge an Höhere Fachschulen
-§ 19
+<sup>1</sup> Der Beitrag im Sinne Art. 12 EG FAP beträgt:
 
-Geltendmachung von Bundesbeiträgen für Höhere Fachschulen
+- a) Fr. 1'000.-- pro Monat für Personen, die das 25. Lebensjahr vollendet haben
+- b) Fr. 1'200.-- pro Monat für Personen, die das 30. Lebensjahr vollendet haben
 
-Die Dienststelle Berufsbildung und Berufsberatung ist zuständig für die
-Geltendmachung von Bundesbeiträgen für Massnahmen nach Art. 10 EG
-FAP. Sie orientiert sich an den Anforderungen des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) im Sinne von Art. 9 FAP.
-1
+<sup>2</sup> Für Personen, die das 25. Lebensjahr noch nicht vollendet haben aber unterhaltspflichtig sind gegenüber Kindern, gelten die gleichen Beiträge wie für Personen, die das 25. Lebensjahr vollendet haben.
 
-Sie kann diese Aufgabe an das Berufsbildungszentrum des Kantons
-Schaffhausen (BBZ) und die dort angegliederte Höhere Fachschule delegieren, jedoch nicht an private Bildungsanbieter.
-2
+<sup>3</sup> Pro Kind, für das eine Unterhaltspflicht besteht, werden zusätzlich Fr. 500.-- pro Monat entrichtet.
 
-8
+###### § 24 Gesuchseinreichung
 
-Kanton Schaffhausen
-§ 20
+<sup>1</sup> Die Dienststelle Berufsbildung und Berufsberatung ist zuständig für die Gewährung von Ausbildungsbeiträgen.
 
-811.111
+<sup>2</sup> Das Gesuch um Ausbildungsbeiträge ist einmalig einzureichen. Nachträglich entstehende Unterhaltspflichten gegenüber Kindern können nachgemeldet werden.
 
-Berichterstattung der Bildungsinstitutionen
+<sup>3</sup> Das Gesuch ist innert 60 Tagen nach Beginn des Semesters einzureichen, ab welchem die Beiträge geltend gemacht werden sollen. Danach erlischt die Beitragsberechtigung für das laufende Semester. Entsteht die Anspruchsberechtigung erst während des laufenden Semesters, beginnt die Frist erst ab dem Zeitpunkt ihres Entstehens.
 
-Die Bildungsinstitutionen im Sinne von Art. 10 EG FAP erstatten der
-Dienststelle Berufsbildung und Berufsberatung jährlich schriftlich Bericht.
-1
+<sup>4</sup> Das erstmalige Gesuch kann rückwirkend auf den Zeitpunkt des Inkrafttretens des EG FAP gestellt werden, sofern sich die gesuchstellende Person zu diesem Zeitpunkt bereits in der Ausbildung befand und das Gesuch innert 60 Tagen ab Beginn des auf die Inkraftsetzung folgenden Semesters gestellt wird.
 
-Der Bericht enthält Informationen über den Fortgang der Massnahmen
-bzw. Grad der Zielerreichung anhand der im Gesuch festgelegten Indikatoren sowie über die eingesetzten Mittel im vergangenen Studienjahr (August
-bis Juli).
-2
+<sup>5</sup> Dem Gesuch sind beizulegen:
 
-3
+- a) Identitätsnachweis
+- b) Nachweis über Ausbildungsbeginn und voraussichtliches Ausbildungsende
+- c) Nachweis über Unterhaltspflichten gegenüber Kindern
+- d) Bei einem Wohnsitz im Ausland zusätzlich einen Ausbildungsvertrag beziehungsweise Arbeitsvertrag mit einer im Kanton gelegenen Einrichtung
 
-Die Einreichung des Berichts erfolgt jeweils bis Ende August.
+<sup>6</sup> Die zuständige Dienststelle legt den Anspruch durch Verfügung fest.
 
-Mit Abschluss der Gesamtmassnahmen ist ein Abschlussbericht über den
-gesamten Tätigkeitszeitraum zu erstellen.
-4
+###### § 25 Auszahlung der Ausbildungsbeiträge
 
-5 Ausbildungsbeiträge
-§ 21
+<sup>1</sup> Die Auszahlung der Ausbildungsbeiträge erfolgt monatlich.
 
-Geltendmachung von Bundesbeiträgen für Ausbildungsbeiträge
+###### § 26 Rückzahlungsverpflichtung
 
-Das Gesundheitsamt ist zuständig für die Geltendmachung von Bundesbeiträgen für Massnahmen gemäss Art. 12 EG FAP.
-1
+<sup>1</sup> Rückforderungen des Kantons gemäss Art. 15 EG FAP werden pro Kalendermonat berechnet.
 
-§ 22
+<sup>2</sup> Die Rückzahlungspflicht beginnt ab dem Monat, der auf den Zeitpunkt des Erlöschens der Beitragsberechtigung folgt.
 
-Beitragsberechtigung
+Abl. 27.08.2024, S. 10 / Abl. 25.10.2024, S. 13
 
-Beitragsberechtigt für Ausbildungsbeiträge im Sinne des EG FAP sind Personen, die ergänzend zu den Voraussetzungen gemäss Art. 12 EG FAP
-mindestens eine der folgenden Voraussetzungen erfüllen:
-1
+# Änderungstabelle - Nach Beschluss
 
-a)
-b)
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.08.2024 | 01.01.2025 | Erlass | Erstfassung | Abl. 27.08.2024, S. 10 / Abl. 25.10.2024, S. 13 |
+| 05.08.2025 | 15.08.2025 | § 5 Abs. 1 | geändert | 2025-12 |
+| 05.08.2025 | 15.08.2025 | § 6 Abs. 5 | geändert | 2025-12 |
+| 05.08.2025 | 15.08.2025 | § 6 Abs. 6 | eingefügt | 2025-12 |
 
-Die gesuchstellende Person hat das 25. Lebensjahr vollendet, oder
-es besteht eine Unterhaltspflicht gegenüber Kindern
+# Änderungstabelle - Nach Artikel
 
-Die Beitragsberechtigung beginnt mit Aufnahme der Ausbildung.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.08.2024 | 01.01.2025 | Erstfassung | Abl. 27.08.2024, S. 10 / Abl. 25.10.2024, S. 13 |
+| § 5 Abs. 1 | 05.08.2025 | 15.08.2025 | geändert | 2025-12 |
+| § 6 Abs. 5 | 05.08.2025 | 15.08.2025 | geändert | 2025-12 |
+| § 6 Abs. 6 | 05.08.2025 | 15.08.2025 | eingefügt | 2025-12 |
 
-Die Beitragsberechtigung erlöscht mit Abschluss der Ausbildung, spätestens jedoch zwei Semester nach Ablauf der Regelstudiendauer.
-3
-
-§ 23
-1
-
-Beitragshöhe
-
-Der Beitrag im Sinne Art. 12 EG FAP beträgt:
-
-a)
-b)
-
-Fr. 1'000.-- pro Monat für Personen, die das 25. Lebensjahr vollendet
-haben
-Fr. 1'200.-- pro Monat für Personen, die das 30. Lebensjahr vollendet
-haben
-9
-
-811.111
-
-Kanton Schaffhausen
-
-Für Personen, die das 25. Lebensjahr noch nicht vollendet haben aber unterhaltspflichtig sind gegenüber Kindern, gelten die gleichen Beiträge wie für
-Personen, die das 25. Lebensjahr vollendet haben.
-2
-
-Pro Kind, für das eine Unterhaltspflicht besteht, werden zusätzlich Fr.
-500.-- pro Monat entrichtet.
-3
-
-§ 24
-
-Gesuchseinreichung
-
-Die Dienststelle Berufsbildung und Berufsberatung ist zuständig für die
-Gewährung von Ausbildungsbeiträgen.
-1
-
-Das Gesuch um Ausbildungsbeiträge ist einmalig einzureichen. Nachträglich entstehende Unterhaltspflichten gegenüber Kindern können nachgemeldet werden.
-2
-
-Das Gesuch ist innert 60 Tagen nach Beginn des Semesters einzureichen,
-ab welchem die Beiträge geltend gemacht werden sollen. Danach erlischt
-die Beitragsberechtigung für das laufende Semester. Entsteht die Anspruchsberechtigung erst während des laufenden Semesters, beginnt die
-Frist erst ab dem Zeitpunkt ihres Entstehens.
-3
-
-Das erstmalige Gesuch kann rückwirkend auf den Zeitpunkt des Inkrafttretens des EG FAP gestellt werden, sofern sich die gesuchstellende Person
-zu diesem Zeitpunkt bereits in der Ausbildung befand und das Gesuch innert
-60 Tagen ab Beginn des auf die Inkraftsetzung folgenden Semesters gestellt
-wird.
-4
-
-5
-
-Dem Gesuch sind beizulegen:
-
-a)
-b)
-c)
-d)
-
-6
-
-Die zuständige Dienststelle legt den Anspruch durch Verfügung fest.
-
-§ 25
-1
-
-10
-
-Identitätsnachweis
-Nachweis über Ausbildungsbeginn und voraussichtliches Ausbildungsende
-Nachweis über Unterhaltspflichten gegenüber Kindern
-Bei einem Wohnsitz im Ausland zusätzlich einen Ausbildungsvertrag
-beziehungsweise Arbeitsvertrag mit einer im Kanton gelegenen Einrichtung
-
-Auszahlung der Ausbildungsbeiträge
-
-Die Auszahlung der Ausbildungsbeiträge erfolgt monatlich.
-
-Kanton Schaffhausen
-§ 26
-
-811.111
-
-Rückzahlungsverpflichtung
-
-Rückforderungen des Kantons gemäss Art. 15 EG FAP werden pro Kalendermonat berechnet.
-1
-
-Die Rückzahlungspflicht beginnt ab dem Monat, der auf den Zeitpunkt des
-Erlöschens der Beitragsberechtigung folgt.
-2
-
-11
-
-811.111
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss Inkrafttreten Element Änderung
-27.08.2024 01.01.2025
-
-12
-
-Erlass
-
-Fundstelle
-
-Erstfassung Abl. 27.08.2024, S. 10 / Abl. 25.10.2024, S.
-13
-
-811.111
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element Beschluss Inkrafttreten Änderung
-Erlass
-
-27.08.2024 01.01.2025
-
-Fundstelle
-
-Erstfassung Abl. 27.08.2024, S. 10 / Abl. 25.10.2024, S.
-13
-
-13
+[^1]: SR 811.22.
+[^2]: SR 832.10.
+[^3]: SR 811.214.
+[^4]: SR 832.112.31.
