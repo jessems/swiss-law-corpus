@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "fr"
-version: "2025-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/8213/show_as_json"
+version: "2025-08-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/8719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'enseignement secondaire supérieur
 
 (LESS)
 
-du 11.12.2018 (version entrée en vigueur le 01.08.2025)
+du 11.12.2018 (version entrée en vigueur le 15.08.2025)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -136,7 +136,7 @@ Décrète:
 
 <sup>1</sup> La formation commerciale en école à plein temps a pour but d'offrir une formation professionnelle commerciale et de préparer aux études tertiaires dans ce domaine.
 
-<sup>2</sup> Moyennant notamment l'accomplissement d'un stage de longue durée, elle conduit au certificat fédéral de capacité et au certificat fédéral de maturité professionnelle, au sens de la loi fédérale sur la formation professionnelle.
+<sup>2</sup> Moyennant notamment l'accomplissement d'un stage de longue durée, elle conduit au certificat fédéral de capacité et au certificat fédéral de maturité professionnelle, au sens de la loi fédérale sur la formation professionnelle[^2].
 
 <sup>3</sup> Le Conseil d'Etat détermine les écoles du degré secondaire supérieur où se font ces études et règle la formation commerciale en école à plein temps.
 
@@ -144,9 +144,9 @@ Décrète:
 
 <sup>1</sup> La formation en école de culture générale a pour but de préparer à une formation dans une école supérieure, dans une haute école spécialisée, dans une haute école pédagogique ou au cursus de formation à l'enseignement primaire à l'Université de Fribourg.
 
-<sup>2</sup> Cette formation conduit au certificat de culture générale ainsi qu'au certificat de maturité spécialisée.
+<sup>2</sup> Cette formation conduit au certificat d'école de culture générale ainsi qu'au certificat de maturité spécialisée.
 
-<sup>3</sup> Le Conseil d'Etat détermine les sites des écoles de culture générale ainsi que les domaines professionnels dans lesquels un certificat de culture générale ou un certificat de maturité spécialisée peuvent être proposés et règle la formation en école de culture générale.
+<sup>3</sup> Le Conseil d'Etat détermine les sites des écoles de culture générale ainsi que les domaines professionnels dans lesquels un certificat d'école de culture générale ou un certificat de maturité spécialisée peuvent être proposés et règle la formation en école de culture générale.
 
 ###### Art. 13 Voies de formation complémentaire
 
@@ -198,7 +198,7 @@ Décrète:
 
 <sup>1</sup> Le directeur ou la directrice spécifie, sur la proposition des conférences de branche, les moyens d'enseignement autorisés.
 
-<sup>2</sup> Exceptionnellement, le service compétent pour le degré secondaire supérieur[^2] (ci-après: le Service) peut, en collaboration avec la conférence des directeurs et directrices des écoles du degré secondaire supérieur, déterminer pour certaines branches des moyens d'enseignement.
+<sup>2</sup> Exceptionnellement, le service compétent pour le degré secondaire supérieur[^3] (ci-après: le Service) peut, en collaboration avec la conférence des directeurs et directrices des écoles du degré secondaire supérieur, déterminer pour certaines branches des moyens d'enseignement.
 
 ###### Art. 20 Maintien et développement de la qualité
 
@@ -355,7 +355,7 @@ Décrète:
 
 ###### Art. 41 Prévention
 
-<sup>1</sup> Le corps enseignant et le conseil de direction de chaque école, en collaboration avec les parents, sensibilisent les élèves notamment à la prévention en matière de santé et contre les comportements nocifs, en particulier les toxicomanies et la violence contre soi-même ou autrui, ainsi qu'au problème de l'endettement et aux obligations publiques et administratives, selon des programmes établis et mis à jour par la Direction, en collaboration avec la Direction chargée de la promotion de la santé et de la prévention[^3].
+<sup>1</sup> Le corps enseignant et le conseil de direction de chaque école, en collaboration avec les parents, sensibilisent les élèves notamment à la prévention en matière de santé et contre les comportements nocifs, en particulier les toxicomanies et la violence contre soi-même ou autrui, ainsi qu'au problème de l'endettement et aux obligations publiques et administratives, selon des programmes établis et mis à jour par la Direction, en collaboration avec la Direction chargée de la promotion de la santé et de la prévention[^4].
 
 <sup>2</sup> Le conseil de direction, en collaboration avec les services cantonaux compétents, veille à ce que les locaux scolaires soient entretenus de façon appropriée et soient conformes aux normes usuelles en matière de sécurité, d'hygiène et d'ergonomie.
 
@@ -371,9 +371,9 @@ Décrète:
 
 <sup>3</sup> L'utilisation du numéro AVS (NAVS13) est réservée à l'identification des personnes, notamment en lien avec la plate-forme informatique cantonale contenant les données des registres des habitants, ainsi qu'à la transmission des données requises par le système d'information statistique suisse.
 
-<sup>3a</sup> Le numéro AVS (NAVS 13) peut également être transmis à des fins d'identification à la Fédération des services d'identité de l'espace suisse de formation mandatée par la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP). Le Conseil d'Etat édicte les dispositions d'exécution nécessaires.
+<sup>3a</sup> Le numéro AVS (NAVS 13) peut également être transmis à des fins d'identification à la Fédération des services d'identité de l'espace suisse de formation mandatée par la Conférence suisse des directrices et directeurs cantonaux de l'instruction publique (CDIP). Le Conseil d'Etat édicte les dispositions d'exécution nécessaires.
 
-<sup>4</sup> Les données personnelles peuvent être rendues accessibles au moyen d'une procédure d'appel électronique au sens de l'article 14 al. 4 de la loi du 12 octobre 2023 sur la protection des données. Le Conseil d'Etat en fixe les modalités d'application.
+<sup>4</sup> Les données personnelles peuvent être rendues accessibles au moyen d'une procédure d'appel électronique au sens de l'article 14 al. 4 de la loi du 12 octobre 2023 sur la protection des données[^5]. Le Conseil d'Etat en fixe les modalités d'application.
 
 ###### Art. 44 Sanctions disciplinaires
 
@@ -409,7 +409,7 @@ Décrète:
 
 <sup>1</sup> Les enseignants et enseignantes sont soumis à la législation sur le personnel de l'Etat dans la mesure où la présente loi ne fixe pas de prescriptions particulières.
 
-<sup>2</sup> Ils doivent être titulaires du diplôme d'enseignement du degré secondaire supérieur reconnu par la Conférence suisse des directeurs cantonaux de l'instruction publique (ci-après: CDIP), qui les qualifie pour enseigner les branches qui leur sont attribuées. D'autres exigences découlant du droit supérieur demeurent réservées. La Direction peut prévoir des exceptions, en particulier pour les remplacements.
+<sup>2</sup> Ils doivent être titulaires du diplôme d'enseignement du degré secondaire supérieur reconnu par la Conférence suisse des directrices et directeurs cantonaux de l'instruction publique (ci-après: CDIP), qui les qualifie pour enseigner les branches qui leur sont attribuées. D'autres exigences découlant du droit supérieur demeurent réservées. La Direction peut prévoir des exceptions, en particulier pour les remplacements.
 
 <sup>3</sup> A titre exceptionnel, en cas de pénurie notamment, la Direction décide de la reconnaissance de formations ne correspondant pas aux conditions de l'alinéa 2 et des droits et obligations que confère cette reconnaissance.
 
@@ -427,7 +427,7 @@ Décrète:
 
 <sup>3</sup> Le retrait de l'autorisation d'enseigner peut être communiqué à la CDIP, en vue d'une inscription sur la liste intercantonale des enseignants et enseignantes auxquels a été retiré le droit d'enseigner.
 
-<sup>4</sup> La procédure d'inscription et de radiation, la voie de droit et l'accès à la liste sont réglés par l'Accord intercantonal sur la reconnaissance des diplômes de fin d'études.
+<sup>4</sup> La procédure d'inscription et de radiation, la voie de droit et l'accès à la liste sont réglés par l'Accord intercantonal sur la reconnaissance des diplômes de fin d'études[^6].
 
 ###### Art. 50 Associations professionnelles
 
@@ -625,7 +625,7 @@ Décrète:
 
 ###### Art. 73 Orientation scolaire et professionnelle
 
-<sup>1</sup> Le service chargé de l'orientation scolaire et professionnelle[^4] conseille les élèves et leurs parents, conformément à la législation spéciale.
+<sup>1</sup> Le service chargé de l'orientation scolaire et professionnelle[^7] conseille les élèves et leurs parents, conformément à la législation spéciale.
 
 ###### Art. 74 Autres services de conseil
 
@@ -737,7 +737,7 @@ Décrète:
 
 <sup>1</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
 
-<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^5]
+<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^8]
 
 2018_121
 
@@ -750,6 +750,8 @@ Décrète:
 | 29.06.2023 | Art. 12 al. 1 | modifié | 01.08.2025 | 2023_059 |
 | 12.10.2023 | Art. 43 al. 3a | introduit | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. 43 al. 4 | modifié | 01.01.2024 | 2023_087 |
+| 06.08.2025 | Art. 12 al. 2 | modifié | 15.08.2025 | 2025_059 |
+| 06.08.2025 | Art. 12 al. 3 | modifié | 15.08.2025 | 2025_059 |
 
 # Tableau des modifications – Par article
 
@@ -757,12 +759,17 @@ Décrète:
 |---|---|---|---|---|
 | Acte | acte de base | 11.12.2018 | 01.08.2019 | 2018_121 |
 | Art. 12 al. 1 | modifié | 29.06.2023 | 01.08.2025 | 2023_059 |
+| Art. 12 al. 2 | modifié | 06.08.2025 | 15.08.2025 | 2025_059 |
+| Art. 12 al. 3 | modifié | 06.08.2025 | 15.08.2025 | 2025_059 |
 | Art. 34 al. 1 | modifié | 15.12.2020 | 01.08.2020 | 2020_191 |
 | Art. 43 al. 3a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 43 al. 4 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 
 [^1]: Actuellement: Direction de la formation et des affaires culturelles.
-[^2]: Actuellement: Service de l'enseignement secondaire du deuxième degré.
-[^3]: Actuellement: Direction de la santé et des affaires sociales.
-[^4]: Actuellement: Service de l'orientation professionnelle et de la formation des adultes.
-[^5]: Date d'entrée en vigueur: 1<sup>er</sup> août 2019 (ACE 28.01.2019).
+[^2]: RS 412.10
+[^3]: Actuellement: Service de l'enseignement secondaire du deuxième degré.
+[^4]: Actuellement: Direction de la santé et des affaires sociales.
+[^5]: RSF 17.1
+[^6]: RSF 410.4
+[^7]: Actuellement: Service de l'orientation professionnelle et de la formation des adultes.
+[^8]: Date d'entrée en vigueur: 1<sup>er</sup> août 2019 (ACE 28.01.2019).
