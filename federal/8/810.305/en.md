@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Ordinance of 20 September 2013 on Clinical Trials in Human Research (Clinical Trials Ordinance, ClinO)"
 short: "ClinO"
 lang: "en"
-version: "2025-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250520/en/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250520-en-xml.xml"
+version: "2025-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250815/en/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250815-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Clinical Trials <br>with the exception of <br>Clinical Trials of
 
 (Clinical Trials Ordinance, ClinO)
 
-of 20 September 2013 (Status as of 20 May 2025)
+of 20 September 2013 (Last amended on 15 August 2025)
 
 The Swiss Federal Council,
 
@@ -719,7 +719,7 @@ If adverse events occur in the course of a Category B clinical trial, they must 
 
 <sup>1</sup> If, in the course of a clinical trial, serious adverse events occur in participants, the investigator must document these in a standardised manner and report them to the sponsor within 24 hours after they become known. Events which are not to be reported according to the protocol are exempted.
 
-<sup>2</sup> and<sup>3</sup> …<sup>[^92]</sup>
+<sup>2 and<sup>3</sup></sup> …<sup>[^92]</sup>
 
 <sup>4</sup> The definition of serious adverse events is governed by the rules of Good Clinical Practice as specified in Annex 1 number 2.
 
@@ -1118,7 +1118,7 @@ The applicable guidelines are the code of conduct for scientific integrity, issu
 
 The applicable rules of Good Clinical Practice are:
 
-- 1. for clinical trials of medicinal products and transplant products: the Guideline for Good Clinical Practice issued by the International Conference on Harmonisation, in the version dated 9 November 2016[^163] (ICH Guideline);
+- 1. for clinical trials of medicinal products and transplant products: the Guideline for Good Clinical Practice issued by the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use, in the version dated 6 January 2025[^163] (ICH-GCP E6 [R3] Guideline);
 - 2. for clinical trials of products under Article 2*a* paragraph 2 TPA: Annexes VIII and X to Directive 93/42/EEC[^164] and Annexes 6 and 7 to Directive 90/385/EEC[^165] and the requirements specified in EN ISO 14155:2011[^166]. The definition of serious adverse events in accordance with Article 42 is based on the Guidelines on Medical Devices (MEDDEV 2.7/3) of May 2015[^167];
 - 3. for clinical trials as specified in Chapters 3 and 4: the ICH Guideline *mutatis mutandis*.
 
@@ -1543,7 +1543,7 @@ The following ordinances are amended as follows:
 [^160]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 322).
 [^161]: Repealed by No I of the O of 7 June 2024, with effect from 1 Nov. 2024 (AS 2024 322).
 [^162]: www.akademien-schweiz.ch > Publikationen > Weitere Publikationen
-[^163]: This Guideline can be consulted free of charge at the Federal Office of Public Health, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen or at: www.clinicaltrials.gov > Work products > ICH Guidelines > Efficacy Guidelines.
+[^163]: This Guideline can be accessed online at: www.ich.org > Work products > ICH Guidelines > Efficacy Guidelines > E6 (R3) Good Clinical Practice ..
 [^164]: Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169, 12.7.1993, p. 1; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
 [^165]: Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of the Member States relating to active implantable medical devices, OJ L 189, 20.7.1990, p. 17; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
 [^166]: This standard can be consulted free of charge at the Federal Office of Public Health, CH‑3003 Bern and at the Swiss Agency for Therapeutic Products, CH-3003 Bern. It can also be purchased from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch .

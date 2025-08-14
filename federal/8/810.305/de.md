@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Verordnung vom 20. September 2013 über klinische Versuche mit Ausnahme klinischer Versuche mit Medizinprodukten (Verordnung über klinische Versuche; KlinV)"
 short: "KlinV"
 lang: "de"
-version: "2025-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250520/de/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250520-de-xml-2.xml"
+version: "2025-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250815/de/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250815-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über klinische Versuche <br>mit Ausnahme klinischer Versuche mit
 
 (Verordnung über klinische Versuche; KlinV)
 
-vom 20. September 2013 (Stand am 20. Mai 2025)
+vom 20. September 2013 (Stand am 15. August 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1116,7 +1116,7 @@ Anwendbar ist der Kodex zur wissenschaftlichen Integrität der Akademien der Wis
 
 Als Regeln der Guten Klinischen Praxis sind anwendbar:
 
-- 1. bei klinischen Versuchen mit Arzneimitteln und Transplantatprodukten: die Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 9. November 2016<sup>[^163]</sup> (ICH-Leitlinie);
+- 1. bei klinischen Versuchen mit Arzneimitteln und Transplantatprodukten: die Leitlinie der Guten Klinischen Praxis des Internationalen Rates zur Harmonisierung der technischen Anforderungen an Humanarzneimittel in der Fassung vom 6. Januar 2025[^163] (ICH GCP E6 [R3] Leitlinie);
 - 2. bei klinischen Versuchen mit Produkten nach Art. 2*a* Absatz 2 HMG: die Anhänge VIII und X der Richtlinie 93/42/EWG[^164] sowie die Anhänge 6 und 7 der Richtlinie 90/385/EWG[^165] und die Konkretisierung durch die Norm EN ISO 14155: 2011[^166]. Die Definition des *Serious Adverse Event* nach Artikel 42 richtet sich nach den *Guidelines on Medical Devices* (MEDDEV 2.7/3) vom Mai 2015[^167];
 - 3. bei klinischen Versuchen nach dem 3. und 4. Kapitel sinngemäss die ICH-Leitlinie.
 
@@ -1541,7 +1541,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^160]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^161]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
 [^162]: www.akademien-schweiz.ch > Publikationen > Weitere Publikationen
-[^163]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen sowie unter: www.clinicaltrials.gov > Work products > ICH Guidelines > Efficacy Guidelines.
+[^163]: Der Text der Leitlinie kann kostenlos abgerufen werden unter: www.ich.org > Work products > ICH Guidelines > Efficacy Guidelines > E6 (R3) Good Clinical Practice .
 [^164]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
 [^165]: Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
 [^166]: Diese Norm kann beim Bundesamt für Gesundheit, 3003 Bern, sowie bei der Swissmedic, 3003 Bern, kostenlos eingesehen werden. Sie kann zudem gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
