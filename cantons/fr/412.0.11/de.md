@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "de"
-version: "2025-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/8227/show_as_json"
+version: "2025-08-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/8720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Mittelschulunterricht
 
 (MSR)
 
-vom 26.05.2021 (Fassung in Kraft getreten am 01.08.2025)
+vom 26.05.2021 (Fassung in Kraft getreten am 15.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Dieses Reglement enthält die allgemeinen Ausführungsbestimmungen zum Gesetz über den Mittelschulunterricht.
+<sup>1</sup> Dieses Reglement enthält die allgemeinen Ausführungsbestimmungen zum Gesetz über den Mittelschulunterricht[^1].
 
 <sup>2</sup> Vorbehalten bleiben die besonderen Bestimmungen der Bildungsgänge.
 
@@ -35,21 +35,21 @@ beschliesst:
 
 ## 2.1 Ausbildungsgänge
 
-###### Art. 2 Gymnasialbildung (Art. 10 und 14 Abs. 1 MSG)
+###### Art. 2 Gymnasialbildung (Art. 10 und 14 Abs. 1 MSG[^2])
 
 <sup>1</sup> Die Gymnasialbildung bereitet entsprechend den bundesrechtlichen und interkantonalen Bestimmungen über die Anerkennung dieses Ausweises auf die Erlangung des gymnasialen Maturitätsausweises vor.
 
 <sup>2</sup> Die Organisation der Gymnasialbildung, namentlich die Gliederung des Unterrichts und die Promotionsbedingungen, werden vom Staatsrat näher ausgeführt.
 
-###### Art. 3 Vollzeitliche Handelsschulausbildung (Art. 11 MSG)
+###### Art. 3 Vollzeitliche Handelsschulausbildung (Art. 11 MSG[^3])
 
-<sup>1</sup> Die vollzeitliche Handelsschulausbildung bereitet entsprechend den Bestimmungen des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) sowie des Bundesgesetzes über die Berufsbildung (BBG) auf die Erlangung des eidgenössischen Fähigkeitszeugnisses als Kauffrau/Kaufmann sowie auf die kaufmännische Berufsmaturität vor.
+<sup>1</sup> Die vollzeitliche Handelsschulausbildung bereitet entsprechend den Bestimmungen des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) sowie des Bundesgesetzes über die Berufsbildung (BBG)[^4] auf die Erlangung des eidgenössischen Fähigkeitszeugnisses als Kauffrau/Kaufmann sowie auf die kaufmännische Berufsmaturität vor.
 
 <sup>2</sup> Die Organisation der vollzeitlichen Handelsschulausbildung, namentlich die Dauer, die Gliederung des Unterrichts und die Promotionsbedingungen, werden vom Staatsrat näher ausgeführt.
 
 <sup>3</sup> Das eidgenössische Fähigkeitszeugnis sowie der eidgenössische Berufsmaturausweis dürfen von den vom SBFI anerkannten öffentlichen Handelsmittelschulen des Kollegiums Gambach und des Kollegiums des Südens ausgestellt werden.
 
-###### Art. 4 Fachmittelschulausbildung (Art. 12 MSG)
+###### Art. 4 Fachmittelschulausbildung (Art. 12 MSG[^5])
 
 <sup>1</sup> Die Fachmittelschulausbildung bereitet entsprechend den interkantonalen Bestimmungen über die Anerkennung dieser Ausweise auf die Erlangung des Fachmittelschulausweises und des Fachmaturitätszeugnisses in den Berufsfeldern Gesundheit/Naturwissenschaften, Soziale Arbeit und Pädagogik vor.
 
@@ -59,7 +59,7 @@ beschliesst:
 
 <sup>4</sup> Die Fachmittelschulausbildung wird an der Fachmittelschule Freiburg (FMSF) und am Kollegium des Südens angeboten.
 
-###### Art. 5 Zusätzliche Bildungsgänge (Art. 13 MSG)
+###### Art. 5 Zusätzliche Bildungsgänge (Art. 13 MSG[^6])
 
 <sup>1</sup> Die Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen dauert ein Jahr.
 
@@ -67,7 +67,7 @@ beschliesst:
 
 <sup>3</sup> Die Organisation dieser Bildungsgänge, namentlich die Ausbildungsorte und die Gliederung des Unterrichts, sowie die Modalitäten und Bedingungen zur Erlangung der Ausweise werden vom Staatsrat näher ausgeführt.
 
-## 2.2 Förderung der Zweisprachigkeit (Art. 7 MSG)
+## 2.2 Förderung der Zweisprachigkeit (Art. 7 MSG[^7])
 
 ###### Art. 6 Formen der Förderung der Zweisprachigkeit
 
@@ -100,7 +100,7 @@ beschliesst:
 
 # 3 Allgemeiner Schulbetrieb
 
-## 3.1 Schuljahr (Art. 15 MSG)
+## 3.1 Schuljahr (Art. 15 MSG[^8])
 
 ###### Art. 9 Schulkalender
 
@@ -124,7 +124,7 @@ beschliesst:
 
 <sup>4</sup> Sämtliche Schülerinnen und Schüler nehmen daran teil, es sei denn, die Schuldirektorin oder der Schuldirektor gewährt aus stichhaltigen Gründen eine individuelle Dispens.
 
-## 3.2 Urlaube und unvorhergesehene Absenzen (Art. 16 MSG)
+## 3.2 Urlaube und unvorhergesehene Absenzen (Art. 16 MSG[^9])
 
 ###### Art. 12 Urlaub für eine Klasse oder eine Schule
 
@@ -186,7 +186,7 @@ beschliesst:
 
 <sup>4</sup> Die Schuldirektorenkonferenz kann eine Mindestpräsenzzeit festlegen.
 
-## 3.3 Lehrplan (Art. 17 MSG)
+## 3.3 Lehrplan (Art. 17 MSG[^10])
 
 ###### Art. 20 Inhalt
 
@@ -197,7 +197,7 @@ beschliesst:
 - c) die methodologischen und didaktischen Hinweise,
 - d) die Stundentafel.
 
-## 3.4 Abschlussprüfungen (Art. 18 MSG)
+## 3.4 Abschlussprüfungen (Art. 18 MSG[^11])
 
 ###### Art. 21 Bedingungen für die Erlangung der Ausweise
 
@@ -209,9 +209,9 @@ beschliesst:
 - d) Ausweis über die Ergänzungsprüfung Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen,
 - e) Bescheinigung der bestandenen Prüfung für das Zulassungsverfahren zur Ausbildung zur Lehrperson für die Primarstufe der Universität Freiburg.
 
-<sup>2</sup> Die Bestimmungen über weitere Ausweise nach Artikel 8 MSG bleiben vorbehalten.
+<sup>2</sup> Die Bestimmungen über weitere Ausweise nach Artikel 8 MSG[^12] bleiben vorbehalten.
 
-## 3.5 Qualität und Schulentwicklung (Art. 20 und 21 MSG)
+## 3.5 Qualität und Schulentwicklung (Art. 20 und 21 MSG[^13])
 
 ###### Art. 22 Massnahmen zur Qualitätssicherung und -entwicklung
 
@@ -225,7 +225,7 @@ beschliesst:
 
 <sup>5</sup> Die BKAD erarbeitet ein Konzept zur Qualitätssicherung und ‑entwicklung und sorgt für ein Monitoring mit quantitativen und qualitativen Indikatoren, mit denen die Ausbildung beobachtet, analysiert und gesteuert werden kann.
 
-###### Art. 23 Pädagogische Projekte (Art. 21 MSG)
+###### Art. 23 Pädagogische Projekte (Art. 21 MSG[^14])
 
 <sup>1</sup> Als pädagogisches Projekt gilt ein Projekt, dessen Zielsetzung mit den Zielen der Lehrpläne im Einklang steht und das zu deren Erreichung beiträgt oder in organisatorischer, pädagogisch-didaktischer oder erzieherischer Hinsicht einen Beitrag zur Schulentwicklung leistet. Das Projekt kann eine Gruppe von Schülerinnen und Schülern und eine oder mehrere Schulen betreffen.
 
@@ -233,7 +233,7 @@ beschliesst:
 
 <sup>3</sup> Die Schulkommission wird über die Durchführung wichtiger Projekte informiert.
 
-## 3.6 Klassenbestände (Art. 23 MSG)
+## 3.6 Klassenbestände (Art. 23 MSG[^15])
 
 ###### Art. 24 Grundsätze
 
@@ -278,7 +278,7 @@ beschliesst:
 
 ## 3.7 Allgemeine Schulbetriebsregeln
 
-###### Art. 28 Schulordnung (Art. 27 MSG)
+###### Art. 28 Schulordnung (Art. 27 MSG[^16])
 
 <sup>1</sup> Die Schuldirektorin oder der Schuldirektor erlässt in Zusammenarbeit mit den Lehrpersonen eine Schulordnung, in welcher der Schulbetrieb und die Schulhausregeln festgelegt werden.
 
@@ -298,7 +298,7 @@ beschliesst:
 
 <sup>3</sup> Bestehen Zweifel an der Zweckmässigkeit oder Qualität einer Mitwirkung oder findet die Mitwirkung regelmässig statt, so leitet die Schuldirektorin oder der Schuldirektor das Gesuch an das Amt für Unterricht der Sekundarstufe 2 (das Amt) weiter.
 
-<sup>4</sup> Vorbehalten bleibt das Genehmigungsverfahren nach Artikel 8 des Reglements vom 14. Juni 2004 über Gesundheitsförderung und Prävention.
+<sup>4</sup> Vorbehalten bleibt das Genehmigungsverfahren nach Artikel 8 des Reglements vom 14. Juni 2004 über Gesundheitsförderung und Prävention[^17].
 
 ###### Art. 30 Zusammenarbeit mit dem privaten Sektor
 
@@ -310,13 +310,13 @@ beschliesst:
 
 <sup>1</sup> Im Notfall müssen die Schülerinnen und die Schüler sowie das Personal der Schule in der Lage sein, adäquat zu reagieren. Zu diesem Zweck erarbeitet die Schuldirektorin oder der Schuldirektor ein Verfahren, das die Sicherheit der Schülerinnen und Schüler sowie des Schulpersonals gewährleistet.
 
-## 3.8 Benützung der Schulräumlichkeiten durch Dritte (Art. 26 MSG)
+## 3.8 Benützung der Schulräumlichkeiten durch Dritte (Art. 26 MSG[^18])
 
 ###### Art. 32 Grundsätze
 
 <sup>1</sup> Während der Schulzeit sind die Räumlichkeiten, Anlagen und Einrichtungen der Schulen den Schülerinnen und Schülern, dem Personal der Schule und anderen berechtigten Personen vorbehalten.
 
-<sup>2</sup> Die Schuldirektorin oder der Schuldirektor kann, unter Androhung einer Strafanzeige, allen Personen, die den Unterricht oder den Schulbetrieb stören, den Zugang zum Schulgelände untersagen (Art. 83 MSG).
+<sup>2</sup> Die Schuldirektorin oder der Schuldirektor kann, unter Androhung einer Strafanzeige, allen Personen, die den Unterricht oder den Schulbetrieb stören, den Zugang zum Schulgelände untersagen (Art. 83 MSG[^19]).
 
 <sup>3</sup> Die Schulräumlichkeiten können im Rahmen von kulturellen, sportlichen, Vereins- oder Privatanlässen Dritten zur Verfügung gestellt werden, wenn dies den Schulbetrieb nicht stört.
 
@@ -334,7 +334,7 @@ beschliesst:
 
 <sup>1</sup> Die BKAD legt in Abstimmung mit dem Hochbauamt die Gebührentarife und Weisungen für die Nutzung der Schulräumlichkeiten durch Dritte fest.
 
-# 4 Eltern (Art. 28–30 MSG)
+# 4 Eltern (Art. 28–30 MSG[^20])
 
 ###### Art. 36 Elterninformation – Grundsätze
 
@@ -348,9 +348,9 @@ beschliesst:
 
 <sup>2</sup> In diesem Fall informiert die Schule die Eltern darüber.
 
-<sup>3</sup> Die Bestimmungen von Artikel 36 finden auf Eltern volljähriger Schülerinnen und Schüler, die zusätzliche Bildungsgänge im Sinne von Artikel 13 MSG besuchen, keine Anwendung.
+<sup>3</sup> Die Bestimmungen von Artikel 36 finden auf Eltern volljähriger Schülerinnen und Schüler, die zusätzliche Bildungsgänge im Sinne von Artikel 13 MSG[^21] besuchen, keine Anwendung.
 
-###### Art. 38 Zusammenarbeit zwischen der Schule und den Eltern Minderjähriger (Art. 29 MSG)
+###### Art. 38 Zusammenarbeit zwischen der Schule und den Eltern Minderjähriger (Art. 29 MSG[^22])
 
 <sup>1</sup> Die Eltern Minderjähriger ermuntern und unterstützen ihr Kind beim Lernen, indem sie ein günstiges Lernumfeld schaffen und darauf achten, dass die ausserschulischen Aktivitäten des Kindes die Schularbeit nicht beeinträchtigen.
 
@@ -364,7 +364,7 @@ beschliesst:
 
 # 5 Schülerinnen und Schüler
 
-## 5.1 Aufnahme (Art. 31–35 MSG)
+## 5.1 Aufnahme (Art. 31–35 MSG[^23])
 
 ###### Art. 40 Aufnahmebedingungen
 
@@ -375,9 +375,9 @@ beschliesst:
 - c) oder nur auf die Ergebnisse der Aufnahmeprüfung,
 - d) und gegebenenfalls auf eine zusätzliche genauere Beurteilung durch die vorgängige Ausbildungsstätte.
 
-###### Art. 41 Altersgrenze (Art. 31 Abs. 3 MSG)
+###### Art. 41 Altersgrenze (Art. 31 Abs. 3 MSG[^24])
 
-<sup>1</sup> Eine Schülerin oder ein Schüler kann in der Regel nicht mehr als vier Jahre älter sein als das übliche Jahrgangsalter ihrer oder seiner Mitschülerinnen und Mitschüler, ausser es handle sich um zusätzliche Bildungsgänge im Sinne von Artikel 13 MSG.
+<sup>1</sup> Eine Schülerin oder ein Schüler kann in der Regel nicht mehr als vier Jahre älter sein als das übliche Jahrgangsalter ihrer oder seiner Mitschülerinnen und Mitschüler, ausser es handle sich um zusätzliche Bildungsgänge im Sinne von Artikel 13 MSG[^25].
 
 ###### Art. 42 Bedingungen und Modalitäten für die Aufnahme und den Übertritt
 
@@ -423,17 +423,17 @@ beschliesst:
 
 <sup>4</sup> Artikel 54 und hinreichend nachgewiesene gesundheitliche Gründe bleiben vorbehalten.
 
-###### Art. 46 Ausserkantonaler Schulbesuch (Art. 69 MSG)
+###### Art. 46 Ausserkantonaler Schulbesuch (Art. 69 MSG[^26])
 
 <sup>1</sup> In Übereinstimmung mit den interkantonalen Vereinbarungen kann die BKAD, wenn stichhaltige Gründe vorliegen, den Besuch einer ausserkantonalen Schule bewilligen und eine Kostengutsprache für die verlangten Schulgeldbeiträge leisten.
 
-## 5.3 Rechte und Pflichten der Schülerinnen und Schüler (Art. 36 und 37 MSG)
+## 5.3 Rechte und Pflichten der Schülerinnen und Schüler (Art. 36 und 37 MSG[^27])
 
 ###### Art. 47 Schülerrat
 
 <sup>1</sup> Der Direktionsrat fördert die Schaffung und das gute Funktionieren eines Schülerrats, indem er günstige Rahmenbedingungen dafür schafft.
 
-###### Art. 48 Information und Anhörung (Art. 36 Abs. 3 MSG)
+###### Art. 48 Information und Anhörung (Art. 36 Abs. 3 MSG[^28])
 
 <sup>1</sup> Der Direktionsrat trifft alle Massnahmen, die geeignet sind, die Schülerinnen und Schüler für das Schulleben, die Studienorganisation sowie die kulturellen, künstlerischen und sportlichen Aktivitäten zu interessieren.
 
@@ -445,7 +445,7 @@ beschliesst:
 
 <sup>1</sup> Der Direktionsrat ist offen für Gesuche, Anregungen und Vorschläge seitens der Schülerinnen und Schüler oder des Schülerrats. Er prüft und bespricht diese mit den Betroffenen und informiert sie gegebenenfalls darüber, ob dem Ersuchen stattgegeben wurde.
 
-###### Art. 50 Pflichten (Art. 37 MSG)
+###### Art. 50 Pflichten (Art. 37 MSG[^29])
 
 <sup>1</sup> Die Schülerinnen und Schüler besuchen die Schule zu den festgelegten Zeiten.
 
@@ -465,7 +465,7 @@ beschliesst:
 
 <sup>2</sup> Der Gebrauch von elektronischen Geräten zu privaten Zwecken ist während des Unterrichts verboten. Ihre Verwendung zu pädagogischen Zwecken wird in der Schulordnung näher ausgeführt.
 
-## 5.4 Förder- und Unterstützungsmassnahmen (Art. 38 MSG)
+## 5.4 Förder- und Unterstützungsmassnahmen (Art. 38 MSG[^30])
 
 ###### Art. 52 Anspruchsberechtigte und Gewährungsverfahren
 
@@ -520,7 +520,7 @@ beschliesst:
 
 <sup>1</sup> Die Gewährung von pädagogisch-therapeutischen oder verstärkten sonderpädagogischen Massnahmen wird in der Spezialgesetzgebung geregelt.
 
-## 5.5 Beurteilung der Schularbeit (Art. 39 MSG)
+## 5.5 Beurteilung der Schularbeit (Art. 39 MSG[^31])
 
 ###### Art. 58 Ziele der Beurteilung
 
@@ -579,7 +579,7 @@ beschliesst:
 
 <sup>3</sup> Das Schulzeugnis wird der Schülerin oder dem Schüler zweimal im Jahr zugestellt, jeweils am Ende eines Semesters. Die Eltern Minderjähriger bezeugen mit ihrer Unterschrift, dass sie die darin eingetragenen Noten zur Kenntnis genommen haben.
 
-## 5.6 Promotion und Wiederholung (Art. 40 MSG)
+## 5.6 Promotion und Wiederholung (Art. 40 MSG[^32])
 
 ###### Art. 63 Bedingungen
 
@@ -589,7 +589,7 @@ beschliesst:
 
 <sup>3</sup> Die Schuldirektorin oder der Schuldirektor kann Ausnahmen bewilligen, wenn ausserordentliche Umstände dies rechtfertigen, insbesondere im Falle von Krankheit oder Unfall.
 
-## 5.7 Gesundheit der Schülerinnen und Schüler und Prävention (Art. 41 MSG)
+## 5.7 Gesundheit der Schülerinnen und Schüler und Prävention (Art. 41 MSG[^33])
 
 ###### Art. 64 Körperliche und psychische Gesundheit der Schülerinnen und Schüler
 
@@ -609,9 +609,9 @@ beschliesst:
 
 ###### Art. 67 Zustand der Schulräumlichkeiten
 
-<sup>1</sup> Die Schuldirektorin oder der Schuldirektor überprüft regelmässig, ob die Räumlichkeiten, das Mobiliar und bestimmte Lehrmaterialien den Anforderungen von Artikel 41 Abs. 2 MSG entsprechen, und informiert das zuständige Amt über allfällige Mängel.
+<sup>1</sup> Die Schuldirektorin oder der Schuldirektor überprüft regelmässig, ob die Räumlichkeiten, das Mobiliar und bestimmte Lehrmaterialien den Anforderungen von Artikel 41 Abs. 2 MSG[^34] entsprechen, und informiert das zuständige Amt über allfällige Mängel.
 
-## 5.8 Bearbeiten von Personendaten der Schülerinnen und Schüler (Art. 43 MSG)
+## 5.8 Bearbeiten von Personendaten der Schülerinnen und Schüler (Art. 43 MSG[^35])
 
 ###### Art. 68 Inhalte der Datenbanken oder Schülerdateien
 
@@ -652,7 +652,7 @@ beschliesst:
 
 <sup>1</sup> Um die Qualität und Kohärenz des Freiburger Bildungssystems sowie dessen Steuerung sicherzustellen, können die Daten der Schulzeugnisse der Schülerinnen und Schüler am Ende des ersten Semesters und/oder des ersten Studienjahres den Direktionen der betroffenen Orientierungsschulen bekanntgegeben werden.
 
-<sup>2</sup> Um den Zugang zu den elektronischen Dienstleistungen im Bildungswesen zu erleichtern, dürfen folgende Daten von Schülerinnen und Schülern sowie des Lehr- und Verwaltungspersonals an die von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) beauftragte Föderation der Identitätsdienste im Bildungsraum Schweiz zur Bearbeitung bekanntgegeben werden:
+<sup>2</sup> Um den Zugang zu den elektronischen Dienstleistungen im Bildungswesen zu erleichtern, dürfen folgende Daten von Schülerinnen und Schülern sowie des Lehr- und Verwaltungspersonals an die von der Schweizerischen Konferenz der kantonalen Erziehungsdirektorinnen und Erziehungsdirektoren (EDK) beauftragte Föderation der Identitätsdienste im Bildungsraum Schweiz zur Bearbeitung bekanntgegeben werden:
 
 - a) Vorname und Name,
 - b) Geburtsdatum,
@@ -675,7 +675,7 @@ beschliesst:
 
 <sup>1</sup> Die Schuldirektorin oder der Schuldirektor darf im Einzelfall Personendaten von Schülerinnen und Schülern ohne die Zustimmung der betroffenen Personen bekanntgeben, wenn der Datenempfänger eine öffentliche, dem Interesse der Schülerin oder des Schülers dienende Funktion ausübt. Es werden ausschliesslich diejenigen Daten bekanntgegeben, die absolut nötig sind, damit der Datenempfänger seine Funktion ausüben kann.
 
-<sup>2</sup> Die besonderen Schweigepflichten (Art. 42 MSG) sowie die Grundsätze der Datenschutzgesetzgebung bleiben vorbehalten.
+<sup>2</sup> Die besonderen Schweigepflichten (Art. 42 MSG[^36]) sowie die Grundsätze der Datenschutzgesetzgebung bleiben vorbehalten.
 
 ###### Art. 73 Aufbewahrung, Archivierung und Vernichtung von Daten
 
@@ -699,7 +699,7 @@ beschliesst:
 
 <sup>5</sup> Die BKAD kann Bestimmungen, namentlich zum obligatorischen Inhalt des Internetauftritts und zur Publikation von Personendaten, erlassen.
 
-## 5.9 Erzieherische und disziplinarische Massnahmen (Art. 44 MSG)
+## 5.9 Erzieherische und disziplinarische Massnahmen (Art. 44 MSG[^37])
 
 ###### Art. 75 Erzieherische Massnahmen
 
@@ -761,7 +761,7 @@ beschliesst:
 
 <sup>3</sup> Bei vorübergehender Suspendierung vom Unterricht, Ausschlussandrohung oder Ausschluss, müssen die Eltern oder die volljährige Schülerin oder der volljährige Schüler schriftlich über das Verschulden und die Disziplinarmassnahme informiert werden. Die Eltern der volljährigen Schülerin oder des volljährigen Schülers sind ebenfalls zu informieren, wenn eine Unterhaltspflicht besteht, trotz gegenteiliger Erklärung im Sinne von Artikel 37 Abs. 1.
 
-## 5.10 Form der Entscheide (Art. 76 MSG)
+## 5.10 Form der Entscheide (Art. 76 MSG[^38])
 
 ###### Art. 81 Schriftliche Entscheide
 
@@ -774,7 +774,7 @@ beschliesst:
 
 # 6 Organisation der Schulen
 
-## 6.1 Schulkommission (Art. 53–55 MSG)
+## 6.1 Schulkommission (Art. 53–55 MSG[^39])
 
 ###### Art. 82 Ernennung und Absetzung der Mitglieder
 
@@ -788,7 +788,7 @@ beschliesst:
 
 <sup>2</sup> Die Schulkommission kann zudem auf Verlangen der BKAD, der Schuldirektorin oder des Schuldirektors oder von einem Drittel der Mitglieder einberufen werden.
 
-###### Art. 84 Befugnisse (Art. 54 MSG)
+###### Art. 84 Befugnisse (Art. 54 MSG[^40])
 
 <sup>1</sup> Als beratendes Organ hat die Schulkommission folgende Befugnisse:
 
@@ -801,7 +801,7 @@ beschliesst:
 - g) Sie nimmt Stellung zur Schulordnung.
 - h) Sie genehmigt die Statuten des Schülerrates.
 
-## 6.2 Direktionsrat (Art. 56 MSG)
+## 6.2 Direktionsrat (Art. 56 MSG[^41])
 
 ###### Art. 85 Arbeitsweise
 
@@ -838,9 +838,9 @@ beschliesst:
 
 <sup>2</sup> Das Amt nimmt an den Sitzungen teil.
 
-## 6.3 Schuldirektorinnen und Schuldirektoren (Art. 57 und 58 MSG)
+## 6.3 Schuldirektorinnen und Schuldirektoren (Art. 57 und 58 MSG[^42])
 
-###### Art. 88 Befugnisse (Art. 58 MSG)
+###### Art. 88 Befugnisse (Art. 58 MSG[^43])
 
 <sup>1</sup> Die Schuldirektorin oder der Schuldirektor hat namentlich folgende Aufgaben und Befugnisse:
 
@@ -870,11 +870,11 @@ beschliesst:
 - h) die Vertretung der Schulen in kantonalen und ausserkantonalen Gremien,
 - i) die Sperrung des Zugangs zum Informatiknetzwerk,
 - j) die Ausschlussandrohung,
-- k) die Behandlung einer Aufsichtsbeschwerde im Sinne von Artikel 81 MSG gegen Handlungen oder Unterlassungen einer Lehrperson.
+- k) die Behandlung einer Aufsichtsbeschwerde im Sinne von Artikel 81 MSG[^44] gegen Handlungen oder Unterlassungen einer Lehrperson.
 
-<sup>3</sup> Die BKAD erstellt für die Schuldirektorin oder den Schuldirektor ein Pflichtenheft, das den Besonderheiten der einzelnen Schule angepasst ist. Sie berücksichtigt dabei die allgemeinen Befugnisse nach Artikel 58 MSG.
+<sup>3</sup> Die BKAD erstellt für die Schuldirektorin oder den Schuldirektor ein Pflichtenheft, das den Besonderheiten der einzelnen Schule angepasst ist. Sie berücksichtigt dabei die allgemeinen Befugnisse nach Artikel 58 MSG[^45].
 
-###### Art. 89 Konferenz der Schuldirektorinnen und Schuldirektoren (Art. 63 Abs. 1 MSG) – Arbeitsweise
+###### Art. 89 Konferenz der Schuldirektorinnen und Schuldirektoren (Art. 63 Abs. 1 MSG[^46]) – Arbeitsweise
 
 <sup>1</sup> Die kantonale Schuldirektorenkonferenz gibt sich ein Organisationsreglement, das vom Amt genehmigt werden muss.
 
@@ -886,7 +886,7 @@ beschliesst:
 
 <sup>5</sup> Die Traktandenliste und das Sitzungsprotokoll werden dem Amt zugestellt.
 
-###### Art. 90 Konferenz der Schuldirektorinnen und Schuldirektoren (Art. 63 Abs. 1 MSG) – Befugnisse
+###### Art. 90 Konferenz der Schuldirektorinnen und Schuldirektoren (Art. 63 Abs. 1 MSG[^47]) – Befugnisse
 
 <sup>1</sup> Die Schuldirektorenkonferenz hat namentlich folgende Befugnisse und Aufgaben:
 
@@ -898,9 +898,9 @@ beschliesst:
 - f) Sie legt die Grundsätze der Absenzenverwaltung fest.
 - g) Sie legt die allgemeinen Grundsätze der Beurteilung fest.
 
-## 6.4 Vorsteherinnen und Vorsteher (Art. 59 und 60 MSG)
+## 6.4 Vorsteherinnen und Vorsteher (Art. 59 und 60 MSG[^48])
 
-###### Art. 91 Befugnisse (Art. 60 MSG)
+###### Art. 91 Befugnisse (Art. 60 MSG[^49])
 
 <sup>1</sup> Die Vorsteherin oder der Vorsteher hat innerhalb ihrer oder seiner Abteilung oder Studienrichtung namentlich die folgenden allgemeinen Befugnisse:
 
@@ -921,9 +921,9 @@ beschliesst:
 
 <sup>4</sup> Sie oder er übernimmt eine Unterrichtstätigkeit, die vom Umfang ihrer oder seiner Aufgaben abhängig ist.
 
-## 6.5 Administrative und technische Mitarbeiterinnen und Mitarbeiter (Art. 61 und 62 MSG)
+## 6.5 Administrative und technische Mitarbeiterinnen und Mitarbeiter (Art. 61 und 62 MSG[^50])
 
-###### Art. 92 Verwalterin oder Verwalter (Art. 61 MSG)
+###### Art. 92 Verwalterin oder Verwalter (Art. 61 MSG[^51])
 
 <sup>1</sup> Die Verwalterin oder der Verwalter unterstützt die Schuldirektorin oder den Schuldirektor bei der administrativen Leitung der Schule. Sie oder er hat namentlich folgende Befugnisse und Aufgaben:
 
@@ -933,7 +933,7 @@ beschliesst:
 - d) Sie oder er verwaltet in Zusammenarbeit mit den zuständigen kantonalen Dienststellen die Infrastruktur und die Einrichtungen.
 - e) Sie oder er vertritt den Direktionsrat in Bereichen, die in ihre oder seine Befugnisse fallen.
 
-###### Art. 93 Administrative und technische Mitarbeiterinnen und Mitarbeiter (Art. 62 MSG)
+###### Art. 93 Administrative und technische Mitarbeiterinnen und Mitarbeiter (Art. 62 MSG[^52])
 
 <sup>1</sup> Als administrative Mitarbeitende gelten die Sekretärinnen und Sekretäre, die Bibliothekarinnen und Bibliothekare und die Präparatorinnen und Präparatoren.
 
@@ -963,7 +963,7 @@ beschliesst:
 - g) entscheidet über Ausnahmebewilligungen und bewilligt besondere Massnahmen,
 - h) kann Expertinnen und Experten beiziehen.
 
-## 6.7 Lehrpersonenkonferenz (Art. 64 MSG)
+## 6.7 Lehrpersonenkonferenz (Art. 64 MSG[^53])
 
 ###### Art. 96 Zusammensetzung und Arbeitsweise
 
@@ -977,7 +977,7 @@ beschliesst:
 
 <sup>1</sup> Die Lehrpersonen werden zu wichtige Angelegenheiten, die den allgemeinen Schulbetrieb betreffen, informiert und konsultiert. Ihrerseits können sie Vorschläge zum Schulbetrieb unterbreiten.
 
-## 6.8 Fachschaften (Art. 65 MSG)
+## 6.8 Fachschaften (Art. 65 MSG[^54])
 
 ###### Art. 98 Zusammensetzung und Funktionsweise
 
@@ -1036,7 +1036,7 @@ beschliesst:
 - c) die Mitarbeit an Prüfungen, die von der Schule oder von der BKAD organisiert werden,
 - d) die Koordination von Schüleraustauschen.
 
-# 7 Finanzierung der Schulen (Art. 66–69 MSG)
+# 7 Finanzierung der Schulen (Art. 66–69 MSG[^55])
 
 ###### Art. 102 Individuelle Kosten
 
@@ -1066,13 +1066,13 @@ beschliesst:
 
 <sup>2</sup> Die Schuldirektorin oder der Schuldirektor achtet auf allfällige finanzielle Schwierigkeiten der Schülerinnen und Schüler. Sie oder er trifft alle nötigen Massnahmen, um in Zusammenarbeit mit den zuständigen Stellen und Ämtern diskret zu helfen.
 
-# 8 Privatschulen (Art. 70–72 MSG)
+# 8 Privatschulen (Art. 70–72 MSG[^56])
 
-###### Art. 108 Eröffnung einer Schule (Art. 70 MSG)
+###### Art. 108 Eröffnung einer Schule (Art. 70 MSG[^57])
 
 <sup>1</sup> Wird die Eröffnung einer Privatschule gemeldet, so vergewissert sich die BKAD, dass die angebotenen Bildungsgänge klar definiert sind, die ausgestellten Studienausweise der betreffenden Ausbildung entsprechen und es keinen Anlass zu Verwechslungen mit anderen Ausweisen gibt.
 
-###### Art. 109 Aufsicht über die Privatschulen (Art. 70 MSG)
+###### Art. 109 Aufsicht über die Privatschulen (Art. 70 MSG[^58])
 
 <sup>1</sup> Sofern nicht besondere Umstände Sofortmassnahmen erfordern, muss eine Privatschule verwarnt werden, bevor ein Verbot ausgesprochen wird.
 
@@ -1080,9 +1080,9 @@ beschliesst:
 
 <sup>1</sup> Ein von einer Privatschule angebotener Bildungsgang kann mit einer vom Staatsrat genehmigten Vereinbarung mit der BKAD anerkannt werden. Diese Anerkennung kann unabhängig von der Gewährung von Subventionen erfolgen.
 
-###### Art. 111 Bedingungen und Auflagen für Subventionen (Art. 72 MSG)
+###### Art. 111 Bedingungen und Auflagen für Subventionen (Art. 72 MSG[^59])
 
-<sup>1</sup> Wird einer Privatschule eine Subvention nach Artikel 72 MSG gewährt, so muss eine vom Staatsrat genehmigte Vereinbarung mit der BKAD abgeschlossen werden. Darin werden namentlich folgende Aspekte geregelt:
+<sup>1</sup> Wird einer Privatschule eine Subvention nach Artikel 72 MSG[^60] gewährt, so muss eine vom Staatsrat genehmigte Vereinbarung mit der BKAD abgeschlossen werden. Darin werden namentlich folgende Aspekte geregelt:
 
 - a) das Bildungsangebot,
 - b) die Qualitätssicherung und -entwicklung,
@@ -1092,7 +1092,7 @@ beschliesst:
 - f) die Bedingungen für die Aufnahme von Schülerinnen und Schülern,
 - g) die Modalitäten der staatlichen Aufsicht.
 
-# 9 Beratungsdienste (Art. 73–75 MSG)
+# 9 Beratungsdienste (Art. 73–75 MSG[^61])
 
 ###### Art. 112 Psychologischer Beratungsdienst
 
@@ -1121,7 +1121,7 @@ beschliesst:
 - c) das Ergebnis einer Einzelbeurteilung, darunter auch die Benotung mit der tiefsten Note, ausser wenn diese Beurteilung einen direkten Einfluss auf eine Promotion oder den Misserfolg an den Abschlussprüfungen hat (Art. 21 und 63),
 - d) die Zuweisung in eine bestimmte Mittelschule (Art. 45) oder der Klassenwechsel.
 
-###### Art. 115 Einspracheverfahren (Art. 77 MSG)
+###### Art. 115 Einspracheverfahren (Art. 77 MSG[^62])
 
 <sup>1</sup> Die Einsprache enthält eine kurze Darstellung des Sachverhalts, eine Begründung sowie ein Rechtsbegehren.
 
@@ -1139,7 +1139,7 @@ beschliesst:
 
 <sup>3</sup> Gegen den Entscheid der BKAD kann gemäss dem Verfahren, das im Gesetz über die Verwaltungsrechtspflege vorgesehen ist, beim Kantonsgericht Beschwerde geführt werden.
 
-###### Art. 117 Aufsichtsbeschwerde der Eltern und der Schülerinnen oder Schüler (Art. 81 MSG) – Zuständige Behörden
+###### Art. 117 Aufsichtsbeschwerde der Eltern und der Schülerinnen oder Schüler (Art. 81 MSG[^63]) – Zuständige Behörden
 
 <sup>1</sup> Aufsichtsbeschwerdebehörden sind:
 
@@ -1148,7 +1148,7 @@ beschliesst:
 
 <sup>2</sup> Die BKAD ist zuständig für die Beurteilung einer Beschwerde gegen den Entscheid der Schuldirektorin oder des Schuldirektors, mit dem die Aufsichtsbeschwerde für unzulässig oder unbegründet erklärt wird oder der Beschwerdeführerin oder dem Beschwerdeführer Verfahrenskosten auferlegt werden.
 
-###### Art. 118 Aufsichtsbeschwerde der Eltern und der Schülerinnen oder Schüler (Art. 81 MSG) – Beschwerdeverfahren
+###### Art. 118 Aufsichtsbeschwerde der Eltern und der Schülerinnen oder Schüler (Art. 81 MSG[^64]) – Beschwerdeverfahren
 
 <sup>1</sup> Die Aufsichtsbeschwerde wird in schriftlicher Form, mit Datum versehen und eigenhändig unterschrieben bei der zuständigen Behörde eingereicht. Sie enthält eine kurze Darlegung des Sachverhalts und der Beschwerdegründe.
 
@@ -1156,7 +1156,7 @@ beschliesst:
 
 <sup>3</sup> Der Entscheid über die Aufsichtsbeschwerde erfolgt schriftlich und wird kurz begründet.
 
-###### Art. 119 Aufsichtsbeschwerde der Eltern und der Schülerinnen oder Schüler (Art. 81 MSG) – Verfahrenskosten
+###### Art. 119 Aufsichtsbeschwerde der Eltern und der Schülerinnen oder Schüler (Art. 81 MSG[^65]) – Verfahrenskosten
 
 <sup>1</sup> Verfahrenskosten sind die aus der Instruktion der Beschwerde entstandenen Auslagen, namentlich die Kosten für die Beweiserhebung, die Reiseentschädigungen und die Honorare für Drittpersonen.
 
@@ -1220,6 +1220,9 @@ beschliesst:
 | 17.06.2025 | Art. 5 Abs. 2 | geändert | 01.08.2025 | 2025_038 |
 | 17.06.2025 | Art. 21 Abs. 1, e) | geändert | 01.08.2025 | 2025_038 |
 | 23.06.2025 | Art. 4 Abs. 1 | geändert | 01.08.2025 | 2025_044 |
+| 06.08.2025 | Art. 4 Abs. 1 | geändert | 15.08.2025 | 2025_059 |
+| 06.08.2025 | Art. 4 Abs. 3 | geändert | 15.08.2025 | 2025_059 |
+| 06.08.2025 | Art. 21 Abs. 1, c) | geändert | 15.08.2025 | 2025_059 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1227,6 +1230,8 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 4 Abs. 1 | geändert | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 4 Abs. 1 | geändert | 06.08.2025 | 15.08.2025 | 2025_059 |
+| Art. 4 Abs. 3 | geändert | 06.08.2025 | 15.08.2025 | 2025_059 |
 | Art. 5 Abs. 2 | geändert | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. 7 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 8 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
@@ -1236,6 +1241,7 @@ beschliesst:
 | Art. 12 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 12 Abs. 3 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 20 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 21 Abs. 1, c) | geändert | 06.08.2025 | 15.08.2025 | 2025_059 |
 | Art. 21 Abs. 1, e) | geändert | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. 22 Abs. 5 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 26 Abs. 3 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
@@ -1279,3 +1285,69 @@ beschliesst:
 | Art. 116 Abs. 3 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 117 Abs. 1, b) | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 117 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+
+[^1]: SGF 412.0.1
+[^2]: SGF 412.0.1
+[^3]: SGF 412.0.1
+[^4]: SR 412.10
+[^5]: SGF 412.0.1
+[^6]: SGF 412.0.1
+[^7]: SGF 412.0.1
+[^8]: SGF 412.0.1
+[^9]: SGF 412.0.1
+[^10]: SGF 412.0.1
+[^11]: SGF 412.0.1
+[^12]: SGF 412.0.1
+[^13]: SGF 412.0.1
+[^14]: SGF 412.0.1
+[^15]: SGF 412.0.1
+[^16]: SGF 412.0.1
+[^17]: SGF 821.0.11
+[^18]: SGF 412.0.1
+[^19]: SGF 412.0.1
+[^20]: SGF 412.0.1
+[^21]: SGF 412.0.1
+[^22]: SGF 412.0.1
+[^23]: SGF 412.0.1
+[^24]: SGF 412.0.1
+[^25]: SGF 412.0.1
+[^26]: SGF 412.0.1
+[^27]: SGF 412.0.1
+[^28]: SGF 412.0.1
+[^29]: SGF 412.0.1
+[^30]: SGF 412.0.1
+[^31]: SGF 412.0.1
+[^32]: SGF 412.0.1
+[^33]: SGF 412.0.1
+[^34]: SGF 412.0.1
+[^35]: SGF 412.0.1
+[^36]: SGF 412.0.1
+[^37]: SGF 412.0.1
+[^38]: SGF 412.0.1
+[^39]: SGF 412.0.1
+[^40]: SGF 412.0.1
+[^41]: SGF 412.0.1
+[^42]: SGF 412.0.1
+[^43]: SGF 412.0.1
+[^44]: SGF 412.0.1
+[^45]: SGF 412.0.1
+[^46]: SGF 412.0.1
+[^47]: SGF 412.0.1
+[^48]: SGF 412.0.1
+[^49]: SGF 412.0.1
+[^50]: SGF 412.0.1
+[^51]: SGF 412.0.1
+[^52]: SGF 412.0.1
+[^53]: SGF 412.0.1
+[^54]: SGF 412.0.1
+[^55]: SGF 412.0.1
+[^56]: SGF 412.0.1
+[^57]: SGF 412.0.1
+[^58]: SGF 412.0.1
+[^59]: SGF 412.0.1
+[^60]: SGF 412.0.1
+[^61]: SGF 412.0.1
+[^62]: SGF 412.0.1
+[^63]: SGF 412.0.1
+[^64]: SGF 412.0.1
+[^65]: SGF 412.0.1
