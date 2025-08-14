@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "de"
-version: "2025-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/8213/show_as_json"
+version: "2025-08-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/8719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Mittelschulunterricht
 
 (MSG)
 
-vom 11.12.2018 (Fassung in Kraft getreten am 01.08.2025)
+vom 11.12.2018 (Fassung in Kraft getreten am 15.08.2025)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -136,7 +136,7 @@ beschliesst:
 
 <sup>1</sup> Die vollzeitliche Handelsschulausbildung hat zum Ziel, eine kaufmännische Berufsausbildung zu vermitteln und auf Bildungsgänge der Tertiärstufe in diesem Studienbereich vorzubereiten.
 
-<sup>2</sup> Sie führt, insbesondere durch das Absolvieren eines Langzeitpraktikums, zur Erlangung des eidgenössischen Fähigkeitszeugnisses und der kaufmännischen Berufsmaturität im Sinne des Bundesgesetzes über die Berufsbildung.
+<sup>2</sup> Sie führt, insbesondere durch das Absolvieren eines Langzeitpraktikums, zur Erlangung des eidgenössischen Fähigkeitszeugnisses und der kaufmännischen Berufsmaturität im Sinne des Bundesgesetzes über die Berufsbildung[^2].
 
 <sup>3</sup> Der Staatsrat bestimmt die Mittelschulen, die diesen Ausbildungsgang anbieten und regelt die vollzeitliche Handelsschulausbildung.
 
@@ -198,7 +198,7 @@ beschliesst:
 
 <sup>1</sup> Die Schuldirektorin oder der Schuldirektor bezeichnet auf Vorschlag der Fachschaften die zugelassenen Lehrmittel.
 
-<sup>2</sup> Ausnahmsweise kann das Amt, das für die Sekundarstufe 2 zuständig ist[^2] (das Amt) in Zusammenarbeit mit der Mittelschuldirektorenkonferenz für einzelne Fächer die Lehrmittel bestimmen.
+<sup>2</sup> Ausnahmsweise kann das Amt, das für die Sekundarstufe 2 zuständig ist[^3] (das Amt) in Zusammenarbeit mit der Mittelschuldirektorenkonferenz für einzelne Fächer die Lehrmittel bestimmen.
 
 ###### Art. 20 Qualitätssicherung und –entwicklung
 
@@ -355,7 +355,7 @@ beschliesst:
 
 ###### Art. 41 Prävention
 
-<sup>1</sup> Die Lehrpersonen und der Direktionsrat jeder Schule leisten in Zusammenarbeit mit den Eltern Aufklärungsarbeit. Sie sensibilisieren die Schülerinnen und Schüler namentlich für die Gesundheitsvorsorge und gegen schädliche Verhaltensweisen, insbesondere Drogenabhängigkeit und Gewalt gegen sich selbst oder andere, sowie für die Verschuldungsproblematik und die öffentlichen und administrativen Verpflichtungen; für diese Aufklärungsarbeit werden von der Direktion in Zusammenarbeit mit der Direktion, die für Gesundheitsförderung und Prävention zuständig ist[^3], Programme erarbeitet und aktualisiert.
+<sup>1</sup> Die Lehrpersonen und der Direktionsrat jeder Schule leisten in Zusammenarbeit mit den Eltern Aufklärungsarbeit. Sie sensibilisieren die Schülerinnen und Schüler namentlich für die Gesundheitsvorsorge und gegen schädliche Verhaltensweisen, insbesondere Drogenabhängigkeit und Gewalt gegen sich selbst oder andere, sowie für die Verschuldungsproblematik und die öffentlichen und administrativen Verpflichtungen; für diese Aufklärungsarbeit werden von der Direktion in Zusammenarbeit mit der Direktion, die für Gesundheitsförderung und Prävention zuständig ist[^4], Programme erarbeitet und aktualisiert.
 
 <sup>2</sup> Der Direktionsrat sorgt in Zusammenarbeit mit den zuständigen kantonalen Ämtern dafür, dass die Schulräumlichkeiten angemessen instandgehalten werden und den geltenden Sicherheits- und Hygienevorschriften sowie den ergonomischen Anforderungen entsprechen.
 
@@ -371,9 +371,9 @@ beschliesst:
 
 <sup>3</sup> Die AHV-Nummer (AHVN13) soll allein zur Personenidentifikation, insbesondere in Verbindung mit der kantonalen Informatikplattform der Einwohnerkontrollregister, und zur Übermittlung der erforderlichen Daten ans Bundesamt für Statistik verwendet werden.
 
-<sup>3a</sup> Die AHV-Nummer (AHVN13) kann zu Identifikationszwecken auch an die Föderation der Identitätsdienste im Bildungsraum Schweiz, die von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) beauftragt wurde, übermittelt werden. Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen.
+<sup>3a</sup> Die AHV-Nummer (AHVN13) kann zu Identifikationszwecken auch an die Föderation der Identitätsdienste im Bildungsraum Schweiz, die von der Schweizerischen Konferenz der kantonalen Erziehungsdirektorinnen und Erziehungsdirektoren (EDK) beauftragt wurde, übermittelt werden. Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen.
 
-<sup>4</sup> Die Personendaten können über ein Abrufverfahren nach Artikel 14 Abs. 4 des Gesetzes vom 12. Oktober 2023 über den Datenschutz zugänglich gemacht werden. Der Staatsrat legt die Ausführungsbestimmungen fest.
+<sup>4</sup> Die Personendaten können über ein Abrufverfahren nach Artikel 14 Abs. 4 des Gesetzes vom 12. Oktober 2023 über den Datenschutz[^5] zugänglich gemacht werden. Der Staatsrat legt die Ausführungsbestimmungen fest.
 
 ###### Art. 44 Disziplinarmassnahmen
 
@@ -409,7 +409,7 @@ beschliesst:
 
 <sup>1</sup> Die Lehrpersonen unterstehen der Gesetzgebung über das Staatspersonal, soweit in diesem Gesetz keine besonderen Vorschriften festgelegt sind.
 
-<sup>2</sup> Die Lehrpersonen müssen ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom für die Sekundarstufe II besitzen, das sie zum Unterricht der erteilten Fächer befähigt. Weitergehende Anforderungen aus übergeordnetem Recht bleiben vorbehalten. Die Direktion kann Ausnahmen vorsehen, insbesondere für Stellvertretungen.
+<sup>2</sup> Die Lehrpersonen müssen ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektorinnen und Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom für die Sekundarstufe II besitzen, das sie zum Unterricht der erteilten Fächer befähigt. Weitergehende Anforderungen aus übergeordnetem Recht bleiben vorbehalten. Die Direktion kann Ausnahmen vorsehen, insbesondere für Stellvertretungen.
 
 <sup>3</sup> In Ausnahmefällen, insbesondere bei einem Mangel an Lehrkräften, entscheidet die Direktion über die Anerkennung von Ausbildungen, die nicht den Bedingungen nach Absatz 2 entsprechen, und über die Rechte und Pflichten, die eine solche Anerkennung beinhaltet.
 
@@ -427,7 +427,7 @@ beschliesst:
 
 <sup>3</sup> Der Entzug der Unterrichtsberechtigung kann der EDK zur Aufnahme in die interkantonale Liste von Lehrpersonen, denen die Unterrichtsberechtigung entzogen wurde, gemeldet werden.
 
-<sup>4</sup> Das Eintragen und Löschen, die Rechtsmittel und der Zugang zur Liste werden in der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen geregelt.
+<sup>4</sup> Das Eintragen und Löschen, die Rechtsmittel und der Zugang zur Liste werden in der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^6] geregelt.
 
 ###### Art. 50 Berufsverbände
 
@@ -625,7 +625,7 @@ beschliesst:
 
 ###### Art. 73 Studien- und Berufsberatung
 
-<sup>1</sup> Das Amt, das für die Studien- und Berufsberatung zuständig ist[^4], berät die Schülerinnen und Schüler sowie ihre Eltern entsprechend der Spezialgesetzgebung.
+<sup>1</sup> Das Amt, das für die Studien- und Berufsberatung zuständig ist[^7], berät die Schülerinnen und Schüler sowie ihre Eltern entsprechend der Spezialgesetzgebung.
 
 ###### Art. 74 Weitere Beratungsdienste
 
@@ -737,7 +737,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
 
-<sup>2</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^5]
+<sup>2</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^8]
 
 2018_121
 
@@ -750,6 +750,8 @@ beschliesst:
 | 29.06.2023 | Art. 12 Abs. 1 | geändert | 01.08.2025 | 2023_059 |
 | 12.10.2023 | Art. 43 Abs. 3a | eingefügt | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. 43 Abs. 4 | geändert | 01.01.2024 | 2023_087 |
+| 06.08.2025 | Art. 12 Abs. 2 | geändert | 15.08.2025 | 2025_059 |
+| 06.08.2025 | Art. 12 Abs. 3 | geändert | 15.08.2025 | 2025_059 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -757,12 +759,17 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.12.2018 | 01.08.2019 | 2018_121 |
 | Art. 12 Abs. 1 | geändert | 29.06.2023 | 01.08.2025 | 2023_059 |
+| Art. 12 Abs. 2 | geändert | 06.08.2025 | 15.08.2025 | 2025_059 |
+| Art. 12 Abs. 3 | geändert | 06.08.2025 | 15.08.2025 | 2025_059 |
 | Art. 34 Abs. 1 | geändert | 15.12.2020 | 01.08.2020 | 2020_191 |
 | Art. 43 Abs. 3a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 43 Abs. 4 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 
 [^1]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
-[^2]: Heute: Amt für Unterricht der Sekundarstufe.
-[^3]: Heute: Direktion für Gesundheit und Soziales.
-[^4]: Heute: Amt für Berufsberatung und Erwachsenenbildung.
-[^5]: Datum des Inkrafttretens: 1. August 2019 (StRB 28.01.2019).
+[^2]: SR 412.10
+[^3]: Heute: Amt für Unterricht der Sekundarstufe.
+[^4]: Heute: Direktion für Gesundheit und Soziales.
+[^5]: SGF 17.1
+[^6]: SGF 410.4
+[^7]: Heute: Amt für Berufsberatung und Erwachsenenbildung.
+[^8]: Datum des Inkrafttretens: 1. August 2019 (StRB 28.01.2019).
