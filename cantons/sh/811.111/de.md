@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "811.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege"
 lang: "de"
-version: "2025-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/811.111/versions/1955/show_as_json"
+version: "2025-08-15"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/811.111/versions/2001/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34873"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausb
 
 (VEG FAP)
 
-Vom 27.08.2024 (Stand 01.01.2025)
+Vom 27.08.2024 (Stand 15.08.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -61,13 +61,13 @@ Vorgabewert = Ausbildungskapazität x Steuerungsfaktor
 
 <sup>1</sup> Der Ist-Wert einer Einrichtung für ein Kalenderjahr wird wie folgt bestimmt:
 
-1. Spitäler und Pflegeheime: Anzahl aller Vollzeitäquivalente (VZÄ) von Mitarbeitenden mit Abschluss in dem Bildungsgang, für den ein Vorgabewert festgelegt wird.
+1. Spitäler und Pflegeheime: Anzahl aller Vollzeitäquivalente (VZÄ) von Mitarbeitenden mit Abschluss in dem Bildungsgang, für den ein Vorgabewert festgelegt wird. \*
 
 - a) In die Berechnung des Ist-Werts für den Bildungsgang gemäss Art. 1 Abs. 2 EG FAP einbezogen werden die gemäss Art. 8 der Verordnung über die Anerkennung ausländischer und die Gleichstellung inländischer Bildungsabschlüsse nach bisherigem Recht in den Gesundheitsberufen nach dem GesBG vom 13. Dezember 2019 (Ges-BAV)[^3] gleichgestellten Bildungsabschlüsse.
 - b) Poolstellen sind mit den effektiv im Berichtszeitraum besetzten VZÄ einzubeziehen.
 - c) Nicht einberechnet wird Personal in Funktionsbereichen ohne praktischen Bezug zu den Lernfeldern der Ausbildung oder mit sonstigen, im Umfang vergleichbaren Ausbildungstätigkeiten auf der gleichen Bildungsstufe.
 
-2. Organisationen, die Pflegefachpersonen beschäftigen (Spitex-Organisationen): Anzahl der gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29. September 1995 (KLV)[^4] zulasten der OKP abgerechneten Stunden geteilt durch 1'000.
+2. Organisationen, die Pflegefachpersonen beschäftigen (Spitex-Organisationen): Anzahl der gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29. September 1995 (KLV)[^4] zulasten der OKP abgerechneten Stunden geteilt durch 1'000 Stunden.
 
 <sup>2</sup> Der Ist-Wert wird auf Basis des Kalenderjahres bestimmt, das der Berechnung des jeweiligen Vorgabewertes vorangeht. Für den im Kalenderjahr 2025 geltenden Vorgabewert gilt abweichend das Kalenderjahr 2023 als Basis, für den 2026 geltenden Vorgabewert das Kalenderjahr 2024.
 
@@ -91,9 +91,15 @@ Normwert = (Durchschnittliche Ausbildungsleistung aller ausbildenden Einrichtung
 
 <sup>4</sup> Bei der Berechnung des Normwerts wird kaufmännisch auf eine Nachkommastelle gerundet.
 
-<sup>5</sup> Abweichend von Abs. 1 bis 4 beträgt der Normwert für die Jahre 2025 und 2026:
+<sup>5</sup> Abweichend von Abs. 1 bis 4 beträgt der Normwert für das Kalenderjahr 2025: \*
 
 - a) Für Spitäler: 6.5 Wochen
+- b) Für Pflegeheime: 4.5 Wochen
+- c) Für Spitex-Organisationen: 1.5 Wochen
+
+<sup>6</sup> Abweichend von Abs. 1 bis 4 beträgt der Normwert für das Kalenderjahr 2026: \*
+
+- a) Für Spitäler: 8.5 Wochen
 - b) Für Pflegeheime: 4.5 Wochen
 - c) Für Spitex-Organisationen: 1.5 Wochen
 
@@ -303,12 +309,18 @@ Abl. 27.08.2024, S. 10 / Abl. 25.10.2024, S. 13
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 27.08.2024 | 01.01.2025 | Erlass | Erstfassung | Abl. 27.08.2024, S. 10 / Abl. 25.10.2024, S. 13 |
+| 05.08.2025 | 15.08.2025 | § 5 Abs. 1 | geändert | 2025-12 |
+| 05.08.2025 | 15.08.2025 | § 6 Abs. 5 | geändert | 2025-12 |
+| 05.08.2025 | 15.08.2025 | § 6 Abs. 6 | eingefügt | 2025-12 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.08.2024 | 01.01.2025 | Erstfassung | Abl. 27.08.2024, S. 10 / Abl. 25.10.2024, S. 13 |
+| § 5 Abs. 1 | 05.08.2025 | 15.08.2025 | geändert | 2025-12 |
+| § 6 Abs. 5 | 05.08.2025 | 15.08.2025 | geändert | 2025-12 |
+| § 6 Abs. 6 | 05.08.2025 | 15.08.2025 | eingefügt | 2025-12 |
 
 [^1]: SR 811.22.
 [^2]: SR 832.10.
