@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254196/fr"
+version: "2025-08-16"
+source: "https://www.lexfind.ch/tolv/256265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juillet 2025
+Dernières modifications au 16 août 2025
 
 Constitution de la République et
 canton de Genève
@@ -911,20 +911,23 @@ Art. 122 Principes
 1 Les magistrates et magistrats du pouvoir judiciaire sont élus tous les 6 ans au système majoritaire.
 2 En dehors des élections générales et de la création de nouvelles juridictions, la loi peut prévoir leur élection
 par le Grand Conseil.
-Art. 123 Juges prud’hommes
+Art. 123 Exceptions(25)
 1 Les juges prud’hommes sont élus par le Grand Conseil. L’élection est paritaire et par groupes professionnels.
 2 Les personnes étrangères ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont
-la dernière année au moins dans le canton, sont éligibles.
+la dernière année au moins dans le canton, sont éligibles comme juges prud’hommes. (25)
+3 Les juges suppléantes et juges suppléants, les juges assesseures et juges assesseurs, les procureures et
+procureurs extraordinaires et les juges de la Cour d’appel du pouvoir judiciaire sont élus dans tous les cas par
+le Grand Conseil.(25)
 
 Section 3
 
 Cour constitutionnelle
-
-Art. 124 Compétences
-La Cour constitutionnelle :
 Source SILGENEVE PUBLIC, 14
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+
+Art. 124 Compétences
+La Cour constitutionnelle :
 a) contrôle sur requête la conformité des normes cantonales au droit supérieur; la loi définit la qualité pour
 agir;
 b) traite les litiges relatifs à l’exercice des droits politiques en matière cantonale et communale;
@@ -985,14 +988,17 @@ Dispositions générales
 Art. 132 Statut
 1 Les communes sont des collectivités publiques territoriales dotées de la personnalité juridique.
 2 Leur autonomie est garantie dans les limites de la constitution et de la loi.
-Art. 133 Tâches
-1 La répartition des tâches est régie par les principes de proximité, de subsidiarité, de transparence et
-d’efficacité.
+Art. 133
+
+Tâches
 Source SILGENEVE PUBLIC, 15
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
-2 La loi fixe les tâches qui sont attribuées au canton et celles qui reviennent aux communes. Elle définit les
+1 La
 
+répartition des tâches est régie par les principes de proximité, de subsidiarité, de transparence et
+d’efficacité.
+2 La loi fixe les tâches qui sont attribuées au canton et celles qui reviennent aux communes. Elle définit les
 tâches conjointes et les tâches complémentaires.
 3 Le canton assume les tâches qui excèdent la capacité des communes.
 Art. 134 Participation
@@ -1036,7 +1042,7 @@ Art. 141 Exécutif communal
 1 L’exécutif communal est une autorité collégiale qui s’organise librement.
 2 Il est composé :
 a) d’un conseil administratif de 5 membres dans les communes de plus de 50 000 habitants;
-b) d’un conseil administratif de 3 membres dans les autres communes.(14)
+b) d’un conseil administratif de 3 membres dans les autres communes. (14)
 3 Il est élu tous les 5 ans au système majoritaire. Le premier tour a lieu simultanément à l’élection du conseil
 municipal.
 Art. 142 Incompatibilités
@@ -1046,13 +1052,14 @@ a) collaboratrice ou collaborateur de l’entourage immédiat des membres de l�
 b) cadre supérieur de l’administration communale.
 3 Le mandat de membre de l’exécutif communal est incompatible avec une fonction au sein de l’administration
 communale. La loi fixe les autres incompatibilités.
+Source SILGENEVE PUBLIC, 16
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 
 Section 4
 
 Finances
-Source SILGENEVE PUBLIC, 16
 
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 Art. 143 Principes
 1 La répartition des responsabilités financières tient compte du principe selon lequel chaque tâche est financée
 par la collectivité publique qui en a la responsabilité et qui en bénéficie.
@@ -1108,12 +1115,14 @@ maladie ou de déficience.
 2 Il combat les effets de seuil qui pourraient entraver les mesures d’incitation et d’insertion.
 Art. 150 Service public
 Le service public assume les tâches pour lesquelles une intervention des pouvoirs publics est nécessaire.
-Art. 151 Evaluation
-1 L’Etat évalue périodiquement la pertinence, l’efficacité et l’efficience de son action.
-2 Il s’assure que les conséquences financières de son activité sont maîtrisées.
+Art. 151
+
+Evaluation
 Source SILGENEVE PUBLIC, 17
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+1 L’Etat évalue périodiquement la pertinence, l’efficacité et l’efficience de son action.
+2 Il s’assure que les conséquences financières de son activité sont maîtrisées.
 
 Chapitre II
 
@@ -1171,14 +1180,11 @@ d’imputation des coûts aux pollueurs.
 paysage, doit être compatible avec leur durabilité.
 Art. 158 Climat
 L’Etat met en œuvre des politiques propres à réduire les gaz à effet de serre.
-Art. 159
-
-Eau
 Source SILGENEVE PUBLIC, 18
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+Art. 159 Eau
 1 L’approvisionnement en eau est garanti en quantité et qualité suffisantes. Cette ressource doit être préservée
-
 et économisée.
 2 Sous réserve des droits privés valablement constitués, le lac, les cours d’eau, les nappes d’eau principales et
 profondes, tels que définis par la loi, sont des biens du domaine public et doivent être sauvegardés.
@@ -1233,7 +1239,7 @@ usées, constituent un monopole cantonal dans la mesure permise par le droit fé
 ces derniers, constituent également un monopole cantonal dans la mesure permise par le droit fédéral.(15)
 3 Ces monopoles peuvent être délégués à une institution de droit public. Celle-ci offre également d’autres
 prestations en matière de services industriels, notamment la fourniture du gaz et de l’énergie thermique dans
-les réseaux non structurants, ainsi que le traitement des déchets. (15)
+les réseaux non structurants, ainsi que le traitement des déchets.(15)
 Source SILGENEVE PUBLIC, 19
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
@@ -1277,7 +1283,7 @@ d’enseignement et de recherche.
 2 Le déficit d’exploitation des établissements médicaux de droit public est couvert par une subvention portée
 chaque année au budget de l’Etat.
 Art. 174A(8) Institution genevoise de maintien à domicile(12) (IMAD)
-1 L’Institution genevoise de maintien à domicile(12) (IMAD), de droit public, assure des prestations pour le maintien
+1 L’Institution genevoise de maintien à domicile (12) (IMAD), de droit public, assure des prestations pour le maintien
 à domicile et l’autonomie des personnes.
 2 Le déficit d’exploitation de l’IMAD est couvert par une subvention portée chaque année au budget de l’Etat.
 Art. 175 Libre choix
@@ -1772,6 +1778,7 @@ n.t. : 168/3
 22. n. : 210A
 23. n.t. : 71/1, 77/1
 24. a. : 127
+25. n. : 123/3; n.t. : 123 (note), 123/2
 
 28.02.2016
 05.06.2016
@@ -1818,6 +1825,7 @@ n.t. : 168/3
 09.06.2024
 18.05.2025
 18.05.2025
+18.05.2025
 
 08.07.2023
 08.07.2023
@@ -1828,5 +1836,6 @@ n.t. : 168/3
 06.07.2024
 14.06.2025
 01.07.2025
+16.08.2025
 
 Source SILGENEVE PUBLIC, 28
