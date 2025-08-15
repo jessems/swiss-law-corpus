@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 32"
 title: "Loi sur l’accueil à journée continue"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/218748/fr"
+version: "2025-08-16"
+source: "https://www.lexfind.ch/tolv/255100/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32066"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 6 32: Loi sur l’accueil à journée continue (LAJC)
 
 Source SILGENEVE PUBLIC
 
-Nouvelle loi
+Dernières modifications au 16 août 2025
 
 Loi sur l’accueil à journée
 continue
@@ -166,6 +166,8 @@ rabais selon les conditions fixées par les communes.
 4 Pour déterminer si les familles peuvent bénéficier d’exonérations partielles ou totales, le groupement ou les
 communes non-membres de celui-ci sont habilités à utiliser systématiquement le numéro AVS, au sens de
 l’article 50e, alinéa 3, de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946.
+Art. 10
+
 Principes d’admission et sanctions disciplinaires
 Principes d’admission
 1 Les parents qui désirent que leurs enfants participent aux activités parascolaires définies à l’article 4 doivent
@@ -181,8 +183,6 @@ non-membres du groupement;
 b) l’exclusion provisoire de l’accueil pour une durée supérieure à 3 mois, mais au maximum jusqu’à la fin de
 l’année scolaire, par le comité du groupement, respectivement par l’exécutif communal pour les communes
 non membres.
-Art. 10
-
 Art. 11
 Dispositions relatives au statut du personnel du groupement
 1 Le groupement constitue l’employeur unique du personnel permanent d’animation parascolaire qui est régi
@@ -224,8 +224,8 @@ d’orientation)
 Art. 13
 Prestations
 L’accueil à journée continue au degré secondaire I comprend durant la pause de midi :
-a) en fonction des besoins collectifs, la possibilité pour les enfants de se restaurer et de disposer d’un accueil
-surveillé au sein de l’établissement scolaire ou à proximité de celui-ci;
+a) la possibilité pour chaque enfant de bénéficier d’un repas équilibré à prix réduit et de disposer d’un accueil
+surveillé au sein de l’établissement scolaire ou à proximité directe de celui-ci;(1)
 b) la possibilité pour les enfants de réaliser leurs devoirs de manière autonome.
 Art. 14
 Organisation de l’accueil à journée continue
@@ -282,14 +282,19 @@ rsGE J 6 32: Loi sur l’accueil à journée continue (LAJC)
 statuts du groupement, approuvés par le Conseil d’Etat selon son arrêté du 24 août 1994, restent
 applicables lors de l’entrée en vigueur de la présente loi, à l’exception de leurs dispositions qui seraient en
 contradiction avec la présente loi.
+Modification du 23 mai 2025
+3 Le département dispose d’un délai de 10 ans à compter de l’entrée en vigueur de la présente modification
+pour mettre en place les dispositifs inhérents à l’application de l’article 13, lettre a. (1)
 
 RSG
+J 6 32
 
 Intitulé
 
-J 6 32
-L sur l'accueil à journée continue
-Modification : néant
+L sur l'accueil à journée
+continue
+Modifications :
+1. n. : 21/3; n.t. : 13/a
 
 Date
 d'adoption
@@ -300,5 +305,9 @@ vigueur
 22.03.2019
 
 01.07.2019
+
+23.05.2025
+
+16.08.2025
 
 Source SILGENEVE PUBLIC, 5
