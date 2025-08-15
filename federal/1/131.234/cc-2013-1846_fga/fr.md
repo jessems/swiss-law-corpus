@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Constitution de la République et canton de Genève, du 14 octobre 2012 (Cst.-GE)"
 short: "Cst-GE"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20250701-fr-xml-1.xml"
+version: "2025-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20250816/fr/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20250816-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Constitution<br>de la République et canton de Genève
 
 (Cst-GE)
 
-du 14 octobre 2012 (État le 1<sup>er</sup> juillet 2025)[^1]
+du 14 octobre 2012 (État le 16 août 2025)[^1]
 
 **Préambule**
 
@@ -968,11 +968,13 @@ Le pouvoir judiciaire établit chaque année son budget de fonctionnement, inscr
 
 <sup>2</sup> En dehors des élections générales et de la création de nouvelles juridictions, la loi peut prévoir leur élection par le Grand Conseil.
 
-###### Art. 123 Juges prud’hommes
+###### Art. 123 Exceptions[^23]
 
 <sup>1</sup> Les juges prud’hommes sont élus par le Grand Conseil. L’élection est paritaire et par groupes professionnels.
 
-<sup>2</sup> Les personnes étrangères ayant exercé pendant huit ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton, sont éligibles.
+<sup>2</sup> Les personnes étrangères ayant exercé pendant huit ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton, sont éligibles comme juges prud’hommes.[^24]
+
+<sup>3</sup> Les juges suppléantes et juges suppléants, les juges assesseures et juges assesseurs, les procureures et procureurs extraordinaires et les juges de la Cour d’appel du pouvoir judiciaire sont élus dans tous les cas par le Grand Conseil.[^25]
 
 ### Section 3 Cour constitutionnelle
 
@@ -998,7 +1000,7 @@ La Cour constitutionnelle:
 
 <sup>2</sup> Une minorité de ses membres est issue du pouvoir judiciaire.
 
-###### Art. 127[^23]
+###### Art. 127[^26]
 
 ## Chapitre IV Cour des comptes
 
@@ -1099,8 +1101,8 @@ Les communes sont soumises à la surveillance du Conseil d’État, qui veille �
 Il est composé:
 
 - a) d’un conseil administratif de cinq membres dans les communes de plus de 50 000 habitants;
-- b)[^24] d’un conseil administratif de trois membres dans les autres communes.
-- c)[^25] …
+- b)[^27] d’un conseil administratif de trois membres dans les autres communes.
+- c)[^28] …
 
 <sup>3</sup> Il est élu tous les cinq ans au système majoritaire. Le premier tour a lieu simultanément à l’élection du conseil municipal.
 
@@ -1229,9 +1231,9 @@ Les ressources de l’État sont notamment:
 
 <sup>3</sup> Les impôts des personnes morales sont conçus de manière à préserver leur compétitivité, en prenant en considération les efforts qu’elles entreprennent pour maintenir et développer le plein emploi.
 
-<sup>4</sup> L’État agit en faveur de la réduction de la concurrence fiscale intercantonale.[^26]
+<sup>4</sup> L’État agit en faveur de la réduction de la concurrence fiscale intercantonale.[^29]
 
-<sup>5</sup> L’État lutte contre la fraude, la soustraction et l’escroquerie fiscales.[^27]
+<sup>5</sup> L’État lutte contre la fraude, la soustraction et l’escroquerie fiscales.[^30]
 
 <sup>6</sup>
 
@@ -1239,7 +1241,7 @@ La mise en œuvre cantonale des réformes fédérales de la fiscalité obéit au
 
 - a. préservation du financement des services publics et des prestations à la population;
 - b. maintien du niveau des recettes fiscales cantonales et communales;
-- c. renforcement de la progressivité de l’impôt.[^28]
+- c. renforcement de la progressivité de l’impôt.[^31]
 
 ###### Art. 156 Frein à l’endettement
 
@@ -1331,13 +1333,13 @@ La politique énergétique de l’État est fondée sur les principes suivants:
 
 <sup>1</sup> L’approvisionnement et la distribution d’eau et d’électricité, ainsi que l’évacuation et le traitement des eaux usées, constituent un monopole cantonal dans la mesure permise par le droit fédéral.
 
-<sup>2</sup> L’énergie thermique distribuée et fournie par les réseaux thermiques structurants, ainsi que le déploiement de ces derniers, constituent également un monopole cantonal dans la mesure permise par le droit fédéral.[^29]
+<sup>2</sup> L’énergie thermique distribuée et fournie par les réseaux thermiques structurants, ainsi que le déploiement de ces derniers, constituent également un monopole cantonal dans la mesure permise par le droit fédéral.[^32]
 
-<sup>3</sup> Ces monopoles peuvent être délégués à une institution de droit public. Celle-ci offre également d’autres prestations en matière de services industriels, notamment la fourniture du gaz et de l’énergie thermique dans les réseaux non structurants, ainsi que le traitement des déchets.[^30]
+<sup>3</sup> Ces monopoles peuvent être délégués à une institution de droit public. Celle-ci offre également d’autres prestations en matière de services industriels, notamment la fourniture du gaz et de l’énergie thermique dans les réseaux non structurants, ainsi que le traitement des déchets.[^33]
 
-<sup>4</sup> Elle rachète à des conditions adéquates l’énergie renouvelable produite par des particuliers ou des entreprises.[^31]
+<sup>4</sup> Elle rachète à des conditions adéquates l’énergie renouvelable produite par des particuliers ou des entreprises.[^34]
 
-<sup>5</sup> Elle ne pratique pas de tarifs dégressifs non conformes aux objectifs de la politique énergétique de l’État.[^32]
+<sup>5</sup> Elle ne pratique pas de tarifs dégressifs non conformes aux objectifs de la politique énergétique de l’État.[^35]
 
 ###### Art. 169 Énergie nucléaire
 
@@ -1381,7 +1383,7 @@ Les autorités cantonales s’opposent par tous les moyens à leur disposition e
 
 <sup>2</sup> Le déficit d’exploitation des établissements médicaux de droit public est couvert par une subvention portée chaque année au budget de l’État.
 
-###### Art. 174A[^33] Institution genevoise de maintien à domicile (IMAD)[^34]
+###### Art. 174A[^36] Institution genevoise de maintien à domicile (IMAD)[^37]
 
 <sup>1</sup> L’Institution genevoise de maintien à domicile (IMAD), de droit public, assure des prestations pour le maintien à domicile et l’autonomie des personnes.
 
@@ -1475,11 +1477,11 @@ L’État assure la sécurité et l’ordre public.
 
 <sup>1</sup> L’État encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité.
 
-<sup>2</sup> L’État prend des mesures afin de réduire les risques liés à l’utilisation de produits phytosanitaires. Il encourage le développement de méthodes alternatives permettant d’en limiter l’usage, notamment par un soutien économique ou technique.[^35]
+<sup>2</sup> L’État prend des mesures afin de réduire les risques liés à l’utilisation de produits phytosanitaires. Il encourage le développement de méthodes alternatives permettant d’en limiter l’usage, notamment par un soutien économique ou technique.[^38]
 
-<sup>3</sup> Il promeut les produits agricoles du canton.[^36]
+<sup>3</sup> Il promeut les produits agricoles du canton.[^39]
 
-<sup>4</sup> Il soutient la formation et l’emploi dans l’agriculture.[^37]
+<sup>4</sup> Il soutient la formation et l’emploi dans l’agriculture.[^40]
 
 ###### Art. 188 Consommation
 
@@ -1513,7 +1515,7 @@ L’État veille à l’information et à la protection des consommatrices et co
 
 <sup>4</sup> Un établissement autonome de droit public gère les transports publics.
 
-###### Art. 191A[^38] Trafic aérien
+###### Art. 191A[^41] Trafic aérien
 
 <sup>1</sup> L’Aéroport international de Genève est un établissement de droit public.
 
@@ -1531,7 +1533,7 @@ L’État veille à l’information et à la protection des consommatrices et co
 
 <sup>3</sup> L’État peut conclure des partenariats avec le secteur privé.
 
-###### Art. 192A[^39] Traversée du Lac
+###### Art. 192A[^42] Traversée du Lac
 
 <sup>1</sup> Pour lutter contre l’engorgement des voies de communication, renforcer la prospérité de la région et améliorer la qualité de vie, le canton réalise une Traversée du Lac permettant l’achèvement du contournement de Genève.
 
@@ -1623,9 +1625,9 @@ L’offre de places d’accueil de jour pour les enfants en âge préscolaire es
 
 <sup>2</sup> Il fixe les allocations familiales minimales.
 
-<sup>3</sup> Il garantit, en complément de la législation fédérale, une assurance financée à part égale par les employeurs et employés de seize semaines au moins en cas de maternité et de huit semaines au moins pour l’autre parent. Sur demande commune des deux bénéficiaires de l’assurance, l’État garantit la possibilité pour l’un des bénéficiaires de reporter deux semaines de l’assurance en faveur de l’autre bénéficiaire.[^40]
+<sup>3</sup> Il garantit, en complément de la législation fédérale, une assurance financée à part égale par les employeurs et employés de seize semaines au moins en cas de maternité et de huit semaines au moins pour l’autre parent. Sur demande commune des deux bénéficiaires de l’assurance, l’État garantit la possibilité pour l’un des bénéficiaires de reporter deux semaines de l’assurance en faveur de l’autre bénéficiaire.[^43]
 
-<sup>4</sup> L’al. 3 s’applique par analogie en cas d’adoption ou d’accueil avec hébergement à caractère permanent. Le conjoint ou partenaire enregistré du parent adoptant ou accueillant bénéficie alors de l’assurance de l’autre parent.[^41]
+<sup>4</sup> L’al. 3 s’applique par analogie en cas d’adoption ou d’accueil avec hébergement à caractère permanent. Le conjoint ou partenaire enregistré du parent adoptant ou accueillant bénéficie alors de l’assurance de l’autre parent.[^44]
 
 ###### Art. 206 Solidarité intergénérationnelle
 
@@ -1657,7 +1659,7 @@ L’État prend en compte les exigences de la solidarité intergénérationnelle
 
 <sup>2</sup> Il facilite leur naturalisation. La procédure est simple et rapide. Elle ne peut donner lieu qu’à un émolument destiné à la couverture des frais.
 
-###### Art. 210A[^42] Lutte contre les discriminations et la haine
+###### Art. 210A[^45] Lutte contre les discriminations et la haine
 
 <sup>1</sup> L’État met en œuvre une politique de lutte contre les discriminations et la haine.
 
@@ -1705,7 +1707,7 @@ L’État prend en compte les exigences de la solidarité intergénérationnelle
 
 ### Section 13 Culture, patrimoine et loisirs
 
-###### Art. 216[^43] Art et culture
+###### Art. 216[^46] Art et culture
 
 <sup>1</sup> L’État promeut la création artistique et l’activité culturelle. Il garantit leur diversité, leur accessibilité et leur enseignement. Il encourage les échanges culturels.
 
@@ -1753,7 +1755,7 @@ L’État prend en compte les exigences de la solidarité intergénérationnelle
 
 <sup>1</sup> Le contrôle externe de l’État est assuré par la Cour des comptes.
 
-<sup>2</sup> La révision des comptes de l’État est assurée par la Cour des comptes.[^44]
+<sup>2</sup> La révision des comptes de l’État est assurée par la Cour des comptes.[^47]
 
 ###### Art. 223 Secret de fonction
 
@@ -1797,7 +1799,7 @@ L’art. 131 s’applique par analogie au contrôle et à l’audit internes, ai
 
 <sup>2</sup> Les personnes privées des droits politiques à l’entrée en vigueur de la présente constitution le restent jusqu’à décision d’une autorité judiciaire, mais au plus tard durant trois ans. Elles peuvent s’adresser en tout temps à l’autorité visée à l’alinéa précédent ou à l’autorité judiciaire désignée par la loi d’application, qui statuera sur la suspension ou non des droits politiques et le cas échéant sur son étendue.
 
-<sup>3</sup> Les personnes privées des droits politiques à l’entrée en vigueur de la loi constitutionnelle du 29 novembre 2020 recouvrent immédiatement ces droits.[^45]
+<sup>3</sup> Les personnes privées des droits politiques à l’entrée en vigueur de la loi constitutionnelle du 29 novembre 2020 recouvrent immédiatement ces droits.[^48]
 
 ###### Art. 229 Disposition transitoire ad art. 56 à 64 et 71 à 76 (initiatives populaires)
 
@@ -2683,26 +2685,29 @@ Votation 45, 46, 63, 75
 [^20]: Accepté en votation populaire du 27 sept. 2020, en vigueur depuis le 17 oct. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 1, 1414).
 [^21]: Abrogé en votation populaire du 27 sept. 2020, avec effet au 17 oct. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 1, 1414).
 [^22]: Acceptée en votation populaire du 28 nov. 2021, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 6 al. 1; 2022 2963).
-[^23]: Abrogé en votation populaire du 18 mai 2025, avec effet au 1er juil. 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 4, 771).
-[^24]: Acceptée en votation populaire du 28 nov. 2021, en vigueur depuis le 1er juin 2025. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 6 al. 1; 2022 2963). Teneur jusqu’au 31 mai 2025: «d’un conseil administratif de trois membres dans les communes de plus de 3000 habitants»
-[^25]: Abrogée en votation populaire du 28 nov. 2021, avec effet au 1er juin 2025. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 6 al. 1; 2022 2963). Teneur jusqu’au 31 mai 2025: «d’un maire et de deux adjoints dans les autres communes»
-[^26]: Accepté en votation populaire du 27 sept. 2020, en vigueur depuis le 17 oct. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 1, 1414).
-[^27]: Accepté en votation populaire du 27 sept. 2020, en vigueur depuis le 17 oct. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 1, 1414).
-[^28]: Accepté en votation populaire du 27 sept. 2020, en vigueur depuis le 17 oct. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 1, 1414).
-[^29]: Accepté en votation populaire du 13 fév. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 6 al. 2; 2022 2963).
-[^30]: Accepté en votation populaire du 13 fév. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 6 al. 2; 2022 2963).
-[^31]: Accepté en votation populaire du 13 fév. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 6 al. 2; 2022 2963).
+[^23]: Accepté en votation populaire du 18 mai 2025, en vigueur depuis le 16 août 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 4, 771).
+[^24]: Accepté en votation populaire du 18 mai 2025, en vigueur depuis le 16 août 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 4, 771).
+[^25]: Accepté en votation populaire du 18 mai 2025, en vigueur depuis le 16 août 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 4, 771).
+[^26]: Abrogé en votation populaire du 18 mai 2025, avec effet au 1er juil. 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 4, 771).
+[^27]: Acceptée en votation populaire du 28 nov. 2021, en vigueur depuis le 1er juin 2025. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 6 al. 1; 2022 2963). Teneur jusqu’au 31 mai 2025: «d’un conseil administratif de trois membres dans les communes de plus de 3000 habitants»
+[^28]: Abrogée en votation populaire du 28 nov. 2021, avec effet au 1er juin 2025. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 6 al. 1; 2022 2963). Teneur jusqu’au 31 mai 2025: «d’un maire et de deux adjoints dans les autres communes»
+[^29]: Accepté en votation populaire du 27 sept. 2020, en vigueur depuis le 17 oct. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 1, 1414).
+[^30]: Accepté en votation populaire du 27 sept. 2020, en vigueur depuis le 17 oct. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 1, 1414).
+[^31]: Accepté en votation populaire du 27 sept. 2020, en vigueur depuis le 17 oct. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 1, 1414).
 [^32]: Accepté en votation populaire du 13 fév. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 6 al. 2; 2022 2963).
-[^33]: Accepté en votation populaire du 27 sept. 2020, en vigueur depuis le 17 oct. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 1, 1414).
-[^34]: La dénomination de l’unité administrative a été adaptée en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^35]: Accepté en votation populaire du 24 nov. 2019, en vigueur depuis le 21 déc. 2019. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 3; 2020 4969).
-[^36]: Accepté en votation populaire du 24 nov. 2019, en vigueur depuis le 21 déc. 2019. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 3; 2020 4969).
-[^37]: Accepté en votation populaire du 24 nov. 2019, en vigueur depuis le 21 déc. 2019. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 3; 2020 4969).
+[^33]: Accepté en votation populaire du 13 fév. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 6 al. 2; 2022 2963).
+[^34]: Accepté en votation populaire du 13 fév. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 6 al. 2; 2022 2963).
+[^35]: Accepté en votation populaire du 13 fév. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 6 al. 2; 2022 2963).
+[^36]: Accepté en votation populaire du 27 sept. 2020, en vigueur depuis le 17 oct. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 1, 1414).
+[^37]: La dénomination de l’unité administrative a été adaptée en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^38]: Accepté en votation populaire du 24 nov. 2019, en vigueur depuis le 21 déc. 2019. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 3; 2020 4969).
-[^39]: Accepté en votation populaire du 5 juin 2016, en vigueur depuis le 2 juil. 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. b, 1383).
-[^40]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 8 juil. 2023. Garantie de l’Ass. féd. du 22 sept. 2026 (FF 2026 3035 art. 1; 2024 1245).
-[^41]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 8 juil. 2023. Garantie de l’Ass. féd. du 22 sept. 2026 (FF 2026 3035 art. 1; 2024 1245). Les éléments «ou d’accueil avec hébergement à caractère permanent» et «ou accueillant» ne sont pas garantis.
-[^42]: Accepté en votation populaire du 9 juin 2024, en vigueur depuis le 6 juil. 2024. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 5, 1707).
-[^43]: Accepté en votation populaire du 19 mai 2019, en vigueur depuis le 15 juin 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 5, 139).
-[^44]: Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le 30 mars 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. a, 1383).
-[^45]: Accepté en votation populaire du 29 nov. 2020, en vigueur depuis le 19 déc. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 2, 1414).
+[^39]: Accepté en votation populaire du 24 nov. 2019, en vigueur depuis le 21 déc. 2019. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 3; 2020 4969).
+[^40]: Accepté en votation populaire du 24 nov. 2019, en vigueur depuis le 21 déc. 2019. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 3; 2020 4969).
+[^41]: Accepté en votation populaire du 24 nov. 2019, en vigueur depuis le 21 déc. 2019. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 3; 2020 4969).
+[^42]: Accepté en votation populaire du 5 juin 2016, en vigueur depuis le 2 juil. 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. b, 1383).
+[^43]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 8 juil. 2023. Garantie de l’Ass. féd. du 22 sept. 2026 (FF 2026 3035 art. 1; 2024 1245).
+[^44]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 8 juil. 2023. Garantie de l’Ass. féd. du 22 sept. 2026 (FF 2026 3035 art. 1; 2024 1245). Les éléments «ou d’accueil avec hébergement à caractère permanent» et «ou accueillant» ne sont pas garantis.
+[^45]: Accepté en votation populaire du 9 juin 2024, en vigueur depuis le 6 juil. 2024. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 5, 1707).
+[^46]: Accepté en votation populaire du 19 mai 2019, en vigueur depuis le 15 juin 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 5, 139).
+[^47]: Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le 30 mars 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. a, 1383).
+[^48]: Accepté en votation populaire du 29 nov. 2020, en vigueur depuis le 19 déc. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 2, 1414).
