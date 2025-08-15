@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Costituzione della Repubblica e Cantone di Ginevra, del 14 ottobre 2012 (Cost.-GE)"
 short: "Cost.-GE"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20250701-it-xml-1.xml"
+version: "2025-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20250816/it/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20250816-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Costituzione <br>della Repubblica e Cantone di Ginevra
 
 (Cost.-GE)
 
-del 14 ottobre 2012 (Stato 1° luglio 2025)[^2]
+del 14 ottobre 2012 (Stato 16 agosto 2025)[^2]
 
 **Preambolo**
 
@@ -970,11 +970,13 @@ Il potere giudiziario allestisce ogni anno il proprio preventivo di funzionament
 
 <sup>2</sup> La legge può prevedere che sia il Gran Consiglio a eleggerli, eccetto per le elezioni generali e la creazione di nuove giurisdizioni.
 
-###### Art. 123 Giudici probiviri
+###### Art. 123 Eccezioni[^24]
 
 <sup>1</sup> I giudici probiviri sono eletti dal Gran Consiglio. L’elezione è paritaria e per gruppi professionali.
 
-<sup>2</sup> Possono essere eletti stranieri che hanno esercitato la propria attività professionale in Svizzera per almeno otto anni, di cui almeno l’ultimo nel Cantone.
+<sup>2</sup> Possono essere eletti alla funzione di giudice proboviro stranieri che hanno esercitato la propria attività professionale in Svizzera per almeno otto anni, di cui almeno l’ultimo nel Cantone.[^25]
+
+<sup>3</sup> I giudici supplenti, i giudici assessori, i procuratori straordinari e i giudici della Corte d’appello del potere giudiziario sono eletti in ogni caso dal Gran Consiglio.[^26]
 
 ### Sezione 3: Corte costituzionale
 
@@ -1000,7 +1002,7 @@ La Corte costituzionale:
 
 <sup>2</sup> Una minoranza dei suoi membri proviene dal potere giudiziario.
 
-###### Art. 127[^24]
+###### Art. 127[^27]
 
 ## Capitolo 4: Corte dei conti
 
@@ -1101,8 +1103,8 @@ I Comuni sottostanno alla vigilanza del Consiglio di Stato che provvede affinch�
 È costituito:
 
 - a) di un Municipio composto di cinque membri nei Comuni con più di 50 000 abitanti;
-- b)[^25] di un Municipio composto di tre membri negli altri Comuni;
-- c)[^26] …
+- b)[^28] di un Municipio composto di tre membri negli altri Comuni;
+- c)[^29] …
 
 <sup>3</sup> Il Municipio è eletto ogni cinque anni secondo il sistema maggioritario. Il primo turno ha luogo contemporaneamente all’elezione del Consiglio comunale.
 
@@ -1231,9 +1233,9 @@ Le risorse dello Stato sono segnatamente:
 
 <sup>3</sup> Le imposte sulle persone giuridiche sono concepite in modo da preservare la competitività di queste ultime tenendo conto dei loro sforzi intesi a salvaguardare e sviluppare la piena occupazione.
 
-<sup>4</sup> Lo Stato agisce in favore della riduzione della concorrenza fiscale intercantonale.[^27]
+<sup>4</sup> Lo Stato agisce in favore della riduzione della concorrenza fiscale intercantonale.[^30]
 
-<sup>5</sup> Lo Stato combatte la frode e la sottrazione fiscale.[^28]
+<sup>5</sup> Lo Stato combatte la frode e la sottrazione fiscale.[^31]
 
 <sup>6</sup>
 
@@ -1241,7 +1243,7 @@ L’attuazione cantonale delle riforme federali della fiscalità rispetta i prin
 
 - a) preservazione del finanziamento dei servizi pubblici e delle prestazioni in favore della popolazione;
 - b) mantenimento del livello delle entrate fiscali cantonali e comunali;
-- c) rafforzamento della progressività dell’imposta.[^29]
+- c) rafforzamento della progressività dell’imposta.[^32]
 
 ###### Art. 156 Freno all’indebitamento
 
@@ -1333,13 +1335,13 @@ La politica energetica dello Stato si fonda sui principi seguenti:
 
 <sup>1</sup> L’approvvigionamento e la distribuzione di acqua ed elettricità, nonché l’evacuazione e la depurazione delle acque reflue, costituiscono un monopolio cantonale nei limiti di quanto consentito dal diritto federale.
 
-<sup>2</sup> L’energia termica distribuita e fornita dalle reti termiche strutturali, nonché l’impiego di queste ultime, costituiscono pure un monopolio cantonale nei limiti di quanto consentito dal diritto federale.[^30]
+<sup>2</sup> L’energia termica distribuita e fornita dalle reti termiche strutturali, nonché l’impiego di queste ultime, costituiscono pure un monopolio cantonale nei limiti di quanto consentito dal diritto federale.[^33]
 
-<sup>3</sup> Tali monopoli possono essere delegati a un ente di diritto pubblico. Quest’ultimo offre anche prestazioni nel campo dei servizi industriali, in particolare la fornitura di gas ed energia termica nelle reti non strutturali e lo smaltimento dei rifiuti.[^31]
+<sup>3</sup> Tali monopoli possono essere delegati a un ente di diritto pubblico. Quest’ultimo offre anche prestazioni nel campo dei servizi industriali, in particolare la fornitura di gas ed energia termica nelle reti non strutturali e lo smaltimento dei rifiuti.[^34]
 
-<sup>4</sup> L’ente di diritto pubblico acquista a condizioni eque l’energia prodotta da privati o imprese attraverso fonti rinnovabili.[^32]
+<sup>4</sup> L’ente di diritto pubblico acquista a condizioni eque l’energia prodotta da privati o imprese attraverso fonti rinnovabili.[^35]
 
-<sup>5</sup> Non pratica tariffe decrescenti non conformi agli obiettivi della politica energetica dello Stato.[^33]
+<sup>5</sup> Non pratica tariffe decrescenti non conformi agli obiettivi della politica energetica dello Stato.[^36]
 
 ###### Art. 169 Energia nucleare
 
@@ -1377,7 +1379,7 @@ Le autorità cantonali si oppongono con ogni mezzo di cui dispongono e nei limit
 
 <sup>3</sup> Lo Stato sostiene chi assiste membri della famiglia.
 
-###### Art. 174A[^34] Servizio ginevrino per il mantenimento a domicilio (IMAD)[^35]
+###### Art. 174A[^37] Servizio ginevrino per il mantenimento a domicilio (IMAD)[^38]
 
 <sup>1</sup> Il Servizio ginevrino per il mantenimento a domicilio (IMAD) è un ente di diritto pubblico che fornisce prestazioni in favore del mantenimento a domicilio e dell’autonomia delle persone.
 
@@ -1477,11 +1479,11 @@ Lo Stato garantisce la sicurezza e l’ordine pubblico.
 
 <sup>1</sup> Lo Stato promuove un’agricoltura diversificata e di qualità, rispettosa dell’ambiente e di prossimità.
 
-<sup>2</sup> Prende misure al fine di ridurre i rischi connessi all’uso di prodotti fitosanitari. Promuove lo sviluppo di metodi alternativi con cui limitarne l’uso, segnatamente per mezzo di un sostegno economico o tecnico.[^36]
+<sup>2</sup> Prende misure al fine di ridurre i rischi connessi all’uso di prodotti fitosanitari. Promuove lo sviluppo di metodi alternativi con cui limitarne l’uso, segnatamente per mezzo di un sostegno economico o tecnico.[^39]
 
-<sup>3</sup> Promuove i prodotti agricoli del Cantone.[^37]
+<sup>3</sup> Promuove i prodotti agricoli del Cantone.[^40]
 
-<sup>4</sup> Sostiene la formazione e l’impiego nell’agricoltura.[^38]
+<sup>4</sup> Sostiene la formazione e l’impiego nell’agricoltura.[^41]
 
 ###### Art. 188 Consumo
 
@@ -1515,7 +1517,7 @@ Lo Stato assicura l’informazione e la tutela dei consumatori.
 
 <sup>4</sup> Un ente autonomo di diritto pubblico gestisce i trasporti pubblici.
 
-###### Art. 191A[^39] Traffico aereo
+###### Art. 191A[^42] Traffico aereo
 
 <sup>1</sup> L’aeroporto internazionale di Ginevra è un ente di diritto pubblico.
 
@@ -1533,7 +1535,7 @@ Lo Stato assicura l’informazione e la tutela dei consumatori.
 
 <sup>3</sup> Lo Stato può concludere accordi di partenariato con il settore privato.
 
-###### Art. 192A[^40] Trasversale lacustre
+###### Art. 192A[^43] Trasversale lacustre
 
 <sup>1</sup> Per ovviare ai problemi di capacità delle vie di comunicazione, accrescere la prosperità della regione e migliorare la qualità di vita, il Cantone realizza una Trasversale lacustre che permetta di completare la circonvallazione di Ginevra.
 
@@ -1625,9 +1627,9 @@ L’offerta di posti di custodia diurna per bambini in età prescolare è adegua
 
 <sup>2</sup> Fissa l’ammontare minimo degli assegni familiari.
 
-<sup>3</sup> Garantisce, a complemento di quanto previsto dal diritto federale, un’assicurazione finanziata in parti uguali dai datori di lavoro e dai lavoratori di almeno 16 settimane in caso di maternità e di almeno otto settimane per l’altro genitore. Su richiesta congiunta dei due beneficiari dell’assicurazione, lo Stato garantisce la possibilità a uno dei due beneficiari di trasferire due settimane a favore dell’altro beneficiario.[^41]
+<sup>3</sup> Garantisce, a complemento di quanto previsto dal diritto federale, un’assicurazione finanziata in parti uguali dai datori di lavoro e dai lavoratori di almeno 16 settimane in caso di maternità e di almeno otto settimane per l’altro genitore. Su richiesta congiunta dei due beneficiari dell’assicurazione, lo Stato garantisce la possibilità a uno dei due beneficiari di trasferire due settimane a favore dell’altro beneficiario.[^44]
 
-<sup>4</sup> Il capoverso 3 si applica per analogia in caso di adozione *o di affidamento residenziale permanente*. Il coniuge o il partner registrato del genitore adottivo *o affidatario* beneficia in tal caso dell’assicurazione dell’altro genitore.[^42]
+<sup>4</sup> Il capoverso 3 si applica per analogia in caso di adozione *o di affidamento residenziale permanente*. Il coniuge o il partner registrato del genitore adottivo *o affidatario* beneficia in tal caso dell’assicurazione dell’altro genitore.[^45]
 
 ###### Art. 206 Solidarietà intergenerazionale
 
@@ -1659,7 +1661,7 @@ Lo Stato tiene conto delle esigenze della solidarietà intergenerazionale nella 
 
 <sup>2</sup> Facilita la loro naturalizzazione. La procedura è semplice e rapida. Può essere richiesto un emolumento solo a copertura delle spese.
 
-###### Art. 210A[^43] Lotta contro le discriminazioni e l’odio
+###### Art. 210A[^46] Lotta contro le discriminazioni e l’odio
 
 <sup>1</sup> Lo Stato attua una politica di lotta contro le discriminazioni e l’odio.
 
@@ -1707,7 +1709,7 @@ Lo Stato tiene conto delle esigenze della solidarietà intergenerazionale nella 
 
 ### Sezione 13: Cultura, patrimonio e tempo libero
 
-###### Art. 216[^44] Arte e cultura
+###### Art. 216[^47] Arte e cultura
 
 <sup>1</sup> Lo Stato promuove la creazione artistica e le attività culturali. Ne garantisce la varietà, l’accessibilità e l’insegnamento. Incoraggia gli scambi culturali.
 
@@ -1755,7 +1757,7 @@ Lo Stato tiene conto delle esigenze della solidarietà intergenerazionale nella 
 
 <sup>1</sup> Il controllo esterno dello Stato è assicurato dalla Corte dei Conti.
 
-<sup>2</sup> La revisione dei conti dello Stato è assicurata dalla Corte dei Conti.[^45]
+<sup>2</sup> La revisione dei conti dello Stato è assicurata dalla Corte dei Conti.[^48]
 
 ###### Art. 223 Segreto d’ufficio
 
@@ -1799,7 +1801,7 @@ L’articolo 131 si applica per analogia al controllo e alla verifica interni ol
 
 <sup>2</sup> Le persone private dei diritti politici al momento dell’entrata in vigore della presente Costituzione restano prive di tali diritti fino alla decisione di un’autorità giudiziaria, ma al massimo per tre anni. Possono rivolgersi in qualsiasi momento all’autorità indicata nel capoverso precedente o all’autorità giudiziaria designata dalla legge di applicazione, che deciderà sulla sospensione o meno dei diritti politici e, se del caso, della sua entità.
 
-<sup>3</sup> Le persone private dei diritti politici riacquisiscono immediatamente tali diritti con l’entrata in vigore della legge costituzionale del 29 novembre 2020.[^46]
+<sup>3</sup> Le persone private dei diritti politici riacquisiscono immediatamente tali diritti con l’entrata in vigore della legge costituzionale del 29 novembre 2020.[^49]
 
 ###### Art. 229 Disposizione transitoria degli articoli 56‒64 e 71‒76<br>(Iniziative popolari)
 
@@ -2328,8 +2330,10 @@ Elezione(i) 52ss
   - – Consiglio comunale 53, 81
   - – Esecutivo comunale 53, 81, 141
 - – dei
+  - – giudici della Corte d’Appello 123
   - – giudici probiviri 123
   - – magistrati del potere giudiziario 122, 123
+  - – procuratori 123
 - – del
   - – Consiglio di Stato 102
   - – Gran Consiglio 81, 102
@@ -2934,26 +2938,29 @@ Voto
 [^21]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
 [^22]: Abrogato nella votazione popolare del 27 feb. 2020, con effetto dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
 [^23]: Accettato nella votazione popolare il 28 nov. 2021, in vigore dal 1° giu. 2023. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963).
-[^24]: Abrogato nella votazione popolare del 18 mag. 2025, con effetto dal 1° lug. 2025. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 4, 771).
-[^25]: Accettato nella votazione popolare il 28 nov. 2021, in vigore dal 1° giu. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963). Fino al 31 mag. 2025: b. di un Municipio composto di tre membri nei Comuni con più di 3000 abitanti;
-[^26]: Abrogato nella votazione popolare il 28 nov. 2021, con effetto dal 1° giu. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963). Fino al 31 mag. 2025: c. di un sindaco e di due assessori negli altri Comuni.
-[^27]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
-[^28]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
-[^29]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
-[^30]: Accettato in votazione popolare il 13 feb. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 2; 2022 2963).
-[^31]: Accettato in votazione popolare il 13 feb. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 2; 2022 2963).
-[^32]: Accettato in votazione popolare il 13 feb. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 2; 2022 2963).
+[^24]: Accettato nella votazione popolare del 18 mag. 2025, in vigore dal 16 ago. 2025. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 4, 771).
+[^25]: Accettato nella votazione popolare del 18 mag. 2025, in vigore dal 16 ago. 2025. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 4, 771).
+[^26]: Accettato nella votazione popolare del 18 mag. 2025, in vigore dal 16 ago. 2025. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 4, 771).
+[^27]: Abrogato nella votazione popolare del 18 mag. 2025, con effetto dal 1° lug. 2025. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 4, 771).
+[^28]: Accettato nella votazione popolare il 28 nov. 2021, in vigore dal 1° giu. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963). Fino al 31 mag. 2025: b. di un Municipio composto di tre membri nei Comuni con più di 3000 abitanti;
+[^29]: Abrogato nella votazione popolare il 28 nov. 2021, con effetto dal 1° giu. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 1; 2022 2963). Fino al 31 mag. 2025: c. di un sindaco e di due assessori negli altri Comuni.
+[^30]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
+[^31]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
+[^32]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
 [^33]: Accettato in votazione popolare il 13 feb. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 2; 2022 2963).
-[^34]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
-[^35]: La designazione dell’unità amministrative è stata adeguata in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^36]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
-[^37]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
-[^38]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
+[^34]: Accettato in votazione popolare il 13 feb. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 2; 2022 2963).
+[^35]: Accettato in votazione popolare il 13 feb. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 2; 2022 2963).
+[^36]: Accettato in votazione popolare il 13 feb. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 6 cpv. 2; 2022 2963).
+[^37]: Accettato nella votazione popolare del 27 feb. 2020, in vigore dal 17 ott. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 1, 1414).
+[^38]: La designazione dell’unità amministrative è stata adeguata in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
 [^39]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
-[^40]: Accettato in votazione popolare il 5 giu. 2016, in vigore dal 2 lug. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. b 1307).
-[^41]: Accettato in votazione popolare il 18 giu. 2023, in vigore dall’8 lug. 2023. Garanzia dell’AF del 22 set. 2026 (FF 2026 3035 art. 1; 2024 1245).
-[^42]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 8 lug. 2023. Garanzia dell’AF del 22 set. 2026 ( FF 2026 3035 art. 1; 2024 1245). Gli elementi di testo «ou d’accueil avec hébergement à caractère permanent» («o di affidamento residenziale permanente») e «ou accueillant» («o affidatario») non sono garantiti.
-[^43]: Accettato nella votazione del 9 giu. 2024, in vigore dal 6 lug. 2024. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 5, 1707).
-[^44]: Accettato nella votazione popolare del 19 mag. 2019, in vigore dal 15 giu. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 5 137).
-[^45]: Accettato in votazione popolare il 28 feb. 2016, in vigore dal 30 mar. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. a 1307).
-[^46]: Accettato nella votazione popolare del 29 nov. 2020, in vigore dal 19 dic. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 2, 1414).
+[^40]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
+[^41]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
+[^42]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
+[^43]: Accettato in votazione popolare il 5 giu. 2016, in vigore dal 2 lug. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. b 1307).
+[^44]: Accettato in votazione popolare il 18 giu. 2023, in vigore dall’8 lug. 2023. Garanzia dell’AF del 22 set. 2026 (FF 2026 3035 art. 1; 2024 1245).
+[^45]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 8 lug. 2023. Garanzia dell’AF del 22 set. 2026 ( FF 2026 3035 art. 1; 2024 1245). Gli elementi di testo «ou d’accueil avec hébergement à caractère permanent» («o di affidamento residenziale permanente») e «ou accueillant» («o affidatario») non sono garantiti.
+[^46]: Accettato nella votazione del 9 giu. 2024, in vigore dal 6 lug. 2024. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 5, 1707).
+[^47]: Accettato nella votazione popolare del 19 mag. 2019, in vigore dal 15 giu. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 5 137).
+[^48]: Accettato in votazione popolare il 28 feb. 2016, in vigore dal 30 mar. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. a 1307).
+[^49]: Accettato nella votazione popolare del 29 nov. 2020, in vigore dal 19 dic. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 2, 1414).
