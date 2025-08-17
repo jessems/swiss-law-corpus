@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.34"
 title: "Règlement relatif au service de l'accueil du degré secondaire II"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249880/fr"
+version: "2025-08-18"
+source: "https://www.lexfind.ch/tolv/255110/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32013"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.34: Règlement relatif au service de l'accueil du degré secondaire 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2025
+Dernières modifications au 18 août 2025
 
 Règlement relatif au service de
 l'accueil du degré secondaire II
@@ -64,7 +64,7 @@ Classes d'accueil
 1 Les classes d'accueil reçoivent des élèves migrants allophones récemment arrivés à Genève désirant suivre
 une formation scolaire qui leur permettra soit de continuer des études, soit d'entrer dans une filière
 professionnelle.
-2 Les classes d’accueil peuvent varier de l'alphabétisation à la préparation d'une 12 e année.
+2 Les classes d’accueil peuvent varier de l'alphabétisation à la préparation d'une 12e année.
 Art. 4
 Classes d'insertion scolaire
 Les classes d’insertion scolaire sont des classes qui reçoivent des élèves allophones qui n’ont pas un niveau
@@ -84,6 +84,11 @@ L'accueil scolaire est une structure offerte à mi-temps à des jeunes francopho
 d'octobre) et allophones récemment arrivés à Genève et qui ne peuvent pas être intégrés directement dans une
 classe du secondaire II ou dans une classe d'accueil, faute de place, pour des raisons personnelles ou parce
 que leur niveau scolaire n'a pas encore été évalué.
+Art. 6A(5) Classes d'orientation professionnelle
+1 Les classes d'orientation professionnelle reçoivent des élèves qui n'ont pas acquis le niveau scolaire et
+l'autonomie exigée pour une entrée en formation professionnelle.
+2 Ces classes ont pour but de permettre aux élèves d'améliorer leur niveau scolaire, d'évaluer leur potentiel
+d'apprentissage et de leur enseigner les codes de socialisation en usage dans le canton.
 
 Chapitre III
 
@@ -144,21 +149,31 @@ Evaluation du travail
 1 Les modalités d'évaluation du travail sont les suivantes :
 a) les travaux sont établis sous la forme de récitations, d'épreuves ou de rapports;
 b) la récitation ne porte que sur un champ restreint et récent. Elle ne doit pas être obligatoirement annoncée;
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.34: Règlement relatif au service de l'accueil du degré secondaire II(3) (RSADS-II)
 c) l'épreuve est de plus grande envergure et doit obligatoirement être annoncée. Elle a une pondération plus
 élevée qu'une récitation;
 d) le rapport ou dossier est un travail non ponctuel exécuté par l'élève pour une échéance fixée par
 l'enseignant;
 e) les épreuves et récitations sont corrigées au plus vite et restituées aux élèves avec le corrigé et les critères
 de correction.
-Source SILGENEVE PUBLIC, 2
-
-rsGE C 1 10.34: Règlement relatif au service de l'accueil du degré secondaire II(3) (RSADS-II)
 2 L'appréciation de comportement est remise trimestriellement et prend en compte les arrivées tardives, les
-
 absences injustifiées et la conduite générale de l'élève durant les cours.
 Art. 12
 Bulletins scolaires
 Les bulletins scolaires sont édités trimestriellement.
+Art. 12A(5) Orientation à l'issue des classes d'insertion
+Classes d'insertion scolaire
+1 A l'issue de la classe d'insertion scolaire, l'élève est généralement orienté vers le collège de Genève, l'école
+de culture générale ou la formation professionnelle initiale d'employée ou employé de commerce (certificat
+fédéral de capacité – CFC), après analyse de ses résultats et de sa capacité d'apprentissage. Si ces derniers
+sont satisfaisants, le service fournit à l'élève une lettre de recommandation précisant la filière dans laquelle
+celui-ci peut s'orienter.
+Classes d'insertion professionnelle
+2 A l'issue de la classe d'insertion professionnelle, l'élève est orienté vers la formation pré-professionnelle ou
+professionnelle correspondant à son choix et à ses résultats scolaires. L'élève doit se soumettre à la procédure
+d'admission relative à la filière choisie.
 Art. 13
 Répétition de l'année
 1 Un élève ne peut pas redoubler la classe d'accueil à moins qu'il soit issu d'une classe d'alphabétisation.
@@ -200,9 +215,6 @@ du degré secondaire II
 Modifications :
 1. n.t. : 8/a
 2. n.t. : 10
-3. n.t. : rectification selon 7C/1, B 2 05
-(intitulé du règlement, 1 (note), 1, 8/f)
-4. n.t. : 8/k
 
 Date
 d'adoption
@@ -216,14 +228,25 @@ vigueur
 
 26.08.2020
 14.04.2021
-27.08.2024
 
 02.09.2020
 21.04.2021
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.34: Règlement relatif au service de l'accueil du degré secondaire II(3) (RSADS-II)
+3. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1 (note), 1, 8/f)
+4. n.t. : 8/k
+5. n. : 6A, 12A
+
+27.08.2024
+
 27.08.2024
 
 18.12.2024
+25.06.2025
 
 01.01.2025
+18.08.2025
 
-Source SILGENEVE PUBLIC, 3
+Source SILGENEVE PUBLIC, 4
