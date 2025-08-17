@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Verordnung des BLV vom 17. Juli 2025 über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)​"
 lang: "de"
-version: "2025-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20250730/de/xml/fedlex-data-admin-ch-eli-cc-2025-471-20250730-de-xml.xml"
+version: "2025-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20250818/de/xml/fedlex-data-admin-ch-eli-cc-2025-471-20250818-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)
 
-vom 17. Juli 2025 (Stand am 30. Juli 2025)
+vom 17. Juli 2025 (Stand am 18. August 2025)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -153,7 +153,7 @@ Die Daten werden im ASAN registriert. Die Eingabe erfolgt durch:
 
 Aus der Impfzone dürfen lebende Tiere empfänglicher Arten verstellt werden, wenn:
 
-- a. sie mindestens 28 Tage zuvor geimpft wurden;
+- a.[^8] sie mindestens 28 Tage zuvor geimpft wurden;
 - b. alle anderen Tiere des gleichen Bestandes mindestens 28 Tage zuvor geimpft wurden;
 - c. alle anderen Tiere des gleichen Bestandes einer klinischen und nötigenfalls einer Laboruntersuchung mit negativem Ergebnis unterzogen wurden;
 - d. die Tiere seit ihrer Geburt oder während eines ununterbrochenen Zeitraumes von mindestens 28 Tagen vor dem Verstelldatum in ihrem Herkunftsbetrieb gehalten wurden; und
@@ -176,7 +176,7 @@ Innerhalb der Impfzone und zwischen Impfzonen dürfen lebende Tiere empfänglich
 
 ###### Art. 20 Versand von tierischen Nebenprodukten, Kolostrum, Milch und Milcherzeugnissen
 
-<sup>1</sup> Unverarbeitete tierische Nebenprodukte dürfen innerhalb der Schweiz an von der Kantonstierärztin oder vom Kantonstierarzt genannte Betriebe versendet werden, sofern sie unter der amtlichen Aufsicht der zuständigen Behörden für eine Verarbeitung oder Beseitigung in einer bewilligten Anlage nach Anhang 1*b* VTNP[^8] versendet werden. Ausgenommen sind unverarbeitete Häute und Felle.
+<sup>1</sup> Unverarbeitete tierische Nebenprodukte dürfen innerhalb der Schweiz an von der Kantonstierärztin oder vom Kantonstierarzt genannte Betriebe versendet werden, sofern sie unter der amtlichen Aufsicht der zuständigen Behörden für eine Verarbeitung oder Beseitigung in einer bewilligten Anlage nach Anhang 1*b* VTNP[^9] versendet werden. Ausgenommen sind unverarbeitete Häute und Felle.
 
 <sup>2</sup> Unverarbeitete Häute und Felle dürfen nur in einen Betrieb in der Impfzone verbracht werden, sofern sie unter der amtlichen Aufsicht der zuständigen Behörden zur Verarbeitung oder Beseitigung an eine bewilligte Anlage nach Anhang 1*b* VTNP versendet werden.
 
@@ -223,4 +223,5 @@ Als Überwachungszonen gelten:
 [^5]: SR 916.443.111
 [^6]: SR 916.441.22
 [^7]: SR 812.212.1
-[^8]: SR 916.441.22
+[^8]: Die Berichtigung vom 18. Aug. 2025 betrifft nur den französischen Text (AS 2025 512).
+[^9]: SR 916.441.22

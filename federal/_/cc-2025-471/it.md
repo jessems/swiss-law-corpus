@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordinanza dell’USAV del 17 luglio 2025 che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)"
 lang: "it"
-version: "2025-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20250730/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20250730-it-xml.xml"
+version: "2025-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20250818/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20250818-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)
 
-del 17 luglio 2025 (Stato 30 luglio 2025)
+del 17 luglio 2025 (Stato 18 agosto 2025)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -153,7 +153,7 @@ I dati sono registrati in ASAN. La registrazione è effettuata:
 
 Gli animali vivi delle specie ricettive possono essere trasferiti dalla zona di vaccinazione se:
 
-- a. sono stati vaccinati almeno 28 giorni prima;
+- a.[^8] sono stati vaccinati almeno 28 giorni prima;
 - b. tutti gli altri animali dello stesso effettivo sono stati vaccinati almeno 28 giorni prima;
 - c. tutti gli altri animali dello stesso effettivo sono stati sottoposti a un esame clinico e, se necessario, a un esame di laboratorio con esito negativo;
 - d. gli animali sono stati tenuti nell’azienda di provenienza dalla nascita o per un periodo ininterrotto di almeno 28 giorni prima della data del trasferimento; e
@@ -176,7 +176,7 @@ All’interno della zona di vaccinazione e tra le zone di vaccinazione gli anima
 
 ###### Art. 20 Invio di sottoprodotti di origine animale, colostro, latte e prodotti a base di latte
 
-<sup>1</sup> I sottoprodotti di origine animale non trasformati possono essere inviati all’interno della Svizzera a stabilimenti designati dal veterinario cantonale, a condizione che siano inviati sotto la vigilanza ufficiale delle autorità competenti per essere trasformati o eliminati in un impianto autorizzato in conformità all’allegato 1*b* OSOAn[^8]. Sono esclusi le pelli e il pelame non lavorati.
+<sup>1</sup> I sottoprodotti di origine animale non trasformati possono essere inviati all’interno della Svizzera a stabilimenti designati dal veterinario cantonale, a condizione che siano inviati sotto la vigilanza ufficiale delle autorità competenti per essere trasformati o eliminati in un impianto autorizzato in conformità all’allegato 1*b* OSOAn[^9]. Sono esclusi le pelli e il pelame non lavorati.
 
 <sup>2</sup> Le pelli e il pelame non lavorati possono essere trasferiti soltanto in uno stabilimento nella zona di vaccinazione, a condizione che siano inviati sotto la vigilanza ufficiale delle autorità competenti per essere trasformati o eliminati in un impianto autorizzato in conformità all’allegato 1*b* OSOAn.
 
@@ -223,4 +223,5 @@ Sono considerate zone di sorveglianza:
 [^5]: RS 916.443.111
 [^6]: RS 916.441.22
 [^7]: RS 812.212.1
-[^8]: RS 916.441.22
+[^8]: Correzione del 18 ago. 2025, concerne soltanto il testo francese (RU 2025 512).
+[^9]: RS 916.441.22
