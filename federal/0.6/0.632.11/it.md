@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convenzione internazionale del 14 giugno 1983 sul Sistema armonizzato di designazione e di codificazione delle merci (con all.)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20220101-it-xml-2.xml"
+version: "2025-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20250818/it/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20250818-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale <br>sul Sistema armonizzato di designazione <br>e di 
 
 Conclusa a Bruxelles il 14 giugno 1983<br>Approvata dall’Assemblea federale il 10 giugno 1986[^1]<br>Strumenti di ratificazione depositati dalla Svizzera il 22 settembre 1987<br>Entrata in vigore per la Svizzera il 1° gennaio 1988
 
-(Stato 1° gennaio 2022)
+(Stato 18 agosto 2025)
 
 *Preambolo*
 
@@ -281,9 +281,9 @@ Gli emendamenti dell’allegato sono stati notificati dal segretario generale de
 - 3 luglio 2020 entrata in vigore 1° gennaio 2023 (alle Parti contraenti è stato chiesto di dare seguito alle modifiche per l’1.1.2022)
 - 9 luglio 2021 entrata in vigore 1° gennaio 2024 (alle Parti contraenti è stato chiesto di dare seguito alle modifiche per l’1.1.2022)
 
-Campo d’applicazione il 21 gennaio 2020
+Campo d’applicazione il 18 agosto 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Firmato senza riserva di ratificazione (F)) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratificazione (F)) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 16 maggio | 2012 A | 1° gennaio | 2014 |
 | Algeria | 24 ottobre | 1991 | 1° gennaio | 1992 |
@@ -309,6 +309,7 @@ Campo d’applicazione il 21 gennaio 2020
 | Brunei | 28 giugno | 2014 A | 28 giugno | 2014 |
 | Bulgaria | 30 ottobre | 1990 A | 1° gennaio | 1992 |
 | Burkina Faso | 25 settembre | 1990 | 1° gennaio | 1992 |
+| Burundi | 18 gennaio | 2017 A | 1° gennaio | 2019 |
 | Cambogia | 27 giugno | 2002 A | 1° gennaio | 2003 |
 | Camerun | 16 maggio | 1988 A | 1° luglio | 1989 |
 | Canada | 14 dicembre | 1987 | 1° gennaio | 1988 |
@@ -319,7 +320,7 @@ Campo d’applicazione il 21 gennaio 2020
 | Cina | 23 giugno | 1992 A | 1° gennaio | 1993 |
 | Cipro | 21 marzo | 1994 A | 21 marzo | 1994 |
 | Colombia | 21 ottobre | 2002 A | 21 ottobre | 2002 |
-| Comore | 7 gennaio | 2013 A | 1° gennaio | 2015 |
+| Comore | 7 gennaio | 2013 | 1° gennaio | 2015 |
 | Congo (Brazzaville) | 27 marzo | 2007 A | 1° gennaio | 2009 |
 | Congo (Kinshasa) | 10 novembre | 1987 | 1° gennaio | 1988 |
 | Corea (Sud) | 27 novembre | 1987 | 1° gennaio | 1988 |
@@ -331,6 +332,7 @@ Campo d’applicazione il 21 gennaio 2020
 | Dominicana, Repubblica | 7 settembre | 2006 A | 1° gennaio | 2008 |
 | Ecuador | 22 ottobre | 2008 A | 1° gennaio | 2010 |
 | Egitto | 27 maggio | 1999 A | 1° gennaio | 2000 |
+| El Salvador | 28 giugno | 2025 A | 30 giugno | 2025 |
 | Emirati Arabi Uniti | 27 giugno | 2002 A | 1° luglio | 2002 |
 | Eritrea | 17 gennaio | 2003 A | 17 gennaio | 2003 |
 | Estonia | 26 maggio | 1993 A | 1° gennaio | 1995 |
@@ -345,6 +347,7 @@ Campo d’applicazione il 21 gennaio 2020
 | Polinesia francese | 20 aprile | 1988 | 1° gennaio | 1989 |
 | St. Pierre e Miquelon | 20 aprile | 1988 | 1° gennaio | 1988 |
 | Gabon | 7 luglio | 2000 | 1° gennaio | 2002 |
+| Gambia | 21 giugno | 2019 A | 1° gennaio | 2021 |
 | Georgia | 27 marzo | 2009 A | 1° gennaio | 2011 |
 | Germania | 22 settembre | 1987 | 1° gennaio | 1988 |
 | Ghana | 29 giugno | 2007 | 1° gennaio | 2009 |
@@ -366,6 +369,7 @@ Campo d’applicazione il 21 gennaio 2020
 | Kazakstan | 26 marzo | 2004 A | 1° gennaio | 2006 |
 | Kenya | 29 luglio | 1988 A | 1° luglio | 1989 |
 | Kirghizistan | 4 gennaio | 2007 A | 1° gennaio | 2009 |
+| Kosovo | 31 ottobre | 2020 A | 1° gennaio | 2022 |
 | Kuwait | 27 novembre | 2003 A | 1° gennaio | 2005 |
 | Lesotho | 12 dicembre | 1985 F | 1° gennaio | 1988 |
 | Lettonia | 4 gennaio | 1996 A | 1° gennaio | 1998 |
@@ -399,6 +403,7 @@ Campo d’applicazione il 21 gennaio 2020
 | Oman | 12 maggio | 2016 | 1° gennaio | 2018 |
 | Paesi Bassi | 22 settembre | 1987 | 1° gennaio | 1988 |
 | Pakistan | 22 settembre | 1987 | 1° luglio | 1988 |
+| Palestina | 10 marzo | 2017 A | 1° gennaio | 2018 |
 | Panama | 24 agosto | 1998 A | 1° gennaio | 2000 |
 | Papua Nuova Guinea | 18 dicembre | 2013 A | 1° gennaio | 2014 |
 | Paraguay | 12 gennaio | 2007 A | 1° gennaio | 2009 |
@@ -417,6 +422,7 @@ Campo d’applicazione il 21 gennaio 2020
 | São Tomé e Príncipe | 2 luglio | 2013 A | 1° gennaio | 2015 |
 | Senegal | 21 settembre | 1989 A | 1° gennaio | 1991 |
 | Serbia | 9 gennaio | 2002 A | 1° luglio | 2002 |
+| Seychelles | 21 agosto | 2020 A | 1° gennaio | 2022 |
 | Sierra Leone | 12 giugno | 2015 A | 1° gennaio | 2017 |
 | Singapore | 30 novembre | 2005 A | 1° gennaio | 2006 |
 | Siria | 12 novembre | 2007 A | 1° gennaio | 2009 |
@@ -435,12 +441,14 @@ Campo d’applicazione il 21 gennaio 2020
 | Togo | 12 febbraio | 1990 A | 1° gennaio | 1991 |
 | Tunisia | 28 ottobre | 1987 | 1° gennaio | 1989 |
 | Turchia | 15 dicembre | 1988 A | 1° gennaio | 1989 |
+| Turkmenistan | 24 aprile | 2023 A | 1° gennaio | 2025 |
 | Ucraina | 26 agosto | 2002 A | 1° gennaio | 2004 |
 | Uganda | 11 luglio | 1989 A | 1° gennaio | 1991 |
 | Ungheria | 27 agosto | 1990 | 1° gennaio | 1991 |
 | Unione europea | 22 settembre | 1987 | 1° gennaio | 1988 |
 | Uruguay | 17 ottobre | 2011 A | 1° gennaio | 2012 |
 | Uzbekistan | 17 novembre | 1998 A | 1° gennaio | 2000 |
+| Vanuatu | 28 marzo | 2018 A | 1° gennaio | 2020 |
 | Venezuela | 23 ottobre | 1998 A | 2 novembre | 1998 |
 | Vietnam | 26 marzo | 1998 A | 1° gennaio | 2000 |
 | Yemen | 30 settembre | 2002 A | 1° gennaio | 2003 |
@@ -453,4 +461,4 @@ Campo d’applicazione il 21 gennaio 2020
 [^4]: Nuovo testo giusta l’emendamento adottato dal segretario generale dell’Organizzazione mondiale delle dogane l’11 lug. 2018, in vigore dal 1° gen. 2021 (RU 2021 225).
 [^5]: Nuovo testo giusta l’art. 1 del Prot. d’emendamento del 24 giu. 1986, in vigore per la Svizzera dal 1° gen. 1988 (RU 1987 2699).
 [^6]: RS 0.120
-[^7]: Giusta l’art. 5 cpv. 1 della legge del 18 giugno 2004 (RS 170.512) questo allegato non è pubblicato nella RU; esso è ripreso nell’allegato alla legge sulla tariffa delle dogane del 9 ottobre 1986 (RS 632.10), Tariffa generale, pubblicata in Internet all’indirizzo www.bazg.admin.ch, e parimenti nella tariffa doganale pubblicata in virtù dell’art. 15 cpv. 2 della legge del 9 ottobre 1986 sulla tariffa delle dogane, consultabile in Internet all’indirizzo www.tares.ch.
+[^7]: Giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 (RS 170.512) questo all. non è pubblicato nella RU; esso è ripreso nell’all. alla L sulla tariffa delle dogane del 9 ott. 1986 (RS 632.10), Tariffa generale, pubblicata in Internet all’indirizzo www.bazg.admin.ch, e parimenti nella tariffa doganale pubblicata in virtù dell’art. 15 cpv. 2 della L del 9 ott. 1986 sulla tariffa delle dogane, consultabile in Internet all’indirizzo www.tares.ch.
