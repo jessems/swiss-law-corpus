@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.55"
 title: "Règlement du centre de formation professionnelle nature et environnement"
 lang: "fr"
-version: "2025-05-06"
-source: "https://www.lexfind.ch/tolv/252025/fr"
+version: "2025-08-18"
+source: "https://www.lexfind.ch/tolv/255104/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32007"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et envi
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 6 mai 2025
+Dernières modifications au 18 août 2025
 
 Règlement du centre de
 formation professionnelle nature
@@ -207,67 +207,87 @@ Evaluation du travail et promotion
 
 Art. 24
 Bulletin
-1 Deux fois par année, un bulletin renseigne l’élève, ainsi que ses parents, sur la qualité de son travail.
+1 Deux fois par année, un bulletin renseigne l’élève, ainsi que ses parents et, pour la voie duale, son entreprise
+formatrice, sur la qualité de son travail.(6)
 2 Le bulletin doit être signé par les parents de l’élève mineur ou par l’élève majeur, et en voie duale par
 l'employeur.
-Art. 25
-
-Admission en 1re année des élèves en classe préparatoire
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
-1 Pour être
-
-admis en 1re année, les élèves ayant suivi les classes préparatoires doivent avoir obtenu des
-résultats suffisants au terme de l'année scolaire. Ils doivent en outre réussir le concours d'entrée.
-2 Valide son année préparatoire l'élève dont :
-a) la moyenne générale est égale ou supérieure à 4,0;
-b) la somme des écarts négatifs n'excède pas 2,0.
+Art. 24A(6) Coefficients
+Pour le calcul de la moyenne générale, des coefficients sont attribués aux moyennes des diverses disciplines,
+ainsi qu'aux regroupements et aux domaines d'enseignement. Ces coefficients sont définis par des dispositions
+internes du centre, en adéquation avec le volume d'heures de formation.
+Art. 25(6) Admission en 1re année des élèves en classe préparatoire
+Pour être admis en 1re année d'apprentissage, les élèves issus de classes préparatoires doivent réussir le
+concours d'admission conformément à l’article 51 du règlement relatif à l'admission dans l'enseignement
+secondaire II, du 14 avril 2021.
 Art. 26
 Conditions de promotion en formation professionnelle initiale, voie duale
 1 Est promu l'élève qui obtient une moyenne annuelle égale ou supérieure à 4,0 pour chacun des domaines
 d'enseignement suivis.(3)
 2 Est promu par tolérance l’élève en formation dont les résultats satisfont aux conditions suivantes :
-a) une moyenne générale égale ou supérieure à 4,0;
-b) au maximum un domaine d’enseignement de cours professionnel et général compris entre 3,5 et 3,9;
-c) au maximum 2 moyennes insuffisantes, totalisant un écart à la moyenne de 2,0 au maximum. (3)
-Art. 27
-Conditions de promotion à l’école d’horticulture, voie plein temps
-1 Est promu à l'issue de chaque année scolaire l'élève qui obtient une moyenne égale ou supérieure à 4,0 pour
-chacune des branches d'enseignement suivies.(3)
-2 Est promu à l'issue du stage en entreprise l'élève dont le stage a été validé.
-Attestation de formation professionnelle
-3 Est promu par tolérance, à l’issue de chaque année scolaire, l'élève dont les résultats satisfont aux conditions
-suivantes :(3)
-a) une moyenne générale égale ou supérieure à 4,0;
-b) au maximum 1 regroupement de cours professionnel et général compris entre 3,5 et 3,9;
-c) au maximum 2 moyennes insuffisantes totalisant un écart à la moyenne de 2,0 au maximum; (3)
-d) aucune moyenne inférieure à 4,0 dans les branches de pratique professionnelle. (3)
+a) une moyenne générale de tous les domaines d'enseignement égale ou supérieure à 4,0;
+b) au maximum 1 regroupement d'enseignements compris entre 3,5 et 3,9;
+c) au maximum 2 moyennes d'enseignements insuffisantes, totalisant un écart à la moyenne de 2,0 au
+maximum.(6)
+Art. 27(6)
+
+Conditions de promotion à l’école d’horticulture, voie plein temps – Attestation de formation
+professionnelle
+1 Est promu, à l'issue de chaque année scolaire, l'élève qui obtient une moyenne égale ou supérieure à 4,0
+pour chacune des branches d'enseignement suivies.
+2 Est promu par tolérance, à l’issue de chaque année scolaire, l'élève dont les résultats satisfont aux conditions
+suivantes :
+a) une moyenne générale de tous les domaines d'enseignement égale ou supérieure à 4,0;
+b) aucune moyenne inférieure à 4,0 dans les enseignements de pratique professionnelle;
+c) au maximum 1 regroupement du domaine d'enseignement théorique compris entre 3,5 et 3,9;
+d) au maximum 2 moyennes d'enseignements théoriques insuffisantes, totalisant un écart à la moyenne de
+2,0 au maximum.
+3 Est promu à l'issue du stage en entreprise l'élève dont le stage a été validé.
+Art. 27A(6) Conditions de promotion à l'issue de la 1re et de la 2e années à l’école d’horticulture, voie
+plein temps – Certificat fédéral de capacité et diplôme cantonal
+1 Est promu, à l'issue de la 1re et de la 2e années, l'élève qui obtient une moyenne égale ou supérieure à 4,0
+pour chacun des enseignements suivis.
+2 Est promu par tolérance, à l’issue de chaque année scolaire, l'élève dont les résultats satisfont aux conditions
+suivantes :
+a) une moyenne générale de tous les domaines d'enseignement égale ou supérieure à 4,0;
+b) aucune moyenne inférieure à 4,0 dans les enseignements de pratique professionnelle;
+c) au maximum 1 regroupement du domaine d'enseignement théorique compris entre 3,5 et 3,9;
+d) au maximum 4 moyennes d'enseignements théoriques insuffisantes, totalisant un écart à la moyenne de
+2,0 au maximum.
+3 Est promu à l'issue du stage en entreprise l'élève dont le stage a été validé.
+Art. 27B(6) Conditions de promotion à l'issue de la 3e année à l’école d’horticulture, voie plein temps –
 Certificat fédéral de capacité et diplôme cantonal
-4 Est promu par tolérance, à l’issue de chaque année scolaire, l'élève dont les résultats satisfont aux conditions
-suivantes :(3)
-a) une moyenne générale égale ou supérieure à 4,0;
-b) aucune moyenne inférieure à 4,0 dans les branches de pratique professionnelle; (3)
-c) au maximum 1 regroupement de cours professionnel et général compris entre 3,5 et 3,9 en 1re et 2e années;
-d) au maximum 4 moyennes de cours insuffisantes totalisant un écart à la moyenne de 2,0 au maximum en
-1re et 2e années;(3)
-e) aucun regroupement de cours professionnel et général inférieur à 4,0 en 3e et 4e années;
-f) au maximum 2 moyennes de cours insuffisantes totalisant un écart à la moyenne de 1,0 au maximum en
-3e et 4e années.(3)
-5 Par ailleurs, pour être promu en 4e année en vue de l'obtention d'un second certificat fédéral de capacité et
-du diplôme cantonal de l'école d'horticulture, l'élève doit avoir obtenu un premier certificat fédéral de capacité
-et avoir réussi les examens comptant pour le diplôme cantonal.
+1 Est promu, à l'issue de la 3e année, l'élève qui obtient une moyenne égale ou supérieure à 4,0 pour chacun
+des enseignements suivis.
+2 Est promu par tolérance, à l’issue de chaque année scolaire, l'élève dont les résultats satisfont aux conditions
+suivantes :
+a) une moyenne générale de tous les domaines d'enseignement égale ou supérieure à 4,0;
+b) aucune moyenne inférieure à 4,0 dans les enseignements de pratique professionnelle;
+c) aucun regroupement du domaine d'enseignement théorique inférieur à 4,0;
+d) au maximum 2 moyennes d'enseignements théoriques insuffisantes, totalisant un écart à la moyenne de
+1,0 au maximum.
+3 En sus des conditions prévues aux alinéas 1 et 2, pour être promu en 4e année, en vue de l'obtention d'un
+second certificat fédéral de capacité et du diplôme cantonal de l'école d'horticulture, l'élève doit avoir obtenu un
+premier certificat fédéral de capacité et avoir réussi les examens comptant pour le diplôme cantonal.
 Art. 28
+
 Conditions de promotion à l’école pour fleuriste
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
 1 Est promu à l'issue de chaque année scolaire l'élève qui obtient une moyenne égale ou supérieure à 4,0 pour
+
 chacune des branches d'enseignement suivies.(3)
 2 Est promu à l'issue du stage en entreprise, l'élève dont le stage a été validé.
 3 Est promu par tolérance, à l’issue de chaque année scolaire, l'élève dont les résultats satisfont aux conditions
-suivantes :(3)
-a) une moyenne générale égale ou supérieure à 4,0;
-b) au maximum 1 regroupement de cours professionnel et général compris entre 3,5 et 3,9;
-c) au maximum 2 moyennes de cours insuffisantes totalisant un écart à la moyenne de 1,0 au maximum;(3)
-d) aucune moyenne inférieure à 4,0 dans les branches de pratique professionnelle. (3)
+suivantes :
+a) une moyenne générale de tous les domaines d'enseignement égale ou supérieure à 4,0;
+b) aucune moyenne inférieure à 4,0 dans les enseignements de pratique professionnelle;
+c) au maximum 1 regroupement du domaine d'enseignement théorique compris entre 3,5 et 3,9;
+d) au maximum 2 moyennes d'enseignements théoriques insuffisantes, totalisant un écart à la moyenne de
+1,0 au maximum.(6)
 Art. 29
 Conditions de promotion en maturité professionnelle
 Les conditions de promotion pour la filière maturité professionnelle sont régies par le règlement relatif à la
@@ -275,14 +295,15 @@ maturité professionnelle, du 29 juin 2016.
 Art. 30
 Résiliation du contrat d'apprentissage
 1 Lorsque la personne en formation ne fait pas preuve des aptitudes physiques et intellectuelles indispensables
-à l'exercice de la profession, la direction du centre peut résilier le contrat en avertissant immédiatement l'office
-pour l'orientation, la formation professionnelle et continue.
-Source SILGENEVE PUBLIC, 4
-
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
+à l'exercice de la profession ou n'adopte pas la posture professionnelle requise, la direction du centre peut
+résilier le contrat, en avertissant immédiatement l'office pour l'orientation, la formation professionnelle et
+continue.(6)
 2 Toute résiliation doit reposer sur une évaluation régulière des notes et/ou des rapports circonstanciés du
-
 centre. Cette résiliation entraîne l'exclusion de la formation considérée.
+3 En dérogation à l'article 26B, alinéa 6, du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin
+2016, le contrat d'apprentissage des élèves en 4 e année à l’école d’horticulture (voie plein temps – certificat
+fédéral de capacité et diplôme cantonal) peut être résilié aux conditions fixées aux alinéas 1 et 2 du présent
+article.(6)
 
 Chapitre VIII
 
@@ -293,32 +314,37 @@ Certificat fédéral de capacité et attestation fédérale de formation profess
 La procédure de qualification et les conditions de réussite sont régies conformément à la loi fédérale sur la
 formation professionnelle, du 13 décembre 2002, aux ordonnances fédérales de formation propres à chaque
 métier, ainsi qu'à la loi sur la formation professionnelle, du 15 juin 2007.
-Art. 32
+Art. 32(6)
 
 Echec au certificat fédéral de capacité ou à l'attestation fédérale de formation
 professionnelle
-L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a été résilié par l'employeur peut
-être admis à suivre les cours en qualité d'auditeur l'année suivante.
-Art. 33
-Diplôme cantonal de l'école d'horticulture
+L'élève qui a échoué aux examens finaux et dont le contrat d'apprentissage s'est terminé peut être admis à
+suivre les cours en qualité d'auditeur l'année suivante, dans la limite des places disponibles, pour autant qu'il
+ait adopté un comportement adéquat durant sa formation et qu'il respecte le statut d'auditeur fixé par une
+convention interne.
+Art. 33(6) Diplôme cantonal de l'école d'horticulture
 1 La procédure de qualification comprend :
-a) 1 examen pratique et théorique en horticulture;
-b) 2 examens pratiques et théoriques en agriculture.
+a) 1 examen pratique et théorique dans les métiers de la production horticole (branche non incluse dans le
+certificat fédéral de capacité), en fin de 3e année;
+b) 2 examens pratiques et théoriques en agriculture, en fin de 4e année.
 2 Le diplôme est obtenu si l'élève obtient :
 a) 2 certificats fédéraux de capacité;
-b) une moyenne égale ou supérieure à 4,0 en théorie et en pratique pour chacune des 3 procédures
-d'examens.
+b) une moyenne égale ou supérieure à 4,0 en théorie et en pratique, pour chacune des 3 procédures
+d'examens du diplôme cantonal.
 Art. 34
 Mention
 Les élèves, dont la moyenne du diplôme est égale ou supérieure à 5,5 reçoivent un diplôme portant la mention
 « avec félicitations »; ceux dont la moyenne est d’au moins 5,0 reçoivent un diplôme portant la mention « avec
 approbation » et ceux dont la moyenne n’est pas inférieure à 4,0 reçoivent un diplôme sans mention.
-Art. 35
-Echec au diplôme cantonal
-L’élève qui obtient une note inférieure à 4,0 à l'un des 3 examens de la procédure de qualification a la possibilité
-de se représenter à cet examen à la session suivante.
+Art. 35(6) Echec au diplôme cantonal
+L’élève qui obtient une note inférieure à 4,0 à l'un des 3 examens de la procédure de qualification du diplôme
+cantonal a la possibilité de se représenter à cet examen à la session suivante.
 Art. 36
+
 Maturité professionnelle
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
 L'examen de maturité professionnelle et les conditions de réussite sont fixés par le règlement relatif à la maturité
 professionnelle, du 29 juin 2016.
 
@@ -351,12 +377,8 @@ priorité est donnée aux élèves mineurs de 1re année.
 2 Par ailleurs, les critères suivants sont pris en compte dans l'attribution des chambres :
 a) la domiciliation hors canton de l'élève;
 b) l'âge de l'élève;
-Source SILGENEVE PUBLIC, 5
-
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
 c) l'éloignement du domicile familial dans le canton de Genève.
 3 Les élèves de plus de 21 ans ne sont pas garantis de pouvoir disposer d'une chambre jusqu'à la fin de leur
-
 formation.
 4 En principe, durant la 1re année, les élèves mineurs sont logés dans des chambres collectives.
 5 Dès la 2e année, des chambres individuelles sont attribuées en fonction des disponibilités et de l'âge.
@@ -383,6 +405,10 @@ d’accident ou d’exclusion temporaire de l’école, la pension complète est
 remboursé au prorata des jours d'absence.
 Art. 37G(1) Défaut de paiement du loyer
 Le non-paiement du loyer entraîne l'exclusion de l'internat selon les modalités figurant dans le contrat de bail.
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
+
 Art. 37H(1) Défaut de paiement de la pension
 1 En cas de retard de 7 jours dans le paiement de la pension, une lettre de rappel est envoyée par l'exploitant
 de la cafétéria aux parents de l'élève.
@@ -406,6 +432,25 @@ Le règlement du centre de Lullier, du 14 octobre 1998, est abrogé.
 Art. 40
 Entrée en vigueur
 Le présent règlement entre en vigueur le 29 août 2016.
+Art. 41(6)
+
+Dispositions transitoires
+Modification du 25 juin 2025
+1 Pour être promus en 4e année, en vue de l'obtention d'un second certificat fédéral de capacité et du diplôme
+cantonal de l'école d'horticulture, les élèves commençant la 3 e année de la formation professionnelle initiale
+d'horticulteur, voie plein temps, à la rentrée 2025 sont soumis aux conditions suivantes :
+a) est promu, à l'issue de la 3e année scolaire, l'élève qui obtient une moyenne égale ou supérieure à 4,0
+pour chacune des branches d'enseignement suivies;
+b) est promu par tolérance, à l’issue de la 3e année scolaire, l'élève dont les résultats satisfont aux conditions
+suivantes :
+1° une moyenne générale égale ou supérieure à 4,0,
+2° aucune moyenne inférieure à 4,0 dans les branches de pratique professionnelle,
+3° aucun regroupement de cours professionnel et général inférieur à 4,0,
+4° au maximum 2 moyennes de cours insuffisantes, totalisant un écart à la moyenne de 1,0 au maximum;
+c) avoir obtenu un premier certificat fédéral de capacité et avoir réussi les examens comptant pour le diplôme
+cantonal.
+2 Les élèves redoublant la 2e année durant l'année scolaire 2025-2026 et la 3e année durant l'année scolaire
+2026-2027 sont soumis au règlement issu de la modification du 25 juin 2025.
 
 RSG
 
@@ -414,20 +459,6 @@ Intitulé
 C 1 10.55 R du centre de formation
 professionnelle nature et
 environnement
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-29.06.2016
-
-29.08.2016
-
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
 Modifications :
 1. n. : (d. : chap. X >> chap. XI) chap. X,
 37A, 37B, 37C, 37D, 37E, 37F, 37G,
@@ -442,6 +473,16 @@ a. : 2
 (12/k)
 5. n.t. : rectification selon 7C/1, B 2 05
 (12/e)
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+29.06.2016
+
+29.08.2016
 
 28.06.2017
 
@@ -462,3 +503,14 @@ a. : 2
 06.05.2025
 
 Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement (RCFPNE)
+6. n. : 24A, 27A, 27B, 30/3, 41;
+n.t. : 24/1, 25, 26/2, 27, 28/3, 30/1, 32,
+33, 35
+
+25.06.2025
+
+18.08.2025
+
+Source SILGENEVE PUBLIC, 8
