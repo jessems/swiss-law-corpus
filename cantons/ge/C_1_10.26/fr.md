@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249878/fr"
+version: "2025-08-18"
+source: "https://www.lexfind.ch/tolv/255113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2025
+Dernières modifications au 18 août 2025
 
 Règlement du cycle d'orientation
 (RCO)
@@ -341,44 +341,27 @@ Chapitre VII
 
 Admission et inscription
 
-Art. 25(11) Elèves admis au cycle d’orientation
-1 Sont admis au cycle d'orientation public genevois :
-a) les élèves domiciliés dans le canton;
-b) les élèves domiciliés en France voisine et déjà scolarisés dans l’enseignement public genevois, pour autant
-que l'un de leurs parents au moins soit assujetti à Genève à l'impôt sur le revenu de l'activité rémunérée
-qu'il exerce de manière permanente dans le canton;
-c) les frères et sœurs ainsi que les demi-frères et les demi-sœurs des enfants scolarisés au sein
-d'établissements scolaires publics genevois.
-2 L'admission des élèves domiciliés dans le canton mais qui ne sont pas issus d'une école publique genevoise
-doit être demandée auprès de la direction générale qui statue.
-3 Pour les élèves visés à l’alinéa 1, lettres b et c, la demande d'admission doit être déposée auprès de la
-direction générale dans le délai fixé chaque année par le département et publié sur le site Internet de ce dernier.
-4 Les inscriptions des élèves sont effectuées par les directions des établissements.
-Art. 25A(11) Elèves admis au cycle d’orientation – Année scolaire 2017-2018
-1 Sont admis au cycle d'orientation :
-a) les élèves domiciliés dans le canton;
-b) les élèves genevois domiciliés hors canton;(8)
-c) les élèves habitant en France voisine dont l'un des parents au moins est assujetti à Genève à l'impôt sur
-le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton.
-2 L'admission des élèves qui ne sont pas issus d'une école publique genevoise doit être demandée auprès de
-la direction générale qui statue.
-3 Pour les élèves visés à l’alinéa 1, lettres b et c, la demande d'admission doit être déposée auprès de la
-direction générale dans le délai fixé chaque année par le département et publié sur le site Internet de ce
-dernier.(8)
-4 Les inscriptions des élèves sont effectuées par les directions des établissements. (8)
-Art. 25B(11) Elèves admis au cycle d’orientation – Année scolaire 2018-2019
-1 Sont admis au cycle d'orientation les élèves domiciliés dans le canton.
-2 Peuvent être admis au cycle d'orientation, dans la limite des places disponibles et pour autant qu'ils aient
-déposé leur demande d'admission dans le délai fixé par le département :
-a) les élèves genevois domiciliés hors canton;
-b) les élèves habitant en France voisine dont l'un des parents au moins est assujetti à Genève à l'impôt sur
-le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton.
-3 La demande d’admission au sens de l’alinéa 2 doit être déposée auprès de la direction générale, dans le délai
-fixé chaque année par le département et publié sur le site Internet de ce dernier.
+Art. 25(17) Admission et inscription
+1 Sont admis au cycle d'orientation les élèves domiciliés dans le canton qui remplissent les conditions
+d'admission mentionnées aux articles 29 à 32.
+2 Les parents des élèves qui remplissent les conditions mentionnées à l'alinéa 1 et qui prennent nouvellement
+domicile dans le canton de Genève doivent entamer des démarches d'admission à l'école publique auprès de
+la direction générale dans les 3 jours qui suivent leur arrivée dans le canton.
+3 Toutefois, les enfants qui sont de passage dans le canton ne peuvent être admis à l’école publique que si leur
+séjour dépasse la durée de 3 mois.
 4 L'admission des élèves domiciliés dans le canton mais qui ne sont pas issus d'une école publique genevoise
 doit être demandée auprès de la direction générale, qui statue.
-5 Les inscriptions des élèves sont effectuées par les directions des établissements.
-Art. 25C(15) Fin de la scolarisation des élèves domiciliés hors canton
+5 Une fois l'admission validée, les inscriptions des élèves sont effectuées par les directions des établissements.
+6 Les élèves domiciliés dans un autre canton romand peuvent être admis au sein de l'enseignement public
+genevois aux conditions prévues dans la convention intercantonale réglant la fréquentation d'une école située
+dans un canton autre que celui de domicile, du 20 mai 2005.
+Art. 25A(17) Déménagement des élèves en cours d'année scolaire
+1 Les élèves qui déménagent en cours d'année scolaire dans un autre pays ou dans un autre canton peuvent
+être autorisés à poursuivre leur scolarité dans l'enseignement public genevois jusqu'à la fin de l'année scolaire
+en cours. Au-delà de cette échéance, aucune poursuite de scolarité n'est accordée.
+2 Est réservé l'article 3 de la convention intercantonale réglant la fréquentation d'une école située dans un
+canton autre que celui de domicile, du 20 mai 2005.
+Art. 25B(17) Fin de la scolarisation des élèves domiciliés hors canton
 Après avoir entendu les parents, la direction d'établissement scolaire prononce la fin de la scolarité dans
 l'enseignement régulier de l'élève domicilié hors canton qui nécessite des mesures de pédagogie spécialisée
 au sens de l'article 33 de la loi sur l'instruction publique. Elle statue au terme d'une procédure d'évaluation
@@ -391,12 +374,7 @@ lieu de domicile ou de résidence principal.
 3 Si les élèves d'un secteur de recrutement sont en nombre insuffisant ou sont trop nombreux pour l'organisation
 rationnelle de l'enseignement, la direction générale peut les affecter dans une autre école. Cette décision n’est
 pas sujette à recours.
-
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 4 La direction de l’établissement peut placer un élève dans une autre classe, en cours d'année ou pour l'année
-
 scolaire suivante, après avoir entendu les parents concernés, lorsque le bon déroulement de la scolarité de
 l’élève et/ou le bon fonctionnement de la classe le commande.
 5 La direction de l’établissement peut placer un élève dans un autre établissement, en cours d'année ou pour
@@ -404,7 +382,7 @@ l'année scolaire suivante, après avoir entendu les parents concernés, lorsque
 de l’élève et/ou le bon fonctionnement de l'établissement le commande.
 6 Pour les élèves qui fréquentent un dispositif spécifique, tel que les classes et institutions de l'enseignement
 spécialisé ou le dispositif sport-art-études, notamment, des exceptions au lieu de scolarisation peuvent être
-prévues par la direction générale. Cette décision n'est pas sujette à recours. (13)
+prévues par la direction générale. Cette décision n'est pas sujette à recours.(13)
 7 Enfin, la direction de l’établissement peut, à titre exceptionnel, accorder des dérogations, notamment en cas
 de changement de domicile, de manière à permettre à l'élève de terminer l'année scolaire dans la classe où il
 l'a commencée.
@@ -413,8 +391,15 @@ Assurances
 Les enfants domiciliés dans le canton et qui fréquentent le cycle d'orientation doivent être assurés pour les
 soins en cas de maladie auprès d'un assureur autorisé par l'Office fédéral des assurances sociales à pratiquer
 l'assurance-maladie sociale conformément à la loi fédérale sur l'assurance-maladie, du 18 mars 1994.
-Art. 28(8) Bases de données
-1 Tout changement de nom, de prénom, de nationalité, de même que tout changement d'adresse ou de
+Art. 28(8)
+
+Bases de données
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+1 Tout
+
+changement de nom, de prénom, de nationalité, de même que tout changement d'adresse ou de
 répondant, doit être signalé sans délai au maître de classe ou au secrétariat de l'école.
 2 Les parents fournissent les renseignements administratifs précis et actuels permettant notamment à l'école
 de les joindre lorsque cela est nécessaire.
@@ -455,12 +440,7 @@ direction de l'établissement est toutefois compétente pour apprécier si les �
 sur une maîtrise encore trop faible du français pour atteindre les objectifs fixés dans d'autres disciplines et
 prendre les mesures d'orientation adéquates. Le bulletin scolaire doit être explicite sur les éventuels
 aménagements.(8)
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-3 Les
-
-élèves non francophones, inscrits à leur arrivée à Genève au cycle d'orientation, peuvent
+3 Les élèves non francophones, inscrits à leur arrivée à Genève au cycle d'orientation, peuvent
 exceptionnellement être dispensés de l'étude de l'allemand, notamment lorsqu'ils ont une scolarisation
 antérieure incomplète ou de trop nombreuses difficultés d'apprentissage. Cette mesure doit leur permettre de
 renforcer leurs apprentissages dans les autres disciplines, tout particulièrement en français. Ces élèves ainsi
@@ -478,7 +458,11 @@ du temps d'essai et admis dans l'année correspondant à leur situation scolaire
 regroupement ou une section correspondant à l'orientation à laquelle ils auraient eu accès dans le canton de
 provenance. Dans les situations particulières, la passation d'épreuves d'orientation et/ou un temps d'essai sont
 exigés.
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 4 Si, au terme du temps d'essai, il s'avère que l'élève n'a pas été placé dans la classe adéquate, il est transféré
+
 dans une classe correspondant mieux à ses capacités.
 5 Pour les admissions en 9 e année des élèves provenant des écoles privées, les directions de ces dernières
 peuvent formuler des préavis d'orientation détaillés en complément des bulletins scolaires.
@@ -519,11 +503,7 @@ fraude ou la tentative de fraude, le plagiat ou la tentative de plagiat peut en 
 pédagogiques et/ou d'une sanction disciplinaire selon sa gravité. (8)
 5 L'élève empêché, même pour un motif reconnu valable, de faire un travail écrit, peut être tenu de le faire à
 une autre date fixée par le maître.(8)
-Source SILGENEVE PUBLIC, 8
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 6 Dans l'évaluation du travail, il peut être tenu compte de la situation particulière de l'élève, telle que la santé, la
-
 langue maternelle (au sens de l'article 31, alinéa 2) ou un contexte exceptionnel, sous la responsabilité de la
 direction. Si des adaptations conséquentes et modifiant la valeur de l'évaluation sont nécessaires, un
 commentaire dans le bulletin scolaire précisera les aménagements dont a bénéficié l'élève concerné.
@@ -541,6 +521,9 @@ antérieures ne sont pas maintenues.
 Art. 38(8) Travaux écrits
 Les élèves sont tenus de conserver leurs travaux écrits jusqu'à la fin de l'année scolaire. Ces documents doivent
 pouvoir être consultés à tout moment par les parents, par les enseignants et par la direction.
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 Art. 39
 Travaux à domicile
 1 Chaque élève dispose d’un carnet des travaux à domicile. Ce carnet est tenu de façon que parents, élèves et
@@ -584,11 +567,7 @@ l'observation directe, des moyennes périodiques ou annuelles, et d’entretiens
 l'orientation promotionnelle. Il s'agit de soutenir et d'accompagner les élèves obtenant de très bons résultats
 dans leur regroupement ou section et déployant des efforts pour accéder à un regroupement ou une section
 aux attentes immédiatement plus élevées. Le soutien peut être donné avant et/ou après le transfert.
-Source SILGENEVE PUBLIC, 9
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 5 Lorsqu'un élève rencontre des difficultés à se maintenir dans son regroupement ou sa section ou lorsqu'il est
-
 réorienté, l'école prévoira également un soutien.
 6 Les choix de profil au sein de la section LS portent sur l'année scolaire entière.
 Art. 42
@@ -607,8 +586,14 @@ l'établissement ainsi que d'aide à l'élaboration des projets d'études ou de 
 élèves ou de groupes d'élèves, de leurs parents et des autres partenaires de l'école. Ses prestations sont
 définies par un accord entre le cycle d'orientation et l'office.(8)
 Art. 43
+
 Réorientations
-1 Une réorientation peut intervenir en cours d'année ou au passage d'une année à l'autre, notamment en
+Source SILGENEVE PUBLIC, 9
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+1 Une réorientation peut
+
+intervenir en cours d'année ou au passage d'une année à l'autre, notamment en
 fonction des résultats de l'élève. La décision relève de la direction de l'établissement.
 Réorientation au passage d'une année à l'autre
 2 La réorientation s'effectue soit par un changement vers un regroupement ou une section aux attentes
@@ -622,7 +607,7 @@ du français et des mathématiques.(5)
 Réorientation en cours d’année
 4 Une réorientation peut intervenir en cours d'année, lorsque l'école et les parents conviennent que cela est
 utile à l'élève. Dans ces situations, les normes relatives à l'orientation promotionnelle décrites ci-dessus ou, en
-cas de trop grandes difficultés, celles fixant les conditions de promotion annuelle fournissent un repère.(8)
+cas de trop grandes difficultés, celles fixant les conditions de promotion annuelle fournissent un repère. (8)
 Art. 44(8)
 
 Conseils d'orientation
@@ -648,13 +633,8 @@ notamment la promotion, le redoublement et la dérogation.
 regroupement ou une section dont un élève ne remplit pas pleinement les conditions d’admission. La situation
 scolaire de l’élève est ensuite examinée à l’issue de la première période. En cas d’échec, une réorientation peut
 alors être imposée en cours d’année déjà.(8)
-Source SILGENEVE PUBLIC, 10
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 3 La direction générale précise par directive les conditions dans lesquelles une dérogation peut être examinée.
-4 Dans
-
-certains cas exceptionnels, d’autres mesures peuvent être prises par le directeur s'il l’estime
+4 Dans certains cas exceptionnels, d’autres mesures peuvent être prises par le directeur s'il l’estime
 nécessaire.(8)
 Art. 46
 Soutien pédagogique
@@ -672,7 +652,11 @@ Art. 47
 Passerelles
 1 Les passerelles doivent permettre aux élèves qui en montrent les capacités et qui sont prêts à fournir les
 efforts nécessaires de préparer et/ou d'accompagner leur changement d'orientation.
+Source SILGENEVE PUBLIC, 10
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 2 Elles facilitent les transferts en cours ou en fin d'année et soutiennent l'élève dans son nouveau regroupement
+
 ou sa nouvelle section.
 3 Les passerelles visent prioritairement la mise à niveau dans les disciplines dont les niveaux d'attente varient
 d'un regroupement ou d'une section à l'autre ou dans celles qui constituent la spécificité du profil ou de la
@@ -707,19 +691,13 @@ c’est nécessaire, ils bénéficient de l’accompagnement régulier par le ps
 3 En 10e ou 11e CT, l’élève admis par dérogation suite à un échec grave peut exceptionnellement être dispensé
 de suivre une discipline (en principe une langue seconde) au profit d'un approfondissement du reste de la
 formation. Cette mesure dérogatoire individuelle prise par la direction d'école fait l’objet d’une formalisation avec
-l’élève et ses parents qui sont clairement informés des conséquences sur la suite du parcours de formation. (8)
+l’élève et ses parents qui sont clairement informés des conséquences sur la suite du parcours de formation.(8)
 4 Une directive de la direction générale définit les modalités relatives aux dispenses et à leur suivi ainsi que les
 conditions de telles prises en charge, par exemple équipe restreinte visée, possibilité de co-maîtrise ou de
 co-enseignement sur certaines heures, concertation et travail en équipe.
 Art. 50
-
 Elèves en grandes difficultés comportementales
-Source SILGENEVE PUBLIC, 11
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-1 La
-
-prise en charge des élèves en grandes difficultés comportementales concerne l’ensemble de la
+1 La prise en charge des élèves en grandes difficultés comportementales concerne l’ensemble de la
 communauté scolaire. Elle doit être envisagée d’abord du point de vue pédagogique.
 2 Toutefois, lorsqu’un élève en grandes difficultés comportementales met durablement en échec lui-même ou
 les autres acteurs de l'école (élèves ou enseignants), et que les mesures scolaires ou pédagogiques ainsi que
@@ -739,7 +717,12 @@ directive commune de cet office et de la direction générale précise les modal
 projet et le rôle des acteurs.
 3 Pour toutes ces situations, les parents sont associés et tenus de collaborer aux démarches de l’école pour
 assurer le meilleur encadrement possible et sont informés par écrit des modalités retenues.(8)
-4 Les décisions de scolarisation temporaire hors de l'établissement sont prises après concertation avec la
+Source SILGENEVE PUBLIC, 11
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+4 Les
+
+décisions de scolarisation temporaire hors de l'établissement sont prises après concertation avec la
 direction générale.
 Art. 51
 Ressources spécifiques
@@ -781,9 +764,6 @@ professionnels sont détachés dans les établissements par d'autres services ou
 Chapitre X
 
 Promotion, redoublement et certificat
-Source SILGENEVE PUBLIC, 12
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 
 Art. 53
 
@@ -805,8 +785,12 @@ Elèves promus
 1 Les élèves promus des regroupements 1, 2 et 3 de 9 e sont admis respectivement dans les sections
 communication et technologie (CT), langues vivantes et communication (LC) et littéraire-scientifique (LS).
 2 Les élèves promus de 10e ont accès à la 11e année dans la même section.
+Source SILGENEVE PUBLIC, 12
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 Redoublement promotionnel
 3 Un élève promu peut demander à redoubler dans un regroupement ou une section aux niveaux d’attente
+
 immédiatement plus élevés à condition qu’il n’ait pas déjà redoublé une année au cycle d’orientation.
 Orientation promotionnelle
 4 Un élève qui remplit les normes d’orientation promotionnelle décrites à l’article 43, alinéa 3, peut demander
@@ -844,9 +828,6 @@ Refus de certificat
 La direction, le cas échéant sur proposition du conseil de classe, peut priver du certificat un élève qui a commis
 un écart grave de comportement tel qu’une violence verbale ou physique envers un élève ou un adulte, une
 atteinte aux biens d’autrui, l’inobservation d’une consigne touchant à la sécurité.
-Source SILGENEVE PUBLIC, 13
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 Art. 58A(8) Cérémonie de fin de scolarité
 1 Chaque établissement du cycle d'orientation organise une cérémonie de fin d'année afin de remettre les
 attestations de fin de scolarité obligatoire.
@@ -871,7 +852,11 @@ a) il est promu avec une moyenne générale d'au moins 5,0 et a au plus une seul
 insuffisante (à l'exclusion du français et des mathématiques); (5)
 b) il répond aux conditions fixées par les règlements des écoles du degré secondaire II établis en accord avec
 la direction générale.(8)
+Source SILGENEVE PUBLIC, 13
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 4 Les élèves de section CT peuvent notamment accéder aux filières de transition de l'enseignement secondaire
+
 II conduisant au certificat de culture générale ou du centre de formation professionnelle commerciale à plein
 temps.
 Art. 60
@@ -912,9 +897,6 @@ communauté scolaire, indépendante de toute infraction à la discipline.
 3 Il est assorti en principe :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou, le cas échéant, au sein
 du collège;
-Source SILGENEVE PUBLIC, 14
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 b) et/ou au besoin d'un accompagnement éducatif ou d’un soutien psychologique. Les parents sont informés
 et leur collaboration peut être sollicitée.(8)
 4 La direction du collège peut demander la contribution des services de l’office cantonal de l’enfance et de la
@@ -923,7 +905,7 @@ Art. 63(1) Obligation de suivre les cours
 1 Les élèves sont tenus de suivre tous les cours prévus à leur horaire, sauf dispense accordée par la direction
 du collège.
 2 En cas de modification exceptionnelle et/ou temporaire et prévisible de l'horaire de l'élève, la direction du
-collège prend les mesures nécessaires pour informer les parents. (8)
+collège prend les mesures nécessaires pour informer les parents.(8)
 Art. 64(8) Contrôle de la fréquentation scolaire
 Les enseignants contrôlent la fréquentation scolaire, en conservent la trace et peuvent en rendre compte tout
 au long de l'année.
@@ -932,8 +914,12 @@ Art. 65(8) Absences des élèves
 assurent le contrôle de la fréquentation scolaire.
 2 Toute absence doit être immédiatement annoncée à l'établissement et faire l'objet, dès le retour à l'école,
 d'une demande d'excuse écrite des parents de l'élève.
+Source SILGENEVE PUBLIC, 14
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 3 Il appartient au maître de classe d'apprécier le motif invoqué pour excuser l'absence.
 4 Pour toute absence prévisible, l’autorisation doit être demandée suffisamment à l’avance à la direction de
+
 l’établissement, qui décide si le congé est accordé conformément à la directive « congés spéciaux » publiée
 par le département.
 5 Sont notamment considérés comme des motifs valables :
@@ -968,11 +954,7 @@ certificat médical à son maître d'éducation physique.
 Art. 66(8) Demandes de congé
 1 Un congé peut exceptionnellement être accordé par la direction de l'établissement, après examen de son
 bien-fondé dans l’intérêt de l’élève et de l’institution.
-Source SILGENEVE PUBLIC, 15
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 2 A cette fin, les parents sont tenus d'adresser à la direction du collège une demande de congé écrite et motivée,
-
 le cas échéant avec pièce justificative à l'appui.
 3 La demande doit parvenir à la direction du collège au moins 2 semaines à l'avance, sauf cas d'urgence ou
 imprévisible.
@@ -989,7 +971,12 @@ Art. 67A(8) Infractions aux dispositions sur la scolarité obligatoire
 En cas d'infraction aux dispositions sur la fréquentation scolaire obligatoire, un rapport d'infraction peut être
 adressé par la direction du collège à la direction générale, compétente pour prononcer les amendes selon
 l'article 39 de la loi sur l'instruction publique.
-Art. 68(8) Dégâts aux lieux, aux locaux et au matériel
+Art. 68(8)
+
+Dégâts aux lieux, aux locaux et au matériel
+Source SILGENEVE PUBLIC, 15
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 En cas de violation intentionnelle ou par négligence des règles et usages en matière de respect des lieux, du
 bâtiment, du mobilier et du matériel de l'école, les élèves peuvent, selon la gravité de l'infraction, faire l'objet
 d'interventions pédagogiques et/ou d'une sanction disciplinaire et sont tenus de supporter les frais de réparation
@@ -1000,7 +987,7 @@ pédagogiques et/ou l'une des sanctions disciplinaires figurant aux articles 70 
 2 Toute intervention pédagogique ou toute sanction doit, dans la mesure du possible, revêtir un caractère
 éducatif.
 Art. 70(1) Interventions pédagogiques
-1 Les interventions pédagogiques sont de la compétence de l'enseignant ou du maître de classe. (8)
+1 Les interventions pédagogiques sont de la compétence de l'enseignant ou du maître de classe.(8)
 2 Elles sont les suivantes :
 a) l'exécution d’un travail supplémentaire;
 b) l'observation dans le carnet de l'élève;
@@ -1025,9 +1012,6 @@ Sont de la compétence de la direction du collège les sanctions suivantes :
 a) la retenue à l'école hors du temps scolaire, d'une durée maximum de 4 heures;
 b) une activité d'intérêt général hors du temps ou de l'année scolaire, d'une durée maximale de 10 jours;
 c) l’exclusion temporaire d'un ou de plusieurs cours, d'une durée maximale d'un trimestre;
-Source SILGENEVE PUBLIC, 16
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 d) l’exclusion temporaire du collège, d'une demi-journée à 10 jours scolaires d'affilée.
 Art. 73(1)
 Direction générale(5)
@@ -1044,8 +1028,15 @@ connaissance de ceux-ci par la direction du collège.(8)
 3 Le conseil de discipline statue dans les 30 jours dès sa saisine.
 4 Les conditions de la rémunération de l'activité déployée par les membres du conseil de discipline au sein du
 conseil et de remboursement de leurs frais sont fixées par un arrêté du Conseil d'Etat.
-Art. 75(1) Suspension provisoire
+Art. 75(1)
+
+Suspension provisoire
+
+Source SILGENEVE PUBLIC, 16
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la
+
 direction du collège, à compter du jour où elle apprend les faits, dans l'attente du prononcé d'une sanction
 disciplinaire.
 2 La suspension provisoire ne peut excéder 10 jours scolaires d’affilée.
@@ -1087,10 +1078,6 @@ Dispositions finales et transitoires
 
 Art. 78(1) Clause abrogatoire
 Le règlement du cycle d'orientation 2001, du 10 octobre 2001, est abrogé le 26 août 2013.
-
-Source SILGENEVE PUBLIC, 17
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 Art. 79(1) Dispositions transitoires
 1 Pendant l'année scolaire 2010-2011, le présent règlement ne s'applique qu'aux conditions d'admission en
 première année du cycle d'orientation pour l'année 2011-2012.
@@ -1102,6 +1089,19 @@ Modification du 7 février 2018
 4 Les enfants domiciliés hors canton et scolarisés dans l'enseignement obligatoire public genevois pendant
 l'année scolaire 2018-2019 peuvent poursuivre leur scolarisation au sein de celui-ci, pour autant qu'ils
 remplissent, sans interruption, les conditions prévues à l'article 25B. (11)
+Modification du 18 juin 2025
+5 Les élèves qui sont domiciliés dans un autre canton et qui fréquentent le cycle d'orientation pendant l'année
+scolaire 2025-2026 sont autorisés à y poursuivre leur scolarité jusqu'à la fin de la 11 e année de scolarité
+obligatoire. Aucune poursuite de scolarité n'est accordée au-delà de cette échéance.(17)
+6 Les élèves qui sont domiciliés en France, dont l'un des parents au moins est assujetti à Genève à l'impôt sur
+le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton, et qui fréquentent le cycle
+d'orientation pendant l'année scolaire 2025-2026 sont autorisés à y poursuivre leur scolarité jusqu'à la fin de la
+11e année de scolarité obligatoire. Aucune poursuite de scolarité n'est accordée au-delà de cette échéance.(17)
+Source SILGENEVE PUBLIC, 17
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+7 L'article 25A, dans sa nouvelle teneur du 18 juin 2025, prend effet le jour de la rentrée scolaire 2026-2027.(17)
+
 Art. 80(1) Entrée en vigueur
 Le présent règlement entre en vigueur le 30 août 2010.
 
@@ -1149,6 +1149,15 @@ phr. 1, 30/1b, 30/1d, 31/2, 31/3, 32, 35/2,
 a. : 18, 26, 33, 67/3
 9. n.t. : 4°cons.
 10. n. : 4/3
+11. n. : (d. : 25-25A >> 25A-26) 25, 25B,
+79/4;
+n.t. : 25A (note)
+12. n.t. : rectification selon 7C/1, B 2 05
+(2B/1 phr. 1)
+13. n.t. : 22/2, 26/6; a. : 24/3e
+14. n.t. : 14/2, 52
+15. n. : 25C
+16. n.t. : 50/2b, 62/4, 71/3, 75/4
 
 Date
 d'adoption
@@ -1188,24 +1197,10 @@ vigueur
 
 29.06.2016
 11.01.2017
+07.02.2018
 
 29.08.2016
 18.01.2017
-Source SILGENEVE PUBLIC, 18
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-11. n. : (d. : 25-25A >> 25A-26) 25, 25B,
-79/4;
-n.t. : 25A (note)
-12. n.t. : rectification selon 7C/1, B 2 05
-(2B/1 phr. 1)
-13. n.t. : 22/2, 26/6; a. : 24/3e
-14. n.t. : 14/2, 52
-15. n. : 25C
-16. n.t. : 50/2b, 62/4, 71/3, 75/4
-
-07.02.2018
-
 14.02.2018
 
 04.09.2018
@@ -1221,5 +1216,16 @@ n.t. : 25A (note)
 16.06.2021
 30.06.2021
 01.01.2025
+
+Source SILGENEVE PUBLIC, 18
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+17. n. : 79/5, 79/6, 79/7;
+n.t. : 25, 25A;
+a. : 25B (d. : 25C >> 25B)
+
+18.06.2025
+
+18.08.2025
 
 Source SILGENEVE PUBLIC, 19
