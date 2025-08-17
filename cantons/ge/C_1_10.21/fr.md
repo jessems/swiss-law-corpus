@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2025-05-06"
-source: "https://www.lexfind.ch/tolv/252028/fr"
+version: "2025-08-18"
+source: "https://www.lexfind.ch/tolv/255114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 6 mai 2025
+Dernières modifications au 18 août 2025
 
 Règlement de l’enseignement
 primaire
@@ -329,7 +329,7 @@ Réintégration
 1 Les membres du corps enseignant qui étaient au bénéfice d’un arrêté de nomination ou, le cas échéant, d’un
 arrêté de stabilisation, et qui ont démissionné, peuvent être réintégrés dans leurs fonctions, dans la limite des
 postes disponibles.(8)
-2 Les intéressés doivent adresser leur demande à la direction générale de l'enseignement obligatoire(30) avant le
+2 Les intéressés doivent adresser leur demande à la direction générale de l'enseignement obligatoire (30) avant le
 30 avril.
 3 Ils peuvent être appelés à prendre part, sans rémunération, à des séances ou à des cours d’information et de
 perfectionnement en dehors des heures de classe et même pendant les vacances.
@@ -347,7 +347,7 @@ professionnelles reconnues, à l’étude et à la discussion de toute question 
 publique.
 2 Les membres de la direction générale de l'enseignement obligatoire et les représentants des associations
 professionnelles se réunissent régulièrement sous la présidence de la direction générale de l'enseignement
-obligatoire. Le cas échéant, des experts peuvent être convoqués aux séances par chacune des parties. (30)
+obligatoire. Le cas échéant, des experts peuvent être convoqués aux séances par chacune des parties.(30)
 3 Lorsque l’étude d’une question particulière requiert la mise sur pied d’une commission permanente ou
 temporaire, les associations professionnelles mandatent les représentants du corps enseignant.
 4 L'association représentative des maîtres et la direction d'établissement scolaire s'informent et se consultent
@@ -375,7 +375,7 @@ Art. 20(32) Présence obligatoire à l’école
 La présence à l'école est obligatoire.
 Art. 20A(18) Eloignement momentané
 1 La direction de l'établissement scolaire peut éloigner un élève de l'établissement, momentanément et avec
-effet immédiat, pour une durée qui ne peut dépasser 2 semaines scolaires d'affilée.(32)
+effet immédiat, pour une durée qui ne peut dépasser 2 semaines scolaires d'affilée. (32)
 2 L’éloignement momentané est une mesure de protection urgente de l'élève ou d'autres élèves, ou de la
 communauté scolaire, indépendante de toute infraction à la discipline.
 3 Il est assorti en principe :
@@ -390,26 +390,31 @@ Section 2
 
 Inscriptions
 
-Art. 21(23) Inscriptions
-1 Les enfants qui ont atteint l’âge de 4 ans révolus au 31 juillet doivent fréquenter l’école dès le début de l’année
-scolaire suivante, ou y être inscrits dans les 3 jours qui suivent leur arrivée à Genève.
-2 Toutefois, les enfants qui sont de passage dans le canton ne peuvent être inscrits à l’école publique que si
-leur séjour dépasse la durée de 3 mois.
+Art. 21(50) Admission
+1 Les enfants domiciliés dans le canton et qui ont atteint l’âge de 4 ans révolus au 31 juillet doivent fréquenter
+l’école dès le début de l’année scolaire suivante.
+2 Les parents des enfants qui ont atteint l’âge de 4 ans révolus au 31 juillet et qui prennent nouvellement domicile
+dans le canton doivent entamer les démarches d'admission à l'école publique dans les 3 jours qui suivent leur
+arrivée dans le canton.
+3 Toutefois, les enfants qui sont de passage dans le canton ne peuvent être admis à l’école publique que si leur
+séjour dépasse la durée de 3 mois.
+4 Les élèves domiciliés dans un autre canton romand peuvent être admis au sein de l'enseignement public
+genevois aux conditions prévues dans la convention intercantonale réglant la fréquentation d'une école située
+dans un canton autre que celui de domicile, du 20 mai 2005.
 Art. 21A(23) Inscriptions dans l'enseignement public en cours de scolarité obligatoire
 1 Les élèves qui intègrent l'école primaire publique en cours de scolarité obligatoire sont en principe placés dans
 l'année de scolarité et le type de classe qui correspondent à leur âge.
 2 En cas de doute sur la capacité de l'élève à suivre l'enseignement, la direction de l'établissement concerné
 peut lui imposer un examen et un temps d'essai d'une durée maximum d'un trimestre. S'il apparaît que l'élève
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 n'a pas acquis les objectifs d'apprentissage requis pour l'année de scolarité correspondant à sa classe d'âge,
 la direction de l'établissement concerné inscrit l'élève dans l'année immédiatement inférieure à celle qu'il devrait
 suivre.
 Demande d'admission dans une année de scolarité supérieure à celle de la classe d'âge de
 l'élève
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 3 Sous réserve de l'alinéa 5, les directions d'établissement primaire peuvent autoriser l'admission d'un enfant
-
 dans une année de scolarité supérieure à celle de sa classe d'âge, sur demande écrite et motivée des parents. (42)
 4 L'autorisation est fondée sur :
 a) le bulletin scolaire de l'élève des années précédentes;
@@ -420,32 +425,13 @@ d'âge de l'élève.
 Art. 22(23) Dispense d’âge
 Des dispenses d’âge sont accordées, conformément au règlement relatif aux dispenses d’âge, du 21 décembre
 2011.
-Art. 23(36) Elèves domiciliés hors canton
-1 Sont admis dans l'enseignement primaire public genevois :
-a) les élèves domiciliés en France voisine et déjà scolarisés dans l’enseignement public genevois, pour autant
-que l'un de leurs parents au moins soit assujetti à Genève à l'impôt sur le revenu de l'activité rémunérée
-qu'il exerce de manière permanente dans le canton;
-b) les frères et sœurs ainsi que les demi-frères et les demi-sœurs des enfants scolarisés au sein
-d'établissements scolaires publics genevois.
-2 Les enfants domiciliés hors canton peuvent être scolarisés très exceptionnellement à Genève, selon les
-termes fixés par la convention intercantonale réglant la fréquentation d'une école située dans un autre canton
-que celui de domicile.
-3 La demande d’admission au sens de l’alinéa 1 doit être déposée auprès de la direction générale de
-l’enseignement obligatoire dans le délai fixé chaque année par le département et publié sur le site Internet de
-ce dernier.
-Art. 23A(36) Elèves admis à l'enseignement primaire – Années scolaires 2017-2018 et 2018-2019
-1 Peuvent être admis dans l’enseignement primaire public genevois dans la limite des places disponibles et
-pour autant qu'ils aient déposé leur demande d'admission dans le délai fixé par le département :(32)
-a) les élèves genevois domiciliés hors canton;(32)
-b) les élèves habitant en France voisine dont l'un des parents au moins est assujetti à Genève à l'impôt sur
-le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton. (24)
-2 Les enfants non genevois domiciliés hors canton peuvent être scolarisés très exceptionnellement à Genève,
-selon les termes fixés par la convention intercantonale réglant la fréquentation d'une école située dans un autre
-canton que celui de domicile.
-3 La demande d’admission au sens de l’alinéa 1 doit être déposée auprès de la direction générale de
-l’enseignement obligatoire dans le délai fixé chaque année par le département et publié sur le site Internet de
-ce dernier.(32)
-Art. 23B(44) Fin de la scolarisation des élèves domiciliés hors canton
+Art. 23(50) Déménagement hors canton des élèves en cours d'année scolaire
+1 Les élèves qui déménagent en cours d'année scolaire dans un autre pays ou dans un autre canton peuvent
+être autorisés à poursuivre leur scolarité dans l'enseignement public genevois jusqu'à la fin de l'année scolaire
+en cours. Au-delà de cette échéance, aucune poursuite de scolarité n'est accordée.
+2 Est réservé l'article 3 de la convention intercantonale réglant la fréquentation d'une école située dans un
+canton autre que celui de domicile, du 20 mai 2005.
+Art. 23A(50) Fin de la scolarisation des élèves domiciliés hors canton
 Après avoir entendu les parents, la direction d'établissement scolaire prononce la fin de la scolarité dans
 l'enseignement régulier de l'élève domicilié hors canton qui nécessite des mesures de pédagogie spécialisée
 au sens de l'article 33 de la loi sur l'instruction publique, du 17 septembre 2015. Elle statue au terme d'une
@@ -467,11 +453,7 @@ autre école. Cette décision n’est pas sujette à recours.
 4 La direction de l’établissement peut placer un élève dans une autre classe, en cours d'année ou pour l'année
 scolaire suivante, après avoir entendu les parents concernés, lorsque le bon déroulement de la scolarité de
 l’élève et/ou le bon fonctionnement de la classe le commande.
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 5 La direction de l’établissement peut placer un élève dans une autre école ou dans un autre établissement, en
-
 cours d'année ou pour l'année scolaire suivante, après avoir entendu les parents concernés, lorsque le bon
 déroulement de la scolarité de l’élève et/ou le bon fonctionnement de l'école ou de l'établissement le commande.
 6 Pour les élèves qui fréquentent un dispositif spécifique, des exceptions au lieu de scolarisation peuvent être
@@ -484,6 +466,9 @@ l'a commencée.
 Art. 25(39) Effectifs des classes
 1 Les effectifs des classes de l'enseignement primaire doivent tenir compte des spécificités locales de chaque
 école et en particulier des écoles en réseau d'enseignement prioritaire, des catégories socioprofessionnelles
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 des parents, des dispositifs inclusifs, des différences entre cycle élémentaire et cycle moyen, des bâtiments,
 des projets locaux et des ressources attribuées par la direction générale de l'enseignement obligatoire.
 2 Les effectifs moyens des élèves par classe sur le plan cantonal s'élèvent à 20 élèves. En outre, ces effectifs
@@ -529,9 +514,6 @@ a) à la direction d'établissement, s'il s'agit d'un groupe d'élèves de la m�
 même établissement;
 b) à la direction générale de l’enseignement obligatoire, s'il s'agit d'un groupe d'élèves répartis dans plusieurs
 établissements différents;
-Source SILGENEVE PUBLIC, 8
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 c) au conseiller d’Etat chargé du département, s'il s'agit d'un groupe d'élèves appartenant à plusieurs niveaux
 d'enseignement.
 Art. 28
@@ -545,6 +527,9 @@ Arrivées tardives
 1 Les élèves sont tenus de se présenter à l’école aux heures fixées à l’horaire.
 2 Des arrivées tardives répétées et non motivées ou dont le motif n’est pas reconnu valable peuvent faire l'objet
 d'interventions pédagogiques et/ou d'une sanction.(32)
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 [Art. 30, 31](32)
 Art. 32
 Dispenses de certaines leçons
@@ -597,13 +582,7 @@ Section 7(43)
 Participation des élèves et des parents
 
 Art. 36(43) Participation des élèves
-
-Source SILGENEVE PUBLIC, 9
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-1 Afin
-
-d'assurer des conditions favorables à la bonne marche de l'école et de développer les sens
+1 Afin d'assurer des conditions favorables à la bonne marche de l'école et de développer les sens
 communautaire et civique de la jeunesse, les élèves sont informés sur la vie générale de l'école et ont la
 possibilité d'exprimer leur avis.
 2 Les domaines et les modalités de participation des élèves sont définis dans les règlements ou dispositions
@@ -619,8 +598,12 @@ a) des réunions de parents par classe et au besoin par école ou établissement
 spécialisé ou institution, au moins une fois par année;(12)
 b) des rencontres individuelles;
 c) une information écrite.(10)
+Source SILGENEVE PUBLIC, 9
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 3 Lorsqu'un élève se trouve en difficulté l'enseignant titulaire a l'obligation de prendre contact avec les parents,
-notamment lorsque sont envisagées des mesures d'accompagnement ou d'appui au sens de l'article 40. (32)
+
+notamment lorsque sont envisagées des mesures d'accompagnement ou d'appui au sens de l'article 40.(32)
 4 Les parents sont tenus de répondre aux convocations de l'enseignant ou du directeur d'établissement
 scolaire.(32)
 Associations représentatives de parents d'élèves(12)
@@ -658,15 +641,12 @@ négligence, commettent une faute disciplinaire et peuvent faire l'objet d'inter
 sanction disciplinaire, selon la gravité de l'infraction.
 Art. 38A(18) Interventions pédagogiques
 1 Sont de la compétence de l'enseignant les interventions pédagogiques suivantes :(32)
-a) la notification écrite aux parents de la transgression commise par l'élève;(32)
+a) la notification écrite aux parents de la transgression commise par l'élève; (32)
 b) la demande à l'élève de réparer sa faute dans la mesure du possible et le cas échéant de présenter ses
 excuses orales ou écrites;
 c) la rédaction par l'élève d'un travail de réflexion;
 d) l'entretien avec l'élève et ses parents, suivi le cas échéant d'une confirmation écrite et d'une mise en garde
 de l'élève;(32)
-Source SILGENEVE PUBLIC, 10
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 e) l'exclusion de l'élève de la classe pour 2 heures au plus, accompagnée d'une prise en charge complète
 dans une autre classe de l'établissement scolaire.
 2 Les interventions pédagogiques peuvent être cumulées entre elles.
@@ -681,8 +661,12 @@ n'excédant pas 3 semaines au cours de la même année scolaire, assorti d'un en
 sous la responsabilité de ses parents.(32)
 3 Toute sanction peut au besoin être assortie d'un accompagnement éducatif ou d'un soutien psychologique de
 l'élève avec l'accord des parents. Les services de l’office cantonal de l'enfance et de la jeunesse, de l'office
-médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet.(48)
+médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet. (48)
+Source SILGENEVE PUBLIC, 10
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 4 Les parents sont informés à l'avance de l'exécution de la sanction et du travail attendu de l'élève. (32)
+
 Art. 38C(18) Suspension provisoire
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la
 direction de l'établissement scolaire, à compter du jour où elle apprend les faits, dans l'attente du prononcé
@@ -730,9 +714,6 @@ progression de l’élève dans les domaines disciplinaires et communique celle-
 selon les appréciations suivantes :
 a) très satisfaisante;
 b) satisfaisante;
-Source SILGENEVE PUBLIC, 11
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 c) peu satisfaisante.(24)
 Disciplines évaluées
 4 Dès la 3e année primaire, les disciplines suivantes font l'objet d'une évaluation de la progression de l'élève
@@ -750,8 +731,12 @@ d) n'a pas atteint les connaissances et compétences requises.(21)
 Art. 42(27)
 
 Disciplines évaluées et modalités d'évaluation au cycle moyen
+Source SILGENEVE PUBLIC, 11
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 Evaluation certificative
 1 L'évaluation du niveau d'acquisition des connaissances et des compétences scolaires est réalisée sur la base
+
 des travaux exécutés en classe, des interrogations écrites ou orales, des travaux personnels ou de la
 contribution effective de l'élève à des travaux de groupe.
 2 Dans l’évaluation du travail, il peut être tenu compte de la situation particulière de l’élève, telle que la santé,
@@ -790,13 +775,9 @@ travail sans réponse.
 9 Pour les notes attribuées aux travaux des élèves, une précision supérieure à la fraction ½ n'est pas autorisée.
 10 La note des évaluations trimestrielles du travail de l'élève résulte de la moyenne arrondie au dixième de ses
 résultats aux travaux.
-11 En 6e et 8e année primaire, les résultats aux épreuves cantonales sont intégrés à la note du 3 e trimestre.
+11 En 6e et 8e année primaire, les résultats aux épreuves cantonales sont intégrés à la note du 3e trimestre.
 Bilan certificatif annuel
-Source SILGENEVE PUBLIC, 12
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 12 Le bilan certificatif annuel indique la moyenne annuelle de l'élève dans chacune des disciplines notées, les
-
 appréciations dans les autres disciplines, et les résultats aux épreuves cantonales.
 13 La moyenne annuelle de l'élève dans les disciplines notées est obtenue par la moyenne des 3 trimestres,
 arrondie au dixième.
@@ -812,6 +793,10 @@ Section 3(10)
 Apprentissages dans la vie scolaire
 
 Art. 44(21) Modalités d'évaluation
+
+Source SILGENEVE PUBLIC, 12
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 Au cycle élémentaire, dès le 2e trimestre de la 1re année primaire, et au cycle moyen, l'évaluation des
 apprentissages dans la vie scolaire fait l'objet d'appréciations exprimées selon les termes de l'article 41, alinéa
 3. Elle repose sur les composantes suivantes :
@@ -859,13 +844,8 @@ Art. 48(32) Cycle moyen
 les notes des évaluations trimestrielles de l'élève ainsi que sa progression dans les apprentissages dans la vie
 scolaire. Le bulletin scolaire atteste en outre les relations entretenues avec les parents selon l'article 37, alinéa
 2.
-Source SILGENEVE PUBLIC, 13
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 2 Au terme de chaque année, l'enseignant y inscrit le bilan certificatif annuel.
-3 L’enseignant
-
-mentionne la promotion, la promotion par tolérance, la non-promotion avec admission par
+3 L’enseignant mentionne la promotion, la promotion par tolérance, la non-promotion avec admission par
 dérogation, la non-promotion avec redoublement. Les promotions par tolérance et les admissions par
 dérogation sont obligatoirement assorties de mesures d'accompagnement.
 Art. 49(32)
@@ -880,7 +860,11 @@ Art. 50(21) De la 3e à la 4e année primaire et de la 4e à la 5e année primai
 français et/ou en mathématiques sont admis dans l'année suivante avec des mesures d'accompagnement. Sur
 la base du bilan pédagogique de l'enseignant, de la consultation des parents et d'une évaluation pédagogique
 complémentaire, une décision de redoublement peut être prononcée par le directeur d’établissement scolaire. (32)
+Source SILGENEVE PUBLIC, 13
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 2 A la fin du cycle élémentaire, les élèves ayant atteint le niveau des connaissances et des compétences requis
+
 en français et en mathématiques sont promus en 5e année primaire.
 3 Lorsque l'élève a presque atteint ce niveau dans l'une de ces disciplines, il est promu par tolérance en 5 e
 année primaire. Cette promotion est obligatoirement assortie de mesures d'accompagnement. Ces mesures
@@ -924,12 +908,7 @@ e) si nécessaire, une évaluation pédagogique complémentaire de l'élève con
 ou de promotion par tolérance, conformément à l'article 51, alinéas 1 et 2, du présent règlement, ou s'il répond
 aux conditions d'admission au cycle d'orientation, conformément au règlement du cycle d'orientation, du 9 juin
 2010.(32)
-Source SILGENEVE PUBLIC, 14
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-4 Le
-
-programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux
+4 Le programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux
 objectifs et en fonction des besoins de l'élève et de son développement. (27)
 Art. 53(10) Passage au cycle d'orientation
 1 L'élève qui a obtenu une note au moins égale à 3,0 de moyenne annuelle dans les disciplines français I
@@ -942,6 +921,9 @@ de la 8e année primaire. Si la décision ne donne pas lieu à un redoublement, 
 cas en cas en concertation avec le cycle d'orientation et les écoles pré-professionnelles.(32)
 3 L'orientation de l'élève, admis ou admis par dérogation au cycle d'orientation, est de la responsabilité de ce
 dernier.
+Source SILGENEVE PUBLIC, 14
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 Art. 54(32) Admission au cycle d'orientation
 Pour le surplus, l'admission au cycle d'orientation de l'enseignement secondaire est déterminée par le règlement
 du cycle d'orientation, du 9 juin 2010.
@@ -989,11 +971,7 @@ générale de l'enseignement obligatoire.(32)
 2 Le délai de recours contre les décisions prises en application des articles 20A, 38B et 38C est de 10 jours dès
 la communication de la décision.(32)
 3 Dans les autres cas, le délai de recours est de 30 jours dès la communication de la décision.
-Source SILGENEVE PUBLIC, 15
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 4 Les notes scolaires, ainsi que l'évaluation chiffrée ou non d'un travail, ne peuvent être revues par l'autorité de
-
 recours. Elles ne peuvent pas faire l'objet d'un recours sauf pour motif d'illégalité ou d'arbitraire en cas de nonpromotion ou de changement d'orientation scolaire exclusivement.
 Art. 59B(18) Recours à la chambre administrative de la Cour de justice(20)
 1 Les décisions de la direction générale de l’enseignement obligatoire relatives aux articles 20A, 38B et 38C
@@ -1010,6 +988,9 @@ Prestations des services de l'office cantonal de l'enfance et de la
 jeunesse et de l'office médico-pédagogique
 
 Art. 60(48) Office cantonal de l'enfance et de la jeunesse et office médico-pédagogique
+Source SILGENEVE PUBLIC, 15
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 Les prestations de l'office cantonal de l'enfance et de la jeunesse et de l'office médico-pédagogique sont réglées
 par le règlement d'application de la loi sur l'enfance et la jeunesse, du 9 juin 2021.
 
@@ -1061,11 +1042,8 @@ Chapitre X
 Dispositions finales et transitoires
 
 Art. 62(43) Directives internes(18)
-1 La direction générale de l'enseignement obligatoire (30) complète et précise le présent règlement par des
+1 La direction générale de l'enseignement obligatoire(30) complète et précise le présent règlement par des
 directives internes établies et mises à jour en liaison avec les associations représentatives du personnel, les
-Source SILGENEVE PUBLIC, 16
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 associations de parents et l'Association des communes genevoises. Ces associations sont consultées sur les
 questions générales les concernant directement.(18)
 2 Au niveau de l'établissement scolaire, le directeur établit et précise les délégations de responsabilité ainsi que
@@ -1077,13 +1055,29 @@ b) le règlement concernant la formation des maîtresses et maîtres de discipli
 primaire, du 9 février 1983.
 Art. 64(43) Dispositions transitoires(46)
 Modification du 7 février 2018
+
+Source SILGENEVE PUBLIC, 16
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 1 Les enfants domiciliés hors canton et scolarisés dans l'enseignement primaire public genevois pendant l'année
+
 scolaire 2018-2019 peuvent poursuivre leur scolarisation au sein de celui-ci, pour autant qu'ils remplissent, sans
 interruption, les conditions prévues à l'article 23A.
 Modification du 28 février 2024
 2 Pour les années scolaires 2023-2024 et 2024-2025, en dérogation à l'article 56, alinéa 1, la fête des
 promotions des communes qui en font la demande auprès du département d'ici au 31 mars de l'année scolaire
-en cours peut avoir lieu dès le samedi qui précède la dernière semaine avant les vacances d'été.(46)
+en cours peut avoir lieu dès le samedi qui précède la dernière semaine avant les vacances d'été. (46)
+Modification du 18 juin 2025
+3 Les élèves qui sont domiciliés dans un autre canton et qui fréquentent l'école primaire pendant l'année scolaire
+2025-2026 sont autorisés à y poursuivre leur scolarité jusqu'à la fin du cycle d'enseignement en cours
+(élémentaire ou moyen), au sens de l'article 60 de la loi sur l'instruction publique, du 17 septembre 2015. Aucune
+poursuite de scolarité n'est accordée au-delà de cette échéance.(50)
+4 Les élèves qui sont domiciliés en France, dont l'un des parents au moins est assujetti à Genève à l'impôt sur
+le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton, et qui fréquentent l'école
+primaire pendant l'année scolaire 2025-2026 sont autorisés à y poursuivre leur scolarité jusqu'à la fin du cycle
+d'enseignement en cours (élémentaire ou moyen), au sens de l'article 60 de la loi sur l'instruction publique, du
+17 septembre 2015. Aucune poursuite de scolarité n'est accordée au-delà de cette échéance.(50)
+5 L'article 23, dans sa nouvelle teneur du 18 juin 2025, prend effet le jour de la rentrée scolaire 2026-2027.(50)
 
 RSG
 
@@ -1124,6 +1118,8 @@ n.t. : 4, 5, 6, 7, 9/3, 9/4, 10, 11/1, 12/1,
 a. : 27/4 phr. 2, 62
 13. n.t. : 10/4
 14. n.t. : 20, 27/4
+15. n.t. : rectification selon 7C/1, B 2 05
+(32/2, 63/1)
 
 Date
 d'adoption
@@ -1173,14 +1169,14 @@ vigueur
 
 27.08.2008
 03.09.2008
+11.11.2008
 
 01.09.2008
 11.09.2008
+11.11.2008
 Source SILGENEVE PUBLIC, 17
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-15. n.t. : rectification selon 7C/1, B 2 05
-(32/2, 63/1)
 16. n.t. : rectification selon 7C/1, B 2 05
 (11/3, 71/2)
 17. n.t. : 53/1, 54
@@ -1239,10 +1235,7 @@ par « direction générale de
 l’enseignement obligatoire » : 2/2, 2/3,
 8C, 12C/2, 16/2, 21A/3, 25/2, 30/2b,
 37/5, 37/7, 59A/1, 72/g, 72/i, 73/1;
-
-11.11.2008
-
-11.11.2008
+n.t. : 8, 9 (note), 9/3, 11/3, 11/4, 11/5,
 
 18.05.2010
 
@@ -1299,7 +1292,6 @@ l’enseignement obligatoire » : 2/2, 2/3,
 Source SILGENEVE PUBLIC, 18
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-n.t. : 8, 9 (note), 9/3, 11/3, 11/4, 11/5,
 18/2, 27/2, 42/6e;
 a. : 74
 31. n.t. : cons., 1/1, 8B/1, 12A/1, 12C/1, 72/i
@@ -1347,6 +1339,9 @@ a. : 66, 68, 69, 70, 71 (d. : 72-75 >> 6164)
 chap. VIII, 60
 49. n.t. : rectification selon 7C/1, B 2 05
 (12A/2)
+50. n. : 64/3, 64/4, 64/5;
+n.t. : 21, 23;
+a. : 23A (d. : 23B >> 23A)
 
 20.01.2016
 
@@ -1401,5 +1396,9 @@ chap. VIII, 60
 06.05.2025
 
 06.05.2025
+
+18.06.2025
+
+18.08.2025
 
 Source SILGENEVE PUBLIC, 19
