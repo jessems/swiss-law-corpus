@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.53"
 title: "Règlement du centre de formation professionnelle social"
 lang: "fr"
-version: "2024-03-13"
-source: "https://www.lexfind.ch/tolv/238413/fr"
+version: "2025-08-18"
+source: "https://www.lexfind.ch/tolv/255105/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31124"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.53: Règlement du centre de formation professionnelle social (RCFPSo
 
 Source SILGENEVE PUBLIC
 
-Nouveau règlement
+Dernières modifications au 18 août 2025
 
 Règlement du centre de
 formation professionnelle social
@@ -324,7 +324,9 @@ titulaire d'un titre du degré secondaire II ou d'un titre jugé équivalent.
 a) avoir en principe 18 ans révolus le jour de la rentrée scolaire;
 b) avoir une condition physique et de santé compatible avec la formation envisagée;
 c) avoir une bonne connaissance de la langue française (niveau B2);
-d) être exempt de condamnation pour fait incompatible avec l’exercice de la profession envisagée.
+d) être exempt de condamnation pour fait incompatible avec l’exercice de la profession envisagée;
+e) remplir les conditions de domicile fixées à l'article 24 du règlement de l'enseignement secondaire II et
+tertiaire B, du 29 juin 2016.(1)
 3 La candidate ou le candidat à l'admission à l’école supérieure d'éducatrices et d’éducateurs de l’enfance doit
 démontrer, en fonction de son profil, 400 ou 800 heures de pratique professionnelle. Les profils devant effectuer
 800 heures de pratique professionnelle sont définis dans les dispositions internes et publiés sur le site Internet
@@ -359,14 +361,13 @@ Composition
 2 La commission d’admission est composée de membres de l’école et d'une représentante ou d'un représentant
 des milieux professionnels.
 3 En font obligatoirement partie :
-a) la doyenne ou le doyen responsable de la filière, qui la préside;
-b) au moins une représentante ou un représentant des associations professionnelles;
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 10.53: Règlement du centre de formation professionnelle social (RCFPSo)
+a) la doyenne ou le doyen responsable de la filière, qui la préside;
+b) au moins une représentante ou un représentant des associations professionnelles;
 c) une maîtresse ou un maître d’enseignement professionnel.
 4 Les autres membres de l'école sont choisis par la doyenne ou le doyen.
-
 Art. 35
 Tâches et attributions
 1 La commission d’admission récapitule, en séance plénière, les résultats des épreuves et classe les candidates
@@ -428,11 +429,11 @@ l’enseignement et éventuellement par une jurée ou un juré.
 Art. 43
 Conditions de promotion
 1 Est promu dans l'année supérieure l'étudiante ou l'étudiant qui obtient les résultats suivants :
-a) une note du rapport ou des rapports de la formatrice ou du formateur à la pratique professionnelle (note
-de pratique professionnelle accompagnée) égale ou supérieure à 4,0;
 Source SILGENEVE PUBLIC, 6
 
 rsGE C 1 10.53: Règlement du centre de formation professionnelle social (RCFPSo)
+a) une note du rapport ou des rapports de la formatrice ou du formateur à la pratique professionnelle (note
+de pratique professionnelle accompagnée) égale ou supérieure à 4,0;
 b) pour chaque module, une note théorique et une note en lien avec l'observation et l'analyse de la pratique
 professionnelle, égale ou supérieure à 4,0.
 2 Une promotion par dérogation est possible aux conditions cumulatives suivantes :
@@ -491,18 +492,19 @@ professionnel pratique, au travail de diplôme et à l'entretien professionnel, 
 le nombre d'heures d'activité professionnelle exigées pour la voie de formation suivie.
 
 Chapitre VI
+Art. 50
 
 Echec au titre
 
-Art. 50
 Principes
-1 L'étudiante ou l'étudiant qui échoue à la procédure de qualification peut se présenter une seconde fois, à
-condition qu'elle ou il refasse l'année terminale avec toutes ses exigences.
+
 Source SILGENEVE PUBLIC, 7
 
 rsGE C 1 10.53: Règlement du centre de formation professionnelle social (RCFPSo)
-2 Le cas échéant, la doyenne ou le doyen responsable de la filière peut, sur préavis du conseil de classe,
+1 L'étudiante ou l'étudiant qui échoue à la procédure de qualification peut se présenter une seconde fois, à
 
+condition qu'elle ou il refasse l'année terminale avec toutes ses exigences.
+2 Le cas échéant, la doyenne ou le doyen responsable de la filière peut, sur préavis du conseil de classe,
 dispenser l'étudiante ou l'étudiant de repasser les modules ou les disciplines pour lesquels elle ou il a obtenu
 des notes égales ou supérieures à 4,0.
 3 Sauf exception justifiée par la forme des enseignements et sous réserve de ce qui figure dans les dispositions
@@ -549,7 +551,8 @@ Intitulé
 
 C 1 10.53 R du centre de formation
 professionnelle social
-Modification : néant
+Modification :
+1. n. : 30/2e
 
 Date
 d'adoption
@@ -560,5 +563,9 @@ vigueur
 06.03.2024
 
 13.03.2024
+
+18.06.2025
+
+18.08.2025
 
 Source SILGENEVE PUBLIC, 8
