@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.52"
 title: "Règlement du centre de formation professionnelle technique"
 lang: "fr"
-version: "2025-05-06"
-source: "https://www.lexfind.ch/tolv/252024/fr"
+version: "2025-08-18"
+source: "https://www.lexfind.ch/tolv/255106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32012"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCF
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 6 mai 2025
+Dernières modifications au 18 août 2025
 
 Règlement du centre de
 formation professionnelle
@@ -204,7 +204,18 @@ Admission
 Art. 15(3) Admission
 Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
 du 14 avril 2021.
-[Art. 16, 17, 18, 19, 20, 21](3)
+Art. 16(6) Admission dans une formation complémentaire à un titre du degré secondaire II
+1 Pour être admis en formation complémentaire à un titre du degré secondaire II, l'élève doit remplir les
+conditions de domicile fixées à l'article 24 du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin
+2016.
+2 Sont admissibles en formation complémentaire à un titre du degré secondaire II les élèves en possession d'un
+certificat de maturité gymnasiale ou d'un titre jugé équivalent.
+3 Un test d'admission est organisé, dans le cas où le nombre de candidatures dépasse celui des places
+disponibles, la priorité étant donnée aux porteurs d'une maturité gymnasiale.
+[Art. 17, 18, 19, 20, 21](3)
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 
 Chapitre II
 
@@ -218,11 +229,7 @@ entreprise organisés par le centre.
 apprentis.
 3 Les stages font partie intégrante de la formation professionnelle initiale, au même titre que les cours théoriques
 dont ils sont le complément pratique.
-Source SILGENEVE PUBLIC, 3
-
-rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 4 Les stages doivent répondre aux exigences fixées par les ordonnances fédérales de formation propres à
-
 chaque métier ou par la direction d’école.
 Art. 23
 Coefficients et regroupement de branches
@@ -272,11 +279,14 @@ Les conditions de promotion pour la filière maturité professionnelle sont rég
 maturité professionnelle, du 29 juin 2016.
 
 Chapitre III
+Art. 29
 
 Procédure de qualification, conditions de réussite, échec au titre
 
-Art. 29
 Certificat fédéral de capacité et attestation fédérale de formation professionnelle
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 La procédure de qualification et les conditions de réussites sont régies conformément à la loi fédérale sur la
 formation professionnelle, du 13 décembre 2002, aux ordonnances fédérales de formation propres à chaque
 métier, ainsi qu'à la loi sur la formation professionnelle, du 15 juin 2007.
@@ -288,12 +298,8 @@ Titre de fin d'études théoriques
 a) obtenir le certificat fédéral de capacité durant la dernière année de formation;
 b) réaliser une moyenne des branches théoriques des 2 dernières années d'études de 4,8 au minimum;
 c) atteindre une moyenne de comportement pour les 2 dernières années d'études de 4,5 au minimum.
-Source SILGENEVE PUBLIC, 4
-
-rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 Titre de fin d'études théoriques et pratiques
 2 Le titre de fin d'études théoriques et pratiques est décerné aux élèves de la filière plein temps s'ils remplissent
-
 les conditions de l'alinéa 1 et s'ils obtiennent une moyenne de pratique pour les 2 dernières années d'études
 de 4,8 au minimum. Dans ce cas, ce titre remplace celui attribué selon l'alinéa 1.
 Redoublement
@@ -339,13 +345,19 @@ Art. 36
 Conditions d’admission
 1 Les candidats doivent avoir terminé avec succès un apprentissage dans une des professions correspondantes
 ou justifier d’une formation équivalente.
-2 En fonction des filières CFC, les apprentis de 3 e année au bénéfice de bons résultats scolaires peuvent
-rejoindre la formation de technicien.
-3 Un concours d’entrée est organisé.
+2 Les candidats doivent remplir les conditions de domicile fixées à l'article 24 du règlement de l'enseignement
+secondaire II et tertiaire B, du 29 juin 2016.(6)
+3 En fonction des filières CFC, les apprentis de 3 e année au bénéfice de bons résultats scolaires peuvent
+rejoindre la formation de technicien.(6)
+4 Un concours d’entrée est organisé.(6)
 Art. 37
 Organe d'admission
 1 Les membres de la commission d’admission sont désignés par la direction du centre.
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 2 La commission d’admission est composée de façon paritaire des représentants des enseignants et de la
+
 direction de l'école du métier concerné. Elle est présidée par le directeur de l'école. La commission d’admission
 a pour tâche d’examiner si les aptitudes et les motivations des candidats répondent aux exigences de l’école et
 de la profession.
@@ -356,11 +368,7 @@ Nombre de candidats
 Le nombre de candidats admis est limité. Il est fixé au début de chaque session, notamment en fonction des
 possibilités d'accueil de l'école.
 Art. 39
-
 Refus
-Source SILGENEVE PUBLIC, 5
-
-rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 En cas de refus, le candidat peut se présenter pour une autre session. Dans ce cas, la procédure d'admission
 est, en principe, à refaire entièrement. La direction peut toutefois exempter des candidats d'une partie des
 épreuves de la procédure.
@@ -413,11 +421,14 @@ le « descriptif du stage en entreprise ».
 document doit être signé par les 3 parties : l’école de référence, l’entreprise et le stagiaire.
 
 Chapitre IV
+Art. 46
 
 Travail de diplôme
 
-Art. 46
 Généralités
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 Le travail de diplôme constitue la conclusion des études et consiste en une étude particulière qui met le candidat
 face aux réalités de la profession.
 Art. 47
@@ -429,13 +440,8 @@ Art. 48
 Durée
 A dater de la remise de l’énoncé, la durée du travail de diplôme est fixée à 9 semaines.
 Art. 49
-
 Enoncé du travail de diplôme
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 1 L’énoncé du travail de diplôme est établi par le maître de diplôme, éventuellement en collaboration avec un
-
 collègue ou un spécialiste extérieur à l’école.
 2 Des directives spécifiques sur la conduite du travail sont jointes à l'énoncé du travail de diplôme.
 Art. 50
@@ -481,11 +487,14 @@ Le travail de diplôme reste propriété du centre. Tout usage commercial est su
 de la direction.
 
 Chapitre V
+Art. 55
 
 Obtention du diplôme de technicien ES
 
-Art. 55
 Moyenne générale du diplôme
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 La moyenne générale du diplôme, calculée au dixième, est constituée de :
 a) la moyenne générale annuelle de l’avant-dernière année de formation;
 b) la moyenne générale annuelle de la dernière année de formation;
@@ -497,13 +506,8 @@ a) terminé et réussi les 2 années de formation;
 b) effectué et réussi le stage;
 c) réussi le travail de diplôme.
 Art. 57
-
 Délivrance du titre de technicien ES
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 1 Le titre de technicien diplômé ES est délivré par le centre, en application de l’article 15 de l'ordonnance du
-
 Département fédéral de l’économie, de la formation et de la recherche concernant les conditions minimales de
 reconnaissance des filières de formation et des études postdiplômes des écoles supérieures, du 11 mars 2005.
 Ce diplôme est reconnu par la Confédération.
@@ -548,6 +552,7 @@ n.t. : 17/3
 (12/k)
 5. n.t. : rectification selon 7C/1, B 2 05
 (12/e)
+6. n. : 16, (d. : 36/2-3 >> 36/3-4) 36/2
 
 Date
 d'adoption
@@ -576,5 +581,9 @@ vigueur
 06.05.2025
 
 06.05.2025
+
+18.06.2025
+
+18.08.2025
 
 Source SILGENEVE PUBLIC, 8
