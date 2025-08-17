@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.31"
 title: "Règlement de l'enseignement secondaire II et tertiaire B"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249879/fr"
+version: "2025-08-18"
+source: "https://www.lexfind.ch/tolv/260293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32006"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2025
+Dernières modifications au 18 août 2025
 
 Règlement de l'enseignement
 secondaire II et tertiaire B
@@ -315,7 +315,7 @@ Art. 15(8) Elèves
 les sens communautaire et civique de la jeunesse, les élèves sont informés sur la vie générale de l'école, et ont
 la possibilité d'exprimer leur avis.
 2 Les domaines et les modalités de participation des élèves sont définis dans les règlements ou dispositions
-internes propre à chaque établissement. La participation peut s'exercer au sein de la classe et/ou de
+internes propres à chaque établissement. La participation peut s'exercer au sein de la classe et/ou de
 l'établissement. Au niveau de l'établissement, les élèves sont élus démocratiquement par leurs pairs afin
 d'assurer une représentativité.
 Art. 16
@@ -381,12 +381,59 @@ exemptés du paiement des frais de scolarité, pour autant que lesdits organisme
 Art. 19(7) Admission dans l'enseignement secondaire II
 Les conditions d'admission dans une filière de l'enseignement secondaire II sont régies par le règlement relatif
 à l'admission dans l'enseignement secondaire II, du 14 avril 2021.
-[Art. 19A, 20, 21, 22, 22A, 22B, 22C, 22D, 22E, 22F, 22G, 22H] (7)
+[Art. 19A, 20, 21, 22, 22A, 22B, 22C, 22D, 22E, 22F, 22G, 22H](7)
 Art. 23(2)
-[Art. 24, 25](7)
+Art. 24(14)
+
+Formation complémentaire à un titre du degré secondaire II et du degré tertiaire B –
+Conditions de domicile
+1 Sont admis dans une formation complémentaire à un titre du degré secondaire II et dans le degré tertiaire B :
+a) les élèves mineurs domiciliés dans le canton, dont l'un des parents est domicilié dans le canton et pourvoit
+à leur entretien selon la loi;
+b) les élèves genevois quel que soit leur domicile ou celui de leurs parents et qui ne sont pas domiciliés dans
+un autre canton au sens des conventions intercantonales;
+c) les élèves majeurs, jusqu'à 25 ans, dont l'un des parents, domicilié dans le canton, pourvoit à leur entretien
+selon la loi;
+d) les élèves majeurs économiquement indépendants. Sont considérés comme économiquement
+indépendants :
+1° les élèves qui ont résidé en permanence dans le canton pendant 2 ans au moins et où ils ont exercé
+une activité lucrative au moins à mi-temps et sans être simultanément en formation; l'accomplissement
+de tâches éducatives et du service militaire sont considérés comme des activités lucratives,
+2° les élèves, au bénéfice d'un permis frontalier et qui ont été assujettis à Genève à l'impôt sur le revenu
+de l'activité qu'ils ont exercée – au moins à mi-temps et sans interruption – pendant les 2 ans précédant
+leur admission;
+e) les élèves dont le canton de domicile s'engage à prendre en charge les frais de formation prévus dans les
+conventions intercantonales;
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
+f) les élèves jusqu'à 25 ans révolus au 31 juillet, dont l’un des parents au moins remplit les conditions
+cumulatives suivantes :
+1° il jouit du statut de frontalier,
+2° il est assujetti à Genève à l’impôt sur le revenu de l’activité rémunérée qu’il exerce de manière
+permanente dans le canton au moins à mi-temps,
+3° il subvient à l'entretien de l'élève selon la loi;
+g) les élèves jusqu'à 25 ans dont l’un des parents au moins remplit les conditions cumulatives suivantes :
+1° il jouit du statut de fonctionnaire international,
+2° il subvient à l'entretien de l'élève selon la loi.
+Exception
+2 La direction générale de l'enseignement secondaire II peut admettre exceptionnellement dans une formation
+complémentaire à un titre du degré secondaire II et dans le degré tertiaire B des élèves ne remplissant pas les
+conditions de l'alinéa 1, et ce pour autant qu’ils s’acquittent préalablement du coût de leur formation, dont le
+montant est fixé à l'article 3A du règlement relatif à l'admission dans l'enseignement secondaire II, du 14 avril
+2021. Toutefois, les élèves dont le canton de domicile a refusé de payer la formation à Genève conformément
+aux conventions intercantonales ne peuvent pas être admis dans l'enseignement secondaire II.
+3 Les élèves qui, en cours de formation, ne remplissent plus les conditions de domicile de l'alinéa 1 sont
+autorisés, sur demande de leurs parents ou sur leur demande s'ils sont majeurs, à achever leur formation dans
+le canton où ils l'ont entamée, pour autant qu'ils soient arrivés à 2 ans au moins de l'obtention du titre.
+Art. 25(14) Admission dans une formation complémentaire à un titre du degré secondaire II
+1 Pour être admis dans une formation complémentaire à un titre du degré secondaire II, les élèves doivent
+remplir les conditions de domicile fixées à l'article 24.
+2 Les conditions d'admission dans une formation complémentaire à un titre du degré secondaire II sont fixées
+par les règlements ad hoc propres à chaque filière.
 Art. 26(7) Admission au degré tertiaire B
 1 Pour être admis dans une filière du degré tertiaire B, les élèves doivent remplir les conditions de domicile
-fixées à l'article 3 du règlement relatif à l'admission dans l'enseignement secondaire II, du 14 avril 2021.
+fixées à l'article 24.(14)
 2 Les conditions d'admission au degré tertiaire B sont fixées par :
 a) l'ordonnance du Département fédéral de l’économie, de la formation et de la recherche concernant les
 conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles
@@ -400,11 +447,7 @@ Art. 26A(7) Lieu de scolarisation
 correspondant à la carte scolaire définie par la direction générale de l'enseignement secondaire II en fonction
 du lieu de domicile, ou à défaut du lieu de résidence, des parents ou de l'élève majeur, du profil scolaire de
 l'élève et des places disponibles.
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 2 Les élèves dont les parents ne partagent pas le même lieu de domicile ou de résidence sont scolarisés en
-
 fonction de leur lieu de domicile ou de résidence principale.
 3 L'attribution à un établissement est une mesure organisationnelle et n’est pas sujette à recours.
 4 La direction de l’établissement peut accorder une dérogation en cas de changement de domicile ou de profil,
@@ -423,10 +466,15 @@ approuvé par l'office pour l'orientation, la formation professionnelle et conti
 des notes indicatives et provisoires.
 3 La direction du centre peut exceptionnellement prolonger le temps d'essai jusqu'au terme du premier semestre
 pour de justes motifs.
+
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 4 L'élève qui ne remplit pas les conditions de promotion au terme d'un semestre peut être renvoyé de l'école
+
 par la direction de l’établissement, sur préavis des doyens, de la conférence des maîtres ou du médecin-conseil.
 Le contrat d'apprentissage est alors résilié.
-5°L'élève est alors considéré comme auditeur par l'institution pour l'année scolaire en cours, pour autant que
+5 L'élève est alors considéré comme auditeur par l'institution pour l'année scolaire en cours, pour autant que
 son comportement soit satisfaisant.
 6 Le contrat ne peut pas être résilié en année terminale.
 
@@ -468,9 +516,6 @@ matériel ou d'un objet non autorisé.
 une œuvre visuelle ou sonore, sans en signaler la source.
 4 Toute fraude ou tentative de fraude, tout plagiat ou toute tentative de plagiat dans le cadre de la procédure de
 qualification ou de la session d'examens finaux peut entraîner l'échec au titre. (2)
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 
 Chapitre III
 
@@ -491,11 +536,16 @@ Promotion par dérogation
 dans des cas exceptionnels, de sa propre initiative, peut accorder la promotion à des élèves qui ne remplissent
 pas complètement les conditions de promotion et qui semblent présenter les aptitudes nécessaires pour suivre
 l’enseignement de l’année suivante avec succès.
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 Voies de formation générale
 2 Un élève ne peut pas bénéficier de cette mesure plus d'une fois par filière.
 3 Un élève ne peut bénéficier d'une dérogation à l'issue d'une année répétée.
+
 Voies de formation professionnelle
 4 Un élève ne peut bénéficier de cette mesure 2 années consécutives.
+
 Art. 31
 Redoublement d’une année(4)
 1 L'octroi d'un redoublement n'est pas un droit.
@@ -504,12 +554,12 @@ dans des cas exceptionnels, de sa propre initiative, peut autoriser un élève n
 3 Dans les voies de formation générale, cette mesure ne peut être accordée qu'une seule fois par filière.
 4 Un élève ayant bénéficié d’un redoublement ne peut prétendre ni à un triplement de l’année ni à un
 redoublement de l’année immédiatement supérieure.
-5 L'année de classe préparatoire ne peut être redoublée.(4)
+5 L'année de classe préparatoire ne peut être redoublée. (4)
 6 Dans les voies de formation professionnelle duale, le redoublement d'une année est conditionné à la
 prolongation du contrat d'apprentissage par l'employeur.(4)
 7 La direction générale de l'enseignement secondaire II peut accorder un redoublement supplémentaire pour
-de justes motifs, tels que des problèmes de santé ou un accident.(4)
-8 Est réservée l’application de l’article 37, alinéa 1.(4)
+de justes motifs, tels que des problèmes de santé ou un accident. (4)
+8 Est réservée l’application de l’article 37, alinéa 1. (4)
 
 Chapitre IV
 
@@ -540,12 +590,7 @@ Certificat ou diplôme final
 1 Sous réserve des principes énoncés ci-après, les conditions d’obtention du certificat ou du diplôme final sont
 précisées dans les règlements ad hoc propres à chaque filière.
 Jury
-Source SILGENEVE PUBLIC, 8
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
-2 Tous
-
-les examens finaux sont évalués par l'enseignant responsable de l’enseignement de la discipline
+2 Tous les examens finaux sont évalués par l'enseignant responsable de l’enseignement de la discipline
 considérée et par au moins un expert extérieur à l’établissement.
 3 Le directeur de l’établissement ou l’un des membres du conseil de direction fait partie de droit du jury.
 4 En cas de force majeure, le directeur de l’établissement ou l’un des membres du conseil de direction peut
@@ -558,7 +603,12 @@ qu’il refasse l’année terminale avec toutes ses exigences.
 Formations générales
 2 Dans ce cas, les notes égales ou supérieures à 5,0 obtenues préalablement sont acquises et le candidat peut
 être, à sa demande, dispensé de l’enseignement de ces disciplines.
+
+Source SILGENEVE PUBLIC, 9
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 3 Par ailleurs, le candidat peut passer des examens dans les disciplines dont l’enseignement se termine avant
+
 la classe terminale et pour lesquelles il a obtenu une note inférieure à 5,0. Dans ce cas, la première note est
 annulée.
 Formations professionnelles
@@ -608,9 +658,6 @@ Art. 40
 Recours à la chambre administrative de la Cour de justice
 Le recours à la chambre administrative de la Cour de justice est ouvert contre les décisions de la direction
 générale de l’enseignement secondaire II et celles de l'office pour l'orientation, la formation professionnelle et
-Source SILGENEVE PUBLIC, 9
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 continue. Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions
 incidentes.
 
@@ -627,7 +674,12 @@ pouvoir compter sur la collaboration des parents.
 3 Les élèves qui enfreignent les règles, soit intentionnellement, soit par négligence, commettent une faute
 disciplinaire et peuvent faire l'objet d'interventions pédagogiques et/ou d’une sanction disciplinaire, selon la
 gravité de l'infraction.
-4 Dans les formations professionnelles duales, l'employeur et l'office pour l'orientation, la formation
+Source SILGENEVE PUBLIC, 10
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
+4 Dans
+
+les formations professionnelles duales, l'employeur et l'office pour l'orientation, la formation
 professionnelle et continue sont informés des sanctions prises.
 Art. 42
 Absences
@@ -673,10 +725,6 @@ profession, la direction de l'école peut refuser la promotion d'un élève dans
 2 La promotion dans l’année suivante peut également être refusée à l'élève qui cumule un trop grand nombre
 d'absences excusées en pratique professionnelle et que l'on ne peut raisonnablement pas attendre de la
 direction de l'établissement qu'elle organise un rattrapage.
-Source SILGENEVE PUBLIC, 10
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
-
 Art. 45
 Absences aux leçons d’éducation physique
 1 Lorsque, pour des raisons de santé, un élève est dans l’incapacité de prendre part à la leçon d’éducation
@@ -689,9 +737,14 @@ son maître d’éducation physique un certificat médical qui précise si l'inc
 maximum pendant 1 mois. Le cas échéant, l’élève concerné doit présenter personnellement un nouveau
 certificat médical à son maître d’éducation physique.
 Art. 46
+
 Ponctualité
+Source SILGENEVE PUBLIC, 11
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 1 Les élèves sont tenus de se présenter aux cours et aux examens à l'heure.
 2 Le retard injustifié à un examen ou à une évaluation peut être considéré comme une absence non justifiée et
+
 entraîner la note de 1.
 Art. 46A(7) Changement d'établissement pour des questions disciplinaires
 1 Pour des questions disciplinaires, la direction de l’établissement peut décider de placer un élève dans une
@@ -736,9 +789,6 @@ c) l'exclusion d'un ou de plusieurs cours, d'une durée d'une demi-journée à u
 d'affilée pour les élèves en voie plein temps et de 1 semaine scolaire pour les élèves en voie duale.
 3 Est de la compétence de la direction du centre de formation professionnelle, lorsque celui-ci comporte des
 directions d'école, l'exclusion, d'une durée de plus de 5 jours jusqu'à un maximum de 30 jours scolaires d'affilée
-Source SILGENEVE PUBLIC, 11
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 pour les élèves en voie plein temps et de plus de 1 semaine jusqu'à un maximum de 6 semaines scolaires
 d'affilée pour les élèves en voie duale.
 4 Sont de la compétence du conseil de discipline :
@@ -751,7 +801,13 @@ c) l’exclusion d'une filière à plein temps, pour 3 ans au plus.
 psychologique, après consultation des parents ou des représentants légaux des élèves mineurs. Les services
 de l’office cantonal de l'enfance et de la jeunesse, de l'office médico-pédagogique ou d'autres institutions
 peuvent être sollicités à cet effet.(13)
-6 Une exclusion d'un élève mineur de plus de 10 jours scolaires d'affilée pour la voie plein temps et de 2
+
+Source SILGENEVE PUBLIC, 12
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
+6 Une exclusion d'un élève
+
+mineur de plus de 10 jours scolaires d'affilée pour la voie plein temps et de 2
 semaines scolaires d'affilée pour la voie duale doit obligatoirement être assortie d'une mesure visée à l'alinéa
 5.(4)
 7 Les sanctions disciplinaires sont consignées dans le dossier de l'élève. (4)
@@ -804,11 +860,7 @@ Art. 58
 
 Assurance-accidents
 Formation professionnelle initiale, voie plein temps
-Source SILGENEVE PUBLIC, 12
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 1 En application de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, les élèves au bénéfice d'un
-
 contrat d'apprentissage, en filière plein temps, sont assurés auprès de la caisse nationale suisse d'assurance
 en cas d'accidents, contre les risques d'accidents professionnels et non professionnels, et de maladie
 professionnelle.
@@ -820,8 +872,12 @@ Formation professionnelle initiale, voie duale
 4 Les élèves au bénéfice d'un contrat d'apprentissage, voie duale, sont assurés contre les risques d'accidents
 professionnels et non professionnels, et de maladie professionnelle, conformément aux prescriptions de la loi
 fédérale sur l'assurance-accidents, du 20 mars 1981.
+Source SILGENEVE PUBLIC, 13
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 Autres filières
 5 Pour tous les autres élèves inscrits dans une formation du degré secondaire II ou tertiaire B, les prescriptions
+
 concernant l’assurance-accidents sont fixées par le règlement concernant les prestations aux élèves victimes
 d’accidents, du 28 mars 2018.(3)
 Art. 59
@@ -867,12 +923,7 @@ Art. 64
 Prix occasionnels
 1 Ces dispositions ne concernent pas les sociétés ou entreprises qui offrent occasionnellement un livre, un
 objet, un bon d’achat ou un prix en espèces attribués selon les dispositions du règlement interne de l’école.
-Source SILGENEVE PUBLIC, 13
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
-2 La
-
-direction de l’école est autorisée à accepter ces prix occasionnels, sous réserve d’en référer au
+2 La direction de l’école est autorisée à accepter ces prix occasionnels, sous réserve d’en référer au
 département dans des cas spéciaux.
 
 Titre V
@@ -887,6 +938,9 @@ préalablement approuvés par le conseiller d’Etat chargé du département.
 3 Les plans d’études cantonaux ne peuvent être modifiés que si l’évolution de la formation l’exige. Dans ce cas,
 les modifications doivent être portées à la connaissance des élèves au plus tard au début de l’année scolaire
 au cours de laquelle intervient le changement.
+Source SILGENEVE PUBLIC, 14
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 Art. 66
 Règlements des filières de formation – Enseignement secondaire II et tertiaire B
 1 Les filières de formation des degrés secondaire II et tertiaire B suivantes font l’objet d’un règlement ad hoc du
@@ -934,14 +988,6 @@ RSG
 
 Intitulé
 
-Date
-d'adoption
-
-Entrée en
-vigueur
-Source SILGENEVE PUBLIC, 14
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 C 1 10.31 R de l'enseignement secondaire
 II et tertiaire B
 Modifications :
@@ -956,6 +1002,32 @@ a. : 23
 (d. : 49/6 >> 49/7) 49/6;
 n.t. : titre I, chap. II du titre I, 8/3,
 31 (note), 31/2, 31/5, 31/6, 39/1
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+29.06.2016
+
+29.08.2016
+
+24.08.2016
+28.06.2017
+
+29.08.2016
+28.08.2017
+
+28.03.2018
+06.06.2018
+
+07.04.2018
+27.08.2018
+
+Source SILGENEVE PUBLIC, 15
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 5. n.t. : rectification selon 7C/1, B 2 05
 (6/3a, 62/a)
 6. n.t. : 6/3a, 66/2
@@ -975,22 +1047,7 @@ a. : 53, 54, 55, 56, 57
 12. n.t. : rectification selon 7C/1, B 2 05
 (6/3a, 66/2)
 13. n.t. : 49/5, 51/2
-
-29.06.2016
-
-29.08.2016
-
-24.08.2016
-28.06.2017
-
-29.08.2016
-28.08.2017
-
-28.03.2018
-06.06.2018
-
-07.04.2018
-27.08.2018
+14. n. : 24, 25; n.t. : 26/1
 
 04.09.2018
 
@@ -1019,7 +1076,9 @@ a. : 53, 54, 55, 56, 57
 27.08.2024
 
 18.12.2024
+18.06.2025
 
 01.01.2025
+18.08.2025
 
-Source SILGENEVE PUBLIC, 15
+Source SILGENEVE PUBLIC, 16
