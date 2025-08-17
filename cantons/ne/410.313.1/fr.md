@@ -1,25 +1,24 @@
 ---
 jurisdiction: "NE"
 number: "410.313.1"
-title: "Arrêté définissant les grilles horaires de la scolarité obligatoire pour l’année scolaire 2024-2025"
+title: "Arrêté définissant les grilles horaires de la scolarité obligatoire"
 lang: "fr"
-version: "2024-08-19"
-source: "https://www.lexfind.ch/tolv/245597/fr"
+version: "2025-08-18"
+source: "https://www.lexfind.ch/tolv/262265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11703"
 format: "pdf"
 ---
 
 410.313.1
 17
-janvier
-2024
+février
+2025
 
 Arrêté
 définissant les grilles horaires de la scolarité obligatoire
-pour l’année scolaire 2024-2025
 
 État en
-août 2024
+août 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831) ;
@@ -27,10 +26,10 @@ vu la loi sur l'organisation scolaire (LOS), du 28 mars 19842) ;
 vu le décret portant adhésion à la convention scolaire romande (CSR), du 24
 juin 20083) ;
 sur la proposition de la conseillère d'État, cheffe du Département de la formation,
-de la digitalisation et des sports,
+des finances et de la digitalisation,
 arrête :
 
-Article premier Le projet global de formation des élèves, ce qu'ils et elles
+Article premier Le projet global de formation des élèves, ce qu'elles et ils
 doivent apprendre durant leur scolarité obligatoire ainsi que les niveaux à
 atteindre à la fin de chaque cycle (fin de 4e, 8e et 11e années) sont définis dans
 le Plan d'études romand (PER).
@@ -38,32 +37,22 @@ Art. 2 La grille horaire hebdomadaire des périodes attribuées aux élèves est
 définie dans l'annexe 1 du présent arrêté.
 Art. 3 La grille horaire hebdomadaire des périodes d'encadrement est définie
 dans l'annexe 2 du présent arrêté.
-Art. 4 1Dès la rentrée scolaire d’août 2024, une période de Médias, science
-informatique et usages (MIU) est introduite dans la grille horaire de 9e année.
-2
-
-Cette introduction, qui a débuté pour la 7e année en août 2022, sera étendue
-en 10e année dès le mois d’août 2025.
-Art. 5 L’arrêté définissant les grilles horaires de la scolarité obligatoire pour
-l'année scolaire 2023-2024, du 8 février 20234), est abrogé.
-Art. 6
-2025.
-
-1
-
-Le présent arrêté entre en vigueur au début de l'année scolaire 2024-
-
+Art. 4 L’arrêté définissant les grilles horaires de la scolarité obligatoire pour
+l'année scolaire 2024-2025, du 17 janvier 20244), est abrogé.
+Art. 5 1Le présent arrêté entre en vigueur au début de l'année scolaire
+2025-2026.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-FO 2024 No 3
+
+FO 2025 No 8
 1) RSN 410.23
 2) RSN 410.10
 3) RSN 410.179
-4) FO 2023 N° 6
+4) FO 2024 N° 3
 
-Annexe 1 à l'arrêté définissant les grilles horaires de la scolarité obligatoire pour l’année scolaire 2024-2025 - Grille horaire des périodes attribuées aux élèves
+Annexe 1 à l'arrêté définissant les grilles horaires de la scolarité obligatoire - Grille horaire des périodes attribuées aux élèves
 Domaines disciplinaires et disciplines
 ART
 MUS
@@ -329,7 +318,8 @@ N1 N2 N1 N2
 2
 2
 33)
-
+1
+1
 1
 
 POR
@@ -382,7 +372,7 @@ MTR
 
 34
 
-33
+34
 
 16
 
@@ -402,7 +392,7 @@ MTR
 
 34
 
-33
+34
 
 REX
 ACF
@@ -431,10 +421,10 @@ Quota de périodes calculé sur la base des effectifs des années 9 à 11
 Discipline à niveaux
 Discipline à choix à niveaux
 3)
-MCC comprend 1 période d'Histoire, 1 période de Géographie et 1 période de Civisme.
+MCC comprend 1 période d'Histoire, 1 période de Géographie et 1 période de Civisme
 4)
-Pour les options professionnelles, compter la ligne POR en plus d’une option pour le total ;
-pour les options académiques, ne considérer qu'une ligne pour le total.
+Pour les options professionnelles, compter la ligne POR en plus d’une option pour le total
+pour les options académiques, ne considérer qu'une ligne pour le total
 
 34/35
 
@@ -447,24 +437,17 @@ disciplinaires
 et disciplines
 ère
 e
-e
 Annexe 2 à l'arrêté
 définissant
 les grilles
 horaires de la scolarité1obligatoire
-scolaire
-2024-2025
 périodes
 d'encadrement
-2e pour l’année
-3e
-4e
+2e - Grille
+3ehoraire4des
 5e
-6e - Grille7horaire
-8des
-9e
-10e
-11e
+6e
+7e
 Arts
 Musique
 Arts visuels
@@ -486,27 +469,6 @@ Géographie
 Monde contemporain et citoyenneté
 Éducation numérique
 Médias, science informatique et usages
-Formation générale
-Options6) professionnelles (OP)7) et académiques (OA)
-OP Portfolio
-OP Activités créatrices manuelles
-OP Dessin technique et artistique
-OP Expression orale et corporelle
-OP Informatique appliquée et gestion
-OA Langues anciennes
-OA Langues modernes8)
-OA Sciences expérimentales
-OA Sciences humaines
-Disciplines à choix9)
-Anglais
-Français renforcement
-Mathématiques renforcement
-Total 1
-Renforcement/Extension
-Travail en demi-classe
-Activités complémentaires facultatives
-Total 2
-
 1)
 
 ART
@@ -530,7 +492,32 @@ GEO
 MCC
 EDN
 MIU
-FGE
+
+2)
+
+Comprend 1 période de Tremplin lecture en coenseignement
+Discipline à niveaux
+
+3)
+
+Lorsque des raisons pédagogiques le justifient, les groupes à niveaux peuvent ne pas être dédoublés
+
+4)
+
+Discipline à choix à niveaux
+
+5)
+
+MCC comprend 1 période d'Histoire, 1 période de Géographie et 1 période de Civisme
+
+9e
+
+4
+1
+1
+2
+3
+3
 
 4
 1
@@ -646,6 +633,9 @@ FGE
 1
 1
 
+1
+1
+
 5
 4
 1
@@ -653,7 +643,61 @@ FGE
 1
 1
 
-1
+6)
+
+8e
+
+Pour
+les
+options
+professionnelles
+, compter la ligne
+POR en plus
+d’une
+option
+pour le total ;
+pour
+les
+options
+académiques,
+ne
+considérer
+qu'une
+ligne
+pour le total.
+7)
+Les options
+professionnelles
+sont
+données
+sur
+un
+semestre ;
+l’élève suit donc
+deux options sur
+l’année
+8)
+Options
+langues
+modernes
+:
+italien
+ou
+espagnol
+9)
+Ne considérer
+qu'une ligne des
+disciplines
+à
+choix pour le
+total
+10)
+Quota de
+périodes calculé
+sur la base des
+effectifs
+des
+années 9 à 11
 
 5
 4
@@ -662,12 +706,8 @@ FGE
 1
 1
 
-1
-
-1
-1
-1
-
+10e
+11e
 N1 N2 N1 N2
 6
 2
@@ -693,7 +733,8 @@ N1 N2 N1 N2
 11
 62)
 62)
-2) 3)
+2)
+3)
 5
 52) 3)
 4
@@ -701,6 +742,39 @@ N1 N2 N1 N2
 2
 2
 35)
+1
+1
+
+Formation générale
+Options6) professionnelles (OP)7) et académiques (OA)
+OP Portfolio
+OP Activités créatrices manuelles
+OP Dessin technique et artistique
+OP Expression orale et corporelle
+OP Informatique appliquée et gestion
+OA Langues anciennes
+OA Langues modernes8)
+OA Sciences expérimentales
+OA Sciences humaines
+Disciplines à choix9)
+Anglais
+Français renforcement
+Mathématiques renforcement
+Total 1
+Renforcement/Extension
+Travail en demi-classe
+Activités complémentaires facultatives
+Total 2
+
+4
+
+FGE
+
+1
+
+1
+
+1
 
 1
 
@@ -731,14 +805,13 @@ MTR
 2
 
 25
+REX
+TDC
+ACF
 
 27
 1
 2
-
-REX
-TDC
-ACF
 
 26
 1
@@ -758,7 +831,7 @@ ACF
 
 39
 
-39
+40
 
 3
 2
@@ -768,23 +841,6 @@ ACF
 10)
 
 25
-
-Comprend 1 période de Tremplin lecture en coenseignement
-Discipline à niveaux
-3)
-Lorsque des raisons pédagogiques le justifient, les groupes à niveaux peuvent ne pas être dédoublés
-4)
-Discipline à choix à niveaux
-5)
-MCC comprend 1 période d'Histoire, 1 période de Géographie et 1 période de Civisme
-2)
-
-4
-1
-1
-2
-3
-3
 
 30
 
@@ -800,19 +856,6 @@ MCC comprend 1 période d'Histoire, 1 période de Géographie et 1 période de C
 
 39
 
-39
+40
 
 41 à 45
-
-Pour les options professionnelles, compter la ligne POR en plus d’une option pour le total ;
-pour les options académiques, ne considérer qu'une ligne pour le total.
-Les options professionnelles sont données sur un semestre ; l’élève suit donc deux options sur l’année
-8)
-Options langues modernes : italien ou espagnol
-9)
-Ne considérer qu'une ligne des disciplines à choix pour le total
-10)
-Quota de périodes calculé sur la base des effectifs des années 9 à 11
-6)
-
-7)
