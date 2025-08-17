@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordonnance de l’OSAV du 17 juillet 2025 instituant des mesures contre la dermatose nodulaire contagieuse (lumpy skin disease)"
 lang: "fr"
-version: "2025-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20250730/fr/xml/fedlex-data-admin-ch-eli-cc-2025-471-20250730-fr-xml.xml"
+version: "2025-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20250818/fr/xml/fedlex-data-admin-ch-eli-cc-2025-471-20250818-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures contre la dermatose nodulaire contagieuse (lumpy skin disease)
 
-du 17 juillet 2025 (État le 30 juillet 2025)
+du 17 juillet 2025 (État le 18 août 2025)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -153,8 +153,8 @@ Les données sont enregistrées dans le système ASAN. Elles peuvent être saisi
 
 Les animaux vivants des espèces réceptives peuvent être déplacés hors de la zone de vaccination:
 
-- a. s’ils ont été vaccinés au moins dans les 28 jours qui précèdent;
-- b. si tous les autres animaux du même troupeau ont été vaccinés au moins dans les 28 jours qui précèdent;
+- a.[^8] s’ils sont vaccinés depuis au moins 28 jours;
+- b.[^9] si tous les autres animaux du même troupeau sont vaccinés depuis au moins 28 jours;
 - c. si tous les autres animaux du même troupeau ont été soumis à un examen clinique et, le cas échéant, à un examen de laboratoire dont le résultat est négatif;
 - d. si les animaux ont été détenus depuis leur naissance ou pendant une période ininterrompue d’au moins 28 jours avant la date du déplacement dans leur exploitation de provenance, et
 - e. si tous les animaux des espèces réceptives présents dans un rayon de 50 km ont reçu un vaccin ou une dose de rappel au moins dans les 60 jours qui précèdent.
@@ -165,8 +165,8 @@ Les animaux vivants des espèces réceptives peuvent être déplacés hors de la
 
 Les animaux vivants des espèces réceptives peuvent être déplacés à l’intérieur ou entre des zones de vaccination:
 
-- a. s’ils ont été vaccinés au moins dans les 28 jours qui précèdent, et
-- b. si tous les autres animaux du même troupeau ont été vaccinés au moins dans les 28 jours qui précèdent auparavant.
+- a.[^10] s’ils sont vaccinés depuis au moins 28 jours, et
+- b.[^11] si tous les autres animaux du même troupeau sont vaccinés depuis au moins 28 jours.
 
 ###### Art. 19 Expédition de sperme, d’ovules et d’embryons
 
@@ -176,7 +176,7 @@ Les animaux vivants des espèces réceptives peuvent être déplacés à l’int
 
 ###### Art. 20 Expédition de sous-produits animaux, de colostrum, de lait et de produits laitiers
 
-<sup>1</sup> Les sous-produits animaux non transformés peuvent être expédiés en Suisse à destination des établissements désignés par le vétérinaire cantonal, pour autant qu’ils le soient sous la surveillance officielle des autorités compétentes et en vue de leur transformation ou de leur élimination dans une installation soumise à autorisation visée à l’annexe 1*b* OSPA[^8]. Sont exceptées les peaux non transformées.
+<sup>1</sup> Les sous-produits animaux non transformés peuvent être expédiés en Suisse à destination des établissements désignés par le vétérinaire cantonal, pour autant qu’ils le soient sous la surveillance officielle des autorités compétentes et en vue de leur transformation ou de leur élimination dans une installation soumise à autorisation visée à l’annexe 1*b* OSPA[^12]. Sont exceptées les peaux non transformées.
 
 <sup>2</sup> Les peaux non transformées peuvent être transportées uniquement vers un établissement situé dans la zone de vaccination, pour autant qu’elles soient expédiées sous la surveillance officielle des autorités compétentes et en vue de leur transformation ou de leur élimination dans une installation soumise à autorisation visée à l’annexe 1*b*OSPA.
 
@@ -223,4 +223,8 @@ Sont réputées zones de surveillance:
 [^5]: RS 916.443.111
 [^6]: RS 916.441.22
 [^7]: RS 812.212.1
-[^8]: RS 916.441.22
+[^8]: Erratum du 18 août 2025 (RO 2025 512).
+[^9]: Erratum du 18 août 2025 (RO 2025 512).
+[^10]: Erratum du 18 août 2025 (RO 2025 512).
+[^11]: Erratum du 18 août 2025 (RO 2025 512).
+[^12]: RS 916.441.22
