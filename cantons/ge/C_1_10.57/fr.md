@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.57"
 title: "Règlement du centre de formation professionnelle arts"
 lang: "fr"
-version: "2025-05-06"
-source: "https://www.lexfind.ch/tolv/252022/fr"
+version: "2025-08-18"
+source: "https://www.lexfind.ch/tolv/255103/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32032"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 6 mai 2025
+Dernières modifications au 18 août 2025
 
 Règlement du centre de
 formation professionnelle arts
@@ -195,14 +195,28 @@ Admission
 Art. 14(2) Admission
 Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
 du 14 avril 2021.
-[Art. 15, 16, 17, 18, 19, 20](2)
+Art. 15(7) Admission dans une formation complémentaire à un titre du degré secondaire II
+1 Pour être admis en formation complémentaire à un titre du degré secondaire II, l'élève doit remplir les
+conditions de domicile fixées à l'article 24 du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin
+2016.
+2 Est admissible en formation complémentaire à un titre du degré secondaire II l'élève en possession d'un
+certificat de maturité gymnasiale ou d'un titre jugé équivalent ou l'élève titulaire d'un certificat arts visuels de
+l'école de culture générale inscrit en maturité spécialisée arts visuels.
+3 Pour être admis, l’élève doit en outre réussir le concours d'admission, qui consiste en la défense devant un
+jury d'un dossier préparé à domicile et d'un entretien d'admission.
+4 Le jury est composé d'enseignantes et enseignants du centre nommés par la direction et d'une ou un ou de
+plusieurs représentantes et représentants de la Haute école d'art et de design.
+[Art. 16, 17, 18, 19, 20](2)
 
 Chapitre II
+Art. 21
 
 Stages, évaluation du travail et promotion
 
-Art. 21
 Stages
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 Les élèves de la voie plein temps peuvent être tenus d'effectuer durant la formation un ou plusieurs stages
 professionnels.
 Art. 22
@@ -216,10 +230,6 @@ Bulletin
 la qualité de son travail.
 2 Le bulletin doit être signé par les parents de l’élève mineur ou par l’élève majeur, et en voie duale par
 l'employeur.
-Source SILGENEVE PUBLIC, 3
-
-rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
-
 Art. 24
 Admission en 1re année des élèves en classe préparatoire
 1 Pour être admis en 1re année, les élèves ayant suivi les classes préparatoires doivent avoir obtenu des
@@ -271,6 +281,9 @@ professionnelle et mention
 la formation professionnelle, du 13 décembre 2002, aux ordonnances fédérales de formation propres à chaque
 métier, ainsi qu'à la loi sur la formation professionnelle, du 15 juin 2007.
 2 L'élève reçoit :
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 a) la mention s'il obtient le certificat fédéral de capacité et si, lors de sa dernière année, il obtient une moyenne
 générale de 4,5 et une moyenne d'atelier de 4,5;
 b) la mention porte l'indication « bien » si la moyenne générale est comprise entre 5,0 et 5,4 et « très bien »
@@ -286,10 +299,6 @@ métier, ainsi qu'à la loi sur la formation professionnelle, du 15 juin 2007.
 moyenne générale de 4,5 au moins, moyenne constituée des notes générales annuelles obtenues durant toute
 la formation professionnelle initiale. En cas de redoublement, seules les notes obtenues durant l'année répétée
 sont prises en considération.
-Source SILGENEVE PUBLIC, 4
-
-rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
-
 Art. 31
 Echec au certificat fédéral de capacité
 L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a été résilié par l'employeur peut
@@ -337,7 +346,13 @@ Titre décerné
 L’école délivre un complément au diplôme dans la spécialisation bande dessinée et illustration.
 2 Le titre « designer diplômé ES » et l’orientation « communication visuelle » sont protégés par la loi. La
 spécialisation « bande dessinée et illustration » est prévue par le centre.
-Art. 36(3) Contenu de la formation
+Art. 36(3)
+
+Contenu de la formation
+
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 Le contenu de la formation est précisé dans le plan de formation de l’école, élaboré en suivant le plan d’études
 cadre pour les filières de formation des écoles supérieures « Communication visuelle » approuvé par le
 Secrétariat d’Etat à la formation, à la recherche et à l’innovation.
@@ -355,14 +370,13 @@ mentionnés dans le plan d'études cadre pour les filières de formation des éc
 « Communication visuelle »;(3)
 b) réussir le test d’aptitudes, à savoir un dossier de candidature, un examen d'admission qui comprend un
 portfolio personnel ainsi qu'un mandat à réaliser et un entretien d'admission.
-2 Les candidates et candidats qui ne disposent pas d'un certificat fédéral de capacité visé à l'alinéa 1, mais qui
+2 Les candidates et candidats doivent remplir les conditions de domicile fixées à l'article 24 du règlement de
+l'enseignement secondaire II et tertiaire B, du 29 juin 2016.(7)
+3 Les candidates et candidats qui ne disposent pas d'un certificat fédéral de capacité visé à l'alinéa 1, mais qui
 possèdent des qualités artistiques particulièrement remarquables et un titre du degré secondaire II ou un titre
-Source SILGENEVE PUBLIC, 5
-
-rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 jugé équivalent, peuvent être autorisés, exceptionnellement et sur la base d’un dossier, à se présenter au test
 d’aptitudes. Elles ou ils peuvent être dispensés du dossier si elles ou ils justifient d'un stage de pratique
-professionnelle en communication visuelle ou d'une expérience jugée équivalente.(3)
+professionnelle en communication visuelle ou d'une expérience jugée équivalente. (7)
 Art. 38
 Nombre de candidats
 Le nombre de places étant limité, les candidats sont départagés en fonction des résultats au test d'aptitudes.
@@ -402,7 +416,12 @@ plus de 2 notes insuffisantes et pas plus de 2 points d'écart à la moyenne.
 2 L’étudiante ou l’étudiant qui ne satisfait pas aux conditions de promotion en 2 e année peut se voir proposer à
 une seule occasion un plan personnalisé de remédiation dont les modalités sont précisées dans les dispositions
 internes.
+
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 3 L'étudiante ou l’étudiant qui ne satisfait pas aux conditions de promotion à l'issue du plan personnalisé de
+
 remédiation, et qui n'obtient pas de dérogation selon les dispositions indiquées à l'article 30 du règlement de
 l'enseignement secondaire II et tertiaire B, du 29 juin 2016, doit quitter la formation.
 4 Exceptionnellement, sous réserve des places disponibles et avec préavis positif du conseil de classe, la
@@ -428,9 +447,6 @@ Art. 44
 Généralités
 Le travail de diplôme est orienté vers une création personnelle de niveau professionnel, le cas échéant destinée
 à être publiée. Il est réalisé dans le domaine de la bande dessinée ou de l’illustration. Le travail de diplôme doit
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 permettre à l’étudiant de démontrer qu’il sait faire la synthèse de toutes les connaissances et compétences
 acquises pendant sa formation et utiliser ce savoir pour le mettre en œuvre dans un projet.
 Art. 45
@@ -472,6 +488,10 @@ b) production : coefficient 60%;
 c) défense : coefficient 20%.
 3 Le travail de diplôme est réussi lorsque l'appréciation finale est de 4,0 au minimum.
 4 Les travaux de diplôme sont présentés lors d’une exposition dans l’enceinte de l’école ou à l’extérieur.
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
+
 Art. 50
 Echec au travail de diplôme
 1 En cas d’échec au travail de diplôme, une remédiation est possible 2 mois plus tard. Une nouvelle défense
@@ -495,9 +515,6 @@ Procédure de qualification
 
 Art. 51A(3) Procédure de qualification finale
 1 La procédure de qualification finale comprend :
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 a) un travail de diplôme;
 b) un examen pratique d'animation;
 c) un examen oral d'histoire culturelle de la bande dessinée et de l'illustration;
@@ -539,7 +556,11 @@ par les élèves ou les étudiants dans le cadre de l'enseignement sont proprié
 par les élèves ou les étudiants dans le cadre d'un mandat confié au centre restent propriété du canton; sont
 réservés les droits des tiers en cas de participation de l'école à des programmes communs de recherche et de
 développement avec d'autres écoles ou avec des entreprises.
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 3 Les ressources perçues en relation avec les travaux d’étudiants ou d’élèves entrent dans les ressources de
+
 l’école concernée.
 4 L'utilisation et la publication des travaux d'élèves, et notamment des travaux de certificat, sont subordonnés à
 l'accord de la direction.
@@ -561,10 +582,6 @@ Le règlement de l’école des arts décoratifs, du 22 octobre 1997, est abrog�
 Art. 58
 Entrée en vigueur
 Le présent règlement entre en vigueur le 28 août 2017.
-Source SILGENEVE PUBLIC, 8
-
-rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
-
 Art. 59
 Dispositions transitoires
 Les élèves qui ont commencé leur apprentissage avant la rentrée scolaire 2017-2018 sont soumis aux normes
@@ -590,6 +607,7 @@ titre III, 52, 54/1, 54/2
 5. n.t. : 12/e
 6. n.t. : rectification selon 7C/1, B 2 05
 (12/d)
+7. n. : 15, (d. : 37/2 >> 37/3) 37/2
 
 Date
 d'adoption
@@ -620,5 +638,9 @@ vigueur
 
 23.04.2025
 06.05.2025
+
+18.06.2025
+
+18.08.2025
 
 Source SILGENEVE PUBLIC, 9
