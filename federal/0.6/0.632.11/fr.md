@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (avec annexe)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20220101-fr-xml-2.xml"
+version: "2025-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20250818/fr/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20250818-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 22 septembre 1987
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1988
 
-(Etat le 1<sup>er</sup> janvier 2022)
+(État le 18 août 2025)
 
 *Préambule*
 
@@ -200,7 +200,7 @@ Tout État ou Union douanière ou économique remplissant les conditions requise
 
 ###### Art. 13 Entrée en vigueur
 
-1.[^5] La présente Convention entre en vigueur le 1<sup>er</sup> janvier qui suit immédiatement après trois mois au moins la date à laquelle un minimum de dix‑sept États ou Unions douanières ou économiques visés à l’art. 11 ci‑dessus l’ont signée sans réserve de ratification ou ont déposé leurs instruments de ratification ou d’adhésion, mais pas avant le 1<sup>er</sup> janvier 1988.
+<sup>1.</sup> La présente Convention entre en vigueur le 1<sup>er</sup> janvier qui suit immédiatement après trois mois au moins la date à laquelle un minimum de dix‑sept États ou Unions douanières ou économiques visés à l’art. 11 ci‑dessus l’ont signée sans réserve de ratification ou ont déposé leurs instruments de ratification ou d’adhésion, mais pas avant le 1<sup>er</sup> janvier 1988.[^5]
 
 <sup>2.</sup> À l’égard de tout État ou Union douanière ou économique qui signe la présente Convention sans réserve de ratification, qui la ratifie ou y adhère après que le nombre minimal requis au par. 1 du présent article a été atteint, la présente Convention entre en vigueur le 1<sup>er</sup> janvier qui suit dans un délai de douze mois au moins et de vingt‑quatre mois au plus la date à laquelle, sans préciser une date plus rapprochée, cet État ou cette Union douanière ou économique a signé la Convention sans réserve de ratification ou déposé son instrument de ratification ou d’adhésion. Toutefois, la date d’entrée en vigueur découlant des dispositions du présent paragraphe ne peut pas être antérieure à celle prévue au par. 1 du présent article.
 
@@ -285,9 +285,9 @@ Les modifications de l’annexe ont été notifiées de la manière suivante par
 - 3 juillet 2020 Entrée en vigueur le 1<sup>er</sup> janvier 2023 (les Parties contractantes sont invitées à mettre en œuvre les modifications au 1<sup>er</sup> janvier 2022)
 - 9 juillet 2021 Entrée en vigueur le 1<sup>er</sup> janvier 2024 (les Parties contractantes sont invitées à mettre en œuvre les modifications au 1<sup>er</sup> janvier 2022)
 
-Champ d’application le 21 janvier 2020
+Champ d’application le 18 août 2025
 
-| États parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 25 novembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Albanie | 16 mai | 2012 A | 1<sup>er</sup> janvier | 2014 |
@@ -315,6 +315,7 @@ Champ d’application le 21 janvier 2020
 | Brunéi | 28 juin | 2014 A | 28 juin | 2014 |
 | Bulgarie | 30 octobre | 1990 A | 1<sup>er</sup> janvier | 1992 |
 | Burkina Faso | 25 septembre | 1990 | 1<sup>er</sup> janvier | 1992 |
+| Burundi | 18 janvier | 2017 A | 1<sup>er</sup> janvier | 2019 |
 | Cambodge | 27 juin | 2002 A | 1<sup>er</sup> janvier | 2003 |
 | Cameroun | 16 mai | 1988 A | 1<sup>er</sup> juillet | 1989 |
 | Canada | 14 décembre | 1987 | 1<sup>er</sup> janvier | 1988 |
@@ -323,7 +324,7 @@ Champ d’application le 21 janvier 2020
 | Chine | 23 juin | 1992 A | 1<sup>er</sup> janvier | 1993 |
 | Chypre | 21 mars | 1994 A | 21 mars | 1994 |
 | Colombie | 21 octobre | 2002 A | 21 octobre | 2002 |
-| Comores | 7 janvier | 2013 A | 1<sup>er</sup> janvier | 2015 |
+| Comores | 7 janvier | 2013 | 1<sup>er</sup> janvier | 2015 |
 | Congo (Brazzaville) | 27 mars | 2007 A | 1<sup>er</sup> janvier | 2009 |
 | Congo (Kinshasa) | 10 novembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Corée (Sud) | 27 novembre | 1987 | 1<sup>er</sup> janvier | 1988 |
@@ -334,6 +335,7 @@ Champ d’application le 21 janvier 2020
 | Danemark | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Djibouti | 12 juin | 2015 A | 1<sup>er</sup> septembre | 2015 |
 | Égypte | 27 mai | 1999 A | 1<sup>er</sup> janvier | 2000 |
+| El Salvador | 28 juin | 2025 A | 30 juin | 2025 |
 | Émirats arabes unis | 27 juin | 2002 A | 1<sup>er</sup> juillet | 2002 |
 | Équateur | 22 octobre | 2008 A | 1<sup>er</sup> janvier | 2010 |
 | Érythrée | 17 janvier | 2003 A | 17 janvier | 2003 |
@@ -345,11 +347,12 @@ Champ d’application le 21 janvier 2020
 | Fidji | 23 décembre | 1997 A | 1<sup>er</sup> janvier | 1998 |
 | Finlande | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | France | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
-| [tab] Îles de Wallis-et-Futuna | 24 mai | 1989 | 1<sup>er</sup> avril | 1989 |
-| [tab] Nouvelle-Calédonie | 20 avril | 1988 | 1<sup>er</sup> janvier | 1988 |
-| [tab] Polynésie française | 20 avril | 1988 | 1<sup>er</sup> janvier | 1989 |
-| [tab] Saint-Pierre-et-Miquelon | 20 avril | 1988 | 1<sup>er</sup> janvier | 1988 |
+| Îles de Wallis-et-Futuna | 24 mai | 1989 | 1<sup>er</sup> avril | 1989 |
+| Nouvelle-Calédonie | 20 avril | 1988 | 1<sup>er</sup> janvier | 1988 |
+| Polynésie française | 20 avril | 1988 | 1<sup>er</sup> janvier | 1989 |
+| Saint-Pierre-et-Miquelon | 20 avril | 1988 | 1<sup>er</sup> janvier | 1988 |
 | Gabon | 7 juillet | 2000 | 1<sup>er</sup> janvier | 2002 |
+| Gambie | 21 juin | 2019 A | 1<sup>er</sup> janvier | 2021 |
 | Géorgie | 27 mars | 2009 A | 1<sup>er</sup> janvier | 2011 |
 | Ghana | 29 juin | 2007 | 1<sup>er</sup> janvier | 2009 |
 | Grèce | 15 juillet | 1988 | 1<sup>er</sup> janvier | 1990 |
@@ -370,6 +373,7 @@ Champ d’application le 21 janvier 2020
 | Kazakhstan | 26 mars | 2004 A | 1<sup>er</sup> janvier | 2006 |
 | Kenya | 29 juillet | 1988 A | 1<sup>er</sup> juillet | 1989 |
 | Kirghizistan | 4 janvier | 2007 A | 1<sup>er</sup> janvier | 2009 |
+| Kosovo | 31 octobre | 2020 A | 1<sup>er</sup> janvier | 2022 |
 | Koweït | 27 novembre | 2003 A | 1<sup>er</sup> janvier | 2005 |
 | Lesotho | 12 décembre | 1985 Si | 1<sup>er</sup> janvier | 1988 |
 | Lettonie | 4 janvier | 1996 A | 1<sup>er</sup> janvier | 1998 |
@@ -404,6 +408,7 @@ Champ d’application le 21 janvier 2020
 | Ouganda | 11 juillet | 1989 A | 1<sup>er</sup> janvier | 1991 |
 | Ouzbékistan | 17 novembre | 1998 A | 1<sup>er</sup> janvier | 2000 |
 | Pakistan | 22 septembre | 1987 | 1<sup>er</sup> juillet | 1988 |
+| Palestine | 10 mars | 2017 A | 1<sup>er</sup> janvier | 2018 |
 | Panama | 24 août | 1998 A | 1<sup>er</sup> janvier | 2000 |
 | Papouasie-Nouvelle-Guinée | 18 décembre | 2013 A | 1<sup>er</sup> janvier | 2014 |
 | Paraguay | 12 janvier | 2007 A | 1<sup>er</sup> janvier | 2009 |
@@ -418,14 +423,15 @@ Champ d’application le 21 janvier 2020
 | République tchèque | 16 novembre | 1993 A | 16 novembre | 1993 |
 | Roumanie | 5 décembre | 1996 A | 1<sup>er</sup> janvier | 1997 |
 | Royaume-Uni | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
-| [tab] Guernesey | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
-| [tab] Île de Man | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
-| [tab] Jersey | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
+| Guernesey | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
+| Île de Man | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
+| Jersey | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Russie | 18 juin | 1996 | 1<sup>er</sup> janvier | 1997 |
 | Rwanda | 27 juillet | 1992 A | 1<sup>er</sup> janvier | 1993 |
 | Sao Tomé-et-Principe | 2 juillet | 2013 A | 1<sup>er</sup> janvier | 2015 |
 | Sénégal | 21 septembre | 1989 A | 1<sup>er</sup> janvier | 1991 |
 | Serbie | 9 janvier | 2002 A | 1<sup>er</sup> juillet | 2002 |
+| Seychelles | 21 août | 2020 A | 1<sup>er</sup> janvier | 2022 |
 | Sierra Leone | 12 juin | 2015 A | 1<sup>er</sup> janvier | 2017 |
 | Singapour | 30 novembre | 2005 A | 1<sup>er</sup> janvier | 2006 |
 | Slovaquie | 7 juin | 1993 A | 7 juin | 1993 |
@@ -441,10 +447,12 @@ Champ d’application le 21 janvier 2020
 | Thaïlande | 16 décembre | 1991 A | 1<sup>er</sup> janvier | 1993 |
 | Togo | 12 février | 1990 A | 1<sup>er</sup> janvier | 1991 |
 | Tunisie | 28 octobre | 1987 | 1<sup>er</sup> janvier | 1989 |
+| Turkménistan | 24 avril | 2023 A | 1<sup>er</sup> janvier | 2025 |
 | Turquie | 15 décembre | 1988 A | 1<sup>er</sup> janvier | 1989 |
 | Ukraine | 26 août | 2002 A | 1<sup>er</sup> janvier | 2004 |
 | [tab]Union européenne | 22 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Uruguay | 17 octobre | 2011 A | 1<sup>er</sup> janvier | 2012 |
+| Vanuatu | 28 mars | 2018 A | 1<sup>er</sup> janvier | 2020 |
 | Venezuela | 23 octobre | 1998 A | 2 novembre | 1998 |
 | Vietnam | 26 mars | 1998 A | 1<sup>er</sup> janvier | 2000 |
 | Yémen | 30 septembre | 2002 A | 1<sup>er</sup> janvier | 2003 |
@@ -457,4 +465,4 @@ Champ d’application le 21 janvier 2020
 [^4]: Nouvelle teneur selon l'amendement adopté par le secrétaire général de l’Organisation mondiale des douanes du 11 juil. 2018, en vigueur le 1er janv. 2021 (RO 2021 225)
 [^5]: Nouvelle teneur selon l’art. 1er du Prot. d’amendement du 24 juin 1986, en vigueur pour la Suisse depuis le 1er janv. 1988 (RO 1987 2699).
 [^6]: RS 0.120
-[^7]: Conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), la présente annexe n’est pas publiée au RO; elle est reprise dans l’annexe «Tarif des douanes suisses» à la L du 9 oct. 1986 sur le tarif des douanes (RS 632.10), qui est publiée sur Internet à l’adresse www.bazg.admin.ch. Elle est également insérée dans le tarif des douanes, publié en vertu de l’art. 15, al. 2, de la L du 9 oct. 1986 sur le tarif des douanes et qui peut être consulté sur Internet à l’adresse www.tares.ch.
+[^7]: Conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), la présente annexe n’est pas publiée au RO; elle est reprise dans l’annexe «Tarif des douanes suisses» à la L du 9 oct. 1986 sur le tarif des douanes (RS 632.10), qui est publiée sur Internet à l’adresse www.bazg.admin.ch . Elle est également insérée dans le tarif des douanes, publié en vertu de l’art. 15, al. 2, de la L du 9 oct. 1986 sur le tarif des douanes et qui peut être consulté sur Internet à l’adresse www.tares.ch .

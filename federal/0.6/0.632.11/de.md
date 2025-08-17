@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Internationales Übereinkommen vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (mit Anhang)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20220101-de-xml-2.xml"
+version: "2025-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20250818/de/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20250818-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen <br>über das Harmonisierte System zur Bezeichnun
 
 Abgeschlossen in Brüssel am 14. Juni 1983 <br>Von der Bundesversammlung genehmigt am 10. Juni 1986[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 22. September 1987 <br>In Kraft getreten für die Schweiz am 1. Januar 1988
 
-(Stand am 1. Januar 2022)
+(Stand am 18. August 2025)
 
 *Präambel*
 
@@ -192,7 +192,7 @@ Jeder Staat oder jede Zoll‑ oder Wirtschaftsunion, welcher oder welche die Vor
 
 ###### Art. 13 Inkrafttreten
 
-1.[^5] Dieses Übereinkommen tritt am 1. Januar in Kraft, der nach mindestens drei Monaten unmittelbar auf das Datum folgt, an welchem mindestens siebzehn der vorstehend in Artikel 11 genannten Staaten oder Zoll‑ oder Wirtschaftsunionen das Übereinkommen ohne Ratifikationsvorbehalt unterzeichnet oder ihre Ratifikations‑ oder Beitrittsurkunden hinterlegt haben, jedoch nicht vor dem 1. Januar 1988.
+<sup>1.</sup> Dieses Übereinkommen tritt am 1. Januar in Kraft, der nach mindestens drei Monaten unmittelbar auf das Datum folgt, an welchem mindestens siebzehn der vorstehend in Artikel 11 genannten Staaten oder Zoll‑ oder Wirtschaftsunionen das Übereinkommen ohne Ratifikationsvorbehalt unterzeichnet oder ihre Ratifikations‑ oder Beitrittsurkunden hinterlegt haben, jedoch nicht vor dem 1. Januar 1988.[^5]
 
 <sup>2.</sup> Für jeden Staat oder jede Zoll‑ oder Wirtschaftsunion, welcher oder welche dieses Übereinkommen ohne Ratifikationsvorbehalt unterzeichnet, es ratifiziert oder ihm beitritt, nachdem die in Absatz 1 dieses Artikels festgelegte Mindestanzahl erreicht worden ist, tritt dieses Übereinkommen am 1. Januar in Kraft, der innerhalb einer Frist von mindestens zwölf Monaten und höchstens vierundzwanzig Monaten auf das Datum folgt, an welchem dieser Staat oder diese Zoll‑ oder Wirtschaftsunion, ohne ein früheres Datum zu bezeichnen, das Übereinkommen ohne Ratifikationsvorbehalt unterzeichnet oder die Ratifikations‑ oder Beitrittsurkunde hinterlegt hat. Das Datum des Inkrafttretens nach den Bestimmungen dieses Absatzes darf jedoch nicht vor dem in Absatz 1 dieses Artikels bestimmten Datum liegen.
 
@@ -279,7 +279,7 @@ Anhang
 - 03. Juli 2020 Inkraftsetzung 1.1.2023 (Die Vertragsparteien werden aufgefordert, die Änderungen per 1.1.2022 umzusetzen)
 - 09. Juli 2021 Inkraftsetzung 1.1.2024 (Die Vertragsparteien werden aufgefordert, die Änderungen per 1.1.2022 umzusetzen)
 
-Geltungsbereich am 21. Januar 2020
+Geltungsbereich am 18. August 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -307,6 +307,7 @@ Geltungsbereich am 21. Januar 2020
 | Brunei | 28. Juni | 2014 B | 28. Juni | 2014 |
 | Bulgarien | 30. Oktober | 1990 B | 1. Januar | 1992 |
 | Burkina Faso | 25. September | 1990 | 1. Januar | 1992 |
+| Burundi | 18. Januar | 2017 B | 1. Januar | 2019 |
 | Chile | 17. Februar | 2005 B | 1. Januar | 2007 |
 | China | 23. Juni | 1992 B | 1. Januar | 1993 |
 | Costa Rica | 3. Juli | 2012 B | 1. Januar | 2014 |
@@ -316,6 +317,7 @@ Geltungsbereich am 21. Januar 2020
 | Dominikanische Republik | 7. September | 2006 B | 1. Januar | 2008 |
 | Dschibuti | 12. Juni | 2015 B | 1. September | 2015 |
 | Ecuador | 22. Oktober | 2008 B | 1. Januar | 2010 |
+| El Salvador | 28. Juni | 2025 B | 30. Juni | 2025 |
 | Eritrea | 17. Januar | 2003 B | 17. Januar | 2003 |
 | Estland | 26. Mai | 1993 B | 1. Januar | 1995 |
 | Eswatini | 26. November | 1985 U | 1. Januar | 1988 |
@@ -328,6 +330,7 @@ Geltungsbereich am 21. Januar 2020
 | St. Pierre und Miquelon | 20. April | 1988 | 1. Januar | 1988 |
 | Wallis und Futuna | 24. Mai | 1989 | 1. April | 1989 |
 | Gabun | 7. Juli | 2000 | 1. Januar | 2002 |
+| Gambia | 21. Juni | 2019 B | 1. Januar | 2021 |
 | Georgien | 27. März | 2009 B | 1. Januar | 2011 |
 | Ghana | 29. Juni | 2007 | 1. Januar | 2009 |
 | Griechenland | 15. Juli | 1988 | 1. Januar | 1990 |
@@ -354,10 +357,11 @@ Geltungsbereich am 21. Januar 2020
 | Kenia | 29. Juli | 1988 B | 1. Juli | 1989 |
 | Kirgisistan | 4. Januar | 2007 B | 1. Januar | 2009 |
 | Kolumbien | 21. Oktober | 2002 B | 21. Oktober | 2002 |
-| Komoren | 7. Januar | 2013 B | 1. Januar | 2015 |
+| Komoren | 7. Januar | 2013 | 1. Januar | 2015 |
 | Kongo (Brazzaville) | 27. März | 2007 B | 1. Januar | 2009 |
 | Kongo (Kinshasa) | 10. November | 1987 | 1. Januar | 1988 |
 | Korea (Süd-) | 27. November | 1987 | 1. Januar | 1988 |
+| Kosovo | 31. Oktober | 2020 B | 1. Januar | 2022 |
 | Kroatien | 29. September | 1994 B | 29. September | 1994 |
 | Kuba | 3. November | 1995 B | 1. Januar | 1997 |
 | Kuwait | 27. November | 2003 B | 1. Januar | 2005 |
@@ -394,6 +398,7 @@ Geltungsbereich am 21. Januar 2020
 | Oman | 12. Mai | 2016 | 1. Januar | 2018 |
 | Österreich | 22. September | 1987 | 1. Januar | 1988 |
 | Pakistan | 22. September | 1987 | 1. Juli | 1988 |
+| Palästina | 10. März | 2017 B | 1. Januar | 2018 |
 | Panama | 24. August | 1998 B | 1. Januar | 2000 |
 | Papua-Neuguinea | 18. Dezember | 2013 B | 1. Januar | 2014 |
 | Paraguay | 12. Januar | 2007 B | 1. Januar | 2009 |
@@ -411,6 +416,7 @@ Geltungsbereich am 21. Januar 2020
 | Schweiz | 22. September | 1987 | 1. Januar | 1988 |
 | Senegal | 21. September | 1989 B | 1. Januar | 1991 |
 | Serbien | 9. Januar | 2002 B | 1. Juli | 2002 |
+| Seychellen | 21. August | 2020 B | 1. Januar | 2022 |
 | Sierra Leone | 12. Juni | 2015 B | 1. Januar | 2017 |
 | Simbabwe | 5. November | 1986 U | 1. Januar | 1988 |
 | Singapur | 30. November | 2005 B | 1. Januar | 2006 |
@@ -429,11 +435,13 @@ Geltungsbereich am 21. Januar 2020
 | Tschechische Republik | 16. November | 1993 B | 16. November | 1993 |
 | Tunesien | 28. Oktober | 1987 | 1. Januar | 1989 |
 | Türkei | 15. Dezember | 1988 B | 1. Januar | 1989 |
+| Turkmenistan | 24. April | 2023 B | 1. Januar | 2025 |
 | Uganda | 11. Juli | 1989 B | 1. Januar | 1991 |
 | Ukraine | 26. August | 2002 B | 1. Januar | 2004 |
 | Ungarn | 27. August | 1990 | 1. Januar | 1991 |
 | Uruguay | 17. Oktober | 2011 B | 1. Januar | 2012 |
 | Usbekistan | 17. November | 1998 B | 1. Januar | 2000 |
+| Vanuatu | 28. März | 2018 B | 1. Januar | 2020 |
 | Venezuela | 23. Oktober | 1998 B | 2. November | 1998 |
 | Vereinigte Arabische Emirate | 27. Juni | 2002 B | 1. Juli | 2002 |
 | Vereinigte Staaten | 31. Oktober | 1988 B | 1. Januar | 1989 |
