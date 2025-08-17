@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.35"
 title: "Règlement relatif à la formation complémentaire à un titre du degré secondaire II dans le domaine de la santé"
 lang: "fr"
-version: "2023-02-08"
-source: "https://www.lexfind.ch/tolv/225576/fr"
+version: "2025-08-18"
+source: "https://www.lexfind.ch/tolv/255109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32036"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre d
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 8 février 2023
+Dernières modifications au 18 août 2025
 
 Règlement relatif à la formation
 complémentaire à un titre du
@@ -85,8 +85,8 @@ a) avoir suivi au moins 3 ans de formation initiale et/ou de formation continue 
 et/ou obtenu un diplôme d'études supérieures de niveau tertiaire A ou B;
 b) avoir accompli au moins 5 ans d'activité professionnelle ou d'expérience de vie avec une charge de travail
 d'au moins 50%.
-3 Les candidats doivent en outre remplir les conditions de domiciliation prévues à l'article 3 du règlement relatif
-à l'admission dans l'enseignement secondaire II, du 14 avril 2021. (2)
+3 Les candidats doivent en outre remplir les conditions de domiciliation prévues à l'article 24 du règlement de
+l'enseignement secondaire II et tertiaire B, du 29 juin 2016.(4)
 4 Les candidats genevois domiciliés dans un autre canton ne sont admis que pour autant que leur canton de
 domicile n'ait pas accepté leur inscription au sein d'une école dispensant une formation équivalente à celle
 dispensée dans le cadre des modules complémentaires santé.
@@ -139,10 +139,10 @@ Art. 7
 Déroulement de la formation
 1 Les modules complémentaires santé sont constitués de :
 a) 14 semaines de cours (théoriques et pratiques);
-b) 8 semaines de stage spécifique au domaine de la santé dans une organisation socio-sanitaire;
 Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré secondaire II ...
+b) 8 semaines de stage spécifique au domaine de la santé dans une organisation socio-sanitaire;
 c) 6 semaines de stage dans le monde du travail au sens large;
 d) 4 semaines consacrées à la réalisation d'un projet personnel.
 2 L'organisation du stage dans le monde du travail au sens large est de la responsabilité de l'élève.
@@ -330,6 +330,7 @@ Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 2. n.t. : 4/3
 3. n.t. : 3°cons., 1/2
+4. n.t. : 4/3
 
 Date
 d'adoption
@@ -344,9 +345,11 @@ vigueur
 04.09.2018
 14.04.2021
 01.02.2023
+18.06.2025
 
 04.09.2018
 21.04.2021
 08.02.2023
+18.08.2025
 
 Source SILGENEVE PUBLIC, 5
