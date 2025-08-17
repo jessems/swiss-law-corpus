@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.51"
 title: "Règlement du centre de formation professionnelle construction"
 lang: "fr"
-version: "2025-05-06"
-source: "https://www.lexfind.ch/tolv/252026/fr"
+version: "2025-08-18"
+source: "https://www.lexfind.ch/tolv/255107/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32011"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 6 mai 2025
+Dernières modifications au 18 août 2025
 
 Règlement du centre de
 formation professionnelle
@@ -193,7 +193,14 @@ Admission
 Art. 14(3) Admission
 Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
 du 14 avril 2021.
-[Art. 15, 16, 17, 18, 19](3)
+Art. 15(6) Admission dans une formation complémentaire à un titre du degré secondaire II
+1 Pour être admis en formation complémentaire à un titre du degré secondaire II, l'élève doit remplir les
+conditions de domicile fixées à l'article 24 du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin
+2016.
+2 Est admise en formation complémentaire à un titre du degré secondaire II toute personne en possession d'un
+certificat de maturité gymnasiale ou d'un titre jugé équivalent.
+3 Les admissions se font sur dossier.
+[Art. 16, 17, 18, 19](3)
 
 Chapitre II
 
@@ -207,7 +214,11 @@ des stages en entreprise organisés par le centre, conformément au plan d'étud
 apprentis.
 3 Les stages font partie intégrante de la formation professionnelle initiale, au même titre que les cours théoriques
 dont ils sont le complément pratique.
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 4 Les stages doivent répondre aux exigences fixées par les ordonnances fédérales de formation propres à
+
 chaque métier ou par la direction d’école.
 Art. 21
 Coefficients
@@ -215,11 +226,7 @@ Pour le calcul de la moyenne générale, des coefficients sont attribués aux mo
 Ces coefficients sont définis par des dispositions internes de l'école. Il en va de même de la classification des
 cours pour les cours d'atelier, généraux et théoriques.
 Art. 22
-
 Bulletin
-Source SILGENEVE PUBLIC, 3
-
-rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 Au moins deux fois par année, un bulletin renseigne l’élève, ses parents et son formateur en entreprise sur la
 qualité de son travail.
 Art. 23
@@ -276,7 +283,11 @@ Titre de fin d'études théoriques et pratiques
 les conditions de l'alinéa 1 et s'ils obtiennent une moyenne de pratique pour les 2 dernières années d'études
 de 4,8 au minimum. Dans ce cas, ce titre remplace celui attribué selon l'alinéa 1.
 Redoublement
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 3 En cas de redoublement, seules les notes obtenues durant l'année répétée sont prises en considération.
+
 Art. 29
 
 Echec au certificat fédéral de capacité ou à l’attestation fédérale de formation
@@ -285,16 +296,12 @@ L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a
 être admis à suivre les cours en qualité d'auditeur l'année suivante dans la limite des places disponibles et pour
 autant qu'il ait adopté un comportement adéquat durant sa formation.
 Art. 30
-
 Maturité professionnelle
-Source SILGENEVE PUBLIC, 4
-
-rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 L'examen de maturité professionnelle et les conditions de réussite sont fixés par le règlement relatif à la maturité
 professionnelle, du 29 juin 2016.
 Art. 31
 Attestation de formation complémentaire à un titre du degré secondaire II (1)
-L'attestation de formation complémentaire à un titre du degré secondaire II(1) est délivrée aux conditions
+L'attestation de formation complémentaire à un titre du degré secondaire II (1) est délivrée aux conditions
 suivantes :
 a) la moyenne générale est de 4,0 au minimum;
 b) aucune note ne doit être inférieure à 2,5;
@@ -323,9 +330,11 @@ Art. 34
 Conditions d’admission
 1 L'admission dans cette filière de formation présuppose un diplôme du degré secondaire II (CFC) en
 menuiserie / ébénisterie ou dans toute autre formation équivalente.
-2 Tous les candidats souhaitant intégrer la filière de formation doivent fournir un dossier d'inscription.
-3 Une sélection des dossiers est effectuée en fonction des critères propres à l'orientation.
-4 En fonction du nombre de dossiers, un concours d'entrée et des entretiens individuels peuvent être réalisés.
+2 Les candidats doivent remplir les conditions de domicile fixées à l'article 24 du règlement de l'enseignement
+secondaire II et tertiaire B, du 29 juin 2016.(6)
+3 Tous les candidats souhaitant intégrer la filière de formation doivent fournir un dossier d'inscription. (6)
+4 Une sélection des dossiers est effectuée en fonction des critères propres à l'orientation. (6)
+5 En fonction du nombre de dossiers, un concours d'entrée et des entretiens individuels peuvent être réalisés.(6)
 Art. 35
 Organe d'admission
 1 Les membres de la commission d’admission sont désignés par la direction du centre.
@@ -348,7 +357,9 @@ de la procédure.
 Chapitre III
 
 Evaluation et conditions de promotion
+Source SILGENEVE PUBLIC, 5
 
+rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 Art. 38
 Evaluation et calcul des moyennes
 1 L’évaluation est effectuée en appliquant le barème fédéral [Note obtenue = (nombre de points obtenus x 5 /
@@ -360,9 +371,6 @@ obtenues en cours d’année, y compris la note de l’examen récapitulatif fin
 semestre.
 4 Les moyennes de semestres sont calculées à la demi-note sauf pour les disciplines enseignées sur un seul
 semestre et les disciplines enseignées sous forme de module, qui sont calculées au dixième.
-Source SILGENEVE PUBLIC, 5
-
-rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 Art. 39
 Bulletins scolaires
 Les bulletins scolaires sont édités semestriellement.
@@ -395,7 +403,7 @@ Art. 44
 Stage
 1 Entre la 1re et la 2e année de formation, chaque étudiant effectue un stage de 10 semaines dans une entreprise
 de son choix à la fin duquel il constituera un dossier y relatif.
-2 La note du rapport de stage, calculée au dixième, compte comme une note de branche au 3 e semestre, avec
+2 La note du rapport de stage, calculée au dixième, compte comme une note de branche au 3e semestre, avec
 un coefficient de 2.
 3 La réalisation du stage en entreprise est conditionnée par la promotion au deuxième niveau de formation,
 conformément à l'article 42.
@@ -418,6 +426,9 @@ c) aucune moyenne annuelle de branches professionnelles principales inférieure 
 Art. 47
 Durée
 A dater de la remise de l’énoncé, la durée du travail de diplôme est fixée à un minimum de 6 semaines.
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 Art. 48
 Enoncé du travail de diplôme
 1 L’énoncé du travail de diplôme est établi par le maître de diplôme, éventuellement en collaboration avec un
@@ -429,9 +440,6 @@ Défense de diplôme
 d’experts désigné par la direction du centre.
 2 Les experts sont choisis parmi les spécialistes du secteur industriel ou artisanal. Le maître de diplôme et les
 experts forment le collège d’experts.
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 Art. 50
 Evaluation du travail de diplôme
 1 Le travail de diplôme est évalué en appliquant le barème fédéral.
@@ -484,7 +492,11 @@ Délivrance du titre de technicien ES
 du Département fédéral de l’économie, de la formation et de la recherche concernant les conditions minimales
 de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures, du 11 mars
 2005. Ce diplôme est reconnu par la Confédération.
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 2 Le détendeur du diplôme est autorisé à porter le titre protégé de « technicien diplômé ES » en technique du
+
 bois.
 Art. 57
 Mention
@@ -498,11 +510,7 @@ Titre IV
 Dispositions finales et transitoires
 
 Art. 58
-
 Règlement de l'enseignement secondaire II et tertiaire B
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 Le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016, est applicable à titre subsidiaire
 pour toute problématique non traitée par le présent règlement.
 Art. 59
@@ -529,6 +537,7 @@ n.t. : 15/3
 (12/j)
 5. n.t. : rectification selon 7C/1, B 2 05
 (12/d)
+6. n. : 15, (d. : 34/2-4 >> 34/3-5) 34/2
 
 Date
 d'adoption
@@ -557,5 +566,9 @@ vigueur
 06.05.2025
 
 06.05.2025
+
+18.06.2025
+
+18.08.2025
 
 Source SILGENEVE PUBLIC, 8
