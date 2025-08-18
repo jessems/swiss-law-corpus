@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 25.04"
 title: "Règlement concernant les prestations aux élèves victimes d'accidents"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/247064/fr"
+version: "2025-08-19"
+source: "https://www.lexfind.ch/tolv/255124/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31329"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 3 25.04: Règlement concernant les prestations aux élèves victimes d'ac
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 septembre 2018
+Dernières modifications au 19 août 2025
 
 Règlement concernant les
 prestations aux élèves victimes
@@ -84,13 +84,13 @@ b) 10 000 francs en cas de décès;
 c) 100 000 francs en cas d’invalidité permanente totale; le degré d’invalidité est fixé par expertise médicale.
 Art. 6
 Application
-Le service des assurances de l’Etat, dépendant de l’office du personnel de l’Etat, est chargé de l’application du
-présent règlement.
+La direction paies et assurances de la direction générale de l'office du personnel de l'Etat (2) est chargée de
+l’application du présent règlement.
 Art. 7
 Paiement des prestations
 Le représentant légal de l'élève ou l'élève lui-même s'il est majeur doivent, pour obtenir le remboursement de
-leurs frais, remettre à l’assurance qui leur est désignée par le service des assurances de l’Etat, le décompte
-des prestations établi par la compagnie.
+leurs frais, remettre à l’assurance qui leur est désignée par la direction paies et assurances de la direction
+générale de l'office du personnel de l'Etat(2) le décompte des prestations établi par la compagnie.
 Art. 8
 Clause abrogatoire
 Sont abrogés :
@@ -107,9 +107,11 @@ Intitulé
 
 J 3 25.04 R concernant les prestations
 aux élèves victimes d'accidents
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05
 (2/1a)
+2. n.t. : rectification selon 7C/1, B 2 05 (6,
+7)
 
 Date
 d'adoption
@@ -124,5 +126,9 @@ vigueur
 04.09.2018
 
 04.09.2018
+
+19.08.2025
+
+19.08.2025
 
 Source SILGENEVE PUBLIC, 2
