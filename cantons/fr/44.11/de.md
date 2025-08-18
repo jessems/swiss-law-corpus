@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "de"
-version: "2025-07-04"
-source: "https://www.lexfind.ch/tolv/254591/de"
+version: "2025-08-19"
+source: "https://www.lexfind.ch/tolv/255209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
 
 44.11
 Reglement über die Stipendien und Studiendarlehen (StiR)
-vom 08.07.2008 (Fassung in Kraft getreten am 04.07.2025)
+vom 08.07.2008 (Fassung in Kraft getreten am 19.08.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 14. Februar 2008 über die Stipendien und Studiendarlehen (StiG);
@@ -128,16 +128,17 @@ auch die Betreuung von Familienangehörigen im gleichen Haushalt, Militärund Zi
 oder seit mindestens fünf Jahren über eine Aufenthaltsbewilligung (Ausweis
 B) verfügen. Vorbehalten bleibt Artikel 10 Abs. 1 Bst. d StiG.
 5
-Von der Schweiz anerkannte Flüchtlinge oder Staatenlose haben ihren stipendienrechtlichen Wohnsitz im Kanton, wenn sie hier ihren zivilrechtlichen
-Wohnsitz haben. Für Flüchtlinge oder Staatenlose gilt diese Regel, wenn sie
-dem Kanton zur Betreuung zugewiesen sind. Vorbehalten bleibt Absatz 4.
+Von der Schweiz anerkannte Flüchtlinge oder Staatenlose, vorläufig aufgenommene Personen und Personen mit vorläufigem Schutzstatus, die einen
+Ausweis S besitzen, haben ihren stipendienrechtlichen Wohnsitz im Kanton,
+wenn sie dort ihren zivilrechtlichen Wohnsitz haben; für die betreffenden
+Personen gilt diese Regel, wenn sie dem Kanton zur Betreuung zugewiesen
+sind. Absatz 4 bleibt vorbehalten.
 6
 Wer einen stipendienrechtlichen Wohnsitz begründet hat, behält diesen bis
 zum Erwerb eines neuen bei.
 7
 Bei einem Wohnsitzwechsel der Eltern während des Ausbildungsjahres
 werden die Ausbildungsbeiträge bis zum Ende des betreffenden Jahres ausgerichtet.
-
 3
 
 44.11
@@ -202,12 +203,15 @@ eingereicht wird.
 4
 Dem Gesuch sind beizulegen:
 a) die Immatrikulationsbestätigung (Zulassungs- oder Einschreibebestätigung) für die betreffende Ausbildung oder eine Kopie des Lehrvertrags;
-b) die ordentliche Veranlagungsanzeige der Person in Ausbildung und gegebenenfalls ihrer Ehegattin oder ihres Ehegatten oder der eingetragenen Partnerin oder des eingetragenen Partners, ihrer Eltern und anderer
-gesetzlich für ihren Unterhalt verpflichteter Personen für die dem Ausbildungsjahr vorangehende Steuerperiode; sind die Eltern getrennt oder
-geschieden, so sind beide Veranlagungsanzeigen einzureichen;
+b) die ordentliche Veranlagungsanzeige der Person in Ausbildung und gegebenenfalls ihrer Ehegattin oder ihres Ehegatten, ihrer eingetragenen
+Partnerin oder ihres eingetragenen Partners oder ihrer Konkubinatspartnerin oder ihres Konkubinatspartners mit einem oder mehreren gemeinsamen Kindern, ihrer Eltern und anderer gesetzlich für ihren Unterhalt
+verpflichteter Personen für die dem Ausbildungsjahr vorangehende
+Steuerperiode; sind die Eltern getrennt oder geschieden, so sind beide
+Veranlagungsanzeigen einzureichen;
 c) die letzten Lohnausweise und Bestätigungen für alle übrigen Einkünfte
-der Person in Ausbildung und ihrer Ehegattin oder ihres Ehegatten oder
-der eingetragenen Partnerin oder des eingetragenen Partners;
+der Person in Ausbildung und ihrer Ehegattin oder ihres Ehegatten, ihrer eingetragenen Partnerin oder ihres eingetragenen Partners oder ihrer
+Konkubinatspartnerin oder ihres Konkubinatspartners mit einem oder
+mehreren gemeinsamen Kindern;
 d) für Personen mit ausländischem Bürgerrecht die Niederlassungs- oder
 Aufenthaltsbewilligung für die Schweiz.
 5
@@ -225,11 +229,6 @@ entsprechen;
 b) dass sie darüber informiert sind, dass jede Änderung ihrer persönlichen
 oder finanziellen Situation dem Amt mitzuteilen ist;
 c) dass sie sich verpflichten, den gewährten Ausbildungsbeitrag ausschliesslich zum Zweck der vorgesehenen Ausbildung zu verwenden.
-Art. 12
-Entscheid (Art. 20 StiG)
-1
-Das Amt entscheidet über die Gewährung von Ausbildungsbeiträgen und
-teilt seinen Entscheid der Person in Ausbildung oder ihrem gesetzlichen Vertreter mit.
 
 5
 
@@ -237,6 +236,11 @@ teilt seinen Entscheid der Person in Ausbildung oder ihrem gesetzlichen Vertrete
 
 Stipendien und Studiendarlehen – R
 
+Art. 12
+Entscheid (Art. 20 StiG)
+1
+Das Amt entscheidet über die Gewährung von Ausbildungsbeiträgen und
+teilt seinen Entscheid der Person in Ausbildung oder ihrem gesetzlichen Vertreter mit.
 Art. 13
 Auszahlung des Stipendiums
 1
@@ -258,10 +262,17 @@ Berechnung des festgestellten Fehlbetrags (Art. 12 und 13 StiG)
 
 Art. 15
 1
-Das Stipendium entspricht innerhalb der in Artikel 9 festgelegten Mindestund Höchstwerte den anerkannten Schul- und Unterhaltskosten der Person in
-Ausbildung; davon werden abgezogen ein Mindestbeitrag, den man als eigene Beteiligung voraussetzen kann, und die Beteiligung der Eltern sowie gegebenenfalls die Beteiligung der Ehegattin oder des Ehegatten oder der eingetragenen Partnerin oder des eingetragenen Partners und weiterer Personen,
-die gesetzlich zum Unterhalt der Person in Ausbildung verpflichtet sind (unterhaltspflichtige Personen). Die Fehlbetragsrechnung ergibt sich aus dem
-Familienbudget und dem Budget der Person in Ausbildung.
+Das Stipendium entspricht im Rahmen der in Artikel 9 festgelegten Mindest- und Höchstbeträge den anerkannten Ausbildungs- und Unterhaltskosten
+der Person in Ausbildung, abzüglich eines Mindestbeitrags, der von ihr erwartet werden kann, und des Beitrags der Eltern, gegebenenfalls ihrer Ehegattin oder ihres Ehegatten, ihrer eingetragenen Partnerin oder ihres eingetragenen Partners oder ihrer Konkubinatspartnerin oder ihres Konkubinatspartners mit einem oder mehreren gemeinsamen Kindern und weiterer Personen,
+die gesetzlich zu ihrem Unterhalt verpflichtet sind. Die Fehlbetragsrechnung
+ergibt sich aus dem Familienbudget und dem Budget der Person in Ausbildung.
+
+6
+
+44.11
+
+Stipendien und Studiendarlehen – R
+
 4.2
 
 Familienbudget
@@ -273,13 +284,7 @@ Das Familienbudget (siehe Anhang 1) dient dazu, die finanziellen Verhältnisse d
 2
 Sind die Eltern verheiratet oder leben sie unverheiratet im gleichen Haushalt
 zusammen, so wird ein gemeinsames Budget erstellt.
-
-6
-
-44.11
-
-Stipendien und Studiendarlehen – R
-
+3
 Wenn die Eltern nicht im gleichen Haushalt leben und unverheiratet, gerichtlich getrennt, geschieden oder wieder verheiratet sind, wird je ein separates Budget erstellt.
 4
 Die finanzielle Beteiligung anderer unterhaltspflichtiger Personen wird
@@ -287,8 +292,6 @@ angemessen festgesetzt.
 5
 Leistet ein Elternteil gerichtlich festgelegte Unterhaltsbeiträge an die Person
 in Ausbildung, so wird für diesen Elternteil kein Budget erstellt.
-3
-
 Art. 17
 Einkommen
 1
@@ -314,7 +317,15 @@ Einkauf von Beitragsjahren (2. Säule, Pensionskasse), soweit der
 entsprechende Betrag 15'000 Franken übersteigt
 3.
 private Schuldzinsen, soweit sie 30'000 Franken übersteigen
+
+7
+
+44.11
+
+Stipendien und Studiendarlehen – R
+
 4.
+
 Liegenschaftsunterhaltskosten, soweit sie 15'000 Franken übersteigen.
 2
 Zum Reineinkommen werden ferner allfällige nicht steuerbare Einkünfte
@@ -325,13 +336,7 @@ Steuerveranlagung), so wird kein Stipendium gewährt.
 4
 Die Einkommen anderer unterhaltspflichtiger Personen (Art. 16 Abs. 4)
 werden nur zu 70 % berücksichtigt.
-
-7
-
-44.11
-
-Stipendien und Studiendarlehen – R
-
+5
 Liegt keine Steuerveranlagung vor, so werden die finanziellen Möglichkeiten auf der Grundlage der letzten Lohnausweise oder anderer Einkommensausweise und der Vermögensbescheinigungen berechnet. Die Ergebnisse der
 endgültigen Steuerveranlagung bleiben vorbehalten.
 6
@@ -355,8 +360,6 @@ Auf dem Einkommen, das für die Bemessung der finanziellen Beteiligung
 der Eltern oder anderer unterhaltspflichtiger Personen massgebend ist, kann
 je nach den verfügbaren Mitteln des Staates und der Anzahl Begünstigter ein
 Pauschalabzug gewährt werden, der bis zu 2000 Franken pro Kind in Ausbildung beträgt.
-5
-
 Art. 18
 Vermögen
 1
@@ -364,15 +367,15 @@ Im Familienbudget werden 5 % des steuerbaren Vermögens gemäss der
 dem Ausbildungsjahr vorangehenden Steuerveranlagung zu den anrechenbaren Einkommen hinzugerechnet.
 2
 Liegt keine Steuerveranlagung vor, so wird gemäss Artikel 17 Abs. 5 vorgegangen.
-3
-Übersteigt das gesamte steuerbare Vermögen 250'000 Franken (Code 7.910
-der Steuerveranlagung), so wird kein Stipendium gewährt, und zwar unabhängig vom ausgewiesenen Betrag des Reineinkommens.
-
 8
 
 44.11
 
 Stipendien und Studiendarlehen – R
+
+Übersteigt das gesamte steuerbare Vermögen 250'000 Franken (Code 7.910
+der Steuerveranlagung), so wird kein Stipendium gewährt, und zwar unabhängig vom ausgewiesenen Betrag des Reineinkommens.
+3
 
 Art. 19
 Unterhaltskosten der Familie
@@ -427,8 +430,10 @@ Budget der Person in Ausbildung
 Art. 25
 Allgemeine Bestimmung
 1
-Das Budget der Person in Ausbildung (das persönliche Budget, siehe Anhang 1) dient dazu, ihre finanzielle Situation und gegebenenfalls die ihrer
-Ehegattin oder ihres Ehegatten oder der eingetragenen Partnerin oder des eingetragenen Partners zu erfassen.
+Das Budget der Person in Ausbildung (siehe Anhang 1) dient dazu, ihre finanzielle Situation und gegebenenfalls diejenige ihrer Ehegattin oder ihres
+Ehegatten, ihrer eingetragenen Partnerin oder ihres eingetragenen Partners
+oder ihrer Konkubinatspartnerin oder ihres Konkubinatspartners mit einem
+oder mehreren gemeinsamen Kindern zu erfassen.
 Art. 26
 Einkommen
 1
@@ -444,20 +449,23 @@ minimalen Beteiligung, so werden 65 % des Einkommensüberschusses
 angerechnet und zur minimalen Beteiligung hinzugefügt; die zumutbare
 minimale Beteiligung der Personen, die eine Ausbildung in Teilzeit
 oder in Modulen absolvieren, kann angepasst werden;
-e) 70 % der Bruttoeinkommen der Ehegattin oder des Ehegatten oder der
-eingetragenen Partnerin oder des eingetragenen Partners.
-Art. 27
-Vermögen
-1
-10 % des steuerbaren Vermögens gemäss der dem Ausbildungsjahr vorangehenden Steuerveranlagung werden den im Budget der Person in Ausbildung berücksichtigten Einkommen hinzugerechnet.
-2
-Fehlt die Veranlagungsanzeige, so wird nach Artikel 17 Abs. 5 vorgegangen.
+e) gegebenenfalls 70 % der Bruttoeinkommen der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners
+oder der Konkubinatspartnerin oder des Konkubinatspartners mit einem
+oder mehreren gemeinsamen Kindern.
+
 10
 
 44.11
 
 Stipendien und Studiendarlehen – R
 
+Art. 27
+Vermögen
+1
+Den im Budget der Person in Ausbildung berücksichtigten Einkommen werden 10 % des steuerbaren Vermögens hinzugerechnet, das in der Steuerveranlagung für das Steuerjahr vor dem Ausbildungsjahr und, falls vorhanden, in
+der Steuerveranlagung ihrer Konkubinatspartnerin oder ihres Konkubinatspartners mit einem oder mehreren gemeinsamen Kindern angegeben ist.
+2
+Fehlt die Veranlagungsanzeige, so wird nach Artikel 17 Abs. 5 vorgegangen.
 Art. 28
 Kosten der Person in Ausbildung
 1
@@ -473,8 +481,8 @@ Art. 29
 Integrationszulage
 1
 Es wird eine Integrationszulage im Sinne der Sozialhilfegesetzgebung von
-100 Franken pro Monat und pro Person gewährt, wenn die Person in Ausbildung verheiratet ist oder in einer eingetragenen Partnerschaft lebt und/oder
-eines oder mehrere unterhaltspflichtige Kinder hat.
+100 Franken pro Monat und pro Person gewährt, wenn die Person in Ausbildung verheiratet ist oder in einer eingetragenen Partnerschaft oder im Konkubinat mit einem oder mehreren gemeinsamen Kindern lebt und/oder ein oder
+mehrere unterhaltspflichtige Kinder hat.
 5
 
 Darlehen
@@ -490,6 +498,13 @@ b) für ein Doktorat oder ein Praktikum nach abgeschlossener Ausbildung.
 2
 Für eine Ausbildung im Fernstudium wird der Ausbildungsbetrag ebenfalls
 in Form eines Darlehens gewährt.
+
+11
+
+44.11
+
+Stipendien und Studiendarlehen – R
+
 Art. 31
 Alter der Person in Ausbildung
 1
@@ -505,17 +520,10 @@ Art. 33
 Einreichen der Gesuche
 1
 Das Darlehensgesuch ist jährlich mit dem amtlichen Formular einzureichen.
-11
-
-44.11
-
-Stipendien und Studiendarlehen – R
-
+2
 Es wird kein Darlehen gewährt, wenn das Gesuch während der letzten zwei
 Monate vor Ende des Ausbildungsjahres oder der Ausbildung eingereicht
 wird.
-2
-
 Art. 34
 Pflichten der Person in Ausbildung (Art. 14 StiG)
 1
@@ -542,20 +550,6 @@ Art. 37
 Rückzahlungsfrist
 1
 Die Rückzahlung des Darlehens beginnt grundsätzlich ein Jahr nach Abschluss der Ausbildung und muss nach spätestens zehn Jahren beendet sein.
-2
-Die Rückzahlung erfolgt in Monatsraten.
-3
-Werden die Fristen im Rückzahlungsplan nicht eingehalten, so wird der gesamte restliche Darlehensbetrag sofort fällig.
-4
-Bei einem vorzeitigen Abbruch der Ausbildung muss das Darlehen sofort
-zurückerstattet werden.
-Art. 38
-Zinsen
-1
-Das Darlehen ist grundsätzlich zinsfrei.
-2
-Werden die festgelegten Rückzahlungsfristen nicht eingehalten, so kann ein
-Verzugszins von 5 % verlangt werden.
 
 12
 
@@ -563,6 +557,21 @@ Verzugszins von 5 % verlangt werden.
 
 Stipendien und Studiendarlehen – R
 
+Die Rückzahlung erfolgt in Monatsraten.
+Werden die Fristen im Rückzahlungsplan nicht eingehalten, so wird der gesamte restliche Darlehensbetrag sofort fällig.
+4
+Bei einem vorzeitigen Abbruch der Ausbildung muss das Darlehen sofort
+zurückerstattet werden.
+2
+3
+
+Art. 38
+Zinsen
+1
+Das Darlehen ist grundsätzlich zinsfrei.
+2
+Werden die festgelegten Rückzahlungsfristen nicht eingehalten, so kann ein
+Verzugszins von 5 % verlangt werden.
 6
 
 Kommission für Ausbildungsbeiträge
@@ -593,11 +602,19 @@ Die Kommission tritt jährlich mindestens einmal auf Einberufung durch den
 Präsidenten zusammen.
 2
 Sie ist entscheidungsfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-3
+
+13
+
+44.11
+
+Stipendien und Studiendarlehen – R
+
 Die Mehrheit der stimmenden Mitglieder entscheidet. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid. Auf Verlangen
 eines Mitglieds wird geheim abgestimmt.
 4
 Über die Beratungen der Kommission wird Protokoll geführt.
+3
+
 Art. 41
 Unterkommissionen
 1
@@ -607,13 +624,6 @@ Die Unterkommissionen treten nach Bedarf auf Einberufung durch ihren
 Präsidenten zusammen, der von der Kommission ernannt wird.
 3
 Über die Beratungen der Unterkommissionen wird Protokoll geführt.
-
-13
-
-44.11
-
-Stipendien und Studiendarlehen – R
-
 7
 
 Schlussbestimmungen
@@ -657,6 +667,14 @@ Beschluss
 04.07.2025
 04.07.2025
 04.07.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
 
 Berührtes Element
 Erlass
@@ -674,6 +692,14 @@ Art. 17 Abs. 4
 Art. 17 Abs. 6
 Art. 26 Abs. 1, e)
 Anhang 1
+Art. 6 Abs. 5
+Art. 10 Abs. 4, b)
+Art. 10 Abs. 4, c)
+Art. 15 Abs. 1
+Art. 25 Abs. 1
+Art. 26 Abs. 1, e)
+Art. 27 Abs. 1
+Art. 29 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -691,6 +717,14 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.09.2008
@@ -708,6 +742,14 @@ Inkrafttreten
 04.07.2025
 04.07.2025
 04.07.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
 
 Quelle (ASF seit 2002)
 2008_086
@@ -725,58 +767,81 @@ Quelle (ASF seit 2002)
 2025_054
 2025_054
 2025_054
+2025_061
+2025_061
+2025_061
+2025_061
+2025_061
+2025_061
+2025_061
+2025_061
 
 Inkrafttreten
 01.09.2008
 01.09.2013
 01.01.2013
+19.08.2025
 01.09.2011
+19.08.2025
+19.08.2025
 01.01.2013
 01.01.2013
+19.08.2025
 01.09.2009
 01.09.2016
 04.07.2025
 04.07.2025
 01.09.2016
+19.08.2025
 01.09.2013
 04.07.2025
-01.01.2013
-04.07.2025
+19.08.2025
+19.08.2025
 
 Quelle (ASF seit 2002)
 2008_086
 2013_048
 2012_129
+2025_061
 2011_044
+2025_061
+2025_061
 2012_129
 2012_129
+2025_061
 2009_081
 2016_109
 2025_054
 2025_054
 2016_109
+2025_061
 2013_048
 2025_054
-2012_129
-2025_054
+2025_061
+2025_061
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 5
 Art. 6
+Art. 6 Abs. 5
 Art. 9
+Art. 10 Abs. 4, b)
+Art. 10 Abs. 4, c)
 Art. 11
 Art. 12
+Art. 15 Abs. 1
 Art. 17
 Art. 17
 Art. 17 Abs. 4
 Art. 17 Abs. 6
 Art. 18
+Art. 25 Abs. 1
 Art. 26
 Art. 26 Abs. 1, e)
-Art. 31
-Anhang 1
+Art. 26 Abs. 1, e)
+Art. 27 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -793,26 +858,66 @@ geändert
 geändert
 geändert
 geändert
-Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
 08.07.2008
 01.07.2013
 18.12.2012
+19.08.2025
 17.05.2011
+19.08.2025
+19.08.2025
 18.12.2012
 18.12.2012
+19.08.2025
 15.07.2009
 12.09.2016
 04.07.2025
 04.07.2025
 12.09.2016
+19.08.2025
 01.07.2013
 04.07.2025
+19.08.2025
+19.08.2025
+
+15
+
+44.11
+
+Stipendien und Studiendarlehen – R
+Berührtes Element
+Art. 29 Abs. 1
+Art. 31
+Anhang 1
+
+Änderungstyp
+geändert
+geändert
+Inhalt geändert
+
+Beschluss
+19.08.2025
 18.12.2012
 04.07.2025
 
-15
+16
+
+Inkrafttreten
+19.08.2025
+01.01.2013
+04.07.2025
+
+Quelle (ASF seit 2002)
+2025_061
+2012_129
+2025_054
 
 44.11
 
