@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253216/fr"
+version: "2025-08-19"
+source: "https://www.lexfind.ch/tolv/255126/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 6 05: Loi sur l’administration des communes (LAC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juin 2025
+Dernières modifications au 19 août 2025
 
 Loi sur l’administration des
 communes
@@ -227,7 +227,7 @@ les propositions qui leur sont soumises, y compris le projet de budget. Les prop
 accompagnées du projet initial, sont soumises au conseil municipal, qui peut les amender. (50)
 5 Sauf disposition contraire, les séances des commissions ne sont pas publiques. Elles ont lieu à huis clos pour
 l’examen des objets à traiter à huis clos devant le conseil municipal. (50)
-6 Les procès-verbaux des séances de commissions ne sont pas publics. (50)
+6 Les procès-verbaux des séances de commissions ne sont pas publics.(50)
 Art. 11
 Séance d’installation
 1 La date de la séance d’installation est arrêtée par le Conseil d’Etat.
@@ -376,12 +376,12 @@ personne assurant la fonction de secrétaire du conseil ou de mémorialiste, sau
 Art. 27(23)
 Art. 28
 Affichage
-1 Le dispositif complet des délibérations doit être affiché au pilier public, à partir du 6e et au plus tard du 8e jour
+1 Le dispositif complet des délibérations doit être affiché au pilier public, à partir du 6 e et au plus tard du 8e jour
 ouvrable qui suit la date de la séance où la délibération a été adoptée. Si la délibération porte sur un plan
-d’affectation du sol, celui-ci doit pouvoir être consulté par les membres du corps électoral dans le même délai.(65)
+d’affectation du sol, celui-ci doit pouvoir être consulté par les membres du corps électoral dans le même délai. (65)
 2 L’affichage indique le dernier jour du délai pour la demande de référendum et rappelle aux membres du corps
 électoral le droit qu’ils ont de prendre connaissance du texte complet des délibérations, des plans d’affectation
-du sol, ainsi que les horaires et le lieu où ils peuvent être consultés. (65)
+du sol, ainsi que les horaires et le lieu où ils peuvent être consultés.(65)
 3 En ce qui concerne le budget, l’affiche indique que le référendum ne peut s’exercer qu’en conformité des
 dispositions constitutionnelles.
 
@@ -560,7 +560,7 @@ décide immédiatement de préparer ou non un contreprojet qui peut, le cas éch
 même séance.(40)
 4 L’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 2 vaut décision de refus de
 l’initiative sans contreprojet.(40)
-5 La décision du conseil municipal est affichée et ne peut être modifiée ultérieurement.(40)
+5 La décision du conseil municipal est affichée et ne peut être modifiée ultérieurement. (40)
 Art. 36D(5) Acceptation
 1 Le conseil administratif présente un projet de délibération conforme à l’initiative au plus tard 3 mois après la
 décision sur la prise en considération. Le conseil municipal se prononce au plus tard 24 mois après la
@@ -583,7 +583,7 @@ Art. 37
 Couverture financière
 1 Tout projet de délibération élaboré à la suite d’une initiative impliquant une incidence financière doit prévoir
 son coût ainsi qu’une proposition du mode de couverture.
-2 L’étude financière peut être demandée au conseil administratif.(65)
+2 L’étude financière peut être demandée au conseil administratif. (65)
 
 Chapitre VI
 
@@ -612,7 +612,7 @@ rsGE B 6 05: Loi sur l’administration des communes (LAC)
 
 de Genève, du 14 octobre 2012.
 2 Le Conseil d’Etat arrête avant toute élection générale le nombre de membres du conseil administratif à élire
-dans chaque commune en se fondant sur l’état de la population au 30 juin de l’année précédant l’élection. (65)
+dans chaque commune en se fondant sur l’état de la population au 30 juin de l’année précédant l’élection.(65)
 Art. 40(65) Elections
 Les membres du conseil administratif sont élus tous les 5 ans, selon le mode et la procédure prévus par les
 articles 55 et 141 de la constitution de la République et canton de Genève, du 14 octobre 2012, et par la loi sur
@@ -677,7 +677,7 @@ d) de présenter au conseil municipal 2 semaines au moins avant la délibératio
 commune dans leur intégralité;(49)
 e) de présenter au conseil municipal un rapport administratif annuel;
 f) d’assermenter les agents de la police municipale, les contrôleurs municipaux du stationnement ainsi que
-les autres personnes qui sont tenues au secret par une disposition légale expresse; (12)
+les autres personnes qui sont tenues au secret par une disposition légale expresse;(12)
 g) d’exécuter les délibérations du conseil municipal;
 h) de préaviser sur tous les objets qui ne sont pas expressément de la compétence du conseil municipal;
 i) d’accepter les donations ou legs faits avec ou sans destination, s’ils ne contiennent ni charge ni condition
@@ -703,7 +703,7 @@ u) de fournir au Conseil d’Etat ou à ses départements les renseignements qui
 v) d’édicter les règlements municipaux dans les domaines où le Conseil municipal n’a pas fait usage de la
 prérogative que lui accorde l’article 30, alinéa 2, à l’exclusion des domaines où les lois donnent cette
 compétence au Conseil municipal;(18)
-w) d’édicter les dispositions d’application des règlements municipaux adoptés par le Conseil municipal;(18)
+w) d’édicter les dispositions d’application des règlements municipaux adoptés par le Conseil municipal; (18)
 x) de former opposition dans le cadre de la procédure d’adoption des plans de zones, des plans localisés de
 quartier, des plans de site et leurs règlements, des plans d’extraction, des règlements spéciaux, en
 particulier lorsque le conseil municipal a formulé un préavis négatif;(18)
@@ -885,10 +885,10 @@ Art. 66(46) Conseil de communauté
 1 Le conseil de communauté (ci-après : conseil) constitue l'assemblée délibérante de la communauté.
 2 Il est composé de membres des conseils municipaux élus, au début de chaque législature municipale, par les
 conseils municipaux de chacune des communes membres, en veillant, dans la mesure du possible, à une
-représentation complète et proportionnelle des divers groupes qui le composent. (65)
+représentation complète et proportionnelle des divers groupes qui le composent.(65)
 3 Chaque commune est représentée par une déléguée ou un délégué au moins, disposant chacun d’une voix.
 Le nombre total des membres du conseil ne peut dépasser 39. Aucune commune ne peut être majoritaire au
-sein du conseil, sauf dans le cas où la communauté est composée de seulement deux communes.(65)
+sein du conseil, sauf dans le cas où la communauté est composée de seulement deux communes. (65)
 4 Le nombre initial des déléguées et des délégués par commune est fixé, en principe, en proportion du nombre
 d’habitants au 31 décembre de l’année précédant la création de la communauté; il est revu à chaque début de
 législature municipale. D’autres clés de répartition peuvent être prévues par les statuts. (65)
@@ -1188,11 +1188,11 @@ Art. 100(49) Délibérations
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour
 de justice(36), ce recours est communiqué au Conseil d’Etat, qui a accès au dossier de la cause.
 2 La chambre administrative de la Cour de justice (36) peut impartir un délai convenable au Conseil d’Etat pour
-décider s’il entend annuler la délibération attaquée en application de l’article 89(47) de la présente loi.
+décider s’il entend annuler la délibération attaquée en application de l’article 89 (47) de la présente loi.
 Art. 101(49) (a) Personnel communal
 1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une
 réglementation analogue à celle de l’article 31 de la loi générale relative au personnel de l’administration
-cantonale, du pouvoir judiciaire et des établissements publics médicaux(34), du 4 décembre 1997.(29)
+cantonale, du pouvoir judiciaire et des établissements publics médicaux (34), du 4 décembre 1997.(29)
 2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges
 relatifs à son application.(29)
 
@@ -1242,10 +1242,11 @@ Art. 105(49) Référentiel comptable
 Source SILGENEVE PUBLIC, 18
 
 rsGE B 6 05: Loi sur l’administration des communes (LAC)
-1 Les principes et méthodes comptables applicables en matière de présentation du budget et des comptes
+1 Les principes et méthodes comptables applicables en matière de présentation du budget
 
+et des comptes
 annuels sont définis par le modèle comptable harmonisé pour les cantons et les communes MCH2 publié par
-la Conférence des directeurs cantonaux des finances.
+la Conférence des directrices et directeurs cantonaux des finances (69).
 2 Demeurent réservées une interprétation spécifique ou une exception résultant de la présente loi et de son
 règlement d'application.
 Art. 106(49) Principes régissant l'établissement du budget et des comptes
@@ -1493,7 +1494,7 @@ Art. 130(49) Dispositions transitoires
 1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté.
 Modification du 19 novembre 2010
 2 L’Association des communes genevoises, telle qu’instaurée par l’article 77(47), reprend l’intégralité des actifs et
-passifs de l’association de droit privé à laquelle elle succède, en date du 25 janvier 2011. (35)
+passifs de l’association de droit privé à laquelle elle succède, en date du 25 janvier 2011.(35)
 Modification du 17 mars 2017
 3 La modification du 17 mars 2017 ne s’applique qu’aux délibérations adoptées après son entrée en vigueur. (52)
 Modification du 3 juin 2016 – Passage au modèle MCH2
@@ -1504,12 +1505,12 @@ b) les provisions et les comptes de régularisation sont retraités afin de corr
 dans le modèle MCH2;
 c) les fonds et les financements spéciaux sont retraités afin de correspondre aux définitions inscrites dans le
 modèle MCH2. Tous les fonds doivent disposer d'un règlement établi par le conseil administratif, le maire
-et ses adjoints. Les dissolutions de fonds doivent être validées par le conseil municipal.(49)
+et ses adjoints. Les dissolutions de fonds doivent être validées par le conseil municipal. (49)
 5 Les résultats de retraitement sont portés aux passifs dans les réserves liées aux retraitements. (49)
 Source SILGENEVE PUBLIC, 22
 
 rsGE B 6 05: Loi sur l’administration des communes (LAC)
-6 Les biens du patrimoine administratif ne sont pas retraités.(49)
+6 Les biens du patrimoine administratif ne sont pas retraités. (49)
 
 Art. 131(57) Dispositions transitoires relatives à la mise en œuvre de la troisième réforme de
 l’imposition des entreprises (RFFA)
@@ -1818,6 +1819,8 @@ a. : 30/1x, 30A/3, 44, 45, 92, 112/2
 67. n.t. : rectification selon 7C/1, B 2 05 (49,
 109, 110 (note), 110/1, 117/1, 117/2)
 68. n. : 47A/2c; n.t. : 30/1v
+69. n.t. : rectification selon 7C/1, B 2 05
+(105/1)
 
 01.09.2016
 23.09.2016
@@ -1864,7 +1867,9 @@ a. : 30/1x, 30A/3, 44, 45, 92, 112/2
 29.08.2023
 
 17.11.2023
+19.08.2025
 
 20.01.2024
+19.08.2025
 
 Source SILGENEVE PUBLIC, 25
