@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.24"
 title: "Règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale"
 lang: "fr"
-version: "2022-06-22"
-source: "https://www.lexfind.ch/tolv/219234/fr"
+version: "2025-08-19"
+source: "https://www.lexfind.ch/tolv/255127/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30913"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 15.24: Règlement fixant les débours, frais de représentation et de d
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 22 juin 2022
+Dernières modifications au 19 août 2025
 
 Règlement fixant les débours,
 frais de représentation et de
@@ -103,7 +103,7 @@ a) 0,70 franc par kilomètre parcouru pour une voiture automobile;
 b) 0,40 franc par kilomètre parcouru pour un motocycle.(6)
 2 Les membres du personnel concernés fournissent à la fin de chaque mois à leur département ou à la
 chancellerie d'Etat le détail du nombre de kilomètres parcourus au service de l'administration cantonale, avec
-la justification sommaire des parcours effectués. L'indemnité leur est versée au cours du mois suivant. (9)
+la justification sommaire des parcours effectués. L'indemnité leur est versée au cours du mois suivant.(9)
 3 Les frais de parking ne sont pas pris en charge, sauf en cas de déplacement de plusieurs membres du
 personnel dans un même véhicule hors canton. Des demandes d'exception motivées, préavisées par la
 personne responsable du service, doivent être transmises à la secrétaire générale ou au secrétaire général
@@ -130,7 +130,8 @@ au maximum, sous déduction de la franchise prévue à l'alinéa précédent.
 3 Les dégâts dus à l'usure ou au mauvais fonctionnement du véhicule sont à la charge de la ou du propriétaire. (9)
 4 Sont réservés les dommages dus à une faute grave de la conductrice ou du conducteur. (9)
 5 Tout accident pour lequel une indemnité est demandée doit faire l'objet d'une déclaration de l'intéressée ou
-de l'intéressé au service des assurances de l'Etat, dûment visée par la hiérarchie. (9)
+de l'intéressé à la direction paies et assurances de la direction générale de l'office du personnel de l'Etat (10),
+dûment visée par la hiérarchie.(9)
 [Art. 7](6)
 Art. 8(9)
 Dispositions spéciales
@@ -172,7 +173,7 @@ de représentation envers des tiers, partenaires de l'administration.
 2 Le montant maximum admis est de 35 francs par personne, selon la note de frais détaillée. (3)
 3 Pour les cadres supérieures et les cadres supérieurs de l’administration cantonale, le Conseil d’Etat peut, en
 sus des remboursements prévus à l'alinéa 1, fixer une indemnité forfaitaire annuelle au titre de frais de
-représentation, pour tenir compte de contraintes particulières inhérentes à la fonction. (9)
+représentation, pour tenir compte de contraintes particulières inhérentes à la fonction.(9)
 Art. 12
 Frais de réception
 1 Sont concernés les apéritifs organisés dans le cadre d’un événement particulier, notamment le départ d'un
@@ -201,13 +202,12 @@ Art. 16
 Modalités de remboursement
 
 Modalités de remboursement
-
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 5 15.24: Règlement fixant les débours, frais de représentation et de déplacement et autres ...
 1 Les indemnités sont payées par l'office du personnel de l'administration cantonale, au cours du mois qui suit
 
-celui à la fin duquel le décompte des kilomètres parcourus a été fourni par le membre du personnel. (9) Les
+celui à la fin duquel le décompte des kilomètres parcourus a été fourni par le membre du personnel.(9) Les
 indemnités annuelles forfaitaires sont versées à raison de 12 mensualités dans le courant de l'année civile.
 2 Dans tous les cas, la demande de remboursement des frais effectifs ou de la facture doit être établie sur une
 formule ad hoc accompagnée des pièces justificatives originales.(3)
@@ -221,7 +221,7 @@ service.(3)
 secrétariat général et désignée par directive départementale, pour visa et vérification. (3)
 7 Les montants des frais sont versés par chaque département concerné, par la chancellerie d'Etat ou par l'office
 du personnel de l'Etat.(3)
-8 Des avances peuvent être accordées aux membres du personnel lorsque les frais à engager sont importants. (3)
+8 Des avances peuvent être accordées aux membres du personnel lorsque les frais à engager sont importants.(3)
 
 Chapitre V
 
@@ -263,6 +263,7 @@ a. : 3/2 (d. : 3/3-4 >> 3/2-3), 4, 5, 7
 n.t. : 2/1, 2/3, 2/4, 2/5, 2/6, 2/7, 3/2, 3/3,
 6/3, 6/4, 6/5, 8, 10/1, 11/3, 12/1, 14, 15/2,
 16/1 phr. 1, 16/3, 16/4
+10. n.t. : rectification selon 7C/1, B 2 05 (6/5)
 
 Date
 d'adoption
@@ -297,5 +298,9 @@ vigueur
 15.04.2017
 01.01.2021
 22.06.2022
+
+19.08.2025
+
+19.08.2025
 
 Source SILGENEVE PUBLIC, 4
