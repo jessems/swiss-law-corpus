@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.24"
 title: "Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231689/fr"
+version: "2025-08-19"
+source: "https://www.lexfind.ch/tolv/255125/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30955"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 05.24: Règlement relatif aux soins médicaux des fonctionnaires de pol
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 19 août 2025
 
 Règlement relatif aux soins
 médicaux des fonctionnaires de
@@ -69,8 +69,8 @@ Source SILGENEVE PUBLIC, 1
 rsGE F 1 05.24: Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison ...
 Art. 5
 Accidents
-Les accidents professionnels et non professionnels sont pris en charge par le service des assurances de l’Etat,
-conformément à la LAA.
+Les accidents professionnels et non professionnels sont pris en charge par la direction paies et assurances de
+la direction générale de l'office du personnel de l'Etat(9), conformément à la LAA.
 Art. 6
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 1994.
@@ -95,6 +95,7 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 7. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 8. n.t. : rectification selon 7C/1, B 2 05 (4/3)
+9. n.t. : rectification selon 7C/1, B 2 05 (5)
 
 Date
 d'adoption
@@ -114,6 +115,7 @@ vigueur
 14.05.2019
 31.08.2021
 29.08.2023
+19.08.2025
 
 28.02.2006
 18.05.2010
@@ -123,5 +125,6 @@ vigueur
 14.05.2019
 31.08.2021
 29.08.2023
+19.08.2025
 
 Source SILGENEVE PUBLIC, 2
