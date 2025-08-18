@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Convention du 25 janvier 1988 concernant l'assistance administrative mutuelle en matière fiscale, telle qu'amendée par son Protocole"
 lang: "fr"
-version: "2023-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20230321/fr/xml/fedlex-data-admin-ch-eli-cc-2016-806-20230321-fr-xml-2.xml"
+version: "2025-08-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20250819/fr/xml/fedlex-data-admin-ch-eli-cc-2016-806-20250819-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 26 septembre 2016
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2017
 
-(État le 21 mars 2023)
+(État le 19 août 2025)
 
 *Préambule*
 
@@ -416,7 +416,7 @@ Le Dépositaire auprès duquel un acte, une notification ou une communication se
 
 Établi par les Dépositaires le 1<sup>er</sup> juin 2011 en vertu de l’art. X.4 du Protocole d’amendement à la Convention concernant l’assistance administrative mutuelle en matière fiscale, en français et en anglais, les deux textes faisant également foi, en deux exemplaires dont un sera déposé dans les archives de chaque Dépositaire. Les Dépositaires en communiqueront copie certifiée conforme à chacune des Parties à la Convention telle qu’amendée par le Protocole et à chacun des États ayant qualité pour devenir partie.
 
-Champ d’application le 21 mars 2023
+Champ d’application le 19 août 2025
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -495,6 +495,7 @@ Champ d’application le 21 mars 2023
 | Lituanie* | 4 février | 2014 | 1<sup>er</sup> juin | 2014 |
 | Luxembourg* | 11 juillet | 2014 | 1<sup>er</sup> novembre | 2014 |
 | Macédoine du Nord* | 30 septembre | 2019 | 1<sup>er</sup> janvier | 2020 |
+| Madagascar* | 28 juillet | 2025 | 1<sup>er</sup> novembre | 2025 |
 | Malaisie* | 3 janvier | 2017 | 1<sup>er</sup> mai | 2017 |
 | Maldives* | 20 septembre | 2021 | 1<sup>er</sup> janvier | 2022 |
 | Malte* | 29 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
@@ -516,6 +517,7 @@ Champ d’application le 21 mars 2023
 | Ouganda* | 26 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
 | Pakistan* | 14 décembre | 2016 | 1<sup>er</sup> mai | 2017 |
 | Panama* | 16 mars | 2017 | 1<sup>er</sup> juillet | 2017 |
+| Papouasie-Nouvelle-Guinée* | 31 août | 2023 | 1<sup>er</sup> décembre | 2023 |
 | Paraguay* | 15 juillet | 2021 | 1<sup>er</sup> novembre | 2021 |
 | Pays-Bas* | 29 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
 | Aruba* | 29 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
@@ -523,6 +525,7 @@ Champ d’application le 21 mars 2023
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba)* | 29 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
 | Sint Maarten* | 29 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
 | Pérou* | 28 mai | 2018 | 1<sup>er</sup> septembre | 2018 |
+| Philippines* | 7 janvier | 2025 | 1<sup>er</sup> mai | 2025 |
 | Pologne* | 22 juin | 2011 | 1<sup>er</sup> octobre | 2011 |
 | Portugal* | 17 novembre | 2014 | 1<sup>er</sup> mars | 2015 |
 | Qatar* | 17 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -556,12 +559,14 @@ Champ d’application le 21 mars 2023
 | Suède* | 27 mai | 2011 | 1<sup>er</sup> septembre | 2011 |
 | Suisse* | 26 septembre | 2016 | 1<sup>er</sup> janvier | 2017 |
 | Thaïlande* | 22 décembre | 2021 | 1<sup>er</sup> avril | 2022 |
+| Trinité-et-Tobago* | 3 décembre | 2024 A | 1<sup>er</sup> avril | 2025 |
 | Tunisie* | 31 octobre | 2013 | 1<sup>er</sup> février | 2014 |
 | Turquie* | 26 mars | 2018 | 1<sup>er</sup> juillet | 2018 |
 | Ukraine* | 22 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
 | Uruguay* | 31 août | 2016 | 1<sup>er</sup> décembre | 2016 |
 | Vanuatu* | 23 août | 2018 | 1<sup>er</sup> décembre | 2018 |
-| * Réserves et déclarations** ObjectionsLes réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Vietnam* | 31 août | 2023 | 1<sup>er</sup> décembre | 2023 |
+| * Réserves et déclarations** ObjectionsLes réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Français > À propos > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
@@ -619,5 +624,5 @@ confirmant que la capacité d’une juridiction de transmettre les déclarations
 la Suisse déclare que la Convention amendée aura effet, conformément aux termes de l’Accord, pour l’assistance administrative en vertu de l’Accord entre la Suisse et les autres Parties à la Convention amendée qui ont fait des déclarations similaires, quelles que soient les périodes d’imposition ou les obligations fiscales de la juridiction destinataire auxquelles ces renseignements se rapportent.
 
 [^1]: RO 2016 5059
-[^2]: Seule la Convention concernant l’assistance administrative mutuelle en matière fiscale du 25.1.1988 a été ratifiée. Le texte en français et en anglais peut être consulté à l’adresse du site Internet du Conseil de l’Europe: www.coe.int/fr/web/conventions/full-list/-/conventions/treaty/127.
+[^2]: Seule la Convention concernant l’assistance administrative mutuelle en matière fiscale du 25.1.1988 a été ratifiée. Le texte en français et en anglais peut être consulté à l’adresse du site Internet du Conseil de l’Europe: www.coe.int/fr/web/conventions/full-list/-/conventions/treaty/127 .
 [^3]: RS 0.654.1

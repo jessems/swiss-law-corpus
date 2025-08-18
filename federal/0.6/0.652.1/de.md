@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Übereinkommen vom 25. Januar 1988 über die gegenseitige Amtshilfe in Steuersachen, geändert durch sein Protokoll"
 lang: "de"
-version: "2023-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20230321/de/xml/fedlex-data-admin-ch-eli-cc-2016-806-20230321-de-xml-2.xml"
+version: "2025-08-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20250819/de/xml/fedlex-data-admin-ch-eli-cc-2016-806-20250819-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 26. September 2016
 
 Für die Schweiz in Kraft getreten am 1. Januar 2017
 
-(Stand am 21. März 2023)
+(Stand am 19. August 2025)
 
 *Präambel*
 
@@ -416,9 +416,9 @@ Der Verwahrer, dem eine Handlung, Notifikation oder Mitteilung zur Kenntnis gebr
 
 Geschehen durch die Verwahrer am 1. Juni 2011 nach Artikel X.4 des Änderungsprotokolls zum Übereinkommen über die gegenseitige Amtshilfe in Steuersachen in französischer und englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in zwei Urschriften, von denen je eine im Archiv jeden Verwahrers hinterlegt wird. Die Verwahrer übermitteln allen Vertragsparteien des Übereinkommens in der durch das Protokoll geänderten Fassung sowie allen zum Beitritt berechtigten Staaten beglaubigte Abschriften.
 
-Geltungsbereich am 21. März 2023
+Geltungsbereich am 19. August 2025
 
-| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien<sup>*</sup> | 8. August | 2013 | 1. Dezember | 2013 |
 | Andorra<sup>*</sup> | 28. August | 2016 | 1. Dezember | 2016 |
@@ -487,6 +487,7 @@ Geltungsbereich am 21. März 2023
 | Liechtenstein<sup>*</sup> | 22. August | 2016 | 1. Dezember | 2016 |
 | Litauen<sup>*</sup> | 4. Februar | 2014 | 1. Juni | 2014 |
 | Luxemburg<sup>*</sup> | 11. Juli | 2014 | 1. November | 2014 |
+| Madagaskar* | 28. Juli | 2025 | 1. November | 2025 |
 | Malaysia* | 3. Januar | 2017 | 1. Mai | 2017 |
 | Malediven* | 20. September | 2021 | 1. Januar | 2022 |
 | Malta<sup>*</sup> | 29. Mai | 2013 | 1. September | 2013 |
@@ -512,11 +513,13 @@ Geltungsbereich am 21. März 2023
 | Nordmazedonien* | 30. September | 2019 | 1. Januar | 2020 |
 | Norwegen<sup>*</sup> | 18. Februar | 2011 | 1. Juni | 2011 |
 | Oman<sup>*</sup> | 7. Juli | 2020 | 1. November | 2020 |
-| Österreich<sup>*</sup><sup>**</sup> | 28. August | 2014 | 1. Dezember | 2014 |
+| Österreich<sup>* **</sup> | 28. August | 2014 | 1. Dezember | 2014 |
 | Pakistan* | 14. Dezember | 2016 | 1. Mai | 2017 |
 | Panama* | 16. März | 2017 | 1. Juli | 2017 |
+| Papua-Neuguinea* | 31. August | 2023 | 1. Dezember | 2023 |
 | Paraguay* | 15. Juli | 2021 | 1. November | 2021 |
 | Peru* | 28. Mai | 2018 | 1. September | 2018 |
+| Philippinen* | 7. Januar | 2025 | 1. Mai | 2025 |
 | Polen<sup>*</sup> | 22. Juni | 2011 | 1. Oktober | 2011 |
 | Portugal<sup>*</sup> | 17. November | 2014 | 1. März | 2015 |
 | Ruanda* | 29. August | 2022 | 1. Dezember | 2022 |
@@ -539,6 +542,7 @@ Geltungsbereich am 21. März 2023
 | St. Vincent und die Grenadinen<sup>*</sup> | 31. August | 2016 | 1. Dezember | 2016 |
 | Südafrika<sup>*</sup> | 21. November | 2013 | 1. März | 2014 |
 | Thailand* | 22. Dezember | 2021 | 1. April | 2022 |
+| Trinidad und Tobago* | 3. Dezember | 2024 B | 1. April | 2025 |
 | Tschechische Republik<sup>*</sup> | 11. Oktober | 2013 | 1. Februar | 2014 |
 | Tunesien<sup>*</sup> | 31. Oktober | 2013 | 1. Februar | 2014 |
 | Türkei* | 26. März | 2018 | 1. Juli | 2018 |
@@ -560,8 +564,9 @@ Geltungsbereich am 21. März 2023
 | Montserrat<sup>*</sup> | 1. Oktober | 2013 | 1. Oktober | 2013 |
 | Turks- und Caicosinseln<sup>*</sup> | 1. Dezember | 2013 | 1. Dezember | 2013 |
 | Vereinigte Staaten[^2] |  |  |  |  |
+| Vietnam* | 31. August | 2023 | 1. Dezember | 2023 |
 | Zypern<sup>* **</sup> | 19. Dezember | 2014 | 1. April | 2015 |
-| * Vorbehalte, Erklärungen.** Einwendungen.Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte, Erklärungen.** Einwendungen.Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int > Français > À propos > Bureau des Traités > Liste complète eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
