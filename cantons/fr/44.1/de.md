@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.1"
 title: "Gesetz über die Stipendien und Studiendarlehen"
 lang: "de"
-version: "2016-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/44.1/versions/7134/show_as_json"
+version: "2025-08-19"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/44.1/versions/8564/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6151"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Stipendien und Studiendarlehen
 
 (StiG)
 
-vom 14.02.2008 (Fassung in Kraft getreten am 01.08.2016)
+vom 14.02.2008 (Fassung in Kraft getreten am 19.08.2025)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### Art. 6 Subsidiarität
 
-<sup>1</sup> Die Ausbildungsbeiträge werden auf Gesuch hin gewährt, wenn die finanziellen Möglichkeiten der Person in Ausbildung, ihrer Eltern, ihres Ehegatten oder registrierten Partners und anderer gesetzlich für ihren Unterhalt verpflichteter Personen nicht ausreichen, um die Ausbildungskosten zu decken.
+<sup>1</sup> Die Ausbildungsbeiträge werden auf Gesuch hin gewährt, wenn die finanziellen Möglichkeiten der Person in Ausbildung, ihrer Eltern, ihrer Ehegattin oder ihres Ehegatten oder ihrer eingetragenen Partnerin oder ihres eingetragenen Partners, ihrer Konkubinatspartnerin oder ihres Konkubinatspartners mit einem oder mehreren gemeinsamen Kindern und anderer gesetzlich für ihren Unterhalt verpflichteten Personen nicht ausreichen, um die Ausbildungskosten zu decken.
 
 ###### Art. 7 Arten von Ausbildungsbeiträgen – Stipendien
 
@@ -111,6 +111,8 @@ beschliesst:
 - a) Schweizer Bürgerinnen und Schweizer Bürgern;
 - b) Personen mit ausländischem Bürgerrecht, die über eine Niederlassungsbewilligung für die Schweiz oder eine Jahresaufenthaltsbewilligung verfügen;
 - c) in der Schweiz wohnhaften und von ihr anerkannten Flüchtlingen oder Staatenlosen;
+- c1) vorläufig aufgenommene Personen;
+- c2) Personen mit vorläufigem Schutzstatus, die einen Ausweis S besitzen;
 - d) Angehörigen von Mitgliedstaaten der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA), soweit sie den Schweizer Bürgerinnen und Bürgern im Stipendien- und Studiendarlehensbereich durch internationale Abkommen gleichgestellt sind.
 
 <sup>2</sup> Das Ausführungsreglement legt den Begriff des stipendienrechtlichen Wohnsitzes genauer fest.
@@ -134,13 +136,13 @@ beschliesst:
 <sup>1</sup> Für die Berechnung des Ausbildungsbeitrags werden berücksichtigt:
 
 - a) die Ausbildungskosten nach Artikel 5;
-- b) die finanziellen Möglichkeiten der Person in Ausbildung, ihrer Eltern, ihres Ehepartners oder registrierten Partners oder anderer gesetzlich für ihren Unterhalt verpflichteter Personen;
+- b) die finanziellen Möglichkeiten der Person in Ausbildung, ihrer Eltern und anderer Personen nach Artikel 6 Abs. 1;
 - c) eine zumutbare finanzielle Beteiligung der Person in Ausbildung;
 - d) die budgetären Möglichkeiten des Staates.
 
 <sup>2</sup> Die finanziellen Möglichkeiten nach Absatz 1 Bst. b werden grundsätzlich aufgrund aller Einkünfte und des Vermögens festgelegt.
 
-<sup>3</sup> Die finanzielle Beteiligung, die von den Eltern, dem Ehegatten oder registrierten Partner und anderen gesetzlich für den Unterhalt verpflichteten Personen verlangt werden kann, wird nach Abzug der Lebenshaltungskosten, die aufgrund der offiziellen Referenzwerte berechnet werden, festgelegt.
+<sup>3</sup> Die finanzielle Beteiligung, die von den Eltern und anderen Personen nach Artikel 6 Abs. 1 verlangt werden kann, wird nach Abzug der Lebenshaltungskosten, die aufgrund der offiziellen Referenzwerte berechnet werden, festgelegt.
 
 <sup>4</sup> Ist die Person in Ausbildung über 25 Jahre alt, so werden die finanziellen Möglichkeiten ihrer Eltern und weiterer Personen, die gesetzlich zu ihrem Unterhalt verpflichtet sind, nur noch teilweise berücksichtigt.
 
@@ -159,9 +161,18 @@ beschliesst:
 
 ###### Art. 14a Zugriff auf die Daten der KSTV
 
-<sup>1</sup> Das Amt, das für die Ausbildungsbeiträge zuständig ist[^1], darf durch ein Abrufverfahren auf die Daten der Kantonalen Steuerverwaltung (KSTV) über die Einkommens- und Vermögensverhältnisse zugreifen, die für die Berechnung des anrechenbaren Einkommens der gesuchstellenden Person und der gesetzlich zu deren Unterhalt verpflichteten Personen erforderlich sind. Es hält sich dabei an die Bestimmungen des Datenschutzes.
+<sup>1</sup> Das Amt, das für die Ausbildungsbeiträge zuständig ist[^1], kann durch ein Abrufverfahren auf die Daten der Kantonalen Steuerverwaltung (KSTV) über die Einkommens- und Vermögensverhältnisse zugreifen, die für die Berechnung des anrechenbaren Einkommens der Personen in Ausbildung und der gesetzlich zu deren Unterhalt verpflichteten Personen erforderlich sind. Es hält sich dabei an die Bestimmungen des Datenschutzes.
 
 <sup>2</sup> Es informiert die Personen, deren Daten gemäss dem Abrufverfahren nach Absatz 1 erhoben wurden.
+
+###### Art. 14b Beschaffung und Bearbeitung von Daten
+
+<sup>1</sup> Für den Vollzug dieses Gesetzes und im Einzelfall, wenn es sich als schwierig erweist, die erforderlichen Daten bei der Person in Ausbildung einzuholen, kann sich das Amt, das für die Ausbildungsbeiträge zuständig ist[^2], zur Bearbeitung und Beurteilung der Gesuche mit den Kantons- und Gemeindebehörden austauschen, namentlich mit den Ausbildungsstätten, der Ausgleichskasse, der Arbeitslosenkasse, dem kantonalen Sozialamt oder den Sozialdiensten, um Informationen über die Person in Ausbildung sowie die Personen nach Artikel 6 Abs. 1 zu beschaffen, namentlich Informationen über:
+
+- a) die vollständige Finanzlage;
+- b) den Ausbildungsgang;
+- c) die Zusammensetzung des Haushalts, zu dem die Person in Ausbildung gehört;
+- d) die Identität, die Staatsangehörigkeit und den Aufenthaltsstatus.
 
 ###### Art. 15 Rückerstattung
 
@@ -177,7 +188,7 @@ beschliesst:
 
 <sup>1</sup> Der Staatsrat legt die allgemeine Politik im Bereich der Ausbildungsbeiträge fest und übt die Oberaufsicht aus.
 
-<sup>2</sup> Er erlässt das Ausführungsreglement und kann der für die Ausbildungsbeiträge zuständigen Direktion[^2] (die Direktion) die Befugnis übertragen, in besonderen Bereichen Vollzugsbestimmungen zu erlassen.
+<sup>2</sup> Er erlässt das Ausführungsreglement und kann der für die Ausbildungsbeiträge zuständigen Direktion[^3] (die Direktion) die Befugnis übertragen, in besonderen Bereichen Vollzugsbestimmungen zu erlassen.
 
 <sup>3</sup> Er trifft die der Förderung der interkantonalen Zusammenarbeit dienenden Massnahmen.
 
@@ -215,7 +226,7 @@ beschliesst:
 
 ###### Art. 20 Amt
 
-<sup>1</sup> Die Direktion verfügt über ein Amt, das für die Ausbildungsbeiträge zuständig ist[^3] (das Amt).
+<sup>1</sup> Die Direktion verfügt über ein Amt, das für die Ausbildungsbeiträge zuständig ist[^4] (das Amt).
 
 <sup>2</sup> Das Amt übt die folgenden Befugnisse aus:
 
@@ -246,7 +257,7 @@ beschliesst:
 
 ###### Art. 23 Beschwerde
 
-<sup>1</sup> Die Einspracheentscheide der Kommission können nach dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
+<sup>1</sup> Die Einspracheentscheide der Kommission können nach dem Gesetz über die Verwaltungsrechtspflege[^5] angefochten werden.
 
 # 5 Schlussbestimmungen
 
@@ -262,7 +273,7 @@ beschliesst:
 
 ###### Art. 26 Inkrafttreten und Referendum
 
-<sup>1</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^4]
+<sup>1</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^6]
 
 <sup>2</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
 
@@ -274,15 +285,31 @@ beschliesst:
 |---|---|---|---|---|
 | 14.02.2008 | Erlass | Grunderlass | 01.09.2008 | 2008_025 |
 | 07.09.2016 | Art. 14a | eingefügt | 01.08.2016 | 2016_112 |
+| 24.06.2025 | Art. 6 Abs. 1 | geändert | 19.08.2025 | 2025_047 |
+| 24.06.2025 | Art. 10 Abs. 1, c1) | eingefügt | 19.08.2025 | 2025_047 |
+| 24.06.2025 | Art. 10 Abs. 1, c2) | eingefügt | 19.08.2025 | 2025_047 |
+| 24.06.2025 | Art. 12 Abs. 1, b) | geändert | 19.08.2025 | 2025_047 |
+| 24.06.2025 | Art. 12 Abs. 3 | geändert | 19.08.2025 | 2025_047 |
+| 24.06.2025 | Art. 14a Abs. 1 | geändert | 19.08.2025 | 2025_047 |
+| 24.06.2025 | Art. 14b | eingefügt | 19.08.2025 | 2025_047 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.02.2008 | 01.09.2008 | 2008_025 |
+| Art. 6 Abs. 1 | geändert | 24.06.2025 | 19.08.2025 | 2025_047 |
+| Art. 10 Abs. 1, c1) | eingefügt | 24.06.2025 | 19.08.2025 | 2025_047 |
+| Art. 10 Abs. 1, c2) | eingefügt | 24.06.2025 | 19.08.2025 | 2025_047 |
+| Art. 12 Abs. 1, b) | geändert | 24.06.2025 | 19.08.2025 | 2025_047 |
+| Art. 12 Abs. 3 | geändert | 24.06.2025 | 19.08.2025 | 2025_047 |
 | Art. 14a | eingefügt | 07.09.2016 | 01.08.2016 | 2016_112 |
+| Art. 14a Abs. 1 | geändert | 24.06.2025 | 19.08.2025 | 2025_047 |
+| Art. 14b | eingefügt | 24.06.2025 | 19.08.2025 | 2025_047 |
 
 [^1]: Heute: Amt für Ausbildungsbeiträge.
-[^2]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
-[^3]: Heute: Amt für Ausbildungsbeiträge.
-[^4]: Datum des Inkrafttretens: 1. September 2008 (StRB 08.04.2008).
+[^2]: Heute: Amt für Ausbildungsbeiträge.
+[^3]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
+[^4]: Heute: Amt für Ausbildungsbeiträge.
+[^5]: SGF 150.1
+[^6]: Datum des Inkrafttretens: 1. September 2008 (StRB 08.04.2008).

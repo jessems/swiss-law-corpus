@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.1"
 title: "Gesetz über die Stipendien und Studiendarlehen"
 lang: "fr"
-version: "2016-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/44.1/versions/7134/show_as_json"
+version: "2025-08-19"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/44.1/versions/8564/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6151"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les bourses et les prêts d'études
 
 (LBPE)
 
-du 14.02.2008 (version entrée en vigueur le 01.08.2016)
+du 14.02.2008 (version entrée en vigueur le 19.08.2025)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -67,7 +67,7 @@ Décrète:
 
 ###### Art. 6 Caractère subsidiaire
 
-<sup>1</sup> Des subsides sont accordés, sur demande, lorsque les possibilités financières de la personne en formation, de ses parents, de son conjoint ou de son partenaire enregistré et d'autres personnes légalement tenues à son entretien ne suffisent pas à couvrir les frais de formation.
+<sup>1</sup> Des subsides sont accordés, sur demande, lorsque les possibilités financières de la personne en formation, de ses parents, de son conjoint ou de sa conjointe ou de son ou sa partenaire enregistré‑e, de son concubin ou de sa concubine avec enfant(s) commun(s), et d'autres personnes légalement tenues à son entretien ne suffisent pas à couvrir les frais de formation.
 
 ###### Art. 7 Types de subsides – Bourses
 
@@ -111,6 +111,8 @@ Décrète:
 - a) les citoyens et citoyennes suisses;
 - b) les personnes de nationalité étrangère bénéficiaires d'un permis d'établissement en Suisse ou d'un permis de séjour annuel;
 - c) les réfugié-e-s ou les apatrides résidant en Suisse et reconnus par elle;
+- c1) les personnes au bénéfice d'une admission provisoire;
+- c2) les personnes au bénéfice d'une protection provisoire titulaires d'un permis S;
 - d) les ressortissants et ressortissantes d'Etats membres de l'Union européenne et de l'Association européenne de libre-échange (AELE), à condition qu'ils soient assimilés aux citoyens et citoyennes suisses dans le domaine des bourses et prêts d'études par les accords internationaux.
 
 <sup>2</sup> Le règlement d'exécution précise la notion de domicile déterminant en matière de subsides.
@@ -134,13 +136,13 @@ Décrète:
 <sup>1</sup> Le montant du subside est calculé compte tenu:
 
 - a) des frais de formation cités à l'article 5;
-- b) des possibilités financières de la personne en formation, de ses parents, de son conjoint ou de son partenaire enregistré et d'autres personnes légalement tenues à son entretien;
+- b) des possibilités financières de la personne en formation, de ses parents et des autres personnes mentionnées à l'article 6 alinéa 1;
 - c) d'une participation financière raisonnablement exigible de la personne en formation;
 - d) des disponibilités budgétaires de l'Etat.
 
 <sup>2</sup> Les possibilités financières prévues à l'alinéa 1 let. b sont déterminées en principe sur la base de tous les revenus et de la fortune.
 
-<sup>3</sup> La participation financière qui peut être exigée des parents, du conjoint ou du partenaire enregistré et d'autres personnes légalement tenues à l'entretien de la personne en formation est déterminée après déduction des frais d'entretien calculés sur la base de valeurs de référence officielles.
+<sup>3</sup> La participation financière qui peut être exigée des parents et des autres personnes mentionnées à l'article 6 alinéa 1 est déterminée après déduction des frais d'entretien calculés sur la base de valeurs de référence officielles.
 
 <sup>4</sup> Lorsque la personne en formation est âgée de plus de 25 ans, les possibilités financières de ses parents et des autres personnes légalement tenues à son entretien ne sont prises en compte que partiellement.
 
@@ -159,9 +161,18 @@ Décrète:
 
 ###### Art. 14a Accès aux données du SCC
 
-<sup>1</sup> Le Service chargé des subsides de formation[^1] peut accéder, par une procédure d'appel, aux données du Service cantonal des contributions (SCC) relatives aux conditions de revenu et de fortune nécessaires au calcul du revenu déterminant des requérants et des personnes légalement tenues à leur entretien, dans le respect des règles découlant de la protection des données.
+<sup>1</sup> Le Service chargé des subsides de formation[^1] peut accéder, par une procédure d'appel, aux données du Service cantonal des contributions (SCC) relatives aux conditions de revenu et de fortune nécessaires au calcul du revenu déterminant des personnes en formation et des personnes légalement tenues à leur entretien, dans le respect des règles découlant de la protection des données.
 
 <sup>2</sup> Il informe les personnes dont les données fiscales ont été collectées conformément à l'alinéa 1.
+
+###### Art. 14b Collecte et traitement des données
+
+<sup>1</sup> Pour traiter et évaluer les demandes, le Service chargé des subsides de formation[^2] peut, pour l'exécution de la présente loi et dans un cas d'espèce, s'il s'avère difficile d'obtenir les données nécessaires auprès de la personne en formation, communiquer avec les autorités cantonales et communales compétentes, notamment les établissements de formation, la caisse de compensation, la caisse de chômage, le service de l'action sociale ou les services sociaux, afin de récolter des informations concernant la personne en formation ainsi que les personnes mentionnées à l'article 6 alinéa 1, notamment sur:
+
+- a) la situation financière complète;
+- b) le cursus de formation;
+- c) la composition du ménage auquel est rattachée la personne en formation;
+- d) l'identité, la nationalité et le statut de séjour.
 
 ###### Art. 15 Restitution
 
@@ -177,7 +188,7 @@ Décrète:
 
 <sup>1</sup> Le Conseil d'Etat définit la politique générale en matière de subsides de formation et il en exerce la haute surveillance.
 
-<sup>2</sup> Il édicte le règlement d'exécution et peut déléguer à la Direction en charge des subsides de formation[^2] (ci-après: la Direction) la compétence d'édicter des dispositions d'exécution dans des domaines particuliers.
+<sup>2</sup> Il édicte le règlement d'exécution et peut déléguer à la Direction en charge des subsides de formation[^3] (ci-après: la Direction) la compétence d'édicter des dispositions d'exécution dans des domaines particuliers.
 
 <sup>3</sup> Il prend les mesures utiles pour favoriser la collaboration intercantonale.
 
@@ -215,7 +226,7 @@ Décrète:
 
 ###### Art. 20 Service
 
-<sup>1</sup> La Direction comprend un service chargé des subsides de formation[^3] (ci-après: le Service).
+<sup>1</sup> La Direction comprend un service chargé des subsides de formation[^4] (ci-après: le Service).
 
 <sup>2</sup> Le Service exerce les attributions suivantes:
 
@@ -246,7 +257,7 @@ Décrète:
 
 ###### Art. 23 Recours
 
-<sup>1</sup> Les décisions sur réclamation de la Commission sont sujettes à recours, conformément au code de procédure et de juridiction administrative.
+<sup>1</sup> Les décisions sur réclamation de la Commission sont sujettes à recours, conformément au code de procédure et de juridiction administrative[^5].
 
 # 5 Dispositions finales
 
@@ -262,7 +273,7 @@ Décrète:
 
 ###### Art. 26 Entrée en vigueur et referendum
 
-<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^4]
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^6]
 
 <sup>2</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
 
@@ -274,15 +285,31 @@ Décrète:
 |---|---|---|---|---|
 | 14.02.2008 | Acte | acte de base | 01.09.2008 | 2008_025 |
 | 07.09.2016 | Art. 14a | introduit | 01.08.2016 | 2016_112 |
+| 24.06.2025 | Art. 6 al. 1 | modifié | 19.08.2025 | 2025_047 |
+| 24.06.2025 | Art. 10 al. 1, c1) | introduit | 19.08.2025 | 2025_047 |
+| 24.06.2025 | Art. 10 al. 1, c2) | introduit | 19.08.2025 | 2025_047 |
+| 24.06.2025 | Art. 12 al. 1, b) | modifié | 19.08.2025 | 2025_047 |
+| 24.06.2025 | Art. 12 al. 3 | modifié | 19.08.2025 | 2025_047 |
+| 24.06.2025 | Art. 14a al. 1 | modifié | 19.08.2025 | 2025_047 |
+| 24.06.2025 | Art. 14b | introduit | 19.08.2025 | 2025_047 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.02.2008 | 01.09.2008 | 2008_025 |
+| Art. 6 al. 1 | modifié | 24.06.2025 | 19.08.2025 | 2025_047 |
+| Art. 10 al. 1, c1) | introduit | 24.06.2025 | 19.08.2025 | 2025_047 |
+| Art. 10 al. 1, c2) | introduit | 24.06.2025 | 19.08.2025 | 2025_047 |
+| Art. 12 al. 1, b) | modifié | 24.06.2025 | 19.08.2025 | 2025_047 |
+| Art. 12 al. 3 | modifié | 24.06.2025 | 19.08.2025 | 2025_047 |
 | Art. 14a | introduit | 07.09.2016 | 01.08.2016 | 2016_112 |
+| Art. 14a al. 1 | modifié | 24.06.2025 | 19.08.2025 | 2025_047 |
+| Art. 14b | introduit | 24.06.2025 | 19.08.2025 | 2025_047 |
 
 [^1]: Actuellement: Service des subsides de formation.
-[^2]: Actuellement: Direction de la formation et des affaires culturelles.
-[^3]: Actuellement: Service des subsides de formation.
-[^4]: Date d'entrée en vigueur: 1<sup>er</sup> septembre 2008 (ACE 08.04.2008).
+[^2]: Actuellement: Service des subsides de formation.
+[^3]: Actuellement: Direction de la formation et des affaires culturelles.
+[^4]: Actuellement: Service des subsides de formation.
+[^5]: RSF 150.1
+[^6]: Date d'entrée en vigueur: 1<sup>er</sup> septembre 2008 (ACE 08.04.2008).
