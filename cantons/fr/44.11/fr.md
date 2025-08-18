@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "fr"
-version: "2025-07-04"
-source: "https://www.lexfind.ch/tolv/254591/fr"
+version: "2025-08-19"
+source: "https://www.lexfind.ch/tolv/255209/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
 
 44.11
 Règlement sur les bourses et les prêts d'études (RBPE)
-du 08.07.2008 (version entrée en vigueur le 04.07.2025)
+du 08.07.2008 (version entrée en vigueur le 19.08.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 14 février 2008 sur les bourses et les prêts d'études (LBPE);
@@ -119,14 +119,23 @@ subside, ont leur domicile déterminant dans le canton si elles y ont élu domic
 ménage sont considérés comme une activité lucrative. Si elles sont de nationalité étrangère, elles doivent en outre être établies en Suisse (permis C) ou
 être titulaires d'une autorisation de séjour (permis B) depuis cinq ans au minimum. L'article 10 al. 1 let. d LBPE est réservé.
 5
-Les personnes réfugiées ou apatrides reconnues par la Suisse ont leur domicile déterminant dans le canton si elles y ont leur domicile civil; cette règle
-s'applique aux personnes réfugiées ou apatrides, dans la mesure où leur encadrement incombe au canton. L'alinéa 4 est réservé.
+Les personnes réfugiées ou apatrides reconnues par la Suisse, ainsi que les
+personnes au bénéfice d'une admission provisoire ou d'une protection provisoire titulaires d'un permis S, ont leur domicile déterminant dans le canton si
+elles y ont leur domicile civil; cette règle s'applique à ces personnes, dans la
+mesure où leur encadrement incombe au canton. L'alinéa 4 est réservé.
 6
 Une fois acquis, le domicile déterminant reste valable aussi longtemps qu'un
 nouveau domicile n'est pas constitué.
 7
 Lors d'un changement de domicile des parents durant l'année de formation,
 les subsides sont versés jusqu'à la fin de l'année de formation.
+
+3
+
+44.11
+
+Bourses et prêts d'études – R
+
 Art. 7
 Durée des subsides (art. 9 LBPE)
 1
@@ -134,15 +143,7 @@ Les subsides de formation sont versés sous forme de bourses pour la durée
 réglementaire de la formation concernée, prolongée de la manière suivante:
 a) pour une formation de niveau secondaire du deuxième degré, de deux
 semestres;
-3
-
-44.11
-
-Bourses et prêts d'études – R
-
-b)
-
-pour une formation de niveau tertiaire, de deux semestres jusqu'à l'obtention du master ou du diplôme;
+b) pour une formation de niveau tertiaire, de deux semestres jusqu'à l'obtention du master ou du diplôme;
 c) pour les formations de moins de deux ans, d'un semestre.
 2
 Pour les formations effectuées à temps partiel ou par modules, la durée d'octroi des bourses se limite à la durée minimale réglementaire, prolongée
@@ -181,13 +182,6 @@ La demande de bourse doit être présentée annuellement, à l'aide de la formul
 2
 Si une demande est présentée au cours du second semestre, la bourse n'est
 due que pour cette période de formation.
-3
-Aucune bourse n'est accordée lorsque la demande est déposée durant les
-deux mois précédant la fin des cours de l'année de formation ou de la formation elle-même.
-4
-La demande doit être accompagnée:
-a) de l'attestation d'immatriculation à la formation ou d'une copie du
-contrat d'apprentissage;
 
 4
 
@@ -195,18 +189,27 @@ contrat d'apprentissage;
 
 Bourses et prêts d'études – R
 
-b)
-
-de l'avis de taxation ordinaire de la personne en formation et, le cas
-échéant, de son conjoint ou sa conjointe ou de son ou sa partenaire enregistré-e, des parents et d'autres personnes légalement tenues à son entretien, pour la période fiscale qui précède l'année de formation. Si les
-parents sont séparés ou divorcés, les deux avis de taxation sont nécessaires;
+Aucune bourse n'est accordée lorsque la demande est déposée durant les
+deux mois précédant la fin des cours de l'année de formation ou de la formation elle-même.
+4
+La demande doit être accompagnée:
+a) de l'attestation d'immatriculation à la formation ou d'une copie du
+contrat d'apprentissage;
+b) de l'avis de taxation ordinaire de la personne en formation et, le cas
+échéant, de son conjoint ou sa conjointe, de son ou sa partenaire enregistré-e ou de son concubin ou de sa concubine avec enfant(s)
+commun(s), des parents et d'autres personnes légalement tenues à son
+entretien, pour la période fiscale qui précède l'année de formation. Si
+les parents sont séparés ou divorcés, les deux avis de taxation sont nécessaires;
 c) des derniers certificats de salaire et attestations de tout autre revenu de
-la personne en formation et de son conjoint ou sa conjointe ou de son
-ou sa partenaire enregistré-e;
+la personne en formation et de son conjoint ou sa conjointe, de son ou
+sa partenaire enregistré-e ou de son concubin ou de sa concubine avec
+enfant(s) commun(s);
 d) de l'attestation d'établissement ou de séjour en Suisse pour les personnes de nationalité étrangère.
 5
 Le Service des subsides de formation (ci-après: le Service) peut, en cas de
 besoin, exiger la présentation de documents complémentaires.
+3
+
 Art. 11
 Devoirs de la personne en formation (art. 14 LBPE)
 1
@@ -222,6 +225,13 @@ Décision (art. 20 LBPE)
 1
 Le Service décide de l'octroi des bourses et communique sa décision à la
 personne en formation ou à son représentant ou sa représentante légal-e.
+
+5
+
+44.11
+
+Bourses et prêts d'études – R
+
 Art. 13
 Versement de la bourse
 1
@@ -230,13 +240,6 @@ tranches. La première tranche est versée à la suite de la décision d'octroi,
 seconde sur présentation, dans le délai fixé dans la décision d'octroi, d'une
 pièce officielle attestant que la formation est régulièrement suivie. A défaut,
 le montant dû jusqu'à la fin de l'année de formation est annulé.
-
-5
-
-44.11
-
-Bourses et prêts d'études – R
-
 Art. 14
 Restitution (art. 15 LBPE)
 1
@@ -255,8 +258,10 @@ Art. 15
 1
 La bourse correspond, dans les limites des minima et maxima fixés à l'article 9, aux frais reconnus d'instruction et d'entretien de la personne en formation, diminués d'une participation minimale que l'on peut attendre de sa part
 et de la participation des parents, le cas échéant, de son conjoint ou sa
-conjointe ou de son ou sa partenaire enregistré-e et d'autres personnes légalement tenues à son entretien. Le calcul du manque identifié est établi à partir
-du budget de la famille et du budget de la personne en formation.
+conjointe, de son ou sa partenaire enregistré-e ou de son concubin ou de sa
+concubine avec enfant(s) commun(s), et d'autres personnes légalement tenues
+à son entretien. Le calcul du manque identifié est établi à partir du budget de
+la famille et du budget de la personne en formation.
 4.2
 
 Budget de la famille
@@ -271,17 +276,18 @@ budget commun est établi.
 3
 Si les parents ne sont pas mariés et ne vivent pas en ménage commun,
 vivent séparés ensuite d'une décision judiciaire, sont divorcés ou sont remariés, un budget séparé est établi pour chacun d'eux.
-4
-La participation financière des autres personnes légalement tenues à l'entretien de la personne en formation est retenue d'une manière appropriée.
-5
-Si l'un des parents est tenu de verser à la personne en formation une pension
-alimentaire fixée par décision judiciaire, aucun budget n'est établi pour le parent débiteur.
 
 6
 
 44.11
 
 Bourses et prêts d'études – R
+
+La participation financière des autres personnes légalement tenues à l'entretien de la personne en formation est retenue d'une manière appropriée.
+5
+Si l'un des parents est tenu de verser à la personne en formation une pension
+alimentaire fixée par décision judiciaire, aucun budget n'est établi pour le parent débiteur.
+4
 
 Art. 17
 Revenus
@@ -320,11 +326,6 @@ Les revenus des autres personnes (art. 16 al. 4) légalement tenues à l'entreti
 5
 Si l'avis de taxation n'est pas établi, les possibilités financières sont calculées sur la base des derniers certificats de salaires ou d'autres revenus et des
 attestations de fortune. Les résultats de la taxation définitive sont réservés.
-6
-Pour les parents ou les autres personnes légalement tenues à l'entretien de la
-personne en formation soumis à l'impôt à la source, le justificatif de l'impôt à
-la source de l'année qui précède l'année de formation sert de base pour le cal cul des possibilités financières. Les revenus bruts sont retenus à raison de
-70 %.
 
 7
 
@@ -332,6 +333,11 @@ la source de l'année qui précède l'année de formation sert de base pour le c
 
 Bourses et prêts d'études – R
 
+Pour les parents ou les autres personnes légalement tenues à l'entretien de la
+personne en formation soumis à l'impôt à la source, le justificatif de l'impôt à
+la source de l'année qui précède l'année de formation sert de base pour le cal cul des possibilités financières. Les revenus bruts sont retenus à raison de
+70 %.
+7
 Lorsqu'un changement majeur et durable survient dans la situation financière des parents ou des autres personnes légalement tenues à l'entretien de la
 personne en formation, les possibilités financières peuvent être calculées sur
 la base des revenus actuels. Le produit de la fortune est calculé sur la base de
@@ -348,7 +354,7 @@ Les revenus déterminant la participation financière des parents ou des
 autres personnes légalement tenues à l'entretien de la personne en formation
 peuvent être diminués d'un forfait jusqu'à 2000 francs par enfant en formation
 selon les disponibilités budgétaires de l'Etat et le nombre de bénéficiaires.
-7
+6
 
 Art. 18
 Fortune
@@ -370,11 +376,6 @@ Les frais d'entretien, dont les montants maximaux sont fixés dans l'annexe
 1, sont calculés conformément à l'ordonnance fixant les normes de calcul de
 l'aide matérielle de la loi sur l'aide sociale; ils peuvent être augmentés jusqu'à
 20 % selon les disponibilités budgétaires de l'Etat et le nombre de bénéficiaires.
-Art. 20
-Supplément d'intégration
-1
-Un supplément d'intégration, au sens de la législation sur l'aide sociale, de
-100 francs par mois est accordé sans condition à chaque membre de la famille.
 
 8
 
@@ -382,6 +383,11 @@ Un supplément d'intégration, au sens de la législation sur l'aide sociale, de
 
 Bourses et prêts d'études – R
 
+Art. 20
+Supplément d'intégration
+1
+Un supplément d'intégration, au sens de la législation sur l'aide sociale, de
+100 francs par mois est accordé sans condition à chaque membre de la famille.
 Art. 21
 Supplément monoparental d'intégration
 1
@@ -421,48 +427,40 @@ Budget de la personne en formation
 Art. 25
 Disposition générale
 1
-Le budget de la personne en formation (voir annexe 1) sert à déterminer sa
-situation financière, le cas échéant celle de son conjoint ou sa conjointe ou de
-son ou sa partenaire enregistré-e.
-Art. 26
-Revenus
-1
-Les revenus de la personne en formation comprennent:
-a) la participation financière des parents et des autres personnes légalement tenues à son entretien, conformément à l'article 24 al. 2;
-
+Le budget de la personne en formation (voir Annexe 1) sert à déterminer sa
+situation financière, le cas échéant celle de son conjoint ou sa conjointe, de
+son ou sa partenaire enregistré-e, ou de son concubin ou de sa concubine avec
+enfant(s) commun(s).
 9
 
 44.11
 
 Bourses et prêts d'études – R
 
-b)
-
-c)
-
-d)
-
-e)
-
-les éventuelles rentes et prestations d'assurances, avec une déduction de
+Art. 26
+Revenus
+1
+Les revenus de la personne en formation comprennent:
+a) la participation financière des parents et des autres personnes légalement tenues à son entretien, conformément à l'article 24 al. 2;
+b) les éventuelles rentes et prestations d'assurances, avec une déduction de
 10 %. Toutefois, si la personne en formation loge chez ses parents, ces
 montants sont ajoutés au revenu déterminant des parents;
-les éventuelles pensions alimentaires et prestations complémentaires.
+c) les éventuelles pensions alimentaires et prestations complémentaires.
 Toutefois, si la personne en formation loge chez ses parents, ces montants sont ajoutés au revenu déterminant des parents;
-une participation minimale de 2000 francs pour les personnes en formation secondaire du deuxième degré et de 3000 francs pour les personnes
+d) une participation minimale de 2000 francs pour les personnes en formation secondaire du deuxième degré et de 3000 francs pour les personnes
 en formation de degré tertiaire. En cas d'un revenu dépassant le double
 de la participation minimale, 65 % du montant excédentaire sont retenus et ajoutés à la participation minimale. La participation minimale
 exigible des personnes qui effectuent une formation à temps partiel ou
 par modules peut être adaptée;
-le cas échéant, les revenus bruts du conjoint ou de la conjointe ou du ou
-de la partenaire enregistré-e à raison de 70 %.
-
+e) le cas échéant, les revenus bruts du conjoint ou de la conjointe, du ou de
+la partenaire enregistré-e, ou du concubin ou de la concubine avec enfant(s) commun(s) à raison de 70 %.
 Art. 27
 Fortune
 1
 Les revenus pris en compte dans le budget de la personne en formation sont
-majorés de 10 % de la fortune imposable figurant sur l'avis de taxation de la
-période fiscale qui précède l'année de formation.
+majorés de 10 % de la fortune imposable figurant sur son avis de taxation de
+la période fiscale qui précède l'année de formation et, le cas échéant, sur celui
+de son concubin ou de sa concubine avec enfant(s) commun(s).
 2
 En l'absence d'avis de taxation, il est procédé conformément à l'article 17 al.
 5.
@@ -479,19 +477,19 @@ peut pas avoir son domicile chez ses parents pour des motifs impérieux.
 Constituent en particulier des motifs impérieux les déplacements de plus
 d'une heure entre le domicile des parents et le lieu de formation, la gestion
 d'un ménage incluant les enfants de la personne en formation ainsi qu'une situation familiale conflictuelle nécessitant la médiation d'une instance officielle.
-Art. 29
-Supplément d'intégration
-1
-Un supplément d'intégration, au sens de la législation sur l'aide sociale, de
-100 francs par mois et par personne est accordé si la personne en formation
-est mariée ou est en partenariat enregistré et/ou si elle a un ou des enfants à sa
-charge.
 10
 
 44.11
 
 Bourses et prêts d'études – R
 
+Art. 29
+Supplément d'intégration
+1
+Un supplément d'intégration, au sens de la législation sur l'aide sociale, de
+100 francs par mois et par personne est accordé si la personne en formation
+est mariée, est en partenariat enregistré ou en concubinage avec enfant(s)
+commun(s) et/ou si elle a un ou des enfants à sa charge.
 5
 
 Prêts
@@ -531,17 +529,16 @@ Par sa signature, la personne en formation atteste:
 a) que les indications fournies sont complètes et conformes à la vérité;
 b) avoir pris acte que toute modification de sa situation personnelle ou financière doit être communiquée au Service;
 c) s'engager à utiliser le prêt perçu dans le seul but de la formation envisagée.
-Art. 35
-Décision (art. 20 LBPE)
-1
-Le Service décide de l'octroi des prêts et communique sa décision à la per sonne en formation.
-
 11
 
 44.11
 
 Bourses et prêts d'études – R
 
+Art. 35
+Décision (art. 20 LBPE)
+1
+Le Service décide de l'octroi des prêts et communique sa décision à la per sonne en formation.
 Art. 36
 Versement du prêt
 1
@@ -584,9 +581,6 @@ b) la formation secondaire du deuxième degré;
 c) l'Université;
 d) les hautes écoles spécialisées;
 e) les services sociaux;
-f)
-le secteur privé;
-g) l'orientation professionnelle, universitaire et de carrière.
 
 12
 
@@ -594,10 +588,12 @@ g) l'orientation professionnelle, universitaire et de carrière.
 
 Bourses et prêts d'études – R
 
+f)
+le secteur privé;
+g) l'orientation professionnelle, universitaire et de carrière.
+3
 Le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice, ou la personne désignée en tant que représentante, peut assister aux séances avec voix
 consultative.
-3
-
 Art. 40
 Séances
 1
@@ -638,12 +634,18 @@ Entrée en vigueur
 1
 Le présent règlement entre en vigueur le 1er septembre 2008.
 
+13
+
+44.11
+
+Bourses et prêts d'études – R
+
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
 
 Frais maximaux reconnus pour le calcul de la bourse
 
-13
+14
 
 44.11
 
@@ -668,6 +670,14 @@ Elément touché
 04.07.2025
 04.07.2025
 04.07.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
 
 Acte
 Art. 17
@@ -684,6 +694,14 @@ Art. 17 al. 4
 Art. 17 al. 6
 Art. 26 al. 1, e)
 Annexe 1
+Art. 6 al. 5
+Art. 10 al. 4, b)
+Art. 10 al. 4, c)
+Art. 15 al. 1
+Art. 25 al. 1
+Art. 26 al. 1, e)
+Art. 27 al. 1
+Art. 29 al. 1
 
 Type de
 modification
@@ -702,6 +720,14 @@ modifié
 modifié
 modifié
 contenu modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -720,6 +746,14 @@ vigueur
 04.07.2025
 04.07.2025
 04.07.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
+19.08.2025
 
 Source (ROF depuis 2002)
 
@@ -728,17 +762,20 @@ vigueur
 01.09.2008
 01.09.2013
 01.01.2013
+19.08.2025
 01.09.2011
+19.08.2025
+19.08.2025
 01.01.2013
 01.01.2013
+19.08.2025
 01.09.2009
 01.09.2016
 04.07.2025
 04.07.2025
 01.09.2016
+19.08.2025
 01.09.2013
-04.07.2025
-01.01.2013
 04.07.2025
 
 Source (ROF depuis 2002)
@@ -758,24 +795,35 @@ Source (ROF depuis 2002)
 2025_054
 2025_054
 2025_054
+2025_061
+2025_061
+2025_061
+2025_061
+2025_061
+2025_061
+2025_061
+2025_061
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 5
 Art. 6
+Art. 6 al. 5
 Art. 9
+Art. 10 al. 4, b)
+Art. 10 al. 4, c)
 Art. 11
 Art. 12
+Art. 15 al. 1
 Art. 17
 Art. 17
 Art. 17 al. 4
 Art. 17 al. 6
 Art. 18
+Art. 25 al. 1
 Art. 26
 Art. 26 al. 1, e)
-Art. 31
-Annexe 1
 
 Type de
 modification
@@ -789,6 +837,68 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Adoption
+08.07.2008
+01.07.2013
+18.12.2012
+19.08.2025
+17.05.2011
+19.08.2025
+19.08.2025
+18.12.2012
+18.12.2012
+19.08.2025
+15.07.2009
+12.09.2016
+04.07.2025
+04.07.2025
+12.09.2016
+19.08.2025
+01.07.2013
+04.07.2025
+
+15
+
+2008_086
+2013_048
+2012_129
+2025_061
+2011_044
+2025_061
+2025_061
+2012_129
+2012_129
+2025_061
+2009_081
+2016_109
+2025_054
+2025_054
+2016_109
+2025_061
+2013_048
+2025_054
+
+44.11
+
+Bourses et prêts d'études – R
+Elément touché
+Art. 26 al. 1, e)
+Art. 27 al. 1
+Art. 29 al. 1
+Art. 31
+Annexe 1
+
+Type de
+modification
 modifié
 modifié
 modifié
@@ -796,37 +906,26 @@ modifié
 contenu modifié
 
 Adoption
-08.07.2008
-01.07.2013
-18.12.2012
-17.05.2011
-18.12.2012
-18.12.2012
-15.07.2009
-12.09.2016
-04.07.2025
-04.07.2025
-12.09.2016
-01.07.2013
-04.07.2025
+19.08.2025
+19.08.2025
+19.08.2025
 18.12.2012
 04.07.2025
 
-14
+16
 
-2008_086
-2013_048
-2012_129
-2011_044
-2012_129
-2012_129
-2009_081
-2016_109
-2025_054
-2025_054
-2016_109
-2013_048
-2025_054
+Entrée en
+vigueur
+19.08.2025
+19.08.2025
+19.08.2025
+01.01.2013
+04.07.2025
+
+Source (ROF depuis 2002)
+2025_061
+2025_061
+2025_061
 2012_129
 2025_054
 
