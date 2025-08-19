@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Ordinanza del 12 agosto 2015 che istituisce provvedimenti nei confronti della Repubblica del Sudan del Sud"
 lang: "it"
-version: "2024-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20240628/it/xml/fedlex-data-admin-ch-eli-cc-2015-532-20240628-it-xml-2.xml"
+version: "2025-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20250820/it/xml/fedlex-data-admin-ch-eli-cc-2015-532-20250820-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>della Repubblica del Sudan del Sud
 
-del 12 agosto 2015 (Stato 28 giugno 2024)
+del 12 agosto 2015 (Stato 20 agosto 2025)
 
 Il Consiglio federale svizzero,
 
@@ -161,7 +161,10 @@ Allegato 1
 
 # Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^22]
 
-Nota bene1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio di sicurezza delle Nazioni Unite[^23].2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo alla loro comunicazione da parte delle Nazioni Unite[^24].
+Nota bene
+
+- 1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio di sicurezza delle Nazioni Unite[^23].
+- 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo alla loro comunicazione da parte delle Nazioni Unite[^24].
 
 Allegato 2
 
@@ -170,27 +173,27 @@ Allegato 2
 # Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^25]
 
 [^1]: RS 946.231
-[^2]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 14 dic. 2018 (RU 2018 4557).
-[^3]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 14 dic. 2018 (RU 2018 4557).
-[^4]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 14 dic. 2018 (RU 2018 4557).
-[^5]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 14 dic. 2018 (RU 2018 4557).
+[^2]: Nuovo testo giusta la cifra I dell’O del 30 nov. 2018, in vigore dal 14 dic. 2018 (RU 2018 4557).
+[^3]: Nuovo testo giusta la cifra I dell’O del 30 nov. 2018, in vigore dal 14 dic. 2018 (RU 2018 4557).
+[^4]: Nuovo testo giusta la cifra I dell’O del 30 nov. 2018, in vigore dal 14 dic. 2018 (RU 2018 4557).
+[^5]: Introdotto dalla cifra I dell’O del 30 nov. 2018, in vigore dal 14 dic. 2018 (RU 2018 4557).
 [^6]: RS 946.202
 [^7]: RS 514.51
-[^8]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^9]: Nuovo testo giusta il n. I 13 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^10]: Nuovo testo giusta il n. I 13 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^11]: Introdotto dal n. I 13 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^8]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^9]: Nuovo testo giusta la cifra I 13 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^10]: Nuovo testo giusta la cifra I 13 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^11]: Introdotto dalla cifra I 13 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^12]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^13]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^14]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^13]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^14]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
 [^15]: I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono disponibili all’indirizzo: www.un.org/fr > Etat de droit > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
-[^16]: Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^16]: Introdotto dalla cifra I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
 [^17]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^18]: N. 11 della correzione del 15 mar. 2024 (RU 2024 107).
-[^19]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^20]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^21]: Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^19]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^20]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^21]: Introdotto dalla cifra I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
 [^22]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/26 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^23]: Le liste sono consultabili al seguente indirizzo Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > South Sudan Sanctions Committee > Sanctions List Materials.
 [^24]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^25]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/320 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^25]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/516 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
