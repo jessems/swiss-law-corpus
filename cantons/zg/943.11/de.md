@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "943.11"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 lang: "de"
-version: "2025-02-21"
-source: "https://bgs.zg.ch/api/de/texts_of_law/943.11/versions/2679/show_as_json"
+version: "2025-08-22"
+source: "https://bgs.zg.ch/api/de/texts_of_law/943.11/versions/2725/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19868"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern \*
 
 (Gastgewerbegesetz, GGG)
 
-Vom 25. Januar 1996 (Stand 21. Februar 2025)
+Vom 25. Januar 1996 (Stand 22. August 2025)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -201,6 +201,8 @@ beschliesst:
 
 <sup>3</sup> Bei Betrieben wird die Abgabe jährlich bezogen, bei Anlässen mit der Bewilligungserteilung.
 
+<sup>4</sup> Für die Erteilung einer Bewilligung zur Abgabe alkoholhaltiger Getränke an Veranstaltungen werden keine Gebühren erhoben. \*
+
 # 7. Verwaltungsmassnahmen
 
 ###### § 25 Massnahmen
@@ -288,6 +290,7 @@ GS 25, 229
 | 28.11.2024 | 21.02.2025 | Ingress | geändert | GS 2025/006 |
 | 28.11.2024 | 21.02.2025 | § 3 Abs. 2, c) | aufgehoben | GS 2025/006 |
 | 28.11.2024 | 21.02.2025 | § 3 Abs. 2, d) | geändert | GS 2025/006 |
+| 05.06.2025 | 22.08.2025 | § 24 Abs. 4 | eingefügt | GS 2025/033 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -306,6 +309,7 @@ GS 25, 229
 | § 8 Abs. 4 | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
 | § 10a | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
 | § 16 Abs. 2 | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
+| § 24 Abs. 4 | 05.06.2025 | 22.08.2025 | eingefügt | GS 2025/033 |
 | § 25 Abs. 1 | 27.01.2022 | 09.04.2022 | geändert | GS 2022/021 |
 | § 25 Abs. 1, a) | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
 | § 25 Abs. 1, b) | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
