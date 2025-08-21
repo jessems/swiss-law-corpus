@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.31"
 title: "Ruhetags- und Ladenöffnungsgesetz"
 lang: "de"
-version: "2008-05-10"
-source: "https://bgs.zg.ch/api/de/texts_of_law/942.31/versions/321/show_as_json"
+version: "2025-08-22"
+source: "https://bgs.zg.ch/api/de/texts_of_law/942.31/versions/2724/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20523"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Ruhetags- und Ladenöffnungsgesetz
 
-Vom 28. August 2003 (Stand 10. Mai 2008)
+Vom 28. August 2003 (Stand 22. August 2025)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1] und in Vollziehung des Bundesgesetzes vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz)[^2],
+gestützt auf § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1] und in Vollziehung des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964[^2], \*
 
 beschliesst:
 
@@ -60,7 +60,8 @@ beschliesst:
 - o) Warenverkauf an Märkten;
 - p) temporäre Ausstellungen mit Verkauf der ausgestellten Waren;
 - q) Verkauf von Esswaren, Getränken, Spielwaren, Festartikeln, Souvenirs und dergleichen im Zusammenhang mit Fest-, Kultur- und Sportanlässen sowie ähnlichen Veranstaltungen auf den Plätzen und in den Räumlichkeiten, wo die Veranstaltungen stattfinden;
-- r) \* Take-away-Betriebe.
+- r) \* Take-away-Betriebe;
+- s) \* Warenselbstbedienungsgeschäfte ohne Verkaufspersonal und Verkaufslokale des Detailhandels, die ausserhalb der Ladenöffnungszeiten kein Verkaufspersonal beschäftigen, je mit einer maximalen Verkaufsfläche von 100 m².
 
 <sup>3</sup> Der Regierungsrat kann weitere Verkaufslokale Abs. 2 unterstellen, sofern für breite Bevölkerungskreise ein Bedürfnis besteht.
 
@@ -107,13 +108,19 @@ GS 27, 847
 | 28.02.2008 | 10.05.2008 | § 4 Abs. 1 | geändert | GS 29, 723 |
 | 28.02.2008 | 10.05.2008 | § 4 Abs. 2 | geändert | GS 29, 723 |
 | 28.02.2008 | 10.05.2008 | § 5 Abs. 2 | geändert | GS 29, 723 |
+| 05.06.2025 | 22.08.2025 | Ingress | geändert | GS 2025/032 |
+| 05.06.2025 | 22.08.2025 | § 3 Abs. 2, r) | geändert | GS 2025/032 |
+| 05.06.2025 | 22.08.2025 | § 3 Abs. 2, s) | eingefügt | GS 2025/032 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.08.2003 | 01.01.2004 | Erstfassung | GS 27, 847 |
+| Ingress | 05.06.2025 | 22.08.2025 | geändert | GS 2025/032 |
 | § 3 Abs. 2, r) | 21.08.2007 | 25.08.2007 | eingefügt | GS 29, 315 |
+| § 3 Abs. 2, r) | 05.06.2025 | 22.08.2025 | geändert | GS 2025/032 |
+| § 3 Abs. 2, s) | 05.06.2025 | 22.08.2025 | eingefügt | GS 2025/032 |
 | § 4 Abs. 1 | 28.02.2008 | 10.05.2008 | geändert | GS 29, 723 |
 | § 4 Abs. 2 | 28.02.2008 | 10.05.2008 | geändert | GS 29, 723 |
 | § 5 Abs. 2 | 28.02.2008 | 10.05.2008 | geändert | GS 29, 723 |
