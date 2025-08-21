@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "641.1"
 title: "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/2038/show_as_json"
+version: "2025-08-22"
+source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/2726/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20564"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen
 
 (Verwaltungsgebührentarif)
 
-Vom 11. März 1974 (Stand 1. Januar 2020)
+Vom 11. März 1974 (Stand 22. August 2025)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Abs. 1 Bst. e der Kantonsverfassung[^1] und in Ausführung von § 19 und § 79 des Einführungsgesetzes zum ZGB vom 17. August 1911[^2], \*
+gestützt auf § 41 Abs. 1 Bst. e der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1], \*
 
-beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltungs- und Zivilsachen:[^3]
+beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltungs- und Zivilsachen:[^2]
 
 ###### § 1 A. Entscheide des Regierungsrates
 
@@ -39,8 +39,8 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 
 <sup>1</sup>
 
-- 8. \* Ausstellung eines Lehrerpatentes: 65
-- 9. \* Ausstellung von Diplomen und Maturitätsausweisen an Schülerinnen und Schüler privater Schulen: 65
+- 8. \* …
+- 9. \* …
 - 10. \* Abschriften von Diplomen, Zeugnissen und Ausweisen: 30
 
 ###### § 3 \* C. Amtshandlungen im Gesundheitswesen
@@ -74,17 +74,17 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 - 28. \* Beglaubigung der Unterschrift von Mitarbeiterinnen und Mitarbeitern sowie Urkundspersonen: 20
 - 28.<sup>bis</sup> \* Apostille: 30
 - 29. \* Erstellung von Protokollauszügen und Abschriften einschliesslich Beglaubigung: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
-- 30. \* Erstellung von Fotokopien und Computerausdrucken, davon ausgenommen sind Ausdrucke wie Rechnungen, Bewilligungen usw., die ohnehin anfallen:
-  -  A4-Seite s/w: 20 Rappen (einseitig) bzw. 30 Rappen (doppelseitig)
-  -  A3-Seite s/w: 50 Rappen (einseitig) bzw. 80 Rappen (doppelseitig)
-  -  A4-Seite in Farbe: 1 (einseitig) bzw. 1.50 (doppelseitig)
-  -  A3-Seite in Farbe: 2 (einseitig) bzw. 3 (doppelseitig)
+- 30. \* Erstellung von Fotokopien, Computerausdrucken, Scans und Ähnlichem im Rahmen einer Amtshandlung, mit Auftragsaufwand über eine ¼ Stunde: 80 pro Stunde (Kostenberechnung auf angefangene ¼ Stunde genau)
+  -  …
+  -  …
+  -  …
+  -  …
 - 31. \* Beglaubigung von vorgelegten Protokollauszügen, Abschriften und Photokopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 - 32. \* Zeugnisse und Bescheinigungen aller Art: 25 bis 50
 - 33. \* …
 - 34. \* …
 - 35. \* …
-- 36. \* Persönlicher Steuerausweis: 10
+- 36. \* …
 - 37. \* Prüfung der Jahresrechnung von Stiftungen pro Jahr: 55 bis 450
 - 38. \* Andere Verwaltungsentscheide, Bewilligungen, Genehmigungen, Kontrollen und Dienstleistungen aller Art: 55 bis 10 000, wobei nur bei Bauvorhaben Privater der 10 Stunden übersteigende Aufwand mit einem Stundenansatz von 150 Franken in Rechnung gestellt werden kann.
 - 38.<sup>bis</sup> \* Aufschaltung einer privaten Sicherheitseinrichtung zur direkten Alarmierung der Polizei: 2 100 bis 10 200
@@ -98,8 +98,8 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 
 - 38.1. Benutzungsberatung im Lesesaal und archivische Fachbetreuung über 1/2 Stunde, pro Stunde: 80
 - 38.2. Ausdrucke ab Mikrofilm in Selbstbedienung im Lesesaal ab 11. Stück/Tag, für jede Kopie A4 und A3: 1
-- 38.3. Fotokopien durch Kundendienst bis A3 s/w: 2
-- 38.4. Fotokopien durch Kundendienst bis A3 farbig: 4
+- 38.3. \* Erstellung von Fotokopien, Computerausdrucken, Scans und Ähnlichem im Rahmen einer Amtshandlung, mit Auftragsaufwand über eine ¼ Stunde: 80 pro Stunde (Kostenberechnung auf angefangene ¼ Stunde genau)
+- 38.4. \* …
 - 38.5. Digitalisierungsarbeiten, Führungen, Transkriptionen, erstreckte Öffnungszeiten für Einzelbenutzer/innen (soweit Kapazitäten vorhanden sind) pro Stunde und beteiligte/n Archivmitarbeitende/n: 80
 - 38.6. Historische und archivische Fachauskünfte, die mit Recherchen verbunden sind mit Aufwand über 1/2 Stunde, pro Stunde: 80
 - 38.7. Bestätigungen (Zeugnisse, Schulnachweise) pro bestätigtes Dokument: 20
@@ -125,7 +125,7 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 - 39. \* …
 - 40. \* Aufsicht über Fideikommisse und Stiftungen sowie die Prüfung der Stiftungsrechnungen, soweit die Stiftungen nicht Bestandteil des Gemeindevermögens sind (Art. 84 ZGB), pro Jahr: 55 bis 450
 - 41. \* …
-- 42. \* Niederlassungs- oder Aufenthaltsbewilligung: 30
+- 42. \* …
 - 43. \* …
 - 44. \* …
 - 45. \* …
@@ -169,26 +169,26 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 - 68. \* Beglaubigung einer Unterschrift: 20
 - 68.<sup>bis</sup> \* Beglaubigung einer Firma bei Einzelunterschrift: 25 bis 50, bei Kollektivunterschrift: 30 bis 50
 - 69. \* Beglaubigung eines Protokollauszuges, einer Abschrift oder von Kopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
-- 70. \* Erstellung von Fotokopien und Computerausdrucken, davon ausgenommen sind Ausdrucke wie Rechnungen, Bewilligungen usw., die ohnehin anfallen:
-  -  A4-Seite s/w: 20 Rappen (einseitig) bzw. 30 Rappen (doppelseitig)
-  -  A3-Seite s/w: 50 Rappen (einseitig) bzw. 80 Rappen (doppelseitig)
-  -  A4-Seite in Farbe: 1 (einseitig) bzw. 1.50 (doppelseitig)
-  -  A3-Seite in Farbe: 2 (einseitig) bzw. 3 (doppelseitig)
+- 70. \* Erstellung von Fotokopien, Computerausdrucken, Scans und Ähnlichem im Rahmen einer Amtshandlung, mit Auftragsaufwand über eine ¼ Stunde: 80 pro Stunde (Kostenberechnung auf angefangene ¼ Stunde genau)
+  -  …
+  -  …
+  -  …
+  -  …
 - 71. \* …
-- 72. \* Lebensschein: 10
-- 73. \* Niederlassungs-, Aufenthaltbestätigung, Handlungsfähigkeitszeugnis: 20
+- 72. \* …
+- 73. \* …
 - 74. \* Zeugnisse und Bescheinigungen aller Art: 30 bis 240
 - 75. \* Amtliche Bekanntmachungen: 20 bis 55
 - 76. \* Aufnahme eines Wechselprotestes: 50 bis 500
 - 76.<sup>bis</sup> \* Wissenserklärungen (z.B. Eidesstattliche Erklärungen): 100 bis 4000
 - 77. \* Auskünfte an Drittpersonen: 7 bis 30
 - 78. \* Nachsenden der Ausweisschriften: 20
-- 79. \* Heimatschein: 30
-- 80. \* Heimatausweis: 20
+- 79. \* …
+- 80. \* …
 - 81. \* …
-- 82. \* Bürgerrechtsbestätigung: 20
-- 83. ...[^4]
-- 84. ...[^5]
+- 82. \* …
+- 83. ...[^3]
+- 84. ...[^4]
 
 ###### § 9 J. Öffentliche Beurkundungen
 
@@ -290,7 +290,7 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 - 118. Der Regierungsrat ist befugt, die vorstehenden Gebühren periodisch der ausgewiesenen Teuerung anzupassen.
 - 119. Dieser Tarif tritt auf den 1. April 1974 in Kraft.
 
-<sup>2</sup> Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 28. Dezember 1959[^6] und alle weitern damit im Widerspruch stehenden Vorschriften werden damit aufgehoben.
+<sup>2</sup> Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 28. Dezember 1959[^5] und alle weitern damit im Widerspruch stehenden Vorschriften werden damit aufgehoben.
 
 GS 20, 403
 
@@ -509,6 +509,28 @@ GS 20, 403
 | 11.04.2019 | 01.09.2019 | Ingress | geändert | GS 2019/046 |
 | 11.04.2019 | 01.09.2019 | § 5 | Titel geändert | GS 2019/046 |
 | 11.04.2019 | 01.09.2019 | § 5 Abs. 1, 40. | geändert | GS 2019/046 |
+| 05.06.2025 | 22.08.2025 | Ingress | geändert | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 2 Abs. 1, 8. | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 2 Abs. 1, 9. | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 4 Abs. 1, 30. | geändert | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 4 Abs. 1, 30., a) | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 4 Abs. 1, 30., b) | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 4 Abs. 1, 30., c) | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 4 Abs. 1, 30., d) | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 4 Abs. 1, 36. | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 4a Abs. 1, 38.3. | geändert | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 4a Abs. 1, 38.4. | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 5 Abs. 1, 42. | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 8 Abs. 1, 70. | geändert | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 8 Abs. 1, 70., a) | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 8 Abs. 1, 70., b) | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 8 Abs. 1, 70., c) | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 8 Abs. 1, 70., d) | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 8 Abs. 1, 72. | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 8 Abs. 1, 73. | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 8 Abs. 1, 79. | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 8 Abs. 1, 80. | aufgehoben | GS 2025/033 |
+| 05.06.2025 | 22.08.2025 | § 8 Abs. 1, 82. | aufgehoben | GS 2025/033 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -518,6 +540,7 @@ GS 20, 403
 | Ingress | 31.08.2017 | 01.01.2018 | geändert | GS 2017/058 |
 | Ingress | 30.08.2018 | 01.01.2019 | geändert | GS 2018/051 |
 | Ingress | 11.04.2019 | 01.09.2019 | geändert | GS 2019/046 |
+| Ingress | 05.06.2025 | 22.08.2025 | geändert | GS 2025/033 |
 | § 1 Abs. 1, 1. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 1 Abs. 1, 2. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 1 Abs. 1, 3. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
@@ -528,8 +551,10 @@ GS 20, 403
 | § 1 Abs. 1, 7. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 2 | 30.08.2018 | 01.01.2019 | Titel geändert | GS 2018/051 |
 | § 2 Abs. 1, 8. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 2 Abs. 1, 8. | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 2 Abs. 1, 9. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 2 Abs. 1, 9. | 30.08.2018 | 01.01.2019 | geändert | GS 2018/051 |
+| § 2 Abs. 1, 9. | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 2 Abs. 1, 10. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 2 Abs. 1, 10. | 30.08.2018 | 01.01.2019 | geändert | GS 2018/051 |
 | § 3 | 30.08.2001 | 17.11.2001 | totalrevidiert | GS 27, 229 |
@@ -568,10 +593,15 @@ GS 20, 403
 | § 4 Abs. 1, 28.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 4 Abs. 1, 29. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 4 Abs. 1, 30. | 30.08.2018 | 01.01.2019 | geändert | GS 2018/051 |
+| § 4 Abs. 1, 30. | 05.06.2025 | 22.08.2025 | geändert | GS 2025/033 |
 | § 4 Abs. 1, 30., a) | 30.08.2018 | 01.01.2019 | eingefügt | GS 2018/051 |
+| § 4 Abs. 1, 30., a) | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 4 Abs. 1, 30., b) | 30.08.2018 | 01.01.2019 | eingefügt | GS 2018/051 |
+| § 4 Abs. 1, 30., b) | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 4 Abs. 1, 30., c) | 30.08.2018 | 01.01.2019 | eingefügt | GS 2018/051 |
+| § 4 Abs. 1, 30., c) | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 4 Abs. 1, 30., d) | 30.08.2018 | 01.01.2019 | eingefügt | GS 2018/051 |
+| § 4 Abs. 1, 30., d) | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 4 Abs. 1, 31. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 4 Abs. 1, 32. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 33. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
@@ -581,6 +611,7 @@ GS 20, 403
 | § 4 Abs. 1, 35. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 35. | 30.08.2018 | 01.01.2019 | aufgehoben | GS 2018/051 |
 | § 4 Abs. 1, 36. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 4 Abs. 1, 36. | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 4 Abs. 1, 37. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 38. | 25.01.1996 | 01.07.1996 | geändert | GS 25, 229 |
 | § 4 Abs. 1, 38. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
@@ -593,6 +624,8 @@ GS 20, 403
 | § 4 Abs. 1, 38.<sup>quater</sup> | 30.08.2018 | 01.01.2019 | aufgehoben | GS 2018/051 |
 | § 4 Abs. 1, 38.<sup>quinquies</sup> | 30.09.2010 | 01.01.2011 | eingefügt | GS 30, 755 |
 | § 4a | 31.08.2017 | 01.01.2018 | eingefügt | GS 2017/058 |
+| § 4a Abs. 1, 38.3. | 05.06.2025 | 22.08.2025 | geändert | GS 2025/033 |
+| § 4a Abs. 1, 38.4. | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 5 | 11.04.2019 | 01.09.2019 | Titel geändert | GS 2019/046 |
 | § 5 Abs. 1, 39. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 5 Abs. 1, 40. | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
@@ -600,6 +633,7 @@ GS 20, 403
 | § 5 Abs. 1, 40. | 11.04.2019 | 01.09.2019 | geändert | GS 2019/046 |
 | § 5 Abs. 1, 41. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 5 Abs. 1, 42. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 42. | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 5 Abs. 1, 43. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 5 Abs. 1, 43. | 30.08.2018 | 01.01.2019 | aufgehoben | GS 2018/051 |
 | § 5 Abs. 1, 44. | 25.01.1996 | 01.07.1996 | aufgehoben | GS 25, 229 |
@@ -634,15 +668,22 @@ GS 20, 403
 | § 8 Abs. 1, 68.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
 | § 8 Abs. 1, 69. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 8 Abs. 1, 70. | 30.08.2018 | 01.01.2019 | geändert | GS 2018/051 |
+| § 8 Abs. 1, 70. | 05.06.2025 | 22.08.2025 | geändert | GS 2025/033 |
 | § 8 Abs. 1, 70., a) | 30.08.2018 | 01.01.2019 | eingefügt | GS 2018/051 |
+| § 8 Abs. 1, 70., a) | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 8 Abs. 1, 70., b) | 30.08.2018 | 01.01.2019 | eingefügt | GS 2018/051 |
+| § 8 Abs. 1, 70., b) | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 8 Abs. 1, 70., c) | 30.08.2018 | 01.01.2019 | eingefügt | GS 2018/051 |
+| § 8 Abs. 1, 70., c) | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 8 Abs. 1, 70., d) | 30.08.2018 | 01.01.2019 | eingefügt | GS 2018/051 |
+| § 8 Abs. 1, 70., d) | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 8 Abs. 1, 71. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 8 Abs. 1, 71. | 30.08.2018 | 01.01.2019 | aufgehoben | GS 2018/051 |
 | § 8 Abs. 1, 72. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 8 Abs. 1, 72. | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 8 Abs. 1, 73. | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
 | § 8 Abs. 1, 73. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 8 Abs. 1, 73. | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 8 Abs. 1, 74. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 8 Abs. 1, 75. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 8 Abs. 1, 76. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
@@ -650,10 +691,13 @@ GS 20, 403
 | § 8 Abs. 1, 77. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 8 Abs. 1, 78. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 8 Abs. 1, 79. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 8 Abs. 1, 79. | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 8 Abs. 1, 80. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 8 Abs. 1, 80. | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 8 Abs. 1, 81. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 8 Abs. 1, 81. | 30.08.2018 | 01.01.2019 | aufgehoben | GS 2018/051 |
 | § 8 Abs. 1, 82. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 8 Abs. 1, 82. | 05.06.2025 | 22.08.2025 | aufgehoben | GS 2025/033 |
 | § 9 Abs. 1, 85. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 9 Abs. 1, 86. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 9 Abs. 1, 86.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
@@ -727,8 +771,7 @@ GS 20, 403
 | § 13 Abs. 1, 116., l) | 25.08.2016 | 01.01.2017 | eingefügt | GS 2016/045 |
 
 [^1]: BGS 111.1
-[^2]: BGS 211.1; § 19 EG ZGB ist heute aufgehoben.
-[^3]: Teuerungsbedingte Anpassung vom 1. Dezember 2015 (GS 2015/060); in Kraft am 1. Januar 2016.
+[^2]: Teuerungsbedingte Anpassung vom 1. Dezember 2015 (GS 2015/060); in Kraft am 1. Januar 2016.
+[^3]: Aufgehoben durch Bundesrecht zu den Ausweisschriften.
 [^4]: Aufgehoben durch Bundesrecht zu den Ausweisschriften.
-[^5]: Aufgehoben durch Bundesrecht zu den Ausweisschriften.
-[^6]: GS 17, 581
+[^5]: GS 17, 581
