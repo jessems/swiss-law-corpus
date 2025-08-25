@@ -4,14 +4,14 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Convenzione europea del 27 gennaio 1977 per la repressione del terrorismo"
 lang: "it"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20220316/it/xml/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20220316-it-xml-2.xml"
+version: "2025-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20250826/it/xml/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20250826-it-xml.xml"
 format: "akn"
 ---
 
 0.353.3
 
-RU **1983** 1041; FF **1982** II 1
+<sup></sup>RU **1983** 1041; FF **1982** II 1
 
 Traduzione
 
@@ -19,7 +19,7 @@ Convenzione europea<br>per la repressione del terrorismo
 
 Conclusa a Strasburgo il 27 gennaio 1977<br>Approvata dall’Assemblea federale il 14 dicembre 1982[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1983<br>Entrata in vigore per la Svizzera il 20 agosto 1983
 
-(Stato 16 marzo 2022)
+(Stato 26 agosto 2025)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 
@@ -153,11 +153,12 @@ Fatto a Strasburgo, questo 27° giorno di gennaio 1977, nelle lingue inglese e f
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 16 marzo 2022
+Campo d’applicazione il 26 agosto 2025
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 21 settembre | 2000 | 22 dicembre | 2000 |
+| Andorra | 18 ottobre | 2022 | 19 gennaio | 2023 |
 | Armenia | 23 marzo | 2004 | 24 giugno | 2004 |
 | Austria | 11 agosto | 1977 | 4 agosto | 1978 |
 | Azerbaigian<sup>*</sup> | 11 febbraio | 2004 | 12 maggio | 2004 |
@@ -189,7 +190,8 @@ Campo d’applicazione il 16 marzo 2022
 | Norvegia | 10 gennaio | 1980 | 11 aprile | 1980 |
 | Paesi Bassi<sup>*</sup> | 18 aprile | 1985 | 19 luglio | 1985 |
 | Aruba | 10 febbraio | 2006 | 10 febbraio | 2006 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| Curaçao<sup>*</sup> | 8 dicembre | 2023 | 8 dicembre | 2023 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Polonia | 30 gennaio | 1996 | 1° maggio | 1996 |
 | Portogallo<sup>*</sup> | 14 dicembre | 1981 | 15 marzo | 1982 |
 | Regno Unito<sup>*</sup> | 24 luglio | 1978 | 25 ottobre | 1978 |
@@ -208,11 +210,7 @@ Campo d’applicazione il 16 marzo 2022
 | Turchia | 19 maggio | 1981 | 20 agosto | 1981 |
 | Ucraina | 13 marzo | 2002 | 14 giugno | 2002 |
 | Ucraina* | 13 marzo | 2002 | 14 giugno | 2002 |
-| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Data del deposito dello strumento di ratificazione della Repubblica federativa ceca e slovacca. |  |  |  |  |
-| [tab] |  |  |  |  |
-
-- [tab]
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: www.coe.int > Italiano > Chi siamo > Ufficio Trattati > Lista completa o ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Data del deposito dello strumento di ratificazione della Repubblica federativa ceca e slovacca. |  |  |  |  |
 
 [^1]: RU 1983 1040
 [^2]: RS 0.748.710.2
