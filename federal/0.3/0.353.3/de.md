@@ -4,8 +4,8 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Europäisches Übereinkommen vom 27. Januar 1977 zur Bekämpfung des Terrorismus"
 lang: "de"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20220316/de/xml/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20220316-de-xml-2.xml"
+version: "2025-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20250826/de/xml/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20250826-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Europäisches Übereinkommen <br>zur Bekämpfung des Terrorismus
 
 Abgeschlossen in Strassburg am 27. Januar 1977 <br>Von der Bundesversammlung genehmigt am 14. Dezember 1982[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1983 <br>In Kraft getreten für die Schweiz am 20. August 1983
 
-(Stand am 16. März 2022)
+(Stand am 26. August 2025)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
 
@@ -138,7 +138,7 @@ Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates
 
 - a. jede Unterzeichnung;
 - b. jede Hinterlegung einer Ratifikations‑, Annahme‑ oder Genehmigungsurkunde;
-- c. jeden Zeitpunkt des Inkrafttretens dieses Übereinkommens nach seinem Artikel 11 ;
+- c. jeden Zeitpunkt des Inkrafttretens dieses Übereinkommens nach seinem Artikel 11;
 - d. jede nach Artikel 12 eingegangene Erklärung oder Notifikation,
 - e. jeden nach Artikel 13 Absatz 1 gemachten Vorbehalt;
 - f. jede Zurücknahme eines Vorbehalts nach Artikel 13 Absatz 2;
@@ -151,11 +151,12 @@ Geschehen zu Strassburg am 27. Januar 1977 in englischer und französischer Spra
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 16. März 2022
+Geltungsbereich am 26. August 2025
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 21. September | 2000 | 22. Dezember | 2000 |
+| Andorra | 18. Oktober | 2022 | 19. Januar | 2023 |
 | Armenien | 23. März | 2004 | 24. Juni | 2004 |
 | Aserbaidschan* | 11. Februar | 2004 | 12. Mai | 2004 |
 | Belgien* ** | 31. Oktober | 1985 | 1. Februar | 1986 |
@@ -182,6 +183,7 @@ Geltungsbereich am 16. März 2022
 | Montenegro | 6. Juni | 2006 N | 6. Juni | 2006 |
 | Niederlande* | 18. April | 1985 | 19. Juli | 1985 |
 | Aruba | 10. Februar | 2006 | 10. Februar | 2006 |
+| Curaçao* | 8. Dezember | 2023 | 8. Dezember | 2023 |
 | Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Nordmazedonien | 29. November | 2004 | 1. März | 2004 |
 | Norwegen | 10. Januar | 1980 | 11. April | 1980 |
@@ -206,9 +208,7 @@ Geltungsbereich am 16. März 2022
 | [tab]Insel Man | 24. Juli | 1978 | 25. Oktober | 1978 |
 | [tab]Jersey | 24. Juli | 1978 | 25. Oktober | 1978 |
 | Zypern* | 26. Februar | 1979 | 27. Mai | 1979 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Datum der Hinterlegung der Ratifikationsurkunde der Tschechischen und Slowakischen Föderativen Republik. Geltungsbereich des Übereinkommens am 1. Oktober 1990 |  |  |  |  |
-
-- [tab]
+| * Vorbehalte und Erklärungen.** Einwendungen.Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int > Français > À propos > Bureau des Traités > Liste complète eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Datum der Hinterlegung der Ratifikationsurkunde der Tschechischen und Slowakischen Föderativen Republik. Geltungsbereich des Übereinkommens am 1. Oktober 1990 |  |  |  |  |
 
 [^1]: AS 1983 1040
 [^2]: SR 0.748.710.2
