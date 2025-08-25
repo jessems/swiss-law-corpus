@@ -4,14 +4,14 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Convention européenne du 27 janvier 1977 pour la répression du terrorisme"
 lang: "fr"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20220316-fr-xml-2.xml"
+version: "2025-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20250826/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20250826-fr-xml.xml"
 format: "akn"
 ---
 
 0.353.3
 
-RO **1983** 1041; FF **1982** II 1
+<sup></sup>RO **1983** 1041; FF **1982** II 1
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 19 mai 1983
 
 Entrée en vigueur pour la Suisse le 20 août 1983
 
-(Etat le 16 mars 2022)
+(État le 26 août 2025)
 
 Les États membres du Conseil de l’Europe, signataires de la présente Convention,
 
@@ -159,12 +159,13 @@ Fait à Strasbourg, le 27 janvier 1977, en français et en anglais, les deux tex
 
 (Suivent les signatures)
 
-Champ d’application le 16 mars 2022
+Champ d’application le 26 août 2025
 
-| États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 21 septembre | 2000 | 22 décembre | 2000 |
 | Allemagne* ** | 3 mai | 1978 | 4 août | 1978 |
+| Andorre | 18 octobre | 2022 | 19 janvier | 2023 |
 | Arménie | 23 mars | 2004 | 24 juin | 2004 |
 | Autriche | 11 août | 1977 | 4 août | 1978 |
 | Azerbaïdjan* | 11 février | 2004 | 12 mai | 2004 |
@@ -196,6 +197,7 @@ Champ d’application le 16 mars 2022
 | Norvège | 10 janvier | 1980 | 11 avril | 1980 |
 | Pays-Bas* | 18 avril | 1985 | 19 juillet | 1985 |
 | Aruba | 10 février | 2006 | 10 février | 2006 |
+| Curaçao* | 8 décembre | 2023 | 8 décembre | 2023 |
 | Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 10 octobre | 2010 | 10 octobre | 2010 |
 | Pologne | 30 janvier | 1996 | 1<sup>er</sup> mai | 1996 |
 | Portugal* | 14 décembre | 1981 | 15 mars | 1982 |
@@ -214,7 +216,7 @@ Champ d’application le 16 mars 2022
 | Suisse | 19 mai | 1983 | 20 août | 1983 |
 | Turquie | 19 mai | 1981 | 20 août | 1981 |
 | Ukraine* | 13 mars | 2002 | 14 juin | 2002 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Date du dépôt de l’instrument de ratification de la République fédérative tchèque et slovaque. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Français > À propos > Bureau des Traités > Liste complète ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Date du dépôt de l’instrument de ratification de la République fédérative tchèque et slovaque. |  |  |  |  |
 
 [^1]: RO 1983 1040
 [^2]: RS 0.748.710.2
