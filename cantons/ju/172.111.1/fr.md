@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111.1"
 title: "Arrêté déterminant les départements et l'attribution des unités administratives pour la fin de la législature 2021-2025"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250282/fr"
+version: "2025-08-26"
+source: "https://www.lexfind.ch/tolv/255705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9421"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ Suppléante : Mme Rosalie Beuret Siess
 Abréviation : DFCS
 Unités administratives relevant du département :
 a) Service de l'enseignement;
-b) Service de la formation postobligatoire;
+b) …3)
 c) Centre d'orientation scolaire et professionnelle et de psychologie
 scolaire;
 d) Déléguée à l'égalité entre femmes et hommes;
@@ -87,7 +87,8 @@ d) Service de la population;
 
 172.111.1
 e) Service juridique;
-f) Police cantonale.
+f) Police cantonale;
+g)4) Service de la formation postobligatoire.
 Le Département de l’intérieur est également chargé des relations avec les
 autorités judiciaires.
 Art. 2 1 La Chancellerie d’Etat comprend les unités administratives suivantes :
@@ -112,9 +113,13 @@ Le chancelier : Jean-Baptiste Maître
 
 1)
 2)
+3)
+4)
 
 RSJU 172.11
 RSJU 172.111
+Abrogée par le ch. I de l'arrêté du 26 août 2025
+Introduite par le ch. I de l'arrêté du 26 août 2025
 
 3
 
