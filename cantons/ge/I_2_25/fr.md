@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 25"
 title: "Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac"
 lang: "fr"
-version: "2021-05-22"
-source: "https://www.lexfind.ch/tolv/247149/fr"
+version: "2025-08-29"
+source: "https://www.lexfind.ch/tolv/255481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32713"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de b
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 22 mai 2021
+Dernières modifications au 29 août 2025
 
 Loi sur la remise à titre gratuit et
 la vente à l’emporter de boissons
@@ -93,7 +93,8 @@ tabac (fumés, chauffés, prisés ou à usage oral), notamment le cannabis léga
 présentant un faible taux de tétrahydrocannabinol (THC);
 b) les cigarettes électroniques, présentant un dispositif utilisé sans tabac et permettant d’inhaler de la vapeur
 obtenue par chauffage d’un liquide avec ou sans nicotine, ainsi que les flacons de recharge et les
-cartouches pour ce dispositif.
+cartouches pour ce dispositif. Un sous-type à usage unique de ces cigarettes électroniques est dénommé
+« puffs ».(2)
 Art. 5
 Autorités compétentes et traitement des données
 1 Le service chargé de la police du commerce (ci-après : service) est chargé de l’application de la présente loi,
@@ -115,6 +116,8 @@ interdite (art. 14, al. 1, de la loi fédérale sur les denrées alimentaires et
 Produits du tabac et produits assimilés au tabac
 4 La remise à titre gratuit et la vente de produits du tabac et de produits assimilés au tabac aux mineurs est
 interdite.
+5 Les cigarettes électroniques à usage unique, communément appelées « puffs », sont interdites à la vente et
+ne peuvent obtenir d’autorisation de la part du service. (2)
 Art. 7
 
 Autorisation
@@ -132,15 +135,14 @@ a, en fait et en droit, le pouvoir de diriger, d’engager et de représenter. L
 5 Elle est valable pour une période de 4 ans renouvelable.
 6 L’autorisation réserve expressément les autorisations d’autres départements ou services de l’administration
 prescrites par d’autres textes législatifs ou réglementaires.
-Exceptions
-
 Source SILGENEVE PUBLIC, 2
 
 rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
+Exceptions
+producteurs de boissons fermentées du canton peuvent vendre leur production, issue de récoltes
+genevoises, sans être soumis à l’obtention d’une autorisation. (1)
 7 Les
 
-producteurs de boissons fermentées du canton peuvent vendre leur production, issue de récoltes
-genevoises, sans être soumis à l’obtention d’une autorisation.(1)
 Art. 8
 
 Conditions de délivrance de l’autorisation
@@ -199,10 +201,10 @@ f) les achats-tests ont été immédiatement protocolés et documentés.
 a) les modalités concernant l’engagement, l’instruction, l’accompagnement et la protection de la personnalité
 des adolescents participants;
 b) les exigences liées au protocole et à la documentation des achats-tests effectués;
-c) la communication des résultats aux établissements concernés;
 Source SILGENEVE PUBLIC, 3
 
 rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
+c) la communication des résultats aux établissements concernés;
 d) les exigences de formation auxquelles sont soumis les exploitants ayant enfreint les dispositions de la
 présente loi sur les limites d’âge.
 
@@ -267,23 +269,21 @@ en cas de non-paiement.
 5 Les émoluments restent acquis ou dus en cas de refus de l’autorisation ou de retrait de la requête.
 
 Chapitre V
+Art. 18
 
 Mesures et sanctions
 
-Art. 18
-
 Mesures administratives
 Défaut d’autorisation
-1 Le service intime l’ordre de retirer immédiatement de la vente la marchandise dépourvue de l’autorisation
-exigée par l’article 7, alinéas 1 à 6.
 Source SILGENEVE PUBLIC, 4
 
 rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
-2 A défaut d’exécution de l’injonction, le service procède à la fermeture du commerce.
+1 Le service intime l’ordre de retirer immédiatement de la vente la marchandise dépourvue de l’autorisation
 
+exigée par l’article 7, alinéas 1 à 6.
+2 A défaut d’exécution de l’injonction, le service procède à la fermeture du commerce.
 Suspension et retrait de l’autorisation
 3 En cas de violation des prescriptions de la présente loi ou de ses dispositions d’exécution, le service peut
-
 prononcer, sans préjudice de l’amende prévue à l’article 19, l’une des mesures suivantes :
 a) la suspension de l’autorisation pour une durée de 7 jours à 6 mois;
 b) le retrait de l’autorisation.
@@ -343,11 +343,12 @@ Art. 22
 
 Dispositions transitoires
 Autorisations pour la vente à l’emporter de boissons alcooliques
-1 Les autorisations délivrées sous l’égide de l’ancienne loi restent valables jusqu’à l’échéance de l’autorisation
-au sens de l’article 8, alinéa 2, de la loi sur la vente à l’emporter des boissons alcooliques, du 22 janvier 2004.
 Source SILGENEVE PUBLIC, 5
 
 rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
+1 Les autorisations délivrées sous l’égide de l’ancienne loi restent valables jusqu’à l’échéance de l’autorisation
+
+au sens de l’article 8, alinéa 2, de la loi sur la vente à l’emporter des boissons alcooliques, du 22 janvier 2004.
 Autorisations pour la vente à l’emporter de produits du tabac et de produits assimilés au
 tabac
 2 Les autorisations nécessaires à la vente de produits du tabac ou de produits assimilés au tabac au sens de
@@ -367,8 +368,9 @@ la vente à l’emporter de
 boissons alcooliques, de
 produits du tabac et de produits
 assimilés au tabac
-Modification :
+Modifications :
 1. n.t. : 7/7
+2. n. : 6/5; n.t. : 4/3b
 
 Date
 d'adoption
@@ -381,7 +383,9 @@ vigueur
 04.07.2020
 
 26.03.2021
+29.08.2025
 
 22.05.2021
+29.08.2025
 
 Source SILGENEVE PUBLIC, 6
