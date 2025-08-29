@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.211"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/239975/de"
+version: "2025-08-30"
+source: "https://www.lexfind.ch/tolv/255298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1387"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über den
 Schutz von Umwelt und Gewässern (V EG UWR)
-Vom 14. Mai 2008 (Stand 1. Juli 2024)
+Vom 14. Mai 2008 (Stand 30. August 2025)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 40 des Einführungsgesetzes zur Bundesgesetzgebung über den Schutz
-von Umwelt und Gewässern (EG Umweltrecht, EG UWR) vom 4. September 2007 1),
+gestützt auf die §§ 24 Abs. 3 und 40 des Einführungsgesetzes zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern (EG Umweltrecht, EG UWR) vom
+4. September 2007 1), *
 beschliesst:
 
 1. Zweck
@@ -43,7 +43,6 @@ umweltgerechten Siedlungsabfallentsorgung nicht gefährdet werden.
 SAR 781.200
 
 * Änderungstabellen am Schluss des Erlasses
-2008 S. 256
 
 1
 
@@ -161,7 +160,6 @@ für das Feuerwehrwesen zuständigen kantonalen Stelle. *
 § 15
 Ausbildung
 1 Die Fachstelle und die für das Feuerwehrwesen zuständige kantonale Stelle organisieren gemeinsam die Schadendienstausbildung. *
-
 4
 
 781.211
@@ -246,11 +244,11 @@ die Kapitalkosten.
 § 23
 Einsatzpläne für Anlagen mit besonderen Risiken
 1 Anlagen mit besonderen Risiken nach dem Gesetz sind
-a) * Betriebe, die der Verordnung über den Schutz vor Störfällen (Störfallverordnung, StFV) vom 27. Februar 1991 1) unterstehen,
+a) * Betriebe, die der Verordnung über den Schutz vor Störfällen (Störfallverordnung, StFV) vom 27. Februar 1991 2) unterstehen,
 b) * Betriebe, die Tätigkeiten der Klasse 2 gemäss Verordnung über den Umgang
 mit Organismen in geschlossenen Systemen (Einschliessungsverordnung,
-ESV) vom 9. Mai 2012 2) ausüben,
-c) * Betriebe, die eine Bewilligung des Bundes gemäss Art. 28 Bst. a des Strahlenschutzgesetzes (StSG) vom 22. März 1991 3) brauchen.
+ESV) vom 9. Mai 2012 3) ausüben,
+c) * Betriebe, die eine Bewilligung des Bundes gemäss Art. 28 Bst. a des Strahlenschutzgesetzes (StSG) vom 22. März 1991 4) brauchen.
 § 24
 Löschwasserrückhalt
 1
@@ -274,9 +272,9 @@ Schutzzonenausscheidung den betroffenen Grundeigentümerinnen und -eigentümern
 zur Kenntnis.
 3 Schutzzonen sind in der Regel alle 15 Jahre zu überprüfen und den aktuellen Gegebenheiten anzupassen. *
 
-1)
 2)
 3)
+4)
 
 SR 814.012
 SR 814.912
@@ -462,11 +460,58 @@ c) * im übrigen Bereich: in der Regel nach 30 Jahren.
 § 43
 Ableiten von Emissionen
 1 Auf die Mindesthöhe von Kaminen und Abluftkanälen, die nicht nach Anhang 6 der
-Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985 1) berechnet werden können, finden die Empfehlungen des Bundes Anwendung.
-§ 44
-Emissionsbegrenzung bei Güllebehältern
-1 Bei neuen und wesentlich geänderten Behältern für Gülle sind die Emissionen von
-Ammoniak mit einer Abdeckung nach dem Stand der Technik zu reduzieren.
+Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985 5) berechnet werden können, finden die Empfehlungen des Bundes Anwendung.
+§ 44 *
+
+…
+
+§ 44a * Holzfeuerungen ab 70 kW Feuerungswärmeleistung
+1 Holzfeuerungsanlagen mit einer Feuerungswärmeleistung ab 70 kW, die mit Holzbrennstoffen gemäss Anhang 5 Ziff. 31 Abs. 1 LRV betrieben werden, sind mit einer
+geeigneten Messeinrichtung auszurüsten, die die Ein- und Ausschaltvorgänge registriert.
+2 Die zulässige Zahl der Einschaltvorgänge pro Jahr beträgt höchstens
+a)
+1000 für Anlagen mit einer Feuerungswärmeleistung bis 100 kW,
+b)
+500 für Anlagen mit einer Feuerungswärmeleistung von mehr als 100 kW.
+3 Weist eine Anlage zu viele Einschaltvorgänge auf, muss sie innerhalb von zwei Jahren einreguliert werden.
+4 Bei Anlagen mit mehreren Einzelfeuerungen in einer betrieblichen Einheit (Kaskadenanlagen) erfolgt die Beurteilung und zahlenmässige Begrenzung der Einschaltvorgänge einzelfallweise.
+§ 44b * Feststoffbegrenzungen für Holzfeuerungen ab 70 kW bis 500 kW Feuerungswärmeleistung
+1 Holzfeuerungsanlagen mit einer Feuerungswärmeleistung ab 70 kW bis 500 kW, die
+mit Holzbrennstoffen gemäss Anhang 5 Ziff. 31 Abs. 1 LRV betrieben werden, müssen den Grenzwert für Feststoffe von 20 mg/m³, bezogen auf einen Sauerstoffgehalt
+im Abgas von 13 Prozent (% vol), einhalten.
+2 Die Bestimmung gilt nicht für bestehende Anlagen, die die Emissionsgrenzwerte für
+Feststoffe gemäss Anhang 3 Ziff. 522 Abs. 1 LRV einhalten.
+
+5)
+
+12
+
+SR 814.318.142.1
+
+781.211
+§ 44c * Altholz-Feuerungsanlagen bis 10 MW Feuerungswärmeleistung
+1 Für Anlagen mit einer Feuerungswärmeleistung bis 10 MW, in denen Altholz gemäss Anhang 5 Ziff. 31 Abs. 2 lit. a LRV verbrannt wird, gelten für Staub, Kohlenmonoxid (CO) und Stickoxide (NOX), angegeben als Stickstoffdioxid, dieselben
+Emissionsgrenzwerte wie für Anlagen mit einer Feuerungswärmeleistung ab 10 MW
+gemäss Anhang 2 Ziff. 723 lit. b sowie Ziff. 726 Abs. 1bis und 2 LRV.
+2 Die Anlagen sind mit einer kontinuierlichen Emissionsmessung zu überwachen.
+3 Die kontinuierliche Emissionsmessung umfasst die Stoffe Kohlenmonoxid (CO) sowie Stickoxide NOX, angegeben als Stickstoffdioxid.
+4 Staubförmige Emissionen werden mit kontinuierlicher Emissionsmessung oder einer anderen geeigneten Einrichtung überwacht.
+5 Wird die Anlage mit einer Entstickungsanlage betrieben, sind die Emissionen von
+Ammoniak und Ammoniumverbindungen, angegeben als Ammoniak, kontinuierlich
+messtechnisch zu überwachen.
+6 Die Inhaberinnen und Inhaber der Anlagen sind verpflichtet, einen Jahresbericht
+über die kontinuierliche Überwachung zu erstellen und der Behörde einzureichen. Für
+die Auswertung gilt insbesondere Art. 15 Abs. 4 LRV.
+§ 44d * Emissionsbegrenzungen für Holzfeuerungen ab 3 MW bis 10 MW Feuerungswärmeleistung
+1 Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen bei Holzfeuerungen mit einer Feuerungswärmeleistung ab 3 MW bis 10 MW, die mit Holzbrennstoffen gemäss Anhang 5 Ziff. 31 Abs. 1 LRV betrieben werden, unabhängig
+vom Massenstrom und bezogen auf einen Sauerstoffgehalt im Abgas von 11 Prozent
+(% vol), folgende Emissionsgrenzwerte nicht überschreiten:
+a)
+bei einer Betriebslast ab 50 %
+150 mg/m³
+b)
+bei einer Betriebslast unter 50 %
+250 mg/m³
 § 45
 Gewerbliche Tätigkeiten im Freien
 1 Gewerbliche Tätigkeiten wie Spritzen, Lackieren und Schleifen, bei denen schädliche oder lästige Luftverunreinigungen entstehen können und die üblicherweise in Gebäuden oder Anlagen durchgeführt werden, sind im Freien verboten.
@@ -475,23 +520,21 @@ Gewerbliche Tätigkeiten im Freien
 § 46
 Übermässige Immissionen und Grossemittenten
 1 Die Gebiete mit übermässigen Immissionen sind im Anhang 3 aufgeführt.
-2 Betriebe gelten als Grossemittenten von Stickoxiden, wenn die Gesamtheit von Anlagen auf dem gleichen Firmengelände trotz Einhaltung der für sie geltenden vorsorglichen Emissionsbegrenzungen zusammen pro Jahr mehr als 10 Tonnen Stickoxide
+
+13
+
+781.211
+2 Betriebe gelten als Grossemittenten von Stickoxiden, wenn die Gesamtheit von An-
+
+lagen auf dem gleichen Firmengelände trotz Einhaltung der für sie geltenden vorsorglichen Emissionsbegrenzungen zusammen pro Jahr mehr als 10 Tonnen Stickoxide
 emittieren.
 3 Betriebe gelten als Grossemittenten von organischen gas- und dampfförmigen Stoffen (Volatile organic Compounds, VOC), wenn die Gesamtheit von Anlagen auf dem
 gleichen Firmengelände trotz Einhaltung der für sie geltenden vorsorglichen Emissionsbegrenzungen zusammen pro Jahr mehr als 4 Tonnen VOC emittieren.
 § 47
 Verwendung von Heizöl «Mittel» oder «Schwer»
 1 Heizöl «Mittel» oder «Schwer» darf nicht verwendet werden.
-
-1)
-
-12
-
-SR 814.318.142.1
-
-781.211
-2 Vom Verbot ausgenommen sind Feuerungsanlagen, welche trotz der Verwendung
-
+2
+Vom Verbot ausgenommen sind Feuerungsanlagen, welche trotz der Verwendung
 von Heizöl «Mittel» oder «Schwer» bezüglich der Emissionen von Feststoffen (Russzahl), Stickoxiden, Schwefeldioxid und Kohlenmonoxid mindestens die Anforderungen an eine Feuerungsanlage für Heizöl «Extraleicht» erfüllen.
 3 Die Fachstelle kann weitere Ausnahmen vom Verbot zulassen, wenn die Emissionen
 der Anlage vom eingesetzten Brennstoff weitgehend unabhängig sind.
@@ -501,8 +544,7 @@ Kontinuierliche Überwachung
 der Stickoxidemissionen
 1 Grossemittenten von Stickoxiden haben ihre Stickoxid-Emissionen kontinuierlich
 messtechnisch zu erfassen und aufzuzeichnen.
-2
-Bei einzelnen Anlagen des Grossemittenten, die weniger als 10 % der StickoxidGesamtemission des Grossemittenten sowie weniger als 10 Tonnen pro Jahr verursachen und bei denen die kontinuierliche Überwachung unverhältnismässig wäre, legt
+2 Bei einzelnen Anlagen des Grossemittenten, die weniger als 10 % der StickoxidGesamtemission des Grossemittenten sowie weniger als 10 Tonnen pro Jahr verursachen und bei denen die kontinuierliche Überwachung unverhältnismässig wäre, legt
 die Fachstelle die Art der Überwachung in einer Verfügung fest.
 § 49
 Stickoxide
@@ -516,26 +558,27 @@ um mindestens 25 % oder unter 10 Tonnen pro Jahr reduziert werden können, infor
 holt von ihnen eine entsprechende Stellungnahme ein. Diese hat sich über die technischen, betrieblichen und wirtschaftlichen Konsequenzen eines allfälligen Einsatzes
 dieser Massnahmen im Betrieb zu äussern.
 4 Ist die Reduktion verhältnismässig, erlässt die Behörde die entsprechende Sanierungsverfügung.
+
+14
+
+781.211
 § 50
 Gas- und dampfförmige organische Verbindungen
 1 Grossemittenten von VOC haben ihre VOC-Emissionen jeweils so weit zu reduzieren, als dies verhältnismässig ist.
 2 Die Behörden können von den Anlagebetreibenden im Rahmen der periodischen
 Kontrollen nach Art. 13 LRV entsprechende Nachweise verlangen.
-3 Ist zu erwarten, dass mit neuen betrieblichen oder technischen Massnahmen die
-VOC-Emissionen eines bestimmten Grossemittenten gegenüber dem Istzustand um
-mindestens die Hälfte oder unter 4 Tonnen pro Jahr reduziert werden können, informiert die Behörde die Anlagebetreiberin beziehungsweise den Anlagebetreiber und
-holt von ihnen eine entsprechende Stellungnahme ein. Diese hat sich über die technischen, betrieblichen und wirtschaftlichen Konsequenzen eines allfälligen Einsatzes
-dieser Massnahmen im Betrieb zu äussern.
-13
-
-781.211
-4 Ist die Reduktion verhältnismässig, erlässt die Behörde die entsprechende Sanie-
-
-rungsverfügung.
+3 Ist zu erwarten, dass mit betrieblichen oder technischen Massnahmen die VOCEmissionen eines bestimmten Grossemittenten gegenüber dem Istzustand um mindestens 25 % oder unter 4 Tonnen pro Jahr reduziert werden können, informiert die Behörde die Inhaberinnen und Inhaber der Anlage und holt von ihnen eine entsprechende
+Stellungnahme ein. In dieser sind geeignete Massnahmen zur Senkung der VOCEmissionen vorzuschlagen und die technischen, betrieblichen und wirtschaftlichen
+Konsequenzen einer allfälligen Umsetzung aufzuzeigen. *
+3bis Grossemittenten, deren VOC-Emissionen 10 Tonnen pro Jahr überschreiten, legen
+zusätzlich einen Plan für eine längerfristige VOC-Emissionssenkung vor («VOC-Absenkpfad»). Darin zeigen sie mittel- bis langfristige strategische, betriebliche und organisatorische Massnahmen auf, die zur Verminderung der VOC-Emissionen führen,
+wie zum Beispiel Produktionsumstellungen, Rezeptur- und Produktanpassungen. *
+4 Ist die Reduktion verhältnismässig, erlässt die Behörde die entsprechende Sanierungsverfügung.
 § 51
 Emissionsbegrenzung für Baustellen und Abbaustellen
 1 Für Baustellen sind die Emissionsbegrenzungen nach der entsprechenden Bundesrichtlinie verbindlich.
-2 Bei Abbaustellen müssen die eingesetzten Maschinen und Geräte mit einer Leistung
+2
+Bei Abbaustellen müssen die eingesetzten Maschinen und Geräte mit einer Leistung
 des Verbrennungsmotors mit Kompressionszündung von mehr als 18 kW die Anforderungen gemäss Anhang 4 Ziffer 3 LRV einhalten. *
 3…*
 § 52
@@ -550,9 +593,72 @@ Sanierungsfristen für Feuerungsanlagen
 Kontrolle durch die Gemeinde unterstehen, legt die Fachstelle die Sanierungsfristen
 in den entsprechenden Weisungen fest. Sie berücksichtigt dabei das Alter der Anlage
 sowie die Höhe der Überschreitung der Emissionsbegrenzung.
+
+15
+
+781.211
 3 Für die übrigen Feuerungsanlagen wird die Sanierungsfrist unter Berücksichtigung
+
 des Alters der Anlage sowie der Höhe der Überschreitung der Emissionsbegrenzung
 im Einzelfall festgelegt.
+§ 53a * Verbrennungsmotoren von Notstromgruppen
+1 Die Verbrennungsmotoren von Notstromgruppen (Anhang 2 Ziff. 827 LRV) müssen
+mit einem Betriebsstundenzähler ausgerüstet sein und dürfen pro Jahr höchstens
+30 Betriebsstunden aufweisen.
+2 Sie dürfen, unabhängig von der Feuerungswärmeleistung, bezogen auf einen Sauerstoffgehalt im Abgas von 5 Prozent (% vol), folgende Emissionsgrenzwerte nicht
+überschreiten:
+a)
+Kohlenmonoxid (CO)
+650 mg/m³
+b)
+Stickoxide (NOX), angegeben als Stickstoffdioxid
+2’000 mg/m³
+c)
+Ammoniak und Ammoniumverbindungen, angegeben
+als Ammoniak (NH3), wenn die Anlage mit einer Entstickungsanlage betrieben wird
+30 mg/m³
+3 Die Mindesthöhe der Kamine für Notstromgruppen mit einer Feuerungswärmeleistung bis 350 kW berechnet sich nach der Bestimmung «Kaminhöhen für kleine Feuerungsanlagen», für leistungsstärkere Anlagen nach der Bestimmung «Kaminhöhen
+für grössere Feuerungsanlagen» gemäss der Vollzugshilfe «Mindesthöhe von Kaminen über Dach; Kamin-Empfehlungen" des Bundesamts für Umwelt (BAFU) von
+2018 6).
+4 Besteht trotz vorsorglicher Emissionsbegrenzung die Gefahr von lokal übermässigen Immissionen, zum Beispiel bei mehreren Grossanlagen mit überlappendem Einwirkbereich, kann eine Koordination oder die Begrenzung der Testläufe der einzelnen
+Anlagen verlangt werden.
+5 Spitzenlastabdeckungen (Stromnetz) durch Notstromgruppen sind untersagt, wenn
+die Anforderungen gemäss den Absätzen 1–4 nicht erfüllt sind.
+§ 53b * Emissionsbegrenzungen für stationäre Verbrennungsmotoren bis 100 kW
+Feuerungswärmeleistung
+1 Die Kohlenmonoxid-Emissionen (CO) von stationären Verbrennungsmotoren bis
+100 kW Feuerungswärmeleistung dürfen, unabhängig vom eingesetzten Brenn- oder
+Treibstoff, den Emissionsgrenzwert von 650 mg/m³ – bezogen auf einen Sauerstoffgehalt im Abgas von 5 Prozent (% vol) – nicht überschreiten.
+
+6)
+
+16
+
+www.bafu.admin.ch/luft > Rechtsetzung und Vollzug > Vollzugshilfen
+
+781.211
+§ 53c * Emissionsbegrenzungen für Nachverbrennungsanlagen
+1 Thermische, regenerative oder katalytische Nachverbrennungen, die gemäss Anhang 1 LRV beurteilt werden, dürfen folgende Emissionsgrenzwerte nicht übersteigen:
+a)
+Zusätzlich zu Anhang 1 Ziff. 7 LRV gilt ein Emissionsgrenzwert für gasförmige organische Stoffe, angegeben als Gesamtkohlenstoff (Gesamt-C), von
+20 mg/m³,
+b)
+wenn die Jahresfracht an Stickoxiden, angegeben als Stickstoffdioxid, mehr als
+5 Tonnen beträgt, gilt abweichend von Anhang 1 Ziff. 6 LRV und unabhängig
+vom Massenstrom ein Emissionsgrenzwert für Stickoxide, angegeben als Stickstoffdioxid (NOX), von 100 mg/m³,
+c)
+für Kohlenmonoxid (CO) gilt ein Emissionsgrenzwert von 50 mg/m³.
+§ 53d * Benzintankstellen
+1 Neue oder diesen gemäss Art. 2 Abs. 4 LRV gleichgestellte Benzintankstellen sowie
+der Ersatz von Tanksäulen bestehender Anlagen müssen mit automatischen Funktionssicherungen für das Gasrückführsystem ausgerüstet sein.
+2 Die Gasrückführrate muss so eingestellt sein, dass die LRV-Anforderungen (Anhang 2 Ziff. 33 Abs. 3 LRV) jederzeit erfüllt sind. Das System muss einen Defekt oder
+Ausfall anzeigen und, falls dieser nicht behoben wird, spätestens nach 72 Stunden
+automatisch die Benzinförderung abstellen.
+3 Das Kontrollintervall für Tankstellen ohne automatische Funktionssicherung beträgt
+12 Monate, für Anlagen älter als 12 Jahre oder bei Nichteinhalten der LRV-Vorgaben
+6 Monate.
+4 Das Kontrollintervall für Tankstellen mit selbstüberwachter automatischer Funktionssicherung beträgt 2 Jahre, bei Nichteinhalten der LRV-Vorgaben 1 Jahr.
+5 Das Kontrollintervall für Tankstellen mit selbstregulierender automatischer Funktionssicherung beträgt 3 Jahre, bei Nichteinhalten der LRV-Vorgaben 1 Jahr.
 
 9. Lärmschutz
 § 54
@@ -565,7 +671,7 @@ Sanierungsprojekte sowie die Mehrjahrespläne für die Lärmsanierungen von Kant
 3 Die Gemeinden erstellen die Sanierungsprojekte für ihre sanierungsbedürftigen
 Strassen und koordinieren diese mit dem Kanton.
 
-14
+17
 
 781.211
 § 55
@@ -613,7 +719,7 @@ Kommunale Umweltschutzstelle
 1 Die Gemeinden melden der Fachstelle die für die kommunalen Vollzugsaufgaben
 zuständigen Stellen.
 
-15
+18
 
 781.211
 § 61
@@ -649,7 +755,7 @@ Bauten und Anlagen mit intensivem Publikums-, Kunden- oder Güterverkehr.
 des Baubewilligungsverfahrens die Umweltverträglichkeit nur noch für jene Punkte
 zu prüfen, welche in der Nutzungsplanung noch nicht vollständig geprüft werden
 konnten.
-16
+19
 
 781.211
 12. Übergangs- und Schlussbestimmungen
@@ -665,6 +771,15 @@ zum Zeitpunkt der Zusicherung geltenden Bestimmungen. *
 
 …
 
+§ 67a * Übergangsbestimmungen zur Änderung vom 28. Mai 2025
+1 Anlagen mit Inbetriebnahme vor dem Inkrafttreten dieser Änderung sind bei einer
+Verletzung folgender Bestimmungen sanierungspflichtig:
+a)
+§§ 44a Abs. 2, 44d, 53b oder 53c; die Sanierungsfrist beträgt höchstens 5 Jahre,
+b)
+§§ 44c Abs. 1, 53a Abs. 2 oder 53a Abs. 3; die Sanierungsfrist beträgt höchstens 10 Jahre.
+2 Für Anlagen, die mit dem Inkrafttreten dieser Änderung gegen § 44b Abs. 1 verstossen und zusätzlich Emissionsgrenzwerte für Feststoffe gemäss Anhang 3 Ziff. 522
+Abs. 1 LRV verletzen, beträgt die Sanierungsfrist höchstens 5 Jahre.
 § 68
 Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. September 2008 in Kraft.
@@ -679,11 +794,12 @@ DR. GRÜNENFELDER
 
 Vom Bund genehmigt am: 25. Juni 2008
 
-17
+20
 
 781.211
 Änderungstabelle - Nach Beschluss
 Beschluss
+14.05.2008
 08.04.2009
 08.04.2009
 08.04.2009
@@ -737,10 +853,19 @@ Beschluss
 13.09.2017
 20.03.2019
 13.03.2024
-
-18
+28.05.2025
+28.05.2025
+28.05.2025
+28.05.2025
+28.05.2025
+28.05.2025
+28.05.2025
+28.05.2025
+28.05.2025
+28.05.2025
 
 Inkrafttreten
+01.09.2008
 01.07.2009
 01.01.2011
 01.01.2011
@@ -794,8 +919,19 @@ Inkrafttreten
 01.11.2017
 01.05.2019
 01.07.2024
+30.08.2025
+30.08.2025
+30.08.2025
+30.08.2025
+30.08.2025
+30.08.2025
+30.08.2025
+30.08.2025
+30.08.2025
+30.08.2025
 
 Element
+Erlass
 § 8 Abs. 3
 § 29 Abs. 1
 § 29 Abs. 2
@@ -849,8 +985,19 @@ Anhang 4
 Anhang 3
 § 39 Abs. 3
 § 39 Abs. 3
+Ingress
+§ 44
+§ 44a
+§ 44b
+§ 44c
+§ 44d
+§ 50 Abs. 3
+§ 50 Abs. 3bis
+§ 53a
+§ 53b
 
 Änderung
+Erstfassung
 aufgehoben
 geändert
 geändert
@@ -904,8 +1051,19 @@ aufgehoben
 Inhalt geändert
 eingefügt
 aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
+2008 S. 256
 2009 S. 137
 2008 S. 256
 2008 S. 256
@@ -959,10 +1117,52 @@ AGS Fundstelle
 2017/8-06
 2019/2-06
 2024/04-03
+2025/05-03
+2025/05-03
+2025/05-03
+2025/05-03
+2025/05-03
+2025/05-03
+2025/05-03
+2025/05-03
+2025/05-03
+2025/05-03
+
+21
+
+781.211
+Beschluss
+28.05.2025
+28.05.2025
+28.05.2025
+
+22
+
+Inkrafttreten
+30.08.2025
+30.08.2025
+30.08.2025
+
+Element
+§ 53c
+§ 53d
+§ 67a
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2025/05-03
+2025/05-03
+2025/05-03
 
 781.211
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+Ingress
 § 4 Abs. 2
 § 4 Abs. 3
 § 6 Abs. 1
@@ -1005,19 +1205,30 @@ Element
 § 41 Abs. 1, lit. b)
 § 41 Abs. 1, lit. c)
 § 42
+§ 44
+§ 44a
+§ 44b
+§ 44c
+§ 44d
 § 45 Abs. 2
+§ 50 Abs. 3
+§ 50 Abs. 3bis
 § 51 Abs. 2
 § 51 Abs. 3
 § 53 Abs. 1
+§ 53a
+§ 53b
+§ 53c
+§ 53d
 § 58 Abs. 1
 § 65
 § 66
 § 66 Abs. 1
 § 67
-Anhang 3
-Anhang 4
 
 Beschluss
+14.05.2008
+28.05.2025
 13.09.2017
 13.09.2017
 13.09.2017
@@ -1060,19 +1271,30 @@ Beschluss
 13.09.2017
 13.09.2017
 13.09.2017
+28.05.2025
+28.05.2025
+28.05.2025
+28.05.2025
+28.05.2025
+13.09.2017
+28.05.2025
+28.05.2025
 13.09.2017
 13.09.2017
 13.09.2017
-13.09.2017
+28.05.2025
+28.05.2025
+28.05.2025
+28.05.2025
 22.08.2012
 13.09.2017
 05.12.2012
 05.12.2012
 13.09.2017
-13.09.2017
-22.08.2012
 
 Inkrafttreten
+01.09.2008
+30.08.2025
 01.11.2017
 01.11.2017
 01.11.2017
@@ -1115,19 +1337,30 @@ Inkrafttreten
 01.11.2017
 01.11.2017
 01.11.2017
+30.08.2025
+30.08.2025
+30.08.2025
+30.08.2025
+30.08.2025
+01.11.2017
+30.08.2025
+30.08.2025
 01.11.2017
 01.11.2017
 01.11.2017
-01.11.2017
+30.08.2025
+30.08.2025
+30.08.2025
+30.08.2025
 29.10.2012
 01.11.2017
 01.08.2013
 01.08.2013
 01.11.2017
-01.11.2017
-29.10.2012
 
 Änderung
+Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1170,19 +1403,30 @@ geändert
 geändert
 eingefügt
 aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
+geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 aufgehoben
 Titel geändert
 geändert
 aufgehoben
-Inhalt geändert
-eingefügt
 
 AGS Fundstelle
+2008 S. 256
+2025/05-03
 2017/8-06
 2017/8-06
 2017/8-06
@@ -1225,19 +1469,56 @@ AGS Fundstelle
 2017/8-06
 2017/8-06
 2017/8-06
+2025/05-03
+2025/05-03
+2025/05-03
+2025/05-03
+2025/05-03
+2017/8-06
+2025/05-03
+2025/05-03
 2017/8-06
 2017/8-06
 2017/8-06
-2017/8-06
+2025/05-03
+2025/05-03
+2025/05-03
+2025/05-03
 2012/6-11
 2017/8-06
 2013/1-17
 2013/1-17
 2017/8-06
-2017/8-06
-2012/6-11
 
-19
+23
+
+781.211
+Element
+§ 67a
+Anhang 3
+Anhang 4
+
+24
+
+Beschluss
+28.05.2025
+13.09.2017
+22.08.2012
+
+Inkrafttreten
+30.08.2025
+01.11.2017
+29.10.2012
+
+Änderung
+eingefügt
+Inhalt geändert
+eingefügt
+
+AGS Fundstelle
+2025/05-03
+2017/8-06
+2012/6-11
 
 781.211
 
