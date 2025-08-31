@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinance of 18 May 2005 on the Placing on the Market and Handling of Biocidal Products (Ordinance on Biocidal Products, OBP)"
 short: "OBP"
 lang: "en"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240901/en/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240901-en-xml-3.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20250901/en/xml/fedlex-data-admin-ch-eli-cc-2005-468-20250901-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Placing on the Market and Handling of Biocidal Products
 
 (Ordinance on Biocidal Products, OBP)
 
-of 18 May 2005 (Status as of 1 September 2024)
+of 18 May 2005 (Status as of 1 September 2025)
 
 The Swiss Federal Council,
 
@@ -37,9 +37,7 @@ This Ordinance regulates:
   - 1. the types of authorisation, including the recognition of authorisations of a Member State of the European Union (EU) or the European Free Trade Association (EFTA) and of Union authorisations, and including parallel trade in biocidal products,
   - 2. the authorisation procedures,
   - 3. the protection and use of owners’ data from previous applications for the benefit of subsequent applicants,
-
-- 4. classification, packaging, labelling and the safety data sheet;
-
+  - 4. classification, packaging, labelling and the safety data sheet;
 - b. particular aspects of the handling of biocidal products and treated articles.
 
 ###### Art. 1a[^6] Scope
@@ -61,7 +59,7 @@ This Ordinance does not apply to:
 
 <sup>4</sup> For imported biocidal products and treated articles that are simply relabelled and exported otherwise unmodified, Articles 42 and 45 apply.[^11]
 
-- [tab] <sup>5</sup> For biocidal products and treated articles that are exported and which contain hazardous substances or preparations, the PIC Ordinance of 10 November 2004[^12] applies.[^13]
+<sup>5</sup> For biocidal products and treated articles that are exported and which contain hazardous substances or preparations, the PIC Ordinance of 10 November 2004[^12] applies.[^13]
 
 ###### Art. 1b[^14] Changes to this Ordinance and priority of international treaties
 
@@ -2172,7 +2170,7 @@ Products used for the disinfection and preservation of human or animal corpses, 
 [^265]: Inserted by Annex No 1 of the O of 11 March 2022, in force since 1 May 2022 (AS 2022 220).
 [^266]: SR 813.11
 [^267]: Only a reference to the content of this Annex is published in the AS and SR. The content can be accessed at: https://fedlex.data.admin.ch/eli/oc/2024/405 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. The version of the list of active substances suitable for the simplified procedure of 1 Sept. 2024 applies.
-[^268]: Only a reference to the content of this Annex is published in the AS or the SR. It is available at: https://fedlex.data.admin.ch/eli/oc/2024/405 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. The Union list of approved active substances applies in its version of 1 September 2024.
+[^268]: Only a reference to the content of this Annex is published in the AS and the SR. The content is available at: https://fedlex.data.admin.ch/eli/oc/2025/507 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. The Union list of approved active substances applies in its version of 1 September 2025.
 [^269]: See footnote to Art. 1b para. 3.
 [^270]: SR 814.600
 [^271]: SR 814.610

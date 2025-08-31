@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato e l'utilizzazione di biocidi (Ordinanza sui biocidi, OBioc)"
 short: "OBioc"
 lang: "it"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240901-it-xml-4.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20250901/it/xml/fedlex-data-admin-ch-eli-cc-2005-468-20250901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’immissione sul mercato e <br>l’utilizzazione di b
 
 (Ordinanza sui biocidi, OBioc)
 
-del 18 maggio 2005 (Stato 1° settembre 2024)
+del 18 maggio 2005 (Stato 1° settembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -270,7 +270,7 @@ Per i biocidi sono previsti i seguenti tipi di omologazione:
 | k.[^64] per l’omologazione semplificata: | 10 anni; |
 | l.[^65] per l’omologazione degli stessi biocidi: | 1. – 10 anni per le omologazioni basate su un’omologazione ordinaria O<sub>E</sub>– 5 anni per le omologazioni basate su un’omologazione O<sub>E</sub> con un principio attivo candidato alla sostituzione – 4 anni per le omologazioni basate su un’omologazione O<sub>E</sub> con un principio attivo omologato secondo l’articolo 5 paragrafo 2 del regolamento (UE) 528/2012,2. 10 anni per i biocidi la cui omologazione è basata su un riconoscimento oppure su un riconoscimento di un’omologazione dell’Unione,3. finché dura l’omologazione per il prodotto di riferimento per i biocidi la cui omologazione è basata su un’omologazione O<sub>N</sub> o O<sub>C</sub>. |
 
-<sup>2</sup> a <sup>4</sup>...[^66]
+<sup>2 a <sup>4</sup></sup> ...[^66]
 
 <sup>5</sup> Se la durata di validità dell’omologazione del biocida è scaduta, la sua ulteriore immissione sul mercato, la sua consegna a consumatori finali e il suo uso a titolo professionale e commerciale sono retti dall’articolo 26*a*.[^67]
 
@@ -1784,9 +1784,7 @@ I documenti relativi alla domanda devono contenere le seguenti informazioni:
 
 <sup>2</sup> Gli esperimenti su vertebrati devono essere limitati al minimo.
 
-Allegato
-
-8a
+Allegato 8a
 
 (art. 14 cpv. 2 lett. c)
 
@@ -2190,7 +2188,7 @@ Prodotti usati per la disinfezione e la preservazione di cadaveri umani o di ani
 [^263]: Introdotto dall’all. n. 1 dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^264]: RS 813.11
 [^265]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/405 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° settembre 2024.
-[^266]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/405 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° settembre 2024.
+[^266]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2025/507 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° settembre 2025.
 [^267]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^268]: RS 814.600
 [^269]: RS 814.610
