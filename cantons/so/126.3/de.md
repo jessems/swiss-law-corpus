@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254732/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. August 2025)
+vom 25. Oktober 2004 (Stand 1. September 2025)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -2156,26 +2156,24 @@ Vergütung für inkonveniente Dienste
 Die nachfolgenden Bestimmungen gelten für Arbeitnehmende, die:
 a) nach Dienstplan an Werktagen zwischen 19.00 und 7.00 Uhr oder am
 Samstag, am Sonntag oder an Feiertagen arbeiten;
-b) ohne Dienstplan (SOJAZ) auf spezielle Anordnung hin am Sonntag
-oder an Feiertagen arbeiten;
+b) ohne Dienstplan auf spezielle Anordnung der oder des zuständigen
+Vorgesetzten an Werktagen zwischen 19.00 und 7.00 Uhr oder am
+Samstag, am Sonntag oder an Feiertagen arbeiten; 2)
 c) im Bereitschaftsdienst (Pikett- oder Präsenzdienst) arbeiten;
 d) Einsätze aus ihrer Freizeit in Folge von Spontanereignissen oder Spontanfällen leisten.
 2
 Lehrpersonen sind vom Geltungsbereich ausgenommen.
 3
-Richter und Richterinnen sind vom Geltungsbereich ausgenommen.2)
+Richter und Richterinnen sind vom Geltungsbereich ausgenommen.3)
 1
 
-§ 142. Bewilligungspflichtige Vergütungen
-Für angeordnete Einsätze von Arbeitnehmenden ohne Dienstplan (SOJAZ)
-zwischen 19.30 und 6.30 Uhr oder am Samstag kann die Anstellungsbehörde bei besonderen Fällen eine Vergütung für inkonveniente Dienste
-(nach § 143 ff. GAV) bewilligen.
-§ 142bis.3) Geldzulage für Spontanereignis
+§ 142. …4)
+§ 142bis.5) Geldzulage für Spontanereignis
 Mitarbeitende ohne Bereitschaftsdienst (Pikett- oder Präsenzdienst), die
 aufgrund eines unvorhergesehenen und unaufschiebbaren Falles oder
 Ereignisses aus ihrer Freizeit auf Abruf in den Einsatz gelangen, haben
 Anspruch auf eine Zulage von 200 Franken pro Einsatz.
-§ 142ter.4) Geldzulage für Spontanfall
+§ 142ter.6) Geldzulage für Spontanfall
 Mitarbeitende ohne Bereitschaftsdienst (Pikett- oder Präsenzdienst), die
 aufgrund ihrer Spezialfunktion (Fachspezialisten und Fachspezialistinnen)
 regelmässig für Fall-Einsätze aus ihrer Freizeit aufgeboten werden, haben
@@ -2191,12 +2189,18 @@ Für Arbeit, die zwischen 23.00 und 06.00 Uhr geleistet wird, wird ein Zeitzusch
 )
 4
 )
+5
+)
+6
+)
 2
 
 44
 
 § 141 Fassung vom 2. April 2024.
+§ 141 Absatz 1 Buchstabe b Fassung vom 26. August 2025.
 § 141 Absatz 3 eingefügt am 1. April 2025.
+§ 142 aufgehoben am 26. August 2025.
 § 142bis eingefügt am 2. April 2024.
 § 142ter eingefügt am 2. April 2024.
 
@@ -2208,7 +2212,10 @@ b) am Samstag, am Sonntag und an Feiertagen rund um die Uhr.
 § 145.2) Geldzulage für das Bereithalten
 Die Zulage für Bereitschaftsdienst beträgt während der gesamten Dauer:
 a) des Präsenzdienstes 6.50 Franken pro Stunde;
-b) des Pikettdienstes 4.50 Franken pro Stunde.
+b) des Pikettdienstes mit einer Reaktionszeit von bis zu maximal 4
+Stunden 4.50 Franken pro Stunde;3)
+d) des Pikettdienstes mit einer Reaktionszeit von mehr als 4 bis maximal
+24 Stunden 1.00 Franken pro Stunde.4)
 § 146. Einsätze aus Bereitschaftsdiensten
 1
 Die Einsätze gelten als Arbeitszeit:
@@ -2221,13 +2228,19 @@ am Samstag, am Sonntag oder an Feiertagen, werden der Zeitzuschlag
 und die Geldzulage nach § 143 ff. GAV gewährt.
 
 1
-2
 
 )
 )
+3
+)
+4
+)
+2
 
 § 144 Fassung vom 2. April 2024.
 § 145 Fassung vom 2. April 2024.
+§ 145 Buchstabe b Fassung vom 26. August 2025.
+§ 145 Buchstabe c eingefügt am 26. August 2025.
 
 45
 
@@ -8848,6 +8861,7 @@ Abs. 1bis, § 327, § 205 Abs. 2) am 1. Juni 2012;
 3. Dezember 2024 am 1. August 2025;
 17. Dezember 2024 (§§ 199, 239 und 329bis) am 1. Juli 2025;
 (§ 46) am 1. August 2025;
-- 1. Juli 2025 am 1. August 2025.
+- 1. Juli 2025 am 1. August 2025;
+- 26. August 2025 am 1. September 2025.
 
 165
