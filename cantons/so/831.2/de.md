@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249402/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "pdf"
 ---
 
 831.2
 Sozialverordnung (SV)
-Vom 29. Oktober 2007 (Stand 1. Januar 2025)
+Vom 29. Oktober 2007 (Stand 1. September 2025)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 173 des Sozialgesetzes (SG) vom 31. Januar 20071)
@@ -1084,10 +1084,13 @@ dazu die nötigen Bestimmungen.
 2
 Personen, die Ergänzungsleistungen zur AHV/IV beziehen, haben Anspruch auf Prämienverbilligung in der Höhe der vom Eidgenössischen Departement des Innern festgelegten Durchschnittsprämie für die obligatorische Krankenpflegeversicherung. Die Prämienverbilligung ist in den Ergänzungsleistungen mit enthalten.
 3
-Personen die wirtschaftliche Hilfe nach Sozialhilferecht beziehen, haben
+Personen, die wirtschaftliche Hilfe nach Sozialhilferecht beziehen, haben
 Anspruch auf Prämienverbilligung in der Höhe ihrer Grundversicherung,
-maximal jedoch in der Höhe der kantonalen Durchschnittsprämie für die
-obligatorische Krankenversicherung. Personen, die neu Sozialhilfeleistungen beziehen und deren Prämie höher ist als die kantonale Durchschnittsprämie, wird bis zum nächstmöglichen Kündigungstermin Prämienverbilligung in der Höhe ihrer Grundversicherung gewährt. Die Prämienverbilligung wird direkt dem Krankenversicherer ausbezahlt und dem Kredit Prämienverbilligung belastet. Die Sozialhilfebehörde meldet die Prämienverbilligung der Ausgleichskasse, unter Angabe der AHV-Nr. der unterstützten Person.
+maximal jedoch in der Höhe der kantonalen Richtprämie für die obligatorische Krankenversicherung. Personen, die neu Sozialhilfeleistungen beziehen und deren Prämie höher ist als die kantonale Richtprämie, wird bis
+zum nächstmöglichen Kündigungstermin Prämienverbilligung in der Höhe
+ihrer Grundversicherung gewährt. Die Prämienverbilligung wird direkt
+dem Krankenversicherer ausbezahlt und dem Kredit Prämienverbilligung
+belastet. Die Sozialhilfebehörde meldet die Prämienverbilligung der Ausgleichskasse, unter Angabe der AHV-Nr. der unterstützten Person.*
 4
 Personen, die durch besondere Verhältnisse wie Naturereignisse, Todesfall, Unglück, Krankheit, Arbeitslosigkeit, Sozialhilfebedürftigkeit, geschäftliche Rückschläge und dergleichen in ihrer Zahlungsfähigkeit stark
 beeinträchtigt sind, können bei der Ausgleichskasse beantragen, dass ihnen eine Prämienverbilligung anstatt nach den massgebenden Steuerwerten nach der wirtschaftlichen Leistungsfähigkeit im Anspruchsjahr ausbezahlt wird. Die Bestimmungen über den betreibungsrechtlichen Notbedarf
@@ -1667,6 +1670,11 @@ Die im Zeitpunkt des Inkrafttretens des Sozialgesetzes vom 31. Januar
 Kraft. Die zuständige Behörde kann diese erneut vollständig überprüfen.
 § 99bis* …
 § 100* …
+§ 100bis*Übergangsbestimmung zur Änderung vom 27. Mai 2025
+1
+Die Prämienverbilligung wird für Personen, die wirtschaftliche Hilfe nach
+Sozialhilferecht gemäss § 71 Absatz 3 beziehen, erstmals für das Jahr 2026
+nach den geänderten Bestimmungen abgewickelt.
 § 101 Inkrafttreten
 1
 Diese Verordnung tritt nach Genehmigung der einschlägigen Bestimmungen durch den Bund am 1. Januar 2008 in Kraft. Vorbehalten bleibt das
@@ -1683,7 +1691,6 @@ Publiziert im Amtsblatt vom 18. Dezember 2007.
 Bundesgenehmigung der Änderungen vom:
 - 31. März 2009 am 26. November 2009;
 - 7. Dezember 2009 am 1. April 2010.
-
 1)
 2)
 3)
@@ -2549,6 +2556,15 @@ c)
 § 87
 § 88
 
+27.05.2025
+27.05.2025
+
+01.09.2025
+01.09.2025
+
+§ 71 Abs. 3
+§ 100bis
+
 Änderung
 eingefügt
 eingefügt
@@ -2588,6 +2604,8 @@ aufgehoben
 aufgehoben
 Sachüberschrift
 geändert
+geändert
+eingefügt
 
 GS 2024, 31
 GS 2024, 31
@@ -2604,6 +2622,8 @@ GS 2024, 31
 GS 2024, 31
 GS 2024, 31
 GS 2024, 31
+GS 2025, 17
+GS 2025, 17
 
 35
 
@@ -3108,6 +3128,7 @@ Element
 § 70 Abs. 1
 § 70 Abs. 2
 § 70 Abs. 4
+§ 71 Abs. 3
 § 73 Abs. 1
 § 76
 
@@ -3116,6 +3137,7 @@ Beschluss
 31.10.2011
 31.10.2011
 02.11.2020
+27.05.2025
 25.10.2021
 25.10.2021
 
@@ -3124,6 +3146,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2021
+01.09.2025
 01.01.2022
 01.01.2022
 
@@ -3224,7 +3247,6 @@ d)
 
 § 92 Abs. 1
 § 92 Abs. 2
-§ 93
 
 38
 
@@ -3233,6 +3255,7 @@ GS 2014, 43
 GS 2011, 54
 GS 2011, 54
 GS 2020, 69
+GS 2025, 17
 GS 2021, 47
 GS 2021, 47
 
@@ -3241,6 +3264,7 @@ GS 2021, 47
 
 Änderung
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3327,22 +3351,18 @@ GS 2024, 14
 
 01.01.2022
 
+25.10.2021
+25.10.2021
+
+01.01.2022
+01.01.2022
+
+Sachüberschrift GS 2021, 47
+geändert
+geändert
 GS 2021, 47
-
-25.10.2021
-25.10.2021
-16.09.2014
-
-01.01.2022
-01.01.2022
-01.01.2015
-
-Sachüberschrift
 geändert
-geändert
-geändert
-Sachüberschrift
-geändert
+GS 2021, 47
 
 GS 2021, 47
 GS 2021, 47
@@ -3368,12 +3388,16 @@ GS 2024, 14
 GS 2024, 14
 GS 2023, 20
 
-GS 2021, 47
-GS 2021, 47
-GS 2014, 41
-
 831.2
 Element
+§ 93
+
+Beschluss
+16.09.2014
+
+Inkrafttreten
+01.01.2015
+
 § 93 Abs. 1
 § 93 Abs. 1, a)
 § 93 Abs. 1, b)
@@ -3400,9 +3424,9 @@ Element
 § 99bis
 § 99bis Abs. 1
 § 100
+§ 100bis
 § 101 Abs. 3
 
-Beschluss
 16.09.2014
 16.09.2014
 16.09.2014
@@ -3429,9 +3453,9 @@ Beschluss
 25.08.2014
 03.09.2012
 07.12.2009
+27.05.2025
 25.08.2015
 
-Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
@@ -3458,9 +3482,12 @@ Inkrafttreten
 01.01.2015
 01.01.2013
 01.01.2010
+01.09.2025
 01.01.2016
 
 Änderung
+Sachüberschrift
+geändert
 geändert
 geändert
 geändert
@@ -3488,8 +3515,10 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
+eingefügt
 
 GS Fundstelle
+GS 2014, 41
 GS 2014, 41
 GS 2014, 41
 GS 2014, 41
@@ -3513,6 +3542,7 @@ GS 2021, 47
 GS 2021, 47
 GS 2014, 32
 GS 2012, 55
+GS 2025, 17
 GS 2015, 33
 
 39
