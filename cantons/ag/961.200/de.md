@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.200"
 title: "Einführungsgesetz zum Arbeitsrecht"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.200/versions/3473/show_as_json"
+version: "2025-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.200/versions/3837/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1582"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Arbeitsrecht
 
 (EG ArR)
 
-Vom 08.11.2011 (Stand 01.07.2024)
+Vom 08.11.2011 (Stand 01.09.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -88,6 +88,8 @@ beschliesst:
 ###### § 7 Bewilligungsfreie Sonntagsverkäufe
 
 <sup>1</sup> Der Regierungsrat bezeichnet für jedes Jahr zwei Sonntage, an denen Arbeitnehmende in Verkaufsgeschäften bewilligungsfrei beschäftigt werden dürfen.
+
+<sup>2</sup> Der Gemeinderat kann für das jeweilige Gemeindegebiet einen weiteren Sonntagsverkaufstag im Jahr festlegen. Davon ausgeschlossen sind der Bundesfeiertag sowie die in der jeweiligen Gemeinde geltenden kantonalen Feiertage gemäss § 6. Ein dritter Sonntagsverkaufstag darf zudem nicht in die Adventszeit fallen. \*
 
 # 4. Ständige kantonale Einigungsstelle
 
@@ -236,6 +238,7 @@ Schmid
 | 08.11.2011 | 01.09.2012 | Erlass | Erstfassung | 2012/5-01 |
 | 06.12.2011 | 01.01.2013 | § 10 Abs. 1 | geändert | 2012/5-02 |
 | 19.09.2023 | 01.07.2024 | § 5a | eingefügt | 2024/04-01 |
+| 04.03.2025 | 01.09.2025 | § 7 Abs. 2 | eingefügt | 2025/05-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -243,6 +246,7 @@ Schmid
 |---|---|---|---|---|
 | Erlass | 08.11.2011 | 01.09.2012 | Erstfassung | 2012/5-01 |
 | § 5a | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
+| § 7 Abs. 2 | 04.03.2025 | 01.09.2025 | eingefügt | 2025/05-02 |
 | § 10 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 
 [^1]: SR 822.11
