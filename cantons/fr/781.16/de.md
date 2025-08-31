@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.16"
 title: "Beschluss über die Strassenverkehrsgebühren"
 lang: "de"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.16/versions/7895/show_as_json"
+version: "2025-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.16/versions/8201/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6091"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Strassenverkehrsgebühren
 
-vom 12.07.1991 (Fassung in Kraft getreten am 01.03.2024)
+vom 12.07.1991 (Fassung in Kraft getreten am 01.09.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -232,6 +232,10 @@ beschliesst:
 - l) für die vom Personal des Amtes ausgeführten Aufgaben und Arbeiten, deren Gebühr durch keine Bestimmung des vorliegenden Beschlusses geregelt wird:
 - m) für alle vom Amt gefällten Entscheide, deren Gebühr durch keine Bestimmung des vorliegenden Beschlusses geregelt wird:
 
+###### Art. 12a Inkasso
+
+<sup>1</sup> Die Gebühren können im Voraus, bar oder per Nachnahme erhoben werden, insbesondere wenn das Konto der Person Zahlungsrückstände aufweist oder wenn sie ihren Wohnsitz ausserhalb des Kantons Freiburg hat.
+
 ###### Art. 13 Aufhebung
 
 <sup>1</sup> Der Beschluss vom 17. Dezember 1974 betreffend die Gebühren in Sachen Strassenverkehr und Schifffahrt wird aufgehoben.
@@ -307,6 +311,7 @@ BL/AGS 1991 f 335 / d 341
 | 28.11.2023 | Art. 1 Abs. 3, b), 1. | geändert | 01.03.2024 | 2023_114 |
 | 28.11.2023 | Art. 12 Abs. 1, h) | aufgehoben | 01.03.2024 | 2023_114 |
 | 28.11.2023 | Art. 12 Abs. 1, i) | aufgehoben | 01.03.2024 | 2023_114 |
+| 23.06.2025 | Art. 12a | eingefügt | 01.09.2025 | 2025_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -371,3 +376,4 @@ BL/AGS 1991 f 335 / d 341
 | Art. 12 | geändert | 22.08.2017 | 01.01.2018 | 2017_069 |
 | Art. 12 Abs. 1, h) | aufgehoben | 28.11.2023 | 01.03.2024 | 2023_114 |
 | Art. 12 Abs. 1, i) | aufgehoben | 28.11.2023 | 01.03.2024 | 2023_114 |
+| Art. 12a | eingefügt | 23.06.2025 | 01.09.2025 | 2025_045 |
