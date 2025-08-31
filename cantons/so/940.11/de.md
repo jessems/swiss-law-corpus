@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "940.11"
 title: "Wirtschafts- und Arbeitsgesetz"
 lang: "de"
-version: "2023-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/940.11/versions/5331/show_as_json"
+version: "2025-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/940.11/versions/5560/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16484"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wirtschafts- und Arbeitsgesetz
 
 (WAG)
 
-Vom 08.03.2015 (Stand 01.07.2023)
+Vom 08.03.2015 (Stand 01.09.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -216,7 +216,7 @@ beschliesst:
 
 <sup>1</sup> Die Bewilligung erlischt von Gesetzes wegen mit der Aufgabe der gastwirtschaftlichen Tätigkeit, mit dem ausdrücklichen Verzicht oder mit dem Tod des Inhabers oder der Inhaberin.
 
-###### § 14 Entzug
+###### § 14 Entzug, Verwarnung und weitere Massnahmen\*
 
 <sup>1</sup> Die Bewilligung wird entzogen, wenn:
 
@@ -226,7 +226,11 @@ beschliesst:
 - d) die öffentliche Ordnung oder Sittlichkeit dies erfordert; oder
 - e) die nach diesem Gesetz geschuldeten Gebühren trotz Mahnung nicht bezahlt werden.
 
-<sup>2</sup> Anstelle des Entzugs kann auch eine Verwarnung ausgesprochen werden.
+<sup>2</sup> Anstelle des Entzugs können in leichten Fällen auch eine Verwarnung ausgesprochen oder Auflagen und Bedingungen verfügt werden.\*
+
+<sup>3</sup> Mit dem Entzug der Bewilligung wird zugleich die Schliessung des Betriebs verfügt.\*
+
+<sup>4</sup> Beschwerden gegen Bewilligungsentzugs- und Schliessungsverfügungen kommt keine aufschiebende Wirkung zu, sofern in der Verfügung nichts anderes angeordnet wird.\*
 
 ### 2.2.2. Ausübung der gastwirtschaftlichen Tätigkeit
 
@@ -1024,9 +1028,25 @@ beschliesst:
 - a) den Vollzug der Bestimmungen über die Anlassbewilligungen gemäss § 9 Absatz 2 und § 23 Absatz 2 und deren Erteilung;
 - b) abweichende Anordnungen (von den Öffnungszeiten) gemäss § 21.
 
+###### § 100<sup>bis</sup>\* Behördliche Kontrollen, Aufsichts- und Verwaltungsmassnahmen
+
+<sup>1</sup> Die zuständigen Behörden können, soweit es zur Sicherstellung der Einhaltung der Bestimmungen dieses Gesetzes und der entsprechenden Verordnung notwendig ist, alle Räumlichkeiten von Betrieben, die der Ausübung von gastwirtschaftlichen Tätigkeiten, dem Handel mit alkoholhaltigen Getränken, der Sexarbeit oder der Durchführung von Kleinspielen dienen oder damit in Zusammenhang stehen sowie gastwirtschaftliche Gelegenheitsanlässe betreten und kontrollieren.
+
+<sup>2</sup> Die Polizeiorgane sind im Rahmen ihrer Vollzugsaufgaben gemäss diesem Gesetz sowie ihrer sicherheitspolizeilichen Aufgabenerfüllung gemäss dem Gesetz über die Kantonspolizei[^94] vom 23. September 1990 befugt, die mit dem Betrieb in Zusammenhang stehenden Räumlichkeiten und gastwirtschaftliche Gelegenheitsanlässe gemäss Absatz 1 zu betreten und zu kontrollieren.
+
+<sup>3</sup> Die zuständigen Behörden treffen die zur sachgerechten Wahrnehmung ihrer Aufsichtspflicht notwendigen Massnahmen. Sie können insbesondere die Benützung von Räumlichkeiten und Einrichtungen untersagen, Betriebe schliessen oder die Durchführung von Anlässen verbieten, sofern:
+
+- a) keine Bewilligung vorliegt;
+- b) wiederholt keine oder eine offensichtlich ungeeignete verantwortliche Person oder keine Stellvertretung vorhanden ist;
+- c) Ruhe und Ordnung ernsthaft gestört oder Personen unmittelbar gefährdet sind;
+- d) die Sicherheit nicht mehr gewährleistet ist;
+- e) behördliche Anordnungen zur Herstellung des gesetzmässigen Zustands trotz schriftlicher Mahnung nicht fristgerecht umgesetzt werden.
+
+<sup>4</sup> Beschwerden gegen Schliessungsverfügungen kommt keine aufschiebende Wirkung zu.
+
 ###### § 101 Verfahren und Rechtsschutz
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verfahren und der Rechtsschutz nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 1970[^94].
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verfahren und der Rechtsschutz nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 1970[^95].
 
 <sup>2</sup> Vorbehalten bleiben besondere bundesrechtliche Verfahrensbestimmungen.
 
@@ -1142,6 +1162,11 @@ GS 2015, 57
 | 24.06.2020 | 01.01.2021 | § 86 Abs. 1 | geändert | GS 2020, 37 |
 | 24.06.2020 | 01.01.2021 | § 86 Abs. 2 | aufgehoben | GS 2020, 37 |
 | 06.07.2022 | 01.07.2023 | § 16 | aufgehoben | GS 2022, 24 |
+| 11.03.2025 | 01.09.2025 | § 14 | Sachüberschrift geändert | GS 2025, 10 |
+| 11.03.2025 | 01.09.2025 | § 14 Abs. 2 | geändert | GS 2025, 10 |
+| 11.03.2025 | 01.09.2025 | § 14 Abs. 3 | eingefügt | GS 2025, 10 |
+| 11.03.2025 | 01.09.2025 | § 14 Abs. 4 | eingefügt | GS 2025, 10 |
+| 11.03.2025 | 01.09.2025 | § 100<sup>bis</sup> | eingefügt | GS 2025, 10 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1156,6 +1181,10 @@ GS 2015, 57
 | § 11 Abs. 1<sup>bis</sup> | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
 | § 12 Abs. 3 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
 | § 12 Abs. 3<sup>bis</sup> | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 14 | 11.03.2025 | 01.09.2025 | Sachüberschrift geändert | GS 2025, 10 |
+| § 14 Abs. 2 | 11.03.2025 | 01.09.2025 | geändert | GS 2025, 10 |
+| § 14 Abs. 3 | 11.03.2025 | 01.09.2025 | eingefügt | GS 2025, 10 |
+| § 14 Abs. 4 | 11.03.2025 | 01.09.2025 | eingefügt | GS 2025, 10 |
 | § 16 | 06.07.2022 | 01.07.2023 | aufgehoben | GS 2022, 24 |
 | Titel 2.5. | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
 | § 37 | 24.06.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 37 |
@@ -1192,6 +1221,7 @@ GS 2015, 57
 | § 73 Abs. 2 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
 | § 86 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
 | § 86 Abs. 2 | 24.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 37 |
+| § 100<sup>bis</sup> | 11.03.2025 | 01.09.2025 | eingefügt | GS 2025, 10 |
 
 [^1]: SR 220.
 [^2]: SR 221.214.1.
@@ -1286,4 +1316,5 @@ GS 2015, 57
 [^91]: Artikel 360a ff. des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911 (SR 220).
 [^92]: Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV) vom 21. Mai 2003 (SR 823.201).
 [^93]: BGS 615.11.
-[^94]: BGS 124.11.
+[^94]: BGS 511.11.
+[^95]: BGS 124.11.
