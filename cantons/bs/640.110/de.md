@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.110"
 title: "Verordnung zum Gesetz über die direkten Steuern"
 lang: "de"
-version: "2024-05-01"
-source: "https://www.lexfind.ch/tolv/247430/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/263968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3056"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Direkte Steuern
 
 Verordnung zum Gesetz über die direkten Steuern
 (Steuerverordnung, StV)
-Vom 14. November 2000 (Stand 1. Mai 2024)
+Vom 14. November 2000 (Stand 1. September 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 in Ausführung des Gesetzes über die direkten Steuern (StG) vom 12. April 2000 1),
 beschliesst:
@@ -1515,9 +1515,9 @@ Mitglieder oder Angestellte der Steuerbehörden, die in einem Zivil-, Straf- ode
 
 25
 
-Direkte Steuern
-
 640.110
+
+Direkte Steuern
 
 5.I.2. Amtshilfe
 § 97
@@ -1560,11 +1560,112 @@ Die Publikation enthält den Namen der steuerpflichtigen Person, die Bezeichnung
 Dispositiv der Entscheidung oder den Hinweis, dass die Steuerfaktoren bei der Steuerbehörde eingesehen werden können.
 1
 
+5.II.4 Elektronische Zustellung von Verfügungen und Rechnungen *
+§ 100a *
+
+Allgemeine Bestimmungen
+
+Die Zustellung von Dokumenten von der Steuerverwaltung an die steuerpflichtige Person erfolgt
+grundsätzlich mit gewöhnlicher Post.
+1
+
 26
 
 640.110
 
 Direkte Steuern
+
+Mit Einverständnis der steuerpflichtigen Person kann die Zustellung auf elektronischem Weg erfol gen (E-Zustellung).
+3
+Die E-Zustellung ist möglich für provisorische und definitive Veranlagungsverfügungen (inkl. Veranlagungsprotokoll, Rechnung, Kontoauszug und allfällige weitere Beilagen) der kantonalen Steuern
+(inkl. die der kantonalen Steuerverwaltung nach § 229a StG zu Veranlagung und Bezug übertragenen
+Steuern) und der direkten Bundessteuer (E-Informationen).
+4
+Die E-Zustellung ist insbesondere nicht möglich für:
+a)
+steuerpflichtige natürliche Personen, die gesetzlich oder vertraglich vertreten sind;
+b)
+steuerpflichtige juristische Personen;
+c)
+die Nachsteuern, die Quellensteuer, die Grundstückgewinnsteuer, die Erbschafts- und
+Schenkungssteuer und die Handänderungssteuer;
+d)
+Einspracheentscheide.
+2
+
+Die E-Zustellung erfolgt über eine von der PostFinance AG oder einer Bank (E-Dienstleister) betriebene elektronische Plattform (E-Plattform), welche es der Steuerverwaltung erlaubt, E-Informationen
+für eine steuerpflichtige Person in einem elektronischen Postfach zu hinterlegen. Gleichzeitig kann die
+steuerpflichtige Person die E-Plattform für die Zahlungsabwicklungen ihrer Steuerrechnungen nutzen
+(E-Banking).
+5
+
+§ 100b *
+
+Steuergeheimnis
+
+Das Steuergeheimnis gemäss § 138 StG gilt für E-Dienstleister und von diesen beigezogene Dritte
+umfassend und in gleicher Weise wie für die Steuerbehörden.
+1
+
+§ 100c *
+
+An- und Abmeldung
+
+Die E-Zustellung von E-Informationen erfolgt nach vorgängiger Anmeldung durch die steuerpflichtige Person.
+2
+Eine An- und Abmeldung für die E-Zustellung von E-Informationen ist jederzeit möglich.
+3
+Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie gemeinsam handelnde Per sonen, die in rechtlich und tatsächlich ungetrennter eingetragener Partnerschaft leben, haben eine
+gemeinsame E-Plattform zu bezeichnen, auf welcher die Zustellung von E-Informationen ausschliesslich zu erfolgen hat.
+4
+Im Zeitpunkt der Eheschliessung, der rechtlichen oder tatsächlichen Trennung, der Scheidung sowie
+des Todes werden bestehende Anmeldungen für die E-Zustellung von E-Informationen deaktiviert.
+1
+
+§ 100d *
+
+Nutzungsbedingungen
+
+Mit der Anmeldung für die E-Zustellung von E-Informationen willigt die steuerpflichtige Person in
+die von der Steuerverwaltung aufgestellten Nutzungsbedingungen ein.
+2
+Ab diesem Zeitpunkt erhält die steuerpflichtige Person die E-Informationen elektronisch zugestellt.
+3
+Mit der Einwilligung in die Nutzungsbedingungen erteilt die steuerpflichtige Person gleichzeitig die
+Einwilligung zur Abwicklung von Zahlungen über E-Banking.
+4
+Die Nutzungsbedingungen sowie Informationen über deren Änderung werden auf der Internetseite
+der Steuerverwaltung veröffentlicht.
+1
+
+§ 100e *
+
+Zustellung von E-Informationen
+
+Die Steuerverwaltung stellt die E-Information in der E-Plattform des E-Dienstleisters zur Abholung
+bereit.
+2
+Steht die E-Information zur Abholung bereit, versendet der E-Dienstleister eine elektronische Abholungseinladung an die von der steuerpflichtigen Person im Rahmen der Registrierung für die E-Platt form hinterlegte E-Mail-Adresse.
+1
+
+27
+
+640.110
+
+Direkte Steuern
+
+Ausnahmsweise kann anstelle einer E-Zustellung eine postalische Zustellung erfolgen. Diese bedarf
+keiner vorgängigen Mitteilung an die steuerpflichtige Person.
+3
+
+§ 100f *
+
+Zustellzeitpunkt von E-Informationen
+
+Die elektronische Zustellung entfaltet die gleichen Wirkungen wie die postalische Zustellung.
+Die E-Informationen gelten mit der Bereitstellung in der E-Plattform des E-Dienstleisters als zuge stellt.
+1
+2
 
 5.III. Veranlagungsverfahren
 5.III.1. Zustellung der Steuererklärungsformulare
@@ -1615,6 +1716,12 @@ Das Steuererklärungsformular kann auch dem Schenker oder der Schenkerin zugeste
 diese Person die Übernahme der Steuerzahlung erklärt.
 1
 
+28
+
+640.110
+
+Direkte Steuern
+
 5.III.2. Abgabe der Steuererklärung
 5.III.2.a) Allgemeines
 § 106
@@ -1624,12 +1731,6 @@ bei Vorliegen triftiger Gründe und bei Leistung einer angemessenen Akontozahlun
 2
 Die Steuererklärung ist auch dann abzugeben, wenn das Einkommen und das Vermögen die steuerfreie Grenze nicht übersteigen.
 1
-
-27
-
-640.110
-
-Direkte Steuern
 
 5.III.2.b) Gebühren bei nicht rechtzeitiger Abgabe der Steuererklärung
 § 107 *
@@ -1677,17 +1778,16 @@ Steuerschulden zu bezahlen, bevor sie beim Handelsregisteramt Löschung beantrag
 
 …*
 Für die Ausstellung von Steuerausweisen wird eine Gebühr von 40 Franken erhoben. *
+29
+
+Direkte Steuern
+
+640.110
 
 5.III.3. Veranlagungsperiode
 § 111
 Die Veranlagung ist von der Steuerverwaltung grundsätzlich innert eines Jahres seit Abgabe der voll ständig ausgefüllten Steuererklärung vorzunehmen.
 1
-
-28
-
-Direkte Steuern
-
-640.110
 
 5.IV. Quellensteuerverfahren
 5.IV.1. Abrechnung, Ablieferung und Rückerstattung *
@@ -1732,6 +1832,12 @@ Die Steuerverwaltung kann die Bezugsprovision kürzen oder streichen, wenn die S
 der Schuldner der steuerbaren Leistung die Verfahrenspflichten verletzt. *
 1
 
+30
+
+640.110
+
+Direkte Steuern
+
 5.IV.4. Meldepflicht *
 § 114a *
 Die Arbeitgeberinnen und Arbeitgeber müssen die Beschäftigung von Personen, die nach § 90 oder
@@ -1740,18 +1846,11 @@ auf dem dafür vorgesehenen Formular melden. *
 2
 Übermittelt die Arbeitgeberin bzw. der Arbeitgeber die Quellensteuerabrechnung elektronisch, so
 kann sie bzw. er Neuanstellungen mittels monatlicher Abrechnung melden. *
-1
-
-29
-
-640.110
-
-Direkte Steuern
-
+3
 Die Arbeitnehmerinnen und Arbeitnehmer müssen der Arbeitgeberin bzw. dem Arbeitgeber Änderungen von Sachverhalten melden, die für die Erhebung der Quellensteuer massgebend sind. Die
 Arbeitgeberin bzw. der Arbeitgeber meldet die Änderungen innerhalb der Fristen nach den Abs. 1
 und 2 der Steuerverwaltung. *
-3
+1
 
 5.IV.5. Sicherstellung *
 § 115 *
@@ -1791,19 +1890,20 @@ Die den Gemeinden Bettingen und Riehen nach Massgabe von § 228 Abs. 3 StG sowie
 Im Ausland wohnhafte Empfängerinnen und Empfänger von Renten aus Vorsorge *
 
 Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen die Renten von im Ausland wohnhaften Empfängerinnen und Empfängern nach § 100 des Gesetzes der Quellensteuer. *
-2
+1
+
+31
+
+640.110
+
+Direkte Steuern
+
 Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem andern Vertragsstaat zusteht, so hat
 sich die Schuldnerin bzw. der Schuldner der steuerbaren Leistung den ausländischen Wohnsitz der
 Empfängerin oder des Empfängers schriftlich bestätigen zu lassen und diesen periodisch zu überprü fen. *
 3
 …*
-1
-
-30
-
-640.110
-
-Direkte Steuern
+2
 
 § 120a *
 
@@ -1855,6 +1955,12 @@ eine ausländische Personalverleiherin bzw. ein ausländischer Personalverleiher
 Einsatzbetrieb im Kanton verleiht und die Vergütung der Leistung von diesem Einsatzbetrieb getragen wird.
 1
 
+32
+
+640.110
+
+Direkte Steuern
+
 5.V. Weitere Verfahren
 5.V.1. Verfahren bei Steuerbefreiungen
 § 122
@@ -1863,14 +1969,7 @@ Jahresbericht und der Jahresrechnung einzureichen.
 2
 Die Anerkennung der Steuerbefreiung wird in Form eines schriftlichen Bescheids mitgeteilt, eine
 Ablehnung mittels einer einsprachefähigen Verfügung.
-1
-
-31
-
-640.110
-
-Direkte Steuern
-
+3
 Die Steuerbefreiung entbindet die juristische Person nicht von ihren Mitwirkungspflichten. Sie hat
 anstelle der Steuererklärung alle zwei Jahre einen Fragebogen und die entsprechenden Jahresrechnun gen einzureichen. Änderungen der Statuten und Reglemente sind der Steuerverwaltung unverzüglich
 mitzuteilen. Die Vorschriften über die Abgabe der Steuererklärung und das Veranlagungsverfahren
@@ -1884,7 +1983,7 @@ Aufhebung gilt für die Steuerperioden, für die der Fragebogen nicht oder vor n
 Jahr abgegeben worden ist. Die Aufhebung gilt rückwirkend für frühere Steuerperioden, wenn die
 Verhältnisse, die zur Steuerbefreiung berechtigten, dahingefallen sind und dies der Steuerverwaltung
 verschwiegen worden ist. Die Durchführung eines Nachsteuer- oder Strafverfahrens bleibt vorbehalten.
-3
+1
 
 5.V.2. Verfahren bei Holding- und Domizilgesellschaften
 § 123 *
@@ -1919,6 +2018,12 @@ d)
 die erforderlichen Beweismittel oder deren Bezeichnung.
 1
 
+33
+
+640.110
+
+Direkte Steuern
+
 5.V.4. Inventarverfahren
 § 126
 Für die Inventaraufnahme und das Inventarverfahren findet, soweit das kantonale Recht keine abweichenden Vorschriften enthält, die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer sinngemässe Anwendung.
@@ -1926,12 +2031,6 @@ Für die Inventaraufnahme und das Inventarverfahren findet, soweit das kantonale
 Das Inventar beschränkt sich, wenn die verstorbene Person ihren letzten Wohnsitz nicht im Kanton
 hatte, auf das im Kanton steuerbare Vermögen.
 1
-
-32
-
-640.110
-
-Direkte Steuern
 
 5.VI. Die Steuerrekurskommission
 5.VI.1. Organisation
@@ -1993,20 +2092,21 @@ die Wahrnehmung der ihnen vom Präsidenten oder von der Präsidentin delegierten
 d)
 die Redaktion von Verfügungen, Entscheiden, Vernehmlassungen und Mitteilungen an
 Parteien und Behörden,
+34
+
+640.110
+
+Direkte Steuern
+
 e)
-die Protokollführung an den Kommissionssitzungen,
 f)
+
+die Protokollführung an den Kommissionssitzungen,
 die Überwachung des Rechnungswesens.
 
 Die Kommissionssekretäre und Kommissionssekretärinnen haben in den Verhandlungen beratende
 Stimme.
 2
-
-33
-
-640.110
-
-Direkte Steuern
 
 5.VI.2. Verfahren
 § 131
@@ -2072,6 +2172,12 @@ Die Steuerrekurskommission kann Zeuginnen und Zeugen einvernehmen. Die Bestimmun
 Die Steuerrekurskommission führt ihre Beratungen unter Ausschluss der Parteien durch.
 1
 
+35
+
+640.110
+
+Direkte Steuern
+
 § 134 *
 
 d) Eröffnung und Ausfertigung von Entscheiden
@@ -2080,18 +2186,11 @@ Die Steuerrekurskommission teilt ihren Entscheid den Parteien ohne Verzug im Dis
 den Fällen, in denen keine Begründung des Entscheids erfolgt, weist sie die Parteien darauf hin, dass
 sie binnen zehn Tagen schriftlich die Begründung verlangen können, ansonsten der Entscheid in
 Rechtskraft erwachse. In den Fällen, in denen eine schriftliche Begründung erfolgt, beginnt die Re kursfrist mit deren Zustellung zu laufen.
-1
-
-34
-
-640.110
-
-Direkte Steuern
-
+2
 Der Entscheid der Steuerrekurskommission ist als solcher zu bezeichnen und hat Angaben über ihre
 Besetzung, das Dispositiv und im Falle eines begründeten Entscheids eine Rechtsmittelbelehrung zu
 enthalten.
-2
+1
 
 § 135 *
 
@@ -2142,24 +2241,22 @@ nicht periodischen Steuern (Grundstückgewinn-, Erbschafts- und Schenkungssteuer
 Entstehung des Steueranspruchs.
 1
 
-6.I.3. Belastungs- und Rückerstattungszins
-§ 139
-1
-
 7)
-
-Der Belastungszins wird auf allen nach Fälligkeit geleisteten Steuerzahlungen erhoben.
 
 § 137 Abs. 1: Sätze für den Zinsausgleich: Siehe Anhang Ziff. 2.
 
-35
+36
 
 Direkte Steuern
 
 640.110
 
+6.I.3. Belastungs- und Rückerstattungszins
+§ 139
+Der Belastungszins wird auf allen nach Fälligkeit geleisteten Steuerzahlungen erhoben.
 Der Rückerstattungszins wird auf zuviel bezogenen Steuerbeträgen, die auf eine nachträglich herabgesetzte definitive oder provisorische Veranlagung zurückzuführen sind, gewährt. Er entspricht dem
 Belastungszins.
+1
 2
 
 6.I.4. Quellensteuern
@@ -2203,7 +2300,7 @@ Die Stundung oder die Zahlung in Raten befreit nicht von der Zinspflicht.
 Gesuche um Zahlungserleichterungen sind grundsätzlich schriftlich und begründet einzureichen.
 1
 
-36
+37
 
 640.110
 
@@ -2268,7 +2365,7 @@ Entscheides, daneben auch die Entwicklung seit der Veranlagung, auf die sich das
 Der Erlassentscheid wird der gesuchstellenden Person schriftlich mitgeteilt. Er enthält eine kurze Begründung
 1
 
-37
+38
 
 Direkte Steuern
 
@@ -2309,7 +2406,7 @@ Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2001 wirksam. Au
 Zeitpunkt wird die Verordnung zum Gesetz über die direkten Steuern vom 30. Januar 1990 aufgehoben.
 1
 
-38
+39
 
 640.110
 
@@ -2796,7 +2893,7 @@ aufgehoben
 
 -
 
-39
+40
 
 640.110
 
@@ -3311,7 +3408,7 @@ aufgehoben
 
 -
 
-40
+41
 
 640.110
 
@@ -3828,7 +3925,7 @@ KB 05.12.2020
 
 bis
 
-41
+42
 
 640.110
 
@@ -4349,7 +4446,7 @@ bis
 
 bis
 
-42
+43
 
 640.110
 
@@ -4614,7 +4711,77 @@ geändert
 
 KB 23.03.2024
 
-43
+24.06.2025
+
+01.09.2025
+
+Titel 5.II.4
+
+eingefügt
+
+KB 28.06.2025
+
+24.06.2025
+
+01.09.2025
+
+§ 100a
+
+eingefügt
+
+KB 28.06.2025
+
+24.06.2025
+
+01.09.2025
+
+§ 100b
+
+eingefügt
+
+KB 28.06.2025
+
+24.06.2025
+
+01.09.2025
+
+§ 100c
+
+eingefügt
+
+KB 28.06.2025
+
+24.06.2025
+
+01.09.2025
+
+§ 100d
+
+eingefügt
+
+KB 28.06.2025
+
+24.06.2025
+
+01.09.2025
+
+§ 100e
+
+eingefügt
+
+KB 28.06.2025
+
+24.06.2025
+
+01.09.2025
+
+§ 100f
+
+eingefügt
+
+KB 28.06.2025
+
+44
 
 640.110
 
@@ -5101,7 +5268,7 @@ aufgehoben
 
 -
 
-44
+45
 
 640.110
 
@@ -5620,7 +5787,7 @@ KB 05.12.2020
 
 bis
 
-45
+46
 
 640.110
 
@@ -6141,7 +6308,7 @@ bis
 
 bis
 
-46
+47
 
 640.110
 
@@ -6165,6 +6332,76 @@ Fundstelle
 eingefügt
 
 -
+
+Titel 5.II.4
+
+24.06.2025
+
+01.09.2025
+
+eingefügt
+
+KB 28.06.2025
+
+§ 100a
+
+24.06.2025
+
+01.09.2025
+
+eingefügt
+
+KB 28.06.2025
+
+§ 100b
+
+24.06.2025
+
+01.09.2025
+
+eingefügt
+
+KB 28.06.2025
+
+§ 100c
+
+24.06.2025
+
+01.09.2025
+
+eingefügt
+
+KB 28.06.2025
+
+§ 100d
+
+24.06.2025
+
+01.09.2025
+
+eingefügt
+
+KB 28.06.2025
+
+§ 100e
+
+24.06.2025
+
+01.09.2025
+
+eingefügt
+
+KB 28.06.2025
+
+§ 100f
+
+24.06.2025
+
+01.09.2025
+
+eingefügt
+
+KB 28.06.2025
 
 § 103 Abs. 1
 
@@ -6586,6 +6823,21 @@ eingefügt
 
 -
 
+48
+
+640.110
+
+Direkte Steuern
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 133 Abs. 3
 
 22.03.2011
@@ -6655,21 +6907,6 @@ KB 23.03.2024
 geändert
 
 KB 23.03.2024
-
-47
-
-640.110
-
-Direkte Steuern
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Titel 6.II.2.
 
@@ -6921,7 +7158,7 @@ eingefügt
 
 -
 
-48
+49
 
 Steuerverordnung
 
@@ -6980,4 +7217,12 @@ für das Kalenderjahr 2025 bei natürlichen und juristischen Personen auf 1 % f�
 auf Steuervorauszahlungen und auf 3,5 % für Belastungszins bei Steuerausständen (RRB vom
 29. 10. 2024, KB 02. 11. 2024).
 
-1
+–
+
+für das Kalenderjahr 2026 bei natürlichen und juristischen Personen auf 0,5 % für Gutschriftszins auf Steuervorauszahlungen und auf 3,5 % für Belastungszins bei Steuerausständen
+(RRB vom 16.09.2025, KB 20.09.2025).
+
+–
+
+für das Kalenderjahr 2027 bei natürlichen und juristischen Personen auf 0,5 % für Gutschriftszins auf Steuervorauszahlungen und auf 3,5 % für Belastungszins bei Steuerausständen
+(RRB vom 22.09.2026, KB 26.09.2026).
