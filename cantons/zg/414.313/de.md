@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.313"
 title: "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2025-03-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.313/versions/2677/show_as_json"
+version: "2025-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.313/versions/2678/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35003"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren an der Hochschule Luzern, FH Zentralschweiz
 
 (Gebührenverordnung HSLU, GebVo-HSLU)
 
-Vom 13. Dezember 2024 (Stand 1. März 2025)
+Vom 13. Dezember 2024 (Stand 1. September 2025)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -57,6 +57,8 @@ beschliesst:
 
 - a. für immatrikulierte Studierende pro Semester Fr. 800.–
 - b. für Hörerinnen und Hörer, pro Semester mindestens Fr. 200.– bis maximal Fr. 800.–, abgestuft nach Zahl der ECTS-Punkte aller besuchten Veranstaltungen.
+
+<sup>1<sup>bis</sup></sup> Ausländische Studierende haben neben den allgemeinen Studiengebühren eine zusätzliche Studiengebühr von Fr. 500.– pro Semester zu entrichten. Dies gilt nicht für ausländische Studierende, deren Wohnsitzkanton für sie FHV-Beiträge leistet. \*
 
 <sup>2</sup> Weitere Kosten, namentlich für Lehrmittel, Arbeitsmaterialien oder Studienreisen, werden zusätzlich kostendeckend in Rechnung gestellt.
 
@@ -140,9 +142,11 @@ GS 2025/005
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 13.12.2024 | 01.03.2025 | Erlass | Erstfassung | GS 2025/005 |
+| 13.12.2024 | 01.09.2025 | Art. 4 Abs. 1<sup>bis</sup> | eingefügt | GS 2025/005 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.12.2024 | 01.03.2025 | Erstfassung | GS 2025/005 |
+| Art. 4 Abs. 1<sup>bis</sup> | 13.12.2024 | 01.09.2025 | eingefügt | GS 2025/005 |
