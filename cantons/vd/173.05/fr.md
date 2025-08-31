@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.05"
 title: "LOI sur la computation des délais comprenant un samedi"
 lang: "fr"
-version: "1966-06-03"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2a01a19c-382a-46da-a8f3-b7c8e0184507/html"
+version: "2025-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.05?id=1467b577-0071-48e7-aba8-1ee771a14188"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22750"
 format: "portal-html"
 ---
@@ -26,6 +26,8 @@ décrète
 ###### Art. 1[^1]
 
 <sup>1</sup> Pour les délais légaux de droit vaudois et pour les délais fixés en application de la législation vaudoise, le samedi est assimilé à un jour férié.
+
+<sup>2</sup> Un acte adressé par envoi postal qui est remis à son destinataire, sans qu'une signature soit requise, un samedi, un dimanche ou un jour férié selon le droit fédéral ou cantonal, est réputé notifié le premier jour ouvrable qui suit.
 
 ###### Art. 2
 
