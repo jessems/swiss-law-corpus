@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.700"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/240629/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4165"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Beihilfen
 (EG/ELG)
 1)
 
-Vom 11. November 1987 (Stand 1. Januar 2017)
+Vom 11. November 1987 (Stand 1. September 2025)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag seiner beratenden Kommission,
 beschliesst:
@@ -40,10 +40,13 @@ Beiträge an die Kosten des Umweltschutzabonnementes aus.
 A. Ergänzungsleistungen
 § 2*
 
-Anspruchsberechtigung
+Allgemeines *
 
 Die Anspruchsberechtigung auf Ergänzungsleistungen richtet sich nach dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006
 (Bundesgesetz).
+2
+Personen, die keine Leistungen der Sozialhilfe beziehen und aufgrund der Steuerdaten Anspruch auf
+Ergänzungsleistungen haben könnten, werden regelmässig persönlich angeschrieben. Der Regierungsrat regelt das Nähere 2) *
 1
 
 § 3*
@@ -64,25 +67,28 @@ Bei Behindertenheimen entsprechen die anrechenbaren Taxen den Kosten für die ni
 Leistungen gemäss § 19 des Gesetzes über die Behindertenhilfe (BHG) vom 14.09.2016. *
 3
 Die Vorschriften des kantonalen Staatsbeitragsgesetzes sind für die Festsetzung der für die Ergänzungsleistungen anrechenbaren Taxen gemäss Abs. 1 dieses Gesetzes anzuwenden. *
-4
-Für Heime ohne festgesetzte Taxgrenzen setzt der Regierungsrat einen für die Ergänzungsleistungen
-anrechenbaren Höchstbetrag pro Tag fest.
-5
-Der Regierungsrat setzt den Betrag für persönliche Auslagen von Anspruchsberechtigten in Heimen
-und Spitälern fest. *
 1
 
 1)
+2)
 
 Abschnitt A vom Eidgenössischen Departement des Innern genehmigt am 18. 2. 1988.
+§2 Abs. 2 vom Eidgenössischen Departement des Inneren genehmigt am 18.Juni 2025.
 
 1
 
 Ergänzungsleistungen zur AHV/IV: Gesetz
 
-§ 5*
-
 832.700
+
+Für Heime ohne festgesetzte Taxgrenzen setzt der Regierungsrat einen für die Ergänzungsleistungen
+anrechenbaren Höchstbetrag pro Tag fest.
+5
+Der Regierungsrat setzt den Betrag für persönliche Auslagen von Anspruchsberechtigten in Heimen
+und Spitälern fest. *
+4
+
+§ 5*
 
 Vermögensverzehr *
 
@@ -146,7 +152,13 @@ Die mit der Durchführung dieses Gesetzes betrauten Organe haben über vertrauli
 Verschwiegenheit zu bewahren.
 1
 
+2
+
+Ergänzungsleistungen zur AHV/IV: Gesetz
+
 § 10 *
+
+832.700
 
 Meldepflicht
 
@@ -154,13 +166,7 @@ Die Anspruchs- und Inkassoberechtigten sind verpflichtet, Änderungen in ihren p
 zu melden.
 1
 
-2
-
-Ergänzungsleistungen zur AHV/IV: Gesetz
-
 § 11
-
-832.700
 
 Finanzierung
 
@@ -189,7 +195,7 @@ sind prozess- und verfahrensleitende Verfügungen. Hinsichtlich des Verfahrens g
 Kantonale Rechtsmittel
 
 Gegen Einspracheentscheide oder Verfügungen, gegen welche eine Einsprache ausgeschlossen ist,
-können die Betroffenen innerhalb von 30 Tagen nach deren Eröffnung beim Sozialversicherungsgericht Beschwerde erheben. Im Übrigen gelten die Bestimmungen des Sozialversicherungsgerichtsgesetzes (SVGG) 2) und des ATSG.
+können die Betroffenen innerhalb von 30 Tagen nach deren Eröffnung beim Sozialversicherungsgericht Beschwerde erheben. Im Übrigen gelten die Bestimmungen des Sozialversicherungsgerichtsgesetzes (SVGG) 3) und des ATSG.
 1
 
 § 13 *
@@ -217,7 +223,17 @@ In Härtefällen können an Ergänzungsleistungs- und Beihilfebezüger und -bez�
 Einzelheiten regelt der Regierungsrat auf dem Verordnungsweg. *
 1
 
+3)
+
+§ 12a: Gesetzestitel redaktionell berichtigt.
+
+3
+
+Ergänzungsleistungen zur AHV/IV: Gesetz
+
 § 15
+
+832.700
 
 Wohnsitzvoraussetzung
 
@@ -227,17 +243,7 @@ Basel-Stadt, sofern sie innerhalb der letzten 15 Jahre während 10 Jahren Wohnsi
 …*
 1
 
-2)
-
-§ 12a: Gesetzestitel redaktionell berichtigt.
-
-3
-
-Ergänzungsleistungen zur AHV/IV: Gesetz
-
 § 16
-
-832.700
 
 Wiedererlangung des Wohnsitzes
 
@@ -295,20 +301,20 @@ Der Anspruch auf zugesprochene, aber unzustellbare Beihilfen erlischt, wenn inne
 Zahlung verlangt wird.
 1
 
+4
+
+Ergänzungsleistungen zur AHV/IV: Gesetz
+
 § 21a *
+
+832.700
 
 Ableben der anspruchsberechtigten Person
 
 Nach dem Ableben der anspruchsberechtigten Person erfolgt keine Nachzahlung der kantonalen Beihilfe.
 1
 
-4
-
-Ergänzungsleistungen zur AHV/IV: Gesetz
-
 § 22
-
-832.700
 
 Rückerstattung und Erlass
 
@@ -374,7 +380,6 @@ Vergünstigung des Monatsabonnementes beschliessen.
 § 26 *
 
 …
-
 5
 
 Ergänzungsleistungen zur AHV/IV: Gesetz
@@ -943,6 +948,26 @@ geändert
 
 KB 05.10.2016
 
+19.03.2025
+
+01.09.2025
+
+§2
+
+Titel geändert
+
+KB 22.03.2025
+
+19.03.2025
+
+01.09.2025
+
+§ 2 Abs. 2
+
+eingefügt
+
+KB 22.03.2025
+
 8
 
 832.700
@@ -979,6 +1004,26 @@ KB 14.11.1987
 totalrevidiert
 
 -
+
+§2
+
+19.03.2025
+
+01.09.2025
+
+Titel geändert
+
+KB 22.03.2025
+
+§ 2 Abs. 2
+
+19.03.2025
+
+01.09.2025
+
+eingefügt
+
+KB 22.03.2025
 
 §3
 
@@ -1410,6 +1455,21 @@ aufgehoben
 
 -
 
+9
+
+832.700
+
+Ergänzungsleistungen zur AHV/IV: Gesetz
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 24
 
 18.05.2003
@@ -1429,21 +1489,6 @@ totalrevidiert
 Titel geändert
 
 -
-
-9
-
-832.700
-
-Ergänzungsleistungen zur AHV/IV: Gesetz
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 24a Abs. 1
 
