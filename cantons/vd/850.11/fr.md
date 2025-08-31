@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/236235/fr"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2023 (Actuelle)
-Document généré le : 27.02.2024
+Entrée en vigueur dès le 01.09.2025 (Actuelle)
+Document généré le : 09.09.2025
 
 LOI
 850.11
@@ -971,17 +971,14 @@ Dispositions générales
 
 Art. 21
 
-Etablissement médico-social et établissement psycho-social médicalisé 11
+Etablissement médico-social et établissement psycho-social médicalisé 11, 16
 
-1 Un établissement médico-social, au sens de la présente loi, est l'établissement médico-social reconnu
+1 Un établissement médico-social, au sens la présente loi, est un établissement médico-social reconnu
 
-d'intérêt public sur la base de la LPFES[A] .
-
+d'intérêt public au sens de la LPFES ou un établissement médico-social non-reconnu d'intérêt public
+signataire d'une convention conclue sur la base de l'article 9, alinéa 1, chiffre 6 de la LPFES avec le
+département.
 2 Un EPSM, au sens de la présente loi, est un EMS reconnu d'intérêt public sur la base de la LPFES.
-
-[A] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
-
-public (BLV 810.01)
 
 Art. 21a
 
@@ -1000,8 +997,10 @@ l'assurance obligatoire des soins.
 à celle prévue par les articles 26 et 26 f LPFES[A] en faveur des EMS reconnus d'intérêt public.
 
 11
+16
 
 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 03.06.2025 entrée en vigueur le 01.09.2025
 
 14
 
