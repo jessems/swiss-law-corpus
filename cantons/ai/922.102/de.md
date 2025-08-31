@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.102"
 title: "Standeskommissionsbeschluss über die Jagd"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/255294/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33541"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Jagd
 (StKB Jagd)
-vom 6. Juli 2021 (Stand 1. Juli 2025)
+vom 6. Juli 2021 (Stand 1. September 2025)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 1 Abs. 1 der Verordnung zum Jagdgesetz vom 13. Juni
 1989 (JaV),
@@ -871,6 +871,16 @@ Inhalt geändert
 
 2025-20
 
+26.08.2025
+
+01.09.2025
+
+Anhang 2
+
+Inhalt geändert
+
+2025-28
+
 11
 
 922.102
@@ -1168,6 +1178,16 @@ Inhalt geändert
 
 2025-20
 
+Anhang 2
+
+26.08.2025
+
+01.09.2025
+
+Inhalt geändert
+
+2025-28
+
 Anhang 3
 
 28.06.2022
@@ -1188,16 +1208,6 @@ Inhalt geändert
 
 2023-14
 
-Anhang 3
-
-15.07.2024
-
-15.07.2024
-
-Inhalt geändert
-
-2024-15
-
 12
 
 922.102
@@ -1212,6 +1222,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Anhang 3
+
+15.07.2024
+
+15.07.2024
+
+Inhalt geändert
+
+2024-15
 
 Anhang 3
 
@@ -1243,7 +1263,7 @@ Kanton Appenzell Innerrhoden
 922.102-A2
 
 Anhang 2: Jagd- und Schusszeiten
-(Stand 1. August 2025)
+(Stand 26. August 2025)
 
 Hochwildjagd
 Die ordentliche Hochwildjagd findet vom 1. September 2025 bis zum 27.
@@ -1254,22 +1274,22 @@ Es gelten die folgenden Schusszeiten:
 01. September 2025 bis
 06. September 2025
 
-05:45 Uhr bis 20:20 Uhr
+05:45 Uhr bis 20:40 Uhr
 
 08. September 2025 bis
 13. September 2025
 
-05:50 Uhr bis 20:10 Uhr
+05:50 Uhr bis 20:30 Uhr
 
 15. September 2025 bis
 20. September 2025
 
-06:00 Uhr bis 20:05 Uhr
+06:00 Uhr bis 20:15 Uhr
 
 22. September 2025 bis
 27. September 2025
 
-06:15 Uhr bis 19:45 Uhr
+06:10 Uhr bis 20:00 Uhr
 
 1
 
