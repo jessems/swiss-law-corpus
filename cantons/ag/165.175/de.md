@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.175"
 title: "Verordnung über die Löhne besonderer Personalkategorien"
 lang: "de"
-version: "2025-05-01"
-source: "https://www.lexfind.ch/tolv/251961/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/87"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Löhne besonderer Personalkategorien
-Vom 19. September 2001 (Stand 1. Mai 2025)
+Vom 19. September 2001 (Stand 1. September 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 25 Abs. 1 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 1) und § 2 Abs. 1 lit. a und b sowie Anhang II
@@ -251,6 +251,7 @@ Beschluss
 12.06.2024
 12.06.2024
 12.03.2025
+25.06.2025
 
 6
 
@@ -289,6 +290,7 @@ Inkrafttreten
 01.08.2024
 01.08.2024
 01.05.2025
+01.09.2025
 
 Element
 Erlass
@@ -325,6 +327,7 @@ Anhang III
 Anhang IV
 Anhang V
 Anhang I
+Anhang II
 
 Änderung
 Erstfassung
@@ -355,6 +358,7 @@ eingefügt
 Inhalt geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -397,6 +401,7 @@ AGS Fundstelle
 2024/05-09
 2024/05-09
 2025/02-06
+2025/05-09
 
 165.175
 
@@ -424,6 +429,7 @@ Anhang I
 Anhang I
 Anhang I
 Anhang I
+Anhang II
 Anhang II
 Anhang II
 Anhang III
@@ -462,6 +468,7 @@ Beschluss
 12.03.2025
 23.02.2011
 12.06.2024
+25.06.2025
 23.02.2011
 27.06.2012
 18.06.2014
@@ -498,6 +505,7 @@ Inkrafttreten
 01.05.2025
 01.08.2011
 01.08.2024
+01.09.2025
 01.08.2011
 01.01.2013
 01.01.2015
@@ -544,6 +552,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2001 S. 221
@@ -570,6 +579,7 @@ AGS Fundstelle
 2025/02-06
 2011/3-16
 2024/05-09
+2025/05-09
 2011/3-16
 2012/5-09
 2014/5-02
@@ -690,11 +700,9 @@ Ansätze um 50 % erhöht werden.
 2
 
 165.175
-Anhang II 1 (Stand 1. August 2024)
-
+Anhang II 1 (Stand 1. September 2025)
 Ziff. 1
-Lohnansätze für Absolventinnen und Absolventen der Schulen für Gesundheitsberufe und
-sozialpädagogische Arbeit
+Lohnansätze für Studierende an höheren Fachschulen in folgenden Berufen:
 
 Ausbildung
 
@@ -702,11 +710,15 @@ Monatslohn
 Fr.
 1. Jahr
 
-Sozialpädagogin/Sozialpädagoge
-berufsbegleitend
-Dipl. Pflegefachmann/-fachfrau
+dipl. Sozialpädagogin/
+Sozialpädagoge HF
+dipl. Pflegefachfrau/Pflegefachmann
 HF
-Dipl. Fachmann/Fachfrau
+dipl. Pflegefachfrau/Pflegefachmann
+HF mit Vorbildung als
+Fachfrau/Fachmann Gesundheit
+EFZ
+dipl. Fachfrau/Fachmann
 Operationstechnik HF
 
 1
@@ -718,17 +730,19 @@ Operationstechnik HF
 4. Jahr
 
 Lohnstufe 8 gemäss Funktionsbewertung
-775.–
+1'200.–
 
-930.–
+1'400.–
 
-1'240.–
+1'600.–
 
-775.–
+2'200.– bis 3'500.–
 
-930.–
+1'200.–
 
-1'240.–
+1'400.–
+
+1'600.–
 
 Anhang II zur Verordnung über die Löhne besonderer Personalkategorien vom 19. September 2001 (SAR 165.175)
 
