@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249271/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ zum Gesetz über die Verkehrsabgaben und den
 Vollzug des eidgenössischen
 Strassenverkehrsrechtes *
 (Strassenverkehrsverordnung)
-vom 9. Dezember 1986 (Stand 1. Januar 2025)
+vom 9. Dezember 1986 (Stand 1. September 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5, 7, 13, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19941
@@ -223,8 +223,9 @@ Steuerzuschlag
 Der Steuerzuschlag nach § 14 des Gesetzes wird für Personenwagen und schwere Personenwagen auf 15 Prozent festgelegt. *
 1
 
-Als CO₂-Emissionswert wird der Wert des Fahrzeuges gemäss dem WLTP8 verwendet. Für ein Fahrzeug ohne WLTP-Wert, aber mit NEFZ-Wert9, wird der NEFZ-Wert
-mit einem Umrechnungsfaktor von 1,24 in WLTP-Einheiten umgerechnet. Für Fahrzeuge ohne Angaben werden die CO₂-Emissionen nach Anhang 4 der Verordnung des Bundes über die Reduktion der CO₂-Emissionen vom 30. November 201210 berechnet. *
+Als CO₂-Emissionswert wird der Wert des Fahrzeuges gemäss dem WLTP8 verwendet.
+Für ein Fahrzeug ohne WLTP-Wert, aber mit NEFZ-Wert9, wird der NEFZ-Wert mit einem Umrechnungsfaktor von 1,24 in WLTP-Einheiten umgerechnet. Für Fahrzeuge ohne Angaben werden die CO₂-Emissionen nach Anhang 4 der Verordnung des Bundes
+über die Reduktion der CO₂-Emissionen vom 30. November 201210 berechnet. *
 2
 
 § 4g *
@@ -495,12 +496,51 @@ Nr. 777
 
 9
 
+7.1a Abweichungen von den allgemeinen
+Höchstgeschwindigkeiten auf verkehrsorientierten
+Strassen innerorts *
+§ 22a *
+1
+
+Die zuständige Behörde prüft auf Gesuch von Gemeinden in der Regel innert zehn Monaten oder von Amtes wegen die Herabsetzung der allgemeinen Höchstgeschwindigkeiten gemäss Artikel 4a der Verkehrsregelnverordnung vom 13. November 196211 auf verkehrsorientierten Strassen innerorts. Dabei ist insbesondere Artikel 108 der Signalisationsverordnung zu beachten.
+2
+
+Die allgemeine Höchstgeschwindigkeit ist auf verkehrsorientierten Strassen innerorts
+nur in Ausnahmefällen und in restriktiver Anwendung des Ermessensspielraums herabzusetzen.
+3
+
+Vor der Festlegung von abweichenden Höchstgeschwindigkeiten auf verkehrsorientierten Strassen innerorts prüft die zuständige Behörde die Auswirkungen der Massnahme
+und die Anzahl der davon betroffenen Personen. Die Prüfung erfolgt namentlich anhand
+folgender Kriterien:
+a.
+Durchfahrzeiten aller Verkehrsteilnehmenden, namentlich von Blaulichtorganisationen und des Wirtschaftsverkehrs (u.a. Güterwirtschafts- und Dienstleistungsverkehr); insbesondere sind die Fahrbahnbreiten so zu wählen, dass das Kreuzen
+von grossen Fahrzeugen wie Linienbussen oder Lastwagen möglich bleibt.
+b.
+Funktion und Bedeutung der betroffenen Strasse sowohl innerhalb des Verkehrsnetzes als auch mit Blick auf die Erschliessung der jeweiligen Region.
+c.
+Verkehrssicherheit, wobei Schulhäuser, Kindergarten und dergleichen im betroffenen Strassenabschnitt besonders zu berücksichtigen sind.
+d.
+Lärmimmissionen.
+4
+Die zuständige Behörde prüft, ob die Massnahme auf bestimmte Tageszeiten zu beschränken ist.
+5
+
+Zusammen mit der Verkehrsanordnung ist der ihr zugrundeliegende Beschluss der zuständigen Behörde mit Begründung und Bewertung der Kriterien zu veröffentlichen.
+
 7.2 Verfahren *
 § 23 *
 
 Veranstaltungen
 Bei Veranstaltungen, die einen Einsatz von mehr als sieben Personaleinsatztagen vorsehen, haben die Veranstalter zuhanden der Polizei ein Verkehrskonzept zu erstellen.
 1
+
+11
+
+SR 741.11. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+10
+
+Nr. 777
 
 § 23a *
 
@@ -541,20 +581,13 @@ ist.
 
 Beschwerden
 
-Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht11 angefochten werden. *
+Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht12 angefochten werden. *
 1
 
 2
 
 Die Dienststelle Verkehr und Infrastruktur ist berechtigt, Verkehrsanordnungen der
 Gemeinden anzufechten.
-11
-
-Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-
-10
-
-Nr. 777
 
 § 26b * Verzeichnis
 1
@@ -568,16 +601,24 @@ Bei Kantonsstrassen führt die Dienststelle Verkehr und Infrastruktur, bei den �
 Strassen die Gemeinde die Verkehrsanordnungen aus. *
 1
 
+12
+
+Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+
+Nr. 777
+
+11
+
 § 26d * Gebühren
 1
 
 Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeitund Arbeitsaufwand, wobei von einem Stundenansatz von 80 bis 180 Franken ausgegangen wird. *
 2
 
-Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 198212 sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
+Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 198213 sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
 3
 
-Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege13 zur Anwendung gelangt.
+Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege14 zur Anwendung gelangt.
 
 § 27 *
 
@@ -589,47 +630,45 @@ Motorfahrzeugführer und -führerinnen *
 1
 
 Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeitsund Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni
-199514 (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren
-Personenwagen vom 6. Mai 198115 (ARV 2).
+199515 (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren
+Personenwagen vom 6. Mai 198116 (ARV 2).
 2
 
-12
-13
-14
-15
-
 Das Strassenverkehrsamt ist zuständig für Administrativmassnahmen.
-
-SRL Nr. 681
-SRL Nr. 40
-SR 822.221
-SR 822.222
-
-Nr. 777
-
-11
 
 9 Schlussbestimmungen
 § 28 *
 
 Aufhebung bisherigen Rechts
 Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des
-eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 198316 wird aufgehoben.
+eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 198317 wird aufgehoben.
 1
 
-§ 29 *
-1
-
+13
+14
+15
 16
+17
 
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist zu veröffentlichen.
-
+SRL Nr. 681
+SRL Nr. 40
+SR 822.221
+SR 822.222
 G 1983 253
 
 12
 
+§ 29 *
+1
+
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist zu veröffentlichen.
+
 Nr. 777
+
+Nr. 777
+
+13
 
 Änderungstabelle - nach Paragraf
 Element
@@ -942,7 +981,7 @@ G 2024-064
 G 2000 408
 G 2007 539
 
-Nr. 777
+14
 Element
 § 8 Abs. 3
 § 8a
@@ -987,6 +1026,8 @@ Titel 7.1
 § 20
 § 21
 § 22
+Titel 7.1a
+§ 22a
 Titel 7.2
 § 23
 § 23
@@ -1007,10 +1048,8 @@ Titel 7.2
 § 27
 Titel 8
 § 27a
-§ 28
-§ 29
 
-13
+Nr. 777
 Beschlussdatum
 16.12.2003
 16.12.2003
@@ -1055,6 +1094,8 @@ Beschlussdatum
 07.12.1999
 07.12.1999
 07.12.1999
+01.07.2025
+01.07.2025
 27.11.1987
 07.12.1999
 22.11.2002
@@ -1075,8 +1116,6 @@ Beschlussdatum
 07.12.1999
 05.02.1999
 05.02.1999
-27.11.1987
-27.11.1987
 
 Inkrafttreten
 01.01.2004
@@ -1122,6 +1161,8 @@ Inkrafttreten
 01.01.2000
 01.01.2000
 01.01.2000
+01.09.2025
+01.09.2025
 01.01.1988
 01.01.2000
 01.01.2003
@@ -1142,8 +1183,6 @@ Inkrafttreten
 01.01.2000
 01.03.1999
 01.03.1999
-01.01.1988
-01.01.1988
 
 Änderung
 aufgehoben
@@ -1190,6 +1229,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
 aufgehoben
 eingefügt
 eingefügt
@@ -1209,8 +1250,6 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-geändert
-geändert
 
 Fundstelle G
 G 2003 442
@@ -1256,6 +1295,8 @@ G 2006 56
 G 1999 338
 G 1999 338
 G 1999 338
+G 2025-057
+G 2025-057
 G 1987 300
 G 1999 338
 G 2002 541
@@ -1276,10 +1317,30 @@ G 2024-094
 G 1999 338
 G 1999 17
 G 1999 17
+
+Nr. 777
+Element
+§ 28
+§ 29
+
+15
+Beschlussdatum
+27.11.1987
+27.11.1987
+
+Inkrafttreten
+01.01.1988
+01.01.1988
+
+Änderung
+geändert
+geändert
+
+Fundstelle G
 G 1987 300
 G 1987 300
 
-14
+16
 
 Nr. 777
 
@@ -1662,7 +1723,7 @@ Beschlussdatum
 15.10.2024
 10.12.2024
 
-15
+17
 Inkrafttreten
 01.01.2007
 01.01.2008
@@ -1931,6 +1992,24 @@ G 2024-064
 G 2024-064
 G 2024-094
 
-16
+18
+Beschlussdatum
+01.07.2025
+01.07.2025
 
 Nr. 777
+Inkrafttreten
+01.09.2025
+01.09.2025
+
+Element
+Titel 7.1a
+§ 22a
+
+Änderung
+eingefügt
+eingefügt
+
+Fundstelle G
+G 2025-057
+G 2025-057
