@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinance of 16 December 1985 on Air Pollution Control (OAPC)"
 short: "OAPC"
 lang: "en"
-version: "2025-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250709/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250709-en-xml.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250901/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250901-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,13 +18,13 @@ Ordinance <br>on Air Pollution Control
 
 (OAPC)
 
-of 16 December 1985 (Last amended on 9 July 2025)
+of 16 December 1985 (Last amended on 1 September 2025)
 
 The Swiss Federal Council,
 
 on the basis of Articles 12, 13, 16 and 39 of the Federal Act of 7 October 1983[^1] on the Protection of the Environment (the Act),
 
-ordains:
+ordains:1 Se
 
 # Chapter 1 General Provisions
 

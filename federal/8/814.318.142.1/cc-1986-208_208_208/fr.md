@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2025-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250709/fr/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250709-fr-xml-1.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250901/fr/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection de l’air
 
 (OPair)
 
-du 16 décembre 1985 (État le 9 juillet 2025)
+du 16 décembre 1985 (État le 1<sup>er</sup> septembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1855,9 +1855,9 @@ Pour apprécier si les valeurs limites d’émission sont respectées, on calcul
 
 Les émissions ne dépasseront pas les valeurs limites suivantes:
 
-|  |  |  |  | Puissance calorifique |
+|  | Puissance calorifique |  |  |  |
 |---|---|---|---|---|
-|  |  | jusqu’à<br>1 MW | de 1 MW <br>à 10 MW | plus de <br>10 MW |
+|  | jusqu’à<br>1 MW | plus de 1 MW <br>à 10 MW | plus de <br>10 MW |  |
 | – Grandeur de référence: |  |  |  |  |
 | les valeurs limites se rapportent à une teneur en oxygène des effluents gazeux de | %vol | 13 | 11 | 11 |
 | – Particules solides au total: | mg/m<sup>3</sup> | 20 | 20 | 10 |
@@ -2014,7 +2014,8 @@ Les émissions sous forme de poussières ne doivent pas dépasser les valeurs su
 
 - a. séchoirs à copeaux: 120 mg/m<sup>3</sup>
 - b. presses: 70 mg/m<sup>3</sup>
-- [tab] <sup>3</sup> S’agissant des séchoirs à fibres, les émissions de substances organiques sous forme de gaz ou de vapeur, exprimées en carbone total, doivent être limitées dans la mesure où le permettent la technique et l’exploitation, et où cela est économiquement supportable; elles ne dépasseront en aucun cas 100 mg/m<sup>3</sup>.
+
+<sup>3</sup> S’agissant des séchoirs à fibres, les émissions de substances organiques sous forme de gaz ou de vapeur, exprimées en carbone total, doivent être limitées dans la mesure où le permettent la technique et l’exploitation, et où cela est économiquement supportable; elles ne dépasseront en aucun cas 100 mg/m<sup>3</sup>.
 
 #### 846 Formaldéhyde
 
@@ -2108,7 +2109,7 @@ En dérogation à l’art. 13, al. 3, les installations de combustion suivantes 
 
 - a. les installations de combustion fonctionnant moins de 100 heures pendant une année civile;
 - b. les installations de combustion dont la puissance calorifique ne dépasse pas 12 kW et qui servent uniquement à chauffer des locaux individuels;
-- [tab] c. et d …
+- c. et d. …
 - e. les chauffages de locaux individuels alimentés au charbon;
 - f. les chauffages de locaux individuels alimentés aux combustibles solides, pour autant qu’ils soient alimentés exclusivement au bois de chauffage au sens de l’annexe 5, ch. 31, al. 1, let. a, b ou d, ch. 1.
 
@@ -2180,9 +2181,9 @@ L’huile de chauffage «extra-légère Euro» ne doit pas être utilisée pour 
 
 <sup>1</sup> Les émissions des installations de combustion alimentées à l’huile de chauffage «moyenne» ou «lourde» ne dépasseront pas les valeurs suivantes:
 
-|  |  | Puissance calorifique |  |  |  |
+|  | Puissance calorifique |  |  |  |  |
 |---|---|---|---|---|---|
-|  |  | de 5 MW à 50 MW | de 50 MW à 100 MW | de 100 MW à 300 MW | plus de 300 MW |
+|  | de 5 MW <br>à 50 MW | plus <br>de 50 MW <br>à 100 MW | plus <br>de 100 MW <br>à 300 MW | plus <br>de 300 MW |  |
 | Huiles de chauffage «moyenne» et «lourde» |  |  |  |  |  |
 | – Grandeur de référence: |  |  |  |  |  |
 | les valeurs limites se rapportent à une teneur en oxygène des effluents gazeux de | % vol | 3 | 3 | 3 | 3 |
@@ -2560,7 +2561,9 @@ La teneur en soufre du charbon, des briquettes et du coke ne doit pas dépasser 
   le bois usagé non traité sous forme de:
   - 1. piquets de clôture, rames à haricots et autres objets en bois massif employés pour le jardinage ou l’agriculture,
   - 2. palettes à usage unique en bois massif.
-- [tab] <sup>2</sup> Ne sont pas réputés bois de chauffage:
+
+<sup>2</sup> Ne sont pas réputés bois de chauffage:
+
 - a. le bois usagé issu de la démolition, de la transformation ou de la rénovation de bâtiments, les résidus de chantier, les vieux meubles, le bois usagé provenant d’emballages, y compris les palettes et les mélanges de bois usagé et de bois de chauffage au sens de l’al. 1, à l’exception des palettes qui satisfont aux exigences de l’al. 1, let. d, ch. 2;
 - b.
   les autres substances en bois, telles que:
@@ -2666,8 +2669,9 @@ Annexe 6
 
 La présente annexe s’applique aux installations pour lesquelles la grandeur Q/S dépasse la valeur de 5, avec:
 
-- Q = débit massique du polluant atmosphérique émis, en grammes par heure;
-- S = paramètre selon le ch. 9.
+Q = débit massique du polluant atmosphérique émis, en grammes par heure;
+
+S = paramètre selon le ch. 9.
 
 ## 2 Mode de calcul
 
@@ -2704,9 +2708,11 @@ Le facteur de correction f tient compte des effets de longue durée dus à des v
 
 <sup>2</sup> On attribuera à f des valeurs comprises entre 1,0 et 1,5 selon les critères suivants:
 
-- f = 1,00 pour les endroits où il n’y a pas de direction prédominante des vents;
-- f = 1,25 pour les endroits présentant une situation intermédiaire;
-- f = 1,50 pour les vallées où les vents sont canalisés.
+f = 1,00 pour les endroits où il n’y a pas de direction prédominante des vents;
+
+f = 1,25 pour les endroits présentant une situation intermédiaire;
+
+f = 1,50 pour les vallées où les vents sont canalisés.
 
 <sup>3</sup> Selon l’emplacement de l’installation, pour le facteur de correction f on peut également prendre des valeurs intermédiaires.
 
@@ -2718,8 +2724,9 @@ I<sub>1</sub> = g × I
 
 avec:
 
-- I = hauteur des obstacles déterminants les plus élevés, situés dans la zone affectée par l’installation. I prendra des valeurs se situant entre 0 (pas d’obstacles) et 30 mètres (p. ex. une forêt)
-- g = facteur de correction dont les valeurs se situent entre 0 et 1, selon le diagramme 2.
+I = hauteur des obstacles déterminants les plus élevés, situés dans la zone affectée par l’installation. I prendra des valeurs se situant entre 0 (pas d’obstacles) et 30 mètres (p. ex. une forêt)
+
+g = facteur de correction dont les valeurs se situent entre 0 et 1, selon le diagramme 2.
 
 ## 6 Hauteur de construction des cheminées
 
@@ -2737,19 +2744,31 @@ Si les circonstances le justifient, l’autorité exigera des cheminées plus é
 
 ## 8 Symboles
 
-- H (m) = hauteur de construction de la cheminée
-- H<sub>0</sub> (m) = paramètre pour le détermination de la hauteur H<sub>1</sub>
-- H<sub>1</sub> (m) = hauteur minimale de la cheminée en terrain plat sans obstacles
-- I (m) = hauteur des obstacles déterminants les plus élevés
-- I<sub>1</sub> (m) = surhaussement pour les zones de construction et de végétation
-- f (–) = facteur de correction pour les effets de longue durée dus aux vents canalisés
-- g (–) = facteur de correction pour les zones de construction et de végétation
-- Q (g/h) = débit massique du polluant atmosphérique émis; les émissions d’oxydes d’azote (monoxyde et dioxyde) sont exprimées en dioxyde d’azote
-- R<sub>n</sub> (m<sup>3</sup>/h) = débit volumique des effluents gazeux dans les conditions standard (0°C, 1013 mbar)
-- t (°C) = température des effluents gazeux à la sortie de la cheminée
-- Δt (°C) = t – 10°C
-- F (m<sup>4</sup>/s<sup>3</sup>) = flux ascensionnel; F = 3,18 × 10<sup>-6</sup> x R<sub>n</sub> × Δt
-- S (µg/m<sup>3</sup>) = valeur S (voir ch. 3 et 9)
+H (m) = hauteur de construction de la cheminée
+
+H<sub>0</sub> (m) = paramètre pour le détermination de la hauteur H<sub>1</sub>
+
+H<sub>1</sub> (m) = hauteur minimale de la cheminée en terrain plat sans obstacles
+
+I (m) = hauteur des obstacles déterminants les plus élevés
+
+I<sub>1</sub> (m) = surhaussement pour les zones de construction et de végétation
+
+f (–) = facteur de correction pour les effets de longue durée dus aux vents canalisés
+
+g (–) = facteur de correction pour les zones de construction et de végétation
+
+Q (g/h) = débit massique du polluant atmosphérique émis; les émissions d’oxydes d’azote (monoxyde et dioxyde) sont exprimées en dioxyde d’azote
+
+R<sub>n</sub> (m<sup>3</sup>/h) = débit volumique des effluents gazeux dans les conditions standard (0°C, 1013 mbar)
+
+t (°C) = température des effluents gazeux à la sortie de la cheminée
+
+Δt (°C) = t – 10°C
+
+F (m<sup>4</sup>/s<sup>3</sup>) = flux ascensionnel; F = 3,18 × 10<sup>-6</sup> x R<sub>n</sub> × Δt
+
+S (µg/m<sup>3</sup>) = valeur S (voir ch. 3 et 9)
 
 ## 9 Valeur S
 
