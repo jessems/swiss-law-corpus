@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Ordinanza del 23 novembre 2016 concernente la legge sulla promozione e sul coordinamento del settore universitario svizzero (O-LPSU)"
 short: "O-LPSU"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2016-741-20220701-it-xml-5.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20250901/it/xml/fedlex-data-admin-ch-eli-cc-2016-741-20250901-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la legge sulla promozione e sul coordinamento <br>del s
 
 (O-LPSU)
 
-del 23 novembre 2016 (Stato 1° luglio 2022)
+del 23 novembre 2016 (Stato 1° settembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -48,9 +48,9 @@ La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) g
 
 ###### Art. 4 Contenuto della domanda (art. 45 LPSU)
 
-<sup>1</sup>
+<sup>1<sup></sup></sup>
 
-<sup></sup>La domanda deve contenere le seguenti informazioni:
+La domanda deve contenere le seguenti informazioni:
 
 - a. l’accreditamento istituzionale;
 - b. l’organizzazione e il finanziamento;
@@ -771,17 +771,19 @@ I sussidi di coesione corrispondono alle seguenti percentuali dei fondi disponib
 
 <sup>3</sup> L’articolo 58 ha effetto dal 1° aprile 2020 al 31 dicembre 2025.[^21]
 
+<sup>4</sup> La durata di validità dell’articolo 58 di cui al capoverso 3 è prorogata sino al 31 dicembre 2026.[^22]
+
 [^1]: RS 414.20
 [^2]: Nuova espr. giusta l’all. n. 3 dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
 [^3]: Nuova espr. giusta l’all. n. 3 dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607). Di detta mod. é tenuto conto in tutto il presente testo.
 [^4]: RS 414.205.5
-[^5]: Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 340).
-[^6]: Introdotta dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2020 (RU 2018 4913).
+[^5]: Abrogato dalla cifra I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 340).
+[^6]: Introdotta dalla cifra I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2020 (RU 2018 4913).
 [^7]: Per conoscere l’indice attuale dei prezzi (IVA inclusa) delle costruzioni consultare il sito dell’Ufficio federale di statistica www.bfs.admin.ch > Temi > Prezzi > Prezzi delle costruzioni > Indicatori.
 [^8]: Per conoscere il tasso di riferimento attuale consultare il sito www.bwo.admin.ch > Temi > Diritto di locazione > Tasso di riferimento.
 [^9]: RS 412.10
 [^10]: Abrogato dall’all. n. 3 dell’O del 21 dec. 2016, con effetto dal 1o gen. 2017 (RU 2016 5113).
-[^11]: Nuovo testo giusta il n. I dell’O del 26 feb. 2018, in vigore dal 1° apr. 2020 (RU 2020 711).
+[^11]: Nuovo testo giusta la cifra I dell’O del 26 feb. 2018, in vigore dal 1° apr. 2020 (RU 2020 711).
 [^12]: www.sefri.admin.ch > Temi > Scuole universitarie > Scuole universitarie professionali > Studi > Cicli di studio bachelor.
 [^13]: RU 2005 4645
 [^14]: RU 2005 4635
@@ -791,4 +793,5 @@ I sussidi di coesione corrispondono alle seguenti percentuali dei fondi disponib
 [^18]: RU 2000 948, 2003 187, 2004 2013, 2007 5779, 2008 307 3437, 2011 5871, 2012 3655
 [^19]: RU 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
 [^20]: RU 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
-[^21]: Introdotto dal n. I dell’O del 26 feb. 2018, in vigore dal 1° apr. 2020 (RU 2020 711).
+[^21]: Introdotto dalla cifra I dell’O del 26 feb. 2018, in vigore dal 1° apr. 2020 (RU 2020 711).
+[^22]: Introdotto dalla cifra I dell’O del 21 mag. 2025, in vigore dal 1° set. 2025 (RU 2025 345).
