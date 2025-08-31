@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "414.204"
 title: "Verordnung des Hochschulrates betreffend die Studiengänge im Leistungsbereich Ausbildung der Pädagogischen Hochschule Schaffhausen"
 lang: "de"
-version: "2023-02-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/414.204/versions/1338/show_as_json"
+version: "2025-09-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/414.204/versions/2004/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32857"
 format: "lexwork"
 ---
@@ -15,27 +15,27 @@ Verordnung des Hochschulrates betreffend die Studiengänge im Leistungsbereich A
 
 (Studiengangverordnung)
 
-Vom 24.08.2020 (Stand 01.02.2023)
+Vom 24.08.2020 (Stand 01.09.2025)
 
 Der Hochschulrat der Pädagogischen Hochschule Schaffhausen,
 
-gestützt auf Art. 15 Abs. 2 lit. e des Hochschulgesetzes vom 2. Dezember 2019,
+gestützt auf Art. 15 Abs. 2 lit. n des Hochschulgesetzes vom 2. Dezember 2019, \*
 
 beschliesst:
 
 # 1 Allgemeine Bestimmung
 
-###### § 1 Gegenstand
+###### § 1 Regelungsbereich \*
 
 <sup>1</sup> In der vorliegenden Verordnung werden allgemeine Bestimmungen zur Ausbildung an der Pädagogischen Hochschule Schaffhausen (PHSH) erlassen und die Studiengänge und deren Inhalte festgelegt.
 
-<sup>2</sup> Die Einzelheiten der Studiengänge regelt der Prorektor bzw. die Prorektorin Ausbildung durch Reglemente.
+<sup>2</sup> Die Einzelheiten der Studiengänge regelt die Prorektorin bzw. der Prorektor Ausbildung durch Reglemente. \*
 
 # 2 Ausbildung
 
 ###### § 2 Aufgabe
 
-<sup>1</sup> Die Pädagogische Hochschule Schaffhausen (PHSH) bildet Lehrpersonen für die Primarstufe aus und bietet Erweiterungsstudiengänge für zusätzliche Fächer und weitere Schuljahre der Primarstufe an.
+<sup>1</sup> Die PHSH bildet Lehrpersonen für die Primarstufe aus und bietet Erweiterungsstudiengänge für zusätzliche Fächer und weitere Schuljahre der Primarstufe an. \*
 
 ###### § 3 Ziele
 
@@ -47,11 +47,13 @@ beschliesst:
 
 ###### § 5 Dauer und Gliederung des Studiums
 
-<sup>1</sup> Die Ausbildung an der PHSH dauert grundsätzlich drei Jahre, aufgeteilt in sechs Semester, und ist als Vollzeitstudium konzipiert. Sie gliedert sich in ein Basisstudium (1. Studienjahr) und ein Diplomstudium (2. und 3. Studienjahr).
+<sup>1</sup> Die Ausbildung an der PHSH kann als Voll- oder Teilzeitstudium oder als berufsintegriertes Teilzeitstudium absolviert werden. \*
 
-<sup>2</sup> Ein Teilzeitstudium ist möglich, indem nur ein Teil der Veranstaltungen besucht wird. Die Ausbildungszeit verlängert sich entsprechend.
+<sup>2</sup> Das Vollzeitstudium dauert grundsätzlich drei Jahre, aufgeteilt in sechs Semester. Im Teilzeitstudium wird nur ein Teil der Veranstaltungen besucht, wobei sich die Ausbildungszeit entsprechend verlängert. \*
 
-<sup>3</sup> Das Basisstudium wird mit dem Bestehen der Module des 1. Studienjahres und der Eignungsabklärung, das Diplomstudium mit dem Bestehen aller Module des 2. und 3. Studienjahres abgeschlossen. \*
+<sup>3</sup> Das berufsintegrierte Teilzeitstudium bedingt eine Anstellung in der Regel ab dem 2. Studienjahr als Lehrperson mit einem Pensum von rund 40%. Für Studierende mit Hochschulabschluss beträgt die Studienzeit in der Regel drei Jahre. \*
+
+<sup>4</sup> Die Ausbildung ist gegliedert in das 1. Studienjahr (Basis) sowie das 2. und 3. Studienjahr der jeweiligen Studiengänge gemäss § 11. Das 1. Studienjahr wird mit dem Bestehen der entsprechenden Module und der Eignungsabklärung abgeschlossen. Das 2. und das 3. Studienjahr werden mit dem Bestehen der Module des betreffenden Studienjahres abgeschlossen. \*
 
 ###### § 6 Umfang und Struktur der Ausbildung
 
@@ -65,11 +67,13 @@ beschliesst:
 
 <sup>1</sup> Bereits erbrachte, für die Erlangung des Lehrdiploms relevante formale Bildungs- und Studienleistungen werden angemessen angerechnet. Die Anrechnung validierter Unterrichtspraxis an die berufspraktische Ausbildung ist möglich.
 
-<sup>2</sup> Die Anrechnung von Vorleistungen erfolgt für jeden Studenten bzw. jede Studentin individuell. Der Prorektor bzw. die Prorektorin Ausbildung legt das Vorgehen und den Referenzrahmen für die Anrechnung in einem Reglement fest.
+<sup>2</sup> Die an der PHSH erworbenen ECTS-Kreditpunkte können während sechs Jahren angerechnet werden. In begründeten Fällen kann diese Frist durch die Prorektorin bzw. den Prorektor Ausbildung verlängert werden. \*
+
+<sup>3</sup> Die Anrechnung von Vorleistungen erfolgt für jede Studentin bzw. jeden Studenten individuell. Die Prorektorin bzw. der Prorektor Ausbildung legt das Vorgehen und den Referenzrahmen für die Anrechnung in einem Reglement fest. \*
 
 ###### § 8 Diplom
 
-<sup>1</sup> Die PHSH stellt die folgenden Lehrdiplome aus:
+<sup>1</sup> Die PHSH stellt die folgenden Lehr- und Bachelordiplome aus: \*
 
 - a) \* …
 - b) Lehrdiplom für die Primarstufe Schuljahre 1 bis 5
@@ -81,73 +85,79 @@ beschliesst:
 
 ###### § 9 Mobilitätssemester
 
-<sup>1</sup> Die Studierenden haben die Möglichkeit, ein Mobilitätssemester an einer Pädagogischen Hochschule in der Schweiz oder im Ausland zu absolvieren.
+<sup>1</sup> Die Studierenden haben nach vorrangiger Genehmigung durch die Prorektorin oder den Prorektor Ausbildung die Möglichkeit, für ein sachverwandtes Studium ein Mobilitätssemester an einer Hochschule in der Schweiz oder im Ausland zu absolvieren. \*
 
 <sup>2</sup> … \*
 
 ###### § 10 Studienunterbruch
 
-<sup>1</sup> Studierende können das Studium aus wichtigen Gründen wie Krankheit, Schwangerschaft, Militär- oder Zivildienst für maximal zwei Semester unterbrechen.
+<sup>1</sup> Studierende können das Studium aus wichtigen Gründen wie Krankheit, Schwangerschaft, Militär- oder Zivildienst für zwei Semester unterbrechen. Der Unterbruch kann in begründeten Fällen verlängert werden. \*
 
-<sup>2</sup> Gesuche sind schriftlich und unter Nachweis des Urlaubsgrundes so früh als möglich beim Prorektor bzw. bei der Prorektorin Ausbildung einzureichen.
+<sup>2</sup> Gesuche sind schriftlich und unter Nachweis des Urlaubsgrundes so früh als möglich bei der Prorektorin bzw. beim Prorektor Ausbildung einzureichen. \*
 
-# 3 Studieninhalte und Wahl der Angebote
+# 3 Studieninhalte \*
 
-###### § 11 Ausbildungsbereiche
+###### § 11 Studiengänge \*
 
-<sup>1</sup> Alle Studiengänge beinhalten folgende Ausbildungsbereiche:
+<sup>1</sup> Die PHSH bietet die nachfolgenden Studiengänge an: \*
+
+- a) \* Pirmarstufe Schuljahre 1-5
+- b) \* Primarstufe Schuljahre 3-8
+- c)–e) \* …
+
+<sup>2</sup> Die Studiengänge beinhalten folgende Ausbildungsbereiche: \*
 
 - a) Fachausbildung: Fachwissenschaften, Fachdidaktik
 - b) Erziehungswissenschaften: Bildung und Erziehung, Beziehungsgestaltung – Führung – Kommunikation, Gesellschaft und Bildung
-- c) Berufspraktische Ausbildung
+- c) berufspraktische Ausbildung
 - d) Forschung und Entwicklung
 - e) Bachelorarbeit
 
-###### § 12 Vertiefungsangebote
+###### § 12 Vertiefungsmodule \*
 
-<sup>1</sup> Die Studierenden können durch die Wahl von Vertiefungen in ihrer Ausbildung Schwerpunkte setzen. Der Vertiefungsbereich kann verschiedene Ziele haben: \*
+<sup>1</sup> Die Studierenden können durch die Wahl von Vertiefungsmodulen in ihrer Ausbildung Schwerpunkte setzen. Die gewählten Vertiefungsbereiche können die nachfolgenden Ziele verfolgen: \*
 
 - a) Vertiefung in einem Ausbildungsbereich
 - b) Zusatzqualifikation für besondere Aufgaben innerhalb des Schulbereichs
 - c) Förderung der Studien- oder Berufsmobilität (z.B. durch das Absolvieren von Modulen an einer anderen Hochschule)
 
-<sup>2</sup> Die Studierenden wählen Module aus dem Vertiefungsangebot der PHSH. Der Prorektor bzw. die Prorektorin Ausbildung kann auch an anderen Hochschulen absolvierte Module im Vertiefungsbereich anrechnen.
+<sup>2</sup> Die Studierenden wählen Module aus dem Vertiefungsangebot der PHSH. Die Prorektorin bzw. der Prorektor Ausbildung kann auch an anderen Hochschulen absolvierte Module im Vertiefungsbereich anrechnen. \*
 
-###### § 13 Wahl von Fächern, Vertiefungsmodulen und freiwilligen Angeboten
+###### § 13 Wahl von Studiengang, Pflichtwahlfächern, Vertiefungsmodulen und freiwilligen Angeboten \*
 
-<sup>1</sup> Die Wahl des Studiengangs erfolgt bei der Anmeldung an die PHSH. Bis Ende des ersten Semesters ist ein Wechsel des Studiengangs ohne Studienzeitverlängerung möglich.
+<sup>1</sup> Die Wahl des Studiengangs erfolgt bei der Anmeldung an die PHSH. Bis Ende der dritten Woche des ersten Semesters ist ein Wechsel des Studiengangs ohne Studienzeitverlängerung möglich. \*
 
-<sup>2</sup> Die Wahl der Pflichtwahlfächer beim Studiengang Primarstufe Schuljahre 3 bis 8 erfolgt bei der Anmeldung an die PHSH. Bis Ende des ersten Semesters ist ein Wechsel von Fächern ohne Studienzeitverlängerung möglich.
+<sup>2</sup> Die Wahl der Pflichtwahlfächer beim Studiengang Primarstufe Schuljahre 3 bis 8 erfolgt bei der Anmeldung an die PHSH. Bis Ende der dritten Woche des ersten Semesters ist ein Wechsel von Fächern ohne Studienzeitverlängerung möglich. \*
 
 <sup>3</sup> Für die Wahl von Vertiefungsmodulen und freiwilligen Angeboten haben sich die Studierenden semester-, jahresweise oder für die gesamte Ausbildungsdauer schriftlich anzumelden. Die Wahlentscheide sind grundsätzlich verbindlich.
 
-<sup>4</sup> Über Abmeldung bzw. Wechsel nach Ablauf der Einschreibephase entscheidet der Prorektor bzw. die Prorektorin Ausbildung endgültig auf ein schriftlich begründetes Gesuch hin.
+<sup>4</sup> Über Abmeldung bzw. Wechsel nach Ablauf der Einschreibephase entscheidet die Prorektorin bzw. der Prorektor Ausbildung endgültig auf ein schriftlich begründetes Gesuch hin. \*
 
-# 4 Basisstudium
+# 4 Erstes Studienjahr \*
 
-###### § 14 Inhalte des Basisstudiums
+###### § 14 Inhalte \*
 
-<sup>1</sup> Das Basisstudium beinhaltet folgende Elemente:
+<sup>1</sup> Das 1. Studienjahr beinhaltet insbesondere folgende Elemente: \*
 
 - 1. Grundausbildung:
   -  Fachausbildung: Fachwissenschaften, Fachdidaktik, praktische Grundkompetenzen
   -  Erziehungswissenschaften: Bildung und Erziehung, Beziehungsgestaltung – Führung – Kommunikation
-  -  Berufspraktische Ausbildung
-  -  Deutschkompetenz
+  -  berufspraktische Ausbildung
+  -  …
 - 2. Studienorientierung:
   -  Überprüfung der Wahl des Studiengangs und des Fächerprofils
   -  Klärung und Berufseignung
-  -  Überprüfung von praktischen Grundkompetenzen im Rahmen von Basiskompetenzprüfungen
-
-<sup>2</sup> In der Fachausbildung werden im Verlauf des ersten Jahres fachwissenschaftliche und fachdidaktische Inhalte vermittelt.
-
-###### § 15 Prüfungen und Eignungsabklärung
-
-<sup>1</sup> Basiskompetenzprüfungen sind im Basisstudium vorgesehen. Einzelheiten werden von der Hochschulleitung in einem Reglement festgelegt. \*
+  -  Überprüfung von Grundkompetenzen
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Während des Basisstudiums wird bei allen Studierenden im Rahmen der berufspraktischen Ausbildung die Berufseignung abgeklärt.
+###### § 15 Prüfungen und Eignungsabklärung
+
+<sup>1</sup> Die Grundkompetenzen werden insbesondere in Basiskompetenzprüfungen überprüft. Einzelheiten werden von der Hochschulleitung in einem Reglement festgelegt. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Berufseignung wird bei allen Studierenden insbesondere im Rahmen der berufspraktischen Ausbildung abgeklärt. \*
 
 # 5 Studiengang Primarstufe Schuljahre 1 bis 5 \*
 
@@ -178,13 +188,15 @@ beschliesst:
 - d) Erste Fremdsprache (Englisch oder Französisch)
 - e) Medien und Informatik
 
-<sup>3</sup> Aus den folgenden fünf Fächern sind drei auszuwählen (Pflichtwahlfächer):
+<sup>3</sup> Aus den folgenden fünf Fächern sind drei Pflichtwahlfächer auszuwählen: \*
 
 - a) Zweite Fremdsprache (Englisch oder Französisch)
 - b) Bewegung und Sport
 - c) Bildnerisches Gestalten
 - d) Musik
 - e) Textiles und Technisches Gestalten
+
+Im berufsintegrierten Teilzeitstudium kann die Prorektorin oder der Prorektor Ausbildung für Studierende mit Hochschulabschluss die Wahl von zwei Pflichtwahlfächern genehmigen.
 
 ###### § 18 Fremdsprachen
 
@@ -198,7 +210,7 @@ beschliesst:
 
 <sup>2</sup> Der Umfang der Studienleistung entspricht jenem, der für das entsprechende Fach im regulären Studium zu erbringen ist.
 
-<sup>3</sup> Teilnehmende des Erweiterungsstudiums an der PHSH absolvieren die Ausbildungseinheiten innerhalb des Bachelorstudiengangs oder innerhalb von speziellen Angeboten für berufstätige Lehrpersonen.
+<sup>3</sup> Teilnehmende des Erweiterungsstudiums absolvieren die Ausbildungseinheiten innerhalb des Bachelorstudiengangs oder innerhalb von speziellen Angeboten für berufstätige Lehrpersonen. \*
 
 ###### § 20 Erweiterungsstudium für zusätzliche Schuljahre der Primarstufe
 
@@ -212,9 +224,9 @@ beschliesst:
 
 <sup>3</sup> Der Umfang der Studienleistung entspricht jenem, der für die entsprechenden Schuljahre im regulären Studium zu erbringen ist und umfasst ca. 60 Kreditpunkte.
 
-<sup>4</sup> Das Erweiterungsstudium wird in der Regel innerhalb von vier Semestern abgeschlossen. Eine Verlängerung der Studienzeit ist möglich.
+<sup>4</sup> Das Erweiterungsstudium findet grundsätzlich im Teilzeitstudium statt und dauert in der Regel vier Semester, wobei Studierende phasenweise vollzeitlich beansprucht sind. Eine Verlängerung der Studienzeit ist möglich. \*
 
-<sup>5</sup> Das Studium findet grundsätzlich als Teilzeitstudium statt. Es gibt jedoch Phasen, in denen die Studierenden vollzeitlich beansprucht sind.
+<sup>5</sup> … \*
 
 ###### § 21 Zulassung zur Erweiterung der Lehrbefähigung
 
@@ -263,22 +275,108 @@ Abl. 2020, S. 1465
 | 16.01.2023 | 01.02.2023 | § 24 | eingefügt | Abl. 2023, S. 176 |
 | 22.02.2023 | 01.02.2023 | § 15 Abs. 1 | geändert | Abl. 2023, S. 379 |
 | 22.02.2023 | 01.02.2023 | § 15 Abs. 2 | aufgehoben | Abl. 2023, S. 379 |
+| 01.09.2025 | 01.09.2025 | Ingress | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 1 | Titel geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 1 Abs. 2 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 2 Abs. 1 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 5 Abs. 1 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 5 Abs. 2 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 5 Abs. 3 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 5 Abs. 4 | eingefügt | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 7 Abs. 2 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 7 Abs. 3 | eingefügt | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 8 Abs. 1 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 9 Abs. 1 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 10 Abs. 1 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 10 Abs. 2 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | Titel 3 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 11 | Titel geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 11 Abs. 1 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 11 Abs. 1, a) | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 11 Abs. 1, b) | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 11 Abs. 1, c) | aufgehoben | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 11 Abs. 1, d) | aufgehoben | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 11 Abs. 1, e) | aufgehoben | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 11 Abs. 2 | eingefügt | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 12 | Titel geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 12 Abs. 1 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 12 Abs. 2 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 13 | Titel geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 13 Abs. 1 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 13 Abs. 2 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 13 Abs. 4 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | Titel 4 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 14 | Titel geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 14 Abs. 1 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 14 Abs. 1, 1., c) | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 14 Abs. 1, 1., d) | aufgehoben | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 14 Abs. 1, 2., c) | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 14 Abs. 2 | aufgehoben | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 15 Abs. 1 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 15 Abs. 3 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 17 Abs. 3 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 19 Abs. 3 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 20 Abs. 4 | geändert | 2025-15 |
+| 01.09.2025 | 01.09.2025 | § 20 Abs. 5 | aufgehoben | 2025-15 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.08.2020 | 01.08.2020 | Erstfassung | Abl. 2020, S. 1465 |
+| Ingress | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 1 | 01.09.2025 | 01.09.2025 | Titel geändert | 2025-15 |
+| § 1 Abs. 2 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 2 Abs. 1 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 5 Abs. 1 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 5 Abs. 2 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
 | § 5 Abs. 3 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 176 |
+| § 5 Abs. 3 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 5 Abs. 4 | 01.09.2025 | 01.09.2025 | eingefügt | 2025-15 |
+| § 7 Abs. 2 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 7 Abs. 3 | 01.09.2025 | 01.09.2025 | eingefügt | 2025-15 |
+| § 8 Abs. 1 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
 | § 8 Abs. 1, a) | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 176 |
+| § 9 Abs. 1 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
 | § 9 Abs. 2 | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 176 |
+| § 10 Abs. 1 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 10 Abs. 2 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| Titel 3 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 11 | 01.09.2025 | 01.09.2025 | Titel geändert | 2025-15 |
+| § 11 Abs. 1 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 11 Abs. 1, a) | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 11 Abs. 1, b) | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 11 Abs. 1, c) | 01.09.2025 | 01.09.2025 | aufgehoben | 2025-15 |
+| § 11 Abs. 1, d) | 01.09.2025 | 01.09.2025 | aufgehoben | 2025-15 |
+| § 11 Abs. 1, e) | 01.09.2025 | 01.09.2025 | aufgehoben | 2025-15 |
+| § 11 Abs. 2 | 01.09.2025 | 01.09.2025 | eingefügt | 2025-15 |
+| § 12 | 01.09.2025 | 01.09.2025 | Titel geändert | 2025-15 |
 | § 12 Abs. 1 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 176 |
+| § 12 Abs. 1 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 12 Abs. 2 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 13 | 01.09.2025 | 01.09.2025 | Titel geändert | 2025-15 |
+| § 13 Abs. 1 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 13 Abs. 2 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 13 Abs. 4 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| Titel 4 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 14 | 01.09.2025 | 01.09.2025 | Titel geändert | 2025-15 |
+| § 14 Abs. 1 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 14 Abs. 1, 1., c) | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 14 Abs. 1, 1., d) | 01.09.2025 | 01.09.2025 | aufgehoben | 2025-15 |
 | § 14 Abs. 1, 2., c) | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 176 |
+| § 14 Abs. 1, 2., c) | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 14 Abs. 2 | 01.09.2025 | 01.09.2025 | aufgehoben | 2025-15 |
 | § 15 Abs. 1 | 22.02.2023 | 01.02.2023 | geändert | Abl. 2023, S. 379 |
+| § 15 Abs. 1 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
 | § 15 Abs. 2 | 22.02.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 379 |
+| § 15 Abs. 3 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
 | Titel 5 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 176 |
 | § 16 Abs. 1 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 176 |
+| § 17 Abs. 3 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 19 Abs. 3 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
 | § 20 Abs. 2, c) | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 176 |
+| § 20 Abs. 4 | 01.09.2025 | 01.09.2025 | geändert | 2025-15 |
+| § 20 Abs. 5 | 01.09.2025 | 01.09.2025 | aufgehoben | 2025-15 |
 | Titel 8 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 176 |
 | § 24 | 16.01.2023 | 01.02.2023 | eingefügt | Abl. 2023, S. 176 |
 
