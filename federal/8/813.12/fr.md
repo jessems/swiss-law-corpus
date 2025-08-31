@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240901-fr-xml-4.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20250901/fr/xml/fedlex-data-admin-ch-eli-cc-2005-468-20250901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la mise sur le marché et l’utilisation<br>des produi
 
 (Ordonnance sur les produits biocides, OPBio)
 
-du 18 mai 2005 (État le 1<sup>er</sup> septembre 2024)
+du 18 mai 2005 (État le 1<sup>er</sup> septembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -269,7 +269,7 @@ On distingue les types d’autorisation suivants:
 | k.[^67] autorisation simplifée | 10 ans. |
 | l.[^68] autorisation de produits biocides identiques: | 1. – 10 ans pour des autorisations fondées sur une autorisation ordinaire A<sub>L</sub>– 5 ans pour des autorisations fondées sur une autorisation A<sub>L</sub> contenant une substance active dont la substitution est envisagée ou– 4 ans pour des autorisations fondées sur une autorisation A<sub>L</sub> contenant une substance active autorisée par l’art. 5, par. 2, du règlement (UE) n<sup>o</sup> 528/2012,2. 10 ans pour les produits biocides dont l’autorisation se fonde sur une reconnaissance ou une reconnaissance de l’Union,3. aussi longtemps que l’autorisation pour le produit de référence est valable, pour les produits biocides dont l’autorisation se fonde sur une autorisation A<sub>N</sub> ou A<sub>C</sub>. |
 
-<sup>2</sup> à <sup>4</sup>…[^69]
+<sup>2 à <sup>4</sup></sup> …[^69]
 
 <sup>5</sup> Lorsque l’autorisation du produit biocide a expiré, sa mise sur le marché, sa remise aux utilisateurs finaux et son emploi à titre professionnel ou commercial sont régis par l’art. 26*a*.[^70]
 
@@ -2190,7 +2190,7 @@ Produits utilisés pour désinfecter et préserver la totalité ou certaines par
 [^265]: Introduit par l’annexe ch. 1 de l’O du 11 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 220).
 [^266]: RS 813.11
 [^267]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/405 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. La liste des substances actives qui se prêtent à la procédure simplifiée a effet dans la version du 1er septembre 2024.
-[^268]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/405 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. La liste de l’Union des substances actives approuvées a effet dans la version du 1er septembre 2024.
+[^268]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/507 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. La liste de l’Union des substances actives approuvées a effet dans la version du 1er septembre 2025.
 [^269]: Cf. note de bas de page relative à l’art. 1b, al. 3.
 [^270]: RS 814.600
 [^271]: RS 814.610
