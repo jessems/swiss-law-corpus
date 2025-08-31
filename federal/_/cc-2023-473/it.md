@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/473"
 title: "Ordinanza del PF di Zurigo del 17 agosto 2023 sulle borse e i prestiti di studio (Ordinanza sulle borse di studio del PF di Zurigo)"
 lang: "it"
-version: "2023-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/473/20230915/it/xml/fedlex-data-admin-ch-eli-cc-2023-473-20230915-it-xml-2.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/473/20250901/it/xml/fedlex-data-admin-ch-eli-cc-2023-473-20250901-it-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del PF di Zurigo <br>sulle borse e i prestiti di studio
 
 (Ordinanza sulle borse di studio del PF di Zurigo)
 
-del 17 agosto 2023 (Stato 15 settembre 2023)
+del 17 agosto 2023 (Stato 1° settembre 2025)
 
 La Direzione del Politecnico federale di Zurigo (PF di Zurigo),
 
@@ -101,7 +101,7 @@ L’ammontare della borsa sociale è determinato in base ai seguenti criteri:
 
 <sup>1</sup> L’importo totale dei fondi stanziati per le borse sociali è fissato annualmente.
 
-<sup>2</sup> L’importo massimo mensile è di 1400 franchi.
+<sup>2</sup> L’importo massimo mensile è di 1700 franchi.[^3]
 
 ###### Art. 11 Durata della concessione
 
@@ -176,3 +176,4 @@ La presente ordinanza entra in vigore il 15 settembre 2023.
 
 [^1]: RS 414.110.37
 [^2]: RS 414.131.52
+[^3]: Nuovo testo giusta la cifra I dell’O della Direzione del PF di Zurigo dell’8 lug. 2025, in vigore dal 1° set. 2025 (RU 2025 461).
