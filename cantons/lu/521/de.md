@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2024-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/521/versions/4261/show_as_json"
+version: "2025-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/521/versions/4523/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studienordnung<br>für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz
 
-vom 13.06.2014 (Stand 01.09.2024)
+vom 13.06.2014 (Stand 01.09.2025)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
@@ -329,7 +329,7 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 
 ###### Art. 36 Verwendungszweck
 
-<sup>1</sup> Die Hochschule Luzern verwendet die ihr übertragenen Rechte grundsätzlich zu Zwecken im Zusammenhang mit dem Studium. Dazu gehören insbesondere die Archivierung, Dokumentation, Information, Katalogisierung in der Bibliothek beziehungsweise Mediothek, Werbung sowie Öffentlichkeitsarbeit. Darüber hinaus ist die Hochschule Luzern berechtigt, Dritten im Rahmen einer Zusammenarbeit, insbesondere bei studentischen Abschluss- und Projektarbeiten, in den Bereichen anwendungsorientierter Forschung und Entwicklung sowie bei Dienstleistungen, Rechte an urheberrechtlich geschützten studentischen Werken, verwandten Schutzrechten oder Erfindungen einzuräumen oder zu übertragen.
+<sup>1</sup> Die Hochschule Luzern verwendet die ihr übertragenen Rechte grundsätzlich zu Zwecken im Zusammenhang mit dem Studium. Dazu gehören insbesondere die Archivierung, Dokumentation, Information, Katalogisierung in der Bibliothek, Werbung sowie Öffentlichkeitsarbeit. Darüber hinaus ist die Hochschule Luzern berechtigt, Dritten im Rahmen einer Zusammenarbeit, insbesondere bei studentischen Abschluss- und Projektarbeiten, in den Bereichen anwendungsorientierter Forschung und Entwicklung sowie bei Dienstleistungen, Rechte an urheberrechtlich geschützten studentischen Werken, verwandten Schutzrechten oder Erfindungen einzuräumen oder zu übertragen. \*
 
 <sup>2</sup> Die Hochschule Luzern darf nach vorgängiger Information der oder des Studierenden Aufnahmen von Vorträgen, Aufführungen oder Vorführungen eines Werkes auf Ton-, Tonbild- oder Datenträger machen. Die Aufnahmen dürfen von der Hochschule Luzern ins Internet gestellt werden (Live-Stream, Podcast).
 
@@ -469,9 +469,12 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 - a. eine abgeschlossene einschlägige Berufslehre mit anerkannter Berufsmaturität,
 - b. eine abgeschlossene nicht einschlägige Berufslehre mit anerkannter Berufsmaturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
 - c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
-- d. der Abschluss einer Technikerschule im entsprechenden Fachgebiet oder
-- e. \* eine andere gleichwertige, das heisst mindestens dreijährige Ausbildung auf Sekundarstufe II, mehrjährige Berufspraxis auf dem Gebiet der gewählten Studienrichtung und ein erfolgreiches Absolvieren des Zulassungsstudiums der Hochschule Luzern – Technik und Architektur,
-- f. \* sowie dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+- d. \* eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
+- e. \* eine abgeschlossene Berufslehre und ein einschlägiger HF-Diplomabschluss oder eine erfolgreich abgeschlossene, einschlägige Meisterprüfung (eidg. Dipl.),
+- f. \* ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e erwähnten Abschlüsse gegeben ist, und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
+- g. \* ein eidgenössischer Fachausweis und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Technik und Architektur oder
+- h. \* eine andere gleichwertige, das heisst mindestens dreijährige Ausbildung auf Sekundarstufe II, mehrjährige Berufspraxis auf dem Gebiet der gewählten Studienrichtung und ein erfolgreiches Absolvieren des Zulassungsstudiums der Hochschule Luzern – Technik und Architektur,
+- i. \* sowie dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
 <sup>2</sup> Dem Zulassungsstudium ist eine bestandene Aufnahmeprüfung für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht.
 
@@ -488,6 +491,7 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
   -  für den Bachelor of Science in Business Psychology: eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
   -  für den Bachelor of Science in Mobility, Data Science and Economics: eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
   -  für den Bachelor of Science in International Sustainable Tourism: eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
+  -  für den Bachelor in Hospitality Management (Top-Up) einen Abschluss einer höheren Fachschule in Hotellerie und Gastronomie in der Schweiz oder einen vergleichbaren internationalen Abschluss.
 - b. eine eidgenössisch anerkannte Berufsmaturität ohne Grundbildung im jeweiligen Fachbereich und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
 - c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
 - d. eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
@@ -519,7 +523,7 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 
 <sup>3</sup> In begründeten Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung gemäss den Unterabsätzen a–e abgesehen und eine Zulassung «sur dossier» erteilt werden.
 
-###### Art. A2a-2 \* Bachelor Wirtschaftsinformatik
+###### Art. A2a-2 \* Bachelor Wirtschaftsinformatik, Bachelor Business IT and Digital Transformation \*
 
 <sup>1</sup> Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
 
@@ -591,7 +595,7 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 
 <sup>2</sup> In Ergänzung zu den Voraussetzungen gemäss a–e wird von Bewerberinnen und Bewerbern nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des deutschsprachigen Raums abgeschlossen haben, ein anerkanntes Sprachdiplom in Deutsch auf Niveau C1 (Goethe-Zertifikat) vorausgesetzt. \*
 
-<sup>3</sup> Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/Soziales, anerkannte Fachmaturität für das Berufsfeld Soziale Arbeit oder Diplom einer höheren Fachschule im Bereich Soziale Arbeit) muss in jedem Fall der Nachweis einer mindestens einjährigen qualifizierten Arbeitspraxis erbracht werden. \*
+<sup>3</sup> Zudem muss in Ergänzung zu den Voraussetzungen gemäss a–e der Nachweis einer mindestens einjährigen, qualifizierten Arbeitspraxis erbracht werden. Von der einjährigen, qualifizierten Arbeitserfahrung nach Erstausbildung befreit ist, wer zusätzlich zu einer berufsfeldspezifischen Vorbildung eine entsprechende Arbeitserfahrung mitbringt. Das sind Personen, die eine FMS Soziale Arbeit mit dazugehörigem Praktikum in Sozialer Arbeit mitbringen, Passerelle-Anwärterinnen und -Anwärter, die eine HF Sozialpädagogik, Gemeindeanimation oder Kleinkindpädagogik mit entsprechendem Praktikum absolviert haben, sowie Kandidatinnen und Kandidaten, die eine BM II Gesundheit und Soziales mit vorangehender EFZ-Lehre als Fachperson Betreuung mitbringen. \*
 
 <sup>4</sup> Eignungsabklärung: Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Soziale Arbeit setzt zusätzlich das erfolgreiche Bestehen einer schulinternen Eignungsabklärung voraus, in der geklärt wird, ob Bewerberinnen und Bewerber für das Berufsfeld persönlich geeignet sind. \*
 
@@ -712,20 +716,29 @@ G 2014 299
 | Art. 29 Abs. 1 | 18.06.2020 | 01.09.2020 | geändert | G 2020-048 |
 | Art. 33 Abs. 1, b. | 14.06.2018 | 01.08.2018 | geändert | G 2018-042 |
 | Art. 33 Abs. 1, f. | 14.06.2018 | 01.08.2018 | geändert | G 2018-042 |
+| Art. 36 Abs. 1 | 28.08.2025 | 01.09.2025 | geändert | G 2025-68 |
 | Art. 39 Abs. 2 | 18.06.2020 | 01.09.2020 | geändert | G 2020-048 |
 | Art. 43a | 14.06.2018 | 01.08.2018 | eingefügt | G 2018-042 |
+| Art. A1-1 Abs. 1, d. | 28.08.2025 | 01.09.2025 | geändert | G 2025-68 |
 | Art. A1-1 Abs. 1, e. | 31.08.2023 | 01.09.2023 | geändert | G 2023-084 |
+| Art. A1-1 Abs. 1, e. | 28.08.2025 | 01.09.2025 | geändert | G 2025-68 |
 | Art. A1-1 Abs. 1, f. | 31.08.2023 | 01.09.2023 | eingefügt | G 2023-084 |
+| Art. A1-1 Abs. 1, f. | 28.08.2025 | 01.09.2025 | geändert | G 2025-68 |
+| Art. A1-1 Abs. 1, g. | 28.08.2025 | 01.09.2025 | eingefügt | G 2025-68 |
+| Art. A1-1 Abs. 1, h. | 28.08.2025 | 01.09.2025 | eingefügt | G 2025-68 |
+| Art. A1-1 Abs. 1, i. | 28.08.2025 | 01.09.2025 | eingefügt | G 2025-68 |
 | Art. A1-1 Abs. 3 | 31.08.2023 | 01.09.2023 | eingefügt | G 2023-084 |
 | Art. A2-1 | 29.03.2020 | 01.03.2021 | geändert | G 2021-020 |
 | Art. A2-1 Abs. 1, a., 3. | 29.03.2023 | 01.03.2023 | geändert | G 2023-034 |
 | Art. A2-1 Abs. 1, a., 4. | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
+| Art. A2-1 Abs. 1, a., 5. | 28.08.2025 | 01.09.2025 | eingefügt | G 2025-68 |
 | Titel A2a | 01.09.2016 | 01.09.2016 | eingefügt | G 2016 239 |
 | Art. A2a-1 | 01.09.2016 | 01.09.2016 | eingefügt | G 2016 239 |
 | Art. A2a-1 | 18.06.2020 | 01.09.2020 | geändert | G 2020-048 |
 | Art. A2a-1 | 31.08.2023 | 01.09.2023 | Titel geändert | G 2023-084 |
 | Art. A2a-2 | 01.09.2016 | 01.09.2016 | eingefügt | G 2016 239 |
 | Art. A2a-2 | 30.08.2019 | 01.09.2019 | geändert | G 2019-037 |
+| Art. A2a-2 | 28.08.2025 | 01.09.2025 | Titel geändert | G 2025-68 |
 | Art. A2a-3 | 01.09.2016 | 01.09.2016 | eingefügt | G 2016 239 |
 | Art. A2a-3 Abs. 1 | 31.08.2023 | 01.01.2024 | geändert | G 2023-084 |
 | Art. A2a-4 | 30.08.2019 | 01.09.2019 | eingefügt | G 2019-037 |
@@ -736,6 +749,7 @@ G 2014 299
 | Art. A3-1 | 27.08.2024 | 01.09.2024 | Titel geändert | G 2024-057 |
 | Art. A3-1 Abs. 2 | 27.08.2024 | 01.09.2024 | geändert | G 2024-057 |
 | Art. A3-1 Abs. 3 | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
+| Art. A3-1 Abs. 3 | 28.08.2025 | 01.09.2025 | geändert | G 2025-68 |
 | Art. A3-1 Abs. 4 | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
 | Art. A3-2 | 27.08.2024 | 01.09.2024 | Titel geändert | G 2024-057 |
 | Art. A3-2 Abs. 1 | 27.08.2024 | 01.09.2024 | geändert | G 2024-057 |
@@ -839,6 +853,16 @@ G 2014 299
 | 27.08.2024 | 01.09.2024 | Art. A3-3 Abs. 2 | eingefügt | G 2024-057 |
 | 27.08.2024 | 01.09.2024 | Art. A3-3 Abs. 3 | eingefügt | G 2024-057 |
 | 27.08.2024 | 01.09.2024 | Art. A3-3 Abs. 4 | eingefügt | G 2024-057 |
+| 28.08.2025 | 01.09.2025 | Art. 36 Abs. 1 | geändert | G 2025-68 |
+| 28.08.2025 | 01.09.2025 | Art. A1-1 Abs. 1, d. | geändert | G 2025-68 |
+| 28.08.2025 | 01.09.2025 | Art. A1-1 Abs. 1, e. | geändert | G 2025-68 |
+| 28.08.2025 | 01.09.2025 | Art. A1-1 Abs. 1, f. | geändert | G 2025-68 |
+| 28.08.2025 | 01.09.2025 | Art. A1-1 Abs. 1, g. | eingefügt | G 2025-68 |
+| 28.08.2025 | 01.09.2025 | Art. A1-1 Abs. 1, h. | eingefügt | G 2025-68 |
+| 28.08.2025 | 01.09.2025 | Art. A1-1 Abs. 1, i. | eingefügt | G 2025-68 |
+| 28.08.2025 | 01.09.2025 | Art. A2-1 Abs. 1, a., 5. | eingefügt | G 2025-68 |
+| 28.08.2025 | 01.09.2025 | Art. A2a-2 | Titel geändert | G 2025-68 |
+| 28.08.2025 | 01.09.2025 | Art. A3-1 Abs. 3 | geändert | G 2025-68 |
 
 [^1]: SRL Nr. 520
 [^2]: SR 151.3. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
