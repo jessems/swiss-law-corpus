@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245812/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 521
 Studienordnung
 für die Ausbildung an der Hochschule Luzern,
 FH Zentralschweiz
-vom 13. Juni 2014 (Stand 1. September 2024)
+vom 13. Juni 2014 (Stand 1. September 2025)
 
 Der Fachhochschulrat der Hochschule Luzern,
 gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 20111,
@@ -632,9 +632,10 @@ Art. 36
 
 Verwendungszweck
 Die Hochschule Luzern verwendet die ihr übertragenen Rechte grundsätzlich zu
-Zwecken im Zusammenhang mit dem Studium. Dazu gehören insbesondere die Archivierung, Dokumentation, Information, Katalogisierung in der Bibliothek beziehungsweise Mediothek, Werbung sowie Öffentlichkeitsarbeit. Darüber hinaus ist die Hochschule Luzern berechtigt, Dritten im Rahmen einer Zusammenarbeit, insbesondere bei
-studentischen Abschluss- und Projektarbeiten, in den Bereichen anwendungsorientierter
-Forschung und Entwicklung sowie bei Dienstleistungen, Rechte an urheberrechtlich geschützten studentischen Werken, verwandten Schutzrechten oder Erfindungen einzuräumen oder zu übertragen.
+Zwecken im Zusammenhang mit dem Studium. Dazu gehören insbesondere die Archivierung, Dokumentation, Information, Katalogisierung in der Bibliothek, Werbung
+sowie Öffentlichkeitsarbeit. Darüber hinaus ist die Hochschule Luzern berechtigt, Dritten im Rahmen einer Zusammenarbeit, insbesondere bei studentischen Abschluss- und
+Projektarbeiten, in den Bereichen anwendungsorientierter Forschung und Entwicklung
+sowie bei Dienstleistungen, Rechte an urheberrechtlich geschützten studentischen Werken, verwandten Schutzrechten oder Erfindungen einzuräumen oder zu übertragen. *
 1
 
 2
@@ -904,10 +905,16 @@ b.
 eine abgeschlossene nicht einschlägige Berufslehre mit anerkannter Berufsmaturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
 c.
 eine anerkannte gymnasiale Maturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
-d.
-der Abschluss einer Technikerschule im entsprechenden Fachgebiet oder
-e. * eine andere gleichwertige, das heisst mindestens dreijährige Ausbildung auf Sekundarstufe II, mehrjährige Berufspraxis auf dem Gebiet der gewählten Studienrichtung und ein erfolgreiches Absolvieren des Zulassungsstudiums der Hochschule Luzern – Technik und Architektur,
-f. * sowie dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+d. * eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
+e. * eine abgeschlossene Berufslehre und ein einschlägiger HF-Diplomabschluss oder
+eine erfolgreich abgeschlossene, einschlägige Meisterprüfung (eidg. Dipl.),
+f. * ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e
+erwähnten Abschlüsse gegeben ist, und mindestens ein Jahr Berufspraxis in einem
+einschlägigen Beruf,
+g. * ein eidgenössischer Fachausweis und mindestens ein Jahr Berufspraxis in einem
+einschlägigen Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Technik und Architektur oder
+h. * eine andere gleichwertige, das heisst mindestens dreijährige Ausbildung auf Sekundarstufe II, mehrjährige Berufspraxis auf dem Gebiet der gewählten Studienrichtung und ein erfolgreiches Absolvieren des Zulassungsstudiums der Hochschule Luzern – Technik und Architektur,
+i. * sowie dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 2
 Dem Zulassungsstudium ist eine bestandene Aufnahmeprüfung für eine andere
 Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht.
@@ -915,6 +922,10 @@ Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese da
 
 Für ein praxisintegriertes Bachelor-Studium in Ingenieurwissenschaften (BSc) wird eine anerkannte gymnasiale Maturität oder eine abgeschlossene nicht einschlägige Berufslehre mit anerkannter Berufsmaturität und ein von der Hochschule Luzern – Technik
 und Architektur validierter Ausbildungsvertrag mit einem Unternehmen vorausgesetzt. *
+
+18
+
+Nr. 521
 
 A2 Anhang 2: Voraussetzungen für die Zulassung
 zur Bachelor-Ausbildung an der Hochschule Luzern
@@ -927,17 +938,14 @@ a.
 1.
 für den Bachelor of Science in Business Administration: eine eidgenössisch
 anerkannte Berufsmaturität mit Ausrichtung Wirtschaft und Dienstleistungen in Verbindung mit einer kaufmännischen Grundbildung,
-
-18
-
-Nr. 521
 2.
-
 für den Bachelor of Science in Business Psychology: eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
 3. * für den Bachelor of Science in Mobility, Data Science and Economics: eine
 eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
 4. * für den Bachelor of Science in International Sustainable Tourism: eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen
 Grundbildung,
+5. * für den Bachelor in Hospitality Management (Top-Up) einen Abschluss einer höheren Fachschule in Hotellerie und Gastronomie in der Schweiz oder
+einen vergleichbaren internationalen Abschluss.
 b.
 eine eidgenössisch anerkannte Berufsmaturität ohne Grundbildung im jeweiligen
 Fachbereich und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
@@ -961,7 +969,13 @@ i.
 ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e
 erwähnten Abschlüsse nicht zweifelsfrei feststeht, und mindestens ein Jahr
 Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft,
+
+Nr. 521
+
+19
+
 j.
+
 sowie in jedem Fall dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 2
 Ergänzend wird für die Zulassung zur Bachelor-Ausbildung in Business Psychology
@@ -970,10 +984,6 @@ Wirtschaft vorausgesetzt.
 3
 
 Das Departement regelt das Nähere zu den Aufnahmeprüfungen und zur Eignungsabklärung.
-
-Nr. 521
-
-19
 
 A2a Anhang 2a: Voraussetzungen für die Zulassung
 zur Bachelor-Ausbildung an der Hochschule Luzern
@@ -1006,9 +1016,15 @@ für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt
 In begründeten Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung gemäss den Unterabsätzen a–e abgesehen und eine Zulassung «sur dossier» erteilt
 werden.
 
+20
+
+Nr. 521
+
 Art. A2a-2 *
 
-Bachelor Wirtschaftsinformatik
+Bachelor Wirtschaftsinformatik, Bachelor Business IT and
+Digital Transformation *
+1
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
 a.
 eine abgeschlossene einschlägige Berufsausbildung (EFZ) mit anerkannter
@@ -1021,14 +1037,7 @@ c.
 eine gymnasiale Matura und ein einjähriges einschlägiges Praktikum,
 d.
 eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem dem Studiengang verwandten Beruf,
-1
-
-20
-
-Nr. 521
-
 e.
-
 ein bereichsspezifisches Diplom einer anerkannten höheren Fachschule oder einer
 anerkannten höheren Fachprüfung; die Hochschule Luzern – Informatik klärt im
 Einzelfall ab, ob zusätzliche Kompetenzen vorgängig noch erworben werden müssen; bei nicht einschlägiger Berufslehre eine mindestens einjährige Arbeitswelterfahrung in einem dem Studiengang verwandten Beruf,
@@ -1061,6 +1070,10 @@ das Bestehen einer gestalterischen Eignungsabklärung an der Hochschule Luzern �
 Die Aufnahme in die Bachelor-Ausbildung Digital Ideation wird bei Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden
 Studienplätze beschränkt.
 
+Nr. 521
+
+21
+
 Art. A2a-4 *
 
 Bachelor Information and Cyber Security
@@ -1077,20 +1090,15 @@ d.
 eine abgeschlossene Berufsausbildung (EFZ) und ein einschlägiger HF-Diplomabschluss,
 e.
 eine abgeschlossene Berufsausbildung (EFZ), mehrjährige einschlägige Berufspraxis und ein erfolgreicher Abschluss des Zulassungsstudiums an der Hochschule Luzern – Technik und Architektur,
-1
-
-Nr. 521
-
-21
-
 f.
-
 eine gymnasiale Matura oder eine nicht einschlägige Berufsmaturität und die Cyber Ausbildung der Schweizer Armee,
 g.
 sowie dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 2
 Dem Zulassungsstudium gemäss Unterabsatz e ist eine bestandene Aufnahmeprüfung
 für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht.
+1
+
 3
 
 In begründeten Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung gemäss den Unterabsätzen a–f abgesehen und eine Zulassung «sur dossier» erteilt
@@ -1120,7 +1128,14 @@ eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein
 Jahr Arbeitserfahrung in einem dem Studiengang verwandten Beruf,
 g.
 ein anerkannter, den Unterabsätzen a–f entsprechender ausländischer Studienberechtigungsausweis und mindestens ein Jahr Arbeitserfahrung in einem dem Studiengang verwandten Beruf,
-h. * sowie ein international anerkanntes Sprachdiplom oder eine Eignungsabklärung in
+
+22
+
+Nr. 521
+
+h. *
+
+sowie ein international anerkanntes Sprachdiplom oder eine Eignungsabklärung in
 englischer Sprache auf mindestens Niveau B2 gemäss dem «Common European
 Framework of Reference for Languages» (CEFR).
 2
@@ -1129,10 +1144,6 @@ Bei ausländischen Studierenden kann zusätzlich ein persönliches Interview zur
 
 In begründeten Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung gemäss den Unterabsätzen a–g abgesehen und eine Zulassung «sur dossier» erteilt
 werden.
-
-22
-
-Nr. 521
 
 A3 Anhang 3: Voraussetzungen für die Zulassung
 zur Bachelor-Ausbildung an der Hochschule Luzern
@@ -1163,10 +1174,16 @@ Deutsch auf Niveau C1 (Goethe-Zertifikat) vorausgesetzt. *
 
 3
 
-Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/
-Soziales, anerkannte Fachmaturität für das Berufsfeld Soziale Arbeit oder Diplom einer
-höheren Fachschule im Bereich Soziale Arbeit) muss in jedem Fall der Nachweis einer
-mindestens einjährigen qualifizierten Arbeitspraxis erbracht werden. *
+Zudem muss in Ergänzung zu den Voraussetzungen gemäss a–e der Nachweis einer
+mindestens einjährigen, qualifizierten Arbeitspraxis erbracht werden. Von der einjährigen, qualifizierten Arbeitserfahrung nach Erstausbildung befreit ist, wer zusätzlich zu einer berufsfeldspezifischen Vorbildung eine entsprechende Arbeitserfahrung mitbringt.
+Das sind Personen, die eine FMS Soziale Arbeit mit dazugehörigem Praktikum in Sozialer Arbeit mitbringen, Passerelle-Anwärterinnen und -Anwärter, die eine HF
+Sozialpädagogik, Gemeindeanimation oder Kleinkindpädagogik mit entsprechendem
+Praktikum absolviert haben, sowie Kandidatinnen und Kandidaten, die eine BM II Gesundheit und Soziales mit vorangehender EFZ-Lehre als Fachperson Betreuung mitbringen. *
+
+Nr. 521
+
+23
+
 4
 
 Eignungsabklärung: Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Soziale Arbeit setzt zusätzlich das erfolgreiche Bestehen einer schulinternen Eignungsabklärung voraus, in der geklärt wird, ob Bewerberinnen und Bewerber für das
@@ -1182,15 +1199,10 @@ c. * ein anerkannter Fachmaturitätsabschluss für das Berufsfeld Gesundheit,
 d. * ein Ausbildungsabschluss, der mit der Berufsmaturität oder mit der gymnasialen
 Maturität vergleichbar ist,
 e. * und in jedem Fall das Bestehen einer schulinternen Eignungsabklärung.
+2
+In Ergänzung zu den Voraussetzungen gemäss a–e müssen Bewerberinnen und Bewerber nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des deutschsprachigen Raums abgeschlossen haben, einen Nachweis guter Deutschkenntnisse (mindestens Niveau C1) erbringen. *
 1
 
-Nr. 521
-
-23
-
-2
-
-In Ergänzung zu den Voraussetzungen gemäss a–e müssen Bewerberinnen und Bewerber nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des deutschsprachigen Raums abgeschlossen haben, einen Nachweis guter Deutschkenntnisse (mindestens Niveau C1) erbringen. *
 3
 
 Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/
@@ -1218,14 +1230,15 @@ von ausreichenden Englischkenntnissen (mindestens Niveau B1) erbringen. *
 3
 
 In Ergänzung zu den Voraussetzungen gemäss a–e müssen Bewerberinnen und Bewerber nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des deutschsprachigen Raums abgeschlossen haben, einen Nachweis guter Deutschkenntnisse (Niveau C1) erbringen. *
-4
-
-Es kann eine Eignungsabklärung stattfinden. Das Abklärungsverfahren wird durch das
-Departement festgelegt. *
 
 24
 
 Nr. 521
+
+4
+
+Es kann eine Eignungsabklärung stattfinden. Das Abklärungsverfahren wird durch das
+Departement festgelegt. *
 
 A4 Anhang 4: Voraussetzungen für die Zulassung
 zur Bachelor-Ausbildung an der Hochschule Luzern
@@ -1370,18 +1383,27 @@ Art. 26
 Art. 29 Abs. 1
 Art. 33 Abs. 1, b.
 Art. 33 Abs. 1, f.
+Art. 36 Abs. 1
 Art. 39 Abs. 2
 Art. 43a
+Art. A1-1 Abs. 1, d.
+Art. A1-1 Abs. 1, e.
 Art. A1-1 Abs. 1, e.
 Art. A1-1 Abs. 1, f.
+Art. A1-1 Abs. 1, f.
+Art. A1-1 Abs. 1, g.
+Art. A1-1 Abs. 1, h.
+Art. A1-1 Abs. 1, i.
 Art. A1-1 Abs. 3
 Art. A2-1
 Art. A2-1 Abs. 1, a., 3.
 Art. A2-1 Abs. 1, a., 4.
+Art. A2-1 Abs. 1, a., 5.
 Titel A2a
 Art. A2a-1
 Art. A2a-1
 Art. A2a-1
+Art. A2a-2
 Art. A2a-2
 Art. A2a-2
 Art. A2a-3
@@ -1394,6 +1416,7 @@ Art. A3-1
 Art. A3-1
 Art. A3-1 Abs. 2
 Art. A3-1 Abs. 3
+Art. A3-1 Abs. 3
 Art. A3-1 Abs. 4
 Art. A3-2
 Art. A3-2 Abs. 1
@@ -1404,16 +1427,6 @@ Art. A3-2 Abs. 1, d.
 Art. A3-2 Abs. 1, e.
 Art. A3-2 Abs. 2
 Art. A3-2 Abs. 3
-Art. A3-3
-Art. A3-3 Abs. 1
-Art. A3-3 Abs. 1, a.
-Art. A3-3 Abs. 1, b.
-Art. A3-3 Abs. 1, c.
-Art. A3-3 Abs. 1, d.
-Art. A3-3 Abs. 1, e.
-Art. A3-3 Abs. 2
-Art. A3-3 Abs. 3
-Art. A3-3 Abs. 4
 
 Beschlussdatum
 13.06.2014
@@ -1432,20 +1445,29 @@ Beschlussdatum
 18.06.2020
 14.06.2018
 14.06.2018
+28.08.2025
 18.06.2020
 14.06.2018
+28.08.2025
 31.08.2023
+28.08.2025
 31.08.2023
+28.08.2025
+28.08.2025
+28.08.2025
+28.08.2025
 31.08.2023
 29.03.2020
 29.03.2023
 27.08.2024
+28.08.2025
 01.09.2016
 01.09.2016
 18.06.2020
 31.08.2023
 01.09.2016
 30.08.2019
+28.08.2025
 01.09.2016
 31.08.2023
 30.08.2019
@@ -1456,16 +1478,7 @@ Beschlussdatum
 27.08.2024
 27.08.2024
 27.08.2024
-27.08.2024
-27.08.2024
-27.08.2024
-27.08.2024
-27.08.2024
-27.08.2024
-27.08.2024
-27.08.2024
-27.08.2024
-27.08.2024
+28.08.2025
 27.08.2024
 27.08.2024
 27.08.2024
@@ -1494,20 +1507,29 @@ Inkrafttreten
 01.09.2020
 01.08.2018
 01.08.2018
+01.09.2025
 01.09.2020
 01.08.2018
+01.09.2025
 01.09.2023
+01.09.2025
 01.09.2023
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
 01.09.2023
 01.03.2021
 01.03.2023
 01.09.2024
+01.09.2025
 01.09.2016
 01.09.2016
 01.09.2020
 01.09.2023
 01.09.2016
 01.09.2019
+01.09.2025
 01.09.2016
 01.01.2024
 01.09.2019
@@ -1518,16 +1540,7 @@ Inkrafttreten
 01.09.2024
 01.09.2024
 01.09.2024
-01.09.2024
-01.09.2024
-01.09.2024
-01.09.2024
-01.09.2024
-01.09.2024
-01.09.2024
-01.09.2024
-01.09.2024
-01.09.2024
+01.09.2025
 01.09.2024
 01.09.2024
 01.09.2024
@@ -1557,22 +1570,31 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
 eingefügt
 geändert
 Titel geändert
 eingefügt
 geändert
 eingefügt
-geändert
-eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -1580,19 +1602,10 @@ geändert
 Titel geändert
 geändert
 eingefügt
+geändert
 eingefügt
 Titel geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1618,20 +1631,29 @@ G 2021-089
 G 2020-048
 G 2018-042
 G 2018-042
+G 2025-68
 G 2020-048
 G 2018-042
+G 2025-68
 G 2023-084
+G 2025-68
 G 2023-084
+G 2025-68
+G 2025-68
+G 2025-68
+G 2025-68
 G 2023-084
 G 2021-020
 G 2023-034
 G 2024-057
+G 2025-68
 G 2016 239
 G 2016 239
 G 2020-048
 G 2023-084
 G 2016 239
 G 2019-037
+G 2025-68
 G 2016 239
 G 2023-084
 G 2019-037
@@ -1642,16 +1664,7 @@ G 2020-048
 G 2024-057
 G 2024-057
 G 2024-057
-G 2024-057
-G 2024-057
-G 2024-057
-G 2024-057
-G 2024-057
-G 2024-057
-G 2024-057
-G 2024-057
-G 2024-057
-G 2024-057
+G 2025-68
 G 2024-057
 G 2024-057
 G 2024-057
@@ -1665,6 +1678,16 @@ G 2024-057
 
 28
 Element
+Art. A3-3
+Art. A3-3 Abs. 1
+Art. A3-3 Abs. 1, a.
+Art. A3-3 Abs. 1, b.
+Art. A3-3 Abs. 1, c.
+Art. A3-3 Abs. 1, d.
+Art. A3-3 Abs. 1, e.
+Art. A3-3 Abs. 2
+Art. A3-3 Abs. 3
+Art. A3-3 Abs. 4
 Titel A4
 Art. A4-1
 Art. A4-1 Abs. 1
@@ -1677,6 +1700,16 @@ Art. A5-1 Abs. 1, d.
 
 Nr. 521
 Beschlussdatum
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
+27.08.2024
 31.08.2023
 18.06.2020
 25.11.2021
@@ -1688,6 +1721,16 @@ Beschlussdatum
 25.11.2021
 
 Inkrafttreten
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
+01.09.2024
 01.01.2024
 01.09.2020
 01.01.2022
@@ -1699,6 +1742,16 @@ Inkrafttreten
 01.01.2022
 
 Änderung
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1710,6 +1763,16 @@ geändert
 geändert
 
 Fundstelle G
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
+G 2024-057
 G 2023-084
 G 2020-048
 G 2021-089
@@ -2046,6 +2109,16 @@ Beschlussdatum
 27.08.2024
 27.08.2024
 27.08.2024
+28.08.2025
+28.08.2025
+28.08.2025
+28.08.2025
+28.08.2025
+28.08.2025
+28.08.2025
+28.08.2025
+28.08.2025
+28.08.2025
 
 Nr. 521
 Inkrafttreten
@@ -2058,6 +2131,16 @@ Inkrafttreten
 01.09.2024
 01.09.2024
 01.09.2024
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
 
 Element
 Art. A3-3 Abs. 1
@@ -2069,6 +2152,16 @@ Art. A3-3 Abs. 1, e.
 Art. A3-3 Abs. 2
 Art. A3-3 Abs. 3
 Art. A3-3 Abs. 4
+Art. 36 Abs. 1
+Art. A1-1 Abs. 1, d.
+Art. A1-1 Abs. 1, e.
+Art. A1-1 Abs. 1, f.
+Art. A1-1 Abs. 1, g.
+Art. A1-1 Abs. 1, h.
+Art. A1-1 Abs. 1, i.
+Art. A2-1 Abs. 1, a., 5.
+Art. A2a-2
+Art. A3-1 Abs. 3
 
 Änderung
 geändert
@@ -2080,6 +2173,16 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
 
 Fundstelle G
 G 2024-057
@@ -2091,3 +2194,13 @@ G 2024-057
 G 2024-057
 G 2024-057
 G 2024-057
+G 2025-68
+G 2025-68
+G 2025-68
+G 2025-68
+G 2025-68
+G 2025-68
+G 2025-68
+G 2025-68
+G 2025-68
+G 2025-68
