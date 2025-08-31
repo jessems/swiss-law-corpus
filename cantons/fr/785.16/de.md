@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "785.16"
 title: "Beschluss über die Schifffahrtsgebühren"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/785.16/versions/7432/show_as_json"
+version: "2025-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/785.16/versions/8202/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5508"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Schifffahrtsgebühren
 
-vom 12.07.1991 (Fassung in Kraft getreten am 01.01.2003)
+vom 12.07.1991 (Fassung in Kraft getreten am 01.09.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -121,6 +121,10 @@ beschliesst:
 - d) für verschiedene Bescheinigungen, je Bescheinigung:
 - e) für ein Jahrespauschalabonnement für Auskünfte an Versicherungsgesellschaften und Betriebe des Berufszweiges, je nach Arbeitsaufwand:
 
+###### Art. 7a Inkasso
+
+<sup>1</sup> Die Gebühren können im Voraus, bar oder per Nachnahme erhoben werden, insbesondere wenn das Konto der Person Zahlungsrückstände aufweist oder wenn sie ihren Wohnsitz ausserhalb des Kantons Freiburg hat.
+
 ###### Art. 8 Aufhebung
 
 <sup>1</sup> Der Beschluss vom 14. Mai 1979 betreffend die Schifffahrtsgebühren wird aufgehoben.
@@ -151,6 +155,7 @@ BL/AGS 1991 f 343 / d 349
 | 24.08.1999 | Art. 6 | geändert | 01.02.2000 | BL/AGS 1999 f 273 / d 277 |
 | 24.08.1999 | Art. 7 | geändert | 01.02.2000 | BL/AGS 1999 f 273 / d 277 |
 | 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
+| 23.06.2025 | Art. 7a | eingefügt | 01.09.2025 | 2025_046 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -170,3 +175,4 @@ BL/AGS 1991 f 343 / d 349
 | Art. 6 | geändert | 24.08.1999 | 01.02.2000 | BL/AGS 1999 f 273 / d 277 |
 | Art. 7 | geändert | 10.01.1994 | 01.02.1994 | BL/AGS 1994 f 44 / d 45 |
 | Art. 7 | geändert | 24.08.1999 | 01.02.2000 | BL/AGS 1999 f 273 / d 277 |
+| Art. 7a | eingefügt | 23.06.2025 | 01.09.2025 | 2025_046 |

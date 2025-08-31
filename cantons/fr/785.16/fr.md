@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "785.16"
 title: "Beschluss über die Schifffahrtsgebühren"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/785.16/versions/7432/show_as_json"
+version: "2025-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/785.16/versions/8202/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5508"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté fixant les émoluments en matière de navigation
 
-du 12.07.1991 (version entrée en vigueur le 01.01.2003)
+du 12.07.1991 (version entrée en vigueur le 01.09.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -121,6 +121,10 @@ Arrête:
 - d) pour les attestations diverses, par pièce:
 - e) pour un abonnement forfaitaire annuel pour la fourniture de renseignements aux compagnies d'assurances et aux professionnels de la branche, selon l'importance du travail:
 
+###### Art. 7a Encaissement
+
+<sup>1</sup> Les émoluments peuvent être perçus d'avance, comptant ou contre-remboursement, notamment lorsque le compte de la personne présente des arriérés ou que la personne a son domicile hors du canton de Fribourg.
+
 ###### Art. 8 Abrogation
 
 <sup>1</sup> L'arrêté du 14 mai 1979 fixant les émoluments en matière de navigation est abrogé.
@@ -151,6 +155,7 @@ BL/AGS 1991 f 343 / d 349
 | 24.08.1999 | Art. 6 | modifié | 01.02.2000 | BL/AGS 1999 f 273 / d 277 |
 | 24.08.1999 | Art. 7 | modifié | 01.02.2000 | BL/AGS 1999 f 273 / d 277 |
 | 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 |
+| 23.06.2025 | Art. 7a | introduit | 01.09.2025 | 2025_046 |
 
 # Tableau des modifications – Par article
 
@@ -170,3 +175,4 @@ BL/AGS 1991 f 343 / d 349
 | Art. 6 | modifié | 24.08.1999 | 01.02.2000 | BL/AGS 1999 f 273 / d 277 |
 | Art. 7 | modifié | 10.01.1994 | 01.02.1994 | BL/AGS 1994 f 44 / d 45 |
 | Art. 7 | modifié | 24.08.1999 | 01.02.2000 | BL/AGS 1999 f 273 / d 277 |
+| Art. 7a | introduit | 23.06.2025 | 01.09.2025 | 2025_046 |
