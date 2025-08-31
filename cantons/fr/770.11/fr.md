@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "fr"
-version: "2025-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.11/versions/8115/show_as_json"
+version: "2025-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.11/versions/8249/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'énergie
 
 (REn)
 
-du 05.11.2019 (version entrée en vigueur le 01.01.2025)
+du 05.11.2019 (version entrée en vigueur le 01.09.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -778,7 +778,7 @@ Arrête:
 
 <sup>3</sup> La promesse de l'octroi d'une aide financière fait l'objet d'une décision du Service tenant compte des disponibilités budgétaires de l'Etat.
 
-<sup>4</sup> Passé le délai de validité de la promesse, sans nouvelle de la part de la personne bénéficiaire et en l'absence de preuve que les travaux sont au moins en passe d'être achevés, la décision devient caduque.
+<sup>4</sup> Passé le délai de validité de la promesse, la décision devient caduque. Toutefois, une prolongation unique de ce délai, d'au maximum six mois, peut être accordée sur demande du bénéficiaire, à condition qu'il fournisse la preuve, avant l'expiration du délai initial, que les travaux sont au moins en passe d'être achevés.
 
 <sup>5</sup> Les aides financières ne sont versées qu'après réception et contrôle, par le Service, du décompte détaillé et, pour les installations de chauffage au bois, de l'attestation de conformité à l'ordonnance fédérale sur la protection de l'air (OPair), établie par le Service de l'environnement. Les versements se font dans les limites des disponibilités budgétaires de l'Etat.
 
@@ -1072,6 +1072,7 @@ G = Producteur de chaleur à combustibles fossiles
 | 16.12.2024 | Art. 56 al. 4 | modifié | 01.01.2025 | 2024_108 |
 | 16.12.2024 | Art. 56a al. 1, c) | abrogé | 01.01.2025 | 2024_108 |
 | 16.12.2024 | Art. 56a al. 1, h) | abrogé | 01.01.2025 | 2024_108 |
+| 01.09.2025 | Art. 56 al. 4 | modifié | 01.09.2025 | 2025_062 |
 
 # Tableau des modifications – Par article
 
@@ -1157,6 +1158,7 @@ G = Producteur de chaleur à combustibles fossiles
 | Art. 56 al. 1 | modifié | 16.12.2024 | 01.01.2025 | 2024_108 |
 | Art. 56 al. 2 | modifié | 16.12.2024 | 01.01.2025 | 2024_108 |
 | Art. 56 al. 4 | modifié | 16.12.2024 | 01.01.2025 | 2024_108 |
+| Art. 56 al. 4 | modifié | 01.09.2025 | 01.09.2025 | 2025_062 |
 | Art. 56a | introduit | 14.02.2023 | 01.03.2023 | 2023_018 |
 | Art. 56a al. 1, c) | abrogé | 16.12.2024 | 01.01.2025 | 2024_108 |
 | Art. 56a al. 1, h) | abrogé | 16.12.2024 | 01.01.2025 | 2024_108 |
