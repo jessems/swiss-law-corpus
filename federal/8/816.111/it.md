@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordinanza del DFI del 22 marzo 2017 sulla cartella informatizzata del paziente (OCIP-DFI)"
 short: "OCIP-DFI"
 lang: "it"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2017-205-20250601-it-xml-1.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20250901/it/xml/fedlex-data-admin-ch-eli-cc-2017-205-20250901-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>sulla cartella informatizzata del paziente
 
 (OCIP-DFI)
 
-del 22 marzo 2017 (Stato 1° giugno 2025)
+del 22 marzo 2017 (Stato 1° settembre 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -331,5 +331,5 @@ Allegato 9
 [^21]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
 [^22]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
 [^23]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
-[^24]: Il contenuto dell’all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2025/309 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^24]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/494 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^25]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
