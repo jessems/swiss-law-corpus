@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/473"
 title: "Ordonnance de l’EPF de Zurich du 17 août 2023 sur les bourses d’études et les prêts (Ordonnance de l’EPF de Zurich sur les bourses d’études)"
 lang: "fr"
-version: "2023-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/473/20230915/fr/xml/fedlex-data-admin-ch-eli-cc-2023-473-20230915-fr-xml-2.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/473/20250901/fr/xml/fedlex-data-admin-ch-eli-cc-2023-473-20250901-fr-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’EPF de Zurich<br>sur les bourses d’études et les prêts
 
 (Ordonnance de l’EPF de Zurich sur les bourses d’études)
 
-du 17 août 2023 (État le 15 septembre 2023)
+du 17 août 2023 (État le 1<sup>er</sup> septembre 2025)
 
 La direction de l’École polytechnique fédérale de Zurich (EPF de Zurich),
 
@@ -101,7 +101,7 @@ Les critères suivants sont pris en considération pour la fixation du montant d
 
 <sup>1</sup> Le montant total mis à disposition pour l’attribution de bourses sociales est déterminé chaque année.
 
-<sup>2</sup> Le montant maximum attribué mensuellement s’élève à 1400 francs.
+<sup>2</sup> Le montant maximum attribué mensuellement s’élève à 1700 francs.[^3]
 
 ###### Art. 11 Durée d’attribution
 
@@ -176,3 +176,4 @@ La présente ordonnance entre en vigueur le 15 septembre 2023.
 
 [^1]: RS 414.110.37
 [^2]: RS 414.131.52
+[^3]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 8 juil. 2025, en vigueur depuis le 1er sept. 2025 (RO 2025 461).
