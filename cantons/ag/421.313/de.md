@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254720/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. August 2025)
+Vom 27. Juni 2012 (Stand 1. September 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -25,8 +25,8 @@ beschliesst:
 § 1
 Meldung
 1 Die für die Einwohnerkontrolle zuständige Behörde meldet bis Ende Januar den
-Schulleitungen die Personalien der Kinder, die im laufenden Jahr schulpflichtig werden, sowie laufend die Zu- und Wegzüge von schulpflichtigen Kindern und deren
-Personalien.
+Schulleitungen die Personalien der Kinder, die im folgenden Jahr schulpflichtig werden, sowie laufend die Zu- und Wegzüge von schulpflichtigen Kindern und deren
+Personalien. *
 2 Die Eltern sind verpflichtet, ihre schulpflichtigen Kinder am Wohn- beziehungsweise Aufenthaltsort bei der Schulleitung einschreiben zu lassen. *
 3 Eintritte in eine Privatschule und Austritte sowie Aufnahme und Beendigung einer
 privaten Schulung vor Beendigung der Schulpflicht sind der Schulleitung mindestens
@@ -175,8 +175,8 @@ Dispensation *
 1 Der Gemeinderat kann Schülerinnen und Schüler dauerhaft von einzelnen Lektionen
 dispensieren, wenn deren überdurchschnittliche Sachkompetenz im betreffenden Fach
 anderweitig ausgewiesen ist oder andere wichtige Gründe vorliegen. *
-2 Er kann auf Gesuch der Eltern deren Kind während des ersten Kindergartenjahrs für
-maximal einen Unterrichtshalbtag pro Woche dispensieren. *
+2 Er kann auf Gesuch der Eltern deren Kind während des ersten Kindergartenjahrs
+teilweise dispensieren. *
 3 Er dispensiert Schülerinnen und Schüler, wenn polizeiliche beziehungsweise gesundheitspolizeiliche Gründe es erfordern und Gefahr in Verzug ist. Dispensationen
 aus disziplinarischen Gründen gemäss Schulgesetz bleiben vorbehalten. *
 § 14a * Modalitäten bei Urlaub und Dispensation
@@ -895,6 +895,8 @@ Beschluss
 21.05.2025
 21.05.2025
 21.05.2025
+18.06.2025
+18.06.2025
 
 Inkrafttreten
 01.08.2019
@@ -949,6 +951,8 @@ Inkrafttreten
 01.08.2025
 01.08.2025
 01.08.2025
+01.09.2025
+01.09.2025
 
 Element
 § 34 Abs. 1, lit. c)
@@ -1003,6 +1007,8 @@ Anhang 5
 § 12 Abs. 2, lit. b)
 § 12 Abs. 2, lit. c)
 § 12 Abs. 4
+§ 1 Abs. 1
+§ 14 Abs. 2
 
 Änderung
 geändert
@@ -1057,6 +1063,8 @@ Inhalt geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 2018/7-18
@@ -1111,6 +1119,8 @@ AGS Fundstelle
 2025/04-13
 2025/04-13
 2025/04-13
+2025/05-07
+2025/05-07
 
 15
 
@@ -1118,6 +1128,7 @@ AGS Fundstelle
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 1 Abs. 1
 § 1 Abs. 2
 § 1 Abs. 3
 § 1 Abs. 3
@@ -1157,6 +1168,7 @@ Erlass
 § 14 Abs. 1
 § 14 Abs. 2
 § 14 Abs. 2
+§ 14 Abs. 2
 § 14 Abs. 3
 § 14 Abs. 3
 § 14a
@@ -1179,13 +1191,12 @@ Erlass
 Titel 2.6.
 § 32a
 § 32a Abs. 3
-§ 32b
-§ 32c
 
 16
 
 Beschluss
 27.06.2012
+18.06.2025
 07.04.2021
 07.04.2021
 18.05.2022
@@ -1225,6 +1236,7 @@ Beschluss
 07.04.2021
 26.10.2016
 07.04.2021
+18.06.2025
 26.10.2016
 07.04.2021
 26.10.2016
@@ -1247,11 +1259,10 @@ Beschluss
 02.07.2014
 02.07.2014
 07.04.2021
-02.07.2014
-02.07.2014
 
 Inkrafttreten
 01.08.2013
+01.09.2025
 01.01.2022
 01.01.2022
 01.08.2022
@@ -1291,6 +1302,7 @@ Inkrafttreten
 01.01.2022
 01.01.2017
 01.01.2022
+01.09.2025
 01.01.2017
 01.01.2022
 01.01.2017
@@ -1313,14 +1325,13 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.01.2022
-01.08.2015
-01.08.2015
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1357,6 +1368,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1379,11 +1391,10 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-eingefügt
-eingefügt
 
 AGS Fundstelle
 2013/2-01
+2025/05-07
 2021/12-18
 2021/12-18
 2022/12-09
@@ -1423,6 +1434,7 @@ AGS Fundstelle
 2021/12-18
 2016/7-30
 2021/12-18
+2025/05-07
 2016/7-30
 2021/12-18
 2016/7-30
@@ -1445,11 +1457,11 @@ AGS Fundstelle
 2015/3-03
 2015/3-03
 2021/12-18
-2015/3-03
-2015/3-03
 
 421.313
 Element
+§ 32b
+§ 32c
 § 32d
 § 34 Abs. 1
 § 34 Abs. 1, lit. abis)
@@ -1505,6 +1517,8 @@ Anhang 5
 
 Beschluss
 02.07.2014
+02.07.2014
+02.07.2014
 07.04.2021
 07.11.2018
 07.11.2018
@@ -1558,6 +1572,8 @@ Beschluss
 07.05.2025
 
 Inkrafttreten
+01.08.2015
+01.08.2015
 01.08.2015
 01.01.2022
 01.08.2019
@@ -1613,6 +1629,8 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1666,6 +1684,8 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2015/3-03
+2015/3-03
 2015/3-03
 2021/12-18
 2018/7-18
