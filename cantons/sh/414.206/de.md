@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SH"
 number: "414.206"
-title: "Verordnung des Hochschulrates betreffend Leistungsnachweise, Prüfungen und Eignungsabklärung im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen"
+title: "Verordnung des Hochschulrates betreffend Eignungsabklärung und Leistungsbeurteilung im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen"
 lang: "de"
-version: "2023-02-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/414.206/versions/1339/show_as_json"
+version: "2025-09-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/414.206/versions/2005/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32859"
 format: "lexwork"
 ---
 
 414.206
 
-Verordnung des Hochschulrates betreffend Leistungsnachweise, Prüfungen und Eignungsabklärung im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen
+Verordnung des Hochschulrates betreffend Eignungsabklärung und Leistungsbeurteilung im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen
 
 (Prüfungsverordnung)
 
-Vom 24.08.2020 (Stand 01.02.2023)
+Vom 01.09.2025 (Stand 01.09.2025)
 
 Der Hochschulrat der Pädagogischen Hochschule Schaffhausen,
 
@@ -23,23 +23,17 @@ gestützt auf Art. 15 Abs. 2 lit. o des Hochschulgesetzes vom 2. Dezember 2019,
 
 beschliesst:
 
-# 1 Allgemeine Bestimmung \*
+# 1. Allgemeine Bestimmung
 
-###### § 1 Regelungsbereich
+###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Eignungsabklärung, das Absenzenwesen und die Leistungsbeurteilung im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen (PHSH).
+<sup>1</sup> Diese Verordnung regelt die Eignungsabklärung und die Leistungsbeurteilung im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen (PHSH).
 
-<sup>2</sup> Die Leistungsbeurteilung erfolgt insbesondere durch: \*
+# 2. Eignungsabklärung für den Lehrerberuf
 
-- a) Basiskompetenzprüfung
-- b) Leistungsnachweise
-- c) Bachelorarbeit
+###### § 2 Überprüfung berufsrelevanter Kompetenzen
 
-# 2 Eignungsabklärung für den Lehrerberuf während des Basisstudiums \*
-
-###### § 2 Überprüfung der berufsrelevanten überfachlichen Kompetenzen
-
-<sup>1</sup> Die berufliche Eignung der Studierenden wird im Rahmen der folgenden Kompetenzbereiche beurteilt:
+<sup>1</sup> Die berufliche Eignung der Studierenden wird im 1. Studienjahr in den folgenden Kompetenzbereichen beurteilt:
 
 - a) Kontakt- und Kommunikationsfähigkeit
 - b) Strukturierungs-, Handlungs- und Darlegungsfähigkeit
@@ -47,262 +41,165 @@ beschliesst:
 - d) Reflexionsfähigkeit
 - e) Belastbarkeit
 
-<sup>2</sup> Die berufsrelevanten überfachlichen Kompetenzen werden während des Basisstudiums durch eine Eignungsabklärung insbesondere im Rahmen der berufspraktischen Ausbildung überprüft.
+<sup>2</sup> Die berufsrelevanten überfachlichen Kompetenzen werden durch eine Eignungsabklärung insbesondere im Rahmen der berufspraktischen Ausbildung überprüft.
 
-<sup>3</sup> Die Einzelheiten der Eignungsabklärung sowie der erweiterten Eignungsabklärung werden durch den Prorektor bzw. die Prorektorin Ausbildung geregelt.
+<sup>3</sup> Die Einzelheiten der Eignungsabklärung sowie der erweiterten Eignungsabklärung werden durch die Prorektorin bzw. den Prorektor Ausbildung geregelt.
 
 ###### § 3 Verfahren der Eignungsabklärung
 
-<sup>1</sup> Jedem bzw. jeder Studierenden wird ein Dozent bzw. eine Dozentin oder ein wissenschaftlicher Mitarbeiter bzw. eine wissenschaftliche Mitarbeiterin als Mentor bzw. Mentorin zugeteilt. Dieser bzw. diese überprüft die Berufseignung.
+<sup>1</sup> Jeder bzw. jedem Studierenden wird eine Dozentin bzw. ein Dozent oder eine wissenschaftliche Mitarbeiterin bzw. ein wissenschaftlicher Mitarbeiter als Mentorin bzw. Mentor zugeteilt. Diese bzw. dieser überprüft die Berufseignung.
 
 <sup>2</sup> Der Mentor bzw. die Mentorin stützt sich auf die persönlichen Standortbestimmungen des bzw. der Studierenden in Bezug auf die berufsrelevanten überfachlichen Kompetenzen, auf seine bzw. ihre Eindrücke bei den Hospitationsbesuchen in den Praxisphasen, auf die Beurteilung der Praxislehrpersonen sowie auf die Standortgespräche. Die einzelnen Schritte des Verfahrens werden schriftlich dokumentiert.
 
-<sup>3</sup> Der Mentor bzw. die Mentorin entscheidet anhand der Kriterien in Abs. 2, ob er bzw. sie die Berufseignung für gegeben hält.
+<sup>3</sup> Die Mentorin bzw. der Mentor entscheidet anhand der Kriterien in Abs. 2, ob sie bzw. er die Berufseignung für gegeben hält.
 
 ###### § 4 Verfahren der erweiterten Eignungsabklärung
 
-<sup>1</sup> Treten Zweifel an der Berufseignung auf, so zieht der Mentor bzw. die Mentorin die Leitung der berufspraktischen Ausbildung bei. Es wird das Verfahren der erweiterten Eignungsabklärung eröffnet. Der oder die Studierende wird schriftlich darüber informiert. Der Prorektor bzw. die Prorektorin Ausbildung wird orientiert.
+<sup>1</sup> Treten Zweifel an der Berufseignung auf, so zieht die Mentorin bzw. der Mentor die Leitung der berufspraktischen Ausbildung bei. Es wird das Verfahren der erweiterten Eignungsabklärung eröffnet. Die oder der Studierende wird schriftlich darüber informiert. Die Prorektorin bzw. der Prorektorin Ausbildung wird orientiert.
 
-<sup>2</sup> Die Leitung der berufspraktischen Ausbildung führt zusammen mit dem Mentor bzw. der Mentorin und einer weiteren Mentoratsperson das Verfahren der erweiterten Eignungsabklärung durch. Die einzelnen Schritte des Verfahrens werden schriftlich dokumentiert.
+<sup>2</sup> Die Leitung berufspraktischen Ausbildung führt zusammen mit der Mentorin bzw. dem Mentor und einer weiteren Mentoratsperson das Verfahren der erweiterten Eignungsabklärung durch. Die einzelnen Schritte des Verfahrens werden schriftlich dokumentiert.
 
-<sup>3</sup> In begründeten Fällen kann in Absprache mit dem Prorektor bzw. der Prorektorin Ausbildung eine zusätzliche Fachperson beigezogen werden.
+<sup>3</sup> In begründeten Fällen kann in Absprache mit der Prorektorin bzw. dem Prorektor Ausbildung eine zusätzliche Fachperson beigezogen werden.
 
-<sup>4</sup> Treten im Verlaufe des Diplomstudiums Zweifel am Vorliegen der Berufseignung auf, kann durch den Prorektor bzw. die Prorektorin Ausbildung auf Antrag der Leitung berufspraktische Ausbildung jederzeit eine erweiterte Eignungsabklärung durchgeführt werden.
+<sup>4</sup> Treten im Verlaufe des 2. oder 3. Studienjahres Zweifel am Vorliegen der Berufseignung auf, kann durch die Prorektorin bzw. den Prorektor Ausbildung auf Antrag der Leitung berufspraktische Ausbildung jederzeit eine erweiterte Eignungsabklärung durchgeführt werden.
 
 ###### § 5 Entscheid
 
-<sup>1</sup> Kann die Berufseignung durch den Mentor bzw. die Mentorin gemäss § 3 Abs. 3 dieser Verordnung oder durch das Verfahren der erweiterten Eignungsabklärung gemäss § 4 dieser Verordnung festgestellt werden, so teilt dies der Mentor bzw. die Mentorin dem bzw. der Studierenden schriftlich mit. Der Entscheid wird mit den Unterlagen und Befunden, die während der Eignungsabklärung und allenfalls der erweiterten Eignungsabklärung erhoben worden sind, dokumentiert und begründet. Er wird dem Prorektor bzw. der Prorektorin Ausbildung mitgeteilt.
+<sup>1</sup> Kann die Berufseignung durch die Mentorin bzw. den Mentor gemäss § 3 Abs. 3 dieser Verordnung oder durch das Verfahren der erweiterten Eignungsabklärung gemäss § 4 dieser Verordnung festgestellt werden, so teilt dies die Mentorin bzw. der Mentor der bzw. dem Studierenden schriftlich mit. Der Entscheid wird mit den Unterlagen und Befunden, die während der Eignungsabklärung und allenfalls der erweiterten Eignungsabklärung erhoben worden sind, dokumentiert und begründet. Er wird der Prorektorin bzw. dem Prorektorin Ausbildung mitgeteilt.
 
-<sup>2</sup> Bei eindeutigem Fehlen der Berufseignung wird der bzw. die Studierende vom Weiterstudium ausgeschlossen und während einer Karenzfrist von zwei Jahren nicht zum Studium zugelassen. Der Ausschluss wird durch die Hochschulleitung verfügt.
+<sup>2</sup> Bei eindeutigem Fehlen der Berufseignung wird die bzw. der Studierende vom Studium ausgeschlossen und während einer Karenzfrist von zwei Jahren nicht zum Studium zugelassen. Der Ausschluss wird durch die Hochschulleitung verfügt.
 
-# 3 Module und Leistungsnachweise \*
+# 3. Leistungsbeurteilung
 
-###### § 6 Module
+## 3.1 Allgemeine Bestimmungen
 
-<sup>1</sup> Die Studierenden sind verpflichtet, an den Modulen, für die sie eingeschrieben sind, gemäss den Vorgaben der Dozierenden, der wissenschaftlichen Mitarbeitenden oder Assistierenden (DWA) teilzunehmen.
+###### § 6 Leistungsbeurteilungen
 
-<sup>2</sup> Die Ziele und Inhalte der einzelnen Module sind auf der Internetseite der PHSH veröffentlicht. Angaben zur Unterrichtsgestaltung und die Anforderungen bezüglich Erfüllung der Leistungsnachweise werden den Studierenden jeweils zu Beginn des Moduls durch die unterrichtende Person bekannt gegeben.
+<sup>1</sup> Die Leistungsbeurteilungen erfolgen innerhalb von Modulen mittels:
 
-<sup>3</sup> Die DWA beurteilen die Erfüllung der Module.
+- a) Leistungsnachweisen
+- b) Bachelorarbeit
 
-<sup>4</sup> Ein nicht bestandenes Modul kann einmal wiederholt werden. Eine Modulwiederholung kann eine Verlängerung des Studiums zur Folge haben.
+<sup>2</sup> Die Studierenden gelten gemäss ihrem Studiengang bzw. gemäss vereinbartem Studienverlauf für die Leistungsbeurteilungen als angemeldet.
 
-<sup>5</sup> Wer ein Modul aus einem Pflichtbereich gemäss Studienplan endgültig nicht besteht, wird von der Hochschulleitung vom Weiterstudium ausgeschlossen und während einer Karenzfrist von zwei Jahren nicht mehr zum Studium in diesem Studiengang zugelassen.
+<sup>3</sup> Für die Durchführung von Leistungsnachweisen und der Bachelorarbeit sind die jeweils zuständigen Dozierenden, wissenschaftlichen Mitarbeitenden oder Assistierenden (DWA) verantwortlich.
 
-###### § 7 Leistungsnachweise
+###### § 7 Module
 
-<sup>1</sup> Ein Leistungsnachweis ist der Nachweis über bestandene Studienleistungen innerhalb eines Moduls.
+<sup>1</sup> Die Studierenden sind verpflichtet, an den Modulen für die sie eingeschrieben sind, gemäss den Vorgaben der DWA teilzunehmen.
 
-<sup>2</sup> Leistungsnachweise können in Form von mündlichen, schriftlichen und/oder praktischen Prüfungen, aber auch im Rahmen von schriftlichen Arbeiten, Referaten, von dokumentierter aktiver Teilnahme an den Studienveranstaltungen, durch Nachweis von im Selbststudium erbrachten Studienleistungen oder Studienleistungen im Rahmen einer E-Learning-Veranstaltung erbracht werden.
+<sup>2</sup> Ziele und Inhalte der einzelnen Module sind auf der Internetseite der PHSH veröffentlicht. Angaben zur Unterrichtsgestaltung und zu Anforderungen bezüglich Erfüllung von Leistungsnachweisen werden Studierenden jeweils zu Beginn des Moduls durch die unterrichtende Person bekanntgegeben.
 
-<sup>3</sup> Der bzw. die zuständige DWA beurteilt erbrachte Leistungsnachweise mit «bestanden» oder «nicht bestanden» oder mit Noten.
+<sup>3</sup> Ein Modul gilt als bestanden, wenn die durchschnittliche Leistung im Modul als genügend beurteilt wird. Ein nicht bestandenes Modul kann einmal wiederholt werden. Die Wiederholung eines Moduls kann die Verlängerung des Studiums zur Folge haben.
 
-<sup>4</sup> Ein nicht bestandener Leistungsnachweis kann einmal wiederholt werden.
+<sup>4</sup> Die DWA beurteilen das Bestehen der Module.
 
-###### § 8 Absenzen
+<sup>5</sup> Wer ein Modul aus einem Pflichtbereich gemäss Studienplan endgültig nicht besteht, wird von der Hochschulleitung vom Studium ausgeschlossen und während einer Karenzfrist von zwei Jahren nicht mehr zum Studium zugelassen.
 
-<sup>1</sup> Absenzen dürfen höchstens den in der Modulbeschreibung festgehaltenen Prozentanteil der Präsenzzeit von Studienveranstaltungen ausmachen. Der minimale Präsenzanteil wird für jedes Modul von den DWA gemeinsam mit dem Prorektor bzw. der Prorektorin Ausbildung festgelegt. Es werden keine Entschuldigungen eingefordert. \*
+## 3.2 Leistungsnachweise
+
+###### § 8 Leistungsnachweise
+
+<sup>1</sup> Leistungsnachweise sind mündlich, schriftlich und/oder praktisch erbrachte Studienleistungen zwecks Dokumentation von Wissen, Fähigkeit und Kompetenz.
+
+<sup>2</sup> Sie erfolgen insbesondere als Prüfungen, schriftlichen Arbeiten, Referate, dokumentierte aktive Teilnahme an Studienveranstaltungen oder als im Selbststudium oder im Rahmen einer E-Learning-Veranstaltung erbrachte Studienleistungen.
+
+<sup>3</sup> Leistungsnachweise können aus mehreren Teilen bestehen.
+
+<sup>4</sup> Sie werden mit «bestanden» oder «nicht bestanden» oder mit Noten beurteilt.
+
+###### § 9 Wiederholung
+
+<sup>1</sup> Ein Leistungsnachweis kann bei Nichtbestehen einmal wiederholt werden. Die Wiederholung hat innert Jahresfrist zu erfolgen. Diese Frist kann durch die Prorektorin bzw. den Prorektor Ausbildung aus wichtigen Gründen erstreckt werden.
+
+<sup>2</sup> Wichtige Gründe im Sinne von Abs. 1 sind insbesondere Krankheit, Unfall oder Todesfall einer nahestehenden Person. Krankheit und Unfall müssen durch ein Arztzeugnis belegt werden.
+
+###### § 10 Verschiebung
+
+<sup>1</sup> Ist die bzw. der Studierende aus einem wichtigen Grund an der termingerechten Ablegung eines Leistungsnachweises verhindert, so stellt sie oder er spätestens 20 Tage vor dem Prüfungs- bzw. Abgabetermin ein Gesuch um Terminverschiebung an die Prorektorin bzw. an den Prorektor Ausbildung. Bei kurzfristiger Verhinderung kann das Gesuch nach Eintritt des Verhinderungsgrundes eingereicht werden.
+
+<sup>2</sup> Wichtige Gründe im Sinne von Abs. 1 sind insbesondere Krankheit, Unfall oder Todesfall einer nahestehenden Person. Krankheit und Unfall müssen durch ein Arztzeugnis belegt werden.
+
+<sup>3</sup> Die Prorektorin bzw. der Prorektor Ausbildung entscheidet abschliessend über das Gesuch.
+
+<sup>4</sup> Eine Verschiebung kann zur Verlängerung der Studienzeit führen.
+
+###### § 11 Unentschuldigtes Fernbleiben
+
+<sup>1</sup> Ein Leistungsnachweis oder ein Teil davon nicht angetreten, ohne dass ein bewilligtes Gesuch gemäss § 10 dieser Verordnung vorliegt, gilt diese als nicht bestanden.
+
+###### § 12 Absenzen
+
+<sup>1</sup> Absenzen dürfen höchstens den in der Modulbeschreibung festgehaltenen Prozentanteil der Präsenzzeit von Studienveranstaltungen ausmachen. Der minimale Präsenzanteil wird für jedes Modul von den DWA gemeinsam mit der Prorektorin bzw. dem Prorektor Ausbildung festgelegt. Es werden keine Entschuldigungen eingefordert.
 
 <sup>2</sup> Die Absenzen im Instrumentalunterricht sowie bei der berufspraktischen Ausbildung müssen in der Regel kompensiert werden.
 
-<sup>3</sup> Wenn die Minimalanforderungen betreffend Präsenz nicht erfüllt sind, müssen die Studierenden Nachleistungen erbringen oder das Modul wird als «nicht bestanden» bewertet.
+<sup>3</sup> Wenn die Minimalanforderungen betreffend Präsenz nicht erfüllt sind, müssen die Studierenden Nachleistungen erbringen oder das jeweilige Modul wird als «nicht bestanden» bewertet.
 
-<sup>4</sup> Die Einzelheiten werden vom Prorektor bzw. von der Prorektorin Ausbildung festgelegt.
+<sup>4</sup> Die Einzelheiten werden von der Prorektorin bzw. vom Prorektor Ausbildung festgelegt.
 
-# 4 Prüfungen \*
+## 3.3 Bachelorarbeit
 
-## 4.1 Allgemeine Bestimmungen
+###### § 13 Bachelorarbeit
 
-###### § 9 \* Prüfungsarten
+<sup>1</sup> Mit der Bachelorarbeit weisen die Studierenden nach, dass sie eine berufsrelevante Fragestellung aus wissenschaftlicher und pädagogisch-didaktischer Sicht bearbeiten können. Die Bachelorarbeit ist schriftlich und in der Regel in deutscher Sprache zu verfassen. Die Prorektorin bzw. der Prorektor Ausbildung kann Ausnahmen bewilligen.
 
-<sup>1</sup> Basiskompetenzprüfungen, Leistungsnachweise und die Bachelorarbeit gelten als Prüfungen. Eine Prüfung kann aus verschiedenen Teilprüfungen bestehen.
+<sup>2</sup> Die Bachelorarbeit wird in der Regel von den DWA betreut.
 
-###### § 10 Anmeldung zu den Prüfungen
+<sup>3</sup> Die Bachelorarbeit wird mit ganzen und halben Noten von 1 bis 6 bewertet. 4 bis 6 sind genügende, 1 bis 3.5 ungenügende Noten.
 
-<sup>1</sup> Die Studierenden gelten gemäss ihrem Studiengang bzw. gemäss dem vereinbarten Studienverlauf für die Prüfungen als angemeldet.
+<sup>4</sup> Im Falle einer ungenügenden Note kann die Bachelorarbeit einmal überarbeitet werden. Ist auch nach der Überarbeitung die Note ungenügend, so wird die bzw. der Studierende von der Hochschulleitung vom Weiterstudium ausgeschlossen und während einer Karenzfrist von zwei Jahren nicht mehr zum Studium zugelassen.
 
-###### § 11 Verschiebung
+<sup>5</sup> Besondere herausragende Bachelorarbeiten können prämiert werden.
 
-<sup>1</sup> Ist der bzw. die Studierende aus einem wichtigen Grund an der termingerechten Ablegung einer Prüfung oder der Abgabe der Bachelorarbeit verhindert, so stellt er oder sie spätestens 20 Tage vor dem Prüfungs- bzw. Abgabetermin ein Gesuch um Terminverschiebung an den Prorektor bzw. an die Prorektorin Ausbildung. Bei kurzfristiger Verhinderung kann das Gesuch nach Eintritt des Verhinderungsgrundes eingereicht werden.
+###### § 14 Abgabe der Bachelorarbeit
 
-<sup>2</sup> Wichtige Gründe im Sinne von Abs. 1 sind insbesondere Krankheit, Unfall oder Todesfall einer nahestehenden Person. Krankheit und Unfall müssen durch ein Arztzeugnis belegt werden.
-
-<sup>3</sup> Der Prorektor bzw. die Prorektorin Ausbildung entscheidet abschliessend über das Gesuch.
-
-###### § 12 Durchführung
-
-<sup>1</sup> Für die Durchführung der Prüfungen sind die für die Basiskompetenzprüfungen, Leistungsnachweise und für die Bachelorarbeit zuständigen DWA verantwortlich. \*
-
-<sup>2</sup> … \*
-
-###### § 13 \* Unentschuldigtes Fernbleiben
-
-<sup>1</sup> Wird eine Prüfung oder Teilprüfung nicht angetreten, ohne dass ein bewilligtes Gesuch gemäss § 11 dieser Verordnung vorliegt, gilt diese als nicht bestanden.
-
-###### § 14 Wiederholung
-
-<sup>1</sup> Eine Prüfung kann einmal wiederholt werden. Die Wiederholung hat innert Jahresfrist zu erfolgen. Diese Frist kann durch den Prorektor bzw. die Prorektorin Ausbildung aus wichtigen Gründen erstreckt werden.
-
-<sup>2</sup> Wichtige Gründe im Sinne von Abs. 1 sind insbesondere Krankheit, Unfall oder Todesfall einer nahestehenden Person. Krankheit und Unfall müssen durch ein Arztzeugnis belegt werden.
-
-## 4.2 … \*
-
-###### § 15–16 \* …
-
-## 4.3 Bachelorarbeit
-
-###### § 17 Bachelorarbeit
-
-<sup>1</sup> … \*
-
-<sup>2</sup> Mit der Bachelorarbeit weisen die Studierenden nach, dass sie eine berufsrelevante Fragestellung aus wissenschaftlicher und pädagogisch-didaktischer Sicht bearbeiten können. Die Bachelorarbeit ist schriftlich und in der Regel in deutscher Sprache zu verfassen. Der Prorektor bzw. die Prorektorin Ausbildung kann Ausnahmen bewilligen. \*
-
-<sup>3</sup> Die Bachelorarbeit wird in der Regel von den DWA betreut. \*
-
-<sup>4</sup> Die Bachelorarbeit wird mit ganzen und halben Noten von 1 bis 6 bewertet. 4 bis 6 sind genügende, 1 bis 3.5 ungenügende Noten. \*
-
-<sup>5</sup> Im Falle einer ungenügenden Note kann die Bachelorarbeit einmal überarbeitet werden. Ist auch nach der Überarbeitung die Note ungenügend, so wird der bzw. die Studierende von der Hochschulleitung vom Weiterstudium ausgeschlossen und während einer Karenzfrist von zwei Jahren nicht mehr zum Studium zugelassen. \*
-
-<sup>6</sup> Besondere herausragende Bachelorarbeiten können prämiert werden. \*
-
-###### § 18 \* Abgabe der Bachelorarbeit
-
-<sup>1</sup> Die Bewilligung für eine Verschiebung des Abgabetermins der Bachelorarbeit gemäss § 11 dieser Verordnung kann in der Regel nur einmal erteilt werden.
+<sup>1</sup> Der Abgabetermin kann aus wichtigem Grund verschoben werden. Für die Verschiebung des Abgabetermins gilt § 11 dieser Verordnung. Die Verschiebung des Abgabetermins kann in der Regel nur einmal gewährt werden.
 
 <sup>2</sup> Eine verspätete Abgabe der Bachelorarbeit hat einen Notenabzug von einer halben Note zur Folge.
 
-<sup>3</sup> Die Rückweisung einer Bachelorarbeit aufgrund Unvollständigkeit hat einen Notenabzug von einer halben Note zur Folge.
+<sup>3</sup> Die Rückweisung einer Bachelorarbeit mit angemessener Nachrfristansetzung aufgrund Unvollständigkeit hat einen Notenabzug von einer halben Note zur Folge.
 
-# 4.4 … \*
+# 4. Abschluss der Ausbildung
 
-###### § 19–22 \* …
-
-# 5 Abschluss des Studiums
-
-###### § 23 \* …
-
-###### § 24 Diplomurkunde
+###### § 15 Diplom
 
 <sup>1</sup> Das Lehrdiplom und das Bachelordiplom werden ausgestellt, wenn die folgenden Bedingungen erfüllt sind:
 
-- a) genügende Note bei der Bachelorarbeit
-- b) \* …
-- c) Nachweis der erforderlichen Studienleistungen und Kreditpunkte gemäss Studienplan
-- d) Nachweis über ein anerkanntes ausserschulisches Praktikum von drei Monaten
-- e) Nachweis über die Erfüllung der für den Studienabschluss erforderlichen Leistungen, die im Studienplan festgelegt sind
+- a) Nachweis über die Erfüllung der für den Studienabschluss erforderlichen Leistungen gemäss Studienplan
+- b) Nachweis über ein anerkanntes ausserschulisches Praktikum von drei Monaten
+- c) genügende Beurteilung der Bachelorarbeit
 
-<sup>2</sup> Die Noten der Module sowie die Note der Bachelorarbeit werden im Lehrdiplom aufgeführt. \*
+<sup>2</sup> Fächer, für die eine Lehrbefähigung erworben wurde, werden im Lehrdiplom aufgeführt. Die Bewertung der Module sowie Titel und Bewertung der Bachelorarbeit werden im dem Lehrdiplom beigelegten Transcript of Records aufgeführt.
 
 <sup>3</sup> Im Diplomzusatz («diploma supplement») werden die erreichten Leistungen näher umschrieben.
 
-<sup>4</sup> Das Bachelordiplom und das Lehrdiplom werden vom Rektor bzw. von der Rektorin der PHSH und vom Präsidenten bzw. von der Präsidentin des Hochschulrates unterzeichnet.
+<sup>4</sup> Das Bachelordiplom und das Lehrdiplom werden von der Rektorin bzw. vom Rektorin der PHSH und von der Präsidentin bzw. vom Präsidenten des Hochschulrates unterzeichnet.
 
-<sup>5</sup> Die an der PHSH erworbenen ECTS-Kreditpunkte können während sechs Jahren angerechnet werden. In begründeten Fällen kann diese Frist durch den Prorektor bzw. die Prorektorin Ausbildung verlängert werden.
+# 5. Rechtsschutz
 
-# 6 Rekurswesen
+###### § 16 Eröffnung von Leistungsbeurteilungen
 
-###### § 25 Rekurs
+<sup>1</sup> Die Ergebnisse von Leistungsbeurteilungen werden den Studierenden mit einer Rechtsmittelbelehrung im Webportal der PHSH eröffnet.
 
-<sup>1</sup> Gegen Beurteilungen von Basiskompetenzprüfungen und Leistungsnachweisen sowie gegen die Beurteilung der Bachelorarbeit kann innert 20 Tagen seit Mitteilung bei der Hochschulleitung Rekurs erhoben werden. \*
+###### § 17 Einsprache
 
-<sup>2</sup> Gegen Entscheide der Hochschulleitung kann innert 20 Tagen seit Mitteilung beim Hochschulrat Rekurs erhoben werden.
+<sup>1</sup> Gegen Beurteilungen von Prüfungen und Leistungsnachweisen sowie gegen die Beurteilung der Bachelorarbeit kann innert 20 Tagen seit Mitteilung bei der Hochschulleitung Einsprache erhoben werden.
 
-<sup>3</sup> Im Weiteren richten sich Verfahren und Rechtsmittel nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz).
+<sup>2</sup> Im Übrigen richten sich Verfahren und Rechtsmittel nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz).[^1]
 
-###### § 26 \* Eröffnung und Rechtsmittelbelehrung
-
-<sup>1</sup> Die Beurteilung von Basiskompetenzprüfungen und Leistungsnachweisen sowie der Bachelorarbeit werden den Betroffenen mit einer Rechtsmittelbelehrung schriftlich zugestellt.
-
-# 7 Schluss- und Übergangsbestimmungen \*
-
-###### § 27 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt rückwirkend am 1. August 2020 in Kraft.
-
-<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
-
-###### § 28 \* Übergangsbestimmung
-
-<sup>1</sup> Studierende, die sich am 1. Februar 2023 im Basisstudium befinden, schliessen dieses und das Diplomstudium nach neuem Recht ab.
-
-<sup>2</sup> Studierende, die sich am 1. Februar 2023 im Diplomstudium befinden, schliessen dieses nach bisherigem Recht ab.
-
-Abl. 2020, S. 1485
+2025-16
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 24.08.2020 | 01.08.2020 | Erlass | Erstfassung | Abl. 2020, S. 1485 |
-| 16.01.2023 | 01.02.2023 | Titel 1 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 1 Abs. 2 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | Titel 2 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | Titel 3 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 8 Abs. 1 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | Titel 4 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 9 | totalrevidiert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 12 Abs. 1 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 12 Abs. 2 | aufgehoben | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 13 | totalrevidiert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | Titel 4.2 | aufgehoben | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 15 | aufgehoben | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 16 | aufgehoben | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 17 Abs. 1 | aufgehoben | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 17 Abs. 2 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 17 Abs. 3 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 17 Abs. 4 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 17 Abs. 5 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 17 Abs. 6 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 18 | totalrevidiert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | Titel 4.4 | aufgehoben | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 19 | aufgehoben | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 20 | aufgehoben | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 21 | aufgehoben | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 22 | aufgehoben | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 23 | aufgehoben | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 24 Abs. 1, b) | aufgehoben | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 24 Abs. 2 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 26 | totalrevidiert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | Titel 7 | geändert | Abl. 2023, S. 179 |
-| 16.01.2023 | 01.02.2023 | § 28 | eingefügt | Abl. 2023, S. 179 |
-| 22.02.2023 | 01.02.2023 | § 25 Abs. 1 | geändert | Abl. 2023, S. 380 |
+| 01.09.2025 | 01.09.2025 | Erlass | Erstfassung | 2025-16 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 24.08.2020 | 01.08.2020 | Erstfassung | Abl. 2020, S. 1485 |
-| Titel 1 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| § 1 Abs. 2 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| Titel 2 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| Titel 3 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| § 8 Abs. 1 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| Titel 4 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| § 9 | 16.01.2023 | 01.02.2023 | totalrevidiert | Abl. 2023, S. 179 |
-| § 12 Abs. 1 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| § 12 Abs. 2 | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 179 |
-| § 13 | 16.01.2023 | 01.02.2023 | totalrevidiert | Abl. 2023, S. 179 |
-| Titel 4.2 | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 179 |
-| § 15 | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 179 |
-| § 16 | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 179 |
-| § 17 Abs. 1 | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 179 |
-| § 17 Abs. 2 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| § 17 Abs. 3 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| § 17 Abs. 4 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| § 17 Abs. 5 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| § 17 Abs. 6 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| § 18 | 16.01.2023 | 01.02.2023 | totalrevidiert | Abl. 2023, S. 179 |
-| Titel 4.4 | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 179 |
-| § 19 | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 179 |
-| § 20 | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 179 |
-| § 21 | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 179 |
-| § 22 | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 179 |
-| § 23 | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 179 |
-| § 24 Abs. 1, b) | 16.01.2023 | 01.02.2023 | aufgehoben | Abl. 2023, S. 179 |
-| § 24 Abs. 2 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| § 25 Abs. 1 | 22.02.2023 | 01.02.2023 | geändert | Abl. 2023, S. 380 |
-| § 26 | 16.01.2023 | 01.02.2023 | totalrevidiert | Abl. 2023, S. 179 |
-| Titel 7 | 16.01.2023 | 01.02.2023 | geändert | Abl. 2023, S. 179 |
-| § 28 | 16.01.2023 | 01.02.2023 | eingefügt | Abl. 2023, S. 179 |
+| Erlass | 01.09.2025 | 01.09.2025 | Erstfassung | 2025-16 |
 
-[^1]: Amtsblatt 2020, S. 1485
+[^1]: SHR 172.200
