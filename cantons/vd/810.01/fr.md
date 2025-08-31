@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.01"
 title: "LOI sur la planification et le financement des établissements sanitaires d'intérêt public"
 lang: "fr"
-version: "2019-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/df463d59-e16c-4a65-8881-d4b491d01c9b/html"
+version: "2025-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ab6b3ab5-7cea-4758-9d97-ab907223c425/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20738"
 format: "portal-html"
 ---
@@ -50,7 +50,7 @@ décrète
 
 <sup>2</sup> Les trois catégories mentionnées sous chiffres 1, 2 et 3 constituent le réseau des établissements sanitaires reconnus d'intérêt public (ci-après: «les établissements sanitaires d'intérêt public»).
 
-<sup>3</sup> Les établissements sanitaires nommés sous chiffre 4 ne bénéficient pas de subventions de l'Etat et ne sont pas soumis à la présente loi, sous réserve des dispositions des articles 2a, 22, chiffres 8 et 9, 23a, 25, alinéa 1, 26g et 32b.
+<sup>3</sup> Les établissements sanitaires nommés sous chiffre 4 ne bénéficient pas de subventions de l'Etat et ne sont pas soumis à la présente loi, sous réserve des dispositions des articles 9, alinéa 1, chiffre 6, alinéas 2, lettres a à g et alinéa 3, 22, alinéa 1, chiffres 8 et 9, 23a, 25, alinéa 1, 26g et 32b.
 
 ###### Art. 3a Types d'établissements[^6]
 
@@ -269,6 +269,19 @@ décrète
 - 3. répartit le budget global entre les hôpitaux d'intérêt public ;
 - 4. passe les contrats de prestations avec les établissements sanitaires d'intérêt public ;
 - 5. prend les dispositions nécessaires pour assurer l'information de la population.
+- 6. décide, en cas de besoins avérés, de l'opportunité de conclure des conventions d'hébergement d'une durée limitée avec des exploitants d'EMS non reconnus d'intérêt public.
+
+<sup>2</sup> Les conventions conclues sur la base du chiffre 6 de l'alinéa 1 se fondent sur un modèle ratifié par le Conseil d'Etat, qui porte notamment sur :
+
+- a. l'obligation d'admission;
+- b. les exigences en matière de qualité et de sécurité ;
+- c. le contrôle des prestations fournies ;
+- d. le coût des prestations ;
+- e. les conséquences en cas de violation des conditions fixées par la convention et le règlement des litiges ;
+- f. les conditions d'engagement et de travail, par analogie à l'article 4b, alinéa 1er de la loi ;
+- g. l'obligation d'appliquer un contrat d'hébergement qui énonce les droits et obligations des établissements comme ceux des résidents et de leurs proches ou de leurs représentants, par analogie à l'article 4e, alinéa 1<sup>er</sup> de la loi ;
+
+<sup>3</sup> Les conventions conclues sur la base du chiffre 6 de l'alinéa 1 ne prévoient pas de participation ou de garantie de l'Etat, concernant les charges d'investissement ou de location immobilières des EMS signataires.
 
 ###### Art. 10 Commission cantonale de politique sanitaire[^23]
 
@@ -636,7 +649,7 @@ décrète
 [^2]: Historique: Modif. 2 du 11.09.1989 (Modification Art. 2; entrée en vigueur au 01.12.1989) / Modif. 4 du 11.12.1991 (Abrogation Al. 2; entrée en vigueur au 01.01.1992)
 [^3]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [^4]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 2a; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Abrogation Art. 2a; entrée en vigueur au 01.01.2008)
-[^5]: Historique: Modif. 6 du 10.11.1997 (Modification Art. 3; entrée en vigueur au 01.04.1998) / Modif. 14 du 17.05.2011 (Modification Al. 3; entrée en vigueur au 01.10.2011) / Modif. 21 du 03.06.2025 (Modification Al. 3; entrée en vigueur au 01.09.2025; Introduction Art. 9, Al. 1, 6; entrée en vigueur au 01.09.2025; Introduction Art. 9, Al. 2-3; entrée en vigueur au 01.09.2025)
+[^5]: Historique: Modif. 6 du 10.11.1997 (Modification Art. 3; entrée en vigueur au 01.04.1998) / Modif. 14 du 17.05.2011 (Modification Al. 3; entrée en vigueur au 01.10.2011) / Modif. 21 du 03.06.2025 (Modification Al. 3; entrée en vigueur au 01.09.2025)
 [^6]: Historique: Modif. 4 du 11.12.1991 (Introduction Art. 3a; entrée en vigueur au 01.01.1992) / Modif. 6 du 10.11.1997 (Modification Al. 1,2; entrée en vigueur au 01.04.1998) / Modif. 14 du 17.05.2011 (Modification Al. 1; entrée en vigueur au 01.10.2011; Introduction Al. 2; entrée en vigueur au 01.10.2011) / Modif. 18 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
 [^7]: Historique: Modif. 4 du 11.12.1991 (Introduction Art. 3b; entrée en vigueur au 01.01.1992)
 [^8]: Historique: Modif. 4 du 11.12.1991 (Modification Art. 4; entrée en vigueur au 01.01.1992) / Modif. 6 du 10.11.1997 (Modification Al. 1,2; entrée en vigueur au 01.04.1998; Introduction Al. 3-5; entrée en vigueur au 01.04.1998) / Modif. 9 du 16.12.2003 (Modification Al. 1,3; entrée en vigueur au 01.01.2004; Introduction Al. 6,7; entrée en vigueur au 01.01.2004) / Modif. 13 du 30.01.2007 (Modification Al. 1 a; entrée en vigueur au 01.01.2008; Introduction Al. 1 h; entrée en vigueur au 01.01.2008; Abrogation Al. 5; entrée en vigueur au 01.01.2008) / Modif. 14 du 17.05.2011 (Introduction Al. 1bis e; entrée en vigueur au 01.10.2011) / Modif. 15 du 29.11.2011 (Modification Al. 1 a,b; entrée en vigueur au 01.01.2012; Abrogation Al. 1 f; entrée en vigueur au 01.01.2012; Introduction Al. 1ter; entrée en vigueur au 01.01.2012) / Modif. 18 du 07.11.2017 (Modification Al. 1bis; entrée en vigueur au 01.01.2018)
