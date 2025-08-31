@@ -1,435 +1,217 @@
 ---
 jurisdiction: "LU"
 number: "540e"
-title: "Reglement über den Zertifikatslehrgang «Agrarrecht»"
+title: "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Agrarrecht» der Universität Luzern"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/184732/de"
+version: "2025-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/540e/versions/4531/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11808"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 540e
-Reglement
-über den Zertifikatslehrgang «Agrarrecht»
-vom 17. Dezember 2010 (Stand 1. Februar 2011)
+540e
+
+Reglement<br>zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Agrarrecht» der Universität Luzern
+
+vom 24.10.2025 (Stand 01.09.2025)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 6 Absatz 1 und § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 20001,
+
+gestützt auf § 12 Absatz 2b des Statuts der Universität Luzern vom 13. Dezember 2023 (Universitätsstatut[^1]),
+
+auf Antrag des Senats,
+
 beschliesst:
 
-1 Allgemeines
-§ 1
+# 1 Allgemeine Bestimmungen
 
-Zweck
-Der Zertifikatslehrgang «Agrarrecht» (im Folgenden: Lehrgang) ist ein universitäres
-Zusatzstudium der Rechtswissenschaft.
-1
+###### § 1 Zweck
 
-2
+<sup>1</sup> Der Zertifikatslehrgang «Certificate in Advanced Studies (CAS) in Agrarrecht» der Universität Luzern (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Rechtswissenschaftlichen Fakultät der Universität Luzern.
 
-Der Lehrgang will im Themenfeld Agrar – Ernährung – Umwelt die rechtlichen Rahmenbedingungen in der Schweiz vermitteln und sie in den internationalen Zusammenhang stellen.
+<sup>2</sup> Der Lehrgang fördert das Verständnis für und befähigt zur Bearbeitung von Rechtsfragen im Themenfeld Agrar – Ernährung – Umwelt.
 
-§ 2
+###### § 2 Gegenstand
 
-Gegenstand
-Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikats «Agrarrecht».
-1
+<sup>1</sup> Dieses Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikats «Certificate of Advanced Studies (CAS) in Agrarrecht» der Universität Luzern.
 
-§ 3
+<sup>2</sup> Soweit dieses Reglement keine Bestimmungen enthält, gilt das Rahmenreglement für die Weiterbildung an der Universität Luzern[^2].
 
-Verantwortliche Personen
-Die wissenschaftliche Leitung übernimmt Prof. Dr. Roland Norer, Professor für öffentliches Recht und Recht des ländlichen Raums an der Universität Luzern. Die wissenschaftliche Leitung nimmt die Gesamtleitung des Lehrgangs wahr.
-1
+<sup>3</sup> Der Lehrgang richtet sich an Juristinnen und Juristen, Agrarökonominnen und -ökonomen und weitere Personen, die beruflich mit Rechtsfragen in den Bereichen Landwirtschaft, Ernährung und Umwelt konfrontiert sind. Insbesondere sind Beraterinnen und Berater, Behördenvertreterinnen und -vertreter, Mitarbeiterinnen und Mitarbeiter einschlägiger Unternehmen sowie Interessenvertreterinnen und -vertreter angesprochen.
 
-1
+# 2 Organisation
 
-*
+###### § 3 Trägerschaft
 
-SRL Nr. 539
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>1</sup> Trägerin des Lehrgangs ist die Rechtswissenschaftliche Fakultät der Universität Luzern (im Folgenden: Fakultät).
 
-G 2010 471
+###### § 4 Studienleitung
 
-2
+<sup>1</sup> Die Studienleitung (wissenschaftliche Leitung) ist für die wissenschaftliche und strategische Ausrichtung des Lehrgangs zuständig. Sie obliegt der Inhaberin oder dem Inhaber der Professur für Öffentliches Recht und Recht des ländlichen Raums. Sie kann weitere Angehörige umfassen (§ 7 Abs. 1b Rahmenreglement für die Weiterbildung an der Universität Luzern[^3]).
 
-Nr. 540e
+<sup>2</sup> Die Studienleitung ist verantwortlich für Fragen des Lehrbetriebs wie:
 
-2 Zulassung
-§ 4
+- a. Ausrichtung, Weiterentwicklung und Qualitätssicherung des Lehrgangs,
+- b. Entscheid über das Lehrprogramm sowie die Anrechnung und Zuordnung von ECTS-Punkten (European Credit Transfer and Accumulation System),
+- c. Zulassung von Weiterbildungsteilnehmenden,
+- d. Genehmigung des Budgets, der Gebühren, der Honorare, der Jahresrechnung, des Jahresberichts zuhanden der Fakultät sowie Bewilligung von Ausgaben ausserhalb des Budgets,
+- e. Antragstellung an die Fakultät zur Verleihung der Titel,
+- f. Vorschlag an die Fakultät für die Wahl der Mitglieder der Studienleitung,
+- g. Besetzung der Programmleitung.
 
-Adressaten
-Der Lehrgang richtet sich an Juristinnen und Juristen, Agrarökonominnen und -ökonomen und alle anderen, die beruflich mit Rechtsfragen im Bereich Landwirtschaft, Ernährung und Umwelt konfrontiert sind. Insbesondere sind Beraterinnen und Berater, Behördenvertreterinnen und -vertreter, Mitarbeiterinnen und Mitarbeiter einschlägiger Unternehmen sowie Interessenvertreterinnen und -vertreter angesprochen.
-1
+<sup>3</sup> Die Studienleitung ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
 
-2
+###### § 5 Programmleitung
 
-Vorausgesetzt wird ein abgeschlossenes Studium (Bachelor- oder Masterstufe) an einer
-Fachhochschule oder Universität oder einschlägige Berufserfahrung im Agrar-, Ernährungs- oder Umweltsektor.
+<sup>1</sup> Die Programmleitung ist für die operative Entwicklung und Führung des Lehrgangs verantwortlich. Sie kann durch eine administrative Assistentin oder einen administrativen Assistenten unterstützt werden. Die Programmleitung und die administrative Assistenz werden von der Studienleitung bestimmt und von der Universität Luzern angestellt.
 
-§ 5
+<sup>2</sup> Die Programmleitung ist insbesondere verantwortlich für:
 
-Anmeldung
-Die Anmeldung erfolgt bei der wissenschaftlichen Leitung des Lehrgangs. Die Anmeldegebühr beträgt 100 Franken.
-1
+- a. Auswahl, Anleitung und Förderung der Zusammenarbeit der Dozierenden,
+- b. Leitung der Programmadministration und gegebenenfalls Instruktion und Führung der Programmassistenz,
+- c. Marketing und Werbung,
+- d. Antragstellung an die Studienleitung zur Zulassung von Weiterbildungsteilnehmenden,
+- e. Beratung der Weiterbildungsteilnehmenden,
+- f. Ausarbeitung von Vorschlägen für den Lehrgang und Massnahmen der Qualitätssicherung,
+- g. Evaluation der Module, des Lehrgangs sowie der Dozierenden,
+- h. Regelung der Leistungsnachweise,
+- i. Erstellung des Budgets und des Rechnungsabschlusses pro Jahr und Kurs sowie des Jahresberichts zuhanden der Fakultät.
 
-2
+<sup>3</sup> Die Programmleitung nimmt an den Sitzungen der Studienleitung mit beratender Stimme teil.
 
-Der Anmeldung sind folgende Unterlagen beizulegen:
-a.
-Lebenslauf,
-b.
-Abschlussdiplom der universitären Ausbildung oder Fachhochschule,
-c.
-Ausweise über die einschlägige Berufserfahrung.
+# 3 Zulassung
 
-§ 6
+###### § 6 Zulassung
 
-Entscheid über die Zulassung
-Je Lehrgang werden maximal 30 Teilnehmerinnen und Teilnehmer zugelassen, damit
-eine optimale Lehr- und Lernatmosphäre gewährleistet werden kann.
-1
+<sup>1</sup> Im Lehrgang werden maximal 30 Teilnehmerinnen und Teilnehmer zugelassen, damit eine optimale Lehr- und Lernatmosphäre gewährleistet werden kann. Die Teilnehmerinnen und Teilnehmer werden nach Eingang der Bewerbung berücksichtigt.
 
-2
+<sup>2</sup> Vorausgesetzt wird ein abgeschlossenes Studium an einer Fachhochschule, einer Pädagogischen Hochschule oder Universität. Personen mit adäquatem Bildungs- und Erfahrungshintergrund können «sur dossier» aufgenommen werden.
 
-Über die Zulassung zum Lehrgang entscheidet die wissenschaftliche Leitung. Sie prüft
-dabei, ob die zur Zulassung notwendigen Voraussetzungen erfüllt sind und berücksichtigt des Weiteren die Anmeldungen nach den Daten ihres Eingangs.
-3
+<sup>3</sup> Die Studienleitung entscheidet über die Zulassung auf Antrag der Programmleitung.
 
-Ein Anspruch auf Zulassung besteht nicht.
+<sup>4</sup> Über die Äquivalenz der Abschlüsse entscheidet die Studienleitung aufgrund der Zulassungsrichtlinien der Universität Luzern nach Rücksprache mit den Studiendiensten.
 
-§ 7
+<sup>5</sup> Ein Anspruch auf Zulassung besteht nicht.
 
-Rückzug der Anmeldung und vorzeitige Beendigung
-Der Rückzug der Anmeldung zum Lehrgang und dessen vorzeitige Beendigung sind
-der wissenschaftlichen Leitung schriftlich mitzuteilen.
-1
+###### § 7 Rückzug der Anmeldung und vorzeitige Beendigung
 
-2
+<sup>1</sup> Der Rückzug der Anmeldung zum Lehrgang und dessen vorzeitige Beendigung sind der Programmleitung schriftlich mitzuteilen.
 
-Wird die Anmeldung zum Lehrgang nach Erhalt der Aufnahmebestätigung zurückgezogen, ist eine Aufwandentschädigung von 100 Franken zu entrichten.
-3
+<sup>2</sup> Wird die Anmeldung zum Lehrgang nach Erhalt der Aufnahmebestätigung zurückgezogen, ist eine Aufwandentschädigung von 100 Franken zu entrichten.
 
-Wer den Lehrgang vorzeitig abbricht oder die Anmeldung innerhalb von zwei Monaten
-vor Kursbeginn zurückzieht, hat die gesamten Kosten des Lehrgangs zu bezahlen. Vorbehalten bleibt ein teilweiser Erlass bei Vorliegen triftiger Gründe.
+<sup>3</sup> Wer den Lehrgang vorzeitig abbricht oder die Anmeldung innerhalb von zwei Monaten vor Kursbeginn zurückzieht, hat die gesamten Gebühren des Lehrgangs zu bezahlen. Vorbehalten bleibt ein teilweiser Erlass bei Vorliegen triftiger Gründe.
 
-Nr. 540e
+# 4 Aufbau und Inhalt des Lehrgangs
 
-3
+###### § 8 Durchführungsort und Durchführungssprache
 
-3 Studiengang
-§ 8
+<sup>1</sup> Die Module des Lehrgangs werden an der Universität Luzern durchgeführt. Die Unterrichtssprache ist Deutsch.
 
-Durchführungsort und Durchführungssprache
-Die Module des Lehrgangs werden an der Universität Luzern durchgeführt. Die Unterrichtssprache ist Deutsch.
-1
+###### § 9 Module
 
-§ 9
+<sup>1</sup> Im Lehrgang werden folgende Module angeboten:
 
-Module
-Im Lehrgang «Agrarrecht» werden folgende Module angeboten:
-a.
-1. Modul: Allgemeines Agrarrecht
-b.
-2. Modul: Internationales und europäisches Agrarrecht, Schweiz und EU
-c.
-3. Modul: Agrarwirtschaftsrecht, Subventionsrecht
-d.
-4. Modul: Vertragsgestaltung und Prozessrecht
-e.
-5. Modul: Produktionsrecht
-f.
-6. Modul: Raumplanungs- und Umweltrecht
-g.
-7. Modul: Steuerrecht
-h.
-8. Modul: Immobiliarsachenrecht
-i.
-9. Modul: BGBB Boden- und Pachtrecht
-k.
-10. Modul: Bäuerliches Erbrecht und allgemeines Erbrecht
-2
-Das 1. Modul hat einen Umfang von 7 Lektionen, das 2. und das 10. Modul haben
-einen Umfang von 8 Lektionen. Alle weiteren Module haben einen Umfang von 16 Lektionen.
-1
+- a. 1. Modul: Allgemeines Agrarrecht
+- b. 2. Modul: Internationales und europäisches Agrarrecht, Schweiz und EU
+- c. 3. Modul: Vertragsgestaltung und Prozessrecht
+- d. 4. Modul: Agrarwirtschafts- und Subventionsrecht
+- e. 5. Modul: Raumplanungs- und Umweltrecht
+- f. 6. Modul: Boden- und Pachtrecht
+- g. 7. Modul: Allgemeines und bäuerliches Erbrecht
+- h. 8. Modul: Immobiliarsachenrecht
+- i. 9. Modul: Steuerrecht
+- k. 10. Modul: Sozialversicherungsrecht
 
-3
+###### § 10 Kreditpunktesystem
 
-Die einzelnen Module werden in einem Zeitabstand von jeweils zwei Monaten durchgeführt.
-4
+<sup>1</sup> Für den Erwerb eines «Certificate of Advanced Studies in Agrarrecht der Universität Luzern» muss der erfolgreiche Abschluss des Lehrgangs im Umfang von 12 ECTS-Punkten nachgewiesen werden.
 
-Die Module werden in Form von Referaten, Diskussionen, Gruppenarbeiten und Übungen durchgeführt.
-5
+###### § 11 Anrechnung von Kreditpunkten
 
-Es werden Präsenz während des Lehrgangs und ein Selbststudium im gleichen Umfang
-erwartet.
+<sup>1</sup> Die Studienleitung entscheidet über die Äquivalenz von Kompetenzen und die Anrechnung von Kreditpunkten, welche Weiterbildungsteilnehmende in anderen (Weiterbildungs-)Lehrgängen und Programmen erworben haben.
 
-§ 10
+###### § 12 Leistungsnachweise
 
-Kreditpunktesystem
-Der ganze bestandene Lehrgang ergibt einen Leistungsnachweis von 12 Kreditpunkten
-(ECTS).
-1
+<sup>1</sup> Die Module 3 bis 9 bzw. 10 (9 oder 10 nach Wahl) werden mit einem Leistungsnachweis abgeschlossen.
 
-2
+###### § 13 Nichtbestehen und Wiederholung von Leistungsnachweisen
 
-Die Module entsprechen insgesamt 9 Kreditpunkten, die Abschlussarbeit entspricht 3
-Kreditpunkten.
+<sup>1</sup> Der Lehrgang ist bestanden, wenn die Leistungsnachweise (§ 12) erfolgreich abgeschlossen sind und die notwendige Anzahl ECTS-Punkte erreicht ist.
 
-§ 11
+<sup>2</sup> Wer einen ungenügenden Leistungsnachweis erzielt hat, kann den betreffenden Leistungsnachweis einmal wiederholen.
 
-Zu erbringende Leistungsnachweise
-Für jedes Modul wird ein Leistungsnachweis in Form einer Prüfungsnote, einer Gruppenarbeit oder eines Vortrags erbracht.
-1
+<sup>3</sup> Teilnehmerinnen und Teilnehmer, deren Leistungsnachweise als ungenügend bewertet werden, können bis 14 Tage nach Bekanntgabe der Note Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen.
 
-2
+<sup>4</sup> Die Studienleitung kann zusätzliche Leistungsnachweise (z. B. schriftliche Arbeiten) für Teilnehmerinnen und Teilnehmer anbieten, welche aufgrund von triftigen Gründen die erforderliche Anzahl ECTS-Punkte nicht erreichen.
 
-Die Prüfungen finden möglichst zeitnah nach dem entsprechenden Modul statt.
+<sup>5</sup> Ist eine Teilnehmerin oder ein Teilnehmer mit der Bewertung nicht einverstanden, kann sie oder er innert einer Frist von 30 Tagen nach Erhalt der Bewertung eine anfechtbare Verfügung verlangen.
 
-4
+<sup>6</sup> Wer den Lehrgang endgültig nicht besteht, erhält auf Wunsch eine Teilnahmebestätigung und eine Übersicht über die bestandenen Leistungsnachweise.
 
-Nr. 540e
+###### § 14 Abschlussurkunde
 
-§ 12
+<sup>1</sup> Nach dem Bestehen des Lehrgangs erhalten die Teilnehmerinnen und Teilnehmer die Abschlussurkunde «Certificate of Advanced Studies (CAS) in Agrarrecht der Universität Luzern». Die Urkunde wird im Namen der Fakultät ausgestellt.
 
-Lehrgangsarbeit
-Innerhalb von drei Monaten nach Abschluss des 10. Moduls ist eine Lehrgangsarbeit
-aus einem in den Modulen angesprochenen Bereich zu verfassen.
-1
+<sup>2</sup> Die Abschlussurkunde wird von der Dekanin oder vom Dekan sowie von der Studienleitung unterzeichnet.
 
-2
+###### § 15 Qualitätssicherung und Reporting
 
-Das Thema ist frei wählbar und dient der Vertiefung im Lehrgang behandelter bzw. der
-Aufarbeitung im Lehrgang nicht behandelter Problemstellungen.
-3
+<sup>1</sup> Der Lehrgang wird durch systematische Feedback- und Evaluationsverfahren kontrolliert und kontinuierlich evaluiert.
 
-Die Lehrgangsarbeit wird von der Dozentin oder vom Dozenten des entsprechenden
-Fachbereichs abgenommen und benotet.
-4
+<sup>2</sup> Die Studienleitung berücksichtigt die Erkenntnisse aus den Qualitätskontrollen in der fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung von Dozierenden.
 
-Die Abschlussarbeit muss selbständig verfasst und es dürfen keine anderen als die
-angegebenen Quellen benutzt worden sein.
+<sup>3</sup> Die Studienleitung erstattet der Fakultät zuhanden der Fakultätsversammlung auf Anfrage pro Lehrgang einen Bericht.
 
-§ 13
-1
+# 5 Finanzen
 
-Notenskala
-Genügende Leistungen werden nach der folgenden Notenskala bewertet:
+###### § 16 Gebühren
 
-Note
+<sup>1</sup> Die Gebühren decken die Kosten für den Besuch der einzelnen Module und für die Prüfungen. Für Prüfungswiederholungen können von der Studienleitung zusätzliche Gebühren festgelegt und erhoben werden.
 
-Bedeutung
+<sup>2</sup> Ebenfalls in den Gebühren inbegriffen sind die Pausenverpflegung, das Mittagessen der Modultage sowie die Diplomfeier samt Abendveranstaltung.
 
-6
-hervorragend
-5,5
-sehr gut
-5
-gut
-4,5
-befriedigend
-4
-genügend
-2
-Ungenügende Leistungen werden mit den Noten 3,5, 3, 2,5, 2, 1,5 oder 1 bewertet.
-3
+###### § 17 Fälligkeit
 
-Wer ohne wichtigen Grund einer Prüfung, einer Gruppenarbeit oder einem Vortrag
-fernbleibt, erhält im entsprechenden Modul die Note 1.
-4
+<sup>1</sup> Die Gebühren sind im Voraus innert 30 Tagen nach Erhalt der Rechnung zahlbar.
 
-Als wichtige Gründe gelten namentlich Militär- und Zivildienst, Krankheit, Unfall,
-Schwangerschaft oder Todesfall einer nahestehenden Person.
+<sup>2</sup> Nichtbezahlung innert Frist gilt als Verzicht auf die Teilnahme am Lehrgang.
 
-§ 14
+###### § 18 Finanzielles
 
-Nichtbestehen und Wiederholung von Leistungsnachweisen
-Der Lehrgang gilt als bestanden, wenn der Notendurchschnitt der Prüfungen, Gruppenarbeiten und Vorträge mindestens 4 (genügend) beträgt und nicht mehr als zwei Einzelnachweise mit einer ungenügenden Note abgelegt wurden; und
-1
+<sup>1</sup> Die Anstellung des Weiterbildungspersonals erfolgt gemäss den personalrechtlichen Bestimmungen des Kantons Luzern[^4][^5] und der Universität Luzern[^6]. Dabei werden die besonderen Bedingungen der Weiterbildung berücksichtigt.
 
-2
+<sup>2</sup> Die Höhe der Honorare der Dozierenden und die Entschädigung von weiteren für die Weiterbildung erbrachten Dienstleistungen werden von der Studienleitung im Einklang mit den vom Universitätsrat verabschiedeten Richtlinien für Honorare im Bereich der Weiterbildung und bei wissenschaftlichen Tagungen an der Universität Luzern[^7]) definiert.
 
-die Lehrgangsarbeit mindestens mit 4 (genügend) benotet wird.
+<sup>3</sup> Die beanspruchten Querschnittsleistungen der Universität im Sinne von § 22 Absatz 4 des Rahmenreglements für die Weiterbildung an der Universität Luzern[^8] werden durch eine Strukturkostenpauschale von 6 Prozent auf den eingenommenen Studiengebühren abgegolten.
 
-3
+# 6 Schlussbestimmungen
 
-Wer eine ungenügende Note erhält, kann eine Prüfung einmal wiederholen bzw. erhält
-die Möglichkeit zur Verbesserung der zu beurteilenden Leistungen.
-4
+###### § 19 Rechtspflege
 
-Wer den Zertifikatslehrgang endgültig nicht besteht, erhält auf Wunsch einen Ausweis
-über die bestandenen Leistungsnachweise.
-5
+<sup>1</sup> Gegen Verfügungen im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern[^9] beim Bildungs- und Kulturdepartement des Kantons Luzern Verwaltungsbeschwerde geführt werden.
 
-Teilnehmerinnen und Teilnehmer, deren Leistungsnachweise als ungenügend bewertet
-werden, können Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen.
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
-Nr. 540e
+G 2025-078
 
-5
+# Änderungstabelle - nach Paragraf
 
-6
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 24.10.2025 | 01.09.2025 | Erstfassung | G 2025-078 |
 
-Ist eine Teilnehmerin oder ein Teilnehmer mit der Bewertung nicht einverstanden, kann
-sie oder er innert einer Frist von 30 Tagen nach Erhalt der Bewertung eine anfechtbare
-Verfügung verlangen.
+# Änderungstabelle - nach Beschlussdatum
 
-§ 15
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 24.10.2025 | 01.09.2025 | Erlass | Erstfassung | G 2025-078 |
 
-Ausstellung und Verleihung der Abschlussausweise
-Nach dem Bestehen der Leistungsnachweise sowie der Lehrgangsarbeit erhalten die
-Teilnehmenden das mit 12 ECTS-Kreditpunkten bewertete Bologna-kompatible Zertifikat «Certificate of Advanced Studies (Universität Luzern) in Agrarrecht». Das Zertifikat
-wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern ausgestellt.
-1
-
-2
-
-Der Abschlussausweis enthält die Unterschrift der wissenschaftlichen Leitung und der
-Dekanatsleitung.
-
-§ 16
-
-Qualitätssichernde Massnahmen
-Der Lehrgang sowie zwei der Prüfungen werden mittels Evaluationsbögen evaluiert.
-Eine Berichterstattung über die Weiterbildung wird vorgenommen.
-1
-
-4 Kursgelder
-§ 17
-
-Betrag
-Die wissenschaftliche Leitung setzt die von den Teilnehmerinnen und Teilnehmern zu
-leistenden Kurskosten für den Lehrgang fest und veröffentlicht sie mit der jeweiligen
-Ausschreibung.
-1
-
-2
-
-Die Kursgelder decken die Kosten für den Besuch der einzelnen Module, die Prüfungen und die Korrektur der Abschlussarbeit. Für Prüfungswiederholungen werden von
-der wissenschaftlichen Leitung zusätzliche Gebühren festgelegt und erhoben.
-3
-
-Ebenfalls im Kursgeld inbegriffen sind die Pausenverpflegung, das Mittagessen sowie
-eine Abendveranstaltung.
-4
-
-Bei Abbruch der Ausbildung besteht kein Anspruch auf Rückerstattung von Kursgeldern. Beim Vorliegen triftiger Gründe kann die wissenschaftliche Leitung eine verhältnismässige Reduktion bewilligen.
-
-§ 18
-1
-
-Fälligkeit
-Die Kursgelder sind zum Voraus zahlbar.
-
-2
-
-Die wissenschaftliche Leitung setzt den Teilnehmenden mit dem Zulassungsentscheid
-zum Lehrgang eine Zahlungsfrist von 30 Tagen.
-3
-
-Nichtbezahlung innert Frist gilt als Verzicht auf die Teilnahme an der Ausbildung.
-
-6
-
-Nr. 540e
-
-5 Sonstiges
-§ 19
-
-Entschädigung der Lehrenden
-Für Personalanstellungen inkl. Lehrbeauftragte gilt das Personal- und Besoldungsrecht
-des Kantons Luzern. Die Stunden- und Tagessätze für Dozierende ohne Lehrauftrag
-richten sich grundsätzlich nach der Höhe der Entschädigung der Lehrbeauftragten der
-Universität.
-1
-
-§ 20
-
-Verteilung eines Überschusses
-Ein Überschuss ist vorhanden, wenn die direkten Kosten (inkl. direkte Strukturkosten
-der Zentralen Dienste) gedeckt sind. Dies entspricht dem Ergebnis der Deckungsbeitragsrechnung auf Stufe V.
-1
-
-2
-
-Ein allfälliger Überschuss wird für die Dauer von drei Kurszyklen als Reserve stehen
-gelassen. Bei einem Defizit entscheidet die Fakultätsversammlung über die Weiterführung des Lehrgangs und begründet diesen Entscheid gegenüber dem Rektor. Falls das
-gesamte Defizit 30 000 Franken übersteigt, entscheidet der Rektor über die Weiterführung.
-3
-
-Ein Überschuss bis 30 000 Franken wird als Risikoabdeckung für zukünftige Kurse
-stehen gelassen. Wenn der gesamte Kursüberschuss nach dem dritten Durchführungszyklus 30 000 Franken übersteigt, wird der übersteigende Betrag folgendermassen aufgeteilt:
-a.
-50 Prozent für allgemeine Strukturkosten der Fakultät, Zentrale Dienste und Rektorat,
-b.
-50 Prozent zur freien Verfügung für die wissenschaftliche Leitung.
-4
-Die gleiche Aufteilung wird angewendet, falls der Lehrgang nicht mehr fortgesetzt
-wird.
-
-6 Rechtsweg
-§ 21
-
-Verwaltungsbeschwerde
-Gegen Verfügungen kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 19722 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt
-werden.
-1
-
-2
-
-2
-
-Die Beschwerdefrist beträgt 30 Tage.
-
-SRL Nr. 40
-
-Nr. 540e
-
-7 Schluss- und Übergangsbestimmungen
-§ 22
-1
-
-Inkrafttreten
-Das Reglement tritt am 1. Februar 2011 in Kraft. Es ist zu veröffentlichen.
-
-7
-
-8
-
-Nr. 540e
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-17.12.2010
-
-Inkrafttreten
-01.02.2011
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2010 471
-
-Nr. 540e
-
-9
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-17.12.2010
-
-Inkrafttreten
-01.02.2011
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2010 471
+[^1]: SRL Nr. 539c
+[^2]: SRL Nr. 539i
+[^3]: SRL Nr. 539i
+[^4]: SRL Nr. 51
+[^5]: SRL Nr. 52
+[^6]: SRL Nr. 539a
+[^7]: Beschluss des Universitätsrates vom 17. Dezember 2021
+[^8]: SRL Nr. 539i
+[^9]: SRL Nr. 40
