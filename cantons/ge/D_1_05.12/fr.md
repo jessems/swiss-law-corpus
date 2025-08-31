@@ -1,323 +1,238 @@
 ---
 jurisdiction: "GE"
 number: "D 1 05.12"
-title: "Règlement sur le contentieux pécuniaire de l'Etat de Genève"
+title: "Règlement sur le recouvrement des créances de l'Etat"
 lang: "fr"
-version: "2023-11-14"
-source: "https://www.lexfind.ch/tolv/232827/fr"
+version: "2025-09-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_d1_05p12.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31866"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE D 1 05.12: Règlement sur le contentieux pécuniaire de l'Etat de Genève (RCPéc)
+**Refonte**
 
-Source SILGENEVE PUBLIC
+Règlement sur le recouvrement des créances de l'Etat<br>(RRCE)
 
-Dernières modifications au 14 novembre 2023
+du 20 août 2025
 
-Règlement sur le contentieux
-pécuniaire de l'Etat de Genève
-(RCPéc)
-
-D 1 05.12
-
-du 9 décembre 2015
-(Entrée en vigueur : 16 décembre 2015)
+(Entrée en vigueur : 1<sup>er</sup> septembre 2025)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre
-1993;
-vu la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, notamment son article 61, alinéa
-2, lettre a,
+
+vu la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre 1993;
+
+vu la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, notamment son article 61;
+
+vu la loi affectant le produit net des successions attribuées à l'Etat par l'article 466 du code civil au désendettement de l'Etat, du 3 mai 2007;
+
+vu l’article 14 de la loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite, du 29 janvier 2010,
+
 arrête :
 
-Chapitre I
+# Chapitre I Dispositions générales
 
-Dispositions générales
+###### Art. 1 But
 
-Art. 1
-But
-Le présent règlement édicte les règles d'application de la loi sur la gestion administrative et financière de l'Etat,
-du 4 octobre 2013 (ci-après : la loi), en matière de traitement du contentieux pécuniaire de l'Etat de Genève
-(ci-après : l'Etat).
-Art. 2
-Objet
-Le présent règlement définit :
-a) les principes généraux applicables au recouvrement des créances de l'Etat;
-b) les compétences du département des finances, des ressources humaines et des affaires extérieures (4) en
-matière de recouvrement centralisé des créances impayées;
-c) les compétences du département des finances, des ressources humaines et des affaires extérieures (4) en
-matière d’organisation des processus comptables et financiers relatifs au recouvrement des créances.
-Art. 3
-Champ d'application
-1 Le présent règlement est applicable aux créances de l'Etat au sens de la loi, à savoir :
-a) les créances de l'administration cantonale, au sens du règlement sur l'organisation de l'administration
-cantonale, du 1er juin 2023(5), et des entités qui lui sont rattachées;
-b) les créances du pouvoir judiciaire, du Grand Conseil et de la Cour des comptes.
-2 Sont toutefois exclues les créances fondées sur le droit pénal, sous réserve de la gestion centralisée des
-actes de défaut de biens définitifs au sens de l’article 7, alinéa 3, du présent règlement.
+Le présent règlement édicte les règles d'application de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013 (ci-après : la loi), en matière de recouvrement des créances de l'Etat de Genève (ci-après : l'Etat).
 
-Chapitre II
+###### Art. 2 Objet
 
-Gestion du contentieux pécuniaire
+Le présent règlement :
 
-Art. 4
+- a) pose les principes généraux applicables au recouvrement des créances de l'Etat;
+- b) détermine, en matière de recouvrement de créances, les responsabilités respectives entre les services émetteurs de factures et les directions et services chargés des domaines principaux de recouvrement;
+- c) définit les compétences du département des finances, des ressources humaines et des affaires extérieures (ci-après : département chargé des finances) en matière de recouvrement centralisé des créances impayées;
+- d) définit les compétences du département chargé des finances en matière d’organisation des processus comptables et financiers relatifs au recouvrement des créances.
 
-Principes généraux
-Performance de l'action publique
-1 Le recouvrement des créances de l'Etat doit obéir aux principes d'efficacité, d’efficience et de qualité de
-service, tels qu'ils sont définis par le règlement sur la planification financière et le contrôle budgétaire, du 20
-août 2014.
-Suivi des créances
-2 Les services et entités ayant à traiter des créances doivent faire preuve de diligence à toutes les étapes du
-recouvrement et veiller au respect des délais applicables. Ils sont notamment tenus de prendre toutes les
-mesures utiles pour interrompre la prescription des créances.
-Gestion centralisée du contentieux pécuniaire
+###### Art. 3 Champ d'application
 
-Source SILGENEVE PUBLIC, 1
+<sup>1</sup> Le présent règlement est applicable aux créances de l'Etat, à savoir :
 
-rsGE D 1 05.12: Règlement sur le contentieux pécuniaire de l'Etat de Genève (RCPéc)
-3 En application des principes mentionnés ci-dessus, l'Etat privilégie, dans la mesure du possible, la gestion
+- a) les créances de l'administration cantonale, au sens du règlement sur l'organisation de l'administration cantonale, du 1<sup>er</sup> juin 2023, et des organismes rattachés administrativement aux départements, au sens dudit règlement;
+- b) les créances du pouvoir judiciaire, du Grand Conseil et de la Cour des comptes;
+- c) les créances au sens de la loi affectant le produit net des successions attribuées à l'Etat par l'article 466 du code civil au désendettement de l'Etat, du 3 mai 2007, ainsi que celles visées par l’article 14 de la loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite, du 29 janvier 2010 (art. 230a, al. 3 et 4, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889), ainsi que les autres créances relevant du droit privé;
+- d) les créances issues d'amendes pour faute disciplinaire dont le recouvrement incombe au canton, selon le code pénal militaire, du 13 juin 1927.
 
-centralisée du contentieux pécuniaire par un ou plusieurs services compétents.
-Comptabilité financière intégrée (CFI)
-4 Dans la règle, les créances doivent être enregistrées à l'aide des outils de la comptabilité financière intégrée.
-Art. 5
-Etapes du recouvrement
+<sup>2</sup> Sont toutefois exclues du champ d’application du présent règlement :
+
+- a) les créances fondées sur le droit pénal, à l’exception de celles faisant l’objet d’actes de défaut de biens définitifs visés à l’article 7, alinéa 3, ainsi que celles découlant de décisions de la justice militaire fondées sur le code pénal militaire, du 13 juin 1927, sous réserve de l’alinéa 1, lettre d, du présent article;
+- b) les créances gérées par le service cantonal d'avance et de recouvrement des pensions alimentaires, au sens de la loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977;
+- c) les créances découlant de soins médicaux et dentaires découlant des prestations visées à l'article 20 de la loi sur l'enfance et la jeunesse, du 1<sup>er</sup> mars 2018;
+- d) les créances en restitution des aides financières COVID indûment perçues.
+
+# Chapitre II Gestion du recouvrement des créances
+
+###### Art. 4 Principes généraux
+
+*Performance de l'action publique*
+
+<sup>1</sup> Le recouvrement des créances de l'Etat obéit aux principes d'efficacité, d’efficience et de qualité de service, tels qu'ils sont définis par le règlement sur la planification financière et le contrôle budgétaire, du 20 août 2014.
+
+*Gestion centralisée du recouvrement des créances impayées par domaines principaux*
+
+<sup>2</sup> Le recouvrement des créances impayées de l’Etat est géré de manière centralisée, par domaines principaux, sauf lorsqu’une loi ou un règlement en dispose autrement.
+
+*Suivi et préservation des créances et droits accessoires*
+
+<sup>3</sup> Les départements et services veillent au suivi et à la préservation des créances de l’Etat et des droits accessoires, ainsi que des pièces et moyens de preuve nécessaires au recouvrement.
+
+*Egalité de traitement*
+
+<sup>4</sup> Les départements et services mettent en œuvre les mesures garantissant l'unicité des pratiques opérationnelles de recouvrement entre les débiteurs.
+
+*Enregistrement des créances dans la comptabilité financière intégrée (CFI)*
+
+<sup>5</sup> Les créances sont enregistrées dans le système d’information de la comptabilité financière intégrée, sauf exceptions justifiées et prévues par voie de directive transversale édictée par le département chargé des finances.
+
+<sup>6</sup> Lors de chaque remplacement d'une application métier permettant de gérer le recouvrement, les départements et services collaborent avec la direction générale des finances de l’Etat pour atteindre l’objectif visé à l’alinéa 5.
+
+*Règles applicables aux paiements*
+
+<sup>7</sup> Sauf disposition contraire, l'émolument des prestations fournies par les départements et services doit être payé par la ou le bénéficiaire de la prestation au plus tard lors de la délivrance de celle-ci.
+
+<sup>8</sup> Sauf si une loi ou un règlement en dispose autrement, les départements et services exigent le paiement à l’avance pour les prestations qu’ils délivrent, lorsque l’objet de la créance pécuniaire le permet et que le montant de celle-ci est déterminé ou déterminable. Ils mettent en œuvre ce principe à l’occasion de chaque développement informatique, ou de chaque introduction ou modification de prestation.
+
+###### Art. 5 Etapes du recouvrement
+
 Les différentes étapes du recouvrement d’une créance au sens du présent règlement sont :
-a) l'émission d'une facture ou d'une injonction de paiement;
-b) l'envoi de rappels et de sommations;
-c) la mise en œuvre et le suivi de procédures d'exécution forcée;
-d) la gestion des créances faisant l'objet d'actes de défaut de biens définitifs.
-Art. 6
-Recouvrement par les services émetteurs
-1 Les deux premières étapes du recouvrement (art. 5, lettres a et b) sont du ressort de chaque entité ou service
-qui émet une facture ou une injonction de paiement (ci-après : services émetteurs).
-2 Les services émetteurs doivent respecter les directives transversales édictées par le département des
-finances, des ressources humaines et des affaires extérieures (4) en matière de recouvrement des créances.
-Art. 7
-Gestion centralisée du recouvrement
-1 Les deux dernières étapes du recouvrement (art. 5, lettres c et d), à savoir les procédures d'exécution forcée
-et le traitement des actes de défaut de biens, sont du ressort des services désignés aux alinéas 2 à 4.
-Service du contentieux
-2 Le service du contentieux de l'Etat (ci-après : service du contentieux) est chargé de la gestion centralisée des
-procédures d'exécution forcée.
-Direction de la perception
-3 La direction de la perception de l'administration fiscale cantonale (ci-après : la direction de la perception), soit
-pour elle le service des remises d'impôts et des actes de défaut de biens, est compétente pour la gestion
-centralisée des actes de défaut de biens définitifs délivrés à la suite de poursuites infructueuses, sous réserve
-de l'article 21.
-Périmètre du recouvrement centralisé
-4 La gestion du contentieux pécuniaire du service des contraventions, du service cantonal d'avance et de
-recouvrement des pensions alimentaires ainsi que du contentieux de nature fiscale demeurent du ressort des
-services émetteurs.
-Art. 8
-Identification et documentation des créances
-1 A toutes les étapes du recouvrement, il est de la responsabilité des services émetteurs de veiller à ce que
-chaque créance soit fondée, exigible, dûment identifiée et répertoriée sur le plan comptable. Chaque créance
-doit être accompagnée des pièces justificatives nécessaires ainsi que, au minimum, des informations
-suivantes :
-a) l'identité du débiteur;
-b) le domicile juridique du débiteur, en vue de la détermination du for de la poursuite;
-c) le libellé décrivant la date, la cause et la nature de la créance;
-d) le type de créance sous l'angle de sa qualification de droit public ou de droit privé;
-e) toutes indications utiles en vue de déterminer le type de procédure de poursuite;
-f) l'identité et le domicile juridique des éventuels codébiteurs solidaires de la créance.
-2 Le transfert des actes de défaut de biens des services émetteurs à la direction de la perception requiert
-préalablement le contrôle de leur validité et leur inventaire. Le service émetteur doit dans tous les cas
-transmettre l'original de l'acte de défaut de biens et attester de la véracité de l'adresse, de la vie ainsi que la
-non-faillite du débiteur.
-Art. 9
-Traitement administratif et comptable
-1 Lorsque le traitement de la créance est transféré au service compétent pour la gestion centralisée du
-contentieux, le service émetteur est tenu de lui transmettre les informations ci-dessus ainsi que tout autre
-élément nécessaire au recouvrement efficace de la créance, notamment les pièces justificatives indispensables
-dans le cadre d'une procédure de mainlevée.
-2 Les services émetteurs sont tenus de provisionner leurs créances conformément à la directive relative à la
-gestion des débiteurs édictée par le département des finances, des ressources humaines et des affaires
-extérieures(4).
-3 Les créances faisant l'objet d'actes de défaut de biens remis à la direction de la perception doivent être
-comptabilisées comme définitivement irrécouvrables.
-Source SILGENEVE PUBLIC, 2
 
-rsGE D 1 05.12: Règlement sur le contentieux pécuniaire de l'Etat de Genève (RCPéc)
+- a) l'émission d'une facture ou d'une injonction de paiement;
+- b) l'envoi de rappels;
+- c) l'envoi d'une mise en demeure;
+- d) la mise en œuvre et le suivi de procédures d'exécution forcée;
+- e) la gestion des créances faisant l'objet d'actes de défaut de biens définitifs.
 
-Art. 10
-Transfert interne des compétences
-Lorsque la gestion d'une créance ou d'un acte de défaut de biens est transférée par un service émetteur au
-service compétent pour le recouvrement centralisé, ce dernier exerce, au nom de l'Etat, toutes les compétences
-attachées à la gestion de la créance. En particulier :
-a) le service émetteur est dessaisi de toute compétence ou prérogative relative à la créance transmise,
-notamment en matière d'obtention d’informations de la part du service compétent pour le recouvrement
-centralisé;
-b) la créance est imputable au service compétent pour le recouvrement centralisé et son montant ainsi que
-les produits recouvrés sont intégralement comptabilisés sur le centre de responsabilité dudit service.
+###### Art. 6 Recouvrement par les services émetteurs
 
-Chapitre III
+<sup>1</sup> Les 2 premières étapes du recouvrement (art. 5, lettres a et b) sont du ressort de chaque entité ou service qui émet une facture ou une injonction de paiement (ci-après : services émetteurs).
 
-Compétences
+<sup>2</sup> Les services émetteurs veillent au respect des directives transversales édictées par le département chargé des finances en matière de recouvrement des créances.
 
-Section 1
+###### Art. 7 Directions et services chargés des domaines principaux de recouvrement
 
-Règles ordinaires
+<sup>1</sup> Les 2 étapes suivantes du recouvrement des créances impayées (art. 5, lettres c et d) sont du ressort exclusif des directions et services visés à l’alinéa 2 du présent article.
 
-Art. 11
-Compétences générales
-Les services mentionnés à l'article 7 ont notamment la responsabilité, dans leurs domaines respectifs :
-a) d'établir et de gérer un inventaire mentionnant les dates d'échéance des créances et des actes de défaut
-de biens;
-b) de prendre toutes mesures utiles pour interrompre la prescription des créances;
-c) d'initier et de participer à des procédures d'exécution forcée;
-d) d'agir au nom de l'Etat dans toute procédure judiciaire liée au recouvrement des créances ou de désigner
-un mandataire à cet effet;
-e) de soumettre le cas échéant au Conseil d'Etat les propositions de décisions relevant de la compétence de
-ce dernier;
-f) de soumettre le cas échéant à la commission des finances du Grand Conseil les propositions de décisions
-relevant de la compétence de cette dernière;
-g) de dénoncer pénalement ou de porter plainte pénale, de se porter partie civile s'ils l'estiment nécessaire
-et de suivre les procédures pénales concernant toute infraction décelée dans le cadre de leurs activités,
-notamment celles sanctionnées par les articles 163 à 170 du code pénal suisse, du 21 décembre 1937.
-Art. 12
-Décisions du service du contentieux
-Sous réserve des compétences de la direction générale des finances de l'Etat en matière de ratification (art. 13
-et 15), les décisions suivantes sont du ressort de la direction du service du contentieux :
-a) décider de l'opportunité d'initier ou d'interrompre une procédure d'exécution forcée;
-b) conclure des conventions de paiement impliquant des abandons de créances;
-c) adhérer à un concordat judiciaire ou extrajudiciaire impliquant un abandon de créance;
-d) mandater des tiers pour le recouvrement de créances dont les débiteurs sont en Suisse ou à l'étranger;
-e) miser lors d'enchères publiques ou formuler des offres d'achat de gré à gré concernant des actifs ou des
-droits mobiliers ou immobiliers, par compensation de créances ou par absence d'encaissements à
-concurrence du montant du gage ou du montant du dividende revenant à l'Etat, dans le cadre de
-procédures d'exécution forcée ou de concordats;
-f) fixer les prix et la stratégie de revente des actifs et droits mobiliers ou immobiliers acquis dans le cadre de
-procédures d'exécution forcée. Ces décisions s’appuient sur les valeurs du marché. Lorsqu'il s'agit de
-biens immobiliers, ces valeurs sont définies le cas échéant avec la collaboration de l'office cantonal des
-bâtiments(2).
-Art. 13
-Ratification par la direction générale des finances de l'Etat
-La direction générale des finances de l'Etat doit ratifier les décisions de la direction du service du contentieux
-dans les cas suivants :
-a) article 12, lettre b, dans les cas où les montants en cause excèdent 20 000 francs;
-b) article 12, lettre c, en cas d'adhésion à un concordat judiciaire impliquant un abandon de créance excédant
-20 000 francs ou à un concordat extrajudiciaire, quel que soit le montant en cause;
-c) article 12, lettres e et f, lorsqu'il s'agit d'actifs ou de droits de nature immobilière.
-Art. 14
-Procédure applicable à la direction de la perception
-Les compétences de décision de la direction de la perception sont réglées selon les règles qui lui sont
-applicables.
+<sup>2</sup> Les directions et services chargés des domaines principaux de recouvrement sont :
 
-Section 2
+- a) le service des prestations complémentaires de l'office de l'action, de l'insertion et de l'intégration sociales;
+- b) la direction de la gestion et valorisation de l’office cantonal des bâtiments, s’agissant uniquement des créances découlant de contrats de baux et contrats analogues;
+- c) la direction de la perception de l’administration fiscale cantonale (ci‑après : la direction de la perception);
+- d) le secrétariat général du pouvoir judiciaire pour les créances fondées sur les décisions rendues par le Tribunal de protection de l’adulte et de l’enfant ainsi que pour les créances du pouvoir judiciaire qui ne relèvent pas de l’activité juridictionnelle;
+- e) la direction générale des finances de l’Etat, en ce qui concerne l’ensemble des procédures de recouvrement non comprises dans les domaines principaux visés aux lettres a à d.
 
-Règles particulières concernant les créances dont l'Etat est devenu titulaire
-à la suite de la dissolution de la Fondation de valorisation des actifs de la
-Banque cantonale de Genève
-Source SILGENEVE PUBLIC, 3
+<sup>3</sup> La dernière étape du recouvrement des créances impayées (art. 5, lettre e) est du ressort exclusif de la direction de la perception, soit pour elle le service des remises d'impôts et du traitement des actes de défaut de biens.
 
-rsGE D 1 05.12: Règlement sur le contentieux pécuniaire de l'Etat de Genève (RCPéc)
+###### Art. 8 Rappels, frais et montants de faible importance
 
-Art. 15
-Décisions ratifiées par la direction générale des finances de l'Etat
-La direction générale des finances de l'Etat doit ratifier les décisions de la direction du service du contentieux
-pour conclure de nouvelles conventions de paiement ou modifier des conventions existantes. En règle générale,
-la durée des nouvelles conventions ne peut pas excéder 5 ans. La commission des finances du Grand Conseil
-en est informée.
-Art. 16
-Décisions ratifiées par le Conseil d'Etat
-Le Conseil d'Etat doit ratifier les décisions prises en vertu de l'article 15 lorsque la durée des nouvelles
-conventions dépasse 5 ans; cette durée ne peut pas excéder 10 ans. La commission des finances du Grand
-Conseil en est informée.
-Art. 17
-Compétences découlant de la loi
-Les compétences du Conseil d'Etat et de la commission des finances du Grand Conseil prévues par l'article 60,
-lettre h, de la loi, et par l'article 201, alinéa 2, lettre b, de la loi portant règlement du Grand Conseil de la
-République et canton de Genève, du 13 septembre 1985, sont réservées.
+<sup>1</sup> Les départements et services appliquent le cadre de gestion suivant :
 
-Chapitre IV
+- a) le nombre de rappels est de 2 au maximum;
+- b) l'Etat peut facturer 40 francs de frais de mise en demeure.
 
-Directives d'exécution
+<sup>2</sup> Les montants de faible importance, déterminés par voie de directive transversale ou départementale, ne sont en règle générale pas perçus. Ils peuvent faire l'objet d'une compensation.
 
-Art. 18
-Directives transversales
-En application de l'article 61, alinéa 2, lettre d, de la loi, le département des finances, des ressources humaines
-et des affaires extérieures(4) édicte les directives transversales nécessaires à l'exécution du présent règlement,
-qui revêtent un caractère obligatoire. Les directives portent en particulier sur :
-a) la procédure de gestion des débiteurs, en particulier les délais de rappels et de sommation;
-b) les règles relatives à la constitution de provisions et au traitement comptable des créances entre les
-différents services.
+###### Art. 9 Identification et documentation des créances
 
-Chapitre V
+A toutes les étapes du recouvrement, il est de la responsabilité des services émetteurs de veiller à ce que chaque créance soit fondée, exigible, dûment identifiée et répertoriée sur le plan comptable. Chaque créance doit être accompagnée des pièces justificatives nécessaires ainsi que, au minimum, des informations suivantes :
 
-Dispositions finales et transitoires
+- a) l'identité de la débitrice ou du débiteur;
+- b) le domicile juridique de la débitrice ou du débiteur en vue de la détermination du for de la poursuite;
+- c) le libellé décrivant la date, la cause et la nature de la créance;
+- d) toutes indications utiles en vue de déterminer le type de procédure de poursuite;
+- e) l'identité et le domicile juridique des éventuelles codébitrices ou des éventuels codébiteurs solidaires de la créance.
 
-Art. 19
-Clause abrogatoire
-Le règlement sur le contentieux pécuniaire de l'administration cantonale, du 1 er décembre 2010, est abrogé.
-Art. 20
-Entrée en vigueur
-Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-Art. 21
+###### Art. 10 Traitement administratif
 
-Dispositions transitoires
-Mise en œuvre par étapes de la gestion centralisée des créances ne faisant pas l'objet
-d'actes de défaut de biens
-1 Le Conseil d'Etat est responsable de la mise en œuvre de la gestion centralisée du recouvrement des
-créances et peut arrêter dans certains secteurs, après consultation des services émetteurs concernés, des
-délais qui diffèrent de la date d'entrée en vigueur du présent règlement.
-2 Dans ce cas, les articles 1 à 6 du règlement sur le contentieux pécuniaire de l'administration cantonale, du 1 er
-décembre 2010, demeurent applicables à la gestion de ces créances.
-Compétences résiduelles du service du contentieux
-3 Le service du contentieux conserve la compétence de gérer les actes de défaut de biens pour lesquels une
-convention de remboursement a été conclue avec le débiteur et est en vigueur, jusqu'à extinction de cette
-dernière.(3)
+Lorsque le traitement de la créance est transféré aux directions et services chargés des domaines principaux de recouvrement, le service émetteur est tenu de leur donner accès aux informations prévues à l’article 9 ou de leur transmettre ces informations, ainsi que tout autre élément nécessaire au recouvrement efficace de la créance, notamment les pièces justificatives indispensables dans le cadre d'une procédure de mainlevée.
 
-RSG
+###### Art. 11 Transfert interne des compétences
 
-Intitulé
+Lorsque la gestion d'une créance ou d'un acte de défaut de biens est transférée par un service aux directions et services chargés des domaines principaux de recouvrement, ces derniers exercent, au nom de l'Etat, toutes les compétences attachées à la gestion de la créance.
 
-D 1 05.12 R sur le contentieux pécuniaire
-de l’Etat de Genève
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (2/b,
-2/c, 6/2, 9/2, 18 phr. 1)
-2. n.t. : rectification selon 7C/1, B 2 05
-(3/1a, 12/f)
-3. n.t. : 21/3
+# Chapitre III Compétences
 
-Date
-d'adoption
+## Section 1 Règles ordinaires
 
-Entrée en
-vigueur
+###### Art. 12 Compétences des directions et services chargés des domaines principaux de recouvrement
 
-09.12.2015
+<sup>1</sup> Relèvent de la compétence exclusive des services et directions chargés des domaines principaux de recouvrement au sens de l’article 7 :
 
-16.12.2015
+- a) décider de l'opportunité d'initier ou d'interrompre une procédure d'exécution forcée;
+- b) adhérer à un concordat judiciaire ou extrajudiciaire impliquant un abandon de créance;
+- c) mandater des tiers pour le recouvrement de créances dont les débitrices ou débiteurs sont en Suisse ou à l'étranger, lorsque la nature de la créance le permet;
+- d) miser lors d'enchères publiques ou formuler des offres d'achat de gré à gré concernant des actifs ou des droits mobiliers ou immobiliers, par compensation de créances ou par absence d'encaissements à concurrence du montant du gage ou du montant du dividende revenant à l'Etat, dans le cadre de procédures d'exécution forcée ou de concordats;
+- e) fixer les prix et la stratégie de revente des actifs et droits mobiliers ou immobiliers acquis dans le cadre de procédures d'exécution forcée. Ces décisions s’appuient sur les valeurs du marché. Lorsqu'il s'agit de biens immobiliers, ces valeurs sont définies le cas échéant avec la collaboration de l'office cantonal des bâtiments;
+- f) soumettre le cas échéant au Conseil d'Etat les propositions de décisions relevant de la compétence de ce dernier;
+- g) dénoncer pénalement ou porter plainte pénale, se constituer partie plaignante s'ils l'estiment nécessaire et suivre les procédures pénales concernant toute infraction décelée dans le cadre de leurs activités, notamment celles sanctionnées par les articles 163 à 170 du code pénal suisse, du 21 décembre 1937. L'article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé;
+- h) prendre toutes mesures utiles pour interrompre la prescription des créances;
+- i) agir au nom de l'Etat dans toute procédure judiciaire liée au recouvrement des créances ou désigner une ou un mandataire à cet effet;
+- j) soumettre le cas échéant à la commission des finances du Grand Conseil les propositions de décisions relevant de la compétence de cette dernière.
 
-04.09.2018
+<sup>2</sup> Sont réservées :
 
-04.09.2018
+- a) dans le cadre de l'application de l’alinéa 1, lettres a et b, du présent article, les compétences du service de l'assurance-maladie découlant de l'article 33 de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997. Lorsqu'une demande de remise est formulée par la personne assurée après l'ouverture d'une procédure d'exécution forcée, le service de l'assurance-maladie en informe la direction générale des finances de l'Etat afin que la procédure d'exécution forcée soit suspendue, dans l'attente de la décision de remise. La décision de remise, lorsqu'elle est définitive et exécutoire, est communiquée par le service de l'assurance-maladie à la direction générale des finances de l'Etat;
+- b) dans le cadre de l'application de l’alinéa 1, lettre b, du présent article :
+  - 1° les compétences du service de l'assurance-maladie en lien avec la conclusion de conventions conclues avec les assureurs dans le cadre de l'application de l'article 64a de la loi fédérale sur l'assurance-maladie, du 18 mars 1994,
+  - 2° les compétences du service des bourses et prêts d'études découlant, d'une part, des articles 25 à 27 de la loi sur les bourses et prêts d'études, du 17 décembre 2009, et, d'autre part, de l'article 15 de la loi sur la formation continue des adultes, du 18 mai 2000.
 
-15.11.2018
+###### Art. 13 Gestion des actes de défaut de biens
 
-15.11.2018
+<sup>1</sup> La direction de la perception, soit pour elle le service des remises d'impôts et du traitement des actes de défaut de biens, est compétente pour la gestion centralisée des actes de défaut de biens définitifs délivrés à la suite de poursuites infructueuses.
 
-17.04.2019
+<sup>2</sup> Le transfert des actes de défaut de biens des services émetteurs à la direction de la perception requiert préalablement le contrôle de leur validité et leur inventaire par les services mentionnés à l'article 7, alinéa 2. Le service doit dans tous les cas transmettre l'original de l'acte de défaut de biens et attester la véracité de l'adresse, la vie ainsi que la non-faillite de la débitrice ou du débiteur.
 
-27.04.2019
-Source SILGENEVE PUBLIC, 4
+<sup>3</sup> Les créances faisant l'objet d'actes de défaut de biens remis à la direction de la perception doivent être comptabilisées comme irrécouvrables.
 
-rsGE D 1 05.12: Règlement sur le contentieux pécuniaire de l'Etat de Genève (RCPéc)
-4. n.t. : rectification selon 7C/1, B 2 05 (2/b,
-2/c, 6/2, 9/2, 18 phr. 1)
-5. n.t. : rectification selon 7C/1, B 2 05
-(3/1a)
+###### Art. 14 Successions attribuées à l'Etat par l'article 466 du code civil suisse et masses en faillite
 
-29.08.2023
+Relève exclusivement de la compétence de la direction générale des finances de l'Etat le traitement :
 
-29.08.2023
+- a) des dossiers de successions attribuées à l'Etat par l'article 466 du code civil suisse, du 10 décembre 1907;
+- b) des dossiers visés par l’article 14 de la loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite, du 29 janvier 2010 (art. 230a, al. 3 et 4, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889).
 
-14.11.2023
+## Section 2 Règles particulières concernant les créances dont l'Etat est devenu titulaire à la suite de la dissolution de la Fondation de valorisation des actifs de la Banque cantonale de Genève
 
-14.11.2023
+###### Art. 15 Compétences de la direction générale des finances de l'Etat
 
-Source SILGENEVE PUBLIC, 5
+<sup>1</sup> Relèvent de la compétence de la direction générale des finances de l'Etat la conclusion de nouvelles conventions de paiement ou la modification de conventions existantes.
+
+<sup>2</sup> En règle générale, la durée des nouvelles conventions ne peut pas excéder 5 ans.
+
+<sup>3</sup> La commission des finances du Grand Conseil en est informée.
+
+###### Art. 16 Décisions ratifiées par le Conseil d'Etat
+
+Le Conseil d'Etat doit ratifier les décisions prises en vertu de l'article 15 lorsque la durée des nouvelles conventions dépasse 5 ans; cette durée ne peut pas excéder 10 ans. La commission des finances du Grand Conseil en est informée.
+
+###### Art. 17 Compétences découlant de la loi
+
+Les compétences du Conseil d'Etat et de la commission des finances du Grand Conseil prévues par l'article 60, lettre h, de la loi, et par l'article 201, alinéa 2, lettre b, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, sont réservées.
+
+# Chapitre IV Directives d'exécution
+
+###### Art. 18 Directives transversales
+
+En application de l'article 61, alinéa 2, lettre d, de la loi, le département chargé des finances édicte les directives transversales nécessaires à l'exécution du présent règlement, qui revêtent un caractère obligatoire.
+
+# Chapitre V Dispositions finales et transitoires
+
+###### Art. 19 Clause abrogatoire
+
+Le règlement sur le contentieux pécuniaire de l'Etat de Genève, du 9 décembre 2015, est abrogé.
+
+###### Art. 20 Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1<sup>er</sup> septembre 2025.
+
+###### Art. 21 Disposition transitoire
+
+*Conventions de paiement impliquant des abandons de créances*
+
+Jusqu’à l’entrée en vigueur de la loi réformant le recouvrement des créances de l’Etat et la disponibilité d'une comptabilité intégrée donnant aux directions et services chargés des domaines principaux de recouvrement au sens de l’article 7 une vision des dettes et des créances des débitrices et débiteurs, l’ensemble des services émetteurs sont autorisés à effectuer les actes prévus à l’article 12, alinéa 1, lettre b.
+
+# Tableau des modifications
+
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| D 1 05.12 R sur le recouvrement des créances de l'Etat | 20.08.2025 | 01.09.2025 |
+| *Modification : néant* |  |  |
