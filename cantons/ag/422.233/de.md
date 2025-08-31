@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.233"
 title: "Verordnung über die Berufsfachschule Gesundheit und Soziales und die Höhere Fachschule Gesundheit und Soziales"
 lang: "de"
-version: "2024-09-15"
-source: "https://www.lexfind.ch/tolv/245748/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34771"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Berufsfachschule Gesundheit und Soziales und die
 Höhere Fachschule Gesundheit und Soziales (V BFGS und
 HFGS)
-Vom 5. Juni 2024 (Stand 15. September 2024)
+Vom 5. Juni 2024 (Stand 1. September 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 16 Abs. 4, 29 Abs. 3, 30 Abs. 3 und 46 Abs. 2 des Gesetzes über
@@ -124,6 +124,8 @@ Angebot
 Berufsmaturitätsbildungsgängen in den Bereichen Gesundheit, Soziales und Betreuung.
 2 Die BFGS kann berufsorientierte Weiterbildungen anbieten.
 3 Zur Wahrnehmung ihres Bildungsauftrags kann sie mit Dritten, insbesondere Bildungsinstitutionen, Berufs- und Branchenverbänden sowie Organisationen der Arbeitswelt zusammenarbeiten.
+§ 10a * Urlaubswesen
+1 Die Schulleitung regelt das Urlaubswesen.
 
 5)
 
@@ -332,7 +334,7 @@ b)
 Dispensation vom Unterrichtsbesuch bestimmter Lerneinheiten oder von bestimmten Leistungsnachweisen.
 § 29
 Umfang und Dauer der Ausbildung
-1 Die reguläre Ausbildung umfasst 5'400 Lernstunden verteilt auf drei Jahre.
+1 Die reguläre Vollzeitausbildung umfasst 5'400 Lernstunden verteilt auf drei Jahre. *
 6)
 
 8
@@ -341,10 +343,10 @@ Der Rahmenlehrplan ist auf der Website des Staatssekretariats für Bildung, Fors
 Innovation (SBFI) abrufbar.
 
 422.233
-2 Die verkürzte Ausbildung für Studierende mit dem Abschluss Fachfrau/Fachmann
+2 Die
 
-Gesundheit EFZ umfasst 3'600 Lernstunden verteilt auf zwei Jahre. Die Ausbildung
-beginnt im dritten Semester (Höhereinstieg).
+verkürzte Vollzeitausbildung für Studierende mit dem Abschluss Fachfrau/Fachmann Gesundheit EFZ umfasst 3'600 Lernstunden verteilt auf zwei Jahre.
+Die Ausbildung beginnt im dritten Semester (Höhereinstieg). *
 3 Die Lernstunden verteilen sich hälftig auf die Lernbereiche Schule und Praxis.
 § 30
 Struktur der Ausbildung
@@ -371,8 +373,9 @@ Leistungsnachweis im Lernbereich Praxis
 1 Im Lernbereich Praxis wird von der Berufsbildnerin oder dem Berufsbildner eine
 schriftliche Praktikumsqualifikation vorgenommen.
 § 33
-Bewertungsskala
-1 Die Leistungsbeurteilung wird mit den Bewertungen A–F ausgedrückt. Die Bewertungen bedeuten:
+Bewertungsarten *
+1 Die Leistungsbeurteilung kann mit den Bewertungen A–F ausgedrückt werden. Die
+Bewertungen bedeuten: *
 a)
 A: hervorragend,
 b)
@@ -385,6 +388,11 @@ e)
 E: ausreichend,
 f)
 F: nicht bestanden.
+2 Sie kann auch mit den folgenden Bewertungen erfolgen: *
+a)
+«bestanden» oder «nicht bestanden» oder
+b)
+«absolviert» oder «nicht absolviert».
 
 9
 
@@ -392,8 +400,8 @@ F: nicht bestanden.
 § 34
 Semesterpromotion
 1 Im Schulsemester setzt die Promotion ins nächsthöhere Semester voraus, dass
-a)
-alle Leistungsnachweise mit mindestens «ausreichend» (Bewertung E) bewertet sind und
+a) * alle Leistungsnachweise mit mindestens «ausreichend» (Bewertung E), mit
+«bestanden» oder «absolviert» bewertet sind und
 b)
 bei nicht mehr als 10 % der Lehrveranstaltungen Absenzen gemäss § 16 Abs. 2
 vorliegen.
@@ -405,15 +413,15 @@ Praktikumsqualifikation mit mindestens «ausreichend» (Bewertung E) bewertet is
 Wiederholung eines Semesters
 1 Wenn ein Leistungsnachweis im Schulsemester im Rahmen des zweiten Versuchs
 nicht bestanden wird, muss das Schulsemester wiederholt werden.
-2 Wenn die schriftliche Praktikumsqualifikation im Praxissemester im Rahmen des
-zweiten Versuchs nicht bestanden wird, muss das Praxissemester wiederholt werden.
+2 Wenn die schriftliche Praktikumsqualifikation im Praxissemester nicht bestanden
+wird, muss das Praxissemester wiederholt werden. *
 3 Während des Bildungsgangs kann nur einmal ein Semester wiederholt werden. Die
 Wiederholung des letzten Praxissemesters ist zusätzlich einmal möglich.
 § 36
 Ausschluss
 1 Werden die Promotionsbedingungen auch nach der Wiederholung eines Semesters
 nicht erfüllt, erfolgt der Ausschluss aus dem Bildungsgang.
-2 Das erneute Durchlaufen des Zulassungsverfahrens ist ausgeschlossen.
+2 Das erneute Durchlaufen des Zulassungsverfahrens ist grundsätzlich ausgeschlossen. Die Bildungsgangleitung kann Ausnahmen gestatten, wenn Studierende persönliche oder fachliche Kompetenzentwicklungen nachvollziehbar aufzeigen können. *
 3 Die Bildungsgangleitung stellt eine schriftliche Ausbildungsbestätigung aus.
 
 3.2.4. Abschliessendes Qualifikationsverfahren und Diplom
@@ -424,23 +432,23 @@ Promotion aller Schul- und Praxissemester vor dem Semester des Qualifikationsver
 § 38
 Prüfungsteile
 1 Das abschliessende Qualifikationsverfahren besteht aus folgenden Prüfungsteilen:
-a)
-praxisorientierte Diplomarbeit,
+a) * praxisorientierte Diplom- oder Projektarbeit,
 b)
 Praktikumsqualifikation und
 c)
 mündliche Prüfung.
-2 Die mündliche Prüfung wird von einer Lehrperson der HFGS sowie einer Expertin
-oder einem Experten eines Ausbildungsbetriebs durchgeführt und bewertet.
 
 10
 
 422.233
+2 Die mündliche Prüfung wird von einer Lehrperson der HFGS sowie einer Expertin
+
+oder einem Experten eines Ausbildungsbetriebs durchgeführt und bewertet.
 § 39
 Bestehen und Diplom
 1 Das abschliessende Qualifikationsverfahren ist bestanden und das Diplom wird erteilt, wenn alle Prüfungsteile mindestens mit «ausreichend» (Bewertung E) bewertet
 sind.
-2 Die Leistungsbeurteilung erfolgt mit den Bewertungen A–F gemäss § 33.
+2 Die Leistungsbeurteilung erfolgt mit den Bewertungen A–F gemäss § 33 Abs. 1. *
 § 40
 Wiederholung
 1 Eine nicht bestandene Diplomarbeit kann einmal verbessert werden. Eine nicht bestandene Praktikumsqualifikation oder mündliche Prüfung kann einmal wiederholt
@@ -449,29 +457,60 @@ werden.
 3 Wird einer der Prüfungsteile zum zweiten Mal nicht bestanden, ist das abschliessende Qualifikationsverfahren definitiv nicht bestanden und es erfolgt ein Ausschluss
 gemäss § 36.
 
+3.2.5. Teilzeitbildungsgang *
+§ 40a * Allgemeines
+1
+Soweit die nachfolgenden Bestimmungen keine Abweichungen enthalten, gelten die
+§§ 23–40 sinngemäss auch für den Teilzeitbildungsgang.
+2 Studierende können mittels schriftlicher Mitteilung an die Bildungsgangleitung jeweils per Ende eines Ausbildungsjahrs oder einer Ausbildungsphase vom Vollzeitbildungsgang in den Teilzeitbildungsgang oder umgekehrt wechseln. Die Bildungsgangleitung legt die Fristen und Zeitpunkte für einen Wechsel fest und gibt sie den
+Studierenden zu Studienbeginn bekannt.
+§ 40b * Ausbildung
+a) Umfang und Dauer
+1 Die reguläre Teilzeitausbildung umfasst 5'400 Lernstunden verteilt auf vier Jahre.
+2 Die verkürzte Teilzeitausbildung für Studierende mit dem Abschluss Fachfrau/Fachmann Gesundheit EFZ umfasst 3'600 Lernstunden verteilt auf 2.5–3 Jahre. Die Ausbildung beginnt in Phase II (Höhereinstieg).
+3 Die Lernstunden verteilen sich hälftig auf die Lernbereiche Schule und Praxis.
+§ 40c * b) Struktur
+1 Die Ausbildung erfolgt in Phasen. Die Phasen enthalten Schul- und Praxisblöcke.
+2 Die Bildungsgangleitung erstellt die Phasenplanung.
+11
+
+422.233
+§ 40d * Leistungsbeurteilungen und Promotionsentscheide
+a) Phasenpromotion
+1 Die Promotion in die nächsthöhere Ausbildungsphase setzt voraus, dass
+a)
+alle Leistungsnachweise mit mindestens «ausreichend» (Bewertung E), mit
+«bestanden» oder «absolviert» bewertet sind und
+b)
+bei nicht mehr als 10 % der Lehrveranstaltungen Absenzen gemäss § 16 Abs. 2
+vorliegen.
+2 Ist nur die Promotionsbedingung zum Absenzenkontingent gemäss Absatz 1 lit. b
+nicht erfüllt, können Studierende bei Vorliegen wichtiger Gründe trotzdem in die
+nächsthöhere Phase befördert werden.
+§ 40e * b) Wiederholung einer Phase
+1 Wenn ein Leistungsnachweis im Lernbereich Schule im Rahmen des zweiten Versuchs nicht bestanden wird, muss die Ausbildungsphase wiederholt werden.
+2 Wenn die schriftliche Praktikumsqualifikation im Lernbereich Praxis nicht bestanden wird, muss die Ausbildungsphase wiederholt werden.
+3 Während des Bildungsgangs kann nur einmal eine Phase wiederholt werden. Die
+Wiederholung des Lernbereichs Praxis der letzten Phase ist zusätzlich einmal möglich.
+4 Auf Gesuch hin rechnet die Bildungsgangleitung bereits bestandene oder absolvierte
+Leistungsnachweise bei der Wiederholung einer Phase an.
+
 3.3. Bildungsgang Operationstechnik HF
 3.3.1. Zulassung
 § 41
 Voraussetzungen und Zulassungsentscheid
-1
-Die Zulassung zum Bildungsgang Operationstechnik HF richtet sich nach den §§ 23,
+1 Die Zulassung zum Bildungsgang Operationstechnik HF richtet sich nach den §§ 23,
 24 und 26.
 2 Für den Übertritt aus einem anderen Bildungsgang der Operationstechnik auf Tertiärstufe gilt § 25 sinngemäss.
 
+12
+
+422.233
 3.3.2. Ausbildung
 § 42
 Rahmenlehrplan und Lehrplan
 1 Der Bildungsgang richtet sich nach dem Rahmenlehrplan der Nationalen Dach-Organisation der Arbeitswelt Gesundheit (OdA Santé) und des Verbands Bildungszentren Gesundheit Schweiz (BGS) für den Bildungsgang «Operationstechnik HF» vom
 7. Februar 2022 7) sowie dem konkretisierenden Lehrplan der HFGS.
-
-7)
-
-Der Rahmenlehrplan ist auf der Website des Staatssekretariats für Bildung, Forschung und
-Innovation (SBFI) abrufbar.
-
-11
-
-422.233
 § 43
 Anrechnung von Bildungsleistungen
 1 Die Anrechnung von Bildungsleistungen auf Tertiärstufe richtet sich nach § 28 sowie den Vorgaben des Rahmenlehrplans gemäss § 42.
@@ -502,28 +541,31 @@ Blöcken.
 § 46
 Leistungsnachweise im Lernbereich Schule
 1 Die Leistungsnachweise im Lernbereich Schule richten sich nach § 31.
-2 Die Bewertung der Leistungsnachweise erfolgt mit
-a)
-der Bewertungsskala A–F gemäss § 33 oder
-b)
-«bestanden» oder «nicht bestanden».
+
+7)
+
+Der Rahmenlehrplan ist auf der Website des Staatssekretariats für Bildung, Forschung und
+Innovation (SBFI) abrufbar.
+
+13
+
+422.233
+2 Die Bewertung der Leistungsnachweise erfolgt gemäss § 33. *
+
+a) * …
+b) * …
 3 Während einer Phase im Lernbereich Schule kann nur ein Leistungsnachweis und
 zusätzlich das Lernportfolio einmal wiederholt werden.
 § 47
 Leistungsnachweis im Lernbereich Praxis
 1 Im Lernbereich Praxis wird von der Berufsbildnerin oder dem Berufsbildner eine
 schriftliche Praktikumsqualifikation vorgenommen.
-2 Die Bewertung erfolgt mit der Bewertungsskala A–F gemäss § 33.
-
-12
-
-422.233
+2 Die Bewertung erfolgt mit der Bewertungsskala A–F gemäss § 33 Abs. 1. *
 § 48
 Phasenpromotion
 1 Im Lernbereich Schule setzt die Promotion in die nächsthöhere Phase voraus, dass
-a)
-alle Leistungsnachweise mit mindestens «ausreichend» (Bewertung E) oder mit
-«bestanden» bewertet sind und
+a) * alle Leistungsnachweise mit mindestens «ausreichend» (Bewertung E), mit
+«bestanden» oder «absolviert» bewertet sind und
 b)
 bei nicht mehr als 7 % der Lehrveranstaltungen Absenzen gemäss § 16 Abs. 2
 vorliegen.
@@ -541,9 +583,12 @@ Wiederholung einer Phase
 Ausschluss
 1 Werden die Promotionsbedingungen auch nach der Wiederholung einer Phase nicht
 erfüllt, erfolgt der Ausschluss aus dem Bildungsgang.
-2 Das erneute Durchlaufen des Zulassungsverfahrens ist ausgeschlossen.
+2 Das erneute Durchlaufen des Zulassungsverfahrens ist grundsätzlich ausgeschlossen. Die Bildungsgangleitung kann Ausnahmen gestatten, wenn Studierende persönliche oder fachliche Kompetenzentwicklungen nachvollziehbar aufzeigen können. *
 3 Die Bildungsgangleitung stellt eine schriftliche Ausbildungsbestätigung aus.
 
+14
+
+422.233
 3.3.4. Abschliessendes Qualifikationsverfahren und Diplom
 § 51
 Zulassung
@@ -558,18 +603,11 @@ b)
 Praktikumsqualifikation und
 c)
 Prüfungsgespräch.
-
-13
-
-422.233
 2 Das Prüfungsgespräch wird von folgenden Personen durchgeführt und bewertet:
-
 a)
-b)
-
 zwei Expertinnen oder Experten von Ausbildungsbetrieben oder
+b)
 einer Expertin oder einem Experten eines Ausbildungsbetriebs und einer Lehrperson der HFGS.
-
 § 53
 Bestehen, Diplom und Wiederholung
 1 Für das Bestehen des abschliessenden Qualifikationsverfahrens, die Diplomierung
@@ -594,6 +632,10 @@ Pensum von mindestens 50 % (§ 14) und
 e)
 keine für die Berufstätigkeit relevanten Einträge im Privat- und Sonderprivatauszug des Strafregisters.
 2 Vorbehalten bleibt die Zulassung aufgrund einer gleichwertigen Qualifikation.
+
+15
+
+422.233
 § 55
 Eignungsabklärung
 1 Die Eignungsabklärung besteht aus folgenden Teilen:
@@ -605,10 +647,6 @@ c)
 Eignungsgespräch.
 2 Die einzelnen Teile sind in der Reihenfolge gemäss Absatz 1 zu absolvieren.
 3 Im Übrigen gelten für die Eignungsabklärung § 24 Abs. 2 und 3.
-
-14
-
-422.233
 § 56
 Übertritt aus anderen tertiären Bildungsgängen
 1 Der Übertritt aus einem anderen Bildungsgang im Sozialbereich auf Tertiärstufe
@@ -636,26 +674,26 @@ Dachorganisation der Arbeitswelt Soziales (SAVOIRSOCIAL) und der Schweizerischen
 § 59
 Anrechnung von Bildungsleistungen
 1 Die Anrechnung von Bildungsleistungen auf Tertiärstufe richtet sich nach § 28 sowie den Vorgaben des Rahmenlehrplans gemäss § 58.
-§ 60
-Umfang und Dauer der Ausbildung
-1 Die reguläre Ausbildung umfasst 5'400 Lernstunden verteilt auf vier Jahre.
-2 Die verkürzte Ausbildung für Studierende mit dem Abschluss Fachfrau/Fachmann
-Betreuung EFZ umfasst 3'600 Lernstunden verteilt auf drei Jahre. Die Ausbildung
-beginnt im zweiten Ausbildungsjahr (Höhereinstieg).
-§ 61
-Struktur der Ausbildung
-1 Die Ausbildung im Lernbereich Schule ist modular strukturiert, begleitend zu einer
-beruflichen Tätigkeit im Lernbereich Praxis.
+
 8)
+
+16
 
 Der Rahmenlehrplan ist auf der Website des Staatssekretariats für Bildung, Forschung und
 Innovation (SBFI) abrufbar.
 
-15
-
 422.233
+§ 60
+Umfang und Dauer der Ausbildung
+1 Die reguläre Ausbildung umfasst 5'400 Lernstunden verteilt auf 3.5–4 Jahre. *
+2 Die verkürzte Ausbildung für Studierende mit dem Abschluss Fachfrau/Fachmann
+Betreuung EFZ umfasst 3'600 Lernstunden verteilt auf 2.5–3 Jahre. Die Ausbildung
+beginnt im zweiten Ausbildungsjahr (Höhereinstieg). *
+§ 61
+Struktur der Ausbildung
+1 Die Ausbildung im Lernbereich Schule ist modular strukturiert, begleitend zu einer
+beruflichen Tätigkeit im Lernbereich Praxis.
 2 Das Ausbildungsjahr dauert in der Regel von Mitte September bis Mitte September
-
 des Folgejahrs.
 3 Die Bildungsgangleitung erstellt die Planung des Ausbildungsjahrs.
 
@@ -663,13 +701,10 @@ des Folgejahrs.
 § 62
 Leistungsnachweise im Lernbereich Schule
 1 Die Leistungsnachweise im Lernbereich Schule richten sich nach § 31.
-2 Die Bewertung der Leistungsnachweise erfolgt mit
-a)
-der Bewertungsskala A–F gemäss § 33,
-b)
-«bestanden» oder «nicht bestanden» oder
-c)
-«absolviert» oder «nicht absolviert».
+2 Die Bewertung der Leistungsnachweise erfolgt gemäss § 33. *
+a) * …
+b) * …
+c) * …
 § 63
 Leistungsnachweise im Lernbereich Praxis
 1 Im Lernbereich Praxis wird von der praxisanleitenden Person eine schriftliche Praxisqualifikation vorgenommen, die aus folgenden Teilen besteht:
@@ -682,7 +717,8 @@ Gesamtbeurteilung.
 die Bildungsgangleitung über das Bestehen der schriftlichen Praxisqualifikation.
 § 64
 Jahrespromotion
-1 Die Promotion ins nächsthöhere Ausbildungsjahr setzt voraus, dass
+1
+Die Promotion ins nächsthöhere Ausbildungsjahr setzt voraus, dass
 a)
 alle Leistungsnachweise mit mindestens «ausreichend» (Bewertung E) oder mit
 «bestanden» bewertet sind,
@@ -691,23 +727,23 @@ alle formativen Leistungsnachweise im Lernbereich Schule absolviert sind und
 c)
 bei nicht mehr als 20 % der Lehrveranstaltungen Absenzen gemäss § 16 Abs. 2
 vorliegen.
+
+17
+
+422.233
 2 Ist nur die Promotionsbedingung zum Absenzenkontingent gemäss Absatz 1 lit. c
+
 nicht erfüllt, können Studierende bei Vorliegen wichtiger Gründe trotzdem ins nächsthöhere Ausbildungsjahr befördert werden.
 § 65
 Wiederholung eines Ausbildungsjahrs
 1 Wenn ein Leistungsnachweis im Lernbereich Schule im Rahmen des zweiten Versuchs nicht bestanden wird, muss das Ausbildungsjahr wiederholt werden.
 2 Wenn ein Leistungsnachweis im Lernbereich Praxis im Rahmen des zweiten Versuchs oder die Gesamtbeurteilung des Lernbereichs Praxis am Ende des Ausbildungsjahrs nicht bestanden wird, muss das Ausbildungsjahr wiederholt werden.
-
-16
-
-422.233
-3 Die Wiederholung eines Ausbildungsjahrs ist einmal möglich. Auf Gesuch hin kann
-
-die Bildungsgangleitung bereits bestandene oder absolvierte Leistungsnachweise anrechnen.
+3 Die Wiederholung eines Ausbildungsjahrs ist einmal möglich. Auf Gesuch hin rechnet die Bildungsgangleitung bereits bestandene oder absolvierte Leistungsnachweise
+an. *
 § 66
 Ausschluss
 1 Werden die Promotionsbedingungen auch nach der Wiederholung eines Ausbildungsjahrs nicht erfüllt, erfolgt der Ausschluss aus dem Bildungsgang.
-2 Das erneute Durchlaufen des Zulassungsverfahrens ist ausgeschlossen.
+2 Das erneute Durchlaufen des Zulassungsverfahrens ist grundsätzlich ausgeschlossen. Die Bildungsgangleitung kann Ausnahmen gestatten, wenn Studierende persönliche oder fachliche Kompetenzentwicklungen nachvollziehbar aufzeigen können. *
 3 Die Bildungsgangleitung stellt eine schriftliche Ausbildungsbestätigung aus.
 
 3.4.4. Abschliessendes Qualifikationsverfahren und Diplom
@@ -718,16 +754,19 @@ absolvierte Promotion ins letzte Ausbildungsjahr voraus.
 § 68
 Prüfungsteile
 1 Das abschliessende Qualifikationsverfahren besteht aus folgenden Prüfungsteilen:
-a)
-praxisorientierte Diplomarbeit,
+a) * praxisorientierte Diplom- oder Projektarbeit,
 b)
 Praxisqualifikation und
 c)
 Fachgespräch.
-2 Die Leistungsbeurteilung erfolgt mit den Bewertungen A–F gemäss § 33. Für die
-Praxisqualifikation gilt § 63.
+2 Die Leistungsbeurteilung erfolgt mit den Bewertungen A–F gemäss § 33 Abs. 1. Für
+die Praxisqualifikation gilt § 63. *
 3 Das Fachgespräch wird von einer Lehrperson der HFGS sowie einer Expertin oder
 einem Experten eines Ausbildungsbetriebs durchgeführt und bewertet.
+
+18
+
+422.233
 § 69
 Bestehen und Diplom
 1 Das abschliessende Qualifikationsverfahren ist bestanden und das Diplom wird erteilt, wenn
@@ -740,10 +779,6 @@ bei nicht mehr als 20 % der Lehrveranstaltungen im letzten Ausbildungsjahr
 Absenzen gemäss § 16 Abs. 2 vorliegen.
 2 Ist nur das Absenzenkontingent gemäss Absatz 1 lit. c nicht erfüllt, können Studierende bei Vorliegen wichtiger Gründe das abschliessende Qualifikationsverfahren
 trotzdem bestehen und diplomiert werden.
-
-17
-
-422.233
 § 70
 Wiederholung
 1 Die Wiederholung des abschliessenden Qualifikationsverfahrens richtet sich sinngemäss nach § 40.
@@ -765,9 +800,14 @@ praktischen Übungen oder Prüfungen gemäss Auftrag der Bildungsgangleitung bet
 Ausbildungsjahr 2024/25 begonnen haben (bis und mit Studiengang S23), gilt das
 bisherige Recht weiter.
 2 Repetierende im Bildungsgang Sozialpädagogik HF im Studiengang S23 wiederholen das erste Ausbildungsjahr nach neuem Recht und die nach bisherigem Recht erbrachten Bildungsleistungen werden auf Gesuch hin von der Bildungsgangleitung angerechnet. § 59 gilt sinngemäss.
+
+19
+
+422.233
 § 74
 Inkrafttreten
 1 Diese Verordnung tritt am 15. September 2024 in Kraft.
+2 Die §§ 40a–e gelten bis 31. Dezember 2032. *
 
 Aarau, 5. Juni 2024
 
@@ -777,42 +817,382 @@ DIETH
 Staatsschreiberin
 FILIPPI
 
-18
+20
 
 422.233
 Änderungstabelle - Nach Beschluss
 Beschluss
 05.06.2024
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
 
 Inkrafttreten
 15.09.2024
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
 
 Element
 Erlass
+§ 10a
+§ 29 Abs. 1
+§ 29 Abs. 2
+§ 33
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 34 Abs. 1, lit. a)
+§ 35 Abs. 2
+§ 36 Abs. 2
+§ 38 Abs. 1, lit. a)
+§ 39 Abs. 2
+Titel 3.2.5.
+§ 40a
+§ 40b
+§ 40c
+§ 40d
+§ 40e
+§ 46 Abs. 2
+§ 46 Abs. 2, lit. a)
+§ 46 Abs. 2, lit. b)
+§ 47 Abs. 2
+§ 48 Abs. 1, lit. a)
+§ 50 Abs. 2
+§ 60 Abs. 1
+§ 60 Abs. 2
+§ 62 Abs. 2
+§ 62 Abs. 2, lit. a)
+§ 62 Abs. 2, lit. b)
+§ 62 Abs. 2, lit. c)
+§ 65 Abs. 3
+§ 66 Abs. 2
+§ 68 Abs. 1, lit. a)
+§ 68 Abs. 2
+§ 74 Abs. 2
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2024/07-03
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
 
-19
+21
 
 422.233
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 10a
+§ 29 Abs. 1
+§ 29 Abs. 2
+§ 33
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 34 Abs. 1, lit. a)
+§ 35 Abs. 2
+§ 36 Abs. 2
+§ 38 Abs. 1, lit. a)
+§ 39 Abs. 2
+Titel 3.2.5.
+§ 40a
+§ 40b
+§ 40c
+§ 40d
+§ 40e
+§ 46 Abs. 2
+§ 46 Abs. 2, lit. a)
+§ 46 Abs. 2, lit. b)
+§ 47 Abs. 2
+§ 48 Abs. 1, lit. a)
+§ 50 Abs. 2
+§ 60 Abs. 1
+§ 60 Abs. 2
+§ 62 Abs. 2
+§ 62 Abs. 2, lit. a)
+§ 62 Abs. 2, lit. b)
+§ 62 Abs. 2, lit. c)
+§ 65 Abs. 3
+§ 66 Abs. 2
+§ 68 Abs. 1, lit. a)
+§ 68 Abs. 2
+§ 74 Abs. 2
 
-20
+22
 
 Beschluss
 05.06.2024
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
+25.06.2025
 
 Inkrafttreten
 15.09.2024
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2024/07-03
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
+2025/05-09
