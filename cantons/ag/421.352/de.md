@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.352"
 title: "Verordnung über die Laufbahnentscheide an der Volksschule"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/250262/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1500"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Laufbahnentscheide an der Volksschule
 (Promotionsverordnung)
-Vom 19. August 2009 (Stand 1. Januar 2022)
+Vom 19. August 2009 (Stand 1. September 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 13a des Schulgesetzes vom 17. März 1981 1),
@@ -101,23 +101,24 @@ der Eltern das Überspringen eines Kindergartenjahrs oder einer Klasse gestatten
 2. Kindergarten und Zuweisung bei Eintritt während der
 obligatorischen Schuljahre *
 § 8
-Übertritt in die Primarschule *
-1 Die verantwortliche Kindergartenlehrperson gibt im 2. Halbjahr des 2. Kindergartenjahrs aufgrund des Beurteilungsdossiers und je nach Entwicklungsstand des Kinds
-eine Empfehlung für den Übertritt in die 1. Klasse der Primarschule oder in die Einschulungsklasse ab. *
+Schulische Laufbahn im Anschluss an das 2. Kindergartenjahr *
+1 Die verantwortliche Kindergartenlehrperson gibt im 2. Halbjahr des 2. Kindergartenjahrs aufgrund des Beurteilungsdossiers sowie gemäss aktuellem Entwicklungsund Sprachstand des Kinds eine Empfehlung für die weitere Beschulung ab. *
 2…*
-3 Bedarf das Kind im 2. Schulhalbjahr des 2. Kindergartenjahrs einer besonderen
-schulischen Förderung, empfiehlt es die verantwortliche Kindergartenlehrperson für
-eine heilpädagogische Förderung im Rahmen der integrativen Schulung oder für die
-Einschulung in die Kleinklasse. *
+3 Für die weitere Beschulung sind folgende Optionen zu prüfen: *
+a) * Übertritt in die Primarschule, bei Bedarf mit heilpädagogischer Förderung,
+b) * Übertritt in die Einschulungsklasse,
+c) * Übertritt in die Kleinklasse,
+d) * Übertritt in eine Sonderschulung,
+e) * Verbleib im Kindergarten für ein drittes Jahr.
 
 3
 
 421.352
 § 9
 Verfahren
-1 Im Zeitraum Februar bis April findet ein Übertrittsgespräch zwischen der verantwortlichen Kindergartenlehrperson und den Eltern statt. Auf Wunsch der Eltern ist
-dabei auch das Kind anzuhören. *
-2 Kommt keine Einigung über den Übertritt zustande, entscheidet der Gemeinderat. *
+1 Im Zeitraum Februar bis April findet ein Übertrittsgespräch zwischen der verantwortlichen Kindergartenlehrperson und den Eltern statt. Das betroffene Kind ist in
+geeigneter Form einzubeziehen. *
+2 Kommt keine Einigung über die weitere Beschulung zustande, entscheidet der Gemeinderat. *
 § 10
 Zuweisung bei Eintritt während der obligatorischen Schuljahre
 1 Beim Eintritt während der obligatorischen Schuljahre in die aargauische Volksschule erfolgt die Zuweisung durch den Gemeinderat der aufnehmenden Schule aufgrund einer Gesamtbeurteilung der bisherigen schulischen Laufbahn und eines Gesprächs mit der betroffenen Schülerin beziehungsweise dem betroffenen Schüler und
@@ -130,8 +131,7 @@ den Eltern. *
 Promotion
 1 Wer im Lernbericht die Lernziele der Kern- und Erweiterungsfächer gemäss Anhang
 2 überwiegend erreicht hat, wird in die nächsthöhere Klasse befördert.
-2
-Wer nach der Repetition derselben Klasse die Promotionsvoraussetzungen erneut
+2 Wer nach der Repetition derselben Klasse die Promotionsvoraussetzungen erneut
 nicht erfüllt, wird demjenigen schulischen Angebot für Kinder und Jugendliche mit
 besonderen Bedürfnissen zugewiesen, das den vorhandenen Fähigkeiten und dem
 Leistungsvermögen entspricht.
@@ -150,7 +150,6 @@ b)
 ein ungerundeter Durchschnitt der Zeugnisnoten von mindestens 4, der sich aus
 dem Durchschnitt der Kern- und demjenigen der Erweiterungsfächer gemäss
 Anhang 2 errechnet.
-
 4
 
 421.352
@@ -478,12 +477,12 @@ Inkrafttreten
 01.03.2011
 01.03.2011
 01.03.2011
-01.03.2011
 01.08.2011
 01.03.2011
 01.08.2011
 01.03.2011
 01.08.2011
+01.03.2011
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1091,6 +1090,16 @@ Beschluss
 07.04.2021
 07.04.2021
 07.04.2021
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
 
 14
 
@@ -1099,16 +1108,46 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
 
 Element
 § 17 Abs. 2
 § 19 Abs. 2
 § 20 Abs. 2
 § 24 Abs. 3
+§8
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 8 Abs. 3, lit. a)
+§ 8 Abs. 3, lit. b)
+§ 8 Abs. 3, lit. c)
+§ 8 Abs. 3, lit. d)
+§ 8 Abs. 3, lit. e)
+§ 9 Abs. 1
+§ 9 Abs. 2
 
 Änderung
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 
@@ -1117,6 +1156,16 @@ AGS Fundstelle
 2021/12-18
 2021/12-18
 2021/12-18
+2025/05-07
+2025/05-07
+2025/05-07
+2025/05-07
+2025/05-07
+2025/05-07
+2025/05-07
+2025/05-07
+2025/05-07
+2025/05-07
 
 421.352
 Änderungstabelle - Nach Paragraph
@@ -1143,10 +1192,20 @@ Erlass
 § 7 Abs. 1
 Titel 2.
 §8
+§8
+§ 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 3
+§ 8 Abs. 3
+§ 8 Abs. 3, lit. a)
+§ 8 Abs. 3, lit. b)
+§ 8 Abs. 3, lit. c)
+§ 8 Abs. 3, lit. d)
+§ 8 Abs. 3, lit. e)
 § 9 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 2
 § 9 Abs. 2
 § 9 Abs. 2
 § 10 Abs. 1
@@ -1175,16 +1234,6 @@ Titel 3.3.
 § 16 Abs. 1, lit. a)
 § 16 Abs. 2
 § 16 Abs. 2
-§ 16 Abs. 3
-§ 17 Abs. 1
-§ 17 Abs. 2
-§ 17 Abs. 2
-§ 17 Abs. 3
-§ 17 Abs. 3
-§ 18 Abs. 1, lit. a)
-§ 18 Abs. 1, lit. b)
-§ 18 Abs. 2
-§ 18 Abs. 2bis
 
 Beschluss
 19.08.2009
@@ -1209,12 +1258,22 @@ Beschluss
 07.04.2021
 27.06.2012
 27.06.2012
+18.06.2025
+27.06.2012
+18.06.2025
 27.06.2012
 27.06.2012
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
+18.06.2025
 27.06.2012
-27.06.2012
+18.06.2025
 27.06.2012
 07.04.2021
+18.06.2025
 07.04.2021
 07.04.2021
 27.06.2012
@@ -1241,16 +1300,6 @@ Beschluss
 01.05.2019
 03.06.2015
 07.04.2021
-03.06.2015
-03.06.2015
-03.06.2015
-07.04.2021
-27.06.2012
-03.06.2015
-01.05.2019
-01.05.2019
-03.06.2015
-03.06.2015
 
 Inkrafttreten
 01.08.2010
@@ -1275,12 +1324,22 @@ Inkrafttreten
 01.01.2022
 01.08.2013
 01.08.2013
+01.09.2025
+01.08.2013
+01.09.2025
 01.08.2013
 01.08.2013
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
+01.09.2025
 01.08.2013
-01.08.2013
+01.09.2025
 01.08.2013
 01.01.2022
+01.09.2025
 01.01.2022
 01.01.2022
 01.08.2014
@@ -1307,16 +1366,6 @@ Inkrafttreten
 01.08.2020
 01.07.2016
 01.01.2022
-01.07.2016
-01.07.2016
-01.07.2016
-01.01.2022
-01.08.2014
-01.07.2016
-01.08.2020
-01.08.2020
-01.07.2016
-01.07.2016
 
 Änderung
 Erstfassung
@@ -1341,8 +1390,18 @@ geändert
 geändert
 geändert
 Titel geändert
+Titel geändert
+geändert
 geändert
 aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1373,16 +1432,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
 
 AGS Fundstelle
 2010 S. 43
@@ -1407,12 +1456,22 @@ AGS Fundstelle
 2021/12-18
 2012/7-15
 2012/7-15
+2025/05-07
+2012/7-15
+2025/05-07
 2012/7-15
 2012/7-15
+2025/05-07
+2025/05-07
+2025/05-07
+2025/05-07
+2025/05-07
+2025/05-07
 2012/7-15
-2012/7-15
+2025/05-07
 2012/7-15
 2021/12-18
+2025/05-07
 2021/12-18
 2021/12-18
 2012/7-15
@@ -1439,21 +1498,21 @@ AGS Fundstelle
 2019/3-10
 2016/1-01
 2021/12-18
-2016/1-01
-2016/1-01
-2016/1-01
-2021/12-18
-2012/7-15
-2016/1-01
-2019/3-10
-2019/3-10
-2016/1-01
-2016/1-01
 
 15
 
 421.352
 Element
+§ 16 Abs. 3
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 17 Abs. 3
+§ 18 Abs. 1, lit. a)
+§ 18 Abs. 1, lit. b)
+§ 18 Abs. 2
+§ 18 Abs. 2bis
 § 18 Abs. 3
 § 18 Abs. 3
 § 19 Abs. 1, lit. a)
@@ -1511,6 +1570,287 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3a
+
+16
+
+Beschluss
+03.06.2015
+03.06.2015
+03.06.2015
+07.04.2021
+27.06.2012
+03.06.2015
+01.05.2019
+01.05.2019
+03.06.2015
+03.06.2015
+27.06.2012
+03.06.2015
+27.06.2012
+03.06.2015
+01.05.2019
+03.06.2015
+07.04.2021
+03.06.2015
+03.06.2015
+03.06.2015
+07.04.2021
+27.06.2012
+03.06.2015
+01.05.2019
+01.05.2019
+03.06.2015
+03.06.2015
+27.06.2012
+03.06.2015
+21.08.2013
+21.08.2013
+22.12.2010
+07.04.2021
+27.04.2011
+21.08.2013
+01.05.2019
+01.05.2019
+21.08.2013
+01.05.2019
+21.08.2013
+21.08.2013
+01.05.2019
+21.08.2013
+21.08.2013
+21.08.2013
+01.05.2019
+21.08.2013
+27.04.2011
+27.04.2011
+21.08.2013
+01.05.2019
+27.04.2011
+21.08.2013
+27.06.2012
+01.05.2019
+25.04.2012
+27.06.2012
+11.01.2017
+01.05.2019
+22.12.2010
+22.12.2010
+25.04.2012
+27.06.2012
+21.01.2015
+11.01.2017
+01.05.2019
+01.05.2019
+
+Inkrafttreten
+01.07.2016
+01.07.2016
+01.07.2016
+01.01.2022
+01.08.2014
+01.07.2016
+01.08.2020
+01.08.2020
+01.07.2016
+01.07.2016
+01.08.2014
+01.07.2016
+01.08.2014
+01.07.2016
+01.08.2020
+01.07.2016
+01.01.2022
+01.07.2016
+01.07.2016
+01.07.2016
+01.01.2022
+01.08.2014
+01.07.2016
+01.08.2020
+01.08.2020
+01.07.2016
+01.07.2016
+01.08.2014
+01.07.2016
+01.01.2014
+01.01.2014
+01.03.2011
+01.01.2022
+01.08.2011
+01.01.2014
+01.08.2020
+01.08.2020
+01.01.2014
+01.08.2020
+01.01.2014
+01.01.2014
+01.08.2020
+01.01.2014
+01.01.2014
+01.01.2014
+01.08.2020
+01.01.2014
+01.08.2011
+01.08.2011
+01.01.2014
+01.08.2020
+01.08.2011
+01.01.2014
+01.08.2014
+01.08.2020
+01.08.2012
+01.08.2014
+01.08.2017
+01.08.2020
+01.08.2011
+01.03.2011
+01.08.2012
+01.08.2014
+01.08.2015
+01.08.2017
+01.08.2020
+01.08.2020
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+
+AGS Fundstelle
+2016/1-01
+2016/1-01
+2016/1-01
+2021/12-18
+2012/7-15
+2016/1-01
+2019/3-10
+2019/3-10
+2016/1-01
+2016/1-01
+2012/7-15
+2016/1-01
+2012/7-15
+2016/1-01
+2019/3-10
+2016/1-01
+2021/12-18
+2016/1-01
+2016/1-01
+2016/1-01
+2021/12-18
+2012/7-15
+2016/1-01
+2019/3-10
+2019/3-10
+2016/1-01
+2016/1-01
+2012/7-15
+2016/1-01
+2013/7-08
+2013/7-08
+2011/1-04
+2021/12-18
+2011/3-22
+2013/7-08
+2019/3-10
+2019/3-10
+2013/7-08
+2019/3-10
+2013/7-08
+2013/7-08
+2019/3-10
+2013/7-08
+2013/7-08
+2013/7-08
+2019/3-10
+2013/7-08
+2011/3-22
+2011/3-22
+2013/7-08
+2019/3-10
+2011/3-22
+2013/7-08
+2012/7-15
+2019/3-10
+2012/3-10
+2012/7-15
+2017/5-17
+2019/3-10
+2011/1-04
+2011/1-04
+2012/3-10
+2012/7-15
+2015/2-03
+2017/5-17
+2019/3-10
+2019/3-10
+
+421.352
+Element
 Anhang 4
 Anhang 4
 Anhang 4
@@ -1521,299 +1861,38 @@ Anhang 4a
 Anhang 5
 Anhang 5
 Anhang 5
-
-16
-
-Beschluss
-27.06.2012
-03.06.2015
-27.06.2012
-03.06.2015
-01.05.2019
-03.06.2015
-07.04.2021
-03.06.2015
-03.06.2015
-03.06.2015
-07.04.2021
-27.06.2012
-03.06.2015
-01.05.2019
-01.05.2019
-03.06.2015
-03.06.2015
-27.06.2012
-03.06.2015
-21.08.2013
-21.08.2013
-22.12.2010
-07.04.2021
-27.04.2011
-21.08.2013
-01.05.2019
-01.05.2019
-21.08.2013
-01.05.2019
-21.08.2013
-21.08.2013
-01.05.2019
-21.08.2013
-21.08.2013
-21.08.2013
-01.05.2019
-21.08.2013
-27.04.2011
-27.04.2011
-21.08.2013
-01.05.2019
-27.04.2011
-21.08.2013
-27.06.2012
-01.05.2019
-25.04.2012
-27.06.2012
-11.01.2017
-01.05.2019
-22.12.2010
-22.12.2010
-25.04.2012
-27.06.2012
-21.01.2015
-11.01.2017
-01.05.2019
-01.05.2019
-22.12.2010
-22.12.2010
-25.04.2012
-27.06.2012
-21.01.2015
-01.05.2019
-01.05.2019
-22.12.2010
-22.12.2010
-25.04.2012
-
-Inkrafttreten
-01.08.2014
-01.07.2016
-01.08.2014
-01.07.2016
-01.08.2020
-01.07.2016
-01.01.2022
-01.07.2016
-01.07.2016
-01.07.2016
-01.01.2022
-01.08.2014
-01.07.2016
-01.08.2020
-01.08.2020
-01.07.2016
-01.07.2016
-01.08.2014
-01.07.2016
-01.01.2014
-01.01.2014
-01.03.2011
-01.01.2022
-01.08.2011
-01.01.2014
-01.08.2020
-01.08.2020
-01.01.2014
-01.08.2020
-01.01.2014
-01.01.2014
-01.08.2020
-01.01.2014
-01.01.2014
-01.01.2014
-01.08.2020
-01.01.2014
-01.08.2011
-01.08.2011
-01.01.2014
-01.08.2020
-01.08.2011
-01.01.2014
-01.08.2014
-01.08.2020
-01.08.2012
-01.08.2014
-01.08.2017
-01.08.2020
-01.03.2011
-01.08.2011
-01.08.2012
-01.08.2014
-01.08.2015
-01.08.2017
-01.08.2020
-01.08.2020
-01.03.2011
-01.08.2011
-01.08.2012
-01.08.2014
-01.08.2015
-01.08.2020
-01.08.2020
-01.03.2011
-01.08.2011
-01.08.2012
-
-Änderung
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-AGS Fundstelle
-2012/7-15
-2016/1-01
-2012/7-15
-2016/1-01
-2019/3-10
-2016/1-01
-2021/12-18
-2016/1-01
-2016/1-01
-2016/1-01
-2021/12-18
-2012/7-15
-2016/1-01
-2019/3-10
-2019/3-10
-2016/1-01
-2016/1-01
-2012/7-15
-2016/1-01
-2013/7-08
-2013/7-08
-2011/1-04
-2021/12-18
-2011/3-22
-2013/7-08
-2019/3-10
-2019/3-10
-2013/7-08
-2019/3-10
-2013/7-08
-2013/7-08
-2019/3-10
-2013/7-08
-2013/7-08
-2013/7-08
-2019/3-10
-2013/7-08
-2011/3-22
-2011/3-22
-2013/7-08
-2019/3-10
-2011/3-22
-2013/7-08
-2012/7-15
-2019/3-10
-2012/3-10
-2012/7-15
-2017/5-17
-2019/3-10
-2011/1-04
-2011/1-04
-2012/3-10
-2012/7-15
-2015/2-03
-2017/5-17
-2019/3-10
-2019/3-10
-2011/1-04
-2011/1-04
-2012/3-10
-2012/7-15
-2015/2-03
-2019/3-10
-2019/3-10
-2011/1-04
-2011/1-04
-2012/3-10
-
-421.352
-Element
 Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5a
 
 Beschluss
+22.12.2010
+22.12.2010
+25.04.2012
+27.06.2012
+21.01.2015
+01.05.2019
+01.05.2019
+22.12.2010
+22.12.2010
+25.04.2012
 27.06.2012
 21.01.2015
 01.05.2019
 01.05.2019
 
 Inkrafttreten
+01.03.2011
+01.08.2011
+01.08.2012
+01.08.2014
+01.08.2015
+01.08.2020
+01.08.2020
+01.08.2011
+01.03.2011
+01.08.2012
 01.08.2014
 01.08.2015
 01.08.2020
@@ -1823,9 +1902,29 @@ Inkrafttreten
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 eingefügt
 
 AGS Fundstelle
+2011/1-04
+2011/1-04
+2012/3-10
+2012/7-15
+2015/2-03
+2019/3-10
+2019/3-10
+2011/1-04
+2011/1-04
+2012/3-10
 2012/7-15
 2015/2-03
 2019/3-10
