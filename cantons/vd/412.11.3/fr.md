@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "412.11.3"
 title: "RÈGLEMENT des fonds des élèves des gymnases"
 lang: "fr"
-version: "2000-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d122207a-7f22-4043-a40b-66600d4d6b6a/html"
+version: "2025-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/412.11.3?id=730b8cba-b4b5-4b11-aa76-ca2589a7085d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18932"
 format: "portal-html"
 ---
@@ -56,13 +56,13 @@ arrête
 
 ###### Art. 4 Comptabilité[^4]
 
-<sup>1</sup> Les montants des taxes d'inscription perçues sont imputés aux comptes budgétaires 4333 (taxes annuelles d'inscription) des gymnases et attribués aux fonds des élèves par le débit des compte 3802 (attribution à des fonds hors bilan).
+<sup>1</sup> Les montants des taxes d'inscription perçues sont imputés au compte budgétaire 4231 (taxes de cours) des gymnases et attribués aux fonds des élèves par le débit du compte 3510 (attributions aux financements spéciaux sous capital propre).
 
-<sup>2</sup> D'éventuels nouveaux dons en faveur des fonds des élèves seront imputés aux comptes 4609 (autres subventions) et attribués aux fonds hors bilan par le débit des comptes 3802.
+<sup>2</sup> D'éventuels nouveaux dons ou legs en faveur des fonds des élèves seront imputés au compte 4390 (autres revenus) et attribués aux financements spéciaux sous capital propre par le débit du compte 3510.
 
 <sup>3</sup> Les montants perçus sont déposés sur des comptes financiers (caisses, CCP, comptes bancaires) des gymnases, intégrés au bilan de l'État. Les soldes de ces comptes ne vont pas au-delà des besoins de gestion et des transferts sont régulièrement opérés au Service des finances, dans le cadre de la gestion des fonds de l'État placés à la Banque cantonale vaudoise.
 
-<sup>4</sup> Le Département de la formation et de la jeunesse et le Département des finances émettent des directives permettant l'application plus précise et détaillée des principes comptables définis.
+<sup>4</sup> Le département en charge de la formation et le département en charge des finances émettent des directives permettant l'application plus précise et détaillée des principes comptables définis.
 
 ###### Art. 5 Entrée en vigueur
 
