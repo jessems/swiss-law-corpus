@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "180.100"
 title: "Ausführungsreglement zum Gesetz über das Verhältnis zwischen Kirchen und Staat im Kanton Wallis"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/180.100/versions/1675/show_as_json"
+version: "2025-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/180.100/versions/3508/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19308"
 format: "lexwork"
 ---
@@ -13,17 +13,17 @@ format: "lexwork"
 
 Règlement<br>d'application de la loi sur les rapports entre les Eglises et l'Etat dans le canton du Valais
 
-du 07.07.1993 (état 01.01.2017)
+du 07.07.1993 (état 01.09.2025)
 
 Le Conseil d'Etat du canton du Valais
 
+vu les articles 2 et 57 alinéa 1 de la Constitution cantonale;
+
 vu les articles 8 alinéa 4, 11 alinéa 2, 18 alinéa 3 et 20 de la loi sur les rapports entre les Eglises et l'Etat dans le canton du Valais du 13 novembre 1991 (LREE);
 
-vu les articles 2 et 53 chiffres 2 et 8 de la Constitution cantonale;
+sur la proposition du département en charge des institutions, \*
 
-sur la proposition du Département de l'intérieur,
-
-arrête:
+ordonne:
 
 # 1 Dispositions générales
 
@@ -143,7 +143,7 @@ arrête:
 
 ###### Art. 21 Registre des adhérents
 
-<sup>1</sup> La commission cantonale de protection des données établit à l'intention des communes des directives-types concernant les mesures de sécurité à prendre quant à la protection des données liées à l'appartenance religieuse.
+<sup>1</sup> Le préposé à la protection des données et à la transparence établit à l'intention des communes des documents-types concernant les mesures de sécurité à prendre quant à la protection des données liées à l'appartenance religieuse. \*
 
 # 3 Rapports entre les Eglises et l'Etat sur le plan cantonal
 
@@ -224,12 +224,15 @@ RCV RO/AGS 1993 f 180 | d 186
 | 30.11.2016 | 01.01.2017 | Art. 24 al. 3 | modifié | BO/Abl. 50/2016 |
 | 30.11.2016 | 01.01.2017 | Art. 27 al. 1 | modifié | BO/Abl. 50/2016 |
 | 30.11.2016 | 01.01.2017 | Art. 28 al. 1 | modifié | BO/Abl. 50/2016 |
+| 27.08.2025 | 01.09.2025 | Préambule | modifié | RO/AGS 2025-084 |
+| 27.08.2025 | 01.09.2025 | Art. 21 al. 1 | modifié | RO/AGS 2025-084 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 07.07.1993 | 01.08.1993 | première version | RO/AGS 1993 f 180 \| d 186 |
+| Préambule | 27.08.2025 | 01.09.2025 | modifié | RO/AGS 2025-084 |
 | Art. 1 al. 1 | 30.11.2016 | 01.01.2017 | modifié | BO/Abl. 50/2016 |
 | Art. 1 al. 2 | 30.11.2016 | 01.01.2017 | abrogé | BO/Abl. 50/2016 |
 | Art. 3 al. 1 | 30.11.2016 | 01.01.2017 | modifié | BO/Abl. 50/2016 |
@@ -246,6 +249,7 @@ RCV RO/AGS 1993 f 180 | d 186
 | Art. 12 al. 1 | 30.11.2016 | 01.01.2017 | modifié | BO/Abl. 50/2016 |
 | Art. 13 al. 1 | 30.11.2016 | 01.01.2017 | modifié | BO/Abl. 50/2016 |
 | Art. 16 al. 1 | 30.11.2016 | 01.01.2017 | modifié | BO/Abl. 50/2016 |
+| Art. 21 al. 1 | 27.08.2025 | 01.09.2025 | modifié | RO/AGS 2025-084 |
 | Art. 24 al. 1 | 30.11.2016 | 01.01.2017 | modifié | BO/Abl. 50/2016 |
 | Art. 24 al. 2 | 30.11.2016 | 01.01.2017 | modifié | BO/Abl. 50/2016 |
 | Art. 24 al. 3 | 30.11.2016 | 01.01.2017 | modifié | BO/Abl. 50/2016 |
