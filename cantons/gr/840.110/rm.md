@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "840.110"
 title: "Verordnung zum Brandschutzgesetz"
 lang: "rm"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/245131/rm"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255421/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9825"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart la protecziun cunter
 incendis
-dals 26-10-2010 (versiun dals 01-05-2023)
+dals 26-10-2010 (versiun dals 01-09-2025)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1),
 relaschada da la regenza ils 26 d'october 2010
@@ -953,9 +953,12 @@ Agiunta 2
 Agiunta 3
 
 04-04-2023
+12-08-2025
 
 01-05-2023
+01-09-2025
 
+Agiunta 3
 Agiunta 3
 
 Modificaziun
@@ -967,6 +970,7 @@ midada dal cuntegn
 midada dal num e dal
 cuntegn
 midada dal cuntegn
+midada dal cuntegn
 
 Publicaziun en la CUL
 2017-012
@@ -975,6 +979,7 @@ Publicaziun en la CUL
 2017-012
 2017-012
 2023-005
+2025-043
 
 13
 
@@ -1323,10 +1328,13 @@ Agiunta 3
 01-02-2017
 
 Agiunta 3
+Agiunta 3
 
 04-04-2023
+12-08-2025
 
 01-05-2023
+01-09-2025
 
 Modificaziun
 integraziun
@@ -1337,6 +1345,7 @@ midada dal cuntegn
 midada dal num e dal
 cuntegn
 midada dal cuntegn
+midada dal cuntegn
 
 Publicaziun en la CUL
 2017-012
@@ -1345,6 +1354,7 @@ Publicaziun en la CUL
 2017-012
 2017-012
 2023-005
+2025-043
 
 15
 
@@ -1509,7 +1519,7 @@ persunas.
 840.110-A3
 
 Agiunta 3: Art. 12 al. 4 Fatgs da spazzachamin
-(Versiun dal 1. da matg 2023)
+(Versiun dal 1. da settember 2025)
 
 1.
 
@@ -1518,10 +1528,9 @@ Taxa da basa
 1 La taxa da basa importa 17 minutas. Ella dastga vegnir messa a quint da princip
 
 mo ina giada per edifizi respectivamain per stgaudament.
-edifizis, en ils quals singuls manaschis u singulas abitaziuns han agens
+2 Per edifizis, en ils quals singuls manaschis u singulas abitaziuns han agens
 stgaudaments che vegnan nettegiads en il medem pass da lavur, importa la taxa da
 basa 5 minutas per manaschi u per abitaziun, almain dentant 17 minutas per edifizi.
-2 Per
 
 2.
 
@@ -1748,7 +1757,6 @@ Bischens da colliaziun pli lungs vegnan mess a quint tenor la posiziun 2.8.4. Ta
 ils stgaudaments centrals spezials (cifra 2.2) e tar fuclars singuls (cifras 2.3–2.7)
 vegnan mess a quint separadamain la controlla ed il nettegiament dal chamin e dals
 bischens da colliaziun d'ina lunghezza da passa 1 m.
-
 3
 
 840.110-A3
@@ -1815,7 +1823,7 @@ effectiv e tenor la taxa da basa.
 Tariffa d'indemnisaziun
 
 La tariffa d'indemnisaziun per la maistra u il maister e per la lavurera u il lavurer
-importa 1.40 francs per minuta exclusiv la taglia sin la plivalur.
+importa 1.45 francs per minuta exclusiv la taglia sin la plivalur.
 
 4.
 

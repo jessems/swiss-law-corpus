@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "840.110"
 title: "Verordnung zum Brandschutzgesetz"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/245131/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9825"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 840.110
 
 Verordnung zum Brandschutzgesetz
-Vom 26. Oktober 2010 (Stand 1. Mai 2023)
+Vom 26. Oktober 2010 (Stand 1. September 2025)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
@@ -867,9 +867,12 @@ Anhang 2
 Anhang 3
 
 04.04.2023
+12.08.2025
 
 01.05.2023
+01.09.2025
 
+Anhang 3
 Anhang 3
 
 Änderung
@@ -879,6 +882,7 @@ Name und Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2017-012
@@ -887,6 +891,7 @@ AGS Fundstelle
 2017-012
 2017-012
 2023-005
+2025-043
 
 13
 
@@ -1235,10 +1240,13 @@ Anhang 3
 01.02.2017
 
 Anhang 3
+Anhang 3
 
 04.04.2023
+12.08.2025
 
 01.05.2023
+01.09.2025
 
 Änderung
 eingefügt
@@ -1246,6 +1254,7 @@ Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
@@ -1255,6 +1264,7 @@ AGS Fundstelle
 2017-012
 2017-012
 2023-005
+2025-043
 
 15
 
@@ -1385,7 +1395,7 @@ Verwaltung an Dritte erhoben.
 840.110-A3
 
 Anhang 3: Art. 12 Abs. 4 Kaminfegerwesen
-(Stand 1. Mai 2023)
+(Stand 1. September 2025)
 
 1.
 
@@ -1394,6 +1404,7 @@ Grundtaxe
 1 Die Grundtaxe beträgt 17 Minuten. Sie darf grundsätzlich nur einmal pro Gebäude
 
 beziehungsweise pro Feuerungsanlage verrechnet werden.
+
 2 Bei Gebäuden, in denen einzelne Betriebe oder Wohnungen über eigene Feue-
 
 rungsanlagen verfügen, die im gleichen Arbeitsgang gereinigt werden, beträgt die
@@ -1556,14 +1567,13 @@ LOCHHERDE
 
 Grundansatz inkl. 3 Kochlöcher
 Zuschlag für jedes weitere (als ein Kochloch gelten auch
-Bratöfen, aushebbare und eingeKochloch
-baute Schiffe und Kochplatten)
+Kochloch
+Bratöfen, aushebbare und eingebaute Schiffe und Kochplatten)
 Zuschlag für Warmwasserund Boilereinbauten
 
 2.5.
 
 4 Minuten
-
 4 Minuten
 
 PLATTENHERDE
@@ -1671,7 +1681,7 @@ Zeitaufwand und Grundtaxe abzurechnen.
 Entschädigungsansatz
 
 Der Entschädigungsansatz für Meister und Geselle beträgt exklusiv Mehrwertsteuer
-1.40 Franken pro Minute.
+1.45 Franken pro Minute.
 
 4.
 
