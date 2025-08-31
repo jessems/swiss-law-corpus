@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "840.110"
 title: "Verordnung zum Brandschutzgesetz"
 lang: "it"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/245131/it"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255421/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9825"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 840.110
 
 Ordinanza relativa alla legge sulla protezione antincendio
-del 26 ottobre 2010 (stato 1 maggio 2023)
+del 26 ottobre 2010 (stato 1 settembre 2025)
 
 emanata dal Governo il 26 ottobre 2010
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -877,9 +877,12 @@ Allegato 2
 Allegato 3
 
 04.04.2023
+12.08.2025
 
 01.05.2023
+01.09.2025
 
+Allegato 3
 Allegato 3
 
 Cambiamento
@@ -889,6 +892,7 @@ nome e contenuto modificati
 contenuto modificato
 nome e contenuto modificati
 contenuto modificato
+contenuto modificato
 
 Rimando AGS
 2017-012
@@ -897,6 +901,7 @@ Rimando AGS
 2017-012
 2017-012
 2023-005
+2025-043
 
 13
 
@@ -1245,10 +1250,13 @@ Allegato 3
 01.02.2017
 
 Allegato 3
+Allegato 3
 
 04.04.2023
+12.08.2025
 
 01.05.2023
+01.09.2025
 
 Cambiamento
 introduzione
@@ -1256,6 +1264,7 @@ contenuto modificato
 nome e contenuto modificati
 contenuto modificato
 nome e contenuto modificati
+contenuto modificato
 contenuto modificato
 
 Rimando AGS
@@ -1265,6 +1274,7 @@ Rimando AGS
 2017-012
 2017-012
 2023-005
+2025-043
 
 15
 
@@ -1424,7 +1434,7 @@ compensazione per prestazioni dell'Amministrazione cantonale a favore di terzi.
 840.110-A3
 
 Allegato 3: art. 12 cpv. 4 settore degli spazzacamini
-(Stato 1° maggio 2023)
+(stato 1° settembre 2025)
 
 1.
 
@@ -1433,9 +1443,7 @@ Tassa base
 1 La tassa base ammonta a 17 minuti. Di principio essa può essere calcolata una
 
 volta sola per edificio o per impianto di combustione.
-2 Per edifici nei quali singoli esercizi o appartamenti dispongono di impianti di com-
-
-bustione propri che possono essere puliti nello stesso ciclo di lavoro, la tassa base
+2 Per edifici nei quali singoli esercizi o appartamenti dispongono di impianti di combustione propri che possono essere puliti nello stesso ciclo di lavoro, la tassa base
 ammonta a 5 minuti per esercizio o appartamento, tuttavia almeno a 17 minuti per
 edificio.
 
@@ -1572,7 +1580,6 @@ cottura
 45 minuti
 55 minuti
 4 minuti
-
 4 minuti
 
 2.3.
@@ -1607,7 +1614,6 @@ supplemento per scaldacqua e boiler incorporati
 
 10 minuti
 4 minuti
-
 4 minuti
 
 FORNELLI A PIASTRE
@@ -1641,7 +1647,7 @@ ventilatore per l'aria di combustione
 2.7.
 CAMINETTI, AFFUMICATOI, CUCINE A FUMO E
 IMPIANTI SIMILI
-secondo dispendio
+a seconda dell'onere
 
 3
 
@@ -1660,7 +1666,7 @@ fino a 9,00 m di lunghezza
 9,01-15,00 m di lunghezza
 15,01 m e oltre
 2.8.2 camini praticabili
-camini la cui pulizia deve essere effettuata dall'interno
+camini praticabili all'interno per la pulizia
 2.8.3 pulizia a fuoco
 2.8.4 collegamenti
 1,00 m-5,00 m di lunghezza
@@ -1671,11 +1677,10 @@ camini la cui pulizia deve essere effettuata dall'interno
 
 LAVORI DI CONTROLLO
 
-secondo dispendio
+a seconda dell'onere
 
 4
 
-secondo dispendio
 6 minuti
 10 minuti
 secondo dispendio
@@ -1689,6 +1694,7 @@ artigianali, industriali e simili
 
 2.11.
 
+secondo dispendio
 secondo dispendio
 
 IMPIANTI DI COMBUSTIONE A GAS
@@ -1716,7 +1722,7 @@ base.
 
 Aliquota d'indennizzo
 
-L'aliquota d'indennizzo di maestro e operaio ammonta a 1.40 franchi al minuto, IVA
+L'aliquota d'indennizzo di maestro e operaio ammonta a 1.45 franchi al minuto, IVA
 esclusa.
 
 4.
