@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.11"
 title: "Kantonale Jagdverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/922.11-119.html"
+version: "2025-09-01"
+source: "https://zh.odat.ch/cc/922.11-130.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22743"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -234,7 +234,7 @@ Entscheide der Prüfungskommission können mit Rekurs bei der Baudirektion angef
 
 # F. Jagdplanung und Jagdbetrieb
 
-###### § 27 Jagdbare Arten und Jagdzeiten
+###### § 27[^4] Jagdbare Arten und Jagdzeiten
 
 <sup>1</sup> Als jagdbare Arten während folgender Jagdzeiten gelten:
 
@@ -246,16 +246,18 @@ Entscheide der Prüfungskommission können mit Rekurs bei der Baudirektion angef
 - f. Gämse: 2. August – 31. Dezember gemäss Weisung des ALN,
 - g. Fuchs: 16. Juni – Ende Februar,
 - h. Dachs: 16. Juni – 15. Januar,
-- i. Steinmarder: 1. September – 15. Februar
+- i. Steinmarder: 1. September – 15. Februar,
 - j. Stockente und Kormoran: 1. September – 31. Januar,
-- k. Rabenkrähe, Saat- und Nebelkrähe, Ringel-, Türkentaube, Elster und Eichelhäher: 2. August – 15. Februar,
-- l. andere nicht einheimische Wildtiere gemäss Anhang 1 und 2 der Jagdverordnung vom 29. Februar 1988[^4], verwilderte Hauskatze und verwilderte Haustaube: ganzjährig.
+- k. Rabenkrähe, Saatkrähe, Nebelkrähe und Ringeltaube: 2. August – 15. Februar,
+- l. andere nicht einheimische Wildtiere gemäss Anhang 1 und 2 der Jagdverordnung vom 29. Februar 1988[^5], verwilderte Hauskatze und verwilderte Haustaube: ganzjährig.
 
 <sup>2</sup> Laktierende, führende Bachen sind geschützt. Das ALN entscheidet über den ganzjährigen Abschuss von Wildschweinen, die jünger als zweijährig sind und sich ausserhalb des Waldes aufhalten.
 
 <sup>3</sup> Für Rabenkrähen, die in Schwärmen auftreten, gilt auf schadengefährdeten landwirtschaftlichen Kulturen keine Schonzeit.
 
-<sup>4</sup> In Fällen gemäss § 12 Abs. 4 lit. e JG kann das ALN die Jagdzeiten ändern.
+<sup>4</sup> In Auengebieten, Hoch- und Flachmooren sowie Amphibienlaichgebieten von nationaler Bedeutung und in Feuchtgebieten von überkommunaler Bedeutung ist die Bejagung von Wasservögeln vorbehältlich Massnahmen gemäss § 12 Abs. 4 lit. e JG nicht gestattet.
+
+<sup>5</sup> In Fällen gemäss § 12 Abs. 4 lit. e JG kann das ALN die Jagdzeiten ändern.
 
 ###### § 28 Zeitliche Einschränkungen
 
@@ -265,7 +267,7 @@ Entscheide der Prüfungskommission können mit Rekurs bei der Baudirektion angef
 
 <sup>3</sup> An Sonntagen ist nur die Einzeljagd gestattet. Sie ist innerhalb der Vorgaben von Abs. 1 und 2 bis zwei Stunden nach dem kalendarischen Sonnenaufgang am Morgen und ab zwei Stunden vor dem kalendarischen Sonnenuntergang am Abend erlaubt.
 
-<sup>4</sup> An öffentlichen Ruhetagen und hohen Feiertagen gemäss § 1 Abs. 1 lit. b und Abs. 2 des Ruhetags- und Ladenöffnungsgesetzes vom 26. Juni 2000[^5] ist die Jagd untersagt.
+<sup>4</sup> An öffentlichen Ruhetagen und hohen Feiertagen gemäss § 1 Abs. 1 lit. b und Abs. 2 des Ruhetags- und Ladenöffnungsgesetzes vom 26. Juni 2000[^6] ist die Jagd untersagt.
 
 ###### § 29 Jagdmethoden – a. Allgemeines
 
@@ -357,7 +359,7 @@ Die Falknerei darf ausüben, wer
 
 <sup>2</sup> Die 500-m-Schweissprüfung muss zwischen dem vierten und sechsten Lebensjahr des Hundes durch das Nachsuchegespann einmal wiederholt und bestanden werden. Für Nachsuchen auf Schwarzwild muss zudem ein Nachweis in einem Schwarzwildgewöhnungsgatter bestanden werden.
 
-<sup>3</sup> Das ALN stellt für Gespanne gemäss Abs. 1 lit. d den Nachweis zur Befreiung der Abgabe gemäss § 25 lit. c des Hundegesetzes vom 14. April 2008[^6] aus. Es kann bei begründetem Zweifel an der Einsatztauglichkeit eines Nachsuchegespanns eine Wiederholungsprüfung anordnen.
+<sup>3</sup> Das ALN stellt für Gespanne gemäss Abs. 1 lit. d den Nachweis zur Befreiung der Abgabe gemäss § 25 lit. c des Hundegesetzes vom 14. April 2008[^7] aus. Es kann bei begründetem Zweifel an der Einsatztauglichkeit eines Nachsuchegespanns eine Wiederholungsprüfung anordnen.
 
 <sup>4</sup> Es entscheidet über die Anerkennung von Ausbildungen und Prüfungen gemäss Abs. 1.
 
@@ -602,7 +604,7 @@ Sind Nutztiere durch Grossraubtiere gefährdet, können für Schutzmassnahmen Be
 
 <sup>2</sup> Der Schadenersatz entfällt oder wird herabgesetzt, wenn die Geschädigten
 
-- a. beitragsberechtigte Wildschadenverhütungsmassnahmen gemäss § 58 und gemäss § 13 a der Kantonalen Waldverordnung vom 28. Oktober 1998[^7] trotz einer vorhersehbaren Gefährdung der geschädigten Fläche nicht ausgeführt haben,
+- a. beitragsberechtigte Wildschadenverhütungsmassnahmen gemäss § 58 und gemäss § 13 a der Kantonalen Waldverordnung vom 28. Oktober 1998[^8] trotz einer vorhersehbaren Gefährdung der geschädigten Fläche nicht ausgeführt haben,
 - b. Wildschadenverhütungsmassnahmen, an die Beiträge ausgerichtet wurden, nicht ordnungsgemäss kontrolliert und unterhalten haben,
 - c. zumutbare Massnahmen der Jagdgesellschaft nicht zugelassen haben,
 - d. nach Feststellung eines Schadens die Jagdgesellschaft nicht sofort darauf aufmerksam gemacht oder selbst zumutbare Vorkehrungen zur künftigen Verhütung getroffen haben, wenn der Schaden dadurch eine wesentliche Vergrösserung erfahren hat.
@@ -643,7 +645,7 @@ Sind Nutztiere durch Grossraubtiere gefährdet, können für Schutzmassnahmen Be
 
 <sup>1</sup> Wer vorsätzlich
 
-- a. mit einer qualifizierten Atemalkohol- und Blutalkoholkonzentration oder unter Drogen oder Arzneimitteleinfluss gemäss Strassenverkehrsgesetz vom 19. Dezember 1958[^8] die Jagd ausübt, wird mit Busse bis Fr. 2000 bestraft,
+- a. mit einer qualifizierten Atemalkohol- und Blutalkoholkonzentration oder unter Drogen oder Arzneimitteleinfluss gemäss Strassenverkehrsgesetz vom 19. Dezember 1958[^9] die Jagd ausübt, wird mit Busse bis Fr. 2000 bestraft,
 - b. ohne Einwilligung der Besitzerin oder des Besitzers in den in § 14 Abs. 2 JG bezeichneten Gebieten die Jagd ausübt, wird mit Busse bis Fr. 2000 bestraft,
 - c. gegen die Pflicht zur Nachsuche gemäss § 15 JG verstösst, wird mit Busse bis Fr. 10 000 bestraft,
 - d. gegen Anordnungen zum Verhalten in Wildschongebieten gemäss § 19 Abs. 1 und 2 JG verstösst, wird mit Busse bis Fr. 1000 bestraft,
@@ -680,8 +682,9 @@ Sind Nutztiere durch Grossraubtiere gefährdet, können für Schutzmassnahmen Be
 [^1]: OS 77, 613; Begründung siehe ABl 2022-11-04. Vom Bund am 28. November 2022 genehmigt.
 [^2]: Inkrafttreten: 1. Januar 2023.
 [^3]: LS 922.1.
-[^4]: SR 922.01.
-[^5]: LS 822.4.
-[^6]: LS 554.5.
-[^7]: LS 921.11.
-[^8]: SR 741.01.
+[^4]: Fassung gemäss RRB vom 18. Juni 2025 (OS 80, 206; ABl 2025-06-27). In Kraft seit 1. September 2025.
+[^5]: SR 922.01.
+[^6]: LS 822.4.
+[^7]: LS 554.5.
+[^8]: LS 921.11.
+[^9]: SR 741.01.
