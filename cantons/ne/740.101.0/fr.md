@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.101.0"
 title: "Règlement d’exécution de la loi sur l’approvisionnement en électricité"
 lang: "fr"
-version: "2022-09-15"
-source: "https://www.lexfind.ch/tolv/222649/fr"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12506"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’exécution de la loi sur l’approvisionnement en électricité
 (RELAEL)
 
 État au
-15 septembre 2022
+1er septembre 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'approvisionnement en électricité (LApEI), du 23 mars
@@ -358,24 +358,29 @@ consommateurs conventionnés de l’une, de l’autre ou des deux redevances.
 
 Le Conseil communal est compétent pour le surplus.
 
+Le service publie, avec l'appui de l’office des communes et gestion fiduciaire7),
+un modèle de règlement communal sur la distribution de l'électricité. Il adopte
 3
 
-Le service publie, avec l'appui du service des communes, un modèle de
-règlement communal sur la distribution de l'électricité. Il adopte au besoin les
-directives nécessaires à la mise en œuvre de la loi sur l'approvisionnement en
-électricité.
-
 6)
+7)
 
 RSN 152.130
+En application de l’A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), le service des communes devient l’office
+des communes et gestion fiduciaire au sein du service financier (DFFI), à compter du 1 er
+septembre 2025
 
 5
 
 740.101.0
+au besoin les directives nécessaires à la mise en œuvre de la loi sur
+l'approvisionnement en électricité.
+
 Dispositions
 transitoires
 
-Art. 237) 1Pour l'année 2018, l'exonération
+Art. 238) 1Pour l'année 2018, l'exonération
 consommateurs conventionnés débute au plus tôt :
 
 des
@@ -415,7 +420,7 @@ la différence à réduire.
 Abrogation
 
 Art. 24 L’arrêté d'application de la loi sur l'approvisionnement en énergie
-électrique (ALAEE), du 27 octobre 20048), est abrogé.
+électrique (ALAEE), du 27 octobre 20049), est abrogé.
 
 Entrée en vigueur
 
@@ -430,8 +435,8 @@ Le présent règlement entre en vigueur le 1er janvier 2018.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
 8)
+9)
 
 6
 
