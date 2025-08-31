@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "672.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/245902/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255426/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14094"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur eidgenössischen
 Umweltschutzgesetzgebung
-vom 13. Dezember 2011 (Stand 1. Oktober 2024)
+vom 13. Dezember 2011 (Stand 1. September 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -388,71 +388,81 @@ Technik sicherstellt.
 
 Das Amt für Umwelt stellt ein Musterbetriebsreglement zur Verfügung.*
 
+Art. 26a*
+
+Bewilligung für die Ausfuhr von unverschmutztem Aushub- und Ausbruchmaterial
+
+Das Amt für Umwelt erteilt die Bewilligung für die Ausfuhr von unverschmutztem Aushub- und Ausbruchmaterial aus dem Kanton St.Gallen ins grenznahe
+Ausland. Art. 15–21 der eidgenössischen Verordnung über den Verkehr mit Abfällen vom 22. Juni 20058 werden sachgemäss angewendet.
+1
+
 VI. Schlussbestimmungen
 Art. 27
 
-8
+9
 
 Art. 28
 
-9
+10
 
+7
+8
+9
+10
+
+(6.)
+
+Art. 48 und 66 EG-USG, sGS 672.1.
+SR 814.610.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+7
+
+672.11
 Art. 29
 
-10
+11
 
 Art. 30
 
 Aufhebung bisherigen Rechts
 
-(6.)
-
 Aufgehoben wird:
-a) der Regierungsbeschluss zum Grossratsbeschluss über die Umweltverträglichkeitsprüfung vom 12. März 1996;11
-1
-
-7
-8
-9
-10
-11
-
-Art. 48 und 66 EG-USG, sGS 672.1.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 42–127 (sGS 672.11).
-
-7
-
-672.11
+a) der Regierungsbeschluss zum Grossratsbeschluss über die Umweltverträglichkeitsprüfung vom 12. März 1996;12
 b) der Regierungsratsbeschluss über die Bezeichnung der zuständigen Stelle des
-Staates für den Vollzug des Grossratsbeschlusses über Luftreinhaltemassnahmen vom 20. Januar 1987;12
-c) der Regierungsratsbeschluss zum Grossratsbeschluss über Luftreinhaltemassnahmen vom 17. Mai 1994;13
+Staates für den Vollzug des Grossratsbeschlusses über Luftreinhaltemassnahmen vom 20. Januar 1987;13
+c) der Regierungsratsbeschluss zum Grossratsbeschluss über Luftreinhaltemassnahmen vom 17. Mai 1994;14
 d) der Regierungsratsbeschluss über die Bezeichnung der zuständigen Stellen des
 Staates für den Vollzug der eidgenössischen Lärmschutz-Verordnung vom
-13. November 1990;14
+13. November 1990;15
 e) der Regierungsratsbeschluss zum Grossratsbeschluss über den Lärmschutz
-vom 17. Mai 1994;15
+vom 17. Mai 1994;16
 f) der Regierungsbeschluss über umweltgefährdende Stoffe und Anlagen vom
-3. Oktober 1989;16
-g) der Regierungsbeschluss über Sonder- und Giftabfälle für regionale Sammelstellen vom 16. November 1999.17
+3. Oktober 1989;17
+g) der Regierungsbeschluss über Sonder- und Giftabfälle für regionale Sammelstellen vom 16. November 1999.18
+1
+
 Art. 31
 1
 
 Dieser Erlass wird ab 1. Januar 2012 angewendet.
 
+11
 12
 13
 14
 15
 16
 17
+18
 
 8
 
 Vollzugsbeginn
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 42–127 (sGS 672.11).
 nGS 42–128 (sGS 672.33).
 nGS 29–39 (sGS 672.351).
 nGS 43–26 (sGS 672.431).
@@ -494,6 +504,7 @@ Art. 22, Abs. 2
 Art. 23, Abs. 1
 Art. 24
 Art. 26, Abs. 3
+Art. 26a
 Anhang 1
 Anhang 1
 Anhang 2
@@ -529,6 +540,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 Inhalt geändert
 Name und Inhalt geändert
 eingefügt
@@ -634,6 +646,7 @@ Vollzugsbeginn
 2020-044
 2020-044
 2020-044
+2025-024
 2017-041
 2020-044
 
@@ -642,6 +655,7 @@ Vollzugsbeginn
 26.05.2020
 26.05.2020
 26.05.2020
+12.08.2025
 16.05.2017
 26.05.2020
 
@@ -650,6 +664,7 @@ Vollzugsbeginn
 01.06.2020
 01.06.2020
 01.06.2020
+01.09.2025
 01.07.2017
 01.06.2020
 
@@ -770,6 +785,7 @@ Anhang 1
 29.06.2021
 29.06.2021
 27.08.2024
+12.08.2025
 
 01.10.2021
 01.10.2021
@@ -779,6 +795,7 @@ Anhang 1
 01.10.2021
 01.10.2021
 01.10.2024
+01.09.2025
 
 Art. 14, Abs. 1
 Art. 15, Abs. 1
@@ -788,6 +805,7 @@ Art. 18, Abs. 1
 Art. 19, Abs. 1
 Art. 20, Abs. 1
 Art. 5, Abs. 1
+Art. 26a
 
 10
 
@@ -825,6 +843,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 47–22
@@ -860,6 +879,7 @@ nGS-Fundstelle
 2021-066
 2021-066
 2024-031
+2025-024
 
 672.11
 Anhang 1
