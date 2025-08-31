@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2025-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4365/show_as_json"
+version: "2025-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Luzerner Polizei \*
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.01.2025)
+vom 06.04.2004 (Stand 01.09.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -185,7 +185,7 @@ beschliesst:
 - b. Kriminalpolizei,
 - c. \* Sicherheits- und Verkehrspolizei,
 - d. \* Kommandoabteilung,
-- e. \* Finanzen und Controlling,
+- e. \* …
 - f. \* Human Resources Management,
 - g. \* Planung und Einsatz,
 - h. \* Verwaltungspolizei.
@@ -227,9 +227,9 @@ beschliesst:
   -  Dagmersellen: Dagmersellen, Altishofen
   -  Reiden: Reiden, Wikon
 - g. Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
-  -  Willisau: Willisau, Altbüron, Fischbach, Grossdietwil, Hergiswil, Luthern, Menznau, Ufhusen, Zell
+  -  Willisau: Willisau, Alberswil, Altbüron, Egolzwil, Ettiswil, Fischbach, Grossdietwil, Hergiswil, Luthern, Menznau, Nebikon, Schötz, Ufhusen, Wauwil, Zell
   -  Pfaffnau: Pfaffnau, Roggliswil
-  -  Schötz: Schötz, Alberswil, Egolzwil, Ettiswil, Nebikon, Wauwil
+  -  …
   -  …
   -  Ruswil: Ruswil, Buttisholz, Grosswangen
   -  Wolhusen: Wolhusen, Werthenstein
@@ -361,6 +361,7 @@ G 2004 293
 | § 8 Abs. 1, d. | 25.04.2023 | 01.07.2023 | geändert | G 2023-040 |
 | § 8 Abs. 1, e. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 8 Abs. 1, e. | 25.04.2023 | 01.07.2023 | geändert | G 2023-040 |
+| § 8 Abs. 1, e. | 18.08.2025 | 01.09.2025 | aufgehoben | G 2025-066 |
 | § 8 Abs. 1, f. | 14.03.2017 | 01.05.2017 | eingefügt | G 2017-050 |
 | § 8 Abs. 1, f. | 27.11.2018 | 01.01.2019 | geändert | G 2018-097 |
 | § 8 Abs. 1, g. | 27.11.2018 | 01.01.2019 | eingefügt | G 2018-097 |
@@ -387,8 +388,10 @@ G 2004 293
 | § 9 Abs. 1, f., 6. | 09.12.2008 | 01.01.2009 | geändert | G 2008 476 |
 | § 9 Abs. 1, g., 1. | 09.12.2020 | 01.01.2021 | geändert | G 2020-099 |
 | § 9 Abs. 1, g., 1. | 25.04.2023 | 01.07.2023 | geändert | G 2023-040 |
+| § 9 Abs. 1, g., 1. | 18.08.2025 | 01.09.2025 | geändert | G 2025-066 |
 | § 9 Abs. 1, g., 3. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
 | § 9 Abs. 1, g., 3. | 20.08.2019 | 01.01.2020 | geändert | G 2019-036 |
+| § 9 Abs. 1, g., 3. | 18.08.2025 | 01.09.2025 | aufgehoben | G 2025-066 |
 | § 9 Abs. 1, g., 4. | 25.04.2023 | 01.07.2023 | aufgehoben | G 2023-040 |
 | § 9 Abs. 1, g., 6. | 13.12.2005 | 01.01.2006 | geändert | G 2005 501 |
 | § 9 Abs. 1, h., 1. | 25.04.2023 | 01.09.2023 | geändert | G 2023-040 |
@@ -477,6 +480,9 @@ G 2004 293
 | 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 2. | aufgehoben | G 2023-040 |
 | 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 3. | aufgehoben | G 2023-040 |
 | 07.01.2025 | 01.01.2025 | § 9 Abs. 1, b., 4. | geändert | G 2025-002 |
+| 18.08.2025 | 01.09.2025 | § 8 Abs. 1, e. | aufgehoben | G 2025-066 |
+| 18.08.2025 | 01.09.2025 | § 9 Abs. 1, g., 1. | geändert | G 2025-066 |
+| 18.08.2025 | 01.09.2025 | § 9 Abs. 1, g., 3. | aufgehoben | G 2025-066 |
 
 [^1]: SRL Nr. 350
 [^2]: SRL Nr. 51
