@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.0"
 title: "Règlement général d'exécution de la loi sur les finances de l'Etat et des Communes"
 lang: "fr"
-version: "2024-12-11"
-source: "https://www.lexfind.ch/tolv/250236/fr"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12408"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ général d'exécution de la loi sur les finances de l'Etat et
 des Communes (RLFinEC)
 
 Etat au
-11 décembre 2024
+1er septembre 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances de l'Etat et des communes (LFinEC), du 24 juin 20141);
@@ -529,10 +529,10 @@ Lorsqu'il constate que, dans les deux mois qui suivent la fin du mandat, la
 démission ou la révocation de l'organe de révision, le Conseil général n'a pas
 désigné de nouvel organe, le service en charge de la surveillance financière des
 communes impartit un délai à la commune pour régulariser la situation. Passé
-ce délai, le service des communes désigne un organe de révision pour l'exercice
-annuel.
+ce délai, l’office des communes et gestion fiduciaire11) désigne un organe de
+révision pour l'exercice annuel.
 Transmission du
-Art. 2111) Une fois les comptes approuvés par le Conseil général, le Conseil
+Art. 2112) Une fois les comptes approuvés par le Conseil général, le Conseil
 rapport de révision
 communal communique au service en charge de la surveillance financière des
 des comptes de la
@@ -566,24 +566,28 @@ Le tableau des provisions comprend:
 
 a) une description du type de provision;
 b) une présentation de l’état de la provision en francs à la fin de l’année
-précédant l'exercice passé sous revue;
-c) une présentation de l’état de la provision en francs à la fin de l'exercice passé
 10)
+
+Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
+En application de l’A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), le service des communes devient l’office
+des communes et gestion fiduciaire au sein du service financier (DFFI), à compter du 1 er
+septembre 2025.
+12) Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
 11)
 
 8
 
-Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
-Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
-
 601.0
+précédant l'exercice passé sous revue;
+c) une présentation de l’état de la provision en francs à la fin de l'exercice passé
 sous revue;
 d) un commentaire sur le montant de la provision;
 e) la justification du maintien de la provision.
 Tableau des
 participations
 
-Art. 2412) 1Toutes les participations et toutes les parts sociales sont inscrites
+Art. 2413) 1Toutes les participations et toutes les parts sociales sont inscrites
 dans le tableau des participations.
 2
 
@@ -612,7 +616,7 @@ appliquées et, le cas échéant, le rapport de révision.
 Tableau des
 garanties
 
-Art. 2513) 1Toutes les activités entraînant à l’avenir un engagement des
+Art. 2514) 1Toutes les activités entraînant à l’avenir un engagement des
 collectivités publiques sont inscrites dans le tableau des garanties.
 2
 
@@ -632,15 +636,15 @@ a) le ou la bénéficiaire;
 b) le montant du crédit au 31 décembre;
 c) abrogée;
 d) la typologie du rapport juridique;
-e) abrogée;
-f) les prestations couvertes par la garantie;
-12)
 13)
+14)
 
 Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
 Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
 
 601.0
+e) abrogée;
+f) les prestations couvertes par la garantie;
 g) la rémunération de la collectivité en contrepartie de la garantie octroyée;
 h) lorsque la caution repose sur un crédit d’engagement, la date d’expiration de
 celui-ci.
@@ -653,7 +657,7 @@ comptes appliquées.
 Tableau des
 immobilisations
 
-Art. 2614) 1Le tableau des immobilisations indique la somme des valeurs
+Art. 2615) 1Le tableau des immobilisations indique la somme des valeurs
 comptables des biens d’investissement du patrimoine administratif et des
 placements du patrimoine financier, catégorisés par nature.
 2
@@ -678,11 +682,11 @@ Base de calcul
 pour l’équilibre
 financier
 
-Art. 2715) Pour le calcul de l’équilibre financier de l’Etat et des communes, les
+Art. 2716) Pour le calcul de l’équilibre financier de l’Etat et des communes, les
 indicateurs sont basés sur les comptes qui n’ont pas fait l’objet d’une
 consolidation au sens de l’article 49.
 
-Equilibre financier Art. 2816) 1Pour le calcul du degré minimal d'autofinancement au sens de
+Equilibre financier Art. 2817) 1Pour le calcul du degré minimal d'autofinancement au sens de
 et limite de
 l'article 30, alinéa 3, lettre b LFinEC, sont pris en compte les investissements
 l'endettement, Etat
@@ -699,23 +703,24 @@ dans le budget et les comptes présentés au législatif.
 Un investissement du patrimoine administratif n'entre pas dans le calcul du
 degré minimal d'autofinancement, s'il peut être démontré que les flux financiers
 nets qu'il entraîne seront positifs au terme de dix années d'exploitation.
+
+15)
+
+Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
+Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
+17) Teneur selon A du 4 novembre 2019 (FO 2019 N° 45) avec effet immédiat et A du 11 décembre
+2024 (FO 2024 N° 50) avec effet immédiat
+16)
+
+10
+
+601.0
 L'investissement figure néanmoins dans le budget et les comptes présentés au
 législatif.
 4
 
 Les flux financiers nets au sens de l'article 30, alinéa 4, lettre a LFinEC,
 respectivement de l'alinéa précédent, sont déterminés sur la base de la valeur
-14)
-
-Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
-Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
-16) Teneur selon A du 4 novembre 2019 (FO 2019 N° 45) avec effet immédiat et A du 11 décembre
-2024 (FO 2024 N° 50) avec effet immédiat
-15)
-
-10
-
-601.0
 actuelle nette (VAN), à savoir la comparaison entre les capitaux investis et les
 cash-flows actualisés à la date de la mise en service de l'objet. Ils comprennent:
 a) la somme des dépenses nettes relatives à l’investissement;
@@ -746,7 +751,7 @@ Investissement
 d’intérêt cantonal
 majeur
 
-Art. 28a17) Pour être reconnu d'intérêt cantonal majeur, un investissement doit,
+Art. 28a18) Pour être reconnu d'intérêt cantonal majeur, un investissement doit,
 outre l’importance propre que l’objet concerné doit revêtir, se monter à au moins
 20 millions de francs bruts.
 
@@ -774,24 +779,25 @@ crédit équivalente sur un poste du budget de fonctionnement ou
 d’investissement.
 2
 
+18)
+
+Introduit par A du 4 novembre 2019 (FO 2019 N° 45) avec effet immédiat
+
+601.0
 CHAPITRE 2
 Crédit d'engagement et crédit complémentaire
 Engagement
 financier ferme
 
-17)
-
-Introduit par A du 4 novembre 2019 (FO 2019 N° 45) avec effet immédiat
-
-601.0
-Art. 3118) Est considéré comme ferme, au sens des articles 37 et 38, lettre b
+Art. 3119) Est considéré comme ferme, au sens des articles 37 et 38, lettre b
 LFinEC, tout engagement financier qui découle d’un accord irrévocable fixant la
 quantité, le prix et l’échéance.
+
 Engagement du
 compte de
 résultats
 
-Art. 31a19) Seules font l'objet de crédits d'engagement à charge du compte de
+Art. 31a20) Seules font l'objet de crédits d'engagement à charge du compte de
 résultats, les dépenses pluriannuelles dépassant les limites de compétences de
 l'exécutif.
 
@@ -842,11 +848,8 @@ c) les incidences financières qu’il engendre, tant sur le plan global que des
 dépenses induites;
 d) l'indice de coût de référence pour les projets immobiliers ou de génie civil;
 e) les éventuelles promesses relatives aux subventionnements correspondants;
-f) les délais de réalisation et les échéances financières;
-g) le préavis du service des finances ou de l’administration qui en tient lieu;
-
-18)
 19)
+20)
 
 12
 
@@ -854,6 +857,8 @@ Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
 Introduit par A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
 
 601.0
+f) les délais de réalisation et les échéances financières;
+g) le préavis du service des finances ou de l’administration qui en tient lieu;
 h) le cas échéant, tout document utile à la prise de décision.
 3
 
@@ -908,7 +913,7 @@ comptes annuels.
 Dépassements de
 crédits, Etat
 
-Art. 3820) 1Pour les dépassements de crédits relevant du Conseil d'Etat, la
+Art. 3821) 1Pour les dépassements de crédits relevant du Conseil d'Etat, la
 limite de compétence se calcule en tenant compte de la somme de tous les
 dépassements autorisés ou sollicités pour le même crédit budgétaire.
 2
@@ -921,17 +926,17 @@ l'ensemble d'un exercice.
 
 En cas de divergences entre le département responsable et le département en
 charge des finances, le Conseil d'Etat décide.
+
+21)
+
+Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat
+
+601.0
 4
 
 Ne sont pas soumis à autorisation les dépassements portant sur des:
 
 a) indexations salariales (y. c. traitements subventionnés);
-
-20)
-
-Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat
-
-601.0
 b) charges sociales liées aux traitements;
 c) charges financières résultant de corrections de valeur (p. ex. disagio) ou de
 charges liées à la gestion de la dette;
@@ -952,7 +957,7 @@ Le département en charge des finances règle les modalités de mise en œuvre.
 Il peut fixer des dispositions particulières pour les entités GEM.
 6
 
-Expiration et report Art. 3921) 1Une réserve affectée au sens de l'article 47, alinéas 2 et 3, lettre a
+Expiration et report Art. 3922) 1Une réserve affectée au sens de l'article 47, alinéas 2 et 3, lettre a
 de crédits
 LFinEC ne peut être constituée qu'aux conditions suivantes:
 
@@ -981,10 +986,9 @@ l'exercice suivant.
 
 CHAPITRE 4
 Modes de financement spéciaux
-Art. 4022)
-
-21)
+Art. 4023)
 22)
+23)
 
 14
 
@@ -1047,7 +1051,7 @@ Etablissement du bilan, évaluation et amortissements
 Règles d'activation
 
 601.0
-Art. 4323) 1Les dépenses d'investissement définies à l'article 54, alinéa 2
+Art. 4324) 1Les dépenses d'investissement définies à l'article 54, alinéa 2
 LFinEC sont obligatoirement activées au bilan de la collectivité dès que leurs
 prix unitaires dépassent 10'000 francs.
 Les acquisitions de marchandises dont l’utilisation est différée dans le temps
@@ -1111,7 +1115,7 @@ d) frais de consortium si ces derniers sont facturés à part;
 e) frais d’acte de division et de vente;
 f) frais de courtage;
 g) contribution de plus-value perçue par le service de l'aménagement du
-23)
+24)
 
 16
 
@@ -1123,7 +1127,7 @@ territoire.
 Comptes de
 régularisation
 
-Art. 4424) 1Les actifs de régularisation du compte des investissements et du
+Art. 4425) 1Les actifs de régularisation du compte des investissements et du
 compte de résultats sont portés au bilan pour:
 a) des dépenses effectuées avant la date de clôture du bilan ou des charges qui
 doivent être imputées à la période comptable suivante, ou;
@@ -1149,7 +1153,7 @@ régularisés selon les mêmes règles.
 4
 
 Evaluation des
-Art. 4525) 1Les éléments du bilan suivants sont évalués à la valeur nominale:
+Art. 4526) 1Les éléments du bilan suivants sont évalués à la valeur nominale:
 capitaux de tiers et
 du patrimoine
 a) disponibilités et placements à court terme;
@@ -1181,8 +1185,8 @@ a) méthode de la valeur de rendement: la méthode consiste à calculer la valeu
 vénale par la capitalisation des loyers bruts en prenant en compte une
 espérance de rendement adaptée au risque;
 
-24)
 25)
+26)
 
 Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
 Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat et A du 11 décembre
@@ -1223,7 +1227,7 @@ réévaluation au minimum tous les 5 ans.
 10
 
 Evaluation et
-Art. 4626) 1Les biens du patrimoine administratif figurant à l'actif du bilan de la
+Art. 4627) 1Les biens du patrimoine administratif figurant à l'actif du bilan de la
 amortissements du collectivité sont amortis compte tenu de leur nature et de leur durée d'utilisation.
 patrimoine
 2
@@ -1268,7 +1272,7 @@ principalement louées à des tiers autres que des collectivités publiques sont
 évalués, par analogie, selon la disposition figurant à l'article 45, alinéa 4 du
 présent règlement. Lorsque la part des surfaces louées à des tiers autres que
 
-26)
+27)
 
 18
 
@@ -1295,7 +1299,7 @@ Comptabilisation
 des
 immobilisations
 
-Art. 4727) La comptabilité des immobilisations (patrimoine administratif et
+Art. 4728) La comptabilité des immobilisations (patrimoine administratif et
 financier) doit présenter en tout temps, par immobilisation, les données
 suivantes:
 a) Coûts d’acquisition ou de fabrication (coûts d’acquisition / de construction)
@@ -1318,13 +1322,13 @@ Généralités
 Périmètre de
 consolidation
 
-Art. 4828)
+Art. 4829)
 
 Principes et
 méthodes de
 consolidation
 
-Art. 4929) 1La consolidation consiste à rassembler les informations financières
+Art. 4930) 1La consolidation consiste à rassembler les informations financières
 de plusieurs entités juridiquement autonomes et de présenter ces informations
 comme si l'on était en présence d'une seule et unique entité.
 2
@@ -1343,12 +1347,12 @@ uniformisation et une harmonisation de l'information comptable.
 Les entités consolidées doivent respecter le principe de la valeur réelle en
 adoptant soit les normes de droit public (MCH2, IPSAS), soit les règles
 
-27)
+28)
 
 Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat
 Abrogé par A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
-29) Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
-28)
+30) Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
+29)
 
 601.0
 équivalentes de droit privé (Swiss Gaap RPC, IFRS) ou celles prescrites au
@@ -1469,7 +1473,7 @@ organisationnel et technique de la tenue des comptes des unités administratives
 Comptabilité des
 immobilisations
 
-Art. 5430) 1Les actifs (biens d'investissement du patrimoine financier et
+Art. 5431) 1Les actifs (biens d'investissement du patrimoine financier et
 administratif) qui sont utilisés sur plusieurs années sont inscrits dans la
 comptabilité des immobilisations.
 2
@@ -1478,7 +1482,7 @@ Les amortissements du patrimoine administratif qui entrent comme charge dans
 la comptabilité financière et comme coûts dans la comptabilité analytique sont
 calculés en application de la méthode linéaire.
 
-30)
+31)
 
 Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat et A du 11 décembre
 2024 (FO 2024 N° 50) avec effet immédiat
@@ -1557,7 +1561,7 @@ financière et
 indicateurs
 financiers
 
-Art. 5731) 1Le service de statistique est chargé de la publication de la statistique
+Art. 5732) 1Le service de statistique est chargé de la publication de la statistique
 financière de l'Etat et des communes, en collaboration avec les services
 concernés.
 La situation financière est présentée en priorité à l’aide des indicateurs
@@ -1603,7 +1607,7 @@ règlement dans un délai d'une année.
 Présentation des
 comptes
 
-Art. 5932) 1Le délai du 30 juin pour l'examen annuel des comptes par le législatif
+Art. 5933) 1Le délai du 30 juin pour l'examen annuel des comptes par le législatif
 au sens de l'article 23, alinéa 1 LFinEC s'applique à partir de l'année 2015 pour
 les comptes de l'exercice 2014.
 2
@@ -1619,18 +1623,18 @@ MCH2, mais au plus tard au terme de l'exercice 2018, l'organe de révision agré
 procède au minimum à un contrôle restreint des comptes et transmet son rapport
 à la commission financière en préambule à ses travaux.
 Amortissements
-31)
 32)
+33)
 
 Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
 Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat
 
 601.0
-Art. 6033) Dès le 1er janvier 2015, mais au plus tard jusqu'au 31 décembre 2017,
+Art. 6034) Dès le 1er janvier 2015, mais au plus tard jusqu'au 31 décembre 2017,
 peuvent encore s'appliquer les règles et taux d'amortissement en vigueur le 31
 décembre 2014.
 Retraitement au
-Art. 6134) 1Le retraitement du patrimoine financier lors du passage aux normes
+Art. 6135) 1Le retraitement du patrimoine financier lors du passage aux normes
 bilan du patrimoine du MCH2 s'effectue selon les règles et principes décrits à l'article 45 du présent
 financier
 
@@ -1645,7 +1649,7 @@ réévaluation du patrimoine financier".
 Abrogé.
 
 Retraitement au
-Art. 6235) 1Les biens immobiliers, créances et titres de participation au capital
+Art. 6236) 1Les biens immobiliers, créances et titres de participation au capital
 bilan du patrimoine d'entreprises ou de sociétés du patrimoine administratif font l'objet d'un
 administratif
 
@@ -1653,7 +1657,6 @@ retraitement lors du passage aux normes du MCH2, conformément à l'article 46
 du présent règlement. Les autres éléments du patrimoine administratif doivent
 faire l’objet d’un retraitement si cela est nécessaire au respect du principe de
 l’image fidèle défini à l’article 51 LFinEC.
-
 Au besoin, le retraitement peut être échelonné par catégories d’actifs sur une
 durée de deux exercices, mais au plus tard jusqu’au 31 décembre 2017. Les
 catégories d’actifs réévalués, les méthodes d’évaluation appliquées et les
@@ -1684,24 +1687,24 @@ comptes des
 entités à
 consolider
 
-Art. 6336)
+Art. 6337)
 
 Mise en œuvre
 différée des
 dispositions
 financières
 
-Art. 6437) 1Le département est compétent pour autoriser les communes à
+Art. 6438) 1Le département est compétent pour autoriser les communes à
 reporter au plus tard au 1er janvier 2018 la mise en œuvre de certaines
 
-33)
+34)
 
 Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat
 Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat
-35) Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
-36) Abrogé par A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
-37) Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat
-34)
+36) Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
+37) Abrogé par A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
+38) Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat
+35)
 
 24
 
@@ -1716,7 +1719,7 @@ Réserve en faveur
 du développement
 durable
 
-Art. 64a38) 1Pour faire l’objet d’un prélèvement à la réserve en faveur du
+Art. 64a39) 1Pour faire l’objet d’un prélèvement à la réserve en faveur du
 développement durable, au sens de l’article 82b LFinEC, les charges et
 dépenses doivent relever de la stratégie cantonale pour le développement
 durable, en portant notamment sur l’un des objets suivants:
@@ -1762,19 +1765,19 @@ en vigueur
 Les actes juridiques suivants sont abrogés:
 
 a) règlement sur les finances et la comptabilité des communes (RFC), du 18
-mai 199239);
+mai 199240);
 
-38)
 39)
+40)
 
 Introduit par A du 22 mai 2023 (FO 2023 N° 21) avec effet immédiat
 RLN XVI37
 
 601.0
 b) arrêté fixant provisoirement des conditions pour le calcul des subsides
-d'exploitation accordés par l'Etat, du 7 janvier 199440);
+d'exploitation accordés par l'Etat, du 7 janvier 199441);
 c) arrêté concernant le placement des disponibilités des fonds qui appartiennent
-à l'Etat ou qui sont gérés par l'Etat, du 13 janvier 200441);
+à l'Etat ou qui sont gérés par l'Etat, du 13 janvier 200442);
 d) arrêté du Conseil d'Etat autorisant la cheffe du DFAS à octroyer annuellement
 une garantie de l'Etat envers les banques concernées pour l'ouverture de
 comptes courants au nom des établissements spécialisés, du 12 décembre
@@ -1783,7 +1786,7 @@ Modification du
 droit en vigueur
 
 Art. 66 Le règlement d'exécution de la loi sur les subventions (RELSub), du 5
-février 200342), est modifié comme suit:
+février 200343), est modifié comme suit:
 Article 6 (conditions et charges)
 Alinéa 1
 d) d'autres conditions en termes de gestion.
@@ -1805,17 +1808,17 @@ Le présent règlement entre en vigueur le 1er janvier 2015.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-40)
+41)
 
 FO 1994 N° 3
 FO 2004 N° 5
-42) RSN 601.80
-41)
+43) RSN 601.80
+42)
 
 26
 
 601.0
-Annexe 143)
+Annexe 144)
 (art. 8 RLFinEC)
 A. Institutions de droit public relevant exclusivement de l'Etat ou d'une
 commune
@@ -1854,7 +1857,7 @@ Indicateur: le critère de résultat est évalué sur la base du cash-flow réal
 des 3 derniers exercices.
 Seuil: Cash-flow > 0
 
-43)
+44)
 
 Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat et A du 11 décembre
 2024 (FO 2024 N° 50) avec effet immédiat
@@ -1899,13 +1902,13 @@ Total du passif
 x 100
 
 601.0
-Annexe 244)
+Annexe 245)
 (art. 46 RLFinEC)
-Annexe 345)
+Annexe 346)
 (art. 56 RLFinEC)
 
-44)
 45)
+46)
 
 Abrogé par A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
 Abrogé par A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
@@ -1913,11 +1916,11 @@ Abrogé par A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
 29
 
 601.0
-Annexe 446)
+Annexe 447)
 (art. 45, 46, 61 et 62 RLFinEC)
 
 Méthodes applicables pour la réévaluation des biens des patrimoines
-administratifs et financiers47)
+administratifs et financiers48)
 Postes du bilan
 
 Valeur de reprise MCH2
@@ -1962,8 +1965,8 @@ créances (ajustée au cours de change pour les monnaies
 – autres
 étrangères)
 
-46)
 47)
+48)
 
 Teneur selon A du 11 décembre 2024 (FO 2024 N° 50) avec effet immédiat
 Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
@@ -2006,7 +2009,7 @@ Valeur nominale (ajustée au cours de change pour les
 monnaies étrangères)
 
 601.0
-Annexe 548)
+Annexe 549)
 FILTRE STATISTIQUE HODRICK-PRESCOTT
 Le filtre statistique au sens de l'article 6a, alinéa 1 est défini comme la solution pour τt du
 problème de minimisation suivant:
@@ -2015,7 +2018,7 @@ où τt correspond aux recettes tendancielles, yt correspond aux recettes effect
 au paramètre de lissage. (yt τt) correspond à l'élément cyclique de la série (recettes effectivesrecettes tendancielles). Le second terme de l'équation formalise la dynamique des recettes
 tendancielles.
 
-48)
+49)
 
 32
 
