@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.312"
 title: "Verordnung über die Finanzierung von Leistungen der Berufsbildung"
 lang: "de"
-version: "2024-08-01"
-source: "https://zh.odat.ch/cc/413.312-125.html"
+version: "2025-09-01"
+source: "https://zh.odat.ch/cc/413.312-130.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23086"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -108,6 +108,8 @@ Das Amt kann Subventionen bis zur vollen Höhe der ungedeckten anrechenbaren Auf
 
 <sup>2</sup> Massgebend ist die Anzahl Lernender mit stipendienrechtlichem Wohnsitz im Kanton Zürich während des Schuljahres. Im Übrigen richtet sich die Höhe der Pauschalen nach Anhang 3.
 
+<sup>3</sup> Die Pauschalen beruhen auf dem Landesindex der Konsumentenpreise, Stand April 2024. Verändert sich der Landesindex seit der letzten Anpassung um mindestens 1%, kann der Regierungsrat die Pauschalen alle vier Jahre auf den 1. September des gleichen Jahres der Teuerung anpassen. Massgebend ist der Indexstand von April.[^14]
+
 ###### § 6 Investitionsbeiträge
 
 <sup>1</sup> Einer Bildungseinrichtung kann ausnahmsweise ein Investitionsbeitrag nach § 38 EG BBG geleistet werden, wenn
@@ -158,17 +160,17 @@ Beiträge können durch das Amt gekürzt, verweigert oder zurückgefordert werde
 
 # D. Gemeindebeiträge[^13]
 
-###### § 13a[^14] Berufsvorbereitungsjahr
+###### § 13a[^15] Berufsvorbereitungsjahr
 
 Die Gemeinden übernehmen für die Lernenden, die in ihrer Gemeinde stipendienrechtlichen Wohnsitz haben, die Kosten, die nach Abzug der Kostenanteile nach § 5 e und der Beiträge der Lernenden oder der Eltern nach § 18 a verbleiben.
 
-# E.[^15] Gebühren
+# E.[^16] Gebühren
 
 ###### § 14[^5] Gebühren
 
 Das Amt und die Leistungsanbietenden erheben die in § 41 EG BBG vorgesehenen Gebühren nach Anhang 1.
 
-# F.[^15] Schul- und Kursgelder
+# F.[^16] Schul- und Kursgelder
 
 ###### § 15 Höhe – a. Grundsatz
 
@@ -196,7 +198,7 @@ Das Amt und die Leistungsanbietenden erheben die in § 41 EG BBG vorgesehenen Ge
 
 ###### § 18 d. Nachholbildung
 
-<sup>1</sup> Personen, die eine Nachholbildung gemäss § 42 lit. b der Verordnung zum EG BBG vom 8. Juli 2009 (VEG BBG)[^16] absolvieren, entrichten
+<sup>1</sup> Personen, die eine Nachholbildung gemäss § 42 lit. b der Verordnung zum EG BBG vom 8. Juli 2009 (VEG BBG)[^17] absolvieren, entrichten
 
 - a. ein Schul- oder Kursgeld,
 - b. die im Zusammenhang mit dem Qualifikationsverfahren stehenden Materialkosten,
@@ -241,7 +243,7 @@ Das Amt und die Leistungsanbietenden erheben die in § 41 EG BBG vorgesehenen Ge
 
 Für Unterrichtsmaterial und von der Bildungseinrichtung abgegebene persönliche Lehrmittel wird eine kostendeckende Pauschale verrechnet.
 
-# G.[^15] Schlussbestimmungen
+# G.[^16] Schlussbestimmungen
 
 ###### § 22 Übergangsbestimmung
 
@@ -283,7 +285,7 @@ Für Semester der Bildungsgänge an höheren Fachschulen, die vor dem 16. Mai 20
 
 An vorbereitende Kurse für eidgenössische Berufsprüfungen und eidgenössische höhere Fachprüfungen mit Beginn vor dem 1. August 2017 werden Subventionen nach bisherigem Recht geleistet.
 
-# Anhang 1[^5][^15]
+# Anhang 1[^5][^16]
 
 Gebühren (§ 14)
 
@@ -292,38 +294,32 @@ Gebühren (§ 14)
 | 1. Aufsichtsmassnahmen ausserhalb des | nach Aufwand |
 |---|---|
 | üblichen Rahmens, wie Nachkontrollen, |  |
-| Sachverhaltsabklärungen, Durchführung ausserordentlicher Zwischenprüfungen zur Ermittlung der erworbenen Berufskenntnisse, Ersatzvornahmen, Ausfertigung entsprechender Verfügungen |  |
-| (§ 4 Abs. 2 lit. a EG BBG) |  |
+| Sachverhaltsabklärungen, Durchführung ausserordentlicher Zwischenprüfungen zur Ermittlung der erworbenen Berufs |  |
+
+kenntnisse, Ersatzvornahmen, Ausfertigung entsprechender Verfügungen (§ 4 Abs. 2 lit. a EG BBG)
 
 # Weitere Formen der beruflichen Grundbildung
 
 - 2. Bewilligung zur Durchführung schulisch organisierter Grundbildung (§ 23 Abs. 1 EG BBG; § 39 Abs. 1 VEG BBG)
-
-| a. erstmalige Bewilligungserteilung | Fr. 500 |
-|---|---|
-| b. Erneuerung einer Bewilligung c. zusätzliche Aufwendungen wie Nachfordern fehlender Unterlagen, ergänzende Sachverhaltsabklärungen, Nachkontrollen | Fr. 300 nach Aufwand |
+  - a. erstmalige Bewilligungserteilung Fr. 500
+- b. Erneuerung einer Bewilligung Fr. 300
+- c. zusätzliche Aufwendungen wie Nachnach Aufwand fordern fehlender Unterlagen, ergänzende Sachverhaltsabklärungen, Nachkontrollen
 
 # Rechtspflege
 
 - 3. Gebühr für Einspracheentscheide nach Aufwand, (§ 46 EG BBG; § 54 VEG BBG) mindestens Fr. 100
 
-# Anhang 2[^17]
+# Anhang 2[^18]
 
-# Anhang 3[^13]
+# Anhang 3[^19]
 
-Pauschale pro Schuljahr und lernende Person (§ 5 f)
+Pauschale pro Schuljahr und lernende Person (§ 5 e)
 
 | Angebot | Pauschale (in Franken) |
 |---|---|
-| 1. Schulisches Angebot (§ 7 Abs. 1 lit. a VEG BBG) | 5 200 |
-| 2. Praktisches Angebot (§ 7 Abs. 1 lit. b VEG BBG) |  |
-| a. Wirtschaft, Verwaltung, Detailhandel, Verkehr, Logistik, Kultur | 5 200 |
-| b. Informatik, Gesundheit, Soziales, Schönheit, Sport, Natur, Chemie, Physik | 7 200 |
-| c. Nahrung, Gastgewerbe, Textilien, Gestaltung, Bau Holz, Innenausbau, Fahrzeuge, Elektrotechnik, Metall, Maschinen, Druck, Gebäudetechnik, Planung, Konstruktion | 12 000 |
-| d. Andere | 7 200 |
-| 3. Betriebliches Angebot (§ 7 Abs. 1 lit. c VEG BBG) | 5 200 |
-| 4. Integrationsorientiertes Angebot (§ 7 Abs. 1 lit. d VEG BBG) | 7 200 |
-| 5. Zusätzliche Begleitung pro Jahreslektion (§ 8 VEG BBG) | 3 800 |
+| 1. Schulisches, praktisches und integrationsorientiertes Angebot (§ 7 Abs. 1 lit. a, b und d VEG BBG) | 8 900 |
+| 2. Betriebliches Angebot (§ 7 Abs. 1 lit. c VEG BBG) | 5 600 |
+| 3. Zusätzliche Begleitung pro Jahreslektion (§ 8 VEG BBG) | 4 100 |
 
 [^1]: OS 65, 914; Begründung siehe ABl 2010, 2650.
 [^2]: Inkrafttreten: 1. Januar 2011.
@@ -338,10 +334,12 @@ Pauschale pro Schuljahr und lernende Person (§ 5 f)
 [^11]: Aufgehoben durch RRB vom 17. Mai 2017 (OS 72, 385; ABl 2017-05-26). In Kraft seit 1. August 2017.
 [^12]: Eingefügt durch RRB vom 17. April 2024 (OS 79, 196; ABl 2024-05-03). In Kraft seit 1. August 2024.
 [^13]: Eingefügt durch RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
-[^14]: Fassung gemäss RRB vom 17. Mai 2017 (OS 72, 385; ABl 2017-05-26). In Kraft seit 1. August 2017.
-[^15]: Fassung gemäss RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
-[^16]: LS 413.311.
-[^17]: Aufgehoben durch RRB vom 1. April 2015 (OS 70, 159; ABl 2015-04-10). In Kraft seit 16. Mai 2015.
-[^18]: Fassung gemäss RRB vom 3. Juli 2013 (OS 69, 15; ABl 2013-07-12). In Kraft seit 16. Mai 2014.
-[^19]: Fassung gemäss RRB vom 13. April 2016 (OS 71, 446; ABl 2016-04-22). In Kraft seit 1. Januar 2017.
-[^20]: Fassung gemäss RRB vom 2. November 2016 (OS 71, 480; ABl 2016-11-11). In Kraft seit 1. Januar 2017.
+[^14]: Eingefügt durch RRB vom 9. April 2025 (OS 80, 163; ABl 2025-04-25). In Kraft seit 1. September 2025.
+[^15]: Fassung gemäss RRB vom 17. Mai 2017 (OS 72, 385; ABl 2017-05-26). In Kraft seit 1. August 2017.
+[^16]: Fassung gemäss RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
+[^17]: LS 413.311.
+[^18]: Aufgehoben durch RRB vom 1. April 2015 (OS 70, 159; ABl 2015-04-10). In Kraft seit 16. Mai 2015.
+[^19]: Fassung gemäss RRB vom 9. April 2025 (OS 80, 163; ABl 2025-04-25). In Kraft seit 1. September 2025.
+[^20]: Fassung gemäss RRB vom 3. Juli 2013 (OS 69, 15; ABl 2013-07-12). In Kraft seit 16. Mai 2014.
+[^21]: Fassung gemäss RRB vom 13. April 2016 (OS 71, 446; ABl 2016-04-22). In Kraft seit 1. Januar 2017.
+[^22]: Fassung gemäss RRB vom 2. November 2016 (OS 71, 480; ABl 2016-11-11). In Kraft seit 1. Januar 2017.
