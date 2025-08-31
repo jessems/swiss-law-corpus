@@ -3,445 +3,257 @@ jurisdiction: "ZG"
 number: "831.521"
 title: "Normalarbeitsvertrag Privathaushalt"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/243700/de"
+version: "2025-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/831.521/versions/2731/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21478"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Zug
 
 831.521
 
 Normalarbeitsvertrag Privathaushalt
-Vom 18. Dezember 1984 (Stand 1. Januar 2011)
+
+(NAV Privathaushalt)
+
+Vom 19. August 2025 (Stand 1. September 2025)
 
 Der Regierungsrat des Kantons Zug,
-zur Vollziehung von Art. 359 des Obligationenrechtes in der Fassung des
-Bundesgesetzes vom 25. Juni 19711),
+
+in Vollziehung von Art. 359 des Obligationenrechts[^1],
+
 beschliesst:
 
-1. Geltungsbereich und Wirkung
-§ 1
-Geltungsbereich
-1
-Dieser Normalarbeitsvertrag findet Anwendung auf alle Arbeits- und
-Lehrverhältnisse zwischen männlichen und weiblichen Arbeitnehmenden,
-die hauptberuflich oder regelmässig teilzeitlich in einem Privathaushalt im
-Kanton Zug beschäftigt sind, und ihren Arbeitgeberinnen und Arbeitgebern.
-§ 2
-Wirkung
-1
-Der Normalarbeitsvertrag gilt als Vertragswille, soweit nicht für einzelne
-Bestimmungen schriftlich etwas anderes vereinbart wurde. Allfällig abweichende Vereinbarungen dürfen jedoch keine Verschlechterung für die
-Arbeitnehmerin / den Arbeitnehmer zur Folge haben.
-2
-Im Übrigen gelten mangels anderweitiger Abrede die Bestimmungen von
-Art. 319–343 OR.
+# 1. Geltungsbereich und Wirkung
 
-2. Dauer und Beendigung des Arbeitsverhältnisses
-§ 3
-Probezeit
-1
-Die ersten vier Wochen des Arbeitsverhältnisses gelten als Probezeit.
+###### § 1 Geltungsbereich
 
-1)
+<sup>1</sup> Dieser Normalarbeitsvertrag (NAV) findet Anwendung auf alle Arbeits- und Lehrverhältnisse von arbeitnehmenden Personen, die mit einem Voll- oder Teilzeitpensum bei einem Privathaushalt im Kanton Zug beschäftigt sind. Er gilt auch für Personen, die im Rahmen einer 24-Stunden-Betreuung beschäftigt sind.
 
-AS 1971, 1465
+<sup>2</sup> Er findet keine Anwendung auf ärztliche oder medizinische Pflege im Sinne der Krankenpflege-Leistungsverordnung[^2].
 
-GS 22, 579
+<sup>3</sup> Personen unter 18 Jahren können nicht für eine 24-Stunden-Betreuung angestellt werden. Für Arbeitsverhältnisse ohne 24-Stunden-Betreuung gilt die Verordnung 5 zum Arbeitsgesetz (Jugendarbeitsschutzverordnung; ArGV 5) vom 28. September 2007[^3] sinngemäss.
 
-1
+###### § 2 Wirkung
 
-831.521
-2
+<sup>1</sup> Dieser NAV gilt als Vertragswille, soweit nicht für einzelne Bestimmungen schriftlich etwas anderes vereinbart wurde. Allfällige Abweichungen zuungunsten der arbeitnehmenden Person bedürfen, soweit gesetzlich zulässig, zu ihrer Gültigkeit der schriftlichen Vereinbarung (Art. 360 Abs. 2 OR)
 
-Die Probezeit bei Lehrverhältnissen beträgt gemäss Art. 344a Abs. 2 OR
-ein bis drei Monate und wird im Lehrvertrag geregelt.
-§ 4
-Kündigung
-1
-Ist das Arbeitsverhältnis nicht auf eine bestimmte Zeit eingegangen und
-geht eine solche auch nicht aus dem angegebenen Zweck der Arbeit hervor,
-so kann es von der Arbeitgeberin / vom Arbeitgeber und der Arbeitnehmerin/ dem Arbeitnehmer wie folgt gekündigt werden:
-a) während der Probezeit auf das Ende des der Kündigung folgenden
-dritten Tages,
-b) nach Ablauf der Probezeit bis und mit 5. Dienstjahr mit einer Kündigungsfrist von 2 Monaten, auf das Ende eines Monats,
-c) * ab 6. Dienstjahr und für verheiratete oder in einer eingetragenen Partnerschaft lebende Arbeitnehmende mit einer Kündigungsfrist von
-3 Monaten, auf das Ende eines Monats,
-d) vorbehalten bleiben die Kündigungsbeschränkungen gemäss
-Art. 336e, f und g OR,
-e) für Lehrverhältnisse bleibt Art. 346 OR vorbehalten.
-2
-Die Kündigung muss spätestens am letzten Tag vor Beginn der Kündigungsfrist der Vertragspartnerin / dem Vertragspartner zur Kenntnis gebracht werden.
-3
-Wird der Arbeitnehmerin / dem Arbeitnehmer von der Arbeitgeberin / dem
-Arbeitgeber eine Wohnung überlassen, so erlischt mit der Auflösung des
-Arbeitsverhältnisses auch das Recht auf die Benützung der Wohnung. Vorbehalten bleibt das Weiterbenützungsrecht der Wohnung während der
-Lohnzahlungspflicht gemäss Art. 338 OR beim Tod der Arbeitnehmerin /
-des Arbeitnehmers.
-§ 5
-Zeugnis
-1
-Die Arbeitnehmerin / der Arbeitnehmer hat Anspruch darauf, dass ihr /
-ihm die Arbeitgeberin / der Arbeitgeber spätestens am Entlassungstag ein
-Zeugnis ausstellt, das sich ausschliesslich über die Art und Dauer des
-Arbeitsverhältnisses, auf besonderes Verlangen auch über Leistung und
-Verhalten ausspricht (Art. 330a OR).
+<sup>2</sup> Im Übrigen gelten mangels anderweitiger Abrede die Bestimmungen von Art. 319 - Art. 343 OR[^4].
 
-2
+# 2. Dauer und Beendigung des Arbeitsverhältnisses
 
-831.521
-3. Einsatz und Weiterbildung der Arbeitnehmenden
-§ 6
-Einsatz der Arbeitnehmenden
-1
-Die Arbeitnehmerin / der Arbeitnehmer ist ihrer / seiner Ausbildung und
-ihren / seinen Fähigkeiten gemäss einzusetzen.
-§ 7
-Weiterbildung der Arbeitnehmenden
-1
-Der Besuch von Kursen und Vorträgen zur Aus- und Weiterbildung soll,
-nach Rücksprache mit der Arbeitgeberin / dem Arbeitgeber, im Rahmen des
-Möglichen gestattet und gefördert werden.
+###### § 3 Probezeit
 
-4. Arbeitszeit, Freitage, Ferien und Urlaub
-§ 8
-Wöchentliche Arbeitszeit
-1
-Die wöchentliche Arbeitszeit beträgt 50 Stunden, verteilt auf maximal 51⁄2
-Arbeitstage pro Woche.
-2
-Die im vorstehenden Absatz festgesetzten Arbeitszeiten gelten auch für jugendliche Arbeitnehmende und Haushaltlehrtöchter. Für diese ist die tägliche Arbeit um 19.30 Uhr zu beenden.
-3
-Die Arbeitnehmerin / der Arbeitnehmer hat bei Bedarf die ihr / ihm zumutbare Überzeit zu leisten. Sie wird mit Freizeit, längeren Ferien oder entsprechender Lohnzahlung mit 25 % Lohnzuschlag kompensiert. Die Arbeitgeberin / der Arbeitgeber hat eine einwandfreie Kontrolle der Überstunden zu
-führen. Die Überstunden sind am Ende jedes Monats abzurechnen.
-4
-Angestellten, die das 18. Altersjahr noch nicht zurückgelegt haben, ist eine
-zusammenhängende Ruhezeit von mindestens 10 Stunden zu gewähren.
-§ 9
-Freitage
-1
-Pro Arbeitswoche hat die Arbeitnehmerin oder der Arbeitnehmer Anspruch auf 1,5 Freitage. In der Regel sollen mindestens zwei Freitage pro
-Monat auf einen Sonntag fallen.
-2
-Eine Aufteilung der übrigen Freitage auf halbe Tage ist grundsätzlich
-möglich, wobei ein Halbtag mindestens der halben Arbeitszeit je Arbeitstag
-entsprechen soll.
-3
-Für jeden dienstfreien Tag hat die Arbeitnehmerin oder der Arbeitnehmer,
-wenn sie oder er den Naturallohn nicht bezieht, Anspruch auf einen Verpflegungsbeitrag, der den Ansätzen der AHV entsprechen muss.
-3
+<sup>1</sup> Die ersten vier Wochen des Arbeitsverhältnisses gelten als Probezeit.
 
-831.521
-§ 10
-Ferien
-1
-Der Ferienanspruch beträgt pro Kalenderjahr:
-a) für alle Arbeitnehmenden: 4 Wochen
-b) für Jugendliche bis zum 20. Altersjahr: 5 Wochen
-c) für über 50-Jährige nach 5 Dienstjahren: 5 Wochen
-2
-Während der Ferien sind der Barlohn und, soweit freie Verpflegung
-gewährt wird, eine Kostgeldentschädigung zu entrichten. Letztere richtet
-sich nach der Naturallohnbewertung in der AHV oder nach besonderer
-schriftlicher Vereinbarung.
-3
-Für ein angebrochenes Jahr beim Ein- und Austritt wird der Ferienanspruch im Verhältnis zur Dauer des Arbeitsverhältnisses im betreffenden
-Jahr berechnet.
-4
-Abwesenheit, für welche die / der Arbeitgebende nach Art. 14, 15 und 16
-zur Lohnzahlung verpflichtet ist, dürfen nicht mit den Ferien verrechnet
-werden.
-5
-Die / der Arbeitgebende bestimmt den Zeitpunkt der Ferien und nimmt dabei auf die Wünsche der Arbeitnehmerin / des Arbeitnehmers soweit Rücksicht, als dies mit den Interessen ihres / seines Haushaltes vereinbar ist.
-6
-Bei Lehrverhältnissen sind die Ferien in der Regel während der Ferienzeit
-der Berufsschule zu gewähren.
-§ 11
-Urlaub
-1
-Die Arbeitnehmerin / der Arbeitnehmer hat bei folgenden Ereignissen Anrecht auf einen Urlaub, ohne dass ihr / ihm deswegen der Lohn gekürzt wird
-oder diese Tage an die Ferien oder Ruhetage angerechnet werden:
-a) * drei Tage: eigene Heirat, Eintragung der eigenen Partnerschaft, Tod
-des Ehegatten, der eingetragenen Partnerin oder des eingetragenen
-Partners, von Kindern und Eltern;
-b) zwei Tage: Niederkunft der Ehegattin des Arbeitnehmers, eigener
-Wohnungswechsel;
-c) einen Tag: Taufe eines Kindes, Hochzeit eines eigenen, Stief- oder
-Adoptivkindes, Tod von Geschwistern, Schwiegereltern, Grosseltern
-oder Schwager.
+<sup>2</sup> Die Probezeit bei Lehrverhältnissen beträgt gemäss Art. 344a Abs. 2 OR[^5] ein bis drei Monate und wird im Lehrvertrag geregelt.
 
-4
+###### § 4 Kündigung
 
-831.521
-5. Lohn
-§ 12
-Art und Höhe des Lohnes
-1
-Die Arbeitgeberin / der Arbeitgeber hat der Arbeitnehmerin / dem Arbeitnehmer den Lohn zu entrichten, der verabredet oder üblich ist. Der Lohn
-soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten der
-Arbeitnehmerin / des Arbeitnehmers entsprechen. Er ist jährlich wenigstens
-einmal neu zu überprüfen und den Leistungen und Dienstjahren der Arbeitnehmerin / des Arbeitnehmers sowie einer allfälligen Teuerung anzupassen.
-2
-Lebt die Arbeitnehmerin / der Arbeitnehmer in Hausgemeinschaft mit der
-Arbeitgeberin / dem Arbeitgeber, so bildet der Unterhalt im Hause mit Unterkunft und Verpflegung einen Teil des Lohnes.
-3
-Die Kost muss gesund, ausreichend und der Führung des Haushaltes angemessen sein. Das Zimmer der Arbeitnehmerin / des Arbeitnehmers hat den
-gesundheitlichen Anforderungen zu entsprechen, muss verschliessbar und
-heizbar sein, einen verschliessbaren Schrank und das übrige notwendige
-Mobiliar enthalten.
-4
-Die Familien- und Kinderzulagen dürfen bei der Festsetzung des Lohnes
-nicht berücksichtigt werden und sind ohne irgendwelche Abzüge auszurichten.
-§ 13
-Auszahlung des Lohnes
-1
-Der Geldlohn samt Sozialzulagen und der allfällige Lohnzuschlag für
-Überstundenarbeit sind spätestens am Ende jeden Monats auszuzahlen.
-2
-Vom 1. Monatslohn kann ein Viertel des Gesamtlohnes (Bar- und Naturallohn) zurückbehalten werden. In den Fällen, in denen die Arbeitgeberin
-oder der Arbeitgeber eine Vermittlungsgebühr und/oder Reisekosten entrichten musste, darf der Lohnrückbehalt die Hälfte des Monatslohnes ausmachen.
-3
-Bei Todesfall der Arbeitnehmerin / des Arbeitnehmers besteht die Lohnzahlungspflicht nach Art. 338 OR.
-§ 14
-Lohnanspruch bei Militärdienst und Zivilschutz
-1
-Bei überjährigen Dienstverhältnissen, oder wenn sich die Arbeitnehmerin
-oder der Arbeitnehmer im ersten Dienstjahr verpflichtet, wenigstens ein
-Jahr zu bleiben, hat sie / er Anspruch auf volle Lohnzahlung bei Militärund Zivilschutzdienstleistung bis zu 22 Tagen. Die Erwerbsersatzentschädigung fällt in diesem Falle der Arbeitgeberin / dem Arbeitgeber zu.
-5
+<sup>1</sup> Ist das Arbeitsverhältnis nicht auf eine bestimmte Zeit eingegangen und geht eine solche auch nicht aus dem angegebenen Zweck der Arbeit hervor, so gelten die Bestimmungen zur Kündigung gemäss Art. 335 ff. OR[^6].
 
-831.521
-6. Unfall- und Krankenversicherung
-§ 15
-Lohnanspruch und Versicherung bei Unfall
-1
-Lohnanspruch bei Unfall. Kann die Arbeitnehmerin / der Arbeitnehmer infolge eines Unfalles, den sie / er weder absichtlich noch grobfahrlässig verschuldet hat, ihren / seinen Dienst nicht leisten, so hat sie / er nach Ablauf
-der Probezeit folgenden Anspruch auf den vollen Bar- und Naturallohn:
-a) im 1. und 2. Dienstjahr: 1 Monat
-b) im 3. bis 5. Dienstjahr: 2 Monate
-c) im 6. bis 10. Dienstjahr: 3 Monate
-d) ab 11. Dienstjahr: 4 Monate
-2
-Unfallversicherung. Die Arbeitgeberin / der Arbeitgeber hat die Arbeitnehmerin / den Arbeitnehmer gemäss Bundesgesetz über die Unfallversicherung vom 20. März 1981 gegen Berufs- und Nichtberufsunfälle sowie
-Berufskrankheiten zu versichern. Die Prämien für die Versicherung der
-Berufsunfälle und -krankheiten trägt die Arbeitgeberin / der Arbeitgeber, jene für Nichtberufsunfälle die Arbeitnehmerin / der Arbeitnehmer. *
-§ 16
-Lohnanspruch und Versicherung bei Krankheit
-1
-Lohnanspruch: Kann die Arbeitnehmerin infolge Krankheit, Schwangerschaft, oder der Arbeitnehmer infolge Krankheit ihren / seinen Dienst nicht
-leisten, so hat sie / er nach Ablauf der Probezeit folgenden Anspruch auf
-den vollen Bar- und Naturallohn sowie Pflege und ärztliche Behandlung
-(100 Prozent des Barlohnes sowie Kost, Logis und Pflege im Sinne von
-Art. 324a und Art. 328a OR):
-a) im 1. und 2. Dienstjahr: 1 Monat
-b) im 3. bis 5. Dienstjahr: 2 Monate
-c) im 6. bis 10. Dienstjahr: 3 Monate
-d) ab 11. Dienstjahr: 4 Monate
-2
-Krankenpflegeversicherung: Die Arbeitnehmerin / der Arbeitnehmer ist
-verpflichtet, eine Krankenpflegeversicherung gemäss Bundesgesetz über die
-Krankenversicherung (KVG) vom 18. März 1994 abzuschliessen. Bei
-Arbeitsverhältnissen, die länger als fünf Jahre gedauert haben, übernimmt
-die Arbeitgeberin / der Arbeitgeber – nach Abzug allfälliger Leistungen
-Dritter – die Hälfte der Prämie der Grundversicherung. *
+<sup>2</sup> Für Lehrverhältnisse bleibt Art. 346 OR vorbehalten.
 
-6
+<sup>3</sup> Die Kündigung muss spätestens am letzten Tag vor Beginn der Kündigungsfrist der Vertragspartnerin bzw. dem Vertragspartner zur Kenntnis gebracht werden.
 
-831.521
-3
+<sup>4</sup> Wird der arbeitnehmenden Person von der arbeitgebenden Person eine Wohnung überlassen, so erlischt mit der Auflösung des Arbeitsverhältnisses auch das Recht auf die Benützung der Wohnung. Vorbehalten bleibt das Weiterbenützungsrecht der Wohnung während der Lohnfortzahlungspflicht gemäss Art. 338 Abs. 2 OR beim Tod der arbeitnehmenden Person.
 
-Krankentaggeld: Die Arbeitgeberin / der Arbeitgeber versichert die Arbeitnehmerin / den Arbeitnehmer gegen die Folgen des Erwerbsausfalls infolge
-Krankheit. Zu versichern ist ein Krankentaggeld in der Höhe von 80 Prozent
-des vereinbarten Bar- und Naturallohns ab dem 31. Krankheitstag für die
-Dauer von 720 Tagen. Die Prämie der Taggeldversicherung geht je zur
-Hälfte zu Lasten der Arbeitgebenden und der Arbeitnehmenden. Im Krankheitsfall der Arbeitnehmerin / des Arbeitnehmers ist die Arbeitgeberin / der
-Arbeitgeber berechtigt, das von der Versicherung ausbezahlte Krankengeld
-vom geschuldeten Lohn abzuziehen. *
+<sup>5</sup> Im Fall einer 24-Stunden-Betreuung erlischt das ungekündigte Arbeitsverhältnis mit dem Tod oder Heimeintritt der zu betreuenden Person. Die arbeitnehmende Person hat Anspruch auf eine Entschädigung in der Höhe dessen, was sie während eines Monats an Lohn erhalten hätte. Beim Tod der zu betreuenden Person besteht der Anspruch gegenüber dem Nachlass.
 
-7. Treueprämien, Berufliche Vorsorge und
-Abgangsentschädigung
-§ 17
-Treueprämien
-1
-Den langjährigen Angestellten werden folgende Treueprämien ausgerichtet:
-a) 1⁄3 eines Monatslohnes: nach 5 Dienstjahren,
-b) 2⁄3 eines Monatslohnes: nach 10 Dienstjahren,
-c) ein ganzer Monatslohn: nach 15 Dienstjahren.
-2
-Die Höhe der Treueprämie berechnet sich nach dem durchschnittlichen
-Monatslohn des Bezugsjahres.
-3
-Mitarbeiterinnen oder Mitarbeiter, die am 1. Dezember des anspruchsberechtigten Jahres in gekündigtem Arbeitsverhältnis stehen, haben keinen
-Anspruch auf eine Treueprämie.
-§ 18
-Berufliche Vorsorge
-1
-Gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG), dem sogenannten Pensionskassenobligatorium,
-müssen alle familienfremden Angestellten, die für eine Zeitdauer von mehr
-als drei Monaten beschäftigt werden, durch ihre Arbeitgeberin / ihren
-Arbeitgeber einer Pensionskasse angeschlossen werden.
-2
-Die Prämien sind je zur Hälfte durch die Arbeitgeberin / den Arbeitgeber
-und die Arbeitnehmerin / den Arbeitnehmer zu tragen.
+###### § 5 Arbeitszeugnis
 
-7
+<sup>1</sup> Die arbeitnehmende Person kann jederzeit von der arbeitgebenden Person ein Arbeitszeugnis verlangen. Es gelten die Bestimmungen von Art. 330a OR[^7].
 
-831.521
-§ 19
-Abgangsentschädigung
-1
-Für nicht der obligatorischen beruflichen Vorsorge unterstehende Arbeitnehmende oder wenn die zusätzliche Alters-, Hinterbliebenen- und Invalidenversicherung keine mindestens gleichwertige Leistungen erbringt, hat
-die Arbeitgeberin / der Arbeitgeber bei Auflösung des Dienstverhältnisses
-einer / eines mindestens 50-jährigen Angestellten mit 20 oder mehr Dienstjahren im gleichen Haushalt folgende Abgangsentschädigung auszurichten:
-a) 2 Monatslöhne bei 20 – 25 Dienstjahren,
-b) 3 Monatslöhne bei 26 – 30 Dienstjahren,
-c) 4 Monatslöhne bei 31 – 35 Dienstjahren,
-d) 5 Monatslöhne bei 36 – 40 Dienstjahren,
-e) 6 Monatslöhne bei über 40 Dienstjahren.
-2
-Die anspruchsberechtigten Monatslöhne verstehen sich in der Höhe des
-zuletzt bezogenen Lohnes bei voller Arbeitsfähigkeit. Stirbt die Arbeitnehmerin / der Arbeitnehmer während dem Arbeitsverhältnis, ist Art. 339b
-Abs. 2 OR anwendbar.
+# 3. Einsatz und Arbeitsbedingungen
 
-8. Schlussbestimmungen
-§ 20
-Streitigkeiten
-1
-Bei Streitigkeiten aus diesem Normalarbeitsvertrag ist vor der Klageeinreichung bei der Schlichtungsbehörde Arbeitsrecht um eine Vermittlungsverhandlung zu ersuchen. *
-2
-…*
-§ 21
-Aushändigung des Normalarbeitsvertrages
-1
-Die Arbeitgeberin / der Arbeitgeber hat jeder Arbeitnehmerin / jedem
-Arbeitnehmer ein Exemplar dieses Normalarbeitsvertrages samt Anhang
-auszuhändigen. Dieselbe Pflicht besteht mit Bezug auf Änderungen dieses
-Normalarbeitsvertrages oder wichtiger, das Arbeitsverhältnis im Privathaushalt tangierende Bestimmungen des Schweizerischen Obligationenrechtes.
-2
-Der Normalarbeitsvertrag Privathaushalt und der Arbeitsvertrag OR vom
-21. Juni 1971 können gegen Entrichtung des Selbstkostenpreises bei der
-Staatskanzlei sowie bei der Volkswirtschaftsdirektion des Kantons Zug bezogen werden.
+###### § 6 Einsatz
 
-8
+<sup>1</sup> Die arbeitnehmende Person ist gemäss ihrer Ausbildung und ihren Fähigkeiten einzusetzen und falls nötig von der verantwortlichen arbeitgebenden Person entsprechend zu instruieren.
 
-831.521
-Dieser Beschluss tritt auf den 1. Januar 1985 in Kraft. Auf denselben Zeitpunkt wird der Regierungsratsbeschluss über den Normalarbeitsvertrag
-Privathaushalt vom 28. Dezember 19802) aufgehoben.
+###### § 7 Arbeitsbedingungen
 
-2)
+<sup>1</sup> Arbeitnehmende Personen, die im gleichen Privathaushalt mit der zu betreuenden Person wohnen, haben Anspruch:
 
-GS 21, 517
+- a) auf Achtung ihrer Privatsphäre;
+- b) auf eine ausreichende und gesunde Ernährung;
+- c) auf Mitbenützung von Badezimmer, Toilette, Waschküche und Küche, mitsamt den dazugehörigen Utensilien;
+- d) auf ein abschliessbares Einzelzimmer mit zeitgemässem Ausbaustandard und Tageslicht;
+- e) auf kostenlose und unlimitierte Mitbenützung des im Haushalt vorhandenen Internetzugangs.
 
-9
+# 4. Arbeits-, Präsenz- und Ruhezeiten
 
-831.521
+###### § 8 Wöchentliche Arbeitszeit
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-18.12.1984
-13.07.1999
-13.07.1999
-13.07.1999
-02.10.2007
-02.10.2007
-14.12.2010
-14.12.2010
+<sup>1</sup> Die wöchentliche Arbeitszeit beträgt höchstens 50 Stunden, verteilt auf maximal 5 1/2 Arbeitstage pro Woche.
 
-10
+<sup>2</sup> Die im Arbeitsvertrag definierten regelmässigen Aktivitäten mit der zu betreuenden Person, beispielsweise das gemeinsame Essen, gelten als Arbeitszeit.
 
-Inkrafttreten
-01.01.1985
-01.08.1996
-01.08.1996
-01.08.1996
-01.01.2008
-01.01.2008
-01.01.2011
-01.01.2011
+###### § 9 Überstunden
 
-Element
-Erlass
-§ 15 Abs. 2
-§ 16 Abs. 2
-§ 16 Abs. 3
-§ 4 Abs. 1, c)
-§ 11 Abs. 1, a)
-§ 20 Abs. 1
-§ 20 Abs. 2
+<sup>1</sup> Die arbeitnehmende Person hat bei Bedarf die ihr zumutbaren Überstunden zu leisten. Sie werden mit entsprechender Freizeit kompensiert oder durch entsprechende Lohnzahlung mit 25 % Lohnzuschlag entschädigt.
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
+<sup>2</sup> Die arbeitgebende Person hat eine einwandfreie Kontrolle der Überstunden zu führen.
 
-GS Fundstelle
-GS 22, 579
-GS 26, 385
-GS 26, 385
-GS 26, 385
-GS 29, 349
-GS 29, 349
-GS 30, 801
-GS 30, 801
+###### § 10 Präsenzzeit bei 24-Stunden-Betreuung
 
-831.521
+<sup>1</sup> Die Zeit, während der sich die arbeitnehmende Person im Haushalt mit der zu betreuenden Person aufhält und sich ihr zur Verfügung halten muss, ohne dass ein aktiver Arbeitseinsatz erfolgt, gilt als Präsenzzeit. Dies gilt auch für die telefonische Rufbereitschaft ausserhalb des Hauses.
 
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§ 4 Abs. 1, c)
-§ 11 Abs. 1, a)
-§ 15 Abs. 2
-§ 16 Abs. 2
-§ 16 Abs. 3
-§ 20 Abs. 1
-§ 20 Abs. 2
+###### § 11 Pausenregelung bei 24-Stunden-Betreuung
 
-Beschluss
-18.12.1984
-02.10.2007
-02.10.2007
-13.07.1999
-13.07.1999
-13.07.1999
-14.12.2010
-14.12.2010
+<sup>1</sup> Als Pause gilt die Zeit, während der die arbeitnehmende Person das Haus verlassen kann und der zu betreuenden Person nicht zur Verfügung steht. Dabei besteht für die arbeitnehmende Person auch keine telefonische Rufbereitschaft.
 
-Inkrafttreten
-01.01.1985
-01.01.2008
-01.01.2008
-01.08.1996
-01.08.1996
-01.08.1996
-01.01.2011
-01.01.2011
+<sup>2</sup> Die arbeitnehmende Person hat Anspruch auf mindestens 2 Stunden Pause pro Tag. Wurde in der vorhergehenden Nacht mehr als ein Arbeitseinsatz geleistet, beträgt die Pause mindestens 4 Stunden.
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
+###### § 12 Ruhetage
 
-GS Fundstelle
-GS 22, 579
-GS 29, 349
-GS 29, 349
-GS 26, 385
-GS 26, 385
-GS 26, 385
-GS 30, 801
-GS 30, 801
+<sup>1</sup> Der arbeitnehmenden Person ist jede Woche zusammenhängend ein freier Tag und ein freier Halbtag zu gewähren. Bei der 24-Stunden-Betreuung umfasst ein freier Tag 24 und ein freier Halbtag 12 aufeinanderfolgende Stunden.
 
-11
+<sup>2</sup> Innerhalb von vier Wochen müssen mindestens zwei freie Tage auf einen Sonntag fallen.
+
+<sup>3</sup> Bezieht die arbeitnehmende Person an Ruhetagen keinen Naturallohn, so hat sie dafür Anspruch auf einen Verpflegungsbeitrag. Dieser hat mindestens den Ansätzen der AHV[^8] zu entsprechen.
+
+# 5. Ferien und arbeitsfreie Tage
+
+###### § 13 Ferien
+
+<sup>1</sup> Der Ferienanspruch beträgt pro Kalenderjahr:
+
+- a) für Jugendliche bis zum 20. Altersjahr: 5 Wochen
+- b) für über 50-Jährige: 5 Wochen
+- c) für alle übrigen Arbeitnehmenden: 4 Wochen
+
+<sup>2</sup> Während der Ferien sind der Barlohn und, falls freie Verpflegung gewährt wird, ein Verpflegungsbeitrag zu entrichten. Letzterer richtet sich nach der Naturallohnbewertung in der AHV[^9] oder nach besonderer schriftlicher Vereinbarung.
+
+<sup>3</sup> Für ein angebrochenes Jahr beim Ein- oder Austritt wird der Ferienanspruch im Verhältnis zur Dauer des Arbeitsverhältnisses im betreffenden Jahr berechnet.
+
+<sup>4</sup> Die arbeitgebende Person bestimmt den Zeitpunkt der Ferien und nimmt dabei auf die Wünsche der arbeitnehmenden Person soweit Rücksicht, als dies mit den Interessen des betreuten Privathaushalts vereinbar ist.
+
+<sup>5</sup> Bei Lehrverhältnissen sind die Ferien in der Regel während der Ferienzeit der Berufsschule zu gewähren.
+
+###### § 14 Bezahlte arbeitsfreie Tage
+
+<sup>1</sup> Die arbeitnehmende Person hat bei folgenden Ereignissen Anspruch auf bezahlte arbeitsfreie Tage, ohne dass diese an die Ferien oder Ruhetage angerechnet werden:
+
+- a) drei Tage: eigene Heirat, Tod des Ehegatten, von eigenen Kindern, Stiefkindern und Eltern;
+- b) zwei Tage: Niederkunft der Ehegattin der arbeitnehmenden Person, eigener Wohnungswechsel
+- c) einen Tag: Taufe eines eigenen oder Stiefkindes; Hochzeit eines eigenen oder Stiefkindes; Tod von eigenen Geschwistern und eigenen Grosseltern, Schwiegereltern oder verschwägerten Personen.
+
+# 6. Lohn und Lohnfortzahlung
+
+###### § 15 Art und Höhe des Lohnes
+
+<sup>1</sup> Die arbeitgebende Person hat der arbeitnehmenden Person den orts- und branchenüblichen Lohn zu entrichten. Der Lohn hat dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten der arbeitnehmenden Person zu entsprechen. Allfällige vom Bund erlassene Mindestlohnvorschriften sind zwingend zu beachten.
+
+<sup>2</sup> Lebt die arbeitnehmende Person in Hausgemeinschaft mit der zu betreuenden Person, so bildet der Unterhalt im Haus mit Unterkunft und Verpflegung Bestandteil des Lohns.
+
+<sup>3</sup> Die Familienzulagen dürfen bei der Festsetzung des Lohns nicht berücksichtigt werden und sind ohne irgendwelche Abzüge auszurichten.
+
+###### § 16 Lohn für Präsenzzeit bei 24-Stunden-Betreuung
+
+<sup>1</sup> Präsenzzeit gemäss § 10 ist mit mindestens 5 Franken pro Stunde zu entlöhnen.
+
+<sup>2</sup> Ist während der Präsenzzeit ein Arbeitseinsatz zu leisten, so zählt die entsprechende Zeit als voll zu vergütende Arbeitszeit. Ein Arbeitseinsatz von kürzerer Dauer darf auf 15 Minuten aufgerundet werden.
+
+###### § 17 Auszahlung des Lohns
+
+<sup>1</sup> Die Auszahlung des Lohns samt Familienzulagen und die Aushändigung der detaillierten Lohnabrechnung hat spätestens am 5. Tag des Folgemonats zu erfolgen.
+
+<sup>2</sup> Für tatsächlich erbrachte und ausgewiesene Aufwendungen für Unterkunft und Verpflegung können maximal die in Art. 11 der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV) vom 31. Oktober 1947[^10] festgelegten Ansätze in Abzug gebracht werden.
+
+<sup>3</sup> Bei Todesfall der arbeitnehmenden Person hat die arbeitgebende Person den Lohn nach Art. 338 Abs. 2 OR[^11] zu bezahlen.
+
+###### § 18 Reisekosten bei 24-Stunden-Betreuung
+
+<sup>1</sup> Die Kosten für die erstmalige Anreise vom Wohnort an den Einsatzort nach den vereinbarten Modalitäten und mit dem vereinbarten Transportmittel sind durch die arbeitgebende Person zu bezahlen. Kündigt die arbeitgebende Person das Arbeitsverhältnis während der Probezeit, hat sie auch die Kosten der Rückreise an den Wohnort zu bezahlen.
+
+###### § 19 Arbeitszeitdokumentation und Lohnabrechnung
+
+<sup>1</sup> Die arbeitgebende Person hat eine einwandfreie Arbeitszeitdokumentation zu führen.
+
+<sup>2</sup> Bei der 24-Stunden-Betreuung ist die Arbeitszeitdokumentation zusätzlich in der Regel wöchentlich durch alle Vertragsparteien zu visieren. Dieses Dokument führt die geleisteten Arbeitszeiten, die Präsenzzeiten, die Pausen sowie allfällig geleistete Überstunden auf. Ebenso sind die bezogenen Ruhetage, Ferien und arbeitsfreien Tage zu dokumentieren.
+
+###### § 20 Unfallversicherung
+
+<sup>1</sup> Die arbeitgebende Person hat die arbeitnehmende Person gemäss Bundesgesetz über die Unfallversicherung (UVG) vom 20. März 1981[^12] zu versichern. Die Prämien für die Versicherung der Berufsunfälle und -krankheiten trägt die arbeitgebende, die Prämien für Nichtberufsunfälle können der arbeitnehmenden Person belastet werden.
+
+###### § 21 Lohnfortzahlung bei Unfall, Krankheit und Schwangerschaft
+
+<sup>1</sup> Kann die arbeitnehmende Person infolge Unfall, Krankheit oder Schwangerschaft ihre Arbeit nicht leisten, so hat sie nach Ablauf der Probezeit Anspruch auf 100 % des Bar- und Naturallohns:
+
+- a) im 1. Dienstjahr: 3 Wochen
+- b) im 2. Dienstjahr: 8 Wochen
+- c) im 3. Dienstjahr: 9 Wochen
+- d) im 4. Dienstjahr: 10 Wochen
+- e) pro weiteres Dienstjahr: je eine zusätzliche Woche
+
+<sup>2</sup> Für den Krankheitsfall steht es der arbeitgebenden Person frei, alternativ eine zu Abs. 1 gleichwertige Krankentaggeldversicherung abzuschliessen. Die Prämien der Taggeldversicherung können bis zur Hälfte der arbeitnehmenden Person belastet werden.
+
+###### § 22 Annahmeverzug der arbeitgebenden Person
+
+<sup>1</sup> Kann die Arbeit infolge Verschuldens der arbeitgebenden Person nicht geleistet werden oder kommt diese aus anderen Gründen mit der Annahme der Arbeitsleistung in Verzug, so bleibt sie zur Lohnzahlung verpflichtet, ohne dass die arbeitnehmende Person zur Nachleistung verpflichtet ist.
+
+# 7. Dienstaltersgeschenk, Sozialversicherungen und Abgangsentschädigung
+
+###### § 23 Dienstaltersgeschenk
+
+<sup>1</sup> Einer langjährigen arbeitnehmenden Person wird folgendes Dienstaltersgeschenk ausgerichtet:
+
+- a) 1/3 eines Monatslohns: nach 5 Dienstjahren
+- b) 2/3 eines Monatslohns: nach 10 Dienstjahren
+- c) ein ganzer Monatslohn: nach 15 Dienstjahren
+
+<sup>2</sup> Für das Dienstaltersgeschenk ist der durchschnittliche Lohn der letzten 12 Monate vor dem Fälligkeitsdatum massgebend.
+
+<sup>3</sup> Befindet sich die arbeitnehmende Person am Fälligkeitsdatum in gekündigtem Arbeitsverhältnis, hat sie keinen Anspruch auf das Dienstaltersgeschenk.
+
+###### § 24 Sozialversicherungen
+
+<sup>1</sup> Die arbeitnehmende Person ist grundsätzlich den Schweizer Sozialversicherungen unterstellt und beitragspflichtig. Die von der arbeitnehmenden und der arbeitgebenden Person geschuldeten Sozialversicherungsbeiträge sind von der arbeitgebenden Person abzuführen.
+
+<sup>2</sup> Arbeitnehmende Personen müssen durch die arbeitgebende Person einer Pensionskasse angeschlossen werden, wenn sie gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^13] dem Pensionskassenobligatorium unterstehen. Die Prämien sind mindestens zur Hälfte durch die arbeitgebende Person zu tragen.
+
+###### § 25 Abgangsentschädigung
+
+<sup>1</sup> Untersteht die arbeitnehmende Person nicht der obligatorischen beruflichen Vorsorge, so hat die arbeitgebende Person bei Auflösung des Arbeitsverhältnisses eine Abgangsentschädigung gemäss den Bedingungen von Art. 339b - Art. 339d OR[^14] auszurichten, sofern die arbeitnehmende Person mindestens 50 Jahre alt ist und nicht weniger als 20 Jahre im gleichen Haushalt tätig war.
+
+# 8. Schlussbestimmungen
+
+###### § 26 Streitigkeiten
+
+<sup>1</sup> Für Streitigkeiten aus diesem NAV ist vor der Klageeinreichung bei der Schlichtungsbehörde Arbeitsrecht um ein Schlichtungsverfahren zu ersuchen.
+
+###### § 27 Information der arbeitnehmenden Person
+
+<sup>1</sup> Die arbeitgebende Person hat sicherzustellen, dass der arbeitnehmenden Person der Inhalt dieses NAV und spätere Änderungen bekannt sind. Der unterzeichnete Arbeitsvertrag ist ihr auszuhändigen.
+
+###### § 28 Übergangsbestimmung
+
+<sup>1</sup> Für alle unter dem bestehenden NAV Privathaushalt abgeschlossenen Arbeitsverhältnisse treten 6 Monate nach Inkrafttreten dieses NAV die neuen Bestimmungen in Kraft.
+
+GS 2025/039
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 19.08.2025 | 01.09.2025 | Erlass | Erstfassung | GS 2025/039 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.08.2025 | 01.09.2025 | Erstfassung | GS 2025/039 |
+
+[^1]: SR 220
+[^2]: SR 832.112.31
+[^3]: SR 822.115
+[^4]: SR 220
+[^5]: SR 220
+[^6]: SR 220
+[^7]: SR 220
+[^8]: vgl. SR 831.10
+[^9]: vgl. SR 831.10
+[^10]: SR 831.101
+[^11]: SR 220
+[^12]: SR 832.20
+[^13]: SR 831.40
+[^14]: SR 220
