@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/244749/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255439/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 betreffend das Notariatsgesetz
 (RNG)
-vom 07.09.2005 (Stand 01.01.2024)
+vom 07.09.2005 (Stand 01.09.2025)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 1 der Kantonsverfassung;
@@ -513,7 +513,9 @@ Berufshaftpflichtversicherung
 
 Der Notar, der die Berufsausübungsbewilligung beantragt, muss eine
 Berufshaftpflichtversicherung abschliessen deren minimaler Deckungsbetrag
-zwei Millionen Franken beträgt und Schäden ersetzt, die der Notar in Ausübung seines Berufes verursacht.
+2 Millionen Franken beträgt und Schäden ersetzt, die der Notar in Ausübung
+seines Berufes verursacht. Der Versicherungsschutz erstreckt sich auch auf
+Ansprüche aus Schäden, die während der Vertragsdauer verursacht wurden, aber erst nach Erlöschen der Versicherung und innerhalb der gesetzlichen Verjährungsfrist erhoben werden (Nachrisikoversicherung). *
 1
 
 Im Vertrag muss im Übrigen festgelegt sein, dass der Versicherer dem Departement die Unterbrechung oder die Aufhebung der Versicherung spätestens beim Ablauf der Mahnfrist gemäss Artikel 20 des Bundesgesetzes über
@@ -534,13 +536,13 @@ der Verband von seinen Mitgliedern einen jährlichen Beitrag gemäss dem
 Kostendeckungs- und Äquivalenzprinzip. *
 1
 
+10
+
+178.101
 Mit seinem Beitritt zum Verband erfüllt der Notar seine Pflicht eine Sicherheit im Sinne von Artikel 19 Absatz 1 Buchstabe b des Notariatsgesetz zu
 leisten.
 2
 
-10
-
-178.101
 Wenn der von Mehreren erlittene Schaden den Maximalbetrag übersteigt,
 reduzieren sich die Ansprüche des Einzelnen im Verhältnis ihrer durch Urteil
 oder Konvention vereinbarten Forderungen.
@@ -963,6 +965,12 @@ Artikel 27 Absatz 1 des Reglements genannten Sicherheiten ereignet haben,
 gilt das alte Recht.
 1
 
+T4 Übergangsbestimmung der Änderung vom 27. August 2025 *
+Art. T4-1 *
+Der Notar, der bei Inkrafttreten der Änderung bereits über eine Berufsausübungsbewilligung im Wallis verfügt und dessen Berufshaftpflichtversicherung der Bedingung der Nachrisikoversicherung gemäss Artikel 26 Absatz 1
+nicht entspricht, hat dies bis zum 31. Dezember 2028 nachzuholen.
+1
+
 19
 
 178.101
@@ -1236,6 +1244,34 @@ RO/AGS 2023-120
 RO/AGS 2023-120
 
 178.101
+Beschluss
+27.08.2025
+27.08.2025
+27.08.2025
+
+Inkrafttreten
+01.09.2025
+01.09.2025
+01.09.2025
+
+Element
+Art. 26 Abs. 1
+Titel T4
+Art. T4-1
+
+Änderung
+geändert
+eingefügt
+eingefügt
+
+Quelle Publikation
+RO/AGS 2025-085
+RO/AGS 2025-085
+RO/AGS 2025-085
+
+21
+
+178.101
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1268,6 +1304,7 @@ Art. 20 Abs. 2
 Art. 21 Abs. 1
 Art. 21 Abs. 1
 Art. 25 Abs. 2
+Art. 26 Abs. 1
 Art. 27 Abs. 1
 Art. 28a
 Titel 4
@@ -1289,7 +1326,8 @@ Art. T1-1
 Titel T2
 Art. T2-1
 Titel T3
-Art. T3-1
+
+22
 
 Beschluss
 07.09.2005
@@ -1321,6 +1359,7 @@ Beschluss
 18.06.2014
 01.12.2021
 06.12.2023
+27.08.2025
 06.12.2023
 06.12.2023
 06.12.2023
@@ -1341,7 +1380,6 @@ Beschluss
 16.10.2019
 01.12.2021
 01.12.2021
-06.12.2023
 06.12.2023
 
 Inkrafttreten
@@ -1374,6 +1412,7 @@ Inkrafttreten
 01.01.2015
 01.01.2022
 01.01.2024
+01.09.2025
 01.01.2024
 01.01.2024
 01.01.2024
@@ -1394,7 +1433,6 @@ Inkrafttreten
 01.12.2019
 01.01.2022
 01.01.2022
-01.01.2024
 01.01.2024
 
 Änderung
@@ -1428,6 +1466,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 Titel geändert
@@ -1443,7 +1482,6 @@ geändert
 geändert
 aufgehoben
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1480,6 +1518,7 @@ BO/Abl. 50/2007
 BO/Abl. 26/2014
 RO/AGS 2021-164
 RO/AGS 2023-120
+RO/AGS 2025-085
 RO/AGS 2023-120
 RO/AGS 2023-120
 RO/AGS 2023-120
@@ -1501,10 +1540,31 @@ RO/AGS 2019-088
 RO/AGS 2021-164
 RO/AGS 2021-164
 RO/AGS 2023-120
-RO/AGS 2023-120
-
-21
 
 178.101
+Element
+Art. T3-1
+Titel T4
+Art. T4-1
 
-22
+Beschluss
+06.12.2023
+27.08.2025
+27.08.2025
+
+Inkrafttreten
+01.01.2024
+01.09.2025
+01.09.2025
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+
+Quelle Publikation
+RO/AGS 2023-120
+RO/AGS 2025-085
+RO/AGS 2025-085
+
+23

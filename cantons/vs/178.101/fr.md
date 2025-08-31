@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/244749/fr"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 concernant la loi sur le notariat
 (RLN)
-du 07.09.2005 (état 01.01.2024)
+du 07.09.2005 (état 01.09.2025)
 
 Le Conseil d'Etat du canton du Valais
 vu l' article 57 alinéa 1 de la Constitution cantonale;
@@ -525,7 +525,8 @@ Assurance responsabilité civile
 
 Le notaire requérant l'autorisation de pratiquer le notariat doit conclure une
 assurance civile professionnelle dont le montant de couverture minimum est
-de deux millions de francs, garantissant la réparation des dommages susceptibles d'être causés dans l'exercice de ses fonctions.
+de 2 millions de francs, garantissant la réparation des dommages susceptibles d'être causés dans l'exercice de ses fonctions. L’assurance s'étend
+également aux prétentions relatives à des dommages causés pendant la durée contractuelle mais qui ne sont émises qu'après l'expiration de l’assurance et pendant le délai légal de prescription (assurance du risque subséquent). *
 1
 
 Le contrat doit en outre stipuler que l'assureur annoncera au Département
@@ -535,6 +536,9 @@ la cessation du contrat, il doit attirer l'attention du preneur d'assurance sur
 les conséquences de l'avis qu'il s'apprête à envoyer au Département.
 2
 
+9
+
+178.101
 Art. 27
 
 Sûretés
@@ -551,9 +555,6 @@ Par son adhésion à l'Association, le notaire satisfait à son obligation de
 fournir des sûretés au sens de l'article 19 alinéa 1 lettre b de la loi sur le notariat.
 2
 
-9
-
-178.101
 Si le préjudice subi par plusieurs lésés excède le montant maximal des sûretés, les prétentions de chacun se réduisent proportionnellement au montant de leurs créances, arrêtées par le jugement ou la convention.
 3
 
@@ -587,14 +588,14 @@ l'étude principale et selon les modalités prévues par la loi sur le notariat 
 présent règlement.
 7
 
+10
+
+178.101
 Art. 28a * Autres pièces et documents à fournir en cas d’exploitation d’une
 étude sous la forme d’une société de capitaux
 Sur demande du département, le notaire transmet notamment la convention d’actionnaires, le contrat d’associés et le contrat de cession de parts sociales.
 1
 
-10
-
-178.101
 4 Comptabilité et contrôle restreint *
 Art. 29
 
@@ -631,6 +632,9 @@ aux arrondissements du registre foncier.
 Le conservateur du registre foncier ou son suppléant procèdent à l'inspection des études des notaires de leur arrondissement, ainsi qu'à leurs minutes. En cas d'empêchement, le chef du service cantonal du registre foncier désigne un inspecteur ad hoc.
 2
 
+11
+
+178.101
 Le rapport ordinaire d'inspection doit avoir été remis au Département dans
 les 30 jours suivant l'inspection.
 3
@@ -642,9 +646,6 @@ Inspection extraordinaire
 Les inspecteurs peuvent procéder en tout temps à des inspections supplémentaires conformément à l'article 63 alinéa 2 de la loi sur le notariat.
 1
 
-11
-
-178.101
 L'inspecteur adresse au département et au notaire concerné le rapport
 spécial d'inspection, 30 jours au plus après le contrôle.
 2
@@ -690,6 +691,9 @@ Droit de préemption
 Il est du devoir du notaire d'aviser les ayants droit du cas de préemption légal ou conventionnel annoté, d'en recevoir avis d'exercice ou de renonciation.
 1
 
+12
+
+178.101
 Art. 36
 
 Déclaration sous serment
@@ -698,9 +702,6 @@ La déclaration sous serment, prévue à l'article 91 de la loi sur le notariat,
 est rendue en la forme suivante:
 1
 
-12
-
-178.101
 Le notaire dit au déclarant: "Vous jurez (ou vous promettez) que la déclaration que vous avez signée est entièrement conforme à la vérité, et vous reconnaissez avoir été rendu attentif aux conséquences civiles et pénales
 d'une déclaration fausse dans un titre."
 Sur quoi, le déclarant répond en levant la main droite: "Je le jure" ou "je le
@@ -749,13 +750,13 @@ Périodicité
 Le répertoire des minutes et celui des actes en brevet font l'objet d'un classement chronologique annuel.
 1
 
+13
+
+178.101
 Le répertoire des actes pour cause de mort fait l'objet d'un classement
 chronologique continu, sans égard à l'année de réception.
 2
 
-13
-
-178.101
 Art. 41
 
 Tenue en la forme électronique
@@ -803,6 +804,9 @@ les répertoires, les actes et les documents mentionnés à l'article 26 alinéa
 de la loi sur le notariat. *
 5
 
+14
+
+178.101
 Art. 43
 
 Archives
@@ -813,9 +817,6 @@ confiés, copies d'actes en brevet, ainsi que toutes les pièces justificatives
 mentionnées dans ces actes. *
 1
 
-14
-
-178.101
 Il établit, sous la supervision du conservateur du registre foncier, les authentifications de copies. *
 2
 
@@ -859,6 +860,9 @@ civil ou qui leur ont été communiqué.
 La centrale valaisanne des testaments avise le notaire et le juge de commune concernés de l'existence d'une disposition pour cause de mort.
 2
 
+15
+
+178.101
 Toute inscription ou avis émanant de la centrale valaisanne des testaments
 donne lieu à la perception d'un émolument de 20 francs.
 3
@@ -866,9 +870,6 @@ donne lieu à la perception d'un émolument de 20 francs.
 Le service cantonal du registre foncier est responsable de la centrale valaisanne des testaments. Il peut émettre des directives en la matière.
 4
 
-15
-
-178.101
 Art. 46
 1
 
@@ -926,15 +927,15 @@ La tenue des répertoires et la conservation des actes reçus avant l'entrée
 en vigueur du présent règlement demeurent soumises à l'ancien droit.
 3
 
+16
+
+178.101
 Dans l'année à compter de l'entrée en vigueur du présent règlement,
 toutes les autorisations d'ouvrir une étude secondaire délivrées sous l'ancien
 droit deviennent caduques, sauf décision contraire du département, rendue
 sur requête de l'intéressé.
 4
 
-16
-
-178.101
 Art. 50
 
 Abrogation et modification
@@ -982,6 +983,13 @@ Art. T3-1 *
 Les faits qui se sont produits avant l’entrée en vigueur de la modification du
 montant des sûretés mentionnées à l’article 27 alinéa 1 du règlement sont
 régis par l’ancien droit.
+1
+
+T4 Disposition transitoire de la modification du 27 août 2025 *
+Art. T4-1 *
+Les notaires déjà autorisés à exercer en Valais lors de l’entrée en vigueur
+de la présente modification et dont l'assurance responsabilité civile professionnelle ne satisfait pas à la condition de la couverture du risque subséquent énoncée à l'article 26 alinéa 1 sont tenus de s'y conformer d'ici au 31
+décembre 2028.
 1
 
 18
@@ -1257,6 +1265,34 @@ RO/AGS 2023-120
 19
 
 178.101
+Adoption
+27.08.2025
+27.08.2025
+27.08.2025
+
+20
+
+Entrée en vigueur
+01.09.2025
+01.09.2025
+01.09.2025
+
+Elément
+Art. 26 al. 1
+Titre T4
+Art. T4-1
+
+Modification
+modifié
+introduit
+introduit
+
+Source publication
+RO/AGS 2025-085
+RO/AGS 2025-085
+RO/AGS 2025-085
+
+178.101
 
 Tableau des modifications par disposition
 Elément
@@ -1289,6 +1325,7 @@ Art. 20 al. 2
 Art. 21 al. 1
 Art. 21 al. 1
 Art. 25 al. 2
+Art. 26 al. 1
 Art. 27 al. 1
 Art. 28a
 Titre 4
@@ -1310,9 +1347,6 @@ Art. T1-1
 Titre T2
 Art. T2-1
 Titre T3
-Art. T3-1
-
-20
 
 Adoption
 07.09.2005
@@ -1344,6 +1378,7 @@ Adoption
 18.06.2014
 01.12.2021
 06.12.2023
+27.08.2025
 06.12.2023
 06.12.2023
 06.12.2023
@@ -1364,7 +1399,6 @@ Adoption
 16.10.2019
 01.12.2021
 01.12.2021
-06.12.2023
 06.12.2023
 
 Entrée en vigueur
@@ -1397,6 +1431,7 @@ Entrée en vigueur
 01.01.2015
 01.01.2022
 01.01.2024
+01.09.2025
 01.01.2024
 01.01.2024
 01.01.2024
@@ -1417,7 +1452,6 @@ Entrée en vigueur
 01.12.2019
 01.01.2022
 01.01.2022
-01.01.2024
 01.01.2024
 
 Modification
@@ -1451,6 +1485,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 titre modifié
@@ -1466,7 +1501,6 @@ modifié
 modifié
 abrogé
 modifié
-introduit
 introduit
 introduit
 introduit
@@ -1503,6 +1537,7 @@ BO/Abl. 50/2007
 BO/Abl. 26/2014
 RO/AGS 2021-164
 RO/AGS 2023-120
+RO/AGS 2025-085
 RO/AGS 2023-120
 RO/AGS 2023-120
 RO/AGS 2023-120
@@ -1524,8 +1559,33 @@ RO/AGS 2019-088
 RO/AGS 2021-164
 RO/AGS 2021-164
 RO/AGS 2023-120
-RO/AGS 2023-120
-
-178.101
 
 21
+
+178.101
+Elément
+Art. T3-1
+Titre T4
+Art. T4-1
+
+22
+
+Adoption
+06.12.2023
+27.08.2025
+27.08.2025
+
+Entrée en vigueur
+01.01.2024
+01.09.2025
+01.09.2025
+
+Modification
+introduit
+introduit
+introduit
+
+Source publication
+RO/AGS 2023-120
+RO/AGS 2025-085
+RO/AGS 2025-085
