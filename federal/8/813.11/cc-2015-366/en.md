@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordinance of 5 June 2015 on Protection against Dangerous Substances and Preparations (Chemicals Ordinance, ChemO)"
 short: "ChemO"
 lang: "en"
-version: "2024-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20241004/en/xml/fedlex-data-admin-ch-eli-cc-2015-366-20241004-en-xml-4.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20250901/en/xml/fedlex-data-admin-ch-eli-cc-2015-366-20250901-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Protection against Dangerous Substances and Preparations
 
 (Chemicals Ordinance, ChemO)
 
-of 5 June 2015 (Status as of 4 October 2024)
+of 5 June 2015 (Last amended on 1 September 2025)
 
 The Swiss Federal Council,
 
@@ -1510,14 +1510,45 @@ Annex 2
 
 ## 1 Technical provisions for classification, labelling and packaging of substances and preparations
 
-For classification, labelling and packaging of substances and preparations, Annexes I–VII to the CLP Regulation[^186] apply.
+For classification, labelling and packaging of substances and preparations, Annexes I–VII to the CLP Regulation[^186] apply. The following amendments to the CLP Regulation are authoritative for Switzerland:
+
+| Amendments to the CLP Regulation authoritative for Switzerland | Reference in the Official Journal of the EU (OJ.) | Summary |
+|---|---|---|
+| Commission Regulation (EC) <br>No 790/2009 of 10 August 2009 | OJ. L 235 of 5.9.2009, p. 1 | 1st adaptation of the CLP-Regulation to technical progress (ATP) |
+| Commission Regulation (EC) <br>No 286/2011 of 10 March 2011 | OJ. L 83 of 30.3.2011, p. 1 | 2nd ATP |
+| Commission Regulation (EC) <br>No 618/2012 of 10 July 2012 | OJ. L 179 of 11.7.2012, p. 3 | 3rd ATP |
+| Commission Regulation (EC) <br>No 487/2013 of 8 May 2013 | OJ. L 149 of 1.6.2013, p. 1 | 4th ATP |
+| Commission Regulation (EC) <br>No 758/2013 of 7 August 2013 | OJ. L 216 of 10.8.2013, p. 1 | Corrections in Annex VI <br>(errors in 1st ATP). |
+| Commission Regulation (EC) <br>No 944/2013 of 2 October 2013 | OJ. L 261 of 3.10.2013, p. 5 | 5th ATP |
+| Commission Regulation (EC) <br>No 605/2014 of 5 June 2014 | OJ. L 167 of 6.6.2014, p. 36 | 6th ATP |
+| Commission Regulation (EC) <br>No 1297/2014 of 5 December 2014 | OJ. L 350 of 6.12.2014, p. 1 | Protection against liquid caps |
+| Commission Regulation (EU)2015/1221 of 24 July 2015 | OJ. L 197 of 25.7.2015, <br>p. 10 | 7th ATP |
+| Commission Regulation (EU)2016/918 of 19 May 2016 | OJ. L 156 of 14.6.2016, p. 1 | 8th ATP |
+| Commission Regulation (EU)2016/1179 of 19 July 2016 | OJ. L 195 of 20.7.2016, <br>p. 11 | 9th ATP |
+| Commission Regulation (EU)2017/776 of 4 May 2017 | OJ. L 116 of 5.5.2017, p. 1 | 10th ATP |
+| Commission Regulation (EU)2018/669 of 16 April 2018 | OJ. L 115 of 4.5.2018, p. 1 | 11th ATP |
+| Commission Regulation (EU)2019/521 of 27 March 2019 | ABl L 86 of 28.3.2019, p. 1 | 12th ATP |
+| Commission Regulation (EU)2018/1480 of 4 October 2018 | OJ. L 251 of 5.10.2018, p. 1 | 13th ATP |
+| Commission Delegated Regulation (EU)2020/217 of 4 October 2019 | OJ. L 44 of 18.2.2020, p. 1 | 14th ATP |
+| Commission Delegated Regulation (EU)2020/1182 of 19 May 2020 | OJ. L 261 of 11.8.2020, p. 2 | 15th ATP |
+| Commission Delegated Regulation (EU)2021/643 of 3 February 2021 | OJ. L 133 of 20.4.2021, p. 1 | 16th ATP |
+| Commission Delegated Regulation (EU)2021/797 of 8 March 2021 | OJ. L 176 of 19.5.2021, p. 1 | Correction<br>in Annexes II <br>and VI (titanium dioxide, TiO2) |
+| Commission Delegated Regulation (EU)2021/849 of 11 March 2021 | OJ. L 188 of 28.5.2021, <br>p. 27 | 17th ATP |
+| Commission Delegated Regulation (EU)2021/1962 of 12 August 2021 | OJ. L 400 of 12.11.2021, <br>p. 16. | Correction of substance entries in Annex VI |
+| Commission Delegated Regulation (EU)2022/692 of 16 February 2022 | OJ. L 129 of 3.5.2022, p. 1 | 18th ATP |
+| Commission Delegated Regulation (EU)2023/1434 of 25 April 2023 | OJ. L 176 of 11.7.2023, <br>p. 3–5. | 19th ATP |
+| Commission Delegated Regulation (EU)2023/1435 of 2 May 2023 | OJ. L 176 of 11.7.2023, <br>p. 6. | 20th ATP |
+| Commission Delegated Regulation (EU)2023/707 of 19 December 2022 | OJ. L 93 of 31.3.2023, p. 7. | ATP ‘New hazard classes’ |
+| Commission Delegated Regulation (EU)2024/197 of 19 October 2023 | OJ. L, 2024/197, 5.1.2024 | 21st ATP |
+| Commission Delegated Regulation (EU)2024/2564 of 19 June 2024 | OJ. L, 2024 /2564, 30.9.2024 | 22nd ATP |
+| Commission Delegated Regulation (EU)2025/1222 of 2 April 2025 | OJ. L, 2025 / 1222, 20.6.2025 | 23rd ATP |
 
 ## 2 Methods for testing the properties of substances and preparations
 
 Tests designed to determine the properties of substances and preparations shall be carried out in accordance with:
 
 - a. the test methods specified in Regulation (EC) No 440/2008[^187];
-- b. the OECD Guidelines for the Testing of Chemicals, in the version dated 25 June 2024[^188]; or
+- b. the OECD Guidelines for the Testing of Chemicals, in the version dated 25 June 2025[^188]; or
 - c. the test methods specified in the UN Manual of Tests and Criteria[^189].
 
 ## 3 Requirements for the Safety Data Sheet
@@ -1588,11 +1619,17 @@ Substances that are listed in Delegated Regulation (EU) 2023/1435[^205] (20th AT
 
 15.3. Substances that are listed in Delegated Regulation (EU) 2024/197[^207] (21st ATP), and preparations that contain such substances, may be suppled until 31 August 2025 if their classification and labelling do not meet the requirements of the said Regulation.
 
+## 16 Transitional provision to the amendment of 31 July 2025
+
+16.1. Substances listed in Delegated Regulation (EU) 2024/2564<sup>[^208]</sup> (22nd ATP) and preparations that contain such substances may be suppled until 30 April 2026 if their classification and labelling do not meet the requirements of the said Regulation.
+
+16.2. Substances listed in Delegated Regulation (EU) 2025/1222<sup>[^209]</sup> (23rd ATP) and preparations that contain such substances may be suppled until 31 January 2027 if their classification and labelling do not meet the requirements of the said Regulation.
+
 Annex 3
 
 (Art. 5 para. 2 and 3, 19 let. c and d, 70 para. 1 and 84 let. b)
 
-# List of substances of very high concern (candidate list)[^208]
+# List of substances of very high concern (candidate list)[^210]
 
 Annex 4
 
@@ -1606,7 +1643,7 @@ Annex 4
 
 1.2 Whether the information specified in numbers 7–10 is required depends on the quantity placed on the market.
 
-1.3 In the case of references to Annexes VII–XI of the REACH Regulation[^209], the requirements in relation to nanomaterials and nanoforms need not be complied with.
+1.3 In the case of references to Annexes VII–XI of the REACH Regulation[^211], the requirements in relation to nanomaterials and nanoforms need not be complied with.
 
 ## 2 General notifier information
 
@@ -1646,7 +1683,7 @@ The following information is to be provided:
 
 The following is to be indicated:
 
-- a. the classification of the substance in accordance with Article 6 paragraph 1 for all hazard classes and categories in the CLP Regulation[^210]; if no classification has been given for a hazard class or differentiation of a hazard class, the reasons are to be provided;
+- a. the classification of the substance in accordance with Article 6 paragraph 1 for all hazard classes and categories in the CLP Regulation[^212]; if no classification has been given for a hazard class or differentiation of a hazard class, the reasons are to be provided;
 - b. the labelling of the substance in accordance with Article 10;
 - c. any specific concentration limits resulting from the application of Article 10 of the CLP Regulation.
 
@@ -1726,14 +1763,14 @@ Annex 5
 
 # Substances and preparations in Groups 1 and 2
 
-## 1 Substances and preparations labelled in accordance with the CLP Regulation[^211]
+## 1 Substances and preparations labelled in accordance with the CLP Regulation[^213]
 
 ### 1.1 Group 1
 
-| a. | [Bild] in conjunction with | H300[^212]: Fatal if swallowed, or H310: Fatal in contact with skin, or H330: Fatal if inhaled, or combinations of the above hazard statements |
+| a. | [Bild] in conjunction with | H300[^214]: Fatal if swallowed, or H310: Fatal in contact with skin, or H330: Fatal if inhaled, or combinations of the above hazard statements |
 |---|---|---|
 | b. | [Bild] |  |
-| c. | Substances and preparations labelled as follows in accordance with Annex 1.10 to the ORRChem[^213]: |  |
+| c. | Substances and preparations labelled as follows in accordance with Annex 1.10 to the ORRChem[^215]: |  |
 |  | [Bild] in conjunction with | H340: May cause genetic defects, or H350: May (*if inhaled*) cause cancer, or H360: May damage fertility or the unborn child |
 
 ### 1.2 Group 2
@@ -1751,7 +1788,7 @@ Annex 5
 
 ### 2.1 Group 1
 
-| a. | [Bild] in conjunction with | R28[^214]: Very toxic if swallowed, or R27: Very toxic in contact with skin, or R26: Very toxic by inhalation, or combinations of the above R phrases |
+| a. | [Bild] in conjunction with | R28[^216]: Very toxic if swallowed, or R27: Very toxic in contact with skin, or R26: Very toxic by inhalation, or combinations of the above R phrases |
 |---|---|---|
 | b. | [Bild] |  |
 | c. | Substances and preparations labelled as follows in accordance with Annex 1.10 to the ORRChem: |  |
@@ -1776,17 +1813,17 @@ Annex 6
 
 The following legislation shall be amended as follows:
 
-...[^215]
+...[^217]
 
 Annex 7
 
 (Art. 26 para. 1 let. j and 84 let. d)
 
-# List of new substances for which notification is not required[^216]
+# List of new substances for which notification is not required[^218]
 
 ## Transitional Provision of 9 August 2022
 
-The substances “Pigment Red 3100 (TKP 50106)”, “Fadex (MU05004) AS PK” and “FSM-004Y”, which were deleted from Annex 7[^217] by the Amendment of 9 August 2022, may continue to be placed on the market without notification until 31 December 2023.
+The substances “Pigment Red 3100 (TKP 50106)”, “Fadex (MU05004) AS PK” and “FSM-004Y”, which were deleted from Annex 7[^219] by the Amendment of 9 August 2022, may continue to be placed on the market without notification until 31 December 2023.
 
 [^1]: SR 455
 [^2]: SR 813.1
@@ -1973,10 +2010,10 @@ The substances “Pigment Red 3100 (TKP 50106)”, “Fadex (MU05004) AS PK” a
 [^183]: SR 814.82
 [^184]: SR 814.012
 [^185]: SR 941.20
-[^186]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353 of 31.12.2008, p. 1; last amended by Delegated Regulation (EU) 2024/197, OJ. L, 2024/197 of 5.1.2024.
-[^187]: Commission Regulation (EC) No 440/2008 of 30 May 2008 laying down test methods pursuant to Regulation (EC) No 1907/2006 of the European Parliament and of the Council on the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), OJ L 142 of 31.5.2008, p. 1; last amended by Regulation (EU) 2023/464, OJ. L 68 of 6.3.2023, p. 37.
-[^188]: The OECD Guidelines for the Testing of Chemicals are available online free of charge at: www.oecd-ilibrary.org/environment/oecd-guidelines-for-the-testing-of-chemicals_72d77764-en .
-[^189]: The Manual (eighth revised edition 2023) is available free of charge online at: www.unece.org/transport/standards/transport/dangerous-goods/un-manual-tests-and-criteria-rev8-2023 .
+[^186]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353 of 31.12.2008, p. 1.
+[^187]: Commission Regulation (EC) No 440/2008 of 30 May 2008 laying down test methods pursuant to Regulation (EC) No 1907/2006 of the European Parliament and of the Council on the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), OJ L 142 of 31.5.2008, p. 1; last amended by Regulation (EU) 2024/2492, OJ. L 2024/2492, 24.9.2024.
+[^188]: The OECD Guidelines for the Testing of Chemicals are available online free of charge at: www.oecd.org/en/topics/sub-issues/testing-of-chemicals/test-guidelines.html.
+[^189]: The Manual (eighth revised edition 2023 and Amendment 1 2025) is available free of charge online at: www.unece.org/transport/standards/transport/dangerous-goods/un-manual-tests-and-criteria-rev8-2023 and www.unece.org/transport/documents/2025/02/reports/amendments-eighth-revised-edition-manual-tests-and-criteria .
 [^190]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30.12.2006, p. 1; last amended by Commission Regulation (EU) 2015/830, OJ L 132 of 29.5.2015, p. 8.
 [^191]: Commission Regulation (EU) No 286/2011 of 10 March 2011 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 83 of 30.3.2011, p. 1.
 [^192]: Commission Regulation (EU) No 487/2013 of 8 May 2013 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 149 of 1.6.2013, p. 1.
@@ -1995,13 +2032,15 @@ The substances “Pigment Red 3100 (TKP 50106)”, “Fadex (MU05004) AS PK” a
 [^205]: Commission Delegated Regulation (EU) 2023/1435 of 2 May 2023 amending Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures as regards the modification of entries in Part 3 of Annex VI for 2-ethylhexanoic acid and its salts, boric acid, diboron trioxide, tetraboron disodium heptaoxide hydrate, disodium tetraborate anhydrous, orthoboric acid sodium salt, disodium tetraborate decahydrate, and disodium tetraborate pentahydrate , last amended by OJ. L 176 of 11.7.2023, p. 6.
 [^206]: Commission Delegated Regulation (EU) 2023/707 of 19 December 2022 amending Regulation (EC) No 1272/2008 as regards hazard classes and criteria for the classification, labelling and packaging of substances and mixtures, last amended by OJ. L 93 of 31.3.2023, p. 7.
 [^207]: Commission Delegated Regulation (EU) 2024/197 of 19 October 2023 amending Regulation (EC) No 1272/2008 as regards the harmonised classification and labelling of certain substances, last amended by OJ.L, 2024/197 of 5.1.2024.
-[^208]: The content of this Annex is published in the AS and SR by reference only. It can be found at: https://fedlex.data.admin.ch/eli/oc/2024/404 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. The Candidate List is valid in the version of 1 Sept.2024 and contains 240 substances and substance groups.
-[^209]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30.12.2006, p. 1; last amended by Regulation (EU) No 2022/477, OJ L 216 of 23.5.2022, p. 38.
-[^210]: See footnote to Annex 2 No 1.
-[^211]: See footnote to Art. 2 para. 4.
-[^212]: The number of the hazard statement need not appear in the labelling.
-[^213]: SR 814.81
-[^214]: The number of the R phrase need not appear in the labelling.
-[^215]: The amendments may be consulted under AS 2015 1903.
-[^216]: This Annex is not published in the AS or the SR. Its content is available free of charge at https://fedlex.data.admin.ch/eli/oc/2022/444 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. The list of substances for which no notification is required has been updated to 1 Sept 2022 and contains 0 substances.
-[^217]: The content of the list may be inspected free of charge in accordance with the previous law at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Chemicals Ordinance. Until the Amendment of 9 August 2022, the list applies in its version of 1 May 2022 and contains the 3 substances mentioned..
+[^208]: Commission Delegated Regulation (EU) 2024/2564 of 19 June 2024 amending Regulation (EC) No 1272/2008 of the European Parliament and of the Council as regards the harmonised classification and labelling of certain substances, last amended by OJ. L, 2024/2564, 30.9.2024.
+[^209]: Commission Delegated Regulation (EU) 2025/1222 of 2 April 2025 amending Regulation (EC) No 272/2008 of the European Parliament and of the Council as regards the harmonised classification and labelling of certain substances, last amended by OJ. L, 2025/1222, 20.6.2025.
+[^210]: The content of this Annex is published in the AS and SR by reference only. It can be found at: https://fedlex.data.admin.ch/eli/oc/2025/506 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. The Candidate List is valid in the version of 1 Sept. 2025 and contains 247 substances and substance groups.
+[^211]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30.12.2006, p. 1; last amended by Regulation (EU) No 2022/477, OJ L 216 of 23.5.2022, p. 38.
+[^212]: See footnote to Annex 2 No 1.
+[^213]: See footnote to Art. 2 para. 4.
+[^214]: The number of the hazard statement need not appear in the labelling.
+[^215]: SR 814.81
+[^216]: The number of the R phrase need not appear in the labelling.
+[^217]: The amendments may be consulted under AS 2015 1903.
+[^218]: This Annex is not published in the AS or the SR. Its content is available free of charge at https://fedlex.data.admin.ch/eli/oc/2022/444 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. The list of substances for which no notification is required has been updated to 1 Sept 2022 and contains 0 substances.
+[^219]: The content of the list may be inspected free of charge in accordance with the previous law at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Chemicals Ordinance. Until the Amendment of 9 August 2022, the list applies in its version of 1 May 2022 and contains the 3 substances mentioned..
