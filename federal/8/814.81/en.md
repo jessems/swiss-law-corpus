@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinance of 18 May 2005 on the Reduction of Risks relating to the Use of Certain Particularly Dangerous Substances, Preparations and Articles (Chemical Risk Reduction Ordinance, ORRChem)"
 short: "ORRChem"
 lang: "en"
-version: "2025-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20250602/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20250602-en-xml.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20250901/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20250901-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Reduction of Risks relating to the Use of Certain Particula
 
 (Chemical Risk Reduction Ordinance, ORRChem)
 
-of 18 May 2005 (Status as of 2 June 2025)
+of 18 May 2005 (Last amended on 1 September 2025)
 
 The Swiss Federal Council,
 
@@ -3917,7 +3917,7 @@ Annex 2.10
 - b. according to the state of the art, the refrigerant stable in the atmosphere with the lowest impact on climate has been selected; and
 - c. state-of-the-art measures have been taken to prevent refrigerant emissions.
 
-<sup>4</sup><sup>ter</sup> The prohibition specified in Number 2.1 paragraph 4 letter c does not apply if:
+<sup>4ter</sup> The prohibition specified in Number 2.1 paragraph 4 letter c does not apply if:
 
 - a.
   according to the state of the art, it would not be possible to comply with the following standards[^151] without the use of a refrigerant stable in the atmosphere that has a global warming potential of 150 or more:
@@ -5090,8 +5090,8 @@ For batteries in electrical and electronic equipment, Annex 2.15 applies.
 [^73]: Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive), OJ L 263 of 9.10.2007, p. 1; last amended by Regulation (EU) 2017/1347, OJ L 192 of 24.7.2017, p. 1.
 [^74]: In force since 1 June 2021 (AS 2019 1495).
 [^75]: The standard may be inspected free of charge or obtained for a fee from the Swiss Association for Standardization (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
-[^76]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1; last amended by Regulation (EU) 2023/1132, OJ L 149 of 9.6.2023, p. 49.
-[^77]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Delegated Regulation (EU) 2023/1435, OJ L 176 of 11.7.2023, p. 6.
+[^76]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1; last amended by Regulation (EU) 2025/1731, OJ L, 2025/1731, 11.8.2025.
+[^77]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Delegated Regulation (EU) 2024/197, OJ L, 2024/197, 5.1.2024.
 [^78]: See footnote to No 1 para. 1.
 [^79]: SR 817.02
 [^80]: Commission Regulation (EU) 2023/1132 of 8 June 2023 amending Regulation (EC) No 1907/2006 of the European Parliament and of the Council as regards carcinogenic, mutagenic or reproductive toxicant substances subject to restrictions, last amended by OJ L 149 of 9.6.2023, p. 49.

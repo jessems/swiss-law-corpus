@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2025-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20250602/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20250602-de-xml-1.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20250901/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20250901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zur Reduktion von Risiken beim Umgang <br>mit bestimmten besonders
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
 
-vom 18. Mai 2005 (Stand am 2. Juni 2025)
+vom 18. Mai 2005 (Stand am 1. September 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1592,7 +1592,7 @@ Anhang 1.10
 
 ## 1 Verbot
 
-<sup>1</sup> Krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe nach Anhang XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/2006 (EU-REACH-Verordnung)[^76] sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen nicht an die breite Öffentlichkeit abgegeben werden, wenn ihr Massengehalt den massgebenden Grenzwert nach Anhang I Ziffer 1.1.2.2 der Verordnung (EG) Nr. 1272/<br>2008[^77] übersteigt.
+<sup>1</sup> Krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe nach Anhang XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/2006 (EU-REACH-Verordnung)[^76] sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen nicht an die breite Öffentlichkeit abgegeben werden, wenn ihr Massengehalt den massgebenden Grenzwert nach Anhang I Ziffer 1.1.2.2 der Verordnung (EG) Nr. 1272/2008[^77] übersteigt.
 
 <sup>2</sup> Das Bundesamt für Gesundheit (BAG) passt im Einvernehmen mit dem Bundesamt für Umwelt (BAFU) sowie dem SECO Absatz 1 an Änderungen von Anhang XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/2006 an.
 
@@ -5086,8 +5086,8 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 [^73]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2017/1347, ABl. L 192 vom 24.7.2017, S. 1.
 [^74]: In Kraft seit 1. Juni 2021 (AS 2019 1495).
 [^75]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
-[^76]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2023/1132, ABl. L 149 vom 9.6.2023, S. 49.
-[^77]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch delegierte Verordnung (EU) 2023/1435, ABl. L 176 vom 11.7.2023, S. 6.
+[^76]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2025/1731, ABl. L, 2025/1731, 11.8.2025.
+[^77]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2024/197, ABl. L, 2024/197, 5.1.2024.
 [^78]: Siehe Fussnote zu Ziffer 1 Absatz 1.
 [^79]: SR 817.02
 [^80]: Verordnung (EU) 2023/1132 der Kommission vom 8. Juni 2023 zur Änderung der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates in Bezug auf krebserzeugende, erbgutverändernde oder fortpflanzungsgefährdende Stoffe, die Beschränkungen unterliegen, Fassung gemäss ABl. L 149 vom 9.6.2023, S. 49.
