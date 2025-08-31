@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.211"
 title: "Verordnung zum Einführungsgesetz zum Arbeitsrecht"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.211/versions/3523/show_as_json"
+version: "2025-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.211/versions/3836/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1578"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Einführungsgesetz zum Arbeitsrecht
 
 (V EG ArR)
 
-Vom 23.05.2012 (Stand 01.07.2024)
+Vom 23.05.2012 (Stand 01.09.2025)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 2 Abs. 2, 3, 5, 13 und 25 des Einführungsgesetzes zum Arbeitsrecht (EG ArR) vom 8. November 2011[^1], \*
+gestützt auf die §§ 2 Abs. 2, 3, 5, 7, 13 und 25 des Einführungsgesetzes zum Arbeitsrecht (EG ArR) vom 8. November 2011[^1], \*
 
 beschliesst:
 
@@ -65,6 +65,10 @@ beschliesst:
 ###### § 6 Gesuche, Anzeigen
 
 <sup>1</sup> Bewilligungs- und Genehmigungsgesuche sowie Anzeigen wegen Nichtbefolgung der Arbeitsgesetzgebung und gestützt darauf erlassene Verfügungen sind dem AWA einzureichen, wenn gemäss den eidgenössischen Vorschriften nichts anderes gilt.
+
+###### § 6a \* Bewilligungsfreie Sonntagsverkäufe
+
+<sup>1</sup> Die Gemeinden entscheiden mindestens neun Monate vor dem massgebenden Termin über die Festlegung eines weiteren Sonntagsverkaufstags. Sie melden dem AWA den weiteren Sonntagsverkaufstag spätestens zehn Tage nach Eintritt der Rechtskraft ihres entsprechenden Beschlusses.
 
 ## 1.3. … \*
 
@@ -148,6 +152,8 @@ Grünenfelder
 | 13.03.2024 | 01.07.2024 | § 9 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 10 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 11 | aufgehoben | 2024/04-03 |
+| 27.11.2024 | 01.09.2025 | Ingress | geändert | 2025/05-01 |
+| 27.11.2024 | 01.09.2025 | § 6a | eingefügt | 2025/05-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -155,6 +161,8 @@ Grünenfelder
 |---|---|---|---|---|
 | Erlass | 23.05.2012 | 01.09.2012 | Erstfassung | 2012/5-04 |
 | Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| Ingress | 27.11.2024 | 01.09.2025 | geändert | 2025/05-01 |
+| § 6a | 27.11.2024 | 01.09.2025 | eingefügt | 2025/05-01 |
 | Titel 1.3. | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 7 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 7 Abs. 1, lit. a) | 05.11.2014 | 01.01.2015 | geändert | 2014/6-18 |
