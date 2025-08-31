@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.423"
 title: "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2025-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/415.423/versions/1930/show_as_json"
+version: "2025-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/415.423/versions/1931/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13896"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren an der Hochschule Luzern, FH Zentralschweiz
 
 (Gebührenverordnung-HSLU)
 
-vom 14.12.2012 (Stand 01.03.2025)
+vom 14.12.2012 (Stand 01.09.2025)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -57,6 +57,8 @@ beschliesst:
 
 - a. für immatrikulierte Studierende pro Semester Fr. 800.–;
 - b. für Hörerinnen und Hörer, pro Semester mindestens Fr. 200.– bis maximal Fr. 800.–, abgestuft nach Zahl der ECTS-Punkte aller besuchten Veranstaltungen.
+
+<sup>1<sup>bis</sup></sup> Ausländische Studierende haben neben den allgemeinen Studiengebühren eine zusätzliche Studiengebühr von Fr. 500.– pro Semester zu entrichten. Dies gilt nicht für ausländische Studierende, deren Wohnsitzkanton für sie FHV-Beiträge leistet. \*
 
 <sup>2</sup> Weitere Kosten, namentlich für Lehrmittel, Arbeitsmaterialien oder Studienreisen, werden zusätzlich kostendeckend in Rechnung gestellt.
 
@@ -145,7 +147,7 @@ Ursprüngliche Fundstelle: OGS 2012, 85
 
 geändert durch:
 
-- Nachtrag vom 13. Dezember 2024, in Kraft seit 1. März 2025 (OGS 2025, 2)
+- Nachtrag vom 13. Dezember 2024, in Kraft seit 1. März 2025, Art. 4 Abs. 1bis in Kraft seit 1. September 2025 (OGS 2025, 2)
 
 OGS 2012, 85
 
@@ -162,6 +164,7 @@ OGS 2012, 85
 | 04.07.2013 | 01.09.2013 | Titel 6. | geändert | OGS 2013, 38 |
 | 13.12.2024 | 01.03.2025 | Art. 3 Abs. 1 | geändert | OGS 2025, 2 |
 | 13.12.2024 | 01.03.2025 | Art. 3 Abs. 5 | geändert | OGS 2025, 2 |
+| 13.12.2024 | 01.09.2025 | Art. 4 Abs. 1<sup>bis</sup> | eingefügt | OGS 2025, 2 |
 | 13.12.2024 | 01.03.2025 | Art. 5 Abs. 1 | geändert | OGS 2025, 2 |
 | 13.12.2024 | 01.03.2025 | Art. 8 Abs. 1 | geändert | OGS 2025, 2 |
 
@@ -172,6 +175,7 @@ OGS 2012, 85
 | Erlass | 14.12.2012 | 01.03.2013 | Erstfassung | OGS 2012, 85 |
 | Art. 3 Abs. 1 | 13.12.2024 | 01.03.2025 | geändert | OGS 2025, 2 |
 | Art. 3 Abs. 5 | 13.12.2024 | 01.03.2025 | geändert | OGS 2025, 2 |
+| Art. 4 Abs. 1<sup>bis</sup> | 13.12.2024 | 01.09.2025 | eingefügt | OGS 2025, 2 |
 | Art. 5 Abs. 1 | 13.12.2024 | 01.03.2025 | geändert | OGS 2025, 2 |
 | Titel 3a. | 04.07.2013 | 01.09.2013 | eingefügt | OGS 2013, 38 |
 | Art. 7a | 04.07.2013 | 01.09.2013 | eingefügt | OGS 2013, 38 |
