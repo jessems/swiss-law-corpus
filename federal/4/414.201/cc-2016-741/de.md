@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Verordnung vom 23. November 2016 zum Hochschulförderungs- und -koordinationsgesetz (V-HFKG)"
 short: "V-HFKG"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2016-741-20220701-de-xml-5.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20250901/de/xml/fedlex-data-admin-ch-eli-cc-2016-741-20250901-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>zum Hochschulförderungs- und -koordinationsgesetz
 
 (V-HFKG)
 
-vom 23. November 2016 (Stand am 1. Juli 2022)
+vom 23. November 2016 (Stand am 1. September 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -771,6 +771,8 @@ Die Kohäsionsbeiträge betragen von den Mitteln, die für die Ausrichtung der G
 
 <sup>3</sup> Artikel 58 gilt vom 1. April 2020 bis zum 31. Dezember 2025.[^21]
 
+<sup>4</sup> Die Geltungsdauer von Artikel 58 nach Absatz 3 wird bis zum 31. Dezember 2026 verlängert.[^22]
+
 [^1]: SR 414.20
 [^2]: Ausdruck gemäss Anhang Ziff. 3 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
 [^3]: Ausdruck gemäss Anhang Ziff. 3 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607). Diese Änd. wurde im ganzen Erlass berücksichtigt.
@@ -792,3 +794,4 @@ Die Kohäsionsbeiträge betragen von den Mitteln, die für die Ausrichtung der G
 [^19]: AS 1996 2588; 2002 953; 2005 4635; 2006 2197; 2012 3655
 [^20]: AS 1996 2588; 2002 953; 2005 4635; 2006 2197; 2012 3655
 [^21]: Eingefügt durch Ziff. I der V vom 26. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 711).
+[^22]: Eingefügt durch Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Sept. 2025 (AS 2025 345).

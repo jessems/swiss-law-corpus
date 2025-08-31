@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Ordonnance du 23 novembre 2016 relative à la loi sur l'encouragement et la coordination des hautes écoles (O-LEHE)"
 short: "O-LEHE"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-741-20220701-fr-xml-5.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20250901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-741-20250901-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la loi sur l’encouragement <br>et la coordination de
 
 (O-LEHE)
 
-du 23 novembre 2016 (Etat le 1<sup>er</sup> juillet 2022)
+du 23 novembre 2016 (État le 1<sup>er</sup> septembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -720,7 +720,7 @@ Le DEFR règle le détail du droit aux contributions, de l’établissement des 
 
 <sup>1</sup> L’ordonnance du 12 novembre 2014 relative à la loi sur l’encouragement et la coordination des hautes écoles[^16] est abrogée.
 
-<sup>2</sup> ...[^17]
+<sup>2</sup> …[^17]
 
 ## Section 3 Dispositions transitoires
 
@@ -771,6 +771,8 @@ Dans l’enveloppe disponible pour les contributions de base, les fonds de cohé
 
 <sup>3</sup> L’art. 58 a effet du 1<sup>er</sup> avril 2020 au 31 décembre 2025.[^21]
 
+<sup>4</sup> La durée de validité de l’art. 58 mentionnée à l’al. 3 est prolongée jusqu’au 31 décembre 2026.[^22]
+
 [^1]: RS 414.20
 [^2]: Nouvelle expression selon l’annexe ch. 3 de l’O du 15 nov. 2017 sur l’encouragement de la recherche et de l’innovation, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
 [^3]: Nouvelle expression selon l’annexe ch. 3 de l’O du 15 nov. 2017 sur l’encouragement de la recherche et de l’innovation, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
@@ -792,3 +794,4 @@ Dans l’enveloppe disponible pour les contributions de base, les fonds de cohé
 [^19]: RO 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
 [^20]: RO 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655.
 [^21]: Introduit par le ch. I de l’O du 26 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 711).
+[^22]: Introduit par le ch. I de l’O du 21 mai 2025, en vigueur depuis le 1er sept. 2025 (RO 2025 345).
