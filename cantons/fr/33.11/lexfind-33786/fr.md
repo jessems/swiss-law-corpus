@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "33.11"
 title: "Verordnung über kantons- und bundesrechtliche Ordnungsbussen"
 lang: "fr"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254771/fr"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/258468/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33786"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 33.11
 Ordonnance sur les amendes d'ordre de droit cantonal et de
 droit fédéral (OCAO)
-du 23.11.2021 (version entrée en vigueur le 01.08.2025)
+du 23.11.2021 (version entrée en vigueur le 01.09.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 6 octobre 2021 sur les amendes d'ordre de droit cantonal et de
@@ -703,11 +703,18 @@ capture, manipulation, stockage ou
 mise à mort des poissons (art. 20 et
 21 OAff)
 
+Fr. 100.–
+
+FR 324
+
+Pêche en période de protection (art.
+28, 35, 40, 45, 50, 56 et 62 OPêche)
+
+Fr. 200.–
+
 10
 
 Fr. 150.–
-
-100.–
 
 33.11
 
@@ -2620,6 +2627,7 @@ Art. A1-4 al. 1, Tableau, "FR 213" / "Infractions (art. 10 al. 1,
 et 26, 31, 35, 38 à 40,
 42, 43, 48, 49, 70 à
 74 OCha)"
+Art. A1-5 al. 1, Tableau, "FR 324"
 
 29.10.2024
 29.10.2024
@@ -2628,6 +2636,8 @@ et 26, 31, 35, 38 à 40,
 04.07.2025
 
 04.07.2025
+
+19.08.2025
 
 Type de
 modification
@@ -2668,6 +2678,12 @@ modifié
 01.08.2025
 
 2025_058
+
+introduit
+
+01.09.2025
+
+2025_060
 
 27
 
@@ -4605,6 +4621,7 @@ OPêche, art. 9 al. 4,
 15 al. 2, 16 et 18 à 22
 OAff)"
 Art. A1-5 al. 1, Tableau, "FR 323"
+Art. A1-5 al. 1, Tableau, "FR 324"
 
 Type de
 modification
@@ -4667,6 +4684,14 @@ introduit
 01.01.2025
 
 2024_078
+
+introduit
+
+19.08.2025
+
+01.09.2025
+
+2025_060
 
 44
 

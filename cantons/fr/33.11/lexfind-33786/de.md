@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "33.11"
 title: "Verordnung über kantons- und bundesrechtliche Ordnungsbussen"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254771/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/258468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33786"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 33.11
 Verordnung über kantons- und bundesrechtliche
 Ordnungsbussen (KOBV)
-vom 23.11.2021 (Fassung in Kraft getreten am 01.08.2025)
+vom 23.11.2021 (Fassung in Kraft getreten am 01.09.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 6. Oktober 2021 über kantons- und bundesrechtliche Ordnungsbussen (KOBG);
@@ -116,9 +116,10 @@ Die Zuständigkeit für die Verhängung von Ordnungsbussen für Widerhandlungen 
 1 OBV) wird unbefristet übertragen, wenn die betreffende Gemeinde auf
 eigene Kosten Parkzonen erstellt hat, diese unterhält und einen entsprechenden Antrag stellt.
 2
-Die Zuständigkeit für die Verhängung von Ordnungsbussen wird Gemeinden, die einen entsprechenden Antrag stellen, für Widerhandlungen, die nicht
-das Parkieren mit beschränkter Parkzeit betreffen (Ziffern 240, 252–254 und
-256 des 2. Abschnitts von Anhang 1 OBV), unbefristet übertragen.
+Die Zuständigkeit für die Verhängung von Ordnungsbussen wird
+Gemeinden, die einen entsprechenden Antrag stellen, für Widerhandlungen,
+die nicht das Parkieren mit beschränkter Parkzeit betreffen (Ziffern 240, 252–
+254 und 256 des 2. Abschnitts von Anhang 1 OBV), unbefristet übertragen.
 Art. 6
 Befristete Kompetenzdelegation
 1
@@ -670,14 +671,15 @@ FR 319
 
 Fischen ohne Fischerkarte oder
 amtlichen Identitätsausweis (Art. 9
-PachtV)
+Abs. 4 PachtV)
 
 Fr. 100.–
 
 FR 320
 
 Fischen ausserhalb der erlaubten
-Fischereizeiten (Art. 15 PachtV)
+Fischereizeiten (Art. 15 Abs. 2
+PachtV)
 
 Fr. 150.–
 
@@ -700,9 +702,17 @@ Nichteinhaltung der Vorschriften
 über den Fang, Behandlung, Hälterung oder das Töten von Fischen
 (Art. 20 und 21 PachtV)
 
-10
+Fr. 100.–
 
-100.–
+FR 324
+
+Fischen während der Schonzeiten
+(Art. 28, 35, 40, 45, 50, 56 und 62
+FischV)
+
+Fr. 200.–
+
+10
 
 33.11
 
@@ -2620,6 +2630,8 @@ Beschluss
 
 04.07.2025
 
+19.08.2025
+
 Berührtes Element
 Art. A1-5 Abs. 1, Tabelle, "FR 321" /
 "Widerhandlungen
@@ -2670,6 +2682,7 @@ Art. A1-4 Abs. 1, Tabelle, "FR 213" /
 26, 31, 35, 38‒40, 42,
 43, 48, 49, 70‒74
 JaV)"
+Art. A1-5 Abs. 1, Tabelle, "FR 324"
 
 Änderungstyp
 geändert
@@ -2707,6 +2720,12 @@ geändert
 01.08.2025
 
 2025_058
+
+eingefügt
+
+01.09.2025
+
+2025_060
 
 28
 
@@ -4742,9 +4761,7 @@ eingefügt
 
 Ordnungsbussen – V
 Berührtes Element
-Änderungstyp
-Art. A1-5 Abs. 1, Ta- geändert
-belle, "FR 322" /
+Art. A1-5 Abs. 1, Tabelle, "FR 322" /
 "Widerhandlungen
 (Art. 15 Abs. 2, 23,
 24, 27 Abs. 2, 34 und
@@ -4760,8 +4777,11 @@ Abs. 1 Bst. b und c,
 Art. 9 Abs. 4, 15 Abs.
 2, 16 und 18–22
 PachtV)"
-Art. A1-5 Abs. 1, Ta- eingefügt
-belle, "FR 323"
+Art. A1-5 Abs. 1, Tabelle, "FR 323"
+Art. A1-5 Abs. 1, Tabelle, "FR 324"
+
+Änderungstyp
+geändert
 
 Beschluss
 29.10.2024
@@ -4770,10 +4790,20 @@ Inkrafttreten Quelle (ASF seit 2002)
 01.01.2025
 2024_078
 
+eingefügt
+
 29.10.2024
 
 01.01.2025
 
-47
-
 2024_078
+
+eingefügt
+
+19.08.2025
+
+01.09.2025
+
+2025_060
+
+47
