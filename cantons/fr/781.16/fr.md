@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.16"
 title: "Beschluss über die Strassenverkehrsgebühren"
 lang: "fr"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.16/versions/7895/show_as_json"
+version: "2025-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.16/versions/8201/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6091"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté fixant les émoluments en matière de circulation routière
 
-du 12.07.1991 (version entrée en vigueur le 01.03.2024)
+du 12.07.1991 (version entrée en vigueur le 01.09.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -232,6 +232,10 @@ Arrête:
 - l) pour les tâches ou travaux, effectués par le personnel de l'OCN, qui ne font pas l'objet d'un émolument selon une autre disposition du présent arrêté, par heure et par personne:
 - m) pour toute décision, prise par l'OCN, qui ne fait pas l'objet d'un émolument selon une autre disposition du présent arrêté:
 
+###### Art. 12a Encaissement
+
+<sup>1</sup> Les émoluments peuvent être perçus d'avance, comptant ou contre-remboursement, notamment lorsque le compte de la personne présente des arriérés ou que la personne a son domicile hors du canton de Fribourg.
+
 ###### Art. 13 Abrogation
 
 <sup>1</sup> L'arrêté du 17 décembre 1974 fixant les émoluments en matière de circulation routière et de navigation est abrogé.
@@ -307,6 +311,7 @@ BL/AGS 1991 f 335 / d 341
 | 28.11.2023 | Art. 1 al. 3, b), 1. | modifié | 01.03.2024 | 2023_114 |
 | 28.11.2023 | Art. 12 al. 1, h) | abrogé | 01.03.2024 | 2023_114 |
 | 28.11.2023 | Art. 12 al. 1, i) | abrogé | 01.03.2024 | 2023_114 |
+| 23.06.2025 | Art. 12a | introduit | 01.09.2025 | 2025_045 |
 
 # Tableau des modifications – Par article
 
@@ -371,3 +376,4 @@ BL/AGS 1991 f 335 / d 341
 | Art. 12 | modifié | 22.08.2017 | 01.01.2018 | 2017_069 |
 | Art. 12 al. 1, h) | abrogé | 28.11.2023 | 01.03.2024 | 2023_114 |
 | Art. 12 al. 1, i) | abrogé | 28.11.2023 | 01.03.2024 | 2023_114 |
+| Art. 12a | introduit | 23.06.2025 | 01.09.2025 | 2025_045 |
