@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Übereinkommen vom 14. November 1970 über die Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr, Ausfuhr und Übereignung von Kulturgut"
 lang: "de"
-version: "2023-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20230215/de/xml/fedlex-data-admin-ch-eli-cc-2004-357-20230215-de-xml-2.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20250901/de/xml/fedlex-data-admin-ch-eli-cc-2004-357-20250901-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 3. Oktober 2003
 
 In Kraft getreten für die Schweiz am 3. Januar 2004
 
-(Stand am 15. Februar 2023)
+(Stand am 1. September 2025)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen <br>für Erziehung, Wissenschaft und Kultur,
 
@@ -239,7 +239,7 @@ Dieses ist der verbindliche Wortlaut des Übereinkommens, das von der Generalkon
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 15. Februar 2023
+Geltungsbereich am 1. September 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -286,6 +286,7 @@ Geltungsbereich am 15. Februar 2023
 | Finnland* | 14. Juni | 1999 | 14. September | 1999 |
 | Frankreich* | 7. Januar | 1997 | 7. April | 1997 |
 | Gabun | 29. August | 2003 | 29. November | 2003 |
+| Gambia | 10. November | 2023 | 10. Februar | 2024 |
 | Georgien | 4. November | 1992 N | 9. April | 1991 |
 | Ghana | 20. Januar | 2016 | 20. April | 2016 |
 | Grenada | 10. September | 1992 | 10. Dezember | 1992 |
@@ -307,6 +308,7 @@ Geltungsbereich am 15. Februar 2023
 | Kanada | 28. März | 1978 | 28. Juni | 1978 |
 | Kasachstan | 9. Februar | 2012 | 9. Mai | 2012 |
 | Katar | 20. April | 1977 | 20. Juli | 1977 |
+| Kenia | 15. Februar | 2024 | 15. Mai | 2024 |
 | Kirgisistan | 3. Juli | 1995 | 3. Oktober | 1995 |
 | Kolumbien | 24. Mai | 1988 | 24. August | 1988 |
 | Komoren | 17. März | 2021 | 17. Juni | 2021 |
@@ -326,6 +328,7 @@ Geltungsbereich am 15. Februar 2023
 | Madagaskar | 21. Juni | 1989 | 21. September | 1989 |
 | Malawi | 7. Juli | 2022 | 7. Oktober | 2022 |
 | Mali | 6. April | 1987 | 6. Juli | 1987 |
+| Malta | 15. Juli | 2024 | 15. Oktober | 2024 |
 | Marokko | 3. Februar | 2003 | 3. Mai | 2003 |
 | Mauretanien | 27. April | 1977 | 27. Juli | 1977 |
 | Mauritius | 27. Februar | 1978 | 27. Mai | 1978 |
@@ -356,12 +359,14 @@ Geltungsbereich am 15. Februar 2023
 | Rumänien | 6. Dezember | 1993 | 6. März | 1994 |
 | Russland* | 28. April | 1988 | 28. Juli | 1988 |
 | Sambia | 21. Juni | 1985 | 21. September | 1985 |
+| São Tomé und Príncipe | 3. Oktober | 2024 | 3. Januar | 2025 |
 | Saudi-Arabien | 8. September | 1976 | 8. Dezember | 1976 |
 | Schweden* | 13. Januar | 2003 | 13. April | 2003 |
 | Schweiz | 3. Oktober | 2003 | 3. Januar | 2004 |
 | Senegal | 9. Dezember | 1984 | 9. März | 1985 |
 | Serbien | 11. September | 2001 N | 27. April | 1992 |
 | Seychellen | 28. Mai | 2004 B | 28. August | 2004 |
+| Sierra Leone | 19. Juni | 2025 | 19. September | 2025 |
 | Simbabwe | 30. Mai | 2006 | 30. August | 2006 |
 | Slowakei | 31. März | 1993 N | 1. Januar | 1993 |
 | Slowenien | 5. November | 1992 N | 25. Juni | 1991 |
@@ -389,8 +394,6 @@ Geltungsbereich am 15. Februar 2023
 | Zentralafrikanische Republik | 1. Februar | 1972 | 1. Mai | 1972 |
 | Zypern | 19. Oktober | 1979 | 19. Januar | 1980 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
-
-- [tab]
 
 [^1]: AS 2004 2879
 [^2]: SR 0.120

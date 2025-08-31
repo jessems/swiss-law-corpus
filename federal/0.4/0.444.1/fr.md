@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Convention du 14 novembre 1970 concernant les mesures à prendre pour interdire et empêcher l'importation, l'exportation et le transfert de propriété illicites des biens culturels"
 lang: "fr"
-version: "2023-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20230215/fr/xml/fedlex-data-admin-ch-eli-cc-2004-357-20230215-fr-xml-2.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20250901/fr/xml/fedlex-data-admin-ch-eli-cc-2004-357-20250901-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 3 octobre 2003
 
 Entrée en vigueur pour la Suisse le 3 janvier 2004
 
-(État le 15 février 2023)
+(État le 1<sup>er</sup> septembre 2025)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, <br>la science et la culture,
 
@@ -240,9 +240,13 @@ Le texte qui précède est le texte authentique de la Convention dûment adopté
 
 (Suivent les signatures)
 
-Champ d’application le 15 février 2023
+Champ d’application le 1
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+er
+
+septembre 2025
+
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 8 septembre | 2005 A | 8 décembre | 2005 |
 | Afrique du Sud | 18 décembre | 2003 | 18 mars | 2004 |
@@ -253,7 +257,7 @@ Champ d’application le 15 février 2023
 | Arabie Saoudite | 8 septembre | 1976 | 8 décembre | 1976 |
 | Argentine | 11 janvier | 1973 | 11 avril | 1973 |
 | Arménie | 5 septembre | 1993 S | 22 septembre | 1991 |
-| Australie<sup>*</sup> | 30 octobre | 1989 | 30 janvier | 1990 |
+| Australie* | 30 octobre | 1989 | 30 janvier | 1990 |
 | Autriche | 15 juillet | 2015 | 15 octobre | 2015 |
 | Azerbaïdjan | 25 août | 1999 | 25 novembre | 1999 |
 | Bahamas | 9 octobre | 1997 | 9 janvier | 1998 |
@@ -261,7 +265,7 @@ Champ d’application le 15 février 2023
 | Bangladesh | 9 décembre | 1987 | 9 mars | 1988 |
 | Barbade | 10 avril | 2002 | 10 juillet | 2002 |
 | Bélarus | 28 avril | 1988 | 28 juillet | 1988 |
-| Belgique<sup>*</sup> | 31 mars | 2009 | 30 juin | 2009 |
+| Belgique* | 31 mars | 2009 | 30 juin | 2009 |
 | Belize | 26 janvier | 1990 | 26 avril | 1990 |
 | Bénin | 1<sup>er</sup> mars | 2017 | 1<sup>er</sup> juin | 2017 |
 | Bhoutan | 26 septembre | 2002 A | 26 décembre | 2002 |
@@ -274,7 +278,7 @@ Champ d’application le 15 février 2023
 | Cambodge | 26 septembre | 1972 | 26 décembre | 1972 |
 | Cameroun | 24 mai | 1972 | 24 août | 1972 |
 | Canada | 28 mars | 1978 | 28 juin | 1978 |
-| Chili<sup>*</sup> | 18 avril | 2014 | 18 juillet | 2014 |
+| Chili* | 18 avril | 2014 | 18 juillet | 2014 |
 | Chine | 28 novembre | 1989 | 28 février | 1990 |
 | Chypre | 19 octobre | 1979 | 19 janvier | 1980 |
 | Colombie | 24 mai | 1988 | 24 août | 1988 |
@@ -285,8 +289,8 @@ Champ d’application le 15 février 2023
 | Costa Rica | 6 mars | 1996 | 6 juin | 1996 |
 | Côte d’Ivoire | 30 octobre | 1990 | 30 janvier | 1991 |
 | Croatie | 6 juillet | 1992 S | 25 juin | 1991 |
-| Cuba<sup>*</sup> | 30 janvier | 1980 | 30 avril | 1980 |
-| Danemark<sup>*</sup> | 26 mars | 2003 | 26 juin | 2003 |
+| Cuba* | 30 janvier | 1980 | 30 avril | 1980 |
+| Danemark* | 26 mars | 2003 | 26 juin | 2003 |
 | Groenland | 27 mai | 2004 | 27 mai | 2004 |
 | Îles Féroé | 17 avril | 2008 | 17 avril | 2008 |
 | Djibouti | 9 avril | 2018 | 9 juillet | 2018 |
@@ -297,21 +301,22 @@ Champ d’application le 15 février 2023
 | Espagne | 10 janvier | 1986 | 10 avril | 1986 |
 | Estonie | 27 octobre | 1995 | 27 janvier | 1996 |
 | Eswatini | 30 octobre | 2012 | 30 janvier | 2013 |
-| États-Unis<sup>*</sup> | 2 septembre | 1983 | 2 décembre | 1983 |
+| États-Unis* | 2 septembre | 1983 | 2 décembre | 1983 |
 | Éthiopie | 22 novembre | 2017 | 22 février | 2017 |
-| Finlande<sup>*</sup> | 14 juin | 1999 | 14 septembre | 1999 |
-| France<sup>*</sup> | 7 janvier | 1997 | 7 avril | 1997 |
+| Finlande* | 14 juin | 1999 | 14 septembre | 1999 |
+| France* | 7 janvier | 1997 | 7 avril | 1997 |
 | Gabon | 29 août | 2003 | 29 novembre | 2003 |
+| Gambie | 10 novembre | 2023 | 10 février | 2024 |
 | Géorgie | 4 novembre | 1992 S | 9 avril | 1991 |
 | Ghana | 20 janvier | 2016 | 20 avril | 2016 |
 | Grèce | 5 juin | 1981 | 5 septembre | 1981 |
 | Grenade | 10 septembre | 1992 | 10 décembre | 1992 |
-| Guatemala<sup>*</sup> | 14 janvier | 1985 | 14 avril | 1985 |
+| Guatemala* | 14 janvier | 1985 | 14 avril | 1985 |
 | Guinée | 18 mars | 1979 | 18 juin | 1979 |
 | Guinée équatoriale | 17 septembre | 2010 | 17 septembre | 2010 |
 | Haïti | 8 février | 2010 | 8 mai | 2010 |
 | Honduras | 19 mars | 1979 | 19 juin | 1979 |
-| Hongrie<sup>*</sup> | 23 octobre | 1978 | 23 janvier | 1979 |
+| Hongrie* | 23 octobre | 1978 | 23 janvier | 1979 |
 | Inde | 24 janvier | 1977 | 24 avril | 1977 |
 | Iran | 27 janvier | 1975 | 27 avril | 1975 |
 | Iraq | 12 février | 1973 | 12 mai | 1973 |
@@ -320,6 +325,7 @@ Champ d’application le 15 février 2023
 | Japon | 9 septembre | 2002 | 9 décembre | 2002 |
 | Jordanie | 15 mars | 1974 | 15 juin | 1974 |
 | Kazakhstan | 9 février | 2012 | 9 mai | 2012 |
+| Kenya | 15 février | 2024 | 15 mai | 2024 |
 | Kirghizistan | 3 juillet | 1995 | 3 octobre | 1995 |
 | Koweït | 22 juin | 1972 | 22 septembre | 1972 |
 | Laos | 22 décembre | 2015 | 22 mars | 2016 |
@@ -333,11 +339,12 @@ Champ d’application le 15 février 2023
 | Madagascar | 21 juin | 1989 | 21 septembre | 1989 |
 | Malawi | 7 juillet | 2022 | 7 octobre | 2022 |
 | Mali | 6 avril | 1987 | 6 juillet | 1987 |
+| Malte | 15 juillet | 2024 | 15 octobre | 2024 |
 | Maroc | 3 février | 2003 | 3 mai | 2003 |
 | Maurice | 27 février | 1978 | 27 mai | 1978 |
 | Mauritanie | 27 avril | 1977 | 27 juillet | 1977 |
-| Mexique<sup>*</sup> | 4 octobre | 1972 | 4 janvier | 1973 |
-| Moldova<sup>*</sup> | 14 septembre | 2007 | 14 décembre | 2007 |
+| Mexique* | 4 octobre | 1972 | 4 janvier | 1973 |
+| Moldova* | 14 septembre | 2007 | 14 décembre | 2007 |
 | Monaco* | 25 août | 2017 | 25 novembre | 2017 |
 | Mongolie | 23 mai | 1991 | 23 août | 1991 |
 | Monténégro | 26 avril | 2007 S | 3 juin | 2006 |
@@ -347,7 +354,7 @@ Champ d’application le 15 février 2023
 | Niger | 16 octobre | 1972 | 16 janvier | 1973 |
 | Nigéria | 24 janvier | 1972 | 24 avril | 1972 |
 | Norvège | 16 février | 2007 | 16 mai | 2007 |
-| Nouvelle-Zélande <sup>a</sup><sup>*</sup> | 1<sup>er</sup> février | 2007 A | 1<sup>er</sup> mai | 2007 |
+| Nouvelle-Zélande <sup>a</sup>* | 1<sup>er</sup> février | 2007 A | 1<sup>er</sup> mai | 2007 |
 | Oman | 2 juin | 1978 | 2 septembre | 1978 |
 | Ouzbékistan | 15 mars | 1996 | 15 juin | 1996 |
 | Pakistan | 30 avril | 1981 | 30 juillet | 1981 |
@@ -363,16 +370,18 @@ Champ d’application le 15 février 2023
 | République dominicaine | 7 mars | 1973 | 7 juin | 1973 |
 | République tchèque | 26 mars | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 6 décembre | 1993 | 6 mars | 1994 |
-| Royaume-Uni<sup>*</sup> | 1<sup>er</sup> août | 2002 | 1<sup>er</sup> novembre | 2002 |
-| Russie<sup>*</sup> | 28 avril | 1988 | 28 juillet | 1988 |
+| Royaume-Uni* | 1<sup>er</sup> août | 2002 | 1<sup>er</sup> novembre | 2002 |
+| Russie* | 28 avril | 1988 | 28 juillet | 1988 |
 | Rwanda | 25 septembre | 2001 | 25 décembre | 2001 |
+| Sao Tomé-et-Principe | 3 octobre | 2024 | 3 janvier | 2025 |
 | Sénégal | 9 décembre | 1984 | 9 mars | 1985 |
 | Serbie | 11 septembre | 2001 S | 27 avril | 1992 |
 | Seychelles | 28 mai | 2004 A | 28 août | 2004 |
+| Sierra Leone | 19 juin | 2025 | 19 septembre | 2025 |
 | Slovaquie | 31 mars | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 5 novembre | 1992 S | 25 juin | 1991 |
 | Sri Lanka | 7 avril | 1981 | 7 juillet | 1981 |
-| Suède<sup>*</sup> | 13 janvier | 2003 | 13 avril | 2003 |
+| Suède* | 13 janvier | 2003 | 13 avril | 2003 |
 | Suisse | 3 octobre | 2003 | 3 janvier | 2004 |
 | Syrie | 21 février | 1975 | 21 mai | 1975 |
 | Tadjikistan | 28 août | 1992 S | 9 septembre | 1991 |
@@ -389,7 +398,7 @@ Champ d’application le 15 février 2023
 | Zambie | 21 juin | 1985 | 21 septembre | 1985 |
 | Zimbabwe | 30 mai | 2006 | 30 août | 2006 |
 | Yémen | 3 juin | 2019 | 3 septembre | 2019 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Conv. ne s’applique pas au Tokélaou. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/ > Français > Ressources > Publications et rapports, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Conv. ne s’applique pas au Tokélaou. |  |  |  |  |
 
 [^1]: RO 2004 2879
 [^2]: RS 0.120
