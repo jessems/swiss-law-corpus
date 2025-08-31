@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.221"
 title: "Verordnung über die Kantonale Schule für Berufsbildung"
 lang: "de"
-version: "2024-09-15"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/3594/show_as_json"
+version: "2025-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/3847/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1348"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kantonale Schule für Berufsbildung
 
-Vom 07.11.2007 (Stand 15.09.2024)
+Vom 07.11.2007 (Stand 01.09.2025)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -41,9 +41,11 @@ beschliesst:
 
 <sup>1</sup> Lernende in Brückenangeboten, die ihren Wohnsitz gemäss Art. 4 des Regionalen Schulabkommens über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. November 2007[^2] ausserhalb des Kantons Aargau haben und für welche kein Kanton auf Grund einer Vereinbarung zahlungspflichtig ist, entrichten ein Schulgeld gemäss dem jeweils geltenden Tarif des RSA 2009. \*
 
-###### § 4 Ferienregelung
+###### § 4 Ferien und Urlaubswesen \*
 
 <sup>1</sup> Die Schulleitung legt den Ferienplan unter Berücksichtigung der regionalen Besonderheiten fest.
+
+<sup>2</sup> Sie regelt das Urlaubswesen. \*
 
 ###### § 5 Subsidiäres Recht
 
@@ -252,6 +254,8 @@ Dr. Grünenfelder
 | 30.06.2021 | 01.08.2021 | § 3 Abs. 1 | geändert | 2021/09-06 |
 | 30.06.2021 | 01.08.2021 | § 14 Abs. 1 | geändert | 2021/09-06 |
 | 05.06.2024 | 15.09.2024 | § 26 Abs. 1 | geändert | 2024/07-03 |
+| 25.06.2025 | 01.09.2025 | § 4 | Titel geändert | 2025/05-09 |
+| 25.06.2025 | 01.09.2025 | § 4 Abs. 2 | eingefügt | 2025/05-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -260,6 +264,8 @@ Dr. Grünenfelder
 | Erlass | 07.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 424 |
 | § 1 Abs. 2 | 30.06.2021 | 01.08.2021 | aufgehoben | 2021/09-06 |
 | § 3 Abs. 1 | 30.06.2021 | 01.08.2021 | geändert | 2021/09-06 |
+| § 4 | 25.06.2025 | 01.09.2025 | Titel geändert | 2025/05-09 |
+| § 4 Abs. 2 | 25.06.2025 | 01.09.2025 | eingefügt | 2025/05-09 |
 | § 7 Abs. 1 | 25.05.2016 | 01.01.2017 | geändert | 2016/6-03 |
 | § 11 Abs. 1 | 09.05.2012 | 01.08.2012 | geändert | 2012/3-15 |
 | § 11 Abs. 1 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
