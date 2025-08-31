@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.140"
 title: "Dekret zur Prämienverbilligung"
 lang: "de"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245468/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1771"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 zur Prämienverbilligung (DPV)
-Vom 13. Dezember 2016 (Stand 1. September 2024)
+Vom 13. Dezember 2016 (Stand 1. September 2025)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 4 des Gesetzes zum Bundesgesetz über die Krankenversicherung
@@ -22,8 +22,8 @@ beschliesst:
 § 1
 Kantonsbeitrag
 1
-Der Kantonsbeitrag gemäss § 4 Abs. 3 KVGG für das Jahr 2025 beträgt
-Fr. 169,8 Mio. *
+Der Kantonsbeitrag gemäss § 4 Abs. 3 KVGG für das Jahr 2026 beträgt
+Fr. 160,4 Mio. *
 § 2
 Inkrafttreten
 1
@@ -56,6 +56,7 @@ Beschluss
 28.06.2022
 20.06.2023
 25.06.2024
+17.06.2025
 
 2
 
@@ -68,9 +69,11 @@ Inkrafttreten
 01.09.2022
 01.09.2023
 01.09.2024
+01.09.2025
 
 Element
 Erlass
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
@@ -88,6 +91,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2016/7-51
@@ -98,12 +102,14 @@ AGS Fundstelle
 2022/13-02
 2023/07-04
 2024/07-04
+2025/05-06
 
 837.140
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
@@ -121,6 +127,7 @@ Beschluss
 28.06.2022
 20.06.2023
 25.06.2024
+17.06.2025
 
 Inkrafttreten
 01.01.2017
@@ -131,9 +138,11 @@ Inkrafttreten
 01.09.2022
 01.09.2023
 01.09.2024
+01.09.2025
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -151,5 +160,6 @@ AGS Fundstelle
 2022/13-02
 2023/07-04
 2024/07-04
+2025/05-06
 
 3
