@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/3252/show_as_json"
+version: "2025-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/3509/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant la loi sur le notariat
 
 (RLN)
 
-du 07.09.2005 (état 01.01.2024)
+du 07.09.2005 (état 01.09.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -269,7 +269,7 @@ arrête:
 
 ###### Art. 26 Assurance responsabilité civile
 
-<sup>1</sup> Le notaire requérant l'autorisation de pratiquer le notariat doit conclure une assurance civile professionnelle dont le montant de couverture minimum est de deux millions de francs, garantissant la réparation des dommages susceptibles d'être causés dans l'exercice de ses fonctions.
+<sup>1</sup> Le notaire requérant l'autorisation de pratiquer le notariat doit conclure une assurance civile professionnelle dont le montant de couverture minimum est de 2 millions de francs, garantissant la réparation des dommages susceptibles d'être causés dans l'exercice de ses fonctions. L’assurance s'étend également aux prétentions relatives à des dommages causés pendant la durée contractuelle mais qui ne sont émises qu'après l'expiration de l’assurance et pendant le délai légal de prescription (assurance du risque subséquent). \*
 
 <sup>2</sup> Le contrat doit en outre stipuler que l'assureur annoncera au Département la suspension ou la cessation de l'assurance au plus tard à l'expiration du délai de sommation selon l'article 20 de la loi fédérale sur le contrat d'assurance. Lorsque l'assureur prend lui-même l'initiative de la suspension ou de la cessation du contrat, il doit attirer l'attention du preneur d'assurance sur les conséquences de l'avis qu'il s'apprête à envoyer au Département.
 
@@ -501,6 +501,12 @@ Le notaire dit au déclarant: "Vous jurez (ou vous promettez) que la déclaratio
 
 <sup>1</sup> Les faits qui se sont produits avant l’entrée en vigueur de la modification du montant des sûretés mentionnées à l’article 27 alinéa 1 du règlement sont régis par l’ancien droit.
 
+# T4 Disposition transitoire de la modification du 27 août 2025 \*
+
+###### Art. T4-1 \*
+
+<sup>1</sup> Les notaires déjà autorisés à exercer en Valais lors de l’entrée en vigueur de la présente modification et dont l'assurance responsabilité civile professionnelle ne satisfait pas à la condition de la couverture du risque subséquent énoncée à l'article 26 alinéa 1 sont tenus de s'y conformer d'ici au 31 décembre 2028.
+
 RCV BO/Abl. 46/2005
 
 # Tableau des modifications par date de décision
@@ -558,6 +564,9 @@ RCV BO/Abl. 46/2005
 | 06.12.2023 | 01.01.2024 | Art. 46 al. 1, c) | modifié | RO/AGS 2023-120 |
 | 06.12.2023 | 01.01.2024 | Titre T3 | introduit | RO/AGS 2023-120 |
 | 06.12.2023 | 01.01.2024 | Art. T3-1 | introduit | RO/AGS 2023-120 |
+| 27.08.2025 | 01.09.2025 | Art. 26 al. 1 | modifié | RO/AGS 2025-085 |
+| 27.08.2025 | 01.09.2025 | Titre T4 | introduit | RO/AGS 2025-085 |
+| 27.08.2025 | 01.09.2025 | Art. T4-1 | introduit | RO/AGS 2025-085 |
 
 # Tableau des modifications par disposition
 
@@ -592,6 +601,7 @@ RCV BO/Abl. 46/2005
 | Art. 21 al. 1 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
 | Art. 21 al. 1 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-164 |
 | Art. 25 al. 2 | 06.12.2023 | 01.01.2024 | modifié | RO/AGS 2023-120 |
+| Art. 26 al. 1 | 27.08.2025 | 01.09.2025 | modifié | RO/AGS 2025-085 |
 | Art. 27 al. 1 | 06.12.2023 | 01.01.2024 | modifié | RO/AGS 2023-120 |
 | Art. 28a | 06.12.2023 | 01.01.2024 | introduit | RO/AGS 2023-120 |
 | Titre 4 | 06.12.2023 | 01.01.2024 | modifié | RO/AGS 2023-120 |
@@ -614,3 +624,5 @@ RCV BO/Abl. 46/2005
 | Art. T2-1 | 01.12.2021 | 01.01.2022 | introduit | RO/AGS 2021-164 |
 | Titre T3 | 06.12.2023 | 01.01.2024 | introduit | RO/AGS 2023-120 |
 | Art. T3-1 | 06.12.2023 | 01.01.2024 | introduit | RO/AGS 2023-120 |
+| Titre T4 | 27.08.2025 | 01.09.2025 | introduit | RO/AGS 2025-085 |
+| Art. T4-1 | 27.08.2025 | 01.09.2025 | introduit | RO/AGS 2025-085 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/3252/show_as_json"
+version: "2025-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/3509/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Notariatsgesetz
 
 (RNG)
 
-vom 07.09.2005 (Stand 01.01.2024)
+vom 07.09.2005 (Stand 01.09.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -269,7 +269,7 @@ beschliesst:
 
 ###### Art. 26 Berufshaftpflichtversicherung
 
-<sup>1</sup> Der Notar, der die Berufsausübungsbewilligung beantragt, muss eine Berufshaftpflichtversicherung abschliessen deren minimaler Deckungsbetrag zwei Millionen Franken beträgt und Schäden ersetzt, die der Notar in Ausübung seines Berufes verursacht.
+<sup>1</sup> Der Notar, der die Berufsausübungsbewilligung beantragt, muss eine Berufshaftpflichtversicherung abschliessen deren minimaler Deckungsbetrag 2 Millionen Franken beträgt und Schäden ersetzt, die der Notar in Ausübung seines Berufes verursacht. Der Versicherungsschutz erstreckt sich auch auf Ansprüche aus Schäden, die während der Vertragsdauer verursacht wurden, aber erst nach Erlöschen der Versicherung und innerhalb der gesetzlichen Verjährungsfrist erhoben werden (Nachrisikoversicherung). \*
 
 <sup>2</sup> Im Vertrag muss im Übrigen festgelegt sein, dass der Versicherer dem Departement die Unterbrechung oder die Aufhebung der Versicherung spätestens beim Ablauf der Mahnfrist gemäss Artikel 20 des Bundesgesetzes über den Versicherungsvertrag mitteilt. Wenn der Versicherer von sich aus den Vertrag unterbricht oder aufhebt, muss er den Versicherungsnehmer auf die Folgen aufmerksam machen, die sich aus der Mitteilung an das Departement ergeben.
 
@@ -501,6 +501,12 @@ Der Notar sagt dem Erklärenden: "Schwören Sie (Versprechen Sie), dass die von 
 
 <sup>1</sup> Für Sachverhalte, die sich vor Inkrafttreten der Änderung der Höhe der in Artikel 27 Absatz 1 des Reglements genannten Sicherheiten ereignet haben, gilt das alte Recht.
 
+# T4 Übergangsbestimmung der Änderung vom 27. August 2025 \*
+
+###### Art. T4-1 \*
+
+<sup>1</sup> Der Notar, der bei Inkrafttreten der Änderung bereits über eine Berufsausübungsbewilligung im Wallis verfügt und dessen Berufshaftpflichtversicherung der Bedingung der Nachrisikoversicherung gemäss Artikel 26 Absatz 1 nicht entspricht, hat dies bis zum 31. Dezember 2028 nachzuholen.
+
 CSW BO/Abl. 46/2005
 
 # Änderungstabelle - Nach Beschluss
@@ -558,6 +564,9 @@ CSW BO/Abl. 46/2005
 | 06.12.2023 | 01.01.2024 | Art. 46 Abs. 1, c) | geändert | RO/AGS 2023-120 |
 | 06.12.2023 | 01.01.2024 | Titel T3 | eingefügt | RO/AGS 2023-120 |
 | 06.12.2023 | 01.01.2024 | Art. T3-1 | eingefügt | RO/AGS 2023-120 |
+| 27.08.2025 | 01.09.2025 | Art. 26 Abs. 1 | geändert | RO/AGS 2025-085 |
+| 27.08.2025 | 01.09.2025 | Titel T4 | eingefügt | RO/AGS 2025-085 |
+| 27.08.2025 | 01.09.2025 | Art. T4-1 | eingefügt | RO/AGS 2025-085 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -592,6 +601,7 @@ CSW BO/Abl. 46/2005
 | Art. 21 Abs. 1 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
 | Art. 21 Abs. 1 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-164 |
 | Art. 25 Abs. 2 | 06.12.2023 | 01.01.2024 | geändert | RO/AGS 2023-120 |
+| Art. 26 Abs. 1 | 27.08.2025 | 01.09.2025 | geändert | RO/AGS 2025-085 |
 | Art. 27 Abs. 1 | 06.12.2023 | 01.01.2024 | geändert | RO/AGS 2023-120 |
 | Art. 28a | 06.12.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-120 |
 | Titel 4 | 06.12.2023 | 01.01.2024 | geändert | RO/AGS 2023-120 |
@@ -614,3 +624,5 @@ CSW BO/Abl. 46/2005
 | Art. T2-1 | 01.12.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-164 |
 | Titel T3 | 06.12.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-120 |
 | Art. T3-1 | 06.12.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-120 |
+| Titel T4 | 27.08.2025 | 01.09.2025 | eingefügt | RO/AGS 2025-085 |
+| Art. T4-1 | 27.08.2025 | 01.09.2025 | eingefügt | RO/AGS 2025-085 |
