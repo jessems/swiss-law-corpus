@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2025-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250709/it/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250709-it-xml-1.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250901/it/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>contro l’inquinamento atmosferico
 
 (OIAt)[^1]
 
-del 16 dicembre 1985 (Stato 9 luglio 2025)
+del 16 dicembre 1985 (Stato 1° settembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -35,7 +35,7 @@ ordina:
 Essa regola:
 
 - a. la limitazione preventiva delle emissioni provenienti da impianti secondo l’articolo 7 della legge che inquinano l’aria;
-- [tab] a<sup>bis</sup> [^3] le modalità per bruciare i rifiuti all’aperto;
+- a<sup>bis</sup>.[^3] le modalità per bruciare i rifiuti all’aperto;
 - b. le esigenze in materia di carburanti e di combustibili;
 - c. il carico inquinante massimo ammissibile per l’aria (valori limite d’immissione);
 - d. la procedura nel caso in cui le immissioni siano eccessive.
@@ -620,11 +620,16 @@ L’aria di scarico, i gas di combustione e gli altri inquinanti atmosferici eme
 
 L’entità delle emissioni è espressa in:
 
-- a. concentrazione:<br> massa di sostanza emessa rapportata al volume del gas di scarico (p. es.: in milligrammi per metro cubo [mg/m<sup>3</sup>]);
-- b. flusso di massa:<br> massa di sostanza emessa per unità di tempo (p. es.: in grammi all’ora [g/h]);
-- c. fattore d’emissione:<br> rapporto fra la massa di sostanza emessa e la massa del prodotto elaborato o fabbricato (p. es.: in chilogrammi per tonnellata [kg/t]);
-- d. tasso d’emissione:<br> rapporto fra la massa emessa di un inquinante atmosferico e la massa di detto inquinante introdotta nell’impianto insieme al combustibile e alla sostanza di carica (p. es.: in per cento [% massa]);
-- e. indice di fuliggine: <br> grado di annerimento di un filtro di carta prodotto dai gas di scarico. La scala di paragone da usare per la determinazione dell’indice di fuliggine (secondo Bacharach) comporta 10 gradi designati con le cifre 0 a 9.
+- a. concentrazione:
+- massa di sostanza emessa rapportata al volume del gas di scarico (p. es.: in milligrammi per metro cubo [mg/m<sup>3</sup>]);
+- b. flusso di massa:
+- massa di sostanza emessa per unità di tempo (p. es.: in grammi all’ora [g/h]);
+- c. fattore d’emissione:
+- rapporto fra la massa di sostanza emessa e la massa del prodotto elaborato o fabbricato (p. es.: in chilogrammi per tonnellata [kg/t]);
+- d. tasso d’emissione:
+- rapporto fra la massa emessa di un inquinante atmosferico e la massa di detto inquinante introdotta nell’impianto insieme al combustibile e alla sostanza di carica (p. es.: in per cento [% massa]);
+- e. indice di fuliggine:
+- grado di annerimento di un filtro di carta prodotto dai gas di scarico. La scala di paragone da usare per la determinazione dell’indice di fuliggine (secondo Bacharach) comporta 10 gradi designati con le cifre 0 a 9.
 
 ### 23 Grandezza di riferimento per le concentrazioni d’emissione
 
@@ -1855,15 +1860,15 @@ Per valutare se i valori limite d’emissione sono rispettati, si fa la media de
 
 Le emissioni non devono superare i valori seguenti:
 
-|  |  |  |  | Potenza termica |
+|  | Potenza termica |  |  |  |
 |---|---|---|---|---|
-|  |  | fino<br>a 1 MW | da 1 MW<br>a 10 MW | oltre <br>10 MW |
+|  | fino <br>a 1 MW | da più <br>di 1 MW <br>a 10 MW | oltre <br>10 MW |  |
 | – Grandezze di riferimento: |  |  |  |  |
 | i valori limite si riferiscono a un tenore di ossigeno nei gas di scarico di | %vol | 13 | 11 | 11 |
 | – Particelle solide in totale: | mg/m<sup>3</sup> | 20 | 20 | 10 |
 | – Monossido di carbonio (CO) | mg/m<sup>3</sup> | 500 | 250 | 150 |
 | – Ossidi d’azoto (NO<sub>x</sub>), indicati come diossido d’azoto (NO<sub>2</sub>)<sup>a</sup> | mg/m<sup>3</sup> | 250 | 250 | 150 |
-| a Con un flusso di massa pari o superiore a 2500 g/h. |  |  |  |  |
+| <sup>a</sup> Con un flusso di massa pari o superiore a 2500 g/h. |  |  |  |  |
 
 #### 743 Divieto di incenerimento in piccoli impianti
 
@@ -2181,9 +2186,9 @@ L’olio da riscaldamento «extra leggero Euro» non può essere impiegato negli
 
 <sup>1</sup> Le emissioni degli impianti a combustione alimentati con olio «medio» o «pesante» non devono superare i seguenti valori:
 
-|  |  | Potenza termica |  |  |  |
+|  | Potenza termica |  |  |  |  |
 |---|---|---|---|---|---|
-|  |  | da 5 MW a 50 MW | da 50 MW a 100 MW | da 100 MW a 300 MW | oltre 300 MW |
+|  | da 5 MW <br>a 50 MW | da più <br>di 50 MW <br>a 100 MW | da più <br>di 100 MW <br>a 300 MW | oltre 300 MW |  |
 | Olio da riscaldamento «medio» e «pesante» |  |  |  |  |  |
 | – Grandezza di riferimento: |  |  |  |  |  |
 | i valori limite si riferiscono a un tenore di ossigeno nei gas di scarico del | % vol | 3 | 3 | 3 | 3 |
@@ -2397,15 +2402,11 @@ G<sub>m</sub> = G<sub>1</sub> × <sub>[Bild]</sub> + G<sub>2</sub> × <sub>[Bild
 
 dove:
 
-G<sub>m</sub> = valore limite di miscela per combustibili misti, riferito ad un tenore in ossigeno B<sub>1</sub>
-
-G<sub>1</sub>, G<sub>2</sub> … G<sub>n</sub> = valore limite d’emissione dei diversi combustibili[^89]
-
-E<sub>1</sub>, E<sub>2</sub> … E<sub>n</sub> = energia fornita all’ora dai singoli combustibili
-
-E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + … + E<sub>n</sub>
-
-B<sub>1</sub>, B<sub>2</sub> … B<sub>n</sub> = grandezze di riferimento (tenore in ossigeno al quale si riferisce il valore limite d’emissione del primo, del secondo e degli altri combustibili).
+- G<sub>m</sub> = valore limite di miscela per combustibili misti, riferito ad un tenore in ossigeno B<sub>1</sub>
+- G<sub>1</sub>, G<sub>2</sub> … G<sub>n</sub> = valore limite d’emissione dei diversi combustibili[^89]
+- E<sub>1</sub>, E<sub>2</sub> … E<sub>n</sub> = energia fornita all’ora dai singoli combustibili
+- E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + … + E<sub>n</sub>
+- B<sub>1</sub>, B<sub>2</sub> … B<sub>n</sub> = grandezze di riferimento (tenore in ossigeno al quale si riferisce il valore limite d’emissione del primo, del secondo e degli altri combustibili)
 
 <sup>3</sup> Per calcolare il tasso d’emissione determinante dello zolfo, occorre procedere per analogia secondo il capoverso 2.
 
@@ -2581,9 +2582,8 @@ Il tenore in zolfo nel carbone, nelle mattonelle di carbone e nel coke non deve 
 
 Il pellet e le mattonelle, considerati legno allo stato naturale ai sensi della cifra 31 capoverso 1 lettere a e b, possono essere importati a scopo commerciale e messi in commercio soltanto se:
 
-il pellet adempie i requisiti della norma SN EN ISO 17225-2 (Biocombustibili solidi - Specifiche e classificazione del combustibile - parte 2: Definizione delle classi di pellet di legno)[^97] relativi alle classi di qualità A1 o A2 o è di qualità equivalente;
-
-le mattonelle adempiono i requisiti della norma SN EN ISO 17225-3 (Biocombustibili solidi - Specifiche e classificazione del combustibile - parte 3: Definizione delle classi di bricchette di legno)[^98] relativi alle classi di qualità A1 o A2 o sono di qualità equivalente.
+- a. il pellet adempie i requisiti della norma SN EN ISO 17225-2 (Biocombustibili solidi - Specifiche e classificazione del combustibile - parte 2: Definizione delle classi di pellet di legno)[^97] relativi alle classi di qualità A1 o A2 o è di qualità equivalente;
+- b. le mattonelle adempiono i requisiti della norma SN EN ISO 17225-3 (Biocombustibili solidi - Specifiche e classificazione del combustibile - parte 3: Definizione delle classi di bricchette di legno)[^98] relativi alle classi di qualità A1 o A2 o sono di qualità equivalente.
 
 ## 4 Combustibili e carburanti gassosi
 

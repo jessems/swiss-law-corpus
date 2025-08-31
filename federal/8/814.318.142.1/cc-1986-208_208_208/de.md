@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 short: "LRV"
 lang: "de"
-version: "2025-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250709/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250709-de-xml-1.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20250901/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20250901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Luftreinhalte-Verordnung
 
 (LRV)
 
-vom 16. Dezember 1985 (Stand am 9. Juli 2025)
+vom 16. Dezember 1985 (Stand am 1. September 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -699,9 +699,12 @@ Für die Begrenzung der einzelnen Inhaltsstoffe des Staubes gelten die Anforderu
 
 <sup>1</sup> Die Emissionskonzentration der in Ziffer 52 aufgeführten Stoffe darf folgende Werte nicht übersteigen:
 
-- a. Stoffe der Klasse 1<br> bei einem Massenstrom von 1 g/h oder mehr 0,2 mg/m<sup>3</sup>
-- b. Stoffe der Klasse 2<br> bei einem Massenstrom von 5 g/h oder mehr 1 mg/m<sup>3</sup>
-- c. Stoffe der Klasse 3<br> bei einem Massenstrom von 25 g/h oder mehr 5 mg/m<sup>3</sup>
+- a. Stoffe der Klasse 1
+- bei einem Massenstrom von 1 g/h oder mehr 0,2 mg/m<sup>3</sup>
+- b. Stoffe der Klasse 2
+- bei einem Massenstrom von 5 g/h oder mehr 1 mg/m<sup>3</sup>
+- c. Stoffe der Klasse 3
+- bei einem Massenstrom von 25 g/h oder mehr 5 mg/m<sup>3</sup>
 
 <sup>2</sup> Die Grenzwerte gelten für die gesamte Masse eines emittierten Stoffes, einschliesslich der gas- und dampfförmigen Anteile im Abgas.
 
@@ -739,10 +742,14 @@ Für die Begrenzung der einzelnen Inhaltsstoffe des Staubes gelten die Anforderu
 
 Die Emissionskonzentration eines der in Ziffer 62 aufgeführten Stoffe darf folgende Werte nicht übersteigen:
 
-- a. bei einem Stoff der Klasse 1<br> bei einem Massenstrom von 10 g/h oder mehr 1 mg/m<sup>3</sup>
-- b. bei einem Stoff der Klasse 2<br> bei einem Massenstrom von 50 g/h oder mehr 5 mg/m<sup>3</sup>
-- c. bei einem Stoff der Klasse 3<br> bei einem Massenstrom von 300 g/h oder mehr 30 mg/m<sup>3</sup>
-- d. bei einem Stoff der Klasse 4<br> bei einem Massenstrom von 2500 g/h oder mehr 250 mg/m<sup>3</sup>
+- a. bei einem Stoff der Klasse 1
+- bei einem Massenstrom von 10 g/h oder mehr 1 mg/m<sup>3</sup>
+- b. bei einem Stoff der Klasse 2
+- bei einem Massenstrom von 50 g/h oder mehr 5 mg/m<sup>3</sup>
+- c. bei einem Stoff der Klasse 3
+- bei einem Massenstrom von 300 g/h oder mehr 30 mg/m<sup>3</sup>
+- d. bei einem Stoff der Klasse 4
+- bei einem Massenstrom von 2500 g/h oder mehr 250 mg/m<sup>3</sup>
 
 ### 62 Tabelle der anorganischen gas- oder <br>dampfförmigen Stoffe
 
@@ -774,9 +781,12 @@ Die Emissionskonzentration eines der in Ziffer 62 aufgeführten Stoffe darf folg
 
 <sup>1</sup> Die Emissionskonzentration der in Ziffer 72 aufgeführten Stoffe darf folgende Werte nicht übersteigen:
 
-- a. Stoffe der Klasse 1<br> bei einem Massenstrom von 0,1 kg/h oder mehr 20 mg/m<sup>3</sup>
-- b. Stoffe der Klasse 2<br> bei einem Massenstrom von 2,0 kg/h oder mehr 100 mg/m<sup>3</sup>
-- c. Stoffe der Klasse 3<br> bei einem Massenstrom von 3,0 kg/h oder mehr 150 mg/m<sup>3</sup>
+- a. Stoffe der Klasse 1
+- bei einem Massenstrom von 0,1 kg/h oder mehr 20 mg/m<sup>3</sup>
+- b. Stoffe der Klasse 2
+- bei einem Massenstrom von 2,0 kg/h oder mehr 100 mg/m<sup>3</sup>
+- c. Stoffe der Klasse 3
+- bei einem Massenstrom von 3,0 kg/h oder mehr 150 mg/m<sup>3</sup>
 
 <sup>2</sup> Für partikelförmige organische Stoffe der Klassen 2 und 3 gelten abweichend von Absatz 1 die Vorschriften über die Staubbegrenzung nach Ziffer 41.
 
@@ -959,9 +969,12 @@ Als krebserzeugend gelten Stoffe, die in der Liste der arbeitshygienischen Grenz
 
 <sup>2</sup> Die Emissionen der in Ziffer 83 aufgeführten krebserzeugenden Stoffe sind mindestens so weit zu begrenzen, dass die Emissionskonzentrationen die folgenden Werte nicht übersteigen:
 
-- a. Stoffe der Klasse 1<br> bei einem Massenstrom von 0,5 g/h oder mehr 0,1 mg/m<sup>3</sup>
-- b. Stoffe der Klasse 2<br> bei einem Massenstrom von 5 g/h oder mehr 1 mg/m<sup>3</sup>
-- c. Stoffe der Klasse 3<br> bei einem Massenstrom von 25 g/h oder mehr 5 mg/m<sup>3</sup>
+- a. Stoffe der Klasse 1
+- bei einem Massenstrom von 0,5 g/h oder mehr 0,1 mg/m<sup>3</sup>
+- b. Stoffe der Klasse 2
+- bei einem Massenstrom von 5 g/h oder mehr 1 mg/m<sup>3</sup>
+- c. Stoffe der Klasse 3
+- bei einem Massenstrom von 25 g/h oder mehr 5 mg/m<sup>3</sup>
 
 <sup>3</sup> Enthält das Abgas mehrere Stoffe der gleichen Klasse, so gilt die Begrenzung nach Absatz 2 für die Summe dieser Stoffe.
 
@@ -1016,109 +1029,57 @@ Anhang 2
 
 ## Inhaltsübersicht
 
-1 Steine und Erden
-
-11 Zementöfen und Kalkklinkeröfen
-
-12 Anlagen zum Brennen von keramischen Erzeugnissen unter Verwendung von Ton
-
-13 Anlagen zur Herstellung von Glas
-
-14 Asphaltmischanlagen
-
-2 Chemie
-
-21 Anlagen zur Herstellung von Schwefelsäure
-
-22 Claus-Anlagen
-
-23 Anlagen zur Herstellung von Chlor
-
-24 Anlagen zur Herstellung von 1,2-Dichlorethan und Vinylchlorid
-
-25 …
-
-26 Herstellung und Konfektionierung von Pflanzenschutzmittel
-
-27 Anlagen zur Herstellung von Russ
-
-28 Anlagen zur Herstellung von Kohlenstoff (Hartbrandkohle) oder Elektrographit durch Brennen
-
-29 Anlagen zur Herstellung von Salpetersäure
-
-3 Mineralölindustrie
-
-31 Raffinerien
-
-32 Grosstankanlagen
-
-33 Anlagen zum Umschlag von Benzin
-
-4 Metalle
-
-41 Giessereien
-
-42 Kupolöfen
-
-43 Aluminiumhütten
-
-44 Umschmelzanlagen für Nichteisenmetalle
-
-45 Verzinkungsanlagen
-
-46 Anlagen zur Herstellung von Blei-Akkumulatoren
-
-47 Wärme- und Wärmebehandlungsöfen
-
-48 Elektrostahlwerke
-
-5 Landwirtschaft und Lebensmittel
-
-51 Tierhaltung
-
-52 Räucheranlagen
-
-53 Anlagen zur Tierkörper-Verwertung und Kot-Trocknung
-
-54 Anlagen zum Trocknen von Grünfutter
-
-55 Anlagen zur Lagerung und Ausbringung von flüssigen Hofdüngern
-
-56 Kaffee- und Kakao-Röstereien
-
-6 Beschichten und Bedrucken
-
-61 Anlagen zum Beschichten und Bedrucken mit organischen Stoffen
-
-7 Abfälle
-
-71 Anlagen zum Verbrennen von Siedlungs- und Sonderabfällen
-
-72 Anlagen zum Verbrennen von Altholz, Papier- und ähnlichen Abfällen
-
-73 Anlagen zum Verbrennen von Sulfit-Ablauge aus der Zellstoffherstellung
-
-74 Anlagen zum Verbrennen von biogenen Abfällen und Erzeugnissen der Landwirt-
-
-schaft
-
-8 Weitere Anlagen
-
-81 Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen be-<br>handelt werden
-
-82 Stationäre Verbrennungsmotoren
-
-83 Gasturbinen
-
-84 Anlagen zur Herstellung von Holzspan- und Holzfaserplatten
-
-85 Textilreinigung
-
-86 Krematorien
-
-87 Anlagen zur Oberflächenbehandlung
-
-88 Baustellen
+- **1** **Steine und Erden**
+- 11 Zementöfen und Kalkklinkeröfen
+- 12 Anlagen zum Brennen von keramischen Erzeugnissen unter Verwendung von Ton
+- 13 Anlagen zur Herstellung von Glas
+- 14 Asphaltmischanlagen
+- **2** **Chemie**
+- 21 Anlagen zur Herstellung von Schwefelsäure
+- 22 Claus-Anlagen
+- 23 Anlagen zur Herstellung von Chlor
+- 24 Anlagen zur Herstellung von 1,2-Dichlorethan und Vinylchlorid
+- 25 …
+- 26 Herstellung und Konfektionierung von Pflanzenschutzmittel
+- 27 Anlagen zur Herstellung von Russ
+- 28 Anlagen zur Herstellung von Kohlenstoff (Hartbrandkohle) oder Elektrographit durch Brennen
+- 29 Anlagen zur Herstellung von Salpetersäure
+- **3** **Mineralölindustrie**
+- 31 Raffinerien
+- 32 Grosstankanlagen
+- 33 Anlagen zum Umschlag von Benzin
+- **4** **Metalle**
+- 41 Giessereien
+- 42 Kupolöfen
+- 43 Aluminiumhütten
+- 44 Umschmelzanlagen für Nichteisenmetalle
+- 45 Verzinkungsanlagen
+- 46 Anlagen zur Herstellung von Blei-Akkumulatoren
+- 47 Wärme- und Wärmebehandlungsöfen
+- 48 Elektrostahlwerke
+- **5** **Landwirtschaft und Lebensmittel**
+- 51 Tierhaltung
+- 52 Räucheranlagen
+- 53 Anlagen zur Tierkörper-Verwertung und Kot-Trocknung
+- 54 Anlagen zum Trocknen von Grünfutter
+- 55 Anlagen zur Lagerung und Ausbringung von flüssigen Hofdüngern
+- 56 Kaffee- und Kakao-Röstereien
+- **6** **Beschichten und Bedrucken**
+- 61 Anlagen zum Beschichten und Bedrucken mit organischen Stoffen¨
+- **7** **Abfälle**
+- 71 Anlagen zum Verbrennen von Siedlungs- und Sonderabfällen
+- 72 Anlagen zum Verbrennen von Altholz, Papier- und ähnlichen Abfällen
+- 73 Anlagen zum Verbrennen von Sulfit-Ablauge aus der Zellstoffherstellung
+- 74 Anlagen zum Verbrennen von biogenen Abfällen und Erzeugnissen der Landwirtschaft
+- **8** **Weitere Anlagen**
+- 81 Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen be-<br> handelt werden
+- 82 Stationäre Verbrennungsmotoren
+- 83 Gasturbinen
+- 84 Anlagen zur Herstellung von Holzspan- und Holzfaserplatten
+- 85 Textilreinigung
+- 86 Krematorien
+- 87 Anlagen zur Oberflächenbehandlung
+- 88 Baustellen
 
 ## 1 Steine und Erden
 
@@ -1626,9 +1587,12 @@ Ziffer 81 ist nicht anwendbar.
 
 <sup>2</sup> Die Emissionen von organischen Stoffen werden als Gesamtkohlenstoff angegeben. Sie dürfen folgende Werte nicht überschreiten:
 
-- a. beim Heissräuchern<br> bei einem Massenstrom von 50 g/h oder mehr 50 mg/m<sup>3</sup>
-- b. beim Kalträuchern<br> bei einem Massenstrom von 50 g/h bis 300 g/h 120 mg/m<sup>3</sup>
-- c. beim Kalträuchern<br> bei einem Massenstrom von mehr als 300 g/h 50 mg/m<sup>3</sup>
+- a. beim Heissräuchern
+- bei einem Massenstrom von 50 g/h oder mehr 50 mg/m<sup>3</sup>
+- b. beim Kalträuchern
+- bei einem Massenstrom von 50 g/h bis 300 g/h 120 mg/m<sup>3</sup>
+- c. beim Kalträuchern
+- bei einem Massenstrom von mehr als 300 g/h 50 mg/m<sup>3</sup>
 
 ### 53 Anlagen zur Tierkörper-Verwertung und Kot-Trocknung
 
@@ -2159,7 +2123,7 @@ Folgende Feuerungen müssen nicht nach Artikel 13 Absatz 3 periodisch gemessen w
 
 - a. Feuerungen, die im Kalenderjahr weniger als 100 Stunden betrieben werden;
 - b. Feuerungen mit einer Feuerungswärmeleistung bis 12 kW, die ausschliesslich zur Heizung von Einzelräumen dienen;
-- [tab] c. und d. …
+- c. und d. …
 - e. Einzelraumfeuerungen für Kohle;
 - f. Einzelraumfeuerungen für feste Brennstoffe, sofern sie ausschliesslich mit Holzbrennstoffen nach Anhang 5 Ziffer 31 Absatz 1 Buchstabe a, b oder d Ziffer 1 betrieben werden.
 
@@ -2169,7 +2133,7 @@ Folgende Feuerungen müssen nicht nach Artikel 13 Absatz 3 periodisch gemessen w
 
 <sup>2</sup> Für Anlagen, die mit Russblasen oder ähnlichen Reinigungsprozessen betrieben werden, sind die Staubemissionen über eine halbe Stunde zu messen und zu beurteilen. Die Messung muss die Reinigungsphase einschliessen.
 
-### 3 Besondere Vorschriften für Feuerungsanlagen <br>mit mehreren Einzelfeuerungen
+## 3 Besondere Vorschriften für Feuerungsanlagen mit mehreren Einzelfeuerungen
 
 <sup>1</sup> Bilden mehrere Einzelfeuerungen zusammen eine betriebliche Einheit, so ist für die Emissionsbegrenzung jeder Einzelfeuerung die Feuerungswärmeleistung (Anh. 1 Ziff. 24) der ganzen betrieblichen Einheit (gesamte Feuerungswärmeleistung) massgebend.
 
@@ -2447,15 +2411,11 @@ G<sub>M</sub> = G<sub>1</sub> × <sub>[Bild]</sub> + G<sub>2</sub> × <sub>[Bild
 
 Dabei bedeuten:
 
-G<sub>m</sub> = Mischgrenzwert, bezogen auf einen Sauerstoffgehalt B<sub>1</sub>
-
-G<sub>1</sub>, G<sub>2</sub> … G<sub>n</sub> = Emissionsgrenzwert für die verschiedenen Brennstoffe[^86]
-
-E<sub>1</sub>, E<sub>2</sub> … E<sub>n</sub> = Energie, die pro Stunde durch die einzelnen Brennstoffe zugeführt wird
-
-E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + …. E<sub>n</sub>
-
-B<sub>1</sub>, B<sub>2</sub> … B<sub>n</sub> = Bezugsgrösse (Sauerstoffgehalt, auf den sich der Emissions-grenzwert für den ersten, den zweiten und die weiteren Brennstoffe bezieht)
+- G<sub>m</sub> = Mischgrenzwert, bezogen auf einen Sauerstoffgehalt B<sub>1</sub>
+- G<sub>1</sub>, G<sub>2</sub> … G<sub>n</sub> = Emissionsgrenzwert für die verschiedenen Brennstoffe[^86]
+- E<sub>1</sub>, E<sub>2</sub> … E<sub>n</sub> = Energie, die pro Stunde durch die einzelnen Brennstoffe zugeführt wird
+- E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + …. E<sub>n</sub>
+- B<sub>1</sub>, B<sub>2</sub> … B<sub>n</sub> = Bezugsgrösse (Sauerstoffgehalt, auf den sich der Emissions-grenzwert für den ersten, den zweiten und die weiteren Brennstoffe bezieht)
 
 <sup>3</sup> Bei der Berechnung des massgebenden Schwefelemissionsgrades ist sinngemäss nach Absatz 2 vorzugehen.
 
