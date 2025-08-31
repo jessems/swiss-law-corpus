@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.221"
 title: "Verordnung über die Kantonale Schule für Berufsbildung"
 lang: "de"
-version: "2024-09-15"
-source: "https://www.lexfind.ch/tolv/245754/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1348"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Kantonale Schule für Berufsbildung
-Vom 7. November 2007 (Stand 15. September 2024)
+Vom 7. November 2007 (Stand 1. September 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 7 Abs. 2 und 46 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007 1),
@@ -48,8 +48,9 @@ SAR 400.300
 
 422.221
 § 4
-Ferienregelung
+Ferien und Urlaubswesen *
 1 Die Schulleitung legt den Ferienplan unter Berücksichtigung der regionalen Besonderheiten fest.
+2 Sie regelt das Urlaubswesen. *
 § 5
 Subsidiäres Recht
 1 Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 3) anwendbar.
@@ -286,6 +287,8 @@ Beschluss
 30.06.2021
 30.06.2021
 05.06.2024
+25.06.2025
+25.06.2025
 
 8
 
@@ -315,6 +318,8 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 15.09.2024
+01.09.2025
+01.09.2025
 
 Element
 Erlass
@@ -342,6 +347,8 @@ Titel 2.3.
 § 3 Abs. 1
 § 14 Abs. 1
 § 26 Abs. 1
+§4
+§ 4 Abs. 2
 
 Änderung
 Erstfassung
@@ -369,6 +376,8 @@ aufgehoben
 geändert
 geändert
 geändert
+Titel geändert
+eingefügt
 
 AGS Fundstelle
 2007 S. 424
@@ -396,6 +405,8 @@ AGS Fundstelle
 2021/09-06
 2021/09-06
 2024/07-03
+2025/05-09
+2025/05-09
 
 422.221
 Änderungstabelle - Nach Paragraph
@@ -403,6 +414,8 @@ Element
 Erlass
 § 1 Abs. 2
 § 3 Abs. 1
+§4
+§ 4 Abs. 2
 § 7 Abs. 1
 § 11 Abs. 1
 § 11 Abs. 1
@@ -430,6 +443,8 @@ Beschluss
 07.11.2007
 30.06.2021
 30.06.2021
+25.06.2025
+25.06.2025
 25.05.2016
 09.05.2012
 14.01.2015
@@ -457,6 +472,8 @@ Inkrafttreten
 01.01.2008
 01.08.2021
 01.08.2021
+01.09.2025
+01.09.2025
 01.01.2017
 01.08.2012
 01.03.2015
@@ -484,6 +501,8 @@ Inkrafttreten
 Erstfassung
 aufgehoben
 geändert
+Titel geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -511,6 +530,8 @@ AGS Fundstelle
 2007 S. 424
 2021/09-06
 2021/09-06
+2025/05-09
+2025/05-09
 2016/6-03
 2012/3-15
 2015/1-06
