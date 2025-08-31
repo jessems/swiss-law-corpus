@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Convenzione del 14 novembre 1970 concernente le misure da adottare per interdire e impedire l'illecita importazione, esportazione e trasferimento di proprietà dei beni culturali"
 lang: "it"
-version: "2023-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20230215/it/xml/fedlex-data-admin-ch-eli-cc-2004-357-20230215-it-xml-2.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20250901/it/xml/fedlex-data-admin-ch-eli-cc-2004-357-20250901-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>concernente le misure da adottare per interdire e impedire l’il
 
 Conclusa a Parigi il 14 novembre 1970<br>Approvata dall’Assemblea federale il 12 giugno 2003[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 3 ottobre 2003<br>Entrata in vigore per la Svizzera il 3 gennaio 2004
 
-(Stato 15 febbraio 2023)
+(Stato 1° settembre 2025)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura,
 
@@ -234,9 +234,9 @@ Il testo che precede è il testo autentico della Convenzione debitamente adottat
 
 (Seguono le firme)
 
-Campo d’applicazione il 15 febbraio 2023
+Campo d’applicazione il 1° settembre 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 8 settembre | 2005 A | 8 dicembre | 2005 |
 | Albania | 13 giugno | 2002 | 13 settembre | 2002 |
@@ -294,6 +294,7 @@ Campo d’applicazione il 15 febbraio 2023
 | Finlandia<sup>*</sup> | 14 giugno | 1999 | 14 settembre | 1999 |
 | Francia<sup>*</sup> | 7 gennaio | 1997 | 7 aprile | 1997 |
 | Gabon | 29 agosto | 2003 | 29 novembre | 2003 |
+| Gambia | 10 novembre | 2023 | 10 febbraio | 2024 |
 | Georgia | 4 novembre | 1992 S | 9 aprile | 1991 |
 | Germania | 30 novembre | 2007 | 29 febbraio | 2008 |
 | Ghana | 20 gennaio | 2016 | 20 aprile | 2016 |
@@ -313,6 +314,7 @@ Campo d’applicazione il 15 febbraio 2023
 | Islanda | 9 novembre | 2004 A | 9 febbraio | 2005 |
 | Italia | 2 ottobre | 1978 | 2 gennaio | 1979 |
 | Kazakistan | 9 febbraio | 2012 | 9 maggio | 2012 |
+| Kenya | 15 febbraio | 2024 | 15 maggio | 2024 |
 | Kirghizistan | 3 luglio | 1995 | 3 ottobre | 1995 |
 | Kuwait | 22 giugno | 1972 | 22 settembre | 1972 |
 | Laos | 22 dicembre | 2015 | 22 marzo | 2016 |
@@ -326,6 +328,7 @@ Campo d’applicazione il 15 febbraio 2023
 | Madagascar | 21 giugno | 1989 | 21 settembre | 1989 |
 | Malawi | 7 luglio | 2022 | 7 ottobre | 2022 |
 | Mali | 6 aprile | 1987 | 6 luglio | 1987 |
+| Malta | 15 luglio | 2024 | 15 ottobre | 2024 |
 | Marocco | 3 febbraio | 2003 | 3 maggio | 2003 |
 | Mauritania | 27 aprile | 1977 | 27 luglio | 1977 |
 | Maurizio | 27 febbraio | 1978 | 27 maggio | 1978 |
@@ -356,9 +359,11 @@ Campo d’applicazione il 15 febbraio 2023
 | Romania | 6 dicembre | 1993 | 6 marzo | 1994 |
 | Ruanda | 25 settembre | 2001 | 25 dicembre | 2001 |
 | Russia<sup>*</sup> | 28 aprile | 1988 | 28 luglio | 1988 |
+| São Tomé e Príncipe | 3 ottobre | 2024 | 3 gennaio | 2025 |
 | Seicelle | 28 maggio | 2004 A | 28 agosto | 2004 |
 | Senegal | 9 dicembre | 1984 | 9 marzo | 1985 |
 | Serbia | 11 settembre | 2001 S | 27 aprile | 1992 |
+| Sierra Leone | 19 giugno | 2025 | 19 settembre | 2025 |
 | Siria | 21 febbraio | 1975 | 21 maggio | 1975 |
 | Slovacchia | 31 marzo | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 5 novembre | 1992 S | 25 giugno | 1991 |
@@ -383,8 +388,7 @@ Campo d’applicazione il 15 febbraio 2023
 | Yemen | 3 giugno | 2019 | 3 settembre | 2019 |
 | Zambia | 21 giugno | 1985 | 21 settembre | 1985 |
 | Zimbabwe | 30 maggio | 2006 | 30 agosto | 2006 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RU 2004 2879
 [^2]: RS 0.120
