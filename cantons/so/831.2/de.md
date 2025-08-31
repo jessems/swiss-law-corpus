@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5494/show_as_json"
+version: "2025-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5559/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.01.2025)
+Vom 29.10.2007 (Stand 01.09.2025)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -676,7 +676,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 <sup>2</sup> Personen, die Ergänzungsleistungen zur AHV/IV beziehen, haben Anspruch auf Prämienverbilligung in der Höhe der vom Eidgenössischen Departement des Innern festgelegten Durchschnittsprämie für die obligatorische Krankenpflegeversicherung. Die Prämienverbilligung ist in den Ergänzungsleistungen mit enthalten.
 
-<sup>3</sup> Personen die wirtschaftliche Hilfe nach Sozialhilferecht beziehen, haben Anspruch auf Prämienverbilligung in der Höhe ihrer Grundversicherung, maximal jedoch in der Höhe der kantonalen Durchschnittsprämie für die obligatorische Krankenversicherung. Personen, die neu Sozialhilfeleistungen beziehen und deren Prämie höher ist als die kantonale Durchschnittsprämie, wird bis zum nächstmöglichen Kündigungstermin Prämienverbilligung in der Höhe ihrer Grundversicherung gewährt. Die Prämienverbilligung wird direkt dem Krankenversicherer ausbezahlt und dem Kredit Prämienverbilligung belastet. Die Sozialhilfebehörde meldet die Prämienverbilligung der Ausgleichskasse, unter Angabe der AHV-Nr. der unterstützten Person.
+<sup>3</sup> Personen, die wirtschaftliche Hilfe nach Sozialhilferecht beziehen, haben Anspruch auf Prämienverbilligung in der Höhe ihrer Grundversicherung, maximal jedoch in der Höhe der kantonalen Richtprämie für die obligatorische Krankenversicherung. Personen, die neu Sozialhilfeleistungen beziehen und deren Prämie höher ist als die kantonale Richtprämie, wird bis zum nächstmöglichen Kündigungstermin Prämienverbilligung in der Höhe ihrer Grundversicherung gewährt. Die Prämienverbilligung wird direkt dem Krankenversicherer ausbezahlt und dem Kredit Prämienverbilligung belastet. Die Sozialhilfebehörde meldet die Prämienverbilligung der Ausgleichskasse, unter Angabe der AHV-Nr. der unterstützten Person.\*
 
 <sup>4</sup> Personen, die durch besondere Verhältnisse wie Naturereignisse, Todesfall, Unglück, Krankheit, Arbeitslosigkeit, Sozialhilfebedürftigkeit, geschäftliche Rückschläge und dergleichen in ihrer Zahlungsfähigkeit stark beeinträchtigt sind, können bei der Ausgleichskasse beantragen, dass ihnen eine Prämienverbilligung anstatt nach den massgebenden Steuerwerten nach der wirtschaftlichen Leistungsfähigkeit im Anspruchsjahr ausbezahlt wird. Die Bestimmungen über den betreibungsrechtlichen Notbedarf sind sinngemäss anwendbar.
 
@@ -996,6 +996,10 @@ Für junge Erwachsene, welche mit eigenen Kindern zusammenleben, gelten die gena
 
 ###### § 100\* …
 
+###### § 100<sup>bis</sup>\* Übergangsbestimmung zur Änderung vom 27. Mai 2025
+
+<sup>1</sup> Die Prämienverbilligung wird für Personen, die wirtschaftliche Hilfe nach Sozialhilferecht gemäss § 71 Absatz 3 beziehen, erstmals für das Jahr 2026 nach den geänderten Bestimmungen abgewickelt.
+
 ###### § 101 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt nach Genehmigung der einschlägigen Bestimmungen durch den Bund am 1. Januar 2008 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
@@ -1183,6 +1187,8 @@ GS 102, 237
 | 24.09.2024 | 01.01.2025 | § 86 | aufgehoben | GS 2024, 31 |
 | 24.09.2024 | 01.01.2025 | § 87 | aufgehoben | GS 2024, 31 |
 | 24.09.2024 | 01.01.2025 | § 88 | Sachüberschrift geändert | GS 2024, 31 |
+| 27.05.2025 | 01.09.2025 | § 71 Abs. 3 | geändert | GS 2025, 17 |
+| 27.05.2025 | 01.09.2025 | § 100<sup>bis</sup> | eingefügt | GS 2025, 17 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1285,6 +1291,7 @@ GS 102, 237
 | § 70 Abs. 1 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 54 |
 | § 70 Abs. 2 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 54 |
 | § 70 Abs. 4 | 02.11.2020 | 01.01.2021 | geändert | GS 2020, 69 |
+| § 71 Abs. 3 | 27.05.2025 | 01.09.2025 | geändert | GS 2025, 17 |
 | § 73 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 76 | 25.10.2021 | 01.01.2022 | Sachüberschrift geändert | GS 2021, 47 |
 | § 76 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
@@ -1349,6 +1356,7 @@ GS 102, 237
 | § 99<sup>bis</sup> | 25.08.2014 | 01.01.2015 | aufgehoben | GS 2014, 32 |
 | § 99<sup>bis</sup> Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 100 | 07.12.2009 | 01.01.2010 | aufgehoben | - |
+| § 100<sup>bis</sup> | 27.05.2025 | 01.09.2025 | eingefügt | GS 2025, 17 |
 | § 101 Abs. 3 | 25.08.2015 | 01.01.2016 | eingefügt | GS 2015, 33 |
 
 [^1]: BGS 831.1.
