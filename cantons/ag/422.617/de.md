@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.617"
 title: "Verordnung über das Landwirtschaftliche Zentrum Liebegg"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/244013/de"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1590"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das Landwirtschaftliche Zentrum Liebegg (LZLV)
-Vom 23. Mai 2012 (Stand 1. Juli 2024)
+Vom 23. Mai 2012 (Stand 1. September 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 16 Abs. 4 und 46 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007 1) sowie die §§ 4 Abs. 3 und 6 Abs. 1 des
@@ -60,7 +60,8 @@ und namentlich dessen Vertretung gegenüber Behörden, Berufsverbänden und der
 3
 Die Geschäftsleitung des LZL besteht aus der Direktorin beziehungsweise dem Direktor, der Stellvertreterin beziehungsweise dem Stellvertreter sowie mindestens einem weiteren Mitglied.
 4
-Neben den sich aus der Personalgesetzgebung ergebenden Aufgaben und Kompetenzen obliegen der Geschäftsleitung die Führung des lokalen Qualitätsmanagements, die Organisation und Administration des gesamten Betriebs sowie die Information und Kommunikation.
+Neben den sich aus der Personalgesetzgebung ergebenden Aufgaben und Kompetenzen obliegen der Geschäftsleitung die Führung des lokalen Qualitätsmanagements, die Organisation und Administration des gesamten Betriebs, die Regelung
+des Urlaubswesens der Lernenden sowie die Information und Kommunikation. *
 5
 …*
 § 4
@@ -301,6 +302,7 @@ Beschluss
 13.03.2024
 13.03.2024
 13.03.2024
+25.06.2025
 
 Inkrafttreten
 01.08.2012
@@ -346,6 +348,7 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.07.2024
+01.09.2025
 
 Element
 Erlass
@@ -391,6 +394,7 @@ Ingress
 § 8h
 § 11 Abs. 3
 § 11b
+§ 3 Abs. 4
 
 Änderung
 Erstfassung
@@ -436,6 +440,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 AGS Fundstelle
 2012/4-04
@@ -481,6 +486,7 @@ AGS Fundstelle
 2024/04-03
 2024/04-03
 2024/04-03
+2025/05-09
 
 7
 
@@ -496,6 +502,7 @@ Ingress
 § 2 Abs. 2
 § 3 Abs. 1
 § 3 Abs. 2
+§ 3 Abs. 4
 § 3 Abs. 5
 § 6 Abs. 1
 § 6 Abs. 2
@@ -543,6 +550,7 @@ Beschluss
 20.03.2019
 20.03.2019
 20.03.2019
+25.06.2025
 20.03.2019
 20.03.2019
 20.03.2019
@@ -588,6 +596,7 @@ Inkrafttreten
 01.05.2019
 01.05.2019
 01.05.2019
+01.09.2025
 01.05.2019
 01.05.2019
 01.05.2019
@@ -631,6 +640,7 @@ geändert
 Titel geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 aufgehoben
@@ -678,6 +688,7 @@ AGS Fundstelle
 2019/2-05
 2019/2-05
 2019/2-05
+2025/05-09
 2019/2-05
 2019/2-05
 2019/2-05
