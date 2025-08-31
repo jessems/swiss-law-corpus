@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2025-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/777/versions/4345/show_as_json"
+version: "2025-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/777/versions/4521/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenös
 
 (Strassenverkehrsverordnung)
 
-vom 09.12.1986 (Stand 01.01.2025)
+vom 09.12.1986 (Stand 01.09.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -262,6 +262,25 @@ beschliesst:
 
 ###### § 22 \* …
 
+## 7.1a Abweichungen von den allgemeinen Höchstgeschwindigkeiten auf verkehrsorientierten Strassen innerorts \*
+
+###### § 22a \*
+
+<sup>1</sup> Die zuständige Behörde prüft auf Gesuch von Gemeinden in der Regel innert zehn Monaten oder von Amtes wegen die Herabsetzung der allgemeinen Höchstgeschwindigkeiten gemäss Artikel 4a der Verkehrsregelnverordnung vom 13. November 1962[^11] auf verkehrsorientierten Strassen innerorts. Dabei ist insbesondere Artikel 108 der Signalisationsverordnung zu beachten.
+
+<sup>2</sup> Die allgemeine Höchstgeschwindigkeit ist auf verkehrsorientierten Strassen innerorts nur in Ausnahmefällen und in restriktiver Anwendung des Ermessensspielraums herabzusetzen.
+
+<sup>3</sup> Vor der Festlegung von abweichenden Höchstgeschwindigkeiten auf verkehrsorientierten Strassen innerorts prüft die zuständige Behörde die Auswirkungen der Massnahme und die Anzahl der davon betroffenen Personen. Die Prüfung erfolgt namentlich anhand folgender Kriterien:
+
+- a. Durchfahrzeiten aller Verkehrsteilnehmenden, namentlich von Blaulichtorganisationen und des Wirtschaftsverkehrs (u.a. Güterwirtschafts- und Dienstleistungsverkehr); insbesondere sind die Fahrbahnbreiten so zu wählen, dass das Kreuzen von grossen Fahrzeugen wie Linienbussen oder Lastwagen möglich bleibt.
+- b. Funktion und Bedeutung der betroffenen Strasse sowohl innerhalb des Verkehrsnetzes als auch mit Blick auf die Erschliessung der jeweiligen Region.
+- c. Verkehrssicherheit, wobei Schulhäuser, Kindergarten und dergleichen im betroffenen Strassenabschnitt besonders zu berücksichtigen sind.
+- d. Lärmimmissionen.
+
+<sup>4</sup> Die zuständige Behörde prüft, ob die Massnahme auf bestimmte Tageszeiten zu beschränken ist.
+
+<sup>5</sup> Zusammen mit der Verkehrsanordnung ist der ihr zugrundeliegende Beschluss der zuständigen Behörde mit Begründung und Bewertung der Kriterien zu veröffentlichen.
+
 ## 7.2 Verfahren \*
 
 ###### § 23 \* Veranstaltungen
@@ -290,7 +309,7 @@ beschliesst:
 
 ###### § 26a \* Beschwerden
 
-<sup>1</sup> Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht[^11] angefochten werden. \*
+<sup>1</sup> Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht[^12] angefochten werden. \*
 
 <sup>2</sup> Die Dienststelle Verkehr und Infrastruktur ist berechtigt, Verkehrsanordnungen der Gemeinden anzufechten.
 
@@ -306,9 +325,9 @@ beschliesst:
 
 <sup>1</sup> Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeit- und Arbeitsaufwand, wobei von einem Stundenansatz von 80 bis 180 Franken ausgegangen wird. \*
 
-<sup>2</sup> Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^12] sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
+<sup>2</sup> Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^13] sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
 
-<sup>3</sup> Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege[^13] zur Anwendung gelangt.
+<sup>3</sup> Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege[^14] zur Anwendung gelangt.
 
 ###### § 27 \* …
 
@@ -316,7 +335,7 @@ beschliesst:
 
 ###### § 27a \*
 
-<sup>1</sup> Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni 1995[^14] (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981[^15] (ARV 2).
+<sup>1</sup> Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni 1995[^15] (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981[^16] (ARV 2).
 
 <sup>2</sup> Das Strassenverkehrsamt ist zuständig für Administrativmassnahmen.
 
@@ -324,7 +343,7 @@ beschliesst:
 
 ###### § 28 \* Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983[^16] wird aufgehoben.
+<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983[^17] wird aufgehoben.
 
 ###### § 29 \* Inkrafttreten
 
@@ -439,6 +458,8 @@ G 1986 262
 | § 20 | 07.12.1999 | 01.01.2000 | aufgehoben | G 1999 338 |
 | § 21 | 07.12.1999 | 01.01.2000 | aufgehoben | G 1999 338 |
 | § 22 | 07.12.1999 | 01.01.2000 | aufgehoben | G 1999 338 |
+| Titel 7.1a | 01.07.2025 | 01.09.2025 | eingefügt | G 2025-057 |
+| § 22a | 01.07.2025 | 01.09.2025 | eingefügt | G 2025-057 |
 | Titel 7.2 | 27.11.1987 | 01.01.1988 | eingefügt | G 1987 300 |
 | § 23 | 07.12.1999 | 01.01.2000 | aufgehoben | G 1999 338 |
 | § 23 | 22.11.2002 | 01.01.2003 | eingefügt | G 2002 541 |
@@ -591,6 +612,8 @@ G 1986 262
 | 15.10.2024 | 01.01.2025 | § 16c Abs. 2, c. | geändert | G 2024-064 |
 | 15.10.2024 | 01.01.2025 | § 16c Abs. 2, d. | geändert | G 2024-064 |
 | 10.12.2024 | 01.01.2025 | § 26d Abs. 1 | geändert | G 2024-094 |
+| 01.07.2025 | 01.09.2025 | Titel 7.1a | eingefügt | G 2025-057 |
+| 01.07.2025 | 01.09.2025 | § 22a | eingefügt | G 2025-057 |
 
 [^1]: SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -602,9 +625,10 @@ G 1986 262
 [^8]: Worldwide harmonized Light vehicles Test Procedure
 [^9]: Neuer europäischer Fahrzyklus
 [^10]: SR 641.711
-[^11]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^12]: SRL Nr. 681
-[^13]: SRL Nr. 40
-[^14]: SR 822.221
-[^15]: SR 822.222
-[^16]: G 1983 253
+[^11]: SR 741.11. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^12]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^13]: SRL Nr. 681
+[^14]: SRL Nr. 40
+[^15]: SR 822.221
+[^16]: SR 822.222
+[^17]: G 1983 253
