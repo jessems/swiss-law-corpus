@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2023-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9f00e24e-074d-470a-acb7-24f6c1a4edcc/html"
+version: "2025-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a3dfd4e4-4369-431e-ace8-2085790ae9e5/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "portal-html"
 ---
@@ -363,7 +363,7 @@ décrète
 
 ###### Art. 21 Etablissement médico-social et établissement psycho-social médicalisé[^40]
 
-<sup>1</sup> Un établissement médico-social, au sens de la présente loi, est l'établissement médico-social reconnu d'intérêt public sur la base de la LPFES[^2] .
+<sup>1</sup> Un établissement médico-social, au sens la présente loi, est un établissement médico-social reconnu d'intérêt public au sens de la LPFES ou un établissement médico-social non-reconnu d'intérêt public signataire d'une convention conclue sur la base de l'article 9, alinéa 1, chiffre 6 de la LPFES avec le département.
 
 <sup>2</sup> Un EPSM, au sens de la présente loi, est un EMS reconnu d'intérêt public sur la base de la LPFES.
 
