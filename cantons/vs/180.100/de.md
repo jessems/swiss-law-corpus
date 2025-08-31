@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "180.100"
 title: "Ausführungsreglement zum Gesetz über das Verhältnis zwischen Kirchen und Staat im Kanton Wallis"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/180.100/versions/1675/show_as_json"
+version: "2025-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/180.100/versions/3508/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19308"
 format: "lexwork"
 ---
@@ -13,17 +13,17 @@ format: "lexwork"
 
 Ausführungsreglement zum Gesetz über das Verhältnis zwischen Kirchen und Staat im Kanton Wallis
 
-vom 07.07.1993 (Stand 01.01.2017)
+vom 07.07.1993 (Stand 01.09.2025)
 
 Der Staatsrat des Kantons Wallis
 
+eingesehen die Artikel 2 und 57 Absatz 1 der Kantonsverfassung;
+
 eingesehen die Artikel 8 Absatz 4, 11 Absatz 2, 18 Absatz 3 und 20 des Gesetzes über das Verhältnis zwischen Kirchen und Staat im Kanton Wallis vom 13. November 1991 (GVKS);
 
-eingesehen die Artikel 2 und 53 Ziffer 2 und 8 der Kantonsverfassung;
+auf Antrag des für die Institutionen zuständigen Departements, \*
 
-auf Antrag des Departementes des Innern,
-
-beschliesst:
+verordnet:
 
 # 1 Allgemeine Bestimmungen
 
@@ -143,7 +143,7 @@ beschliesst:
 
 ###### Art. 21 Verzeichnis der Angehörigen
 
-<sup>1</sup> Die kantonale Datenschutzkommission erlässt zuhanden der Gemeinden Muster-Weisungen betreffend die Sicherheitsmassnahmen, die im Zusammenhang mit der Religionszugehörigkeit im Bereich des Datenschutzes zu erlassen sind.
+<sup>1</sup> Der Datenschutz- und Öffentlichkeitsbeauftragte erlässt zuhanden der Gemeinden Musterdokumente über die Sicherheitsmassnahmen, die im Zusammenhang mit der Religionszugehörigkeit im Bereich des Datenschutzes zu erlassen sind. \*
 
 # 3 Verhältnis zwischen Kirchen und Staat auf Kantonsebene
 
@@ -224,12 +224,15 @@ CSW RO/AGS 1993 f 180 | d 186
 | 30.11.2016 | 01.01.2017 | Art. 24 Abs. 3 | geändert | BO/Abl. 50/2016 |
 | 30.11.2016 | 01.01.2017 | Art. 27 Abs. 1 | geändert | BO/Abl. 50/2016 |
 | 30.11.2016 | 01.01.2017 | Art. 28 Abs. 1 | geändert | BO/Abl. 50/2016 |
+| 27.08.2025 | 01.09.2025 | Ingress | geändert | RO/AGS 2025-084 |
+| 27.08.2025 | 01.09.2025 | Art. 21 Abs. 1 | geändert | RO/AGS 2025-084 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 07.07.1993 | 01.08.1993 | Erstfassung | RO/AGS 1993 f 180 \| d 186 |
+| Ingress | 27.08.2025 | 01.09.2025 | geändert | RO/AGS 2025-084 |
 | Art. 1 Abs. 1 | 30.11.2016 | 01.01.2017 | geändert | BO/Abl. 50/2016 |
 | Art. 1 Abs. 2 | 30.11.2016 | 01.01.2017 | aufgehoben | BO/Abl. 50/2016 |
 | Art. 3 Abs. 1 | 30.11.2016 | 01.01.2017 | geändert | BO/Abl. 50/2016 |
@@ -246,6 +249,7 @@ CSW RO/AGS 1993 f 180 | d 186
 | Art. 12 Abs. 1 | 30.11.2016 | 01.01.2017 | geändert | BO/Abl. 50/2016 |
 | Art. 13 Abs. 1 | 30.11.2016 | 01.01.2017 | geändert | BO/Abl. 50/2016 |
 | Art. 16 Abs. 1 | 30.11.2016 | 01.01.2017 | geändert | BO/Abl. 50/2016 |
+| Art. 21 Abs. 1 | 27.08.2025 | 01.09.2025 | geändert | RO/AGS 2025-084 |
 | Art. 24 Abs. 1 | 30.11.2016 | 01.01.2017 | geändert | BO/Abl. 50/2016 |
 | Art. 24 Abs. 2 | 30.11.2016 | 01.01.2017 | geändert | BO/Abl. 50/2016 |
 | Art. 24 Abs. 3 | 30.11.2016 | 01.01.2017 | geändert | BO/Abl. 50/2016 |
