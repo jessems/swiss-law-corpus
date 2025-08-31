@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.113"
 title: "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2025-03-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/317.113/versions/1355/show_as_json"
+version: "2025-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/317.113/versions/1356/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13571"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren an der Hochschule Luzern, FH Zentralschweiz
 
 (Gebührenverordnung-HSLU)
 
-vom 14.12.2012 (Stand 01.03.2025)
+vom 14.12.2012 (Stand 01.09.2025)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -57,6 +57,8 @@ beschliesst:
 
 - a. für immatrikulierte Studierende, pro Semester Fr. 800.–;
 - b. für Hörerinnen und Hörer, pro Semester mindestens Fr. 200.– bis maximal Fr. 800.–, abgestuft nach Zahl der ECTS-Punkte aller besuchten Veranstaltungen.
+
+<sup>1<sup>bis</sup></sup> Ausländische Studierende haben neben den allgemeinen Studiengebühren eine zusätzliche Studiengebühr von Fr. 500.– pro Semester zu entrichten. Dies gilt nicht für ausländische Studierende, deren Wohnsitzkanton für sie FHV-Beiträge leistet. \*
 
 <sup>2</sup> Weitere Kosten, namentlich für Lehrmittel, Arbeitsmaterialien oder Studienreisen, werden zusätzlich kostendeckend in Rechnung gestellt.
 
@@ -151,6 +153,7 @@ A 2013, 1364
 | 04.07.2013 | 01.09.2013 | Art. 10 | totalrevidiert | A 2013, 1364 |
 | 13.12.2024 | 01.03.2025 | Art. 3 Abs. 1 | geändert | 2025-013 |
 | 13.12.2024 | 01.03.2025 | Art. 3 Abs. 5 | geändert | 2025-013 |
+| 13.12.2024 | 01.09.2025 | Art. 4 Abs. 1<sup>bis</sup> | eingefügt | 2025-013 |
 | 13.12.2024 | 01.03.2025 | Art. 5 Abs. 1 | geändert | 2025-013 |
 | 13.12.2024 | 01.03.2025 | Art. 8 Abs. 1 | geändert | 2025-013 |
 
@@ -161,6 +164,7 @@ A 2013, 1364
 | Erlass | 14.12.2012 | 01.03.2013 | Erstfassung | A 2013, 1364 |
 | Art. 3 Abs. 1 | 13.12.2024 | 01.03.2025 | geändert | 2025-013 |
 | Art. 3 Abs. 5 | 13.12.2024 | 01.03.2025 | geändert | 2025-013 |
+| Art. 4 Abs. 1<sup>bis</sup> | 13.12.2024 | 01.09.2025 | eingefügt | 2025-013 |
 | Art. 5 Abs. 1 | 13.12.2024 | 01.03.2025 | geändert | 2025-013 |
 | Titel 4 | 04.07.2013 | 01.09.2013 | eingefügt | A 2013, 1364 |
 | Art. 7a | 04.07.2013 | 01.09.2013 | eingefügt | A 2013, 1364 |
