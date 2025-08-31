@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordonnance du DFI du 22 mars 2017 sur le dossier électronique du patient (ODEP-DFI)"
 short: "ODEP-DFI"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-205-20250601-fr-xml-1.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20250901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-205-20250901-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>sur le dossier électronique du patient
 
 (ODEP-DFI)
 
-du 22 mars 2017 (État le 1<sup>er</sup> juin 2025)
+du 22 mars 2017 (État le 1<sup>er</sup> septembre 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -331,5 +331,5 @@ Annexe 9
 [^21]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
 [^22]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
 [^23]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
-[^24]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/309 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^24]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/494 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^25]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
