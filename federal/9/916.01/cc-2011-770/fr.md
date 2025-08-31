@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20250801-fr-xml.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20250901/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20250901-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (État le 1<sup>er</sup> août 2025)
+du 26 octobre 2011 (État le 1<sup>er</sup> septembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -553,7 +553,7 @@ Les dispositions spécifiques au marché sont réglées à l’art. 27.
 
 Le contingent tarifaire est réparti dans l’ordre d’arrivée des déclarations en douane.
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.ta** **r** **es.ch** **contient d’autres droits de douane applicables.**
 
 | Numéro tarifaire | Droit de douane par unité<br>**[1]** (CHF) |  | N<sup>o</sup> du contingent tarifaire |
 |---|---|---|---|
@@ -576,7 +576,7 @@ L’importation des animaux mentionnés ci-après requiert un PGI. Les dérogati
 
 Les dispositions spécifiques au marché, telles que l’attribution des contingents tarifaires, sont réglées dans l’ordonnance précitée.
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 
 | Numéro tarifaire | Droit de douane **[1]**(CHF) |  | Nombre d’unités non soumises au régime du PGI | N<sup>o</sup> du contingent tarifaire (partiel) |
 |---|---|---|---|---|
@@ -611,7 +611,7 @@ Les dispositions spécifiques au marché, telles que l’attribution des conting
 
 L’ordonnance précitée ne s’applique pas à la viande de sanglier, aux produits à base de viande de sanglier, aux aliments diététiques et aux aliments pour enfants. Ces produits ne sont pas soumis au régime du PGI et leur importation n’est pas imputée au contingent tarifaire. Les mentions [3-4] et [3-5] figurant dans la colonne 5 indiquent les numéros tarifaires sous lesquels ils peuvent être classés.
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués.****<br>** **Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués.****<br>** **Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 - [3-1]
   Le contingent tarifaire partiel n<sup>o</sup> 06.1 inclut:
   - – le contingent tarifaire préférentiel n<sup>o</sup> 101 selon l’annexe 3 de l’ordonnance du 18 juin 2008 sur le libre-échange 1 (RS *632.421.0*);
@@ -983,7 +983,7 @@ Les importations des voyageurs sont réglées à l’art. 47.
 
 Les dispositions spécifiques aux marchés, telles que l’attribution des contingents tarifaires partiels, sont réglées aux art. 34 à 36.
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 - [4-1] Le droit de douane est fixé dans l’ordonnance du DFF du 27 janvier 2005 concernant les éléments mobiles applicables à l’importation de produits agricoles transformés (RS*632.111.722.1*)*.*
 - [4-2] Importé sous contingent tarifaire spécial («contingent de fontal»), au tarif de 50 francs par 100 kg brut.
 - [4-3] Les produits importés sous le contingent tarifaire partiel n<sup>o</sup> 7.3 ne doivent être utilisés que pour l’alimentation humaine.
@@ -1100,7 +1100,7 @@ Aucun droit de douane ne s’écarte du tarif général.
 
 L’importation des produits mentionnés ci-après ne requiert pas de PGI.
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 
 | Numéro tarifaire | Droit de douane par 100 kg brut<br>**[1]** |
 |---|---|
@@ -1123,7 +1123,7 @@ L’importation des produits mentionnés ci-après ne requiert pas de PGI.
 
 L’importation des produits mentionnés ci-après ne requiert pas de PGI. Les dispositions spécifiques au marché sont réglées dans l’ordonnance du 7 décembre 1998 sur l’importation et l’exportation de légumes, de fruits et de plantes horticoles (OIELFP; RS *916.121.10*).
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 - [7-1] Un total de 60 0000 plants peuvent être importés en franchise sous le contingent tarifaire n<sup>o</sup> 104, fixé dans l’annexe 3 de l’ordonnance du 18 juin 2008 sur le libre-échange 1 (RS *632.421.0*). Le contingent préférentiel est libéré en plusieurs tranches échelonnées (art. 18*a* OIELFP) et est attribué dans l’ordre de réception des déclarations en douane.
 
 | Numéro tarifaire | Droit de douane par 100 kg brut **[1]** (CHF) |  | N<sup>o</sup> du contingent tarifaire |
@@ -1147,7 +1147,7 @@ L’importation des produits mentionnés ci-après ne requiert pas de PGI.
 
 Les importations des voyageurs sont réglées à l’art. 47.
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 - [8-1] L’attribution du contingent tarifaire n<sup>o</sup> 13 n’est pas réglementée; toute importation est admise au TC (art. 26 OIAgr; art. 12 OIELFP [RS *916.121.10*]).
 
 | Numéro tarifaire | Droit de douane par 100 kg brut **[1]** (CHF) |  | N<sup>o</sup> du contingent tarifaire [8-1] |
@@ -1175,7 +1175,7 @@ Les importations des voyageurs sont réglées à l’art. 47.
 
 Les dispositions spécifiques au marché, telles que la répartition du contingent et l’attribution des contingents tarifaires partiels, sont réglées aux art. 36*a* à 42. La subdivision du contingent tarifaire partiel n<sup>o</sup> 14.4 prévue à l’art. 37, al. 2, figure dans la colonne «Catégorie de marchandises et informations complémentaires».
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 - [9-1] Le droit de douane est fixé dans l’ordonnance du DFF du 27 janvier 2005 concernant les éléments mobiles applicables à l’importation de produits agricoles transformés (RS *632.111.722.1*).
 - [9-2] Ces numéros tarifaires ne sont pas concernés par les dispositions spécifiques par produit relatives à l’organisation du marché.
 
@@ -1216,7 +1216,7 @@ Les importations des voyageurs sont réglées à l’art. 47.
 
 Les dispositions spécifiques au marché sont réglées dans l’OIELFP (RS *916.121.10*). Les numéros tarifaires non soumis au régime du PGI ne sont pas concernés par les dispositions de l’OIELFP [10-4].
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués****. Le tarif d’usage publié sur www.tares.ch contient****d’autres droits de douane applicables****. En période d’auto-approvisionnement, les taux hors contingent réduits peuvent être appliqués. En ce qui concerne le numéro tarifaire 0709.3019, le droit de douane peut être appliqué du 4 juillet au 9 septembre.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués****. Le tarif d’usage publié sur** **www.tares.ch** **contient****d’autres droits de douane applicables****. En période d’auto-approvisionnement, les taux hors contingent réduits peuvent être appliqués. En ce qui concerne le numéro tarifaire 0709.3019, le droit de douane peut être appliqué du 4 juillet au 9 septembre.**
 - [10-1] Tomates Sugo-Peretti importées entre le 20 août et le 6 octobre
 
 Les groupes de numéros tarifaires visés à l’art. 4 OIELFP sont indiqués dans la colonne 5.
@@ -1505,7 +1505,7 @@ Les importations des voyageurs sont réglées à l’art. 47.
 
 Les dispositions spécifiques au marché sont réglées dans l’OIELFP (RS *916.121.10*). Les numéros tarifaires non soumis au régime du PGI ne sont pas concernés par les dispositions de l’OIELFP [12-3].
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de****douane applicables. En période d’auto-approvisionnement, les taux hors contingent réduits peuvent être appliqués.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables. En période d’auto-approvisionnement, les taux hors contingent réduits peuvent être appliqués.**
 - [12-1] Les fruits broyés ou les fruits qui se sont écrasés durant le transport ne requièrent pas de PGI.
 - [12-2] Le contingent tarifaire n<sup>o</sup> 19 ne s’applique pas aux produits destinés à une transformation industrielle.
 
@@ -1574,7 +1574,7 @@ Les importations des voyageurs sont réglées à l’art. 47.
 
 Les dispositions spécifiques au marché sont réglées dans l’OIELFP (RS *916.121.10*). Le numéro tarifaire 0808.4011 n’est pas concerné par les dispositions de l’OIELFP [13-1].
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 
 | Numéro tarifaire | Droit de douane par 100 kg brut **[1] (**CHF) |  | Nombre de kg brut<br>non soumis au régime du PGI | N<sup>o</sup> du contingent tarifaire | Informations <br>complémentaires |
 |---|---|---|---|---|---|
@@ -2078,7 +2078,7 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 
 L’importation des produits mentionnés ci-après ne requiert pas de PGI.
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 
 | Numéro tarifaire | Droit de douane par 100 kg brut<br>**[1] (**CHF) |
 |---|---|
@@ -2159,7 +2159,7 @@ Les importations des voyageurs sont réglées à l’art. 47.
 
 Dispositions spécifiques: la répartition des contingents tarifaires est réglée aux art. 28 à 33 et la détermination des droits de douane pour les numéros tarifaires concernés aux art. 4 et 6. Les numéros tarifaires du chap. 12 du tarif douanier ne sont soumis à aucune disposition spécifique.
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués.****<br>** **Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués.****<br>** **Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 - [15-1] Le droit de douane est fixé selon l’art. 6.
 - [15-2] Ce numéro tarifaire est soumis au régime du PGI à partir de 20 kg brut, conformément aux dispositions de la LAP.
 
@@ -2266,7 +2266,7 @@ Dispositions spécifiques: la répartition des contingents tarifaires est régl�
 
 L’importation des produits mentionnés ci-après requiert un PGI selon les dispositions de la LAP (RS *531*) lorsqu’ils sont destinés à l’alimentation humaine. Les dérogations sont signalées dans la colonne 3.
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 
 | Numéro tarifaire | Droit de douane par 100 kg brut **[1]**(CHF) |  | Informations complémentaires |
 |---|---|---|---|
@@ -2420,7 +2420,7 @@ Les dispositions spécifiques au marché sont réglées dans l’ordonnance du 7
 
 L’importation des produits mentionnés ci-après requiert en partie un PGI selon les dispositions de la LAP (RS *531*). Les droits de douane sont fixés selon l’art. 5.
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 - [18-1] Ces numéros tarifaires sont soumis au régime du PGI à partir de 20 kg brut, conformément aux dispositions de la LAP.
 
 | Numéro tarifaire | Droit de douane par 100 kg brut<br>**[1]** (CHF) |  | Informations complémentaires |
@@ -2455,7 +2455,7 @@ Les importations des voyageurs sont réglées à l’art. 47.
 
 Les dispositions spécifiques au marché sont réglées dans l’ordonnance du 14 novembre 2007 sur le vin (RS *916.140*).
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur** **www.tares.ch** **contient d’autres droits de douane applicables.**
 
 | Numéro tarifaire | Droit de douane par 100 litres **[1] (**CHF) |  | Nombre de kg brut<br>non soumis au régime du PGI | N<sup>o</sup> du contingent tarifaire | Informations complémentaires |
 |---|---|---|---|---|---|
@@ -2512,54 +2512,54 @@ Annexe 2
 
 (art. 4 et 28)
 
-# Droits de douane applicables aux marchés des semences des céréales, des aliments pour animaux, des oléagineux, des marchandises dont les sous-produits de transformation servent à l’alimentation des animaux et des céréales secondaires pour l’alimentation humaine
+# Droits de douane applicables aux marchés des semences <br>des céréales, des aliments pour animaux, des oléagineux, <br>des marchandises dont les sous-produits de transformation<br>servent à l’alimentation des animaux et des céréales secondaires pour l’alimentation humaine
 
 | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |
 | 0505.9011 | 5.70 |  | 0508.0091 | 5.70 |  | 0511.9110 | 0.00 |  | 0511.9911 | 4.70 |  |
-| 0511.9919 | 4.70 |  | 0708.9010 | 5.00 | * | 0709.9991 | 12.00 | * | 0712.9070 | 12.00 | * |
-| 0713.1011 | 4.00 | * | 0713.1012 | 0.40 | * | 0713.1091 | 4.00 | * | 0713.2011 | 4.00 | * |
-| 0713.2012 | 0.40 | * | 0713.2091 | 4.00 | * | 0713.3111 | 5.00 | * | 0713.3112 | 0.50 | * |
-| 0713.3191 | 5.00 | * | 0713.3211 | 5.00 | * | 0713.3212 | 0.50 | * | 0713.3291 | 5.00 | * |
-| 0713.3311 | 5.00 | * | 0713.3312 | 0.50 | * | 0713.3391 | 5.00 | * | 0713.3411 | 4.00 | * |
-| 0713.3412 | 0.40 | * | 0713.3491 | 4.00 | * | 0713.3511 | 5.00 | * | 0713.3512 | 0.50 | * |
-| 0713.3591 | 5.00 | * | 0713.3911 | 5.00 | * | 0713.3912 | 0.50 | * | 0713.3991 | 5.00 | * |
-| 0713.4011 | 5.00 | * | 0713.4012 | 0.50 | * | 0713.4091 | 5.00 | * | 0713.5012 | 4.00 | * |
-| 0713.5013 | 0.40 | * | 0713.5091 | 5.00 | * | 0713.6011 | 4.00 | * | 0713.6012 | 0.40 | * |
-| 0713.6091 | 4.00 | * | 0713.9021 | 5.00 | * | 0713.9022 | 0.50 | * | 0713.9081 | 5.00 | * |
+| 0511.9919 | 4.70 |  | 0708.9010 | 5.00 |  | 0709.9991 | 13.00 | * | 0712.9070 | 13.00 | * |
+| 0713.1011 | 4.00 |  | 0713.1012 | 0.40 |  | 0713.1091 | 4.00 |  | 0713.2011 | 4.00 |  |
+| 0713.2012 | 0.40 |  | 0713.2091 | 4.00 |  | 0713.3111 | 5.00 |  | 0713.3112 | 0.50 |  |
+| 0713.3191 | 5.00 |  | 0713.3211 | 5.00 |  | 0713.3212 | 0.50 |  | 0713.3291 | 5.00 |  |
+| 0713.3311 | 5.00 |  | 0713.3312 | 0.50 |  | 0713.3391 | 5.00 |  | 0713.3411 | 4.00 |  |
+| 0713.3412 | 0.40 |  | 0713.3491 | 4.00 |  | 0713.3511 | 5.00 |  | 0713.3512 | 0.50 |  |
+| 0713.3591 | 5.00 |  | 0713.3911 | 5.00 |  | 0713.3912 | 0.50 |  | 0713.3991 | 5.00 |  |
+| 0713.4011 | 5.00 |  | 0713.4012 | 0.50 |  | 0713.4091 | 5.00 |  | 0713.5012 | 4.00 |  |
+| 0713.5013 | 0.40 |  | 0713.5091 | 5.00 |  | 0713.6011 | 4.00 |  | 0713.6012 | 0.40 |  |
+| 0713.6091 | 4.00 |  | 0713.9021 | 5.00 |  | 0713.9022 | 0.50 |  | 0713.9081 | 5.00 |  |
 | 0714.1010 | 0.00 |  | 0714.2010 | 0.00 |  | 0714.3010 | 0.00 |  | 0714.4010 | 0.00 |  |
 | 0714.5010 | 0.00 |  | 0714.9020 | 0.00 |  | 0802.2110 | 0.00 |  | 0802.2120 | 0.00 |  |
 | 0802.2210 | 0.00 |  | 0802.2220 | 0.00 |  | 0802.3110 | 0.00 |  | 0802.3120 | 0.00 |  |
 | 0802.3210 | 0.00 |  | 0802.3220 | 0.00 |  | 0813.4081 | 0.00 |  | 0813.4092 | 0.00 |  |
 | 0813.5012 | 0.00 |  | 0813.5021 | 0.00 |  | 0813.5081 | 0.00 |  | 0813.5092 | 0.00 |  |
-| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 15.00 | * | 1001.1939 | 14.00 | * |
-| 1001.1940 | 1.40 | * | 1001.9100 | 40.00 |  | 1001.9931 | 15.00 | * | 1001.9939 | 14.00 | * |
-| 1001.9940 | 1.40 | * | 1002.1000 | 55.00 |  | 1002.9031 | 15.00 | * | 1002.9039 | 13.00 | * |
-| 1002.9040 | 1.30 | * | 1003.1000 | 51.50 |  | 1003.9020 | 7.00 | * | 1003.9030 | 0.40 |  |
-| 1003.9041 | 3.20 | * | 1003.9051 | 15.00 | * | 1003.9059 | 14.00 | * | 1003.9060 | 2.10 | * |
-| 1004.1000 | 42.00 |  | 1004.9021 | 0.70 | * | 1004.9031 | 15.00 | * | 1004.9039 | 4.00 | * |
-| 1004.9040 | 1.00 | * | 1005.1000 | 43.00 |  | 1005.9021 | 3.00 | * | 1005.9031 | 15.00 | * |
-| 1005.9039 | 12.00 | * | 1005.9040 | 1.20 | * | 1006.1021 | 15.00 | * | 1006.1029 | 1.00 | * |
-| 1006.2021 | 15.00 | * | 1006.2029 | 1.00 | * | 1006.3021 | 15.00 | * | 1006.3029 | 1.00 | * |
-| 1006.4021 | 15.00 | * | 1006.4029 | 1.00 | * | 1007.9031 | 15.00 | * | 1007.9039 | 5.00 |  |
-| 1007.9040 | 0.15 |  | 1008.1031 | 15.00 | * | 1008.1039 | 0.00 |  | 1008.1040 | 0.00 |  |
-| 1008.2931 | 15.00 | * | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 15.00 | * |
-| 1008.3039 | 0.00 |  | 1008.3040 | 0.00 |  | 1008.4031 | 15.00 | * | 1008.4039 | 14.00 | * |
-| 1008.4040 | 0.40 |  | 1008.5031 | 15.00 | * | 1008.5039 | 14.00 | * | 1008.5040 | 0.40 |  |
-| 1008.6010 | 57.00 |  | 1008.6041 | 15.00 | * | 1008.6049 | 15.00 | * | 1008.6050 | 1.50 | * |
-| 1008.9035 | 15.00 | * | 1008.9037 | 14.00 | * | 1008.9040 | 0.40 |  | 1101.0051 | 21.00 | * |
-| 1101.0059 | 25.00 | * | 1102.2010 | 24.30 | * | 1102.2020 | 14.00 | * | 1102.9013 | 26.00 | * |
-| 1102.9045 | 19.00 | * | 1102.9046 | 17.00 | * | 1102.9052 | 4.00 | * | 1102.9062 | 25.00 | * |
-| 1103.1112 | 24.00 | * | 1103.1192 | 22.00 | * | 1103.1320 | 19.00 | * | 1103.1390 | 26.00 | * |
-| 1103.1912 | 22.00 | * | 1103.1922 | 22.00 | * | 1103.1929 | 21.15 | * | 1103.1932 | 5.00 | * |
-| 1103.1993 | 22.00 | * | 1103.2012 | 21.00 | * | 1103.2022 | 19.00 | * | 1103.2092 | 21.00 | * |
-| 1104.1220 | 23.00 | * | 1104.1290 | 21.15 | * | 1104.1912 | 22.00 | * | 1104.1922 | 23.00 | * |
-| 1104.1929 | 24.55 | * | 1104.1993 | 22.00 | * | 1104.2220 | 21.10 | * | 1104.2230 | 22.00 | * |
-| 1104.2320 | 7.00 |  | 1104.2390 | 28.35 | * | 1104.2912 | 22.00 | * | 1104.2923 | 1.00 |  |
-| 1104.2932 | 24.55 | * | 1104.2933 | 22.00 | * | 1104.2993 | 20.00 | * | 1104.3070 | 0.00 |  |
+| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 16.00 | * | 1001.1939 | 16.00 | * |
+| 1001.1940 | 1.60 | * | 1001.9100 | 40.00 |  | 1001.9931 | 16.00 | * | 1001.9939 | 16.00 | * |
+| 1001.9940 | 1.60 | * | 1002.1000 | 55.00 |  | 1002.9031 | 16.00 | * | 1002.9039 | 15.00 | * |
+| 1002.9040 | 1.50 | * | 1003.1000 | 51.50 |  | 1003.9020 | 7.50 | * | 1003.9030 | 0.45 | * |
+| 1003.9041 | 3.45 | * | 1003.9051 | 16.00 | * | 1003.9059 | 15.00 | * | 1003.9060 | 2.25 | * |
+| 1004.1000 | 42.00 |  | 1004.9021 | 1.25 | * | 1004.9031 | 16.00 | * | 1004.9039 | 7.00 | * |
+| 1004.9040 | 1.75 | * | 1005.1000 | 43.00 |  | 1005.9021 | 3.25 | * | 1005.9031 | 16.00 | * |
+| 1005.9039 | 13.00 | * | 1005.9040 | 1.30 | * | 1006.1021 | 16.00 | * | 1006.1029 | 1.00 |  |
+| 1006.2021 | 16.00 | * | 1006.2029 | 1.00 |  | 1006.3021 | 16.00 | * | 1006.3029 | 1.00 |  |
+| 1006.4021 | 16.00 | * | 1006.4029 | 1.00 |  | 1007.9031 | 16.00 | * | 1007.9039 | 5.00 |  |
+| 1007.9040 | 0.15 |  | 1008.1031 | 16.00 | * | 1008.1039 | 0.00 |  | 1008.1040 | 0.00 |  |
+| 1008.2931 | 16.00 | * | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 16.00 | * |
+| 1008.3039 | 0.00 |  | 1008.3040 | 0.00 |  | 1008.4031 | 16.00 | * | 1008.4039 | 16.00 | * |
+| 1008.4040 | 0.50 | * | 1008.5031 | 16.00 | * | 1008.5039 | 16.00 | * | 1008.5040 | 0.50 | * |
+| 1008.6010 | 57.00 |  | 1008.6041 | 16.00 | * | 1008.6049 | 15.00 |  | 1008.6050 | 1.50 |  |
+| 1008.9035 | 16.00 | * | 1008.9037 | 16.00 | * | 1008.9040 | 0.50 | * | 1101.0051 | 23.00 | * |
+| 1101.0059 | 27.00 | * | 1102.2010 | 24.65 | * | 1102.2020 | 15.00 | * | 1102.9013 | 26.00 |  |
+| 1102.9045 | 21.00 | * | 1102.9046 | 19.00 | * | 1102.9052 | 4.00 |  | 1102.9062 | 27.00 | * |
+| 1103.1112 | 26.00 | * | 1103.1192 | 24.00 | * | 1103.1320 | 20.00 | * | 1103.1390 | 26.50 | * |
+| 1103.1912 | 24.00 | * | 1103.1922 | 25.00 | * | 1103.1929 | 22.00 | * | 1103.1932 | 5.00 |  |
+| 1103.1993 | 24.00 | * | 1103.2012 | 23.00 | * | 1103.2022 | 21.00 | * | 1103.2092 | 23.00 | * |
+| 1104.1220 | 26.00 | * | 1104.1290 | 22.10 | * | 1104.1912 | 24.00 | * | 1104.1922 | 24.00 | * |
+| 1104.1929 | 24.95 | * | 1104.1993 | 24.00 | * | 1104.2220 | 21.90 | * | 1104.2230 | 25.00 | * |
+| 1104.2320 | 7.00 |  | 1104.2390 | 29.05 | * | 1104.2912 | 24.00 | * | 1104.2923 | 1.00 |  |
+| 1104.2932 | 24.95 | * | 1104.2933 | 23.00 | * | 1104.2993 | 22.00 | * | 1104.3070 | 0.00 |  |
 | 1104.3081 | 0.00 |  | 1104.3093 | 5.00 |  | 1105.1021 | 0.00 |  | 1105.2021 | 0.00 |  |
-| 1106.1010 | 7.00 | * | 1106.2010 | 0.00 |  | 1106.3010 | 12.00 |  | 1107.1013 | 0.00 |  |
+| 1106.1010 | 7.00 |  | 1106.2010 | 0.00 |  | 1106.3010 | 12.00 |  | 1107.1013 | 0.00 |  |
 | 1107.1094 | 0.00 |  | 1107.2013 | 0.00 |  | 1107.2094 | 0.00 |  | 1108.1120 | 0.00 |  |
 | 1108.1220 | 0.00 |  | 1108.1320 | 0.00 |  | 1108.1420 | 0.00 |  | 1108.1912 | 5.00 |  |
 | 1108.1992 | 0.00 |  | 1108.2020 | 6.00 |  | 1201.9010 | 0.00 |  | 1201.9021 | 0.10 |  |
@@ -2598,7 +2598,7 @@ Annexe 2
 | 1209.2911 | 0.00 |  | 1209.2912 | 0.00 |  | 1209.9911 | 0.00 |  | 1209.9912 | 0.00 |  |
 | 1209.9991 | 0.00 |  | 1212.2910 | 0.00 |  | 1212.9110 | 0.00 |  | 1212.9291 | 0.00 |  |
 | 1212.9310 | 0.00 |  | 1212.9410 | 0.00 |  | 1212.9920 | 0.00 |  | 1213.0091 | 0.00 |  |
-| 1213.0099 | 0.00 |  | 1214.1010 | 4.00 | * | 1214.9011 | 4.00 | * | 1214.9019 | 3.00 |  |
+| 1213.0099 | 0.00 |  | 1214.1010 | 4.00 |  | 1214.9011 | 4.00 |  | 1214.9019 | 3.00 |  |
 | 1404.9010 | 0.00 |  | 1501.1011 | 0.00 |  | 1501.1019 | 0.00 |  | 1501.2011 | 0.00 |  |
 | 1501.2019 | 0.00 |  | 1501.9011 | 0.00 |  | 1501.9019 | 0.00 |  | 1502.1011 | 0.00 |  |
 | 1502.1019 | 0.00 |  | 1502.9011 | 0.00 |  | 1502.9012 | 0.00 |  | 1502.9019 | 0.00 |  |
@@ -2622,13 +2622,13 @@ Annexe 2
 | 2102.2011 | 0.00 |  | 2102.2021 | 0.00 |  | 2103.3011 | 0.00 |  | 2301.1011 | 0.00 |  |
 | 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 23.00 |  | 2302.3020 | 12.00 |  |
 | 2302.4030 | 13.00 |  | 2302.4091 | 13.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
-| 2303.1012 | 2.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 6.00 | * | 2303.3010 | 0.00 |  |
+| 2303.1012 | 2.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 6.00 |  | 2303.3010 | 0.00 |  |
 | 2304.0010 | 0.00 |  | 2305.0010 | 0.00 |  | 2306.1010 | 0.00 |  | 2306.2010 | 0.00 |  |
-| 2306.3010 | 0.00 |  | 2306.4110 | 5.00 | * | 2306.4910 | 5.00 | * | 2306.5010 | 0.00 |  |
+| 2306.3010 | 0.00 |  | 2306.4110 | 5.00 |  | 2306.4910 | 5.00 |  | 2306.5010 | 0.00 |  |
 | 2306.6010 | 0.00 |  | 2306.9011 | 0.00 |  | 2306.9021 | 0.00 |  | 2308.0020 | 0.00 |  |
-| 2308.0030 | 0.00 |  | 2308.0040 | 0.00 |  | 2308.0050 | 5.00 | * | 2308.0060 | 0.00 |  |
-| 2309.9011 | 9.05 | * | 2309.9041 | 0.00 |  | 2309.9081 | 162.45 | * | 2309.9082 | 9.05 | * |
-| 2309.9089 | 9.05 | * | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
+| 2308.0030 | 0.00 |  | 2308.0040 | 0.00 |  | 2308.0050 | 5.00 |  | 2308.0060 | 0.00 |  |
+| 2309.9011 | 10.00 | * | 2309.9041 | 0.00 |  | 2309.9081 | 162.55 | * | 2309.9082 | 10.00 | * |
+| 2309.9089 | 10.00 | * | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
 | 3823.1110 | 0.00 |  | 3823.1210 | 0.00 |  | 3823.1910 | 0.00 |  |  |  |  |
 | **[1]**Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés sont signalés par un astérisque («*»). |  |  |  |  |  |  |  |  |  |  |  |
 
