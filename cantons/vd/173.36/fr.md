@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.36"
 title: "LOI sur la procédure administrative"
 lang: "fr"
-version: "2020-12-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5d522938-9e11-4791-97e6-f3ef99f972be/html"
+version: "2025-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.36?id=e23682d9-8d47-49d8-a8fb-54bfae0c3a2a"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19203"
 format: "portal-html"
 ---
@@ -178,6 +178,8 @@ décrète
 ###### Art. 19 Computation[^4]
 
 <sup>1</sup> Les délais fixés en jours commencent à courir le lendemain du jour de leur communication ou de l'événement qui les déclenche.
+
+<sup>1bis</sup> Un acte adressé par envoi postal qui est remis à son destinataire, sans qu'une signature soit requise, un samedi, un dimanche ou un jour férié selon le droit fédéral ou cantonal, est réputé notifié le premier jour ouvrable qui suit.
 
 <sup>2</sup> Lorsqu'un délai échoit un samedi, un dimanche ou un jour férié, son échéance est reportée au jour ouvrable suivant.
 
