@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "734.21"
 title: "Rheingesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.21/versions/3233/show_as_json"
+version: "2025-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.21/versions/3801/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14381"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Rheingesetz
 
 (RhG)
 
-vom 18.06.1987 (Stand 01.01.2010)
+vom 18.06.1987 (Stand 01.09.2025)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -31,18 +31,18 @@ als Gesetz:[^3]
 
 <sup>1</sup> Dieses Gesetz regelt Unterhalt, Bau und Wasserbaupolizei am:
 
-- a) Rhein von Bad Ragaz bis St.Margrethen samt beidseitigen Sickerkanälen beim Diepoldsauer Durchstich;
+- a)\* Rhein von Bad Ragaz bis St.Margrethen samt beidseitigen Sickerkanälen des Diepoldsauer Durchstichs;
 - b) Alten Rhein von St.Margrethen bis zum Bodensee;
 - c) Alten Rhein bei Diepoldsau.
 
-<sup>2</sup> Soweit es keine besonderen Vorschriften enthält, wird das Wasserbaugesetz[^4] sachgemäss angewendet.
+<sup>2</sup> Soweit es keine besonderen Vorschriften enthält, wird das Wasserbaugesetz vom 17. Mai 2009[^4] sachgemäss angewendet.\*
 
 ###### Art. 2 Rheinunternehmen a) Aufgaben
 
 <sup>1</sup> Das Rheinunternehmen erfüllt die Aufgaben nach diesem Gesetz, insbesondere:
 
 - a) Massnahmen zum Schutz vor Hochwasser, bei Hochwassergefahr und bei Hochwasser;
-- b) Unterhalt der Gewässer, der Bauten und der Einrichtungen;
+- b)\* Unterhalt der Gewässer, der Bauten und der Einrichtungen. Vorbehalten bleibt die Zuständigkeit der Internationalen Rheinregulierung für den Unterhalt von der Illmündung bis St.Margrethen samt beidseitigen Sickerkanälen des Diepoldsauer Durchstichs;
 - c) Bau und Unterhalt der südlichen Rheinbrücke am Diepoldsauer Durchstich;
 - d) Verwaltung der Grundstücke des Unternehmens.
 
@@ -138,6 +138,9 @@ nGS 22–64
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 22–64 | 18.06.1987 | 01.01.1988 |
+| Art. 1, Abs. 1, a) | geändert | 2025-028 | 29.07.2025 | 01.09.2025 |
+| Art. 1, Abs. 2 | geändert | 2025-028 | 29.07.2025 | 01.09.2025 |
+| Art. 2, Abs. 1, b) | geändert | 2025-028 | 29.07.2025 | 01.09.2025 |
 | Art. 8 | geändert | 44–116 | 17.05.2009 | 01.01.2010 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -146,11 +149,14 @@ nGS 22–64
 |---|---|---|---|---|
 | 18.06.1987 | 01.01.1988 | Erlass | Grunderlass | 22–64 |
 | 17.05.2009 | 01.01.2010 | Art. 8 | geändert | 44–116 |
+| 29.07.2025 | 01.09.2025 | Art. 1, Abs. 1, a) | geändert | 2025-028 |
+| 29.07.2025 | 01.09.2025 | Art. 1, Abs. 2 | geändert | 2025-028 |
+| 29.07.2025 | 01.09.2025 | Art. 2, Abs. 1, b) | geändert | 2025-028 |
 
 [^1]: ABl 1986, 179.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
 [^3]: Abgekürzt RhG. Vom Grossen Rat erlassen am 7. Mai 1987; nach unbenützter Referendumsfrist rechtsgültig geworden am 18. Juni 1987; in Vollzug ab 1. Januar 1988.
-[^4]: sGS 734.11.
+[^4]: sGS 734.1.
 [^5]: Vgl. Art. 43 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
 [^6]: Bau- und Umweltdepartement; Art. 25 Bst. d GeschR, sGS 141.3.
 [^7]: Bau- und Umweltdepartement; Art. 25 Bst. d GeschR, sGS 141.3.
