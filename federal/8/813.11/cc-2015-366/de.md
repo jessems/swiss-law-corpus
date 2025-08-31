@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Verordnung vom 5. Juni 2015 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 short: "ChemV"
 lang: "de"
-version: "2024-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20241004/de/xml/fedlex-data-admin-ch-eli-cc-2015-366-20241004-de-xml-6.xml"
+version: "2025-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20250901/de/xml/fedlex-data-admin-ch-eli-cc-2015-366-20250901-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz vor gefährlichen Stoffen und <br>Zubereitungen
 
 (Chemikalienverordnung, ChemV)
 
-vom 5. Juni 2015 (Stand am 4. Oktober 2024)
+vom 5. Juni 2015 (Stand am 1. September 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1500,14 +1500,45 @@ Anhang 2
 
 ## 1 Technische Vorschriften zum Einstufen, Kennzeichnen und Verpacken von Stoffen und Zubereitungen
 
-Für die Einstufung, Kennzeichnung und Verpackung von Stoffen und Zubereitungen gelten die Anhänge I–VII der EU-CLP-Verordnung[^186].
+Für die Einstufung, Kennzeichnung und Verpackung von Stoffen und Zubereitungen gelten die Anhänge I–VII der EU-CLP-Verordnung[^186]. Massgebend für die Schweiz sind die folgenden Änderungen der EU-CLP-Verordnung:
+
+| Für die Schweiz massgebende Änderungen <br>der EU-CLP-Verordnung | Fundstelle im Amtsblatt der EU (ABl.) | Überblick |
+|---|---|---|
+| Verordnung (EG) Nr. 790/2009 <br>der Kommission vom 10. August 2009 | ABl. L 235 vom 5.9.2009, S. 1 | 1. Anpassung <br>der EU-CLP-Verordnung an <br>den technischen <br>Fortschritt (ATP) |
+| Verordnung (EU) Nr. 286/2011 <br>der Kommission vom 10. März 2011 | ABl. L 83 vom 30.3.2011, S. 1 | 2. ATP |
+| Verordnung (EU) Nr. 618/2012 <br>der Kommission vom 10. Juli 2012 | ABl. L 179 vom 11.7.2012, S. 3 | 3. ATP |
+| Verordnung (EU) Nr. 487/2013 <br>der Kommission vom 8. Mai 2013 | ABl. L 149 vom 1.6.2013, S. 1 | 4. ATP |
+| Verordnung (EU) Nr. 758/2013<br> der Kommission vom 7. August 2013 | ABl. L 216 vom 10.8.2013, S. 1 | Berichtigungen <br>in Anhang VI <br>(Fehler aus <br>1. ATP). |
+| Verordnung (EU) Nr. 944/2013 <br>der Kommission vom 2. Oktober 2013 | ABl. L 261 vom 3.10.2013, S. 5 | 5. ATP |
+| Verordnung (EU) Nr. 605/2014 <br>der Kommission vom 5. Juni 2014 | ABl. L 167 vom 6.6.2014, S. 36 | 6. ATP |
+| Verordnung (EU) Nr. 1297/2014 <br>der Kommission vom 5. Dezember 2014 | ABl. L 350 vom 6.12.2014, S. 1 | Schutz vor sog. <br>liquid caps |
+| Verordnung (EU) 2015/1221 <br>der Kommission vom 24. Juli 2015 | ABl. L 197 vom 25.7.2015, <br>S. 10 | 7. ATP |
+| Verordnung (EU) 2016/918 <br>der Kommission vom 19. Mai 2016 | ABl. L 156 vom 14.6.2016, S. 1 | 8. ATP |
+| Verordnung (EU) 2016/1179 <br>der Kommission vom 19. Juli 2016 | ABl. L 195 vom 20.7.2016, <br>S. 11 | 9. ATP |
+| Verordnung (EU) 2017/776 <br>der Kommission vom 4. Mai 2017 | ABl. L 116 vom 5.5.2017, S. 1 | 10. ATP |
+| Verordnung (EU) 2018/669 <br>der Kommission vom 16. April 2018 | ABl. L 115 vom 4.5.2018, S. 1 | 11. ATP |
+| Verordnung (EU) 2019/521 <br>der Kommission vom 27. März 2019 | ABl L 86 vom 28.3.2019, S. 1 | 12. ATP |
+| Verordnung (EU) 2018/1480 <br>der Kommission vom 4. Oktober 2018 | ABl. L 251 vom 5.10.2018, S. 1 | 13. ATP |
+| Delegierte Verordnung (EU) 2020/217 <br>der Kommission vom 4. Oktober 2019 | ABl. L 44 vom 18.2.2020, S. 1 | 14. ATP |
+| Delegierte Verordnung (EU) 2020/1182 <br>der Kommission vom 19. Mai 2020 | ABl. L 261 vom 11.8.2020, S. 2 | 15. ATP |
+| Delegierte Verordnung (EU) 2021/643 <br>der Kommission vom 3. Februar 2021 | ABl. L 133 vom 20.4.2021, S. 1 | 16. ATP |
+| Delegierte Verordnung (EU) 2021/797 <br>der Kommission vom 8. März 2021 | ABl. L 176 vom 19.5.2021, S. 1 | Berichtigung <br>in Anhängen II <br>und VI (Titandioxid, TiO2) |
+| Delegierte Verordnung (EU) 2021/849 <br>der Kommission vom 11. März 2021 | ABl. L 188 vom 28.5.2021, <br>S. 27 | 17. ATP |
+| Delegierte Verordnung (EU) 2021/1962 <br>der Kommission vom 12. August 2021 | ABl. L 400 vom 12.11.2021, <br>S. 16. | Berichtigung von <br>Stoffeinträgen <br>in Anhang VI |
+| Delegierte Verordnung (EU) 2022/692 <br>der Kommission vom 16. Februar 2022 | ABl. L 129 vom 3.5.2022, S. 1 | 18. ATP |
+| Delegierte Verordnung (EU) 2023/1434 <br>der Kommission vom 25. April 2023 | ABl. L 176 vom 11.7.2023, <br>S. 3–5. | 19. ATP |
+| Delegierte Verordnung (EU) 2023/1435 <br>der Kommission vom 2. Mai 2023 | ABl. L 176 vom 11.7.2023, <br>S. 6. | 20. ATP |
+| Delegierte Verordnung (EU) 2023/707 <br>der Kommission vom 19. Dezember 2022 | ABl. L 93 vom 31.3.2023, S. 7. | ATP «Neue <br>Gefahrenklassen» |
+| Delegierte Verordnung (EU) 2024/197 <br>der Kommission vom 19. Oktober 2023 | ABl. L, 2024/197, 5.1.2024 | 21. ATP |
+| Delegierte Verordnung (EU) 2024/2564 <br>der Kommission vom 19. Juni 2024 | ABl. L, 2024 /2564, 30.9.2024 | 22. ATP |
+| Delegierte Verordnung (EU) 2025/1222 <br>der Kommission vom 2. April 2025 | ABl. L, 2025 / 1222, 20.6.2025 | 23. ATP |
 
 ## 2 Methoden für die Prüfung der Eigenschaften von Stoffen und Zubereitungen
 
 Zur Bestimmung der Eigenschaften von Stoffen und Zubereitungen sind Prüfungen durchzuführen:
 
 - a. nach den Prüfmethoden, die in der Verordnung (EG) Nr. 440/2008[^187] festgelegt sind;
-- b. nach den OECD-Testrichtlinien für Chemikalien (OECD Guidelines for the Testing of Chemicals) in der Fassung vom 25 Juni 2024[^188]; oder
+- b. nach den OECD-Testrichtlinien für Chemikalien (OECD Guidelines for the Testing of Chemicals) in der Fassung vom 25. Juni 2025[^188]; oder
 - c. nach den Prüfmethoden, die im Handbuch der UNO über Prüfungen und Kriterien zur Bestimmung physikalischer Gefahren (UN Manual of Tests and Criteria)[^189] festgelegt sind.
 
 ## 3 Anforderungen an das Sicherheitsdatenblatt
@@ -1578,11 +1609,17 @@ Stoffe, die in der delegierten Verordnung (EU) 2023/1435[^205] (sog. 20. ATP) au
 
 15.3. Stoffe, die in der delegierten Verordnung (EU) 2024/197[^207] (sog. 21. ATP) aufgelistet sind, und Zubereitungen, die solche Stoffe enthalten, dürfen, wenn ihre Einstufung und Kennzeichnung die Anforderungen der genannten Verordnung nicht erfüllen, bis zum 31. August 2025 abgegeben werden.
 
+## 16 Übergangsbestimmung zur Änderung vom 31. Juli 2025
+
+16.1. Stoffe, die in der delegierten Verordnung (EU) 2024/2564[^208] (sog. 22. ATP) aufgelistet sind, und Zubereitungen, die solche Stoffe enthalten, dürfen, wenn ihre Einstufung und Kennzeichnung die Anforderungen der genannten Verordnung nicht erfüllen, bis zum 30. April 2026 abgegeben werden.
+
+16.2. Stoffe, die in der delegierten Verordnung (EU) 2025/1222[^209] (sog. 23. ATP) aufgelistet sind, und Zubereitungen, die solche Stoffe enthalten, dürfen, wenn ihre Einstufung und Kennzeichnung die Anforderungen der genannten Verordnung nicht erfüllen, bis zum 31. Januar 2027 abgegeben werden.
+
 Anhang 3
 
-(Art. 5 Abs. 2 und 3, 19 Bst. c und d, 70 Abs. 1 und 84 Bst. b)
+(Art. 5 Abs. 2 und 3, 19 Bst. c und d, 70 Abs. 1 sowie 84 Bst. b)
 
-# Liste der besonders besorgniserregenden Stoffe (Kandidatenliste)[^208]
+# Liste der besonders besorgniserregenden Stoffe (Kandidatenliste)<sup>[^210]</sup>
 
 Anhang 4
 
@@ -1596,7 +1633,7 @@ Anhang 4
 
 1.2 Ob die Angaben nach den Ziffern 7–10 erforderlich sind, hängt von der in Verkehr gebrachten Menge ab.
 
-1.3 Bei Verweisen auf die Anhänge VII–XI der EU-REACH-Verordnung[^209] müssen die Anforderungen bezüglich Nanomaterialien und Nanoformen nicht erfüllt werden.
+1.3 Bei Verweisen auf die Anhänge VII–XI der EU-REACH-Verordnung[^211] müssen die Anforderungen bezüglich Nanomaterialien und Nanoformen nicht erfüllt werden.
 
 ## 2 Allgemeine Angaben über die Anmelderin
 
@@ -1636,7 +1673,7 @@ Es sind folgende Angaben zu liefern:
 
 Anzugeben sind:
 
-- a. die Einstufung des Stoffs nach Artikel 6 Absatz 1 für alle Gefahrenklassen und -kategorien der EU-CLP-Verordnung[^210]; wurde für eine Gefahrenklasse oder eine Differenzierung einer Gefahrenklasse keine Einstufung vorgenommen, so ist dies zu begründen;
+- a. die Einstufung des Stoffs nach Artikel 6 Absatz 1 für alle Gefahrenklassen und -kategorien der EU-CLP-Verordnung[^212]; wurde für eine Gefahrenklasse oder eine Differenzierung einer Gefahrenklasse keine Einstufung vorgenommen, so ist dies zu begründen;
 - b. die Kennzeichnung des Stoffs gemäss Artikel 10;
 - c. die allfälligen spezifischen Konzentrationsgrenzwerte, die sich aus der Anwendung von Artikel 10 der EU-CLP-Verordnung ergeben.
 
@@ -1716,14 +1753,14 @@ Anhang 5
 
 # Stoffe und Zubereitungen der Gruppen 1 und 2
 
-## 1 Stoffe und Zubereitungen, die nach der EU-CLP-Verordnung[^211] gekennzeichnet sind
+## 1 Stoffe und Zubereitungen, die nach der EU-CLP-Verordnung[^213] gekennzeichnet sind
 
 ### 1.1 Gruppe 1
 
-| a. | [Bild] in Verbindung mit | H300[^212]: Lebensgefahr bei Verschlucken, oder H310: Lebensgefahr bei Hautkontakt, oder H330: Lebensgefahr bei Einatmen, oder Kombinationen der obgenannten Gefahrenhinweise |
+| a. | [Bild] in Verbindung mit | H300[^214]: Lebensgefahr bei Verschlucken, oder H310: Lebensgefahr bei Hautkontakt, oder H330: Lebensgefahr bei Einatmen, oder Kombinationen der obgenannten Gefahrenhinweise |
 |---|---|---|
 | b. | [Bild] |  |
-| c. | Stoffe und Zubereitungen nach Anhang 1.10 ChemRRV[^213] gekennzeichnet mit: |  |
+| c. | Stoffe und Zubereitungen nach Anhang 1.10 ChemRRV[^215] gekennzeichnet mit: |  |
 |  | [Bild] in Verbindung mit | H340: Kann genetische Defekte verursachen, oder H350: Kann (*beim Einatmen*) Krebs erzeugen, oder H360: Kann die Fruchtbarkeit beeinträchtigen /<br>Kann das Kind im Mutterleib schädigen |
 
 ### 1.2 Gruppe 2
@@ -1741,7 +1778,7 @@ Anhang 5
 
 ### 2.1 Gruppe 1
 
-| a. | [Bild] in Verbindung mit | R28[^214]: Sehr giftig beim Verschlucken, oder R27: Sehr giftig bei Berührung mit der Haut, oder R26: Sehr giftig beim Einatmen, oder Kombinationen der obgenannten R-Sätze |
+| a. | [Bild] in Verbindung mit | R28[^216]: Sehr giftig beim Verschlucken, oder R27: Sehr giftig bei Berührung mit der Haut, oder R26: Sehr giftig beim Einatmen, oder Kombinationen der obgenannten R-Sätze |
 |---|---|---|
 | b. | [Bild] |  |
 | c. | Stoffe und Zubereitungen gemäss Anhang 1.10 ChemRRV gekennzeichnet mit: |  |
@@ -1766,17 +1803,17 @@ Anhang 6
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^215]
+…[^217]
 
 Anhang 7
 
 (Art. 26 Abs. 1 Bst. j und 84 Bst. d)
 
-# Liste der neuen Stoffe, <br>für die keine Anmeldung erforderlich ist<sup>[^216]</sup>
+# Liste der neuen Stoffe, <br>für die keine Anmeldung erforderlich ist<sup>[^218]</sup>
 
 ## Übergangsbestimmung vom 9. August 2022
 
-Die Stoffe «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» und «FSM-004Y», die mit der Änderung vom 9. August 2022 aus Anhang 7[^217] gestrichen werden, dürfen noch bis zum 31. Dezember 2023 ohne Anmeldung in Verkehr gebracht werden.
+Die Stoffe «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» und «FSM-004Y», die mit der Änderung vom 9. August 2022 aus Anhang 7[^219] gestrichen werden, dürfen noch bis zum 31. Dezember 2023 ohne Anmeldung in Verkehr gebracht werden.
 
 [^1]: SR 455
 [^2]: SR 813.1
@@ -1826,7 +1863,7 @@ Die Stoffe «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» und «FSM
 [^46]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 801).
 [^47]: Fassung gemäss Ziff. I der V vom 11. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 220).
 [^48]: Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 801).
-[^49]: System zur Bezeichnung chemischer Stoffe gemäss der Internationalen Union für reine und angewandte Chemie (IUPAC): www.iupac.org.
+[^49]: System zur Bezeichnung chemischer Stoffe gemäss der Internationalen Union für reine und angewandte Chemie (IUPAC): www.iupac.org .
 [^50]: Eingefügt durch Ziff. I der V vom 11. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 220). Die Berichtigung vom 24. April 2023 betrifft nur den französischen und den italienischen Text (AS 2023 193).
 [^51]: SR 817.0
 [^52]: Siehe Fussnote zu Art. 2 Abs. 4.
@@ -1963,10 +2000,10 @@ Die Stoffe «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» und «FSM
 [^183]: SR 814.82
 [^184]: SR 814.012
 [^185]: SR 941.20
-[^186]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch delegierte Verordnung (EU) 2024/197, ABl. L, 2024/197, 5.1.2024.
-[^187]: Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung von Prüfmethoden gemäss der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), ABl. L 142 vom 31.5.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2023/464, ABl. L 68 vom 6.3.2023, S. 37.
-[^188]: Die OECD-Testrichtlinien für Chemikalien können im Internet bei der OECD kostenlos abgerufen werden unter: www.oecd-ilibrary.org/environment/oecd-guidelines-for-the-testing-of-chemicals_72d77764-en.
-[^189]: Das Handbuch (eighth revised edition 2023) kann im Internet bei der UNO kostenlos abgerufen werden unter: www.unece.org/transport/standards/transport/dangerous-goods/un-manual-tests-and-criteria-rev8-2023.
+[^186]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1.
+[^187]: Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung von Prüfmethoden gemäss der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), ABl. L 142 vom 31.5.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2024/2492, ABl. L, 2024/2492, 24.9.2024.
+[^188]: Die OECD-Testrichtlinien für Chemikalien können im Internet bei der OECD kostenlos abgerufen werden unter: www.oecd.org/en/topics/sub-issues/testing-of-chemicals/test-guidelines.html.
+[^189]: Das Handbuch (eighth revised edition 2023 und Amendment 1 2025) kann im Internet bei der UNO kostenlos abgerufen werden unter: www.unece.org/transport/standards/transport/dangerous-goods/un-manual-tests-and-criteria-rev8-2023 und www.unece.org/transport/documents/2025/02/reports/amendments-eighth-revised-edition-manual-tests-and-criteria .
 [^190]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch die Verordnung (EU) 2020/878, ABl. L 203 vom 26.6.2020, S. 28.
 [^191]: Verordnung (EU) Nr. 286/2011 der Kommission vom 10. März 2011 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 83 vom 30.3.2011, S. 1.
 [^192]: Verordnung (EU) Nr. 487/2013 der Kommission vom 8. Mai 2013 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 149 vom 1.6.2013, S. 1.
@@ -1985,13 +2022,15 @@ Die Stoffe «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» und «FSM
 [^205]: Delegierte Verordnung (EU) 2023/1435 der Kommission vom 2. Mai 2023 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen hinsichtlich der Änderung von Anhang VI Teil 3 in Bezug auf die Einträge für 2-Ehtylhexansäure und ihre Salze, Borsäure, Dibortrioxid, Tetrabordinatriumheptaoxid Hydrat, Dinatriumtetraborat wasserfrei, Orthoborsäure Natriumsalz, Dinatriumtetraborat-Decahydrat und Dinatriumtetraborat-Pentahydrat, Fassung gemäss ABl. L 176 vom 11.7.2023, S. 6.
 [^206]: Delegierte Verordnung (EU) 2023/707 der Kommission vom 19. Dezember 2022 zur Änderung der Verordnung (EG) Nr. 1272/2008 in Bezug auf die Gefahrenklassen und die Kriterien für die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, Fassung gemäss ABl. L 93 vom 31.3.2023, S. 7.
 [^207]: Delegierte Verordnung (EU) 2024/197 der Kommission vom 19. Oktober 2023 zur Änderung der Verordnung (EG) Nr. 1272/2008 hinsichtlich der harmonisierten Einstufung und Kennzeichnung bestimmter Stoffe, Fassung gemäss ABl. L, 2024/197, 5.1.2024.
-[^208]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/404 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. Die Kandidatenliste gilt in der Fassung vom 1. September 2024 und enthält 240 Stoffe und Stoffgruppen.
-[^209]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2022/477, ABl. L 98 vom 25.3.2022, S. 38.
-[^210]: Siehe Fussnote zu Anhang 2 Ziff. 1.
-[^211]: Siehe Fussnote zu Art. 2 Abs. 4.
-[^212]: Die Nummer des H-Satzes muss nicht in der Kennzeichnung erscheinen.
-[^213]: SR 814.81
-[^214]: Die Nummer des R-Satzes muss nicht in der Kennzeichnung erscheinen.
-[^215]: Die Änderungen können unter AS 2015 1903 konsultiert werden.
-[^216]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Sein Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/444 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. Die Liste der nicht anmeldepflichtigen Stoffe gilt in der Fassung vom 1. Sept. 2022 und enthält 0 Stoffe.
-[^217]: Der Inhalt der Liste konnte gemäss bisherigem Recht kostenlos eingesehen werden unter: www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Bis zum Inkrafttreten der Änderung vom 9. August 2022 galt sie in der Fassung vom 1. Mai 2022 und enthielt die 3 genannten Stoffe.
+[^208]: Delegierte Verordnung (EU) 2024/2564 der Kommission vom 19. Juni 2024 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates hinsichtlich der harmonisierten Einstufung und Kennzeichnung bestimmter Stoffe, Fassung gemäss ABl. L, 2024/2564, 30.9.2024.
+[^209]: Delegierte Verordnung (EU) 2025/1222 der Kommission vom 2. April 2025 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates hinsichtlich der harmonisierten Einstufung und Kennzeichnung bestimmter Stoffe, Fassung gemäss ABl. L, 2025/1222, 20.6.2025.
+[^210]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/506 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. Die Kandidatenliste gilt in der Fassung vom 1. September 2025 und enthält 247 Stoffe und Stoffgruppen.
+[^211]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2022/477, ABl. L 98 vom 25.3.2022, S. 38.
+[^212]: Siehe Fussnote zu Anhang 2 Ziff. 1.
+[^213]: Siehe Fussnote zu Art. 2 Abs. 4.
+[^214]: Die Nummer des H-Satzes muss nicht in der Kennzeichnung erscheinen.
+[^215]: SR 814.81
+[^216]: Die Nummer des R-Satzes muss nicht in der Kennzeichnung erscheinen.
+[^217]: Die Änderungen können unter AS 2015 1903 konsultiert werden.
+[^218]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Sein Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/444 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. Die Liste der nicht anmeldepflichtigen Stoffe gilt in der Fassung vom 1. Sept. 2022 und enthält 0 Stoffe.
+[^219]: Der Inhalt der Liste konnte gemäss bisherigem Recht kostenlos eingesehen werden unter: www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Bis zum Inkrafttreten der Änderung vom 9. August 2022 galt sie in der Fassung vom 1. Mai 2022 und enthielt die 3 genannten Stoffe.
