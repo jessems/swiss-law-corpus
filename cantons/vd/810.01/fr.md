@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "810.01"
 title: "LOI sur la planification et le financement des établissements sanitaires d'intérêt public"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/222729/fr"
+version: "2025-09-01"
+source: "https://www.lexfind.ch/tolv/255545/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20738"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 (Actuelle)
-Document généré le : 11.11.2022
+Entrée en vigueur dès le 01.09.2025 (Actuelle)
+Document généré le : 09.09.2025
 
 LOI
 810.01
@@ -53,7 +53,7 @@ Art. 2a
 
 Art. 3
 
-Catégories d'établissements sanitaires 6, 14
+Catégories d'établissements sanitaires 6, 14, 21
 
 1 Les établissements sanitaires se divisent en quatre catégories :
 
@@ -67,6 +67,7 @@ Modifié par la loi du 11.09.1989 entrée en vigueur le 01.12.1989
 Modifié par la loi du 11.12.1991 entrée en vigueur le 01.01.1992
 13 Modifié par la loi du 30.01.2007 entrée en vigueur le 01.01.2008
 14 Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
+21 Modifié par la loi du 03.06.2025 entrée en vigueur le 01.09.2025
 6
 2
 
@@ -90,8 +91,8 @@ sanitaires reconnus d'intérêt public (ci-après: «les établissements sanitai
 
 3 Les établissements sanitaires nommés sous chiffre 4 ne bénéficient pas de subventions de l'Etat et
 
-ne sont pas soumis à la présente loi, sous réserve des dispositions des articles 2a, 22, chiffres 8 et 9,
-23a, 25, alinéa 1, 26g et 32b.
+ne sont pas soumis à la présente loi, sous réserve des dispositions des articles 9, alinéa 1, chiffre 6,
+alinéas 2, lettres a à g et alinéa 3, 22, alinéa 1, chiffres 8 et 9, 23a, 25, alinéa 1, 26g et 32b.
 
 Art. 3a
 
@@ -747,7 +748,7 @@ Grand Conseil en charge de la santé publique.
 
 Art. 9
 
-Le département 6, 13
+Le département 6, 13, 21
 
 1 Le département ou le département chargé de l'action sociale lorsqu'il s'agit d'établissements
 
@@ -763,10 +764,6 @@ privés reconnus d'intérêt public ;
 
 exploite les établissements sanitaires cantonaux ;
 
-3.
-
-répartit le budget global entre les hôpitaux d'intérêt public ;
-
 Modifié par la loi du 23.09.1997 entrée en vigueur le 21.11.1997
 Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
 12 Modifié par la loi du 14.11.2006 entrée en vigueur le 01.01.2007
@@ -774,10 +771,15 @@ Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
 14 Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
 15 Modifié par la loi du 29.11.2011 entrée en vigueur le 01.01.2012
 16 Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
+21 Modifié par la loi du 03.06.2025 entrée en vigueur le 01.09.2025
 5
 6
 
 10
+
+3.
+
+répartit le budget global entre les hôpitaux d'intérêt public ;
 
 4.
 
@@ -786,6 +788,50 @@ passe les contrats de prestations avec les établissements sanitaires d'intérê
 5.
 
 prend les dispositions nécessaires pour assurer l'information de la population.
+
+6.
+
+décide, en cas de besoins avérés, de l'opportunité de conclure des conventions d'hébergement d'une
+durée limitée avec des exploitants d'EMS non reconnus d'intérêt public.
+
+2 Les conventions conclues sur la base du chiffre 6 de l'alinéa 1 se fondent sur un modèle ratifié par le
+
+Conseil d'Etat, qui porte notamment sur :
+a.
+
+l'obligation d'admission;
+
+b.
+
+les exigences en matière de qualité et de sécurité ;
+
+c.
+
+le contrôle des prestations fournies ;
+
+d.
+
+le coût des prestations ;
+
+e.
+
+les conséquences en cas de violation des conditions fixées par la convention et le règlement des
+litiges ;
+
+f.
+
+les conditions d'engagement et de travail, par analogie à l'article 4b, alinéa 1er de la loi ;
+
+g.
+
+l'obligation d'appliquer un contrat d'hébergement qui énonce les droits et obligations des
+établissements comme ceux des résidents et de leurs proches ou de leurs représentants, par
+analogie à l'article 4e, alinéa 1er de la loi ;
+
+3 Les conventions conclues sur la base du chiffre 6 de l'alinéa 1 ne prévoient pas de participation ou de
+
+garantie de l'Etat, concernant les charges d'investissement ou de location immobilières des EMS
+signataires.
 
 Art. 10
 
@@ -804,6 +850,14 @@ Procédure de nomination 6, 11
 
 d'Etat sur proposition du département qui consulte les partenaires de l'Etat pour la désignation de leurs
 représentants.
+
+6
+11
+
+Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
+Modifié par la loi du 21.03.2006 entrée en vigueur le 01.07.2006
+
+11
 
 Art. 12
 
@@ -865,16 +919,6 @@ un représentant et un suppléant de l'AVCP ;
 
 un représentant et un suppléant de l'ASI-VD ;
 
-Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
-Modifié par la loi du 21.03.2006 entrée en vigueur le 01.07.2006
-13 Modifié par la loi du 30.01.2007 entrée en vigueur le 01.01.2008
-18 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-6
-
-11
-
-11
-
 -
 
 un représentant de la Commission cantonale de mesures sanitaires d'urgence (CMSU) ;
@@ -901,6 +945,15 @@ un représentant et un suppléant de l'instance de coordination des réseaux de 
 matière de politique sanitaire.
 2…
 3…
+
+Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
+Modifié par la loi du 30.01.2007 entrée en vigueur le 01.01.2008
+18 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+6
+
+13
+
+12
 
 4 La Commission de politique sanitaire peut s'organiser en sous-commissions; elle peut confier
 
@@ -938,12 +991,6 @@ de tâches particulières liées à l'application de la présente loi, notamment
 répartition des ressources consacrées à l'exploitation et à l'investissement des hôpitaux d'intérêt public
 et des réseaux de soins, ainsi que la préparation et la diffusion de l'information à la population.
 
-6
-
-Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
-
-12
-
 Art. 14
 
 …1
@@ -979,6 +1026,14 @@ de soins et des possibilités de collaborations, notamment intercantonales et en
 
 22.
 
+6
+1
+
+Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
+Modifié par la loi du 17.11.1986 entrée en vigueur le 20.01.1987
+
+13
+
 Art. 19
 
 …6
@@ -996,10 +1051,6 @@ Art. 22
 Portée 6
 
 1 Les règlements constituant la planification cantonale portent notamment sur :
-
-1
-6
-2
 
 1.
 
@@ -1033,12 +1084,6 @@ public ;
 
 les modalités types des plans stratégiques de développement ;
 
-Modifié par la loi du 17.11.1986 entrée en vigueur le 20.01.1987
-Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
-Modifié par la loi du 11.09.1989 entrée en vigueur le 01.12.1989
-
-13
-
 8.
 
 les dispositions d'application relatives à l'admission sur les listes au sens de l'article 39 LAMal [B] ;
@@ -1060,6 +1105,10 @@ Missions des hôpitaux d'intérêt public 6
 
 décentralisation des actes médicaux courants et de la centralisation des actes médicaux spécialisés.
 L'application de ce principe tient compte :
+
+6
+2
+
 -
 
 de la qualité requise des soins;
@@ -1079,6 +1128,10 @@ de la proximité des autres établissements sanitaires;
 -
 
 des possibilités de collaboration dans le cadre d'un réseau de soins;
+Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
+Modifié par la loi du 11.09.1989 entrée en vigueur le 01.12.1989
+
+14
 
 -
 
@@ -1116,14 +1169,6 @@ au sens de la législation fédérale sur l'assurance-maladie [B] et de la loi s
 [A] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [B] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
-6
-14
-
-Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
-Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-
-14
-
 Art. 24
 
 …6
@@ -1155,6 +1200,16 @@ l'exécution du contrat de prestations passé avec l'Etat.
 2 L'Etat subordonne sa participation financière à l'application des dispositions de la présente loi et des
 
 règlements relevant de la planification cantonale et du financement.
+
+Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
+Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
+12 Modifié par la loi du 14.11.2006 entrée en vigueur le 01.01.2007
+13 Modifié par la loi du 30.01.2007 entrée en vigueur le 01.01.2008
+15 Modifié par la loi du 29.11.2011 entrée en vigueur le 01.01.2012
+14
+6
+
+15
 
 3 Il peut tenir compte de la situation particulière des établissements sanitaires d'intérêt public,
 
@@ -1190,16 +1245,6 @@ nécessaires à la compréhension de la gestion et à la justification de l'util
 des aides individuelles de l'Etat, ainsi que les règles relatives au contrôle de l'utilisation de ces
 subventions, en particulier les modalités des expertises financières ordonnées par l'Etat ;
 
-Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
-Modifié par la loi du 14.11.2006 entrée en vigueur le 01.01.2007
-13 Modifié par la loi du 30.01.2007 entrée en vigueur le 01.01.2008
-15 Modifié par la loi du 29.11.2011 entrée en vigueur le 01.01.2012
-6
-
-12
-
-15
-
 3.
 
 les modalités types des contrats de prestations ;
@@ -1208,6 +1253,14 @@ les modalités types des contrats de prestations ;
 
 les instructions relatives à l'information statistique nécessaire à la négociation et au contrôle des
 contrats de prestations.
+
+6
+13
+
+Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
+Modifié par la loi du 30.01.2007 entrée en vigueur le 01.01.2008
+
+16
 
 Art. 25b
 
@@ -1263,7 +1316,7 @@ Modifié par la loi du 17.12.2002 entrée en vigueur le 01.01.2003
 6
 8
 
-16
+17
 
 Art. 26a
 
@@ -1346,7 +1399,7 @@ Modifié par la loi du 16.12.2003 entrée en vigueur le 01.01.2004
 2
 6
 
-17
+18
 
 4 Les "soins aigus et de transition" fournis par un EMS dans le cadre de son mandat sont financés par
 
@@ -1417,7 +1470,7 @@ destinée à couvrir des charges exceptionnelles d'exploitation non comprises da
 Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
 
-18
+19
 
 Art. 27
 
@@ -1492,7 +1545,7 @@ Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
 
 14
 
-19
+20
 
 [E] Loi du 16.11.1993 sur les Hospices cantonaux (BLV 810.11)
 
@@ -1558,7 +1611,7 @@ reconnus d'intérêt public.
 Modifié par la loi du 10.11.1997 entrée en vigueur le 01.04.1998
 Modifié par la loi du 30.01.2007 entrée en vigueur le 01.01.2008
 
-20
+21
 
 Section II
 Art. 32c
@@ -1638,7 +1691,7 @@ Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
 15
 19
 
-21
+22
 
 1bis Dans les cas mentionnés à l'alinéa 1, chiffres 1 et 3, ou en cas de retrait de la reconnaissance
 
@@ -1707,7 +1760,7 @@ Modifié par la loi du 27.02.1991 entrée en vigueur le 01.07.1991
 Modifié par la loi du 17.11.1986 entrée en vigueur le 20.01.1987
 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
 
-22
+23
 
 2 Les obligations de restitution ou d'indemnisation pour des contributions obtenues avant l'abrogation
 
@@ -1731,4 +1784,4 @@ Exécution et entrée en vigueur
 l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en
 vigueur.
 
-23
+24
