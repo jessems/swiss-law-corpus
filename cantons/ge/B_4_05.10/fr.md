@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l’organisation de l’administration cantonale"
 lang: "fr"
-version: "2025-04-23"
-source: "https://www.lexfind.ch/tolv/251852/fr"
+version: "2025-09-03"
+source: "https://www.lexfind.ch/tolv/255457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROA
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 23 avril 2025
+Dernières modifications au 3 septembre 2025
 
 Règlement sur l'organisation de
 l'administration cantonale
@@ -99,7 +99,7 @@ d) la direction générale de l’office du personnel de l’Etat, qui comprend 
 3° la direction paies et assurances,
 4° la direction des affaires juridiques,
 5° le service de prévention et de santé au travail,
-6° le service de la stratégie RH;(4)
+6° le service de la stratégie RH; (4)
 e) l’office cantonal de la statistique;
 f) le bureau de promotion de l’égalité et de prévention des violences;
 g) la direction générale des poursuites et des faillites, qui comprend :
@@ -107,7 +107,7 @@ g) la direction générale des poursuites et des faillites, qui comprend :
 – la direction de la préexécution,
 – la direction des saisies et séquestres,
 – la direction administrative et financière,
-– la direction juridique et de la formation,(1)
+– la direction juridique et de la formation, (1)
 2° l'office cantonal des faillites;
 h) la direction des affaires internationales, qui comprend :
 1° le service de la Genève internationale,
@@ -351,17 +351,17 @@ a) le secrétariat général, qui comprend :
 3° la direction de la gestion des risques et de la qualité,
 4° la direction de la logistique,
 5° la direction de l’organisation et de la sécurité de l’information; (1)
-b) l’office cantonal de la santé, qui comprend :(1)
+b) l’office cantonal de la santé, qui comprend : (1)
 1° le service de la consommation et des affaires vétérinaires,
-2° le service du pharmacien cantonal,
+2° le service du pharmacien cantonal, qui comprend :
+– le secrétariat de la commission cantonale d’éthique de la recherche, (9)
 3° le service du médecin cantonal,
-4° le service de la santé numérique et du réseau de soins;(1)
+4° le service de la santé numérique et du réseau de soins, (1)
+5° le greffe de la commission de surveillance des professions de la santé et des droits des patients; (9)
 c) l’office cantonal des transports, qui comprend :
-1° la direction des transports collectifs, professionnels et du développement multimodal, (4)
-2° la direction régionale Lac-Rhône,
-3° la direction régionale Rhône-Arve,
-4° la direction régionale Arve-Lac,
-5° la direction de la régulation du trafic et des opérations;(4)
+1° la direction des transports collectifs, professionnels et du développement multimodal,
+2° la direction des projets régionaux de mobilité,
+3° la direction de la régulation du trafic et des opérations;(9)
 d) l’office cantonal du génie civil, qui comprend :
 1° la direction administrative et des grands projets,
 2° la direction des ponts et chaussées,
@@ -414,7 +414,7 @@ b) les Ports Francs et Entrepôts de Genève SA;
 c) la Fondation Genève Tourisme & Congrès;
 d) l’Office pour la promotion de l’industrie et des technologies (OPI);
 e) la Fondation d’aide aux entreprises (FAE);
-f) la Fondation genevoise pour l'innovation technologique (FONGIT); (1)
+f) la Fondation genevoise pour l'innovation technologique (FONGIT);(1)
 g) la caisse cantonale genevoise de chômage;
 h) la Fondation pour les terrains industriels de Genève (FTI).
 Art. 9
@@ -492,6 +492,7 @@ a. : 3/1b 5°
 7. n.t. : 5/1c
 8. n. : 9/1a 4°, 9/1f;
 n.t. : 8/1b, 9/1c, 9/1d, 9/1e
+9. n. : 7/1b 5°; n.t. : 7/1b 2°, 7/1c
 
 Date
 d'adoption
@@ -524,5 +525,9 @@ vigueur
 01.01.2025
 31.01.2025
 23.04.2025
+
+27.08.2025
+
+03.09.2025
 
 Source SILGENEVE PUBLIC, 8
