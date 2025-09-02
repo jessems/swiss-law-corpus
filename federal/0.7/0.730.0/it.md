@@ -4,8 +4,8 @@ sr: "0.730.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734"
 title: "Trattato del 17 dicembre 1994 sulla Carta dell'energia (con allegati, decisioni e atto finale)"
 lang: "it"
-version: "2025-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20250724/it/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20250724-it-xml-7.xml"
+version: "2025-09-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20250903/it/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20250903-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Trattato sulla Carta dell’energia
 
 Concluso a Lisbona il 17 dicembre 1994<br>Approvato dall’Assemblea federale il 14 dicembre 1995[^1]<br>Ratificato dalla Svizzera con strumento depositato il 19 settembre 1996<br>Entrato in vigore per la Svizzera il 16 aprile 1998
 
-(Stato 24 luglio 2025)
+(Stato 3 settembre 2025)
 
 *Preambolo,*
 
@@ -912,7 +912,7 @@ Elenco delle attrezzature del settore energetico
 
 5. Allegato NI
 
-Materiali e prodotti energetici non ricompresi nella definizione di «attività economica nel settore dell’energia»
+Materiali e prodotti energetici enumerati nell’allegato EM I alle voci 27.01–27.15, 28.04.10 e 44.01–44.02, energia elettrica (voce 27.16) da essi prodotta, combustibili sintetici e attività non ricompresi nella definizione di «attività economica nel settore dell’energia»
 
 6. Allegato TRM
 
@@ -974,10 +974,12 @@ Misure transitorie delle Parti contraenti
 
 EM I
 
-|  | Materiali e prodotti energetici |  |  |
-|---|---|---|---|
-|  | (ai sensi dell’articolo 1, paragrafo 4) |  |  |
+# Materiali e prodotti energetici
+
+(ai sensi dell’articolo 1, paragrafo 4)
+
 | Energia<br>nucleare | 26.12 | Minerali di uranio o di torio e loro concentrati. |  |
+|---|---|---|---|
 |  |  | 26.12.10 | Minerali di uranio e loro concentrati. |
 |  |  | 26.12.20 | Minerali di torio e loro concentrati. |
 |  | 28.44 | Elementi chimici radioattivi e isotopi radioattivi (compresi gli elementi chimici e gli isotopi fissili o fertili) e loro composti; miscele e residui contenenti tali prodotti. |  |
@@ -1282,14 +1284,65 @@ EQ II
 
 NI
 
-# Materiali e prodotti energetici non ricompresi nella definizione di «attività economica nel settore dell’energia»
+# Materiali e prodotti energetici enumerati nell’allegato EM I alle voci 27.01–27.15, 28.04.10 e 44.01–44.02, energia elettrica (voce 27.16) da essi prodotta, combustibili sintetici e attività non ricompresi nella definizione di «attività economica nel settore dell’energia»
 
-(ai sensi dell’articolo 1, paragrafo 5)
+(ai sensi dell’articolo 1 paragrafo 5)
 
-| 27.07 | Oli ed altri prodotti provenienti dalla distillazione di catrami di carbon fossile ottenuti ad alta temperatura; prodotti analoghi nei quali i costituenti aromatici predominano, in peso, rispetto ai costituenti non aromatici (ad es. benzoli, toluoli, xiloli, naftalene, altre miscele di idrocarburi aromatici, fenoli, oli di creosoto e altri). |
-|---|---|
-| 44.01.10 | Legna da ardere in tondelli, ceppi, ramaglie, fascine o in forme simili. |
-| 44.02 | Carbone di legna (compreso il carbone di gusci o di noci), anche agglomerato. |
+## Sezione A
+
+Con riferimento a tutte le Parti contraenti, i materiali e prodotti energetici e le attività enumerati nella presente sezione non sono ricompresi nella definizione di «attività economica nel settore dell’energia».
+
+27.07 Oli ed altri prodotti provenienti dalla distillazione di catrami di carbon fossile ottenuti ad alta temperatura; prodotti analoghi nei quali i costituenti aromatici predominano, in peso, rispetto ai costituenti non aromatici.
+
+Ex 44.01 Legna da ardere in tondelli, ceppi, ramaglie, fascine o in forme simili; legno in piccole placche o in particelle; segatura, avanzi e cascami di legno, anche agglomerati in forma di pellets, tronchetti, ceppi o forme simili.
+
+4401.10 – Legna da ardere in tondelli, ceppi, ramaglie, fascine o in forme simili.
+
+44.02 Carbone di legna (compreso il carbone di gusci o di noci), anche agglomerato.
+
+## Sezione B
+
+(1) In relazione agli investimenti effettuati il 3 settembre 2025 o successivamente nell’Unione europea e nei suoi Stati membri che sono Parti contraenti del presente Trattato, i materiali e prodotti energetici e le attività di seguito indicati non sono ricompresi nella definizione di «attività economica nel settore dell’energia» solo per quel che concerne la parte III del Trattato:
+
+- [tab] a)
+  - i) Materiali e prodotti energetici enumerati nell’allegato EM I alle voci da 27.01 a 27.15 ed energia elettrica (voce 27.16) da essi prodotta.
+  - ii) 28.04.10 Idrogeno, a eccezione dell’idrogeno a basse emissioni di carbonio e dell’idrogeno rinnovabile, che rientrano nel campo di applicazione della definizione di «attività economica nel settore dell’energia». Per idrogeno a basse emissioni di carbonio si intende l’idrogeno prodotto da fonti non rinnovabili e caratterizzato da emissioni significativamente ridotte durante l’intero ciclo di vita, inferiori cioè a 3 t CO2 eq / t H2. Per idrogeno rinnovabile si intende l’idrogeno prodotto da fonti rinnovabili, a eccezione della biomassa, caratterizzato durante l’intero ciclo di vita da emissioni inferiori a 3 t CO2 eq / t H2.
+  - iii) Combustibili sintetici, a eccezione di quelli a basse emissioni di carbonio, che rientrano nel campo di applicazione della definizione di «attività economica nel settore dell’energia». Per combustibili a basse emissioni di carbonio si intendono i combustibili da carbonio riciclato, l’idrogeno a basse emissioni di carbonio e i combustibili sintetici gassosi e liquidi da esso prodotti, che consentono di ridurre del 70 per cento le emissioni durante l’intero ciclo di vita. Per combustibili da carbonio riciclato si intendono i combustibili liquidi e gassosi prodotti da rifiuti liquidi o solidi di origine non rinnovabile o da gas di trattamento dei rifiuti e gas di scarico di origine non rinnovabile.
+  - [tab] iv) Attività economiche riguardanti la cattura, l’utilizzo e lo stoccaggio di biossido di carbonio.
+- b)
+  In deroga alla lettera a):
+  - i) L’energia elettrica (voce 27.16) prodotta da gas di petrolio e altri idrocarburi gassosi (voce 27.11) mediante centrali elettriche e infrastrutture che consentono l’utilizzo di gas rinnovabili e a basse emissioni di carbonio e che emettono meno di 380 g di CO2 di origine fossile per kWh di elettricità generata non è ricompresa nella definizione di «attività economica nel settore dell’energia» solo per quel che concerne la parte III del presente Trattato dopo il 31 dicembre 2030.
+  - ii) Se in relazione con investimenti che sostituiscono investimenti esistenti per la produzione di energia elettrica (voce 27.16) a partire da materiali e prodotti energetici di cui alle voci da 27.01 a 27.10, l’energia elettrica (voce 27.16) prodotta da gas di petrolio e altri idrocarburi gassosi (voce 27.11) mediante centrali elettriche e infrastrutture che consentono l’utilizzo di gas rinnovabili e a basse emissioni di carbonio e che emettono meno di 380 g di CO2 di origine fossile per kWh di elettricità generata non è ricompresa nella definizione di «attività economica nel settore dell’energia» solo per quel che concerne la parte III del Trattato dieci anni dopo la data di entrata in vigore degli emendamenti di cui alla sezione B del presente allegato adottati il 3 dicembre 2024.
+  - iii) Il trasporto, la trasmissione e la distribuzione di gas di petrolio e altri idrocarburi gassosi (voce 27.11) mediante condotte, a condizione che tali condotte siano in grado di trasportare in modo sicuro e sostenibile gas rinnovabili e a basse emissioni di carbonio, compreso l’idrogeno, non sono ricompresi nella definizione di «attività economica nel settore dell’energia» solo per quel che concerne la parte III del Trattato dieci anni dopo la data di entrata in vigore degli emendamenti di cui alla sezione B del presente allegato adottati il 3 dicembre 2024.
+
+2) In relazione agli investimenti effettuati in Svizzera il 3 settembre 2025 o successivamente, i materiali e prodotti energetici e le attività di seguito indicati non sono ricompresi nella definizione di «attività economica nel settore dell’energia» solo per quel che concerne la parte III del presente Trattato:
+
+- a) 28.04.10 Idrogeno, a eccezione dell’idrogeno a basse emissioni di carbonio e dell’idrogeno rinnovabile, che rientrano nella definizione di «attività economica nel settore dell’energia». Per idrogeno a basse emissioni di carbonio si intende l’idrogeno di origine fossile e l’idrogeno prodotto con l’elettricità, entrambi caratterizzati da emissioni di gas serra significativamente ridotte durante l’intero ciclo di vita, inferiori cioè a 3 t CO2 eq / t H2. Per idrogeno rinnovabile si intende l’idrogeno prodotto da fonti rinnovabili, con emissioni di gas serra durante l’intero ciclo di vita inferiori a 3 t CO2 eq / t H2.
+- b) Combustibili sintetici non caratterizzati da una significativa riduzione delle emissioni di gas serra durante l’intero ciclo di vita rispetto ai combustibili sintetici prodotti da combustibili fossili senza abbattimento delle emissioni. Per significativamente si intende il raggiungimento di una soglia pari o superiore al 70 per cento.
+
+(3) In relazione agli investimenti effettuati nel Regno Unito il 3 settembre 2025 o successivamente, i materiali e prodotti energetici e le attività di seguito indicati non sono ricompresi nella definizione di «attività economica nel settore dell’energia» solo per quel che concerne la parte III del presente Trattato:
+
+- a) Materiali e prodotti energetici enumerati nell’allegato EM I alle voci da 27.01 a 27.15 ed energia elettrica (voce 27.16) da essi prodotta.
+- b)
+  28.04.10 Idrogeno, a eccezione dell’idrogeno a basse emissioni di carbonio e dell’idrogeno rinnovabile, che rientrano nel campo di applicazione della definizione di «attività economica nel settore dell’energia». Per idrogeno a basse emissioni di carbonio si intende:
+  - i) idrogeno di origine fossile con cattura e stoccaggio del carbonio;
+  - ii) idrogeno prodotto con l’elettricità; o
+  - iii) idrogeno prodotto con altri metodi;
+- che soddisfa i requisiti del Regno Unito relativi all’idrogeno a basse emissioni di carbonio (*Low Carbon Hydrogen Standard*) nella versione pubblicata al momento in cui è effettuato l’investimento.
+- c)
+  Le lettere a) e b) non si applicano ai materiali e prodotti energetici di seguito indicati, che rientrano nel campo di applicazione della definizione di «attività economica nel settore dell’energia»:
+  - (i) Energia elettrica (voce 27.16 dell’allegato EM I) prodotta da gas di petrolio ed altri idrocarburi gassosi (voce 27.11 dell’allegato EM I) mediante centrali elettriche e infrastrutture che utilizzano la cattura e lo stoccaggio del carbonio e caratterizzata da una riduzione significativa delle emissioni di gas serra durante l’intero ciclo di vita.
+  - (ii) Trasporto, trasmissione e distribuzione di gas di petrolio ed altri idrocarburi gassosi (voce 27.11 dell’allegato EM I) mediante condotte, a condizione che tali condotte siano in grado di trasportare gas rinnovabili e a basse emissioni di carbonio.
+
+(4)
+
+- a)
+  Fino all’entrata in vigore degli emendamenti al presente Trattato adottati il 3 dicembre 2024 la parte III del Trattato non si applica alle Parti contraenti sottoelencate per un investimento eseguito nella sua area da un investitore di un’altra Parte contraente relativo a materiali e prodotti energetici o attività non ricompresi in quest’ultima Parte contraente nella sezione B del presente allegato:
+  - [tab] 1. Giappone
+- b)
+  Fino all’entrata in vigore degli emendamenti al presente Trattato adottati il 3 dicembre 2024 le Parti contraenti sottoelencate non prestano il proprio consenso incondizionato di cui all’articolo 26 paragrafo 3 lettera a) rispetto a una controversia sorta in relazione a un investimento effettuato da un investitore di un’altra Parte contraente relativo a materiali e prodotti energetici o attività non ricompresi in quest’ultima Parte contraente nella sezione B del presente allegato:
+  - [tab] 1. Svizzera
+  - [tab] 2. Turchia
 
 6. Allegato
 
@@ -2180,33 +2233,33 @@ Campo d’applicazione il 24 luglio 2025
 | Yemen | 31 ottobre | 2018 A | 29 gennaio | 2019 |
 
 [^1]: RU 1998 2733
-[^2]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^3]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^4]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^5]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^2]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^3]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^4]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^5]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^6]: RS 0.515.03
 [^7]: RS 0.814.01
 [^8]: RS 0.814.32
-[^9]: Nuovo testo giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^10]: Introdotto dall'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^11]: Nuovo testo giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^12]: Espr. inserita dall'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^13]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461). Di detta modifica è tenuto conto in tutto il presente testo.
-[^14]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^15]: Cifra inserita dall'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^16]: Espr. inserita dall'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^17]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^9]: Nuovo testo giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^10]: Introdotto dall’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^11]: Nuovo testo giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^12]: Espr. inserita dall’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^13]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461). Di detta modifica è tenuto conto in tutto il presente testo.
+[^14]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^15]: Cifra inserita dall’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^16]: Espr. inserita dall’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^17]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^18]: RS 0.975.2
 [^19]: RS 0.277.12
-[^20]: Nuovo testo giusta l'art. 1 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^20]: Nuovo testo giusta l’art. 1 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^21]: RS 0.632.20
 [^22]: RS 0.632.20; allegato 1A
-[^23]: Introdotta dall'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^24]: Introdotta dall'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^23]: Introdotta dall’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^24]: Introdotta dall’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^25]: Originaria lett. n).
-[^26]: Nuova lett. giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^27]: Introdotta dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^28]: Nuova lett. giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^26]: Nuova lett. giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^27]: Introdotta dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^28]: Nuova lett. giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^29]: (*) Salvo prodotti destinati ad aeromobili civili.
 [^30]: Cfr. codice NC 7304 20 nella versione 1992.
 [^31]: (*) Salvo prodotti destinati ad aeromobili civili.
@@ -2224,10 +2277,10 @@ Campo d’applicazione il 24 luglio 2025
 [^43]: (*) Salvo prodotti destinati ad aeromobili civili.
 [^44]: (*) Salvo prodotti destinati ad aeromobili civili.
 [^45]: Cfr. codice 9030 81 nella versione 1992.
-[^46]: L’elenco di deroghe di ciascun Paese contenute nell’all. T sono ottenibili presso la Segreteria di Stato dell'economia, SECO, Effingerstrasse 31, 3003 Berna.
+[^46]: L’elenco di deroghe di ciascun Paese contenute nell’all. T sono ottenibili presso la Segreteria di Stato dell’economia, SECO, Effingerstrasse 31, 3003 Berna.
 [^47]: Aggiornate dall'art. 1 cifra III dell'emendamento del 3 dic. 2024, in vigore dal 3 dic. 2024 (RU 2026 145).
 [^48]: RS 0.142.115.981
 [^49]: Aggiornato dall'art. 1 cifra I par. 1 e 3, cifra II par. 1–7 e cifra IV dell'emendamento del 3 dic. 2024, in vigore dal 3 dic. 2024 (RU 2026 145).
 [^50]: Attualmente art. 19 par. 3 lett. c).
-[^51]: Introdotta dall'art. 6 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^52]: Introdotta dall'art. 7 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^51]: Introdotta dall’art. 6 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^52]: Introdotta dall’art. 7 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
