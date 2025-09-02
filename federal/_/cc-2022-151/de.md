@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2025-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20250812/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20250812-de-xml.xml"
+version: "2025-09-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20250903/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20250903-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 12. August 2025)
+vom 4. März 2022 (Stand am 3. September 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -3089,7 +3089,7 @@ Anhang 28
 
 | Zolltarifnummer | Bezeichnung | Preis je Barrel (USD) |
 |---|---|---|
-| 2709 00 | Erdöle oder Öle aus bituminösen Mineralien, roh | 60 |
+| 2709 00 | Erdöle oder Öle aus bituminösen Mineralien, roh | 47.60 |
 |  | Erdöl und Öl aus bituminösen Mineralien (ausg. rohe Öle) und Zubereitungen mit einem Gehalt an Erdöl oder Öl aus bituminösen Mineralien von 70 GHT oder mehr, in denen diese Öle der Grundbestandteil sind, anderweit weder genannt noch inbegriffen, ausgenommen solche, die Biodiesel enthalten, und ausgenommen Ölabfälle |  |
 | 2710 12 | Leichtöle und Zubereitungen |  |
 |  | zur Verwendung als Treibstoff |  |
