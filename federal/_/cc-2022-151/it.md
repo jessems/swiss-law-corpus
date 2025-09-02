@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2025-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20250812/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20250812-it-xml.xml"
+version: "2025-09-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20250903/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20250903-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 12 agosto 2025)
+del 4 marzo 2022 (Stato 3 settembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -3088,7 +3088,7 @@ Allegato 28
 
 | Voce di tariffa doganale | Designazione | Prezzo al barile (USD) |
 |---|---|---|
-| 2709 00 | Oli greggi di petrolio o di minerali bituminosi | 60 |
+| 2709 00 | Oli greggi di petrolio o di minerali bituminosi | 47.60 |
 |  | Oli di petrolio o di minerali bituminosi (diversi dagli oli greggi) e preparazioni non nominate né comprese altrove, contenenti in peso 70 % o più di oli di petrolio o di minerali bituminosi e delle quali questi oli costituiscono l’elemento base, contenenti biodiesel, diversi dai residui di oli |  |
 | 2710 12 | Oli leggeri e preparazioni |  |
 |  | destinati a essere utilizzati come carburante |  |
