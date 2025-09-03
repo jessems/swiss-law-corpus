@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/441"
 title: "Ordinanza della SEFRI sulla formazione professionale di base delle professioni con AFC nel campo professionale «Progettazione nella tecnica della costruzione»"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/441/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-441-20250101-it-xml-3.xml"
+version: "2025-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/441/20250904/it/xml/fedlex-data-admin-ch-eli-cc-2024-441-20250904-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base delle professioni con AFC nel campo professionale «Progettazione nella tecnica della costruzione»
 
-del 6 agosto 2024 (Stato 1° gennaio 2025)
+del 6 agosto 2024 (Stato 4 settembre 2025)
 
 | 64619 | Progettista nella tecnica della costruzione riscaldamento AFC |
 |---|---|
@@ -284,6 +284,8 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Campo di competenze operative specifico della professione | 40 % |
 | 3 | Colloquio professionale | 20 % |
 
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^8]
+
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
 ###### Art. 19 Superamento della procedura di qualificazione, calcolo e ponderazione delle note
@@ -397,7 +399,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 6 ottobre 2009[^7] sulla formazione professionale di base campo professionale «Progettazione nella tecnica della costruzione» con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 6 ottobre 2009[^9] sulla formazione professionale di base campo professionale «Progettazione nella tecnica della costruzione» con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -419,4 +421,6 @@ La presente ordinanza entra in vigore il 1° gennaio 2025.
 [^4]: Correzione del 18 dic. 2024 (RU 2024 780).
 [^5]: RS 412.101.241
 [^6]: Il piano del 6 ago. 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^7]: [RU 2009 6597; 2017 7331 cifra I n. 89, II 89; 2018 2899; 2024 156]
+[^7]: RS 412.101.241
+[^8]: Correzione del 4 set. 2025 (RU 2025 542).
+[^9]: [RU 2009 6597; 2017 7331 cifra I n. 89, II 89; 2018 2899; 2024 156]

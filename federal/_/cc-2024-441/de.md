@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/441"
 title: "Verordnung des SBFI über die berufliche Grundbildung der Berufe mit EFZ im Berufsfeld Gebäudetechnikplanung"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/441/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-441-20250101-de-xml-3.xml"
+version: "2025-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/441/20250904/de/xml/fedlex-data-admin-ch-eli-cc-2024-441-20250904-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung der Berufe mit EFZ im Berufsfeld Gebäudetechnikplanung
 
-vom 6. August 2024 (Stand am 1. Januar 2025)
+vom 6. August 2024 (Stand am 4. September 2025)
 
 | 64619 | Gebäudetechnikplanerin Heizung EFZ / <br>Gebäudetechnikplaner Heizung EFZ |
 |---|---|
@@ -284,6 +284,8 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Berufsspezifischer Handlungskompetenzbereich | 40 % |
 | 3 | Fachgespräch | 20 % |
 
+- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verord-nung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allge-meinbildung in der beruflichen Grundbildung.[^8]
+
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
 ###### Art. 19 Bestehen, Notenberechnung, Notengewichtung
@@ -397,7 +399,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 6. Oktober 2009[^7] über die berufliche Grundbildung Berufsfeld «Gebäudetechnikplanung» mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 6. Oktober 2009[^9] über die berufliche Grundbildung Berufsfeld «Gebäudetechnikplanung» mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -419,4 +421,6 @@ Diese Verordnung tritt am 1. Januar 2025 in Kraft.
 [^4]: Berichtigung vom 18. Dez. 2024 (AS 2024 780).
 [^5]: SR 412.101.241
 [^6]: Der Bildungsplan vom 6. August 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^7]: [AS 2009 6597; 2017 7331 Ziff. I 89 und II 89; 2018 2899; 2024 156]
+[^7]: SR 412.101.241
+[^8]: Berichtigung vom 4. Sept. 2025 (AS 2025 542).
+[^9]: [AS 2009 6597; 2017 7331 Ziff. I 89 und II 89; 2018 2899; 2024 156]

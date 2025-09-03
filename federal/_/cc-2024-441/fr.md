@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/441"
 title: "Ordonnance du SEFRI sur la formation professionnelle initiale dans les professions avec CFC du champ professionnel «planification en technique du bâtiment»"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/441/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-441-20250101-fr-xml-3.xml"
+version: "2025-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/441/20250904/fr/xml/fedlex-data-admin-ch-eli-cc-2024-441-20250904-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale dans les professions avec CFC du champ professionnel «planification en technique du bâtiment»
 
-du 6 août 2024 (État le 1<sup>er</sup> janvier 2025)
+du 6 août 2024 (État le 4 septembre 2025)
 
 | 64619 | Projeteuse en technique du bâtiment chauffage CFC / <br>Projeteur en technique du bâtiment chauffage CFC |
 |---|---|
@@ -144,7 +144,7 @@ Les compétences opérationnelles dans les domaines de compétences opérationne
 
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | 3<sup>e</sup> année | 4<sup>e</sup> année | Total |
 |---|---|---|---|---|---|
-| a. Connaissances professionnelles | [tab] | [tab] | [tab] | [tab] | [tab] |
+| a. Connaissances professionnelles |  |  |  |  |  |
 | – Planification d’installations techniques du bâtiment | 240 | 160 | – | – | 400 |
 | – Modélisation et visualisation d’installations techniques du bâtiment;enseignement propre à la profession | <br><br>80 | <br><br>160 | <br><br>200 | <br><br>200 | <br><br>640 |
 | Total connaissances professionnelles | **320** | **320** | **200** | **200** | **1040** |
@@ -284,6 +284,8 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Domaine de compétences opérationnelles propre à la profession | 40 % |
 | 3 | Entretien professionnel | 20 % |
 
+- b. culture générale: ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la cul-ture générale dans la formation professionnelle initiale[^7].[^8]
+
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
 ###### Art. 19 Conditions de réussite, calcul et pondération des notes
@@ -397,7 +399,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 6 octobre 2009 sur la formation professionnelle initiale dans le champ professionnel «Planification en technique du bâtiment» avec certificat fédéral de capacité (CFC)<sup>[^7]</sup> est abrogée.
+L’ordonnance du SEFRI du 6 octobre 2009 sur la formation professionnelle initiale dans le champ professionnel «Planification en technique du bâtiment» avec certificat fédéral de capacité (CFC)<sup>[^9]</sup> est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -419,4 +421,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2025.
 [^4]: Erratum du 18 déc. 2024 (RO 2024 780).
 [^5]: RS 412.101.241
 [^6]: Le plan de formation du 6 août 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^7]: [RO 2009 6597; 2017 7331 ch. I 89 et II 89; 2018 2899; 2024 156]
+[^7]: RS 412.101.241
+[^8]: Erratum du 4 sept. 2025 (RO 2025 542).
+[^9]: [RO 2009 6597; 2017 7331 ch. I 89 et II 89; 2018 2899; 2024 156]
