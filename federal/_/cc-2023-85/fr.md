@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/85"
 title: "Ordonnance du SEFRI du 16 février 2023 sur la formation professionnelle initiale de dessinatrice CFC / dessinateur CFC"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/85/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2023-85-20240401-fr-xml-3.xml"
+version: "2025-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/85/20250905/fr/xml/fedlex-data-admin-ch-eli-cc-2023-85-20250905-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale de <br>dessinatrice CFC / dessinateur CFC
 
-du 16 février 2023 (État le 1<sup>er</sup> avril 2024)
+du 16 février 2023 (État le 5 septembre 2025)
 
 | 64013 | Dessinatrice CFC / Dessinateur CFC Zeichnerin EFZ / Zeichner EFZ Disegnatrice AFC / Disegnatore AFC |
 |---|---|
@@ -355,6 +355,8 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Élaboration de principes de base et de solutions possibles | 180 min | 75 % |
 | 2 | Création de modèles numériques et réalisation de plans Création de visualisations et de maquettes Assistance aux responsables de projet | 60 min | 25 % |
 
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].[^9]
+
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
 ###### Art. 18 Conditions de réussite, calcul et pondération des notes
@@ -456,7 +458,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 23 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 28 septembre 2009 sur la formation professionnelle initiale de dessinatrice / dessinateur dans le champ professionnel «Planification du territoire et de la construction» avec certificat fédéral de capacité (CFC)[^8] est abrogée.
+L’ordonnance du SEFRI du 28 septembre 2009 sur la formation professionnelle initiale de dessinatrice / dessinateur dans le champ professionnel «Planification du territoire et de la construction» avec certificat fédéral de capacité (CFC)[^10] est abrogée.
 
 ###### Art. 24 Dispositions transitoires et première application de dispositions particulières
 
@@ -477,4 +479,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2024.
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^6]: RS 412.101.241
 [^7]: Le plan de formation du 16 février 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^8]: [RO 2009 5689; 2017 7331 ch. I 83, II 83]
+[^8]: RS 412.101.241
+[^9]: Erratum du 5 sept. 2025 (RO 2025 545).
+[^10]: [RO 2009 5689; 2017 7331 ch. I 83, II 83]

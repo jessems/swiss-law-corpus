@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/85"
 title: "Ordinanza della SEFRI del 16 febbraio 2023 sulla formazione professionale di base Disegnatrice AFC / Disegnatore AFC"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/85/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2023-85-20240401-it-xml-3.xml"
+version: "2025-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/85/20250905/it/xml/fedlex-data-admin-ch-eli-cc-2023-85-20250905-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Disegnatrice AFC / Disegnatore AFC
 
-del 16 febbraio 2023 (Stato 1° aprile 2024)
+del 16 febbraio 2023 (Stato 5 settembre 2025)
 
 | 64013 | Disegnatrice AFC / Disegnatore AFC Zeichnerin EFZ / Zeichner EFZ Dessinatrice CFC / Dessinateur CFC |
 |---|---|
@@ -355,6 +355,8 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Elaborazione di principi di base e di possibili soluzioni | 180 min. | 75 % |
 | 2 | Realizzazione di modelli digitali e di piani Realizzazione di visualizzazioni e plastici Assistenza ai responsabili del progetto | 60 min. | 25 % |
 
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^9]
+
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
 ###### Art. 18 Superamento della procedura di qualificazione, calcolo e ponderazione delle note
@@ -456,7 +458,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 28 settembre 2009<sup>[^8]</sup> sulla formazione professionale di base Disegnatrice/Disegnatore nel campo professionale pianificazione del territorio e della costruzione con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 28 settembre 2009<sup>[^10]</sup> sulla formazione professionale di base Disegnatrice/Disegnatore nel campo professionale pianificazione del territorio e della costruzione con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 24 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -477,4 +479,6 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
 [^7]: Il piano del 16 febbraio 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: [RU 2009 5689; 2017 7331 n. I 83, II 83]
+[^8]: RS 412.101.241
+[^9]: Correzione del 5 set. 2025 (RU 2025 545).
+[^10]: [RU 2009 5689; 2017 7331 n. I 83, II 83]
