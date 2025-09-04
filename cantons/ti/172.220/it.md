@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2025-01-24"
-source: "https://www.lexfind.ch/tolv/250307/it"
+version: "2025-09-05"
+source: "https://www.lexfind.ch/tolv/255485/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.220
 Regolamento
 sulle deleghe di competenze decisionali
-del 24 agosto 1994 (stato 24 gennaio 2025)
+del 24 agosto 1994 (stato 5 settembre 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l'art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928, giusta la modifica
@@ -3749,63 +3749,6 @@ Ufficio di sanità
 
 no
 
-DL
-
-862.100
-
-17 cpv. 1
-
-autorizzazione per aumento pigioni
-
-DSS
-
-Ufficio dell’abitazione
-
-no
-
-DL
-
-862.100
-
-18 cpv. 2
-
-autorizzazione per cambiamento di destinazione
-abitazione
-
-CdS
-
-Ufficio dell’abitazione
-
-no
-
-DL
-
-862.100
-
-19 cpv. 2
-
-autorizzazione per trapassi di proprietà (ev. sussidi)
-
-CdS
-
-Ufficio dell’abitazione
-
-no
-
-DL
-
-862.100
-
-22 cpv. 1
-
-restituzione sussidi
-
-CdS
-
-Ufficio dell’abitazione
-
-no
-
 L
 
 873.100
@@ -3820,9 +3763,6 @@ Sezione istituti e aiuto domiciliare
 
 sì
 
-27
-
-172.220
 L
 
 873.100
@@ -3863,12 +3803,14 @@ Oggetto
 
 Competenza
 originaria
-CdS
 
 Delega a
 
 Reclamo
 
+27
+
+172.220
 L
 
 173.100
@@ -3878,6 +3820,8 @@ L
 pubblicazione concorsi per la nomina o l’incarico di
 docenti sul FU, annullamento, sospensione della
 procedura assunzione
+
+CdS
 
 DECS
 
@@ -3966,15 +3910,6 @@ manutenzione
 
 no
 
-Ufficio della geomatica
-
-no
-
-- fino a fr. 30’000: SST
-- fino a fr. 100’000: DSTM
-
-no
-
 DIPARTIMENTO DEL TERRITORIO (DT)
 Atto
 
@@ -3999,6 +3934,10 @@ L
 
 18a
 
+Ufficio della geomatica
+
+no
+
 L
 
 445.100
@@ -4013,13 +3952,11 @@ CdS
 monumenti appartenenti ad enti di diritto pubblico o
 privato
 
-28
+- fino a fr. 30’000: SST
+- fino a fr. 100’000: DSTM
 
-Competenza
-originaria
-CdS
+no
 
-172.220
 L
 
 445.100
@@ -4057,20 +3994,30 @@ L
 
 49
 
+multe in materia di monumenti storici ed artistici sino a
+30'000 franchi
+
 DT
 
 SST
 
 sì
 
+28
+
+Competenza
+originaria
+CdS
+
+172.220
 L
 
 480.100
 
+L
+
 41 cpv. 2
 
-multe in materia di monumenti storici ed artistici sino a
-30'000 franchi
 perseguimento delle contravvenzioni
 
 DT
@@ -4078,8 +4025,6 @@ DT
 SST
 
 no
-
-L
 
 600.100
 
@@ -4200,9 +4145,6 @@ DT
 
 Ufficio delle domande di costruzione no
 
-29
-
-172.220
 L
 
 705.100
@@ -4269,6 +4211,9 @@ Servizi generali
 
 no
 
+29
+
+172.220
 R
 
 705.110
@@ -4426,9 +4371,6 @@ Ufficio della natura e del paesaggio
 
 sì
 
-30
-
-172.220
 L
 
 726.100
@@ -4475,6 +4417,9 @@ Sezione della mobilità
 
 no
 
+30
+
+172.220
 L
 
 726.100
@@ -4625,23 +4570,11 @@ dell’acqua e del suolo
 Ufficio della protezione delle acque
 e dell’approvigionamento idrico
 
-no
-
-31
-
-172.220
 L
 
 833.100
 
 44 e segg.
-
-autorizzazione preventiva a costruire impianti di
-fognatura
-ordini di allacciamento alla rete delle canalizzazioni o
-per sistemi speciali di evacuazione e depurazione
-
-DT
 
 L
 
@@ -4649,6 +4582,27 @@ L
 
 45-50
 
+autorizzazione preventiva a costruire impianti di
+fognatura
+ordini di allacciamento alla rete delle canalizzazioni o
+per sistemi speciali di evacuazione e depurazione
+
+DT
+Dipartimento
+
+no
+
+Sezione della protezione dell’aria
+no
+dell’acqua e del suolo
+Ufficio competente della Sezione
+no
+della protezione dell’aria dell’acqua
+e del suolo
+
+31
+
+172.220
 L
 
 833.100
@@ -4659,6 +4613,18 @@ approvazione impianti comunali o consortili per
 l’evacuazione o depurazione delle acque
 
 DA
+
+a) Ufficio della protezione delle
+no
+acque e dell’approvigionamento
+idrico per singoli collettori quali
+elementi di un Piano generale di
+smaltimento approvato;
+b) SPAAS per collettori al di fuori
+del criterio a), per impianti di
+depurazione pubblici, e per progetti
+generali consortili equiparabili ad un
+Piano generale di smaltimento
 
 L
 
@@ -4783,32 +4749,6 @@ e dell’approvigionamento idrico
 
 no
 
-32
-
-Dipartimento
-
-Sezione della protezione dell’aria
-no
-dell’acqua e del suolo
-Ufficio competente della Sezione
-no
-della protezione dell’aria dell’acqua
-e del suolo
-a) Ufficio della protezione delle
-no
-acque e dell’approvigionamento
-idrico per singoli collettori quali
-elementi di un Piano generale di
-smaltimento approvato;
-b) SPAAS per collettori al di fuori
-del criterio a), per impianti di
-depurazione pubblici, e per progetti
-generali consortili equiparabili ad un
-Piano generale di smaltimento
-
-no
-
-172.220
 L
 
 833.100
@@ -4839,6 +4779,11 @@ fino a fr. 100’000: DA
 
 no
 
+32
+
+no
+
+172.220
 L
 
 833.100
@@ -5005,9 +4950,6 @@ DA
 
 no
 
-33
-
-172.220
 L
 
 922.100
@@ -5052,6 +4994,9 @@ Ufficio della caccia e della pesca
 
 no
 
+33
+
+172.220
 L
 
 922.100
@@ -5137,6 +5082,14 @@ Art.
 
 Oggetto
 
+Competenza
+originaria
+CdS
+
+Delega a
+
+Reclamo
+
 L
 
 173.100
@@ -5153,33 +5106,17 @@ autorizzazione alla supplenza (interna, con colleghi) e
 relative retribuzioni e alla sostituzione (esterna, con
 personale ausiliario) degli impiegati
 
-L
-
-173.100
-
-10
-
-L
-
-173.100
-
-12 e 17
-
-34
-
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
-
 SRU,
 Direzione IAS e
 Direzione OSC
 
 no
+
+L
+
+173.100
+
+10
 
 riduzione del grado di occupazione su richiesta del
 dipendente e con l’accordo del funzionario dirigente
@@ -5191,6 +5128,12 @@ SRU e Direzione IAS
 
 no
 
+L
+
+173.100
+
+12 e 17
+
 pubblicazione dei concorsi per la nomina o l’incarico di
 impiegati sul Foglio ufficiale, annullamento o
 sospensione della procedura di concorso
@@ -5201,7 +5144,6 @@ SRU e Direzione IAS
 
 sì
 
-172.220
 L
 
 173.100
@@ -5236,12 +5178,18 @@ L
 
 173.100
 
+prolungamento e anticipo scadenza dell’incarico di
+apprendisti
+
 CdS
 
 SRU e Direzione IAS
 
 no
 
+34
+
+172.220
 L
 
 173.100
@@ -5249,8 +5197,6 @@ L
 18 cpv. 2 e
 cpv. 3
 
-prolungamento e anticipo scadenza dell’incarico di
-apprendisti
 disdetta in periodo di prova e prolungo del periodo di
 prova
 
@@ -5358,9 +5304,6 @@ le acquiescenze e le desistenze
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
 
-35
-
-172.220
 L
 
 173.100
@@ -5371,21 +5314,15 @@ modificazione delle norme d’applicazione concernenti
 l’orario di lavoro degli impiegati (norme generali e
 assoggettamento individuale)
 
+SRU e Direzione IAS
+
+sì
+
 R
 
 173.170
 
 4
-
-L
-
-173.300
-
-L
-
-SRU e Direzione IAS
-
-sì
 
 la responsabilità per l’assunzione, la gestione e la firma SRU
 di tutti i rapporti contrattuali di lavoro con il personale di
@@ -5396,6 +5333,10 @@ Area di gestione
 
 no
 
+L
+
+173.300
+
 15
 
 concessione di gratificazioni per anzianità di servizio ai
@@ -5405,6 +5346,15 @@ SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 sì
+
+CdS
+
+CdS
+
+35
+
+172.220
+L
 
 173.300
 
@@ -5512,28 +5462,19 @@ L
 
 17
 
-fissazione della scadenza per il pagamento della 13.ma CdS
-mensilità ai pensionati
-
 DR
 
 no
 
-36
-
-CdS
-
-CdS
-
-172.220
 L
 
 600.100
 
+fissazione della scadenza per il pagamento della 13.ma CdS
+mensilità ai pensionati
 stipulazione, aggiornamento e modifica di contratti di
-locazione
-
 CdS
+locazione
 
 - fino a fr. 30’000: SL
 - fino a fr. 50’000: DR
@@ -5572,6 +5513,9 @@ SL e CSI
 - fino a fr. 100'000: (valore
 d’acquisto) DR
 
+36
+
+172.220
 L
 
 600.100
@@ -5657,15 +5601,20 @@ DR
 
 no
 
-37
-
-172.220
 L
 
 600.100
 
 approvazione di liquidazioni e transazioni con
 compagnie di assicurazione per risarcimento danni
+
+CdS
+
+- fino a fr. 200’000: SRU / Ufficio
+degli stipendi e delle assicurazioni
+- oltre DR
+
+no
 
 L
 
@@ -5684,6 +5633,9 @@ fuoco
 contro gli incendi
 - fino a fr. 50’000: DR
 
+37
+
+172.220
 L
 
 600.100
@@ -5756,6 +5708,8 @@ L
 
 600.100
 
+3
+
 concessione dello svincolo di cauzione per lavori di
 costruzione gestiti dalla Sezione della logistica
 
@@ -5765,30 +5719,11 @@ SL
 
 no
 
-38
-
-3
-
-CdS
-
-- fino a fr. 200’000: SRU / Ufficio
-degli stipendi e delle assicurazioni
-- oltre DR
-
-no
-
-172.220
 L
 
 600.100
 
 3
-
-L
-
-600.100
-
-L
 
 firma di contratti d’appalto e di mandato, di accordi e
 convenzioni in materia di costruzione, manutenzione,
@@ -5801,6 +5736,10 @@ SL
 
 no
 
+L
+
+600.100
+
 33 lett. c e 35 assunzione di impegni finanziari direttamente connessi CdS
 con l’attività dell'Azienda Agraria Cantonale di Mezzana
 (AACM)
@@ -5808,6 +5747,8 @@ con l’attività dell'Azienda Agraria Cantonale di Mezzana
 AACM
 
 no
+
+L
 
 600.100
 
@@ -5835,6 +5776,9 @@ SF
 
 no
 
+38
+
+172.220
 L
 
 721.100
@@ -5981,11 +5925,6 @@ Ufficio dell’ispettorato del lavoro
 
 no
 
-no
-
-39
-
-172.220
 L
 
 842.100
@@ -6064,6 +6003,12 @@ controlling
 
 no
 
+no
+
+39
+
+172.220
+
 Pubblicato nel BU 2000, 167.
 Modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997, 164; BU 1997,
 284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU 1999, 65; BU
@@ -6081,6 +6026,6 @@ BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 47
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
 2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124; BU 2023, 65; BU 2023,
-71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140; BU 2025, 18.
+71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140; BU 2025, 18; BU 2025, 175.
 
 40
