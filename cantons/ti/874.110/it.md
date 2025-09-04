@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "874.110"
 title: "Regolamento della legge per le famiglie"
 lang: "it"
-version: "2024-01-19"
-source: "https://www.lexfind.ch/tolv/234764/it"
+version: "2025-09-05"
+source: "https://www.lexfind.ch/tolv/255484/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21261"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 della legge per le famiglie
 (RLFam)1
-del 20 dicembre 2005 (stato 19 gennaio 2024)
+del 20 dicembre 2005 (stato 5 settembre 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sul sostegno alle attività delle famiglie e di protezione dei minorenni del 15 settembre
@@ -224,8 +224,7 @@ sicurezza secondo le indicazioni dell’Ufficio Svizzero per la prevenzione degl
 2Le installazioni elettriche devono essere conformi alle norme di sicurezza in vigore e con obbligo
 di installare prese salva-vita. È necessario disporre delle protezioni per le porte e le finestre, che
 devono pure essere dotate di vetri di sicurezza.
-3Il nido dell’infanzia deve disporre di una linea telefonica fissa e recapiti per le chiamate
-d’emergenza.
+3Il nido dell’infanzia deve disporre di recapiti per le chiamate d’emergenza.29
 4. Salute e igiene
 Art. 12
 Il nido dell’infanzia deve assicurare il rispetto delle seguenti regole:
@@ -240,17 +239,17 @@ f) disporre di farmacia di pronto soccorso.
 Art. 13
 una formazione terziaria riconosciuta ai sensi dell’art. 4 lett. l) in ambito pedagogico o sociale,
 oppure sanitaria con specializzazione in prima infanzia e disporre di un’esperienza di almeno 2 anni
-maturata negli ultimi 5 anni nel campo educativo, di cui uno nel settore dell’infanzia.29
+maturata negli ultimi 5 anni nel campo educativo, di cui uno nel settore dell’infanzia.30
 2Le formazioni conseguite all’estero devono rispettare quanto previsto dall’elenco di cui all’art. 4 lett.
-l).30
+l).31
 3In considerazione di situazioni particolari e per i micro-nidi, la Divisione può eccezionalmente
-concedere deroghe ai requisiti di cui ai cpv. 1.31
+concedere deroghe ai requisiti di cui ai cpv. 1.32
 6. Personale
 a) Requisiti di base e orario di presenza
 1Tutto il personale deve essere maggiorenne (ad eccezione di stagiaires o altro
 Art. 14
 personale ausiliario), in buono stato di salute e di buona condotta e idoneo ai sensi dell’art. 15
-OAMin.32
+OAMin.33
 2Di regola, il tempo di lavoro a contatto diretto con i bambini non deve essere superiore a 8 ore
 quotidiane. Dalle ore 9:00 alle ore 17:00 devono essere sempre presenti almeno due persone, di
 cui, di regola, almeno una formata. Prima e dopo gli orari summenzionati e in presenza di un numero
@@ -262,12 +261,13 @@ b) Numero
 Art. 15
 arrotondato per eccesso al prossimo numero intero):
 Art. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-Cpv. modificato dal R 17.1.2024; in vigore dal 1.1.2024 - BU 2024, 7.
-30 Cpv. modificato dal R 17.1.2024; in vigore dal 1.1.2024 - BU 2024, 7; precedenti modifiche: BU 2009,
+Cpv. modificato dal R 3.9.2025; in vigore dal 5.9.2025 - BU 2025, 173.
+30 Cpv. modificato dal R 17.1.2024; in vigore dal 1.1.2024 - BU 2024, 7.
+31 Cpv. modificato dal R 17.1.2024; in vigore dal 1.1.2024 - BU 2024, 7; precedenti modifiche: BU 2009,
 163; BU 2022, 300.
-31 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2018,
+32 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2018,
 347.
-32 Cpv. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+33 Cpv. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
 28
 29
 
@@ -281,26 +281,26 @@ Cpv. modificato dal R 17.1.2024; in vigore dal 1.1.2024 - BU 2024, 7.
 –
 1 a 8 per bambini dai 2 ai 3 anni;
 –
-1 a 12 per bambini dai 3 anni compiuti.33
+1 a 12 per bambini dai 3 anni compiuti.34
 2Nel conteggio può essere computato, ogni due unità formate e con una frazione pari a 0,30 unità
 di personale, uno stagiaire o apprendista maggiorenni iscritti ad una scuola riconosciuta, che
-svolgono un periodo di formazione pratica di almeno 5 mesi.34
+svolgono un periodo di formazione pratica di almeno 5 mesi.35
 3Nel conteggio non può essere computato altro personale ausiliario.
 4Il totale delle unità necessario è approssimato al decimale per difetto o per eccesso.
 c) Formazione ed esperienza
 1Oltre al direttore, l’équipe educativa deve disporre di una persona con formazione
 Art. 16
 riconosciuta di livello secondario II professionale in ambito pedagogico o sociale, oppure sanitaria
-con specializzazione in prima infanzia ogni ulteriori tre unità.35
+con specializzazione in prima infanzia ogni ulteriori tre unità.36
 1bisLe formazioni conseguite all’estero devono rispettare quanto previsto dall’elenco di cui all’art. 4
-lett. l).36
+lett. l).37
 2Per i nidi dell’infanzia che effettuano unicamente prestazioni parziali riconosciute (art. 13 cpv. 2),
 la Divisione può concedere delle deroghe rispetto a quanto previsto al cpv. 1.
 3Il personale sprovvisto di formazione specifica deve possedere un’esperienza pratica
 possibilmente nell’ambito della prima infanzia, adeguate capacità educative e la disponibilità a
 seguire appropriati corsi.
 d) Lavori domestici
-Art. 1737 L’esecuzione dei lavori domestici, in particolare la preparazione dei pasti, deve essere
+Art. 1738 L’esecuzione dei lavori domestici, in particolare la preparazione dei pasti, deve essere
 assunta da personale non occupato con i bambini e adeguatamente formato o con comprovata
 esperienza.
 7. Attività quotidiane
@@ -329,17 +329,17 @@ c) recapito telefonico del detentore dell’autorità parentale e di altre perso
 4Se il nido dell’infanzia accetta anche collocamenti occasionali, devono essere adottati tutti gli
 accorgimenti per non disturbare le attività e i ritmi dei bambini che lo frequentano regolarmente.
 9. Aspetti finanziari
-33
+34
 
 Cpv. modificato dal R 14.6.2006; in vigore dal 20.6.2006 - BU 2006, 191.
 
-34 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2009,
+35 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2009,
 
 163.
-35 Cpv. modificato dal R 17.1.2024; in vigore dal 1.1.2024 - BU 2024, 7; precedente modifica: BU 2009,
+36 Cpv. modificato dal R 17.1.2024; in vigore dal 1.1.2024 - BU 2024, 7; precedente modifica: BU 2009,
 163.
-36 Cpv. introdotto dal R 17.1.2024; in vigore dal 1.1.2024 - BU 2024, 7.
-37 Art. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+37 Cpv. introdotto dal R 17.1.2024; in vigore dal 1.1.2024 - BU 2024, 7.
+38 Art. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
 5
 
 874.110
@@ -360,7 +360,7 @@ b) l’informazione sulla struttura, sull’organizzazione e sulle prestazioni e
 c) i fattori e livelli di qualità;
 d) le modalità di interazione dei genitori dell’utente con la struttura e le procedure di reclamo.
 Ia. Requisiti per i micro-nidi
-Art. 21a38 I requisiti di autorizzazione dei nidi dell’infanzia elencati dal presente regolamento (art.
+Art. 21a39 I requisiti di autorizzazione dei nidi dell’infanzia elencati dal presente regolamento (art.
 9-21) valgono anche per i micro-nidi.
 II. Istanza
 1L’istanza di autorizzazione deve contenere tutte le informazioni previste dall’art. 14
@@ -386,7 +386,7 @@ Art. 24
 verificano che le condizioni per il rilascio dell’autorizzazione siano ancora adempiute.
 2I funzionari dell’Ufficio hanno in ogni tempo, durante l’esercizio, accesso ai locali dove si esercita
 un’attività sottoposta a vigilanza così come possono richiedere l’accesso e l’invio di tutta la
-documentazione e di ogni informazione ritenuta necessaria.39
+documentazione e di ogni informazione ritenuta necessaria.40
 3Nell’ambito della vigilanza l’UFaG può sottoporre la struttura a vigilanza speciale ed emanare
 provvedimenti.
 V. Consulenza
@@ -394,18 +394,18 @@ Art. 25
 Su richiesta, alla struttura può essere offerta, nei limiti delle risorse disponibili, la
 consulenza dell’UFaG, direttamente o tramite l’attivazione di Servizi o enti competenti.
 C. Sussidiamento
-I. Requisiti per i nidi dell’infanzia40
+I. Requisiti per i nidi dell’infanzia41
 1Richiamato l’art. 11 cpv. 1 e 2 della legge, possono beneficiare di sussidi i nidi
 Art. 26
-dell’infanzia autorizzati che soddisfano inoltre cumulativamente i seguenti requisiti:41
+dell’infanzia autorizzati che soddisfano inoltre cumulativamente i seguenti requisiti:42
 a) dispongono di almeno 10 posti;
 
 Art. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-40 Nota marginale modificata dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
-41 Frase modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-38
+41 Nota marginale modificata dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
+42 Frase modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
 39
+40
 
 6
 
@@ -420,61 +420,61 @@ e) tengono conto degli interessi e delle esigenze delle famiglie;
 f) presentano la documentazione completa richiesta;
 g) hanno richiesto eventuali contributi previsti dalla legislazione federale in materia;
 h) destinano almeno il 2% del preventivo di spesa riconosciuto alla formazione permanente del
-personale oppure svolgono almeno 12 ore di formazione all’anno per ogni unità autorizzata;42
+personale oppure svolgono almeno 12 ore di formazione all’anno per ogni unità autorizzata;43
 i)
 nel cui organo esecutivo non siedono persone alle dipendenze del nido dell’infanzia e la cui
 composizione così come le competenze strategiche e operative sono conformi alle direttive
-sull’organizzazione e la qualità socioeducativa del nido dell’infanzia;43
+sull’organizzazione e la qualità socioeducativa del nido dell’infanzia;44
 j)
 il cui organo di revisione è composto da persone che non siedono nell’organo esecutivo e sono
 indipendenti, ritenuto l’obbligo di effettuare una revisione limitata ai sensi della legge federale
-sull’abilitazione e la sorveglianza dei revisori del 16 dicembre 2005;44
+sull’abilitazione e la sorveglianza dei revisori del 16 dicembre 2005;45
 k) che è iscritto a registro di commercio, se costituito nella forma dell’associazione;
 l)
 gli enti in cui i rapporti d’impiego sono disciplinati dal diritto pubblico devono rispettare quanto
-stabilito dal Dipartimento per ciò che concerne la retribuzione del personale riconosciuto;45
+stabilito dal Dipartimento per ciò che concerne la retribuzione del personale riconosciuto;46
 m) oltre al Direttore, presentano un rapporto fra personale non formato e personale con formazione
-riconosciuta che rispetta quanto stabilito dal Dipartimento.46
+riconosciuta che rispetta quanto stabilito dal Dipartimento.47
 2Possono inoltre beneficiare di un supplemento di sussidio, il cui ammontare è definito tramite
 direttive del Dipartimento, i nidi dell’infanzia autorizzati che, oltre ai requisiti di cui al cpv. 1
-soddisfano i seguenti requisiti supplementari:47
-a) …;48
+soddisfano i seguenti requisiti supplementari:48
+a) …;49
 b) oltre al Direttore, presentano un rapporto fra personale non formato e personale con formazione
-riconosciuta che rispetta quanto stabilito dal Dipartimento;49
+riconosciuta che rispetta quanto stabilito dal Dipartimento;50
 c) prevedono rette differenziate e proporzionali in base al reddito del/i genitore/i il cui calcolo
 comporta un onere amministrativo supplementare;
 d) fanno riferimento per la gestione complessiva ad almeno altre due forme di attività di
 accoglienza complementari alle famiglie e alla scuola riconosciute gestite dallo stesso ente o
 dispongono di almeno 60 posti;
-e) …;50
-f) adeguano le rette unicamente in funzione dell’evoluzione dei prezzi al consumo.51
+e) …;51
+f) adeguano le rette unicamente in funzione dell’evoluzione dei prezzi al consumo.52
 3L’UFaG, in considerazione di esigenze e situazioni particolari, può eccezionalmente concedere
-deroghe ai requisiti di cui al cpv. 1 lett. b) e h) e al cpv. 2 lett. f.52
+deroghe ai requisiti di cui al cpv. 1 lett. b) e h) e al cpv. 2 lett. f.53
 Ia. Requisiti per i micro-nidi
-Art. 26a53 1Richiamato l’art. 11 cpv. 1 e 2 della legge possono beneficiare di sussidi per l’esercizio
-i micro-nidi autorizzati che soddisfano inoltre cumulativamente i seguenti requisiti:54
+Art. 26a54 1Richiamato l’art. 11 cpv. 1 e 2 della legge possono beneficiare di sussidi per l’esercizio
+i micro-nidi autorizzati che soddisfano inoltre cumulativamente i seguenti requisiti:55
 a) assicurano un’apertura regolare di almeno 220 giorni all’anno e di almeno 8 ore continuate al
 giorno;
 b) offrono un servizio di refezione di qualità;
 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2009,
 163.
-43 Lett. modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
 44 Lett. modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-45 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+45 Lett. modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
 46 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-47 Frase modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-48 Lett. abrogata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
+47 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+48 Frase modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
+49 Lett. abrogata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
 334.
-49 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-50 Lett. abrogata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
+50 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+51 Lett. abrogata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
 334.
-51 Cpv. modificato dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347; precedente modifica: BU 2017,
-192.
 52 Cpv. modificato dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347; precedente modifica: BU 2017,
 192.
-53 Art. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
-54 Frase modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-42
+53 Cpv. modificato dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347; precedente modifica: BU 2017,
+192.
+54 Art. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
+55 Frase modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
+43
 
 7
 
@@ -490,35 +490,35 @@ tengono conto degli interessi e delle esigenze delle famiglie;
 presentano la documentazione completa richiesta;
 hanno richiesto eventuali contributi previsti dalla legislazione federale in materia;
 destinano almeno il 2% del preventivo di spesa riconosciuto alla formazione permanente del
-personale oppure svolgono almeno 12 ore di formazione all’anno per ogni unità autorizzata;55
+personale oppure svolgono almeno 12 ore di formazione all’anno per ogni unità autorizzata;56
 h) nel cui organo esecutivo non siedono persone alle dipendenze del micro-nido e la cui
 composizione così come le competenze strategiche e operative sono conformi alle direttive
-sull’organizzazione e la qualità socioeducativa del micro-nido;56
+sull’organizzazione e la qualità socioeducativa del micro-nido;57
 i)
 il cui organo di revisione è composto da persone che non siedono nell’organo esecutivo e sono
 indipendenti, ritenuto l’obbligo di effettuare una revisione limitata ai sensi della legge federale
-sull’abilitazione e la sorveglianza dei revisori del 16 dicembre 2005;57
+sull’abilitazione e la sorveglianza dei revisori del 16 dicembre 2005;58
 j)
 sono iscritti al registro di commercio, se costituiti nella forma dell’associazione;
 k) gli enti in cui i rapporti d’impiego sono disciplinati dal diritto pubblico devono rispettare quanto
-stabilito dal Dipartimento per ciò che concerne la retribuzione del personale riconosciuto;58
+stabilito dal Dipartimento per ciò che concerne la retribuzione del personale riconosciuto;59
 l)
 oltre al Direttore, presentano un rapporto fra personale non formato e personale con formazione
-riconosciuta che rispetta quanto stabilito dal Dipartimento.59
+riconosciuta che rispetta quanto stabilito dal Dipartimento.60
 2L’UFaG, in considerazione di esigenze e situazioni particolari, può eccezionalmente concedere
 deroghe ai requisiti di cui al cpv. 1 lett. a) e g).
 3Possono inoltre beneficiare di un supplemento di sussidio, il cui ammontare è definito tramite
 direttive del Dipartimento, i micro-nidi autorizzati che, oltre ai requisiti di cui al cpv. 1, soddisfano i
-seguenti requisiti supplementari:60
-a) …;61
+seguenti requisiti supplementari:61
+a) …;62
 b) oltre al Direttore, presentano un rapporto fra personale non formato e personale con formazione
-riconosciuta che rispetta quanto stabilito dal Dipartimento;62
+riconosciuta che rispetta quanto stabilito dal Dipartimento;63
 c) prevedono rette differenziate e proporzionali in base al reddito del/i genitore/i il cui calcolo
 comporta un onere amministrativo supplementare;
 d) fanno riferimento per la gestione complessiva ad almeno altre due forme di attività di
 accoglienza complementari alle famiglie e alla scuola riconosciute gestite dallo stesso ente o
 dispongono di almeno 60 posti;
-e) …;63
+e) …;64
 f) adeguano le rette unicamente in funzione dell’evoluzione dei prezzi al consumo.
 4L’UFaG, in considerazione di esigenze e situazioni particolari, può eccezionalmente concedere
 deroghe ai requisiti di cui al cpv. 3 lett. b) e f).
@@ -538,17 +538,17 @@ g) copia del regolamento e del contratto tipo ente/famiglia.
 2Entro il 31 marzo di ogni anno vanno presentati all’UFaG i seguenti documenti di consuntivo:
 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2009,
 163.
-56 Lett. modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
 57 Lett. modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-58 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+58 Lett. modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
 59 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-60 Frase modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-61 Lett. abrogata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
+60 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+61 Frase modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
+62 Lett. abrogata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
 334.
-62 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-63 Lett. abrogata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
+63 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+64 Lett. abrogata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
 334.
-55
+56
 
 8
 
@@ -563,86 +563,88 @@ elenco del personale con la retribuzione pagata durante l’anno, il bilancio, i
 esercizio.
 3L’UFaG stabilisce le modalità di presentazione dei documenti di preventivo e di consuntivo.
 2. Determinazione del sussidio
-Art. 2864 1Il contributo dello Stato è stabilito a preventivo in base alle giornate di presenza
-determinanti moltiplicate per il contributo fisso giornaliero.
+Art. 2865 1Il contributo dello Stato è concesso unicamente per i posti che rispondono ai bisogni
+esistenti ai sensi dell’art. 3 cpv. 1 LFam; tale contributo è stabilito a preventivo in base alle giornate
+di presenza determinanti moltiplicate per il contributo fisso giornaliero.66
 2Le giornate di presenza determinanti si ottengono moltiplicando le giornate di esercizio (totale
 massimo dei posti riconosciuti al fine della determinazione del sussidio moltiplicato per i giorni di
-apertura) con un tasso di occupazione stabilito annualmente dal Dipartimento.65
+apertura) con un tasso di occupazione stabilito annualmente dal Dipartimento.67
 3Il contributo fisso giornaliero è calcolato dividendo per le giornate di presenza determinanti i costi
 complessivi riconosciuti moltiplicati per l’aliquota (al massimo 2/3), dedotta una parte dell’eventuale
 partecipazione comunale ai costi di esercizio ai sensi dell’art. 30 cpv. 3 della legge computati
-nell’ultimo anno contabile consolidato.66
+nell’ultimo anno contabile consolidato.68
 4Il sussidiamento cantonale e comunale dei nidi dell’infanzia non deve superare l’80% delle spese
 riconosciute di formazione, di aggiornamento e di supervisione, di materiale didattico e dei salari e
-degli oneri sociali del personale riconosciuto.67
+degli oneri sociali del personale riconosciuto.69
 5I costi massimi riconosciuti relativi all’onere finanziario (retta) a carico dei genitori, alla percentuale
 di contributo alle famiglie sulla retta, alle spese di formazione, di aggiornamento e di supervisione,
 del materiale didattico e ai salari del personale riconosciuto nonché agli oneri sociali sono stabiliti
-tramite direttive del Dipartimento.68
+tramite direttive del Dipartimento.70
 3. Versamento
-Art. 28a69 1Il sussidio versato a consuntivo corrisponde alle giornate di presenza effettive
+Art. 28a71 1Il sussidio versato a consuntivo corrisponde alle giornate di presenza effettive
 moltiplicate per il contributo fisso giornaliero, ritenuto che non può superare il contributo stabilito a
 preventivo.
 2La giornata di presenza effettiva è computata a partire da un’occupazione minima di quattro ore;
 un posto può produrre al massimo una giornata di presenza.
 3L’UFaG può versare un adeguato acconto del sussidio.
 4. Adeguamento per fattori straordinari e imprevedibili
-Art. 2970 Nel caso in cui si verifichino eventi straordinari e imprevedibili (epidemie, catastrofi ecc.)
+Art. 2972 Nel caso in cui si verifichino eventi straordinari e imprevedibili (epidemie, catastrofi ecc.)
 il contributo cantonale versato a consuntivo può essere calcolato in modo differente secondo quanto
 stabilito tramite direttive del Dipartimento allo scopo di offrire un finanziamento maggiore tramite il
 computo parziale o totale delle giornate di presenza contrattualizzate e non solo effettive e tramite
 un eventuale maggiore sussidiamento sulla base del risultato d’esercizio.
 III. Contributi alle famiglie
 1. Contributo universale per le famiglie
-Art. 29a71 1Un contributo universale volto a contenere l’onere finanziario (retta) a carico dei genitori
-per l’affidamento del figlio è concesso a tutti i genitori che affidano il figlio, durante l’esercizio di
-un’attività lucrativa oppure durante l’assolvimento di una formazione o per scopi di carattere sociale
-riconosciuti dall’UFaG, ad un nido dell’infanzia che adempie i requisiti di sussidiamento.
+Art. 29a73 1Per i posti che rispondono ai bisogni esistenti ai sensi dell’art. 3 cpv. 1 LFam è concesso
+un contributo universale, volto a contenere l’onere finanziario (retta) a carico dei genitori che affidano
+il figlio durante l’esercizio di un’attività lucrativa oppure durante l’assolvimento di una formazione o
 
-Art. modificato dal R 5.7.2017; in vigore dal 1.7.2017 - BU 2017, 192; precedenti modifiche: BU 2006,
+65 Art. modificato dal R 5.7.2017; in vigore dal 1.7.2017 - BU 2017, 192; precedenti modifiche: BU 2006,
 191; BU 2009, 163.
-65 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
+66 Cpv. modificato dal R 3.9.2025; in vigore dal 5.9.2025 - BU 2025, 173.
+67 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
 334.
-66 Cpv. modificato dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
-67 Cpv. modificato dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-68 Cpv. modificato dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334; precedente modifica: BU 2018,
+68 Cpv. modificato dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
+69 Cpv. modificato dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
+70 Cpv. modificato dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334; precedente modifica: BU 2018,
 347.
-69 Art. introdotto dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225.
-70 Art. modificato dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225; precedente modifica: BU 2009,
+71 Art. introdotto dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225.
+72 Art. modificato dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225; precedente modifica: BU 2009,
 163.
-71 Art. modificato dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347; precedente modifica: BU 2017,
+73 Art. modificato dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347; precedente modifica: BU 2017,
 192.
-64
 
 9
 
 874.110
+per scopi di carattere sociale riconosciuti dall’UFaG, a un nido dell’infanzia che adempie i requisiti
+di sussidiamento.74
 2L’importo di tale contributo è definito tramite direttive del Dipartimento; nel calcolo della retta il nido
 non può inglobare oneri supplementari da conteggiare separatamente (spese per i pasti, spese per
 il trasporto ecc.).
 3Il contributo è dedotto dall’ammontare della retta a carico dei genitori ed è rimborsato al nido
-dell’infanzia. L’UFaG può versare adeguati acconti.72
-
+dell’infanzia. L’UFaG può versare adeguati acconti.75
 2. Contributo per i beneficiari di riduzioni dei premi nell’assicurazione obbligatoria delle cure
 medico-sanitarie
-Art. 29b73 1Un contributo volto a contenere l’onere finanziario (retta) a carico dei genitori per
-l’affidamento del figlio, durante l’esercizio di una attività lucrativa oppure durante l’assolvimento di
-una formazione o per scopi di carattere sociale riconosciuti dall’UFaG, ad un nido dell’infanzia che
-adempie i requisiti di sussidiamento è concesso all’unità di riferimento del minore che beneficia di
-riduzioni dei premi nell’assicurazione obbligatoria delle cure medico-sanitarie secondo la legge di
-applicazione della legge federale sull’assicurazione malattie del 26 giugno 1997 (LCAMal).
+Art. 29b76 1Per i posti che rispondono ai bisogni esistenti ai sensi dell’art. 3 cpv. 1 LFam è concesso
+un contributo, volto a contenere l’onere finanziario (retta) a carico dei genitori che affidano il figlio
+durante l’esercizio di un’attività lucrativa oppure durante l’assolvimento di una formazione o per
+scopi di carattere sociale riconosciuti dall’UFaG, a un nido dell’infanzia che adempie i requisiti di
+sussidiamento all’unità di riferimento del minore che beneficia di riduzioni dei premi
+nell’assicurazione obbligatoria delle cure medico-sanitarie secondo la legge di applicazione della
+legge federale sull’assicurazione malattie del 26 giugno 1997 (LCAMal).77
 2L’importo di tale contributo, che ammonta al massimo al 33% della retta dedotto il contributo
 universale di cui all’art. 29a, è definito tramite direttive del Dipartimento; nel calcolo della retta il nido
 non può inglobare oneri supplementari da conteggiare separatamente (spese per i pasti, spese per
 il trasporto ecc.).
 3Il contributo è dedotto dall’ammontare della retta a carico dei genitori ed è rimborsato al nido
-dell’infanzia. L’UFaG può versare adeguati acconti.74
+dell’infanzia. L’UFaG può versare adeguati acconti.78
 3. Contributo per i beneficiari di assegni di prima infanzia
-Art. 29c75 1Un contributo volto a contenere l’onere finanziario (retta) a carico dei genitori per
-l’affidamento del figlio, durante l’esercizio di un’attività lucrativa oppure durante l’assolvimento di
-una formazione o per scopi di carattere sociale riconosciuti dall’UFaG, ad un nido dell’infanzia che
-adempie i requisiti di sussidiamento è concesso all’unità di riferimento del minore che beneficia di
-un assegno di prima infanzia.
+Art. 29c79 1Per i posti che rispondono ai bisogni esistenti ai sensi dell’art. 3 cpv. 1 LFam è concesso
+un contributo, volto a contenere l’onere finanziario (retta) a carico dei genitori che affidano il figlio
+durante l’esercizio di un’attività lucrativa oppure durante l’assolvimento di una formazione o per
+scopi di carattere sociale riconosciuti dall’UFaG, a un nido dell’infanzia che adempie i requisiti di
+sussidiamento all’unità di riferimento del minore che beneficia di un assegno di prima infanzia.80
 2Tale contributo è concesso al più tardi fino alla fine del mese di agosto dell’anno in cui il bambino
 può accedere alla scuola dell’infanzia, conformemente alla legge sulla scuola dell’infanzia e sulla
 scuola elementare del 7 febbraio 1996, salvo nei casi in cui è comprovato tramite dichiarazione del
@@ -652,43 +654,51 @@ finanziario (retta) che rimane a carico dei genitori dopo aver percepito i contr
 e 29b; nel calcolo della retta il nido non può inglobare oneri supplementari da conteggiare
 separatamente (spese per i pasti, spese per il trasporto ecc.).
 4Il contributo è dedotto dall’ammontare della retta a carico dei genitori ed è rimborsato al nido
-dell’infanzia. L’UFaG può versare adeguati acconti.76
+dell’infanzia. L’UFaG può versare adeguati acconti.81
 4. Micro-nidi
-Art. 29d77 I contributi di cui agli art. 29a-29c sono concessi alle medesime condizioni anche ai
+Art. 29d82 I contributi di cui agli art. 29a-29c sono concessi alle medesime condizioni anche ai
 genitori che affidano il figlio ad un micro-nido.
-IV. Sussidi per l’acquisto di arredamento e attrezzature78
+IV. Sussidi per l’acquisto di arredamento e attrezzature83
 Art. 30
 L’istanza per ottenere i sussidi deve essere presentata prima dell’acquisto delle
 attrezzature e dell’arredamento e deve contenere i seguenti documenti in due copie:
 a) una relazione sulla necessità dell’acquisto previsto;
-b) una relazione tecnica sulle attrezzature e sull’arredamento richiesti, corredata dei piani 1:50 dei
-locali che si intendono arredare con la collocazione delle attrezzature;
-c) il preventivo di spesa;
-d) il piano di finanziamento.
-2. Famiglie diurne
 
+Cpv. modificato dal R 3.9.2025; in vigore dal 5.9.2025 - BU 2025, 173.
 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-Art. introdotto dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347.
-74 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-75 Art. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
-76 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-77 Art. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
-78 Nota marginale modificata dal R 5.7.2017; in vigore dal 1.7.2017 - BU 2017, 192.
-72
-73
+76 Art. introdotto dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347.
+77 Cpv. modificato dal R 3.9.2025; in vigore dal 5.9.2025 - BU 2025, 173.
+78 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+79 Art. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
+80 Cpv. modificato dal R 3.9.2025; in vigore dal 5.9.2025 - BU 2025, 173.
+81 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+82 Art. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
+83 Nota marginale modificata dal R 5.7.2017; in vigore dal 1.7.2017 - BU 2017, 192.
+74
+75
 
 10
 
 874.110
+b)
+c)
+d)
+
+una relazione tecnica sulle attrezzature e sull’arredamento richiesti, corredata dei piani 1:50 dei
+locali che si intendono arredare con la collocazione delle attrezzature;
+il preventivo di spesa;
+il piano di finanziamento.
+2. Famiglie diurne
+
 A. Definizione
-Art. 3179 1È considerata famiglia diurna ai sensi delle seguenti disposizioni la persona, coppia o
+Art. 3184 1È considerata famiglia diurna ai sensi delle seguenti disposizioni la persona, coppia o
 famiglia che si offre per accogliere regolarmente nella propria economia domestica, durante la
 giornata e dietro compenso, non più di 5 minorenni, di regola di meno di 12 anni,
 contemporaneamente.
 2In considerazione di situazioni particolari l’UAP può eccezionalmente concedere deroghe a quanto
 previsto al cpv. 1.
 B. Annuncio
-Art. 3280 La famiglia diurna che si offre regolarmente per almeno 15 ore settimanali deve
+Art. 3285 La famiglia diurna che si offre regolarmente per almeno 15 ore settimanali deve
 annunciarsi preventivamente all’UAP.
 C. Impedimenti all’accoglimento diurno
 1Chi soggiace all’obbligo di annuncio deve soddisfare cumulativamente i seguenti
@@ -712,7 +722,7 @@ essere disponibili a partecipare a momenti di formazione;
 k) offrire delle attività quotidiane rispettose di quanto stabilito all’art. 18.
 2L’adempimento dei presupposti di cui al cpv. 1 va autocertificato al momento dell’annuncio.
 D. Vigilanza
-Art. 3481 1L’UAP esercita la vigilanza sugli affidamenti diurni ed è l’autorità competente ai sensi
+Art. 3486 1L’UAP esercita la vigilanza sugli affidamenti diurni ed è l’autorità competente ai sensi
 dell’art. 12 OAMin.
 2L’annuncio come famiglia diurna ai sensi dell’art. 32 del presente regolamento può essere fatto a
 enti privati riconosciuti ai fini del sussidiamento; la verifica dell’autocertificazione di cui all’art. 33
@@ -721,11 +731,22 @@ combinati possono essere delegati ad enti privati riconosciuti ai fini del sussi
 3Se nel corso delle visite di cui al capoverso 2 gli enti riscontrano deficienze o difficoltà essi sono
 tenuti a segnalarle tempestivamente all’UAP.
 E. Consulenza
-Art. 3582 Su richiesta, alla famiglia diurna e agli enti di cui all’art. 34 cpv. 2 e 3 del presente
+Art. 3587 Su richiesta, alla famiglia diurna e agli enti di cui all’art. 34 cpv. 2 e 3 del presente
 regolamento può essere offerta la consulenza dell’UAP, direttamente o tramite l’attivazione di servizi
 o enti competenti.
 F. Sussidiamento
 I. Requisiti
+
+Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+86 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+87 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+84
+85
+
+11
+
+874.110
 1Richiamati i requisiti di cui all’art. 11 cpv. 3 della legge possono beneficiare di sussidi
 Art. 36
 per l’erogazione dei salari versati alle famiglie diurne affiliate gli enti preposti all’organizzazione di
@@ -734,17 +755,6 @@ a) dispongono di personale con adeguata formazione nel campo sociale o pedagogic
 comprovata esperienza professionale specifica;
 b) assicurano un’adeguata risposta ai bisogni espressi dalle famiglie su scala cantonale o
 regionale.
-
-Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-81 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-82 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-79
-80
-
-11
-
-874.110
 2Possono inoltre beneficiare di un supplemento di sussidio, il cui ammontare è definito tramite
 direttive del Dipartimento, gli enti riconosciuti preposti all’organizzazione di tali attività che
 soddisfano i seguenti requisiti supplementari:
@@ -755,9 +765,9 @@ genitori a intervalli regolari;
 c) garantiscono la formazione di base e la formazione continua delle famiglie diurne;
 d) prevedono rette differenziate e proporzionali in base al reddito del/i genitore/i il cui calcolo
 comporta un onere amministrativo supplementare;
-e) adeguano le rette unicamente in funzione dell’evoluzione dei prezzi al consumo.83
+e) adeguano le rette unicamente in funzione dell’evoluzione dei prezzi al consumo.88
 3L’UFaG, in considerazione di esigenze e situazioni particolari, può eccezionalmente concedere
-deroghe al requisito di cui al cpv. 2 lett. e).84
+deroghe al requisito di cui al cpv. 2 lett. e).89
 
 II. Istanza
 1L’istanza di sussidiamento per l’anno successivo deve essere presentata ogni anno
@@ -781,38 +791,36 @@ III. Determinazione del sussidio
 Art. 38
 preventivate moltiplicate per il contributo fisso orario.
 2Il contributo fisso orario è calcolato dividendo per le ore annue di accoglienza pianificate i costi
-complessivi riconosciuti, moltiplicati per l’aliquota (al massimo 2/3).85
+complessivi riconosciuti, moltiplicati per l’aliquota (al massimo 2/3).90
 3I costi massimi riconosciuti relativi all’onere finanziario (retta) a carico dei genitori, alla percentuale
 di contributo alle famiglie sulla retta, ai salari delle famiglie diurne nonché agli oneri sociali sono
-stabiliti tramite direttive del Dipartimento.86
+stabiliti tramite direttive del Dipartimento.91
 IV. Versamento
-Art. 38a87 1Il sussidio versato a consuntivo corrisponde alle ore effettive di accoglienza moltiplicate
+Art. 38a92 1Il sussidio versato a consuntivo corrisponde alle ore effettive di accoglienza moltiplicate
 per il contributo fisso orario, ritenuto che non può superare il contributo stabilito a preventivo.
 2L’UFaG può versare un adeguato acconto del sussidio.
 V. Adeguamento per fattori straordinari e imprevedibili
-Art. 3988 Nel caso in cui si verifichino eventi straordinari e imprevedibili (epidemie, catastrofi ecc.)
-il contributo cantonale versato a consuntivo può essere calcolato in modo differente secondo quanto
-stabilito tramite direttive del Dipartimento allo scopo di offrire un finanziamento maggiore tramite il
-computo parziale o totale delle ore di accoglienza contrattualizzate e non solo effettive e tramite un
-eventuale maggiore sussidiamento sulla base del risultato d’esercizio.
-
 Cpv. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
 Cpv. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
-85 Cpv. modificato dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347; precedente modifica: BU 2017,
+90 Cpv. modificato dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347; precedente modifica: BU 2017,
 192.
-86 Cpv. modificato dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347; precedente modifica: BU 2017,
+91 Cpv. modificato dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347; precedente modifica: BU 2017,
 192.
-87 Art. introdotto dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225.
-88 Art. modificato dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225.
-83
-84
+92 Art. introdotto dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225.
+88
+89
 
 12
 
 874.110
+Art. 3993 Nel caso in cui si verifichino eventi straordinari e imprevedibili (epidemie, catastrofi ecc.)
+il contributo cantonale versato a consuntivo può essere calcolato in modo differente secondo quanto
+stabilito tramite direttive del Dipartimento allo scopo di offrire un finanziamento maggiore tramite il
+computo parziale o totale delle ore di accoglienza contrattualizzate e non solo effettive e tramite un
+eventuale maggiore sussidiamento sulla base del risultato d’esercizio.
 VI. Contributi alle famiglie
-1. Contributo universale per le famiglie89
-Art. 39a90 1Un contributo universale volto a contenere l’onere finanziario (retta) a carico dei genitori
+1. Contributo universale per le famiglie94
+Art. 39a95 1Un contributo universale volto a contenere l’onere finanziario (retta) a carico dei genitori
 per l’affidamento del figlio è concesso a tutti i genitori che affidano il figlio, durante l’esercizio di
 un’attività lucrativa oppure durante l’assolvimento di una formazione o per scopi di carattere sociale
 riconosciuti dall’UFaG, ad una famiglia diurna che adempie i requisiti di sussidiamento.
@@ -820,10 +828,10 @@ riconosciuti dall’UFaG, ad una famiglia diurna che adempie i requisiti di suss
 si possono inglobare oneri supplementari da conteggiare separatamente (spese per i pasti, spese
 per il trasporto ecc.).
 3Il contributo è dedotto dall’ammontare della retta a carico dei genitori ed è rimborsato all’ente
-preposto all’organizzazione del servizio. L’UFaG può versare adeguati acconti.91
+preposto all’organizzazione del servizio. L’UFaG può versare adeguati acconti.96
 2. Contributo per i beneficiari di riduzioni dei premi nell’assicurazione obbligatoria delle cure
 medico-sanitarie
-Art. 39b92 1Un contributo volto a contenere l’onere finanziario (retta) a carico dei genitori per
+Art. 39b97 1Un contributo volto a contenere l’onere finanziario (retta) a carico dei genitori per
 l’affidamento del figlio, durante l’esercizio di un’attività lucrativa oppure durante l’assolvimento di
 una formazione o per scopi di carattere sociale riconosciuti dall’UFaG ad una famiglia diurna che
 adempie i requisiti di sussidiamento è concesso all’unità di riferimento del minore che beneficia di
@@ -834,9 +842,9 @@ universale di cui all’art. 39a, è definito tramite direttive del Dipartimento
 si possono inglobare oneri supplementari da conteggiare separatamente (spese per i pasti, spese
 per il trasporto ecc.).
 3Il contributo è dedotto dall’ammontare della retta a carico dei genitori ed è rimborsato all’ente
-preposto all’organizzazione del servizio. L’UFaG può versare adeguati acconti.93
+preposto all’organizzazione del servizio. L’UFaG può versare adeguati acconti.98
 3. Contributo per i beneficiari di assegni di prima infanzia
-Art. 39c94 1Un contributo volto a contenere l’onere finanziario (retta) a carico dei genitori per
+Art. 39c99 1Un contributo volto a contenere l’onere finanziario (retta) a carico dei genitori per
 l’affidamento del figlio, durante l’esercizio di un’attività lucrativa oppure durante l’assolvimento di
 una formazione o per scopi di carattere sociale riconosciuti dall’UFaG ad una famiglia diurna che
 adempie i requisiti di sussidiamento è concesso all’unità di riferimento del minore che beneficia di
@@ -850,32 +858,32 @@ finanziario (retta) che rimane a carico dei genitori dopo aver percepito i contr
 e 39b; nel calcolo della retta non si possono inglobare oneri supplementari da conteggiare
 separatamente (spese per i pasti, spese per il trasporto ecc.).
 4Il contributo è dedotto dall’ammontare della retta a carico dei genitori ed è rimborsato all’ente
-preposto all’organizzazione del servizio. L’UFaG può versare adeguati acconti.95
+preposto all’organizzazione del servizio. L’UFaG può versare adeguati acconti.100
 3. Centri che organizzano attività extrascolastiche
-A. Autorizzazione
-I. Obbligo
-Art. 40
-Soggiacciono all’obbligo di autorizzazione le strutture che organizzano attività
-extrascolastiche con un’apertura regolare di almeno 15 ore settimanali per almeno 220 giorni
-nell’arco di un anno.96
+Art. modificato dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225.
 Nota marginale modificata dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225.
-Art. modificato dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347; precedente modifica: BU 2017,
+95 Art. modificato dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347; precedente modifica: BU 2017,
 192.
-91 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-92 Art. introdotto dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347.
-93 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-94 Art. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
-95 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-96 Art. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-89
-90
+96 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+97 Art. introdotto dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347.
+98 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+99 Art. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
+100 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+93
+94
 
 13
 
 874.110
 
+A. Autorizzazione
+I. Obbligo
+Art. 40
+Soggiacciono all’obbligo di autorizzazione le strutture che organizzano attività
+extrascolastiche con un’apertura regolare di almeno 15 ore settimanali per almeno 220 giorni
+nell’arco di un anno.101
 II. Requisiti
-1L’autorizzazione è concessa alle strutture che:97
+1L’autorizzazione è concessa alle strutture che:102
 Art. 41
 a) dispongono di spazi e materiale didattico differenziati e adeguati all’età e al numero dei
 minorenni e al tipo di attività offerta;
@@ -884,15 +892,15 @@ materia edilizia;
 c) rispettano le condizioni igieniche di cui all’art. 12, fatta eccezione della lettera c);
 d) dispongono di un responsabile con un’adeguata formazione riconosciuta ai sensi dell’art. 4 lett.
 l) in campo sociale o pedagogico (incluso l’insegnamento). Le formazioni conseguite all’estero
-devono rispettare quanto previsto dall’elenco di cui all’art. 4 lett. l);98
+devono rispettare quanto previsto dall’elenco di cui all’art. 4 lett. l);103
 e) dispongono di personale maggiorenne (ad eccezione di stagiaires o altro personale ausiliario),
 in buono stato di salute e di buona condotta, disponibile a partecipare a momenti di formazione;
 f) dispongono di almeno un’unità di personale educativo ogni 15 bambini accolti
-contemporaneamente e di una persona disponibile immediatamente in caso di emergenza;99
+contemporaneamente e di una persona disponibile immediatamente in caso di emergenza;104
 g) sono organizzati in modo tale che l’esecuzione dei lavori domestici, in particolare la
 preparazione dei pasti, deve essere assunta da personale non occupato con i bambini e
-adeguatamente formato o con comprovata esperienza;100
-h) dispongono di una linea telefonica fissa e recapiti per le chiamate d’emergenza;
+adeguatamente formato o con comprovata esperienza;105
+h) dispongono di recapiti per le chiamate d’emergenza;106
 i)
 hanno una base economica sicura, che va certificata mettendo a disposizione dell’UFaG,
 all’atto della domanda di autorizzazione, tutti i dati necessari;
@@ -901,7 +909,7 @@ dispongono di un’adeguata copertura assicurativa di responsabilità civile per
 dai bambini e dal personale;
 k) dispongono di una carta dei servizi ai sensi dell’art. 21.
 2In considerazione di situazioni particolari, la Divisione può eccezionalmente concedere deroghe al
-requisito di cui al cpv. 1 lett. d).101
+requisito di cui al cpv. 1 lett. d).107
 III. Istanza
 1L’istanza di autorizzazione deve contenere tutte le informazioni previste dall’art. 14
 Art. 42
@@ -920,33 +928,35 @@ per il suo rilascio non sono più soddisfatti e nei casi previsti dall’art. 20
 4Il responsabile è tenuto a comunicare immediatamente all’UFaG ogni cambiamento inerente ai
 requisiti di autorizzazione.
 V. Vigilanza
+Art. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+Frase modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+103 Lett. modificata dal R 17.1.2024; in vigore dal 1.1.2024 - BU 2024, 7; precedente modifica: BU 2022,
+300.
+104 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2024 - BU 2022, 300; precedente modifica: BU
+2009, 163.
+105 Lett. modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+106 Lett. modificata dal R 3.9.2025; in vigore dal 5.9.2025 - BU 2025, 173.
+107 Cpv. introdotto dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+101
+102
+
+14
+
+874.110
 1I rappresentanti dell’UFaG visitano la struttura almeno una volta ogni due anni e
 Art. 44
 verificano che le condizioni per il rilascio dell’autorizzazione siano ancora adempiute.
 2I funzionari dell’Ufficio hanno in ogni tempo, durante l’esercizio, accesso ai locali dove si esercita
 un’attività sottoposta a vigilanza così come possono richiedere l’accesso e l’invio di tutta la
-documentazione e di ogni informazione ritenuta necessaria.102
+documentazione e di ogni informazione ritenuta necessaria.108
 3Nell’ambito della vigilanza l’UFaG può sottoporre la struttura a vigilanza speciale ed emanare
 provvedimenti.
-Frase modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-Lett. modificata dal R 17.1.2024; in vigore dal 1.1.2024 - BU 2024, 7; precedente modifica: BU 2022,
-300.
-99 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2024 - BU 2022, 300; precedente modifica: BU 2009,
-163.
-100 Lett. modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-101 Cpv. introdotto dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-102 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-97
-98
 
-14
-
-874.110
 B. Sussidiamento
 I. Requisiti
 1Richiamato l’art. 11 cpv. 1 e 2 della legge possono beneficiare di sussidi per l’esercizio
 Art. 45
-i Centri retti da enti pubblici o privati che soddisfano cumulativamente i seguenti requisiti:103
+i Centri retti da enti pubblici o privati che soddisfano cumulativamente i seguenti requisiti:109
 a) sono autorizzati;
 b) dimostrano di organizzare delle attività extrascolastiche rivolte a minorenni in età della scuola
 dell’obbligo;
@@ -959,62 +969,60 @@ f) presentano un piano di finanziamento di almeno tre anni e una situazione fina
 g) tengono conto degli interessi e delle esigenze delle famiglie;
 h) hanno richiesto eventuali contributi previsti dalla legislazione federale in materia;
 i)
-presentano la documentazione completa richiesta dall’UFaG;104
+presentano la documentazione completa richiesta dall’UFaG;110
 j)
 nel cui organo esecutivo non siedono persone alle dipendenze del centro e la cui composizione
 così come le competenze strategiche e operative sono conformi alle direttive
 sull’organizzazione e la qualità socioeducativa dei centri che organizzano attività
-extrascolastiche;105
+extrascolastiche;111
 k) il cui organo di revisione è composto da persone che non siedono nell’organo esecutivo e sono
 indipendenti, ritenuto l’obbligo di effettuare una revisione limitata ai sensi della legge federale
-sull’abilitazione e la sorveglianza dei revisori del 16 dicembre 2005;106
+sull’abilitazione e la sorveglianza dei revisori del 16 dicembre 2005;112
 l)
 gli enti in cui i rapporti d’impiego sono disciplinati dal diritto pubblico devono rispettare quanto
-stabilito dal Dipartimento per ciò che concerne la retribuzione del personale riconosciuto;107
+stabilito dal Dipartimento per ciò che concerne la retribuzione del personale riconosciuto;113
 m) l’équipe educativa presenta un rapporto fra personale non formato e personale con formazione
-riconosciuta che rispetta quanto stabilito dal Dipartimento;108
+riconosciuta che rispetta quanto stabilito dal Dipartimento;114
 n) destinano almeno il 2% del preventivo di spesa riconosciuto alla formazione permanente del
 personale oppure svolgono almeno 12 ore di formazione all’anno per ogni unità di lavoro
-sussidiata;109
-o) sono iscritti al registro di commercio, se costituiti nella forma dell’associazione.110
+sussidiata;115
+o) sono iscritti al registro di commercio, se costituiti nella forma dell’associazione.116
 2Possono inoltre beneficiare di un supplemento di sussidio, il cui ammontare è definito tramite
 direttive del Dipartimento, i centri che organizzano attività extrascolastiche autorizzati che, oltre ai
-requisiti di cui al cpv. 1, soddisfano i seguenti requisiti supplementari:111
-a) …;112
+requisiti di cui al cpv. 1, soddisfano i seguenti requisiti supplementari:117
+a) …;118
 b) l’équipe educativa presenta un rapporto fra personale non formato e personale con formazione
-riconosciuta che rispetta quanto stabilito dal Dipartimento;113
+riconosciuta che rispetta quanto stabilito dal Dipartimento;119
 c) prevedono rette differenziate e proporzionali in base al reddito del/i genitore/i il cui calcolo
 comporta un onere amministrativo supplementare;
-d) fanno riferimento per la gestione complessiva ad almeno altre due forme di attività di
-accoglienza complementari alle famiglie e alla scuola riconosciute gestite dallo stesso ente o
-dispongono di almeno 60 posti;
-e) …;114
-f) adeguano le rette unicamente in funzione dell’evoluzione dei prezzi al consumo.115
-
+Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
 Frase modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-Cpv. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-105 Lett. introdotta dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-106 Lett. introdotta dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-107 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-108 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-109 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-110 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-111 Frase modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-112 Lett. abrogata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
+110 Cpv. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+111 Lett. introdotta dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
+112 Lett. introdotta dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
+113 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+114 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+115 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+116 Lett. introdotta dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+117 Frase modificata dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
+118 Lett. abrogata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
 334.
-113 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-114 Lett. abrogata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
-334.
-115 Cpv. modificato dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
-103
-104
+119 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+108
+109
 
 15
 
 874.110
-3L’UFaG, in considerazione di esigenze e situazioni particolari, può eccezionalmente concedere
-deroghe ai requisiti di cui ai cpv. 1 lett. d), n) e cpv. 2 lett. f).116
+d)
 
+fanno riferimento per la gestione complessiva ad almeno altre due forme di attività di
+accoglienza complementari alle famiglie e alla scuola riconosciute gestite dallo stesso ente o
+dispongono di almeno 60 posti;
+e) …;120
+f) adeguano le rette unicamente in funzione dell’evoluzione dei prezzi al consumo.121
+3L’UFaG, in considerazione di esigenze e situazioni particolari, può eccezionalmente concedere
+deroghe ai requisiti di cui ai cpv. 1 lett. d), n) e cpv. 2 lett. f).122
 II. Istanza
 1L’istanza di sussidio per l’anno successivo deve essere presentata ogni anno entro il
 Art. 46
@@ -1024,18 +1032,20 @@ b) piano di finanziamento triennale;
 c) bilancio patrimoniale o bilancio di apertura e il rapporto di revisione relativi all’anno precedente,
 approvati dagli organi competenti previsti dallo statuto del Centro;
 d) preventivo di spesa;
-e) il numero e l’età degli ospiti;117
+e) il numero e l’età degli ospiti;123
 f) elenco aggiornato del personale, relativa qualifica e contratto di lavoro e piano di occupazione
 orario annuale.
 2Entro il 31 marzo di ogni anno vanno presentati all’UFaG i seguenti documenti di consuntivo:
 a) elenco del personale con le relative ore d’impiego e la retribuzione corrisposta durante l’anno;
 b) un rapporto sull’eventuale scostamento rispetto ai dati di preventivo;
 c) il bilancio e il consuntivo di esercizio;
-d) il numero e l’età degli ospiti.118
+d) il numero e l’età degli ospiti.124
 3L’UFaG stabilisce le modalità di presentazione dei documenti di preventivo e di consuntivo.
 III. Determinazione del sussidio
-Art. 47119 1Il contributo dello Stato è stabilito dall’UFaG a preventivo in base alle ore di lavoro
-pianificate per il personale riconosciuto impiegato moltiplicate per il contributo fisso orario.
+Art. 47125 1Il contributo dello Stato è concesso unicamente per i posti che rispondono ai bisogni
+esistenti ai sensi dell’art. 3 cpv. 1 LFam; tale contributo è stabilito dall’UFaG a preventivo in base
+alle ore di lavoro pianificate per il personale riconosciuto impiegato moltiplicate per il contributo fisso
+orario.126
 2Il contributo fisso orario è calcolato dividendo per le ore di lavoro pianificate del personale
 riconosciuto impiegato i costi complessivi riconosciuti, moltiplicati per l’aliquota (al massimo 2/3)
 dedotta una parte dell’eventuale partecipazione comunale ai costi d’esercizio ai sensi dell’art. 30
@@ -1048,111 +1058,116 @@ tramite direttive del Dipartimento.
 di formazione, di aggiornamento e di supervisione, di materiale didattico e dei salari del personale
 riconosciuto.
 IV. Versamento
-Art. 47a120 1Il sussidio versato a consuntivo corrisponde alle ore di lavoro effettive del personale
+Art. 47a127 1Il sussidio versato a consuntivo corrisponde alle ore di lavoro effettive del personale
 riconosciuto moltiplicate per il contributo fisso orario, ritenuto che non può superare il contributo
-stabilito a preventivo.121
+stabilito a preventivo.128
 2L’UFaG può versare un adeguato acconto del sussidio.
+Lett. abrogata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedente modifica: BU 2021,
+334.
+121 Cpv. modificato dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
+122 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedenti modifiche: BU
+2017, 192; BU 2018, 347.
+123 Lett. modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+124 Lett. modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+125 Art. modificato dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334; precedenti modifiche: BU
+2009, 163; BU 2017, 192; BU 2018, 347.
+126 Cpv. modificato dal R 3.9.2025; in vigore dal 5.9.2025 - BU 2025, 173.
+127 Art. introdotto dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225.
+128 Cpv. modificato dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
+120
+
+16
+
+874.110
+
 V. Adeguamento per eventi straordinari e imprevedibili
-Art. 48122 In caso di eventi straordinari e imprevedibili (epidemie, catastrofi ecc.) il contributo
+Art. 48129 In caso di eventi straordinari e imprevedibili (epidemie, catastrofi ecc.) il contributo
 cantonale versato a consuntivo può essere calcolato in modo differente secondo quanto stabilito
 tramite direttive del Dipartimento allo scopo di offrire un finanziamento maggiore tramite il computo
 parziale o totale delle ore di lavoro del personale riconosciuto contrattualizzate e non solo effettive
 e tramite un eventuale maggiore sussidiamento sulla base del risultato d’esercizio.
 VI. Contributi alle famiglie
-Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300; precedenti modifiche: BU
-2017, 192; BU 2018, 347.
-117 Lett. modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-118 Lett. modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-119 Art. modificato dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334; precedenti modifiche: BU
-2009, 163; BU 2017, 192; BU 2018, 347.
-120 Art. introdotto dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225.
-121 Cpv. modificato dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-122 Art. modificato dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334; precedente modifica: BU 2020,
-225.
-116
-
-16
-
-874.110
-1. Contributo universale per le famiglie123
-Art. 48a124 1Un contributo universale volto a contenere l’onere finanziario (retta) a carico dei genitori
-per l’affidamento del figlio è concesso a tutti i genitori che affidano il figlio, durante l’esercizio di
-un’attività lucrativa oppure durante l’assolvimento di una formazione o per scopi di carattere sociale
-riconosciuti dall’UFaG, ad un centro che organizza attività extrascolastiche che adempie i requisiti
-di sussidiamento.
+1. Contributo universale per le famiglie130
+Art. 48a131 1Per i posti che rispondono ai bisogni esistenti ai sensi dell’art. 3 cpv. 1 LFam è concesso
+un contributo universale, volto a contenere l’onere finanziario (retta) a carico dei genitori che affidano
+il figlio durante l’esercizio di un’attività lucrativa oppure durante l’assolvimento di una formazione o
+per scopi di carattere sociale riconosciuti dall’UFaG, a un centro che organizza attività
+extrascolastiche che adempie i requisiti di sussidiamento.132
 2L’importo di tale contributo è definito tramite direttive del Dipartimento; nel calcolo della retta il
 centro non può inglobare oneri supplementari da conteggiare separatamente (spese per i pasti,
 spese per il trasporto ecc.).
 3Il contributo è dedotto dall’ammontare della retta a carico dei genitori ed è rimborsato al centro che
-organizza attività extrascolastiche. L’UFaG può versare adeguati acconti.125
+organizza attività extrascolastiche. L’UFaG può versare adeguati acconti.133
 2. Contributo per i beneficiari di riduzioni dei premi nell’assicurazione obbligatoria delle cure
 medico-sanitarie
-Art. 48b126 1Un contributo volto a contenere l’onere finanziario (retta) a carico dei genitori per
-l’affidamento del figlio, durante l’esercizio di un’attività lucrativa oppure durante l’assolvimento di
-una formazione o per scopi di carattere sociale riconosciuti dall’UFaG, ad un centro che adempie i
-requisiti di sussidiamento è concesso all’unità di riferimento del minore che beneficia di riduzioni dei
-premi nell’assicurazione obbligatoria delle cure medico-sanitarie secondo la LCAMal.
+Art. 48b134 1Per i posti che rispondono ai bisogni esistenti ai sensi dell’art. 3 cpv. 1 LFam è concesso
+un contributo, volto a contenere l’onere finanziario (retta) a carico dei genitori che affidano il figlio
+durante l’esercizio di un’attività lucrativa oppure durante l’assolvimento di una formazione o per
+scopi di carattere sociale riconosciuti dall’UFaG, a un centro che adempie i requisiti di sussidiamento
+all’unità di riferimento del minore che beneficia di riduzioni dei premi nell’assicurazione obbligatoria
+delle cure medico-sanitarie secondo la legge di applicazione della legge federale sull’assicurazione
+malattie del 26 giugno 1997 (LCAMal).135
 2L’importo di tale contributo, che ammonta al massimo al 33% della retta dedotto il contributo
 universale di cui all’art. 48a, è definito tramite direttive del Dipartimento; nel calcolo della retta il
 centro non può inglobare oneri supplementari da conteggiare separatamente (spese per i pasti,
 spese per il trasporto ecc.).
 3Il contributo è dedotto dall’ammontare della retta a carico dei genitori ed è rimborsato al centro che
-organizza attività extrascolastiche. L’UFaG può versare adeguati acconti.127
+organizza attività extrascolastiche. L’UFaG può versare adeguati acconti.136
 3. Contributo per i beneficiari di assegni di prima infanzia
-Art. 48c128 1Un contributo volto a contenere l’onere finanziario (retta) a carico dei genitori per
-l’affidamento del figlio, durante l’esercizio di un’attività lucrativa oppure durante l’assolvimento di
-una formazione o per scopi di carattere sociale riconosciuti dall’UFaG a un centro che organizza
-attività extrascolastiche che adempie i requisiti di sussidiamento è concesso all’unità di riferimento
-del minore che beneficia di un assegno di prima infanzia.
+Art. 48c137 1Per i posti che rispondono ai bisogni esistenti ai sensi dell’art. 3 cpv. 1 LFam è concesso
+un contributo, volto a contenere l’onere finanziario (retta) a carico dei genitori che affidano il figlio
+durante l’esercizio di un’attività lucrativa oppure durante l’assolvimento di una formazione o per
+scopi di carattere sociale riconosciuti dall’UFaG, a un centro che organizza attività extrascolastiche
+che adempie i requisiti di sussidiamento all’unità di riferimento del minore che beneficia di un
+assegno di prima infanzia.138
 2Tale contributo è concesso al più tardi fino alla fine del mese di agosto dell’anno in cui il bambino
 può accedere alla scuola dell’infanzia, conformemente alla legge sulla scuola dell’infanzia e sulla
 scuola elementare del 7 febbraio 1996, salvo nei casi in cui è comprovato tramite dichiarazione del
 Comune o del Consorzio che il bambino non ha potuto accedere alla scuola dell’infanzia.
+Art. modificato dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334; precedente modifica: BU 2020,
+225.
+130 Nota marginale modificata dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225.
+131 Art. modificato dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347; precedente modifica: BU 2017,
+192.
+132 Cpv. modificato dal R 3.9.2025; in vigore dal 5.9.2025 - BU 2025, 173.
+133 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+134 Art. introdotto dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347.
+135 Cpv. modificato dal R 3.9.2025; in vigore dal 5.9.2025 - BU 2025, 173.
+136 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+137 Art. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
+138 Cpv. modificato dal R 3.9.2025; in vigore dal 5.9.2025 - BU 2025, 173.
+129
+
+17
+
+874.110
 3L’importo di tale contributo è definito tramite direttive del Dipartimento e fa riferimento all’onere
 finanziario (retta) che rimane a carico dei genitori dopo aver percepito i contributi di cui agli art. 48a
 e 48b del regolamento; nel calcolo della retta il centro non può inglobare oneri supplementari da
 conteggiare separatamente (spese per i pasti, spese per il trasporto ecc.).
 4Il contributo è dedotto dall’ammontare della retta a carico dei genitori ed è rimborsato al centro che
-organizza attività extrascolastiche. L’UFaG può versare adeguati acconti.129
+organizza attività extrascolastiche. L’UFaG può versare adeguati acconti.139
+
 4. Attività di incontro, socializzazione e partecipazione
 Requisiti ai fini del sussidiamento
 1Richiamato l’art. 11 cpv. 4 della legge, il gruppo organizzatore delle attività di incontro,
 Art. 49
-socializzazione e partecipazione deve inoltre:130
+socializzazione e partecipazione deve inoltre:140
 a) offrire un’attività continuata nel tempo e accessibile a tutti durante il periodo scolastico,
 cumulativamente per almeno 8 ore alla settimana;
 b) promuovere adeguatamente l’offerta;
-Nota marginale modificata dal R 8.7.2020; in vigore dal 10.7.2020 - BU 2020, 225.
-Art. modificato dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347; precedente modifica: BU 2017,
-192.
-125 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-126 Art. introdotto dal R 12.9.2018; in vigore dal 1.10.2018 - BU 2018, 347.
-127 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-128 Art. introdotto dal R 12.9.2018; in vigore dal 1.1.2019 - BU 2018, 347.
-129 Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-130 Frase modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-123
-124
-
-17
-
-874.110
-c)
-d)
-
-dimostrare il coinvolgimento attivo dei genitori nel progetto;131
-disporre di uno spazio adeguato per l’accoglienza di gruppi di 15 persone
+c) dimostrare il coinvolgimento attivo dei genitori nel progetto;141
+d) disporre di uno spazio adeguato per l’accoglienza di gruppi di 15 persone
 contemporaneamente.
 2In considerazione di situazioni particolari, l’UFaG può eccezionalmente concedere deroghe al
-requisito di cui al cpv. 1 lett. a).132
+requisito di cui al cpv. 1 lett. a).142
 Costi d’esercizio riconosciuti
 Art. 50
 Sono riconosciuti i seguenti costi d’esercizio documentati:
-a) l’affitto e le spese accessorie del locale o dei locali adibiti all’attività;133
-b) il materiale didattico e i costi per le attività dei bambini;134
-c) i costi amministrativi e di formazione necessari all’organizzazione e la conduzione delle attività.
-135
-
+a) l’affitto e le spese accessorie del locale o dei locali adibiti all’attività;143
+b) il materiale didattico e i costi per le attività dei bambini;144
+c) i costi amministrativi e di formazione necessari all’organizzazione e la conduzione delle
+attività.145
 Istanza
 1L’istanza per l’ottenimento dei contributi per l’anno successivo deve essere presentata
 Art. 51
@@ -1180,6 +1195,20 @@ Art. 53
 L’UFaG può versare un adeguato acconto del sussidio.
 5. Consulenza sanitaria e sociale
 
+Cpv. modificato dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+Frase modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+141 Lett. modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+142 Cpv. introdotto dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+143 Lett. modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+144 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+145 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
+139
+140
+
+18
+
+874.110
+
 Coordinamento
 Art. 54
 Le prestazioni di consulenza sanitaria e sociale alle gestanti e ai genitori di bambini in
@@ -1189,26 +1218,10 @@ Capitolo secondo
 Provvedimenti di protezione
 1. Prestazioni di servizio sociale individuale
 Modalità d’intervento
-Art. 55136 1L’UAP fornisce:
+Art. 55146 1L’UAP fornisce:
 a) su richiesta della famiglia o dei suoi singoli membri le prestazioni di cui all’art. 16 cpv. 1 lett. a,
 c, d, f della legge;
-
-Lett. modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-Cpv. introdotto dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-133 Lett. modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-134 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-135 Lett. modificata dal R 14.12.2022; in vigore dal 1.1.2023 - BU 2022, 300.
-136 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413; precedenti modifiche: BU
-2008, 137; BU 2009, 163.
-131
-132
-
-18
-
-874.110
-b)
-
-su mandato dell’autorità di protezione o giudiziaria le prestazioni di cui all’art. 16 cpv. 1 lett. b
+b) su mandato dell’autorità di protezione o giudiziaria le prestazioni di cui all’art. 16 cpv. 1 lett. b
 della legge, di regola tali prestazioni vanno fornite entro tre mesi dalla richiesta; in caso di ritardo
 l’UAP informa il mandante; in caso d’urgenza l’UAP concorda con l’autorità competente le
 modalità della propria collaborazione nell’ambito dell’adozione di misure cautelari;
@@ -1227,7 +1240,7 @@ fronteggiare i bisogni delle famiglie e dei minorenni.
 previste all’art. 16 cpv. 1 lett. e) e f) della legge; in questi casi gli enti sono tenuti a designare un
 operatore responsabile del dossier.
 Collaborazione fra autorità
-Art. 55a137 1Per poter erogare le prestazioni di cui all’art. 16 cpv. 1 lett. b) della legge per le famiglie,
+Art. 55a147 1Per poter erogare le prestazioni di cui all’art. 16 cpv. 1 lett. b) della legge per le famiglie,
 l’UAP deve poter disporre dei necessari elementi valutativi, in particolare in merito a motivi e scopi
 della richiesta, stato della situazione e ambiti da esaminare.
 2In accordo con l’UAP, l’autorità di protezione o l’autorità giudiziaria possono intimare alle famiglie
@@ -1237,7 +1250,7 @@ d) della legge per le famiglie.
 famiglie, l’autorità di protezione o l’autorità giudiziaria si accorda con l’UAP sulle modalità
 dell’esercizio del suo mandato come ufficio di controllo e d’informazione.
 Raccolta ed elaborazione dei dati
-Art. 55b138 1L’UAP raccoglie tutti i dati necessari per lo svolgimento di quelli che sono i suoi compiti
+Art. 55b148 1L’UAP raccoglie tutti i dati necessari per lo svolgimento di quelli che sono i suoi compiti
 ai sensi del presente regolamento, segnatamente dei dati anagrafici, anamnestici e sociali.
 2Tali dati devono essere raccolti nel rispetto di quanto previsto dalla legislazione cantonale sulla
 protezione dei dati; a tale scopo l’ufficio si dota delle misure tecniche e organizzative appropriate.
@@ -1247,6 +1260,16 @@ Art. 56
 competenti.
 2L’UFaM può valersi della consulenza e della collaborazione di altri servizi specialistici.
 2. Prestazioni di servizio educativo
+Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413; precedenti modifiche: BU
+2008, 137; BU 2009, 163.
+147 Art. introdotto dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+148 Art. introdotto dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+146
+
+19
+
+874.110
+
 Riconoscimento ai fini del sussidiamento
 Art. 57
 Per poter essere riconosciuti gli enti che offrono prestazioni di servizio educativo devono
@@ -1261,22 +1284,12 @@ e) disporre, nel caso delle prestazioni di cui all’art. 18 lett. b) della legg
 conformi alle norme di sicurezza e di igiene ai sensi delle leggi vigenti, e differenziati secondo
 l’età dei minorenni interessati.
 Modalità d’intervento
-
-137
-138
-
-Art. introdotto dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-Art. introdotto dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-19
-
-874.110
 1L’attivazione delle prestazioni di servizio educativo è di competenza dell’UAP, delle
 Art. 58
-autorità di protezione o giudiziarie o, su delega dell’UAP, di altri enti e servizi.139
+autorità di protezione o giudiziarie o, su delega dell’UAP, di altri enti e servizi.149
 2Le prestazioni di servizio educativo vengono di regola fornite dai servizi entro un mese dalla
 richiesta; in caso di urgenza i servizi garantiscono all’autorità competente la collaborazione
 nell’ambito dell’adozione di misure cautelari.
-
 3. Accoglienza delle famiglie
 Riconoscimento ai fini del sussidiamento
 Art. 59
@@ -1287,7 +1300,7 @@ contesto di urgenza;
 b) offrire un servizio di refezione o la possibilità di preparare dei pasti;
 c) presentare un piano di finanziamento triennale, una situazione finanziaria sana e un catalogo
 delle prestazioni assicurate che definisce le categorie di utenti, gli obiettivi e le risorse
-necessarie per conseguirli;140
+necessarie per conseguirli;150
 d) disporre di personale direttivo ed educativo in numero sufficiente con formazione in ambito
 pedagogico, psicologico o sociale o con provata esperienza professionale nel settore;
 e) disporre di spazi adeguati, conformi alle norme di sicurezza e di igiene ai sensi delle leggi
@@ -1295,7 +1308,7 @@ vigenti, e differenziati secondo l’età dei minorenni interessati.
 4. Affidamento di minorenni a terzi
 A. Disposizioni comuni
 I. Obbligo di autorizzazione e modalità di esecuzione
-Art. 60141 1Un collocamento di minorenni presso terzi può essere deciso dal rappresentante legale
+Art. 60151 1Un collocamento di minorenni presso terzi può essere deciso dal rappresentante legale
 del minorenne oppure dall’autorità di protezione o giudiziaria, previa valutazione del relativo
 bisogno, nell’interesse superiore del minorenne.
 2I minorenni possono essere affidati solo a terzi autorizzati ai sensi della legislazione federale, della
@@ -1304,15 +1317,30 @@ legge e del presente regolamento.
 bisogno di affidamento a terzi e - se del caso - prepara, esegue e verifica l’affidamento in famiglia
 affidataria o in un Centro educativo, tenuto conto dei principi di cui all’art. 21 e 23 della legge.
 II. Progetto educativo
-Art. 61142 1Nel quadro di un affidamento del minorenne a terzi il progetto d’intervento ai sensi
+Art. 61152 1Nel quadro di un affidamento del minorenne a terzi il progetto d’intervento ai sensi
 dell’art. 55 è definito progetto educativo.
 2Nel progetto educativo vengono esposti, partendo dall’esito della valutazione del bisogno:
 a) i dati anagrafici e l’anamnesi sociale del minorenne e della sua famiglia;
 b) i dati anagrafici e le prestazioni offerte dalla famiglia affidataria o dal Centro educativo;
-c) i motivi e gli obiettivi dell’affidamento relativi al minorenne e alla sua famiglia;
-d) la prevedibile durata dell’affidamento;
-e) il piano di lavoro, le relative competenze e i tempi di attuazione;
-f) l’eventuale collaborazione con le autorità di protezione e giudiziarie o con altri servizi
+Cpv. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+Lett. modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+151 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+152 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+149
+150
+
+20
+
+874.110
+c)
+d)
+e)
+f)
+
+i motivi e gli obiettivi dell’affidamento relativi al minorenne e alla sua famiglia;
+la prevedibile durata dell’affidamento;
+il piano di lavoro, le relative competenze e i tempi di attuazione;
+l’eventuale collaborazione con le autorità di protezione e giudiziarie o con altri servizi
 specialistici;
 g) la designazione del coordinatore del progetto educativo.
 3La responsabilità dell’elaborazione dei punti da a) a f) è dell’UAP o dell’autorità giudiziaria o di
@@ -1320,18 +1348,7 @@ protezione.
 4A scadenze regolari l’andamento del progetto educativo rispetto agli obiettivi stabiliti deve essere
 verificato e, se del caso, modificato secondo l’evoluzione delle circostanze.
 III. Convenzione
-
-Cpv. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-Lett. modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-141 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-142 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-139
-140
-
-20
-
-874.110
-Art. 62143 1L’affidamento di minorenni a terzi è oggetto di una convenzione scritta stipulata
+Art. 62153 1L’affidamento di minorenni a terzi è oggetto di una convenzione scritta stipulata
 preventivamente tra il rappresentante legale del minorenne, l’autorità di protezione o giudiziaria da
 una parte e la famiglia affidataria o il Centro educativo dall’altra; nel caso in cui l’affidamento
 prosegua fino ai 20 anni compiuti ai sensi dell’art. 21 cpv. 4 della legge la convenzione è stipulata
@@ -1352,7 +1369,7 @@ regola entro un mese dall’affidamento.
 4L’UAP elabora una convenzione modello che viene messa a disposizione delle parti interessate e
 su richiesta collabora nella stipulazione della convenzione.
 IV. Programma operativo
-Art. 63144 1Entro tre mesi dall’affidamento chi accoglie il minorenne elabora un programma
+Art. 63154 1Entro tre mesi dall’affidamento chi accoglie il minorenne elabora un programma
 operativo e lo trasmette al responsabile del dossier; tale programma operativo deve essere
 aggiornato annualmente e in occasione di modifiche di rilievo.
 2L’UFaG elabora un modello di programma operativo destinato ai Centri educativi.
@@ -1362,38 +1379,37 @@ Art. 64
 più all’interesse del minorenne, il Dipartimento procede secondo gli art. 11 e 20 OAMin.
 2Se appare necessaria l’adozione di misure di protezione ai sensi del CC dei minorenni in
 affidamento a terzi, l’UAP segnala tempestivamente la situazione all’autorità di protezione
-competente.145
+competente.155
 B. Affidamento familiare
 I. Obbligo d’autorizzazione
 1. Principi
-Art. 65146 1Chi accoglie nella propria economia domestica un minorenne a scopo di affiliazione per
+Art. 65156 1Chi accoglie nella propria economia domestica un minorenne a scopo di affiliazione per
 più di un mese dietro compenso o per più di tre mesi gratuitamente deve essere autorizzato
 dall’UAP.
 2I genitori affilianti devono richiedere l’autorizzazione prima di accogliere il minorenne,
 l’autorizzazione è nominale e si riferisce ad un minorenne determinato.
+
+Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413; precedenti modifiche: BU
+2006, 191; BU 2009, 163.
+154 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+155 Cpv. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+156 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+153
+
+21
+
+874.110
 3Chi, nell’ambito di interventi in situazioni di crisi ai sensi dell’art. 4 cpv. 2 OAMin, accoglie
+
 regolarmente minorenni nella propria economia domestica, dietro compenso o a titolo gratuito, deve
 essere autorizzato dall’UAP indipendentemente dalla durata dell’accoglimento.
 4L’obbligo d’autorizzazione sussiste anche se il collocamento del minorenne è ordinato da
 un’autorità di protezione o giudiziaria o se il minorenne non trascorre il fine settimana nella famiglia
 affiliante.
 Requisiti
-Art. 66147 1L’autorizzazione è rilasciata per un affido determinato a chi soddisfa i requisiti di cui
+Art. 66157 1L’autorizzazione è rilasciata per un affido determinato a chi soddisfa i requisiti di cui
 all’art. 5 OAMin ed è disposto a seguire corsi di formazione.
-
-Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413; precedenti modifiche: BU
-2006, 191; BU 2009, 163.
-144 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-145 Cpv. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-146 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-147 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-143
-
-21
-
-874.110
 2Se l’affidamento deve essere disposto con urgenza, l’UAP effettua una prima indagine sommaria
-
 e, se del caso, rilascia un’autorizzazione limitata nel tempo ed eventualmente gravata di oneri e
 condizioni, al fine di esperire le ulteriori indagini necessarie.
 3La documentazione atta ad attestare i requisiti viene stabilita dall’UAP mediante direttiva.
@@ -1403,18 +1419,18 @@ II. Spese per il mantenimento del minorenne affidato
 Art. 67
 2L’anticipo di cui all’art. 24 della legge corrisponde agli importi di cui al cpv. 1 ed è versato dall’URAI,
 indipendentemente dal fatto che il collocamento sia stato deciso dal rappresentante legale del
-minorenne o da un’autorità di protezione o giudiziaria.148
-3Gli anticipi del compenso indebitamente percepiti devono essere rimborsati.149
+minorenne o da un’autorità di protezione o giudiziaria.158
+3Gli anticipi del compenso indebitamente percepiti devono essere rimborsati.159
 2. Regresso
 a) Principio
-Art. 68150 1L’URAI fa valere le pretese derivanti dall’obbligo di mantenimento previste dal diritto di
+Art. 68160 1L’URAI fa valere le pretese derivanti dall’obbligo di mantenimento previste dal diritto di
 famiglia e trasmesse all’ente pubblico, fatta eccezione per la parte che eccede le capacità finanziarie
-dei genitori.151
-2L’URAI può rinunciare totalmente o parzialmente al regresso se le circostanze lo giustificano.152
+dei genitori.161
+2L’URAI può rinunciare totalmente o parzialmente al regresso se le circostanze lo giustificano.162
 3Restano riservate le convenzioni internazionali e la legge federale del 24 giugno 1977 sulla
 competenza ad assistere le persone nel bisogno.
 b) Procedura
-Art. 69153 1Laddove il contributo al mantenimento a carico dei genitori non è ancora stato
+Art. 69163 1Laddove il contributo al mantenimento a carico dei genitori non è ancora stato
 determinato mediante convenzione o sentenza, o laddove s’intende ottenere un aumento di tale
 importo, l’UAP accompagna i genitori nella procedura volta a stabilire il contributo di mantenimento
 a loro carico, calcolato dall’URAI, che fa sottoscrivere agli obbligati un accordo circa l’ammontare
@@ -1428,37 +1444,39 @@ Art. 70
 parametri utilizzati nell’ambito della Legge sull’assistenza sociale.
 2Il contributo dei genitori viene coperto facendo in primo luogo capo ai mezzi finanziari vincolati al
 mantenimento del minorenne (alimenti, assegno figli di base, assegno integrativo, rendite
-completive, rendite AI ecc.) e cercando di ottenere il versamento diretto di tali mezzi all’URAI.154
+completive, rendite AI ecc.) e cercando di ottenere il versamento diretto di tali mezzi all’URAI.164
 III. Coperture assicurative
+Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+Cpv. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42; precedente modifica: BU 2013,
+413.
+159 Cpv. introdotto dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+160 Art. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+161 Cpv. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42.
+162 Cpv. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42.
+163 Art. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42; precedenti modifiche: BU 2009,
+163; BU 2013, 413.
+164 Cpv. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42.
+157
+158
+
+22
+
+874.110
 1Il minorenne affidato deve essere assicurato contro le malattie, gli infortuni e la
 Art. 71
 responsabilità civile.
 2Il Dipartimento delle finanze e dell’economia può stipulare a favore dei minorenni affidati una
 polizza di assicurazione collettiva per i rischi di responsabilità civile.
+
 IV. Obbligo di comunicazione
-Art. 71a155 Chi intende offrire servizi nell’ambito dell’accoglimento in famiglia ai sensi della Sezione
+Art. 71a165 Chi intende offrire servizi nell’ambito dell’accoglimento in famiglia ai sensi della Sezione
 4a OAMin deve comunicarlo all’UAP ed è soggetto alla sua vigilanza.
 V. Formazione, consulenza e mediazione
-Cpv. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42; precedente modifica: BU 2013,
-413.
-149 Cpv. introdotto dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-150 Art. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-151 Cpv. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42.
-152 Cpv. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42.
-153 Art. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42; precedenti modifiche: BU 2009,
-163; BU 2013, 413.
-154 Cpv. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42.
-155 Art. introdotto dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-148
-
-22
-
-874.110
-Art. 72156 1L’UAP promuove, coordina o attua direttamente le iniziative di informazione,
+Art. 72166 1L’UAP promuove, coordina o attua direttamente le iniziative di informazione,
 formazione, perfezionamento e consulenza per le famiglie affidatarie.
 2L’UAP può delegare ad altri enti pubblici o privati l’esercizio dei compiti di cui al cpv. 1.
 VI. Vigilanza
-Art. 73157 1L’UAP esercita la vigilanza sull’affidamento, mantenendo contatti diretti con chi accoglie
+Art. 73167 1L’UAP esercita la vigilanza sull’affidamento, mantenendo contatti diretti con chi accoglie
 il minorenne, il minorenne stesso e la sua famiglia.
 2Chi accoglie il minorenne è tenuto a presentare ogni anno un rapporto sull’evoluzione
 dell’affidamento e a comunicare immediatamente all’UAP tutte le modifiche importanti delle
@@ -1481,7 +1499,7 @@ c) le tipologie di destinatari, le prestazioni corrispondenti e i risultati atte
 d) le indicazioni relative alla conduzione, all’organizzazione e al finanziamento del centro
 educativo.
 b) Personale
-Art. 76158 1Per ogni funzione il centro educativo deve disporre di un profilo delle esigenze e una
+Art. 76168 1Per ogni funzione il centro educativo deve disporre di un profilo delle esigenze e una
 descrizione del posto.
 2Il Direttore e il personale devono essere idonei ai sensi dell’art. 15 OAMin.
 3Per quanto riguarda la formazione del Direttore e del personale e il numero di quest’ultimo fanno
@@ -1495,10 +1513,23 @@ Gli strumenti educativi e pedagogici a disposizione del centro educativo devono 
 adeguati ai fanciulli ed agli adolescenti collocati e compatibili con gli obiettivi definiti nel concetto
 quadro.
 d) Regolamento interno
+
+Art. introdotto dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413; precedente modifica: BU
+2009, 163.
+167 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+168 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
+165
+166
+
+23
+
+874.110
 1Il centro educativo deve disporre di un regolamento interno che descrive i diritti e i doveri
 Art. 78
 delle persone interessate e le possibilità di reclamo interne ed esterne.
 2I criteri di ammissione e dimissione devono essere disciplinati.
+
 e) Documentazione
 Art. 79
 I centri educativi devono tenere una lista dei minorenni accolti, conforme alle prescrizioni
@@ -1507,19 +1538,8 @@ f) Ubicazione e spazi
 Art. 80
 Il Centro deve disporre di spazi adeguati all’attività e ai bisogni degli utenti.
 g) Ulteriori requisiti
-Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413; precedente modifica: BU
-2009, 163.
-157 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-158 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 413.
-156
-
-23
-
-874.110
 Art. 81
-
 Ai centri educativi si applicano inoltre i requisiti di cui agli art. 11, 12 e 20.
-
 h) Centri educativi diurni
 1I Centri educativi che accolgono minorenni unicamente di giorno fornendo loro
 Art. 82
@@ -1569,6 +1589,10 @@ aa) Costi
 Art. 88
 i costi funzionali al perseguimento dei provvedimenti di protezione attuati in ossequio delle
 disposizioni della legge e del presente regolamento, in particolare degli art. 60 e segg.
+
+24
+
+874.110
 2Il tasso d’ammortamento economico applicato a fine anno non può superare quello concordato nel
 contratto di prestazione.
 3Agli enti privati possono essere riconosciuti, tenuto conto della loro situazione finanziaria, gli
@@ -1576,16 +1600,9 @@ interessi ipotecari e gli ammortamenti ipotecari effettivamente versati a terzi.
 non possono essere superiori a quanto applicato dalla Banca dello Stato, mentre gli ammortamenti
 finanziari possono essere riconosciuti sino alla misura massima del 3% annuo sul valore iniziale.
 4I costi del personale sono considerati al massimo nella misura riconosciuta dallo Stato ai suoi
-dipendenti con funzione analoga.159
+dipendenti con funzione analoga.169
+
 bb) Ricavi
-
-159
-
-24
-
-Cpv. introdotto dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-
-874.110
 Art. 89
 Richiamato l’art. 31 lett. d) della legge, dei ricavi del Centro educativo computati per la
 determinazione del contributo globale fanno parte:
@@ -1593,7 +1610,7 @@ a) il contributo corrisposto dai genitori, sotto forma di retta uniforme stabili
 b) i redditi del patrimonio;
 c) una quota parte delle elargizioni e donazioni di enti pubblici o privati.
 b) Ripartizione del contributo globale
-Art. 90160 I contributi dei Comuni vengono corrisposti secondo la seguente procedura:
+Art. 90170 I contributi dei Comuni vengono corrisposti secondo la seguente procedura:
 a) entro la fine di giugno l’UFaG segnala ad ogni Comune quale sarà l’importo a suo carico in
 base ai contratti di prestazione stipulati con i Centri educativi e quali sono gli enti di sostegno
 alla famiglia noti al Cantone che adempiono le condizioni di sussidiamento cantonali;
@@ -1606,7 +1623,7 @@ a) Principio
 1L’assunzione delle spese di collocamento in un centro educativo non riconosciuto dallo
 Art. 91
 Stato ai fini del sussidiamento è possibile solo previa decisione di assunzione dei costi da parte
-dell’UFaG.161
+dell’UFaG.171
 2In assenza di tale autorizzazione le spese derivanti dal collocamento sono a carico dell’ente
 collocante.
 b) Procedura
@@ -1630,7 +1647,17 @@ sussidiariamente i requisiti previsti per i centri situati nel Cantone.
 2Se la legislazione dello Stato di sede prevede dei requisiti equivalenti a quelli cantonali, fa stato il
 riconoscimento di quell’autorità.
 4. Retta eccedente le capacità finanziarie dei genitori
-Art. 94162 1La parte di retta che eccede le capacità finanziarie dei genitori è assunta dall’URAI e
+
+Cpv. introdotto dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+Art. modificato dal R 5.3.2008; in vigore dal 11.3.2008 - BU 2008, 137.
+171 Cpv. modificato dal R 5.3.2008; in vigore dal 11.3.2008 - BU 2008, 137.
+169
+170
+
+25
+
+874.110
+Art. 94172 1La parte di retta che eccede le capacità finanziarie dei genitori è assunta dall’URAI e
 versata al Centro educativo.
 2Laddove il contributo al mantenimento a carico dei genitori non è ancora stato determinato
 mediante convenzione o sentenza, o laddove s’intende ottenere una modifica di tale importo,
@@ -1640,17 +1667,6 @@ stesso.
 3Se ciò non fosse possibile, l’URAI intenta la relativa azione civile dinnanzi all’autorità giudiziaria
 competente.
 4L’URAI può delegare a terzi le azioni di regresso.
-
-Art. modificato dal R 5.3.2008; in vigore dal 11.3.2008 - BU 2008, 137.
-Cpv. modificato dal R 5.3.2008; in vigore dal 11.3.2008 - BU 2008, 137.
-162 Art. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42; precedenti modifiche: BU 2006,
-191; BU 2009, 165; BU 2013, 413.
-160
-161
-
-25
-
-874.110
 Determinazione dell’importo a carico dei genitori
 Art. 95
 Si applica per analogia l’art. 70.
@@ -1658,11 +1674,11 @@ Si applica per analogia l’art. 70.
 1Laddove la retta eccede le capacità finanziarie dei genitori e la quota parte assunta dagli
 Art. 96
 stessi a titolo di contributo al mantenimento non è ancora stata determinata mediante convenzione
-o sentenza, la retta è anticipata dall’URAI in attesa di detta determinazione.163
+o sentenza, la retta è anticipata dall’URAI in attesa di detta determinazione.173
 2Nei casi di affidamento ordinati dall’autorità di protezione o giudiziaria o indicati dall’UAP, l’URAI
 anticipa parimenti il contributo di mantenimento a carico dei genitori allorquando lo stesso non è
 stato corrisposto per più di tre mesi; l’anticipo comprende pure le rette rimaste scoperte nei tre mesi
-precedenti la richiesta del Centro educativo.164
+precedenti la richiesta del Centro educativo.174
 3Al regresso si applicano per analogia le disposizioni di cui all’art. 68.
 Capitolo terzo
 Accoglimento in altri Istituti
@@ -1695,8 +1711,20 @@ e) eventuali collaborazioni con terzi;
 f) mezzi e metodi necessari per raggiungere gli obiettivi;
 g) eventuale quantificazione delle prestazioni;
 h) preventivo di spesa e piano di finanziamento del progetto;
+Art. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42; precedenti modifiche: BU 2006,
+191; BU 2009, 165; BU 2013, 413.
+173 Cpv. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42.
+174 Cpv. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42; precedenti modifiche: BU 2009,
+165; BU 2013, 413.
+172
+
+26
+
+874.110
 i)
+
 modalità di valutazione dell’esito.
+
 II. Requisiti per il sussidiamento del progetto
 Art. 100 Per poter essere sussidiati i progetti di cui agli art. 34 e 35 della legge devono essere di
 interesse cantonale.
@@ -1705,23 +1733,13 @@ Art. 101 Il sussidiamento cantonale e comunale a favore delle prestazioni di coo
 attività di cui all’art. 7 cpv. 1 lett. b) della legge non deve superare il 90% delle spese riconosciute.
 TITOLO IV
 Disposizioni comuni relative al sussidiamento
-
-Cpv. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42.
-Cpv. modificato dal R 1.3.2023; in vigore dal 1.1.2023 - BU 2023, 42; precedenti modifiche: BU 2009,
-165; BU 2013, 413.
-163
-164
-
-26
-
-874.110
 A. Costruzione
 I. Acquisto di terreni e di edifici
 1. Proposta preliminare
 Art. 102 1Prima di avviare la procedura di acquisto di terreni o di edifici deve essere trasmessa al
 Dipartimento una proposta preliminare con una relazione che ne indichi la zona di influenza e la
 tipologia.
-2La relazione deve essere corredata dai seguenti documenti in tre copie:165
+2La relazione deve essere corredata dai seguenti documenti in tre copie:175
 a) cartina scala 1:2000 del comprensorio comunale in cui si vuole edificare o nel quale ha sede
 l’edificio che si intende acquistare o ammodernare;
 b) estratto di mappa ufficiale 1:500 con indicata l’ubicazione dell’edificio, gli accessi veicolari e
@@ -1734,7 +1752,7 @@ g) statuto o indicazioni sulla forma giuridica che si intende dare all’ente ch
 2. Documentazione
 Art. 103 Ottenuto dal Dipartimento l’autorizzazione preliminare all’acquisto, l’ente promotore che
 intende ottenere i sussidi di legge deve presentare una richiesta di sussidio corredata dai seguenti
-documenti in tre copie:166
+documenti in tre copie:176
 a) istrumento di acquisto della proprietà;
 b) piano di finanziamento dell’acquisto;
 c) impegno a realizzare, entro due anni dall’acquisto, le opere di ammodernamento ed
@@ -1748,16 +1766,26 @@ realizzare, il numero dei posti-letto previsti e la presumibile zona di influenz
 2. Documentazione
 Art. 105 1Ottenuto dal Dipartimento l’autorizzazione preliminare alla progettazione di massima
 delle opere, l’amministrazione della struttura che intende ottenere i sussidi di legge deve presentare,
-prima della progettazione definitiva una domanda corredata dai seguenti atti in tre copie:167
+prima della progettazione definitiva una domanda corredata dai seguenti atti in tre copie:177
 a) piano di situazione in scala 1:1000;
 b) progetto di massima in scala 1:200;
 c) costo presumibile delle opere e previsione di copertura finanziaria;
 d) relazione sulla situazione finanziaria dell’ente promotore;
 e) copia degli statuti.
 2Sono riservate le direttive federali e cantonali per la costruzione.
+
+Frase modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+Frase modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+177 Frase modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+175
+176
+
+27
+
+874.110
 3. Progetto definitivo
 Art. 106 Ottenuta l’approvazione del progetto di massima l’amministrazione dell’istituto deve
-inoltrare al Dipartimento in tre copie:168
+inoltrare al Dipartimento in tre copie:178
 a) il progetto definitivo;
 b) la relazione tecnica;
 c) il preventivo dettagliato;
@@ -1766,17 +1794,6 @@ d) il piano di finanziamento.
 Art. 107 L’inizio dei lavori è subordinato all’autorizzazione del Consiglio di Stato che dovrà essere
 richiesta al Dipartimento unitamente alla presentazione dell’autorizzazione cantonale e comunale a
 costruire.
-Frase modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-Frase modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-167 Frase modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-168 Frase modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-165
-166
-
-27
-
-874.110
-
 III. Restituzione di sussidi ai sensi della Lsuss
 Art. 108 Se l’edificio o il terreno è sottratto al suo scopo o viene alienato il Dipartimento, entro 20
 anni dalla concessione, ordina la restituzione del sussidio dedotto il 5% per ogni anno di esercizio.
@@ -1785,7 +1802,7 @@ I. Procedura
 1. Istanza e termini
 Art. 109 1Laddove il presente regolamento non prevede disposizioni particolari, l’UFaG stabilisce
 le modalità di presentazione dell’istanza di riconoscimento o di sussidiamento e la documentazione
-necessaria, che va presentata:169
+necessaria, che va presentata:179
 a) entro il 15 di ottobre per i dati necessari per la determinazione del contributo globale o dei
 contributi fissi dell’anno successivo;
 b) entro il 31 marzo per i dati necessari all’adeguamento dei contributi erogati.
@@ -1810,12 +1827,22 @@ prestazione in forma scritta entro la fine di gennaio.
 Art. 114 1Il contratto annuale stabilisce le condizioni e gli obiettivi quantitativi e qualitativi per il
 calcolo del contributo globale.
 2Esso può prevedere le condizioni per l’adeguamento dello stesso; le differenze sono regolate
-nell’esercizio successivo rispetto a quello della loro definizione.170
+nell’esercizio successivo rispetto a quello della loro definizione.180
 3. Versamento dei sussidi
 Art. 115 Il contributo globale è versato nell’anno di esercizio nelle rate definite dal contratto.
+
+Frase modificata dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+Frase modificata dal R 5.3.2008; in vigore dall 11.3.2008 - BU 2008, 137.
+180 Cpv. introdotto dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+178
+179
+
+28
+
+874.110
 4. Garanzie di equilibrio finanziario
 1Gli enti sussidiati adottano le misure necessarie a sostenere l’equilibrio finanziario
-Art. 115a171
+Art. 115a181
 di medio e lungo periodo.
 2Essi si dotano di strumenti adeguati quali la costituzione di un fondo di riserva per la copertura dei
 rischi aziendali.
@@ -1823,23 +1850,13 @@ rischi aziendali.
 TITOLO V
 Norme transitorie e finali
 Autorizzazioni
-
-Frase modificata dal R 5.3.2008; in vigore dall 11.3.2008 - BU 2008, 137.
-Cpv. introdotto dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-171 Art. introdotto dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-169
-170
-
-28
-
-874.110
-Art. 116172 1Le decisioni di autorizzazione a tempo determinato emanate prima della data di entrata
+Art. 116182 1Le decisioni di autorizzazione a tempo determinato emanate prima della data di entrata
 in vigore della modifica del regolamento mantengono la loro validità fino alla data di scadenza
 indicata sulla decisione.
 2In caso di autorizzazione a tempo indeterminato l’ente deve adeguarsi ai nuovi requisiti entro due
 anni dall’entrata in vigore della modifica del regolamento.
 Sussidi
-Art. 117173 Ai sussidi per il 2009 destinati ai centri di attività che organizzano attività extrascolastiche
+Art. 117183 Ai sussidi per il 2009 destinati ai centri di attività che organizzano attività extrascolastiche
 già riconosciuti si applica la normativa previgente.
 Sussidiamento dei nidi dell’infanzia
 Art. 118 1Ai contributi per il 2007 e il 2008 non si applica la deduzione degli eventuali sussidi
@@ -1850,14 +1867,14 @@ dall’entrata in vigore del presente regolamento.
 Art. 119
 Art. 120
 
-…174
-…175
+…184
+…185
 
 Affidamento di minorenni a terzi
 Art. 121 1Gli affidamenti di minorenni a terzi in corso al momento dell’entrata in vigore del
 regolamento continuano ad essere seguiti dai servizi cantonali ed enti pubblici o privati designati in
 virtù delle disposizioni previgenti.
-2…176
+2…186
 Disposizioni abrogative
 Art. 122 Con l’entrata in vigore del presente regolamento sono abrogati il regolamento
 concernente le condizioni per l’affidamento dei minorenni a famiglie e istituti e la concessione di
@@ -1867,22 +1884,26 @@ direttive.
 Entrata in vigore
 Art. 123 Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi
 ed entra in vigore il 1° gennaio 2006.
-Disposizione transitoria della modifica del 17 novembre 2021177
+Disposizione transitoria della modifica del 17 novembre 2021187
 Per i nidi dell’infanzia, i micro-nidi e i centri extrascolastici già esistenti e che già beneficiano di
 sussidi ai sensi della legge e del presente regolamento, le modifiche degli articoli 26 capoverso 1
+Art. introdotto dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+Art. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+183 Art. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+184 Art. abrogato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163; precedenti modifiche: BU 2006,
+191; BU 2008, 137.
+185 Art. abrogato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
+186 Cpv. abrogato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163; precedenti modifiche: BU 2006,
+191; BU 2008, 137.
+187 Disposizione transitoria introdotta dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
+181
+182
+
+29
+
+874.110
 lettere i e j, 26a capoverso 1 lettere h e i, 45 capoverso 1 lettere j e k si applicano a partire dal 1°
 gennaio 2023.
 Pubblicato nel BU 2005, 457.
 
-Art. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-Art. modificato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-174 Art. abrogato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163; precedenti modifiche: BU 2006,
-191; BU 2008, 137.
-175 Art. abrogato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163.
-176 Cpv. abrogato dal R 17.3.2009; in vigore dal 24.3.2009 - BU 2009, 163; precedenti modifiche: BU 2006,
-191; BU 2008, 137.
-177 Disposizione transitoria introdotta dal R 17.11.2021; in vigore dal 1.1.2022 - BU 2021, 334.
-172
-173
-
-29
+30
