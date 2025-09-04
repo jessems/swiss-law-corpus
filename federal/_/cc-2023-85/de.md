@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/85"
 title: "Verordnung des SBFI vom 16. Februar 2023 über die berufliche Grundbildung Zeichnerin EFZ / Zeichner EFZ"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/85/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2023-85-20240401-de-xml-3.xml"
+version: "2025-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/85/20250905/de/xml/fedlex-data-admin-ch-eli-cc-2023-85-20250905-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Zeichnerin EFZ / Zeichner EFZ
 
-vom 16. Februar 2023 (Stand am 1. April 2024)
+vom 16. Februar 2023 (Stand am 5. September 2025)
 
 | 64013 | Zeichnerin EFZ / Zeichner EFZ Dessinatrice CFC / Dessinateur CFC Disegnatrice AFC / Disegnatore AFC |
 |---|---|
@@ -344,8 +344,8 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Modellieren von digitalen Modellen und Zeichnen von Plänen Erstellen von Visualisierungen und physischen Modellen Unterstützen der Projektleitung | 40 % |
 | 3 | Fachgespräch | 25 % |
 
-- b.
-  Berufskenntnisse, im Umfang von 4 Stunden; dafür gilt Folgendes:
+- [tab]
+  b. Berufskenntnisse, im Umfang von 4 Stunden; dafür gilt Folgendes:
   - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
   - 2. Der Qualifikationsbereich wird schriftlich geprüft und umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Prüfungsformen in nachstehender Dauer mit den nachstehenden Gewichtungen:
 
@@ -354,6 +354,8 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 |  |  | schriftlich |  |
 | 1 | Erarbeiten von Grundlagen und Lösungsansätzen | 180 Min. | 75 % |
 | 2 | Modellieren von digitalen Modellen und Zeichnen von Plänen Erstellen von Visualisierungen und physischen Modellen Unterstützen der Projektleitung | 60 Min. | 25 % |
+
+- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verord-nung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allge-meinbildung in der beruflichen Grundbildung.[^9]
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -456,7 +458,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 28. September 2009<sup>[^8]</sup> über die berufliche Grundbildung Zeichnerin/Zeichner mit eidgenössischem Fähigkeitszeugnis (EFZ) im Berufsfeld Raum- und Bauplanung wird aufgehoben.
+Die Verordnung des SBFI vom 28. September 2009<sup>[^10]</sup> über die berufliche Grundbildung Zeichnerin/Zeichner mit eidgenössischem Fähigkeitszeugnis (EFZ) im Berufsfeld Raum- und Bauplanung wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -477,4 +479,6 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
 [^7]: Der Bildungsplan vom 16. Februar 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z
-[^8]: [AS 2009 5689;2017 7331 Ziff. I 83 und II 83]
+[^8]: SR 412.101.241
+[^9]: Berichtigung vom 5. Sept. 2025 (AS 2025 545).
+[^10]: [AS 2009 5689;2017 7331 Ziff. I 83 und II 83]
