@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Kontaminanten (Kontaminantenverordnung, VHK)"
 short: "VHK"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-156-20250701-de-xml-4.xml"
+version: "2025-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20250908/de/xml/fedlex-data-admin-ch-eli-cc-2017-156-20250908-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Höchstgehalte für Kontaminanten
 
 (Kontaminantenverordnung, VHK)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2025)
+vom 16. Dezember 2016 (Stand am 8. September 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -391,7 +391,9 @@ Bei der Untergrenze der Summe wird der Beitrag jedes nicht quantifizierten Epime
 |  | Getreide, unverarbeitet | 50 μg/kg | ausgenommen unverarbeitete Braugerste und übrige Gerste, unverarbeiteter Mais, unverarbeiteter Hartweizen, unverarbeiteter Hafer einschliesslich Spelzen, die nicht verzehrt werden; ausgenommen Mais, der zur Verarbeitung durch Nassmahlen bestimmt ist, und Reis |
 | " | Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder | 10 μg/kg | ausgenommen Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind) |
 | " | Getreideerzeugnisse | 20 μg/kg | zum unmittelbaren menschlichen Verzehr bestimmt; ausgenommen Hafer, Gerste, Mais und Hartweizen, die zum unmittelbaren menschlichen Verzehr bestimmt sind; ausgenommen Reis |
+| " | Getreide-Snacks und Frühstücksgetreide | 20 μg/kg | ausgenommen Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind); ausgenommen Haferflocken, Frühstücksgetreide mit einem Anteil von mindestens 50 % an Getreidekleie, Mahlerzeugnissen aus Haferkörnern, Mahlerzeugnissen aus Maiskörnern, Hafer-, Gerste-, Mais- oder Hartweizenvollkorngetreide, und zu weniger als oder zu mindestens 40 % bestehend aus Mahlerzeugnissen von Haferkörnern und Vollkornhafer |
 | " | Hafer | 100 μg/kg | zum unmittelbaren menschlichen Verzehr bestimmt |
+| " | Hafer, unverarbeitet | 1250 μg/kg | einschliesslich Spelzen, die nicht verzehrt werden |
 | " | Haferflocken | 100 μg/kg |  |
 | " | Hartweizen | 50 μg/kg | zum unmittelbaren menschlichen Verzehr bestimmt |
 | " | Hartweizen, unverarbeitet | 100 μg/kg |  |
