@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/63"
 title: "Ordonnance du DETEC du 14 janvier 2021 concernant les titres de vol du personnel navigant de l’aéronautique non réglés à l’échelon européen (OPNA)"
 short: "OPNA"
 lang: "fr"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/63/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2021-63-20210301-fr-xml-5.xml"
+version: "2025-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/63/20250908/fr/xml/fedlex-data-admin-ch-eli-cc-2021-63-20250908-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DETEC <br>concernant les titres de vol du personnel navigant de l�
 
 (OPNA)
 
-du 14 janvier 2021 (État le 1<sup>er</sup> mars 2021)
+du 14 janvier 2021 (État le 8 septembre 2025)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
 
@@ -1206,7 +1206,7 @@ Le cours d’instruction respecte les conditions de l’art. 60, a une durée de
 | Démarrage des moteurs | – Fonctionnalité |
 | Inverseur de poussée | – Fonctionnalité– Types de construction / design– Limitations |
 | Fonctionnement et surveillance des moteurs | – Réglages de puissance, plages de puissance– Limites de fonctionnement – Instruments de suivi des performances– Réglages de puissance, plages de puissance– Développement de la puissance et dangers possibles |
-|  | – Poussée maximale – Effets de la poussée réduite au décollage– Effets de la purge d’air sur les performances des moteurs– Limitations en cas de panne de moteur |
+| Poussée, aspects liés aux performances de vol, limitations | – Poussée maximale – Effets de la poussée réduite au décollage– Effets de la purge d’air sur les performances des moteurs– Limitations en cas de panne de moteur |
 
 ### 2 Procédures opérationnelles
 
@@ -1622,7 +1622,7 @@ Annexe 10
 [^6]: Cf. note de bas de page relative à l’art. 1, let. b.
 [^7]: Cf. note de bas de page relative à l’art. 1, let. c.
 [^8]: Cf. note de bas de page relative à l’art. 1, let. d.
-[^9]: Decision 2011/016/R of the Executive Director of the European Aviation Safety Agency of 15 December 2011 on Acceptable Means of Compliance and Guidance Material to Commission Regulation (EU) No 1178/2011 of 3 November 2011 laying down technical requirements and administrative procedures related to civil aviation aircrew pursuant to Regulation (EC) No 216/2008 of the European Parliament and of the Council, telle que modifiée en dernier lieu par l’Executive Director Decision 2020/0005/R, en particulier son annexe I «AMC & GM to Part‑FCL – Issue 1, Amendment 9». www.easa.europa.eu/home > Document Library > Agency Decisions > Agency Decisions.
+[^9]: Decision 2011/016/R of the Executive Director of the European Aviation Safety Agency of 15 December 2011 on Acceptable Means of Compliance and Guidance Material to Commission Regulation (EU) No 1178/2011 of 3 November 2011 laying down technical requirements and administrative procedures related to civil aviation aircrew pursuant to Regulation (EC) No 216/2008 of the European Parliament and of the Council, telle que modifiée en dernier lieu par l’Executive Director Decision 2020/0005/R, en particulier son annexe I «AMC & GM to Part‑FCL – Issue 1, Amendment 9». www.easa . europa.eu/home > Document Library > Agency Decisions > Agency Decisions.
 [^10]: Executive Director Decision 2018/004/R of 23 March 2018 issuing Acceptable Means of Compliance and Guidance Material to the Articles and to Part-BOP of Commission Regulation (EU) 2018/3951, telle que modifiée par l’Executive Director Decision 2020/003/R, en particulier son annexe I «AMC & GM to Part‑BFCL – Issue 1». www.easa.europa.eu/home > Document Library > Agency Decisions > Agency Decisions.
 [^11]: Executive Director Decision 2020/004/R of 18 March 2020 issuing Acceptable Means of Compliance and Guidance Material to Annex III (Part-SFCL) to Commission Implement-ing Regulation (EU) 2018/1976, en particulier son annexe «AMC & GM to Part-SFCL – Issue 1». www.easa.europa.eu/home > Document Library > Agency Decisions > Agency Decisions
 [^12]: RS 748.0
