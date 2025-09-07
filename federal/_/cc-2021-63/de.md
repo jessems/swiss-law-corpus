@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/63"
 title: "Verordnung des UVEK vom 14. Januar 2021 über die nicht europaweit geregelten Ausweise und Berechtigungen des Flugpersonals (VABFP)"
 short: "VABFP"
 lang: "de"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/63/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2021-63-20210301-de-xml-5.xml"
+version: "2025-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/63/20250908/de/xml/fedlex-data-admin-ch-eli-cc-2021-63-20250908-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK <br>über die nicht europaweit geregelten Ausweise und Berec
 
 (VABFP)
 
-vom 14. Januar 2021 (Stand am 1. März 2021)
+vom 14. Januar 2021 (Stand am 8. September 2025)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK),
 
@@ -966,8 +966,8 @@ Wer die Tätigkeit von Lehrberechtigten für Bordtechnik ausüben will, muss ein
 Bordtechnikerinnen und -techniker mit einer gültigen, ausländischen Lizenz oder einer Berechtigung, die eine Bordtechnikerlizenz mit Klassen- oder Musterberechtigung nach Artikel 56 erwerben wollen, müssen:
 
 - a. eine Ausbildung in den Sachgebieten Luftrecht und menschliches Leistungsvermögen absolviert haben, die Teil des ATPL-Ausbildungslehrgangs nach FCL.515 sind;
-- mindestens 100 Flugstunden auf dem entsprechenden Luftfahrzeugmuster absolviert haben; und
-- b. die Prüfung nach Anhang 9 bestanden haben.
+- b. mindestens 100 Flugstunden auf dem entsprechenden Luftfahrzeugmuster absolviert haben; und
+- c. die Prüfung nach Anhang 9 bestanden haben.
 
 <sup>2</sup>
 
@@ -1142,7 +1142,7 @@ Anhang 1
 | VMC | Visual meteorological conditions | Sichtflugwetterbedingungen |
 | VOR | Very high frequency omni-directional range | Ultrakurzwellen-Drehfunkfeuer |
 
-Anhang 2
+aAnhang 2
 
 (Art. 16 Abs. 4, 27 Abs. 4 und 39 Abs. 4,)
 
