@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Regolamento del Consiglio nazionale del 3 ottobre 2003 (RCN)"
 short: "RCN"
 lang: "it"
-version: "2025-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20250505/it/xml/fedlex-data-admin-ch-eli-cc-2003-514-20250505-it-xml-1.xml"
+version: "2025-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20250908/it/xml/fedlex-data-admin-ch-eli-cc-2003-514-20250908-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento del Consiglio nazionale
 
 (RCN)
 
-del 3 ottobre 2003 (Stato 5 maggio 2025)
+del 3 ottobre 2003 (Stato 8 settembre 2025)
 
 Il Consiglio nazionale,
 
@@ -334,9 +334,11 @@ Gli oggetti in deliberazione ai sensi dell’articolo 71 LParl sono esaminati pr
 
 ### a. Iniziative parlamentari e interventi
 
-###### Art. 25 Presentazione
+###### Art. 25[^18] Presentazione
 
-Un deputato o un gruppo parlamentare può presentare per scritto un’iniziativa o un intervento durante una seduta della Camera.
+<sup>1</sup> Un deputato o un gruppo parlamentare può presentare per scritto un’iniziativa o un intervento durante una sessione ordinaria o straordinaria.
+
+<sup>2</sup> ...
 
 ###### Art. 26 Motivazione
 
@@ -344,27 +346,27 @@ Un deputato o un gruppo parlamentare può presentare per scritto un’iniziativa
 
 <sup>2</sup> Per le iniziative, la motivazione dev’essere allegata; per le mozioni, i postulati e le interpellanze, può esserlo.
 
-###### Art. 27[^18] Risposta agli interventi
+###### Art. 27[^19] Risposta agli interventi
 
 Se, eccezionalmente, il destinatario di un intervento non è in grado di rispettare i termini, ne informa l’Ufficio e l’autore indicandone il motivo.
 
-###### Art. 28 Trattazione nella Camera; disposizioni generali[^19]
+###### Art. 28 Trattazione nella Camera; disposizioni generali[^20]
 
-<sup>1</sup> Almeno otto ore di ogni sessione ordinaria sono dedicate all’esame preliminare delle iniziative parlamentari e alla trattazione degli interventi parlamentari (senza le interpellanze dichiarate urgenti). Se, eccezionalmente, possono essere dedicate alla trattazione meno di otto ore di una sessione, il tempo è recuperato nella sessione successiva.[^20]
+<sup>1</sup> Almeno otto ore di ogni sessione ordinaria sono dedicate all’esame preliminare delle iniziative parlamentari e alla trattazione degli interventi parlamentari (senza le interpellanze dichiarate urgenti). Se, eccezionalmente, possono essere dedicate alla trattazione meno di otto ore di una sessione, il tempo è recuperato nella sessione successiva.[^21]
 
-<sup>2</sup> Gli interventi di singoli deputati o gruppi parlamentari che concernono lo stesso o un analogo oggetto sono trattati nell’ordine in cui sono stati presentati. Gli interventi che il Consiglio federale propone di accogliere e che sono controversi in seno alla Camera sono trattati prima degli interventi che il Consiglio federale propone di respingere.[^21]
+<sup>2</sup> Gli interventi di singoli deputati o gruppi parlamentari che concernono lo stesso o un analogo oggetto sono trattati nell’ordine in cui sono stati presentati. Gli interventi che il Consiglio federale propone di accogliere e che sono controversi in seno alla Camera sono trattati prima degli interventi che il Consiglio federale propone di respingere.[^22]
 
 <sup>3</sup> Le iniziative parlamentari che in commissione sono state sostenute da meno di un quinto dei membri sono trattate nella Camera in procedura scritta (art. 49).
 
 <sup>4</sup> L’interpellante può dichiarare di essere o no soddisfatto della risposta data dal Consiglio federale anche se la Camera rifiuta di discutere l’interpellanza.
 
-###### Art. 28a[^22] Trattazione delle mozioni e dei postulati nella Camera
+###### Art. 28a[^23] Trattazione delle mozioni e dei postulati nella Camera
 
 <sup>1</sup> Le mozioni accolte dall’altra Camera e le mozioni e i postulati di commissione sono trattati definitivamente al più tardi nella seconda sessione ordinaria rispettivamente dopo il loro accoglimento e il parere del Consiglio federale.
 
-<sup>2</sup> ...[^23]
+<sup>2</sup> ...[^24]
 
-###### Art. 28b[^24] Esame preliminare delle iniziative parlamentari nella Camera
+###### Art. 28b[^25] Esame preliminare delle iniziative parlamentari nella Camera
 
 <sup>1</sup> La commissione alla quale è stata assegnata per esame preliminare l’iniziativa parlamentare di un deputato o di un gruppo parlamentare decide entro un anno dall’assegnazione se dare seguito all’iniziativa o se proporre alla Camera di non darle seguito.
 
@@ -372,13 +374,13 @@ Se, eccezionalmente, il destinatario di un intervento non è in grado di rispett
 
 <sup>3</sup> Se il Consiglio degli Stati dà seguito a un’iniziativa parlamentare, la camera la esamina al più tardi nella seconda sessione ordinaria dopo la decisione del Consiglio degli Stati.
 
-<sup>4</sup> ...[^25]
+<sup>4</sup> ...[^26]
 
 ###### Art. 29 Cofirmatari
 
 <sup>1</sup> Le iniziative parlamentari e gli interventi possono essere firmati da più deputati. Ne è considerato autore il primo firmatario.
 
-<sup>1bis</sup> ...[^26]
+<sup>1bis</sup> ...[^27]
 
 <sup>2</sup> L’autore può ritirare l’iniziativa o l’intervento anche senza il consenso dei cofirmatari.
 
@@ -391,13 +393,13 @@ Se, eccezionalmente, il destinatario di un intervento non è in grado di rispett
 La dichiarazione d’urgenza compete:
 
 - a. all’Ufficio per le interpellanze, salvo decisione contraria della Camera;
-- b. al presidente della Camera per le interrogazioni; se il presidente nega l’urgenza, l’Ufficio decide definitivamente.[^27]
+- b. al presidente della Camera per le interrogazioni; se il presidente nega l’urgenza, l’Ufficio decide definitivamente.[^28]
 
-<sup>3</sup> Le interpellanze urgenti e le interrogazioni urgenti devono essere presentate il più tardi all’inizio della terza seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso della stessa sessione.[^28]
+<sup>3</sup> Le interpellanze urgenti e le interrogazioni urgenti devono essere presentate il più tardi all’inizio della terza seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso della stessa sessione.[^29]
 
-<sup>4</sup> L’Ufficio può, d’intesa con il suo autore, trasformare un’interpellanza urgente in un’interrogazione urgente.[^29]
+<sup>4</sup> L’Ufficio può, d’intesa con il suo autore, trasformare un’interpellanza urgente in un’interrogazione urgente.[^30]
 
-### a<sup>bis</sup>.[^30] Dibattito d’attualità
+### a<sup>bis</sup>.[^31] Dibattito d’attualità
 
 ###### Art. 30a
 
@@ -411,13 +413,13 @@ La dichiarazione d’urgenza compete:
 
 <sup>1</sup> La seconda e la terza settimana della sessione iniziano con un’ora delle domande, dedicata a questioni d’attualità; essa può protrarsi fino a 90 minuti al massimo.
 
-<sup>2</sup> Le domande devono essere presentate per scritto, in termini succinti e senza motivazione, entro il mezzogiorno del mercoledì antecedente, prima della fine della seduta della Camera.[^31]
+<sup>2</sup> Le domande devono essere presentate per scritto, in termini succinti e senza motivazione, entro il mezzogiorno del mercoledì antecedente, prima della fine della seduta della Camera.[^32]
 
 <sup>3</sup> Il testo delle domande è distribuito ai deputati prima dell’inizio della seduta; non ne è data lettura.
 
 <sup>4</sup> Se l’interrogante è presente in aula, il rappresentante del Consiglio federale risponde brevemente. L’interrogante può porre una pertinente domanda supplementare.
 
-<sup>4bis</sup> ...[^32]
+<sup>4bis</sup> ...[^33]
 
 <sup>5</sup> Alle domande di ugual tenore o tematicamente affini si risponde in blocco.
 
@@ -439,9 +441,9 @@ La dichiarazione d’urgenza compete:
 
 <sup>2</sup> Su proposta di un deputato, la Camera può decidere d’aprire la discussione su una tale dichiarazione.
 
-### d.[^33] Programma di legislatura
+### d.[^34] Programma di legislatura
 
-###### Art. 33a[^34]
+###### Art. 33a[^35]
 
 ###### Art. 33b Proposte
 
@@ -451,11 +453,11 @@ La dichiarazione d’urgenza compete:
 
 <sup>3</sup> Il termine per la presentazione delle proposte è comunicato ai gruppi parlamentari e ai deputati il più tardi tre settimane prima della scadenza.
 
-<sup>4</sup> ... [^35]
+<sup>4</sup> ... [^36]
 
 ###### Art. 33c Dibattito organizzato
 
-<sup>1</sup> Per la deliberazione sul programma di legislatura (pareri preliminari di carattere generale del rappresentante del Consiglio federale e dei portavoce dei gruppi parlamentari nonché deliberazione di dettaglio sulle proposte della commissione) si procede a un dibattito organizzato secondo l’articolo 47.[^36]
+<sup>1</sup> Per la deliberazione sul programma di legislatura (pareri preliminari di carattere generale del rappresentante del Consiglio federale e dei portavoce dei gruppi parlamentari nonché deliberazione di dettaglio sulle proposte della commissione) si procede a un dibattito organizzato secondo l’articolo 47.[^37]
 
 <sup>2</sup> Il tempo di parola complessivo e la sua ripartizione sono stabiliti prima che la commissione incaricata dell’esame preliminare inizi a deliberare sul decreto federale.
 
@@ -463,9 +465,9 @@ La dichiarazione d’urgenza compete:
 
 ### e. ...
 
-###### Art. 33c<sup>bis</sup>[^37]
+###### Art. 33c<sup>bis</sup>[^38]
 
-### f.[^38] Immunità relativa
+### f.[^39] Immunità relativa
 
 ###### Art. 33c<sup>ter</sup>
 
@@ -473,7 +475,7 @@ La Commissione dell’immunità è competente per trattare le richieste di soppr
 
 ## Sezione 3: Organizzazione delle sedute della Camera
 
-###### Art. 33d[^39] Sessioni
+###### Art. 33d[^40] Sessioni
 
 <sup>1</sup>
 
@@ -520,10 +522,10 @@ L’ordine del giorno è comunicato:
 Per ogni seduta, il segretario della Camera redige un verbale nella lingua del presidente. Il verbale menziona:
 
 - a. gli oggetti in deliberazione trattati o ritirati;
-- b.[^40] ...
+- b.[^41] ...
 - c. le proposte;
 - d. il risultato di votazioni ed elezioni;
-- e.[^41] i nomi dei deputati assenti; se un deputato è scusato ai sensi dell’articolo 57 capoverso 4 lettera e, lo si indica espressamente;
+- e.[^42] i nomi dei deputati assenti; se un deputato è scusato ai sensi dell’articolo 57 capoverso 4 lettera e, lo si indica espressamente;
 - f. le comunicazioni del presidente.
 
 <sup>2</sup> Il verbale va sottoposto per approvazione al presidente.
@@ -538,7 +540,7 @@ Per ogni seduta, il segretario della Camera redige un verbale nella lingua del p
 
 Il presidente accerta se la Camera è in numero legale:
 
-- a. prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^42];
+- a. prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^43];
 - b. a richiesta di un deputato.
 
 ###### Art. 39 Richiamo all’ordine
@@ -621,8 +623,8 @@ Gli oggetti in deliberazione sono discussi in una delle seguenti forme:
 
 - I: dibattito libero;
 - II: dibattito organizzato;
-- IIIa:[^43] dibattito dei gruppi;
-- IIIb:[^44] dibattito dei gruppi breve;
+- IIIa:[^44] dibattito dei gruppi;
+- IIIb:[^45] dibattito dei gruppi breve;
 - IV: dibattito breve;
 - V: procedura scritta.
 
@@ -630,9 +632,9 @@ Gli oggetti in deliberazione sono discussi in una delle seguenti forme:
 
 <sup>3</sup> Indipendentemente dalla forma della discussione, i relatori della commissione e il rappresentante del Consiglio federale possono chiedere la parola su ogni oggetto in deliberazione.
 
-<sup>4</sup> Indipendentemente dalla forma della discussione, le iniziative parlamentari, le mozioni e i postulati possono essere motivati oralmente dai rispettivi autori. Ha inoltre diritto di parola chi per primo ha proposto la reiezione dell’intervento. Gli interpellanti ricevono la parola se viene decisa la discussione.[^45]
+<sup>4</sup> Indipendentemente dalla forma della discussione, le iniziative parlamentari, le mozioni e i postulati possono essere motivati oralmente dai rispettivi autori. Ha inoltre diritto di parola chi per primo ha proposto la reiezione dell’intervento. Gli interpellanti ricevono la parola se viene decisa la discussione.[^46]
 
-<sup>5</sup> Indipendentemente dalla forma della discussione, in occasione dell’esame preliminare di un’iniziativa cantonale un deputato del Cantone che ha depositato l’iniziativa può motivarla oralmente a condizione che sia stato designato dalla maggioranza dei deputati del Cantone interessato.[^46]
+<sup>5</sup> Indipendentemente dalla forma della discussione, in occasione dell’esame preliminare di un’iniziativa cantonale un deputato del Cantone che ha depositato l’iniziativa può motivarla oralmente a condizione che sia stato designato dalla maggioranza dei deputati del Cantone interessato.[^47]
 
 ###### Art. 47 Dibattito organizzato
 
@@ -643,21 +645,21 @@ Si può procedere a un dibattito organizzato in particolare:
 - a. per il dibattito d’entrata in materia;
 - b. per deliberare su un’interpellanza o su un rapporto.
 
-<sup>2</sup> L’Ufficio stabilisce un tempo di parola complessivo per i gruppi parlamentari e lo ripartisce in funzione della loro forza all’interno della Camera.[^47]
+<sup>2</sup> L’Ufficio stabilisce un tempo di parola complessivo per i gruppi parlamentari e lo ripartisce in funzione della loro forza all’interno della Camera.[^48]
 
-<sup>3</sup> ...[^48]
+<sup>3</sup> ...[^49]
 
 <sup>4</sup> I gruppi comunicano tempestivamente come intendono ripartire tra i loro membri il tempo di parola che loro spetta.
 
 <sup>5</sup> Ai deputati che non fanno parte di nessun gruppo è messa a disposizione una congrua parte del tempo di parola complessivo.
 
-###### Art. 48 Dibattito dei gruppi e dibattito breve[^49]
+###### Art. 48 Dibattito dei gruppi e dibattito breve[^50]
 
-<sup>1</sup> Nel dibattito dei gruppi hanno diritto di parola soltanto i portavoce dei gruppi parlamentari e i proponenti. Nel dibattito dei gruppi ridotto il tempo di parola previsto per il dibattito di entrata in materia dall’articolo 44 è dimezzato, eccezion fatta per il tempo di parola assegnato agli altri oratori di cui all’articolo 44 capoverso 1 lettera d.[^50]
+<sup>1</sup> Nel dibattito dei gruppi hanno diritto di parola soltanto i portavoce dei gruppi parlamentari e i proponenti. Nel dibattito dei gruppi ridotto il tempo di parola previsto per il dibattito di entrata in materia dall’articolo 44 è dimezzato, eccezion fatta per il tempo di parola assegnato agli altri oratori di cui all’articolo 44 capoverso 1 lettera d.[^51]
 
 <sup>2</sup> Nel dibattito breve, hanno diritto di parola soltanto i relatori delle minoranze delle commissioni.
 
-<sup>2bis</sup> Nel dibattito breve su mozioni e postulati di singoli deputati o di gruppi, ha diritto di parola il primo deputato che ha proposto la reiezione dell’intervento.[^51]
+<sup>2bis</sup> Nel dibattito breve su mozioni e postulati di singoli deputati o di gruppi, ha diritto di parola il primo deputato che ha proposto la reiezione dell’intervento.[^52]
 
 <sup>3</sup> Rimane salvo in ogni caso l’articolo 46 capoversi 3 e 4.
 
@@ -677,7 +679,7 @@ Si può procedere a un dibattito organizzato in particolare:
 
 <sup>4</sup> Le proposte sono sottoposte all’esame preliminare della commissione di merito a richiesta della commissione medesima o se la Camera lo decide.
 
-<sup>5</sup> Le proposte concernenti oggetti in deliberazione discussi nelle forme I–III possono essere motivate oralmente. Quelle concernenti oggetti discussi nelle forme IV e V possono essere motivate soltanto per scritto. Rimane salvo l’articolo 46 capoversi 3 e 4.[^52]
+<sup>5</sup> Le proposte concernenti oggetti in deliberazione discussi nelle forme I–III possono essere motivate oralmente. Quelle concernenti oggetti discussi nelle forme IV e V possono essere motivate soltanto per scritto. Rimane salvo l’articolo 46 capoversi 3 e 4.[^53]
 
 <sup>6</sup> Se sono presentate più proposte di ugual tenore in merito ad oggetti in deliberazione discussi nelle forme I–III, è data la parola a chi ha presentato la prima proposta. Gli altri proponenti possono fare una breve dichiarazione supplementare.
 
@@ -729,7 +731,7 @@ Prima della votazione, il presidente riepiloga brevemente le proposte e propone 
 
 <sup>2</sup> Il presidente comunica il risultato della votazione.
 
-<sup>3</sup> Il risultato è pubblicato sotto forma di elenco nominativo.[^53]
+<sup>3</sup> Il risultato è pubblicato sotto forma di elenco nominativo.[^54]
 
 <sup>4</sup>
 
@@ -739,23 +741,23 @@ Sull’elenco nominativo si menziona per ogni deputato se:
 - b. ha votato «no»;
 - c. si è astenuto;
 - d. non ha partecipato al voto; o
-- e.[^54] è scusato; è considerato scusato il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua assenza per l’intera durata della stessa a causa di un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl, a causa di un decesso avvenuto nella stretta cerchia familiare o a causa di maternità, paternità, infortunio o malattia.[^55]
+- e.[^55] è scusato; è considerato scusato il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua assenza per l’intera durata della stessa a causa di un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl, a causa di un decesso avvenuto nella stretta cerchia familiare o a causa di maternità, paternità, infortunio o malattia.[^56]
 
-<sup>5</sup> ...[^56]
+<sup>5</sup> ...[^57]
 
-###### Art. 58[^57] Eccezioni all’espressione del voto mediante procedimento elettronico
+###### Art. 58[^58] Eccezioni all’espressione del voto mediante procedimento elettronico
 
 <sup>1</sup> In caso di deliberazione segreta o di difetto del sistema di voto elettronico, la votazione si svolge per alzata e seduta o mediante un segno oppure per appello nominale (art. 60 cpv. 1).
 
-### <sup>2</sup> Il numero di voti è accertato.
+<sup>2</sup> Il numero di voti è accertato.
 
-###### Art. 58a[^58]
+###### Art. 58a[^59]
 
-###### Art. 59[^59]
+###### Art. 59[^60]
 
 ###### Art. 60 Votazione per appello nominale
 
-<sup>1</sup> La votazione si svolge per appello nominale se la mozione d’ordine presentata a tal fine è accolta da almeno 30 deputati. Salvo nei casi di deliberazione segreta, il risultato della votazione è pubblicato secondo l’articolo 57.[^60]
+<sup>1</sup> La votazione si svolge per appello nominale se la mozione d’ordine presentata a tal fine è accolta da almeno 30 deputati. Salvo nei casi di deliberazione segreta, il risultato della votazione è pubblicato secondo l’articolo 57.[^61]
 
 <sup>2</sup> Nella votazione per appello nominale i deputati, nominati in ordine alfabetico, rispondono dal loro banco con «sì» o «no» oppure con «astensione» al quesito posto dal presidente.
 
@@ -802,11 +804,11 @@ Durante la sessione hanno accesso all’aula della Camera e alle sale laterali (
 
 ###### Art. 63 Diritto previgente: abrogazione
 
-Il regolamento del Consiglio nazionale del 22 giugno 1990[^61] è abrogato.
+Il regolamento del Consiglio nazionale del 22 giugno 1990[^62] è abrogato.
 
 ###### Art. 64 Disposizioni transitorie per la verifica dei poteri
 
-<sup>1</sup> Fino all’entrata in vigore dell’articolo 189 capoverso 1 lettera f della Costituzione federale nel tenore del 12 marzo 2000[^62], la Camera, su proposta dell’Ufficio provvisorio, decide sui ricorsi elettorali contro le decisioni di un governo cantonale concernenti la validità di un’elezione al Consiglio nazionale.
+<sup>1</sup> Fino all’entrata in vigore dell’articolo 189 capoverso 1 lettera f della Costituzione federale nel tenore del 12 marzo 2000[^63], la Camera, su proposta dell’Ufficio provvisorio, decide sui ricorsi elettorali contro le decisioni di un governo cantonale concernenti la validità di un’elezione al Consiglio nazionale.
 
 <sup>2</sup>
 
@@ -821,7 +823,7 @@ La Camera decide inoltre sui ricorsi:
 
 Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente alla legge sul Parlamento.
 
-# Disposizioni transitorie della modifica del 3 ottobre 2008[^63]
+# Disposizioni transitorie della modifica del 3 ottobre 2008[^64]
 
 *1. Disposizione transitoria dell’articolo 15*
 
@@ -831,7 +833,7 @@ Un gruppo parlamentare che, secondo l’articolo 15 capoverso 1 lettera a, ha di
 
 Gli articoli 28*a* e 28*b* si applicano alle iniziative parlamentari, alle mozioni e ai postulati non ancora presentati al momento dell’entrata in vigore della modifica del 3 ottobre 2008.
 
-# Disposizione transitoria della modifica del 12 dicembre 2014[^64]
+# Disposizione transitoria della modifica del 12 dicembre 2014[^65]
 
 L’articolo 28 capoverso 2 secondo periodo si applica agli interventi che divengono controversi in seno alla Camera dopo l’entrata in vigore della modifica del 12 dicembre 2014.
 
@@ -852,50 +854,51 @@ L’articolo 28 capoverso 2 secondo periodo si applica agli interventi che diven
 [^15]: Introdotto dalla cifra I del D del CN del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3473; FF 2017 5807 5873).
 [^16]: Abrogato dalla cifra I del D del CN del 30 set. 2011 (Commissione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
 [^17]: Introdotto dalla cifra I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
-[^18]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^18]: Nuovo testo giusta la cifra I del D del CN del 21 mar. 2025 (Presentazione di interventi e iniziative parlamentari), in vigore dall’8 set. 2025 (RU 2025 531; FF 2024 1799; 2462). Il cpv. 2 entra in vigore ulteriormente.
 [^19]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 [^20]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^21]: Per. introdotto dalla cifra I del D del CN del 12 dic. 2014 (Trattazione prioritaria degli interventi parlamentari controversi in seno alla Camera), in vigore dal 2 mar. 2015 (RU 2015 649; FF 2014 8145). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^22]: Introdotto dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^23]: Introdotto dalla cifra I del D del CN del 17 dic. 2010 (RU 2011 637; FF 2010 7133 7141). Abrogato dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), con effetto dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^24]: Introdotto dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^25]: Abrogato dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), con effetto dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^26]: Introdotto dalla cifra I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
-[^27]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^28]: Nuovo testo giusta la cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^21]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^22]: Per. introdotto dalla cifra I del D del CN del 12 dic. 2014 (Trattazione prioritaria degli interventi parlamentari controversi in seno alla Camera), in vigore dal 2 mar. 2015 (RU 2015 649; FF 2014 8145). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^23]: Introdotto dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^24]: Introdotto dalla cifra I del D del CN del 17 dic. 2010 (RU 2011 637; FF 2010 7133 7141). Abrogato dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), con effetto dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^25]: Introdotto dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^26]: Abrogato dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), con effetto dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^27]: Introdotto dalla cifra I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
+[^28]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 [^29]: Nuovo testo giusta la cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^30]: Introdotto dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^31]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^32]: Introdotto dalla cifra I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
-[^33]: Introdotto dalla cifra I del D del CN del 22 giu. 2007 (Programma di legislatura), in vigore dal 1° dic. 2007 (RU 2007 3773 5231; FF 2006 1715 1735).
-[^34]: Abrogato dalla D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
+[^30]: Nuovo testo giusta la cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^31]: Introdotto dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^32]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^33]: Introdotto dalla cifra I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
+[^34]: Introdotto dalla cifra I del D del CN del 22 giu. 2007 (Programma di legislatura), in vigore dal 1° dic. 2007 (RU 2007 3773 5231; FF 2006 1715 1735).
 [^35]: Abrogato dalla D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
-[^36]: Nuovo testo giusta la cifra I del D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
-[^37]: Introdotto dalla cifra I del D del CN del 19 dic. 2008 (Rapporto di gestione del Consiglio federale) (RU 2009 699; FF 2008 939 949). Abrogato della cifra I del D del CN del 29 set. 2017 (Rapporto di gestione del Consiglio federale), con effetto dal 1° gen. 2018 (RU 2017 5141; FF 2017 2977 2983).
-[^38]: Introdotto dalla cifra I del D del CN del 30 set. 2011 (Commissione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
-[^39]: Introdotto dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^40]: Abrogata dalla cifra I del D del CN del 26 set. 2014 (Considerare il decesso di un parente come motivo d’impedimento), con effetto dal 24 nov. 2014 (RU 2014 3621; FF 2014 6193).
-[^41]: Nuovo testo giusta la cifra I del D del CN del 26 set. 2014 (Considerare il decesso di un parente come motivo d’impedimento), in vigore dal 24 nov. 2014 (RU 2014 3621; FF 2014 6193).
-[^42]: RS 101
-[^43]: Originario n. III. Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^44]: Introdotta dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^45]: Nuovo testo giusta la cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^46]: Introdotto dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^47]: Nuovo testo giusta la cifra I del D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
-[^48]: Abrogato dalla D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), con effetto dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
-[^49]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^36]: Abrogato dalla D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
+[^37]: Nuovo testo giusta la cifra I del D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
+[^38]: Introdotto dalla cifra I del D del CN del 19 dic. 2008 (Rapporto di gestione del Consiglio federale) (RU 2009 699; FF 2008 939 949). Abrogato della cifra I del D del CN del 29 set. 2017 (Rapporto di gestione del Consiglio federale), con effetto dal 1° gen. 2018 (RU 2017 5141; FF 2017 2977 2983).
+[^39]: Introdotto dalla cifra I del D del CN del 30 set. 2011 (Commissione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
+[^40]: Introdotto dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^41]: Abrogata dalla cifra I del D del CN del 26 set. 2014 (Considerare il decesso di un parente come motivo d’impedimento), con effetto dal 24 nov. 2014 (RU 2014 3621; FF 2014 6193).
+[^42]: Nuovo testo giusta la cifra I del D del CN del 26 set. 2014 (Considerare il decesso di un parente come motivo d’impedimento), in vigore dal 24 nov. 2014 (RU 2014 3621; FF 2014 6193).
+[^43]: RS 101
+[^44]: Originario n. III. Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^45]: Introdotta dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^46]: Nuovo testo giusta la cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^47]: Introdotto dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^48]: Nuovo testo giusta la cifra I del D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
+[^49]: Abrogato dalla D del CN del 25 set. 2015 (Procedura relativa al programma di legislatura), con effetto dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
 [^50]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^51]: Introdotta dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^52]: Terzo per. introdotto dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
-[^53]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^54]: Nuovo testo giusta la cifra I del D del CN del 18 mar. 2022 (Miglioramenti del funzionamento del Parlamento, in particolare in situazioni di crisi), in vigore dal 1° gen. 2021 (RU 2022 295; FF 2022 301, 433).
-[^55]: Nuovo testo giusta la cifra I del D del CN del 1° ott. 2010 (Assenze giustificate dalle votazioni sugli elenchi nominativi), in vigore dal 29 nov. 2010 (RU 2011 1; FF 2010 5261 5271).
-[^56]: Abrogato dalla cifra I del D del CN del 3 ott. 2008, con effetto dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-[^57]: Nuovo testo giusta la cifra I del D del CN del 21 mar. 2025 (Consentire di nuovo la votazione senza appello nominale), in vigore dal 5 mag. 2025 (RU 2025 183; FF 2025 501).
-[^58]: Introdotto dalla cifra I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
-[^59]: Abrogato dalla cifra I del D del CN del 15 giu. 2018, con effetto dal 26 nov. 2018 (RU 2018 3473; FF 2017 5807 5873).
-[^60]: Nuovo testo giusta la cifra I del D del CN del 21 mar. 2025 (Consentire di nuovo la votazione senza appello nominale), in vigore dal 5 mag. 2025 (RU 2025 183; FF 2025 501).
-[^61]: [RU 1990 954, 1991 2158, 1992 505; 1994 362 2150, 1995 530 4358, 1998 782, 1999 161 2612]
-[^62]: RS 101. Questo art. è entrato in vigore il 1° gen. 2007.
-[^63]: RU 2009 733
-[^64]: RU 2015 649
+[^51]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^52]: Introdotta dalla cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^53]: Terzo per. introdotto dalla cifra I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011 6049 6085).
+[^54]: Nuovo testo giusta la cifra I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^55]: Nuovo testo giusta la cifra I del D del CN del 18 mar. 2022 (Miglioramenti del funzionamento del Parlamento, in particolare in situazioni di crisi), in vigore dal 1° gen. 2021 (RU 2022 295; FF 2022 301, 433).
+[^56]: Nuovo testo giusta la cifra I del D del CN del 1° ott. 2010 (Assenze giustificate dalle votazioni sugli elenchi nominativi), in vigore dal 29 nov. 2010 (RU 2011 1; FF 2010 5261 5271).
+[^57]: Abrogato dalla cifra I del D del CN del 3 ott. 2008, con effetto dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+[^58]: Nuovo testo giusta la cifra I del D del CN del 21 mar. 2025 (Consentire di nuovo la votazione senza appello nominale), in vigore dal 5 mag. 2025 (RU 2025 183; FF 2025 501).
+[^59]: Introdotto dalla cifra I del D del CN del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CN non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1601; FF 2020 3901).
+[^60]: Abrogato dalla cifra I del D del CN del 15 giu. 2018, con effetto dal 26 nov. 2018 (RU 2018 3473; FF 2017 5807 5873).
+[^61]: Nuovo testo giusta la cifra I del D del CN del 21 mar. 2025 (Consentire di nuovo la votazione senza appello nominale), in vigore dal 5 mag. 2025 (RU 2025 183; FF 2025 501).
+[^62]: [RU 1990 954, 1991 2158, 1992 505; 1994 362 2150, 1995 530 4358, 1998 782, 1999 161 2612]
+[^63]: RS 101. Questo art. è entrato in vigore il 1° gen. 2007.
+[^64]: RU 2009 733
+[^65]: RU 2015 649

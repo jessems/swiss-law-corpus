@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Règlement du Conseil national du 3 octobre 2003 (RCN)"
 short: "RCN"
 lang: "fr"
-version: "2025-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20250505/fr/xml/fedlex-data-admin-ch-eli-cc-2003-514-20250505-fr-xml-1.xml"
+version: "2025-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20250908/fr/xml/fedlex-data-admin-ch-eli-cc-2003-514-20250908-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement du Conseil national
 
 (RCN)
 
-du 3 octobre 2003 (État le 5 mai 2025)
+du 3 octobre 2003 (État le 8 septembre 2025)
 
 Le Conseil national,
 
@@ -334,9 +334,11 @@ Les commissions compétentes procèdent à l’examen préalable des objets soum
 
 ### a. Initiatives parlementaires et interventions
 
-###### Art. 25 Dépôt
+###### Art. 25[^18] Dépôt
 
-Tout député ou groupe peut déposer par écrit une initiative parlementaire ou une intervention pendant la séance du conseil.
+<sup>1</sup> Tout député ou groupe peut déposer par écrit une initiative parlementaire ou une intervention pendant une session ordinaire ou pendant une session extraordinaire.
+
+<sup>2</sup> …
 
 ###### Art. 26 Développement
 
@@ -344,27 +346,27 @@ Tout député ou groupe peut déposer par écrit une initiative parlementaire ou
 
 <sup>2</sup> Un développement séparé doit être adjoint à toute initiative parlementaire. Il est facultatif pour les motions, les postulats et les interpellations.
 
-###### Art. 27[^18] Réponse aux interventions
+###### Art. 27[^19] Réponse aux interventions
 
 Si, exceptionnellement, le destinataire d’une intervention ne peut y répondre dans les délais, il en informe le bureau et l’auteur de l’intervention, en indiquant les raisons du retard.
 
-###### Art. 28 Examen par le conseil, dispositions générales[^19]
+###### Art. 28 Examen par le conseil, dispositions générales[^20]
 
-<sup>1</sup> Lors de chaque session ordinaire, huit heures au moins sont consacrées à l’examen préalable des initiatives parlementaires et à l’examen des interventions parlementaires (sans les interpellations déclarées urgentes). Si, exceptionnellement, le temps consacré à cet examen est inférieur à huit heures lors d’une session, il est prolongé d’autant lors de la session suivante.[^20]
+<sup>1</sup> Lors de chaque session ordinaire, huit heures au moins sont consacrées à l’examen préalable des initiatives parlementaires et à l’examen des interventions parlementaires (sans les interpellations déclarées urgentes). Si, exceptionnellement, le temps consacré à cet examen est inférieur à huit heures lors d’une session, il est prolongé d’autant lors de la session suivante.[^21]
 
-<sup>2</sup> Les interventions déposées par les députés, par les groupes et concernant un même sujet ou un sujet de nature analogue, sont examinées dans l’ordre de leur dépôt. Les interventions que le Conseil fédéral propose d’accepter et qui sont combattues au sein du conseil sont traitées avant les interventions que le Conseil fédéral propose de rejeter.[^21]
+<sup>2</sup> Les interventions déposées par les députés, par les groupes et concernant un même sujet ou un sujet de nature analogue, sont examinées dans l’ordre de leur dépôt. Les interventions que le Conseil fédéral propose d’accepter et qui sont combattues au sein du conseil sont traitées avant les interventions que le Conseil fédéral propose de rejeter.[^22]
 
 <sup>3</sup> Les initiatives parlementaires qui, en commission, ont été appuyées par moins d’un cinquième des membres, sont examinées en procédure écrite (art. 49).
 
 <sup>4</sup> L’auteur d’une interpellation peut indiquer s’il est satisfait de la réponse fournie par le Conseil fédéral, même lorsque le conseil refuse de débattre de l’interpellation concernée.
 
-###### Art. 28a[^22] Examen des motions et des postulats par le conseil
+###### Art. 28a[^23] Examen des motions et des postulats par le conseil
 
 <sup>1</sup> Le conseil achève l’examen des motions adoptées par le Conseil des États ainsi que des motions et des postulats déposés par une commission au plus tard à la deuxième session ordinaire suivant leur adoption ou la publication de l’avis du Conseil fédéral.
 
-<sup>2</sup> ...[^23]
+<sup>2</sup> ...[^24]
 
-###### Art. 28b[^24] Examen préalable des initiatives parlementaires par le conseil
+###### Art. 28b[^25] Examen préalable des initiatives parlementaires par le conseil
 
 <sup>1</sup> Après qu’une initiative parlementaire déposée par un député ou un groupe a été soumise à la commission pour examen préalable, celle-ci décide dans un délai d’un an si elle donne suite à l’initiative ou si elle propose au conseil de ne pas y donner suite.
 
@@ -372,13 +374,13 @@ Si, exceptionnellement, le destinataire d’une intervention ne peut y répondre
 
 <sup>3</sup> Si le Conseil des États donne suite à une initiative, le conseil l’examine au plus tard à la deuxième session ordinaire suivant cette décision.
 
-<sup>4</sup> ...[^25]
+<sup>4</sup> ...[^26]
 
 ###### Art. 29 Cosignataires
 
 <sup>1</sup> Une initiative parlementaire ou une intervention peut être signée par plusieurs députés. Le premier signataire en est considéré l’auteur.
 
-<sup>1bis</sup> ...[^26]
+<sup>1bis</sup> ...[^27]
 
 <sup>2</sup> L’auteur d’une initiative ou d’une intervention peut la retirer sans le consentement des cosignataires.
 
@@ -391,13 +393,13 @@ Si, exceptionnellement, le destinataire d’une intervention ne peut y répondre
 L’urgence est déclarée:
 
 - a. pour les interpellations, par le bureau, sauf décision contraire du conseil;
-- b. pour les questions, par le président; si celui-ci la refuse, le bureau statue.[^27]
+- b. pour les questions, par le président; si celui-ci la refuse, le bureau statue.[^28]
 
-<sup>3</sup> Une interpellation urgente ou une question urgente doit avoir été déposée au plus tard au début de la troisième séance d’une session de trois semaines. Le Conseil fédéral y répond au cours de la même session.[^28]
+<sup>3</sup> Une interpellation urgente ou une question urgente doit avoir été déposée au plus tard au début de la troisième séance d’une session de trois semaines. Le Conseil fédéral y répond au cours de la même session.[^29]
 
-<sup>4</sup> Avec l’accord de son auteur, le bureau peut transformer une interpellation urgente en une question urgente.[^29]
+<sup>4</sup> Avec l’accord de son auteur, le bureau peut transformer une interpellation urgente en une question urgente.[^30]
 
-### a<sup>bis</sup>.[^30] Débat d’actualité
+### a<sup>bis</sup>.[^31] Débat d’actualité
 
 ###### Art. 30a
 
@@ -411,13 +413,13 @@ L’urgence est déclarée:
 
 <sup>1</sup> La deuxième et la troisième semaines de la session débutent par une heure des questions, de 90 minutes au plus, consacrée à l’actualité.
 
-<sup>2</sup> Les questions doivent avoir été déposées par écrit avant la fin de la séance du matin du mercredi précédent; elles doivent être concises et ne pas comporter de développement.[^31]
+<sup>2</sup> Les questions doivent avoir été déposées par écrit avant la fin de la séance du matin du mercredi précédent; elles doivent être concises et ne pas comporter de développement.[^32]
 
 <sup>3</sup> Les questions sont distribuées aux députés avant le début de la séance; elles ne sont pas lues à la tribune.
 
 <sup>4</sup> Le représentant du Conseil fédéral répond brièvement, à condition que l’auteur de la question soit présent. Celui-ci peut poser une question complémentaire.
 
-<sup>4bis</sup> ...[^32]
+<sup>4bis</sup> ...[^33]
 
 <sup>5</sup> Le représentant du Conseil fédéral répond en bloc aux questions identiques ou se rapportant au même sujet.
 
@@ -439,9 +441,9 @@ L’urgence est déclarée:
 
 <sup>2</sup> Sur proposition d’un député, le conseil peut décider de débattre de la déclaration.
 
-### d.[^33] Programme de la législature
+### d.[^34] Programme de la législature
 
-###### Art. 33a[^34]
+###### Art. 33a[^35]
 
 ###### Art. 33b Propositions
 
@@ -451,11 +453,11 @@ L’urgence est déclarée:
 
 <sup>3</sup> Le délai de dépôt des propositions est communiqué aux groupes et à tous les députés au moins trois semaines avant son échéance.
 
-<sup>4</sup> ...[^35]
+<sup>4</sup> ...[^36]
 
 ###### Art. 33c Débat organisé
 
-<sup>1</sup> L’examen du programme de la législature (avis liminaire général des représentants du Conseil fédéral et des groupes et discussion par article des propositions de la commission) doit faire l’objet d’un débat organisé, conformément à l’art. 47.[^36]
+<sup>1</sup> L’examen du programme de la législature (avis liminaire général des représentants du Conseil fédéral et des groupes et discussion par article des propositions de la commission) doit faire l’objet d’un débat organisé, conformément à l’art. 47.[^37]
 
 <sup>2</sup> Le temps de parole total et sa répartition sont fixés avant que la commission chargée de l’examen préalable commence l’examen du projet d’arrêté.
 
@@ -463,9 +465,9 @@ L’urgence est déclarée:
 
 ### e. ...
 
-###### Art. 33c<sup>bis</sup>[^37]
+###### Art. 33c<sup>bis</sup> [^38]
 
-### f.[^38] Immunité relative
+### f.[^39] Immunité relative
 
 ###### Art. 33c<sup>ter</sup>
 
@@ -473,7 +475,7 @@ La Commission de l’immunité a compétence pour examiner les requêtes visant 
 
 ## Section 3 Organisation des séances du conseil
 
-###### Art. 33d[^39] Sessions
+###### Art. 33d[^40] Sessions
 
 <sup>1</sup>
 
@@ -520,10 +522,10 @@ L’ordre du jour est communiqué:
 Le secrétaire du conseil établit un procès-verbal de chaque séance, dans la langue du président. Ce procès-verbal indique:
 
 - a. les objets traités ou retirés de l’ordre du jour;
-- b.[^40] ...
+- b.[^41] ...
 - c. les propositions déposées;
 - d. le résultat des votes et des élections;
-- e.[^41] le nom des députés absents; si un député est excusé selon l’art. 57, al. 4, let. e, ceci sera indiqué;
+- e.[^42] le nom des députés absents; si un député est excusé selon l’art. 57, al. 4, let. e, ceci sera indiqué;
 - f. les communications faites par le président.
 
 <sup>2</sup> Le procès-verbal est soumis à l’approbation du président.
@@ -538,7 +540,7 @@ Le secrétaire du conseil établit un procès-verbal de chaque séance, dans la 
 
 Le président vérifie que le quorum est atteint:
 
-- a. avant une élection, un vote sur l’ensemble ou un vote final, ou un vote sur une disposition dont l’adoption requiert l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de la Constitution[^42];
+- a. avant une élection, un vote sur l’ensemble ou un vote final, ou un vote sur une disposition dont l’adoption requiert l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de la Constitution[^43];
 - b. si un député le demande.
 
 ###### Art. 39 Rappel à l’ordre
@@ -621,8 +623,8 @@ Les objets soumis à délibération sont classés dans l’une des catégories s
 
 - I: débat libre
 - II: débat organisé
-- IIIa:[^43] débat de groupe
-- IIIb:[^44] débat de groupe réduit
+- IIIa:[^44] débat de groupe
+- IIIb:[^45] débat de groupe réduit
 - IV: bref débat
 - V: procédure écrite
 
@@ -630,9 +632,9 @@ Les objets soumis à délibération sont classés dans l’une des catégories s
 
 <sup>3</sup> Les rapporteurs des commissions et les représentants du Conseil fédéral peuvent s’exprimer sur tout objet soumis à délibération, quelle que soit la catégorie dans laquelle il a été classé.
 
-<sup>4</sup> Les auteurs d’une initiative parlementaire, d’une motion ou d’un postulat peuvent développer oralement leur intervention, quelle que soit la catégorie dans laquelle elle a été classée. La parole est en outre accordée à quiconque a été le premier à proposer le rejet du texte en question. L’auteur d’une interpellation peut s’exprimer s’il a été décidé de consacrer un débat à cette dernière.[^45]
+<sup>4</sup> Les auteurs d’une initiative parlementaire, d’une motion ou d’un postulat peuvent développer oralement leur intervention, quelle que soit la catégorie dans laquelle elle a été classée. La parole est en outre accordée à quiconque a été le premier à proposer le rejet du texte en question. L’auteur d’une interpellation peut s’exprimer s’il a été décidé de consacrer un débat à cette dernière.[^46]
 
-<sup>5</sup> Lors de l’examen préalable d’une initiative d’un canton et quelle que soit la catégorie dans laquelle elle a été classée, un député du canton dont émane l’initiative peut en faire le développement par oral à condition qu’il ait été désigné par la majorité des députés du canton concerné.[^46]
+<sup>5</sup> Lors de l’examen préalable d’une initiative d’un canton et quelle que soit la catégorie dans laquelle elle a été classée, un député du canton dont émane l’initiative peut en faire le développement par oral à condition qu’il ait été désigné par la majorité des députés du canton concerné.[^47]
 
 ###### Art. 47 Débat organisé
 
@@ -643,21 +645,21 @@ Peuvent notamment faire l’objet d’un débat organisé:
 - a. les débats d’entrée en matière;
 - b. l’examen d’une interpellation ou d’un rapport.
 
-<sup>2</sup> Le bureau fixe un temps de parole total pour les groupes et leur en attribue à chacun une partie en fonction de leur force numérique au sein du conseil.[^47]
+<sup>2</sup> Le bureau fixe un temps de parole total pour les groupes et leur en attribue à chacun une partie en fonction de leur force numérique au sein du conseil.[^48]
 
-<sup>3</sup> ...[^48]
+<sup>3</sup> ...[^49]
 
 <sup>4</sup> Les groupes indiquent suffisamment tôt comment ils entendent répartir entre leurs membres le temps de parole qui leur a été attribué.
 
 <sup>5</sup> Une part équitable du temps de parole total est attribuée aux députés n’appartenant à aucun groupe.
 
-###### Art. 48 Débat de groupe et bref débat[^49]
+###### Art. 48 Débat de groupe et bref débat[^50]
 
-<sup>1</sup> En débat de groupe, seuls ont droit à la parole les porte-parole des groupes et les députés ayant déposé une proposition. En débat de groupe réduit, les temps de parole applicables au débat d’entrée en matière en vertu de l’art. 44 sont divisés par deux, sauf le temps de parole accordé aux autres orateurs visé à l’art. 44, al. 1, let. d.[^50]
+<sup>1</sup> En débat de groupe, seuls ont droit à la parole les porte-parole des groupes et les députés ayant déposé une proposition. En débat de groupe réduit, les temps de parole applicables au débat d’entrée en matière en vertu de l’art. 44 sont divisés par deux, sauf le temps de parole accordé aux autres orateurs visé à l’art. 44, al. 1, let. d.[^51]
 
 <sup>2</sup> En bref débat, seuls ont droit à la parole les porte-parole des minorités de commission.
 
-<sup>2bis</sup> Lors d’un bref débat traitant de motions ou de postulats déposés par un député ou un groupe, le premier député qui a proposé le rejet de l’intervention a droit à la parole.[^51]
+<sup>2bis</sup> Lors d’un bref débat traitant de motions ou de postulats déposés par un député ou un groupe, le premier député qui a proposé le rejet de l’intervention a droit à la parole.[^52]
 
 <sup>3</sup> L’art. 46, al. 3 et 4, est réservé en tout état de cause.
 
@@ -677,7 +679,7 @@ Peuvent notamment faire l’objet d’un débat organisé:
 
 <sup>4</sup> Une proposition est soumise à l’examen préalable de la commission compétente si celle-ci en fait la demande, ou si le conseil en décide ainsi.
 
-<sup>5</sup> Les propositions concernant un objet classé en catégorie I, II ou III, peuvent être développées oralement. Les propositions concernant un objet classé en catégorie IV ou V ne peuvent être développées que par écrit. L’art. 46, al. 3 et 4, est réservé.[^52]
+<sup>5</sup> Les propositions concernant un objet classé en catégorie I, II ou III, peuvent être développées oralement. Les propositions concernant un objet classé en catégorie IV ou V ne peuvent être développées que par écrit. L’art. 46, al. 3 et 4, est réservé.[^53]
 
 <sup>6</sup> Si un objet classé en catégorie I, II ou III fait l’objet de plusieurs propositions identiques, la parole est donnée au député qui a déposé la première proposition. Les députés suivants peuvent chacun faire une brève déclaration additionnelle.
 
@@ -685,7 +687,7 @@ Peuvent notamment faire l’objet d’un débat organisé:
 
 <sup>1</sup> Lorsqu’une motion d’ordre est déposée, le conseil l’examine sur-le-champ.
 
-<sup>2</sup> Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contre-proposition, la possibilité de développer brièvement.[^53]
+<sup>2</sup> Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contre-proposition, la possibilité de développer brièvement.[^54]
 
 <sup>3</sup> Lorsque le conseil approuve une proposition de réexamen, il examine ultérieurement l’article ou le chapitre concerné.
 
@@ -729,7 +731,7 @@ Avant le vote, le président présente un bref aperçu des propositions déposé
 
 <sup>2</sup> Le président communique le résultat du vote.
 
-<sup>3</sup> Le résultat du vote est publié sous la forme d’une liste nominative.[^54]
+<sup>3</sup> Le résultat du vote est publié sous la forme d’une liste nominative.[^55]
 
 <sup>4</sup>
 
@@ -739,23 +741,23 @@ Pour chacun des députés, une des mentions suivantes figure sur la liste nomina
 - b. non;
 - c. abstention;
 - d. n’a pas participé au vote;
-- e.[^55] excusé; le député qui, avant le début de la séance, a annoncé son absence pour l’ensemble de la séance en raison d’un mandat qui lui a été confié par une délégation permanente au sens de l’art. 60 LParl ou pour cause de décès d’un parent proche, de maternité, de paternité, d’accident ou de maladie est considéré comme excusé.[^56]
+- e.[^56] excusé; le député qui, avant le début de la séance, a annoncé son absence pour l’ensemble de la séance en raison d’un mandat qui lui a été confié par une délégation permanente au sens de l’art. 60 LParl ou pour cause de décès d’un parent proche, de maternité, de paternité, d’accident ou de maladie est considéré comme excusé.[^57]
 
-<sup>5</sup> ...[^57]
+<sup>5</sup> ...[^58]
 
-###### Art. 58[^58] Exceptions à l’utilisation du système de vote électronique
+###### Art. 58[^59] Exceptions à l’utilisation du système de vote électronique
 
 <sup>1</sup> Lorsque les délibérations ont lieu à huis clos ou que le système électronique tombe en panne, le vote a lieu par assis et levé, ou par un autre signe, ou à l’appel nominal (art. 60, al. 1).
 
 <sup>2</sup> Les voix sont comptées.
 
-###### Art. 58a[^59]
+###### Art. 58a[^60]
 
-###### Art. 59[^60]
+###### Art. 59[^61]
 
 ###### Art. 60 Vote par appel nominal
 
-<sup>1</sup> Le vote a lieu à l’appel nominal si la demande en est faite au moyen d’une motion d’ordre approuvée par 30 députés au moins. Sauf en cas de délibération à huis clos, le résultat du vote est publié selon les modalités prévues à l’art. 57.[^61]
+<sup>1</sup> Le vote a lieu à l’appel nominal si la demande en est faite au moyen d’une motion d’ordre approuvée par 30 députés au moins. Sauf en cas de délibération à huis clos, le résultat du vote est publié selon les modalités prévues à l’art. 57.[^62]
 
 <sup>2</sup> Lorsqu’un vote a lieu par appel nominal, les députés répondent dans l’ordre alphabétique et de leur place par «oui», «non» ou «abstention» à la question posée par le président.
 
@@ -802,11 +804,11 @@ Pendant les sessions, l’accès à la salle du conseil et aux salles adjacentes
 
 ###### Art. 63 Abrogation du droit en vigueur
 
-Le règlement du Conseil national du 22 juin 1990[^62] est abrogé.
+Le règlement du Conseil national du 22 juin 1990[^63] est abrogé.
 
 ###### Art. 64 Dispositions transitoires relatives à la vérification des pouvoirs
 
-<sup>1</sup> Jusqu’à l’entrée en vigueur de l’art. 189, al. 1, let. f, de la Constitution dans sa version du 12 mars 2000[^63], le conseil, sur proposition du bureau provisoire, se prononce sur les recours déposés contre une décision prise par un gouvernement cantonal portant sur la validité de l’élection d’un député.
+<sup>1</sup> Jusqu’à l’entrée en vigueur de l’art. 189, al. 1, let. f, de la Constitution dans sa version du 12 mars 2000[^64], le conseil, sur proposition du bureau provisoire, se prononce sur les recours déposés contre une décision prise par un gouvernement cantonal portant sur la validité de l’élection d’un député.
 
 <sup>2</sup>
 
@@ -821,7 +823,7 @@ Le conseil se prononce:
 
 Le présent règlement entre en vigueur le 1<sup>er</sup> décembre 2003 en même temps que la loi sur le Parlement.
 
-# Dispositions transitoires de la modification du 3 octobre 2008[^64]
+# Dispositions transitoires de la modification du 3 octobre 2008[^65]
 
 1. Disposition transitoire concernant l’art. 15
 
@@ -831,7 +833,7 @@ Tout groupe ayant droit à des sièges supplémentaires au sein des commissions 
 
 Les art. 28*a* et 28*b* s’appliquent aux initiatives parlementaires, motions et postulats qui n’ont pas encore été déposés au moment de l’entrée en vigueur de la modification du 3 octobre 2008.
 
-# Dispositions transitoires de la modification du 12 décembre 2014[^65]
+# Dispositions transitoires de la modification du 12 décembre 2014[^66]
 
 L’art. 28, al. 2, 2<sup>e</sup> phrase, s’applique aux interventions qui sont combattues au sein du conseil à partir de la date de l’entrée en vigueur de la modification du 12 décembre 2014.
 
@@ -852,51 +854,52 @@ L’art. 28, al. 2, 2<sup>e</sup> phrase, s’applique aux interventions qui son
 [^15]: Introduit par le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), en vigueur depuis le 26 nov. 2018 (RO 2018 3473; FF 2017 6425, 6493).
 [^16]: Abrogé par le ch. I de l’A du CN du 30 sept. 2011 (Commission de l’immunité), avec effet au 5 déc. 2011 (RO 2011 4633; FF 2010 6719, 6759).
 [^17]: Introduit par le ch. I de l’A du CN du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CN siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1601; FF 2020 4199).
-[^18]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^18]: Nouvelle teneur selon le ch. I de l’A du CN du 21 mars 2025 (Dépôt des interventions et initiatives parlementaires), en vigueur depuis le 8 sept. 2025 et l’al. 2 entre en vigueur ultérieurement (RO 2025 531; FF 2024 1799, 2462).
 [^19]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
 [^20]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
-[^21]: Phrase introduite par le ch. I de l’A du CN du 12 déc. 2014 (Traitement prioritaire d’interventions combattues), en vigueur depuis le 2 mars 2015 (RO 2015 649; FF 2014 9213). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-[^22]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^23]: Introduit par le ch. I de l’A du CN du 17 déc. 2010 (RO 2011 637; FF 2010 7367, 7375). Abrogé par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
-[^24]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813). Voir aussi les disp. trans. de cette mod., à la fin du texte.
-[^25]: Abrogé par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
-[^26]: Introduit par le ch. I de l’A du CN du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CN siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1601; FF 2020 4199).
-[^27]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
-[^28]: Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^21]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^22]: Phrase introduite par le ch. I de l’A du CN du 12 déc. 2014 (Traitement prioritaire d’interventions combattues), en vigueur depuis le 2 mars 2015 (RO 2015 649; FF 2014 9213). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+[^23]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^24]: Introduit par le ch. I de l’A du CN du 17 déc. 2010 (RO 2011 637; FF 2010 7367, 7375). Abrogé par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^25]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813). Voir aussi les disp. trans. de cette mod., à la fin du texte.
+[^26]: Abrogé par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^27]: Introduit par le ch. I de l’A du CN du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CN siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1601; FF 2020 4199).
+[^28]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
 [^29]: Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
-[^30]: Introduit selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
-[^31]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
-[^32]: Introduit par le ch. I de l’A du CN du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CN siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1601; FF 2020 4199).
-[^33]: Introduite par le ch. I de l’A du CN du 22 juin 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 3773, 5231; FF 2006 1803, 1825).
-[^34]: Abrogé par le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), avec effet au 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
+[^30]: Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^31]: Introduit selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^32]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^33]: Introduit par le ch. I de l’A du CN du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CN siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1601; FF 2020 4199).
+[^34]: Introduite par le ch. I de l’A du CN du 22 juin 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 3773, 5231; FF 2006 1803, 1825).
 [^35]: Abrogé par le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), avec effet au 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
-[^36]: Nouvelle teneur selon le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), en vigueur depuis le 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
-[^37]: Introduit par le ch. I de l’A du CN du 19 déc. 2008 (Rapport de gestion du Conseil fédéral) (RO 2009 699; FF 2008 985, 995). Abrogé par le ch. I de l’A du CN du 29 sept. 2017 (Rapport de gestion du Conseil fédéral), avec effet au 1er janv. 2018 (RO 2017 5141; FF 2017 3241, 3247).
-[^38]: Introduite par le ch. I de l’A du CN du 30 sept. 2011 (Commission de l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4633; FF 2010 6719, 6759).
-[^39]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
-[^40]: Abrogée par le ch. I de l’A du CN du 26 sept. 2014 (Faire du décès d’un parent proche un motif d’empêchement), avec effet au 24 nov. 2014 (RO 2014 3621; FF 2014 6945).
-[^41]: Nouvelle teneur selon le ch. I de l’A du CN du 26 sept. 2014 (Faire du décès d’un parent proche un motif d’empêchement), en vigueur depuis le 24 nov. 2014 (RO 2014 3621; FF 2014 6945).
-[^42]: RS 101
-[^43]: Anciennement ch. III. Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
-[^44]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
-[^45]: Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
-[^46]: Introduit par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
-[^47]: Nouvelle teneur selon le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), en vigueur depuis le 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
-[^48]: Abrogé par le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), avec effet au 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
-[^49]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^36]: Abrogé par le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), avec effet au 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
+[^37]: Nouvelle teneur selon le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), en vigueur depuis le 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
+[^38]: Introduit par le ch. I de l’A du CN du 19 déc. 2008 (Rapport de gestion du Conseil fédéral) (RO 2009 699; FF 2008 985, 995). Abrogé par le ch. I de l’A du CN du 29 sept. 2017 (Rapport de gestion du Conseil fédéral), avec effet au 1er janv. 2018 (RO 2017 5141; FF 2017 3241, 3247).
+[^39]: Introduite par le ch. I de l’A du CN du 30 sept. 2011 (Commission de l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4633; FF 2010 6719, 6759).
+[^40]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^41]: Abrogée par le ch. I de l’A du CN du 26 sept. 2014 (Faire du décès d’un parent proche un motif d’empêchement), avec effet au 24 nov. 2014 (RO 2014 3621; FF 2014 6945).
+[^42]: Nouvelle teneur selon le ch. I de l’A du CN du 26 sept. 2014 (Faire du décès d’un parent proche un motif d’empêchement), en vigueur depuis le 24 nov. 2014 (RO 2014 3621; FF 2014 6945).
+[^43]: RS 101
+[^44]: Anciennement ch. III. Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^45]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^46]: Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^47]: Introduit par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^48]: Nouvelle teneur selon le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), en vigueur depuis le 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
+[^49]: Abrogé par le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), avec effet au 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
 [^50]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
-[^51]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
-[^52]: Phrase introduite par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
-[^53]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^51]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^52]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^53]: Phrase introduite par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
 [^54]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
-[^55]: Nouvelle teneur selon le ch. I de l’A du CN du 18 mars 2022 (Amélioration du fonctionnement du Parlement, notamment en situation de crise), en vigueur depuis le 1er janv. 2021 (RO 2022 295; FF 2022 301, 433).
-[^56]: Nouvelle teneur selon le ch. I de l’A du CN du 1er oct. 2010 (Députés excusés sur les listes nominatives présentant le résultat des votes), en vigueur depuis le 29 nov. 2010 (RO 2011 1; FF 2010 5451, 5461).
-[^57]: Abrogé par le ch. I de l’A du CN du 3 oct. 2008, avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
-[^58]: Nouvelle teneur selon le ch. I de l’A du CN du 21 mars 2025 (Réintroduire le vote sans appel nominal), en vigueur depuis le 5 mai 2025 (RO 2025 183; FF 2025 501).
-[^59]: Introduit par le ch. I de l’A du CN du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CN siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1601; FF 2020 4199).
-[^60]: Abrogé par le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), avec effet au 26 nov. 2018 (RO 2018 3473; FF 2017 6425, 6493).
-[^61]: Nouvelle teneur selon le ch. I de l’A du CN du 21 mars 2025 (Réintroduire le vote sans appel nominal), en vigueur depuis le 5 mai 2025 (RO 2025 183; FF 2025 501).
-[^62]: [RO 1990 954; 1991 2158; 1992 505; 1994 362, 2150; 1995 530, 4358; 1998 782; 1999 161, 2612]
-[^63]: RS 101. Cet art. est entré en vigueur le 1er janv. 2007.
-[^64]: RO 2009 733
-[^65]: RO 2015 649
+[^55]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^56]: Nouvelle teneur selon le ch. I de l’A du CN du 18 mars 2022 (Amélioration du fonctionnement du Parlement, notamment en situation de crise), en vigueur depuis le 1er janv. 2021 (RO 2022 295; FF 2022 301, 433).
+[^57]: Nouvelle teneur selon le ch. I de l’A du CN du 1er oct. 2010 (Députés excusés sur les listes nominatives présentant le résultat des votes), en vigueur depuis le 29 nov. 2010 (RO 2011 1; FF 2010 5451, 5461).
+[^58]: Abrogé par le ch. I de l’A du CN du 3 oct. 2008, avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^59]: Nouvelle teneur selon le ch. I de l’A du CN du 21 mars 2025 (Réintroduire le vote sans appel nominal), en vigueur depuis le 5 mai 2025 (RO 2025 183; FF 2025 501).
+[^60]: Introduit par le ch. I de l’A du CN du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CN siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1601; FF 2020 4199).
+[^61]: Abrogé par le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), avec effet au 26 nov. 2018 (RO 2018 3473; FF 2017 6425, 6493).
+[^62]: Nouvelle teneur selon le ch. I de l’A du CN du 21 mars 2025 (Réintroduire le vote sans appel nominal), en vigueur depuis le 5 mai 2025 (RO 2025 183; FF 2025 501).
+[^63]: [RO 1990 954; 1991 2158; 1992 505; 1994 362, 2150; 1995 530, 4358; 1998 782; 1999 161, 2612]
+[^64]: RS 101. Cet art. est entré en vigueur le 1er janv. 2007.
+[^65]: RO 2009 733
+[^66]: RO 2015 649
