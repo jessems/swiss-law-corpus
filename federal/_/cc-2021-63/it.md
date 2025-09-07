@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/63"
 title: "Ordinanza del DATEC del 14 gennaio 2021 concernente le licenze e le abilitazioni del personale aeronautico non disciplinate a livello europeo (OLPA)"
 short: "OLPA"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/63/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2021-63-20210301-it-xml-5.xml"
+version: "2025-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/63/20250908/it/xml/fedlex-data-admin-ch-eli-cc-2021-63-20250908-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DATEC <br>concernente le licenze e le abilitazioni del personale a
 
 (OLAPA)
 
-del 14 gennaio 2021 (Stato 1° marzo 2021)
+del 14 gennaio 2021 (Stato 8 settembre 2025)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC),
 
