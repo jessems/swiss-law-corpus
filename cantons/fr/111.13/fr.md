@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2023"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2024"
 lang: "fr"
-version: "2024-09-02"
-source: "https://www.lexfind.ch/tolv/245668/fr"
+version: "2025-09-09"
+source: "https://www.lexfind.ch/tolv/255561/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "pdf"
 ---
 
 111.13
-Ordonnance indiquant les effectifs au 31 décembre 2023
+Ordonnance indiquant les effectifs au 31 décembre 2024
 de la population dite légale des communes du canton
 de Fribourg
-du 02.09.2024 (version entrée en vigueur le 02.09.2024)
+du 09.09.2025 (version entrée en vigueur le 09.09.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 6 al. 1 de la loi du 7 février 2006 sur la statistique cantonale
@@ -24,10 +24,10 @@ Sur la proposition de la Direction de l'économie, de l'emploi et de la formatio
 Arrête:
 Art. 1
 1
-Les effectifs au 31 décembre 2023 de la population dite légale des communes du canton de Fribourg sont publiés dans l'Annexe 1.
+Les effectifs au 31 décembre 2024 de la population dite légale des communes du canton de Fribourg sont publiés dans l'Annexe 1.
 A1
 
-ANNEXE 1 – Population dite légale au 31 décembre 2023 (art. 1)
+ANNEXE 1 – Population dite légale au 31 décembre 2024 (art. 1)
 
 Art. A1-1 DISTRICT DE LA SARINE – 26 communes
 1
@@ -38,62 +38,62 @@ Population dite légale
 
 Autigny
 
-804
+840
 
 Avry
 
-1926
+1949
 
 Belfaux
 
-3470
+3452
 
 Bois-d'Amont
 
-2381
+2422
 
 La Brillaz
 
-2201
+2208
 
 Chénens
 
-847
+886
 
 Corminbœuf
 
-2928
+3029
 
 Cottens
 
-1508
+1529
 
 1
 
-Effectifs de la population au 31 décembre 2023 – O
+Effectifs de la population au 31 décembre 2024 – O
 Communes
 
 Population dite légale
 
 Ferpicloz
 
-251
+248
 
 Fribourg/Freiburg
 
-38'443
+38'896
 
 Gibloux
 
-8134
+8393
 
 Givisiez
 
-3309
+3433
 
 Granges-Paccot
 
-3936
+3983
 
 Grolley
 
@@ -101,23 +101,23 @@ Grolley
 
 Hauterive
 
-2687
+2694
 
 Marly
 
-9069
+9242
 
 Matran
 
-1735
+1853
 
 Le Mouret
 
-3323
+3354
 
 Neyruz
 
-2875
+2869
 
 Pierrafortscha
 
@@ -125,31 +125,31 @@ Pierrafortscha
 
 Ponthaux
 
-806
+788
 
 Prez
 
-2472
+2465
 
 La Sonnaz
 
-1406
+1458
 
 Treyvaux
 
-1596
+1642
 
 Villars-sur-Glâne
 
-12'444
+12'507
 
 Villarsel-sur-Marly
 
-74
+69
 
 TOTAL
 
-110'867
+112'451
 
 111.13
 
@@ -162,76 +162,76 @@ Population dite légale
 
 Bösingen
 
-3341
+3360
 
 Brünisried
 
-700
+724
 
 Düdingen
 
-8939
+9116
 
 Giffers
 
-1684
+1703
 
 Heitenried
 
-1403
+1404
 
 Plaffeien
 
-3668
+3693
 
 Plasselb
 
-1059
+1088
 
 Rechthalten
 
-1152
+1165
 
 St. Silvester
 
-1014
+1064
 
 2
 
 111.13
 
-Effectifs de la population au 31 décembre 2023 – O
+Effectifs de la population au 31 décembre 2024 – O
 Communes
 
 Population dite légale
 
 St. Ursen
 
-1441
+1419
 
 Schmitten
 
-4300
+4285
 
 Tafers
 
-7900
+8026
 
 Tentlingen
 
-1358
+1382
 
 Ueberstorf
 
-2400
+2433
 
 Wünnewil-Flamatt
 
-5722
+5814
 
 TOTAL
 
-46'081
+46'676
 
 Art. A1-3 DISTRICT DE LA GRUYÈRE – 25 communes
 1
@@ -242,23 +242,23 @@ Population dite légale
 
 Bas-Intyamon
 
-1697
+1718
 
 Botterens
 
-741
+759
 
 Broc
 
-2801
+2846
 
 Bulle
 
-26'749
+27'101
 
 Châtel-sur-Montsalvens
 
-359
+358
 
 Corbières
 
@@ -266,92 +266,92 @@ Corbières
 
 Crésuz
 
-474
+486
 
 Echarlens
 
-841
+846
 
 Grandvillard
 
-858
+903
 
 Gruyères
 
-2301
+2339
 
 Hauteville
 
-730
+744
 
 Haut-Intyamon
 
-1691
+1774
 
 Jaun
 
-647
+657
 
 Marsens
 
-2115
+2130
 
 Morlon
 
-713
+771
 
 Le Pâquier
 
-1390
+1386
 
 Pont-en-Ogoz
 
-2013
+2038
 
 Pont-la-Ville
 
-613
+606
 
 Riaz
 
-2890
+2932
 
 La Roche
 
-1859
+1959
 
 Sâles
 
-1452
+1467
 
 3
 
 111.13
 
-Effectifs de la population au 31 décembre 2023 – O
+Effectifs de la population au 31 décembre 2024 – O
 Communes
 
 Population dite légale
 
 Sorens
 
-1096
+1103
 
 Val-de-Charmey
 
-2665
+2703
 
 Vaulruz
 
-1128
+1130
 
 Vuadens
 
-2556
+2579
 
 TOTAL
 
-61'421
+62'377
 
 Art. A1-4 DISTRICT DU LAC – 15 communes
 1
@@ -362,31 +362,31 @@ Population dite légale
 
 Courgevaux
 
-1462
+1458
 
 Courtepin
 
-5765
+5772
 
 Cressier
 
-1094
+1109
 
 Fräschels
 
-440
+445
 
 Greng
 
-167
+176
 
 Gurmels
 
-4695
+4675
 
 Kerzers
 
-5448
+5466
 
 Kleinbösingen
 
@@ -394,27 +394,27 @@ Kleinbösingen
 
 Meyriez
 
-564
+569
 
 Misery-Courtion
 
-2364
+2404
 
 Mont-Vully
 
-4452
+4561
 
 Muntelier
 
-964
+982
 
 Murten/Morat
 
-9531
+9552
 
 Ried bei Kerzers
 
-1223
+1237
 
 Ulmiz
 
@@ -422,7 +422,7 @@ Ulmiz
 
 TOTAL
 
-39'299
+39'536
 
 Art. A1-5 DISTRICT DE LA GLÂNE – 18 communes
 1
@@ -433,36 +433,36 @@ Population dite légale
 
 Auboranges
 
-286
+281
 
 Billens-Hennens
 
-882
+903
 
 Chapelle
 
-349
+341
 
 4
 
 111.13
 
-Effectifs de la population au 31 décembre 2023 – O
+Effectifs de la population au 31 décembre 2024 – O
 Communes
 
 Population dite légale
 
 Le Châtelard
 
-352
+364
 
 Châtonnaye
 
-865
+860
 
 Ecublens
 
-405
+398
 
 Grangettes
 
@@ -470,51 +470,51 @@ Grangettes
 
 Massonnens
 
-606
+596
 
 Mézières
 
-1147
+1163
 
 Montet
 
-532
+554
 
 Romont
 
-5891
+6124
 
 Rue
 
-1592
+1618
 
 Siviriez
 
-2566
+2675
 
 Torny
 
-1082
+1095
 
 Ursy
 
-3493
+3502
 
 Villaz
 
-2347
+2409
 
 Villorsonnens
 
-1526
+1546
 
 Vuisternens-devant-Romont
 
-2352
+2383
 
 TOTAL
 
-26'485
+27'024
 
 Art. A1-6 DISTRICT DE LA BROYE – 18 communes
 1
@@ -525,88 +525,88 @@ Population dite légale
 
 Belmont-Broye
 
-6011
+6148
 
 Châtillon
 
-527
+528
 
 Cheyres-Châbles
 
-2468
+2487
 
 Cugy
 
-1989
+2030
 
 Delley-Portalban
 
-1339
+1319
 
 Estavayer
 
-10'296
+10'623
 
 Fétigny
 
-1189
+1284
 
 Gletterens
 
-1135
+1161
 
 Lully
 
-1214
+1226
 
 Ménières
 
-442
+445
 
 Montagny
 
-3017
+3037
 
 Les Montets
 
-1614
+1572
 
 5
 
 111.13
 
-Effectifs de la population au 31 décembre 2023 – O
+Effectifs de la population au 31 décembre 2024 – O
 Communes
 
 Population dite légale
 
 Nuvilly
 
-493
+498
 
 Prévondavaux
 
-97
+113
 
 Saint-Aubin
 
-1970
+2030
 
 Sévaz
 
-314
+318
 
 Surpierre
 
-1230
+1220
 
 Vallon
 
-520
+534
 
 TOTAL
 
-35'865
+36'573
 
 Art. A1-7 DISTRICT DE LA VEVEYSE – 9 communes
 1
@@ -617,43 +617,43 @@ Population dite légale
 
 Attalens
 
-3678
+3693
 
 Bossonnens
 
-1609
+1593
 
 Châtel-Saint-Denis
 
-8512
+8786
 
 Le Flon
 
-1203
+1211
 
 Granges
 
-970
+977
 
 Remaufens
 
-1285
+1427
 
 Saint-Martin
 
-1011
+1043
 
 Semsales
 
-1575
+1568
 
 La Verrerie
 
-1346
+1350
 
 TOTAL
 
-21'189
+21'648
 
 Art. A1-8 RÉCAPITULATION GÉNÉRALE – 126 communes
 1
@@ -664,56 +664,56 @@ Population dite légale
 
 District de la Sarine
 
-110'867
+112'451
 
 District de la Singine
 
-46'081
+46'676
 
 District de la Gruyère
 
-61'421
+62'377
 
 District du Lac
 
-39'299
+39'536
 
 District de la Glâne
 
-26'485
+27'024
 
 District de la Broye
 
-35'865
+36'573
 
 District de la Veveyse
 
-21'189
+21'648
 
 6
 
 111.13
 
-Effectifs de la population au 31 décembre 2023 – O
+Effectifs de la population au 31 décembre 2024 – O
 Districts
 
 Population dite légale
 
 CANTON DE FRIBOURG
 
-341'207
+346'285
 
 7
 
 111.13
 
-Effectifs de la population au 31 décembre 2023 – O
+Effectifs de la population au 31 décembre 2024 – O
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-02.09.2024
+09.09.2025
 
 Acte
 
@@ -723,17 +723,17 @@ acte de base
 
 Entrée en
 vigueur
-02.09.2024
+09.09.2025
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-02.09.2024
+09.09.2025
 
 Source (ROF depuis 2002)
 
-2024_059
+2025_065
 
 Tableau des modifications – Par article
 Elément touché
@@ -744,8 +744,8 @@ modification
 acte de base
 
 Adoption
-02.09.2024
+09.09.2025
 
 8
 
-2024_059
+2025_065
