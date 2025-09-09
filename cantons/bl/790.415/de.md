@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "790.415"
-title: "Verordnung über das Naturschutzgebiet «Schanz-Walten», Eptingen und Diegten"
+title: "Verordnung über das Naturschutzgebiet «Schanz-Walten», Diegten, Eptingen und Läufelfingen"
 lang: "de"
-version: "2024-09-28"
-source: "https://www.lexfind.ch/tolv/252659/de"
+version: "2025-09-10"
+source: "https://www.lexfind.ch/tolv/259360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3914"
 format: "pdf"
 ---
@@ -14,21 +14,27 @@ format: "pdf"
 790.415
 
 Verordnung
-über das Naturschutzgebiet «Schanz-Walten», Eptingen
-und Diegten
-Vom 9. Januar 1996 (Stand 28. September 2024)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, beschliesst:
-§ 1*
+über das Naturschutzgebiet «Schanz-Walten», Diegten,
+Eptingen und Läufelfingen
+Vom 19. August 2025 (Stand 10. September 2025)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und das Gesetz über den Natur- und Landschaftsschutz vom
+20. November 19912),
+beschliesst:
+§ 1
 Schutzgebiet
 1
-Das Gebiet «Schanz-Walten», Eptingen und Diegten, bestehend aus den
-Parzellen Nr. 1564, 1272, 1273, 1275, 1278, 1298 und Teilflächen von Parzellen Nr. 1230, 1266, 1269, 1276, alle im Grundbuch Eptingen, sowie Teilfläche
-von Parzelle 2847, Grundbuch Diegten, wird als Objekt von regionaler Bedeutung in das Inventar der geschätzten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+Das Naturschutzgebiet «Schanz-Walten», Diegten, Eptingen und Läufelfingen, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in
+das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 1272, 1273, 1275, 1278, 1298 und
+1564 und Teilflächen der Parzellen Nr. 1230, 1266, 1269, 1271 und 1276, alle
+im Grundbuch Eptingen, sowie der Parzelle Nr. 2848 und Teilflächen der Parzellen Nr. 2844 und 2847, im Grundbuch Diegten, sowie einer Teilfläche der
+Parzelle Nr. 541, im Grundbuch Läufelfingen.
 2
-Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei
-der kantonalen Naturschutzfachstelle eingesehen werden kann.
-3
-Die Gesamtfläche des Naturschutzgebietes beträgt 80,85 ha.
+Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
+integralen Bestandteil dieses Beschlusses bildet und auf dem Geoportal des
+Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche des
+Naturschutzgebiets beträgt 92,38 ha.
 § 2
 Schutzziel
 1
@@ -36,27 +42,44 @@ Für das Naturschutzgebiet gelten folgende Schutzziele:
 a.
 Schutz des von der Mineralquelle Eptingen AG genutzten Grundwassers
 vor Verunreinigungen jeglicher Art;
-b. * Erhaltung und Förderung der Magerwiesen von nationaler Bedeutung mit
-ihren charakteristischen Lebensgemeinschaften;
+b.
+Erhaltung und Förderung der Magerwiesen und -weiden von nationaler
+Bedeutung mit ihren charakteristischen Lebensgemeinschaften;
 c.
-Erhaltung der naturnahen und standortgemässen sowie der extensiv genutzten Waldgesellschaften mit ihrer typischen Fauna und Flora;
+Erhaltung der naturnahen und standortgemässen sowie der extensiv genutzten Waldgesellschaften mit ihren typischen Faunen und Floren;
 d.
-Erhaltung der Lebensraum-Vielfalt, der Wald-Offenland-Verteilung sowie
-Förderung von naturnah aufgebauten Waldrändern;
-e. * Erhaltung und Förderung der Felsstandorte mit ihren charakteristischen
-Lebensgemeinschaften;
-f. * Erhaltung und Förderung der Arten der Roten Liste, insbesondere der
-Reptilien;
-
-1) GS 31.59, SGS 790
+Erhaltung und Förderung der Lebensraumvielfalt und der Wald-Offenland-Verteilung;
+1) SGS 100
+2) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 32.395
+GS 2025.042
 
 2
 
 790.415
+
+e.
+
+Erhaltung und Förderung der ungestörten Felsstandorte mit ihren charakteristischen Lebensgemeinschaften;
+Erhaltung unerschlossener und ungenutzter Waldgebiete (Totalwaldreservate und Altholzinseln) als Lebensraum für Alt- und Totholz bewohnende Arten und als Rückzugsgebiete für Wildtiere;
+Erhaltung und Förderung des Mittelwaldes als kulturhistorische Bewirtschaftungsform sowie des Dauerwaldes mit plenterartiger Bewirtschaftung;
+Erhaltung und Förderung des lichten Waldes als Lebensraum licht- und
+wärmeliebender Arten;
+Förderung eines extensiv beweideten Weidwaldes mit artenreicher
+Strauch- und Krautschicht auf der Magerwiese «Witwald»;
+Erhaltung und Förderung von naturnahen, stufig aufgebauten Waldrändern;
+Erhaltung und Förderung von arten- und strukturreichen Feldgehölzen;
+Erhaltung und Förderung der seltenen und der geschützten Arten der Roten Liste, insbesondere der Eibe, der Orchideen und der Vögel (u. a. Berglaubsänger, Baumpieper, Grauspecht) sowie der Reptilien und der Tagfalter.
+
+f.
+g.
+h.
+i.
+j.
+k.
+l.
 
 § 3
 Schutzmassnahmen
@@ -66,117 +89,172 @@ widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem 
 2
 Verboten sind insbesondere:
 a.
-Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
-jeglicher Art, sofern sie nicht in Zusammenhang mit der Grundwassernutzung und dem Wegunterhalt stehen;
+Bauten, Anlagen sowie Einrichtungen jeglicher Art;
 b.
-Entfachen von Feuer ausserhalb der eingerichteten Feuerstellen, Wegwerfen von Abfällen, Campieren, Lagern in Gruppen sowie Durchführen
-von Wettkämpfen;
-c. * Verlassen der erlaubten Wege und Klettern;
+Boden- und Terrainveränderungen, sofern sie nicht den Schutzzielen entsprechen oder nicht im Zusammenhang mit der Grundwassernutzung und
+dem Wegunterhalt stehen;
+c.
+Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden,
+oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächigen Störungen oder Schädigungen von
+Standorten seltener oder geschützter Arten;
 d.
-Beweiden;
+das Durchführen von nicht bewilligten Veranstaltungen mit mehr als
+50 Personen im Wald;
 e.
-Laufenlassen von Hunden;
-f. * Befahren mit Motorfahrzeugen ohne Berechtigung oder mit Mountainbikes abseits der erlaubten Wege;
+das Verlassen der erlaubten Wege und das Klettern;
+f.
+das Laufenlassen von Hunden (ganzjährige Hundeleinenpflicht);
 g.
-Pflücken, Ausgraben oder Ansiedeln von Pflanzen sowie Sammeln, Fangen und Aussetzen von Tieren ohne Bewilligung;
-h.
-Ausbringen von Düngemitteln sowie Verwenden von Schädlingsbekämpfungsmitteln und anderen grundwassergefährdeten Stoffen;
-i.
-Erstellen neuer Wald- und Rückewege;
-j. * Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen,
-wenn dies im Nutzungs- und Pflegeplan nicht vorgesehen ist;
-k. * Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit
-Modellflugzeugen oder Drohnen.
-3
-Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegeund Nutzungsplan sowie im Zusammenhang mit der Grundwassernutzung.
-4
-Die Nutzung des unteren Teiles von Parzelle Nr. 1564 als Zufahrt und Installationsplatz bei Sanierungsarbeiten an der Autobahn N2 sowie der Leitungsunterhalt bleiben gewährleistet.
-5
-Die Rechte der Gemeinderschaft Witwald bezüglich Eigengebrauch bleiben
-gewährleistet *
-6
-Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit
-Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
-gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
+das Campieren, Lagern in Gruppen sowie Entfachen von Feuer oder Grillieren ausserhalb der eingerichteten Feuerstellen;
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 32.395
+GS 2025.042
 
 3
 
 790.415
 
+h.
+
+das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
+Flüssigkeiten aller Art;
+i.
+das Landen mit Helikoptern (ausser in Notfallsituationen) sowie das Befliegen mit Modellflugzeugen oder Drohnen;
+j.
+das Radfahren, Biken und Reiten abseits von Waldstrassen gemäss § 10
+kWaG3) sowie Motorfahrzeugverkehr ausser zu forstlichen Zwecken gemäss Art. 15 WaG4);
+k.
+das Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln jeder Art sowie das Ausbringen von Düngemitteln und
+anderen grundwassergefährdenden Stoffen;
+l.
+das Pflücken, Ausgraben oder unbewilligte Ansiedeln von Pflanzen und
+Pilzen sowie das Stören und unbewilligte Sammeln, Fangen oder Aussetzen von Tieren;
+m. das Erstellen neuer Wald- und Maschinenwege, sofern diese nicht im
+Nutz- und Schutzkonzept enthalten sind;
+n.
+die Veränderung der Wald-Offenland-Verteilung durch Aufforstungen,
+Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen, sofern dies nicht im Nutz- und Schutzkonzept vorgesehen ist.
+3
+Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und
+Schutzkonzept, zur Gewährleistung der Sicherheit, zur Bekämpfung von Problemarten sowie im Zusammenhang mit der Grundwassernutzung.
+4
+Die Nutzung des unteren Teils von Parzelle Nr. 1564 als Zufahrt und Installationsplatz bei Sanierungsarbeiten an der Autobahn A2 sowie der Leitungsunterhalt bleiben gewährleistet.
+5
+Die Rechte des Vereins Dietisberg bezüglich Eigengebrauch bleiben
+gewährleistet.
+6
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle, des Amts für Wald und Wild
+beider Basel und der Grundeigentümerschaft vorgenommen werden.
+7
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen.
+8
+Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
+9
+Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald und Wild beider Basel weitere Ausnahmen von
+den Schutzbestimmungen bewilligen.
+
+3) SGS 570
+4) SR 921.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2025.042
+
+4
+
+790.415
+
 § 4
+Bewilligungen
+1
+Alle Veranstaltungen im Wald mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt
+werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+2
+Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder,
+wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald und Wild
+beider Basel zuständig. Für Veranstaltungen im Offenland erteilt der Gemeinderat die Bewilligung im Einverständnis mit der kantonalen Naturschutzfachstelle.
+§ 5
 Aufsicht, Pflege und Unterhalt
 1
-Aufsicht, Pflege und Unterhalt obliegen dem jeweiligen Grundeigentümer in
-Zusammenarbeit mit der kantonalen Naturschutzfachstelle sowie dem Forstamt beider Basel.
+Die kantonale Naturschutzfachstelle sorgt in Zusammenarbeit mit der Grundeigentümerschaft, dem Amt für Wald und Wild beider Basel und den Bewirtschaftern für die Betreuung und Pflege des Naturschutzgebiets gemäss
+den §§ 17, 27 und 28 des Gesetzes über den Natur- und Landschaftsschutz
+vom 20. November 19915). Die verantwortlichen Stellen könne je in ihrem Zuständigkeitsbereich diese Aufgaben oder Teile davon Dritten übertragen. Der
+Kanton behält dabei die Oberaufsicht.
 2
-Die Grundeigentümer können Pflege und Aufsicht auch geeigneten Dritten
-übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
+Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. Die den
+Schutzzielen entsprechende Pflege der Offenlandbereiche wird mittels Bewirtschaftungsvereinbarungen sichergestellt. In gegenseitigem Einverständnis
+können Pflege und Aufsicht auch geeigneten Dritten übertragen werden.
 3
-Die kantonale Naturschutzfachstelle erarbeitet zusammen mit den Eigentümern sowie dem Forstamt einen Pflege- und Nutzungsplan. Dieser bildet die
-Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
+Das Nutz- und Schutzkonzept vom 20. November 2024 für die Wald-Naturschutzgebiete Schanz-Walten inkl. Erweiterungen sowie die zugehörige Abgeltungsberechnung bilden die Grundlage für Nutzung, Pflege und Unterhalt des
+geschützten Gebietes. Die Schutzziele sind nach 25 Jahren von den beiden
+kantonalen Fachstellen gemeinsam mit der Grundeigentümerschaft zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für
+die nächste Periode zu entrichten.
 4
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Grundwasserverunreinigungen zu
-vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
-§ 5
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen oder
+gefrorenen Bodenverhältnissen ausgeführt werden. Um Grundwasserverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen
+Vorsichtsmassnahmen zu treffen.
+§ 6
 Haftung
 1
-Die Bewirtschafter tragen die Verantwortung für die Einhaltung der
-Grundwasserschutzmassnahmen. Der jeweilige Bewirtschafter ist haftbar bei
-durch ihn verursachten Grundwasserverunreinigungen.
-§ 6
+Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
+sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen, insbesondere der Grundwasserschutzmassnahmen.
+5) SGS 790
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2025.042
+
+5
+
+790.415
+
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+2
+
+§ 7
 Grundwassernutzung
 1
 Die Nutzung des Grundwassers durch die Mineralquelle Eptingen AG und die
 in diesem Zusammenhang erforderlichen baulichen Massnahmen bleiben
 gewährleistet.
-§ 7
+§ 8
 Waldareal
 1
-Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
-des naturnahen Waldbaus. Der Pflege- und Nutzungsplan bildet die Grundlage
-für die Nutzung.
+Im Waldareal gelten für sämtliche Massnahmen, insbesondere für die Holznutzung, die Bestimmungen der Waldgesetzgebung.
 2
-Schutzziele und Schutzmassnahmen sind im Rahmen der nächsten Revision
-des Betriebsplanes in die forstliche Planung zu integrieren. *
+Die Schutzziele sowie die sich daraus ergebenden Schutzmassnahmen sind
+jeweils bei Revisionen des Betriebsplans in die forstliche Planung zu integrieren.
 3
-In den Privatwald-Parzellen bleibt die Holznutzung durch die Eigentümer zur
+In den Privatwaldparzellen bleibt die Holznutzung durch die Eigentümer zur
 Deckung des Eigenbedarfs gewährleistet.
-§ 8
-Veränderungen im Schutzgebiet
-1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
-Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.395
-
-4
-
-790.415
-
 § 9
 Jagd
 1
-Die Jagd bleibt im bisherigen Rahmen gewährleistet. Der Wildbestand ist so
-zu regulieren, dass die Waldungen mit standortgerechten Baumarten natürlich
+Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin gestattet.
+2
+Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
 verjüngt werden können.
 § 10
-Inkrafttreten
+Übertretungen
 1
-Diese Verordnung tritt am 1. März 1996 in Kraft.
+Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+2
+Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist
+verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige
+Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren
+durchführen zu lassen.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 32.395
+GS 2025.042
 
 790.415
 
-5
+6
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -189,143 +267,23 @@ Wirkung
 
 Publiziert mit
 
-09.01.1996
+19.08.2025
 
-01.03.1996
+10.09.2025
 
 Erlass
 
 Erstfassung
 
-GS 32.395
-
-30.03.1999
-
-01.05.1999
-
-§1
-
-totalrevidiert
-
-GS 33.639
-
-30.03.1999
-
-01.05.1999
-
-§ 2 Abs. 1, Bst. b.
-
-geändert
-
-GS 33.639
-
-30.03.1999
-
-01.05.1999
-
-§ 2 Abs. 1, Bst. e.
-
-geändert
-
-GS 33.639
-
-30.03.1999
-
-01.05.1999
-
-§ 2 Abs. 1, Bst. f.
-
-eingefügt
-
-GS 33.639
-
-30.03.1999
-
-01.05.1999
-
-§ 3 Abs. 2, Bst. c.
-
-geändert
-
-GS 33.639
-
-30.03.1999
-
-01.05.1999
-
-§ 3 Abs. 2, Bst. f.
-
-geändert
-
-GS 33.639
-
-30.03.1999
-
-01.05.1999
-
-§ 3 Abs. 2, Bst. j.
-
-geändert
-
-GS 33.639
-
-30.03.1999
-
-01.05.1999
-
-§ 3 Abs. 5
-
-eingefügt
-
-GS 33.639
-
-30.03.1999
-
-01.05.1999
-
-§ 7 Abs. 2
-
-geändert
-
-GS 33.639
-
-27.08.2024
-
-28.09.2024
-
-§ 3 Abs. 2, Bst. j.
-
-geändert
-
-GS 2024.057
-
-27.08.2024
-
-28.09.2024
-
-§ 3 Abs. 2, Bst. k.
-
-eingefügt
-
-GS 2024.057
-
-27.08.2024
-
-28.09.2024
-
-§ 3 Abs. 6
-
-eingefügt
-
-GS 2024.057
+GS 2025.042
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 32.395
+GS 2025.042
 
 790.415
 
-6
+7
 
 Änderungstabelle - Nach Paragraf
 Element
@@ -340,134 +298,58 @@ Publiziert mit
 
 Erlass
 
-09.01.1996
+19.08.2025
 
-01.03.1996
+10.09.2025
 
 Erstfassung
 
-GS 32.395
-
-§1
-
-30.03.1999
-
-01.05.1999
-
-totalrevidiert
-
-GS 33.639
-
-§ 2 Abs. 1, Bst. b.
-
-30.03.1999
-
-01.05.1999
-
-geändert
-
-GS 33.639
-
-§ 2 Abs. 1, Bst. e.
-
-30.03.1999
-
-01.05.1999
-
-geändert
-
-GS 33.639
-
-§ 2 Abs. 1, Bst. f.
-
-30.03.1999
-
-01.05.1999
-
-eingefügt
-
-GS 33.639
-
-§ 3 Abs. 2, Bst. c.
-
-30.03.1999
-
-01.05.1999
-
-geändert
-
-GS 33.639
-
-§ 3 Abs. 2, Bst. f.
-
-30.03.1999
-
-01.05.1999
-
-geändert
-
-GS 33.639
-
-§ 3 Abs. 2, Bst. j.
-
-30.03.1999
-
-01.05.1999
-
-geändert
-
-GS 33.639
-
-§ 3 Abs. 2, Bst. j.
-
-27.08.2024
-
-28.09.2024
-
-geändert
-
-GS 2024.057
-
-§ 3 Abs. 2, Bst. k.
-
-27.08.2024
-
-28.09.2024
-
-eingefügt
-
-GS 2024.057
-
-§ 3 Abs. 5
-
-30.03.1999
-
-01.05.1999
-
-eingefügt
-
-GS 33.639
-
-§ 3 Abs. 6
-
-27.08.2024
-
-28.09.2024
-
-eingefügt
-
-GS 2024.057
-
-§ 7 Abs. 2
-
-30.03.1999
-
-01.05.1999
-
-geändert
-
-GS 33.639
+GS 2025.042
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 32.395
+GS 2025.042
+
+'>-
+
+• "\,.'.".\
+�,,;#/
+i>'-_/'
+
+Vom Regierungsrat des Kantons Basel-Landschaft
+genehmigt
+
+2025-1117
+
+19. August 2025
+
+mit Beschluss Nr. ______ vom _______
+Die Landschreiberin:
+
+Naturschutzgebiet "Schanz - Walten".
+Diegten. Eptingen und Läufelfingen
+
+Legende
+
+t:Za 211 Naturwaldreservat (>Sha)
+E:l 212 Altholzinsel ( <Sha)
+0
+
+100
+
+200
+
+300
+
+400
+
+500 m
+
+BASEL #'J
+LANDSCHAFT.
+Format: A4
+1:9'500
+
+A
+
+VGD, Ebenrain, Abt. NL, 29.07.2025 / rp
