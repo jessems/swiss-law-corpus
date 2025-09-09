@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Ordinanza del 1° novembre 2017 sulla promozione della produzione di elettricità generata a partire da energie rinnovabili (Ordinanza sulla promozione dell'energia, OPEn)"
 short: "OPEn"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250701-it-xml.xml"
+version: "2025-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250910/it/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250910-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla promozione della produzione di elettricità generata<br>a par
 
 (Ordinanza sulla promozione dell’energia, OPEn)
 
-del 1° novembre 2017 (Stato 1° luglio 2025)
+del 1° novembre 2017 (Stato 10 settembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1980,14 +1980,14 @@ Sotto il profilo del reddito vengono presi in considerazione i ricavi secondo le
 Per il calcolo dei costi di produzione vengono presi in considerazione i costi d’esercizio direttamente necessari per una produzione efficiente. Vengono considerati anche:[^140]
 
 - a. i canoni per i diritti d’acqua;
-- b. i ricavi minimi sulla base dell’elettricità da fornire all’ente pubblico a titolo gratuito o a un canone ridotto;
+- b.[^141] i minori ricavi sulla base dell’elettricità da fornire all’ente pubblico a titolo gratuito o a un canone ridotto;
 - c. le imposte dirette; le imposte sull’utile, tuttavia, soltanto se corrispondono a un utile effettivo ma non se sono dovute all’ente pubblico locale sulla scorta di un accordo e non vincolate all’utile;
-- d.[^141]
+- d.[^142]
   gli oneri per le prestazioni di servizio globali e la commercializzazione per un importo di:
   - 1. 0,40 ct./kWh per centrali ad acqua fluente,
   - 2. 0,55 ct./kWh per le centrali ad accumulazione, ad accumulazione con pompaggio e di pompaggio-turbinaggio.
 
-<sup>2</sup> In qualità di costi di produzione sono altresì presi in considerazione i costi del capitale calcolatori. È determinante il tasso d’interesse calcolatorio secondo l’allegato 3. Gli ammortamenti vanno effettuati in linea di principio rispettando l’attuale prassi per l’impianto pertinente.[^142]
+<sup>2</sup> In qualità di costi di produzione sono altresì presi in considerazione i costi del capitale calcolatori. È determinante il tasso d’interesse calcolatorio secondo l’allegato 3. Gli ammortamenti vanno effettuati in linea di principio rispettando l’attuale prassi per l’impianto pertinente.[^143]
 
 <sup>3</sup> L’UFE determina in una direttiva i costi d’esercizio e del capitale computabili.
 
@@ -1999,7 +1999,7 @@ Per il calcolo dei costi di produzione vengono presi in considerazione i costi d
 
 <sup>2</sup>
 
-Al posto di tale deduzione, essi possono effettuare una deduzione rettificata per il servizio universale (art. 31 cpv. 2 LEne). Essi la generano riducendo la prima deduzione (cpv. 1) di altra elettricità derivante da energie rinnovabili che non è sostenuta né nel sistema di rimunerazione per l’immissione di elettricità né in altro modo. L’elettricità proveniente da impianti terzi può essere inserita nella quantità di energia oggetto di riduzione soltanto se:[^143]
+Al posto di tale deduzione, essi possono effettuare una deduzione rettificata per il servizio universale (art. 31 cpv. 2 LEne). Essi la generano riducendo la prima deduzione (cpv. 1) di altra elettricità derivante da energie rinnovabili che non è sostenuta né nel sistema di rimunerazione per l’immissione di elettricità né in altro modo. L’elettricità proveniente da impianti terzi può essere inserita nella quantità di energia oggetto di riduzione soltanto se:
 
 - a. l’acquisizione si basa su contratti conclusi a medio o a lungo termine e sussiste la garanzia d’origine relativa a tale acquisizione; o
 - b. l’elettricità è stata ritirata secondo l’articolo 15 LEne.
@@ -4263,9 +4263,9 @@ Allegato 6.3
 [^138]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 764).
 [^139]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
 [^140]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^141]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
-[^142]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
-[^143]: La correzione del 28 dic. 2017 concerne soltanto il testo francese (RU 2017 7783).
+[^141]: Correzione del 10 set. 2025 (RU 2025 552).
+[^142]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 708).
+[^143]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
 [^144]: RS 730.01
 [^145]: RS 616.1
 [^146]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 771).
