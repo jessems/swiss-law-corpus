@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)"
 short: "EnFV"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250701-de-xml.xml"
+version: "2025-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250910/de/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250910-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Förderung der Produktion von Elektrizität <br>aus erne
 
 (Energieförderungsverordnung, EnFV)
 
-vom 1. November 2017 (Stand am 1. Juli 2025)
+vom 1. November 2017 (Stand am 10. September 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1980,14 +1980,14 @@ Ertragsseitig werden die Erlöse gemäss den nachfolgenden Quellen und Annahmen 
 Zur Berechnung der Gestehungskosten werden die für eine effiziente Produktion unmittelbar nötigen Betriebskosten berücksichtigt. Berücksichtigt werden auch:[^140]
 
 - a. der Wasserzins;
-- b. Mindererlöse aufgrund von Elektrizität, die dem Gemeinwesen kostenlos oder vergünstigt abzugeben ist;
+- b.[^141] Mindererlöse aufgrund von Elektrizität, die dem Gemeinwesen kostenlos oder vergünstigt abzugeben ist;
 - c. die direkten Steuern, die Gewinnsteuer jedoch nur, wenn sie einem tatsächlichen Gewinn entspricht, nicht aber, soweit sie zugunsten des lokalen Gemeinwesens, aufgrund einer Abmachung und gewinnunabhängig geschuldet ist;
-- d.[^141]
+- d.[^142]
   die Aufwendungen für gesamtbetriebliche Leistungen und die Vermarktung in der Höhe von:
   - 1. 0,40 Rp./kWh für Laufwasserkraftwerke,
   - 2. 0,55 Rp./kWh für Speicher-, Pumpspeicher- und Umwälzkraftwerke.
 
-<sup>2</sup> Als Gestehungskosten ebenfalls berücksichtigt werden die kalkulatorischen Kapitalkosten. Massgebend ist der Zinssatz nach Anhang 3. Abschreibungen sind grundsätzlich gemäss der bisherigen Praxis für die jeweilige Anlage vorzunehmen.[^142]
+<sup>2</sup> Als Gestehungskosten ebenfalls berücksichtigt werden die kalkulatorischen Kapitalkosten. Massgebend ist der Zinssatz nach Anhang 3. Abschreibungen sind grundsätzlich gemäss der bisherigen Praxis für die jeweilige Anlage vorzunehmen.[^143]
 
 <sup>3</sup> Das BFE legt in einer Richtlinie die anrechenbaren Betriebs- und Kapitalkosten fest.
 
@@ -1999,7 +1999,7 @@ Zur Berechnung der Gestehungskosten werden die für eine effiziente Produktion u
 
 <sup>2</sup>
 
-Statt dieses Abzugs können sie einen bereinigten Grundversorgungsabzug zur Anwendung bringen (Art. 31 Abs. 2 EnG). Diesen bilden sie, indem sie den ersten Abzug (Abs. 1) um andere Elektrizität aus erneuerbaren Energien in der Grundversorgung, die weder im Einspeisevergütungssystem noch anderweitig unterstützt wird, reduzieren. Elektrizität aus fremden Anlagen darf nur in die Menge, um die reduziert wird, einbezogen werden, wenn:[^143]
+Statt dieses Abzugs können sie einen bereinigten Grundversorgungsabzug zur Anwendung bringen (Art. 31 Abs. 2 EnG). Diesen bilden sie, indem sie den ersten Abzug (Abs. 1) um andere Elektrizität aus erneuerbaren Energien in der Grundversorgung, die weder im Einspeisevergütungssystem noch anderweitig unterstützt wird, reduzieren. Elektrizität aus fremden Anlagen darf nur in die Menge, um die reduziert wird, einbezogen werden, wenn:[^144]
 
 - a. der Bezug auf mittel- oder langfristigen Verträgen beruht und der Herkunftsnachweis zu diesem Bezug beigebracht wird; oder
 - b. die Elektrizität gemäss Artikel 15 EnG abgenommen wurde.
@@ -2056,7 +2056,7 @@ In den Fällen mit Grundversorgung ist ausserdem mindestens auszuweisen:
 
 <sup>1</sup> Das BFE kann in der Verfügung, in der es die Marktprämie festlegt, einen Vorbehalt für eine nachträgliche Korrektur machen.
 
-<sup>2</sup> Reichen die Mittel für ein Jahr insgesamt nicht aus (Art. 36 Abs. 2 EnV[^144]), so kürzt das BFE die Marktprämie jedes Marktprämienempfängers um den gleichen Prozentsatz.
+<sup>2</sup> Reichen die Mittel für ein Jahr insgesamt nicht aus (Art. 36 Abs. 2 EnV[^145]), so kürzt das BFE die Marktprämie jedes Marktprämienempfängers um den gleichen Prozentsatz.
 
 <sup>3</sup> Es zahlt die Marktprämien möglichst im Jahr des Gesuchs aus, nötigenfalls mit einem einstweiligen teilweisen Rückbehalt des Geldes.
 
@@ -2064,13 +2064,13 @@ In den Fällen mit Grundversorgung ist ausserdem mindestens auszuweisen:
 
 ###### Art. 96 Rückforderung
 
-Ergibt sich aus einer Überprüfung oder Kontrolle, dass jemand insbesondere wegen falscher Angaben zu Unrecht eine Marktprämie oder eine zu hohe Marktprämie erhalten hat, so fordert das BFE bis fünf Jahre ab der letzten Auszahlung die zu viel erhaltene Marktprämie aller Jahre zurück (Art. 30 Abs. 3 Subventionsgesetz vom 5. Okt. 1990[^145]).
+Ergibt sich aus einer Überprüfung oder Kontrolle, dass jemand insbesondere wegen falscher Angaben zu Unrecht eine Marktprämie oder eine zu hohe Marktprämie erhalten hat, so fordert das BFE bis fünf Jahre ab der letzten Auszahlung die zu viel erhaltene Marktprämie aller Jahre zurück (Art. 30 Abs. 3 Subventionsgesetz vom 5. Okt. 1990[^146]).
 
-# 7a. Kapitel:[^146] Betriebskostenbeitrag für Biomasseanlagen
+# 7a. Kapitel:[^147] Betriebskostenbeitrag für Biomasseanlagen
 
 ## 1. Abschnitt: Ausschlussgrund und Beitragssätze
 
-###### Art. 96a[^147] Ausschlussgrund
+###### Art. 96a[^148] Ausschlussgrund
 
 Kein Betriebskostenbeitrag gewährt wird:
 
@@ -2085,7 +2085,7 @@ Kein Betriebskostenbeitrag gewährt wird:
 
 <sup>3</sup> Die Beitragssätze werden regelmässig überprüft und bei einer wesentlichen Veränderung der Verhältnisse angepasst.
 
-<sup>4</sup> Der Betriebskostenbeitrag reduziert sich bei Betreibern, die nach den Artikeln 10–13 MWSTG[^148] steuerpflichtig sind, um den Faktor nach Artikel 16 Absatz 4.[^149]
+<sup>4</sup> Der Betriebskostenbeitrag reduziert sich bei Betreibern, die nach den Artikeln 10–13 MWSTG[^149] steuerpflichtig sind, um den Faktor nach Artikel 16 Absatz 4.[^150]
 
 ## 2. Abschnitt: Reihenfolge der Berücksichtigung und Warteliste
 
@@ -2150,14 +2150,14 @@ Werden Anspruchsvoraussetzungen oder Mindestanforderungen nicht oder nicht mehr 
 
 Die Vollzugsstelle verfügt den Ausschluss einer Anlage von der Gewährung des Betriebskostenbeitrags, wenn Anspruchsvoraussetzungen oder Mindestanforderungen:
 
-- a.[^150] wiederholt nicht eingehalten werden und deswegen während drei Kalenderjahren in Folge kein Anspruch auf den Betriebskostenbeitrag bestand (Art. 29 Abs. 1);
+- a.[^151] wiederholt nicht eingehalten werden und deswegen während drei Kalenderjahren in Folge kein Anspruch auf den Betriebskostenbeitrag bestand (Art. 29 Abs. 1);
 - b. nach Ablauf der Frist nach Artikel 29 Absatz 3 nicht während eines ganzen Kalenderjahres eingehalten worden sind.
 
-<sup>2</sup> Ein Verzicht auf den Betriebskostenbeitrag ist der Vollzugsstelle unter Einhaltung einer Frist von einem Monat auf ein Quartalsende mitzuteilen.[^151]
+<sup>2</sup> Ein Verzicht auf den Betriebskostenbeitrag ist der Vollzugsstelle unter Einhaltung einer Frist von einem Monat auf ein Quartalsende mitzuteilen.[^152]
 
 <sup>3</sup> Ein neues Gesuch um einen Betriebskostenbeitrag kann jederzeit gestellt werden. Der Betriebskostenbeitrag wird jedoch frühestens ein Jahr nach dem letztmaligen Ausschluss oder Verzicht erneut gewährt.
 
-# 8. Kapitel: Auswertung, Publikation, Auskünfte, Weitergabe von Daten an das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^152], Kontrolle und Massnahmen
+# 8. Kapitel: Auswertung, Publikation, Auskünfte, Weitergabe von Daten an das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^153], Kontrolle und Massnahmen
 
 ###### Art. 97 Auswertung
 
@@ -2175,18 +2175,18 @@ Die Vollzugsstelle verfügt den Ausschluss einer Anlage von der Gewährung des B
 
 <sup>1</sup>
 
-Zur Einspeisevergütung und zur gleitenden Marktprämie publiziert das BFE bei Anlagen mit einer Leistung ab 30 kW folgende Angaben:[^153]
+Zur Einspeisevergütung und zur gleitenden Marktprämie publiziert das BFE bei Anlagen mit einer Leistung ab 30 kW folgende Angaben:[^154]
 
 - a. den Namen oder die Firma des Betreibers sowie den Standort der Anlage;
 - b. den verwendeten Energieträger;
 - c. die Anlagenkategorie und den Anlagentyp;
-- d.[^154] die Höhe der Vergütung;
+- d.[^155] die Höhe der Vergütung;
 - e. das Gesuchsdatum;
 - f. das Inbetriebnahmedatum;
 - g. die Menge der vergüteten Elektrizität;
 - h. die Vergütungsdauer.
 
-<sup>2</sup> Bei Anlagen mit einer Leistung von weniger als 30 kW erfolgen die Publikationen nach Absatz 1 anonymisiert.[^155]
+<sup>2</sup> Bei Anlagen mit einer Leistung von weniger als 30 kW erfolgen die Publikationen nach Absatz 1 anonymisiert.[^156]
 
 <sup>3</sup>
 
@@ -2213,9 +2213,9 @@ Zu den Betriebskostenbeiträgen publiziert es folgende Angaben:
 - a. den Namen oder die Firma des Betreibers sowie den Standort der Anlage;
 - b. die Anlagenkategorie und den Anlagentyp;
 - c. die Höhe des Betriebskostenbeitrags;
-- d. die Menge der vergüteten Elektrizität.[^156]
+- d. die Menge der vergüteten Elektrizität.[^157]
 
-<sup>6</sup> Bei Anlagen von weniger als 30 kW erfolgt die Publikation zu den Betriebskostenbeiträgen nach Absatz 5 anonymisiert.[^157]
+<sup>6</sup> Bei Anlagen von weniger als 30 kW erfolgt die Publikation zu den Betriebskostenbeiträgen nach Absatz 5 anonymisiert.[^158]
 
 <sup>7</sup>
 
@@ -2227,7 +2227,7 @@ Zu den Einmalvergütungen für Anlagen nach Artikel 71*a* EnG publiziert das BFE
 - d. die bei Gesuchseinreichung erwartete jährliche Stromproduktion und die erwartete Stromproduktion im Winterhalbjahr;
 - e. die zum Zeitpunkt der definitiven Festsetzung der Einmalvergütung effektiv gemessene durchschnittliche jährliche Stromproduktion und die Stromproduktion im Winterhalbjahr;
 - f. die Höhe der definitiven Einmalvergütung;
-- g. den Förderanteil im Verhältnis zu den anrechenbaren Investitionskosten.[^158]
+- g. den Förderanteil im Verhältnis zu den anrechenbaren Investitionskosten.[^159]
 
 ###### Art. 99 Auskünfte
 
@@ -2251,7 +2251,7 @@ Die Kantone und Gemeinden behandeln die erhaltenen Daten vertraulich. Sie dürfe
 
 ###### Art. 100 Weitergabe von Daten an das BAZG
 
-Das BFE gibt für den Vollzug des Mineralölsteuergesetzes vom 21. Juni 1996[^159] die nachstehenden Daten von Anlagenbetreibern, die Elektrizität aus Biomasse produzieren, an das BAZG weiter:
+Das BFE gibt für den Vollzug des Mineralölsteuergesetzes vom 21. Juni 1996[^160] die nachstehenden Daten von Anlagenbetreibern, die Elektrizität aus Biomasse produzieren, an das BAZG weiter:
 
 - a. Name und Adresse von natürlichen Personen und Personenvereinigungen oder Firma und Sitz von juristischen Personen;
 - b. Angaben über die Art, Menge und Herkunft der biogenen Rohstoffe;
@@ -2277,7 +2277,7 @@ Bei Anlagen, die eine Einspeisevergütung nach bisherigem Recht erhalten, wird d
 
 ###### Art. 103 Übergangsbestimmung zum Abbau der Warteliste für die übrigen Erzeugungstechnologien
 
-Projekte, die bis zum 31. Oktober 2016 nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^160] aufgrund der vollständigen Inbetriebnahmemeldung oder der Projektfortschrittsmeldung beziehungsweise, bei Kleinwasserkraftanlagen und Windenergieanlagen, der zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, gilt folgende Berücksichtigungsreihenfolge:
+Projekte, die bis zum 31. Oktober 2016 nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^161] aufgrund der vollständigen Inbetriebnahmemeldung oder der Projektfortschrittsmeldung beziehungsweise, bei Kleinwasserkraftanlagen und Windenergieanlagen, der zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, gilt folgende Berücksichtigungsreihenfolge:
 
 - a. Projekte, die bis zum 31. Oktober 2015 vorgerückt sind: entsprechend dem Anmeldedatum;
 - b. Projekte, die bis zum 31. Oktober 2016 vorgerückt sind: entsprechend dem Anmeldedatum.
@@ -2298,7 +2298,7 @@ Projekte, die bis zum 31. Oktober 2016 nach Artikel 3*g*<sup>bis</sup> Absatz 4 
 
 <sup>1</sup> Betreiber, die ihre Elektrizität selber vermarkten müssen (Art. 14), müssen bis spätestens zwei Jahre nach Inkrafttreten dieser Verordnung in die Direktvermarktung wechseln.
 
-<sup>2</sup> Artikel 16 Absatz 4 gilt für die ab dem 1. Januar 2019 produzierte Elektrizität.[^161]
+<sup>2</sup> Artikel 16 Absatz 4 gilt für die ab dem 1. Januar 2019 produzierte Elektrizität.[^162]
 
 ###### Art. 106 Übergangsbestimmung zur nachträglichen Erweiterung oder Erneuerung von Kleinwasserkraft- und Biomasseanlagen
 
@@ -2308,13 +2308,13 @@ Die Kürzung des Vergütungssatzes nach Artikel 28 Absatz 5 gilt nicht für Betr
 
 Projekte und Anlagen, die bereits für die kostendeckende Einspeisevergütung nach bisherigem Recht angemeldet worden sind und für die bis zum 31. Dezember 2017 die Inbetriebnahmemeldung oder die Projektfortschrittsmeldung, beziehungsweise bei Kleinwasserkraftanlagen, die zweite Projektfortschrittsmeldung vollständig eingereicht wurde, werden entsprechend dem Einreichedatum dieser Meldung berücksichtigt, sofern für diese Projekte bis zum 31. März 2018 ein Gesuch um Investitionsbeitrag beim BFE eingereicht wird.
 
-###### Art. 108[^162]
+###### Art. 108[^163]
 
-###### Art. 108a[^163] Übergangsbestimmung zur Änderung vom 24. November 2021
+###### Art. 108a[^164] Übergangsbestimmung zur Änderung vom 24. November 2021
 
 Bestehende Anlagen, die komplett ersetzt wurden oder werden und die vor dem 1. Januar 2022 einen positiven Bescheid in Bezug auf die Teilnahme am Einspeisevergütungssystem oder eine Zusicherung dem Grundsatz nach in Bezug auf einen Investitionsbeitrag erhalten haben, gelten weiterhin als Neuanlagen.
 
-###### Art. 108b[^164] Übergangsbestimmung zur Änderung vom 20. November 2024
+###### Art. 108b[^165] Übergangsbestimmung zur Änderung vom 20. November 2024
 
 <sup>1</sup> Wurde einem Betreiber vor Inkrafttreten dieser Änderung für eine Anlage in Bezug auf einen Investitionsbeitrag eine Bewilligung des früheren Baubeginns erteilt, so gilt diese Bewilligung auch in Bezug auf die Gewährung einer gleitenden Marktprämie.
 
@@ -2370,7 +2370,7 @@ Anhang 1.1
 | >50 | 1,2 |
 
 - 2.4 Wasserbau-Bonus
-- 2.4.1 Beträgt der Anteil des nach dem Stand der Technik realisierten Wasserbaus, einschliesslich der Druckleitungen, weniger als 20 Prozent der gesamten Investitionskosten des Projekts, so entfällt der Anspruch auf den Wasserbau-Bonus. Beträgt er mehr als 50 Prozent, so besteht Anspruch auf den vollen Bonus. Zwischen 20 Prozent und 50 Prozent wird er gemäss der unten stehenden Grafik linear interpoliert. Massnahmen nach Artikel 83*a* GSchG[^165] oder nach Artikel 10 BGF[^166] sind für den Bonus nicht anrechenbar.
+- 2.4.1 Beträgt der Anteil des nach dem Stand der Technik realisierten Wasserbaus, einschliesslich der Druckleitungen, weniger als 20 Prozent der gesamten Investitionskosten des Projekts, so entfällt der Anspruch auf den Wasserbau-Bonus. Beträgt er mehr als 50 Prozent, so besteht Anspruch auf den vollen Bonus. Zwischen 20 Prozent und 50 Prozent wird er gemäss der unten stehenden Grafik linear interpoliert. Massnahmen nach Artikel 83*a* GSchG[^166] oder nach Artikel 10 BGF[^167] sind für den Bonus nicht anrechenbar.
 - 2.4.2 Dotierkraftwerke haben keinen Anspruch auf den Wasserbau-Bonus. Nebennutzungsanlagen mit einer Leistung von mehr als 100 kW haben nur bis zur äquivalenten Leistung von 100 kW Anspruch auf den Wasserbau-Bonus.
 
 [Bild]
@@ -2447,10 +2447,10 @@ Der Vergütungssatz für Anlagen, die nachträglich erweitert oder erneuert werd
 - 6.1 Für Betreiber, die für ihre Anlage bis zum 31. Dezember 2017 sowohl einen positiven Bescheid erhalten als auch die vollständige erste Projektfortschrittsmeldung nach bisherigem Recht eingereicht haben, gelten sowohl für die Vergütungsdauer wie auch für die Berechnung der Vergütung die zum Zeitpunkt der Einreichung der ersten Projektfortschrittsmeldung massgebenden Bestimmungen. Die Übergangsbestimmungen, die bis zum 31. Dezember 2017 galten, sind nicht anwendbar.
 - 6.2 Für Betreiber, die für ihre Anlage bis zum 31. Dezember 2013 einen positiven Bescheid erhalten haben und den ersten Projektfortschritt tatsächlich erfüllt haben, gelten sowohl für die Vergütungsdauer wie auch für die Berechnung der Vergütung die im Zeitpunkt der Erreichung dieses Fortschritts massgebenden Bestimmungen. Die Übergangsbestimmungen, die bis zum 31. Dezember 2017 galten, sind nicht anwendbar.
 - 6.3
-  Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^167] aufgrund der vollständigen zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
+  Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^168] aufgrund der vollständigen zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
   - a. spätestens sechs Jahre nach der Mitteilung des positiven Bescheids, sofern der Betreiber diesen bis zum 31. Dezember 2015 erhalten hat;
   - b. spätestens bis zum 31. Dezember 2019, sofern der Betreiber den positiven Bescheid zwischen dem 1. Januar 2016 und dem 1. Januar 2017 erhalten hat.
-- 6.4 Eine Produktionseinschränkung aufgrund einer allfälligen behördlichen Auflage führt bei einer Anlage, die aufgrund von Artikel 3*a* der Energieverordnung vom 7. Dezember 1998[^168] eine kostendeckende Einspeisevergütung zugesprochen oder einen positiven Bescheid erhalten hat, nicht zum Ausschluss aus dem Einspeisevergütungssystem.
+- 6.4 Eine Produktionseinschränkung aufgrund einer allfälligen behördlichen Auflage führt bei einer Anlage, die aufgrund von Artikel 3*a* der Energieverordnung vom 7. Dezember 1998[^169] eine kostendeckende Einspeisevergütung zugesprochen oder einen positiven Bescheid erhalten hat, nicht zum Ausschluss aus dem Einspeisevergütungssystem.
 - 6.5 Bei Anlagen, die aufgrund von Artikel 3*a* der Energieverordnung vom 7. Dezember 1998 eine kostendeckende Einspeisevergütung zugesprochen oder einen positiven Bescheid erhalten haben und die die Mindestanforderungen aus Gründen, für die sie nicht einzustehen haben, nicht einhalten können, wird die Vergütung für eine Dauer von höchstens einem Drittel der Vergütungsdauer weiterhin ausbezahlt, wenn keine Massnahmen zur Behebung möglich sind. Halten sie die Mindestanforderungen danach erneut nicht ein, so werden sie aus dem Einspeisevergütungssystem ausgeschlossen. Diese Regelung gilt auch für das Jahr 2018.
 - 6.6 Die Jahre, in denen der Grund gemäss Ziffer 6.5 in der überdurchschnittlichen Trockenheit liegt, werden bei der Berechnung des Drittels der Vergütungsdauer nicht berücksichtigt.
 
@@ -2508,13 +2508,13 @@ Anhang 1.2
 -
   Die Inbetriebnahmemeldung hat mindestens folgende Angaben und Unterlagen zu enthalten:
   - a. Inbetriebnahmedatum;
-  - b. Abnahmeprotokoll mit detaillierter Beschreibung oder Sicherheitsnachweis nach Artikel 37 der Niederspannungsinstallationsverordnung vom 7. November 2001[^169] (NIV) inklusive Mess- und Prüfprotokollen;
+  - b. Abnahmeprotokoll mit detaillierter Beschreibung oder Sicherheitsnachweis nach Artikel 37 der Niederspannungsinstallationsverordnung vom 7. November 2001[^170] (NIV) inklusive Mess- und Prüfprotokollen;
   - c. allfällige Änderungen gegenüber den im Gesuch gemachten Angaben;
-  - d. Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 HKSV[^170].
+  - d. Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 HKSV[^171].
 
 ## 5 Übergangsbestimmungen für Anlagen, die vor dem 1. Januar 2013 in Betrieb genommen wurden
 
-- 5.1 Bei Anlagen, die bis zum 31 Dezember 2012 in Betrieb genommen wurden und für die bis zum 31. Juli 2013 ein Wartelistenbescheid ausgestellt wurde (Art. 72 Abs. 4 EnG), gelten für die Anlagendefinition, die Anlagenkategorien und für die Berechnung der Vergütung Anhang 1.2 Ziffern 1, 2, 3.1.1, 3.2 und 3.4*a* der Energieverordnung vom 7. Dezember 1998, in der am 1. Januar 2017 geltenden Fassung[^171]. Die Übergangsbestimmungen, die bis zum 31. Dezember 2017 galten, sind nicht anwendbar.
+- 5.1 Bei Anlagen, die bis zum 31 Dezember 2012 in Betrieb genommen wurden und für die bis zum 31. Juli 2013 ein Wartelistenbescheid ausgestellt wurde (Art. 72 Abs. 4 EnG), gelten für die Anlagendefinition, die Anlagenkategorien und für die Berechnung der Vergütung Anhang 1.2 Ziffern 1, 2, 3.1.1, 3.2 und 3.4*a* der Energieverordnung vom 7. Dezember 1998, in der am 1. Januar 2017 geltenden Fassung[^172]. Die Übergangsbestimmungen, die bis zum 31. Dezember 2017 galten, sind nicht anwendbar.
 - 5.2 Für integrierte Anlagen müssen mit der Inbetriebnahmemeldung Fotos eingereicht werden, die den Solarstromgenerator während des Baus und nach der Fertigstellung zeigen und aus denen ersichtlich wird, dass eine integrierte Anlage vorliegt.
 
 ## 6 Übergangsbestimmung zur Änderung vom 23. November 2022
@@ -2634,7 +2634,7 @@ Anhang 1.3
 
 - 6.1 Für Betreiber, die für ihre Anlage bis zum 31. Dezember 2017 sowohl einen positiven Bescheid erhalten als auch die vollständige erste Projektfortschrittsmeldung nach bisherigem Recht eingereicht haben, gelten sowohl für die Vergütungsdauer wie auch für die Berechnung der Vergütung die zum Zeitpunkt der Einreichung der ersten Projektfortschrittsmeldung massgebenden Bestimmungen. Die Übergangsbestimmungen, die bis zum 31. Dezember 2017 galten, sind nicht anwendbar.
 - 6.2
-  Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^172] aufgrund der vollständigen zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
+  Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^173] aufgrund der vollständigen zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
   - a. spätestens sieben Jahre nach der Mitteilung des positiven Bescheids, sofern der Betreiber diesen bis zum 31. Dezember 2015 erhalten hat;
   - b. spätestens bis zum 31. Dezember 2019, sofern der Betreiber den positiven Bescheid zwischen dem 1. Januar 2016 und dem 1. Januar 2017 erhalten hat.
 
@@ -2719,12 +2719,12 @@ Anhang 1.4
   Die Inbetriebnahmemeldung hat mindestens folgende Angaben zu enthalten:
   - a. Inbetriebnahmedatum;
   - b. allfällige Änderungen gegenüber den im Gesuch oder der Projektfortschrittsmeldung gemachten Angaben;
-  - c. Bestätigung des Bundesamtes für Landestopographie, dass ihr die Projektantin oder der Projektant sämtliche Geodaten zur Bearbeitung gemäss dem Geoinformationsgesetz vom 5. Oktober 2007[^173] zur Verfügung gestellt hat.
+  - c. Bestätigung des Bundesamtes für Landestopographie, dass ihr die Projektantin oder der Projektant sämtliche Geodaten zur Bearbeitung gemäss dem Geoinformationsgesetz vom 5. Oktober 2007[^174] zur Verfügung gestellt hat.
 
 ## 7 Übergangsbestimmungen
 
 - 7.1 Für Betreiber, die für ihre Anlage vor dem 1. Januar 2018 sowohl einen positiven Bescheid erhalten als auch die vollständige Projektfortschrittsmeldung nach bisherigem Recht eingereicht haben, gilt eine Vergütungsdauer von 20 Jahren.
-- 7.2 Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^174] aufgrund der vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung spätestens bis zum 31. Dezember 2029 einzureichen.
+- 7.2 Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^175] aufgrund der vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung spätestens bis zum 31. Dezember 2029 einzureichen.
 
 Anhang 1.5
 
@@ -2782,7 +2782,7 @@ Anhang 1.5
 
 - 2.3 Ökologische Mindestanforderungen
 - 2.3.1 Die Beurteilungsperiode für die ökologischen Mindestanforderungen beträgt drei Monate.
-- 2.3.2 Erneuerbare Treibstoffe haben die Anforderungen zu erfüllen, die zu einer Steuererleichterung für erneuerbare Treibstoffe gemäss Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^175] berechtigen würden.
+- 2.3.2 Erneuerbare Treibstoffe haben die Anforderungen zu erfüllen, die zu einer Steuererleichterung für erneuerbare Treibstoffe gemäss Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^176] berechtigen würden.
 - 2.3.3 Wird ein erneuerbarer Treibstoff hergestellt und direkt vor Ort zur Elektrizitätsproduktion eingesetzt, so muss bei der Inbetriebnahme der Anlage eine Bewilligung als Produktionsbetrieb mit Anrecht auf Steuererleichterung vom Bundesamt für Zoll und Grenzsicherheit vorliegen.
 - 2.3.4 Werden erneuerbare Treibstoffe für den Antrieb einer Elektrizitätsproduktionsanlage eingesetzt, so muss im Zeitpunkt der Treibstoffannahme für jeden einzusetzenden Treibstoff eine Nachweisnummer des Bundesamts für Zoll und Grenzsicherheit vorliegen.
 - 2.3.5 Wird biogenes Gas aus dem Erdgasnetz bezogen, so gelten die ökologischen Mindestanforderungen als erfüllt, wenn der Gaslieferant mittels Herkunftsnachweisen belegt, dass die bezogene Gasmenge aus dem Erdgasnetz entnommen wurde.
@@ -2898,7 +2898,7 @@ Anhang 1.5
 
 - 9.1 Betreiber, die für ihre Anlage vor dem 1. Januar 2018 sowohl einen positiven Bescheid erhalten als auch die vollständige Projektfortschrittsmeldung nach bisherigem Recht eingereicht haben, haben Anspruch auf den Bonus für externe Wärmenutzung (WKK-Bonus) von 2,5 Rp./kWh gemäss bisherigem Recht.
 - 9.2
-  Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^176] aufgrund der vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
+  Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^177] aufgrund der vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
   - a. spätestens sechs Jahre nach der Mitteilung des positiven Bescheids, sofern der Betreiber diesen bis zum 31. Dezember 2015 erhalten hat;
   - b. spätestens bis zum 31. Dezember 2019, sofern der Betreiber den positiven Bescheid zwischen dem 1. Januar 2016 und dem 1. Januar 2017 erhalten hat.
 - 9.3 Für KVA und Schlammverbrennungsanlagen sowie Klärgas- und Deponiegasanlagen, die bereits eine Vergütung nach bisherigem Recht erhalten, gilt für die Anspruchsvoraussetzungen, die Mindestanforderungen und den laufenden Betrieb das bisherige Recht.
@@ -2995,8 +2995,8 @@ Anhang 2.1
   - f. die Zustimmung der Grundeigentümerinnen und Grundeigentümer;
   - g. die Produzentenkategorie;
   - h. das Inbetriebnahmedatum;
-  - i. das Abnahmeprotokoll mit detaillierter Beschreibung oder der Sicherheitsnachweis nach Artikel 37 NIV[^177] inklusive Mess- und Prüfprotokolle;
-  - j. die Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 HKSV[^178];
+  - i. das Abnahmeprotokoll mit detaillierter Beschreibung oder der Sicherheitsnachweis nach Artikel 37 NIV[^178] inklusive Mess- und Prüfprotokolle;
+  - j. die Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 HKSV[^179];
   - k. für integrierte Anlagen: Fotos, die den Solarstromgenerator während des Baus und nach der Fertigstellung zeigen und aus denen ersichtlich wird, dass eine integrierte Anlage nach Artikel 6 vorliegt;
   - l. für Anlagen nach Artikel 7 Absatz 3: die Erklärung, dass der Betreiber auf die Vergütung des Leistungsbeitrags für die Leistung ab 100 kW verzichtet;
   - m. die Erklärung, ob die Anlage die gesamte produzierte Elektrizität einspeist oder ob vom Eigenverbrauch gemäss Artikel 16 EnG Gebrauch gemacht wird.
@@ -3513,7 +3513,7 @@ Anhang 2.5
 - 5.1 Die gesuchstellende Person stellt dem swisstopo und dem Standortkanton jeweils spätestens sechs Monate nach der Erhebung die jeweiligen Geodaten nach den technischen Vorgaben des swisstopo unentgeltlich zur Verfügung.
 - 5.2
   Die Geodaten dürfen genutzt werden:
-  - a. vom swisstopo gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 2007[^179] und der Landesgeologieverordnung vom 21. Mai 2008[^180];
+  - a. vom swisstopo gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 2007[^180] und der Landesgeologieverordnung vom 21. Mai 2008[^181];
   - b. von den Standortkantonen gemäss den jeweiligen kantonalen Regelungen.
 - 5.3
   Das swisstopo stellt die primären und die prozessierten primären Geodaten nach Ablauf der nachfolgend aufgeführten Fristen ab der Erhebung der Öffentlichkeit zur Verfügung:
@@ -3566,7 +3566,7 @@ Anhang 3
 
 ## 1 Kalkulatorischer Zinssatz
 
-- Der kalkulatorische Zinssatz entspricht dem durchschnittlichen Kapitalkostensatz. Die Berechnung und die Bekanntgabe richten sich unter Vorbehalt der in Ziffer 3 genannten Abweichungen nach Artikel 13 Absätze 3 Buchstabe b und 3<sup>bis</sup> in Verbindung mit Anhang 1 der Stromversorgungsverordnung vom 14. März 2008[^181] (StromVV).
+- Der kalkulatorische Zinssatz entspricht dem durchschnittlichen Kapitalkostensatz. Die Berechnung und die Bekanntgabe richten sich unter Vorbehalt der in Ziffer 3 genannten Abweichungen nach Artikel 13 Absätze 3 Buchstabe b und 3<sup>bis</sup> in Verbindung mit Anhang 1 der Stromversorgungsverordnung vom 14. März 2008[^182] (StromVV).
 
 ## 1a Abweichung von Ziffer 1.1 Anhang 1 StromVV
 
@@ -3751,8 +3751,8 @@ Anhang 5
   Die Inbetriebnahmemeldung hat mindestens folgende Angaben zu enthalten:
   - a. Inbetriebnahmedatum;
   - b. allfällige Änderungen gegenüber Ziffer 5.1, sofern die Anlage bei Gesuchseinreichung noch nicht in Betrieb war;
-  - c. Abnahmeprotokoll mit detaillierter Beschreibung oder Sicherheitsnachweis nach Artikel 37 NIV[^182] inklusive Mess- und Prüfprotokollen;
-  - d. Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 HKSV[^183].
+  - c. Abnahmeprotokoll mit detaillierter Beschreibung oder Sicherheitsnachweis nach Artikel 37 NIV[^183] inklusive Mess- und Prüfprotokollen;
+  - d. Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 HKSV[^184].
 
 Anhang 6.1
 
@@ -3874,7 +3874,7 @@ Anhang 6.1
   - b. bei erheblichen Erweiterungen: die Herkunftsnachweise die für die erweiterte Anlage ausgestellt werden, abzüglich der Herkunftsnachweise, die für die Anlage vor der Erweiterung ausgestellt worden wären;
   - c. bei erheblichen Erneuerungen: die Herkunftsnachweise, die für die erneuerte Anlage ausgestellt werden, abzüglich der Herkunftsnachweise, die für die nicht erneuerten Anlagenteile ausgestellt worden wären.
 - 4.2.7
-  Die Erlösmöglichkeit aus der Teilnahme an der Winterreserve bestimmt sich gemäss der Winterreserveverordnung vom 25. Januar 2023[^184] (WResV). Berücksichtigt werden:
+  Die Erlösmöglichkeit aus der Teilnahme an der Winterreserve bestimmt sich gemäss der Winterreserveverordnung vom 25. Januar 2023[^185] (WResV). Berücksichtigt werden:
   - a. bei Neuanlagen: die gesamte neue Speicherkapazität;
   - b. bei erheblichen Erweiterungen: die mit der Erweiterung zusätzlich geschaffene Speicherkapazität;
   - c. bei erheblichen Erneuerungen: die Speicherkapazität, die durch die Erneuerung langfristig erhalten werden kann.
@@ -4262,47 +4262,48 @@ Anhang 6.3
 [^138]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 764).
 [^139]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^140]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^141]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^142]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^143]: Die Berichtigung vom 28. Dez. 2017 betrifft nur den französischen Text (AS 2017 7783).
-[^144]: SR 730.01
-[^145]: SR 616.1
-[^146]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^147]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^148]: SR 641.20
-[^149]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 764).
-[^150]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^141]: Die Berichtigung vom 10. Sept. 2025 betrifft nur den italienischen Text (AS 2025 552).
+[^142]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^143]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^144]: Die Berichtigung vom 28. Dez. 2017 betrifft nur den französischen Text (AS 2017 7783).
+[^145]: SR 730.01
+[^146]: SR 616.1
+[^147]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^148]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^149]: SR 641.20
+[^150]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 764).
 [^151]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^152]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^153]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^154]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^155]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^156]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^152]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^153]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^154]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^155]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
+[^156]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
 [^157]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
-[^158]: Eingefügt durch Ziff. I der V vom 17. März 2023, in Kraft seit 1. April 2023 (AS 2023 144).
-[^159]: SR 641.61
-[^160]: AS 2016 4617
-[^161]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^162]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 771).
-[^163]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 820).
-[^164]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
-[^165]: SR 814.20
-[^166]: SR 923.0
-[^167]: AS 2016 4617
-[^168]: AS 2011 4067; 2015 4781
-[^169]: SR 734.27
-[^170]: SR 730.010.1
-[^171]: [AS 2010 809, 6125 Ziff. II;2011 4067 Ziff. I und II; 2012 607, 4555; 2013 3631 Ziff. I und II; 2014 611 Ziff. I und II, 3683 Ziff. I und II; 2015 4781 Ziff. I und II; 2016 4617 Ziff. I und II]
-[^172]: [AS 2016 4617 Ziff. I und II]
-[^173]: SR 510.62
-[^174]: AS 2016 4617 Ziff. I und II
-[^175]: SR 641.61
-[^176]: [AS 2016 4617 Ziff. I und II]
-[^177]: SR 734.27
-[^178]: SR 730.010.1
-[^179]: SR 510.62
-[^180]: SR 510.624
-[^181]: SR 734.71
-[^182]: SR 734.27
-[^183]: SR 730.010.1
-[^184]: SR 734.722
+[^158]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^159]: Eingefügt durch Ziff. I der V vom 17. März 2023, in Kraft seit 1. April 2023 (AS 2023 144).
+[^160]: SR 641.61
+[^161]: AS 2016 4617
+[^162]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
+[^163]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 771).
+[^164]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 820).
+[^165]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 708).
+[^166]: SR 814.20
+[^167]: SR 923.0
+[^168]: AS 2016 4617
+[^169]: AS 2011 4067; 2015 4781
+[^170]: SR 734.27
+[^171]: SR 730.010.1
+[^172]: [AS 2010 809, 6125 Ziff. II;2011 4067 Ziff. I und II; 2012 607, 4555; 2013 3631 Ziff. I und II; 2014 611 Ziff. I und II, 3683 Ziff. I und II; 2015 4781 Ziff. I und II; 2016 4617 Ziff. I und II]
+[^173]: [AS 2016 4617 Ziff. I und II]
+[^174]: SR 510.62
+[^175]: AS 2016 4617 Ziff. I und II
+[^176]: SR 641.61
+[^177]: [AS 2016 4617 Ziff. I und II]
+[^178]: SR 734.27
+[^179]: SR 730.010.1
+[^180]: SR 510.62
+[^181]: SR 510.624
+[^182]: SR 734.71
+[^183]: SR 734.27
+[^184]: SR 730.010.1
+[^185]: SR 734.722
