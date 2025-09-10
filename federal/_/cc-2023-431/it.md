@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/431"
 title: "Ordinanza della SEFRI del 10 luglio 2023 sulla formazione professionale di base Designer di media interattivi con attestato federale di capacità (AFC) (Interactive media designer AFC)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/431/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2023-431-20240101-it-xml-3.xml"
+version: "2025-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/431/20250911/it/xml/fedlex-data-admin-ch-eli-cc-2023-431-20250911-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Designer di
 
 (Interactive media designer AFC)
 
-del 10 luglio 2023 (Stato 1° gennaio 2024)
+del 10 luglio 2023 (Stato 11 settembre 2025)
 
 | 47118 | Interactive media designer AFC Interactive Media Designer EFZ Interactive media designer CFC |
 |---|---|
@@ -263,6 +263,8 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Preparazione dei progetti per media digitali interattivi Sviluppo dei concetti per media digitali interattivi | 120 Min. | 50 % |
 | 2 | Realizzazione del contenuto e del design di media digitali interattivi Elaborazione e aggiornamento dei progetti per media digitali interattivi | 120 Min. | 50 % |
 
+- c.[^5] «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 20061 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
 ###### Art. 19 Superamento della procedura di qualificazione, calcolo e ponderazione delle note
@@ -375,7 +377,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 22 ottobre 2013<sup>[^5]</sup> sulla formazione professionale di base Designer di media interattivi con attestato federale di capacità (AFC) (Interactive Media Designer AFC), è abrogata.
+L’ordinanza della SEFRI del 22 ottobre 2013<sup>[^6]</sup> sulla formazione professionale di base Designer di media interattivi con attestato federale di capacità (AFC) (Interactive Media Designer AFC), è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -393,4 +395,5 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 [^2]: RS 412.101
 [^3]: RS 412.101.241
 [^4]: Il piano del 10 lug. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^5]: [RU 2013 4073]
+[^5]: Correzione del 11 set. 2025 (RU 2025 560).
+[^6]: [RU 2013 4073]

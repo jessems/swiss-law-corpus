@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/431"
 title: "Verordnung des SBFI vom 10. Juli 2023 über die berufliche Grundbildung Interaktivmediendesignerin/Interaktivmediendesigner mit eidgenössischem Fähigkeitszeugnis (EFZ) (Interactive Media Designer EFZ)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/431/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2023-431-20240101-de-xml-3.xml"
+version: "2025-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/431/20250911/de/xml/fedlex-data-admin-ch-eli-cc-2023-431-20250911-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des SBFI <br>über die berufliche Grundbildung <br>Interaktivmediende
 
 (Interactive Media Designer EFZ)
 
-vom 10. Juli 2023 (Stand am 1. Januar 2024)
+vom 10. Juli 2023 (Stand am 11. September 2025)
 
 | 47118 | Interactive Media Designer EFZ Interactive media designer CFC Interactive media designer AFC |
 |---|---|
@@ -263,6 +263,8 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Vorbereiten von Projekten für interaktive digitale Kommunikationsmittel Entwickeln von Konzepten für interaktive digitale Kommunikationsmittel | 120 Min. | 50 % |
 | 2 | Erstellen von Inhalt und Design von interaktiven digitalen Kommunikationsmitteln Realisieren und Nachbereiten von Projekten für interaktive digitale Kommunikationsmittel | 120 Min. | 50 % |
 
+- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verord-nung des SBFI vom 27. April 2006[^5] über Mindestvorschriften für die Allge-meinbildung in der beruflichen Grundbildung.[^6]
+
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
 ###### Art. 19 Bestehen, Notenberechnung, Notengewichtung
@@ -375,7 +377,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 22. Oktober 2013[^5] über die berufliche Grundbildung Interaktivmediendesignerin oder Interaktivmediendesigner mit eidgenössischem Fähigkeitszeugnis (EFZ) (Interactive Media Designer EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 22. Oktober 2013[^7] über die berufliche Grundbildung Interaktivmediendesignerin oder Interaktivmediendesigner mit eidgenössischem Fähigkeitszeugnis (EFZ) (Interactive Media Designer EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -392,5 +394,7 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 412.101.241
-[^4]: Der Bildungsplan vom 10. Juli 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^5]: [AS 2013 4073]0
+[^4]: Der Bildungsplan vom 10. Juli 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^5]: SR 412.101.241
+[^6]: Berichtigung vom 11. Sept. 2025 (AS 2025 560).
+[^7]: [AS 2013 4073]0
