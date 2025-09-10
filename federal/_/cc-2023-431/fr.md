@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/431"
 title: "Ordonnance du SEFRI du 10 juillet 2023 sur la formation professionnelle initiale de designer en médias interactifs CFC (Interactive Media Designer CFC)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/431/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-431-20240101-fr-xml-3.xml"
+version: "2025-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/431/20250911/fr/xml/fedlex-data-admin-ch-eli-cc-2023-431-20250911-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de designe
 
 (Interactive Media Designer CFC)
 
-du 10 juillet 2023 (État le 1<sup>er</sup> janvier 2024)
+du 10 juillet 2023 (État le 11 septembre 2025)
 
 | 47118 | Interactive media designer CFC Interactive Media Designer EFZ Interactive media designer AFC |
 |---|---|
@@ -263,6 +263,8 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Préparation de projets pour des moyens de communication numériques interactifs Développement de concepts pour des moyens de communication numériques interactifs | 120 min | 50 % |
 | 2 | Élaboration du contenu et du design de moyens de communication numériques interactifs Réalisation et suivi de projets de moyens de communication numériques interactifs | 120 min | 50 % |
 
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].[^6]
+
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
 ###### Art. 19 Conditions de réussite, calcul et pondération des notes
@@ -375,7 +377,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 22 octobre 2013 sur la formation professionnelle initiale de designer en médias interactifs avec certificat fédéral de capacité (CFC) (Interactive Media Designer CFC)[^5] est abrogée.
+L’ordonnance du SEFRI du 22 octobre 2013 sur la formation professionnelle initiale de designer en médias interactifs avec certificat fédéral de capacité (CFC) (Interactive Media Designer CFC)[^7] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -393,4 +395,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2024.
 [^2]: RS 412.101
 [^3]: RS 412.101.241
 [^4]: Le plan de formation du 10 juillet 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^5]: [RO 2013 4073]
+[^5]: RS 412.101.241
+[^6]: Erratum du 11 sept. 2025 (RO 2025 560).
+[^7]: [RO 2013 4073]
