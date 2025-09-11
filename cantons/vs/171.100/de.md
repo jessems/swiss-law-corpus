@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/3130/show_as_json"
+version: "2025-09-12"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/3518/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>des Grossen Rates
 
 (RGR)
 
-vom 13.09.2001 (Stand 01.01.2023)
+vom 13.09.2001 (Stand 12.09.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -503,7 +503,13 @@ verordnet:
 
 <sup>1</sup> Bereits nach der ersten Lesung prüft der Parlamentsdienst die gesetzgeberischen Erlasse in Bezug auf Sprache, Gesetzestechnik und Systematik. Er merzt die rein formellen Widersprüche aus und gewährleistet die Übereinstimmung der Texte der beiden Sprachen vor deren Überweisung an den Staatsrat; seine allfälligen Vorschläge werden an die zweite Kommission weitergeleitet.
 
-<sup>2</sup> Er überprüft die in der Schlussabstimmung angenommenen Erlasse. Zu diesem Zweck versichert er sich der Mitwirkung der Präsidenten und Berichterstatter der Kommission sowie der Vertreter der Staatskanzlei und der betroffenen Departemente. Ohne neue Prüfung durch den Grossen Rat dürfen nur formelle Änderungen des Textes vorgenommen werden. Eine Änderung rein formellen Charakters muss vom Präsidium des Grossen Rates sowie vom Präsidenten und vom Berichterstatter oder von den Berichterstattern der Kommission einstimmig beschlossen werden. \*
+<sup>2</sup> Er überprüft die in der Schlussabstimmung angenommenen Erlasse. Zu diesem Zweck versichert er sich der Mitwirkung der Präsidenten und Berichterstatter der Kommission sowie der Vertreter der Staatskanzlei und der betroffenen Departemente. \*
+
+<sup>3</sup> Eine Änderung rein formellen Charakters muss vom Präsidenten und vom Berichterstatter oder von den Berichterstattern der Kommission einstimmig beschlossen werden. \*
+
+<sup>4</sup> Das Büro des Grossen Rates kann auf Antrag der Redaktionskontrolle einstimmig Änderungen an einem vom Grossen Rat verabschiedeten Erlass vornehmen, wenn bloss die Formulierung berichtigt werden muss, insbesondere um die interne Kohärenz des Textes oder die Übereinstimmung der Sprachfassungen sicherzustellen. Es entscheidet zugleich, ob mit der Veröffentlichung der Berichtigung eine allfällige Referendumsfrist neu zu laufen beginnt. \*
+
+<sup>5</sup> Die Berichtigung anderer Fehler erfordert einen neuen Entscheid des Grossen Rates. \*
 
 ###### Art. 53 Überweisung der Akten
 
@@ -1666,6 +1672,10 @@ CSW RO/AGS 2001 f 216 | d 221
 | 12.11.2020 | 12.11.2020 | Art. 144 Abs. 5 | geändert | RO/AGS 2020-115 |
 | 12.11.2020 | 12.11.2020 | Art. 151 | aufgehoben | RO/AGS 2020-115 |
 | 11.03.2022 | 01.01.2023 | Art. 43 Abs. 1 | geändert | RO/AGS 2022-102 |
+| 12.09.2025 | 12.09.2025 | Art. 52 Abs. 2 | geändert | RO/AGS 2025-094 |
+| 12.09.2025 | 12.09.2025 | Art. 52 Abs. 3 | eingefügt | RO/AGS 2025-094 |
+| 12.09.2025 | 12.09.2025 | Art. 52 Abs. 4 | eingefügt | RO/AGS 2025-094 |
+| 12.09.2025 | 12.09.2025 | Art. 52 Abs. 5 | eingefügt | RO/AGS 2025-094 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1757,6 +1767,10 @@ CSW RO/AGS 2001 f 216 | d 221
 | Art. 50 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 51 | 09.10.2008 | 01.03.2009 | aufgehoben | BO/Abl. 8/2009 |
 | Art. 52 Abs. 2 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
+| Art. 52 Abs. 2 | 12.09.2025 | 12.09.2025 | geändert | RO/AGS 2025-094 |
+| Art. 52 Abs. 3 | 12.09.2025 | 12.09.2025 | eingefügt | RO/AGS 2025-094 |
+| Art. 52 Abs. 4 | 12.09.2025 | 12.09.2025 | eingefügt | RO/AGS 2025-094 |
+| Art. 52 Abs. 5 | 12.09.2025 | 12.09.2025 | eingefügt | RO/AGS 2025-094 |
 | Art. 54 Abs. 2 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 54 Abs. 3 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 54 Abs. 3 | 11.09.2015 | 01.11.2015 | aufgehoben | BO/Abl. 41/2015 |
