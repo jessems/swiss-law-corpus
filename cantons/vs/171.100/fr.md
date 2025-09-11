@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "fr"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/3130/show_as_json"
+version: "2025-09-12"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/3518/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>du Grand Conseil
 
 (RGC)
 
-du 13.09.2001 (état 01.01.2023)
+du 13.09.2001 (état 12.09.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -503,7 +503,13 @@ ordonne:
 
 <sup>1</sup> Le service parlementaire examine les actes législatifs quant à la linguistique, à la technique législative et à la systématique déjà après la première lecture. Il élimine les contradictions de pure forme et assure la concordance des textes dans les deux langues avant leur transmission au Conseil d'Etat; ses éventuelles propositions sont remises le cas échéant à la deuxième commission.
 
-<sup>2</sup> Il examine les actes qui ressortent du vote final avec le concours des présidents et rapporteurs des commissions ainsi que des représentants de la Chancellerie d'Etat et des départements concernés. Seules les modifications formelles du texte sont possibles sans nouvel examen par le Grand Conseil. Le caractère purement formel d'une modification doit être décidé à l'unanimité de la présidence du Grand Conseil, du président de la commission et de son ou de ses rapporteurs. \*
+<sup>2</sup> Il examine les actes qui ressortent du vote final avec le concours des présidents et rapporteurs des commissions ainsi que des représentants de la Chancellerie d'Etat et des départements concernés. \*
+
+<sup>3</sup> Le caractère purement formel d'une modification doit être décidé à l'unanimité du président de la commission et de son ou de ses rapporteurs. \*
+
+<sup>4</sup> Sur demande du contrôle de la rédaction, le Bureau du Grand Conseil peut apporter, à l'unanimité, des modifications à un acte adopté par le Grand Conseil lorsqu'il s'agit seulement de rectifier la formulation, notamment pour assurer la cohérence interne et la concordance des versions des deux langues. Il décide en même temps si un nouveau délai référendaire doit commencer à courir une fois que la rectification est publiée. \*
+
+<sup>5</sup> La rectification d'autres erreurs nécessite une nouvelle décision du Grand Conseil. \*
 
 ###### Art. 53 Transmission des actes
 
@@ -1666,6 +1672,10 @@ RCV RO/AGS 2001 f 216 | d 221
 | 12.11.2020 | 12.11.2020 | Art. 144 al. 5 | modifié | RO/AGS 2020-115 |
 | 12.11.2020 | 12.11.2020 | Art. 151 | abrogé | RO/AGS 2020-115 |
 | 11.03.2022 | 01.01.2023 | Art. 43 al. 1 | modifié | RO/AGS 2022-102 |
+| 12.09.2025 | 12.09.2025 | Art. 52 al. 2 | modifié | RO/AGS 2025-094 |
+| 12.09.2025 | 12.09.2025 | Art. 52 al. 3 | introduit | RO/AGS 2025-094 |
+| 12.09.2025 | 12.09.2025 | Art. 52 al. 4 | introduit | RO/AGS 2025-094 |
+| 12.09.2025 | 12.09.2025 | Art. 52 al. 5 | introduit | RO/AGS 2025-094 |
 
 # Tableau des modifications par disposition
 
@@ -1757,6 +1767,10 @@ RCV RO/AGS 2001 f 216 | d 221
 | Art. 50 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 51 | 09.10.2008 | 01.03.2009 | abrogé | BO/Abl. 8/2009 |
 | Art. 52 al. 2 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
+| Art. 52 al. 2 | 12.09.2025 | 12.09.2025 | modifié | RO/AGS 2025-094 |
+| Art. 52 al. 3 | 12.09.2025 | 12.09.2025 | introduit | RO/AGS 2025-094 |
+| Art. 52 al. 4 | 12.09.2025 | 12.09.2025 | introduit | RO/AGS 2025-094 |
+| Art. 52 al. 5 | 12.09.2025 | 12.09.2025 | introduit | RO/AGS 2025-094 |
 | Art. 54 al. 2 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 54 al. 3 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 54 al. 3 | 11.09.2015 | 01.11.2015 | abrogé | BO/Abl. 41/2015 |
