@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordinanza del DFI del 23 novembre 2005 sugli oggetti che vengono a contatto con le mucose, la pelle e i capelli nonché sulle candele, sui fiammiferi, sugli accendini e sugli articoli per scherzi (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU)"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2005-811-20240201-it-xml-2.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2005-811-20250915-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI <br>sugli oggetti che vengono a contatto con le mucose, la pel
 
 (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU)[^1]
 
-del 23 novembre 2005 (Stato 1° febbraio 2024)
+del 23 novembre 2005 (Stato 15 settembre 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -34,7 +34,7 @@ La presente ordinanza disciplina i requisiti relativi a:
   - 1.[^4] oggetti contenenti metallo che entrano in contatto con la pelle,
   - 2. colori per tatuaggi e colori per il trucco permanente, nonché la loro caratterizzazione,
   - 3. apparecchi e strumenti per piercing, tatuaggi e trucco permanente,
-  - 4.[^5] …
+  - 4.[^5] ...
   - 5. oggetti d’uso per lattanti[^6] e bambini piccoli,
   - 6.[^7] materiali tessili secondo l’articolo 64 capoverso 1 ODerr quanto alla loro infiammabilità e combustibilità, alle sostanze chimiche in essi contenute nonché alla loro caratterizzazione,
   - 7.[^8] prodotti di pelletteria quanto alle sostanze chimiche in essi contenute,
@@ -412,12 +412,12 @@ Allegato 2
 
 | Denominazione della sostanza | Numero CAS | Limite massimo di concentrazione (mg/kg) |
 |---|---|---|
-| Fenossietanolo | 4129-84-4 | 1000 |
-| Acido benzoico | 1694-09-3 | 1000 |
-| Alcol isopropilico | 587-98-4 | 5000 |
-| C.I. 51319 | 569-61-9 | 1000 |
-| C.I. 73900 | 8004-87-3 | 1000 |
-| C.I. 73915 | 81-88-9 | 1000 |
+| Fenossietanolo | 122-99-6 | 1000 |
+| Acido benzoico | 65-85-0 | 1000 |
+| Alcol isopropilico | 67-63-0 | 5000 |
+| C.I. 51319 | 6358-30-1 | 1000 |
+| C.I. 73900 | 1047-16-1 | 1000 |
+| C.I. 73915 | 980-26-7 | 1000 |
 
 Allegato 2a
 
@@ -536,98 +536,98 @@ Allegato 9
 | SN EN ISO 9994:2019 | Accendini – Specifiche di sicurezza (ISO 9994:2018) |
 | SN EN 13869:2016 | Accendini – Requisiti per la sicurezza dei bambini – Requisiti in materia di sicurezza e metodi di prova |
 
-[^1]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
+[^1]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
 [^2]: RS 817.02
-[^3]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
-[^4]: Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
+[^4]: Nuovo testo giusta la cifra I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
 [^5]: Abrogato dall’all. n. 4 dell’O del 29 set. 2023, con effetto dal 1° nov. 2023 (RU 2023 576).
-[^6]: Nuova espr. giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1161). Di detta mod. é tenuto conto in tutto il presente testo.
-[^7]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
-[^8]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
-[^9]: Introdotto dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
-[^10]: Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
-[^11]: Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121).
-[^12]: Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4763).
-[^13]: Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
-[^14]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
-[^15]: Introdotto dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
-[^16]: Introdotto dal n. I dell’O del DFI del 13 ott. 2010 (RU 2010 4763). Nuovo testo giusta il n. I dell’O del DFI del 21 dic. 2011, in vigore dal 1° feb. 2012 (RU 2012 401). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^17]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^6]: Nuova espr. giusta la cifra I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1161). Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
+[^8]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
+[^9]: Introdotto dalla cifra I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
+[^11]: Nuovo testo giusta la cifra I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121).
+[^12]: Introdotto dalla cifra I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4763).
+[^13]: Nuovo testo giusta la cifra I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^15]: Introdotto dalla cifra I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
+[^16]: Introdotto dalla cifra I dell’O del DFI del 13 ott. 2010 (RU 2010 4763). Nuovo testo giusta la cifra I dell’O del DFI del 21 dic. 2011, in vigore dal 1° feb. 2012 (RU 2012 401). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^17]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
 [^18]: RS 930.11
-[^19]: Introdotto dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
-[^20]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^19]: Introdotto dalla cifra I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
+[^20]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
 [^21]: RS 930.11
-[^22]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
-[^23]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^22]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^23]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
 [^24]: RS 813.11
 [^25]: Regolamento (CE) N. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2088, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006
 [^26]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2023/1464, GU L 180 del 17.7.2023, pag. 12.
-[^27]: Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121).
-[^28]: Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121).
-[^29]: Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1161).
-[^30]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^27]: Nuovo testo giusta la cifra I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121).
+[^28]: Nuovo testo giusta la cifra I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121).
+[^29]: Nuovo testo giusta la cifra I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1161).
+[^30]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
 [^31]: RS 813.11
-[^32]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
-[^33]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
-[^34]: Introdotta dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
-[^35]: Introdotta dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
-[^36]: Introdotta dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
-[^37]: Introdotta dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
-[^38]: Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
+[^32]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^33]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^34]: Introdotta dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^35]: Introdotta dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^36]: Introdotta dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^37]: Introdotta dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^38]: Nuovo testo giusta la cifra I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
 [^39]: Abrogati dall’all. n. 4 dell’O del 29 set. 2023, con effetto dal 1° nov. 2023 (RU 2023 576).
-[^40]: Nuova espr. giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1161). Di detta mod. é tenuto conto in tutto il presente testo.
-[^41]: Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121).
-[^42]: Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121).
-[^43]: Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^40]: Nuova espr. giusta la cifra I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1161). Di detta mod. é tenuto conto in tutto il presente testo.
+[^41]: Nuovo testo giusta la cifra I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121).
+[^42]: Introdotto dalla cifra I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121).
+[^43]: Nuovo testo giusta la cifra I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
 [^44]: N. Chemical Abstract Service (CAS) 117-81-7; n. European Inventory of Existing Commercial Chemical Substances (Einecs) 204-211-0
 [^45]: N. CAS 84-74-2; n. Einecs 201-557-4
 [^46]: N. CAS 84-69-5; n. Einecs 201-553-2
 [^47]: N. CAS 85-68-7; n. Einecs 201-622-7
-[^48]: Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3405).
+[^48]: Nuovo testo giusta la cifra I dell’O del DFI del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3405).
 [^49]: N. CAS 28553-12-0 e 68515-48-0; n. Einecs 249-079-5 e 271-090-9
 [^50]: N. CAS 26761-40-0 e 68515-49-1; n. Einecs 247-977-1 e 271-091-4
 [^51]: N. CAS 117-84-0; n. Einecs 204. 214-7
-[^52]: Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^53]: Abrogato dal n. I dell’O del DFI del 13 ott. 2010, con effetto dal 1° nov. 2010 (RU 2010 4763).
-[^54]: Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^55]: Abrogato dal n. I dell’O del DFI del 16 dic. 2016, con effetto dal 1° mag. 2017 (RU 2017 1619).
-[^56]: Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
+[^52]: Introdotto dalla cifra I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^53]: Abrogato dalla cifra I dell’O del DFI del 13 ott. 2010, con effetto dal 1° nov. 2010 (RU 2010 4763).
+[^54]: Introdotto dalla cifra I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5121). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^55]: Abrogato dalla cifra I dell’O del DFI del 16 dic. 2016, con effetto dal 1° mag. 2017 (RU 2017 1619).
+[^56]: Introdotto dalla cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
 [^57]: 814.81
-[^58]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
-[^59]: Abrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 6123).
-[^60]: Nuovo testo giusta il n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6123).
-[^61]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
-[^62]: Abrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 6123).
-[^63]: Abrogato dal n. I dell’O del DFI del 16 dic. 2016, con effetto dal 1° mag. 2017 (RU 2017 1619).
-[^64]: Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4763).
-[^65]: Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4763).
-[^66]: Abrogata dal n. I dell’O del DFI del 23 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3405).
-[^67]: Introdotto dal n. I dell’O del DFI del 13 ott. 2010 (RU 2010 4763). Abrogato dal n. I dell’O del DFI del 25 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 5301).
-[^68]: Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4763).
+[^58]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
+[^59]: Abrogato dalla cifra I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 6123).
+[^60]: Nuovo testo giusta la cifra I dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6123).
+[^61]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
+[^62]: Abrogato dalla cifra I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 6123).
+[^63]: Abrogato dalla cifra I dell’O del DFI del 16 dic. 2016, con effetto dal 1° mag. 2017 (RU 2017 1619).
+[^64]: Nuovo testo giusta la cifra I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4763).
+[^65]: Nuovo testo giusta la cifra I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4763).
+[^66]: Abrogata dalla cifra I dell’O del DFI del 23 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3405).
+[^67]: Introdotto dalla cifra I dell’O del DFI del 13 ott. 2010 (RU 2010 4763). Abrogato dalla cifra I dell’O del DFI del 25 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 5301).
+[^68]: Introdotto dalla cifra I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4763).
 [^69]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento 2018/1513, GU L 256 del 12.10.2018, pag. 1.
-[^70]: Introdotto dal n. I dell’O del DFI del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3405).
-[^71]: Abrogato dal n. I dell’O del DFI dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 837).
-[^72]: Introdotta dal n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1161).
-[^73]: Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1161).
+[^70]: Introdotto dalla cifra I dell’O del DFI del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3405).
+[^71]: Abrogato dalla cifra I dell’O del DFI dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 837).
+[^72]: Introdotta dalla cifra I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1161).
+[^73]: Nuovo testo giusta la cifra I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1161).
 [^74]: GU L 171 del 7.7.1999, pag. 12
-[^75]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
-[^76]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
-[^77]: Nuova espr. giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
-[^78]: Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
-[^79]: Introdotto dal n. I dell’O del DFI del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3405).
+[^75]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
+[^76]: Nuovo testo giusta la cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
+[^77]: Nuova espr. giusta la cifra I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5301).
+[^78]: Introdotto dalla cifra I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1619).
+[^79]: Introdotto dalla cifra I dell’O del DFI del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3405).
 [^80]: Regolamento (UE) 2018/1513 della Commissione, del 10 ottobre 2018, che modifica l’allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH) per quanto riguarda talune sostanze classificate come cancerogene, mutagene o tossiche per la riproduzione (CMR), di categoria 1A o 1B, GU L 256 del 12.10.2018, pag. 1.
-[^81]: Introdotto dall’all. n. 4 dell’O del 29 set. 2023 (RU 2023 576). Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
-[^82]: [RU 1995 3424, 2005 3389 II 3]
+[^81]: Introdotto dall’all. n. 4 dell’O del 29 set. 2023 (RU 2023 576). Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 837).
+[^82]: [RU 1995 3424; 2005 3389 II 3]
 [^83]: RU 2006 5121
 [^84]: RU 2008 1161
 [^85]: RU 2010 4763
 [^86]: RU 2012 401
 [^87]: RU 2013 5301
 [^88]: RU 2017 1619
-[^89]: I testi delle norme possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^90]: I testi delle norme possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^91]: I testi delle norme possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^92]: I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^93]: I testi delle norme possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^94]: I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^95]: Le norme possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^89]: I testi delle norme possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^90]: I testi delle norme possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^91]: I testi delle norme possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^92]: I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^93]: I testi delle norme possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^94]: I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^95]: Le norme possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
