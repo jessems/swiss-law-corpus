@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe"
 lang: "it"
-version: "2025-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20250305/it/xml/fedlex-data-admin-ch-eli-cc-2002-154-20250305-it-xml-2.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2002-154-20250915-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti dello Zimbabwe
 
-del 19 marzo 2002 (Stato 5 marzo 2025)
+del 19 marzo 2002 (Stato 15 settembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -37,34 +37,67 @@ ordina:
 
 <sup>2</sup> È vietato trasferire fondi alle persone menzionate nel capoverso 1 o metterli direttamente o indirettamente a loro disposizione.
 
-<sup>3</sup> Prelievi da conti bloccati e trasferimenti di valori patrimoniali bloccati possono essere eccezionalmente autorizzati se servono a tutelare interessi svizzeri. La Segreteria di Stato dell’economia (SECO)[^5] si pronuncia su queste eccezioni dopo aver consultato la Direzione politica del Dipartimento federale degli affari esteri e l’Amministrazione federale delle finanze.
+<sup>3</sup>
 
-###### Art. 3 Dichiarazione obbligatoria
+Il divieto di cui al capoverso 2 non si applica quando il trasferimento di averi o la messa a disposizione di averi o risorse economiche sono necessari per lo svolgimento di attività umanitarie o altre attività volte a soddisfare bisogni umani fondamentali da parte di:
 
-<sup>1</sup> Le persone e le istituzioni che detengono o gestiscono averi che si deve presumere siano soggetti al blocco degli averi di cui all’articolo 2 capoverso 1 devono dichiararli senza indugio alla SECO.
+- a. Organizzazione delle Nazioni Unite, anche per il tramite dei suoi programmi, fondi e altri enti e organismi, nonché sue agenzie specializzate e organizzazioni collegate;
+- b. organizzazioni internazionali;
+- c. organizzazioni umanitarie aventi status di osservatore presso l’Assemblea generale delle Nazioni Unite e membri di tali organizzazioni;
+- d. organizzazioni non governative finanziate a livello bilaterale o multilaterale che partecipano ai piani di risposta umanitaria delle Nazioni Unite, ai piani di risposta per i rifugiati, ad altri appelli delle Nazioni Unite o a strutture umanitarie coordinate dall’Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari (OCHA);
+- e. organismi pubblici o di imprese e organizzazioni che ricevono un finanziamento dalla Confederazione per svolgere attività umanitarie;
+- f. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi delle organizzazioni di cui alle lettere a–e nella misura in cui agiscono in tale veste.[^5]
 
-<sup>2</sup> Nella dichiarazione devono figurare i nomi dei beneficiari, l’oggetto e l’importo degli averi bloccati.
+<sup>4</sup>
+
+A condizione che anche gli importi accreditati siano bloccati, il divieto di cui al capoverso 2 non si applica all’accredito su conti bloccati di:
+
+- a. interessi e altri redditi di tali conti;
+- b. pagamenti effettuati in base a contratti esistenti;
+- c. pagamenti effettuati in base a decisioni arbitrali oppure a decisioni giudiziarie o amministrative emanate o eseguibili in Svizzera, nello Spazio economico europeo o nel Regno Unito.[^6]
+
+<sup>5</sup> Gli averi trasferiti da terzi a persone fisiche, imprese o organizzazioni di cui al capoverso 1 possono essere accreditati su conti bloccati a condizione che anche gli importi accreditati su questi conti siano bloccati.[^7]
+
+<sup>6</sup>
+
+La Segreteria di Stato dell’economia (SECO) può, in via eccezionale, autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione delle risorse economiche bloccate per:
+
+- a. tutelare interessi svizzeri;
+- b. prevenire casi di rigore;
+- c. trasferire averi o mettere a disposizione gli averi o le risorse economiche necessari per lo svolgimento di attività umanitarie o altre attività volte a soddisfare bisogni umani fondamentali.[^8]
+
+<sup>7</sup> Autorizza le deroghe di cui al capoverso 6 d’intesa con i servizi competenti del Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.[^9]
+
+###### Art. 3[^10] Dichiarazioni obbligatorie
+
+<sup>1</sup> Le persone e le organizzazioni che detengono o amministrano averi oppure sono a conoscenza di averi o risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 devono dichiararlo senza indugio alla SECO.
+
+<sup>2</sup> Gli istituti finanziari che, conformemente al capoverso 1, hanno dichiarato alla SECO averi da essi detenuti o amministrati, devono comunicare alla SECO entro il 15 febbraio di ogni anno gli importi registrati al 31 dicembre dell’anno precedente.
+
+<sup>3</sup> Gli accrediti di cui all’articolo 2 capoverso 5 devono essere dichiarati senza indugio alla SECO.
+
+<sup>4</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati nonché, per gli accrediti, i nomi degli ordinanti.
 
 ###### Art. 4 Entrata e transito in Svizzera
 
 <sup>1</sup> L’entrata e il transito in Svizzera sono vietati alle persone elencate nell’allegato 2.
 
-<sup>2</sup> La Segreteria di Stato della migrazione[^6] può concedere deroghe per ragioni umanitarie comprovate, per la partecipazione a riunioni di organizzazioni internazionali o a dialoghi politici concernenti lo Zimbabwe, oppure per la tutela di interessi svizzeri.
+<sup>2</sup> La Segreteria di Stato della migrazione[^11] può concedere deroghe per ragioni umanitarie comprovate, per la partecipazione a riunioni di organizzazioni internazionali o a dialoghi politici concernenti lo Zimbabwe, oppure per la tutela di interessi svizzeri.
 
 ###### Art. 5 Definizioni
 
 Nella presente ordinanza s’intende per:
 
-- a*.*[^7] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+- a*.*[^12] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
 - b. *blocco degli averi*: l’impedimento di ogni atto che permetta la gestione o l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli istituti finanziari.
 
-###### Art. 5a[^8] Controllo
+###### Art. 5a[^13] Controllo
 
 <sup>1</sup> La SECO effettua i controlli.
 
-<sup>2</sup> Il controllo al confine compete all’Ufficio federale della dogana e della sicurezza dei confini[^9].
+<sup>2</sup> Il controllo al confine compete all’Ufficio federale della dogana e della sicurezza dei confini[^14].
 
-###### Art. 6[^10] Disposizioni penali
+###### Art. 6[^15] Disposizioni penali
 
 <sup>1</sup> Chiunque viola gli articoli 1, 2 e 4 della presente ordinanza è punito conformemente all’articolo 9 della legge sugli embarghi.
 
@@ -74,13 +107,13 @@ Nella presente ordinanza s’intende per:
 
 <sup>4</sup> Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
-###### Art. 7[^11] Pubblicazione
+###### Art. 7[^16] Pubblicazione
 
 Il contenuto dell’allegato 2 non è pubblicato né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
-###### Art. 8 a 10[^12]
+###### Art. 8 a 10[^17]
 
-###### Art. 11[^13] Entrata in vigore
+###### Art. 11[^18] Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 marzo 2002.
 
@@ -90,7 +123,7 @@ Allegato 1
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^14] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^15] sul controllo dei beni a duplice impiego (OBDI)[^16].
+- 1 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^19] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^20] sul controllo dei beni a duplice impiego (OBDI)[^21].
 - 2
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -150,22 +183,27 @@ Allegato
 
 (art. 2 cpv. 1 e 2 e 4 cpv. 1)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito nonché persone giuridiche soggette alle sanzioni finanziarie[^17]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito nonché persone giuridiche soggette alle sanzioni finanziarie[^22]
 
 [^1]: RS 946.231
 [^2]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
 [^3]: RS 946.202
 [^4]: RS 514.51
-[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
-[^7]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^8]: Introdotto dalla cifra I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
-[^9]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^10]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
-[^11]: Nuovo testo giusta la cifra I 4 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^12]: Abrogati dalla cifra I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3976).
-[^13]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
-[^14]: RS 514.511
-[^15]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^16]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
-[^17]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/141 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^5]: Nuovo testo giusta la cifra I n. 1 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^6]: Introdotto dalla cifra I n. 1 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^7]: Introdotto dalla cifra I n. 1 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^8]: Introdotto dalla cifra I n. 1 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^9]: Introdotto dalla cifra I n. 1 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^10]: Nuovo testo giusta la cifra I n. 1 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
+[^12]: Correzione del 25 ago. 2020 (RU 2020 3607).
+[^13]: Introdotto dalla cifra I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
+[^14]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^15]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
+[^16]: Nuovo testo giusta la cifra I 4 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^17]: Abrogati dalla cifra I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3976).
+[^18]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
+[^19]: RS 514.511
+[^20]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^21]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+[^22]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/141 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
