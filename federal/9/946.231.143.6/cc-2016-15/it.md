@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2025-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20250820/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20250820-it-xml.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20250915-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della<br>Repubblica Islamica dell’Iran
 
-dell’11 novembre 2015 (Stato 20 agosto 2025)
+dell’11 novembre 2015 (Stato 15 settembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -174,6 +174,16 @@ Il divieto di cui al capoverso 2 non si applica quando il trasferimento di averi
 - e. organismi pubblici o imprese e organizzazioni che ricevono un finanziamento dalla Confederazione per svolgere attività umanitarie;
 - f. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi delle organizzazioni di cui alle lettere a−e nella misura in cui agiscono in tale veste.
 
+<sup>3bis</sup>
+
+A condizione che anche gli importi accreditati siano bloccati, il divieto di cui al capoverso 2 non si applica all’accredito su conti bloccati di:
+
+- a. interessi e altri redditi di tali conti;
+- b. pagamenti effettuati in base a contratti esistenti;
+- c. pagamenti effettuati in base a decisioni arbitrali oppure a decisioni giudiziarie o amministrative emanate o eseguibili in Svizzera, nello Spazio economico europeo o nel Regno Unito.[^27]
+
+<sup>3ter</sup> Gli averi trasferiti da terzi a persone fisiche, imprese o organizzazioni di cui al capoverso 1 possono essere accreditati su conti bloccati a condizione che anche gli importi accreditati su questi conti siano bloccati.[^28]
+
 <sup>4</sup>
 
 La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate se servono a:
@@ -183,7 +193,7 @@ La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimen
   soddisfare crediti in applicazione di:
   - 1. una decisione esistente di un tribunale arbitrale, o
   - 2. una decisione di un’autorità amministrativa o giudiziaria emanata o eseguibile in Svizzera, in uno Stato membro dello Spazio economico europeo o nel Regno Unito;
-- c*.* attuare il JCPOA[^27].
+- c*.* attuare il JCPOA[^29].
 
 <sup>5</sup>
 
@@ -196,24 +206,24 @@ La SECO può eccezionalmente autorizzare la liberazione di determinati averi o r
 
 <sup>6</sup> La SECO autorizza le deroghe di cui ai capoversi 4 e 5 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze (DFF).
 
-###### Art. 7a[^28] Deroghe al blocco degli averi e delle risorse economiche nell’ambito del trasporto aereo
+###### Art. 7a[^30] Deroghe al blocco degli averi e delle risorse economiche nell’ambito del trasporto aereo
 
 <sup>1</sup>
 
-Il blocco di cui all’articolo 7 capoverso 1 lettera b e il divieto di cui all’articolo 7 capoverso 2 lettera c non si applicano agli averi o alle risorse economiche necessari per:[^29]
+Il blocco di cui all’articolo 7 capoverso 1 lettera b e il divieto di cui all’articolo 7 capoverso 2 lettera c non si applicano agli averi o alle risorse economiche necessari per:[^31]
 
 - a. lo svolgimento di voli per scopi umanitari per l’evacuazione o il rimpatrio di persone o per le iniziative di sostegno alle vittime di disastri naturali o nucleari o di incidenti chimici;
 - b. lo svolgimento di voli per partecipare a riunioni finalizzate a cercare una soluzione alla questione del sostegno militare dell’Iran all’aggressione russa contro l’Ucraina nonché a organizzazioni e gruppi armati in Medio Oriente e nella regione del Mar Rosso;
 - c. l’atterraggio, il decollo o il sorvolo di emergenza;
 - d. lo svolgimento di voli per le attività ufficiali di rappresentanze diplomatiche o consolari svizzere oppure di organizzazioni internazionali che godono di immunità conformemente al diritto internazionale.
 
-<sup>2</sup> La SECO può autorizzare deroghe al divieto di cui all’articolo 7 capoverso 2 lettera c per i numeri SSID 80-78476, 80-78484, 80-78492, se tali averi o risorse economiche sono necessari per i servizi di assistenza a terra secondo l’allegato dell’Accordo del 21 giugno 1999[^30] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo.[^31]
+<sup>2</sup> La SECO può autorizzare deroghe al divieto di cui all’articolo 7 capoverso 2 lettera c per i numeri SSID 80-78476, 80-78484, 80-78492, se tali averi o risorse economiche sono necessari per i servizi di assistenza a terra secondo l’allegato dell’Accordo del 21 giugno 1999[^32] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo.[^33]
 
-<sup>3</sup> La SECO può autorizzare deroghe al blocco di cui all’articolo 7 capoverso 1 lettera b e al divieto di cui all’articolo 7 capoverso 2 lettera c se tali deroghe sono necessarie per affrontare questioni critiche in materia di sicurezza aerea.[^32]
+<sup>3</sup> La SECO può autorizzare deroghe al blocco di cui all’articolo 7 capoverso 1 lettera b e al divieto di cui all’articolo 7 capoverso 2 lettera c se tali deroghe sono necessarie per affrontare questioni critiche in materia di sicurezza aerea.[^34]
 
 <sup>4</sup> La SECO autorizza deroghe secondo i capoversi 2 e 3 d’intesa con gli uffici competenti del DFAE e del DFF e con l’Ufficio federale dell’aviazione civile.
 
-###### Art. 7b[^33] Divieto di effettuare operazioni con porti e chiuse
+###### Art. 7b[^35] Divieto di effettuare operazioni con porti e chiuse
 
 <sup>1</sup> È vietato effettuare, direttamente o indirettamente, qualsiasi operazione con i porti e le chiuse di cui all’allegato 8.
 
@@ -225,13 +235,17 @@ Il divieto di cui al capoverso 1 non si applica alle navi che necessitano di ass
 - b. prevenire o mitigare urgentemente un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente; o
 - c. reagire a catastrofi naturali.
 
-###### Art. 8 Obbligo di dichiarazione per i valori patrimoniali bloccati
+###### Art. 8[^36] Dichiarazioni obbligatorie per i valori patrimoniali bloccati
 
-<sup>1</sup> Le persone[^34] e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 7 capoverso 1 li dichiarano senza indugio alla SECO.
+<sup>1</sup> Le persone e le organizzazioni che detengono o amministrano averi oppure sono a conoscenza di averi o risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 7 capoverso 1 devono dichiararlo senza indugio alla SECO.
 
-<sup>1bis</sup> Le persone e le istituzioni che secondo l’articolo 7*a* capoverso 1 mettono a disposizione averi o risorse economiche alle persone o alle organizzazioni di cui all’allegato 6*a*li dichiarano senza indugio alla SECO.[^35]
+<sup>2</sup> Gli istituti finanziari che, conformemente al capoverso 1, hanno dichiarato alla SECO averi da essi detenuti o amministrati, devono comunicare alla SECO entro il 15 febbraio di ogni anno gli importi registrati al 31 dicembre dell’anno precedente.
 
-<sup>2</sup> Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche.
+<sup>3</sup> Gli accrediti di cui all’articolo 7 capoverso 3<sup>ter</sup> devono essere dichiarati senza indugio alla SECO.
+
+<sup>4</sup> Le persone e le organizzazioni che secondo l’articolo 7*a* capoverso 1 mettono a disposizione averi o risorse economiche alle persone o alle organizzazioni di cui all’allegato 6*a*li dichiarano senza indugio alla SECO.
+
+<sup>5</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati nonché, per gli accrediti, i nomi degli ordinanti.
 
 # Sezione 5: Ulteriori restrizioni
 
@@ -245,7 +259,7 @@ Il divieto di cui al capoverso 1 non si applica alle navi che necessitano di ass
 
 <sup>4</sup> Qualsiasi sequestro e smaltimento può essere effettuato a spese dell’importatore o di qualunque altra persona od organizzazione responsabile del tentativo di fornitura, vendita, esportazione o transito illeciti.
 
-###### Art. 10[^36] Divieto di ingresso e di transito
+###### Art. 10[^37] Divieto di ingresso e di transito
 
 <sup>1</sup> L’ingresso in Svizzera e il transito attraverso la Svizzera sono vietati alle persone fisiche di cui agli allegati 6 e 6*a*.
 
@@ -259,11 +273,15 @@ La Segreteria di Stato della migrazione (SEM) può concedere deroghe:
 
 ###### Art. 11 Divieto di soddisfare determinati crediti
 
-È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza, dall’ordinanza del 19 gennaio 2011[^37] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran o dall’ordinanza del 14 febbraio 2007[^38] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran:
+<sup>1</sup>
+
+È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza, dall’ordinanza del 19 gennaio 2011[^38] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran o dall’ordinanza del 14 febbraio 2007[^39] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran:
 
 - a. persone od organizzazioni iraniane;
-- b.[^39] persone fisiche, imprese e organizzazioni di cui agli allegati 6–7;
+- b.[^40] persone fisiche, imprese e organizzazioni di cui agli allegati 6–7;
 - c. persone fisiche, imprese e organizzazioni che operano su incarico o a favore di persone od organizzazioni di cui alla lettera a o b.
+
+<sup>2</sup> Nelle procedure volte a far valere un credito, incombe alla persona fisica, all’impresa o all’organizzazione che fa valere la pretesa provare che il soddisfacimento della pretesa non è vietato secondo il capoverso 1.[^41]
 
 # Sezione 6: Esecuzione e disposizioni penali
 
@@ -271,7 +289,7 @@ La Segreteria di Stato della migrazione (SEM) può concedere deroghe:
 
 <sup>1</sup> La SECO è responsabile dell’esecuzione degli articoli 2−9 e 11.
 
-<sup>2</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^40].
+<sup>2</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^42].
 
 <sup>3</sup> La SEM è responsabile dell’esecuzione dell’articolo 10.
 
@@ -279,25 +297,25 @@ La Segreteria di Stato della migrazione (SEM) può concedere deroghe:
 
 ###### Art. 13 Disposizioni penali
 
-<sup>1</sup> Chiunque violi gli articoli 2−7 o 9−11 della presente ordinanza è punito conformemente all’articolo 9 LEmb.
+<sup>1</sup> Chiunque violi gli articoli 2–7, 7*b* o 9–11 della presente ordinanza è punito conformemente all’articolo 9 LEmb.[^43]
 
 <sup>2</sup> Chiunque violi l’articolo 8 della presente ordinanza è punito conformemente all’articolo 10 LEmb.
 
 <sup>3</sup> Le infrazioni agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può disporre sequestri o confische.
 
-# Sezione 7: Pubblicazione ed entrata in vigore [^41]
+# Sezione 7: Pubblicazione ed entrata in vigore [^44]
 
-###### Art. 14[^42]
+###### Art. 14[^45]
 
-###### Art. 14a[^43] Pubblicazione
+###### Art. 14a[^46] Pubblicazione
 
 Le voci secondo gli allegati 6–8 sono pubblicate nella Raccolta ufficiale delle leggi federali (RU) e nella Raccolta sistematica del diritto federale (RS) soltanto mediante rimando.
 
 ###### Art. 15 Diritto previgente: abrogazione
 
-L’ordinanza del 19 gennaio 2011[^44] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran è abrogata.
+L’ordinanza del 19 gennaio 2011[^47] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran è abrogata.
 
-###### Art. 15a[^45] Disposizione transitoria della modifica del 29 settembre 2023
+###### Art. 15a[^48] Disposizione transitoria della modifica del 29 settembre 2023
 
 I divieti secondo l’articolo 2*a* capoversi 1–3 per i beni e le tecnologie di cui all’allegato 1*a* non si applicano fino al 27 ottobre 2023 agli obblighi derivanti da contratti conclusi prima del 29 settembre 2023.
 
@@ -314,8 +332,8 @@ Allegato 1
 ## Beni, tecnologie e software
 
 - 1. Sistemi completi di razzi e veicoli aerei senza equipaggio, compresi sottosistemi completi.
-- 2. Beni giusta l’allegato 2, 2a parte OBDI[^46] dal numero di controllo delle esportazioni codice 101–199.
-- 3. Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi di razzi e con veicoli aerei senza equipaggio, giusta il punto 3, e quelli contemplati dall’allegato 2, 2*a* parte OBDI, dall’allegato 3 OBDI e dall’allegato 1 dell’ordinanza del 25 febbraio 1998[^47] concernente il materiale bellico (OMB).
+- 2. Beni giusta l’allegato 2, 2a parte OBDI[^49] dal numero di controllo delle esportazioni codice 101–199.
+- 3. Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi di razzi e con veicoli aerei senza equipaggio, giusta il punto 3, e quelli contemplati dall’allegato 2, 2*a* parte OBDI, dall’allegato 3 OBDI e dall’allegato 1 dell’ordinanza del 25 febbraio 1998[^50] concernente il materiale bellico (OMB).
 
 Allegato 1a
 
@@ -363,7 +381,7 @@ Nel presente allegato s’intende per:
 | ex 3505 10 | nitroamido (CAS 9056-38-6) |
 | ex 3601 00 | Polvere nera |
 | 3912 20 | nitrocellulosa (CAS 9004-70-0) |
-| ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 19<br>ex 7019 19 | Materiali fibrosi o filamentosi non sottoposti ad autorizzazione nell’allegato 2, parte 2, voci 1C010 o 1C210 OBDI[^48], destinati all’uso in strutture «composite», con modulo specifico di 3,18 × 10<sup>6</sup> m o più e carico di rottura specifico di 7,62 × 10<sup>4</sup> m o più. |
+| ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 19<br>ex 7019 19 | Materiali fibrosi o filamentosi non sottoposti ad autorizzazione nell’allegato 2, parte 2, voci 1C010 o 1C210 OBDI[^51], destinati all’uso in strutture «composite», con modulo specifico di 3,18 × 10<sup>6</sup> m o più e carico di rottura specifico di 7,62 × 10<sup>4</sup> m o più. |
 | ex 2805 30<br>ex 2846 10<br>ex 2846 90<br>ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 13<br>ex 6815 19<br>ex 7019 12<br>ex 7019 19 | Nanomateriali, come segue:a. nanomateriali semiconduttori;b. nanomateriali a base di compositi; oppurec. qualsiasi dei seguenti nanomateriali a base di carbonio:1. nanotubi di carbonio;2. nanofibre di carbonio;3. fullereni;4. grafeni; oppure5. nanoparticelle sferiche concentriche di carbonio (cipolle). Note Ai fini della presente autorizzazione, per nanomateriale si intende un materiale che soddisfa almeno uno dei criteri seguenti:*1.* *consiste di particelle aventi una o più dimensioni esterne**comprese**fra 1 nm e 100 nm per oltre l’1 % della distribuzione dimensionale numerica;**2.* *presenta strutture interne o di superficie aventi una o più dimensioni comprese fra 1 nm e 100 nm;**3.* *ha una superficie specifica in volume superiore a 60 m**<sup>2</sup>**/cm**<sup>3</sup>**, ad esclusione dei materiali che consistono di particelle**di dimensioni**inferiori a 1 nm.* |
 | ex 2849 90<br>ex 8101 10<br>ex 8101 94<br>ex 8101 97<br>ex 8101 99 | Tungsteno, carburo di tungsteno e leghe di tungsteno, non sottoposti ad autorizzazione nell’allegato 2, parte 2, voci 1C117 e 1C226 OBDI e nell’allegato 2, parte B, voce II.A1.013 o II.A1.017 della presente ordinanza, contenenti in peso più del 90 % di tungsteno. Nota 1 Ai fini della presente autorizzazione, sono esclusi i fili. Nota 2 Ai fini della presente autorizzazione, sono esclusi gli strumenti medici o chirurgici. |
 | ex 3901 20<br>ex 5402 39<br>ex 5402 49<br>ex 5402 59<br>ex 5402 69<br>ex 5404 90<br>ex 5407 20<br>ex 5501 90<br>ex 5503 90<br>ex 5506 90<br>ex 5601 30 | Polietilene ad altissimo peso molecolare (UHMWPE), non sottoposto ad autorizzazione nell’allegato 2, parte 2, voce 1C010 o 1C210 OBDI, presentato in una delle forme seguenti:a. forme primarie;b. filati o monofilamenti;c. fasci di filamenti;d. fasci di fibre (rovings);e. fibre in fiocco o tagliate;f. tessuti;g. pasta o borre. |
@@ -471,8 +489,8 @@ Allegato 2
 
 ## A. Beni, tecnologie e software
 
-- 1. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^49] sull’energia nucleare.
-- 2. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI<sup>[^50]</sup>.
+- 1. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^52] sull’energia nucleare.
+- 2. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI<sup>[^53]</sup>.
 - 3. Beni, tecnologie e software di cui all’allegato 2 OBDI dal numero di controllo delle esportazioni codice 201-299.
 
 ## B. Altri beni
@@ -592,7 +610,7 @@ Allegato 3
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^51] e nell’allegato 3 OBDI[^52].
+- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^54] e nell’allegato 3 OBDI[^55].
 - 2
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -697,19 +715,19 @@ Allegato 6
 
 (art. 7 cpv. 1 lett. a, 2 lett. a e b nonché 10 cpv. 1 e 11 lett. b)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di ingresso e di transito nonché imprese e organizzazioni soggette alle sanzioni finanziarie[^53]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di ingresso e di transito nonché imprese e organizzazioni soggette alle sanzioni finanziarie[^56]
 
 Allegato 6a
 
 (art. 7 cpv. 1 lett. b, 2 lett. c nonché 10 cpv. 1 e 11 lett. b)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di ingresso e di transito nonché imprese e organizzazioni soggette alle sanzioni finanziarie<sup>[^54]</sup>
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di ingresso e di transito nonché imprese e organizzazioni soggette alle sanzioni finanziarie<sup>[^57]</sup>
 
 Allegato 7
 
 (art. 7 cpv. 1 lett. c e 2 lett. a nonché 11 lett. b)
 
-# Persone fisiche soggette alle sanzioni finanziarie[^55]
+# Persone fisiche soggette alle sanzioni finanziarie[^58]
 
 Allegato 8
 
@@ -746,32 +764,35 @@ Allegato 8
 [^24]: Nuovo testo giusta la cifra I n. 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^25]: Nuovo testo giusta la cifra I n. 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^26]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
-[^27]: Il testo del piano d’azione congiunto globale è contenuto nell’all. A della risoluzione 2231 (2015) del Consiglio di sicurezza delle Nazioni Unite. La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
-[^28]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
-[^29]: Correzione del 7 apr. 2025 (RU 2025 231).
-[^30]: RS 0.748.127.192.68
+[^27]: Introdotto dalla cifra I n. 8 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^28]: Introdotto dalla cifra I n. 8 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^29]: Il testo del piano d’azione congiunto globale è contenuto nell’all. A della risoluzione 2231 (2015) del Consiglio di sicurezza delle Nazioni Unite. La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^30]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
 [^31]: Correzione del 7 apr. 2025 (RU 2025 231).
-[^32]: Correzione del 7 apr. 2025 (RU 2025 231).
-[^33]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
-[^34]: N. 8 della correzione del 15 mar. 2024 (RU 2024 107).
+[^32]: RS 0.748.127.192.68
+[^33]: Correzione del 7 apr. 2025 (RU 2025 231).
+[^34]: Correzione del 7 apr. 2025 (RU 2025 231).
 [^35]: Introdotto dalla cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
-[^36]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
-[^37]: [RU 2011 383; 2012 3869; 2013 255 cifra I n. 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^38]: [RU 2007 403; 2008 1821, 4101; 2010 2879, 3569]
-[^39]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
-[^40]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^41]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
-[^42]: Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 3 apr. 2025 (RU 2025 222).
-[^43]: Introdotto dalla cifra I n. 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite (RU 2016 671). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
-[^44]: [RU 2011 383; 2012 3869; 2013 255 cifra I n. 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^45]: Introdotto dalla cifra I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
-[^46]: RS 946.202.1
-[^47]: RS 514.511
-[^48]: RS 946.202.1
-[^49]: RS 732.11
-[^50]: RS 946.202.1
-[^51]: RS 514.511
-[^52]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^53]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/514 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^54]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/514 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^55]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/261 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^36]: Nuovo testo giusta la cifra I n. 8 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^37]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
+[^38]: [RU 2011 383; 2012 3869; 2013 255 cifra I n. 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^39]: [RU 2007 403; 2008 1821, 4101; 2010 2879, 3569]
+[^40]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
+[^41]: Introdotto dalla cifra I n. 8 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^42]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^43]: Nuovo testo giusta la cifra I n. 8 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^44]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
+[^45]: Abrogato dalla cifra I dell’O del 2 apr. 2025, con effetto dal 3 apr. 2025 (RU 2025 222).
+[^46]: Introdotto dalla cifra I n. 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite (RU 2016 671). Nuovo testo giusta la cifra I dell’O del 2 apr. 2025, in vigore dal 3 apr. 2025 (RU 2025 222).
+[^47]: [RU 2011 383; 2012 3869; 2013 255 cifra I n. 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^48]: Introdotto dalla cifra I dell’O del 29 sett. 2023, in vigore dal 29 sett. 2023 alle ore 18.00 (RU 2023 555).
+[^49]: RS 946.202.1
+[^50]: RS 514.511
+[^51]: RS 946.202.1
+[^52]: RS 732.11
+[^53]: RS 946.202.1
+[^54]: RS 514.511
+[^55]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^56]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/514 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^57]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/514 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^58]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/261 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.

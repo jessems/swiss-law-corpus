@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2025-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20250820/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20250820-fr-xml.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20250915/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20250915-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République islamique d’Iran
 
-du 11 novembre 2015 (État le 20 août 2025)
+du 11 novembre 2015 (État le 15 septembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -174,6 +174,16 @@ L’interdiction prévue à l’al. 2 ne s’applique pas lorsque le transfert d
 - e. des organismes publics ou des entreprises et entités qui reçoivent des contributions de la Confédération pour mener des activités humanitaires;
 - f. les employés, bénéficiaires, organes subsidiaires ou partenaires de réalisation des entités mentionnées aux let. a à e, lorsqu’ils agissent en cette qualité.
 
+<sup>3bis</sup>
+
+Pour autant que les montants crédités soient également bloqués, l’interdiction prévue à l’al. 2 ne s’applique pas au versement sur les comptes bloqués:
+
+- a. d’intérêts ou d’autres rémunérations de ces comptes;
+- b. de paiements dus en vertu de contrats existants;
+- c. de paiements dus en vertu de décisions arbitrales ou de décisions judiciaires ou administratives rendues ou exécutoires en Suisse, dans l’Espace économique européen ou au Royaume-Uni.[^27]
+
+<sup>3ter</sup> Les avoirs versés par des tiers à des personnes physiques, entreprises ou entités visées à l’al. 1 peuvent être portés au crédit de comptes bloqués, pour autant que les montants crédités sur ces comptes soient également bloqués.[^28]
+
 <sup>4</sup>
 
 Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées aux fins suivantes:
@@ -183,7 +193,7 @@ Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des co
   honorer des créances en application d’une des décisions suivantes:
   - 1. une décision arbitrale existante,
   - 2. une décision administrative ou judiciaire rendue en Suisse, dans un État membre de l’Espace économique européen ou au Royaume-Uni ou ayant force exécutoire dans ces États;
-- c. mettre en œuvre le Plan d’action global commun[^27].
+- c. mettre en œuvre le Plan d’action global commun[^29].
 
 <sup>5</sup>
 
@@ -196,24 +206,24 @@ Il peut, exceptionnellement, autoriser aux fins suivantes le déblocage de certa
 
 <sup>6</sup> Il accorde les dérogations prévues aux al. 4 et 5 après avoir consulté les services compétents du DFAE et du Département fédéral des finances (DFF).
 
-###### Art. 7a[^28] Dérogations au gel des avoirs et des ressources économiques dans le domaine du trafic aérien
+###### Art. 7a[^30] Dérogations au gel des avoirs et des ressources économiques dans le domaine du trafic aérien
 
 <sup>1</sup>
 
-Le gel des avoirs et des ressources économiques prévu à l’art. 7, al. 1, let. b, et l’interdiction prévue à l’art. 7, al. 2, let. c, ne s’appliquent pas aux avoirs et ressources économiques qui sont nécessaires:[^29]
+Le gel des avoirs et des ressources économiques prévu à l’art. 7, al. 1, let. b, et l’interdiction prévue à l’art. 7, al. 2, let. c, ne s’appliquent pas aux avoirs et ressources économiques qui sont nécessaires:[^31]
 
 - a. à l’exploitation de vols effectués à des fins humanitaires pour évacuer ou rapatrier des personnes ou à des initiatives portant assistance aux victimes de catastrophes naturelles, nucléaires ou chimiques;
 - b. à l’exploitation de vols en vue de la participation à des réunions visant à trouver une solution au soutien militaire de l’Iran à l’agression russe contre l’Ukraine ainsi qu’à des groupes armés et à des entités au Proche-Orient et dans la région de la mer Rouge;
 - c. aux atterrissages, décollages ou survols d’urgence;
 - d. à l’exploitation de vols aux fins des activités officielles de représentations diplomatiques ou consulaires ou d’organisations internationales jouissant d’immunités conformément au droit international.
 
-<sup>2</sup> Le SECO peut autoriser des dérogations à l’interdiction prévue à l’art. 7, al. 2, let. c, pour les numéros SSID 80‑78476, 80‑78484 et 80‑78492, pour autant que les avoirs ou ressources économiques soient nécessaires aux services d’assistance en escale visés à l’annexe de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^30].[^31]
+<sup>2</sup> Le SECO peut autoriser des dérogations à l’interdiction prévue à l’art. 7, al. 2, let. c, pour les numéros SSID 80‑78476, 80‑78484 et 80‑78492, pour autant que les avoirs ou ressources économiques soient nécessaires aux services d’assistance en escale visés à l’annexe de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^32].[^33]
 
-<sup>3</sup> Il peut autoriser des dérogations au gel des avoirs et des ressources économiques prévu à l’art. 7, al. 1, let. b, et à l’interdiction prévue à l’art. 7, al. 2, let. c, pour autant que ces dérogations soient nécessaires à la résolution de questions critiques en matière de sécurité aérienne.[^32]
+<sup>3</sup> Il peut autoriser des dérogations au gel des avoirs et des ressources économiques prévu à l’art. 7, al. 1, let. b, et à l’interdiction prévue à l’art. 7, al. 2, let. c, pour autant que ces dérogations soient nécessaires à la résolution de questions critiques en matière de sécurité aérienne.[^34]
 
 <sup>4</sup> Il autorise les dérogations visées aux al. 2 et 3 après avoir consulté les services compétents du DFAE et du DFF et l’Office fédéral de l’aviation civile.
 
-###### Art. 7b[^33] Interdiction liée aux transactions avec les ports et écluses
+###### Art. 7b[^35] Interdiction liée aux transactions avec les ports et écluses
 
 <sup>1</sup> Il est interdit de participer, directement ou indirectement, à toute transaction avec les ports et écluses visés à l’annexe 8.
 
@@ -225,13 +235,17 @@ L’interdiction prévue à l’al. 1 ne s’applique pas aux navires qui ont be
 - b. prévenir ou atténuer à titre urgent un événement susceptible d’avoir des effets graves et importants sur la santé et la sécurité humaines ou sur l’environnement;
 - c. réagir à une catastrophe naturelle.
 
-###### Art. 8 Obligation de déclarer les valeurs patrimoniales gelées
+###### Art. 8[^36] Déclaration obligatoire des valeurs patrimoniales gelées
 
-<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des fonds ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des fonds prévu à l’art. 7, al. 1, doivent les déclarer sans délai au SECO.[^34]
+<sup>1</sup> Les personnes et les entités qui détiennent ou gèrent des avoirs ou qui ont connaissance d’avoirs ou de ressources économiques dont il faut admettre qu’ils sont soumis au gel prévu à l’art. 7, al. 1, doivent le déclarer sans délai au SECO.
 
-<sup>1bis</sup> Les personnes ou les institutions qui mettent à disposition des avoirs ou des ressources économiques aux personnes ou entités visées à l’annexe 6*a* conformément à l’art. 7*a*, al. 1, doivent le déclarer sans délai au SECO.[^35]
+<sup>2</sup> Les établissements financiers qui, conformément à l’al. 1, ont déclaré au SECO les avoirs qu’ils détiennent ou qu’ils gèrent doivent transmettre chaque année au SECO, au plus tard le 15 février, le montant de ces avoirs au 31 décembre de l’année précédente.
 
-<sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des fonds et des ressources économiques.
+<sup>3</sup> Les versements visés à l’art. 7, al. 3<sup>ter</sup>, doivent être déclarés sans délai au SECO.
+
+<sup>4</sup> Les personnes et les entités qui mettent à disposition des avoirs ou des ressources économiques aux personnes ou entités visées à l’annexe 6*a* conformément à l’art. 7*a*, al. 1, doivent le déclarer sans délai au SECO.
+
+<sup>5</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés, et, pour les versements, le nom de l’émetteur.
 
 # Section 5 Autres restrictions
 
@@ -245,7 +259,7 @@ L’interdiction prévue à l’al. 1 ne s’applique pas aux navires qui ont be
 
 <sup>4</sup> Les frais afférents à la saisie ou à la destruction peuvent être imputés à l’importateur ou recouvrés auprès de toute autre personne ou entité responsable de la tentative de livraison, de vente, d’exportation ou de transfert illicite.
 
-###### Art. 10[^36] Interdiction d’entrée en Suisse et de transit par la Suisse
+###### Art. 10[^37] Interdiction d’entrée en Suisse et de transit par la Suisse
 
 <sup>1</sup> L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques visées aux annexes 6 et 6*a*.
 
@@ -259,11 +273,15 @@ Le Secrétariat d’État aux migrations (SEM) peut accorder des dérogations da
 
 ###### Art. 11 Interdiction d’honorer certaines créances
 
-Il est interdit d’honorer les créances des personnes physiques, entreprises et entités suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures imposées par la présente ordonnance, par l’ordonnance du 19 janvier 2011 instituant des mesures à l’encontre de la République islamique d’Iran[^37] ou par l’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran[^38]:
+<sup>1</sup>
+
+Il est interdit d’honorer les créances des personnes physiques, entreprises et entités suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures imposées par la présente ordonnance, par l’ordonnance du 19 janvier 2011 instituant des mesures à l’encontre de la République islamique d’Iran[^38] ou par l’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran[^39]:
 
 - a. les personnes ou entités iraniennes;
-- b.[^39] les personnes physiques, entreprises et entités visées aux annexes 6 à 7;
+- b.[^40] les personnes physiques, entreprises et entités visées aux annexes 6 à 7;
 - c. les personnes physiques, entreprises et entités agissant selon les instructions ou pour le compte des personnes physiques ou entités visées aux let. a ou b.
+
+<sup>2</sup> Dans toute procédure visant à faire valoir une créance, la charge de la preuve que la satisfaction de la demande n’est pas interdite par l’al. 1 incombe à la personne physique, entreprise ou entité faisant valoir la créance.[^41]
 
 # Section 6 Exécution et dispositions pénales
 
@@ -271,7 +289,7 @@ Il est interdit d’honorer les créances des personnes physiques, entreprises e
 
 <sup>1</sup> Le SECO exécute les art. 2 à 9 et 11.
 
-<sup>2</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^40].
+<sup>2</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^42].
 
 <sup>3</sup> Le SEM exécute l’art. 10.
 
@@ -279,25 +297,25 @@ Il est interdit d’honorer les créances des personnes physiques, entreprises e
 
 ###### Art. 13 Dispositions pénales
 
-<sup>1</sup> Quiconque enfreint les dispositions des art. 2 à 7 ou 9 à 11 est puni conformément à l’art. 9 LEmb.
+<sup>1</sup> Quiconque viole les dispositions des art. 2 à 7, 7*b* ou 9 à 11 est puni conformément à l’art. 9 LEmb.[^43]
 
 <sup>2</sup> Quiconque enfreint les dispositions de l’art. 8 est puni conformément à l’art. 10 LEmb.
 
 <sup>3</sup> Le SECO poursuit et juge les infractions aux art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-# Section 7 Publication et entrée en vigueur[^41]
+# Section 7 Publication et entrée en vigueur[^44]
 
-###### Art. 14[^42]
+###### Art. 14[^45]
 
-###### Art. 14a[^43] Publication
+###### Art. 14a[^46] Publication
 
 Les inscriptions figurant aux annexes 6 à 7 sont publiées au Recueil officiel du droit fédéral (RO) et au Recueil systématique du droit fédéral (RS) uniquement sous la forme d’un renvoi.
 
 ###### Art. 15 Abrogation d’un autre acte
 
-L’ordonnance du 19 janvier 2011 instituant des mesures à l’encontre de la République islamique d’Iran[^44] est abrogée.
+L’ordonnance du 19 janvier 2011 instituant des mesures à l’encontre de la République islamique d’Iran[^47] est abrogée.
 
-###### Art. 15a[^45] Dispositions transitoires relatives à la modification du 29 septembre 2023
+###### Art. 15a[^48] Dispositions transitoires relatives à la modification du 29 septembre 2023
 
 Pour les biens et technologies visés à l’annexe 1*a*, les interdictions prévues à l’art. 2*a*, al. 1 à 3, ne s’appliquent pas jusqu’au 27 octobre 2023 aux obligations découlant d’un contrat conclu avant le 29 septembre 2023.
 
@@ -314,8 +332,8 @@ Annexe 1
 ## Biens, technologies et logiciel
 
 - 1. Les systèmes complets de fusées et de véhicules aériens sans pilote, y compris leurs sous-systèmes complets.
-- 2 Les biens visés à l’annexe 2, partie 2, OCB[^46] avec numéros de liste portant les codes du régime de contrôle 101 à 199.
-- 3. Tous les autres biens pouvant être utilisés en relation avec des systèmes de fusées et de véhicules aériens sans pilote et qui sont visés à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^47].
+- 2 Les biens visés à l’annexe 2, partie 2, OCB[^49] avec numéros de liste portant les codes du régime de contrôle 101 à 199.
+- 3. Tous les autres biens pouvant être utilisés en relation avec des systèmes de fusées et de véhicules aériens sans pilote et qui sont visés à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^50].
 
 Annexe 1a
 
@@ -363,7 +381,7 @@ On entend par:
 | ex 3505 10 | Nitroamidon |
 | ex 3601 00 | Poudre noire |
 | 3912 20 | Nitrocellulose (CAS 9004-70-0) |
-| ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 19<br>ex 7019 19 | Matériaux fibreux ou filamenteux non visés par l’annexe 2, partie 2, ch. 1C010 ou 1C210, OCB[^48], destinés à être utilisés dans des structures «composites» et ayant un module spécifique supérieur ou égal à 3,18 × 10<sup>6</sup> m et une résistance spécifique à la traction supérieure ou égale à 7,62 × 10<sup>4</sup> m. |
+| ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 19<br>ex 7019 19 | Matériaux fibreux ou filamenteux non visés par l’annexe 2, partie 2, ch. 1C010 ou 1C210, OCB[^51], destinés à être utilisés dans des structures «composites» et ayant un module spécifique supérieur ou égal à 3,18 × 10<sup>6</sup> m et une résistance spécifique à la traction supérieure ou égale à 7,62 × 10<sup>4</sup> m. |
 | ex 2805 30<br>ex 2846 10<br>ex 2846 90<br>ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 13<br>ex 6815 19<br>ex 7019 12<br>ex 7019 19 | Nanomatériaux, comme suit:a. nanomatériaux semi-conducteurs;b. nanomatériaux à base de composites, ouc. l’un des nanomatériaux à base de carbone suivants:1. nanotubes de carbone,2. nanofibres de carbone,3. fullerènes,4. graphènes, ou5. oignons de carbone. Notes Aux fins de ce contrôle, on entend par nanomatériau un matériau qui répond au moins à l’un des critères suivants:*1.* *il se compose de particules dont une ou plusieurs dimensions**externes**se situent dans la gamme de dimensions 1–100 nm pour plus de 1 % de leur distribution numérique par taille;**2.* *il comprend des structures internes ou de surface dont**une ou plusieurs**dimensions se situent dans la gamme de dimensions 1–100 nm;**3.* *il a une surface spécifique en volume supérieure à 60 m**<sup>2</sup>**/cm**<sup>3</sup>**, à l’exclusion des matériaux constitués de particules d’une taille**inférieure**à 1 nm.* |
 | ex 2849 90<br>ex 8101 10<br>ex 8101 94<br>ex 8101 97<br>ex 8101 99 | Tungstène, carbure de tungstène et alliages contenant plus de 90 % de tungstène en poids, autres que ceux visés par l’annexe 2, partie 2, points 1C117 et 1C226, de l’OCB et par l’annexe 2, partie B, points II.A1.013 ou II.A1.017, de l’ordonnance du 11 novembre 2015 instituant des mesures à l’encontre de la République islamique d’Iran. Note 1 Les fils sont exclus aux fins de ce contrôle. Note 2 Les instruments chirurgicaux ou médicaux sont exclus aux fins de ce contrôle. |
 | ex 3901 20<br>ex 5402 39<br>ex 5402 49<br>ex 5402 59<br>ex 5402 69<br>ex 5404 90<br>ex 5407 20<br>ex 5501 90<br>ex 5503 90<br>ex 5506 90<br>ex 5601 30 | Polyéthylène à masse moléculaire ultra-haute (UHMWPE), non visé par l’annexe 2, partie 2, points 1C010 ou 1C210, OCB, présenté sous l’une des formes suivantes:a. formes primaires;b. fils de filaments ou monofilaments;c. câbles de filaments;d. cordons de filaments (rovings);e. fibres discontinues ou hachées;f. tissus;g. pulpe ou flocons. |
@@ -471,8 +489,8 @@ Annexe 2
 
 ## A. Biens, technologies et logiciels
 
-- 1. Matières nucléaires visées à l’art. 1 de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^49].
-- 2. Biens, technologies et logiciels visés à l’annexe 2, partie 1, OCB[^50].
+- 1. Matières nucléaires visées à l’art. 1 de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^52].
+- 2. Biens, technologies et logiciels visés à l’annexe 2, partie 1, OCB[^53].
 - 3. Biens, technologies et logiciels visés à l’annexe 2 OCB avec numéros de liste portant les codes du régime de contrôle 201 à 299.
 
 ## B. Autres biens
@@ -592,7 +610,7 @@ Annexe 3
 
 # Biens susceptibles d’être utilisés à des fins de répression interne
 
-- 1 Bombes et grenades autres que celles citées dans l’annexe 1 OMG[^51] et dans l’annexe 3 OCB[^52].
+- 1 Bombes et grenades autres que celles citées dans l’annexe 1 OMG[^54] et dans l’annexe 3 OCB[^55].
 - 2
   Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie, comme suit:
   - 2.1 véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à des fins anti-émeutes;
@@ -697,19 +715,19 @@ Annexe 6
 
 (art. 7, al. 1, let. a, et 2, let. a et b, 10, al. 1, et 11, let. b)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^53]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^56]
 
 Annexe 6a
 
 (art. 7, al. 1, let. b, et 2, let. c, 10, al. 1, et 11, let. b)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^54]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^57]
 
 Annexe 7
 
 (art. 7, al. 1, let. c, et 2, let. a, et 11, let. b)
 
-# Personnes physiques visées par les sanctions financières[^55]
+# Personnes physiques visées par les sanctions financières[^58]
 
 Annexe 8
 
@@ -746,32 +764,35 @@ Annexe 8
 [^24]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
 [^25]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
-[^27]: Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015) du Conseil de sécurité des Nations Unies. La résolution 2231 (2015) peut être consultée en français et en anglais à l’adresse suivante: www.un.org/securitycouncil/fr > Comité des sanctions > Résolutions.
-[^28]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
-[^29]: Erratum du 7 avr. 2025 (RO 2025 231).
-[^30]: RS 0.748.127.192.68
+[^27]: Introduit par le ch. I 8 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^28]: Introduit par le ch. I 8 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^29]: Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015) du Conseil de sécurité des Nations Unies. La résolution 2231 (2015) peut être consultée en français et en anglais à l’adresse suivante: www.un.org/securitycouncil/fr > Comité des sanctions > Résolutions.
+[^30]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
 [^31]: Erratum du 7 avr. 2025 (RO 2025 231).
-[^32]: Erratum du 7 avr. 2025 (RO 2025 231).
-[^33]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
-[^34]: Erratum du 15 mars 2024, ne concerne que le texte italien (RO 2024 107).
+[^32]: RS 0.748.127.192.68
+[^33]: Erratum du 7 avr. 2025 (RO 2025 231).
+[^34]: Erratum du 7 avr. 2025 (RO 2025 231).
 [^35]: Introduit par le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
-[^37]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055, 3365, 4697; 2015 1369, 2727, 2843]
-[^38]: [RO 2007 403; 2008 1821, 4101; 2010 2879, 3569]
-[^39]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
-[^40]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
-[^42]: Abrogé par le ch. I de l’O du 2 avr. 2025, avec effet au 3 avr. 2025 (RO 2025 222).
-[^43]: Introduit par le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies (RO 2016 671). Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
-[^44]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^45]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 29 sept. 2023 à 18 heures (RO 2023 555).
-[^46]: RS 946.202.1
-[^47]: RS 514.511
-[^48]: RS 946.202.1
-[^49]: RS 732.11
-[^50]: RS 946.202.1
-[^51]: RS 514.511
-[^52]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^53]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/514 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^54]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/514 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^55]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/261 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^36]: Nouvelle teneur selon le ch. I 8 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
+[^38]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055, 3365, 4697; 2015 1369, 2727, 2843]
+[^39]: [RO 2007 403; 2008 1821, 4101; 2010 2879, 3569]
+[^40]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
+[^41]: Introduit par le ch. I 8 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^42]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^43]: Nouvelle teneur selon le ch. I 8 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
+[^45]: Abrogé par le ch. I de l’O du 2 avr. 2025, avec effet au 3 avr. 2025 (RO 2025 222).
+[^46]: Introduit par le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies (RO 2016 671). Nouvelle teneur selon le ch. I de l’O du 2 avr. 2025, en vigueur depuis le 3 avr. 2025 (RO 2025 222).
+[^47]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^48]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 29 sept. 2023 à 18 heures (RO 2023 555).
+[^49]: RS 946.202.1
+[^50]: RS 514.511
+[^51]: RS 946.202.1
+[^52]: RS 732.11
+[^53]: RS 946.202.1
+[^54]: RS 514.511
+[^55]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^56]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/514 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^57]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/514 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^58]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/261 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
