@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordinanza del 28 marzo 2018 che istituisce provvedimenti nei confronti del Venezuela"
 lang: "it"
-version: "2025-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20250205/it/xml/fedlex-data-admin-ch-eli-cc-2018-191-20250205-it-xml.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2018-191-20250915-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>del Venezuela
 
-del 28 marzo 2018 (Stato 5 febbraio 2025)
+del 28 marzo 2018 (Stato 15 settembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -48,15 +48,45 @@ Sono bloccati gli averi e le risorse economiche di proprietà o sotto il control
 
 <sup>3</sup>
 
-La Segreteria di Stato dell’economia (SECO) può, in via eccezionale, autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche bloccate per:
+Il divieto di cui al capoverso 2 non si applica quando il trasferimento di averi o la messa a disposizione di averi o risorse economiche sono necessari per lo svolgimento di attività umanitarie o altre attività volte a soddisfare bisogni umani fondamentali da parte di:
+
+- a. Organizzazione delle Nazioni Unite, anche per il tramite dei suoi programmi, fondi e altri enti e organismi, nonché sue agenzie specializzate e organizzazioni collegate;
+- b. organizzazioni internazionali;
+- c. organizzazioni umanitarie aventi status di osservatore presso l’Assemblea generale delle Nazioni Unite e membri di tali organizzazioni;
+- d. organizzazioni non governative finanziate a livello bilaterale o multilaterale che partecipano ai piani di risposta umanitaria delle Nazioni Unite, ai piani di risposta per i rifugiati, ad altri appelli delle Nazioni Unite o a strutture umanitarie coordinate dall’Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari (OCHA);
+- e. organismi pubblici o di imprese e organizzazioni che ricevono un finanziamento dalla Confederazione per svolgere attività umanitarie e non rientrano nel campo d’applicazione delle lettere a–d;
+- f. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi delle organizzazioni di cui alle lettere a–e nella misura in cui agiscono in tale veste.[^3]
+
+<sup>4</sup>
+
+A condizione che anche gli importi accreditati siano bloccati, il divieto di cui al capoverso 2 non si applica all’accredito su conti bloccati di:
+
+- a. interessi e altri redditi di tali conti;
+- b. pagamenti effettuati in base a contratti esistenti;
+- c. pagamenti effettuati in base a decisioni arbitrali oppure a decisioni giudiziarie o amministrative emanate o eseguibili in Svizzera, nello Spazio economico europeo o nel Regno Unito.[^4]
+
+<sup>5</sup> Gli averi trasferiti da terzi a persone fisiche, imprese o organizzazioni di cui al capoverso 1 possono essere accreditati su conti bloccati a condizione che anche gli importi accreditati su questi conti siano bloccati.[^5]
+
+<sup>6</sup>
+
+La Segreteria di Stato dell’economia (SECO) può, in via eccezionale, autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione delle risorse economiche bloccate per:
+
+- a. rispettare contratti esistenti;
+- b.
+  soddisfare crediti in applicazione di:
+  - 1. una decisione esistente di un tribunale arbitrale, o
+  - 2. una decisione di un’autorità amministrativa o giudiziaria emanata o eseguibile in Svizzera, in uno Stato membro dello Spazio economico europeo o nel Regno Unito.[^6]
+
+<sup>7</sup>
+
+In via eccezionale può autorizzare la liberazione di determinati averi o risorse economiche bloccati oppure la messa a disposizione di determinati averi o risorse economiche alle persone fisiche, imprese o organizzazioni di cui al capoverso 1 per:
 
 - a. prevenire casi di rigore;
-- b. rispettare contratti esistenti;
-- c. rispettare crediti oggetto di una misura o di una sentenza giudiziaria, amministrativa o arbitrale;
-- d. adempiere agli scopi ufficiali di missioni diplomatiche o consolari; oppure
-- e. tutelare interessi svizzeri.
+- b. tutelare interessi svizzeri;
+- c. eseguire transazioni finanziarie necessarie a svolgere attività umanitarie o altre attività volte a soddisfare bisogni umani fondamentali;
+- d. svolgere attività ufficiali delle rappresentanze diplomatiche o consolari oppure di organizzazioni internazionali che godono di immunità conformemente al diritto internazionale.[^7]
 
-<sup>4</sup> La SECO rilascia le autorizzazioni di cui al capoverso 3 d’intesa con gli uffici competenti del Dipartimento federale degli affari esteri (DFAE) e del Dipartimento federale delle finanze (DFF).
+<sup>8</sup> Autorizza le deroghe di cui ai capoversi 5 e 6 d’intesa con i servizi competenti del Dipartimento federale degli affari esteri (DFAE) e del Dipartimento federale delle finanze.[^8]
 
 ###### Art. 3 Divieto di entrata e di transito
 
@@ -97,14 +127,18 @@ La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a
 
 <sup>3</sup> È vietato fornire qualsiasi tipo di servizio di controllo o intercettazione di telecomunicazioni o di comunicazioni Internet a persone od organizzazioni venezuelane o a qualsiasi persona o entità che agisce per loro conto.
 
-<sup>4</sup> La SECO autorizza deroghe ai divieti di cui ai capoversi 1–3 procedendo secondo l’articolo 27 dell’ordinanza del 3 giugno 2016[^3] sul controllo dei beni a duplice impiego (OBDI), purché i beni e i servizi interessati non siano utilizzati per il controllo o l’intercettazione di Internet e del traffico telefonico.
+<sup>4</sup> La SECO autorizza deroghe ai divieti di cui ai capoversi 1–3 procedendo secondo l’articolo 27 dell’ordinanza del 3 giugno 2016[^9] sul controllo dei beni a duplice impiego (OBDI), purché i beni e i servizi interessati non siano utilizzati per il controllo o l’intercettazione di Internet e del traffico telefonico.
 
 ###### Art. 6 Divieto di soddisfare determinati crediti
+
+<sup>1</sup>
 
 È vietato soddisfare crediti se sono riconducibili a un contratto o a un’attività la cui esecuzione viene impedita o pregiudicata direttamente o indirettamente da misure previste dalla presente ordinanza. Questo divieto si applica ai crediti:
 
 - a. delle persone, imprese e organizzazioni elencate nell’allegato 1;
 - b. delle persone fisiche, imprese e organizzazioni che agiscono per conto di persone, imprese e organizzazioni di cui alla lettera a.
+
+<sup>2</sup> Nelle procedure volte a far valere un credito, incombe alla persona fisica, all’impresa o all’organizzazione che fa valere la pretesa provare che il soddisfacimento della pretesa non è vietato secondo il capoverso 1.[^10]
 
 # Sezione 3: Esecuzione e disposizioni penali
 
@@ -114,15 +148,19 @@ La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a
 
 <sup>2</sup> La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 3.
 
-<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^4].
+<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^11].
 
 <sup>4</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
-###### Art. 8 Dichiarazioni obbligatorie
+###### Art. 8[^12] Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 sono tenute a dichiararlo senza indugio alla SECO.
+<sup>1</sup> Le persone e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche o averi presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 devono dichiararlo senza indugio alla SECO.
 
-<sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
+<sup>2</sup> Gli istituti finanziari che, conformemente al capoverso 1, hanno dichiarato alla SECO averi da essi detenuti o amministrati, devono comunicare alla SECO entro il 15 febbraio di ogni anno gli importi registrati al 31 dicembre dell’anno precedente.
+
+<sup>3</sup> Gli accrediti di cui all’articolo 2 capoverso 4 devono essere dichiarati senza indugio alla SECO.
+
+<sup>4</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati nonché, per gli accrediti, i nomi degli ordinanti.
 
 ###### Art. 9 Disposizioni penali
 
@@ -150,7 +188,7 @@ Allegato 1
 
 (art. 2 cpv. 1 lett. a e 3 cpv. 1, 6 lett. a e 10)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito e imprese e organizzazioni soggette alle sanzioni finanziarie[^5]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito e imprese e organizzazioni soggette alle sanzioni finanziarie[^13]
 
 Allegato 2
 
@@ -158,7 +196,7 @@ Allegato 2
 
 # Beni che potrebbero essere utilizzati per la repressione interna
 
-- 1 Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^6] sul materiale bellico (OMB) e nell’allegato 3 OBDI;
+- 1 Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^14] sul materiale bellico (OMB) e nell’allegato 3 OBDI;
 - 2 Traguardi di puntamento di tutti i tipi non menzionati nell’allegato 1 OMB e negli allegati 3 e 5 OBDI;
 - 3
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
@@ -242,7 +280,15 @@ Sono esclusi dalle disposizioni dei numeri 1–3:
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^3]: RS 946.202.1
-[^4]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^5]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/85 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^6]: RS 514.511
+[^3]: Nuovo testo giusta la cifra I n. 14 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^4]: Nuovo testo giusta la cifra I n. 14 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^5]: Introdotto dalla cifra I n. 14 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^6]: Introdotto dalla cifra I n. 14 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^7]: Introdotto dalla cifra I n. 14 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^8]: Introdotto dalla cifra I n. 14 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^9]: RS 946.202.1
+[^10]: Introdotto dalla cifra I n. 14 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^11]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^12]: Nuovo testo giusta la cifra I n. 14 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^13]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/85 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^14]: RS 514.511
