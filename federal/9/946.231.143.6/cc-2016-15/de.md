@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2025-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20250820/de/xml/fedlex-data-admin-ch-eli-cc-2016-15-20250820-de-xml.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20250915/de/xml/fedlex-data-admin-ch-eli-cc-2016-15-20250915-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber der <br>Islamischen Republik Iran
 
-vom 11. November 2015 (Stand am 20. August 2025)
+vom 11. November 2015 (Stand am 15. September 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -174,6 +174,16 @@ Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder das 
 - e. öffentliche Stellen oder Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten Beiträge des Bundes erhalten;
 - f. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a−e genannten Organisationen, soweit sie in dieser Eigenschaft handeln.
 
+<sup>3bis</sup>
+
+Sofern die gutgeschriebenen Beträge ebenfalls gesperrt werden, gilt das Verbot nach Absatz 2 nicht für die Gutschrift auf gesperrte Konten von:
+
+- a. Zinsen und sonstigen Erträgen dieser Konten;
+- b. Zahlungen aufgrund von bestehenden Verträgen;
+- c. Zahlungen aufgrund von schiedsgerichtlichen Entscheidungen oder von in der Schweiz, dem Europäischen Wirtschaftsraum oder dem Vereinigten Königreich ergangenen oder darin vollstreckbaren gerichtlichen oder behördlichen Entscheidungen.[^27]
+
+<sup>3ter</sup> Gelder, die von Dritten an natürliche Personen, Unternehmen oder Organisationen nach Absatz 1 überwiesen werden, dürfen gesperrten Konten gutgeschrieben werden, sofern die auf diesen Konten gutgeschriebenen Beträge ebenfalls gesperrt werden.[^28]
+
 <sup>4</sup>
 
 Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte und die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
@@ -183,7 +193,7 @@ Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermög
   Erfüllung von Forderungen, die Gegenstand sind:
   - 1. einer bestehenden Entscheidung eines Schiedsgerichts, oder
   - 2. einer Entscheidung einer Verwaltungsstelle oder eines Gerichts, die in der Schweiz, in einem Mitgliedstaat des Europäischen Wirtschaftsraums oder im Vereinigten Königreich ergangen ist oder in diesen Staaten vollstreckbar ist;
-- c. Umsetzung des JCPOA[^27].
+- c. Umsetzung des JCPOA[^29].
 
 <sup>5</sup>
 
@@ -196,24 +206,24 @@ Es kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourc
 
 <sup>6</sup> Es bewilligt Ausnahmen nach den Absätzen 4 und 5 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements (EFD).
 
-###### Art. 7a[^28] Ausnahmen von der Sperrung von Geldern und wirtschaftlichen Ressourcen im Bereich des Luftverkehrs
+###### Art. 7a[^30] Ausnahmen von der Sperrung von Geldern und wirtschaftlichen Ressourcen im Bereich des Luftverkehrs
 
 <sup>1</sup>
 
-Die Sperrung nach Artikel 7 Absatz 1 Buchstabe b und das Verbot nach Artikel 7 Absatz 2 Buchstabe c gelten nicht für Gelder oder wirtschaftliche Ressourcen, die benötigt werden für:[^29]
+Die Sperrung nach Artikel 7 Absatz 1 Buchstabe b und das Verbot nach Artikel 7 Absatz 2 Buchstabe c gelten nicht für Gelder oder wirtschaftliche Ressourcen, die benötigt werden für:[^31]
 
 - a. die Durchführung von Flügen zu humanitären Zwecken zur Evakuierung oder Rückbeförderung von Personen oder für Initiativen zur Bereitstellung von Unterstützung für Opfer von Natur- oder Nuklearkatastrophen oder Chemieunfällen;
 - b. die Durchführung von Flügen für die Teilnahme an Sitzungen, die zum Gegenstand haben, eine Lösung für die militärischen Unterstützung der russischen Aggression gegen die Ukraine und bewaffneter Gruppen und Organisationen im Nahen Osten und in der Region des Roten Meeres durch den Iran zu finden;
 - c. Notlandungen, Notstarts oder Notüberflüge;
 - d. Durchführung von Flügen für die amtlichen Tätigkeiten diplomatischer oder konsularischer Vertretungen der Schweiz oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen.
 
-<sup>2</sup> Das SECO kann Ausnahmen vom Verbot nach Artikel 7 Absatz 2 Buchstabe c für die SSID-Nummern 80-78476, 80-78484, 80-78492 bewilligen, sofern die Gelder oder wirtschaftlichen Ressourcen für Bodenabfertigungsdienste nach dem Anhang des Abkommens vom 21. Juni 1999[^30] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr erforderlich sind.[^31]
+<sup>2</sup> Das SECO kann Ausnahmen vom Verbot nach Artikel 7 Absatz 2 Buchstabe c für die SSID-Nummern 80-78476, 80-78484, 80-78492 bewilligen, sofern die Gelder oder wirtschaftlichen Ressourcen für Bodenabfertigungsdienste nach dem Anhang des Abkommens vom 21. Juni 1999[^32] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr erforderlich sind.[^33]
 
-<sup>3</sup> Es kann Ausnahmen von der Sperrung nach Artikel 7 Absatz 1 Buchstabe b und vom Verbot nach Artikel 7 Absatz 2 Buchstabe c bewilligen, sofern dies für die Behandlung kritischer Angelegenheiten der Flugsicherheit erforderlich ist.[^32]
+<sup>3</sup> Es kann Ausnahmen von der Sperrung nach Artikel 7 Absatz 1 Buchstabe b und vom Verbot nach Artikel 7 Absatz 2 Buchstabe c bewilligen, sofern dies für die Behandlung kritischer Angelegenheiten der Flugsicherheit erforderlich ist.[^34]
 
 <sup>4</sup> Es bewilligt Ausnahmen nach den Absätzen 2 und 3 nach Rücksprache mit den zuständigen Stellen des EDA und des EFD und mit dem Bundesamt für Zivilluftfahrt.
 
-###### Art. 7b[^33] Verbot von Transaktionen mit Häfen und Schleusen
+###### Art. 7b[^35] Verbot von Transaktionen mit Häfen und Schleusen
 
 <sup>1</sup> Es ist verboten, unmittelbar oder mittelbar Transaktionen mit Häfen und Schleusen nach Anhang 8 zu tätigen.
 
@@ -225,13 +235,17 @@ Das Verbot nach Absatz 1 gilt nicht für Schiffe, die Hilfe benötigen und aus f
 - b. um ein Ereignis, das voraussichtlich schwerwiegende und wesentliche Auswirkungen auf die Gesundheit und die Sicherheit von Menschen oder auf die Umwelt haben wird, dringend abzuwenden oder einzudämmen; oder
 - c. um eine Naturkatastrophe zu bewältigen.
 
-###### Art. 8 Meldepflicht für gesperrte Vermögenswerte
+###### Art. 8[^36] Meldepflicht für gesperrte Vermögenswerte
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 7 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.[^34]
+<sup>1</sup> Personen und Organisationen, die Gelder halten oder verwalten oder von Geldern oder wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 7 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 
-<sup>1bis</sup> Personen und Institutionen, die nach Artikel 7*a* Absatz 1 Personen und Organisationen nach Anhang 6*a* Gelder oder wirtschaftliche Ressourcen zur Verfügung stellen, müssen dies dem SECO unverzüglich melden.[^35]
+<sup>2</sup> Finanzinstitute, die dem SECO gemäss Absatz 1 von ihnen gehaltene oder verwaltete Gelder gemeldet haben, müssen dem SECO jährlich bis zum 15. Februar die Beträge per 31. Dezember des Vorjahres übermitteln.
 
-<sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der Gelder und wirtschaftlichen Ressourcen enthalten.
+<sup>3</sup> Gutschriften nach Artikel 7 Absatz 3<sup>ter</sup> müssen dem SECO unverzüglich gemeldet werden.
+
+<sup>4</sup> Personen und Organisationen, die nach Artikel 7*a* Absatz 1 Personen und Organisationen nach Anhang 6*a* Gelder oder wirtschaftliche Ressourcen zur Verfügung stellen, müssen dies dem SECO unverzüglich melden.
+
+<sup>5</sup> Die Meldungen müssen die Namen der Begünstigten, Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen sowie bei Gutschriften die Namen der Aussteller enthalten.
 
 # 5. Abschnitt: Weitere Beschränkungen
 
@@ -245,7 +259,7 @@ Das Verbot nach Absatz 1 gilt nicht für Schiffe, die Hilfe benötigen und aus f
 
 <sup>4</sup> Die durch die Beschlagnahme und Entsorgung entstehenden Kosten können dem Importeur auferlegt oder bei jeder anderen Person oder Organisation, die für die versuchte illegale Lieferung, den versuchten illegalen Verkauf oder die versuchte illegale Aus- oder Durchfuhr verantwortlich ist, eingefordert werden.
 
-###### Art. 10[^36] Ein- und Durchreiseverbot
+###### Art. 10[^37] Ein- und Durchreiseverbot
 
 <sup>1</sup> Die Einreise in die Schweiz und die Durchreise durch die Schweiz sind den natürlichen Personen nach den Anhängen 6 und 6*a* verboten.
 
@@ -259,11 +273,15 @@ Das Staatssekretariat für Migration (SEM) kann Ausnahmen gewähren:
 
 ###### Art. 11 Verbot der Erfüllung bestimmter Forderungen
 
-Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung direkt oder indirekt durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 19. Januar 2011[^37] über Massnahmen gegenüber der Islamischen Republik Iran oder nach der Verordnung vom 14. Februar 2007[^38] über Massnahmen gegenüber der Islamischen Republik Iran verhindert oder beeinträchtigt wurden:
+<sup>1</sup>
+
+Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung direkt oder indirekt durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 19. Januar 2011[^38] über Massnahmen gegenüber der Islamischen Republik Iran oder nach der Verordnung vom 14. Februar 2007[^39] über Massnahmen gegenüber der Islamischen Republik Iran verhindert oder beeinträchtigt wurden:
 
 - a. iranische Personen oder Organisationen;
-- b.[^39] natürliche Personen, Unternehmen und Organisationen nach den Anhängen 6–7;
+- b.[^40] natürliche Personen, Unternehmen und Organisationen nach den Anhängen 6–7;
 - c. natürliche Personen, Unternehmen und Organisationen, die im Auftrag oder zugunsten von Personen oder Organisationen nach Buchstabe a oder b handeln.
+
+<sup>2</sup> In Verfahren zur Durchsetzung einer Forderung trägt die natürliche Person, das Unternehmen oder die Organisation, die den Anspruch geltend macht, die Beweislast dafür, dass die Erfüllung des Anspruchs nicht nach Absatz 1 verboten ist.[^41]
 
 # 6. Abschnitt: Vollzug und Strafbestimmungen
 
@@ -271,7 +289,7 @@ Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen un
 
 <sup>1</sup> Das SECO vollzieht die Artikel 2–9 und 11.
 
-<sup>2</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^40].
+<sup>2</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^42].
 
 <sup>3</sup> Das SEM vollzieht Artikel 10.
 
@@ -279,7 +297,7 @@ Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen un
 
 ###### Art. 13 Strafbestimmungen
 
-<sup>1</sup> Wer gegen die Artikel 2–7 oder 9–11 verstösst, wird nach Artikel 9 EmbG bestraft.
+<sup>1</sup> Wer gegen die Artikel 2–7, 7*b* oder 9–11 verstösst, wird nach Artikel 9 EmbG bestraft.[^43]
 
 <sup>2</sup> Wer gegen Artikel 8 verstösst, wird nach Artikel 10 EmbG bestraft.
 
@@ -287,17 +305,17 @@ Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen un
 
 # 7. Abschnitt: Veröffentlichung und Inkrafttreten
 
-###### Art. 14[^41]
+###### Art. 14[^44]
 
-###### Art. 14a[^42] Veröffentlichung
+###### Art. 14a[^45] Veröffentlichung
 
 Der Inhalt der Anhänge 6–7 wird in der Amtlichen Sammlung des Bundesrechts (AS) und in der Systematischen Sammlung des Bundesrechts (SR) nur durch Verweis veröffentlicht.
 
 ###### Art. 15 Aufhebung anderer Erlasse
 
-Die Verordnung vom 19. Januar 2011[^43] über Massnahmen gegenüber der Islamischen Republik Iran wird aufgehoben.
+Die Verordnung vom 19. Januar 2011[^46] über Massnahmen gegenüber der Islamischen Republik Iran wird aufgehoben.
 
-###### Art. 15a[^44] Übergangsbestimmung zur Änderung vom 29. September 2023
+###### Art. 15a[^47] Übergangsbestimmung zur Änderung vom 29. September 2023
 
 Für Güter und Technologien nach Anhang 1*a* gelten die Verbote nach Artikel 2*a*Absätze 1–3 bis zum 27. Oktober 2023 nicht für Verpflichtungen aus vor dem 29. September 2023 geschlossenen Verträgen.
 
@@ -314,8 +332,8 @@ Anhang 1
 ## Güter, Technologie und Software
 
 - 1. Vollständige Raketen- und unbemannte Luftfahrzeugsysteme, einschliesslich vollständiger Subsysteme hierfür.
-- 2. Güter nach Anhang 2 Teil 2 der GKV[^45] mit den Kontrollregime-Codes 101‑199.
-- 3. Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten Luftfahrzeugsystemen verwendet werden können und die von Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^46] (KMV) erfasst werden.
+- 2. Güter nach Anhang 2 Teil 2 der GKV[^48] mit den Kontrollregime-Codes 101‑199.
+- 3. Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten Luftfahrzeugsystemen verwendet werden können und die von Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^49] (KMV) erfasst werden.
 
 Anhang 1a
 
@@ -363,7 +381,7 @@ In diesem Anhang bedeuten:
 | ex 3505 10 | Nitrostärke |
 | ex 3601 00 | Schwarzpulver |
 | 3912 20 | Nitrozellulose (CAS-Nr. 9004-70-0) |
-| ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 19<br>ex 7019 19 | Faser- und fadenförmige Materialien, nicht von Anhang 2 Teil 2 Ziffer 1C010 oder 1C210 GKV[^47] erfasst, zur Verwendung in Verbundwerkstoff-Strukturen und mit einem spezifischen Modul von grösser/gleich 3,18 × 106 m und einer spezifischen Zugfestigkeit von grösser/gleich 7,62 × 104 m |
+| ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 19<br>ex 7019 19 | Faser- und fadenförmige Materialien, nicht von Anhang 2 Teil 2 Ziffer 1C010 oder 1C210 GKV[^50] erfasst, zur Verwendung in Verbundwerkstoff-Strukturen und mit einem spezifischen Modul von grösser/gleich 3,18 × 106 m und einer spezifischen Zugfestigkeit von grösser/gleich 7,62 × 104 m |
 | ex 2805 30<br>ex 2846 10<br>ex 2846 90<br>ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 13<br>ex 6815 19<br>ex 7019 12<br>ex 7019 19 | Nanomaterialien wie folgt:a. Halbleiter-Nanomaterialien;b. Nanoverbundmaterialien; oderc. die folgenden Kohlenstoff-Nanomaterialien: 1. Kohlenstoff-Nanoröhren,2. Kohlenstoff-Nanofasern,3. Fullerene,4. Graphene, oder5. Kohlenstoffzwiebeln. Anmerkungen Für den vorliegenden Zweck sind Nanomaterialien Materialien, die mindestens eines der folgenden Kriterien erfüllen:*1.* *Sie bestehen aus Partikeln mit einem oder mehreren Aussenmassen im Bereich von 1–100 nm bei mehr als 1 %**in der Anzahlgrössenverteilung.**2.* *Sie haben in einer oder mehreren Dimensionen interne**Oberflächenstrukturen**im Bereich von 1–100 nm.**3.* *Sie weisen ein spezifisches Oberflächen-Volumen-Verhältnis von grösser als 60 m**<sup>2</sup>**/cm**<sup>3</sup>**auf, mit Ausnahme von Materialien, die aus Partikeln mit einer Grösse von weniger als 1**nm**bestehen.* |
 | ex 2849 90<br>ex 8101 10<br>ex 8101 94<br>ex 8101 97<br>ex 8101 99 | Wolfram, Wolframcarbid und Legierungen, nicht erfasst von Anhang 2 Teil 2 Ziffern 1C117 und 1C226 GKV und von Anhang 2 Teil B Ziffer II.A1.013 oder II.A1.017 der vorliegenden Verordnung mit mehr als 90 Gew.‑% Wolfram. Anmerkung 1 *Für den vorliegenden Zweck ist Draht ausgenommen.* Anmerkung 2 *Für den vorliegenden Zweck sind chirurgische und medizinische**Instrumente**ausgenommen.* |
 | ex 3901 20<br>ex 5402 39<br>ex 5402 49<br>ex 5402 59<br>ex 5402 69<br>ex 5404 90<br>ex 5407 20<br>ex 5501 90<br>ex 5503 90<br>ex 5506 90<br>ex 5601 30 | Ultra-hochmolekulares Polyethylen (UHMWPE), nicht von Anhang 2 Teil 2 Ziffer 1C010 oder 1C210 GKV erfasst, in einer der folgenden Formen:a. Primärformen;b. Filamentgarne oder Einzelfäden;c. Kabel aus Filamenten;d. Filamentstränge (Rovings);e. Stapelfasern oder geschnittene Fasern;f. Gewebe (Stoffe);g. Pulpe oder Flock. |
@@ -471,8 +489,8 @@ Anhang 2
 
 ## A. Güter, Technologie und Software
 
-- 1. Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 2004[^48].
-- 2. Güter, Technologie und Software nach Anhang 2 Teil 1 GKV[^49].
+- 1. Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 2004[^51].
+- 2. Güter, Technologie und Software nach Anhang 2 Teil 1 GKV[^52].
 - 3. Güter, Technologie und Software nach Anhang 2 GKV mit den Kontrollregime-Codes Nummern 201‑299.
 
 ## B. Sonstige Güter
@@ -591,7 +609,7 @@ Anhang 3
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 KMV[^50] und nicht von Anhang 3 GKV[^51] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 KMV[^53] und nicht von Anhang 3 GKV[^54] erfasst werden.
 - 2
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
   - 2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
@@ -696,19 +714,19 @@ Anhang 6
 
 (Art. 7 Abs. 1 Bst. a, 2 Bst. a und b, 10 Abs. 1 sowie 11 Bst. b)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^52]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^55]
 
 Anhang 6a
 
 (Art. 7 Abs. 1 Bst. b und 2 Bst. c, 10 Abs. 1 sowie 11 Bst. b)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^53]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^56]
 
 Anhang 7
 
 (Art. 7 Abs. 1 Bst. c und 2 Bst. a sowie 11 Bst. b)
 
-# Natürliche Personen, gegen die sich <br>die Finanzsanktionen richten[^54]
+# Natürliche Personen, gegen die sich <br>die Finanzsanktionen richten[^57]
 
 Anhang 8
 
@@ -745,31 +763,34 @@ Anhang 8
 [^24]: Fassung gemäss Ziff. I 9 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
 [^25]: Fassung gemäss Ziff. I 9 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
 [^26]: Fassung gemäss Ziff. I der V vom 2. April 2025, in Kraft seit 3. April 2025 (AS 2025 222).
-[^27]: Der Text des Gemeinsamen umfassenden Aktionsplans ist in Anhang A der Resolution 2231 (2015) des Sicherheitsrats der Vereinten Nationen enthalten. Die Resolution 2231 (2015) ist auf Französisch und Englisch abrufbar unter: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
-[^28]: Eingefügt durch Ziff. I der V vom 2. April 2025, in Kraft seit 3. April 2025 (AS 2025 222).
-[^29]: Berichtigung vom 7. April 2025 (AS 2025 231).
-[^30]: SR 0.748.127.192.68
+[^27]: Eingefügt durch Ziff. I 8 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^28]: Eingefügt durch Ziff. I 8 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^29]: Der Text des Gemeinsamen umfassenden Aktionsplans ist in Anhang A der Resolution 2231 (2015) des Sicherheitsrats der Vereinten Nationen enthalten. Die Resolution 2231 (2015) ist auf Französisch und Englisch abrufbar unter: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^30]: Eingefügt durch Ziff. I der V vom 2. April 2025, in Kraft seit 3. April 2025 (AS 2025 222).
 [^31]: Berichtigung vom 7. April 2025 (AS 2025 231).
-[^32]: Berichtigung vom 7. April 2025 (AS 2025 231).
-[^33]: Eingefügt durch Ziff. I der V vom 2. April 2025, in Kraft seit 3. April 2025 (AS 2025 222).
-[^34]: Die Berichtigung vom 15. März 2024 betrifft nur den italienischen Text (AS 2024 107).
+[^32]: SR 0.748.127.192.68
+[^33]: Berichtigung vom 7. April 2025 (AS 2025 231).
+[^34]: Berichtigung vom 7. April 2025 (AS 2025 231).
 [^35]: Eingefügt durch Ziff. I der V vom 2. April 2025, in Kraft seit 3. April 2025 (AS 2025 222).
-[^36]: Fassung gemäss Ziff. I der V vom 2. April 2025, in Kraft seit 3. April 2025 (AS 2025 222).
-[^37]: [AS 2011 383; 2012 3869; 2013 255 Ziff. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^38]: [AS 2007 403; 2008 1821, 4101; 2010 2879, 3569]
-[^39]: Fassung gemäss Ziff. I der V vom 2. April 2025, in Kraft seit 3. April 2025 (AS 2025 222).
-[^40]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^41]: Aufgehoben durch Ziff. I der V vom 2. April 2025, mit Wirkung seit 3. April 2025 (AS 2025 222).
-[^42]: Eingefügt durch Ziff. I 12 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen (AS 2016 671). Fassung gemäss Ziff. I der V vom 2. April 2025, in Kraft seit 3. April 2025 (AS 2025 222).
-[^43]: [AS 2011 383; 2012 3869; 2013 255 Ziff. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^44]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 29. Sept. 2023 um 18.00 Uhr (AS 2023 555).
-[^45]: SR 946.202.1
-[^46]: SR 514.511
-[^47]: SR 946.202.1
-[^48]: SR 732.11
-[^49]: SR 946.202.1
-[^50]: SR 514.511
-[^51]: SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^52]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/514 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^53]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/514 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^54]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/261 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^36]: Fassung gemäss Ziff. I 8 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^37]: Fassung gemäss Ziff. I der V vom 2. April 2025, in Kraft seit 3. April 2025 (AS 2025 222).
+[^38]: [AS 2011 383; 2012 3869; 2013 255 Ziff. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^39]: [AS 2007 403; 2008 1821, 4101; 2010 2879, 3569]
+[^40]: Fassung gemäss Ziff. I der V vom 2. April 2025, in Kraft seit 3. April 2025 (AS 2025 222).
+[^41]: Eingefügt durch Ziff. I 8 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^42]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^43]: Fassung gemäss Ziff. I 8 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^44]: Aufgehoben durch Ziff. I der V vom 2. April 2025, mit Wirkung seit 3. April 2025 (AS 2025 222).
+[^45]: Eingefügt durch Ziff. I 12 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen (AS 2016 671). Fassung gemäss Ziff. I der V vom 2. April 2025, in Kraft seit 3. April 2025 (AS 2025 222).
+[^46]: [AS 2011 383; 2012 3869; 2013 255 Ziff. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^47]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 29. Sept. 2023 um 18.00 Uhr (AS 2023 555).
+[^48]: SR 946.202.1
+[^49]: SR 514.511
+[^50]: SR 946.202.1
+[^51]: SR 732.11
+[^52]: SR 946.202.1
+[^53]: SR 514.511
+[^54]: SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^55]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/514 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^56]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/514 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^57]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/261 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
