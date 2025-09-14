@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/484"
 title: "Verordnung der Eidgenössischen Technischen Hochschule Lausanne vom 2. August 2021 über die Stipendien (Stipendienverordnung ETHL)"
 lang: "de"
-version: "2021-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/484/20210915/de/xml/fedlex-data-admin-ch-eli-cc-2021-484-20210915-de-xml-11.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/484/20250915/de/xml/fedlex-data-admin-ch-eli-cc-2021-484-20250915-de-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung <br>der Eidgenössischen Technischen Hochschule Lausanne über die St
 
 (Stipendienverordnung ETHL)
 
-vom 2. August 2021 (Stand am 15. September 2021)
+vom 2. August 2021 (Stand am 15. September 2025)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne,
 
@@ -105,7 +105,7 @@ Bei der Vergabe der Sozialstipendien berücksichtigt die Vizepräsidentin oder d
 
 <sup>1</sup> Die ETHL legt jährlich den Gesamtbetrag fest, der für die Sozialstipendien zur Verfügung steht.
 
-<sup>2</sup> Der monatlich gewährte Höchstbetrag pro Empfängerin oder Empfänger beläuft sich auf 2100 Franken.
+<sup>2</sup> Der monatlich gewährte Höchstbetrag pro Empfängerin oder Empfänger beläuft sich auf 2600 Franken.[^4]
 
 <sup>3</sup> Die Vizepräsidentin oder der Vizepräsident für akademische Angelegenheiten legt den Betrag aufgrund der sozialen, familiären und finanziellen Situation der Empfängerin oder des Empfängers und der unterhaltspflichtigen Personen fest.
 
@@ -136,7 +136,7 @@ Jede Person, die eine Zulassung zu einem Bachelorstudiengang an der ETHL beantra
 
 - a. Sie besitzt die Schweizer Staatsbürgerschaft oder den C-Ausweis.
 - b. Sie verfügt über den Status Flüchtling oder staatenlos.
-- c. Sie ist in Besitz eines Ausweises nach Artikel 1 der Verordnung vom 8. Mai 1995[^4] über die Zulassung zur Eidgenössischen Technischen Hochschule Lausanne.
+- c. Sie ist in Besitz eines Ausweises nach Artikel 1 der Verordnung vom 8. Mai 1995[^5] über die Zulassung zur Eidgenössischen Technischen Hochschule Lausanne.
 - d. Sie eines Abschlusses der Sekundarstufe II in der Schweiz erworben haben und waren zum Zeitpunkt der Erlangung des Abschlusses in der Schweiz wohnhaft.
 
 <sup>2</sup> Jede Person, die die Zulassung zu einem Masterstudiengang an der ETHL beantragt hat, kann sich um ein Exzellenzstipendium bewerben.
@@ -189,5 +189,6 @@ Diese Verordnung tritt am 15. September 2021 in Kraft.
 
 [^1]: SR 414.110.37
 [^2]: SR 414.110.422.3
-[^3]: Die Liste kann eingesehen werden unter: www . oecd.org > Thèmes > Eligibilité et conditions de l’APD > Bénéficiaires de l’APD : pays, territoires et organisations internationales > Liste du CAS des bénéficiaires de l’APD.
-[^4]: SR 414.110.422.3
+[^3]: Die Liste kann eingesehen werden unter: www.oecd.org > Thèmes > Eligibilité et conditions de l’APD > Bénéficiaires de l’APD : pays, territoires et organisations internationales > Liste du CAS des bénéficiaires de l’APD.
+[^4]: Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 12. Aug. 2025, in Kraft seit 15. Sept. 2025 (AS 2025 519).
+[^5]: SR 414.110.422.3
