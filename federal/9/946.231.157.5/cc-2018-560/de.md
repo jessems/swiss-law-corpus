@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Verordnung vom 17. Oktober 2018 über Massnahmen gegenüber Myanmar"
 lang: "de"
-version: "2025-05-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20250514/de/xml/fedlex-data-admin-ch-eli-cc-2018-560-20250514-de-xml.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20250915/de/xml/fedlex-data-admin-ch-eli-cc-2018-560-20250915-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Myanmar
 
-vom 17. Oktober 2018 (Stand am 14. Mai 2025)
+vom 17. Oktober 2018 (Stand am 15. September 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -48,15 +48,47 @@ Gesperrt sind Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder u
 
 <sup>3</sup>
 
-Das Staatssekretariat für Wirtschaft (SECO) kann, nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und des Eidgenössischen Finanzdepartements (EFD), Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder das Zurverfügungstellen von Geldern oder wirtschaftlichen Ressourcen erforderlich ist zur Durchführung humanitärer Aktivitäten oder für andere Tätigkeiten zur Deckung menschlicher Grundbedürfnisse durch:
+
+- a. die Vereinten Nationen, einschliesslich ihrer Programme, Fonds und sonstiger Einrichtungen und Stellen, sowie ihre Sonderorganisationen und verwandte Organisationen;
+- b. internationale Organisationen;
+- c. humanitäre Organisationen mit Beobachterstatus in der Generalversammlung der Vereinten Nationen und Mitglieder dieser Organisationen;
+- d. bilateral oder multilateral finanzierte nichtstaatliche Organisationen, die sich an den Plänen der Vereinten Nationen für humanitäre Hilfe, an den Plänen für Flüchtlingshilfemassnahmen, an anderen Appellen der Vereinten Nationen oder an vom Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten (OCHA) koordinierten humanitären Strukturen beteiligen;
+- e. öffentliche Stellen oder Unternehmen und Organisationen, die für die Durch-führung humanitärer Aktivitäten Beiträge des Bundes erhalten und nicht unter die Buchstaben a–d fallen;
+- f. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a−e genannten Organisationen, soweit sie in dieser Eigenschaft handeln.[^3]
+
+<sup>4</sup>
+
+Sofern die gutgeschriebenen Beträge ebenfalls gesperrt werden, gilt das Verbot nach Absatz 2 nicht für die Gutschrift auf gesperrte Konten von:
+
+- a. Zinsen und sonstigen Erträgen dieser Konten;
+- b. Zahlungen aufgrund von bestehenden Verträgen;
+- c. Zahlungen aufgrund von schiedsgerichtlichen Entscheidungen oder von in der Schweiz, dem Europäischen Wirtschaftsraum oder dem Vereinigten Königreich ergangenen oder darin vollstreckbaren gerichtlichen oder behördlichen Entscheidungen.[^4]
+
+<sup>5</sup> Gelder, die von Dritten an natürliche Personen, Unternehmen oder Organisationen nach Absatz 1 überwiesen werden, dürfen gesperrten Konten gutgeschrieben werden, sofern die auf diesen Konten gutgeschriebenen Beträge ebenfalls gesperrt werden.[^5]
+
+<sup>6</sup>
+
+Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte und die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+
+- a. Erfüllung bestehender Verträge;
+- b.
+  Erfüllung von Forderungen, die Gegenstand sind:
+  - 1. einer bestehenden Entscheidung eines Schiedsgerichts, oder
+  - 2. einer Entscheidung einer Verwaltungsstelle oder eines Gerichts, welche in der Schweiz, einem Mitgliedstaat des Europäischen Wirtschaftsraum oder dem Vereinigten Königreich ergangen oder vollstreckbar ist.[^6]
+
+<sup>7</sup>
+
+Es kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen oder das Zurverfügungstellen bestimmter Gelder oder wirtschaftlicher Ressourcen an eine natürliche Person, ein Unternehmen oder eine Organisation gemäss Absatz 1 ausnahmsweise bewilligen zur:
 
 - a. Vermeidung von Härtefällen;
-- b. Erfüllung bestehender Verträge;
-- c. Erfüllung von Forderungen, die Gegenstand einer bestehenden gerichtlichen, administrativen oder schiedsgerichtlichen Massnahme oder Entscheidung sind;
-- d. Erfüllung amtlicher Zwecke von diplomatischen oder konsularischen Missionen; oder
-- e. Wahrung schweizerischer Interessen.[^3]
+- b. Wahrung schweizerischer Interessen;
+- c. Erfüllung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen;
+- d. Durchführung oder Erleichterung von humanitären Aktivitäten, einschliesslich medizinischer Versorgung, Nahrungsmittellieferungen, Transport humanitärer Helferinnen und Helfer und damit verbundener Hilfe, oder für Evakuierungen aus Myanmar notwendig sind.[^7]
 
-<sup>4</sup> Es kann, nach Rücksprache mit den zuständigen Stellen des EDA und des EFD, Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen für Finanztransaktionen, die für humanitäre Zwecke wie die Durchführung oder Erleichterung von Hilfeleistungen, einschliesslich medizinischer Versorgung, Nahrungsmittellieferungen oder des Transports humanitärer Helferinnen und Helfer und damit verbundener Hilfe, oder für Evakuierungen aus Myanmar notwendig sind.[^4]
+<sup>8</sup> Das SECO kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen, die sich im Eigentum des in Anhang 1 unter der SSID-Nummer 145-90417 genannten Unternehmens befinden, oder die Bereitstellung bestimmter Gelder oder wirtschaftlicher Ressourcen für dieses Unternehmen ausnahmsweise bewilligen, wenn es festgestellt hat, dass diese Gelder oder wirtschaftlichen Ressourcen erforderlich sind für Aufgaben im Zusammenhang mit der Stilllegung von Erdöl- und Erdgasbohrlöchern gemäss internationalen Standards.[^8]
+
+<sup>9</sup> Es bewilligt Ausnahmen nach den Absätzen 6–8 nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und des Eidgenössischen Finanzdepartements (EFD).[^9]
 
 ###### Art. 3 Ein- und Durchreiseverbot
 
@@ -88,7 +120,7 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen v
 - d. vorübergehend ausgeführte Schutzkleidung, einschliesslich kugelsichere Westen und Helme, zur persönlichen Verwendung durch Personal der Vereinten Nationen, der Europäischen Union oder des Bundes, Medienvertreterinnen und -vertreter oder humanitäres Personal;
 - e. Bereitstellung von Finanzmitteln, Finanzhilfen und technischen Hilfen im Zusammenhang mit den Buchstaben a–d.
 
-<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. Dezember 1996[^5] und des Kriegsmaterialgesetzes vom 13. Dezember 1996[^6].
+<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. Dezember 1996[^10] und des Kriegsmaterialgesetzes vom 13. Dezember 1996[^11].
 
 ###### Art. 5 Verbote betreffend Ausrüstung, Technologie und Software zu Überwachungszwecken
 
@@ -98,13 +130,13 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen v
 
 <sup>3</sup> Es ist verboten, für Personen oder Organisationen in Myanmar oder für solche, die auf deren Anweisung handeln, Dienstleistungen zur Überwachung oder zum Abhören des Telefonverkehrs oder des Internets zu erbringen.
 
-<sup>4</sup> Das SECO bewilligt Ausnahmen von den Verboten nach den Absätzen 1–3 im Verfahren nach Artikel 27 der Güterkontrollverordnung vom 3. Juni 2016[^7] (GKV), sofern sichergestellt ist, dass die betroffenen Güter und Dienstleistungen nicht zur Überwachung oder zum Abhören des Internets oder des Telefonverkehrs benützt werden.
+<sup>4</sup> Das SECO bewilligt Ausnahmen von den Verboten nach den Absätzen 1–3 im Verfahren nach Artikel 27 der Güterkontrollverordnung vom 3. Juni 2016[^12] (GKV), sofern sichergestellt ist, dass die betroffenen Güter und Dienstleistungen nicht zur Überwachung oder zum Abhören des Internets oder des Telefonverkehrs benützt werden.
 
 ###### Art. 6 Verbot betreffend doppelt verwendbare Güter
 
 <sup>1</sup>
 
-Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gütern nach Anhang 2 GKV[^8], einschliesslich Technologie und Software, nach Myanmar sind verboten, wenn die Güter:
+Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gütern nach Anhang 2 GKV[^13], einschliesslich Technologie und Software, nach Myanmar sind verboten, wenn die Güter:
 
 - a. ganz oder teilweise für militärische Zwecke bestimmt sind; oder
 - b. für einen militärischen Endverwender, die Grenzschutzpolizei oder die Streitkräfte Myanmars bestimmt sind.
@@ -113,12 +145,16 @@ Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gü
 
 ###### Art. 7 Verbot der Erfüllung bestimmter Forderungen
 
-Es ist verboten, Forderungen der folgenden Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückgehen, dessen Durchführung direkt oder indirekt durch Massnahmen nach dieser Verordnung oder nach der Verordnung vom 28. Juni 2006[^9] über Massnahmen gegenüber Myanmar verhindert oder beeinträchtigt wurde:
+<sup>1</sup>
+
+Es ist verboten, Forderungen der folgenden Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückgehen, dessen Durchführung direkt oder indirekt durch Massnahmen nach dieser Verordnung oder nach der Verordnung vom 28. Juni 2006[^14] über Massnahmen gegenüber Myanmar verhindert oder beeinträchtigt wurde:
 
 - a. natürliche Personen, Unternehmen und Organisationen nach Anhang 1;
 - b. die Regierung Myanmars;
 - c. natürliche Personen, Unternehmen und Organisationen in Myanmar;
 - d. natürliche Personen, Unternehmen und Organisationen, die im Auftrag oder zugunsten einer Person, Unternehmung oder Organisation nach den Buchstaben a–c handeln.
+
+<sup>2</sup> In Verfahren zur Durchsetzung einer Forderung trägt die natürliche Person, das Unternehmen oder die Organisation, die den Anspruch geltend macht, die Beweislast dafür, dass die Erfüllung des Anspruchs nicht nach Absatz 1 verboten ist.[^15]
 
 ###### Art. 8 Verbot betreffend Bildungsdienstleistungen
 
@@ -134,15 +170,19 @@ Es ist verboten, Forderungen der folgenden Personen, Unternehmen und Organisatio
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3.
 
-<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^10].
+<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^16].
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen wie die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
-###### Art. 10 Meldepflichten
+###### Art. 10[^17] Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+<sup>1</sup> Personen und Organisationen, die Gelder halten oder verwalten oder von Geldern oder wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 
-<sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+<sup>2</sup> Finanzinstitute, die dem SECO gemäss Absatz 1 von ihnen gehaltene oder verwaltete Gelder gemeldet haben, müssen dem SECO jährlich bis zum 15. Februar die Beträge per 31. Dezember des Vorjahres übermitteln.
+
+<sup>3</sup> Gutschriften nach Artikel 2 Absatz 5 müssen dem SECO unverzüglich gemeldet werden.
+
+<sup>4</sup> Die Meldungen müssen die Namen der Begünstigten, Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen sowie bei Gutschriften die Namen der Aussteller enthalten.
 
 ###### Art. 11 Strafbestimmungen
 
@@ -160,7 +200,7 @@ Der Inhalt von Anhang 1 wird weder in der Amtlichen Sammlung des Bundesrechts (A
 
 ###### Art. 13 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 28. Juni 2006[^11] über Massnahmen gegenüber Myanmar wird aufgehoben.
+Die Verordnung vom 28. Juni 2006[^18] über Massnahmen gegenüber Myanmar wird aufgehoben.
 
 ###### Art. 14 Übergangsbestimmung
 
@@ -174,7 +214,7 @@ Anhang 1
 
 (Art. 2 Abs. 1 Bst. a, 3 Abs. 1, 7 Bst. a und 12)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^12]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^19]
 
 Anhang 2
 
@@ -182,7 +222,7 @@ Anhang 2
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^13] (KMV) und nicht von Anhang 3 GKV[^14] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^20] (KMV) und nicht von Anhang 3 GKV[^21] erfasst werden.
 - 2 Waffenzielgeräte aller Art, die nicht von Anhang 1 KMV und nicht von den Anhängen 3 und 5 GKV erfasst werden.
 - 3
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
@@ -214,7 +254,6 @@ Anhang 2
 - 9 Militärmesser, Kampfmesser und Bajonette mit einer Klingenlänge von mehr als 10 cm, die nicht von Ziffer 1 Anhang 5 GKV erfasst werden.
 - 10 Ausrüstung, besonders konstruiert für die Herstellung der in dieser Liste aufgeführten Güter.
 - 11 Spezifische Technologie zur Entwicklung, Herstellung oder Verwendung der in dieser Liste aufgeführten Güter.
-- [tab]
 
 Anhang 3
 
@@ -266,15 +305,22 @@ Ausgenommen von den Ziffern 1–3 ist:
 
 [^1]: SR 946.231
 [^2]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
-[^3]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 15. Juni 2021 (AS 2021 283).
-[^4]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 15. Juni 2021 (AS 2021 283).
-[^5]: SR 946.202
-[^6]: SR 514.51
-[^7]: SR 946.202.1
-[^8]: SR 946.202.1 Anhang 2 GKV ist abrufbar unter folgender Internetadresse: www.s e c o . a dmin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^9]: [AS 2006 2759; 2008 4549; 2012 2885]
-[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^11]: [AS 2006 2759; 2008 4549; 2012 2885]
-[^12]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/299 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^13]: SR 514.511
-[^14]: SR 946.202.1 Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.s e co.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^3]: Fassung gemäss Ziff. I 10 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^4]: Eingefügt durch Ziff. I der V vom 19. Mai 2021 (AS 2021 283). Fassung gemäss Ziff. I 10 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^5]: Eingefügt durch Ziff. I 10 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^6]: Eingefügt durch Ziff. I 10 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^7]: Eingefügt durch Ziff. I 10 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^8]: Eingefügt durch Ziff. I 10 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^9]: Eingefügt durch Ziff. I 10 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^10]: SR 946.202
+[^11]: SR 514.51
+[^12]: SR 946.202.1
+[^13]: SR 946.202.1 Anhang 2 GKV ist abrufbar unter folgender Internetadresse: www.s e c o . a dmin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^14]: [AS 2006 2759; 2008 4549; 2012 2885]
+[^15]: Eingefügt durch Ziff. I 10 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^17]: Fassung gemäss Ziff. I 10 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^18]: [AS 2006 2759; 2008 4549; 2012 2885]
+[^19]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/299 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^20]: SR 514.511
+[^21]: SR 946.202.1 Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.s e co.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
