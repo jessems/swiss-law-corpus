@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/335"
 title: "Ordonnance du 28 juin 2023 instituant des mesures concernant la Moldova"
 lang: "fr"
-version: "2025-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20250812/fr/xml/fedlex-data-admin-ch-eli-cc-2023-335-20250812-fr-xml.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20250915/fr/xml/fedlex-data-admin-ch-eli-cc-2023-335-20250915-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures concernant la Moldova
 
-du 28 juin 2023 (État le 12 août 2025)
+du 28 juin 2023 (État le 15 septembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -49,17 +49,34 @@ Sont gelés les avoirs et les ressources économiques qui sont la propriété ou
 
 <sup>4</sup>
 
+Pour autant que les montants crédités soient également bloqués, l’interdiction prévue à l’al. 2 ne s’applique pas au versement sur les comptes bloqués:
+
+- a. d’intérêts ou d’autres rémunérations de ces comptes;
+- b. de paiements dus en vertu de contrats existants;
+- c. de paiements dus en vertu de décisions arbitrales ou de décisions judiciaires ou administratives rendues ou exécutoires en Suisse, dans l’Espace économique européen ou au Royaume-Uni.[^2]
+
+<sup>5</sup> Les avoirs versés par des tiers à des personnes physiques, entreprises ou entités visées à l’al. 1 peuvent être portés au crédit de comptes bloqués, pour autant que les montants crédités sur ces comptes soient également bloqués.[^3]
+
+<sup>6</sup>
+
 Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées pour:
 
+- a. honorer des contrats existants;
+- b.
+  honorer des créances en application:
+  - 1. d’une décision arbitrale existante, ou
+  - 2. d’une décision administrative ou judiciaire rendue ou exécutoire en Suisse, dans un État membre de l’Espace économique européen ou au Royaume-Uni.[^4]
+
+<sup>7</sup>
+
+Il peut, exceptionnellement, autoriser le déblocage de certains avoirs ou ressources économiques gelés ou la mise à disposition de certains avoirs ou ressources économiques en faveur d’une personne physique, entreprise ou entité visée à l’al. 1 pour:
+
 - a. prévenir des cas de rigueur;
-- b. honorer des contrats existants;
-- c. honorer des créances en application d’une mesure ou décision judiciaire, administrative ou arbitrale existante;
-- d. permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires ou d’organisations internationales jouissant d’immunités conformément au droit international, ou
-- e. sauvegarder des intérêts suisses.
+- b. mener des activités humanitaires ou d’autres activités, si ces activités sont nécessaires pour répondre aux besoins essentiels des personnes;
+- c. sauvegarder des intérêts suisses;
+- d. permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires ou d’organisations internationales jouissant d’immunités conformément au droit international.[^5]
 
-<sup>5</sup> Il peut autoriser des dérogations aux interdictions prévues aux al. 1 et 2 pour des transactions financières nécessaires à la réalisation d’activités humanitaires en Moldova.
-
-<sup>6</sup> Il délivre les autorisations prévues aux al. 4 et 5 après avoir consulté les services compétents du Département fédéral des affaires étrangères et du Département fédéral des finances.
+<sup>8</sup> Il délivre les autorisations prévues aux al. 6 et 7 après avoir consulté les services compétents du Département fédéral des affaires étrangères et du Département fédéral des finances.[^6]
 
 ###### Art. 3 Interdiction d’entrée en Suisse et de transit par la Suisse
 
@@ -75,10 +92,14 @@ Le Secrétariat d’État aux migrations (SEM) peut accorder des dérogations:
 
 ###### Art. 4 Interdiction d’honorer certaines créances
 
+<sup>1</sup>
+
 Il est interdit d’honorer les créances qui se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures imposées par la présente ordonnance; cette interdiction s’applique aux créances détenues par:
 
 - a. des personnes physiques, entreprises et entités citées dans l’annexe;
 - b. des personnes physiques, entreprises et entités agissant pour le compte des personnes physiques, entreprises et entités visées à la let. a.
+
+<sup>2</sup> Dans toute procédure visant à faire valoir une créance, la charge de la preuve que la satisfaction de la demande n’est pas interdite par l’al. 1 incombe à la personne physique, entreprise ou entité cherchant à donner effet à cette demande.[^7]
 
 # Section 3 Exécution et dispositions pénales
 
@@ -92,11 +113,15 @@ Il est interdit d’honorer les créances qui se fondent sur un contrat ou une a
 
 <sup>4</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires au gel des ressources économiques, telles que la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé de biens de luxe.
 
-###### Art. 6 Déclaration obligatoire
+###### Art. 6[^8] Déclaration obligatoire
 
-<sup>1</sup> Les personnes et les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils sont soumis au gel des avoirs et des ressources économiques prévu à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.
+<sup>1</sup> Les personnes et les entités qui détiennent ou gèrent des avoirs ou qui ont connaissance d’avoirs ou de ressources économiques dont il faut admettre qu’ils sont soumis au gel prévu à l’art. 2, al. 1, doivent le déclarer sans délai au SECO.
 
-<sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.
+<sup>2</sup> Les établissements financiers qui, conformément à l’al. 1, ont déclaré au SECO les avoirs qu’ils détiennent ou qu’ils gèrent doivent transmettre chaque année au SECO, au plus tard le 15 février, le montant de ces avoirs au 31 décembre de l’année précédente.
+
+<sup>3</sup> Les versements visés à l’art. 2, al. 5, doivent être déclarés sans délai au SECO.
+
+<sup>4</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés, et, pour les versements, le nom de l’émetteur.
 
 ###### Art. 7 Dispositions pénales
 
@@ -120,7 +145,14 @@ Annexe
 
 (art. 2, al. 1, let. a, 3, al. 1, 4, let. a, et 8)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^2]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^9]
 
 [^1]: RS 946.231
-[^2]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/496 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^2]: Nouvelle teneur selon le ch. I 9 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^3]: Nouvelle teneur selon le ch. I 9 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^4]: Nouvelle teneur selon le ch. I 9 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^5]: Introduit par le ch. I 9 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^6]: Introduit par le ch. I 9 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^7]: Introduit par le ch. I 9 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^8]: Nouvelle teneur selon le ch. I 9 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^9]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/496 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
