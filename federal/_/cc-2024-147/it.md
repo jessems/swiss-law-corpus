@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/147"
 title: "Ordinanza del 10 aprile 2024 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni che sostengono Hamas o la Jihad islamica palestinese"
 lang: "it"
-version: "2024-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/147/20240709/it/xml/fedlex-data-admin-ch-eli-cc-2024-147-20240709-it-xml-2.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/147/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2024-147-20250915-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti delle persone e delle organizzazioni che sostengono Hamas o la Jihad islamica palestinese
 
-del 10 aprile 2024 (Stato 9 luglio 2024)
+del 10 aprile 2024 (Stato 15 settembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -56,6 +56,16 @@ Il divieto di cui al capoverso 2 non si applica quando il trasferimento di averi
 - e. organismi pubblici o di imprese e organizzazioni che ricevono un finanziamento dalla Confederazione per svolgere attività umanitarie;
 - f. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi delle organizzazioni di cui alle lettere a–e nella misura in cui agiscono in tale veste.
 
+<sup>3bis</sup>
+
+A condizione che anche gli importi accreditati siano bloccati, il divieto di cui al capoverso 2 non si applica all’accredito su conti bloccati di:
+
+- a. interessi e altri redditi di tali conti;
+- b. pagamenti effettuati in base a contratti esistenti;
+- c. pagamenti effettuati in base a decisioni arbitrali oppure a decisioni giudiziarie o amministrative emanate o eseguibili in Svizzera, nello Spazio economico europeo o nel Regno Unito.[^2]
+
+<sup>3ter</sup> Gli averi trasferiti da terzi a persone fisiche, imprese o organizzazioni di cui al capoverso 1 possono essere accreditati su conti bloccati a condizione che anche gli importi accreditati su questi conti siano bloccati.[^3]
+
 <sup>4</sup>
 
 La Segreteria di Stato dell’economia (SECO) può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati per:
@@ -83,7 +93,7 @@ In via eccezionale può autorizzare la liberazione di determinati averi o risors
 
 <sup>2</sup>
 
-La Segreteria di Stato della migrazione (SEM) e il DFAE possono concedere deroghe nell’ambito delle proprie competenze secondo l’articolo 38 dell’ordinanza del 15 agosto 2018[^2] concernente l’entrata e il rilascio del visto:
+La Segreteria di Stato della migrazione (SEM) e il DFAE possono concedere deroghe nell’ambito delle proprie competenze secondo l’articolo 38 dell’ordinanza del 15 agosto 2018[^4] concernente l’entrata e il rilascio del visto:
 
 - a. per motivi umanitari comprovati;
 - b. per la partecipazione a conferenze internazionali o a dialoghi politici riguardanti la situazione in Vicino Oriente; oppure
@@ -116,7 +126,11 @@ La Segreteria di Stato della migrazione (SEM) e il DFAE possono concedere derogh
 
 <sup>1</sup> Le persone e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di averi o risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 sono tenute a dichiararlo senza indugio alla SECO.
 
-<sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
+<sup>2</sup> Gli istituti finanziari che, conformemente al capoverso 1, hanno dichiarato alla SECO averi da essi detenuti o amministrati, devono comunicare alla SECO entro il 15 febbraio di ogni anno gli importi registrati al 31 dicembre dell’anno precedente.[^5]
+
+<sup>3</sup> Gli accrediti di cui all’articolo 2 capoverso 3ter devono essere dichiarati senza indugio alla SECO.[^6]
+
+<sup>4</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati nonché, per gli accrediti, i nomi degli ordinanti.[^7]
 
 ###### Art. 7 Disposizioni penali
 
@@ -140,8 +154,13 @@ Allegato
 
 (art. 2 cpv. 1 lett. a, 3 cpv. 1, 4 cpv. 1 lett. a nonché 8)
 
-# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^3]
+# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^8]
 
 [^1]: RS 946.231
-[^2]: RS 142.204
-[^3]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/346 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^2]: Introdotto dalla cifra I n. 2 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^3]: Introdotto dalla cifra I n. 2 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^4]: RS 142.204
+[^5]: Nuovo testo giusta la cifra I n. 2 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^6]: Introdotto dalla cifra I n. 2 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^7]: Introdotto dalla cifra I n. 2 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^8]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/346 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
