@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2025-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20250620/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20250620-de-xml.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20250915/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20250915-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Syrien
 
-vom 8. Juni 2012 (Stand am 20. Juni 2025)
+vom 8. Juni 2012 (Stand am 15. September 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -137,7 +137,7 @@ Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder die 
 - a. zur Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung in Syrien durch öffentliche Stellen oder durch Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung Beiträge des Bundes erhalten; oder
 - b. zur Ausübung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes.[^17]
 
-<sup>2ter</sup> Das SECO kann Ausnahmen von den Verboten nach Absatz 2 bewilligen, um die Durchführung humanitärer Aktivitäten oder die Unterstützung der Zivilbevölkerung in Syrien zu ermöglichen.[^18]
+<sup>2ter</sup> …[^18]
 
 <sup>2quater</sup>
 
@@ -151,23 +151,42 @@ Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder die 
 
 <sup>3</sup>
 
-Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+Sofern die gutgeschriebenen Beträge ebenfalls gesperrt werden, gilt das Verbot nach Absatz 2 nicht für die Gutschrift auf gesperrte Konten von:
+
+- a. Zinsen und sonstigen Erträgen dieser Konten;
+- b. Zahlungen aufgrund von bestehenden Verträgen;
+- c. Zahlungen aufgrund von schiedsgerichtlichen Entscheidungen oder von in der Schweiz, dem Europäischen Wirtschaftsraum oder dem Vereinigten Königreich ergangenen oder darin vollstreckbaren gerichtlichen oder behördlichen Entscheidungen.[^20]
+
+<sup>4</sup> Gelder, die von Dritten an natürliche Personen, Unternehmen oder Organisationen nach Absatz 1 überwiesen werden, dürfen gesperrten Konten gutgeschrieben werden, sofern die auf diesen Konten gutgeschriebenen Beträge ebenfalls gesperrt werden.[^21]
+
+<sup>5</sup>
+
+Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte und die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+
+- a. Erfüllung bestehender Verträge;
+- b.
+  Erfüllung von Forderungen, die Gegenstand sind:
+  - 1. einer bestehenden Entscheidung eines Schiedsgerichts, oder
+  - 2. einer Entscheidung einer Verwaltungsstelle oder eines Gerichts, die in der Schweiz, in einem Mitgliedstaat des Europäischen Wirtschaftsraums oder im Vereinigten Königreich ergangen oder vollstreckbar ist;
+- c. Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.[^22]
+
+<sup>6</sup>
+
+Es kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen oder das Zurverfügungstellen bestimmter Gelder oder wirtschaftlicher Ressourcen an eine natürliche Person, ein Unternehmen oder eine Organisation nach Absatz 1 ausnahmsweise bewilligen zur:
 
 - a. Vermeidung von Härtefällen;
-- b. Erfüllung bestehender Verträge;
-- c. Erfüllung von Forderungen, die Gegenstand einer bestehenden Entscheidung eines Gerichts, einer Verwaltungsstelle oder eines Schiedsgerichts sind; oder
-- d. Wahrung schweizerischer Interessen;
-- e.[^20]
-  finanziellen Unterstützung syrischer Staatsbürger, die nicht in Anhang 7 aufgeführt sind und die in der Schweiz:
+- b. Wahrung schweizerischer Interessen;
+- c.
+  finanziellen Unterstützung syrischer Staatsbürgerinnen und Staatsbürger, die nicht in Anhang 7 aufgeführt sind und die in der Schweiz:
   - 1. eine allgemeine oder berufliche Ausbildung durchlaufen, oder
   - 2. in der akademischen Forschung tätig sind;
-- f.[^21] Verwendung für humanitäre Zwecke;
-- g.[^22] Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
-- h.[^23] Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.
+- d. Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
+- e. Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen;
+- f. Verwendung für humanitäre Zwecke, einschliesslich der Durchführung humanitärer Aktivitäten und der Unterstützung der Zivilbevölkerung in Syrien.[^23]
 
-<sup>4</sup> Es kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen, die sich im Eigentum der in Anhang 7 unter den Nummern SSID 200-12560 und 200-12565 genannten Organisationen befinden, oder die Bereitstellung bestimmter Gelder oder wirtschaftlicher Ressourcen für diese Organisationen ausnahmsweise bewilligen, wenn es festgestellt hat, dass diese Gelder oder Ressourcen erforderlich sind für die Zusammenarbeit zwischen diesen Organisationen und einer öffentlichen Schweizer Organisation oder Einrichtung in den Bereichen Wiederaufbau, Kapazitätsaufbau, Terrorismusbekämpfung oder Migration.[^24]
+<sup>7</sup> Es kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen, die sich im Eigentum der in Anhang 7 unter den Nummern SSID 200-12560 und 200-12565 genannten Organisationen befinden, oder die Bereitstellung bestimmter Gelder oder wirtschaftlicher Ressourcen für diese Organisationen ausnahmsweise bewilligen, wenn es festgestellt hat, dass diese Gelder oder Ressourcen erforderlich sind für die Zusammenarbeit zwischen diesen Organisationen und einer öffentlichen Schweizer Organisation oder Einrichtung in den Bereichen Wiederaufbau, Kapazitätsaufbau, Terrorismusbekämpfung oder Migration.[^24]
 
-<sup>5</sup> Es bewilligt Ausnahmen nach den Absätzen 2<sup>ter</sup>, 3 und 4 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements.[^25]
+<sup>8</sup> Es bewilligt Ausnahmen nach den Absätzen 5–7 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements.[^25]
 
 ###### Art. 11 und 12[^26]
 
@@ -185,6 +204,8 @@ Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermög
 
 ###### Art. 16[^32] Verbot der Erfüllung bestimmter Forderungen
 
+<sup>1</sup>
+
 Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung direkt oder indirekt verhindert oder beeinträchtigt wurde; dieses Verbot gilt für Forderungen:
 
 - a. der Regierung Syriens;
@@ -192,13 +213,15 @@ Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein G
 - c. von natürlichen Personen, Unternehmen und Organisationen in Syrien;
 - d. von natürlichen Personen, Unternehmen und Organisationen, die im Auftrag oder zugunsten der syrischen Regierung oder von unter den Buchstaben b und c erwähnten Personen, Unternehmen und Organisationen handeln.
 
+<sup>2</sup> In Verfahren zur Durchsetzung einer Forderung trägt die natürliche Person, das Unternehmen oder die Organisation, die den Anspruch geltend macht, die Beweislast dafür, dass die Erfüllung des Anspruchs nicht nach Absatz 1 verboten ist.[^34]
+
 ###### Art. 17 Ein- und Durchreiseverbot
 
 <sup>1</sup> Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in Anhang 7 aufgeführten natürlichen Personen verboten.
 
 <sup>2</sup>
 
-Das Staatssekretariat für Migration (SEM)[^34] kann Ausnahmen gewähren:
+Das Staatssekretariat für Migration (SEM)[^35] kann Ausnahmen gewähren:
 
 - a. aus erwiesenen humanitären Gründen;
 - b. zwecks Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend Syrien; oder
@@ -206,7 +229,7 @@ Das Staatssekretariat für Migration (SEM)[^34] kann Ausnahmen gewähren:
 
 # 5. Abschnitt: Vollzug und Strafbestimmungen
 
-###### Art. 18[^35] Kontrolle und Vollzug
+###### Art. 18[^36] Kontrolle und Vollzug
 
 <sup>1</sup> Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 2–9, 10–14 und 16.
 
@@ -216,33 +239,37 @@ Das Staatssekretariat für Migration (SEM)[^34] kann Ausnahmen gewähren:
 
 <sup>4</sup> Das Bundesamt für Kultur überwacht den Vollzug der Zwangsmassnahmen nach Artikel 9*a*.
 
-<sup>5</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^36].
+<sup>5</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^37].
 
 <sup>6</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
-###### Art. 19 Meldepflichten
+###### Art. 19[^38] Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 10 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.[^37]
+<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von Geldern oder wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 10 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 
-<sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Angaben zur Art und zum Wert der betreffenden Gelder und wirtschaftlichen Ressourcen enthalten.
+<sup>2</sup> Finanzinstitute, die dem SECO gemäss Absatz 1 von ihnen gehaltene oder verwaltete Gelder gemeldet haben, müssen dem SECO jährlich bis zum 15. Februar die Beträge per 31. Dezember des Vorjahres übermitteln.
+
+<sup>3</sup> Gutschriften nach Artikel 10 Absatz 4 müssen dem SECO unverzüglich gemeldet werden.
+
+<sup>4</sup> Die Meldungen müssen die Namen der Begünstigten, Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen sowie bei Gutschriften die Namen der Aussteller enthalten.
 
 ###### Art. 20 Strafbestimmungen
 
-<sup>1</sup> Wer gegen Artikel 2, 2*a*, 6, 9*a*, 10, 16 oder 17 verstösst, wird nach Artikel 9 EmbG bestraft.[^38]
+<sup>1</sup> Wer gegen Artikel 2, 2*a*, 6, 9*a*, 10, 16 oder 17 verstösst, wird nach Artikel 9 EmbG bestraft.[^39]
 
 <sup>2</sup> Wer gegen Artikel 19 verstösst, wird nach Artikel 10 EmbG bestraft.
 
 <sup>3</sup> Verstösse nach den Absätzen 1 und 2 werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 6. Abschnitt: Veröffentlichung und Schlussbestimmungen[^39]
+# 6. Abschnitt: Veröffentlichung und Schlussbestimmungen[^40]
 
-###### Art. 20a[^40] Veröffentlichung
+###### Art. 20a[^41] Veröffentlichung
 
 Der Inhalt von Anhang 7 wird in der Amtlichen Sammlung des Bundesrechts (AS) und in der Systematischen Sammlung des Bundesrechts (SR) nur durch Verweis veröffentlicht.
 
 ###### Art. 21 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Mai 2011[^41] über Massnahmen gegenüber Syrien wird aufgehoben.
+Die Verordnung vom 18. Mai 2011[^42] über Massnahmen gegenüber Syrien wird aufgehoben.
 
 ###### Art. 22 Inkrafttreten
 
@@ -254,7 +281,7 @@ Anhang 1
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^42] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^43] (GKV)[^44] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^43] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^44] (GKV)[^45] erfasst werden.
 - 2
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
   - 2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
@@ -398,9 +425,9 @@ Anhang 6
 
 Anhang 7
 
-(Art. 10 Abs. 1 und 3 Bst. e, 16 Bst. b sowie 17 Abs. 1)
+(Art. 10 Abs. 1, 6 Bst. c und 7 sowie Art. 17 Abs. 1)
 
-# Natürliche Personen, Unternehmen und Organisationen, gegen die sich die Finanzsanktionen nach Artikel 10 Absatz 1 richten, sowie natürliche Personen mit Ein- und Durchreiseverbot<sup>[^45]</sup>
+# Natürliche Personen, Unternehmen und Organisationen, gegen die sich die Finanzsanktionen nach Artikel 10 Absatz 1 richten, sowie natürliche Personen mit Ein- und Durchreiseverbot<sup>[^46]</sup>
 
 Anhang 7a
 
@@ -469,14 +496,14 @@ Anhang 10
 [^15]: Eingefügt durch Ziff. I der V vom 7. März 2025 (AS 2025 156). Aufgehoben durch Ziff. I der V vom 20. Juni 2025, mit Wirkung seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
 [^16]: Fassung gemäss Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
 [^17]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019 (AS 2019 3429). Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
-[^18]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
+[^18]: Eingefügt durch Ziff. I der V vom 3. März 2023 (AS 2023 109). Aufgehoben durch Ziff. I 12 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, mit Wirkung seit 15. Sept. 2025 (AS 2025 528).
 [^19]: Eingefügt durch Ziff. I der V vom 10. März 2023, in Kraft vom 10. März 2023 um 18.00 Uhr bis zum 11. Sept. 2023, verlängert bis zum 11. März 2024 und verlängert bis zum 12. Sept. 2024 (AS 2023 118, 476; 2024 88), ab 13. Sept. 2024 unbefristet in Kraft (AS 2024 483).
-[^20]: Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
-[^21]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^22]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^23]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^24]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
-[^25]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^20]: Fassung gemäss Ziff. I 12 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^21]: Fassung gemäss Ziff. I 12 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^22]: Fassung gemäss Ziff. I 12 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^23]: Eingefügt durch Ziff. I 12 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^24]: Eingefügt durch Ziff. I 12 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^25]: Eingefügt durch Ziff. I 12 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
 [^26]: Aufgehoben durch Ziff. I der V vom 20. Juni 2025, mit Wirkung seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
 [^27]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014 (AS 2015 45). Aufgehoben durch Ziff. I der V vom 20. Juni 2025, mit Wirkung seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
 [^28]: Aufgehoben durch Ziff. I der V vom 20. Juni 2025, mit Wirkung seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
@@ -485,15 +512,16 @@ Anhang 10
 [^31]: Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
 [^32]: Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015 (AS 2015 639).
 [^33]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
-[^34]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^35]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^36]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^37]: Die Berichtigung vom 15. März 2024 betrifft nur den italienischen Text (AS 2024 107).
-[^38]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
-[^39]: Fassung gemäss Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^40]: Eingefügt durch Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
-[^41]: [AS 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
-[^42]: SR 514.511
-[^43]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^44]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
-[^45]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/410 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^34]: Eingefügt durch Ziff. I 12 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^35]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^36]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^37]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^38]: Fassung gemäss Ziff. I 12 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^39]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^40]: Fassung gemäss Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^41]: Eingefügt durch Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 20. Juni 2025 um 18.00 Uhr (AS 2025 410).
+[^42]: [AS 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
+[^43]: SR 514.511
+[^44]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^45]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
+[^46]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/410 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
