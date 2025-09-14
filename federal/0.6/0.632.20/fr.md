@@ -4,8 +4,8 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Accord du 15 avril 1994 instituant l'Organisation mondiale du commerce (avec annexes)"
 lang: "fr"
-version: "2022-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20220324/fr/xml/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20220324-fr-xml-11.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20250915/fr/xml/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20250915-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 1<sup>er</sup> juin 1995
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 1995
 
-(État le 24 mars 2022)
+(État le 15 septembre 2025)
 
 Les Parties au présent accord,
 
@@ -270,6 +270,8 @@ Accord sur les règles d’origine
 Accord sur les procédures de licences d’importation
 
 Accord sur les subventions et les mesures compensatoires
+
+Accord sur les subventions à la pêche
 
 Accord sur les sauvegardes
 
@@ -5590,6 +5592,117 @@ Les pays en développement Membres qui ne sont pas soumis aux dispositions du pa
 - a) Pays les moins avancés désignés comme tels par l’Organisation des Nations Unies qui sont Membres de l’OMC.
 - b) Chacun des pays en développement ci-après qui sont Membres de l’OMC sera soumis aux dispositions qui sont applicables aux autres pays en développement Membres conformément au par. 2 b) de l’art. 27 lorsque le PNB par habitant y aura atteint 1000 dollars par an[^202]: Bolivie, Cameroun, Congo, Côte d’Ivoire, Egypte, Ghana, Guatemala, Guyana, Inde, Indonésie, Kenya, Maroc, Nicaragua, Nigéria, Pakistan, Philippines, République dominicaine, Sénégal, Sri Lanka et Zimbabwe.
 
+Annexe 1A.13
+
+bis
+
+# Accord sur les subventions à la pêche
+
+Conclu à Genève le 17 juin 2022<br>Instrument de ratification déposé par la Suisse le 20 janvier 2023<br>Entré en vigueur pour la Suisse le 15 septembre 2025
+
+## Article premierChamp d’application
+
+Le présent accord s’applique aux subventions, au sens de l’article 1.1 de l’Accord sur les subventions et les mesures compensatoires (Accord SMC), qui sont spécifiques au sens de l’article 2 dudit accord, à la pêche de capture marine et aux activités liées à la pêche en mer.[^203]<sup>,</sup>[^204]<sup>,</sup>[^205]
+
+Champ d’application le 28 octobre 2026
+
+| États parties | Ratification |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Afrique du Sud | 1<sup>er</sup> mars | 2024 | 15 septembre | 2025 |
+| Albanie | 23 octobre | 2023 | 15 septembre | 2025 |
+| Antigua-et-Barbuda | 3 avril | 2025 | 15 septembre | 2025 |
+| Arabie Saoudite | 26 février | 2024 | 15 septembre | 2025 |
+| Argentine | 22 juillet | 2025 | 15 septembre | 2025 |
+| Australie | 23 octobre | 2023 | 15 septembre | 2025 |
+| Bahreïn | 28 avril | 2025 | 15 septembre | 2025 |
+| Barbade | 14 février | 2024 | 15 septembre | 2025 |
+| Belize | 16 juin | 2023 | 15 septembre | 2025 |
+| Botswana | 16 juin | 2023 | 15 septembre | 2025 |
+| Brunéi | 26 février | 2024 | 15 septembre | 2025 |
+| Brésil | 15 septembre | 2025 | 15 septembre | 2025 |
+| Burkina Faso | 16 octobre | 2024 | 15 septembre | 2025 |
+| Bénin | 19 juillet | 2024 | 15 septembre | 2025 |
+| Cambodge | 6 mai | 2024 | 15 septembre | 2025 |
+| Cameroun | 16 décembre | 2024 | 15 septembre | 2025 |
+| Canada | 2 mai | 2023 | 15 septembre | 2025 |
+| Cap-Vert | 26 janvier | 2024 | 15 septembre | 2025 |
+| Chili | 12 décembre | 2023 | 15 septembre | 2025 |
+| Chine | 27 juin | 2023 | 15 septembre | 2025 |
+| Hong Kong | 21 août | 2023 | 15 septembre | 2025 |
+| Macao | 19 octobre | 2023 | 15 septembre | 2025 |
+| Colombie | 19 mars | 2025 | 15 septembre | 2025 |
+| Comores | 21 août | 2024 | 15 septembre | 2025 |
+| Congo (Kinshasa) | 11 juillet | 2024 | 15 septembre | 2025 |
+| Corée (Sud) | 23 octobre | 2023 | 15 septembre | 2025 |
+| Costa Rica | 15 novembre | 2024 | 15 septembre | 2025 |
+| Cuba | 23 octobre | 2023 | 15 septembre | 2025 |
+| Côte d’Ivoire | 23 octobre | 2023 | 15 septembre | 2025 |
+| Dominique | 14 février | 2024 | 15 septembre | 2025 |
+| Émirats arabes unis | 16 mai | 2023 | 15 septembre | 2025 |
+| Équateur | 9 octobre | 2024 | 15 septembre | 2025 |
+| États-Unis | 11 avril | 2023 | 15 septembre | 2025 |
+| Fidji | 24 octobre | 2023 | 15 septembre | 2025 |
+| Gabon | 12 juillet | 2023 | 15 septembre | 2025 |
+| Gambie | 13 décembre | 2023 | 15 septembre | 2025 |
+| Ghana | 2 juillet | 2025 | 15 septembre | 2025 |
+| Guatemala | 10 mars | 2025 | 15 septembre | 2025 |
+| Géorgie | 19 mai | 2025 | 15 septembre | 2025 |
+| Haïti | 21 février | 2024 | 15 septembre | 2025 |
+| Islande | 10 mai | 2023 | 15 septembre | 2025 |
+| Israël | 22 janvier | 2025 | 15 septembre | 2025 |
+| Japon | 3 juillet | 2023 | 15 septembre | 2025 |
+| Jordanie | 23 juillet | 2024 | 15 septembre | 2025 |
+| Kazakhstan | 1<sup>er</sup> juillet | 2024 | 15 septembre | 2025 |
+| Kenya | 15 septembre | 2025 | 15 septembre | 2025 |
+| Koweït | 22 octobre | 2024 | 15 septembre | 2025 |
+| Laos | 13 mai | 2024 | 15 septembre | 2025 |
+| Lesotho | 20 mai | 2025 | 15 septembre | 2025 |
+| Macédoine du Nord | 28 février | 2025 | 15 septembre | 2025 |
+| Malaisie | 26 février | 2024 | 15 septembre | 2025 |
+| Malawi | 28 mai | 2025 | 15 septembre | 2025 |
+| Mali | 8 octobre | 2025 | 8 octobre | 2025 |
+| Maurice | 13 mai | 2024 | 15 septembre | 2025 |
+| Mauritanie | 10 novembre | 2025 | 10 novembre | 2025 |
+| Moldova | 8 avril | 2025 | 15 septembre | 2025 |
+| Monténégro | 14 juin | 2024 | 15 septembre | 2025 |
+| Nicaragua | 2 juin | 2025 | 15 septembre | 2025 |
+| Nigéria | 12 juin | 2023 | 15 septembre | 2025 |
+| Norvège | 26 février | 2024 | 15 septembre | 2025 |
+| Nouvelle-Zélande <sup>a</sup> | 6 septembre | 2023 | 15 septembre | 2025 |
+| Népal | 18 août | 2025 | 15 septembre | 2025 |
+| Oman | 8 octobre | 2025 | 8 octobre | 2025 |
+| Pakistan | 20 mars | 2025 | 15 septembre | 2025 |
+| Panama | 12 juin | 2025 | 15 septembre | 2025 |
+| Philippines | 27 février | 2024 | 15 septembre | 2025 |
+| Pérou* | 19 juillet | 2023 | 15 septembre | 2025 |
+| Qatar | 22 mai | 2024 | 15 septembre | 2025 |
+| Royaume-Uni | 13 décembre | 2023 | 15 septembre | 2025 |
+| Guernesey | 13 décembre | 2023 | 15 septembre | 2025 |
+| Jersey | 13 décembre | 2023 | 15 septembre | 2025 |
+| Île de Man | 13 décembre | 2023 | 15 septembre | 2025 |
+| Russie | 18 mars | 2024 | 15 septembre | 2025 |
+| Rwanda | 26 février | 2024 | 15 septembre | 2025 |
+| Saint-Kitts-et-Nevis | 7 novembre | 2025 | 7 novembre | 2025 |
+| Sainte-Lucie | 23 octobre | 2023 | 15 septembre | 2025 |
+| Seychelles | 10 mars | 2023 | 15 septembre | 2025 |
+| Sierra Leone | 19 juillet | 2024 | 15 septembre | 2025 |
+| Singapour | 10 février | 2023 | 15 septembre | 2025 |
+| Sri Lanka | 6 août | 2025 | 15 septembre | 2025 |
+| Suisse | 20 janvier | 2023 | 15 septembre | 2025 |
+| Sénégal | 14 février | 2024 | 15 septembre | 2025 |
+| Taipei chinois (Taïwan) | 18 février | 2025 | 15 septembre | 2025 |
+| Tchad | 26 février | 2024 | 15 septembre | 2025 |
+| Timor-Leste | 30 août | 2024 | 15 septembre | 2025 |
+| Togo | 26 février | 2024 | 15 septembre | 2025 |
+| Tonga | 15 septembre | 2025 | 15 septembre | 2025 |
+| Turquie | 26 février | 2024 | 15 septembre | 2025 |
+| Ukraine | 17 août | 2023 | 15 septembre | 2025 |
+| Union européenne (UE) | 7 juin | 2023 | 15 septembre | 2025 |
+| Uruguay | 14 février | 2024 | 15 septembre | 2025 |
+| Vietnam | 15 septembre | 2025 | 15 septembre | 2025 |
+| Zambie | 14 juillet | 2025 | 15 septembre | 2025 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale du commerce (OMC) sous www.wto.org/english/res_e/ <br>booksp_e/sli_e/12AFS.pdf ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le présent Accord ne s’applique pas à Tokelau. |  |  |  |  |
+
 Annexe 1A.14
 
 # Accord<br>sur les sauvegardes
@@ -5618,7 +5731,7 @@ Annexe 1A.15
 
 Conclu à Genève le 27 novembre 2014
 
-Approuvé par l’Assemblée fédérale le 20 mars 2015[^203]
+Approuvé par l’Assemblée fédérale le 20 mars 2015[^206]
 
 Instrument de ratification déposé par la Suisse le 2 septembre 2015
 
@@ -5640,9 +5753,7 @@ reconnaissant la nécessité d’une coopération effective entre les Membres su
 
 conviennent de ce qui suit:
 
-Annexe 1
-
-Modèle de notification au titre du par. 1 de l’art. 22
+## Annexe 1<br>Modèle de notification au titre du par. 1 de l’art. 22
 
 Membre donateur:
 
@@ -5653,7 +5764,7 @@ Période couverte par la notification:
 
 Champ d’application le 8 mars 2017
 
-| États parties | Ratification |  | Entrée en vigueur[^204] |  |
+| États parties | Ratification |  | Entrée en vigueur[^207] |  |
 |---|---|---|---|---|
 | Afghanistan | 29 juillet | 2016 |  |  |
 | Albanie | 10 mai | 2016 |  |  |
@@ -5828,7 +5939,7 @@ Annexe sur les télécommunications
 
 Annexe sur les négociations sur les télécommunications de base.
 
-## Accord général sur le commerce des services[^205]
+## Accord général sur le commerce des services[^208]
 
 Les Membres,
 
@@ -5873,7 +5984,7 @@ conviennent de ce qui suit:
 
 #### Liste d’exemptions des obligations énoncées à l’art. II
 
-[Les listes convenues des exemptions au titre du par. 2 de l’art. II seront annexées ici dans la version sur papier de traité de l’Accord sur l’OMC[^206].]
+[Les listes convenues des exemptions au titre du par. 2 de l’art. II seront annexées ici dans la version sur papier de traité de l’Accord sur l’OMC[^209].]
 
 ### Annexe<br>sur le mouvement des personnes physiques fournissant des services relevant de l’accord
 
@@ -5883,9 +5994,9 @@ conviennent de ce qui suit:
 
 3. Conformément aux Parties III et IV de l’Accord, les Membres pourront négocier des engagements spécifiques s’appliquant au mouvement de toutes les catégories de personnes physiques fournissant des services relevant de l’Accord. Les personnes physiques visées par un engagement spécifique seront autorisées à fournir le service conformément aux modalités de cet engagement.
 
-4. L’Accord n’empêchera pas un Membre d’appliquer des mesures pour réglementer l’admission ou le séjour temporaire de personnes physiques sur son territoire, y compris les mesures nécessaires pour protéger l’intégrité de ses frontières et assurer le passage ordonné de ses frontières par les personnes physiques, à condition que ces mesures ne soient pas appliquées de manière à annuler ou à compromettre les avantages découlant pour tout Membre des modalités d’un engagement spécifique.[^207]
+4. L’Accord n’empêchera pas un Membre d’appliquer des mesures pour réglementer l’admission ou le séjour temporaire de personnes physiques sur son territoire, y compris les mesures nécessaires pour protéger l’intégrité de ses frontières et assurer le passage ordonné de ses frontières par les personnes physiques, à condition que ces mesures ne soient pas appliquées de manière à annuler ou à compromettre les avantages découlant pour tout Membre des modalités d’un engagement spécifique.[^210]
 
-#### Troisième Protocole<br>concernant l’Annexe sur le mouvement des personnes physiques fournissant des services relevant de l’Accord général sur le commerce des services[^208]
+#### Troisième Protocole<br>concernant l’Annexe sur le mouvement des personnes physiques fournissant des services relevant de l’Accord général sur le commerce des services[^211]
 
 Conclu à Genève le 6 octobre 1995
 
@@ -5893,7 +6004,7 @@ Entré en vigueur pour la Suisse le 29 décembre 1996
 
 Texte original
 
-*Les Membres de l’Organisation mondiale du commerce* dont les Listes d’engagements spécifiques annexées à l’Accord général sur le commerce des services qui concerne le mouvement des personnes physiques sont annexées au présent protocole[^209],
+*Les Membres de l’Organisation mondiale du commerce* dont les Listes d’engagements spécifiques annexées à l’Accord général sur le commerce des services qui concerne le mouvement des personnes physiques sont annexées au présent protocole[^212],
 
 ayant mené des négociations conformément aux dispositions de la Décision ministérielle sur les négociations sur le mouvement des personnes physiques adoptée à Marrakech le 15 avril 1994,
 
@@ -6014,7 +6125,7 @@ Aux fins de la présente annexe:
 
 3. Le Conseil du commerce des services établira toutes procédures nécessaires à l’application des par. 1 et 2.
 
-#### Deuxième Protocole<br>concernant la Seconde Annexe sur les services financiers de l’Accord général sur le commerce des services[^210]
+#### Deuxième Protocole<br>concernant la Seconde Annexe sur les services financiers de l’Accord général sur le commerce des services[^213]
 
 Conclu à Genève le 6 octobre 1995
 
@@ -6022,7 +6133,7 @@ Entré en vigueur pour la Suisse le 1<sup>er</sup> septembre 1996
 
 *Texte original*
 
-*Les Membres de l’Organisation mondiale du commerce* (ci-après dénommée l’«OMC») dont les Listes d’engagements spécifiques et les Listes d’exemptions des obligations énoncées à l’article II de l’Accord général sur le commerce des services concernant les services financiers sont annexées au présent protocole[^211] (ci-après dénommés les «Membres concernés»),
+*Les Membres de l’Organisation mondiale du commerce* (ci-après dénommée l’«OMC») dont les Listes d’engagements spécifiques et les Listes d’exemptions des obligations énoncées à l’article II de l’Accord général sur le commerce des services concernant les services financiers sont annexées au présent protocole[^214] (ci-après dénommés les «Membres concernés»),
 
 ayant procédé à des négociations conformément aux dispositions de la Décision ministérielle sur les services financiers adoptée à Marrakech le 15 avril 1994,
 
@@ -6057,7 +6168,7 @@ Reconnaissant les spécificités du secteur des services de télécommunication 
 
 #### 2. Portée
 
-- a) La présente annexe s’appliquera à toutes les mesures d’un Membre qui affectent l’accès et le recours aux réseaux et services publics de transport des télécommunications.[^212]
+- a) La présente annexe s’appliquera à toutes les mesures d’un Membre qui affectent l’accès et le recours aux réseaux et services publics de transport des télécommunications.[^215]
 - b) La présente annexe ne s’appliquera pas aux mesures affectant la distribution par câble et la diffusion de programmes radiophoniques ou télévisuels.
 - c)
   Aucune disposition de la présente annexe ne sera interprétée:
@@ -6080,7 +6191,7 @@ Dans l’application de l’art. III de l’Accord, chaque Membre fera en sorte 
 
 #### 5. Accès et recours aux réseaux et services publics de transport des télécommunications
 
-- a) Chaque Membre fera en sorte que tout fournisseur de services de tout autre Membre se voie accorder l’accès aux réseaux et services publics de transport des télécommunications et l’usage de ces réseaux et services suivant des modalités et à des conditions raisonnables et non discriminatoires, pour assurer la fourniture d’un service repris dans sa Liste. Cette obligation sera mise en œuvre, entre autres, par l’application des par. b) à f).[^213]
+- a) Chaque Membre fera en sorte que tout fournisseur de services de tout autre Membre se voie accorder l’accès aux réseaux et services publics de transport des télécommunications et l’usage de ces réseaux et services suivant des modalités et à des conditions raisonnables et non discriminatoires, pour assurer la fourniture d’un service repris dans sa Liste. Cette obligation sera mise en œuvre, entre autres, par l’application des par. b) à f).[^216]
 - b)
   Chaque Membre fera en sorte que les fournisseurs de services de tout autre Membre aient accès à tout réseau ou service public de transport des télécommunications offert à l’intérieur ou au-delà de la frontière dudit Membre, y compris les circuits loués privés, et en aient l’usage et, à cette fin, il fera en sorte, sous réserve des par. e) et f), que ces fournisseurs soient autorisés à:
   - i) acheter ou louer et raccorder les équipements terminaux ou autres qui sont reliés au réseau et nécessaires pour que le fournisseur fournisse ses services;
@@ -6124,7 +6235,7 @@ Dans l’application de l’art. III de l’Accord, chaque Membre fera en sorte 
 
 2. Le par. 1 ne s’appliquera à aucun engagement spécifique concernant les télécommunications de base qui est inscrit dans la Liste d’un Membre.
 
-#### Quatrième Protocole<br>concernant l’Annexe sur les négociations sur les télécommunications de base de l’Accord général sur le commerce des services[^214]
+#### Quatrième Protocole<br>concernant l’Annexe sur les négociations sur les télécommunications de base de l’Accord général sur le commerce des services[^217]
 
 Conclu à Genève le 15 avril 1997
 
@@ -6132,7 +6243,7 @@ Entré en vigueur pour la Suisse le 5 février 1998
 
 *Texte original*
 
-*Les Membres de l’Organisation mondiale du commerce* (ci‑après dénommée l’«OMC») dont les Listes d’engagements spécifiques et les Listes d’exemptions des obligations énoncées à l’art. II de l’Accord général sur le commerce des services concernant les télécommunications de base sont annexées au présent protocole[^215] (ci-après dénommés les «Membres concernés»),
+*Les Membres de l’Organisation mondiale du commerce* (ci‑après dénommée l’«OMC») dont les Listes d’engagements spécifiques et les Listes d’exemptions des obligations énoncées à l’art. II de l’Accord général sur le commerce des services concernant les télécommunications de base sont annexées au présent protocole[^218] (ci-après dénommés les «Membres concernés»),
 
 ayant mené des négociations conformément aux dispositions de la Décision ministérielle sur les négociations sur les télécommunications de base adoptée à Marrakech le 15 avril 1994,
 
@@ -6209,7 +6320,7 @@ conviennent de ce qui suit:
 
 <sup>2.</sup> Aux fins du présent accord, l’expression «propriété intellectuelle» désigne tous les secteurs de la propriété intellectuelle qui font l’objet des sections 1 à 7 de la Partie II.
 
-<sup>3.</sup> Les Membres accorderont le traitement prévu dans le présent accord aux ressortissants des autres Membres.[^216] Pour ce qui est du droit de propriété intellectuelle pertinent, les ressortissants des autres Membres s’entendront des personnes physiques ou morales qui rempliraient les critères requis pour bénéficier d’une protection prévus dans la Convention de Paris (1967), la Convention de Berne (1971), la Convention de Rome et le Traité sur la propriété intellectuelle en matière de circuits intégrés, si tous les Membres de l’OMC étaient membres de ces conventions.[^217] Tout Membre qui se prévaudra des possibilités offertes par le par. 3 de l’art. 5 ou le par. 2 de l’art. 6 de la Convention de Rome présentera une notification, comme il est prévu dans ces dispositions, au Conseil des aspects des droits de propriété intellectuelle qui touchent au commerce (ci-après dénommé le «Conseil des ADPIC»).
+<sup>3.</sup> Les Membres accorderont le traitement prévu dans le présent accord aux ressortissants des autres Membres.[^219] Pour ce qui est du droit de propriété intellectuelle pertinent, les ressortissants des autres Membres s’entendront des personnes physiques ou morales qui rempliraient les critères requis pour bénéficier d’une protection prévus dans la Convention de Paris (1967), la Convention de Berne (1971), la Convention de Rome et le Traité sur la propriété intellectuelle en matière de circuits intégrés, si tous les Membres de l’OMC étaient membres de ces conventions.[^220] Tout Membre qui se prévaudra des possibilités offertes par le par. 3 de l’art. 5 ou le par. 2 de l’art. 6 de la Convention de Rome présentera une notification, comme il est prévu dans ces dispositions, au Conseil des aspects des droits de propriété intellectuelle qui touchent au commerce (ci-après dénommé le «Conseil des ADPIC»).
 
 ###### Art. 2 Conventions relatives à la propriété intellectuelle
 
@@ -6219,7 +6330,7 @@ conviennent de ce qui suit:
 
 ###### Art. 3 Traitement national
 
-<sup>1.</sup> Chaque Membre accordera aux ressortissants des autres Membres un traitement non moins favorable que celui qu’il accorde à ses propres ressortissants en ce qui concerne la protection[^218] de la propriété intellectuelle, sous réserve des exceptions déjà prévues dans, respectivement, la Convention de Paris (1967), la Convention de Berne (1971), la Convention de Rome ou le Traité sur la propriété intellectuelle en matière de circuits intégrés. En ce qui concerne les artistes interprètes ou exécutants, les producteurs de phonogrammes et les organismes de radiodiffusion, cette obligation ne s’applique que pour ce qui est des droits visés par le présent accord. Tout Membre qui se prévaudra des possibilités offertes par l’article 6 de la Convention de Berne (1971) ou par le paragraphe 1 b) de l’article 16 de la Convention de Rome présentera une notification au Conseil des ADPIC, comme il est prévu dans ces dispositions.
+<sup>1.</sup> Chaque Membre accordera aux ressortissants des autres Membres un traitement non moins favorable que celui qu’il accorde à ses propres ressortissants en ce qui concerne la protection[^221] de la propriété intellectuelle, sous réserve des exceptions déjà prévues dans, respectivement, la Convention de Paris (1967), la Convention de Berne (1971), la Convention de Rome ou le Traité sur la propriété intellectuelle en matière de circuits intégrés. En ce qui concerne les artistes interprètes ou exécutants, les producteurs de phonogrammes et les organismes de radiodiffusion, cette obligation ne s’applique que pour ce qui est des droits visés par le présent accord. Tout Membre qui se prévaudra des possibilités offertes par l’article 6 de la Convention de Berne (1971) ou par le paragraphe 1 b) de l’article 16 de la Convention de Rome présentera une notification au Conseil des ADPIC, comme il est prévu dans ces dispositions.
 
 <sup>2.</sup> Les Membres pourront se prévaloir des exceptions autorisées en vertu du par. 1 en ce qui concerne les procédures judiciaires et administratives, y compris l’élection de domicile ou la constitution d’un mandataire dans le ressort d’un Membre, uniquement dans les cas où ces exceptions seront nécessaires pour assurer le respect des lois et réglementations qui ne sont pas incompatibles avec les dispositions du présent accord et où de telles pratiques ne seront pas appliquées de façon à constituer une restriction déguisée au commerce.
 
@@ -6355,7 +6466,7 @@ Pour ce qui est des indications géographiques, les Membres prévoiront les moye
 
 ###### Art. 23 Protection additionnelle des indications géographiques pour les vins et les spiritueux
 
-<sup>1.</sup> Chaque Membre prévoira les moyens juridiques qui permettent aux parties intéressées d’empêcher l’utilisation d’une indication géographique identifiant des vins pour des vins qui ne sont pas originaires du lieu indiqué par l’indication géographique en question, ou identifiant des spiritueux pour des spiritueux qui ne sont pas originaires du lieu indiqué par l’indication géographique en question, même dans les cas où la véritable origine du produit est indiquée ou dans ceux où l’indication géographique est employée en traduction ou accompagnée d’expressions telles que «genre», «type», «style», «imitation» ou autres.[^219]
+<sup>1.</sup> Chaque Membre prévoira les moyens juridiques qui permettent aux parties intéressées d’empêcher l’utilisation d’une indication géographique identifiant des vins pour des vins qui ne sont pas originaires du lieu indiqué par l’indication géographique en question, ou identifiant des spiritueux pour des spiritueux qui ne sont pas originaires du lieu indiqué par l’indication géographique en question, même dans les cas où la véritable origine du produit est indiquée ou dans ceux où l’indication géographique est employée en traduction ou accompagnée d’expressions telles que «genre», «type», «style», «imitation» ou autres.[^222]
 
 <sup>2.</sup> L’enregistrement d’une marque de fabrique ou de commerce pour des vins qui contient une indication géographique identifiant des vins ou qui est constituée par une telle indication, ou l’enregistrement d’une marque de fabrique ou de commerce pour des spiritueux qui contient une indication géographique identifiant des spiritueux ou qui est constituée par une telle indication, sera refusé ou invalidé, soit d’office si la législation d’un Membre le permet, soit à la requête d’une partie intéressée, en ce qui concerne les vins ou les spiritueux qui n’ont pas cette origine.
 
@@ -6410,7 +6521,7 @@ les mesures adoptées pour mettre en œuvre la présente section ne préjugeront
 
 ###### Art. 27 Objet brevetable
 
-<sup>1.</sup> Sous réserve des dispositions des par. 2 et 3, un brevet pourra être obtenu pour toute invention, de produit ou de procédé, dans tous les domaines technologiques, à condition qu’elle soit nouvelle, qu’elle implique une activité inventive et qu’elle soit susceptible d’application industrielle.[^220] Sous réserve des dispositions du par. 4 de l’art. 65, du par. 8 de l’art. 70 et du par. 3 du présent article, des brevets pourront être obtenus et il sera possible de jouir de droits de brevet sans discrimination quant au lieu d’origine de l’invention, au domaine technologique et au fait que les produits sont importés ou sont d’origine nationale.
+<sup>1.</sup> Sous réserve des dispositions des par. 2 et 3, un brevet pourra être obtenu pour toute invention, de produit ou de procédé, dans tous les domaines technologiques, à condition qu’elle soit nouvelle, qu’elle implique une activité inventive et qu’elle soit susceptible d’application industrielle.[^223] Sous réserve des dispositions du par. 4 de l’art. 65, du par. 8 de l’art. 70 et du par. 3 du présent article, des brevets pourront être obtenus et il sera possible de jouir de droits de brevet sans discrimination quant au lieu d’origine de l’invention, au domaine technologique et au fait que les produits sont importés ou sont d’origine nationale.
 
 <sup>2.</sup> Les Membres pourront exclure de la brevetabilité les inventions dont il est nécessaire d’empêcher l’exploitation commerciale sur leur territoire pour protéger l’ordre public ou la moralité, y compris pour protéger la santé et la vie des personnes et des animaux ou préserver les végétaux, ou pour éviter de graves atteintes à l’environnement, à condition que cette exclusion ne tienne pas uniquement au fait que l’exploitation est interdite par leur législation.
 
@@ -6427,7 +6538,7 @@ Les Membres pourront aussi exclure de la brevetabilité:
 
 Un brevet conférera à son titulaire les droits exclusifs suivants:
 
-- a) dans les cas où l’objet du brevet est un produit, empêcher des tiers agissant sans son consentement d’accomplir les actes ci-après: fabriquer, utiliser, offrir à la vente, vendre ou importer[^221] à ces fins ce produit;
+- a) dans les cas où l’objet du brevet est un produit, empêcher des tiers agissant sans son consentement d’accomplir les actes ci-après: fabriquer, utiliser, offrir à la vente, vendre ou importer[^224] à ces fins ce produit;
 - b) dans les cas où l’objet du brevet est un procédé, empêcher des tiers agissant sans son consentement d’accomplir l’acte consistant à utiliser le procédé et les actes ci-après: utiliser, offrir à la vente, vendre ou importer à ces fins, au moins le produit obtenu directement par ce procédé.
 
 <sup>2.</sup> Le titulaire d’un brevet aura aussi le droit de céder, ou de transmettre par voie successorale, le brevet et de conclure des contrats de licence.
@@ -6444,7 +6555,7 @@ Les Membres pourront prévoir des exceptions limitées aux droits exclusifs conf
 
 ###### Art. 31 Autres utilisations sans autorisation du détenteur du droit
 
-Dans les cas où la législation d’un Membre permet d’autres utilisations[^222] de l’objet d’un brevet sans l’autorisation du détenteur du droit, y compris l’utilisation par les pouvoirs publics ou des tiers autorisés par ceux-ci, les dispositions suivantes seront respectées:
+Dans les cas où la législation d’un Membre permet d’autres utilisations[^225] de l’objet d’un brevet sans l’autorisation du détenteur du droit, y compris l’utilisation par les pouvoirs publics ou des tiers autorisés par ceux-ci, les dispositions suivantes seront respectées:
 
 - a) l’autorisation de cette utilisation sera examinée sur la base des circonstances qui lui sont propres;
 - b) une telle utilisation pourra n’être permise que si, avant cette utilisation, le candidat utilisateur s’est efforcé d’obtenir l’autorisation du détenteur du droit, suivant des conditions et modalités commerciales raisonnables, et que si ses efforts n’ont pas abouti dans un délai raisonnable. Un Membre pourra déroger à cette prescription dans des situations d’urgence nationale ou d’autres circonstances d’extrême urgence ou en cas d’utilisation publique à des fins non commerciales. Dans des situations d’urgence nationale ou d’autres circonstances d’extrême urgence, le détenteur du droit en sera néanmoins avisé aussitôt qu’il sera raisonnablement possible. En cas d’utilisation publique à des fins non commerciales, lorsque les pouvoirs publics ou l’entreprise contractante, sans faire de recherche de brevet, savent ou ont des raisons démontrables de savoir qu’un brevet valide est ou sera utilisé par les pouvoirs publics ou pour leur compte, le détenteur du droit en sera avisé dans les moindres délais;
@@ -6481,7 +6592,7 @@ Pour toute décision concernant la révocation ou la déchéance d’un brevet, 
 
 ###### Art. 33 Durée de la protection
 
-La durée de la protection offerte ne prendra pas fin avant l’expiration d’une période de 20 ans à compter de la date du dépôt.[^223]
+La durée de la protection offerte ne prendra pas fin avant l’expiration d’une période de 20 ans à compter de la date du dépôt.[^226]
 
 ###### Art. 34 Brevets de procédé: charge de la preuve
 
@@ -6504,7 +6615,7 @@ Les Membres conviennent d’accorder la protection des schémas de configuration
 
 ###### Art. 36 Portée de la protection
 
-Sous réserve des dispositions du par. 1 de l’art. 37, les Membres considéreront comme illégaux les actes ci-après s’ils sont accomplis sans l’autorisation du détenteur du droit[^224]: importer, vendre ou distribuer de toute autre manière, à des fins commerciales, un schéma de configuration protégé, un circuit intégré dans lequel un schéma de configuration protégé est incorporé, ou un article incorporant un tel circuit intégré, uniquement dans la mesure où cet article continue de contenir un schéma de configuration reproduit de façon illicite.
+Sous réserve des dispositions du par. 1 de l’art. 37, les Membres considéreront comme illégaux les actes ci-après s’ils sont accomplis sans l’autorisation du détenteur du droit[^227]: importer, vendre ou distribuer de toute autre manière, à des fins commerciales, un schéma de configuration protégé, un circuit intégré dans lequel un schéma de configuration protégé est incorporé, ou un article incorporant un tel circuit intégré, uniquement dans la mesure où cet article continue de contenir un schéma de configuration reproduit de façon illicite.
 
 ###### Art. 37 Actes ne nécessitant pas l’autorisation du détenteur du droit
 
@@ -6528,7 +6639,7 @@ Sous réserve des dispositions du par. 1 de l’art. 37, les Membres considérer
 
 <sup>2.</sup>
 
-Les personnes physiques et morales auront la possibilité d’empêcher que des renseignements licitement sous leur contrôle ne soient divulgués à des tiers ou acquis ou utilisés par eux sans leur consentement et d’une manière contraire aux usages commerciaux honnêtes[^225], sous réserve que ces renseignements:
+Les personnes physiques et morales auront la possibilité d’empêcher que des renseignements licitement sous leur contrôle ne soient divulgués à des tiers ou acquis ou utilisés par eux sans leur consentement et d’une manière contraire aux usages commerciaux honnêtes[^228], sous réserve que ces renseignements:
 
 - a) soient secrets en ce sens que, dans leur globalité ou dans la configuration et l’assemblage exacts de leurs éléments, ils ne sont pas généralement connus de personnes appartenant aux milieux qui s’occupent normalement du genre de renseignements en question ou ne leur sont pas aisément accessibles;
 - b) aient une valeur commerciale parce qu’ils sont secrets; et
@@ -6568,7 +6679,7 @@ Les personnes physiques et morales auront la possibilité d’empêcher que des 
 
 ###### Art. 42 Procédures loyales et équitables
 
-Les Membres donneront aux détenteurs de droits[^226] accès aux procédures judiciaires civiles destinées à faire respecter les droits de propriété intellectuelle couverts par le présent accord. Les défendeurs devront être informés en temps opportun par un avis écrit suffisamment précis indiquant, entre autres choses, les fondements des allégations. Les parties seront autorisées à se faire représenter par un conseil juridique indépendant et les procédures n’imposeront pas de prescriptions excessives en matière de comparution personnelle obligatoire. Toutes les parties à de telles procédures seront dûment habilitées à justifier leurs allégations et à présenter tous les éléments de preuve pertinents. La procédure comportera un moyen d’identifier et de protéger les renseignements confidentiels, à moins que cela ne soit contraire aux prescriptions constitutionnelles existantes.
+Les Membres donneront aux détenteurs de droits[^229] accès aux procédures judiciaires civiles destinées à faire respecter les droits de propriété intellectuelle couverts par le présent accord. Les défendeurs devront être informés en temps opportun par un avis écrit suffisamment précis indiquant, entre autres choses, les fondements des allégations. Les parties seront autorisées à se faire représenter par un conseil juridique indépendant et les procédures n’imposeront pas de prescriptions excessives en matière de comparution personnelle obligatoire. Toutes les parties à de telles procédures seront dûment habilitées à justifier leurs allégations et à présenter tous les éléments de preuve pertinents. La procédure comportera un moyen d’identifier et de protéger les renseignements confidentiels, à moins que cela ne soit contraire aux prescriptions constitutionnelles existantes.
 
 ###### Art. 43 Eléments de preuve
 
@@ -6631,11 +6742,11 @@ Les autorités judiciaires seront habilitées à ordonner l’adoption de mesure
 
 <sup>8.</sup> Dans la mesure où une mesure provisoire peut être ordonnée à la suite de procédures administratives, ces procédures seront conformes à des principes équivalant en substance à ceux qui sont énoncés dans la présente section.
 
-#### Section 4 Prescriptions spéciales concernant les mesures à la frontière[^227]
+#### Section 4 Prescriptions spéciales concernant les mesures à la frontière[^230]
 
 ###### Art. 51 Suspension de la mise en circulation par les autorités douanières
 
-Les Membres adopteront, conformément aux dispositions énoncées ci-après, des procédures[^228] permettant au détenteur d’un droit qui a des motifs valables de soupçonner que l’importation de marchandises de marque contrefaites ou de marchandises pirates portant atteinte au droit d’auteur[^229] est envisagée, de présenter aux autorités administratives ou judiciaires compétentes une demande écrite visant à faire suspendre la mise en libre circulation de ces marchandises par les autorités douanières. Les Membres pourront permettre qu’une telle demande soit faite en ce qui concerne des marchandises qui impliquent d’autres atteintes à des droits de propriété intellectuelle, à condition que les prescriptions énoncées dans la présente section soient observées. Les Membres pourront aussi prévoir des procédures correspondantes pour la suspension par les autorités douanières de la mise en circulation de marchandises portant atteinte à des droits de propriété intellectuelle destinées à être exportées de leur territoire.
+Les Membres adopteront, conformément aux dispositions énoncées ci-après, des procédures[^231] permettant au détenteur d’un droit qui a des motifs valables de soupçonner que l’importation de marchandises de marque contrefaites ou de marchandises pirates portant atteinte au droit d’auteur[^232] est envisagée, de présenter aux autorités administratives ou judiciaires compétentes une demande écrite visant à faire suspendre la mise en libre circulation de ces marchandises par les autorités douanières. Les Membres pourront permettre qu’une telle demande soit faite en ce qui concerne des marchandises qui impliquent d’autres atteintes à des droits de propriété intellectuelle, à condition que les prescriptions énoncées dans la présente section soient observées. Les Membres pourront aussi prévoir des procédures correspondantes pour la suspension par les autorités douanières de la mise en circulation de marchandises portant atteinte à des droits de propriété intellectuelle destinées à être exportées de leur territoire.
 
 ###### Art. 52 Demande
 
@@ -6805,26 +6916,26 @@ Aucune disposition du présent accord ne sera interprétée:
 
 1. Aux fins de l’art. 31<sup>bis</sup> et de la présente annexe:
 
-- a) l’expression «produit pharmaceutique» s’entend de tout produit breveté, ou produit fabriqué au moyen d’un procédé breveté, du secteur pharmaceutique nécessaire pour remédier aux problèmes de santé publique tels qu’ils sont reconnus au par. 1 de la Déclaration sur l’Accord sur les ADPIC et la santé publique (WT/MIN(01)/DEC/2). Il est entendu qu’elle inclurait les principes actifs nécessaires à la fabrication du produit et les kits de diagnostic nécessaires à son utilisation[^230];
-- b) l’expression «Membre importateur admissible» s’entend de tout pays moins avancé Membre et de tout autre Membre qui a notifié[^231] au Conseil des ADPIC son intention d’utiliser le système décrit à l’art. 31<sup>bis</sup> et dans la présente annexe («système») en tant qu’importateur, étant entendu qu’un Membre pourra notifier à tout moment qu’il utilisera le système en totalité ou d’une manière limitée, par exemple uniquement dans des situations d’urgence nationale ou d’autres circonstances d’extrême urgence ou en cas d’utilisation publique à des fins non commerciales. Il est à noter que certains Membres n’utiliseront pas le système décrit en tant que Membres importateurs[^232] et que certains autres Membres ont déclaré que, s’ils utilisent le système, ce serait uniquement dans des situations d’urgence nationale ou d’autres circonstances d’extrême urgence;
+- a) l’expression «produit pharmaceutique» s’entend de tout produit breveté, ou produit fabriqué au moyen d’un procédé breveté, du secteur pharmaceutique nécessaire pour remédier aux problèmes de santé publique tels qu’ils sont reconnus au par. 1 de la Déclaration sur l’Accord sur les ADPIC et la santé publique (WT/MIN(01)/DEC/2). Il est entendu qu’elle inclurait les principes actifs nécessaires à la fabrication du produit et les kits de diagnostic nécessaires à son utilisation[^233];
+- b) l’expression «Membre importateur admissible» s’entend de tout pays moins avancé Membre et de tout autre Membre qui a notifié[^234] au Conseil des ADPIC son intention d’utiliser le système décrit à l’art. 31<sup>bis</sup> et dans la présente annexe («système») en tant qu’importateur, étant entendu qu’un Membre pourra notifier à tout moment qu’il utilisera le système en totalité ou d’une manière limitée, par exemple uniquement dans des situations d’urgence nationale ou d’autres circonstances d’extrême urgence ou en cas d’utilisation publique à des fins non commerciales. Il est à noter que certains Membres n’utiliseront pas le système décrit en tant que Membres importateurs[^235] et que certains autres Membres ont déclaré que, s’ils utilisent le système, ce serait uniquement dans des situations d’urgence nationale ou d’autres circonstances d’extrême urgence;
 - c) l’expression «Membre exportateur» s’entend d’un Membre utilisant le système pour produire des produits pharmaceutiques à l’intention d’un Membre importateur admissible et les exporter vers ce Membre.
 
 2. Les modalités mentionnées au par. 1 de l’art. 31<sup>bis</sup> prévoient que:
 
 - a)
-  le(s) Membre(s) importateur(s) admissible(s)[^233] a (ont) présenté au Conseil des ADPIC une notification, qui:
-  - i) spécifie les noms et les quantités attendues du (des) produit(s) nécessaire(s)[^234],
+  le(s) Membre(s) importateur(s) admissible(s)[^236] a (ont) présenté au Conseil des ADPIC une notification, qui:
+  - i) spécifie les noms et les quantités attendues du (des) produit(s) nécessaire(s)[^237],
   - ii) confirme que le Membre importateur admissible en question, autre qu’un pays moins avancé Membre, a établi qu’il avait des capacités de fabrication insuffisantes ou n’en disposait pas dans le secteur pharmaceutique pour le(s) produit(s) en question d’une des façons indiquées dans l’Appendice de la présente annexe, et
-  - iii) confirme que, dans les cas où un produit pharmaceutique est breveté sur son territoire, il a accordé ou entend accorder une licence obligatoire conformément aux art. 31 et 31<sup>bis</sup> du présent Accord et aux dispositions de la présente annexe[^235];
+  - iii) confirme que, dans les cas où un produit pharmaceutique est breveté sur son territoire, il a accordé ou entend accorder une licence obligatoire conformément aux art. 31 et 31<sup>bis</sup> du présent Accord et aux dispositions de la présente annexe[^238];
 - b)
   la licence obligatoire délivrée par le Membre exportateur dans le cadre du système énoncera les conditions suivantes:
   - i) seul le volume nécessaire pour répondre aux besoins du (des) Membre(s) importateur(s) admissible(s) pourra être fabriqué dans le cadre de la licence et la totalité de cette production sera exportée vers le(s) Membre(s) qui a (ont) notifié ses (leurs) besoins au Conseil des ADPIC,
   - ii) les produits produits dans le cadre de la licence seront clairement identifiés comme étant produits dans le cadre du système au moyen d’un étiquetage ou d’un marquage spécifique. Les fournisseurs devraient distinguer ces produits au moyen d’un emballage spécial et/ou d’une coloration/mise en forme spéciale des produits eux-mêmes, à condition que cette distinction soit matériellement possible et n’ait pas une incidence importante sur le prix, et
   - iii)
-    avant que l’expédition commence, le titulaire de la licence affichera sur un site Web[^236] les renseignements suivants:
+    avant que l’expédition commence, le titulaire de la licence affichera sur un site Web[^239] les renseignements suivants:
     - – les quantités fournies à chaque destination comme il est mentionné à l’al. i) ci-dessus, et
     - – les caractéristiques distinctives du (des) produit(s) mentionnées à l’al. ii) ci-dessus;
-- c) le Membre exportateur notifiera[^237] au Conseil des ADPIC l’octroi de la licence, y compris les conditions qui y sont attachées.[^238] Les renseignements fournis comprendront le nom et l’adresse du titulaire de la licence, le(s) produit(s) pour lequel (lesquels) la licence a été accordée, la (les) quantité(s) pour laquelle (lesquelles) elle a été accordée, le(s) pays auquel (auxquels) le(s) produit(s) doit (doivent) être fourni(s) et la durée de la licence. La notification indiquera aussi l’adresse du site Web mentionné à l’al. b) iii) ci‑dessus.
+- c) le Membre exportateur notifiera[^240] au Conseil des ADPIC l’octroi de la licence, y compris les conditions qui y sont attachées.[^241] Les renseignements fournis comprendront le nom et l’adresse du titulaire de la licence, le(s) produit(s) pour lequel (lesquels) la licence a été accordée, la (les) quantité(s) pour laquelle (lesquelles) elle a été accordée, le(s) pays auquel (auxquels) le(s) produit(s) doit (doivent) être fourni(s) et la durée de la licence. La notification indiquera aussi l’adresse du site Web mentionné à l’al. b) iii) ci‑dessus.
 
 3. Afin de garantir que les produits importés dans le cadre du système sont utilisés aux fins de santé publique qui sous‑tendent leur importation, les Membres importateurs admissibles prendront, dans la limite de leurs moyens, des mesures raisonnables proportionnées à leurs capacités administratives et au risque de détournement des échanges pour empêcher la réexportation des produits qui ont été effectivement importés sur leurs territoires dans le cadre du système. Au cas où un Membre importateur admissible qui est un pays en développement Membre ou un pays moins avancé Membre a des difficultés à mettre en œuvre la présente disposition, les pays développés Membres offriront, sur demande et selon des modalités et à des conditions mutuellement convenues, une coopération technique et financière afin de faciliter sa mise en œuvre.
 
@@ -6863,9 +6974,9 @@ Les Membres conviennent de ce qui suit:
 - Annexe 2:<br> Mémorandum d’accord sur les règles et procédures régissant le règlement des différends
 - C) Accords commerciaux plurilatéraux
 - Annexe 4:<br> Accord sur le commerce des aéronefs civils
-- Accord sur les marchés publics<sup>[^239]</sup>
-- Accord international sur le secteur laitier<sup>[^240]</sup>
-- Accord international sur la viande bovine<sup>[^241]</sup>
+- Accord sur les marchés publics<sup>[^242]</sup>
+- Accord international sur le secteur laitier<sup>[^243]</sup>
+- Accord international sur la viande bovine<sup>[^244]</sup>
 
 L’applicabilité du présent mémorandum d’accord aux Accords commerciaux plurilatéraux sera subordonnée à l’adoption, par les parties à chacun des accords, d’une décision établissant les modalités d’application du Mémorandum d’accord à l’accord en question, y compris toute règle ou procédure spéciale ou additionnelle à inclure dans l’Appendice 2, telle qu’elle aura été notifiée à l’ORD.
 
@@ -6999,19 +7110,19 @@ Annexe 4.a
 
 # Accord<br>relatif au commerce des aéronefs civils
 
-L’Accord relatif au commerce des aéronefs civils, fait à Genève le 12 avril 1979[^242], tel qu’il a été modifié, rectifié ou amendé ultérieurement.
+L’Accord relatif au commerce des aéronefs civils, fait à Genève le 12 avril 1979[^245], tel qu’il a été modifié, rectifié ou amendé ultérieurement.
 
 Annexe 4.b
 
-# Accord sur les marchés publics[^243]
+# Accord sur les marchés publics[^246]
 
 Annexe 4.c
 
-# Accord<br>international sur le secteur laitier[^244]
+# Accord<br>international sur le secteur laitier[^247]
 
 Annexe 4.d
 
-# Accord international sur la viande bovine[^245]
+# Accord international sur la viande bovine[^248]
 
 Champ d’application le 2 juillet 2019
 
@@ -7390,46 +7501,49 @@ Champ d’application le 2 juillet 2019
 [^200]: Dans les cas où l’existence d’un préjudice grave devra être démontrée.
 [^201]: Dans le processus de collecte de renseignements, l’ORD tiendra compte de la nécessité de protéger les renseignements qui sont par nature confidentiels ou qui seront fournis à titre confidentiel par tout Membre participant à ce processus.
 [^202]: L’inclusion des pays en développement Membres dans la liste figurant au par. b) repose sur les données les plus récentes de la Banque mondiale concernant le PNB par habitant.
-[^203]: RO 2017 2103
-[^204]: L’Ac. sur la facilitation des échanges est entré en vigueur le 22 février 2017 pour les États parties mentionnés dans le champ d’application suivant.
-[^205]: La liste d’engagements spécifiques et la liste finale d’exemptions de l’article II (NPF) de la Suisse peuvent être obtenues auprès de l’Office central fédéral des imprimés et du matériel, Section gestion, 3000 Berne.
-[^206]: La liste finale d’exemptions de l’article II (NPF) de la Suisse peut être obtenue auprès de l’Office central fédéral des imprimés et du matériel, Section gestion, 3000 Berne.
-[^207]: Le seul fait d’exiger un visa pour les personnes physiques de certains Membres et non pour celles d’autres Membres ne sera pas considéré comme annulant ou compromettant des avantages en vertu d’un engagement spécifique.
-[^208]: RO 1998 2047
-[^209]: Ces listes ne seront pas publiées dans le Recueil officiel du droit fédéral. Elles seront rassemblées dans une publication spéciale ayant pour titre: «Suisse – Liste d’engagements spécifiques». Cette publication sera disponible en langue française auprès de l’Office central fédéral des imprimés et du matériel, Section Gestion, 3000 Berne.
-[^210]: RO 1998 2045
-[^211]: Ces listes ne seront pas publiées dans le Recueil officiel du droit fédéral. Elles seront rassemblées dans une publication spéciale ayant pour titre: «Suisse – Liste d’engagements spécifiques». Cette publication sera disponible en langue française auprès de l’Office central fédéral des imprimés et du matériel, Section Gestion, 3000 Berne.
-[^212]: Ce paragraphe est interprété comme signifiant que chaque Membre fera en sorte que les obligations énoncées dans la présente annexe soient appliquées, pour ce qui est des fournisseurs de réseaux et services publics de transport des télécommunications, au moyen de toutes les mesures nécessaires.
-[^213]: L’expression «non discriminatoire» est interprétée comme désignant le traitement NPF et le traitement national défini dans l’Accord et comme ayant le sens, propre au secteur, de «modalités et conditions non moins favorables que celles qui sont accordées à tout autre utilisateur de réseaux ou services publics de transport des télécommunications dans des circonstances similaires».
-[^214]: RO 1998 2049
-[^215]: Ces listes ne seront pas publiées dans le Recueil officiel du droit fédéral. Elles seront rassemblées dans une publication spéciale ayant pour titre: «Suisse – Liste d’engagements spécifiques». Cette publication sera disponible en langue française auprès de l’Office central fédéral des imprimés et du matériel, Section Gestion, 3000 Berne.
-[^216]: Lorsqu’il est question de «ressortissants» dans le présent accord, ce terme sera réputé couvrir, pour ce qui est d’un territoire douanier distinct Membre de l’OMC, les personnes, physiques ou morales, qui sont domiciliées ou ont un établissement industriel ou commercial réel et effectif sur ce territoire douanier.
-[^217]: Dans le présent accord, la «Convention de Paris» désigne la Convention de Paris pour la protection de la propriété industrielle; la «Convention de Paris (1967)» désigne l’Acte de Stockholm de ladite Convention, en date du 14 juillet 1967 (RS 0.232.04). La «Convention de Berne» désigne la Convention de Berne pour la protection des œuvres littéraires et artistiques; la «Convention de Berne (1971)» désigne l’Acte de Paris de ladite Convention, en date du 24 juillet 1971 (RS 0.231.15). La «Convention de Rome» désigne la Convention internationale sur la protection des artistes interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion, adoptée à Rome le 26 octobre 1961 (RS 0.231.171). Le «Traité sur la propriété intellectuelle en matière de circuits intégrés» (Traité IPIC) désigne le Traité sur la propriété intellectuelle en matière de circuits intégrés, adopté à Washington le 26 mai 1989. L’«Accord sur l’OMC» désigne l’Accord instituant l’OMC.
-[^218]: Aux fins des art. 3 et 4, la «protection» englobera les questions concernant l’existence, l’acquisition, la portée, le maintien des droits de propriété intellectuelle et les moyens de les faire respecter ainsi que les questions concernant l’exercice des droits de propriété intellectuelle dont le présent accord traite expressément.
-[^219]: Nonobstant la première phrase de l’art. 42, les Membres pourront, pour ce qui est de ces obligations, prévoir des mesures administratives pour les faire respecter.
-[^220]: Aux fins de cet article, les expressions «activité inventive» et «susceptible d’application industrielle» pourront être considérées par un Membre comme synonymes, respectivement, des termes «non évidente» et «utile».
-[^221]: Ce droit, comme tous les autres droits conférés en vertu du présent accord en ce qui concerne l’utilisation, la vente, l’importation ou d’autres formes de distribution de marchandises, est subordonné aux dispositions de l’art. 6.
-[^222]: On entend par «autres utilisations» les utilisations autres que celles qui sont autorisées en vertu de l’art. 30.
-[^223]: Il est entendu que les Membres qui n’ont pas un système de délivrance initiale pourront disposer que la durée de protection sera calculée à compter de la date du dépôt dans le système de délivrance initiale.
-[^224]: L’expression «détenteur du droit» employée dans cette section sera interprétée comme ayant le même sens que le terme «titulaire» employé dans le Traité IPIC.
-[^225]: Aux fins de cette disposition, l’expression «d’une manière contraire aux usages commerciaux honnêtes» s’entendra au moins des pratiques telles que la rupture de contrat, l’abus de confiance et l’incitation au délit, et comprend l’acquisition de renseignements non divulgués par des tiers qui savaient que ladite acquisition impliquait de telles pratiques ou qui ont fait preuve d’une grave négligence en l’ignorant.
-[^226]: Aux fins de la présente partie, l’expression «détenteur du droit» comprend les fédérations et associations habilitées à revendiquer un tel droit.
-[^227]: Dans les cas où un Membre aura démantelé l’essentiel de ses mesures de contrôle touchant le mouvement de marchandises par-delà sa frontière avec un autre Membre membre de la même union douanière que lui, il ne sera pas tenu d’appliquer les dispositions de la présente section à cette frontière.
-[^228]: Il est entendu qu’il ne sera pas obligatoire d’appliquer ces procédures aux importations de marchandises mises sur le marché d’un autre pays par le détenteur du droit ou avec son consentement, ni aux marchandises en transit.
-[^229]: Aux fins du présent accord: a) l’expression «marchandises de marque contrefaites» s’entend de toutes les marchan dises, y compris leur emballage, portant sans autorisation une marque de fabrique ou de commerce qui est identique à la marque de fabrique ou de commerce valablement enregistrée pour lesdites marchandises, ou qui ne peut être distinguée dans ses aspects essentiels de cette marque de fabrique ou de commerce, et qui de ce fait porte atteinte aux droits du titulaire de la marque en question en vertu de la législation du pays d’importation; b) l’expression «marchandises pirates portant atteinte au droit d’auteur» s’entend de toutes les copies faites sans le consentement du détenteur du droit ou d’une personne dûment autorisée par lui dans le pays de production et qui sont faites directement ou indirectement à partir d’un article dans les cas où la réalisation de ces copies aurait constitué une atteinte au droit d’auteur ou à un droit connexe en vertu de la législa tion du pays d’importation.
-[^230]: Cet alinéa est sans préjudice de l’al. 1b).
-[^231]: Il est entendu que la notification n’a pas à être approuvée par un organe de l’OMC pour que le système puisse être utilisé.
-[^232]: Australie, Canada, Communautés européennes avec, aux fins de l’art. 31bis et de la présente annexe, leurs États membres, États‑Unis, Islande, Japon, Norvège, Nouvelle‑Zélande et Suisse.
-[^233]: Des notifications conjointes contenant les renseignements requis au titre de cet alinéa peuvent être présentées par les organisations régionales visées au par. 3 de l’art. 31bis, au nom des Membres importateurs admissibles utilisant le système qui sont parties à ces organisations, avec l’accord de ces parties.
-[^234]: La notification sera rendue publique par le Secrétariat de l’OMC par affichage sur une page du site Web de l’OMC consacrée au système.
-[^235]: Cet alinéa est sans préjudice de l’art. 66.1 du présent Accord.
-[^236]: Le titulaire de la licence pourra utiliser à cet effet son propre site Internet ou, avec l’aide du Secrétariat de l’OMC, la page du site Web de l’OMC consacrée au système.
-[^237]: Il est entendu que la notification n’a pas à être approuvée par un organe de l’OMC pour que le système puisse être utilisé.
-[^238]: La notification sera rendue publique par le Secrétariat de l’OMC par affichage sur une page du site Web de l’OMC consacrée au système.
-[^239]: RS 0.632.231.422
-[^240]: [RO 1995 2555. RO 1998 2698]
-[^241]: [RO 1995 2597. RO 1998 2699]
-[^242]: RS 0.632.231.8
-[^243]: RS 0.632.231.422
-[^244]: [RO 1995 2555. RO 1998 2698]
-[^245]: [RO 1995 2597. RO 1998 2699]
+[^203]: Il est entendu que l’aquaculture et la pêche continentale sont exclues du champ d’application du présent accord.
+[^204]: Il est entendu que les versements de gouvernement à gouvernement au titre d’accords portant sur l’accès à des zones de pêche ne seront pas réputés être des subventions au sens du présent accord.
+[^205]: Il est entendu que, aux fins du présent accord, une subvention sera imputable au Membre qui l’accorde, indépendamment du pavillon ou de l’immatriculation de tout navire concerné ou de la nationalité du bénéficiaire.
+[^206]: RO 2017 2103
+[^207]: L’Ac. sur la facilitation des échanges est entré en vigueur le 22 février 2017 pour les États parties mentionnés dans le champ d’application suivant.
+[^208]: La liste d’engagements spécifiques et la liste finale d’exemptions de l’article II (NPF) de la Suisse peuvent être obtenues auprès de l’Office central fédéral des imprimés et du matériel, Section gestion, 3000 Berne.
+[^209]: La liste finale d’exemptions de l’article II (NPF) de la Suisse peut être obtenue auprès de l’Office central fédéral des imprimés et du matériel, Section gestion, 3000 Berne.
+[^210]: Le seul fait d’exiger un visa pour les personnes physiques de certains Membres et non pour celles d’autres Membres ne sera pas considéré comme annulant ou compromettant des avantages en vertu d’un engagement spécifique.
+[^211]: RO 1998 2047
+[^212]: Ces listes ne seront pas publiées dans le Recueil officiel du droit fédéral. Elles seront rassemblées dans une publication spéciale ayant pour titre: «Suisse – Liste d’engagements spécifiques». Cette publication sera disponible en langue française auprès de l’Office central fédéral des imprimés et du matériel, Section Gestion, 3000 Berne.
+[^213]: RO 1998 2045
+[^214]: Ces listes ne seront pas publiées dans le Recueil officiel du droit fédéral. Elles seront rassemblées dans une publication spéciale ayant pour titre: «Suisse – Liste d’engagements spécifiques». Cette publication sera disponible en langue française auprès de l’Office central fédéral des imprimés et du matériel, Section Gestion, 3000 Berne.
+[^215]: Ce paragraphe est interprété comme signifiant que chaque Membre fera en sorte que les obligations énoncées dans la présente annexe soient appliquées, pour ce qui est des fournisseurs de réseaux et services publics de transport des télécommunications, au moyen de toutes les mesures nécessaires.
+[^216]: L’expression «non discriminatoire» est interprétée comme désignant le traitement NPF et le traitement national défini dans l’Accord et comme ayant le sens, propre au secteur, de «modalités et conditions non moins favorables que celles qui sont accordées à tout autre utilisateur de réseaux ou services publics de transport des télécommunications dans des circonstances similaires».
+[^217]: RO 1998 2049
+[^218]: Ces listes ne seront pas publiées dans le Recueil officiel du droit fédéral. Elles seront rassemblées dans une publication spéciale ayant pour titre: «Suisse – Liste d’engagements spécifiques». Cette publication sera disponible en langue française auprès de l’Office central fédéral des imprimés et du matériel, Section Gestion, 3000 Berne.
+[^219]: Lorsqu’il est question de «ressortissants» dans le présent accord, ce terme sera réputé couvrir, pour ce qui est d’un territoire douanier distinct Membre de l’OMC, les personnes, physiques ou morales, qui sont domiciliées ou ont un établissement industriel ou commercial réel et effectif sur ce territoire douanier.
+[^220]: Dans le présent accord, la «Convention de Paris» désigne la Convention de Paris pour la protection de la propriété industrielle; la «Convention de Paris (1967)» désigne l’Acte de Stockholm de ladite Convention, en date du 14 juillet 1967 (RS 0.232.04). La «Convention de Berne» désigne la Convention de Berne pour la protection des œuvres littéraires et artistiques; la «Convention de Berne (1971)» désigne l’Acte de Paris de ladite Convention, en date du 24 juillet 1971 (RS 0.231.15). La «Convention de Rome» désigne la Convention internationale sur la protection des artistes interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion, adoptée à Rome le 26 octobre 1961 (RS 0.231.171). Le «Traité sur la propriété intellectuelle en matière de circuits intégrés» (Traité IPIC) désigne le Traité sur la propriété intellectuelle en matière de circuits intégrés, adopté à Washington le 26 mai 1989. L’«Accord sur l’OMC» désigne l’Accord instituant l’OMC.
+[^221]: Aux fins des art. 3 et 4, la «protection» englobera les questions concernant l’existence, l’acquisition, la portée, le maintien des droits de propriété intellectuelle et les moyens de les faire respecter ainsi que les questions concernant l’exercice des droits de propriété intellectuelle dont le présent accord traite expressément.
+[^222]: Nonobstant la première phrase de l’art. 42, les Membres pourront, pour ce qui est de ces obligations, prévoir des mesures administratives pour les faire respecter.
+[^223]: Aux fins de cet article, les expressions «activité inventive» et «susceptible d’application industrielle» pourront être considérées par un Membre comme synonymes, respectivement, des termes «non évidente» et «utile».
+[^224]: Ce droit, comme tous les autres droits conférés en vertu du présent accord en ce qui concerne l’utilisation, la vente, l’importation ou d’autres formes de distribution de marchandises, est subordonné aux dispositions de l’art. 6.
+[^225]: On entend par «autres utilisations» les utilisations autres que celles qui sont autorisées en vertu de l’art. 30.
+[^226]: Il est entendu que les Membres qui n’ont pas un système de délivrance initiale pourront disposer que la durée de protection sera calculée à compter de la date du dépôt dans le système de délivrance initiale.
+[^227]: L’expression «détenteur du droit» employée dans cette section sera interprétée comme ayant le même sens que le terme «titulaire» employé dans le Traité IPIC.
+[^228]: Aux fins de cette disposition, l’expression «d’une manière contraire aux usages commerciaux honnêtes» s’entendra au moins des pratiques telles que la rupture de contrat, l’abus de confiance et l’incitation au délit, et comprend l’acquisition de renseignements non divulgués par des tiers qui savaient que ladite acquisition impliquait de telles pratiques ou qui ont fait preuve d’une grave négligence en l’ignorant.
+[^229]: Aux fins de la présente partie, l’expression «détenteur du droit» comprend les fédérations et associations habilitées à revendiquer un tel droit.
+[^230]: Dans les cas où un Membre aura démantelé l’essentiel de ses mesures de contrôle touchant le mouvement de marchandises par-delà sa frontière avec un autre Membre membre de la même union douanière que lui, il ne sera pas tenu d’appliquer les dispositions de la présente section à cette frontière.
+[^231]: Il est entendu qu’il ne sera pas obligatoire d’appliquer ces procédures aux importations de marchandises mises sur le marché d’un autre pays par le détenteur du droit ou avec son consentement, ni aux marchandises en transit.
+[^232]: Aux fins du présent accord: a) l’expression «marchandises de marque contrefaites» s’entend de toutes les marchan dises, y compris leur emballage, portant sans autorisation une marque de fabrique ou de commerce qui est identique à la marque de fabrique ou de commerce valablement enregistrée pour lesdites marchandises, ou qui ne peut être distinguée dans ses aspects essentiels de cette marque de fabrique ou de commerce, et qui de ce fait porte atteinte aux droits du titulaire de la marque en question en vertu de la législation du pays d’importation; b) l’expression «marchandises pirates portant atteinte au droit d’auteur» s’entend de toutes les copies faites sans le consentement du détenteur du droit ou d’une personne dûment autorisée par lui dans le pays de production et qui sont faites directement ou indirectement à partir d’un article dans les cas où la réalisation de ces copies aurait constitué une atteinte au droit d’auteur ou à un droit connexe en vertu de la législa tion du pays d’importation.
+[^233]: Cet alinéa est sans préjudice de l’al. 1b).
+[^234]: Il est entendu que la notification n’a pas à être approuvée par un organe de l’OMC pour que le système puisse être utilisé.
+[^235]: Australie, Canada, Communautés européennes avec, aux fins de l’art. 31bis et de la présente annexe, leurs États membres, États‑Unis, Islande, Japon, Norvège, Nouvelle‑Zélande et Suisse.
+[^236]: Des notifications conjointes contenant les renseignements requis au titre de cet alinéa peuvent être présentées par les organisations régionales visées au par. 3 de l’art. 31bis, au nom des Membres importateurs admissibles utilisant le système qui sont parties à ces organisations, avec l’accord de ces parties.
+[^237]: La notification sera rendue publique par le Secrétariat de l’OMC par affichage sur une page du site Web de l’OMC consacrée au système.
+[^238]: Cet alinéa est sans préjudice de l’art. 66.1 du présent Accord.
+[^239]: Le titulaire de la licence pourra utiliser à cet effet son propre site Internet ou, avec l’aide du Secrétariat de l’OMC, la page du site Web de l’OMC consacrée au système.
+[^240]: Il est entendu que la notification n’a pas à être approuvée par un organe de l’OMC pour que le système puisse être utilisé.
+[^241]: La notification sera rendue publique par le Secrétariat de l’OMC par affichage sur une page du site Web de l’OMC consacrée au système.
+[^242]: RS 0.632.231.422
+[^243]: [RO 1995 2555. RO 1998 2698]
+[^244]: [RO 1995 2597. RO 1998 2699]
+[^245]: RS 0.632.231.8
+[^246]: RS 0.632.231.422
+[^247]: [RO 1995 2555. RO 1998 2698]
+[^248]: [RO 1995 2597. RO 1998 2699]
