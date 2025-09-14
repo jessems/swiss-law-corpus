@@ -4,8 +4,8 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordonnance du 24 février 2010 instituant des mesures à l'encontre de la Guinée"
 lang: "fr"
-version: "2024-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20240315/fr/xml/fedlex-data-admin-ch-eli-cc-2010-117-20240315-fr-xml-2.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20250915/fr/xml/fedlex-data-admin-ch-eli-cc-2010-117-20250915-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la Guinée
 
-du 24 février 2010 (État le 15 mars 2024)
+du 24 février 2010 (État le 15 septembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -31,13 +31,49 @@ arrête:
 
 <sup>2</sup> Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
 
-<sup>3</sup> Le SECO peut, exceptionnellement, après avoir consulté les services compétents du DFAE et du Département fédéral des finances, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.
+<sup>3</sup>
+
+L’interdiction prévue à l’al. 2 ne s’applique pas lorsque la fourniture des avoirs ou la mise à disposition des avoirs ou des ressources économiques est nécessaire à l’exécution d’activités humanitaires ou à d’autres activités visant à répondre aux besoins essentiels des personnes par:
+
+- a. l’Organisation des Nations Unies, y compris ses programmes, fonds et autres entités et organes, ainsi que ses institutions spécialisées et organisations apparentées;
+- b. des organisations internationales;
+- c. les organisations humanitaires dotées du statut d’observateur auprès de l’Assemblée générale des Nations Unies et les membres de ces organisations;
+- d. les organisations non gouvernementales bénéficiant d’un financement bilatéral ou multilatéral qui participent aux plans d’aide humanitaire des Nations Unies, aux plans d’aide aux réfugiés, à d’autres appels à contributions des Nations Unies ou aux structures humanitaires coordonnées par le Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA);
+- e. des organismes publics ou des entreprises et entités qui reçoivent des contributions de la Confédération pour mener des activités humanitaires et qui ne sont pas visés aux let. a à d;
+- f. les employés, bénéficiaires, organes subsidiaires ou partenaires de réalisation des entités mentionnées aux let. a à e, lorsqu’ils agissent en cette qualité.[^3]
+
+<sup>4</sup>
+
+Pour autant que les montants crédités soient également bloqués, l’interdiction prévue à l’al. 2 ne s’applique pas au versement sur les comptes bloqués:
+
+- a. d’intérêts ou d’autres rémunérations de ces comptes;
+- b. de paiements dus en vertu de contrats existants;
+- c. de paiements dus en vertu de décisions arbitrales ou de décisions judiciaires ou administratives rendues ou exécutoires en Suisse, dans l’Espace économique européen ou au Royaume-Uni.[^4]
+
+<sup>5</sup> Les avoirs versés par des tiers à des personnes physiques, entreprises ou entités visées à l’al. 1 peuvent être portés au crédit de comptes bloqués, pour autant que les montants crédités sur ces comptes soient également bloqués.[^5]
+
+<sup>6</sup>
+
+Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées pour honorer des créances en application:
+
+- a. d’une décision arbitrale existante, ou
+- b. d’une décision administrative ou judiciaire rendue ou exécutoire en Suisse, dans un État membre de l’Espace économique européen ou au Royaume-Uni.[^6]
+
+<sup>7</sup>
+
+Il peut, exceptionnellement, autoriser le déblocage de certains avoirs ou ressources économiques gelés ou la mise à disposition de certains avoirs ou ressources économiques en faveur d’une personne physique, entreprise ou entité visée à l’al. 1 pour:
+
+- a. prévenir des cas de rigueur;
+- b. mener des activités humanitaires ou d’autres activités, si ces activités sont nécessaires pour répondre aux besoins essentiels des personnes;
+- c. sauvegarder des intérêts suisses.[^7]
+
+<sup>8</sup> Il délivre les autorisations prévues aux al. 6 et 7 après avoir consulté les services compétents du Département fédéral des affaires étrangères et du Département fédéral des finances.[^8]
 
 ###### Art. 3 Définitions
 
 Au sens de la présente ordonnance, on entend par:
 
-- a.[^3] *avoirs:* tous les actifs financiers, y compris le numéraire, les chèques, les créances monétaires, les lettres de change, les mandats ou autres moyens de paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les transferts de propriété à fin de garantie, les documents de titrisation de parts à des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+- a.[^9] *avoirs:* tous les actifs financiers, y compris le numéraire, les chèques, les créances monétaires, les lettres de change, les mandats ou autres moyens de paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les transferts de propriété à fin de garantie, les documents de titrisation de parts à des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 - b. *gel des avoirs:* le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers;
 - c. *ressources économiques:* les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
 - d. *gel des ressources économiques:* toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière que ce soit, y compris par leur vente, leur location ou leur hypothèque.
@@ -46,43 +82,47 @@ Au sens de la présente ordonnance, on entend par:
 
 <sup>1</sup> L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques citées dans l’annexe 2.
 
-<sup>2</sup> Le Secrétariat d’État aux migrations (SEM)[^4] peut accorder des dérogations pour des motifs humanitaires avérés, lorsque la personne se déplace pour assister à des conférences internationales ou pour mener un dialogue politique concernant la Guinée ou si la protection d’intérêts suisses l’exige.
+<sup>2</sup> Le Secrétariat d’État aux migrations (SEM)[^10] peut accorder des dérogations pour des motifs humanitaires avérés, lorsque la personne se déplace pour assister à des conférences internationales ou pour mener un dialogue politique concernant la Guinée ou si la protection d’intérêts suisses l’exige.
 
 # Section 2 Exécution et dispositions pénales
 
 ###### Art. 5 Contrôle et exécution
 
-<sup>1</sup> Le SECO surveille l’exécution des mesures de coercition prévues à l’art. 2.[^5]
+<sup>1</sup> Le SECO surveille l’exécution des mesures de coercition prévues à l’art. 2.[^11]
 
 <sup>2</sup> Le SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à l’art. 4.
 
-<sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^6].
+<sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^12].
 
 <sup>4</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires pour le gel des ressources économiques, par exemple la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé de biens de luxe.
 
-###### Art. 6 Déclaration obligatoire
+###### Art. 6[^13] Déclaration obligatoire
 
-<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 2, al. 1 doivent le déclarer sans délai au SECO.[^7]
+<sup>1</sup> Les personnes et les entités qui détiennent ou gèrent des avoirs ou qui ont connaissance d’avoirs ou de ressources économiques dont il faut admettre qu’ils sont soumis au gel prévu à l’art. 2, al. 1, doivent le déclarer sans délai au SECO.
 
-<sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.
+<sup>2</sup> Les établissements financiers qui, conformément à l’al. 1, ont déclaré au SECO les avoirs qu’ils détiennent ou qu’ils gèrent doivent transmettre chaque année au SECO, au plus tard le 15 février, le montant de ces avoirs au 31 décembre de l’année précédente.
+
+<sup>3</sup> Les versements visés à l’art. 2, al. 5, doivent être déclarés sans délai au SECO.
+
+<sup>4</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés, et, pour les versements, le nom de l’émetteur.
 
 ###### Art. 7 Dispositions pénales
 
-<sup>1</sup> Quiconque enfreint les dispositions des art. 2 ou 4 est puni conformément à l’art. 9 LEmb.[^8]
+<sup>1</sup> Quiconque enfreint les dispositions des art. 2 ou 4 est puni conformément à l’art. 9 LEmb.[^14]
 
 <sup>2</sup> Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10 LEmb.
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-# Section 3 Publication et entrée en vigueur[^9]
+# Section 3 Publication et entrée en vigueur[^15]
 
-###### Art. 7a[^10] Publication
+###### Art. 7a[^16] Publication
 
 Le texte de l’annexe 2 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au Recueil systématique du droit fédéral (RS).
 
 ###### Art. 8 Abrogation du droit en vigueur
 
-L’ordonnance du 16 décembre 2009 instituant des mesures à l’encontre de la Guinée[^11] est abrogée.
+L’ordonnance du 16 décembre 2009 instituant des mesures à l’encontre de la Guinée[^17] est abrogée.
 
 ###### Art. 9 Entrée en vigueur
 
@@ -94,17 +134,23 @@ Annexe 2
 
 (art. 2 et 4)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^12]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^18]
 
 [^1]: RS 946.231
 [^2]: Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er déc. 2014 (RO 2014 3709).
-[^3]: Erratum du 25 août 2020 (RO 2020 3607).
-[^4]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^5]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3709).
-[^6]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^7]: Erratum du 15 mars 2024, ne concerne que le texte italien (RO 2024 107).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3709).
-[^9]: Nouvelle teneur selon le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-[^10]: Introduit par le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-[^11]: [RO 2009 6863]
-[^12]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos.
+[^3]: Nouvelle teneur selon le ch. I 6 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^4]: Introduit par le ch. I 6 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^5]: Introduit par le ch. I 6 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^6]: Introduit par le ch. I 6 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^7]: Introduit par le ch. I 6 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^8]: Introduit par le ch. I 6 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^9]: Erratum du 25 août 2020 (RO 2020 3607).
+[^10]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^11]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3709).
+[^12]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^13]: Nouvelle teneur selon le ch. I 6 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 3709).
+[^15]: Nouvelle teneur selon le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+[^16]: Introduit par le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+[^17]: [RO 2009 6863]
+[^18]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos.

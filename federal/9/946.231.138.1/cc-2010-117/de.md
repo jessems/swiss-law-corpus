@@ -4,8 +4,8 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Verordnung vom 24. Februar 2010 über Massnahmen gegenüber Guinea"
 lang: "de"
-version: "2024-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20240315/de/xml/fedlex-data-admin-ch-eli-cc-2010-117-20240315-de-xml-2.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20250915/de/xml/fedlex-data-admin-ch-eli-cc-2010-117-20250915-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Guinea
 
-vom 24. Februar 2010 (Stand am 15. März 2024)
+vom 24. Februar 2010 (Stand am 15. September 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -31,13 +31,49 @@ verordnet:
 
 <sup>2</sup> Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unternehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche Ressourcen sonstwie direkt oder indirekt zur Verfügung zu stellen.
 
-<sup>3</sup> Ausnahmsweise kann das SECO nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zur Wahrung schweizerischer Interessen oder zur Vermeidung von Härtefällen bewilligen.
+<sup>3</sup>
+
+Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder das Zurverfügungstellen von Geldern oder wirtschaftlichen Ressourcen erforderlich ist zur Durchführung humanitärer Aktivitäten oder für andere Tätigkeiten zur Deckung menschlicher Grundbedürfnisse durch:
+
+- a. die Vereinten Nationen, einschliesslich ihrer Programme, Fonds und sonstiger Einrichtungen und Stellen, sowie ihre Sonderorganisationen und verwandte Organisationen;
+- b. internationale Organisationen;
+- c. humanitäre Organisationen mit Beobachterstatus in der Generalversammlung der Vereinten Nationen und Mitglieder dieser Organisationen;
+- d. bilateral oder multilateral finanzierte nichtstaatliche Organisationen, die sich an den Plänen der Vereinten Nationen für humanitäre Hilfe, an den Plänen für Flüchtlingshilfemassnahmen, an anderen Appellen der Vereinten Nationen oder an vom Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten (OCHA) koordinierten humanitären Strukturen beteiligen;
+- e. öffentliche Stellen oder Unternehmen und Organisationen, die für die Durch-führung humanitärer Aktivitäten Beiträge des Bundes erhalten und nicht unter die Buchstaben a–d fallen;
+- f. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a−e genannten Organisationen, soweit sie in dieser Eigenschaft handeln.[^3]
+
+<sup>4</sup>
+
+Sofern die gutgeschriebenen Beträge ebenfalls gesperrt werden, gilt das Verbot nach Absatz 2 nicht für die Gutschrift auf gesperrte Konten von:
+
+- a. Zinsen und sonstigen Erträgen dieser Konten;
+- b. Zahlungen aufgrund von bestehenden Verträgen;
+- c. Zahlungen aufgrund von schiedsgerichtlichen Entscheidungen oder von in der Schweiz, dem Europäischen Wirtschaftsraum oder dem Vereinigten Königreich ergangenen oder darin vollstreckbaren gerichtlichen oder behördlichen Entscheidungen.[^4]
+
+<sup>5</sup> Gelder, die von Dritten an natürliche Personen, Unternehmen oder Organisationen nach Absatz 1 überwiesen werden, dürfen gesperrten Konten gutgeschrieben werden, sofern die auf diesen Konten gutgeschriebenen Beträge ebenfalls gesperrt werden.[^5]
+
+<sup>6</sup>
+
+Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte und die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur Erfüllung von Forderungen, die Gegenstand sind:
+
+- a. einer bestehenden Entscheidung eines Schiedsgerichts; oder
+- b. einer Entscheidung einer Verwaltungsstelle oder eines Gerichts, welche in der Schweiz, einem Mitgliedstaat des Europäischen Wirtschaftsraums oder dem Vereinigten Königreich ergangen oder vollstreckbar ist.[^6]
+
+<sup>7</sup>
+
+Es kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen oder das Zurverfügungstellen bestimmter Gelder oder wirtschaftlicher Ressourcen an eine natürliche Person, ein Unternehmen oder eine Organisation nach Absatz 1 ausnahmsweise bewilligen zur:
+
+- a. Vermeidung von Härtefällen;
+- b. Durchführung humanitärer Aktivitäten oder anderer Tätigkeiten, sofern die Aktivitäten oder Tätigkeiten zur Deckung menschlicher Grundbedürfnisse erforderlich sind;
+- c. Wahrung schweizerischer Interessen.[^7]
+
+<sup>8</sup> Es bewilligt Ausnahmen nach den Absätzen 6 und 7 nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements.[^8]
 
 ###### Art. 3 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
 
-- a.[^3] *Gelder:* finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+- a.[^9] *Gelder:* finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 - b. *Sperrung von Geldern:* die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
 - c. *wirtschaftliche Ressourcen:* Vermögenswerte jeder Art, unabhängig davon, ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach Buchstabe a;
 - d. *Sperrung wirtschaftlicher Ressourcen:* die Verhinderung ihrer Verwendung zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
@@ -46,43 +82,47 @@ In dieser Verordnung bedeuten:
 
 <sup>1</sup> Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in Anhang 2 aufgeführten natürlichen Personen verboten.
 
-<sup>2</sup> Das Staatssekretariat für Migration (SEM)[^4] kann Ausnahmen gewähren aus erwiesenen humanitären Gründen, zwecks Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend Guinea oder zur Wahrung schweizerischer Interessen.
+<sup>2</sup> Das Staatssekretariat für Migration (SEM)[^10] kann Ausnahmen gewähren aus erwiesenen humanitären Gründen, zwecks Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend Guinea oder zur Wahrung schweizerischer Interessen.
 
 # 2. Abschnitt: Vollzug und Strafbestimmungen
 
 ###### Art. 5 Kontrolle und Vollzug
 
-<sup>1</sup> Das SECO überwacht den Vollzug der Zwangsmassnahmen nach Artikel 2.[^5]
+<sup>1</sup> Das SECO überwacht den Vollzug der Zwangsmassnahmen nach Artikel 2.[^11]
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
 
-<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^6].
+<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^12].
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
-###### Art. 6 Meldepflichten
+###### Art. 6[^13] Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.[^7]
+<sup>1</sup> Personen und Organisationen, die Gelder halten oder verwalten oder von Geldern oder wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 
-<sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+<sup>2</sup> Finanzinstitute, die dem SECO gemäss Absatz 1 von ihnen gehaltene oder verwaltete Gelder gemeldet haben, müssen dem SECO jährlich bis zum 15. Februar die Beträge per 31. Dezember des Vorjahres übermitteln.
+
+<sup>3</sup> Gutschriften nach Artikel 2 Absatz 5 müssen dem SECO unverzüglich gemeldet werden.
+
+<sup>4</sup> Die Meldungen müssen die Namen der Begünstigten, Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen sowie bei Gutschriften die Namen der Aussteller enthalten.
 
 ###### Art. 7 Strafbestimmungen
 
-<sup>1</sup> Wer gegen Artikel 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.[^8]
+<sup>1</sup> Wer gegen Artikel 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.[^14]
 
 <sup>2</sup> Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 3. Abschnitt: Veröffentlichung und Inkrafttreten[^9]
+# 3. Abschnitt: Veröffentlichung und Inkrafttreten[^15]
 
-###### Art. 7a[^10] Veröffentlichung
+###### Art. 7a[^16] Veröffentlichung
 
 Der Inhalt von Anhang 2 wird in der Amtlichen Sammlung des Bundesrechts (AS) und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 
 ###### Art. 8 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 16. Dezember 2009[^11] über Massnahmen gegenüber Guinea wird aufgehoben.
+Die Verordnung vom 16. Dezember 2009[^17] über Massnahmen gegenüber Guinea wird aufgehoben.
 
 ###### Art. 9 Inkrafttreten
 
@@ -94,17 +134,23 @@ Anhang 2
 
 (Art. 2 und 4)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen <br>und das Ein- und Durchreiseverbot richten, sowie <br>Unternehmen und Organisationen, gegen die sich die <br>Finanzsanktionen richten[^12]
+# Natürliche Personen, gegen die sich die Finanzsanktionen <br>und das Ein- und Durchreiseverbot richten, sowie <br>Unternehmen und Organisationen, gegen die sich die <br>Finanzsanktionen richten[^18]
 
 [^1]: SR 946.231
 [^2]: Aufgehoben gemäss Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Dez. 2014 (AS 2014 3709).
-[^3]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
-[^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^5]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3709).
-[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^7]: Die Berichtigung vom 15. März 2024 betrifft nur den italienischen Text (AS 2024 107).
-[^8]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3709).
-[^9]: Fassung gemäss Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^10]: Eingefügt durch Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^11]: [AS 2009 6863]
-[^12]: In der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussen-wirtschaft > Sanktionen/Embargos eingesehen werden.
+[^3]: Fassung gemäss Ziff. I 6 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^4]: Eingefügt durch Ziff. I 6 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^5]: Eingefügt durch Ziff. I 6 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^6]: Eingefügt durch Ziff. I 6 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^7]: Eingefügt durch Ziff. I 6 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^8]: Eingefügt durch Ziff. I 6 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^9]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
+[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^11]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3709).
+[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^13]: Fassung gemäss Ziff. I 6 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^14]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3709).
+[^15]: Fassung gemäss Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^16]: Eingefügt durch Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^17]: [AS 2009 6863]
+[^18]: In der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter: www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
