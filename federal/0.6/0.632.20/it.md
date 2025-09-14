@@ -4,8 +4,8 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Accordo del 15 aprile 1994 che istituisce l'Organizzazione mondiale del commercio (con allegati)"
 lang: "it"
-version: "2022-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20220324/it/xml/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20220324-it-xml-11.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20250915/it/xml/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20250915-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>che istituisce l’Organizzazione mondiale del commercio
 
 Concluso a Marrakech il 15 aprile 1994<br>Approvato dall’Assemblea federale il 16 dicembre 1994[^1]<br>Ratificato dalla Svizzera con strumenti depositati il 1° giugno 1995<br>Entrato in vigore per la Svizzera il 1° luglio 1995
 
-(Stato 24 marzo 2022)
+(Stato 15 settembre 2025)
 
 Le Parti del presente Accordo
 
@@ -231,7 +231,37 @@ Allegato 1
 
 Allegato 1A:
 
-Accordi multilaterali sugli scambi di merci <br>Accordo generale sulle tariffe doganali e sul commercio 1994 <br>Accordo sull’agricoltura <br>Accordo sull’applicazione delle misure sanitarie e fitosanitarie <br>Accordo sui tessili e sull’abbigliamento <br>Accordo sugli ostacoli tecnici agli scambi <br>Accordo sulle misure relative agli investimenti che incidono sugli scambi <br>commerciali <br>Accordo relativo all’applicazione dell’articolo VI dell’Accordo generale <br>sulle tariffe doganali e sul commercio 1994 <br>Accordo relativo all’applicazione dell’articolo VII dell’Accordo generale sulle <br>tariffe doganali e sul commercio 1994 <br>Accordo sulle ispezioni pre-imbarco <br>Accordo relativo alle regole in materia di origine <br>Accordo relativo alle procedure in materia di licenze d’importazione <br>Accordo sulle sovvenzioni e sulle misure compensative <br>Accordo sulle misure di salvaguardia <br>Accordo sull’agevolazione degli scambi
+Accordi multilaterali sugli scambi di merci
+
+Accordo generale sulle tariffe doganali e sul commercio 1994
+
+Accordo sull’agricoltura
+
+Accordo sull’applicazione delle misure sanitarie e fitosanitarie
+
+Accordo sui tessili e sull’abbigliamento
+
+Accordo sugli ostacoli tecnici agli scambi
+
+Accordo sulle misure relative agli investimenti che incidono sugli scambi commerciali
+
+Accordo relativo all’applicazione dell’articolo VI dell’Accordo generale sulle tariffe doganali e sul commercio 1994
+
+Accordo relativo all’applicazione dell’articolo VII dell’Accordo generale sulle tariffe doganali e sul commercio 1994
+
+Accordo sulle ispezioni pre-imbarco
+
+Accordo relativo alle regole in materia di origine
+
+Accordo relativo alle procedure in materia di licenze d’importazione
+
+Accordo sulle sovvenzioni e sulle misure compensative
+
+Accordo sulle sovvenzioni alla pesca
+
+Accordo sulle misure di salvaguardia
+
+Accordo sull’agevolazione degli scambi
 
 Allegato 1B:
 
@@ -251,7 +281,15 @@ Meccanismo di esame delle politiche commerciali
 
 Allegato 4
 
-Accordi commerciali plurilaterali <br>Accordo relativo agli scambi di aeromobili civili <br>Accordo sugli appalti pubblici[^14] <br>Accordo internazionale sui prodotti lattiero-caseari[^15] <br>Accordo internazionale sulle carni bovine[^16]
+Accordi commerciali plurilaterali
+
+Accordo relativo agli scambi di aeromobili civili
+
+Accordo sugli appalti pubblici[^14]
+
+Accordo internazionale sui prodotti lattiero-caseari[^15]
+
+Accordo internazionale sulle carni bovine[^16]
 
 Allegato 1A
 
@@ -5465,6 +5503,222 @@ I paesi in via di sviluppo Membri non soggetti alle disposizioni dell’articolo
 - a) paesi meno avanzati indicati come tali dalle Nazioni Unite e che siano Membri dell’OMC;
 - b) ciascuno dei seguenti paesi in via di sviluppo Membri dell’OMC s’intenderà soggetto alle disposizioni applicabili ad altri paesi in via di sviluppo Membri ai sensi dell’articolo 27, paragrafo 2, lettera b), quando il PNL pro capite abbia raggiunto 1.000 USD annui[^200]: Bolivia, Camerun, Congo, Costa d’Avorio, Repubblica Dominicana, Egitto, Ghana, Guatemala, Guyana, India, Indonesia, Kenya, Marocco, Nicaragua, Nigeria, Pakistan, Filippine, Senegal, Sri Lanka e Zimbabwe.
 
+Allegato 1A.
+
+13
+
+bis
+
+# Accordo sulle sovvenzioni alla pesca
+
+Concluso a Ginevra il 17 giugno 2022<br>Ratificato dalla Svizzera con strumento depositato il 20 gennaio 2023<br>Entrato in vigore per la Svizzera il 15 settembre 2025
+
+###### Art. 1 Ambito di applicazione
+
+Il presente Accordo si applica alle sovvenzioni ai sensi dell’articolo 1 paragrafo 1 dell’Accordo sulle sovvenzioni e sulle misure compensative (di seguito «Accordo SMC»), che sono specifiche ai sensi dell’articolo 2 di tale accordo, accordate alla pesca di cattura selvatica marina e alle attività inerenti alla pesca in mare.[^201]<sup>,</sup>[^202]<sup>,</sup>[^203]
+
+###### Art. 2 Definizioni
+
+Ai fini del presente Accordo si applicano le seguenti definizioni:
+
+- a. «pesce»: tutte le specie di risorse biologiche marine, anche trasformate;
+- b. «pesca»: la ricerca, il richiamo, la localizzazione, la cattura, il prelievo o la raccolta di pesce o qualsiasi attività che consenta presumibilmente di richiamare, localizzare, catturare, prelevare o raccogliere pesce;
+- c. «attività inerenti alla pesca»: qualsiasi operazione di sostegno o preparazione alla pesca, compresi lo sbarco, il condizionamento, la trasformazione, il trasbordo o il trasporto di pesce che non è stato precedentemente sbarcato in un porto, nonché la messa a disposizione di personale, carburante, attrezzi e altre forniture in mare;
+- d. «nave»: qualsiasi nave, imbarcazione di altro tipo o barca utilizzata, attrezzata per essere utilizzata o destinata a essere utilizzata per la pesca o attività inerenti alla pesca;
+- e. «operatore»: il proprietario di una nave o qualsiasi persona che è responsabile della nave, la dirige o la controlla.
+
+###### Art. 3 Sovvenzioni che contribuiscono alla pesca illegale, non dichiarata e non regolamentata[^204]
+
+- 3.1 Nessun membro accorda o mantiene sovvenzioni a navi o operatori[^205] impegnati in attività di pesca illegale, non dichiarata e non regolamentata (di seguito «pesca INN») o in attività inerenti alla pesca a sostegno della pesca INN.
+- 3.2
+  Ai fini dell’articolo 3 paragrafo 1, una nave o un operatore sono considerati dediti alla pesca INN se ciò è accertato da uno dei soggetti seguenti[^206]<sup>,</sup>[^207]:
+  - a. un membro costiero, per le attività nelle zone sotto la sua giurisdizione; oppure
+  - b. uno Stato di bandiera membro dell’OMC, per le attività delle navi battenti la sua bandiera; oppure
+  - c. un’organizzazione regionale di gestione della pesca (di seguito «ORGP») o un accordo regionale di gestione della pesca (di seguito «ARGP») pertinente, in conformità delle norme e delle procedure di tale ORGP/ARGP e del diritto internazionale applicabile, anche mediante la fornitura di notifiche tempestive e informazioni pertinenti, nelle zone e per le specie di sua competenza.
+- 3.3 a. L’accertamento[^208] di cui all’articolo 3 paragrafo 2 si riferisce alla conclusione definitiva di un membro e/o all’iscrizione definitiva nell’elenco pertinente da parte di una ORGP / un ARGP, secondo cui una nave o un operatore ha praticato la pesca INN.
+  - b.
+    Ai fini dell’articolo 3 paragrafo 2 lettera a, il divieto di cui all’articolo 3 paragrafo 1 si applica se l’accertamento da parte del membro costiero si basa su informazioni fattuali pertinenti e se il membro costiero ha fornito allo Stato di bandiera membro dell’OMC e, se noto, al membro sovvenzionante, quanto segue:
+    - i) la notifica tempestiva, attraverso i canali appropriati, del fatto che una nave o un operatore è stato temporaneamente trattenuto in attesa di ulteriori indagini in merito alla pratica della pesca INN o che il membro costiero membro ha avviato un’indagine inerente alla pesca INN, compreso il riferimento a qualsiasi informazione fattuale, legge, regolamento o procedura amministrativa applicabile o altra misura pertinente;
+    - ii) l’opportunità di scambiare informazioni pertinenti[^209] prima di un accertamento, in modo da consentire che tali informazioni siano prese in considerazione nell’accertamento definitivo. Il membro costiero può specificare le modalità e il periodo di tempo in cui dovrebbe essere effettuato tale scambio di informazioni; nonché
+    - iii) la notifica dell’accertamento definitivo e delle eventuali sanzioni comminate, compresa, se del caso, la loro durata.
+- Il membro costiero notifica l’accertamento al comitato di cui all’articolo 9 paragrafo 1 (di seguito «comitato»).
+- 3.4 Il membro sovvenzionante tiene conto della natura, della gravità e della reiterazione della pesca INN praticata da una nave o da un operatore nel fissare la durata di applicazione del divieto di cui all’articolo 3 paragrafo 1. Il divieto di cui all’articolo 3 paragrafo 1 si applica almeno fino a quando la sanzione[^210] derivante dall’accertamento che fa scattare il divieto rimane in vigore o almeno finché la nave o l’operatore è iscritto nell’elenco di una ORGP / un ARGP, se quest’ultimo periodo è più lungo.
+- 3.5 Conformemente all’articolo 8 paragrafo 3, il membro sovvenzionante notifica al comitato le misure adottate ai sensi dell’articolo 3 paragrafo 1.
+- 3.6 Se uno Stato di approdo membro dell’OMC notifica a un membro sovvenzionante di avere motivi fondati per ritenere che una nave in uno dei suoi porti abbia praticato la pesca INN, il membro sovvenzionante tiene debitamente conto delle informazioni ricevute e intraprende le azioni che ritiene opportune in merito alle sue sovvenzioni.
+- 3.7 Ciascun membro dispone di leggi, regolamenti e/o procedure amministrative per garantire che le sovvenzioni di cui all’articolo 3 paragrafo 1, comprese le sovvenzioni esistenti al momento dell’entrata in vigore del presente Accordo, non siano accordate o mantenute.
+- 3.8 Per un periodo di due anni dalla data di entrata in vigore del presente Accordo, le sovvenzioni accordate o mantenute dai Paesi membri in sviluppo, compresi i Paesi membri meno avanzati, fino alla zona economica esclusiva (di seguito ZEE) e al suo interno non sono soggette ad azioni basate sugli articoli 3 paragrafo 1 e 10 del presente Accordo.
+
+###### Art. 4 Sovvenzioni riguardanti stock ittici sovrasfruttati
+
+- 4.1 Nessun membro accorda o mantiene sovvenzioni alla pesca o ad attività inerenti alla pesca riguardanti uno stock ittico sovrasfruttato.
+- 4.2 Ai fini del presente articolo, uno stock ittico è sovrasfruttato se è riconosciuto come tale dal membro costiero sotto la cui giurisdizione è effettuata la pesca o da una ORGP / un ARGP pertinente nelle zone e per le specie di sua competenza, sulla base delle migliori prove scientifiche a sua disposizione.
+- 4.3 In deroga all’articolo 4 paragrafo 1, un membro può accordare o mantenere le sovvenzioni di cui all’articolo 4 paragrafo 1, se tali sovvenzioni o altre misure sono attuate per ricostituire lo stock a un livello biologicamente sostenibile[^211].
+- 4.4 Per un periodo di due anni dalla data di entrata in vigore del presente Accordo, le sovvenzioni accordate o mantenute dai Paesi membri in sviluppo, compresi i Paesi membri meno avanzati, fino alla ZEE e al suo interno non sono soggette ad azioni basate sugli articoli 4 paragrafo 1 e 10 del presente Accordo.
+
+###### Art. 5 Altre sovvenzioni
+
+- 5.1 Nessun membro accorda o mantiene sovvenzioni alla pesca o ad attività inerenti alla pesca al di fuori della giurisdizione di un membro costiero o di uno Stato costiero non membro dell’OMC e al di fuori della competenza di una ORGP / un ARGP pertinente.
+- 5.2 Un membro presta particolare attenzione ed esercita la dovuta moderazione nell’accordare sovvenzioni a navi che non battono la bandiera di tale membro.
+- 5.3 Ciascun membro presta particolare attenzione ed esercita la dovuta moderazione nell’accordare sovvenzioni alla pesca o ad attività inerenti alla pesca riguardanti stock ittici il cui stato è sconosciuto.
+
+###### Art. 6 Disposizioni specifiche per i Paesi membri meno avanzati
+
+Ciascun membro esercita la dovuta moderazione nel sollevare questioni che coinvolgono un Paese membro meno avanzato e le soluzioni prese in considerazione tengono conto, se del caso, della situazione specifica del Paese membro meno avanzato in questione.
+
+###### Art. 7 Assistenza tecnica e rafforzamento delle capacità
+
+Ai fini dell’attuazione delle norme del presente Accordo sono fornite assistenza tecnica mirata e assistenza per il rafforzamento delle capacità ai Paesi membri in sviluppo, compresi i Paesi membri meno avanzati. A sostegno di tale assistenza è istituito un meccanismo di finanziamento volontario dell’OMC in cooperazione con le organizzazioni internazionali competenti, come l’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) e il Fondo internazionale per lo sviluppo agricolo. I contributi dei membri dell’OMC al meccanismo sono effettuati esclusivamente su base volontaria e non utilizzano risorse del bilancio ordinario.
+
+###### Art. 8 Notifica e trasparenza
+
+- 8.1
+  Fatto salvo l’articolo 25 dell’Accordo SMC e al fine di rafforzare e migliorare le notifiche delle sovvenzioni alla pesca e consentire una vigilanza più efficace dell’attuazione degli impegni in materia di sovvenzioni alla pesca, ciascun membro:
+  - a. fornisce le seguenti informazioni nell’ambito della regolare notifica delle sovvenzioni alla pesca ai sensi dell’articolo 25 dell’Accordo SMC[^212]<sup>,</sup>[^213]: tipo o genere dell’attività di pesca per cui è erogata la sovvenzione;
+  - b.
+    nella misura del possibile, fornisce le seguenti informazioni nell’ambito della regolare notifica delle sovvenzioni alla pesca ai sensi dell’articolo 25 dell’Accordo SMC:
+    - i) lo stato degli stock ittici in relazione alla pesca per cui è erogata la sovvenzione (ad es. se sono sovrasfruttati, sfruttati al massimo in modo sostenibile o sottosfruttati), unitamente ai parametri utilizzati, nonché l’indicazione se tali stock sono condivisi[^214] con qualsiasi altro membro o gestiti da una ORGP / un ARGP;
+    - ii) le misure di conservazione e gestione in atto per lo stock ittico interessato;
+    - iii) la capacità della flotta in relazione alla pesca per cui è erogata la sovvenzione;
+    - iv) il nome e il numero di identificazione del peschereccio o dei pescherecci beneficiari della sovvenzione; nonché
+    - v) i dati sulle catture suddivisi per specie o gruppo di specie in relazione alla pesca per cui è erogata la sovvenzione[^215].
+- 8.2 Ogni membro notifica al comitato per scritto e su base annuale un elenco delle navi e degli operatori per i quali ha accertato la pratica della pesca INN.
+- 8.3 Ciascun membro, entro un anno dalla data di entrata in vigore del presente Accordo, informa il comitato delle misure in atto o adottate per garantire l’attuazione e la gestione del presente Accordo, comprese le iniziative adottate per attuare i divieti di cui agli articoli 3, 4 e 5. Inoltre ciascun membro informa tempestivamente il comitato di eventuali modifiche apportate successivamente a tali misure e delle nuove misure adottate per attuare i divieti di cui all’articolo 3.
+- 8.4 Ciascun membro, entro un anno dalla data di entrata in vigore del presente Accordo, fornisce al comitato una descrizione del proprio regime di pesca, compresi i riferimenti alle proprie leggi, regolamenti e procedure amministrative pertinenti al presente Accordo, e informa tempestivamente il comitato di eventuali modifiche successive. Un membro può adempiere tale obbligo fornendo al comitato un collegamento elettronico aggiornato alla pagina Internet ufficiale del membro o a un’altra pagina Internet ufficiale contenenti le informazioni in questione.
+- 8.5 Ciascun membro può chiedere ulteriori informazioni al membro notificante in merito alle notifiche e alle informazioni fornite ai sensi del presente articolo. Il membro notificante risponde a tale richiesta il più rapidamente possibile, per scritto e in modo esauriente. Il membro che ritenga che non sia stata fornita una notifica o un’informazione ai sensi del presente articolo può sottoporre la questione all’attenzione dell’altro membro o del comitato.
+- 8.6 All’entrata in vigore del presente Accordo, i membri notificano per scritto al comitato qualsiasi ORGP/ARGP di cui sono parte. Tale notifica comprende almeno il testo dello strumento giuridico che istituisce l’ORGP/ARGP, la zona e le specie di sua competenza, le informazioni sullo stato degli stock ittici gestiti, una descrizione delle relative misure di conservazione e gestione, le norme e procedure che disciplinano gli accertamenti relativi alla pratica della pesca INN e gli elenchi aggiornati delle navi e/o degli operatori per i quali ha accertato la pratica della pesca INN. Tale notifica può essere presentata individualmente o da un gruppo di membri[^216]. Il comitato è informato senza indugio di ogni modifica relativa a tali informazioni. Il segretariato del comitato tiene un elenco delle ORGP / degli ARGP notificati ai sensi del presente articolo.
+- 8.7 I membri riconoscono che la notifica di una misura non pregiudica a) il suo status giuridico ai sensi dell’Accordo generale sulle tariffe doganali e sul commercio[^217] (GATT 1994), dell’Accordo SMC o del presente Accordo; b) gli effetti della misura conformemente all’Accordo SMC; o c) la natura della misura stessa.
+- 8.8 Nessuna disposizione del presente articolo obbliga a fornire informazioni riservate.
+
+###### Art. 9 Accordi istituzionali
+
+- 9.1 È istituito un comitato per le sovvenzioni alla pesca, composto da rappresentanti di ciascun membro. Il comitato elegge il suo presidente e si riunisce almeno due volte l’anno, nonché su richiesta di qualsiasi membro conformemente alle pertinenti disposizioni del presente Accordo. Il comitato espleta le funzioni ad esso attribuite a norma del presente Accordo o dai membri ed è a disposizione dei membri per consultazioni su qualunque questione attinente al funzionamento del presente Accordo o al conseguimento dei suoi obiettivi. Il segretariato dell’OMC funge da segretariato del comitato.
+- 9.2 Il comitato esamina tutte le informazioni fornite ai sensi degli articoli 3 e 8 e del presente articolo almeno ogni due anni.
+- 9.3 Ogni anno il comitato riesamina l’applicazione e il funzionamento del presente Accordo, tenendo conto dei suoi obiettivi. Ogni anno il comitato informa il consiglio per gli scambi di merci circa gli sviluppi intervenuti nel periodo esaminato.
+- 9.4 Entro cinque anni dalla data di entrata in vigore del presente Accordo, e successivamente ogni tre anni, il comitato riesamina il funzionamento del presente Accordo al fine di individuare tutte le modifiche necessarie per migliorarlo, tenendo conto dei suoi obiettivi. Ove opportuno, il comitato può presentare al consiglio per gli scambi di merci proposte di modifica del testo del presente Accordo basate, tra l’altro, sull’esperienza acquisita con la sua attuazione.
+- 9.5 Il comitato mantiene stretti contatti con la FAO e con altre organizzazioni internazionali competenti in materia di gestione della pesca, comprese le ORGP / gli ARGP interessati.
+
+###### Art. 10 Risoluzione delle controversie
+
+- 10.1 Le disposizioni degli articoli XXII e XXIII del GATT 1994[^218], quali elaborate e applicate dall’intesa sulla risoluzione delle controversie (DSU), si applicano alle consultazioni e alla risoluzione delle controversie nel quadro del presente Accordo, salvo specifica disposizione contraria contenuta nel presente Accordo[^219].
+- 10.2 Fatto salvo il paragrafo 1, le disposizioni dell’articolo 4 dell’Accordo SMC[^220] si applicano alle consultazioni e alla risoluzione delle controversie in relazione agli articoli 3, 4 e 5 del presente Accordo.
+
+###### Art. 11 Disposizioni finali
+
+- 11.1
+  Fatto salvo quanto previsto dagli articoli 3 e 4, nessuna disposizione del presente Accordo impedisce a un membro di accordare una sovvenzione per i soccorsi in caso di calamità[^221], a condizione che tale sovvenzione:
+  - a. si limiti ai soccorsi relativi a una calamità determinata;
+  - b. sia limitata all’area geografica interessata;
+  - c. sia limitata nel tempo; nonché
+  - d. nel caso di sovvenzioni alla ricostruzione, si limiti al ripristino della pesca e/o della flotta colpite al livello precedente la calamità.
+- 11.2 a. Il presente Accordo, comprese eventuali conclusioni, raccomandazioni e decisioni a esso relative, non ha implicazioni giuridiche in merito alle rivendicazioni territoriali o alle delimitazioni dei confini marittimi.
+  - b. Un panel istituito ai sensi dell’articolo 10 del presente Accordo non formula conclusioni in merito a domande che gli impongano di basare le sue conclusioni su rivendicazioni territoriali o delimitazioni dei confini marittimi[^222].
+- 11.3 Nessuna disposizione del presente Accordo può essere interpretata o applicata in modo tale da pregiudicare la giurisdizione, i diritti e gli obblighi dei membri derivanti dal diritto internazionale, compreso il diritto del mare[^223].
+- 11.4 Salvo se diversamente disposto, nessuna disposizione del presente Accordo implica che un membro sia vincolato dalle misure o dalle decisioni di qualsiasi ORGP/ARGP di cui non sia parte o sia parte non contraente, né che le riconosca.
+- 11.5 Il presente Accordo non modifica né annulla qualsivoglia diritto e obbligo previsto dall’Accordo SMC.
+
+###### Art. 12 Abrogazione dell’Accordo in caso di mancata adozione di norme complete
+
+Se entro quattro anni dall’entrata in vigore del presente Accordo non sono adottate norme complete, e salvo diversa decisione del Consiglio generale, il presente Accordo è immediatamente abrogato.
+
+Campo d’applicazione il 28 ottobre 2026
+
+| Stati partecipanti | Ratifica |  | Entrata in vigore |  |
+|---|---|---|---|---|
+| Albania | 23 ottobre | 2023 | 15 settembre | 2025 |
+| Antigua e Barbuda | 3 aprile | 2025 | 15 settembre | 2025 |
+| Arabia Saudita | 26 febbraio | 2024 | 15 settembre | 2025 |
+| Argentina | 22 luglio | 2025 | 15 settembre | 2025 |
+| Australia | 23 ottobre | 2023 | 15 settembre | 2025 |
+| Bahrein | 28 aprile | 2025 | 15 settembre | 2025 |
+| Barbados | 14 febbraio | 2024 | 15 settembre | 2025 |
+| Belize | 16 giugno | 2023 | 15 settembre | 2025 |
+| Benin | 19 luglio | 2024 | 15 settembre | 2025 |
+| Botswana | 16 giugno | 2023 | 15 settembre | 2025 |
+| Brasile | 15 settembre | 2025 | 15 settembre | 2025 |
+| Brunei | 26 febbraio | 2024 | 15 settembre | 2025 |
+| Burkina Faso | 16 ottobre | 2024 | 15 settembre | 2025 |
+| Cambogia | 6 maggio | 2024 | 15 settembre | 2025 |
+| Camerun | 16 dicembre | 2024 | 15 settembre | 2025 |
+| Canada | 2 maggio | 2023 | 15 settembre | 2025 |
+| Capo Verde | 26 gennaio | 2024 | 15 settembre | 2025 |
+| Ciad | 26 febbraio | 2024 | 15 settembre | 2025 |
+| Cile | 12 dicembre | 2023 | 15 settembre | 2025 |
+| Cina | 27 giugno | 2023 | 15 settembre | 2025 |
+| Hong Kong | 21 agosto | 2023 | 15 settembre | 2025 |
+| Macao | 19 ottobre | 2023 | 15 settembre | 2025 |
+| Colombia | 19 marzo | 2025 | 15 settembre | 2025 |
+| Comore | 21 agosto | 2024 | 15 settembre | 2025 |
+| Congo (Kinshasa) | 11 luglio | 2024 | 15 settembre | 2025 |
+| Corea del Sud | 23 ottobre | 2023 | 15 settembre | 2025 |
+| Costa Rica | 15 novembre | 2024 | 15 settembre | 2025 |
+| Cuba | 23 ottobre | 2023 | 15 settembre | 2025 |
+| Costa d’Avorio | 23 ottobre | 2023 | 15 settembre | 2025 |
+| Dominica | 14 febbraio | 2024 | 15 settembre | 2025 |
+| Ecuador | 9 ottobre | 2024 | 15 settembre | 2025 |
+| Emirati Arabi Uniti | 16 maggio | 2023 | 15 settembre | 2025 |
+| Figi | 24 ottobre | 2023 | 15 settembre | 2025 |
+| Filippine | 27 febbraio | 2024 | 15 settembre | 2025 |
+| Gabon | 12 luglio | 2023 | 15 settembre | 2025 |
+| Gambia | 13 dicembre | 2023 | 15 settembre | 2025 |
+| Georgia | 19 maggio | 2025 | 15 settembre | 2025 |
+| Ghana | 2 luglio | 2025 | 15 settembre | 2025 |
+| Giappone | 3 luglio | 2023 | 15 settembre | 2025 |
+| Giordania | 23 luglio | 2024 | 15 settembre | 2025 |
+| Guatemala | 10 marzo | 2025 | 15 settembre | 2025 |
+| Haiti | 21 febbraio | 2024 | 15 settembre | 2025 |
+| Islanda | 10 maggio | 2023 | 15 settembre | 2025 |
+| Israele | 22 gennaio | 2025 | 15 settembre | 2025 |
+| Kazakistan | 1° luglio | 2024 | 15 settembre | 2025 |
+| Kenya | 15 settembre | 2025 | 15 settembre | 2025 |
+| Kuwait | 22 ottobre | 2024 | 15 settembre | 2025 |
+| Laos | 13 maggio | 2024 | 15 settembre | 2025 |
+| Lesotho | 20 maggio | 2025 | 15 settembre | 2025 |
+| Macedonia del Nord | 28 febbraio | 2025 | 15 settembre | 2025 |
+| Malawi | 28 maggio | 2025 | 15 settembre | 2025 |
+| Malaysia | 26 febbraio | 2024 | 15 settembre | 2025 |
+| Mali | 8 ottobre | 2025 | 8 ottobre | 2025 |
+| Mauritania | 10 novembre | 2025 | 10 novembre | 2025 |
+| Maurizio | 13 maggio | 2024 | 15 settembre | 2025 |
+| Moldova | 8 aprile | 2025 | 15 settembre | 2025 |
+| Montenegro | 14 giugno | 2024 | 15 settembre | 2025 |
+| Nepal | 18 agosto | 2025 | 15 settembre | 2025 |
+| Nicaragua | 2 giugno | 2025 | 15 settembre | 2025 |
+| Nigeria | 12 giugno | 2023 | 15 settembre | 2025 |
+| Norvegia | 26 febbraio | 2024 | 15 settembre | 2025 |
+| Nuova Zelanda <sup>a</sup> | 6 settembre | 2023 | 15 settembre | 2025 |
+| Oman | 8 ottobre | 2025 | 8 ottobre | 2025 |
+| Pakistan | 20 marzo | 2025 | 15 settembre | 2025 |
+| Panama | 12 giugno | 2025 | 15 settembre | 2025 |
+| Perù* | 19 luglio | 2023 | 15 settembre | 2025 |
+| Qatar | 22 maggio | 2024 | 15 settembre | 2025 |
+| Regno Unito | 13 dicembre | 2023 | 15 settembre | 2025 |
+| Guernsey | 13 dicembre | 2023 | 15 settembre | 2025 |
+| Isola di Man | 13 dicembre | 2023 | 15 settembre | 2025 |
+| Jersey | 13 dicembre | 2023 | 15 settembre | 2025 |
+| Ruanda | 26 febbraio | 2024 | 15 settembre | 2025 |
+| Russia | 18 marzo | 2024 | 15 settembre | 2025 |
+| Saint Kitts e Nevis | 7 novembre | 2025 | 7 novembre | 2025 |
+| Saint Lucia | 23 ottobre | 2023 | 15 settembre | 2025 |
+| Seychelles | 10 marzo | 2023 | 15 settembre | 2025 |
+| Senegal | 14 febbraio | 2024 | 15 settembre | 2025 |
+| Sierra Leone | 19 luglio | 2024 | 15 settembre | 2025 |
+| Singapore | 10 febbraio | 2023 | 15 settembre | 2025 |
+| Sri Lanka | 6 agosto | 2025 | 15 settembre | 2025 |
+| Stati Uniti | 11 aprile | 2023 | 15 settembre | 2025 |
+| Sudafrica | 1° marzo | 2024 | 15 settembre | 2025 |
+| Svizzera | 20 gennaio | 2023 | 15 settembre | 2025 |
+| Taiwan (Taipei cinese) | 18 febbraio | 2025 | 15 settembre | 2025 |
+| Timor Est | 30 agosto | 2024 | 15 settembre | 2025 |
+| Togo | 26 febbraio | 2024 | 15 settembre | 2025 |
+| Tonga | 15 settembre | 2025 | 15 settembre | 2025 |
+| Turchia | 26 febbraio | 2024 | 15 settembre | 2025 |
+| Ucraina | 17 agosto | 2023 | 15 settembre | 2025 |
+| Unione europea (UE) | 7 giugno | 2023 | 15 settembre | 2025 |
+| Uruguay | 14 febbraio | 2024 | 15 settembre | 2025 |
+| Vietnam | 15 settembre | 2025 | 15 settembre | 2025 |
+| Zambia | 14 luglio | 2025 | 15 settembre | 2025 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale del commercio (OMC) all’indirizzo www.wto.org/english/res_e/booksp_e/ <br>sli_e/12AFS.pdf oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il presente Accordo non si applica a Tokelau. |  |  |  |  |
+
 Allegato 1A.14
 
 # Accordo<br>sulle misure di salvaguardia
@@ -5493,597 +5747,29 @@ Allegato 1A.15
 
 Concluso a Ginevra il 27 novembre 2014
 
-Approvato dall’Assemblea federale il 20 marzo 2015<sup>[^201]</sup>
+Approvato dall’Assemblea federale il 20 marzo 2015<sup>[^224]</sup>
 
 Ratificato dalla Svizzera con strumento depositato il 2 settembre 2015
 
 Entrato in vigore per la Svizzera il 22 febbraio 2017
 
-## Sezione I
+## Preambolo
 
-###### Art. 1 Pubblicazione e disponibilità delle informazioni
+I Paesi membri,
 
-**1** Pubblicazione
+*tenuto conto* dei negoziati avviati in seguito alla Dichiarazione ministeriale di Doha;
 
-1.1 Ogni Paese membro pubblica tempestivamente le informazioni seguenti in modo non discriminatorio e facilmente accessibile al fine di consentire ai Governi, ai commercianti e ad altre parti interessate di prenderne conoscenza:
+*richiamando* e riaffermando il mandato e i principi sanciti nel paragrafo 27 della Dichiarazione ministeriale di Doha (WT/MIN(01)/DEC/1), nell’allegato D della Decisione sul programma di lavoro di Doha adottata dal Consiglio generale il 1° agosto 2004 (WT/L/579) e nel paragrafo 33 dell’allegato E della Dichiarazione ministeriale di Hong Kong (WT/MIN(05)/DEC);
 
-- (a) procedure d’importazione, esportazione e transito (incluse le procedure nei porti, negli aeroporti e negli altri punti di entrata) e moduli e documenti richiesti;
-- (b) aliquote di dazio applicate e tasse di qualsiasi tipo applicate all’importazione o all’esportazione o in occasione dell’importazione o dell’esportazione;
-- (c) tariffe e imposizioni applicate da o per organismi governativi all’importazione, all’esportazione o al transito o in occasione dell’importazione, dell’esportazione o del transito;
-- (d) norme per la classificazione o la valutazione dei prodotti a scopi doganali;
-- (e) leggi, regolamenti e decisioni amministrative di applicazione generale relative alle regole d’origine;
-- (f) restrizioni o divieti d’importazione, esportazione o transito;
-- (g) sanzioni previste in caso di inosservanza delle formalità d’importazione, esportazione o transito;
-- (h) procedure di ricorso o di riesame;
-- (i) accordi o parti di accordi conclusi con uno o più Paesi per quanto riguarda l’importazione, l’esportazione o il transito; e
-- (j) procedure relative all’amministrazione dei contingenti doganali.
+*animati* dal desiderio di chiarire e migliorare aspetti rilevanti degli articoli V, VIII e X del GATT 1994 e nell’intento di accelerare ulteriormente la circolazione, lo svincolo e lo sdoganamento delle merci, comprese le merci in transito;
 
-1.2 Nessun punto delle presenti disposizioni è interpretato come un obbligo di pubblicare o di fornire informazioni in una lingua diversa da quella del Paese membro, fatte salve le disposizioni del sottoparagrafo 2.2.
+*riconoscendo* le particolari esigenze dei Paesi membri in sviluppo e soprattutto dei Paesi membri meno avanzati e animati dal desiderio di accrescere l’assistenza e il sostegno per il rafforzamento delle capacità (*capacity building*) in quest’ambito;
 
-**2** Informazioni disponibili su Internet
+*riconoscendo* la necessità di un’effettiva cooperazione tra i Paesi membri sulle questioni inerenti l’agevolazione degli scambi e il rispetto delle esigenze in materia doganale,
 
-2.1 Ogni Paese membro mette a disposizione su Internet e aggiorna, per quanto possibile e se opportuno, le informazioni seguenti:
+convengono quanto segue:
 
-- (a) una descrizione[^202] delle sue procedure d’importazione, esportazione e transito, comprese le procedure di ricorso o di riesame, che informi i Governi, i commercianti e altre parti interessate sulle formalità pratiche necessarie ai fini dell’importazione, dell’esportazione e del transito;
-- (b) i moduli e i documenti richiesti per l’importazione verso o l’esportazione dal suo territorio o per il transito attraverso il suo territorio;
-- (c) le coordinate del suo punto o dei suoi punti d’informazione.
-
-2.2 Ogniqualvolta ciò sia possibile, la descrizione di cui al sottoparagrafo 2.1 lettera (a) è anche messa a disposizione in una lingua ufficiale dell’OMC.
-
-2.3 I Paesi membri sono invitati a mettere a disposizione su Internet altre informazioni relative al commercio, compresi la legislazione rilevante in materia di commercio e gli altri elementi di cui al sottoparagrafo 1.1.
-
-**3** Punti d’informazione
-
-3.1 Ogni Paese membro istituisce o mantiene, nel limite delle risorse di cui dispone, uno o più punti d’informazione per rispondere a richieste pertinenti presentate da Governi, commercianti e altre parti interessate sulle questioni di cui al sottoparagrafo 1.1 e per fornire i moduli e i documenti richiesti di cui al sottoparagrafo 1.1 lettera (a).
-
-3.2 I Paesi membri che fanno parte di un’unione doganale o che partecipano a un processo d’integrazione regionale possono istituire o mantenere punti d’informazione comuni a livello regionale per adempiere la disposizione di cui al sottoparagrafo 3.1 relativa alle procedure comuni.
-
-3.3 I Paesi membri sono invitati a non esigere il pagamento di una tariffa per le risposte alle richieste di informazioni o per la trasmissione dei moduli e dei documenti richiesti. All’occorrenza, i Paesi membri limitano l’importo delle tariffe e delle imposizioni applicate al costo approssimativo dei servizi resi.
-
-3.4 I punti d’informazione rispondono alle richieste di informazioni e forniscono i moduli e i documenti entro un termine ragionevole fissato da ciascun Paese membro, che può variare secondo la natura o la complessità della richiesta.
-
-**4** Notifica
-
-Ogni Paese membro notifica al Comitato per l’agevolazione degli scambi istituito in base all’articolo 23 sottoparagrafo 1.1 (denominato nel presente Accordo «Comitato»):
-
-- (a) il o i luoghi ufficiali in cui sono pubblicate le informazioni di cui al sottoparagrafo 1.1 lettere (a)–(j);
-- (b) l’indirizzo URL del o dei siti Internet di cui al sottoparagrafo 2.1; e
-- (c) le coordinate dei punti d’informazione di cui al sottoparagrafo 3.1.
-
-###### Art. 2 Possibilità di presentare osservazioni e informazioni prima dell’entrata in vigore e consultazioni
-
-**1** Possibilità di presentare osservazioni e informazioni prima dell’entrata in vigore
-
-1.1 Ogni Paese membro offre ai commercianti e alle altre parti interessate, per quanto possibile e compatibilmente con il suo diritto nazionale e il suo sistema giuridico, delle possibilità e un termine adeguato per presentare osservazioni sulle proposte di introduzione o di modifica di leggi e regolamenti di applicazione generale relative alla circolazione, allo svincolo e allo sdoganamento delle merci, comprese le merci in transito.
-
-1.2 Ogni Paese membro garantisce, per quanto possibile e compatibilmente con il suo diritto nazionale e il suo sistema giuridico, che le leggi e i regolamenti di applicazione generale nuove o modificate relative alla circolazione, allo svincolo e allo sdoganamento delle merci, comprese le merci in transito, siano pubblicate o che le informazioni in merito siano altrimenti messe a disposizione del pubblico il più presto possibile prima della loro entrata in vigore, in modo da consentire ai commercianti e alle altre parti interessate di prenderne conoscenza.
-
-1.3 Le modifiche delle aliquote di dazio o delle aliquote tariffarie, le misure di attenuazione, le misure la cui efficacia sarebbe ridotta in seguito al rispetto dei sottoparagrafi 1.1 o 1.2, le misure applicate in caso d’urgenza o minime modifiche del diritto nazionale e del sistema giuridico sono escluse dai sottoparagrafi 1.1 e 1.2.
-
-**2** Consultazioni
-
-Ogni Paese membro prevede, se opportuno, regolari consultazioni tra i suoi organismi di frontiera e i commercianti o le altre parti interessate insediate sul suo territorio.
-
-###### Art. 3 Decisioni anticipate
-
-<sup>1.</sup> Ogni Paese membro pronuncia una decisione anticipata in modo ragionevole, entro un termine adeguato, all’attenzione del richiedente che ha presentato una richiesta scritta contenente tutte le informazioni necessarie. Se un Paese membro si rifiuta di pronunciare una decisione anticipata, lo notifica tempestivamente al richiedente per iscritto indicando i fatti rilevanti e la base su cui si fonda la sua decisione.
-
-<sup>2.</sup>
-
-Un Paese membro può rifiutarsi di pronunciare una decisione anticipata all’attenzione del richiedente se la questione sollevata nella richiesta:
-
-- (a) è già oggetto di una procedura avviata dal richiedente presso un organismo governativo, una corte di appello o un tribunale; o
-- (b) è già stata oggetto di una decisione di una corte di appello o di un tribunale.
-
-<sup>3.</sup> La decisione anticipata è valida per un periodo ragionevole dopo che è stata pronunciata, a meno che il diritto, i fatti o le circostanze che l’hanno motivata non siano cambiati.
-
-<sup>4.</sup> Se un Paese membro annulla, modifica o invalida la decisione anticipata, lo notifica per iscritto al richiedente indicando i fatti rilevanti e la base su cui si fonda la sua decisione. Un Paese membro può annullare, modificare o invalidare con effetto retroattivo la decisione anticipata soltanto se tale decisione era basata su informazioni incomplete, inesatte, false o fuorvianti.
-
-<sup>5.</sup> Una decisione anticipata pronunciata da un Paese membro è vincolante per quest’ultimo nei confronti del richiedente che l’ha chiesta. Il Paese membro può prevedere che la decisione anticipata sia vincolante per il richiedente.
-
-<sup>6.</sup>
-
-Ogni Paese membro pubblica almeno:
-
-- (a) i requisiti relativi all’applicazione di una decisione anticipata, comprese le informazioni che devono essere fornite e la forma della loro presentazione;
-- (b) il termine entro il quale pronuncerà una decisione anticipata; e
-- (c) la durata di validità della decisione anticipata.
-
-<sup>7.</sup> Ogni Paese membro provvede affinché, su domanda scritta di un richiedente, si proceda a un riesame della decisione anticipata o della decisione di annullarla, modificarla o invalidarla.[^203]
-
-<sup>8.</sup> Ogni Paese membro si sforza di rendere pubblicamente accessibili tutte le informazioni sulle decisioni anticipate che ritiene possano risultare di particolare interesse anche per le altre parti coinvolte, tenendo conto della necessità di tutelare le informazioni commerciali confidenziali.
-
-<sup>9.</sup> Definizioni e campo d’applicazione
-
-- (a)
-  Con l’espressione «decisione anticipata» s’intende una decisione scritta comunicata da un Paese membro al richiedente prima dell’importazione di una merce a cui si riferisce la richiesta, che stabilisce il trattamento accordato dal Paese membro alla merce al momento dell’importazione per quanto riguarda:
-  - (i) la classificazione tariffaria della merce; e
-  - (ii) l’origine della merce.[^204]
-- (b)
-  Oltre alle decisioni anticipate definite alla lettera (a), i Paesi membri sono invitati a pronunciare decisioni anticipate per quanto riguarda:
-  - (i) il metodo o i criteri adeguati da utilizzare per determinare il valore doganale in base a un insieme particolare di fatti, e la loro applicazione;
-  - (ii) l’applicazione dei requisiti del Paese membro in materia di sgravi o esenzioni dai dazi doganali;
-  - (iii) l’applicazione dei requisiti del Paese membro in materia di contingenti, compresi i contingenti tariffari; e
-  - (iv) qualsiasi altra questione per la quale un Paese membro considera opportuno pronunciare una decisione anticipata.
-- (c) Con il termine «richiedente» s’intende un esportatore, un importatore o qualsiasi persona che presenti validi motivi, o il suo rappresentante.
-- (d) Un Paese membro può esigere che il richiedente abbia un rappresentante legale o che sia registrato sul suo territorio. Per quanto possibile, tali prescrizioni non limitano le categorie di persone che possono chiedere di beneficiare di decisioni anticipate, tenuto conto in particolare delle esigenze specifiche delle piccole e medie imprese. Questi requisiti devono essere chiare e trasparenti e non devono costituire un mezzo di discriminazione arbitraria o ingiustificata.
-
-###### Art. 4 Procedure di ricorso o di riesame
-
-<sup>1.</sup>
-
-Ogni Paese membro prevede che qualsiasi persona oggetto di una decisione amministrativa[^205] pronunciata dalle dogane abbia diritto, sul suo territorio:
-
-- a) a presentare ricorso o a richiedere un riesame amministrativo presso un’autorità amministrativa superiore al funzionario o al servizio che ha pronunciato la decisione, o indipendente da questi ultimi;
-- e/o
-- (b) a presentare ricorso o a richiedere un riesame giudiziario in merito alla decisione.
-
-<sup>2.</sup> La legislazione di un Paese membro può esigere che, prima che venga presentato un ricorso o avviato un riesame giudiziario, abbia luogo un ricorso o un riesame amministrativo.
-
-<sup>3.</sup> Ogni Paese membro garantisce che le sue procedure di ricorso o di riesame siano applicate in modo non discriminatorio.
-
-<sup>4.</sup>
-
-Ogni Paese membro garantisce che, nel caso in cui la decisione sul ricorso o sul riesame ai sensi del paragrafo 1 lettera (a) non sia stata pronunciata:
-
-- (a) entro i termini prefissati specificati nelle sue leggi o regolamenti; o
-- (b) senza indebito ritardo,
-
-il richiedente abbia il diritto di presentare un altro ricorso o di richiedere un altro riesame presso l’autorità amministrativa o l’autorità giudiziaria, o di adire in altro modo l’autorità giudiziaria.[^206]
-
-<sup>5.</sup> Ogni Paese membro garantisce che la persona di cui al paragrafo 1 sia informata sui motivi della decisione amministrativa affinché possa avviare le procedure di ricorso o di riesame nel caso in cui ciò sia necessario.
-
-<sup>6.</sup> Ogni Paese membro è invitato a rendere applicabili le disposizioni del presente articolo a una decisione amministrativa pronunciata da un organismo di frontiera competente che non siano le dogane.
-
-###### Art. 5 Altre misure volte a rafforzare l’imparzialità, la non-discriminazione e la trasparenza
-
-**1** Notifiche di controlli o di ispezioni rafforzati
-
-Se un Paese membro adotta o mantiene un sistema di emissione di notifiche o istruzioni alle sue autorità interessate al fine di innalzare il livello dei controlli o delle ispezioni alla frontiera per quanto riguarda i prodotti alimentari, le bevande o i mangimi che sono oggetto di notifiche o istruzioni ai fini della protezione della vita e della salute delle persone e degli animali o della preservazione dei vegetali sul suo territorio, alle modalità di emissione, abrogazione o sospensione di queste notifiche o istruzioni si applicano le seguenti norme:
-
-- (a) il Paese membro può, se opportuno, emettere la notifica o l’istruzione in base al rischio;
-- (b) il Paese membro può emettere la notifica o l’istruzione in modo che sia uniformemente applicabile soltanto ai punti di entrata in cui vigono le condizioni sanitarie e fitosanitarie sulle quali si basa la notifica o l’istruzione;
-- (c) il Paese membro abroga la notifica o l’istruzione o la sospende tempestivamente se le circostanze che l’hanno motivata non sussistono più o se le nuove circostanze possono essere affrontate in modo meno restrittivo per il commercio; e
-- (d) un Paese membro che decida di annullare o di sospendere la notifica o l’istruzione pubblica tempestivamente, se opportuno, l’annuncio dell’annullamento o della sospensione della notifica o dell’istruzione in modo non discriminatorio e facilmente accessibile, o informa il Paese membro esportatore o l’importatore.
-
-**2**Ritenzione di merci
-
-Un Paese membro informa tempestivamente il trasportatore o l’importatore nel caso in cui merci dichiarate per l’importazione siano trattenute a scopo d’ispezione dalle dogane o da qualsiasi altra autorità competente.
-
-**3**Procedure di prova
-
-3.1 Su richiesta, un Paese membro può offrire la possibilità di una seconda prova in caso di esito sfavorevole della prima, effettuata su un campione di merci dichiarate per l’importazione prelevato all’arrivo.
-
-3.2 Un Paese membro pubblica, in modo non discriminatorio e facilmente accessibile, il nome e l’indirizzo del laboratorio in cui la prova può essere effettuata o fornisce queste informazioni all’importatore quando questa possibilità è prevista ai sensi del sottoparagrafo 3.1.
-
-3.3 Un Paese membro esamina l’esito dell’eventuale seconda prova effettuata ai sensi del sottoparagrafo 3.1 per lo svincolo e lo sdoganamento delle merci e, se opportuno, accetta tale esito.
-
-###### Art. 6 Norme in materia di tariffe e imposizioni applicate all’importazione e all’esportazione o in occasione dell’importazione e dell’esportazione nonché di sanzioni
-
-**1**Norme generali in materia di tariffe e imposizioni applicate all’importazione e all’esportazione o in occasione dell’importazione e dell’esportazione nonché di sanzioni
-
-1.1 Le disposizioni del paragrafo 1 si applicano a tutte le tariffe e le imposizioni che non siano i dazi all’importazione e all’esportazione e le tasse di cui all’articolo III del GATT 1994 applicate dai Paesi membri all’importazione o all’esportazione o in occasione dell’importazione e dell’esportazione di merci.
-
-1.2 Le informazioni su tariffe e imposizioni sono pubblicate conformemente all’articolo 1. Esse includono le tariffe e le imposizioni che saranno applicate, il motivo di tali tariffe e imposizioni, l’autorità responsabile e il momento e le modalità del pagamento.
-
-1.3 Tra la pubblicazione di tariffe e imposizioni nuove o modificate e la loro entrata in vigore è accordato un termine adeguato, salvo in caso d’urgenza. Tali tariffe e imposizioni non sono applicate finché non siano state pubblicate informazioni in merito.
-
-1.4 Ogni Paese membro esamina periodicamente le sue tariffe e imposizioni al fine di ridurne, per quanto possibile, il numero e la varietà.
-
-**2** Norme specifiche in materia di tariffe e imposizioni ai fini del trattamento doganale applicate all’importazione e all’esportazione o in occasione dell’importazione e dell’esportazione
-
-Le tariffe e le imposizioni ai fini del trattamento doganale:
-
-- (i) sono limitate all’importo corrispondente al costo approssimativo dei servizi resi per l’operazione d’importazione o di esportazione specifica in questione o in occasione di tale operazione; e
-- (ii) non sono obbligatoriamente legate a un’operazione d’importazione o di esportazione specifica, a condizione che siano riscosse per servizi strettamente legati al trattamento doganale delle merci.
-
-**3**Norme in materia di sanzioni
-
-3.1 Ai fini del paragrafo 3, con il termine «sanzioni» s’intendono le sanzioni applicate dall’amministrazione doganale di un Paese membro in caso di violazioni di leggi, regolamenti o prescrizioni procedurali.
-
-3.2 Ogni Paese membro garantisce che le sanzioni previste in caso di violazioni leggi, regolamenti o prescrizioni procedurali in materia doganale siano applicate unicamente alla o alle persone responsabili della violazione ai sensi della sua legislazione.
-
-3.3 La sanzione applicata dipende dai fatti e dalle circostanze del caso ed è proporzionale al grado e alla gravità della violazione.
-
-3.4 Ogni Paese membro garantisce che manterrà misure per evitare:
-
-- (a) i conflitti d’interesse nella determinazione e nella riscossione di sanzioni e dazi; e
-- (b) la creazione di un incentivo per la determinazione o la riscossione di una sanzione incompatibile con il sottoparagrafo 3.3.
-
-3.5 Ogni Paese membro garantisce che, qualora sia applicata una sanzione per violazione di leggi, regolamenti o prescrizioni procedurali in materia doganale, sia fornita alla o alle persone a cui è applicata la sanzione una spiegazione scritta che specifichi il tipo di violazione e la legge, il regolamento o la procedura in base alle quali sono stati prescritti l’importo o il tipo di sanzione.
-
-3.6 Se una persona divulga volontariamente all’amministrazione doganale di un Paese membro le circostanze di una violazione di una legge, un regolamento o una prescrizione procedurale in materia doganale prima che l’amministrazione doganale sia venuta a conoscenza della violazione, il Paese membro è invitato, se opportuno, a considerare questo fatto come una potenziale attenuante nei confronti di questa persona.
-
-3.7 Le disposizioni del presente paragrafo si applicano alle sanzioni concernenti il traffico in transito di cui al sottoparagrafo 3.1.
-
-###### Art. 7 Svincolo e sdoganamento delle merci
-
-**1** Trattamento prima dell’arrivo
-
-1.1 Ogni Paese membro adotta o mantiene procedure che consentano di presentare la documentazione relativa all’importazione e le altre informazioni richieste, compresi i manifesti, per poter iniziare il trattamento prima dell’arrivo delle merci al fine di accelerare lo svincolo di queste ultime al loro arrivo.
-
-1.2 Ogni Paese membro prevede, se opportuno, il previo deposito di documenti in forma elettronica per il trattamento prima dell’arrivo di tali documenti.
-
-**2**Pagamento elettronico
-
-Ogni Paese membro adotta o mantiene, per quanto possibile, procedure che consentano di pagare per via elettronica dazi, tasse, tariffe e imposizioni riscossi dalle dogane all’importazione e all’esportazione.
-
-**3**Separazione dello svincolo dalla determinazione finale di dazi doganali, tasse, tariffe e imposizioni
-
-3.1 Ogni Paese membro adotta o mantiene procedure che consentano lo svincolo delle merci prima della determinazione finale di dazi doganali, tasse, tariffe e imposizioni se questi elementi non sono stati determinati prima dell’arrivo, all’arrivo, o il più rapidamente possibile dopo l’arrivo e a condizione che siano adempiute tutte le altre prescrizioni regolamentari.
-
-3.2 Come condizione di questo svincolo, un Paese membro può esigere:
-
-- (a) il pagamento di dazi doganali, tasse, tariffe e imposizioni determinati prima o al momento dell’arrivo delle merci e una garanzia per qualsiasi importo non ancora determinato, sotto forma di una cauzione, un deposito o un altro strumento adeguato previsto nelle sue leggi e regolamenti; o
-- (b) una garanzia sotto forma di una cauzione, un deposito o un altro strumento adeguato previsto nelle sue leggi e regolamenti.
-
-3.3 La garanzia non supera l’importo richiesto dal Paese membro per garantire il pagamento di dazi doganali, tasse, tariffe e imposizioni dovuti in definitiva per le merci coperte dalla garanzia.
-
-3.4 Nel caso in cui sia individuata una violazione passibile di sanzione pecuniaria o di multa, può essere richiesta una garanzia per le sanzioni e le multe applicabili.
-
-3.5 La garanzia di cui ai sottoparagrafi 3.2 e 3.4 è liberata quando non è più richiesta.
-
-3.6 Nessun punto delle presenti disposizioni pregiudica il diritto di un Paese membro di esaminare, trattenere, sequestrare o confiscare le merci o di trattarle in modo che non sia altrimenti incompatibile con i diritti e gli obblighi dei Paesi membri nell’ambito dell’OMC.
-
-**4** Gestione dei rischi
-
-4.1 Ogni Paese membro adotta o mantiene, per quanto possibile, un sistema di gestione dei rischi per i controlli doganali.
-
-4.2 Ogni Paese membro concepisce e applica la gestione dei rischi in modo da evitare discriminazioni arbitrarie e ingiustificate o restrizioni dissimulate al commercio internazionale.
-
-4.3 Ogni Paese membro concentra i controlli doganali e, per quanto possibile, gli altri controlli rilevanti alla frontiera sulle spedizioni ad alto rischio e accelera lo svincolo delle spedizioni a basso rischio. Un Paese membro può anche selezionare, su base casuale, delle spedizioni da sottoporre a tali controlli nell’ambito del suo sistema di gestione dei rischi.
-
-4.4 Ogni Paese membro basa la gestione dei rischi su una valutazione dei rischi fondata su criteri di selezione adeguati. Tali criteri possono includere, tra l’altro, il codice del Sistema armonizzato, la natura e la descrizione delle merci, il Paese d’origine, il Paese dal quale sono spedite le merci, il valore delle merci, il livello di rispetto delle prescrizioni da parte dei commercianti e il tipo di mezzi di trasporto.
-
-**5**Controllo dopo lo sdoganamento
-
-5.1 Al fine di accelerare lo svincolo delle merci, ogni Paese membro adotta o mantiene un controllo dopo lo sdoganamento per garantire il rispetto delle leggi e dei regolamenti doganali e di altre leggi e regolamenti connessi.
-
-5.2 Ai fini del controllo dopo lo sdoganamento, ogni Paese membro seleziona una persona o una spedizione in funzione dei rischi, il che può includere adeguati criteri di selezione. Ogni Paese membro effettua in modo trasparente i controlli dopo lo sdoganamento. Se la persona è coinvolta nel processo di controllo e i risultati ottenuti sono convincenti, il Paese membro notifica senza indugio alla persona il cui dossier è stato controllato i risultati, i suoi diritti e i suoi obblighi e i motivi alla base dei risultati.
-
-5.3 Le informazioni ottenute al momento del controllo dopo lo sdoganamento possono essere utilizzate nelle ulteriori procedure amministrative o giudiziarie.
-
-5.4 Per applicare la gestione dei rischi i Paesi membri utilizzano, se possibile, l’esito del controllo dopo lo sdoganamento.
-
-**6**Determinazione e pubblicazione dei tempi medi necessari allo svincolo
-
-6.1 I Paesi membri sono invitati a misurare e a pubblicare il tempo medio di cui necessitano per lo svincolo delle merci, periodicamente e in modo sistematico, per mezzo di strumenti quali, tra gli altri, lo studio sui tempi necessari allo svincolo dell’Organizzazione mondiale delle dogane (denominata nel presente Accordo «OMD»).[^207]
-
-6.2 I Paesi membri sono invitati a condividere con il Comitato le loro esperienze nella misurazione dei tempi medi necessari allo svincolo, compresi i metodi utilizzati, le strozzature individuate e qualsiasi ripercussione sull’efficienza.
-
-**7**Misure di agevolazione degli scambi per gli operatori autorizzati
-
-7.1 Ogni Paese membro prevede misure supplementari di agevolazione degli scambi per quanto riguarda le formalità e le procedure d’importazione, esportazione o transito, conformemente al sottoparagrafo 7.3, per gli operatori che soddisfano criteri specificati, di seguito denominati operatori autorizzati. Un Paese membro può anche offrire tali misure di agevolazione degli scambi tramite procedure doganali generalmente disponibili per tutti gli operatori, senza essere tenuto a stabilire un sistema distinto.
-
-7.2 I criteri specificati da soddisfare per poter essere considerato un operatore autorizzato sono legati al rispetto, o al rischio di inosservanza, delle prescrizioni specificate nelle leggi, nei regolamenti o nelle procedure di un Paese membro.
-
-- (a)
-  Questi criteri sono pubblicati e possono includere:
-  - (i) un adeguato livello di rispetto delle leggi e dei regolamenti doganali e di altre leggi e regolamenti connessi;
-  - (ii) un sistema di gestione dei dossier che consenta di effettuare i controlli interni necessari;
-  - (iii) la solvibilità finanziaria, compresa, se opportuno, la fornitura di una sufficiente cauzione o garanzia; e
-  - (iv) la sicurezza della catena di approvvigionamento.
-- (b)
-  Questi criteri:
-  - (i) non sono concepiti né applicati in modo da consentire o da creare una discriminazione arbitraria o ingiustificata tra gli operatori per i quali vigono le stesse condizioni; e
-  - (ii) per quanto possibile, non limitano la partecipazione delle piccole e medie imprese.
-
-7.3 Le misure di agevolazione degli scambi previste conformemente al sottoparagrafo 7.1 includono almeno tre delle misure seguenti:[^208]
-
-- (a) ridotti requisiti in materia di documenti e di dati, se del caso;
-- (b) un basso tasso di ispezioni materiali e di esami, se del caso;
-- (c) uno svincolo rapido, se del caso;
-- (d) il pagamento differito di dazi, tasse, tariffe e imposizioni;
-- (e) l’utilizzo di garanzie globali o di garanzie ridotte;
-- (f) un’unica dichiarazione doganale per tutte le importazioni o esportazioni in un determinato periodo; e
-- (g) lo sdoganamento delle merci presso i locali dell’operatore autorizzato o in un altro luogo autorizzato dalle dogane.
-
-7.4 I Paesi membri sono invitati a elaborare sistemi di operatori autorizzati in base a norme internazionali, se tali norme sono disponibili, tranne nel caso in cui queste norme siano inadeguate o inefficaci per realizzare gli obiettivi legittimi perseguiti.
-
-7.5 Al fine di migliorare le misure di agevolazione degli scambi previste per gli operatori, i Paesi membri accordano agli altri Paesi membri la possibilità di negoziare il reciproco riconoscimento dei sistemi di operatori autorizzati.
-
-7.6 I Paesi membri si scambiano, nell’ambito del Comitato, informazioni rilevanti sui sistemi di operatori autorizzati in vigore.
-
-**8** Spedizioni accelerate
-
-8.1 Ogni Paese membro adotta o mantiene procedure che consentano lo svincolo accelerato almeno per le merci entranti attraverso impianti aeroportuali alle persone che richiedono un tale trattamento, mantenendo tuttavia il controllo doganale.[^209] Se un Paese membro utilizza criteri[^210] limitativi per quanto riguarda le persone che possono richiedere un tale trattamento, esso potrà esigere nei criteri pubblicati che, come condizioni di autorizzazione per l’applicazione del trattamento descritto al sottoparagrafo 8.2 alle sue spedizioni accelerate, il richiedente:
-
-- (a) fornisca l’infrastruttura adeguata e garantisca il pagamento delle spese doganali legate al trattamento delle spedizioni accelerate nel caso in cui il richiedente adempia le prescrizioni del Paese membro per l’esecuzione di questo trattamento in un apposito impianto;
-- (b) presenti prima dell’arrivo di una spedizione accelerata le informazioni necessarie allo svincolo;
-- (c) versi tariffe il cui ammontare è limitato al costo approssimativo dei servizi resi per garantire il trattamento descritto al sottoparagrafo 8.2;
-- (d) mantenga un grado elevato di controllo sulle spedizioni accelerate garantendo la sicurezza, la logistica e la tecnologia di tracciatura interne, dal ritiro alla consegna;
-- (e) garantisca la spedizione accelerata dal ritiro alla consegna;
-- (f) assuma la responsabilità del pagamento di tutti i dazi doganali, tasse, tariffe e imposizioni all’autorità doganale per le merci;
-- (g) abbia dei buoni precedenti in materia di rispetto di leggi e regolamenti doganali e di altre leggi e regolamenti connessi;
-- (h) soddisfi le altre condizioni direttamente legate all’applicazione effettiva delle leggi, dei regolamenti e delle prescrizioni procedurali del Paese membro, specificamente riferite alla concessione del trattamento descritto al sottoparagrafo 8.2.
-
-8.2 Fatti salvi i sottoparagrafi 8.1 e 8.3, i Paesi membri:
-
-- (a) riducono al minimo la documentazione richiesta per lo svincolo delle spedizioni accelerate, conformemente all’articolo 10 paragrafo 1 e, per quanto possibile, prevedono lo svincolo in base a una presentazione unica di informazioni concernenti determinate spedizioni;
-- (b) prevedono in circostanze normali lo svincolo delle spedizioni accelerate il più rapidamente possibile dopo l’arrivo, a condizione che siano state presentate le informazioni richieste per lo svincolo;
-- (c) si sforzano di applicare il trattamento previsto alle lettere (a) e (b) alle spedizioni, qualunque sia il loro peso o il loro valore, riconoscendo che un Paese membro è autorizzato a prescrivere procedure di entrata supplementari, compresi la presentazione di dichiarazioni e relativi giustificativi e il pagamento di dazi e tasse, e di limitare questo trattamento in base al tipo di merci a condizione che il trattamento non sia limitato a merci di scarso valore quali per esempio documenti; e
-- (d) prevedono, per quanto possibile, un valore di spedizione o un importo imponibile *de minimis*, per i quali non sono riscossi né dazi doganali né tasse, tranne che per alcune merci prescritte. Le tasse interne, come le tasse sul valore aggiunto e le accise, applicate alle importazioni conformemente all’articolo III del GATT 1994, non sono soggette alla presente disposizione.
-
-8.3 Nessuna disposizione dei sottoparagrafi 8.1 e 8.2 influisce sul diritto di un Paese membro di esaminare, trattenere, sequestrare o confiscare merci o di rifiutarne l’entrata, o di effettuare controlli dopo lo sdoganamento, anche in relazione all’utilizzo di sistemi di gestione dei rischi. Inoltre, nessuna disposizione dei sottoparagrafi 8.1 e 8.2 impedisce a un Paese membro di esigere, come condizione dello svincolo, la presentazione di informazioni supplementari e il rispetto delle prescrizioni in materia di licenze non automatiche.
-
-**9**Merci deperibili[^211]
-
-9.1 Al fine di impedire qualsiasi perdita o deterioramento evitabili di merci deperibili e a condizione che siano adempiute tutte le prescrizioni regolamentari, ogni Paese membro prevede di accordare lo svincolo delle merci deperibili:
-
-- (a) in circostanze normali, il più rapidamente possibile; e
-- (b) in circostanze eccezionali, se del caso, al di fuori degli orari d’apertura degli uffici doganali e delle altre autorità competenti.
-
-9.2 Ogni Paese membro accorda il grado di priorità adeguato alle merci deperibili quando pianifica gli esami che possono essere richiesti.
-
-9.3 Ogni Paese membro adotta disposizioni, o autorizza un importatore ad adottare disposizioni, per l’adeguato immagazzinamento delle merci deperibili nell’attesa del loro svincolo. Il Paese membro può esigere che gli impianti di immagazzinamento predisposti dall’importatore siano stati autorizzati o designati dalle sue autorità competenti. La circolazione delle merci verso questi impianti di immagazzinamento, compresa l’autorizzazione rilasciata all’operatore per la circolazione delle merci, può essere soggetta, se necessario, all’approvazione delle autorità competenti. Se possibile e compatibilmente con la legislazione nazionale, su richiesta dell’importatore, il Paese membro prevede le procedure necessarie all’esecuzione dello svincolo in questi impianti di immagazzinamento.
-
-9.4 In caso di importanti ritardi nello svincolo delle merci deperibili, e su richiesta scritta, il Paese membro importatore comunica, per quanto possibile, i motivi del ritardo.
-
-###### Art. 8 Cooperazione tra organismi di frontiera
-
-<sup>1.</sup> Ogni Paese membro garantisce che le sue autorità e i suoi organismi responsabili dei controlli e delle procedure alla frontiera concernenti l’importazione, l’esportazione e il transito di merci coordinino le loro attività al fine di agevolare gli scambi.
-
-<sup>2.</sup>
-
-Ogni Paese membro coopera, per quanto possibile, secondo modalità reciprocamente convenute con altri Paesi membri con i quali ha una frontiera in comune, al fine di coordinare le procedure ai valichi di frontiera per agevolare il commercio transfrontaliero. La cooperazione e il coordinamento possono includere:
-
-- (a) l’armonizzazione dei giorni e delle ore di lavoro;
-- (b) l’armonizzazione delle procedure e delle formalità;
-- (c) lo sviluppo e la condivisione di impianti comuni;
-- (d) controlli congiunti;
-- (e) l’istituzione di un posto di controllo unico alla frontiera.
-
-###### Art. 9 Circolazione delle merci destinate all’importazione <br>sotto controllo doganale
-
-Ogni Paese membro autorizza, per quanto possibile e a condizione che siano adempiute tutte le prescrizioni regolamentari, la circolazione sul suo territorio di merci destinate all’importazione sotto controllo doganale da un ufficio doganale di entrata a un altro ufficio doganale sul suo territorio da cui sarebbe effettuato lo svincolo o lo sdoganamento.
-
-###### Art. 10 Formalità relative all’importazione, all’esportazione e al transito
-
-**1** Formalità e prescrizioni in materia di documentazione richiesta
-
-1.1 Al fine di ridurre al minimo gli effetti e la complessità delle formalità d’importazione, esportazione e transito e di ridurre e semplificare le prescrizioni in materia di documentazione richiesta per l’importazione, l’esportazione e il transito, e tenendo conto degli obiettivi politici legittimi e di altri fattori quali il cambiamento delle circostanze, le nuove informazioni rilevanti, le pratiche commerciali, le tecniche e la tecnologia disponibili, le migliori pratiche internazionali e i contributi delle parti interessate, ogni Paese membro esamina queste formalità e prescrizioni in materia di documentazione richiesta e, in base ai risultati dell’esame, fa in modo, se opportuno, che tali formalità e prescrizioni in materia di documentazione richiesta:
-
-- (a) siano adottate e/o applicate al fine di garantire uno svincolo e uno sdoganamento rapidi delle merci, in particolare delle merci deperibili;
-- (b) siano adottate e/o applicate in modo tale da ridurre i tempi e i costi sostenuti dai commercianti e dagli operatori per ottemperare alle medesime;
-- (c) costituiscano la misura scelta meno restrittiva per il commercio se due o più opzioni sono ragionevolmente disponibili per raggiungere l’obiettivo o gli obiettivi di politica in questione; e
-- (d) non siano mantenute, anche soltanto in parte, se non sono più necessarie.
-
-1.2 Il Comitato elabora, se del caso, procedure di condivisione tra i Paesi membri delle informazioni rilevanti e delle migliori pratiche.
-
-**2** Accettazione di copie
-
-2.1 Ogni Paese membro si sforza, se opportuno, di accettare le copie in forma cartacea o elettronica dei giustificativi richiesti per le formalità d’importazione, esportazione o transito.
-
-2.2 Se un organismo governativo di un Paese membro detiene già l’originale di un tale documento, qualsiasi altro organismo di questo Paese membro accetta, ove applicabile, invece dell’originale, una copia in forma cartacea o elettronica rilasciata dall’organismo che detiene l’originale.
-
-2.3 Un Paese membro non esige come condizione dell’importazione l’originale o la copia delle dichiarazioni di esportazione presentate alle autorità doganali del Paese membro esportatore.[^212]
-
-**3** Uso delle norme internazionali
-
-3.1 I Paesi membri sono invitati a utilizzare le norme internazionali rilevanti o parti di esse come base per le loro formalità e procedure d’importazione, esportazione o transito, salvo disposizione contraria del presente Accordo.
-
-3.2 I Paesi membri sono invitati a partecipare, nei limiti delle loro risorse, all’elaborazione e all’esame periodico delle norme internazionali rilevanti mediante organizzazioni internazionali appropriate.
-
-3.3 Il Comitato elabora, se opportuno, procedure di condivisione tra i Paesi membri delle informazioni rilevanti e delle migliori pratiche concernenti l’attuazione delle norme internazionali. Il Comitato può anche invitare le organizzazioni internazionali rilevanti a discutere dei loro lavori sulle norme internazionali. Se opportuno, il Comitato può individuare le norme specifiche di particolare interesse per i Paesi membri.
-
-**4** Sportello unico
-
-4.1 Paesi membri si sforzano di istituire o mantenere uno sportello unico che consenta ai commercianti di presentare alle autorità o agli organismi partecipanti la documentazione e/o i dati necessari all’importazione, all’esportazione o al transito di merci a un punto di entrata unico. Dopo che le autorità o gli organismi partecipanti hanno esaminato la documentazione e/o i dati, i risultati sono notificati tempestivamente ai richiedenti tramite lo sportello unico.
-
-4.2 Nel caso in cui la documentazione e/o i dati richiesti siano già stati ricevuti dallo sportello unico, questa stessa documentazione e/o i dati non sono richiesti dalle autorità o dagli organismi partecipanti, salvo in casi d’urgenza e fatte salve altre limitate eccezioni rese pubbliche.
-
-4.3 I Paesi membri notificano al Comitato i dettagli del funzionamento dello sportello unico.
-
-4.4 I Paesi membri utilizzano, per quanto possibile e praticabile, le tecnologie d’informazione a sostegno dello sportello unico.
-
-**5** Ispezione prima della spedizione
-
-5.1 I Paesi membri non esigono che si ricorra a ispezioni prima della spedizione in relazione alla classificazione tariffaria e alla valutazione doganale.
-
-5.2 Fatto salvo il diritto dei Paesi membri di utilizzare altri tipi di ispezione prima della spedizione non contemplati dal sottoparagrafo 5.1, i Paesi membri sono invitati a non introdurre né applicare nuove prescrizioni concernenti il loro utilizzo.[^213]
-
-**6** Ricorso agli spedizionieri doganali
-
-6.1 Fatte salve importanti considerazioni di politica generale di alcuni Paesi membri che mantengono attualmente un ruolo speciale per gli spedizionieri doganali, con l’entrata in vigore del presente Accordo i Paesi membri non introducono il ricorso obbligatorio a spedizionieri doganali.
-
-6.2 Ogni Paese membro notifica al Comitato e pubblica le sue misure concernenti il ricorso a spedizionieri doganali. Qualsiasi ulteriore modifica di tali misure è tempestivamente notificata e pubblicata.
-
-6.3 Per quanto riguarda il rilascio di licenze a spedizionieri doganali, i Paesi membri applicano norme trasparenti e obiettive.
-
-**7** Procedure comuni alla frontiera e prescrizioni uniformi in materia di documentazione richiesta
-
-7.1 Fatto salvo il sottoparagrafo 7.2, ogni Paese membro applica procedure doganali comuni e prescrizioni uniformi in materia di documentazione richiesta per lo svincolo e lo sdoganamento delle merci su tutto il suo territorio.
-
-7.2 Nessuna disposizione del presente articolo impedisce a un Paese membro:
-
-- (a) di differenziare le sue procedure e le sue prescrizioni in materia di documentazione richiesta in funzione della natura e del tipo di merci o del relativo mezzo di trasporto;
-- (b) di differenziare le sue procedure e le sue prescrizioni in materia di documentazione richiesta per le merci in base alla gestione dei rischi;
-- (c) di differenziare le sue procedure e le sue prescrizioni in materia di documentazione richiesta per prevedere un’esenzione totale o parziale dai dazi o dalle tasse all’importazione;
-- (d) di praticare il deposito o il trattamento elettronici; o
-- (e) di differenziare le sue procedure e le sue prescrizioni in materia di documentazione richiesta compatibilmente con l’Accordo sull’applicazione delle misure sanitarie e fitosanitarie.
-
-**8** Merci respinte
-
-8.1 Se le merci presentate per l’importazione sono respinte dall’autorità competente di un Paese membro a causa dell’inosservanza delle norme sanitarie o fitosanitarie o dei regolamenti tecnici prescritti, il Paese membro, fatti salvi le sue leggi e regolamenti e conformemente ad essi, autorizza l’importatore a riconsegnare o a rinviare all’esportatore o a un’altra persona designata dall’esportatore le merci respinte.
-
-8.2 Se all’importatore è data la possibilità di cui al sottoparagrafo 8.1 e quest’ultimo non la utilizza entro un termine ragionevole, l’autorità competente può adottare per queste merci non conformi una soluzione diversa.
-
-**9** Ammissione temporanea di merci e perfezionamento attivo e passivo
-
-9.1 Ammissione temporanea di merci
-
-Ogni Paese membro autorizza, conformemente alle sue leggi e regolamenti, l’ammissione di merci sul suo territorio doganale, con esenzione condizionale, totale o parziale, dai dazi e dalle tasse all’importazione, se queste merci sono ammesse sul suo territorio doganale con uno scopo specifico e destinate ad essere riesportate entro un termine prestabilito senza aver subito alcuna modifica, salvo il deprezzamento e l’usura normali dovuti all’utilizzo che ne viene fatto.
-
-9.2 Perfezionamento attivo e passivo
-
-- (a) Ogni Paese membro autorizza, conformemente alle sue leggi e regolamenti, il perfezionamento attivo e passivo di merci. Le merci autorizzate per il perfezionamento passivo possono essere reimportate con esenzione totale o parziale dai dazi e dalle tasse all’importazione conformemente alle leggi e ai regolamenti del Paese membro.
-- (b) Ai fini del presente articolo, per «perfezionamento attivo» s’intende la procedura doganale in base alla quale talune merci possono essere ammesse sul territorio doganale di un Paese membro con esenzione condizionale, totale o parziale dai dazi e dalle tasse all’importazione, o possono beneficiare di una restituzione dei dazi, a condizione che siano destinate a subire una lavorazione, trasformazione o riparazione e a essere successivamente esportate.
-- (c) Ai fini del presente articolo, per «perfezionamento passivo» s’intende la procedura doganale in base alla quale talune merci che circolano liberamente in un territorio doganale di un Paese membro possono essere temporaneamente esportate per subire una lavorazione, trasformazione o riparazione e successivamente reimportate.
-
-###### Art. 11 Libertà di transito
-
-<sup>1.</sup>
-
-Le regolamentazioni o formalità relative al traffico in transito applicate da un Paese membro:
-
-- (a) non sono mantenute se le circostanze o gli obiettivi che hanno motivato la loro adozione hanno cessato di esistere o hanno subito un cambiamento tale che è possibile rispondervi in un modo ragionevole e meno restrittivo per gli scambi;
-- (b) non sono applicate in modo da costituire una restrizione dissimulata al traffico in transito.
-
-<sup>2.</sup> Il traffico in transito non è subordinato alla riscossione di tariffe o imposizioni applicate per quanto riguarda il transito, a eccezione delle spese di trasporto o delle tariffe e imposizioni corrispondenti alle spese amministrative causate dal transito o al costo dei servizi resi.
-
-<sup>3.</sup> I Paesi membri non cercano di adottare, né adottano o mantengono misure di autolimitazione o qualsiasi altra misura simile relativa al traffico in transito. Sono fatti salvi le regolamentazioni nazionali e gli accordi bilaterali o multilaterali esistenti e futuri relativi alla regolamentazione del trasporto e compatibili con le norme dell’OMC.
-
-<sup>4.</sup> Ogni Paese membro accorda ai prodotti che transitano sul territorio di qualsiasi altro Paese membro un trattamento non meno favorevole di quello riservato a questi prodotti se fossero trasportati dal loro luogo d’origine al loro luogo di destinazione senza passare attraverso il territorio di quest’altro Paese membro.
-
-<sup>5.</sup> I Paesi membri sono invitati, per quanto possibile, a mettere a disposizione un’infrastruttura fisicamente distinta (come strade, posti di ormeggio e simili) per il traffico in transito.
-
-<sup>6.</sup>
-
-Le formalità, le prescrizioni in materia di documentazione richiesta e i controlli doganali relativi al traffico in transito non sono più gravosi del necessario per:
-
-- (a) identificare le merci; e
-- (b) garantire il rispetto delle prescrizioni in materia di transito.
-
-<sup>7.</sup> Dopo che le merci sono state sottoposte a una procedura di transito e ne è stato autorizzato il trasporto a partire dal punto d’origine situato sul territorio di un Paese membro, esse non sono soggette a imposizioni doganali né a inutili ritardi o restrizioni finché il transito al punto di destinazione sul territorio del Paese membro non sia stato concluso.
-
-<sup>8.</sup> I Paesi membri non applicano alle merci in transito regolamenti tecnici o procedure di valutazione della conformità ai sensi dell’Accordo sugli ostacoli tecnici al commercio.
-
-<sup>9.</sup> I Paesi membri consentono e prevedono il deposito e il trattamento anticipati della documentazione e dei dati relativi al transito prima dell’arrivo delle merci.
-
-<sup>10.</sup> Dopo che il traffico in transito è arrivato all’ufficio doganale attraverso il quale lascia il territorio di un Paese membro, questo ufficio termina tempestivamente l’operazione di transito se le prescrizioni in materia di transito sono adempiute.
-
-<sup>11.</sup> Se un Paese membro richiede una garanzia sotto forma di cauzione, deposito o altro strumento monetario o non monetario[^214] adeguato al traffico in transito, tale garanzia si limita unicamente ad assicurarsi che le prescrizioni derivanti da questo traffico in transito siano adempiute.
-
-<sup>12.</sup> Dopo che il Paese membro ha determinato che le sue prescrizioni in materia di transito sono state adempiute, la garanzia è liberata senza indugio.
-
-<sup>13.</sup> Ogni Paese membro accorda, compatibilmente con le sue leggi e regolamenti, garanzie globali comprendenti transazioni multiple per gli stessi operatori o il rinnovo delle garanzie senza liberazione per le ulteriori spedizioni.
-
-<sup>14.</sup> Ogni Paese membro mette a disposizione del pubblico le informazioni rilevanti che utilizza per determinare la garanzia, comprese le garanzie che coprono transazioni uniche e, per quanto possibile, le garanzie che coprono transazioni multiple.
-
-<sup>15.</sup> Ogni Paese membro può esigere l’uso di convogli doganali o di scorte doganali per il traffico in transito unicamente in circostanze che presentano rischi elevati o se l’utilizzo di garanzie non consente di garantire il rispetto delle leggi e dei regolamenti doganali. Le norme generali applicabili ai convogli doganali o alle scorte doganali sono pubblicate conformemente all’articolo 1.
-
-<sup>16.</sup>
-
-I Paesi membri si sforzano di cooperare e di coordinare le loro attività al fine di rafforzare la libertà di transito. Questa cooperazione e questo coordinamento possono includere, ma non esclusivamente, un’intesa concernente:
-
-- (a) le imposizioni;
-- (b) le formalità e le prescrizioni giuridiche; e
-- (c) il funzionamento pratico del regime di transito.
-
-<sup>17.</sup> Ogni Paese membro si sforza di nominare un coordinatore nazionale del transito al quale possono essere indirizzate tutte le richieste d’informazione e le proposte formulate da altri Paesi membri in relazione al buon funzionamento delle operazioni di transito.
-
-###### Art. 12 Cooperazione doganale
-
-**1** Misure che promuovono il rispetto delle prescrizioni e la cooperazione
-
-1.1 I Paesi membri convengono che è importante fare in modo che i commercianti conoscano i loro obblighi in materia di rispetto delle prescrizioni, incoraggiare il rispetto volontario delle medesime per consentire agli importatori, in circostanze adeguate, di effettuare rettifiche senza sanzioni, e applicare misure volte a garantire il rispetto delle prescrizioni al fine di adottare misure più severe nei confronti dei commercianti inadempienti.[^215]
-
-1.2 I Paesi membri sono invitati a scambiarsi informazioni sulle migliori pratiche relative alla gestione del rispetto delle prescrizioni in materia doganale, anche tramite il Comitato. Essi sono invitati a cooperare per quanto riguarda gli orientamenti tecnici o l’assistenza e il sostegno per il rafforzamento delle capacità ai fini dell’amministrazione delle misure volte a garantire il rispetto delle prescrizioni e per migliorare l’efficacia di queste misure.
-
-**2** Scambio di informazioni
-
-2.1 Su richiesta e fatte salve le disposizioni del presente articolo, i Paesi membri si scambiano le informazioni di cui al sottoparagrafo 6.1 lettere (b) e/o (c) ai fini della verifica di una dichiarazione d’importazione o di esportazione in determinati casi in cui vi sono motivi ragionevoli di dubitare della veridicità o dell’esattezza della dichiarazione.
-
-2.2 Ogni Paese membro notifica al Comitato le coordinate del suo servizio di contatto per lo scambio di queste informazioni.
-
-**3** Verifica
-
-Un Paese membro presenta una richiesta di informazioni soltanto dopo aver effettuato le adeguate procedure di verifica di una dichiarazione d’importazione o di esportazione e dopo aver ispezionato la documentazione rilevante disponibile.
-
-**4** Richiesta
-
-4.1 Il Paese membro richiedente presenta al Paese membro al quale è indirizzata la richiesta una richiesta scritta, in forma cartacea o elettronica, in una lingua ufficiale dell’OMC o in un’altra lingua reciprocamente convenuta, che indica:
-
-- (a) la questione di cui si tratta, compreso, se opportuno e disponibile, il numero che identifica la dichiarazione di esportazione corrispondente alla dichiarazione d’importazione in questione;
-- (b) lo scopo per il quale il Paese membro richiedente desidera ottenere le informazioni o i documenti, nonché i nomi e le coordinate delle persone alle quali si riferisce la richiesta, se tali informazioni sono note;
-- (c) se il Paese membro al quale è indirizzata la richiesta lo richiede, e se opportuno, la conferma[^216] della verifica;
-- (d) le informazioni o i documenti specifici richiesti;
-- (e) l’identità dell’ufficio all’origine della richiesta;
-- (f) un rinvio alle disposizioni di diritto nazionale e del sistema giuridico del Paese membro richiedente che reggono l’acquisizione, la protezione, l’utilizzo, la divulgazione, la conservazione e la distruzione delle informazioni confidenziali e dei dati personali.
-
-4.2 Se il Paese membro richiedente non è in grado di rispettare una qualsiasi disposizione del sottoparagrafo 4.1, lo specifica nella richiesta.
-
-**5** Protezione e confidenzialità
-
-5.1 Fatto salvo il sottoparagrafo 5.2, il Paese membro richiedente:
-
-- (a) mantiene strettamente confidenziali tutte le informazioni o i documenti forniti dal Paese membro al quale è indirizzata la richiesta e accorda loro almeno lo stesso livello di protezione e confidenzialità garantito in base al diritto nazionale e al sistema giuridico del Paese membro al quale è indirizzata la richiesta, così come è descritto da quest’ultimo conformemente alle disposizioni del sottoparagrafo 6.1 lettere (b) o (c);
-- (b) fornisce informazioni o documenti unicamente alle autorità doganali incaricate della questione di cui si tratta e li utilizza esclusivamente ai fini indicati nella richiesta, a meno che il Paese membro al quale è indirizzata la richiesta non convenga altrimenti per iscritto;
-- (c) non divulga le informazioni o i documenti senza un’autorizzazione scritta specifica del Paese membro al quale è indirizzata la richiesta;
-- (d) non utilizza informazioni o documenti non verificati forniti dal Paese membro al quale è indirizzata la richiesta come elemento determinante per dissipare i dubbi in determinate circostanze;
-- (e) rispetta le condizioni definite per un caso specifico dal Paese membro al quale è indirizzata la richiesta per quanto riguarda la conservazione e la distruzione di informazioni o documenti confidenziali e di dati personali; e
-- (f) su richiesta, informa il Paese membro al quale è indirizzata la richiesta sulle decisioni e le azioni intraprese in merito alla questione di cui si tratta in base alle informazioni o ai documenti forniti.
-
-5.2 Tenuto conto del suo diritto nazionale e del suo sistema giuridico, un Paese membro richiedente può non essere in grado di rispettare una qualsiasi disposizione del sottoparagrafo 5.1. In tal caso il Paese membro richiedente lo specifica nella richiesta.
-
-5.3 Il Paese membro al quale è indirizzata la richiesta accorda a qualsiasi richiesta o informazione relativa alla verifica ricevuta ai sensi del paragrafo 4 almeno lo stesso livello di protezione e confidenzialità garantito alle proprie informazioni simili.
-
-**6** Fornitura di informazioni
-
-6.1 Fatte salve le disposizioni del presente articolo, e tempestivamente, il Paese membro al quale è indirizzata la richiesta:
-
-- (a) risponde per iscritto, in forma cartacea o elettronica;
-- (b) fornisce le informazioni specifiche menzionate nella dichiarazione d’importazione o di esportazione, o la dichiarazione, se sono disponibili, nonché una descrizione del livello di protezione e confidenzialità richiesti dal Paese membro richiedente;
-- (c) su richiesta, fornisce, se disponibili, le informazioni specifiche menzionate nei documenti seguenti, o i documenti stessi, presentati a sostegno della dichiarazione d’importazione o di esportazione: fattura commerciale, distinta del carico, certificato d’origine e bolla d’accompagnamento, nella forma in cui sono stati presentati, cartacea o elettronica, nonché una descrizione del livello di protezione e confidenzialità richiesti dal Paese membro richiedente;
-- (d) conferma che i documenti forniti sono copie conformi;
-- (e) fornisce le informazioni o risponde in altro modo alla richiesta, per quanto possibile, entro un termine di 90 giorni dopo la data della richiesta.
-
-6.2 Prima di fornire le informazioni, il Paese membro al quale è indirizzata la richiesta può esigere, in base al suo diritto nazionale e al suo sistema giuridico, la garanzia che le informazioni specifiche non siano utilizzate come elementi di prova nell’ambito di inchieste penali, procedure giudiziarie o altre procedure che non siano quelle doganali senza la sua autorizzazione scritta specifica. Se il Paese membro richiedente non è in grado di rispettare questa prescrizione, dovrebbe specificarlo al Paese membro al quale è indirizzata la richiesta.
-
-**7** Differimento della risposta o rifiuto di rispondere a una richiesta
-
-7.1 Un Paese membro al quale è indirizzata una richiesta può differire la sua risposta o rifiutarsi di rispondere all’intera richiesta di informazioni o a una sua parte e ne indica i motivi al Paese membro richiedente se:
-
-- (a) la richiesta sarebbe contraria all’interesse pubblico iscritto nel diritto nazionale e nel sistema giuridico del Paese membro al quale essa è indirizzata;
-- (b) il suo diritto nazionale e il suo sistema giuridico impediscono il rilascio di informazioni. In tal caso, fornisce al Paese membro richiedente una copia del riferimento specifico rilevante;
-- (c) il rilascio delle informazioni sarebbe d’ostacolo all’applicazione delle leggi o interferirebbe in altro modo con un’inchiesta, un perseguimento o una procedura amministrativa o giudiziaria in corso;
-- (d) il consenso dell’importatore o dell’esportatore è richiesto dal suo diritto nazionale e dal suo sistema giuridico, che reggono l’acquisizione, la protezione, l’utilizzo, la divulgazione, la conservazione e la distruzione delle informazioni confidenziali o dei dati personali, e tale consenso non è dato; o
-- (e) la richiesta di informazioni è ricevuta dopo la scadenza della prescrizione giuridica del Paese membro al quale è indirizzata la richiesta relativa alla conservazione dei documenti.
-
-7.2 Nelle circostanze previste ai sottoparagrafi 4.2, 5.2 o 6.2, l’esecuzione di una tale richiesta è affidata alla discrezione del Paese membro al quale essa è indirizzata.
-
-**8** Reciprocità
-
-Se il Paese membro richiedente ritiene che non sarebbe in grado di rispondere a una richiesta simile presentata dal Paese membro al quale è indirizzata, o se non ha ancora attuato il presente articolo, lo indica nella sua richiesta. L’esecuzione di una tale richiesta è affidata alla discrezione del Paese membro al quale essa è indirizzata.
-
-**9** Onere amministrativo
-
-9.1 Nel rispondere alle richieste di informazioni il Paese membro richiedente tiene conto delle risorse necessarie e dei costi che ne derivano per il Paese membro al quale è indirizzata la richiesta. Il Paese membro richiedente valuta la proporzionalità tra il suo interesse finanziario a presentare la richiesta e gli sforzi che il Paese membro al quale essa è indirizzata deve compiere per fornire le informazioni.
-
-9.2 Se il Paese membro al quale è indirizzata la richiesta riceve un numero ingestibile di richieste di informazioni o una richiesta di informazioni di una portata ingestibile da parte di uno o più Paesi membri e non è in grado di rispondere a dette richieste entro un termine ragionevole, esso può chiedere a uno o più Paesi membri richiedenti di stabilire un ordine di priorità al fine di convenire un limite pratico tenuto conto delle risorse di cui dispone. In assenza di un approccio reciprocamente convenuto, l’esecuzione delle richieste è affidata alla discrezione del Paese membro al quale sono indirizzate in base all’ordine di priorità che avrà esso stesso stabilito.
-
-**10** Limitazioni
-
-Il Paese membro al quale è indirizzata la richiesta non è tenuto:
-
-- (a) a modificare il modello delle sue dichiarazioni o delle sue procedure d’importazione o di esportazione;
-- (b) a richiedere documenti diversi da quelli che sono stati presentati con la dichiarazione d’importazione o di esportazione e che sono menzionati al sottoparagrafo 6.1 lettera (c);
-- (c) a effettuare ricerche per ottenere le informazioni;
-- (d) a modificare il periodo di conservazione delle informazioni;
-- (e) a utilizzare documentazione cartacea se è già stata adottata la forma elettronica;
-- (f) a tradurre le informazioni;
-- (g) a verificare l’esattezza delle informazioni; o
-- (h) a fornire informazioni che pregiudicherebbero gli interessi commerciali legittimi di talune imprese pubbliche o private.
-
-**11** Utilizzo o divulgazione non autorizzati
-
-11.1 In caso di violazione delle condizioni di utilizzo o di divulgazione delle informazioni scambiate ai sensi del presente articolo, il Paese membro richiedente che ha ricevuto le informazioni comunica tempestivamente al Paese membro al quale è indirizzata la richiesta e che ha fornito le informazioni i dettagli relativi all’utilizzo o alla divulgazione non autorizzati e:
-
-- (a) adotta le misure necessarie per rimediare alla violazione;
-- (b) adotta le misure necessarie per impedire qualsiasi violazione futura; e
-- (c) notifica al Paese membro al quale è indirizzata la richiesta le misure adottate ai sensi delle lettere (a) e (b).
-
-11.2 Il Paese membro al quale è indirizzata la richiesta può sospendere i suoi obblighi nei confronti del Paese membro richiedente ai sensi del presente articolo finché non siano state adottate le misure previste al sottoparagrafo 11.1.
-
-**12** Accordi bilaterali e regionali
-
-12.1 Nessuna disposizione del presente articolo impedisce a un Paese membro di concludere o mantenere un accordo bilaterale, plurilaterale o regionale ai fini della condivisione o dello scambio di dati e informazioni doganali, anche con mezzi sicuri e rapidi, per esempio in modo automatico o prima dell’arrivo della spedizione.
-
-12.2 Nessuna disposizione del presente articolo è interpretata in modo da modificare o da influire sui diritti o gli obblighi dei Paesi membri ai sensi di tali accordi bilaterali, plurilaterali o regionali né da reggere gli scambi di dati e informazioni doganali ai sensi di altri accordi di questo tipo.
-
-Allegato 1
-
-Modello di notifica ai sensi dell’articolo 22 paragrafo 1
+## Allegato 1<br>Modello di notifica ai sensi dell’articolo 22 paragrafo 1
 
 Paese membro donatore:
 
@@ -6094,7 +5780,7 @@ Periodo coperto dalla notifica:
 
 Campo d’applicazione l’8 marzo 2017
 
-| Stati partecipanti | Ratifica |  | Entrata in vigore[^217] |  |
+| Stati partecipanti | Ratifica |  | Entrata in vigore[^225] |  |
 |---|---|---|---|---|
 | Afghanistan | 29 luglio | 2016 |  |  |
 | Albania | 10 maggio | 2016 |  |  |
@@ -6306,7 +5992,7 @@ Allegato sulle telecomunicazioni
 
 Allegato concernente i negoziati sulle telecomunicazioni di base
 
-## Accordo generale sugli scambi di servizi[^218]
+## Accordo generale sugli scambi di servizi[^226]
 
 I Membri,
 
@@ -6349,7 +6035,7 @@ hanno concordato quanto segue:
 
 #### Elenco delle esenzioni a norma dell’articolo II
 
-[Gli elenchi concordati di esenzioni a norma dell’articolo II, paragrafo 2 saranno allegati in questo punto della copia di negoziato dell’Accordo OMC[^219].]
+[Gli elenchi concordati di esenzioni a norma dell’articolo II, paragrafo 2 saranno allegati in questo punto della copia di negoziato dell’Accordo OMC[^227].]
 
 ### Allegato sulla circolazione delle persone fisiche che forniscono servizi ai sensi dell’Accordo
 
@@ -6359,17 +6045,17 @@ hanno concordato quanto segue:
 
 3. Conformemente alle Parti III e IV dell’Accordo, i Membri possono negoziare impegni specifici relativamente alla circolazione di tutte le categorie di persone fisiche che forniscono servizi ai sensi dell’Accordo. Alle persone fisiche che sono oggetto di un impegno specifico sarà consentito di fornire il servizio in conformità delle condizioni e modalità di tale impegno.
 
-4. L’Accordo non impedisce ai Membri di applicare misure per regolamentare l’ingresso, o il soggiorno temporaneo, di persone fisiche nei rispettivi territori, ivi comprese le misure che fossero necessarie per tutelare l’integrità dei confini e garantirne il regolare attraversamento da parte di persone fisiche, purché tali misure non siano applicate in maniera tale da annullare o compromettere i vantaggi derivanti ai Membri dalle condizioni e modalità di un impegno specifico[^220].
+4. L’Accordo non impedisce ai Membri di applicare misure per regolamentare l’ingresso, o il soggiorno temporaneo, di persone fisiche nei rispettivi territori, ivi comprese le misure che fossero necessarie per tutelare l’integrità dei confini e garantirne il regolare attraversamento da parte di persone fisiche, purché tali misure non siano applicate in maniera tale da annullare o compromettere i vantaggi derivanti ai Membri dalle condizioni e modalità di un impegno specifico[^228].
 
-#### Terzo Protocollo<br>relativo all’Allegato sulla circolazione delle persone fisiche che forniscono servizi finanziari ai sensi dell’Accordo generale sugli scambi di servizi[^221]
+#### Terzo Protocollo<br>relativo all’Allegato sulla circolazione delle persone fisiche che forniscono servizi finanziari ai sensi dell’Accordo generale sugli scambi di servizi[^229]
 
 Concluso a Ginevra il 6 ottobre 1995
 
 Entrato in vigore per la Svizzera il 29 dicembre 1996
 
-Traduzione[^222]
+Traduzione[^230]
 
-I Membri dell’Organizzazione mondiale del commercio i cui Elenchi degli impegni specifici allegati all’Accordo generale sugli scambi di servizi in materia di circolazione delle persone fisiche sono allegati al presente Protocollo[^223],
+I Membri dell’Organizzazione mondiale del commercio i cui Elenchi degli impegni specifici allegati all’Accordo generale sugli scambi di servizi in materia di circolazione delle persone fisiche sono allegati al presente Protocollo[^231],
 
 avendo svolto negoziati, in conformità della Decisione ministeriale sui negoziati concernenti la circolazione delle persone fisiche adottata a Marrakech il 15 aprile 1994,
 
@@ -6487,15 +6173,15 @@ Ai fini del presente allegato:
 
 3. Il Consiglio per gli scambi di servizi definisce le procedure necessarie per l’applicazione dei paragrafi 1 e 2.
 
-#### Secondo Protocollo<br>relativo al Secondo Allegato sui servizi finanziari dell’Accordo generale sugli scambi di servizi[^224]
+#### Secondo Protocollo<br>relativo al Secondo Allegato sui servizi finanziari dell’Accordo generale sugli scambi di servizi[^232]
 
 Concluso a Ginevra il 6 ottobre 1995
 
 Entrato in vigore per la Svizzera il 1° settembre 1996
 
-Traduzione[^225]
+Traduzione[^233]
 
-*I Membri dell’Organizzazione mondiale del commercio* (qui di seguito denominata «OMC»), i cui Elenchi degli impegni specifici e i cui Elenchi delle esenzioni di cui all’articolo II dell’Accordo generale sugli scambi di servizi in materia di servizi finanziari sono allegati al presente Protocollo[^226] (qui di seguito denominati «Membri interessati»),
+*I Membri dell’Organizzazione mondiale del commercio* (qui di seguito denominata «OMC»), i cui Elenchi degli impegni specifici e i cui Elenchi delle esenzioni di cui all’articolo II dell’Accordo generale sugli scambi di servizi in materia di servizi finanziari sono allegati al presente Protocollo[^234] (qui di seguito denominati «Membri interessati»),
 
 avendo svolto negoziati, in conformità della Decisione ministeriale sui servizi finanziari adottata a Marrakech il 15 aprile 1994,
 
@@ -6530,7 +6216,7 @@ Riconoscendo la specificità del settore delle telecomunicazioni e, in particola
 
 #### 2. Ambito di applicazione
 
-- a) Il presente allegato si applica a tutte le misure adottate da un Membro che riguardano l’accesso a reti e servizi pubblici di telecomunicazione e il loro utilizzo[^227].
+- a) Il presente allegato si applica a tutte le misure adottate da un Membro che riguardano l’accesso a reti e servizi pubblici di telecomunicazione e il loro utilizzo[^235].
 - b) Il presente allegato non si applica a misure riguardanti la diffusione via cavo o via etere di programmi radiofonici o televisivi.
 - c)
   Nulla di quanto contenuto nel presente allegato è da interpretarsi nel senso di:
@@ -6553,7 +6239,7 @@ Nell’applicazione dell’articolo III dell’Accordo, ciascun Membro garantisc
 
 #### 5. Accesso a reti e servizi pubblici di trasporto di telecomunicazioni e relativo utilizzo
 
-- a) Ciascun Membro garantisce che a qualsiasi fornitore di servizi di un altro Membro sia consentito l’accesso e l’utilizzo di reti e servizi pubblici di trasporto di telecomunicazioni a termini e condizioni ragionevoli e non discriminatorie, ai fini della fornitura di un servizio incluso nell’Elenco di tale Membro. Il presente obbligo si applica, tra l’altro, a quanto espresso alle lettere da b) a f)[^228].
+- a) Ciascun Membro garantisce che a qualsiasi fornitore di servizi di un altro Membro sia consentito l’accesso e l’utilizzo di reti e servizi pubblici di trasporto di telecomunicazioni a termini e condizioni ragionevoli e non discriminatorie, ai fini della fornitura di un servizio incluso nell’Elenco di tale Membro. Il presente obbligo si applica, tra l’altro, a quanto espresso alle lettere da b) a f)[^236].
 - b)
   Ciascun Membro garantisce che i fornitori di servizi di qualsiasi altro Membro abbiano accesso e possano utilizzare le reti o i servizi pubblici di trasporto di telecomunicazioni offerti nel suo territorio o attraverso i suoi confini, ivi compresi circuiti privati affittati, e garantisce a tal fine, fermo restando quanto disposto alle lettere e) e f) che a tali fornitori sia consentito:
   - i) di acquistare o affittare e collegare terminali e altre apparecchiature che fungano da interfaccia con la rete e che siano necessarie per la fornitura dei servizi;
@@ -6597,15 +6283,15 @@ Nell’applicazione dell’articolo III dell’Accordo, ciascun Membro garantisc
 
 2. Il paragrafo 1 non si applica ad eventuali impegni specifici in materia di telecomunicazioni di base inseriti nell’Elenco di un Membro.
 
-#### Quarto Protocollo<br>relativo all’Allegato concernente i negoziati<br>sulle telecomunicazioni di base dell’Accordo generale<br>sugli scambi di servizi[^229]
+#### Quarto Protocollo<br>relativo all’Allegato concernente i negoziati<br>sulle telecomunicazioni di base dell’Accordo generale<br>sugli scambi di servizi[^237]
 
 Concluso a Ginevra il 15 aprile 1997
 
 Entrato in vigore per la Svizzera il 5 febbraio 1998
 
-Traduzione[^230]
+Traduzione[^238]
 
-I Membri dell’Organizzazione mondiale del commercio (qui di seguito denominata «OMC»), i cui Elenchi degli impegni specifici e i cui Elenchi delle esenzioni di cui all’articolo II dell’Accordo generale sugli scambi di servizi in materia di telecomunicazioni di base sono allegati al presente Protocollo[^231] (qui di seguito denominati «Membri interessati»),
+I Membri dell’Organizzazione mondiale del commercio (qui di seguito denominata «OMC»), i cui Elenchi degli impegni specifici e i cui Elenchi delle esenzioni di cui all’articolo II dell’Accordo generale sugli scambi di servizi in materia di telecomunicazioni di base sono allegati al presente Protocollo[^239] (qui di seguito denominati «Membri interessati»),
 
 avendo svolto negoziati, in conformità della Decisione ministeriale concernente i negoziati sulle telecomunicazioni di base adottata a Marrakech il 15 aprile 1994,
 
@@ -6690,7 +6376,7 @@ hanno convenuto quanto segue:
 
 <sup>2.</sup> Ai fini del presente Accordo, l’espressione «proprietà intellettuale» comprende tutte le categorie di proprietà intellettuale di cui alla parte II, sezioni da 1 a 7.
 
-<sup>3.</sup> Ciascun Membro accorda il trattamento previsto dal presente Accordo ai cittadini degli altri Membri[^232]. Per quanto riguarda il relativo diritto di proprietà intellettuale, si considerano cittadini degli altri Membri le persone fisiche o giuridiche che soddisfano i criteri di ammissibilità alla protezione di cui alla Convenzione di Parigi (1967), alla Convenzione di Berna (1971), alla Convenzione di Roma e al Trattato sulla proprietà intellettuale in materia di semiconduttori, sempreché tutti i Membri dell’OMC fossero membri di tali convenzioni[^233]. I Membri che si avvalgono delle possibilità di cui all’articolo 5, paragrafo 3 o all’articolo 6, paragrafo 2 della Convenzione di Roma ne danno notifica conformemente a dette disposizioni al Consiglio per gli aspetti dei diritti di proprietà intellettuale attinenti al commercio («Consiglio TRIPS»).
+<sup>3.</sup> Ciascun Membro accorda il trattamento previsto dal presente Accordo ai cittadini degli altri Membri[^240]. Per quanto riguarda il relativo diritto di proprietà intellettuale, si considerano cittadini degli altri Membri le persone fisiche o giuridiche che soddisfano i criteri di ammissibilità alla protezione di cui alla Convenzione di Parigi (1967), alla Convenzione di Berna (1971), alla Convenzione di Roma e al Trattato sulla proprietà intellettuale in materia di semiconduttori, sempreché tutti i Membri dell’OMC fossero membri di tali convenzioni[^241]. I Membri che si avvalgono delle possibilità di cui all’articolo 5, paragrafo 3 o all’articolo 6, paragrafo 2 della Convenzione di Roma ne danno notifica conformemente a dette disposizioni al Consiglio per gli aspetti dei diritti di proprietà intellettuale attinenti al commercio («Consiglio TRIPS»).
 
 ###### Art. 2 Convenzioni in materia di proprietà intellettuale
 
@@ -6700,7 +6386,7 @@ hanno convenuto quanto segue:
 
 ###### Art. 3 Trattamento nazionale
 
-<sup>1.</sup> Ciascun Membro accorda ai cittadini degli altri Membri un trattamento non meno favorevole di quello da esso accordato ai propri cittadini in materia di protezione[^234] della proprietà intellettuale, fatte salve le deroghe già previste, rispettivamente, nella Convenzione di Parigi (1967), nella Convenzione di Berna (1971), nella Convenzione di Roma o nel Trattato sulla proprietà intellettuale in materia di semiconduttori. Per quanto riguarda gli artisti interpreti o esecutori, i produttori di fonogrammi e gli organismi di radiodiffusione, l’obbligo in questione si applica soltanto in relazione ai diritti contemplati dal presente Accordo. I Membri che facciano uso delle facoltà di cui all’articolo 6 della Convenzione di Berna (1971) o all’articolo 16, paragrafo 1, lettera b) della Convenzione di Roma ne informano conformemente a dette disposizioni il Consiglio TRIPS.
+<sup>1.</sup> Ciascun Membro accorda ai cittadini degli altri Membri un trattamento non meno favorevole di quello da esso accordato ai propri cittadini in materia di protezione[^242] della proprietà intellettuale, fatte salve le deroghe già previste, rispettivamente, nella Convenzione di Parigi (1967), nella Convenzione di Berna (1971), nella Convenzione di Roma o nel Trattato sulla proprietà intellettuale in materia di semiconduttori. Per quanto riguarda gli artisti interpreti o esecutori, i produttori di fonogrammi e gli organismi di radiodiffusione, l’obbligo in questione si applica soltanto in relazione ai diritti contemplati dal presente Accordo. I Membri che facciano uso delle facoltà di cui all’articolo 6 della Convenzione di Berna (1971) o all’articolo 16, paragrafo 1, lettera b) della Convenzione di Roma ne informano conformemente a dette disposizioni il Consiglio TRIPS.
 
 <sup>2.</sup> I Membri possono avvalersi delle deroghe di cui al paragrafo 1 in relazione a procedure giudiziarie e amministrative, ivi comprese l’elezione del domicilio o la nomina di un rappresentante nell’ambito di un Membro, soltanto se tali deroghe sono necessarie per garantire il rispetto di leggi e regolamenti non incompatibili con le disposizioni del presente Accordo e se le procedure in questione non sono applicate in modo tale da costituire una restrizione dissimulata del commercio.
 
@@ -6836,7 +6522,7 @@ In relazione alle indicazioni geografiche, i Membri prevedono i mezzi legali att
 
 ###### Art. 23 Protezione aggiuntiva delle indicazioni geografiche per i vini e gli alcolici
 
-<sup>1.</sup> Ciascun Membro prevede i mezzi legali atti a consentire alle parti interessate di impedire l’uso di un’indicazione geografica che identifichi dei vini per vini non originari del luogo indicato dall’indicazione geografica in questione, o di un’indicazione geografica che identifichi degli alcolici per alcolici non originari del luogo indicato dall’indicazione geografica in questione, anche se la vera origine dei prodotti è indicata o se l’indicazione geografica è tradotta o è accompagnata da espressioni quali «genere», «tipo», «stile», «imitazione» o simili[^235].
+<sup>1.</sup> Ciascun Membro prevede i mezzi legali atti a consentire alle parti interessate di impedire l’uso di un’indicazione geografica che identifichi dei vini per vini non originari del luogo indicato dall’indicazione geografica in questione, o di un’indicazione geografica che identifichi degli alcolici per alcolici non originari del luogo indicato dall’indicazione geografica in questione, anche se la vera origine dei prodotti è indicata o se l’indicazione geografica è tradotta o è accompagnata da espressioni quali «genere», «tipo», «stile», «imitazione» o simili[^243].
 
 <sup>2.</sup> La registrazione di un marchio per vini che contenga o consista in un’indicazione geografica che identifichi dei vini o di un marchio per alcolici che contenga o consista in un’indicazione geografica che identifichi degli alcolici è rifiutata o dichiarata nulla, ex officio se la legislazione di un Membro lo consente o su richiesta di una parte interessata, per i vini o gli alcolici la cui origine non corrisponda alle indicazioni.
 
@@ -6891,7 +6577,7 @@ le misure adottate per attuare la presente sezione non compromettono il diritto 
 
 ###### Art. 27 Oggetto del brevetto
 
-<sup>1.</sup> Fatte salve le disposizioni dei paragrafi 2 e 3, possono costituire oggetto di brevetto le invenzioni, di prodotto o di procedimento, in tutti i campi della tecnologia, che siano nuove, implichino un’attività inventiva e siano atte ad avere un’applicazione industriale[^236]. Fatti salvi l’articolo 65, paragrafo 4, l’articolo 70, paragrafo 8 e il paragrafo 3 del presente articolo, il conseguimento dei brevetti e il godimento dei relativi diritti non sono soggetti a discriminazioni in base al luogo d’invenzione, al settore tecnologico e al fatto che i prodotti siano d’importazione o di fabbricazione locale.
+<sup>1.</sup> Fatte salve le disposizioni dei paragrafi 2 e 3, possono costituire oggetto di brevetto le invenzioni, di prodotto o di procedimento, in tutti i campi della tecnologia, che siano nuove, implichino un’attività inventiva e siano atte ad avere un’applicazione industriale[^244]. Fatti salvi l’articolo 65, paragrafo 4, l’articolo 70, paragrafo 8 e il paragrafo 3 del presente articolo, il conseguimento dei brevetti e il godimento dei relativi diritti non sono soggetti a discriminazioni in base al luogo d’invenzione, al settore tecnologico e al fatto che i prodotti siano d’importazione o di fabbricazione locale.
 
 <sup>2.</sup> I Membri possono escludere dalla brevettabilità le invenzioni il cui sfruttamento commerciale nel loro territorio deve essere impedito per motivi di ordine pubblico o di moralità pubblica, nonché per proteggere la vita o la salute dell’uomo, degli animali o dei vegetali o per evitare gravi danni ambientali, purché l’esclusione non sia dettata unicamente dal fatto che lo sfruttamento è vietato dalle loro legislazioni.
 
@@ -6910,7 +6596,7 @@ biologici e microbiologici. Tuttavia, i Membri prevedono la protezione delle var
 
 Il brevetto conferisce al titolare i seguenti diritti esclusivi:
 
-- a) se oggetto del brevetto è un prodotto, il diritto di vietare ai terzi, salvo suo consenso, di produrre, utilizzare, mettere in commercio, vendere o importare[^237] a tali fini il prodotto in questione;
+- a) se oggetto del brevetto è un prodotto, il diritto di vietare ai terzi, salvo suo consenso, di produrre, utilizzare, mettere in commercio, vendere o importare[^245] a tali fini il prodotto in questione;
 - b) se oggetto del brevetto è un procedimento, il diritto di vietare ai terzi, salvo suo consenso, di usare il procedimento, nonché di usare, mettere in commercio, vendere o importare a tali fini almeno il prodotto direttamente ottenuto con il processo in questione.
 
 <sup>2.</sup> Il titolare ha inoltre il diritto di cedere, o di trasmettere agli eredi, il brevetto e di concedere licenze.
@@ -6927,7 +6613,7 @@ I Membri possono prevedere limitate eccezioni ai diritti esclusivi conferiti da 
 
 ###### Art. 31 Altri usi senza il consenso del titolare
 
-Qualora la legislazione di un Membro consenta altri usi[^238] dell’oggetto di un brevetto senza il consenso del titolare, ivi compreso l’uso da parte della pubblica amministrazione o di terzi da questa autorizzati si applicano le seguenti disposizioni:
+Qualora la legislazione di un Membro consenta altri usi[^246] dell’oggetto di un brevetto senza il consenso del titolare, ivi compreso l’uso da parte della pubblica amministrazione o di terzi da questa autorizzati si applicano le seguenti disposizioni:
 
 - a) l’autorizzazione dell’uso in questione si considera nei suoi aspetti peculiari;
 - b) l’uso in questione può essere consentito soltanto se precedentemente l’aspirante utilizzatore ha cercato di ottenere l’autorizzazione del titolare secondo eque condizioni e modalità commerciali e se le sue iniziative non hanno avuto esito positivo entro un ragionevole periodo di tempo. Un Membro può derogare a questo requisito nel caso di un’emergenza nazionale o di altre circostanze di estrema urgenza oppure in caso di uso pubblico non commerciale. In situazioni d’emergenza nazionale o in altre circostanze d’estrema urgenza il titolare viene tuttavia informato quanto prima possibile. Nel caso di uso pubblico non commerciale, quando la pubblica amministrazione o l’impresa, senza fare una ricerca di brevetto, sanno o hanno evidenti motivi per sapere che un brevetto valido è o sarà utilizzato da o per la pubblica amministrazione, il titolare ne viene informato immediatamente;
@@ -6964,7 +6650,7 @@ Qualsiasi decisione di revoca o decadenza di un brevetto può essere sottoposta 
 
 ###### Art. 33 Durata della protezione
 
-La durata della protezione concessa non può terminare prima della scadenza di un periodo di 20 anni computati dalla data del deposito[^239].
+La durata della protezione concessa non può terminare prima della scadenza di un periodo di 20 anni computati dalla data del deposito[^247].
 
 ###### Art. 34 Brevetti di procedimento: obbligo della prova
 
@@ -6987,7 +6673,7 @@ I Membri convengono di accordare protezione alle topografie di prodotti a semico
 
 ###### Art. 36 Ambito della protezione
 
-Fatte salve le disposizioni dell’articolo 37, paragrafo 1, i Membri considerano illegali, se eseguite senza il consenso del titolare[^240], le seguenti operazioni: importazione, vendita o altra forma di distribuzione a fini commerciali di una topografia protetta, di un prodotto a semiconduttori in cui sia incorporata una topografia protetta o di un articolo che incorpori un siffatto prodotto soltanto nella misura in cui continui a contenere una topografia riprodotta illegalmente.
+Fatte salve le disposizioni dell’articolo 37, paragrafo 1, i Membri considerano illegali, se eseguite senza il consenso del titolare[^248], le seguenti operazioni: importazione, vendita o altra forma di distribuzione a fini commerciali di una topografia protetta, di un prodotto a semiconduttori in cui sia incorporata una topografia protetta o di un articolo che incorpori un siffatto prodotto soltanto nella misura in cui continui a contenere una topografia riprodotta illegalmente.
 
 ###### Art. 37 Atti che non richiedono il consenso del titolare
 
@@ -7011,7 +6697,7 @@ Fatte salve le disposizioni dell’articolo 37, paragrafo 1, i Membri consideran
 
 <sup>2.</sup>
 
-Le persone fisiche e giuridiche hanno la facoltà di vietare che, salvo proprio consenso, le informazioni sottoposte al loro legittimo controllo siano rivelate a terzi oppure acquisite o utilizzate da parte di terzi in un modo contrario a leali pratiche commerciali[^241] nella misura in cui tali informazioni:
+Le persone fisiche e giuridiche hanno la facoltà di vietare che, salvo proprio consenso, le informazioni sottoposte al loro legittimo controllo siano rivelate a terzi oppure acquisite o utilizzate da parte di terzi in un modo contrario a leali pratiche commerciali[^249] nella misura in cui tali informazioni:
 
 - a) siano segrete nel senso che non sono, nel loro insieme o nella precisa configurazione e combinazione dei loro elementi, generalmente note o facilmente accessibili a persone che normalmente si occupano del tipo di informazioni in questione;
 - b) abbiano valore commerciale in quanto segrete; e
@@ -7051,7 +6737,7 @@ Le persone fisiche e giuridiche hanno la facoltà di vietare che, salvo proprio 
 
 ###### Art. 42 Procedure leali ed eque
 
-I Membri assicurano ai titolari di diritti[^242] la possibilità di ricorrere a procedimenti giudiziari civili per la tutela dei diritti di proprietà intellettuale contemplati dal presente Accordo. I convenuti hanno diritto ad un avviso scritto tempestivo e contenente sufficienti dati, ivi compreso il fondamento delle affermazioni. Le parti possono essere rappresentate da avvocati indipendenti e le procedure non impongono condizioni eccessivamente gravose riguardo a comparizioni personali obbligatorie. Tutte le parti dei procedimenti in questione sono debitamente autorizzate a provare la validità delle loro affermazioni e a presentare tutti gli elementi di prova pertinenti. La procedura prevede un modo per identificare e proteggere le informazioni riservate, a meno che ciò non sia contrario ai vigenti obblighi costituzionali.
+I Membri assicurano ai titolari di diritti[^250] la possibilità di ricorrere a procedimenti giudiziari civili per la tutela dei diritti di proprietà intellettuale contemplati dal presente Accordo. I convenuti hanno diritto ad un avviso scritto tempestivo e contenente sufficienti dati, ivi compreso il fondamento delle affermazioni. Le parti possono essere rappresentate da avvocati indipendenti e le procedure non impongono condizioni eccessivamente gravose riguardo a comparizioni personali obbligatorie. Tutte le parti dei procedimenti in questione sono debitamente autorizzate a provare la validità delle loro affermazioni e a presentare tutti gli elementi di prova pertinenti. La procedura prevede un modo per identificare e proteggere le informazioni riservate, a meno che ciò non sia contrario ai vigenti obblighi costituzionali.
 
 ###### Art. 43 Elementi di prova
 
@@ -7114,11 +6800,11 @@ L’autorità giudiziaria ha la facoltà di ordinare misure provvisorie immediat
 
 <sup>8.</sup> Nella misura in cui una misura provvisoria può essere ordinata in seguito a procedure amministrative, tali procedure sono conformi a principi sostanzialmente equivalenti a quelli enunciati nella presente sezione.
 
-#### Sezione 4 Disposizioni speciali in materia di misure alla frontiera[^243]
+#### Sezione 4 Disposizioni speciali in materia di misure alla frontiera[^251]
 
 ###### Art. 51 Sospensione dello svincolo da parte delle autorità doganali
 
-I Membri adottano, conformemente alle disposizioni che seguono, procedure[^244] intese a consentire al titolare di un diritto, che abbia valide ragioni per sospettare che possa verificarsi l’importazione di merci contraffatte o di merci usurpative[^245] di presentare alle autorità competenti, amministrative o giudiziarie, una richiesta scritta di sospensione da parte delle autorità doganali dell’immissione in libera pratica delle merci interessate. I Membri possono consentire che una tale richiesta sia avanzata per merci nelle quali si ravvisino altre violazioni dei diritti di proprietà intellettuale, fatta salva l’osservanza dei requisiti enunciati nella presente sezione. I Membri possono altresì prevedere corrispondenti procedure per la sospensione da parte delle autorità doganali dell’immissione di merci costituenti violazione destinate all’esportazione dai loro territori.
+I Membri adottano, conformemente alle disposizioni che seguono, procedure[^252] intese a consentire al titolare di un diritto, che abbia valide ragioni per sospettare che possa verificarsi l’importazione di merci contraffatte o di merci usurpative[^253] di presentare alle autorità competenti, amministrative o giudiziarie, una richiesta scritta di sospensione da parte delle autorità doganali dell’immissione in libera pratica delle merci interessate. I Membri possono consentire che una tale richiesta sia avanzata per merci nelle quali si ravvisino altre violazioni dei diritti di proprietà intellettuale, fatta salva l’osservanza dei requisiti enunciati nella presente sezione. I Membri possono altresì prevedere corrispondenti procedure per la sospensione da parte delle autorità doganali dell’immissione di merci costituenti violazione destinate all’esportazione dai loro territori.
 
 ###### Art. 52 Domanda
 
@@ -7288,26 +6974,26 @@ Nessuna disposizione del presente Accordo può essere interpretata nel senso di:
 
 1. Ai fini dell’articolo 31<sup>bis</sup> e del presente allegato, si intende per:
 
-- a) «prodotto farmaceutico», qualsiasi prodotto brevettato o qualsiasi prodotto fabbricato attraverso un procedimento brevettato del settore farmaceutico, necessario ad affrontare i problemi di sanità pubblica indicati al paragrafo 1 della dichiarazione sull’accordo TRIPS e sulla sanità pubblica [WT/MIN(01)/DEC/2]. Resta inteso che saranno inclusi gli ingredienti attivi necessari alla sua fabbricazione come pure gli strumenti diagnostici necessari alla sua utilizzazione[^246];
-- b) «membro importatore ammissibile», qualsiasi paese membro meno avanzato e qualsiasi altro membro che abbia notificato[^247] al consiglio TRIPS la sua intenzione di utilizzare il sistema stabilito nell’articolo 31<sup>bis</sup> e nel presente allegato («sistema») come importatore, essendo inteso che un membro possa notificare in qualunque momento la sua intenzione di utilizzare il sistema nella sua totalità o in parte, ad esempio soltanto nel caso di un’emergenza nazionale o di altre circostanze di estrema urgenza o nei casi di utilizzazione pubblica non commerciale. Va notato che alcuni membri non utilizzeranno il sistema come membri importatori[^248] e che altri membri hanno dichiarato che utilizzerebbero il sistema soltanto in situazioni di emergenza nazionale o in altre circostanze di urgenza estrema;
+- a) «prodotto farmaceutico», qualsiasi prodotto brevettato o qualsiasi prodotto fabbricato attraverso un procedimento brevettato del settore farmaceutico, necessario ad affrontare i problemi di sanità pubblica indicati al paragrafo 1 della dichiarazione sull’accordo TRIPS e sulla sanità pubblica [WT/MIN(01)/DEC/2]. Resta inteso che saranno inclusi gli ingredienti attivi necessari alla sua fabbricazione come pure gli strumenti diagnostici necessari alla sua utilizzazione[^254];
+- b) «membro importatore ammissibile», qualsiasi paese membro meno avanzato e qualsiasi altro membro che abbia notificato[^255] al consiglio TRIPS la sua intenzione di utilizzare il sistema stabilito nell’articolo 31<sup>bis</sup> e nel presente allegato («sistema») come importatore, essendo inteso che un membro possa notificare in qualunque momento la sua intenzione di utilizzare il sistema nella sua totalità o in parte, ad esempio soltanto nel caso di un’emergenza nazionale o di altre circostanze di estrema urgenza o nei casi di utilizzazione pubblica non commerciale. Va notato che alcuni membri non utilizzeranno il sistema come membri importatori[^256] e che altri membri hanno dichiarato che utilizzerebbero il sistema soltanto in situazioni di emergenza nazionale o in altre circostanze di urgenza estrema;
 - c) «membro esportatore», un membro che utilizza il sistema per produrre prodotti farmaceutici per un membro importatore ammissibile ed esportarveli.
 
 2. Le condizioni di cui al paragrafo 1 dell’articolo 31<sup>bis</sup> stabiliscono quanto segue:
 
 - a)
-  lo Stato membro importatore ammissibile[^249] ha reso al consiglio TRIPS una notifica nella quale:
-  - i) specifica i nomi e le quantità previste del prodotto o dei prodotti necessari[^250],
+  lo Stato membro importatore ammissibile[^257] ha reso al consiglio TRIPS una notifica nella quale:
+  - i) specifica i nomi e le quantità previste del prodotto o dei prodotti necessari[^258],
   - ii) conferma che il membro importatore ammissibile in questione, diverso da un paese membro meno avanzato, ha stabilito di avere capacità di produzione nel settore farmaceutico insufficienti o inesistenti per il prodotto o i prodotti in questione, secondo una delle modalità indicate nell’appendice del presente allegato, e
-  - iii) conferma che, ove un prodotto farmaceutico sia brevettato sul suo territorio, ha rilasciato o intende rilasciare una licenza obbligatoria conformemente agli articoli 31 e 31<sup>bis</sup> del presente accordo e alle disposizioni del presente allegato[^251];
+  - iii) conferma che, ove un prodotto farmaceutico sia brevettato sul suo territorio, ha rilasciato o intende rilasciare una licenza obbligatoria conformemente agli articoli 31 e 31<sup>bis</sup> del presente accordo e alle disposizioni del presente allegato[^259];
 - b)
   la licenza obbligatoria rilasciata dal membro esportatore nel quadro del sistema deve prevedere le seguenti condizioni:
   - i) può essere fabbricato in virtù della licenza soltanto il quantitativo necessario per soddisfare le esigenze di uno o più membri importatori ammissibili e la totalità di questa produzione viene esportata nel membro o nei membri che hanno notificato le proprie necessità al consiglio TRIPS,
   - ii) i prodotti fabbricati in virtù della licenza sono chiaramente identificati come fabbricati nel quadro del sistema attraverso un’apposita etichettatura o marcatura. I fornitori devono distinguere tali prodotti mediante un imballaggio speciale e/o il colore o la forma speciale dei prodotti stessi, purché tale distinzione sia fattibile e non incida in maniera significativa sul prezzo, e
   - iii)
-    prima che incominci la spedizione, il titolare della licenza pubblica su un sito web[^252] le seguenti informazioni:
+    prima che incominci la spedizione, il titolare della licenza pubblica su un sito web[^260] le seguenti informazioni:
     - – i quantitativi che vengono forniti ad ogni destinazione indicata al punto i), e
     - – le caratteristiche particolari del prodotto o dei prodotti di cui al punto ii);
-- c) il membro esportatore notifica[^253] al consiglio TRIPS la concessione della licenza, comprese le condizioni ad essa accluse[^254]. Le informazioni fornite comprendono il nome e l’indirizzo del titolare della licenza, il prodotto o i prodotti per i quali la licenza è stata rilasciata, il quantitativo o i quantitativi per i quali è stata rilasciata, il paese o i paesi per i quali il prodotto o i prodotti devono essere forniti nonché la durata della licenza. La notifica specifica inoltre l’indirizzo del sito web di cui alla lettera b), punto iii).
+- c) il membro esportatore notifica[^261] al consiglio TRIPS la concessione della licenza, comprese le condizioni ad essa accluse[^262]. Le informazioni fornite comprendono il nome e l’indirizzo del titolare della licenza, il prodotto o i prodotti per i quali la licenza è stata rilasciata, il quantitativo o i quantitativi per i quali è stata rilasciata, il paese o i paesi per i quali il prodotto o i prodotti devono essere forniti nonché la durata della licenza. La notifica specifica inoltre l’indirizzo del sito web di cui alla lettera b), punto iii).
 
 3. Per garantire che i prodotti importati nel quadro del sistema siano utilizzati per gli scopi di sanità pubblica che giustificano la loro importazione, i membri importatori ammissibili adottano congrue misure nell’ambito delle loro possibilità, proporzionate alle loro capacità amministrative e al rischio di deviazione commerciale, per impedire la riesportazione dei prodotti che sono stati effettivamente importati nei loro territori nel quadro del sistema. Qualora un membro importatore ammissibile che è un paese membro in via di sviluppo o meno avanzato incontri difficoltà nel rispettare questa disposizione, i paesi membri sviluppati offrono, su richiesta e a condizioni e modalità reciprocamente concordate, cooperazione tecnica e finanziaria per facilitare la sua attuazione.
 
@@ -7346,9 +7032,9 @@ I Membri concordano quanto segue:
 - Allegato 2: Intesa sulle norme e sulle procedure che disciplinano la risoluzione delle controversie
 - C) Accordi commerciali plurilaterali
 - Allegato 4: Accordo sul commercio di aeromobili civili
-- Accordo sugli appalti pubblici[^255]
-- Accordo internazionale sui prodotti lattiero-caseari[^256]
-- Accordo internazionale sulle carni bovine[^257]
+- Accordo sugli appalti pubblici[^263]
+- Accordo internazionale sui prodotti lattiero-caseari[^264]
+- Accordo internazionale sulle carni bovine[^265]
 
 L’applicabilità della presente Intesa agli Accordi commerciali plurilaterali è soggetta all’adozione di una decisione delle Parti di ciascun Accordo che specifichi le condizioni di applicabilità dell’Intesa a quello specifico Accordo, compresa qualsiasi norma o procedura aggiuntiva o speciale da inserire nell’Appendice 2, nella forma notificata al DSB.
 
@@ -7482,19 +7168,19 @@ Allegato 4.a
 
 # Accordo<br>relativo agli scambi di aeromobili civili
 
-L’Accordo relativo agli scambi di aeromobili civili stipulato a Ginevra il 12 aprile 1979[^258], come successivamente modificato, rettificato o emendato.
+L’Accordo relativo agli scambi di aeromobili civili stipulato a Ginevra il 12 aprile 1979[^266], come successivamente modificato, rettificato o emendato.
 
 Allegato 4.b
 
-# Accordo<br>sugli appalti pubblici[^259]
+# Accordo<br>sugli appalti pubblici[^267]
 
 Allegato 4.c
 
-# Accordo internazionale<br>sui prodotti lattiero-caseari[^260]
+# Accordo internazionale<br>sui prodotti lattiero-caseari[^268]
 
 Allegato 4.d
 
-# Accordo<br>internazionale sulle carni bovine[^261]
+# Accordo<br>internazionale sulle carni bovine[^269]
 
 Campo d’applicazione il 2 luglio 2019
 
@@ -7869,64 +7555,72 @@ Campo d’applicazione il 2 luglio 2019
 [^198]: Nei casi in cui si debba dimostrare l’esistenza di un grave danno.
 [^199]: Il processo di raccolta delle informazioni da parte dell’Organo di conciliazione terrà in debito conto l’esigenza di proteggere le informazioni di natura confidenziale o fornite a titolo riservato dai Membri interessati.
 [^200]: L’inserimento dei paesi in via di sviluppo Membri nell’elenco del par. b) si basa sui dati più recenti forniti dalla Banca mondiale sul PNL pro capite.
-[^201]: RU 2017 2103
-[^202]: Ogni Paese membro è libero di indicare sul suo sito Internet i limiti giuridici di questa descrizione.
-[^203]: Ai sensi del presente paragrafo: (a) un riesame può essere effettuato, prima o dopo che si è dato seguito alla decisione, dal funzionario, dal servizio o dall’autorità che ha pronunciato la decisione, da un’autorità amministrativa superiore o indipendente, da un’autorità giudiziaria; e (b) un Paese membro non è tenuto ad accordare al richiedente la possibilità di invocare l’articolo 4 paragrafo 1.
-[^204]: Resta inteso che una decisione anticipata sull’origine di una merce può essere una valutazione dell’origine ai fini dell’Accordo sulle regole d’origine se la decisione soddisfa le prescrizioni del presente Accordo e dell’Accordo sulle regole d’origine. Allo stesso modo, una valutazione dell’origine ai sensi dell’Accordo sulle regole d’origine può essere una decisione anticipata sull’origine di una merce ai fini del presente Accordo se la decisione soddisfa le prescrizioni dei due Accordi. I Paesi membri non sono tenuti a stabilire accordi distinti ai sensi della presente disposizione oltre a quelli stabiliti conformemente all’Accordo sulle regole d’origine per quanto riguarda la valutazione dell’origine, a condizione che siano adempiute le prescrizioni del presente articolo.
-[^205]: Ai fini del presente articolo, con l’espressione «decisione amministrativa» s’intende una decisione che produce un effetto giuridico che influisce sui diritti e sugli obblighi di una persona specifica in un determinato caso. Resta inteso che ai fini del presente articolo l’espressione «decisione amministrativa» copre una misura amministrativa ai sensi dell’articolo X del GATT 1994 o l’assenza di misure o di decisioni amministrative conformemente al diritto nazionale e al sistema giuridico di un Paese membro. Per far fronte a questa lacuna, i Paesi membri possono mantenere un altro meccanismo amministrativo o un ricorso giudiziario per ordinare alle autorità doganali di pronunciare tempestivamente una decisione amministrativa invece del diritto di ricorso o di riesame previsto al paragrafo 1 lettera (a).
-[^206]: Nessuna disposizione del presente paragrafo impedisce a un Paese membro di riconoscere un silenzio amministrativo in merito a un ricorso o un riesame come una decisione a favore del richiedente conformemente alle sue leggi e regolamenti.
-[^207]: Ogni Paese membro può determinare la portata e il metodo utilizzati per questa misurazione del tempo medio necessario allo svincolo in funzione delle sue esigenze e delle sue capacità.
-[^208]: Una misura indicata al paragrafo 7.3 lettere (a)–(g) è prevista per gli operatori autorizzati se è generalmente disponibile per tutti gli operatori.
-[^209]: Nel caso in cui un Paese membro applichi una procedura che prevede il trattamento di cui al paragrafo 8.2, la presente disposizione non obbliga tale Paese membro a introdurre procedure distinte di svincolo accelerato.
-[^210]: Questi eventuali criteri in materia di richiesta si aggiungono alle prescrizioni del Paese membro applicabili a tutte le merci o le spedizioni entranti attraverso impianti aeroportuali.
-[^211]: Ai fini di questa disposizione, le merci deperibili sono merci che si decompongono rapidamente a causa delle loro caratteristiche naturali, in particolare in assenza di condizioni di immagazzinamento adeguate.
-[^212]: Nessun punto della presente disposizione impedisce a un Paese membro di esigere documenti quali certificati, permessi o licenze come condizione per l’importazione di merci controllate o regolamentate.
-[^213]: Il presente paragrafo fa riferimento alle ispezioni prima della spedizione contemplate dall’Accordo sulle ispezioni prima della spedizione e non impedisce le ispezioni prima della spedizione a scopi sanitari e fitosanitari (all. 1A.10).
-[^214]: Nessun punto della presente disposizione impedisce a un Paese membro di mantenere procedure esistenti in base alle quali il mezzo di trasporto può essere utilizzato come garanzia per il traffico in transito.
-[^215]: L’obiettivo generale è di ridurre la frequenza dei casi di inosservanza e, quindi, la necessità di scambiarsi informazioni per far rispettare le esigenze.
-[^216]: Possono essere incluse le informazioni rilevanti relative alla verifica effettuata in base al paragrafo 3. Queste informazioni sono soggette al livello di protezione e confidenzialità specificato dal Paese membro che effettua la verifica.
-[^217]: L’Accordo sull’agevolazione degli scambi è entrato in vigore il 22 febbraio 2017 per gli Stati partecipanti menzionati nel campo d’applicazione.
-[^218]: L’elenco degli impegni specifici e l’elenco finale delle esenzioni dell’art. II (NPF) della Svizzera sono ottenibili presso l’Ufficio centrale federale degli stampati e del materiale, sezione gestione, 3000 Berna.
-[^219]: L’elenco finale delle esenzioni dell’art. II (NPF) della Svizzera è ottenibile presso l’Ufficio centrale federale degli stampati e del materiale, sezione gestione, 3000, Berna.
-[^220]: Il solo fatto di richiedere un visto a persone fisiche di determinati Membri e non a quelle di altri non s’intenderà annullare né compromettere i vantaggi derivanti da un impegno specifico.
-[^221]: RU 1998 2047
-[^222]: Dal testo originale francese.
-[^223]: Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
-[^224]: RU 1998 2045
-[^225]: Dal testo originale francese.
-[^226]: Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
-[^227]: Il presente par. va inteso nel senso che ciascun Membro garantirà che gli obblighi derivanti dal presente all. siano eseguiti nei confronti di fornitori di reti e servizi pubblici di trasporto di telecomunicazioni, mediante l’adozione di qualsivoglia misura.
-[^228]: Il termine «non discriminatorio» è da intendersi con riferimento al trattamento della nazione più favorita e al trattamento nazionale, come definiti nell’Acc., nonché con riferimento all’uso specifico settoriale del termine, nel senso di «termini e condizioni che non siano meno favorevoli di quelli accordati a qualsiasi altro utente di analoghe reti o servizi pubblici di trasporto di telecomunicazioni in circostanze analoghe».
-[^229]: RU 1998 2049
+[^201]: Per maggiore certezza, l’acquacoltura e la pesca nelle acque interne sono escluse dall’ambito di applicazione del presente Accordo.
+[^202]: Per maggiore certezza, i pagamenti tra Governi nell’ambito di accordi per l’accesso alle zone di pesca non sono considerati sovvenzioni ai sensi del presente Accordo.
+[^203]: Per maggiore certezza, ai fini del presente Accordo una sovvenzione è imputabile al membro che la accorda, indipendentemente dalla bandiera o dall’immatricolazione della nave interessata o dalla nazionalità del beneficiario.
+[^204]: Per «pesca illegale, non dichiarata e non regolamentata (INN)» si intendono le attività di cui al paragrafo 3 del Piano d’azione internazionale per prevenire, scoraggiare ed eliminare la pesca illegale, non dichiarata e non regolamentata adottato dall’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) nel 2001.
+[^205]: Ai fini dell’articolo 3, per «operatore» s’intende l’operatore ai sensi dell’articolo 2 lettera e, al momento dell’infrazione relativa alla pesca INN. Per maggiore certezza, il divieto di accordare o mantenere sovvenzioni agli operatori che praticano la pesca INN si applica alle sovvenzioni accordate alla pesca e alle attività inerenti alla pesca in mare.
+[^206]: Nessuna disposizione del presente articolo può essere interpretata come un obbligo per i membri di avviare indagini in relazione alla pesca INN o accertare la pratica della pesca INN.
+[^207]: Nessuna disposizione del presente articolo può essere interpretata in modo da pregiudicare la competenza dei soggetti figuranti negli elenchi dei pertinenti strumenti internazionali o da riconoscere a tali soggetti nuovi diritti per quanto riguarda l’accertamento della pratica della pesca INN.
+[^208]: Nessuna disposizione del presente articolo può essere interpretata nel senso di ritardare o pregiudicare la validità o l’esecutività di un accertamento della pratica della pesca INN.
+[^209]: Ciò può includere, ad esempio, la possibilità di un dialogo o di uno scambio di informazioni per scritto, se richiesto dallo Stato di bandiera membro dell’OMC o dal membro sovvenzionante.
+[^210]: La cessazione delle sanzioni avviene conformemente alle leggi o alle procedure dell’autorità che ha effettuato l’accertamento di cui all’articolo 3 paragrafo 2.
+[^211]: Ai fini del presente paragrafo, un livello biologicamente sostenibile è il livello determinato da un membro costiero avente giurisdizione sulla zona in cui si svolge la pesca o l’attività inerente alla pesca, utilizzando parametri come il rendimento massimo sostenibile (MSY) o altri parametri, in funzione dei dati disponibili per la pesca; oppure da una ORGP / un ARGP pertinente nelle zone e per le specie di sua competenza.
+[^212]: Ai fini dell’articolo 8 paragrafo 1, i membri forniscono tali informazioni in aggiunta a tutte le informazioni richieste ai sensi dell’articolo 25 dell’Accordo SMC e come previsto nei questionari utilizzati dal comitato per le sovvenzioni e le misure compensative, ad esempio il questionario G/SCM/6/Rev.1.
+[^213]: Per i Paesi membri meno avanzati e i Paesi membri in sviluppo con una quota annuale del volume globale della produzione della pesca di cattura marina non superiore allo 0,8 %, secondo i dati più recenti pubblicati dalla FAO e diffusi dal segretariato dell’OMC, la notifica delle informazioni aggiuntive di cui alla presente lettera può essere effettuata ogni quattro anni.
+[^214]: L’espressione «stock condivisi» si riferisce agli stock che si trovano all’interno delle ZEE di due o più membri costieri, oppure che si trovano sia all’interno della ZEE sia in una zona esterna e ad essa adiacente.
+[^215]: Per quanto riguarda la pesca mista, un membro può fornire invece altri dati pertinenti e disponibili sulle catture.
+[^216]: Tale obbligo può essere soddisfatto fornendo un collegamento elettronico aggiornato alla pagina Internet ufficiale del membro notificante o a un’altra pagina Internet ufficiale contenente le informazioni in questione.
+[^217]: RS 0.632.20 all. 1A.1
+[^218]: RS 0.632.20 all. 1A.1
+[^219]: L’articolo XXIII paragrafo 1 lettere b e c del GATT 1994 e l’articolo 26 della DSU non si applicano alla risoluzione delle controversie nel quadro del presente Accordo.
+[^220]: Ai fini del presente articolo, il termine «sovvenzione vietata» di cui all’articolo 4 dell’Accordo SMC si riferisce alle sovvenzioni soggette al divieto di cui all’articolo 3, 4 o 5 del presente Accordo.
+[^221]: Per maggiore certezza, la presente disposizione non si applica alle crisi economiche o finanziarie.
+[^222]: Tale limitazione si applica anche a un arbitro nominato ai sensi dell’articolo 25 della DSU.
+[^223]: Ciò include le norme e procedure delle ORGP / degli ARGP.
+[^224]: RU 2017 2103
+[^225]: L’Accordo sull’agevolazione degli scambi è entrato in vigore il 22 febbraio 2017 per gli Stati partecipanti menzionati nel campo d’applicazione.
+[^226]: L’elenco degli impegni specifici e l’elenco finale delle esenzioni dell’art. II (NPF) della Svizzera sono ottenibili presso l’Ufficio centrale federale degli stampati e del materiale, sezione gestione, 3000 Berna.
+[^227]: L’elenco finale delle esenzioni dell’art. II (NPF) della Svizzera è ottenibile presso l’Ufficio centrale federale degli stampati e del materiale, sezione gestione, 3000, Berna.
+[^228]: Il solo fatto di richiedere un visto a persone fisiche di determinati Membri e non a quelle di altri non s’intenderà annullare né compromettere i vantaggi derivanti da un impegno specifico.
+[^229]: RU 1998 2047
 [^230]: Dal testo originale francese.
 [^231]: Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
-[^232]: Ai fini del presente Acc. per «cittadini» si intendono, nel caso di un distinto territorio doganale Membro dell’OMC, le persone, fisiche o giuridiche, che sono domiciliate o che hanno uno stabilimento industriale o commerciale effettivo e serio in tale territorio doganale.
-[^233]: Ai fini del presente Acc. per «Convenzione di Parigi» si intende la Conv. di Parigi per la protezione della proprietà industriale, per «Convenzione di Parigi (1967)» il suo atto di Stoccolma del 14 lug. 1967 (RS 0.232.04), per «Convenzione di Berna» la Conv. di Berna per la protezione delle opere letterarie e artistiche, per «Convenzione di Berna (1971)» il suo atto di Parigi del 24 lug. 1971 (RS 0.231.15), per «Convenzione di Roma» la Conv. internazionale per la protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione firmata a Roma il 26 ott. 1961 (RS 0.231.171), per «Trattato sulla proprietà intellettuale in materia di semiconduttori» (Trattato IPIC) il Trattato sulla proprietà intellettuale in materia di semiconduttori firmato a Washington il 26 mag. 1989 e per «Accordo OMC» l’Acc. che istituisce l’OMC.
-[^234]: Ai fini degli art. 3 e 4, il termine «protezione» comprende questioni riguardanti l’esistenza, l’acquisto, l’ambito, il mantenimento e la tutela dei diritti di proprietà intellettuale nonché questioni riguardanti l’uso dei diritti di proprietà intellettuale specificamente contemplati nel presente Accordo.
-[^235]: In deroga all’art. 42, prima frase, i Membri possono prevedere, ai fini dell’osservanza di questi obblighi, misure amministrative.
-[^236]: Ai fini del presente art., le espressioni «che implichino un’attività inventiva» e «atte ad avere un’applicazione industriale» possono essere ritenute da un Membro sinonimi rispettivamente di «non ovvie» e «utili».
-[^237]: Questo diritto, come tutti gli altri diritti conferiti ai sensi del presente Acc. in relazione all’uso, alla vendita, all’importazione o ad altre forme di distribuzione di prodotti, è soggetto alle disposizioni dell’art. 6.
-[^238]: Per «altri usi» si intendono usi diversi da quelli di cui all’art. 30.
-[^239]: È inteso che i Membri i quali non hanno un sistema di concessione iniziale possono prevedere che la durata della protezione sia computata dalla data del deposito nel sistema di concessione iniziale.
-[^240]: The term «right holder» in this Section shale be understood as having the same meaning as the term «holder of the right» in the IPIC Treaty. (La presente nota non è tradotta in quanto la versione del Trattato in lingua italiana non è disponibile).
-[^241]: Ai fini della presente disposizione per «modo contrario a leali pratiche commerciali» si intendono almeno pratiche quali violazione di contratto, abuso di fiducia e istigazione alla violazione; l’espressione inoltre comprende l’acquisizione di informazioni segrete da parte di terzi che sapevano, o hanno commesso una grave negligenza nel non sapere, che l’acquisizione implicava tali pratiche.
-[^242]: Ai fini della presente parte, il termine «titolari» comprende federazioni e associazioni legalmente idonee a rivendicare tali diritti.
-[^243]: Un Membro che abbia sostanzialmente eliminato tutti i controlli sulla circolazione delle merci attraverso la sua frontiera con un altro Membro con cui forma parte di un’unione doganale non è tenuto ad applicare le disposizioni della presente sezione alla frontiera in questione.
-[^244]: È inteso che non vi è alcun obbligo di applicare queste procedure alle importazioni di merci immesse sul mercato in un altro paese dal titolare del diritto o con il suo consenso né alle merci in transito.
-[^245]: Ai fini del presente Acc. si intendono per: a) «merci contraffatte» le merci, compreso il loro imballaggio, su cui sia stato apposto senza autorizzazione un marchio che è identico al marchio validamente registrato per dette merci o che non ne può essere distinto nei suoi aspetti essenziali e che pertanto viola i diritti del titolare del marchio in questione ai sensi della legislazione del paese d’importazione; b) «merci usurpative» le merci costituite da riproduzioni realizzate senza il consenso del titolare del diritto o di una persona da questi validamente autorizzata nel paese di produzione e ottenute direttamente o indirettamente da un art. qualora la realizzazione di tale riproduzione avrebbe costituito una violazione del diritto d’autore o di un diritto connesso ai sensi della legislazione del paese d’importazione.
-[^246]: Il presente comma non pregiudica il comma 1b).
-[^247]: Resta inteso che questa notifica non deve essere approvata da un organismo OMC perché si possa utilizzare il sistema.
-[^248]: Australia, Canada, le Comunità europee con, ai fini dell’articolo 31bis e del presente allegato, i loro Stati membri, l’Islanda, il Giappone, la Nuova Zelanda, la Norvegia, la Svizzera e gli Stati Uniti.
-[^249]: Le notifiche congiunte che forniscono le informazioni prescritte dal presente comma possono essere fatte dalle organizzazioni regionali di cui al paragrafo 3 dell’articolo 31bis a nome dei membri importatori ammissibili utilizzando il sistema che hanno sottoscritto, con l’accordo di quelle parti.
-[^250]: La notifica sarà diffusa pubblicamente dal segretariato dell’OMC attraverso una pagina sul sito web dell’OMC riservata al sistema.
-[^251]: Il presente comma non pregiudica l’articolo 66, paragrafo 1, del presente accordo.
-[^252]: Il titolare della licenza può utilizzare a tale scopo il proprio sito web o, con l’assistenza del segretariato dell’OMC, la pagina sul sito web dell’OMC riservata al sistema.
-[^253]: Resta inteso che questa notifica non deve essere approvata da un organismo OMC per utilizzare il sistema.
-[^254]: La notifica sarà diffusa pubblicamente dal segretariato dell’OMC attraverso una pagina sul sito web dell’OMC riservata al sistema.
-[^255]: RS 0.632.231.422
-[^256]: RS 0.632.231.51
-[^257]: RS 0.632.231.52
-[^258]: RS 0.632.231.8
-[^259]: RS 0.632.231.422
-[^260]: [RU 1995 2555. RU 1998 2698]
-[^261]: [RU 1995 2597. RU 1998 2699]
+[^232]: RU 1998 2045
+[^233]: Dal testo originale francese.
+[^234]: Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
+[^235]: Il presente par. va inteso nel senso che ciascun Membro garantirà che gli obblighi derivanti dal presente all. siano eseguiti nei confronti di fornitori di reti e servizi pubblici di trasporto di telecomunicazioni, mediante l’adozione di qualsivoglia misura.
+[^236]: Il termine «non discriminatorio» è da intendersi con riferimento al trattamento della nazione più favorita e al trattamento nazionale, come definiti nell’Acc., nonché con riferimento all’uso specifico settoriale del termine, nel senso di «termini e condizioni che non siano meno favorevoli di quelli accordati a qualsiasi altro utente di analoghe reti o servizi pubblici di trasporto di telecomunicazioni in circostanze analoghe».
+[^237]: RU 1998 2049
+[^238]: Dal testo originale francese.
+[^239]: Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
+[^240]: Ai fini del presente Acc. per «cittadini» si intendono, nel caso di un distinto territorio doganale Membro dell’OMC, le persone, fisiche o giuridiche, che sono domiciliate o che hanno uno stabilimento industriale o commerciale effettivo e serio in tale territorio doganale.
+[^241]: Ai fini del presente Acc. per «Convenzione di Parigi» si intende la Conv. di Parigi per la protezione della proprietà industriale, per «Convenzione di Parigi (1967)» il suo atto di Stoccolma del 14 lug. 1967 (RS 0.232.04), per «Convenzione di Berna» la Conv. di Berna per la protezione delle opere letterarie e artistiche, per «Convenzione di Berna (1971)» il suo atto di Parigi del 24 lug. 1971 (RS 0.231.15), per «Convenzione di Roma» la Conv. internazionale per la protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione firmata a Roma il 26 ott. 1961 (RS 0.231.171), per «Trattato sulla proprietà intellettuale in materia di semiconduttori» (Trattato IPIC) il Trattato sulla proprietà intellettuale in materia di semiconduttori firmato a Washington il 26 mag. 1989 e per «Accordo OMC» l’Acc. che istituisce l’OMC.
+[^242]: Ai fini degli art. 3 e 4, il termine «protezione» comprende questioni riguardanti l’esistenza, l’acquisto, l’ambito, il mantenimento e la tutela dei diritti di proprietà intellettuale nonché questioni riguardanti l’uso dei diritti di proprietà intellettuale specificamente contemplati nel presente Accordo.
+[^243]: In deroga all’art. 42, prima frase, i Membri possono prevedere, ai fini dell’osservanza di questi obblighi, misure amministrative.
+[^244]: Ai fini del presente art., le espressioni «che implichino un’attività inventiva» e «atte ad avere un’applicazione industriale» possono essere ritenute da un Membro sinonimi rispettivamente di «non ovvie» e «utili».
+[^245]: Questo diritto, come tutti gli altri diritti conferiti ai sensi del presente Acc. in relazione all’uso, alla vendita, all’importazione o ad altre forme di distribuzione di prodotti, è soggetto alle disposizioni dell’art. 6.
+[^246]: Per «altri usi» si intendono usi diversi da quelli di cui all’art. 30.
+[^247]: È inteso che i Membri i quali non hanno un sistema di concessione iniziale possono prevedere che la durata della protezione sia computata dalla data del deposito nel sistema di concessione iniziale.
+[^248]: The term «right holder» in this Section shale be understood as having the same meaning as the term «holder of the right» in the IPIC Treaty. (La presente nota non è tradotta in quanto la versione del Trattato in lingua italiana non è disponibile).
+[^249]: Ai fini della presente disposizione per «modo contrario a leali pratiche commerciali» si intendono almeno pratiche quali violazione di contratto, abuso di fiducia e istigazione alla violazione; l’espressione inoltre comprende l’acquisizione di informazioni segrete da parte di terzi che sapevano, o hanno commesso una grave negligenza nel non sapere, che l’acquisizione implicava tali pratiche.
+[^250]: Ai fini della presente parte, il termine «titolari» comprende federazioni e associazioni legalmente idonee a rivendicare tali diritti.
+[^251]: Un Membro che abbia sostanzialmente eliminato tutti i controlli sulla circolazione delle merci attraverso la sua frontiera con un altro Membro con cui forma parte di un’unione doganale non è tenuto ad applicare le disposizioni della presente sezione alla frontiera in questione.
+[^252]: È inteso che non vi è alcun obbligo di applicare queste procedure alle importazioni di merci immesse sul mercato in un altro paese dal titolare del diritto o con il suo consenso né alle merci in transito.
+[^253]: Ai fini del presente Acc. si intendono per: a) «merci contraffatte» le merci, compreso il loro imballaggio, su cui sia stato apposto senza autorizzazione un marchio che è identico al marchio validamente registrato per dette merci o che non ne può essere distinto nei suoi aspetti essenziali e che pertanto viola i diritti del titolare del marchio in questione ai sensi della legislazione del paese d’importazione; b) «merci usurpative» le merci costituite da riproduzioni realizzate senza il consenso del titolare del diritto o di una persona da questi validamente autorizzata nel paese di produzione e ottenute direttamente o indirettamente da un art. qualora la realizzazione di tale riproduzione avrebbe costituito una violazione del diritto d’autore o di un diritto connesso ai sensi della legislazione del paese d’importazione.
+[^254]: Il presente comma non pregiudica il comma 1b).
+[^255]: Resta inteso che questa notifica non deve essere approvata da un organismo OMC perché si possa utilizzare il sistema.
+[^256]: Australia, Canada, le Comunità europee con, ai fini dell’articolo 31bis e del presente allegato, i loro Stati membri, l’Islanda, il Giappone, la Nuova Zelanda, la Norvegia, la Svizzera e gli Stati Uniti.
+[^257]: Le notifiche congiunte che forniscono le informazioni prescritte dal presente comma possono essere fatte dalle organizzazioni regionali di cui al paragrafo 3 dell’articolo 31bis a nome dei membri importatori ammissibili utilizzando il sistema che hanno sottoscritto, con l’accordo di quelle parti.
+[^258]: La notifica sarà diffusa pubblicamente dal segretariato dell’OMC attraverso una pagina sul sito web dell’OMC riservata al sistema.
+[^259]: Il presente comma non pregiudica l’articolo 66, paragrafo 1, del presente accordo.
+[^260]: Il titolare della licenza può utilizzare a tale scopo il proprio sito web o, con l’assistenza del segretariato dell’OMC, la pagina sul sito web dell’OMC riservata al sistema.
+[^261]: Resta inteso che questa notifica non deve essere approvata da un organismo OMC per utilizzare il sistema.
+[^262]: La notifica sarà diffusa pubblicamente dal segretariato dell’OMC attraverso una pagina sul sito web dell’OMC riservata al sistema.
+[^263]: RS 0.632.231.422
+[^264]: RS 0.632.231.51
+[^265]: RS 0.632.231.52
+[^266]: RS 0.632.231.8
+[^267]: RS 0.632.231.422
+[^268]: [RU 1995 2555. RU 1998 2698]
+[^269]: [RU 1995 2597. RU 1998 2699]

@@ -4,22 +4,22 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Abkommen vom 15. April 1994 zur Errichtung der Welthandelsorganisation (mit Anhängen)"
 lang: "de"
-version: "2022-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20220324/de/xml/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20220324-de-xml-11.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20250915/de/xml/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20250915-de-xml.xml"
 format: "akn"
 ---
 
 0.632.20
 
-<sup></sup>AS **1995** 2117; BBl **1994** IV 1
+AS **1995** 2117; BBl **1994** IV 1
 
 Übersetzung
 
-Abkommen<br>zur Errichtung der Welthandelsorganisation
+Abkommenzur Errichtung der Welthandelsorganisation
 
 Abgeschlossen in Marrakesch am 15. April 1994 <br>Von der Bundesversammlung genehmigt am 16. Dezember 1994[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1995 <br>Inkrafttreten für die Schweiz am 1. Juli 1995
 
-(Stand am 24. März 2022)
+(Stand am 15. September 2025)
 
 Die Vertragsparteien dieses Abkommens –
 
@@ -266,6 +266,8 @@ und pflanzenschutzrechtlicher Massnahmen
 
 Übereinkommen über Subventionen und Ausgleichsmassnahmen
 
+Übereinkommen über Fischereisubventionen
+
 Übereinkommen über Schutzmassnahmen
 
 Abkommen über Handelserleichterungen
@@ -298,7 +300,7 @@ Internationale Übereinkunft über Milcherzeugnisse[^15]
 
 Internationale Übereinkunft über Rindfleisch[^16]
 
-Anhang 1A
+Anhang 1.A
 
 # Multilaterale Handelsübereinkünfte
 
@@ -834,7 +836,7 @@ In Anlage B sind bestimmte Produkte aufgeführt, auf die sich diese Erklärung u
 
 Anhang 1A.1.h
 
-# Änderung der Liste LIX-Schweiz-Liechtenstein[^27]<br>bezüglich Würzfleisch[^28]
+# Änderung der Liste LIX-Schweiz-Liechtenstein[^27] <br>bezüglich Würzfleisch[^28]
 
 Von der Bundesversammlung genehmigt am 19. März 2021[^29]
 
@@ -5572,6 +5574,220 @@ Die Entwicklungsland-Mitglieder, die nach Artikel 27 Absatz 2 Buchstabe a nicht 
 - a) die am wenigsten entwickelten Länder, die von den Vereinten Nationen als solche bezeichnet werden und die Mitglieder der WTO sind;
 - b) die folgenden Entwicklungsländer, die Mitglieder der WTO sind, unterliegen den Bestimmungen, die nach Artikel 27 Absatz 2 Buchstabe b für die übrigen Entwicklungsland-Mitglieder gelten, wenn das Pro-Kopf-BSP 1000 US-Dollar pro Jahr erreicht hat[^204]: Ägypten, Bolivien, Côte d’Ivoire, die Dominikanische Republik, Ghana, Guatemala, Guyana, Indien, Indonesien, Kamerun, Kenia, Kongo, Marokko, Nicaragua, Nigeria, Pakistan, die Philippinen, Senegal, Sri Lanka und Zimbabwe.
 
+Anhang 1A.13
+
+bis
+
+# Übereinkommen über Fischereisubventionen
+
+Abgeschlossen in Genf am 17. Juni 2022 <br>Ratifikationsurkunde von der Schweiz hinterlegt am 20. Januar 2023 <br>In Kraft getreten für die Schweiz am 15. September 2025
+
+###### Art. 1 Geltungsbereich
+
+Dieses Übereinkommen gilt für Subventionen im Sinne des Artikels 1.1 des Übereinkommens über Subventionen und Ausgleichsmassnahmen (nachfolgend als «SCM-Übereinkommen» bezeichnet), die im Sinne des Artikels 2 ebendieses Übereinkommens spezifisch sind, für Wildfischerei auf hoher See und fischereibezogene Tätigkeiten auf See[^205]<sup>,</sup> [^206]<sup>,</sup>[^207].
+
+###### Art. 2 Begriffsbestimmungen
+
+Für die Zwecke dieses Abkommens bezeichnet der Begriff:
+
+- (a) «Fisch» alle Arten lebender Meeresschätze, verarbeitet oder nicht;
+- (b) «Fischerei» das Suchen, Anziehen, Lokalisieren, Fangen, Entnehmen oder Ernten von Fischen oder jede Tätigkeit, von der vernünftigerweise erwartet werden kann, dass sie zum Anziehen, Lokalisieren, Fangen, Entnehmen oder Ernten von Fischen führt;
+- (c) «fischereibezogene Tätigkeiten» jegliche Tätigkeit zur Unterstützung oder zur Vorbereitung der Fischerei, einschliesslich das Anlanden, Verpacken, Verarbeiten, Umladen oder Transportieren von Fisch, der nicht zuvor an einem Hafen angelandet wurde, sowie die Bereitstellung von Personal, Treibstoff, Fanggeräten und anderen Vorräten auf See;
+- (d) «Fischereifahrzeug» Fischereifahrzeuge, andere Schiffstypen oder Boote, die für die Fischerei oder für fischereibezogene Tätigkeiten verwendet werden, dafür ausgestattet sind oder verwendet werden sollen;
+- (e) «Betreiber» ist der Eigentümer eines Fischereifahrzeugs oder jede Person, die für das Fischereifahrzeug verantwortlich ist oder es steuert oder kontrolliert.
+
+###### Art. 3 Zur illegalen, ungemeldeten und unregulierten Fischerei beitragende Subventionen[^208]
+
+- 3.1 Kein Mitglied gewährt oder erhält Subventionen für Fischereifahrzeuge oder Betreiber[^209] aufrecht, die IUU-Fischerei oder fischereibezogene Tätigkeiten zur Unterstützung der IUU-Fischerei betreiben.
+- 3.2
+  Für die Zwecke von Artikel 3.1 gilt ein Fischereifahrzeug oder ein Betreiber als an IUU-Fischerei beteiligt, wenn eine positive Feststellung dessen getroffen wurde, und zwar durch[^210]<sup>,</sup>[^211]:
+  - (a) ein Küstenstaat-Mitglied, wenn es sich um Tätigkeiten in Gebieten unter seiner Hoheitsgewalt handelt; oder
+  - (b) ein Flaggenstaat-Mitglied, wenn es sich um Tätigkeiten von Fischereifahrzeugen unter seiner Flagge handelt; oder
+  - (c) eine einschlägige regionale Fischereiorganisation (nachfolgend als «RFO» bezeichnet) oder Übereinkunft im Einklang mit den Vorschriften und Verfahren der RFO/Übereinkunft und dem einschlägigen Völkerrecht, unter anderem durch rechtzeitige Notifikation und die Bereitstellung relevanter Informationen, in Gebieten und für Arten, die in ihre Zuständigkeit fallen.
+- 3.3 (a) Eine positive Feststellung[^212] nach Artikel 3.2 bezieht sich auf die endgültige Feststellung eines Mitglieds und/oder die endgültige Auflistung durch eine RFO/Übereinkunft, der zufolge ein Fischereifahrzeug oder ein Betreiber IUU-Fischerei betrieben hat.
+  - (b)
+    Für die Zwecke des Artikels 3.2 Buchstabe a gilt das Verbot nach Artikel 3.1, wenn die Feststellung des Küstenstaat-Mitglieds auf einschlägigen sachdienlichen Angaben beruht und das Küstenstaat-Mitglied dem Flaggenstaat-Mitglied und, falls bekannt, dem subventionierenden Mitglied Folgendes gewährt hat:
+    - i) eine rechtzeitige Notifikation über geeignete Kanäle, dass ein Fischereifahrzeug oder Betreiber vorübergehend bis zum Abschluss weiterer Untersuchungen wegen Beteiligung an IUU-Fischerei zurückgehalten wurde oder dass das Küstenstaat-Mitglied eine Untersuchung wegen IUU-Fischerei eingeleitet hat, einschliesslich Verweisen auf einschlägige sachdienliche Angaben, geltende Gesetze, sonstige Vorschriften und Verwaltungsverfahren oder andere einschlägige Massnahmen;
+    - ii) eine Gelegenheit, vor der Feststellung sachdienliche Informationen auszutauschen[^213], die bei der endgültigen Feststellung berücksichtigt werden können. Das Küstenstaat-Mitglied kann die Art und Weise sowie den Zeitraum des Informationsaustauschs festlegen; und
+    - iii) eine Notifikation der endgültigen Feststellung und etwaiger verhängter Sanktionen, gegebenenfalls einschliesslich ihrer Dauer.
+- Das Küstenstaat-Mitglied notifiziert eine positive Feststellung dem in Artikel 9.1 vorgesehenen Ausschuss (in diesem Übereinkommen nachfolgend «Ausschuss»).
+- 3.4 Bei der Festlegung der Geltungsdauer des Verbots nach Artikel 3.1 berücksichtigt das subventionierende Mitglied die Art, Schwere und Wiederholung der IUU-Fischerei, die von einem Fischereifahrzeug oder Betreiber begangen wird. Das Verbot nach Artikel 3.1 gilt zumindest so lange, wie die Sanktion[^214], die sich aus der das Verbot auslösenden Feststellung ergibt, in Kraft bleibt. Alternativ gilt das Verbot nach Artikel 3.1 zumindest so lange, wie das Fischereifahrzeug oder der Betreiber in einer Liste einer RFO/Übereinkunft geführt wird. Massgebend ist der längere der beiden Zeiträume.
+- 3.5 Im Einklang mit Artikel 8.3 notifiziert das subventionierende Mitglied dem Ausschuss die nach Artikel 3.1 getroffenen Massnahmen.
+- 3.6 Teilt ein Hafenstaat-Mitglied einem subventionierenden Mitglied mit, dass es eindeutige Gründe für die Annahme hat, dass ein sich in einem seiner Häfen befindendes Fischereifahrzeug IUU-Fischerei betrieben hat, so berücksichtigt das subventionierende Mitglied die erhaltenen Informationen gebührend und ergreift in Bezug auf seine Subventionen die ihm angemessen erscheinenden Massnahmen.
+- 3.7 Jedes Mitglied verfügt über entsprechende Gesetze, sonstige Vorschriften und/oder Verwaltungsverfahren, um sicherzustellen, dass die in Artikel 3.1 genannten Subventionen, einschliesslich der zum Zeitpunkt des Inkrafttretens dieses Übereinkommens bestehenden Subventionen, nicht gewährt oder aufrechterhalten werden.
+- 3.8 Für einen Zeitraum von zwei Jahren ab dem Tag des Inkrafttretens dieses Übereinkommens sind Subventionen, die von Entwicklungsland-Mitgliedern, einschliesslich der zu den am wenigsten entwickelten Ländern (nachfolgend als «LDC» bezeichnet) gehörenden Mitglieder, bis zur und innerhalb der ausschliesslichen Wirtschaftszone (nachfolgend als «AWZ» bezeichnet) gewährt oder aufrechterhalten werden, von Massnahmen auf der Grundlage der Artikel 3.1 und 10 dieses Übereinkommens ausgenommen.
+
+###### Art. 4 Subventionen in Bezug auf überfischte Bestände
+
+- 4.1 Subventionen für Fischerei oder fischereibezogene Tätigkeiten in Bezug auf einen überfischten Bestand werden von keinem Mitglied gewährt oder aufrechterhalten.
+- 4.2 Für die Zwecke dieses Artikels gilt ein Fischbestand als überfischt, wenn er von dem Küstenstaat-Mitglied, unter dessen Gerichtsbarkeit die Fischerei betrieben wird, oder durch eine einschlägige RFO/Übereinkunft in Gebieten und für Arten, die in ihre Zuständigkeit fallen, auf der Grundlage der besten zur Verfügung stehenden wissenschaftlichen Erkenntnisse als überfischt anerkannt wird.
+- 4.3 Unbeschadet des Artikels 4.1 kann ein Mitglied Subventionen gemäss Artikel 4.1 gewähren oder aufrechterhalten, wenn solche Subventionen oder andere Massnahmen dazu dienen, den Bestand auf ein biologisch nachhaltiges Niveau[^215] wiederaufzufüllen.
+- 4.4 Für einen Zeitraum von zwei Jahren ab dem Tag des Inkrafttretens dieses Übereinkommens sind Subventionen, die von Entwicklungsland-Mitgliedern, einschliesslich der LDC-Mitglieder, bis zur und innerhalb der AWZ gewährt oder aufrechterhalten werden, von Massnahmen auf der Grundlage der Artikel 4.1 und 10 dieses Übereinkommens ausgenommen.
+
+###### Art. 5 Sonstige Subventionen
+
+- 5.1 Subventionen für Fischerei oder fischereibezogene Tätigkeiten ausserhalb der Hoheitsgewalt eines Küstenstaat-Mitglieds oder eines Küstenstaat-Nichtmitglieds und ausserhalb der Zuständigkeit bzw. des Geltungsbereichs einer einschlägigen RFO/Übereinkunft werden von keinem Mitglied gewährt oder aufrechterhalten.
+- 5.2 Ein Mitglied lässt besondere Vorsicht walten und hält sich gebührend zurück, wenn es Subventionen für Fischereifahrzeuge, die nicht die Flagge dieses Mitglieds führen, gewährt.
+- 5.3 Ein Mitglied lässt besondere Vorsicht walten und hält sich gebührend zurück, wenn es Subventionen für Fischerei oder fischereibezogene Tätigkeiten in Bezug auf Bestände gewährt, deren Zustand unbekannt ist.
+
+###### Art. 6 Spezifische Bestimmungen für LDC-Mitglieder
+
+Ein Mitglied hält sich gebührend davor zurück, Angelegenheiten aufzuwerfen, an denen ein LDC-Mitglied beteiligt ist, und berücksichtigt bei möglichen Lösungen gegebenenfalls die besondere Situation des betreffenden LDC-Mitglieds.
+
+###### Art. 7 Technische Unterstützung und Kapazitätsaufbau
+
+Gezielte technische Unterstützung und Unterstützung beim Aufbau von Kapazitäten für Entwicklungsland-Mitglieder, einschliesslich der LDC-Mitglieder, werden für die Zwecke der Umsetzung der Disziplinen nach diesem Übereinkommen bereitgestellt. Zur Förderung dieser Unterstützung wird in Zusammenarbeit mit einschlägigen internationalen Organisationen wie der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO) und dem Internationalen Fonds für landwirtschaftliche Entwicklung ein freiwilliger WTO-Finanzierungsmechanismus eingerichtet. Die Beiträge der WTO-Mitglieder zu dem Mechanismus erfolgen ausschliesslich freiwillig und ohne Verwendung von regulären Haushaltsmitteln.
+
+###### Art. 8 Notifikation und Überwachung
+
+- 8.1
+  Unbeschadet des Artikels 25 des SCM-Übereinkommens und um die Notifikationen von Fischereisubventionen zu verstärken und zu verbessern, sowie um eine wirksamere Überwachung der Umsetzung der Verpflichtungen im Bereich der Fischereisubventionen zu ermöglichen, legt jedes Mitglied folgende Informationen vor:
+  - (a) im Rahmen der regelmässigen Notifikation der Fischereisubventionen nach Artikel 25 des SCM-Übereinkommens[^216]<sup>,</sup>[^217]: Art oder Charakter der Fischereitätigkeit, für die die Subvention gewährt wird;
+  - (b)
+    im Rahmen der regelmässigen Notifikation der Fischereisubventionen nach Artikel 25 des SCM-Übereinkommens, soweit möglich:
+    - i) Zustand der Fischbestände in der Fischerei, für die die Subvention gewährt wird, (z. B. überfischt, höchst bestandsschonend gefischt oder unterfischt) und die verwendeten Referenzwerte sowie, ob diese Bestände mit einem anderen Mitglied bewirtschaftet[^218] oder durch eine RFO/Übereinkunft bewirtschaftet werden;
+    - ii) Erhaltungs- und Bewirtschaftungsmassnahmen für den betreffenden Fischbestand;
+    - iii) Flottenkapazität in der Fischerei, für die die Subvention gewährt wird;
+    - iv) Name und Kennnummer des Fischereifahrzeugs oder der Fischereifahrzeuge, dem bzw. denen die Subvention zugutekommt; und
+    - v) Fangdaten nach Arten oder Artengruppen in der Fischerei, für die die Subvention gewährt wird[^219].
+- 8.2 Jedes Mitglied notifiziert dem Ausschuss jährlich eine Liste der Fischereifahrzeuge und Betreiber, bei denen es positiv festgestellt hat, dass sie IUU-Fischerei betrieben haben.
+- 8.3 Jedes Mitglied teilt dem Ausschuss innerhalb eines Jahres nach Inkrafttreten dieses Übereinkommens die Massnahmen mit, die bestehen oder getroffen werden, um die Durchführung und Verwaltung dieses Übereinkommens sicherzustellen, einschliesslich der Schritte zur Umsetzung der in den Artikeln 3, 4 und 5 dargelegten Verbote. Jedes Mitglied informiert ebenfalls den Ausschuss unverzüglich über alle späteren Änderungen solcher Massnahmen und über neue Massnahmen zur Umsetzung der in Artikel 3 dargelegten Verbote.
+- 8.4 Jedes Mitglied übermittelt dem Ausschuss innerhalb eines Jahres nach Inkrafttreten dieses Übereinkommens eine Beschreibung seiner Fischereiregelungen mit Verweisen auf seine Gesetze, sonstigen Vorschriften und Verwaltungsverfahren, die für dieses Übereinkommen von Bedeutung sind, und unterrichtet den Ausschuss unverzüglich über alle späteren Änderungen. Ein Mitglied kann dieser Verpflichtung nachkommen, indem dem Ausschuss ein aktueller elektronischer Link zu der Website des Mitglieds oder einer anderen geeigneten offiziellen Website, auf der diese Informationen aufgeführt sind, bereitgestellt wird.
+- 8.5 Ein Mitglied kann bei dem notifizierenden Mitglied um zusätzliche Informationen über die gemäss diesem Artikel zur Verfügung gestellten Notifikationen und Informationen ersuchen. Das notifizierende Mitglied reagiert auf dieses Ersuchen so rasch wie möglich schriftlich und ausführlich. Ist ein Mitglied der Auffassung, dass eine in diesem Artikel genannte Notifikation oder Information nicht zur Verfügung gestellt wurde, so kann es dies dem betreffenden anderen Mitglied oder dem Ausschuss zur Kenntnis bringen.
+- 8.6 Die Mitglieder notifizieren dem Ausschuss bei Inkrafttreten dieses Übereinkommens schriftlich jede RFO/Übereinkunft, deren Vertragsparteien sie sind. Diese Notifikation umfasst mindestens den Wortlaut des Rechtsinstruments, mit dem die RFO/Übereinkunft eingeführt wird, das Gebiet und die Arten, die in ihre Zuständigkeit bzw. ihren Geltungsbereich fallen, Informationen über den Zustand der bewirtschafteten Fischbestände, eine Beschreibung ihrer Erhaltungs- und Bewirtschaftungsmassnahmen, ihre Regeln und Verfahren zur Feststellung der IUU-Fischerei und die aktualisierten Listen der Fischereifahrzeuge und/oder Betreiber, bei denen sie festgestellt hat, dass sie IUU-Fischerei betrieben haben. Diese Notifikation kann entweder einzeln oder von einer Gruppe von Mitgliedern vorgelegt werden.[^220] Alle Änderungen dieser Angaben sind dem Ausschuss unverzüglich zu notifizieren. Das Sekretariat des Ausschusses führt eine Liste der nach diesem Artikel notifizierten RFOs/Übereinkünfte.
+- 8.7 Die Mitglieder erkennen an, dass die Notifikation einer Massnahme Folgendes nicht berührt: a) ihren rechtlichen Status nach dem GATT 1994[^221], dem SCM-Übereinkommen oder diesem Übereinkommen; b) die Auswirkungen der Massnahme im Rahmen des SCM-Übereinkommens oder c) die Art der Massnahme selbst.
+- 8.8 Dieser Artikel verpflichtet nicht zur Bereitstellung von vertraulichen Informationen.
+
+###### Art. 9 Institutionelle Bestimmungen
+
+- 9.1 Es wird hiermit ein Ausschuss für Fischereisubventionen eingesetzt, der sich aus Vertretern aller Mitglieder zusammensetzt. Der Ausschuss wählt seinen Vorsitz und tritt mindestens zweimal im Jahr sowie auf Antrag eines Mitglieds nach Massgabe dieses Übereinkommens zusammen. Der Ausschuss erfüllt die Aufgaben, die ihm aufgrund dieses Abkommens übertragen oder von den Mitgliedern zugewiesen werden, und bietet den Mitgliedern Gelegenheit, über alle das Funktionieren dieses Übereinkommens oder die Verfolgung seiner Ziele betreffenden Fragen zu beraten. Das WTO-Sekretariat nimmt die Sekretariatsgeschäfte für den Ausschuss wahr.
+- 9.2 Der Ausschuss prüft alle gemäss den Artikeln 3 und 8 und diesem Artikel bereitgestellten Informationen, mindestens alle zwei Jahre.
+- 9.3 Der Ausschuss überprüft jährlich unter Berücksichtigung der Ziele dieses Übereinkommens dessen Durchführung und Funktionieren. Der Ausschuss unterrichtet den Rat für Warenverkehr jährlich über die Entwicklungen während des Überprüfungszeitraums.
+- 9.4 Der Ausschuss überprüft spätestens fünf Jahre nach Inkrafttreten dieses Übereinkommens und danach alle drei Jahre das Funktionieren dieses Übereinkommens, mit dem Ziel, unter Berücksichtigung der damit verfolgten Ziele alle erforderlichen Änderungen vorzunehmen, um das Funktionieren dieses Übereinkommens zu verbessern. Unter anderem im Hinblick auf die bei der Durchführung dieses Übereinkommens gewonnenen Erfahrungen wird der Ausschuss dem Rat für Warenverkehr, soweit zweckmässig, Änderungen des Wortlauts dieses Übereinkommens vorschlagen.
+- 9.5 Der Ausschuss unterhält enge Kontakte mit der FAO und anderen einschlägigen internationalen Organisationen im Bereich des Fischereimanagements, einschliesslich einschlägiger RFOs/Übereinkünfte.
+
+###### Art. 10 Streitbeilegung
+
+- 10.1 Die Artikel XXII und XXIII des GATT 1994[^222], wie sie durch der Vereinbarung über die Streitbeilegung ausgeführt und angewandt werden, gelten für die Konsultationen und die Beilegung von Streitigkeiten im Rahmen des vorliegenden Übereinkommens, sofern hierin nicht ausdrücklich etwas anderes vorgesehen ist.[^223]
+- 10.2 Unbeschadet des Absatzes 1 gelten die Bestimmungen des Artikels 4 des SCM-Übereinkommens[^224] für Konsultationen und die Streitbeilegung nach den Artikeln 3, 4 und 5 dieses Übereinkommens.
+
+###### Art. 11 Schlussbestimmungen
+
+- 11.1
+  Mit Ausnahme der Bestimmungen der Artikel 3 und 4 hindert dieses Übereinkommen kein Mitglied daran, eine Subvention für Katastrophenhilfe[^225] zu gewähren, sofern die Subvention:
+  - (a) auf die Hilfe bei einer bestimmten Katastrophe beschränkt ist;
+  - (b) auf das betroffene geografische Gebiet beschränkt ist;
+  - (c) zeitlich begrenzt ist; und
+  - (d) sich im Falle von Subventionen zum Wiederaufbau auf die Wiederherstellung des Zustands der betroffenen Fischerei und/oder der betroffenen Flotte vor der Katastrophe beschränkt.
+- 11.2 (a) Dieses Übereinkommen, einschliesslich etwaiger Erkenntnisse, Empfehlungen und Urteilssprüche in Bezug auf dieses Übereinkommen, hat keine rechtlichen Auswirkungen auf Gebietsansprüche oder die Bestimmung des Verlaufs der Meeresgrenzen.
+  - (b) Ein nach Artikel 10 dieses Übereinkommens eingesetztes Panel trifft keine Feststellungen in Bezug auf Ansprüche, die es erforderlich machen würden, ihre Feststellungen auf geltend gemachte Gebietsansprüche oder die Bestimmung des Verlaufs der Meeresgrenzen zu stützen.[^226]
+- 11.3 Dieses Übereinkommen darf nicht in einer Weise ausgelegt oder angewandt werden, die die Zuständigkeit, die Rechte und Pflichten der Mitglieder, die aus dem Völkerrecht, einschliesslich des Seerechts[^227], erwachsen, berührt.
+- 11.4 Sofern nichts anderes vorgesehen ist, bedeutet dieses Übereinkommen nicht, dass ein Mitglied an Massnahmen oder Entscheidungen im Rahmen einer RFO/Übereinkunft gebunden ist oder diese anerkennt, wenn es keine Vertragspartei oder mitarbeitende Nichtvertragspartei dieser RFO/Übereinkunft ist.
+- 11.5 Durch dieses Übereinkommen werden die im SCM-Übereinkommen vorgesehenen Rechte und Pflichten weder geändert noch zunichtegemacht.
+
+###### Art. 12 Kündigung des Übereinkommens, wenn keine umfassenden Disziplinen angenommen werden
+
+Wenn innerhalb von vier Jahren nach Inkrafttreten dieses Übereinkommens keine umfassenden Disziplinen angenommen werden, gilt dieses Übereinkommen als unverzüglich gekündigt, sofern der Generalrat nichts anderes beschliesst.
+
+Geltungsbereich am 28. Oktober 2026
+
+| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Albanien | 23. Oktober | 2023 | 15. September | 2025 |
+| Antigua und Barbuda | 3. April | 2025 | 15. September | 2025 |
+| Argentinien | 22. Juli | 2025 | 15. September | 2025 |
+| Australien | 23. Oktober | 2023 | 15. September | 2025 |
+| Bahrain | 28. April | 2025 | 15. September | 2025 |
+| Barbados | 14. Februar | 2024 | 15. September | 2025 |
+| Belize | 16. Juni | 2023 | 15. September | 2025 |
+| Benin | 19. Juli | 2024 | 15. September | 2025 |
+| Botsuana | 16. Juni | 2023 | 15. September | 2025 |
+| Brasilien | 15. September | 2025 | 15. September | 2025 |
+| Brunei | 26. Februar | 2024 | 15. September | 2025 |
+| Burkina Faso | 16. Oktober | 2024 | 15. September | 2025 |
+| Chile | 12. Dezember | 2023 | 15. September | 2025 |
+| China | 27. Juni | 2023 | 15. September | 2025 |
+| Hongkong | 21. August | 2023 | 15. September | 2025 |
+| Macau | 19. Oktober | 2023 | 15. September | 2025 |
+| Chinesisches Taipei (Taiwan) | 18. Februar | 2025 | 15. September | 2025 |
+| Costa Rica | 15. November | 2024 | 15. September | 2025 |
+| Côte d’Ivoire | 23. Oktober | 2023 | 15. September | 2025 |
+| Dominica | 14. Februar | 2024 | 15. September | 2025 |
+| Ecuador | 9. Oktober | 2024 | 15. September | 2025 |
+| Europäische Union (EU) | 7. Juni | 2023 | 15. September | 2025 |
+| Fidschi | 24. Oktober | 2023 | 15. September | 2025 |
+| Gabun | 12. Juli | 2023 | 15. September | 2025 |
+| Gambia | 13. Dezember | 2023 | 15. September | 2025 |
+| Georgien | 19. Mai | 2025 | 15. September | 2025 |
+| Ghana | 2. Juli | 2025 | 15. September | 2025 |
+| Guatemala | 10. März | 2025 | 15. September | 2025 |
+| Haiti | 21. Februar | 2024 | 15. September | 2025 |
+| Island | 10. Mai | 2023 | 15. September | 2025 |
+| Israel | 22. Januar | 2025 | 15. September | 2025 |
+| Japan | 3. Juli | 2023 | 15. September | 2025 |
+| Jordanien | 23. Juli | 2024 | 15. September | 2025 |
+| Kambodscha | 6. Mai | 2024 | 15. September | 2025 |
+| Kamerun | 16. Dezember | 2024 | 15. September | 2025 |
+| Kanada | 2. Mai | 2023 | 15. September | 2025 |
+| Kap Verde | 26. Januar | 2024 | 15. September | 2025 |
+| Kasachstan | 1. Juli | 2024 | 15. September | 2025 |
+| Katar | 22. Mai | 2024 | 15. September | 2025 |
+| Kenia | 15. September | 2025 | 15. September | 2025 |
+| Kolumbien | 19. März | 2025 | 15. September | 2025 |
+| Komoren | 21. August | 2024 | 15. September | 2025 |
+| Kongo (Kinshasa) | 11. Juli | 2024 | 15. September | 2025 |
+| Korea (Süd-) | 23. Oktober | 2023 | 15. September | 2025 |
+| Kuba | 23. Oktober | 2023 | 15. September | 2025 |
+| Kuwait | 22. Oktober | 2024 | 15. September | 2025 |
+| Laos | 13. Mai | 2024 | 15. September | 2025 |
+| Lesotho | 20. Mai | 2025 | 15. September | 2025 |
+| Malawi | 28. Mai | 2025 | 15. September | 2025 |
+| Malaysia | 26. Februar | 2024 | 15. September | 2025 |
+| Mali | 8. Oktober | 2025 | 8. Oktober | 2025 |
+| Mauretanien | 10. November | 2025 | 10. November | 2025 |
+| Mauritius | 13. Mai | 2024 | 15. September | 2025 |
+| Moldau | 8. April | 2025 | 15. September | 2025 |
+| Montenegro | 14. Juni | 2024 | 15. September | 2025 |
+| Nepal | 18. August | 2025 | 15. September | 2025 |
+| Neuseeland <sup>a</sup> | 6. September | 2023 | 15. September | 2025 |
+| Nicaragua | 2. Juni | 2025 | 15. September | 2025 |
+| Nigeria | 12. Juni | 2023 | 15. September | 2025 |
+| Nordmazedonien | 28. Februar | 2025 | 15. September | 2025 |
+| Norwegen | 26. Februar | 2024 | 15. September | 2025 |
+| Oman | 8. Oktober | 2025 | 8. Oktober | 2025 |
+| Pakistan | 20. März | 2025 | 15. September | 2025 |
+| Panama | 12. Juni | 2025 | 15. September | 2025 |
+| Peru* | 19. Juli | 2023 | 15. September | 2025 |
+| Philippinen | 27. Februar | 2024 | 15. September | 2025 |
+| Ruanda | 26. Februar | 2024 | 15. September | 2025 |
+| Russland | 18. März | 2024 | 15. September | 2025 |
+| Sambia | 14. Juli | 2025 | 15. September | 2025 |
+| Saudi-Arabien | 26. Februar | 2024 | 15. September | 2025 |
+| Schweiz | 20. Januar | 2023 | 15. September | 2025 |
+| Senegal | 14. Februar | 2024 | 15. September | 2025 |
+| Seychellen | 10. März | 2023 | 15. September | 2025 |
+| Sierra Leone | 19. Juli | 2024 | 15. September | 2025 |
+| Singapur | 10. Februar | 2023 | 15. September | 2025 |
+| Sri Lanka | 6. August | 2025 | 15. September | 2025 |
+| St. Kitts und Nevis | 7. November | 2025 | 7. November | 2025 |
+| St. Lucia | 23. Oktober | 2023 | 15. September | 2025 |
+| Südafrika | 1. März | 2024 | 15. September | 2025 |
+| Timor-Leste | 30. August | 2024 | 15. September | 2025 |
+| Togo | 26. Februar | 2024 | 15. September | 2025 |
+| Tonga | 15. September | 2025 | 15. September | 2025 |
+| Tschad | 26. Februar | 2024 | 15. September | 2025 |
+| Türkei | 26. Februar | 2024 | 15. September | 2025 |
+| Ukraine | 17. August | 2023 | 15. September | 2025 |
+| Uruguay | 14. Februar | 2024 | 15. September | 2025 |
+| Vereinigte Arabische Emirate | 16. Mai | 2023 | 15. September | 2025 |
+| Vereinigte Staaten | 11. April | 2023 | 15. September | 2025 |
+| Vereinigtes Königreich | 13. Dezember | 2023 | 15. September | 2025 |
+| Guernsey | 13. Dezember | 2023 | 15. September | 2025 |
+| Insel Man | 13. Dezember | 2023 | 15. September | 2025 |
+| Jersey | 13. Dezember | 2023 | 15. September | 2025 |
+| Vietnam | 15. September | 2025 | 15. September | 2025 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Welthandelsorganisation (WTO) unter www.wto.org/english/res_e/booksp_e/sli_e/ <br>12AFS.pdf eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Dieses Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
+
 Anhang 1A.14
 
 # Übereinkommen <br>über Schutzmassnahmen
@@ -5600,7 +5816,7 @@ Anhang 1A.15
 
 Abgeschlossen in Genf am 27. November 2014
 
-Von der Bundesversammlung genehmigt am 20. März 2015[^205]
+Von der Bundesversammlung genehmigt am 20. März 2015[^228]
 
 Ratifikationsurkunde von der Schweiz hinterlegt am 2. September 2015
 
@@ -5622,9 +5838,7 @@ Die Mitglieder,
 
 vereinbaren das Folgende:
 
-Anhang 1
-
-Vorlage für Notifikationen nach Artikel 22 Absatz 1
+## Anhang 1<br>Vorlage für Notifikationen nach Artikel 22 Absatz 1
 
 Gebermitglied:
 
@@ -5635,7 +5849,7 @@ Von der Notifikation erfasster Zeitraum:
 
 Geltungsbereich am 8. März 2017
 
-| Vertragsstaaten | Ratifikation |  | Inkrafttreten[^206] |  |
+| Vertragsstaaten | Ratifikation |  | Inkrafttreten[^229] |  |
 |---|---|---|---|---|
 | Afghanistan | 29. Juli | 2016 |  |  |
 | Albanien | 10. Mai | 2016 |  |  |
@@ -5751,7 +5965,7 @@ Geltungsbereich am 8. März 2017
 | Vietnam | 15. Dezember | 2015 |  |  |
 | Zypern | 5. Oktober | 2015 |  |  |
 
-Anhang 1B
+Anhang 1.B
 
 # Allgemeines Abkommen <br>über den Handel mit Dienstleistungen
 
@@ -5892,7 +6106,7 @@ kommen hiermit wie folgt überein:
 
 #### Listen der Befreiungen nach Artikel II
 
-[Die vereinbarten Listen der Befreiungen nach Artikel II Absatz 2 werden der Vertragsausfertigung des WTO-Abkommens an dieser Stelle beigefügt[^207].]
+[Die vereinbarten Listen der Befreiungen nach Artikel II Absatz 2 werden der Vertragsausfertigung des WTO-Abkommens an dieser Stelle beigefügt[^230].]
 
 ### Anhang über die Grenzüberschreitung natürlicher Personen <br>zur Erbringung von Dienstleistungen im Rahmen dieses <br>Abkommens
 
@@ -5902,9 +6116,9 @@ kommen hiermit wie folgt überein:
 
 3. Nach den Teilen III und IV dieses Abkommens können Mitglieder über besondere Verpflichtungen verhandeln, die die Grenzüberschreitung aller Kategorien von natürlichen Personen betreffen, die Dienstleistungen nach diesem Abkommen erbringen. Natürliche Personen, für die eine spezifische Verpflichtung gilt, erhalten die Erlaubnis, die Dienstleistung gemäss den Bedingungen der betreffenden Verpflichtung zu erbringen.
 
-4. Dieses Abkommen hindert ein Mitglied nicht daran, Massnahmen zur Regelung der Einreise oder des vorübergehenden Aufenthalts natürlicher Personen in seinem Hoheitsgebiet einschliesslich solcher Massnahmen zu treffen, die zum Schutz der Unversehrtheit seiner Grenzen und zur Gewährleistung der ordnungsgemässen Grenzüberschreitung natürlicher Personen erforderlich sind; jedoch dürfen solche Massnahmen nicht auf eine Weise angewendet werden, dass sie die Handelsvorteile, die einem Mitglied aufgrund der Bedingungen einer spezifischen Verpflichtung zustehen, zunichte machen oder schmälern.[^208]
+4. Dieses Abkommen hindert ein Mitglied nicht daran, Massnahmen zur Regelung der Einreise oder des vorübergehenden Aufenthalts natürlicher Personen in seinem Hoheitsgebiet einschliesslich solcher Massnahmen zu treffen, die zum Schutz der Unversehrtheit seiner Grenzen und zur Gewährleistung der ordnungsgemässen Grenzüberschreitung natürlicher Personen erforderlich sind; jedoch dürfen solche Massnahmen nicht auf eine Weise angewendet werden, dass sie die Handelsvorteile, die einem Mitglied aufgrund der Bedingungen einer spezifischen Verpflichtung zustehen, zunichte machen oder schmälern.[^231]
 
-#### Drittes Protokoll <br>betreffend den Anhang über die Grenzüberschreitung <br>natürlicher Personen zur Erbringung von Dienstleistungen <br>im Rahmen des Abkommens über den Handel <br>mit Dienstleistungen[^209]
+#### Drittes Protokoll <br>betreffend den Anhang über die Grenzüberschreitung <br>natürlicher Personen zur Erbringung von Dienstleistungen <br>im Rahmen des Abkommens über den Handel <br>mit Dienstleistungen[^232]
 
 Abgeschlossen in Genf am 6. Oktober 1995
 
@@ -5912,7 +6126,7 @@ In Kraft getreten für die Schweiz am 29. Dezember 1996
 
 Übersetzung
 
-Die Mitglieder der Welthandelsorganisation, deren Listen[^210] über spezifische Verpflichtungen dem Allgemeinen Abkommen über den Handel mit Dienstleistungen betreffend Personenverkehr diesem Protokoll beigefügt sind,
+Die Mitglieder der Welthandelsorganisation, deren Listen[^233] über spezifische Verpflichtungen dem Allgemeinen Abkommen über den Handel mit Dienstleistungen betreffend Personenverkehr diesem Protokoll beigefügt sind,
 
 Nach Führen von Verhandlungen gemäss der Bestimmungen der ministeriellen Entscheidung über die Verhandlungen im Bereich Personenverkehr, die am 15. April 1994 in Marrakesch angenommen wurde,
 
@@ -6032,7 +6246,7 @@ Für die Zwecke dieses Anhangs gelten folgende Begriffsbestimmungen:
 
 3. Der Rat für Dienstleistungshandel legt die zur Anwendung der Absätze 1 und 2 erforderlichen Verfahren fest.
 
-#### Zweites Protokoll <br>betreffend den zweiten Anhang über <br>Finanzdienstleistungen des Allgemeinen Abkommens <br>über den Handel mit Dienstleistungen[^211]
+#### Zweites Protokoll <br>betreffend den zweiten Anhang über <br>Finanzdienstleistungen des Allgemeinen Abkommens <br>über den Handel mit Dienstleistungen[^234]
 
 Abgeschlossen in Genf am 6. Oktober 1995
 
@@ -6040,7 +6254,7 @@ In Kraft getreten für die Schweiz am 1. September 1996
 
 Übersetzung
 
-Die Mitglieder der Welthandelsorganisation (im folgenden «WTO» genannt), deren Listen über spezifische Verpflichtungen und Listen der Befreiungen von Artikel II des Allgemeinen Abkommens über den Handel mit Dienstleistungen diesem Protokoll beigefügt sind[^212] (im folgenden «betroffene Mitglieder» genannt),
+Die Mitglieder der Welthandelsorganisation (im folgenden «WTO» genannt), deren Listen über spezifische Verpflichtungen und Listen der Befreiungen von Artikel II des Allgemeinen Abkommens über den Handel mit Dienstleistungen diesem Protokoll beigefügt sind[^235] (im folgenden «betroffene Mitglieder» genannt),
 
 Nach Führen von Verhandlungen gemäss der ministeriellen Entscheidung über Finanzdienstleistungen, die am 15. April 1994 in Marrakesch angenommen wurde,
 
@@ -6075,7 +6289,7 @@ In Anerkennung der spezifischen Merkmale des Sektors Telekommunikationsdienstlei
 
 #### 2. Geltungsbereich
 
-- a) Dieser Anhang gilt für alle Massnahmen eines Mitglieds, die den Zugang zu öffentlichen Telekommunikationsnetzen und -dienstleistungen und deren Nutzung betreffen.[^213]
+- a) Dieser Anhang gilt für alle Massnahmen eines Mitglieds, die den Zugang zu öffentlichen Telekommunikationsnetzen und -dienstleistungen und deren Nutzung betreffen.[^236]
 - b) Dieser Anhang gilt nicht für Massnahmen, welche die kabelgebundene oder drahtlose Übertragung von Radio- oder Fernsehprogrammen betreffen.
 - c) Der Anhang ist nicht dahingehend auszulegen, dass er
   - i) ein Mitglied verpflichtet, einen Dienstleistungserbringer eines anderen Mitglieds zu ermächtigen, Telekommunikationsnetze oder -dienstleistungen einzurichten, aufzubauen, zu erwerben, zu mieten, zu betreiben oder bereitzustellen, die nicht in seiner Liste vorgesehen sind, oder
@@ -6097,7 +6311,7 @@ Bei der Anwendung von Artikel III dieses Abkommens stellt jedes Mitglied sicher,
 
 #### 5. Zugang zu öffentlichen Telekommunikationsnetzen und -dienstleistungen und deren Nutzung
 
-- a) Jedes Mitglied stellt sicher, dass jedem Dienstleistungserbringer eines anderen Mitglieds zu angemessenen und nichtdiskriminierenden Bedingungen das Recht auf Zugang zu öffentlichen Telekommunikationsnetzen und ‑dienstleistungen und auf deren Nutzung für die Erbringung einer in der Liste des betreffenden Mitglieds aufgeführten Dienstleistung eingeräumt wird. Diese Pflicht gilt unter anderem für die Buchstaben b–f[^214].
+- a) Jedes Mitglied stellt sicher, dass jedem Dienstleistungserbringer eines anderen Mitglieds zu angemessenen und nichtdiskriminierenden Bedingungen das Recht auf Zugang zu öffentlichen Telekommunikationsnetzen und ‑dienstleistungen und auf deren Nutzung für die Erbringung einer in der Liste des betreffenden Mitglieds aufgeführten Dienstleistung eingeräumt wird. Diese Pflicht gilt unter anderem für die Buchstaben b–f[^237].
 - b) Jedes Mitglied stellt sicher, dass Dienstleistungserbringern eines anderen Mitglieds das Recht auf Zugang zu allen öffentlichen Telekommunikationsnetzen oder -dienstleistungen, die innerhalb der Grenzen des Mitglieds oder grenzüberschreitend angeboten werden, einschliesslich privater Mietleitungen, sowie auf deren Nutzung eingeräumt wird, und sorgt zu diesem Zweck vorbehaltlich der Buchstaben e und f dafür, dass diese Dienstleistungserbringer die Bewilligung erhalten für
   - i) den Kauf oder die Miete und den Anschluss von End- oder sonstigen Geräten, die an das Netz angeschlossen werden und die der Dienstleistungserbringer zur Bereitstellung seiner Dienstleistungen benötigt;
   - ii) den Anschluss von privaten Mietleitungen oder Privatleitungen an öffentliche Telekommunikationsnetze und -dienstleistungen oder an Leitungen, die ein anderer Dienstleistungserbringer mietet oder besitzt und
@@ -6138,7 +6352,7 @@ Bei der Anwendung von Artikel III dieses Abkommens stellt jedes Mitglied sicher,
 
 2. Absatz 1 gilt nicht für eine spezifische Verpflichtung in bezug auf Basis-Telekommunikationsdienstleistungen, die in der Liste eines Mitglieds aufgeführt sind.
 
-#### Viertes Protokoll <br>betreffend den Anhang zu Verhandlungen <br>über Basis-Telekommunikationsdienstleistungen <br>des Allgemeinen Abkommens über den Handel mit Dienstleistungen[^215]
+#### Viertes Protokoll <br>betreffend den Anhang zu Verhandlungen <br>über Basis-Telekommunikationsdienstleistungen <br>des Allgemeinen Abkommens über den Handel mit Dienstleistungen[^238]
 
 Abgeschlossen in Genf am 15. April 1997
 
@@ -6146,7 +6360,7 @@ In Kraft getreten für die Schweiz am 5. Februar 1998
 
 Übersetzung
 
-Die Mitglieder der Welthandelsorganisation (im folgenden «WTO» genannt), deren Listen über spezifische Verpflichtungen und Listen der Befreiungen von Artikel II des Allgemeinen Abkommens über den Handel mit Dienstleistungen betreffend Basistelekommunikationsdienste diesem Protokoll beigefügt sind[^216] (im folgenden «betroffene Mitglieder» genannt),
+Die Mitglieder der Welthandelsorganisation (im folgenden «WTO» genannt), deren Listen über spezifische Verpflichtungen und Listen der Befreiungen von Artikel II des Allgemeinen Abkommens über den Handel mit Dienstleistungen betreffend Basistelekommunikationsdienste diesem Protokoll beigefügt sind[^239] (im folgenden «betroffene Mitglieder» genannt),
 
 Nach Führen von Verhandlungen gemäss der Bestimmungen der ministeriellen Entscheidung über die Verhandlungen im Bereich der Telekommunikation, die am 15. April 1994 in Marrakesch angenommen wurde,
 
@@ -6231,7 +6445,7 @@ sind wie folgt übereingekommen:
 
 <sup>2.</sup> Der Begriff «geistiges Eigentum» im Sinne dieses Abkommens umfasst alle Arten des geistigen Eigentums, die Gegenstand der Abschnitte 1–7 von Teil II sind.
 
-<sup>3.</sup> Die Mitglieder gewähren den Staatsangehörigen der anderen Mitglieder die in diesem Abkommen vorgesehene Behandlung.[^217] In bezug auf das betreffende Recht an geistigem Eigentum sind unter den Staatsangehörigen der anderen Mitglieder diejenigen natürlichen oder juristischen Personen zu verstehen, welche die Voraussetzungen für die Schutzfähigkeit der Pariser Verbandsübereinkunft (1967), der Berner Übereinkunft (1971), des Rom-Abkommens und des Vertrags über den Schutz des geistigen Eigentums an integrierten Schaltkreisen erfüllen würden, wenn alle Mitglieder der WTO Mitglieder dieser Übereinkünfte wären.[^218] Ein Mitglied, das von den in Artikel 5 Absatz 3 oder in Artikel 6 Absatz 2 des Rom-Abkommens vorgesehenen Möglichkeiten Gebrauch macht, nimmt eine Notifikation gemäss diesen Bestimmungen an den Rat für handelsbezogene Aspekte der Rechte an geistigem Eigentum («Rat für TRIPS») vor.
+<sup>3.</sup> Die Mitglieder gewähren den Staatsangehörigen der anderen Mitglieder die in diesem Abkommen vorgesehene Behandlung.[^240] In bezug auf das betreffende Recht an geistigem Eigentum sind unter den Staatsangehörigen der anderen Mitglieder diejenigen natürlichen oder juristischen Personen zu verstehen, welche die Voraussetzungen für die Schutzfähigkeit der Pariser Verbandsübereinkunft (1967), der Berner Übereinkunft (1971), des Rom-Abkommens und des Vertrags über den Schutz des geistigen Eigentums an integrierten Schaltkreisen erfüllen würden, wenn alle Mitglieder der WTO Mitglieder dieser Übereinkünfte wären.[^241] Ein Mitglied, das von den in Artikel 5 Absatz 3 oder in Artikel 6 Absatz 2 des Rom-Abkommens vorgesehenen Möglichkeiten Gebrauch macht, nimmt eine Notifikation gemäss diesen Bestimmungen an den Rat für handelsbezogene Aspekte der Rechte an geistigem Eigentum («Rat für TRIPS») vor.
 
 ###### Art. 2 Übereinkünfte über geistiges Eigentum
 
@@ -6241,7 +6455,7 @@ sind wie folgt übereingekommen:
 
 ###### Art. 3 Inländerbehandlung
 
-<sup>1.</sup> Die Mitglieder gewähren den Staatsangehörigen der anderen Mitglieder eine Behandlung, die diese gegenüber ihren eigenen Staatsangehörigen in bezug auf den Schutz[^219] des geistigen Eigentums nicht benachteiligt, vorbehaltlich der bereits in der Pariser Verbandsübereinkunft (1967), der Berner Übereinkunft (1971), dem Rom-Abkommen oder dem Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen vorgesehenen Ausnahmen. In bezug auf die ausübenden Künstler, die Hersteller von Tonträgern und die Sendeunternehmen gilt diese Verpflichtung nur für die in diesem Abkommen vorgesehenen Rechte. Ein Mitglied, dass von den in Artikel 6 der Berner Übereinkunft (1971) oder in Artikel 16 Absatz 1 Buchstabe b des Rom-Abkommens vorgesehenen Möglichkeiten Gebrauch macht, nimmt eine Notifikation nach diesen Bestimmungen an den Rat für TRIPS vor.
+<sup>1.</sup> Die Mitglieder gewähren den Staatsangehörigen der anderen Mitglieder eine Behandlung, die diese gegenüber ihren eigenen Staatsangehörigen in bezug auf den Schutz[^242] des geistigen Eigentums nicht benachteiligt, vorbehaltlich der bereits in der Pariser Verbandsübereinkunft (1967), der Berner Übereinkunft (1971), dem Rom-Abkommen oder dem Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen vorgesehenen Ausnahmen. In bezug auf die ausübenden Künstler, die Hersteller von Tonträgern und die Sendeunternehmen gilt diese Verpflichtung nur für die in diesem Abkommen vorgesehenen Rechte. Ein Mitglied, dass von den in Artikel 6 der Berner Übereinkunft (1971) oder in Artikel 16 Absatz 1 Buchstabe b des Rom-Abkommens vorgesehenen Möglichkeiten Gebrauch macht, nimmt eine Notifikation nach diesen Bestimmungen an den Rat für TRIPS vor.
 
 <sup>2.</sup> Die Mitglieder dürfen in bezug auf Gerichts- und Verwaltungsverfahren, einschliesslich der Bestimmung einer Zustellungsanschrift und der Bestellung eines Vertreters im Hoheitsbereich eines Mitglieds, von den nach Absatz 1 zulässigen Ausnahmen nur Gebrauch machen, wenn diese notwendig sind, um die Einhaltung von Gesetzen und sonstigen Vorschriften sicherzustellen, die mit den Bestimmungen dieses Abkommens nicht unvereinbar sind, und wenn diese Praktiken nicht so angewandt werden, dass sie versteckte Handelsbeschränkungen darstellen.
 
@@ -6377,7 +6591,7 @@ In bezug auf geographische Angaben sehen die Mitglieder die rechtlichen Mittel v
 
 ###### Art. 23 Zusätzlicher Schutz für geographische Angaben für Weine und <br>Spirituosen
 
-<sup>1.</sup> Die Mitglieder sehen die rechtlichen Mittel vor, mit denen die beteiligten Parteien untersagen können, dass geographische Angaben zur Kennzeichnung von Weinen für Weine verwendet werden, die ihren Ursprung nicht in dem durch die betreffende geographische Angabe bezeichneten Ort haben, oder dass geographische Angaben zur Kennzeichnung von Spirituosen für Spirituosen verwendet werden, die ihren Ursprung nicht in dem durch die betreffende geographische Angabe bezeichneten Ort haben, selbst wenn der wahre Ursprung der Waren angegeben oder die geographische Angabe in der Übersetzung verwendet oder von Ausdrücken wie «Art», «Typ», «Stil», «Imitation» oder ähnlichem begleitet wird.[^220]
+<sup>1.</sup> Die Mitglieder sehen die rechtlichen Mittel vor, mit denen die beteiligten Parteien untersagen können, dass geographische Angaben zur Kennzeichnung von Weinen für Weine verwendet werden, die ihren Ursprung nicht in dem durch die betreffende geographische Angabe bezeichneten Ort haben, oder dass geographische Angaben zur Kennzeichnung von Spirituosen für Spirituosen verwendet werden, die ihren Ursprung nicht in dem durch die betreffende geographische Angabe bezeichneten Ort haben, selbst wenn der wahre Ursprung der Waren angegeben oder die geographische Angabe in der Übersetzung verwendet oder von Ausdrücken wie «Art», «Typ», «Stil», «Imitation» oder ähnlichem begleitet wird.[^243]
 
 <sup>2.</sup> Die Eintragung einer Marke für Weine, die eine geographische Angabe enthält oder aus ihr besteht, durch die Weine gekennzeichnet werden, oder einer Marke für Spirituosen, die eine geographische Angabe enthält oder aus ihr besteht, durch die Spirituosen gekennzeichnet werden, wird in bezug auf Weine oder Spirituosen, die diesen Ursprung nicht haben, von Amtes wegen, sofern die Rechtsvorschriften des Mitglieds dies zulassen, oder auf Antrag einer beteiligten Partei abgelehnt oder für ungültig erklärt.
 
@@ -6430,7 +6644,7 @@ so dürfen die zur Umsetzung dieses Abschnitts getroffenen Massnahmen die Eintra
 
 ###### Art. 27 Patentfähiger Gegenstand
 
-<sup>1.</sup> Vorbehaltlich der Absätze 2 und 3 werden Patente für Erfindungen, ob es sich um Erzeugnisse oder Verfahren handelt, auf allen Gebieten der Technik erteilt, sofern sie neu sind, auf einer erfinderischen Tätigkeit beruhen und gewerblich anwendbar sind.[^221] Vorbehaltlich des Artikels 65 Absatz 4, des Artikels 70 Absatz 8 und des Absatzes 3 erfolgt die Erteilung von Patenten und die Ausübung von Patentrechten unabhängig vom Ort der Erfindung, vom Gebiet der Technik oder davon, ob die Erzeugnisse eingeführt oder im Land selber hergestellt werden.
+<sup>1.</sup> Vorbehaltlich der Absätze 2 und 3 werden Patente für Erfindungen, ob es sich um Erzeugnisse oder Verfahren handelt, auf allen Gebieten der Technik erteilt, sofern sie neu sind, auf einer erfinderischen Tätigkeit beruhen und gewerblich anwendbar sind.[^244] Vorbehaltlich des Artikels 65 Absatz 4, des Artikels 70 Absatz 8 und des Absatzes 3 erfolgt die Erteilung von Patenten und die Ausübung von Patentrechten unabhängig vom Ort der Erfindung, vom Gebiet der Technik oder davon, ob die Erzeugnisse eingeführt oder im Land selber hergestellt werden.
 
 <sup>2.</sup> Die Mitglieder können Erfindungen von der Patentierbarkeit ausschliessen, wenn die Verhinderung ihrer gewerblichen Verwertung in ihrem Hoheitsgebiet zum Schutz der öffentlichen Ordnung oder der guten Sitten einschliesslich des Schutzes des Lebens oder der Gesundheit von Menschen, Tieren oder Pflanzen oder zur Vermeidung einer schweren Schädigung der Umwelt notwendig ist, sofern der Ausschluss nicht allein deshalb vorgenommen wird, weil das Landesrecht die Verwertung verbietet.
 
@@ -6447,7 +6661,7 @@ Die Mitglieder können von der Patentierbarkeit auch ausschliessen:
 
 Ein Patent verleiht seinem Inhaber die folgenden ausschliesslichen Rechte:
 
-- a) wenn der Gegenstand des Patents ein Erzeugnis ist, Dritten zu untersagen, ohne Zustimmung des Inhabers folgende Handlungen vorzunehmen: das Herstellen, das Benutzen, das Anbieten, das Verkaufen und die diesen Zwecken dienende Einfuhr[^222] des Erzeugnisses;
+- a) wenn der Gegenstand des Patents ein Erzeugnis ist, Dritten zu untersagen, ohne Zustimmung des Inhabers folgende Handlungen vorzunehmen: das Herstellen, das Benutzen, das Anbieten, das Verkaufen und die diesen Zwecken dienende Einfuhr[^245] des Erzeugnisses;
 - b) wenn der Gegenstand des Patents ein Verfahren ist, Dritten zu untersagen, ohne Zustimmung des Inhabers das Verfahren anzuwenden und folgende Handlungen vorzunehmen: das Benutzen, das Anbieten, das Verkaufen und die diesen Zwecken dienende Einfuhr zumindest des durch das Verfahren unmittelbar hergestellten Erzeugnisses.
 
 <sup>2.</sup> Der Patentinhaber ist auch berechtigt, das Patent rechtsgeschäftlich oder auf dem Wege der Rechtsnachfolge zu übertragen und Lizenzverträge zu schliessen.
@@ -6464,7 +6678,7 @@ Die Mitglieder können begrenzte Ausnahmen von den ausschliesslichen Rechten aus
 
 ###### Art. 31 Sonstige Benutzung ohne Erlaubnis des Rechtsinhabers
 
-Lässt das Recht eines Mitglieds die sonstige Benutzung[^223] des Gegenstands eines Patents ohne Erlaubnis des Rechtsinhabers zu, einschliesslich der Benutzung durch die Regierung oder durch von der Regierung ermächtigte Dritte, so sind die folgenden Bestimmungen zu beachten:
+Lässt das Recht eines Mitglieds die sonstige Benutzung[^246] des Gegenstands eines Patents ohne Erlaubnis des Rechtsinhabers zu, einschliesslich der Benutzung durch die Regierung oder durch von der Regierung ermächtigte Dritte, so sind die folgenden Bestimmungen zu beachten:
 
 - a) Die Erlaubnis zu einer solchen Benutzung ist nach den Umständen des Einzelfalls zu prüfen;
 - b) eine solche Benutzung darf nur erlaubt werden, wenn derjenige, der die Benutzung beabsichtigt, sich vor der Benutzung darum bemüht hat, die Erlaubnis des Rechtsinhabers zu angemessenen, geschäftsüblichen Bedingungen zu erhalten, und wenn diese Bemühungen innerhalb einer angemessenen Frist ohne Erfolg geblieben sind. Ein Mitglied kann im Fall des nationalen Notstands oder sonstiger Umstände von äusserster Dringlichkeit oder in Fällen der öffentlichen, nichtgewerblichen Benutzung auf dieses Erfordernis verzichten. Im Fall des nationalen Notstands oder sonstiger Umstände von äusserster Dringlichkeit ist jedoch der Rechtsinhaber zu benachrichtigen, sobald dies durchführbar ist. Wenn im Fall der öffentlichen, nichtgewerblichen Benutzung die Regierung oder der Unternehmer, ohne eine Patentnachforschung vorgenommen zu haben, weiss oder aufgrund der Umstände wissen muss, dass ein gültiges Patent von der oder für die Regierung benutzt wird oder benutzt werden wird, ist der Rechtsinhaber umgehend zu benachrichtigen;
@@ -6501,7 +6715,7 @@ Es ist die Möglichkeit vorzusehen, den Entscheid, mit dem ein Patent widerrufen
 
 ###### Art. 33 Schutzdauer
 
-Die Schutzdauer muss mindestens zwanzig Jahre vom Tag der Anmeldung an betragen.[^224]
+Die Schutzdauer muss mindestens zwanzig Jahre vom Tag der Anmeldung an betragen.[^247]
 
 ###### Art. 34 Verfahrenspatente: Beweislast
 
@@ -6524,7 +6738,7 @@ Die Mitglieder vereinbaren, den Schutz der Layout-Designs (Topographien) integri
 
 ###### Art. 36 Schutzumfang
 
-Vorbehaltlich des Artikels 37 Absatz 1 betrachten die Mitglieder die folgenden Handlungen als rechtswidrig, wenn sie ohne Erlaubnis des Rechtsinhabers[^225] vorgenommen werden: die Einfuhr, das Verkaufen oder das sonstige Verbreiten eines geschützten Layout-Designs, eines integrierten Schaltkreises, in dem ein geschütztes Layout-Design enthalten ist, oder einer Ware, in der ein solcher integrierter Schaltkreis enthalten ist, zu gewerblichen Zwecken, allerdings nur soweit sie weiterhin ein rechtswidrig nachgebildetes Layout-Design enthält.
+Vorbehaltlich des Artikels 37 Absatz 1 betrachten die Mitglieder die folgenden Handlungen als rechtswidrig, wenn sie ohne Erlaubnis des Rechtsinhabers[^248] vorgenommen werden: die Einfuhr, das Verkaufen oder das sonstige Verbreiten eines geschützten Layout-Designs, eines integrierten Schaltkreises, in dem ein geschütztes Layout-Design enthalten ist, oder einer Ware, in der ein solcher integrierter Schaltkreis enthalten ist, zu gewerblichen Zwecken, allerdings nur soweit sie weiterhin ein rechtswidrig nachgebildetes Layout-Design enthält.
 
 ###### Art. 37 Handlungen, die nicht der Erlaubnis des Rechtsinhabers bedürfen
 
@@ -6546,7 +6760,7 @@ Vorbehaltlich des Artikels 37 Absatz 1 betrachten die Mitglieder die folgenden H
 
 1**.** Zur Gewährleistung eines wirksamen Schutzes gegen unlauteren Wettbewerb entsprechend Artikel 10<sup>bis</sup> der Pariser Verbandsübereinkunft (1967) schützen die Mitglieder vertrauliche Informationen nach Massgabe von Absatz 2 und dem Staat oder den staatlichen Stellen vorgelegte Angaben nach Massgabe von Absatz 3.
 
-<sup>2.</sup> Natürliche und juristische Personen haben die Möglichkeit zu untersagen, dass Informationen, die sich rechtmässig in ihrer Verfügungsgewalt befinden, ohne ihre Zustimmung in einer gegen die redliche Geschäftspraxis verstossenden Weise[^226] Dritten preisgegeben oder von diesen erworben oder verwendet werden, solange diese Informationen
+<sup>2.</sup> Natürliche und juristische Personen haben die Möglichkeit zu untersagen, dass Informationen, die sich rechtmässig in ihrer Verfügungsgewalt befinden, ohne ihre Zustimmung in einer gegen die redliche Geschäftspraxis verstossenden Weise[^249] Dritten preisgegeben oder von diesen erworben oder verwendet werden, solange diese Informationen
 
 - a) in dem Sinne geheim sind, dass sie weder in ihrer Gesamtheit noch in der genauen Anordnung und Zusammenstellung ihrer Bestandteile den Angehörigen der Kreise, die sich normalerweise mit den betreffenden Informationen befassen, allgemein bekannt oder leicht zugänglich sind;
 - b) einen Marktwert haben, weil sie geheim sind; und
@@ -6586,7 +6800,7 @@ Vorbehaltlich des Artikels 37 Absatz 1 betrachten die Mitglieder die folgenden H
 
 ###### Art. 42 Gerechte und billige Verfahren
 
-Die Mitglieder machen den Rechtsinhabern[^227] Zivilverfahren für die Durchsetzung der unter dieses Abkommen fallenden Rechte an geistigem Eigentum zugänglich. Die beklagte Partei hat Anspruch auf rechtzeitige schriftliche Benachrichtigung, die genügend Einzelheiten einschliesslich der Anspruchsgrundlage enthalten muss. Den Parteien ist zu gestatten, sich durch einen unabhängigen Prozessbevollmächtigten vertreten zu lassen, und es darf ihnen in den Verfahren keine unzumutbare Pflicht zum persönlichen Erscheinen auferlegt werden. Die Parteien dieser Verfahren sind berechtigt, ihre Behauptungen zu substantiieren und alle zweckdienlichen Beweismittel beizubringen. In den Verfahren sind Mittel vorzusehen, mit denen vertrauliche Informationen gekennzeichnet und geschützt werden, sofern dies nicht den verfassungsrechtlichen Vorschriften widerspricht.
+Die Mitglieder machen den Rechtsinhabern[^250] Zivilverfahren für die Durchsetzung der unter dieses Abkommen fallenden Rechte an geistigem Eigentum zugänglich. Die beklagte Partei hat Anspruch auf rechtzeitige schriftliche Benachrichtigung, die genügend Einzelheiten einschliesslich der Anspruchsgrundlage enthalten muss. Den Parteien ist zu gestatten, sich durch einen unabhängigen Prozessbevollmächtigten vertreten zu lassen, und es darf ihnen in den Verfahren keine unzumutbare Pflicht zum persönlichen Erscheinen auferlegt werden. Die Parteien dieser Verfahren sind berechtigt, ihre Behauptungen zu substantiieren und alle zweckdienlichen Beweismittel beizubringen. In den Verfahren sind Mittel vorzusehen, mit denen vertrauliche Informationen gekennzeichnet und geschützt werden, sofern dies nicht den verfassungsrechtlichen Vorschriften widerspricht.
 
 ###### Art. 43 Beweismittel
 
@@ -6647,11 +6861,11 @@ Soweit in verwaltungsrechtlichen Verfahren als Folge von Sachentscheiden zivilre
 
 <sup>8.</sup> Soweit in verwaltungsrechtlichen Verfahren vorsorgliche Massnahmen angeordnet werden können, müssen diese Verfahren Grundsätzen entsprechen, die im wesentlichen den in diesem Abschnitt dargelegten Grundsätzen gleichwertig sind.
 
-#### Abschnitt 4: Besondere Voraussetzungen für Massnahmen an der Grenze[^228]
+#### Abschnitt 4: Besondere Voraussetzungen für Massnahmen an der Grenze[^251]
 
 ###### Art. 51 Aussetzung der Freigabe durch die Zollbehörden
 
-Die Mitglieder sehen nach den nachstehenden Bestimmungen Verfahren[^229] vor, in denen ein Rechtsinhaber, der triftige Gründe zu der Annahme hat, dass es zur Einfuhr von nachgeahmten Markenwaren oder unerlaubt hergestellten urheberrechtlich geschützten Waren[^230] kommen kann, bei den zuständigen Verwaltungs- oder Justizbehörden schriftlich beantragen kann, dass die Zollbehörden die Freigabe dieser Waren aussetzen. Die Mitglieder können vorsehen, dass ein solcher Antrag auch in bezug auf Waren gestellt werden kann, bei denen es um andere Verletzungen von Rechten an geistigem Eigentum geht, sofern die Voraussetzungen dieses Abschnitts erfüllt sind. Die Mitglieder können ferner entsprechende Verfahren für die Aussetzung der Freigabe von Waren, die für die Ausfuhr aus ihrem Hoheitsgebiet bestimmt sind, durch die Zollbehörden vorsehen.
+Die Mitglieder sehen nach den nachstehenden Bestimmungen Verfahren[^252] vor, in denen ein Rechtsinhaber, der triftige Gründe zu der Annahme hat, dass es zur Einfuhr von nachgeahmten Markenwaren oder unerlaubt hergestellten urheberrechtlich geschützten Waren[^253] kommen kann, bei den zuständigen Verwaltungs- oder Justizbehörden schriftlich beantragen kann, dass die Zollbehörden die Freigabe dieser Waren aussetzen. Die Mitglieder können vorsehen, dass ein solcher Antrag auch in bezug auf Waren gestellt werden kann, bei denen es um andere Verletzungen von Rechten an geistigem Eigentum geht, sofern die Voraussetzungen dieses Abschnitts erfüllt sind. Die Mitglieder können ferner entsprechende Verfahren für die Aussetzung der Freigabe von Waren, die für die Ausfuhr aus ihrem Hoheitsgebiet bestimmt sind, durch die Zollbehörden vorsehen.
 
 ###### Art. 52 Antrag
 
@@ -6818,26 +7032,26 @@ Das Abkommen ist nicht so auszulegen,
 
 1. Im Sinne von Artikel 31<sup>bis</sup> und dieses Anhangs:
 
-- a) bedeutet «pharmazeutisches Produkt» patentierte oder durch ein patentiertes Verfahren hergestellte Produkte des pharmazeutischen Sektors, die notwendig sind, um den öffentlichen Gesundheitsproblemen nach Absatz 1 der Erklärung zum TRIPS-Abkommen und zur öffentlichen Gesundheit (WT/MIN(01)/DEC/2) zu begegnen. Dabei soll der Begriff die zur Herstellung des Produkts notwendigen Wirkstoffe und die zu dessen Nutzung notwendigen Diagnosemittel einschliessen[^231];
-- b) bedeutet «anspruchsberechtigtes importierendes Mitglied» die am wenigsten entwickelten Mitglieder und alle anderen Mitglieder, die dem Rat für TRIPS gemeldet haben[^232], dass sie das System nach Artikel 31<sup>bis</sup> und nach diesem Anhang («System») als Importeur zu nutzen beabsichtigen, wobei ein Mitglied jederzeit soll melden können, dass es das System entweder uneingeschränkt oder eingeschränkt nutzen wird, zum Beispiel nur in Situationen eines nationalen Notstands oder unter anderen Umständen von äusserster Dringlichkeit oder im Falle der nicht kommerziellen Verwendung zum Wohle der Allgemeinheit. Es wird zur Kenntnis genommen, dass manche Mitglieder das System nicht in der Eigenschaft als importierende Mitglieder[^233] nutzen werden und dass manche andere Mitglieder erklärt haben, dass sie das System ausschliesslich in Situationen eines nationalen Notstands oder unter anderen Umständen von äusserster Dringlichkeit nutzen würden;
+- a) bedeutet «pharmazeutisches Produkt» patentierte oder durch ein patentiertes Verfahren hergestellte Produkte des pharmazeutischen Sektors, die notwendig sind, um den öffentlichen Gesundheitsproblemen nach Absatz 1 der Erklärung zum TRIPS-Abkommen und zur öffentlichen Gesundheit (WT/MIN(01)/DEC/2) zu begegnen. Dabei soll der Begriff die zur Herstellung des Produkts notwendigen Wirkstoffe und die zu dessen Nutzung notwendigen Diagnosemittel einschliessen[^254];
+- b) bedeutet «anspruchsberechtigtes importierendes Mitglied» die am wenigsten entwickelten Mitglieder und alle anderen Mitglieder, die dem Rat für TRIPS gemeldet haben[^255], dass sie das System nach Artikel 31<sup>bis</sup> und nach diesem Anhang («System») als Importeur zu nutzen beabsichtigen, wobei ein Mitglied jederzeit soll melden können, dass es das System entweder uneingeschränkt oder eingeschränkt nutzen wird, zum Beispiel nur in Situationen eines nationalen Notstands oder unter anderen Umständen von äusserster Dringlichkeit oder im Falle der nicht kommerziellen Verwendung zum Wohle der Allgemeinheit. Es wird zur Kenntnis genommen, dass manche Mitglieder das System nicht in der Eigenschaft als importierende Mitglieder[^256] nutzen werden und dass manche andere Mitglieder erklärt haben, dass sie das System ausschliesslich in Situationen eines nationalen Notstands oder unter anderen Umständen von äusserster Dringlichkeit nutzen würden;
 - c) bedeutet «exportierendes Mitglied» ein Mitglied, welches das System zur Produktion pharmazeutischer Produkte für ein anspruchsberechtigtes importierendes Mitglied nutzt und sie in dieses exportiert.
 
 2. Die in Artikel 31<sup>bis</sup> Absatz 1 erwähnten Modalitäten sehen vor, dass:
 
 - a)
-  das anspruchsberechtigte importierende Mitglied oder die anspruchsberechtigten importierenden Mitglieder[^234] dem Rat für TRIPS eine Notifikation unterbreitet hat bzw. haben, die:
-  - i) Namen und voraussichtlich benötigte Mengen des benötigten pharmazeutischen Produkts bzw. der benötigten pharmazeutischen Produkte[^235] spezifiziert,
+  das anspruchsberechtigte importierende Mitglied oder die anspruchsberechtigten importierenden Mitglieder[^257] dem Rat für TRIPS eine Notifikation unterbreitet hat bzw. haben, die:
+  - i) Namen und voraussichtlich benötigte Mengen des benötigten pharmazeutischen Produkts bzw. der benötigten pharmazeutischen Produkte[^258] spezifiziert,
   - ii) sofern es sich beim importierenden Mitglied nicht um eines der am wenigsten entwickelten Mitglieder handelt, bestätigt, dass das betreffende importierende Mitglied dargelegt hat, dass es entweder über ungenügende oder über keine eigenen Herstellungskapazitäten im pharmazeutischen Sektor verfügt, um den Bedarf am betreffenden Produkt bzw. an den betreffenden Produkten nach dem Appendix zu diesem Anhang zu decken, und
-  - iii) sofern ein pharmazeutisches Produkt in seinem Hoheitsgebiet patentiert ist, bestätigt, dass es eine Zwangslizenz nach den Artikeln 31 und 31<sup>bis</sup> und den Bestimmungen dieses Anhangs erteilt hat oder zu erteilen gedenkt[^236];
+  - iii) sofern ein pharmazeutisches Produkt in seinem Hoheitsgebiet patentiert ist, bestätigt, dass es eine Zwangslizenz nach den Artikeln 31 und 31<sup>bis</sup> und den Bestimmungen dieses Anhangs erteilt hat oder zu erteilen gedenkt[^259];
 - b)
   die vom exportierenden Mitglied im Rahmen dieses Systems erteilte Zwangslizenz folgende Bedingungen enthalten muss:
   - i) die unter Zwangslizenz hergestellte Menge darf die zur Deckung des Bedarfs des anspruchsberechtigten importierenden Mitglieds bzw. der anspruchsberechtigten importierenden Mitglieder benötigte Menge nicht übersteigen, und die Gesamtheit dieser Produktion muss in das Mitglied bzw. die Mitglieder exportiert werden, das bzw. die dem Rat für TRIPS seinen bzw. ihren Bedarf gemeldet haben,
   - ii) die unter Zwangslizenz produzierten Produkte sind durch eine besondere Etikettierung oder Markierung klar als Produkte zu kennzeichnen, die nach diesem System produziert wurden. Die Lieferanten müssen die Produkte durch eine spezielle Verpackung und/oder eine spezielle Farbe/Form der Produkte selbst unterscheiden, sofern eine solche Unterscheidung möglich ist und sich nicht erheblich auf den Preis auswirkt, und
   - iii)
-    vor dem Versand veröffentlicht der Lizenznehmer die folgenden Angaben auf einer Website[^237]:
+    vor dem Versand veröffentlicht der Lizenznehmer die folgenden Angaben auf einer Website[^260]:
     - – die zu liefernden Mengen für jedes Zielland nach Ziffer i und
     - – die Unterscheidungsmerkmale des betreffenden Produkts bzw. der betreffenden Produkte nach Ziffer ii;
-- c) das exportierende Mitglied dem Rat für TRIPS die Erteilung der Lizenz einschliesslich der daran geknüpften Bedingungen[^238] notifiziert[^239]. Die Notifikation enthält den Namen und die Adresse des Lizenznehmers, das Produkt bzw. die Produkte, für das bzw. die die Lizenz erteilt wurde, die Mengen, für die sie erteilt wurde, das Land bzw. die Länder, in das bzw. die das Produkt bzw. die Produkte geliefert werden sollen, sowie die Dauer der Lizenz. Die Notifikation enthält auch die Adresse der in Buchstabe b Ziffer iii erwähnten Website.
+- c) das exportierende Mitglied dem Rat für TRIPS die Erteilung der Lizenz einschliesslich der daran geknüpften Bedingungen[^261] notifiziert[^262]. Die Notifikation enthält den Namen und die Adresse des Lizenznehmers, das Produkt bzw. die Produkte, für das bzw. die die Lizenz erteilt wurde, die Mengen, für die sie erteilt wurde, das Land bzw. die Länder, in das bzw. die das Produkt bzw. die Produkte geliefert werden sollen, sowie die Dauer der Lizenz. Die Notifikation enthält auch die Adresse der in Buchstabe b Ziffer iii erwähnten Website.
 
 3. Um sicherzustellen, dass die nach diesem System importierten Produkte für die Zwecke der öffentlichen Gesundheit genutzt werden, für die sie importiert werden, ergreifen die anspruchsberechtigten importierenden Mitglieder im Rahmen ihrer Möglichkeiten angemessene Massnahmen, die im Verhältnis stehen zu ihren administrativen Möglichkeiten und dem Risiko einer Zweckentfremdung, um die Wiederausfuhr der nach diesem System tatsächlich in ihr Hoheitsgebiet importierten Produkte zu verhindern. Hat ein anspruchsberechtigtes importierendes Mitglied, das ein Entwicklungsland oder ein am wenigsten entwickeltes Land ist, Schwierigkeiten bei der Umsetzung dieser Bestimmung, so bieten die Industrieland-Mitglieder auf Antrag und zu gegenseitig vereinbarten Modalitäten und Bedingungen eine technische und finanzielle Zusammenarbeit an, um die Umsetzung zu erleichtern.
 
@@ -6877,9 +7091,9 @@ Die Mitglieder kommen wie folgt überein:
 - Anhang 2: Vereinbarung über Regeln und Verfahren für die Streitbeilegung
 - C) Plurilaterale Handelsübereinkünfte
 - Anhang 4: Übereinkommen über den Handel mit Zivilluftfahrzeugen
-- Übereinkommen über das öffentliche Beschaffungswesen[^240]
-- Internationale Übereinkunft über Milcherzeugnisse[^241]
-- Internationale Übereinkunft über Rindfleisch[^242]
+- Übereinkommen über das öffentliche Beschaffungswesen[^263]
+- Internationale Übereinkunft über Milcherzeugnisse[^264]
+- Internationale Übereinkunft über Rindfleisch[^265]
 
 Die Anwendbarkeit dieser Vereinbarung auf Plurilaterale Handelsübereinkünfte unterliegt einem Beschluss der Vertragsparteien der jeweiligen Übereinkunft, der die Bedingungen für die Anwendung der Vereinbarung auf die jeweilige Übereinkunft festlegt, einschliesslich etwaiger dem DSB notifizierter besonderer oder zusätzlicher Regeln oder Verfahren zur Aufnahme in Anlage 2.
 
@@ -7013,19 +7227,19 @@ Anhang 4.a
 
 # Übereinkommen <br>über den Handel mit Zivilluftfahrzeugen
 
-Das Übereinkommen über den Handel mit Zivilluftfahrzeugen, abgeschlossen am 12. April 1979[^243] in Genf, wurde im Nachhinein geändert, berichtigt und verbessert.
+Das Übereinkommen über den Handel mit Zivilluftfahrzeugen, abgeschlossen am 12. April 1979[^266] in Genf, wurde im Nachhinein geändert, berichtigt und verbessert.
 
 Anhang 4.b
 
-# Übereinkommen <br>über das öffentliche Beschaffungswesen[^244]
+# Übereinkommen <br>über das öffentliche Beschaffungswesen[^267]
 
 Anhang 4.c
 
-# Internationale Übereinkunft <br>über Milcherzeugnisse[^245]
+# Internationale Übereinkunft <br>über Milcherzeugnisse[^268]
 
 Anhang 4.d
 
-# Internationale Übereinkunft <br>über Rindfleisch[^246]
+# Internationale Übereinkunft <br>über Rindfleisch[^269]
 
 Geltungsbereich am 2. Juli 2019
 
@@ -7224,14 +7438,14 @@ Geltungsbereich am 2. Juli 2019
 [^22]: SR 0.632.21
 [^23]: Im Auftrag der Zollunion zwischen der Schweiz und Liechtenstein.
 [^24]: SR 0.632.20, Anhang 1A.1
-[^25]: Die Liste LIX-Schweiz-Liechtenstein im Bereich Informations-Technologiegüter wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Die genannten Änderungen wurden im BBl 2017 1083 publiziert. Die Informationen sind als Separatdruck beim Bundesamt für Zoll und Grenzsicherheit, 3003 Bern erhältlich. (AS 2018 3387).
+[^25]: Die Liste LIX-Schweiz-Liechtenstein im Bereich Informations-Technologiegüter wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Die genannten Änderungen wurden im BBl 2017 1083 publiziert. Ein Separatdruck der Liste kann bei der Oberzolldirektion, Sektion Zolltarif, 3003 Bern bezogen oder eingesehen werden (AS 2018 3387).
 [^26]: Dieser Wert ist vom Sekretariat der Welthandelsorganisation zu berechnen und den Vertragsparteien auf Grundlage der neuesten verfügbaren Daten mitzuteilen.
 [^27]: SR 0.632.20 Anhang 1A.1
-[^28]: Die Liste LIX-Schweiz-Liechtenstein wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Die genannten Änderungen wurden in SR 0.632.290.17; AS 2021 247 publiziert. Die Informationen sind als Separatdruck beim Bundesamt für Zoll und Grenzsicherheit, 3003 Bern erhältlich.
-[^29]: Art. 1 Abs. 1 Bst. a des BB vom 19. März 2021 (AS 2026 622; BBl 2021 348)
+[^28]: Die Liste LIX-Schweiz-Liechtenstein wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Die genannten Änderungen wurden in SR 0.632.290.17; AS 2021 247 publiziert. Ein Separatdruck der Liste kann bei der Oberzolldirektion, Sektion Zolltarif, 3003 Bern, bezogen oder eingesehen werden.
+[^29]: BBl 2021 679
 [^30]: AS 2022 326
 [^31]: SR 0.632.21
-[^32]: Die Liste LIX-Schweiz-Liechtenstein wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Die Informationen sind als Separatdruck beim Bundesamt für Zoll und Grenzsicherheit, 3003 Bern erhältlich.
+[^32]: Die Liste LIX-Schweiz-Liechtenstein wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Ein Separatdruck der Liste kann bei der Oberzolldirektion, Sektion Zolltarif, 3003 Bern, bezogen oder eingesehen werden.
 [^33]: Die Liste LIX-Schweiz-Liechtenstein wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Ein Separatdruck der Liste kann bei der Oberzolldirektion, Sektion Zolltarif, 3003 Bern, bezogen oder eingesehen werden.
 [^34]: Diese Massnahmen schliessen mengenmässige Einfuhrbeschränkungen, bewegliche Einfuhrabschöpfungen, Mindesteinfuhrpreise, nichtautomatische Einfuhrlizenzerteilung, nichttarifäre Massnahmen staatlicher Handelsunternehmen, freiwillige Ausfuhrbeschränkungen und ähnliche Grenzmassnahmen ein, die keine Zölle im eigentlichen Sinne darstellen, auch wenn solche Massnahmen aufgrund von länderspezifischen Abweichungen von den Bestimmungen des GATT 1947 beibehalten werden, nicht dagegen Massnahmen, die aufgrund von Zahlungsbilanzbestimmungen und anderen allgemeinen, nicht landwirtschaftsspezifischen Bestimmungen des GATT 1994 oder der anderen Multilateralen Handelsübereinkünfte in Anhang 1A des WTO-Abkommens beibehalten werden.
 [^35]: Der Referenzpreis, der bei der Berufung auf diesen Buchstaben zugrunde gelegt wird, ist in der Regel der durchschnittliche cif-Wert je Einheit des betreffenden Erzeugnisses oder ein hinsichtlich Qualität und Verarbeitungsstufe des Erzeugnisses angemessener Preis. Er ist nach seiner ersten Anwendung zu veröffentlichen und insoweit zur Verfügung zu stellen, als dies erforderlich ist, damit andere Mitglieder den gegebenenfalls erhobenen Zusatzzoll beurteilen können.
@@ -7404,45 +7618,68 @@ Geltungsbereich am 2. Juli 2019
 [^202]: In den Fällen, in denen das Vorliegen einer ernsthaften Schädigung nachgewiesen werden muss.
 [^203]: Beim Verfahren der Informationssammlung durch das DSB wird die Notwendigkeit berücksichtigt, Informationen zu schützen, die ihrer Natur nach vertraulich sind oder die von einem an diesem Verfahren beteiligten Mitglied auf der Grundlage der Vertraulichkeit geliefert werden.
 [^204]: Die Aufnahme der Entwicklungsland-Mitglieder in die Liste von Buchstabe b beruht auf den jüngsten Angaben der Weltbank über das Pro-Kopf-BSP.
-[^205]: AS 2017 2103
-[^206]: Das Abkommen über Handelserleichterungen ist für die im Geltungsbereich aufgeführten Vertragsstaaten am 22. Februar 2017 in Kraft getreten.
-[^207]: Die endgültige Liste der Befreiungen von Artikel II (Meistbegünstigung) der Schweiz ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
-[^208]: Allein die Tatsache, dass für natürliche Personen bestimmter Mitglieder im Gegensatz zu natürlichen Personen anderer Mitglieder ein Visum gefordert wird, wird nicht als Zunichtemachung oder Schmälerung von Handelsvorteilen aufgrund einer spezifischen Verpflichtung betrachtet.
-[^209]: AS 1998 2047
-[^210]: Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse – Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
-[^211]: AS 1998 2045
-[^212]: Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse – Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
-[^213]: Diesem Absatz entsprechend muss jedes Mitglied durch alle erforderlichen Massnahmen sicherstellen, dass die Verpflichtungen aufgrund dieses Anhangs in bezug auf Anbieter öffentlicher Telekommunikationsnetze und -dienstleistungen eingehalten werden.
-[^214]: Es gilt als vereinbart, dass sich der Begriff «nichtdiskriminierend» auf Meistbegünstigung und Inländerbehandlung im Sinne dieses Abkommens bezieht und in der für diesen Sektor üblichen Auslegungsform verwendet wird als «Bedingungen, die nicht weniger günstig sind als diejenigen, die einem anderen Nutzer von gleichen öffentlichen Telekommunikationsnetzen oder -dienstleistungen unter gleichen Umständen eingeräumt werden».
-[^215]: AS 1998 2049
-[^216]: Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse – Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
-[^217]: «Staatsangehöriger» im Sinne dieser Abkommens ist im Fall eines eigenen Zollgebiets, das Mitglied der WTO ist, eine natürliche oder juristische Person, die ihren Wohnsitz oder eine tatsächliche und effektive gewerbliche oder geschäftliche Niederlassung in diesem Zollgebiet hat.
-[^218]: In diesem Abkommen bedeutet «Pariser Verbandsübereinkunft» die Pariser Verbandübereinkunft zum Schutz des gewerblichen Eigentums; «Pariser Verbandsübereinkunft (1967)» bedeutet die Stockholmer Fassung dieser Übereinkunft vom 14. Juli 1967 (SR 0.232.04). «Berner Übereinkunft» bedeutet die Berner Übereinkunft zum Schutz von Werken der Literatur und Kunst; «Berner Übereinkunft (1971)» bedeutet die Pariser Fassung dieser Übereinkunft vom 24. Juli 1971 (SR 0.231.15). «Rom-Abkommen» bedeutet das am 26. Oktober 1961 (SR 0.231.171) in Rom angenommene Internationale Abkommen über den Schutz der ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen. «Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen» (IPIC-Vertrag) bedeutet den am 26. Mai 1989 in Washington angenommenen Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen. «WTO-Abkommen» bedeutet das Abkommen zur Errichtung der Welthandelsorganisation.
-[^219]: Im Sinne der Artikel 3 und 4 schliesst «Schutz» die Angelegenheiten ein, welche die Verfügbarkeit, den Erwerb, den Umfang, die Aufrechterhaltung und die Durchsetzung der Rechte an geistigem Eigentum betreffen, sowie diejenigen Angelegenheiten, welche die Ausübung der in diesem Abkommen ausdrücklich behandelten Rechte an geistigem Eigentum betreffen.
-[^220]: Abweichend von Artikel 42 Satz 1 können die Mitglieder in bezug auf diese Verpflichtungen statt dessen die Durchsetzung durch Verwaltungsmassnahmen vorsehen.
-[^221]: Für die Zwecke dieses Artikels können die Mitglieder die Ausdrücke «erfinderische Tätigkeit» und «gewerblich anwendbar» als Synonyme der Ausdrücke «nicht naheliegend» beziehungsweise «nützlich» betrachten.
-[^222]: Dieses Recht unterliegt wie alle anderen nach diesem Abkommen gewährten Rechte in Bezug auf Benutzung, Verkauf, Einfuhr oder sonstiges Verbreiten von Waren den Bestimmungen von Artikel 6.
-[^223]: «Sonstige Benutzung» ist eine andere als die nach Artikel 30 erlaubte Benutzung.
-[^224]: Es herrscht Einigkeit darüber, dass diejenigen Mitglieder, deren System kein Hauptpatent kennt, vorsehen können, dass die Schutzdauer ab dem Tag der Anmeldung im Hauptpatentsystem gerechnet wird.
-[^225]: Der Begriff «Rechtsinhaber» in diesem Abschnitt ist gleichbedeutend mit dem Begriff «Inhaber des Rechts» im IPIC-Vertrag.
-[^226]: Im Sinne dieser Bestimmung wird unter «eine gegen die redliche Geschäftspraxis verstossende Weise» zumindest eine Verhaltensweise wie Vertragsverletzung, Verletzung der Geheimhaltungspflicht und Verleitung hierzu verstanden, die den Erwerb vertraulicher Informationen durch Dritte einschliesst, die wussten oder grob fahrlässig nicht wussten, dass eine solche Verhaltensweise beim Erwerb eine Rolle spielte.
-[^227]: In diesem Teil gelten als «Rechtsinhaber» auch Verbände und Vereinigungen, die rechtlich befugt sind, solche Rechte geltend zu machen.
-[^228]: Hat ein Mitglied die Überwachung des Verkehrs mit Waren über seine Grenze mit einem anderen Mitglied, mit dem es Teil einer Zollunion ist, im wesentlichen abgebaut, so braucht es die Bestimmungen dieses Abschnitts an der betreffenden Grenze nicht anzuwenden.
-[^229]: Es herrscht Einigkeit darüber, dass keine Verpflichtung besteht, diese Verfahren auf die Einfuhr von Waren, die in einem anderen Land vom Rechtsinhaber oder mit seiner Zustimmung in den Verkehr gebracht wurden, oder auf Transitwaren anzuwenden.
-[^230]: Im Sinne des Abkommens sind: a) «nachgeahmte Markenwaren» Waren einschliesslich ihrer Verpackung, die ohne Erlaubnis eine Marke tragen, die mit einer rechtsgültig für solche Waren eingetragenen Marke identisch ist oder die sich in ihren wesentlichen Merkmalen nicht von einer solchen Marke unterscheiden lässt, und die dadurch nach dem Recht des Einfuhrlands die Rechte des Inhabers der betreffenden Marke verletzen; b) «unerlaubt hergestellte urheberrechtlich geschützte Waren» Waren, die ohne Zustimmung des Rechtsinhabers oder der vom Rechtsinhaber im Herstellungsland ordnungsgemäss bevollmächtigten Person hergestellte Kopien sind, die unmittelbar oder mittelbar von einem Gegenstand gemacht wurden, dessen Kopieren nach dem Recht des Einfuhrlands die Verletzung eines Urheberrechts oder eines verwandten Schutzrechts darstellt.
-[^231]: Dieser Absatz hat keine Auswirkungen auf Abs. 1 Bst. b.
-[^232]: Es besteht Einvernehmen darüber, dass die Notifikation nicht von einem WTO-Gremium genehmigt werden muss, damit das System genutzt werden darf.
-[^233]: Australien, Kanada, die Europäischen Gemeinschaften mit, im Sinne von Art. 31bis und dieses Anhangs, ihren Mitgliedstaaten, Island, Japan, Norwegen, Neuseeland, die USA und die Schweiz.
-[^234]: Gemeinsame Notifikationen mit den Angaben nach diesem Unterabsatz können von den regionalen Organisationen nach Art. 31bis Abs. 3 im Namen der anspruchsberechtigten importierenden Mitglieder, die von diesem System Gebrauch machen und diesen Organisationen angehören, unterbreitet werden, sofern diese Parteien dem zugestimmt haben.
-[^235]: Die Notifikation wird vom WTO-Sekretariat auf einer eigens für dieses System eingerichteten Webseite veröffentlicht.
-[^236]: Dieser Unterabsatz hat keine Auswirkungen auf Art. 66 Abs. 1.
-[^237]: Der Lizenznehmer kann zu diesem Zweck seine eigene Website oder, mit Unterstützung des WTO-Sekretariats, die Website der WTO zu diesem System benutzen.
-[^238]: Es besteht Einvernehmen darüber, dass die Notifikation nicht von einem WTO-Gremium genehmigt werden muss, damit das System genutzt werden darf.
-[^239]: Die Notifikation wird vom WTO-Sekretariat auf einer eigens für dieses System eingerichteten Webseite veröffentlicht.
-[^240]: SR 0.632.231.422
-[^241]: [AS 1995 2555, 1998 2698]
-[^242]: [AS 1995 2597, 1998 2699]
-[^243]: SR 0.632.231.8
-[^244]: SR 0.632.231.422
-[^245]: [AS 1995 2555. AS 1998 2698]
-[^246]: [AS 1995 2597. AS 1998 2699]
+[^205]: Zur Klarstellung sei angemerkt, dass Aquakultur und Binnenfischerei nicht in den Geltungsbereich dieses Übereinkommens fallen.
+[^206]: Zur Klarstellung sei angemerkt, dass Zahlungen zwischen Regierungen im Rahmen von Fischereiabkommen nicht als Subventionen im Sinne dieses Übereinkommens gelten.
+[^207]: Zur Klarstellung sei angemerkt, dass im Sinne dieses Übereinkommens eine Subvention dem gewährenden Mitglied zuzurechnen ist, unabhängig von der Flagge oder dem Zertifikat beteiligter Fischereifahrzeuge oder der Staatsangehörigkeit des Empfängers.
+[^208]: «Illegale, ungemeldete und unregulierte Fischerei» (nachfolgend als «IUU-Fischerei» bezeichnet) bezieht sich auf Tätigkeiten gemäss Absatz 3 des von der Ernährungs- und Landwirtschaftsorganisation der VN (FAO) im Jahr 2001 angenommenen Internationalen Aktionsplans zur Bekämpfung der illegalen, ungemeldeten und unregulierten Fischerei.
+[^209]: Für die Zwecke des Artikels 3 bezeichnet der Begriff «Betreiber» den Betreiber im Sinne von Artikel 2 Buchstabe e zum Zeitpunkt eines Verstosses in Form von IUU‑Fischerei. Zur Klarstellung sei angemerkt, dass das Verbot der Gewährung oder Aufrechterhaltung von Subventionen für Betreiber, die IUU-Fischerei betreiben, für Subventionen gilt, die für Fischerei und fischereibezogene Tätigkeiten auf See gewährt werden.
+[^210]: Dieser Artikel ist nicht dahin gehend auszulegen, dass Mitglieder verpflichtet sind, Untersuchungen zu IUU-Fischerei einzuleiten oder eine Feststellung über IUU-Fischerei zu treffen.
+[^211]: Dieser Artikel ist nicht dahin gehend auszulegen, dass die Zuständigkeit der aufgeführten Einrichtungen im Rahmen der einschlägigen internationalen Instrumente beeinträchtigt wird oder den aufgeführten Einrichtungen neue Rechte bei der Feststellung von IUU‑Fischerei gewährt werden.
+[^212]: Dieser Artikel ist nicht dahin gehend auszulegen, dass er die Gültigkeit oder Durchsetzbarkeit einer Bestimmung zur IUU-Fischerei verzögert oder beeinträchtigt.
+[^213]: Dies kann beispielsweise eine Gelegenheit zum Dialog oder zum schriftlichen Informationsaustausch auf Ersuchen des Flaggenstaats oder des subventionierenden Mitglieds umfassen.
+[^214]: Die Beendigung der Sanktionen erfolgt nach Massgabe der Rechtsvorschriften oder Verfahren der Behörde, die die in Artikel 3.2 genannte Feststellung getroffen hat.
+[^215]: Für die Zwecke dieses Absatzes ist ein biologisch nachhaltiges Niveau das Niveau, das von einem Küstenstaat-Mitglied, unter dessen Gerichtsbarkeit das Gebiet, in dem die Fischerei oder die fischereibezogene Tätigkeit stattfindet, fällt, – unter Verwendung von Referenzwerten wie dem höchstmöglichen Dauerertrag (MSY) oder anderen Referenzpunkten, die den für die Fischerei verfügbaren Daten entsprechen – oder von einer einschlägigen RFO/Übereinkunft in Gebieten und für Arten, die in ihre Zuständigkeit fallen, ermittelt wird.
+[^216]: Für die Zwecke des Artikels 8.1 stellen die Mitglieder diese Informationen zusätzlich zu allen Informationen bereit, die nach Artikel 25 des SCM-Übereinkommens erforderlich sind und die in einem vom SCM-Ausschuss verwendeten Fragebogen, z. B. G/SCM/6/Rev.1, vorgesehen sind.
+[^217]: Für LDC-Mitglieder und Entwicklungsland-Mitglieder, deren jährlicher Anteil an den weltweiten Erzeugnissen aus der Seefischerei gemäss den jüngsten vom WTO-Sekretariat veröffentlichten FAO-Daten 0,8 % nicht übersteigt, kann die Notifikation der zusätzlichen Informationen nach diesem Unterabsatz alle vier Jahre erfolgen.
+[^218]: Der Begriff «gemeinsam bewirtschaftete Bestände» bezieht sich auf Bestände, die innerhalb der AWZs von zwei oder mehr Küstenstaat-Mitgliedern oder sowohl innerhalb der AWZ als auch in einem seewärts an sie angrenzenden Gebiet vorkommen.
+[^219]: Für Mehrartenfischereien kann ein Mitglied stattdessen andere relevante und verfügbare Fangdaten vorlegen.
+[^220]: Dieser Verpflichtung kann nachgekommen werden, indem ein aktueller elektronischer Link zu der Website des notifizierenden Mitglieds oder einer anderen geeigneten offiziellen Website, auf der diese Informationen aufgeführt sind, bereitgestellt wird.
+[^221]: SR 0.632.20 Anhang 1A.1
+[^222]: SR 0.632.20 Anhang 1A.1
+[^223]: Artikel XXIII Absatz 1 Buchstaben b und c des GATT 1994 und Artikel 26 der Vereinbarung über Streitbeilegung finden keine Anwendung auf die Streitbeilegung im Rahmen dieses Übereinkommens.
+[^224]: Für die Zwecke dieses Artikels bezieht sich der Begriff «verbotene Subvention» in Artikel 4 des SCM-Übereinkommens auf Subventionen, die den Verboten nach Artikel 3, 4 oder 5 dieses Übereinkommens unterliegen.
+[^225]: Zur Klarstellung: Diese Bestimmung gilt nicht für Wirtschafts- und Finanzkrisen.
+[^226]: Diese Beschränkung gilt auch für einen nach Artikel 25 der Streitbeilegungsvereinbarung eingesetzten Schiedsrichter.
+[^227]: Einschliesslich der Vorschriften und Verfahren von RFOs/Übereinkünften.
+[^228]: AS 2017 2103
+[^229]: Das Abkommen über Handelserleichterungen ist für die im Geltungsbereich aufgeführten Vertragsstaaten am 22. Februar 2017 in Kraft getreten.
+[^230]: Die endgültige Liste der Befreiungen von Artikel II (Meistbegünstigung) der Schweiz ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
+[^231]: Allein die Tatsache, dass für natürliche Personen bestimmter Mitglieder im Gegensatz zu natürlichen Personen anderer Mitglieder ein Visum gefordert wird, wird nicht als Zunichtemachung oder Schmälerung von Handelsvorteilen aufgrund einer spezifischen Verpflichtung betrachtet.
+[^232]: AS 1998 2047
+[^233]: Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse – Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
+[^234]: AS 1998 2045
+[^235]: Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse – Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
+[^236]: Diesem Absatz entsprechend muss jedes Mitglied durch alle erforderlichen Massnahmen sicherstellen, dass die Verpflichtungen aufgrund dieses Anhangs in bezug auf Anbieter öffentlicher Telekommunikationsnetze und -dienstleistungen eingehalten werden.
+[^237]: Es gilt als vereinbart, dass sich der Begriff «nichtdiskriminierend» auf Meistbegünstigung und Inländerbehandlung im Sinne dieses Abkommens bezieht und in der für diesen Sektor üblichen Auslegungsform verwendet wird als «Bedingungen, die nicht weniger günstig sind als diejenigen, die einem anderen Nutzer von gleichen öffentlichen Telekommunikationsnetzen oder -dienstleistungen unter gleichen Umständen eingeräumt werden».
+[^238]: AS 1998 2049
+[^239]: Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse – Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
+[^240]: «Staatsangehöriger» im Sinne dieser Abkommens ist im Fall eines eigenen Zollgebiets, das Mitglied der WTO ist, eine natürliche oder juristische Person, die ihren Wohnsitz oder eine tatsächliche und effektive gewerbliche oder geschäftliche Niederlassung in diesem Zollgebiet hat.
+[^241]: In diesem Abkommen bedeutet «Pariser Verbandsübereinkunft» die Pariser Verbandübereinkunft zum Schutz des gewerblichen Eigentums; «Pariser Verbandsübereinkunft (1967)» bedeutet die Stockholmer Fassung dieser Übereinkunft vom 14. Juli 1967 (SR 0.232.04). «Berner Übereinkunft» bedeutet die Berner Übereinkunft zum Schutz von Werken der Literatur und Kunst; «Berner Übereinkunft (1971)» bedeutet die Pariser Fassung dieser Übereinkunft vom 24. Juli 1971 (SR 0.231.15). «Rom-Abkommen» bedeutet das am 26. Oktober 1961 (SR 0.231.171) in Rom angenommene Internationale Abkommen über den Schutz der ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen. «Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen» (IPIC-Vertrag) bedeutet den am 26. Mai 1989 in Washington angenommenen Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen. «WTO-Abkommen» bedeutet das Abkommen zur Errichtung der Welthandelsorganisation.
+[^242]: Im Sinne der Artikel 3 und 4 schliesst «Schutz» die Angelegenheiten ein, welche die Verfügbarkeit, den Erwerb, den Umfang, die Aufrechterhaltung und die Durchsetzung der Rechte an geistigem Eigentum betreffen, sowie diejenigen Angelegenheiten, welche die Ausübung der in diesem Abkommen ausdrücklich behandelten Rechte an geistigem Eigentum betreffen.
+[^243]: Abweichend von Artikel 42 Satz 1 können die Mitglieder in bezug auf diese Verpflichtungen statt dessen die Durchsetzung durch Verwaltungsmassnahmen vorsehen.
+[^244]: Für die Zwecke dieses Artikels können die Mitglieder die Ausdrücke «erfinderische Tätigkeit» und «gewerblich anwendbar» als Synonyme der Ausdrücke «nicht naheliegend» beziehungsweise «nützlich» betrachten.
+[^245]: Dieses Recht unterliegt wie alle anderen nach diesem Abkommen gewährten Rechte in Bezug auf Benutzung, Verkauf, Einfuhr oder sonstiges Verbreiten von Waren den Bestimmungen von Artikel 6.
+[^246]: «Sonstige Benutzung» ist eine andere als die nach Artikel 30 erlaubte Benutzung.
+[^247]: Es herrscht Einigkeit darüber, dass diejenigen Mitglieder, deren System kein Hauptpatent kennt, vorsehen können, dass die Schutzdauer ab dem Tag der Anmeldung im Hauptpatentsystem gerechnet wird.
+[^248]: Der Begriff «Rechtsinhaber» in diesem Abschnitt ist gleichbedeutend mit dem Begriff «Inhaber des Rechts» im IPIC-Vertrag.
+[^249]: Im Sinne dieser Bestimmung wird unter «eine gegen die redliche Geschäftspraxis verstossende Weise» zumindest eine Verhaltensweise wie Vertragsverletzung, Verletzung der Geheimhaltungspflicht und Verleitung hierzu verstanden, die den Erwerb vertraulicher Informationen durch Dritte einschliesst, die wussten oder grob fahrlässig nicht wussten, dass eine solche Verhaltensweise beim Erwerb eine Rolle spielte.
+[^250]: In diesem Teil gelten als «Rechtsinhaber» auch Verbände und Vereinigungen, die rechtlich befugt sind, solche Rechte geltend zu machen.
+[^251]: Hat ein Mitglied die Überwachung des Verkehrs mit Waren über seine Grenze mit einem anderen Mitglied, mit dem es Teil einer Zollunion ist, im wesentlichen abgebaut, so braucht es die Bestimmungen dieses Abschnitts an der betreffenden Grenze nicht anzuwenden.
+[^252]: Es herrscht Einigkeit darüber, dass keine Verpflichtung besteht, diese Verfahren auf die Einfuhr von Waren, die in einem anderen Land vom Rechtsinhaber oder mit seiner Zustimmung in den Verkehr gebracht wurden, oder auf Transitwaren anzuwenden.
+[^253]: Im Sinne des Abkommens sind: a) «nachgeahmte Markenwaren» Waren einschliesslich ihrer Verpackung, die ohne Erlaubnis eine Marke tragen, die mit einer rechtsgültig für solche Waren eingetragenen Marke identisch ist oder die sich in ihren wesentlichen Merkmalen nicht von einer solchen Marke unterscheiden lässt, und die dadurch nach dem Recht des Einfuhrlands die Rechte des Inhabers der betreffenden Marke verletzen; b) «unerlaubt hergestellte urheberrechtlich geschützte Waren» Waren, die ohne Zustimmung des Rechtsinhabers oder der vom Rechtsinhaber im Herstellungsland ordnungsgemäss bevollmächtigten Person hergestellte Kopien sind, die unmittelbar oder mittelbar von einem Gegenstand gemacht wurden, dessen Kopieren nach dem Recht des Einfuhrlands die Verletzung eines Urheberrechts oder eines verwandten Schutzrechts darstellt.
+[^254]: Dieser Absatz hat keine Auswirkungen auf Abs. 1 Bst. b.
+[^255]: Es besteht Einvernehmen darüber, dass die Notifikation nicht von einem WTO-Gremium genehmigt werden muss, damit das System genutzt werden darf.
+[^256]: Australien, Kanada, die Europäischen Gemeinschaften mit, im Sinne von Art. 31bis und dieses Anhangs, ihren Mitgliedstaaten, Island, Japan, Norwegen, Neuseeland, die USA und die Schweiz.
+[^257]: Gemeinsame Notifikationen mit den Angaben nach diesem Unterabsatz können von den regionalen Organisationen nach Art. 31bis Abs. 3 im Namen der anspruchsberechtigten importierenden Mitglieder, die von diesem System Gebrauch machen und diesen Organisationen angehören, unterbreitet werden, sofern diese Parteien dem zugestimmt haben.
+[^258]: Die Notifikation wird vom WTO-Sekretariat auf einer eigens für dieses System eingerichteten Webseite veröffentlicht.
+[^259]: Dieser Unterabsatz hat keine Auswirkungen auf Art. 66 Abs. 1.
+[^260]: Der Lizenznehmer kann zu diesem Zweck seine eigene Website oder, mit Unterstützung des WTO-Sekretariats, die Website der WTO zu diesem System benutzen.
+[^261]: Es besteht Einvernehmen darüber, dass die Notifikation nicht von einem WTO-Gremium genehmigt werden muss, damit das System genutzt werden darf.
+[^262]: Die Notifikation wird vom WTO-Sekretariat auf einer eigens für dieses System eingerichteten Webseite veröffentlicht.
+[^263]: SR 0.632.231.422
+[^264]: [AS 1995 2555, 1998 2698]
+[^265]: [AS 1995 2597, 1998 2699]
+[^266]: SR 0.632.231.8
+[^267]: SR 0.632.231.422
+[^268]: [AS 1995 2555. AS 1998 2698]
+[^269]: [AS 1995 2597. AS 1998 2699]
