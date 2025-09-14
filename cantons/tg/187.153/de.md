@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.153"
 title: "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.153/versions/2935/show_as_json"
+version: "2025-09-15"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.153/versions/2937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18487"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht
 
-vom 20.08.2003 (Stand 01.01.2018)
+vom 20.08.2003 (Stand 15.09.2025)
 
 Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau[^1].
 
@@ -51,7 +51,7 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 
 <sup>2</sup> Der Kirchenrat kann bei erfolgtem Wegzug in begründeten Ausnahmefällen auf Antrag der Kirchenvorsteherschaft beziehungsweise der Aufsichtskommission eine weitere Amtstätigkeit bis zum Ablauf der ordentlichen vierjährigen Amtsdauer bewilligen.
 
-<sup>3</sup> Abgeordnete der Synode, die in eine andere Kirchgemeinde des Kantons wegziehen, verbleiben bis zum Ende der Amtsdauer im Amt.
+<sup>3</sup> … \*
 
 ###### § 5 Volksabstimmungen
 
@@ -326,6 +326,7 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 | § 2 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
 | § 2 Abs. 2 | 16.08.2017 | 01.01.2018 | geändert | 37/2017 |
 | § 2 Abs. 3 | 16.08.2017 | 01.01.2018 | aufgehoben | 37/2017 |
+| § 4 Abs. 3 | 14.08.2025 | 15.09.2025 | aufgehoben | 37/2025 |
 | § 8 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
 | § 9 Abs. 2 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
 | § 10 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
