@@ -4,8 +4,8 @@ sr: "946.231.158.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/470"
 title: "Verordnung vom 24. Juni 2020 über Massnahmen gegenüber Nicaragua"
 lang: "de"
-version: "2024-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20241023/de/xml/fedlex-data-admin-ch-eli-cc-2020-470-20241023-de-xml-2.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20250915/de/xml/fedlex-data-admin-ch-eli-cc-2020-470-20250915-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Nicaragua
 
-vom 24. Juni 2020 (Stand am 23. Oktober 2024)
+vom 24. Juni 2020 (Stand am 15. September 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -48,17 +48,45 @@ Gesperrt sind Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder u
 
 <sup>3</sup>
 
-Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder das Zurverfügungstellen von Geldern oder wirtschaftlichen Ressourcen erforderlich ist zur Durchführung humanitärer Aktivitäten oder für andere Tätigkeiten zur Deckung menschlicher Grundbedürfnisse durch:
+
+- a. die Vereinten Nationen, einschliesslich ihrer Programme, Fonds und sonstiger Einrichtungen und Stellen, sowie ihre Sonderorganisationen und verwandte Organisationen;
+- b. internationale Organisationen;
+- c. humanitäre Organisationen mit Beobachterstatus in der Generalversammlung der Vereinten Nationen und Mitglieder dieser Organisationen;
+- d. bilateral oder multilateral finanzierte nichtstaatliche Organisationen, die sich an den Plänen der Vereinten Nationen für humanitäre Hilfe, an den Plänen für Flüchtlingshilfemassnahmen, an anderen Appellen der Vereinten Nationen oder an vom Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten (OCHA) koordinierten humanitären Strukturen beteiligen;
+- e. öffentliche Stellen oder Unternehmen und Organisationen, die für die Durch-führung humanitärer Aktivitäten Beiträge des Bundes erhalten und nicht unter die Buchstaben a–d fallen;
+- f. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a−e genannten Organisationen, soweit sie in dieser Eigenschaft handeln.[^3]
+
+<sup>4</sup>
+
+Sofern die gutgeschriebenen Beträge ebenfalls gesperrt werden, gilt das Verbot nach Absatz 2 nicht für die Gutschrift auf gesperrte Konten von:
+
+- a. Zinsen und sonstigen Erträgen dieser Konten;
+- b. Zahlungen aufgrund von bestehenden Verträgen;
+- c. Zahlungen aufgrund von schiedsgerichtlichen Entscheidungen oder von in der Schweiz, dem Europäischen Wirtschaftsraum oder dem Vereinigten Königreich ergangenen oder darin vollstreckbaren gerichtlichen oder behördlichen Entscheidungen.[^4]
+
+<sup>5</sup> Gelder, die von Dritten an natürliche Personen, Unternehmen oder Organisationen nach Absatz 1 überwiesen werden, dürfen gesperrten Konten gutgeschrieben werden, sofern die auf diesen Konten gutgeschriebenen Beträge ebenfalls gesperrt werden.[^5]
+
+<sup>6</sup>
+
+Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte und die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+
+- a. Erfüllung bestehender Verträge;
+- b.
+  Erfüllung von Forderungen, die Gegenstand sind:
+  - 1. einer bestehenden Entscheidung eines Schiedsgerichts, oder
+  - 2. einer Entscheidung einer Verwaltungsstelle oder eines Gerichts, die in der Schweiz, in einem Mitgliedstaat des Europäischen Wirtschaftsraums oder im Vereinigten Königreich ergangen oder vollstreckbar ist.[^6]
+
+<sup>7</sup>
+
+Es kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen oder das Zurverfügungstellen bestimmter Gelder oder wirtschaftlicher Ressourcen an eine natürliche Person, ein Unternehmen oder eine Organisation nach Absatz 1 ausnahmsweise bewilligen zur:
 
 - a. Vermeidung von Härtefällen;
-- b. Erfüllung bestehender Verträge;
-- c. Erfüllung von Forderungen, die Gegenstand einer bestehenden gerichtlichen, administrativen oder schiedsgerichtlichen Massnahme oder Entscheidung sind;
-- d. Erfüllung amtlicher Zwecke von diplomatischen oder konsularischen Missionen; oder
-- e. Wahrung schweizerischer Interessen.
+- b. Durchführung humanitärer Aktivitäten oder anderer Tätigkeiten, sofern die Aktivitäten oder Tätigkeiten zur Deckung menschlicher Grundbedürfnisse erforderlich sind;
+- c. Wahrung schweizerischer Interessen;
+- d. Erfüllung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen.[^7]
 
-<sup>4</sup> Es kann Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen für Finanztransaktionen, die für humanitäre Zwecke wie die Durchführung oder Erleichterung von Hilfeleistungen, einschliesslich medizinischer Versorgung, Nahrungsmittellieferungen oder des Transports humanitärer Helferinnen und Helfer und damit verbundener Hilfe, oder für Evakuierungen aus Nicaragua notwendig sind.
-
-<sup>5</sup> Es erteilt Bewilligungen nach den Absätzen 3 und 4 nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements.
+<sup>8</sup> Es bewilligt Ausnahmen nach den Absätzen 6 und 7 nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements.[^8]
 
 ###### Art. 3 Ein- und Durchreiseverbot
 
@@ -74,10 +102,14 @@ Das Staatssekretariat für Migration (SEM) kann Ausnahmen gewähren:
 
 ###### Art. 4 Verbot der Erfüllung bestimmter Forderungen
 
+<sup>1</sup>
+
 Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung direkt oder indirekt verhindert oder beeinträchtigt wurde; dieses Verbot gilt für Forderungen:
 
 - a. von im Anhang aufgeführten natürlichen Personen, Unternehmen und Organisationen;
 - b. von natürlichen Personen, Unternehmen und Organisationen, die im Auftrag von unter Buchstabe a erwähnten Personen, Unternehmen oder Organisationen handeln.
+
+<sup>2</sup> In Verfahren zur Durchsetzung einer Forderung trägt die natürliche Person, das Unternehmen oder die Organisation, die den Anspruch geltend macht, die Beweislast dafür, dass die Erfüllung des Anspruchs nicht nach Absatz 1 verboten ist.[^9]
 
 # 3. Abschnitt: Vollzug und Strafbestimmungen
 
@@ -91,11 +123,15 @@ Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein G
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen wie die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
-###### Art. 6 Meldepflichten
+###### Art. 6[^10] Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+<sup>1</sup> Personen und Organisationen, die Gelder halten oder verwalten oder von Geldern oder wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 
-<sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+<sup>2</sup> Finanzinstitute, die dem SECO gemäss Absatz 1 von ihnen gehaltene oder verwaltete Gelder gemeldet haben, müssen dem SECO jährlich bis zum 15. Februar die Beträge per 31. Dezember des Vorjahres übermitteln.
+
+<sup>3</sup> Gutschriften nach Artikel 2 Absatz 5 müssen dem SECO unverzüglich gemeldet werden.
+
+<sup>4</sup> Die Meldungen müssen die Namen der Begünstigten, Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen sowie bei Gutschriften die Namen der Aussteller enthalten.
 
 ###### Art. 7 Strafbestimmungen
 
@@ -119,8 +155,16 @@ Anhang
 
 (Art. 2 Abs. 1 Bst. a, 3 Abs. 1, 4 Bst. a und 8)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^3]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^11]
 
 [^1]: SR 946.231
 [^2]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
-[^3]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/589 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^3]: Fassung gemäss Ziff. I 11 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^4]: Fassung gemäss Ziff. I 11 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^5]: Fassung gemäss Ziff. I 11 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^6]: Eingefügt durch Ziff. I 11 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^7]: Eingefügt durch Ziff. I 11 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^8]: Eingefügt durch Ziff. I 11 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^9]: Eingefügt durch Ziff. I 11 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^10]: Fassung gemäss Ziff. I 11 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^11]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/589 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
