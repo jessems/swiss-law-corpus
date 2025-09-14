@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Verordnung des EDI vom 23. November 2005 über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel (Verordnung über Gegenstände für den Humankontakt, HKV)"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2005-811-20240201-de-xml-2.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20250915/de/xml/fedlex-data-admin-ch-eli-cc-2005-811-20250915-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI<br>über Gegenstände für den Schleimhaut-, <br>Haut- und Ha
 
 (Verordnung über Gegenstände für den Humankontakt)<sup>[^1]</sup>
 
-vom 23. November 2005 (Stand am 1. Februar 2024)
+vom 23. November 2005 (Stand am 15. September 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -412,12 +412,12 @@ Anhang 2
 
 | Bezeichnung des Stoffs | CAS-Nummer | Konzentrationsgrenzwert (mg/kg) |
 |---|---|---|
-| Phenoxyethanol | 4129-84-4 | 1000 |
-| Benzoesäure | 1694-09-3 | 1000 |
-| Isopropylalkohol | 587-98-4 | 5000 |
-| C.I. 51319 | 569-61-9 | 1000 |
-| C.I. 73900 | 8004-87-3 | 1000 |
-| C.I. 73915 | 81-88-9 | 1000 |
+| Phenoxyethanol | 122-99-6 | 1000 |
+| Benzoesäure | 65-85-0 | 1000 |
+| Isopropylalkohol | 67-63-0 | 5000 |
+| C.I. 51319 | 6358-30-1 | 1000 |
+| C.I. 73900 | 1047-16-1 | 1000 |
+| C.I. 73915 | 980-26-7 | 1000 |
 
 Anhang 2a
 
@@ -615,17 +615,17 @@ Anhang 9
 [^77]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3405).
 [^78]: Verordnung (EU) 2018/1513 der Kommission vom 10. Oktober 2018 zur Änderung des Anhangs XVII der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) hinsichtlich bestimmter als karzinogen, keimzellmutagen oder reproduktionstoxisch (CMR) eingestufter Stoffe der Kategorie 1A oder 1B; ABl. L 256 vom 12.10.2018, S. 1.
 [^79]: Eingefügt durch Anhang Ziff. 4 der V vom 29. Sept. 2023 (AS 2023 576). Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 837).
-[^80]: [AS 1995 3424, 2005 3389 Ziff. II 3]
+[^80]: [AS 1995 3424; 2005 3389 Ziff. II 3]
 [^81]: AS 2006 5121
 [^82]: AS 2008 1161
 [^83]: AS 2010 4763
 [^84]: AS 2012 401
 [^85]: AS 2013 5301
 [^86]: AS 2017 1619
-[^87]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^88]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^89]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^90]: Die Normen können kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^91]: Die Normen können kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^92]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^93]: Die Normen können kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^87]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^88]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^89]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^90]: Die Normen können kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^91]: Die Normen können kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^92]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^93]: Die Normen können kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
