@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/335"
 title: "Ordinanza del 28 giugno 2023 che istituisce provvedimenti concernenti la Moldova"
 lang: "it"
-version: "2025-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20250812/it/xml/fedlex-data-admin-ch-eli-cc-2023-335-20250812-it-xml.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2023-335-20250915-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti concernenti la Moldova
 
-del 28 giugno 2023 (Stato 12 agosto 2025)
+del 28 giugno 2023 (Stato 15 settembre 2025)
 
 Il Consiglio federale,
 
@@ -49,17 +49,34 @@ Sono bloccati gli averi e le risorse economiche di proprietà o sotto il control
 
 <sup>4</sup>
 
-La Segreteria di Stato dell’economia (SECO) può, in via eccezionale, autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche bloccate per:
+A condizione che anche gli importi accreditati siano bloccati, il divieto di cui al capoverso 2 non si applica all’accredito su conti bloccati di:
+
+- a. interessi e altri redditi di tali conti;
+- b. pagamenti effettuati in base a contratti esistenti;
+- c. pagamenti effettuati in base a decisioni arbitrali oppure a decisioni giudiziarie o amministrative emanate o eseguibili in Svizzera, nello Spazio economico europeo o nel Regno Unito.[^2]
+
+<sup>5</sup> Gli averi trasferiti da terzi a persone fisiche, imprese o organizzazioni di cui al capoverso 1 possono essere accreditati su conti bloccati a condizione che anche gli importi accreditati su questi conti siano bloccati.[^3]
+
+<sup>6</sup>
+
+La Segreteria di Stato dell’economia (SECO) può, in via eccezionale, autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione delle risorse economiche bloccate per:
+
+- a. tutelare interessi svizzeri;
+- b.
+  soddisfare crediti in applicazione di:
+  - 1. una decisione esistente di un tribunale arbitrale, oppure
+  - 2. una decisione di un’autorità amministrativa o giudiziaria emanata o eseguibile in Svizzera, in uno Stato membro dello Spazio economico europeo o nel Regno Unito.[^4]
+
+<sup>7</sup>
+
+In via eccezionale può autorizzare la liberazione di determinati averi o risorse economiche bloccati oppure la messa a disposizione di determinati averi o risorse economiche alle persone fisiche, imprese o organizzazioni di cui al capoverso 1 per:
 
 - a. prevenire casi di rigore;
-- b. rispettare contratti esistenti;
-- c. rispettare crediti oggetto di una misura o di una sentenza giudiziaria, amministrativa o arbitrale;
-- d. svolgere attività ufficiali delle rappresentanze diplomatiche o consolari oppure di organizzazioni internazionali che godono di immunità conformemente al diritto internazionale;
-- e. tutelare interessi svizzeri.
+- b. svolgere attività umanitarie o altre attività volte a soddisfare bisogni umani fondamentali;
+- c. tutelare interessi svizzeri;
+- d. svolgere attività ufficiali delle rappresentanze diplomatiche o consolari oppure di organizzazioni internazionali che godono di immunità conformemente al diritto internazionale.[^5]
 
-<sup>5</sup> Può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2 per le transazioni finanziarie necessarie allo svolgimento di attività umanitarie in Moldova.
-
-<sup>6</sup> D’intesa con i servizi competenti del Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze, autorizza deroghe ai divieti di cui ai capoversi 4 e 5.
+<sup>8</sup> Autorizza le deroghe di cui ai capoversi 6 e 7 d’intesa con i servizi competenti del Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.[^6]
 
 ###### Art. 3 Divieto di entrata e di transito
 
@@ -75,10 +92,14 @@ La Segreteria di Stato della migrazione (SEM) può concedere deroghe:
 
 ###### Art. 4 Divieto di soddisfare determinati crediti
 
+<sup>1</sup>
+
 È vietato soddisfare crediti se sono riconducibili a un contratto o a un’attività la cui esecuzione è stata impedita o pregiudicata direttamente o indirettamente da misure previste dalla presente ordinanza; questo divieto si applica ai crediti:
 
 - a. delle persone fisiche, imprese e organizzazioni menzionate nell’allegato; oppure
 - b. delle persone fisiche, imprese e organizzazioni che agiscono per conto di persone, imprese e organizzazioni di cui alla lettera a.
+
+<sup>2</sup> Nelle procedure volte a far valere un credito, incombe alla persona fisica, all’impresa o all’organizzazione che fa valere la pretesa provare che il soddisfacimento della pretesa non è vietato secondo il capoverso 1.[^7]
 
 # Sezione 3: Esecuzione e disposizioni penali
 
@@ -92,11 +113,15 @@ La Segreteria di Stato della migrazione (SEM) può concedere deroghe:
 
 <sup>4</sup> Su indicazione della SECO, le autorità competenti adottano le misure necessarie al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
-###### Art. 6 Dichiarazioni obbligatorie
+###### Art. 6[^8] Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 sono tenute a dichiararlo senza indugio alla SECO.
+<sup>1</sup> Le persone e le organizzazioni che detengono o amministrano averi oppure sono a conoscenza di averi o risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 devono dichiararlo senza indugio alla SECO.
 
-<sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
+<sup>2</sup> Gli istituti finanziari che, conformemente al capoverso 1, hanno dichiarato alla SECO averi da essi detenuti o amministrati, devono comunicare alla SECO entro il 15 febbraio di ogni anno gli importi registrati al 31 dicembre dell’anno precedente.
+
+<sup>3</sup> Gli accrediti di cui all’articolo 2 capoverso 5 devono essere dichiarati senza indugio alla SECO.
+
+<sup>4</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati nonché, per gli accrediti, i nomi degli ordinanti.
 
 ###### Art. 7 Disposizioni penali
 
@@ -120,7 +145,14 @@ Allegato
 
 (art. 2 cpv. 1 lett. a e 3 cpv. 1, 4 lett. a e 8)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito e imprese e organizzazioni soggette alle sanzioni finanziarie[^2]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito e imprese e organizzazioni soggette alle sanzioni finanziarie[^9]
 
 [^1]: RS 946.231
-[^2]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/496 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^2]: Nuovo testo giusta la cifra I n. 9 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^3]: Nuovo testo giusta la cifra I n. 9 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^4]: Nuovo testo giusta la cifra I n. 9 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^5]: Introdotto dalla cifra I n. 9 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^6]: Introdotto dalla cifra I n. 9 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^7]: Introdotto dalla cifra I n. 9 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^8]: Nuovo testo giusta la cifra I n. 9 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^9]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/496 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
