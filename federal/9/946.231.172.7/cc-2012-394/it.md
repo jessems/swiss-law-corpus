@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2025-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20250620/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20250620-it-xml.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20250915-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Siria
 
-dell’8 giugno 2012 (Stato 20 giugno 2025)
+dell’8 giugno 2012 (Stato 15 settembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -137,7 +137,7 @@ Il divieto di cui al capoverso 2 non si applica quando il trasferimento di averi
 - a. svolgere attività umanitarie o di sostegno alla popolazione civile in Siria per il tramite di servizi pubblici o imprese e organizzazioni che ricevono contributi federali per svolgere attività umanitarie o di sostegno alla popolazione civile; oppure
 - b. svolgere attività ufficiali delle rappresentanze diplomatiche o consolari della Svizzera e adempiere missioni ufficiali della Confederazione.[^17]
 
-<sup>2ter</sup> La SECO può autorizzare deroghe ai divieti di cui al capoverso 2 per permettere lo svolgimento di attività umanitarie o di sostegno alla popolazione civile in Siria.[^18]
+<sup>2ter</sup> ...[^18]
 
 <sup>2quater</sup>
 
@@ -151,23 +151,42 @@ Il divieto di cui al capoverso 2 non si applica quando il trasferimento di averi
 
 <sup>3</sup>
 
-La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate per:
+A condizione che anche gli importi accreditati siano bloccati, il divieto di cui al capoverso 2 non si applica all’accredito su conti bloccati di:
+
+- a. interessi e altri redditi di tali conti;
+- b. pagamenti effettuati in base a contratti esistenti;
+- c. pagamenti effettuati in base a decisioni arbitrali oppure a decisioni giudiziarie o amministrative emanate o eseguibili in Svizzera, nello Spazio economico europeo o nel Regno Unito.[^20]
+
+<sup>4</sup> Gli averi trasferiti da terzi a persone fisiche, imprese o organizzazioni di cui al capoverso 1 possono essere accreditati su conti bloccati a condizione che anche gli importi accreditati su questi conti siano bloccati.[^21]
+
+<sup>5</sup>
+
+La SECO può, in via eccezionale, autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione delle risorse economiche bloccate per:
+
+- a. rispettare contratti esistenti;
+- b.
+  soddisfare crediti in applicazione di:
+  - 1. una decisione esistente di un tribunale arbitrale, oppure
+  - 2. una decisione di un’autorità amministrativa o giudiziaria emanata o eseguibile in Svizzera, in uno Stato membro dello Spazio economico europeo o nel Regno Unito;
+- c. svolgere attività ufficiali delle rappresentanze diplomatiche o consolari siriane.[^22]
+
+<sup>6</sup>
+
+In via eccezionale può autorizzare la liberazione di determinati averi o risorse economiche bloccati oppure la messa a disposizione di determinati averi o risorse economiche alle persone fisiche, imprese o organizzazioni di cui al capoverso 1 per:
 
 - a. prevenire casi di rigore;
-- b. rispettare contratti esistenti;
-- c. rispettare crediti oggetto di una sentenza giudiziaria, amministrativa o arbitrale; oppure
-- d. tutelare interessi svizzeri;
-- e.[^20]
+- b. tutelare interessi svizzeri;
+- c.
   sostenere finanziariamente i cittadini siriani non menzionati nell’allegato 7 che, in Svizzera:
-  - 1. seguono una formazione generale o professionale, oppure
+  - 1. seguono una formazione generale o professionale, o
   - 2. effettuano attività di ricerca universitaria;
-- f.[^21] utilizzarli a scopi umanitari;
-- g.[^22] distruggere armi chimiche o impianti destinati alla fabbricazione di armi chimiche;
-- h.[^23] adempiere agli scopi ufficiali di missioni diplomatiche o consolari siriane.
+- d. distruggere armi chimiche o impianti destinati alla fabbricazione di armi chimiche;
+- e. svolgere attività ufficiali delle rappresentanze diplomatiche o consolari siriane oppure di organizzazioni internazionali che godono di immunità conformemente al diritto internazionale;
+- f. utilizzarli a scopi umanitari, incluso lo svolgimento di attività umanitarie e di sostegno alla popolazione civile in Siria.[^23]
 
-<sup>4</sup> La SECO può eccezionalmente autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà delle organizzazioni menzionate nell’allegato 7 ai numeri SSID 200-12560 e 200-12565 oppure la messa a disposizione di determinati averi e risorse economiche a tali organizzazioni dopo aver stabilito che l’erogazione di tali averi o risorse è necessaria ai fini della cooperazione fra tali organizzazioni e organizzazioni o enti pubblici svizzeri nei settori della ricostruzione, dello sviluppo di capacità, della lotta al terrorismo o della migrazione.[^24]
+<sup>7</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati di proprietà delle organizzazioni menzionate nell’allegato 7 ai numeri SSID 200-12560 und 200-12565 oppure la messa a disposizione di determinati averi e risorse economiche a tali organizzazioni, dopo aver stabilito che tali averi e risorse economiche sono necessari per la cooperazione fra tali organizzazioni e organizzazioni o enti pubblici svizzeri nei settori della ricostruzione, dello sviluppo di capacità, della lotta al terrorismo o della migrazione.[^24]
 
-<sup>5</sup> La SECO autorizza le deroghe di cui ai capoversi 2<sup>ter</sup>, 3 e 4 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze.[^25]
+<sup>8</sup> Autorizza le deroghe di cui ai capoversi 5–7 d’intesa con i servizi competenti del DFAE e del Dipartimento federale delle finanze.[^25]
 
 ###### Art. 11 e 12[^26]
 
@@ -185,6 +204,8 @@ La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimen
 
 ###### Art. 16[^32] Divieto di soddisfare determinati crediti
 
+<sup>1</sup>
+
 È vietato soddisfare crediti se sono riconducibili a un contratto o a un’attività la cui esecuzione viene impedita o pregiudicata direttamente o indirettamente da misure previste dalla presente ordinanza. Questo divieto si applica ai crediti:
 
 - a. del governo della Siria;
@@ -192,13 +213,15 @@ La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimen
 - c. delle persone fisiche, imprese e organizzazioni in Siria;
 - d. delle persone fisiche, imprese e organizzazioni che agiscono per conto o a favore del governo siriano oppure per conto di persone, imprese e organizzazioni di cui alle lettere b e c.
 
+<sup>2</sup> Nelle procedure volte a far valere un credito, incombe alla persona fisica, all’impresa o all’organizzazione che fa valere la pretesa provare che il soddisfacimento della pretesa non è vietato secondo il capoverso 1.[^34]
+
 ###### Art. 17 Divieto d’entrata e di transito
 
 <sup>1</sup> L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone fisiche di cui all’allegato 7.
 
 <sup>2</sup>
 
-La Segreteria di Stato della migrazione (SEM)[^34] può concedere deroghe:
+La Segreteria di Stato della migrazione (SEM)[^35] può concedere deroghe:
 
 - a. per motivi umanitari comprovati;
 - b. se la persona in questione si sposta per partecipare a conferenze internazionali o a un dialogo politico riguardanti la Siria; oppure
@@ -206,7 +229,7 @@ La Segreteria di Stato della migrazione (SEM)[^34] può concedere deroghe:
 
 # Sezione 5: Esecuzione e disposizioni penali
 
-###### Art. 18[^35] Controllo ed esecuzione
+###### Art. 18[^36] Controllo ed esecuzione
 
 <sup>1</sup> La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 2–9, 10–14 e 16.
 
@@ -216,33 +239,37 @@ La Segreteria di Stato della migrazione (SEM)[^34] può concedere deroghe:
 
 <sup>4</sup> L’Ufficio federale della cultura sorveglia l’esecuzione delle misure coercitive di cui all’articolo 9*a*.
 
-<sup>5</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^36].
+<sup>5</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^37].
 
 <sup>6</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
-###### Art. 19 Dichiarazioni obbligatorie
+###### Art. 19[^38] Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone[^37] e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 10 capoverso 1, sono tenute a dichiararlo senza indugio alla SECO.
+<sup>1</sup> Le persone e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche o averi presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 10 capoverso 1 devono dichiararlo senza indugio alla SECO.
 
-<sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
+<sup>2</sup> Gli istituti finanziari che, conformemente al capoverso 1, hanno dichiarato alla SECO averi da essi detenuti o amministrati, devono comunicare alla SECO entro il 15 febbraio di ogni anno gli importi registrati al 31 dicembre dell’anno precedente.
+
+<sup>3</sup> Gli accrediti di cui all’articolo 10 capoverso 4 devono essere dichiarati senza indugio alla SECO.
+
+<sup>4</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati nonché, per gli accrediti, i nomi degli ordinanti.
 
 ###### Art. 20 Disposizioni penali
 
-<sup>1</sup> Chiunque viola gli articoli 2, 2*a*, 6, 9*a*, 10, 16 o 17 è punito conformemente all’articolo 9 LEmb.[^38]
+<sup>1</sup> Chiunque viola gli articoli 2, 2*a*, 6, 9*a*, 10, 16 o 17 è punito conformemente all’articolo 9 LEmb.[^39]
 
 <sup>2</sup> Chiunque viola l’articolo 19 è punito conformemente all’articolo 10 LEmb.
 
 <sup>3</sup> Le infrazioni di cui ai capoversi 1 e 2 sono perseguite e giudicate dalla SECO; essa può ordinare sequestri o confische.
 
-# Sezione 6: Pubblicazione e disposizioni finali[^39]
+# Sezione 6: Pubblicazione e disposizioni finali[^40]
 
-###### Art. 20a[^40] Pubblicazione
+###### Art. 20a[^41] Pubblicazione
 
 Il contenuto dell’allegato 7 è pubblicato nella Raccolta ufficiale delle leggi federali (RU) e nella Raccolta sistematica del diritto federale (RS) soltanto mediante rimando.
 
 ###### Art. 21 Diritto previgente: abrogazione
 
-L’ordinanza del 18 maggio 2011[^41] che istituisce provvedimenti nei confronti della Siria è abrogata.
+L’ordinanza del 18 maggio 2011[^42] che istituisce provvedimenti nei confronti della Siria è abrogata.
 
 ###### Art. 22 Entrata in vigore
 
@@ -254,7 +281,7 @@ Allegato 1
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1. Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^42] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^43] sul controllo dei beni a duplice impiego (OBDI)[^44].
+- 1. Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^43] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^44] sul controllo dei beni a duplice impiego (OBDI)[^45].
 - 2.
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -398,9 +425,9 @@ Allegato 6
 
 Allegato 7
 
-(art. 10 cpv. 1 e 3 lett. e, 16 lett. b e 17 cpv. 1)
+(art. 10 cpv. 1, 6 lett. c e 7 nonché art. 17 cpv. 1)
 
-# Persone fisiche, imprese e organizzazioni interessate dalle misure finanziarie di cui all’articolo 10 capoverso 1 e persone fisiche soggette al divieto di entrata e di transito<sup>[^45]</sup>
+# Persone fisiche, imprese e organizzazioni interessate dalle misure finanziarie di cui all’articolo 10 capoverso 1 e persone fisiche soggette al divieto di entrata e di transito<sup>[^46]</sup>
 
 Allegato 7a
 
@@ -470,14 +497,14 @@ Allegato 10
 [^15]: Introdotto dalla cifra I dell’O del 7 mar. 2025 (RU 2025 156). Abrogato dalla cifra I dell’O del 20 giu. 2025, con effetto il 20 giu. 2025 alle ore 18.00 (RU 2025 410).
 [^16]: Nuovo testo giusta la cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
 [^17]: Introdotto dalla cifra I dell’O del 16 ott. 2019 (RU 2019 3429). Nuovo testo giusta la cifra I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
-[^18]: Introdotto dalla cifra I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
+[^18]: Introdotto dalla cifra I dell’O del 3 mar. 2023 (RU 2023 109). Abrogato dalla cifra I n. 12 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
 [^19]: Introdotto dalla cifra I dell’O del 10 mar. 2023, in vigore dal 10 mar. 2023 alle 18.00 all’11 set. 2023, prolungato fino all’11 mar. 2024 e fino al 12 set. 2024 (RU 2023 118, 476; 2024 88), effetto dal 13 set. 2024 la validità della mod. non è più limitata nel tempo (RU 2024 483).
-[^20]: Introdotta dalla cifra I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
-[^21]: Introdotta dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^22]: Introdotta dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^23]: Introdotta dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^24]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 20 giu. 2025 alle ore 18.00 (RU 2025 410).
-[^25]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^20]: Nuovo testo giusta la cifra I n. 12 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^21]: Nuovo testo giusta la cifra I n. 12 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^22]: Nuovo testo giusta la cifra I n. 12 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^23]: Introdotto dalla cifra I n. 12 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^24]: Introdotto dalla cifra I n. 12 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^25]: Introdotto dalla cifra I n. 12 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
 [^26]: Abrogati dalla cifra I dell’O del 20 giu. 2025, con effetto il 20 giu. 2025 alle ore 18.00 (RU 2025 410).
 [^27]: Introdotto dalla cifra I dell’O del 17 dic. 2014 (RU 2015 45). Abrogato dalla cifra I dell’O del 20 giu. 2025, con effetto il 20 giu. 2025 alle ore 18.00 (RU 2025 410).
 [^28]: Abrogato dalla cifra I dell’O del 20 giu. 2025, con effetto il 20 giu. 2025 alle ore 18.00 (RU 2025 410).
@@ -486,15 +513,16 @@ Allegato 10
 [^31]: Abrogato dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
 [^32]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2015, in vigore dall’11 feb. 2015 (RU 2015 639).
 [^33]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 20 giu. 2025 alle ore 18.00 (RU 2025 410).
-[^34]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-[^35]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^36]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^37]: N. 12 della correzione del 15 mar. 2024 (RU 2024 107).
-[^38]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 20 giu. 2025 alle ore 18.00 (RU 2025 410).
-[^39]: Nuovo testo giusta la cifra I n. 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^40]: Introdotto dalla cifra I n. 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 20 giu. 2025 alle ore 18.00 (RU 2025 410).
-[^41]: [RU 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
-[^42]: RS 514.511
-[^43]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^44]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
-[^45]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/410 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^34]: Introdotto dalla cifra I n. 12 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^35]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+[^36]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+[^37]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^38]: Nuovo testo giusta la cifra I n. 12 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
+[^39]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^40]: Nuovo testo giusta la cifra I n. 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^41]: Introdotto dalla cifra I n. 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 20 giu. 2025 alle ore 18.00 (RU 2025 410).
+[^42]: [RU 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
+[^43]: RS 514.511
+[^44]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^45]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+[^46]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/410 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
