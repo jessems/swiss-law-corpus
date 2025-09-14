@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2025-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20250305/de/xml/fedlex-data-admin-ch-eli-cc-2002-154-20250305-de-xml-2.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20250915/de/xml/fedlex-data-admin-ch-eli-cc-2002-154-20250915-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Simbabwe
 
-vom 19. März 2002 (Stand am 5. März 2025)
+vom 19. März 2002 (Stand am 15. September 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -37,34 +37,67 @@ verordnet:
 
 <sup>2</sup> Es ist verboten, den in Absatz 1 erwähnten Personen Gelder zu überweisen oder sonst wie direkt oder indirekt zur Verfügung zu stellen.
 
-<sup>3</sup> Zahlungen aus gesperrten Konten und Übertragungen aus gesperrten Vermögenswerten können zum Schutze schweizerischer Interessen ausnahmsweise bewilligt werden. Das Staatssekretariat für Wirtschaft (SECO) entscheidet nach Rücksprache mit der Politischen Direktion des Eidgenössischen Departementes für auswärtige Angelegenheiten und der Eidgenössischen Finanzverwaltung über solche Ausnahmen.
+<sup>3</sup>
 
-###### Art. 3 Meldepflicht
+Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder das Zurverfügungstellen von Geldern oder wirtschaftlichen Ressourcen erforderlich ist zur Durchführung humanitärer Aktivitäten oder für andere Tätigkeiten zur Deckung menschlicher Grundbedürfnisse durch:
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten, von denen anzunehmen ist, dass sie unter die Sperre nach Artikel 2 Absatz 1 fallen, müssen diese dem SECO unverzüglich melden.
+- a. die Vereinten Nationen, einschliesslich ihrer Programme, Fonds und sonstiger Einrichtungen und Stellen, sowie ihre Sonderorganisationen und verwandte Organisationen;
+- b. internationale Organisationen;
+- c. humanitäre Organisationen mit Beobachterstatus in der Generalversammlung der Vereinten Nationen und Mitglieder dieser Organisationen;
+- d. bilateral oder multilateral finanzierte nichtstaatliche Organisationen, die sich an den Plänen der Vereinten Nationen für humanitäre Hilfe, an den Plänen für Flüchtlingshilfemassnahmen, an anderen Appellen der Vereinten Nationen oder an vom Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten (OCHA) koordinierten humanitären Strukturen beteiligen;
+- e. öffentliche Stellen oder Unternehmen und Organisationen, die für die Durch-führung humanitärer Aktivitäten Beiträge des Bundes erhalten;
+- f. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a–e genannten Organisationen, soweit sie in dieser Eigenschaft handeln.[^5]
 
-<sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Höhe der gesperrten Gelder enthalten.
+<sup>4</sup>
+
+Sofern die gutgeschriebenen Beträge ebenfalls gesperrt werden, gilt das Verbot nach Absatz 2 nicht für die Gutschrift auf gesperrte Konten von:
+
+- a. Zinsen und sonstigen Erträgen dieser Konten;
+- b. Zahlungen aufgrund von bestehenden Verträgen;
+- c. Zahlungen aufgrund von schiedsgerichtlichen Entscheidungen oder von in der Schweiz, dem Europäischen Wirtschaftsraum oder dem Vereinigten Königreich ergangenen oder darin vollstreckbaren gerichtlichen oder behördlichen Entscheidungen.[^6]
+
+<sup>5</sup> Gelder, die von Dritten an natürliche Personen, Unternehmen oder Organisationen nach Absatz 1 überwiesen werden, dürfengesperrten Konten gutgeschrieben werden, sofern die auf diesen Konten gutgeschriebenen Beträge ebenfalls gesperrt werden.[^7]
+
+<sup>6</sup>
+
+Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte und die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+
+- a. Wahrung schweizerischer Interessen;
+- b. Vermeidung von Härtefällen;
+- c. Überweisung von Geldern oder zum Zurverfügungstellen von Geldern oder wirtschaftlichen Ressourcen, die für die Durchführung humanitärer Aktivitäten oder für andere Tätigkeiten zur Deckung menschlicher Grundbedürfnisse erforderlich sind.[^8]
+
+<sup>7</sup> Es bewilligt Ausnahmen nach Absatz 6 nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements.[^9]
+
+###### Art. 3[^10] Meldepflicht
+
+<sup>1</sup> Personen und Organisationen, die Gelder halten oder verwalten oder von Geldern oder wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+
+<sup>2</sup> Finanzinstitute, die dem SECO gemäss Absatz 1 von ihnen gehaltene oder verwaltete Gelder gemeldet haben, müssen dem SECO jährlich bis zum 15. Februar die Beträge per 31. Dezember des Vorjahres übermitteln.
+
+<sup>3</sup> Gutschriften nach Artikel 2 Absatz 5 müssen dem SECO unverzüglich gemeldet werden.
+
+<sup>4</sup> Die Meldungen müssen die Namen der Begünstigten, Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen sowie bei Gutschriften die Namen der Aussteller enthalten.
 
 ###### Art. 4 Einreise in die Schweiz und Durchreise
 
 <sup>1</sup> Die Einreise in die Schweiz und die Durchreise durch die Schweiz sind den Personen nach Anhang 2 verboten.
 
-<sup>2</sup> Das Staatssekretariat für Migration[^5] kann Ausnahmen gewähren aus erwiesenen humanitären Gründen, zwecks Teilnahme an Tagungen internationaler Gremien oder an einem politischen Dialog betreffend Simbabwe oder zur Wahrung schweizerischer Interessen.
+<sup>2</sup> Das Staatssekretariat für Migration[^11] kann Ausnahmen gewähren aus erwiesenen humanitären Gründen, zwecks Teilnahme an Tagungen internationaler Gremien oder an einem politischen Dialog betreffend Simbabwe oder zur Wahrung schweizerischer Interessen.
 
 ###### Art. 5 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
 
-- a*.*[^6] *Gelder*: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+- a*.*[^12] *Gelder*: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 - b. *Sperrung von Geldern*: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht; ausgenommen sind normale Verwaltungshandlungen von Finanzinstituten.
 
-###### Art. 5a[^7] Kontrolle
+###### Art. 5a[^13] Kontrolle
 
 <sup>1</sup> Das SECO führt die Kontrollen durch.
 
-<sup>2</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^8].
+<sup>2</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^14].
 
-###### Art. 6[^9] Strafbestimmungen
+###### Art. 6[^15] Strafbestimmungen
 
 <sup>1</sup> Wer gegen die Artikel 1, 2 und 4 dieser Verordnung verstösst, wird nach Artikel 9 des Embargogesetzes bestraft.
 
@@ -74,13 +107,13 @@ In dieser Verordnung bedeuten:
 
 <sup>4</sup> Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
-###### Art. 7[^10] Veröffentlichung
+###### Art. 7[^16] Veröffentlichung
 
 Der Inhalt von Anhang 2 wird in der Amtlichen Sammlung des Bundesrechts (AS) und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 
-###### Art. 8–10[^11]
+###### Art. 8–10[^17]
 
-###### Art. 11[^12] Inkrafttreten
+###### Art. 11[^18] Inkrafttreten
 
 Diese Verordnung tritt am 20. März 2002 in Kraft.
 
@@ -90,7 +123,7 @@ Anhang 1
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^13] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^14] (GKV)[^15] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^19] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^20] (GKV)[^21] erfasst werden.
 - 2
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
   - 2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders <br> konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
@@ -146,21 +179,27 @@ Anhang 2
 
 (Art. 2 Abs. 1 und 2 sowie 4 Abs. 1)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen <br>und das Ein- und Durchreiseverbot richten, sowie <br>juristische Personen, gegen die sich die Finanzsanktionen <br>richten[^16]
+# Natürliche Personen, gegen die sich die Finanzsanktionen <br>und das Ein- und Durchreiseverbot richten, sowie <br>juristische Personen, gegen die sich die Finanzsanktionen <br>richten[^22]
 
 [^1]: SR 946.231
 [^2]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3976).
 [^3]: SR 946.202
 [^4]: SR 514.51
-[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
-[^6]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
-[^7]: Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3976).
-[^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^9]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3976).
-[^10]: Fassung gemäss Ziff. I 4 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^11]: Aufgehoben durch Ziff. I der V vom 30. Okt. 2002 (AS 2002 3976).
-[^12]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3976).
-[^13]: SR 514.511
-[^14]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse des SECO: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^15]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
-[^16]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/141 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^5]: Fassung gemäss Ziff. I 1 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^6]: Eingefügt durch Ziff. I 1 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^7]: Eingefügt durch Ziff. I 1 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^8]: Eingefügt durch Ziff. I 1 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^9]: Eingefügt durch Ziff. I 1 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^10]: Fassung gemäss Ziff. I 1 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
+[^12]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
+[^13]: Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3976).
+[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^15]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3976).
+[^16]: Fassung gemäss Ziff. I 4 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^17]: Aufgehoben durch Ziff. I der V vom 30. Okt. 2002 (AS 2002 3976).
+[^18]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3976).
+[^19]: SR 514.511
+[^20]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse des SECO: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^21]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
+[^22]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/141 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
