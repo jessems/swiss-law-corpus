@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordonnance du 17 octobre 2018 instituant des mesures à l'encontre du Myanmar"
 lang: "fr"
-version: "2025-05-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20250514/fr/xml/fedlex-data-admin-ch-eli-cc-2018-560-20250514-fr-xml.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20250915/fr/xml/fedlex-data-admin-ch-eli-cc-2018-560-20250915-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Myanmar
 
-du 17 octobre 2018 (État le 14 mai 2025)
+du 17 octobre 2018 (État le 15 septembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -48,15 +48,46 @@ Sont gelés les avoirs et les ressources économiques qui sont la propriété ou
 
 <sup>3</sup>
 
-Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, après avoir consulté les services compétents du Département fédéral des affaires étrangères (DFAE) et du Département fédéral des finances (DFF), autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin:
+L’interdiction prévue à l’al. 2 ne s’applique pas lorsque la fourniture des avoirs ou la mise à disposition des avoirs ou des ressources économiques est nécessaire à l’exécution d’activités humanitaires ou à d’autres activités visant à répondre aux besoins essentiels des personnes par:
 
-- a. de prévenir des cas de rigueur;
-- b. d’honorer des contrats existants;
-- c. d’honorer des créances en application d’une mesure ou décision judiciaire, administrative ou arbitrale existante;
-- d. de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires, ou
-- e. de sauvegarder des intérêts suisses.[^3]
+- a. l’Organisation des Nations Unies, y compris ses programmes, fonds et autres entités et organes, ainsi que ses institutions spécialisées et organisations apparentées;
+- b. des organisations internationales;
+- c. les organisations humanitaires dotées du statut d’observateur auprès de l’Assemblée générale des Nations Unies et les membres de ces organisations;
+- d. les organisations non gouvernementales bénéficiant d’un financement bilatéral ou multilatéral qui participent aux plans d’aide humanitaire des Nations Unies, aux plans d’aide aux réfugiés, à d’autres appels à contributions des Nations Unies ou aux structures humanitaires coordonnées par le Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA);
+- e. des organismes publics ou des entreprises et entités qui reçoivent des contributions de la Confédération pour mener des activités humanitaires et qui ne sont pas visés aux let. a à d;
+- f. les employés, bénéficiaires, organes subsidiaires ou partenaires de réalisation des entités mentionnées aux let. a à e, lorsqu’ils agissent en cette qualité.[^3]
 
-<sup>4</sup> Il peut, après avoir consulté les services compétents du DFAE et du DFF, accorder des dérogations aux interdictions prévues aux al. 1 et 2 lorsque les transactions financières sont nécessaires pour la fourniture d’une aide humanitaire, telle que l’acheminement d’une assistance ou la facilitation de cet acheminement, y compris en ce qui concerne les fournitures médicales et les denrées alimentaires ou le transfert de travailleurs humanitaires et de l’aide connexe, ou pour des évacuations hors du Myanmar.[^4]
+<sup>4</sup>
+
+Pour autant que les montants crédités soient également bloqués, l’interdiction prévue à l’al. 2 ne s’applique pas au versement sur les comptes bloqués:
+
+- a. d’intérêts ou d’autres rémunérations de ces comptes;
+- b. de paiements dus en vertu de contrats existants;
+- c. de paiements dus en vertu de décisions arbitrales ou de décisions judiciaires ou administratives rendues ou exécutoires en Suisse, dans l’Espace économique européen ou au Royaume-Uni.[^4]
+
+<sup>5</sup> Les avoirs versés par des tiers à des personnes physiques, entreprises ou entités visées à l’al. 1 peuvent être portés au crédit de comptes bloqués, pour autant que les montants crédités sur ces comptes soient également bloqués.[^5]
+
+<sup>6</sup>
+
+Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées pour:
+
+- a. honorer des contrats existants;
+- b. honorer des créances en application:
+- 1. d’une décision arbitrale existante, ou
+- 2. d’une décision administrative ou judiciaire rendue ou exécutoire en Suisse, dans un État membre de l’Espace économique européen ou au Royaume-Uni.[^6]
+
+<sup>7</sup>
+
+Il peut, exceptionnellement, autoriser le déblocage de certains avoirs ou ressources économiques gelés ou la mise à disposition de certains avoirs ou ressources économiques en faveur d’une personne physique, entreprise ou entité visée à l’al. 1 pour:
+
+- a. prévenir des cas de rigueur;
+- b. sauvegarder des intérêts suisses;
+- c. permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires ou d’organisations internationales jouissant d’immunités conformément au droit international;
+- d. mener ou faciliter des activités humanitaires, y compris en ce qui concerne les fournitures médicales et les denrées alimentaires ou le transfert de travailleurs humanitaires et de l’aide connexe, ou pour des évacuations hors du Myanmar.[^7]
+
+<sup>8</sup> Le SECO peut, exceptionnellement, autoriser le déblocage de certains avoirs ou ressources économiques gelés appartenant à l’entreprise visée à l’annexe 1 sous le numéro SSID 145-90417 ou la mise de certains avoirs ou ressources économiques à la disposition de cette entreprise, après avoir établi que ces avoirs ou ressources économiques sont nécessaires pour exécuter des tâches en lien avec la mise hors service de puits de pétrole ou de gaz naturel selon les normes internationales.[^8]
+
+<sup>9</sup> Il délivre les autorisations prévues aux al. 6 à 8 après avoir consulté les services compétents du Département fédéral des affaires étrangères (DFAE) et du Département fédéral des finances (DFF).[^9]
 
 ###### Art. 3 Interdiction d’entrée en Suisse et de transit par la Suisse
 
@@ -88,7 +119,7 @@ Le SECO peut, après avoir consulté les services compétents du DFAE, autoriser
 - d. les vêtements de protection, y compris les gilets et casques pare-balles, temporairement exportés par le personnel des Nations Unies, de l’Union européenne ou de la Confédération, par les représentants des médias ou par les agents humanitaires, pour leur usage personnel;
 - e. la fourniture d’un financement, d’une aide financière et d’une assistance technique en rapport avec les let. a à d.
 
-<sup>5</sup> Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens[^5] et de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^6] sont réservées.
+<sup>5</sup> Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens[^10] et de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^11] sont réservées.
 
 ###### Art. 5 Interdictions concernant les équipements, technologies et logiciels destinés à être utilisés pour la surveillance
 
@@ -98,13 +129,13 @@ Le SECO peut, après avoir consulté les services compétents du DFAE, autoriser
 
 <sup>3</sup> Il est interdit de fournir des services de surveillance ou d’interception d’Internet ou de communications téléphoniques à des personnes ou entités au Myanmar ou à des personnes ou entités agissant selon leurs instructions.
 
-<sup>4</sup> Le SECO autorise des dérogations aux interdictions prévues aux al. 1 à 3 dans le cadre de la procédure fixée à l’art. 27 de l’ordonnance du 3 juin 2016 sur le contrôle des biens (OCB)[^7], dans la mesure où il est garanti que les biens et services concernés ne serviront pas à la surveillance ou à l’interception d’Internet ou de communications téléphoniques.
+<sup>4</sup> Le SECO autorise des dérogations aux interdictions prévues aux al. 1 à 3 dans le cadre de la procédure fixée à l’art. 27 de l’ordonnance du 3 juin 2016 sur le contrôle des biens (OCB)[^12], dans la mesure où il est garanti que les biens et services concernés ne serviront pas à la surveillance ou à l’interception d’Internet ou de communications téléphoniques.
 
 ###### Art. 6 Interdiction concernant les biens à double usage
 
 <sup>1</sup>
 
-La vente, la livraison, l’exportation, le transit et le transport au Myanmar de biens visés à l’annexe 2 OCB[^8], y compris les technologies et les logiciels, sont interdits lorsque:
+La vente, la livraison, l’exportation, le transit et le transport au Myanmar de biens visés à l’annexe 2 OCB[^13], y compris les technologies et les logiciels, sont interdits lorsque:
 
 - a. la totalité ou une partie des biens sont destinés à un usage militaire, ou que
 - b. les biens sont destinés à un utilisateur final militaire, à la police des frontières ou à l’armée du Myanmar.
@@ -113,12 +144,16 @@ La vente, la livraison, l’exportation, le transit et le transport au Myanmar d
 
 ###### Art. 7 Interdiction d’honorer certaines créances
 
-Il est interdit d’honorer les créances des personnes, des entreprises et des entités suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures imposées par la présente ordonnance ou par l’ordonnance du 28 juin 2006 instituant des mesures à l’encontre du Myanmar[^9]:
+<sup>1</sup>
+
+Il est interdit d’honorer les créances des personnes, des entreprises et des entités suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures imposées par la présente ordonnance ou par l’ordonnance du 28 juin 2006 instituant des mesures à l’encontre du Myanmar[^14]:
 
 - a. les personnes physiques, entreprises et entités visées à l’annexe 1;
 - b. le gouvernement du Myanmar;
 - c. les personnes physiques, entreprises et entités au Myanmar;
 - d. les personnes physiques, entreprises et entités agissant selon les instructions ou pour le compte des personnes physiques, entreprises et entités visées aux let. a à c.
+
+<sup>2</sup> Dans toute procédure visant à faire valoir une créance, la charge de la preuve que la satisfaction de la demande n’est pas interdite par l’al. 1 incombe à la personne physique, entreprise ou entité faisant valoir la créance.[^15]
 
 ###### Art. 8 Interdiction de certains services de formation
 
@@ -134,15 +169,19 @@ Il est interdit d’honorer les créances des personnes, des entreprises et des 
 
 <sup>2</sup> Le SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à l’art. 3.
 
-<sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^10].
+<sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^16].
 
 <sup>4</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires au gel des ressources économiques, telles que la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé de biens de luxe.
 
-###### Art. 10 Déclaration obligatoire
+###### Art. 10[^17] Déclaration obligatoire
 
-<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils sont soumis au gel des avoirs et des ressources économiques prévu à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.
+<sup>1</sup> Les personnes et les entités qui détiennent ou gèrent des avoirs ou qui ont connaissance d’avoirs ou de ressources économiques dont il faut admettre qu’ils sont soumis au gel prévu à l’art. 2, al. 1, doivent le déclarer sans délai au SECO.
 
-<sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.
+<sup>2</sup> Les établissements financiers qui, conformément à l’al. 1, ont déclaré au SECO les avoirs qu’ils détiennent ou qu’ils gèrent doivent transmettre chaque année au SECO, au plus tard le 15 février, le montant de ces avoirs au 31 décembre de l’année précédente.
+
+<sup>3</sup> Les versements visés à l’art. 2, al. 5, doivent être déclarés sans délai au SECO.
+
+<sup>4</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés, et, pour les versements, le nom de l’émetteur.
 
 ###### Art. 11 Dispositions pénales
 
@@ -160,7 +199,7 @@ Le texte de l’annexe 1 n’est publié ni au Recueil officiel du droit fédér
 
 ###### Art. 13 Abrogation d’un autre acte
 
-L’ordonnance du 28 juin 2006 instituant des mesures à l’encontre du Myanmar[^11] est abrogée.
+L’ordonnance du 28 juin 2006 instituant des mesures à l’encontre du Myanmar[^18] est abrogée.
 
 ###### Art. 14 Disposition transitoire
 
@@ -174,7 +213,7 @@ Annexe 1
 
 (art. 2, al. 1, let. a, 3, al. 1, 7, let. a, et 12)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^12]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^19]
 
 Annexe 2
 
@@ -182,7 +221,7 @@ Annexe 2
 
 # Biens susceptibles d’être utilisés à des fins de répression interne
 
-- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^13] et dans l’annexe 3 OCB[^14].
+- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^20] et dans l’annexe 3 OCB[^21].
 - 2 Viseurs d’armement de toute sorte, autres que ceux visés à l’annexe 1 OMG et aux annexes 3 et 5 OCB.
 - 3
   Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie, comme suit:
@@ -265,15 +304,22 @@ Les ch. 1 à 3 ne s’appliquent pas:
 
 [^1]: RS 946.231
 [^2]: Erratum du 25 août 2020 (RO 2020 3607).
-[^3]: Nouvelle teneur selon le ch. I de l’O du 19 mai 2021, en vigueur depuis le 15 juin 2021 (RO 2021 283).
-[^4]: Introduit par le ch. I de l’O du 19 mai 2021, en vigueur depuis le 15 juin 2021 (RO 2021 283).
-[^5]: RS 946.202
-[^6]: RS 514.51
-[^7]: RS 946.202.1
-[^8]: RS 946.202.1L’annexe 2 OCB peut être consultée sur: www.s e c o . a dmin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^9]: RO 2006 2759; 2008 4549; 2012 2885
-[^10]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^11]: [RO 2006 2759; 2008 4549; 2012 2885]
-[^12]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/299 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^13]: RS 514.511
-[^14]: RS 946.202.1 L’annexe 3 de l’OCB peut être consultée sur www. s e c o.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^3]: Nouvelle teneur selon le ch. I 10 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^4]: Introduit par le ch. I de l’O du 19 mai 2021 (RO 2021 283). Nouvelle teneur selon le ch. I 10 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^5]: Introduit par le ch. I 10 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^6]: Introduit par le ch. I 10 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^7]: Introduit par le ch. I 10 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^8]: Introduit par le ch. I 10 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^9]: Introduit par le ch. I 10 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^10]: RS 946.202
+[^11]: RS 514.51
+[^12]: RS 946.202.1
+[^13]: RS 946.202.1L’annexe 2 OCB peut être consultée sur: www.s e c o . a dmin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^14]: RO 2006 2759; 2008 4549; 2012 2885
+[^15]: Introduit par le ch. I 10 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^16]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^17]: Nouvelle teneur selon le ch. I 10 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^18]: [RO 2006 2759; 2008 4549; 2012 2885]
+[^19]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/299 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^20]: RS 514.511
+[^21]: RS 946.202.1 L’annexe 3 de l’OCB peut être consultée sur www. s e c o.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
