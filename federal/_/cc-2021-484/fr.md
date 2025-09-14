@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/484"
 title: "Ordonnance de l’École polytechnique fédérale de Lausanne du 2 août 2021 sur les bourses d’études (Ordonnance de l’EPFL sur les bourses d’études)"
 lang: "fr"
-version: "2021-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/484/20210915/fr/xml/fedlex-data-admin-ch-eli-cc-2021-484-20210915-fr-xml-11.xml"
+version: "2025-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/484/20250915/fr/xml/fedlex-data-admin-ch-eli-cc-2021-484-20250915-fr-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance <br>de l’École polytechnique fédérale de Lausanne <br>sur les bo
 
 (Ordonnance de l’EPFL sur les bourses d’études)
 
-du 2 août 2021 (État le 15 septembre 2021)
+du 2 août 2021 (État le 15 septembre 2025)
 
 La Direction de l’École polytechnique fédérale de Lausanne,
 
@@ -105,7 +105,7 @@ Le vice-président académique prend notamment en considération les critères s
 
 <sup>1</sup> L’EPFL détermine chaque année le montant total mis à disposition pour l’attribution de bourses sociales.
 
-<sup>2</sup> Le montant maximum attribué mensuellement à un bénéficiaire s’élève à 2100 francs.
+<sup>2</sup> Le montant maximum attribué mensuellement à un bénéficiaire s’élève à 2600 francs.[^4]
 
 <sup>3</sup> Le vice-président académique fixe le montant en fonction de la situation sociale, familiale et financière du bénéficiaire et des personnes tenues de pourvoir à son entretien.
 
@@ -136,7 +136,7 @@ Toute personne qui a demandé son admission au cursus de bachelor à l’EPFL pe
 
 - a. être de nationalité suisse ou titulaire d’un permis C;
 - b. disposer en Suisse du statut de réfugié ou d’apatride;
-- c. être titulaire d’un certificat au sens de l’art. 1 de l’ordonnance du 8 mai 1995 concernant l’admission à l’École polytechnique fédérale de Lausanne[^4];
+- c. être titulaire d’un certificat au sens de l’art. 1 de l’ordonnance du 8 mai 1995 concernant l’admission à l’École polytechnique fédérale de Lausanne[^5];
 - d. avoir obtenu son diplôme du degré secondaire II en Suisse alors qu’elle était domiciliée en Suisse.
 
 <sup>2</sup> Toute personne qui a demandé son admission au cursus de master à l’EPFL peut être candidate à une bourse d’excellence pour ces études.
@@ -189,5 +189,6 @@ La présente ordonnance entre en vigueur le 15 septembre 2021.
 
 [^1]: RS 414.110.37
 [^2]: RS 414.110.422.3
-[^3]: La liste peut être consultée à l’adresse suivante: www.oe c d.org > Thèmes > Eligibilité et conditions de l’APD > Bénéficiaires de l’APD : pays, territoires et organisations internationales > Liste du CAS des bénéficiaires de l’APD.
-[^4]: RS 414.110.422.3
+[^3]: La liste peut être consultée à l’adresse suivante: www.oecd.org > Thèmes > Eligibilité et conditions de l’APD > Bénéficiaires de l’APD: pays, territoires et organisations internationales > Liste du CAS des bénéficiaires de l’APD.
+[^4]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 12 août 2025, en vigueur depuis le 15 sept. 2025 (RO 2025 519).
+[^5]: RS 414.110.422.3
