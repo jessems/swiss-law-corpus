@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/235904/fr"
+version: "2025-09-17"
+source: "https://www.lexfind.ch/tolv/255682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2024
+Dernières modifications au 17 septembre 2025
 
 Règlement sur les institutions de
 santé
@@ -622,7 +622,7 @@ catégorie de véhicule : type A, B ou C, correspondant aux normes SN EN 1789 et
 l’interassociation de sauvetage.
 6 La catégorie de véhicule attribuée à chaque ambulance doit être prédéfinie et ne peut être modifiée sans
 approbation du médecin cantonal.
-7 Hors intervention, les ambulances et leur contenu doivent demeurer dans un lieu couvert de type garage.(1)
+7 Hors intervention, les ambulances et leur contenu doivent demeurer dans un lieu couvert de type garage. (1)
 Art. 52
 Autres véhicules de sauvetage ou du service mobile d’urgence et de réanimation
 1 Est considéré comme service mobile d’urgence et de réanimation tout véhicule ou moyen adéquat de transport
@@ -748,17 +748,23 @@ peuvent se partager la responsabilité d'une même pharmacie, à condition de re
 personnelles liées à l'autorisation d'exploitation.
 7 Le titulaire de l'autorisation d'exploiter une pharmacie informe immédiatement le pharmacien cantonal de tout
 changement concernant le pharmacien responsable.
-Art. 62
-Remplacement du pharmacien responsable
-1 Durant son absence, le pharmacien responsable doit se faire remplacer par un autre pharmacien autorisé à
-pratiquer sous sa propre responsabilité ou par un pharmacien autorisé à exercer sous surveillance, avec droit
-de remplacement.
-2 Lorsque l'absence du pharmacien responsable dépasse 30 jours consécutifs, un autre pharmacien
-responsable doit être désigné.
-3 Le pharmacien responsable peut confier pour de brèves périodes, mais au plus une journée, la surveillance
-de la pharmacie à un pharmacien exerçant sous surveillance sans droit de remplacement. Il appartient au
-pharmacien responsable de valider les ordonnances à son retour. Les dispositions plus restrictives découlant
-des législations fédérales sont réservées.
+Art. 62(3) Remplacement de la pharmacienne ou du pharmacien responsable
+1 Durant son absence, la pharmacienne ou le pharmacien responsable doit se faire remplacer par une autre
+pharmacienne ou un autre pharmacien autorisé à pratiquer sous sa propre responsabilité ou par une
+pharmacienne ou un pharmacien autorisé à exercer sous surveillance, avec droit de remplacement.
+2 Lorsque l'absence de la pharmacienne ou du pharmacien responsable dépasse 30 jours consécutifs, une
+autre pharmacienne ou un autre pharmacien responsable doit être désigné.
+3 La pharmacienne ou le pharmacien responsable peut confier à titre exceptionnel, pour de brèves périodes,
+mais au plus pour une journée, la surveillance de la pharmacie à une pharmacienne ou à un pharmacien
+exerçant sous surveillance sans droit de remplacement, si un remplacement selon l'alinéa 1 est impossible.
+4 Des exigences relatives à la formation continue, à l'information du public et à la remise de médicaments sont
+requises afin de garantir la qualité et la sécurité des prestations fournies lors d'un remplacement selon l'alinéa
+3.
+5 Il appartient à la pharmacienne ou au pharmacien responsable de valider les ordonnances à son retour, mais
+au plus tard dans les 24 heures.
+6 Les modalités du remplacement prévu aux alinéas 3 à 5 sont précisées par directive du service du pharmacien
+cantonal.
+7 Les dispositions plus restrictives découlant des législations fédérales sont réservées.
 Art. 63
 Stagiaires en pharmacie
 1 Par stagiaires en pharmacie, on entend les étudiants en pharmacie effectuant leur année d'assistanat.
@@ -773,6 +779,9 @@ tâches par écrit.
 2 Le devoir d’annonce d’engagement et de départ, figurant à l’article 10 du présent règlement, s’étend aux
 préparateurs en pharmacies et assistants-pharmaciens inscrits dans les registres au sens de l’article 84 du
 règlement sur les professions de la santé, du 30 mai 2018.
+Source SILGENEVE PUBLIC, 11
+
+rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
 
 Section 2
 
@@ -784,11 +793,7 @@ Locaux et équipement
 de santé. La pharmacie doit être clairement séparée de ces entités au moyen d'une signalétique. Ses locaux
 ne peuvent pas abriter un autre exploitant.
 2 Les locaux doivent être rigoureusement propres et non encombrés.
-Source SILGENEVE PUBLIC, 11
-
-rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
 3 Les pharmacies nouvellement créées comprennent au minimum (les locaux mentionnés aux lettres a, b et c
-
 ayant entre eux une communication directe) :
 a) le local de vente, d'une superficie d'au moins 30 m2;
 b) un laboratoire équipé, d'une superficie d'au moins 15 m2, permettant de fabriquer des médicaments,
@@ -841,20 +846,18 @@ Conditions spécifiques à l’exécution des analyses médicales
 d'appareils destinés à la vente au public impliquant une prise de sang capillaire.
 2 Les pharmacies doivent obtenir une autorisation pour effectuer, après prise de sang veineux, les analyses des
 soins de base figurant à l'annexe A de la liste des analyses éditée par la Confédération.
+Source SILGENEVE PUBLIC, 12
+
+rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
 3 L'autorisation peut être accordée, contre émolument, sur requête du pharmacien responsable adressée au
+
 pharmacien cantonal, lorsque la pharmacie :
 a) dispose des locaux et des installations prévus à l’article 65, alinéa 5;
 b) compte dans son personnel un professionnel de la santé habilité à effectuer des prélèvements de sang;
 c) peut justifier d’un contrôle de qualité régulier.
 Art. 72
-
 Activités relevant d'autres professions
-Source SILGENEVE PUBLIC, 12
-
-rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
-1 Une
-
-pharmacie ne peut pas développer des activités relevant d'une autre profession de la santé, sauf
+1 Une pharmacie ne peut pas développer des activités relevant d'une autre profession de la santé, sauf
 dispositions contraires du présent règlement et l'exploitation de rayons d'optique et de droguerie.
 2 L'exercice des pratiques complémentaires est interdit dans les locaux d'une pharmacie.
 
@@ -914,17 +917,16 @@ a) le pharmacien responsable doit posséder soit un titre postgrade en pharmacie
 postgrade en pharmacie d'officine complété de 2 ans de pratique en pharmacie hospitalière;
 b) en dehors du remplacement prévu à l'article 62, la pharmacie dispose du personnel qualifié nécessaire
 auquel le pharmacien responsable peut déléguer ses tâches durant ses absences;
+Source SILGENEVE PUBLIC, 13
+
+rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
 c) elle possède des locaux rigoureusement propres, non encombrés et séparés de tout autre local destiné à
 d’autres activités, qui comprennent au moins :
 1° un local de stockage, avec, si nécessaire, une armoire pour inflammables,
 2° un local administratif,
 3° un local particulier, avec l’équipement adéquat, si la pharmacie fabrique ou conditionne des
 médicaments.
-Source SILGENEVE PUBLIC, 13
-
-rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
 2 En dérogation à l'alinéa 1, lettre a, un titre postgrade en pharmacie d'officine suffit pour les établissements de
-
 moins de 50 lits ne procédant pas à la fabrication de médicaments.
 3 Les locaux doivent se situer sur le même site. La pharmacie peut toutefois posséder un local de stockage de
 produits thérapeutiques situé dans un autre lieu, pour autant qu'il ait été approuvé et qu'il figure dans
@@ -989,16 +991,17 @@ Locaux et équipements
 de santé. La droguerie doit être clairement séparée de ces entités au moyen d’une signalétique. Ses locaux ne
 peuvent abriter un autre exploitant.
 2 Les locaux doivent être rigoureusement propres et non encombrés.
+Source SILGENEVE PUBLIC, 14
+
+rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
 3 Les drogueries nouvellement créées comprennent au minimum (les locaux mentionnés aux lettres a, b, c et d
+
 ayant entre eux une communication directe) :
 a) un local de vente, d'une superficie d'au moins 20 m2;
 b) un local pour l'herboristerie, d'une superficie d'au moins 10 m2;
 c) un local pour l'approvisionnement des autres marchandises, d'une superficie d'au moins 15 m2;
 d) un laboratoire, d'une superficie d'au moins 15 m2 comprenant un lavabo et qui doit rendre possible la
 fabrication de médicaments;
-Source SILGENEVE PUBLIC, 14
-
-rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
 e) un local ou une armoire anti-feu, rendant possible l'application stricte des prescriptions concernant les
 substances explosives ou facilement inflammables;
 f) une zone réservée au travail administratif;
@@ -1059,23 +1062,24 @@ de locaux lors de travaux ou l'exploitation d'une structure temporaire lors d'un
 d'exploitation provisoire peut être délivrée.
 
 Section 2
+Art. 89
 
 Personnel
 
-Art. 89
 Responsable du commerce d’optique
+
+Source SILGENEVE PUBLIC, 15
+
+rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
 1 Le responsable d'un commerce d'optique (ci-après : responsable) doit être inscrit au registre des opticiens a
+
 ou des optométristes. Il ne peut être inscrit au registre des opticiens b que si le commerce ne compte que des
 opticiens du groupe b. Il doit être au bénéfice d'une assurance responsabilité civile professionnelle telle que
 prévue à l'article 85 de la loi.
 2 Un opticien ne peut être responsable que d'un seul commerce.
 3 Deux opticiens au plus peuvent se partager la responsabilité d'un même commerce, à condition de remplir
 tous les deux les conditions personnelles liées à l'autorisation d'exploitation.
-Source SILGENEVE PUBLIC, 15
-
-rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
 4 Le titulaire de l'autorisation d'exploitation d'un commerce d'optique informe immédiatement le pharmacien
-
 cantonal de tout changement concernant le responsable.
 Art. 90
 Remplacement du responsable
@@ -1135,19 +1139,25 @@ Sanctions
 Toute infraction au présent règlement peut faire l'objet de sanctions prévues dans la loi.
 
 Titre IV
+Art. 98
 
 Dispositions finales et transitoires
-
-Art. 98
 Clause abrogatoire
+Source SILGENEVE PUBLIC, 16
+
+rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
 Le règlement sur les institutions de santé, du 22 août 2006, est abrogé.
 Art. 99
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-
-Source SILGENEVE PUBLIC, 16
-
-rsGE K 2 05.06: Règlement sur les institutions de santé (RISanté)
+Art. 100(3) Disposition transitoire
+Modification du 10 septembre 2025
+Les pharmaciennes et pharmaciens exerçant sous surveillance sans droit de remplacement, ainsi que les
+assistantes-pharmaciennes et assistants-pharmaciens et les préparatrices et préparateurs en pharmacie au
+bénéfice d'un droit de remplacement en vertu de l'article 84, alinéa 5, du règlement sur les professions de la
+santé, du 30 mai 2018, disposent d'un délai transitoire au 31 mai 2028 pour se conformer à l'exigence du
+caractère exceptionnel du remplacement de l'article 62, alinéa 3, du présent règlement, dans sa teneur issue
+de la modification du 10 septembre 2025.
 
 RSG
 
@@ -1158,6 +1168,7 @@ Modifications :
 1. n. : 51/7; n.t. : 45/3, 46/1c, 46/1e, 55/2
 2. n.t. : rectification selon 7C/1, B 2 05 (5/1,
 16/3, 52/1, 56/1)
+3. n. : 100; n.t. : 62
 
 Date
 d'adoption
@@ -1174,5 +1185,9 @@ vigueur
 
 17.03.2021
 27.02.2024
+
+10.09.2025
+
+17.09.2025
 
 Source SILGENEVE PUBLIC, 17
