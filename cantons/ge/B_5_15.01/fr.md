@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2020-12-23"
-source: "https://www.lexfind.ch/tolv/239464/fr"
+version: "2025-09-17"
+source: "https://www.lexfind.ch/tolv/255683/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 15.01: Règlement d’application de la loi concernant le traitement et
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 23 décembre 2020
+Dernières modifications au 17 septembre 2025
 
 Règlement d’application de la loi
 concernant le traitement et les
@@ -49,14 +49,14 @@ Art. 3(15) Traitement initial
 2 La personne candidate ayant acquis antérieurement à son engagement une expérience utile au poste qu'il
 doit occuper peut bénéficier d'une majoration du traitement initial correspondant à une annuité de la classe
 d'engagement par année d'expérience reconnue. Les années d'expérience sont prises en considération à partir
-de l'âge de 18 ans; les fractions d'année n'entrent pas en ligne de compte.(23)
+de l'âge de 18 ans; les fractions d'année n'entrent pas en ligne de compte. (23)
 3 Les articles 7 à 9 du présent règlement s'appliquent à la personne ayant interrompu son activité à l'Etat pour
 assumer exclusivement des tâches éducatives. Le traitement ainsi obtenu ne peut être inférieur à celui
 découlant de l'application de l'alinéa 2 ci-dessus.
 4 Les années consacrées exclusivement à l'éducation des enfants par la personne candidate sont prises en
 considération dans la fixation du traitement initial à raison d'une annuité supplémentaire de la classe
-d'engagement pour 2 années, les années impaires étant arrondies à l'unité supérieure; 5 annuités au plus
-peuvent être accordées.
+d'engagement pour 2 années, les années impaires étant arrondies à l'unité supérieure; 6 annuités au plus
+peuvent être accordées.(50)
 Art. 4(15) Code complémentaire 9
 En principe, seuls les candidats qualifiés peuvent être engagés; toutefois si, lors de son engagement, le futur
 titulaire n'a pas encore le titre correspondant au niveau d'exigence requis pour la fonction, il se voit attribuer le
@@ -125,7 +125,7 @@ c) une annuité et un coulissement dans la nouvelle classe lorsque la nouvelle f
 au-dessus de la fonction antérieure;
 d) le niveau salarial du titulaire promu ne peut être inférieur aux normes fixées à l’article 3.
 5 Pour les collaborateurs déjà membres de la fonction publique au 31 décembre 2008 bénéficiant d’un solde de
-compensation, le calcul s’effectue conformément à l’article 16, alinéa 5.(23)
+compensation, le calcul s’effectue conformément à l’article 16, alinéa 5. (23)
 Art. 9
 
 Changement de fonction avec rétrogradation(19)
@@ -148,7 +148,7 @@ rémunération et d’un coulissement dans la classe de sa nouvelle fonction.
 5 Les fonctionnaires en poste depuis 20 ans au moins et qui se trouvent dans cette situation pour raison de
 santé conservent leur traitement de base ancien.
 6 Pour les collaborateurs déjà membres de la fonction publique au 31 décembre 2008 bénéficiant d’un solde de
-compensation, le calcul s’effectue conformément à l’article 16, alinéa 5.(23)
+compensation, le calcul s’effectue conformément à l’article 16, alinéa 5. (23)
 Art. 10(13) Suspension d’annuité en cas d’absence prolongée
 En cas d’absence de plus de 6 mois par année civile pour cause de congés non payés, l’augmentation ordinaire
 de traitement est supprimée, sous réserve des règles régissant le congé parental.
@@ -223,8 +223,8 @@ d’une rétribution mensuelle.
 Art. 13B(1) Congé
 Un congé entraîne une modification de la date déterminante pour le calcul des années de service.
 Art. 13C(23) Mise à la retraite
-Les membres du personnel en fonction au 31 décembre 2008 ont droit à 50% du 13 e salaire lorsqu’ils prennent
-leur retraite pendant le premier semestre et à 100% du 13e salaire lorsqu’ils prennent leur retraite pendant le
+Les membres du personnel en fonction au 31 décembre 2008 ont droit à 50% du 13e salaire lorsqu’ils prennent
+leur retraite pendant le premier semestre et à 100% du 13 e salaire lorsqu’ils prennent leur retraite pendant le
 second semestre, mais au maximum à concurrence du solde de compensation restant, aux conditions
 cumulatives suivantes :
 a) ils ont accompli au moins 10 ans de service au sein de l'administration cantonale et
@@ -882,8 +882,8 @@ et contrôle de l'infection
 DM – Centre plaie et
 cicatrisation
 
-Médecin responsable de
-centre
+Médecin responsable
+de centre
 
 30
 
@@ -1196,18 +1196,16 @@ Médecin chef de service
 84
 
 EA – Service
-d'orthopédie pédiatrique
-
 Médecin adjoint agrégé
+d'orthopédie pédiatrique
 
 27
 
 85
 
 EA – Service
-d'orthopédie pédiatrique
-
 Médecin chef de service
+d'orthopédie pédiatrique
 
 30
 
@@ -2828,12 +2826,18 @@ Source SILGENEVE PUBLIC, 18
 
 rsGE B 5 15.01: Règlement d’application de la loi concernant le traitement et les diverses ...
 
+N°
+
+UO libellé
+
 Fonction /
 libellé du poste
 
 Classe
 de
 fonction
+
+238
 
 SM – Service des
 maladies osseuses
@@ -2981,12 +2985,6 @@ Médecin informaticien
 RSG
 
 Intitulé
-
-N°
-
-UO libellé
-
-238
 
 B 5 15.01 R d’application de la loi
 concernant le traitement et les
@@ -3273,6 +3271,7 @@ a. : annexe (3.7 (d. : 3.8-3.10 >> 3.7-3.9),
 47. n.t. : 11D
 48. n.t. : 13E/1
 49. n. : 13H, 13I
+50. n.t. : 3/4
 
 15.10.2014
 
@@ -3282,10 +3281,12 @@ a. : annexe (3.7 (d. : 3.8-3.10 >> 3.7-3.9),
 17.07.2019
 19.08.2020
 16.12.2020
+10.09.2025
 
 25.11.2015
 24.07.2019
 26.08.2020
 23.12.2020
+17.09.2025
 
 Source SILGENEVE PUBLIC, 22
