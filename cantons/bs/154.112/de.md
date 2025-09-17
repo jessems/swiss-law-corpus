@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.112"
 title: "Personalreglement der Gerichte"
 lang: "de"
-version: "2021-01-21"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.112/versions/5164/show_as_json"
+version: "2025-09-18"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.112/versions/6751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5255"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalreglement der Gerichte
 
-Vom 15. Mai 2017 (Stand 21. Januar 2021)
+Vom 15. Mai 2017 (Stand 18. September 2025)
 
 Der Gerichtsrat des Kantons Basel-Stadt,
 
@@ -93,6 +93,16 @@ beschliesst:
 
 <sup>1</sup> Das Appellationsgericht legt die Entschädigung der protokollführenden Personen an den Sitzungen der Einzelrichterinnen oder Einzelrichter für Zwangsmassnahmen im Ausländerrecht sowie die Entschädigung für einen entsprechenden Bereitschaftsdienst mit einer vom Gerichtsrat zu genehmigenden Richtlinie fest.
 
+###### § 8d \* Arbeitszeit und Ferien für Gerichtspräsidien
+
+<sup>1</sup> Die Gerichtspräsidien arbeiten im Modell der Vertrauensarbeitszeit.
+
+<sup>2</sup> Die Gerichtspräsidien beziehen ihre Ferien in Orientierung an der personalrechtlichen Regelung selbstverantwortlich und in Absprache mit ihren Kolleginnen und Kollegen. Ferien können grundsätzlich nicht ins Folgejahr übertragen werden. Es besteht kein Anspruch auf Auszahlung nicht bezogener Ferien.
+
+<sup>3</sup> Gerichtspräsidien sind im Umfang des personalrechtlichen Mutterschafts- und Vaterschaftsurlaubs von der Erfüllung ihrer Amtspflichten dispensiert.
+
+<sup>4</sup> Die jeweilige Präsidienkonferenz kann einem Präsidiumsmitglied auf entsprechendes Gesuch in besonderen Fällen unbezahlten Urlaub gewähren, soweit dies der Gerichtsbetrieb zulässt.
+
 # 4. Instanzenzug
 
 ###### § 9 Anfechtung von Verfügungen
@@ -127,6 +137,7 @@ KB 07.10.2017
 | 25.02.2019 | 01.04.2019 | § 8c | eingefügt | KB 27.03.2019 |
 | 26.10.2020 | 21.01.2021 | Titel 5. | eingefügt | KB 16.01.2021 |
 | 26.10.2020 | 21.01.2021 | § 10 | eingefügt | KB 16.01.2021 |
+| 19.08.2025 | 18.09.2025 | § 8d | eingefügt | KB 13.09.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -138,6 +149,7 @@ KB 07.10.2017
 | § 8a | 16.04.2018 | 21.06.2018 | eingefügt | KB 16.06.2018 |
 | § 8b | 25.02.2019 | 01.04.2019 | eingefügt | KB 27.03.2019 |
 | § 8c | 25.02.2019 | 01.04.2019 | eingefügt | KB 27.03.2019 |
+| § 8d | 19.08.2025 | 18.09.2025 | eingefügt | KB 13.09.2025 |
 | Titel 5. | 26.10.2020 | 21.01.2021 | eingefügt | KB 16.01.2021 |
 | § 10 | 26.10.2020 | 21.01.2021 | eingefügt | KB 16.01.2021 |
 
