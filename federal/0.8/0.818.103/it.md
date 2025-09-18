@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Regolamento sanitario internazionale (2005) del 23 maggio 2005 (con allegati)"
 lang: "it"
-version: "2024-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20240531/it/xml/fedlex-data-admin-ch-eli-cc-2007-343-20240531-it-xml-2.xml"
+version: "2025-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20250919/it/xml/fedlex-data-admin-ch-eli-cc-2007-343-20250919-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Regolamento sanitario internazionale (2005)[^1]
 
 Adottato alla cinquantottesima Assemblea mondiale della Sanità il 23 maggio 2005<br>Entrato in vigore per la Svizzera il 15 giugno 2007
 
-(Stato 31 maggio 2024)
+(Stato 19 settembre 2025)
 
 La cinquantottesima Assemblea mondiale della Sanità,
 
@@ -1132,7 +1132,7 @@ Allegato 2
 
 | **Eventi rilevati da un sistema di sorveglianza nazionale (vedere allegato 1)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Un caso di una delle seguenti malattie è insolito o inaspettato e può avere un grave impatto sulla sanità pubblica, per questo deve essere notificato****<sup>ab</sup>****:****–****Vaiolo****–****Poliomielite dovuta a un poliovirus selvaggio****–****Influenza umana causata da un nuovo sottotipo****–****Sindrome respiratoria acuta grave (SARS)** |  |  |  | **Qualsiasi evento di potenziale interesse sanitario internazionale, inclusi quelli con causa o fonte sconosciuta e quelli relativi a eventi o malattie diversi da quelli elencati nel riquadro a sinistra e nel riquadro a destra richiedono l’utilizzo dell’algoritmo.** |  |  |  | **Qualsiasi evento relativo****<br>alle seguenti malattie deve sempre determinare****<br>l’utilizzo dell’algoritmo, in quanto tali malattie hanno dimostrato la capacità di causare un grave impatto sanitario e di diffondersi rapidamente a livello internazionale****<sup>b</sup>****:****–****Colera****–****Peste polmonare****–****Febbre gialla****–****Febbri emorragiche****<br>****virali (Ebola, Lassa, Marburg)****–****Febbre del Nilo Occidentale (West Nile Fever)****–****Altre malattie di speciale interesse nazionale o regionale, ad esempio dengue, febbre della****<br>****Rift Valley e malattia meningococcica.**[tab] |  |  |  |  |  |  |  |  |  |  |
+| **Un caso di una delle seguenti malattie è insolito o inaspettato e può avere un grave impatto sulla sanità pubblica, per questo deve essere notificato****<sup>ab</sup>****:****–****Vaiolo****–****Poliomielite dovuta a un poliovirus selvaggio****–****Influenza umana causata da un nuovo sottotipo****–****Sindrome respiratoria acuta grave (SARS)** |  |  |  | **Qualsiasi evento di potenziale interesse sanitario internazionale, inclusi quelli con causa o fonte sconosciuta e quelli relativi a eventi o malattie diversi da quelli elencati nel riquadro a sinistra e nel riquadro a destra richiedono l’utilizzo dell’algoritmo.** |  |  |  | **Qualsiasi evento relativo****<br>alle seguenti malattie deve sempre determinare****<br>l’utilizzo dell’algoritmo, in quanto tali malattie hanno dimostrato la capacità di causare un grave impatto sanitario e di diffondersi rapidamente a livello internazionale****<sup>b</sup>****:****–****Colera****–****Peste polmonare****–****Febbre gialla****–****Febbri emorragiche****<br>****virali (Ebola, Lassa, Marburg)****–****Febbre del Nilo Occidentale (West Nile Fever)****–****Altre malattie di speciale interesse nazionale o regionale, ad esempio dengue, febbre della****<br>****Rift Valley e malattia meningococcica.** |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  | **L’evento ha un impatto****<br>sanitario grave?** |  |  |  |  |  |  |  |  |  |  |
 |  |  | **L’evento è insolito o inaspettato?** |  |  |  |  | **L’evento è insolito o inaspettato?** |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | **Esiste un rischio significativo****<br>di diffusione internazionale?** |  |  |  |  | **Esiste un rischio significativo di diffusione internazionale?** |  |  |  |  |  |  |  |  |
@@ -1218,10 +1218,10 @@ Allegato 3
 | Scorte |  |  | Altri |  |  |  |  |
 | Stive/carico |  |  |  |  |  |  |  |
 | Alloggi: |  |  |  |  |  |  |  |
-| – equipaggio | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
-| – ufficiali | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
-| – passeggeri | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
-| – coperta | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
+| – equipaggio |  |  |  |  |  |  |  |
+| – ufficiali |  |  |  |  |  |  |  |
+| – passeggeri |  |  |  |  |  |  |  |
+| – coperta |  |  |  |  |  |  |  |
 | Acqua potabile |  |  |  |  |  |  |  |
 | Acque di scarico |  |  |  |  |  |  |  |
 | Casse di zavorra |  |  |  |  |  |  |  |
@@ -1706,7 +1706,7 @@ Emendamenti agli articoli 55, 59, 61, 62 e 63 del Regolamento sanitario internaz
 
 In conformità con l’articolo 61 del Regolamento sanitario internazionale, i seguenti Stati contraenti hanno informato il Segretario generale dell'OMS di rifiutare i presenti emendamenti: Iran, Nuova Zelanda, Paesi Bassi e Slovacchia.
 
-[^1]: Revisione totale del R sanitario internazionale del 25 lug. 1969 (RS 0.818.102).
+[^1]: Revisione totale del R sanitario internazionale del 25 lug. 1969 (RS 0.818.102). Il presente regolamento è ancora applicabile per la Svizzera nei suoi rapporti con le Parti contraenti che non hanno ratificato gli emendamenti della risoluzione WHA77.17 (2024) (RS 0.818.103.2).
 [^2]: RS 0.810.1; Organizzazione Mondiale della Sanità.
 [^3]: RS 0.120
 [^4]: Nuovo testo giusta l’emendamento del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
