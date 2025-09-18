@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Internationale Gesundheitsvorschriften (2005) vom 23. Mai 2005 (mit Anlagen)"
 lang: "de"
-version: "2024-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20240531/de/xml/fedlex-data-admin-ch-eli-cc-2007-343-20240531-de-xml-2.xml"
+version: "2025-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20250919/de/xml/fedlex-data-admin-ch-eli-cc-2007-343-20250919-de-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Angenommen an der 58. Weltgesundheitsversammlung am 23. Mai 2005
 
 Für die Schweiz in Kraft getreten am 15. Juni 2007
 
-(Stand am 31. Mai 2024)
+(Stand am 19. September 2025)
 
 Die achtundfünfzigste Weltgesundheitsversammlung,
 
@@ -1222,10 +1222,10 @@ Anlage 3
 | Lagerräume |  |  | andere |  |  |  |  |
 | Laderaum (-räume)/Fracht |  |  |  |  |  |  |  |
 | Unterkünfte: |  |  |  |  |  |  |  |
-| – Besatzungsmitglieder | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
-| – Offiziere | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
-| – Fahrgäste | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
-| – Deck | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
+| – Besatzungsmitglieder |  |  |  |  |  |  |  |
+| – Offiziere |  |  |  |  |  |  |  |
+| – Fahrgäste |  |  |  |  |  |  |  |
+| – Deck |  |  |  |  |  |  |  |
 | Trinkwasser |  |  |  |  |  |  |  |
 | Abwasser |  |  |  |  |  |  |  |
 | Ballasttanks |  |  |  |  |  |  |  |
@@ -1714,7 +1714,7 @@ Geltungsbereich am 11. August 2015
 
 Gemäss Artikel 61 der Internationalen Gesundheitsvorschriften haben die folgenden Vertragsstaaten dem Generalsekretär der WHO mitgeteilt, dass sie die vorliegenden Änderungen ablehnen: Iran, Neuseeland, Niederlande und Slowakei.
 
-[^1]: Totalrevision des Internationalen Sanitätsreglements vom 25. Juli 1969 (SR 0.818.102); Deutschland, Österreich und die Schweiz haben beschlossen, in Zukunft gemeinsam den Begriff «Internationale Gesundheitsvorschriften» (IGV) zu verwenden; diese Anpassung gilt für den ganzen Text der Vorschriften.
+[^1]: Totalrevision des Internationalen Sanitätsreglements vom 25. Juli 1969 (SR 0.818.102); Deutschland, Österreich und die Schweiz haben beschlossen, in Zukunft gemeinsam den Begriff «Internationale Gesundheitsvorschriften» (IGV) zu verwenden; diese Anpassung gilt für den ganzen Text der Vorschriften. Die vorliegende Fassung der Vorschriften gilt für die Schweiz nur noch im Verhältnis zu den Staaten, welche die Änd. der Internationalen Gesundheitsvorschriften (2005) durch Resolution WHA77.17 (2024) (SR 0.818.103.2) nicht ratifiziert haben.
 [^2]: SR 0.810.1; Weltgesundheitsorganisation
 [^3]: Deutschland (D): Herd; Österreich (A): Herd
 [^4]: SR 0.120
@@ -1741,4 +1741,4 @@ Gemäss Artikel 61 der Internationalen Gesundheitsvorschriften haben die folgend
 [^25]: D: (Tier-)Herde; A: (Tier-)Herde
 [^26]: D: Herd; A: Herd
 [^27]: www.who.int/gb/ebwha/pdf_files/A61/A61_7-fr.pdf
-[^28]: Das vollständige Dokument kann auf der Internetseite der Internationalen Zivilluftfahrt-Organisation eingesehen oder bestellt werden, siehe: www.icao.int/safety/aviation-medicine/Pages/default.aspx.
+[^28]: Das vollständige Dokument kann auf der Internetseite der Internationalen Zivilluftfahrt-Organisation eingesehen oder bestellt werden, siehe: www.icao.int/safety/aviation-medicine/Pages/default.aspx .

@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Règlement sanitaire international (2005) du 23 mai 2005 (avec annexes)"
 lang: "fr"
-version: "2024-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20240531/fr/xml/fedlex-data-admin-ch-eli-cc-2007-343-20240531-fr-xml-2.xml"
+version: "2025-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20250919/fr/xml/fedlex-data-admin-ch-eli-cc-2007-343-20250919-fr-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Adopté par la Cinquante-huitième Assemblée mondiale de la Santé le 23 mai 20
 
 Entré en vigueur pour la Suisse le 15 juin 2007
 
-(État le 31 mai 2024)
+(État le 19 septembre 2025)
 
 La Cinquante-huitième Assemblée mondiale de la Santé,
 
@@ -1178,20 +1178,20 @@ Les exemples figurant dans la présente annexe n’ont pas de caractère contrai
 |  | 11. *L’événement a-t-il suscité des demandes d’informations supplémentaires de la part de responsables étrangers ou de médias internationaux?* |
 |  | Y a-t-il un risque important de restrictions aux echanges ou aux voyages internationaux? Répondre «oui» si l’on a répondu «oui» aux questions 8, 9, 10 ou 11 <br>ci-dessus. |
 
-Les États Parties ayant répondu « oui » à la question de savoir si l’événement satisfait à deux des quatre critères (I–IV) énoncés ci-dessus doivent adresser une notification à l’OMS, en vertu de l’art. 6 du Règlement sanitaire international.
+Les États Parties ayant répondu «oui» à la question de savoir si l’événement satisfait à deux des quatre critères (I–IV) énoncés ci-dessus doivent adresser une notification à l’OMS, en vertu de l’art. 6 du Règlement sanitaire international.
 
 Annexe 3
 
 # Modèle de certificat d’exemption de contrôle sanitaire de navire/certificat de contrôle sanitaire de navire
 
-| Port: …………….....…………… Date: ……...…………………… |
+| Port: ………………..…………… Date: …………………………… |
 |---|
 | Le présent certificat rend compte de l’inspection et: |
 | 1. de l’exemption du contrôle ou |
 | 2. des mesures appliquées |
-| Nom du navire ou du bateau de navigation intérieure: ……...………………… Pavillon: ……...………………… N<sup>o</sup>: d’immatriculation/OMI: ……...…………… |
-| Au moment de l’inspection, les cales étaient déchargées/chargées de ......…..................... tonnes de cargaison |
-| Nom et adresse du bureau d’inspection ………….......……………… |
+| Nom du navire ou du bateau de navigation intérieure: ………………………… Pavillon: ………………………… N<sup>o</sup>: d’immatriculation/OMI: …………………… |
+| Au moment de l’inspection, les cales étaient déchargées/chargées de ………………………… tonnes de cargaison |
+| Nom et adresse du bureau d’inspection ……………….……………… |
 
 | Certificat d’exemption de contrôle sanitaire de navire |  | Certificat de contrôle sanitaire de navire |
 |---|---|---|
@@ -1202,11 +1202,11 @@ Annexe 3
 | Cambuse |  |  | Journal de bord |  |  |  |  |
 | Entrepôts de stockage |  |  | Autres |  |  |  |  |
 | Cale(s)/cargaison |  |  |  |  |  |  |  |
-| [tab]Quartiers: | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
-| – postes d’équipage | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
-| – carré des officiers | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
-| – cabines des passagers | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
-| – pont | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] | [tab] |
+| [tab]Quartiers: |  |  |  |  |  |  |  |
+| – postes d’équipage |  |  |  |  |  |  |  |
+| – carré des officiers |  |  |  |  |  |  |  |
+| – cabines des passagers |  |  |  |  |  |  |  |
+| – pont |  |  |  |  |  |  |  |
 | Eau potable |  |  |  |  |  |  |  |
 | Eaux usées |  |  |  |  |  |  |  |
 | Ballast |  |  |  |  |  |  |  |
@@ -1327,7 +1327,7 @@ Annexe 6
 
 Modèle de certificat international de vaccination ou de certificat attestant l’administration d’une prophylaxie
 
-Nous certifions que [nom] …..…………………………. né(e) le ………….………, de sexe .…………….. et de nationalité .……………………………………………, document d’identification national, le cas échéant ………... <br>dont la signature suit ………………………………………
+Nous certifions que [nom] …..…………………………. né(e) le ………….………, de sexe .…………….. et de nationalité .……………………………………………, document d’identification national, le cas échéant ………… <br>dont la signature suit ………………………………………
 
 a été vacciné(e) ou a reçu des agents prophylactiques à la date indiquée contre: (nom de la maladie ou de l’affection) ………………………………………………………
 
@@ -1427,11 +1427,11 @@ Effectif de l’équipage ……………….. Nombre de passagers à bord …�
 
 3) Le nombre total de passagers malades au cours du voyage a-t-il été supérieur à la normale/au nombre escompté? oui ……… non ……… Quel a été le nombre de malades? ………….
 
-4) Y a-t-il actuellement des malades à bord ? oui …… non …… Si oui, donner les détails dans le tableau ci-contre.
+4) Y a-t-il actuellement des malades à bord? oui …… non …… Si oui, donner les détails dans le tableau ci-contre.
 
 5) Un médecin a-t-il été consulté? oui …… non …… Si oui, donner les détails du traitement ou des avis médicaux dans le tableau ci-contre.
 
-6) Avez-vous connaissance de l’existence à bord d’une affection susceptible d’être à l’origine d’une infection ou de la propagation d’une maladie ? oui …… non …… Si oui, donner les détails dans le tableau ci-contre.
+6) Avez-vous connaissance de l’existence à bord d’une affection susceptible d’être à l’origine d’une infection ou de la propagation d’une maladie? oui …… non …… Si oui, donner les détails dans le tableau ci-contre.
 
 7) Des mesures sanitaires quelconques (quarantaine, isolement, désinfection ou décontamination, par ex.) ont-elles été prises à bord? oui …..… non …….. Si oui, préciser lesquelles, le lieu et la date ………………………
 
@@ -1453,13 +1453,13 @@ Effectif de l’équipage ……………….. Nombre de passagers à bord …�
   - i) un érythème ou une éruption cutanée aigus;
   - ii) de forts vomissements (non provoqués par le mal de mer);
   - iii) une diarrhée sévère, ou
-  - a) des convulsions récurrentes.
+  - des convulsions récurrentes.
 
 Je déclare que les renseignements et réponses figurant dans la présente déclaration de santé (y compris le tableau) sont, à ma connaissance, exacts et conformes à la vérité.
 
-| Date …………… | Signé: …………..………...................………… Capitaine |
+| Date …………… | Signé: …………..……………………….……<br> Capitaine |
 |---|---|
-|  | Contresigné: …………….….........…………..... <br> Médecin de bord (s’il y a lieu) |
+|  | Contresigné: …………….……………………<br> Médecin de bord (s’il y a lieu) |
 
 ## Pièce jointe au modèle de déclaration maritime de santé
 
@@ -1480,7 +1480,7 @@ Nom et numéro de siège ou fonction des personnes à bord atteintes de maladies
 
 …………………………………………………………………………………………<br>…………………………………………………………………………………………
 
-Renseignements détaillés sur chaque désinsectisation ou autre opération sanitaire (lieu, date, heure, méthode) effectuée au cours du vol. S’il n’y a pas eu de désinsectisation en cours de vol, donner des précisions sur la désinsectisation la plus récente ………………………………………………………………………………... …………………………………………………………………………………………
+Renseignements détaillés sur chaque désinsectisation ou autre opération sanitaire (lieu, date, heure, méthode) effectuée au cours du vol. S’il n’y a pas eu de désinsectisation en cours de vol, donner des précisions sur la désinsectisation la plus récente ………………………………………………………………………………… …………………………………………………………………………………………
 
 Signature, s’il y a lieu, avec date et heure …………………………
 
@@ -1568,7 +1568,6 @@ Champ d’application le 11 août 2015
 | Haïti |  |  | 15 juin | 2007 |
 | Honduras |  |  | 15 juin | 2007 |
 | Hongrie |  |  | 15 juin | 2007 |
-| Îles Cook |  |  | 15 juin | 2007 |
 | Îles Marshall |  |  | 15 juin | 2007 |
 | Îles Salomon |  |  | 15 juin | 2007 |
 | Inde* |  |  | 8 août | 2007 |
@@ -1620,9 +1619,10 @@ Champ d’application le 11 août 2015
 | Nicaragua |  |  | 15 juin | 2007 |
 | Niger |  |  | 15 juin | 2007 |
 | Nigéria |  |  | 15 juin | 2007 |
-| Nioué |  |  | 15 juin | 2007 |
 | Norvège |  |  | 15 juin | 2007 |
 | Nouvelle-Zélande |  |  | 15 juin | 2007 |
+| Îles Cook |  |  | 15 juin | 2007 |
+| Nioué |  |  | 15 juin | 2007 |
 | Oman |  |  | 15 juin | 2007 |
 | Ouganda |  |  | 15 juin | 2007 |
 | Ouzbékistan |  |  | 15 juin | 2007 |
@@ -1644,10 +1644,10 @@ Champ d’application le 11 août 2015
 | Royaume-Uni |  |  | 15 juin | 2007 |
 | Russie |  |  | 15 juin | 2007 |
 | Rwanda |  |  | 15 juin | 2007 |
-| Sainte-Lucie |  |  | 15 juin | 2007 |
 | Saint-Kitts-et-Nevis |  |  | 15 juin | 2007 |
 | Saint-Marin |  |  | 15 juin | 2007 |
 | Saint-Vincent-et-les Grenadines |  |  | 15 juin | 2007 |
+| Sainte-Lucie |  |  | 15 juin | 2007 |
 | Samoa |  |  | 15 juin | 2007 |
 | Sao Tomé-et-Principe |  |  | 15 juin | 2007 |
 | Sénégal |  |  | 15 juin | 2007 |
@@ -1685,14 +1685,13 @@ Champ d’application le 11 août 2015
 | Yémen |  |  | 15 juin | 2007 |
 | Zambie |  |  | 15 juin | 2007 |
 | Zimbabwe |  |  | 15 juin | 2007 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la santé (OMS): www.who.int/fr ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> Déclarations de la Présidence au nom des États parties à l’Union européenne. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la santé (OMS): www.who.int/fr ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Déclarations de la Présidence au nom des États parties à l’Union européenne. |  |  |  |  |
 
 Amendements des art. 55, 59, 61, 62 et 63 du Règlement sanitaire international
 
 Le 28 mai 2022, la soixante-quinzième Assemblée mondiale de la Santé a adopté les amendements des art. 55, 59, 61, 62 et 63 du Règlement sanitaire international. Les articles modifiés, listés ci-après, sont entrés en vigueur pour les États Parties en vertu de l’article 59 du Règlement sanitaire international le 31 mai 2024[^14].
 
-[^1]: Révision totale du Règlement sanitaire international du 25 juil. 1969 (RS 0.818.102)
+[^1]: Révision totale du Règlement sanitaire international du 25 juil. 1969 (RS 0.818.102). La présente version du règlement n’est encore valable pour la Suisse que dans les rapports avec les États contractants qui n’ont pas ratifié les Am. de la résolution WHA77.17 (2024) (RS 0.818.103.2).
 [^2]: RS 0.810.1; Organisation mondiale de la Santé
 [^3]: RS 0.120
 [^4]: Nouvelle teneur selon l’amendement du 28 mai 2022, en vigueur depuis le 31 mai 2024 (RO 2024 329).
