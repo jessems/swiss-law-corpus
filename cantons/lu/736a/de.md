@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2025-09-02"
-source: "https://www.lexfind.ch/tolv/255465/de"
+version: "2025-09-23"
+source: "https://www.lexfind.ch/tolv/255708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 2. September 2025)
+vom 4. Juli 2017 (Stand 23. September 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 20131
@@ -222,6 +222,7 @@ Malters *
 Udligenswil *
 Nottwil *
 Eschenbach *
+Zell *
 
 30. Oktober 2023
 9. Juni 2024
@@ -236,6 +237,7 @@ Eschenbach *
 25. November 2024
 6. Juni 2024
 9. Juni 2024
+22. August 2024
 
 24. Januar 2025
 4. Februar 2025
@@ -250,6 +252,7 @@ Eschenbach *
 1. Juli 2025
 18. August 2025
 2. September 2025
+23. September 2025
 
 4
 
@@ -619,6 +622,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Nottwil"
 Ziff. 1 Abs. 1, Tabelle,
 "Eschenbach"
+Ziff. 1 Abs. 1, Tabelle,
+"Zell"
 
 5
 Beschlussdatum
@@ -808,6 +813,14 @@ G 2025-065
 eingefügt
 
 G 2025-067
+
+23.09.2025
+
+23.09.2025
+
+eingefügt
+
+G 2025-071
 
 6
 
@@ -1227,6 +1240,10 @@ Inkrafttreten
 
 02.09.2025
 
+23.09.2025
+
+23.09.2025
+
 Element
 Ziff. 1 Abs. 1, Tabelle,
 "Schwarzenberg"
@@ -1274,6 +1291,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Nottwil"
 Ziff. 1 Abs. 1, Tabelle,
 "Eschenbach"
+Ziff. 1 Abs. 1, Tabelle,
+"Zell"
 
 Änderung
 eingefügt
@@ -1368,3 +1387,7 @@ G 2025-065
 eingefügt
 
 G 2025-067
+
+eingefügt
+
+G 2025-071
