@@ -4,14 +4,14 @@ sr: "0.631.244.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/479_476_493"
 title: "Convenzione doganale del 6 dicembre 1961 concernente libretti A.T.A. per l'ammissione temporanea delle merci (Convenzione A.T.A.) (con All.)"
 lang: "it"
-version: "2020-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20200717/it/xml/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20200717-it-xml-2.xml"
+version: "2025-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20250924/it/xml/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20250924-it-xml.xml"
 format: "akn"
 ---
 
 0.631.244.57
 
-RU **1963** 493; FF **1962** II 1177 ediz. ted. 1161 ediz. franc.
+<sup></sup>RU **1963** 493; FF **1962** II 1177 ediz. ted. 1161 ediz. franc.
 
 Traduzione
 
@@ -19,15 +19,9 @@ Convenzione doganale<br>concernente libretti A.T.A.<br>per l’ammissione tempor
 
 (Convenzione A.T.A.)
 
-Conchiusa a Bruxelles il 6 dicembre 1961
+Conchiusa a Bruxelles il 6 dicembre 1961<br>Approvata dall’Assemblea federale il 7 marzo 1963[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 30 luglio 1963<br>Entrata in vigore per la Svizzera il 31 luglio 1963
 
-Approvata dall’Assemblea federale il 7 marzo 1963[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 30 luglio 1963
-
-Entrata in vigore per la Svizzera il 31 luglio 1963
-
-(Stato 17 luglio 2020)
+(Stato 24 settembre 2025)
 
 *Preambolo*
 
@@ -306,7 +300,7 @@ Allegato
 
 # Modello dei libretti A.T.A.[^9]
 
-Campo d’applicazione il 17 luglio 2020
+Campo d’applicazione il 24 settembre 2025
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -371,6 +365,7 @@ Campo d’applicazione il 17 luglio 2020
 | Russia | 18 aprile | 1996 A | 18 luglio | 1996 |
 | Senegal | 14 ottobre | 1977 A | 14 gennaio | 1978 |
 | Serbia | 27 dicembre | 2001 A | 27 marzo | 2002 |
+| Seycelles | 15 novembre | 2023 A | 15 febbraio | 2024 |
 | Singapore | 14 novembre | 1983 A | 14 febbraio | 1984 |
 | Slovacchia | 5 febbraio | 1993 S | 5 febbraio | 1993 |
 | Slovenia | 23 novembre | 1992 A | 23 febbraio | 1993 |
@@ -386,7 +381,7 @@ Campo d’applicazione il 17 luglio 2020
 | Turchia<sup>*</sup> | 23 agosto | 1974 A | 23 novembre | 1974 |
 | Ungheria | 22 novembre | 1965 A | 23 febbraio | 1966 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale delle dogane: www.wcoomd.org/ > Français > A notre propos > Conventions et Accords, oppure ottenuti presso la Direzione delle Dogane, Sezione Affari Internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Dal 20 ott. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>a</sup> Dal 20 ott. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 
 Riserve e dichiarazioni
 
