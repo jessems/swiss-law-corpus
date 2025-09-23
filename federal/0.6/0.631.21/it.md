@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protocollo del 26 giugno 1999 di emendamento della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l'armonizzazione dei regimi doganali (appendici)"
 lang: "it"
-version: "2020-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20200121/it/xml/fedlex-data-admin-ch-eli-cc-2007-342-20200121-it-xml-2.xml"
+version: "2025-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20250924/it/xml/fedlex-data-admin-ch-eli-cc-2007-342-20250924-it-xml.xml"
 format: "akn"
 ---
 
@@ -25,9 +25,9 @@ Ratificato con strumenti depositati dalla Svizzera il 26 giugno 2004
 
 Entrato in vigore per la Svizzera il 3 febbraio 2006
 
-(Stato 21 gennaio 2020)
+(Stato 24 settembre 2025)
 
-Le Parti contraenti della Convenzione internazionale per la semplificazione e l’armonizzazione dei regimi doganali (firmata a Kyoto il 18 maggio 1973*[^1]* ed <br>entrata in vigore il 25 settembre 1974),
+Le Parti contraenti della Convenzione internazionale per la semplificazione e l’armonizzazione dei regimi doganali (firmata a Kyoto il 18 maggio 1973[^1] ed <br>entrata in vigore il 25 settembre 1974),
 
 in appresso «la Convenzione»,
 
@@ -2573,13 +2573,13 @@ Le Parti contraenti che accettano il presente Capitolo specificano quali sono le
 
 Appendice I
 
-|  | 1. Exporter (name, address, countryExportateur (nom, adresse, pays)Exporteur (Name, Adresse, Land)Esportatore (nome, indirizzo, Paese)[tab][tab] |  |  | 2. Number – Numéro – Nummer – Numero CERTIFICATE OF ORIGIN CERTIFICAT D’ORIGINE URSPRUNGSZEUGNIS CERTIFICATO D’ORIGINE |  |  |  |  |
+|  | 1. Exporter (name, address, countryExportateur (nom, adresse, pays)Exporteur (Name, Adresse, Land)Esportatore (nome, indirizzo, Paese) |  |  | 2. Number – Numéro – Nummer – Numero CERTIFICATE OF ORIGIN CERTIFICAT D’ORIGINE URSPRUNGSZEUGNIS CERTIFICATO D’ORIGINE |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|
-|  | 3. Consignee (name, address, country)Destinataire (nom, adresse, pays)Empfänger (Name, Adresse, Land)Destinatario (nome, indirizzo, Paese)[tab][tab] |  |  |  |  |  |  |  |
-|  | 4. Particulars of transport<br>(where required)Renseignements relatifs au transport (le cas échéant)Angaben über die Beförderung<br>(sofern verlangt)Indicazioni relative al trasporto <br>(se necessario)[tab][tab] |  |  |  |  |  |  |  |
-|  | 5. Marks & Numbers:<br>Number and kind of packages: <br>Description of the goodsMarques et numéros:<br>Nombre et nature des colis: <br>Désignation des marchandisesZeichen und Nummern:<br>Anzahl und Art der Packstücke: <br>WarenbezeichnungMarchi e numeri:<br>Numero e natura dei colli: <br>Designazione delle merci[tab][tab] |  |  | 6. Gross weightPoids brutBruttogewichtPeso lordo |  |  | 7. |  |
+|  | 3. Consignee (name, address, country)Destinataire (nom, adresse, pays)Empfänger (Name, Adresse, Land)Destinatario (nome, indirizzo, Paese) |  |  |  |  |  |  |  |
+|  | 4. Particulars of transport<br>(where required)Renseignements relatifs au transport (le cas échéant)Angaben über die Beförderung<br>(sofern verlangt)Indicazioni relative al trasporto <br>(se necessario) |  |  |  |  |  |  |  |
+|  | 5. Marks & Numbers:<br>Number and kind of packages: <br>Description of the goodsMarques et numéros:<br>Nombre et nature des colis: <br>Désignation des marchandisesZeichen und Nummern:<br>Anzahl und Art der Packstücke: <br>WarenbezeichnungMarchi e numeri:<br>Numero e natura dei colli: <br>Designazione delle merci |  |  | 6. Gross weightPoids brutBruttogewichtPeso lordo |  |  | 7. |  |
 
-|  | 8. Other informationAutres renseignementsWeitere AngabenAltre indicazioni[tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab] [tab][tab] [Bild] [tab]Stamp – Timbre – Stempel – Timbro |  |  | It is hereby certified that the above-mentioned goods originate in: Il est certifié par la présente que les marchandises mentionnées ci-dessus sont originaires de: Hiermit wird bescheinigt, dass die oben erwähnten Waren folgenden Ursprung haben: Con la presente si certifica che le summenzionate merci sono originarie di: …………………………………………… …………………………………………… CERTIFYING BODY ORGANISME AYANT DELIVRE LE CERTIFICAT AUSSTELLENDE BEHÖRDE ORGANISMO AUTORIZZATO A RILASCIARE IL CERTIFICATO …………………………………………… …………………………………………… Place and date of issue Lieu et date de délivrance Ausstellungsort und -datum Luogo e data del rilascio …………………………………………… …………………………………………… Authorised signature Signature autorisée Rechtsgültige Unterschrift Firma autorizzata …………………………………………… …………………………………………… |  |
+|  | 8. Other informationAutres renseignementsWeitere AngabenAltre indicazioni [Bild] [tab]Stamp – Timbre – Stempel – Timbro |  |  | It is hereby certified that the above-mentioned goods originate in: Il est certifié par la présente que les marchandises mentionnées ci-dessus sont originaires de: Hiermit wird bescheinigt, dass die oben erwähnten Waren folgenden Ursprung haben: Con la presente si certifica che le summenzionate merci sono originarie di: …………………………………………… …………………………………………… CERTIFYING BODY ORGANISME AYANT DELIVRE LE CERTIFICAT AUSSTELLENDE BEHÖRDE ORGANISMO AUTORIZZATO A RILASCIARE IL CERTIFICATO …………………………………………… …………………………………………… Place and date of issue Lieu et date de délivrance Ausstellungsort und -datum Luogo e data del rilascio …………………………………………… …………………………………………… Authorised signature Signature autorisée Rechtsgültige Unterschrift Firma autorizzata …………………………………………… …………………………………………… |  |
 |---|---|---|---|---|---|
 
 Appendice II
@@ -2621,7 +2621,7 @@ Le regole da osservare per la compilazione del certificato d’origine e dell’
 - 3. Gli spazi non utilizzati devono essere sbarrati, in modo da rendere impossibile ogni ulteriore aggiunta.
 - 4. Se le esigenze del commercio di esportazione lo richiedono, possono essere rilasciate, oltre al certificato, una o più copie di esso.
 
-Campo d’applicazione il 21 gennaio 2020
+Campo d’applicazione il 24 settembre 2025
 
 | Stati partecipanti | Ratifica Adesione (A) Firma senza riserva di ratifica (Fi) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -2641,6 +2641,7 @@ Campo d’applicazione il 21 gennaio 2020
 | Benin | 5 gennaio | 2017 A | 5 aprile | 2017 |
 | Bhutan | 15 settembre | 2014 A | 15 dicembre | 2014 |
 | Botswana | 26 giugno | 2006 A | 26 settembre | 2006 |
+| Brasile | 5 settembre | 2019 A | 5 dicembre | 2019 |
 | Bulgaria | 17 marzo | 2004 A | 3 febbraio | 2006 |
 | Burkina Faso | 8 luglio | 2017 A | 8 ottobre | 2017 |
 | Cambogia | 28 giugno | 2014 A | 28 settembre | 2014 |
@@ -2650,7 +2651,9 @@ Campo d’applicazione il 21 gennaio 2020
 | Ceca, Repubblica | 17 settembre | 2001 | 3 febbraio | 2006 |
 | Cina | 15 giugno | 2000 Fi | 3 febbraio | 2006 |
 | Cipro | 25 ottobre | 2004 | 3 febbraio | 2006 |
+| Comore | 9 marzo | 2022 A | 12 marzo | 2022 |
 | Congo (Brazzaville) | 14 dicembre | 2017 A | 14 marzo | 2018 |
+| Congo (Kinshasa) | 25 giugno | 2022 | 25 settembre | 2022 |
 | Corea (Sud) | 19 febbraio | 2003 Fi | 3 febbraio | 2006 |
 | Costa d’Avorio | 27 giugno | 2013 A | 27 settembre | 2013 |
 | Croazia | 2 novembre | 2005 A | 3 febbraio | 2006 |
@@ -2658,6 +2661,7 @@ Campo d’applicazione il 21 gennaio 2020
 | Danimarca | 30 aprile | 2004 Fi | 3 febbraio | 2006 |
 | Dominicana, Repubblica | 28 giugno | 2012 A | 28 settembre | 2012 |
 | Egitto | 8 gennaio | 2008 A | 8 aprile | 2008 |
+| El Salvador | 6 novembre | 2023 A | 6 febbraio | 2024 |
 | Emirati Arabi Uniti | 31 maggio | 2010 A | 31 agosto | 2010 |
 | Estonia | 28 luglio | 2006 A | 28 ottobre | 2006 |
 | Eswatini | 31 ottobre | 2012 A | 31 gennaio | 2013 |
@@ -2666,10 +2670,16 @@ Campo d’applicazione il 21 gennaio 2020
 | Finlandia | 30 aprile | 2004 Fi | 3 febbraio | 2006 |
 | Francia | 22 luglio | 2004 A | 3 febbraio | 2006 |
 | Gabon | 15 novembre | 2012 A | 15 febbraio | 2013 |
+| Gambia | 24 giugno | 2023 A | 24 settembre | 2023 |
+| Georgia | 7 novembre | 2018 A | 7 febbraio | 2019 |
 | Germania | 30 aprile | 2004 Fi | 3 febbraio | 2006 |
+| Ghana | 29 agosto | 2019 A | 29 novembre | 2019 |
+| Giamaica | 7 maggio | 2021 A | 7 agosto | 2021 |
 | Giappone | 26 giugno | 2001 Fi | 3 febbraio | 2006 |
 | Giordania | 8 dicembre | 2006 A | 8 marzo | 2007 |
 | Grecia | 30 aprile | 2004 Fi | 3 febbraio | 2006 |
+| Guatemala | 10 marzo | 2022 A | 10 giugno | 2022 |
+| Honduras | 29 giugno | 2024 A | 29 settembre | 2024 |
 | India | 3 novembre | 2005 A | 3 febbraio | 2006 |
 | Indonesia | 22 agosto | 2014 A | 22 novembre | 2014 |
 | Iran | 23 febbraio | 2016 A | 23 maggio | 2016 |
@@ -2678,17 +2688,21 @@ Campo d’applicazione il 21 gennaio 2020
 | Italia | 30 aprile | 2004 Fi | 3 febbraio | 2006 |
 | Kazakistan | 19 giugno | 2009 A | 19 settembre | 2009 |
 | Kenya | 25 giugno | 2010 A | 25 settembre | 2010 |
+| Kirghizistan | 17 novembre | 2021 A | 17 febbraio | 2022 |
 | Kiribati | 11 giugno | 2018 A | 11 settembre | 2018 |
+| Kosovo | 31 gennaio | 2020 A | 30 aprile | 2020 |
 | Kuwait | 14 aprile | 2017 A | 14 luglio | 2017 |
 | Laos | 16 luglio | 2016 A | 16 ottobre | 2016 |
 | Lesotho | 15 giugno | 2000 Fi | 3 febbraio | 2006 |
 | Lettonia | 20 settembre | 2001 | 3 febbraio | 2006 |
+| Liberia | 14 dicembre | 2020 A | 14 marzo | 2021 |
 | Lituania | 27 aprile | 2004 A | 3 febbraio | 2006 |
 | Lussemburgo | 26 gennaio | 2006 A | 3 febbraio | 2006 |
 | Macedonia del Nord | 28 luglio | 2009 A | 28 ottobre | 2009 |
 | Madagascar | 29 giugno | 2007 A | 29 settembre | 2007 |
 | Malawi | 6 settembre | 2013 A | 6 dicembre | 2013 |
 | Malaysia | 30 giugno | 2008 A | 30 settembre | 2008 |
+| Maldive | 19 ottobre | 2020 A | 19 gennaio | 2021 |
 | Mali | 4 maggio | 2010 A | 4 agosto | 2010 |
 | Malta | 11 maggio | 2010 A | 11 agosto | 2010 |
 | Marocco | 16 giugno | 2000 Fi | 3 febbraio | 2006 |
@@ -2696,12 +2710,15 @@ Campo d’applicazione il 21 gennaio 2020
 | Mongolia | 1° luglio | 2006 A | 1° ottobre | 2006 |
 | Montenegro | 23 giugno | 2008 A | 23 settembre | 2008 |
 | Mozambico | 11 luglio | 2012 A | 11 ottobre | 2012 |
+| Myanmar | 2 ottobre | 2020 A | 2 gennaio | 2021 |
 | Namibia | 3 febbraio | 2006 A | 3 febbraio | 2006 |
 | Nepal | 3 febbraio | 2017 A | 3 maggio | 2017 |
+| Nicaragua | 15 febbraio | 2024 A | 15 maggio | 2024 |
 | Niger | 13 febbraio | 2015 A | 13 maggio | 2015 |
 | Nigeria | 28 giugno | 2012 A | 28 settembre | 2012 |
 | Norvegia | 9 gennaio | 2007 A | 9 aprile | 2007 |
-| Nuova Zelanda | 7 luglio | 2000 A | 3 febbraio | 2006 |
+| Nuova Zelanda |  |  |  |  |
+| Isole Cook | 13 maggio | 2019 A | 13 agosto | 2019 |
 | Oman | 6 gennaio | 2015 A | 6 aprile | 2015 |
 | Paesi Bassi | 30 aprile | 2004 Fi | 3 febbraio | 2006 |
 | Pakistan | 1° ottobre | 2004 | 3 febbraio | 2006 |
@@ -2715,9 +2732,11 @@ Campo d’applicazione il 21 gennaio 2020
 | Russia | 4 aprile | 2011 A | 4 luglio | 2011 |
 | Samoa | 27 ottobre | 2016 A | 27 gennaio | 2017 |
 | São Tomé e Príncipe | 8 maggio | 2017 A | 8 agosto | 2017 |
+| Seicelle | 29 aprile | 2025 A | 29 luglio | 2025 |
 | Senegal | 21 marzo | 2006 A | 21 giugno | 2006 |
 | Serbia | 18 settembre | 2007 A | 18 dicembre | 2007 |
 | Sierra Leone | 12 giugno | 2015 A | 12 settembre | 2015 |
+| Singapore | 25 giugno | 2022 A | 25 settembre | 2022 |
 | Slovacchia | 19 settembre | 2002 | 3 febbraio | 2006 |
 | Slovenia | 27 aprile | 2004 A | 3 febbraio | 2006 |
 | Spagna | 30 aprile | 2004 Fi | 3 febbraio | 2006 |
@@ -2727,22 +2746,24 @@ Campo d’applicazione il 21 gennaio 2020
 | Sudan | 16 agosto | 2009 A | 16 novembre | 2009 |
 | Svezia | 30 aprile | 2004 Fi | 3 febbraio | 2006 |
 | Svizzera | 26 giugno | 2004 | 3 febbraio | 2006 |
+| Tagikistan | 14 maggio | 2020 A | 14 agosto | 2020 |
 | Thailandia | 12 giugno | 2015 A | 12 settembre | 2015 |
 | Togo | 28 giugno | 2014 A | 28 settembre | 2014 |
 | Tunisia | 24 luglio | 2017 A | 24 ottobre | 2017 |
 | Turchia | 3 maggio | 2006 A | 3 agosto | 2006 |
+| Turkmenistan | 3 febbraio | 2021 A | 3 maggio | 2021 |
+| Tuvalu | 13 maggio | 2019 A | 13 agosto | 2019 |
 | Ucraina | 15 giugno | 2011 A | 15 settembre | 2011 |
 | Uganda | 27 giugno | 2002 Fi | 3 febbraio | 2006 |
 | Ungheria | 29 aprile | 2004 A | 3 febbraio | 2006 |
 | Unione europea | 30 aprile | 2004 A | 3 febbraio | 2006 |
+| Uzbekistan | 16 febbraio | 2021 A | 16 maggio | 2021 |
 | Vanuatu | 30 giugno | 2018 A | 30 settembre | 2018 |
 | Vietnam | 8 gennaio | 2008 A | 8 aprile | 2008 |
 | Yemen | 27 giugno | 2013 A | 27 settembre | 2013 |
 | Zambia | 1° luglio | 2006 | 1° ottobre | 2006 |
 | Zimbabwe | 10 febbraio | 2003 | 3 febbraio | 2006 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. <br>I testi, francese ed inglese, possono essere consultati sul sito Internet dell'Organizzazione mondiale delle dogane: www.wcoomd.org/ > Français > A notre propos > Conventions et Accords, oppure ottenuti presso la Direzione delle Dogane, Sezione Affari Internazionali, 3003 Berna. |  |  |  |  |
-
-- [tab]
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. <br>I testi, francese ed inglese, possono essere consultati sul sito Internet dell'Organizzazione mondiale delle dogane: www.wcoomd.org / > Français > A notre propos > Conventions et Accords, oppure ottenuti presso la Direzione delle Dogane, Sezione Affari Internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RS 0.631.20
 [^2]: La Svizzera non ha ratificato gli all. specifici.

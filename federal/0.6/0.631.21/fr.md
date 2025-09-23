@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protocole d'amendement du 26 juin 1999 à la Convention internationale du 18 mai 1973 pour la simplification et l'harmonisation des régimes douaniers (avec appendices)"
 lang: "fr"
-version: "2020-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20200121/fr/xml/fedlex-data-admin-ch-eli-cc-2007-342-20200121-fr-xml-2.xml"
+version: "2025-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20250924/fr/xml/fedlex-data-admin-ch-eli-cc-2007-342-20250924-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,9 +25,9 @@ Instrument de ratification déposé par la Suisse le 26 juin 2004
 
 Entré en vigueur pour la Suisse le 3 février 2006
 
-(Etat le 21 janvier 2020)
+(État le 24 septembre 2025)
 
-Les Parties contractantes à la Convention internationale pour la simplification et l’harmonisation des régimes douaniers <br>(faite à Kyoto le 18 mai 1973 et entrée en vigueur le 25 septembre 1974)*[^1]*,
+Les Parties contractantes à la Convention internationale pour la simplification et l’harmonisation des régimes douaniers <br>(faite à Kyoto le 18 mai 1973 et entrée en vigueur le 25 septembre 1974)[^1],
 
 ci-après dénommée «la Convention»,
 
@@ -39,14 +39,14 @@ considérant que, en vue d’atteindre les objectifs qui consistent:
 
 - – à éliminer les disparités entre les régimes douaniers et les pratiques douanières des Parties contractantes, qui peuvent entraver le commerce international et les autres échanges internationaux;
 - – à répondre aux besoins du commerce international et de la douane en matière de facilitation, de simplification et d’harmonisation des régimes douaniers et des pratiques douanières;
-- – à assurer l’établissement de normes adéquates en matière de contrôle douanier; et
+- – à assurer l’établissement de normes adéquates en matière de contrôle douanier, et
 - – à permettre à la douane de faire face aux changements majeurs intervenus dans le commerce et dans les méthodes et techniques administratives,
 - [tab] la Convention doit être amendée,
 
 considérant également que la Convention amendée:
 
 - – doit assurer que les principes fondamentaux régissant cette simplification et cette harmonisation ont un caractère contraignant à l’égard des Parties contractantes à cette Convention;
-- – doit permettre à la douane de se doter de procédures efficaces appuyées par des méthodes de contrôle adéquates et efficaces; et
+- – doit permettre à la douane de se doter de procédures efficaces appuyées par des méthodes de contrôle adéquates et efficaces, et
 - – permettra de parvenir à un degré élevé de simplification et d’harmonisation des régimes douaniers et des pratiques douanières, ce qui est un objectif essentiel du Conseil, et d’apporter ainsi une contribution majeure à la facilitation du commerce international,
 
 sont convenues de ce qui suit:
@@ -63,10 +63,10 @@ Les Annexes de la Convention sont remplacées par l’Annexe générale figurant
 
 <sup>1.</sup>
 
-Toute Partie contractante à la Convention peut exprimer son consentement à être liée par le présent Protocole, y compris les appendices I et II :
+Toute Partie contractante à la Convention peut exprimer son consentement à être liée par le présent Protocole, y compris les appendices I et II:
 
 - a) en le signant sans réserve de ratification;
-- b) en déposant un instrument de ratification après l’avoir signé sous réserve de ratification; ou
+- b) en déposant un instrument de ratification après l’avoir signé sous réserve de ratification, ou
 - c) en y adhérant.
 
 <sup>2.</sup> Le présent Protocole est ouvert jusqu’au 30 juin 2000, au siège du Conseil à Bruxelles, à la signature des Parties contractantes à la Convention. Après cette date, il sera ouvert à l’adhésion.
@@ -294,7 +294,7 @@ La douane exige le dépôt de la déclaration de marchandises originale et le no
 
 3.16. Norme
 
-A l’appui de la déclaration de marchandises, la douane n’exige que les documents indispensables pour permettre le contrôle de l’opération et pour s’assurer que toutes les prescriptions relatives à l’application de la législation douanière ont été observées.
+À l’appui de la déclaration de marchandises, la douane n’exige que les documents indispensables pour permettre le contrôle de l’opération et pour s’assurer que toutes les prescriptions relatives à l’application de la législation douanière ont été observées.
 
 3.17. Norme
 
@@ -419,7 +419,7 @@ La mainlevée est accordée pour les marchandises déclarées dès que la douane
 
 - – qu’aucune infraction n’ait été relevée;
 - – que la licence d’importation ou d’exportation ou les autres documents nécessaires aient été communiqués;
-- – que toutes les autorisations relatives au régime considéré aient été communiquées; et
+- – que toutes les autorisations relatives au régime considéré aient été communiquées, et
 - – que les droits et taxes aient été acquittés ou que les mesures nécessaires aient été prises en vue d’assurer leur recouvrement.
 
 3.41. Norme
@@ -532,7 +532,7 @@ Le remboursement est accordé lorsqu’il est établi que la prise en compte exc
 
 4.19. Norme
 
-Le remboursement est accordé pour les marchandises importées ou exportées dont il est reconnu, qu’au moment de l’importation ou de l’exportation, elles étaient défectueuses ou, pour toute autre cause, non conformes aux caractéristiques prévues et sont renvoyées au fournisseur ou à une autre personne désignée par ce dernier, à condition que :
+Le remboursement est accordé pour les marchandises importées ou exportées dont il est reconnu, qu’au moment de l’importation ou de l’exportation, elles étaient défectueuses ou, pour toute autre cause, non conformes aux caractéristiques prévues et sont renvoyées au fournisseur ou à une autre personne désignée par ce dernier, à condition que:
 
 - – les marchandises soient réexportées dans un délai raisonnable, sans avoir fait l’objet d’aucune ouvraison ni réparation et sans avoir été utilisées dans le pays d’importation;
 - – les marchandises soient réimportées dans un délai raisonnable, sans avoir fait l’objet d’aucune ouvraison ni réparation et sans avoir été utilisées dans le pays vers lequel elles avaient été exportées.
@@ -705,7 +705,7 @@ La douane utilise la technologie de l’information afin d’améliorer la commu
 
 9.4. Norme
 
-A la demande de la personne intéressée, la douane fournit, de manière aussi rapide et aussi exacte que possible, des renseignements relatifs aux points particuliers soulevés par cette personne et concernant la législation douanière.
+À la demande de la personne intéressée, la douane fournit, de manière aussi rapide et aussi exacte que possible, des renseignements relatifs aux points particuliers soulevés par cette personne et concernant la législation douanière.
 
 9.5. Norme
 
@@ -723,7 +723,7 @@ Lorsque la douane n’est pas en mesure de fournir des renseignements gratuiteme
 
 9.8. Norme
 
-A la demande écrite de la personne concernée, la douane communique sa décision par écrit, dans les délais fixés par la législation nationale. Lorsque cette décision est défavorable à l’intéressé, celui-ci est informé des motifs de cette décision et de la possibilité d’introduire un recours.
+À la demande écrite de la personne concernée, la douane communique sa décision par écrit, dans les délais fixés par la législation nationale. Lorsque cette décision est défavorable à l’intéressé, celui-ci est informé des motifs de cette décision et de la possibilité d’introduire un recours.
 
 9.9. Norme
 
@@ -905,7 +905,7 @@ La douane précise les dispositions que le transporteur doit prendre, en cas d�
 
 1.14 Pratique recommandée
 
-A la demande du transporteur, et pour des raisons jugées valables par la douane, celle-ci devrait, dans la mesure du possible, permettre que les formalités douanières antérieures au dépôt de la déclaration de marchandises soient accomplies en dehors des heures d’ouverture fixées par l’administration des douanes.
+À la demande du transporteur, et pour des raisons jugées valables par la douane, celle-ci devrait, dans la mesure du possible, permettre que les formalités douanières antérieures au dépôt de la déclaration de marchandises soient accomplies en dehors des heures d’ouverture fixées par l’administration des douanes.
 
 ### Déchargement
 
@@ -917,7 +917,7 @@ La législation nationale détermine les emplacements où le déchargement est a
 
 1.16 Pratique recommandée
 
-A la demande de la personne intéressée, et pour des raisons jugées valables par la douane, celle-ci devrait permettre que le déchargement soit effectué en dehors des emplacements autorisés à cet effet.
+À la demande de la personne intéressée, et pour des raisons jugées valables par la douane, celle-ci devrait permettre que le déchargement soit effectué en dehors des emplacements autorisés à cet effet.
 
 b) Commencement du déchargement
 
@@ -927,7 +927,7 @@ Le commencement du déchargement est autorisé le plus tôt possible après l’
 
 1.18 Pratique recommandée
 
-A la demande de la personne intéressée, et pour des raisons jugées valables par la douane, celle-ci devrait, dans la mesure du possible, autoriser le déchargement en dehors des heures d’ouverture fixées par l’administration des douanes.
+À la demande de la personne intéressée, et pour des raisons jugées valables par la douane, celle-ci devrait, dans la mesure du possible, autoriser le déchargement en dehors des heures d’ouverture fixées par l’administration des douanes.
 
 ### Frais
 
@@ -936,7 +936,7 @@ A la demande de la personne intéressée, et pour des raisons jugées valables p
 Les frais à percevoir par la douane en ce qui concerne:
 
 - – l’accomplissement des formalités antérieures au dépôt de la déclaration de marchandises en dehors des heures d’ouverture fixées par la douane;
-- – le déchargement des marchandises en dehors des emplacements autorisés à cet effet; ou
+- – le déchargement des marchandises en dehors des emplacements autorisés à cet effet, ou
 - – le déchargement des marchandises en dehors des heures d’ouverture fixées par la douane;
 
 se limitent au coût approximatif des services rendus.
@@ -998,7 +998,7 @@ Lorsque la législation nationale prévoit un délai limite pour le dépôt temp
 
 2.10 Pratique recommandée
 
-A la demande de la personne intéressée, et pour des raisons jugées valables par la douane, celle-ci devrait proroger le délai fixé initialement.
+À la demande de la personne intéressée, et pour des raisons jugées valables par la douane, celle-ci devrait proroger le délai fixé initialement.
 
 ### Marchandises détériorées ou endommagées
 
@@ -1111,7 +1111,7 @@ La douane autorise, à la demande du déclarant, que les marchandises soient exp
 
 2.12 Norme
 
-La douane fixe les conditions à remplir aux fins de l’identification des marchandises exportées avec réserve de retour. A cet effet, elle tient compte de la nature des marchandises et de l’importance des intérêts en jeu.
+La douane fixe les conditions à remplir aux fins de l’identification des marchandises exportées avec réserve de retour. À cet effet, elle tient compte de la nature des marchandises et de l’importance des intérêts en jeu.
 
 2.13 Pratique recommandée
 
@@ -1119,7 +1119,7 @@ Les marchandises exportées avec réserve de retour devraient bénéficier de la
 
 2.14 Norme
 
-A la demande de la personne intéressée, la douane permet que l’exportation avec réserve de retour soit convertie en une exportation définitive, pour autant qu’il soit satisfait aux conditions et formalités applicables dans ce cas.
+À la demande de la personne intéressée, la douane permet que l’exportation avec réserve de retour soit convertie en une exportation définitive, pour autant qu’il soit satisfait aux conditions et formalités applicables dans ce cas.
 
 2.15 Pratique recommandée
 
@@ -1175,7 +1175,7 @@ L’admission en franchise des droits et taxes à l’importation, sans prohibit
 - g) récompenses décernées à des personnes ayant leur résidence dans le pays d’importation, sous réserve du dépôt des documents justificatifs jugés nécessaires par la douane;
 - h) matériels destinés à la construction, l’entretien ou la décoration de cimetières militaires; cercueils, urnes funéraires et objets d’ornement funéraires importés par des organisations agréées par les autorités compétentes;
 - ij) documents, formulaires, publications, rapports et autres articles sans valeur commerciale désignés par la législation nationale;
-- k) objets religieux utilisés dans l’exercice du culte; et
+- k) objets religieux utilisés dans l’exercice du culte, et
 - l) produits importés en vue de subir des essais, à condition que les quantités ne dépassent pas celles strictement nécessaires aux essais et que les produits soient entièrement consommés au cours des essais ou que les produits non consommés soient réexportés ou traités, sous le contrôle de la douane, de manière à leur ôter toute valeur commerciale.
 
 Annexe spécifique C
@@ -1236,7 +1236,7 @@ La législation nationale prévoit des entrepôts de douane ouverts à toute per
 
 La législation nationale prévoit des entrepôts de douane réservés à l’usage exclusif de certaines personnes déterminées (entrepôts de douane privés) lorsque les nécessités particulières du commerce le justifient.
 
-### Etablissement, gestion et contrôle
+### Établissement, gestion et contrôle
 
 1.4 Norme
 
@@ -1281,7 +1281,7 @@ Toute personne ayant le droit de disposer des marchandises entreposées est auto
 
 - a) à les examiner;
 - b) à en prélever des échantillons moyennant paiement, le cas échéant, des droits et taxes à l’importation;
-- c) à effectuer les opérations nécessaires pour en assurer la conservation; et
+- c) à effectuer les opérations nécessaires pour en assurer la conservation, et
 - d) à effectuer toute autre manipulation normale nécessaire pour améliorer leur présentation ou leur qualité marchande ou les conditionner pour le transport, telles que la division ou la réunion de colis, l’assortiment et le classement des marchandises, le changement d’emballage.
 
 ### Durée de séjour
@@ -1332,7 +1332,7 @@ Pour l’application du présent Chapitre, on entend par:
 
 Les prescriptions douanières applicables aux zones franches sont régies par les dispositions du présent Chapitre et, dans la mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
 
-### Etablissement et contrôle
+### Établissement et contrôle
 
 2.2 Norme
 
@@ -1417,7 +1417,7 @@ Tout ou partie des marchandises admises ou produites dans une zone franche doive
 
 2.17 Norme
 
-A la sortie d’une zone franche, seule la déclaration de marchandises normalement exigée pour placer lesdites marchandises sous le régime douanier qui leur est assigné est requise.
+À la sortie d’une zone franche, seule la déclaration de marchandises normalement exigée pour placer lesdites marchandises sous le régime douanier qui leur est assigné est requise.
 
 2.18 Pratique recommandée
 
@@ -1461,7 +1461,7 @@ Pour l’application du présent Chapitre, on entend par:
   - a) les conteneurs d’une capacité d’un mètre cube ou plus, y compris les carrosseries amovibles;
   - b) les véhicules routiers, y compris les remorques et semi-remorques;
   - c) les wagons de chemin de fer;
-  - d) les allèges, péniches et autres embarcations; et
+  - d) les allèges, péniches et autres embarcations, et
   - e) les aéronefs.
 
 ### Principe
@@ -1478,7 +1478,7 @@ La douane autorise le transport en transit douanier, sur son territoire, de marc
 
 - a) d’un bureau d’entrée à un bureau de sortie;
 - b) d’un bureau d’entrée à un bureau intérieur;
-- c) d’un bureau intérieur à un bureau de sortie; et
+- c) d’un bureau intérieur à un bureau de sortie, et
 - d) d’un bureau intérieur à un autre bureau intérieur.
 
 1.3 Norme
@@ -1521,7 +1521,7 @@ Lorsqu’un envoi est acheminé dans une unité de transport et que des scelleme
 
 - a) que les scellements douaniers puissent y être apposés de manière simple et efficace;
 - b) qu’aucune marchandise ne puisse être extraite des parties scellées de l’unité de transport ou y être introduite sans laisser de traces visibles d’effraction ou sans rupture du scellement douanier;
-- c) qu’elle ne comporte aucun espace caché permettant de dissimuler des marchandises; et
+- c) qu’elle ne comporte aucun espace caché permettant de dissimuler des marchandises, et
 - d) que tous les espaces capables de contenir des marchandises soient facilement accessibles pour les visites douanières.
 
 La douane décide si les unités de transport sont sûres aux fins du transit douanier.
@@ -1531,7 +1531,7 @@ La douane décide si les unités de transport sont sûres aux fins du transit do
 Lorsque les documents d’accompagnement permettent une identification sûre des marchandises, le transport devrait être effectué en général sans scellement douanier. Toutefois, le scellement douanier peut être exigé:
 
 - – lorsque le bureau de douane de départ l’exige, compte tenu de la gestion des risques;
-- – lorsque l’opération de transit douanier s’en trouve facilitée dans son ensemble; ou
+- – lorsque l’opération de transit douanier s’en trouve facilitée dans son ensemble, ou
 - – lorsqu’un accord international le prévoit.
 
 1.12 Norme
@@ -1541,7 +1541,7 @@ Si un envoi doit en principe être acheminé sous scellement douanier et que l�
 - – la vérification complète des marchandises avec mention du résultat de la vérification sur le document de transit;
 - – l’apposition de scellements douaniers sur chaque colis;
 - – la description exacte des marchandises en se référant à des échantillons, plans, dessins, photographies ou tout autre moyen similaire, qui sont joints au document de transit;
-- – la fixation d’un itinéraire et de délais stricts; ou
+- – la fixation d’un itinéraire et de délais stricts, ou
 - – le transport sous escorte douanière.
 
 La décision de dispenser l’unité de transport du scellement est toutefois du ressort exclusif de la douane.
@@ -1558,7 +1558,7 @@ Sur demande de l’intéressé et pour des raisons jugées valables par la douan
 
 La douane impose les mesures suivantes uniquement dans les cas où elle les juge indispensables:
 
-- a) obligation de transporter les marchandises suivant un itinéraire déterminé; ou
+- a) obligation de transporter les marchandises suivant un itinéraire déterminé, ou
 - b) obligation d’acheminer les marchandises sous escorte de douane.
 
 ### Scellements douaniers
@@ -1572,7 +1572,7 @@ Les scellements douaniers utilisés pour le transit douanier doivent répondre a
 Les scellements douaniers et les marques d’identification apposés par la douane étrangère devraient être acceptés aux fins de l’opération de transit douanier, à moins:
 
 - – qu’ils ne soient jugés insuffisants;
-- – qu’ils n’offrent pas la sécurité voulue; ou
+- – qu’ils n’offrent pas la sécurité voulue, ou
 - – que la douane procède à la vérification des marchandises.
 
 Lorsque des scellements douaniers étrangers ont été acceptés sur un territoire douanier, ils devraient bénéficier sur ce territoire de la même protection juridique que les scellements nationaux.
@@ -1703,7 +1703,7 @@ b) Mesures d’identification
 
 2.7 Norme
 
-Les exigences relatives à l’identification des marchandises pour perfectionnement passif sont fixées par la douane. A cet effet, il est tenu dûment compte de la nature des marchandises, de l’opération à effectuer et de l’importance des intérêts en jeu.
+Les exigences relatives à l’identification des marchandises pour perfectionnement passif sont fixées par la douane. À cet effet, il est tenu dûment compte de la nature des marchandises, de l’opération à effectuer et de l’importance des intérêts en jeu.
 
 ### Séjour des marchandises hors du territoire douanier
 
@@ -1733,7 +1733,7 @@ Cette exonération n’est pas applicable aux droits et taxes à l’importation
 
 2.13 Norme
 
-A l’exception des cas dans lesquels la législation nationale impose la réimportation des marchandises exportées temporairement pour perfectionnement passif, l’apurement du perfectionnement passif doit pouvoir être obtenu par la déclaration des marchandises pour l’exportation définitive sous réserve qu’il soit satisfait aux conditions et aux formalités applicables dans ce cas.
+À l’exception des cas dans lesquels la législation nationale impose la réimportation des marchandises exportées temporairement pour perfectionnement passif, l’apurement du perfectionnement passif doit pouvoir être obtenu par la déclaration des marchandises pour l’exportation définitive sous réserve qu’il soit satisfait aux conditions et aux formalités applicables dans ce cas.
 
 ### Droits et taxes applicables aux produits compensateurs
 
@@ -2023,7 +2023,7 @@ La visite corporelle des voyageurs aux fins des contrôles que la douane est cha
 Dans les cas énoncés ci-après, les marchandises transportées par les voyageurs sont déposées ou retenues dans les conditions fixées par la douane en attendant d’être dédouanées selon le régime douanier approprié, d’être réexportées ou de recevoir toute autre destination conforme à la législation nationale:
 
 - – à la demande du voyageur;
-- – lorsque les marchandises en cause ne peuvent pas être immédiatement dédouanées; ou
+- – lorsque les marchandises en cause ne peuvent pas être immédiatement dédouanées, ou
 - – lorsque les autres dispositions du présent Chapitre ne leur sont pas applicables.
 
 1.12 Norme
@@ -2066,7 +2066,7 @@ Les résidents de retour dans leur pays sont autorisés à réimporter en franch
 
 La douane n’exige pas de document douanier ou de garantie pour l’admission temporaire des effets personnels des non-résidents, sauf:
 
-- – lorsque leur valeur ou leur quantité excède les limites fixées par la législation nationale; ou
+- – lorsque leur valeur ou leur quantité excède les limites fixées par la législation nationale, ou
 - – lorsque la douane estime qu’ils présentent un risque pour le Trésor public.
 
 1.20 Norme
@@ -2095,7 +2095,7 @@ Lorsqu’il est nécessaire de déposer une déclaration d’admission temporair
 
 1.22 Norme
 
-A la demande du voyageur, et pour des raisons jugées valables par la douane, celle-ci proroge le délai d’admission temporaire fixé initialement pour les effets personnels d’un non-résident, sans pouvoir excéder, le cas échéant, la limite fixée par la législation nationale.
+À la demande du voyageur, et pour des raisons jugées valables par la douane, celle-ci proroge le délai d’admission temporaire fixé initialement pour les effets personnels d’un non-résident, sans pouvoir excéder, le cas échéant, la limite fixée par la législation nationale.
 
 1.23 Norme
 
@@ -2123,7 +2123,7 @@ Lorsqu’il est nécessaire de déposer une déclaration d’admission temporair
 
 1.29 Norme
 
-A la demande de la personne intéressée, et pour des raisons jugées valables par la douane, celle-ci proroge le délai d’admission temporaire fixé initialement pour le moyen de transport à usage privé d’un non-résident, sans pouvoir excéder, le cas échéant, la limite fixée par la législation nationale.
+À la demande de la personne intéressée, et pour des raisons jugées valables par la douane, celle-ci proroge le délai d’admission temporaire fixé initialement pour le moyen de transport à usage privé d’un non-résident, sans pouvoir excéder, le cas échéant, la limite fixée par la législation nationale.
 
 1.30 Norme
 
@@ -2151,7 +2151,7 @@ Les voyageurs sont autorisés à exporter des marchandises à des fins commercia
 
 1.35 Norme
 
-A la demande d’un résident qui quitte le pays, la douane prend des mesures d’identification à l’égard de certains articles lorsque cela est de nature à faciliter la réimportation en franchise des droits et taxes.
+À la demande d’un résident qui quitte le pays, la douane prend des mesures d’identification à l’égard de certains articles lorsque cela est de nature à faciliter la réimportation en franchise des droits et taxes.
 
 1.36 Norme
 
@@ -2223,7 +2223,7 @@ La douane n’exige pas que les envois postaux lui soient présentés à l’exp
 
 - – s’ils contiennent des marchandises dont l’exportation doit être attestée;
 - – s’ils contiennent des marchandises soumises à des prohibitions ou des restrictions à l’exportation ou passibles de droits et taxes à l’exportation;
-- – s’ils contiennent des marchandises d’une valeur supérieure à un montant fixé par la législation nationale; ou
+- – s’ils contiennent des marchandises d’une valeur supérieure à un montant fixé par la législation nationale, ou
 - – si les envois sont choisis pour faire l’objet d’un contrôle de la douane par sondage ou par larges épreuves.
 
 2.8 Pratique recommandée
@@ -2267,7 +2267,7 @@ Pour l’application du présent Chapitre, on entend par:
 
 F1./E1. «envois de secours»:
 
-- – les marchandises, y compris les véhicules ou autres moyens de transport, les denrées alimentaires, les médicaments, les vêtements, les couvertures, les tentes, les maisons préfabriquées, le matériel de purification ou de stockage de l’eau ou les autres marchandises de première nécessité, acheminées pour aider les victimes de catastrophes; et
+- – les marchandises, y compris les véhicules ou autres moyens de transport, les denrées alimentaires, les médicaments, les vêtements, les couvertures, les tentes, les maisons préfabriquées, le matériel de purification ou de stockage de l’eau ou les autres marchandises de première nécessité, acheminées pour aider les victimes de catastrophes, et
 - – tout le matériel, les véhicules et autres moyens de transport, les animaux dressés à des fins particulières, les vivres, les fournitures, les effets personnels et autres marchandises destinées au personnel de secours pour lui permettre de s’acquitter de sa mission ou l’aider à vivre et à travailler pendant la durée de sa mission dans le pays touché par la catastrophe.
 
 ### Principes
@@ -2288,7 +2288,7 @@ Dans le cas des envois de secours, la douane prévoit:
 
 - – le dépôt d’une déclaration de marchandises simplifiée, provisoire ou incomplète, sous réserve que la déclaration soit complétée dans un délai déterminé;
 - – le dépôt, l’enregistrement et l’examen de la déclaration de marchandises et des documents qui l’accompagnent avant l’arrivée des marchandises, et la mainlevée à l’arrivée de celles-ci;
-- – le dédouanement en dehors des heures d’ouverture fixées par l’administration ou dans un lieu autre que le bureau de douane, en renonçant à la perception de toute redevance normalement due à cet égard; et
+- – le dédouanement en dehors des heures d’ouverture fixées par l’administration ou dans un lieu autre que le bureau de douane, en renonçant à la perception de toute redevance normalement due à cet égard, et
 - – la vérification des marchandises ou le prélèvement d’échantillons, ou les deux à la fois, uniquement dans des circonstances exceptionnelles.
 
 5.4 Pratique recommandée
@@ -2426,8 +2426,8 @@ Une preuve documentaire de l’origine devrait être exigée uniquement lorsqu�
 
 Une preuve documentaire de l’origine ne devrait pas être exigée dans les cas suivants:
 
-- a) marchandises expédiées dans de petits envois adressés à des particuliers ou contenues dans les bagages des voyageurs pour autant qu’il s’agisse d’importations dépourvues de tout caractère commercial et que la valeur globale de l’importation ne dépasse pas un montant qui ne doit pas être inférieur à 100 dollars des Etats-Unis;
-- b) marchandises faisant l’objet d’envois commerciaux dont la valeur globale ne dépasse pas un montant qui ne doit pas être inférieur à 60 dollars des Etats-Unis;
+- a) marchandises expédiées dans de petits envois adressés à des particuliers ou contenues dans les bagages des voyageurs pour autant qu’il s’agisse d’importations dépourvues de tout caractère commercial et que la valeur globale de l’importation ne dépasse pas un montant qui ne doit pas être inférieur à 100 dollars des États-Unis;
+- b) marchandises faisant l’objet d’envois commerciaux dont la valeur globale ne dépasse pas un montant qui ne doit pas être inférieur à 60 dollars des États-Unis;
 - c) marchandises en admission temporaire;
 - d) marchandises transportées sous le régime du transit douanier;
 - e) marchandises accompagnées d’un certificat d’appellation régionale ainsi que certaines marchandises déterminées, lorsque les conditions imposées aux pays fournisseurs dans le cadre des accords bilatéraux ou multilatéraux visant ces marchandises permettent de ne pas exiger une preuve documentaire.
@@ -2484,8 +2484,8 @@ b) Preuves documentaires autres que le certificat d’origine
 
 Lorsqu’une preuve documentaire de l’origine est exigée, une déclaration d’origine devrait être acceptée dans les cas suivants:
 
-- a) marchandises expédiées dans de petits envois adressés à des particuliers ou contenues dans les bagages des voyageurs pour autant qu’il s’agisse d’importations dépourvues de tout caractère commercial et que la valeur globale de l’importation ne dépasse pas un montant qui ne doit pas être inférieur à 500 dollars des Etats-Unis;
-- b) marchandises faisant l’objet d’envois commerciaux dont la valeur globale ne dépasse pas un montant qui ne doit pas être inférieur à 300 dollars des Etats-Unis.
+- a) marchandises expédiées dans de petits envois adressés à des particuliers ou contenues dans les bagages des voyageurs pour autant qu’il s’agisse d’importations dépourvues de tout caractère commercial et que la valeur globale de l’importation ne dépasse pas un montant qui ne doit pas être inférieur à 500 dollars des États-Unis;
+- b) marchandises faisant l’objet d’envois commerciaux dont la valeur globale ne dépasse pas un montant qui ne doit pas être inférieur à 300 dollars des États-Unis.
 
 Lorsque plusieurs envois mentionnés dans les al. a) ou b) du paragraphe précédent sont expédiés simultanément, par la même voie, au même destinataire, par le même expéditeur, la valeur totale de ces envois constitue la valeur globale.
 
@@ -2578,13 +2578,13 @@ Les Parties contractantes qui acceptent le présent Chapitre spécifient quelles
 
 Appendice I
 
-|  | 1. Exporter (name, address, countryExportateur (nom, adresse, pays)Exporteur (Name, Adresse, Land)[tab][tab] |  |  | 2. Number – Numéro – Nummer CERTIFICATE OF ORIGIN CERTIFICAT D’ORIGINE URSPRUNGSZEUGNIS |  |  |  |  |
+|  | 1. Exporter (name, address, countryExportateur (nom, adresse, pays)Exporteur (Name, Adresse, Land) |  |  | 2. Number – Numéro – Nummer CERTIFICATE OF ORIGIN CERTIFICAT D’ORIGINE URSPRUNGSZEUGNIS |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|
-|  | 3. Consignee (name, address, country)Destinataire (nom, adresse, pays)Empfänger (Name, Adresse, Land)[tab][tab] |  |  |  |  |  |  |  |
-|  | 4. Particulars of transport<br>(where required)Renseignements relatifs au transport (le cas échéant)Angaben über die Beförderung<br>(sofern verlangt)[tab][tab] |  |  |  |  |  |  |  |
-|  | 5. Marks & Numbers:<br>Number and kind of packages: <br>Description of the goodsMarques et numéros:<br>Nombre et nature des colis: <br>Désignation des marchandisesZeichen und Nummern:<br>Anzahl und Art der Packstücke: <br>Warenbezeichnung[tab][tab] |  |  | 6. Gross weightPoids brutBruttogewicht |  |  | 7. |  |
+|  | 3. Consignee (name, address, country)Destinataire (nom, adresse, pays)Empfänger (Name, Adresse, Land) |  |  |  |  |  |  |  |
+|  | 4. Particulars of transport<br>(where required)Renseignements relatifs au transport (le cas échéant)Angaben über die Beförderung<br>(sofern verlangt) |  |  |  |  |  |  |  |
+|  | 5. Marks & Numbers:<br>Number and kind of packages: <br>Description of the goodsMarques et numéros:<br>Nombre et nature des colis: <br>Désignation des marchandisesZeichen und Nummern:<br>Anzahl und Art der Packstücke: <br>Warenbezeichnung |  |  | 6. Gross weightPoids brutBruttogewicht |  |  | 7. |  |
 
-|  | 8. Other informationAutres renseignementsWeitere Angaben[tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab] [tab][tab] [Bild] [tab]Stamp – Timbre – Stempel |  |  | It is hereby certified that the above-mentioned goods originate in: Il est certifié par la présente que les marchandises mentionnées ci-dessus sont originaires de: Hiermit wird bescheinigt, dass die oben erwähnten Waren folgenden Ursprung haben: …………………………………………… …………………………………………… CERTIFYING BODY ORGANISME AYANT DELIVRE LE CERTIFICAT AUSSTELLENDE BEHÖRDE …………………………………………… …………………………………………… Place and date of issue Lieu et date de délivrance Ausstellungsort und -datum …………………………………………… …………………………………………… Authorised signature Signature autorisée Rechtsgültige Unterschrift …………………………………………… …………………………………………… |  |
+|  | 8. Other informationAutres renseignementsWeitere Angaben [Bild] [tab]Stamp – Timbre – Stempel |  |  | It is hereby certified that the above-mentioned goods originate in: Il est certifié par la présente que les marchandises mentionnées ci-dessus sont originaires de: Hiermit wird bescheinigt, dass die oben erwähnten Waren folgenden Ursprung haben: …………………………………………… …………………………………………… CERTIFYING BODY ORGANISME AYANT DELIVRE LE CERTIFICAT AUSSTELLENDE BEHÖRDE …………………………………………… …………………………………………… Place and date of issue Lieu et date de délivrance Ausstellungsort und -datum …………………………………………… …………………………………………… Authorised signature Signature autorisée Rechtsgültige Unterschrift …………………………………………… …………………………………………… |  |
 |---|---|---|---|---|---|
 
 Appendice II
@@ -2607,11 +2607,11 @@ Appendice II
 - Case n<sup>o</sup> 2: Il ne devrait y avoir qu’un seul exemplaire de certificat d’origine identifié par la mention «original» placée à côté du titre du document. En cas de perte du certificat original, l’exemplaire éventuellement établi pour remplacer ce document devra porter la mention «duplicata» à côté du titre du document. Sur les exemplaires supplémentaires de l’original ou du duplicata du certificat d’origine, la mention «copie» devra figurer à côté du titre du document. Cette case est destinée, d’autre part, à recevoir le nom (logotype, emblème, etc.) de l’autorité émettrice. Il y a lieu, en outre, de disposer d’un espace libre pour usage officiel.
 - Case n<sup>o</sup> 3: Les indications prévues dans cette case peuvent être remplacées par la mention «à ordre» suivie, éventuellement, du nom du pays de destination.
 - Case n<sup>o</sup> 4: Cette case peut être utilisée pour fournir des renseignements supplémentaires sur le moyen de transport, l’itinéraire, etc., qui peuvent être insérés, en cas de besoin, notamment par l’autorité émettrice.
-- Case n<sup>o</sup> 5: S’il est nécessaire de numéroter des articles différents, cette indication peut être insérée de préférence dans la marge ou au début de chaque ligne dans la case elle-même. Il est possible de prévoir une ligne verticale afin de séparer les «Marques et numéros des colis» du «Nombre et nature des colis» et «Désignation des marchandises». A défaut de ligne verticale, ces mentions devraient être séparées par des intervalles suffisants. La désignation des marchandises peut être complétée par le numéro de la position adéquate du Système harmonisé, de préférence dans la partie droite de la colonne. Lorsqu’elles sont requises, les indications relatives aux critères d’origine devraient figurer dans cette case. Ces indications devraient alors être séparées des autres indications par une ligne verticale.
+- Case n<sup>o</sup> 5: S’il est nécessaire de numéroter des articles différents, cette indication peut être insérée de préférence dans la marge ou au début de chaque ligne dans la case elle-même. Il est possible de prévoir une ligne verticale afin de séparer les «Marques et numéros des colis» du «Nombre et nature des colis» et «Désignation des marchandises». À défaut de ligne verticale, ces mentions devraient être séparées par des intervalles suffisants. La désignation des marchandises peut être complétée par le numéro de la position adéquate du Système harmonisé, de préférence dans la partie droite de la colonne. Lorsqu’elles sont requises, les indications relatives aux critères d’origine devraient figurer dans cette case. Ces indications devraient alors être séparées des autres indications par une ligne verticale.
 - Case n<sup>o</sup> 6: D’ordinaire, le poids brut devrait suffire pour assurer l’identification des marchandises.
 - Case n<sup>o</sup> 7: Cette colonne est laissée en blanc pour recevoir les indications complémentaires telles que le cubage, ou pour les renvois à d’autres documents (facture commerciale, par exemple).
 - Cases n<sup>os</sup> 6 et 7: Les autres quantités que l’exportateur peut indiquer en vue de faciliter l’identification des marchandises peuvent être portées dans l’une ou l’autre case, selon le cas.
-- Case n<sup>o</sup> 8: Cette partie est réservée à l’apposition de l’attestation de l’autorité compétente (libellé de l’attestation, cachets, signatures, date, lieu de délivrance, etc.). Le libellé exact des textes, etc. est laissé à l’appréciation de l’autorité émettrice, le libellé du modèle de formule n’étant donné qu’à titre d’exemple. Eventuellement, cette case peut contenir aussi une déclaration signée, faite par l’exportateur (ou le fournisseur ou le fabricant).
+- Case n<sup>o</sup> 8: Cette partie est réservée à l’apposition de l’attestation de l’autorité compétente (libellé de l’attestation, cachets, signatures, date, lieu de délivrance, etc.). Le libellé exact des textes, etc. est laissé à l’appréciation de l’autorité émettrice, le libellé du modèle de formule n’étant donné qu’à titre d’exemple. Éventuellement, cette case peut contenir aussi une déclaration signée, faite par l’exportateur (ou le fournisseur ou le fabricant).
 
 Appendice III
 
@@ -2624,9 +2624,9 @@ Les règles pour l’établissement du certificat d’origine et la demande éve
 - 3. Un trait doit être tracé dans les espaces non utilisés de façon à rendre impossible toute adjonction ultérieure.
 - 4. Si les nécessités du commerce d’exportation le requièrent, il peut être établi, en plus de l’original, une ou plusieurs copies.
 
-Champ d’application le 21 janvier 2021
+Champ d’application le 24 septembre 2025
 
-| Etats parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 18 mai | 2004 A | 3 février | 2006 |
 | Albanie | 4 juin | 2013 A | 4 septembre | 2013 |
@@ -2646,6 +2646,7 @@ Champ d’application le 21 janvier 2021
 | Bénin | 5 janvier | 2017 A | 5 avril | 2017 |
 | Botswana | 26 juin | 2006 A | 26 septembre | 2006 |
 | Bhoutan | 15 septembre | 2014 A | 15 décembre | 2014 |
+| Brésil | 5 septembre | 2019 A | 5 décembre | 2019 |
 | Bulgarie | 17 mars | 2004 A | 3 février | 2006 |
 | Burkina Faso | 8 juillet | 2017 A | 8 octobre | 2017 |
 | Cambodge | 28 juin | 2014 A | 28 septembre | 2014 |
@@ -2654,23 +2655,31 @@ Champ d’application le 21 janvier 2021
 | Cap-Vert | 27 juin | 2013 A | 27 septembre | 2013 |
 | Chine | 15 juin | 2000 Si | 3 février | 2006 |
 | Chypre | 25 octobre | 2004 | 3 février | 2006 |
+| Comores | 9 mars | 2022 A | 12 mars | 2022 |
 | Congo (Brazzaville) | 14 décembre | 2017 A | 14 mars | 2018 |
+| Congo (Kinshasa) | 25 juin | 2022 | 25 septembre | 2022 |
 | Corée (Sud) | 19 février | 2003 Si | 3 février | 2006 |
 | Côte d’Ivoire | 27 juin | 2013 A | 27 septembre | 2013 |
 | Croatie | 2 novembre | 2005 A | 3 février | 2006 |
 | Cuba | 26 juin | 2009 A | 26 septembre | 2009 |
 | Danemark | 30 avril | 2004 Si | 3 février | 2006 |
-| Egypte | 8 janvier | 2008 A | 8 avril | 2008 |
-| Emirats arabes unis | 31 mai | 2010 A | 31 août | 2010 |
+| Égypte | 8 janvier | 2008 A | 8 avril | 2008 |
+| El Salvador | 6 novembre | 2023 A | 6 février | 2024 |
+| Émirats arabes unis | 31 mai | 2010 A | 31 août | 2010 |
 | Espagne | 30 avril | 2004 Si | 3 février | 2006 |
 | Estonie | 28 juillet | 2006 A | 28 octobre | 2006 |
 | Eswatini | 31 octobre | 2012 A | 31 janvier | 2013 |
-| Etats-Unis | 6 décembre | 2005 A | 3 février | 2006 |
+| États-Unis | 6 décembre | 2005 A | 3 février | 2006 |
 | Fidji | 26 janvier | 2010 A | 26 avril | 2010 |
 | Finlande | 30 avril | 2004 Si | 3 février | 2006 |
 | France | 22 juillet | 2004 A | 3 février | 2006 |
 | Gabon | 15 novembre | 2012 A | 15 février | 2013 |
+| Gambie | 24 juin | 2023 A | 24 septembre | 2023 |
+| Géorgie | 7 novembre | 2018 A | 7 février | 2019 |
+| Ghana | 29 août | 2019 A | 29 novembre | 2019 |
 | Grèce | 30 avril | 2004 Si | 3 février | 2006 |
+| Guatemala | 10 mars | 2022 A | 10 juin | 2022 |
+| Honduras | 29 juin | 2024 A | 29 septembre | 2024 |
 | Hongrie | 29 avril | 2004 A | 3 février | 2006 |
 | Inde | 3 novembre | 2005 A | 3 février | 2006 |
 | Indonésie | 22 août | 2014 A | 22 novembre | 2014 |
@@ -2679,20 +2688,25 @@ Champ d’application le 21 janvier 2021
 | Islande | 8 octobre | 2015 A | 8 janvier | 2016 |
 | Italie | 30 avril | 2004 Si | 3 février | 2006 |
 | Japon | 26 juin | 2001 Si | 3 février | 2006 |
+| Jamaïque | 7 mai | 2021 A | 7 août | 2021 |
 | Jordanie | 8 décembre | 2006 A | 8 mars | 2007 |
 | Kazakhstan | 19 juin | 2009 A | 19 septembre | 2009 |
 | Kenya | 25 juin | 2010 A | 25 septembre | 2010 |
+| Kirghizistan | 17 novembre | 2021 A | 17 février | 2022 |
 | Kiribati | 11 juin | 2018 A | 11 septembre | 2018 |
+| Kosovo | 31 janvier | 2020 A | 30 avril | 2020 |
 | Koweït | 14 avril | 2017 A | 14 juillet | 2017 |
 | Laos | 16 juillet | 2016 A | 16 octobre | 2016 |
 | Lesotho | 15 juin | 2000 Si | 3 février | 2006 |
 | Lettonie | 20 septembre | 2001 | 3 février | 2006 |
+| Libéria | 14 décembre | 2020 A | 14 mars | 2021 |
 | Lituanie | 27 avril | 2004 A | 3 février | 2006 |
 | Luxembourg | 26 janvier | 2006 A | 3 février | 2006 |
 | Macédoine du Nord | 28 juillet | 2009 A | 28 octobre | 2009 |
 | Madagascar | 29 juin | 2007 A | 29 septembre | 2007 |
 | Malaisie | 30 juin | 2008 A | 30 septembre | 2008 |
 | Malawi | 6 septembre | 2013 A | 6 décembre | 2013 |
+| Maldives | 19 octobre | 2020 A | 19 janvier | 2021 |
 | Mali | 4 mai | 2010 A | 4 août | 2010 |
 | Malte | 11 mai | 2010 A | 11 août | 2010 |
 | Maroc | 16 juin | 2000 Si | 3 février | 2006 |
@@ -2700,14 +2714,18 @@ Champ d’application le 21 janvier 2021
 | Mongolie | 1<sup>er</sup> juillet | 2006 A | 1<sup>er</sup> octobre | 2006 |
 | Monténégro | 23 juin | 2008 A | 23 septembre | 2008 |
 | Mozambique | 11 juillet | 2012 A | 11 octobre | 2012 |
+| Myanmar | 2 octobre | 2020 A | 2 janvier | 2021 |
 | Namibie | 3 février | 2006 A | 3 février | 2006 |
 | Népal | 3 février | 2017 A | 3 mai | 2017 |
+| Nicaragua | 15 février | 2024 A | 15 mai | 2024 |
 | Niger | 13 février | 2015 A | 13 mai | 2015 |
 | Nigéria | 28 juin | 2012 A | 28 septembre | 2012 |
 | Norvège | 9 janvier | 2007 A | 9 avril | 2007 |
 | Nouvelle-Zélande | 7 juillet | 2000 A | 3 février | 2006 |
+| Îles Cook | 13 mai | 2019 A | 13 août | 2019 |
 | Oman | 6 janvier | 2015 A | 6 avril | 2015 |
 | Ouganda | 27 juin | 2002 Si | 3 février | 2006 |
+| Ouzbékistan | 16 février | 2021 A | 16 mai | 2021 |
 | Pakistan | 1<sup>er</sup> octobre | 2004 | 3 février | 2006 |
 | Papouasie-Nouvelle-Guinée | 31 janvier | 2014 A | 30 avril | 2014 |
 | Pays-Bas | 30 avril | 2004 Si | 3 février | 2006 |
@@ -2725,17 +2743,22 @@ Champ d’application le 21 janvier 2021
 | Sao Tomé-et-Principe | 8 mai | 2017 A | 8 août | 2017 |
 | Sénégal | 21 mars | 2006 A | 21 juin | 2006 |
 | Serbie | 18 septembre | 2007 A | 18 décembre | 2007 |
+| Seychelles | 29 avril | 2025 A | 29 juillet | 2025 |
 | Sierra Leone | 12 juin | 2015 A | 12 septembre | 2015 |
+| Singapour | 25 juin | 2022 A | 25 septembre | 2022 |
 | Slovaquie | 19 septembre | 2002 | 3 février | 2006 |
 | Slovénie | 27 avril | 2004 A | 3 février | 2006 |
 | Soudan | 16 août | 2009 A | 16 novembre | 2009 |
 | Sri Lanka | 26 juin | 2009 | 26 septembre | 2009 |
 | Suède | 30 avril | 2004 Si | 3 février | 2006 |
 | Suisse | 26 juin | 2004 | 3 février | 2006 |
+| Tadjikistan | 14 mai | 2020 A | 14 août | 2020 |
 | Thaïlande | 12 juin | 2015 A | 12 septembre | 2015 |
 | Togo | 28 juin | 2014 A | 28 septembre | 2014 |
 | Tunisie | 24 juillet | 2017 A | 24 octobre | 2017 |
+| Turkménistan | 3 février | 2021 A | 3 mai | 2021 |
 | Turquie | 3 mai | 2006 A | 3 août | 2006 |
+| Tuvalu | 13 mai | 2019 A | 13 août | 2019 |
 | Ukraine | 15 juin | 2011 A | 15 septembre | 2011 |
 | [tab]Union européenne (UE) | 30 avril | 2004 A | 3 février | 2006 |
 | Vanuatu | 30 juin | 2018 A | 30 septembre | 2018 |
@@ -2743,7 +2766,7 @@ Champ d’application le 21 janvier 2021
 | Yémen | 27 juin | 2013 A | 27 septembre | 2013 |
 | Zambie | 1<sup>er</sup> juillet | 2006 | 1<sup>er</sup> octobre | 2006 |
 | Zimbabwe | 10 février | 2003 | 3 février | 2006 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l'adresse du site Internet de l’Organisation mondiale des douanes: www.wcoomd.org/ > Français > A notre propos > Conventions et Accords, ou obtenus auprès de la Direction générale des douanes, Section des affaires internationales, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale des douanes: www.wcoom d .org > Français > A notre propos > Conventions et Accords, ou obtenus auprès de la Direction générale des douanes, Section des affaires internationales, 3003 Berne. |  |  |  |  |
 
 [^1]: RS 0.631.20
 [^2]: Les Annexes spécifiques ne sont pas ratifiées par la Suisse.
