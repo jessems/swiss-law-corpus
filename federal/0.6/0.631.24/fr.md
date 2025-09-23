@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convention du 26 juin 1990 relative à l'admission temporaire (avec annexes)"
 lang: "fr"
-version: "2020-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20200129/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20200129-fr-xml-2.xml"
+version: "2025-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20250924/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20250924-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 mai 1995
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> août 1995
 
-(Etat le 29 janvier 2020)
+(État le 24 septembre 2025)
 
 *Préambule*
 
@@ -157,7 +157,7 @@ L’apurement de l’admission temporaire peut être obtenu par la mise à la co
 L’apurement de l’admission temporaire peut être obtenu si les marchandises (y compris les moyens de transport), qui ont été gravement endommagées par suite d’accident ou de force majeure sont, selon la décision des autorités douanières:
 
 - a) soumises aux droits et taxes à l’importation dus à la date à laquelle elles sont présentées endommagées à la douane aux fins de l’apurement de l’admission temporaire;
-- b) abandonnées, libres de tous frais, aux autorités compétentes du territoire d’admission temporaire; auquel cas le bénéficiaire de l’admission temporaire sera exonéré du paiement des droits et taxes à l’importation; ou
+- b) abandonnées, libres de tous frais, aux autorités compétentes du territoire d’admission temporaire; auquel cas le bénéficiaire de l’admission temporaire sera exonéré du paiement des droits et taxes à l’importation, ou
 - c) détruites, sous contrôle officiel, aux frais des intéressés, les déchets et les pièces récupérés étant soumis, en cas de mise à la consommation, aux droits et taxes à l’importation dus à la date et selon l’état dans lequel ils sont présentés à la douane après accident ou force majeure.
 
 <sup>2.</sup> L’apurement de l’admission temporaire peut être obtenu également si, sur demande de l’intéressé et selon la décision des autorités douanières, les marchandises (y compris les moyens de transport), reçoivent l’une des destinations prévues aux alinéas b) ou c) du paragraphe 1 ci‑dessus.
@@ -267,7 +267,7 @@ Toutes les formalités nécessaires à la mise en œuvre des dispositions de la 
 Tout Membre du Conseil et tout Membre de l’Organisation des Nations Unies ou de ses institutions spécialisées peut devenir Partie contractante à la présente Convention:
 
 - a) en la signant sans réserve de ratification;
-- b) en déposant un instrument de ratification après l’avoir signée sous réserve de ratification; ou
+- b) en déposant un instrument de ratification après l’avoir signée sous réserve de ratification, ou
 - c) en y adhérant.
 
 <sup>2.</sup> La présente Convention est ouverte à la signature des Membres visés au par. 1 du présent article, soit lors des sessions du Conseil pendant lesquelles elle aura été adoptée soit, par la suite, au siège du Conseil à Bruxelles, jusqu’au 30 juin 1991. Après cette date, la Convention sera ouverte à l’adhésion de ces Membres.
@@ -296,13 +296,14 @@ Le dépositaire:
 - b) établit des copies certifiées conformes aux textes originaux de la présente Convention et les communique aux Membres et Unions douanières ou économiques visés à l’art. 24, par. 1 et 7, de la présente Convention;
 - c) reçoit toute signature avec ou sans réserve de ratification, ratification ou adhésion à la présente Convention, reçoit et garde tous instruments, notifications et communications relatifs à la présente Convention;
 - d) examine si une signature, un instrument, une notification ou une communication se rapportant à la présente Convention est établi en bonne et due forme et, le cas échéant, porte la question à l’attention de la Partie en cause;
-- e) notifie aux Parties contractantes à la présente Convention, aux autres signataires, aux Membres du Conseil qui ne sont pas Parties contractantes à la présente Convention et au Secrétaire général de l’Organisation des Nations Unies:
-- – les signatures, ratifications, adhésions et acceptations d’Annexes visées à l’art. 24 de la présente Convention;
-- – les nouvelles Annexes que le Comité de gestion décide d’incorporer à la Convention;
-- – la date à laquelle la présente Convention et chacune de ses Annexes entrent en vigueur conformément à l’art. 26 de la présente Convention;
-- – les notifications reçues conformément aux art. 24, 29, 30 et 32 de la présente Convention;
-- – les dénonciations reçues conformément à l’art. 31 de la présente Convention;
-- – les amendements réputés acceptés conformément à l’art. 32 de la présente Convention ainsi que la date de leur entrée en vigueur.
+- e)
+  notifie aux Parties contractantes à la présente Convention, aux autres signataires, aux Membres du Conseil qui ne sont pas Parties contractantes à la présente Convention et au Secrétaire général de l’Organisation des Nations Unies:
+  - – les signatures, ratifications, adhésions et acceptations d’Annexes visées à l’art. 24 de la présente Convention;
+  - – les nouvelles Annexes que le Comité de gestion décide d’incorporer à la Convention;
+  - – la date à laquelle la présente Convention et chacune de ses Annexes entrent en vigueur conformément à l’art. 26 de la présente Convention;
+  - – les notifications reçues conformément aux art. 24, 29, 30 et 32 de la présente Convention;
+  - – les dénonciations reçues conformément à l’art. 31 de la présente Convention;
+  - – les amendements réputés acceptés conformément à l’art. 32 de la présente Convention ainsi que la date de leur entrée en vigueur.
 
 <sup>3.</sup> Lorsqu’une divergence apparaît entre une Partie contractante et le dépositaire au sujet de l’accomplissement des fonctions de ce dernier, le dépositaire ou cette Partie doit porter la question à l’attention des autres Parties contractantes et des signataires ou, le cas échéant, au Conseil.
 
@@ -456,7 +457,7 @@ Sur le titre d’admission temporaire doivent figurer:
 
 - – le nom de l’association émettrice;
 - – le nom de la chaîne de garantie internationale;
-- – les pays ou territoires douaniers dans lesquels le titre est valable; et
+- – les pays ou territoires douaniers dans lesquels le titre est valable, et
 - – le nom des associations garantes desdits pays ou territoires douaniers.
 
 ###### Art. 7
@@ -613,7 +614,7 @@ Pour l’application de la présente Annexe, on entend par «manifestation»:
 - 1. les expositions, foires, salons et manifestations similaires du commerce, de l’industrie, de l’agriculture et de l’artisanat;
 - 2. les expositions ou manifestations organisées principalement dans un but philanthropique;
 - 3. les expositions ou manifestations organisées principalement dans un but scientifique, technique, artisanal, artistique, éducatif ou culturel, sportif, religieux ou cultuel, pour promouvoir le tourisme ou encore en vue d’aider les peuples à mieux se comprendre;
-- 4. les réunions de représentants d’organisations ou de groupements internationaux; ou
+- 4. les réunions de représentants d’organisations ou de groupements internationaux, ou
 - 5. les cérémonies et les manifestations de caractère officiel ou commémoratif;
 
 à l’exception des expositions organisées à titre privé dans des magasins ou locaux commerciaux en vue de la vente de marchandises étrangères.
@@ -647,7 +648,7 @@ Pour pouvoir bénéficier des facilités accordées par la présente Annexe:
 
 Aussi longtemps qu’elles bénéficient des facilités prévues par la présente Convention et sauf si la législation nationale du territoire d’admission temporaire le permet, les marchandises placées en admission temporaire ne peuvent pas être:
 
-- a) prêtées, louées ou utilisées moyennant rétribution; ou
+- a) prêtées, louées ou utilisées moyennant rétribution, ou
 - b) transportées hors du lieu de la manifestation.
 
 ###### Art. 4
@@ -995,7 +996,7 @@ Appendice II
 1. Les indications suivantes, inscrites de façon durable, devront être apposées en un endroit approprié et bien visible sur les conteneurs:
 
 - a) l’identification du propriétaire ou de l’exploitant principal, qui pourra être assurée soit par l’indication de ses nom et prénom, soit par un système d’identification consacré par l’usage, à l’exclusion des symboles tels qu’emblèmes ou drapeaux;
-- b) marques et numéros d’identification du conteneur adoptés par le propriétaire ou l’exploitant principal; et
+- b) marques et numéros d’identification du conteneur adoptés par le propriétaire ou l’exploitant principal, et
 - c) tare du conteneur, y compris tous les équipements fixés à demeure.
 
 2. Pour les conteneurs destinés au transport des marchandises qui sont généralement prévus pour un usage maritime, ou pour tout autre conteneur utilisant un préfixe ISO normalisé (à savoir, quatre lettres majuscules se terminant par un U), l’identification du propriétaire ou de l’exploitant principal et le numéro d’identification de série du conteneur et le chiffre d’autocontrôle devront être conformes aux spécifications de la Norme internationale ISO 6346 et de ses annexes.
@@ -1019,7 +1020,7 @@ Pour l’application de la présente Annexe, on entend par «marchandises import
 
 - 1. a) les matrices, clichés, moules, dessins, projets, modèles et autres objets similaires,
 - b) les instruments de mesure, de contrôles, de vérification et autres objets similaires,
-- c) les outils et instruments spéciaux; qui sont importés pour être utilisés pendant un procédé de fabrication de marchandises; et
+- c) les outils et instruments spéciaux; qui sont importés pour être utilisés pendant un procédé de fabrication de marchandises, et
 - 2. les «moyens de production de remplacement»: les instruments, appareils et machines qui, dans l’attente de la livraison ou de la réparation de marchandises similaires, sont mis à la disposition d’un client par le fournisseur ou le réparateur, selon les cas.
 
 ## Chapitre II Champ d’application
@@ -1653,9 +1654,9 @@ Le délai de réexportation des marchandises importées en suspension partielle 
 
 Chaque Partie contractante a le droit de formuler une réserve, dans les conditions prévues à l’Art. 29 de la présente Convention, à l’égard de l’Art. 2 de la présente Annexe, en ce qui concerne la suspension partielle des taxes à l’importation.
 
-Champ d’application de la Convention le 29 janvier 2020
+# Champ d’application de la Convention le 24 septembre 2025[^22]
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud* | 18 mai | 2004 A | 18 août | 2004 |
 | Albanie | 28 mai | 2009 | 28 août | 2009 |
@@ -1663,7 +1664,7 @@ Champ d’application de la Convention le 29 janvier 2020
 | Allemagne* | 18 juin | 1997 | 18 septembre | 1997 |
 | Andorre* | 2 septembre | 1998 A | 2 décembre | 1998 |
 | Arabie Saoudite | 4 mai | 2011 | 4 août | 2011 |
-| Arménie<sup>*</sup> | 3 juillet | 2018 | 3 juillet | 2018 |
+| Arménie* | 3 juillet | 2018 | 3 juillet | 2018 |
 | Australie* | 9 janvier | 1992 A | 27 novembre | 1993 |
 | Autriche* | 29 septembre | 1994 A | 29 décembre | 1994 |
 | Bahreïn | 31 mai | 2012 A | 31 août | 2012 |
@@ -1707,8 +1708,11 @@ Champ d’application de la Convention le 29 janvier 2020
 | Monténégro | 23 juin | 2008 | 23 septembre | 2008 |
 | Nigéria* | 10 juin | 1993 | 27 novembre | 1993 |
 | Oman | 11 janvier | 2012 A | 11 avril | 2013 |
+| Ouzbékistan | 10 juin | 2020 A | 10 septembre | 2020 |
 | Pakistan* | 18 mai | 2004 | 18 août | 2004 |
 | Pays-Bas* | 18 juin | 1997 | 18 septembre | 1997 |
+| Pérou | 27 juillet | 2021 A | 27 octobre | 2021 |
+| Philippines | 17 janvier | 2022 A | 17 avril | 2022 |
 | Pologne* | 12 septembre | 1995 A | 12 décembre | 1995 |
 | Portugal* | 18 juin | 1997 | 18 septembre | 1997 |
 | Qatar* | 10 septembre | 2014 A | 10 décembre | 2014 |
@@ -1729,11 +1733,11 @@ Champ d’application de la Convention le 29 janvier 2020
 | [tab]Union européenne (UE)* | 18 juin | 1997 | 18 septembre | 1997 |
 | Vietnam | 3 avril | 2019 A | 3 juillet | 2019 |
 | Zimbabwe* | 17 novembre | 1992 | 27 novembre | 1993 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale des douanes: www.wcoomd.org/ > Français > A notre propos > Conventions et Accords, ou obtenus auprès de la Direction générale des douanes, Section des affaires internationales, 3003 Berne.<sup>a</sup> Administration des douanes |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale des douanes: www.wcoomd.org > Français > A notre propos > Conventions et Accords, ou obtenus auprès de la Direction générale des douanes, Section des affaires internationales, 3003 Berne.<sup>a</sup> Administration des douanes |  |  |  |  |
 
-Réserves et déclarations
+# Réserves et déclarations
 
-**Suisse**[^22]
+**Suisse**[^23]
 
 La Suisse a accepté les annexes suivantes avec réserves:
 
@@ -1749,9 +1753,9 @@ La Suisse a accepté les annexes suivantes avec réserves:
 - Annexe C relative aux moyens de transport.
 - Annexe D relative aux animaux.
 
-La convention étend ses effets à la Principauté du Liechtenstein aussi longtemps que celle-ci est liée à la Confédération suisse par un traité d’union douanière[^23].
+La convention étend ses effets à la Principauté du Liechtenstein aussi longtemps que celle-ci est liée à la Confédération suisse par un traité d’union douanière[^24].
 
-Champ d’application des annexes
+# Champ d’application des annexes[^25]
 
 [^1]: RO 1995 4683
 [^2]: RS 0.631.121.2
@@ -1774,5 +1778,7 @@ Champ d’application des annexes
 [^19]: RS 0.631.251.4
 [^20]: RS 0.631.252.52
 [^21]: RS 0.631.251.7
-[^22]: Art. 1, al. 1, let. b, de l’AF du 21 sept. 1994 (RO 1995 4683).
-[^23]: RS 0.631.112.514
+[^22]: RO 1995 4685; 2006 2121; 2007 1901;2012 413; 2015 2929; 2018 969; 2020 441; 2025 595. Une version du champ d’application mise à jour est publiée sur la plateforme de publication du droit fédéral «Fedlex» à l’adresse suivante: www.fedlex.admin.ch/fr/treaty .
+[^23]: Art. 1, al. 1, let. b, de l’AF du 21 sept. 1994 (RO 1995 4683).
+[^24]: RS 0.631.112.514
+[^25]: Le champ d’application des annexes n’est pas publié au RO. Il peut être consulté à l’adresse du Site Internet de l’Organisation mondiale des douanes: http://wcoomdpublications.org ou obtenu auprès de la Direction générale des douanes, section des affaires internationales, 3003 Berne.

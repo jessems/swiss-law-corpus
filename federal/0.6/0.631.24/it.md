@@ -4,28 +4,22 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convenzione del 26 giugno 1990 relativa all'ammissione temporanea (con All.)"
 lang: "it"
-version: "2020-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20200129/it/xml/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20200129-it-xml-2.xml"
+version: "2025-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20250924/it/xml/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20250924-it-xml.xml"
 format: "akn"
 ---
 
 0.631.24
 
-RU **1995** 4685; FF **1994** II 1
+<sup></sup>RU **1995** 4685; FF **1994** II 1
 
 Traduzione
 
 Convenzione<br>relativa all’ammissione temporanea
 
-Conclusa a Istanbul il 26 giugno 1990
+Conclusa a Istanbul il 26 giugno 1990<br>Approvata dall’Assemblea federale il 21 settembre 1994[^1]<br>Ratificata con strumento depositato dalla Svizzera l’11 maggio 1995<br>Entrata in vigore per la Svizzera l’11 agosto 1995
 
-Approvata dall’Assemblea federale il 21 settembre 1994[^1]
-
-Ratificata con strumento depositato dalla Svizzera l’11 maggio 1995
-
-Entrata in vigore per la Svizzera l’11 agosto 1995
-
-(Stato 29 gennaio 2020)
+(Stato 24 settembre 2025)
 
 *Preambolo*
 
@@ -808,7 +802,6 @@ D. Veicoli progettati o adattati appositamente per essere utilizzati ai fini sop
 - – la registrazione e la riproduzione del suono;
 - – la diffusione di immagini al rallentatore;
 - – l’illuminazione.
-- [tab]
 
 Appendice II
 
@@ -1133,7 +1126,6 @@ Appendice I
   - – collezioni di oggetti corredati di informazioni didattiche, visive o sonore, preparate per l’insegnamento di una materia («study kits»);
   - – strumenti, apparecchi, utensileria e macchine utensili per l’apprendimento di tecniche o di mestieri;
   - – materiali, compresi i veicoli progettati o adattati appositamente per esere utilizzati da soccorritori, destinati alla formazione di persone chiamate a prestare soccorso.
-  - [tab]
 
 Appendice II
 
@@ -1307,7 +1299,6 @@ H. Materiale ausiliario, quale:
 
 - – materiale di misurazione e affissione dei risultati,
 - – apparecchi per l’analisi del sangue e dell’urina.
-- [tab]
 
 Allegato B.7.
 
@@ -1657,9 +1648,9 @@ Il termine per la riesportazione delle merci importate in sospensione parziale �
 
 Ciascuna Parte contraente ha il diritto di formulare una riserva, alle condizioni di cui all’articolo 29 della presente convenzione, nei confronti dell’articolo 2 del presente allegato, in merito alla sospensione parziale delle tasse all’importazione.
 
-Campo d’applicazione della Convenzione il 29 gennaio 2020
+Campo d’applicazione d’applicazione il 24 settembre 2025
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 28 maggio | 2009 | 28 agosto | 2009 |
 | Algeria* | 8 maggio | 1998 | 8 agosto | 1998 |
@@ -1682,6 +1673,7 @@ Campo d’applicazione della Convenzione il 29 gennaio 2020
 | Danimarca* | 18 giugno | 1997 | 18 settembre | 1997 |
 | Emirati Arabi Uniti | 14 settembre | 2010 A | 14 dicembre | 2010 |
 | Estonia* | 17 gennaio | 1996 A | 17 aprile | 1996 |
+| Filippine | 17 gennaio | 2022 A | 17 aprile | 2022 |
 | Finlandia* | 18 giugno | 1997 A | 18 settembre | 1997 |
 | Francia* | 18 giugno | 1997 | 18 settembre | 1997 |
 | Georgia | 1° aprile | 2010 A | 1° luglio | 2010 |
@@ -1711,6 +1703,7 @@ Campo d’applicazione della Convenzione il 29 gennaio 2020
 | Oman | 11 gennaio | 2012 A | 11 aprile | 2013 |
 | Paesi Bassi* | 18 giugno | 1997 | 18 settembre | 1997 |
 | Pakistan* | 18 maggio | 2004 | 18 agosto | 2004 |
+| Perù | 27 luglio | 2021 A | 27 ottobre | 2021 |
 | Polonia* | 12 settembre | 1995 A | 12 dicembre | 1995 |
 | Portogallo* | 18 giugno | 1997 | 18 settembre | 1997 |
 | Qatar* | 10 settembre | 2014 A | 10 dicembre | 2014 |
@@ -1731,9 +1724,10 @@ Campo d’applicazione della Convenzione il 29 gennaio 2020
 | Ucraina* | 22 giugno | 2004 A | 22 settembre | 2004 |
 | Ungheria* | 31 gennaio | 2005 | 30 aprile | 2005 |
 | Unione europea* | 18 giugno | 1997 | 18 settembre | 1997 |
+| Uzbekistan | 10 giugno | 2020 A | 10 settembre | 2020 |
 | Vietnam | 3 aprile | 2019 A | 3 luglio | 2019 |
 | Zimbabwe* | 17 novembre | 1992 | 27 novembre | 1993 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU ad eccezione di quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organisation mondiale des douanes: www.wcoomd.org/ > Français > A notre propos > Conventions et Accords, o ottenute presso la Direzione generale delle dogane, Sezione affari internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU ad eccezione di quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organisation mondiale des douanes: www.wcoomd.org / > Français > A notre propos > Conventions et Accords, o ottenute presso la Direzione generale delle dogane, Sezione affari internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Amministrazione doganale. |  |  |  |  |
 
 Riserve e dichiarazioni
