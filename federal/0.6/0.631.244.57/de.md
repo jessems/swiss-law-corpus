@@ -4,14 +4,14 @@ sr: "0.631.244.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/479_476_493"
 title: "Zollabkommen vom 6. Dezember 1961 über das Carnet A.T.A für die vorübergehende Einfuhr von Waren (A.T.A.-Abkommen) (mit Anlage)"
 lang: "de"
-version: "2020-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20200717/de/xml/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20200717-de-xml-2.xml"
+version: "2025-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20250924/de/xml/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20250924-de-xml.xml"
 format: "akn"
 ---
 
 0.631.244.57
 
-AS **1963** 479; BBl **1962** II 1177
+<sup></sup>AS **1963** 479; BBl **1962** II 1177
 
 Übersetzung
 
@@ -21,7 +21,7 @@ Zollabkommen<br>über das Carnet A.T.A. <br>für die vorübergehende Einfuhr von
 
 Abgeschlossen in Brüssel am 6. Dezember 1961 <br>Von der Bundesversammlung genehmigt am 7. März 1963[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. April 1963 <br>In Kraft getreten für die Schweiz am 30. Juli 1963
 
-(Stand am 17. Juli 2020)
+(Stand am 24. September 2025)
 
 *Präambel*
 
@@ -294,7 +294,7 @@ Anlage
 
 # Vordruck des Carnet A.T.A.[^8]
 
-Geltungsbereich am 17. Juli 2020
+Geltungsbereich am 24. September 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -354,6 +354,7 @@ Geltungsbereich am 17. Juli 2020
 | Schweiz* | 30. April | 1963 | 30. Juli | 1963 |
 | Senegal | 14. Oktober | 1977 B | 14. Januar | 1978 |
 | Serbien | 27. Dezember | 2001 B | 27. März | 2002 |
+| Seychellen | 15. November | 2023 B | 15. Februar | 2024 |
 | Singapur | 14. November | 1983 B | 14. Februar | 1984 |
 | Slowakei | 5. Februar | 1993 N | 5. Februar | 1993 |
 | Slowenien | 23. November | 1992 B | 23. Februar | 1993 |
@@ -371,9 +372,9 @@ Geltungsbereich am 17. Juli 2020
 | Gibraltar* | 2. Dezember | 1968 B | 2. März | 1969 |
 | Guernsey | 19. Juli | 1963 B | 20. Oktober | 1963 |
 | Insel Man | 19. Juli | 1963 B | 20. Oktober | 1963 |
-| Jersey | 19. Juli | 1963 B | 20. Oktober | 1963 |
+| Jersey | 19. Julii | 1963 B | 20. Oktober | 1963 |
 | Zypern | 25. Oktober | 1976 B | 25. Januar | 1977 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltzollorganisation: www.wcoomd.org/ > Français > A notre propos > Conventions et Accords eingesehen oder bei der Zollverwaltung, Sektion internationales Geschäft, 3003 Bern, bezogen werden.<sup>a</sup> Vom 14. März 1974 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltzollorganisation: www.wcoomd.org / > Français > A notre propos > Conventions et Accords eingesehen oder bei der Zollverwaltung, Sektion internationales Geschäft, 3003 Bern, bezogen werden.<sup>a</sup> Vom 14. März 1974 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 

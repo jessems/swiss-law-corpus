@@ -4,8 +4,8 @@ sr: "0.631.244.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/479_476_493"
 title: "Convention douanière du 6 décembre 1961 sur le carnet A.T.A. pour l'admission temporaire de marchandises (Convention A.T.A.) (avec annexe)"
 lang: "fr"
-version: "2020-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20200717/fr/xml/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20200717-fr-xml-2.xml"
+version: "2025-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20250924/fr/xml/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20250924-fr-xml.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 30 avril 1963
 
 Entrée en vigueur pour la Suisse le 30 juillet 1963
 
-(Etat le 17 juillet 2020)
+(État le 24 septembre 2025)
 
 *Préambule*
 
@@ -285,7 +285,7 @@ Si aucune objection à l’amendement recommandé n’a été formulée dans les
 Le Secrétaire Général du Conseil notifie à toutes les Parties Contractantes ainsi qu’aux autres États signataires ou adhérents, au Secrétaire Général des Nations Unies, aux Parties Contractantes du GATT et à l’UNESCO:
 
 - (a) les signatures, ratifications, adhésions visées à l’Art. 20 de la présente Convention;
-- (b) la date à laquelle la présente Convention entre en vigueur conformément à l’Art. 2 1 ;
+- (b) la date à laquelle la présente Convention entre en vigueur conformément à l’Art. 2 1;
 - (c) les dénonciations reçues conformément à l’Art. 22;
 - (d) les notifications reçues conformément à l’Art. 23;
 - (e) les amendements réputés acceptés conformément à l’Art. 24 ainsi que la date de leur entrée en vigueur;
@@ -306,40 +306,40 @@ Annexe
 
 # Modèle de carnet A.T.A[^9]
 
-Champ d’application le 17 juillet 2020
+Champ d’application le 24 septembre 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Afrique du Sud<sup>*</sup> | 18 décembre | 1975 A | 18 mars | 1976 |
+| Afrique du Sud* | 18 décembre | 1975 A | 18 mars | 1976 |
 | Algérie | 2 juillet | 1973 A | 2 octobre | 1973 |
 | Allemagne | 15 octobre | 1965 | 16 janvier | 1966 |
 | Andorre | 2 septembre | 1998 A | 1<sup>er</sup> décembre | 1998 |
-| Australie<sup>*</sup> | 14 juin | 1967 | 14 septembre | 1967 |
+| Australie* | 14 juin | 1967 | 14 septembre | 1967 |
 | Autriche | 20 mai | 1963 | 21 août | 1963 |
 | Bélarus | 7 mai | 1998 A | 5 août | 1998 |
 | Belgique | 22 février | 1966 A | 22 mai | 1966 |
 | Bulgarie | 31 juillet | 1964 A | 1<sup>er</sup> novembre | 1964 |
 | Canada | 10 juillet | 1972 A | 10 octobre | 1972 |
 | Chine* | 27 août | 1993 A | 25 novembre | 1993 |
-| [tab] Hong Kong<sup>a</sup> | 1<sup>er</sup> juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Hong Kong <sup>a</sup> | 1<sup>er</sup> juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
 | Macao | 15 juin | 2010 | 15 juin | 2010 |
 | Chypre | 25 octobre | 1976 A | 25 janvier | 1977 |
 | Corée (Sud) | 4 avril | 1978 A | 4 juillet | 1978 |
 | Côte d’Ivoire | 14 juin | 1962 Si | 30 juillet | 1963 |
 | Croatie | 29 septembre | 1994 A | 29 décembre | 1994 |
 | Cuba | 24 septembre | 1963 | 25 décembre | 1963 |
-| Danemark<sup>*</sup> | 14 avril | 1965 | 15 juillet | 1965 |
-| [tab] Îles Féroé | 14 avril | 1965 | 15 juillet | 1965 |
+| Danemark* | 14 avril | 1965 | 15 juillet | 1965 |
+| Îles Féroé | 14 avril | 1965 | 15 juillet | 1965 |
 | Égypte | 11 janvier | 1968 A | 11 avril | 1968 |
 | Espagne | 6 avril | 1964 | 7 juillet | 1964 |
-| États-Unis<sup>*</sup> | 3 décembre | 1968 A | 3 mars | 1969 |
+| États-Unis* | 3 décembre | 1968 A | 3 mars | 1969 |
 | Finlande | 1<sup>er</sup> août | 1964 A | 2 novembre | 1964 |
 | France | 20 décembre | 1962 A | 30 juillet | 1963 |
 | Grèce | 23 octobre | 1975 A | 23 janvier | 1976 |
 | Hongrie | 22 novembre | 1965 A | 23 février | 1966 |
 | Inde | 5 juillet | 1989 A | 5 octobre | 1989 |
 | Iran | 16 avril | 1968 A | 16 juillet | 1968 |
-| Irlande<sup>*</sup> | 15 avril | 1965 A | 16 juillet | 1965 |
+| Irlande* | 15 avril | 1965 A | 16 juillet | 1965 |
 | Islande | 16 juin | 1970 A | 16 septembre | 1970 |
 | Israël | 25 août | 1966 A | 25 novembre | 1966 |
 | Italie | 19 juin | 1964 | 20 septembre | 1964 |
@@ -357,35 +357,36 @@ Champ d’application le 17 juillet 2020
 | Niger | 8 décembre | 1978 A | 8 mars | 1979 |
 | Nigéria | 1<sup>er</sup> octobre | 1973 A | 1<sup>er</sup> janvier | 1974 |
 | Norvège | 29 octobre | 1964 A | 30 janvier | 1965 |
-| Nouvelle-Zélande<sup>*</sup> | 28 novembre | 1977 A | 28 février | 1978 |
+| Nouvelle-Zélande* | 28 novembre | 1977 A | 28 février | 1978 |
 | Pays-Bas | 17 janvier | 1964 A | 18 avril | 1964 |
 | Aruba | 17 janvier | 1964 A | 18 avril | 1964 |
 | Curaçao | 17 janvier | 1964 A | 18 avril | 1964 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 17 janvier | 1964 A | 18 avril | 1964 |
 | Sint Maarten | 17 janvier | 1964 A | 18 avril | 1964 |
-| Pologne<sup>*</sup> | 19 juillet | 1969 A | 19 octobre | 1969 |
+| Pologne* | 19 juillet | 1969 A | 19 octobre | 1969 |
 | Portugal | 20 avril | 1966 | 20 juillet | 1966 |
 | République tchèque | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 7 mars | 1967 A | 7 juin | 1967 |
-| Royaume-Uni<sup>*</sup> | 19 juillet | 1963 | 20 octobre | 1963 |
-| [tab] Gibraltar<sup>*</sup> | 2 décembre | 1968 A | 2 mars | 1969 |
-| [tab] Guernesey | 19 juillet | 1963 A | 20 octobre | 1963 |
-| [tab] Île de Man | 19 juillet | 1963 A | 20 octobre | 1963 |
-| [tab] Jersey | 19 juillet | 1963 A | 20 octobre | 1963 |
+| Royaume-Uni* | 19 juillet | 1963 | 20 octobre | 1963 |
+| Gibraltar* | 2 décembre | 1968 A | 2 mars | 1969 |
+| Guernesey | 19 juillet | 1963 A | 20 octobre | 1963 |
+| Île de Man | 19 juillet | 1963 A | 20 octobre | 1963 |
+| Jersey | 19 juillet | 1963 A | 20 octobre | 1963 |
 | Russie | 18 avril | 1996 A | 18 juillet | 1996 |
 | Sénégal | 14 octobre | 1977 A | 14 janvier | 1978 |
 | Serbie | 27 décembre | 2001 A | 27 mars | 2002 |
+| Seychelles | 15 novembre | 2023 A | 15 février | 2024 |
 | Singapour | 14 novembre | 1983 A | 14 février | 1984 |
 | Slovaquie | 5 février | 1993 S | 5 février | 1993 |
 | Slovénie | 23 novembre | 1992 A | 23 février | 1993 |
 | Sri Lanka | 14 juillet | 1981 A | 14 octobre | 1981 |
 | Suède | 19 mars | 1964 | 20 juin | 1964 |
-| Suisse<sup>*</sup> | 30 avril | 1963 | 30 juillet | 1963 |
+| Suisse* | 30 avril | 1963 | 30 juillet | 1963 |
 | Thaïlande | 30 septembre | 1994 A | 30 décembre | 1994 |
 | Trinité-et-Tobago | 5 janvier | 1981 A | 5 avril | 1981 |
 | Tunisie | 10 mars | 1971 A | 10 juin | 1971 |
-| Turquie<sup>*</sup> | 23 août | 1974 A | 23 novembre | 1974 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale des douanes: www.wcoomd.org/ > Français > A notre propos > Conventions et Accords, ou obtenus auprès de la Direction générale des douanes, Section des affaires internationales, 3003 Berne.<sup>a</sup>Du 20 oct. 1963 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
+| Turquie* | 23 août | 1974 A | 23 novembre | 1974 |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale des douanes: www.wcoomd.org > Français > A notre propos > Conventions et Accords, ou obtenus auprès de la Direction générale des douanes, Section des affaires internationales, 3003 Berne.<sup>a</sup> Du 20 oct. 1963 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
 
 Réserves et déclarations
 
