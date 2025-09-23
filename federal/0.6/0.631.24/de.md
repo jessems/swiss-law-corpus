@@ -4,14 +4,14 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Übereinkommen vom 26. Juni 1990 über die vorübergehende Verwendung (mit Anlagen)"
 lang: "de"
-version: "2020-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20200129/de/xml/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20200129-de-xml-2.xml"
+version: "2025-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20250924/de/xml/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20250924-de-xml.xml"
 format: "akn"
 ---
 
 0.631.24
 
-AS **1995** 4685; BBl **1994** II 1
+<sup></sup>AS **1995** 4685; BBl **1994** II 1
 
 Übersetzung
 
@@ -19,7 +19,7 @@ AS **1995** 4685; BBl **1994** II 1
 
 Abgeschlossen in Istanbul am 26. Juni 1990 <br>Von der Bundesversammlung genehmigt am 21. September 1994[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1995 <br>In Kraft getreten für die Schweiz am 11. August 1995
 
-(Stand am 29. Januar 2020)
+(Stand am 24. September 2025)
 
 *Präambel*
 
@@ -1627,7 +1627,7 @@ Die Wiederausfuhrfrist für die unter teilweiser Befreiung eingeführten Waren r
 
 Jede Vertragspartei kann nach Artikel 29 des Übereinkommens einen Vorbehalt zu Artikel 2 dieser Anlage in Bezug auf die teilweise Befreiung von den Eingangsabgaben einlegen.
 
-Geltungsbereich des Überinkommens am 29. Januar 2020
+Geltungsbereich am 24. September 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1679,6 +1679,8 @@ Geltungsbereich des Überinkommens am 29. Januar 2020
 | Oman | 11. Januar | 2012 B | 11. April | 2013 |
 | Österreich* | 29. September | 1994 B | 29. Dezember | 1994 |
 | Pakistan* | 18. Mai | 2004 | 18. August | 2004 |
+| Peru | 27. Juli | 2021 B | 27. Oktober | 2021 |
+| Philippinen | 17. Januar | 2022 B | 17. April | 2022 |
 | Polen* | 12. September | 1995 B | 12. Dezember | 1995 |
 | Portugal* | 18. Juni | 1997 | 18. September | 1997 |
 | Rumänien* | 26. November | 2002 B | 26. Februar | 2003 |
@@ -1699,12 +1701,13 @@ Geltungsbereich des Überinkommens am 29. Januar 2020
 | Türkei* | 15. Dezember | 2004 | 15. März | 2005 |
 | Ukraine* | 22. Juni | 2004 B | 22. September | 2004 |
 | Ungarn* | 31. Januar | 2005 | 30. April | 2005 |
+| Usbekistan | 10. Juni | 2020 B | 10. September | 2020 |
 | Vereinigte Arabische Emirate | 14. September | 2010 B | 14. Dezember | 2010 |
 | Vereinigtes Königreich* | 18. Juni | 1997 | 18. September | 1997 |
 | Vietnam | 3. April | 2019 B | 3. Juli | 2019 |
 | Zypern* | 25. Oktober | 2004 B | 25. Januar | 2005 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltzollorganisation: www.wcoomd.org/ > Français > A notre propos > Conventions et Accords, eingesehen oder bei der Oberzolldirektion, Sektion für internationale Angelegenheiten, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup>Zollverwaltung |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltzollorganisation: www.wc o omd.org / > Français > A notre propos > Conventions et Accords, eingesehen oder bei der Oberzolldirektion, Sektion für internationale Angelegenheiten, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Zollverwaltung |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
