@@ -4,14 +4,14 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protokoll vom 26. Juni 1999 zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der Zollverfahren (mit Anhängen)"
 lang: "de"
-version: "2020-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20200121/de/xml/fedlex-data-admin-ch-eli-cc-2007-342-20200121-de-xml-2.xml"
+version: "2025-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20250924/de/xml/fedlex-data-admin-ch-eli-cc-2007-342-20250924-de-xml.xml"
 format: "akn"
 ---
 
 0.631.21
 
-AS **2007** 2431
+<sup></sup>AS **2007** 2431
 
 Übersetzung
 
@@ -25,9 +25,9 @@ Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2004
 
 In Kraft getreten für die Schweiz am 3. Februar 2006
 
-(Stand am 21. Januar 2020)
+(Stand am 24. September 2025)
 
-Die Vertragsparteien des Internationalen Übereinkommens zur Vereinfachung und Harmonisierung der Zollverfahren (geschehen am 18. Mai 1973*[^1]* in Kyoto und in Kraft getreten am 25. September 1974),
+Die Vertragsparteien des Internationalen Übereinkommens zur Vereinfachung und Harmonisierung der Zollverfahren (geschehen am 18. Mai 1973[^1] in Kyoto und in Kraft getreten am 25. September 1974),
 
 im Folgenden «das Übereinkommen» genannt,
 
@@ -2598,13 +2598,13 @@ Die Vertragsparteien, die dieses Kapitel annehmen, bestimmen die Behörden, die 
 
 Anhang I
 
-|  | 1. Exporter (name, address, countryExportateur (nom, adresse, pays)Exporteur (Name, Adresse, Land)[tab][tab] |  |  | 2. Number – Numéro – Nummer CERTIFICATE OF ORIGIN CERTIFICAT D’ORIGINE URSPRUNGSZEUGNIS |  |  |  |  |
+|  | 1. Exporter (name, address, countryExportateur (nom, adresse, pays)Exporteur (Name, Adresse, Land) |  |  | 2. Number – Numéro – Nummer CERTIFICATE OF ORIGIN CERTIFICAT D’ORIGINE URSPRUNGSZEUGNIS |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|
-|  | 3. Consignee (name, address, country)Destinataire (nom, adresse, pays)Empfänger (Name, Adresse, Land)[tab][tab] |  |  |  |  |  |  |  |
-|  | 4. Particulars of transport<br>(where required)Renseignements relatifs au transport (le cas échéant)Angaben über die Beförderung<br>(sofern verlangt)[tab][tab] |  |  |  |  |  |  |  |
-|  | 5. Marks & Numbers:<br>Number and kind of packages: <br>Description of the goodsMarques et numéros:<br>Nombre et nature des colis: <br>Désignation des marchandisesZeichen und Nummern:<br>Anzahl und Art der Packstücke: <br>Warenbezeichnung[tab][tab] |  |  | 6. Gross weightPoids brutBruttogewicht |  |  | 7. |  |
+|  | 3. Consignee (name, address, country)Destinataire (nom, adresse, pays)Empfänger (Name, Adresse, Land) |  |  |  |  |  |  |  |
+|  | 4. Particulars of transport<br>(where required)Renseignements relatifs au transport (le cas échéant)Angaben über die Beförderung<br>(sofern verlangt) |  |  |  |  |  |  |  |
+|  | 5. Marks & Numbers:<br>Number and kind of packages: <br>Description of the goodsMarques et numéros:<br>Nombre et nature des colis: <br>Désignation des marchandisesZeichen und Nummern:<br>Anzahl und Art der Packstücke: <br>Warenbezeichnung |  |  | 6. Gross weightPoids brutBruttogewicht |  |  | 7. |  |
 
-|  | 8. Other informationAutres renseignementsWeitere Angaben[tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab][tab] [tab][tab] [Bild] [tab]Stamp – Timbre – Stempel |  |  | It is hereby certified that the above-mentioned goods originate in: Il est certifié par la présente que les marchandises mentionnées ci-dessus sont originaires de: Hiermit wird bescheinigt, dass die oben erwähnten Waren folgenden Ursprung haben: …………………………………………… …………………………………………… CERTIFYING BODY ORGANISME AYANT DELIVRE LE CERTIFICAT AUSSTELLENDE BEHÖRDE …………………………………………… …………………………………………… Place and date of issue Lieu et date de délivrance Ausstellungsort und -datum …………………………………………… …………………………………………… Authorised signature Signature autorisée Rechtsgültige Unterschrift …………………………………………… …………………………………………… |  |
+|  | 8. Other informationAutres renseignementsWeitere Angaben [Bild] [tab]Stamp – Timbre – Stempel |  |  | It is hereby certified that the above-mentioned goods originate in: Il est certifié par la présente que les marchandises mentionnées ci-dessus sont originaires de: Hiermit wird bescheinigt, dass die oben erwähnten Waren folgenden Ursprung haben: …………………………………………… …………………………………………… CERTIFYING BODY ORGANISME AYANT DELIVRE LE CERTIFICAT AUSSTELLENDE BEHÖRDE …………………………………………… …………………………………………… Place and date of issue Lieu et date de délivrance Ausstellungsort und -datum …………………………………………… …………………………………………… Authorised signature Signature autorisée Rechtsgültige Unterschrift …………………………………………… …………………………………………… |  |
 |---|---|---|---|---|---|
 
 Anhang II
@@ -2645,7 +2645,7 @@ Die Regeln für die Ausstellung des Ursprungszeugnisses und des allfälligen Ant
 - 3. Nicht verwendete Felder müssen durchgestrichen werden, damit jede weitere Ergänzung verunmöglicht wird.
 - 4. Falls es das Exportgeschäft verlangt, können neben dem Original eine oder mehrere Kopien erstellt werden.
 
-Geltungsbereich am 21. Januar 2020
+Geltungsbereich am 24. September 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -2664,6 +2664,7 @@ Geltungsbereich am 21. Januar 2020
 | Benin | 5. Januar | 2017 B | 5. April | 2017 |
 | Bhutan | 15. September | 2014 B | 15. Dezember | 2014 |
 | Botsuana | 26. Juni | 2006 B | 26. September | 2006 |
+| Brasilien | 5. September | 2019 B | 5. Dezember | 2019 |
 | Bulgarien | 17. März | 2004 B | 3. Februar | 2006 |
 | Burkina Faso | 8. Juli | 2017 B | 8. Oktober | 2017 |
 | China | 15. Juni | 2000 U | 3. Februar | 2006 |
@@ -2671,6 +2672,7 @@ Geltungsbereich am 21. Januar 2020
 | Dänemark | 30. April | 2004 U | 3. Februar | 2006 |
 | Deutschland | 30. April | 2004 U | 3. Februar | 2006 |
 | Dominikanische Republik | 28. Juni | 2012 B | 28. September | 2012 |
+| El Salvador | 6. November | 2023 B | 6. Februar | 2024 |
 | Estland | 28. Juli | 2006 B | 28. Oktober | 2006 |
 | Eswatini | 31. Oktober | 2012 B | 31. Januar | 2013 |
 | [tab]Europäische Union | 30. April | 2004 B | 3. Februar | 2006 |
@@ -2678,13 +2680,19 @@ Geltungsbereich am 21. Januar 2020
 | Finnland | 30. April | 2004 U | 3. Februar | 2006 |
 | Frankreich | 22. Juli | 2004 B | 3. Februar | 2006 |
 | Gabun | 15. November | 2012 B | 15. Februar | 2013 |
+| Gambia | 24. Juni | 2023 B | 24. September | 2023 |
+| Georgien | 7. November | 2018 B | 7. Februar | 2019 |
+| Ghana | 29. August | 2019 B | 29. November | 2019 |
 | Griechenland | 30. April | 2004 U | 3. Februar | 2006 |
+| Guatemala | 10. März | 2022 B | 10. Juni | 2022 |
+| Honduras | 29. Juni | 2024 B | 29. September | 2024 |
 | Indien | 3. November | 2005 B | 3. Februar | 2006 |
 | Indonesien | 22. August | 2014 B | 22. November | 2014 |
 | Iran | 23. Februar | 2016 B | 23. Mai | 2016 |
 | Irland | 30. April | 2004 U | 3. Februar | 2006 |
 | Island | 8. Oktober | 2015 B | 8. Januar | 2016 |
 | Italien | 30. April | 2004 U | 3. Februar | 2006 |
+| Jamaika | 7. Mai | 2021 B | 7. August | 2021 |
 | Japan | 26. Juni | 2001 U | 3. Februar | 2006 |
 | Jemen | 27. Juni | 2013 B | 27. September | 2013 |
 | Jordanien | 8. Dezember | 2006 B | 8. März | 2007 |
@@ -2695,20 +2703,26 @@ Geltungsbereich am 21. Januar 2020
 | Kasachstan | 19. Juni | 2009 B | 19. September | 2009 |
 | Katar | 13. Juli | 2009 B | 13. Oktober | 2009 |
 | Kenia | 25. Juni | 2010 B | 25. September | 2010 |
+| Kirgisistan | 17. November | 2021 B | 17. Februar | 2022 |
 | Kiribati | 11. Juni | 2018 B | 11. September | 2018 |
+| Komoren | 9. März | 2022 B | 12. März | 2022 |
 | Kongo (Brazzaville) | 14. Dezember | 2017 B | 14. März | 2018 |
+| Kongo (Kinshasa) | 25. Juni | 2022 | 25. September | 2022 |
 | Korea (Süd-) | 19. Februar | 2003 U | 3. Februar | 2006 |
+| Kosovo | 31. Januar | 2020 B | 30. April | 2020 |
 | Kroatien | 2. November | 2005 B | 3. Februar | 2006 |
 | Kuba | 26. Juni | 2009 B | 26. September | 2009 |
 | Kuwait | 14. April | 2017 B | 14. Juli | 2017 |
 | Laos | 16. Juli | 2016 B | 16. Oktober | 2016 |
 | Lesotho | 15. Juni | 2000 U | 3. Februar | 2006 |
 | Lettland | 20. September | 2001 | 3. Februar | 2006 |
+| Liberia | 14. Dezember | 2020 B | 14. März | 2021 |
 | Litauen | 27. April | 2004 B | 3. Februar | 2006 |
 | Luxemburg | 26. Januar | 2006 B | 3. Februar | 2006 |
 | Madagaskar | 29. Juni | 2007 B | 29. September | 2007 |
 | Malawi | 6. September | 2013 B | 6. Dezember | 2013 |
 | Malaysia | 30. Juni | 2008 B | 30. September | 2008 |
+| Malediven | 19. Oktober | 2020 B | 19. Januar | 2021 |
 | Mali | 4. Mai | 2010 B | 4. August | 2010 |
 | Malta | 11. Mai | 2010 B | 11. August | 2010 |
 | Marokko | 16. Juni | 2000 U | 3. Februar | 2006 |
@@ -2716,9 +2730,12 @@ Geltungsbereich am 21. Januar 2020
 | Mongolei | 1. Juli | 2006 B | 1. Oktober | 2006 |
 | Montenegro | 23. Juni | 2008 B | 23. September | 2008 |
 | Mosambik | 11. Juli | 2012 B | 11. Oktober | 2012 |
+| Myanmar | 2. Oktober | 2020 B | 2. Januar | 2021 |
 | Namibia | 3. Februar | 2006 B | 3. Februar | 2006 |
 | Nepal | 3. Februar | 2017 B | 3. Mai | 2017 |
 | Neuseeland | 7. Juli | 2000 B | 3. Februar | 2006 |
+| Cook-Inseln | 13. Mai | 2019 B | 13. August | 2019 |
+| Nicaragua | 15. Februar | 2024 B | 15. Mai | 2024 |
 | Niederlande | 30. April | 2004 U | 3. Februar | 2006 |
 | Niger | 13. Februar | 2015 B | 13. Mai | 2015 |
 | Nigeria | 28. Juni | 2012 B | 28. September | 2012 |
@@ -2742,29 +2759,35 @@ Geltungsbereich am 21. Januar 2020
 | Schweiz | 26. Juni | 2004 | 3. Februar | 2006 |
 | Senegal | 21. März | 2006 B | 21. Juni | 2006 |
 | Serbien | 18. September | 2007 B | 18. Dezember | 2007 |
+| Seychellen | 29. April | 2025 B | 29. Juli | 2025 |
 | Sierra Leone | 12. Juni | 2015 B | 12. September | 2015 |
 | Simbabwe | 10. Februar | 2003 | 3. Februar | 2006 |
+| Singapur | 25. Juni | 2022 B | 25. September | 2022 |
 | Slowakei | 19. September | 2002 | 3. Februar | 2006 |
 | Slowenien | 27. April | 2004 B | 3. Februar | 2006 |
 | Spanien | 30. April | 2004 U | 3. Februar | 2006 |
 | Sri Lanka | 26. Juni | 2009 | 26. September | 2009 |
 | Südafrika | 18. Mai | 2004 B | 3. Februar | 2006 |
 | Sudan | 16. August | 2009 B | 16. November | 2009 |
+| Tadschikistan | 14. Mai | 2020 B | 14. August | 2020 |
 | Thailand | 12. Juni | 2015 B | 12. September | 2015 |
 | Togo | 28. Juni | 2014 B | 28. September | 2014 |
 | Tschechische Republik | 17. September | 2001 | 3. Februar | 2006 |
 | Tunesien | 24. Juli | 2017 B | 24. Oktober | 2017 |
 | Türkei | 3. Mai | 2006 B | 3. August | 2006 |
+| Turkmenistan | 3. Februar | 2021 B | 3. Mai | 2021 |
+| Tuvalu | 13. Mai | 2019 B | 13. August | 2019 |
 | Uganda | 27. Juni | 2002 U | 3. Februar | 2006 |
 | Ukraine | 15. Juni | 2011 B | 15. September | 2011 |
 | Ungarn | 29. April | 2004 B | 3. Februar | 2006 |
+| Usbekistan | 16. Februar | 2021 B | 16. Mai | 2021 |
 | Vanuatu | 30. Juni | 2018 B | 30. September | 2018 |
 | Vereinigte Arabische Emirate | 31. Mai | 2010 B | 31. August | 2010 |
 | Vereinigte Staaten | 6. Dezember | 2005 B | 3. Februar | 2006 |
 | Vereinigtes Königreich | 30. April | 2004 U | 3. Februar | 2006 |
 | Vietnam | 8. Januar | 2008 B | 8. April | 2008 |
 | Zypern | 25. Oktober | 2004 | 3. Februar | 2006 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltzollorganisation: www.wcoomd.org/ > Français > A notre propos > Conventions et Accords eingesehen oder bei der Zollverwaltung, Sektion internationales Geschäft, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltzollorganisation: www.wcoomd.org / > Français > A notre propos > Conventions et Accords eingesehen oder bei der Zollverwaltung, Sektion internationales Geschäft, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: SR 0.631.20
 [^2]: Die Schweiz hat die Besonderen Anlagen nicht ratifiziert.
