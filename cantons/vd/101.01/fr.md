@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "101.01"
 title: "CONSTITUTION du Canton de Vaud"
 lang: "fr"
-version: "2023-06-18"
-source: "https://www.lexfind.ch/tolv/230660/fr"
+version: "2025-09-28"
+source: "https://www.lexfind.ch/tolv/255828/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18476"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 18.06.2023 (Actuelle)
-Document généré le : 19.06.2023
+Entrée en vigueur dès le 28.09.2025 (Actuelle)
+Document généré le : 01.10.2025
 
 CONSTITUTION
 du Canton de Vaud [A]
@@ -747,6 +747,19 @@ Modifié par le décret du 15.11.2022 entré en vigueur le 29.11.2022
 3 Ils favorisent l'utilisation et le développement des énergies renouvelables.
 4 Ils collaborent aux efforts tendant à se passer de l'énergie nucléaire.
 
+Art. 56a
+
+Economie circulaire 15
+
+1 L'Etat et les communes créent des conditions favorables au développement de l'économie circulaire.
+2 Ils créent les conditions-cadres favorables à l'utilisation de matières, matériaux et produits
+
+respectueux de l'environnement ainsi qu'à la fermeture des cycles, dans tous les domaines concernés,
+notamment celui de la construction.
+3 Ils prennent des mesures pour éviter la production de déchets ainsi que pour le partage, la
+
+réutilisation, la réparation, la rénovation et le recyclage des matériaux et des biens.
+
 Art. 57
 
 Transports et communications
@@ -793,8 +806,13 @@ Protection sociale
 :
 
 a.
+15
 
 par la prévention de l'exclusion professionnelle et sociale;
+
+Modifié par le décret du 25.02.2025 entré en vigueur le 11.03.2025
+
+12
 
 b.
 
@@ -816,7 +834,6 @@ de leurs familles.
 
 professionnelle, leur participation à la vie de la communauté ainsi que leur épanouissement dans le
 cadre familial.
-12
 
 Art. 62
 
@@ -867,6 +884,15 @@ Art. 65
 Santé publique 5
 
 1 L'Etat coordonne et organise le système de santé.
+
+6
+5
+
+Modifié par le décret du 19.05.2009 entré en vigueur le 16.06.2009
+Modifié par le décret du 24.02.2009 entré en vigueur le 06.03.2009
+
+13
+
 2 Pour contribuer à la sauvegarde de la santé de la population, l'Etat et les communes :
 
 a. encouragent chacun à prendre soin de sa santé ;
@@ -876,14 +902,6 @@ c. favorisent le maintien des patients à domicile ;
 cbis. veillent à ce que les personnes qui, en raison de leur âge, de leur handicap ou de l'atteinte à
 leur santé ne peuvent rester à domicile, aient accès à des lieux d'hébergement adaptés à leurs
 besoins ;
-6
-5
-
-Modifié par le décret du 19.05.2009 entré en vigueur le 16.06.2009
-Modifié par le décret du 24.02.2009 entré en vigueur le 06.03.2009
-
-13
-
 d. soutiennent les institutions publiques et privées actives dans la prévention et les soins.
 3 L'Etat et les communes portent une attention particulière à toute personne vulnérable, dépendante,
 
@@ -936,6 +954,12 @@ Protection des consommateurs
 
 1 L'Etat prend des mesures destinées à informer et protéger les consommateurs.
 
+4
+
+Modifié par le décret du 09.09.2008 entré en vigueur le 19.09.2008
+
+14
+
 Art. 67
 
 Logement
@@ -950,12 +974,6 @@ conditions supportables.
 personnalisée au logement.
 
 3 Ils encouragent l'accès à la propriété de son propre logement.
-
-4
-
-Modifié par le décret du 09.09.2008 entré en vigueur le 19.09.2008
-
-14
 
 Chapitre VIII
 Art. 68
@@ -1001,6 +1019,8 @@ Art. 71
 
 entreprises concernées, à l'aide humanitaire, à la coopération au développement et à la promotion d'un
 commerce équitable.
+15
+
 2 Ils s'engagent pour le respect des droits de la personne humaine et pour une politique de paix.
 
 Chapitre XI
@@ -1009,8 +1029,6 @@ Prospective
 
 Art. 72
 1 Dans le but de préparer l'avenir, l'Etat s'appuie sur un organe de prospective.
-
-15
 
 Chapitre XII
 
@@ -1064,6 +1082,13 @@ Exercice des droits politiques
 
 votations, sont pris en compte dans le calcul de la majorité absolue pour les élections au système
 majoritaire.
+
+10
+
+Modifié par le décret du 29.05.2012 entré en vigueur le 26.06.2012
+
+16
+
 [F] Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
 
 Chapitre II
@@ -1072,12 +1097,6 @@ Elections
 
 Art. 77
 1 Le corps électoral cantonal élit :
-
-10
-
-Modifié par le décret du 29.05.2012 entré en vigueur le 26.06.2012
-
-16
 
 a.
 
@@ -1148,6 +1167,12 @@ Validité de l'initiative 11
 1 Avant d'autoriser la récolte de signatures, le Conseil d'Etat valide les initiatives. Il constate la nullité de
 
 celles qui:
+11
+
+Modifié par le décret du 05.02.2013 entré en vigueur le 19.02.2013
+
+17
+
 a.
 
 sont contraires au droit supérieur ;
@@ -1157,12 +1182,6 @@ b.
 violent l'unité de rang, de forme ou de matière.
 
 2 La décision du Conseil d'Etat est susceptible de recours à la Cour constitutionnelle.
-
-11
-
-Modifié par le décret du 05.02.2013 entré en vigueur le 19.02.2013
-
-17
 
 Art. 81
 
@@ -1232,7 +1251,13 @@ les traités internationaux et les concordats qui dérogent à la loi ou qui la 
 
 a.
 
+11
+
 les objets dont le Grand Conseil prend acte;
+
+Modifié par le décret du 05.02.2013 entré en vigueur le 19.02.2013
+
+18
 
 b.
 
@@ -1245,12 +1270,6 @@ les élections;
 d.
 
 la grâce;
-
-11
-
-Modifié par le décret du 05.02.2013 entré en vigueur le 19.02.2013
-
-18
 
 e.
 
@@ -1304,6 +1323,8 @@ Encouragement à l'exercice des droits politiques
 
 1 L'Etat et les communes encouragent et facilitent l'exercice des droits politiques.
 
+19
+
 Titre V
 
 Autorités cantonales
@@ -1322,8 +1343,6 @@ Séparation des pouvoirs
 a.
 
 le pouvoir législatif;
-
-19
 
 b.
 
@@ -1371,9 +1390,15 @@ Composition, législature
 
 1 Le Grand Conseil est composé de cent cinquante députés, élus pour une durée de cinq ans.
 
+13
+
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+
+20
+
 Art. 93
 
-Mode d'élection, arrondissements électoraux et quorum
+Mode d'élection, arrondissements électoraux et quorum 16
 
 1 Les membres du Grand Conseil sont élus par le corps électoral selon le système proportionnel.
 2 Les districts constituent les arrondissements électoraux. Les districts à forte population ainsi que
@@ -1384,15 +1409,9 @@ sous-arrondissements; ces derniers sont regroupés pour la répartition des siè
 
 Chaque sous-arrondissement dispose de deux sièges au moins.
 
-4 Les listes qui ont recueilli moins de 5% du total des suffrages valables exprimés dans leur
+4 Les listes ou les groupes de listes apparentées qui ont recueilli moins de 5% du total des suffrages
 
-arrondissement ne sont pas prises en compte pour l'attribution des sièges.
-
-13
-
-Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
-
-20
+valables exprimés dans leur arrondissement ne sont pas prises en compte pour l'attribution des sièges.
 
 Section III
 Art. 94
@@ -1438,6 +1457,12 @@ Services du Grand Conseil
 
 l'administration cantonale.
 
+16
+
+Modifié par le décret du 03.06.2025 entré en vigueur le 17.06.2025
+
+21
+
 Art. 99
 
 Indépendance, publication des intérêts
@@ -1461,8 +1486,6 @@ Droit des députés
 1 Toute députée et tout député, tout groupe et toute commission dispose des droits d'initiative, de
 
 motion, de postulat, d'interpellation, de question et de résolution.
-
-21
 
 2 L'administration fournit aux députés tous les renseignements utiles à l'exercice de leur mandat.
 
@@ -1513,6 +1536,8 @@ c.
 
 le montant limite des nouveaux emprunts.
 
+22
+
 2 Il adopte par ailleurs, sur proposition du Conseil d'Etat :
 
 a.
@@ -1538,15 +1563,7 @@ Elections 7, 13
 
 a.
 
-7
-13
-
 ses propres organes ;
-
-Modifié par le décret du 30.06.2009 entré en vigueur le 10.07.2009
-Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
-
-22
 
 b.
 
@@ -1594,6 +1611,17 @@ Autres compétences
 
 1 Le Grand Conseil accorde la grâce et l'amnistie.
 2 Il exerce les droits d'initiative et de référendum que le droit fédéral accorde aux cantons.
+
+7
+13
+1
+
+Modifié par le décret du 30.06.2009 entré en vigueur le 10.07.2009
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
+
+23
+
 3 Il participe aux organismes interparlementaires de son choix.
 
 Art. 110
@@ -1619,14 +1647,6 @@ Initiative, proposition et élaboration des actes
 1 L'initiative appartient aux membres, aux groupes et aux commissions du Grand Conseil ainsi qu'au
 
 Conseil d'Etat. Sont réservées les dispositions sur l'initiative populaire.
-
-13
-1
-
-Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
-Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
-
-23
 
 2 Les actes destinés à être adoptés par le Grand Conseil peuvent être élaborés soit par le Conseil d'Etat,
 
@@ -1668,6 +1688,12 @@ Grand Conseil.
 
 2 L'élection se déroule selon le système majoritaire à deux tours.
 
+11
+
+Modifié par le décret du 05.02.2013 entré en vigueur le 19.02.2013
+
+24
+
 Art. 115
 
 Présidence
@@ -1692,13 +1718,6 @@ Art. 117
 Système départemental et direction de l'administration
 
 1 Chaque membre du Conseil d'Etat dirige un département.
-
-11
-
-Modifié par le décret du 05.02.2013 entré en vigueur le 19.02.2013
-
-24
-
 2 La présidente ou le président du Conseil d'Etat dispose de l'administration générale, coordonne
 
 l'activité des départements et veille à leur bon fonctionnement.
@@ -1741,6 +1760,8 @@ Compétences en matière législative
 
 initiatives populaires et les initiatives des membres du Grand Conseil.
 
+25
+
 2 Il édicte des règles de droit, dans la mesure où la Constitution ou la loi l'y autorisent. Il édicte les
 
 dispositions nécessaires à l'application des lois et des décrets.
@@ -1764,8 +1785,6 @@ Finances
 2 Il décide des dépenses ainsi que des acquisitions et des aliénations du domaine public dans les
 
 limites fixées par la loi.
-
-25
 
 Art. 123
 
@@ -1800,6 +1819,14 @@ Art. 125a
 3 ...
 4 ...
 
+7
+13
+
+Modifié par le décret du 30.06.2009 entré en vigueur le 10.07.2009
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+
+26
+
 Chapitre IV
 
 Tribunaux et Ministère public 13
@@ -1828,14 +1855,6 @@ Organisation judiciaire, interdiction des juridictions d'exception 13
 
 1 La loi détermine le nombre, l'organisation et les compétences des tribunaux et du Ministère public.
 2 Il ne peut être instauré de juridictions d'exception, sous quelque dénomination que ce soit.
-
-7
-13
-
-Modifié par le décret du 30.06.2009 entré en vigueur le 10.07.2009
-Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
-
-26
 
 Art. 128
 
@@ -1875,6 +1894,12 @@ Principe
 
 1 Le Tribunal cantonal est l'autorité judiciaire supérieure du canton.
 
+13
+
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+
+27
+
 Art. 131
 
 Composition, élection des juges 1, 3, 13
@@ -1904,16 +1929,6 @@ Organisation et autonomie 13
 1 Le Tribunal cantonal est autonome en matière d'organisation, d'administration et de finances dans le
 
 cadre du budget adopté par le Grand Conseil.
-
-13
-1
-3
-
-Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
-Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
-Modifié par le décret du 06.05.2008 entré en vigueur le 20.05.2008
-
-27
 
 2 Chaque année, il soumet son budget et ses comptes au Grand Conseil, par l'intermédiaire du Conseil
 
@@ -1956,6 +1971,14 @@ Art. 135
 
 1 ...
 
+Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
+Modifié par le décret du 06.05.2008 entré en vigueur le 20.05.2008
+13 Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+1
+3
+
+28
+
 Section III
 
 Cour constitutionnelle
@@ -1989,12 +2012,6 @@ Compétences 13
 1 Le Ministère public est l'autorité chargée de mener l'instruction pénale et de soutenir l'accusation.
 2 Il jouit d'une totale indépendance dans l'exercice de ses tâches légales.
 
-13
-
-Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
-
-28
-
 Art. 136b
 
 Organisation et autonomie 13
@@ -2026,6 +2043,13 @@ Conseil de la magistrature 13
 que de leurs magistrats, dans le respect de leur indépendance juridictionnelle et de leur autonomie.
 2 Il rapporte au Grand Conseil sur son activité.
 3 Pour le surplus, la loi fixe sa composition, son organisation et ses compétences.
+
+13
+
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+
+29
+
 4 La loi peut confier des fonctions du Conseil de la magistrature à une instance intercantonale.
 
 Titre VI
@@ -2058,12 +2082,6 @@ préservation d'un cadre de vie durable.
 2 L'Etat confie aux communes les tâches qu'elles sont mieux à même d'exécuter que lui.
 
 [J] Loi du 28.02.1956 sur les communes (BLV 175.11)
-
-13
-
-Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
-
-29
 
 Art. 139
 
@@ -2102,6 +2120,8 @@ Surveillance de l'Etat
 1 Les communes sont soumises à la surveillance de l'Etat, qui veille à ce que leurs activités soient
 
 conformes à la loi.
+
+30
 
 Section II
 
@@ -2145,13 +2165,6 @@ autorisation depuis dix ans au moins et sont domiciliés dans le canton depuis t
 2 Les droits politiques ont pour objet la participation aux élections et votations, l'éligibilité ainsi que la
 
 signature des demandes d'initiative et, dans les communes à conseil communal, de référendum.
-
-10
-
-Modifié par le décret du 29.05.2012 entré en vigueur le 26.06.2012
-
-30
-
 3 La loi [F] précise les modalités de l'exercice de ces droits. Les articles 74, alinéa 2 et 76, alinéa 2
 
 s'appliquent.
@@ -2176,6 +2189,15 @@ Conseil communal ou conseil général
 Composition et organisation du conseil communal 9
 
 1 Les membres du conseil communal sont élus par le corps électoral pour une durée de cinq ans.
+
+10
+9
+
+Modifié par le décret du 29.05.2012 entré en vigueur le 26.06.2012
+Modifié par le décret du 03.05.2011 entré en vigueur le 17.05.2011
+
+31
+
 2 Ils sont élus en principe selon le système proportionnel; le quorum prévu à l'article 93, alinéa 4
 
 s'applique.
@@ -2226,11 +2248,6 @@ adopte les comptes.
 3 Le conseil communal ou le conseil général peut, par voie de motion, obliger la municipalité à lui
 
 présenter une étude ou un projet. Il peut fixer un délai.
-9
-
-Modifié par le décret du 03.05.2011 entré en vigueur le 17.05.2011
-
-31
 
 [J] Loi du 28.02.1956 sur les communes (BLV 175.11)
 
@@ -2263,6 +2280,8 @@ Election et révocation
 
 majoritaire à deux tours.
 
+32
+
 2 La syndique ou le syndic, choisi parmi les membres de la municipalité, est élu par le corps électoral
 
 selon le même système, au plus tard un mois après l'élection de la municipalité. Son élection peut être
@@ -2294,11 +2313,6 @@ Principes 8
 4 Aucune fusion ne peut intervenir sans le consentement du corps électoral de chacune des communes
 
 concernées. Les scrutins ont lieu simultanément.
-8
-
-Modifié par le décret du 16.03.2010 entré en vigueur le 30.03.2010
-
-32
 
 5 En dérogation aux articles 144 et 148 de la Constitution, la durée des mandats des membres du
 
@@ -2325,6 +2339,12 @@ Fusion proposée par une fédération de communes ou une agglomération
 1 Une fédération de communes ou une agglomération peut proposer une fusion des communes
 
 membres.
+
+8
+
+Modifié par le décret du 16.03.2010 entré en vigueur le 30.03.2010
+
+33
 
 Art. 154
 
@@ -2367,8 +2387,6 @@ Fédérations
 
 principe contiguës. Elle a la personnalité juridique.
 
-33
-
 2 La fédération est dotée d'une autorité délibérante et d'une autorité exécutive. L'autorité délibérante
 
 est élue par les législatifs des communes membres, l'autorité exécutive par l'autorité délibérante.
@@ -2391,6 +2409,8 @@ qui comprend une ville centre. Elle a la personnalité juridique.
 2 La loi définit l'organisation, le financement et le contrôle démocratique de l'agglomération par
 
 analogie avec les règles applicables aux fédérations.
+
+34
 
 Chapitre III
 Art. 158
@@ -2427,8 +2447,6 @@ district si elle en est limitrophe.
 
 2 La loi prévoit la procédure de rattachement.
 
-34
-
 Titre VII
 
 Régime des finances
@@ -2459,6 +2477,12 @@ réchauffement climatique et les dérèglements qu'il engendre.
 2 Les établissements d'assurance créés par l'Etat sont gérés de manière autonome; leurs capitaux
 
 demeurent la propriété des assurés.
+
+14
+
+Modifié par le décret du 15.11.2022 entré en vigueur le 29.11.2022
+
+35
 
 Art. 163
 
@@ -2499,12 +2523,6 @@ dépassement.
 électoral. Pour chacune de ces mesures, le vote oppose la modification législative proposée à une
 augmentation du coefficient de l'impôt cantonal direct d'effet équivalent.
 
-14
-
-Modifié par le décret du 15.11.2022 entré en vigueur le 29.11.2022
-
-35
-
 Chapitre II
 Art. 166
 
@@ -2528,6 +2546,12 @@ un organe chargé du contrôle de conformité.
 
 3 Les membres de la Cour des comptes sont élus par le Grand Conseil.
 4…
+
+12
+
+Modifié par le décret du 12.03.2013 entré en vigueur le 26.03.2013
+
+36
 
 Chapitre III
 Art. 167
@@ -2569,12 +2593,6 @@ excessifs entre les communes.
 
 capacité contributive entre les communes.
 
-12
-
-Modifié par le décret du 12.03.2013 entré en vigueur le 26.03.2013
-
-36
-
 Titre VIII
 Art. 169
 
@@ -2609,6 +2627,8 @@ Communautés religieuses d'intérêt public
 d'intérêt public. A leur demande, l'Etat peut reconnaître le même statut à d'autres communautés
 religieuses; il tient compte de la durée de leur établissement et de leur rôle dans le canton.
 
+37
+
 Art. 172
 
 Organisation et autonomie
@@ -2640,8 +2660,6 @@ de fonction.
 4 Le projet de nouvelle Constitution peut comporter des variantes. Le vote final ne peut intervenir que
 
 lorsque le choix sur toutes les variantes a été opéré par le corps électoral.
-
-37
 
 5 Si le corps électoral rejette le projet de nouvelle Constitution, l'organe chargé de la révision totale en
 
@@ -2675,6 +2693,8 @@ Abrogation et maintien en vigueur provisoire de l'ancien droit
 2 De même, les dispositions de l'ancien droit qui sont contraires aux règles directement applicables de
 
 la présente Constitution sont abrogées.
+
+38
 
 3 Pour le reste, l'ancien droit demeure en vigueur tant que la législation d'application requise par la
 
@@ -2712,12 +2732,6 @@ au printemps 2007 pour les autorités cantonales, la législature en cours prena
 
 en vigueur de la présente Constitution.
 
-1
-
-Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
-
-38
-
 3 Jusqu'à l'entrée en vigueur du nouveau découpage territorial du canton (article 179, chiffre 5), les
 
 arrondissements électoraux sont ceux désignés par les articles 45 et 45a de la loi du 16 mai 1989 sur
@@ -2746,6 +2760,14 @@ de la présente Constitution.
 3 La législation d'application du titre VI Communes et districts devra être adoptée dans les deux ans
 
 dès l'entrée en vigueur de la présente Constitution.
+
+Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
+Modifié par le décret du 12.06.2007 entré en vigueur le 29.06.2007
+12 Modifié par le décret du 12.03.2013 entré en vigueur le 26.03.2013
+1
+2
+
+39
 
 3bis La législation d'application requise par l'article 129 Cst-VD doit être édictée au plus tard à l'échéance
 
@@ -2777,13 +2799,6 @@ de la Constitution du 1er mars 1885, tant qu'ils ne sont pas modifiés par la lo
 
 sont réservés, sous l'arbitrage du Conseil d'Etat. Les personnes concernées par l'abrogation de cet
 article sont informées par publication officielle.
-2
-12
-
-Modifié par le décret du 12.06.2007 entré en vigueur le 29.06.2007
-Modifié par le décret du 12.03.2013 entré en vigueur le 26.03.2013
-
-39
 
 Art. 179a
 
@@ -2816,6 +2831,15 @@ Disposition transitoire de l'article 162, alinéa 1bis 14
 élaborent des plans d'action de réduction massive des flux financiers et placements qui contreviennent
 aux objectifs climatiques internationaux de la Suisse (désinvestissement des énergies fossiles), avec
 des objectifs intermédiaires pour 2030 et 2040.
+
+13
+14
+
+Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+Modifié par le décret du 15.11.2022 entré en vigueur le 29.11.2022
+
+40
+
 2 L'Etat et les communes veillent à ce que les montants dégagés par ce désinvestissement soient
 
 réinvestis dans des activités suivant les principes de l'article 52b tout en étant également socialement
@@ -2834,10 +2858,4 @@ vigueur de la présente Constitution.
 annoncée avant l'entrée en vigueur de la présente Constitution sera transformée par le Grand Conseil
 en projet de révision de cette dernière.
 
-13
-14
-
-Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
-Modifié par le décret du 15.11.2022 entré en vigueur le 29.11.2022
-
-40
+41
