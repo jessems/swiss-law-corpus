@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Règlement sanitaire international (2005) du 23 mai 2005 (avec annexes)"
 lang: "fr"
-version: "2025-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20250919/fr/xml/fedlex-data-admin-ch-eli-cc-2007-343-20250919-fr-xml.xml"
+version: "2025-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20250930/fr/xml/fedlex-data-admin-ch-eli-cc-2007-343-20250930-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Adopté par la Cinquante-huitième Assemblée mondiale de la Santé le 23 mai 20
 
 Entré en vigueur pour la Suisse le 15 juin 2007
 
-(État le 19 septembre 2025)
+(État le 30 septembre 2025)
 
 La Cinquante-huitième Assemblée mondiale de la Santé,
 
@@ -1487,7 +1487,7 @@ Signature, s’il y a lieu, avec date et heure …………………………
 |  | Membre d’équipage intéressé |
 |---|---|
 
-Champ d’application le 11 août 2015
+Champ d’application le 30 septembre 2025
 
 | États parties |  |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1528,6 +1528,9 @@ Champ d’application le 11 août 2015
 | Cap-Vert |  |  | 15 juin | 2007 |
 | Chili |  |  | 15 juin | 2007 |
 | Chine* |  |  | 15 juin | 2007 |
+| Hong Kong |  |  | 15 juin | 2007 |
+| Macao |  |  | 15 juin | 2007 |
+| Taïwan (Taipei chinois) |  |  | 15 juin | 2007 |
 | Chypre |  |  | 15 juin | 2007 |
 | Colombie |  |  | 15 juin | 2007 |
 | Comores |  |  | 15 juin | 2007 |
@@ -1646,6 +1649,7 @@ Champ d’application le 11 août 2015
 | Rwanda |  |  | 15 juin | 2007 |
 | Saint-Kitts-et-Nevis |  |  | 15 juin | 2007 |
 | Saint-Marin |  |  | 15 juin | 2007 |
+| Saint-Siège |  |  | 15 juin | 2007 |
 | Saint-Vincent-et-les Grenadines |  |  | 15 juin | 2007 |
 | Sainte-Lucie |  |  | 15 juin | 2007 |
 | Samoa |  |  | 15 juin | 2007 |
