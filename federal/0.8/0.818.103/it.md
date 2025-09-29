@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Regolamento sanitario internazionale (2005) del 23 maggio 2005 (con allegati)"
 lang: "it"
-version: "2025-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20250919/it/xml/fedlex-data-admin-ch-eli-cc-2007-343-20250919-it-xml.xml"
+version: "2025-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20250930/it/xml/fedlex-data-admin-ch-eli-cc-2007-343-20250930-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Regolamento sanitario internazionale (2005)[^1]
 
 Adottato alla cinquantottesima Assemblea mondiale della Sanità il 23 maggio 2005<br>Entrato in vigore per la Svizzera il 15 giugno 2007
 
-(Stato 19 settembre 2025)
+(Stato 30 settembre 2025)
 
 La cinquantottesima Assemblea mondiale della Sanità,
 
@@ -1501,7 +1501,7 @@ Firma, se del caso con orario e data: ……………………………………
 |  | Membro dell’equipaggio responsabile |
 |---|---|
 
-Campo d’applicazione l’11 agosto 2015
+Campo d’applicazione il 30 settembre 2025
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1541,7 +1541,10 @@ Campo d’applicazione l’11 agosto 2015
 | Ceca, Repubblica |  |  | 15 giugno | 2007 |
 | Ciad |  |  | 15 giugno | 2007 |
 | Cile |  |  | 15 giugno | 2007 |
-| Cina* |  |  | 15 giugno | 2007 |
+| Cina |  |  |  |  |
+| Hong Kong |  |  | 15 giugno | 2007 |
+| Macao |  |  | 15 giugno | 2007 |
+| Taiwan (Taipei cinese) |  |  | 15 giugno | 2007 |
 | Cipro |  |  | 15 giugno | 2007 |
 | Colombia |  |  | 15 giugno | 2007 |
 | Comore |  |  | 15 giugno | 2007 |
@@ -1591,7 +1594,6 @@ Campo d’applicazione l’11 agosto 2015
 | Iraq |  |  | 15 giugno | 2007 |
 | Irlanda |  |  | 15 giugno | 2007 |
 | Islanda |  |  | 15 giugno | 2007 |
-| Isole Cook |  |  | 15 giugno | 2007 |
 | Isole Marshall |  |  | 15 giugno | 2007 |
 | Israele |  |  | 15 giugno | 2007 |
 | Italia |  |  | 15 giugno | 2007 |
@@ -1633,9 +1635,10 @@ Campo d’applicazione l’11 agosto 2015
 | Nicaragua |  |  | 15 giugno | 2007 |
 | Niger |  |  | 15 giugno | 2007 |
 | Nigeria |  |  | 15 giugno | 2007 |
-| Niue |  |  | 15 giugno | 2007 |
 | Norvegia |  |  | 15 giugno | 2007 |
 | Nuova Zelanda |  |  | 15 giugno | 2007 |
+| Isole Cook |  |  | 15 giugno | 2007 |
+| Niue |  |  | 15 giugno | 2007 |
 | Oman |  |  | 15 giugno | 2007 |
 | Paesi Bassi |  |  | 15 giugno | 2007 |
 | Pakistan |  |  | 15 giugno | 2007 |
@@ -1658,6 +1661,7 @@ Campo d’applicazione l’11 agosto 2015
 | Salomone, Isole |  |  | 15 giugno | 2007 |
 | Samoa |  |  | 15 giugno | 2007 |
 | San Marino |  |  | 15 giugno | 2007 |
+| Santa Sede |  |  | 15 giugno | 2007 |
 | São Tomé e Príncipe |  |  | 15 giugno | 2007 |
 | Seicelle |  |  | 15 giugno | 2007 |
 | Senegal |  |  | 15 giugno | 2007 |
@@ -1709,12 +1713,12 @@ In conformità con l’articolo 61 del Regolamento sanitario internazionale, i s
 [^1]: Revisione totale del R sanitario internazionale del 25 lug. 1969 (RS 0.818.102). Il presente regolamento è ancora applicabile per la Svizzera nei suoi rapporti con le Parti contraenti che non hanno ratificato gli emendamenti della risoluzione WHA77.17 (2024) (RS 0.818.103.2).
 [^2]: RS 0.810.1; Organizzazione Mondiale della Sanità.
 [^3]: RS 0.120
-[^4]: Nuovo testo giusta l’emendamento del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
+[^4]: Nuovo testo giusta l’em. del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
 [^5]: RS 0.818.101
 [^6]: RS 0.818.102
-[^7]: Nuovo testo giusta l’emendamento del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
-[^8]: Nuovo testo giusta l’emendamento del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
-[^9]: Nuovo testo giusta l’emendamento del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
+[^7]: Nuovo testo giusta l’em. del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
+[^8]: Nuovo testo giusta l’em. del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
+[^9]: Nuovo testo giusta l’em. del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
 [^10]: Nuovo testo giusta l’em. adottato alla settantacinquesima Assemblea mondiale della Sanità il 28 mag. 2020, in vigore dal 31 mag. 2024 (RU 2024 329).
 [^11]: RS 0.120
 [^12]: Il documento può essere consultato in versione integrale (solo in lingua francese) all’indirizzo dell’Organizzazione dell’aviazione civile internazionale, Direzione della navigazione aerea (ANB), Sezione della medicina aeronautica (MED): https://www.icao.int/safety/aviation-medicine/Pages/default.aspx
