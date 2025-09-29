@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Internationale Gesundheitsvorschriften (2005) vom 23. Mai 2005 (mit Anlagen)"
 lang: "de"
-version: "2025-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20250919/de/xml/fedlex-data-admin-ch-eli-cc-2007-343-20250919-de-xml.xml"
+version: "2025-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20250930/de/xml/fedlex-data-admin-ch-eli-cc-2007-343-20250930-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Angenommen an der 58. Weltgesundheitsversammlung am 23. Mai 2005
 
 Für die Schweiz in Kraft getreten am 15. Juni 2007
 
-(Stand am 19. September 2025)
+(Stand am 30. September 2025)
 
 Die achtundfünfzigste Weltgesundheitsversammlung,
 
@@ -1490,7 +1490,7 @@ Hiermit erkläre ich, dass die in dieser Gesundheitserklärung (einschliesslich 
 | Name | Klasse oder Tätigkeit an Bord | Alter | Geschlecht | Staatsangehörigkeit | Hafen/ Datum des Anbordgehens | Art der Krankheit | Datum des Einsetzens der Symptome | Einem Hafenarzt gemeldet? | Nachfolgende Ma*ss*nahmen* | Dem Patienten verabreichte Arznei- und Heilmittel oder andere Behandlungen | Anmerkungen |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br> |  |  |  |  |  |  |  |  |  |  |  |
-| <sup>*</sup> | Angeben, (1) ob die Person wiederhergestellt, noch krank oder verstorben ist und (2) ob die Person noch an Bord befindlich ist, ob sie evakuiert wurde <br>(einschliesslich der Angabe des Hafens oder Flughafens) oder ob die Leiche auf See bestattet wurde. |  |  |  |  |  |  |  |  |  |  |
+| * Angeben, (1) ob die Person wiederhergestellt, noch krank oder verstorben ist und (2) ob die Person noch an Bord befindlich ist, ob sie evakuiert wurde <br>(einschliesslich der Angabe des Hafens oder Flughafens) oder ob die Leiche auf See bestattet wurde. |  |  |  |  |  |  |  |  |  |  |  |
 
 Anlage 9
 
@@ -1509,7 +1509,7 @@ Unterschrift, falls erforderlich, mit Uhrzeit und Datum
 |  | zuständiges Besatzungsmitglied |
 |---|---|
 
-Geltungsbereich am 11. August 2015
+Geltungsbereich am 30. September 2025
 
 | Vertragsstaaten |  |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1545,7 +1545,9 @@ Geltungsbereich am 11. August 2015
 | Burundi |  |  | 15. Juni | 2007 |
 | Chile |  |  | 15. Juni | 2007 |
 | China* |  |  | 15. Juni | 2007 |
-| Cook-Inseln |  |  | 15. Juni | 2007 |
+| Hongkong |  |  | 15. Juni | 2007 |
+| Macau |  |  | 15. Juni | 2007 |
+| Taiwan (Chinesisches Taipei) |  |  | 15. Juni | 2007 |
 | Costa Rica |  |  | 15. Juni | 2007 |
 | Côte d’Ivoire |  |  | 15. Juni | 2007 |
 | Dänemark |  |  | 15. Juni | 2007 |
@@ -1572,6 +1574,7 @@ Geltungsbereich am 11. August 2015
 | Guinea-Bissau |  |  | 15. Juni | 2007 |
 | Guyana |  |  | 15. Juni | 2007 |
 | Haiti |  |  | 15. Juni | 2007 |
+| Heiliger Stuhl |  |  | 15. Juni | 2007 |
 | Honduras |  |  | 15. Juni | 2007 |
 | Indien* |  |  | 8. Aug. | 2007 |
 | Indonesien |  |  | 15. Juni | 2007 |
@@ -1633,11 +1636,12 @@ Geltungsbereich am 11. August 2015
 | Nauru |  |  | 15. Juni | 2007 |
 | Nepal |  |  | 15. Juni | 2007 |
 | Neuseeland |  |  | 15. Juni | 2007 |
+| Cook-Inseln |  |  | 15. Juni | 2007 |
+| Niue |  |  | 15. Juni | 2007 |
 | Nicaragua |  |  | 15. Juni | 2007 |
 | Niederlande |  |  | 15. Juni | 2007 |
 | Niger |  |  | 15. Juni | 2007 |
 | Nigeria |  |  | 15. Juni | 2007 |
-| Niue |  |  | 15. Juni | 2007 |
 | Nordmazedonien |  |  | 15. Juni | 2007 |
 | Norwegen |  |  | 15. Juni | 2007 |
 | Oman |  |  | 15. Juni | 2007 |
@@ -1650,7 +1654,7 @@ Geltungsbereich am 11. August 2015
 | Peru |  |  | 15. Juni | 2007 |
 | Philippinen |  |  | 15. Juni | 2007 |
 | Polen |  |  | 15. Juni | 2007 |
-| Portugal* |  |  | 15. Juni | 2007 |
+| Portugal <sup>a</sup> * |  |  | 15. Juni | 2007 |
 | Ruanda |  |  | 15. Juni | 2007 |
 | Rumänien |  |  | 15. Juni | 2007 |
 | Russland |  |  | 15. Juni | 2007 |
@@ -1707,7 +1711,7 @@ Geltungsbereich am 11. August 2015
 | Vietnam |  |  | 15. Juni | 2007 |
 | Zentralafrikanische Republik |  |  | 15. Juni | 2007 |
 | Zypern |  |  | 15. Juni | 2007 |
-| * Vorbehalte und Erklärungen. <br>Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die englischen Texte können eingesehen werden auf der Webseite der Weltgesundheitsorganisation: www.who.int/fr oder bezogen werden bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen. Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die englischen Texte können eingesehen werden auf der Webseite der Weltgesundheitsorganisation: www.who.int/fr oder bezogen werden bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 | <sup>a</sup> Erklärungen der Präsidentschaft im Namen der Mitgliedsstaaten der Europäischen Union. |  |  |  |  |
 
 Änderung der Art. 55, 59, 61, 62 und 63 der Internationalen Gesundheitsvorschriften vom 28. Mai 2022
