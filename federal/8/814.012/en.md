@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordinance of 27 February 1991 on Protection against Major Accidents (Major Accidents Ordinance, MAO)"
 short: "MAO"
 lang: "en"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20240701/en/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20240701-en-xml-2.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20251001/en/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20251001-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Protection against Major Accidents
 
 (Major Accidents Ordinance, MAO)
 
-of 27 February 1991 (Status as of 1 July 2024)
+of 27 February 1991 (Last amended on 1 October 2025)
 
 The Swiss Federal Council,
 
@@ -362,10 +362,10 @@ The Federal Department of the Environment, Transport, Energy and Communications 
 
 | No | Substance name | CAS No<sup>1</sup> | TQ (kg)<sup>2</sup> |
 |---|---|---|---|
-| 1 | Acetylene | 74-86-2 | 5000 |
+| 1 | Acetylene | 74-86-2 | 5 000 |
 | 2 | 4-Aminodiphenyl and its salts<sup>3</sup> |  | 500 |
-| 3 | Arsenic(III) oxide, arsenic(III) acid and their salts | 1327-53-3 | 100 |
-| 4 | Arsenic(V) oxide, arsenic(V) acid and/or their salts | 1303-28-2 | 1000 |
+| 3 | Arsenic( III ) oxide, arsenic( III ) acid and their salts | 1327-53-3 | 100 |
+| 4 | Arsenic(V) oxide, arsenic(V) acid and/or their salts | 1303-28-2 | 1 000 |
 | 5 | Benzidine and its salts<sup>3</sup> |  | 500 |
 | 6 | Gasoline (regular, super) |  | 200 000 |
 | 7 | Chlorine | 7782-50-5 | 200 |
@@ -380,14 +380,15 @@ The Federal Department of the Environment, Transport, Energy and Communications 
 | 16 | Hexamethylphosphoric triamide<sup>3</sup> | 680-31-9 | 500 |
 | 17 | Hydrazine<sup>3</sup> | 302-01-2 | 500 |
 | 18 | Kerosene |  | 200 000 |
-| 19 | Methyl isocyanate | 624-83-9 | 150 |
-| 20 | 2-Naphthylamine and its salts<sup>3</sup> |  | 500 |
-| 21 | Nickel compounds in inhalable powder form |  | 1000 |
-| 22 | 4-Nitrodiphenyl<sup>3</sup> | 92-93-3 | 500 |
-| 23 | 1,3-Propane sultone<sup>3</sup> | 1120-71-4 | 500 |
-| 24 | Sulphur dichloride | 10545-99-0 | 1000 |
-| 25 | Hydrogen | 1333-74-0 | 5000 |
-| 26 | Nitric acid ≥10 % to <65 % | 7697‑37‑2 | 20 000 |
+| 19 | Methanol | 67-56-1 | 20 000 |
+| 20 | Methyl isocyanate | 624-83-9 | 150 |
+| 21 | 2-Naphthylamine and its salts<sup>3</sup> |  | 500 |
+| 22 | Nickel compounds in inhalable powder form |  | 1 000 |
+| 23 | 4-Nitrodiphenyl<sup>3</sup> | 92-93-3 | 500 |
+| 24 | 1,3-Propane sultone<sup>3</sup> | 1120-71-4 | 500 |
+| 25 | Sulphur dichloride | 10545-99-0 | 1 000 |
+| 26 | Hydrogen | 1333-74-0 | 5 000 |
+| 27 | Nitric acid ≥10 % to <65 % | 7697‑37‑2 | 20 000 |
 | <sup>1</sup> Substance identifier in the Chemical Abstract system<sup>2</sup> TQ (kg)=Threshold quantity in kg<sup>3</sup> Carcinogens or preparations that contain these carcinogens in concentrations of over 5 per cent by weight<sup>4</sup> Ethanol fuels with various percentages of ethanol in gasoline |  |  |  |
 
 ## 4 Criteria for determining threshold quantities
@@ -553,7 +554,7 @@ The Major Accidents Ordinance applies to the track sections between the followin
 | 751 | HUER | WNO | ZH Langstr. – Wallisellen – Winterthur |
 | 752 | ZOEN | HUER | Zurich Oerlikon Nord – Hürlistein (Abzw) |
 | 757 | KL | DORF | Kloten – Dorfnest (Überwerfung) |
-| 760 | ZHDB | BUE | Zurich Hardbrücke – Bülach |
+| 760 | HRD | BUE | Zurich Hardbrücke – Bülach |
 | 762 | NH | SH | Winterthur Nord – Schaffhausen RB Ost |
 | 763 | BAD | GRLX | Basel Bad Bhf – Waldshut – Schaffhausen |
 | 764 | SH | EULG | Schaffhausen – Singen – Konstanz |

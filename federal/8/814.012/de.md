@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)"
 short: "StFV"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20240701-de-xml-3.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20251001/de/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20251001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz vor Störfällen
 
 (Störfallverordnung, StFV)
 
-vom 27. Februar 1991 (Stand am 1. Juli 2024)
+vom 27. Februar 1991 (Stand am 1. Oktober 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -378,14 +378,15 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 | 16 | Hexamethylphosphortriamid<sup>3</sup> | 680‑31‑9 | 500 |
 | 17 | Hydrazin<sup>3</sup> | 302‑01‑2 | 500 |
 | 18 | Kerosin |  | 200 000 |
-| 19 | Methylisocyanat | 624‑83‑9 | 150 |
-| 20 | 2-Naphtylamin und seine Salze<sup>3</sup> |  | 500 |
-| 21 | Nickelverbindungen; atemgängig, pulverförmig |  | 1000 |
-| 22 | 4-Nitrodiphenyl<sup>3</sup> | 92‑93‑3 | 500 |
-| 23 | 1,3-Propansulton<sup>3</sup> | 1120‑71‑4 | 500 |
-| 24 | Schwefeldichlorid | 10545‑99‑0 | 1000 |
-| 25 | Wasserstoff | 1333‑74‑0 | 5000 |
-| 26 | Salpetersäure ≥10 % bis <65 % | 7697‑37‑2 | 20 000 |
+| 19 | Methanol | 67‑56‑1 | 20 000 |
+| 20 | Methylisocyanat | 624‑83‑9 | 150 |
+| 21 | 2-Naphtylamin und seine Salze<sup>3</sup> |  | 500 |
+| 22 | Nickelverbindungen; atemgängig, pulverförmig |  | 1 000 |
+| 23 | 4-Nitrodiphenyl<sup>3</sup> | 92‑93‑3 | 500 |
+| 24 | 1,3-Propansulton<sup>3</sup> | 1120‑71‑4 | 500 |
+| 25 | Schwefeldichlorid | 10545‑99‑0 | 1 000 |
+| 26 | Wasserstoff | 1333‑74‑0 | 5 000 |
+| 27 | Salpetersäure ≥ 10 % bis < 65 % | 7697‑37‑2 | 20 000 |
 | <sup>1</sup> Identifikationsnummer eines Stoffes im *Chemical Abstract System*<sup>2</sup> MS(kg) = Mengenschwelle in kg<sup>3</sup> Karzinogene oder Zubereitungen, welche diese Karzinogene in Konzentrationen von über 5 Gewichtsprozent enthalten<sup>4</sup> Ethanol-Kraftstoffe mit unterschiedlichen Anteilen Ethanol im Benzin |  |  |  |
 
 ## 4 Kriterien zur Ermittlung der Mengenschwellen
@@ -550,7 +551,7 @@ Der Störfallverordnung unterstellt sind die Streckenabschnitte zwischen den fol
 | 751 | HUER | WNO | ZH Langstr. – Wallisellen – Winterthur |
 | 752 | ZOEN | HUER | Zürich Oerlikon Nord – Hürlistein (Abzw) |
 | 757 | KL | DORF | Kloten – Dorfnest (Überwerfung) |
-| 760 | ZHDB | BUE | Zürich Hardbrücke – Bülach |
+| 760 | HRD | BUE | Zürich Hardbrücke – Bülach |
 | 762 | NH | SH | Winterthur Nord – Schaffhausen RB Ost |
 | 763 | BAD | GRLX | Basel Bad Bhf – Waldshut – Schaffhausen |
 | 764 | SH | EULG | Schaffhausen – Singen – Konstanz |

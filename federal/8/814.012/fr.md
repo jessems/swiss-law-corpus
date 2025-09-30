@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordonnance du 27 février 1991 sur la protection contre les accidents majeurs (Ordonnance sur les accidents majeurs, OPAM)"
 short: "OPAM"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20240701-fr-xml-3.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20251001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection contre les accidents majeurs
 
 (Ordonnance sur les accidents majeurs, OPAM)
 
-du 27 février 1991 (État le 1<sup>er</sup> juillet 2024)
+du 27 février 1991 (État le 1<sup>er</sup> octobre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -377,14 +377,15 @@ Le Département fédéral de l’environnement, des transports, de l’énergie 
 | 16 | Hexaméthylphosphotriamide<sup>3</sup> | 680‑31‑9 | 500 |
 | 17 | Hydrazine<sup>3</sup> | 302‑01‑2 | 500 |
 | 18 | Kérosène |  | 200 000 |
-| 19 | Isocyanate de méthyle | 624‑83‑9 | 150 |
-| 20 | 2-naphtylamine et ses sels<sup>3</sup> |  | 500 |
-| 21 | Composés du nickel sous forme pulvérulente |  | 1000 |
-| 22 | 4-nitrodiphényle<sup>3</sup> | 92‑93‑3 | 500 |
-| 23 | 1,3-propanesultone<sup>3</sup> | 1120‑71‑4 | 500 |
-| 24 | Dichlorure de soufre | 10545‑99‑0 | 1000 |
-| 25 | Hydrogène | 1333‑74‑0 | 5000 |
-| 26 | Acide nitrique ≥10 % et <65 % | 7697‑37‑2 | 20 000 |
+| 19 | Méthanol | 67‑56‑1 | 20 000 |
+| 20 | Isocyanate de méthyle | 624‑83‑9 | 150 |
+| 21 | 2-naphtylamine et ses sels<sup>3</sup> |  | 500 |
+| 22 | Composés du nickel sous forme pulvérulente |  | 1 000 |
+| 23 | 4-nitrodiphényle<sup>3</sup> | 92‑93‑3 | 500 |
+| 24 | 1,3-propanesultone<sup>3</sup> | 1120‑71‑4 | 500 |
+| 25 | Dichlorure de soufre | 10545‑99‑0 | 1 000 |
+| 26 | Hydrogène | 1333‑74‑0 | 5 000 |
+| 27 | Acide nitrique ≥ 10 % et < 65 % | 7697‑37‑2 | 20 000 |
 | <sup>1</sup> Numéro d’identification d’après le *Chemical Abstract System*<sup>2</sup> SQ(kg) = seuil quantitatif en kg<sup>3</sup> Substances cancérogènes ou préparations contenant de telles substances dans des concentrations supérieures à 5 % de leur poids<sup>4</sup> Carburants à l’éthanol, avec des pourcentages variables d’éthanol dans l’essence |  |  |  |
 
 ## 4 Critères de détermination des seuils quantitatifs
@@ -549,7 +550,7 @@ Les tronçons de lignes entre les points d’exploitation suivants (sans les tro
 | 751 | HUER | WNO | ZH Langstr. – Wallisellen – Winterthur |
 | 752 | ZOEN | HUER | Zürich Oerlikon Nord – Hürlistein (bif.) |
 | 757 | KL | DORF | Kloten – Dorfnest (Überwerfung) |
-| 760 | ZHDB | BUE | Zürich Hardbrücke – Bülach |
+| 760 | HRD | BUE | Zürich Hardbrücke – Bülach |
 | 762 | NH | SH | Winterthur Nord – Schaffhausen RB Ost |
 | 763 | BAD | GRLX | Basel Bad Bhf – Waldshut – Schaffhausen |
 | 764 | SH | EULG | Schaffhausen – Singen – Konstanz |
