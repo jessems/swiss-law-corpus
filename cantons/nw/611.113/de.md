@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.113"
 title: "Regierungsratsbeschluss zur Anwendbarkeit des Gewässerraumabstands"
 lang: "de"
-version: "2025-03-01"
-source: "https://www.lexfind.ch/tolv/251251/de"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/255762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35001"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 611.113
 Regierungsratsbeschluss
 zur Anwendbarkeit des Gewässerraumabstands
-vom 18. Februar 2025 (Stand 1. März 2025)
+vom 18. Februar 2025 (Stand 1. Oktober 2025)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 177d
@@ -34,7 +34,7 @@ noch anwendbar
 
 Buochs
 
-noch anwendbar
+ab 1. Oktober 2025 nicht mehr anwendbar *
 
 Dallenwil
 
@@ -85,49 +85,45 @@ NG 611.1
 611.113
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
-Fundstelle
-
-18.02.2025
-
-01.03.2025
+18.02.2025 01.03.2025
 
 Erlass
 
-Erstfassung
+Erstfassung 2025-007
 
-2025-007
+09.09.2025 01.10.2025
+
+Ziff. 1 Abs. 1, Tabelle, "Buochs" / "Anwendbar- geändert
+keit des Gewässerraumabstands"
 
 2
+
+Fundstelle
+2025-035
 
 611.113
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
+Beschluss Inkrafttreten Änderung
 
 Erlass
 
-18.02.2025
+18.02.2025 01.03.2025
 
-01.03.2025
+Ziff. 1 Abs. 1, Tabelle, "Buochs" / "Anwendbar- 09.09.2025 01.10.2025
+keit des Gewässerraumabstands"
 
-Erstfassung
+Fundstelle
 
-2025-007
+Erstfassung 2025-007
+geändert
+
+2025-035
 
 3
