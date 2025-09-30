@@ -4,8 +4,8 @@ sr: "814.610.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/714"
 title: "Ordonnance du DETEC du 18 octobre 2005 concernant les listes pour les mouvements de déchets"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-714-20180101-fr-xml-5.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-2005-714-20251001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DETEC <br>concernant les listes pour les mouvements de déchets
 
-du 18 octobre 2005 (État le 1<sup>er</sup> janvier 2018)
+du 18 octobre 2005 (État le 1<sup>er</sup> octobre 2025)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
 
@@ -39,7 +39,7 @@ Annexe 1
 
 ### 1.1 Classification des déchets
 
-<sup>1</sup> Sont désignés dans la liste des déchets
+<sup>1</sup> Sont désignés dans la liste des déchets:
 
 - a. par les lettres *ds:* les déchets spéciaux;
 - b. par les lettres *sc:* les autres déchets soumis à contrôle;
@@ -798,7 +798,7 @@ Annexe 1
 | 16 02 10 | ds | Appareils hors d’usage contenant des PCB ou contaminés par de telles substances, autres que ceux visés à la rubrique 16 02 09 |
 | 16 02 11 | sc | Appareils hors d’usage contenant des chlorofluorocarbures, des HCFC ou des HFC |
 | 16 02 12 | ds | Appareils hors d’usage contenant de l’amiante libre |
-| 16 02 13 | sc | Appareils hors d’usage contenant des composants dangereux, autres que ceux visés aux rubriques 16 02 09 à 16 02 12 ou 20 01 21 |
+| 16 02 13 | sc | Appareils hors d’usage, autres que ceux visés aux rubriques 16 02 09 à 16 02 12 ou 20 01 21 |
 | 16 02 15 | ds | Composants dangereux retirés des appareils hors d’usage |
 | 16 02 16 |  | Composants retirés des appareils hors d’usage, autres que ceux visés aux rubriques 16 02 15 ou 16 02 97 |
 | 16 02 97 | sc | Composants électroniques retirés des appareils hors d’usage, autres que ceux visés à la rubrique 16 02 15 |
@@ -873,7 +873,7 @@ Annexe 1
 | 17 02 97 | sc | Bois usagé issu de chantiers, de démolitions, de rénovations et de transformations |
 | 17 02 98 | ds | Déchets de bois problématiques |
 | 17 03 |  | Déchets de chantier minéraux (matériaux bitumineux de démolition) et autres déchets goudronnés |
-| 17 03 01 | sc | Matériaux bitumineux de démolition dont la teneur en HAP se situe entre 250 et 1000 mg/kg |
+| 17 03 01 | sc | Matériaux bitumineux de démolition dont la teneur en HAP se situe entre plus de 250 et 1000 mg/kg |
 | 17 03 02 |  | Matériaux bitumineux de démolition dont la teneur en HAP ne dépasse pas 250 mg/kg |
 | 17 03 03 | ds | Matériaux bitumineux de démolition dont la teneur en HAP dépasse 1000 mg/kg, autres déchets goudronnés et goudron de houille |
 | 17 04 |  | Métaux (y compris leurs alliages) |
@@ -922,7 +922,7 @@ Annexe 1
 | Chapitre 18<br>Déchets provenant des soins médicaux ou vétérinaires et de la recherche associée |  |  |
 | 18 01 |  | Déchets provenant de la recherche, des maternités, du diagnostic, du traitement ou de la prévention des maladies humaines |
 | 18 01 01 | ds | Déchets présentant un danger de blessure (objets piquants ou coupants – « sharps »), autres que ceux visés à la rubrique 18 01 03 |
-| 18 01 02 | ds | Déchets présentant un danger de contamination (par exemple déchets de tissus, déchets contenant du sang, des sécrétions ou des excrétions, sacs de sang et réserves de sang) |
+| 18 01 02 | ds | Déchets présentant un danger de contamination (par exemple déchets de tissus, déchets contenant du sang, des sécrétions ou des excrétions, sacs de sang et réserves de sang), autres que ceux visés à la rubrique 18 01 03 |
 | 18 01 03 | ds | Déchets infectieux |
 | 18 01 04 |  | Déchets dont la collecte et l’élimination ne font pas l’objet de prescriptions particulières ’pour prévenir les infections (par exemple pansements, plâtres, draps, vêtements jetables, langes) |
 | 18 01 06 | ds | Produits chimiques composés de substances dangereuses ou contenant de telles substances |
@@ -938,7 +938,7 @@ Annexe 1
 | 18 02 06 |  | Produits chimiques autres que ceux visés à la rubrique 18 02 05 |
 | 18 02 07 | ds | Déchets cytostatiques |
 | 18 02 08 | ds | Médicaments périmés autres que ceux visés à la rubrique 18 02 07 |
-| 18 02 98 | ds | Déchets animaux présentant un danger de contamination (par exemple déchets de tissus, déchets contenant du sang, des sécrétions ou des excrétions, sacs de sang et réserves de sang, cadavres contaminés d’animaux) |
+| 18 02 98 | ds | Déchets animaux présentant un danger de contamination (par exemple déchets de tissus, déchets contenant du sang, des sécrétions ou des excrétions, sacs de sang et réserves de sang, cadavres contaminés d’animaux), autres que ceux visés à la rubrique 18 02 02 |
 | Chapitre 19<br>Déchets provenant des installations de traitement des déchets, des installations publiques de traitement des eaux usées et de la préparation d’eau destinée à la consommation humaine ou à l’usage industriel |  |  |
 | 19 01 |  | Déchets de l’incinération ou de la pyrolyse de déchets |
 | 19 01 02 |  | Déchets de déferraillage des mâchefers |
@@ -947,7 +947,7 @@ Annexe 1
 | 19 01 07 | ds | Déchets solides de l’épuration des fumées |
 | 19 01 10 | ds | Charbon actif usé provenant de l’épuration des fumées |
 | 19 01 11 | ds | Mâchefers et scories contenant des substances dangereuses |
-| 19 01 12 |  | Mâchefers et scories (par exemple mâchefers d’UIOM, y compris ceux mélangés avec des cendres volantes traitées par lavage acide), autres que ceux visés à la rubrique 19 01 11 |
+| 19 01 12 |  | Scories provenant d’installations où sont incinérés des déchets urbains ou des déchets de composition analogue ainsi que mâchefers et scories autres que ceux visés à la rubrique 19 01 11 |
 | 19 01 13 | ds | Cendres volantes contenant des substances dangereuses |
 | 19 01 14 |  | Cendres volantes autres que celles visées à la rubrique 19 01 13 |
 | 19 01 15 | ds | Cendres sous chaudière contenant des substances dangereuses |
@@ -1407,6 +1407,7 @@ Annexe 3
 | 16 05 98 | Déchets de produits chimiques dont la composition n’est pas connue | 200 |
 | 16 06 | Piles et accumulateurs |  |
 | 16 06 06 | Électrolytes de piles et accumulateurs collectés séparément | 2 000 |
+| 16 06 97 | Piles au lithium et accumulateurs au lithium | 100 000 |
 | 16 07 | Déchets provenant du nettoyage de cuves et de fûts de stockage et de transport (autres que ceux visés aux chapitres 05 et 13) |  |
 | 16 07 08 | Déchets contenant des hydrocarbures | 200 000 |
 | 16 08 | Catalyseurs usés |  |
@@ -1434,6 +1435,8 @@ Annexe 3
 | 19 08 14 | … |  |
 | 19 11 | Déchets provenant de la régénération des huiles usagées |  |
 | 19 11 02 | Goudrons acides | 20 000 |
+| 19 12 | Déchets provenant du traitement mécanique des déchets (par exemple tri, broyage, compactage, granulation), non spécifiés ailleurs |  |
+| 19 12 11 A | Autres déchets (y compris mélanges) provenant du traitement mécanique des déchets et contenant des substances dangereuses, s’il s’agit de masse noire issue du traitement de piles au lithium ou d’accumulateurs au lithium | 20 000 |
 | Chapitre 20<br>Déchets urbains et déchets assimilés provenant des industries et des commerces (déchets ménagers et déchets assimilés provenant des commerces, des industries et des administrations), y compris les fractions collectées séparément |  |  |
 | 20 01 | Fractions collectées séparément (autres que celles visées à la rubrique 15 01) |  |
 | 20 01 13 A | Solvants | 20 000 |
