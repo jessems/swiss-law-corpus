@@ -1,11 +1,11 @@
 ---
 jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/232"
-title: "Legge federale del 18 dicembre 2020 sulla sicurezza delle informazioni in seno alla Confederazione (Legge sulla sicurezza delle informazioni, LSIn)"
+title: "Legge federale del 18 dicembre 2020 sulla sicurezza delle informazioni (LSIn)"
 short: "LSIn"
 lang: "it"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/232/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2022-232-20250401-it-xml-1.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/232/20251001/it/xml/fedlex-data-admin-ch-eli-cc-2022-232-20251001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale <br>sulla sicurezza delle informazioni
 
 (LSIn) [^1]
 
-del 18 dicembre 2020 (Stato 1° aprile 2025)
+del 18 dicembre 2020 (Stato 1° ottobre 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1069,30 +1069,46 @@ Un ciberattacco deve essere segnalato se:
 
 <sup>3</sup> Se per adempiere un obbligo di segnalazione nei confronti di altre autorità sono necessarie informazioni che vanno oltre quelle menzionate all’articolo 74*e*, il sistema deve permettere alle autorità e organizzazioni assoggettate a tale obbligo di trasmettere queste informazioni direttamente alle autorità interessate, senza che il UFCS vi acceda.
 
-## Sezione 3: Protezione dei dati e scambio di informazioni[^70]
+###### Art. 74g Violazione dell’obbligo di segnalazione
 
-###### Art. 75[^71] Trattamento di dati personali
+<sup>1</sup> Se vi sono indizi di una violazione dell’obbligo di segnalazione, il UFCS informa l’autorità o l’organizzazione assoggettata a tale obbligo e le impartisce un congruo termine entro il quale adempierlo.
+
+<sup>2</sup> Se l’autorità o l’organizzazione assoggettata all’obbligo di segnalazione non adempie il proprio obbligo entro il termine impartito, il UFCS emana una decisione fissando un nuovo termine, sotto la comminatoria della multa di cui all’articolo 74*h*.
+
+###### Art. 74h Inosservanza di decisioni del UFCS
+
+<sup>1</sup> Chi, intenzionalmente, non ottempera a una decisione del UFCS passata in giudicato intimatagli sotto la comminatoria prevista dal presente articolo o a una decisione dell’autorità di ricorso, è punito con la multa sino a 100 000 franchi.
+
+<sup>2</sup> In caso di infrazioni di cui al capoverso 1 commesse nell’azienda è applicabile l’articolo 6 della legge federale del 22 marzo 1974[^70] sul diritto penale amministrativo (DPA).
+
+<sup>3</sup> Se l’importo presumibile della multa non supera i 20 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere dal perseguimento di dette persone e, in loro vece, condannare l’azienda al pagamento della multa.
+
+<sup>4</sup> In caso di inosservanza di una decisione del UFCS, il perseguimento e il giudizio competono ai Cantoni.
+
+## Sezione 3: Protezione dei dati e scambio di informazioni[^71]
+
+###### Art. 75[^72] Trattamento di dati personali
 
 <sup>1</sup>
 
-Per l’adempimento dei propri compiti, il UFCS può trattare dati personali, compresi elementi di indirizzo di cui all’articolo 3 lettera f LTC[^72] e i relativi dati personali degni di particolare protezione, che contengono informazioni su:
+Per l’adempimento dei propri compiti, il UFCS può trattare dati personali, compresi elementi di indirizzo di cui all’articolo 3 lettera f LTC[^73] e i relativi dati personali degni di particolare protezione, che contengono informazioni su:
 
 - a. opinioni religiose, filosofiche o politiche; il trattamento è ammesso unicamente qualora sia necessario per la valutazione di minacce e pericoli concreti nell’ambito della cibersicurezza;
 - b. perseguimenti o sanzioni di carattere amministrativo o penale.
 
 <sup>2</sup> In caso di trattamento di dati personali o di indizi concreti di usurpazione d’identità o di utilizzazione non autorizzata di elementi di indirizzo, il UFCS informa le persone interessate, sempre che ciò non comporti un onere sproporzionato e nessun interesse pubblico preponderante vi si opponga.
 
-###### Art. 76[^73] Cooperazione a livello nazionale
+###### Art. 76[^74] Cooperazione a livello nazionale
 
 <sup>1</sup> Il UFCS e i gestori di infrastrutture critiche possono comunicarsi reciprocamente dati personali, sempre che ciò sia necessario alla protezione contro le ciberminacce.
 
 <sup>2</sup> Il UFCS e i fornitori di servizi di telecomunicazione possono comunicarsi reciprocamente elementi di indirizzo e i relativi dati personali, sempre che ciò sia necessario alla protezione contro le ciberminacce.
 
-###### Art. 76a[^74] Sostegno alle autorità
+###### Art. 76a[^75] Sostegno alle autorità
 
 <sup>1</sup> Il UFCS sostiene il SIC con valutazioni periodiche sul numero, sul tipo e sulla portata dei ciberattacchi e, su richiesta, con analisi tecniche delle ciberminacce.
 
-<sup>2</sup> Concede al SIC l’accesso a informazioni che riguardano l’identità e il modo di operare degli autori di ciberattacchi al fine di individuare tempestivamente e sventare minacce alla sicurezza interna o esterna, valutare la situazione di minaccia e assicurare un servizio di preallerta informativa per la protezione di infrastrutture critiche secondo l’articolo 6 capoversi 1 lettera a, 2 e 5 LAIn[^75].
+<sup>2</sup> Concede al SIC l’accesso a informazioni che riguardano l’identità e il modo di operare degli autori di ciberattacchi al fine di individuare tempestivamente e sventare minacce alla sicurezza interna o esterna, valutare la situazione di minaccia e assicurare un servizio di preallerta informativa per la protezione di infrastrutture critiche secondo l’articolo 6 capoversi 1 lettera a, 2 e 5 LAIn[^76].
 
 <sup>3</sup> Il UFCS concede alle autorità di perseguimento penale l’accesso a informazioni che riguardano l’identità e il modo di operare degli autori di ciberattacchi.
 
@@ -1100,19 +1116,19 @@ Per l’adempimento dei propri compiti, il UFCS può trattare dati personali, co
 
 ###### Art. 77 Cooperazione a livello internazionale
 
-<sup>1</sup> Il UFCS può scambiare con servizi esteri e internazionali competenti per la cibersicurezza informazioni che permettono di stabilire l’identità e il modo di operare degli autori di ciberattacchi, se detti servizi necessitano di tali informazioni per l’adempimento di compiti che corrispondono a quelli del UFCS. Se lo scambio di informazioni concerne anche dati personali, vanno osservati gli articoli 16 e 17 LPD[^76].
+<sup>1</sup> Il UFCS può scambiare con servizi esteri e internazionali competenti per la cibersicurezza informazioni che permettono di stabilire l’identità e il modo di operare degli autori di ciberattacchi, se detti servizi necessitano di tali informazioni per l’adempimento di compiti che corrispondono a quelli del UFCS. Se lo scambio di informazioni concerne anche dati personali, vanno osservati gli articoli 16 e 17 LPD[^77].
 
 <sup>2</sup> Lo scambio di informazioni di cui al capoverso 1 è ammesso soltanto se i servizi esteri e internazionali garantiscono che i dati sono trattati per i fini previsti.
 
-###### Art. 78[^77]
+###### Art. 78[^78]
 
 ###### Art. 79 Conservazione e archiviazione dei dati
 
-<sup>1</sup> Il UFCS conserva i dati personali soltanto fino a che sono utili per individuare ciberminacce o far fronte a ciberincidenti, ma al massimo per cinque anni dall’ultimo utilizzo a tale scopo. Per i dati personali degni di particolare protezione il termine è di due anni.[^78]
+<sup>1</sup> Il UFCS conserva i dati personali soltanto fino a che sono utili per individuare ciberminacce o far fronte a ciberincidenti, ma al massimo per cinque anni dall’ultimo utilizzo a tale scopo. Per i dati personali degni di particolare protezione il termine è di due anni.[^79]
 
 <sup>2</sup> L’archiviazione dei dati è retta dalle disposizioni della legislazione in materia di archiviazione.
 
-###### Art. 80[^79]
+###### Art. 80[^80]
 
 # Capitolo 6: Organizzazione ed esecuzione
 
@@ -1245,7 +1261,7 @@ Il coordinamento con altri atti normativi è disciplinato nell’allegato 2.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: <br>Art. 87: 1° maggio 2022[^80]<br>Rimanenti disposizioni: 1° gennaio 2024[^81]
+Data dell’entrata in vigore: <br>Art. 87: 1° maggio 2022[^81]<br>Rimanenti disposizioni: 1° gennaio 2024[^82]
 
 Allegato 1
 
@@ -1255,7 +1271,7 @@ Allegato 1
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^82]
+...[^83]
 
 Allegato 2
 
@@ -1263,7 +1279,7 @@ Allegato 2
 
 # Coordinamento con altri atti normativi
 
-...[^83]
+...[^84]
 
 [^1]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
 [^2]: RS 101
@@ -1280,7 +1296,7 @@ Allegato 2
 [^13]: Introdotta dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (FF 2023 84; RU 2024 257; 2025 173).
 [^14]: Introdotto dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
 [^15]: RS 235.1
-[^16]: Nuova espressione giusta la cifra I dell’O del 7 mar. 2025, in vigore dal 1° apr. 2025 (RU 2024 168). Di detta mod. è tenuto conto in tutto il presente testo.
+[^16]: Nuova espressione giusta la cifra I dell’O del 7 mar. 2025, in vigore dal 1° apr. 2025 (RU 2025 168). Di detta mod. è tenuto conto in tutto il presente testo.
 [^17]: RS 172.010
 [^18]: RS 831.10
 [^19]: Nuovo testo giusta l’all. n. 40 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2024 (RU 2021 758; 2023 650; FF 2019 6043).
@@ -1318,7 +1334,7 @@ Allegato 2
 [^51]: RS 172.220.1
 [^52]: RS 311.0
 [^53]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
-[^54]: Introdotta dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
+[^54]: Introdotta dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 e gli art. 74g e 74h dal 1° ott. 2025 (RU 2024 257; 2025 173; FF 2023 84).
 [^55]: RS 414.20
 [^56]: RS 510.10
 [^57]: RS 730.0
@@ -1334,17 +1350,18 @@ Allegato 2
 [^67]: RS 745.1
 [^68]: RS 747.30
 [^69]: RS 784.10
-[^70]: Introdotta dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
-[^71]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
-[^72]: RS 784.10
-[^73]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
-[^74]: Introdotto dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
-[^75]: RS 121
-[^76]: RS 235.1
-[^77]: Abrogato dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), con effetto dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
-[^78]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
-[^79]: Abrogato dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), con effetto dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
-[^80]: DCF del 6 apr. 2022.
-[^81]: O dell’ 8 nov. 2023 (RU 2023 650).
-[^82]: Le mod. possono essere consultate alla RU 2022 232.
-[^83]: Le disp. di coordinamento possono essere consultate alla RU 2022 232.
+[^70]: RS 313.0
+[^71]: Introdotta dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
+[^72]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
+[^73]: RS 784.10
+[^74]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
+[^75]: Introdotto dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
+[^76]: RS 121
+[^77]: RS 235.1
+[^78]: Abrogato dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), con effetto dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
+[^79]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
+[^80]: Abrogato dalla cifra I della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), con effetto dal 1° apr. 2025 (RU 2024 257; 2025 173; FF 2023 84).
+[^81]: DCF del 6 apr. 2022.
+[^82]: O dell’ 8 nov. 2023 (RU 2023 650).
+[^83]: Le mod. possono essere consultate alla RU 2022 232.
+[^84]: Le disp. di coordinamento possono essere consultate alla RU 2022 232.
