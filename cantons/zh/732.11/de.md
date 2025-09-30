@@ -3,174 +3,121 @@ jurisdiction: "ZH"
 number: "732.11"
 title: "Verordnung über die Organisation und Verwaltung der Elektrizitätswerke des Kantons Zürich"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/124114/de"
+version: "2025-10-01"
+source: "https://zh.odat.ch/cc/732.11-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22307"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-EKZ-Verordnung
+Verordnung über die Organisation und Verwaltung der Elektrizitätswerke des Kantons Zürich (EKZ-Verordnung)
 
-732.11
+(vom 13. Februar 1985)[^1]
 
-Verordnung
-über die Organisation und Verwaltung
-der Elektrizitätswerke des Kantons Zürich
-(EKZ-Verordnung)
-(vom 13. Februar 1985)1
 Der Regierungsrat,
-gestützt auf § 10 Abs. 3 EKZ-Gesetz vom 19. Juni 19832,
+
+gestützt auf § 10 Abs. 3 EKZ-Gesetz vom 19. Juni 1983[^2],
+
 beschliesst:
 
-I. Organisation
-§ 1. 1 Der Verwaltungsrat bezeichnet seinen Präsidenten, den Vize- 1. Verpräsidenten und einen Sekretär, der dem Verwaltungsrat nicht ange- waltungsrat
-a. Allgemeines
-hören muss.
-2 Der Verwaltungsrat fasst seine Beschlüsse mit der Mehrheit der
-abgegebenen Stimmen. Bei Stimmengleichheit entscheidet die Stimme
-des Präsidenten. Beschlüsse auf dem Zirkularweg sind zulässig, sofern
-nicht ein Mitglied die mündliche Beratung verlangt.
-3 Über die Verhandlungen und die Beschlüsse wird ein Protokoll
-geführt, das der Präsident und der Sekretär unterzeichnen.
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
+# I. Organisation
 
-§ 2. 1 Dem Verwaltungsrat stehen insbesondere zu:
-b. Aufgaben
-Wahl des Leitenden Ausschusses,
-Wahl der Direktion,
-Bezeichnung der Revisionsstelle,
-Erlass eines Geschäftsreglementes für die Organe der EKZ sowie
-Festsetzung der Entschädigung seiner Mitglieder,
-Erlass eines Reglementes über die Anstellungsbedingungen des
-Personals,
-Wahl der Abteilungsleiter und Erteilung der Unterschriftsberechtigung,
-Festsetzung der allgemeinverbindlichen Gebühren für Anschluss
-und Lieferung sowie der Bedingungen für die Energieabgabe,
-Erlass von Richtlinien über den sparsamen Umgang mit Energie
-gemäss § 4 EKZ-Gesetz2,
-Erlass weiterer allgemein verbindlicher Reglemente,
+###### § 1 1. Verwaltungsrat – a. Allgemeines
 
-1. 7. 19 - 105
+<sup>1</sup> Der Verwaltungsrat bezeichnet seinen Präsidenten, den Vizepräsidenten und einen Sekretär, der dem Verwaltungsrat nicht angehören muss.
 
-1
+<sup>2</sup> Der Verwaltungsrat fasst seine Beschlüsse mit der Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit entscheidet die Stimme des Präsidenten. Beschlüsse auf dem Zirkularweg sind zulässig, sofern nicht ein Mitglied die mündliche Beratung verlangt.
 
-732.11
+<sup>3</sup> Über die Verhandlungen und die Beschlüsse wird ein Protokoll geführt, das der Präsident und der Sekretär unterzeichnen.
 
-EKZ-Verordnung
+###### § 2[^3] b. Aufgaben
 
-k. Beschlussfassung über die Beteiligung an andern Unternehmungen gemäss § 11 EKZ-Gesetz2,
-l. Festsetzung des jährlichen Voranschlags,
-m. Verabschiedung von Geschäftsbericht und Jahresrechnung zuhanden des Kantonsrates,
-n.4 Beschluss über die Gewinnverwendung,
-o. Vertretung der EKZ gegenüber dem Regierungsrat und dem Kantonsrat.
-2 Andere Aufgaben kann er dem Leitenden Ausschuss oder der
-Direktion übertragen.
-2. Leitender
-Ausschuss
-a. Zusammensetzung
+<sup>1</sup> Dem Verwaltungsrat stehen insbesondere zu:
 
-§ 3. Der Leitende Ausschuss besteht aus dem Präsidenten, dem
-Vizepräsidenten und drei weiteren Mitgliedern des Verwaltungsrates.
+- a. Einsetzung von Ausschüssen,
+- b. Wahl der Geschäftsleitung,
+- c. Bezeichnung der Revisionsstelle,
+- d. Erlass eines Geschäftsreglementes für die Organe der EKZ sowie Festsetzung der Entschädigung seiner Mitglieder,
+- e. Erlass eines Reglementes über die Anstellungsbedingungen des Personals,
+- f. Festsetzung der allgemeinverbindlichen Gebühren für Anschluss und Lieferung sowie der Bedingungen für die Energieabgabe,
+- g. Erlass von Richtlinien über den sparsamen Umgang mit Energie gemäss § 4 EKZ-Gesetz[^2],
+- h. Erlass weiterer allgemein verbindlicher Reglemente,
+- i. Beschlussfassung über die Beteiligung an andern Unternehmungen gemäss § 11 EKZ-Gesetz[^2],
+- k. Festsetzung des jährlichen Voranschlags,
+- l. Verabschiedung von Geschäftsbericht und Jahresrechnung zuhanden des Kantonsrates,
+- m. [^4] Beschluss über die Gewinnverwendung,
+- n. Vertretung der EKZ gegenüber dem Regierungsrat und dem Kantonsrat.
 
-b. Aufgaben
+<sup>2</sup> Andere Aufgaben kann er seinen Ausschüssen oder der Geschäftsleitung übertragen.
 
-§ 4. Der Leitende Ausschuss nimmt die ihm im Geschäftsreglement übertragenen Aufgaben wahr. Er bereitet alle Geschäfte des Verwaltungsrates vor und stellt diesem Antrag.
+§§ 3 und 4.[^5]
 
-3. Direktion
+###### § 5[^3] 2. Geschäftsleitung
 
-§ 5. Der Direktion obliegt die unmittelbare Leitung der EKZ im
-Rahmen der ihr vom Geschäftsreglement übertragenen Zuständigkeiten. Sie hat im Leitenden Ausschuss und im Verwaltungsrat beratende
-Stimme. Sie bereitet die Geschäfte des Leitenden Ausschusses und des
-Verwaltungsrates vor, führt deren Beschlüsse aus und vertritt die EKZ
-im Verkehr nach aussen.
+Der Geschäftsleitung obliegt die unmittelbare Leitung der EKZ im Rahmen der ihr vom Geschäftsreglement übertragenen Zuständigkeiten. Sie hat im Verwaltungsrat beratende Stimme. Sie bereitet die Geschäfte des Verwaltungsrates vor, führt dessen Beschlüsse aus und vertritt die EKZ im Verkehr nach aussen.
 
-4. Revisionsstelle
+###### § 6 3. Revisionsstelle
 
-§ 6. 1 Die von den EKZ und ihren Organen unabhängige Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung sowie
-der Antrag über die Verwendung des Gewinns dem EKZ-Gesetz2 und
-dieser Verordnung entsprechen.
-2 Die Revisionsstelle muss besondere fachliche Voraussetzungen
-erfüllen und gemäss dem Schweizerischen Obligationenrecht anerkannt
-sein.
-3 Die Revisionsstelle erstattet zuhanden des Kantonsrates schriftlich Bericht über das Ergebnis ihrer Prüfung und empfiehlt Abnahme
-oder Rückweisung der Jahresrechnung. Sie erstellt zuhanden des Verwaltungsrates einen Bericht, in dem sie die Durchführung und die Ergebnisse ihrer Prüfung erläutert.
-4 Die Organe der EKZ übergeben der Revisionsstelle alle erforderlichen Unterlagen und erteilen ihr die benötigten Auskünfte mündlich
-oder auf Verlangen schriftlich.
+<sup>1</sup> Die von den EKZ und ihren Organen unabhängige Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung sowie der Antrag über die Verwendung des Gewinns dem EKZ-Gesetz[^2] und dieser Verordnung entsprechen.
 
-2
+<sup>2</sup> Die Revisionsstelle muss besondere fachliche Voraussetzungen erfüllen und gemäss dem Schweizerischen Obligationenrecht anerkannt sein.
 
-EKZ-Verordnung
+<sup>3</sup> Die Revisionsstelle erstattet zuhanden des Kantonsrates schriftlich Bericht über das Ergebnis ihrer Prüfung und empfiehlt Abnahme oder Rückweisung der Jahresrechnung. Sie erstellt zuhanden des Verwaltungsrates einen Bericht, in dem sie die Durchführung und die Ergebnisse ihrer Prüfung erläutert.
 
-732.11
+<sup>4</sup> Die Organe der EKZ übergeben der Revisionsstelle alle erforderlichen Unterlagen und erteilen ihr die benötigten Auskünfte mündlich oder auf Verlangen schriftlich.
 
-II. Kaufmännische Grundsätze
-§ 7.5 1 Die EKZ erstellen für jedes Geschäftsjahr einen Voran- Voranschlag,
-schlag, einen Geschäftsbericht, eine Jahresrechnung und eine konsoli- Geschäftsund
-dierte Rechnung. Die Jahresrechnung besteht aus einer Erfolgsrech- bericht
-Rechnung
-nung und einer Bilanz.
-2 Buchführung und Rechnungslegung für die konsolidierte Rechnung erfolgen nach Swiss GAAP FER oder einem anderen anerkannten Rechnungslegungsstandard.
-3 Das Ergebnis für den Bereich Hausinstallation wird gesondert
-ausgewiesen.
-§ 8. 1 Die Abschreibungen auf den Anlagen sind nach allgemein Abschreibungen
-anerkannten kaufmännischen Grundsätzen zu bemessen.
-2 Die Anlagen sind spätestens auf das Ende der Nutzungsdauer abzuschreiben. Für die Berechnung der Nutzungsdauer sind massgebend
-der technische und natürliche Verschleiss, die durch Zeitablauf bedingte
-Entwertung sowie die technische und wirtschaftliche Überalterung.
-3 Jährlich wiederkehrende Anschaffungen und Aufwendungen für
-die Niederspannungsebene sowie für Provisorien können der laufenden Jahresrechnung belastet werden.
-§ 9.5 Die EKZ werden nach kaufmännischen Grundsätzen geführt. Gewinnerzielung
-Es wird ein angemessener Gewinn angestrebt.
-§ 10.5 1 Dem Kanton Zürich wird ein angemessener Anteil des GewinnBilanzgewinns ausgeschüttet. Ausnahmsweise kann die Ausschüttung verwendung
-aus den Reserven erfolgen.
-2 Der Verwaltungsrat legt die Gewinnausschüttung fest. Er berücksichtigt dabei
-a. die Entwicklung des Unternehmens,
-b. die Eigentümerstrategie des Kantons für die EKZ,
-c. die Zuweisung von Ausgleichsvergütungen an Gemeinden, deren
-Endkunden direkt von den EKZ versorgt werden.
-3 Verbleibt nach der Ausschüttung ein Gewinn, wird dieser den Reserven zugewiesen oder auf die nächste Rechnung vorgetragen.
-4 Die Gewinnausschüttung erfolgt nach der Genehmigung von Geschäftsbericht und Rechnung.
-5 Der Kanton verwendet die Gewinnausschüttung zunächst zur Bestreitung der Kapitalkosten für die Refinanzierung des Grundkapitals.
+# II. Kaufmännische Grundsätze
 
-1. 7. 19 - 105
+###### § 7[^6] Voranschlag, Geschäftsbericht und Rechnung
 
-3
+<sup>1</sup> Die EKZ erstellen für jedes Geschäftsjahr einen Voranschlag, einen Geschäftsbericht, eine Jahresrechnung und eine konsolidierte Rechnung. Die Jahresrechnung besteht aus einer Erfolgsrechnung und einer Bilanz.
 
-732.11
+<sup>2</sup> Buchführung und Rechnungslegung für die konsolidierte Rechnung erfolgen nach Swiss GAAP FER oder einem anderen anerkannten Rechnungslegungsstandard.
 
-EKZ-Verordnung
+<sup>3</sup> Das Ergebnis für den Bereich Hausinstallation wird gesondert ausgewiesen.
 
-III. Schlussbestimmungen
-Aufhebung
-bisherigen
-Rechts
+###### § 8 Abschreibungen
 
-§ 11. Das Organisationsstatut der Elektrizitätswerke des Kantons
-Zürich vom 30. September 1940 wird aufgehoben.
+<sup>1</sup> Die Abschreibungen auf den Anlagen sind nach allgemein anerkannten kaufmännischen Grundsätzen zu bemessen.
 
-Inkrafttreten
+<sup>2</sup> Die Anlagen sind spätestens auf das Ende der Nutzungsdauer abzuschreiben. Für die Berechnung der Nutzungsdauer sind massgebend der technische und natürliche Verschleiss, die durch Zeitablauf bedingte Entwertung sowie die technische und wirtschaftliche Überalterung.
 
-§ 12. Diese Verordnung tritt nach der Genehmigung durch den
-Kantonsrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt
-in Kraft3.
+<sup>3</sup> Jährlich wiederkehrende Anschaffungen und Aufwendungen für die Niederspannungsebene sowie für Provisorien können der laufenden Jahresrechnung belastet werden.
 
-1
+###### § 9[^6] Gewinnerzielung
 
-OS 49, 432.
-LS 732.1.
-3 In Kraft seit 1. Oktober 1985 (OS 49, 435).
-4 Eingefügt durch RRB vom 29. Juni 2016 (OS 74, 299; ABl 2016-07-08). In Kraft
-seit 1. Juli 2019 (ABl 2019-04-18).
-5 Fassung gemäss RRB vom 29. Juni 2016 (OS 74, 299; ABl 2016-07-08). In Kraft
-seit 1. Juli 2019 (ABl 2019-04-18).
-2
+Die EKZ werden nach kaufmännischen Grundsätzen geführt. Es wird ein angemessener Gewinn angestrebt.
 
-4
+###### § 10[^6] Gewinnverwendung
+
+<sup>1</sup> Dem Kanton Zürich wird ein angemessener Anteil des Bilanzgewinns ausgeschüttet. Ausnahmsweise kann die Ausschüttung aus den Reserven erfolgen.
+
+<sup>2</sup> Der Verwaltungsrat legt die Gewinnausschüttung fest. Er berücksichtigt dabei
+
+- a. die Entwicklung des Unternehmens,
+- b. die Eigentümerstrategie des Kantons für die EKZ,
+- c. die Zuweisung von Ausgleichsvergütungen an Gemeinden, deren Endkunden direkt von den EKZ versorgt werden.
+
+<sup>3</sup> Verbleibt nach der Ausschüttung ein Gewinn, wird dieser den Reserven zugewiesen oder auf die nächste Rechnung vorgetragen.
+
+<sup>4</sup> Die Gewinnausschüttung erfolgt nach der Genehmigung von Geschäftsbericht und Rechnung.
+
+<sup>5</sup> Der Kanton verwendet die Gewinnausschüttung zunächst zur Bestreitung der Kapitalkosten für die Refinanzierung des Grundkapitals.
+
+# III. Schlussbestimmungen
+
+###### § 11 Aufhebung bisherigen Rechts
+
+Das Organisationsstatut der Elektrizitätswerke des Kantons Zürich vom 30. September 1940 wird aufgehoben.
+
+###### § 12 Inkrafttreten
+
+Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^7].
+
+[^1]: OS 49, 432.
+[^2]: LS 732.1.
+[^3]: Fassung gemäss RRB vom 5. März 2025 (OS 81, 54; ABl 2025-03-21). In Kraft seit 1. Oktober 2025.
+[^4]: Eingefügt durch RRB vom 29. Juni 2016 (OS 74, 299; ABl 2016-07-08). In Kraft seit 1. Juli 2019 (ABl 2019-04-18).
+[^5]: Aufgehoben durch RRB vom 5. März 2025 (OS 81, 54; ABl 2025-03-21). In Kraft seit 1. Oktober 2025.
+[^6]: Fassung gemäss RRB vom 29. Juni 2016 (OS 74, 299; ABl 2016-07-08). In Kraft seit 1. Juli 2019 (ABl 2019-04-18).
+[^7]: In Kraft seit 1. Oktober 1985 (OS 49, 435).
