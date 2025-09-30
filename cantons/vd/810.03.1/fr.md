@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.03.1"
 title: "RÈGLEMENT sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud"
 lang: "fr"
-version: "2020-12-16"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bb1a5a85-7a7e-4e39-8215-654b2002b238/html"
+version: "2025-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/810.03.1?id=e38a7f07-4541-4efb-86c1-a26f325352f6"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22167"
 format: "portal-html"
 ---
@@ -318,7 +318,7 @@ arrête
 
 <sup>1</sup> La législation fédérale sur les stupéfiants[^14] et les dispositions cantonales d'exécution[^15] sont applicables . En particulier :
 
-- les stupéfiants doivent être détenus sous clé séparément des autres médicaments ;
+- les stupéfiants doivent être détenus sous clé ;
 - une comptabilité des stupéfiants doit être tenue ;
 - les pièces justificatives des acquisitions et des remises de stupéfiants sont à conserver pendant dix ans dans la pharmacie de l'établissement ou par le pharmacien fournisseur dans le cas des ordonnances nominatives ;
 - les autres documents et données, notamment les relevés des prescriptions et des remises, sont à conserver pendant dix ans par l'établissement.
