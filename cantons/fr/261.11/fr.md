@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "fr"
-version: "2023-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/7746/show_as_json"
+version: "2025-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/8479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi du 20 septembre 1967 sur le notariat
 
 (RN)
 
-du 07.10.1986 (version entrée en vigueur le 01.05.2023)
+du 07.10.1986 (version entrée en vigueur le 01.10.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,7 +31,7 @@ Arrête:
 
 # 1 Organisation du notariat
 
-###### Art. 1 Octroi de la patente (art. 4 LN)
+###### Art. 1 Octroi de la patente (art. 4 LN[^1])
 
 <sup>1</sup> Le candidat qui requiert l'octroi d'une patente de notaire doit produire à la Commission du notariat (ci-après: la Commission) les pièces suivantes:
 
@@ -43,15 +43,9 @@ Arrête:
 
 <sup>2</sup> Il doit en outre indiquer le lieu où il ouvrira son étude ainsi que prouver qu'il s'est assuré en responsabilité civile conformément à l'article 6 et qu'il a demandé son admission à l'Association fribourgeoise des notaires.
 
-###### Art. 1a Société commerciale (art. 6 al. 1 let. e et 7 LN)
+###### Art. 1a …
 
-<sup>1</sup> Le notaire peut exploiter son étude sous forme de société commerciale, sur autorisation de la Commission.
-
-<sup>2</sup> La Commission s'assure que l'indépendance structurelle du notaire soit garantie.
-
-<sup>3</sup> La Commission règle par directives la procédure d'autorisation prévue à l'alinéa 1 et précise les exigences pour que la condition fixée à l'alinéa 2 soit remplie.
-
-###### Art. 2 Serment (art. 8 LN)
+###### Art. 2 Serment (art. 8 LN[^2])
 
 <sup>1</sup> La formule du serment est la suivante:
 
@@ -61,7 +55,7 @@ Arrête:
 
 «Je promets sur mon honneur et ma conscience d'être fidèle à la Constitution du canton de Fribourg, de respecter les droits et les libertés du peuple et des citoyens, d'observer avec exactitude les lois de l'Etat et de remplir fidèlement et consciencieusement les devoirs de ma charge».
 
-###### Art. 3 Bureau (art. 9 LN)
+###### Art. 3 Bureau (art. 9 LN[^3])
 
 <sup>1</sup> En plus de son étude, le notaire ne peut avoir qu'un seul bureau secondaire, sur autorisation de la Commission.
 
@@ -71,11 +65,11 @@ Arrête:
 
 <sup>1</sup> Les notaires sont tenus d'avoir dans leur étude les dispositions légales et réglementaires cantonales et fédérales en rapport avec l'exercice de leur profession.
 
-###### Art. 5 Sceau et signature (art. 10 LN)
+###### Art. 5 Sceau et signature (art. 10 LN[^4])
 
 <sup>1</sup> Lors de son assermentation, le notaire dépose l'empreinte de son sceau avec sa signature auprès du Service de la justice.
 
-###### Art. 6 Assurance-responsabilité civile (art. 11 LN)
+###### Art. 6 Assurance-responsabilité civile (art. 11 LN[^5])
 
 <sup>1</sup> Le notaire doit conclure une assurance-responsabilité civile pour un montant minimal de 5 millions de francs. La Direction de la sécurité, de la justice et du sport peut adapter ce montant à l'évolution du coût de la vie.
 
@@ -83,21 +77,21 @@ Arrête:
 
 <sup>3</sup> La couverture d'assurance doit être garantie pour la période de dix ans qui suit l'expiration de l'office du notaire concerné.
 
-###### Art. 7 Dépôts (art. 27 LN)
+###### Art. 7 Dépôts (art. 27 LN[^6])
 
 <sup>1</sup> Le notaire a l'obligation de conserver séparément de ses propres deniers les fonds et valeurs de clients ou de tiers qui lui ont été confiés ou qui se trouvent en ses mains à un titre quelconque par le fait de son activité professionnelle.
 
 <sup>2</sup> Le notaire remet les fonds confiés à leur destinataire ou les place en banque sur un compte client, à moins qu'ils ne doivent être à disposition en vue de paiements à brève échéance.
 
-<sup>3</sup> L'intérêt du capital placé appartient au client; le notaire doit en outre l'intérêt des sommes pour le versement desquelles il est en retard (art. 27 al. 2 et 32 al. 2 LN, 400 al. 2 CO).
+<sup>3</sup> L'intérêt du capital placé appartient au client; le notaire doit en outre l'intérêt des sommes pour le versement desquelles il est en retard (art. 27 al. 2 et 32 al. 2 LN[^7], 400 al. 2 CO[^8]).
 
-###### Art. 8 Comptabilité (art. 28 LN)
+###### Art. 8 Comptabilité (art. 28 LN[^9])
 
 <sup>1</sup> Le notaire tient une comptabilité en la forme commerciale indiquant les créances et les dettes qu'il a à l'égard de clients ou de tiers et qui résultent de son office.
 
 <sup>2</sup> Il tient également une comptabilité auxiliaire relative à ses émoluments, honoraires, débours et aux provisions versées par les clients.
 
-<sup>2<sup>bis</sup></sup> Il établit trimestriellement un document comptable permettant de constater si les fonds de clients ou de tiers qui lui sont confiés sont couverts par des liquidités destinées à en assurer le paiement immédiat. Ce document peut être vérifié par les inspecteurs, conformément à l'article 37 LN.
+<sup>2<sup>bis</sup></sup> Il établit trimestriellement un document comptable permettant de constater si les fonds de clients ou de tiers qui lui sont confiés sont couverts par des liquidités destinées à en assurer le paiement immédiat. Ce document peut être vérifié par les inspecteurs, conformément à l'article 37 LN[^10].
 
 <sup>3</sup> Les livres doivent être tenus constamment à jour.
 
@@ -111,13 +105,13 @@ Arrête:
 
 # 2 Forme des actes notariés
 
-###### Art. 10 Contrôle de l'identité et de la capacité (art. 24, 49 al. 4 LN)
+###### Art. 10 Contrôle de l'identité et de la capacité (art. 24, 49 al. 4 LN[^11])
 
 <sup>1</sup> Le notaire doit indiquer dans l'acte comment il a contrôlé l'identité des parties (par exemple: connaissance personnelle, témoignage d'un tiers connu du notaire, pièce de légitimation).
 
 <sup>2</sup> Il mentionne comment il s'est assuré de la validité et de l'étendue des pouvoirs de toute personne intervenant comme mandataire, autorisant ou à un autre titre (par exemple: acte de nomination, extrait du registre du commerce).
 
-###### Art. 11 Procurations (art. 56 LN)
+###### Art. 11 Procurations (art. 56 LN[^12])
 
 <sup>1</sup> Le notaire ne doit accepter que des procurations qui:
 
@@ -129,7 +123,7 @@ Arrête:
 
 ###### Art. 11a …
 
-###### Art. 12 Forme des minutes (art. 50 LN)
+###### Art. 12 Forme des minutes (art. 50 LN[^13])
 
 <sup>1</sup> Les minutes sont écrites ou imprimées sur des feuilles volantes de format A4. Les formules imprimées des établissements de crédit sont admises. La Commission est compétente pour fixer des normes relatives à la qualité du papier.
 
@@ -139,7 +133,7 @@ Arrête:
 
 <sup>4</sup> Si, au lieu de recopier le contenu d'un extrait du registre foncier dans la minute, le notaire renvoie à un extrait annexé, il doit mentionner les articles des immeubles dans le texte de la minute, sans description détaillée, et faire signer l'extrait par les parties. Il procède de la même façon pour d'autres annexes importantes, telles que les statuts de société.
 
-###### Art. 13 Expéditions (art. 73-74 LN)
+###### Art. 13 Expéditions (art. 73-74 LN[^14])
 
 <sup>1</sup> Les expéditions sont faites sous forme de copie manuscrite, dactylographiée en première frappe ou imprimée. Elles peuvent aussi être délivrées en double ou en photocopie.
 
@@ -155,7 +149,7 @@ Arrête:
 
 # 3 Registres et conservations des actes
 
-###### Art. 15 Registres (art. 76 LN) – Enumération
+###### Art. 15 Registres (art. 76 LN[^15]) – Enumération
 
 <sup>1</sup> Le notaire tient les registres suivants:
 
@@ -163,23 +157,23 @@ Arrête:
 - b) registre B: pour les actes concernant les dispositions pour cause de mort;
 - c) registre C: pour les titres déposés.
 
-###### Art. 16 Registres (art. 76 LN) – Contenu
+###### Art. 16 Registres (art. 76 LN[^16]) – Contenu
 
 <sup>1</sup> Le notaire inscrit dans le registre approprié, jour par jour, sans blanc ni interligne, et par ordre de numérotation, tous les actes et titres qu'il reçoit.
 
-<sup>2</sup> Le registre B contient la mention des testaments et pactes successoraux reçus par le notaire, des testaments olographes déposés chez lui (art. 15 LACC) et des actes concernant leur ouverture ou leur retrait.
+<sup>2</sup> Le registre B contient la mention des testaments et pactes successoraux reçus par le notaire, des testaments olographes déposés chez lui (art. 15 LACC[^17]) et des actes concernant leur ouverture ou leur retrait.
 
 <sup>3</sup> Les registres sont munis de répertoires alphabétiques.
 
 <sup>4</sup> La Commission peut donner des instructions au sujet du contenu des registres.
 
-###### Art. 17 Conservation des actes (art. 70, 76 LN)
+###### Art. 17 Conservation des actes (art. 70, 76 LN[^18])
 
 <sup>1</sup> Les minutes et leurs annexes sont reliées ou classées selon un système agréé par la Commission.
 
 <sup>2</sup> Il en est de même pour les copies des actes délivrés en brevet.
 
-<sup>3</sup> La procuration concernant un cautionnement (art. 493 al. 6 CO) reste annexée à l'acte et une copie en est gardée avec la copie de l'acte de cautionnement.
+<sup>3</sup> La procuration concernant un cautionnement (art. 493 al. 6 CO[^19]) reste annexée à l'acte et une copie en est gardée avec la copie de l'acte de cautionnement.
 
 <sup>4</sup> Les copies des actes en brevet doivent être déclarées conformes à l'original par le notaire.
 
@@ -187,7 +181,7 @@ Arrête:
 
 <sup>6</sup> Les actes doivent être conservés avec soin. Les testaments et pactes successoraux non encore ouverts ou dont le disposant vit encore, les minutes pour lesquelles il n'existe pas encore d'expédition, ainsi que les titres déposés doivent être conservés à l'abri du feu et du vol.
 
-###### Art. 18 Numérotation (art. 76 LN)
+###### Art. 18 Numérotation (art. 76 LN[^20])
 
 <sup>1</sup> Les actes doivent porter l'indication du registre ainsi que le numéro sous lequel ils y figurent.
 
@@ -209,19 +203,19 @@ Arrête:
 
 # 4 Dépôt des actes et registres
 
-###### Art. 21 Fermeture d'une étude (art. 76 LN) – Inventaire
+###### Art. 21 Fermeture d'une étude (art. 76 LN[^21]) – Inventaire
 
 <sup>1</sup> Lorsqu'une étude doit être fermée, la Commission fait procéder par les inspecteurs à l'inventaire des actes, registres et autres pièces.
 
 <sup>2</sup> En cas de décès ou de retrait de la patente, les scellés sont apposés immédiatement par le juge de paix.
 
-###### Art. 22 Fermeture d'une étude (art. 76 LN) – Dépôt des actes
+###### Art. 22 Fermeture d'une étude (art. 76 LN[^22]) – Dépôt des actes
 
 <sup>1</sup> Les registres, les actes et le sceau sont déposés aux Archives de l'Etat, à l'exception des testaments et des pactes successoraux non encore ouverts ou dont les disposants vivent encore, ainsi que du registre qui les concerne.
 
 <sup>2</sup> Les pièces qui ne doivent pas être déposées aux Archives sont remises à un notaire désigné par la Commission.
 
-###### Art. 23 Fermeture d'une étude (art. 76 LN) – Liquidation
+###### Art. 23 Fermeture d'une étude (art. 76 LN[^23]) – Liquidation
 
 <sup>1</sup> Le notaire désigné prend toutes les autres mesures appropriées en vue de la liquidation de l'étude.
 
@@ -231,11 +225,11 @@ Arrête:
 
 <sup>4</sup> Le notaire désigné est compétent pour établir les expéditions ultérieures qui pourraient être demandées.
 
-###### Art. 24 Suspension d'un notaire (art. 13b et 42 LN)
+###### Art. 24 Suspension d'un notaire (art. 13b et 42 LN[^24])
 
 <sup>1</sup> Lorsque la Commission suspend un notaire de ses fonctions, elle indique dans sa décision si et dans quelle mesure les dispositions des articles 21 à 23 ci-dessus sont applicables.
 
-###### Art. 25 Restitution des actes (art. 14 LN)
+###### Art. 25 Restitution des actes (art. 14 LN[^25])
 
 <sup>1</sup> Le notaire à qui une nouvelle patente a été accordée peut reprendre les pièces déposées aux Archives ou chez le notaire désigné.
 
@@ -314,6 +308,7 @@ BL/AGS 1986 f 281 / d 288
 | 15.06.2021 | Art. 1 al. 1, b) | abrogé | 01.09.2021 | 2021_082 |
 | 25.02.2022 | Art. 6 al. 1 | modifié | 01.02.2022 | 2022_024 |
 | 28.02.2023 | Art. 1a | introduit | 01.05.2023 | 2023_028 |
+| 23.09.2025 | Art. 1a | abrogé | 01.10.2025 | 2025_072 |
 
 # Tableau des modifications – Par article
 
@@ -324,6 +319,7 @@ BL/AGS 1986 f 281 / d 288
 | Art. 1 | modifié | 28.06.2016 | 01.07.2016 | 2016_091 |
 | Art. 1 al. 1, b) | abrogé | 15.06.2021 | 01.09.2021 | 2021_082 |
 | Art. 1a | introduit | 28.02.2023 | 01.05.2023 | 2023_028 |
+| Art. 1a | abrogé | 23.09.2025 | 01.10.2025 | 2025_072 |
 | Art. 3 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 3 | modifié | 28.06.2016 | 01.07.2016 | 2016_091 |
 | Art. 5 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
@@ -360,3 +356,29 @@ BL/AGS 1986 f 281 / d 288
 | Art. 26 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 28 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 28 | modifié | 28.06.2016 | 01.07.2016 | 2016_091 |
+
+[^1]: RSF 261.1
+[^2]: RSF 261.1
+[^3]: RSF 261.1
+[^4]: RSF 261.1
+[^5]: RSF 261.1
+[^6]: RSF 261.1
+[^7]: RSF 261.1
+[^8]: RS 220
+[^9]: RSF 261.1
+[^10]: RSF 261.1
+[^11]: RSF 261.1
+[^12]: RSF 261.1
+[^13]: RSF 261.1
+[^14]: RSF 261.1
+[^15]: RSF 261.1
+[^16]: RSF 261.1
+[^17]: RSF 210.1
+[^18]: RSF 261.1
+[^19]: RS 220
+[^20]: RSF 261.1
+[^21]: RSF 261.1
+[^22]: RSF 261.1
+[^23]: RSF 261.1
+[^24]: RSF 261.1
+[^25]: RSF 261.1
