@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.630"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Fernwärme"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/240490/de"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/255755/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3063"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gebührentarif der IWB Industrielle Werke Basel betreffend Fernwärme
 
 1)
 
-Vom 6. September 2010 (Stand 1. Oktober 2022)
+Vom 6. September 2010 (Stand 1. Oktober 2025)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -32,9 +32,10 @@ Vorbehalten bleibt die Verrechnung nach § 2 (Spezialtarife). *
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und aus einem
 Grundpreis, der sich nach der Netzbelastung der angeschlossenen Apparate richtet. Es gilt:
 a) *
-Einheitspreis = 11,05 Rp./kWh, inkl. Kosten für die Teilnahme am Emissionshandelssystem gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom 23. Dezember 2011.
-b)
-Grundpreis = CHF 15/kW/Jahr, im Minimum CHF 180/Jahr.
+Einheitspreis = 11,60 Rp. / kWh, inkl. Kosten für die Teilnahme am Emissionshandels system gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen (CO2-Gesetz) vom
+23. Dezember 2011 3).
+b) *
+Grundpreis = CHF 20 / kW / Jahr, im Minimum CHF 180 / Jahr.
 1
 
 3
@@ -72,13 +73,15 @@ Es wird zusätzlich eine Konzessionsgebühr gemäss § 30 Abs. 3 IWB-Gesetz erho
 Übergangs- und Schlussbestimmungen
 Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2010
 folgt, anzuwenden.
-Der Gebührentarif ist zu publizieren. Er wird per 1. Oktober 2010 wirksam. 3)
+Der Gebührentarif ist zu publizieren. Er wird per 1. Oktober 2010 wirksam. 4)
 1)
 2)
 3)
+4)
 
 Vom Regierungsrat genehmigt am 26. 10. 2010.
 SG 772.300.
+SR 641.71
 Publiziert am 30. 10. 2010.
 
 1
@@ -168,6 +171,26 @@ Inhalt geändert
 
 KB 28.09.2022
 
+05.09.2025
+
+01.10.2025
+
+§ 1 Abs. 2, lit. a)
+
+geändert
+
+KB 24.09.2025
+
+05.09.2025
+
+01.10.2025
+
+§ 1 Abs. 2, lit. b)
+
+geändert
+
+KB 24.09.2025
+
 2
 
 772.630
@@ -224,6 +247,26 @@ KB 16.03.2022
 geändert
 
 KB 28.09.2022
+
+§ 1 Abs. 2, lit. a)
+
+05.09.2025
+
+01.10.2025
+
+geändert
+
+KB 24.09.2025
+
+§ 1 Abs. 2, lit. b)
+
+05.09.2025
+
+01.10.2025
+
+geändert
+
+KB 24.09.2025
 
 § 3 Abs. 5
 
