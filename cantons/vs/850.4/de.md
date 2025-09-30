@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "de"
-version: "2023-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.4/versions/3217/show_as_json"
+version: "2025-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.4/versions/3547/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jugendgesetz
 
 (JG)
 
-vom 11.05.2000 (Stand 01.05.2023)
+vom 11.05.2000 (Stand 01.10.2025)
 
 Der Grosse Rat des Kantons Wallis,
 
@@ -540,7 +540,7 @@ verordnet:
 
 ###### Art. 54 Meldepflicht
 
-<sup>1</sup> Jede Person, die in Ausübung ihres Berufs, aufgrund eines Auftrags oder einer Funktion in Verbindung mit Kindern, sei es hauptberuflich, nebenberuflich oder aushilfsweise, Kenntnis von einer Situation hat, welche die Entwicklung eines Kindes gefährdet, und nicht selber Abhilfe schaffen kann, muss ihren Vorgesetzten oder fehlendenfalls die Kindes- und Erwachsenenschutzbehörde benachrichtigen. \*
+<sup>1</sup> Jede Person, die in Ausübung ihrer beruflichen Tätigkeit, aufgrund eines Auftrags oder einer Funktion Kontakt zu Kindern hat, unabhängig davon, ob sie dem Berufsgeheimnis nach dem Strafgesetzbuch untersteht oder nicht, namentlich die Mitglieder von Gerichts- und Strafverfolgungsbehörden, die Mitglieder von Gemeindebehörden und Gemeindeangestellte, die Mitglieder von Bildungseinrichtungen und des Lehrkörpers, die Mitarbeitenden von Tagesbetreuungsstrukturen und Pflegeeltern, Gesundheitsfachpersonen, die Mitglieder von religiösen Behörden und die Leiter religiöser Organisationen, die Akteure in den Bereichen Religion, Sport oder Musik, Sozialarbeiter, Erzieher, Psychomotoriker und Logopäden, sei es hauptberuflich, nebenberuflich oder aushilfsweise, Kenntnis von einer Situation hat, welche die Entwicklung eines Kindes gefährdet, und nicht selbst Abhilfe schaffen kann, muss ihren Vorgesetzten oder, falls es keinen Vorgesetzten gibt, die Kindes- und Erwachsenenschutzbehörde benachrichtigen. \*
 
 <sup>2</sup> Falls eine Meldung beim Vorgesetzten erfolgt, ist dieser gehalten, unverzüglich zu handeln, insbesondere um die Gefahrensituation zu beenden, um alle notwendigen Massnahmen im Interesse des Kindes zu treffen und um Beweise zu sichern.
 
@@ -548,7 +548,7 @@ verordnet:
 
 <sup>4</sup> Die Person, die den Fall angezeigt hat, wird über den Verlauf des Verfahrens angemessen informiert.
 
-<sup>5</sup> Vorbehalten bleiben die bundesrechtlichen oder kantonalrechtlichen Sonderbestimmungen.
+<sup>5</sup> Diese Bestimmung stellt eine Erweiterung der Meldepflicht im Sinne von Artikel 314d Absatz 3 ZGB dar. Vorbehalten bleiben die bundes- oder kantonalrechtlichen Sonderbestimmungen. \*
 
 ###### Art. 55 Informationsrecht
 
@@ -582,7 +582,7 @@ verordnet:
 
 <sup>3</sup> Während der Strafverfolgung, bei der Kinder involviert sind oder das Kindeswohl gefährdet ist, können die Strafverfolgungsbehörden, wenn diese feststellen, dass andere Massnahmen notwendig sind, das Departement oder die zuständigen kantonalen und kommunalen Dienste über die Strafverfolgung und die getroffenen Massnahmen informieren. Wenn es das Kindeswohl erfordert, können die Verantwortlichen der Strafverfolgung zulassen, dass das Amt für Kindesschutz an der Kindsbefragung anwesend ist. \*
 
-<sup>4</sup> Wenn es das Kindeswohl erfordert, kann die zuständige Dienststelle dem Gericht, der Staatsanwaltschaft, der Kindes- und Erwachsenenschutzbehörde sowie dem Kommandanten der Kantonspolizei nützliche Informationen, die in ihren Kompetenzbereich fallen, übermitteln, ohne dass sie durch den Staatsrat vom Amtsgeheimnis entbunden werden muss. \*
+<sup>4</sup> Wenn es das Kindeswohl erfordert, kann die zuständige Dienststelle den Gerichten, den Kindes- und Erwachsenenschutzbehörden, den Strafverfolgungsbehörden, den für die Bildung und Berufsbildung zuständigen Verwaltungsbehörden und öffentlich-rechtlichen Einrichtungen, den Fachpersonen für Gesundheit und psychische Gesundheit, der kantonalen IV-Stelle und den privat- oder öffentlich-rechtlichen spezialisierten Einrichtungen, die sich um Kinder kümmern, nützliche Informationen, die in ihren Kompetenzbereich fallen, übermitteln, ohne dass sie durch den Staatsrat vom Amtsgeheimnis oder durch die betroffene Person oder den Kantonsarzt vom Berufsgeheimnis entbunden werden muss. \*
 
 ###### Art. 59 Strafbestimmungen
 
@@ -695,6 +695,9 @@ CSW BO/Abl. 25/2000, 20/2001
 | 13.06.2014 | 01.10.2014 | Art. 58 Abs. 4 | geändert | BO/Abl. 27/2014, 44/2014 |
 | 12.03.2020 | 01.01.2020 | Art. 33 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
 | 15.12.2022 | 01.05.2023 | Art. 9a | eingefügt | RO/AGS 2023-066 |
+| 08.05.2025 | 01.10.2025 | Art. 54 Abs. 1 | geändert | RO/AGS 2025-122 |
+| 08.05.2025 | 01.10.2025 | Art. 54 Abs. 5 | geändert | RO/AGS 2025-122 |
+| 08.05.2025 | 01.10.2025 | Art. 58 Abs. 4 | geändert | RO/AGS 2025-122 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -758,10 +761,13 @@ CSW BO/Abl. 25/2000, 20/2001
 | Art. 52 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
 | Art. 53 | 13.06.2014 | 01.10.2014 | Titel geändert | BO/Abl. 27/2014, 44/2014 |
 | Art. 54 Abs. 1 | 13.06.2014 | 01.10.2014 | geändert | BO/Abl. 27/2014, 44/2014 |
+| Art. 54 Abs. 1 | 08.05.2025 | 01.10.2025 | geändert | RO/AGS 2025-122 |
 | Art. 54 Abs. 3 | 13.06.2014 | 01.10.2014 | geändert | BO/Abl. 27/2014, 44/2014 |
+| Art. 54 Abs. 5 | 08.05.2025 | 01.10.2025 | geändert | RO/AGS 2025-122 |
 | Art. 58 Abs. 2 | 13.06.2014 | 01.10.2014 | geändert | BO/Abl. 27/2014, 44/2014 |
 | Art. 58 Abs. 3 | 13.06.2014 | 01.10.2014 | geändert | BO/Abl. 27/2014, 44/2014 |
 | Art. 58 Abs. 4 | 13.06.2014 | 01.10.2014 | geändert | BO/Abl. 27/2014, 44/2014 |
+| Art. 58 Abs. 4 | 08.05.2025 | 01.10.2025 | geändert | RO/AGS 2025-122 |
 | Art. 61 Abs. 2 | 16.06.2010 | 01.01.2011 | eingefügt | BO/Abl. 28/2010, 51/2010 |
 | Art. 61 Abs. 2 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011 |
 | Art. 61 Abs. 3 | 16.06.2010 | 01.01.2011 | eingefügt | BO/Abl. 28/2010, 51/2010 |
