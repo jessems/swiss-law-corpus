@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.1"
 title: "Direktionsverordnung über die Berechtigungen der Finanzdirektion für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/253879/de"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/256073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33606"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Finanzdirektion für die zentralen
 Personendatensammlungen (PDS DV FIN)
-vom 13.08.2021 (Stand 01.10.2021)
+vom 13.08.2021 (Stand 01.10.2025)
 
 Die Finanzdirektion des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
@@ -87,18 +87,23 @@ Die Finanzdirektorin: Simon
 Änderungstabelle - nach Beschluss
 Beschluss
 13.08.2021
+14.08.2025
 
 Inkrafttreten
 01.10.2021
+01.10.2025
 
 Element
 Erlass
+Anhang 1
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 BAG-Fundstelle
 21-065
+25-060
 
 152.053.1
 
@@ -107,25 +112,30 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Anhang 1
 
 Beschluss
 13.08.2021
+14.08.2025
 
 Inkrafttreten
 01.10.2021
+01.10.2025
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 BAG-Fundstelle
 21-065
+25-060
 
 1
 Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a PDS DV FIN
 
 152.053.1-A1
 
-(Stand 01.10.2021)
+(Stand 01.10.2025)
 
 Standardprofil 9: Eltern-/Kindbeziehungen
 
@@ -174,9 +184,7 @@ X
 
 X
 
-X
-
-5 J.
+Alle
 
 Kt.
 
@@ -193,10 +201,6 @@ Alle
 Alle
 
 X
-
-1.1.2 Service Desk
-Zweck: Eröffnen, Ändern und Löschen der GERESBenutzerkonten via GERES-Berechtigungsverwaltung
-(Art. 21 Abs. 1 GERES V), ohne Einsicht in GERESPersonendaten.
 
 --
 
@@ -264,9 +268,7 @@ X
 
 Standardprofil 3: Zivilstandsangaben
 
-1.1.1 Servicemanager GERES sowie Stv.
-Zweck: Sicherstellen des Betriebs von GERES (Art. 5
-Abs. 1 GERES V)
+X
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V1
@@ -281,6 +283,12 @@ Berechtigungsregeln der FIN für die GERES-Plattform
 
 1 Amt für Informatik und Organisation KAIO
 1.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Abteilungsleitung und Stellvertretung KAIO
+1.1.1 Servicemanager GERES sowie Stv.
+Zweck: Sicherstellen des Betriebs von GERES (Art. 5
+Abs. 1 GERES V)
+1.1.2 Service Desk
+Zweck: Eröffnen, Ändern und Löschen der GERES-Benutzerkonten via GERES-Berechtigungsverwaltung
+(Art. 21 Abs. 1 GERES V), ohne Einsicht in GERESPersonendaten.
 
 1
 2
@@ -435,9 +443,55 @@ X
 
 X
 
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
 --
 
-5 J.
+Alle
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+--
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+--
+
+Alle
 
 Kt.
 
@@ -478,27 +532,39 @@ Informatik AG
 Informatik AG
 - Zweck: Prüfung von Personendaten zur Erfassung
 eines Umzugs auf eUmzugCH
+1.2.3 HelloData-Plattform
+- Betrieb, Wartung, Support und Entwicklung: Bedag
+Informatik AG
+- Zweck: Statistische Auswertung und grafische Darstellung von GERES-Daten zwecks Verbesserung
+der Datenqualität
 
 1.3 Beauftragte Antragsrecht: Abteilungsleitung und Stellvertretung KAIO (Auftraggeber)
 1.3.1 Bedag Informatik AG
 - Auftrag: Entwicklung, Wartung, Betrieb und Support:
 - GERES-Plattform
 - PIX
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+3
+
+152.053.1-A1
+-
+
 - Schnittstellensoftware eUmzugCH
-- Berechtigte: Development (DEV), Business Analyst
+- HelloData-Plattform
+Berechtigte: Development (DEV), Business Analyst
 (BA), Rechenzentrum (RZ)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
 
 152.053.1-A1
 
@@ -557,7 +623,7 @@ X
 
 --
 
-5 J.
+Alle
 
 Kt.
 
@@ -603,7 +669,7 @@ X
 
 --
 
-5 J.
+Alle
 
 Kt.
 
@@ -647,7 +713,7 @@ X
 
 --
 
-5 J.
+Alle
 
 Kt.
 
@@ -691,7 +757,7 @@ X
 
 --
 
-5 J.
+Alle
 
 Kt.
 
@@ -735,7 +801,7 @@ X
 
 --
 
-5 J.
+Alle
 
 Kt.
 
@@ -774,15 +840,14 @@ Standardprofil 6: ZEMIS-Nummer
 
 Standardprofil 2: Heimatort / Staatsangehörigkeit
 
-3
+4
 
 2 Steuerverwaltung SV
 2.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Vorgesetzte und Stellvertretung SV
 2.1.1 Gemeindesupport, GERES-Clearing
 Zweck: Datenbereinigung zwischen Einwohnerkontrollen und GERES im Auftrag des KAIO
 2.1.2 Geschäftsbereich periodische Steuern
-Zweck: Veranlagung und Bezug der periodischen
-Steuern
+Zweck: Veranlagung und Bezug der periodischen Steuern
 2.1.3 Geschäftsbereich Spezialsteuern und Dienstleistungen
 Zweck: Veranlagung und Bezug der Spezialsteuern
 2.1.4 Stab Steuerung und Controlling
@@ -825,13 +890,17 @@ Standardprofil 10: Konfession
 Standardprofil 11: Haushalt
 Standardprofil 12: Ausweis- und Schriftensperre
 Mutationsrecht
+
 Historisierung
+
 Datenraum
 Alter
 
 Geschlecht
+
 Konfession
 Staatsangehörigkeit
+
 Personenstatus (aktiv, weggezogen, verstorben)
 Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
@@ -861,7 +930,7 @@ Standardprofil 1: AHV - Nummer
 
 Basisprofil
 
-4
+5
 152.053.1-A1
 
 X
@@ -870,7 +939,8 @@ X
 X
 X
 X
----5 J.
+X
+--Alle
 Kt.
 Alle
 Alle
@@ -880,12 +950,14 @@ Alle
 Alle
 --
 
+X
 X
 -X
 X
 X
 X
----5 J.
+X
+--Alle
 Kt.
 Alle
 Alle
@@ -894,8 +966,6 @@ Alle
 Alle
 Alle
 --
-
-X
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V
@@ -908,14 +978,15 @@ GERES V
 unter Verwendung zentraler Personendatensammlungen (Art. 1 i.V.m. Art. 2 ERP Daten VV1)
 
 Datum Version
-Datum Stellungnahme
-
 01.10.2021
-26.07.2021
+01.10.2025
 
 1
 
 BSG 152.081
+Datum Stellungnahme
+26.07.2021
+13.06.2025
 X
 
 Stellungnahmen der Datenschutzaufsichtsstelle:
@@ -928,13 +999,17 @@ Standardprofil 10: Konfession
 Standardprofil 11: Haushalt
 Standardprofil 12: Ausweis- und Schriftensperre
 Mutationsrecht
+
 Historisierung
+
 Datenraum
 Alter
 
 Geschlecht
+
 Konfession
 Staatsangehörigkeit
+
 Personenstatus (aktiv, weggezogen, verstorben)
 Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
@@ -956,7 +1031,7 @@ Standardprofil 1: AHV - Nummer
 
 Basisprofil
 
-5
+6
 152.053.1-A1
 
 --X
