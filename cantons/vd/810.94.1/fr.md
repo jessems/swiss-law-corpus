@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.94.1"
 title: "RÈGLEMENT d’application de la Convention intercantonale du 17 décembre 2008 sur l’Hôpital Riviera-Chablais, Vaud-Valais, relatif à l’exploitation de l’établissement"
 lang: "fr"
-version: "2016-11-02"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/94d8f9c8-223e-4085-bbdd-bf1785af7580/html"
+version: "2025-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/810.94.1?id=536ab735-6a4d-4d07-83d4-1052885a0433"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24243"
 format: "portal-html"
 ---
@@ -43,7 +43,7 @@ arrêtent
 
 <sup>1</sup> Sous réserve des compétences des Conseils d'Etat vaudois et valaisan, les départements sont chargés de l'exécution du présent règlement. Ils édictent à cet effet les directives nécessaires.
 
-<sup>2</sup> Les chefs de département rencontrent le Conseil d'Etablissement une fois par an au moins.
+<sup>2</sup> Les chefs de département rencontrent le Conseil d'Etablissement une fois par an au moins, ainsi que trois fois par année la présidence et la vice-présidence du Conseil d'Etablissement.
 
 # Chapitre II Autorisations
 
@@ -63,6 +63,8 @@ arrêtent
 
 <sup>3</sup> Le Canton de Vaud informe régulièrement le Canton du Valais des autorisations délivrées.
 
+<sup>4</sup> Les médecins cadres au bénéfice d'une autorisation de pratique du Canton du Valais bénéficient d'une procédure d'autorisation simplifiée pour leur activité à l'HRC. Les modalités sont fixées par les deux départements.
+
 ###### Art. 6 Autres autorisations
 
 <sup>1</sup> Les autres autorisations nécessaires sont délivrées par l'autorité compétente au lieu du site conformément à sa propre législation.
@@ -71,9 +73,25 @@ arrêtent
 
 ###### Art. 7 Prestations[^3]
 
-<sup>1</sup> Les listes et mandats de prestations LAMal de l'établissement sont définis par les deux Conseils d'Etat selon la procédure respective de chaque canton.
+<sup>1</sup> Les listes hospitalières et les mandats de prestations LAMal de l'établissement sont définis par les deux Conseils d'Etat selon la procédure respective de chaque canton.
+
+<sup>1bis</sup> Les cantons veillent à la coordination de l'attribution des prestations dans le but d'assurer une cohérence des prestations de l'HRC.
 
 <sup>2</sup> Le contrat de prestations fixe les modalités d'exécution des mandats de prestations LAMal. Les départements concluent annuellement avec l'HRC un contrat de prestations tripartite.
+
+###### Art. 7bis Conseil d'Etablissement[^4]
+
+<sup>1</sup> La nomination des membres du Conseil d'Etablissement est soumise aux conditions suivantes :
+
+- a. les membres sont nommés pour la durée de mandat prévue par leur canton respectif ;
+- b. les membres ne peuvent pas exercer plus de 3 mandats ;
+- c. les membres ne sont pas soumis à une limitation d'âge.
+
+<sup>2</sup> Les deux Conseils d'Etat fixent la rémunération des membres du Conseil d'Etablissement. La rémunération des membres du Conseil d'Etablissement est composée d'une part fixe différenciée pour la présidence, la vice-présidence et les autres membres et d'une part variable. Les modalités et les forfaits sont fixés par les deux départements.
+
+<sup>3</sup> Les deux départements définissent les modalités de nomination des membres du Conseil d'Etablissement, y compris pour la présidence et la vice-présidence.
+
+<sup>4</sup> Les dispositions cantonales concernant les relations entre les membres d'un Conseil d'Etablissement et les autorités cantonales sont réservées.
 
 # Chapitre IV Système de financement
 
@@ -85,15 +103,25 @@ arrêtent
 
 <sup>1</sup> Les Cantons de Vaud et du Valais participent au financement des prestations stationnaires de leurs assurés relevant d'autres assurances sociales (LAA, LAM, LAI) selon les modalités définies dans le contrat de prestations. Les deux départements édictent des règles communes.
 
-###### Art. 10 Prestations d'intérêt général[^4]
+###### Art. 10 Prestations d'intérêt général[^5]
 
 <sup>1</sup> La participation des Cantons de Vaud et du Valais aux coûts d'exploitation ou d'investissements des prestations d'intérêt général (PIG) de l'HRC porte, dans la limite des disponibilités budgétaires, sur des prestations dont le financement ne peut être assuré malgré une gestion rationnelle et efficace.
 
 <sup>2</sup> Les coûts de formation universitaire et de recherche de l'HRC au sens de l'article 49, alinéa 3 LAMal sont financés par les cantons conformément aux modalités édictées par les deux départements.
 
-<sup>3</sup> Les deux départements déterminent annuellement par voie budgétaire les montants retenus pour les PIG communes. Le financement est en principe réparti à raison de 75 pour cent pour le Canton de Vaud et 25 pour cent pour le Canton du Valais.
+<sup>3</sup> Les deux départements déterminent annuellement par voie budgétaire les montants retenus pour les PIG communes. Le financement est réparti entre le Canton de Vaud et le Canton du Valais selon les taux et les modalités de répartition définis à l'article 18, alinéa 2 de la Convention.
 
-<sup>4</sup> Chaque département peut demander et financer des PIG particulières.
+<sup>4</sup> Les deux départements confirment annuellement les modalités de financement retenues respectivement par les deux cantons pour les PIG dans le contrat de prestations tripartite conclu avec l'HRC.
+
+###### Art. 10bis Formation non universitaire[^6]
+
+<sup>1</sup> L'HRC met à disposition des places de stage et d'apprentissage pour les formations non universitaires de la santé.
+
+<sup>2</sup> Les objectifs y relatifs sont définis conjointement avec les deux départements et fixés annuellement dans le contrat de prestations.
+
+<sup>3</sup> Les départements veillent à une répartition des places de stage et d'apprentissage entre les deux cantons proportionnellement conformes à celle de l'activité globale de l'HRC.
+
+<sup>4</sup> Le financement est assuré conformément aux dispositions légales et aux accords en vigueur des deux cantons.
 
 ###### Art. 11 Autres subventions
 
@@ -109,21 +137,21 @@ arrêtent
 
 <sup>3</sup> En cas d'absence de convention tarifaire au sens de la LAMal, les deux Conseils d'Etat fixent le tarif.
 
-###### Art. 13 Contrôle des investissements[^5]
+###### Art. 13 Contrôle des investissements[^7]
 
-<sup>1</sup> L'HRC soumet, pour approbation, aux deux Conseils d'Etat, au minimum chaque deux ans, un plan quadriennal de ses investissements. Ce plan doit être transmis pour la première fois, le 31 août 2020.
+<sup>1</sup> L'HRC soumet pour approbation aux deux Conseils d'Etat un plan pluriannuel de ses investissements. Ce plan est transmis pour la première fois en 2023. Les départements précisent les modalités, notamment sa périodicité ainsi que le cadre financier des objets d'investissements devant figurer dans ce plan.
 
-<sup>2</sup> L'HRC peut décider d'investissements non approuvés dans le plan quadriennal, mais justifiés par des événements exceptionnels. Ces investissements sont soumis aux deux Conseils d'Etat pour approbation si leur montant, par objet, est supérieur à 2 millions de francs.
+<sup>2</sup> ...
 
-<sup>3</sup> L'acquisition d'équipements médico-techniques est soumise aux dispositions légales en vigueur dans le Canton de Vaud en particulier au décret du 29 septembre 2015 sur la régulation des équipements médico-techniques lourds pour sa durée de validité. Avant de rendre sa décision, l'autorité vaudoise compétente prend l'avis du département de la santé valaisan.
+<sup>3</sup> L'acquisition d'équipements médico-techniques est soumise aux dispositions légales en vigueur sur le site d'implantation du dispositif. Avant de rendre sa décision, l'autorité compétente prend l'avis du département de l'autre canton.
 
-###### Art. 14 Principes de comptabilisation relatifs aux investissements[^6]
+###### Art. 14 Principes de comptabilisation relatifs aux investissements[^8]
 
 <sup>1</sup> Les investissements de l'HRC sont activés au bilan.
 
 <sup>2</sup> La part de la rémunération des prestations liées aux investissements excédant les charges d'investissement est comptabilisée dans un fonds affecté aux investissements au passif du bilan.
 
-<sup>3</sup> Les principes de comptabilisation relatifs aux investissements sont réévalués périodiquement et font l'objet d'une directive des départements.
+<sup>3</sup> Les principes de comptabilisation relatifs aux investissements sont réévalués périodiquement et sont définis par les deux départements.
 
 ###### Art. 15 Plan comptable et principes comptables
 
@@ -133,17 +161,17 @@ arrêtent
 
 <sup>3</sup> Les départements peuvent préciser certaines exigences cantonales dans une directive commune.
 
-###### Art. 16 Approbation des budgets et des comptes[^7]
+###### Art. 16 Approbation des budgets et des comptes[^9]
 
-<sup>1</sup> L'HRC établit annuellement un budget d'exploitation et un budget d'investissements conformément aux modalités et calendriers définis dans le contrat de prestations en vue de leur approbation par les Conseils d'Etat.
+<sup>1</sup> L'HRC établit annuellement un budget d'exploitation et un budget d'investissements conformément aux modalités et calendriers définis dans le contrat de prestations en vue de leur approbation par les deux départements.
 
 <sup>2</sup> Le Conseil d'Etablissement arrête les budgets et les comptes. Il transmet les budgets, les comptes audités, le rapport de l'organe de révision et le rapport d'activité simultanément aux départements vaudois et valaisan.
 
-<sup>3</sup> Les deux départements transmettent à leur Conseil d'Etat les comptes et budgets de l'HRC pour ratification. Les Conseils d'Etat donnent décharge au Conseil d'établissement de sa gestion annuelle.
+<sup>3</sup> Les deux départements transmettent à leur Conseil d'Etat les comptes de l'HRC pour approbation. Les Conseils d'Etat donnent décharge au Conseil d'Etablissement de sa gestion annuelle.
 
-###### Art. 17 Organe de révision de l'HRC[^8]
+###### Art. 17 Organe de révision de l'HRC[^10]
 
-<sup>1</sup> L'organe de révision est ratifié par les deux Conseils d'Etat sur proposition du Conseil d'Etablissement de l'HRC.
+<sup>1</sup> L'organe de révision est désigné par les deux Conseils d'Etat sur proposition du Conseil d'Etablissement de l'HRC.
 
 <sup>2</sup> Il effectue un examen des états financiers de l'HRC visant à vérifier leur exactitude et leur pertinence conformément aux normes en vigueur concernant le contrôle ordinaire et au présent accord.
 
@@ -151,11 +179,11 @@ arrêtent
 
 <sup>4</sup> Il établit annuellement un rapport écrit à l'attention du Conseil d'Etablissement ainsi qu'aux deux Conseils d'Etat qui résume le résultat de la révision et qui exprime son opinion sur la gestion de l'HRC et sur les états financiers et leur légalité par rapport à la législation en vigueur. Il recommande l'approbation sans réserve, avec réserve ou le renvoi des comptes annuels.
 
-###### Art. 18 Audit interne[^9]
+###### Art. 18 Audit interne[^11]
 
 <sup>1</sup> L'HRC dispose d'un service d'audit interne chargé notamment d'évaluer, par une approche systématique et méthodique, ses processus de management des risques, de contrôle et de gouvernement d'entreprise, ainsi que d'élaborer des propositions pour renforcer leur efficacité.
 
-<sup>2</sup> L'HRC informe régulièrement les départements des constatations et propositions du service d'audit interne.
+<sup>2</sup> L'HRC informe au moins une fois par année les départements des constatations et propositions du service d'audit interne.
 
 ###### Art. 19 Gestion des fonds et donations
 
@@ -171,23 +199,25 @@ arrêtent
 
 <sup>2</sup> L'HRC édicte une directive interne fixant la procédure de gestion des réclamations de patients.
 
-###### Art. 21 Déclaration et gestion des incidents[^10]
+###### Art. 21 Déclaration et gestion des incidents[^12]
 
 <sup>1</sup> L'HRC est tenu de mettre en place un système de déclaration et de gestion des incidents.
 
-<sup>2</sup> Les annonces d'événements graves ou incidents critiques s'effectuent selon les règles et la procédure prévues par la législation du siège social de l'établissement, soit le Canton de Vaud.
+<sup>2</sup> Les annonces d'événements graves ou incidents critiques s'effectuent selon les règles et la procédure prévue par la législation du siège social de l'établissement, soit le Canton de Vaud.
 
 <sup>3</sup> Le Canton de Vaud informe immédiatement le Canton du Valais de l'annonce d'un événement grave ou incident critique et des suites données.
 
 # Chapitre VI Droits des patients et devoirs des professionnels de la santé
 
-###### Art. 22 Obligations et droit applicable[^11]
+###### Art. 22 Obligations et droit applicable[^13]
 
 <sup>1</sup> L'HRC veille à ce que les droits des patients découlant des législations fédérales et cantonales applicables soient respectés.
 
 <sup>2</sup> Les professionnels de la santé respectent les devoirs professionnels prévus par les législations fédérales et cantonales notamment celles relatives à l'établissement des constats de décès, au signalement d'un mineur en danger et à l'annonce des maladies obligatoires selon la loi fédérale sur les épidémies.
 
 <sup>3</sup> La procédure d'assistance au suicide est celle du droit du lieu du site.
+
+<sup>4</sup> Pour toute question ayant trait à la protection des données et à la transparence, l'HRC est soumis à la législation en la matière du siège social de l'établissement, soit le Canton de Vaud.
 
 # Chapitre VII Surveillance de l'établissement
 
@@ -217,14 +247,16 @@ arrêtent
 
 <sup>1</sup> Le présent règlement entre en vigueur dès son adoption par les deux Conseils d'Etat.
 
-[^1]: Historique: Modif. 1 du 17.09.2025 (Modification Al. 2; entrée en vigueur au 01.10.2025; Introduction Art. 5, Al. 4; entrée en vigueur au 01.10.2025; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2025; Introduction Art. 7bis; entrée en vigueur au 01.10.2025; Introduction Art. 10bis; entrée en vigueur au 01.10.2025; Introduction Art. 22, Al. 4; entrée en vigueur au 01.10.2025)
-[^2]: Historique: Modif. 1 du 17.09.2025 (Introduction Al. 4; entrée en vigueur au 01.10.2025; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2025; Introduction Art. 7bis; entrée en vigueur au 01.10.2025; Introduction Art. 10bis; entrée en vigueur au 01.10.2025; Introduction Art. 22, Al. 4; entrée en vigueur au 01.10.2025)
-[^3]: Historique: Modif. 1 du 17.09.2025 (Introduction Art. 5, Al. 4; entrée en vigueur au 01.10.2025; Modification Al. 1; entrée en vigueur au 01.10.2025; Introduction Al. 1bis; entrée en vigueur au 01.10.2025; Introduction Art. 7bis; entrée en vigueur au 01.10.2025; Introduction Art. 10bis; entrée en vigueur au 01.10.2025; Introduction Art. 22, Al. 4; entrée en vigueur au 01.10.2025)
-[^4]: Historique: Modif. 1 du 17.09.2025 (Introduction Art. 5, Al. 4; entrée en vigueur au 01.10.2025; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2025; Introduction Art. 7bis; entrée en vigueur au 01.10.2025; Modification Al. 3-4; entrée en vigueur au 01.10.2025; Introduction Art. 10bis; entrée en vigueur au 01.10.2025; Introduction Art. 22, Al. 4; entrée en vigueur au 01.10.2025)
-[^5]: Historique: Modif. 1 du 17.09.2025 (Introduction Art. 5, Al. 4; entrée en vigueur au 01.10.2025; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2025; Introduction Art. 7bis; entrée en vigueur au 01.10.2025; Introduction Art. 10bis; entrée en vigueur au 01.10.2025; Modification Al. 1; entrée en vigueur au 01.10.2025; Abrogation Al. 2; entrée en vigueur au 01.10.2025; Modification Al. 3; entrée en vigueur au 01.10.2025; Introduction Art. 22, Al. 4; entrée en vigueur au 01.10.2025)
-[^6]: Historique: Modif. 1 du 17.09.2025 (Introduction Art. 5, Al. 4; entrée en vigueur au 01.10.2025; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2025; Introduction Art. 7bis; entrée en vigueur au 01.10.2025; Introduction Art. 10bis; entrée en vigueur au 01.10.2025; Modification Al. 3; entrée en vigueur au 01.10.2025; Introduction Art. 22, Al. 4; entrée en vigueur au 01.10.2025)
-[^7]: Historique: Modif. 1 du 17.09.2025 (Introduction Art. 5, Al. 4; entrée en vigueur au 01.10.2025; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2025; Introduction Art. 7bis; entrée en vigueur au 01.10.2025; Introduction Art. 10bis; entrée en vigueur au 01.10.2025; Modification Al. 1,3; entrée en vigueur au 01.10.2025; Introduction Art. 22, Al. 4; entrée en vigueur au 01.10.2025)
-[^8]: Historique: Modif. 1 du 17.09.2025 (Introduction Art. 5, Al. 4; entrée en vigueur au 01.10.2025; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2025; Introduction Art. 7bis; entrée en vigueur au 01.10.2025; Introduction Art. 10bis; entrée en vigueur au 01.10.2025; Modification Al. 1; entrée en vigueur au 01.10.2025; Introduction Art. 22, Al. 4; entrée en vigueur au 01.10.2025)
-[^9]: Historique: Modif. 1 du 17.09.2025 (Introduction Art. 5, Al. 4; entrée en vigueur au 01.10.2025; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2025; Introduction Art. 7bis; entrée en vigueur au 01.10.2025; Introduction Art. 10bis; entrée en vigueur au 01.10.2025; Modification Al. 2; entrée en vigueur au 01.10.2025; Introduction Art. 22, Al. 4; entrée en vigueur au 01.10.2025)
-[^10]: Historique: Modif. 1 du 17.09.2025 (Introduction Art. 5, Al. 4; entrée en vigueur au 01.10.2025; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2025; Introduction Art. 7bis; entrée en vigueur au 01.10.2025; Introduction Art. 10bis; entrée en vigueur au 01.10.2025; Modification Al. 2; entrée en vigueur au 01.10.2025; Introduction Art. 22, Al. 4; entrée en vigueur au 01.10.2025)
-[^11]: Historique: Modif. 1 du 17.09.2025 (Introduction Art. 5, Al. 4; entrée en vigueur au 01.10.2025; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2025; Introduction Art. 7bis; entrée en vigueur au 01.10.2025; Introduction Art. 10bis; entrée en vigueur au 01.10.2025; Introduction Al. 4; entrée en vigueur au 01.10.2025)
+[^1]: Historique: Modif. 1 du 17.09.2025 (Modification Al. 2; entrée en vigueur au 01.10.2025)
+[^2]: Historique: Modif. 1 du 17.09.2025 (Introduction Al. 4; entrée en vigueur au 01.10.2025)
+[^3]: Historique: Modif. 1 du 17.09.2025 (Modification Al. 1; entrée en vigueur au 01.10.2025; Introduction Al. 1bis; entrée en vigueur au 01.10.2025)
+[^4]: Historique: Modif. 1 du 17.09.2025 (Introduction Art. 7bis; entrée en vigueur au 01.10.2025)
+[^5]: Historique: Modif. 1 du 17.09.2025 (Modification Al. 3-4; entrée en vigueur au 01.10.2025)
+[^6]: Historique: Modif. 1 du 17.09.2025 (Introduction Art. 10bis; entrée en vigueur au 01.10.2025)
+[^7]: Historique: Modif. 1 du 17.09.2025 (Modification Al. 1; entrée en vigueur au 01.10.2025; Abrogation Al. 2; entrée en vigueur au 01.10.2025; Modification Al. 3; entrée en vigueur au 01.10.2025)
+[^8]: Historique: Modif. 1 du 17.09.2025 (Modification Al. 3; entrée en vigueur au 01.10.2025)
+[^9]: Historique: Modif. 1 du 17.09.2025 (Modification Al. 1,3; entrée en vigueur au 01.10.2025)
+[^10]: Historique: Modif. 1 du 17.09.2025 (Modification Al. 1; entrée en vigueur au 01.10.2025)
+[^11]: Historique: Modif. 1 du 17.09.2025 (Modification Al. 2; entrée en vigueur au 01.10.2025)
+[^12]: Historique: Modif. 1 du 17.09.2025 (Modification Al. 2; entrée en vigueur au 01.10.2025)
+[^13]: Historique: Modif. 1 du 17.09.2025 (Introduction Al. 4; entrée en vigueur au 01.10.2025)
