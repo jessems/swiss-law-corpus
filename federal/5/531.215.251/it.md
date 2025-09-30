@@ -4,8 +4,8 @@ sr: "531.215.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/350"
 title: "Ordinanza del DEFR del 20 maggio 2019 concernente la costituzione di scorte obbligatorie di concimi"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/350/20190701/it/xml/fedlex-data-admin-ch-eli-cc-2019-350-20190701-it-xml-2.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/350/20251001/it/xml/fedlex-data-admin-ch-eli-cc-2019-350-20251001-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DEFR<br>concernente la costituzione di scorte <br>obbligatorie di concimi
 
-del 20 maggio 2019 (Stato 1° luglio 2019)
+del 20 maggio 2019 (Stato 1° ottobre 2025)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 
@@ -29,9 +29,9 @@ Le merci menzionate in allegato sottostanno alla costituzione di scorte obbligat
 
 La qualità delle merci depositate rispetta sempre le prescrizioni della cooperativa Agricura (Agricura)[^2] sullo standard commerciale e sull’idoneità al deposito.
 
-###### Art. 3 Volume delle scorte obbligatorie
+###### Art. 3[^3] Volume delle scorte obbligatorie
 
-I proprietari delle scorte obbligatorie depositano complessivamente 17 000 tonnellate di azoto puro.
+Il quantitativo totale di scorte obbligatorie di azoto puro deve coprire un terzo del fabbisogno medio annuo della Svizzera.
 
 ###### Art. 4 Basi di calcolo
 
@@ -56,7 +56,7 @@ Agricura stabilisce il quantitativo di scorte obbligatorie per ogni proprietario
 
 ###### Art. 6 Costituzione di scorte obbligatorie da parte di terzi e in comune
 
-<sup>1</sup> Possono essere costituite scorte obbligatorie da parte di terzi o in comune per al massimo due terzi del quantitativo totale.
+<sup>1</sup> I proprietari delle scorte obbligatorie possono detenere sotto forma di scorte obbligatorie da parte di terzi o in comune una parte o la totalità dei quantitativi di merci prescritti.[^4]
 
 <sup>2</sup> La fondazione e l’organizzazione di una società per la costituzione di scorte obbligatorie in comune richiedono l’approvazione dell’UFAE.
 
@@ -70,19 +70,7 @@ Agricura stabilisce il quantitativo di scorte obbligatorie per ogni proprietario
 
 La presente ordinanza entra in vigore il 1° luglio 2019.
 
-Allegato
-
-(art. 1)
-
-# Merci secondo l’articolo 1
-
-## Concimi azotati
-
-| Urea 46 % azoto |
-|---|
-| Azoto puro, sotto forma di: |
-| – concimi con almeno il 12 % di azoto |
-| – concimi con almeno il 12 % di azoto, esclusi tutti i tipi di urea |
-
 [^1]: RS 531.215.25
 [^2]: Le prescrizioni possono essere consultate sul sito di Agricura al seguente indirizzo: www.agricura.ch/bases juridiques.htm (disponibile soltanto in tedesco e francese).
+[^3]: Nuovo testo giusta la cifra I dell’O del DEFR del 1° set. 2025, in vigore dal 1° ott. 2025 (RU 2025 562).
+[^4]: Nuovo testo giusta la cifra I dell’O del DEFR del 1° set. 2025, in vigore dal 1° ott. 2025 (RU 2025 562).
