@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "105.235.1"
 title: "Regierungsratsbeschluss über den Beitritt zu den Vollzugsvereinbarungen zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Wechsel der Einwohnergemeinde Moutier zum Kanton Jura"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254037/de"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/255752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34855"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Regierungsratsbeschluss
 über den Beitritt zu den Vollzugsvereinbarungen zwischen den Kantonen
 Bern und Jura im Zusammenhang mit dem Wechsel der
 Einwohnergemeinde Moutier zum Kanton Jura
-vom 27.11.2024 (Stand 01.07.2025)
+vom 27.11.2024 (Stand 01.10.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 30 des Konkordats vom 14./15. November 2023 zwischen
@@ -152,14 +152,110 @@ Zulassungsänderung von Fahrzeugen *
 
 105.235.1-10
 
+3
+Vollzugsvereinbarung
+
+105.235.1
+Beschluss
+
+Inkrafttreten
+
+BAG-Nr.
+
+BSG-Nr.
+
+Vollzugsvereinba- 27.08.2025
+rung Nr. 11
+betreffend die
+Übertragung der
+Kantonsstrassen
+und den Winterdienst *
+
+01.10.2025
+
+25-065
+
+105.235.1-11
+
+Vollzugsvereinba- 27.08.2025
+rung Nr. 12
+betreffend die
+Modalitäten der
+Übertragung an
+den Kanton Jura
+von Grundstücken des
+Kantons Bern *
+
+01.10.2025
+
+25-066
+
+105.235.1-12
+
+Vollzugsvereinba- 27.08.2025
+rung Nr. 13
+betreffend
+archäologische
+Objekte und Baudenkmäler *
+
+01.10.2025
+
+25-067
+
+105.235.1-13
+
+Vollzugsvereinba- 27.08.2025
+rung Nr. 14
+betreffend das Zivilstandswesen *
+
+01.10.2025
+
+25-068
+
+105.235.1-14
+
+Vollzugsvereinba- 27.08.2025
+rung Nr. 15
+betreffend die Anerkennung von
+Konzessionen für
+Wasserkraft- und
+Gebrauchswassernutzungen in
+der Gemeinde
+Moutier *
+
+01.01.2026
+
+25-069
+
+105.235.1-15
+
+105.235.1
+Vollzugsvereinbarung
+
+4
+Beschluss
+
+Vollzugsvereinba- 27.08.2025
+rung Nr. 16
+betreffend die
+Übertragung von
+Archiven *
+
+Inkrafttreten
+
+BAG-Nr.
+
+BSG-Nr.
+
+01.01.2026
+
+25-070
+
+105.235.1-16
+
 Art. 2 Inkrafttreten
 1
 Dieser Beschluss tritt am 1. Januar 2025 in Kraft.
-
-3
-
-105.235.1
-
 Art. 3 Aufhebung und Entfernung aus der Bernischen Systematischen Gesetzessammlung
 1
 Dieser Beschluss und die in Artikel 1 Absatz 1 aufgeführten Vollzugsvereinbarungen werden gemäss Artikel 18 Absatz 2 Buchstabe d des Gesetzes vom
@@ -175,9 +271,9 @@ Im Namen des Regierungsrates
 Die Präsidentin: Allemann
 Der Staatsschreiber: Auer
 
-105.235.1
+5
 
-4
+105.235.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -260,19 +356,56 @@ eingefügt
 
 25-043
 
-5
+105.235.1
+
+6
+
 Beschluss
 28.05.2025
 
-105.235.1
 Inkrafttreten
 01.07.2025
+
+27.08.2025
+
+01.10.2025
+
+27.08.2025
+
+01.10.2025
+
+27.08.2025
+
+01.10.2025
+
+27.08.2025
+
+01.10.2025
 
 Element
 Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
 10 betreffend die
 Besteuerung und
 Zulassungsänderung von Fahrzeugen"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
+11 betreffend die
+Übertragung der
+Kantonsstrassen
+und den Winterdienst"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
+12 betreffend die
+Modalitäten der
+Übertragung an
+den Kanton Jura
+von Grundstücken des
+Kantons Bern"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
+13 betreffend
+archäologische
+Objekte und Baudenkmäler"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
+14 betreffend das
+Zivilstandswesen"
 
 Änderung
 eingefügt
@@ -280,9 +413,61 @@ eingefügt
 BAG-Fundstelle
 25-043
 
+eingefügt
+
+25-064
+
+eingefügt
+
+25-064
+
+eingefügt
+
+25-064
+
+eingefügt
+
+25-064
+
+7
+
 105.235.1
 
-6
+Beschluss
+27.08.2025
+
+Inkrafttreten
+01.10.2025
+
+27.08.2025
+
+01.10.2025
+
+Element
+Änderung
+Art. 1 Abs. 1, Ta- eingefügt
+belle, "Vollzugsvereinbarung Nr.
+15 betreffend die
+Anerkennung von
+Konzessionen für
+Wasserkraft- und
+Gebrauchswassernutzungen in
+der Gemeinde
+Moutier"
+Art. 1 Abs. 1, Ta- eingefügt
+belle, "Vollzugsvereinbarung Nr.
+16 betreffend die
+Übertragung von
+Archiven"
+
+BAG-Fundstelle
+25-064
+
+25-064
+
+105.235.1
+
+8
 
 Änderungstabelle - nach Artikel
 Element
@@ -365,12 +550,31 @@ eingefügt
 
 25-043
 
-7
+9
 Element
 Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
 10 betreffend die
 Besteuerung und
 Zulassungsänderung von Fahrzeugen"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
+11 betreffend die
+Übertragung der
+Kantonsstrassen
+und den Winterdienst"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
+12 betreffend die
+Modalitäten der
+Übertragung an
+den Kanton Jura
+von Grundstücken des
+Kantons Bern"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
+13 betreffend
+archäologische
+Objekte und Baudenkmäler"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
+14 betreffend das
+Zivilstandswesen"
 
 105.235.1
 Beschluss
@@ -384,3 +588,69 @@ eingefügt
 
 BAG-Fundstelle
 25-043
+
+27.08.2025
+
+01.10.2025
+
+eingefügt
+
+25-064
+
+27.08.2025
+
+01.10.2025
+
+eingefügt
+
+25-064
+
+27.08.2025
+
+01.10.2025
+
+eingefügt
+
+25-064
+
+27.08.2025
+
+01.10.2025
+
+eingefügt
+
+25-064
+
+105.235.1
+Element
+Beschluss
+Art. 1 Abs. 1, Ta- 27.08.2025
+belle, "Vollzugsvereinbarung Nr.
+15 betreffend die
+Anerkennung von
+Konzessionen für
+Wasserkraft- und
+Gebrauchswassernutzungen in
+der Gemeinde
+Moutier"
+Art. 1 Abs. 1, Ta- 27.08.2025
+belle, "Vollzugsvereinbarung Nr.
+16 betreffend die
+Übertragung von
+Archiven"
+
+10
+Inkrafttreten
+01.10.2025
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+25-064
+
+01.10.2025
+
+eingefügt
+
+25-064

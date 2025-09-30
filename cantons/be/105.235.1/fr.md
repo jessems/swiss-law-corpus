@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "105.235.1"
 title: "Regierungsratsbeschluss über den Beitritt zu den Vollzugsvereinbarungen zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Wechsel der Einwohnergemeinde Moutier zum Kanton Jura"
 lang: "fr"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254037/fr"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/255752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34855"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Arrêté du Conseil-exécutif
 concernant l’adhésion aux accords d’exécution entre le canton de Berne
 et la République et Canton du Jura relatifs au transfert de la commune
 municipale de Moutier dans le canton du Jura
-du 27.11.2024 (état au 01.07.2025)
+du 27.11.2024 (état au 01.10.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 30 du concordat des 14 et 15 novembre 2023 entre le canton de
@@ -165,14 +165,94 @@ des véhicules *
 
 105.235.1-10
 
-Art. 2 Entrée en vigueur
-1
-Le présent arrêté entre en vigueur le 1er janvier 2025.
-
 3
+Accord d'exécution
+
+105.235.1
+Adoption
+
+Entrée en vigueur
+
+N° ROB
+
+N° RSB
+
+Accord d'exécu27.08.2025
+tion n° 11 concernant le transfert
+des routes cantonales et le service
+hivernal *
+
+01.10.2025
+
+25-065
+
+105.235.1-11
+
+Accord d'exécu27.08.2025
+tion n° 12 concernant les modalités
+du transfert au
+canton du Jura
+des immeubles
+du canton de
+Berne *
+
+01.10.2025
+
+25-066
+
+105.235.1-12
+
+Accord d'exécu27.08.2025
+tion n° 13 concernant les objets archéologiques et
+les monuments
+historiques *
+
+01.10.2025
+
+25-067
+
+105.235.1-13
+
+Accord d'exécu27.08.2025
+tion n° 14 concernant le domaine
+de l’état civil *
+
+01.10.2025
+
+25-068
+
+105.235.1-14
+
+Accord d'exécu27.08.2025
+tion n° 15 concernant la reconnaissance des
+concessions de
+force hydraulique
+et d’eau d’usage
+sises sur le territoire de la commune de Moutier *
+
+01.01.2026
+
+25-069
+
+105.235.1-15
+
+Accord d'exécu27.08.2025
+tion n° 16 concernant le transfert
+d’archives *
+
+01.01.2026
+
+25-070
+
+105.235.1-16
 
 105.235.1
 
+4
+
+Art. 2 Entrée en vigueur
+1
+Le présent arrêté entre en vigueur le 1er janvier 2025.
 Art. 3 Abrogation et retrait du Recueil systématique des lois bernoises
 1
 Le présent arrêté et les accords d’exécution énumérés à l'article 1, alinéa 1
@@ -190,9 +270,9 @@ Au nom du Conseil-exécutif,
 la présidente: Allemann
 le chancelier: Auer
 
-105.235.1
+5
 
-4
+105.235.1
 
 Tableau des modifications par date de décision
 Décision
@@ -282,13 +362,98 @@ introduit
 
 25-043
 
-5
+105.235.1
 Décision
+
+6
+
 28.05.2025
 
-105.235.1
 Entrée en vigueur
 01.07.2025
+
+27.08.2025
+
+01.10.2025
+
+27.08.2025
+
+01.10.2025
+
+27.08.2025
+
+01.10.2025
+
+27.08.2025
+
+01.10.2025
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 1 al. 1, Tableau, "Accord
+d'exécution n° 10
+concernant la
+taxation et le
+changement d’immatriculation des
+véhicules"
+Art. 1 al. 1, Tableau, "Accord
+d'exécution n° 11
+concernant le
+transfert des
+routes cantonales
+et le service hivernal"
+Art. 1 al. 1, Tableau, "Accord
+d'exécution n° 12
+concernant les
+modalités du
+transfert au canton du Jura des
+immeubles du
+canton de Berne"
+Art. 1 al. 1, Tableau, "Accord
+d'exécution n° 13
+concernant les
+objets archéologiques et les monuments historiques"
+Art. 1 al. 1, Tableau, "Accord
+d'exécution n° 14
+concernant le domaine de l’état civil"
+
+introduit
+
+25-043
+
+introduit
+
+25-064
+
+introduit
+
+25-064
+
+introduit
+
+25-064
+
+introduit
+
+25-064
+
+7
+Décision
+
+105.235.1
+
+27.08.2025
+
+Entrée en vigueur
+01.10.2025
+
+27.08.2025
+
+01.10.2025
 
 Elément
 
@@ -296,18 +461,26 @@ Modification
 
 Art. 1 al. 1, Taintroduit
 bleau, "Accord
-d'exécution n° 10
-concernant la
-taxation et le
-changement d’immatriculation des
-véhicules"
+d'exécution n° 15
+concernant la reconnaissance des
+concessions de
+force hydraulique
+et d’eau d’usage
+sises sur le territoire de la commune de Moutier"
+Art. 1 al. 1, Taintroduit
+bleau, "Accord
+d'exécution n° 16
+concernant le
+transfert d’archives"
 
 Référence ROB
-25-043
+25-064
+
+25-064
 
 105.235.1
 
-6
+8
 
 Tableau des modifications par disposition
 Elément
@@ -398,22 +571,108 @@ introduit
 
 25-043
 
-7
-Elément
+9
 
 105.235.1
+
+Elément
+
 Décision
 
-Art. 1 al. 1, Ta28.05.2025
-bleau, "Accord
+Modification
+
+Référence ROB
+
+28.05.2025
+
+Entrée en vigueur
+01.07.2025
+
+Art. 1 al. 1, Tableau, "Accord
 d'exécution n° 10
 concernant la
 taxation et le
 changement d’immatriculation des
 véhicules"
+Art. 1 al. 1, Tableau, "Accord
+d'exécution n° 11
+concernant le
+transfert des
+routes cantonales
+et le service hivernal"
+Art. 1 al. 1, Tableau, "Accord
+d'exécution n° 12
+concernant les
+modalités du
+transfert au canton du Jura des
+immeubles du
+canton de Berne"
+Art. 1 al. 1, Tableau, "Accord
+d'exécution n° 13
+concernant les
+objets archéologiques et les monuments historiques"
+Art. 1 al. 1, Tableau, "Accord
+d'exécution n° 14
+concernant le domaine de l’état civil"
+
+introduit
+
+25-043
+
+27.08.2025
+
+01.10.2025
+
+introduit
+
+25-064
+
+27.08.2025
+
+01.10.2025
+
+introduit
+
+25-064
+
+27.08.2025
+
+01.10.2025
+
+introduit
+
+25-064
+
+27.08.2025
+
+01.10.2025
+
+introduit
+
+25-064
+
+105.235.1
+Elément
+
+10
+Décision
+
+Art. 1 al. 1, Ta27.08.2025
+bleau, "Accord
+d'exécution n° 15
+concernant la reconnaissance des
+concessions de
+force hydraulique
+et d’eau d’usage
+sises sur le territoire de la commune de Moutier"
+Art. 1 al. 1, Ta27.08.2025
+bleau, "Accord
+d'exécution n° 16
+concernant le
+transfert d’archives"
 
 Entrée en vigueur
-01.07.2025
+01.10.2025
 
 Modification
 
@@ -421,4 +680,10 @@ Référence ROB
 
 introduit
 
-25-043
+25-064
+
+01.10.2025
+
+introduit
+
+25-064
