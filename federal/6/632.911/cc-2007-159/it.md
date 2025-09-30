@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20250401-it-xml.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20251001/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20251001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente le aliquote di dazio preferenziali<br>a favore dei Paes
 
 (Ordinanza sulle preferenze tariffali)
 
-del 16 marzo 2007 (Stato 1° aprile 2025)
+del 16 marzo 2007 (Stato 1° ottobre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -158,7 +158,6 @@ Colonna E: Sospensioni delle preferenze tariffali (art. 5 cpv. 4; art. 2 cpv. 1 
 | GY | Guyana |  |  |  |
 | HN | Honduras |  |  |  |
 | HT | Haiti | X |  |  |
-| IN | India |  |  |  |
 | IQ | Iraq |  |  |  |
 | IR | Iran |  |  |  |
 | JM | Giamaica |  |  |  |

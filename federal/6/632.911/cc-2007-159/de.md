@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2007-159-20250401-de-xml.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20251001/de/xml/fedlex-data-admin-ch-eli-cc-2007-159-20251001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Präferenz-Zollansätze <br>zugunsten der Entwicklungsl
 
 (Zollpräferenzenverordnung)
 
-vom 16. März 2007 (Stand am 1. April 2025)
+vom 16. März 2007 (Stand am 1. Oktober 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -170,7 +170,6 @@ Spalte E: Aussetzungen von Zollpräferenzen
 | GY | Guyana |  |  |  |
 | HN | Honduras |  |  |  |
 | HT | Haiti | X |  |  |
-| IN | Indien |  |  |  |
 | IQ | Irak |  |  |  |
 | IR | Iran |  |  |  |
 | JM | Jamaika |  |  |  |
@@ -811,7 +810,7 @@ Tarif-Nrn. 1701.1100/9999 (Rohrzucker oder Rübenzucker und chemisch reine Sacch
 [^10]: SR 0.632.11
 [^11]: SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
 [^12]: SR 946.201
-[^13]: [AS 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 Ziff. III 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 Anhang Ziff. 4 2995 Anhang 4 Ziff. II 9 5751]
+[^13]: [AS 1997 466; 1998 2679; 1999 1694, 3584; 2001 720, 2387, 3380; 2002 740 Ziff. III 2; 2004 1427, 4707; 2005 581, 2291; 2006 797, 867 Anhang Ziff. 4, 2995 Anhang 4 Ziff. II 9, 5751]
 [^14]: Aufgehoben durch Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, mit Wirkung seit 1. Jan. 2012 (AS 2011 3331).
 [^15]: SR 632.10 Anhang
 [^16]: beweglicher Teilbetrag
