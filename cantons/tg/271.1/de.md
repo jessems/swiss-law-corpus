@@ -3,19 +3,15 @@ jurisdiction: "TG"
 number: "271.1"
 title: "Gesetz über die Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/271.1/versions/2091/show_as_json"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/255774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18516"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-271.1
+Gesetz über die Zivil- und Strafrechtspflege (ZSRG)
 
-Gesetz über die Zivil- und Strafrechtspflege
-
-(ZSRG)
-
-vom 17.06.2009 (Stand 01.01.2022)
+vom 17. Juni 2009 (Stand 1. Oktober 2025)
 
 # 1. Allgemeine Bestimmungen
 
@@ -125,11 +121,13 @@ vom 17.06.2009 (Stand 01.01.2022)
 
 ###### § 15 Friedensrichterin oder Friedensrichter
 
-<sup>1</sup> Jeder Bezirk hat eine Friedensrichterin oder einen Friedensrichter. Sie oder er kann in mehreren Bezirken tätig sein und ist administrativ dem Betreibungsamt angegliedert. \*
+<sup>1</sup> Jeder Bezirk hat eine Friedensrichterin oder einen Friedensrichter. Sie oder er kann in mehreren Bezirken tätig sein. \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Das Obergericht regelt die Stellvertretung und die Wählbarkeitsvoraussetzungen. \*
+<sup>3</sup> Das Obergericht regelt die Organisation, die Wählbarkeitsvoraussetzungen und die Stellvertretung. Es bestimmt nach Rücksprache mit den Bezirksgerichtspräsidentinnen oder Bezirksgerichtspräsidenten das Pensum der Friedensrichterinnen und Friedensrichter. \*
+
+<sup>3bis</sup> Bei längerer Abwesenheit einer Friedensrichterin oder eines Friedensrichters gilt § 22a ZSRG analog, wenn eine Stellvertretung durch eine gewählte Friedensrichterin oder einen gewählten Friedensrichter nicht möglich ist. \*
 
 <sup>4</sup> Ein Mitglied oder Ersatzmitglied eines Bezirksgerichtes oder des Obergerichtes kann nicht Friedensrichterin oder Friedensrichter sein.
 
@@ -191,16 +189,26 @@ vom 17.06.2009 (Stand 01.01.2022)
 
 <sup>4</sup> Für die Dreierbesetzung bilden die Bezirksgerichte Abteilungen mit einer Berufsrichterin oder einem Berufsrichter als Vorsitzenden sowie je zwei nebenamtlichen Mitgliedern.
 
-###### § 22 Ersatzlösungen \*
+###### § 22 Vorgehen bei Beschlussunfähigkeit wegen Ausstands \*
 
-<sup>1</sup> Muss die Gesamtheit oder müssen so viele Mitglieder eines Bezirksgerichtes den Ausstand wahren, dass eine genügende Besetzung auch unter Zuzug der Ersatzmitglieder nicht möglich ist, bezeichnet das Obergericht ein anderes Bezirksgericht als Ersatzgericht. \*
+<sup>1</sup> Tritt die Gesamtheit oder treten so viele Mitglieder eines Bezirksgerichtes in den Ausstand oder wird der Ausstand der Gesamtheit oder von so vielen Mitgliedern eines Bezirksgerichtes verlangt, dass eine genügende Besetzung auch unter Zuzug der Ersatzmitglieder nicht möglich ist, entscheidet darüber ein anderes, vom Obergericht bestimmtes Bezirksgericht. \*
 
-<sup>2</sup> Ist bei einem Bezirksgericht ein ordentlicher Betrieb wegen längerer Abwesenheit von Berufsrichterinnen oder Berufsrichtern infolge Schwangerschaft und Mutterschaft, Erfüllung gesetzlicher Pflichten, Krankheit, Unfall oder wegen Überbelastung mit ausserordentlich aufwendigen Verfahren nicht mehr gewährleistet, kann das Obergericht: \*
+<sup>2</sup> Der Entscheid jenes Bezirksgerichtes ist mit Beschwerde nach Art. 319 ff. ZPO beim Obergericht anfechtbar. \*
 
-- 1. die Pensen der Mitglieder und Mitarbeiterinnen oder Mitarbeiter des Bezirksgerichtes erhöhen und die befristete Anstellung ausserordentlicher Gerichtsschreiberinnen oder Gerichtsschreiber bewilligen
-- 2. für einzelne Fälle ein anderes Bezirksgericht als Ersatzgericht bezeichnen.
+<sup>3</sup> Bei Bejahung des Ausstands wird das vom Obergericht bestimmte Bezirksgericht als Ersatzgericht eingesetzt. \*
 
-<sup>3</sup> Unter den Voraussetzungen von Abs. 2 kann der Grosse Rat auf Antrag des Obergerichtes für maximal zwei Jahre eine ausserordentliche Berufsrichterin oder einen ausserordentlichen Berufsrichter wählen. \*
+<sup>4</sup> Das Obergericht regelt die Einzelheiten in der Verordnung. \*
+
+###### § 22a \* Massnahmen, wenn ein ordentlicher Betrieb nicht mehr möglich ist
+
+<sup>1</sup> Ist bei einem Bezirksgericht ein ordentlicher Betrieb wegen längerer Abwesenheit von Berufsrichterinnen oder Berufsrichtern infolge Schwangerschaft und Mutterschaft, Erfüllung gesetzlicher Pflichten, Krankheit, Unfall oder wegen Überbelastung mit ausserordentlich aufwendigen Verfahren nicht mehr gewährleistet, kann das Obergericht
+
+- 1. die Pensen der Mitglieder und Mitarbeiterinnen oder Mitarbeiter des Bezirksgerichtes erhöhen und die befristete Anstellung ausserordentlicher Gerichtsschreiberinnen oder Gerichtsschreiber bewilligen oder
+- 2. für einzelne Fälle im Einverständnis mit den Parteien ein anderes Bezirksgericht als Ersatzgericht bezeichnen.
+
+<sup>2</sup> Unter den Voraussetzungen von Abs. 1 kann der Grosse Rat auf Antrag des Obergerichtes für maximal zwei Jahre eine ausserordentliche Berufsrichterin oder einen ausserordentlichen Berufsrichter wählen.
+
+<sup>3</sup> Die ausserordentliche Berufsrichterin oder der ausserordentliche Berufsrichter darf ausserhalb des Bezirks eine berufsmässige Tätigkeit als Anwältin oder Anwalt ausüben. Sie oder er darf weder beim Obergericht noch beim Zwangsmassnahmengericht angestellt sein oder einer Schlichtungsbehörde im gleichen Bezirk angehören.
 
 ## 2.3. Zwangsmassnahmengericht
 
@@ -208,7 +216,7 @@ vom 17.06.2009 (Stand 01.01.2022)
 
 <sup>1</sup> Das Zwangsmassnahmengericht besteht aus einer Berufsrichterin als Präsidentin oder einem Berufsrichter als Präsident sowie zwei bis drei nebenamtlichen Mitgliedern, die als Einzelrichterin oder Einzelrichter tätig sind.
 
-<sup>2</sup> Müssen alle Mitglieder des Gerichtes den Ausstand wahren, bezeichnet das Obergericht das Präsidium eines unbeteiligten Bezirksgerichtes als ausserordentliche Stellvertretung.
+<sup>2</sup> Treten alle Mitglieder des Gerichtes in den Ausstand oder wird ein Ausstand aller Mitglieder verlangt, entscheidet darüber ein vom Obergericht bestimmtes Bezirksgericht. Dieser Entscheid ist mit Beschwerde nach Art. 319 ff. ZPO beim Obergericht anfechtbar. Bei Bejahung des Ausstands wird das vom Obergericht bestimmte Bezirksgerichtspräsidium als Ersatzgericht eingesetzt. \*
 
 ###### § 24 Geschäftsordnung
 
@@ -218,13 +226,13 @@ vom 17.06.2009 (Stand 01.01.2022)
 
 ###### § 25 Zusammensetzung, Ersatzgericht \*
 
-<sup>1</sup> Das Obergericht besteht aus einer Berufsrichterin als Präsidentin oder einem Berufsrichter als Präsidenten, einer Berufsrichterin als Vizepräsidentin oder einem Berufsrichter als Vizepräsidenten und drei bis sechs Berufsrichterinnen oder Berufsrichtern sowie drei bis sechs Ersatzmitgliedern. \*
+<sup>1</sup> Das Obergericht besteht aus fünf bis acht Berufsrichterinnen oder Berufsrichtern sowie drei bis sechs Ersatzmitgliedern. Das Präsidium und das doppelte Vizepräsidium werden durch Berufsrichterinnen oder Berufsrichter besetzt. \*
 
-<sup>1<sup>bis</sup></sup> Der Grosse Rat wählt die Obergerichtspräsidentin oder den Obergerichtspräsidenten aus der Mitte der Oberrichterinnen und Oberrichter für längstens zwei Amtsperioden. Erfolgt die Wahl während der laufenden Amtsperiode, sind zwei Wiederwahlen zulässig. Eine bisherige Präsidentin oder ein bisheriger Präsident ist nach einem Unterbruch wieder wählbar. \*
+<sup>1bis</sup> Der Grosse Rat wählt die Obergerichtspräsidentin oder den Obergerichtspräsidenten aus der Mitte der Oberrichterinnen und Oberrichter für längstens zwei Amtsperioden. Erfolgt die Wahl während der laufenden Amtsperiode, sind zwei Wiederwahlen zulässig. Eine bisherige Präsidentin oder ein bisheriger Präsident ist nach einem Unterbruch wieder wählbar. \*
 
 <sup>2</sup> Müssen so viele Mitglieder oder Ersatzmitglieder den Ausstand wahren, dass eine genügende Besetzung des Gerichtes nicht mehr möglich ist, werden unbeteiligte Berufsrichterinnen oder Berufsrichter der Bezirksgerichte zugezogen. \*
 
-<sup>3</sup> Das Obergericht regelt in einer Geschäftsordnung die Aufgabenverteilung und die interne Organisation.
+<sup>3</sup> Das Obergericht regelt in einer Geschäftsordnung die Aufgabenverteilung und die interne Organisation. Es kann einzelne Befugnisse, die nach diesem Gesetz der oder dem Vorsitzenden zufallen, einer Instruktionsrichterin oder einem Instruktionsrichter übertragen. \*
 
 ###### § 26 Zuständigkeit
 
@@ -234,7 +242,7 @@ vom 17.06.2009 (Stand 01.01.2022)
 
 <sup>3</sup> Das Obergericht behandelt die Verfahren, in denen das Bundesrecht eine einzige kantonale Instanz vorschreibt. In diesen Fällen erlässt das Obergerichtspräsidium vorsorgliche Massnahmen und urteilt als Einzelrichterin oder Einzelrichter in Streitigkeiten bis zu einem Streitwert von Fr. 30'000.
 
-<sup>3<sup>bis</sup></sup> Das Obergericht ist Zentralbehörde für die Rechtshilfe in Zivil- und Handelssachen. Zuständig ist das Obergerichtspräsidium. \*
+<sup>3bis</sup> Das Obergericht ist Zentralbehörde für die Rechtshilfe in Zivil- und Handelssachen. Zuständig ist das Obergerichtspräsidium. \*
 
 <sup>4</sup> Das Obergerichtspräsidium entscheidet in den Fällen von Art. 356 Abs. 2 ZPO.
 
@@ -250,7 +258,9 @@ vom 17.06.2009 (Stand 01.01.2022)
 
 ###### § 28 Kompetenzen
 
-<sup>1</sup> Die Generalstaatsanwältin oder der Generalstaatsanwalt, die Oberstaatsanwältinnen oder Oberstaatsanwälte, die Staatsanwältinnen oder Staatsanwälte, die Jugendanwältinnen oder Jugendanwälte haben in ihrem Zuständigkeitsbereich alle gesetzlichen Rechte und Pflichten, einschliesslich zur Sistierung oder Einstellung von Verfahren. Sie erlassen die Strafbefehle auch in Übertretungsstrafsachen. Sie sind berechtigt, im ganzen Kanton Amtshandlungen vorzunehmen.
+<sup>1</sup> Die Generalstaatsanwältin oder der Generalstaatsanwalt, die Oberstaatsanwältinnen oder Oberstaatsanwälte, die Leitende Jugendanwältin oder der Leitende Jugendanwalt, die Staatsanwältinnen oder Staatsanwälte, die Jugendanwältinnen oder Jugendanwälte, die Assistenzstaatsanwältinnen oder Assistenzstaatsanwälte haben in ihren Zuständigkeitsbereichen alle gesetzlichen Rechte und Pflichten, einschliesslich Sistierung oder Einstellung von Verfahren. Sie können Strafbefehle auch in Übertretungsstrafsachen erlassen. Sie sind berechtigt, im ganzen Kanton Amtshandlungen vorzunehmen. \*
+
+<sup>1bis</sup> Bei Übertretungsstrafsachen können unter der Leitung einer Staatsanwältin oder eines Staatsanwaltes auch Untersuchungsbeauftragte Strafverfahren führen und zum Abschluss bringen. \*
 
 <sup>2</sup> Die Generalstaatsanwaltschaft regelt die Vertretung, die Berechtigung zur Anklageerhebung und Anklagevertretung sowie die Zuständigkeit, Rechtsmittel einzureichen oder zurückzuziehen.
 
@@ -395,7 +405,7 @@ vom 17.06.2009 (Stand 01.01.2022)
 
 <sup>2</sup> Die Verwertung oder Vernichtung eingezogener Gegenstände erfolgt unter der Verantwortung der zuständigen Staatsanwaltschaft.
 
-###### § 47 \* …
+###### § 47 \*…
 
 ###### § 48 Schutz des Berufsgeheimnisses
 
@@ -427,7 +437,7 @@ vom 17.06.2009 (Stand 01.01.2022)
 
 # 6. Opferhilfe
 
-###### § 52 \* …
+###### § 52 \*…
 
 ###### § 53 Richterliche Zuständigkeit
 
@@ -461,9 +471,9 @@ vom 17.06.2009 (Stand 01.01.2022)
 
 ###### § 57 Betreibungsamt
 
-<sup>1</sup> Jeder Bezirk hat ein Betreibungsamt. Die Betreibungsämter können Aussenstellen führen. \*
+<sup>1</sup> Jeder Bezirk hat ein Betreibungsamt. \*
 
-<sup>2</sup> Der Regierungsrat regelt nach Anhörung des Obergerichtes die fachlichen Voraussetzungen für die Führung eines Betreibungsamtes und bestimmt die Aussenstellen sowie deren Kompetenzen. \*
+<sup>2</sup> Der Regierungsrat regelt nach Anhörung des Obergerichtes die fachlichen Voraussetzungen für die Führung eines Betreibungsamtes. \*
 
 <sup>3</sup> Das Obergericht regelt die Stellvertretung. \*
 
@@ -491,39 +501,15 @@ vom 17.06.2009 (Stand 01.01.2022)
 
 # 9. Übergangs- und Schlussbestimmungen
 
-###### § 62 Neue Zuständigkeiten bei Strafuntersuchungen
-
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bei den Bezirksämtern, dem Kantonalen Untersuchungsrichteramt und der Jugendanwaltschaft oder der Staatsanwaltschaft hängigen Verfahren werden von den nach diesem Gesetz zuständigen Behörden übernommen. Die Generalstaatsanwaltschaft regelt die Einzelheiten.
-
-<sup>2–4</sup> … \*
+###### § 62 \*…
 
 ###### § 62a \* Neue Zuständigkeiten im Bereich Opferhilfe
 
 <sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bei den Strafgerichten, der Staatsanwaltschaft oder der Jugendanwaltschaft hängigen Opferhilfeverfahren werden von den bisher zuständigen Behörden bis zum rechtskräftigen Abschluss erledigt.
 
-###### § 63 Neue Zuständigkeiten bei Gerichtsverfahren
+###### § 63–68 \*…
 
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Gerichtsverfahren werden von jenen örtlich und sachlich zuständigen neuen Behörden zum Abschluss gebracht, die in diesem Gesetz vorgesehen sind. Diese sind auch für sämtliche nachträglichen Entscheide zuständig.
-
-###### § 64 Nachträgliche Entscheide altrechtlicher Urteile
-
-<sup>1</sup> Für nachträgliche Entscheide bei Urteilen des Kriminalgerichtes und der Kriminalkammer ist das Obergericht zuständig.
-
-###### § 65–66 \* …
-
-###### § 67 ...[^13]
-
-###### § 68 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^14].
-
-keine Angabe
-
-# Anhänge
-
-- [Anhang 1: Friedensrichter- und Betreibungskreise](#)
-
-# Änderungstabelle - Nach Paragraph
+Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
@@ -540,8 +526,11 @@ keine Angabe
 | § 9 Abs. 1, 6. | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
 | § 9 Abs. 1, 7. | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
 | § 15 Abs. 1 | 22.04.2015 | 01.06.2016 | geändert | ABl. 18/2015 |
+| § 15 Abs. 1 | 02.04.2025 | 01.10.2025 | geändert | ABl. 15/2025 |
 | § 15 Abs. 2 | 22.04.2015 | 01.06.2016 | aufgehoben | ABl. 18/2015 |
 | § 15 Abs. 3 | 22.04.2015 | 01.06.2016 | geändert | ABl. 18/2015 |
+| § 15 Abs. 3 | 02.04.2025 | 01.10.2025 | geändert | ABl. 15/2025 |
+| § 15 Abs. 3<sup>bis</sup> | 02.04.2025 | 01.10.2025 | eingefügt | ABl. 15/2025 |
 | § 17 | 24.03.2021 | 01.01.2022 | Titel geändert | ABl. 13/2021 |
 | § 17 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 17 Abs. 4 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
@@ -550,17 +539,30 @@ keine Angabe
 | § 20 Abs. 4 | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
 | § 20 Abs. 5 | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
 | § 22 | 24.03.2021 | 01.01.2022 | Titel geändert | ABl. 13/2021 |
+| § 22 | 02.04.2025 | 01.10.2025 | Titel geändert | ABl. 15/2025 |
 | § 22 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
+| § 22 Abs. 1 | 02.04.2025 | 01.10.2025 | geändert | ABl. 15/2025 |
 | § 22 Abs. 2 | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
+| § 22 Abs. 2 | 02.04.2025 | 01.10.2025 | geändert | ABl. 15/2025 |
+| § 22 Abs. 2, 1. | 02.04.2025 | 01.10.2025 | aufgehoben | ABl. 15/2025 |
+| § 22 Abs. 2, 2. | 02.04.2025 | 01.10.2025 | aufgehoben | ABl. 15/2025 |
 | § 22 Abs. 3 | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
+| § 22 Abs. 3 | 02.04.2025 | 01.10.2025 | geändert | ABl. 15/2025 |
+| § 22 Abs. 4 | 02.04.2025 | 01.10.2025 | eingefügt | ABl. 15/2025 |
+| § 22a | 02.04.2025 | 01.10.2025 | eingefügt | ABl. 15/2025 |
+| § 23 Abs. 2 | 02.04.2025 | 01.10.2025 | geändert | ABl. 15/2025 |
 | § 25 | 24.03.2021 | 01.01.2022 | Titel geändert | ABl. 13/2021 |
 | § 25 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
+| § 25 Abs. 1 | 02.04.2025 | 01.10.2025 | geändert | ABl. 15/2025 |
 | § 25 Abs. 1<sup>bis</sup> | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
 | § 25 Abs. 2 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
+| § 25 Abs. 3 | 02.04.2025 | 01.10.2025 | geändert | ABl. 15/2025 |
 | § 26 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 26 Abs. 2 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 26 Abs. 3<sup>bis</sup> | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
 | § 26 Abs. 5 | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
+| § 28 Abs. 1 | 02.04.2025 | 01.10.2025 | geändert | ABl. 15/2025 |
+| § 28 Abs. 1<sup>bis</sup> | 02.04.2025 | 01.10.2025 | eingefügt | ABl. 15/2025 |
 | § 28 Abs. 3 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 28 Abs. 4 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 29 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
@@ -595,18 +597,25 @@ keine Angabe
 | § 54 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 54 Abs. 2 | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
 | § 57 Abs. 1 | 22.04.2015 | 01.06.2016 | geändert | ABl. 18/2015 |
+| § 57 Abs. 1 | 02.04.2025 | 01.10.2025 | geändert | ABl. 15/2025 |
 | § 57 Abs. 2 | 22.04.2015 | 01.06.2016 | geändert | ABl. 18/2015 |
+| § 57 Abs. 2 | 02.04.2025 | 01.10.2025 | geändert | ABl. 15/2025 |
 | § 57 Abs. 3 | 22.04.2015 | 01.06.2016 | eingefügt | ABl. 18/2015 |
 | § 58 | 24.03.2021 | 01.01.2022 | Titel geändert | ABl. 13/2021 |
 | § 58 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 59a | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
 | § 60 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
+| § 62 | 02.04.2025 | 01.10.2025 | aufgehoben | ABl. 15/2025 |
 | § 62 Abs. 2 | 24.03.2021 | 01.01.2022 | aufgehoben | ABl. 13/2021 |
 | § 62 Abs. 3 | 24.03.2021 | 01.01.2022 | aufgehoben | ABl. 13/2021 |
 | § 62 Abs. 4 | 24.03.2021 | 01.01.2022 | aufgehoben | ABl. 13/2021 |
 | § 62a | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
+| § 63 | 02.04.2025 | 01.10.2025 | aufgehoben | ABl. 15/2025 |
+| § 64 | 02.04.2025 | 01.10.2025 | aufgehoben | ABl. 15/2025 |
 | § 65 | 24.03.2021 | 01.01.2022 | aufgehoben | ABl. 13/2021 |
 | § 66 | 24.03.2021 | 01.01.2022 | aufgehoben | ABl. 13/2021 |
+| § 67 | 02.04.2025 | 01.10.2025 | aufgehoben | ABl. 15/2025 |
+| § 68 | 02.04.2025 | 01.10.2025 | aufgehoben | ABl. 15/2025 |
 | Anhang 1 | 22.04.2015 | 01.06.2016 | aufgehoben | ABl. 18/2015 |
 
 [^1]: SR 272
@@ -621,5 +630,3 @@ keine Angabe
 [^10]: SR 314.1
 [^11]: SR 312.5
 [^12]: SR 281.1
-[^13]: Aufhebung bisherigen Rechtes, ABl. 2009, Seite 1598.
-[^14]: In Kraft gesetzt auf den 1. Januar 2011.
