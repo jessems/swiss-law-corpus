@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "174.1"
 title: "Loi concernant les marchés publics"
 lang: "fr"
-version: "2024-05-01"
-source: "https://www.lexfind.ch/tolv/239346/fr"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/255823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9058"
 format: "pdf"
 ---
@@ -94,7 +94,7 @@ soumis aux
 accords
 internationaux
 
-Art. 7 Outre l’exception prévue à l’article 46, alinéa 4, AIMP 1) pour des
+Art. 7 Outre l’exception prévue à l’article 46, alinéa 4, AIMP1) pour des
 prestations largement standardisées, l’adjudicateur peut, en cas de motifs
 dûment justifiés, réduire le délai minimal de remise des offres prévu par ledit
 article jusqu’à 10 jours.
@@ -168,8 +168,30 @@ l’égalité salariale
 entre femmes et
 hommes
 
-Art. 1112)
+Art. 1111) 1 Les soumissionnaires doivent respecter l’égalité salariale entre
+femmes et hommes et en apporter la preuve.
+2 Lorsque la valeur du marché dépasse 100 000 francs, l’adjudicateur invite
 
+tout soumissionnaire ayant des chances objectives d’obtenir l’adjudication du
+marché et employant au moins 20 travailleurs, les apprentis n’étant pas
+comptabilisés dans cet effectif, à fournir une analyse vérifiée de l’égalité des
+salaires effectuée en application des articles 13a et suivants de la loi fédérale
+du 24 mars 1995 sur l’égalité entre femmes et hommes5), 5d ou 5f de la loi du
+17 mai 2020 portant introduction à la loi fédérale sur l’égalité entre femmes et
+hommes6).
+
+3
+
+174.1
+
+3 Si le soumissionnaire ayant des chances objectives d’obtenir l’adjudication
+
+du marché, respectivement l’adjudicataire, ne produit pas l’analyse vérifiée des
+salaires prescrite à l’alinéa 2, l’adjudicateur lui fixe un délai raisonnable pour
+s’exécuter.
+4 Si la situation n’est pas corrigée dans le délai imparti, l’adjudicateur exclut le
+
+soumissionnaire du marché ou révoque l’adjudication.
 Travailleurs
 temporaires
 
@@ -184,10 +206,6 @@ Art. 13 Afin d’assurer le respect des dispositions relatives à la protection 
 travailleurs, des conditions de travail, de l’égalité salariale entre femmes et
 hommes ainsi que du droit de l’environnement, l’adjudicateur inclut des peines
 conventionnelles dans le contrat qu’il conclut avec l’adjudicataire.
-
-3
-
-174.1
 
 Qualification des
 soumissionnaires
@@ -217,6 +235,11 @@ touchés par notification individuelle, en respectant les exigences de l’artic
 
 l’article 21, alinéa 2, AIMP1), de même que toute décision dont le destinataire
 n’est pas immédiatement identifiable sont notifiés par publication.
+
+4
+
+174.1
+
 Publications
 
 Art. 17 1 Dans les procédures ouvertes ou sélectives, les différents actes
@@ -237,11 +260,6 @@ et contenant les indications prévues par l’article 48, alinéa 6, AIMP1).
 4 Lorsque le délai de publication n’est pas réglé par l’AIMP 1), il est en principe
 
 de 30 jours.
-
-4
-
-174.1
-
 SECTION 5 : Surveillance
 Surveillance des
 adjudicateurs
@@ -271,6 +289,11 @@ l’environnement.
 4 En outre, l’adjudicateur prononce les sanctions et procède aux annonces
 
 prévues à l’article 45 AIMP1).
+
+5
+
+174.1
+
 Marchés
 subventionnés
 
@@ -289,11 +312,6 @@ indépendamment de la valeur du marché.
 
 Pour le surplus, la procédure est régie par le Code de procédure
 administrative7).
-
-5
-
-174.1
-
 Conclusion du
 contrat
 
@@ -323,6 +341,10 @@ des concours portant sur les études et la réalisation ainsi que des mandats
 d’étude parallèles;
 g) l’établissement de la statistique prévue à l’article 50 AIMP1).
 
+6
+
+174.1
+
 Modification du
 droit en vigueur
 
@@ -339,10 +361,6 @@ Art. 26 La loi du 21 octobre 1998 concernant les marchés publics est abrogée.
 Référendum
 
 Art. 27 La présente loi est soumise au référendum facultatif.
-
-6
-
-174.1
 
 Entrée en
 vigueur
@@ -368,8 +386,8 @@ RSJU 174.01
 9) L'article 5, alinéa 3, a été annulé par l'arrêt du 14 décembre 2023 de la Cour
 constitutionnelle
 10) Texte inséré dans ladite loi
-11) 1er mai 2024
-12) Cette disposition entrera en vigueur le 1er octobre 2025
+11) Toutes les dispositions : 1er mai 2024
+sauf art. 11 : 1er octobre 2025
 2)
 
 7
