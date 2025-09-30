@@ -4,16 +4,16 @@ sr: "0.443.917.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/689"
 title: "Abkommen vom 17. Mai 2008 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Gemeinschaft Belgiens auf dem Gebiet des Films (Koproduktionsabkommen zwischen der Schweiz und der Französischen Gemeinschaft Belgiens) (mit Anhängen)"
 lang: "de"
-version: "2008-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/689/20080517/de/xml/fedlex-data-admin-ch-eli-cc-2008-689-20080517-de-xml-2.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/689/20251001/de/xml/fedlex-data-admin-ch-eli-cc-2008-689-20251001-de-xml.xml"
 format: "akn"
 ---
 
 0.443.917.21
 
-AS **2008** 4901
+<sup></sup>AS **2008** 4901
 
-Übersetzung*[^1]*
+Übersetzung
 
 Abkommen <br>zwischen dem Schweizerischen Bundesrat und <br>der Regierung der Französischen Gemeinschaft Belgiens auf dem Gebiet des Films
 
@@ -23,7 +23,7 @@ Abgeschlossen am 17. Mai 2008
 
 Provisorisch angewendet ab 17. Mai 2008
 
-(Stand am 17. Mai 2008)
+(Stand am 1. Oktober 2025)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Französischen Gemeinschaft Belgiens
 
@@ -41,9 +41,9 @@ in Erwägung der ausschliesslichen Kompetenz der Gemeinschaften im Bereich Film 
 
 # I. Begriffsbestimmung
 
-###### Art. 1
+###### Art. 1[^1]
 
-Der Begriff «Film» bezeichnet im Sinne dieses Abkommens Filme jeglicher Länge auf jeglichen Trägern und jeglicher Sparten (Spiel-, Animations- und Dokumentarfilme), die den Rechts- und Verwaltungsvorschriften beider Vertragsparteien entsprechen und deren Erstaufführung im Kino stattfindet.
+Der Begriff «Film» bezeichnet im Sinne dieses Abkommens Filme jeglicher Länge auf jeglichen Trägern und jeglicher Sparten (Spiel-, Animations- und Dokumentarfilme) unabhängig von ihrer Verwertungsart, die den Rechts- und Verwaltungsvorschriften beider Vertragsparteien entsprechen.
 
 # II. Koproduktionen
 
@@ -112,15 +112,17 @@ Die Beteiligung des Koproduktionsunternehmens mit Minderheitsbeteiligung umfasst
 
 <sup>(3)</sup> Die Koproduktion von Kurzfilmen kann von den zuständigen Behörden der beiden Vertragsparteien ausschliesslich nach Prüfung der einzelnen Projekte genehmigt werden.
 
-###### Art. 7 Rechte an den Filmen
+###### Art. 7 Rechte an den Filmen und Archivierung[^2]
 
 <sup>(1)</sup> Jedes Koproduktionsunternehmen ist Mitinhaber der materiellen und immateriellen Elemente des Films.
 
 <sup>(2)</sup> Das Material wird im gemeinsamen Namen der Koproduktionsunternehmen in einem gemeinsam bestimmten Labor hinterlegt.
 
-###### Art. 8 Verkehr von Personen und Gütern
+<sup>(3)</sup> Die nationale Gesetzgebung betreffend Urheberrecht beider Parteien bleibt vorbehalten.[^3]
 
-Unter Vorbehalt der geltenden Rechts- und Verwaltungsvorschriften werden alle Erleichterungen gewährt für den Verkehr und den Aufenthalt des an der Produktion dieser Filme beteiligten künstlerischen und technischen Personals sowie für die Ein- oder Ausfuhr des für die Herstellung und Auswertung der koproduzierten Filme notwendigen Materials (Filmmaterial, technisches Material, Kostüme, Dekorteile, Werbematerial usw.) in jede und aus jeder Vertragspartei.
+<sup>(4)</sup> Die Vertragsparteien verpflichten sich, alle Anstrengungen zu unternehmen, um sicherzustellen, dass die nach diesem Übereinkommen anerkannten Werke in den nationalen Archiven beider Vertragsparteien hinterlegt werden.[^4]
+
+###### Art. 8[^5]
 
 ###### Art. 9 Gleichgewicht zwischen den Koproduktionen
 
@@ -159,7 +161,7 @@ Die Analyse des allgemeinen Gleichgewichts erfolgt insbesondere:
 
 ###### Art. 13
 
-<sup>(1)</sup> Die zuständigen Behörden der Vertragsparteien anerkennen die Notwendigkeit, die kulturelle Vielfalt zu fördern, indem sie die gegenseitige Anerkennung ihres Filmschaffens erleichtern, insbesondere durch Programme für die Ausbildung im Umgang mit Bildmedien oder durch die Teilnahme an Filmfestivals.
+<sup>(1)</sup> Die zuständigen Behörden der Vertragsparteien anerkennen die Notwendigkeit, die kulturelle Vielfalt zu fördern, indem sie die gegenseitige Anerkennung ihres Filmschaffens erleichtern, insbesondere durch die Teilnahme an Filmfestivals.[^6]
 
 <sup>(2)</sup> Sie prüfen geeignete Mittel zur Unterstützung des gegenseitigen Verleihs und der gegenseitigen Förderung der Filme jeder Vertragspartei.
 
@@ -229,6 +231,7 @@ Bundesförderung:
 
 - – Selektive Filmförderung
 - – Erfolgsabhängige Filmförderung
+- – Filmstandortförderung Schweiz (FiSS).
 
 Regionale und lokale Förderung
 
@@ -285,4 +288,9 @@ Akontozahlung garantiertes Minimum Ausland
 
 Investitionen und Beteiligungen von Produzenten
 
-[^1]: Übersetzung des französischen Originaltexts.
+[^1]: Fassung gemäss Prot. vom 24. April 2019, in Kraft seit 1. Okt. 2025 (AS 2025 561).
+[^2]: Fassung gemäss Prot. vom 24. April 2019, in Kraft seit 1. Okt. 2025 (AS 2025 561).
+[^3]: Eingefügt durch Prot. vom 24. April 2019, in Kraft seit 1. Okt. 2025 (AS 2025 561).
+[^4]: Eingefügt durch Prot. vom 24. April 2019, in Kraft seit 1. Okt. 2025 (AS 2025 561).
+[^5]: Aufgehoben durch Prot. vom 24. April 2019, mit Wirkung seit 1. Okt. 2025 (AS 2025 561).
+[^6]: Fassung gemäss Prot. vom 24. April 2019, in Kraft seit 1. Okt. 2025 (AS 2025 561).

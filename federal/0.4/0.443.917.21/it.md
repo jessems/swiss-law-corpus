@@ -4,8 +4,8 @@ sr: "0.443.917.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/689"
 title: "Accordo del 17 maggio 2008 tra il Consiglio federale svizzero e il Governo della Comunità francese del Belgio nel settore cinematografico (Accordo di coproduzione tra la Svizzera e la Comunità francese del Belgio) (con allegati)"
 lang: "it"
-version: "2008-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/689/20080517/it/xml/fedlex-data-admin-ch-eli-cc-2008-689-20080517-it-xml-2.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/689/20251001/it/xml/fedlex-data-admin-ch-eli-cc-2008-689-20251001-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 RU **2008** 4901
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo <br>tra il Consiglio federale svizzero e <br>il Governo della Comunità francese del Belgio <br>nel settore cinematografico
 
@@ -21,7 +21,7 @@ Accordo <br>tra il Consiglio federale svizzero e <br>il Governo della Comunità 
 
 Concluso il 17 maggio 2008<br>Applicato provvisoriamente dal 17 maggio 2008
 
-(Stato 17 maggio 2008)
+(Stato 1° ottobre 2025)
 
 Il Consiglio federale svizzero<br>e<br>il Governo della Comunità francese del Belgio,
 
@@ -39,9 +39,9 @@ hanno convenuto quanto segue:
 
 # I. Definizione
 
-###### Art. 1
+###### Art. 1[^1]
 
-Ai fini del presente accordo il termine «opera cinematografica» designa opere cinematografiche di qualsiasi durata, su qualsiasi supporto e di qualsiasi genere (fiction, animazione, documentari) conformi alle disposizioni legislative e regolamentari di ciascuna delle due Parti la cui prima diffusione avviene nelle sale cinematografiche.
+Ai fini del presente accordo il termine «opera cinematografica» designa opere cinematografiche di qualsiasi durata, su qualsiasi supporto, di qualsiasi genere (fiction, animazione, documentari), a prescindere dal tipo di sfruttamento, conformi alle disposizioni legislative e regolamentari di ciascuna delle due Parti.
 
 # II. Coproduzioni
 
@@ -110,15 +110,17 @@ La partecipazione della società di coproduzione minoritaria deve comportare al 
 
 <sup>(3)</sup> La coproduzione di cortometraggi può essere autorizzata dalle autorità delle due Parti soltanto dopo che sono stati esaminati i singoli progetti di dette opere.
 
-###### Art. 7 Diritti sull’opera cinematografica
+###### Art. 7 Diritti sull’opera cinematografica e archiviazione[^2]
 
 <sup>(1)</sup> Ogni società di coproduzione è codetentrice degli elementi materiali e immateriali dell’opera cinematografica.
 
 <sup>(2)</sup> Il materiale è depositato a nome di tutte le società di coproduzione in un laboratorio scelto di comune accordo.
 
-###### Art. 8 Circolazione delle opere e delle persone
+<sup>(3)</sup> È fatta salva la legislazione nazionale delle due Parti in materia di diritto d’autore.[^3]
 
-Fatte salve le disposizioni legislative e regolamentari vigenti, sono accordate tutte le agevolazioni necessarie per la circolazione e il soggiorno del personale artistico e tecnico che collabora alla produzione dei film nonché per l’importazione e l’esportazione nel territorio di entrambe le Parti del materiale necessario alla realizzazione e allo sfruttamento commerciale delle coproduzioni cinematografiche (pellicola, materiale tecnico, costumi, decorazioni, materiale pubblicitario ecc.).
+<sup>(4)</sup> Le Parti s’impegnano a intraprendere tutti gli sforzi necessari affinché le opere cinematografiche riconosciute in applicazione del presente accordo siano depositate negli archivi nazionali delle due Parti.[^4]
+
+###### Art. 8[^5]
 
 ###### Art. 9 Equilibrio tra le coproduzioni
 
@@ -157,7 +159,7 @@ L’analisi dell’equilibrio generale è effettuata in particolare:
 
 ###### Art. 13
 
-<sup>(1)</sup> Le autorità competenti delle due Parti riconoscono la necessità di promuovere la diversità culturale agevolando il reciproco riconoscimento delle rispettive cinematografie, in particolare mediante programmi d’educazione all’immagine o la partecipazione a festival cinematografici.
+<sup>(1)</sup> Le autorità competenti delle due Parti riconoscono la necessità di promuovere la diversità culturale agevolando il reciproco riconoscimento delle rispettive cinematografie, in particolare mediante la partecipazione a festival cinematografici.[^6]
 
 <sup>(2)</sup> Esse valutano i mezzi in grado di favorire la distribuzione e la promozione reciproche delle opere cinematografiche di ciascuna delle due Parti.
 
@@ -219,7 +221,7 @@ Allegato 2
 
 # Tabella riassuntiva degli aiuti, dei finanziamenti e degli investimenti in Svizzera
 
-## Titolo dell’opera (preventivo della parte svizzera)
+Titolo dell’opera (preventivo della parte svizzera)
 
 Aiuti:
 
@@ -227,6 +229,7 @@ Aiuti della Confederazione:
 
 - – Aiuto selettivo
 - – Aiuto legato al successo
+- – Aiuto legato alla sede di produzione (PICS)
 
 Aiuti regionali e locali
 
@@ -251,7 +254,7 @@ Allegato 3
 
 # Tabella riassuntiva degli aiuti, dei finanziamenti e degli investimenti nella Comunità francese del Belgio
 
-## Titolo dell’opera (preventivo della parte belga)
+Titolo dell’opera (preventivo della parte belga)
 
 Aiuti:
 
@@ -283,4 +286,9 @@ Su garanzia di un minimo all’estero
 
 Investimenti e partecipazioni delle società di produzione
 
-[^1]: Dal testo originale francese.
+[^1]: Nuovo testo giusta il Prot. del 24 apr. 2019, in vigore dal 1° ott. 2025 (RU 2025 561).
+[^2]: Nuovo testo giusta il Prot. del 24 apr. 2019, in vigore dal 1° ott. 2025 (RU 2025 561).
+[^3]: Introdotto dal Prot. del 24 apr. 2019, in vigore dal 1° ott. 2025 (RU 2025 561).
+[^4]: Introdotto dal Prot. del 24 apr. 2019, in vigore dal 1° ott. 2025 (RU 2025 561).
+[^5]: Abrogato dal Prot. del 24 apr. 2019, con effetto dal 1° ott. 2025 (RU 2025 561).
+[^6]: Nuovo testo giusta il Prot. del 24 apr. 2019, in vigore dal 1° ott. 2025 (RU 2025 561).
