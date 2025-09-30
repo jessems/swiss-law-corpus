@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "813.200"
 title: "Anwendungsreglement zur interkantonalen Vereinbarung über das Spital Riviera-Chablais Waadt-Wallis betreffend den Betrieb des Spitals vom 17. Dezember 2008"
 lang: "fr"
-version: "2016-11-02"
-source: "https://lex.vs.ch/api/fr/texts_of_law/813.200/versions/1474/show_as_json"
+version: "2025-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/813.200/versions/3516/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19666"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Règlement<br>d'application de la Convention intercantonale sur l'Hôpital Riviera-Chablais, Vaud-Valais relatif à l'exploitation de l'établissement du 17 décembre 2008
 
-du 02.11.2016 (état 02.11.2016)
+du 02.11.2016 (état 01.10.2025)
 
 Le Conseil d'Etat du canton de Vaud et le Conseil d'Etat du canton du Valais
 
 vu la Convention intercantonale sur l'Hôpital Riviera-Chablais, Vaud-Valais du 17 décembre 2008 (ci-après: la Convention);
 
-vu que l'Hôpital Riviera-Chablais, Vaud-Valais exploite, depuis le 1<sup>er</sup> janvier 2014, six sites de soins aigus et de réadaptation (le Samaritain à Vevey, Aigle, Montreux, la Providence à Vevey, Mottex à Blonay et Monthey), situés respectivement sur les cantons de Vaud et du Valais et qu'à terme, l'HRC exploitera trois sites (le site de soins aigus à Rennaz et deux antennes qui seront situées au Samaritain à Vevey et à Monthey) répartis sur les deux cantons précités;
+vu que l'Hôpital Riviera-Chablais, Vaud-Valais exploite, depuis le 1<sup>er</sup> janvier 2014, des sites de soins aigus et de réadaptation situés respectivement sur les cantons de Vaud et du Valais;
 
-vu les préavis du Département de la santé et de l'action sociale du Canton de Vaud et du Département de la santé, des affaires sociales et de la culture du Canton du Valais (ci-après: les départements),
+vu les préavis du Département de la santé et de l'action sociale du canton de Vaud et du Département de la santé, des affaires sociales et de la culture du canton du Valais (ci-après: les départements), \*
 
 arrêtent:
 
@@ -39,7 +39,7 @@ arrêtent:
 
 <sup>1</sup> Sous réserve des compétences des Conseils d'Etat vaudois et valaisan, les départements sont chargés de l'exécution du présent règlement. Ils édictent à cet effet les directives nécessaires.
 
-<sup>2</sup> Les Chefs de département rencontrent le Conseil d'Etablissement une fois par an au moins.
+<sup>2</sup> Les chefs de département rencontrent le Conseil d'Etablissement une fois par an au moins, ainsi que trois fois par année la présidence et la vice-présidence du Conseil d’Etablissement. \*
 
 # 2 Autorisations
 
@@ -59,6 +59,8 @@ arrêtent:
 
 <sup>3</sup> Le canton de Vaud informe régulièrement le canton du Valais des autorisations délivrées.
 
+<sup>4</sup> Les médecins cadres au bénéfice d’une autorisation de pratique du canton du Valais bénéficient d’une procédure d’autorisation simplifiée pour leur activité à l’HRC. Les modalités sont fixées par les deux départements. \*
+
 ###### Art. 6 Autres autorisations
 
 <sup>1</sup> Les autres autorisations nécessaires sont délivrées par l'autorité compétente au lieu du site conformément à sa propre législation.
@@ -67,9 +69,25 @@ arrêtent:
 
 ###### Art. 7 Prestations
 
-<sup>1</sup> Les listes et mandats de prestations LAMal de l'établissement sont définis par les deux Conseils d'Etat selon la procédure respective de chaque canton.
+<sup>1</sup> Les listes hospitalières et les mandats de prestations LAMal de l’établissement sont définis par les deux Conseils d’Etat selon la procédure respective de chaque canton. \*
+
+<sup>1<sup>bis</sup></sup> Les cantons veillent à la coordination de l’attribution des prestations dans le but d’assurer une cohérence des prestations de l’HRC. \*
 
 <sup>2</sup> Le contrat de prestations fixe les modalités d'exécution des mandats de prestations LAMal. Les départements concluent annuellement avec l'HRC un contrat de prestations tripartite.
+
+###### Art. 7a \* Conseil d'Etablissement
+
+<sup>1</sup> La nomination des membres du Conseil d'Etablissement est soumise aux conditions suivantes:
+
+- a) les membres sont nommés pour la durée du mandat prévue par leur canton respectif;
+- b) les membres ne peuvent pas exercer plus de 3 mandats;
+- c) les membres ne sont pas soumis à une limitation d'âge.
+
+<sup>2</sup> Les deux Conseils d’Etat fixent la rémunération des membres du Conseil d’Etablissement. La rémunération des membres du Conseil d’Etablissement est composée d’une part fixe différenciée pour la présidence, la vice-présidence et les autres membres et d’une part variable. Les modalités et les forfaits sont fixés par les deux départements.
+
+<sup>3</sup> Les deux départements définissent les modalités de nomination des membres du Conseil d’Etablissement, y compris pour la présidence et la vice-présidence.
+
+<sup>4</sup> Les dispositions cantonales concernant les relations entre les membres d’un Conseil d’Etablissement et les autorités cantonales sont réservées.
 
 # 4 Système de financement
 
@@ -87,9 +105,19 @@ arrêtent:
 
 <sup>2</sup> Les coûts de formation universitaire et de recherche de l'HRC au sens de l'article 49 alinéa 3 LAMal sont financés par les cantons conformément aux modalités édictées par les deux départements.
 
-<sup>3</sup> Les deux départements déterminent annuellement par voie budgétaire les montants retenus pour les PIG communes. Le financement est en principe réparti à raison de 75 pour cent pour le Canton de Vaud et 25 pour cent pour le Canton du Valais.
+<sup>3</sup> Les deux départements déterminent annuellement par voie budgétaire les montants retenus pour les PIG communes. Le financement est réparti entre le Canton de Vaud et le Canton du Valais selon les taux et les modalités de répartition définis à l’article 18 alinéa 2 de la Convention. \*
 
-<sup>4</sup> Chaque département peut demander et financer des PIG particulières.
+<sup>4</sup> Les deux départements confirment annuellement les modalités de financement retenues respectivement par les deux cantons pour les prestations d’intérêt général dans le contrat de prestations tripartite conclu avec l’HRC. \*
+
+###### Art. 10a \* Formation non universitaire
+
+<sup>1</sup> L’HRC met à disposition des places de stage et d’apprentissage pour les formations non universitaires de la santé.
+
+<sup>2</sup> Les objectifs y relatifs sont définis conjointement avec les deux départements et fixés annuellement dans le contrat de prestations.
+
+<sup>3</sup> Les départements veillent à une répartition des places de stage et d’apprentissage entre les deux cantons proportionnellement conformes à celle de l’activité globale de l’HRC.
+
+<sup>4</sup> Le financement est assuré conformément aux dispositions légales et aux accords en vigueurs des deux cantons.
 
 ###### Art. 11 Autres subventions
 
@@ -101,17 +129,17 @@ arrêtent:
 
 <sup>1</sup> Toutes les prestations sont facturées avec des tarifs identiques pour les patients valaisans et vaudois conformément aux articles 16 et 17 de la Convention.
 
-<sup>2</sup> Les conventions tarifaires, au sens de la LAMal, signées par l'HRC sont soumises à l'approbation du Conseil d'Etat vaudois. Le Département de la santé du Canton du Valais est consulté.
+<sup>2</sup> Les conventions tarifaires, au sens de la LAMal, signées par l'HRC sont soumises à l'approbation du Conseil d'Etat vaudois. Le Département de la santé du canton du Valais est consulté. \*
 
 <sup>3</sup> En cas d'absence de convention tarifaire au sens de la LAMal, les deux Conseils d'Etat fixent le tarif.
 
 ###### Art. 13 Contrôle des investissements
 
-<sup>1</sup> L'HRC soumet, pour approbation, aux deux Conseils d'Etat, au minimum chaque deux ans, un plan quadriennal de ses investissements. Ce plan doit être transmis pour la première fois, le 31 août 2020.
+<sup>1</sup> L'HRC soumet pour approbation aux deux Conseils d'Etat un plan pluriannuel de ses investissements. Ce plan est transmis pour la première fois en 2023. Les départements précisent les modalités, notamment sa périodicité ainsi que le cadre financier des objets d’investissements devant figurer dans ce plan. \*
 
-<sup>2</sup> L'HRC peut décider d'investissements non approuvés dans le plan quadriennal, mais justifiés par des événements exceptionnels. Ces investissements sont soumis aux deux Conseils d'Etat pour approbation si leur montant, par objet, est supérieur à deux millions de francs.
+<sup>2</sup> … \*
 
-<sup>3</sup> L'acquisition d'équipements médico-techniques est soumise aux dispositions légales en vigueur dans le canton de Vaud en particulier au Décret du 29 septembre 2015 sur la régulation des équipements médico-techniques lourds pour sa durée de validité. Avant de rendre sa décision, l'autorité vaudoise compétente prend l'avis du département de la santé valaisan.
+<sup>3</sup> L'acquisition d'équipements médico-techniques est soumise aux dispositions légales en vigueur sur le site d’implantation du dispositif. Avant de rendre sa décision, l'autorité compétente prend l'avis du département de l’autre canton. \*
 
 ###### Art. 14 Principes de comptabilisation relatifs aux investissements
 
@@ -119,7 +147,7 @@ arrêtent:
 
 <sup>2</sup> La part de la rémunération des prestations liées aux investissements excédant les charges d'investissement est comptabilisée dans un fonds affecté aux investissements au passif du bilan.
 
-<sup>3</sup> Les principes de comptabilisation relatifs aux investissements sont réévalués périodiquement et font l'objet d'une directive des départements.
+<sup>3</sup> Les principes de comptabilisation relatifs aux investissements sont réévalués périodiquement et sont définis par les deux départements. \*
 
 ###### Art. 15 Plan comptable et principes comptables
 
@@ -131,27 +159,27 @@ arrêtent:
 
 ###### Art. 16 Approbation des budgets et des comptes
 
-<sup>1</sup> L'HRC établit annuellement un budget d'exploitation et un budget d'investissements conformément aux modalités et calendriers définis dans le contrat de prestations en vue de leur approbation par les Conseils d'Etat.
+<sup>1</sup> L'HRC établit annuellement un budget d'exploitation et un budget d'investissements conformément aux modalités et calendriers définis dans le contrat de prestations en vue de leur approbation par les deux départements. \*
 
 <sup>2</sup> Le Conseil d'Etablissement arrête les budgets et les comptes. Il transmet les budgets, les comptes audités, le rapport de l'organe de révision et le rapport d'activité simultanément aux départements vaudois et valaisan.
 
-<sup>3</sup> Les deux départements transmettent à leur Conseil d'Etat les comptes et budgets de l'HRC pour ratification. Les Conseils d'Etat donnent décharge au Conseil d'établissement de sa gestion annuelle.
+<sup>3</sup> Les deux départements transmettent à leur Conseil d'Etat les comptes de l'HRC pour approbation. Les Conseils d'Etat donnent décharge au Conseil d'Etablissement de sa gestion annuelle. \*
 
 ###### Art. 17 Organe de révision de l'HRC
 
-<sup>1</sup> L'organe de révision est ratifié par les deux Conseils d'Etat sur proposition du Conseil d'Etablissement de l'HRC.
+<sup>1</sup> L'organe de révision est désigné par les deux Conseils d'Etat sur proposition du Conseil d'Etablissement de l'HRC. \*
 
 <sup>2</sup> Il effectue un examen des états financiers de l'HRC visant à vérifier leur exactitude et leur pertinence conformément aux normes en vigueur concernant le contrôle ordinaire et au présent accord.
 
 <sup>3</sup> Il établit annuellement un rapport détaillé à l'attention du Conseil d'Etablissement de l'HRC contenant notamment les constatations relatives à l'établissement des comptes, au système de contrôle interne ainsi qu'à l'exécution et au résultat du contrôle.
 
-<sup>4</sup> Il établit annuellement un rapport écrit à l'attention du Conseil d'Etablissement ainsi qu'aux deux Conseils d'Etat qui résume le résultat de la révision et qui exprime son opinion sur la gestion de l'HRC et sur les états financiers et leur légalité par rapport à la législation en vigueur. Il recommande l'approbation sans réserve, avec réserve ou le renvoi des comptes annuels.
+<sup>4</sup> Il établit annuellement un rapport écrit à l'attention du Conseil d'Etablissement ainsi qu'aux deux Conseils d'Etat qui résume le résultat de la révision et qui exprime son opinion sur la gestion de l'HRC et sur les états financiers et leur légalité par rapport à la législation en vigueur. Il recommande l'approbation sans réserve, avec réserve ou le renvoi des comptes annuels. \*
 
 ###### Art. 18 Audit interne
 
 <sup>1</sup> L'HRC dispose d'un service d'audit interne chargé notamment d'évaluer, par une approche systématique et méthodique, ses processus de management des risques, de contrôle et de gouvernement d'entreprise, ainsi que d'élaborer des propositions pour renforcer leur efficacité.
 
-<sup>2</sup> L'HRC informe régulièrement les départements des constatations et propositions du service d'audit interne.
+<sup>2</sup> L'HRC informe au moins une fois par année les départements des constatations et propositions du service d'audit interne. \*
 
 ###### Art. 19 Gestions des fonds et donations
 
@@ -171,9 +199,9 @@ arrêtent:
 
 <sup>1</sup> L'HRC est tenu de mettre en place un système de déclaration et de gestion des incidents.
 
-<sup>2</sup> Les annonces d'événements graves ou incidents critiques s'effectuent selon les règles et la procédure prévue par la législation du siège social de l'établissement, soit le Canton de Vaud.
+<sup>2</sup> Les annonces d'événements graves ou incidents critiques s'effectuent selon les règles et la procédure prévue par la législation du siège social de l'établissement, soit le canton de Vaud. \*
 
-<sup>3</sup> Le Canton de Vaud informe immédiatement le canton du Valais de l'annonce d'un événement grave ou incident critique et des suites données.
+<sup>3</sup> Le canton de Vaud informe immédiatement le canton du Valais de l'annonce d'un événement grave ou incident critique et des suites données. \*
 
 # 6 Droit des patients et devoirs des professionnels de la santé
 
@@ -184,6 +212,8 @@ arrêtent:
 <sup>2</sup> Les professionnels de la santé respectent les devoirs professionnels prévus par les législations fédérales et cantonales notamment celles relatives à l'établissement des constats de décès, au signalement d'un mineur en danger et à l'annonce des maladies obligatoires selon la loi fédérale sur les épidémies.
 
 <sup>3</sup> La procédure d'assistance au suicide est celle du droit du lieu du site.
+
+<sup>4</sup> Pour toute question ayant trait à la protection des données et à la transparence, l'HRC est soumis à la législation en la matière du siège social de l’établissement, soit le Canton de Vaud. \*
 
 # 7 Surveillance de l'établissement
 
@@ -220,9 +250,53 @@ RCV BO/Abl. 47/2016
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 02.11.2016 | 02.11.2016 | Acte législatif | première version | BO/Abl. 47/2016 |
+| 17.09.2025 | 01.10.2025 | Préambule | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 3 al. 2 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 5 al. 4 | introduit | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 7 al. 1 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 7 al. 1<sup>bis</sup> | introduit | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 7a | introduit | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 10 al. 3 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 10 al. 4 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 10a | introduit | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 12 al. 2 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 13 al. 1 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 13 al. 2 | abrogé | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 13 al. 3 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 14 al. 3 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 16 al. 1 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 16 al. 3 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 17 al. 1 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 17 al. 4 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 18 al. 2 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 21 al. 2 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 21 al. 3 | modifié | RO/AGS 2025-089 |
+| 17.09.2025 | 01.10.2025 | Art. 22 al. 4 | introduit | RO/AGS 2025-089 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 02.11.2016 | 02.11.2016 | première version | BO/Abl. 47/2016 |
+| Préambule | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 3 al. 2 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 5 al. 4 | 17.09.2025 | 01.10.2025 | introduit | RO/AGS 2025-089 |
+| Art. 7 al. 1 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 7 al. 1<sup>bis</sup> | 17.09.2025 | 01.10.2025 | introduit | RO/AGS 2025-089 |
+| Art. 7a | 17.09.2025 | 01.10.2025 | introduit | RO/AGS 2025-089 |
+| Art. 10 al. 3 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 10 al. 4 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 10a | 17.09.2025 | 01.10.2025 | introduit | RO/AGS 2025-089 |
+| Art. 12 al. 2 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 13 al. 1 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 13 al. 2 | 17.09.2025 | 01.10.2025 | abrogé | RO/AGS 2025-089 |
+| Art. 13 al. 3 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 14 al. 3 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 16 al. 1 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 16 al. 3 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 17 al. 1 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 17 al. 4 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 18 al. 2 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 21 al. 2 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 21 al. 3 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-089 |
+| Art. 22 al. 4 | 17.09.2025 | 01.10.2025 | introduit | RO/AGS 2025-089 |
