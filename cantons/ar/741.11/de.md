@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "741.11"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/741.11/versions/1028/show_as_json"
+version: "2025-10-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/741.11/versions/1580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2392"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wasserbauverordnung
 
 (WBauV)
 
-vom 05.12.2006 (Stand 01.01.2016)
+vom 05.12.2006 (Stand 01.10.2025)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -27,29 +27,77 @@ beschliesst:
 
 ###### Art. 1 Gewässerkataster
 
-<sup>1</sup> Der Gewässerkataster[^2] bildet den Verlauf der öffentlichen Gewässer ab; die Darstellung entspricht jener in den Grundbuchplänen.
+<sup>1</sup> Der Gewässerkataster bildet den Verlauf der öffentlichen Gewässer ab; die Darstellung entspricht jener in den Grundbuchplänen. \*
 
-<sup>2</sup> Im Gewässerkataster enthaltene Gewässer gelten, soweit die Rechtsnatur noch nicht rechtskräftig festgelegt worden ist, vermutungsweise als öffentliche Gewässer. Ist die Rechtsnatur eines Gewässers umstritten, können betroffene Grundeigentümerinnen und Grundeigentümer vom Departement Bau und Volkswirtschaft einen Entscheid verlangen[^3]. \*
+<sup>2</sup> Im Gewässerkataster enthaltene Gewässer gelten, soweit die Rechtsnatur noch nicht rechtskräftig festgelegt worden ist, vermutungsweise als öffentliche Gewässer. \*
 
-###### Art. 2 Überwachung der Gewässer
+###### Art. 1a \* Programmvereinbarungen
 
-<sup>1</sup> Für periodische Kontrollen, aber auch für Kontrollen und Massnahmen im Einzelfall ist es der Fachstelle oder deren Beauftragten gestattet, soweit notwendig private Grundstücke zu betreten und private Strassen und Wege zubefahren.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft ist zuständig für die Fortschreibung von Programmvereinbarungen mit dem Bund, soweit sie nicht zusätzliche Leistungen des Kantons zur Folge haben.
 
-<sup>2</sup> Dabei verursachte Schäden sind vollumfänglich zu beheben.
+###### Art. 2 Vorübergehende Nutzung privater Grundstücke \*
 
-# (2.) II. Wasserbau
+<sup>1</sup> Grundeigentümerinnen und Grundeigentümer werden über bevorstehende Unterhaltsmassnahmen auf ihren Grundstücken rechtzeitig informiert. \*
+
+<sup>2</sup> Für Kontrollaufgaben ist die vorübergehende Nutzung privater Grundstücke, Strassen und Wege jederzeit auch ohne vorgängige Information gestattet. \*
+
+<sup>3</sup> Schäden aus der vorübergehenden Nutzung privater Grundstücke sind vollumfänglich zu beheben oder zu entschädigen. \*
+
+# (2.) II. Gewässerunterhalt und Wasserbauprojekte \*
 
 ###### Art. 3 Periodisch anfallende, kleinere Unterhaltsarbeiten
 
-<sup>1</sup> Periodisch anfallende, kleinere Unterhaltsmassnahmen wie Bestockungspflege oder Geschieberäumungen können durch die Fachstelle ohne die gemäss Perimeterverordnung vorgesehenen Meldungen[^4] erfolgen. Der Kostenverteiler wird dadurch nicht tangiert.
+<sup>1</sup> Periodisch anfallende, kleinere Unterhaltsmassnahmen wie Bestockungspflege oder Geschieberäumungen können durch die Fachstelle ohne die gemäss Perimeterverordnung vorgesehenen Meldungen[^2] erfolgen. Der Kostenverteiler wird dadurch nicht tangiert.
+
+###### Art. 3a \* Projektbeschluss
+
+<sup>1</sup> Das Departement Bau und Umwelt beschliesst Wasserbauprojekte mit neuen Ausgaben bis 250'000 Franken sowie mit gebundenen Ausgaben bis 1'000'000 Franken.
+
+###### Art. 3b \* Projektunterlagen
+
+<sup>1</sup> Die Projektunterlagen für die öffentliche Auflage enthalten in der Regel:
+
+- a) einen technischen Bericht;
+- b) Situationsplan, Bepflanzungsplan, Längen-, Quer- und Normalprofile;
+- c) einen Kostenvoranschlag;
+- d) aktualisierte Gefahrengrundlagen mit der Gefahrensituation vor und nach der Ausführung des Projekts (informativ);
+- e) aktualisierte Gewässerraumlinien (informativ);
+- f) Pläne über die dauernde und vorübergehende Beanspruchung von privaten Rechten.
+
+###### Art. 3c \* Visierung
+
+<sup>1</sup> Das Projekt wird während der öffentlichen Auflage im Gelände abgesteckt bei:
+
+- a) Änderung der Linienführung eines Gewässers;
+- b) Offenlegung eines Gewässers;
+- c) Änderung des Ufers.
+
+###### Art. 3d \* Anmerkungen im Grundbuch
+
+<sup>1</sup> Verwaltungsrechtliche Verträge mit Eigentümerinnen und Eigentümern der an die Gewässer angrenzenden Grundstücke können im Grundbuch angemerkt werden.
 
 ###### Art. 4 Vereinfachtes Verfahren
 
-<sup>1</sup> Bei kleineren Projekten, welche nur wenige Grundeigentümerinnen und Grundeigentümer betreffen und weder das Privateigentum noch die Interessendes Umwelt-, Natur- und Heimatschutzes erheblich beeinträchtigen, wie Einzelbauwerke zur Behebung lokaler Schäden und Engpässe, Sofortmassnahmen zur Schadensbegrenzung sowie Instandstellung oder Ersatz von bestehenden Bauwerken, erfolgt keine öffentliche Auflage. Direktanstossende Grundeigentümerinnen und Grundeigentümer werden schriftlich benachrichtigt.
+<sup>1</sup> Auf die öffentliche Auflage und die Visierung kann verzichtet werden bei: \*
 
-<sup>2</sup> Erklären sich alle direktanstossenden Grundeigentümerinnen und Grundeigentümer mit dem Projekt einverstanden, kann zudem auf die schriftliche Anzeige und die Einsprachefrist verzichtet werden.
+- a) \* kleineren Ausbaumassnahmen und Offenlegungen;
+- b) \* Behebung von grösseren Schäden an Schutzbauten;
+- c) \* Ersatz von bestehenden Schutzbauten;
+- d) \* Sofortmassnahmen zur Schadensbegrenzung.
 
-# (3.) III. Konzessionierungsverfahren
+<sup>2</sup> Erklären sich alle Einspracheberechtigten damit einverstanden, kann vor Ablauf der Einsprachefristen mit dem Projekt begonnen werden. \*
+
+# (2a) III. Wasserbaupolizei \*
+
+###### Art. 4b \*
+
+<sup>1</sup> Keiner wasserbaupolizeilichen Bewilligung bedürfen:
+
+- a) geringfügige Unterhaltsarbeiten an bestehenden Werkanlagen (z.B. Werkleitungen, Mauern, Durchlässe, Brücken);
+- b) geringfügige Bauvorhaben, die dem normalen Unterhalt dienen, wie Reparaturen oder Renovationen;
+- c) Bauvorhaben in Gefahrengebieten mit geringer Gefährdung, die nicht gefahrensensible Objekte betreffen.
+
+# (3.) IV. Gewässernutzung \*
 
 ###### Art. 5 Konzessionsgesuch
 
@@ -79,9 +127,9 @@ beschliesst:
 
 <sup>1</sup> Das Recht zur Enteignung nach Art. 26 Abs. 5 des Gesetzes bezieht sich auf das zur Ausführung des Projekts unentbehrliche Grundeigentum, auf notwendige beschränkte dingliche Rechte sowie auf bestehende privatrechtliche und verliehene Nutzungsrechte, welche der Ausübung der Konzession entgegenstehen.
 
-<sup>2</sup> Streitigkeiten über die Abtretungspflicht entscheidet der Regierungsrat. Vorbehalten bleibt die Zuständigkeit des Bundesgerichts[^5].
+<sup>2</sup> Streitigkeiten über die Abtretungspflicht entscheidet der Regierungsrat. Vorbehalten bleibt die Zuständigkeit des Bundesgerichts[^3].
 
-<sup>3</sup> Im Übrigen ist die Enteignung nach dem Bundesgesetz über die Enteignung durchzuführen[^6].
+<sup>3</sup> Im Übrigen ist die Enteignung nach dem Bundesgesetz über die Enteignung durchzuführen[^4].
 
 ###### Art. 9 Konzessionsbestimmungen
 
@@ -91,7 +139,7 @@ beschliesst:
 
 <sup>1</sup> Mit den Bauarbeiten darf erst begonnen werden, wenn die Baubewilligung rechtskräftig vorliegt.
 
-<sup>2</sup> Zuständigkeit und Verfahren zur Erteilung der Baubewilligung richten sich nach dem Gesetz über die Raumplanung und das Baurecht[^7].
+<sup>2</sup> Zuständigkeit und Verfahren zur Erteilung der Baubewilligung richten sich nach dem Gesetz über die Raumplanung und das Baurecht[^5].
 
 <sup>3</sup> Das Konzessionierungs- und das Baubewilligungsverfahren sind inhaltlich zu koordinieren. Die Bauentscheide von Gemeinde und Kanton werden gleichzeitig mit dem Konzessionsentscheid des Regierungsrats eröffnet. Einheitliche Rechtsmittelinstanz für alle Verfahren ist das Obergericht.
 
@@ -99,9 +147,9 @@ beschliesst:
 
 <sup>1</sup> Die Abgabe für bewilligungspflichtige Wasserentnahmen aus Gewässern beträgt Fr. 0.40/m³.
 
-# (4.) IV. Bewilligungsverfahren
+# (4.) … \*
 
-###### Art. 12
+###### Art. 12 Bewilligungen der Fachstelle \*
 
 <sup>1</sup> Gesuche gemäss Art. 26 Abs. 2 des Gesetzes werden nur öffentlich aufgelegt, wenn Dritte betroffen sind. In diesen Fällen gilt eine Einsprachefrist von 20 Tagen.
 
@@ -111,7 +159,7 @@ beschliesst:
 
 ###### Art. 13
 
-<sup>1</sup> Die Verordnung tritt mit dem Gesetz in Kraft[^8].
+<sup>1</sup> Die Verordnung tritt mit dem Gesetz in Kraft[^6].
 
 Lf. Nr. / Abl. 971
 
@@ -122,20 +170,64 @@ Lf. Nr. / Abl. 971
 | 05.12.2006 | 01.01.2007 | Erlass | Erstfassung | 971 |
 | 11.05.2015 | 01.01.2016 | Art. 1 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 6 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 16.09.2025 | 01.10.2025 | Art. 1 Abs. 1 | geändert | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 1 Abs. 2 | geändert | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 1a | eingefügt | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 2 | Titel geändert | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 2 Abs. 1 | geändert | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 2 Abs. 2 | geändert | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 2 Abs. 3 | eingefügt | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Titel 2. | geändert | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 3a | eingefügt | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 3b | eingefügt | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 3c | eingefügt | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 3d | eingefügt | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 4 Abs. 1 | geändert | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 4 Abs. 1, a) | eingefügt | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 4 Abs. 1, b) | eingefügt | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 4 Abs. 1, c) | eingefügt | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 4 Abs. 1, d) | eingefügt | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 4 Abs. 2 | geändert | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Titel 2a | eingefügt | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 4b | eingefügt | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Titel 3. | geändert | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Titel 4. | aufgehoben | 1530 / 19.09.2025 |
+| 16.09.2025 | 01.10.2025 | Art. 12 | Titel geändert | 1530 / 19.09.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 05.12.2006 | 01.01.2007 | Erstfassung | 971 |
+| Art. 1 Abs. 1 | 16.09.2025 | 01.10.2025 | geändert | 1530 / 19.09.2025 |
 | Art. 1 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 1 Abs. 2 | 16.09.2025 | 01.10.2025 | geändert | 1530 / 19.09.2025 |
+| Art. 1a | 16.09.2025 | 01.10.2025 | eingefügt | 1530 / 19.09.2025 |
+| Art. 2 | 16.09.2025 | 01.10.2025 | Titel geändert | 1530 / 19.09.2025 |
+| Art. 2 Abs. 1 | 16.09.2025 | 01.10.2025 | geändert | 1530 / 19.09.2025 |
+| Art. 2 Abs. 2 | 16.09.2025 | 01.10.2025 | geändert | 1530 / 19.09.2025 |
+| Art. 2 Abs. 3 | 16.09.2025 | 01.10.2025 | eingefügt | 1530 / 19.09.2025 |
+| Titel 2. | 16.09.2025 | 01.10.2025 | geändert | 1530 / 19.09.2025 |
+| Art. 3a | 16.09.2025 | 01.10.2025 | eingefügt | 1530 / 19.09.2025 |
+| Art. 3b | 16.09.2025 | 01.10.2025 | eingefügt | 1530 / 19.09.2025 |
+| Art. 3c | 16.09.2025 | 01.10.2025 | eingefügt | 1530 / 19.09.2025 |
+| Art. 3d | 16.09.2025 | 01.10.2025 | eingefügt | 1530 / 19.09.2025 |
+| Art. 4 Abs. 1 | 16.09.2025 | 01.10.2025 | geändert | 1530 / 19.09.2025 |
+| Art. 4 Abs. 1, a) | 16.09.2025 | 01.10.2025 | eingefügt | 1530 / 19.09.2025 |
+| Art. 4 Abs. 1, b) | 16.09.2025 | 01.10.2025 | eingefügt | 1530 / 19.09.2025 |
+| Art. 4 Abs. 1, c) | 16.09.2025 | 01.10.2025 | eingefügt | 1530 / 19.09.2025 |
+| Art. 4 Abs. 1, d) | 16.09.2025 | 01.10.2025 | eingefügt | 1530 / 19.09.2025 |
+| Art. 4 Abs. 2 | 16.09.2025 | 01.10.2025 | geändert | 1530 / 19.09.2025 |
+| Titel 2a | 16.09.2025 | 01.10.2025 | eingefügt | 1530 / 19.09.2025 |
+| Art. 4b | 16.09.2025 | 01.10.2025 | eingefügt | 1530 / 19.09.2025 |
+| Titel 3. | 16.09.2025 | 01.10.2025 | geändert | 1530 / 19.09.2025 |
 | Art. 6 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Titel 4. | 16.09.2025 | 01.10.2025 | aufgehoben | 1530 / 19.09.2025 |
+| Art. 12 | 16.09.2025 | 01.10.2025 | Titel geändert | 1530 / 19.09.2025 |
 
 [^1]: WBauG (bGS 741.1)
-[^2]: Art. 8 lit. a WBauG
-[^3]: Art. 3 Abs. 3 WBauG
-[^4]: Art. 28 Perimeterverordnung (bGS 742.1)
-[^5]: Art. 46 Abs. 2 und 3 Wasserrechtsgesetz (WRG; SR 721.80)
-[^6]: EntG (SR 711)
-[^7]: Baugesetz (bGS 721.1)
-[^8]: 1. Januar 2007
+[^2]: Art. 28 Perimeterverordnung (bGS 742.1)
+[^3]: Art. 46 Abs. 2 und 3 Wasserrechtsgesetz (WRG; SR 721.80)
+[^4]: EntG (SR 711)
+[^5]: Baugesetz (bGS 721.1)
+[^6]: 1. Januar 2007
