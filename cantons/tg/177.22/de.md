@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.22"
 title: "Verordnung des Grossen Rates über die Besoldung des Staatspersonals"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249408/de"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/256495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18370"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Grossen Rates über die Besoldung des
 Staatspersonals (Besoldungsverordnung; BesVO)
-vom 18. November 1998 (Stand 1. Januar 2025)
+vom 18. November 1998 (Stand 1. Oktober 2025)
 
 1. Allgemeine Bestimmungen
 1.1. Grundlagen
@@ -412,29 +412,30 @@ Kantonale Gerichte
 1.
 die Präsidentin oder der Präsident des Obergerichtes
 115 %
-2.
-die Vizepräsidentin oder der Vizepräsident des Obergerichtes
+2. * die Vizepräsidentinnen und die Vizepräsidenten des Obergerichtes
 110 %
 3. * die übrigen Mitglieder des Obergerichtes
 105 %
-4. * …
 
 10
 
 BesVO
 
+4. *
 5.
 6.
 7. *
 
+…
 die Präsidentin oder der Präsident des Verwaltungsgerichtes
 die Vizepräsidentin oder der Vizepräsident des Verwaltungsgerichtes
-die übrigen Mitglieder des Verwaltungsgerichtes (Anstellungsgrad 35 % bis 60 %)
+die übrigen Mitglieder des Verwaltungsgerichtes
 
 177.22
+
 115 %
 110 %
-100 %
+105 %
 
 2.2. Zentrale Justizinstanzen, Rekurskommissionen, Bezirksgerichte,
 Kindes- und Erwachsenenschutzbehörden sowie Friedensrichterund Betreibungsämter *
@@ -557,8 +558,10 @@ Erlass
 § 32 Abs. 3
 § 33
 § 33
+§ 33 Abs. 1, 2.
 § 33 Abs. 1, 3.
 § 33 Abs. 1, 4.
+§ 33 Abs. 1, 7.
 § 33 Abs. 1, 7.
 Titel 2.2.
 Titel 2.2.
@@ -571,8 +574,6 @@ Titel 2.2.
 § 35 Abs. 4
 § 36 Abs. 4
 § 36 Abs. 4
-§ 36 Abs. 4
-§ 39
 
 14
 
@@ -605,9 +606,11 @@ Beschluss
 22.04.2015
 28.03.2001
 21.03.2007
+02.04.2025
 12.06.2013
 12.06.2013
 12.06.2013
+02.04.2025
 17.06.2009
 29.02.2012
 12.06.2013
@@ -619,8 +622,6 @@ Beschluss
 12.06.2013
 28.03.2001
 17.06.2009
-29.02.2012
-22.10.2003
 
 Inkrafttreten
 01.01.2000
@@ -651,9 +652,11 @@ Inkrafttreten
 01.01.2016
 01.05.2001
 01.01.2008
+01.10.2025
 01.08.2013
 01.08.2013
 01.08.2013
+01.10.2025
 01.01.2011
 30.06.2012
 01.08.2013
@@ -665,8 +668,6 @@ Inkrafttreten
 01.08.2013
 01.05.2001
 01.01.2011
-30.06.2012
-01.01.2004
 
 Änderung
 Erstfassung
@@ -698,7 +699,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -710,8 +713,6 @@ geändert
 geändert
 aufgehoben
 eingefügt
-geändert
-geändert
 geändert
 
 Amtsblatt
@@ -743,9 +744,11 @@ ABl. 49/1998
 18/2015
 14/2001
 13/2007
+15/2025
 25/2013
 25/2013
 25/2013
+15/2025
 26/2009
 10/2012
 25/2013
@@ -757,14 +760,14 @@ ABl. 49/1998
 25/2013
 14/2001
 26/2009
-10/2012
-43/2003
 
 177.22
 
 BesVO
 
 Element
+§ 36 Abs. 4
+§ 39
 § 39a
 § 39b
 § 39b
@@ -773,6 +776,8 @@ Element
 Anhang 1
 
 Beschluss
+29.02.2012
+22.10.2003
 22.10.2003
 22.10.2003
 22.06.2005
@@ -781,6 +786,8 @@ Beschluss
 12.06.2013
 
 Inkrafttreten
+30.06.2012
+01.01.2004
 01.01.2004
 01.01.2004
 01.07.2005
@@ -788,7 +795,15 @@ Inkrafttreten
 01.01.2022
 01.08.2013
 
+Anhang 1
+
+02.04.2025
+
+01.10.2025
+
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -796,14 +811,18 @@ eingefügt
 aufgehoben
 Name und Inhalt
 geändert
+Inhalt geändert
 
 Amtsblatt
+10/2012
+43/2003
 43/2003
 43/2003
 25/2005
 25/2013
 48/2021
 25/2013
+15/2025
 
 15
 
@@ -811,17 +830,17 @@ BesVO
 
 177.22
 
-Anhang 1 1): Einreihungsplan gemäss § 7 Abs. 1
+Anhang 1: Einreihungsplan gemäss § 7 Abs. 1
 Administration
-Hauptabteilungsleiter und Hauptabteilungsleiterinnen
-Abteilungsleiter und Abteilungsleiterinnen
-Wissenschaftliche Sachbearbeiter und Sachbearbeiterinnen
-Fachexperten und Fachexpertinnen
-Fachspezialisten und Fachspezialistinnen
-Ressortleiter und Ressortleiterinnen
-Sekretariatsleiter und Sekretariatsleiterinnen
-Sachbearbeiter und Sachbearbeiterinnen
-Verwaltungssekretäre und Verwaltungssekretärinnen
+Hauptabteilungsleiterinnen und Hauptabteilungsleiter
+Abteilungsleiterinnen und Abteilungsleiter
+Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
+Fachexpertinnen und Fachexperten
+Fachspezialistinnen und Fachspezialisten
+Ressortleiterinnen und Ressortleiter
+Sekretariatsleiterinnen und Sekretariatsleiter
+Sachbearbeiterinnen und Sachbearbeiter
+Verwaltungssekretärinnen und Verwaltungssekretäre
 Verwaltungsangestellte
 Verwaltungshilfen
 
@@ -838,13 +857,13 @@ Verwaltungshilfen
 1– 5
 
 Technik
-Hauptabteilungsleiter und Hauptabteilungsleiterinnen
-Abteilungsleiter und Abteilungsleiterinnen
-Wissenschaftliche Sachbearbeiter und Sachbearbeiterinnen
-Technische Experten und Expertinnen
-Technische Spezialisten und Spezialistinnen
-Ressortleiter und Ressortleiterinnen
-Technische Sachbearbeiter und Sachbearbeiterinnen
+Hauptabteilungsleiterinnen und Hauptabteilungsleiter
+Abteilungsleiterinnen und Abteilungsleiter
+Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
+Technische Expertinnen und Experten
+Technische Spezialistinnen und Spezialisten
+Ressortleiterinnen und Ressortleiter
+Technische Sachbearbeiterinnen und Sachbearbeiter
 Technische Angestellte
 Technisches Hilfspersonal
 
@@ -859,47 +878,44 @@ Technisches Hilfspersonal
 1– 8
 
 Handwerk und Hauswirtschaft
-Hauswirtschaftliche Betriebsleiter und Betriebsleiterinnen
-Meister und Meisterinnen
-Vorarbeiter und Vorarbeiterinnen
-Spezialhandwerker und Spezialhandwerkerinnen
-Gruppenleiter und Gruppenleiterinnen
+Hauswirtschaftliche Betriebsleiterinnen und Betriebsleiter
+Meisterinnen und Meister
+Vorarbeiterinnen und Vorarbeiter
+Spezialhandwerkerinnen und Spezialhandwerker
+Gruppenleiterinnen und Gruppenleiter
+Handwerkerinnen und Handwerker
 
 15–19
 15–18
 13–16
 12–16
 9–13
-
-1) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Juni 2004.
+9–13
 
 1
 
 177.22
-Handwerker und Handwerkerinnen
-angelernte Handwerker und Handwerkerinnen
+Angelernte Handwerkerinnen und Handwerker
 Betriebspersonal
 Hauspersonal
 
 BesVO
-
-9–13
 5– 9
 1– 8
 1– 8
 
 Land- und Forstwirtschaft
-Hauptabteilungsleiter und Hauptabteilungsleiterinnen
-Abteilungsleiter und Abteilungsleiterinnen
-Wissenschaftliche Sachbearbeiter und Sachbearbeiterinnen
-Landwirtschaftliche Berater und Beraterinnen
-Förster und Försterinnen
-Landwirtschaftliche Betriebsleiter und Betriebsleiterinnen
-Werkführer und Werkführerinnen
-Sachbearbeiter und Sachbearbeiterinnen
-Leitende Forstwarte und Leitende Forstwartinnen
-Forstwarte und Forstwartinnen
-Landwirte und Landwirtinnen
+Hauptabteilungsleiterinnen und Hauptabteilungsleiter
+Abteilungsleiterinnen und Abteilungsleiter
+Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
+Landwirtschaftliche Beraterinnen und Berater
+Försterinnen und Förster
+Landwirtschaftliche Betriebsleiterinnen und Betriebsleiter
+Werkführerinnen und Werkführer
+Sachbearbeiterinnen und Sachbearbeiter
+Leitende Forstwartinnen und Forstwarte
+Forstwartinnen und Forstwarte
+Landwirtinnen und Landwirte
 Forstwirtschaftliche Angestellte
 Landwirtschaftliche Angestellte
 Forstwirtschaftliches Hilfspersonal
@@ -922,13 +938,15 @@ Landwirtschaftliches Hilfspersonal
 1– 5
 
 Gesundheit und Soziales
-Hauptabteilungsleiter und Hauptabteilungsleiterinnen
-Abteilungsleiter und Abteilungsleiterinnen
-Ressortleiter und Ressortleiterinnen
-Sozialassistenten und Sozialassistentinnen
-Gruppenleiter und Gruppenleiterinnen
-Unterrichtsassistenten und Unterrichtsassistentinnen
+Hauptabteilungsleiterinnen und Hauptabteilungsleiter
+Abteilungsleiterinnen und Abteilungsleiter
+Ressortleiterinnen und Ressortleiter
+Sozialassistentinnen und Sozialassistenten
+Gruppenleiterinnen und Gruppenleiter
+Unterrichtsassistentinnen und Unterrichtsassistenten
 Hilfspersonal
+
+2
 
 22–27
 19–25
@@ -938,25 +956,22 @@ Hilfspersonal
 13–16
 1– 8
 
-Erziehung (ohne Lehrkräfte; vgl. § 3 LBV)
-Hauptabteilungsleiter und Hauptabteilungsleiterinnen
-
-2
-
-22–27
-
 BesVO
 
-Abteilungsleiter und Abteilungsleiterinnen
-Landwirtschaftsschullehrkräfte
-Fachexperten und Fachexpertinnen
-Fachspezialisten und Fachspezialistinnen
-Pädagogische Therapeuten und Therapeutinnen
-Ressortleiter und Ressortleiterinnen
-Sozialpädagogen und Sozialpädagoginnen
+177.22
+
+Erziehung (ohne Lehrpersonen; vgl. § 3 LBV)
+Hauptabteilungsleiterinnen und Hauptabteilungsleiter
+Abteilungsleiterinnen und Abteilungsleiter
+Lehrpersonen der Landwirtschaftsschule
+Fachexpertinnen und Fachexperten
+Fachspezialistinnen und Fachspezialisten
+Pädagogische Therapeutinnen und Therapeuten
+Ressortleiterinnen und Ressortleiter
+Sozialpädagoginnen und Sozialpädagogen
 Erziehungspersonal
 
-177.22
+22–27
 19–25
 19–23
 19–23
@@ -966,56 +981,52 @@ Erziehungspersonal
 15–19
 12–15
 
-Justiz und Polizei 1)
-Generalstaatsanwalt oder Generalstaatsanwältin
-Polizei-Kommandant (Oberst)
-Hauptabteilungsleiter und Hauptabteilungsleiterinnen
-Präsidenten und Präsidentinnen der Bezirksgerichte
-Präsident oder Präsidentin des Zwangsmassnahmengerichtes
-Stv. Generalstaatsanwalt oder stv. Generalstaatsanwältin
-Ersatzmitglieder des Obergerichtes und des Verwaltungsgerichtes
-Vizepräsidenten und Vizepräsidentinnen der Bezirksgerichte
-Berufsrichter und Berufsrichterinnen der Bezirksgerichte
-Nebenamtliche Mitglieder des Zwangsmassnahmengerichtes
-Oberstaatsanwälte und Oberstaatsanwältinnen
-Leitender Jugendanwalt oder leitende Jugendanwältin
-Stv. Polizeikommandant (Polizei-Oberstleutnant)
-Abteilungsleiter und Abteilungsleiterinnen
-Wissenschaftliche Sachbearbeiter und Sachbearbeiterinnen
-Präsidenten und Präsidentinnen der Rekurskommissionen
-Präsidenten oder Präsidentinnen der Kindes- und Erwachsenenschutzbehörden
-Präsident oder Präsidentin der Enteignungskommission
-Jugendanwälte und Jugendanwältinnen
-Staatsanwälte und Staatsanwältinnen
-Polizei-Major
-Polizei-Hauptmann
-Nebenamtliche Mitglieder und Ersatzmitglieder der Bezirksgerichte
+Justiz und Polizei
+Generalstaatsanwältin oder Generalstaatsanwalt
+Polizei-Kommandantin oder Polizei-Kommandant (Oberst)
+Hauptabteilungsleiterinnen und Hauptabteilungsleiter
+Präsidentinnen und Präsidenten der Bezirksgerichte
+Präsidentin oder Präsident des Zwangsmassnahmengerichts
+Stv. Generalstaatsanwältin oder Stv. Generalstaatsanwalt
+Ersatzmitglieder des Obergerichts und des Verwaltungsgerichts
+Vizepräsidentinnen und Vizepräsidenten der Bezirksgerichte
+Berufsrichterinnen und Berufsrichter der Bezirksgerichte
+Nebenamtliche Mitglieder des Zwangsmassnahmengerichts
+Oberstaatsanwältinnen und Oberstaatsanwälte
+Leitende Jugendanwältin oder Leitender Jugendanwalt
+Stv. Polizei-Kommandantin oder Stv. Polizei-Kommandant (Oberstleutnant)
+Abteilungsleiterinnen und Abteilungsleiter
+Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
+Präsidentinnen und Präsidenten der Rekurskommissionen
+Präsidentinnen und Präsidenten der Kindes- und Erwachsenenschutzbehörden
+Präsidentin oder Präsident der Enteignungskommission
+Stv. Oberstaatsanwältinnen und Stv. Oberstaatsanwälte
+Stv. Leitende Jugendanwältin oder Stv. Leitender Jugendanwalt
+Ressortleiterinnen und Ressortleiter Übertretungen
+Polizeiliche Führungskräfte der Stufe 3
 
-26-27
-26-27
-22-27
+26–27
+26–27
+22–27
 26
 26
-25-26
+25–26
 25
 25
 25
 25
-24-25
-24-25
-24-25
-19-25
-19-25
+24–25
+24–25
+24–25
+19–25
+19–25
 24
 24
 24
-20-24
-20-24
-22-23
-22-23
-22
-
-1) Fassung gemäss GRV vom 12. Juni 2013, in Kraft gesetzt auf den 1. August 2013.
+23–24
+23–24
+22–24
+22–24
 
 3
 
@@ -1023,29 +1034,33 @@ Nebenamtliche Mitglieder und Ersatzmitglieder der Bezirksgerichte
 
 BesVO
 
+Stv. Ressortleiterinnen und Stv. Ressortleiter Übertretungen
+Staatsanwältinnen und Staatsanwälte
+Jugendanwältinnen und Jugendanwälte
+Nebenamtliche Mitglieder und Ersatzmitglieder der Bezirksgerichte
 Mitglieder und Ersatzmitglieder der Rekurskommissionen
 Mitglieder der Kindes- und Erwachsenenschutzbehörden
-Polizei-Oberleutnant
-Polizei-Leutnant
-Polizei-Adjutant
-Polizei-Feldweibel
-Polizei-Wachtmeister m.b.A.
-Polizei-Wachtmeister
-Polizei-Korporal
-Polizei-Gefreiter
-Polizei-Beamter oder Polizei-Beamtin
+Polizeiliche Fachexpertinnen und Fachexperten
+Polizeiliche Führungskräfte der Stufe 2
+Assistenzstaatsanwältinnen und Assistenzstaatsanwälte
+Untersuchungsbeauftragte
+Polizeiliche Führungskräfte der Stufe 1
+Polizeiliche Fachspezialistinnen und Fachspezialisten
+Polizeiliche Sachbearbeiterinnen und Sachbearbeiter
 
+21–23
+21–23
+21–23
 22
 22
-20-21
-20-21
-19
-18
-17
-16
-15
-14
-13
+22
+20–22
+20–22
+20–21
+18–20
+17–19
+17–19
+13–16
 
 4
 
@@ -1057,7 +1072,7 @@ Anhang 2: Lohntabelle gemäss § 9 Abs. 2
 
 1)
 
-Stand: 2025
+Stand: 2026
 Lohnklasse
 27
 26
@@ -1090,60 +1105,60 @@ Lohnklasse
 Jahresgrundbesoldung inklusive 13. Monatslohn
 Minimum
 Maximum
-Fr. 154'629
-Fr. 228'849
-Fr. 148'126
-Fr. 219'228
-Fr. 139'493
-Fr. 206'443
-Fr. 128'902
-Fr. 190'775
-Fr. 117'150
-Fr. 173'383
-Fr. 109'489
-Fr. 162'039
-Fr. 102'422
-Fr. 151'589
-Fr. 95'904
-Fr. 141'937
-Fr. 89'904
-Fr. 133'053
-Fr. 84'388
-Fr. 124'891
-Fr. 79'312
-Fr. 117'386
-Fr. 74'674
-Fr. 110'523
-Fr. 70'569
-Fr. 104'443
-Fr. 66'808
-Fr. 98'881
-Fr. 63'346
-Fr. 93'757
-Fr. 60'197
-Fr. 89'089
-Fr. 57'361
-Fr. 84'890
-Fr. 54'713
-Fr. 80'973
-Fr. 52'331
-Fr. 77'447
-Fr. 50'278
-Fr. 74'408
-Fr. 48'367
-Fr. 71'587
-Fr. 46'644
-Fr. 69'033
-Fr. 45'124
-Fr. 66'777
-Fr. 43'776
-Fr. 64'788
-Fr. 42'586
-Fr. 63'033
-Fr. 41'551
-Fr. 61'497
-Fr. 40'705
-Fr. 60'243
+Fr. 155'093
+Fr. 229'537
+Fr. 148'571
+Fr. 219'885
+Fr. 139'911
+Fr. 207'069
+Fr. 129'288
+Fr. 191'347
+Fr. 117'502
+Fr. 173'903
+Fr. 109'817
+Fr. 162'529
+Fr. 102'729
+Fr. 152'040
+Fr. 96'192
+Fr. 142'364
+Fr. 90'173
+Fr. 133'456
+Fr. 84'641
+Fr. 125'269
+Fr. 79'550
+Fr. 117'734
+Fr. 74'898
+Fr. 110'849
+Fr. 70'781
+Fr. 104'755
+Fr. 67'009
+Fr. 99'173
+Fr. 63'536
+Fr. 94'033
+Fr. 60'377
+Fr. 89'358
+Fr. 57'533
+Fr. 85'149
+Fr. 54'877
+Fr. 81'218
+Fr. 52'488
+Fr. 77'683
+Fr. 50'430
+Fr. 74'636
+Fr. 48'512
+Fr. 71'799
+Fr. 46'783
+Fr. 69'240
+Fr. 45'259
+Fr. 66'984
+Fr. 43'908
+Fr. 64'984
+Fr. 42'714
+Fr. 63'216
+Fr. 41'676
+Fr. 61'681
+Fr. 40'827
+Fr. 60'425
 
 1) Es handelt sich um die vom Grossen Rat am 18. November 1998 festgelegten Be-
 
