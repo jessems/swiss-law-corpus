@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/1/versions/2536/show_as_json"
+version: "2025-10-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/1/versions/2571/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7223"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeigesetz \*
 
 (PolG)
 
-Vom 06.05.2007 (Stand 01.01.2023)
+Vom 06.05.2007 (Stand 01.10.2025)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -157,37 +157,50 @@ Vom 06.05.2007 (Stand 01.01.2023)
 - c. sie oder eine Ansammlung von Personen, der sie angehört, Einsatzkräfte wie Polizei, Feuerwehr oder Rettungsdienste bei der Aufgabenerfüllung behindert oder gefährdet;
 - d. sie selber ernsthaft und unmittelbar gefährdet ist.
 
-###### Art. 16 Wegweisung und Zutrittsverbot bei häuslicher Gewalt
+###### Art. 16 Gewalt in Beziehungen \*
 
-<sup>1</sup> Die Kantonspolizei darf eine Person, zum Schutz von anderen Personen gegen Gewalt, Drohungen oder Nachstellungen vorläufig aus deren Wohnung und deren unmittelbaren Umgebung wegweisen oder ihr den Zutritt verbieten.
+<sup>1</sup> Die Kantonspolizei kann eine Person, die im Rahmen einer bestehenden oder aufgelösten familiären oder partnerschaftlichen Beziehung eine andere Person ernsthaft und unmittelbar gefährdet, bedroht oder ihr nachstellt, aus der Wohnung oder aus dem Haus und der unmittelbaren Umgebung wegweisen und ihr die Rückkehr dorthin verbieten. \*
 
-<sup>2</sup> Nachdem der weggewiesenen Person die Gelegenheit gegeben wurde, die notwendigen Gegenstände des persönlichen Bedarfs mitzunehmen, nimmt die Polizei ihr nötigenfalls die Haus- bzw. Wohnungsschlüssel oder dergleichen ab. Die weggewiesene Person hat der Polizei eine Zustelladresse anzugeben.
+<sup>2</sup> Ausserdem kann sie ihr verbieten, sich der gefährdeten Person zu nähern (Annäherungsverbot), mit bestimmten Personen Kontakt aufzunehmen (Kontaktverbot) oder sich an bestimmten Orten, namentlich bestimmten Strassen, Plätzen oder Quartieren, aufzuhalten (Rayonverbot). \*
 
-<sup>3</sup> Die Polizei informiert die weggewiesene Person über den räumlichen Bereich, auf welchen sich Wegweisung und Zutrittsverbot beziehen und über die Folgen der Missachtung der Wegweisung und des Zutrittsverbotes gemäss Artikel 292 Strafgesetzbuch. Des Weiteren hat die Polizei die gefährdete Person über den unmittelbaren Fortgang des Verfahrens und über geeignete Beratungsstellen aufzuklären.
+<sup>3</sup> Die Kantonspolizei ist berechtigt, die jeweils geeignete Fachstelle über den Sachverhalt und die getroffenen polizeilichen Anordnungen zu orientieren. \*
 
 <sup>4</sup> … \*
 
-###### Art. 16a \* Verfahren in Fällen häuslicher Gewalt
+<sup>5</sup> Die Kantonspolizei orientiert eine der in Absatz 3 aufgeführten Stellen über den Sachverhalt und die getroffenen polizeilichen Anordnungen immer dann, wenn Kinder oder Jugendliche im gleichen Haushalt leben. \*
 
-<sup>1</sup> Jede weggewiesene Person ist innert fünf Tagen nach der polizeilichen Wegweisung vom Zwangsmassnahmengericht einzuvernehmen, welches bis zum Ablauf dieser Frist über Aufhebung, Abänderung oder Verlängerung der Wegweisungsmassnahmen zu entscheiden hat. Die Wegweisung kann höchstens um zehn Tage verlängert werden.
+###### Art. 16a \* Vorgehen \*
 
-<sup>2</sup> Das Zwangsmassnahmengericht erlässt unter Hinweis auf die Straffolgen nach Artikel 292 StGB einen schriftlich begründeten Entscheid und informiert die weggewiesene Person über geeignete Beratungs- und Therapieangebote. Erscheint diese nicht zur Einvernahme, ist aufgrund der Aktenlage zu entscheiden. Fallen Kindes- oder Erwachsenenschutzmassnahmen in Betracht, bringt das Zwangsmassnahmengericht die Wegweisung der zuständigen KESB unverzüglich zur Kenntnis. \*
+<sup>1</sup> Die Kantonspolizei ermittelt den Sachverhalt und trifft umgehend die zum Schutz der gefährdeten Personen notwendigen polizeilichen Anordnungen, namentlich: \*
 
-<sup>3</sup> Das Zwangsmassnahmengericht informiert die gefährdete Person und die Kantonspolizei umgehend über den Inhalt und die Dauer der Wegweisungsverfügung, über die Folgen von deren Missachtung durch die weggewiesene Person, über geeignete Beratungsstellen und über die rechtlichen Möglichkeiten, insbesondere über die Möglichkeit der Anrufung des Zivilrichters.
+- a. \* Verfügung betreffend Wegweisung, Rückkehrverbot, Annäherungsverbot, Kontaktverbot und/oder Rayonverbot, unter Strafandrohung nach Artikel 292 des Schweizerischen Strafgesetzbuches (StGB)[^1] samt Hinweis auf die Artikel 16c und 16d;
+- b. \* Abnahme der Wohnungsschlüssel der weggewiesenen Person bzw. Veranlassung einer Sperre bei Zutrittssystemen;
+- c. \* Orientierung der gefährdeten Person über die Zuständigkeit zur Anordnung von zivilrechtlichen Massnahmen;
+- d. \* Orientierung der geeigneten Fachstelle.
 
-<sup>3a</sup> Das Verfahren und der Entscheid sind nicht öffentlich. \*
+<sup>2</sup> Eine nach Artikel 16 weggewiesene Person erhält Gelegenheit, die nötigen Gegenstände des persönlichen Bedarfs mitzunehmen. Sie hat eine Zustelladresse zu bezeichnen. Unterlässt sie dies, können behördliche Zustellungen während der Dauer der Wegweisung durch Hinterlegung bei der Kantonspolizei erfolgen. \*
 
-<sup>4</sup> Einer allfälligen Beschwerde gegen die Entscheidung des Zwangsmassnahmengerichts betreffend die Wegweisungsmassnahmen kommt keine aufschiebende Wirkung zu.
+<sup>3–4</sup> … \*
 
-###### Art. 16b \* Verlängerung der Wegweisung und des Zutrittsverbotes bei häuslicher Gewalt
+###### Art. 16b \* Zusammenarbeit mit der Kindes- und Erwachsenenschutzbehörde \*
 
-<sup>1</sup> Ersucht die gefährdete Person vor Ablauf der vom Zwangsmassnahmengericht angesetzten Wegweisungsdauer, längstens jedoch innert fünf Tagen nach Zustellung der Wegweisungsverfügung des Zwangsmassnahmengerichts, auf dem zivilrechtlichen Weg um Anordnung von Schutzmassnahmen nach den Artikeln 28 ff., 137 oder 175 ff. ZGB, verlängern sich die Wegweisung und das Zutrittsverbot bis zum zivilrichterlichen Entscheid, längstens jedoch um zehn Tage.
+<sup>1</sup> Kommen Kindesschutz- oder Erwachsenenschutzmassnahmen in Betracht, meldet die Kantonspolizei den Sachverhalt sowie die getroffenen polizeilichen Anordnungen der zuständigen Kindes- und Erwachsenenschutzbehörde. \*
 
-<sup>2</sup> Der Zivilrichter teilt den Betroffenen, dem Zwangsmassnahmengericht und der Kantonspolizei unverzüglich den Eingang des Gesuches und die Verlängerung der Wegweisung mit.
+<sup>2</sup> … \*
 
-###### Art. 16c \* Anwendbares Verfahrensrecht
+###### Art. 16c \* Dauer \*
 
-<sup>1</sup> Für das Verfahren bei der Wegweisung kommen im Übrigen die Bestimmungen der StPO sinngemäss zur Anwendung.
+<sup>1</sup> Die polizeilichen Anordnungen gelten für die Dauer von 20 Tagen. \*
+
+<sup>2</sup> Beantragt die gefährdete Person innert zehn Tagen seit Erlass der polizeilichen Anordnungen zivilrechtliche vorsorgliche Massnahmen, verlängert sich die Dauer der polizeilichen Anordnungen bis zur Erledigung des zivilrechtlichen Verfahrens, unter dem Vorbehalt anderer zivilrechtlicher Anordnungen. Das Kantonsgericht orientiert die Parteien und die Kantonspolizei über den Eingang des Begehrens und die Verlängerung. \*
+
+<sup>3</sup> Die Kantonspolizei kann die polizeilichen Anordnungen in Wiedererwägung ziehen, wenn die gefährdete Person deren Aufhebung ausdrücklich und aus freiem Willen verlangt und sofern anzunehmen ist, dass von der weggewiesenen Person keine Gefährdung mehr ausgeht. \*
+
+###### Art. 16d \* Gerichtliche Überprüfung
+
+<sup>1</sup> Während der Gültigkeitsdauer kann die weggewiesene Person die polizeilichen Anordnungen vom Kantonsgericht gerichtlich überprüfen lassen. Einem solchen Gesuch kommt keine aufschiebende Wirkung zu.
+
+<sup>2</sup> Das Kantonsgericht entscheidet im summarischen Verfahren gemäss der Schweizerischen Zivilprozessordnung (ZPO)[^2]. Es hört die Beteiligten innert dreier Arbeitstage an. Der Entscheid ist innerhalb dreier Arbeitstage nach Anhörung der Beteiligten zu eröffnen.
 
 ###### Art. 17 Polizeigewahrsam
 
@@ -216,7 +229,7 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 <sup>2</sup> Die Art der Ausschreibung richtet sich nach den konkreten Bedürfnissen. Sie kann, sofern notwendig, mit Bild erfolgen. \*
 
-<sup>3</sup> Die Ausschreibung von Personen und Sachen zwecks verdeckter Registrierung im Sinne von Artikel 33 und 34 der Verordnung über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro[^1] ist zulässig. \*
+<sup>3</sup> Die Ausschreibung von Personen und Sachen zwecks verdeckter Registrierung im Sinne von Artikel 33 und 34 der Verordnung über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro[^3] ist zulässig. \*
 
 ###### Art. 19 Zuführung minderjähriger, unter umfassender Beistandschaft Stehende, eingewiesener Personen \*
 
@@ -394,7 +407,7 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 ###### Art. 30 Grundsatz
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG)[^2]. \*
+<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG)[^4]. \*
 
 <sup>2–3</sup> … \*
 
@@ -428,7 +441,7 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 ###### Art. 32b \* Datenbearbeitung von gewaltbereiten Personen
 
-<sup>1</sup> Öffentliche Organe gemäss Artikel 4 IDAG dürfen der Kantonspolizei Personen melden, bei denen Anzeichen für eine Gewaltbereitschaft gegen Dritte vorliegen. Dieses Melderecht gilt auch für Inhaber einer Berufsausübungsbewilligung gemäss Gesundheitsgesetz[^3]. \*
+<sup>1</sup> Öffentliche Organe gemäss Artikel 4 IDAG dürfen der Kantonspolizei Personen melden, bei denen Anzeichen für eine Gewaltbereitschaft gegen Dritte vorliegen. Dieses Melderecht gilt auch für Inhaber einer Berufsausübungsbewilligung gemäss Gesundheitsgesetz[^5]. \*
 
 <sup>2</sup> Die Kantonspolizei prüft die bei ihr eingehenden Meldungen. Hierzu dürfen, soweit notwendig, Personendaten, einschliesslich besonders schützenswerter Personendaten, bearbeitet und mit weiteren Stellen zur fachübergreifenden Konsultation ausgetauscht werden.
 
@@ -468,7 +481,7 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 <sup>2</sup> Für Angehörige der Kantonspolizei besteht eine Wohnsitz- und Versetzungspflicht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und Ausnahmen in der Verordnung.
 
-<sup>3</sup> Bei Pflichtverletzungen können gegen Angehörige der Kantonspolizei Disziplinarmassnahmen angeordnet werden. Als Disziplinarmassnahmen fallen die in Artikel 50 Absatz 1 Personalgesetz[^4] aufgeführten Sanktionen in Betracht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und das Verfahren.
+<sup>3</sup> Bei Pflichtverletzungen können gegen Angehörige der Kantonspolizei Disziplinarmassnahmen angeordnet werden. Als Disziplinarmassnahmen fallen die in Artikel 50 Absatz 1 Personalgesetz[^6] aufgeführten Sanktionen in Betracht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und das Verfahren.
 
 # 7. Ortsgemeinden
 
@@ -478,7 +491,7 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 ###### Art. 37 Kontrolle und Überwachung des ruhenden Verkehrs
 
-<sup>1</sup> Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz über den Strassenverkehr[^5] durch das zuständige Departement die Bewilligung zur Kontrolle und Überwachung des ruhenden Verkehrs auf ihrem Gemeindegebiet erteilt werden.
+<sup>1</sup> Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz über den Strassenverkehr[^7] durch das zuständige Departement die Bewilligung zur Kontrolle und Überwachung des ruhenden Verkehrs auf ihrem Gemeindegebiet erteilt werden.
 
 # 8. Kosten-, Schadenersatz
 
@@ -492,7 +505,7 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 ###### Art. 39 Schadenersatz
 
-<sup>1</sup> Der Kanton haftet nach den Grundsätzen des Gesetzes über die Haftung der Gemeinwesen und ihrer Amtsträger[^6] für Schäden, die von der Kantonspolizei in Ausübung ihres Amtes verursacht werden.
+<sup>1</sup> Der Kanton haftet nach den Grundsätzen des Gesetzes über die Haftung der Gemeinwesen und ihrer Amtsträger[^8] für Schäden, die von der Kantonspolizei in Ausübung ihres Amtes verursacht werden.
 
 <sup>2</sup> Personen, die der Kantonspolizei bei der Erfüllung ihrer Aufgaben Hilfe leisten, haben Anspruch auf Ersatz des Schadens, den sie in Ausübung dieser Tätigkeit erleiden, sofern sie diesen Schaden nicht vorsätzlich oder grobfahrlässig verursachen.
 
@@ -554,19 +567,23 @@ Vom 06.05.2007 (Stand 01.01.2023)
 
 <sup>2</sup> Gegen Verfügungen der Polizei über Rayonverbote, Meldeauflagen und den Polizeigewahrsam gemäss Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen kann binnen zehn Tagen seit deren Mitteilung schriftlich beim Verwaltungsgericht Beschwerde erhoben werden. \*
 
-<sup>3</sup> Beschwerden gegen Verfügungen gemäss Absatz 2 kommt aufschiebende Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird und wenn das Verwaltungsgericht diese in einem Zwischenentscheid ausdrücklich gewährt. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^7]. \*
+<sup>3</sup> Beschwerden gegen Verfügungen gemäss Absatz 2 kommt aufschiebende Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird und wenn das Verwaltungsgericht diese in einem Zwischenentscheid ausdrücklich gewährt. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^9]. \*
 
 # 11. Schlussbestimmungen
 
 ###### Art. 45 \* …
 
-###### Art. 46 Änderung bisherigen Rechts[^8]
+###### Art. 45a \* Übergangsbestimmung zur Änderung vom 4. Mai 2025
+
+<sup>1</sup> Für Verfahren nach Artikel 16, 16a–16d, welche bei Inkrafttreten dieser Bestimmungen rechtshängig sind, findet das bisherige Recht bis zum rechtskräftigen Abschluss des Verfahrens Anwendung.
+
+###### Art. 46 Änderung bisherigen Rechts[^10]
 
 ###### Art. 47 Inkrafttreten
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2008[^9]
+Datum des Inkrafttretens: 1. Mai 2008[^11]
 
 SBE X/5 279
 
@@ -654,6 +671,30 @@ SBE X/5 279
 | 05.09.2021 | 01.01.2023 | Art. 31 Abs. 2 | geändert | SBE 2022 47 |
 | 05.09.2021 | 01.01.2023 | Art. 31 Abs. 3 | geändert | SBE 2022 47 |
 | 05.09.2021 | 01.01.2023 | Art. 32b Abs. 1 | geändert | SBE 2022 47 |
+| 04.05.2025 | 01.10.2025 | Art. 16 | Sachüberschrift geänd. | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16 Abs. 1 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16 Abs. 2 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16 Abs. 3 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16 Abs. 5 | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a | Sachüberschrift geänd. | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 1 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 1, a. | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 1, b. | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 1, c. | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 1, d. | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 2 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 3 | aufgehoben | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 3a | aufgehoben | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16a Abs. 4 | aufgehoben | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16b | Sachüberschrift geänd. | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16b Abs. 1 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16b Abs. 2 | aufgehoben | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16c | Sachüberschrift geänd. | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16c Abs. 1 | geändert | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16c Abs. 2 | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16c Abs. 3 | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 16d | eingefügt | SBE 2025 19 |
+| 04.05.2025 | 01.10.2025 | Art. 45a | eingefügt | SBE 2025 19 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -666,12 +707,35 @@ SBE X/5 279
 | Art. 7a | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 14 |
 | Art. 13 Abs. 3 | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 14 |
 | Art. 14a | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 14 |
+| Art. 16 | 04.05.2025 | 01.10.2025 | Sachüberschrift geänd. | SBE 2025 19 |
+| Art. 16 Abs. 1 | 04.05.2025 | 01.10.2025 | geändert | SBE 2025 19 |
+| Art. 16 Abs. 2 | 04.05.2025 | 01.10.2025 | geändert | SBE 2025 19 |
+| Art. 16 Abs. 3 | 04.05.2025 | 01.10.2025 | geändert | SBE 2025 19 |
 | Art. 16 Abs. 4 | 02.05.2010 | 01.01.2011 | aufgehoben | SBE XI/6 404 |
+| Art. 16 Abs. 5 | 04.05.2025 | 01.10.2025 | eingefügt | SBE 2025 19 |
 | Art. 16a | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 404 |
+| Art. 16a | 04.05.2025 | 01.10.2025 | Sachüberschrift geänd. | SBE 2025 19 |
+| Art. 16a Abs. 1 | 04.05.2025 | 01.10.2025 | geändert | SBE 2025 19 |
+| Art. 16a Abs. 1, a. | 04.05.2025 | 01.10.2025 | eingefügt | SBE 2025 19 |
+| Art. 16a Abs. 1, b. | 04.05.2025 | 01.10.2025 | eingefügt | SBE 2025 19 |
+| Art. 16a Abs. 1, c. | 04.05.2025 | 01.10.2025 | eingefügt | SBE 2025 19 |
+| Art. 16a Abs. 1, d. | 04.05.2025 | 01.10.2025 | eingefügt | SBE 2025 19 |
 | Art. 16a Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
+| Art. 16a Abs. 2 | 04.05.2025 | 01.10.2025 | geändert | SBE 2025 19 |
+| Art. 16a Abs. 3 | 04.05.2025 | 01.10.2025 | aufgehoben | SBE 2025 19 |
 | Art. 16a Abs. 3a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
+| Art. 16a Abs. 3a | 04.05.2025 | 01.10.2025 | aufgehoben | SBE 2025 19 |
+| Art. 16a Abs. 4 | 04.05.2025 | 01.10.2025 | aufgehoben | SBE 2025 19 |
 | Art. 16b | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 404 |
+| Art. 16b | 04.05.2025 | 01.10.2025 | Sachüberschrift geänd. | SBE 2025 19 |
+| Art. 16b Abs. 1 | 04.05.2025 | 01.10.2025 | geändert | SBE 2025 19 |
+| Art. 16b Abs. 2 | 04.05.2025 | 01.10.2025 | aufgehoben | SBE 2025 19 |
 | Art. 16c | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 404 |
+| Art. 16c | 04.05.2025 | 01.10.2025 | Sachüberschrift geänd. | SBE 2025 19 |
+| Art. 16c Abs. 1 | 04.05.2025 | 01.10.2025 | geändert | SBE 2025 19 |
+| Art. 16c Abs. 2 | 04.05.2025 | 01.10.2025 | eingefügt | SBE 2025 19 |
+| Art. 16c Abs. 3 | 04.05.2025 | 01.10.2025 | eingefügt | SBE 2025 19 |
+| Art. 16d | 04.05.2025 | 01.10.2025 | eingefügt | SBE 2025 19 |
 | Art. 17 Abs. 2a | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 14 |
 | Art. 18 Abs. 2 | 01.05.2016 | 01.01.2017 | geändert | SBE 2016 14 |
 | Art. 18 Abs. 3 | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 14 |
@@ -739,13 +803,16 @@ SBE X/5 279
 | Art. 44 Abs. 2 | 03.05.2009 | 01.01.2010 | geändert | SBE XI/2 143 |
 | Art. 44 Abs. 3 | 03.05.2009 | 01.01.2010 | eingefügt | SBE XI/2 143 |
 | Art. 45 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
+| Art. 45a | 04.05.2025 | 01.10.2025 | eingefügt | SBE 2025 19 |
 
-[^1]: N-SIS-Verordnung, SR 362.0
-[^2]: GS I F/1
-[^3]: GS VIII A/1/1
-[^4]: GS II A/6/1
-[^5]: GS VII D/11/1
-[^6]: GS II F/2
-[^7]: GS III G/1
-[^8]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
-[^9]: B des RR vom 29. April 2008
+[^1]: SR 311.0
+[^2]: SR 272
+[^3]: N-SIS-Verordnung, SR 362.0
+[^4]: GS I F/1
+[^5]: GS VIII A/1/1
+[^6]: GS II A/6/1
+[^7]: GS VII D/11/1
+[^8]: GS II F/2
+[^9]: GS III G/1
+[^10]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^11]: B des RR vom 29. April 2008
