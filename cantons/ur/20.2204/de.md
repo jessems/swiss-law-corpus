@@ -1,10 +1,10 @@
 ---
 jurisdiction: "UR"
 number: "20.2204"
-title: "REGLEMENT über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
+title: "Reglement über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2023-10-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.2204/versions/485/show_as_json"
+version: "2025-10-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.2204/versions/1101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18170"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Zulassung von Leistungserbringern zur Tätigkeit zulasten
 
 (Zulassungsreglement)
 
-Vom 26.09.2023 (Stand 01.10.2023)
+Vom 26.09.2023 (Stand 01.10.2025)
 
 Der Regierungsrat des Kantons Uri,
 
@@ -59,7 +59,7 @@ beschliesst:
 | Fachgebiet | Vollzeitäquivalente |
 |---|---|
 | Kardiologie | 3.6 |
-| Neurochirurgie | 0.2 |
+| Neurochirurgie | 0.3 \* |
 | Radiologie | 1.9 |
 
 <sup>2</sup> Eine Erhöhung des Beschäftigungsgrads ist bewilligungspflichtig. Meldepflichtig sind Reduktionen des Beschäftigungsgrads.
@@ -81,9 +81,11 @@ AB 06.10.2023
 | Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
 | 26.09.2023 | 01.10.2023 | Erlass | Erstfassung | AB 06.10.2023 |
+| 26.08.2025 | 01.10.2025 | Artikel 6 Abs. 1, Tabelle, "Neurochirurgie" / "Vollzeitäquivalente" | geändert | AB 05.09.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.09.2023 | 01.10.2023 | Erstfassung | AB 06.10.2023 |
+| Artikel 6 Abs. 1, Tabelle, "Neurochirurgie" / "Vollzeitäquivalente" | 26.08.2025 | 01.10.2025 | geändert | AB 05.09.2025 |
