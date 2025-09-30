@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convenzione internazionale del 2004 del 13 febbraio 2004 per il controllo e la gestione delle acque di zavorra e dei sedimenti delle navi (con all.)"
 lang: "it"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2017-459-20250201-it-xml.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20251001/it/xml/fedlex-data-admin-ch-eli-cc-2017-459-20251001-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale del 2004<br>per il controllo e la gestione delle acqu
 
 Conclusa a Londra il 13 febbraio 2004<br>Approvata dall’Assemblea federale il 22 marzo 2013<sup>[^1]</sup><br>Strumento di adesione depositato dalla Svizzera il 24 settembre 2013<br>Entrata in vigore per la Svizzera l’8 settembre 2017
 
-(Stato 1° febbraio 2025)
+(Stato 1° ottobre 2025)
 
 Le Parti alla presente Convenzione,
 
@@ -429,7 +429,7 @@ Campo d’applicazione il 18 luglio 2024
 | Nuova Zelanda | 9 gennaio | 2017 A | 8 settembre | 2017 |
 | Oman | 1° febbraio | 2022 A | 1° maggio | 2022 |
 | Paesi Bassi | 10 maggio | 2010 | 8 settembre | 2017 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 20 febbraio | 2014 | 8 settembre | 2017 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 20 febbraio | 2014 | 8 settembre | 2017 |
 | Palau | 28 settembre | 2011 A | 8 settembre | 2017 |
 | Panama* | 19 ottobre | 2016 A | 8 settembre | 2017 |
 | Perù | 10 giugno | 2016 A | 8 settembre | 2017 |
@@ -459,7 +459,7 @@ Campo d’applicazione il 18 luglio 2024
 | Turchia* | 14 ottobre | 2014 A | 8 settembre | 2017 |
 | Tuvalu | 2 dicembre | 2005 A | 8 settembre | 2017 |
 | Vietnam | 24 gennaio | 2024 A | 24 aprile | 2024 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati <br>internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 2013 5523
 [^2]: RS 0.747.305.15
