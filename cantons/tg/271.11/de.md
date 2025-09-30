@@ -1,27 +1,29 @@
 ---
 jurisdiction: "TG"
 number: "271.11"
-title: "Verordnung des Obergerichts über die Zivil- und Strafrechtspflege"
+title: "Zivil- und Strafrechtspflegeverordnung"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/271.11/versions/2639/show_as_json"
+version: "2025-10-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/271.11/versions/2943/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18510"
 format: "lexwork"
 ---
 
 271.11
 
-Verordnung des Obergerichts über die Zivil- und Strafrechtspflege
+Zivil- und Strafrechtspflegeverordnung \*
 
 (ZSRV)
 
-vom 27.05.2010 (Stand 01.04.2023)
+vom 27.05.2010 (Stand 01.10.2025)
+
+Erlassen vom Obergericht gestützt auf § 2 Abs. 4 des Gesetzes über die Zivil- und Strafrechtspflege (ZSRG)[^1].
 
 # 1. Allgemeine Bestimmungen
 
 ###### § 1 Begriffe
 
-<sup>1</sup> Als Schlichtungsbehörde im Sinn dieser Verordnung gelten die Schlichtungsbehörden in Miet- und Pachtsachen und die Schlichtungsbehörde gemäss Gleichstellungsgesetz[^1]. Gerichte sind das Obergericht, das Zwangsmassnahmengericht und die Bezirksgerichte. \*
+<sup>1</sup> Als Schlichtungsbehörde im Sinn dieser Verordnung gelten die Schlichtungsbehörden in Miet- und Pachtsachen und die Schlichtungsbehörde gemäss Gleichstellungsgesetz (GlG)[^2]. Gerichte sind das Obergericht, das Zwangsmassnahmengericht und die Bezirksgerichte. \*
 
 ###### § 1a \* Amtsgelübde
 
@@ -77,15 +79,15 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>5</sup> Das Präsidium des Obergerichts ist zuständig zur Anordnung obligatorischer und zur Bewilligung freiwilliger Weiterbildung bezüglich der Mitarbeiterinnen und Mitarbeiter des Obergerichts.
 
-###### § 7 Weiterbildung der übrigen Behörden
+###### § 7 Weiterbildung der Friedensrichterinnen und Friedensrichter \*
 
-<sup>1</sup> Das Präsidium des Bezirksgerichts sorgt für eine geeignete Weiterbildung der Friedensrichterin oder des Friedensrichters in seinem Bezirk. \*
+<sup>1</sup> Die Friedensrichterinnen und Friedensrichter haben jedes Jahr mindestens eine Weiterbildungsveranstaltung zu besuchen, die durch das Bezirksgerichtspräsidium zu bewilligen ist. \*
 
 <sup>2</sup> Das Obergerichtspräsidium führt mindestens einmal jährlich einen Austausch mit den Friedensrichterinnen und Friedensrichtern durch. \*
 
 ###### § 8 Dolmetscherregister
 
-<sup>1</sup> Die Obergerichtskanzlei führt ein Dolmetscherregister. In dieses Register werden handlungsfähige, gut beleumdete Personen aufgenommen, welche die deutsche Sprache und eine Fremdsprache grundsätzlich in Wort und Schrift beherrschen und Gewähr für eine korrekte und vollständige Übersetzung bieten. Über die Aufnahme in das Register und die allfällige Löschung entscheidet das Obergerichtspräsidium. Das Register ist nicht öffentlich und gibt den eingetragenen Personen keinen Anspruch auf entsprechenden Einsatz.
+<sup>1</sup> Das Obergericht führt ein Dolmetscherregister. In dieses Register werden handlungsfähige Personen mit einem guten Leumund aufgenommen, die die deutsche Sprache und eine Fremdsprache in Wort und Schrift beherrschen und Gewähr für eine korrekte und vollständige Übersetzung bieten. Über die Aufnahme in das Register und die allfällige Löschung entscheidet das Obergerichtspräsidium. Das Register ist nicht öffentlich und gibt den eingetragenen Personen keinen Anspruch auf entsprechenden Einsatz. \*
 
 <sup>2</sup> Das Obergericht regelt die Einzelheiten in einer weiteren Verordnung. \*
 
@@ -103,7 +105,7 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>3</sup> Die Obergerichtskanzlei stellt Rechtskraftbescheinigungen für die Entscheide des Obergerichts sowie für erstinstanzliche Entscheide aus, welche der Berufung oder der Beschwerde unterliegen. Vorbehalten bleibt Abs. 4. \*
 
-<sup>4</sup> Wird bei einem Entscheid keine schriftliche Begründung verlangt oder keine Berufung angemeldet, wird die Rechtskraftbescheinigung seitens der Behörde ausgestellt, welche den Entscheid erlassen hat. \*
+<sup>4</sup> Wird keine Berufung angemeldet oder im abgekürzten Verfahren keine Berufung erklärt, wird die Rechtskraftbescheinigung seitens der Behörde ausgestellt, die den Entscheid erlassen hat. \*
 
 <sup>5</sup> Bei Strafbefehlen bescheinigt die zuständige Staatsanwaltschaft die Rechtskraft.
 
@@ -115,13 +117,13 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 ###### § 9a \* Vollstreckbarkeitsbescheinigungen bei Zivilentscheiden
 
-<sup>1</sup> Dasjenige Gericht, das den zu vollstreckenden Entscheid getroffen hat, bescheinigt die Vollstreckbarkeit.
+<sup>1</sup> Dasjenige Gericht oder dasjenige Friedensrichteramt, das den zu vollstreckenden Entscheid getroffen hat, bescheinigt die Vollstreckbarkeit. \*
 
 <sup>2</sup> Das Obergericht stellt die Vollstreckbarkeitsbescheinigung aus, wenn ein Entscheid bei ihm angefochten worden ist und es die vorläufige Vollstreckung bewilligt hat.
 
 <sup>3</sup> Das Obergericht bescheinigt in Scheidungsverfahren von Amtes wegen, dass und in welchem Umfang ein Entscheid teilweise vollstreckbar ist, sobald die Anträge feststehen. In den übrigen Verfahren erfolgt diese Bescheinigung nur auf Antrag.
 
-<sup>4</sup> Die Vollstreckbarkeitsbescheinigung ist unter den Voraussetzungen von Art. 336 Abs. 1 der Schweizerischen Zivilprozessordnung (ZPO)[^2] auszustellen. Das bescheinigende Gericht klärt ab, ob diese Voraussetzungen gegeben sind.
+<sup>4</sup> Die Vollstreckbarkeitsbescheinigung ist unter den Voraussetzungen von Art. 336 Abs. 1 der Schweizerischen Zivilprozessordnung (ZPO)[^3] auszustellen. Das bescheinigende Gericht klärt ab, ob diese Voraussetzungen gegeben sind.
 
 <sup>5</sup> Vollstreckbarkeitsbescheinigungen mit präzisem Datum werden nur auf Verlangen und gegen Gebühr ausgestellt.
 
@@ -141,23 +143,23 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 ###### § 11a \* Unentgeltliche Rechtspflege
 
-<sup>1</sup> Bewilligt das Gericht die unentgeltliche Rechtspflege, setzt es im Endentscheid dennoch die Verfahrenskosten fest. \*
+<sup>1</sup> Bewilligt das Gericht die unentgeltliche Rechtspflege, setzt es im Endentscheid dennoch die Gerichtskosten fest. \*
 
-<sup>2</sup> Entscheide, mit denen zufolge Gewährung der unentgeltlichen Rechtspflege auf Verfahrenskosten verzichtet wird oder Offizialanwaltsentschädigungen zugesprochen werden, sind auszugsweise der zuständigen Stelle der Finanzverwaltung zuzustellen.
+<sup>2</sup> Entscheide, mit denen zufolge Gewährung der unentgeltlichen Rechtspflege auf Gerichtskosten verzichtet wird oder Offizialanwaltsentschädigungen zugesprochen werden, sind auszugsweise der zuständigen Stelle der Finanzverwaltung zuzustellen. \*
 
-###### § 12 \* Inkasso von Gebühren und Bussen in Zivilsachen
+###### § 12 \* Inkasso von Gerichtskosten und Bussen in Zivilsachen \*
 
 <sup>1</sup> Das Inkasso im Bereich der Zivilrechtspflege obliegt den Gerichten sowie den Friedensrichterämtern und Schlichtungsbehörden.
 
 <sup>2</sup> Die Rechtsmittelinstanz regelt in ihrem Entscheid, welche Kosten durch welche Instanz bezogen werden.
 
-###### § 12a \* Inkasso von Gebühren und Bussen in Strafsachen
+###### § 12a \* Inkasso von Verfahrenskosten und Bussen in Strafsachen \*
 
 <sup>1</sup> Das Inkasso im Bereich der Strafrechtspflege erfolgt grundsätzlich durch die zuständige Staatsanwaltschaft, auch hinsichtlich der von den Gerichten verhängten Ordnungsbussen. Die Gerichte halten im Dispositiv der Entscheide für die Staatsanwaltschaft gegebenenfalls ausdrücklich fest, welche Kosten durch Verrechnung mit den erhobenen Kostenvorschüssen bereits bezahlt sind.
 
 <sup>2</sup> Ist die Staatsanwaltschaft an einem Verfahren nicht beteiligt, werden die Kosten und Ordnungsbussen durch die Gerichte bezogen.
 
-<sup>3</sup> Das Zwangsmassnahmengericht besorgt das Inkasso der von ihm ausgesprochenen Gebühren und Bussen selbst.
+<sup>3</sup> Das Zwangsmassnahmengericht besorgt das Inkasso seiner Verfahrenskosten und Bussen selbst. \*
 
 ###### § 12b \* Auszahlung von Parteientschädigungen und Offizialhonoraren
 
@@ -165,13 +167,13 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>2</sup> Für die Auszahlung von Honoraren aus Offizialmandaten ist die Rechtskraft des Entscheids nicht abzuwarten.
 
-###### § 12c \* Stundung und Erlass
+###### § 12c \* Stundung, Erlass und Abschreibung von Gerichtskosten \*
 
 <sup>1</sup> … \*
 
-<sup>2</sup> In Zivilsachen sowie in den Fällen von § 12a Abs. 2 entscheidet ein Berufsrichter oder eine Berufsrichterin des Gerichts, das kantonal letztinstanzlich mit der Sache befasst war, über die Stundung und den Erlass der Verfahrenskosten. \*
+<sup>2</sup> In Zivilsachen sowie in den Fällen von § 12a Abs. 2 entscheidet ein Berufsrichter oder eine Berufsrichterin des Gerichts, das kantonal letztinstanzlich mit der Sache befasst war, über die Stundung, den Erlass und die Abschreibung der Gerichtskosten. \*
 
-<sup>3</sup> Über die Stundung und den Erlass der von ihnen gesprochenen Gebühren entscheiden die Friedensrichterämter und die Schlichtungsbehörden je für ihren Bereich.
+<sup>3</sup> Über die Stundung, den Erlass und die Abschreibung ihrer Gerichtskosten entscheiden die Friedensrichterämter und die Schlichtungsbehörden je für ihren Bereich. \*
 
 ###### § 13 Verzinsung und Verjährung von Gerichtskosten und Ordnungsbussen
 
@@ -181,7 +183,11 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 ###### § 14 Kanzleigebühren
 
-<sup>1</sup> Für Kanzleigebühren gilt § 5 der Verordnung des Regierungsrates über die Gebühren der kantonalen Verwaltungsbehörden[^3].
+<sup>1</sup> Die Kanzleigebühren betragen: \*
+
+- 1. \* Rechtskraftbescheinigungen oder Vollstreckbarkeitsbescheinigungen mit exaktem Datum des Eintritts der Rechtskraft oder der Vollstreckbarkeit
+- 2. \* Kopien in der Regel pro Kopie
+- 3. \* Duplikate
 
 <sup>2</sup> Von in- und ausländischen Behörden werden für Aktenkopien in der Regel keine Gebühren erhoben.
 
@@ -225,6 +231,46 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 ## 2.1. Friedensrichterämter
 
+###### § 16c \* Grundsätze der Organisation
+
+<sup>1</sup> Die Friedensrichterämter unterstehen in administrativ-organisatorischer Hinsicht dem Amt für Friedensrichterwesen.
+
+<sup>2</sup> Die administrativ-organisatorische Leitung des Amts für Friedensrichterwesen wird von der Leiterin oder vom Leiter der Fachstelle Personal der Abteilung Zentrale Dienste des Obergerichts wahrgenommen. Das Obergericht regelt die Stellvertretung.
+
+###### § 16d \* Gesamter Beschäftigungsgrad der Friedensrichterinnen und Friedensrichter
+
+<sup>1</sup> Der gesamte Beschäftigungsgrad der Friedensrichterinnen und Friedensrichter beträgt:
+
+- 1. für das Friedensrichteramt Bezirk Arbon
+- 2. für das Friedensrichteramt Bezirk Frauenfeld
+- 3. für das Friedensrichteramt Bezirk Kreuzlingen
+- 4. für das Friedensrichteramt Bezirk Münchwilen
+- 5. für das Friedensrichteramt Bezirk Weinfelden
+
+<sup>2</sup> Das Obergerichtspräsidium kann auf begründeten Antrag und nach Rücksprache mit dem Bezirksgerichtspräsidium eine befristete Pensenerhöhung bewilligen.
+
+<sup>3</sup> Ein Teil des für das Friedensrichteramt bestehenden Beschäftigungsgrads kann für Kanzleiarbeiten an eine gewählte Friedensrichterin oder an einen gewählten Friedensrichter eines anderen Bezirks oder an eine Sachbearbeiterin oder einen Sachbearbeiter delegiert werden.
+
+###### § 16e \* Zuständigkeiten
+
+<sup>1</sup> Das Obergericht übernimmt im Rahmen der Oberaufsicht insbesondere folgende Aufgaben:
+
+- 1. Erstellen des konsolidierten Budgets der Friedensrichterämter
+- 2. Bereitstellen der angemessenen Arbeitsmittel, Räume und IT-Infrastruktur sowie der übrigen für die Erfüllung der Aufgaben erforderlichen Mittel
+- 3. Beraten und Genehmigen von Anträgen unter Vorbehalt von § 6 Abs. 2 der Rechtsstellungsverordnung (RSV)[^4] und Erlass personalrechtlicher Entscheide nach Rücksprache mit den Bezirksgerichtspräsidien
+
+<sup>2</sup> Das Obergericht kann gegenüber den Friedensrichterämtern Weisungen erlassen und die Umsetzung einzelner Aufgaben der Oberaufsicht an die jeweiligen Bezirksgerichtspräsidien oder an die Leitung des Amts für Friedensrichterwesen delegieren.
+
+<sup>3</sup> Die Bezirksgerichtspräsidien üben im Rahmen der Aufsicht die übrigen ihnen in dieser Verordnung zugewiesenen Aufgaben aus.
+
+<sup>4</sup> Die Leitung des Amts für Friedensrichterwesen übernimmt insbesondere folgende Aufgaben:
+
+- 1. Koordination unter den Friedensrichterämtern
+- 2. Vertretung der Friedensrichterinnen und Friedensrichter nach aussen
+- 3. Umsetzung der personalrechtlichen Vorgaben
+- 4. Anstellung von Kanzleipersonal nach Rücksprache mit den Friedensrichterinnen und Friedensrichtern
+- 5. Unterstützung des Obergerichts bei der Oberaufsicht
+
 ###### § 17 Stellvertretung der Friedensrichterämter sowie Ausstand \*
 
 <sup>1</sup> Das Friedensrichteramt Frauenfeld ist Stellvertretung für das Friedensrichteramt Münchwilen, das Friedensrichteramt Münchwilen für das Friedensrichteramt Weinfelden, das Friedensrichteramt Weinfelden für das Friedensrichteramt Arbon, das Friedensrichteramt Arbon für das Friedensrichteramt Kreuzlingen und das Friedensrichteramt Kreuzlingen für das Friedensrichteramt Frauenfeld. \*
@@ -235,7 +281,9 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 ###### § 17a \* Ausbildung
 
-<sup>1</sup> Neu gewählte Friedensrichterinnen und Friedensrichter haben nach Absprache mit dem Obergerichtspräsidium innert drei Jahren nach Amtsantritt einen zertifizierten Lehrgang (CAS Friedensrichter) zu absolvieren. Von diesem Kurs sind Friedensrichterinnen und Friedensrichter befreit, welche im Zeitpunkt der Wahl bereits ein Friedensrichteramt führen oder über einen rechtswissenschaftlichen Masterabschluss einer schweizerischen Hochschule verfügen.
+<sup>1</sup> Neu gewählte Friedensrichterinnen und Friedensrichter haben nach Absprache mit dem Obergerichtspräsidium innert dreier Jahre nach Amtsantritt einen zertifizierten Lehrgang zu absolvieren (CAS Friedensrichter oder eine gleichwertige Ausbildung). Wer zum Zeitpunkt der Wahl ein Friedensrichteramt führt, ist von dieser Verpflichtung befreit. \*
+
+<sup>2</sup> Über die Gleichwertigkeit der Ausbildung beziehungsweise die Befreiung von der Teilnahme an einem zertifizierten Lehrgang entscheidet das Obergerichtspräsidium. \*
 
 ## 2.2. Schlichtungsbehörden
 
@@ -287,7 +335,7 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>1</sup> An den Plenarsitzungen der Gerichte nehmen die Berufsrichterinnen und Berufsrichter sowie die nebenamtlichen Mitglieder und mit beratender Stimme die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber sowie nach Bedarf auch die übrigen Gerichtsschreiberinnen und Gerichtsschreiber teil.
 
-<sup>2</sup> Im Plenum erfolgt der Erlass der Geschäftsordnung, die Wahl des Vizepräsidiums und die Behandlung von Verwaltungsgeschäften von besonderer Bedeutung. Die Anstellung von Gerichtsschreiberinnen und Gerichtsschreibern erfolgt durch die Berufsrichterinnen und Berufsrichter. \*
+<sup>2</sup> Im Plenum erfolgt der Erlass der Geschäftsordnung, die Wahl des Vizepräsidiums respektive beim Obergericht der beiden Vizepräsidien und die Behandlung von Verwaltungsgeschäften von besonderer Bedeutung. Die Anstellung von Gerichtsschreiberinnen und Gerichtsschreibern erfolgt durch die Berufsrichterinnen und Berufsrichter. \*
 
 <sup>3</sup> Dem Plenum können weitere Verwaltungsgeschäfte vorgelegt werden.
 
@@ -299,9 +347,13 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>3</sup> Es vertritt das Gericht nach aussen.
 
-<sup>4</sup> Das Präsidium ist für das Finanz- und Personalwesen zuständig. Es stellt das Kanzleipersonal an und regelt den Einsatz der Gerichtsschreiberinnen und Gerichtsschreiber, soweit dieser nicht durch die Geschäftsordnung festgelegt wird.
+<sup>4</sup> Das Präsidium ist für das Finanz- und Personalwesen zuständig. Es stellt das Kanzleipersonal an und regelt den Einsatz der Gerichtsschreiberinnen und Gerichtsschreiber, soweit die Geschäftsordnung nichts anderes bestimmt. \*
 
-<sup>5</sup> Das Präsidium wird bei Verhinderung durch das Vizepräsidium vertreten. Ist auch dieses verhindert, ist die amtsälteste Berufsrichterin oder der amtsälteste Berufsrichter zuständig. Beim Zwangsmassnahmengericht erfolgt die Vertretung durch ein anderes Mitglied des Gerichts.
+<sup>5</sup> Bei den Bezirksgerichten wird das Präsidium bei Verhinderung durch das Vizepräsidium vertreten. Ist auch dieses verhindert, ist die amtsälteste Berufsrichterin oder der amtsälteste Berufsrichter zuständig. \*
+
+<sup>6</sup> Beim Zwangsmassnahmengericht erfolgt die Vertretung durch ein anderes Mitglied des Gerichts. \*
+
+<sup>7</sup> Das Präsidium des Obergerichts wird bei Verhinderung durch das erste Vizepräsidium vertreten. Ist dieses verhindert, erfolgt die Vertretung durch das zweite Vizepräsidium. Das Präsidium des Obergerichts kann einzelne Verwaltungsgeschäfte an eines der beiden Vizepräsidien delegieren. \*
 
 ###### § 27 \* …
 
@@ -375,7 +427,7 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>3</sup> Diese Regeln gelten sinngemäss auch, wenn für eine besondere Zusammensetzung ein Mitglied eines Bezirksgerichts als ausserordentliches Ersatzmitglied eines anderen Bezirksgerichts bezeichnet werden muss. Die Reihenfolge des Einsatzes von solchen Ersatzmitgliedern richtet sich nach dem Dienstalter.
 
-<sup>4</sup> Gegen den Entscheid über die Bestellung eines Ersatzgerichts kann Beschwerde nach Art. 319 ff. ZPO an das Obergerichten geführt werden. \*
+<sup>4</sup> Gegen den Entscheid über die Bestellung eines Ersatzgerichts kann Beschwerde nach Art. 319 ff. ZPO an das Obergericht geführt werden. \*
 
 ## 2.5. Zwangsmassnahmengericht
 
@@ -407,9 +459,9 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>3</sup> Das Obergerichtspräsidium weist die Fälle gemäss der Geschäftsordnung zu.
 
-<sup>4</sup> Ein Mitglied der für Beschwerden in Strafsachen zuständigen Abteilung ist Einzelgericht in den von der Schweizerischen Strafprozessordnung (StPO)[^4] vorgesehenen Fällen.
+<sup>4</sup> Ein Mitglied der für Beschwerden in Strafsachen zuständigen Abteilung ist Einzelgericht in den von der Schweizerischen Strafprozessordnung (StPO)[^5] vorgesehenen Fällen.
 
-<sup>5</sup> Ein Mitglied der dafür zuständigen Abteilung des Obergerichts entscheidet als Einzelrichter oder Einzelrichterin über Gesuche um Erlass und Stundung von Verfahrenskosten, Beschwerden gegen Entscheide betreffend Konkurseröffnungen nach vorgängiger Betreibung sowie nach Art. 190 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)[^5] und definitive Rechtsöffnungen sowie Beschwerden gegen Entscheide betreffend den Rechtsschutz in klaren Fällen. \*
+<sup>5</sup> Ein Mitglied der dafür zuständigen Abteilung des Obergerichts entscheidet als Einzelrichter oder Einzelrichterin über Gesuche um Erlass und Stundung von Gerichtskosten, Beschwerden gegen Entscheide betreffend Konkurseröffnungen nach vorgängiger Betreibung sowie nach Art. 190 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)[^6] und definitive Rechtsöffnungen sowie Beschwerden gegen Entscheide betreffend den Rechtsschutz in klaren Fällen. \*
 
 ###### § 41 Berufsrichterinnen und Berufsrichter
 
@@ -443,7 +495,7 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 ###### § 45 Aktenführung und Archivierung
 
-<sup>1</sup> Die Friedensrichterämter führen für jedes Jahr eine chronologisch geordnete Sammlung der Protokolle der Schlichtungsverfahren einschliesslich Klagebewilligungen, Urteilsvorschlägen und Entscheiden (Vorstandsprotokoll). Sie sorgen für eine saubere Ordnung der übrigen Akten und Korrespondenzen gemäss dem vom Staatsarchiv erarbeiteten Registraturplan.
+<sup>1</sup> Die Friedensrichterämter führen für jedes Jahr eine chronologisch geordnete Sammlung der Protokolle der Schlichtungsverfahren einschliesslich Klagebewilligungen, Entscheidvorschlägen und Entscheiden (Vorstandsprotokoll). Sie sorgen für eine saubere Ordnung der übrigen Akten und Korrespondenzen gemäss dem vom Staatsarchiv erarbeiteten Registraturplan. \*
 
 <sup>2</sup> Die Sammlung der Vorstandsprotokolle ist mit einem alphabetischen Namensregister zu versehen und gemäss den Weisungen des Staatsarchivs zu binden.
 
@@ -483,9 +535,9 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>2</sup> Die Schlichtungsbehörde kann das entsprechende Konto auch bei einer Gemeindekasse führen.
 
-###### § 47 Verfahrenskosten
+###### § 47 Gerichtskosten \*
 
-<sup>1</sup> Allfällige Gebühren der Schlichtungsbehörden in Miet- und Pachtsachen für das Entscheidverfahren richten sich sinngemäss nach denjenigen für die Friedensrichterämter gemäss der Verordnung des Grossen Rates über die Gebühren der Strafuntersuchungs- und Gerichtsbehörden (VGG)[^6]. Die Gebühreneinnahmen fallen der Politischen Gemeinde zu. \*
+<sup>1</sup> Allfällige Gerichtskosten der Schlichtungsbehörden in Miet- und Pachtsachen für das Entscheidverfahren richten sich sinngemäss nach denjenigen für die Friedensrichterämter gemäss der Verordnung des Grossen Rates über die Gebühren der Strafverfolgungs- und Gerichtsbehörden (VGG)[^7]. Die Gebühreneinnahmen fallen der Politischen Gemeinde zu. \*
 
 ###### § 47a \* Verfahrensdauer und unentgeltliche Prozessführung
 
@@ -495,15 +547,13 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 ## 3.3. Geschäftsführung der Gerichte
 
-###### § 48 Register und Manuale
+###### § 48 Manuale und Entscheidsammlungen \*
 
-<sup>1</sup> Die Präsidien des Obergerichts und der Bezirksgerichte führen ein Einschreibungsregister, die Gerichtsmanuale für das Einzelgericht und die Dreierbesetzung und gegebenenfalls für die Fünferbesetzung sowie die Sammlung der Urteile und die Sammlung der Verfügungen im summarischen Verfahren.
+<sup>1</sup> Die Gerichte führen physische oder elektronische Gerichtsmanuale für das Einzelgericht und die Dreierbesetzung und gegebenenfalls für die Fünferbesetzung. Für das Staatsarchiv erstellen sie Sammlungen der das Verfahren abschliessenden Entscheide jeweils samt Inhaltsverzeichnis. \*
 
-<sup>2</sup> Das Präsidium des Zwangsmassnahmengerichts führt ein Einschreibungsregister und ein Gerichtsmanual.
+<sup>2</sup> … \*
 
-###### § 49 Einschreibungsregister
-
-<sup>1</sup> Das Einschreibungsregister wird elektronisch geführt. Es enthält mit fortlaufenden Fallnummern den Tag des Posteingangs und der Einschreibung des Verfahrens, die Angaben über die Parteien und den Streitgegenstand sowie die Daten der Zwischenentscheide und des verfahrenserledigenden Entscheids sowie von dessen Rechtskraft.
+###### § 49 \* …
 
 ###### § 50 Gerichtsmanual
 
@@ -525,7 +575,7 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>2</sup> Vorbehalten bleiben Kontakte mit den Parteien im Rahmen der Prozessleitung oder zu Vergleichsgesprächen oder Empfehlungen, die Klage oder das Rechtsmittel zurückzuziehen, wenn diese aussichtslos sind und die Rechtslage klar ist.
 
-<sup>3</sup> Vorbehalten bleiben ausserdem Äusserungen gegenüber Dritten, welche sich auf die Informationsverordnung stützen.
+<sup>3</sup> Vorbehalten bleiben ausserdem Äusserungen gegenüber Dritten, die sich auf die Informationsverordnung des Obergerichts[^8] stützen. \*
 
 ###### § 54 Zuständigkeit zur Archivierung
 
@@ -577,7 +627,7 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 ###### § 59 Erlass von dauernden Verkehrsanordnungen
 
-<sup>1</sup> Zum Erlass von dauernden Verkehrsanordnungen auf öffentlichen Strassen und Plätzen im Sinn von Art. 1 des Strassenverkehrsgesetzes (SVG)[^7] ist das Departement für Bau und Umwelt zuständig, auch wenn sich diese Verkehrsflächen im Privatbesitz befinden. Die Gerichte sind nur für diejenigen Fälle zuständig, in denen eine Anordnung für ein Grundstück zu treffen ist, dessen Verkehrsflächen nicht unter das Strassenverkehrsgesetz fallen.
+<sup>1</sup> Zum Erlass von dauernden Verkehrsanordnungen auf öffentlichen Strassen und Plätzen im Sinn von Art. 1 des Strassenverkehrsgesetzes (SVG)[^9] ist das Departement für Bau und Umwelt zuständig, auch wenn sich diese Verkehrsflächen im Privatbesitz befinden. Die Gerichte sind nur für diejenigen Fälle zuständig, in denen eine Anordnung für ein Grundstück zu treffen ist, dessen Verkehrsflächen nicht unter das Strassenverkehrsgesetz fallen.
 
 ## 3.4. Verfahren vor den Gerichten
 
@@ -603,7 +653,7 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>3</sup> Die Entschädigung wird aufgrund der Honorarnote der oder des Sachverständigen ausgerichtet. Übersetzte Honorare können auf Antrag der Parteien oder von Amtes wegen herabgesetzt werden.
 
-<sup>4</sup> Die Auszahlung der Entschädigung erfolgt über das Lohnbüro der Finanzverwaltung.
+<sup>4</sup> … \*
 
 ### 3.4.2. Vertretung der Parteien
 
@@ -707,7 +757,7 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>1</sup> Plädoyernotizen zuhanden des Protokolls sind dem Gericht und den anderen Parteien abzugeben.
 
-<sup>2</sup> Über Urteilsberatungen wird kein Protokoll geführt. \*
+<sup>2</sup> Über Entscheidsberatungen wird kein Protokoll geführt. \*
 
 <sup>3</sup> Über die mündliche Eröffnung und den wesentlichen Inhalt der allfälligen mündlichen Begründung eines Entscheids ist eine schriftliche Zusammenfassung in das Protokoll aufzunehmen.
 
@@ -717,15 +767,17 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>6</sup> Bei mündlichen Experteninstruktionen ist stets ein Protokoll zu führen.
 
-<sup>7</sup> Wird ein Beweisverfahren nötig oder wird ein Rechtsmittel ergriffen, ist für die Akten ein maschinengeschriebenes Protokoll der Verhandlungen zu erstellen. Andernfalls ist das handschriftliche Verhandlungsprotokoll in die Akten zu legen.
+<sup>7</sup> Wird ein Beweisverfahren nötig oder wird ein Rechtsmittel ergriffen, ist für die Akten ein Protokoll der Verhandlungen zu erstellen. Andernfalls sind die Protokollnotizen in die Akten zu legen. \*
+
+<sup>7<sup>bis</sup></sup> In Strafverfahren werden die Protokolle der Haupt- und Berufungsverhandlungen den anwesenden Parteien sowie der Staatsanwaltschaft spätestens mit dem begründeten Entscheid zugestellt. In den übrigen Fällen erfolgt die Zustellung nur auf Verlangen. \*
 
 <sup>8</sup> Allfällige ergänzende Ton- oder Bildaufzeichnungen werden zu den Akten genommen und mit ihnen in geeigneter Form, in der Regel auf einem elektronischen Speichermedium, aufbewahrt. \*
 
 ### 3.4.6. Beratung und Entscheid
 
-###### § 73 Urteilsberatung
+###### § 73 Entscheidsberatung \*
 
-<sup>1</sup> Die Urteilsberatung wird unmittelbar nach Abschluss der Verhandlung durchgeführt. Wenn der Verlauf dieser Verhandlung oder der Beratung ein ergänzendes Studium notwendig macht, kann die Urteilsberatung auf einen späteren Zeitpunkt verschoben werden.
+<sup>1</sup> Die Entscheidsberatung wird unmittelbar nach Abschluss der Verhandlung durchgeführt. Wenn der Verlauf dieser Verhandlung oder der Beratung ein ergänzendes Studium notwendig macht, kann die Entscheidsberatung auf einen späteren Zeitpunkt verschoben werden. \*
 
 <sup>2</sup> Werden an der Verhandlung Beweise abgenommen oder in den Parteivorträgen neue rechtliche Aspekte vorgetragen, ist die Beratung zu verschieben, wenn ein Mitglied des Gerichts es verlangt.
 
@@ -747,7 +799,7 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 ###### § 75 Begründung der Entscheide
 
-<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber verfasst möglichst beförderlich die Entscheide auf der Grundlage des Referats und der Beratung. Die oder der Vorsitzende überwacht die Urteilsredaktion und korrigiert den Urteilsentwurf. \*
+<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber verfasst möglichst beförderlich die Entscheide auf der Grundlage des Referats und der Beratung. Die oder der Vorsitzende überwacht die Entscheidsredaktion und korrigiert den Entscheidsentwurf. \*
 
 ###### § 76 Zirkularentscheide
 
@@ -755,21 +807,21 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 ###### § 77 Zustellung und Publikation der Entscheide
 
-<sup>1</sup> Wird ein Urteilsdispositiv versandt, ist das Begehren einer Partei um schriftliche Urteilsbegründung den Gegenparteien zur Kenntnis zuzustellen.
+<sup>1</sup> Wird ein Entscheidsdispositiv versandt, ist das Begehren einer Partei um schriftliche Entscheidsbegründung den Gegenparteien zur Kenntnis zuzustellen. \*
 
 <sup>2</sup> Wird bei Entscheiden eine zweite Zustellung vorgenommen, ist auf den Lauf der Rechtsmittelfrist hinzuweisen.
 
-<sup>3</sup> Bei der Publikation von Entscheiden ist grundsätzlich das vollständige Urteilsdispositiv zu veröffentlichen.
+<sup>3</sup> Bei der Publikation von Entscheiden ist grundsätzlich das vollständige Entscheidsdispositiv zu veröffentlichen. \*
 
-<sup>4</sup> Bei Urteilen in Zivilsachen kann die Publikation des Urteilsdispositivs mit Rücksicht auf die Interessen der Gegenpartei, insbesondere in Familiensachen, in abgekürzter Form erfolgen. Alsdann ist in der Publikation zu vermerken, dass der vollständige Wortlaut des Dispositivs bei der Gerichtskanzlei eingesehen oder von der betroffenen Partei angefordert werden kann, und dass die Rechtskraft des Urteilsspruchs eintritt, wenn innert zehn Tagen nach Publikation kein schriftlich begründetes Urteil verlangt wird.
+<sup>4</sup> Bei Entscheiden in Zivilsachen kann die Publikation des Entscheidsdispositivs mit Rücksicht auf die Interessen der Gegenpartei, insbesondere in Familiensachen, in abgekürzter Form erfolgen. Alsdann ist in der Publikation zu vermerken, dass der vollständige Wortlaut des Dispositivs bei der Gerichtskanzlei eingesehen oder von der betroffenen Partei angefordert werden kann, und dass die Rechtskraft des Entscheidsspruchs eintritt, wenn innert zehn Tagen nach Publikation kein schriftlich begründeter Entscheid verlangt wird. \*
 
-<sup>5</sup> Die Publikation von Urteilen in Strafsachen kann aus triftigen Gründen in abgekürzter Form erfolgen; Abs. 4 findet sinngemäss Anwendung. In jedem Fall sind die Namen der Opfer zu anonymisieren. \*
+<sup>5</sup> Die Publikation von Entscheide in Strafsachen kann aus triftigen Gründen in abgekürzter Form erfolgen; Abs. 4 findet sinngemäss Anwendung. In jedem Fall sind die Namen der Opfer zu anonymisieren. \*
 
 <sup>6</sup> Die Mitteilung von Strafentscheiden an die Strafvollzugsbehörde erfolgt durch das zuständige Gericht. \*
 
 ###### § 78 Mitteilungen
 
-<sup>1</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber sorgen für eine ordnungsgemässe Zustellung der Entscheide entsprechend den Bestimmungen des Bundesrechts und der Informationsverordnung des Obergerichts[^8].
+<sup>1</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber sorgen für eine ordnungsgemässe Zustellung der Entscheide entsprechend den Bestimmungen des Bundesrechts und der Informationsverordnung des Obergerichts[^10].
 
 <sup>2</sup> Die Bezirksgerichte teilen den Friedensrichterämtern und der Schlichtungsbehörde gemäss Gleichstellungsgesetz, wenn diese im Verfahren die Vermittlung durchgeführt haben, materielle Entscheide in geeigneter Form mit.
 
@@ -857,6 +909,10 @@ vom 27.05.2010 (Stand 01.04.2023)
 
 <sup>2</sup> Das Amt für Betreibungs- und Konkurswesen kann ausnahmsweise zur Besorgung einzelner Arbeiten im Konkursverfahren Betreibungsbeamtinnen oder Betreibungsbeamte sowie Substitutinnen oder Substituten einsetzen. Sie sind in diesem Umfang für das Amt für Betreibungs- und Konkurswesen unterschriftsberechtigt. \*
 
+###### § 89a \* Zuständigkeit für Einigungsverhandlungen
+
+<sup>1</sup> Das Obergericht kann auf Antrag des Amts für Betreibungs- und Konkurswesen die Vornahme der Einigungsverhandlung gemäss Art. 9 Abs. 3 der Verordnung des Bundesrats über die Pfändung und Verwertung von Anteilen an Gemeinschaftsvermögen (VVAG)[^11] und Art. 73e Abs. 5 der Verordnung des Bundesgerichts über die Zwangsverwertung von Grundstücken (VZG)[^12] an das Bezirksgericht überweisen.
+
 ###### § 90 Weitere Aufgaben des Amts für Betreibungs- und Konkurswesens \*
 
 <sup>1</sup> Das Amt für Betreibungs- und Konkurswesen ist den Betreibungsämtern bei komplizierten Amtsgeschäften behilflich. \*
@@ -900,7 +956,9 @@ ABl. 24/2010
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 27.05.2010 | 01.01.2011 | Erstfassung | ABl. 24/2010 |
+| Erlasstitel | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 1 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 1 Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 1a | 07.05.2012 | 01.06.2012 | eingefügt | ABl. 21/2012 |
 | § 2 Abs. 3 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 3 Abs. 3 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
@@ -911,27 +969,44 @@ ABl. 24/2010
 | § 5 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 5 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 6 Abs. 4 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 7 | 07.07.2025 | 01.10.2025 | Titel geändert | ABl. 38/2025 |
 | § 7 Abs. 1 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
 | § 7 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 7 Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 7 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 8 Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 8 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 8a | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
 | § 9 | 21.03.2023 | 01.04.2023 | Titel geändert | ABl. 14/2023 |
 | § 9 Abs. 2 | 21.03.2023 | 01.04.2023 | aufgehoben | ABl. 14/2023 |
 | § 9 Abs. 3 | 22.10.2012 | 01.01.2013 | geändert | ABl. 45/2012 |
 | § 9 Abs. 4 | 22.10.2012 | 01.01.2013 | geändert | ABl. 45/2012 |
+| § 9 Abs. 4 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 9 Abs. 8 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
 | § 9 Abs. 8 | 21.03.2023 | 01.04.2023 | aufgehoben | ABl. 14/2023 |
 | § 9a | 21.03.2023 | 01.04.2023 | eingefügt | ABl. 14/2023 |
+| § 9a Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 11a | 22.10.2012 | 01.01.2013 | eingefügt | ABl. 45/2012 |
 | § 11a Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 11a Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
+| § 11a Abs. 2 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 12 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
+| § 12 | 07.07.2025 | 01.10.2025 | Titel geändert | ABl. 38/2025 |
 | § 12a | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
+| § 12a | 07.07.2025 | 01.10.2025 | Titel geändert | ABl. 38/2025 |
+| § 12a Abs. 3 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 12b | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
 | § 12b | 22.10.2012 | 01.01.2013 | geändert | ABl. 45/2012 |
 | § 12c | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
+| § 12c | 07.07.2025 | 01.10.2025 | Titel geändert | ABl. 38/2025 |
 | § 12c Abs. 1 | 21.03.2023 | 01.04.2023 | aufgehoben | ABl. 14/2023 |
 | § 12c Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 12c Abs. 2 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
+| § 12c Abs. 3 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
+| § 14 Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
+| § 14 Abs. 1, 1. | 07.07.2025 | 01.10.2025 | eingefügt | ABl. 38/2025 |
+| § 14 Abs. 1, 2. | 07.07.2025 | 01.10.2025 | eingefügt | ABl. 38/2025 |
+| § 14 Abs. 1, 3. | 07.07.2025 | 01.10.2025 | eingefügt | ABl. 38/2025 |
 | § 14 Abs. 3 | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
 | § 15 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 15 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
@@ -940,16 +1015,26 @@ ABl. 24/2010
 | § 16 Abs. 5 | 21.03.2023 | 01.04.2023 | eingefügt | ABl. 14/2023 |
 | § 16a | 21.03.2023 | 01.04.2023 | eingefügt | ABl. 14/2023 |
 | § 16b | 21.03.2023 | 01.04.2023 | eingefügt | ABl. 14/2023 |
+| § 16c | 07.07.2025 | 01.10.2025 | eingefügt | ABl. 38/2025 |
+| § 16d | 07.07.2025 | 01.10.2025 | eingefügt | ABl. 38/2025 |
+| § 16e | 07.07.2025 | 01.10.2025 | eingefügt | ABl. 38/2025 |
 | § 17 | 21.04.2016 | 01.06.2016 | Titel geändert | ABl. 20/2016 |
 | § 17 Abs. 1 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
 | § 17 Abs. 2 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
 | § 17 Abs. 3 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
 | § 17 Abs. 3 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 17a | 21.04.2016 | 01.06.2016 | eingefügt | ABl. 20/2016 |
+| § 17a Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
+| § 17a Abs. 2 | 07.07.2025 | 01.10.2025 | eingefügt | ABl. 38/2025 |
 | § 20 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 22 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 23 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 25 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 25 Abs. 2 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
+| § 26 Abs. 4 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
+| § 26 Abs. 5 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
+| § 26 Abs. 6 | 07.07.2025 | 01.10.2025 | eingefügt | ABl. 38/2025 |
+| § 26 Abs. 7 | 07.07.2025 | 01.10.2025 | eingefügt | ABl. 38/2025 |
 | § 27 | 21.03.2023 | 01.04.2023 | aufgehoben | ABl. 14/2023 |
 | § 27 Abs. 2 | 23.11.2011 | 01.01.2012 | aufgehoben | ABl. 50/2011 |
 | § 29 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
@@ -968,15 +1053,18 @@ ABl. 24/2010
 | § 36 Abs. 1, 5. | 21.03.2023 | 01.04.2023 | eingefügt | ABl. 14/2023 |
 | § 36 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 36 Abs. 4 | 21.03.2023 | 01.04.2023 | eingefügt | ABl. 14/2023 |
+| § 36 Abs. 4 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 38a | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
 | § 38a | 22.10.2012 | 01.01.2013 | geändert | ABl. 45/2012 |
 | § 40 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 40 Abs. 5 | 21.03.2023 | 01.04.2023 | eingefügt | ABl. 14/2023 |
+| § 40 Abs. 5 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | Titel 2.7. | 21.03.2023 | 01.04.2023 | aufgehoben | ABl. 14/2023 |
 | § 43 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
 | § 43 | 21.03.2023 | 01.04.2023 | aufgehoben | ABl. 14/2023 |
 | § 44 Abs. 1 | 21.03.2023 | 01.04.2023 | aufgehoben | ABl. 14/2023 |
 | § 44 Abs. 2 | 21.03.2023 | 01.04.2023 | aufgehoben | ABl. 14/2023 |
+| § 45 Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 45a | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
 | § 45b | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
 | § 45c | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
@@ -984,19 +1072,27 @@ ABl. 24/2010
 | § 46 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
 | § 46 Abs. 3 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 46a | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
+| § 47 | 07.07.2025 | 01.10.2025 | Titel geändert | ABl. 38/2025 |
 | § 47 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 47 Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 47a | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
 | § 47a Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 47b | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
 | § 47b | 21.03.2023 | 01.04.2023 | aufgehoben | ABl. 14/2023 |
+| § 48 | 07.07.2025 | 01.10.2025 | Titel geändert | ABl. 38/2025 |
+| § 48 Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
+| § 48 Abs. 2 | 07.07.2025 | 01.10.2025 | aufgehoben | ABl. 38/2025 |
+| § 49 | 07.07.2025 | 01.10.2025 | aufgehoben | ABl. 38/2025 |
 | § 50 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 53 Abs. 1 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
+| § 53 Abs. 3 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 54 Abs. 1 | 22.10.2012 | 01.01.2013 | geändert | ABl. 45/2012 |
 | § 55 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 57 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 57 Abs. 3 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 57 Abs. 4 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 58 Abs. 2 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
+| § 61 Abs. 4 | 07.07.2025 | 01.10.2025 | aufgehoben | ABl. 38/2025 |
 | § 62 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
 | § 62 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 62 Abs. 2, 1. | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
@@ -1008,20 +1104,31 @@ ABl. 24/2010
 | § 65 Abs. 2 | 22.10.2012 | 01.01.2013 | geändert | ABl. 45/2012 |
 | § 67 Abs. 6 | 22.10.2012 | 01.01.2013 | eingefügt | ABl. 45/2012 |
 | § 72 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 72 Abs. 2 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 72 Abs. 4 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 72 Abs. 5 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 72 Abs. 7 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
+| § 72 Abs. 7<sup>bis</sup> | 07.07.2025 | 01.10.2025 | eingefügt | ABl. 38/2025 |
 | § 72 Abs. 8 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 73 | 07.07.2025 | 01.10.2025 | Titel geändert | ABl. 38/2025 |
+| § 73 Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 74 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 74 Abs. 6 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
 | § 74 Abs. 6 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 75 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 75 Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 76 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 77 Abs. 1 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
+| § 77 Abs. 3 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
+| § 77 Abs. 4 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 77 Abs. 5 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
+| § 77 Abs. 5 | 07.07.2025 | 01.10.2025 | geändert | ABl. 38/2025 |
 | § 77 Abs. 6 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 79 Abs. 2 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
 | § 83 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 89 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 89 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
+| § 89a | 07.07.2025 | 01.10.2025 | eingefügt | ABl. 38/2025 |
 | § 90 | 21.03.2023 | 01.04.2023 | Titel geändert | ABl. 14/2023 |
 | § 90 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
 | § 90 Abs. 2 | 21.03.2023 | 01.04.2023 | geändert | ABl. 14/2023 |
@@ -1032,11 +1139,15 @@ ABl. 24/2010
 | § 96 | 21.03.2023 | 01.04.2023 | aufgehoben | ABl. 14/2023 |
 | § 97 | 21.03.2023 | 01.04.2023 | aufgehoben | ABl. 14/2023 |
 
-[^1]: SR 151.1
-[^2]: SR 272
-[^3]: RB 631.11
-[^4]: SR 312.0
-[^5]: SR 281.1
-[^6]: RB 638.1
-[^7]: SR 741.01
+[^1]: RB 271.1
+[^2]: SR 151.1
+[^3]: SR 272
+[^4]: RB 177.112
+[^5]: SR 312.0
+[^6]: SR 281.1
+[^7]: RB 638.1
 [^8]: RB 271.1
+[^9]: SR 741.01
+[^10]: RB 271.1
+[^11]: SR 281.41
+[^12]: SR 281.42
