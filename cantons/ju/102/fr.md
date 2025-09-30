@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "102"
 title: "Acte relatif à l’approbation du concordat entre le canton de Berne et la République et Canton du Jura concernant le transfert de la commune municipale de Moutier dans le canton du Jura et à l’abrogation de l’article 139 de la Constitution"
 lang: "fr"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254193/fr"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/255822/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34936"
 format: "pdf"
 ---
@@ -64,7 +64,10 @@ Moutier)
 des 14/15 novembre 2023
 
 Les articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 sont entrés en vigueur
-le 1er janvier 2025 et l'article 28 est entré en vigueur le 1er juillet 2025.
+le 1er janvier 2025.
+L'article 28 est entré en vigueur le 1er juillet 2025.
+Les articles 5, 7, 8, 15, alinéas 2 et 4, 17, alinéa 1, lettre a, et alinéa 2, lettre a,
+et 19 sont entrés en vigueur le 1er octobre 2025.
 Les autres dispositions entreront en vigueur ultérieurement et sont publiées en
 caractères gris à titre informatif.
 Le canton de Berne et la République et Canton du Jura,
@@ -87,15 +90,15 @@ Moutier
 
 Art. 2 1 La commune de Moutier est intégrée au canton du Jura à la date du
 transfert.
-2 L'aire géographique concernée par la modification territoriale résultant du
-
-transfert de la commune de Moutier correspond au territoire communal de
-Moutier figurant à l’annexe 1 du présent concordat.
 
 3
 
 102
+2 L'aire géographique concernée par la
 
+modification territoriale résultant du
+transfert de la commune de Moutier correspond au territoire communal de
+Moutier figurant à l’annexe 1 du présent concordat.
 Ordre juridique
 
 Art. 3 Dès la date du transfert, la commune de Moutier et son territoire relèvent
@@ -139,14 +142,13 @@ devant les autorités bernoises à la date du transfert se poursuivent devant
 celles-ci, en application du droit bernois, jusqu'à l’entrée en force des décisions,
 pour autant que la législation fédérale, le présent concordat ou un accord
 d’exécution n’en dispose pas autrement.
-2 Les questions techniques, financières, administratives et juridiques peuvent
-
-être réglées dans un accord d’exécution.
 
 4
 
 102
+2 Les questions techniques, financières, administratives et juridiques peuvent
 
+être réglées dans un accord d’exécution.
 Rapports
 juridiques
 existants assortis
@@ -198,7 +200,6 @@ sont exécutés par celui-ci.
 5 L’autorité compétente pour l’exécution peut requérir le concours de l’autre
 
 canton.
-
 5
 
 102
@@ -1123,6 +1124,8 @@ RS 814.681
 1er janvier 2025
 Articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 : 1er janvier 2025
 Article 28 : 1er juillet 2025
+Articles 5, 7, 8, 15, alinéas 2 et 4, 17, alinéa 1, lettre a, et alinéa 2, lettre a, et 19 :
+1er octobre 2025
 Les autres dispositions : 1er janvier 2026, sous réserve d'une entrée en vigueur anticipée
 pour certains articles.
 
