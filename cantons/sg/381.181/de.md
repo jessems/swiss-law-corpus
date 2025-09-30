@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "381.181"
-title: "Regierungsbeschluss über die Pflegeheimliste"
+title: "Beschluss über die Pflegeheimliste"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250303/de"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/256109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -13,15 +13,14 @@ Gesetzessammlung des Kantons St.Gallen
 
 381.181
 
-Regierungsbeschluss
-über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. Januar 2025)
+Beschluss über die Pflegeheimliste*
+vom 20. Dezember 2011 (Stand 1. Oktober 2025)
 
-Die Regierung des Kantons St.Gallen
+Die Regierung des Kantons St.Gallen1
 erlässt
 gestützt auf Art. 39 Abs. 1 Bst. e in Verbindung mit Abs. 3 des Bundesgesetzes
-über die Krankenversicherung vom 18. März 19941
-als Beschluss:2
+über die Krankenversicherung vom 18. März 19942
+als Beschluss:3
 Art. 1
 
 Pflegeheimliste
@@ -36,40 +35,43 @@ Leistungsauftrag
 
 Die in der Pflegeheimliste aufgeführten Leistungserbringer sind beauftragt, Leistungen der Langzeitpflege nach Art. 6 der Verordnung über die Kostenermittlung
 und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der
-Krankenversicherung vom 3. Juli 20023 über alle Pflegestufen nach Art. 7a Abs. 3
-der Krankenpflege-Leistungsverordnung vom 29. September 19954 zu erbringen.
+Krankenversicherung vom 3. Juli 20024 über alle Pflegestufen nach Art. 7a Abs. 3
+der Krankenpflege-Leistungsverordnung vom 29. September 19955 zu erbringen.
 1
 
 Die beauftragten Leistungserbringer können zusätzlich Leistungen der Akut- und
 Übergangspflege nach Art. 7 Abs. 3 der Krankenpflege-Leistungsverordnung vom
-29. September 19955 erbringen.
+29. September 19956 erbringen.
 2
 
-Art. 3
-
-Aufhebung bisherigen Rechts
-
-Der Regierungsbeschluss über die Pflegeheimliste vom 23. August 20056 wird
-aufgehoben.
 1
 
-1
 2
 3
 4
 5
 6
 
+Seit 1. Januar 2025 (Vollzugsbeginn des VII. Nachtrags zum Sozialhilfegesetz vom 24. November 2024, nGS 2024-051) ist das zuständige Departement für die Führung des Beschlusses über die Pflegeheimliste zuständig. Nach Art. 26bis Bst. abis des Geschäftsreglements der
+Regierung und der Staatskanzlei vom 7. Dezember 1951, sGS 141.3, handelt es sich dabei um
+das Gesundheitsdepartement.
 SR 832.10.
 Im Amtsblatt veröffentlicht am 2. Januar 2012, ABl 2012, 22 ff.; in Vollzug ab 1. Januar 2012.
 SR 832.104.
 SR 832.112.31.
 SR 832.112.31.
-nGS 43–137 (sGS 381.181).
 
 nGS 47–55
 
 381.181
+Art. 3
+
+Aufhebung bisherigen Rechts
+
+Der Regierungsbeschluss über die Pflegeheimliste vom 23. August 20057 wird
+aufgehoben.
+1
+
 Art. 4
 1
 
@@ -81,13 +83,15 @@ Art. 5
 
 Rechtsmittel
 
-Gegen diesen Erlass kann nach Art. 53 des Bundesgesetzes über die Krankenversicherung vom 18. März 19947 innert dreissig Tagen Beschwerde beim Bundesverwaltungsgericht geführt werden.
+Gegen diesen Erlass kann nach Art. 53 des Bundesgesetzes über die Krankenversicherung vom 18. März 19948 innert dreissig Tagen Beschwerde beim Bundesverwaltungsgericht geführt werden.
 1
 
 7
+8
 
 2
 
+nGS 43–137 (sGS 381.181).
 SR 832.10.
 
 381.181
@@ -95,6 +99,8 @@ SR 832.10.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Erlasstitel
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -124,6 +130,8 @@ Anhang 1
 
 Änderungstyp
 Grunderlass
+geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -153,6 +161,7 @@ Inhalt geändert
 
 nGS-Fundstelle
 47–55
+2025-035
 2015-013
 2015-036
 2015-048
@@ -179,9 +188,11 @@ nGS-Fundstelle
 2024-007
 2024-032
 2024-053
+2025-035
 
 Erlassdatum
 20.12.2011
+01.09.2025
 09.09.2014
 09.12.2014
 27.01.2015
@@ -208,9 +219,11 @@ Erlassdatum
 05.03.2024
 03.09.2024
 26.11.2024
+01.09.2025
 
 Vollzugsbeginn
 01.01.2012
+01.10.2025
 01.09.2014
 01.02.2015
 01.03.2015
@@ -237,11 +250,10 @@ Vollzugsbeginn
 01.04.2024
 01.10.2024
 01.01.2025
+01.10.2025
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -255,8 +267,6 @@ nGS-Fundstelle
 2015-048
 2016-011
 2016-066
-2017-026
-2017-048
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -266,8 +276,6 @@ Erlassdatum
 27.01.2015
 08.09.2015
 05.04.2016
-10.01.2017
-20.06.2017
 
 Vollzugsbeginn
 01.01.2012
@@ -276,13 +284,9 @@ Vollzugsbeginn
 01.03.2015
 01.09.2015
 01.05.2016
-01.02.2017
-01.07.2017
 
 Bestimmung
 Erlass
-Anhang 1
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -293,6 +297,8 @@ Anhang 1
 
 381.181
 Erlassdatum
+10.01.2017
+20.06.2017
 12.09.2017
 12.12.2017
 06.03.2018
@@ -312,10 +318,14 @@ Erlassdatum
 05.03.2024
 03.09.2024
 26.11.2024
+01.09.2025
+01.09.2025
 
 4
 
 Vollzugsbeginn
+01.02.2017
+01.07.2017
 01.10.2017
 01.02.2018
 01.04.2018
@@ -335,6 +345,8 @@ Vollzugsbeginn
 01.04.2024
 01.10.2024
 01.01.2025
+01.10.2025
+01.10.2025
 
 Bestimmung
 Anhang 1
@@ -355,6 +367,10 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Erlasstitel
 Anhang 1
 
 Änderungstyp
@@ -377,8 +393,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2017-026
+2017-048
 2017-065
 2018-023
 2018-035
@@ -398,6 +420,8 @@ nGS-Fundstelle
 2024-007
 2024-032
 2024-053
+2025-035
+2025-035
 
 381.181
 Anhang
@@ -412,32 +436,32 @@ Name der Einrichtung
 1.011
 Wohn- und Pflegezentrum Wiborada
 1.022
-Gesundheits- und Seniorenzentrum
-AG
-1.03
+Gesundheits- und Seniorenzentrum AG
+1.033
 Altersheim Abendruh
-1.043
+1.044
 …
-1.05 4
-Betagtenzentrum Schwalbe
-1.06 5
+1.05 3
+SanaFürstenland AG, Betagtenzentrum
+Schwalbe
+1.06 3
 VitaTertia
-1.07 11
+1.07 5
 Altersheim Rotmonten
-1.0810
+1.08 6
 Wohnen am Singenberg,
 Haus Singenberg
-1.0910
+1.09 3
 Wohnen am Singenberg,
 Haus Bürgerspital
 1.10
 Alters- und Pflegeheim Hof Riedern
-1.118
+1.113
 Lindenhof Betreuen Pflegen Wohnen
-1.128
+1.127
 Notkerianum Betreuen Pflegen
 Wohnen
-1.137
+1.138
 Alterswohnheim Raphael
 1.14
 Alterszentrum am Schäflisberg
@@ -451,6 +475,8 @@ Evang. Pflegeheim Heiligkreuz
 …
 1.19 9
 …
+1.20 3
+Tertianum Am Spisertor
 
 1
 2
@@ -461,8 +487,6 @@ Evang. Pflegeheim Heiligkreuz
 7
 8
 9
-10
-11
 
 Standort
 
@@ -470,34 +494,34 @@ Plätze
 
 Bernhardzell
 Eggersriet
+Gossau
+…
+Gossau
 
 63
 25
-
-Gossau
+80
 …
-Gossau
+123
+
 Gossau
 St.Gallen
 St.Gallen
 
-71
-…
-117
-70
+77
 60
 93
 
 St.Gallen
 
-131
+139
 
 St.Gallen
 St.Gallen
 St.Gallen
 
 18
-105
+111
 80
 
 St.Gallen
@@ -507,6 +531,7 @@ St.Gallen
 St.Gallen
 …
 …
+St.Gallen
 
 15
 108
@@ -515,18 +540,17 @@ St.Gallen
 100
 …
 …
+64
 
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
+Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
-Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
-Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
-Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
-Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
-Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
-Aufgehoben durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
-Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
+Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
+Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
+Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
+Aufgehoben durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 
 381.181
 Nr.
@@ -536,7 +560,6 @@ Name der Einrichtung
 
 Standort
 
-1.20
 1.211
 1.222
 1.233
@@ -553,7 +576,6 @@ Standort
 1.3412
 1.3513
 
-Kursana Residenz
 b51 Wohnen und Pflege im Alter
 Pflegeheim St.Otmar
 …
@@ -570,7 +592,6 @@ Stiftung Kronbühl
 Viv.
 GHG Sonnhalde Tandem
 
-St.Gallen
 St.Gallen
 St.Gallen
 …
@@ -617,7 +638,6 @@ Eingefügt durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 
 Plätze
 
-64
 61
 87
 …
@@ -651,23 +671,24 @@ Seniorenzentrum Horn
 Altersheim der Stadt Rorschach
 2.054
 Liebenau Helios
-2.06
-Betagtenheim «Haus zum Seeblick»
+2.065
+Alters- und Pflegeheim «Haus zum
+Seeblick»
 2.07
 PeLago – Pflegeheim der Region
 Rorschach
-2.08 5
+2.08 6
 Lebensraum Gartenhof
-2.09 6
+2.09 7
 Altersheim Trüeterhof
-2.107
+2.108
 Alters- und Pflegeheim Hächleren AG
 2.113
 Pflegewohnheim Thal-Rheineck
 GHG Maurini
-2.12 8
+2.12 9
 HPV Rorschach
-2.139
+2.1310
 
 1
 2
@@ -678,6 +699,7 @@ HPV Rorschach
 7
 8
 9
+10
 
 Standort
 
@@ -698,6 +720,9 @@ Rorschacherberg
 56
 
 Rorschacherberg
+
+98
+
 Steinach
 Thal
 Thal
@@ -705,7 +730,6 @@ Thal
 Mörschwil
 Rorschach
 
-98
 56
 31
 49
@@ -717,6 +741,7 @@ Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch XXVII. Nachtrag vom 3. September 2024, nGS 2024-032.
 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
+Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
 Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
@@ -742,7 +767,7 @@ Alters- und Pflegeheim Hof Haslach
 Senioren- und Spitexzentrum Verahus
 3.06
 Alters- und Pflegeheim Städtli
-3.07 9
+3.07 5
 Zentrum Rheinauen
 3.086
 Huus Feldhof
@@ -752,11 +777,11 @@ Altersheim Geserhus Rebstein-Marbach
 Alterswohnsitz Salvia
 3.117
 Altensteig Pflege und Wohnen
-3.12
+3.122
 Alters- und Pflegeheim Fahr
-3.135
+3.138
 Alters- und Pflegezentrum Zehntfeld
-3.148
+3.149
 Verein RHYBOOT
 
 1
@@ -771,8 +796,6 @@ Verein RHYBOOT
 
 Standort
 
-Plätze
-
 …
 Altstätten
 Altstätten
@@ -782,9 +805,26 @@ Berneck
 Diepoldsau
 Oberriet
 Rebstein
+Rebstein
+Rheineck
+St.Margrethen
+Widnau
+Altstätten
+
+Aufgehoben durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
+Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
+Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
+Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
+Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
+Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
+Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
+
+Plätze
 
 …
-100
+104
 80
 60
 48
@@ -792,28 +832,11 @@ Rebstein
 72
 108
 48
-
-Rebstein
-Rheineck
-St.Margrethen
-Widnau
-Altstätten
-
 24
 26
-80
+85
 102
 38
-
-Aufgehoben durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
-Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
-Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
-Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
-Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
-Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
-Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
-Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
-Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 
 381.181
 Nr.
@@ -822,25 +845,26 @@ Nr.
 Name der Einrichtung
 
 4 Wahlkreis Werdenberg
-4.01
+4.011
 Betagtenheim Wartau, Haus im Bongert
 4.021
 VitaBuchs AG
 4.032
 Alterswohnheim Möösli
-4.04 3
+4.04 1
 Stütlihus Grabs, Wohnen im Alter
-4.05 4
+4.05 3
 Pflegeheim Werdenberg
-4.05.015
+4.05.014
 Sterbehospiz Pflegeheim Werdenberg
 4.06
 Altersheim Forstegg
-4.076
+4.075
 …
-4.08 7
+4.08 1
 Wiitsicht-Pflegewohngruppe
-4.09 8
+(einschliesslich Tagesstätte Grabs)
+4.09 6
 Pflege- und Betreuungszentrum Büelriet
 – Leben im Alter
 
@@ -855,35 +879,33 @@ Grabs
 Grabs
 Grabs
 Sennwald
+…
+Trübbach/Grabs
 
-44
-100
+46
+107
 38
-84
+88
 70
 5
 35
+…
+24
 
-Trübbach
 Sevelen
 
-15
 44
 
 1
-Geändert durch XXVII. Nachtrag vom 3. September 2024, nGS 2024-032.
+Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
 2
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
 3
-Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
-4
 Geändert durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
-5
+4
 Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
-6	Aufgehoben durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
-7
-Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
-8
+5	Aufgehoben durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
+6
 Eingefügt durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
 
 381.181
@@ -940,28 +962,28 @@ Plätze
 Bad Ragaz
 Flums
 …
-
-51
-62
 …
-
 Mels
 Pfäfers
 Sargans
 Walenstadt
+Wangs
 
+51
+62
+…
+…
 120
 23
 49
 60
+38
 
-Wangs
 …
 Vilters
 …
 Unterterzen
 
-35
 …
 44
 …
@@ -973,7 +995,7 @@ Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Aufgehoben durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
 Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
-Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
+Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
 Aufgehoben durch V. Nachtrag vom 27. Januar 2015, nGS 2015-048.
 Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
@@ -985,49 +1007,51 @@ Nr.
 Name der Einrichtung
 
 6 Wahlkreis See-Gaster
-6.01
 Alters- und Pflegeheim Aeschen
+6.011
 Alters- und Pflegeheim Tschächli
-6.02 1
-6.03 2
+6.02 2
+6.03 3
 Pflegezentrum Eschenbach
-6.043
+6.04 4
 …
-6.054
+6.05 5
 Alterszentrum Sonnhalde
-6.065
+6.06 6
 Altersheim Bürgerspital Rapperswil
-6.074
+6.07 5
 RaJoVita Pflegewohnung Porthof
 …
-6.086
-6.09
+6.08 7
+1
 RaJoVita Pflegezentrum Bühl
+6.09
+(einschliesslich Tagesstätte Grünfels)
 6.10
 RaJoVita Pflegezentrum Meienberg
-6.113
+6.114
 …
-6.127
+6.128
 …
-6.138
+6.139
 Wohn- und Pflegezentrum Kreuzstift
-6.149
+6.1410
 Pension Obersee
-6.1510
+6.1511
 …
 6.16
 Altersheim Städtli
-6.1711
+6.1712
 …
-6.18 9
+6.18 10
 Tertianum Wismetpark
-6.1912
+6.1913
 Wohnheim St.Josef
-6.2013
+6.2014
 Tertianum Park Ramendingen
-6.2114
+6.2115
 Stiftung Balm
-6.2215
+6.2216
 Porthof AG
 
 1
@@ -1045,8 +1069,11 @@ Porthof AG
 13
 14
 15
+16
 
 Standort
+
+Plätze
 
 Amden
 Benken
@@ -1057,6 +1084,17 @@ Rapperswil-Jona
 Rapperswil-Jona
 …
 Rapperswil-Jona
+
+25
+26
+80
+…
+64
+28
+10
+…
+80
+
 Rapperswil-Jona
 …
 …
@@ -1071,6 +1109,21 @@ Gommiswald
 Jona
 Rapperswil-Jona
 
+69
+…
+…
+85
+57
+…
+32
+…
+43
+36
+66
+36
+19
+
+Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
 Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
 Geändert durch XXVIII. Nachtrag vom 26. November 2024, nGS 2024-053.
 Aufgehoben durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
@@ -1086,31 +1139,6 @@ Geändert durch XXIII. Nachtrag vom 30. Mai 2023, nGS 2023-041.
 Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
 Eingefügt durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
-
-Plätze
-
-22
-26
-80
-…
-64
-28
-10
-…
-70
-69
-…
-…
-85
-57
-…
-32
-…
-43
-36
-66
-36
-19
 
 381.181
 Nr.
@@ -1129,25 +1157,25 @@ Seniorenzentrum Solino
 Seniorenzentrum Wier
 7.05 4
 Tertianum Rosenau
-7.06
+7.06 5
 Sonnegrund, Haus für Betagte
-7.07 5
+7.07 6
 Pflegeheim Rosengarten
-7.08 6
+7.08 7
 …
-7.09 7
+7.09 8
 Alters- und Pflegeheim Hofwis
-7.10 8
+7.10 9
 Alterszentrum Churfirsten
-7.119
+7.1110
 7.12 2
 
 …
 Liebenau Dorfplatz
 
-7.1310
-7.145
-7.1511
+7.1311
+7.146
+7.15 5
 7.1612
 
 …
@@ -1191,13 +1219,13 @@ Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 Geändert durch XXVIII. Nachtrag vom 26. November 2024, nGS 2024-053.
 Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48-62.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Aufgehoben durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
-Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Eingefügt durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 
 Plätze
@@ -1207,7 +1235,7 @@ Plätze
 110
 118
 75
-80
+84
 20
 …
 36
@@ -1216,7 +1244,7 @@ Plätze
 36
 …
 109
-36
+37
 32
 
 381.181
@@ -1230,29 +1258,29 @@ Name der Einrichtung
 Tertianum Steinegg und Feldegg
 8.022
 Wohn- und Pflegeheim Flawil
-8.033
+8.031
 Seniorenzentrum Uzwil
-8.044
+8.043
 …
-8.055
+8.054
 Betreuungs- und Pflegezentrum
 Wolfgang
-8.06 6
+8.06 5
 Tertianum Christa
-8.075
+8.074
 Alters- und Pflegeheim Rosengarten,
 Thurvita AG
 8.08 1
 Dörfli Seniorenwohnsitz AG
-8.095
+8.09 4
 Alterszentrum Sonnenhof, Thurvita AG
-8.105
+8.101
 Pflegezentrum Fürstenau, Thurvita AG
-8.113
+8.116
 Wohnheim Eggfeld
 8.127
 …
-8.135
+8.134
 Pflegewohnung Bergholzstrasse,
 Thurvita AG
 8.14 8
@@ -1282,9 +1310,9 @@ Flawil
 Niederuzwil
 …
 
-64
+66
 135
-175
+178
 …
 
 Oberuzwil
@@ -1301,9 +1329,9 @@ Wil
 …
 
 18
-30
+34
 106
-84
+88
 81
 …
 
@@ -1317,12 +1345,12 @@ Wil
 40
 18
 
-Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
+Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
-Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Aufgehoben durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Eingefügt durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
