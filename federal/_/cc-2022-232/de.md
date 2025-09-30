@@ -1,11 +1,11 @@
 ---
 jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/232"
-title: "Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit beim Bund (Informationssicherheitsgesetz, ISG)"
+title: "Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit (Informationssicherheitsgesetz, ISG)"
 short: "ISG"
 lang: "de"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/232/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2022-232-20250401-de-xml-1.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/232/20251001/de/xml/fedlex-data-admin-ch-eli-cc-2022-232-20251001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über die Informationssicherheit
 
 (Informationssicherheitsgesetz, ISG)[^1]
 
-vom 18. Dezember 2020 (Stand am 1. April 2025)
+vom 18. Dezember 2020 (Stand am 1. Oktober 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1069,50 +1069,66 @@ Ein Cyberangriff muss gemeldet werden, wenn er:
 
 <sup>3</sup> Sind zur Erfüllung einer Meldepflicht gegenüber weiteren Behörden Informationen erforderlich, die über Artikel 74*e* hinausgehen, so muss das System den meldepflichtigen Behörden und Organisationen ermöglichen, diese Informationen direkt an die betreffenden Behörden zu übermitteln, ohne dass das BACS darauf Zugriff hat.
 
-## 3. Abschnitt: Datenschutz und Informationsaustausch[^70]
+###### Art. 74g Verletzung der Meldepflicht
 
-###### Art. 75[^71] Bearbeitung von Personendaten
+<sup>1</sup> Bestehen Anzeichen für eine Verletzung der Meldepflicht, so informiert das BACS die meldepflichtige Behörde oder Organisation darüber und setzt ihr eine angemessene Frist, um der Meldepflicht nachzukommen.
+
+<sup>2</sup> Kommt die meldepflichtige Behörde oder Organisation ihrer Pflicht innert dieser Frist nicht nach, so erlässt das BACS eine Verfügung, setzt darin eine neue Frist und verweist auf die Strafdrohung nach Artikel 74*h*.
+
+###### Art. 74h Missachten von Verfügungen des BACS
+
+<sup>1</sup> Mit Busse bis zu 100 000 Franken wird bestraft, wer einer vom BACS unter Hinweis auf die Strafdrohung dieses Artikels erlassenen rechtskräftigen Verfügung oder dem Entscheid einer Rechtsmittelinstanz vorsätzlich nicht Folge leistet.
+
+<sup>2</sup> Bei Widerhandlungen nach Absatz 1 in Geschäftsbetrieben ist Artikel 6 des Bundesgesetzes vom 22. März 1974[^70] über das Verwaltungsstrafrecht (VStrR) anwendbar.
+
+<sup>3</sup> Fällt eine Busse von höchstens 20 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb zur Bezahlung der Busse verurteilen.
+
+<sup>4</sup> Bei einer Widerhandlung gegen eine Verfügung des BACS obliegt die Verfolgung und die Beurteilung den Kantonen.
+
+## 3. Abschnitt: Datenschutz und Informationsaustausch[^71]
+
+###### Art. 75[^72] Bearbeitung von Personendaten
 
 <sup>1</sup>
 
-Das BACS kann zur Erfüllung seiner Aufgaben Personendaten bearbeiten, einschliesslich Adressierungselemente nach Artikel 3 Buchstabe f FMG[^72] und damit zusammenhängende besonders schützenswerte Personendaten, die Informationen enthalten über:
+Das BACS kann zur Erfüllung seiner Aufgaben Personendaten bearbeiten, einschliesslich Adressierungselemente nach Artikel 3 Buchstabe f FMG[^73] und damit zusammenhängende besonders schützenswerte Personendaten, die Informationen enthalten über:
 
 - a. religiöse, weltanschauliche oder politische Ansichten; die Bearbeitung ist nur zulässig, wenn sie für die Bewertung von konkreten Bedrohungen und Gefahren im Bereich der Cybersicherheit erforderlich ist;
 - b. administrative oder strafrechtliche Verfolgungen und Sanktionen.
 
 <sup>2</sup> Bei der Bearbeitung von Personendaten oder bei konkreten Hinweisen auf den Missbrauch einer Identität oder auf die unberechtigte Verwendung von Adressierungselementen informiert das BACS die betroffenen Personen, sofern dies nicht mit unverhältnismässigem Aufwand verbunden ist und keine überwiegenden öffentlichen Interessen entgegenstehen.
 
-###### Art. 76[^73] Zusammenarbeit im Inland
+###### Art. 76[^74] Zusammenarbeit im Inland
 
 <sup>1</sup> Das BACS und die Betreiberinnen kritischer Infrastrukturen können Personendaten untereinander austauschen, sofern dies zum Schutz vor Cyberbedrohungen erforderlich ist.
 
 <sup>2</sup> Das BACS und die Fernmeldedienstanbieterinnen können Adressierungselemente und damit zusammenhängende Personendaten untereinander austauschen, sofern dies zum Schutz vor Cyberbedrohungen erforderlich ist.
 
-###### Art. 76a[^74] Unterstützung für Behörden
+###### Art. 76a[^75] Unterstützung für Behörden
 
 <sup>1</sup> Das BACS unterstützt den NDB mit periodischen Auswertungen zu Anzahl, Art und Ausmass von Cyberangriffen sowie, auf Anfrage, mit technischen Analysen von Cyberbedrohungen.
 
-<sup>2</sup> Es gewährt dem NDB zum Zweck des frühzeitigen Erkennens und Verhinderns von Bedrohungen der inneren oder äusseren Sicherheit, zur Beurteilung der Bedrohungslage und zur nachrichtendienstlichen Frühwarnung zum Schutz kritischer Infrastrukturen nach Artikel 6 Absätze 1 Buchstabe a, 2 und 5 NDG[^75] Zugriff auf Informationen, welche die Identität und die Vorgehensweise der Verursacherinnen und Verursacher von Cyberangriffen betreffen.
+<sup>2</sup> Es gewährt dem NDB zum Zweck des frühzeitigen Erkennens und Verhinderns von Bedrohungen der inneren oder äusseren Sicherheit, zur Beurteilung der Bedrohungslage und zur nachrichtendienstlichen Frühwarnung zum Schutz kritischer Infrastrukturen nach Artikel 6 Absätze 1 Buchstabe a, 2 und 5 NDG[^76] Zugriff auf Informationen, welche die Identität und die Vorgehensweise der Verursacherinnen und Verursacher von Cyberangriffen betreffen.
 
 <sup>3</sup> Es gewährt den Strafverfolgungsbehörden Zugriff auf Informationen, welche die Identität und die Vorgehensweise der Verursacherinnen und Verursacher von Cyberangriffen betreffen.
 
 <sup>4</sup> Es gewährt den kantonalen Stellen, die für die Cybersicherheit zuständig sind, Zugriff auf Informationen, die für den Schutz vor Cyberbedrohungen erforderlich sind.
 
-###### Art. 77[^76] Internationale Zusammenarbeit
+###### Art. 77[^77] Internationale Zusammenarbeit
 
-<sup>1</sup> Das BACS kann mit ausländischen und internationalen Stellen, die für die Cybersicherheit zuständig sind, Informationen austauschen, die Aufschluss über die Identität und die Vorgehensweise der Verursacherinnen und Verursacher von Cyberangriffen geben, wenn sie diese zur Erfüllung von Aufgaben benötigen, die denjenigen des BACS entsprechen. Umfasst der Informationsaustausch auch Personendaten, sind Artikel 16 und 17 DSG[^77] zu beachten.
+<sup>1</sup> Das BACS kann mit ausländischen und internationalen Stellen, die für die Cybersicherheit zuständig sind, Informationen austauschen, die Aufschluss über die Identität und die Vorgehensweise der Verursacherinnen und Verursacher von Cyberangriffen geben, wenn sie diese zur Erfüllung von Aufgaben benötigen, die denjenigen des BACS entsprechen. Umfasst der Informationsaustausch auch Personendaten, sind Artikel 16 und 17 DSG[^78] zu beachten.
 
 <sup>2</sup> Der Informationsaustausch nach Absatz 1 ist nur dann zulässig, wenn die ausländischen und internationalen Stellen die bestimmungsgemässe Verwendung gewährleisten.
 
-###### Art. 78[^78]
+###### Art. 78[^79]
 
 ###### Art. 79 Datenaufbewahrung und -archivierung
 
-<sup>1</sup> Das BACS bewahrt Personendaten nur so lange auf, wie dies zur Erkennung von Cyberbedrohungen oder zur Bewältigung von Cybervorfällen zweckmässig ist, höchstens jedoch fünf Jahre ab der letzten Verwendung zu diesem Zweck. Bei besonders schützenswerten Personendaten beträgt die Frist zwei Jahre.[^79]
+<sup>1</sup> Das BACS bewahrt Personendaten nur so lange auf, wie dies zur Erkennung von Cyberbedrohungen oder zur Bewältigung von Cybervorfällen zweckmässig ist, höchstens jedoch fünf Jahre ab der letzten Verwendung zu diesem Zweck. Bei besonders schützenswerten Personendaten beträgt die Frist zwei Jahre.[^80]
 
 <sup>2</sup> Die Archivierung der Daten richtet sich nach den Vorschriften der Archivierungsgesetzgebung.
 
-###### Art. 80[^80]
+###### Art. 80[^81]
 
 # 6. Kapitel: Organisation und Vollzug
 
@@ -1245,7 +1261,7 @@ Die Koordination mit anderen Erlassen wird im Anhang 2 geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: <br>Artikel 87: 1. Mai 2022[^81] <br>Die übrigen Bestimmungen: 1. Januar 2024[^82]
+Datum des Inkrafttretens: <br>Artikel 87: 1. Mai 2022[^82] <br>Die übrigen Bestimmungen: 1. Januar 2024[^83]
 
 Anhang 1
 
@@ -1255,7 +1271,7 @@ Anhang 1
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^83]
+…[^84]
 
 Anhang 2
 
@@ -1263,7 +1279,7 @@ Anhang 2
 
 # Koordination anderer Erlasse
 
-…[^84]
+…[^85]
 
 [^1]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
 [^2]: SR 101
@@ -1318,7 +1334,7 @@ Anhang 2
 [^51]: SR 172.220.1
 [^52]: SR 311.0
 [^53]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
-[^54]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^54]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025, Art. 74g und 74h, in Kraft seit 1. Okt. 2025 (AS 2024 257; 2025 173; BBl 2023 84).
 [^55]: SR 414.20
 [^56]: SR 510.10
 [^57]: SR 730.0
@@ -1334,18 +1350,19 @@ Anhang 2
 [^67]: SR 745.1
 [^68]: SR 747.30
 [^69]: SR 784.10
-[^70]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
-[^71]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
-[^72]: SR 784.10
-[^73]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
-[^74]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
-[^75]: SR 121
-[^76]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
-[^77]: SR 235.1
-[^78]: Aufgehoben durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), mit Wirkung seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
-[^79]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
-[^80]: Aufgehoben durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), mit Wirkung seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
-[^81]: BRB vom 6. April 2022
-[^82]: V vom 8. Nov. 2023 (AS 2023 650)
-[^83]: Die Änderungen können unter AS 2022 232 konsultiert werden.
-[^84]: Die Koordinationbestimmungen können unter AS 2022 232 konsultiert werden.
+[^70]: SR 313.0
+[^71]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^72]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^73]: SR 784.10
+[^74]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^75]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^76]: SR 121
+[^77]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^78]: SR 235.1
+[^79]: Aufgehoben durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), mit Wirkung seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^80]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^81]: Aufgehoben durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), mit Wirkung seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^82]: BRB vom 6. April 2022
+[^83]: V vom 8. Nov. 2023 (AS 2023 650)
+[^84]: Die Änderungen können unter AS 2022 232 konsultiert werden.
+[^85]: Die Koordinationbestimmungen können unter AS 2022 232 konsultiert werden.
