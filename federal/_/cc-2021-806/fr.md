@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/806"
 title: "Ordonnance du DEFR du 1er décembre 2021 concernant l’admission aux études dans les hautes écoles spécialisées dans les filières intégrant une partie pratique"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/806/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-806-20220101-fr-xml-5.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/806/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-2021-806-20251001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du DEFR<br>concernant l’admission aux études <br>dans les hautes écoles spécialisées dans les filières <br>intégrant une partie pratique
 
-du 1<sup>er</sup> décembre 2021 (État le 1<sup>er</sup> janvier 2022)
+du 1<sup>er</sup> décembre 2021 (État le 1<sup>er</sup> octobre 2025)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
 
@@ -62,9 +62,12 @@ L’ordonnance du DEFR du 2 septembre 2005 concernant l’admission aux études 
 
 ###### Art. 6 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2022 et a effet jusqu’au 31 décembre 2025.
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2022 et a effet jusqu’au 31 décembre 2025.
+
+<sup>2</sup> Elle est prorogée jusqu’au 31 décembre 2026.[^5]
 
 [^1]: RS 414.20
 [^2]: RS 414.201
 [^3]: RO 2005 4665; 2014 4157; 2016 4613; 2020 713
 [^4]: [RO 2005 4665; 2014 4157; 2016 4613; 2020 713]
+[^5]: Introduit par le ch. I de l’O du DEFR du 12 août 2025, en vigueur depuis le 1er oct. 2025 (RO 2025 501).
