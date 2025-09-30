@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.611"
 title: "Kantonale Grundbuchverordnung"
 lang: "de"
-version: "2021-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.611/versions/2788/show_as_json"
+version: "2025-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.611/versions/3515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18686"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Grundbuchverordnung
 
 (kGBV)
 
-vom 05.11.2014 (Stand 01.03.2021)
+vom 05.11.2014 (Stand 01.10.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -133,11 +133,11 @@ verordnet:[^1]
 
 <sup>1</sup> Betrifft die Grundbuchanmeldung Grundstücke in mehreren Grundbuchkreisen, erfolgt die Anmeldung mit den Belegen in jedem betroffenen Grundbuchamt.
 
-<sup>2</sup> Als Beleg für den Rechtsgrundausweis hat die Urkundsperson die Urschrift und eine beglaubigte Abschrift einzureichen.
+<sup>2</sup> Die Urkundsperson hat eine getreue Abschrift der Urschrift und getreue Kopien der Beilagen für den Rechtsgrundausweis sowie alle notwendigen zusätzlichen Unterlagen einzureichen. \*
 
 <sup>3</sup> Privaturkunden und behördliche Verfügungen sind dem Grundbuchamt im Original oder in beglaubigter Abschrift vorzulegen. Bei Privaturkunden müssen die Unterschriften beglaubigt sein; ausgenommen sind Anmeldungen von Banken, Versicherungen, Behörden und Gerichten.
 
-<sup>4</sup> Bei der Anmeldung durch Vertretung ist der Nachweis der Vertretungsmacht oder ein Ausweis über das Vertretungsverhältnis der berechtigten Personen einzureichen. Diese Unterlagen werden zusammen mit den Belegen aufbewahrt.
+<sup>4</sup> Bei Anmeldungen durch die Urkundsperson muss der Nachweis der Vertretungsbefugnis oder das Dokument über das Vertretungsverhältnis dem Grundbuchamt nicht vorgelegt werden. \*
 
 <sup>5</sup> Bei Anmeldungen, in denen der Rechtsgrundausweis öffentlich beurkundet wird, sind die Urkundspersonen verpflichtet, die Anmeldungen vorzunehmen.
 
@@ -349,12 +349,16 @@ CSW BO/Abl. 1/2015
 |---|---|---|---|---|
 | 05.11.2014 | 02.01.2015 | Erlass | Erstfassung | BO/Abl. 1/2015 |
 | 23.12.2020 | 01.03.2021 | Art. 28 Abs. 1 | geändert | RO/AGS 2020-130 |
+| 17.09.2025 | 01.10.2025 | Art. 19 Abs. 2 | geändert | RO/AGS 2025-088 |
+| 17.09.2025 | 01.10.2025 | Art. 19 Abs. 4 | geändert | RO/AGS 2025-088 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 05.11.2014 | 02.01.2015 | Erstfassung | BO/Abl. 1/2015 |
+| Art. 19 Abs. 2 | 17.09.2025 | 01.10.2025 | geändert | RO/AGS 2025-088 |
+| Art. 19 Abs. 4 | 17.09.2025 | 01.10.2025 | geändert | RO/AGS 2025-088 |
 | Art. 28 Abs. 1 | 23.12.2020 | 01.03.2021 | geändert | RO/AGS 2020-130 |
 
 [^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
