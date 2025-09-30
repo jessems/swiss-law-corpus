@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "741.1"
 title: "Gesetz über den Wasserbau und die Gewässernutzung"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/741.1/versions/1026/show_as_json"
+version: "2025-10-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/741.1/versions/1586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1998"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Wasserbau und die Gewässernutzung
 
 (Wasserbaugesetz; WBauG)
 
-vom 25.09.2006 (Stand 01.01.2016)
+vom 25.09.2006 (Stand 01.10.2025)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -25,13 +25,13 @@ beschliesst:
 
 # (1.) 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 1 Zweck
+###### Art. 1 Gegenstand und Zweck \*
 
 <sup>1</sup> Dieses Gesetz regelt die wasserbaulichen Massnahmen, die Wasserbaupolizei und die Nutzung der Gewässer sowie den Vollzug der einschlägigen Bundesgesetzgebung[^3].
 
-<sup>2</sup> Es bezweckt, Menschen, Tiere und Sachwerte vor den Gefahren des Wassers zu schützen, die Gewässer natürlich zu erhalten oder naturnah zu gestalten sowie sinnvoll zu nutzen.
+<sup>2</sup> Es soll Menschen und erhebliche Sachwerte vor den schädigenden Einwirkungen des Wassers auf der Erdoberfläche schützen, insbesondere vor Überschwemmungen, Erosionen und Feststoffablagerungen. \*
 
-<sup>3</sup> Es teilt die Aufgaben der Bereiche Wasserbau und Gewässernutzung zwischen dem Kanton, den Gemeinden und den Privaten auf.
+<sup>3</sup> Es bezweckt die Erhaltung und Wiederherstellung naturnaher Gewässer. \*
 
 ###### Art. 2 Geltungsbereich
 
@@ -43,7 +43,9 @@ beschliesst:
 
 <sup>2</sup> Private Gewässer sind insbesondere Quellen mit Ausnahme der Bach- und Flussquellen. Teiche, Kanäle, Staubecken und andere künstlich geschaffene Wasserableitungen und Wasserfassungsanlagen stehen in der Regel im privaten Eigentum. Die Nutzung des Wassers, das aus öffentlichen Gewässern abgeleitet ist, richtet sich nach dem öffentlichen Recht.
 
-<sup>3</sup> Bei Streitigkeiten über die Rechtsnatur von Gewässern entscheidet das Departement Bau und Volkswirtschaft. Der Regierungsrat legt in der Verordnung die rechtliche Bedeutung des Gewässerkatasters fest. \*
+<sup>3</sup> Bei Streitigkeiten über die Rechtsnatur von Gewässern entscheidet das Departement Bau und Volkswirtschaft. \*
+
+<sup>4</sup> Der Kanton führt ein öffentliches Informationssystem über die oberirdischen öffentlichen Gewässer (Gewässerkataster). \*
 
 ###### Art. 4 Gewässerhoheit
 
@@ -59,110 +61,139 @@ beschliesst:
 
 <sup>3</sup> Vollzugsaufgaben können gemeinsam mit anderen Kantonen erfüllt oder an diese übertragen werden. Der Regierungsrat kann zu diesem Zweck Vereinbarungen abschliessen.
 
-###### Art. 6 Überwachung und Hochwasserbewältigung
+<sup>4</sup> Der Regierungsrat ist für den Abschluss von Programmvereinbarungen mit dem Bund zuständig. Er kann die Zuständigkeit für die Fortschreibung von Programmvereinbarungen an das Departement Bau und Volkswirtschaft delegieren. \*
 
-<sup>1</sup> Die Fachstelle überwacht die Gewässer und ordnet im Rahmen ihrer Zuständigkeiten die erforderlichen Massnahmen an. Die Verordnung regelt die Befugnisse der Fachstelle.
+###### Art. 6 \* …
 
-<sup>2</sup> Bei drohendem Hochwasser oder bei Überschwemmungen treffen die Gemeindeorgane in ihrem Zuständigkeitsbereich die nötigen Sofortmassnahmen (Gefahrenabwehr und Gefahrenbegrenzung). Sie arbeiten dabei mit der Fachstelle und gegebenenfalls mit dem kantonalen Führungsstab (KFS) zusammen[^7]. Wiederinstandstellungsmassnahmen erfolgen stets in Absprachemit der Fachstelle.
-
-# (2.) 2. Abschnitt: Wasserbau
+# (2.) 2. Abschnitt: Hochwasserschutz und Revitalisierungen \*
 
 ## (2.1.) I. Allgemeines
 
 ###### Art. 7 Hochwasserschutz
 
-<sup>1</sup> Der Hochwasserschutz ist in erster Linie durch den sachgerechten Unterhalt der Gewässer und durch raumplanerische Massnahmen zu gewährleisten. Reicht dies nicht aus, sind die notwendigen baulichen bzw. technischen Vorkehren zu treffen[^8].
+<sup>1</sup> Das Hochwasserrisiko ist in erster Linie durch den Unterhalt der Gewässer und durch raumplanerische Massnahmen zu begrenzen. Reicht dies nicht aus, sind die notwendigen organisatorischen, ingenieurbiologischen und technischen Massnahmen zu treffen[^7]. \*
 
-<sup>2</sup> Wegleitend für die Schutzziele sind die Vorschriften und Richtlinien des Bundes.
+<sup>2</sup> Die Massnahmen sind risikobasiert und integral zu planen sowie mit jenen aus anderen Bereichen gesamthaft und in ihrem Zusammenwirken zu beurteilen. Die Schutzziele richten sich nach den einschlägigen Empfehlungen des Bundes. \*
 
-<sup>3</sup> Die Erhaltung und Wiederherstellung naturnaher Gewässer ist grundsätzlich bei allen wasserbaulichen Massnahmen anzustreben[^9]. Revitalisierungen können unabhängig von Hochwasserschutzmassnahmen erfolgen, sofern sie verhältnismässig sind.
+<sup>3</sup> Der natürliche Verlauf der Gewässer ist bei allen Massnahmen möglichst beizubehalten oder wiederherzustellen. Die Gewässer und der Gewässerraum sind möglichst naturnah zu gestalten und zu unterhalten[^8]. \*
 
-###### Art. 8 Planerische Grundlagen
+###### Art. 8 Revitalisierungen \*
 
-<sup>1</sup> Die Fachstelle
+<sup>1</sup> Der Kanton sorgt für eine ökologische und landschaftliche Aufwertung der Gewässer und der Gewässerräume durch Revitalisierung. \*
 
-- a) führt einen Gewässerkataster;
-- b) führt einen Ereigniskataster und dokumentiert grössere Schadensereignisse;
-- c) erstellt Gefahrenhinweis- und Gefahrenkarten betreffend die Gewässer;
-- d) kann Messstellen betreiben.
+<sup>2</sup> Massnahmen zur Revitalisierung sind insbesondere die Wiederherstellung des natürlichen Verlaufs und die naturnahe Gestaltung von Gewässern und Gewässerräumen. \*
 
-###### Art. 9 Gefahrenkarten und Raumbedarf der Gewässer
+<sup>3</sup> Nutzen und Kosten der Revitalisierungen müssen in einem ausgewogenen Verhältnis stehen. \*
 
-<sup>1</sup> Die Gefahrenkarten werden nach den Richtlinien des Bundes festgelegt. Der Raumbedarf der Gewässer bestimmt sich nach Art. 114 Baugesetz[^10].
+###### Art. 9 Grundlagen und Planung \*
 
-<sup>2</sup> Die Gemeinden berücksichtigen die Ergebnisse der Gefahrenkarten und des Raumbedarfs der Gewässer in ihrer Richt- und Nutzungsplanung.
+<sup>1</sup> Der Kanton erarbeitet die notwendigen Grundlagen für den Hochwasserschutz und die Revitalisierungen und führt sie periodisch nach. \*
 
-## (2.2.) II. Unterhalt und Ausbau
+<sup>2</sup> Der Regierungsrat erlässt eine Revitalisierungsplanung nach Massgabe des Bundesrechts[^9]. \*
 
-###### Art. 10 Grundsatz
+<sup>3</sup> Kanton und Gemeinden berücksichtigen die Grundlagen des Hochwasserschutzes und die Revitalisierungsplanung in ihrer Richt- und Nutzungsplanung und bei ihrer übrigen raumwirksamen Tätigkeit. \*
 
-<sup>1</sup> Der sachgerechte Gewässerunterhalt gewährleistet die Abflusskapazität von Flüssen und Bächen und stellt die Funktion der Schutzbauten sicher.
+###### Art. 9a \* Wasserbauprogramm
 
-<sup>2</sup> Als Unterhaltsmassnahmen sind das Zurückschneiden von einengenden Gehölzen, die Entfernung von Fallholz und hinderlichen Ablagerungen, die Leerung von Rückhaltebauten, die Behebung kleinerer Schäden an Schutzbauten und der Ersatz von fehlender oder beschädigter Uferbestockung zu bezeichnen.
+<sup>1</sup> Der Regierungsrat erlässt ein mehrjähriges Wasserbauprogramm mit Hochwasserschutz- und Revitalisierungsmassnahmen. Die Gemeinden sind vorgängig anzuhören.
 
-<sup>3</sup> Als Ausbaumassnahmen gelten alle über den Unterhalt hinausgehenden Arbeiten, beispielsweise Kapazitätserweiterungen (Gerinnevergrösserungen), Rückhaltebauten, Entlastungsgerinne, altersbedingte Erneuerung oder Ersatz von Schutzbauten, Sicherungen von Sohle und Ufer und Vorkehrungen gegen Sohlenbewegungen.
+<sup>2</sup> Massnahmen, die im Wasserbauprogramm nicht enthalten sind, können beschlossen werden, wenn sie dringlich sind.
 
-<sup>4</sup> Die Unterhalts- und Ausbaumassnahmen sind möglichst nach ökologischen Grundsätzen durchzuführen. Die Ufergehölze sind grundsätzlich geschützt[^11].
+###### Art. 9b \* Überwachung und Hochwasserbewältigung
 
-###### Art. 11 Zuständigkeiten
+<sup>1</sup> Der Kanton überwacht die Gewässer und kontrolliert periodisch die risikorelevanten Schutzbauten.
 
-<sup>1</sup> Die Eigentümerinnen und Eigentümer der an die öffentlichen Gewässer angrenzenden Grundstücke sind zum Unterhalt der Gewässer verpflichtet, soweit dies technisch möglich und wirtschaftlich tragbar ist. Die Ufer sind in gutem Zustand zu halten. Der freie Wasserlauf darf nicht behindert werden. Spezielle Regelungen in Unterhaltsperimetern bleiben vorbehalten.
+<sup>2</sup> Die Gemeinden treffen vorsorglich organisatorische Massnahmen zur Hochwasserbewältigung wie Warneinrichtungen und Einsatzplanungen sowie technische Vorkehrungen für Notfalleinsätze. Bundesbeiträge für solche Massnahmen stehen der Gemeinde zu.
 
-<sup>2</sup> Unterhaltsmassnahmen, die für Grundeigentümerinnen und Grundeigentümer im Sinne von Abs. 1 weder technisch möglich noch wirtschaftlich tragbar sind sowie Ausbaumassnahmen beschliesst der Regierungsrat. Bei Wasserbauprojekten von untergeordneter Bedeutung liegt diese Zuständigkeit beim Departement Bau und Volkswirtschaft. Der Regierungsrat verfügt über eine Ausgabenkompetenz von Fr. 1.0 Mio. für nicht gebundene Ausgaben. Das Departement Bau und Volkswirtschaft verfügt über eine Ausgabenkompetenz von Fr. 250 000.– sowohl für gebundene als auch für nicht gebundene Ausgaben. \*
+<sup>3</sup> Bei einem drohenden oder eingetretenen Hochwasserereignis ergreifen die Gemeinden die erforderlichen Sofortmassnahmen zur Gefahrenabwehr und Schadenbegrenzung. Sie arbeiten mit den zuständigen kantonalen Stellen zusammen.
 
-<sup>3</sup> Träger entsprechender Projekte können auch die Gemeinden sein. Die Gemeinde spricht sich vor Projektierungsbeginn mit der Fachstelle ab. Das Departement Bau und Volkswirtschaft legt die einzuhaltenden Projektierungsbedingungen fest. Vor Baubeginn ist die Bewilligung des Departements einzuholen. \*
+## (2.2.) II. Gewässerunterhalt und Wasserbauprojekte \*
 
-<sup>4</sup> Für mehrjährige Programmvereinbarungen mit dem Bund bis zur Höhe von Fr. 5.0 Mio. ist der Regierungsrat abschliessend zuständig.
+###### Art. 10 Gewässerunterhalt \*
 
-## (2.3.) III. Verfahren
+<sup>1</sup> Der Gewässerunterhalt gewährleistet die Abflusskapazität, stellt die Funktion der Schutzbauten sicher und trägt dazu bei, die natürlichen Funktionen der Gewässer zu erhalten und wiederherzustellen. \*
 
-###### Art. 12 Planungsmassnahmen
+<sup>2</sup> Als Gewässerunterhalt gelten alle regelmässig oder nach Schadenereignissen erforderlichen Massnahmen wie das Zurückschneiden von einengenden Gehölzen, die Entfernung von Fallholz und hinderlichen Ablagerungen, die Leerung von Rückhaltebauten, die Behebung kleinerer Schäden an Schutzbauten und der Ersatz von fehlender oder beschädigter Uferbestockung. \*
 
-<sup>1</sup> Die Gefahrenhinweiskarte wird im Rahmen der kantonalen Richtplanung[^12] erstellt und in den Richtplan integriert. Sie orientiert über mutmassliche, von Gewässern ausgehende Gefahrenpotenziale.
+<sup>3</sup> Die Eigentümerinnen und Eigentümer der an die Gewässer angrenzenden Grundstücke sind zum Gewässerunterhalt verpflichtet. Vorbehalten bleiben spezielle Regelungen in Unterhaltsperimetern. \*
 
-<sup>2</sup> Die Gefahrenkarte wird durch das Departement Bau und Volkswirtschaft erlassen. Art. 6 Baugesetz ist sinngemäss anzuwenden. Die Gefahrenkarte weist behördenverbindlichen Charakter auf. \*
+<sup>4</sup> Massnahmen des Gewässerunterhalts werden durch den Kanton ausgeführt, wenn dies aus technischen oder wirtschaftlichen Gründen angezeigt ist. Unterhaltsverpflichtete sind an den Kosten angemessen zu beteiligen. Die Kostenanteile der öffentlichen Hand gelten als gebundene Ausgaben und richten sich sinngemäss nach Art. 16 Abs. 1. \*
 
-<sup>3</sup> Die weiteren planerischen Massnahmen erfolgen mit den üblichen raumplanerischen Instrumenten und Verfahren.
+###### Art. 11 Wasserbauprojekte \*
 
-###### Art. 13 Wasserbauprojekte
+<sup>1</sup> Wasserbauprojekte umfassen alle über den Unterhalt hinausgehenden Massnahmen, insbesondere Kapazitätserweiterungen (Gerinnevergrösserungen), Rückhaltebauten, Entlastungsgerinne, altersbedingte Erneuerung von Schutzbauten oder deren Ersatz, Sicherungen von Sohle und Ufer, Vorkehrungen gegen Sohlebewegungen sowie Massnahmen zur Revitalisierung. \*
 
-<sup>1</sup> Der Regierungsrat, oder in den Fällen von Art. 11 Abs. 2 das Departement Bau und Volkswirtschaft, beschliesst über die Projekt- und die Kreditgenehmigung von Wasserbauprojekten und erteilt die Freigabe zur öffentlichen Auflage. Betroffene Grundeigentümerinnen und Grundeigentümer sowie die betroffenen Gemeinden sind in geeigneter Weise rechtzeitig über das Projekt zu informieren und einzubeziehen. Neubau- und Korrektionsprojekte sind dem Gemeinderat zur Vernehmlassung zuzustellen. \*
+<sup>2</sup> Die Realisierung von Wasserbauprojekten obliegt dem Kanton. Er kann die Projektierung und Umsetzung auf Gemeinden oder Dritte übertragen. \*
 
-<sup>2</sup> Die Projektpläne von Wasserbauprojekten gemäss Art. 11 Abs. 2 oder 3 sind während 20 Tagen auf der Gemeinde öffentlich aufzulegen. Der Bau- und Unterhaltsperimeter wird in der Regel gleichzeitig aufgelegt. Die Projekte sind, wo technisch möglich, während dieser Zeit zu visieren.
+<sup>3</sup> Gemeinden, betroffene Grundeigentümerinnen und Grundeigentümer sowie Werke sind jeweils rechtzeitig über anstehende Wasserbauprojekte zu informieren. Es ist ihnen Gelegenheit zur Mitwirkung einzuräumen. \*
 
-<sup>3</sup> Die Auflage wird im Amtsblatt angezeigt. Direkt anstossende Grundeigentümerinnen und Grundeigentümer werden schriftlich benachrichtigt. Die Verordnung bestimmt, in welchen Fällen auf die öffentliche Auflage verzichtet werden kann.
+<sup>4</sup> … \*
 
-<sup>4</sup> Innerhalb der Auflagefrist können Einsprachen schriftlich, mit bestimmten Begehren und begründet beim Departement Bau und Volkswirtschaft eingereicht werden. Die Legitimation zur Einsprache richtet sich nach Art. 111 Baugesetz. \*
+## (2.3.) III. Planauflageverfahren \*
+
+###### Art. 12 Projektbeschluss \*
+
+<sup>1</sup> Wasserbauprojekte werden durch den Regierungsrat beschlossen. Er kann die Kompetenz für untergeordnete Projekte an das Departement Bau und Volkswirtschaft delegieren. \*
+
+<sup>2</sup> Für Projekte mit neuen Ausgaben von mehr als 1'000'000 Franken ist ein Verpflichtungskredit[^10] des zuständigen Organs erforderlich. \*
+
+<sup>3</sup> Mit dem Projektbeschluss ist das Projekt zur Durchführung des Auflageverfahrens freigegeben. \*
+
+<sup>4</sup> Für den in Ausnahmefällen vorsorglichen Landerwerb zugunsten von Wasserbauprojekten ist der Regierungsrat abschliessend zuständig. \*
+
+###### Art. 13 Auflageverfahren \*
+
+<sup>1</sup> Das Projekt ist während 30 Tagen in der Gemeinde öffentlich aufzulegen. Wo technisch möglich, ist das Projekt während der Auflage zu visieren. \*
+
+<sup>2</sup> Die Auflage ist im kantonalen Amtsblatt bekannt zu machen. Betroffene Grundeigentümerinnen und Grundeigentümer sind schriftlich über die Auflage zu informieren. \*
+
+<sup>3</sup> Wer private Rechte abtreten muss, wird gleichzeitig über das Enteignungsbegehren informiert. Die schriftliche Anzeige gilt als Einleitung des Enteignungsverfahrens. \*
+
+<sup>4</sup> … \*
 
 ###### Art. 14 Einspracheverfahren
 
-<sup>1</sup> Erfüllt die Einsprache die formellen Voraussetzungen, so versucht die Fachstelle, sich mit der Einsprecherin oder dem Einsprecher zu verständigen. Falls die Verständigung wesentliche Änderungen zur Folge hat, ist die öffentliche Auflage zu wiederholen.
+<sup>1</sup> Gegen Projekt und Enteignungsbegehren kann innerhalb der Auflagefrist schriftlich Einsprache erhoben werden. Die Einsprache hat ein bestimmtes Begehren und eine Begründung zu enthalten. Die Legitimation richtet sich nach Art. 111 des Baugesetzes[^11]. \*
 
-<sup>2</sup> Kann die Einsprache nicht gütlich erledigt werden, entscheidet der Regierungsrat, oder in den Fällen von Art. 11 Abs. 2 das Departement, über die Einsprache.
+<sup>2</sup> Einsprachen werden soweit möglich auf dem Weg der Verständigung erledigt. Über Einsprachen, die nicht gütlich erledigt werden können, entscheidet die für den Projektbeschluss zuständige Behörde. Bei wesentlichen Änderungen ist die öffentliche Auflage zu wiederholen. \*
 
-<sup>3</sup> Einsprache- und Projektbeschlüsse des Departements sind mit Rekurs beim Regierungsrat anfechtbar.
+<sup>3</sup> Der weitere Rechtsweg richtet sich nach dem Gesetz über die Verwaltungsrechtspflege[^12]. \*
+
+###### Art. 14a \* Enteignungsrecht
+
+<sup>1</sup> Mit der rechtskräftigen Erledigung des Planauflageverfahrens steht dem Kanton das Enteignungsrecht für das benötigte Land sowie die übrigen Rechte zu.
+
+<sup>2</sup> Das Enteignungsrecht kann auf Gemeinden oder Dritte übertragen werden.
+
+<sup>3</sup> Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Enteignungsverfahren nach dem Enteignungsgesetz[^13].
+
+###### Art. 14b \* Vereinfachtes Verfahren
+
+<sup>1</sup> Bei untergeordneten Wasserbauprojekten mit wenigen Einspracheberechtigten kann auf die öffentliche Auflage und Visierung verzichtet werden. Vorbehalten bleiben die Bestimmungen über Enteignungs- und Perimeterverfahren.
+
+<sup>2</sup> Einspracheberechtigte sind unter Ansetzung einer Einsprachefrist von 30 Tagen über das Projekt sowie über den Verzicht auf Auflage und Visierung zu informieren.
 
 ## (2.4.) IV. Finanzierung
 
 ###### Art. 15 Kostentragung
 
-<sup>1</sup> Die Kosten von Wasserbauprojekten sind, soweit nicht durch Beiträge der öffentlichen Hand gedeckt, von den Eigentümerinnen und Eigentümern perimeterpflichtiger Grundstücke und Werkanlagen zu tragen. Perimeterpflichtig sind Grundstücke und Anlagen, wenn sie im Schutzbereich (Perimeter) des Wasserbauprojekts liegen.
+<sup>1</sup> Die Kosten von Wasserbauprojekten sind, soweit nicht durch Beiträge der öffentlichen Hand gedeckt, von den Eigentümerinnen und Eigentümern perimeterpflichtiger Grundstücke und Werkanlagen zu tragen. Vorbehalten bleibt die Erhebung von Beiträgen nach Abs. 4. \*
 
-<sup>2</sup> Die Beiträge der Perimeterpflichtigen werden nach Massgabe der Vorteile berechnet, welche den pflichtigen Grundstücken und Anlagen aus den Ausbaumassnahmen erwachsen.
+<sup>2</sup> Perimeterpflichtig sind Grundstücke und Anlagen, wenn sie im Schutzbereich (Perimeter) des Wasserbauprojekts liegen. Die Beiträge werden nach Massgabe der Vorteile berechnet, die den Grundstücken und Anlagen aus den Massnahmen erwachsen. \*
 
-<sup>3</sup> Die Eigentümerinnen und Eigentümer sind verpflichtet, ihre privaten Nutzungsanlagen wie Einleitungen, Werkleitungen, Dämme, Brücken, Stege, Mauern usw. auf eigene Kosten zu unterhalten, zu ersetzen oder anzupassen.
+<sup>3</sup> Die Eigentümerinnen und Eigentümer sind verpflichtet, ihre Nutzungsanlagen wie Einleitungen, Werkleitungen, Dämme, Brücken, Stege, Durchlässe, Mauern usw. auf eigene Kosten zu unterhalten, zu ersetzen oder anzupassen. \*
 
-<sup>4</sup> Die Gefahrenkarten werden durch den Kanton finanziert. Die Aufwendungen für deren raumplanerische Umsetzung trägt die betroffene Gemeinde. Der Kanton finanziert ausserdem die Messstellen.
+<sup>4</sup> Durch Wasserbauprojekte erlangte Sondervorteile sind auszugleichen. Als Sondervorteile gelten Vorteile, die über den Nutzen im Sinne von Abs. 2 hinausgehen. Die Beitragspflicht ist nicht an den Perimeter gebunden. \*
 
-<sup>5</sup> Für den in Ausnahmefällen vorsorglichen Landerwerb zugunsten von Wasserbauprojekten ist der Regierungsrat abschliessend zuständig.
+<sup>5</sup> … \*
 
 ###### Art. 16 Beiträge der öffentlichen Hand
 
-<sup>1</sup> Werden Wasserbauprojekte durch den Bund mitfinanziert, ergänzt der Kanton die Bundesbeiträge auf 72 % der gesamten Kosten. Die Gemeinde übernimmt mindestens 14 % der Gesamtkosten. Die Perimeterpflichtigen tragen die restlichen Kosten. Die Gemeinde kann ihren Anteil erhöhen. Die Gemeindebeiträge gelten als gebundene Ausgaben.
+<sup>1</sup> Der Kanton übernimmt 72 % und die Gemeinde 14 % der Gesamtkosten von Hochwasserschutzmassnahmen in Wasserbauprojekten. Die Kantonsbeiträge werden um allfällige Bundesbeiträge gekürzt. Die Gemeinde kann ihren Anteil erhöhen. Die Gemeindebeiträge gelten als gebundene Ausgaben. \*
 
-<sup>2</sup> Spricht der Bund keine Beiträge, werden die Kosten von Wasserbauprojekten zu 72 % vom Kanton getragen. Die verbleibenden Kosten werden gemäss Abs. 1 aufgeteilt.
+<sup>2</sup> Der Kanton übernimmt 80 % und die Gemeinde 20 % der nicht anderweitig gedeckten Kosten von Revitalisierungsmassnahmen in Wasserbauprojekten. Allfällige Beiträge des Bundes und Dritter werden vorab von den Gesamtkosten abgezogen. \*
 
-<sup>3</sup> Durch Wasserbauprojekte erlangte Sondervorteile sind bei der Festsetzung der Beiträge auszugleichen. Als Sondervorteile gelten Vorteile, die über den wasserbaulichen Nutzen hinausgehen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Finanzierung im Falle von Hochwasserereignissen bemisst sich nach Art. 25 des Bevölkerungsschutzgesetzes.
 
@@ -170,9 +201,9 @@ beschliesst:
 
 <sup>1</sup> Die anteilsmässige Höhe der Perimeterbeiträge wird auf Basis der Grundstücksfläche oder eines Schätzungswertes durch die Perimeterkommission festgelegt. Sie setzt die Beitragsanteile für Anstösser, denen der ordentliche Unterhalt der Ufer obliegt, nach der Anstosslänge fest. Für alle beitragspflichtigen Grundstücke und Anlagen definiert die Perimeterkommission zudem nach Gefährdung abgestufte Beitragsquoten.
 
-<sup>2</sup> Das Perimeterverfahren wird durch die Perimeterkommission durchgeführt. Diese erstellt einen Kostenverteiler, der während 20 Tagen öffentlich aufgelegt wird. Beitragspflichtige können dagegen Einsprache erheben. Die Kommisssion entscheidet über nicht gütlich bereinigte Einsprachen. Rekursinstanz ist der Regierungsrat.
+<sup>2</sup> Das Perimeterverfahren wird durch die Perimeterkommission durchgeführt. Diese erstellt einen Kostenverteiler, der zusammen mit dem Wasserbauprojekt unter schriftlicher Anzeige an die Beitragspflichtigen während 30 Tagen öffentlich aufgelegt wird. Die Beitragspflichtigen können während der Auflage Einsprache erheben. Die Kommission entscheidet über nicht gütlich bereinigte Einsprachen. Rekursinstanz ist der Regierungsrat. \*
 
-<sup>3</sup> Der Kantonsrat erlässt eine Perimeterverordnung[^13], in der er die Bestellung und Aufgabe der Perimeterkommission, die Einzelheiten der Beitragspflicht und -berechnung sowie das Perimeterverfahren regelt.
+<sup>3</sup> Der Kantonsrat erlässt eine Perimeterverordnung[^14], in der er die Bestellung und Aufgabe der Perimeterkommission, die Einzelheiten der Beitragspflicht und -berechnung sowie das Perimeterverfahren regelt.
 
 # (3.) 3. Abschnitt: Wasserbaupolizei
 
@@ -182,25 +213,23 @@ beschliesst:
 
 <sup>2</sup> Der freie Abfluss öffentlicher Gewässer darf nicht durch Bauten, Anlagen, Ablagerung von Material oder sonstwie behindert oder gefährdet werden.
 
-<sup>3</sup> Der Abstand, den Bauten und Anlagen gegenüber öffentlichen Gewässern einzuhalten haben, bemisst sich nach Art. 114 Baugesetz.
+<sup>3</sup> … \*
 
-###### Art. 19 Bewilligungspflicht
+###### Art. 19 Wasserbaupolizeiliche Bewilligung \*
 
-<sup>1</sup> Die Erstellung, Änderung und Beseitigung von Bauten und Anlagen innerhalb des Gewässerabstandes gemäss Art. 114 Baugesetz sind bewilligungspflichtig.
+<sup>1</sup> Einer wasserbaupolizeilichen Bewilligung bedürfen: \*
 
-<sup>2</sup> Die Bewilligungspflicht gilt ausserdem für bauliche Massnahmen in wasserbaulich relevanten Gefahrenzonen[^14] und in Gebieten, für die in der Gefahrenhinweiskarte eine Hochwassergefahr bezeichnet wird.
+- a) \* Bauvorhaben im Gewässerraum;
+- b) \* Bauvorhaben, die den Gewässerabstand nach Art. 114 Abs. 1 des Baugesetzes[^15] unterschreiten;
+- c) \* Bauvorhaben in Gefahrengebieten mit Hochwasserrisiko.
+
+<sup>2</sup> Der Regierungsrat kann Ausnahmen vorsehen. \*
 
 <sup>3</sup> Ordentliche Unterhaltsarbeiten und Wasserbauprojekte sind nicht im Sinne dieser Bestimmung bewilligungspflichtig.
 
-<sup>4</sup> Bewilligungspflichten aufgrund anderer Gesetze bleiben vorbehalten.
+<sup>4</sup> … \*
 
-###### Art. 20 Zuständigkeit und Verfahren
-
-<sup>1</sup> Gesuche sind bei der Gemeinde einzureichen. Das Verfahren wird nach den formellen Bauvorschriften des Baugesetzes[^15] und der Bauverordnung[^16] abgewickelt.
-
-<sup>2</sup> Wasserbaupolizeiliche Bewilligungen werden durch die Fachstelle erteilt.
-
-<sup>3</sup> Die Entfernung vorschriftswidriger Bauten oder Anlagen richtet sich nach Art. 108 Baugesetz. Auch die Fachstelle kann Baueinstellungen verfügen, wenn noch keine Bewilligung erteilt wurde.
+###### Art. 20 \* …
 
 # (4.) 4. Abschnitt: Gewässernutzung
 
@@ -208,11 +237,11 @@ beschliesst:
 
 ###### Art. 21 Nutzung
 
-<sup>1</sup> Die Eigentümerin oder der Eigentümer eines privaten Gewässers kann darüber verfügen, solange die gesetzlichen Vorschriften eingehalten werden[^17].
+<sup>1</sup> Die Eigentümerin oder der Eigentümer eines privaten Gewässers kann darüber verfügen, solange die gesetzlichen Vorschriften eingehalten werden[^16].
 
 ###### Art. 22 Wasserkraftnutzung
 
-<sup>1</sup> Die Nutzung der Wasserkraft eines privaten Gewässers bedarf der Bewilligung des Departements Bau und Volkswirtschaft. Die Fachstelle sorgt dafür, dass die wasserbaupolizeilichen und naturschutzrelevanten Vorschriften des Bundes und des Kantons beachtet und dass bestehende Nutzungsrechte nicht verletzt werden[^18]. \*
+<sup>1</sup> Die Nutzung der Wasserkraft eines privaten Gewässers bedarf der Bewilligung des Departements Bau und Volkswirtschaft. Die Fachstelle sorgt dafür, dass die wasserbaupolizeilichen und naturschutzrelevanten Vorschriften des Bundes und des Kantons beachtet und dass bestehende Nutzungsrechte nicht verletzt werden[^17]. \*
 
 ## (4.2.) II. Öffentliche Gewässer
 
@@ -251,7 +280,7 @@ beschliesst:
 
 <sup>4</sup> Der Regierungsrat regelt in der Verordnung die Einzelheiten über die Konzessionierungs- und Bewilligungsverfahren sowie den Inhalt und die Dauer von Konzessionen und Bewilligungen. Für Konzessionsübertragungen und Konzessionsänderungen ist das Departement Bau und Volkswirtschaft zuständig. \*
 
-<sup>5</sup> Ausreichende öffentliche Interessen vorausgesetzt, gewährt der Regierungsrat den Konzessionsnehmern das Recht zur Enteignung[^19]. Die regierungsrätliche Verordnung regelt die Einzelheiten.
+<sup>5</sup> Ausreichende öffentliche Interessen vorausgesetzt, gewährt der Regierungsrat den Konzessionsnehmern das Recht zur Enteignung[^18]. Die regierungsrätliche Verordnung regelt die Einzelheiten.
 
 ###### Art. 27 Vorbestehende Nutzungsrechte
 
@@ -269,14 +298,18 @@ beschliesst:
 
 # (5.) 5. Abschnitt: Schluss- und Übergangsbestimmungen
 
+###### Art. 28a \* Zutrittsrecht
+
+<sup>1</sup> Mit dem Vollzug betraute Stellen dürfen private Grundstücke zur Erfüllung gesetzlicher Aufgaben betreten und vorübergehend nutzen.
+
 ###### Art. 29 Gebühren
 
-<sup>1</sup> In Bewilligungs- und Konzessionierungsverfahren nach diesem Gesetz können die zuständigen kantonalen Behörden Verwaltungsgebühren erheben. Die Bemessung der Gebühren richtet sich nach Art. 20 des Gesetzes über die Verwaltungsrechtspflege[^20].
+<sup>1</sup> In Bewilligungs- und Konzessionierungsverfahren nach diesem Gesetz können die zuständigen kantonalen Behörden Verwaltungsgebühren erheben. Die Bemessung der Gebühren richtet sich nach Art. 20 des Gesetzes über die Verwaltungsrechtspflege[^19].
 
 <sup>2</sup> Für konzessions- und bewilligungspflichtige Gewässernutzungen dürfen zusätzlich zur Staatsgebühr folgende Abgaben erhoben werden:
 
 - a) für Konzessionserteilungen eine einmalige Konzessionsgebühr in der Höhe von höchstens Fr. 10 000.–, bemessen nach dem Nutzen für die Konzessionsnehmerin oder den Konzessionsnehmer;
-- b) für die Nutzung der Wasserkräfte jährlich höchstens der maximal zulässige Wasserzins gemäss der Bundesgesetzgebung[^21];
+- b) für die Nutzung der Wasserkräfte jährlich höchstens der maximal zulässige Wasserzins gemäss der Bundesgesetzgebung[^20];
 - c) für die Wasserentnahme aus Gewässern höchstens Fr. 0.50/m³.
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten in der Verordnung. Er kann gewisse Gewässernutzungen von der Gebührenpflicht befreien.
@@ -287,7 +320,7 @@ beschliesst:
 
 <sup>2</sup> Die Bezahlung der Busse entbindet nicht von der behördlich angeordneten Beseitigung der widerrechtlich erstellten Bauten oder Bauteile oder der Wiederherstellung des ursprünglichen Zustandes.
 
-<sup>3</sup> Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung[^22]. \*
+<sup>3</sup> Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung[^21]. \*
 
 <sup>4</sup> Die Strafbestimmungen des Bundes bleiben vorbehalten.
 
@@ -303,13 +336,13 @@ beschliesst:
 
 ###### Art. 33 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches (EG zum ZGB[^23]) wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches (EG zum ZGB[^22]) wird wie folgt geändert:
 
 *Die Änderungen wurden im betroffenen Erlass eingefügt.*
 
-<sup>2</sup> Die Verordnung zum Bundesgesetz vom 22. Juni 1877 über die Wasserbaupolizei[^24] wird aufgehoben.
+<sup>2</sup> Die Verordnung zum Bundesgesetz vom 22. Juni 1877 über die Wasserbaupolizei[^23] wird aufgehoben.
 
-<sup>3</sup> Die Verordnung über die Grundeigentümerbeiträge bei der Korrektion oder Verbauung öffentlicher Gewässer (Perimeterverordnung[^25]) wird wie folgt geändert:
+<sup>3</sup> Die Verordnung über die Grundeigentümerbeiträge bei der Korrektion oder Verbauung öffentlicher Gewässer (Perimeterverordnung[^24]) wird wie folgt geändert:
 
 *Die Änderungen wurden im betroffenen Erlass eingefügt.*
 
@@ -319,9 +352,9 @@ beschliesst:
 
 ###### Art. 35 Referendum und Inkrafttreten
 
-<sup>1</sup> Das Gesetz untersteht dem fakultativen Referendum[^26].
+<sup>1</sup> Das Gesetz untersteht dem fakultativen Referendum[^25].
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^27].
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^26].
 
 Lf. Nr. / Abl. 960
 
@@ -341,22 +374,164 @@ Lf. Nr. / Abl. 960
 | 11.05.2015 | 01.01.2016 | Art. 22 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 26 Abs. 4 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 27 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 16.06.2025 | 01.10.2025 | Art. 1 | Titel geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 1 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 1 Abs. 3 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 3 Abs. 3 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 3 Abs. 4 | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 5 Abs. 4 | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 6 | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Titel 2. | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 7 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 7 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 7 Abs. 3 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 8 | Titel geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 8 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 8 Abs. 1, a) | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 8 Abs. 1, b) | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 8 Abs. 1, c) | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 8 Abs. 1, d) | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 8 Abs. 2 | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 8 Abs. 3 | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 9 | Titel geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 9 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 9 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 9 Abs. 3 | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 9a | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 9b | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Titel 2.2. | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 10 | Titel geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 10 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 10 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 10 Abs. 3 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 10 Abs. 4 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 11 | Titel geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 11 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 11 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 11 Abs. 3 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 11 Abs. 4 | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Titel 2.3. | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 12 | Titel geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 12 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 12 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 12 Abs. 3 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 12 Abs. 4 | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 13 | Titel geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 13 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 13 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 13 Abs. 3 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 13 Abs. 4 | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 14 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 14 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 14 Abs. 3 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 14a | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 14b | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 15 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 15 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 15 Abs. 3 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 15 Abs. 4 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 15 Abs. 5 | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 16 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 16 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 16 Abs. 3 | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 17 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 18 Abs. 3 | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 19 | Titel geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 19 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 19 Abs. 1, a) | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 19 Abs. 1, b) | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 19 Abs. 1, c) | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 19 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 19 Abs. 4 | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 20 | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 28a | eingefügt | 1514/19.09.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 25.09.2006 | 01.01.2007 | Erstfassung | 960 |
+| Art. 1 | 16.06.2025 | 01.10.2025 | Titel geändert | 1514/19.09.2025 |
+| Art. 1 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 1 Abs. 3 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
 | Art. 3 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 3 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 3 Abs. 4 | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
 | Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 4 | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 6 | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Titel 2. | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 7 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 7 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 7 Abs. 3 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 8 | 16.06.2025 | 01.10.2025 | Titel geändert | 1514/19.09.2025 |
+| Art. 8 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 8 Abs. 1, a) | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Art. 8 Abs. 1, b) | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Art. 8 Abs. 1, c) | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Art. 8 Abs. 1, d) | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Art. 8 Abs. 2 | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 8 Abs. 3 | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 9 | 16.06.2025 | 01.10.2025 | Titel geändert | 1514/19.09.2025 |
+| Art. 9 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 9 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 9 Abs. 3 | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 9a | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 9b | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Titel 2.2. | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 10 | 16.06.2025 | 01.10.2025 | Titel geändert | 1514/19.09.2025 |
+| Art. 10 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 10 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 10 Abs. 3 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 10 Abs. 4 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 11 | 16.06.2025 | 01.10.2025 | Titel geändert | 1514/19.09.2025 |
+| Art. 11 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
 | Art. 11 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
 | Art. 11 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 3 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 11 Abs. 4 | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Titel 2.3. | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 12 | 16.06.2025 | 01.10.2025 | Titel geändert | 1514/19.09.2025 |
+| Art. 12 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
 | Art. 12 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 12 Abs. 3 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 12 Abs. 4 | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 13 | 16.06.2025 | 01.10.2025 | Titel geändert | 1514/19.09.2025 |
 | Art. 13 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 13 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 13 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 13 Abs. 3 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
 | Art. 13 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 13 Abs. 4 | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Art. 14 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 14 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 14 Abs. 3 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 14a | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 14b | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 15 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 15 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 15 Abs. 3 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 15 Abs. 4 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 15 Abs. 5 | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Art. 16 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 16 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 16 Abs. 3 | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Art. 17 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 18 Abs. 3 | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Art. 19 | 16.06.2025 | 01.10.2025 | Titel geändert | 1514/19.09.2025 |
+| Art. 19 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 19 Abs. 1, a) | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 19 Abs. 1, b) | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 19 Abs. 1, c) | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 19 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 19 Abs. 4 | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Art. 20 | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
 | Art. 22 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 26 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 27 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 28a | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
 | Art. 30 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
 
 [^1]: WBG (SR 721.100)
@@ -365,24 +540,23 @@ Lf. Nr. / Abl. 960
 [^4]: Art. 57 ff. des Gesetzes über die Einführung der Bundesgesetze über den Umweltschutz und über den Schutz der Gewässer (Umwelt- und Gewässerschutzgesetz, UGsG; bGS 814.0)
 [^5]: Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG; SR 814.20)
 [^6]: Art. 704 Abs. 1 und 3 ZGB (SR 210)
-[^7]: Bevölkerungsschutzgesetz (bGS 511.1)
-[^8]: Art. 4 WBG
-[^9]: Art. 37 und 38 GSchG, Art. 4 WBG
-[^10]: Gesetz über die Raumplanung und das Baurecht (Baugesetz; bGS 721.1)
-[^11]: Art. 21 des Bundesgesetzes über den Natur- und Heimatschutz (NHG; SR 451)
-[^12]: Art. 7 ff. und Art. 12 ff. Baugesetz
-[^13]: Verordnung über die Grundeigentümerbeiträge bei der Korrektion oder Verbauung öffentlicher Gewässer (Perimeterverordnung; bGS 742.1)
-[^14]: Art. 36 Baugesetz
-[^15]: Art. 97 ff. Baugesetz
-[^16]: bGS 721.11
-[^17]: Art. 641 ZGB
-[^18]: Art. 17 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG; SR 721.80)
-[^19]: Art. 3 des Gesetzes über die Zwangsabtretungen (Enteignungsgesetz; bGS 711.1)
-[^20]: VRPG (bGS 143.1)
-[^21]: Bundesgesetz über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG; SR 721.80)
-[^22]: Strafprozessordnung (StPO; SR 312.0)
-[^23]: bGS 211.1
-[^24]: bGS 741.1 (aGS II/207)
-[^25]: bGS 742.1
-[^26]: Die Referendumsfrist ist am 28. November 2006 unbenützt abgelaufen. (RRB vom 5. Dezember 2006)
-[^27]: 1. Januar 2007 (RRB vom 5. Dezember 2006)
+[^7]: Art. 3 WBG (SR 721.100)
+[^8]: Art. 4 WBG (SR 721.100), Art. 37 GSchG (SR 814.20)
+[^9]: Art. 41d Abs. 2 Gewässerschutzverordnung (GSchV; SR 814.201)
+[^10]: vgl. Art. 17 Finanzhaushaltsgesetz (FHG; bGS 612.0)
+[^11]: bGS 721.1
+[^12]: VRPG (bGS 143.1)
+[^13]: bGS 711.1
+[^14]: Verordnung über die Grundeigentümerbeiträge bei der Korrektion oder Verbauung öffentlicher Gewässer (Perimeterverordnung; bGS 742.1)
+[^15]: bGS 721.1
+[^16]: Art. 641 ZGB
+[^17]: Art. 17 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG; SR 721.80)
+[^18]: Art. 3 des Gesetzes über die Zwangsabtretungen (Enteignungsgesetz; bGS 711.1)
+[^19]: VRPG (bGS 143.1)
+[^20]: Bundesgesetz über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG; SR 721.80)
+[^21]: Strafprozessordnung (StPO; SR 312.0)
+[^22]: bGS 211.1
+[^23]: bGS 741.1 (aGS II/207)
+[^24]: bGS 742.1
+[^25]: Die Referendumsfrist ist am 28. November 2006 unbenützt abgelaufen. (RRB vom 5. Dezember 2006)
+[^26]: 1. Januar 2007 (RRB vom 5. Dezember 2006)
