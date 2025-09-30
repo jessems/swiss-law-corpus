@@ -4,8 +4,8 @@ sr: "173.711.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/194"
 title: "Reglement des Bundesstrafgerichts vom 24. Januar 2012 über die Grundsätze der Information"
 lang: "de"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20161201/de/xml/fedlex-data-admin-ch-eli-cc-2012-194-20161201-de-xml-5.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20251001/de/xml/fedlex-data-admin-ch-eli-cc-2012-194-20251001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Reglement des Bundesstrafgerichts<br>über die Grundsätze der Information
 
-vom 24. Januar 2012 (Stand am 1. Dezember 2016)
+vom 24. Januar 2012 (Stand am 1. Oktober 2025)
 
 Das Bundesstrafgericht (BStGer),
 
@@ -109,7 +109,7 @@ Die Bestimmungen dieses Abschnitts gelten für die beim Gericht akkreditierten J
 
 ###### Art. 12 Akkreditierung
 
-<sup>1</sup> Journalistinnen und Journalisten, die regelmässig für in der Schweiz erscheinende Medien oder für ein in der Schweiz niedergelassenes Medienunternehmen über die Rechtsprechung des Gerichts Bericht erstatten wollen und sich verpflichten, die Bestimmungen nach Artikel 9 einzuhalten, werden auf Gesuch hin vom Generalsekretariat akkreditiert. Sie können überdies für einzelne Prozesse akkreditiert werden.
+<sup>1</sup> Journalistinnen und Journalisten, die regelmässig über die Rechtsprechung des Gerichts Bericht erstatten wollen und sich verpflichten, die Bestimmungen nach Artikel 9 einzuhalten, werden auf Gesuch hin vom Generalsekretariat akkreditiert. Sie können überdies für einzelne Prozesse akkreditiert werden.[^9]
 
 <sup>2</sup> Als Journalistinnen und Journalisten gelten Personen, welche die Voraussetzungen für die Eintragung in das Berufsregister erfüllen.
 
@@ -123,7 +123,7 @@ Die Bestimmungen dieses Abschnitts gelten für die beim Gericht akkreditierten J
 
 ###### Art. 14 Dauer und Aufhebung der Akkreditierung
 
-<sup>1</sup> Die Akkreditierung ist persönlich und nicht übertragbar. Sie erfolgt für eine Dauer von vier Jahren oder während einer laufenden Vierjahresperiode für deren Rest. Das Gesuch um Erneuerung muss rechtzeitig vor Ablauf der Akkreditierungsdauer eingereicht werden.
+<sup>1</sup> Die Akkreditierung ist persönlich und nicht übertragbar. Sie erfolgt für eine Dauer von vier Jahren oder während einer laufenden Vierjahresperiode für deren Rest. Das Gesuch um Erneuerung muss rechtzeitig vor Ablauf der Akkreditierungsdauer eingereicht werden; die Artikel 12 und 13 gelten dabei sinngemäss.[^10]
 
 <sup>2</sup> Wer nicht mehr über die Tätigkeit des Gerichts Bericht erstattet, hat dies dem Gericht unverzüglich mitzuteilen.
 
@@ -135,15 +135,16 @@ Die Bestimmungen dieses Abschnitts gelten für die beim Gericht akkreditierten J
 
 Die akkreditierten Journalistinnen und Journalisten erhalten vom Gericht:
 
-- a.[^9] nach vorhergehender Anfrage eine Kopie der Anklageschrift; diese wird in der Regel 14 Tage vor Beginn der Hauptverhandlung zugestellt;
-- b. auf Anfrage einen reservierten Platz im Gerichtssaal, sofern die räumlichen Verhältnisse dies erlauben;
+- a.[^11] nach vorhergehender Anfrage eine Kopie der Anklageschrift; diese wird in der Regel 14 Tage vor Beginn der Hauptverhandlung zugestellt;
+- b.[^12] …
 - c. Zugang zum Presseraum, sofern am Ort der Verhandlung ein solcher verfügbar ist;
-- d. die Möglichkeit zur Erstellung von Kopien von Unterlagen während der öffentlichen Verhandlungen;
-- e. nicht anonymisierte Dispositive der in öffentlichen Verhandlungen eröffneten Urteile;
+- d.[^13] …
+- e.[^14] eine nicht anonymisierte Kopie der Dispositive der eröffneten Urteile der Strafkammer und der Berufungskammer, unabhängig davon, ob die Eröffnung mündlich oder schriftlich erfolgt;
 - f. die zur Veröffentlichung vorgesehenen Entscheide;
 - g. den Geschäftsbericht;
 - h. auf Anfrage allfällige weitere Informationen zum Stand des Verfahrens;
-- i. Medienmitteilungen.
+- i. Medienmitteilungen;
+- j.[^15] nach vorhergehender Anfrage eine nicht anonymisierte Kopie der Urteile der Strafkammer und der Berufungskammer; diese ist während 30 Tagen nach der Eröffnung und nach Ablauf der Sperrfrist erhältlich.
 
 <sup>2</sup> Der Versand der Entscheide nach Absatz 1 Buchstabe f erfolgt vor deren Veröffentlichung auf der Datenbank; falls nötig wird eine Sperrfrist festgesetzt.
 
@@ -173,7 +174,7 @@ Die Entscheide des Generalsekretariats über die Akkreditierung und über Sankti
 
 ###### Art. 19 Aufhebung bisherigen Rechts
 
-Das Reglement vom 29. August 2006[^10] über die Grundsätze der Information und die Akkreditierung für die Gerichtsberichterstattung am Bundesstrafgericht wird aufgehoben.
+Das Reglement vom 29. August 2006[^16] über die Grundsätze der Information und die Akkreditierung für die Gerichtsberichterstattung am Bundesstrafgericht wird aufgehoben.
 
 ###### Art. 20 Inkrafttreten
 
@@ -181,11 +182,17 @@ Dieses Reglement tritt am 1. Juli 2012 in Kraft.
 
 [^1]: SR 173.71
 [^2]: SR 312.0
-[^3]: Fassung gemäss Ziff. I des R des BStGer vom 27. Sept. 2016, in Kraft seit 1. Dez. 2016 (AS 2016 3923).
+[^3]: Fassung gemäss Ziff. I der V des BStGer vom 27. Sept. 2016, in Kraft seit 1. Dez. 2016 (AS 2016 3923).
 [^4]: SR 152.3
 [^5]: SR 173.713.161
 [^6]: SR 152.12
 [^7]: SR 312.0
 [^8]: SR 312.0
-[^9]: Fassung gemäss Ziff. I des R des BStGer vom 15. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5563).
-[^10]: [AS 2006 4473]
+[^9]: Fassung gemäss Ziff. I der V des BStGer vom 29. Juli 2025, in Kraft seit 1. Okt. 2025 (AS 2025 498).
+[^10]: Fassung gemäss Ziff. I der V des BStGer vom 29. Juli 2025, in Kraft seit 1. Okt. 2025 (AS 2025 498).
+[^11]: Fassung gemäss Ziff. I der V des BStGer vom 15. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5563).
+[^12]: Aufgehoben durch Ziff. I der V des BStGer vom 29. Juli 2025, mit Wirkung seit 1. Okt. 2025 (AS 2025 498).
+[^13]: Aufgehoben durch Ziff. I der V des BStGer vom 29. Juli 2025, mit Wirkung seit 1. Okt. 2025 (AS 2025 498).
+[^14]: Fassung gemäss Ziff. I der V des BStGer vom 29. Juli 2025, in Kraft seit 1. Okt. 2025 (AS 2025 498).
+[^15]: Eingefügt durch Ziff. I der V des BStGer vom 29. Juli 2025, in Kraft seit 1. Okt. 2025 (AS 2025 498).
+[^16]: [AS 2006 4473]

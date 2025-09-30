@@ -4,8 +4,8 @@ sr: "173.711.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/194"
 title: "Règlement du Tribunal pénal fédéral du 24 janvier 2012 sur les principes de l'information"
 lang: "fr"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20161201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-194-20161201-fr-xml-5.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-2012-194-20251001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Règlement<br>du Tribunal pénal fédéral<br>sur les principes de l’information
 
-du 24 janvier 2012 (État le 1<sup>er</sup> décembre 2016)
+du 24 janvier 2012 (État le 1<sup>er</sup> octobre 2025)
 
 Le Tribunal pénal fédéral (TPF),
 
@@ -51,7 +51,7 @@ Le présent règlement régit l’information du public sur l’activité du Tri
 
 ###### Art. 4 Banque de données des prononcés
 
-<sup>1</sup> Le tribunal publie en principe toutes les décisions finales dans sa banque de données consultable sur Internet. Les autres prononcés ne sont publiés que s’ils se révèlent d’intérêt public.
+<sup>1</sup> Le tribunal publie en principe tous ses prononcés de clôture dans sa banque de données consultable sur Internet. Les autres prononcés ne sont publiés que s’ils se révèlent d’intérêt public.[^4]
 
 <sup>2</sup> Les prononcés sont consultables dans leur intégralité, sous réserve des dispositions relatives à l’anonymisation prévues à l’art. 6.
 
@@ -87,9 +87,9 @@ Les demandes de renseignements doivent être adressées au secrétariat généra
 
 ###### Art. 8 Accès aux documents officiels
 
-<sup>1</sup> L’accès aux documents officiels est réglé par la loi du 17 décembre 2004 sur la transparence[^4], par l’art. 22 du règlement du 31 août 2010sur l’organisation du TPF[^5] ainsi que par le règlement du 17 janvier 2006 sur l’archivage au Tribunal pénal fédéral[^6].
+<sup>1</sup> L’accès aux documents officiels est réglé par la loi du 17 décembre 2004 sur la transparence[^5], par l’art. 22 du règlement du 31 août 2010sur l’organisation du TPF[^6] ainsi que par le règlement du 17 janvier 2006 sur l’archivage au Tribunal pénal fédéral[^7].
 
-<sup>2</sup> Le secrétariat général statue conformément à l’art. 194 CPP[^7] sur les demandes de consultation de dossiers émanant d’autres autorités; si la demande concerne un dossier relatif à une procédure pendante, il revient à la direction de la procédure de statuer conformément aux art. 101 et 102 CPP.
+<sup>2</sup> Le secrétariat général statue conformément à l’art. 194 CPP[^8] sur les demandes de consultation de dossiers émanant d’autres autorités; si la demande concerne un dossier relatif à une procédure pendante, il revient à la direction de la procédure de statuer conformément aux art. 101 et 102 CPP.
 
 # Section 4 Chronique de l’activité judiciaire
 
@@ -99,7 +99,7 @@ La chronique de l’activité judiciaire du tribunal doit respecter les droits d
 
 ###### Art. 10 Enregistrements
 
-Durant les débats, interdiction est faite aux personnes n’appartenant pas au tribunal d’effectuer des prises de son ou des prises de vue. L’interdiction est valable aussi bien dans le bâtiment du tribunal qu’en tout lieu où se tient une audience du tribunal (art. 71 CPP[^8]).
+Durant les débats, interdiction est faite aux personnes n’appartenant pas au tribunal d’effectuer des prises de son ou des prises de vue. L’interdiction est valable aussi bien dans le bâtiment du tribunal qu’en tout lieu où se tient une audience du tribunal (art. 71 CPP[^9]).
 
 # Section 5 Journalistes accrédités
 
@@ -109,7 +109,7 @@ Les dispositions de la présente section s’appliquent uniquement aux journalis
 
 ###### Art. 12 Accréditation
 
-<sup>1</sup> Les journalistes qui désirent tenir régulièrement la chronique de l’activité judiciaire du tribunal pour les médias paraissant ou établis en Suisse et qui s’engagent à respecter les règles visées à l’art. 9 sont accrédités, sur requête, par le secrétariat général. Ils peuvent également être accrédités pour des procès particuliers.
+<sup>1</sup> Les journalistes qui désirent tenir régulièrement la chronique de l’activité judiciaire du tribunal et qui s’engagent à respecter les règles visées à l’art. 9 sont accrédités, sur requête, par le secrétariat général. Ils peuvent également être accrédités pour des procès particuliers.[^10]
 
 <sup>2</sup> Sont réputés journalistes les personnes qui remplissent les conditions d’inscription au registre professionnel.
 
@@ -123,7 +123,7 @@ Les dispositions de la présente section s’appliquent uniquement aux journalis
 
 ###### Art. 14 Durée et révocation de l’accréditation
 
-<sup>1</sup> L’accréditation est personnelle et non transmissible. Elle est valable pour une durée de quatre ans ou, lors d’une période de quatre ans en cours, pour le reste de celle-ci. Le renouvellement doit être demandé avant l’échéance.
+<sup>1</sup> L’accréditation est personnelle et non transmissible. Elle est valable pour une durée de quatre ans ou, lors d’une période de quatre ans en cours, pour le reste de celle-ci. Le renouvellement doit être demandé avant l’échéance; les art. 12 et 13 sont applicables par analogie.[^11]
 
 <sup>2</sup> Celui qui ne tient plus la chronique judiciaire du tribunal doit en informer sans délai le tribunal.
 
@@ -135,15 +135,16 @@ Les dispositions de la présente section s’appliquent uniquement aux journalis
 
 Le tribunal fournit ce qui suit aux journalistes accrédités:
 
-- a.[^9] moyennant demande préalable, une copie de l’acte d’accusation; ce document est en règle générale distribué 14 jours avant le début des débats;
-- b. sur demande, une place réservée dans la salle d’audience, dans la mesure où les locaux le permettent;
+- a.[^12] moyennant demande préalable, une copie de l’acte d’accusation; ce document est en règle générale distribué 14 jours avant le début des débats;
+- b.[^13] …
 - c. l’accès à la salle de presse, dans la mesure où ce local existe au lieu des débats;
-- d. la possibilité d’effectuer des copies de documents pendant la durée des débats publics;
-- e. les dispositifs, sous forme non anonymisée, des jugements communiqués en audience publique;
+- d.[^14] …
+- e.[^15] une copie non anonymisée des dispositifs des jugements de la Cour des affaires pénales et de la Cour d’appel, qu’ils aient été notifiés oralement ou par écrit;
 - f. les prononcés destinés à la publication;
 - g. le rapport de gestion;
 - h. sur demande, d’autres informations sur l’état des procédures;
-- i. les communiqués de presse.
+- i. les communiqués de presse;
+- j.[^16] moyennant demande préalable, une copie non anonymisée des jugements de la Cour des affaires pénales et de la Cour d’appel; ce document peut être obtenu pendant 30 jours à compter de la notification du jugement et de la levée de l’embargo.
 
 <sup>2</sup> Les prononcés au sens de l’al. 1, let. f, sont envoyés avant la publication dans la base de données électronique; un embargo est fixé en cas de nécessité.
 
@@ -173,7 +174,7 @@ Les décisions du secrétariat général relatives à l’accréditation et aux 
 
 ###### Art. 19 Abrogation du droit en vigueur
 
-Le règlement du 29 août 2006 sur les principes en matière d’information et sur l’accréditation pour la chronique et l’activité judiciaire du Tribunal pénal fédéral[^10] est abrogé.
+Le règlement du 29 août 2006 sur les principes en matière d’information et sur l’accréditation pour la chronique et l’activité judiciaire du Tribunal pénal fédéral[^17] est abrogé.
 
 ###### Art. 20 Entrée en vigueur
 
@@ -181,11 +182,18 @@ Le présent règlement entre en vigueur le 1<sup>er</sup> juillet 2012.
 
 [^1]: RS 173.71
 [^2]: RS 312.0
-[^3]: Nouvelle teneur selon le ch. I du R du TPF du 27 sept. 2016, en vigueur depuis le 1er déc. 2016 (RO 2016 3923).
-[^4]: RS 152.3
-[^5]: RS 173.713.161
-[^6]: RS 152.12
-[^7]: RS 312.0
+[^3]: Nouvelle teneur selon le ch. I de l’O du TFP du 27 sept. 2016, en vigueur depuis le 1er déc. 2016 (RO 2016 3923).
+[^4]: Nouvelle teneur selon le ch. I de l’O du TFP du 29 juil. 2025, en vigueur depuis le 1er oct. 2025 (RO 2025 498).
+[^5]: RS 152.3
+[^6]: RS 173.713.161
+[^7]: RS 152.12
 [^8]: RS 312.0
-[^9]: Nouvelle teneur selon le ch. I du R du TPF du 15 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5563).
-[^10]: [RO 2006 4473]
+[^9]: RS 312.0
+[^10]: Nouvelle teneur selon le ch. I de l’O du TFP du 29 juil. 2025, en vigueur depuis le 1er oct. 2025 (RO 2025 498).
+[^11]: Nouvelle teneur selon le ch. I de l’O du TFP du 29 juil. 2025, en vigueur depuis le 1er oct. 2025 (RO 2025 498).
+[^12]: Nouvelle teneur selon le ch. I de l’O du TFP du 15 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5563).
+[^13]: Abrogée par le ch. I de l’O du TFP du 29 juil. 2025, avec effet au 1er oct. 2025 (RO 2025 498).
+[^14]: Abrogée par le ch. I de l’O du TFP du 29 juil. 2025, avec effet au 1er oct. 2025 (RO 2025 498).
+[^15]: Nouvelle teneur selon le ch. I de l’O du TFP du 29 juil. 2025, en vigueur depuis le 1er oct. 2025 (RO 2025 498).
+[^16]: Introduite par le ch. I de l’O du TFP du 29 juil. 2025, en vigueur depuis le 1er oct. 2025 (RO 2025 498).
+[^17]: [RO 2006 4473]
