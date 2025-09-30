@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.408"
 title: "Verordnung betreffend die Beurteilung der Lehrpersonen an der Kantonsschule sowie an den Berufsfachschulen und den Höheren Fachschulen"
 lang: "de"
-version: "2020-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/410.408/versions/1263/show_as_json"
+version: "2025-10-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/410.408/versions/2020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14366"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die Beurteilung der Lehrpersonen an der Kantonsschule sowie an den Berufsfachschulen und den Höheren Fachschulen \*
 
-Vom 16.12.1997 (Stand 01.08.2020)
+Vom 16.12.1997 (Stand 01.10.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -131,7 +131,7 @@ beschliesst:
 
 <sup>1</sup> Für eine vertiefte Beurteilung finden wenigstens drei Schulbesuche durch zwei verschiedene Personen statt.
 
-<sup>2</sup> Mindestens je ein Besuch hat durch das zuständige Mitglied der Aufsichtskommission oder durch den Berufsschulinspektor bzw. die Berufsschulinspektorin zu erfolgen. Es können auch weitere Fachkräfte beigezogen werden. \*
+<sup>2</sup> Mindestens je ein Besuch hat durch ein Mitglied der Aufsichtskommission, ein Mitglied einer durch die Aufsichtskommission beauftragten Fachkommission oder durch den Berufsschulinspektor bzw. die Berufsschulinspektorin zu erfolgen. Die Mitglieder der Fachkommissionen handeln im Auftrag der Aufsichtskommission und erstatten dieser Bericht. Für die Besuche können weitere Fachkräfte beigezogen werden \*
 
 ###### § 17 Beurteilung durch Schülerinnen und Schüler
 
@@ -220,6 +220,7 @@ Abl. 1998, S. 17
 | 18.08.2020 | 01.08.2020 | Erlasstitel | geändert | Abl. 2020, S. 1369 |
 | 18.08.2020 | 01.08.2020 | § 1 Abs. 1 | geändert | Abl. 2020, S. 1369 |
 | 18.08.2020 | 01.08.2020 | § 3 Abs. 2 | geändert | Abl. 2020, S. 1369 |
+| 23.09.2025 | 01.10.2025 | § 16 Abs. 2 | geändert | 2025-22 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -252,6 +253,7 @@ Abl. 1998, S. 17
 | § 14 | 25.10.2005 | 01.11.2005 | totalrevidiert | Abl. 2005, S. 1431 |
 | § 15 | 25.10.2005 | 01.11.2005 | totalrevidiert | Abl. 2005, S. 1431 |
 | § 16 Abs. 2 | 25.10.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1431 |
+| § 16 Abs. 2 | 23.09.2025 | 01.10.2025 | geändert | 2025-22 |
 | § 18 Abs. 2 | 25.10.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1431 |
 | § 18 Abs. 4 | 25.10.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1431 |
 | § 19 | 25.10.2005 | 01.11.2005 | totalrevidiert | Abl. 2005, S. 1431 |
