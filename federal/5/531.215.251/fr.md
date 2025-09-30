@@ -4,8 +4,8 @@ sr: "531.215.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/350"
 title: "Ordonnance du DEFR du 20 mai 2019 sur le stockage obligatoire d'engrais"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/350/20190701/fr/xml/fedlex-data-admin-ch-eli-cc-2019-350-20190701-fr-xml-2.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/350/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-2019-350-20251001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DEFR<br>sur le stockage obligatoire d’engrais
 
-du 20 mai 2019 (Etat le 1<sup>er</sup> juillet 2019)
+du 20 mai 2019 (État le 1<sup>er</sup> octobre 2025)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
 
@@ -29,9 +29,9 @@ Les marchandises listées dans l’annexe font l’objet d’un stockage obligat
 
 La qualité des marchandises doit remplir en permanence les critères de la coopérative Agricura (Agricura)[^2] quant aux usages commerciaux et à la stockabilité.
 
-###### Art. 3 Quantité à stocker
+###### Art. 3[^3] Quantité à stocker
 
-Les propriétaires de réserves obligatoires doivent stocker, au total, 17 000 tonnes d’azote pur.
+La quantité totale d’azote pur stocké à titre obligatoire doit couvrir un tiers des besoins annuels moyens de la Suisse.
 
 ###### Art. 4 Bases de calcul
 
@@ -56,7 +56,7 @@ Agricura fixe les quantités à stocker pour chaque propriétaire, proportionnel
 
 ###### Art. 6 Stockage obligatoire par délégation ou en commun
 
-<sup>1</sup> Un propriétaire peut procéder au transfert des deux tiers au maximum de la quantité totale fixée pour ses réserves au titre du stockage obligatoire par délégation ou en commun.
+<sup>1</sup> Les propriétaires peuvent procéder au transfert de tout ou partie des réserves prescrites au titre du stockage obligatoire par délégation ou en commun.[^4]
 
 <sup>2</sup> La création et l’organisation d’une société de stockage obligatoire en commun requièrent l’accord préalable de l’OFAE.
 
@@ -85,4 +85,6 @@ Annexe
 | – d’engrais avec au moins 12 % d’azote, hormis toutes les autres urées |
 
 [^1]: RS 531.215.25
-[^2]: Ces critères se trouvent sur le site d’Agricura à l’adresse suivante: www.agricura.ch/fr > Bases juridiques
+[^2]: Ces critères se trouvent sur le site d’Agricura à l’adresse suivante: www . agricura.ch/fr > Bases juridiques
+[^3]: Nouvelle teneur selon le ch. I de l’O du DEFR du 1er sept. 2025, en vigueur depuis le 1er oct. 2025 (RO 2025 562).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DEFR du 1er sept. 2025, en vigueur depuis le 1er oct. 2025 (RO 2025 562).

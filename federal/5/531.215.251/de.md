@@ -4,8 +4,8 @@ sr: "531.215.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/350"
 title: "Verordnung des WBF vom 20. Mai 2019 über die Pflichtlagerhaltung von Dünger"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/350/20190701/de/xml/fedlex-data-admin-ch-eli-cc-2019-350-20190701-de-xml-2.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/350/20251001/de/xml/fedlex-data-admin-ch-eli-cc-2019-350-20251001-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des WBF<br>über die Pflichtlagerhaltung von Dünger
 
-vom 20. Mai 2019 (Stand am 1. Juli 2019)
+vom 20. Mai 2019 (Stand am 1. Oktober 2025)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 
@@ -29,9 +29,9 @@ Die im Anhang aufgeführten Waren müssen in einem Pflichtlager gelagert werden.
 
 Die Qualität der eingelagerten Waren muss jederzeit den Vorgaben der Genossenschaft Agricura (Agricura)[^2] zum handelsüblichen Standard und zur Lagerfähigkeit entsprechen.
 
-###### Art. 3 Pflichtlagermenge
+###### Art. 3[^3] Pflichtlagermenge
 
-Die Pflichtlagerhalter müssen insgesamt 17 000 Tonnen reinen Stickstoff lagern.
+Die Gesamtmenge des in Pflichtlagern gelagerten reinen Stickstoffs muss einen Drittel des durchschnittlichen jährlichen Bedarfs der Schweiz decken.
 
 ###### Art. 4 Bemessungsgrundlagen
 
@@ -56,7 +56,7 @@ Die Agricura legt die Pflichtlagermenge proportional zur Gesamtmenge pro Halter 
 
 ###### Art. 6 Stellvertretende und gemeinsame Pflichtlagerhaltung
 
-<sup>1</sup> Es dürfen höchstens zwei Drittel der Gesamtmenge in stellvertretender oder gemeinsamer Pflichtlagerhaltung gehalten werden.
+<sup>1</sup> Die Pflichtlagerhalter können die vorgeschriebene Warenmenge teilweise oder vollständig in stellvertretender oder in gemeinsamer Pflichtlagerhaltung halten.[^4]
 
 <sup>2</sup> Die Gründung und Ausgestaltung einer Lagergesellschaft zur gemeinsamen Pflichtlagerhaltung bedürfen der Genehmigung des BWL.
 
@@ -86,3 +86,5 @@ Anhang
 
 [^1]: SR 531.215.25
 [^2]: Die Vorgaben sind auf der Website der Agricura unter folgender Adresse abrufbar: www.agricura.ch > Rechtsgrundlagen.
+[^3]: Fassung gemäss Ziff. I der V des WBF vom 1. Sept. 2025, in Kraft seit 1. Okt. 2025 (AS 2025 562).
+[^4]: Fassung gemäss Ziff. I der V des WBF vom 1. Sept. 2025, in Kraft seit 1. Okt. 2025 (AS 2025 562).
