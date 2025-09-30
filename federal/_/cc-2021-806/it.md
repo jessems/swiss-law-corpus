@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/806"
 title: "Ordinanza del DEFR del 1° dicembre 2021 concernente l’ammissione a cicli di studio delle scuole universitarie professionali con pratica integrata"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/806/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-806-20220101-it-xml-5.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/806/20251001/it/xml/fedlex-data-admin-ch-eli-cc-2021-806-20251001-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DEFR <br>concernente l’ammissione a cicli di studio <br>delle scuole universitarie professionali con pratica integrata
 
-del 1° dicembre 2021 (Stato 1° gennaio 2022)
+del 1° dicembre 2021 (Stato 1° ottobre 2025)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 
@@ -62,9 +62,12 @@ L’ordinanza del DEFR del 2 settembre 2005[^4] concernente l’ammissione agli 
 
 ###### Art. 6 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 1° gennaio 2022 ed è valida fino al 31 dicembre 2025.
+<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2022 ed è valida fino al 31 dicembre 2025.
+
+<sup>2</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2026.[^5]
 
 [^1]: RS 414.20
 [^2]: RS 414.201
 [^3]: RU 2005 4665; 2014 4157; 2016 4613; 2020 713
 [^4]: [RU 2005 4665; 2014 4157; 2016 4613; 2020 713]
+[^5]: Introdotto dalla cifra I dall’O del DEFR del 12 ago. 2025, in vigore dal 1° ott. 2025 (RU 2025 501)

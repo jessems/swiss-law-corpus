@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/806"
 title: "Verordnung des WBF vom 1. Dezember 2021 über den Zugang zu Fachhochschulstudiengängen mit integrierter Praxis"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/806/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-806-20220101-de-xml-5.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/806/20251001/de/xml/fedlex-data-admin-ch-eli-cc-2021-806-20251001-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des WBF <br>über den Zugang zu Fachhochschulstudiengängen <br>mit integrierter Praxis
 
-vom 1. Dezember 2021 (Stand am 1. Januar 2022)
+vom 1. Dezember 2021 (Stand am 1. Oktober 2025)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 
@@ -62,9 +62,12 @@ Die Verordnung des WBF vom 2. September 2005[^4] über die Zulassung zu Fachhoch
 
 ###### Art. 6 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 1. Januar 2022 in Kraft und gilt bis zum 31. Dezember 2025.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2022 in Kraft und gilt bis zum 31. Dezember 2025.
+
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2026 verlängert.[^5]
 
 [^1]: SR 414.20
 [^2]: SR 414.201
 [^3]: AS 2005 4665; 2014 4157; 2016 4613; 2020 713
 [^4]: [AS 2005 4665; 2014 4157;2016 4613; 2020 713]
+[^5]: Eingefügt durch Ziff. I der V des WBF vom 12. Aug. 2025, in Kraft seit 1. Okt. 2025 (AS 2025 501).
