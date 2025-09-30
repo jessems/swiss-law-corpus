@@ -1,224 +1,154 @@
 ---
 jurisdiction: "GR"
 number: "507.410"
-title: "Entschädigungstarif für Fleischkontrolleure"
+title: "Entschädigungstarif für die Schlachttier- und Fleischuntersuchung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/244983/de"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/263151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8416"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-507.410
+Entschädigungstarif für die Schlachttier- und Fleischuntersuchung \*
 
-Entschädigungstarif für Fleischkontrolleure
-Vom 21. Dezember 1999 (Stand 1. Januar 2007)
+Vom 21. Dezember 1999 (Stand 1. Oktober 2025)
 
-Gestützt auf Art. 11 der kantonalen Fleischhygieneverordnung vom 5. Oktober
-19991)
+Gestützt auf Art. 11 der kantonalen Fleischhygieneverordnung vom 5. Oktober 1999[^1]
+
 von der Regierung erlassen am 21. Dezember 1999
-Art. 1 *
 
-…
+###### Art. 1 \*…
 
-Art. 2 *
-Gang in die Schlachtanlage
-1
-Der Gang in die Schlachtanlage wird pro Schlachtanlage und Schlachtwoche
-pauschal wie folgt entschädigt:
-a)
-Schlachtanlage der Kategorie I: Fr. 130.–
-b)
-Schlachtanlage der Kategorie II: Fr. 150.–
-c)
-Schlachtanlage der Kategorie III: Fr. 165.–
-d)
-Schlachtanlage der Kategorie IV: Fr. 175.–
-e)
-Schlachtanlage der Kategorie V: Fr. 180.–
-2
-Die Einteilung der Schlachtanlagen in die Kategorien I-V wird wie folgt vorgenommen:
-a)
-Kategorie I: Anzahl Schlachtungen pro Jahr bis 100
-b)
-Kategorie II: Anzahl Schlachtungen pro Jahr 101 bis 300
-c)
-Kategorie III: Anzahl Schlachtungen pro Jahr 301 bis 600
-d)
-Kategorie IV: Anzahl Schlachtungen pro Jahr 601 bis 900
-e)
-Kategorie V: Anzahl Schlachtungen pro Jahr über 900
-3
-Die Kilometerentschädigung beträgt 70 Rappen.
-Art. 3
-Schlachttier- und Fleischuntersuchung
-1
-Für die Schlachttieruntersuchung beträgt die Entschädigung pro Tier: *
-a)
-bei Rindern und Pferden: Fr. 7.–
-b)
-bei Kälbern, Schafen, Ziegen und Schweinen: Fr. 7.–
-c)
-bei Ferkeln, Zicklein und Lämmern: Fr. 7.–
-1)
+###### Art. 1a \* Entschädigungstarife
 
-BR 507.400
+<sup>1</sup> Die Entschädigung von Fachassistentinnen und Fachassistenten Schlachttier- und Fleischuntersuchung für ihre amtlichen Tätigkeiten erfolgt nach Zeitaufwand zu einem Ansatz von 60 Franken pro Stunde.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die Entschädigung von Tierärztinnen und Tierärzten für ihre amtlichen Tätigkeiten im Rahmen der Schlachttier- und Fleischuntersuchung richtet sich nach Artikel 2 bis Artikel 4.
 
-1
+<sup>3</sup> Die Vergütung von Fahrspesen sowie von anlässlich von angeordneten Ausbildungskursen anfallenden Verpflegungs- und Übernachtungsspesen richtet sich nach der Personalverordnung[^2]. Portokosten können separat abgerechnet werden.
 
-507.410
-d)
-bei Wild und anderem Schlachtvieh: Fr. 7.–
-2
-Für die Fleischuntersuchung beträgt die Entschädigung pro Tier: *
-a)
-bei Rindern und Pferden: Fr. 3.–
-b)
-bei Kälbern, Schafen, Ziegen und Schweinen: Fr. 3.–
-c)
-bei Ferkeln, Zicklein und Lämmern: Fr. 3.–
-d)
-bei Wild und anderem Schlachtvieh: Fr. 3.–
-3
-Für weitere Kontrollen geltend folgende Entschädigungstarife: *
-a)
-Kontrolle des Durchfrierens bei Tieren mit Finnenbefall: Fr. 10.– bis Fr. 20.–
-b)
-Ausstellen von Bestätigungen und Zeugnissen: Fr. 10.– bis Fr. 20.–
-Art. 4
-Entschädigung nach Zeitaufwand
-1
-Eine Entschädigung nach Zeitaufwand ist nur nach Rücksprache mit dem Amt für
-Lebensmittelsicherheit und Tiergesundheit möglich. Die Entschädigung beträgt 120
-Franken pro Stunde. *
-2
-Insbesondere kann nach Zeitaufwand entschädigt werden, wenn Fleischkontrolleure ausserhalb der üblichen Geschäftszeiten aufgeboten werden oder für sie bei der
-Schlachttier- und Fleischuntersuchung übermässige Wartezeiten entstehen. *
-3
-Die Entschädigung für die Kontrolle der Schlachthygiene sowie für weitere Kontrollaufgaben gemäss Artikel 59 der Verordnung vom 23. November 2005 über das
-Schlachten und die Fleischkontrolle (VSFK) richtet sich nach Artikel 6 Litera a des
-Gebührentarifs für Amtstierärzte, Vieh- und Bieneninspektoren vom 2. Juli 1996 *
-Art. 5 *
+###### Art. 2 \* Gang in die Schlachtanlage
 
-…
+<sup>1</sup> Der Gang in die Schlachtanlage wird pro Schlachtanlage und Schlachtwoche pauschal wie folgt entschädigt:
 
-Art. 6
-In-Kraft-Treten
-1
-Dieser Entschädigungstarif tritt auf den 1. Januar 2000 in Kraft.
+- a) \* Schlachtanlage der Kategorie I: Fr. 140.–
+- b) \* Schlachtanlage der Kategorie II: Fr. 165.–
+- c) \* Schlachtanlage der Kategorie III: Fr. 180.–
+- d) \* Schlachtanlage der Kategorie IV: Fr. 190.–
+- e) \* Schlachtanlage der Kategorie V: Fr. 200.–
 
-2
+<sup>2</sup> Die Einteilung der Schlachtanlagen in die Kategorien I-V wird wie folgt vorgenommen:
 
-507.410
+- a) Kategorie I: Anzahl Schlachtungen pro Jahr bis 100
+- b) Kategorie II: Anzahl Schlachtungen pro Jahr 101 bis 300
+- c) Kategorie III: Anzahl Schlachtungen pro Jahr 301 bis 600
+- d) Kategorie IV: Anzahl Schlachtungen pro Jahr 601 bis 900
+- e) Kategorie V: Anzahl Schlachtungen pro Jahr über 900
+
+<sup>3</sup> … \*
+
+###### Art. 3 Schlachttier- und Fleischuntersuchung
+
+<sup>1</sup> Für die Schlachttieruntersuchung beträgt die Entschädigung pro Tier: \*
+
+- a) \* bei Rindern und Pferden: Fr. 7.50
+- b) \* bei Kälbern, Schafen, Ziegen und Schweinen: Fr. 7.50
+- c) \* bei Ferkeln, Zicklein und Lämmern: Fr. 7.50
+- d) \* bei Wild und anderem Schlachtvieh: Fr. 7.50
+
+<sup>2</sup> Für die Fleischuntersuchung beträgt die Entschädigung pro Tier: \*
+
+- a) \* bei Rindern und Pferden: Fr. 3.50
+- b) \* bei Kälbern, Schafen, Ziegen und Schweinen: Fr. 3.50
+- c) \* bei Ferkeln, Zicklein und Lämmern: Fr. 3.50
+- d) \* bei Wild und anderem Schlachtvieh: Fr. 3.50
+
+<sup>3</sup> Für weitere Kontrollen geltend folgende Entschädigungstarife: \*
+
+- a) Kontrolle des Durchfrierens bei Tieren mit Finnenbefall: Fr. 10.– bis Fr. 20.–
+- b) Ausstellen von Bestätigungen und Zeugnissen: Fr. 10.– bis Fr. 20.–
+
+###### Art. 4 Entschädigung nach Zeitaufwand
+
+<sup>1</sup> Die Entschädigung für die Kontrolle der Schlachthygiene sowie für weitere Kontrollaufgaben ausserhalb von Artikel 2 und Artikel 3 erfolgt nach Zeitaufwand. \*
+
+<sup>2</sup> Weiter kann eine Entschädigung nach Zeitaufwand nach Rücksprache mit dem Veterinär- und Lebensmittelamt erfolgen, wenn Tierärztinnen oder Tierärzte ausserhalb der üblichen Geschäftszeiten aufgeboten werden, wenn für sie bei der Schlachttier- und Fleischuntersuchung übermässige Wartezeiten entstehen oder wenn die Anfahrt beziehungsweise Rückfahrt übermässig lange dauert. \*
+
+<sup>3</sup> Die Entschädigung beträgt 130 Franken pro Stunde. \*
+
+###### Art. 5 \*…
+
+###### Art. 6 In-Kraft-Treten
+
+<sup>1</sup> Dieser Entschädigungstarif tritt auf den 1. Januar 2000 in Kraft.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-21.12.1999
-04.12.2006
-04.12.2006
-04.12.2006
-04.12.2006
-04.12.2006
-04.12.2006
-04.12.2006
-04.12.2006
-04.12.2006
 
-Inkrafttreten
-01.01.2000
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-
-Element
-Erlass
-Art. 1
-Art. 2
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 3 Abs. 3
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 5
-
-Änderung
-Erstfassung
-aufgehoben
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-
-AGS Fundstelle
--
-
-3
-
-507.410
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 21.12.1999 | 01.01.2000 | Erlass | Erstfassung | - |
+| 04.12.2006 | 01.01.2007 | Art. 1 | aufgehoben | - |
+| 04.12.2006 | 01.01.2007 | Art. 2 | totalrevidiert | - |
+| 04.12.2006 | 01.01.2007 | Art. 3 Abs. 1 | geändert | - |
+| 04.12.2006 | 01.01.2007 | Art. 3 Abs. 2 | eingefügt | - |
+| 04.12.2006 | 01.01.2007 | Art. 3 Abs. 3 | eingefügt | - |
+| 04.12.2006 | 01.01.2007 | Art. 4 Abs. 1 | geändert | - |
+| 04.12.2006 | 01.01.2007 | Art. 4 Abs. 2 | geändert | - |
+| 04.12.2006 | 01.01.2007 | Art. 4 Abs. 3 | eingefügt | - |
+| 04.12.2006 | 01.01.2007 | Art. 5 | aufgehoben | - |
+| 02.09.2025 | 01.10.2025 | Erlasstitel | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 1a | eingefügt | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 2 Abs. 1, a) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 2 Abs. 1, b) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 2 Abs. 1, c) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 2 Abs. 1, d) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 2 Abs. 1, e) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 2 Abs. 3 | aufgehoben | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 3 Abs. 1, a) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 3 Abs. 1, b) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 3 Abs. 1, c) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 3 Abs. 1, d) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 3 Abs. 2, a) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 3 Abs. 2, b) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 3 Abs. 2, c) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 3 Abs. 2, d) | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 4 Abs. 1 | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 4 Abs. 2 | geändert | 2025-047 |
+| 02.09.2025 | 01.10.2025 | Art. 4 Abs. 3 | geändert | 2025-047 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 1
-Art. 2
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 3 Abs. 3
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 5
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.12.1999 | 01.01.2000 | Erstfassung | - |
+| Erlasstitel | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 1 | 04.12.2006 | 01.01.2007 | aufgehoben | - |
+| Art. 1a | 02.09.2025 | 01.10.2025 | eingefügt | 2025-047 |
+| Art. 2 | 04.12.2006 | 01.01.2007 | totalrevidiert | - |
+| Art. 2 Abs. 1, a) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 2 Abs. 1, b) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 2 Abs. 1, c) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 2 Abs. 1, d) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 2 Abs. 1, e) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 2 Abs. 3 | 02.09.2025 | 01.10.2025 | aufgehoben | 2025-047 |
+| Art. 3 Abs. 1 | 04.12.2006 | 01.01.2007 | geändert | - |
+| Art. 3 Abs. 1, a) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 3 Abs. 1, b) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 3 Abs. 1, c) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 3 Abs. 1, d) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 3 Abs. 2 | 04.12.2006 | 01.01.2007 | eingefügt | - |
+| Art. 3 Abs. 2, a) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 3 Abs. 2, b) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 3 Abs. 2, c) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 3 Abs. 2, d) | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 3 Abs. 3 | 04.12.2006 | 01.01.2007 | eingefügt | - |
+| Art. 4 Abs. 1 | 04.12.2006 | 01.01.2007 | geändert | - |
+| Art. 4 Abs. 1 | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 4 Abs. 2 | 04.12.2006 | 01.01.2007 | geändert | - |
+| Art. 4 Abs. 2 | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 4 Abs. 3 | 04.12.2006 | 01.01.2007 | eingefügt | - |
+| Art. 4 Abs. 3 | 02.09.2025 | 01.10.2025 | geändert | 2025-047 |
+| Art. 5 | 04.12.2006 | 01.01.2007 | aufgehoben | - |
 
-Beschluss
-21.12.1999
-04.12.2006
-04.12.2006
-04.12.2006
-04.12.2006
-04.12.2006
-04.12.2006
-04.12.2006
-04.12.2006
-04.12.2006
-
-Inkrafttreten
-01.01.2000
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-
-Änderung
-Erstfassung
-aufgehoben
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-
-AGS Fundstelle
--
+[^1]: BR 507.400
+[^2]: BR 170.410
