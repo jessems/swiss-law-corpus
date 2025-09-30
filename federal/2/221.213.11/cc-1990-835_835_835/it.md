@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
 title: "Ordinanza del 9 maggio 1990 concernente la locazione e l'affitto di locali d'abitazione o commerciali (OLAL)"
 short: "OLAL"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20250101-it-xml-1.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20251001/it/xml/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20251001-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la locazione e l’affitto di locali <br>d’abitazione
 
 (OLAL)
 
-del 9 maggio 1990 (Stato 1° gennaio 2025)
+del 9 maggio 1990 (Stato 1° ottobre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -253,11 +253,20 @@ Il modulo previsto dall’articolo 269*d* CO per la notificazione al conduttore 
 
 <sup>1bis</sup> Se i motivi sono esposti in uno scritto accompagatorio, il locatore lo indica espressamente sul modulo.[^22]
 
-<sup>2</sup> Inoltre, i capoversi 1 e 1<sup>bis</sup> si applicano per analogia se il locatore adegua la pigione a un indice pattuito o l’aumenta in base a una scala pattuita. Per le pigioni indicizzate, la notificazione può essere fatta solo dopo la pubblicazione del nuovo valore dell’indice. Per le pigioni scalari, la notificazione può essere fatta al più presto quattro mesi prima dell’inizio dell’aumento di pigione. In questo caso i Cantoni possono dichiarare modulo legalmente sufficiente ai sensi del presente articolo la copia delle pattuizioni di pigione.[^23]
+<sup>2</sup> Inoltre, i capoversi 1 e 1<sup>bis</sup> si applicano per analogia se il locatore adegua la pigione a un indice pattuito. Per le pigioni indicizzate, la notificazione può essere fatta solo dopo la pubblicazione del nuovo valore dell’indice.[^23]
 
-<sup>3</sup> I capoversi 1 e 1<sup>bis</sup> si applica per analogia qualora i Cantoni dichiarino obbligatorio ai sensi dell’articolo 270 capoverso 2 CO l’uso del modulo ufficiale per la conclusione di un nuovo contratto di locazione.[^24]
+<sup>3</sup>
+
+I capoversi 1 e 1<sup>bis</sup> si applicano per analogia qualora i Cantoni dichiarino obbligatorio ai sensi dell’articolo 270 capoverso 2 CO l’uso del modulo ufficiale per la conclusione di un nuovo contratto di locazione. Il modulo deve inoltre contenere:
+
+- a. il tasso d’interesse di riferimento applicabile alla pigione precedente;
+- b. l’indice nazionale dei prezzi al consumo applicabile alla pigione precedente.[^24]
 
 <sup>4</sup> I Cantoni provvedono affinché nei Comuni vi siano a disposizione moduli in numero sufficiente. A tal fine, possono depositare presso le cancellerie comunali i propri moduli.
+
+###### Art. 19a[^25] Notificazione di pigioni scalari
+
+Per le pigioni scalari, la notificazione scritta può essere fatta al più presto quattro mesi prima dell’inizio dell’aumento di pigione.
 
 ###### Art. 20 Obbligo di motivazione del locatore (art. 269d cpv. 2 e 3 CO)
 
@@ -265,15 +274,15 @@ Il modulo previsto dall’articolo 269*d* CO per la notificazione al conduttore 
 
 <sup>2</sup> Nella procedura di conciliazione, il conduttore può esigere che ogni motivo addotto per l’aumento venga documentato.
 
-###### Art. 21 Compiti dell’autorità di conciliazione (art. 201 e 208 CPC[^25])[^26]
+###### Art. 21 Compiti dell’autorità di conciliazione (art. 201 e 208 CPC[^26])[^27]
 
-<sup>1</sup> Nella procedura di conciliazione, l’autorità di conciliazione deve tendere a un accordo delle parti che possa estendersi all’intero rapporto di locazione (ammontare della pigione, durata del contratto, termine di disdetta, ecc.).[^27]
+<sup>1</sup> Nella procedura di conciliazione, l’autorità di conciliazione deve tendere a un accordo delle parti che possa estendersi all’intero rapporto di locazione (ammontare della pigione, durata del contratto, termine di disdetta, ecc.).[^28]
 
 <sup>2</sup> L’autorità di conciliazione è tenuta a prestare consulenza a conduttori e locatori indipendentemente da una procedura di consultazione, segnatamente prima della conclusione di un contratto di locazione. Essa deve in particolare aiutare conduttori e locatori a determinare da sé se una pigione è abusiva.
 
 <sup>3</sup> Essa può affidare questi compiti a singoli membri o alla segreteria.
 
-###### Art. 22[^28] Composizione dell’autorità di conciliazione (art. 200 cpv. 1 CPC[^29])
+###### Art. 22[^29] Composizione dell’autorità di conciliazione (art. 200 cpv. 1 CPC[^30])
 
 I Cantoni sono tenuti a pubblicare periodicamente la composizione delle autorità di conciliazione e la loro competenza territoriale.
 
@@ -291,7 +300,7 @@ Il DEFR è incaricato dell’esecuzione.
 
 ###### Art. 25 Abrogazione del diritto previgente
 
-L’Ordinanza del 10 luglio 1972[^30] concernente provvedimenti contro gli abusi in materia di locazione è abrogata.
+L’Ordinanza del 10 luglio 1972[^31] concernente provvedimenti contro gli abusi in materia di locazione è abrogata.
 
 ###### Art. 26 Disposizioni transitorie
 
@@ -301,34 +310,34 @@ L’Ordinanza del 10 luglio 1972[^30] concernente provvedimenti contro gli abusi
 
 <sup>3</sup> Contratti di locazione con pigione indicizzata o scalare, che entrano in vigore dopo il 1 luglio 1990, sono retti dal nuovo diritto; i contratti di locazione con pigione indicizzata o scalare, entrati in vigore prima del 1° luglio 1990 ma destinati a aver fine dopo questa data, sono retti dal diritto previgente.
 
-<sup>4</sup> Se al 1° luglio 1990 una pigione non risulta calcolata sulla base di un tasso ipotecario inferiore al 6 per cento, il locatore è autorizzato ad aumentarla, anche in epoca successiva, del 3,5 per cento per ogni quarto di per cento del tasso ipotecario inferiore al 6 per cento.[^31]
+<sup>4</sup> Se al 1° luglio 1990 una pigione non risulta calcolata sulla base di un tasso ipotecario inferiore al 6 per cento, il locatore è autorizzato ad aumentarla, anche in epoca successiva, del 3,5 per cento per ogni quarto di per cento del tasso ipotecario inferiore al 6 per cento.[^32]
 
 ###### Art. 27 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1990.
 
-# Disposizioni finali della modifica del 26 giugno 1996[^32]
+# Disposizioni finali della modifica del 26 giugno 1996[^33]
 
 È possibile pattuire un’indicizzazione integrale ai sensi dell’articolo 17 capoverso 1 prima dell’entrata in vigore della presente modifica dell’ordinanza, nella misura in cui essa produce i suoi effetti soltanto dopo l’entrata in vigore della modifica.
 
-# Disposizioni transitorie della modifica del 28 novembre 2007[^33]
+# Disposizioni transitorie della modifica del 28 novembre 2007[^34]
 
 <sup>1</sup> Fino alla prima pubblicazione del tasso d’interesse di riferimento, per l’adeguamento della pigione in seguito a variazioni del tasso ipotecario vale il diritto vigente.
 
 <sup>2</sup> Richieste concernenti l’aumento o la riduzione della pigione conseguenti a variazioni del tasso ipotecario avvenute prima della pubblicazione del tasso d’interesse di riferimento di cui al capoverso 1, possono essere fatte valere anche dopo la pubblicazione.
 
 [^1]: RS 220
-[^2]: Nuovo testo giusta la cifra II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+[^2]: Nuovo testo giusta la cifra II n. 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
 [^3]: Introdotto dalla cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
 [^4]: Introdotto dalla cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
-[^5]: Introdotto dalla cifra II 1 dell’all. 7 all’O del 1° nov. 2017 sull’energia (RU 2017 6889). Nuovo testo giusta l’all. n. 1 dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
+[^5]: Introdotto dalla cifra II n. 1 dell’all. 7 all’O del 1° nov. 2017 sull’energia (RU 2017 6889). Nuovo testo giusta l’all. n. 1 dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
 [^6]: RS 730.0
 [^7]: RS 730.01
 [^8]: Introdotto dalla cifra I dell’O del 29 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1511).
 [^9]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
 [^10]: Introdotto dalla cifra I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
 [^11]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° dic. 2011 (RU 2011 4907).
-[^12]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^12]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^13]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° dic. 2011 (RU 2011 4907).
 [^14]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
 [^15]: Introdotto dalla cifra I dell’O del 15 gen. 2014, in vigore dal 1° lug. 2014 (RU 2014 417).
@@ -339,14 +348,15 @@ La presente ordinanza entra in vigore il 1° luglio 1990.
 [^20]: Nuovo testo giusta la cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
 [^21]: Introdotto dalla cifra I dell’O del 15 gen. 2014, in vigore dal 1° lug. 2014 (RU 2014 417).
 [^22]: Introdotto dalla cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
-[^23]: Nuovo testo giusta la cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
-[^24]: Nuovo testo giusta la cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
-[^25]: RS 272. Codice di diritto processuale civile svizzero del 19 dic. 2008.
-[^26]: Nuovo testo giusta la cifra II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^27]: Nuovo testo giusta la cifra II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^28]: Nuovo testo giusta la cifra II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^29]: RS 272
-[^30]: [RU 1972 1762, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
-[^31]: RU 1994 2623
-[^32]: RU 1996 2120
-[^33]: RU 2007 7021
+[^23]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025, in vigore dal 1° ott. 2025 (RU 2025 191).
+[^24]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025, in vigore dal 1° ott. 2025 (RU 2025 191).
+[^25]: Introdotto dalla cifra I dell’O del 21 mar. 2025, in vigore dal 1° ott. 2025 (RU 2025 191).
+[^26]: RS 272. Codice di diritto processuale civile svizzero del 19 dic. 2008.
+[^27]: Nuovo testo giusta la cifra II n. 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+[^28]: Nuovo testo giusta la cifra II n. 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+[^29]: Nuovo testo giusta la cifra II n. 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+[^30]: RS 272
+[^31]: [RU 1972 1762, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
+[^32]: RU 1994 2623
+[^33]: RU 1996 2120
+[^34]: RU 2007 7021
