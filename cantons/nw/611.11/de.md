@@ -1,21 +1,21 @@
 ---
 jurisdiction: "NW"
 number: "611.11"
-title: "Vollzugsverordnung zum Planungs- und Baugesetz"
+title: "Verordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2024-10-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.11/versions/1402/show_as_json"
+version: "2025-10-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.11/versions/1541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12652"
 format: "lexwork"
 ---
 
 611.11
 
-Vollzugsverordnung<br>zum Planungs- und Baugesetz[^1]
+Verordnung<br>zum Planungs- und Baugesetz[^1] \*
 
 (Planungs- und Bauverordnung, PBV)
 
-vom 25.11.2014 (Stand 01.10.2024)
+vom 25.11.2014 (Stand 01.10.2025)
 
 Der Regierungsrat von Nidwalden,
 
@@ -197,9 +197,24 @@ beschliesst:
 - 1. Wasser möglichst ungehindert abfliessen kann; und
 - 2. keine unerwünschte Aufstauung oder Ablenkung des Abflusses erfolgt.
 
+###### § 19a \* 6. Schutzwirkung von geplanten baulichen Schutzmassnahmen
+
+<sup>1</sup> Bei Bauvorhaben in den Gefahrenzonen darf die künftige Schutzwirkung von geplanten baulichen Schutzmassnahmen berücksichtigt werden, wenn:
+
+- 1. diese Schutzmassnahmen bewilligt und im Bau sind;
+- 2. die angepasste Gefahrenkarte unter Berücksichtigung der künftigen Schutzwirkung verabschiedet und das Inkrafttreten auf den Zeitpunkt des Eintritts der Schutzwirkung festgelegt ist;
+- 3. der Bezug beziehungsweise die Nutzung der Bauten und Anlagen erst nach Eintritt der Schutzwirkung erfolgt;
+- 4. die Gefährdung von Menschen und Tieren während der Bauphase gering ist;
+- 5. die Baugesuchstellerinnen und Baugesuchsteller eine ausreichende Gebäude- und Mobiliarversicherung für die Bauphase nachweisen können; und
+- 6. die Zustimmung der Fachkommission Naturgefahren vorliegt.
+
+<sup>2</sup> Mit dem Bau darf unter Vorbehalt abweichender Anordnungen in der Baubewilligung vor Eintritt der Schutzwirkung begonnen werden.
+
+<sup>3</sup> Die Gemeinden und der Kanton können für Schäden infolge Verzögerungen oder notwendiger Anpassungen bei der Realisierung der baulichen Schutzmassnahmen oder eines Naturereignisses vor Eintritt der Schutzwirkung nicht haftbar gemacht werden. Die Baugesuchstellerinnen und Baugesuchsteller tragen für ihr Bauprojekt die entsprechenden Risiken, wie Mehrkosten für erforderliche Projektanpassungen, Verzögerungen oder finanzielle Schäden Dritter.
+
 ###### § 20 \* Gefahrenzone 1
 
-<sup>1</sup> In der Gefahrenzone 1 ist die Errichtung neuer Bauten und Anlagen verboten.
+<sup>1</sup> In der Gefahrenzone 1 ist die Errichtung neuer Bauten und Anlagen verboten. Vorbehalten bleibt § 19a. \*
 
 <sup>2</sup> Die massvolle Erweiterung, die teilweise Änderung sowie der Wiederaufbau von Bauten und Anlagen kann bewilligt werden, wenn:
 
@@ -732,7 +747,7 @@ beschliesst:
 
 [Bild]
 
-<sup>3</sup> Giebeldach (Art. 103 PBG; § 32 PBV):
+<sup>3</sup> Giebeldach (Art. 103 PBG; § 33 PBV):
 
 [Bild]
 
@@ -809,12 +824,16 @@ A 2014, 2144
 | 27.08.2024 | 01.10.2024 | § 26 Abs. 1 | geändert | 2024-024 |
 | 27.08.2024 | 01.10.2024 | § 26 Abs. 5 | aufgehoben | 2024-024 |
 | 27.08.2024 | 01.10.2024 | § 30a Abs. 3 | geändert | 2024-024 |
+| 19.08.2025 | 01.10.2025 | Erlasstitel | geändert | 2025-033 |
+| 19.08.2025 | 01.10.2025 | § 19a | eingefügt | 2025-033 |
+| 19.08.2025 | 01.10.2025 | § 20 Abs. 1 | geändert | 2025-033 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | A 2014, 2144 |
+| Erlasstitel | 19.08.2025 | 01.10.2025 | geändert | 2025-033 |
 | Ingress | 27.08.2024 | 01.10.2024 | geändert | 2024-024 |
 | § 10 | 18.09.2018 | *keine Angabe* | totalrevidiert | A 2018, 1611 |
 | § 13 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
@@ -830,8 +849,10 @@ A 2014, 2144
 | § 17 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
 | § 18 | 25.11.2014 | 01.04.2018 | totalrevidiert | A 2014, 2144 |
 | § 19 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
+| § 19a | 19.08.2025 | 01.10.2025 | eingefügt | 2025-033 |
 | § 20 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
 | § 20 | 20.03.2018 | 01.04.2018 | totalrevidiert | A 2018, 591 |
+| § 20 Abs. 1 | 19.08.2025 | 01.10.2025 | geändert | 2025-033 |
 | § 21 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
 | § 22 | 25.11.2014 | 01.04.2018 | eingefügt | A 2014, 2144 |
 | § 22 Abs. 2 | 27.08.2024 | 01.10.2024 | eingefügt | 2024-024 |
@@ -874,7 +895,7 @@ A 2014, 2144
 | § 62c | 12.12.2023 | 01.01.2024 | eingefügt | 2023-048 |
 | § 62d | 12.12.2023 | 01.01.2024 | eingefügt | 2023-048 |
 
-[^1]: Die mit ►◄ gekennzeichneten §§ treten gemäss NG 611.111 gemeindeweise in Kraft
+[^1]: Die mit ►◄ gekennzeichneten §§ treten gemäss NG 611.11 gemeindeweise in Kraft
 [^2]: NG 611.1
 [^3]: SR 700
 [^4]: NG 611.1
