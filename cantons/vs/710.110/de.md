@@ -3,154 +3,79 @@ jurisdiction: "VS"
 number: "710.110"
 title: "Beschluss über die Entschädigungen der Mitglieder des Expertenkollegiums in Enteignungssachen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/244348/de"
+version: "2025-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/710.110/versions/3517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19399"
-format: "pdf"
+format: "lexwork"
 ---
 
 710.110
 
-Beschluss
-über die Entschädigungen der Mitglieder des
-Expertenkollegiums in Enteignungssachen
-vom 05.11.2008 (Stand 01.01.2009)
+Beschluss<br>über die Entschädigungen der Mitglieder des Expertenkollegiums in Enteignungssachen
+
+vom 05.11.2008 (Stand 01.10.2025)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen die Artikel 55 und 57 Absatz 3 der Kantonsverfassung;
-eingesehen den Artikel 68 des Enteignungsgesetzes vom 8. Mai 2008
-(kEntG);
+
+eingesehen den Artikel 68 des Enteignungsgesetzes vom 8. Mai 2008 (kEntG);
+
 erwägend, dass das Expertenkollegium in Enteignungssachen eine erstinstanzliche Entscheidbehörde mit hochtechnischem Charakter ist;
-auf Antrag des Departements für Finanzen, Institutionen und Sicherheit,
+
+auf Antrag des für die Institutionen zuständigen Departements, \*
+
 beschliesst:
-Art. 1
 
-Sitzungen und Zeitaufwand
+###### Art. 1 Sitzungen und Zeitaufwand
 
-Die Entschädigungen der Mitglieder des Expertenkollegiums in Enteignungssachen (nachstehend: die Experten), die ausserhalb der Kantonsverwaltung tätig sind, werden für die Sitzungen und den Zeitaufwand (Aktenstudium, Vorbereitungsarbeiten, Instruktionsmassnahmen, Entscheidsredaktion
-usw.) wie folgt festgelegt:
-1
+<sup>1</sup> Die Entschädigungen der Mitglieder des Expertenkollegiums in Enteignungssachen (nachstehend: die Experten), die ausserhalb der Kantonsverwaltung tätig sind, werden für die Sitzungen und den Zeitaufwand (Aktenstudium, Vorbereitungsarbeiten, Instruktionsmassnahmen, Entscheidsredaktion usw.) wie folgt festgelegt:
 
-a)
+- a) Präsident:
+  -  pro Tag
+  -  pro Halbtag
+  -  pro Einzelstunde
+- b) Mitglieder:
+  -  pro Tag
+  -  pro Halbtag
+  -  pro Einzelstunde
 
-b)
+<sup>2</sup> Zusätzlich zu den erwähnten Entschädigungen erhalten der Präsident und die beiden Vizepräsidenten des Expertenkollegiums eine jährliche Pauschalentschädigung von 4'000 Franken bzw. von 2'000 Franken.
 
-Präsident:
-1.
-pro Tag
-2.
-pro Halbtag
-3.
-pro Einzelstunde
-Mitglieder:
-1.
-pro Tag
-2.
-pro Halbtag
-3.
-pro Einzelstunde
+###### Art. 2 Reisespesen
 
-Fr. 600
-Fr. 300
-Fr. 70
-Fr. 500
-Fr. 250
-Fr. 60
+<sup>1</sup> Die Vergütungen der Reisespesen (Transportkosten, Mahlzeiten, Übernachtungen) sind im Beschluss über die Kommissionsentschädigungen vom 18. Juni 2008 festgelegt. \*
 
-Zusätzlich zu den erwähnten Entschädigungen erhalten der Präsident und
-die beiden Vizepräsidenten des Expertenkollegiums eine jährliche Pauschalentschädigung von 4'000 Franken bzw. von 2'000 Franken.
-2
+###### Art. 3 Übrige Kosten
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die übrigen Kosten (Porto, Telefonspesen, Kopien usw.) werden nach dem effektiven Aufwand entschädigt.
 
-1
+###### Art. 4 Zahlung
 
-710.110
-Art. 2
+<sup>1</sup> Die Bezahlung der Entschädigungen erfolgt anhand periodischer Abrechnungen, welche durch die Experten erstellt werden; diese Abrechnungen sind vom Präsidenten des Expertenkollegiums und vom Chef der Dienststelle für innere und kommunale Angelegenheiten gegenzuzeichnen. \*
 
-Reisespesen
+###### Art. 5 Veröffentlichung und Inkrafttreten
 
-Die Vergütungen der Reisespesen (Transportkosten, Mahlzeiten, Übernachtungen) sind im Beschluss über die Kommissionsentschädigungen vom
-18. Juni 2008 festgelegt. *
-1
+<sup>1</sup> Der vorliegende Beschluss wird im Amtsblatt veröffentlicht.
 
-Art. 3
+<sup>2</sup> Er tritt am 1. Januar 2009 in Kraft.
 
-Übrige Kosten
+CSW BO/Abl. 47/2008
 
-Die übrigen Kosten (Porto, Telefonspesen, Kopien usw.) werden nach dem
-effektiven Aufwand entschädigt.
-1
+# Änderungstabelle - Nach Beschluss
 
-Art. 4
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 05.11.2008 | 01.01.2009 | Erlass | Erstfassung | BO/Abl. 47/2008 |
+| 18.06.2008 | 01.01.2008 | Art. 2 Abs. 1 | geändert | BO/Abl. 28/2008 |
+| 17.09.2025 | 01.10.2025 | Ingress | geändert | RO/AGS 2025-090 |
+| 17.09.2025 | 01.10.2025 | Art. 4 Abs. 1 | geändert | RO/AGS 2025-090 |
 
-Zahlung
+# Änderungstabelle - Nach Artikel
 
-Die Bezahlung der Entschädigungen erfolgt anhand periodischer Abrechnungen, welche durch die Experten erstellt werden; diese Abrechnungen
-sind vom Präsidenten des Expertenkollegiums und vom Präsidenten der
-Kommission gegenzuzeichnen.
-1
-
-Art. 5
-
-Veröffentlichung und Inkrafttreten
-
-1
-
-Der vorliegende Beschluss wird im Amtsblatt veröffentlicht.
-
-2
-
-Er tritt am 1. Januar 2009 in Kraft.
-
-2
-
-710.110
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-05.11.2008
-18.06.2008
-
-Inkrafttreten
-01.01.2009
-01.01.2008
-
-Element
-Erlass
-Art. 2 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-
-Quelle Publikation
-BO/Abl. 47/2008
-BO/Abl. 28/2008
-
-3
-
-710.110
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1
-
-4
-
-Beschluss
-05.11.2008
-18.06.2008
-
-Inkrafttreten
-01.01.2009
-01.01.2008
-
-Änderung
-Erstfassung
-geändert
-
-Quelle Publikation
-BO/Abl. 47/2008
-BO/Abl. 28/2008
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 05.11.2008 | 01.01.2009 | Erstfassung | BO/Abl. 47/2008 |
+| Ingress | 17.09.2025 | 01.10.2025 | geändert | RO/AGS 2025-090 |
+| Art. 2 Abs. 1 | 18.06.2008 | 01.01.2008 | geändert | BO/Abl. 28/2008 |
+| Art. 4 Abs. 1 | 17.09.2025 | 01.10.2025 | geändert | RO/AGS 2025-090 |

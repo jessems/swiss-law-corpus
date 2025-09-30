@@ -3,155 +3,79 @@ jurisdiction: "VS"
 number: "710.110"
 title: "Beschluss über die Entschädigungen der Mitglieder des Expertenkollegiums in Enteignungssachen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/244348/fr"
+version: "2025-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/710.110/versions/3517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19399"
-format: "pdf"
+format: "lexwork"
 ---
 
 710.110
 
-Arrêté
-fixant les indemnités dues aux membres du
-collège d'experts en matière d'expropriation
-du 05.11.2008 (état 01.01.2009)
+Arrêté<br>fixant les indemnités dues aux membres du collège d'experts en matière d'expropriation
+
+du 05.11.2008 (état 01.10.2025)
 
 Le Conseil d'Etat du canton du Valais
+
 vu les articles 55 et 57 alinéa 3 de la Constitution cantonale;
+
 vu l'article 68 de la loi sur les expropriations du 8 mai 2008 (LcEx);
-attendu que le collège d'experts en matière d'expropriation est une autorité
-de décision de première instance à caractère hautement technique;
-sur la proposition du Département des finances, des institutions et de la sécurité,
-arrête :
-Art. 1
 
-Séances et vacations
+attendu que le collège d'experts en matière d'expropriation est une autorité de décision de première instance à caractère hautement technique;
 
-Les indemnités des membres du collège d'experts en matière d'expropriation (ci-après: les experts), extérieurs à l'administration cantonale, pour les
-séances et les vacations (étude du dossier, travail préparatoire, mesures
-d'instruction, rédaction des décisions, etc.) sont fixées comme il suit:
-1
+sur la proposition du département en charge des institutions, \*
 
-a)
+arrête:
 
-b)
+###### Art. 1 Séances et vacations
 
-présidence:
-1.
-par jour
-2.
-par demi-journée
-3.
-par heure isolée
-membres:
-1.
-par jour
-2.
-par demi-journée
-3.
-par heure isolée
+<sup>1</sup> Les indemnités des membres du collège d'experts en matière d'expropriation (ci-après: les experts), extérieurs à l'administration cantonale, pour les séances et les vacations (étude du dossier, travail préparatoire, mesures d'instruction, rédaction des décisions, etc.) sont fixées comme il suit:
 
-Fr. 600
-Fr. 300
-Fr. 70
-Fr. 500
-Fr. 250
-Fr. 60
+- a) présidence:
+  -  par jour
+  -  par demi-journée
+  -  par heure isolée
+- b) membres:
+  -  par jour
+  -  par demi-journée
+  -  par heure isolée
 
-En sus des indemnités précitées, le président et les deux vice-présidents
-du bureau de collège perçoivent un montant forfaitaire annuel de respectivement 4'000 francs et 2'000 francs.
-2
+<sup>2</sup> En sus des indemnités précitées, le président et les deux vice-présidents du bureau de collège perçoivent un montant forfaitaire annuel de respectivement 4'000 francs et 2'000 francs.
 
-* Tableaux des modifications à la fin du document
+###### Art. 2 Indemnités de déplacement
 
-1
+<sup>1</sup> Les indemnités de déplacement (transports, repas, découcher) sont fixées conformément à l'arrêté sur les indemnités de commissions du 18 juin 2008. \*
 
-710.110
-Art. 2
+###### Art. 3 Autres frais
 
-Indemnités de déplacement
+<sup>1</sup> Les autres frais (port, télécommunications, copies, etc.) sont indemnisés selon leur coût effectif.
 
-Les indemnités de déplacement (transports, repas, découcher) sont fixées
-conformément à l'arrêté sur les indemnités de commissions du 18 juin
-2008. *
-1
+###### Art. 4 Versement
 
-Art. 3
+<sup>1</sup> Le versement des indemnités intervient sur la base de décomptes périodiques établis par les experts; ces décomptes sont visés par le président du collège d'experts et par le chef du service des affaires intérieures et communales. \*
 
-Autres frais
+###### Art. 5 Publication et entrée en vigueur
 
-Les autres frais (port, télécommunications, copies, etc.) sont indemnisés
-selon leur coût effectif.
-1
+<sup>1</sup> Le présent arrêté est publié dans le Bulletin officiel.
 
-Art. 4
+<sup>2</sup> Il entre en vigueur le 1<sup>er</sup> janvier 2009.
 
-Versement
+RCV BO/Abl. 47/2008
 
-Le versement des indemnités intervient sur la base de décomptes périodiques établis par les experts; ces décomptes sont visés par le président du
-collège d'experts et par le président de la commission.
-1
+# Tableau des modifications par date de décision
 
-Art. 5
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 05.11.2008 | 01.01.2009 | Acte législatif | première version | BO/Abl. 47/2008 |
+| 18.06.2008 | 01.01.2008 | Art. 2 al. 1 | modifié | BO/Abl. 28/2008 |
+| 17.09.2025 | 01.10.2025 | Préambule | modifié | RO/AGS 2025-090 |
+| 17.09.2025 | 01.10.2025 | Art. 4 al. 1 | modifié | RO/AGS 2025-090 |
 
-Publication et entrée en vigueur
+# Tableau des modifications par disposition
 
-1
-
-Le présent arrêté est publié dans le Bulletin officiel.
-
-2
-
-Il entre en vigueur le 1er janvier 2009.
-
-2
-
-710.110
-
-Tableau des modifications par date de décision
-Adoption
-05.11.2008
-18.06.2008
-
-Entrée en vigueur
-01.01.2009
-01.01.2008
-
-Elément
-Acte législatif
-Art. 2 al. 1
-
-Modification
-première version
-modifié
-
-Source publication
-BO/Abl. 47/2008
-BO/Abl. 28/2008
-
-3
-
-710.110
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Art. 2 al. 1
-
-4
-
-Adoption
-05.11.2008
-18.06.2008
-
-Entrée en vigueur
-01.01.2009
-01.01.2008
-
-Modification
-première version
-modifié
-
-Source publication
-BO/Abl. 47/2008
-BO/Abl. 28/2008
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 05.11.2008 | 01.01.2009 | première version | BO/Abl. 47/2008 |
+| Préambule | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-090 |
+| Art. 2 al. 1 | 18.06.2008 | 01.01.2008 | modifié | BO/Abl. 28/2008 |
+| Art. 4 al. 1 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-090 |
