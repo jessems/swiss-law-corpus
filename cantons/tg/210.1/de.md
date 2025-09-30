@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/210.1/versions/2541/show_as_json"
+version: "2025-10-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/210.1/versions/2946/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18525"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch[^1]
 
 (EG ZGB)
 
-vom 03.07.1991 (Stand 01.06.2022)
+vom 03.07.1991 (Stand 01.10.2025)
 
 # 1. Sachliche Zuständigkeit
 
@@ -150,11 +150,19 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 <sup>3</sup> Das Obergericht ist zuständiges Gericht für Kindesentführungsverfahren (Art. 7 Abs. 1 BG-KKE[^18]). Es beauftragt die Generalstaatsanwaltschaft mit dem Vollzug (Art. 12 Abs. 1 BG-KKE).
 
+###### § 11d \* Klageinstanzen nach Art. 454 ZGB
+
+<sup>1</sup> Das Bezirksgericht am Sitz des vormundschaftlichen Organs beurteilt Klagen aus Verantwortlichkeit wegen widerrechtlichen Handelns oder Unterlassens der Beiständinnen und Beistände, der Berufsbeistandschaften und der Kindes- und Erwachsenenschutzbehörden.
+
+<sup>2</sup> Die Zuständigkeit für die Beurteilung von Klagen aus Verantwortlichkeit wegen widerrechtlichen Verhaltens des Obergerichts richtet sich nach dem Gesetz über die Verantwortlichkeit (Verantwortlichkeitsgesetz)[^19], wobei das Verwaltungsgericht als erste Instanz und in anderer Zusammensetzung als Rechtsmittelinstanz entscheidet.
+
+<sup>3</sup> Für das Verfahren finden die Bestimmungen der ZPO Anwendung.
+
 ###### § 12 Amt für Handelsregister und Zivilstandswesen
 
-<sup>1</sup> Das Amt für Handelsregister und Zivilstandswesen beaufsichtigt für das zuständige Departement die Zivilstandsämter und trifft Anordnungen sowie Entscheide, welche gemäss Bundesrecht Sache der kantonalen Aufsichtsbehörden im Zivilstandswesen sind[^19]. \*
+<sup>1</sup> Das Amt für Handelsregister und Zivilstandswesen beaufsichtigt für das zuständige Departement die Zivilstandsämter und trifft Anordnungen sowie Entscheide, welche gemäss Bundesrecht Sache der kantonalen Aufsichtsbehörden im Zivilstandswesen sind[^20]. \*
 
-<sup>2</sup> Es ist im weiteren zuständig für die Bewilligung der Eheschliessung von ausländischen Brautleuten ohne Wohnsitz in der Schweiz (Art. 43 Abs. 2 des Bundesgesetzes über das Internationale Privatrecht[^20]).[^21] \*
+<sup>2</sup> Es ist im weiteren zuständig für die Bewilligung der Eheschliessung von ausländischen Brautleuten ohne Wohnsitz in der Schweiz (Art. 43 Abs. 2 des Bundesgesetzes über das Internationale Privatrecht[^21]).[^22] \*
 
 ###### § 13 Grundbuch- und Notariatsinspektorat
 
@@ -171,7 +179,7 @@ vom 03.07.1991 (Stand 01.06.2022)
 - 1. \* ...
 - 2. \* ...
 - 3. Bewilligung für das Pfandleihgewerbe (Art. 907 Abs. 1 ZGB);
-- 4. Erlass von Normalarbeitsverträgen (Art. 359a Abs. 1 OR[^22]).
+- 4. Erlass von Normalarbeitsverträgen (Art. 359a Abs. 1 OR[^23]).
 
 ###### § 15 \* ...
 
@@ -181,7 +189,7 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 ###### § 16 \* Wahl und Stellung
 
-<sup>1</sup> Der Regierungsrat wählt für jeden Bezirk eine Kindes- und Erwachsenenschutzbehörde mit mindestens drei Mitgliedern. Ihr gehören in der Regel beide Geschlechter an und ihr kommt gerichtliche Unabhängigkeit zu im Sinne von Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten vom 4. November 1950[^23].
+<sup>1</sup> Der Regierungsrat wählt für jeden Bezirk eine Kindes- und Erwachsenenschutzbehörde mit mindestens drei Mitgliedern. Ihr gehören in der Regel beide Geschlechter an und ihr kommt gerichtliche Unabhängigkeit zu im Sinne von Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten vom 4. November 1950[^24].
 
 <sup>2</sup> Der Regierungsrat ermöglicht den Gemeinden des Bezirks, sich vor der Wahl zu den vorgeschlagenen Kandidaten zu äussern.
 
@@ -271,7 +279,7 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 <sup>2</sup> … \*
 
-## 2.3. Zivilstandsamt[^24]
+## 2.3. Zivilstandsamt[^25]
 
 ###### § 22 \* Amtsgebiet
 
@@ -371,7 +379,7 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 ###### § 37 Öffentlich-rechtliche Körperschaften, Anstalten und Stiftungen
 
-<sup>1</sup> Öffentlich-rechtliche Körperschaften und Anstalten gemäss Art. 59 Abs. 1 ZGB[^25] sind insbesondere die Gemeinden, die Versorgungs- und Bewirtschaftungskorporationen, die Thurgauer Kantonalbank, die Gebäudeversicherung des Kantons Thurgau, die Familienausgleichskasse des Kantons Thurgau, die Ausgleichskasse des Kantons Thurgau, die öffentliche Arbeitslosenkasse des Kantons Thurgau sowie die von der öffentlichen Hand errichteten Stiftungen. \*
+<sup>1</sup> Öffentlich-rechtliche Körperschaften und Anstalten gemäss Art. 59 Abs. 1 ZGB[^26] sind insbesondere die Gemeinden, die Versorgungs- und Bewirtschaftungskorporationen, die Thurgauer Kantonalbank, die Gebäudeversicherung des Kantons Thurgau, die Familienausgleichskasse des Kantons Thurgau, die Ausgleichskasse des Kantons Thurgau, die öffentliche Arbeitslosenkasse des Kantons Thurgau sowie die von der öffentlichen Hand errichteten Stiftungen. \*
 
 <sup>2</sup> Für die öffentlich-rechtlichen Körperschaften, Anstalten und Stiftungen sind die Bestimmungen dieses Gesetzes anwendbar, soweit nicht andere Gesetze besondere Vorschriften enthalten.
 
@@ -402,7 +410,7 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 ###### § 41 Privatrechtliche Körperschaften
 
-<sup>1</sup> Bestehende Allmendgenossenschaften und ähnliche Körperschaften sind Genossenschaften des kantonalen Privatrechtes im Sinne von Art. 59 Abs. 3 ZGB[^26]. Die Bestimmungen des Obligationenrechtes[^27] sind sinngemäss anzuwenden, soweit die Statuten keine Regelung enthalten.
+<sup>1</sup> Bestehende Allmendgenossenschaften und ähnliche Körperschaften sind Genossenschaften des kantonalen Privatrechtes im Sinne von Art. 59 Abs. 3 ZGB[^27]. Die Bestimmungen des Obligationenrechtes[^28] sind sinngemäss anzuwenden, soweit die Statuten keine Regelung enthalten.
 
 # 5. Familienrecht
 
@@ -410,7 +418,7 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 ###### § 42 \* Kindes- und Erwachsenenschutz
 
-<sup>1</sup> Es gelten die Verfahrensbestimmungen der Art. 443 bis Art. 450e ZGB sowie der ZPO[^28].
+<sup>1</sup> Es gelten die Verfahrensbestimmungen der Art. 443 bis Art. 450e ZGB sowie der ZPO[^29].
 
 <sup>2</sup> Zeugeneinvernahmen und Experteninstruktionen (Art. 446 Abs. 2 ZGB), Anordnungen vorsorglicher Massnahmen sowie persönliche Anhörungen (Art. 447 Abs. 1 ZGB) können vom Präsidenten oder einem von diesem bestimmten Mitglied vorgenommen werden. In besonderen Fällen können persönliche Anhörungen an eine aussenstehende Fachperson delegiert werden.
 
@@ -424,7 +432,7 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 <sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde orientiert die Adoptiveltern über die Voraussetzungen und die Rechtswirkungen der Adoption. Zudem teilt sie ihnen mit, welche Anforderungen das Gesuch erfüllen muss und welche Unterlagen diesem beizufügen sind.
 
-<sup>3</sup> Sind die zeitlichen Voraussetzungen gemäss Art. 264, Art. 264a oder Art. 264b ZGB[^29] erfüllt, ist die Entgegennahme des Gesuches schriftlich zu bestätigen. Diese Bestätigung darf nicht von der gleichzeitigen Einreichung der vollständigen Unterlagen abhängig gemacht werden.
+<sup>3</sup> Sind die zeitlichen Voraussetzungen gemäss Art. 264, Art. 264a oder Art. 264b ZGB[^30] erfüllt, ist die Entgegennahme des Gesuches schriftlich zu bestätigen. Diese Bestätigung darf nicht von der gleichzeitigen Einreichung der vollständigen Unterlagen abhängig gemacht werden.
 
 ###### § 43 \* Zustimmung
 
@@ -458,7 +466,7 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 ###### § 49 \* Inventar
 
-<sup>1</sup> Das Inventar über das Kindesvermögen (Art. 318 Abs. 2 ZGB[^30]) ist der Kindes- und Erwachsenenschutzbehörde innert einer von ihr anzusetzenden Frist einzureichen.
+<sup>1</sup> Das Inventar über das Kindesvermögen (Art. 318 Abs. 2 ZGB[^31]) ist der Kindes- und Erwachsenenschutzbehörde innert einer von ihr anzusetzenden Frist einzureichen.
 
 <sup>2</sup> Wird die Frist nicht eingehalten, ist das Inventar unvollständig oder fehlerhaft und wird der Mangel innert einer Nachfrist nicht behoben, ordnet die Kindes- und Erwachsenenschutzbehörde ein amtliches Inventar an.
 
@@ -480,7 +488,7 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 ###### § 54 \* Rechnungsführung
 
-<sup>1</sup> Die Beistandschafts- und Schlussrechnung (Art. 410 Abs. 1 und Art. 425 Abs. 1 ZGB[^31]) müssen über den Vermögensstatus, Veränderungen des Vermögens in Bestand und Anlage sowie über Einnahmen und Ausgaben Auskunft erteilen. Die Belege sind beizufügen.
+<sup>1</sup> Die Beistandschafts- und Schlussrechnung (Art. 410 Abs. 1 und Art. 425 Abs. 1 ZGB[^32]) müssen über den Vermögensstatus, Veränderungen des Vermögens in Bestand und Anlage sowie über Einnahmen und Ausgaben Auskunft erteilen. Die Belege sind beizufügen.
 
 <sup>2</sup> Bei unzureichender oder säumiger Rechnungsablage kann die Kindes- und Erwachsenenschutzbehörde die Rechnung nach vorgängiger Verwarnung auf Kosten des Beistandes durch einen Dritten erstellen lassen.
 
@@ -515,7 +523,7 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 # 6. Erbrecht
 
-###### § 61 \* Erbberechtigtes Gemeinwesen[^32]
+###### § 61 \* Erbberechtigtes Gemeinwesen[^33]
 
 <sup>1</sup> Hinterlässt der Erblasser keine erbberechtigten Personen (Art. 466 und Art. 550 ZGB), fällt die Erbschaft an die Gemeinde des letzten Wohnsitzes.
 
@@ -523,13 +531,13 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 <sup>1</sup> Jeder Todesfall ist vom Zivilstandsamt am letzten Wohnsitz des Verstorbenen dem Notariat unverzüglich mitzuteilen.
 
-###### § 63 \* Siegelung der Erbschaft[^33]
+###### § 63 \* Siegelung der Erbschaft[^34]
 
 <sup>1</sup> Die Siegelung der Erbschaft wird angeordnet, wenn ein Erbe es verlangt oder das Notariat es als notwendig erachtet.
 
 ###### § 64 Inventar
 
-<sup>1</sup> Ein amtliches Inventar ist zusätzlich zu den in Art. 490 und Art. 553 ZGB[^34] erwähnten Fällen aufzunehmen, wenn angenommen werden muss, dass der Erblasser keine erbberechtigten Personen hinterlassen hat.
+<sup>1</sup> Ein amtliches Inventar ist zusätzlich zu den in Art. 490 und Art. 553 ZGB[^35] erwähnten Fällen aufzunehmen, wenn angenommen werden muss, dass der Erblasser keine erbberechtigten Personen hinterlassen hat.
 
 <sup>2</sup> Erben oder Dritte sind verpflichtet, die zur Inventaraufnahme erforderlichen Auskünfte zu erteilen.
 
@@ -537,11 +545,11 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 ###### § 65 Amtliche Mitwirkung bei der Teilung
 
-<sup>1</sup> Sofern keine gerichtliche Teilungsklage anhängig ist, ist jeder Erbe berechtigt, beim Notariat am letzten Wohnsitz des Erblassers schriftlich das Gesuch um amtliche Mitwirkung bei der Erbteilung einzureichen (Art. 609 Abs. 2 ZGB)[^35]. \*
+<sup>1</sup> Sofern keine gerichtliche Teilungsklage anhängig ist, ist jeder Erbe berechtigt, beim Notariat am letzten Wohnsitz des Erblassers schriftlich das Gesuch um amtliche Mitwirkung bei der Erbteilung einzureichen (Art. 609 Abs. 2 ZGB)[^36]. \*
 
 <sup>2</sup> Einem solchen Begehren ist stattzugeben, auch wenn es nur von einem Erben gestellt wird.
 
-<sup>3</sup> Erachtet das Notariat eine Einigung als aussichtslos oder wird seinem Teilungsvorschlag nicht innert einer anzusetzenden Frist schriftlich zugestimmt, wird das Verfahren eingestellt[^36]. \*
+<sup>3</sup> Erachtet das Notariat eine Einigung als aussichtslos oder wird seinem Teilungsvorschlag nicht innert einer anzusetzenden Frist schriftlich zugestimmt, wird das Verfahren eingestellt[^37]. \*
 
 # 7. Sachenrecht
 
@@ -553,21 +561,21 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 ###### § 68 Gesetzliche Grundpfandrechte
 
-<sup>1</sup> Ein gesetzliches Grundpfandrecht im Sinne von Art. 836 ZGB[^37] besteht ohne Eintragung in das Grundbuch:
+<sup>1</sup> Ein gesetzliches Grundpfandrecht im Sinne von Art. 836 ZGB[^38] besteht ohne Eintragung in das Grundbuch:
 
 - 1. für die vom Grundeigentum zu entrichtenden Steuern;
-- 2. \* für die Prämien der Gebäudeversicherung des Kantons Thurgau und die Brandschutzabgaben[^38];
+- 2. \* für die Prämien der Gebäudeversicherung des Kantons Thurgau und die Brandschutzabgaben[^39];
 - 3. zugunsten der Gemeinden, Gemeindezweckverbände und öffentlich-rechtlichen Korporationen für die auf dem Grundeigentum zu entrichtenden Abgaben für öffentliche Anlagen;
 - 4. für Grundbuchgebühren;
-- 5. \* für Ansprüche auf Rückerstattung von Kantonsbeiträgen an landwirtschaftliche Hochbauten[^39];
+- 5. \* für Ansprüche auf Rückerstattung von Kantonsbeiträgen an landwirtschaftliche Hochbauten[^40];
 - 6. \* für die Kosten des Kantons bei der Sanierung von mit Schadstoffen oder Abfällen belasteten Standorten, soweit die Kosten dem Eigentümer des betroffenen Grundstückes überbunden werden können;
 - 6a. \* für die dem Kanton oder den Gemeinden anfallenden Kosten der Ersatzvornahme beim Anschluss eines Grundstückes ausserhalb der Bauzonen an die öffentliche Kanalisation;
 - 7. \* für Forderungen des Kantons aus Bewilligungen oder Konzessionen zur Nutzung öffentlichen Wassers und des Untergrundes, wenn die Nutzung mit dem betreffenden Grundstück einen engen Zusammenhang aufweist;
-- 8. \* für Abgaben von Planungsmehrwerten gemäss § 63 bis § 65 des Planungs- und Baugesetzes[^40];
-- 9. \* für Beiträge Dritter an die Kosten für den Unterhalt und für Korrektionen gemäss den § 27 und § 28 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren[^41];
+- 8. \* für Abgaben von Planungsmehrwerten gemäss § 63 bis § 65 des Planungs- und Baugesetzes[^41];
+- 9. \* für Beiträge Dritter an die Kosten für den Unterhalt und für Korrektionen gemäss den § 27 und § 28 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren[^42];
 - 10. \* für die dem Kanton oder den Gemeinden anfallenden Kosten der Ersatzvornahme bei feuerpolizeilichen Mängeln.
 
-<sup>2</sup> Das Grundpfandrecht gemäss Abs. 1 Ziff. 1 bis Ziff. 4 umfasst die fälligen Betreffnisse des laufenden sowie der beiden vorangegangenen Jahre[^42]. \*
+<sup>2</sup> Das Grundpfandrecht gemäss Abs. 1 Ziff. 1 bis Ziff. 4 umfasst die fälligen Betreffnisse des laufenden sowie der beiden vorangegangenen Jahre[^43]. \*
 
 <sup>3</sup> Die gesetzlichen Grundpfandrechte gehen den im Grundbuch eingetragenen Belastungen vor; sie stehen untereinander im gleichen Rang.
 
@@ -577,7 +585,7 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 ###### § 70 Zusätzlich aufzunehmende Grundstücke
 
-<sup>1</sup> Mit Ausnahme des Boden- und Untersees sind die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauch dienenden Grundstücke in das Grundbuch aufzunehmen (Art. 944 Abs. 1 ZGB[^43]).
+<sup>1</sup> Mit Ausnahme des Boden- und Untersees sind die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauch dienenden Grundstücke in das Grundbuch aufzunehmen (Art. 944 Abs. 1 ZGB[^44]).
 
 ###### § 71 Führung des Grundbuches
 
@@ -608,7 +616,7 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 <sup>2</sup> Die Eintragungen und Löschungen haben in bezug auf Entstehung, Änderung oder Untergang von dinglichen Rechten an Grundstücken Grundbuchwirkung.
 
-<sup>3</sup> Die Vorschriften der eidgenössischen Grundbuchverordnung[^44] sind auf das kantonale Grundbuch sinngemäss anzuwenden.
+<sup>3</sup> Die Vorschriften der eidgenössischen Grundbuchverordnung[^45] sind auf das kantonale Grundbuch sinngemäss anzuwenden.
 
 ###### § 73 Einführung des Grundbuches
 
@@ -667,19 +675,19 @@ vom 03.07.1991 (Stand 01.06.2022)
 
 ###### § 82 Hängige Verfahren
 
-<sup>1</sup> Unter Vorbehalt von Art. 14 und Art. 14a des Schlusstitels zum Schweizerischen Zivilgesetzbuch[^45] werden Verfahren, welche vor dem Inkrafttreten dieses Gesetzes anhängig gemacht worden sind, nach altem Recht von der nach neuem Recht zuständigen Behörde zu Ende geführt. \*
+<sup>1</sup> Unter Vorbehalt von Art. 14 und Art. 14a des Schlusstitels zum Schweizerischen Zivilgesetzbuch[^46] werden Verfahren, welche vor dem Inkrafttreten dieses Gesetzes anhängig gemacht worden sind, nach altem Recht von der nach neuem Recht zuständigen Behörde zu Ende geführt. \*
 
 ###### § 83 Ergänzende Anordnungen
 
-<sup>1</sup> Für ergänzende Anordnungen im Sinne von Art. 52 des Schlusstitels zum ZGB ist im Zusammenhang mit der Zivilrechtspflege[^46] das Obergericht, im übrigen der Regierungsrat zuständig.
+<sup>1</sup> Für ergänzende Anordnungen im Sinne von Art. 52 des Schlusstitels zum ZGB ist im Zusammenhang mit der Zivilrechtspflege[^47] das Obergericht, im übrigen der Regierungsrat zuständig.
 
 ###### § 83a–84 \* …
 
-###### § 85 ...[^47]
+###### § 85 ...[^48]
 
 ###### § 86 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^48].
+<sup>1</sup> Dieses Gesetz tritt nach Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^49].
 
 ABl. 7/1992
 
@@ -717,6 +725,7 @@ ABl. 7/1992
 | § 11a | 29.02.2012 | 01.01.2013 | geändert | ABl. 10/2012 |
 | § 11b | 29.02.2012 | 01.01.2013 | eingefügt | ABl. 10/2012 |
 | § 11c | 29.02.2012 | 01.01.2013 | eingefügt | ABl. 10/2012 |
+| § 11d | 02.04.2025 | 01.10.2025 | eingefügt | ABl. 15/2025 |
 | § 12 Abs. 1 | 09.04.2003 | 01.10.2003 | geändert | ABl. 15/2003 |
 | § 12 Abs. 2 | 09.06.1999 | 01.01.2000 | geändert | ABl. 23/1999 |
 | § 13 Abs. 1, 3. | 10.05.2000 | 01.01.2001 | aufgehoben | ABl. 20/2000 |
@@ -849,33 +858,34 @@ ABl. 7/1992
 [^16]: Vom Bund genehmigt am 13. Juli 1999.
 [^17]: SR 210
 [^18]: SR 211.222.32
-[^19]: Vom Bund genehmigt am 2. Juli 2003.
-[^20]: SR 291
-[^21]: Vom Bund genehmigt am 13. Juli 1999.
-[^22]: SR 220
-[^23]: SR 0.101
-[^24]: Vom Bund genehmigt am 16. Juni 2004.
-[^25]: SR 210
+[^19]: RB 170.3
+[^20]: Vom Bund genehmigt am 2. Juli 2003.
+[^21]: SR 291
+[^22]: Vom Bund genehmigt am 13. Juli 1999.
+[^23]: SR 220
+[^24]: SR 0.101
+[^25]: Vom Bund genehmigt am 16. Juni 2004.
 [^26]: SR 210
-[^27]: SR 220
-[^28]: SR 272
-[^29]: SR 210
+[^27]: SR 210
+[^28]: SR 220
+[^29]: SR 272
 [^30]: SR 210
 [^31]: SR 210
-[^32]: Vom Bund genehmigt am 20. Juli 2009.
-[^33]: Vom Bund genehmigt am 14. August 2000.
-[^34]: SR 210
-[^35]: Vom Bund genehmigt am 14. August 2000.
+[^32]: SR 210
+[^33]: Vom Bund genehmigt am 20. Juli 2009.
+[^34]: Vom Bund genehmigt am 14. August 2000.
+[^35]: SR 210
 [^36]: Vom Bund genehmigt am 14. August 2000.
-[^37]: SR 210
-[^38]: Vom Bund genehmigt am 2. Juli 2003.
-[^39]: Vom Bund genehmigt am 27. Januar 1994.
-[^40]: RB 700
-[^41]: RB 721.1
-[^42]: Vom Bund genehmigt am 27. Januar 1994.
-[^43]: SR 210
-[^44]: SR 211.432.1
-[^45]: SR 210
-[^46]: SR 272
-[^47]: Änderung bisherigen Rechtes, ABl. 1991, Seiten 1047-1050.
-[^48]: In Kraft gesetzt auf den 1. Juni 1992, vom Bund genehmigt am 27. August 1991.
+[^37]: Vom Bund genehmigt am 14. August 2000.
+[^38]: SR 210
+[^39]: Vom Bund genehmigt am 2. Juli 2003.
+[^40]: Vom Bund genehmigt am 27. Januar 1994.
+[^41]: RB 700
+[^42]: RB 721.1
+[^43]: Vom Bund genehmigt am 27. Januar 1994.
+[^44]: SR 210
+[^45]: SR 211.432.1
+[^46]: SR 210
+[^47]: SR 272
+[^48]: Änderung bisherigen Rechtes, ABl. 1991, Seiten 1047-1050.
+[^49]: In Kraft gesetzt auf den 1. Juni 1992, vom Bund genehmigt am 27. August 1991.
