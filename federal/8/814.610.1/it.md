@@ -4,8 +4,8 @@ sr: "814.610.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/714"
 title: "Ordinanza del DATEC del 18 ottobre 2005 sulle liste per il traffico di rifiuti"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2005-714-20180101-it-xml-5.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20251001/it/xml/fedlex-data-admin-ch-eli-cc-2005-714-20251001-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DATEC <br>sulle liste per il traffico di rifiuti
 
-del 18 ottobre 2005 (Stato 1° gennaio 2018)
+del 18 ottobre 2005 (Stato 1° ottobre 2025)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC),
 
@@ -872,7 +872,7 @@ Allegato 1
 | 17 02 97 | rc | Legno usato proveniente da cantieri, demolizioni, rinnovi e ristrutturazioni |
 | 17 02 98 | rs | Rifiuti di legno problematici |
 | 17 03 |  | Rifiuti edili di origine minerale (asfalto di demolizione) e altri rifiuti contenenti catrame |
-| 17 03 01 | rc | Asfalto di demolizione con un tenore di PAH compreso tra 250 e 1000 mg/kg |
+| 17 03 01 | rc | Asfalto di demolizione con un tenore di PAH superiore a 250 e fino a 1000 mg/kg |
 | 17 03 02 |  | Asfalto di demolizione con un tenore di PAH che non superi i 250 mg/kg |
 | 17 03 03 | rs | Asfalto di demolizione con un tenore di PAH superiore a 1000 mg/kg nonché rifiuti contenenti catrame e catrame di carbone |
 | 17 04 |  | Metalli (incluse le loro leghe) |
@@ -920,7 +920,7 @@ Allegato 1
 | Capitolo 18<br>Rifiuti prodotti dal settore sanitario e veterinario o da attività di ricerca collegate |  |  |
 | 18 01 |  | Rifiuti prodotti dalla ricerca, dall’ostetricia, dalla diagnosi, dal trattamento o dalla prevenzione di malattie nell’uomo |
 | 18 01 01 | rs | Rifiuti con pericolo di lesione (oggetti aguzzi o taglienti – «sharps») eccetto quelli di cui al codice 18 01 03 |
-| 18 01 02 | rs | Rifiuti che presentano rischi di contaminazione (ad es. residui di tessuti, rifiuti contenenti sangue, secreti ed escreti, sacche per il sangue e sangue conservato) |
+| 18 01 02 | rs | Rifiuti che presentano rischi di contaminazione (ad es. residui di tessuti, rifiuti contenenti sangue, secreti ed escreti, sacche per il sangue e sangue conservato) eccetto quelli di cui al codice 18 01 03 |
 | 18 01 03 | rs | Rifiuti infettivi |
 | 18 01 04 |  | Rifiuti che non devono essere raccolti e smaltiti applicando precauzioni particolari per evitare infezioni (ad es. bende, ingessature, biancheria, indumenti monouso, pannolini) |
 | 18 01 06 | rs | Prodotti chimici contenenti o costituiti da sostanze pericolose |
@@ -936,7 +936,7 @@ Allegato 1
 | 18 02 06 |  | Prodotti chimici eccetto quelli di cui al codice 18 02 05 |
 | 18 02 07 | rs | Rifiuti citostatici |
 | 18 02 08 | rs | Medicamenti scaduti eccetto quelli di cui al codice 18 02 07 |
-| 18 02 98 | rs | Rifiuti di origine animale con pericolo di contaminazione (ad es. residui di tessuti, rifiuti sporchi contenenti sangue, secreti ed escreti, sacche per il sangue e sangue conservato, carcasse di animali) |
+| 18 02 98 | rs | Rifiuti di origine animale con pericolo di contaminazione (ad es. residui di tessuti, rifiuti sporchi contenenti sangue, secreti ed escreti, sacche per il sangue e sangue conservato, carcasse di animali) eccetto quelli di cui al codice 18 02 02 |
 | Capitolo 19<br>Rifiuti prodotti da impianti di trattamento dei rifiuti, impianti publicci di depurazione delle acque di scarico nonché dalla potabilizzazione dell’acqua e dalla sua preparazione per uso industriale |  |  |
 | 19 01 |  | Rifiuti da incenerimento o pirolisi di rifiuti |
 | 19 01 02 |  | Materiali ferrosi estratti da ceneri pesanti |
@@ -945,7 +945,7 @@ Allegato 1
 | 19 01 07 | rs | Rifiuti solidi prodotti dal trattamento dei fumi |
 | 19 01 10 | rs | Carbone attivo esaurito impiegato per il trattamento dei fumi |
 | 19 01 11 | rs | Ceneri pesanti e scorie contenenti sostanze pericolose |
-| 19 01 12 |  | Ceneri pesanti e scorie (ad es. scorie IIRU incluse scorie IIRU miste a polveri di filtri lavate con acidi) eccetto quelle di cui al codice 19 01 11 |
+| 19 01 12 |  | Scorie provenienti da impianti in cui vengono inceneriti rifiuti urbani o rifiuti di composizione analoga nonché ceneri pesanti eccetto quelle di cui al codice 19 01 11 |
 | 19 01 13 | rs | Ceneri leggere contenenti sostanze pericolose |
 | 19 01 14 |  | Ceneri leggere eccetto quelle di cui al codice 19 01 13 |
 | 19 01 15 | rs | Ceneri di caldaia contenenti sostanze pericolose |
@@ -1179,6 +1179,9 @@ Allegato 3
 | 03 02 04 | Prodotti per i trattamenti conservativi del legno contenenti composti inorganici, a patto che si tratti di fanghi | 2 000 |
 | 03 02 05 A | Altri prodotti per i trattamenti conservativi del legno, a patto che contengano cresoli | 2 000 |
 | 03 02 05 B | Altri prodotti per i trattamenti conservativi del legno, a patto che contengano pentaclorofenolo | 200 |
+
+| Codice | Descrizione del rifiuto speciale | QS (kg) |
+|---|---|---|
 | Capitolo 04<br>Rifiuti della lavorazione di pelli e pellicce, nonché dell’industria tessile |  |  |
 | 04 01 | Rifiuti della lavorazione di pelli e pellicce |  |
 | 04 01 04 | Liquido di concia contenente cromo | 20 000 |
@@ -1404,6 +1407,7 @@ Allegato 3
 | 16 05 98 | Resti di sostanze chimiche di composizione ignota | 200 |
 | 16 06 | Batterie e accumulatori |  |
 | 16 06 06 | Elettroliti di batterie e accumulatori, oggetto di raccolta separata | 2 000 |
+| 16 06 97 | Batterie al litio e accumulatori al litio | 100 000 |
 | 16 07 | Rifiuti della pulizia di serbatoi per trasporto e stoccaggio e di fusti (eccetto quelli di cui ai capitoli 05 e 13) |  |
 | 16 07 08 | Rifiuti contenenti olio | 200 000 |
 | 16 08 | Catalizzatori esauriti |  |
@@ -1431,6 +1435,8 @@ Allegato 3
 | 19 08 14 | ... |  |
 | 19 11 | Rifiuti prodotti dalla rigenerazione dell’olio esausto |  |
 | 19 11 02 | Catrami acidi | 20 000 |
+| 19 12 | Rifiuti prodotti dal trattamento meccanico dei rifiuti (ad es. selezione, triturazione, compattazione, riduzione in pellet) non specificati altrimenti |  |
+| 19 12 11 A | Altri rifiuti (compresi materiali misti) prodotti dal trattamento meccanico dei rifiuti, contenenti sostanze pericolose, a patto che si tratti di massa nera derivante dalla lavorazione di batterie al litio e accumulatori al litio | 20 000 |
 | Capitolo 20<br>Rifiuti urbani e assimilabili prodotti da attività industriali e commerciali (rifiuti domestici e assimilabili prodotti da attività commerciali e industriali nonché dalle istituzioni) inclusi i rifiuti della raccolta separata |  |  |
 | 20 01 | Frazioni oggetto di raccolta separata (eccetto quelli di cui al codice 15 01) |  |
 | 20 01 13 A | Solventi | 20 000 |

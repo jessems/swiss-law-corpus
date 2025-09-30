@@ -4,8 +4,8 @@ sr: "814.610.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/714"
 title: "Verordnung des UVEK vom 18. Oktober 2005 über Listen zum Verkehr mit Abfällen"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2005-714-20180101-de-xml-5.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20251001/de/xml/fedlex-data-admin-ch-eli-cc-2005-714-20251001-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des UVEK <br>über Listen zum Verkehr mit Abfällen
 
-vom 18. Oktober 2005 (Stand am 1. Januar 2018)
+vom 18. Oktober 2005 (Stand am 1. Oktober 2025)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK),
 
@@ -872,8 +872,8 @@ Anhang 1
 | 17 02 04 | S | Glas oder Kunststoffe, die gefährliche Stoffe enthalten oder durch gefährliche Stoffe verunreinigt sind |
 | 17 02 97 | ak | Altholz von Baustellen, Abbrüchen, Renovationen und Umbauten |
 | 17 02 98 | S | Problematische Holzabfälle |
-| 17 03 |  | Mineralische Bauabfälle (Ausbauasphalt) und andere <br>teerhaltige Abfälle |
-| 17 03 01 | ak | Ausbauasphalt mit einem Gehalt von 250 bis 1000 mg PAK <br>pro kg |
+| 17 03 |  | Mineralische Bauabfälle (Ausbauasphalt) und andere teerhaltige Abfälle |
+| 17 03 01 | ak | Ausbauasphalt mit einem Gehalt von mehr als 250 bis zu 1000 mg PAK pro kg |
 | 17 03 02 |  | Ausbauasphalt mit einem Gehalt von bis zu 250 mg PAK pro kg |
 | 17 03 03 | S | Ausbauasphalt mit einem Gehalt von mehr als 1000 mg PAK pro kg sowie andere teerhaltige Abfälle und Kohlenteer |
 | 17 04 |  | Metalle (einschliesslich Legierungen) |
@@ -920,9 +920,9 @@ Anhang 1
 | 17 09 97 |  | … |
 | 17 09 98 |  | Gemischte brennbare Bauabfälle (z.B. Holz, Papier, Karton und Kunststoffe) |
 | Kapitel 18 <br>Abfälle aus der humanmedizinischen oder tierärztlichen Versorgung und Forschung |  |  |
-| 18 01 |  | Abfälle aus Forschung, Geburtshilfe, Diagnose, <br>Behandlung oder Vorbeugung von Krankheiten beim <br>Menschen |
+| 18 01 |  | Abfälle aus Forschung, Geburtshilfe, Diagnose, Behandlung oder Vorbeugung von Krankheiten beim Menschen |
 | 18 01 01 | S | Abfälle mit Verletzungsgefahr (spitze oder scharfe Gegenstände – „sharps“) mit Ausnahme derjenigen, die unter 18 01 03 fallen |
-| 18 01 02 | S | Abfälle mit Kontaminationsgefahr (z.B. Gewebeabfälle, Abfälle mit Blut, Sekreten und Exkreten, Blutbeutel und Blutkonserven) |
+| 18 01 02 | S | Abfälle mit Kontaminationsgefahr (z. B. Gewebeabfälle, Abfälle mit Blut, Sekreten und Exkreten, Blutbeutel und Blutkonserven) mit Ausnahme derjenigen, die unter 18 01 03 fallen |
 | 18 01 03 | S | Infektiöse Abfälle |
 | 18 01 04 |  | Abfälle, an deren Sammlung und Entsorgung aus infektionspräventiver Sicht keine besonderen Anforderungen gestellt werden (z.B. Wund- und Gipsverbände, Wäsche, Einwegkleidung, Windeln) |
 | 18 01 06 | S | Chemikalien, die aus gefährlichen Stoffen bestehen oder solche enthalten |
@@ -938,7 +938,7 @@ Anhang 1
 | 18 02 06 |  | Chemikalien mit Ausnahme derjenigen, die unter 18 02 05 fallen |
 | 18 02 07 | S | Zytostatika-Abfälle |
 | 18 02 08 | S | Altmedikamente mit Ausnahme derjenigen, die unter 18 02 07 fallen |
-| 18 02 98 | S | Tierische Abfälle mit Kontaminationsgefahr (z.B. Gewebeabfälle, Abfälle mit Blut, Sekreten und Exkreten, Blutbeutel und Blut-konserven, kontaminierte Kadaver von Tieren) |
+| 18 02 98 | S | Tierische Abfälle mit Kontaminationsgefahr (z. B. Gewebeabfälle, Abfälle mit Blut, Sekreten und Exkreten, Blutbeutel und Blutkonserven, kontaminierte Kadaver von Tieren) mit Ausnahme derjenigen, die unter 18 02 02 fallen |
 | Kapitel 19 <br>Abfälle aus Abfallbehandlungsanlagen, öffentlichen <br>Abwasserbehandlungsanlagen sowie der Aufbereitung <br>von Wasser für den menschlichen Gebrauch und Wasser <br>für industrielle Zwecke |  |  |
 | 19 01 |  | Abfälle aus der Verbrennung oder Pyrolyse von Abfällen |
 | 19 01 02 |  | Eisenteile, aus der Rost- und Kesselasche entfernt |
@@ -947,7 +947,7 @@ Anhang 1
 | 19 01 07 | S | Feste Abfälle aus der Abgasbehandlung |
 | 19 01 10 | S | Gebrauchte Aktivkohle aus der Abgasbehandlung |
 | 19 01 11 | S | Rost- und Kesselaschen sowie Schlacken, die gefährliche Stoffe enthalten |
-| 19 01 12 |  | Rost- und Kesselaschen sowie Schlacken (z.B. KVA-Schlacken einschliesslich KVA-Schlacken vermischt mit sauer gewaschenen Filterstäuben) mit Ausnahme derjenigen, die unter 19 01 11 fallen |
+| 19 01 12 |  | Schlacke aus Anlagen, in denen Siedlungsabfälle oder Abfälle vergleichbarer Zusammensetzung verbrannt werden sowie Rost- und Kesselasche mit Ausnahme derjenigen, die unter 19 01 11 fallen |
 | 19 01 13 | S | Filterstaub, der gefährliche Stoffe enthält |
 | 19 01 14 |  | Filterstaub mit Ausnahme desjenigen, der unter 19 01 13 fällt |
 | 19 01 15 | S | Kesselstaub, der gefährliche Stoffe enthält |
@@ -1406,6 +1406,7 @@ Anhang 3
 | 16 05 98 | Chemikalienreste unbekannter Zusammensetzung | 200 |
 | 16 06 | Batterien und Akkumulatoren |  |
 | 16 06 06 | Getrennt gesammelte Elektrolyte aus Batterien und Akkumulatoren | 2 000 |
+| 16 06 97 | Lithium-Batterien und Lithium-Akkumulatoren | 100 000 |
 | 16 07 | Abfälle aus der Reinigung von Transport- und Lagertanks und Fässern (mit Ausnahme derjenigen, die unter die Kapitel 05 und 13 fallen) |  |
 | 16 07 08 | Ölhaltige Abfälle | 200 000 |
 | 16 08 | Gebrauchte Katalysatoren |  |
@@ -1433,6 +1434,8 @@ Anhang 3
 | 19 08 14 | *…* |  |
 | 19 11 | Abfälle aus der Altölaufbereitung |  |
 | 19 11 02 | Säureteere | 20 000 |
+| 19 12 | Abfälle aus der mechanischen Behandlung von Abfällen (z. B. Sortieren, Zerkleinern, Verdichten, Pelletieren) anderswo nicht genannt |  |
+| 19 12 11 A | Sonstige Abfälle (einschliesslich Materialmischungen) aus der mechanischen Behandlung von Abfällen, die gefährliche Stoffe enthalten, falls es sich um Schwarzmasse aus der Verarbeitung von Lithium-Batterien und Lithium-Akkumulatoren handelt. | 20 000 |
 | Kapitel 20 <br>Siedlungsabfälle und siedlungsabfallähnliche Abfälle aus Industrie und <br>Gewerbe (Haushaltabfälle und ähnliche gewerbliche und industrielle Abfälle sowie Abfälle aus Einrichtungen), einschliesslich getrennt gesammelte <br>Fraktionen |  |  |
 | 20 01 | Getrennt gesammelte Fraktionen (mit Ausnahme derjenigen, die unter 15 01 fallen) |  |
 | 20 01 13 A | Lösungsmittel | 20 000 |
