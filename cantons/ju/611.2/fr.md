@@ -3,159 +3,87 @@ jurisdiction: "JU"
 number: "611.2"
 title: "Ordonnance concernant la gestion centralisée du suivi des débiteurs et des actes de défaut de biens de l'Etat"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/51238/fr"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/255826/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9712"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-611.2
+Ordonnance concernant la gestion centralisée du suivi des débiteurs et des actes de défaut de biens de l'Etat
 
-Ordonnance
-concernant la gestion centralisée du suivi des débiteurs
-et des actes de défaut de biens de l'Etat
 du 29 novembre 2016
 
 Le Gouvernement de la République et Canton du Jura,
-vu l’article 82, alinéa 1bis, de la loi du 18 octobre 2000 sur les finances
-cantonales1),
+
+vu l’article 82, alinéa 1bis, de la loi du 18 octobre 2000 sur les finances cantonales[^1],
+
 arrête :
 
-Champ
-d'application
+###### Article premier Champ d'application
 
-Article premier 1 La présente ordonnance règle la gestion centralisée
-du suivi des débiteurs et des actes de défaut de biens de l'Etat.
-2
+<sup>1</sup> La présente ordonnance règle la gestion centralisée du suivi des débiteurs et des actes de défaut de biens de l'Etat.
 
-Les règles applicables au recouvrement des créances fiscales
-demeurent réservées.
-Terminologie
+<sup>2</sup> Les règles applicables au recouvrement des créances fiscales demeurent réservées.
 
-Art. 2 Les termes utilisés dans la présente ordonnance pour désigner
-des personnes s'appliquent indifféremment aux femmes et aux
-hommes.
+###### Art. 2 Terminologie
 
-Facture, rappel
-et sommation
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 Les unités administratives facturent les montants dus par des
-tiers à l’Etat dans leurs domaines de compétence et notifient les
-rappels et sommations selon les modalités fixées par le Département
-des finances.
+###### Art. 3 Facture, rappel et sommation
 
-Poursuite
+Les unités administratives facturent les montants dus par des tiers à l’Etat dans leurs domaines de compétence et notifient les rappels et sommations selon les modalités fixées par le Département des finances.
 
-Art. 4 1 En l'absence de paiement dans les 20 jours après sommation,
-une poursuite peut être introduite.
-2
+###### Art. 4 Poursuite
 
-Avant qu'une poursuite puisse être engagée, les unités
-administratives doivent avoir pris les mesures mises à leur disposition
-par la loi en cas de non-paiement.
-3
+<sup>1</sup> En l'absence de paiement dans les 20 jours après sommation, une poursuite peut être introduite.
 
-Sous réserve de l'alinéa 4, les procédures de poursuite sont
-centralisées au sein des Recettes et Administrations de district.
+<sup>2</sup> Avant qu'une poursuite puisse être engagée, les unités administratives doivent avoir pris les mesures mises à leur disposition par la loi en cas de non-paiement.
 
-1
+<sup>3</sup> Sous réserve de l'alinéa 4, les procédures de poursuite sont centralisées au sein des Recettes et Administrations de district.
 
-611.2
+<sup>4</sup> L'Office des véhicules, le Service de l'action sociale, le Service de la santé publique, à l'exception des unités psychiatriques, le Service de la consommation et des affaires vétérinaires et la Section de la protection de la population et de la sécurité conservent leur compétence de recouvrement. Ils procèdent eux-mêmes aux procédures de poursuite.
 
-4 L'Office des véhicules, le Service de l'action sociale, le Service de la
+<sup>5</sup> L’unité administrative apprécie l’opportunité d’introduire une poursuite en fonction de la situation financière du débiteur et du montant de la créance à encaisser. Toute renonciation à engager des poursuites doit être brièvement motivée par écrit.
 
-santé publique, à l'exception des unités psychiatriques, le Service de la
-consommation et des affaires vétérinaires et la Section de la protection
-de la population et de la sécurité conservent leur compétence de
-recouvrement. Ils procèdent eux-mêmes aux procédures de poursuite.
-5 L’unité administrative apprécie l’opportunité d’introduire une poursuite
+###### Art. 5 Transmission du dossier à la Recette et Administration de district
 
-en fonction de la situation financière du débiteur et du montant de la
-créance à encaisser. Toute renonciation à engager des poursuites doit
-être brièvement motivée par écrit.
-Transmission du
-dossier à la
-Recette et
-Administration de
-district
+<sup>1</sup> Le dossier complet de la procédure de facturation est transmis à la Recette et Administration de district compétente 30 jours après la fin du délai de paiement fixé par la sommation.
 
-Art. 5 1 Le dossier complet de la procédure de facturation est transmis
-à la Recette et Administration de district compétente 30 jours après la
-fin du délai de paiement fixé par la sommation.
-2 Par dossier complet, on entend notamment un dossier comprenant
+<sup>2</sup> Par dossier complet, on entend notamment un dossier comprenant une décision au sens des articles 2 et 85 du Code de procédure administrative[^2] ou un autre document valant titre de mainlevée au sens des articles 80 et suivants de la loi fédérale sur la poursuite pour dettes et la faillite[^3].
 
-une décision au sens des articles 2 et 85 du Code de procédure
-administrative2) ou un autre document valant titre de mainlevée au sens
-des articles 80 et suivants de la loi fédérale sur la poursuite pour dettes
-et la faillite3).
-3 L’unité administrative joint au dossier un accusé de réception, lequel
+<sup>3</sup> L’unité administrative joint au dossier un accusé de réception, lequel est signé et daté par la Recette et Administration de district puis retourné à l’unité administrative.
 
-est signé et daté par la Recette et Administration de district puis
-retourné à l’unité administrative.
-Paiement
-ultérieur
+###### Art. 6 Paiement ultérieur
 
-Art. 6 Après avoir transmis son dossier, l'unité administrative est tenue
-d'informer la Recette et Administration de district de tout paiement
-éventuel lui parvenant ultérieurement.
+Après avoir transmis son dossier, l'unité administrative est tenue d'informer la Recette et Administration de district de tout paiement éventuel lui parvenant ultérieurement.
 
-Modalités
+###### Art. 7 Modalités
 
-Art. 7 1 Avant d’introduire la poursuite, la Recette et Administration de
-district peut fixer au débiteur un ultime délai de 14 jours pour payer sa
-facture.
-2 A la fin de la procédure de poursuite, la Recette et Administration de
+<sup>1</sup> Avant d’introduire la poursuite, la Recette et Administration de district peut fixer au débiteur un ultime délai de 14 jours pour payer sa facture.
 
-district transmet à l’unité administrative un avis sur la liquidation de la
-créance.
-Actes de défaut
-de biens
+<sup>2</sup> A la fin de la procédure de poursuite, la Recette et Administration de district transmet à l’unité administrative un avis sur la liquidation de la créance.
 
-Art. 8 Le Service des contributions est compétent pour gérer
-l’ensemble des actes de défaut de biens délivrés à l’Etat. Il peut confier
-cette tâche à des collaborateurs rattachés à sa Direction ou aux
-Recettes et Administrations de district.
+###### Art. 8[^4] Actes de défaut de biens
 
-2
+Le Service des contributions est compétent pour gérer l’ensemble des actes de défaut de biens délivrés à l’Etat.
 
-611.2
+###### Art. 9 Traitement des données
 
-Traitement des
-données
+Le Service des contributions peut consulter et utiliser toutes données administratives, y compris les données fiscales, dans la mesure où celles-ci sont nécessaires au recouvrement des créances de l’Etat.
 
-Art. 9 Le Service des contributions peut consulter et utiliser toutes
-données administratives, y compris les données fiscales, dans la
-mesure où celles-ci sont nécessaires au recouvrement des créances
-de l’Etat.
+###### Art. 10 Disposition transitoire
 
-Disposition
-transitoire
+Au moment de l’entrée en vigueur de la présente ordonnance, les unités administratives transmettent sans délai les actes de défaut de biens en leur possession au Service des contributions.
 
-Art. 10 Au moment de l’entrée en vigueur de la présente ordonnance,
-les unités administratives transmettent sans délai les actes de défaut
-de biens en leur possession au Service des contributions.
+###### Art. 11 Entrée en vigueur
 
-Entrée en
-vigueur
+La présente ordonnance entre en vigueur le 1er janvier 2017.
 
-Art. 11 La présente ordonnance entre en vigueur le 1er janvier 2017.
 Delémont, le 29 novembre 2016
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Charles Juillard
-Le chancelier : Jean-Christophe Kübler
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Charles Juillard Le chancelier : Jean-Christophe Kübler
 
-1)
-2)
-3)
-
-RSJU 611
-RSJU 175.1
-RS 281.1
-
-3
-
-611.2
-
-4
+[^1]: RSJU 611
+[^2]: RSJU 175.1
+[^3]: RS 281.1
+[^4]: Nouvelle teneur selon le ch. I de l'ordonnance du 24 juin 2025, en vigueur depuis le 1er octobre 2025
