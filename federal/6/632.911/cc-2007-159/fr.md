@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-159-20250401-fr-xml.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-2007-159-20251001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>fixant les droits de douane préférentiels<br>en faveur des pays 
 
 (Ordonnance sur les préférences tarifaires)
 
-du 16 mars 2007 (État le 1<sup>er</sup> avril 2025)
+du 16 mars 2007 (État le 1<sup>er</sup> octobre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -158,7 +158,6 @@ Colonne E: Suspension de préférences tarifaires (art. 5, al. 4; art. 2, al. 1 
 | GY | Guyana |  |  |  |
 | HN | Honduras |  |  |  |
 | HT | Haïti | X |  |  |
-| IN | Inde |  |  |  |
 | IQ | Irak |  |  |  |
 | IR | Iran |  |  |  |
 | JM | Jamaïque |  |  |  |
@@ -492,7 +491,7 @@ Annexe 2
 | 0808.10 11 | exempt |  |  |  |
 | 10 21/10 22 | exempt |  |  |  |
 | 10 31/10 32 | 2.50 |  |  |  |
-| 30 11/40 11 | exempt |  |  |  |
+| 30 11, 40 11 | exempt |  |  |  |
 | 30 21/30 22 | exempt |  |  |  |
 | 40 21/40 22 | exempt |  |  |  |
 | 30 31/30 32 | 2.50 |  |  |  |
@@ -793,12 +792,12 @@ numéros de tarif 1701.1100/9999 (sucres de canne ou de betterave et saccharose 
 [^5]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7053).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1149).
 [^7]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^8]: Nouveaux numéros selon le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+[^8]: Nouveaux numéros selon l’annexe 3 ch. 11 de l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
 [^9]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022.
 [^10]: RS 0.632.11
 [^11]: RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^12]: RS 946.201
 [^13]: [RO 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 ch. III 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 annexe ch. 4 2995 annexe 4 ch. II 9 5751]
-[^14]: Abrogé par le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, avec effet au 1er janv. 2012 (RO 2011 3331).
+[^14]: Abrogé par l’annexe 3 ch. 11 de l’O du 22 juin 2011 modifiant le tarif des douanes, avec effet au 1er janv. 2012 (RO 2011 3331).
 [^15]: RS 632.10 annexe
 [^16]: élément mobile
