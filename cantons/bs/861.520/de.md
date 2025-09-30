@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "861.520"
 title: "Verordnung über die Wohnraumförderung"
 lang: "de"
-version: "2022-05-28"
-source: "https://www.lexfind.ch/tolv/241014/de"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/256065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5187"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Wohnraumförderungsverordnung
 
 Verordnung über die Wohnraumförderung
 (Wohnraumförderungsverordnung, WRFV)
-Vom 17. Juni 2014 (Stand 28. Mai 2022)
+Vom 17. Juni 2014 (Stand 1. Oktober 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Wohnraumförderung (Wohnraumfördergesetz; WRFG) vom 5. Juni 2013 1),
 beschliesst:
@@ -205,7 +205,8 @@ Wer Leistungen gemäss §§ 11-13 des Gesetzes beantragt oder bezieht, ist verpf
 1
 
 B. Weitere Fördermassnahmen
-III. Bereitstellung von günstigem Mietwohnraum für besonders benachteiligte Personen
+III. Bereitstellung von günstigem Mietwohnraum für besonders benachteiligte Personen und
+Massnahmen im Bereich des Sozialen Wohnens *
 § 12
 
 Zuständigkeiten
@@ -326,6 +327,28 @@ im Hinblick auf einen Verkauf der Liegenschaft, so macht sie den betroffenen Mie
 Ersatzangebot.
 1
 
+§ 20a *
+
+Kompetenzstelle Soziales Wohnen
+
+Die Sozialhilfe Basel betreibt die Kompetenzstelle Soziales Wohnen.
+Zielgruppen der Kompetenzstelle sind besonders benachteiligte Personen sowie Vermieterschaften
+von günstigem Wohnraum für diesen Personenkreis.
+3
+Die Kompetenzstelle kann namentlich:
+a)
+besonders benachteiligte Personen beraten und sie an geeignete Organisationen vermitteln;
+b)
+Massnahmen zum Schutz vor Wohnungslosigkeit einleiten und finanzieren;
+c)
+Vermieterschaften bei Problemen mit der Mieterschaft beraten;
+d)
+bei Konflikten zwischen Vermieter- und Mieterschaft Vermittlung und Mediation anbieten;
+e)
+niederschwellige Wohnbegleitungen in Liegenschaften einrichten und finanzieren.
+1
+2
+
 IV. Massnahmen im Hinblick auf private Investitionen
 § 21
 
@@ -360,12 +383,6 @@ Wohnungsbelegung
 
 Für einen Anspruch auf einen Beitrag an den Mietzins einer rollstuhlgängigen Wohnung darf die
 Zahl der Zimmer die Zahl der im Haushalt wohnenden Personen um höchstens ein Zimmer übersteigen.
-2
-Massgebend sind jene Personen, welche in der fraglichen Wohnung ihren zivilrechtlichen Wohnsitz
-haben.
-3
-Übersteigt während der Beitragsdauer die Zahl der Zimmer die Zahl der im Haushalt wohnenden Personen um mehr als ein Zimmer, besteht noch während einem halben Jahr Anspruch auf den Beitrag an
-den Mietzins.
 1
 
 5
@@ -373,6 +390,13 @@ den Mietzins.
 861.520
 
 Wohnraumförderungsverordnung
+
+Massgebend sind jene Personen, welche in der fraglichen Wohnung ihren zivilrechtlichen Wohnsitz
+haben.
+3
+Übersteigt während der Beitragsdauer die Zahl der Zimmer die Zahl der im Haushalt wohnenden Personen um mehr als ein Zimmer, besteht noch während einem halben Jahr Anspruch auf den Beitrag an
+den Mietzins.
+2
 
 § 25 *
 
@@ -451,10 +475,16 @@ Der weitere Rechtsmittelweg richtet sich nach den Bestimmungen des Gesetzes betr
 22. April 1976.
 1
 
+6
+
+Wohnraumförderungsverordnung
+
+861.520
+
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit dem Gesetz über die Wohnraumförderung (Wohnraumfördergesetz; WRFG) vom 5. Juni 2013 auf den 1. Juli 2014 wirksam.
 
-6
+7
 
 861.520
 
@@ -621,7 +651,27 @@ geändert
 
 KB 30.04.2022
 
-7
+14.10.2025
+
+01.10.2025
+
+Titel III.
+
+geändert
+
+KB 18.10.2025
+
+14.10.2025
+
+01.10.2025
+
+§ 20a
+
+eingefügt
+
+KB 18.10.2025
+
+8
 
 861.520
 
@@ -687,6 +737,26 @@ KB 25.03.2020
 eingefügt
 
 KB 25.03.2020
+
+Titel III.
+
+14.10.2025
+
+01.10.2025
+
+geändert
+
+KB 18.10.2025
+
+§ 20a
+
+14.10.2025
+
+01.10.2025
+
+eingefügt
+
+KB 18.10.2025
 
 Titel V.
 
@@ -788,7 +858,7 @@ eingefügt
 
 KB 27.06.2020
 
-8
+9
 
 Wohnraumförderungsverordnung
 
