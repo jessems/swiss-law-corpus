@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.3"
 title: "Gesetz über die Verantwortlichkeit"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.3/versions/2442/show_as_json"
+version: "2025-10-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.3/versions/2945/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17950"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verantwortlichkeit \*
 
 (Verantwortlichkeitsgesetz)
 
-vom 14.02.1979 (Stand 01.01.2022)
+vom 14.02.1979 (Stand 01.10.2025)
 
 # 1. Allgemeines
 
@@ -34,6 +34,8 @@ vom 14.02.1979 (Stand 01.01.2022)
 <sup>1</sup> … \*
 
 <sup>2</sup> Die Haftung des Staates und der mit öffentlichen Aufgaben betrauten Personen für amtliche Verrichtungen kann durch den Grossen Rat in interkantonalen Vereinbarungen abweichend von diesem Gesetz geregelt werden. \*
+
+<sup>3</sup> Für Klagen aus Verantwortlichkeit nach Art. 454 des Schweizerischen Zivilgesetzbuches (ZGB)[^2] gilt § 11d des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB)[^3]. \*
 
 # 2. Die vermögensrechtliche Verantwortlichkeit
 
@@ -110,7 +112,7 @@ vom 14.02.1979 (Stand 01.01.2022)
 
 ###### § 13 Ergänzendes Recht
 
-<sup>1</sup> Soweit dieser Abschnitt keine eigene Regelung trifft, sind die Bestimmungen des Schweizerischen Obligationenrechtes (OR)[^2] anwendbar.
+<sup>1</sup> Soweit dieser Abschnitt keine eigene Regelung trifft, sind die Bestimmungen des Schweizerischen Obligationenrechtes (OR)[^4] anwendbar.
 
 # 3. Die strafrechtliche Verantwortlichkeit
 
@@ -178,15 +180,15 @@ vom 14.02.1979 (Stand 01.01.2022)
 
 <sup>1</sup> Disziplinarvergehen verjähren fünf Jahre nach ihrer Begehung. Sieht das Strafrecht eine längere Verjährungsfrist vor, gilt diese.
 
-<sup>2</sup> Für Beginn, Ruhen und Unterbrechung der Verjährung sind die Bestimmungen des Schweizerischen Strafgesetzbuches (StGB)[^3] sinngemäss anwendbar.
+<sup>2</sup> Für Beginn, Ruhen und Unterbrechung der Verjährung sind die Bestimmungen des Schweizerischen Strafgesetzbuches (StGB)[^5] sinngemäss anwendbar.
 
 # 5. Übergangs- und Schlussbestimmungen
 
 ###### § 22 Aufhebung bisherigen Rechtes
 
-<sup>1</sup> Alle Bestimmungen, die mit diesem Gesetz in Widerspruch stehen, werden aufgehoben insbesondere:[^4]
+<sup>1</sup> Alle Bestimmungen, die mit diesem Gesetz in Widerspruch stehen, werden aufgehoben insbesondere:[^6]
 
-###### § 23 ...[^5]
+###### § 23 ...[^7]
 
 ###### § 24 Rückwirkung
 
@@ -194,7 +196,7 @@ vom 14.02.1979 (Stand 01.01.2022)
 
 ###### § 25 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk und nach Genehmigung von § 12 Abs. 2 durch die Eidgenössischen Räte[^6] auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.[^7]
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk und nach Genehmigung von § 12 Abs. 2 durch die Eidgenössischen Räte[^8] auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.[^9]
 
 keine Angabe
 
@@ -208,6 +210,7 @@ keine Angabe
 | § 2 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
 | § 3 Abs. 1 | 18.08.1993 | 01.01.1994 | aufgehoben | 34/1993 |
 | § 3 Abs. 2 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
+| § 3 Abs. 3 | 02.04.2025 | 01.10.2025 | eingefügt | ABl. 15/2025 |
 | § 4 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
 | § 6 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
 | § 7 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
@@ -242,9 +245,11 @@ keine Angabe
 | § 20 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
 
 [^1]: RB 951.1; RB 954.1
-[^2]: SR 220
-[^3]: SR 311.0
-[^4]: Aufhebung bisherigen Rechts, ABl. 1979, Seite 577.
-[^5]: Änderung bisherigen Rechts, ABl. 1979, Seiten 577 und 578.
-[^6]: Genehmigt durch BB vom 9. Oktober 1980.
-[^7]: In Kraft gesetzt auf den 1. Januar 1981.
+[^2]: SR 210
+[^3]: RB 210.1
+[^4]: SR 220
+[^5]: SR 311.0
+[^6]: Aufhebung bisherigen Rechts, ABl. 1979, Seite 577.
+[^7]: Änderung bisherigen Rechts, ABl. 1979, Seiten 577 und 578.
+[^8]: Genehmigt durch BB vom 9. Oktober 1980.
+[^9]: In Kraft gesetzt auf den 1. Januar 1981.
