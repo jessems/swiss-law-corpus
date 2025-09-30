@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.182"
 title: "Personalreglement der Integrierten Psychiatrie Winterthur – Zürcher Unterland"
 lang: "de"
-version: "2022-07-01"
-source: "https://zh.odat.ch/cc/813.182-118.html"
+version: "2025-10-01"
+source: "https://zh.odat.ch/cc/813.182-130.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34033"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -176,6 +176,12 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>2</sup> Die Entschädigung entspricht mindestens dem kantonalen Ansatz.
 
+###### § 15a[^6] Arbeitszeit Assistenzärztinnen und -ärzte
+
+<sup>1</sup> Die Wochenarbeitszeit für Assistenzärztinnen und -ärzte beträgt 46 Stunden.
+
+<sup>2</sup> Assistenzärztinnen und -ärzte können davon durchschnittlich vier Stunden für strukturierte Weiterbildung nutzen.
+
 ###### § 16 Versicherungen
 
 <sup>1</sup> Die ipw kann für das Personal eine die gesetzlichen Lohnfortzahlungspflichten ersetzende Krankentaggeldversicherung abschliessen.
@@ -239,7 +245,7 @@ Die ipw unterstützt die Entwicklung und Verwertung von Erfindungen und setzt si
 
 <sup>1</sup> Erfindungen, die Angestellte der ipw bei Ausübung ihrer dienstlichen Tätigkeit machen oder an denen sie mitwirken, stehen im Eigentum der ipw, soweit keine anderslautenden Vereinbarungen getroffen wurden.
 
-<sup>2</sup> Die Geschäftsleitung kann den Angestellten die Auswertung oder das Verwendungsrecht überlassen. Angestellte, denen die Auswertung einer Erfindung von erheblicher wirtschaftlicher oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung. Das Obligationenrecht[^6] gilt sinngemäss.
+<sup>2</sup> Die Geschäftsleitung kann den Angestellten die Auswertung oder das Verwendungsrecht überlassen. Angestellte, denen die Auswertung einer Erfindung von erheblicher wirtschaftlicher oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung. Das Obligationenrecht[^7] gilt sinngemäss.
 
 ###### § 26 Urheberrechtlich geschützte Werke
 
@@ -264,4 +270,5 @@ Die Geschäftsleitung passt Bewilligungen, Auflagen und andere im Zeitpunkt des 
 [^3]: LS 813.18.
 [^4]: LS 177.10.
 [^5]: LS 177.111.
-[^6]: SR 220.
+[^6]: Eingefügt durch B vom 27. Juni 2025 (OS 80, 227; ABl 2025-08-29). In Kraft seit 1. Oktober 2025.
+[^7]: SR 220.
