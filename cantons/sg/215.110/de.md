@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "215.110"
-title: "Aufnahmereglement der Mittelschulen"
+title: "Aufnahmereglement der Mittelschule"
 lang: "de"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/225411/de"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/255764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17024"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Gesetzessammlung des Kantons St.Gallen
 
 215.110
 
-Aufnahmereglement der Mittelschulen*
-vom 25. Juni 2011 (Stand 1. Februar 2023)
+Aufnahmereglement der Mittelschule
+vom 13. August 2025 (Stand 1. Oktober 2025)
 
-Der Erziehungsrat des Kantons St.Gallen
+Der Bildungsrat des Kantons St.Gallen
 erlässt
 in Ausführung von Art. 35 des Mittelschulgesetzes vom 12. Juni 19801
 als Reglement:2
@@ -29,8 +29,10 @@ Art. 1
 Inhalt
 
 Dieser Erlass regelt:
-a)* die Aufnahme in die erste Klasse des Gymnasiums, der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule;
-b)* den Übertritt in eine andere Klasse des Gymnasiums, der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule.
+a) die Aufnahme in die erste Klasse:
+1. des Gymnasiums;
+2. der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule (Einheitsaufnahmeprüfung);
+b) den Übertritt in das Gymnasium, die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule.
 1
 
 Art. 2
@@ -47,46 +49,50 @@ Die Rektorin oder der Rektor kann Ausnahmen bewilligen.
 
 II. Aufnahme in die erste Klasse
 1. Grundsätze
-Art. 3*
+Art. 3
 1
 
 1
 2
-
-(2.)
-(2.1.)
 
 Prüfung und prüfungsfreie Aufnahme
 
 Für die Aufnahme ist eine Prüfung abzulegen.
-
 sGS 215.1.
-Veröffentlicht im Amtlichen Schulblatt am 15. Oktober 2011, Nr. 10, und im Amtsblatt am
-3. Oktober 2011, ABl 2011, 2513; in Vollzug ab 1. August 2011.
+In Vollzug ab 1. Oktober 2025.
 
-nGS 46–104
+nGS 2025-036
+
+(2.)
+(2.1.)
 
 215.110
-In das Gymnasium wird prüfungsfrei zugelassen, wer das Untergymnasium an
-der Kantonsschule am Burggraben St.Gallen besucht und am Ende des vierten Semesters die Voraussetzungen des Promotionsreglementes des Untergymnasiums
-für die definitive Promotion erfüllt.
+In das Gymnasium wird:
+a) aufgenommen, wer die Aufnahmeprüfung im dritten Quartal des der Aufnahme vorangehenden Schuljahres bestanden hat;
+b) prüfungsfrei aufgenommen, wer das Untergymnasium an der Kantonsschule
+am Burggraben St.Gallen besucht und am Ende des vierten Semesters die
+Voraussetzungen des Promotionsreglements des Untergymnasiums für die
+definitive Promotion erfüllt.
 2
 
-In die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule wird zugelassen, wer:*
-a) die Aufnahmeprüfung an einer st.gallischen Berufsmaturitätsschule im ersten
-Quartal des der Aufnahme vorangehenden Schuljahres bestanden hat;
-b)* nach nicht bestandener Probezeit an der Wirtschaftsmittelschule, der Fachmittelschule, der Informatikmittelschule oder dem Gymnasium die Aufnahmeprüfung an einer st.gallischen Berufsmaturitätsschule im dritten Quartal
-des der Aufnahme vorangehenden Schuljahres bestanden hat.
+In die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule wird aufgenommen, wer:
+a) die Einheitsaufnahmeprüfung im ersten Quartal des der Aufnahme vorangehenden Schuljahres bestanden hat;
+b) nach nicht bestandenem ersten Semester an der Wirtschaftsmittelschule, der
+Informatikmittelschule, der Fachmittelschule oder dem Gymnasium die Einheitsaufnahmeprüfung im dritten Quartal des der Aufnahme vorangehenden
+Schuljahres bestanden hat. Die Rektorin oder der Rektor kann in begründeten
+Fällen Ausnahmen bestimmen.
 3
 
 Art. 4
 
 Prüfungstermine
 
-Die Aufnahmeprüfungen finden statt für:
-a) das Gymnasium im dritten Quartal des Schuljahres;
-b)* die Wirtschaftsmittelschule, die Informatikmittelschule und die Fachmittelschule im ersten Quartal des Schuljahres.
+Die Aufnahmeprüfung für das Gymnasium findet im dritten Quartal des Schuljahres statt.
 1
+
+Die Einheitsaufnahmeprüfung für die Wirtschaftsmittelschule, die Informatikmittelschule und die Fachmittelschule findet im ersten Quartal des Schuljahres
+und in Fällen nach Art. 3 Abs. 3 Bst. b dieses Erlasses im dritten Quartal des Schuljahres statt.
+2
 
 2. Zulassung zur Prüfung
 Art. 5
@@ -95,16 +101,14 @@ Art. 5
 
 Voraussetzungen
 
-Zur Prüfung zugelassen wird, wer im Zeitpunkt der Aufnahme:
-a) in das Gymnasium die zweite Klasse der Oberstufe der Volksschule absolviert
-und höchstens das 17. Altersjahr erfüllt hat. Für die Aufnahme in das Schwerpunktfach Musik wird der Besuch von drei Semestern Instrumentalunterricht
-während der Oberstufe vorausgesetzt. Für die Aufnahme in das Schwerpunktfach Latein wird der Besuch von wenigstens drei Semestern Lateinunterricht
-während der Oberstufe vorausgesetzt;
-b)* in die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule die dritte Klasse der Oberstufe der Volksschule absolviert und
-höchstens das 18. Altersjahr erfüllt hat.
+Zur Prüfung zugelassen wird, wer zum Zeitpunkt der Aufnahme:
+a) in das Gymnasium die zweite Klasse der Oberstufe der Volksschule besucht
+oder besucht hat und beim Eintritt nicht volljährig ist;
+b) in die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule die dritte Klasse der Oberstufe der Volksschule besucht oder besucht
+hat und beim Eintritt das 19. Altersjahr noch nicht vollendet hat.
 1
 
-Für die Aufnahme oder den Übertritt in ein höheres Schuljahr gilt das entsprechend höhere Altersjahr.
+Für die Aufnahme in ein höheres Schuljahr gilt das entsprechend höhere Altersjahr als Alterslimite.
 2
 
 3
@@ -114,6 +118,11 @@ Für die Aufnahme oder den Übertritt in ein höheres Schuljahr gilt das entspre
 Die Rektorin oder der Rektor kann Ausnahmen bewilligen.
 
 215.110
+Für die Aufnahme in das Schwerpunktfach:
+a) Musik wird der Besuch von wenigstens drei Semestern Instrumentalunterricht während der Oberstufe vorausgesetzt;
+b) Latein wird der Besuch von wenigstens drei Semestern Lateinunterricht während der Oberstufe vorausgesetzt.
+4
+
 Art. 6
 
 Verweigerung der Zulassung
@@ -139,27 +148,26 @@ Prüfungsstoff
 
 Prüfungsstoff ist grundsätzlich der Lehrstoff der Sekundarschule.
 
-Er wird durch eine Auswahl der Grobziele umschrieben und durch Angaben
-über stoffliche Inhalte ergänzt.
+Er wird durch eine Auswahl der Kompetenzen gemäss Lehrplan Volksschule umschrieben und kann durch Angaben über stoffliche Inhalte ergänzt werden.
 2
 
 Art. 9
 
 Prüfungsfächer
 
-Prüfungsfächer sind Deutsch, Französisch und Mathematik. Geprüft wird grundsätzlich schriftlich. In Mathematik finden zwei schriftliche Prüfungen statt.
+Prüfungsfächer sind Deutsch, Französisch und Mathematik. Geprüft wird schriftlich. In Mathematik finden zwei schriftliche Prüfungen (Mathematik I und Mathematik II) statt.
 1
 
-Bewerberinnen und Bewerber für das Gymnasium, deren Notensumme aus den
-schriftlichen Prüfungen unter 16 liegt, werden in Deutsch und Französisch zusätzlich mündlich geprüft.
+Für die Aufnahme in das Gymnasium sind zudem die Noten der Oberstufe in
+den Fächern Deutsch, Französisch, Englisch, Mathematik und Natur, Mensch, Gesellschaft (NMG) massgebend.
 2
 
-Art. 9a*
+Art. 10
 
 Eignungstest Informatikmittelschule
 
-Für die Aufnahme in die Informatikmittelschule ist als zusätzlicher Prüfungsteil
-ein Eignungstest zu bestehen.
+Die Aufnahmeprüfung für die Informatikmittelschule umfasst als zusätzlichen
+Prüfungsteil einen Eignungstest.
 1
 
 Der Eignungstest dauert 90 Minuten. Er wird informatikgestützt durchgeführt
@@ -167,36 +175,40 @@ und besteht aus folgenden Teilen:
 a) Informatik-Grundwissen;
 b) Konzentrationsfähigkeit;
 c) Logik;
-d) räumliches Vorstellungsvermögen.
 2
-
-Art. 8, 9, 11, 15, 17, 18 und 20 dieses Erlasses werden auf den Eignungstest nicht
-angewendet.
-3
 
 3
 
 215.110
-Art. 10
-
-Aufnahmeprüfungskommissionen
-a) Bestand
-
-Den Aufnahmeprüfungskommissionen gehören an:
-a)* vom Bildungsrat gewählte Mittelschul- und Sekundarlehrpersonen; 3
-b)* von der Fachkommission Berufsmaturität gewählte Berufsmaturitätslehrpersonen.
-1
+d) räumliches Vorstellungsvermögen.
+Art. 8, 9, 12, 15, 18 und 19 dieses Erlasses werden auf den Eignungstest nicht
+angewendet.
+3
 
 Art. 11
 
-b) Aufgaben
+Paritätische Aufnahmeprüfungskommission
+a) Bestand
 
-Die Aufnahmeprüfungskommissionen:
-a) erarbeiten die Prüfungsaufgaben sowie verbindliche Korrektur- und Bewertungsanweisungen für die schriftlichen Prüfungen;
-b) schlagen die erlaubten Hilfsmittel vor.
+Die Paritätische Aufnahmeprüfungskommission setzt sich zusammen aus:
+a) vom Bildungsrat gewählten Mittelschul-, Oberstufen- und Primarlehrpersonen;3
+b) von der Fachkommission Berufsmaturität gewählten Berufsmaturitätslehrpersonen.
 1
 
+2
+
+Der Bildungsrat regelt die Einzelheiten.
+
 Art. 12
+
+b) Aufgaben
+
+Die Paritätische Aufnahmeprüfungskommission:
+a) erarbeitet die Prüfungsaufgaben sowie verbindliche Korrektur- und Bewertungsanweisungen für die Prüfungen;
+b) schlägt die erlaubten Hilfsmittel vor.
+1
+
+Art. 13
 1
 
 Leitung
@@ -206,272 +218,234 @@ Die kantonale Rektorenkonferenz leitet die Prüfung.
 Sie bestimmt in Absprache mit dem Amt für Berufsbildung insbesondere:
 a) die Prüfungsdaten;
 b) die Prüfungsorte;
-c)* im Rahmen dieses Erlasses4 den Prüfungsstoff im Einzelnen in Rücksprache
-mit der Pädagogischen Kommission 3 der Volksschule;
-d) die Prüfungsaufgaben und die erlaubten Hilfsmittel auf Vorschlag der Aufnahmeprüfungskommissionen;
-e)* im Rahmen dieses Erlasses5 die Dauer der schriftlichen Prüfungen;
-f)* die für das Bestehen des Eignungstests nach Art. 9a dieses Erlasses notwendige Punktzahl.
+c) im Rahmen von Art. 8 dieses Erlasses den Prüfungsstoff im Einzelnen in
+Rücksprache mit der zuständigen Pädagogischen Kommission der Volksschule;
+d) die Prüfungsaufgaben und die erlaubten Hilfsmittel auf Vorschlag der Paritätischen Aufnahmeprüfungskommission;
+e) im Rahmen von Art. 15 dieses Erlasses die Dauer der Prüfungen;
+f) die für das Bestehen des Eignungstests nach Art. 10 dieses Erlasses notwendige Punktzahl.
 2
 
 Sie kann in Absprache mit dem Amt für Berufsbildung die Erstellung und die
-Auswertung des Eignungstests nach Art. 9a dieses Erlasses zuhanden der kantonalen Rektorenkonferenz einem privaten Anbieter übertragen.*
+Auswertung des Eignungstests nach Art. 10 dieses Erlasses zuhanden der kantonalen Rektorenkonferenz einem privaten Anbieter übertragen.
 3
 
-Art. 13
-
-Abnahme
-
-Die Prüfung wird durch die von der Rektorin oder dem Rektor bezeichneten
-Lehrpersonen abgenommen.
-1
-
 3
-4
-5
 
 4
 
-Vgl. Art. 72 MSG, sGS 215.1.
-Art. 8 dieses Erlasses.
-Art. 15 dieses Erlasses.
+Vgl. Art. 72 des Mittelschulgesetzes, sGS 215.1.
 
 215.110
 Art. 14
 
-Eignungsbericht
+Abnahme
 
-Die Rektorin oder der Rektor holt bei der zuletzt besuchten Schule einen Eignungsbericht ein.6
+Die Prüfungen werden durch die von der Rektorin oder dem Rektor bezeichneten Lehrpersonen abgenommen.
 1
 
-Dieser gibt Auskunft über:
-a) Leistung und Arbeitshaltung;
-b) Begabung und Eignung;
-c) Besonderheiten, die für den Aufnahmeentscheid von Bedeutung sein können.
-2
-
 Art. 15
+1
 
 Dauer
 
-1
-
-Die schriftlichen Prüfungen dauern je eine bis drei Stunden.
-
-2
-
-Die mündlichen Prüfungen dauern je zehn Minuten.
+Jeder Prüfungsteil dauert eine bis drei Stunden.
 
 Art. 16
 
 Unredlichkeit
 
-Wer bei einer Prüfung unerlaubte Hilfe in Anspruch genommen oder sich einer
-anderen Unredlichkeit schuldig gemacht hat, kann von der Rektorin oder dem
-Rektor von der Prüfung ausgeschlossen werden.
+Wer unerlaubte Hilfe in Anspruch genommen oder sich einer anderen Unredlichkeit schuldig gemacht hat, kann von der Rektorin oder dem Rektor von der
+Prüfung ausgeschlossen werden. Die Angabe falscher Noten der Vorschule nach
+Art. 9 Abs. 2 dieses Erlasses gilt als Unredlichkeit.
 1
 
 2
 
-Die Prüfung gilt als nicht bestanden.
+Die Prüfung gilt im Fall eines Ausschlusses als nicht bestanden.
 
 3
 
 Vor der Prüfung wird auf diese Bestimmung aufmerksam gemacht.
 
-Art. 16a*
+Art. 17
 
 Prüfungsversäumnis
 
-Bei Prüfungsversäumnis hat Anspruch auf Nachprüfung, wer:
-a) ein ärztliches Zeugnis vorweist und
-b) die Schulleitung vor der Prüfung über die Abwesenheit informiert.
+Wer einen Prüfungsteil versäumt, kann diesen nachholen, wenn:
+a) die Schule vor der Prüfung über die Abwesenheit informiert worden ist und
+b) ein ärztliches Zeugnis vorliegt.
 1
 
 Sind die Voraussetzungen nach Abs. 1 dieser Bestimmung nicht erfüllt, gilt die
-nicht absolvierte Aufnahmeprüfung als nicht bestanden.
+Aufnahmeprüfung als nicht bestanden.
 2
 
-4. Prüfungsresultat
-Art. 17
+3
+
+Ein angetretener Prüfungsteil gilt als abgelegt.
+
+In allen anderen Fällen entscheidet die Rektorin oder der Rektor nach pflichtgemässem Ermessen.
+4
+
+4. Prüfungsresultat und Prüfungswiederholung
+Art. 18
 
 (2.4.)
 
 Noten
-a) im Allgemeinen
 
-Die Leistungen werden mit Noten von 6 bis 1 bewertet. Die Noten 6 bis 4 bezeichnen genügende, die Noten unter 4 ungenügende Leistungen.
+Die Leistungen werden mit Noten von 6 bis 1 bewertet. Die Noten 6 bis 4 bezeichnen genügende, die Noten unter 4 ungenügende Leistungen. Zehntelsnoten
+sind zulässig.
 1
 
-Bei mündlichen Prüfungen sind halbe Noten, bei schriftlichen Zehntelsnoten zulässig.
-2
+Art. 19
 
-6
+Prüfungspunktzahl
 
-Vgl. Art. 35 Abs. 2 MSG, sGS 215.1.
+Die Prüfungspunktzahl ist die Summe der Noten in den Fächern Deutsch, Französisch, Mathematik I und Mathematik II.
+1
 
 5
 
 215.110
-Art. 18
-1
-
-b) Fachnoten
-
-In jedem Fach wird eine Fachnote ermittelt.
-
-Sie ist:
-a) die Prüfungsnote, wenn schriftlich geprüft wurde;
-b) der auf eine Dezimale gerundete Durchschnitt der Prüfungsnoten, wenn
-schriftlich und mündlich geprüft wurde, wobei die schriftliche Prüfungsnote
-doppelt gezählt wird.
+Für die Aufnahmeprüfung des Gymnasiums zählen zudem die Noten des letzten
+Zeugnisses der Oberstufe in den Fächern:
+a) Deutsch;
+b) Fremdsprachen (Mittel aus Französisch und Englisch);
+c) Mathematik;
+d) Natur, Mensch, Gesellschaft (NMG), wobei das Mittel der Fächer Natur und
+Technik (NT) und Räume, Zeiten, Gesellschaften (RZG) zählt.
 2
-
-Art. 19*
-
-Konferenz
-
-Die Prüfungskonferenz beschliesst über den Prüfungserfolg, soweit dieser Erlass
-nichts anderes bestimmt. Ihr gehören an:
-a)* zwei vom Bildungsrat aus seiner Mitte bestimmte Mitglieder als Präsidentin
-oder Präsident und Vizepräsidentin oder Vizepräsident;
-b) die Rektorin oder der Rektor;
-c) ein weiteres Mitglied der Schulleitung;
-d) die prüfenden Lehrpersonen.
-1
-
-Stimmberechtigt sind die Präsidentin oder der Präsident, die Vizepräsidentin
-oder der Vizepräsident, die Rektorin oder der Rektor, das weitere Mitglied der
-Schulleitung und die an den Prüfungen der Bewerberin oder des Bewerbers beteiligten Lehrpersonen.
-2
-
-Beschlüsse werden durch einfaches Mehr der anwesenden Stimmberechtigten gefasst. Bei Stimmengleichheit entscheidet die oder der Vorsitzende.
-3
 
 Art. 20
 
-Prüfungspunktzahl
+Konferenz der Einheitsaufnahmeprüfung
 
-Die Prüfungspunktzahl ist die Summe der Fachnoten in den Fächern Deutsch,
-Französisch, Mathematik I und Mathematik II.
+Die Konferenz der Einheitsaufnahmeprüfung beschliesst über den Prüfungserfolg, soweit dieser Erlass nichts anderes bestimmt.
 1
+
+Ihr gehören an:
+a) ein vom Bildungsrat aus seiner Mitte bestimmtes Mitglied mit Vorsitz;
+b) ein weiteres vom Bildungsrat aus seiner Mitte bestimmtes Mitglied als Stellvertretung der oder des Vorsitzenden;
+c) die Rektorin oder der Rektor;
+d) ein weiteres von der Rektorin oder vom Rektor bestimmtes Mitglied der
+Schulleitung;
+e) die prüfenden Lehrpersonen.
+2
+
+Stimmberechtigt sind die Mitglieder nach Abs. 2 Bst. a bis d dieser Bestimmung
+sowie die an den Prüfungen der Bewerberin oder des Bewerbers beteiligten Lehrpersonen.
+3
+
+Beschlüsse werden durch einfaches Mehr der anwesenden Stimmberechtigten
+gefasst. Bei Stimmengleichheit entscheidet die oder der Vorsitzende.
+4
 
 Art. 21
 
 Aufnahme und Abweisung
+a) Gymnasium
 
-Aufgenommen wird, wer eine Prüfungspunktzahl von wenigstens 16 erreicht.
-Für die Aufnahme in die Informatikmittelschule bleibt das zusätzliche Bestehen
-des Eignungstests nach Art. 9a dieses Erlasses vorbehalten.*
 1
 
-Wer eine tiefere Prüfungspunktzahl als 16 erreicht, wird abgewiesen. Vorbehalten bleiben Art. 22 und 23 dieses Erlasses.*
+Aufgenommen wird, wer eine Prüfungspunktzahl von wenigstens 34 erreicht.
+
 2
+
+Wer eine tiefere Prüfungspunktzahl als 33 erreicht, wird abgewiesen.
+
+Wer keine Noten der Oberstufe nach Art. 19 Abs. 2 dieses Erlasses ausweisen
+kann, wird aufgenommen, wenn wenigstens eine Prüfungspunktzahl von 16 erreicht worden ist.
+3
+
+Liegen besondere Umstände vor, kann die Rektorin oder der Rektor Bewerberinnen oder Bewerber, die eine Prüfungspunktzahl von wenigstens 33 nach Abs. 1
+und 2 dieser Bestimmung bzw. 15 nach Abs. 3 dieser Bestimmung erreicht haben,
+nach pflichtgemässem Ermessen aufnehmen.
+4
 
 6
 
 215.110
 Art. 22
 
-Bandbreite
-a) Gymnasium
+b) Einheitsaufnahmeprüfung
+1. Grundsatz
 
-In das Gymnasium aufgenommen werden können:
-a) Bewerberinnen und Bewerber aus der zweiten Klasse der Oberstufe, die eine
-Prüfungspunktzahl von wenigstens 15 erreicht haben;
-b) Bewerberinnen und Bewerber aus der dritten Klasse der Oberstufe, die eine
-Prüfungspunktzahl von wenigstens 15,5 erreicht haben.
+Aufgenommen wird, wer eine Prüfungspunktzahl von wenigstens 16 erreicht.
+Für die Aufnahme in die Informatikmittelschule bleibt das zusätzliche Bestehen
+des Eignungstests nach Art. 10 dieses Erlasses vorbehalten.
 1
 
-Für die übrigen Bewerberinnen und Bewerber ist Abs. 1 dieser Bestimmung nicht
-anwendbar.
+Wer eine tiefere Prüfungspunktzahl als 16 erreicht, wird abgewiesen. Vorbehalten bleibt Art. 23 dieses Erlasses.
 2
 
 Art. 23
 
-b) Wirtschaftsmittelschule, Informatikmittelschule und Fachmittelschule*
+2. Ausnahme Bandbreite und Eignungsbericht
 
-In die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule aufgenommen werden können Bewerberinnen und Bewerber, die mit der
-Prüfungsanmeldung einen Eignungsbericht der zuletzt besuchten Schule nach
-Art. 14 dieses Erlasses eingereicht und eine Prüfungspunktzahl von wenigstens 15
-erreicht haben. Für die Aufnahme in die Informatikmittelschule bleibt das zusätzliche Bestehen des Eignungstests nach Art. 9a dieses Erlasses vorbehalten.*
-a)* …
-b)* …
+Aufgenommen werden können Bewerberinnen und Bewerber, die mit der Prüfungsanmeldung einen Eignungsbericht4 der zuletzt besuchten Schule eingereicht
+und eine Prüfungspunktzahl in der Bandbreite von 15 bis 15,9 erreicht haben. Für
+die Aufnahme in die Informatikmittelschule bleibt das zusätzliche Bestehen des
+Eignungstests nach Art. 10 dieses Erlasses vorbehalten.
 1
 
+Der Eignungsbericht gibt Auskunft über:
+a) Leistung und Arbeitshaltung;
+b) Begabung und Eignung;
+c) Besonderheiten, die für den Aufnahmeentscheid von Bedeutung sein können.
 2
 
-…*
+Die Konferenz der Einheitsaufnahmeprüfung berücksichtigt den Eignungsbericht, die Dauer der Vorbildung und besondere Umstände.
+3
 
 Art. 24
-
-c) Allgemein
-
-Die Prüfungskonferenz berücksichtigt den Eignungsbericht 7, die Dauer der Vorbildung und besondere Umstände.
-1
-
-Art. 25
 1
 
 Notenmitteilung und Einsicht
 
 Die Resultate werden der zuletzt besuchten Schule abgegeben.
 
-Die Lehrpersonen der zuletzt besuchten Schule können in die Prüfungsarbeiten
-ihrer Schülerinnen und Schüler Einsicht nehmen.
+Einsicht nehmen können:
+a) die Erziehungsberechtigten in die Prüfungsarbeiten ihres Kindes;
+b) die Lehrpersonen der zuletzt besuchten Schule in die Prüfungsarbeiten ihrer
+Schülerinnen und Schüler.
 2
 
 Den Lehrpersonen der zuletzt besuchten Schule kann mitgeteilt werden, ob ihre
-Schülerinnen und Schüler die Probezeit bestanden haben.*
+Schülerinnen und Schüler nach dem ersten Semester promoviert wurden.
 3
 
-7
+Art. 25
 
-Art. 35 Abs. 2 MSG, sGS 215.1.
+Prüfungswiederholung
+
+Wer aufgrund der Prüfung oder am Ende des ersten Semesters abgewiesen wird,
+kann die Aufnahmeprüfung für denselben Ausbildungsgang (Gymnasium oder
+Wirtschaftsmittelschule, Informatikmittelschule bzw. Fachmittelschule) frühestens
+beim nächsten ordentlichen Termin wiederholen.
+1
+
+4
+
+Art. 35 Abs. 2 des Mittelschulgesetzes, sGS 215.1.
 
 7
 
 215.110
-5. Probezeit und Wiederholung der Prüfung
-Art. 26
-1
-
-(2.5.)
-
-Probezeit
-
-Die Aufnahme erfolgt auf eine Probezeit von einem Semester.
-
-Art. 27
-
-Definitive Aufnahme
-
-Die Promotionskonferenz beschliesst am Ende der Probezeit nach den Bestimmungen des Promotionsreglementes über die definitive Aufnahme.
-1
-
-Art. 28
-
-Prüfungswiederholung
-
-Wer aufgrund der Prüfung oder am Ende der Probezeit abgewiesen wird, kann
-die Aufnahmeprüfung für denselben Ausbildungsgang (Gymnasium oder
-Wirtschaftsmittelschule, Informatikmittelschule bzw. Fachmittelschule) frühestens
-beim nächsten ordentlichen Termin wiederholen.*
-1
-
 2
 
 Eine zweite Wiederholung ist ausgeschlossen.
 
-6. Klassenbildung*
-Art. 28a*
+5. Klassenbildung
+Art. 26
 
-(2.6.)
+(2.5.)
 
 Zweisprachige Maturität
 
 Das Amt für Mittelschulen setzt nach Rücksprache mit der Rektorin oder dem
-Rektor die Anzahl Klassen für die zweisprachige Maturität fest. Bestehen mehr Bewerberinnen und Bewerber die Prüfung, als an der Schule Plätze zur Verfügung
-stehen, werden die Klassen nach dem Prüfungsresultat gebildet.
+Rektor die Anzahl Klassen für die zweisprachige Maturität fest. Bestehen mehr Bewerberinnen und Bewerber die Prüfung, als in den Klassen für die zweisprachige
+Maturität Plätze zur Verfügung stehen, werden die Klassen nach dem Prüfungsresultat gebildet.
 1
 
 Wer nicht berücksichtigt werden kann, kann:
@@ -480,48 +454,40 @@ b) in eine Klasse mit dem gewählten Schwerpunktfach, die nicht zur zweisprachig
 c) das Schwerpunktfach wechseln.
 2
 
-Vorbehalten bleibt die Zuteilung an eine andere Schule zur Bildung ausgeglichener Klassen oder zur angemessenen räumlichen Auslastung 8.
+Vorbehalten bleibt die Zuteilung an eine andere Schule zur Bildung ausgeglichener Klassen oder zur angemessenen räumlichen Auslastung.5
 3
 
-8
+Art. 27
+
+Wechsel des Schwerpunktfachs oder des Berufsfelds
+
+Das Schwerpunktfach oder Berufsfeld kann vor der Aufnahme gewechselt werden, wenn:
+a) das gewünschte Schwerpunktfach oder Berufsfeld an jener Schule, bei der sich
+die Bewerberin oder der Bewerber angemeldet hat, nicht geführt wird;
+b) der Wechsel der Zuteilung an eine andere Schule durch das Bildungsdepartement vorgezogen wird.6
+1
+
+2
+
+Der Wechsel wird vom Bildungsdepartement verfügt.
+
+Vorbehalten bleibt die Zuteilung an eine andere Schule zur Bildung ausgeglichener Klassen oder zur angemessenen räumlichen Auslastung.7
+3
+
+5
+6
+7
 
 8
 
 Art. 4bis des Mittelschulgesetzes, sGS 215.1.
+Art. 4bis des Mittelschulgesetzes, sGS 215.1.
+Art. 4bis des Mittelschulgesetzes, sGS 215.1.
 
 215.110
-Art. 29
 
-Wechsel des Schwerpunktfachs oder des Berufsfelds
-a) vor dem Eintritt
-
-Das Schwerpunktfach oder Berufsfeld kann vor der Aufnahme gewechselt werden, wenn:
-a)* das gewünschte Schwerpunktfach oder Berufsfeld an jener Schule, bei der sich
-die Bewerberin oder der Bewerber angemeldet hat, nicht geführt wird;
-b)* der Wechsel der Zuteilung an eine andere Schule durch das Bildungsdepartement vorgezogen wird.
-1
-
-2
-
-Der Wechsel wird vom Bildungsdepartement verfügt.*
-
-Vorbehalten bleibt die Zuteilung an eine andere Schule zur Bildung ausgeglichener Klassen oder zur angemessenen räumlichen Auslastung 9.*
-3
-
-Art. 30
-
-b) nach der Probezeit
-
-Das Schwerpunktfach oder das Berufsfeld kann nach der Probezeit bis zum Ende
-der zweiten Klasse einmal gewechselt werden.
-1
-
-Der Wechsel kann von der Rektorin oder dem Rektor abgelehnt werden, wenn
-die Bildung ausgeglichener Klassen beeinträchtigt wird.
-2
-
-III. Übertritt*
-Art. 31
+III. Übertritt
+Art. 28
 
 (3.)
 
@@ -530,62 +496,68 @@ Staatliche st.gallische Mittelschulen
 Wer eine staatliche st.gallische Mittelschule besucht, kann prüfungsfrei in den
 gleichen Ausbildungsgang einer anderen staatlichen st.gallischen Mittelschule
 übertreten, wenn sachliche Gründe für einen Übertritt vorliegen und die Bildung
-ausgeglichener Klassen nicht beeinträchtigt wird.
+ausgeglichener Klassen nicht beeinträchtigt wird. Verfügungen über Promotion
+und Disziplinarmassnahmen bleiben gültig.
 1
 
-Wer eine staatliche st.gallische Mittelschule besucht, kann in begründeten Fällen
-auf Gesuch hin in die geeignete Klasse eines anderen Ausbildungsgangs einer
-staatlichen st.gallischen Mittelschule eingeteilt werden. Die Aufnahme erfolgt auf
-eine Probezeit von einem Semester.*
+Wer eine staatliche st.gallische Mittelschule besucht, kann auf Gesuch hin von
+der Rektorin oder dem Rektor derjenigen staatlichen st.gallischen Mittelschule, an
+die der Übertritt erfolgen soll, in die geeignete Klasse eines anderen Ausbildungsgangs eingeteilt werden. Die Aufnahme erfolgt mit einer Probezeit von einem
+Semester. Am Ende der Probezeit entscheidet die Promotionskonferenz nach den
+Bestimmungen des Promotionsreglements über die definitive Aufnahme. Sie kann
+Schülerinnen und Schüler, welche die Promotionsbestimmungen nicht erfüllen, in
+eine andere Klasse oder in ein anderes Schwerpunktfach oder Berufsfeld aufnehmen.
 2
 
-Zuständig für die Beurteilung des Gesuchs nach Abs. 2 dieser Bestimmung ist
-die Rektorin oder der Rektor derjenigen staatlichen st.gallischen Mittelschule, an
-die der Übertritt erfolgen soll.*
-2bis
-
-3
-
-9
-
-Verfügungen über Promotion und Disziplinarmassnahmen bleiben gültig.
-
-Art. 4bis des Mittelschulgesetzes, sGS 215.1.
-
-9
-
-215.110
-Art. 32
+Art. 29
 
 Andere Mittelschulen
 
-Wer eine andere öffentliche oder öffentlich anerkannte Mittelschule besucht,
-wird von der Rektorin oder vom Rektor in den geeigneten Ausbildungsgang sowie
-die geeignete Klasse und das geeignete Schwerpunktfach oder Berufsfeld eingeteilt.
-Die Rektorin oder der Rektor kann für den Einteilungsentscheid eine Prüfung anordnen.
+Wer eine andere öffentliche oder staatlich anerkannte Mittelschule in einem
+gleichartigen Ausbildungsgang besucht, wird von der Rektorin oder vom Rektor
+derjenigen staatlichen st.gallischen Mittelschule, an die der Übertritt erfolgen soll,
+in den geeigneten Ausbildungsgang sowie die geeignete Klasse und das geeignete
+Schwerpunktfach oder Berufsfeld eingeteilt. Die Rektorin oder der Rektor kann
+eine Prüfung anordnen.
 1
 
-Die Aufnahme erfolgt auf eine Probezeit von einem Semester. Am Ende der Probezeit entscheidet die Promotionskonferenz nach den Bestimmungen des Promotionsreglementes über die definitive Aufnahme. Sie kann Schülerinnen und Schüler, welche die Promotionsbestimmungen nicht erfüllen, in eine andere Klasse
-oder in ein anderes Schwerpunktfach oder Berufsfeld aufnehmen.
+Die Aufnahme erfolgt mit einer Probezeit von einem Semester. Am Ende der
+Probezeit entscheidet die Promotionskonferenz nach den Bestimmungen des Promotionsreglements über die definitive Aufnahme. Sie kann Schülerinnen und
+Schüler, welche die Promotionsbestimmungen nicht erfüllen, in eine andere
+Klasse oder in ein anderes Schwerpunktfach oder Berufsfeld aufnehmen.
 2
 
-Art. 33
+Wer eine nichtstaatliche, staatlich anerkannte Mittelschule besucht, kann in der
+Regel frühestens nach dem zweiten Semester und bei definitiver Promotion übertreten.
+3
+
+Art. 30
 
 Übrige
 
+Für übrige Bewerberinnen und Bewerber ist das Bestehen einer Prüfung erforderlich.
 1
-
-Übrige Bewerberinnen und Bewerber haben eine Prüfung abzulegen.
 
 2
 
 Die Rektorin oder der Rektor bestimmt Art, Umfang und Dauer der Prüfung.
 
-Art. 34
+9
+
+215.110
+Art. 31
+
+Alterslimiten
+
+Für den Übertritt nach Art. 29 und 30 dieses Erlasses werden die Alterslimiten
+nach Art. 5 Abs. 2 dieses Erlasses sachgemäss angewendet.
+1
+
+Art. 32
 
 Einschränkungen
 
-Die Aufnahme nach Art. 31 bis 33 dieses Erlasses in das letzte Ausbildungsjahr
+Die Aufnahme nach Art. 28 bis 30 dieses Erlasses in das letzte Ausbildungsjahr
 ist grundsätzlich ausgeschlossen.
 1
 
@@ -597,513 +569,34 @@ Wer eine andere Schule wegen eines drohenden Ausschlusses verlässt, kann von
 der Rektorin oder vom Rektor abgewiesen werden.
 3
 
-Art. 35
-
-Hospitierende
-
-Die Rektoratskommission beschliesst auf Antrag der Promotionskonferenz über
-die definitive Aufnahme von Hospitierenden 10 aufgrund der Leistungen im Unterricht. Sie kann eine Aufnahmeprüfung anordnen.
-1
-
-IV. Schlussbestimmungen
-Art. 36
-
-Aufhebung bisherigen Rechts
-
-Aufgehoben werden:
-a) das Aufnahmereglement des Gymnasiums vom 24. Juni 1998;11
-1
-
 10
-11
-
-10
-
-Art. 20 MSV, sGS 215.11.
-nGS 33–77 (sGS 215.31).
-
-(4.)
-
-215.110
-b) das Aufnahmereglement der Wirtschaftsmittelschule und der Fachmittelschule vom 15. Dezember 1999.12
-Art. 37
-
-Vollzugsbeginn
-
-Dieser Erlass wird nach der Genehmigung durch die Regierung 13 ab 1. August
-2011 angewendet.
-1
-
-12
-13
-
-nGS 35–2 (sGS 215.41).
-Art. 35 Abs. 2 MSG, sGS 215.1.
-
-11
 
 215.110
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
-Erlasstitel
-Art. 1, Abs. 1, a)
-Art. 1, Abs. 1, b)
-Art. 1, Abs. 1, b)
-Art. 3
-Art. 3, Abs. 3
-Art. 3, Abs. 3, b)
-Art. 4, Abs. 1, b)
-Art. 5, Abs. 1, b)
-Art. 5, Abs. 1, b)
-Art. 9a
-Art. 10, Abs. 1, a)
-Art. 10, Abs. 1, b)
-Art. 12, Abs. 2, c)
-Art. 12, Abs. 2, e)
-Art. 12, Abs. 2, f)
-Art. 12, Abs. 3
-Art. 16a
-Art. 19
-Art. 19, Abs. 1, a)
-Art. 21, Abs. 1
-Art. 21, Abs. 2
-Art. 23
-Art. 23, Abs. 1
-Art. 23, Abs. 1
-Art. 23, Abs. 1, a)
-Art. 23, Abs. 1, b)
-Art. 23, Abs. 2
-Art. 25, Abs. 3
-Art. 28, Abs. 1
-Gliederungstitel 2.6.
-Art. 28a
-Art. 29, Abs. 1, a)
-Art. 29, Abs. 1, b)
-Art. 29, Abs. 2
-Art. 29, Abs. 3
-Gliederungstitel 3.
-Art. 31, Abs. 2
-
-12
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
-46–104
-2020-041
-2017-003
-2017-003
-2022-068
-47–71
-2017-003
-2017-003
-2017-003
-2017-003
-2022-068
-2017-003
-2020-041
-2020-041
-2017-003
-2017-003
-2017-003
-2017-003
-2020-041
-47–71
-2020-041
-2017-003
-2017-003
-2017-003
-
-Erlassdatum
-25.06.2011
-18.03.2020
-17.10.2016
-17.10.2016
-16.11.2022
-15.02.2012
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-16.11.2022
-17.10.2016
-18.03.2020
-18.03.2020
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-18.03.2020
-15.02.2012
-18.03.2020
-17.10.2016
-17.10.2016
-17.10.2016
-
-Vollzugsbeginn
-01.08.2011
-01.08.2020
-01.08.2016
-01.08.2016
-01.02.2023
-keine Angabe
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.02.2023
-01.08.2016
-01.08.2020
-01.08.2020
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2020
-keine Angabe
-01.08.2020
-01.08.2016
-01.08.2016
-01.08.2016
-
-2017-003
-2020-041
-2017-003
-2017-003
-2017-003
-2020-041
-2017-003
-2014-048
-2014-048
-2014-048
-2014-048
-2014-048
-2014-048
-2022-068
-2017-003
-
-17.10.2016
-18.03.2020
-17.10.2016
-17.10.2016
-17.10.2016
-18.03.2020
-17.10.2016
-14.03.2014
-14.03.2014
-14.03.2014
-14.03.2014
-14.03.2014
-14.03.2014
-16.11.2022
-17.10.2016
-
-01.08.2016
-01.08.2020
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2020
-01.08.2016
-01.04.2014
-01.04.2014
-01.04.2014
-01.04.2014
-01.04.2014
-01.04.2014
-01.02.2023
-01.08.2016
-
-215.110
-Bestimmung
-Art. 31, Abs. 2
-Art. 31, Abs. 2bis
-
-Änderungstyp
-geändert
-eingefügt
-
-nGS-Fundstelle
-2022-068
-2022-068
+2025-036
 
 Erlassdatum Vollzugsbeginn
-16.11.2022
-01.02.2023
-16.11.2022
-01.02.2023
+13.08.2025
+01.10.2025
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-25.06.2011
-15.02.2012
-15.02.2012
-14.03.2014
-14.03.2014
-14.03.2014
-14.03.2014
-14.03.2014
-14.03.2014
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-
-Vollzugsbeginn
-01.08.2011
-keine Angabe
-keine Angabe
-01.04.2014
-01.04.2014
-01.04.2014
-01.04.2014
-01.04.2014
-01.04.2014
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-
-Bestimmung
+Erlassdatum Vollzugsbeginn Bestimmung
+13.08.2025
+01.10.2025
 Erlass
-Art. 3
-Art. 19
-Gliederungstitel 2.6.
-Art. 28a
-Art. 29, Abs. 1, a)
-Art. 29, Abs. 1, b)
-Art. 29, Abs. 2
-Art. 29, Abs. 3
-Art. 1, Abs. 1, a)
-Art. 1, Abs. 1, b)
-Art. 3, Abs. 3
-Art. 3, Abs. 3, b)
-Art. 4, Abs. 1, b)
-Art. 5, Abs. 1, b)
-Art. 9a
-Art. 12, Abs. 2, c)
-Art. 12, Abs. 2, e)
-Art. 12, Abs. 2, f)
-Art. 12, Abs. 3
-Art. 21, Abs. 1
-Art. 21, Abs. 2
-Art. 23
-
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-
-Art. 23, Abs. 1
-Art. 23, Abs. 1, a)
-Art. 23, Abs. 1, b)
-Art. 23, Abs. 2
-Art. 28, Abs. 1
-Art. 31, Abs. 2
-Erlasstitel
-Art. 10, Abs. 1, a)
-Art. 10, Abs. 1, b)
-Art. 16a
-Art. 19, Abs. 1, a)
-Art. 23, Abs. 1
-Art. 25, Abs. 3
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
 
 nGS-Fundstelle
-46–104
-47–71
-47–71
-2014-048
-2014-048
-2014-048
-2014-048
-2014-048
-2014-048
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2017-003
-2020-041
-2020-041
-2020-041
-2020-041
-2020-041
-2020-041
-2020-041
+2025-036
 
-13
-
-215.110
-Erlassdatum
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-16.11.2022
-
-14
-
-Vollzugsbeginn
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-01.02.2023
-
-Bestimmung
-Art. 1, Abs. 1, b)
-Art. 5, Abs. 1, b)
-Gliederungstitel 3.
-Art. 31, Abs. 2
-Art. 31, Abs. 2bis
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-nGS-Fundstelle
-2022-068
-2022-068
-2022-068
-2022-068
-2022-068
+11
