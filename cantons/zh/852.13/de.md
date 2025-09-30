@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.13"
 title: "Verordnung über die Alimentenhilfe"
 lang: "de"
-version: "2022-10-01"
-source: "https://zh.odat.ch/cc/852.13-118.html"
+version: "2025-10-01"
+source: "https://zh.odat.ch/cc/852.13-130.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23917"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -151,11 +151,11 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 
 <sup>1</sup> Die Vermögensgrenze beträgt:
 
-- a. Fr. 120 800, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-- b. Fr. 40 300 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
-- c. Fr. 75 500 in den übrigen Fällen.
+- a. Fr. 127 100, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
+- b. Fr. 42 400 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
+- c. Fr. 79 400 in den übrigen Fällen.
 
-<sup>2</sup> Der Betrag gemäss Abs. 1 erhöht sich um Fr. 30 200 für jedes Kind und Enkelkind gemäss § 18 Abs. 2.
+<sup>2</sup> Der Betrag gemäss Abs. 1 erhöht sich um Fr. 31 800 für jedes Kind und Enkelkind gemäss § 18 Abs. 2.
 
 ###### § 19a[^12]
 
@@ -163,15 +163,15 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 
 <sup>1</sup> Die anerkannten Lebenskosten betragen:
 
-- a. Fr. 57 700 pro Jahr, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-- b. Fr. 25 200 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
-- c. Fr. 41 800 pro Jahr in den übrigen Fällen.
+- a. Fr. 60 700 pro Jahr, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
+- b. Fr. 26 500 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
+- c. Fr. 44 000 pro Jahr in den übrigen Fällen.
 
 <sup>2</sup> Der Betrag gemäss Abs. 1 erhöht sich für jedes Kind um
 
-- a. Fr. 12 500 pro Jahr für das erste und zweite Kind oder Enkelkind gemäss § 18 Abs. 2,
-- b. Fr. 9200 pro Jahr für das dritte und vierte Kind oder Enkelkind gemäss § 18 Abs. 2,
-- c. Fr. 5900 pro Jahr für weitere Kinder oder Enkelkinder gemäss § 18 Abs. 2.
+- a. Fr. 13 200 pro Jahr für das erste und zweite Kind oder Enkelkind gemäss § 18 Abs. 2,
+- b. Fr. 9700 pro Jahr für das dritte und vierte Kind oder Enkelkind gemäss § 18 Abs. 2,
+- c. Fr. 6200 pro Jahr für weitere Kinder oder Enkelkinder gemäss § 18 Abs. 2.
 
 ###### § 20a[^12]
 
@@ -211,11 +211,11 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 
 <sup>1</sup> Als Einnahme angerechnet wird <sup>1</sup>⁄<sub>15</sub> des anrechenbaren Vermögens, soweit das Vermögen die folgenden Beträge überschreitet:
 
-- a. Fr. 20 200 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
-- b. Fr. 60 400, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-- c. Fr. 37 800 in den übrigen Fällen.
+- a. Fr. 21 200 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
+- b. Fr. 63 300, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
+- c. Fr. 39 700 in den übrigen Fällen.
 
-<sup>2</sup> Der Betrag gemäss Abs. 1 lit. a–c erhöht sich um Fr. 15 100 für jedes Kind oder Enkelkind gemäss § 18 Abs. 2.
+<sup>2</sup> Der Betrag gemäss Abs. 1 lit. a–c erhöht sich um Fr. 15 900 für jedes Kind oder Enkelkind gemäss § 18 Abs. 2.
 
 ###### § 24[^7] d. Abzüge
 
@@ -405,7 +405,7 @@ Gesuche werden nach dem bisherigen Recht behandelt, wenn der Anspruch vor dem 1.
 [^8]: SR 211.214.32.
 [^9]: LS 175.2.
 [^10]: Aufgehoben durch RRB vom 6. Oktober 2021 (OS 76, 657; ABl 2021-10-22). In Kraft seit 1. Januar 2022.
-[^11]: Fassung gemäss Vfg. der Bildungsdirektion vom 23. März 2022 (OS 77, 247; ABl 2022-04-01). In Kraft seit 1. Oktober 2022.
+[^11]: Fassung gemäss Vfg. der Bildungsdirektion vom 20. März 2025 (OS 80, 181; ABl 2025-04-17). In Kraft seit 1. Oktober 2025.
 [^12]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 111; ABl 2016-03-18). In Kraft seit 1. April 2016.
 [^13]: LS 631.1.
 [^14]: LS 211.1.
