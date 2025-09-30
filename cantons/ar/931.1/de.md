@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "931.1"
 title: "Gesetz über den Wald"
 lang: "de"
-version: "2016-09-30"
-source: "https://ar.clex.ch/api/de/texts_of_law/931.1/versions/1461/show_as_json"
+version: "2025-10-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/931.1/versions/1643/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1751"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Wald
 
 (Kantonales Waldgesetz)
 
-vom 28.04.1996 (Stand 30.09.2016)
+vom 28.04.1996 (Stand 01.10.2025)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 
@@ -29,11 +29,13 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz schützt den Wald mit seinen Pflanzen und Tieren als naturnahe Lebensgemeinschaft und sorgt für dessen Erhaltung in seinen vielfältigen Funktionen, namentlich der Schutz-, Nutz- und Erholungsfunktion.[^3]
 
+<sup>1<sup>bis</sup></sup> Es soll ausserdem Menschen und erhebliche Sachwerte vor Naturereignissen wie Lawinen, Rutschungen, Erosion und Steinschlag schützen. \*
+
 <sup>2</sup> Es regelt den Vollzug der Bundesgesetzgebung über den Wald.
 
 ###### Art. 2 Geltungsbereich, Waldbegriff
 
-<sup>1</sup> Das Gesetz findet Anwendung auf alle Wälder im Sinne des Bundesrechts.[^4]
+<sup>1</sup> Das Gesetz findet Anwendung auf alle Wälder im Sinne des Bundesrechts.[^4] Die Bestimmungen über den Schutz vor Naturereignissen gelten auch ausserhalb des Waldes. \*
 
 <sup>2</sup> Eine mit Waldbäumen oder -sträuchern bestockte Fläche gilt als Wald, wenn sie mit Einschluss eines zweckmässigen Waldsaumes mindestens eine Ausdehnung von 500 m² und eine Breite von 12 m aufweist und wenn die Bestockung einwachsender Flächen mindestens 15 Jahre alt ist.[^5]
 
@@ -125,15 +127,39 @@ beschliesst:
 
 ###### Art. 15 Waldabstand[^13]
 
-<sup>1</sup> Der Mindestabstand von Bauten und Anlagen zum Wald richtet sich nach dem Einführungsgesetz zum Raumplanungsgesetz[^14].
+<sup>1</sup> Der Mindestabstand von Bauten und Anlagen zum Wald richtet sich nach dem Baugesetz[^14]. \*
 
 <sup>2</sup> Der Abstand wird vom äusseren Rand des Waldsaumes aus gemessen.
 
+# (2a) IIa. Schutz vor Naturereignissen \*
+
+###### Art. 15a \* Grundsätze
+
+<sup>1</sup> Der Schutz vor Naturereignissen erfolgt in erster Linie durch raumplanerische und biologische Massnahmen. Reicht dies nicht aus, sind die notwendigen organisatorischen und technischen Massnahmen zu treffen.
+
+<sup>2</sup> Die Massnahmen sind risikobasiert und integral zu planen sowie mit jenen aus anderen Bereichen gesamthaft und in ihrem Zusammenwirken zu beurteilen.
+
+###### Art. 15b \* Grundlagen
+
+<sup>1</sup> Der Kanton erarbeitet die notwendigen Grundlagen und führt diese periodisch nach.
+
+<sup>2</sup> Kanton und Gemeinden berücksichtigen die Grundlagen in ihrer Richt- und Nutzungsplanung und bei ihrer übrigen raumwirksamen Tätigkeit.
+
+###### Art. 15c \* Massnahmen
+
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, obliegt der Schutz vor Naturereignissen den Eigentümerinnen und Eigentümern der betroffenen Grundstücke, Bauten und Anlagen.
+
+<sup>2</sup> Die Gemeinden treffen geeignete Massnahmen zur Vorsorge und Bewältigung von Schäden durch Naturereignisse wie Warneinrichtungen, Einsatzplanungen und technische Vorkehrungen für Notfalleinsätze.
+
+<sup>3</sup> Kann der Schutz vor Naturereignissen nicht anders hergestellt werden, treffen die Gemeinden die erforderlichen technischen Massnahmen nach der Bundesgesetzgebung über den Wald[^15]. Nutzniessende können zur Mitfinanzierung herangezogen werden.
+
+<sup>4</sup> Der Kanton sorgt für eine koordinierte Planung der Massnahmen nach Abs. 2 und 3.
+
 # (3.) III. Pflege und Nutzung des Waldes
 
-###### Art. 16 Grundsätze[^15]
+###### Art. 16 Grundsätze[^16]
 
-<sup>1</sup> Die Wälder sind so zu erhalten, dass sie ihre im öffentlichen Interesse liegenden Funktionen erfüllen[^16].
+<sup>1</sup> Die Wälder sind so zu erhalten, dass sie ihre im öffentlichen Interesse liegenden Funktionen erfüllen[^17].
 
 <sup>2</sup> Insbesondere sind
 
@@ -144,15 +170,15 @@ beschliesst:
 - e) schützenswerte Lebensräume von Pflanzen und Tieren zu schonen,
 - f) im Bereich des Waldsaums Sträucher zu erhalten und aufkommen zu lassen.
 
-<sup>3</sup> Wer seinen Wald bewirtschaftet, hat die Standortverhältnisse zu beachten und die forstlichen Eingriffe im Einklang mit der natürlichen Waldentwicklung vorzunehmen; die forstliche Planung[^17] ist massgebend.
+<sup>3</sup> Wer seinen Wald bewirtschaftet, hat die Standortverhältnisse zu beachten und die forstlichen Eingriffe im Einklang mit der natürlichen Waldentwicklung vorzunehmen; die forstliche Planung[^18] ist massgebend.
 
-###### Art. 17 Vernachlässigung der Pflege[^18]
+###### Art. 17 Vernachlässigung der Pflege[^19]
 
 <sup>1</sup> Wer durch Vernachlässigung des Waldes dessen Schutzfunktionen beeinträchtigt oder Gefahren für benachbarte Wälder schafft, kann durch den Forstdienst verpflichtet werden, die angemessenen Massnahmen zu treffen.
 
 <sup>2</sup> Die Ersatzvornahme bleibt vorbehalten.
 
-###### Art. 18 Planung a) Kantonale Waldplanung[^19]
+###### Art. 18 Planung a) Kantonale Waldplanung[^20]
 
 <sup>1</sup> Die kantonale Waldplanung hält für das gesamte Kantonsgebiet die Standortverhältnisse, die Waldfunktionen und deren Gewichtung fest und äussert sich über allgemeine Ziele und Massnahmen der Waldbewirtschaftung.
 
@@ -160,7 +186,7 @@ beschliesst:
 
 <sup>3</sup> Die Waldplanung bedarf der Genehmigung des Regierungsrates und ist für Behörden verbindlich; sie wird periodisch überprüft.
 
-###### Art. 19 b) Betriebspläne[^20]
+###### Art. 19 b) Betriebspläne[^21]
 
 <sup>1</sup> Betriebspläne werden für öffentliche Wälder und Korporationswälder mit einer Gesamtfläche von mehr als 15 Hektaren erlassen; auf Gesuch hin oder wenn wichtige öffentliche Interessen es erfordern, können auch für andere Wälder Pläne erlassen werden.
 
@@ -186,7 +212,7 @@ beschliesst:
 
 <sup>1</sup> Für Anpflanzungen sind heimische und standortgerechte Arten mit bekannter Herkunft zu verwenden.
 
-<sup>2</sup> Der Forstdienst vermittelt Saatgut und Pflanzen.[^21]
+<sup>2</sup> Der Forstdienst vermittelt Saatgut und Pflanzen.[^22]
 
 <sup>3</sup> Andere Bezüge von Saatgut und Pflanzen sind dem Forstdienst zu melden.
 
@@ -198,7 +224,7 @@ beschliesst:
 
 ###### Art. 24 Veräusserung und Teilung
 
-<sup>1</sup> Soweit die Veräusserung oder Teilung von Wald einer Bewilligung bedarf[^22], entscheidet das Departement.
+<sup>1</sup> Soweit die Veräusserung oder Teilung von Wald einer Bewilligung bedarf[^23], entscheidet das Departement.
 
 <sup>2</sup> Sie achtet dabei unter anderem auf eine sinnvolle Arrondierung des Waldareals.
 
@@ -212,7 +238,7 @@ beschliesst:
 
 <sup>3</sup> Die Verhütung von Waldschäden durch jagdliche Massnahmen ist Gegenstand der Jagdgesetzgebung.
 
-<sup>4</sup> Die beteiligten Kreise, namentlich Personen, Amtsstellen und Verbände aus Jagd, Fremdenverkehr, Forst-, Land- und Alpwirtschaft, erarbeiten und verwirklichen gemeinsam Konzepte zur Wildschadenverhütung.[^23]
+<sup>4</sup> Die beteiligten Kreise, namentlich Personen, Amtsstellen und Verbände aus Jagd, Fremdenverkehr, Forst-, Land- und Alpwirtschaft, erarbeiten und verwirklichen gemeinsam Konzepte zur Wildschadenverhütung.[^24]
 
 # (4.) IV. Förderungsmassnahmen
 
@@ -232,9 +258,9 @@ beschliesst:
 
 ###### Art. 28 Finanzierung a) Forstliche Massnahmen
 
-<sup>1</sup> Der Kanton leistet Beiträge an forstliche Massnahmen, namentlich zum Schutz vor Naturereignissen, zur Verhütung und Behebung von Waldschäden und zur Bewirtschaftung des Waldes.[^24]
+<sup>1</sup> Der Kanton leistet Beiträge an forstliche Massnahmen, namentlich zum Schutz vor Naturereignissen, zur Verhütung und Behebung von Waldschäden und zur Bewirtschaftung des Waldes.[^25]
 
-<sup>2</sup> Beiträge werden nur ausgerichtet, wenn die Grundsätze über die Pflege und Nutzung des Waldes eingehalten sind.[^25]
+<sup>2</sup> Beiträge werden nur ausgerichtet, wenn die Grundsätze über die Pflege und Nutzung des Waldes eingehalten sind.[^26]
 
 <sup>3</sup> Die Beiträge bemessen sich nach der Notwendigkeit, Wirksamkeit und Zweckmässigkeit einer Massnahme, nach dem Grad der Schwierigkeit ihrer Ausführung, nach der wirtschaftlichen Leistungsfähigkeit der Waldeigentümerinnen und -eigentümer sowie nach deren bisherigen Bemühungen um die Walderhaltung.
 
@@ -242,13 +268,13 @@ beschliesst:
 
 ###### Art. 29 b) Ausbildung
 
-<sup>1</sup> Der Kanton kann Beiträge an die Aus- und Weiterbildung des Forstpersonals und anderer Personen, die Waldarbeit verrichten, leisten.[^26]
+<sup>1</sup> Der Kanton kann Beiträge an die Aus- und Weiterbildung des Forstpersonals und anderer Personen, die Waldarbeit verrichten, leisten.[^27]
 
 ###### Art. 30 c) Ausführungsbestimmungen
 
 <sup>1</sup> Der Kantonsrat regelt die Einzelheiten der Finanzierung auf dem Verordnungsweg.
 
-<sup>2</sup> Er erlässt namentlich Bestimmungen über die Höchstbeiträge, über Investitionskredite[^27] und über das Verfahren.
+<sup>2</sup> Er erlässt namentlich Bestimmungen über die Höchstbeiträge, über Investitionskredite[^28] und über das Verfahren.
 
 ###### Art. 31 Finanzierung durch Dritte
 
@@ -258,7 +284,7 @@ beschliesst:
 
 ###### Art. 32 Strafbestimmung
 
-<sup>1</sup> Wer Vorschriften dieses Gesetzes und der darauf gestützten Verordnungen verletzt, wird, soweit nicht Strafbestimmungen des Bundesrechtes[^28] zur Anwendung kommen, mit Busse bestraft.
+<sup>1</sup> Wer Vorschriften dieses Gesetzes und der darauf gestützten Verordnungen verletzt, wird, soweit nicht Strafbestimmungen des Bundesrechtes[^29] zur Anwendung kommen, mit Busse bestraft.
 
 ###### Art. 33 Kantonsrat
 
@@ -268,18 +294,18 @@ beschliesst:
 
 ###### Art. 34 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz vom 28. April 1985 über die Einführung des Bundesgesetzes über die Raumplanung [^29] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz vom 28. April 1985 über die Einführung des Bundesgesetzes über die Raumplanung [^30] wird wie folgt geändert:
 
 *Die Änderung wurde im betreffenden Erlass eingefügt.*
 
 ###### Art. 35 Inkrafttreten, aufgehobenes Recht
 
-<sup>1</sup> Dieses Gesetz tritt nach seiner Genehmigung durch den Bundesrat[^30] am 1. Januar 1997 in Kraft.
+<sup>1</sup> Dieses Gesetz tritt nach seiner Genehmigung durch den Bundesrat[^31] am 1. Januar 1997 in Kraft.
 
 <sup>2</sup> Mit dem Inkrafttreten sind aufgehoben:
 
-- a) das Forstgesetz vom 24. April 1983[^31]
-- b) die Verordnung vom 14. November 1983[^32] zum Forstgesetz vom 24. April 1983.
+- a) das Forstgesetz vom 24. April 1983[^32]
+- b) die Verordnung vom 14. November 1983[^33] zum Forstgesetz vom 24. April 1983.
 
 Lf. Nr. / Abl. 590
 
@@ -296,18 +322,32 @@ Lf. Nr. / Abl. 590
 | 27.09.2016 | 30.09.2016 | Art. 9 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 20 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 28 Abs. 4 | geändert | 1321 / 2016, S. 1332 |
+| 16.06.2025 | 01.10.2025 | Art. 1 Abs. 1<sup>bis</sup> | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 2 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 15 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Titel 2a | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 15a | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 15b | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 15c | eingefügt | 1514/19.09.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 28.04.1996 | 01.01.1997 | Erstfassung | 590 |
+| Art. 1 Abs. 1<sup>bis</sup> | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 2 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
 | Art. 3 Abs. 1, c) | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 3 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 4 Abs. 3 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 6 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 9 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 14 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 15 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Titel 2a | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 15a | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 15b | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 15c | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
 | Art. 20 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 28 Abs. 4 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 
@@ -324,22 +364,23 @@ Lf. Nr. / Abl. 590
 [^11]: vgl. Art. 15 WaG (SR 921.0)
 [^12]: vom eidg. Departement des Innern genehmigt am 6. Juni 1996
 [^13]: vom eidg. Departement des Innern genehmigt am 6. Juni 1996
-[^14]: Heute: Baugesetz (bGS 721.1)
-[^15]: vom eidg. Departement des Innern genehmigt am 6. Juni 1996
-[^16]: vgl. auch Art. 20 WaG (SR 921.0)
-[^17]: vgl. Art. 18 und 19 dieses Gesetzes
-[^18]: vom eidg. Departement des Innern genehmigt am 6. Juni 1996
+[^14]: bGS 721.1
+[^15]: vgl. Art. 19 WaG (SR 921.0), Art. 17 WaV (SR 921.01)
+[^16]: vom eidg. Departement des Innern genehmigt am 6. Juni 1996
+[^17]: vgl. auch Art. 20 WaG (SR 921.0)
+[^18]: vgl. Art. 18 und 19 dieses Gesetzes
 [^19]: vom eidg. Departement des Innern genehmigt am 6. Juni 1996
 [^20]: vom eidg. Departement des Innern genehmigt am 6. Juni 1996
-[^21]: vgl. auch Art. 21 WaV (SR 921.01)
-[^22]: vgl. Art. 25 Abs. 1 WaG (SR 921.0)
-[^23]: vgl. Art. 27 Abs. 2 WaG (SR 921.0)
-[^24]: vgl. dazu auch Art. 36 bis 38 WaG (SR 921.0)
-[^25]: Art. 16 ff. dieses Gesetzes
-[^26]: vgl. dazu auch Art. 39 WaG (SR 921.0)
-[^27]: vgl. Art. 40 WaG (SR 921.0)
-[^28]: vgl. Art. 42 ff. WaG (SR 921.0)
-[^29]: Lf. Nr. 176
-[^30]: Verfügung des eidg. Departementes des Innern vom 6. Juni 1996
-[^31]: Lf. Nr. 117
-[^32]: Lf. Nr. 129
+[^21]: vom eidg. Departement des Innern genehmigt am 6. Juni 1996
+[^22]: vgl. auch Art. 21 WaV (SR 921.01)
+[^23]: vgl. Art. 25 Abs. 1 WaG (SR 921.0)
+[^24]: vgl. Art. 27 Abs. 2 WaG (SR 921.0)
+[^25]: vgl. dazu auch Art. 36 bis 38 WaG (SR 921.0)
+[^26]: Art. 16 ff. dieses Gesetzes
+[^27]: vgl. dazu auch Art. 39 WaG (SR 921.0)
+[^28]: vgl. Art. 40 WaG (SR 921.0)
+[^29]: vgl. Art. 42 ff. WaG (SR 921.0)
+[^30]: Lf. Nr. 176
+[^31]: Verfügung des eidg. Departementes des Innern vom 6. Juni 1996
+[^32]: Lf. Nr. 117
+[^33]: Lf. Nr. 129
