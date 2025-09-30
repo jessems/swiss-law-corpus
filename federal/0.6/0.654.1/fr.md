@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Accord multilatéral du 27 janvier 2016 entre autorités compétentes portant sur l'échange des déclarations pays par pays"
 lang: "fr"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2017-785-20250801-fr-xml.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-785-20251001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 16 juin 2017[^1]
 
 Entré en vigueur le 1<sup>er</sup> décembre 2017
 
-(État le 1<sup>er</sup> août 2025)
+(État le 1<sup>er</sup> octobre 2025)
 
 Considérant que les juridictions des signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange de déclarations pays par pays (l’«Accord») sont des Parties à la Convention concernant l’assistance administrative mutuelle en matière fiscale ou à cette même Convention concernant l’assistance administrative mutuelle en matière fiscale telle qu’amendée par le Protocole (la «Convention»)[^2], ou des territoires couverts par cette Convention, ou ont signé ou exprimé leur intention de signer la Convention et reconnu que la Convention doit être en vigueur et avoir pris effet à leur égard avant le début de l’échange automatique des déclarations pays par pays,
 
@@ -156,7 +156,7 @@ Champ d’application le 1
 
 er
 
-août 2025
+octobre 2025
 
 La Suisse est liée par les dispositions de l’Accord multilatéral entre autorités compétentes portant sur l’échange des déclarations pays par pays à l’égard des États et territoires suivants en vertu de la section 8, par. 2, de cet accord:
 
@@ -167,7 +167,7 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Allemagne | 1<sup>er</sup> janvier 2018** |
 | Andorre | 1<sup>er</sup> janvier 2018 |
 | Anguilla | 1<sup>er</sup> janvier 2018* |
-| Antigua-et-Barbuda | 1<sup>er</sup> janvier 2025 |
+| Antigua-et-Barbuda | 1<sup>er</sup> janvier 2025* |
 | Arabie saoudite | 1<sup>er</sup> janvier 2018 |
 | Argentine | 1<sup>er</sup> janvier 2018** |
 | Arménie | 1<sup>er</sup> janvier 2026 |
