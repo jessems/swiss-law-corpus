@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.1"
 title: "Gesetz über die Raumplanung und das Baurecht"
 lang: "de"
-version: "2019-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/721.1/versions/1237/show_as_json"
+version: "2025-10-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/721.1/versions/1584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2122"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das Baurecht
 
 (Baugesetz)
 
-vom 12.05.2003 (Stand 01.01.2019)
+vom 12.05.2003 (Stand 01.10.2025)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 
@@ -110,7 +110,7 @@ Die Interessen der Bevölkerung und der Wirtschaft, inklusive der Landwirtschaft
 
 - a) die räumliche Entwicklung des Kantons;
 - b) diejenigen Gebiete, die sich für die Landwirtschaft eignen, sowie jene, die besonders schön, wertvoll oder für die Erholung oder als natürliche Lebensgrundlage bedeutsam sind;
-- c) diejenigen Gebiete, die durch Naturgefahren oder schädliche Einwirkungen erheblich bedroht sind;
+- c) \* diejenigen Gebiete, die durch Naturgefahren oder schädliche Einwirkungen erheblich bedroht sind (Gefahrenhinweiskarten);
 - d) den Stand und die anzustrebende Entwicklung der Besiedlung, des Verkehrs, der Ver- und Entsorgung sowie der öffentlichen Bauten und Anlagen;
 - e) den Raumbedarf der Gewässer bezüglich der Sicherstellung des Hochwasserschutzes und der ökologischen Funktionen;
 - f) Aufwertungsgebiete mit Defiziten im Bereich des Natur- und Landschaftsschutzes und mit einem hohen Aufwertungspotenzial.
@@ -137,7 +137,7 @@ Die Interessen der Bevölkerung und der Wirtschaft, inklusive der Landwirtschaft
 
 ### (2.2.2.) II. Nutzungsplanung des Kantons
 
-###### Art. 11
+###### Art. 11 Kantonale Nutzungszonen \*
 
 <sup>1</sup> Soweit kantonale oder regionale Interessen es erfordern, kann das Departement Bau und Volkswirtschaft kantonale Nutzungszonen zur längerfristigen Festlegung von Abbaugebieten für Rohmaterialien (Abbauzonen), zur Erstellung von Deponien (Deponiezonen) sowie zur Gewinnung von erneuerbaren Energien (Energiezonen) ausscheiden. \*
 
@@ -150,6 +150,16 @@ Die Interessen der Bevölkerung und der Wirtschaft, inklusive der Landwirtschaft
 <sup>5</sup> Recycling- und Brechanlagen sind in Deponie- und Abbauzonen nur mit einer zeitlichen Beschränkung zugelassen, welche sich an der Geltungsdauer der Betriebsbewilligung orientiert.
 
 <sup>6</sup> In Energiezonen sind die für die Gewinnung von erneuerbaren Energien notwendigen Bauten und Anlagen zulässig. \*
+
+###### Art. 11a \* Gewässerraum
+
+<sup>1</sup> Der Kanton erlässt Gewässerraumlinien, die den Raumbedarf der oberirdischen Gewässer allgemeinverbindlich festlegen.
+
+<sup>2</sup> Die Festlegung erfolgt für ein Gewässer, einen Gewässerabschnitt oder gemeindeweise.
+
+<sup>3</sup> Die Gemeinden berücksichtigen den Gewässerraum in ihrer Richt- und Nutzungsplanung.
+
+<sup>4</sup> Die zulässige Gestaltung und Bewirtschaftung des Gewässerraums richtet sich nach Bundesrecht[^9].
 
 ### (2.2.3.) III. Erlass und Änderung der kantonalen Pläne
 
@@ -169,15 +179,27 @@ Die Interessen der Bevölkerung und der Wirtschaft, inklusive der Landwirtschaft
 
 <sup>3</sup> Änderungen, welche sich im Rahmen der bestehenden Richtplananweisungen bewegen, gelten als Fortschreibungen. Die damit verbundenen technischen Nachträge werden vom Departement Bau und Volkswirtschaft vorgenommen. Alle aufgelaufenen Nachträge werden jährlich öffentlich bekannt gemacht. \*
 
-###### Art. 14 Erlass und Änderung kantonaler Nutzungspläne
+###### Art. 14 Erlass und Änderung kantonaler Nutzungspläne a) Erlass und öffentliche Auflage \*
 
-<sup>1</sup> Die kantonalen Nutzungspläne werden nach Anhörung des Gemeinderates der betroffenen Gemeinde durch das Departement Bau und Volkswirtschaft erlassen. Sie sind nach dem Beschluss während 30 Tagen in der betreffenden Gemeinde öffentlich aufzulegen. Die Auflage ist im kantonalen Amtsblatt bekannt zu machen. \*
+<sup>1</sup> Kantonale Nutzungszonen und Gewässerraumlinien werden nach Anhörung der betroffenen Kreise durch das Departement Bau und Volkswirtschaft erlassen. Sie treten mit der rechtskräftigen Genehmigung durch den Regierungsrat in Kraft. \*
 
-<sup>2</sup> Innerhalb der Auflagefrist können Berechtigte gemäss Art. 111 sowie der Gemeinderat beim Departement Bau und Volkswirtschaft Einsprache erheben. Die Einsprachen werden vom Departement Bau und Volkswirtschaft soweit als möglich auf dem Wege der Verständigung erledigt. Über unerledigt gebliebene Einsprachen entscheidet das Departement Bau und Volkswirtschaft. \*
+<sup>2</sup> Die Pläne sind während 30 Tagen in der Gemeinde öffentlich aufzulegen. Die Auflage ist im kantonalen Amtsblatt bekannt zu machen. \*
 
-<sup>3</sup> Die kantonalen Nutzungspläne sind vom Regierungsrat zu genehmigen. Gegen Einspracheentscheide des Departements Bau und Volkswirtschaft kann innert 20 Tagen beim Regierungsrat rekurriert werden. Für das Einspracheverfahren gilt im Übrigen Art. 47 analog. Über den Genehmigungsantrag und allfällige Rekurse entscheidet der Regierungsrat in einem Beschluss. \*
+<sup>3</sup> Betroffene Grundeigentümerinnen und Grundeigentümer sind schriftlich über die Planauflage zu benachrichtigen. \*
 
-<sup>4</sup> Die Voraussetzungen und das Verfahren zur Änderung kantonaler Nutzungspläne richten sich sinngemäss nach den Art. 51 und 52. Das Inkrafttreten bestimmt sich nach Art. 50.
+<sup>4</sup> … \*
+
+###### Art. 14a \* b) Einsprache und Rekurs
+
+<sup>1</sup> Innerhalb der Auflagefrist kann gegen kantonale Nutzungszonen und Gewässerraumlinien schriftlich Einsprache beim Departement Bau und Volkswirtschaft erhoben werden. Die Einsprache hat ein bestimmtes Begehren und eine Begründung zu enthalten.
+
+<sup>2</sup> Einsprachen werden soweit möglich auf dem Wege der Verständigung erledigt. Über Einsprachen, die nicht gütlich erledigt werden können, entscheidet das Departement Bau und Volkswirtschaft. Bei wesentlichen Änderungen ist die öffentliche Auflage zu wiederholen.
+
+<sup>3</sup> Gegen den Einspracheentscheid kann innert 20 Tagen Rekurs beim Regierungsrat erhoben werden. Über Rekurse entscheidet der Regierungsrat gleichzeitig mit der Plangenehmigung.
+
+###### Art. 14b \* c) Überprüfung und Änderung
+
+<sup>1</sup> Kantonale Nutzungszonen und Gewässerraumlinien werden unter den Voraussetzungen von Art. 51 überprüft und allenfalls angepasst. Für Änderungen gilt das gleiche Verfahren wie für den Erlass.
 
 ## (2.3.) 3. Abschnitt: Raumplanung der Gemeinden
 
@@ -185,7 +207,7 @@ Die Interessen der Bevölkerung und der Wirtschaft, inklusive der Landwirtschaft
 
 ###### Art. 15 Zweck und Inhalt
 
-<sup>1</sup> Das Baureglement stellt in Ergänzung zur übergeordneten Baugesetzgebung Normen zur Verwirklichung der Ziele der Raumplanung[^9] und der Gefahrenabwehr bei der Errichtung, der Änderung, dem Abbruch, dem Bestand und der Nutzung von Bauten und Anlagen auf.
+<sup>1</sup> Das Baureglement stellt in Ergänzung zur übergeordneten Baugesetzgebung Normen zur Verwirklichung der Ziele der Raumplanung[^10] und der Gefahrenabwehr bei der Errichtung, der Änderung, dem Abbruch, dem Bestand und der Nutzung von Bauten und Anlagen auf.
 
 <sup>2</sup> Es beinhaltet allgemeine Bauvorschriften für das ganze Gemeindegebiet sowie spezielle Bau- und Nutzungsvorschriften für die einzelnen Zonen. Insbesondere werden Vorschriften erlassen über:
 
@@ -243,7 +265,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 - d) die Landwirtschaftsgebiete;
 - e) die Schutzgebiete und die schützenswerten Einzelobjekte;
 - f) die provisorischen und definitiven Grundwasserschutzzonen;
-- g) die Fuss- und Wanderwege gemäss den separaten Richtplänen nach der Verordnung über die Einführung des Bundesgesetzes über Fuss- und Wanderwege[^10].
+- g) die Fuss- und Wanderwege gemäss den separaten Richtplänen nach der Verordnung über die Einführung des Bundesgesetzes über Fuss- und Wanderwege[^11].
 
 <sup>3</sup> Der Gemeinderichtplan ist behördenverbindlich. Er ist insbesondere bei der Überarbeitung bestehender und der Erarbeitung neuer Schutz-, Nutzungs- sowie Sondernutzungspläne zu beachten.
 
@@ -382,7 +404,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>2</sup> Als Landwirtschaftszonen sind Gebiete auszuscheiden, die sich für die landwirtschaftliche Bewirtschaftung oder den produzierenden Gartenbau eignen und zur Erfüllung der verschiedenen Aufgaben der Landwirtschaft benötigt werden oder im Gesamtinteresse landwirtschaftlich bewirtschaftet werden sollen.
 
-<sup>3</sup> Die Zulässigkeit von Bauten und Anlagen richtet sich nach der Bundesgesetzgebung[^11]. \*
+<sup>3</sup> Die Zulässigkeit von Bauten und Anlagen richtet sich nach der Bundesgesetzgebung[^12]. \*
 
 ###### Art. 32 Speziallandwirtschaftszonen
 
@@ -417,7 +439,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 33a \* Weilerzonen
 
-<sup>1</sup> Weilerzonen dienen der Erhaltung der traditionell entstandenen Siedlungsstruktur und der massvollen Nutzung der bestehenden Bauvolumen[^12]. Sie umfassen vom Hauptsiedlungsgebiet klar abgetrennte Kleinsiedlungen, bestehend aus mindestens fünf bewohnten Gebäuden in enger räumlicher Beziehung.
+<sup>1</sup> Weilerzonen dienen der Erhaltung der traditionell entstandenen Siedlungsstruktur und der massvollen Nutzung der bestehenden Bauvolumen[^13]. Sie umfassen vom Hauptsiedlungsgebiet klar abgetrennte Kleinsiedlungen, bestehend aus mindestens fünf bewohnten Gebäuden in enger räumlicher Beziehung.
 
 <sup>2</sup> In Weilerzonen können bestehende Gebäude zu Wohnzwecken oder zu mässig störenden Betrieben umgenutzt werden. Neubauten sind nicht zulässig. Sofern innerhalb des Volumens keine geeigneten Raumreserven vorhanden sind, können Erweiterungen im Umfang von maximal 30 % der bestehenden Bruttogeschossfläche zugelassen werden. Im Übrigen gilt Art. 31.
 
@@ -439,9 +461,9 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 36 Gefahrenzonen
 
-<sup>1</sup> Gefahrenzonen umfassen Gebiete, die aus Sicherheitsgründen, namentlich wegen Rutsch-, Steinschlag-, Lawinen- oder Hochwassergefahr, nur unter sichernden Massnahmen überbaut werden dürfen.
+<sup>1</sup> Gefahrenzonen umfassen Gebiete, die aus Sicherheitsgründen nur beschränkt und unter sichernden Massnahmen überbaut werden dürfen. Es gelten die Bestimmungen von Art. 115a. \*
 
-<sup>2</sup> In Gefahrenzonen können generelle Bauverbote erlassen und Auflagen verfügt werden.
+<sup>2</sup> Die Gemeinden legen die Gefahrenzonen auf der Grundlage der kantonalen Gefahrenkarten fest und weisen im Zonenplan die Gefahrenstufen aus. \*
 
 ### (2.3.4.) IV. Sondernutzungsplanung der Gemeinden
 
@@ -622,7 +644,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>2</sup> Insbesondere können Gemeinden im Rahmen regionaler Bausekretariate die Administration im Baubewilligungsverfahren zusammenlegen.
 
-<sup>3</sup> Die Genehmigungspflicht für Statuten, Vereinbarungen und Pläne sowie die Pflicht zur Zusammenarbeit richten sich nach den Art. 28 ff. des Gemeindegesetzes[^13].
+<sup>3</sup> Die Genehmigungspflicht für Statuten, Vereinbarungen und Pläne sowie die Pflicht zur Zusammenarbeit richten sich nach den Art. 28 ff. des Gemeindegesetzes[^14].
 
 # (3.) 3. Kapitel: Weitere raumwirksame Instrumente
 
@@ -701,7 +723,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>1</sup> Nach dem Eintritt der Rechtskraft der Planungsmassnahme setzt der Gemeinderat die Mehrwertabgabe fest und lässt sie im Grundbuch anmerken.
 
-<sup>2</sup> Für die Mehrwertabgabe besteht ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht ohne Eintragung im Grundbuch. Pfandrechte im Betrag von über Fr. 1 000.– stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 des Schweizerischen Zivilgesetzbuchs[^14]).
+<sup>2</sup> Für die Mehrwertabgabe besteht ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht ohne Eintragung im Grundbuch. Pfandrechte im Betrag von über Fr. 1 000.– stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 des Schweizerischen Zivilgesetzbuchs[^15]).
 
 ###### Art. 56g \* Fälligkeit der Abgabe
 
@@ -908,17 +930,17 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>2</sup> Zur Erreichung des gesetzlichen Schutzzwecks in genehmigten Schutzzonen sowie an geschützten Einzelobjekten können Kanton und Gemeinden das Eigentum und Dienstbarkeiten an Grundstücken durch Enteignung erwerben.
 
-<sup>3</sup> Das Verfahren richtet sich nach dem Gesetz über die Zwangsabtretung[^15], insbesondere auch hinsichtlich der Festsetzung von Entschädigungen.
+<sup>3</sup> Das Verfahren richtet sich nach dem Gesetz über die Zwangsabtretung[^16], insbesondere auch hinsichtlich der Festsetzung von Entschädigungen.
 
 <sup>4</sup> Die Gemeinde kann die Ausübung der Enteignung an Dritte einschliesslich Private übertragen. Im Streitfall entscheidet der Regierungsrat.
 
 ###### Art. 74 Ansprüche der Grundeigentümerinnen und Grundeigentümer
 
-<sup>1</sup> Eigentümerinnen und Eigentümer von Boden in Zonen für öffentliche Bauten und Anlagen oder in Grünzonen können verlangen, dass dort, wo der Boden vor der Umzonung rechtlich überbaubar war, für den Entzug der Baufreiheit bis zur Übernahme durch die Gemeinde Schadenersatz geleistet, oder dass der Boden sofort von der Gemeinde übernommen werde. Sind die Voraussetzungen von Art. 5 des Gesetzes über die Zwangsabtretung[^16] erfüllt, können sie die Übernahme des ganzen Grundstücks verlangen.
+<sup>1</sup> Eigentümerinnen und Eigentümer von Boden in Zonen für öffentliche Bauten und Anlagen oder in Grünzonen können verlangen, dass dort, wo der Boden vor der Umzonung rechtlich überbaubar war, für den Entzug der Baufreiheit bis zur Übernahme durch die Gemeinde Schadenersatz geleistet, oder dass der Boden sofort von der Gemeinde übernommen werde. Sind die Voraussetzungen von Art. 5 des Gesetzes über die Zwangsabtretung[^17] erfüllt, können sie die Übernahme des ganzen Grundstücks verlangen.
 
 <sup>2</sup> Der als Strassenareal ausgeschiedene Boden braucht nicht expropriiert zu werden, bevor die Strasse gebaut wird. Nach Ablauf von zehn Jahren kann die Grundeigentümerin oder der Grundeigentümer jedoch verlangen, dass, wenn der Boden weiterhin für den Bau der Strassen reserviert bleiben muss, die Expropriation durchgeführt oder für den weiteren Entzug der Baufreiheit Schadenersatz geleistet werde.
 
-<sup>3</sup> Der Schadenersatz und der Übernahmepreis werden im Schätzungsverfahren gemäss dem Gesetz über die Zwangsabtretung[^17] festgelegt.
+<sup>3</sup> Der Schadenersatz und der Übernahmepreis werden im Schätzungsverfahren gemäss dem Gesetz über die Zwangsabtretung[^18] festgelegt.
 
 <sup>4</sup> Schadenersatz und Entschädigungen im Sinne dieser Bestimmung gelten als gebundene Ausgaben.
 
@@ -936,7 +958,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 77 Entschädigungspflichtige
 
-<sup>1</sup> Allfällige Entschädigungen sind vom Gemeinwesen zu leisten, das die Eigentumsbeschränkung erlassen hat. Vorbehalten bleiben die Art. 20 und 21 des Bundesgesetzes über den Schutz der Gewässer[^18] betreffend die Ausscheidung von Grundwasserschutzzonen und -arealen.
+<sup>1</sup> Allfällige Entschädigungen sind vom Gemeinwesen zu leisten, das die Eigentumsbeschränkung erlassen hat. Vorbehalten bleiben die Art. 20 und 21 des Bundesgesetzes über den Schutz der Gewässer[^19] betreffend die Ausscheidung von Grundwasserschutzzonen und -arealen.
 
 <sup>2</sup> Liegt eine vom Kanton verfügte Eigentumsbeschränkung vorwiegend im Interesse einer Gemeinde, hat sich diese angemessen an allfälligen Entschädigungsleistungen zu beteiligen.
 
@@ -1071,7 +1093,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 <sup>1</sup> Der Regierungsrat regelt durch Verordnung:
 
 - a) Inhalt und Form der in Art. 80 aufgeführten Schutzinstrumente;
-- b) das Feststellungsverfahren nach Art. 14 Abs. 5 der Verordnung über den Natur- und Heimatschutz[^19];
+- b) das Feststellungsverfahren nach Art. 14 Abs. 5 der Verordnung über den Natur- und Heimatschutz[^20];
 - c) die Zuständigkeiten im Bereich des Natur- und Heimatschutzes;
 - d) die Fachstellen gemäss Art. 26 Abs. 1 NHV;
 - e) \* das Verfahren für die Erstellung von Solaranlagen nach Art. 18a RPG.
@@ -1115,10 +1137,10 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>3</sup> Beiträge der Gemeinden an Unterhalt und Instandstellung gemäss Abs. 1 lit. a und b gelten als gebundene Ausgaben.
 
-<sup>4</sup> Beiträge an Natur- und Heimatschutzmassnahmen können grundsätzlich nur soweit mit anderen Beiträgen auf dieselbe Fläche und für denselben Zweck kumuliert werden, bis die Höhe des vereinbarten Beitrages gedeckt ist. Beiträge im Anwendungsbereich der Verordnung über die Direktzahlungen an die Landwirtschaft[^20] werden, sofern die Voraussetzungen erfüllt sind, mit folgender Auszahlungspriorität ausgerichtet:
+<sup>4</sup> Beiträge an Natur- und Heimatschutzmassnahmen können grundsätzlich nur soweit mit anderen Beiträgen auf dieselbe Fläche und für denselben Zweck kumuliert werden, bis die Höhe des vereinbarten Beitrages gedeckt ist. Beiträge im Anwendungsbereich der Verordnung über die Direktzahlungen an die Landwirtschaft[^21] werden, sofern die Voraussetzungen erfüllt sind, mit folgender Auszahlungspriorität ausgerichtet:
 
 - 1. Sockelbeiträge nach der Direktzahlungsverordnung (Grundbeitrag);
-- 2. Zusatzbeitrag nach Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft[^21];
+- 2. Zusatzbeitrag nach Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft[^22];
 - 3. Bonusbeitrag für zusätzliche Leistungen oder Erschwernisse nach der kantonsrätlichen Beitragsverordnung (Beitrag für Bewirtschaftungserschwernisse).
 
 Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeiträge und Beiträge für Bewirtschaftungserschwernisse nach der kantonsrätlichen Beitragsverordnung ausgerichtet.
@@ -1166,7 +1188,7 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>3</sup> Ein Grundstück gilt als im Sinne dieser Bestimmung erschlossen, wenn folgende Erschliessungsanlagen bestehen oder diese gleichzeitig mit dem Neubau erstellt werden:
 
-- a) eine für die vorgesehene Nutzung hinreichende, rechtlich gesicherte, auch den Bestimmungen des Gesetzes über die Staatsstrassen[^22] genügende Zufahrt, falls notwendig mit Abstellplätzen für Motorfahrzeuge;
+- a) eine für die vorgesehene Nutzung hinreichende, rechtlich gesicherte, auch den Bestimmungen des Gesetzes über die Staatsstrassen[^23] genügende Zufahrt, falls notwendig mit Abstellplätzen für Motorfahrzeuge;
 - b) ein gut begehbarer, direkter Zugang;
 - c) die erforderlichen Wasser-, Energie- und Abwasserleitungen (vorhanden bzw. so nahe heranführend, dass ein Anschluss ohne erheblichen Aufwand möglich ist).
 
@@ -1316,7 +1338,7 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>3</sup> Die verfügende Behörde beachtet die Grundsätze der Verhältnismässigkeit und des Gutglaubensschutzes. \*
 
-<sup>4</sup> Wird eine Wiederherstellungsverfügung nicht befolgt, kann die verfügende Behörde auf Kosten der oder des Fehlbaren die Ersatzvornahme anordnen. Für die entstehenden Kosten besteht ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht ohne Eintragung im Grundbuch. Pfandrechte im Betrag von über Fr. 1 000.– stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 des Schweizerischen Zivilgesetzbuchs[^23]). \*
+<sup>4</sup> Wird eine Wiederherstellungsverfügung nicht befolgt, kann die verfügende Behörde auf Kosten der oder des Fehlbaren die Ersatzvornahme anordnen. Für die entstehenden Kosten besteht ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht ohne Eintragung im Grundbuch. Pfandrechte im Betrag von über Fr. 1 000.– stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 des Schweizerischen Zivilgesetzbuchs[^24]). \*
 
 <sup>5</sup> Diese Bestimmung ist sinngemäss auch anwendbar auf Bauruinen, welche die Sicherheit der Bevölkerung gefährden oder das Orts- und Landschaftsbild stören.
 
@@ -1344,13 +1366,15 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>2</sup> Gegen Anordnungen in Richtplänen kann erst im Rahmen der Nutzungsplanung rekurriert werden.
 
-<sup>3</sup> Im Anwendungsbereich dieses Gesetzes kommen die Regeln über den Fristenstillstand nicht zur Anwendung[^24]. In der Rechtsmittelbelehrung ist auf diese Vorschrift hinzuweisen.
+<sup>3</sup> Im Anwendungsbereich dieses Gesetzes kommen die Regeln über den Fristenstillstand nicht zur Anwendung[^25]. In der Rechtsmittelbelehrung ist auf diese Vorschrift hinzuweisen.
 
 ###### Art. 111 Legitimation
 
 <sup>1</sup> Zu Einsprachen und Rekursen nach diesem Gesetz und den Ausführungserlassen ist befugt, wer durch den angefochtenen Gegenstand berührt ist und ein eigenes schutzwürdiges Interesse an dessen Aufhebung oder Änderung hat.
 
-<sup>2</sup> Zu Einsprachen und Rekursen gegen Schutzzonenpläne und Schutzverordnungen nach Art. 79 ff. und Zonenpläne nach Art. 14 oder 18 sind auch ideelle Vereinigungen im Kanton legitimiert, die sich nach ihren Statuten mit den Aufgaben des Natur- und Heimatschutzes befassen und mindestens fünf Jahre vor Einreichung des Rechtsmittels gegründet wurden.
+<sup>1<sup>bis</sup></sup> Zur Wahrung eigener öffentlicher lnteressen steht das Einsprache- und Rekursrecht auch den Gemeinden zu. \*
+
+<sup>2</sup> Zu Einsprachen und Rekursen gegen Schutzzonenpläne und Schutzverordnungen nach Art. 79 ff. und Nutzungspläne nach Art. 14 oder 18 sind auch ideelle Vereinigungen im Kanton legitimiert, die sich nach ihren Statuten mit den Aufgaben des Natur- und Heimatschutzes befassen und mindestens fünf Jahre vor Einreichung des Rechtsmittels gegründet wurden. \*
 
 <sup>3</sup> Zu Eingaben mit blosser Bedeutung von kritischen Hinweisen oder Verbesserungsvorschlägen ist jede Person befugt.
 
@@ -1382,15 +1406,17 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>5</sup> Die Waldabstandsfläche soll in der Regel nicht in die ausnützungsfähige Bauzone eingeschlossen werden.
 
-###### Art. 114 Verhältnis zu Gewässern
+###### Art. 114 Gewässerabstand \*
 
-<sup>1</sup> Der Raum entlang den öffentlichen Gewässern steht primär zur Gewährleistung des Hochwasserschutzes und der natürlichen Funktionen des Gewässers zur Verfügung. Andere Nutzungen sind zulässig, sofern sie gewässerverträglich ausgeübt werden. Die Zugänglichkeit für Unterhaltszwecke muss gewährleistet sein.
+<sup>1</sup> Ist kein Gewässerraum festgelegt, gilt für Bauten und Anlagen ein beidseitiger Gewässerabstand von fünf Metern. Der Abstand bemisst sich ab der Uferlinie des Gewässers. \*
 
-<sup>2</sup> Bauten und Anlagen haben, soweit das Tiefbauamt aufgrund besonderer Gefahrensituationen oder grosser Gewässerbreiten keinen grösseren Abstand vorschreibt, gegenüber offenen öffentlichen Gewässern einen Abstand von mindestens sechs Metern einzuhalten; ausgenommen sind Querungen durch Erschliessungsanlagen und standortgebundene Bauten und Anlagen. Der Abstand bemisst sich ab jener Linie, bis zu welcher der Boden regelmässig überflutet wird (Art. 199 Abs. 4 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches[^25]). Das kantonale Tiefbauamt kann Ausnahmen bewilligen.
+<sup>2</sup> Die Unterschreitung des Abstandes ist zulässig, wenn: \*
 
-<sup>3</sup> Den Gewässerabstand gegenüber eingedolten Gewässern bestimmt das kantonale Tiefbauamt im Einzelfall.
+- a) \* die Hochwassersicherheit gewährleistet ist;
+- b) \* der Zugang und die ungehinderte Zufahrt zum Gewässer für den Unterhalt sichergestellt oder nicht erforderlich sind;
+- c) \* keine ökologischen Interessen entgegenstehen.
 
-<sup>4</sup> Die Gewässerabstandsfläche soll in der Regel nicht in die ausnützungsfähige Bauzone eingeschlossen werden.
+<sup>3–4</sup> … \*
 
 ###### Art. 115 Grenzabstände von Tiefbauten
 
@@ -1400,7 +1426,27 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 - b) Ablagerungen und Aufschichtungen;
 - c) Abfall- und Düngergruben.
 
-### (4.3.2.) II. Technische Ausgestaltung
+### (4.3.2.) II. Schutz vor Naturereignissen und technische Ausgestaltung \*
+
+###### Art. 115a \* Bauvorhaben in Gefahrengebieten
+
+<sup>1</sup> Als Gefahrengebiete gelten alle Standorte, an denen Menschen oder erhebliche Sachwerte durch Überschwemmungen, Lawinen, Rutschungen, Erosion oder Steinschlag bedroht sind.
+
+<sup>2</sup> Bei Bauvorhaben in Gefahrengebieten haben Bauwillige nachzuweisen, dass die für den Personen- und Sachwertschutz notwendigen Massnahmen getroffen werden (Objektschutznachweis).
+
+<sup>3</sup> Nach dem Grad der Gefährdung gelten in Gefahrengebieten folgende Baubeschränkungen:
+
+- a) Gebiete mit erheblicher Gefährdung (Gefahrenstufe rot): Die Errichtung oder Erweiterung von Bauten und Anlagen ist verboten. Umbauten und Zweckänderungen sind zulässig, wenn sie das Schadenpotenzial mindern. Standortgebundene Bauten und Anlagen können bewilligt werden, wenn die für den Personen- und Sachwertschutz notwendigen Massnahmen getroffen werden.
+- b) Gebiete mit mittlerer Gefährdung (Gefahrenstufe blau): Bauvorhaben können nur bewilligt werden, wenn die für den Personen- und Sachwertschutz notwendigen Massnahmen getroffen werden.
+- c) Gebiete mit geringer Gefährdung (Gefahrenstufe gelb): Bauvorhaben für grössere Menschenansammlungen oder hohe Sachwerte können nur bewilligt werden, wenn die für den Personen- und Sachwertschutz notwendigen Massnahmen getroffen werden.
+
+<sup>4</sup> Massgebend sind die tatsächlichen Verhältnisse. Im Baubewilligungsverfahren kann der Nachweis erbracht werden, dass eine in Zonenplan oder Gefahrenkarte ausgewiesene Gefahrenstufe unzutreffend ist.
+
+###### Art. 115b \* Kantonale Gefahrenkarten
+
+<sup>1</sup> Das Departement Bau und Volkswirtschaft erlässt Gefahrenkarten, die für Gefahrengebiete im Siedlungsbereich die Art der Gefahr, die räumliche Ausdehnung und den Grad der Gefährdung (Gefahrenstufe) ausweisen.
+
+<sup>2</sup> Kanton und Gemeinden berücksichtigen die Gefahrenkarten in ihrer Richt- und Nutzungsplanung sowie bei ihrer übrigen raumwirksamen Tätigkeit.
 
 ###### Art. 116 Sicherheit und Gesundheit
 
@@ -1467,6 +1513,8 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 <sup>3</sup> Altrechtliche Weilerzonen gelten als Weilerzonen gemäss Art. 33a. \*
 
 <sup>4</sup> Altrechtliche Quartier- und Gestaltungspläne gelten als Überbauungspläne gemäss Art. 39. \*
+
+<sup>5</sup> Altrechtliche Gewässerraumkarten bleiben bis zum rechtskräftigen Erlass von Gewässerraumlinien in Kraft. Die Gemeinden berücksichtigen sie in ihrer Richt- und Nutzungsplanung. \*
 
 ###### Art. 124 Übergangsbestimmungen für laufende Verfahren
 
@@ -1642,6 +1690,32 @@ Lf. Nr. / Abl. 841
 | 11.06.2018 | 01.01.2019 | Art. 123 Abs. 4 | eingefügt | 1360 / 2018, S. 872 |
 | 11.06.2018 | 01.01.2019 | Art. 124 Abs. 1 | geändert | 1360 / 2018, S. 872 |
 | 11.06.2018 | 01.01.2019 | Art. 126 | aufgehoben | 1360 / 2018, S. 872 |
+| 16.06.2025 | 01.10.2025 | Art. 8 Abs. 1, c) | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 11 | Titel geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 11a | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 14 | Titel geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 14 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 14 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 14 Abs. 3 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 14 Abs. 4 | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 14a | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 14b | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 36 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 36 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 111 Abs. 1<sup>bis</sup> | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 111 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 114 | Titel geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 114 Abs. 1 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 114 Abs. 2 | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 114 Abs. 2, a) | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 114 Abs. 2, b) | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 114 Abs. 2, c) | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 114 Abs. 3 | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 114 Abs. 4 | aufgehoben | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Titel 4.3.2. | geändert | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 115a | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 115b | eingefügt | 1514/19.09.2025 |
+| 16.06.2025 | 01.10.2025 | Art. 123 Abs. 5 | eingefügt | 1514/19.09.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1649,16 +1723,26 @@ Lf. Nr. / Abl. 841
 |---|---|---|---|---|
 | Erlass | 12.05.2003 | 01.01.2004 | Erstfassung | 841 |
 | Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 8 Abs. 1, c) | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
 | Art. 10 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 10a | 26.10.2009 | 01.02.2010 | eingefügt | 1132 / 2009, S. 1426 |
+| Art. 11 | 16.06.2025 | 01.10.2025 | Titel geändert | 1514/19.09.2025 |
 | Art. 11 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 11 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 11 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 11 Abs. 6 | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 11a | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
 | Art. 13 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 | 16.06.2025 | 01.10.2025 | Titel geändert | 1514/19.09.2025 |
 | Art. 14 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
 | Art. 14 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
 | Art. 14 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 Abs. 3 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 14 Abs. 4 | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Art. 14a | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 14b | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
 | Art. 15 Abs. 2, a) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 17 Abs. 2, b<sup>bis</sup>) | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
 | Art. 19 Abs. 1, j) | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
@@ -1679,6 +1763,8 @@ Lf. Nr. / Abl. 841
 | Art. 35 Abs. 2, a) | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
 | Art. 35 Abs. 2, b) | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
 | Art. 35 Abs. 2, c) | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 36 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 36 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
 | Art. 37 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 37 Abs. 2, b) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 37 Abs. 2, c) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
@@ -1783,16 +1869,30 @@ Lf. Nr. / Abl. 841
 | Art. 110 Abs. 1, c) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 110 Abs. 1, d) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 110 Abs. 1, e) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 111 Abs. 1<sup>bis</sup> | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 111 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
 | Art. 112 Abs. 4 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 113 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 113 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 113 Abs. 4 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 114 | 16.06.2025 | 01.10.2025 | Titel geändert | 1514/19.09.2025 |
+| Art. 114 Abs. 1 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 114 Abs. 2 | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 114 Abs. 2, a) | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 114 Abs. 2, b) | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 114 Abs. 2, c) | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 114 Abs. 3 | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Art. 114 Abs. 4 | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
+| Titel 4.3.2. | 16.06.2025 | 01.10.2025 | geändert | 1514/19.09.2025 |
+| Art. 115a | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
+| Art. 115b | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
 | Art. 120 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
 | Art. 121 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
 | Art. 122 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
 | Art. 122a | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
 | Art. 123 Abs. 3 | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
 | Art. 123 Abs. 4 | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 123 Abs. 5 | 16.06.2025 | 01.10.2025 | eingefügt | 1514/19.09.2025 |
 | Art. 124 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 126 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
 
@@ -1804,23 +1904,23 @@ Lf. Nr. / Abl. 841
 [^6]: Insbesondere Art. 6 ff. RPG und Art. 4 ff. der Raumplanungsverordnung (RPV; SR 700.1)
 [^7]: MinVG (SR 725.116.2)
 [^8]: VVEA (SR 814.600)
-[^9]: Art. 1 und 3 RPG; Art. 1 Baugesetz
-[^10]: bGS 731.31
-[^11]: Art. 16a und Art. 24 ff. RPG
-[^12]: Art. 33 der Raumplanungsverordnung (RPV; SR 700.1)
-[^13]: bGS 151.11
-[^14]: ZGB (SR 210)
-[^15]: Enteignungsgesetz (bGS 711.1)
+[^9]: vgl. Art. 41c Gewässerschutzverordnung (GSchV; SR 814.201)
+[^10]: Art. 1 und 3 RPG; Art. 1 Baugesetz
+[^11]: bGS 731.31
+[^12]: Art. 16a und Art. 24 ff. RPG
+[^13]: Art. 33 der Raumplanungsverordnung (RPV; SR 700.1)
+[^14]: bGS 151.11
+[^15]: ZGB (SR 210)
 [^16]: Enteignungsgesetz (bGS 711.1)
 [^17]: Enteignungsgesetz (bGS 711.1)
-[^18]: Gewässerschutzgesetz (GSchG; SR 814.20)
-[^19]: NHV (SR 451.1)
-[^20]: Direktzahlungsverordnung (DZV; SR 910.13)
-[^21]: ÖQV (SR 910.14)
-[^22]: Heute: Strassengesetz (StrG; bGS 731.11)
-[^23]: ZGB (SR 210)
-[^24]: Art. 7 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
-[^25]: EG zum ZGB (bGS 211.1)
+[^18]: Enteignungsgesetz (bGS 711.1)
+[^19]: Gewässerschutzgesetz (GSchG; SR 814.20)
+[^20]: NHV (SR 451.1)
+[^21]: Direktzahlungsverordnung (DZV; SR 910.13)
+[^22]: ÖQV (SR 910.14)
+[^23]: Heute: Strassengesetz (StrG; bGS 731.11)
+[^24]: ZGB (SR 210)
+[^25]: Art. 7 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
 [^26]: Strafprozessordnung (StPO; SR 312.0)
 [^27]: bGS 721.1 (lf. Nr. 176)
 [^28]: bGS 721.1 (lf. Nr. 206)
