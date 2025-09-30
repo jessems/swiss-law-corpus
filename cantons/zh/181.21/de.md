@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.21"
 title: "Geschäftsordnung der Evangelisch-reformierten Kirchensynode des Kantons Zürich"
 lang: "de"
-version: "2023-07-01"
-source: "https://zh.odat.ch/cc/181.21-121.html"
+version: "2025-10-01"
+source: "https://zh.odat.ch/cc/181.21-130.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22241"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -450,6 +450,8 @@ Sprecherinnen und Sprecher von Kommissionen und des Kirchenrates haben am Schlus
 
 <sup>3</sup> Motionen und Postulate sind spätestens 20 Tage vor der Versammlung einzureichen, in der gemäss § 62 ihre Überweisung behandelt werden soll. Werden sie mindestens sieben Tage vor einer Versammlung eingereicht, so können sie in dieser vorgebracht werden, wenn sich die Mehrheit der Mitglieder der Kirchensynode dafür ausspricht.[^3]
 
+<sup>4</sup> Wer eine Motion oder ein Postulat einreicht und einen Antrag auf Fristverkürzung gemäss § 58 Abs. 2 stellen will, hat diesen Antrag zusammen mit dem Vorstoss einzureichen und zu begründen.[^14]
+
 ###### § 55 b. Rückzug
 
 Motionen und Postulate können bis zur Überweisung an den Kirchenrat vom erstunterzeichnenden Mitglied der Kirchensynode schriftlich bei der Präsidentin oder beim Präsidenten der Kirchensynode zurückgezogen werden.
@@ -466,7 +468,9 @@ Der Text einer Motion oder eines Postulats darf im Lauf der Beratungen nur mit Z
 
 <sup>1</sup> Der Kirchenrat unterbreitet der Kirchensynode spätestens binnen zweier Jahre Bericht und Antrag zu überwiesenen Motionen und Postulaten. Kann er diese Frist nicht einhalten, so legt er einen Zwischenbericht vor und begründet die Verzögerung. Die Kirchensynode entscheidet in diesem Fall über weitere Fristen, den Zeitpunkt einer allfälligen Behandlung oder die Abschreibung unter Verzicht auf weitere Behandlung.
 
-<sup>2</sup> Liegt zu einer überwiesenen Motion oder zu einem überwiesenen Postulat der schriftliche Bericht und Antrag des Kirchenrates vor, so beschliesst die Kirchensynode in der Sache und über die Abschreibung der Motion oder des Postulats. Tritt sie auf den Bericht und Antrag nicht ein, weist sie diese an den Kirchenrat zurück oder schreibt sie die Motion oder das Postulat nicht ab, so verlängert sich die Frist gemäss Abs. 1 um ein Jahr.
+<sup>2</sup> Die Kirchensynode kann die Frist gemäss Abs. 1 für Bericht und Antrag des Kirchenrates an die Kirchensynode auf ein Jahr verkürzen. Diese Frist verlängert sich um sechs Monate, wenn eine Vernehmlassung durchgeführt wird. Im Übrigen ist die Verlängerung der Frist ausgeschlossen.[^14]
+
+<sup>3</sup> Liegt zu einer überwiesenen Motion oder zu einem überwiesenen Postulat der schriftliche Bericht und Antrag des Kirchenrates vor, so beschliesst die Kirchensynode in der Sache und über die Abschreibung der Motion oder des Postulats. Tritt sie auf den Bericht und Antrag nicht ein, weist sie diese an den Kirchenrat zurück oder schreibt sie die Motion oder das Postulat nicht ab, so verlängert sich die Frist gemäss Abs. 1 um ein Jahr.
 
 ###### § 59[^3] f. Abschreibung noch nicht überwiesener Motionen und Postulate
 
@@ -493,6 +497,8 @@ Die Kirchensynode schreibt eine Motion oder ein Postulat ab, wenn das erstunterz
 <sup>3</sup> Wird die Überweisung einer Motion vom Kirchenrat oder aus der Mitte der Versammlung abgelehnt, so ist die Diskussion über dieses Geschäft ohne Weiteres offen. Nach Abschluss der Diskussion entscheidet die Kirchensynode, ob sie die Motion überweisen oder ablehnen will.
 
 <sup>4</sup> Enthält die Motion verschiedene Anregungen, so kann beim Entscheid über Ablehnung oder Überweisung über jeden Punkt einzeln abgestimmt werden.
+
+<sup>5</sup> Liegt ein Antrag auf Fristverkürzung vor, wird zuerst über die Überweisung der Motion entschieden. Ist die Motion überwiesen, erfolgen Diskussion und Beschlussfassung über die Fristverkürzung. Die Abstimmung muss auch ohne Gegenantrag zwingend durchgeführt werden.[^14]
 
 ###### § 63 j. Gegenstand von Postulaten
 
@@ -598,10 +604,9 @@ Der Finanzkommission obliegt die Prüfung:
 - a. der Jahresrechnungen der Zentralkasse sowie aller dem Kirchenrat unterstehenden Verwaltungen und Fonds auf ihre Richtigkeit und Übereinstimmung mit den bestehenden Vorschriften und gefassten Beschlüssen,
 - b. des Budgets der Zentralkasse,
 - c. des Finanzplans der Landeskirche,
-- d. von Anträgen des Kirchenrates an die Kirchensynode betreffend
-  - 1. [^6] Art. 215 lit. a und b KO,
-  - 2. die Festsetzung des Beitragssatzes für die Beiträge der Kirchgemeinden an die Zentralkasse,
-  - 3. Fragen der Zentralkasse, die der Kirchenrat der Kirchensynode unterbreitet, in jedem Fall aber bei Aufnahme von Darlehen zulasten der Zentralkasse oder eines Fonds sowie bei Erwerb und Veräusserung von Liegenschaften auf Rechnung der Zentralkasse, je gemäss dem in der Finanzverordnung[^14] festgelegten Betrag.
+- d. von Anträgen des Kirchenrates an die Kirchensynode betreffend 1.[^6] Art. 215 lit. a und b KO,
+- 2. die Festsetzung des Beitragssatzes für die Beiträge der Kirchgemeinden an die Zentralkasse,
+- 3. Fragen der Zentralkasse, die der Kirchenrat der Kirchensynode unterbreitet, in jedem Fall aber bei Aufnahme von Darlehen zulasten der Zentralkasse oder eines Fonds sowie bei Erwerb und Veräusserung von Liegenschaften auf Rechnung der Zentralkasse, je gemäss dem in der Finanzverordnung[^15] festgelegten Betrag.
 
 ###### § 78 f. Weitere Aufgaben
 
@@ -680,7 +685,7 @@ Auf die Sitzungen der Kommissionen finden §§ 18, 46–51, 99–106 und 111 sin
 
 <sup>2</sup> Sie entschuldigen sich im Verhinderungsfall unter Angabe der Gründe vor der Sitzung bei der Präsidentin oder beim Präsidenten der Kommission.
 
-<sup>3</sup> Ist ein Mitglied einer nichtständigen Kommission an der Teilnahme an einer Kommissionssitzung verhindert, so ist die Fraktion, der dieses Mitglied angehört, berechtigt, aus ihrer Mitte ein anderes Mitglied in die Kommissionssitzung zu entsenden. Die Kommissionspräsidentin oder der Kommissionspräsident ist über die Stellvertretung frühzeitig zu benachrichtigen.[^15]
+<sup>3</sup> Ist ein Mitglied einer nichtständigen Kommission an der Teilnahme an einer Kommissionssitzung verhindert, so ist die Fraktion, der dieses Mitglied angehört, berechtigt, aus ihrer Mitte ein anderes Mitglied in die Kommissionssitzung zu entsenden. Die Kommissionspräsidentin oder der Kommissionspräsident ist über die Stellvertretung frühzeitig zu benachrichtigen.[^16]
 
 ###### § 91 d. Abstimmung
 
@@ -846,7 +851,7 @@ Die Präsidentin oder der Präsident der Kirchensynode stimmt nicht mit. Bei Sti
 - e. zuerst einzeln die Präsidentin oder den Präsidenten und anschliessend die weiteren Mitglieder des Kirchenrates,
 - f. die Mitglieder der Rekurskommission,
 - g. die Mitglieder sowie unter Vorbehalt von § 75 Abs. 2 die Präsidentinnen oder Präsidenten der ständigen Kommissionen,
-- h. [^16] die Synodalen für die Synode der Evangelisch-reformierten Kirche Schweiz und so viele Ersatzleute, wie die Kirchensynode Fraktionen zählt,
+- h. [^17] die Synodalen für die Synode der Evangelisch-reformierten Kirche Schweiz und so viele Ersatzleute, wie die Kirchensynode Fraktionen zählt,
 - i. die Vertretung der Kirchensynode im Trägerverein reformiert.zürich.
 
 <sup>2</sup> Die Kirchensynode wählt überdies die Synodalpredigerin oder den Synodalprediger innerhalb oder ausserhalb ihrer Mitte. Für die konstituierende Versammlung bestimmt der Kirchenrat die Synodalpredigerin oder den Synodalprediger.
@@ -859,7 +864,7 @@ Die Präsidentin oder der Präsident der Kirchensynode stimmt nicht mit. Bei Sti
 
 - a. die Kirchenratspräsidentin oder den Kirchenratspräsidenten und die weiteren Mitglieder des Kirchenrates,
 - b. wenn ein Drittel der anwesenden Mitglieder der Kirchensynode einem entsprechenden Antrag zustimmt,
-- c. [^15] wenn bei einer offenen Wahl mehr Wahlvorschläge vorliegen, als Stellen zu besetzen sind.
+- c. [^16] wenn bei einer offenen Wahl mehr Wahlvorschläge vorliegen, als Stellen zu besetzen sind.
 
 ###### § 115 Offene Wahlen
 
@@ -908,7 +913,7 @@ Die Präsidentin oder der Präsident der Kirchensynode stimmt nicht mit. Bei Sti
 
 <sup>2</sup> Mit der Zustimmung der Kirchensynode kann die Auszählung der Stimmen auch ausserhalb des Ratssaals erfolgen.
 
-<sup>3</sup> Die Präsidentin oder der Präsident der Kirchensynode gibt die Zahl der anwesenden Mitglieder, die Zahl der ausgeteilten und der eingegangenen Wahlzettel sowie das Ergebnis der Wahl bekannt. Sie oder er nennt mindestens jene Personen, die zehn und mehr Stimmen erhalten haben. Die Wahl der Kirchenratspräsidentin oder des Kirchenratspräsidenten und der weiteren Mitglieder des Kirchenrates wird amtlich publiziert.[^16]
+<sup>3</sup> Die Präsidentin oder der Präsident der Kirchensynode gibt die Zahl der anwesenden Mitglieder, die Zahl der ausgeteilten und der eingegangenen Wahlzettel sowie das Ergebnis der Wahl bekannt. Sie oder er nennt mindestens jene Personen, die zehn und mehr Stimmen erhalten haben. Die Wahl der Kirchenratspräsidentin oder des Kirchenratspräsidenten und der weiteren Mitglieder des Kirchenrates wird amtlich publiziert.[^17]
 
 <sup>4</sup> Übersteigt die Zahl der eingegangenen Wahlzettel jene der anwesenden Mitglieder oder der ausgeteilten Wahlzettel, so ist der Wahlgang nichtig und wird wiederholt.
 
@@ -941,6 +946,7 @@ Diese Geschäftsordnung tritt am 1. September 2011 in Kraft.
 [^11]: Aufgehoben durch B vom 24. März 2015 (OS 70, 139; ABl 2015-04-17). In Kraft seit 1. Juli 2015.
 [^12]: Aufgehoben durch B vom 25. Juni 2019 (OS 74, 484; ABl 2019-06-28). In Kraft seit 1. Oktober 2019.
 [^13]: LS 181.25.
-[^14]: LS 181.13.
-[^15]: Eingefügt durch B vom 24. März 2015 (OS 70, 139; ABl 2015-04-17). In Kraft seit 1. Juli 2015.
-[^16]: Fassung gemäss B vom 7. Juli 2020 (OS 75, 459; ABl 2020-07-10). In Kraft seit 1. Dezember 2020.
+[^14]: Eingefügt durch B vom 24. Juni 2025 (OS 80, 209; ABl 2025-06-27). In Kraft seit 1. Oktober 2025.
+[^15]: LS 181.13.
+[^16]: Eingefügt durch B vom 24. März 2015 (OS 70, 139; ABl 2015-04-17). In Kraft seit 1. Juli 2015.
+[^17]: Fassung gemäss B vom 7. Juli 2020 (OS 75, 459; ABl 2020-07-10). In Kraft seit 1. Dezember 2020.
