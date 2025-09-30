@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convention internationale de 2004 du 13 février 2004 pour le contrôle et la gestion des eaux de ballast et sédiments des navires (avec annexe)"
 lang: "fr"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-459-20250201-fr-xml.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-459-20251001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention internationale de 2004 <br>pour le contrôle et la gestion des eaux d
 
 Conclue à Londres le 13 février 2004<br>Approuvée par l’Assemblée fédérale le 22 mars 2013[^1]<br>Instrument d’adhésion déposé par la Suisse le 24 septembre 2013<br>Entrée en vigueur pour la Suisse le 8 septembre 2017
 
-(État le 1<sup>er</sup> février 2025)
+(État le 1<sup>er</sup> octobre 2025)
 
 Les Parties à la présente Convention,
 
