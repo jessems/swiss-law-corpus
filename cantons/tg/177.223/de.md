@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251439/de"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/255777/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Besoldungsverordnung (RRV BesVO)
-vom 21. September 1999 (Stand 1. Januar 2025)
+vom 21. September 1999 (Stand 1. Oktober 2025)
 
 1. Vollzug der Allgemeinen Bestimmungen der
 Besoldungsverordnung
@@ -364,7 +364,7 @@ Für das Zeughauspersonal gelten bezüglich des vom Bund angeordneten Bereitscha
 Inkonvenienzzulagen Polizei
 1 Für die Abgeltung von Erreichbarkeit, Verfügbarkeit und Dienstleistungen ausserhalb der ordentlichen Arbeitszeiten, für Überzeitdienstleistungen, für Dienstleistungen, die mit besonderen Gefährdungen oder anderen Unannehmlichkeiten verbunden
 sind, erhalten Polizeibeamtinnen und Polizeibeamte eine Entschädigung.
-2 Die Inkonvenienzentschädigung beträgt jährlich höchstens Fr. 8'0001) für im Aussendienst und Fr. 7'5002) für im Fachdienst tätige Personen.
+2 Die Inkonvenienzentschädigung beträgt jährlich höchstens Fr. 8'0003) für im Aussendienst und Fr. 7'5004) für im Fachdienst tätige Personen.
 3 Das Departement für Justiz und Sicherheit legt die anteilsmässige Zusammensetzung dieser Entschädigung fest.
 4 Das Polizeikommando ordnet die Anteile den Stellen und Personen zu und überprüft diese Anordnung jährlich.
 
@@ -378,8 +378,8 @@ Höhe
 1 Die Zulage für Überstunden beträgt 25 % der auf eine Stunde umgerechneten Besoldung.
 2 Für Überstunden während der Nacht sowie an Samstagen und öffentlichen Ruhetagen wird nur die Zulage oder der Zeitzuschlag gemäss § 26 ausgerichtet.
 
-1)
-2)
+3)
+4)
 
 Indexstand 101.8 Punkte (Basis Mai 1993=100)
 Indexstand 101.8 Punkte (Basis Mai 1993=100)
@@ -782,7 +782,7 @@ massgebend. Der Regierungsrat legt die Entschädigung auf Antrag des Departement
 …
 
 2. Zentrale Justizinstanzen, Rekurskommissionen,
-Bezirksgerichte, Friedensrichter- und Betreibungsämter *
+Bezirksgerichte und Betreibungsämter *
 2.1. Allgemeine Bestimmungen
 § 70
 Geschäftslast, Stundenansätze
@@ -818,11 +818,12 @@ Richtern festgesetzt.
 2.4. Grundbuchämter und Notariate
 § 80–81 * …
 
-2.5. Friedensrichter- und Betreibungsämter
+2.5. Betreibungsämter *
 § 82
 Zuordnung Betreibungsamt
 1 Betreibungsbeamtinnen und -beamte werden vom Departement für Justiz und Sicherheit im Rahmen der Richtpositionskette «Abteilungsleiter» eingereiht.
 2 … *
+§ 83–85 * …
 
 21
 
@@ -830,23 +831,11 @@ Zuordnung Betreibungsamt
 
 RRV BesVO
 
-§ 83
-Zuordnung Friedensrichteramt
-1 Friedensrichterinnen und Friedensrichter werden vom Departement für Justiz und
-Sicherheit im Rahmen der Richtpositionskette «Fachexperte» eingereiht. *
-2 Die Geschäftslast der Friedensrichterinnen und Friedensrichter richtet sich nach der
-Anzahl der Schlichtungsverfahren. Grundlage bildet der Jahresdurchschnitt der letzten Legislaturperiode. 340 Schlichtungsverfahren entsprechen 100 Stellenprozenten.
-Das Ergebnis wird auf 5 % auf- oder abgerundet. Die Geschäftslast wird alle vier
-Jahre zu Beginn einer neuen Legislaturperiode aufgrund der Durchschnittszahlen der
-letzten Legislaturperiode neu festgelegt. *
-3 … *
-§ 84–85 * …
 § 86
 Personal
-1 Das Personal der Betreibungsämter wird den einzelnen Ämtern vom Konkursamt
-und Betreibungsinspektorat zugeteilt und nach den gleichen Grundsätzen wie das
-Personal der Zentralverwaltung zugeordnet. *
-2 Die Besoldungsanpassungen gemäss § 12 BesVO werden auf Vorschlag der leitenden Amtspersonen der Betreibungsämter vom Inspektorat vorgenommen. *
+1 Das Personal der Betreibungsämter wird den einzelnen Ämtern vom Amt für Be treibungs- und Konkurswesen (ABK) zugeteilt und nach den gleichen Grundsätzen
+wie das Personal der Zentralverwaltung zugeordnet. *
+2 Die Besoldungsanpassungen gemäss § 12 BesVO werden auf Vorschlag der leitenden Amtspersonen der Betreibungsämter vom ABK vorgenommen. *
 
 3. Übergangs- und Schlussbestimmungen
 § 87–90a *
@@ -864,34 +853,19 @@ eines Grundbuchamtes und Notariates übernehmen, werden für die Zeit vom 1. Jan
 Funktion übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 22 bei 148 % eingereiht.
 4 Ab dem 1. Januar 2022 erfolgt die Zuordnung gemäss der dannzumal ausgeübten
 Funktion und der allgemein gültigen Regelung.
-
-22
-
-RRV BesVO
-
-177.223
-
 § 90c *
-Übergangsrecht Friedensrichter- und Betreibungsämter
-1 Für die Betreibungsbeamtinnen und -beamten sowie die Friedensrichterinnen und
--richter, die vor dem 1. Juni 2016 ein Betreibungsamt oder ein Friedensrichter- und
-Betreibungsamt geleitet haben, wird die bisherige Besoldung bis zum 31. Dezember
-2021 als Besitzstand per 1. Januar 2016 gewährleistet, sofern sie ab dem 1. Juni
-2016 keine Leitung eines Betreibungsamtes oder die Funktion als Friedensrichterin
-oder -richter übernehmen.
-2 Bisherige Amtsinhaberinnen oder Amtsinhaber, die ab 1. Juni 2016 eine leitende
-Funktion übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 22 bei 148 % eingereiht.
-3 Ab dem 1. Januar 2022 erfolgt die Zuordnung gemäss der dannzumal ausgeübten
-Funktion und der allgemein gültigen Regelung.
+
+…
+
 § 90d * Übergangsrecht Wiederherstellung
 1 Mitarbeiterinnen und Mitarbeitern, die bis zum 31. März 2022 ihren Anspruch auf
 Lohnfortzahlung bei Krankheit oder Unfall gemäss § 36 Abs. 2 anteilsmässig wiederhergestellt haben, wird die Verlängerung des jeweiligen Lohnfortzahlungsjahres
 gewährt.
 § 91 *
 
-…
+22
 
-23
+…
 
 177.223
 
@@ -943,8 +917,6 @@ Titel 1.2.4.
 § 19 Abs. 2
 § 19 Abs. 3
 § 19 Abs. 4
-
-24
 
 Beschluss
 21.09.1999
@@ -1129,10 +1101,9 @@ ABl. 39/1999
 47/2010
 47/2010
 
+23
+
 177.223
-
-RRV BesVO
-
 Element
 § 20
 § 21 Abs. 1
@@ -1180,6 +1151,10 @@ Titel 1.5.3.
 § 55 Abs. 4
 § 56
 § 56 Abs. 1
+
+24
+
+RRV BesVO
 
 Beschluss
 18.11.2008
@@ -1373,9 +1348,10 @@ Amtsblatt
 16/2012
 16/2012
 
-25
-
 177.223
+
+RRV BesVO
+
 Element
 § 57
 § 57 Abs. 1
@@ -1394,6 +1370,7 @@ Element
 § 69
 Titel 2.
 Titel 2.
+Titel 2.
 § 70 Abs. 2
 § 70 Abs. 3
 § 72
@@ -1405,7 +1382,9 @@ Titel 2.
 § 79
 § 80
 § 81
+Titel 2.5.
 § 82 Abs. 2
+§ 83
 § 83 Abs. 1
 § 83 Abs. 2
 § 83 Abs. 2
@@ -1415,18 +1394,11 @@ Titel 2.
 § 84
 § 85
 § 86 Abs. 1
+§ 86 Abs. 1
+§ 86 Abs. 2
 § 86 Abs. 2
 § 88
 § 89
-§ 90
-§ 90
-§ 90a
-§ 90a
-§ 90b
-
-26
-
-RRV BesVO
 
 Beschluss
 24.09.2019
@@ -1446,6 +1418,7 @@ Beschluss
 06.12.2005
 23.11.2010
 12.01.2016
+16.09.2025
 23.11.2010
 05.12.2000
 12.01.2016
@@ -1457,7 +1430,9 @@ Beschluss
 23.11.2010
 12.01.2016
 12.01.2016
+16.09.2025
 23.11.2010
+16.09.2025
 12.01.2016
 23.11.2010
 12.01.2016
@@ -1467,14 +1442,11 @@ Beschluss
 12.01.2016
 12.01.2016
 12.01.2016
+16.09.2025
 12.01.2016
+16.09.2025
 25.05.2004
 06.12.2022
-28.11.2006
-06.12.2022
-28.06.2005
-06.12.2022
-12.01.2016
 
 Inkrafttreten
 01.10.2019
@@ -1494,6 +1466,7 @@ Inkrafttreten
 01.01.2006
 01.01.2011
 01.06.2016
+01.10.2025
 01.01.2011
 01.01.2001
 01.06.2016
@@ -1505,7 +1478,9 @@ Inkrafttreten
 01.01.2011
 01.06.2016
 01.06.2016
+01.10.2025
 01.01.2011
+01.10.2025
 01.06.2016
 01.01.2011
 01.06.2016
@@ -1515,14 +1490,11 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.06.2016
+01.10.2025
 01.06.2016
+01.10.2025
 01.06.2004
 01.01.2023
-01.12.2006
-01.01.2023
-01.07.2005
-01.01.2023
-01.06.2016
 
 Änderung
 Titel geändert
@@ -1542,6 +1514,7 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1551,6 +1524,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1563,13 +1538,10 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
-wieder in Kraft
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
 
 Amtsblatt
 39/2019
@@ -1589,6 +1561,7 @@ Amtsblatt
 49/2005
 47/2010
 2/2016
+38/2025
 47/2010
 49/2000
 2/2016
@@ -1600,7 +1573,9 @@ Amtsblatt
 47/2010
 2/2016
 2/2016
+38/2025
 47/2010
+38/2025
 2/2016
 47/2010
 2/2016
@@ -1610,56 +1585,89 @@ Amtsblatt
 2/2016
 2/2016
 2/2016
+38/2025
 2/2016
+38/2025
 21/2004
 49/2022
+
+25
+
+177.223
+Element
+§ 90
+§ 90
+§ 90a
+§ 90a
+§ 90b
+§ 90c
+§ 90c
+§ 90d
+§ 91
+Anhang 1
+Anhang 1
+
+26
+
+RRV BesVO
+
+Beschluss
+28.11.2006
+06.12.2022
+28.06.2005
+06.12.2022
+12.01.2016
+12.01.2016
+16.09.2025
+30.11.2021
+30.11.2021
+12.01.2016
+16.09.2025
+
+Inkrafttreten
+01.12.2006
+01.01.2023
+01.07.2005
+01.01.2023
+01.06.2016
+01.06.2016
+01.10.2025
+01.01.2022
+01.01.2022
+01.06.2016
+01.10.2025
+
+Änderung
+wieder in Kraft
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+
+Amtsblatt
 48/2006
 49/2022
 26/2005
 49/2022
 2/2016
-
-177.223
-
-RRV BesVO
-
-Element
-§ 90c
-§ 90d
-§ 91
-Anhang 1
-
-Beschluss
-12.01.2016
-30.11.2021
-30.11.2021
-12.01.2016
-
-Inkrafttreten
-01.06.2016
-01.01.2022
-01.01.2022
-01.06.2016
-
-Änderung
-eingefügt
-eingefügt
-aufgehoben
-Inhalt geändert
-
-Amtsblatt
 2/2016
+38/2025
 48/2021
 48/2021
 2/2016
-
-27
+38/2025
 
 RRV BesVO
 
 177.223
 
-Anhang 1): Umschreibung der Richtpositionen gemäss § 4 Abs. 3
+Anhang 1: Umschreibung der Richtpositionen gemäss § 4 Abs. 3
 Administration
 Hauptabteilungsleiterinnen und Hauptabteilungsleiter
 Klassen 22–27
@@ -1668,8 +1676,7 @@ Akademische oder für die Erfüllung der Funktion gleich zu wertende höhere Aus
 Wahrnehmung komplexer und amtsüberschreitender Zusammenhänge. Realistisches
 Erkennen und Bewältigen von Entwicklungstendenzen.
 Fällen und Ausarbeiten von Entscheiden von erheblicher Bedeutung und/oder massgebliche Einflussnahme auf grosse Bereiche, oft verbunden mit sehr qualifizierter
-Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe
-Einzel- und Gruppenkontakte.
+Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe Einzelund Gruppenkontakte.
 Mitarbeitendenführung und Projektmanagement. Gesamtverantwortung für das
 Amt/die Anstalt.
 Abteilungsleiterinnen und Abteilungsleiter
@@ -1680,8 +1687,6 @@ Selbständiges Bearbeiten komplexer Aufgaben und Führen schwieriger Verhandlung
 Mitarbeitendenführung, Stellvertretung der Hauptabteilungsleitung, Projektleitung
 und/oder -mitarbeit.
 
-1) Fassung gemäss RRV vom 12. Januar 2016, in Kraft gesetzt auf den 1. Juni 2016.
-
 1
 
 177.223
@@ -1691,7 +1696,8 @@ RRV BesVO
 Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
 Klassen 19–25
 Stabs- und/oder Sachbearbeitungsfunktion.
-Akademische Ausbildung, vorzugsweise mit einiger Erfahrung, eventuell zusätzliche Spezialkenntnisse.
+Akademische Ausbildung, vorzugsweise mit einiger Erfahrung, eventuell zusätzliche
+Spezialkenntnisse.
 Selbständiges Lösen von Aufgaben in einem oder mehreren Spezialgebiet(en)
 und/oder selbständiges Bearbeiten schwieriger Arbeiten und Analysieren komplexer
 Sachverhalte, Abfassen anspruchsvoller Botschaften, Expertisen, Berichte, Stellungnahmen. Eventuell Projektleitung und/oder -mitarbeit. Führen von anspruchsvollen
@@ -1703,15 +1709,15 @@ Stabs- und/oder Sachbearbeitungsfunktion.
 Höhere kaufmännische oder betriebswirtschaftliche Ausbildung (Fachhochschule,
 eidg. Diplom) mit vertieften Fachkenntnissen.
 Selbständiges Lösen von Aufgaben in einem oder mehreren Spezialgebiet(en)
-und/oder selbständiges Bearbeiten schwieriger Aufgaben und Analysieren komplexer Sachverhalte, Erarbeiten von Konzepten, Expertisen, Berichten und Botschaften,
-z.B. in den Bereichen Steuereinschätzung, Revision, Controlling, Informatik, Organisation, Personal- und Ausbildungsbereich, Marketing und Kommunikation.
+und/oder selbständiges Bearbeiten schwieriger Aufgaben und Analysieren komplexer
+Sachverhalte, Erarbeiten von Konzepten, Expertisen, Berichten und Botschaften, z.B.
+in den Bereichen Steuereinschätzung, Revision, Controlling, Informatik, Organisation, Personal- und Ausbildungsbereich, Marketing und Kommunikation.
 Eventuell Projektleitung und/oder -mitarbeit. Führen von anspruchsvollen Verhandlungen mit internen und externen Instanzen.
 Fachspezialistinnen und Fachspezialisten
 Klassen 16–19
 Stabs- und/oder Sachbearbeitungsfunktion.
 Kaufmännische Grundausbildung (Berufslehre) und Zusatzausbildung (eidg. Fachausweis) bzw. vertiefte Spezialkenntnisse mit Erfahrung.
-Selbständiges Bearbeiten eines schwierigen Sachgebietes mit entsprechenden Berichten, Stellungnahmen und Verhandlungen, zum Teil Erledigen von qualifizierten
-Sonderaufgaben, Projektleitung und/oder -mitarbeit, beispielsweise in den Bereichen
+Selbständiges Bearbeiten eines schwierigen Sachgebietes mit entsprechenden Berichten, Stellungnahmen und Verhandlungen, zum Teil Erledigen von qualifizierten Sonderaufgaben, Projektleitung und/oder -mitarbeit, beispielsweise in den Bereichen
 Steuern, Revision, Rechnungswesen, Informatik, Personalwesen und Organisation.
 
 2
@@ -1725,31 +1731,27 @@ Klassen 15–19
 Leiterin oder Leiter eines anspruchsvollen, aber begrenzten Bereiches.
 Kaufmännische Ausbildung und fachbezogene Zusatzausbildung sowie praktische
 Erfahrung.
-Selbständiges Betreuen eines Sachgebietes mit entsprechenden Abklärungen und
-Verhandlungen usw. sowie Mitarbeitendenführung und -förderung.
+Selbständiges Betreuen eines Sachgebietes mit entsprechenden Abklärungen und Verhandlungen usw. sowie Mitarbeitendenführung und -förderung.
 Sekretariatsleiterinnen und Sekretariatsleiter
 Klassen 13–16
 Leiterin oder Leiter eines vielfältigen Sekretariates mit zugeteilten Mitarbeiterinnen
 und Mitarbeitern.
 Kaufmännische Berufslehre, Handelsmatura oder -diplom, längere Berufserfahrung
 im Sekretariatsbereich und Spezialkenntnisse.
-Anspruchsvolle Sekretariatsaufgaben (Korrespondenz zum Teil selbständig, Terminüberwachung, Sitzungsorganisation und -begleitung. Protokollführung u.a.m.).
-Entlastung der Chefin oder des Chefs in allen administrativen und organisatorischen
-Belangen. Mitarbeiterinnen und Mitarbeiter einführen, instruieren, einsetzen, beurteilen und fördern.
+Anspruchsvolle Sekretariatsaufgaben (Korrespondenz zum Teil selbständig, Terminüberwachung, Sitzungsorganisation und -begleitung. Protokollführung u.a.m.). Entlastung der Chefin oder des Chefs in allen administrativen und organisatorischen Belangen. Mitarbeiterinnen und Mitarbeiter einführen, instruieren, einsetzen, beurteilen
+und fördern.
 Sachbearbeiterinnen und Sachbearbeiter
 Klassen 12–16
 Sachbearbeitende bzw. Kontrollfunktion.
-Kaufmännische Berufslehre, vertiefte Fachkenntnisse und Erfahrung. Bearbeitung
-eines Sachgebietes. Ausarbeiten von Berichten und Stellungnahmen. Vorbereiten
-von Verfügungen und Regierungsratsbeschlüssen. Auskünfte, Abklärungen usw.
-Anspruchsvolle Korrespondenz, Protokollführung. (Analog Anspruchsvolles im
-Bereich Rechnungswesen/Kontrolle).
+Kaufmännische Berufslehre, vertiefte Fachkenntnisse und Erfahrung. Bearbeitung eines Sachgebietes. Ausarbeiten von Berichten und Stellungnahmen. Vorbereiten von
+Verfügungen und Regierungsratsbeschlüssen. Auskünfte, Abklärungen usw. Anspruchsvolle Korrespondenz, Protokollführung. (Analog Anspruchsvolles im Bereich
+Rechnungswesen/Kontrolle).
 Sehr qualifizierte administrative Arbeiten und Sachbearbeitung.
 Verwaltungssekretärinnen und Verwaltungssekretäre
 Klassen 9–13
 Ausführende und sachbearbeitende Funktion.
-Kaufmännische Berufslehre, Handelsdiplom oder andere Berufsbildung mit kaufmännischer Erfahrung. Erledigen der allgemeinen Sekretariatsaufgaben (Korrespondenz, Registratur, Terminüberwachung, Empfang, Telefonvermittlung, Sitzungsorganisation, einfache Protokollführung) und/oder Betreuen eines enger begrenzten
-Sachgebietes.
+Kaufmännische Berufslehre, Handelsdiplom oder andere Berufsbildung mit kaufmännischer Erfahrung. Erledigen der allgemeinen Sekretariatsaufgaben (Korrespondenz,
+Registratur, Terminüberwachung, Empfang, Telefonvermittlung, Sitzungsorganisation, einfache Protokollführung) und/oder Betreuen eines enger begrenzten Sachgebietes.
 
 3
 
@@ -1762,8 +1764,8 @@ Klassen 5–9
 Ausführende Funktion.
 Bürolehre oder ähnlich zu wertende Ausbildung (z.B. Lehre im Verkauf), eventuell
 auch systematische Anlehre und einige Erfahrung.
-Ausführen administrativer Tätigkeiten wie Sichten, Kontrollieren, Daten erfassen
-und prüfen. Material verwalten, Schreibarbeiten, Registratur, Post- und Telefondienst.
+Ausführen administrativer Tätigkeiten wie Sichten, Kontrollieren, Daten erfassen und
+prüfen. Material verwalten, Schreibarbeiten, Registratur, Post- und Telefondienst.
 Verwaltungshilfen
 Klassen 1–5
 Ausführende Funktion.
@@ -1778,8 +1780,7 @@ Akademische oder für die Erfüllung der Funktion gleich zu wertende höhere Aus
 Wahrnehmung komplexer und amtsüberschreitender Zusammenhänge. Realistisches
 Erkennen und Bewältigen von Entwicklungstendenzen.
 Fällen und Ausarbeiten von Entscheiden von erheblicher Bedeutung und/oder massgebliche Einflussnahme auf grosse Bereiche, oft verbunden mit sehr qualifizierter
-Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe
-Einzel- und Gruppenkontakte.
+Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe Einzelund Gruppenkontakte.
 Mitarbeitendenführung und Projektmanagement. Gesamtverantwortung für das
 Amt/die Anstalt.
 Abteilungsleiterinnen und Abteilungsleiter
@@ -1799,8 +1800,7 @@ RRV BesVO
 Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
 Klassen 19–25
 Stabs- und/oder Sachbearbeitungsfunktion.
-Akademische Ausbildung in naturwissenschaftlicher oder technischer Richtung,
-vorzugsweise mit einiger Erfahrung, eventuell zusätzliche Spezialkenntnisse.
+Akademische Ausbildung in naturwissenschaftlicher oder technischer Richtung, vorzugsweise mit einiger Erfahrung, eventuell zusätzliche Spezialkenntnisse.
 Bearbeiten ganzer Aufgabengebiete oder Lösen schwieriger Spezialaufgaben, Analyse komplexer Sachverhalte als Ingenieur/Ingenieurin, Architekt/Architektin, Planer/Planerin, Chemiker/Chemikerin oder Naturwissenschafter/Naturwissenschafterin. Eventuell auch Berechnungen und Kostenvoranschläge, Überwachen von Arbeitsausführung, Qualitätsmanagement usw. Abfassen anspruchsvoller Expertisen,
 Berichte, Botschaften usw.
 Technische Expertinnen und Experten
@@ -1811,7 +1811,8 @@ vertieften Fachkenntnissen.
 Ausarbeiten von Vorprojekten und/oder Projekten oder Prüfen solcher Arbeiten als
 Ingenieur/Ingenieurin, Architekt/Architektin, Planer/Planerin, Chemiker/Chemikerin
 oder Naturwissenschafter/Naturwissenschafterin. Durchführen von Kostenvoranschlägen, Beratungen und Auskunftserteilung. Eventuell selbständiges Betreuen
-schwieriger Sachgebiete und Lösen qualifizierter Sonderaufgaben. Ausführen anspruchsvoller Kontrollaufgaben, die theoretisch fundierte Kenntnisse und langjährige Erfahrung voraussetzen.
+schwieriger Sachgebiete und Lösen qualifizierter Sonderaufgaben. Ausführen anspruchsvoller Kontrollaufgaben, die theoretisch fundierte Kenntnisse und langjährige
+Erfahrung voraussetzen.
 Technische Spezialistinnen und Spezialisten
 Klassen 16–19
 Sachbearbeitende Kontroll- und/oder Beratungsfunktion.
@@ -1833,17 +1834,13 @@ Leiterin oder Leiter eines anspruchsvollen, aber begrenzten Bereiches. Führen v
 Mitarbeiterinnen und Mitarbeitern.
 Höhere technische Ausbildung oder gewerblicher Berufsabschluss mit langjähriger
 Berufs- und Facherfahrung sowie Zusatzausbildung.
-Selbständiges Betreuen eines Sachgebietes mit entsprechenden Abklärungen und
-Verhandlungen usw. sowie Organisation der Arbeit in der Gruppe.
+Selbständiges Betreuen eines Sachgebietes mit entsprechenden Abklärungen und Verhandlungen usw. sowie Organisation der Arbeit in der Gruppe.
 Übernahme fachtechnischer Sonderaufgaben.
 Technische Sachbearbeiterinnen und Sachbearbeiter
 Klassen 12–16
 Sachbearbeitende bzw. Kontrollfunktion.
-Technische oder handwerkliche Berufslehre, vertiefte Fachkenntnisse und einige
-Erfahrung. Eventuell Meisterprüfung.
-Selbständiges Bearbeiten eines begrenzten Sachgebietes; Erledigen spezifischer
-Aufträge und administrativer Arbeiten; Ausarbeiten von Projekten, Aufstellen von
-Kostenrechnungen, zum Teil Verhandlungen.
+Technische oder handwerkliche Berufslehre, vertiefte Fachkenntnisse und einige Erfahrung. Eventuell Meisterprüfung.
+Selbständiges Bearbeiten eines begrenzten Sachgebietes; Erledigen spezifischer Aufträge und administrativer Arbeiten; Ausarbeiten von Projekten, Aufstellen von Kostenrechnungen, zum Teil Verhandlungen.
 Ausführen qualifizierter technischer Arbeiten, z.B. Laborarbeiten.
 Technische Angestellte
 Klassen 9–13
@@ -1872,9 +1869,9 @@ Organisation des Haushaltes und Führen des Hauspersonals. Einkauf und Vorratsha
 Meisterinnen und Meister
 Klassen 15–18
 Leitende Funktion mit mehreren Mitarbeiterinnen und Mitarbeitern.
-Handwerkliche Berufslehre und in der Regel Meisterdiplom, vertiefte Fach- und
-Spezialkenntnisse und mehrjährige Erfahrung.
-Leiten eines kleinen bis grösseren handwerklich Betriebes mit der damit verbundenen Arbeitsplanung und Administration.
+Handwerkliche Berufslehre und in der Regel Meisterdiplom, vertiefte Fach- und Spezialkenntnisse und mehrjährige Erfahrung.
+Leiten eines kleinen bis grösseren handwerklich Betriebes mit der damit verbundenen
+Arbeitsplanung und Administration.
 Bearbeiten schwieriger Sonderaufgaben.
 Vorarbeiterinnen und Vorarbeiter
 Klassen 13–16
@@ -1885,8 +1882,7 @@ volle eigene Mitarbeit.
 Spezialhandwerkerinnen und Spezialhandwerker
 Klassen 12–16
 Ausführende und/oder kontrollierende Funktion.
-Handwerkliche Berufslehre, vertiefte Fach- und Spezialkenntnisse sowie längere
-Berufserfahrung.
+Handwerkliche Berufslehre, vertiefte Fach- und Spezialkenntnisse sowie längere Berufserfahrung.
 Ausführen anspruchsvoller Arbeiten im engeren beruflichen Bereich und/oder von
 Spezialaufgaben verbunden mit handwerklichen oder technisch orientierten Arbeiten
 und/oder anderen Sonderaufgaben. Vielfach direkter Verkehr mit Lieferanten und
@@ -1908,10 +1904,10 @@ bzw. eigene aktive Mitarbeit.
 Handwerkerinnen und Handwerker
 Klassen 9–13
 Ausführende und/oder kontrollierende Funktion.
-Handwerkliche Berufslehre, vertiefte Fachkenntnisse und Erfahrung. In gewissen
-Fällen auch nur systematische Anlehre mit mehrjähriger Erfahrung.
-Ausführen handwerklicher Arbeiten, eventuell verbunden mit der Erfüllung einfacher administrativer Aufgaben, auch Führen schwerer Motorfahrzeuge und Spezialmaschinen, Park- und Wartungsdienst und/oder Mithilfe in Werkstatt oder Magazin,
-oder selbständiges Betreuen einer Unterhaltsstrecke oder Spezialaufgaben wie Gebäudeunterhalt, Gebäudereinigung usw.
+Handwerkliche Berufslehre, vertiefte Fachkenntnisse und Erfahrung. In gewissen Fällen auch nur systematische Anlehre mit mehrjähriger Erfahrung.
+Ausführen handwerklicher Arbeiten, eventuell verbunden mit der Erfüllung einfacher
+administrativer Aufgaben, auch Führen schwerer Motorfahrzeuge und Spezialmaschinen, Park- und Wartungsdienst und/oder Mithilfe in Werkstatt oder Magazin, oder
+selbständiges Betreuen einer Unterhaltsstrecke oder Spezialaufgaben wie Gebäudeunterhalt, Gebäudereinigung usw.
 Angelernte Handwerkerinnen und Handwerker
 Klassen 5–9
 Ausführende Funktion.
@@ -1920,10 +1916,10 @@ Ausführen von zumeist körperlich anspruchsvollen Arbeiten bei erschwerten Umwe
 Eventuell Übertragung eines Bereiches (z.B. Strassenstrecke) zu weitgehend selbständiger Bearbeitung.
 Betriebspersonal
 Klassen 1–8
-Zumeist ausführende Funktion, eventuell Leiten einer Gruppe, aber in einfachem
-Arbeitsbereich.
+Zumeist ausführende Funktion, eventuell Leiten einer Gruppe, aber in einfachem Arbeitsbereich.
 Systematische Anlehre oder Kenntnis spezifischer Arbeitsverhältnisse, etwas Erfahrung.
-Ausführen manueller Arbeiten, Bedienen und Überwachen von Maschinen, eventuell Ausführen einfacher Unterhaltsarbeiten.
+Ausführen manueller Arbeiten, Bedienen und Überwachen von Maschinen, eventuell
+Ausführen einfacher Unterhaltsarbeiten.
 
 8
 
@@ -1935,9 +1931,7 @@ Hauspersonal
 Klassen 1–8
 Vorwiegend ausführende Funktionen.
 Systematische Anlehre und/oder Kenntnis der spezifischen Arbeitsverhältnisse.
-Einfache Arbeiten in Küche und Haus (z.B. Verkauf von Speisen und Getränken,
-Zubereiten einfacher Speisen, Mithilfe in der Küche oder bei Reinigungsarbeiten).
-Betreuen auch von Personalhäusern (Zimmerbelegung usw.).
+Einfache Arbeiten in Küche und Haus (z.B. Verkauf von Speisen und Getränken, Zubereiten einfacher Speisen, Mithilfe in der Küche oder bei Reinigungsarbeiten). Betreuen auch von Personalhäusern (Zimmerbelegung usw.).
 
 Land- und Forstwirtschaft
 Hauptabteilungsleiterinnen und Hauptabteilungsleiter
@@ -1947,8 +1941,7 @@ Akademische oder für die Erfüllung der Funktion gleich zu wertende höhere Aus
 Wahrnehmung komplexer und amtsüberschreitender Zusammenhänge. Realistisches
 Erkennen und Bewältigen von Entwicklungstendenzen.
 Fällen und Ausarbeiten von Entscheiden von erheblicher Bedeutung und/oder massgebliche Einflussnahme auf grosse Bereiche, oft verbunden mit sehr qualifizierter
-Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe
-Einzel- und Gruppenkontakte.
+Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe Einzelund Gruppenkontakte.
 Mitarbeitendenführung und Projektmanagement. Gesamtverantwortung für das
 Amt/die Anstalt.
 Abteilungsleiterinnen und Abteilungsleiter
@@ -1968,11 +1961,10 @@ RRV BesVO
 Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
 Klassen 19–24
 Stabs- und/oder Sachbearbeitungsfunktion.
-Akademische Ausbildung, vorzugsweise mit einiger Erfahrung, eventuell zusätzliche Spezialkenntnisse.
-Selbständiges Lösen von Aufgaben in einem oder mehreren Spezialgebiet(en)
-und/oder selbständiges Bearbeiten schwieriger Arbeiten und Analysieren komplexer
-Sachverhalte, Abfassen anspruchsvoller Botschaften, Expertisen, Berichte, Stellungnahmen. Eventuell Projektleitung und/oder -mitarbeit. Führen von anspruchsvollen
-Verhandlungen mit internen und externen Instanzen.
+Akademische Ausbildung, vorzugsweise mit einiger Erfahrung, eventuell zusätzliche
+Spezialkenntnisse.
+Selbständiges Lösen von Aufgaben in einem oder mehreren Spezialgebiet(en) und/
+oder selbständiges Bearbeiten schwieriger Arbeiten und Analysieren komplexer Sachverhalte, Abfassen anspruchsvoller Botschaften, Expertisen, Berichte, Stellungnahmen. Eventuell Projektleitung und/oder -mitarbeit. Führen von anspruchsvollen Verhandlungen mit internen und externen Instanzen.
 Eventuell auch Ausarbeiten von Gesetzen, Verordnungen und anderen Rechtsvorschriften.
 Landwirtschaftliche Beraterinnen und Berater
 Klassen 16–19
@@ -1984,7 +1976,8 @@ Individuelle und kollektive Beratungen (Vorträge, Demonstrationen) samt dazugeh
 von Unterricht an Landwirtschaftlicher Schule.
 Försterinnen und Förster
 Klassen 15–18
-Beratungs- und Kontrollfunktionen bei mehreren Dutzend bis hundert Waldeigentümerinnen und Waldeigentümern samt den dazugehörigen administrativen Arbeiten. Zugleich Leitung eines anspruchsvollen Forstbetriebes mit zahlreichen Mitarbeiterinnen und Mitarbeitern sowie Auszubildenden.
+Beratungs- und Kontrollfunktionen bei mehreren Dutzend bis hundert Waldeigentümerinnen und Waldeigentümern samt den dazugehörigen administrativen Arbeiten.
+Zugleich Leitung eines anspruchsvollen Forstbetriebes mit zahlreichen Mitarbeiterinnen und Mitarbeitern sowie Auszubildenden.
 Försterschule mit eidgenössischem Diplom, vertiefte Fach- und Spezialkenntnisse,
 mehrjährige Erfahrung.
 Erhöhte Anforderungen an das psychische und physische Arbeitsvermögen unter oft
@@ -1992,7 +1985,8 @@ erschwerten Umweltbedingungen.
 Landwirtschaftliche Betriebsleiterinnen und Betriebsleiter
 Klassen 15–18
 Gesamtverantwortung für einen Landwirtschaftsbetrieb. Leitende Funktion mit mehreren Mitarbeiterinnen und Mitarbeitern.
-Höhere landwirtschaftliche Ausbildung oder Berufs- und Meisterprüfung mit vertieften Fach- und Spezialkenntnissen. Planen und Betreuen anspruchsvoller Aufgaben in mehreren Fachgebieten (z.B. Milchwirtschaft, Ackerbau, Obstbau usw.).
+Höhere landwirtschaftliche Ausbildung oder Berufs- und Meisterprüfung mit vertieften Fach- und Spezialkenntnissen. Planen und Betreuen anspruchsvoller Aufgaben in
+mehreren Fachgebieten (z.B. Milchwirtschaft, Ackerbau, Obstbau usw.).
 Verfolgen neuer Arbeits- und Anbaumethoden. Überwachen des Gutsinventars und
 administrative Arbeiten.
 
@@ -2007,8 +2001,7 @@ Klassen 14–16
 Leitende Funktion in der Land- oder Forstwirtschaft mit mehreren Mitarbeiterinnen
 und Mitarbeitern.
 Berufsprüfung als Landwirtin/Landwirt oder Forstwartin/Forstwart, vielfach Meisterprüfung. Vertiefte Fach- und Spezialkenntnisse.
-Leitung eines Bereiches (Werkhof, Pflanzgarten, Ackerbau, Obstbau) oder eines
-kleineren Betriebes mit der damit verbundenen Arbeitsplanung und Administration.
+Leitung eines Bereiches (Werkhof, Pflanzgarten, Ackerbau, Obstbau) oder eines kleineren Betriebes mit der damit verbundenen Arbeitsplanung und Administration.
 Übernahme von speziellen Fachaufgaben. Erhöhte Anforderungen an das physische
 Arbeitsvermögen unter oft erschwerten Umweltbedingungen.
 Sachbearbeiterinnen und Sachbearbeiter
@@ -2017,11 +2010,13 @@ Ausführende bzw. Kontrollfunktion.
 Landwirtschaftliche Berufsprüfung, auch Ausbildung als Berufsfischerin/Berufsfischer; vertiefte Fachkenntnisse, eventuell auch Meisterprüfung und Erfahrung.
 Beraten in nur einem Fachgebiet (z.B. Milchqualität oder Baufragen) allenfalls verbunden mit Kontrollen. Mithilfe beim landwirtschaftlichen Unterricht bzw. Leiten
 von mehr praktisch orientierten Ausbildungskursen im Fachgebiet.
-Selbständiges Betreuen eines Viehstandes inklusive Zuchtbuchführung oder ähnliche anspruchsvolle Aufgaben in anderen Betriebszweigen. Führen von Arbeitsgruppen mit Dispositionen vor allem am Arbeitsplatz. Selbständiges Warten von Maschinen und Geräten sowie Erledigen einfacher administrativer Arbeiten.
+Selbständiges Betreuen eines Viehstandes inklusive Zuchtbuchführung oder ähnliche
+anspruchsvolle Aufgaben in anderen Betriebszweigen. Führen von Arbeitsgruppen
+mit Dispositionen vor allem am Arbeitsplatz. Selbständiges Warten von Maschinen
+und Geräten sowie Erledigen einfacher administrativer Arbeiten.
 Betreuen von Fischgewässern im weitesten Sinne, Führen einer kantonalen Fischbrutanstalt oder Erfüllen von Aufgaben mit ähnlichen Anforderungen. Erstellen von
 Rapporten und Berichten.
-Erhöhte Anforderungen an das physische Arbeitsvermögen unter oft erschwerten
-Umweltbedingungen.
+Erhöhte Anforderungen an das physische Arbeitsvermögen unter oft erschwerten Umweltbedingungen.
 Leitende Forstwartinnen und leitende Forstwarte
 Klassen 12–15
 Ausführende, teils leitende Funktion mit Mitarbeiterinnen und Mitarbeitern.
@@ -2029,8 +2024,7 @@ Berufsprüfung als Forstwartin/Forstwart vertiefte Fachkenntnisse, mehrjährige 
 Ausführen anspruchsvoller Arbeiten im engeren beruflichen Bereich und/oder von
 Spezialaufgaben im rückwärtigen oder bautechnischen Bereich.
 Ausbildung von Forstwartlehrlingen.
-Erhebliche Anforderungen an das physische Arbeitsvermögen unter in der Regel
-erschwerten Umweltbedingungen.
+Erhebliche Anforderungen an das physische Arbeitsvermögen unter in der Regel erschwerten Umweltbedingungen.
 
 11
 
@@ -2092,8 +2086,7 @@ Akademische oder für die Erfüllung der Funktion gleich zu wertende höhere Aus
 Wahrnehmung komplexer und amtsüberschreitender Zusammenhänge. Realistisches
 Erkennen und Bewältigen von Entwicklungstendenzen.
 Fällen und Ausarbeiten von Entscheiden von erheblicher Bedeutung und/oder massgebliche Einflussnahme auf grosse Bereiche, oft verbunden mit sehr qualifizierter
-Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe
-Einzel- und Gruppenkontakte.
+Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe Einzelund Gruppenkontakte.
 Mitarbeitendenführung und Projektmanagement. Gesamtverantwortung für das
 Amt/die Anstalt.
 
@@ -2142,7 +2135,8 @@ Klassen 13–16
 Sachbearbeitende und pädagogische Funktion.
 Ausbildung in einem Diplomberuf. Zusätzliche Fach- und Spezialkenntnisse (auch
 Methodik und Didaktik) sowie einige Erfahrung.
-Unterstützen der Berufsschullehrkräfte im Gesundheitswesen. Ausbilden der Lernenden auf der Station und Betreuen während des Praktikums. Erteilen von Unterricht in einem oder mehreren Fächern.
+Unterstützen der Berufsschullehrkräfte im Gesundheitswesen. Ausbilden der Lernenden auf der Station und Betreuen während des Praktikums. Erteilen von Unterricht in
+einem oder mehreren Fächern.
 Hilfspersonal
 Klassen 1–8
 Ausführende Funktion.
@@ -2160,8 +2154,7 @@ Akademische oder für die Erfüllung der Funktion gleich zu wertende höhere Aus
 Wahrnehmung komplexer und amtsüberschreitender Zusammenhänge. Realistisches
 Erkennen und Bewältigen von Entwicklungstendenzen.
 Fällen und Ausarbeiten von Entscheiden von erheblicher Bedeutung und/oder massgebliche Einflussnahme auf grosse Bereiche, oft verbunden mit sehr qualifizierter
-Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe
-Einzel- und Gruppenkontakte.
+Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe Einzelund Gruppenkontakte.
 Mitarbeitendenführung und Projektmanagement. Gesamtverantwortung für das
 Amt/die Anstalt.
 
@@ -2182,17 +2175,20 @@ Fachexpertinnen und Fachexperten
 Klassen 19–23
 Stabs- und/oder Sachbearbeitungsfunktion.
 Höhere Ausbildung, Fachhochschul- oder Hochschulabschluss mit vertieften Fachkenntnissen.
-Selbständiges Lösen von Aufgaben in einem oder mehreren Spezialgebieten
-und/oder selbständiges Bearbeiten schwieriger Aufgaben und Analysieren komplexer Sachverhalte, Erarbeiten von Konzepten, Expertisen und Berichten sowie Sicherstellen von qualifizierten Dienstleistungen, z.B. in den Bereichen Beratung,
-Schulentwicklung, Weiterbildung, Information, psychologische Abklärung, Evaluation oder Aufsicht.
-Eventuell Projektleitung oder -mitarbeit. Führen von anspruchsvollen Verhandlungen mit internen und externen Instanzen, Überprüfen und Durchsetzen von Aufsichts- und Entwicklungsmassnahmen.
+Selbständiges Lösen von Aufgaben in einem oder mehreren Spezialgebieten und/oder
+selbständiges Bearbeiten schwieriger Aufgaben und Analysieren komplexer Sachverhalte, Erarbeiten von Konzepten, Expertisen und Berichten sowie Sicherstellen von
+qualifizierten Dienstleistungen, z.B. in den Bereichen Beratung, Schulentwicklung,
+Weiterbildung, Information, psychologische Abklärung, Evaluation oder Aufsicht.
+Eventuell Projektleitung oder -mitarbeit. Führen von anspruchsvollen Verhandlungen
+mit internen und externen Instanzen, Überprüfen und Durchsetzen von Aufsichts- und
+Entwicklungsmassnahmen.
 Fachspezialistinnen und Fachspezialisten
 Klassen 16–19
 Stabs- und/oder Sachbearbeitungsfunktion.
 Höhere Ausbildung oder Grundausbildung (Berufslehre) und Zusatzausbildung im
 Fachbereich bzw. vertiefte Spezialkenntnisse mit Erfahrung.
-Selbständiges Bearbeiten eines anspruchsvollen Sachgebietes mit entsprechenden
-Berichten, Konzepten, Stellungnahmen und Verhandlungen, Erledigen von qualifizierten Sonderaufgaben, Sicherstellung von spezifischen Dienstleistungen, Projektleitung oder -mitarbeit.
+Selbständiges Bearbeiten eines anspruchsvollen Sachgebietes mit entsprechenden Berichten, Konzepten, Stellungnahmen und Verhandlungen, Erledigen von qualifizierten Sonderaufgaben, Sicherstellung von spezifischen Dienstleistungen, Projektleitung
+oder -mitarbeit.
 Landwirtschaftsschullehrkräfte
 
 16
@@ -2200,36 +2196,31 @@ Landwirtschaftsschullehrkräfte
 Klassen 19–23
 
 RRV BesVO
-Pädagogische Therapeutinnen und Therapeuten
-Ausführung heilpädagogischer Massnahmen (z.B.
-Psychomotorik-Therapie).
 
 177.223
-Klassen 17–21
-Logopädie, Legasthenie,
 
+Pädagogische Therapeutinnen und Therapeuten
+Klassen 17–21
+Ausführung heilpädagogischer Massnahmen (z.B. Logopädie, Legasthenie, Psychomotorik-Therapie).
 Ressortleiterinnen und Ressortleiter
 Klassen 15–19
-Leiterin oder Leiter eines anspruchsvollen, aber abgegrenzten Bereiches mit zum
-Teil mehreren direkt unterstellten Mitarbeiterinnen und Mitarbeitern.
-Höhere Ausbildung oder Berufslehre mit vertieften Fach- und Spezialkenntnissen
-sowie langjähriger Erfahrung.
-Selbständiges Betreuen eines Fachgebietes mit entsprechenden Abklärungen und
-Verhandlungen usw. sowie Organisation der Arbeit in der Gruppe.
+Leiterin oder Leiter eines anspruchsvollen, aber abgegrenzten Bereiches mit zum Teil
+mehreren direkt unterstellten Mitarbeiterinnen und Mitarbeitern.
+Höhere Ausbildung oder Berufslehre mit vertieften Fach- und Spezialkenntnissen sowie langjähriger Erfahrung.
+Selbständiges Betreuen eines Fachgebietes mit entsprechenden Abklärungen und Verhandlungen usw. sowie Organisation der Arbeit in der Gruppe.
 Eventuell Gesamtverantwortung für einen Produktionsbetrieb sowie für die Ausbildung von Klientinnen/Klienten. Abfassen von Führungsberichten und Rapporten.
 Sozialpädagoginnen und Sozialpädagogen
 Klassen 15–19
 Leitende, beratende und/oder pädagogische Funktion.
 Berufslehre oder Matura und Diplomabschluss an einer höheren Schule für Soziale
-Arbeit oder Erziehung als Sozialarbeiterin/Sozialarbeiter oder Sozialpädagogin/Sozialpädagoge. Vertiefte Fach- und Spezialkenntnisse, vor allem in Pädagogik
-und Psychologie.
+Arbeit oder Erziehung als Sozialarbeiterin/Sozialarbeiter oder Sozialpädagogin/
+Sozialpädagoge. Vertiefte Fach- und Spezialkenntnisse, vor allem in Pädagogik und
+Psychologie.
 Erziehungs- und Freizeitplanung sowie Freizeitgestaltung. Abfassen von Führungsberichten und Rapporten.
 Erziehungspersonal
 Klassen 12–15
 Vorwiegend ausführende Funktion mit Anordnungsbefugnis.
-Berufslehre oder Matura und vertiefte Fach- und Spezialkenntnisse vor allem in
-Pädagogik und Psychologie, erworben an einer Schule für soziale Arbeit oder für
-Heimerziehung.
+Berufslehre oder Matura und vertiefte Fach- und Spezialkenntnisse vor allem in Pädagogik und Psychologie, erworben an einer Schule für soziale Arbeit oder für Heimerziehung.
 Betreuen, Führen und Resozialisieren asozialer Menschen.
 
 17
@@ -2251,34 +2242,34 @@ Akademische oder für die Erfüllung der Funktion gleich zu wertende höhere Aus
 Wahrnehmung komplexer und amtsüberschreitender Zusammenhänge.
 Realistisches Erkennen und Bewältigen von Entwicklungstendenzen.
 Fällen und Ausarbeiten von Entscheiden von erheblicher Bedeutung und/oder massgebliche Einflussnahme auf grosse Bereiche, oft verbunden mit sehr qualifizierter
-Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe
-Einzel- und Gruppenkontakte.
-Personalführung und Projektmanagement. Gesamtverantwortung für das Amt/die
-Anstalt.
-Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten
+Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe Einzelund Gruppenkontakte.
+Personalführung und Projektmanagement. Gesamtverantwortung für das Amt/die Anstalt.
+Präsidentinnen und Präsidenten der Bezirksgerichte
 Klasse 26
 Präsidentin oder Präsident des Zwangsmassnahmengerichts
 Klasse 26
-Strafverfolgungsbehörden
-Klassen 20-26
-Ersatzmitglieder des Obergerichtes und des Verwaltungsgerichtes
+Stv. Generalstaatsanwältin oder stv. Generalstaatsanwalt
+Klassen 25–26
+Ersatzmitglieder des Obergerichts und des Verwaltungsgerichts
 Klasse 25
-Bezirksgerichtsvizepräsidentinnen und Bezirksgerichtsvizepräsidenten
+Vizepräsidentinnen und Vizepräsidenten der Bezirksgerichte
 Klasse 25
 Berufsrichterinnen und Berufsrichter der Bezirksgerichte
 Klasse 25
-Nebenamtliche Mitglieder des Zwangsmassnahmengerichtes
+Nebenamtliche Mitglieder des Zwangsmassnahmengerichts
 Klasse 25
-Stv. Polizeikommandantin oder Polizeikommandant
-(Polizei-Oberstleutnant)
+Oberstaatsanwältinnen und Oberstaatsanwälte
+Klassen 24–25
+Leitende Jugendanwältin oder Leitender Jugendanwalt
+Klassen 24–25
+Stv. Polizeikommandantin oder stv. Polizeikommandant
+(Oberstleutnant)
 Klassen 24–25
 Abteilungsleiterinnen und Abteilungsleiter
 Klassen 19–25
 Leiterin oder Leiter eines anspruchsvollen Bereiches mit verschiedenartigen Aufgaben und Mitarbeiterinnen und Mitarbeitern mit höherer Ausbildung.
 Akademische oder für die Erfüllung der Funktion gleich zu wertende höhere Ausbildung, vertiefte Fach- und Spezialkenntnisse. Zumeist langjährige Erfahrung.
 Selbständiges Bearbeiten komplexer Aufgaben und Führen schwieriger Verhandlungen. Abfassen anspruchsvoller Berichte usw.
-Personalführung, Stellvertretung der Hauptabteilungsleitung, Projektleitung
-und/oder -mitarbeit.
 
 18
 
@@ -2286,10 +2277,13 @@ RRV BesVO
 
 177.223
 
+Personalführung, Stellvertretung der Hauptabteilungsleitung, Projektleitung und/oder
+-mitarbeit.
 Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
 Klassen 19–25
 Stabs- und/oder Sachbearbeitungsfunktion.
-Akademische Ausbildung, vorzugsweise mit einiger Erfahrung, eventuell zusätzliche Spezialkenntnisse.
+Akademische Ausbildung, vorzugsweise mit einiger Erfahrung, eventuell zusätzliche
+Spezialkenntnisse.
 Selbständiges Lösen von Aufgaben in einem oder mehreren Spezialgebiet(en)
 und/oder selbständiges Bearbeiten schwieriger Arbeiten und Analysieren komplexer
 Sachverhalte, Abfassen anspruchsvoller Botschaften, Expertisen, Berichte, Stellungnahmen. Eventuell Projektleitung und/oder -mitarbeit. Führen von anspruchsvollen
@@ -2297,37 +2291,46 @@ Verhandlungen mit internen und externen Instanzen.
 Eventuell auch Ausarbeiten von Gesetzen, Verordnungen und anderen Rechtsvorschriften oder Begründen von Gerichtsurteilen (juristisches Gerichtspersonal).
 Präsidentinnen und Präsidenten der Rekurskommissionen
 Klasse 24
-Präsidentin oder Präsident der Enteignungskommission
-Klasse 24
-Präsidentinnen oder Präsidenten der Kindes- und
+Präsidentinnen und Präsidenten der Kindes- und
 Erwachsenenschutzbehörden
 Klasse 24
-Polizei-Major
-Klassen 22–23
-Polizei-Hauptmann
-Klassen 22–23
-Nebenamtliche Mitglieder und Ersatzmitglieder der Bezirksgerichte Klasse 22
+Präsidentin oder Präsident der Enteignungskommission
+Klasse 24
+Stv. Oberstaatsanwältinnen und stv. Oberstaatsanwälte
+Klassen 23–24
+Stv. Leitende Jugendanwältin oder stv. Leitender Jugendanwalt Klassen 23–24
+Ressortleiterinnen oder Ressortleiter Übertretungen
+Klassen 22–24
+Polizeiliche Führungskräfte der Stufe 3
+Klassen 22–24
+Stv. Ressortleiterinnen oder stv. Ressortleiter Übertretungen
+Klassen 21–23
+Staatanwältinnen und Staatsanwälte
+Klassen 21–23
+Jugendanwältinnen und Jugendanwälte
+Klassen 21–23
+Nebenamtliche Mitglieder und Ersatzmitglieder der
+Bezirksgerichte
+Klasse 22
 Mitglieder und Ersatzmitglieder der Rekurskommissionen
 Klasse 22
 Mitglieder der Kindes- und Erwachsenenschutzbehörden
 Klasse 22
-Polizei-Oberleutnant
+Friedensrichterinnen und Friedensrichter
+Klasse 22
+Polizeiliche Fachexpertinnen und Fachexperten
+Klassen 20–22
+Polizeiliche Führungskräfte der Stufe 2
+Klassen 20–22
+Assistenzstaatsanwältinnen und Assistenzstaatsanwälte
 Klassen 20–21
-Polizei-Leutnant
-Klassen 20–21
-Polizei-Adjutant
-Klasse 19
-Polizei-Feldweibel
-Klasse 18
-Polizei-Wachtmeister m.b.A.
-Klasse 17
-Polizei-Wachtmeister
-Klasse 16
-Polizei-Korporal
-Klasse 15
-Polizei-Gefreite
-Klasse 14
-Polizei-Beamte
-Klasse 13
+Untersuchungsbeauftragte
+Klassen 18–20
+Polizeiliche Führungskräfte der Stufe 1
+Klassen 17–19
+Polizeiliche Fachspezialistinnen und Fachspezialisten
+Klassen 17–19
+Polizeiliche Sachbearbeiterinnen und Sachbearbeiter
+Klassen 13–16
 
 19
