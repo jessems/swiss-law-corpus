@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/236431/de"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/255763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16433"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 151.2
 
 Gemeindegesetz
-vom 21. April 2009 (Stand 1. Juni 2023)
+vom 21. April 2009 (Stand 1. Oktober 2025)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 11. März 2008 1 Kenntnis genommen
@@ -883,6 +883,14 @@ er eine neue Bürgerversammlung an.
 sGS 951.1.
 
 151.2
+Verhindern ausserordentliche Verhältnisse in mehreren Gemeinden die Durchführung von Bürgerversammlungen und ist nicht absehbar, wann die Bürgerversammlungen durchgeführt werden können, kann die Regierung durch Verordnung Vorschriften für die Beschlussfassung über Geschäfte der Bürgerversammlung an der Urne erlassen. Dabei kann von den Vorschriften dieses Erlasses und
+des Gesetzes über Wahlen und Abstimmungen vom 5. Dezember 20186 abgewichen werden.*
+3
+
+Die Verordnung nach Abs. 3 dieser Bestimmung wird während höchstens sechs
+Monaten angewendet.*
+4
+
 c) Geschäftsprüfung
 Art. 53
 
@@ -911,6 +919,10 @@ b) Aufgaben
 Die Geschäftsprüfungskommission handelt ohne Weisungen des Rates und erfüllt ihre Aufgaben selbständig und unabhängig.
 1
 
+1bis
+
+Sie fasst und vertritt ihre Beschlüsse als Kollegium.*
+
 Sie prüft die Amts- und Haushaltsführung des Rates und der Verwaltung im abgelaufenen Jahr sowie die Anträge des Rates über Budget und Steuerfuss für das
 nächste Jahr.*
 2
@@ -925,8 +937,15 @@ ihren Bericht veröffentlicht, gibt sie dem Rat Gelegenheit zur Stellungnahme.
 
 5
 
+6
+
 Die Bürgerschaft kann Ergänzungsberichte verlangen.
 
+sGS 125.3.
+
+15
+
+151.2
 Art. 55
 
 2. Anträge an die Bürgerschaft
@@ -950,9 +969,6 @@ des Finanzhaushalts sicher. Sie kann Sachverständige beiziehen, wenn dies für 
 Aufgabenerfüllung erforderlich ist.*
 1
 
-15
-
-151.2
 Art. 56a*
 
 d) Finanzen
@@ -987,9 +1003,16 @@ a) Bestellung
 Die Gemeindeordnung bestimmt die Zahl der Mitglieder des Parlamentes.
 
 Das Parlament wird von der Bürgerschaft nach den Bestimmungen des Gesetzes
-über Wahlen und Abstimmungen vom 5. Dezember 20186 gewählt. *
+über Wahlen und Abstimmungen vom 5. Dezember 20187 gewählt. *
 2
 
+7
+
+16
+
+sGS 125.3.
+
+151.2
 Art. 59
 
 b) Unvereinbarkeiten
@@ -1013,18 +1036,8 @@ a) Konstituierung;
 b) Beratungsverfahren;
 c) Beschlussfähigkeit sowie Wahl- und Abstimmungsverfahren;
 d) Zuständigkeit für den Erlass von amtlichen Erläuterungen zu Abstimmungsvorlagen;
+e) Öffentlichkeit der Verhandlungen.
 2
-
-6
-
-16
-
-sGS 125.3.
-
-151.2
-e)
-
-Öffentlichkeit der Verhandlungen.
 
 Art. 61
 
@@ -1050,13 +1063,16 @@ j) Übertragung von Verwaltungsaufgaben auf eine andere Gemeinde.
 
 Das Parlament beaufsichtigt Rat und Verwaltung.
 
+17
+
+151.2
 Art. 62
 
 e) Geschäftsprüfung
 
 Das Parlament wählt aus seiner Mitte eine Kommission, welche die Aufgaben der
-Geschäftsprüfungskommission wahrnimmt. Art. 54 bis 56 dieses Erlasses werden
-sachgemäss angewendet.
+Geschäftsprüfungskommission wahrnimmt. Die Bestimmungen von Art. 54 bis 56
+dieses Erlasses mit Ausnahme von Art. 54 Abs. 1bis werden sachgemäss angewendet.*
 1
 
 Die Gemeindeordnung kann vorsehen, dass die Kontrolle des Finanzhaushalts
@@ -1078,12 +1094,9 @@ a) Wahlen und Initiativen
 
 Die Bürgerschaft wählt:
 a) die Mitglieder des Parlamentes;
+b) die Vorsitzende oder den Vorsitzenden und die Mitglieder des Rates.
 1
 
-17
-
-151.2
-b) die Vorsitzende oder den Vorsitzenden und die Mitglieder des Rates.
 Die Gemeindeordnung kann die Wahl der oder des Vorsitzenden eines Ressorts
 oder Departementes durch die Bürgerschaft vorsehen.
 2
@@ -1106,6 +1119,9 @@ oder bei einer Ersatzwahl bereits Mitglied des Rates ist.
 
 Die Bürgerschaft stimmt über Initiativbegehren aus ihrer Mitte ab.
 
+18
+
+151.2
 Art. 65
 
 b) obligatorisches Referendum
@@ -1133,9 +1149,6 @@ Eine in der Gemeindeordnung festgelegte Anzahl Mitglieder des Parlamentes
 kann diese Beschlüsse unmittelbar nach der Beratung dem obligatorischen Referendum unterstellen.
 2
 
-18
-
-151.2
 Art. 67
 
 d) Ausnahmen
@@ -1161,6 +1174,9 @@ Grundsatzabstimmungen
 kann das Parlament eine Abstimmung anordnen.
 1
 
+19
+
+151.2
 Das Ergebnis der Grundsatzabstimmung bindet das Parlament bei der Ausarbeitung des in Aussicht genommenen Beschlusses. In seiner Stellungnahme ist das
 Parlament jedoch frei. Die Bindung erstreckt sich nicht auf spätere Verfahren, in
 denen die gleiche Frage wieder aufgeworfen wird.
@@ -1186,12 +1202,9 @@ In den örtlichen Korporationen kann die Gemeindeordnung den Kreis der
 Stimmberechtigten erweitern.
 2
 
-19
-
-151.2
 Als nicht stimmfähige Entmündigte nach Art. 31 Bst. b der Kantonsverfassung
-vom 10. Juni 20017 gelten Personen, die wegen dauernder Urteilsunfähigkeit unter
-umfassender Beistandschaft stehen oder durch eine mit der Vorsorge 8 beauftragten Person vertreten werden.
+vom 10. Juni 20018 gelten Personen, die wegen dauernder Urteilsunfähigkeit unter
+umfassender Beistandschaft stehen oder durch eine mit der Vorsorge 9 beauftragten Person vertreten werden.
 3
 
 Art. 70*
@@ -1210,12 +1223,23 @@ der Geschäftsprüfungskommission;
 b) in der Gemeinde mit Parlament ein erläuternder Bericht zum Beschluss.
 1
 
-Art. 1bis und Art. 1ter des Gesetzes über Referendum und Initiative vom 27. November 19679 werden sachgemäss angewendet. Die Gemeinden können auf die
+Art. 1bis und Art. 1ter des Gesetzes über Referendum und Initiative vom 27. November 196710 werden sachgemäss angewendet. Die Gemeinden können auf die
 Kurzfassung in einfacher Sprache des Gutachtens des Rates oder des erläuternden
 Berichts verzichten. Gemeinden mit Parlament können zudem für den Erlass des
 erläuternden Berichts abweichende Zuständigkeiten festlegen.*
 2
 
+8
+9
+10
+
+20
+
+sGS 111.1.
+Art. 360 ff. ZGB, SR 210.
+sGS 125.1.
+
+151.2
 Art. 72
 1
 
@@ -1241,17 +1265,6 @@ Ein Referendumsbegehren kommt zustande, wenn die in der Gemeindeordnung
 festgelegte Zahl der Stimmberechtigten schriftlich die Abstimmung durch die Bürgerschaft verlangt.
 1
 
-7
-8
-9
-
-20
-
-sGS 111.1.
-Art. 360 ff. ZGB, SR 210.
-sGS 125.1.
-
-151.2
 Art. 74
 
 b) Referendum über Jahresrechnung, Budget und Steuerfuss*
@@ -1268,7 +1281,7 @@ Art. 74a*
 c) ergänzendes Recht*
 
 Insbesondere betreffend das Verfahren werden ergänzend die Vorschriften des
-Gesetzes über Referendum und Initiative10 sachgemäss angewendet.*
+Gesetzes über Referendum und Initiative11 sachgemäss angewendet.*
 1
 
 2
@@ -1287,6 +1300,13 @@ Kommt das Referendum zustande, werden den Stimmberechtigten Vorlage und
 Eventualantrag gleichzeitig unterbreitet.
 2
 
+11
+
+sGS 125.1.
+
+21
+
+151.2
 Insbesondere betreffend das Verfahren werden ergänzend die Vorschriften des
 Gesetzes über Referendum und Initiative über Initiative und Gegenvorschlag sachgemäss angewendet.*
 3
@@ -1306,13 +1326,6 @@ Die in der Gemeindeordnung festgelegte Zahl der Stimmberechtigten kann innert vi
 
 Der Volksvorschlag gilt als Referendum.
 
-10
-
-sGS 125.1.
-
-21
-
-151.2
 Art. 77
 
 b) Form und Inhalt
@@ -1353,6 +1366,9 @@ Ein Initiativbegehren kommt zustande, wenn die in der Gemeindeordnung festgelegt
 Massgebend ist die Zahl der Stimmberechtigten bei den letzten Gesamterneuerungswahlen des Rates.
 2
 
+22
+
+151.2
 Art. 80
 
 b) Form und Inhalt
@@ -1380,9 +1396,6 @@ Die Gemeindeordnung kann andere Fristen und eine andere Mindestgrösse des
 Initiativkomitees vorsehen.*
 2
 
-22
-
-151.2
 3. Volksmotion
 Art. 82
 1
@@ -1398,6 +1411,31 @@ Stimmberechtigten verlangen, dass der Rat eine Vorlage über einen Gegenstand
 ausarbeitet, der in die Zuständigkeit der Bürgerschaft fällt.
 2
 
+Art. 82a*
+
+Zulässigkeit
+
+Eine Volksmotion darf der Bürgerversammlung oder dem Parlament nur unterbreitet werden, wenn sie zulässig ist. Die Zulässigkeit bestimmt sich sachgemäss
+nach Art. 44 der Kantonsverfassung vom 10. Juni 200112 in Verbindung mit
+Art. 34 des Gesetzes über Referendum und Initiative vom 27. November 196713.
+1
+
+Die Volksmotion kann vor Beginn der Unterschriftensammlung dem Rat zur
+Vorprüfung unterbreitet werden.
+2
+
+Stellt der Rat im Rahmen der Vorprüfung oder nach Einreichung der Volksmotion Unzulässigkeit fest, erlässt er eine Verfügung.
+3
+
+12
+13
+
+sGS 111.1.
+sGS 125.1.
+
+23
+
+151.2
 Art. 83
 
 Verfahren
@@ -1441,8 +1479,8 @@ Art. 86
 Verfahren bei Vorliegen eines Ausschliessungsgrundes*
 
 Das Verfahren bei Vorliegen eines Ausschliessungsgrundes nach Art. 34 der
-Kantonsverfassung vom 10. Juni 200111 richtet sich nach dem Gesetz über Wahlen
-und Abstimmungen vom 5. Dezember 201812.*
+Kantonsverfassung vom 10. Juni 200114 richtet sich nach dem Gesetz über Wahlen
+und Abstimmungen vom 5. Dezember 201815.*
 1
 
 2
@@ -1453,15 +1491,6 @@ und Abstimmungen vom 5. Dezember 201812.*
 
 …*
 
-11
-12
-
-sGS 111.1.
-sGS 125.3.
-
-23
-
-151.2
 4
 
 …*
@@ -1476,6 +1505,15 @@ Rates zurücktreten. Wenn gleichzeitig die Mehrheit der Mitglieder einer Behörd
 zurücktreten will, entscheidet die Regierung.
 1
 
+14
+15
+
+24
+
+sGS 111.1.
+sGS 125.3.
+
+151.2
 2
 
 Mitglieder des Gemeindeparlamentes können ohne weiteres zurücktreten.
@@ -1530,9 +1568,6 @@ Die Gemeindeordnung bestimmt die Zuständigkeiten. Vorbehalten bleiben die
 Zuständigkeiten von Bürgerschaft und Parlament.
 2
 
-24
-
-151.2
 Art. 91
 
 b) Einheitsgemeinde
@@ -1544,6 +1579,9 @@ Führt die politische Gemeinde die Volksschule, ist der Rat für die Schulverwal
 
 Er untersteht in Schulangelegenheiten der Aufsicht der Erziehungsbehörden.
 
+25
+
+151.2
 Art. 92
 
 c) Vorbereitung der neuen Amtsdauer
@@ -1580,24 +1618,27 @@ Art. 94
 
 b) Schulkommission
 
-Die Gemeindeordnung kann:
-a) eine Schulkommission vorsehen, die Schulrat heissen kann. Sie legt Grösse
-und Wahlorgan fest;
-b) den Vorsitz in der Schulkommission einem Ratsmitglied vorbehalten.
+Die Gemeinde kann:*
+a)* eine Schulkommission vorsehen, die Schulrat heissen kann;
+b)* …
 1
 
 2
 
-Der Schulkommission gehört von Amtes wegen ein Mitglied des Rates an.
+…*
 
-Wird der Schulkommission die unmittelbare Führung der Schule übertragen:
-1. stellt sie in Schulangelegenheiten, für die Bürgerschaft oder Parlament zuständig sind, dem Rat Antrag.
-2. kann die Gemeindeordnung vorsehen, dass sie in der Rechtspflege in Schulangelegenheiten oberste Verwaltungsbehörde der Gemeinde ist.
+Die Gemeinde kann durch allgemein verbindliches Reglement vorsehen, dass die
+Schulkommission in der Rechtspflege in Schulangelegenheiten oberste Verwaltungsbehörde der Gemeinde ist.*
+1.* …
+2.* …
 3
 
-25
+In der Gemeindeordnung kann:*
+a) die Wahl der Schulkommission durch die Bürgerschaft vorgesehen werden;
+b) vorgesehen werden, dass die Schulkommission für unvorhersehbare neue
+Ausgaben bis zu einer bestimmten Höhe zuständig sein soll.
+4
 
-151.2
 Art. 95*
 
 Verwaltungspersonal
@@ -1606,15 +1647,18 @@ Die im öffentlich-rechtlichen oder privatrechtlichen Arbeitsverhältnis mit der
 Gemeinde stehenden Angestellten bilden das Verwaltungspersonal.
 1
 
+26
+
+151.2
 Das öffentlich-rechtliche Arbeitsverhältnis wird durch Reglement geordnet. Ist
-nichts anderes bestimmt, wird das Personalgesetz vom 25. Januar 201113 sachgemäss angewendet.
+nichts anderes bestimmt, wird das Personalgesetz vom 25. Januar 201116 sachgemäss angewendet.
 2
 
 Art. 96
 1
 
 Unvereinbarkeit
-a) Grundsatz14
+a) Grundsatz17
 
 Das Verwaltungspersonal gehört dem Rat nicht an.
 
@@ -1646,28 +1690,28 @@ Art. 99
 Schweigepflicht
 
 Behördemitglieder, Verwaltungspersonal und Beauftragte sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die gemäss besonderer Vorschrift oder gemäss ihrer Natur geheim zu halten sind. Vorbehalten bleiben die
-Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 201415.*
+Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 201418.*
 1
 
 Die Pflicht zur Verschwiegenheit bleibt auch nach dem Ausscheiden aus dem
 Amt bestehen.
 2
 
-13
-14
-15
+Vorbehalten bleiben besondere gesetzliche Vorschriften über die Aufhebung der
+Schweigepflicht.
+3
 
-26
+16
+17
+18
 
 sGS 143.1.
 In Bezug auf nebenamtliche Angestellte von Gemeinden in Vollzug ab 1. Januar 2013.
 sGS 140.2.
 
-151.2
-Vorbehalten bleiben besondere gesetzliche Vorschriften über die Aufhebung der
-Schweigepflicht.
-3
+27
 
+151.2
 Art. 100
 
 Verantwortlichkeit
@@ -1721,9 +1765,6 @@ g) Zirkulationsbeschlüsse und Verfügungen des Präsidiums, die seit der letzte
 Sitzung ergangen sind.
 1
 
-27
-
-151.2
 Art. 104
 1
 
@@ -1731,7 +1772,10 @@ Art. 104
 
 Verhandlungen und Protokoll sind nicht öffentlich.
 
-Vorbehalten bleiben die Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 201416. *
+28
+
+151.2
+Vorbehalten bleiben die Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 201419. *
 2
 
 3
@@ -1783,20 +1827,26 @@ c) Richtigkeit;
 d) Vollständigkeit.
 2
 
-16
+Die Budgetierung richtet sich nach den Grundsätzen der:
+a) Bruttodarstellung;
+3
 
-28
+19
 
 sGS 140.2.
 
+29
+
 151.2
-Die Budgetierung richtet sich nach den Grundsätzen der:
-a) Bruttodarstellung;
-b) Jährlichkeit;
-c) Spezifikation;
-d) Vergleichbarkeit;
-e) Vollständigkeit.
-3
+b)
+c)
+d)
+e)
+
+Jährlichkeit;
+Spezifikation;
+Vergleichbarkeit;
+Vollständigkeit.
 
 Art. 106b* Gliederung des Haushalts
 Budget und Jahresrechnung werden funktional und nach Aufwand- und Ertragsarten gegliedert sowie nach einem einheitlichen Kontenrahmen dargestellt.
@@ -1843,13 +1893,13 @@ Rechnungsjahr
 
 Rechnungsjahr ist das Kalenderjahr.
 
-29
-
-151.2
 Art. 109a* Finanzielle Berichterstattung
 Der Rat erstattet der Bürgerschaft in angemessener Form Bericht über die Jahresrechnung.
 1
 
+30
+
+151.2
 Art. 110*
 
 …
@@ -1891,9 +1941,6 @@ e) die weiteren gesetzlich vorgesehenen Reserven.
 Ein verbleibender Ertragsüberschuss im Gesamtergebnis verändert den Bilanzüberschuss oder -fehlbetrag.
 2
 
-30
-
-151.2
 Art. 110c*
 
 c) Aufwandüberschuss
@@ -1904,6 +1951,9 @@ Erträge der zweiten Stufe der Erfolgsrechnung gedeckt wird. Er wird durch eine
 allfällige Ausgleichsreserve gedeckt, soweit er nicht durch die kumulierten Ergebnisse der Vorjahre gedeckt werden kann.
 1
 
+31
+
+151.2
 Ein verbleibender Aufwandüberschuss im Gesamtergebnis verändert den Bilanzüberschuss oder -fehlbetrag.
 2
 
@@ -1952,14 +2002,14 @@ Das Finanzvermögen besteht aus den Vermögenswerten, die nicht unmittelbar
 der Erfüllung öffentlicher Aufgaben dienen.
 1
 
-31
-
-151.2
 Art. 110h* 2. Bilanzierung und Bewertung
 Ein Vermögenswert im Finanzvermögen wird bilanziert, wenn er einen künftigen wirtschaftlichen Nutzen erbringt und sein Wert verlässlich ermittelt werden
 kann.
 1
 
+32
+
+151.2
 Das Finanzvermögen wird zum Verkehrswert bewertet. Anlagen im Finanzvermögen werden bei erstmaliger Bilanzierung zu Anschaffungs- oder Herstellkosten
 bewertet. Entsteht kein Aufwand, ist der Verkehrswert zum Zeitpunkt des Zugangs massgebend.
 2
@@ -2010,21 +2060,15 @@ wesentlichem Gestaltungsspielraum;
 b) die Fonds mit wesentlichem Gestaltungsspielraum;
 c) die Reserve Werterhalt Finanzvermögen;
 d) die zusätzlichen Abschreibungen;
+e) die Vorfinanzierungen;
+f) die Ausgleichsreserve;
+g) weitere gesetzlich vorgesehene Reserven;
+h) den Bilanzüberschuss oder -fehlbetrag.
 2
 
-32
+33
 
 151.2
-e)
-f)
-g)
-h)
-
-die Vorfinanzierungen;
-die Ausgleichsreserve;
-weitere gesetzlich vorgesehene Reserven;
-den Bilanzüberschuss oder -fehlbetrag.
-
 Art. 110l*
 
 2. Spezialfinanzierungen
@@ -2076,14 +2120,14 @@ eines bestehenden Investitionsobjekts. Sie entsteht durch die Bindung öffentlic
 Mittel an eine bestimmte, bereits getätigte Investitionsausgabe.
 1
 
-33
-
-151.2
 Art. 110p* 6. Vorfinanzierungen
 Die Vorfinanzierung dient der Minderung des Abschreibungsaufwands eines zukünftigen Investitionsobjekts. Sie entsteht durch die Bindung öffentlicher Mittel
 an eine bestimmte künftige Investitionsausgabe.
 1
 
+34
+
+151.2
 Art. 110q* 7. Ausgleichsreserve
 Die Ausgleichsreserve dient dem kurz- bis mittelfristigen Ausgleich der Erfolgsrechnung.
 1
@@ -2128,9 +2172,6 @@ Art. 112*
 
 …
 
-34
-
-151.2
 1ter. Budgetierung*
 Art. 113
 1
@@ -2145,6 +2186,9 @@ Das Budget setzt sich zusammen aus dem Budget des allgemeinen Haushalts
 und den Budgets der unselbständigen öffentlich-rechtlichen Unternehmen.*
 1bis
 
+35
+
+151.2
 Das Budget führt den zu erwartenden Aufwand und Ertrag sowie die zu erwartenden Ausgaben und Einnahmen auf. Erhebliche Abweichungen gegenüber
 dem Budget des vorangehenden Rechnungsjahres werden begründet.*
 2
@@ -2202,9 +2246,6 @@ Kredite werden durch Budget oder durch besondere Beschlüsse der Bürgerschaft
 oder des Gemeindeparlamentes gewährt.*
 1
 
-35
-
-151.2
 Ein besonderer Beschluss ist für eine Ausgabe von grosser finanzieller Tragweite
 erforderlich.
 2
@@ -2213,6 +2254,9 @@ Die Gemeindeordnung kann den Rat ermächtigen, unvorhersehbare Ausgaben
 bis zu einer bestimmten Höhe zu beschliessen.
 3
 
+36
+
+151.2
 Art. 118
 
 Dringliche und gebundene Ausgaben
@@ -2255,7 +2299,7 @@ Der Gemeinderat kann die Angemessenheit der Ausgaben vom zuständigen Departemen
 1
 
 Der Gemeinderat oder der Schulrat kann den Entscheid des zuständigen Departementes an die Regierung weiterziehen. Frist und Form richten sich nach den
-Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196517
+Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196520
 über die Erhebung von Rekursen.
 2
 
@@ -2263,13 +2307,6 @@ Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196517
 
 Die Regierung entscheidet endgültig.
 
-17
-
-36
-
-sGS 951.1.
-
-151.2
 2. Finanzielle Führungsinstrumente
 Art. 122
 
@@ -2281,6 +2318,13 @@ Der Rat erstellt jährlich einen Finanzplan, der wenigstens die Planung für die
 dem Budget folgenden Rechnungsjahre umfasst.*
 1
 
+20
+
+sGS 951.1.
+
+37
+
+151.2
 Er enthält insbesondere:
 a) Überblick über die Entwicklung von Aufwand und Ertrag;
 b) Zusammenstellung der Investitionsvorhaben;
@@ -2320,20 +2364,23 @@ Art. 123b* Form und Inhalt der Veröffentlichung
 Der Rat veröffentlicht die Besoldung der von der Bürgerschaft gewählten Behördemitglieder nach Ablauf des Rechnungsjahrs im Geschäftsbericht, soweit die Bürgerschaft nicht auf andere geeignete Weise informiert wird.
 1
 
-37
-
-151.2
 Je Behördemitglied werden wenigstens veröffentlicht:
 a) Name;
 b) Funktion in der Behörde;
 c) Pensum in Prozent bei Personen, die für die Behördentätigkeit einen Monatslohn beziehen;
 d) Bruttolohn für die Behördentätigkeit;
 e) Spesenvergütungen für die Behördentätigkeit;
-f) Entschädigungen über Fr. 500.–, die ein Behördemitglied für seine Tätigkeit
+2
+
+38
+
+151.2
+f)
+
+Entschädigungen über Fr. 500.–, die ein Behördemitglied für seine Tätigkeit
 in Organen juristischer Personen des öffentlichen oder privaten Rechts erhält,
 in die es von der Gemeinde direkt oder indirekt abgeordnet wurde, sofern die
 Entschädigung dem Behördemitglied und nicht der Gemeinde zufliesst.
-2
 
 3. Wirkungsorientierte Verwaltungsführung
 Art. 124
@@ -2374,7 +2421,7 @@ a) den Kontenrahmen;
 b) die Berechnung der Finanzkennzahlen.
 2
 
-38
+39
 
 151.2
 
@@ -2431,7 +2478,7 @@ Die Gemeindeordnung bestimmt die Zuständigkeiten von Rat, Parlament und
 Bürgerschaft.
 2
 
-39
+40
 
 151.2
 Art. 128
@@ -2499,7 +2546,7 @@ angewendet.
 
 Für Verbindlichkeiten gegenüber Dritten haftet die Gemeinde subsidiär.
 
-40
+41
 
 151.2
 Art. 133
@@ -2549,30 +2596,29 @@ herabgesetzt.
 
 Art. 136
 
-Vereinbarungen
-a) Grundsatz
+Vereinbarungen*
 
-Die Gemeinde kann durch Vereinbarung:
+Die Gemeinde kann in ihrem Zuständigkeitsbereich Vereinbarungen mit anderen Gemeinwesen abschliessen. Insbesondere kann sie:*
 a) Verwaltungspersonal und Einrichtungen einer anderen Gemeinde zur Verfügung stellen;
 b) gemeinsame Kommissionen und Verwaltungspersonal einsetzen oder
 gemeinsame Einrichtungen schaffen;
 c) Gemeindeverbände und Zweckverbände gründen.
 1
 
-41
+42
 
 151.2
-Art. 137
-
-b) Vereinbarung mit ausserkantonalen Gemeinwesen
-
-Allgemein verbindliche Vereinbarungen mit ausserkantonalen Gemeinwesen
-sind nur gemäss besonderer gesetzlicher Vorschrift oder aufgrund einer interkantonalen Vereinbarung zulässig.
-1
-
-Ein Gemeindeverband oder Zweckverband mit ausserkantonalen Gemeinwesen
-darf nur gegründet werden, wenn eine interkantonale Vereinbarung über das anwendbare Recht, die Aufsicht und den Rechtsschutz abgeschlossen wurde.
+Vereinbarungen mit ausserkantonalen Gemeinwesen, die über den alleinigen Zuständigkeitsbereich der Gemeinde hinausgehen, bedürfen einer interkantonalen
+Vereinbarung oder, soweit ausreichend, einer besonderen gesetzlichen Vorschrift.*
 2
+
+Vereinbarungen mit ausländischen Gemeinwesen, die über den alleinigen Zuständigkeitsbereich der Gemeinde hinausgehen, bedürfen eines Staatsvertrags
+oder, soweit ausreichend, einer besonderen gesetzlichen Vorschrift.*
+3
+
+Art. 137*
+
+…
 
 Art. 138
 
@@ -2619,15 +2665,21 @@ Vereinbarung
 Die Vereinbarung bestimmt wenigstens:
 a) Name, Mitglieder, Zweck und Sitz;
 b) Bezeichnung, Zusammensetzung und Einberufung der Verbandsorgane;
-c) die Zuständigkeit des Verbandes und seiner Organe;
 1
 
-42
+43
 
 151.2
-d) Finanzierungsgrundsätze;
-e) Voraussetzungen und Verfahren für Beitritt und Austritt;
-f) das Auflösungsverfahren.
+c)
+d)
+e)
+f)
+
+die Zuständigkeit des Verbandes und seiner Organe;
+Finanzierungsgrundsätze;
+Voraussetzungen und Verfahren für Beitritt und Austritt;
+das Auflösungsverfahren.
+
 Art. 142
 
 Organe
@@ -2682,7 +2734,7 @@ Jahresrechnung und Budget werden so rechtzeitig erstellt, dass die Verbandsgemei
 des folgenden Jahres aufnehmen können.*
 3
 
-43
+44
 
 151.2
 Art. 146
@@ -2751,7 +2803,7 @@ Der Gemeindeverband organisiert sich durch die Verbandsvereinbarung als
 Gemeindeverband mit Bürgerversammlung oder als Gemeindeverband mit Parlament.
 1
 
-44
+45
 
 151.2
 Art. 152
@@ -2816,7 +2868,7 @@ Der Staatsaufsicht unterliegen die Beschlüsse der Bürgerschaft und die Tätigk
 der Behörden.
 3
 
-45
+46
 
 151.2
 Die Staatsaufsicht beschränkt sich im Bereich der Gemeindeautonomie auf die
@@ -2876,7 +2928,7 @@ f) eine Ersatzverwaltung einsetzen, wenn:
 4. die Gemeinde durch ihr Finanzverhalten die Zahlungsfähigkeit gefährdet.
 2
 
-46
+47
 
 151.2
 Art. 160*
@@ -2934,7 +2986,7 @@ b) wegen Verfahrensmängeln
 Vorbereitung und Durchführung von Abstimmungen können von Stimmberechtigten wegen Verfahrensmängeln angefochten werden.
 1
 
-47
+48
 
 151.2
 Verfahrensmängel in der Bürgerversammlung gelten als Beschwerdegründe nur,
@@ -2952,17 +3004,17 @@ Art. 165
 
 c) ergänzende Vorschriften
 
-Soweit dieser Erlass nichts anderes bestimmt, richtet sich die Abstimmungsbeschwerde sachgemäss nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196518 über die Erhebung von Rekursen.
+Soweit dieser Erlass nichts anderes bestimmt, richtet sich die Abstimmungsbeschwerde sachgemäss nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196521 über die Erhebung von Rekursen.
 1
 
 X. Schlussbestimmungen
 Art. 166
 
-19
+22
 
 Art. 167
 
-20
+23
 
 Art. 168*
 
@@ -2998,15 +3050,15 @@ a) Neubewertung Finanzvermögen
 Mit Vollzugsbeginn dieses Erlasses erfolgt eine Neubewertung des Finanzvermögens.
 1
 
-18
-19
-20
-
-48
+21
+22
+23
 
 sGS 951.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+49
 
 151.2
 Die Differenz aus der Neubewertung des Finanzvermögens wird der Neubewertungsreserve Finanzvermögen im Eigenkapital zugewiesen. Die Neubewertungsreserve Finanzvermögen wird im Rechnungsjahr des Vollzugsbeginns dieses Erlasses
@@ -3052,7 +3104,7 @@ Schulgemeinden sprechen die Bilanzanpassungen mit den betroffenen politischen Ge
 der Bilanzanpassungen der Schulgemeinden vom zuständigen Departement überprüfen lassen. Das zuständige Departement entscheidet endgültig.
 1
 
-49
+50
 
 151.2
 Art. 176*
@@ -3110,7 +3162,7 @@ wird das Finanzausgleichsgesetz vom 23. September 2007 in der Fassung vor
 Vollzugsbeginn dieses Nachtrags angewendet.
 3
 
-50
+51
 
 151.2
 
@@ -3147,12 +3199,14 @@ Art. 49, Abs. 2
 Art. 49, Abs. 3
 Art. 51, Abs. 1, a)
 Art. 51, Abs. 1, b)
+Art. 52, Abs. 3
+Art. 52, Abs. 4
+Art. 54, Abs. 1bis
 Art. 54, Abs. 2
 Art. 55, Abs. 2, a)
 Art. 56, Abs. 1
-Art. 56a
-Art. 58, Abs. 2
-Art. 61, Abs. 1, c)
+
+52
 
 Änderungstyp
 Grunderlass
@@ -3186,10 +3240,10 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 
@@ -3290,39 +3344,41 @@ Vollzugsbeginn
 2018-099
 2019-001
 2019-001
+2025-029
+2025-029
+2025-030
 2018-099
 2018-099
-2018-099
-2018-099
-2019-001
 2018-099
 
 28.06.2016
 28.06.2016
 05.12.2018
 05.12.2018
+29.07.2025
+29.07.2025
+29.07.2025
 28.06.2016
 28.06.2016
-28.06.2016
-28.06.2016
-05.12.2018
 28.06.2016
 
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
+01.10.2025
+01.10.2025
+01.10.2025
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-
-51
 
 151.2
 Bestimmung
+Art. 56a
+Art. 58, Abs. 2
+Art. 61, Abs. 1, c)
+Art. 62, Abs. 1
 Art. 64, Abs. 2bis
 Art. 64, Abs. 2ter
 Art. 66, Abs. 1, e)
@@ -3346,26 +3402,25 @@ Art. 81, Abs. 1
 Art. 81, Abs. 1, a)
 Art. 81, Abs. 1, b)
 Art. 81, Abs. 2
+Art. 82a
 Art. 86
 Art. 86, Abs. 1
 Art. 86, Abs. 2
 Art. 86, Abs. 3
 Art. 86, Abs. 4
-Art. 95
-Art. 99, Abs. 1
-Art. 104, Abs. 2
-Art. 104, Abs. 3
-Art. 105
-Gliederungstitel 6.1.
-Art. 106
-Art. 106, Abs. 3
-Art. 106a
-Art. 106b
-
-52
+Art. 94, Abs. 1
+Art. 94, Abs. 1, a)
+Art. 94, Abs. 1, b)
+Art. 94, Abs. 2
+Art. 94, Abs. 3
+Art. 94, Abs. 3, 1.
 
 Änderungstyp
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -3388,6 +3443,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 Artikeltitel geändert
 geändert
 aufgehoben
@@ -3395,16 +3451,16 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-geändert
 aufgehoben
 aufgehoben
 geändert
-Artikeltitel geändert
 aufgehoben
-eingefügt
-eingefügt
 
 nGS-Fundstelle
+2018-099
+2019-001
+2018-099
+2025-030
 2019-001
 2019-001
 2018-099
@@ -3414,6 +3470,10 @@ nGS-Fundstelle
 2018-099
 
 Erlassdatum
+28.06.2016
+05.12.2018
+28.06.2016
+29.07.2025
 05.12.2018
 05.12.2018
 28.06.2016
@@ -3426,127 +3486,133 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
-keine Angabe
-01.01.2019
-01.06.2023
-01.01.2019
-
-2018-099
-2018-099
-2019-001
-2023-009
-
-28.06.2016
-28.06.2016
-05.12.2018
-15.11.2022
-
-01.01.2019
-01.01.2019
-01.01.2019
-01.06.2023
-
-2023-009
-2023-009
-2023-009
-
-15.11.2022
-15.11.2022
-15.11.2022
-
-01.06.2023
-01.06.2023
-01.06.2023
-
-2023-009
-2023-009
-2019-001
-
-15.11.2022
-15.11.2022
-05.12.2018
-
-01.06.2023
-01.06.2023
-01.01.2019
-
-2023-009
-
-15.11.2022
-
-01.06.2023
-
-2019-001
-2023-009
-2019-001
-2019-001
-2023-009
-2019-001
-
-05.12.2018
-15.11.2022
-05.12.2018
-05.12.2018
-15.11.2022
-05.12.2018
-
-01.01.2019
-01.06.2023
-01.01.2019
-01.01.2019
-01.06.2023
-01.01.2019
-
-2019-001
-2019-001
-2019-001
-2019-001
-47–31
-2015-003
-2015-003
-2015-003
-46–68
-2018-099
-2018-099
-
-05.12.2018
-05.12.2018
-05.12.2018
-05.12.2018
-25.01.2011
-18.11.2014
-18.11.2014
-18.11.2014
-19.04.2011
-28.06.2016
-28.06.2016
-
-01.01.2019
+01.10.2025
 01.01.2019
 01.01.2019
 01.01.2019
 keine Angabe
-18.11.2014
-18.11.2014
-18.11.2014
-keine Angabe
 01.01.2019
+01.06.2023
 01.01.2019
 
 2018-099
 2018-099
-2018-099
+2019-001
+2023-009
 
 28.06.2016
 28.06.2016
-28.06.2016
+05.12.2018
+15.11.2022
 
 01.01.2019
 01.01.2019
 01.01.2019
+01.06.2023
+
+2023-009
+2023-009
+2023-009
+
+15.11.2022
+15.11.2022
+15.11.2022
+
+01.06.2023
+01.06.2023
+01.06.2023
+
+2023-009
+2023-009
+2019-001
+
+15.11.2022
+15.11.2022
+05.12.2018
+
+01.06.2023
+01.06.2023
+01.01.2019
+
+2023-009
+
+15.11.2022
+
+01.06.2023
+
+2019-001
+2023-009
+2019-001
+2019-001
+2023-009
+2025-031
+2019-001
+
+05.12.2018
+15.11.2022
+05.12.2018
+05.12.2018
+15.11.2022
+29.07.2025
+05.12.2018
+
+01.01.2019
+01.06.2023
+01.01.2019
+01.01.2019
+01.06.2023
+01.10.2025
+01.01.2019
+
+2019-001
+2019-001
+2019-001
+2019-001
+2025-032
+2025-032
+2025-032
+2025-032
+2025-032
+2025-032
+
+05.12.2018
+05.12.2018
+05.12.2018
+05.12.2018
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+
+53
 
 151.2
 Bestimmung
+Art. 94, Abs. 3, 2.
+Art. 94, Abs. 4
+Art. 95
+Art. 99, Abs. 1
+Art. 104, Abs. 2
+Art. 104, Abs. 3
+Art. 105
+Gliederungstitel 6.1.
+Art. 106
+Art. 106, Abs. 3
+Art. 106a
+Art. 106b
 Gliederungstitel 6.1bis.
 Art. 107
 Art. 107, Abs. 1
@@ -3577,6 +3643,193 @@ Art. 110p
 Art. 110q
 Art. 110r
 Art. 110s
+
+54
+
+Änderungstyp
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Artikeltitel geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2025-032
+2025-032
+47–31
+2015-003
+2015-003
+2015-003
+46–68
+2018-099
+2018-099
+
+Erlassdatum
+29.07.2025
+29.07.2025
+25.01.2011
+18.11.2014
+18.11.2014
+18.11.2014
+19.04.2011
+28.06.2016
+28.06.2016
+
+Vollzugsbeginn
+01.10.2025
+01.10.2025
+keine Angabe
+18.11.2014
+18.11.2014
+18.11.2014
+keine Angabe
+01.01.2019
+01.01.2019
+
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+151.2
+Bestimmung
 Art. 111
 Art. 112
 Art. 112
@@ -3589,191 +3842,6 @@ Art. 113, Abs. 3
 Art. 114, Abs. 1
 Art. 114, Abs. 2
 Art. 115, Abs. 1
-
-Änderungstyp
-eingefügt
-Artikeltitel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-2018-099
-2018-099
-
-Erlassdatum Vollzugsbeginn
-28.06.2016
-01.01.2019
-28.06.2016
-01.01.2019
-
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-48-75
-2018-099
-2018-099
-2018-099
-
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-29.01.2013
-28.06.2016
-28.06.2016
-28.06.2016
-
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2013
-01.01.2019
-01.01.2019
-01.01.2019
-
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-
-53
-
-151.2
-Bestimmung
 Art. 115, Abs. 2
 Art. 115, Abs. 3
 Gliederungstitel 1quater
@@ -3790,6 +3858,11 @@ Art. 124a
 Art. 128, Abs. 2
 Art. 130, Abs. 1
 Art. 131, Abs. 3
+Art. 136
+Art. 136, Abs. 1
+Art. 136, Abs. 2
+Art. 136, Abs. 3
+Art. 137
 Art. 144, Abs. 3
 Art. 145, Abs. 3
 Art. 159, Abs. 2, d)
@@ -3799,17 +3872,20 @@ Art. 168
 Art. 169
 Art. 170
 Art. 171
-Art. 173
-Art. 174
-Art. 175
-Art. 176
-Art. 177
-Art. 178
-Art. 179
-Anhang 1
-Anhang 1
 
 Änderungstyp
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -3826,6 +3902,11 @@ eingefügt
 aufgehoben
 geändert
 geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -3835,87 +3916,85 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Name und Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 2018-099
+48-75
 2018-099
 2018-099
 2018-099
-2014-037
-2018-099
-2018-099
-2018-099
-2018-099
-2021-018
-2021-018
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-45–81
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2014-037
 
 Erlassdatum
 28.06.2016
+29.01.2013
 28.06.2016
 28.06.2016
 28.06.2016
-28.01.2014
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-02.02.2021
-02.02.2021
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-03.08.2010
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.01.2014
 
 Vollzugsbeginn
+01.01.2019
+01.01.2013
+01.01.2019
+01.01.2019
+01.01.2019
+
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2014-037
+2018-099
+2018-099
+2018-099
+2018-099
+2021-018
+2021-018
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2025-033
+
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.01.2014
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+02.02.2021
+02.02.2021
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+29.07.2025
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3932,6 +4011,40 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
+01.10.2025
+
+2025-033
+2025-033
+2025-033
+2025-033
+2018-099
+2018-099
+2018-099
+2018-099
+45–81
+2018-099
+2018-099
+2018-099
+2018-099
+
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+03.08.2010
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3941,6 +4054,54 @@ keine Angabe
 01.01.2019
 01.01.2019
 01.01.2019
+
+55
+
+151.2
+Bestimmung
+Art. 173
+Art. 174
+Art. 175
+Art. 176
+Art. 177
+Art. 178
+Art. 179
+Anhang 1
+
+Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Name und Inhalt geändert
+Inhalt geändert
+
+Anhang 1
+
+nGS-Fundstelle
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2014-037
+
+Erlassdatum
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.01.2014
+
+Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3962,35 +4123,6 @@ Erlassdatum
 03.08.2010
 25.01.2011
 25.01.2011
-
-54
-
-Vollzugsbeginn
-01.01.2010
-keine Angabe
-01.01.2011
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 163
-Art. 28
-Art. 95
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-44-102
-45–81
-47–31
-47–31
-
-151.2
-Erlassdatum
 19.04.2011
 24.04.2012
 29.01.2013
@@ -3998,6 +4130,10 @@ Erlassdatum
 28.01.2014
 
 Vollzugsbeginn
+01.01.2010
+keine Angabe
+01.01.2011
+keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
@@ -4005,6 +4141,10 @@ keine Angabe
 01.01.2014
 
 Bestimmung
+Erlass
+Art. 163
+Art. 28
+Art. 95
 Art. 105
 Art. 69
 Art. 112
@@ -4069,26 +4209,93 @@ Art. 44a
 Art. 49
 
 28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
 
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 01.01.2019
 
 Art. 49, Abs. 2
+
+56
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Name und Inhalt geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+aufgehoben
+
+nGS-Fundstelle
+44-102
+45–81
+47–31
+47–31
+46–68
+47–149
+48-75
+2014-037
+2014-037
+2015-003
+2015-003
+2015-003
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+
+151.2
+Erlassdatum
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+
+Vollzugsbeginn
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Bestimmung
 Art. 49, Abs. 3
 Art. 54, Abs. 2
 Art. 55, Abs. 2, a)
@@ -4117,7 +4324,9 @@ Art. 106
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
 
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4127,104 +4336,8 @@ Art. 106, Abs. 3
 Art. 106a
 Art. 106b
 Gliederungstitel 6.1bis.
-
-Änderungstyp
-aufgehoben
-geändert
-geändert
-geändert
-Name und Inhalt geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-46–68
-47–149
-48-75
-2014-037
-2014-037
-2015-003
-2015-003
-2015-003
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-
-55
-
-151.2
-Erlassdatum Vollzugsbeginn Bestimmung
-28.06.2016
-01.01.2019
 Art. 107
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
+
 28.06.2016
 28.06.2016
 28.06.2016
@@ -4250,14 +4363,6 @@ Art. 107
 28.06.2016
 28.06.2016
 
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4307,6 +4412,117 @@ Art. 110l
 Art. 110m
 Art. 110n
 Art. 110o
+
+Änderungstyp
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+2018-099
+
+57
+
+151.2
+Erlassdatum
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+
+Vollzugsbeginn
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Bestimmung
 Art. 110p
 Art. 110q
 Art. 110r
@@ -4325,6 +4541,32 @@ Art. 113
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
 
 01.01.2019
 01.01.2019
@@ -4335,6 +4577,32 @@ Art. 113
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2017
+01.09.2017
 
 Art. 113, Abs. 1
 Art. 113, Abs. 1bis
@@ -4345,35 +4613,36 @@ Art. 114, Abs. 2
 Art. 115, Abs. 1
 Art. 115, Abs. 2
 Art. 115, Abs. 3
+Gliederungstitel 1quater
+Art. 117, Abs. 1
+Art. 120, Abs. 2
+Art. 122, Abs. 1
+Art. 122, Abs. 3
+Art. 123a
+Gliederungstitel 6.3ter.
+Art. 124a
+Art. 128, Abs. 2
+Art. 130, Abs. 1
+Art. 131, Abs. 3
+Art. 144, Abs. 3
+Art. 145, Abs. 3
+Art. 159, Abs. 2, d)
+Art. 160
+Art. 168
+Art. 169
+Art. 170
+Art. 171
+Art. 173
+Art. 174
+Art. 175
+Art. 176
+Art. 177
+Art. 178
+Art. 179
 
-56
+58
 
 Änderungstyp
-Artikeltitel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4391,8 +4660,35 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
+2018-099
 2018-099
 2018-099
 2018-099
@@ -4438,32 +4734,6 @@ nGS-Fundstelle
 
 151.2
 Erlassdatum
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
 14.08.2018
 14.08.2018
 14.08.2018
@@ -4473,32 +4743,6 @@ Erlassdatum
 
 Vollzugsbeginn
 01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2017
-01.09.2017
-01.01.2019
 01.06.2019
 01.06.2019
 01.01.2019
@@ -4506,32 +4750,6 @@ Vollzugsbeginn
 01.01.2019
 
 Bestimmung
-Gliederungstitel 1quater
-Art. 117, Abs. 1
-Art. 120, Abs. 2
-Art. 122, Abs. 1
-Art. 122, Abs. 3
-Art. 123a
-Gliederungstitel 6.3ter.
-Art. 124a
-Art. 128, Abs. 2
-Art. 130, Abs. 1
-Art. 131, Abs. 3
-Art. 144, Abs. 3
-Art. 145, Abs. 3
-Art. 159, Abs. 2, d)
-Art. 160
-Art. 168
-Art. 169
-Art. 170
-Art. 171
-Art. 173
-Art. 174
-Art. 175
-Art. 176
-Art. 177
-Art. 178
-Art. 179
 Art. 1, Abs. 3
 Art. 5, Abs. 1
 Art. 5, Abs. 2
@@ -4550,7 +4768,11 @@ Art. 22
 05.12.2018
 05.12.2018
 05.12.2018
+05.12.2018
+05.12.2018
 
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4574,107 +4796,9 @@ Art. 58, Abs. 2
 Art. 64, Abs. 2bis
 Art. 64, Abs. 2ter
 Art. 70
-
-Änderungstyp
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-Artikeltitel geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-
-nGS-Fundstelle
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-099
-2018-062
-2019-028
-2019-028
-2019-001
-2019-001
-2019-001
-2019-001
-2019-001
-2019-001
-2019-001
-2019-001
-2019-001
-2019-001
-2019-001
-2019-001
-2019-001
-2019-001
-
-57
-
-151.2
-Erlassdatum Vollzugsbeginn Bestimmung
-05.12.2018
-01.01.2019
 Art. 74a
-05.12.2018
-01.01.2019
 Art. 81
+
 05.12.2018
 05.12.2018
 05.12.2018
@@ -4745,17 +4869,29 @@ Art. 78a
 Art. 81
 
 15.11.2022
-15.11.2022
 
-01.06.2023
 01.06.2023
 
 Art. 81, Abs. 1
-Art. 81, Abs. 2
-
-58
 
 Änderungstyp
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+Artikeltitel geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
 eingefügt
 Artikeltitel geändert
 geändert
@@ -4778,9 +4914,25 @@ aufgehoben
 eingefügt
 Artikeltitel geändert
 geändert
-geändert
 
 nGS-Fundstelle
+2018-062
+2019-028
+2019-028
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
 2019-001
 2019-001
 2019-001
@@ -4803,7 +4955,119 @@ nGS-Fundstelle
 2023-009
 2023-009
 2023-009
+
+59
+
+151.2
+Erlassdatum
+15.11.2022
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+
+Vollzugsbeginn
+01.06.2023
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+
+Bestimmung
+Art. 81, Abs. 2
+Art. 52, Abs. 3
+Art. 52, Abs. 4
+Art. 54, Abs. 1bis
+Art. 62, Abs. 1
+Art. 82a
+Art. 94, Abs. 1
+Art. 94, Abs. 1, a)
+Art. 94, Abs. 1, b)
+Art. 94, Abs. 2
+Art. 94, Abs. 3
+Art. 94, Abs. 3, 1.
+Art. 94, Abs. 3, 2.
+Art. 94, Abs. 4
+Art. 136
+
+29.07.2025
+29.07.2025
+29.07.2025
+29.07.2025
+
+01.10.2025
+01.10.2025
+01.10.2025
+01.10.2025
+
+Art. 136, Abs. 1
+Art. 136, Abs. 2
+Art. 136, Abs. 3
+Art. 137
+
+60
+
+Änderungstyp
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+
+nGS-Fundstelle
 2023-009
+2025-029
+2025-029
+2025-030
+2025-030
+2025-031
+2025-032
+2025-032
+2025-032
+2025-032
+2025-032
+2025-032
+2025-032
+2025-032
+2025-033
+2025-033
+2025-033
+2025-033
+2025-033
 
 151.2
 Anhang1
