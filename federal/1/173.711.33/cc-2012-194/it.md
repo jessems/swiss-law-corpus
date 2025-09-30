@@ -4,8 +4,8 @@ sr: "173.711.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/194"
 title: "Regolamento del Tribunale penale federale del 24 gennaio 2012 sui principi dell'informazione"
 lang: "it"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20161201/it/xml/fedlex-data-admin-ch-eli-cc-2012-194-20161201-it-xml-5.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20251001/it/xml/fedlex-data-admin-ch-eli-cc-2012-194-20251001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Regolamento<br>del Tribunale penale federale<br>sui principi dell’informazione
 
-del 24 gennaio 2012 (Stato 1° dicembre 2016)
+del 24 gennaio 2012 (Stato 1° ottobre 2025)
 
 Il Tribunale penale federale (TPF),
 
@@ -109,7 +109,7 @@ Le seguenti disposizioni sono applicabili ai giornalisti accreditati presso il T
 
 ###### Art. 12 Accreditamento
 
-<sup>1</sup> I giornalisti che intendono riferire sull’attività giudiziaria del Tribunale per media pubblicati o con sede in Svizzera e che s’impegnano a rispettare le disposizioni dell’articolo 9 sono accreditati, su domanda, dal segretariato generale. I giornalisti possono inoltre essere accreditati per singoli processi.
+<sup>1</sup> I giornalisti che intendono riferire sull’attività giudiziaria del Tribunale e che s’impegnano a rispettare le disposizioni dell’articolo 9 sono accreditati, su domanda, dal segretariato generale. I giornalisti possono inoltre essere accreditati per singoli processi.[^9]
 
 <sup>2</sup> Sono considerati giornalisti le persone che adempiono le condizioni per l’iscrizione nel registro professionale.
 
@@ -123,7 +123,7 @@ Le seguenti disposizioni sono applicabili ai giornalisti accreditati presso il T
 
 ###### Art. 14 Durata e revoca dell’accreditamento
 
-<sup>1</sup> L’accreditamento è personale e non trasferibile. Esso ha validità quadriennale o, se concesso durante il quadriennio, fino alla fine di tale periodo. Una domanda di rinnovo deve essere presentata tempestivamente, prima dello scadere del periodo di accreditamento.
+<sup>1</sup> L’accreditamento è personale e non trasferibile. Esso ha validità quadriennale o, se concesso durante il quadriennio, fino alla fine di tale periodo. Una domanda di rinnovo deve essere presentata tempestivamente, prima dello scadere del periodo di accreditamento; gli articoli 12 e 13 si applicano per analogia.[^10]
 
 <sup>2</sup> Chi non riferisce più sull’attività del Tribunale deve prontamente comunicarlo al segretariato generale.
 
@@ -135,15 +135,16 @@ Le seguenti disposizioni sono applicabili ai giornalisti accreditati presso il T
 
 I giornalisti accreditati ricevono dal Tribunale le seguenti prestazioni:
 
-- a.[^9] la consegna, previa domanda, di una copia dell’atto d’accusa; tale atto è consegnato di norma 14 giorni prima dell’inizio delle udienze;
-- b. la prenotazione, su domanda, di un posto nell’aula delle udienze nella misura in cui i locali lo permettono;
+- a.[^11] la consegna, previa domanda, di una copia dell’atto d’accusa; tale atto è consegnato di norma 14 giorni prima dell’inizio delle udienze;
+- b.[^12] ...
 - c. l’accesso alla sala stampa, sempreché disponibile nel luogo in cui si tengono le udienze;
-- d. la possibilità di effettuare copie dei documenti durante le udienze pubbliche;
-- e. la consegna dei dispositivi non anonimizzati delle decisioni pronunciate durante le udienze pubbliche;
+- d.[^13] ...
+- e.[^14] la consegna di una copia non anonimizzata dei dispositivi delle sentenze della Corte penale e della Corte d’appello, indipendentemente dal fatto che siano notificate oralmente o per iscritto;
 - f. la consegna delle decisioni destinate alla pubblicazione;
 - g. la consegna del rapporto di gestione;
 - h. su domanda, altre eventuali informazioni concernenti lo stato del procedimento;
-- i. l’invio dei comunicati stampa.
+- i. l’invio dei comunicati stampa;
+- j.[^15] la consegna, previa domanda, di una copia non anonimizzata delle sentenze della Corte penale e della Corte d’appello; tale documento può essere ottenuto nei 30 giorni dopo la loro notificazione e la scadenza del periodo di attesa.
 
 <sup>2</sup> L’invio delle decisioni ai sensi del capoverso 1 lettera f avviene prima della loro pubblicazione nella banca dati elettronica; se necessario è fissato un periodo di attesa (embargo).
 
@@ -173,7 +174,7 @@ Le decisioni del segretariato generale concernenti l’accreditamento e i provve
 
 ###### Art. 19 Abrogazione del diritto previgente
 
-Il regolamento del 29 agosto 2006[^10] sui principi in materia d’informazione e sull’accreditamento dei cronisti giudiziari presso il Tribunale penale federale è abrogato.
+Il regolamento del 29 agosto 2006[^16] sui principi in materia d’informazione e sull’accreditamento dei cronisti giudiziari presso il Tribunale penale federale è abrogato.
 
 ###### Art. 20 Entrata in vigore
 
@@ -181,11 +182,17 @@ Il presente regolamento entra in vigore il 1° luglio 2012.
 
 [^1]: RS 173.71
 [^2]: RS 312.0
-[^3]: Nuovo testo giusta il n. I del R del TPF del 27 set. 2016, in vigore dal 1° dic. 2016 (RU 2016 3923).
+[^3]: Nuovo testo giusta la cifra I dell’O del TPF del 27 set. 2016, in vigore dal 1° dic. 2016 (RU 2016 3923).
 [^4]: RS 152.3
 [^5]: RS 173.713.161
 [^6]: RS 152.12
 [^7]: RS 312.0
 [^8]: RS 312.0
-[^9]: Nuovo testo giusta il n. I del R del TPF del 15 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5563).
-[^10]: [RU 2006 4473]
+[^9]: Nuovo testo giusta la cifra I dell’O del TPF del 29 lug. 2025, in vigore dal 1° ott. 2025 (RU 2025 498).
+[^10]: Nuovo testo giusta la cifra I dell’O del TPF del 29 lug. 2025, in vigore dal 1° ott. 2025 (RU 2025 498).
+[^11]: Nuovo testo giusta la cifra I dell’O del TPF del 15 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5563).
+[^12]: Abrogata dalla cifra la cifra I dell’O del 29 lug. 2025, con effetto dal 1° ott. 2025 (RU 2025 498).
+[^13]: Abrogata dalla cifra la cifra I dell’O del 29 lug. 2025, con effetto dal 1° ott. 2025 (RU 2025 498).
+[^14]: Nuovo testo giusta la cifra I dell’O del TPF del 29 lug. 2025, in vigore dal 1° ott. 2025 (RU 2025 498).
+[^15]: Introdotta dalla cifra I dell’O del TPF del 29 lug. 2025, in vigore dal 1° ott. 2025 (RU 2025 498).
+[^16]: [RU 2006 4473]
