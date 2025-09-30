@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "621"
 title: "Loi sur les subventions"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224728/fr"
+version: "2025-10-01"
+source: "https://www.lexfind.ch/tolv/255825/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9613"
 format: "pdf"
 ---
@@ -119,8 +119,8 @@ conformément à la loi concernant la péréquation financière 3).
 
 621
 
-Conditions
-et charges
+Conditions et
+charges
 
 Art. 13 Toute subvention peut faire l’objet de conditions et de charges
 particulières.
@@ -178,7 +178,9 @@ projet ou à un programme.
 a) qu’elle respecte les principes de la présente loi;
 b) que le requérant adresse une demande écrite complète à l’autorité
 compétente et offre la garantie d’accomplir les tâches en question, aux
-conditions et charges éventuelles qui lui sont liées.
+conditions et charges éventuelles qui lui sont liées;
+c)9) le respect de l'égalité salariale entre femmes et hommes pour les
+requérants qui emploient du personnel.
 
 2 Elle privilégie en outre les subventions globales portant sur plusieurs années
 
@@ -225,6 +227,17 @@ Pour les subventions d’exploitation, l’organigramme et la description des
 conditions salariales doivent en outre accompagner la demande. Dans les cas
 de moindre importance, l'autorité peut renoncer à requérir tout ou partie de
 ces documents.
+3 Lorsque le requérant emploie du personnel, la demande de subvention doit
+
+également être accompagnée :
+a) d'une déclaration confirmant le respect de l'égalité salariale entre femmes
+et hommes;
+b) si le requérant emploie au moins 20 travailleurs, les apprentis n'étant pas
+comptabilisés dans cet effectif, et si la subvention dépasse 20 000 francs,
+d'une analyse vérifiée de l'égalité des salaires effectuée en application des
+articles 13a et suivants de la loi fédérale sur l'égalité entre femmes et
+hommes10), 5d ou 5f de la loi portant introduction à la loi fédérale sur
+l'égalité entre femmes et hommes11).9)
 Demandes
 multiples
 
@@ -232,6 +245,10 @@ Art. 23 1 Le requérant qui sollicite plusieurs subventions pour un seul et
 même objet en informe les autorités concernées. S’il omet de le faire, la
 restitution des subventions peut être exigée conformément aux articles 39 et
 suivants.
+
+4
+
+621
 La coordination de la procédure incombe à l’autorité qui accordera
 vraisemblablement la subvention la plus élevée.
 2
@@ -242,11 +259,6 @@ Art. 24 1 Les subventions ne sont pas indexées.
 2 La décision d’octroi peut toutefois prévoir l’indexation pour des motifs liés à
 
 la durée de réalisation d’investissements importants.
-
-4
-
-621
-
 SECTION 2 : Modalités
 Principes
 
@@ -255,6 +267,24 @@ d'un contrat de droit public.
 2 Le refus d'une subvention fait l'objet d'une décision.
 3 Le requérant est informé par écrit et en priorité par l'autorité compétente.
 
+Contrôle du
+respect de
+l'égalité salariale
+
+Art. 25a9) 1 L'autorité compétente pour octroyer la subvention vérifie les
+documents exigés en matière de contrôle du respect de l'égalité salariale au
+sens de l'article 22, alinéa 3.
+2
+
+Si le requérant ne produit pas l'analyse vérifiée de l'égalité des salaires
+conformément à l'article 22, alinéa 3, lettre b, l'autorité compétente lui fixe un
+délai raisonnable pour la produire.
+3 Si l situation n'est pas corrigée dans le délai imparti, l'autorité compétente
+
+refuse d'octroyer la subvention.
+4 Les articles 39 et suivants sont applicables dans les cas où la subvention a
+
+déjà été versée en tout ou partie.
 Décision
 
 Art. 26 1 L’autorité indique dans sa décision d'octroi :
@@ -267,6 +297,9 @@ f) l'autorité compétente;
 g) la catégorie de subvention (art. 4);
 h) la forme de la subvention (art. 15);
 i) les conditions et charges;
+5
+
+621
 j) le mode de subvention (art. 19);
 k) le montant de la subvention;
 l) la rubrique budgétaire concernée;
@@ -288,11 +321,6 @@ budget de l'Etat;
 c) la durée de l’affectation des biens pour lesquels la subvention est versée;
 d) les tâches à accomplir et leurs modalités d'exécution;
 e) le délai imparti pour les accomplir.
-
-5
-
-621
-
 Contrat
 
 Art. 27 1 Le contrat de droit public prévoyant l'octroi de subventions est passé
@@ -321,6 +349,9 @@ d’investissement
 
 Art. 29 1 En règle générale, les subventions d’investissement sont allouées
 sous la forme d’un montant forfaitaire.
+6
+
+621
 2 Lorsque la subvention est déterminée en pourcentage, le montant maximal
 
 de la subvention et les coûts à prendre en considération sont définis à
@@ -339,10 +370,6 @@ contraire, aux principes suivants :
 a) les dépenses ne sont prises en compte que dans la mesure où elles ont
 été prévues au budget du bénéficiaire et acceptées par l’autorité
 compétente;
-
-6
-
-621
 b) les prestations fournies au personnel ne sont prises en compte que dans
 la mesure où elles ne dépassent pas les conditions fixées par le droit
 cantonal pour des fonctions semblables dans l’administration, ou ont été
@@ -366,6 +393,11 @@ Versement
 Art. 31 1 Le versement de la subvention ou, lorsque des acomptes ont été
 versés, le versement du solde de celle-ci n'est opéré qu’après la présentation
 et l’examen par l’autorité compétente du décompte requis.
+
+7
+
+621
+
 2 En fonction du mode de subventionnement (art. 19), le montant versé est
 
 déterminé eu égard aux coûts à prendre en considération effectivement
@@ -388,10 +420,6 @@ les frais supplémentaires sont dus :
 a) à des modifications autorisées du projet;ou
 b) à des causes objectivement non maîtrisables et impérieuses, pour autant
 que l’autorité compétente en ait été immédiatement informée par écrit.
-
-7
-
-621
 
 Compensation
 financière
@@ -418,6 +446,10 @@ auxquelles leur octroi est subordonné.
 2 A cet effet, elle procède ou fait procéder à tous les contrôles et vérifications
 
 nécessaires.
+
+8
+
+621
 S’agissant des subventions périodiques, elle vérifie annuellement si les
 conditions d’octroi sont remplies.
 3
@@ -438,10 +470,6 @@ Art. 37 Selon les circonstances, l'autorité octroyant une subvention peut
 exiger que les institutions publiques et privées subventionnées fassent réviser
 leurs comptes par un organe compétent indépendant. Cette charge est
 mentionnée dans la décision d'octroi ou dans le contrat.
-
-8
-
-621
 
 Surveillance du
 Contrôle des
@@ -477,6 +505,10 @@ Gouvernement dès que le motif de révocation est survenu.
 
 au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la
 faillite6).
+9
+
+621
+
 a) Changement
 de circonstances
 et faits nouveaux
@@ -499,10 +531,6 @@ le respect de la décision d'octroi, notamment des conditions et charges, elle
 révoque sa décision. La restitution de la subvention peut être partielle lorsque
 l’utilisation non conforme n’a eu lieu que durant une période limitée ou lorsque
 les circonstances le justifient.
-
-9
-
-621
 2 Si l’utilisation conforme de la subvention est encore possible, l'autorité peut
 
 renoncer à révoquer sa décision.
@@ -535,6 +563,10 @@ a) le bénéficiaire a pris, au vu de la décision, des mesures qui ne sauraient
 supportables;
 b) il lui était difficile de déceler la violation du droit;
 c) la présentation inexacte ou incomplète des faits ne lui est pas imputable.
+10
+
+621
+
 II. Résiliation des
 contrats de droit
 public
@@ -550,11 +582,6 @@ subventions déjà versées.
 Lorsque le bénéficiaire est en faute ou que d'autres circonstances le
 justifient, les montants à restituer portent intérêt au taux arrêté par le
 Gouvernement dès que le motif de révocation est survenu.
-
-10
-
-621
-
 CHAPITRE IV : Prescription, dispositions pénales et voies de droit
 Prescription
 
@@ -584,6 +611,10 @@ subvention.
 3 L'instigation et la complicité sont punissables.
 4 La négligence n’est pas punissable.
 
+11
+
+621
+
 Voies de droit
 
 Art. 47 Les décisions rendues en vertu de la présente loi sont susceptibles
@@ -598,11 +629,6 @@ Art. 48 1 Les dispositions légales spéciales en vigueur et régissant l’octr
 des subventions sont réservées. Toutefois, dans un délai de trois ans à
 compter de l'entrée en vigueur de la présente loi, elles doivent être adaptées
 dans la mesure où elles ne lui sont pas conformes.
-
-11
-
-621
-
 2 A l'échéance de ce délai, elles demeurent applicables dans la mesure où
 
 elles sont conformes à la présente loi. Dans le cas contraire, les dispositions
@@ -643,6 +669,11 @@ subventionnés.
 2 Si nécessaire, il se prononce sur les objectifs et les cahiers des charges que
 
 devront remplir ses représentants au sein d'institutions subventionnées.
+
+12
+
+621
+
 Evaluation de
 l’application et
 de l’exécution
@@ -657,11 +688,6 @@ gestion appliqués par les institutions subventionnées. Cet examen porte
 également sur les dispositions légales régissant les subventions. Ils peuvent
 s’adjoindre les services du Contrôle des finances lorsque ce dernier a émis
 des propositions.
-
-12
-
-621
-
 3 Le Gouvernement présente les résultats de cet examen au Parlement au
 
 moins une fois par législature.
@@ -690,8 +716,6 @@ Le secrétaire : Jean-Claude Montavon
 4)
 5)
 6)
-7)
-8)
 
 RSJU 101
 RSJU 611
@@ -699,12 +723,19 @@ RSJU 651
 RSJU 175.1
 RS 220
 RS 281.1
-1er février 2009
-Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier
-2023
 
 13
 
 621
+
+7)
+
+1er février 2009
+Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1 er janvier
+2023
+9) Introduit(e) par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1 er octobre 2025
+10) RS 151.1
+11) RSJU 151.1
+8)
 
 14
