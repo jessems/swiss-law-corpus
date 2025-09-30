@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordinanza del 27 febbraio 1991 sulla protezione contro gli incidenti rilevanti (OPIR)"
 short: "OPIR"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20240701/it/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20240701-it-xml-3.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20251001/it/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20251001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione contro gli incidenti rilevanti
 
 (OPIR)
 
-del 27 febbraio 1991 (Stato 1° luglio 2024)
+del 27 febbraio 1991 (Stato 1° ottobre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -378,14 +378,15 @@ Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle 
 | 16 | Acido esametilfosforico triammide<sup>3</sup> | 680‑31‑9 | 500 |
 | 17 | Idrazina<sup>3</sup> | 302‑01‑2 | 500 |
 | 18 | Cherosene |  | 200 000 |
-| 19 | Metilisocianato | 624‑83‑9 | 150 |
-| 20 | 2-naftilammina e i suoi sali<sup>3</sup> |  | 500 |
-| 21 | Composti di nichel in polvere per inalazione |  | 1000 |
-| 22 | 4-nitrodifenile<sup>3</sup> | 92‑93‑3 | 500 |
-| 23 | 1,3-propansultone<sup>3</sup> | 1120‑71‑4 | 500 |
-| 24 | Dicloruro di zolfo | 10545‑99‑0 | 1000 |
-| 25 | Idrogeno | 1333‑74‑0 | 5000 |
-| 26 | Acido nitrico da ≥10 % fino a <65 % | 7697‑37‑2 | 20 000 |
+| 19 | Metanolo | 67-56-1 | 20 000 |
+| 20 | Metilisocianato | 624-83-9 | 150 |
+| 21 | 2-naftilammina e i suoi sali<sup>3</sup> |  | 500 |
+| 22 | Composti di nichel in polvere per inalazione |  | 1 000 |
+| 23 | 4-nitrodifenile<sup>3</sup> | 92-93-3 | 500 |
+| 24 | 1,3-propansultone<sup>3</sup> | 1120-71-4 | 500 |
+| 25 | Dicloruro di zolfo | 10545-99-0 | 1 000 |
+| 26 | Idrogeno | 1333-74-0 | 5 000 |
+| 27 | Acido nitrico da ≥10 % fino a <65 % | 7697-37-2 | 20 000 |
 | <sup>1</sup> Numero d’identificazione di una sostanza secondo il *Chemical Abstract System*<sup>2</sup> QS (kg) = quantitativo soglia in kg<sup>3</sup> Cancerogeni o preparati contenenti questi cancerogeni in concentrazioni superiori al 5 % in peso<sup>4</sup> Carburanti a base di etanolo con vari tenori di etanolo nella benzina |  |  |  |
 
 ## 4 Criteri per determinare i quantitativi soglia
@@ -550,7 +551,7 @@ Sono sottoposte all’ordinanza sulla protezione contro gli incidenti rilevanti 
 | 751 | HUER | WNO | ZH Langstr. – Wallisellen – Winterthur |
 | 752 | ZOEN | HUER | Zürich Oerlikon Nord – Hürlistein (Abzw) |
 | 757 | KL | DORF | Kloten – Dorfnest (Überwerfung) |
-| 760 | ZHDB | BUE | Zürich Hardbrücke – Bülach |
+| 760 | HRD | BUE | Zürich Hardbrücke – Bülach |
 | 762 | NH | SH | Winterthur Nord – Schaffhausen RB Ost |
 | 763 | BAD | GRLX | Basel Bad Bhf – Waldshut – Schaffhausen |
 | 764 | SH | EULG | Schaffhausen – Singen – Konstanz |
@@ -700,8 +701,6 @@ Nell’adottare le misure di sicurezza, i detentori di impianti di trasporto in 
 
 Allegato 3
 
-# ...
-
 Allegato 4
 
 # Analisi dei rischi
@@ -772,12 +771,12 @@ Allegato 4.1
 - – Illustrazione dei più importanti casi di emanazione
 - – Valutazione delle probabilità di emanazione, tenendo conto delle misure di sicurezza
 
-## 332 Ripercussioni dell’emanazione
+#### 332 Ripercussioni dell’emanazione
 
 - – Illustrazione delle ripercussioni sulla base di ipotesi di propagazione
 - – Valutazione delle probabilità di emanazione, tenendo conto delle misure di sicurezza
 
-## 333 Conseguenze per la popolazione e l’ambiente
+#### 333 Conseguenze per la popolazione e l’ambiente
 
 - – Illustrazione dell’entità degli eventuali danni alla popolazione o all’ambiente
 - – Valutazione delle probabilità di emanazione, tenendo conto delle misure di sicurezza
@@ -1003,70 +1002,70 @@ Allegato 4.4
 
 [^1]: RS 814.01
 [^2]: RS 814.20
-[^3]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^4]: Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005 2695).
-[^5]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^3]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^4]: Nuovo testo giusta la cifra II n. 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005 2695).
+[^5]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
 [^6]: RS 814.912
-[^7]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^7]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
 [^8]: [RU 1983 678. RU 1992 341 art. 7]. Ora: ai sensi dell’O del 18 dic. 1991 (RS 741.272).
-[^9]: [RU 1985 620, 1989 2482, 1994 3006 art. 36 n. 3, 1995 4425 all. 1 n. II 11 4866, 1997 422 n. II, 1998 1796 art. 1 n. 18 e art. 6, 1999 751 n. II, 2002 419 1183. RU 2002 4212 art. 29 cpv. 1]. Vedi ora l’O del 29 nov. 2002 (RS 741.621).
+[^9]: [RU 1985 620, 1989 2482, 1994 3006 art. 36 n. 3, 1995 4425 all. 1 cifra II n. 11 4866, 1997 422 cifra II, 1998 1796 art. 1 n. 18 e art. 6, 1999 751 cifra II, 2002 419 1183. RU 2002 4212 art. 29 cpv. 1]. Vedi ora l’O del 29 nov. 2002 (RS 741.621).
 [^10]: [RU 1971 1965, 1983 486, 1987 1454, 1990 1356]. Vedi ora: l’O del 2 mar. 2010 (RS 747.224.141).
-[^11]: Introdotta dal n. I dell’O del 13 feb. 2013 (RU 2013 749). Nuovo testo giusta l’all. n. 2 dell’O del 26 giu. 2019 sugli impianti di trasporto in condotta, in vigore dal 1° ago. 2019 (RU 2019 2205).
+[^11]: Introdotta dalla cifra I dell’O del 13 feb. 2013 (RU 2013 749). Nuovo testo giusta l’all. n. 2 dell’O del 26 giu. 2019 sugli impianti di trasporto in condotta, in vigore dal 1° ago. 2019 (RU 2019 2205).
 [^12]: RS 746.11
-[^13]: Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^14]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^15]: Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005 2695).
-[^16]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^17]: Introdotta dal n. I dell’O del 13 feb. 2013 (RU 2013 749). Nuovo testo giusta l’all. n. 2 dell’O del 26 giu. 2019 sugli impianti di trasporto in condotta, in vigore dal 1° ago. 2019 (RU 2019 2205).
+[^13]: Introdotto dalla cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^14]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^15]: Nuovo testo giusta la cifra II n. 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005 2695).
+[^16]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^17]: Introdotta dalla cifra I dell’O del 13 feb. 2013 (RU 2013 749). Nuovo testo giusta l’all. n. 2 dell’O del 26 giu. 2019 sugli impianti di trasporto in condotta, in vigore dal 1° ago. 2019 (RU 2019 2205).
 [^18]: Nuovo testo giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato, in vigore dal 1° nov. 1999 (RU 1999 2783).
-[^19]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^20]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^21]: Abrogato dal n. I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
-[^22]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^23]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^24]: Introdotta dal n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^25]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^26]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^27]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^28]: Abrogato dal n. I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
-[^29]: Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005 2695).
+[^19]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^20]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^21]: Abrogato dalla cifra I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
+[^22]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^23]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^24]: Introdotta dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^25]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^26]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^27]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^28]: Abrogato dalla cifra I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
+[^29]: Nuovo testo giusta la cifra II n. 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005 2695).
 [^30]: Nuovo testo giusta il n. 7 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
 [^31]: RS 814.912
-[^32]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^33]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 749). Abrogato dal n. I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
-[^34]: Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^35]: Introdotta dal n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^36]: Introdotta dal n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^37]: Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^38]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^39]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^40]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^41]: Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^42]: Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^43]: Abrogati dal n. I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
+[^32]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^33]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 749). Abrogato dalla cifra I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
+[^34]: Introdotto dalla cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^35]: Introdotta dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^36]: Introdotta dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^37]: Introdotto dalla cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^38]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^39]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^40]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^41]: Introdotto dalla cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^42]: Introdotto dalla cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^43]: Abrogati dalla cifra I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
 [^44]: Originaria Sez. 4.
-[^45]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3505).
-[^46]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^47]: Abrogata dal n. I dell’O del 21 set. 2018, con effetto dal 1° nov. 2018 (RU 2018 3505).
-[^48]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3505).
+[^45]: Introdotto dalla cifra I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3505).
+[^46]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^47]: Abrogata dalla cifra I dell’O del 21 set. 2018, con effetto dal 1° nov. 2018 (RU 2018 3505).
+[^48]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3505).
 [^49]: Originario avanti art. 11a.
-[^50]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^51]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^52]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^53]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^54]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^55]: Nuova espr. giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337). Di detta mod. é tenuto conto in tutto il presente testo. La mod. giusta l’all. 2 n. II 17 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568), concerne soltanto il testo tedesco (RU 2022 568).
-[^56]: Abrogati dal n. I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
-[^57]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^58]: Abrogato dal n. I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
-[^59]: Nuovo testo giusta il n. II 8 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^50]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^51]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^52]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^53]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^54]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^55]: Nuova espr. giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337). Di detta mod. é tenuto conto in tutto il presente testo. La mod. giusta l’all. 2 cifra II n. 17 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568), concerne soltanto il testo tedesco (RU 2022 568).
+[^56]: Abrogati dalla cifra I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
+[^57]: Nuovo testo giusta la cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^58]: Abrogato dalla cifra I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
+[^59]: Nuovo testo giusta la cifra II n. 8 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
 [^60]: RS 510.620
 [^61]: Introdotto dal n. 5 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^62]: Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^62]: Introdotto dalla cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
 [^63]: Le mod. possono essere consultate alla RU 1991 748.
-[^64]: Abrogato dal n. I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
-[^65]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-[^66]: Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+[^64]: Abrogato dalla cifra I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
+[^65]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
+[^66]: Introdotto dalla cifra I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
 [^67]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, p. 1; modificato l’ultima volta dal regolamento (UE) n. 1179/2016, GU L 195 del 20.7.2016, p. 11.
 [^68]: RS 814.610.1
 [^69]: RS 510.620
