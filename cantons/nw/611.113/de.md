@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.113"
 title: "Regierungsratsbeschluss zur Anwendbarkeit des Gewässerraumabstands"
 lang: "de"
-version: "2025-03-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.113/versions/1346/show_as_json"
+version: "2025-10-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.113/versions/1406/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35001"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsratsbeschluss<br>zur Anwendbarkeit des Gewässerraumabstands
 
-vom 18.02.2025 (Stand 01.03.2025)
+vom 18.02.2025 (Stand 01.10.2025)
 
 Der Regierungsrat von Nidwalden,
 
@@ -28,7 +28,7 @@ beschliesst:
 | Gemeinde | Anwendbarkeit des Gewässerraumabstands |
 |---|---|
 | Beckenried | noch anwendbar |
-| Buochs | noch anwendbar |
+| Buochs | ab 1. Oktober 2025 nicht mehr anwendbar \* |
 | Dallenwil | noch anwendbar |
 | Emmetten | noch anwendbar |
 | Ennetbürgen | noch anwendbar |
@@ -46,12 +46,14 @@ beschliesst:
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 18.02.2025 | 01.03.2025 | Erlass | Erstfassung | 2025-007 |
+| 09.09.2025 | 01.10.2025 | Ziff. 1 Abs. 1, Tabelle, "Buochs" / "Anwendbarkeit des Gewässerraumabstands" | geändert | 2025-035 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.02.2025 | 01.03.2025 | Erstfassung | 2025-007 |
+| Ziff. 1 Abs. 1, Tabelle, "Buochs" / "Anwendbarkeit des Gewässerraumabstands" | 09.09.2025 | 01.10.2025 | geändert | 2025-035 |
 
 [^1]: NG 611.1
 [^2]: NG 611.1
