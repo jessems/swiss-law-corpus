@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
 title: "Verordnung vom 9. Mai 1990 über die Miete und Pacht von Wohn- und Geschäftsräumen (VMWG)"
 short: "VMWG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20250101-de-xml-1.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20251001/de/xml/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20251001-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Miete und Pacht von Wohn- <br>und Geschäftsräumen
 
 (VMWG)
 
-vom 9. Mai 1990 (Stand am 1. Januar 2025)
+vom 9. Mai 1990 (Stand am 1. Oktober 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -253,11 +253,20 @@ Das Formular für die Mitteilung von Mietzinserhöhungen und anderen einseitigen
 
 <sup>1bis</sup> Erfolgt die Begründung in einem Begleitschreiben, so hat der Vermieter im Formular ausdrücklich darauf hinzuweisen.[^22]
 
-<sup>2</sup> Die Absätze 1 und 1<sup>bis</sup> gelten ferner sinngemäss, wenn der Vermieter den Mietzins einem vereinbarten Index anpasst oder ihn aufgrund der vereinbarten Staffelung erhöht. Bei indexgebundenen Mietverhältnissen darf die Mitteilung frühestens nach der öffentlichen Bekanntgabe des neuen Indexstandes erfolgen. Bei gestaffelten Mietzinsen darf die Mitteilung frühestens vier Monate vor Eintritt jeder Mietzinserhöhung erfolgen. Die Kantone können als rechtsgenügendes Formular in diesem Fall die Kopie der Mietzinsvereinbarung bezeichnen.[^23]
+<sup>2</sup> Die Absätze 1 und 1<sup>bis</sup> gelten ferner sinngemäss, wenn der Vermieter den Mietzins einem vereinbarten Index anpasst. Bei indexgebundenen Mietverhältnissen darf die Mitteilung frühestens nach der öffentlichen Bekanntgabe des neuen Indexstandes erfolgen.[^23]
 
-<sup>3</sup> Die Absätze 1 und 1<sup>bis</sup> sind sinngemäss anzuwenden, wenn die Kantone im Sinne von Artikel 270 Absatz 2 OR die Verwendung des Formulars beim Abschluss eines neuen Mietvertrags obligatorisch erklären.[^24]
+<sup>3</sup>
+
+Die Absätze 1 und 1<sup>bis</sup> sind sinngemäss anzuwenden, wenn die Kantone im Sinne von Artikel 270 Absatz 2 OR die Verwendung des Formulars beim Abschluss eines neuen Mietvertrags für obligatorisch erklären. Zusätzlich muss dieses Formular enthalten:
+
+- a. den für den bisherigen Mietzins geltenden Stand des Referenzzinssatzes;
+- b. den für den bisherigen Mietzins geltenden Stand des Landesindexes der Konsumentenpreise.[^24]
 
 <sup>4</sup> Die Kantone sorgen dafür, dass in den Gemeinden Formulare in genügender Zahl zur Verfügung stehen. Sie können zu diesem Zweck eigene Formulare in den Gemeindekanzleien auflegen.
+
+###### Art. 19a[^25] Mitteilung bei gestaffelten Mietzinsen
+
+Bei gestaffelten Mietzinsen darf die schriftliche Mitteilung frühestens vier Monate vor Eintritt jeder Mietzinserhöhung erfolgen.
 
 ###### Art. 20 Begründungspflicht des Vermieters (Art. 269d Abs. 2 und 3 OR)
 
@@ -265,15 +274,15 @@ Das Formular für die Mitteilung von Mietzinserhöhungen und anderen einseitigen
 
 <sup>2</sup> Im Schlichtungsverfahren kann der Mieter verlangen, dass für alle geltend gemachten Gründe der Mietzinserhöhung die sachdienlichen Belege vorgelegt werden.
 
-###### Art. 21 Aufgaben der Schlichtungsbehörden (Art. 201 und 208 ZPO<sup>[^25]</sup>)<sup>[^26]</sup>
+###### Art. 21 Aufgaben der Schlichtungsbehörden (Art. 201 und 208 ZPO<sup>[^26]</sup>)<sup>[^27]</sup>
 
-<sup>1</sup> Die Schlichtungsbehörden haben im Schlichtungsverfahren eine Einigung der Parteien anzustreben, die sich auf das gesamte Mietverhältnis (Höhe des Mietzinses, Dauer des Vertrags, Kündigungsfrist usw.) erstreckt.[^27]
+<sup>1</sup> Die Schlichtungsbehörden haben im Schlichtungsverfahren eine Einigung der Parteien anzustreben, die sich auf das gesamte Mietverhältnis (Höhe des Mietzinses, Dauer des Vertrags, Kündigungsfrist usw.) erstreckt.[^28]
 
 <sup>2</sup> Die Schlichtungsbehörden sind verpflichtet, Mieter und Vermieter ausserhalb eines Anfechtungsverfahrens, insbesondere vor Abschluss eines Mietvertrags, zu beraten. Sie haben namentlich Mietern und Vermietern behilflich zu sein, sich selbst ein Urteil darüber zu bilden, ob ein Mietzins missbräuchlich ist.
 
 <sup>3</sup> Die Schlichtungsbehörden können einzelne Mitglieder oder das Sekretariat mit der Beratung betrauen.
 
-###### Art. 22[^28] Zusammensetzung der Schlichtungsbehörden (Art. 200 Abs. 1 ZPO<sup>[^29]</sup>)<sup>[^30]</sup>
+###### Art. 22[^29] Zusammensetzung der Schlichtungsbehörden (Art. 200 Abs. 1 ZPO<sup>[^30]</sup>)<sup>[^31]</sup>
 
 Die Kantone sind verpflichtet, die Zusammensetzung der Schlichtungsbehörden und deren Zuständigkeit periodisch zu veröffentlichen.
 
@@ -291,7 +300,7 @@ Das WBF ist mit dem Vollzug beauftragt.
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. Juli 1972[^31] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
+Die Verordnung vom 10. Juli 1972[^32] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen
 
@@ -307,11 +316,11 @@ Die Verordnung vom 10. Juli 1972[^31] über Massnahmen gegen Missbräuche im Mie
 
 Diese Verordnung tritt am 1. Juli 1990 in Kraft.
 
-# Schlussbestimmung der Änderung vom 26. Juni 1996<sup>[^32]</sup>
+# Schlussbestimmung der Änderung vom 26. Juni 1996<sup>[^33]</sup>
 
 Die Vereinbarung einer vollen Indexierung nach Artikel 17 Absatz 1 vor dem Inkrafttreten dieser Verordnungsänderung ist möglich, soweit sie erst nach dem Inkrafttreten wirksam wird.
 
-# Übergangsbestimmungen der Änderung vom 28. November 2007<sup>[^33]</sup>
+# Übergangsbestimmungen der Änderung vom 28. November 2007<sup>[^34]</sup>
 
 <sup>1</sup> Bis zur erstmaligen Veröffentlichung des hypothekarischen Referenzzinssatzes gilt für Mietzinsanpassungen aufgrund von Veränderungen des Hypothekarzinssatzes das bisherige Recht.
 
@@ -339,14 +348,15 @@ Die Vereinbarung einer vollen Indexierung nach Artikel 17 Absatz 1 vor dem Inkra
 [^20]: Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
 [^21]: Eingefügt durch Ziff. I der V vom 15. Jan. 2014, in Kraft seit 1. Juli 2014 (AS 2014 417).
 [^22]: Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
-[^23]: Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
-[^24]: Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2120).
-[^25]: Zivilprozessordnung vom 19. Dez. 2008 (SR 272).
-[^26]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^23]: Fassung gemäss Ziff. I der V vom 21. März 2025, in Kraft seit 1. Okt. 2025 (AS 2025 191).
+[^24]: Fassung gemäss Ziff. I der V vom 21. März 2025, in Kraft seit 1. Okt. 2025 (AS 2025 191).
+[^25]: Eingefügt durch Ziff. I der V vom 21. März 2025, in Kraft seit 1. Okt. 2025 (AS 2025 191).
+[^26]: Zivilprozessordnung vom 19. Dez. 2008 (SR 272).
 [^27]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^28]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^29]: SR 272
-[^30]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^31]: [AS 1972 1559; 1975 173; 1977 2233; 1978 74 1965; 1983 256; 1989 1856]
-[^32]: AS 1996 2120
-[^33]: AS 2007 7021
+[^28]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^29]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^30]: SR 272
+[^31]: Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^32]: [AS 1972 1559; 1975 173; 1977 2233; 1978 74 1965; 1983 256; 1989 1856]
+[^33]: AS 1996 2120
+[^34]: AS 2007 7021

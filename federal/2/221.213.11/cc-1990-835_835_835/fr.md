@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
 title: "Ordonnance du 9 mai 1990 sur le bail à loyer et le bail à ferme d'habitations et de locaux commerciaux (OBLF)"
 short: "OBLF"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20250101-fr-xml-1.xml"
+version: "2025-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20251001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le bail à loyer et le bail à ferme d’habitations et de loc
 
 (OBLF)
 
-du 9 mai 1990 (État le 1<sup>er</sup> janvier 2025)
+du 9 mai 1990 (État le 1<sup>er</sup> octobre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -253,11 +253,20 @@ La formule destinée à communiquer au locataire les hausses de loyer et autres 
 
 <sup>1bis</sup> Si le motif figure dans une lettre d’accompagnement, le bailleur doit se référer expressément à cette lettre dans la formule officielle.[^22]
 
-<sup>2</sup> En outre, les al. 1 et 1<sup>bis</sup> s’appliquent par analogie lorsque le bailleur augmente le loyer selon un indice ou un échelonnement convenus. Lorsque le loyer est indexé, la hausse ne peut être notifiée qu’à partir du moment où le nouvel indice est publié officiellement. Lorsque la hausse est fixée selon un échelonnement convenu, chaque augmentation sera communiquée au plus tôt quatre mois avant son entrée en vigueur. Les cantons peuvent décréter dans ce cas que la copie de la convention est admise comme formule au sens du présent article.[^23]
+<sup>2</sup> En outre, les al. 1 et 1<sup>bis</sup> s’appliquent par analogie lorsque le bailleur adapte le loyer selon un indice convenu. Lorsque le loyer est indexé, la hausse ne peut être notifiée qu’à partir du moment où le nouvel indice est publié officiellement.[^23]
 
-<sup>3</sup> Les al. 1 et 1<sup>bis</sup> sont applicables par analogie lorsque les cantons rendent obligatoire, au sens de l’art. 270, al. 2, CO, l’utilisation de la formule lors de la conclusion d’un nouveau contrat de bail.[^24]
+<sup>3</sup>
+
+Les al. 1 et 1<sup>bis</sup> sont applicables par analogie lorsque les cantons rendent obligatoire, au sens de l’art. 270, al. 2, CO, l’utilisation de la formule lors de la conclusion d’un nouveau contrat de bail. En outre, la formule doit contenir:
+
+- a. le niveau du taux d’intérêt de référence déterminant pour l’ancien loyer;
+- b. le niveau de l’indice suisse des prix à la consommation déterminant pour l’ancien loyer.[^24]
 
 <sup>4</sup> Les cantons veillent à ce qu’un nombre suffisant de formules soit disponible dans les communes. À cette fin, ils peuvent déposer les formules établies par leurs soins auprès des secrétariats communaux.
+
+###### Art. 19a[^25] Communication en cas d’échelonnement du loyer
+
+Lorsque la hausse est fixée selon un échelonnement convenu, chaque augmentation doit être communiquée par écrit au plus tôt quatre mois avant son entrée en vigueur.
 
 ###### Art. 20 Obligation du bailleur de motiver les hausses (art. 269d, al. 2 et 3, CO)
 
@@ -265,15 +274,15 @@ La formule destinée à communiquer au locataire les hausses de loyer et autres 
 
 <sup>2</sup> Au cours de la procédure de conciliation, le locataire peut exiger la présentation des pièces justificatives pour tous les motifs que le bailleur fait valoir.
 
-###### Art. 21 Tâches des autorités de conciliation (art. 201 et 208 CPC<sup>[^25]</sup>)<sup>[^26]</sup>
+###### Art. 21 Tâches des autorités de conciliation (art. 201 et 208 CPC<sup>[^26]</sup>)<sup>[^27]</sup>
 
-<sup>1</sup> Au cours de la procédure de conciliation, l’autorité de conciliation doit s’efforcer d’amener les parties à un accord sur l’ensemble des questions réglées dans le bail (montant du loyer, durée du contrat, congé, etc.).[^27]
+<sup>1</sup> Au cours de la procédure de conciliation, l’autorité de conciliation doit s’efforcer d’amener les parties à un accord sur l’ensemble des questions réglées dans le bail (montant du loyer, durée du contrat, congé, etc.).[^28]
 
 <sup>2</sup> L’autorité de conciliation a l’obligation de conseiller locataires et bailleurs, même indépendamment d’une procédure de contestation, en particulier avant la conclusion d’un contrat de bail. Elle doit notamment aider locataires et bailleurs à déterminer si un loyer est abusif.
 
 <sup>3</sup> Elle peut confier le soin de donner ces conseils à ses membres ou à son secrétariat.
 
-###### Art. 22[^28] Composition des autorités de conciliation (art. 200, al. 1, CPC<sup>[^29]</sup>)
+###### Art. 22[^29] Composition des autorités de conciliation (art. 200, al. 1, CPC<sup>[^30]</sup>)
 
 Les cantons ont l’obligation de rendre publiques, périodiquement, la composition des autorités de conciliation et la compétence de ces dernières à raison du lieu.
 
@@ -291,7 +300,7 @@ Le DEFR est chargé de l’exécution.
 
 ###### Art. 25 Abrogation de l’ancien droit
 
-L’ordonnance du 10 juillet 1972 concernant des mesures contre les abus dans le secteur locatif[^30] est abrogée.
+L’ordonnance du 10 juillet 1972 concernant des mesures contre les abus dans le secteur locatif[^31] est abrogée.
 
 ###### Art. 26 Dispositions transitoires
 
@@ -307,11 +316,11 @@ L’ordonnance du 10 juillet 1972 concernant des mesures contre les abus dans le
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1990.
 
-# Disposition finale de la modification du 26 juin 1996[^31]
+# Disposition finale de la modification du 26 juin 1996[^32]
 
 Il est possible de convenir d’une indexation intégrale au sens de l’art. 17, al. 1, avant l’entrée en vigueur de la présente modification dans la mesure où elle ne prend effet qu’après la date de l’entrée en vigueur.
 
-# Dispositions transitoires de la modification du 28 novembre 2007[^32]
+# Dispositions transitoires de la modification du 28 novembre 2007[^33]
 
 <sup>1</sup> Jusqu’à la première publication du taux d’intérêt de référence, le droit en vigueur s’applique aux adaptations de loyer basées sur des modifications du taux hypothécaire.
 
@@ -339,13 +348,14 @@ Il est possible de convenir d’une indexation intégrale au sens de l’art. 17
 [^20]: Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
 [^21]: Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 417).
 [^22]: Introduit par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996 (RO 1996 2120).
-[^25]: CPC du 19 déc. 2008 (RS 272).
-[^26]: Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er oct. 2025 (RO 2025 191).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er oct. 2025 (RO 2025 191).
+[^25]: Introduit par le ch. I de l’O du 21 mars 2025, en vigueur depuis le 1er oct. 2025 (RO 2025 191).
+[^26]: CPC du 19 déc. 2008 (RS 272).
 [^27]: Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
 [^28]: Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-[^29]: RS 272
-[^30]: [RO 1972 1590, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
-[^31]: RO 1996 2120
-[^32]: RO 2007 7021
+[^29]: Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+[^30]: RS 272
+[^31]: [RO 1972 1590, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
+[^32]: RO 1996 2120
+[^33]: RO 2007 7021
