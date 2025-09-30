@@ -1,250 +1,188 @@
 ---
 jurisdiction: "NE"
 number: "152.511.14"
-title: "Arrêté règlementant les places d'apprentissage offertes au sein de l'administration cantonale"
+title: "Arrêté relatif aux apprenti-e-s et aux stagiaires préparant une maturité professionnelle"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/226016/fr"
+version: "2025-10-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.511.14.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12254"
-format: "pdf"
+format: "portal-html"
 ---
 
-152.511.14
-9
-juin
-2010
+24 septembre
 
-Arrêté
-réglementant les places d'apprentissage offertes au sein
-de l'administration cantonale
+2025
 
-Etat au
-1er janvier 2020
+Arrêté relatif aux apprenti-e-s et aux stagiaires préparant une maturité professionnelle
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le statut de la fonction publique, du 28 juin 19951);
-vu le règlement général d'application de la loi sur le statut de la fonction
-publique, du 9 mars 20052);
-sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-sécurité et des finances,
-sur la proposition du conseiller d'Etat, chef du Département de l'éducation, de
-la culture et de sports,
-arrête:
+[^1]
 
-But de l'arrêté
+État au 1<sup>er</sup> octobre 2025
 
-Article premier3) Le présent arrêté a pour but de réglementer les places
-d’apprentissage AFP et CFC offertes au sein de l’administration cantonale.
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-Champ
-d'application
+vu la loi fédérale complétant le Code civil suisse (CO), du 30 mars 1911[^2] ;
 
-Art. 24) 1Les présentes dispositions concernent l’administration cantonale, les
-établissements cantonaux d’enseignement public et le pouvoir judiciaire, ainsi
-que le contrôle cantonal des finances (ci-après: CCFI) et le secrétariat général
-du Grand Conseil, sous réserve des compétences réservées à ces entités.
-2
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 2002[^3] ;
 
-Abrogé.
+vu la loi sur le statut de la fonction publique (LSt), du 28 juin 1995[^4] et son règlement d’application (RSt), du 9 mars 2005[^5] ;
 
-Les partenaires chargés de tâches publiques de l’administration cantonale
-peuvent participer à la formation des apprenti-e-s de l’Etat et ainsi bénéficier
-de l’infrastructure proposée, aux conditions fixées par le service des
-ressources humaines de l’Etat (ci-après: SRHE).
-3
+vu la loi sur la formation professionnelle (LFP), du 22 février 2005[^6] et son règlement d’application, du 16 août 2006[^7] ;
 
-Quota minimum
+sur la proposition de la conseillère d'état, cheffe du Département de la sécurité, de la digitalisation et de la culture,
 
-Art. 35) 1Un quota de 6% au minimum d'apprenti-e-s pour l’ensemble de
-l’administration est exigé dès la rentrée scolaire 2019-2020.
-Le quota minimum exigé est de 7% dès la rentrée 2021-2022 pour l’ensemble
-de l’administration.
-2
+arrête :
 
-3
+# CHAPITRE PREMIER Dispositions générales
 
-Ce taux se calcule sur la base des effectifs en équivalent plein temps (EPT)
-du mois de juin de l’année précédant la rentrée scolaire concernée, du
-personnel administratif et d’exploitation de l’administration cantonale, du
-pouvoir judiciaire et des établissements cantonaux d’enseignement public,
-ainsi que du CCFI et du secrétariat général du Grand Conseil.
+###### Article premier Buts
 
-FO 2010 No 23
-1) RSN 152.510
-2) RSN 152.511
-3) Teneur selon A du 30 septembre 2019 (FO 2019 N° 40) avec effet au 1 er janvier 2020
-4) Teneur selon A du 30 septembre 2019 (FO 2019 N° 40) avec effet au 1er janvier 2020
-5) Teneur selon A du 30 septembre 2019 (FO 2019 N° 40) avec effet au 1 er janvier 2020
+Le présent arrêté a pour buts de :
 
-1
+- a) règlementer les places d’apprentissage AFP et CFC et celles des stagiaires préparant une maturité professionnelle au sein de l’administration cantonale ;
+- b) fixer le salaire des apprenti-e-s et des stagiaires préparant une maturité professionnelle dans les services de l’administration cantonale.
 
-152.511.14
-4
+###### Art. 2 Champ d’application
 
-Les autres formations ou autres stages (par exemple stages de maturité
-professionnelle post-diplôme, en écoles supérieures (ES) ou en hautes écoles
-spécialisées (HES) ne sont pas pris en considération dans l’effectif des
-apprentis.
-Art. 46)
-Autorisation de
-former
+<sup>1</sup> Les présentes dispositions s’appliquent à l’administration cantonale, aux établissements cantonaux d’enseignement public, au pouvoir judiciaire, au contrôle cantonal des finances (ci-après : CCFI) et au secrétariat général du Grand Conseil, sous réserve des compétences propres à ces entités.
 
-Art. 57) 1Le SRHE est autorisé à former tous / toutes les apprenti-e-s dans le
-domaine commercial. Il décide des lieux d'occupation conformément aux
-dispositions légales applicables aux formations concernées.
-2
+<sup>2</sup> Les partenaires chargés de tâches publiques de l’administration cantonale peuvent participer à la formation des apprenti-e-s et des stagiaires préparant une maturité professionnelle et ainsi bénéficier de l’infrastructure proposée, aux conditions fixées par le service des ressources humaines de l’État (ci-après : SRHE).
 
-Dans toutes les autres professions, le SRHE demande une autorisation de
-former au SFPO pour chaque nouvelle place d'apprentissage créée.
-Formateurs
+###### Art. 3 Autorisation de former
 
-Art. 68) 1Le ou la chef-fe de chaque service ou établissement concerné,
-annonce qui sera formatrice ou formateur en entreprise (maîtresse ou maître
-d'apprentissage) au SRHE et qui sera en charge des relations avec celui-ci.
-2
+<sup>1</sup> Le SRHE est autorisé à former les apprenti-e-s et les stagiaires préparant une maturité professionnelle dans le domaine commercial. Il décide des lieux d'occupation conformément aux dispositions légales applicables aux formations concernées.
 
-Les formateurs en entreprise sont choisis sur la base de leurs compétences et
-de leurs qualifications de manière à respecter les exigences légales. On
-désignera une formatrice ou un formateur pour chaque personne en formation,
-mais sa charge peut être répartie entre plusieurs personnes.
-3
+<sup>2</sup> Dans tous les autres domaines, le SRHE demande une autorisation de former au service des formations postobligatoires et de l’orientation (ci-après : SFPO).
 
-Les formateurs en entreprise suivent les cours proposés aux maîtres
-d'apprentissage.
-4
+###### Art. 4 Annonce des places
 
-Abrogé.
+Les places d'apprentissage sont publiées sur le site d’orientation.ch, ainsi que sur celui de l’État, qui publie également les offres de stage.
 
-Annonce des
-places
-d'apprentissage
+###### Art. 5 Formatrice ou formateur en entreprise
 
-Art. 79) 1Les services ou établissements concernés de l’administration
-cantonale annoncent au SRHE les places d'apprentissage pour la rentrée
-scolaire suivante.
-2
+<sup>1</sup> La cheffe ou le chef du service ou de l’entité concernée annonce au SRHE la formatrice ou le formateur en entreprise (FFE) en charge du suivi de l’apprenti-e ou du stagiaire.
 
-Les places d'apprentissage sont publiées sur les sites Internet de l'orientation
-professionnelle et de l’Etat.
-Places
-d’apprentissage
+<sup>2</sup> La ou le FFE est choisi-e sur la base de ses compétences et de ses qualifications de manière à respecter les exigences légales. Une ou un FFE au moins est désigné-e pour chaque personne en formation. L’apprenti-e ou le stagiaire doit être encadré-e et sous surveillance durant l’ensemble de sa formation pratique.
 
-Art. 7a10) La répartition interne des places d'apprentissage au sein de
-l’administration cantonale est définie par les secrétaires générales et généraux
-et les services des départements concernés, en collaboration avec le SRHE.
-Le service des formations postobligatoires et de l'orientation (ci-après: SFPO)
-peut être associé à cette démarche.
+<sup>3</sup> La ou le FFE suit les cours proposés aux formatrices et formateurs en entreprise.
 
-Engagement
+###### Art. 6 Contrat
 
-Art. 811) 1Le SRHE se charge de la procédure d'engagement des apprenti-e-s
-dans le domaine commercial. Il se charge de la sélection des candidat-e-s et
-de leur placement dans le service concerné. Il veille à ce que toutes les
-personnes en formation puissent fréquenter plusieurs services lors de leur
-formation.
-Les services se chargent de la procédure d’engagement et de la sélection des
-candidat-e-s des autres professions. Ils veillent à ce que les personnes en
-2
+<sup>1</sup> Le SRHE établit le contrat d’apprentissage ou de stage et le soumet pour signature aux parties. Le salaire est pris en charge par le SRHE.
 
-6)
+<sup>2</sup> Le contrat est approuvé par le SFPO.
 
-Abrogé par A du 30 septembre 2019 (FO 2019 N° 40) avec effet au 1 er janvier 2020
-Teneur selon A du 30 septembre 2019 (FO 2019 N° 40) avec effet au 1er janvier 2020
-8) Teneur selon A du 30 septembre 2019 (FO 2019 N° 40) avec effet au 1 er janvier 2020
-9) Teneur selon A du 30 septembre 2019 (FO 2019 N° 40) avec effet au 1 er janvier 2020
-10) Introduit par A du 30 septembre 2019 (FO 2019 N° 40) avec effet au 1 er janvier 2020
-11) Teneur selon A du 30 septembre 2019 (FO 2019 N° 40) avec effet au 1 er janvier 2020
-7)
+<sup>3</sup> Les conditions de travail sont celles applicables aux titulaires de fonctions publiques.
 
-2
+###### Art. 7 Modification et rupture du contrat
 
-152.511.14
-formation puissent fréquenter, dans la mesure du possible, plusieurs services
-lors de leur formation.
-Contrat
-d'apprentissage
+<sup>1</sup> Toute modification du contrat doit être décidée en accord avec le SRHE et communiquée au SFPO.
 
-Art. 9 1Le SRHE établit le contrat d'apprentissage pour toutes les professions
-et le soumet pour signature aux deux partenaires.
-2
+<sup>2</sup> Le SRHE sollicite le SFPO avant toute décision de rupture de contrat.
 
-Conformément à la loi sur la formation professionnelle, le contrat est approuvé
-par le SFPO.
-Rémunération
+###### Art. 8 Cours interentreprises
 
-Art. 1012) La rémunération des personnes en formation est prise en charge
-par le SRHE et fixée conformément à l’arrêté fixant les salaires des apprenti-es et des stagiaires préparant une maturité professionnelle dans un des
-services de l’administration cantonale, du 10 mai 200613).
+<sup>1</sup> Le coût des cours interentreprises exigés par les ordonnances de formation est à la charge du SRHE.
 
-Encadrement
+<sup>2</sup> Le coût des cours interentreprises est à la charge des partenaires de l’administration cantonale mentionnés à l’article 2, alinéa 2.
 
-Art. 1114) 1Les formatrices et formateurs en entreprise établissent un plan de
-formation conformément à l'ordonnance de formation régissant leur profession.
-Ils apportent à leurs apprenti-e-s le soutien nécessaire.
-2
+# CHAPITRE 2 Apprenti-e-s AFP et CFC
 
-Dans le domaine commercial, le SRHE assure le suivi des personnes en
-formation. Il se tient à disposition pour toute question relative à l’apprentissage
-et sollicite le service en charge de la surveillance de l’apprentissage en cas de
-difficulté.
-3
+###### Art. 9 Quota minimum
 
-Dans les autres professions, les services assurent le suivi des personnes en
-formation. Ils informent le SRHE de toute question relative à l'apprentissage et
-sollicitent le service en charge de la surveillance de l’apprentissage en cas de
-difficulté.
-4
+<sup>1</sup> Un quota de 7% au minimum d'apprenti-e-s pour l’ensemble de l’administration est exigé.
 
-Au besoin, le SRHE intervient dans les rapports avec les représentant-e-s
-légaux / ales et les différent-e-s acteurs / trices de la formation.
-Modification
-contractuelle
+<sup>2</sup> Ce taux se calcule sur la base des effectifs en équivalent plein temps (EPT) du mois de juin de l’année précédant la rentrée scolaire concernée, du personnel administratif et d’exploitation de l’administration cantonale, du pouvoir judiciaire, des établissements cantonaux d’enseignement public, du CCFI et du secrétariat général du Grand Conseil.
 
-Art. 12 1Toute modification du contrat d'apprentissage doit être décidée en
-accord avec le SRHE et communiquée au SFPO.
-2
+<sup>3</sup> Les autres formations ou autres stages, notamment les stages de maturité professionnelle post-diplôme, en écoles supérieures (ES) ou en hautes écoles spécialisées (HES), ne sont pas pris en considération dans l’effectif des apprenti-e-s.
 
-Le SFPO et le SRHE doivent intervenir avant toute décision de rupture de
-contrat.
-Rapport de
-formation
+###### Art. 10 Places d’apprentissage
 
-Art. 13 Les formateurs en entreprise sont responsables de l'établissement
-des bilans et des évaluations. Dans les professions commerciales, ce bilan est
-avalisé par le SRHE.
+La répartition interne des places d'apprentissage au sein de l’administration cantonale est définie par les secrétaires générales et généraux et les services des départements concernés, en collaboration avec le SRHE. Le SFPO peut être associé à cette démarche.
 
-Cours
-interentreprises
+###### Art. 11 Engagement
 
-Art. 1415) 1Le coût des cours interentreprises exigés par les ordonnances de
-formation est à charge du SRHE dans la mesure définie par l'arrêté relatif au
-subventionnement des cours interentreprises dans le canton et hors du canton.
-2
+<sup>1</sup> Le SRHE se charge de la procédure d'engagement des apprenti-e-s dans le domaine commercial. Il se charge de la sélection des candidat-e-s et de leur placement dans le service concerné. Il veille à ce que les apprenti-e-s puissent fréquenter plusieurs services.
 
-Le coût des cours interentreprises est à la charge des partenaires de
-l’administration, tels que mentionnés à l’article 2, alinéa 3.
-Entrée en vigueur
+<sup>2</sup> Les entités se chargent de la procédure d’engagement et de la sélection des candidat-e-s des autres professions. Ils veillent à ce que les apprenti-e-s puissent fréquenter, dans la mesure du possible, plusieurs services.
 
-Art. 15
+###### Art. 12 Salaire
 
-1
+<sup>1</sup> Le salaire (valeur 2013) des apprenti-e-s est le suivant :
 
-Le présent arrêté entre en vigueur le 14 juin 2010.
+- 650 francs par mois la 1<sup>re</sup> année ;
+- 870 francs par mois la 2<sup>e</sup> année ;
+- 1'200 francs par mois la 3<sup>e</sup> année ;
+- 1'640 francs par mois la 4<sup>e</sup> année.
 
-12)
+<sup>2</sup> Les apprenti-e-s reçoivent un treizième salaire au mois de décembre. Lorsque l’apprentissage débute ou prend fin en cours d’année, la part du treizième salaire est calculée prorata temporis.
 
-Teneur selon A du 30 septembre 2019 (FO 2019 N° 40) avec effet au 1 er janvier 2020
-RSN 152.511.15
-14) Teneur selon A du 30 septembre 2019 (FO 2019 N° 40) avec effet au 1 er janvier 2020
-15) Teneur selon A du 30 septembre 2019 (FO 2019 N° 40) avec effet au 1 er janvier 2020
-13)
+<sup>3</sup> Le droit à l’allocation de renchérissement est réglé conformément à l’article 56 LSt, par analogie.
 
-3
+###### Art. 13 Prime
 
-152.511.14
-2
+En fin d’année scolaire, une prime de résultat peut être versée par le SRHE sur présentation des bulletins scolaires attestant d’une moyenne supérieure ou égale à 5,2 :
 
-Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
-législation neuchâteloise.
+| Moyenne des notes | Fin de 1<sup>ere</sup> année | Fin de 2<sup>ème</sup> année | Fin de 3<sup>ème</sup>année | Fin de 4<sup>ème</sup> année |
+|---|---|---|---|---|
+| 5,2 à 5,49 | CHF 80.00 | CHF 120.00 | CHF 180.00 | CHF 200.00 |
+| 5,5 à 5,7 | CHF 100.00 | CHF 150.00 | CHF 250.00 | CHF 270.00 |
+| + de 5,7 | CHF 120.00 | CHF 200.00 | CHF 300.00 | CHF 320.00 |
 
-4
+###### Art. 14 Encadrement
+
+<sup>1</sup> La ou le FFE établit un plan de formation conformément à l'ordonnance de formation régissant la profession concernée. Elle ou il apporte aux apprenti-e-s le soutien nécessaire et contacte sans attendre le SRHE pour toute question liée au suivi. Le SRHE sollicite le SFPO en cas de difficulté.
+
+<sup>2</sup> La ou le FFE est responsable de l'établissement des bilans et des évaluations.
+
+###### Art. 15 Directives
+
+Le SRHE édicte les modalités par voie de directives.
+
+# CHAPITRE 3 Stagiaires préparant une maturité professionnelle
+
+###### Art. 16 Engagement
+
+Les entités se chargent de la procédure d’engagement et de la sélection des candidat-e-s.
+
+###### Art. 17 Salaire
+
+<sup>1</sup> Le salaire (base 2013) des stagiaires préparant une maturité professionnelle est de 1'200 francs par mois.
+
+<sup>2</sup> Les stagiaires reçoivent un treizième salaire au mois de décembre. Lorsque le stage débute ou prend fin en cours d’année, la part du treizième salaire est calculée prorata temporis.
+
+<sup>3</sup> Le droit à l’allocation de renchérissement est réglé conformément à l’article 56 LSt, par analogie.
+
+###### Art. 18 Encadrement
+
+<sup>1</sup> La ou le FFE établit un plan de formation conformément à l'ordonnance de formation régissant la profession concernée. Elle ou il apporte aux stagiaires le soutien nécessaire et sollicite l’établissement responsable du contrat de formation ou le SFPO en cas de difficulté.
+
+<sup>2</sup> La ou le FFE est responsable de l'établissement des bilans et des évaluations.
+
+###### Art. 19 Directives
+
+Le SRHE édicte les modalités par voie de directives.
+
+CHAPITRE 4
+
+**Dispositions finales**
+
+###### Art. 20 Abrogations
+
+L’arrêté réglementant les places d'apprentissage offertes au sein de l'administration cantonale, du 9 juin 2010[^8], et l’arrêté fixant les salaires des apprentis et des stagiaires préparant une maturité professionnelle dans un des services de l’administration cantonale, du 10 mai 2006[^9], sont abrogés.
+
+###### Art. 21 Entrée en vigueur et publication
+
+<sup>1</sup> Le présent arrêté entre en vigueur avec effet au 1<sup>er</sup> octobre 2025.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2025 No 39
+[^2]: RS 220
+[^3]: RS 412.10
+[^4]: RSN 152.510
+[^5]: RSN 152.511
+[^6]: RSN 414.10
+[^7]: RSN 414.110
+[^8]: FO 2010 N° 23
+[^9]: FO 2006 N° 36
