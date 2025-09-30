@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.612"
 title: "Verordnung über die Führung des informatisierten Grundbuchs"
 lang: "fr"
-version: "2024-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.612/versions/3291/show_as_json"
+version: "2025-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.612/versions/3519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19104"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur la tenue du registre foncier informatisé
 
-du 17.10.2012 (état 01.03.2024)
+du 17.10.2012 (état 01.10.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -110,7 +110,7 @@ ordonne:
 
 <sup>2</sup> Les utilisateurs ont l’obligation de conclure avec le service une convention qui règle les détails, notamment le cercle des bénéficiaires du droit d’accès et, cas échéant, les droits octroyés ou données qui sont rendues accessibles à ces personnes.
 
-<sup>3</sup> Les requêtes électroniques peuvent être transmises aux registres fonciers, conformément à l'article 40 alinéa 1 ORF, par l'intermédiaire de plateformes de messagerie, au sens des articles 2 et 4 OCEl-PCPP, ou par l’intermédiaire des pages Internet de la Confédération ou du Canton.
+<sup>3</sup> Les requêtes électroniques peuvent être transmises aux registres fonciers: soit conformément à l'article 40 alinéa 1 ORF, par l'intermédiaire de plateformes de messagerie, au sens des articles 2 et 4 de l'ordonnance sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite (OCEl-PCPP), ou par l’intermédiaire des pages Internet de la Confédération ou du Canton; soit conformément à l'article 40 alinéa 2 ORF selon les règlements édictés par le Département fédéral de justice et police (DFJP). \*
 
 ###### Art. 7d \* Réquisitions
 
@@ -207,11 +207,11 @@ ordonne:
 |  | Groupe | Canton | Suisse |
 |---|---|---|---|
 | A | Personnes habilitées à dresser des actes authentiques et leurs auxiliaires | R6 avec D26 à D29 | R1\* |
-| B | Ingénieurs géomètres inscrits au registre des géomètres et leurs auxiliaires | R1 ou R2 (limité à des travaux spécifiques : R5\*) | R0 |
+| B | Ingénieurs géomètres inscrits au registre des géomètres et leurs auxiliaires | R1 ou R2 (limité à des travaux spécifiques : R5\*), avec D29 pour les ingénieurs géomètres (à l'exception des auxiliaires) \* | R0 |
 | C | Autorités cantonales | R0 à R6 avec D24 à D29\* | idem |
 | D | Autorités communales | R0 à R6 avec D24 à D29 (limité au territoire de la commune concernée)\* | R0 |
 | D1 | Teneurs de registre | R1 ou R3 avec D26 à D28b (limité au territoire de la commune concernée) | R0 |
-| E | Avocats inscrits au registre des avocats | R1 | R0 |
+| E | Avocats inscrits au registre des avocats | R5 \* | R0 |
 | F | Autorités fédérales | R0 à R6 avec D24 à D29\* | idem |
 | G-L | Banques, Société suisse de crédit hôtelier, Caisses de pension, Assurances, Institutions reconnues selon l’article 76 alinéa 1 lettre a LDFR | R1, R2 ou R5\* | idem |
 | M1 | Propriétaires déterminés | R0, R1 ou/à R6 avec D24 et D29\*/\*\* | R0 |
@@ -326,6 +326,9 @@ RCV BO/Abl. 5/2013
 | 07.02.2024 | 01.03.2024 | Art. A2-1 al. 2, a), 2. | modifié | RO/AGS 2024-019 |
 | 07.02.2024 | 01.03.2024 | Art. A2-1 al. 2, b) | modifié | RO/AGS 2024-019 |
 | 07.02.2024 | 01.03.2024 | Art. A2-1 al. 2, b), 1. | modifié | RO/AGS 2024-019 |
+| 17.09.2025 | 01.10.2025 | Art. A1-3 al. 1, Tableau, "B" / "Canton" | modifié | RO/AGS 2025-087 |
+| 17.09.2025 | 01.10.2025 | Art. A1-3 al. 1, Tableau, "E" / "Canton" | modifié | RO/AGS 2025-087 |
+| 24.09.2025 | 01.10.2025 | Art. 7c al. 3 | modifié | RO/AGS 2025-095 |
 
 # Tableau des modifications par disposition
 
@@ -356,6 +359,7 @@ RCV BO/Abl. 5/2013
 | Art. 7a | 23.12.2020 | 01.03.2021 | introduit | RO/AGS 2020-134 |
 | Art. 7b | 23.12.2020 | 01.03.2021 | introduit | RO/AGS 2020-134 |
 | Art. 7c | 23.12.2020 | 01.03.2021 | introduit | RO/AGS 2020-134 |
+| Art. 7c al. 3 | 24.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-095 |
 | Art. 7d | 23.12.2020 | 01.03.2021 | introduit | RO/AGS 2020-134 |
 | Art. 7e | 23.12.2020 | 01.03.2021 | introduit | RO/AGS 2020-134 |
 | Art. 8 al. 1 | 18.06.2014 | 27.06.2014 | modifié | BO/Abl. 26/2014 |
@@ -391,6 +395,8 @@ RCV BO/Abl. 5/2013
 | Art. A1-1 al. 3 | 07.02.2024 | 01.03.2024 | modifié | RO/AGS 2024-019 |
 | Art. A1-2 | 07.02.2024 | 01.03.2024 | introduit | RO/AGS 2024-019 |
 | Art. A1-3 | 07.02.2024 | 01.03.2024 | introduit | RO/AGS 2024-019 |
+| Art. A1-3 al. 1, Tableau, "B" / "Canton" | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-087 |
+| Art. A1-3 al. 1, Tableau, "E" / "Canton" | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-087 |
 | Titre A2 | 07.02.2024 | 01.03.2024 | modifié | RO/AGS 2024-019 |
 | Art. A2-1 al. 1 | 07.02.2024 | 01.03.2024 | modifié | RO/AGS 2024-019 |
 | Art. A2-1 al. 2, a) | 07.02.2024 | 01.03.2024 | modifié | RO/AGS 2024-019 |

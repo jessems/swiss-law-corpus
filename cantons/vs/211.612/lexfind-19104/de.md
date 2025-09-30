@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.612"
 title: "Verordnung über die Führung des informatisierten Grundbuchs"
 lang: "de"
-version: "2024-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.612/versions/3291/show_as_json"
+version: "2025-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.612/versions/3519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19104"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Führung des informatisierten Grundbuchs
 
-vom 17.10.2012 (Stand 01.03.2024)
+vom 17.10.2012 (Stand 01.10.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -110,7 +110,7 @@ verordnet:
 
 <sup>2</sup> Die Benutzer sind verpflichtet, mit der Dienststelle eine Vereinbarung abzuschliessen, in der die Einzelheiten geregelt sind, insbesondere der Kreis der Begünstigten des Zugangsrechts und gegebenenfalls die gewährten Rechte oder Daten, die ihnen zugänglich gemacht werden.
 
-<sup>3</sup> Elektronische Eingaben an die Grundbuchämter können, gemäss Artikel 40 Absatz 1 GBV, über die Zustellplattformen nach den Artikeln 2 und 4 VeÜ-ZSSV oder über die Internetseiten des Bundes oder des Kantons erfolgen.
+<sup>3</sup> Elektronische Eingaben an die Grundbuchämter können erfolgen: entweder gemäss Artikel 40 Absatz 1 GBV, über die Zustellplattformen nach den Artikeln 2 und 4 der Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren (VeÜ-ZSSV) oder über die Internetseiten des Bundes oder des Kantons; oder nach Artikel 40 Absatz 2 GBV gemäss den vom Eidgenössischen Justiz- und Polizeideartement (EJPD) erlassenen Reglementen. \*
 
 ###### Art. 7d \* Anmeldungen
 
@@ -207,11 +207,11 @@ verordnet:
 |  | Gruppe | Kanton | Schweiz |
 |---|---|---|---|
 | A | Personen, die befugt sind, öffentliche Urkunden zu erstellen und ihre Hilfspersonen | R6 mit RE26 bis RE29 | R1\* |
-| B | Im Geometerregister eingetragene Ingenieur-Geometer und ihre Hilfspersonen | R1 oder R2 (auf bestimmte Aufgaben beschränkt: R5\*) | R0 |
+| B | Im Geometerregister eingetragene Ingenieur-Geometer und ihre Hilfspersonen | R1 oder R2 (auf bestimmte Aufgaben beschränkt: R5\*), mit RE29 für Ingenieur-Geometer (ohne Hilfspersonen) \* | R0 |
 | C | Kantonale Behörden | R0 bis R6 mit RE24 bis RE29\* | idem |
 | D | Kommunale Behörden | R0 bis R6 mit RE24 bis RE29 (begrenzt auf das Gebiet der betroffenen Gemeinde)\* | R0 |
 | D1 | Registerhalter | R1 oder R3 mit RE26 bis RE28b (begrenzt auf das Gebiet der betroffenen Gemeinde) | R0 |
-| E | Im Anwaltsregister eingetragene Anwälte | R1 | R0 |
+| E | Im Anwaltsregister eingetragene Anwälte | R5 \* | R0 |
 | F | Bundesbehörden | R0 bis R6 mit RE24 bis RE29\* | idem |
 | G-L | Banken, Schweizerische Gesellschaft für Hotelkredit, Pensionskassen, Versicherungen, Anerkannte Institutionen nach Artikel 76 Absatz 1 Buchstabe a BGBB | R1, R2 oder R5\* | idem |
 | M1 | Bestimmte Eigentümer | R0, R1 oder/bis R6 mit RE24 und RE29\*/\*\* | R0 |
@@ -326,6 +326,9 @@ CSW BO/Abl. 5/2013
 | 07.02.2024 | 01.03.2024 | Art. A2-1 Abs. 2, a), 2. | geändert | RO/AGS 2024-019 |
 | 07.02.2024 | 01.03.2024 | Art. A2-1 Abs. 2, b) | geändert | RO/AGS 2024-019 |
 | 07.02.2024 | 01.03.2024 | Art. A2-1 Abs. 2, b), 1. | geändert | RO/AGS 2024-019 |
+| 17.09.2025 | 01.10.2025 | Art. A1-3 Abs. 1, Tabelle, "B" / "Kanton" | geändert | RO/AGS 2025-087 |
+| 17.09.2025 | 01.10.2025 | Art. A1-3 Abs. 1, Tabelle, "E" / "Kanton" | geändert | RO/AGS 2025-087 |
+| 24.09.2025 | 01.10.2025 | Art. 7c Abs. 3 | geändert | RO/AGS 2025-095 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -356,6 +359,7 @@ CSW BO/Abl. 5/2013
 | Art. 7a | 23.12.2020 | 01.03.2021 | eingefügt | RO/AGS 2020-134 |
 | Art. 7b | 23.12.2020 | 01.03.2021 | eingefügt | RO/AGS 2020-134 |
 | Art. 7c | 23.12.2020 | 01.03.2021 | eingefügt | RO/AGS 2020-134 |
+| Art. 7c Abs. 3 | 24.09.2025 | 01.10.2025 | geändert | RO/AGS 2025-095 |
 | Art. 7d | 23.12.2020 | 01.03.2021 | eingefügt | RO/AGS 2020-134 |
 | Art. 7e | 23.12.2020 | 01.03.2021 | eingefügt | RO/AGS 2020-134 |
 | Art. 8 Abs. 1 | 18.06.2014 | 27.06.2014 | geändert | BO/Abl. 26/2014 |
@@ -391,6 +395,8 @@ CSW BO/Abl. 5/2013
 | Art. A1-1 Abs. 3 | 07.02.2024 | 01.03.2024 | geändert | RO/AGS 2024-019 |
 | Art. A1-2 | 07.02.2024 | 01.03.2024 | eingefügt | RO/AGS 2024-019 |
 | Art. A1-3 | 07.02.2024 | 01.03.2024 | eingefügt | RO/AGS 2024-019 |
+| Art. A1-3 Abs. 1, Tabelle, "B" / "Kanton" | 17.09.2025 | 01.10.2025 | geändert | RO/AGS 2025-087 |
+| Art. A1-3 Abs. 1, Tabelle, "E" / "Kanton" | 17.09.2025 | 01.10.2025 | geändert | RO/AGS 2025-087 |
 | Titel A2 | 07.02.2024 | 01.03.2024 | geändert | RO/AGS 2024-019 |
 | Art. A2-1 Abs. 1 | 07.02.2024 | 01.03.2024 | geändert | RO/AGS 2024-019 |
 | Art. A2-1 Abs. 2, a) | 07.02.2024 | 01.03.2024 | geändert | RO/AGS 2024-019 |
