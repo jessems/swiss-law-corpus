@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "814.0"
 title: "Gesetz über die Einführung der Bundesgesetze über den Umweltschutz und über den Schutz der Gewässer"
 lang: "de"
-version: "2023-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/814.0/versions/1589/show_as_json"
+version: "2025-10-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/814.0/versions/1590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2454"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung der Bundesgesetze über den Umweltschutz und üb
 
 (Umwelt- und Gewässerschutzgesetz; UGsG)
 
-vom 16.02.2004 (Stand 01.06.2023)
+vom 16.02.2004 (Stand 01.10.2025)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -515,15 +515,7 @@ Das Departement Bau und Volkswirtschaft kann zu diesem Zweck Förderprogramme au
 - b) die Überprüfung der Düngerbilanz[^31]:
 - c) \* die Ausnahmebewilligung der Anwendung von Düngern im Wald.
 
-###### Art. 63 Eingriffe in Fliessgewässer
-
-<sup>1</sup> Das Tiefbauamt vollzieht die Bestimmungen des Bundesgesetzes über den Schutz der Gewässer betreffend:
-
-- a) Die Verbauung, die Korrektion, das Überdecken und das Eindolen von Fliessgewässern;[^32]
-- b) das Spülen und Entleeren von Stauräumen sowie die Rückgabe von Treibgut ins Gewässer;[^33]
-- c) das Ausbeuten von Kies, Sand und anderem Material in Fliessgewässern;[^34]
-- d) die Sicherung angemessener Restwassermengen;[^35]
-- e) die Entnahme und Einleitung von Wasser oder Abwasser.[^36]
+###### Art. 63 \* …
 
 ## (3.2.) II. Finanzierung
 
@@ -600,7 +592,7 @@ bemessen. Für wirksame Retentionsmassnahmen werden Reduktionen der Gebühren ge
 
 ###### Art. 75 Provisorische Grundwasserschutzzonen
 
-<sup>1</sup> Liegt ein Vorhaben, das nach Art. 79 ff. bewilligungspflichtig ist, in einem Gebiet, für welches die Grundwasserschutzzonen und -areale erst provisorisch ausgeschieden sind und kann nicht ausgeschlossen werden, dass das Vorhaben dem Grundwasserschutz widerspricht, erlässt der Gemeinderat eine Planungszone gemäss Baugesetz[^37].
+<sup>1</sup> Liegt ein Vorhaben, das nach Art. 79 ff. bewilligungspflichtig ist, in einem Gebiet, für welches die Grundwasserschutzzonen und -areale erst provisorisch ausgeschieden sind und kann nicht ausgeschlossen werden, dass das Vorhaben dem Grundwasserschutz widerspricht, erlässt der Gemeinderat eine Planungszone gemäss Baugesetz[^32].
 
 <sup>2</sup> Die zuständigen Stellen, in deren Interesse die provisorische Schutzzone ausgeschieden worden ist, prüfen, ob das Gebiet aus dem Schutz entlassen werden kann. Ist dies nicht möglich, so ist unverzüglich das für einen definitiven Schutz erforderliche Verfahren nach Art. 71 einzuleiten.
 
@@ -616,7 +608,7 @@ bemessen. Für wirksame Retentionsmassnahmen werden Reduktionen der Gebühren ge
 
 ###### Art. 79 Grundsatz
 
-<sup>1</sup> Für den Neu- und Umbau von Bauten und Anlagen ist eine Bewilligung im Sinne des Gewässerschutzgesetzes[^38] erforderlich. Eine solche ist auch erforderlich für bauliche Änderungen und für Nutzungsänderungen sowie für Änderungen im Maschinenpark oder bei betrieblichen Abläufen in Industrie-, Gewerbe- und Dienstleistungsbetrieben, sofern sie Auswirkungen auf Menge oder Zusammensetzung des Abwassers haben. Reine Unterhaltsmassnahmen an bestehenden Bauten und Anlagen bedürfen keiner gewässerschutzrechtlichen Bewilligung.
+<sup>1</sup> Für den Neu- und Umbau von Bauten und Anlagen ist eine Bewilligung im Sinne des Gewässerschutzgesetzes[^33] erforderlich. Eine solche ist auch erforderlich für bauliche Änderungen und für Nutzungsänderungen sowie für Änderungen im Maschinenpark oder bei betrieblichen Abläufen in Industrie-, Gewerbe- und Dienstleistungsbetrieben, sofern sie Auswirkungen auf Menge oder Zusammensetzung des Abwassers haben. Reine Unterhaltsmassnahmen an bestehenden Bauten und Anlagen bedürfen keiner gewässerschutzrechtlichen Bewilligung.
 
 <sup>2</sup> Die Gesuche werden unter Vorbehalt von Art. 80 und 81 durch die Gemeinden behandelt. Baubewilligungen dürfen nur erteilt werden, wenn die Liegenschaft abwassertechnisch saniert ist. Die abwassertechnische Sanierung einer Liegenschaft mittels Einzelreinigungsanlage oder Stapelung/Abfuhr des Abwassers bedarf der Zustimmung des Amtes für Umwelt.
 
@@ -641,7 +633,7 @@ bemessen. Für wirksame Retentionsmassnahmen werden Reduktionen der Gebühren ge
 
 ###### Art. 81 Versickerung von nicht verschmutztem Abwasser
 
-<sup>1</sup> Die Gemeinde bewilligt die Versickerung von nicht verschmutztem Abwasser[^39].
+<sup>1</sup> Die Gemeinde bewilligt die Versickerung von nicht verschmutztem Abwasser[^34].
 
 <sup>2</sup> In folgenden Fällen ist das Amt für Umwelt zuständig:
 
@@ -655,11 +647,11 @@ bemessen. Für wirksame Retentionsmassnahmen werden Reduktionen der Gebühren ge
 
 ###### Art. 82 Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege.[^40]
+<sup>1</sup> Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege.[^35]
 
 <sup>2</sup> Gegen Beschlüsse der Gemeinderäte kann beim Departement Bau und Volkswirtschaft Rekurs erhoben werden. \*
 
-<sup>3</sup> Die Koordination im Rechtsmittelverfahren richtet sich nach dem Baugesetz.[^41]
+<sup>3</sup> Die Koordination im Rechtsmittelverfahren richtet sich nach dem Baugesetz.[^36]
 
 ###### Art. 83 Ersatzvornahme
 
@@ -679,11 +671,11 @@ bemessen. Für wirksame Retentionsmassnahmen werden Reduktionen der Gebühren ge
 
 ###### Art. 85 Strafbestimmungen
 
-<sup>1</sup> Wer den bundesrechtlichen Vorschriften über den Umwelt- und Gewässerschutz[^42][^43], diesem Gesetz oder den darauf gestützen Verordnungen oder Verfügungen zuwiderhandelt, wird, soweit keine anderen Strafbestimmungen zur Anwendung kommen, mit Busse bis zu Fr. 100 000.– bestraft. \*
+<sup>1</sup> Wer den bundesrechtlichen Vorschriften über den Umwelt- und Gewässerschutz[^37][^38], diesem Gesetz oder den darauf gestützen Verordnungen oder Verfügungen zuwiderhandelt, wird, soweit keine anderen Strafbestimmungen zur Anwendung kommen, mit Busse bis zu Fr. 100 000.– bestraft. \*
 
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>3</sup> Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht[^44] sind sinngemäss anwendbar. \*
+<sup>3</sup> Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht[^39] sind sinngemäss anwendbar. \*
 
 <sup>4</sup> … \*
 
@@ -695,7 +687,7 @@ bemessen. Für wirksame Retentionsmassnahmen werden Reduktionen der Gebühren ge
 
 ###### Art. 87 Anpassung an das neue Recht
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind widersprechende Bestimmungen in kantonalen oder kommunalen Erlassen[^45] aufgehoben; an ihrer Stelle gelten die entsprechenden Bestimmungen dieses Gesetzes. Abs. 2 bleibt vorbehalten.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind widersprechende Bestimmungen in kantonalen oder kommunalen Erlassen[^40] aufgehoben; an ihrer Stelle gelten die entsprechenden Bestimmungen dieses Gesetzes. Abs. 2 bleibt vorbehalten.
 
 <sup>2</sup> Grundwasserschutzzonen-Reglemente, die vor Inkrafttreten dieses Gesetzes genehmigt worden sind, bleiben bis zu ihrer Anpassung an die Bestimmungen dieses Gesetzes in Kraft. Die öffentliche Auflage der angepassten Reglemente hat bis spätestens zehn Jahre nach Inkrafttreten dieses Gesetzes zu erfolgen.
 
@@ -707,9 +699,9 @@ bemessen. Für wirksame Retentionsmassnahmen werden Reduktionen der Gebühren ge
 
 ###### Art. 89 Referendum und Inkrafttreten
 
-<sup>1</sup> Das Gesetz untersteht dem fakultativen Referendum.[^46]
+<sup>1</sup> Das Gesetz untersteht dem fakultativen Referendum.[^41]
 
-<sup>2</sup> Der Regierungsrat bestimmt, unter Vorbehalt der Genehmigung von Art. 84 durch den Bundesrat, das Inkrafttreten dieses Gesetzes.[^47]
+<sup>2</sup> Der Regierungsrat bestimmt, unter Vorbehalt der Genehmigung von Art. 84 durch den Bundesrat, das Inkrafttreten dieses Gesetzes.[^42]
 
 Lf. Nr. / Abl. 913
 
@@ -760,6 +752,7 @@ Lf. Nr. / Abl. 913
 | 31.10.2022 | 01.06.2023 | Art. 86 Abs. 2 | aufgehoben | 1473 / 04.11.2022 |
 | 31.10.2022 | 01.06.2023 | Art. 86 Abs. 3 | aufgehoben | 1473 / 04.11.2022 |
 | 31.10.2022 | 01.06.2023 | Art. 86 Abs. 4 | aufgehoben | 1473 / 04.11.2022 |
+| 16.06.2025 | 01.10.2025 | Art. 63 | aufgehoben | 1514/19.09.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -791,6 +784,7 @@ Lf. Nr. / Abl. 913
 | Art. 62 | 05.05.2008 | 01.01.2009 | Titel geändert | 1087 / 2007, S. 1280; 2008, S. 395 |
 | Art. 62 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 62 Abs. 1, c) | 05.05.2008 | 01.01.2009 | eingefügt | 1087 / 2007, S. 1280; 2008, S. 395 |
+| Art. 63 | 16.06.2025 | 01.10.2025 | aufgehoben | 1514/19.09.2025 |
 | Art. 69 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 71 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 71 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
@@ -840,19 +834,14 @@ Lf. Nr. / Abl. 913
 [^29]: Vgl. Art. 4 GSchG
 [^30]: Art. 51 GSchG
 [^31]: Art. 14 Abs. 1 GSchG
-[^32]: Art. 37 f. GSchG
-[^33]: Art. 40 f. GSchG
-[^34]: Art. 44 GSchG
-[^35]: Art. 29 ff. GSchG
-[^36]: Art. 42 GSchG
-[^37]: Art. 54 f. (bGS 721.1)
-[^38]: Art. 17 f. GSchG
-[^39]: Vgl. die Definition des Begriffs «verschmutztes Abwasser» in Art. 56 dieses Gesetzes
-[^40]: VRPG (bGS 143.1)
-[^41]: Art. 98 f. (bGS 721.1)
-[^42]: SR 814.01
-[^43]: SR 814.20
-[^44]: SR 313.0
-[^45]: Insbesondere: Gesetz vom 24. April 1994 über die Einführung des Bundesgesetzes über den Umweltschutz und über den Schutz der Gewässer (lf. Nr. 499)
-[^46]: Die Referendumsfrist ist am 20. April 2004 unbenutzt abgelaufen.
-[^47]: 1. Oktober 2005 (ausgenommen Art. 77 und 78; vgl. RRB vom 16. August 2005).
+[^32]: Art. 54 f. (bGS 721.1)
+[^33]: Art. 17 f. GSchG
+[^34]: Vgl. die Definition des Begriffs «verschmutztes Abwasser» in Art. 56 dieses Gesetzes
+[^35]: VRPG (bGS 143.1)
+[^36]: Art. 98 f. (bGS 721.1)
+[^37]: SR 814.01
+[^38]: SR 814.20
+[^39]: SR 313.0
+[^40]: Insbesondere: Gesetz vom 24. April 1994 über die Einführung des Bundesgesetzes über den Umweltschutz und über den Schutz der Gewässer (lf. Nr. 499)
+[^41]: Die Referendumsfrist ist am 20. April 2004 unbenutzt abgelaufen.
+[^42]: 1. Oktober 2005 (ausgenommen Art. 77 und 78; vgl. RRB vom 16. August 2005).
