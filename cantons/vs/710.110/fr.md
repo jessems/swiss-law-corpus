@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "710.110"
 title: "Beschluss über die Entschädigungen der Mitglieder des Expertenkollegiums in Enteignungssachen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/710.110/versions/1165/show_as_json"
+version: "2025-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/710.110/versions/3517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19399"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>fixant les indemnités dues aux membres du collège d'experts en matière d'expropriation
 
-du 05.11.2008 (état 01.01.2009)
+du 05.11.2008 (état 01.10.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -23,9 +23,9 @@ vu l'article 68 de la loi sur les expropriations du 8 mai 2008 (LcEx);
 
 attendu que le collège d'experts en matière d'expropriation est une autorité de décision de première instance à caractère hautement technique;
 
-sur la proposition du Département des finances, des institutions et de la sécurité,
+sur la proposition du département en charge des institutions, \*
 
-arrête :
+arrête:
 
 ###### Art. 1 Séances et vacations
 
@@ -52,7 +52,7 @@ arrête :
 
 ###### Art. 4 Versement
 
-<sup>1</sup> Le versement des indemnités intervient sur la base de décomptes périodiques établis par les experts; ces décomptes sont visés par le président du collège d'experts et par le président de la commission.
+<sup>1</sup> Le versement des indemnités intervient sur la base de décomptes périodiques établis par les experts; ces décomptes sont visés par le président du collège d'experts et par le chef du service des affaires intérieures et communales. \*
 
 ###### Art. 5 Publication et entrée en vigueur
 
@@ -68,10 +68,14 @@ RCV BO/Abl. 47/2008
 |---|---|---|---|---|
 | 05.11.2008 | 01.01.2009 | Acte législatif | première version | BO/Abl. 47/2008 |
 | 18.06.2008 | 01.01.2008 | Art. 2 al. 1 | modifié | BO/Abl. 28/2008 |
+| 17.09.2025 | 01.10.2025 | Préambule | modifié | RO/AGS 2025-090 |
+| 17.09.2025 | 01.10.2025 | Art. 4 al. 1 | modifié | RO/AGS 2025-090 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 05.11.2008 | 01.01.2009 | première version | BO/Abl. 47/2008 |
+| Préambule | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-090 |
 | Art. 2 al. 1 | 18.06.2008 | 01.01.2008 | modifié | BO/Abl. 28/2008 |
+| Art. 4 al. 1 | 17.09.2025 | 01.10.2025 | modifié | RO/AGS 2025-090 |
