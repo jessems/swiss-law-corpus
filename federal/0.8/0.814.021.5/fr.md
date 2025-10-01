@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2024-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20241111/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20241111-fr-xml-1.xml"
+version: "2025-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20251002/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20251002-fr-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 7 novembre 2018
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2019
 
-(État le 11 novembre 2024)
+(État le 2 octobre 2025)
 
 Texte original
 
@@ -319,7 +319,7 @@ Toute Partie peut, à tout moment avant l’entrée en vigueur du présent Amend
 
 (Suivent les signatures)
 
-Champ d’application le 11 novembre 2024
+Champ d’application le 2 octobre 2025
 
 | États parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -328,6 +328,7 @@ Champ d’application le 11 novembre 2024
 | Allemagne** | 14 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Andorre | 23 janvier | 2019 | 23 avril | 2019 |
 | Angola | 16 novembre | 2020 | 14 février | 2021 |
+| Arabie Saoudite | 10 septembre | 2025 | 9 décembre | 2025 |
 | Argentine | 22 novembre | 2019 | 20 février | 2020 |
 | Arménie | 2 mai | 2019 | 31 juillet | 2019 |
 | Australie | 27 octobre | 2017 | 1<sup>er</sup> janvier | 2019 |
@@ -345,6 +346,7 @@ Champ d’application le 11 novembre 2024
 | Bosnie et Herzégovine | 26 mai | 2021 | 24 août | 2021 |
 | Botswana | 19 septembre | 2020 | 18 décembre | 2020 |
 | Brésil | 19 octobre | 2022 | 17 janvier | 2023 |
+| Brunéi | 18 septembre | 2025 | 17 décembre | 2025 |
 | Bulgarie | 1<sup>er</sup> mai | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Burkina Faso | 26 juillet | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Burundi | 26 mars | 2021 | 24 juin | 2021 |
@@ -427,6 +429,7 @@ Champ d’application le 11 novembre 2024
 | Mozambique | 16 janvier | 2020 | 15 avril | 2020 |
 | Namibie | 16 mai | 2019 | 14 août | 2019 |
 | Nauru | 3 novembre | 2022 | 1<sup>er</sup> février | 2023 |
+| Népal | 6 août | 2025 | 4 novembre | 2025 |
 | Nicaragua | 30 septembre | 2020 | 29 décembre | 2020 |
 | Niger | 29 août | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Nigéria | 20 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -438,6 +441,7 @@ Champ d’application le 11 novembre 2024
 | Ouganda | 21 juin | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Palaos | 29 août | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Panama | 28 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Papouasie-Nouvelle-Guinée | 12 novembre | 2024 | 10 février | 2025 |
 | Paraguay | 1<sup>er</sup> novembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Pays-Bas | 8 février | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Pérou | 7 août | 2019 | 5 novembre | 2019 |
@@ -452,6 +456,7 @@ Champ d’application le 11 novembre 2024
 | Île de Man | 25 février | 2021 | 25 février | 2021 |
 | Russie | 3 octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Rwanda | 23 mai | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Saint-Kitts-et-Nevis | 29 août | 2025 | 27 novembre | 2025 |
 | Saint-Marin | 20 octobre | 2020 | 18 janvier | 2021 |
 | Saint-Siège* | 17 juin | 2020 A | 15 septembre | 2020 |
 | Saint-Vincent-et-les Grenadines | 7 novembre | 2022 | 5 février | 3023 |
@@ -488,7 +493,7 @@ Champ d’application le 11 novembre 2024
 | Vietnam | 27 septembre | 2019 | 26 décembre | 2019 |
 | Zambie | 15 mars | 2021 | 13 juin | 2021 |
 | Zimbabwe | 18 octobre | 2022 | 16 janvier | 2023 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.<sup>b</sup> L’Amendement au Protocole de Montréal ne s’applique pas aux Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org , ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.<sup>b</sup> L’Amendement au Protocole de Montréal ne s’applique pas aux Tokélaou. |  |  |  |  |
 
 [^1]: RS 0.814.021
 [^2]: RS 0.814.021.4
