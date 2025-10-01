@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2024-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20241111/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20241111-de-xml-1.xml"
+version: "2025-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20251002/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20251002-de-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 11. November 2024)
+(Stand am 2. Oktober 2025)
 
 Übersetzung
 
@@ -318,7 +318,7 @@ Jede Vertragspartei kann jederzeit vor Inkrafttreten dieser Änderung für sie e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 11. November 2024
+Geltungsbereich am 2. Oktober 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten <br> |  |
 |---|---|---|---|---|
@@ -343,6 +343,7 @@ Geltungsbereich am 11. November 2024
 | Bosnien und Herzegowina | 26. Mai | 2021 | 24. August | 2021 |
 | Botsuana | 19. September | 2020 | 18. Dezember | 2020 |
 | Brasilien | 19. Oktober | 2022 | 17. Januar | 2023 |
+| Brunei | 18. September | 2025 | 17. Dezember | 2025 |
 | Bulgarien | 1. Mai | 2018 | 1. Januar | 2019 |
 | Burkina Faso | 26. Juli | 2018 | 1. Januar | 2019 |
 | Burundi | 26. März | 2021 | 24. Juni | 2021 |
@@ -420,6 +421,7 @@ Geltungsbereich am 11. November 2024
 | Mosambik | 16. Januar | 2020 | 15. April | 2020 |
 | Namibia | 16. Mai | 2019 | 14. August | 2019 |
 | Nauru | 3. November | 2022 | 1. Februar | 2023 |
+| Nepal | 6. August | 2025 | 4. November | 2025 |
 | Neuseeland <sup>b</sup> | 3. Oktober | 2019 | 1. Januar | 2020 |
 | Cook-Inseln | 22. August | 2019 | 20. November | 2019 |
 | Niue | 24. April | 2018 | 1. Januar | 2019 |
@@ -433,6 +435,7 @@ Geltungsbereich am 11. November 2024
 | Österreich | 27. September | 2018 | 1. Januar | 2019 |
 | Palau | 29. August | 2017 | 1. Januar | 2019 |
 | Panama | 28. September | 2018 | 1. Januar | 2019 |
+| Papua-Neuguinea | 12. November | 2024 | 10. Februar | 2025 |
 | Paraguay | 1. November | 2018 | 1. Januar | 2019 |
 | Peru | 7. August | 2019 | 5. November | 2019 |
 | Philippinen | 3. November | 2022 | 1. Februar | 2023 |
@@ -446,6 +449,7 @@ Geltungsbereich am 11. November 2024
 | Samoa | 23. März | 2018 | 1. Januar | 2019 |
 | San Marino | 20. Oktober | 2020 | 18. Januar | 2021 |
 | São Tomé und Príncipe | 4. Oktober | 2019 | 2. Januar | 2020 |
+| Saudi-Arabien | 10. September | 2025 | 9. Dezember | 2025 |
 | Schweden | 17. November | 2017 | 1. Januar | 2019 |
 | Schweiz | 7. November | 2018 | 1. Januar | 2019 |
 | Senegal | 31. August | 2018 | 1. Januar | 2019 |
@@ -459,6 +463,7 @@ Geltungsbereich am 11. November 2024
 | Somalia | 27. November | 2019 | 25. Februar | 2020 |
 | Spanien | 9. Juni | 2023 | 7. September | 2023 |
 | Sri Lanka | 28. September | 2018 | 1. Januar | 2019 |
+| St. Kitts und Nevis | 29. August | 2025 | 27. November | 2025 |
 | St. Lucia | 2. November | 2021 | 31. Januar | 2022 |
 | St. Vincent und die Grenadinen | 7. November | 2022 | 5. Februar | 3023 |
 | Südafrika | 1. August | 2019 | 30. Oktober | 2019 |
