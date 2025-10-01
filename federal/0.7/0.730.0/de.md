@@ -4,8 +4,8 @@ sr: "0.730.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734"
 title: "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)"
 lang: "de"
-version: "2025-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20250903/de/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20250903-de-xml-1.xml"
+version: "2025-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20251002/de/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20251002-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vertrag<br>über die Energiecharta
 
 Abgeschlossen in Lissabon am 17. Dezember 1994 <br>Von der Bundesversammlung genehmigt am 14. Dezember 1995[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 19. September 1996 <br>In Kraft getreten für die Schweiz am 16. April 1998
 
-(Stand am 3. September 2025)
+(Stand am 2. Oktober 2025)
 
 *Präambel*
 
@@ -1003,7 +1003,7 @@ Anlage EM I
 |  |  | 28.44.40 | andere radioaktive Elemente, Isotope und Verbindungen als die der Unterposition 28.44.10, 28.44.20 oder 28.44.30 |
 |  |  | 28.44.50 | verbrauchte (bestrahlte) Brennstoffelemente (Kartuschen) von Kernreaktoren |
 |  |  | 28.45.10 | schweres Wasser (Deuteriumoxid) |
-| Kohle, Erdgas, <br>Erdöl und Erdölerzeugnisse, <br>elektrischer <br>Strom | 27.01<br> 27.02 | Steinkohle, Steinkohlebriketts und ähnliche aus Steinkohle gewonnene feste Brennstoffe Braunkohle, auch agglomeriert, ausgenommen Gagat (Jett) |  |
+| Kohle, Erdgas,<br>Erdöl und Erdölerzeugnisse,<br>elektrischer<br>Strom | 27.01<br> 27.02 | Steinkohle, Steinkohlebriketts und ähnliche aus Steinkohle gewonnene feste Brennstoffe Braunkohle, auch agglomeriert, ausgenommen Gagat (Jett) |  |
 |  | 27.03 | Torf (einschliesslich Torfstreu), auch agglomeriert |  |
 |  | 27.04 | Koks und Schwelkoks, aus Steinkohle, Braunkohle oder Torf, auch agglomeriert; Retortenkohle |  |
 |  | 27.05 | Steinkohlengas, Wassergas, Generatorgas, Schwachgas und ähnliche Gase, ausgenommen Erdgas und andere gasförmige Kohlenwasserstoffe |  |
@@ -2208,9 +2208,9 @@ Geschehen zu Lissabon am 17. Dezember 1994.
 
 Die im Zusammenhang mit der Annahme dieser Änderung angenommenen Beschlüsse sind Bestandteil des Vertrags über die Energiecharta.
 
-Geltungsbereich am 24. Juli 2025
+Geltungsbereich am 2. Oktober 2025
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 22. März | 2013 B | 20. Juni | 2013 |
 | Albanien | 12. Februar | 1998 | 13. Mai | 1998 |
@@ -2233,7 +2233,6 @@ Geltungsbereich am 24. Juli 2025
 | Kroatien | 9. Dezember | 1997 | 16. April | 1998 |
 | Lettland | 15. Januar | 1996 | 16. April | 1998 |
 | Liechtenstein | 12. Dezember | 1997 | 16. April | 1998 |
-| Litauen | 14. September | 1998 | 13. Dezember | 1998 |
 | Malta | 30. Mai | 2001 | 28. August | 2001 |
 | Moldau | 22. Juni | 1996 | 16. April | 1998 |
 | Mongolei | 19. November | 1999 B | 17. Februar | 2000 |
@@ -2242,7 +2241,7 @@ Geltungsbereich am 24. Juli 2025
 | Österreich | 16. Dezember | 1997 | 16. April | 1998 |
 | Rumänien | 12. August | 1997 | 16. April | 1998 |
 | Schweden | 16. Dezember | 1997 | 16. April | 1998 |
-| Schweiz | 19. September | 1996 | 16. April | 1998 |
+| Schweiz* | 19. September | 1996 | 16. April | 1998 |
 | Slowakei | 16. Oktober | 1995 | 16. April | 1998 |
 | Tadschikistan | 25. Juni | 1997 | 16. April | 1998 |
 | Tschechische Republik | 17. Juni | 1996 | 16. April | 1998 |
@@ -2252,6 +2251,18 @@ Geltungsbereich am 24. Juli 2025
 | Ungarn | 8. April | 1998 | 7. Juli | 1998 |
 | Usbekistan | 12. März | 1996 | 16. April | 1998 |
 | Zypern | 16. Januar | 1998 | 16. April | 1998 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite des Sekretariats der Energiecharta: <br> www.energycharter.org/media/all-news/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+
+Erklärung
+
+Schweiz
+
+Mit der Erklärung vom 29. September 2025, die am 2. Oktober 2025 eingegangen ist, hat die Schweiz dem Sekretariat der Energiecharta der guten Ordnung halber mitgeteilt, dass sie ihre Rechte gemäss Artikel 17 des Vertrags über die Energiecharta ausübt und die Vorteile aus Teil III des Vertrags über die Energiecharta verweigert:
+
+- 1. einer juristischen Person, wenn Staatsbürger oder Staatsangehörige der Russischen Föderation oder der Republik Belarus Eigentümer dieser juristischen Person sind oder diese kontrollieren und wenn diese juristische Person keine nennenswerte Geschäftstätigkeit im Gebiet der Vertragspartei oder vormaligen Vertragspartei ausübt, in der sie gegründet wurde, gemäss Artikel 17 Absatz 1 des Vertrags über die Energiecharta; und
+- 2. einer Investition eines Investors aus der Russischen Föderation oder aus der Republik Belarus, gemäss Artikel 17 Absatz 2 lit. b) des Vertrags über die Energiecharta.
+
+Die Schweizerische Eidgenossenschaft hat im Zusammenhang mit der militärischen Aggression der Russischen Föderation gegen die Ukraine, und im Zusammenhang der belarussischen Unterstützung dieser militärischen Aggression, Massnahmen beschlossen und behält diese bei. Diese Massnahmen (i) verbieten Transaktionen mit Investoren aus der Russischen Föderation und der Republik Belarus oder (ii) würden verletzt oder umgangen, falls die Vorteile aus Teil III des Vertrags über die Energiecharta Investoren aus der Russischen Föderation und der Republik Belarus oder deren Investitionen gewährt würden.
 
 [^1]: AS 1998 2733
 [^2]: Worte gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).

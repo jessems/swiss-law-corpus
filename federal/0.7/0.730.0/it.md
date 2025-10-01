@@ -4,8 +4,8 @@ sr: "0.730.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734"
 title: "Trattato del 17 dicembre 1994 sulla Carta dell'energia (con allegati, decisioni e atto finale)"
 lang: "it"
-version: "2025-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20250903/it/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20250903-it-xml-1.xml"
+version: "2025-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20251002/it/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20251002-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Trattato sulla Carta dell’energia
 
 Concluso a Lisbona il 17 dicembre 1994<br>Approvato dall’Assemblea federale il 14 dicembre 1995[^1]<br>Ratificato dalla Svizzera con strumento depositato il 19 settembre 1996<br>Entrato in vigore per la Svizzera il 16 aprile 1998
 
-(Stato 3 settembre 2025)
+(Stato 2 ottobre 2025)
 
 *Preambolo,*
 
@@ -2187,7 +2187,7 @@ Fatto a Lisbona il diciassettesimo giorno del mese di dicembre dell’anno mille
 
 Le decisioni adottate in relazione all’adozione della presente modifica costituiscono parte integrante del trattato sulla Carta dell’energia.
 
-Campo d’applicazione il 24 luglio 2025
+Campo d’applicazione il 2 ottobre 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -2214,7 +2214,6 @@ Campo d’applicazione il 24 luglio 2025
 | Kirghizistan | 7 luglio | 1997 | 16 aprile | 1998 |
 | Lettonia | 15 gennaio | 1996 | 16 aprile | 1998 |
 | Liechtenstein | 12 dicembre | 1997 | 16 aprile | 1998 |
-| Lituania | 14 settembre | 1998 | 13 dicembre | 1998 |
 | Macedonia del Nord | 27 marzo | 1998 A | 25 giugno | 1998 |
 | Malta | 30 maggio | 2001 | 28 agosto | 2001 |
 | Moldova | 22 giugno | 1996 | 16 aprile | 1998 |
@@ -2223,7 +2222,7 @@ Campo d’applicazione il 24 luglio 2025
 | Romania | 12 agosto | 1997 | 16 aprile | 1998 |
 | Slovacchia | 16 ottobre | 1995 | 16 aprile | 1998 |
 | Svezia | 16 dicembre | 1997 | 16 aprile | 1998 |
-| Svizzera | 19 settembre | 1996 | 16 aprile | 1998 |
+| Svizzera* | 19 settembre | 1996 | 16 aprile | 1998 |
 | Tagikistan | 25 giugno | 1997 | 16 aprile | 1998 |
 | Turchia | 5 aprile | 2001 | 4 luglio | 2001 |
 | Turkmenistan | 17 luglio | 1997 | 16 aprile | 1998 |
@@ -2231,35 +2230,47 @@ Campo d’applicazione il 24 luglio 2025
 | Ungheria | 8 aprile | 1998 | 7 luglio | 1998 |
 | Uzbekistan | 12 marzo | 1996 | 16 aprile | 1998 |
 | Yemen | 31 ottobre | 2018 A | 29 gennaio | 2019 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. Il testo, in inglese, può essere consultato sul sito Internet del Segretariato della Carta dell’energia: www.energycharter.org/media/all-news oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+
+Dichiarazione
+
+Svizzera
+
+Con la dichiarazione del 29 settembre 2025, pervenuta il 2 ottobre 2025, la Svizzera ha informato il Segretariato della Carta dell’energia, per motivi di buon ordine, che intende esercitare i diritti di cui all’articolo 17 del Trattato sulla Carta dell’energia, e rifiutare i vantaggi della parte III del suddetto Trattato:
+
+- 1. a una persona giuridica se essa è di proprietà o controllata da persone aventi la cittadinanza o la nazionalità della Federazione Russa o della Repubblica di Bielorussia e se detta persona non ha attività commerciali rilevanti nell’area della Parte contraente, o di una ex Parte contraente, in cui è organizzata, secondo l’articolo 17 paragrafo 1 del Trattato sulla Carta dell’energia; e
+- 2. a un investimento di un investitore della Federazione Russa o della Repubblica di Bielorussia secondo l’articolo 17 paragrafo 2 lettera b del Trattato.
+
+La Confederazione Svizzera ha adottato e mantiene misure nei confronti sia della Federazione Russa per la sua aggressione militare contro l’Ucraina e sia della Repubblica di Bielorussia per il suo sostegno a tale aggressione. Tali misure (i) vietano operazioni con investitori della Federazione Russa e della Repubblica di Bielorussia; e (ii) sarebbero violate o aggirate se i vantaggi previsti dalla parte III del Trattato venissero estesi a investitori della Federazione Russa e della Repubblica di Bielorussia o ai loro investimenti.
 
 [^1]: RU 1998 2733
-[^2]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^3]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^4]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^5]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^2]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^3]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^4]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^5]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^6]: RS 0.515.03
 [^7]: RS 0.814.01
 [^8]: RS 0.814.32
-[^9]: Nuovo testo giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^10]: Introdotto dall’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^11]: Nuovo testo giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^12]: Espr. inserita dall’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^13]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461). Di detta modifica è tenuto conto in tutto il presente testo.
-[^14]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^15]: Cifra inserita dall’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^16]: Espr. inserita dall’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^17]: Nuovo testo della parte di frase giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^9]: Nuovo testo giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^10]: Introdotto dall'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^11]: Nuovo testo giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^12]: Espr. inserita dall'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^13]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461). Di detta modifica è tenuto conto in tutto il presente testo.
+[^14]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^15]: Cifra inserita dall'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^16]: Espr. inserita dall'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^17]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^18]: RS 0.975.2
 [^19]: RS 0.277.12
-[^20]: Nuovo testo giusta l’art. 1 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^20]: Nuovo testo giusta l'art. 1 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^21]: RS 0.632.20
 [^22]: RS 0.632.20; allegato 1A
-[^23]: Introdotta dall’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^24]: Introdotta dall’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^23]: Introdotta dall'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^24]: Introdotta dall'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^25]: Originaria lett. n).
-[^26]: Nuova lett. giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^27]: Introdotta dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^28]: Nuova lett. giusta l’art. 2 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^26]: Nuova lett. giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^27]: Introdotta dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^28]: Nuova lett. giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^29]: (*) Salvo prodotti destinati ad aeromobili civili.
 [^30]: Cfr. codice NC 7304 20 nella versione 1992.
 [^31]: (*) Salvo prodotti destinati ad aeromobili civili.
@@ -2277,10 +2288,10 @@ Campo d’applicazione il 24 luglio 2025
 [^43]: (*) Salvo prodotti destinati ad aeromobili civili.
 [^44]: (*) Salvo prodotti destinati ad aeromobili civili.
 [^45]: Cfr. codice 9030 81 nella versione 1992.
-[^46]: L’elenco di deroghe di ciascun Paese contenute nell’all. T sono ottenibili presso la Segreteria di Stato dell’economia, SECO, Effingerstrasse 31, 3003 Berna.
+[^46]: L’elenco di deroghe di ciascun Paese contenute nell’all. T sono ottenibili presso la Segreteria di Stato dell'economia, SECO, Effingerstrasse 31, 3003 Berna.
 [^47]: Aggiornate dall'art. 1 cifra III dell'emendamento del 3 dic. 2024, in vigore dal 3 dic. 2024 (RU 2026 145).
 [^48]: RS 0.142.115.981
 [^49]: Aggiornato dall'art. 1 cifra I par. 1 e 3, cifra II par. 1–7 e cifra IV dell'emendamento del 3 dic. 2024, in vigore dal 3 dic. 2024 (RU 2026 145).
 [^50]: Attualmente art. 19 par. 3 lett. c).
-[^51]: Introdotta dall’art. 6 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^52]: Introdotta dall’art. 7 dell’emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^51]: Introdotta dall'art. 6 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
+[^52]: Introdotta dall'art. 7 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
