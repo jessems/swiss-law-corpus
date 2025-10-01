@@ -4,8 +4,8 @@ sr: "0.730.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734"
 title: "Traité du 17 décembre 1994 sur la Charte de l'énergie (avec annexes, décisions et acte final)"
 lang: "fr"
-version: "2025-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20250903/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20250903-fr-xml-1.xml"
+version: "2025-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20251002/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20251002-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Traité<br>sur la Charte de l’énergie
 
 Conclu à Lisbonne le 17 décembre 1994<br>Approuvé par l’Assemblée fédérale le 14 décembre 1995[^1]<br>Instrument de ratification déposé par la Suisse le 19 septembre 1996<br>Entré en vigueur pour la Suisse le 16 avril 1998
 
-(État le 3 septembre 2025)
+(État le 2 octobre 2025)
 
 *Préambule*
 
@@ -2145,7 +2145,7 @@ Fait à Lisbonne, le 17 décembre 1994.
 
 Les décisions adoptées en liaison avec l’adoption de la présente modification font partie intégrante du traité sur la Charte de l’énergie.
 
-Champ d’application le 24 juillet 2025
+Champ d’application le 2 octobre 2025
 
 | États parties | Ratification<br>Adhésion (A) | Entrée en vigueur |  |  |
 |---|---|---|---|---|
@@ -2172,7 +2172,6 @@ Champ d’application le 24 juillet 2025
 | Kirghizistan | 7 juillet | 1997 | 16 avril | 1998 |
 | Lettonie | 15 janvier | 1996 | 16 avril | 1998 |
 | Liechtenstein | 12 décembre | 1997 | 16 avril | 1998 |
-| Lituanie | 14 septembre | 1998 | 13 décembre | 1998 |
 | Macédoine du Nord | 27 mars | 1998 A | 25 juin | 1998 |
 | Malte | 30 mai | 2001 | 28 août | 2001 |
 | Moldova | 22 juin | 1996 | 16 avril | 1998 |
@@ -2183,12 +2182,24 @@ Champ d’application le 24 juillet 2025
 | Roumanie | 12 août | 1997 | 16 avril | 1998 |
 | Slovaquie | 16 octobre | 1995 | 16 avril | 1998 |
 | Suède | 16 décembre | 1997 | 16 avril | 1998 |
-| Suisse | 19 septembre | 1996 | 16 avril | 1998 |
+| Suisse* | 19 septembre | 1996 | 16 avril | 1998 |
 | Tadjikistan | 25 juin | 1997 | 16 avril | 1998 |
 | Turkménistan | 17 juillet | 1997 | 16 avril | 1998 |
 | Turquie | 5 avril | 2001 | 4 juillet | 2001 |
 | Ukraine | 29 octobre | 1998 | 27 janvier | 1999 |
 | Yémen | 31 octobre | 2018 A | 29 janvier | 2019 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en anglais pourront être consultés à l’adresse du site Internet du Secrétariat de la Charte de l’énergie: www.energycharter.org/media/all-news/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+
+Déclaration
+
+Suisse
+
+Par déclaration du 29 septembre 2025, reçue le 2 octobre 2025, la Suisse a informé le Secrétariat de la Charte de l’énergie, pour le bon ordre, qu’elle exerce ses droits découlant de l’art. 17 du Traité sur la Charte de l’énergie et qu’elle refuse le bénéfice de la partie III du Traité sur la Charte de l’énergie:
+
+- 1. à toute entité juridique qui est propriété ou sous le contrôle de citoyens ou ressortissants de la Fédération de Russie ou de la République de Biélorussie et qui n’exerce pas d’activités commerciales substantielles dans la zone de la partie contractante, ou de l’ancienne partie contractante, dans laquelle elle est constituée, conformément à l’art. 17 par. 1 du Traité sur la Charte de l’énergie, et
+- 2. à tout investissement d’un investisseur de la Fédération de Russie ou de la République de Biélorussie, conformément à l’art. 17 par. 2 lettre b) du Traité sur la Charte de l’énergie.
+
+La Confédération suisse a adopté et maintient des mesures à l’égard de la Fédération de Russie en raison de son agression militaire contre l’Ukraine, et à l’égard de la République de Biélorussie en raison de son soutien à cette agression militaire. Ces mesures (i) interdisent les transactions avec des investisseurs de la Fédération de Russie ou de la République de Biélorussie ou (ii) seraient enfreintes ou contournées si les avantages prévus dans la partie III du Traité sur la Charte de l’énergie étaient accordés aux investisseurs de la Fédération de Russie ou de la République de Biélorussie ou à leurs investissements.
 
 [^1]: RO 1998 2733
 [^2]: Nouvelle expression selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
