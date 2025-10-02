@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2025-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20250425/de/xml/fedlex-data-admin-ch-eli-cc-2017-467-20250425-de-xml.xml"
+version: "2025-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20251003/de/xml/fedlex-data-admin-ch-eli-cc-2017-467-20251003-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 2016[^2]
 
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 25. April 2025)
+(Stand am 3. Oktober 2025)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -994,7 +994,7 @@ Bei Uneinigkeit darüber, ob die Vergleichskommission für die Prüfung einer ih
 
 Die Kosten der Vergleichskommission werden von den Streitparteien zu gleichen Teilen getragen, wenn sie nichts anderes vereinbaren. Die Kommission führt über alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
-Geltungsbereich am 22. Februar 2024
+Geltungsbereich am 3. Oktober 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1005,6 +1005,7 @@ Geltungsbereich am 22. Februar 2024
 | Äquatorialguinea | 24. Dezember | 2019 B | 23. März | 2020 |
 | Argentinien<sup>*</sup> | 25. September | 2017 | 24. Dezember | 2017 |
 | Armenien<sup>*</sup> | 13. Dezember | 2017 | 13. März | 2018 |
+| Äthiopien | 19. August | 2024 | 17. November | 2024 |
 | Australien | 7. Dezember | 2021 | 7. März | 2022 |
 | Bahamas | 12. Februar | 2020 B | 12. Mai | 2020 |
 | Bahrain | 6. Juli | 2021 B | 4. Oktober | 2021 |
@@ -1052,6 +1053,7 @@ Geltungsbereich am 22. Februar 2024
 | Iran* | 16. Juni | 2017 | 14. September | 2017 |
 | Irland | 18. März | 2019 | 16. Juni | 2019 |
 | Island | 3. Mai | 2018 B | 1. August | 2018 |
+| Israel* | 26. September | 2025 | 25. Dezember | 2025 |
 | Italien | 5. Januar | 2021 | 5. April | 2021 |
 | Jamaika<sup>*</sup> | 19. Juli | 2017 | 17. Oktober | 2017 |
 | Japan | 2. Februar | 2016 | 16. August | 2017 |
@@ -1073,11 +1075,13 @@ Geltungsbereich am 22. Februar 2024
 | Lesotho | 12. November | 2014 B | 16. August | 2017 |
 | Lettland | 20. Juni | 2017 | 18. September | 2017 |
 | Libanon | 13. Oktober | 2017 B | 11. Januar | 2018 |
+| Liberia* | 24. September | 2024 | 23. Dezember | 2024 |
 | Liechtenstein | 1. Februar | 2017 B | 16. August | 2017 |
 | Litauen | 15. Januar | 2018 | 15. April | 2018 |
 | Luxemburg | 21. September | 2017 | 20. Dezember | 2017 |
 | Madagaskar | 13. Mai | 2015 | 16. August | 2017 |
 | Malawi* | 23. Juni | 2023 | 21. September | 2023 |
+| Malediven | 24. September | 2024 B | 23. Dezember | 2024 |
 | Mali | 27. Mai | 2016 | 16. August | 2017 |
 | Malta | 18. Mai | 2017 | 16. August | 2017 |
 | Marshallinseln | 29. Januar | 2019 B | 29. April | 2019 |
@@ -1115,6 +1119,7 @@ Geltungsbereich am 22. Februar 2024
 | Saudi-Arabien | 27. Februar | 2019 B | 28. Mai | 2019 |
 | Schweden | 18. Mai | 2017 | 16. August | 2017 |
 | Schweiz | 25. Mai | 2016 | 16. August | 2017 |
+| Serbien | 10. Januar | 2025 | 10. April | 2025 |
 | Senegal | 3. März | 2016 | 16. August | 2017 |
 | Seychellen* | 13. Januar | 2015 | 16. August | 2017 |
 | Sierra Leone | 1. November | 2016 | 16. August | 2017 |
@@ -1148,7 +1153,7 @@ Geltungsbereich am 22. Februar 2024
 | Vietnam | 23. Juni | 2017 | 21. September | 2017 |
 | Zentralafrikanische Republik | 31. März | 2021 | 29. Juni | 2021 |
 | Zypern | 25. Februar | 2020 | 25. Mai | 2020 |
-| * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 des BB vom 18. Dez. 2015 (AS 2017 3915).
 [^2]: Berichtigung vom 5. Nov. 2019 (AS 2019 3439).
