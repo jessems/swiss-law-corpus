@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2025-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20250425/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20250425-fr-xml.xml"
+version: "2025-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20251003/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20251003-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 25 mai 2016[^2]
 
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(État le 25 avril 2025)
+(État le 3 octobre 2025)
 
 Les Parties à la présente Convention,
 
@@ -994,7 +994,7 @@ En cas de désaccord au sujet de la compétence de la commission de conciliation
 
 Les frais de la commission de conciliation sont supportés par les parties au différend à parts égales, à moins qu’elles n’en conviennent autrement. La commission tient un relevé de tous ses frais et en fournit un état final aux parties.
 
-Champ d’application le 22 février 2024
+Champ d’application le 3 octobre 2025
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1048,6 +1048,7 @@ Champ d’application le 22 février 2024
 | Estonie | 21 juin | 2017 A | 19 septembre | 2017 |
 | Eswatini | 21 septembre | 2016 A | 16 août | 2017 |
 | États-Unis* | 6 novembre | 2013 | 16 août | 2017 |
+| Éthiopie | 19 août | 2024 | 17 novembre | 2024 |
 | Finlande | 1<sup>er</sup> juin | 2017 | 30 août | 2017 |
 | France | 15 juin | 2017 | 13 septembre | 2017 |
 | Gabon | 24 septembre | 2014 | 16 août | 2017 |
@@ -1068,6 +1069,7 @@ Champ d’application le 22 février 2024
 | Iraq | 16 septembre | 2021 | 15 décembre | 2021 |
 | Irlande | 18 mars | 2019 | 16 juin | 2019 |
 | Islande | 3 mai | 2018 A | 1<sup>er</sup> août | 2018 |
+| Israël* | 26 septembre | 2025 | 25 décembre | 2025 |
 | Italie | 5 janvier | 2021 | 5 avril | 2021 |
 | Jamaïque* | 19 juillet | 2017 | 17 octobre | 2017 |
 | Japon | 2 février | 2016 | 16 août | 2017 |
@@ -1079,12 +1081,14 @@ Champ d’application le 22 février 2024
 | Lesotho | 12 novembre | 2014 A | 16 août | 2017 |
 | Lettonie | 20 juin | 2017 | 18 septembre | 2017 |
 | Liban | 13 octobre | 2017 A | 11 janvier | 2018 |
+| Libéria* | 24 septembre | 2024 | 23 décembre | 2024 |
 | Liechtenstein | 1<sup>er</sup> février | 2017 A | 16 août | 2017 |
 | Lituanie | 15 janvier | 2018 | 15 avril | 2018 |
 | Luxembourg | 21 septembre | 2017 | 20 décembre | 2017 |
 | Macédoine du Nord | 12 mars | 2020 | 10 juin | 2020 |
 | Madagascar | 13 mai | 2015 | 16 août | 2017 |
 | Malawi* | 23 juin | 2023 | 21 septembre | 2023 |
+| Maldives | 24 septembre | 2024 A | 23 décembre | 2024 |
 | Mali | 27 mai | 2016 | 16 août | 2017 |
 | Malte | 18 mai | 2017 | 16 août | 2017 |
 | Maurice* | 21 septembre | 2017 | 20 décembre | 2017 |
@@ -1124,6 +1128,7 @@ Champ d’application le 22 février 2024
 | Samoa | 24 septembre | 2015 | 16 août | 2017 |
 | Sao Tomé-et-Principe | 30 août | 2018 A | 28 novembre | 2018 |
 | Sénégal | 3 mars | 2016 | 16 août | 2017 |
+| Serbie | 10 janvier | 2025 | 10 avril | 2025 |
 | Seychelles* | 13 janvier | 2015 | 16 août | 2017 |
 | Sierra Leone | 1<sup>er</sup> novembre | 2016 | 16 août | 2017 |
 | Singapour | 22 septembre | 2017 | 21 décembre | 2017 |
@@ -1148,7 +1153,7 @@ Champ d’application le 22 février 2024
 | Vietnam | 23 juin | 2017 | 21 septembre | 2017 |
 | Zambie | 11 mars | 2016 | 16 août | 2017 |
 | Zimbabwe | 19 août | 2021 | 17 novembre | 2021 |
-| * Réserves et déclarationsLes textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarationsLes textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org , ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2017 3915
 [^2]: Erratum du 5 nov. 2019 (RO 2019 3439).
