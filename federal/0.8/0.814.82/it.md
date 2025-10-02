@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convenzione di Minamata del 10 ottobre 2013 sul mercurio"
 lang: "it"
-version: "2025-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20250425/it/xml/fedlex-data-admin-ch-eli-cc-2017-467-20250425-it-xml.xml"
+version: "2025-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20251003/it/xml/fedlex-data-admin-ch-eli-cc-2017-467-20251003-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>di Minamata sul mercurio
 
 Conclusa il 10 ottobre 2013<br>Approvata dall’Assemblea federale il 18 dicembre 2015[^1]<br>Strumento di ratifica depositato dalla Svizzera il 25 maggio 2016[^2]<br>Entrata in vigore per la Svizzera il 16 agosto 2017
 
-(Stato 25 aprile 2025)
+(Stato 3 ottobre 2025)
 
 Le parti della presente convenzione,
 
@@ -988,7 +988,7 @@ In caso di disaccordo sulla competenza della commissione di conciliazione, è qu
 
 Se non altrimenti concordato, le spese della commissione di conciliazione sono a carico in ugual misura delle parti della disputa. La commissione tiene un registro delle proprie spese e fornisce alle parti un rendiconto conclusivo.
 
-Campo d’applicazione il 22 febbraio 2024
+Campo d’applicazione il 3 ottobre 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1032,12 +1032,14 @@ Campo d’applicazione il 22 febbraio 2024
 | Croazia | 25 settembre | 2017 | 24 dicembre | 2017 |
 | Cuba<sup>*</sup> | 30 gennaio | 2018 A | 30 aprile | 2018 |
 | Danimarca | 18 maggio | 2017 | 16 agosto | 2017 |
+| Groenlandia | 10 febbraio | 2021 | 10 febbraio | 2021 |
 | Dominicana, Repubblica | 20 marzo | 2018 | 18 giugno | 2018 |
 | Ecuador | 29 luglio | 2016 | 16 agosto | 2017 |
 | El Salvador | 20 giugno | 2017 A | 18 settembre | 2017 |
 | Emirati Arabi Uniti | 27 aprile | 2015 | 16 agosto | 2017 |
 | Eritrea | 7 febbraio | 2023 A | 8 maggio | 2023 |
 | Estonia | 21 giugno | 2017 A | 19 settembre | 2017 |
+| Etiopia | 19 agosto | 2024 | 17 novembre | 2024 |
 | Eswatini | 21 settembre | 2016 A | 16 agosto | 2017 |
 | Filippine | 8 luglio | 2020 | 6 ottobre | 2020 |
 | Finlandia | 1° giugno | 2017 | 30 agosto | 2017 |
@@ -1052,7 +1054,6 @@ Campo d’applicazione il 22 febbraio 2024
 | Gibuti | 23 settembre | 2014 | 16 agosto | 2017 |
 | Giordania | 12 novembre | 2015 | 16 agosto | 2017 |
 | Grecia | 10 giugno | 2020 | 8 settembre | 2020 |
-| Groenlandia | 10 febbraio | 2021 | 10 febbraio | 2021 |
 | Guinea | 21 ottobre | 2014 | 16 agosto | 2017 |
 | Guinea Equatoriale | 24 dicembre | 2019 A | 23 marzo | 2020 |
 | Guinea-Bissau | 22 ottobre | 2018 | 20 gennaio | 2019 |
@@ -1064,6 +1065,7 @@ Campo d’applicazione il 22 febbraio 2024
 | Iraq | 16 settembre | 2021 | 15 dicembre | 2021 |
 | Irlanda | 18 marzo | 2019 | 16 giugno | 2019 |
 | Islanda | 3 maggio | 2018 A | 1° agosto | 2018 |
+| Israele* | 26 settembre | 2025 | 25 dicembre | 2025 |
 | Italia | 5 gennaio | 2021 | 5 aprile | 2021 |
 | Kenya | 22 settembre | 2023 | 21 dicembre | 2023 |
 | Kiribati | 28 luglio | 2017 A | 26 ottobre | 2017 |
@@ -1072,12 +1074,14 @@ Campo d’applicazione il 22 febbraio 2024
 | Lesotho | 12 novembre | 2014 A | 16 agosto | 2017 |
 | Lettonia | 20 giugno | 2017 | 18 settembre | 2017 |
 | Libano | 13 ottobre | 2017 A | 11 gennaio | 2018 |
+| Liberia* | 24 settembre | 2024 | 23 dicembre | 2024 |
 | Liechtenstein | 1° febbraio | 2017 A | 16 agosto | 2017 |
 | Lituania | 15 gennaio | 2018 | 15 aprile | 2018 |
 | Lussemburgo | 21 settembre | 2017 | 20 dicembre | 2017 |
 | Macedonia del Nord | 12 marzo | 2020 | 10 giugno | 2020 |
 | Madagascar | 13 maggio | 2015 | 16 agosto | 2017 |
 | Malawi<sup>*</sup> | 23 giugno | 2023 | 21 settembre | 2023 |
+| Maldive | 24 settembre | 2024 A | 23 dicembre | 2024 |
 | Mali | 27 maggio | 2016 | 16 agosto | 2017 |
 | Malta | 18 maggio | 2017 | 16 agosto | 2017 |
 | Marshall, Isole | 29 gennaio | 2019 A | 29 aprile | 2019 |
@@ -1116,6 +1120,7 @@ Campo d’applicazione il 22 febbraio 2024
 | São Tomé e Príncipe | 30 agosto | 2018 A | 28 novembre | 2018 |
 | Seicelle* | 13 gennaio | 2015 | 16 agosto | 2017 |
 | Senegal | 3 marzo | 2016 | 16 agosto | 2017 |
+| Serbia | 10 gennaio | 2025 | 10 aprile | 2025 |
 | Sierra Leone | 1° novembre | 2016 | 16 agosto | 2017 |
 | Singapore | 22 settembre | 2017 | 21 dicembre | 2017 |
 | Siria | 26 luglio | 2017 | 24 ottobre | 2017 |
@@ -1142,7 +1147,7 @@ Campo d’applicazione il 22 febbraio 2024
 | Vietnam | 23 giugno | 2017 | 21 settembre | 2017 |
 | Zambia | 11 marzo | 2016 | 16 agosto | 2017 |
 | Zimbabwe | 19 agosto | 2021 | 17 novembre | 2021 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: RU 2017 3915
 [^2]: Correzione del 5 nov. 2019 (RU 2019 3439).
