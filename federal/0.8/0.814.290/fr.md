@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Convention internationale de 1990 du 30 novembre 1990 sur la préparation, la lutte et la coopération en matière de pollution par les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2023-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20230328/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20230328-fr-xml-2.xml"
+version: "2025-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20251008/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20251008-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 4 juillet 1996
 
 Entrée en vigueur pour la Suisse le 4 octobre 1996
 
-(État le 28 mars 2023)
+(État le 8 octobre 2025)
 
 Les Parties à la présente Convention,
 
@@ -314,9 +314,9 @@ Annexe
 
 4) Les dispositions de la présente Convention ne doivent pas être interprétées comme portant atteinte de quelque manière que ce soit aux droits des Parties de recouvrer auprès de tiers le coût des mesures prises pour faire face à une pollution ou à une menace de pollution en vertu d’autres dispositions et règles applicables du droit national et international. Une attention particulière doit être accordée à la Convention internationale de 1969 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures et à la Convention internationale de 1971 portant création d’un Fonds international d’indemnisation pour les dommages dus à la pollution par les hydrocarbures ou à tout amendement apporté ultérieurement à ces conventions.
 
-Champ d’application le 28 mars 2023
+Champ d’application le 8 octobre 2025
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 4 juillet | 2008 A | 4 octobre | 2008 |
 | Albanie | 2 janvier | 2008 A | 2 avril | 2008 |
@@ -325,7 +325,7 @@ Champ d’application le 28 mars 2023
 | Angola | 4 octobre | 2001 A | 4 janvier | 2002 |
 | Antigua-et-Barbuda | 5 janvier | 1999 A | 5 avril | 1999 |
 | Arabie Saoudite | 30 juillet | 2009 A | 30 octobre | 2009 |
-| Argentine | 13 juillet | 1994 | 13 mai | 1995 |
+| Argentine* | 13 juillet | 1994 | 13 mai | 1995 |
 | Australie | 6 juillet | 1992 A | 13 mai | 1995 |
 | Azerbaïdjan | 16 juillet | 2004 A | 16 octobre | 2004 |
 | Bahamas | 4 octobre | 2001 A | 4 janvier | 2002 |
@@ -341,8 +341,8 @@ Champ d’application le 28 mars 2023
 | Cap-Vert | 4 juillet | 2003 A | 4 octobre | 2003 |
 | Chili | 15 octobre | 1997 A | 15 janvier | 1998 |
 | Chine* | 30 mars | 1998 A | 30 juin | 1998 |
-| [tab]Hong Kong | 1<sup>er</sup> mai | 2001 | 1<sup>er</sup> mai | 2001 |
-| [tab]Macao | 1<sup>er</sup> mai | 2001 | 1<sup>er</sup> mai | 2001 |
+| Hong Kong | 1<sup>er</sup> mai | 2001 | 1<sup>er</sup> mai | 2001 |
+| Macao | 1<sup>er</sup> mai | 2001 | 1<sup>er</sup> mai | 2001 |
 | Colombie | 11 juin | 2008 A | 11 septembre | 2008 |
 | Comores | 5 janvier | 2000 A | 5 avril | 2000 |
 | Congo (Brazzaville) | 7 décembre | 2004 A | 7 décembre | 2004 |
@@ -351,11 +351,12 @@ Champ d’application le 28 mars 2023
 | Croatie | 12 janvier | 1998 A | 12 avril | 1998 |
 | Cuba | 10 avril | 2008 A | 10 juillet | 2008 |
 | Danemark | 22 octobre | 1996 | 22 janvier | 1997 |
-| [tab]Îles Féroé | 18 février | 2003 | 18 février | 2003 |
+| Îles Féroé | 18 février | 2003 | 18 février | 2003 |
 | Djibouti | 19 janvier | 1998 A | 19 avril | 1998 |
 | Dominique | 31 août | 2001 A | 30 novembre | 2001 |
 | Égypte | 29 juin | 1992 | 13 mai | 1995 |
 | El Salvador | 9 octobre | 1995 A | 9 janvier | 1996 |
+| Émirats arabes unis | 24 septembre | 2025 A | 24 décembre | 2025 |
 | Équateur | 29 janvier | 2002 | 29 avril | 2002 |
 | Espagne | 12 janvier | 1994 | 13 mai | 1995 |
 | Estonie | 16 mai | 2008 A | 16 août | 2008 |
@@ -370,6 +371,8 @@ Champ d’application le 28 mars 2023
 | Guinée | 2 octobre | 2002 | 2 janvier | 2003 |
 | Guyana | 10 décembre | 1997 A | 10 mars | 1998 |
 | Honduras | 16 novembre | 2016 A | 16 février | 2017 |
+| Îles Marshall | 16 octobre | 1995 A | 16 janvier | 1996 |
+| Îles Salomon | 30 septembre | 2024 A | 30 décembre | 2024 |
 | Inde | 17 novembre | 1997 A | 17 février | 1998 |
 | Indonésie | 13 décembre | 2022 A | 13 mars | 2023 |
 | Iran | 25 février | 1998 A | 25 mai | 1998 |
@@ -391,7 +394,6 @@ Champ d’application le 28 mars 2023
 | Malaisie | 30 juillet | 1997 A | 30 octobre | 1997 |
 | Malte | 21 janvier | 2003 | 21 avril | 2003 |
 | Maroc | 29 avril | 2003 | 29 juillet | 2003 |
-| Marshall, Îles | 16 octobre | 1995 A | 16 janvier | 1996 |
 | Maurice | 2 décembre | 1999 A | 2 mars | 2000 |
 | Mauritanie | 22 novembre | 1999 A | 22 février | 2000 |
 | Mexique | 13 mai | 1994 A | 13 mai | 1995 |
@@ -418,7 +420,9 @@ Champ d’application le 28 mars 2023
 | Qatar | 8 mai | 2007 A | 8 août | 2007 |
 | Roumanie | 17 novembre | 2000 A | 17 février | 2001 |
 | Royaume-Uni | 16 septembre | 1997 A | 16 décembre | 1997 |
-| [tab]Île de Man | 16 mai | 2003 | 16 mai | 2003 |
+| Bermudes | 2 août | 2023 | 2 août | 2023 |
+| Île de Man | 16 mai | 2003 | 16 mai | 2003 |
+| Îles Falkland | 2 novembre | 2023 | 2 novembre | 2023 |
 | Russie | 18 septembre | 2009 A | 18 décembre | 2009 |
 | Saint-Kitts-et-Nevis | 7 octobre | 2004 A | 7 janvier | 2005 |
 | Sainte-Lucie | 20 mai | 2004 A | 20 août | 2004 |
@@ -443,7 +447,7 @@ Champ d’application le 28 mars 2023
 | Vanuatu | 18 février | 1999 A | 18 mai | 1999 |
 | Venezuela | 12 décembre | 1994 | 13 mai | 1995 |
 | Yémen | 10 mai | 2013 A | 10 août | 2013 |
-| * Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org > Qui nous sommes > Conventions > Statut des conventions > Status Book ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 11 déc. 1995 (RO 1998 1015).
 [^2]: RS 0.747.363.33

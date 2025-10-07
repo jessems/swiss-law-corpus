@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Internationales Übereinkommen von 1990 vom 30. November 1990 über Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet der Ölverschmutzung (mit Anlage)"
 lang: "de"
-version: "2023-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20230328/de/xml/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20230328-de-xml-2.xml"
+version: "2025-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20251008/de/xml/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20251008-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen von 1990 <br>über Vorsorge, Bekämpfung und Zusa
 
 Abgeschlossen in London am 30. November 1990 <br>Von der Bundesversammlung genehmigt am 11. Dezember 1995[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 4. Juli 1996 <br>In Kraft getreten für die Schweiz am 4. Oktober 1996
 
-(Stand am 28. März 2023)
+(Stand am 8. Oktober 2025)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -311,7 +311,7 @@ Anlage
 
 (4) Dieses Übereinkommen ist nicht so auszulegen, als beeinträchtige es in irgendeiner Weise die Rechte der Vertragsparteien, von Dritten die Kosten für Massnahmen zur Bekämpfung einer Verschmutzung oder einer drohenden Verschmutzung aufgrund anderer anwendbarer Bestimmungen und Regeln des innerstaatlichen Rechtes und des Völkerrechts wiederzuerlangen. Hierbei sind das Internationale Übereinkommen von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden und das Internationale Übereinkommen von 1971 über die Errichtung eines Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden sowie spätere Änderungen dieser Übereinkommen besonders zu beachten.
 
-Geltungsbereich am 28. März 2023
+Geltungsbereich am 8. Oktober 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -320,7 +320,7 @@ Geltungsbereich am 28. März 2023
 | Algerien | 8. März | 2005 B | 8. Juni | 2005 |
 | Angola | 4. Oktober | 2001 B | 4. Januar | 2002 |
 | Antigua und Barbuda | 5. Januar | 1999 B | 5. April | 1999 |
-| Argentinien | 13. Juli | 1994 | 13. Mai | 1995 |
+| Argentinien* | 13. Juli | 1994 | 13. Mai | 1995 |
 | Aserbaidschan | 16. Juli | 2004 B | 16. Oktober | 2004 |
 | Australien | 6. Juli | 1992 B | 13. Mai | 1995 |
 | Bahamas | 4. Oktober | 2001 B | 4. Januar | 2002 |
@@ -412,7 +412,7 @@ Geltungsbereich am 28. März 2023
 | Portugal | 27. Februar | 2006 B | 27. Mai | 2006 |
 | Rumänien | 17. November | 2000 B | 17. Februar | 2001 |
 | Russland | 18. September | 2009 B | 18. Dezember | 2009 |
-| St. Lucia | 20. Mai | 2004 B | 20. August | 2004 |
+| Salomoninseln | 30. September | 2024 B | 30. Dezember | 2024 |
 | Samoa | 18. Mai | 2004 B | 18. August | 2004 |
 | Saudi-Arabien | 30. Juli | 2009 B | 30. Oktober | 2009 |
 | Schweden | 30. März | 1992 | 13. Mai | 1995 |
@@ -424,6 +424,7 @@ Geltungsbereich am 28. März 2023
 | Slowenien | 31. Mai | 2001 B | 31. August | 2001 |
 | Spanien | 12. Januar | 1994 | 13. Mai | 1995 |
 | St. Kitts und Nevis | 7. Oktober | 2004 B | 7. Januar | 2005 |
+| St. Lucia | 20. Mai | 2004 B | 20. August | 2004 |
 | Südafrika | 4. Juli | 2008 B | 4. Oktober | 2008 |
 | Sudan | 21. Januar | 2015 B | 21. April | 2015 |
 | Syrien | 14. März | 2003 B | 14. Juni | 2003 |
@@ -437,10 +438,13 @@ Geltungsbereich am 28. März 2023
 | Uruguay | 27. September | 1994 | 13. Mai | 1995 |
 | Vanuatu | 18. Februar | 1999 B | 18. Mai | 1999 |
 | Venezuela | 12. Dezember | 1994 | 13. Mai | 1995 |
+| Vereinigte Arabische Emirate | 24. September | 2025 B | 24. Dezember | 2025 |
 | Vereinigte Staaten | 27. März | 1992 | 13. Mai | 1995 |
 | Vereinigtes Königreich | 16. September | 1997 B | 16. Dezember | 1997 |
+| Bermudas | 2. August | 2023 | 2. August | 2023 |
+| Falklandinseln | 2. November | 2023 | 2. November | 2023 |
 | Insel Man | 16. Mai | 2003 | 16. Mai | 2003 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationale Seeschifffahrts-Organisation (IMO): www.imo.org > Qui nous sommes > Conventions > Statut des conventions > Status Book eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst a des BB vom 11. Dez. 1995 (AS 1998 1015)
 [^2]: SR 0.747.363.33

@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Convenzione internazionale del 1990 del 30 novembre 1990 sulla preparazione, la lotta e la cooperazione in materia di inquinamento da idrocarburi (con annesso)"
 lang: "it"
-version: "2023-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20230328/it/xml/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20230328-it-xml-2.xml"
+version: "2025-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20251008/it/xml/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20251008-it-xml.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Convenzione internazionale del 1990<br>sulla preparazione, la lotta e la coopera
 
 Conclusa a Londra il 30 novembre 1990<br>Approvata dall’Assemblea federale l’11 dicembre 1995[^1]<br>Ratificata dalla Svizzera con strumento depositato il 4 luglio 1996<br>Entrato in vigore per la Svizzera il 4 ottobre 1996
 
-(Stato 28 marzo 2023)
+(Stato 8 ottobre 2025)
 
 Le Parti alla presente Convenzione,
 
@@ -328,16 +328,17 @@ Annesso
 
 (4) Le disposizioni della presente Convenzione non saranno interpretate nel senso di pregiudicare in alcun modo i diritti delle Parti di ricuperare da terzi il costo dei provvedimenti adottati per far fronte all’inquinamento o alle minacce di inquinamento in base ad altre disposizioni e regole applicabili del diritto nazionale ed internazionale. Si terranno particolarmente in considerazione la Convenzione internazionale del 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi e la Convenzione internazionale del 1971 sull’istituzione di un fondo internazionale per l’indennizzo dei danni derivanti da inquinamento da idrocarburi o ogni successivo emendamento a tali Convenzioni.
 
-Campo d’applicazione il 28 marzo 2023
+Campo d’applicazione l’8 ottobre 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Africa del sud | 4 luglio | 2008 A | 4 ottobre | 2008 |
 | Albania | 2 gennaio | 2008 A | 2 aprile | 2008 |
 | Algeria | 8 marzo | 2005 A | 8 giugno | 2005 |
 | Angola | 4 ottobre | 2001 A | 4 gennaio | 2002 |
 | Antigua e Barbuda | 5 gennaio | 1999 A | 5 aprile | 1999 |
 | Arabia Saudita | 30 luglio | 2009 A | 30 ottobre | 2009 |
-| Argentina | 13 luglio | 1994 | 13 maggio | 1995 |
+| Argentina*[^9] | 13 luglio | 1994 | 13 maggio | 1995 |
 | Australia | 6 luglio | 1992 A | 13 maggio | 1995 |
 | Azerbaigian | 16 luglio | 2004 A | 16 ottobre | 2004 |
 | Bahamas | 4 ottobre | 2001 A | 4 gennaio | 2002 |
@@ -367,6 +368,7 @@ Campo d’applicazione il 28 marzo 2023
 | Dominica | 31 agosto | 2001 A | 30 novembre | 2001 |
 | Ecuador | 29 gennaio | 2002 | 29 aprile | 2002 |
 | Egitto | 29 giugno | 1992 | 13 maggio | 1995 |
+| Emirati Arabi Uniti | 24 settembre | 2025 A | 24 dicembre | 2025 |
 | El Salvador | 9 ottobre | 1995 A | 9 gennaio | 1996 |
 | Estonia | 16 maggio | 2008 | 16 agosto | 2008 |
 | Filippine | 6 febbraio | 2014 A | 6 maggio | 2014 |
@@ -391,6 +393,7 @@ Campo d’applicazione il 28 marzo 2023
 | Iraq | 19 luglio | 2021 A | 19 ottobre | 2021 |
 | Irlanda | 26 aprile | 2001 A | 26 luglio | 2001 |
 | Islanda | 21 giugno | 1993 | 13 maggio | 1995 |
+| Isole Salomone | 30 settembre | 2024 A | 30 dicembre | 2024 |
 | Israele | 24 marzo | 1999 | 24 giugno | 1999 |
 | Italia | 2 marzo | 1999 | 2 giugno | 1999 |
 | Kenya | 21 luglio | 1999 A | 21 ottobre | 1999 |
@@ -427,8 +430,9 @@ Campo d’applicazione il 28 marzo 2023
 | Polonia | 12 giugno | 2003 | 12 settembre | 2003 |
 | Portogallo | 27 febbraio | 2006 A | 27 maggio | 2006 |
 | Qatar | 8 maggio | 2007 A | 8 agosto | 2007 |
-| Regno Unito | 16 settembre | 1997 A | 16 dicembre | 1997 |
-| Isola di Man | 16 maggio | 2003 | 16 maggio | 2003 |
+| Regno Unito |  |  |  |  |
+| Bermuda | 2 agosto | 2023 | 2 agosto | 2023 |
+| Isole Falkland | 2 novembre | 2023 | 2 novembre | 2023 |
 | Romania | 17 novembre | 2000 A | 17 febbraio | 2001 |
 | Russia | 18 settembre | 2009 A | 18 dicembre | 2009 |
 | Saint Kitts e Nevis | 7 ottobre | 2004 A | 7 gennaio | 2005 |
@@ -457,7 +461,7 @@ Campo d’applicazione il 28 marzo 2023
 | Vanuatu | 18 febbraio | 1999 A | 18 maggio | 1999 |
 | Venezuela | 12 dicembre | 1994 | 13 maggio | 1995 |
 | Yemen | 10 maggio | 2013 A | 10 agosto | 2013 |
-| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Qui nous sommes > Conventions > Statut des conventions > Status Book oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1998 1016; FF 1995 IV 229 Art. 1 cpv. 1 lett. a del DF dell’11 dic. 1995 (RU 1998 1015).
 [^2]: RS 0.747.363.33
@@ -467,3 +471,4 @@ Campo d’applicazione il 28 marzo 2023
 [^6]: RS 0.814.291
 [^7]: [RU 1998 1046. RU 1999 740]
 [^8]: RS 0.120
+[^9]: Questo Stato ha formulato una riserva.
