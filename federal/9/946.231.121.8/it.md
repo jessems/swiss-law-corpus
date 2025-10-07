@@ -4,8 +4,8 @@ sr: "946.231.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/849"
 title: "Ordinanza del 4 dicembre 2015 che istituisce provvedimenti nei confronti del Burundi"
 lang: "it"
-version: "2025-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2015-849-20250915-it-xml.xml"
+version: "2025-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20251008/it/xml/fedlex-data-admin-ch-eli-cc-2015-849-20251008-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti del Burundi
 
-del 4 dicembre 2015 (Stato 15 settembre 2025)
+del 4 dicembre 2015 (Stato 8 ottobre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -151,4 +151,4 @@ Allegato
 [^9]: Introdotto dalla cifra I n. 4 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
 [^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^11]: Nuovo testo giusta la cifra I n. 4 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
-[^12]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/644 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^12]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/603 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
