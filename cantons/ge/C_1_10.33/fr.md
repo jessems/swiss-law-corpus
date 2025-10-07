@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.33"
 title: "Règlement relatif à l'admission dans l'enseignement secondaire II"
 lang: "fr"
-version: "2025-08-18"
-source: "https://www.lexfind.ch/tolv/255111/fr"
+version: "2025-10-08"
+source: "https://www.lexfind.ch/tolv/260294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33446"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 août 2025
+Dernières modifications au 8 octobre 2025
 
 Règlement relatif à l'admission
 dans l'enseignement
@@ -102,7 +102,7 @@ Art. 5
 Limite d'âge
 1 En principe, pour être admis à l'école de culture générale, au collège de Genève ou en formation
 professionnelle initiale d'employée ou employé de commerce en voie plein temps, un élève ne peut avoir plus
-de 2 années d’avance ou de retard sur l’âge de référence pour le degré scolaire concerné. (2)
+de 2 années d’avance ou de retard sur l’âge de référence pour le degré scolaire concerné.(2)
 2 Pour l'intégration en formation professionnelle, voie plein temps, hors commerce, la priorité est donnée aux
 élèves mineurs.
 Art. 6
@@ -112,7 +112,7 @@ Formation hors canton
 exclusivement par les conventions intercantonales.
 2 Le département ne prend pas en charge lesdits frais si la formation est dispensée dans le canton de Genève,
 même si :
-a) les modalités, notamment en terme de durée, sont différentes dans un autre canton;
+a) les modalités, notamment en termes de durée, sont différentes dans un autre canton;
 b) l'élève s'est présenté au concours d'admission à Genève et n'a pas été retenu, quel que soit le motif du
 refus.
 3 Si la formation, envisagée en voie plein temps dans un autre canton, n'est dispensée qu'en voie duale à
@@ -164,7 +164,7 @@ Elèves n'ayant pas terminé le degré secondaire I
 peuvent prétendre à une admission au 12e degré dans une formation en voie plein temps.
 Admission en 1re année gymnasiale d'élèves issus de 10e année au cycle d'orientation
 2 La direction générale de l'enseignement secondaire II peut exceptionnellement admettre en 1 re année du
-collège de Genève une ou un élève bien promu d'une 10e année du cycle d'orientation, section littérairescientifique, ou d'un parcours scolaire équivalent.(7)
+collège de Genève une ou un élève bien promu d'une 10 e année du cycle d'orientation, section littérairescientifique, ou d'un parcours scolaire équivalent.(7)
 3 Les éléments suivants sont analysés :
 a) un préavis de la direction du cycle d'orientation dans lequel l'élève est scolarisé, sur la demande
 d'admission en 1re année gymnasiale. Le préavis, ainsi que les éléments ayant motivé la position de la
@@ -187,7 +187,7 @@ Art. 12
 Elèves titulaires d'un titre du degré secondaire II
 1 Les élèves déjà au bénéfice d'un titre du degré secondaire II suisse ou étranger ne peuvent pas prétendre à
 l'admission dans une filière de l'enseignement secondaire II en voie plein temps.
-2 Sont réservées les conditions d'admission au service de l'accueil du degré secondaire II(5), dans une formation
+2 Sont réservées les conditions d'admission au service de l'accueil du degré secondaire II (5), dans une formation
 nécessitant une première certification de l'enseignement secondaire II, dans les filières pour adultes, ainsi que
 l'admission dans une filière menant à l'obtention d'un certificat fédéral de capacité d'un élève titulaire d'une
 attestation fédérale de formation professionnelle.
@@ -198,9 +198,9 @@ Non-admission en 14e et 15e années
 
 Titre III
 
-Formations générales et formation professionnelle initiale d'employée
-ou employé de commerce en voie plein temps (certificat fédéral de
-capacité – CFC)
+Formations générales et formation professionnelle initiale
+d'employée ou employé de commerce en voie plein temps (certificat
+fédéral de capacité – CFC)
 
 Chapitre I
 
@@ -226,7 +226,7 @@ Dispositions commune
 
 Admission sur la base du bulletin scolaire des élèves ayant validé la 11e année du cycle
 d'orientation
-L'admission en 12e année sur la base du bulletin de fin de 11e année du cycle d'orientation est possible
+L'admission en 12e année sur la base du bulletin de fin de 11 e année du cycle d'orientation est possible
 uniquement pour les 2 rentrées scolaires suivant directement la fin de la 11 e année. Au-delà, les élèves sont
 soumis aux règles d'admission prévues aux articles 24 et suivants.
 Art. 15
@@ -361,12 +361,13 @@ Section 2
 
 Conditions d'admission
 
+Art. 24A(7) Admission en année préparatoire de l'école de culture générale et du centre de formation
+professionnelle commerce des élèves non issus d'une école publique genevoise
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
-Art. 24A(7) Admission en année préparatoire de l'école de culture générale et du centre de formation
-professionnelle commerce des élèves non issus d'une école publique genevoise
 1 Dans la limite des places disponibles, les élèves non issus d'une 11e année d'une école publique genevoise
+
 peuvent avoir accès à l'année préparatoire de l'école de culture générale et du centre de formation
 professionnelle commerce aux conditions cumulatives suivantes :
 a) être mineurs;
@@ -411,7 +412,7 @@ Art. 27
 
 Art. 28
 Admission des élèves issus d'une filière gymnasiale reconnue par le canton
-Les élèves promus d'une filière gymnasiale reconnue par le canton peuvent être admis en 13e année au collège
+Les élèves promus d'une filière gymnasiale reconnue par le canton peuvent être admis en 13 e année au collège
 de Genève, après réussite des tests d'admission, s'ils sont promus de 1 re année ou autorisés à redoubler la
 2e année.
 Art. 29
@@ -424,13 +425,12 @@ en formation professionnelle initiale d'employée ou employé de commerce (certi
 en voie plein temps s'ils remplissent les normes d'admission fixées par la direction générale de l'enseignement
 secondaire II et publiées sur le site Internet du département. Ils ne peuvent pas prétendre à une admission sur
 tests.(2)
+2 Les élèves issus d'une seconde, baccalauréat série littéraire, scientifique ou économique et social, d'une école
+publique française ou privée reconnue par le ministère français de l'Education nationale sont admissibles en
+13e année à l'école de culture générale et au collège de Genève s'ils remplissent les normes d'admission fixées
 Source SILGENEVE PUBLIC, 6
 
 rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
-2 Les élèves issus d'une seconde, baccalauréat série littéraire, scientifique ou économique et social, d'une école
-
-publique française ou privée reconnue par le ministère français de l'Education nationale sont admissibles en
-13e année à l'école de culture générale et au collège de Genève s'ils remplissent les normes d'admission fixées
 par la direction générale de l'enseignement secondaire II. Ils ne peuvent pas prétendre à une admission sur
 tests.
 3 La situation des élèves n'ayant pas pu valider leur troisième ou leur seconde année dans une école publique
@@ -467,7 +467,7 @@ Art. 32
 Admission à l'école de culture générale
 1 Les élèves visés à l'article 30 sont admis en 12 e année pour autant qu'ils réussissent au moins 3 des tests
 suivants : français, anglais et mathématiques, voire allemand lorsqu'ils ont préalablement étudié cette langue.
-2 Les élèves visés à l'article 30 sont admis en 13e année s'ils réussissent au moins 3 des tests suivants :
+2 Les élèves visés à l'article 30 sont admis en 13 e année s'ils réussissent au moins 3 des tests suivants :
 français, mathématiques, anglais et une des langues suivantes : allemand ou italien.
 3 Les élèves visés à l'article 30 sont admis en 13 e année, domaine professionnel pédagogie, s'ils réussissent
 les 4 tests suivants : français, mathématiques, allemand et anglais.(1)
@@ -491,13 +491,12 @@ Admission en formation professionnelle initiale d'employée ou employé de comme
 Les élèves visés à l'article 30 sont admis en 1re année, s'ils réussissent au moins 3 des 4 tests suivants :
 français, anglais et mathématiques, voire allemand s’ils ont préalablement étudié cette langue.
 Art. 36
-
 Validité des résultats
+Le résultat des tests d'admission est uniquement valable pour la rentrée scolaire suivant immédiatement la
+session.
 Source SILGENEVE PUBLIC, 7
 
 rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
-Le résultat des tests d'admission est uniquement valable pour la rentrée scolaire suivant immédiatement la
-session.
 Art. 37
 Absence aux tests
 1 Les élèves ne se présentant pas ou ne se présentant que partiellement aux tests ne peuvent prétendre à la
@@ -563,14 +562,15 @@ Centre de formation professionnelle arts
 Art. 44
 Admission en formation professionnelle initiale en voie plein temps
 1 Pour être admis tout élève doit réussir le concours d'admission, dont les modalités sont les suivantes :
-Source SILGENEVE PUBLIC, 8
-
-rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
 a) dans les sections 2D ou 3D : le concours se déroule en plusieurs parties sur un thème imposé dans le
 domaine des arts. La première partie se déroule à domicile, la suite du concours se déroule en école;
 b) dans la section arts vivants : le concours est constitué de plusieurs phases, dont une audition et un
 entretien.
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
 2 Le jury est composé :
+
 a) dans les sections 2D ou 3D : d'enseignants du centre nommés par la direction et d'un ou plusieurs
 représentants de maîtres d'arts visuels du cycle d'orientation et d'autres écoles genevoises;
 b) dans la section arts vivants : d'enseignants du centre nommés par la direction, des représentants des
@@ -637,13 +637,12 @@ sous la forme d'un concours.
 entretien, la remise d'un dossier médical attestant d'une condition physique et de santé compatible avec la
 formation envisagée et la remise d'un extrait de casier judiciaire datant de moins de 3 mois et du certificat de
 bonne vie et mœurs, voire d'un extrait du casier judiciaire spécial.
+3 La décision d'admission est rendue par la direction de l'école.
+4 Selon les filières, l'admission en formation peut être conditionnée à un âge minimal d'entrée en stage fixé par
+les milieux professionnels.
 Source SILGENEVE PUBLIC, 9
 
 rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
-3 La décision d'admission est rendue par la direction de l'école.
-4 Selon les filières, l'admission en formation peut être conditionnée à un âge minimal d'entrée en stage fixé par
-
-les milieux professionnels.
 
 Chapitre VII
 
@@ -700,30 +699,24 @@ réserve de la réussite de 3 des 4 tests suivants : français, allemand, anglai
 l'article 31.
 5 L'inscription des élèves visés à l'alinéa 4 est conditionnée par la participation au concours d'admission
 organisé par le centre de formation professionnelle concerné, hors commerce.
-Art. 57
+Art. 57(8)
 
 Admission en filière maturité professionnelle après la formation professionnelle initiale
 (MP2)
-1 L’admission en maturité professionnelle après la formation professionnelle initiale est subordonnée à
-l’obtention du certificat fédéral de capacité et à la réussite de tests d'admission en français, mathématiques,
-langue nationale (italien ou allemand) et anglais.
-2 Sont admis en filière économie et services – type économie –, les élèves remplissant les conditions suivantes :
-a) avoir obtenu un certificat fédéral de capacité d'employé de commerce profil E avec une moyenne générale
-supérieure ou égale à 4,4;
-Source SILGENEVE PUBLIC, 10
-
-rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
-b) avoir obtenu un certificat fédéral de capacité de gestionnaire de commerce de détail avec 4,8 de moyenne
-générale et 4,0 dans les options économie et 2e langue étrangère.
-3 Sont admis en filière économie et services – type services –, les élèves ayant obtenu un certificat fédéral de
-capacité d'employé de commerce profil B et ayant réussi les tests d'admission en français, mathématiques,
-langue nationale (italien ou allemand) et anglais.
-4 Si le nombre de candidats dépasse le nombre de places disponibles, les tests d'admission tiennent lieu de
-concours d'admission.
+1 Pour être admis en maturité professionnelle, les apprenties et apprentis doivent remplir les conditions
+cumulatives suivantes :
+a) avoir obtenu un certificat fédéral de capacité;
+b) avoir obtenu une moyenne générale au certificat fédéral de capacité égale ou supérieure à 4,5.
+2 Les élèves remplissant les conditions de l'alinéa 1 peuvent être admis dans une maturité professionnelle dans
+un autre domaine d'étude que celui du certificat fédéral de capacité après avoir réalisé un stage de 5 mois dans
+le nouveau domaine d'étude souhaité.
 Art. 58(7)
 
 Admission en cours de formation en filière maturité professionnelle pendant la formation
 professionnelle initiale
+Source SILGENEVE PUBLIC, 10
+
+rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
 L'admission en cours de formation en filière maturité professionnelle pendant la formation professionnelle
 initiale est possible par prise en compte des acquis aux conditions définies dans les dispositions internes
 relatives aux réorientations visées à l’article 68.
@@ -782,9 +775,6 @@ autant qu'il n’ait pas atteint 20 ans révolus le 30 juin et étant au bénéf
 de stage en entreprise.
 3 L'intégration définitive dans une classe de la voie duale est conditionnée à la signature d'un contrat de stage
 de 10 mois avec une entreprise.
-Source SILGENEVE PUBLIC, 11
-
-rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
 Art. 62
 Public cible
 1 Le centre est destiné aux élèves :
@@ -795,6 +785,10 @@ d) issus des classes de l'office médico-pédagogique et du centre éducatif de 
 2 La direction peut, sur préavis de la direction générale de l'enseignement secondaire II, admettre d'autres
 élèves que ceux visés à l'alinéa 1.
 
+Source SILGENEVE PUBLIC, 11
+
+rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
+
 Titre VII
 
 Formations pour adultes
@@ -804,7 +798,7 @@ Chapitre I
 Généralités
 
 Art. 63
-Admission des adules
+Admission des adultes
 Sous réserve des conditions d'admission propres à chaque filière, les directions des écoles de l’enseignement
 secondaire II peuvent accepter l’inscription d’adultes afin de contribuer à la formation continue.
 
@@ -860,9 +854,6 @@ Titre VIII
 Réorientation
 
 Art. 67(4)
-Source SILGENEVE PUBLIC, 12
-
-rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
 Art. 68(4)
 
 Réorientation
@@ -873,7 +864,11 @@ dispositions internes publiées chaque année par la direction générale de l�
 Limitation
 3 Sous réserve de remplir les conditions scolaires et d'âge, les élèves ont droit à 2 réorientations entre les filières
 plein temps de l'enseignement secondaire II.
+Source SILGENEVE PUBLIC, 12
+
+rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
 4 Une seule réorientation est autorisée entre la filière de culture générale, la filière gymnasiale et la formation
+
 professionnelle initiale d'employée ou employé de commerce en voie plein temps.
 5 L'élève réorienté dans la même année de scolarité entre les filières de culture générale, gymnasiale et la
 formation professionnelle initiale d'employée ou employé de commerce en voie plein temps est considéré
@@ -922,7 +917,7 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Art. 74(6)
 
-Disposition transitoire
+Dispositions transitoires(8)
 Modification du 18 juin 2025
 1 Les élèves admis dans l'enseignement secondaire II avant la rentrée scolaire 2026 et ne remplissant plus les
 conditions de l'article 3, alinéa 1, dans sa teneur issue de la modification du 18 juin 2025 sont autorisés à
@@ -931,13 +926,24 @@ uniquement.
 2 Les élèves admis dans l'enseignement secondaire II avant la rentrée scolaire 2026, qui ont obtenu un certificat
 d'école de culture générale ou un certificat fédéral de capacité et qui ne remplissent plus les conditions de
 l'article 3, alinéa 1, dans sa teneur issue de la modification du 18 juin 2025, sont autorisés à poursuivre leur
-Source SILGENEVE PUBLIC, 13
-
-rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
 formation, respectivement, jusqu'à l'obtention du certificat de maturité spécialisée ou du certificat de maturité
 professionnelle, pour autant qu'ils entrent en formation au maximum 2 rentrées scolaires après l'obtention du
 premier certificat.
 3 L'article 3, alinéa 3, dans sa nouvelle teneur du 18 juin 2025, prend effet le jour de la rentrée scolaire 20262027.
+Modification du 1er octobre 2025
+4 Sous réserve de l'alinéa 6, les élèves ayant obtenu un certificat fédéral de capacité au plus tard au terme de
+l'année scolaire 2024-2025 et ayant obtenu une moyenne générale inférieure à 4,5 sont admis en maturité
+Source SILGENEVE PUBLIC, 13
+
+rsGE C 1 10.33: Règlement relatif à l'admission dans l'enseignement secondaire II (RAES-II)
+professionnelle après la formation professionnelle initiale à condition qu'ils réussissent des tests d'admission
+en français, mathématiques, langue nationale (italien ou allemand) et anglais. (8)
+5 La dernière session d'examens d'admission a lieu en prévision de la rentrée scolaire 2027. Au-delà, seuls les
+élèves ayant obtenu une moyenne générale au certificat fédéral de capacité égale ou supérieure à 4,5 peuvent
+être admis en maturité professionnelle.(8)
+6 Sont admis en filière économie et services – type économie – les élèves ayant obtenu un certificat fédéral de
+capacité d'employée ou employé de commerce profil E avec une moyenne générale égale ou supérieure à 4,4
+au plus tard au terme de l'année scolaire 2024-2025.(8)
 
 RSG
 
@@ -957,6 +963,7 @@ titre III, 23, 25, 26, 27/1, 29/1, 29/4, 31/1,
 6. n.t. : 3, 74; a. : 45, 47, 49, 55
 7. n. : 10/3, 16A, 24/4, 24A, 60/6;
 n.t. : 10/2, 24/3, 58, 60/5, titre VIII
+8. n. : 74/4, 74/5, 74/6; n.t. : 57, 74 (note)
 
 Date
 d'adoption
@@ -987,5 +994,9 @@ vigueur
 
 18.08.2025
 18.08.2025
+
+01.10.2025
+
+08.10.2025
 
 Source SILGENEVE PUBLIC, 14
