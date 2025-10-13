@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/138"
 title: "Ordonnance de la FINMA du 6 mars 2024 sur les obligations des banques et des maisons de titres en matière de publication (OPub-FINMA)"
 short: "OPub-FINMA"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-138-20250101-fr-xml-2.xml"
+version: "2025-10-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20251014/fr/xml/fedlex-data-admin-ch-eli-cc-2024-138-20251014-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de la FINMA<br>sur les obligations des banques et des maisons de titr
 
 (OPub-FINMA)
 
-du 6 mars 2024 (État le 1<sup>er</sup> janvier 2025)
+du 6 mars 2024 (État le 14 octobre 2025)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 
@@ -1721,7 +1721,7 @@ Tout changement significatif survenu durant la période sous revue ainsi que les
 |---|---|---|---|---|---|---|---|---|---|---|
 |  | Classe de positions / <br>pondération en fonction des risques | 10 % | 15 % | 20 % | 25 % | 35 % | 50 % | 100 % | Autres | Somme des positions exposées au risque <br>de crédit après application de facteurs <br>de conversion en équivalent-crédit <br>et mesures visant à atténuer le risque |
 | 5 | Titres de créance couverts |  |  |  |  |  |  |  |  |  |
-| [tab] | – Dont lettres de gage suisses |  | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. |  |
+|  | – Dont lettres de gage suisses |  | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. |  |
 
 |  |  | a | b | c | d | e | f | g | h | i | j | k |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1744,12 +1744,12 @@ Tout changement significatif survenu durant la période sous revue ainsi que les
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Classe de positions / <br>pondération en fonction des risques (%) | 0 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 | 65 | 70 | 75 | 85 | 90 | 100 | 105 | 110 | 115 | 150 | Autres | Somme des positions exposées <br>au risque de crédit après application de facteurs de conversion <br>en équivalent-crédit et mesures visant à atténuer le risque |
 | 9 | Positions garanties directement ou indirectement par des gages immobiliers |  |  |  |  |  |  |  |  |  |  | n.a. |  |  |  | n.a. |  | n.a. |  |  |  |  |  |
-| [tab] | – Dont immeubles d’habitation à usage propre |  |  |  |  |  |  |  |  |  |  | n.a. | n.a. |  |  | n.a. |  | n.a. | n.a. | n.a. |  |  |  |
+|  | – Dont immeubles d’habitation à usage propre |  |  |  |  |  |  |  |  |  |  | n.a. | n.a. |  |  | n.a. |  | n.a. | n.a. | n.a. |  |  |  |
 |  | – Dont aucun *splitting* de financement |  |  |  |  |  |  |  |  |  |  | n.a. | n.a. |  |  | n.a. |  | n.a. | n.a. | n.a. |  |  |  |
 |  | – Dont *splitting* de financement couvert | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. |
 |  | – Dont *splitting* de financement non couvert | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. |
-| [tab] | – Dont autres immeubles d’habitation | n.a. | n.a. | n.a. |  |  | n.a. | n.a. | n.a. |  |  | n.a. | n.a. |  |  | n.a. | n.a. | n.a. |  | n.a. |  |  |  |
-| [tab] | – Dont immeubles commerciaux à usage propre |  |  | n.a. |  | n.a. |  | n.a. |  | n.a. |  | n.a. | n.a. |  |  | n.a. |  | n.a. | n.a. | n.a. |  |  |  |
+|  | – Dont autres immeubles d’habitation | n.a. | n.a. | n.a. |  |  | n.a. | n.a. | n.a. |  |  | n.a. | n.a. |  |  | n.a. | n.a. | n.a. |  | n.a. |  |  |  |
+|  | – Dont immeubles commerciaux à usage propre |  |  | n.a. |  | n.a. |  | n.a. |  | n.a. |  | n.a. | n.a. |  |  | n.a. |  | n.a. | n.a. | n.a. |  |  |  |
 |  | – Dont aucun *splitting* de financement |  |  | n.a. |  | n.a. |  | n.a. |  | n.a. |  | n.a. | n.a. |  |  | n.a. |  | n.a. | n.a. | n.a. |  |  |  |
 |  | – Dont *splitting* de financement couvert | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. |
 |  | – Dont *splitting* de financement non couvert | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. | n.a. |
@@ -1774,7 +1774,7 @@ Tout changement significatif survenu durant la période sous revue ainsi que les
 |  | Classe de positions ↓ |  |  |  |  |  |  |  |  |  |  |
 | 1 | Gouvernements centraux, banques centrales et organisations supranationales |  |  | n.a. |  | n.a. |  |  | n.a. | n.a. |  |
 | 2 | Collectivités de droit public | n.a. |  | n.a. |  | n.a. |  |  | n.a. | n.a. |  |
-| 3 | Banques multilatérales de développement | n.a. |  |  |  | n.a. |  |  | n.a. | n.a. |  |
+| 3 | Banques multilatérales de développement |  |  |  |  | n.a. |  |  | n.a. | n.a. |  |
 | 4 | Banques | n.a. |  |  |  |  |  |  | n.a. | n.a. |  |
 |  | – Dont maisons de titres gérant des comptes et autres établissements financiers sans autorisation bancaire mais soumis à une réglementation et à une surveillance équivalentes | n.a. |  |  |  |  |  |  | n.a. | n.a. |  |
 | 5 | Titres de créance couverts |  |  |  |  | n.a. |  | n.a. | n.a. | n.a. |  |
@@ -1980,7 +1980,7 @@ Tout changement significatif survenu durant la période sous revue ainsi que les
 
 |  |  | a | b | c | d | e | f | g | h |
 |---|---|---|---|---|---|---|---|---|---|
-|  | Classe de positions / pondération en fonction des risques (%) | 0<br>10<br>15 | 20<br>25 | 30<br>35 | 40<br>45<br>50 | 75<br>80<br>85 | 90<br>100 | 130<br>150 | Somme des positions <br>exposées au risque <br>de crédit de contrepartie |
+|  | Classe de positions / pondération en fonction des risques (%) | 0<br>10<br>15 | 20<br>25 | 30<br>35 | 40<br>45<br>50 | 60<br>75<br>80<br>85 | 90<br>100 | 130<br>150 | Somme des positions <br>exposées au risque <br>de crédit de contrepartie |
 | 1 | Gouvernements centraux, banques centrales et organisations supranationales |  |  |  |  |  |  |  |  |
 | 2 | Collectivités de droit public |  |  |  |  |  |  |  |  |
 | 3 | Banques multilatérales de développement |  |  |  |  |  |  |  |  |
