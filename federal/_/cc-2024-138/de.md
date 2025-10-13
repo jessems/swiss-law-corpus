@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/138"
 title: "Verordnung der FINMA vom 6. März 2024 über die Offenlegungspflichten der Banken und Wertpapierhäuser (OffV-FINMA)"
 short: "OffV-FINMA"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-138-20250101-de-xml-2.xml"
+version: "2025-10-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20251014/de/xml/fedlex-data-admin-ch-eli-cc-2024-138-20251014-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der FINMA<br>über die Offenlegungspflichten der Banken und Wertpapie
 
 (OffV-FINMA)
 
-vom 6. März 2024 (Stand am 1. Januar 2025)
+vom 6. März 2024 (Stand am 14. Oktober 2025)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 
@@ -1727,8 +1727,8 @@ Alle wesentlichen Änderungen während der Berichtsperiode und ihre Gründe sind
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Positionsklasse / Risikogewichtung | 20 % | 50 % | 65 % | 75 % | 80 % | 85 % | 100 % | 130 % | 150 % | Andere | Total der Kreditrisikopositionen <br>nach Anwendung von Kreditumrechnungsfaktoren und <br>risikomindernden Massnahmen |
 | 6 | Unternehmen |  |  | n.a. |  |  |  |  |  |  |  |  |
-| [tab] | – Davon: Wertpapierhäuser und Finanzinstitute, soweit nicht in Zeile 4 erfasst |  |  | n.a. |  | n.a. |  |  | n.a. |  |  |  |
-| [tab] | – Davon: Spezialfinanzierungen |  |  | n.a. |  |  | n.a. |  |  | n.a. |  |  |
+|  | – Davon: Wertpapierhäuser und Finanzinstitute, soweit nicht in Zeile 4 erfasst |  |  | n.a. |  | n.a. |  |  | n.a. |  |  |  |
+|  | – Davon: Spezialfinanzierungen |  |  | n.a. |  |  | n.a. |  |  | n.a. |  |  |
 
 |  |  | a | b | c | d | e | f |
 |---|---|---|---|---|---|---|---|
@@ -1774,7 +1774,7 @@ Alle wesentlichen Änderungen während der Berichtsperiode und ihre Gründe sind
 |  | Positionsklasse ↓ |  |  |  |  |  |  |  |  |  |  |
 | 1 | Zentralregierungen, Zentralbanken und supranationale Organisationen |  |  | n.a. |  | n.a. |  |  | n.a. | n.a. |  |
 | 2 | Öffentlich-rechtliche Körperschaften | n.a. |  | n.a. |  | n.a. |  |  | n.a. | n.a. |  |
-| 3 | Multilaterale Entwicklungsbanken | n.a. |  |  |  | n.a. |  |  | n.a. | n.a. |  |
+| 3 | Multilaterale Entwicklungsbanken |  |  |  |  | n.a. |  |  | n.a. | n.a. |  |
 | 4 | Banken | n.a. |  |  |  |  |  |  | n.a. | n.a. |  |
 |  | – Davon: kontoführende Wertpapierhäuser und andere Finanzinstitute ohne Bankbewilligung, jedoch mit gleichwertiger Regulierung und Aufsicht | n.a. |  |  |  |  |  |  | n.a. | n.a. |  |
 | 5 | Gedeckte Schuldverschreibungen |  |  |  |  | n.a. |  | n.a. | n.a. | n.a. |  |
@@ -1980,7 +1980,7 @@ Alle wesentlichen Änderungen während der Berichtsperiode und ihre Gründe sind
 
 |  |  | a | b | c | d | e | f | g | h |
 |---|---|---|---|---|---|---|---|---|---|
-|  | Positionsklasse / Risikogewichtung (%) | 0<br>10<br>15 | 20<br>25 | 30<br>35 | 40<br>45<br>50 | 75<br>80<br>85 | 90<br>100 | 130<br>150 | Total der Positionen <br>mit Gegenpartei-Kreditrisiko |
+|  | Positionsklasse / Risikogewichtung (%) | 0<br>10<br>15 | 20<br>25 | 30<br>35 | 40<br>45<br>50 | 60<br>75<br>80<br>85 | 90<br>100 | 130<br>150 | Total der Positionen <br>mit Gegenpartei-Kreditrisiko |
 | 1 | Zentralregierungen, Zentralbanken und supranationale Organisationen |  |  |  |  |  |  |  |  |
 | 2 | Öffentlich-rechtliche Körperschaften |  |  |  |  |  |  |  |  |
 | 3 | Multilaterale Entwicklungsbanken |  |  |  |  |  |  |  |  |

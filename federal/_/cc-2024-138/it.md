@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/138"
 title: "Ordinanza della FINMA del 6 marzo 2024 sugli obblighi di pubblicazione delle banche e delle società di intermediazione mobiliare (OPub-FINMA)"
 short: "OPub-FINMA"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-138-20250101-it-xml-2.xml"
+version: "2025-10-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20251014/it/xml/fedlex-data-admin-ch-eli-cc-2024-138-20251014-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza della FINMA <br>sugli obblighi di pubblicazione delle banche e delle s
 
 (OPub-FINMA)
 
-del 6 marzo 2024 (Stato 1° gennaio 2025)
+del 6 marzo 2024 (Stato 14 ottobre 2025)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 
@@ -1774,7 +1774,7 @@ Tutte le variazioni significative durante il periodo di rendiconto e i relativi 
 |  | Classe di posizione ↓ |  |  |  |  |  |  |  |  |  |  |
 | 1 | Governi centrali, banche centrali e organizzazioni sovranazionali |  |  | n.a. |  | n.a. |  |  | n.a. | n.a. |  |
 | 2 | Enti di diritto pubblico | n.a. |  | n.a. |  | n.a. |  |  | n.a. | n.a. |  |
-| 3 | Banche multilaterali di sviluppo | n.a. |  |  |  | n.a. |  |  | n.a. | n.a. |  |
+| 3 | Banche multilaterali di sviluppo |  |  |  |  | n.a. |  |  | n.a. | n.a. |  |
 | 4 | Banche | n.a. |  |  |  |  |  |  | n.a. | n.a. |  |
 |  | – Di cui: società di intermediazione mobiliare che tengono conti e altri istituti finanziari senza autorizzazione bancaria, ma sottoposti a una regolamentazione e a una vigilanza equivalenti | n.a. |  |  |  |  |  |  | n.a. | n.a. |  |
 | 5 | Titoli di credito coperti |  |  |  |  | n.a. |  | n.a. | n.a. | n.a. |  |
@@ -1980,7 +1980,7 @@ Tutte le variazioni significative durante il periodo di rendiconto e i relativi 
 
 |  |  | a | b | c | d | e | f | g | h |
 |---|---|---|---|---|---|---|---|---|---|
-|  | Classe di posizione / ponderazione del rischio (%) | 0<br>10<br>15 | 20<br>25 | 30<br>35 | 40<br>45<br>50 | 75<br>80<br>85 | 90<br>100 | 130<br>150 | Totale delle posizioni <br>esposte al rischio di credito <br>della controparte |
+|  | Classe di posizione / ponderazione del rischio (%) | 0<br>10<br>15 | 20<br>25 | 30<br>35 | 40<br>45<br>50 | 60<br>75<br>80<br>85 | 90<br>100 | 130<br>150 | Totale delle posizioni <br>esposte al rischio di credito <br>della controparte |
 | 1 | Governi centrali, banche centrali e organizzazioni sovranazionali |  |  |  |  |  |  |  |  |
 | 2 | Enti di diritto pubblico |  |  |  |  |  |  |  |  |
 | 3 | Banche multilaterali di sviluppo |  |  |  |  |  |  |  |  |
