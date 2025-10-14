@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convention commune du 5 septembre 1997 sur la sûreté de la gestion du combustible usé et sur la sûreté de la gestion des déchets radioactifs"
 lang: "fr"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-12-20230201-fr-xml-2.xml"
+version: "2025-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20251015/fr/xml/fedlex-data-admin-ch-eli-cc-2005-12-20251015-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 5 avril 2000
 
 Entrée en vigueur pour la Suisse le 18 juin 2001
 
-(État le 1<sup>er</sup> février 2023)
+(État le 15 octobre 2025)
 
 *Préambule*
 
@@ -531,13 +531,9 @@ Fait à Vienne, le 5 septembre 1997.
 
 (Suivent les signatures)
 
-Champ d’application le 1
+Champ d’application le 15 octobre 2025
 
-er
-
-février 2023
-
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 15 novembre | 2006 A | 13 février | 2007 |
 | Albanie | 29 juin | 2011 A | 27 septembre | 2011 |
@@ -547,6 +543,7 @@ février 2023
 | Arménie | 22 mai | 2013 A | 20 août | 2013 |
 | Australie | 5 août | 2003 | 3 novembre | 2003 |
 | Autriche | 13 juin | 2001 | 11 septembre | 2001 |
+| Bangladesh | 17 septembre | 2025 A | 16 décembre | 2025 |
 | Bélarus | 26 novembre | 2002 | 24 février | 2003 |
 | Belgique | 5 septembre | 2002 | 4 décembre | 2002 |
 | Bénin | 18 septembre | 2019 A | 17 décembre | 2019 |
@@ -557,9 +554,9 @@ février 2023
 | Bulgarie | 21 juin | 2000 | 18 juin | 2001 |
 | Canada | 7 mai | 1998 | 18 juin | 2001 |
 | Chili | 26 septembre | 2011 A | 25 décembre | 2011 |
-| Chine<sup>*</sup> <sup>a</sup> | 13 septembre | 2006 A | 12 décembre | 2006 |
-| Chypre | 21 octobre | 2009 A | 19 janvier | 2010 |
-| Communauté européenne de<br> l’énergie atomique<br> (CEEA/EURATOM)<sup>*</sup> | 4 octobre | 2005 A | 2 janvier | 2006 |
+| Chine* <sup>a</sup> | 13 septembre | 2006 A | 12 décembre | 2006 |
+| Chypre* | 21 octobre | 2009 A | 19 janvier | 2010 |
+| Communauté européenne de<br> l’énergie atomique<br> (CEEA/EURATOM)* | 4 octobre | 2005 A | 2 janvier | 2006 |
 | Congo (Kinshasa) | 15 mars | 2021 A | 13 juin | 2021 |
 | Corée (Sud) | 16 novembre | 2002 | 15 décembre | 2002 |
 | Croatie | 10 mai | 1999 | 18 juin | 2001 |
@@ -567,7 +564,7 @@ février 2023
 | Danemark <sup>b</sup> | 3 septembre | 1999 | 18 juin | 2001 |
 | Groenland | 15 décembre | 2016 | 15 décembre | 2016 |
 | Émirats arabes unis | 31 juillet | 2009 A | 29 octobre | 2009 |
-| Érythrée<sup>*</sup> | 13 mars | 2020 A | 11 juin | 2020 |
+| Érythrée* | 13 mars | 2020 A | 11 juin | 2020 |
 | Espagne | 11 mai | 1999 | 18 juin | 2001 |
 | Estonie | 3 février | 2006 | 4 mai | 2006 |
 | États-Unis | 15 avril | 2003 | 14 juillet | 2003 |
@@ -579,15 +576,17 @@ février 2023
 | Grèce | 18 juillet | 2000 | 18 juin | 2001 |
 | Hongrie | 2 juin | 1998 | 18 juin | 2001 |
 | Indonésie | 1<sup>er</sup> avril | 2011 | 30 juin | 2011 |
+| Iraq | 21 novembre | 2023 | 19 février | 2024 |
 | Irlande | 20 mars | 2001 | 18 juin | 2001 |
 | Islande | 27 janvier | 2006 A | 27 avril | 2006 |
 | Italie | 8 février | 2006 | 9 mai | 2006 |
-| Japon<sup>*</sup> | 26 août | 2003 A | 24 novembre | 2003 |
+| Japon* | 26 août | 2003 A | 24 novembre | 2003 |
 | Jordanie | 15 avril | 2016 A | 14 juillet | 2016 |
 | Kazakhstan | 10 mars | 2010 | 8 juin | 2010 |
 | Kirghizistan | 18 décembre | 2006 A | 18 mars | 2007 |
 | Lesotho | 26 septembre | 2016 A | 25 décembre | 2016 |
 | Lettonie | 27 mars | 2000 | 18 juin | 2001 |
+| Liban | 18 juin | 2025 | 16 septembre | 2025 |
 | Lituanie | 16 mars | 2004 | 14 juin | 2004 |
 | Luxembourg | 21 août | 2001 | 19 novembre | 2001 |
 | Macédoine du Nord | 31 décembre | 2009 A | 31 mars | 2010 |
@@ -598,7 +597,7 @@ février 2023
 | Maurice | 15 avril | 2013 A | 14 juillet | 2013 |
 | Mauritanie | 19 septembre | 2011 A | 18 décembre | 2011 |
 | Mexique | 16 février | 2018 A | 17 mai | 2018 |
-| Moldova<sup>*</sup> | 23 février | 2010 A | 24 mai | 2010 |
+| Moldova* | 23 février | 2010 A | 24 mai | 2010 |
 | Monténégro | 9 août | 2010 A | 7 novembre | 2010 |
 | Niger | 5 décembre | 2016 A | 5 mars | 2017 |
 | Nigéria | 4 avril | 2007 A | 3 juillet | 2007 |
@@ -624,11 +623,12 @@ février 2023
 | Syrie | 25 novembre | 2021 A | 23 février | 2022 |
 | Tadjikistan | 12 décembre | 2007 A | 11 mars | 2008 |
 | Thaïlande | 3 juillet | 2018 A | 1<sup>er</sup> octobre | 2018 |
+| Turquie* | 20 février | 2023 A | 21 mai | 2023 |
 | Ukraine | 24 juillet | 2000 | 18 juin | 2001 |
 | Uruguay | 28 décembre | 2005 A | 28 mars | 2006 |
 | Vietnam | 9 octobre | 2013 A | 7 janvier | 2014 |
 | Zimbabwe | 20 septembre | 2021 A | 19 décembre | 2021 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/ > Resources > Treaties, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s'applique pas à la Région administrative spéciale (RAS) Macao de la République populaire de Chine.<sup>b</sup> La Convention ne s’applique pas aux îles Féroé.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/resources/treaties/treaties-under-IAEA-auspices ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas à la Région administrative spéciale (RAS) Macao de la République populaire de Chine.<sup>b</sup> La Convention ne s’applique pas aux îles Féroé.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2005 31
 [^2]: RS 0.732.020
