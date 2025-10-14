@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convenzione comune del 5 settembre 1997 sulla sicurezza dello smaltimento di combustibile esaurito e sulla sicurezza dello smaltimento di rifiuti radioattivi"
 lang: "it"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2005-12-20230201-it-xml-2.xml"
+version: "2025-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20251015/it/xml/fedlex-data-admin-ch-eli-cc-2005-12-20251015-it-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera il 5 aprile 2000
 
 Entrata in vigore per la Svizzera il 18 giugno 2001
 
-(Stato 1° febbraio 2023)
+(Stato 15 ottobre 2025)
 
 *Preambolo*
 
@@ -531,7 +531,7 @@ Fatto a Vienna il 5 settembre 1997.
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 1° febbraio 2023
+Campo d’applicazione il 15 ottobre 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -541,6 +541,7 @@ Campo d’applicazione il 1° febbraio 2023
 | Armenia | 22 maggio | 2013 A | 20 agosto | 2013 |
 | Australia | 5 agosto | 2003 | 3 novembre | 2003 |
 | Austria | 13 giugno | 2001 | 11 settembre | 2001 |
+| Bangladesh | 17 settembre | 2025 A | 16 dicembre | 2025 |
 | Belarus | 26 novembre | 2002 | 24 febbraio | 2003 |
 | Belgio | 5 settembre | 2002 | 4 dicembre | 2002 |
 | Benin | 18 settembre | 2019 A | 17 dicembre | 2019 |
@@ -553,7 +554,7 @@ Campo d’applicazione il 1° febbraio 2023
 | Ceca, Repubblica | 25 marzo | 1999 | 18 giugno | 2001 |
 | Cile | 26 settembre | 2011 A | 25 dicembre | 2011 |
 | Cina<sup>*</sup> <sup>a</sup> | 13 settembre | 2006 A | 12 dicembre | 2006 |
-| Cipro | 21 ottobre | 2009 A | 19 gennaio | 2010 |
+| Cipro<sup>*</sup> | 21 ottobre | 2009 A | 19 gennaio | 2010 |
 | Comunità Europea dell’Energia<br> Atomica (CEEA/EURATOM)<sup>*</sup> | 4 ottobre | 2005 A | 2 gennaio | 2006 |
 | Congo (Kinshasa) | 15 marzo | 2021 A | 13 giugno | 2021 |
 | Corea (Sud) | 16 novembre | 2002 | 15 dicembre | 2002 |
@@ -574,6 +575,7 @@ Campo d’applicazione il 1° febbraio 2023
 | Giordania | 15 aprile | 2016 A | 14 luglio | 2016 |
 | Grecia | 18 luglio | 2000 | 18 giugno | 2001 |
 | Indonesia | 1° aprile | 2011 | 30 giugno | 2011 |
+| Iraq | 21 novembre | 2023 | 19 febbraio | 2024 |
 | Irlanda | 20 marzo | 2001 | 18 giugno | 2001 |
 | Islanda | 27 gennaio | 2006 A | 27 aprile | 2006 |
 | Italia | 8 febbraio | 2006 | 9 maggio | 2006 |
@@ -581,6 +583,7 @@ Campo d’applicazione il 1° febbraio 2023
 | Kirghizistan | 18 dicembre | 2006 A | 18 marzo | 2007 |
 | Lesotho | 26 settembre | 2016 A | 25 dicembre | 2016 |
 | Lettonia | 27 marzo | 2000 | 18 giugno | 2001 |
+| Libano | 18 giugno | 2025 | 16 settembre | 2025 |
 | Lituania | 16 marzo | 2004 | 14 giugno | 2004 |
 | Lussemburgo | 21 agosto | 2001 | 19 novembre | 2001 |
 | Macedonia del Nord | 31 dicembre | 2009 A | 31 marzo | 2010 |
@@ -618,13 +621,14 @@ Campo d’applicazione il 1° febbraio 2023
 | Svizzera | 5 aprile | 2000 | 18 giugno | 2001 |
 | Tagikistan | 12 dicembre | 2007 A | 11 marzo | 2008 |
 | Thailandia | 3 luglio | 2018 A | 1° ottobre | 2018 |
+| Turchia<sup>*</sup> | 20 febbraio | 2023 A | 21 maggio | 2023 |
 | Ucraina | 24 luglio | 2000 | 18 giugno | 2001 |
 | Ungheria | 2 giugno | 1998 | 18 giugno | 2001 |
 | Uruguay | 28 dicembre | 2005 A | 28 marzo | 2006 |
 | Uzbekistan | 19 gennaio | 2009 A | 19 aprile | 2009 |
 | Vietnam | 9 ottobre | 2013 A | 7 gennaio | 2014 |
 | Zimbabwe | 20 settembre | 2021 A | 19 dicembre | 2021 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org/resources/treaties/treaties-under-IAEA-auspices oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Non vale per la Regione amministrativa speciale (RAS) Macao della Repubblica Popolare Cinese. |  |  |  |  |
 | <sup>b</sup> La Conv. non si applica alle Isole Faroe. |  |  |  |  |
 | <sup>c</sup> Per il Regno in Europa. |  |  |  |  |

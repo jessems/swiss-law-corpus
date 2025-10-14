@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Gemeinsames Übereinkommen vom 5. September 1997 über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle"
 lang: "de"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2005-12-20230201-de-xml-2.xml"
+version: "2025-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20251015/de/xml/fedlex-data-admin-ch-eli-cc-2005-12-20251015-de-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Wien am 5. September 1997
 
 Von der Bundesversammlung genehmigt am 14. Dezember 1999[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 5. April 2000 <br>In Kraft getreten für die Schweiz am 18. Juni 2001
 
-(Stand am 1. Februar 2023)
+(Stand am 15. Oktober 2025)
 
 *Präambel*
 
@@ -504,7 +504,7 @@ Geschehen zu Wien, am 5. September 1997.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 1. Februar 2023
+Geltungsbereich am 15. Oktober 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -512,6 +512,7 @@ Geltungsbereich am 1. Februar 2023
 | Argentinien | 14. November | 2000 | 18. Juni | 2001 |
 | Armenien | 22. Mai | 2013 B | 20. August | 2013 |
 | Australien | 5. August | 2003 | 3. November | 2003 |
+| Bangladesch | 17. September | 2025 B | 16. Dezember | 2025 |
 | Belarus | 26. November | 2002 | 24. Februar | 2003 |
 | Belgien | 5. September | 2002 | 4. Dezember | 2002 |
 | Benin | 18. September | 2019 B | 17. Dezember | 2019 |
@@ -535,6 +536,7 @@ Geltungsbereich am 1. Februar 2023
 | Ghana | 1. Juni | 2011 B | 30. August | 2011 |
 | Griechenland | 18. Juli | 2000 | 18. Juni | 2001 |
 | Indonesien | 1. April | 2011 | 30. Juni | 2011 |
+| Irak | 21. November | 2023 | 19. Februar | 2024 |
 | Irland | 20. März | 2001 | 18. Juni | 2001 |
 | Island | 27. Januar | 2006 B | 27. April | 2006 |
 | Italien | 8. Februar | 2006 | 9. Mai | 2006 |
@@ -549,6 +551,7 @@ Geltungsbereich am 1. Februar 2023
 | Kuba | 3. Juli | 2017 B | 1. Oktober | 2017 |
 | Lesotho | 26. September | 2016 B | 25. Dezember | 2016 |
 | Lettland | 27. März | 2000 | 18. Juni | 2001 |
+| Libanon | 18. Juni | 2025 | 16. September | 2025 |
 | Litauen | 16. März | 2004 | 14. Juni | 2004 |
 | Luxemburg | 21. August | 2001 | 19. November | 2001 |
 | Madagaskar | 3. März | 2017 B | 1. Juni | 2017 |
@@ -588,6 +591,7 @@ Geltungsbereich am 1. Februar 2023
 | Syrien | 25. November | 2021 B | 23. Februar | 2022 |
 | Thailand | 3. Juli | 2018 B | 1. Oktober | 2018 |
 | Tschechische Republik | 25. März | 1999 | 18. Juni | 2001 |
+| Türkei* | 20. Februar | 2023 B | 21. Mai | 2023 |
 | Ukraine | 24. Juli | 2000 | 18. Juni | 2001 |
 | Ungarn | 2. Juni | 1998 | 18. Juni | 2001 |
 | Uruguay | 28. Dezember | 2005 B | 28. März | 2006 |
@@ -596,9 +600,9 @@ Geltungsbereich am 1. Februar 2023
 | Vereinigte Staaten | 15. April | 2003 | 14. Juli | 2003 |
 | Vereinigtes Königreich | 12. März | 2001 | 18. Juni | 2001 |
 | Vietnam | 9. Oktober | 2013 B | 7. Januar | 2014 |
-| Zypern | 21. Oktober | 2009 B | 19. Januar | 2010 |
+| Zypern* | 21. Oktober | 2009 B | 19. Januar | 2010 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA): www.iaea.org/ > Resources > Treaties eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEO): www.iaea.org/resources/treaties/treaties-under-IAEA-auspices eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Übereinkommen gilt nicht für die Besondere Verwaltungsregion (SAR) Macau der Volksrepublik China |  |  |  |  |
 | <sup>b</sup> Das Übereinkommen gilt nicht für die Färöer. |  |  |  |  |
 | <sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
