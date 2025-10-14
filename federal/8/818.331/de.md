@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Verordnung vom 11. April 2018 über die Registrierung von Krebserkrankungen (Krebsregistrierungsverordnung, KRV)"
 short: "KRV"
 lang: "de"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2018-290-20250601-de-xml.xml"
+version: "2025-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20251015/de/xml/fedlex-data-admin-ch-eli-cc-2018-290-20251015-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Registrierung von Krebserkrankungen
 
 (Krebsregistrierungsverordnung, KRV)
 
-vom 11. April 2018 (Stand am 1. Juni 2025)
+vom 11. April 2018 (Stand am 15. Oktober 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -494,7 +494,7 @@ Das BAG kann fachliche Stellungnahmen zur Bedeutung der Daten des Registers für
 
 <sup>1</sup> Das BAG schliesst das Verfahren mit einer Verfügung ab.
 
-<sup>2</sup> Ein Betriebsbeitrag wird während längstens fünf Jahren ausgerichtet.
+<sup>2</sup> …[^9]
 
 # 10. Abschnitt: Übertragung von Aufgaben
 
@@ -596,7 +596,7 @@ Anhang 1
 
 # Zu meldende Krebserkrankungen
 
-Folgende Erkrankungen gemäss der *International Classification of diseases*der WHO in der Fassung von 2010[^9] (ICD-10) müssen gemeldet werden; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe:
+Folgende Erkrankungen gemäss der *International Classification of diseases*der WHO in der Fassung von 2010[^10] (ICD-10) müssen gemeldet werden; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe:
 
 | Code | Bezeichnung | Basisdaten zur Diagnose / Basisdaten zur Erstbehandlung |  | Zusatzdaten |  |
 |---|---|---|---|---|---|
@@ -643,7 +643,7 @@ Anhang 2
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^10]
+…[^11]
 
 [^1]: SR 818.33
 [^2]: Fassung gemäss Anhang Ziff. II 33 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
@@ -653,5 +653,6 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^6]: Fassung gemäss Anhang 3 Ziff. 15 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
 [^7]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 722).
 [^8]: Aufgehoben durch Ziff. I der V vom 17. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 722).
-[^9]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Themen > Mensch & Gesundheit > Nichtübertragbare Krankheiten > Krebs > Krebsregistrierung, sowie unter: www.who.int > Health topics > Classifications of disease.
-[^10]: Die Änderungen können unter AS 2018 2019 konsultiert werden.
+[^9]: Aufgehoben durch Ziff. I der V vom 12. Sept. 2025, mit Wirkung seit 15. Okt. 2025 (AS 2025 567).
+[^10]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Themen > Mensch & Gesundheit > Nichtübertragbare Krankheiten > Krebs > Krebsregistrierung, sowie unter: www.who.int > Health topics > Classifications of disease.
+[^11]: Die Änderungen können unter AS 2018 2019 konsultiert werden.

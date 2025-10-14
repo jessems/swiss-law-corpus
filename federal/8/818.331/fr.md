@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Ordonnance du 11 avril 2018 sur l'enregistrement des maladies oncologiques (OEMO)"
 short: "OEMO"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-290-20250601-fr-xml.xml"
+version: "2025-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20251015/fr/xml/fedlex-data-admin-ch-eli-cc-2018-290-20251015-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’enregistrement des maladies oncologiques
 
 (OEMO)
 
-du 11 avril 2018 (État le 1<sup>er</sup> juin 2025)
+du 11 avril 2018 (État le 15 octobre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -494,7 +494,7 @@ L’OFSP peut demander à des experts de se prononcer sur la pertinence des donn
 
 <sup>1</sup> L’OFSP clôt la procédure en rendant sa décision.
 
-<sup>2</sup> Une contribution d’exploitation est versée durant cinq ans au plus.
+<sup>2</sup> …[^8]
 
 # Section 10 Délégation de tâches
 
@@ -596,7 +596,7 @@ Annexe 1
 
 # Maladies oncologiques soumises à déclaration
 
-Les maladies ci-après, citées dans la version 2010 de la Classification internationale des maladies de l’OMS (CIM‑10)[^8], sont soumises à déclaration. Le groupe de maladies défini par un code à trois caractères est déterminant.
+Les maladies ci-après, citées dans la version 2010 de la Classification internationale des maladies de l’OMS (CIM‑10)[^9], sont soumises à déclaration. Le groupe de maladies défini par un code à trois caractères est déterminant.
 
 | Code | Intitulé | Données de base relatives au diagnostic / Données de base relatives au traitement initial |  | Données supplémentaires |  |
 |---|---|---|---|---|---|
@@ -643,7 +643,7 @@ Annexe 2
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^9]
+…[^10]
 
 [^1]: RS 818.33
 [^2]: Nouvelle teneur selon l’annexe ch. II 33 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
@@ -652,5 +652,6 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^5]: Nouvelle teneur selon l’annexe 3 ch. 15 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 722).
 [^7]: Abrogés par le ch. I de l’O du 17 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 722).
-[^8]: La classification peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou téléchargée sur les sites suivants: www.ofsp.admin.ch > Thèmes > Santé humaine > Maladies non transmissibles > Le cancer > Enregistrement du cancer et www.oms.org > Thèmes de santé > Classification.
-[^9]: Les mod. peuvent être consultées au RO 2018 2019.
+[^8]: Abrogé par le ch. I de l’O du 12 sept. 2025, avec effet au 15 oct. 2025 (RO 2025 567).
+[^9]: La classification peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou téléchargée sur les sites suivants: www.ofsp.admin.ch > Thèmes > Santé humaine > Maladies non transmissibles > Le cancer > Enregistrement du cancer et www.oms.org > Thèmes de santé > Classification.
+[^10]: Les mod. peuvent être consultées au RO 2018 2019.

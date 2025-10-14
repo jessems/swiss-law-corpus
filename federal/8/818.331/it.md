@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Ordinanza dell'11 aprile 2018 sulla registrazione delle malattie tumorali (ORMT)"
 short: "ORMT"
 lang: "it"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2018-290-20250601-it-xml.xml"
+version: "2025-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20251015/it/xml/fedlex-data-admin-ch-eli-cc-2018-290-20251015-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla registrazione delle malattie tumorali
 
 (ORMT)
 
-dell’11 aprile 2018 (Stato 1° giugno 2025)
+dell’11 aprile 2018 (Stato 15 ottobre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -494,7 +494,7 @@ L’UFSP può chiedere pareri tecnici sulla pertinenza dei dati del registro per
 
 <sup>1</sup> L’UFSP conclude la procedura con una decisione.
 
-<sup>2</sup> Un contributo d’esercizio è versato al massimo per cinque anni.
+<sup>2</sup> ...[^9]
 
 # Sezione 10: Delega di compiti
 
@@ -596,7 +596,7 @@ Allegato 1
 
 # Malattie tumorali soggette all’obbligo di notifica
 
-Le seguenti malattie in conformità alla Classificazione internazionale delle malattie dell’OMS nella versione del 2010[^9] (ICD-10) devono essere notificate; fa stato la categoria della malattia definita con il codice a tre caratteri:
+Le seguenti malattie in conformità alla Classificazione internazionale delle malattie dell’OMS nella versione del 2010[^10] (ICD-10) devono essere notificate; fa stato la categoria della malattia definita con il codice a tre caratteri:
 
 | Codice | Denominazione | Dati di base sulla diagnosi / sul trattamento iniziale |  | Dati supplementari |  |
 |---|---|---|---|---|---|
@@ -643,7 +643,7 @@ Allegato 2
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^10]
+...[^11]
 
 [^1]: RS 818.33
 [^2]: Nuovo testo giusta l’all. cifra II n. 33 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
@@ -653,5 +653,6 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^6]: Nuovo testo giusta l’all. 3 n. 15 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
 [^7]: Nuovo teso giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 722).
 [^8]: Abrogati dalla cifra I dell’O del 17 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 722).
-[^9]: Il testo della Classificazione può essere visionato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o consultato sui siti Internet www.ufsp.admin.ch > Temi > Persone & salute > Malattie non trasmissibili > Cancro > Registrazione delle malattie tumorali, e www.who.int > Health topics > Classifications of diseases.
-[^10]: Le mod. possono essere consultate alla RU 2018 2019.
+[^9]: Abrogato dalla cifra I dell’O del 12 set. 2025, con effetto dal 15 ott. 2025 (RU 2025 567).
+[^10]: Il testo della Classificazione può essere visionato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o consultato sui siti Internet www.ufsp.admin.ch > Temi > Persone & salute > Malattie non trasmissibili > Cancro > Registrazione delle malattie tumorali, e www.who.int > Health topics > Classifications of diseases.
+[^11]: Le mod. possono essere consultate alla RU 2018 2019.
