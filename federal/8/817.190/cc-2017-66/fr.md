@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/66"
 title: "Ordonnance du 16 décembre 2016 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV)"
 short: "OAbCV"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-66-20240201-fr-xml-12.xml"
+version: "2025-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20251016/fr/xml/fedlex-data-admin-ch-eli-cc-2017-66-20251016-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant l’abattage d’animaux et le contrôle des viandes
 
 (OAbCV)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> février 2024)
+du 16 décembre 2016 (État le 16 octobre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1106,7 +1106,7 @@ Les personnes ayant achevé la formation de chasseur à la date d’entrée en v
 
 Les délais transitoires suivants sont applicables:
 
-- a. pour l’annonce visée à l’art. 5*a*, la mise en place d’un système d’autocontrôle et d’un registre des abattages visée à l’art. 19, al. 5 et 6: jusqu’au 31 janvier 2025;
+- a.[^128] pour l’annonce visée à l’art. 6*a*, la mise en place d’un système d’autocontrôle et d’un registre des abattages visée à l’art. 19, al. 5 et 6: jusqu’au 31 janvier 2025;
 - b. pour les adaptations organisationnelles et opérationnelles nécessaires du contrôle des viandes élargi visées à l’art. 30*a*: jusqu’au 31 janvier 2029.
 
 ###### Art. 64 Entrée en vigueur
@@ -1169,7 +1169,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
 [^54]: RS 817.02
 [^55]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^56]: RS 817.02
-[^57]: Le texte de cette norme peut être consulté gratuitement et commandé contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, case postale, CH-8404 Winterthur; www.snv.ch.
+[^57]: Le texte de cette norme peut être consulté gratuitement et commandé contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, case postale, CH-8404 Winterthur; www.snv.ch .
 [^58]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
 [^59]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
 [^60]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
@@ -1240,3 +1240,4 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
 [^125]: Les mod. peuvent être consultées au RO 2017 411.
 [^126]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 719).
 [^127]: Introduit par le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 842).
+[^128]: Erratum du 16 oct. 2025 (RO 2025 619).
