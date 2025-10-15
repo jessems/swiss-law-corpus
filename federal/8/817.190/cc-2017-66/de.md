@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/66"
 title: "Verordnung vom 16. Dezember 2016 über das Schlachten und die Fleischkontrolle (VSFK)"
 short: "VSFK"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-66-20240201-de-xml-12.xml"
+version: "2025-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20251016/de/xml/fedlex-data-admin-ch-eli-cc-2017-66-20251016-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Schlachten und die Fleischkontrolle
 
 (VSFK)
 
-vom 16. Dezember 2016 (Stand am 1. Februar 2024)
+vom 16. Dezember 2016 (Stand am 16. Oktober 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1106,7 +1106,7 @@ Personen, die bei Inkrafttreten dieser Verordnung die Ausbildung zur Jägerin od
 
 Es gelten die folgenden Übergangsfristen:
 
-- a. für die Meldung nach Artikel 5*a*, die Erstellung eines Selbstkontrollsystems und eines Schlachtverzeichnisses nach Artikel 19 Absätze 5 und 6: bis 31. Januar 2025;
+- a.[^127] für die Meldung nach Artikel 6*a*, die Erstellung eines Selbstkontrollsystems und eines Schlachtverzeichnisses nach Artikel 19 Absätze 5 und 6: bis 31. Januar 2025;
 - b. für die notwendigen organisatorischen und betrieblichen Anpassungen für die erweiterte Fleischuntersuchung nach Artikel 30*a*: bis 31. Januar 2029.
 
 ###### Art. 64 Inkrafttreten
@@ -1167,7 +1167,7 @@ Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 [^52]: SR 817.02
 [^53]: Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 842).
 [^54]: SR 817.02
-[^55]: Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, Postfach, CH-8404 Winterthur; www.snv.ch.
+[^55]: Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, Postfach, CH-8404 Winterthur; www.snv.ch .
 [^56]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
 [^57]: Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 842).
 [^58]: Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 842).
@@ -1208,7 +1208,7 @@ Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 [^93]: Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 842).
 [^94]: SR 916.401
 [^95]: Fassung gemäss Ziff. II 1 der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^96]: Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^96]: Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^97]: SR 946.512
 [^98]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
 [^99]: Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 842).
@@ -1239,3 +1239,4 @@ Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 [^124]: Die Änd. kann unter AS 2017 411 konsultiert werden.
 [^125]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 719).
 [^126]: Eingefügt durch Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 842).
+[^127]: Berichtigung vom 16. Okt. 2025 (AS 2025 619).

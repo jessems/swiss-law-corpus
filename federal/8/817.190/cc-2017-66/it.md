@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/66"
 title: "Ordinanza del 16 dicembre 2016 concernente la macellazione e il controllo delle carni (OMCC)"
 short: "OMCC"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-66-20240201-it-xml-12.xml"
+version: "2025-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20251016/it/xml/fedlex-data-admin-ch-eli-cc-2017-66-20251016-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente la macellazione e il controllo delle carni
 
 (OMCC)
 
-del 16 dicembre 2016 (Stato 1° febbraio 2024)
+del 16 dicembre 2016 (Stato 16 ottobre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1028,7 +1028,7 @@ Il veterinario cantonale mette a disposizione dell’USAV, su richiesta:
 - d. le autorizzazioni di cui all’articolo 6;
 - e. le dichiarazioni sanitarie.
 
-<sup>4</sup> …[^113]
+<sup>4</sup> ...[^113]
 
 # Capitolo 7: Emolumenti
 
@@ -1106,7 +1106,7 @@ Le persone che all’entrata in vigore della presente ordinanza hanno terminato 
 
 Si applicano i seguenti termini transitori:
 
-- a. per la notifica di cui all’articolo 5*a*, l’allestimento di un sistema di controllo autonomo e di un registro di macellazione secondo l’articolo 19 capoversi 5 e 6: sino al 31 gennaio 2025;
+- a.[^123] per la notifica di cui all’articolo 6*a*, l’allestimento di un sistema di controllo autonomo e di un registro di macellazione secondo l’articolo 19 capoversi 5 e 6: sino al 31 gennaio 2025;
 - b. per gli adeguamenti organizzativi e aziendali necessari per il controllo esteso delle carni di cui all’articolo 30*a*: sino al 31 gennaio 2029.
 
 ###### Art. 64 Entrata in vigore
@@ -1116,122 +1116,123 @@ La presente ordinanza entra in vigore il 1° maggio 2017.
 [^1]: RS 817.0
 [^2]: RS 455
 [^3]: RS 916.40
-[^4]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^5]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^6]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^7]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^8]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^9]: Abrogata dal n. I dell’O dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 842).
-[^10]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^5]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^6]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^7]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^8]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^9]: Abrogata dalla cifra I dell’O dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 842).
+[^10]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
 [^11]: RS 817.02
 [^12]: RS 916.443.10
-[^13]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^13]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
 [^14]: RS 817.02
-[^15]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^16]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^17]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^18]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^15]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^16]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^17]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^18]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^19]: RS 916.441.22
 [^20]: RS 916.401
-[^21]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^21]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
 [^22]: RS 916.341
-[^23]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^24]: Introdotto dal n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^25]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^26]: Introdotta dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^27]: Introdotta dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^23]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^24]: Introdotto dalla cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^25]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^26]: Introdotta dalla cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^27]: Introdotta dalla cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
 [^28]: RS 817.02
 [^29]: RS 916.401
-[^30]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^31]: Introdotta dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^32]: Introdotto dal n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^33]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^34]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^35]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^36]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^37]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^38]: Introdotta dal n. I dell’O del 27 mag. 2020 (RU 2020 2521). Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^39]: Introdotta dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^40]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^30]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^31]: Introdotta dalla cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^32]: Introdotto dalla cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^33]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^34]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^35]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^36]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^37]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^38]: Introdotta dalla cifra I dell’O del 27 mag. 2020 (RU 2020 2521). Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^39]: Introdotta dalla cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^40]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^41]: RS 455.1
-[^42]: Introdotto dal n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^42]: Introdotto dalla cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^43]: RS 812.212.27
 [^44]: RS 916.441.22
-[^45]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^46]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^45]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^46]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^47]: RS 916.441.22
-[^48]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^49]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^50]: Introdotto dal n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^51]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^48]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^49]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^50]: Introdotto dalla cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^51]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^52]: RS 817.02
-[^53]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^53]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^54]: RS 817.02
-[^55]: Il testo di questa norma può essere consultato e richiesto presso il Centro svizzero d’informazione sulle regole tecniche (SNV), Sulzerallee 70, Casella postale, CH-8404 Winterthur; www.snv.ch.
-[^56]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^57]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^55]: Il testo di questa norma può essere consultato e richiesto presso il Centro svizzero d’informazione sulle regole tecniche (SNV), Sulzerallee 70, Casella postale, CH-8404 Winterthur; www.snv.ch .
+[^56]: Introdotto dalla cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^57]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^58]: RS 812.212.27
-[^59]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^60]: Nuova espressione giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
-[^61]: Nuovo testo giusta l’all. 3 n. II 6 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^59]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^60]: Nuova espressione giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
+[^61]: Nuovo testo giusta l’all. 3 cifra II n. 6 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
 [^62]: RS 431.903
 [^63]: RS 916.404.1
-[^64]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^64]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^65]: RS 916.404.1
-[^66]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^67]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^68]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^69]: Originario cpv. 2bis. Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^70]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^71]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^72]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^73]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^74]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^75]: Introdotto dal n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^76]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^77]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^78]: Abrogata dal n. I dell’O dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 842).
-[^79]: Introdotto dal n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^80]: Introdotto dal n. II 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^66]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^67]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^68]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^69]: Originario cpv. 2bis. Introdotto dalla cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^70]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^71]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^72]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^73]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^74]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^75]: Introdotto dalla cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^76]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^77]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^78]: Abrogata dalla cifra I dell’O dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 842).
+[^79]: Introdotto dalla cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^80]: Introdotto dalla cifra II n. 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
 [^81]: RS 916.401
-[^82]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^82]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^83]: RS 916.401
-[^84]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^85]: Introdotta dal n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^84]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^85]: Introdotta dalla cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^86]: RS 152.1
 [^87]: RS 172.021
-[^88]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^89]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^88]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^89]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^90]: RS 916.401
-[^91]: Nuovo testo giusta il n. II 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^91]: Nuovo testo giusta la cifra II n. 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
 [^92]: Il testo di questa norma può essere consultato gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
 [^93]: RS 946.512
-[^94]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^95]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^96]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^97]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^98]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^99]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^100]: Introdotta dal n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^101]: Nuovo testo giusta il n. II 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^102]: Introdotta dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^103]: Introdotta dal n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^104]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^105]: Introdotto dal n. I dell’O del 27 mag. 2020 (RU 2020 2521). Abrogato dal n. I dell’O dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 842).
-[^106]: Introdotto dal n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^107]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^108]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^94]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^95]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^96]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^97]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^98]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^99]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^100]: Introdotta dalla cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^101]: Nuovo testo giusta la cifra II n. 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^102]: Introdotta dalla cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^103]: Introdotta dalla cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^104]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^105]: Introdotto dalla cifra I dell’O del 27 mag. 2020 (RU 2020 2521). Abrogato dalla cifra I dell’O dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 842).
+[^106]: Introdotto dalla cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^107]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^108]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^109]: RS 919.117.71
-[^110]: Introdotto dall’all. 4 n. II 6 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
-[^111]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^110]: Introdotto dall’all. 4 cifra II n. 6 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^111]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
 [^112]: RS 916.408
 [^113]: Abrogato dall’all. n. 1 dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4543).
-[^114]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^115]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^116]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^117]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^118]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
-[^119]: [RU 2005 5493; 2006 4807, 4809; 2007 561 all. 2 n. 2, 2711 n. II 1; 2008 5169; 2011 2699 all. 8 n. II 2, 5453 all. 2 n. II 2; 2013 3041 n. I 8; 2014 1691 all. 3 n. II 6; 2015 3629, 5201 all. n. II 3]
+[^114]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^115]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^116]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^117]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^118]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^119]: [RU 2005 5493; 2006 4807, 4809; 2007 561 all. 2 n. 2, 2711 cifra II n. 1; 2008 5169; 2011 2699 all. 8 cifra II n. 2, 5453 all. 2 cifra II n. 2; 2013 3041 cifra I n. 8; 2014 1691 all. 3 cifra II n. 6; 2015 3629, 5201 all. cifra II n. 3]
 [^120]: La mod. può essere consultata alla RU 2017 411.
-[^121]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 719).
-[^122]: Introdotto dal n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^121]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 719).
+[^122]: Introdotto dalla cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 842).
+[^123]: Correzione del 16 ott. 2025 (RU 2025 619).
