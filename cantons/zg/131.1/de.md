@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.1"
 title: "Gesetz über die Wahlen und Abstimmungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/131.1/versions/2386/show_as_json"
+version: "2025-10-17"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.1/versions/2738/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20756"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über die Wahlen und Abstimmungen
 
 (Wahl- und Abstimmungsgesetz, WAG)
 
-Vom 28. September 2006 (Stand 1. Januar 2023)
+Vom 28. September 2006 (Stand 17. Oktober 2025)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 29 der Kantonsverfassung[^1],
+gestützt auf § 29 der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1], \*
 
 beschliesst:
 
@@ -41,19 +41,21 @@ beschliesst:
 
 <sup>2</sup> Das Stimmrecht schliesst die Wählbarkeit ein, soweit das Gesetz keine besonderen Wählbarkeitserfordernisse aufstellt.
 
+<sup>3</sup> Eine gewählte Person hat während ihrer gesamten Amtsdauer die Voraussetzungen für die Eintragung im Stimmregister (§ 4 Abs. 2) im massgebenden Wirkungskreis zu erfüllen. Mit dem Wegfall einer Voraussetzung erlischt ihr Amt. \*
+
 ###### § 3 Politischer Wohnsitz
 
 <sup>1</sup> Die Stimmabgabe erfolgt am politischen Wohnsitz, nämlich in der Gemeinde, wo die oder der Stimmberechtigte wohnt und angemeldet ist. Fahrende stimmen in ihrer Heimatgemeinde.
 
-<sup>2</sup> Wer statt des Heimatscheins einen anderen Ausweis (Heimatausweis, Interimsschein usw.) hinterlegt, erwirbt nur politischen Wohnsitz, wenn sie oder er nachweist, dass sie oder er am Ort, wo der Heimatschein liegt, nicht im Stimmregister eingetragen ist.
+<sup>2</sup> Wer einen Heimatausweis, Interimsschein und dergleichen hinterlegt, erwirbt nur politischen Wohnsitz, wenn sie oder er nachweist, dass sie oder er in der Niederlassungsgemeinde nicht im Stimmregister eingetragen ist. \*
 
 ## 1.3. Organisatorische Bestimmungen
 
 ###### § 4 Stimmregister
 
-<sup>1</sup> Jede Einwohnergemeinde führt unter der Aufsicht des Gemeinderates ein Stimmregister. Stimmberechtigt ist nur, wer im Stimmregister eingetragen ist.
+<sup>1</sup> Jede Einwohnergemeinde führt unter der Aufsicht des Gemeinderats ein Stimmregister. Stimmberechtigt ist nur, wer im Stimmregister eingetragen ist. \*
 
-<sup>2</sup> Im Stimmregister wird eingetragen, wer die Voraussetzungen von § 3 erfüllt und nicht vom Stimmrecht ausgeschlossen ist (§ 27 Abs. 3 KV).
+<sup>2</sup> Im Stimmregister wird eingetragen, wer die Voraussetzungen von § 3 erfüllt und nicht vom Stimmrecht ausgeschlossen ist (§ 27 Abs. 3 KV[^2]). \*
 
 <sup>3</sup> Eintragungen und Streichungen werden laufend, spätestens jedoch beim Abschluss des Stimmregisters vor einer Abstimmung oder Wahl von Amtes wegen vorgenommen. \*
 
@@ -65,13 +67,16 @@ beschliesst:
 
 <sup>1</sup> In jeder Gemeinde wählt der Gemeinderat ein Stimmbüro von mindestens sieben Mitgliedern und regelt den Vorsitz und die Protokollführung. Er kann das Stimmbüro nötigenfalls mit Hilfskräften erweitern.
 
-<sup>2</sup> Die politischen Parteien sollen im Stimmbüro entsprechend ihrer Stärke im Gemeinderat vertreten sein.
+<sup>2</sup> Die Mitglieder des Stimmbüros müssen mit Ausnahme der Gemeindeschreiberin bzw. des Gemeindeschreibers und deren bzw. dessen Stellvertretung im Wahlkreis stimmberechtigt sein. Im Stimmbüro der Einwohnergemeinde sollen mindestens alle Ortsparteien angemessen vertreten sein, die in der entsprechenden Gemeinde im Kantonsrat oder im Gemeinderat vertreten sind. \*
 
 <sup>3</sup> Das Stimmbüro überwacht die Stimmabgabe und ermittelt die Wahl- und Abstimmungsergebnisse.
 
-<sup>4</sup> Wer selber in der Wahl steht, tritt in den Ausstand.
+<sup>4</sup> Die Mitglieder des Stimmbüros und Hilfskräfte treten in den Ausstand, wenn sie \*
 
-<sup>5</sup> Eine Bürger- oder Kirchgemeinde kann im Einverständnis mit der Einwohnergemeinde deren Stimmbüro anerkennen.
+- a) \* selbst in der Wahl stehen;
+- b) \* mit einer kandidierenden Person im Wahlkreis verheiratet sind, in eingetragener Partnerschaft leben, eine dauernde Lebensgemeinschaft führen oder in gerader Linie verwandt sind.
+
+<sup>5</sup> Eine Bürger-, Kirch- oder Korporationsgemeinde kann im Einverständnis mit der Einwohnergemeinde deren Stimmbüro anerkennen. \*
 
 ###### § 6 Kantonale Behörden
 
@@ -79,7 +84,7 @@ beschliesst:
 
 <sup>2</sup> Kantonales Stimmbüro ist die Staatskanzlei.
 
-###### § 7 Wahl- und Abstimmungslokale, Urnenöffnungszeiten und vorzeitige Stimmabgabe
+###### § 7 Wahl- und Abstimmungslokale, Urnenöffnungszeiten \*
 
 <sup>1</sup> Der Gemeinderat bestimmt die Wahl- und Abstimmungslokale und die Urnenöffnungszeiten.
 
@@ -87,7 +92,7 @@ beschliesst:
 
 <sup>3</sup> Nach Ablauf jeder Öffnungszeit sind die Urnen zu verschliessen und mit den Stimmrechtsausweisen an einem sicheren Ort aufzubewahren.
 
-<sup>4</sup> Die Gemeinden haben mindestens an zwei der letzten vier Tage vor dem Abstimmungssonntag alle oder einzelne Abstimmungslokale während wenigstens je einer Stunde zu öffnen oder den Stimmberechtigten die Stimmabgabe während der Bürostunden auf der Gemeindeverwaltung zu ermöglichen.
+<sup>4</sup> … \*
 
 ## 1.4. Stimmmaterial und Stimmabgabe
 
@@ -95,7 +100,7 @@ beschliesst:
 
 ###### § 8 Zustellung
 
-<sup>1</sup> Das Stimmmaterial besteht aus dem Stimmrechtsausweis, der Abstimmungsvorlage mit Erläuterung, den Wahl- oder Stimmzetteln und dem verschliessbaren Stimmzettelkuvert. Es wird den Stimmberechtigten in einem Kuvert zugestellt, das als Rücksendekuvert für die briefliche Stimmabgabe verwendet werden kann.
+<sup>1</sup> Das Stimmmaterial besteht aus dem Stimmrechtsausweis, der Abstimmungsvorlage mit Erläuterung, den Wahl- oder Stimmzetteln und dem verschliessbaren Stimmzettelkuvert. Es wird den Stimmberechtigten in einem Kuvert zugestellt, das als Rücksendekuvert für die briefliche Stimmabgabe verwendet werden muss. \*
 
 <sup>2</sup> Bei Wahlen erhalten die Stimmberechtigten in jedem Fall auch einen leeren Wahlzettel.
 
@@ -105,11 +110,15 @@ beschliesst:
 
 <sup>5</sup> Die Einwohnergemeinden tragen die Kosten für den Versand des Stimmmaterials.
 
-<sup>6</sup> Der Kanton und die Gemeinden können Private finanziell unterstützen und ihnen die Adressen zur Verfügung stellen, damit diese den Stimmberechtigten zwischen dem 18. und dem vollendeten 25. Lebensjahr separat zum Stimmmaterial private Wahl- und Abstimmungshilfen zustellen können. Die Wahl- und Abstimmungshilfen müssen die Grundsätze der Neutralität und der Sachlichkeit gewährleisten. Der Regierungsrat regelt die Einzelheiten. \*
+<sup>6</sup> Der Kanton und die Gemeinden können Private finanziell unterstützen und ihnen die Adressen zur Verfügung stellen, damit diese den Stimmberechtigten zwischen dem 18. und dem vollendeten 25. Lebensjahr separat zum Stimmmaterial private Wahl- und Abstimmungshilfen zustellen können. Die Wahl- und Abstimmungshilfen müssen die Grundsätze der Neutralität und der Sachlichkeit gewährleisten. Sie sind auf Anfrage auch weiteren Stimmberechtigten zuzustellen. Der Regierungsrat regelt die Einzelheiten. \*
 
 ###### § 9 Bereitstellung
 
 <sup>1</sup> Für eidgenössische und kantonale Wahlen und Abstimmungen stellt die Staatskanzlei den Gemeinden das Stimmmaterial zur Verfügung.
+
+###### § 9a \* Ausgestaltung der Wahl- und Abstimmungsunterlagen
+
+<sup>1</sup> Bei der Ausgestaltung von Wahl- und Abstimmungsunterlagen ist auf die Bedürfnisse von Menschen mit Behinderungen Rücksicht zu nehmen.
 
 ### 1.4.2. Stimmabgabe
 
@@ -144,8 +153,8 @@ beschliesst:
 <sup>1</sup> Die briefliche Stimmabgabe ist ungültig, wenn
 
 - a) der Stimmrechtsausweis nicht beiliegt oder nicht unterzeichnet ist;
-- b) das Rücksendekuvert mehr als ein Stimmzettelkuvert enthält;
-- c) sich die Stimm- oder Wahlzettel nicht im Stimmzettelkuvert befinden oder dieses nicht verschlossen ist;
+- b) \* das Rücksendekuvert mehr Stimmzettelkuverts als gültige Stimmrechtsausweise enthält;
+- c) \* …
 - d) das Stimmzettelkuvert Angaben über die Person der oder des Stimmberechtigten oder offensichtliche Kennzeichnungen enthält;
 - e) das Rücksendekuvert nicht verschlossen ist;
 - f) nicht das amtliche Rücksendekuvert verwendet wird;
@@ -158,17 +167,21 @@ beschliesst:
 
 <sup>2</sup> Rücksendekuverts, bei denen ein Ungültigkeitsgrund im Sinne von § 14 vorliegt, werden ausgesondert und fallen für den Urnengang ausser Betracht.
 
-<sup>3</sup> Am Abstimmungssonntag öffnet das Stimmbüro die Stimmzettelkuverts unter Wahrung des Stimmgeheimnisses. Die Wahl- und Stimmzettel werden abgestempelt oder sonst in geeigneter Weise amtlich gekennzeichnet. \*
+<sup>3</sup> Am Abstimmungssonntag öffnet das Stimmbüro die Stimmzettelkuverts unter Wahrung des Stimmgeheimnisses. \*
 
 <sup>4</sup> … \*
 
 <sup>5</sup> Enthält das Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder Stimmzettel unterschiedlichen Inhalts, sind sie alle ungültig; sie werden bei der Ermittlung der Ergebnisse als ein ungültiger Stimm- oder Wahlzettel gezählt. Lauten sie gleich, ist einer von ihnen gültig.
 
-###### § 16 Stimmabgabe behinderter Menschen
+###### § 16 Stimmabgabe von Menschen mit Behinderung \*
 
-<sup>1</sup> Urteilsfähige Stimmberechtigte, die wegen einer Behinderung dauernd unfähig sind, die für die Stimmabgabe nötigen Handlungen selbst vorzunehmen, können ihr Stimmrecht mit Hilfe der Gemeindeschreiberin bzw. des Gemeindeschreibers oder einer Stellvertretung ausüben. Ein entsprechendes Begehren ist bis spätestens zum drittletzten Tag vor dem Abstimmungssonntag einzureichen.
+<sup>1</sup> Stimmberechtigte, die wegen einer Behinderung unfähig sind, die für die Stimmabgabe nötigen Handlungen selbst vorzunehmen, können der Gemeinde ein Begehren stellen, ihr Stimmrecht mit Hilfe der Gemeindeschreiberin bzw. des Gemeindeschreibers oder mit Hilfe einer anderen bei der Gemeindeverwaltung tätigen Person auszuüben. \*
 
-<sup>2</sup> Die Gemeindeschreiberin bzw. der Gemeindeschreiber oder eine Stellvertretung ist der oder dem Behinderten bei der Stimmabgabe, nötigenfalls auch beim Ausfüllen der Stimm- und Wahlzettel, behilflich. Sie bzw. er hat jegliche Beeinflussung zu unterlassen und unterliegt der Geheimhaltungspflicht.
+<sup>2</sup> Sie können der Gemeinde auch ein Begehren stellen, dass in der Schweiz stimmberechtigte Personen ihres Vertrauens ihnen künftig diese Hilfe leisten können. \*
+
+<sup>3</sup> Ein Begehren nach Abs. 1 ist spätestens drei Tage und ein Begehren nach Abs. 2 spätestens zwanzig Tage vor dem Abstimmungssonntag einzureichen. \*
+
+<sup>4</sup> Die Hilfe leistenden Personen unterstützen die Person mit Behinderung bei der Stimmabgabe, nötigenfalls auch beim Ausfüllen der Stimm- und Wahlzettel. Sie haben jegliche Beeinflussung zu unterlassen und unterliegen der Geheimhaltungspflicht. \*
 
 ###### § 17 Elektronische Stimmabgabe
 
@@ -191,10 +204,11 @@ beschliesst:
 <sup>1</sup> Stimm- und Wahlzettel sind ungültig, wenn sie
 
 - a) nicht amtlich sind;
-- b) \* nicht im Sinne von § 11 Abs. 1 oder von § 15 Abs. 3 gekennzeichnet sind;
+- b) \* nicht im Sinne von § 11 Abs. 1 gekennzeichnet sind;
 - c) anders als handschriftlich ausgefüllt oder geändert wurden;
 - d) den Willen der stimmberechtigten Person nicht eindeutig erkennen lassen;
-- e) ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten.
+- e) \* ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
+- f) \* sich nicht im Stimmzettelkuvert befinden.
 
 <sup>2</sup> Wahlzettel sind ausserdem ungültig, wenn sie keinen gültigen Kandidatennamen enthalten.
 
@@ -251,11 +265,17 @@ beschliesst:
 
 <sup>6</sup> In den übrigen Fällen übernimmt der Kanton den Support und die Kosten des elektronischen Erfassungs- und Auswertungssystems. \*
 
+###### § 23b \* Elektronische Einreichung von Wahlvorschlägen
+
+<sup>1</sup> Die Staatskanzlei kann die elektronische Einreichung von Wahlvorschlägen zulassen, sofern die technischen, sicherheitstechnischen und organisatorischen Voraussetzungen erfüllt sind.
+
+<sup>2</sup> Die Staatskanzlei regelt die Einzelheiten.
+
 # 2. Abstimmungen
 
 ###### § 24 Ausschreibung
 
-<sup>1</sup> Volksabstimmungen werden im Kanton vom Regierungsrat, in den Gemeinden vom Gemeinderat angeordnet. Sie sind acht Wochen vor dem Abstimmungstag durch die Staatskanzlei bzw. den Gemeinderat im Amtsblatt auszuschreiben.
+<sup>1</sup> Abstimmungen werden im Kanton vom Regierungsrat, in den Gemeinden vom Gemeinderat angeordnet. Sie sind acht Wochen vor dem Abstimmungstag durch die Staatskanzlei bzw. den Gemeinderat im Amtsblatt auszuschreiben. \*
 
 ###### § 25 Amtliche Abstimmungserläuterungen
 
@@ -282,6 +302,16 @@ beschliesst:
 
 <sup>2</sup> Paragraph 27 ist sinngemäss anwendbar.
 
+###### § 28a \* Rückzug der Initiative
+
+<sup>1</sup> Das Initiativkomitee muss den Rückzug einer Verfassungs- oder Gesetzesinitiative innert einer Woche seit der Schlussabstimmung im Kantonsrat gegenüber der Staatskanzlei erklären (bis 24.00 Uhr am letzten Tag der Frist).
+
+<sup>2</sup> Hat der Kantonsrat einen Gegenvorschlag zu einer ausformulierten Initiative beschlossen und wird die Initiative zurückgezogen, gilt der Gegenvorschlag als Beschluss des Kantonsrats, der nach der Massgabe der Kantonsverfassung dem Referendum unterliegt.
+
+<sup>3</sup> Hat der Kantonsrat einen Gegenvorschlag zu einer Initiative in der Form der allgemeinen Anregung beschlossen und wird die Initiative zurückgezogen, arbeitet der Regierungsrat eine Vorlage aus, die dem Gegenvorschlag entspricht.
+
+<sup>4</sup> Liegt bei einer Gesetzesinitiative ein Gegenvorschlag vor, kann die Initiative unter der Bedingung zurückgezogen werden, dass kein Referendum zustande kommt.
+
 # 3. Wahlen
 
 ## 3.1. Kantonale Wahlen
@@ -290,21 +320,23 @@ beschliesst:
 
 ###### § 29 \* Ausschreibung
 
-<sup>1</sup> Sämtliche Wahlen sind von der Staatskanzlei zwölf Wochen vor dem Wahltag unter Angabe des Termins für allfällige Ergänzungswahlen und zweite Wahlgänge im Majorzverfahren im Amtsblatt auszuschreiben. Allfällige Ergänzungswahlen und zweite Wahlgänge im Majorzverfahren sind am Freitag nach dem Wahltag im Amtsblatt auszuschreiben. Die Gemeinden reichen den Ausschreibungstext bis spätestens am Dienstag nach dem Wahltag, 17.00 Uhr, der Staatskanzlei ein. \*
+<sup>1</sup> Sämtliche Wahlen sind von der Staatskanzlei zwölf Wochen vor dem Wahltag unter Angabe des Termins für allfällige Ergänzungswahlen und zweite Wahlgänge im Majorzverfahren im Amtsblatt auszuschreiben. Allfällige Ergänzungswahlen und zweite Wahlgänge im Majorzverfahren sind am Donnerstag nach dem Wahltag im Amtsblatt auszuschreiben. \*
 
 ###### § 30 Termin der Gesamterneuerungswahlen
 
-<sup>1</sup> Die Gesamterneuerungswahlen der Mitglieder des Regierungsrates und des Kantonsrates finden jeweils am ersten Oktobersonntag, diejenigen der richterlichen Behörden am letzten Sonntag im Juni, diejenigen der Mitglieder des Ständerates gleichzeitig mit den Nationalratswahlen statt.
+<sup>1</sup> Die Gesamterneuerungswahlen der Mitglieder des Regierungsrats und des Kantonsrats finden jeweils am ersten Oktobersonntag, diejenigen der richterlichen Behörden am letzten Sonntag im Juni, diejenigen der Mitglieder des Ständerats gleichzeitig mit den Nationalratswahlen statt. \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Der Regierungsrat kann die Wahltermine verschieben, wenn besondere Verhältnisse es nahe legen.
+<sup>3</sup> Der Regierungsrat kann die Wahltermine verschieben, wenn besondere Verhältnisse es nahelegen. \*
 
-<sup>4</sup> Die Amtsdauer der Mitglieder des Ständerates beginnt mit Beginn der Wintersession des Ständerates.
+<sup>3a</sup> Die Staatkanzlei kann die Fristen für die Bereinigung (§ 35) sowie für die Ergänzung von Wahlvorschlägen (§ 36) verkürzen, wenn besondere Verhältnisse es nahelegen. \*
+
+<sup>4</sup> Die Amtsdauer der Mitglieder des Ständerats beginnt mit Beginn der Wintersession des Ständerats. \*
 
 ###### § 30a \* Ablauf von Fristen an Feiertagen
 
-<sup>1</sup> Fallen die in den §§ 31 Abs. 1, 33 Abs. 3, 35 Abs. 1 und 3, 36 Abs. 1, 52 Abs. 4, 56 Abs. 3 und 60 Abs. 2 Satz 2 genannten Wochentage auf einen Feiertag gemäss § 10 Abs. 1 des Gesetzes über die Organisation der Zivil- und Strafrechtspflege vom 26. August 2010 (Gerichtsorganisationsgesetz, GOG)[^2], so verschieben sich die jeweiligen Fristen und Termine auf den nächst folgenden Werktag, 12.00 Uhr.
+<sup>1</sup> Fallen die in den §§ 31 Abs. 1, 33 Abs. 3, 35 Abs. 1 und 3, 36 Abs. 1, 52 Abs. 4, 56 Abs. 3 und 60 Abs. 2 Satz 2 genannten Wochentage auf einen Feiertag gemäss § 10 Abs. 1 des Gesetzes über die Organisation der Zivil- und Strafrechtspflege vom 26. August 2010 (Gerichtsorganisationsgesetz, GOG)[^3], so verschieben sich die jeweiligen Fristen und Termine auf den nächst folgenden Werktag, 12.00 Uhr.
 
 #### 3.1.1.1. Wahlvorschläge
 
@@ -312,8 +344,8 @@ beschliesst:
 
 <sup>1</sup> Die Wahlvorschläge sind bis zum zehntletzten Montag vor dem Wahltag, 17.00 Uhr, einzureichen, und zwar \*
 
-- a) für die Wahlen der Mitglieder des Ständerates, des Regierungsrates, des Verwaltungs-, Ober-, Kantons- und Strafgerichtes der Staatskanzlei;
-- b) für die Mitglieder des Kantonsrates der Gemeindekanzlei.
+- a) \* der Staatskanzlei für die Wahlen der Mitglieder des Ständerats, des Regierungsrats, des Verwaltungs-, Ober-, Kantons- und Strafgerichts;
+- b) \* der Gemeindekanzlei für die Mitglieder des Kantonsrats.
 
 <sup>2</sup> … \*
 
@@ -341,15 +373,19 @@ beschliesst:
 
 <sup>4</sup> Die Annahme des Wahlvorschlags kann nicht widerrufen werden. \*
 
-###### § 33 Unterzeichnung
+###### § 33 Unterzeichnung und Vertretung \*
 
-<sup>1</sup> Jeder Wahlvorschlag muss von zehn Stimmberechtigten des betreffenden Wahlkreises unterzeichnet sein. Die Unterschrift kann nicht zurückgezogen werden. \*
+<sup>1</sup> Jeder Wahlvorschlag muss nebst der kandidierenden Person (§ 32 Abs. 4 und § 32a Abs. 3) von mindestens zehn Stimmberechtigten des betreffenden Wahlkreises unterzeichnet sein. Die Unterschrift kann nicht zurückgezogen werden. \*
 
-<sup>2</sup> Die erstunterzeichnende Person gilt als Vertreterin des betreffenden Wahlvorschlages, sofern nicht ausdrücklich etwas anderes festgelegt wurde. Wer den Wahlvorschlag vertritt, ist berechtigt und verpflichtet, die zur Beseitigung von Mängeln erforderlichen Erklärungen rechtsverbindlich abzugeben.
+<sup>1a</sup> Die Unterzeichnenden der Wahlvorschläge müssen am Tag, an dem die Wahlvorschläge eingereicht werden, im Stimmregister eingetragen sein. \*
+
+<sup>2</sup> Die erste Unterzeichnerin bzw. der erste Unterzeichner gilt als Vertreterin bzw. Vertreter des betreffenden Wahlvorschlags, sofern nicht ausdrücklich etwas anderes festgelegt wurde. Die Vertreterin bzw. der Vertreter des Wahlvorschlags muss im betreffenden Wahlkreis stimmberechtigt sein. Wer den Wahlvorschlag vertritt, ist berechtigt und verpflichtet, die zur Beseitigung von Mängeln erforderlichen Erklärungen rechtsverbindlich abzugeben. \*
 
 <sup>2a</sup> Die Vertretung des betreffenden Wahlvorschlags führt auf dem Wahlvorschlag die Erreichbarkeit auf (Telefonnummer und E-Mail-Adresse). \*
 
-<sup>3</sup> Hat eine Person mehr als einen Wahlvorschlag pro Wahlart unterzeichnet, werden ihre Unterschriften von allen Wahlvorschlägen für diese Wahlart gestrichen. Das ist den Vertreterinnen oder Vertretern des Wahlvorschlags mitzuteilen, damit allenfalls Ersatzunterschriften beigebracht werden können. Diese sind bis am Mittwoch nach dem Wahlanmeldeschluss, 17.00 Uhr, einzureichen. \*
+<sup>3</sup> Hat eine Person mehr als einen Wahlvorschlag pro Wahlart unterzeichnet, werden ihre Unterschriften von allen Wahlvorschlägen für diese Wahlart gestrichen. \*
+
+<sup>4</sup> Mangelhafte Unterzeichnungen sind den Vertreterinnen oder Vertretern des Wahlvorschlags mitzuteilen, damit allenfalls Ersatzunterschriften beigebracht werden können. Diese sind bis am Mittwoch nach dem Wahlanmeldeschluss, 17.00 Uhr, einzureichen. \*
 
 ###### § 34 Mehrfach Vorgeschlagene
 
@@ -375,7 +411,7 @@ beschliesst:
 
 <sup>3</sup> Die für den Ersatz Vorgeschlagenen müssen schriftlich bestätigen, dass sie den Wahlvorschlag annehmen. Fehlt diese Bestätigung, wird der Ersatzvorschlag gestrichen.
 
-<sup>4</sup> Verlangt die Vertreterin oder der Vertreter des Wahlvorschlages nichts anderes, werden die Ersatzvorschläge am Ende des Wahlvorschlages angereiht.
+<sup>4</sup> Verlangt die Vertreterin oder der Vertreter des Wahlvorschlags nichts anderes, werden die Ersatzvorschläge am Ende des Wahlvorschlags angereiht. \*
 
 ###### § 36a \* Abschluss des Bereinigungsverfahrens
 
@@ -387,21 +423,25 @@ beschliesst:
 
 <sup>1</sup> Die bereinigten Wahlvorschläge heissen Listen.
 
-<sup>2</sup> Die Listen werden in alphabetischer Reihenfolge nach den Anfangsbuchstaben der Titel aufgeführt.
+<sup>2</sup> Die Listen werden mit arabischen Zahlen nummeriert. Die Nummerierung der Listen erfolgt entsprechend der Zahl der für die Sitzzuteilung im Rat massgebenden Stimmen, die bei der letzten Gesamterneuerungswahl auf die Listen entfallen sind, wobei die Liste mit der höchsten Stimmenzahl die Nummer 1 erhält. Bei mehreren Listen mit gleicher Stimmenzahl erfolgt die Reihenfolge der Listennummern für diese Listen alphabetisch nach den Anfangsbuchstaben ihrer Titel. \*
+
+<sup>2a</sup> Neu eingereichte Listen erhalten die durch die bisherigen Listen noch nicht belegten Nummern und werden in alphabetischer Reihenfolge nach den Anfangsbuchstaben ihrer Titel im Anschluss an die gemäss Abs. 2 geordneten Listen aufgeführt. \*
+
+<sup>2b</sup> Weicht die Nummerierung beim Grossen Gemeinderat von der kantonalen Nummerierung ab, richtet sich die Nummerierung für den Grossen Gemeinderat nach der kantonalen Nummerierung. \*
 
 <sup>3</sup> Die Listen werden mit den Bezeichnungen im Amtsblatt veröffentlicht. \*
 
 ###### § 37a \* Bereinigte Wahlvorschläge bei Majorzwahlen
 
-<sup>1</sup> Bei Majorzwahlen werden die bereinigten Wahlvorschläge in alphabetischer Reihenfolge der Nachnamen der kandidierenden Amtsinhaberinnen und Amtsinhaber und danach der neu Kandidierenden samt einer allfälligen Partei oder Gruppierung, die den Wahlvorschlag eingereicht hat, im Amtsblatt veröffentlicht.
+<sup>1</sup> Bei Majorzwahlen werden im Falle eines Urnengangs die bereinigten Wahlvorschläge in alphabetischer Reihenfolge der Nachnamen der kandidierenden Amtsinhaberinnen und Amtsinhaber und danach der neu Kandidierenden samt einer allfälligen Partei oder Gruppierung, die den Wahlvorschlag eingereicht hat, im Amtsblatt veröffentlicht. \*
 
 ###### § 38 \* …
 
 ###### § 39 Erstellung und Zustellung der Wahlzettel
 
-<sup>1</sup> Bei Proporzwahlen werden für sämtliche Listen Wahlzettel, auf denen die Listenbezeichnung und Kandidatenangaben (Nach- und Vornamen, Jahrgang, Berufsbezeichnung, Wohnadresse, gegebenenfalls der Zusatz "bisher") vorgedruckt sind, sowie Wahlzettel ohne Vordruck erstellt. \*
+<sup>1</sup> Bei Proporzwahlen werden für sämtliche Listen Wahlzettel, auf denen die Listenbezeichnung und Kandidatenangaben (Nach- und Vornamen, Jahrgang, Berufsbezeichnung, Wohnort, gegebenenfalls der Zusatz «bisher») vorgedruckt sind, sowie Wahlzettel ohne Vordruck erstellt. \*
 
-<sup>1a</sup> Bei Majorzwahlen wird pro Wahl ein einziger leerer Wahlzettel erstellt, der so viele leere Linien enthält, wie Personen in die betreffende Behörde zu wählen sind. Diesem Wahlzettel wird ein Beiblatt zur Information beigelegt, auf dem zuerst alle kandidierenden Amtsinhaberinnen und Amtsinhaber und danach alle neu Kandidierenden in alphabetischer Reihenfolge der Nachnamen aufgeführt sind. Das Beiblatt enthält Nach- und Vornamen, Jahrgang, Berufsbezeichnung, Wohnadresse, gegebenenfalls den Zusatz "bisher" sowie eine allfällige Partei oder Gruppierung, die den Wahlvorschlag eingereicht hat. \*
+<sup>1a</sup> Bei Majorzwahlen wird pro Wahl ein einziger leerer Wahlzettel erstellt, der so viele leere Linien enthält, wie Personen in die betreffende Behörde zu wählen sind. Diesem Wahlzettel wird ein Beiblatt zur Information beigelegt, auf dem zuerst alle kandidierenden Amtsinhaberinnen und Amtsinhaber und danach alle neu Kandidierenden in alphabetischer Reihenfolge der Nachnamen aufgeführt sind. Das Beiblatt enthält Nach- und Vornamen, Jahrgang, Berufsbezeichnung, Wohnort, gegebenenfalls den Zusatz «bisher» sowie eine allfällige Partei oder Gruppierung, die den Wahlvorschlag eingereicht hat. \*
 
 <sup>2</sup> Den Stimmberechtigten wird ein vollständiger Satz aller Wahlzettel ihres Wahlkreises zugestellt.
 
@@ -439,7 +479,7 @@ beschliesst:
 
 <sup>2</sup> Wurden im Sinne von § 44 Abs. 1 Namen gestrichen und verbleiben weniger Namen, als Personen zu wählen sind, so werden die auf sie entfallenden Stimmen als Zusatzstimmen gezählt, wenn der Wahlzettel eine Listenbezeichnung trägt. Fehlt eine solche, zählen diese Stimmen nicht (leere Stimmen). \*
 
-<sup>3</sup> Leere Wahlzettel können mit einer Listenbezeichnung versehen und ganz oder teilweise mit Namen von Vorgeschlagenen ausgefüllt werden.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die auf dem Wahlzettel aufgeführten Kandidatinnen und Kandidaten erhalten je eine Kandidatenstimme.
 
@@ -512,17 +552,17 @@ beschliesst:
 
 <sup>2</sup> Kandidatinnen und Kandidaten, die im Hauptwahlgang zugunsten einer Mitkandidatin oder eines Mitkandidaten zurückgetreten sind, dürfen für die betreffende Amtsdauer nicht mehr vorgeschlagen werden.
 
-<sup>3</sup> Ergänzungswahlen sind, wenn nicht besondere Verhältnisse eine Verschiebung nahe legen, innert vier Monaten seit Freiwerden des Sitzes durchzuführen. \*
+<sup>3</sup> Ergänzungswahlen sind, wenn nicht besondere Verhältnisse eine Verschiebung nahelegen, innert vier Monaten durchzuführen, nachdem das Freiwerden eines Sitzes bekannt geworden ist. Für zweite Wahlgänge ist § 56 dieses Gesetzes sinngemäss anwendbar. \*
 
 <sup>4</sup> Die Wahlvorschläge für Ergänzungswahlen sind bis zum achtletzten Montag vor dem Wahltag, 17.00 Uhr, einzureichen. \*
 
 <sup>5</sup> Keine Ergänzungswahl wird durchgeführt, wenn im betreffenden Jahr Gesamterneuerungswahlen stattfinden und die Vakanz bis zum Ende der laufenden Amtsperiode nicht mehr als sechs Monate beträgt.
 
-### 3.1.2.a Wahl des Kantonsrates \*
+### 3.1.2.a Wahl des Kantonsrats \*
 
 ###### § 52a \* Verfahren
 
-<sup>1</sup> Soweit die nachfolgenden Bestimmungen (§§ 52b–52f) nichts anderes regeln, richtet sich die Wahl des Kantonsrats nach den §§ 1–23 sowie den §§ 29–52 dieses Gesetzes. Ausgenommen sind die §§ 46–49. Die stille Wahl (§ 40) von einzelnen Kandidierenden oder in einzelnen Wahlkreisen ist bei den Kantonsratswahlen nur bei Ergänzungswahlen möglich. \*
+<sup>1</sup> Soweit die nachfolgenden Bestimmungen (§ 52b–52g) nichts anderes regeln, richtet sich die Wahl des Kantonsrats nach § 1–23a sowie § 29–52 dieses Gesetzes. Ausgenommen sind § 46–49. Die stille Wahl (§ 40) von einzelnen Kandidierenden oder in einzelnen Wahlkreisen ist bei den Kantonsratswahlen nur bei Ergänzungswahlen möglich. \*
 
 <sup>2</sup> Die Wahl des Kantonsrats wird nach dem doppelt-proportionalen Sitzzuteilungsverfahren durchgeführt.
 
@@ -536,13 +576,13 @@ beschliesst:
 
 <sup>2</sup> Wurde eine Liste nur in einem Wahlkreis eingereicht, gilt diese Liste ebenfalls als Listengruppe.
 
-<sup>3</sup> Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn ihre Liste wenigstens in einem Wahlkreis mindestens 5 % aller Parteistimmen des betreffenden Wahlkreises oder im gesamten Kanton mindestens 3 % aller Parteistimmen erhält.
+<sup>3</sup> Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn ihre Liste wenigstens in einem Wahlkreis mindestens 5 % aller Parteistimmen des betreffenden Wahlkreises erhält oder wenn sie eine Wählerzahl erreicht, die gesamtkantonal einem Wähleranteil von mindestens 3 % entspricht. \*
 
 <sup>4</sup> Listenverbindungen sind ausgeschlossen.
 
 ###### § 52d \* Oberzuteilung auf die Listengruppen
 
-<sup>1</sup> Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden Wahlkreis zu vergebenden Sitze geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis heisst Wählerzahl der Liste.
+<sup>1</sup> Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden Wahlkreis zu vergebenden Sitze geteilt. Das Ergebnis heisst Wählerzahl der Liste. \*
 
 <sup>2</sup> In jeder Listengruppe werden die Wählerzahlen der Listen zusammengezählt. Die Summe wird durch den Kantons-Wahlschlüssel geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze der betreffenden Listengruppe.
 
@@ -553,6 +593,10 @@ beschliesst:
 ###### § 52e \* Unterzuteilung auf die Listen
 
 <sup>1</sup> Die Parteistimmenzahl einer Liste wird durch den Wahlkreis-Divisor und den Listengruppen-Divisor geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze dieser Liste.
+
+<sup>1a</sup> Falls die Zahl der Sitze der stimmenstärksten Liste in einem Wahlkreis nicht mindestens eins beträgt, wird diese auf eins erhöht (Majorzbedingung). \*
+
+<sup>1b</sup> Führt die Anwendung der Majorzbedingung zu einem Widerspruch mit Abs. 2, so werden in möglichst wenigen Wahlkreisen die Majorzbedingung deaktiviert, sodass die Bedingungen von Abs. 2 eingehalten werden können. Gibt es dafür mehrere gleichwertige Möglichkeiten, entscheidet das Los. \*
 
 <sup>2</sup> Die Staatskanzlei legt für jeden Wahlkreis einen Wahlkreis-Divisor fest und für jede Listengruppe einen Listengruppen-Divisor so fest, dass beim Vorgehen gemäss Abs. 1
 
@@ -565,11 +609,15 @@ beschliesst:
 
 <sup>1</sup> Die einer Liste zugewiesenen Sitze werden nach Massgabe der Kandidatinnen- bzw. Kandidatenstimmen auf die kandidierenden Personen verteilt. Bei gleicher Stimmenzahl erhält die auf der Liste zuerst genannte Person den Sitz.
 
-<sup>1a</sup> In jedem Wahlkreis bekommt die stimmenstärkste Liste mindestens einen Sitz.
+<sup>1a</sup> … \*
 
 <sup>2</sup> Die nicht gewählten Personen sind Ersatzleute in der Reihenfolge der erzielten Kandidatinnen- bzw. Kandidatenstimmen.
 
 <sup>3</sup> Werden einer Liste mehr Sitze zugeteilt, als sie Kandidatinnen- bzw. Kandidaten enthält, gelten die Bestimmungen über die Ergänzungswahl (§ 52).
+
+###### § 52g \* Sitzzuteilung im Spezialfall
+
+<sup>1</sup> Kommt es bei der Anwendung des doppelt-proportionalen Sitzzuteilungsverfahrens zu einer Konstellation, bei der keine Sitzzuteilung gemäss § 52d–52f möglich ist, werden die Sitze in jedem Wahlkreis separat in analoger Anwendung von Art. 40 ff. des Bundesgesetzes über die politischen Rechte[^4] verteilt.
 
 ### 3.1.3. Majorzwahlen
 
@@ -613,15 +661,21 @@ beschliesst:
 
 ###### § 57 Ergänzungswahlen
 
-<sup>1</sup> Ergänzungswahlen für Sitze, die während der Amtsdauer frei geworden sind, werden vom Regierungsrat festgesetzt. Sie sind, wenn nicht besondere Verhältnisse eine Verschiebung nahe legen, innert vier Monaten seit Freiwerden des Sitzes durchzuführen. \*
+<sup>1</sup> Ergänzungswahlen für Sitze, die während der Amtsdauer frei werden, werden vom Regierungsrat festgesetzt. Sie sind, wenn nicht besondere Verhältnisse eine Verschiebung nahelegen, innert vier Monaten durchzuführen, nachdem das Freiwerden eines Sitzes bekannt geworden ist. Für zweite Wahlgänge ist § 56 dieses Gesetzes sinngemäss anwendbar. \*
+
+<sup>1a</sup> Die Wahlvorschläge für Ergänzungswahlen sind bis zum achtletzten Montag vor dem Wahltag, 17.00 Uhr, einzureichen. \*
 
 <sup>2</sup> Keine Ergänzungswahl wird durchgeführt, wenn im betreffenden Jahr Gesamterneuerungswahlen stattfinden und die Vakanz bis zum Ende der laufenden Amtsperiode nicht mehr als sechs Monate beträgt.
+
+<sup>3</sup> Für die Gerichte wird keine Ergänzungswahl durchgeführt, wenn im Jahr, in welchem die Vakanz entsteht, Gesamterneuerungswahlen stattfinden. \*
 
 ### 3.1.4. Wahlprüfung
 
 ###### § 58 Zuständigkeit, Verfahren
 
-<sup>1</sup> Der Kantonsrat stellt die Gültigkeit der Kantonsrats-, Regierungsrats-, Ständerats- und Richterwahlen fest.
+<sup>1</sup> Der Kantonsrat stellt die Gültigkeit der Kantonsrats-, Regierungsrats-, Ständerats- und Richterwahlen abschliessend und verbindlich fest. \*
+
+<sup>1a</sup> Dieser Beschluss wird im Amtsblatt publiziert. Er ist deklaratorischer Natur. \*
 
 <sup>2</sup> Ratsmitglieder, deren Wahl bestritten ist, treten in den Ausstand.
 
@@ -647,15 +701,17 @@ beschliesst:
 
 <sup>2</sup> Ergänzungswahlen finden am achten Sonntag nach der Hauptwahl statt. Wahlvorschläge sind bis zum siebtletzten Montag vor dem Wahltag, 17.00 Uhr, einzureichen. \*
 
-<sup>3</sup> Der Regierungsrat kann die Wahltermine verschieben, wenn besondere Verhältnisse es nahe legen.
+<sup>3</sup> Der Regierungsrat kann die Wahltermine verschieben, wenn besondere Verhältnisse es nahelegen. \*
 
 ###### § 61 Ausschreibung
 
-<sup>1</sup> Die Staatskanzlei schreibt die Gesamterneuerungswahlen zwölf Wochen vor dem Wahltag im Amtsblatt aus. Gleichzeitig ist der Termin für allfällige Ergänzungswahlen und zweite Wahlgänge im Majorzverfahren anzugeben. Diese sind am Freitag nach dem Wahltag im Amtsblatt auszuschreiben. Die Gemeinden reichen den Ausschreibungstext bis spätestens am Dienstag nach dem Wahltag, 17.00 Uhr, der Staatskanzlei ein. \*
+<sup>1</sup> Die Staatskanzlei schreibt die Gesamterneuerungswahlen zwölf Wochen vor dem Wahltag im Amtsblatt aus. Gleichzeitig ist der Termin für allfällige Ergänzungswahlen und zweite Wahlgänge im Majorzverfahren anzugeben. Diese sind am Donnerstag nach dem Wahltag im Amtsblatt auszuschreiben. \*
 
 ###### § 62 Ergänzungswahlen
 
-<sup>1</sup> Ergänzungswahlen für Sitze, die während der Amtsperiode frei geworden sind, werden vom Gemeinderat festgesetzt und im Amtsblatt ausgeschrieben. Sie sind, wenn nicht besondere Verhältnisse eine Verschiebung nahe legen, innert vier Monaten seit Freiwerden des Sitzes durchzuführen. \*
+<sup>1</sup> Ergänzungswahlen für Sitze, die während der Amtsperiode frei werden, werden vom Gemeinderat festgesetzt und im Amtsblatt ausgeschrieben. Sie sind, wenn nicht besondere Verhältnisse eine Verschiebung nahelegen, innert vier Monaten durchzuführen, nachdem das Freiwerden eines Sitzes bekannt geworden ist. Für zweite Wahlgänge ist § 56 dieses Gesetzes sinngemäss anwendbar. \*
+
+<sup>1a</sup> Die Wahlvorschläge für Ergänzungswahlen sind bis zum achtletzten Montag vor dem Wahltag, 17.00 Uhr, einzureichen. \*
 
 <sup>2</sup> Keine Ergänzungswahl wird durchgeführt, wenn im betreffenden Jahr Gesamterneuerungswahlen stattfinden und die Vakanz bis zum Ende der laufenden Amtsperiode nicht mehr als sechs Monate beträgt.
 
@@ -681,14 +737,22 @@ beschliesst:
 
 <sup>3</sup> Bei der Staatskanzlei
 
-- a) sind die Wahlvorschläge einzureichen (Art. 21 Abs.1 des Bundesgesetzes über die politischen Rechte[^3]; BPR);
+- a) sind die Wahlvorschläge einzureichen (Art. 21 Abs.1 des Bundesgesetzes über die politischen Rechte[^5]; BPR);
 - b) können die Wahlvorschläge und die Namen der Unterzeichnerinnen und Unterzeichner eingesehen werden (Art. 26 BPR).
 
-<sup>4</sup> Die Staatskanzlei prüft die Wahlvorschläge und setzt der Vertreterin oder dem Vertreter der Unterzeichnerinnen und Unterzeichner eine Frist an, innert welcher Mängel des Wahlvorschlages behoben, Bezeichnungen, die zu Verwechslungen Anlass geben, geändert und für Vorgeschlagene, deren Namen amtlich gestrichen wurden, Ersatzvorschläge eingereicht werden können (Art. 29 Abs. 1 BPR).
+<sup>4</sup> Die Staatskanzlei prüft die Wahlvorschläge und setzt der Vertreterin oder dem Vertreter der Unterzeichnerinnen und Unterzeichner eine Frist an, innert welcher Mängel des Wahlvorschlags behoben, Bezeichnungen, die zu Verwechslungen Anlass geben, geändert und für Vorgeschlagene, deren Namen amtlich gestrichen wurden, Ersatzvorschläge eingereicht werden können (Art. 29 Abs. 1 BPR). \*
 
 ###### § 65 Wahlanmeldeschluss
 
 <sup>1</sup> Wahlanmeldeschluss gemäss Art. 21 BPR ist der zehntletzte Montag vor dem ordentlichen Wahltag. Die Wahlvorschläge müssen an diesem Tag spätestens um 17.00 Uhr bei der Staatskanzlei eintreffen. \*
+
+###### § 65a \* Vergabe von Listennummern
+
+<sup>1</sup> Die Listen werden mit arabischen Zahlen nummeriert. Die Nummerierung der Listen erfolgt entsprechend der Zahl der für die Sitzzuteilung im Rat massgebenden Stimmen, die bei der letzten Gesamterneuerungswahl auf die Listen entfallen sind, wobei die Liste mit der höchsten Stimmenzahl die Nummer 1 erhält. Die Stimmen von Listen, für die Unterlistenverbindungen bestehen, werden zusammengezählt. Bei mehreren Listen mit gleicher Stimmenzahl erfolgt die Reihenfolge der Listennummern für diese Listen alphabetisch nach den Anfangsbuchstaben ihrer Titel.
+
+<sup>2</sup> Wird eine Liste gleichen Namens nach Geschlecht, Flügel einer Gruppierung, Region oder Alter aufgeteilt, so erhalten diese weiteren Listen die gleiche Ordnungsnummer und werden zusätzlich durch einen Buchstaben gekennzeichnet. Die Stammliste erhält stets den Buchstaben a.
+
+<sup>3</sup> Neu eingereichte Listen erhalten die durch die bisherigen Listen noch nicht belegten Nummern und werden in alphabetischer Reihenfolge nach den Anfangsbuchstaben ihrer Titel im Anschluss an die gemäss Abs. 1 geordneten Listen aufgeführt.
 
 # 4. Strafbestimmungen
 
@@ -718,7 +782,7 @@ beschliesst:
 
 ###### § 67a \* Verwaltungsgerichtsbeschwerde
 
-<sup>1</sup> In folgenden Fällen ist die Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht gemäss Gesetz über den Rechtsschutz in Verwaltungssachen vom 1. April 1976 (Verwaltungsrechtspflegegesetz, VRG)[^4] zulässig:
+<sup>1</sup> In folgenden Fällen ist die Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht gemäss Gesetz über den Rechtsschutz in Verwaltungssachen vom 1. April 1976 (Verwaltungsrechtspflegegesetz, VRG)[^6] zulässig:
 
 - a) Gewählterklärungen des Regierungsrats im Falle von stillen Wahlen bei kantonalen Wahlen (§ 40 Abs. 2).
 
@@ -730,27 +794,23 @@ beschliesst:
 
 ###### § 69 Beschwerdeentscheid und Nachzählung \*
 
-<sup>1</sup> Stellt der Regierungsrat auf Beschwerde hin oder von Amtes wegen Unregelmässigkeiten fest, so trifft er, wenn möglich vor Schluss des Abstimmungs- und Wahlverfahrens, die notwendigen Verfügungen zur Behebung der Mängel.[^5] \*
+<sup>1</sup> Stellt der Regierungsrat auf Beschwerde hin oder von Amtes wegen Unregelmässigkeiten fest, so trifft er, wenn möglich vor Schluss des Abstimmungs- und Wahlverfahrens, die notwendigen Verfügungen zur Behebung der Mängel.[^7] \*
 
 <sup>2</sup> Bei einem knappen Ausgang einer kantonalen Abstimmung oder einer kantonalen Majorzwahl ordnet die Staatskanzlei eine Nachzählung an. \*
 
 <sup>3</sup> Der Regierungsrat bestimmt in der Wahl- und Abstimmungsverordnung, unter welchen Voraussetzungen der Ausgang einer Abstimmung oder einer Majorzwahl als knapp gilt. \*
 
-# 6. Schluss- und Übergangsbestimmungen
+# 6. Übergangsbestimmungen \*
 
-###### § 70 Änderung bisherigen Rechts[^6]
+###### § 70 Verbleib gewählter Mitglieder des Stimmbüros \*
 
-###### § 71 Aufgehobenes Recht
+<sup>1</sup> Personen, die gemäss § 5 Abs. 1 für eine feste Amtsdauer in das Stimmbüro gewählt wurden, dürfen bis zum Ablauf ihrer Amtsdauer im Stimmbüro verbleiben, auch wenn sie die Anforderungen von § 5 Abs. 2 in der neuen Fassung nicht mehr erfüllen. \*
 
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird das Gesetz über die Wahlen und Abstimmungen[^7] vom 23. Januar 1969 aufgehoben.
+###### § 71 \* …
 
-###### § 72 Vollzug
+###### § 72 \* …
 
-<sup>1</sup> Der Regierungsrat erlässt die Vollzugsbestimmungen.
-
-###### § 73 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Dieses Gesetz bedarf der Genehmigung des Bundes.[^8] Es tritt nach Genehmigung durch den Bund und nach unbenutzter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft[^9].
+###### § 73 \* …
 
 GS 28, 883
 
@@ -870,19 +930,121 @@ GS 28, 883
 | 25.08.2022 | 01.01.2023 | § 58a | eingefügt | GS 2022/057 |
 | 25.08.2022 | 01.01.2023 | § 58b | eingefügt | GS 2022/057 |
 | 25.08.2022 | 01.01.2023 | § 67 Abs. 2 | geändert | GS 2022/057 |
+| 05.06.2025 | 17.10.2025 | Ingress | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 2 Abs. 3 | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 3 Abs. 2 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 4 Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 4 Abs. 2 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 5 Abs. 2 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 5 Abs. 4 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 5 Abs. 4, a) | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 5 Abs. 4, b) | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 5 Abs. 5 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 7 | Titel geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 7 Abs. 4 | aufgehoben | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 8 Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 8 Abs. 6 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 9a | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 14 Abs. 1, b) | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 14 Abs. 1, c) | aufgehoben | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 15 Abs. 3 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 16 | Titel geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 16 Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 16 Abs. 2 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 16 Abs. 3 | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 16 Abs. 4 | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 19 Abs. 1, b) | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 19 Abs. 1, e) | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 19 Abs. 1, f) | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 23b | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 24 Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 28a | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 29 Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 30 Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 30 Abs. 3 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 30 Abs. 3a | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 30 Abs. 4 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 31 Abs. 1, a) | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 31 Abs. 1, b) | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 33 | Titel geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 33 Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 33 Abs. 1a | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 33 Abs. 2 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 33 Abs. 3 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 33 Abs. 4 | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 36 Abs. 4 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 37 Abs. 2 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 37 Abs. 2a | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 37 Abs. 2b | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 37a Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 39 Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 39 Abs. 1a | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 43 Abs. 3 | aufgehoben | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 52 Abs. 3 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | Titel 3.1.2.a | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 52a Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 52c Abs. 3 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 52d Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 52e Abs. 1a | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 52e Abs. 1b | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 52f Abs. 1a | aufgehoben | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 52g | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 57 Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 57 Abs. 1a | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 57 Abs. 3 | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 58 Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 58 Abs. 1a | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 60 Abs. 3 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 61 Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 62 Abs. 1 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 62 Abs. 1a | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 64 Abs. 4 | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 65a | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | Titel 6. | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 70 | Titel geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 70 Abs. 1 | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 71 | aufgehoben | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 72 | aufgehoben | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 73 | aufgehoben | GS 2025/046 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.09.2006 | 16.12.2006 | Erstfassung | GS 28, 883 |
+| Ingress | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 2 Abs. 3 | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
+| § 3 Abs. 2 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 4 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 4 Abs. 2 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 4 Abs. 3 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 5 Abs. 2 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 5 Abs. 4 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 5 Abs. 4, a) | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
+| § 5 Abs. 4, b) | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
+| § 5 Abs. 5 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 7 | 05.06.2025 | 17.10.2025 | Titel geändert | GS 2025/046 |
+| § 7 Abs. 4 | 05.06.2025 | 17.10.2025 | aufgehoben | GS 2025/046 |
+| § 8 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 8 Abs. 3 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 8 Abs. 6 | 29.03.2018 | 01.01.2019 | eingefügt | GS 2018/050 |
+| § 8 Abs. 6 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 9a | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | § 11 Abs. 2 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 14 Abs. 1, b) | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 14 Abs. 1, c) | 05.06.2025 | 17.10.2025 | aufgehoben | GS 2025/046 |
 | § 15 Abs. 3 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 15 Abs. 3 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 15 Abs. 4 | 29.03.2018 | 01.01.2019 | aufgehoben | GS 2018/050 |
+| § 16 | 05.06.2025 | 17.10.2025 | Titel geändert | GS 2025/046 |
+| § 16 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 16 Abs. 2 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 16 Abs. 3 | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
+| § 16 Abs. 4 | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | § 19 Abs. 1, b) | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 19 Abs. 1, b) | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 19 Abs. 1, e) | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 19 Abs. 1, f) | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | Titel 1.6. | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 23a | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 23a Abs. 1 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
@@ -895,13 +1057,23 @@ GS 28, 883
 | § 23a Abs. 4 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
 | § 23a Abs. 5 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 23a Abs. 6 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
+| § 23b | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
+| § 24 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 28a | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | § 29 | 27.08.2009 | 01.05.2010 | totalrevidiert | GS 30, 457 |
 | § 29 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 29 Abs. 1 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
+| § 29 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 30 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 30 Abs. 2 | 02.05.2013 | 01.01.2014 | aufgehoben | GS 2013/034 |
+| § 30 Abs. 3 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 30 Abs. 3a | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
+| § 30 Abs. 4 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 30a | 29.03.2018 | 01.01.2019 | eingefügt | GS 2018/050 |
 | § 31 Abs. 1 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
 | § 31 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 31 Abs. 1, a) | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 31 Abs. 1, b) | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 31 Abs. 2 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
 | § 31 Abs. 2 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 31 Abs. 2 | 29.03.2018 | 01.01.2019 | aufgehoben | GS 2018/050 |
@@ -910,26 +1082,40 @@ GS 28, 883
 | § 32 Abs. 5 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 32a | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/081 |
 | § 32a Abs. 4 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
+| § 33 | 05.06.2025 | 17.10.2025 | Titel geändert | GS 2025/046 |
 | § 33 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 33 Abs. 1 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 33 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 33 Abs. 1a | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
+| § 33 Abs. 2 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 33 Abs. 2a | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 33 Abs. 3 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 33 Abs. 3 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 33 Abs. 3 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 33 Abs. 4 | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | § 34 Abs. 3 | 29.08.2013 | 01.01.2014 | aufgehoben | GS 2013/081 |
 | § 35 Abs. 2 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
 | § 35 Abs. 3 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
 | § 36 Abs. 1 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
+| § 36 Abs. 4 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 36a | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 37 | 29.08.2013 | 01.01.2014 | Titel geändert | GS 2013/081 |
+| § 37 Abs. 2 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 37 Abs. 2a | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
+| § 37 Abs. 2b | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | § 37 Abs. 3 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
 | § 37a | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/081 |
+| § 37a Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 38 | 27.08.2009 | 01.05.2010 | aufgehoben | GS 30, 457 |
 | § 39 Abs. 1 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
 | § 39 Abs. 1 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
+| § 39 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 39 Abs. 1a | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/081 |
+| § 39 Abs. 1a | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 41 Abs. 3 | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 41 Abs. 3 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
 | § 43 Abs. 2 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 43 Abs. 3 | 05.06.2025 | 17.10.2025 | aufgehoben | GS 2025/046 |
 | § 44 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 44 Abs. 1, a) | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 44 Abs. 1, b) | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
@@ -941,15 +1127,24 @@ GS 28, 883
 | § 51 Abs. 2 | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 51 Abs. 3 | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 52 Abs. 3 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 52 Abs. 3 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 52 Abs. 4 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
 | Titel 3.1.2.a | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| Titel 3.1.2.a | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 52a | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 52a Abs. 1 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 52a Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 52b | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 52c | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 52c Abs. 3 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 52d | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 52d Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 52e | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 52e Abs. 1a | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
+| § 52e Abs. 1b | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | § 52f | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 52f Abs. 1a | 05.06.2025 | 17.10.2025 | aufgehoben | GS 2025/046 |
+| § 52g | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | § 53 | 29.08.2013 | 01.01.2014 | Titel geändert | GS 2013/081 |
 | § 53 Abs. 1 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
 | § 53 Abs. a) | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/081 |
@@ -964,19 +1159,30 @@ GS 28, 883
 | § 56 Abs. 3a | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
 | § 56 Abs. 3a | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
 | § 57 Abs. 1 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 57 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 57 Abs. 1a | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
+| § 57 Abs. 3 | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
+| § 58 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 58 Abs. 1a | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | Titel 3.1.5 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 58a | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 58b | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/057 |
 | § 59 Abs. 1 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
 | § 60 Abs. 2 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
+| § 60 Abs. 3 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 61 Abs. 1 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
 | § 61 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 61 Abs. 1 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
 | § 61 Abs. 1 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 61 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 62 Abs. 1 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
+| § 62 Abs. 1 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 62 Abs. 1a | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | § 63a | 29.03.2018 | 01.01.2019 | eingefügt | GS 2018/050 |
 | § 64 Abs. 2 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 64 Abs. 4 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 65 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 65a | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | § 67 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 67 Abs. 2 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
 | § 67 Abs. 2 | 25.08.2022 | 01.01.2023 | geändert | GS 2022/057 |
@@ -987,13 +1193,17 @@ GS 28, 883
 | § 69 Abs. 2 | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 69 Abs. 2 | 29.03.2018 | 01.01.2019 | geändert | GS 2018/050 |
 | § 69 Abs. 3 | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| Titel 6. | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 70 | 05.06.2025 | 17.10.2025 | Titel geändert | GS 2025/046 |
+| § 70 Abs. 1 | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
+| § 71 | 05.06.2025 | 17.10.2025 | aufgehoben | GS 2025/046 |
+| § 72 | 05.06.2025 | 17.10.2025 | aufgehoben | GS 2025/046 |
+| § 73 | 05.06.2025 | 17.10.2025 | aufgehoben | GS 2025/046 |
 
 [^1]: BGS 111.1
-[^2]: BGS 161.1
-[^3]: SR 161.1
-[^4]: BGS 162.1
-[^5]: Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Stimmrechtsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-[^6]: Die Änderungen sind in den entsprechenden Erlassen abgedruckt und werden hier nicht publiziert.
-[^7]: GS 19, 543
-[^8]: Vom Bund genehmigt am 6. Dez. 2006
-[^9]: Inkrafttreten am 16. Dez. 2006
+[^2]: BGS 111.1
+[^3]: BGS 161.1
+[^4]: SR 161.1
+[^5]: SR 161.1
+[^6]: BGS 162.1
+[^7]: Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Stimmrechtsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
