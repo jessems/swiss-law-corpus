@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.1"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2024-11-08"
-source: "https://bgs.zg.ch/api/de/texts_of_law/162.1/versions/2631/show_as_json"
+version: "2025-10-17"
+source: "https://bgs.zg.ch/api/de/texts_of_law/162.1/versions/2740/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21054"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Rechtsschutz in Verwaltungssachen \*
 
 (Verwaltungsrechtspflegegesetz, VRG)
 
-Vom 1. April 1976 (Stand 8. November 2024)
+Vom 1. April 1976 (Stand 17. Oktober 2025)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -478,6 +478,13 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>5</sup> Das Verwaltungsgericht kann während der laufenden Amtsperiode im Rahmen der für das Gericht gesamthaft festgelegten Stellenprozente und mit Zustimmung der betroffenen Richterinnen und Richter deren Beschäftigungsgrade bis zu höchstens 50 Stellenprozenten verändern. \*
 
+###### § 53a \* Wählbarkeitsvoraussetzungen
+
+<sup>1</sup> Für die Wahl bzw. Anstellung von haupt- und nebenamtlichen Mitgliedern sind folgende fachliche Voraussetzungen erforderlich:
+
+- a) abgeschlossenes juristisches Universitätsstudium (Lizenziat oder Master);
+- b) danach mindestens fünf Jahre Berufserfahrung in der Rechtsprechung, Advokatur, Verwaltung oder im Rechtsdienst einer Unternehmung.
+
 ###### § 54 Wahl
 
 <sup>1</sup> Das Verwaltungsgericht wird vom Volk auf eine Amtsdauer von sechs Jahren gewählt. \*
@@ -490,7 +497,8 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 - 1. Für einzelne Verfahren, wenn sämtliche Ersatzmitglieder zu einer ordnungsgemässen Besetzung des Gerichtes nicht ausreichen;
 - 2. \* für die Dauer der Verhinderung, wenn ein hauptamtliches Mitglied infolge Krankheit oder aus anderen Gründen voraussichtlich für mehrere Monate an der Ausübung seines Amtes verhindert sein wird;
-- 3. für die Dauer von höchstens zwei Jahren, wenn ein Gericht wegen einer ausserordentlichen Zunahme der Arbeitslast nicht mehr in der Lage ist, seine Aufgaben innert angemessener Frist zu erfüllen.
+- 3. \* für die Dauer von höchstens zwei Jahren, wenn ein Gericht wegen einer ausserordentlichen Zunahme der Arbeitslast nicht mehr in der Lage ist, seine Aufgaben innert angemessener Frist zu erfüllen;
+- 4. \* für den Rest der Amtsperiode, wenn gemäss § 57 Abs. 3 WAG[^14] keine Ergänzungswahl durchgeführt wird.
 
 <sup>2</sup> Gerichtsschreiberinnen und Gerichtsschreiber sind in diesen Fällen als Ersatzmitglieder wählbar. \*
 
@@ -617,7 +625,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 ###### § 68 Beschwerdeverfahren – Schriftenwechsel
 
-<sup>1</sup> Die Parteien erhalten Gelegenheit zur schriftlichen Vernehmlassung. Das Verwaltungsgericht kann einen weiteren Schriftenwechsel oder eine mündliche Verhandlung anordnen.[^14] \*
+<sup>1</sup> Die Parteien erhalten Gelegenheit zur schriftlichen Vernehmlassung. Das Verwaltungsgericht kann einen weiteren Schriftenwechsel oder eine mündliche Verhandlung anordnen.[^15] \*
 
 ###### § 69 Beschwerdeverfahren – Beweiserhebungen
 
@@ -657,7 +665,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>1</sup> Das Verwaltungsgericht ist die kantonale Rekursbehörde in kantonalen und gemeindlichen Steuersachen.
 
-<sup>2</sup> Für den Steuerrekurs gelten die besondern Bestimmungen des Steuergesetzes[^15].
+<sup>2</sup> Für den Steuerrekurs gelten die besondern Bestimmungen des Steuergesetzes[^16].
 
 ###### § 75 Nach Bundesrecht
 
@@ -671,8 +679,8 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>1</sup> Das Verwaltungsgericht beurteilt letztinstanzlich Streitigkeiten vorwiegend vermögensrechtlicher Art nach kantonalem Recht, insbesondere:
 
-- 1. Beschwerden gegen Verfügungen der Familienausgleichskassen nach dem Gesetz über die Kinderzulagen[^16];
-- 2. \* Beschwerden gegen Entscheide der Schätzungskommission nach dem Planungs- und Baugesetz[^17].
+- 1. Beschwerden gegen Verfügungen der Familienausgleichskassen nach dem Gesetz über die Kinderzulagen[^17];
+- 2. \* Beschwerden gegen Entscheide der Schätzungskommission nach dem Planungs- und Baugesetz[^18].
 - 3. \* …
 - 4. \* …
 - 5. \* …
@@ -723,7 +731,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 - 1. vermögensrechtliche Ansprüche Privater gegen Kanton oder Gemeinden, soweit sie sich auf öffentliches Recht stützen und die Gesetzgebung nicht eine andere Behörde als erste Instanz bezeichnet hat;
 - 2. \* …
 - 3. \* Streitigkeiten aus Konzessionen zwischen einer Körperschaft des öffentlichen Rechts und der Konzessionärin oder dem Konzessionär oder zwischen Konzessionärinnen und Konzessionären unter sich;
-- 4. \* Streitigkeiten zwischen der oder dem Beliehenen und andern Nutzungsberechtigten oder der Verleihungsbehörde nach dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte.[^18]
+- 4. \* Streitigkeiten zwischen der oder dem Beliehenen und andern Nutzungsberechtigten oder der Verleihungsbehörde nach dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte.[^19]
 
 ###### § 82 Zuständigkeit – Versicherungsstreitigkeiten
 
@@ -792,7 +800,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 ###### § 94 Geld- und Sicherheitsleistungen
 
-<sup>1</sup> Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide von Verwaltungsbehörden stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Art. 80 des Schuldbetreibungs- und Konkursgesetzes[^19] gleich.
+<sup>1</sup> Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide von Verwaltungsbehörden stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Art. 80 des Schuldbetreibungs- und Konkursgesetzes[^20] gleich.
 
 ###### § 95 Sonstige Leistungen
 
@@ -806,7 +814,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>1</sup> Die Behörde kann die für den Fall des Ungehorsams gesetzlich vorgesehene Strafe androhen.
 
-<sup>2</sup> Enthält der angewendete Erlass keine Strafbestimmungen, so kann die in Art. 292 des Schweizerischen Strafgesetzbuches[^20] vorgesehene Strafe angedroht werden. \*
+<sup>2</sup> Enthält der angewendete Erlass keine Strafbestimmungen, so kann die in Art. 292 des Schweizerischen Strafgesetzbuches[^21] vorgesehene Strafe angedroht werden. \*
 
 # 6. Schluss- und Übergangsbestimmungen
 
@@ -814,11 +822,11 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 ###### § 97
 
-<sup>1</sup> Folgende Erlasse werden geändert:[^21]
+<sup>1</sup> Folgende Erlasse werden geändert:[^22]
 
 ###### § 98 Generalklausel
 
-<sup>1</sup> Hinweise in der geltenden Gesetzgebung auf das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat[^22] gelten als Hinweise auf das vorliegende Gesetz.
+<sup>1</sup> Hinweise in der geltenden Gesetzgebung auf das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat[^23] gelten als Hinweise auf das vorliegende Gesetz.
 
 <sup>2</sup> Wo in der geltenden Gesetzgebung die kantonale Rekurskommission oder die Steuerrekurskommission genannt werden, sind diese Ausdrücke durch «Verwaltungsgericht» zu ersetzen.
 
@@ -828,9 +836,9 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere:
 
-- 1. das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat vom 25. April 1949[^23];
-- 2. die Verordnung über das Verfahren vor der kantonalen Rekurskommission vom 30. Januar 1962[^24];
-- 3. die Verordnung über die Organisation und das Verfahren des kantonalen Versicherungsgerichtes in Militärversicherungssachen vom 23. Dezember 1949[^25].
+- 1. das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat vom 25. April 1949[^24];
+- 2. die Verordnung über das Verfahren vor der kantonalen Rekurskommission vom 30. Januar 1962[^25];
+- 3. die Verordnung über die Organisation und das Verfahren des kantonalen Versicherungsgerichtes in Militärversicherungssachen vom 23. Dezember 1949[^26].
 
 ## 6.3. Übergangsbestimmungen
 
@@ -838,7 +846,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>1</sup> Dieses Gesetz tritt am 1. Januar 1977 in Kraft.
 
-<sup>2</sup> [^26]
+<sup>2</sup> [^27]
 
 ###### § 101 Anhängige Verfahren
 
@@ -854,7 +862,11 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>1</sup> Alle Rechtsmittelfristen, die am 1. Januar 1977 beginnen oder noch nicht abgelaufen sind, richten sich nach dem für den Rechtsuchenden günstigeren Recht.
 
-###### § 104 Volksabstimmung[^27]
+###### § 104 Volksabstimmung[^28]
+
+###### § 105 \* Wählbarkeitsvoraussetzungen
+
+<sup>1</sup> Auf Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes gewählt bzw. angestellt sind, finden die Wählbarkeitsvoraussetzungen (§ 53a) keine Anwendung, auch nicht für die Wiederwahl.
 
 Angenommen in der Volksabstimmung vom 13. Juni 1976 (GS 20, 726).
 
@@ -1014,6 +1026,10 @@ GS 20, 693
 | 29.08.2024 | 08.11.2024 | § 87 Abs. 1, 2. | geändert | GS 2024/060 |
 | 29.08.2024 | 08.11.2024 | § 95 Abs. 1 | geändert | GS 2024/060 |
 | 29.08.2024 | 08.11.2024 | § 95 Abs. 3 | geändert | GS 2024/060 |
+| 05.06.2025 | 17.10.2025 | § 53a | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 54a Abs. 1, 3. | geändert | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 54a Abs. 1, 4. | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 105 | eingefügt | GS 2025/046 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1100,10 +1116,13 @@ GS 20, 693
 | § 53 Abs. 4 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/058 |
 | § 53 Abs. 4 | 29.08.2024 | 08.11.2024 | geändert | GS 2024/060 |
 | § 53 Abs. 5 | 25.08.2022 | 01.01.2023 | eingefügt | GS 2022/058 |
+| § 53a | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | § 54 Abs. 1 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
 | § 54 Abs. 2 | 29.08.2024 | 08.11.2024 | geändert | GS 2024/060 |
 | § 54a | 30.01.1997 | 01.07.1997 | eingefügt | GS 25, 551 |
 | § 54a Abs. 1, 2. | 29.08.2024 | 08.11.2024 | geändert | GS 2024/060 |
+| § 54a Abs. 1, 3. | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
+| § 54a Abs. 1, 4. | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | § 54a Abs. 2 | 29.08.2024 | 08.11.2024 | geändert | GS 2024/060 |
 | § 55 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 619 |
 | § 55 Abs. 1 | 29.08.2024 | 08.11.2024 | geändert | GS 2024/060 |
@@ -1169,6 +1188,7 @@ GS 20, 693
 | § 95 Abs. 1 | 29.08.2024 | 08.11.2024 | geändert | GS 2024/060 |
 | § 95 Abs. 3 | 29.08.2024 | 08.11.2024 | geändert | GS 2024/060 |
 | § 96 Abs. 2 | 22.12.2006 | 01.01.2007 | geändert | GS 28, 635 |
+| § 105 | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 
 [^1]: BGS 111.1
 [^2]: Delegation an die zuständige Direktion für genau umschriebene Entscheide im erstinstanzlichen Verwaltungsverfahren und im Verwaltungsbeschwerdeverfahren (§ 3 Abs. 2 bis 5 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
@@ -1183,17 +1203,18 @@ GS 20, 693
 [^11]: Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Rechtsverweigerungsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
 [^12]: Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Aufsichtsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
 [^13]: BGS 131.1
-[^14]: Delegation an die instruierende Direktion für die Erstellung der Vernehmlassung und die Vertretung des Regierungsrats als Vorinstanz (§ 3 Abs. 6 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-[^15]: Vgl. die §§ 87 ff. des G vom 7. Dez. 1946 über die Kantons- und Gemeindesteuern (BGS 632.1).
-[^16]: BGS 844.4
-[^17]: BGS 721.11
-[^18]: BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
-[^19]: BG vom 11. April 1889 über Schuldbetreibung und Konkurs (SR 281.1).
-[^20]: SR 311.0
-[^21]: Die Änderungen wurden in die einzelnen Erlasse publiziert.
-[^22]: G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
+[^14]: BGS 131.1
+[^15]: Delegation an die instruierende Direktion für die Erstellung der Vernehmlassung und die Vertretung des Regierungsrats als Vorinstanz (§ 3 Abs. 6 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^16]: Vgl. die §§ 87 ff. des G vom 7. Dez. 1946 über die Kantons- und Gemeindesteuern (BGS 632.1).
+[^17]: BGS 844.4
+[^18]: BGS 721.11
+[^19]: BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
+[^20]: BG vom 11. April 1889 über Schuldbetreibung und Konkurs (SR 281.1).
+[^21]: SR 311.0
+[^22]: Die Änderungen wurden in die einzelnen Erlasse publiziert.
 [^23]: G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
-[^24]: GS 18, 247
-[^25]: GS 16, 359
-[^26]: Gegenstandslose UeB.
+[^24]: G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
+[^25]: GS 18, 247
+[^26]: GS 16, 359
 [^27]: Gegenstandslose UeB.
+[^28]: Gegenstandslose UeB.
