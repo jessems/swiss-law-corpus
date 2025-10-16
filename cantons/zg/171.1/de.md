@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2020-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/171.1/versions/2127/show_as_json"
+version: "2025-10-17"
+source: "https://bgs.zg.ch/api/de/texts_of_law/171.1/versions/2741/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Verwaltung der Gemeinden \*
 
 (Gemeindegesetz, GG)
 
-Vom 4. September 1980 (Stand 1. September 2020)
+Vom 4. September 1980 (Stand 17. Oktober 2025)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -83,9 +83,11 @@ beschliesst:
 - 1. \* …
 - 2. \* …
 
+<sup>2</sup> Eine gewählte Person hat während ihrer gesamten Amtsdauer die Voraussetzungen für die Eintragung im Stimmregister (§ 4 Abs. 2 des Gesetzes über die Wahlen und Abstimmungen vom 28. September 2006 [Wahl- und Abstimmungsgesetz, WAG][^2]) im massgebenden Wirkungskreis zu erfüllen. Mit dem Wegfall einer Voraussetzung scheidet sie aus ihrem Amt aus. \*
+
 ###### § 7 Unvereinbarkeiten – Mit anderen Behörden
 
-<sup>1</sup> Ein Mitglied des Grossen Gemeinderats, des Gemeinderats oder der Rechnungsprüfungskommission kann innerhalb derselben Gemeinde nicht gleichzeitig Mitglied einer anderen dieser Behörden sein. Leiterinnen bzw. Leiter gemeindlicher Dienststellen dürfen innerhalb derselben Gemeinde nicht gleichzeitig Mitglied des Gemeinderats sein. Gemeindliche Mitarbeiterinnen bzw. Mitarbeiter dürfen innerhalb derselben Gemeinde nicht gleichzeitig Mitglied der Rechnungsprüfungskommission sein. Die Mitglieder des Gemeinderats und der Rechnungsprüfungskommission dürfen in keinem der in § 20 der Kantonsverfassung[^2] aufgezählten Verwandtschaftsverhältnisse stehen. \*
+<sup>1</sup> Ein Mitglied des Grossen Gemeinderats, des Gemeinderats oder der Rechnungsprüfungskommission kann innerhalb derselben Gemeinde nicht gleichzeitig Mitglied einer anderen dieser Behörden sein. Leiterinnen bzw. Leiter gemeindlicher Dienststellen dürfen innerhalb derselben Gemeinde nicht gleichzeitig Mitglied des Gemeinderats sein. Gemeindliche Mitarbeiterinnen bzw. Mitarbeiter dürfen innerhalb derselben Gemeinde nicht gleichzeitig Mitglied der Rechnungsprüfungskommission sein. Die Mitglieder des Gemeinderats und der Rechnungsprüfungskommission dürfen in keinem der in § 20 der Kantonsverfassung[^3] aufgezählten Verwandtschaftsverhältnisse stehen. \*
 
 <sup>2</sup> … \*
 
@@ -93,9 +95,9 @@ beschliesst:
 
 ###### § 8 Unvereinbarkeiten – Innerhalb einer Behörde
 
-<sup>1</sup> Die Mitglieder einer Gemeindebehörde, mit Ausnahme des Grossen Gemeinderates, dürfen in keinem der in § 20 der Kantonsverfassung[^3] aufgezählten Verwandtschaftsverhältnisse stehen.
+<sup>1</sup> Die Mitglieder einer Gemeindebehörde, mit Ausnahme des Grossen Gemeinderates, dürfen in keinem der in § 20 der Kantonsverfassung[^4] aufgezählten Verwandtschaftsverhältnisse stehen.
 
-<sup>2</sup> Werden Personen gewählt, die nicht gleichzeitig der betreffenden Behörde angehören dürfen, gilt § 41 des Wahlgesetzes[^4].
+<sup>2</sup> Werden Personen gewählt, die nicht gleichzeitig der betreffenden Behörde angehören dürfen, gilt § 41 des Wahlgesetzes[^5].
 
 ###### § 9 Amtsart
 
@@ -108,7 +110,7 @@ beschliesst:
 <sup>1</sup> Die Mitglieder von Gemeindebehörden und Kommissionen sowie die gemeindlichen Mitarbeiterinnen bzw. Mitarbeiter haben vor allen Instanzen in den Ausstand zu treten bei der Vorbereitung, Behandlung und Erledigung von Geschäften, die betreffen: \*
 
 - 1. persönliche Rechte oder Interessen;
-- 2. Rechte oder Interessen des in § 20 der Kantonsverfassung[^5] umschriebenen Personenkreises;
+- 2. Rechte oder Interessen des in § 20 der Kantonsverfassung[^6] umschriebenen Personenkreises;
 - 3. Rechte oder Interessen juristischer Personen oder wirtschaftlicher Unternehmungen, an denen sie massgeblich beteiligt oder deren Organ sie sind.
 
 <sup>2</sup> Ausstandspflichtig sind auch die gesetzlichen oder rechtsgeschäftlich bestellten Vertreter der in Abs. 1 genannten Personen.
@@ -137,7 +139,7 @@ beschliesst:
 
 ###### § 12 Akteneinsicht
 
-<sup>1</sup> Der Zugang zu amtlichen Dokumenten richtet sich nach dem Gesetz über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz) vom 20. Februar 2014[^6]. \*
+<sup>1</sup> Der Zugang zu amtlichen Dokumenten richtet sich nach dem Gesetz über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz) vom 20. Februar 2014[^7]. \*
 
 <sup>2</sup> Die Protokolle der Gemeindeversammlung und des Grossen Gemeinderats stehen ohne Einschränkung zur Einsicht offen. \*
 
@@ -169,7 +171,7 @@ beschliesst:
 
 ###### § 16 Verantwortlichkeit
 
-<sup>1</sup> Die disziplinarische und zivilrechtliche Verantwortlichkeit ist im Verantwortlichkeitsgesetz[^7] geregelt.
+<sup>1</sup> Die disziplinarische und zivilrechtliche Verantwortlichkeit ist im Verantwortlichkeitsgesetz[^8] geregelt.
 
 ###### § 17 Rechtsschutz
 
@@ -177,7 +179,7 @@ beschliesst:
 
 <sup>2</sup> Entscheide einzelner Mitglieder des Gemeinderats bzw. von Ratsausschüssen sowie von Kommissionen und Dienststellen können mit Verwaltungsbeschwerde beim Gemeinderat angefochten werden. \*
 
-<sup>3</sup> Für das Verfahren gelten die Vorschriften des Verwaltungsrechtspflegegesetzes[^8].
+<sup>3</sup> Für das Verfahren gelten die Vorschriften des Verwaltungsrechtspflegegesetzes[^9].
 
 ###### § 17<sup>bis</sup> \* Stimmrechtsbeschwerde
 
@@ -280,7 +282,7 @@ beschliesst:
 
 ###### § 35 Beistandspflicht der Aufsichtsbehörden
 
-<sup>1</sup> Benötigt der Gemeinderat als Vollzugsbehörde Weisungen oder Beistand, hat er sich an die Aufsichtsbehörde zu wenden.[^9] \*
+<sup>1</sup> Benötigt der Gemeinderat als Vollzugsbehörde Weisungen oder Beistand, hat er sich an die Aufsichtsbehörde zu wenden.[^10] \*
 
 <sup>2</sup> Auf Verlangen des Gemeinderates kann die Aufsichtsbehörde an Sitzungen einer Gemeindebehörde teilnehmen oder sich vertreten lassen.
 
@@ -320,7 +322,7 @@ beschliesst:
 
 ###### § 39 Massnahmen der Aufsichtsbehörde
 
-<sup>1</sup> Der Regierungsrat kann nach fruchtloser Mahnung oder nach Abschluss der Untersuchung, in dringenden oder offenkundigen Fällen ohne Verzug, die folgenden Massnahmen treffen:[^10] \*
+<sup>1</sup> Der Regierungsrat kann nach fruchtloser Mahnung oder nach Abschluss der Untersuchung, in dringenden oder offenkundigen Fällen ohne Verzug, die folgenden Massnahmen treffen:[^11] \*
 
 - 1. \* Aufhebung von Beschlüssen, Entscheiden oder Wahlen der Gemeindeorgane;
 - 2. Erteilung verbindlicher Weisungen an die Gemeindeorgane;
@@ -378,7 +380,7 @@ beschliesst:
 
 <sup>1</sup> Der Zweckverband wird durch Vereinbarung zwischen den beteiligten Gemeinden und durch Genehmigung der Verbandsordnung begründet.
 
-<sup>2</sup> Die Vereinbarung und die Verbandsordnung bedürfen der Genehmigung des Regierungsrates.[^11] \*
+<sup>2</sup> Die Vereinbarung und die Verbandsordnung bedürfen der Genehmigung des Regierungsrates.[^12] \*
 
 ###### § 46 Verbandsordnung
 
@@ -394,7 +396,7 @@ beschliesst:
 - 8. Verfahren bei Auflösung des Verbandes;
 - 9. Verfahren zur Änderung der Verbandsordnung.
 
-<sup>2</sup> Eine Änderung des Verbandszweckes oder der Zusammensetzung der Verbandsorgane bedarf der Zustimmung aller Vertragsparteien. Entsprechende Beschlüsse bedürfen der Genehmigung des Regierungsrates.[^12] \*
+<sup>2</sup> Eine Änderung des Verbandszweckes oder der Zusammensetzung der Verbandsorgane bedarf der Zustimmung aller Vertragsparteien. Entsprechende Beschlüsse bedürfen der Genehmigung des Regierungsrates.[^13] \*
 
 ###### § 47 Mittelbeschaffung und Haushalt
 
@@ -416,7 +418,7 @@ beschliesst:
 
 <sup>1</sup> Der Zweckverband erlässt die zur Erfüllung seiner Aufgabe notwendigen Reglemente und trifft die entsprechenden Entscheide. \*
 
-<sup>2</sup> Das Verwaltungsrechtspflegegesetz[^13] ist sinngemäss anwendbar.
+<sup>2</sup> Das Verwaltungsrechtspflegegesetz[^14] ist sinngemäss anwendbar.
 
 ###### § 50 Anschluss weiterer Gemeinden
 
@@ -487,7 +489,7 @@ beschliesst:
 
 ###### § 57 Einwohner
 
-<sup>1</sup> Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen (§ 70 Kantonsverfassung)[^14].
+<sup>1</sup> Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen (§ 70 Kantonsverfassung)[^15].
 
 <sup>2</sup> … \*
 
@@ -499,7 +501,7 @@ beschliesst:
 
 <sup>2</sup> Angemeldete Personen haben sich innert 14 Tagen nach Beendigung der Niederlassung oder des Aufenthalts abzumelden.
 
-<sup>3</sup> Wer sich niederlässt, muss einen Heimatschein, wer Aufenthalt nimmt, einen Heimatausweis hinterlegen. Verheiratete Personen oder Personen in eingetragener Partnerschaft erbringen den Nachweis über die Familienverhältnisse. Zudem ist eine Kopie der Versicherungspolice über die obligatorische Krankenversicherung beizubringen.
+<sup>3</sup> Wer Aufenthalt nimmt, muss einen Heimatausweis hinterlegen. Verheiratete Personen oder Personen in eingetragener Partnerschaft erbringen den Nachweis über die Familienverhältnisse. Zudem ist eine Kopie der Versicherungspolice über die obligatorische Krankenversicherung beizubringen. \*
 
 <sup>4</sup> Vorbehalten bleiben die besonderen Vorschriften für die Ausländerinnen und Ausländer.
 
@@ -511,7 +513,7 @@ beschliesst:
 
 ###### § 57c \* Auskunftspflicht
 
-<sup>1</sup> Die nachfolgenden Personen erteilen der Einwohnerkontrolle unentgeltlich Auskunft nach Art. 11 und 12 Registerharmonisierungsgesetz[^15] über die meldepflichtigen Personen:
+<sup>1</sup> Die nachfolgenden Personen erteilen der Einwohnerkontrolle unentgeltlich Auskunft nach Art. 11 und 12 Registerharmonisierungsgesetz[^16] über die meldepflichtigen Personen:
 
 - a) Arbeitgeberinnen und Arbeitgeber über die bei ihnen beschäftigten Personen;
 - b) Vermieterinnen und Vermieter und Liegenschaftsverwaltungen über einziehende, ausziehende und wohnhafte Mieterinnen und Mieter;
@@ -522,7 +524,7 @@ beschliesst:
 
 ###### § 57d \* Strafbestimmung
 
-<sup>1</sup> Wer der Melde- und Auskunftspflicht nicht nachkommt oder trotz Aufforderung die Schriften nicht hinterlegt, wird gemäss Übertretungsstrafgesetz[^16] bestraft. \*
+<sup>1</sup> Wer der Melde- und Auskunftspflicht nicht nachkommt oder trotz Aufforderung die Schriften nicht hinterlegt, wird gemäss Übertretungsstrafgesetz[^17] bestraft. \*
 
 ###### § 57e \* Einwohnerkontrolle
 
@@ -615,7 +617,7 @@ beschliesst:
 
 ###### § 63 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind die gemäss § 27 der Kantonsverfassung[^17] stimmfähigen und in der Gemeinde wohnhaften Schweizer Bürger und Bürgerinnen.
+<sup>1</sup> Stimmberechtigt sind die gemäss § 27 der Kantonsverfassung[^18] stimmfähigen und in der Gemeinde wohnhaften Schweizer Bürger und Bürgerinnen.
 
 ###### § 64 Organe
 
@@ -636,7 +638,7 @@ beschliesst:
 
 ###### § 65 Wahlen
 
-<sup>1</sup> Die Organe, die von den Stimmberechtigten an der Urne gewählt werden, bestimmt die Kantonsverfassung (§ 78 Abs. 1 Kantonsverfassung[^18]). \*
+<sup>1</sup> Die Organe, die von den Stimmberechtigten an der Urne gewählt werden, bestimmt die Kantonsverfassung (§ 78 Abs. 1 Kantonsverfassung[^19]). \*
 
 ###### § 66 Sachabstimmungen
 
@@ -653,7 +655,7 @@ beschliesst:
 
 <sup>5</sup> Die Urnenabstimmung ist in der Regel innert drei Monaten nach der Gemeindeversammlung durchzuführen, spätestens jedoch zusammen mit dem nächsten nach Ablauf dieser Frist stattfindenden eidgenössischen oder kantonalen Urnengang. \*
 
-<sup>6</sup> Für die Durchführung der Urnenabstimmung ist das Gesetz über die Wahlen und Abstimmungen[^19] massgebend.
+<sup>6</sup> Für die Durchführung der Urnenabstimmung ist das Gesetz über die Wahlen und Abstimmungen[^20] massgebend.
 
 ###### § 67 \* Abstimmung über Varianten
 
@@ -1082,7 +1084,7 @@ beschliesst:
 
 <sup>1</sup> Auf dem Gebiet jeder Einwohnergemeinde besteht unter Vorbehalt von § 126 eine Bürgergemeinde. Sie hat keine Gebietshoheit.
 
-<sup>2</sup> Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten (§ 71 Kantonsverfassung[^20]).
+<sup>2</sup> Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten (§ 71 Kantonsverfassung[^21]).
 
 ###### § 120 Aufgaben
 
@@ -1101,7 +1103,7 @@ beschliesst:
 
 ###### § 122 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind die im Kanton Zug wohnhaften und aufgrund des Bürgerrechtes steuerpflichtigen, gemäss § 27 der Kantonsverfassung[^21] stimmfähigen Bürger und Bürgerinnen.
+<sup>1</sup> Stimmberechtigt sind die im Kanton Zug wohnhaften und aufgrund des Bürgerrechtes steuerpflichtigen, gemäss § 27 der Kantonsverfassung[^22] stimmfähigen Bürger und Bürgerinnen.
 
 ###### § 123 Organisation
 
@@ -1151,7 +1153,7 @@ beschliesst:
 
 ###### § 131 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind die auf dem Gebiet der betreffenden Kirchgemeinde wohnhaften, gemäss § 27 der Kantonsverfassung[^22] stimmfähigen Personen der gleichen Konfession, unter Vorbehalt des Ausländerstimmrechtes gemäss § 133.
+<sup>1</sup> Stimmberechtigt sind die auf dem Gebiet der betreffenden Kirchgemeinde wohnhaften, gemäss § 27 der Kantonsverfassung[^23] stimmfähigen Personen der gleichen Konfession, unter Vorbehalt des Ausländerstimmrechtes gemäss § 133.
 
 ###### § 132 Organisation
 
@@ -1177,7 +1179,7 @@ beschliesst:
 
 ###### § 136 Gliederung
 
-<sup>1</sup> Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde (§ 73 Abs. 1 Kantonsverfassung[^23]).
+<sup>1</sup> Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde (§ 73 Abs. 1 Kantonsverfassung[^24]).
 
 <sup>2</sup> Die Satzungen der Korporationen bestimmen, wer Anteilhaber des Korporationsgutes ist und wer als neuer Korporationsgenosse aufgenommen werden kann.
 
@@ -1191,11 +1193,11 @@ beschliesst:
 
 ###### § 138 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind die nach § 27 der Kantonsverfassung[^24] und den Satzungen stimmfähigen Genossen, die in der Schweiz Wohnsitz haben, oder, wo Realnutzungsberechtigungen bestehen, die stimmfähigen Inhaber dieser Realrechte oder deren Bevollmächtigte.
+<sup>1</sup> Stimmberechtigt sind die nach § 27 der Kantonsverfassung[^25] und den Satzungen stimmfähigen Genossen, die in der Schweiz Wohnsitz haben, oder, wo Realnutzungsberechtigungen bestehen, die stimmfähigen Inhaber dieser Realrechte oder deren Bevollmächtigte.
 
 ###### § 139 Erhaltung des Korporationsgutes
 
-<sup>1</sup> Das Korporationsgut ist in seinem Bestand als unteilbares Gut zu erhalten; vorbehalten bleiben gemeinnützige Zuwendungen (§ 73 Abs. 2 Kantonsverfassung[^25]).
+<sup>1</sup> Das Korporationsgut ist in seinem Bestand als unteilbares Gut zu erhalten; vorbehalten bleiben gemeinnützige Zuwendungen (§ 73 Abs. 2 Kantonsverfassung[^26]).
 
 <sup>2</sup> Ein allfälliger Nutzen darf nur ausgerichtet werden, soweit entsprechende Erträge vorhanden sind. Die bestehenden Realnutzungsrechte bleiben gewahrt.
 
@@ -1223,7 +1225,7 @@ beschliesst:
 
 ## 6.1. Änderung bisherigen Rechts
 
-###### § 143 Abzuändernde Erlasse[^26]
+###### § 143 Abzuändernde Erlasse[^27]
 
 ## 6.2. Aufgehobene Erlasse
 
@@ -1231,12 +1233,12 @@ beschliesst:
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere:
 
-- 1. Gesetz betreffend die Ausscheidung der Gemeindegüter vom 18. Januar 1875[^27];
-- 2. Gesetz betreffend das Gemeindewesen vom 20. November 1876[^28] samt den seither ergangenen Änderungen und Ergänzungen;
-- 3. Gesetz betreffend die Einführung der ausserordentlichen Gemeindeorganisation vom 5. Mai 1960[^29];
-- 4. Verordnung über den Fähigkeitsausweis für Rechnungsführer der Gemeinden vom 5. Juni 1952[^30];
-- 5. Gesetz über Niederlassung und Aufenthalt der Schweizer Bürger vom 31. August 1950[^31];
-- 6. Verordnung über den Steuerausgleich unter den Bürgergemeinden vom 11. November 1955[^32].
+- 1. Gesetz betreffend die Ausscheidung der Gemeindegüter vom 18. Januar 1875[^28];
+- 2. Gesetz betreffend das Gemeindewesen vom 20. November 1876[^29] samt den seither ergangenen Änderungen und Ergänzungen;
+- 3. Gesetz betreffend die Einführung der ausserordentlichen Gemeindeorganisation vom 5. Mai 1960[^30];
+- 4. Verordnung über den Fähigkeitsausweis für Rechnungsführer der Gemeinden vom 5. Juni 1952[^31];
+- 5. Gesetz über Niederlassung und Aufenthalt der Schweizer Bürger vom 31. August 1950[^32];
+- 6. Verordnung über den Steuerausgleich unter den Bürgergemeinden vom 11. November 1955[^33].
 
 ###### § 145 Gemeindliches Recht
 
@@ -1260,7 +1262,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz wird dem Volk zusammen mit der Verfassungsvorlage zur Abstimmung unterbreitet.
 
-<sup>2</sup> Der Regierungsrat beschliesst den Zeitpunkt des Inkrafttretens[^33].
+<sup>2</sup> Der Regierungsrat beschliesst den Zeitpunkt des Inkrafttretens[^34].
 
 Angenommen in der Volksabstimmung vom 30. Nov. 1980 (GS 22, 137).
 
@@ -1450,6 +1452,8 @@ GS 22, 95
 | 12.03.2019 | 23.03.2019 | § 46 Abs. 2 | geändert | GS 2019/020 |
 | 26.09.2019 | 01.01.2020 | § 86 Abs. 1 | geändert | GS 2019/088 |
 | 30.04.2020 | 01.09.2020 | § 57f<sup>bis</sup> | eingefügt | GS 2020/046 |
+| 05.06.2025 | 17.10.2025 | § 6 Abs. 2 | eingefügt | GS 2025/046 |
+| 05.06.2025 | 17.10.2025 | § 57a Abs. 3 | geändert | GS 2025/046 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1469,6 +1473,7 @@ GS 22, 95
 | § 6 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 6 Abs. 1, 1. | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
 | § 6 Abs. 1, 2. | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 6 Abs. 2 | 05.06.2025 | 17.10.2025 | eingefügt | GS 2025/046 |
 | § 7 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 7 Abs. 2 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
 | § 10 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
@@ -1537,6 +1542,7 @@ GS 22, 95
 | § 57 Abs. 3 | 30.10.2008 | 01.01.2009 | aufgehoben | GS 30, 31 |
 | § 57a | 30.08.2001 | 17.11.2001 | eingefügt | GS 27, 203 |
 | § 57a | 30.10.2008 | 01.01.2009 | totalrevidiert | GS 30, 31 |
+| § 57a Abs. 3 | 05.06.2025 | 17.10.2025 | geändert | GS 2025/046 |
 | § 57b | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
 | § 57c | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
 | § 57d | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
@@ -1637,35 +1643,36 @@ GS 22, 95
 | § 135 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 
 [^1]: BGS 111.1
-[^2]: BGS 111.1
+[^2]: BGS 131.1
 [^3]: BGS 111.1
-[^4]: BGS 131.1
-[^5]: BGS 111.1
-[^6]: BGS 158.1
-[^7]: BGS 154.11
-[^8]: BGS 162.1
-[^9]: Delegation an die Direktion des Innern für die Beistandspflicht gegenüber den Gemeinden (§ 4 Abs. 1 Ziff. 1 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-[^10]: Delegation an die zuständige Direktion für vorsorgliche Massnahmen im Rahmen von Abs. 1, sofern sofort gehandelt werden muss und der Entscheid des Regierungsrats nicht abgewartet werden kann. Das Geschäft ist unverzüglich dem Regierungsrat zum Entscheid zu unterbreiten (§ 3 Abs. 1 Ziff. 3 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-[^11]: Delegation an diejenige Direktion, in deren Fachbereich das Geschäft schwergewichtsmässig fällt für die Genehmigung von Vereinbarung und Verbandsordnung von Zweckverbänden. Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen (§ 3 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-[^12]: Delegation an diejenige Direktion, in deren Fachbereich das Geschäft schwergewichtsmässig fällt betreffend Änderung des Verbandszweckes oder der Zusammensetzung der Verbandsorgane, die der Zustimmung aller Vertragsparteien bedarf. Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen (§ 3 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-[^13]: BGS 162.1
-[^14]: BGS 111.1
-[^15]: SR 431.02
-[^16]: BGS 312.1
-[^17]: BGS 111.1
+[^4]: BGS 111.1
+[^5]: BGS 131.1
+[^6]: BGS 111.1
+[^7]: BGS 158.1
+[^8]: BGS 154.11
+[^9]: BGS 162.1
+[^10]: Delegation an die Direktion des Innern für die Beistandspflicht gegenüber den Gemeinden (§ 4 Abs. 1 Ziff. 1 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^11]: Delegation an die zuständige Direktion für vorsorgliche Massnahmen im Rahmen von Abs. 1, sofern sofort gehandelt werden muss und der Entscheid des Regierungsrats nicht abgewartet werden kann. Das Geschäft ist unverzüglich dem Regierungsrat zum Entscheid zu unterbreiten (§ 3 Abs. 1 Ziff. 3 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^12]: Delegation an diejenige Direktion, in deren Fachbereich das Geschäft schwergewichtsmässig fällt für die Genehmigung von Vereinbarung und Verbandsordnung von Zweckverbänden. Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen (§ 3 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^13]: Delegation an diejenige Direktion, in deren Fachbereich das Geschäft schwergewichtsmässig fällt betreffend Änderung des Verbandszweckes oder der Zusammensetzung der Verbandsorgane, die der Zustimmung aller Vertragsparteien bedarf. Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen (§ 3 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^14]: BGS 162.1
+[^15]: BGS 111.1
+[^16]: SR 431.02
+[^17]: BGS 312.1
 [^18]: BGS 111.1
-[^19]: BGS 131.1
-[^20]: BGS 111.1
+[^19]: BGS 111.1
+[^20]: BGS 131.1
 [^21]: BGS 111.1
 [^22]: BGS 111.1
 [^23]: BGS 111.1
 [^24]: BGS 111.1
 [^25]: BGS 111.1
-[^26]: Die Änderung der entsprechenden Erlasse sind dort publiziert und werden hier nicht mehr aufgeführt.
-[^27]: GS 5, 295
-[^28]: GS 6, 65
-[^29]: GS 18, 55
-[^30]: GS 16, 573
-[^31]: GS 16, 413
-[^32]: GS 17, 285
-[^33]: In Kraft seit 1. Jan. 1982 (GS 22, 137).
+[^26]: BGS 111.1
+[^27]: Die Änderung der entsprechenden Erlasse sind dort publiziert und werden hier nicht mehr aufgeführt.
+[^28]: GS 5, 295
+[^29]: GS 6, 65
+[^30]: GS 18, 55
+[^31]: GS 16, 573
+[^32]: GS 16, 413
+[^33]: GS 17, 285
+[^34]: In Kraft seit 1. Jan. 1982 (GS 22, 137).
