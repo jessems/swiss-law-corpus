@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.0.15"
 title: "Protokollreglement"
 lang: "fr"
-version: "2023-09-04"
-source: "https://www.lexfind.ch/tolv/233145/fr"
+version: "2025-10-17"
+source: "https://www.lexfind.ch/tolv/259202/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6691"
 format: "pdf"
 ---
 
 122.0.15
 Règlement protocolaire
-du 04.09.2023 (version entrée en vigueur le 04.09.2023)
+du 04.09.2023 (version entrée en vigueur le 17.10.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 26 al. 2 de la loi du 16 octobre 2001 sur l'organisation du Conseil
@@ -40,7 +40,7 @@ protocolaire.
 3
 Lors de manifestations cantonales regroupant plusieurs pouvoirs, c'est le règlement de l'autorité organisatrice qui s'applique.
 4
-Lors de relations ou de manifestations sur le plan fédéral, le présent règlement est complémentaire au protocole fédéral.
+Lors de relations ou de manifestations sur le plan fédéral, le présent règle ment est complémentaire au protocole fédéral.
 2
 
 Préséance
@@ -98,13 +98,15 @@ Drapeaux
 La Chancellerie d'Etat est responsable du pavoisement. Elle peut déléguer
 cette tâche au Service des bâtiments.
 2
-Le drapeau fribourgeois est hissé sur l'Hôtel cantonal, le bâtiment de la
-Chancellerie d'Etat sis à la rue des Chanoines 17 et sur certains édifices administratifs cantonaux importants aux occasions suivantes:
+Le drapeau fribourgeois est hissé sur l'Hôtel cantonal, le bâtiment historique
+de la Chancellerie d'Etat sis à la rue des Chanoines 17 et sur certains édifices
+administratifs cantonaux importants aux occasions suivantes:
 a) la Fête nationale du 1er août;
 b) la Fête-Dieu;
 c) lors de visites de chef-fe-s d'Etat ou de Gouvernements étrangers.
 3
 Les drapeaux sont mis en berne lors de deuils importants (cf. décès et funérailles, section 7).
+
 2
 
 122.0.15
@@ -514,41 +516,51 @@ Adoption
 Elément touché
 
 04.09.2023
+15.10.2025
 
 Acte
+Art. 7 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 04.09.2023
+17.10.2025
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 04.09.2023
+17.10.2025
 
 Source (ROF depuis 2002)
 
 2023_097
+2025_076
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 7 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 04.09.2023
+15.10.2025
 
 11
 
 2023_097
+2025_076
 
 122.0.15
 
@@ -556,7 +568,7 @@ Règlement protocolaire
 
 ANNEXE 1
 Tableau des préséances (art. 3 al. 1)
-Durant les sessions du Grand Conseil, la présidence du Grand Conseil prend le pas sur celle du Conseil d’Etat.
+Durant les sessions du Grand Conseil, la présidence du Grand Conseil prend le pas sur celle du Conseil d ’Etat.
 S’il y a des présences
 Autorités cantonales
 

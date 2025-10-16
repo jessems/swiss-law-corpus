@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.0.15"
 title: "Protokollreglement"
 lang: "de"
-version: "2023-09-04"
-source: "https://www.lexfind.ch/tolv/233145/de"
+version: "2025-10-17"
+source: "https://www.lexfind.ch/tolv/259202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6691"
 format: "pdf"
 ---
 
 122.0.15
 Protokollreglement
-vom 04.09.2023 (Fassung in Kraft getreten am 04.09.2023)
+vom 04.09.2023 (Fassung in Kraft getreten am 17.10.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 26 Abs. 2 des Gesetzes vom 16. Oktober 2001 über die
@@ -48,6 +48,7 @@ Grundsatz
 1
 Welche Rangordnung bei vom Staatsrat organisierten Veranstaltungen,
 Empfängen und Besuchen eingehalten werden muss, wird im Anhang beschrieben.
+
 1
 
 122.0.15
@@ -94,8 +95,8 @@ Art. 7
 Die Staatskanzlei ist für die Beflaggung verantwortlich. Sie kann diese Aufgabe dem Hochbauamt übertragen.
 2
 Die Freiburger Fahne wird bei folgenden Gelegenheiten auf dem Rathaus,
-auf dem Gebäude der Staatskanzlei an der Chorherrengasse 17 und auf
-gewissen wichtigen kantonalen Verwaltungsgebäuden gehisst:
+auf dem historischen Gebäude der Staatskanzlei an der Chorherrengasse 17
+und auf gewissen wichtigen kantonalen Verwaltungsgebäuden gehisst:
 a) am Nationalfeiertag am 1. August;
 b) an Fronleichnam;
 2
@@ -137,8 +138,11 @@ Staatskanzlei und gegebenenfalls nach Absprache mit den betroffenen Personen und
 2
 Die Staatskanzlei führt eine Liste der Behörden, die traditionsgemäss an den
 vom Staatsrat organisierten protokollarischen Ereignissen teilnehmen, nach.
-4.2 Beim Bundesrat akkreditierte Botschafterinnen und Botschafter
+4.2
+
+Beim Bundesrat akkreditierte Botschafterinnen und Botschafter
 und Generalkonsulinnen und Generalkonsuln
+
 Art. 10
 Botschafterinnen und Botschafter
 1
@@ -168,7 +172,10 @@ Kanton Freiburg gehört, werden auf Anfrage von der Sicherheits-, Justiz- und
 Sportdirektorin oder vom Sicherheits-, Justiz- und Sportdirektor zu einer Unterredung empfangen.
 2
 Diese Unterredung wird von ihrer oder seiner Direktion organisiert.
-4.3 Bundesbehörden
+4.3
+
+Bundesbehörden
+
 4.3.1
 
 Wahl in den Bundesrat, zur Bundespräsidentin oder zum
@@ -411,18 +418,27 @@ St. Nikolaus und dem Staatsrat wird der Pfarrei St. Nikolaus eine jährliche Ent
 Feiern gewährt, zu denen die Behörden eingeladen werden.
 3
 
-6 Ehrenkomitee und Patronat
+6
+
+Ehrenkomitee und Patronat
+
 Art. 33
 1
 Der Staatsrat kann die Mitwirkung in einem Ehrenkomitee oder die Übernahme des Patronats für eine Veranstaltung annehmen, wenn diese von allgemeinem Interesse ist und den ganzen Kanton betrifft.
-7 Tod und Beerdigungen
+7
+
+Tod und Beerdigungen
+
 Art. 34
 1
 Der Staatsrat nimmt gemäss den Grundsätzen in den internen Weisungen an
 den Feiern im Zusammenhang mit dem Todesfall einer Persönlichkeit teil.
 2
 Allerdings ist der Wille der verstorbenen Person oder ihrer Familie und gegebenenfalls der betreffenden Behörde massgebend.
-8 Ehrenwein
+8
+
+Ehrenwein
+
 Art. 35
 1
 Ein Ehrenwein wird an internationalen, nationalen und interkantonalen Veranstaltungen, die auf Freiburger Gebiet stattfinden, offeriert.
@@ -464,7 +480,10 @@ Hundertjährige
 Art. 37
 1
 Der Staatsrat ehrt die im Kanton wohnhaften Personen an ihrem 100. Geburtstag.
-11 Schlussbestimmungen
+11
+
+Schlussbestimmungen
+
 Art. 38
 1
 Die Staatskanzlei ist für die Umsetzung dieses Reglements und die Kommunikation im Zusammenhang mit allen darin erwähnten Veranstaltungen verantwortlich.
@@ -482,32 +501,42 @@ Protokollreglement
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 04.09.2023
+15.10.2025
 
 Berührtes Element
 Erlass
+Art. 7 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 04.09.2023
 2023_097
+17.10.2025
+2025_076
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 7 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 04.09.2023
+15.10.2025
 
 11
 
 Inkrafttreten Quelle (ASF seit 2002)
 04.09.2023
 2023_097
+17.10.2025
+2025_076
 
 122.0.15
 
@@ -739,6 +768,6 @@ Anstalten des
 Staates und
 Amtsvorsteherinnen und Amtsvorsteher
 
-1) Wenn die Vizepräsidentin oder der Vizepräsident des Staatsrats die Präsidentin oder den Präsidenten vertritt, nimmt sie oder er den entsprechenden Platz in der Rangfolge ein.
+1) Wenn die Vizepräsidentin oder der Vizepräsident des Staatsrats die Präsidentin oder den Präsidenten vertritt, nimmt sie od er er den entsprechenden Platz in der Rangfolge ein.
 
 5
