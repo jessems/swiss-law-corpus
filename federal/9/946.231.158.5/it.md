@@ -4,8 +4,8 @@ sr: "946.231.158.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/470"
 title: "Ordinanza del 24 giugno 2020 che istituisce provvedimenti nei confronti del Nicaragua"
 lang: "it"
-version: "2025-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2020-470-20250915-it-xml.xml"
+version: "2025-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20251021/it/xml/fedlex-data-admin-ch-eli-cc-2020-470-20251021-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>del Nicaragua
 
-del 24 giugno 2020 (Stato 15 settembre 2025)
+del 24 giugno 2020 (Stato 21 ottobre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -167,4 +167,4 @@ Allegato
 [^8]: Introdotto dalla cifra I n. 11 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
 [^9]: Introdotto dalla cifra I n. 11 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
 [^10]: Nuovo testo giusta la cifra I n. 11 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
-[^11]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/589 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^11]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/626 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
