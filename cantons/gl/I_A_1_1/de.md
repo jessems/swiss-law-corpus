@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 lang: "de"
-version: "2025-05-04"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20A/1/1/versions/2572/show_as_json"
+version: "2025-10-21"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20A/1/1/versions/2602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7326"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ I A/1/1
 
 Verfassung des Kantons Glarus
 
-Vom 01.05.1988 (Stand 04.05.2025)
+Vom 01.05.1988 (Stand 21.10.2025)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
 
@@ -723,7 +723,7 @@ Verfassung:
 - a. \* die Festsetzung des Budgets, die Prüfung und Abnahme der Jahresrechnung und die Kenntnisnahme des Integrierten Aufgaben- und Finanzplans;
 - b. \* Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 1 Million Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 200 000 Franken im Jahr nicht übersteigen;
 - c. der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge im Betrag von mehr als 600 000 Franken bis zu 5 Millionen Franken;
-- d. Beschlüsse über die Aufnahme und Erneuerung langfristiger Anleihen.
+- d. \* …
 
 ###### Art. 91 Sachbefugnisse
 
@@ -738,7 +738,7 @@ Verfassung:
 - g. der Entscheid von Kompetenzstreitigkeiten zwischen dem Regierungsrat und den Gerichten;
 - h. das Recht der Begnadigung in den durch Gesetz vorgesehenen Fällen;
 - i. die Anordnung kantonaler Truppenaufgebote, wenn die öffentliche Ordnung im Kanton gestört ist oder Gefahr von aussen droht;
-- k. \* die Abnahme der Rechnungen und Geschäftsberichte der Kantonalen Sachversicherung.
+- k. \* …
 
 ###### Art. 92 Mitwirkung im Bund
 
@@ -1368,6 +1368,7 @@ SBE III/5 372
 | 03.05.2009 | 03.05.2009 | Art. 33 Abs. 1 | geändert | SBE XI/3 184 |
 | 03.05.2009 | 01.01.2010 | Art. 91 Abs. 1, k. | geändert | SBE XI/3 201 |
 | 03.05.2009 | 01.01.2011 | Art. 52 Abs. 1 | geändert | SBE XI/3 211 |
+| 02.05.2010 | 21.10.2025 | Art. 91 Abs. 1, k. | aufgehoben | SBE 2025 38 |
 | 02.05.2010 | 02.05.2010 | Art. 116 Abs. 2 | geändert | SBE XI/5 323 |
 | 02.05.2010 | 01.01.2011 | Art. 55 | totalrevidiert | SBE XI/5 333 |
 | 02.05.2010 | 01.01.2011 | Art. 55a | eingefügt | SBE XI/5 333 |
@@ -1458,6 +1459,7 @@ SBE III/5 372
 | 04.05.2025 | 04.05.2025 | Art. 57a | eingefügt | SBE 2025 20 |
 | 04.05.2025 | 04.05.2025 | Art. 62 Abs. 4 | geändert | SBE 2025 20 |
 | 04.05.2025 | 04.05.2025 | Art. 63 Abs. 5 | geändert | SBE 2025 20 |
+| 21.10.2025 | 21.10.2025 | Art. 90 Abs. 1, d. | aufgehoben | SBE 2025 37 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1562,8 +1564,10 @@ SBE III/5 372
 | Art. 90 Abs. 1, a. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
 | Art. 90 Abs. 1, a. | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 29 |
 | Art. 90 Abs. 1, b. | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 201 |
+| Art. 90 Abs. 1, d. | 21.10.2025 | 21.10.2025 | aufgehoben | SBE 2025 37 |
 | Art. 91 Abs. 1, f. | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 235 |
 | Art. 91 Abs. 1, k. | 03.05.2009 | 01.01.2010 | geändert | SBE XI/3 201 |
+| Art. 91 Abs. 1, k. | 02.05.2010 | 21.10.2025 | aufgehoben | SBE 2025 38 |
 | Art. 92 Abs. 1, c. | 07.05.2017 | 01.01.2018 | aufgehoben | SBE 2017 25 |
 | Art. 94 | 02.05.2004 | 05.10.2005 | totalrevidiert | SBE IX/2 109 |
 | Art. 95 | 02.05.2004 | 05.10.2005 | totalrevidiert | SBE IX/2 109 |
