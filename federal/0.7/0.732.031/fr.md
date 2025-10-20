@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convention du 3 mars 1980 sur la protection physique des matières nucléaires et des installations nucléaires (avec annexes)"
 lang: "fr"
-version: "2022-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20220407/fr/xml/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20220407-fr-xml-2.xml"
+version: "2025-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20251021/fr/xml/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20251021-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,17 @@ RO **1987** 505; FF **1985** II 353
 
 Texte original
 
-Convention<br>sur la protection physique des matières nucléaires et des installations nucléaires**[^1]** **[^2]**
+Convention<br>sur la protection physique des matières nucléaires et des installations nucléaires[^1] [^2]
 
-Conclue à Vienne le 3 mars 1980
+Conclue à Vienne le 26 octobre 1979[^3]
 
-Approuvée par l’Assemblée fédérale le 30 septembre 1986[^3]
+Approuvée par l’Assemblée fédérale le 30 septembre 1986[^4]
 
 Instrument de ratification déposé par la Suisse le 9 janvier 1987
 
 Entrée en vigueur pour la Suisse le 8 février 1987
 
-(Etat le 7 avril 2022)
+(État le 21 octobre 2025)
 
 Les États parties à la présente Convention,
 
@@ -35,7 +35,7 @@ convaincus de la nécessité de faciliter la coopération internationale et le t
 
 ayant à l’esprit que la protection physique est d’une importance vitale pour la protection de la santé du public, la sûreté, l’environnement et la sécurité nationale et internationale,
 
-ayant à l’esprit les buts et principes de la Charte des Nations Unies[^4] concernant le maintien de la paix et de la sécurité internationales et la promotion de relations de bon voisinage et d’amitié, et de la coopération entre les États,
+ayant à l’esprit les buts et principes de la Charte des Nations Unies[^5] concernant le maintien de la paix et de la sécurité internationales et la promotion de relations de bon voisinage et d’amitié, et de la coopération entre les États,
 
 considérant qu’aux termes du par. 4 de l’art. 2 de la Charte des Nations Unies, les «Membres de l’Organisation s’abstiennent, dans leurs relations internationales, de recourir à la menace ou à l’emploi de la force, soit contre l’intégrité territoriale ou l’indépendance politique de tout État, soit de toute autre manière incompatible avec les buts des Nations Unies»,
 
@@ -59,7 +59,7 @@ reconnaissant qu’il existe des recommandations formulées au niveau internatio
 
 reconnaissant également que la protection physique efficace des matières nucléaires et des installations nucléaires utilisées à des fins militaires relève de la responsabilité de l’État possédant de telles matières nucléaires et installations nucléaires, et étant entendu que lesdites matières et installations font et continueront de faire l’objet d’une protection physique rigoureuse,
 
-sont convenus de ce qui suit:*[^5]*
+sont convenus de ce qui suit:[^6]
 
 ###### Art. 1
 
@@ -68,14 +68,14 @@ Aux fins de la présente Convention:
 - a) par «matières nucléaires», il faut entendre le plutonium à l’exception du plutonium dont la concentration isotopique en plutonium 238 dépasse 80 pour cent, l’uranium 233, l’uranium enrichi en uranium 235 ou 233, l’uranium contenant le mélange d’isotopes qui se trouve dans la nature autrement que sous forme de minerai ou de résidus de minerai, et toute matière contenant un ou plusieurs des éléments ou isotopes ci‑dessus;
 - b) par «uranium enrichi en uranium 235 ou 233», il faut entendre l’uranium contenant soit de l’uranium 235, soit de l’uranium 233, soit ces deux isotopes, en quantité telle que le rapport entre la somme de ces deux isotopes et l’isotope 238 soit supérieur au rapport entre l’isotope 235 et l’isotope 238 dans l’uranium naturel;
 - c) par «transport nucléaire international», il faut entendre le transport de matières nucléaires conditionnées en vue d’un envoi par tout moyen de transport lorsqu’il doit franchir les frontières de l’État sur le territoire duquel il a son origine, à compter de son départ d’une installation de l’expéditeur dans cet État et Jusqu’à son arrivée dans une installation du destinataire sur le territoire de l’État de destination finale;
-- d)[^6] par «installation nucléaire», il faut entendre une installation (y compris les bâtiments et équipements associés) dans laquelle des matières nucléaires sont produites, traitées, utilisées, manipulées, entreposées ou stockées définitivement, si un dommage causé à une telle installation ou un acte qui perturbe son fonctionnement peut entraîner le relâchement de quantités significatives de rayonnements ou de matières radioactives;
-- e)[^7] par «sabotage», il faut entendre tout acte délibéré dirigé contre une installation nucléaire ou des matières nucléaires en cours d’utilisation, en entreposage ou en cours de transport, qui est susceptible, directement ou indirectement, de porter atteinte à la santé et à la sécurité du personnel ou du public ou à l’environnement en provoquant une exposition à des rayonnements ou un relâchement de substances radioactives.
+- d)[^7] par «installation nucléaire», il faut entendre une installation (y compris les bâtiments et équipements associés) dans laquelle des matières nucléaires sont produites, traitées, utilisées, manipulées, entreposées ou stockées définitivement, si un dommage causé à une telle installation ou un acte qui perturbe son fonctionnement peut entraîner le relâchement de quantités significatives de rayonnements ou de matières radioactives;
+- e)[^8] par «sabotage», il faut entendre tout acte délibéré dirigé contre une installation nucléaire ou des matières nucléaires en cours d’utilisation, en entreposage ou en cours de transport, qui est susceptible, directement ou indirectement, de porter atteinte à la santé et à la sécurité du personnel ou du public ou à l’environnement en provoquant une exposition à des rayonnements ou un relâchement de substances radioactives.
 
-###### Art. 1 A[^8]
+###### Art. 1 A[^9]
 
 Les objectifs de la présente Convention sont d’instaurer et de maintenir dans le monde entier une protection physique efficace des matières nucléaires utilisées à des fins pacifiques et des installations nucléaires utilisées à des fins pacifiques, de prévenir et de combattre les infractions concernant de telles matières et installations dans le monde entier, et de faciliter la coopération entre les États parties à cette fin.
 
-###### Art. 2[^9]
+###### Art. 2[^10]
 
 <sup>1.</sup> La présente Convention s’applique aux matières nucléaires utilisées à des fins pacifiques en cours d’utilisation, en entreposage et en cours de transport et aux installations nucléaires utilisées à des fins pacifiques, étant entendu, toutefois, que les dispositions des art. 3 et 4 et du par. 4 de l’art. 5 de la présente Convention ne s’appliquent à de telles matières nucléaires qu’en cours de transport nucléaire international.
 
@@ -90,7 +90,7 @@ Les objectifs de la présente Convention sont d’instaurer et de maintenir dans
 
 <sup>5.</sup> La présente Convention ne s’applique pas à des matières nucléaires utilisées ou conservées à des fins militaires ou à une installation nucléaire contenant de telles matières.
 
-###### Art. 2 A[^10]
+###### Art. 2 A[^11]
 
 <sup>1.</sup>
 
@@ -182,7 +182,7 @@ Chaque État partie prend les dispositions nécessaires conformément à sa lég
 
 <sup>7.</sup> Rien dans le présent article ne doit être interprété comme affectant d’une manière quelconque la souveraineté et la juridiction territoriales d’un État, notamment sur l’espace aérien et la mer territoriale dudit État.
 
-###### Art. 5[^11]
+###### Art. 5[^12]
 
 <sup>1.</sup> Les États parties désignent et s’indiquent mutuellement, directement ou par l’intermédiaire de l’Agence internationale de l’énergie atomique, leurs correspondants pour les questions relevant de la présente Convention.
 
@@ -212,7 +212,7 @@ En cas d’acte de sabotage de matières nucléaires ou d’une installation nuc
 
 <sup>5.</sup> Un État partie peut consulter les autres États parties et coopérer avec eux, en tant que de besoin, directement ou par l’intermédiaire de l’Agence internationale de l’énergie atomique et d’autres organisations internationales pertinentes, en vue d’obtenir leurs avis sur la conception, le maintien et l’amélioration de son système national de protection physique des matières nucléaires en cours d’utilisation, en entreposage et en cours de transport sur le territoire national et des installations nucléaires.
 
-###### Art. 6[^12]
+###### Art. 6[^13]
 
 <sup>1.</sup> Les États parties prennent les mesures appropriées compatibles avec leur législation nationale pour protéger le caractère confidentiel de toute information qu’ils reçoivent à titre confidentiel en vertu des dispositions de la présente Convention d’un autre État partie ou à l’occasion de leur participation à une activité exécutée en application de la présente Convention. Lorsque des États parties communiquent confidentiellement des informations à des organisations internationales ou à des États qui ne sont pas parties à la présente Convention, des mesures sont prises pour faire en sorte que la confidentialité de ces informations soit protégée. Un État partie qui a reçu des informations à titre confidentiel d’un autre État partie ne communique ces informations à des tiers qu’avec le consentement de cet autre État partie.
 
@@ -242,7 +242,7 @@ Le fait de commettre intentionnellement l’un des actes suivants:
   - i) soit vise à faciliter l’activité criminelle ou à servir le but criminel du groupe, lorsque cette activité ou ce but supposent la commission d’une infraction visée aux al. a) à g),
   - ii) soit est fait en sachant que le groupe a l’intention de commettre une infraction visée aux al. a) à g);
 
-est considéré par chaque État partie comme une infraction punissable en vertu de son droit national.[^13]
+est considéré par chaque État partie comme une infraction punissable en vertu de son droit national.[^14]
 
 <sup>2.</sup> Tout État partie applique aux infractions prévues dans le présent article des peines appropriées, proportionnées à la gravité de ces infractions.
 
@@ -279,11 +279,11 @@ L’État partie sur le territoire duquel se trouve l’auteur présumé de l’
 
 <sup>4.</sup> Entre États parties, chacune de ces infractions est considérée, aux fins de l’extradition, comme ayant été commise tant au lieu de sa perpétration que sur le territoire des États parties tenus d’établir leur compétence conformément aux dispositions du paragraphe 1 de l’article 8.
 
-###### Art. 11 A[^14]
+###### Art. 11 A[^15]
 
 Aux fins de l’extradition ou de l’entraide judiciaire entre États parties, aucune des infractions visées à l’art. 7 n’est considérée comme une infraction politique, ou connexe à une infraction politique, ou inspirée par des mobiles politiques. En conséquence, une demande d’extradition ou d’entraide judiciaire fondée sur une telle infraction ne peut être refusée pour la seule raison qu’elle concerne une infraction politique, une infraction connexe à une infraction politique ou une infraction inspirée par des mobiles politiques.
 
-###### Art. 11 B[^15]
+###### Art. 11 B[^16]
 
 Aucune disposition de la présente Convention ne doit être interprétée comme impliquant une obligation d’extradition ou d’entraide judiciaire si l’État partie requis a des raisons sérieuses de croire que la demande d’extradition pour les infractions visées à l’art. 7 ou la demande d’entraide concernant de telles infractions a été présentée aux fins de poursuivre ou de punir une personne pour des considérations de race, de religion, de nationalité, d’origine ethnique ou d’opinions politiques, ou que donner suite à cette demande porterait préjudice à la situation de cette personne pour l’une quelconque de ces considérations.
 
@@ -297,7 +297,7 @@ Toute personne contre laquelle une procédure est engagée en raison de l’une 
 
 <sup>2.</sup> Les dispositions du paragraphe 1 n’affectent pas les obligations découlant de tout autre traité, bilatéral ou multilatéral, qui régit ou régira tout ou partie de l’entraide judiciaire en matière pénale.
 
-###### Art. 13 A[^16]
+###### Art. 13 A[^17]
 
 Rien dans la présente Convention n’affecte le transfert de technologie nucléaire à des fins pacifiques qui est entrepris en vue de renforcer la protection physique des matières et installations nucléaires.
 
@@ -307,13 +307,13 @@ Rien dans la présente Convention n’affecte le transfert de technologie nuclé
 
 <sup>2.</sup> L’État partie sur le territoire duquel l’auteur présumé d’une infraction est poursuivi communique, dans la mesure du possible, en premier lieu le résultat de la procédure aux États directement intéressés. L’État partie communique par ailleurs le résultat de la procédure au dépositaire qui en informe tous les États.
 
-<sup>3.</sup> Lorsqu’une infraction concerne des matières nucléaires en cours d’utilisation, en entreposage ou en cours de transport sur le territoire national et que tant l’auteur présumé del’infraction que les matières nucléaires concernées demeurent sur le territoire de l’État partie où l’infraction a été commise, ou lorsqu’une infraction concerne une installation nucléaire et que l’auteur présumé de l’infraction demeure sur le territoire de l’État partie où l’infraction a été commise, rien dans la présente Convention n’est interprété comme impliquant pour cet État partie de fournir des informations sur les procédures pénales relatives à cette infraction.[^17]
+<sup>3.</sup> Lorsqu’une infraction concerne des matières nucléaires en cours d’utilisation, en entreposage ou en cours de transport sur le territoire national et que tant l’auteur présumé del’infraction que les matières nucléaires concernées demeurent sur le territoire de l’État partie où l’infraction a été commise, ou lorsqu’une infraction concerne une installation nucléaire et que l’auteur présumé de l’infraction demeure sur le territoire de l’État partie où l’infraction a été commise, rien dans la présente Convention n’est interprété comme impliquant pour cet État partie de fournir des informations sur les procédures pénales relatives à cette infraction.[^18]
 
 ###### Art. 15
 
 Les annexes à la présente Convention font partie intégrante de ladite Convention.
 
-###### Art. 16[^18]
+###### Art. 16[^19]
 
 <sup>1.</sup> Le dépositaire convoque une conférence des États parties cinq ans après l’entrée en vigueur de l’amendement adopté le 8 juillet 2005 afin d’examiner l’application de la présente Convention et de procéder à son évaluation en ce qui concerne le préambule, la totalité du dispositif et les annexes compte tenu de la situation existant à ce moment-là.
 
@@ -412,35 +412,35 @@ Annexe II
 |  | – uranium enrichi à moins de 10% en <sup>235</sup> U | – | – | 10 kg ou plus |
 | 3. Uranium 233 | Non irradié<sup>b)</sup> | 2 kg ou<br>plus | Moins de 2 kg mais plus de 500 g | 500 g ou moins mais plus de 15 g |
 | 4. Combustible irradié |  |  | Uranium appauvri ou naturel, thorium ou combustible faiblement enrichi (moins de 10% de teneur en matières fissiles)<sup>d) e)</sup> |  |
-| <sup>a)</sup>Tout le plutonium sauf s’il a une concentration isotopique dépassant 80% en plutonium 238. |  |  |  |  |
-| <sup>b)</sup>Matières non irradiées dans un réacteur ou matières irradiées dans un réacteur donnant un niveau de rayonnement égal ou inférieur à 1 gray/heure (100 rads/heure) à 1 mètre de distance sans écran. |  |  |  |  |
-| <sup>c)</sup>Les quantités qui n’entrent pas dans la catégorie III ainsi que l’uranium naturel devraient être protégés conformément à des pratiques de gestion prudente. |  |  |  |  |
-| <sup>d)</sup>Ce niveau de protection est recommandé, mais il est loisible aux États d’attribuer une catégorie de protection physique différente après évaluation des circonstances particulières. |  |  |  |  |
-| <sup>e)</sup>Les autres combustibles qui en vertu de leur teneur originelle en matières fissiles sont classés dans la catégorie I ou dans la catégorie II avant irradiation peuvent entrer dans la catégorie directement inférieure si le niveau de rayonnement du combustible dépasse 1 gray/heure (100 rads/heure) à 1 mètre de distance sans écran. |  |  |  |  |
+| <sup>a)</sup> Tout le plutonium sauf s’il a une concentration isotopique dépassant 80% en plutonium 238. |  |  |  |  |
+| <sup>b)</sup> Matières non irradiées dans un réacteur ou matières irradiées dans un réacteur donnant un niveau de rayonnement égal ou inférieur à 1 gray/heure (100 rads/heure) à 1 mètre de distance sans écran. |  |  |  |  |
+| <sup>c)</sup> Les quantités qui n’entrent pas dans la catégorie III ainsi que l’uranium naturel devraient être protégés conformément à des pratiques de gestion prudente. |  |  |  |  |
+| <sup>d)</sup> Ce niveau de protection est recommandé, mais il est loisible aux États d’attribuer une catégorie de protection physique différente après évaluation des circonstances particulières. |  |  |  |  |
+| <sup>e)</sup> Les autres combustibles qui en vertu de leur teneur originelle en matières fissiles sont classés dans la catégorie I ou dans la catégorie II avant irradiation peuvent entrer dans la catégorie directement inférieure si le niveau de rayonnement du combustible dépasse 1 gray/heure (100 rads/heure) à 1 mètre de distance sans écran. |  |  |  |  |
 
 Champ d’application le 7 avril 2022
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 12 septembre | 2003 A | 12 octobre | 2003 |
-| Afrique du Sud<sup>*</sup> | 17 septembre | 2007 | 17 octobre | 2007 |
+| Afrique du Sud* | 17 septembre | 2007 | 17 octobre | 2007 |
 | Albanie | 5 mars | 2002 A | 4 avril | 2002 |
-| Algérie<sup>*</sup> | 30 avril | 2003 A | 30 mai | 2003 |
-| Allemagne<sup>**</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
-| Andorre<sup>*</sup> | 27 juin | 2006 A | 27 juillet | 2006 |
+| Algérie* | 30 avril | 2003 A | 30 mai | 2003 |
+| Allemagne** | 6 septembre | 1991 | 6 octobre | 1991 |
+| Andorre* | 27 juin | 2006 A | 27 juillet | 2006 |
 | Angola | 21 septembre | 2020 A | 21 octobre | 2020 |
 | Antigua-et-Barbuda | 4 août | 1993 A | 3 septembre | 1993 |
-| Arabie Saoudite<sup>*</sup> | 7 janvier | 2009 A | 6 février | 2009 |
-| Argentine<sup>*</sup> | 6 avril | 1989 | 6 mai | 1989 |
+| Arabie Saoudite* | 7 janvier | 2009 A | 6 février | 2009 |
+| Argentine* | 6 avril | 1989 | 6 mai | 1989 |
 | Arménie | 24 août | 1993 A | 23 septembre | 1993 |
 | Australie | 22 septembre | 1987 | 22 octobre | 1987 |
-| Autriche<sup>**</sup> | 22 décembre | 1988 | 21 janvier | 1989 |
-| Azerbaïdjan<sup>*</sup> | 19 janvier | 2004 A | 18 février | 2004 |
-| Bahamas<sup>*</sup> | 21 mai | 2008 A | 20 juin | 2008 |
-| Bahreïn<sup>*</sup> | 10 mai | 2010 A | 9 juin | 2010 |
+| Autriche** | 22 décembre | 1988 | 21 janvier | 1989 |
+| Azerbaïdjan* | 19 janvier | 2004 A | 18 février | 2004 |
+| Bahamas* | 21 mai | 2008 A | 20 juin | 2008 |
+| Bahreïn* | 10 mai | 2010 A | 9 juin | 2010 |
 | Bangladesh | 11 mai | 2005 A | 10 juin | 2005 |
-| Bélarus<sup>*</sup> | 9 septembre | 1993 S | 14 juin | 1993 |
-| Belgique<sup>**</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
+| Bélarus* | 9 septembre | 1993 S | 14 juin | 1993 |
+| Belgique** | 6 septembre | 1991 | 6 octobre | 1991 |
 | Bénin | 18 septembre | 2019 A | 18 octobre | 2019 |
 | Bolivie | 24 janvier | 2002 A | 23 février | 2002 |
 | Bosnie et Herzégovine | 30 juin | 1998 S | 1<sup>er</sup> mars | 1992 |
@@ -453,38 +453,38 @@ Champ d’application le 7 avril 2022
 | Canada | 21 mars | 1986 | 8 février | 1987 |
 | Cap-Vert | 23 février | 2007 A | 25 mars | 2007 |
 | Chili | 27 avril | 1994 A | 27 mai | 1994 |
-| Chine<sup>*</sup> | 10 janvier | 1989 A | 9 février | 1989 |
-| Chypre<sup>*</sup> | 23 juillet | 1998 A | 22 août | 1998 |
+| Chine* | 10 janvier | 1989 A | 9 février | 1989 |
+| Chypre* | 23 juillet | 1998 A | 22 août | 1998 |
 | Colombie | 28 mars | 2003 A | 27 avril | 2003 |
-| Communauté européenne de l’énergie atomique (CEEA/EURATOM)<sup>* **</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
+| Communauté européenne de <br> l’énergie atomique<br> (CEEA/EURATOM)* ** | 6 septembre | 1991 | 6 octobre | 1991 |
 | Comores | 18 mai | 2007 A | 17 juin | 2007 |
 | Congo (Brazzaville) | 3 septembre | 2021 | 3 octobre | 2021 |
 | Congo (Kinshasa) | 21 septembre | 2004 A | 21 octobre | 2004 |
-| Corée (Sud)<sup>*</sup> | 7 avril | 1982 | 8 février | 1987 |
+| Corée (Sud)* | 7 avril | 1982 | 8 février | 1987 |
 | Costa Rica | 2 mai | 2003 A | 1<sup>er</sup> juin | 2003 |
 | Côte d’Ivoire | 17 octobre | 2012 A | 16 novembre | 2012 |
 | Croatie | 29 septembre | 1992 S | 8 octobre | 1991 |
-| Cuba<sup>*</sup> | 26 septembre | 1997 A | 26 octobre | 1997 |
+| Cuba* | 26 septembre | 1997 A | 26 octobre | 1997 |
 | Danemark | 6 septembre | 1991 | 6 octobre | 1991 |
 | Djibouti | 22 juin | 2004 A | 22 juillet | 2004 |
 | Dominique | 8 novembre | 2004 A | 8 décembre | 2004 |
-| El Salvador<sup>*</sup> | 15 décembre | 2006 A | 14 janvier | 2007 |
+| El Salvador* | 15 décembre | 2006 A | 14 janvier | 2007 |
 | Émirats arabes unis | 16 octobre | 2003 A | 15 novembre | 2003 |
 | Équateur | 17 janvier | 1996 | 16 février | 1996 |
-| Érythrée<sup>*</sup> | 13 mars | 2020 A | 12 avril | 2020 |
-| Espagne<sup>* **</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
+| Érythrée* | 13 mars | 2020 A | 12 avril | 2020 |
+| Espagne* ** | 6 septembre | 1991 | 6 octobre | 1991 |
 | Estonie | 9 mai | 1994 A | 8 juin | 1994 |
 | Eswatini | 17 avril | 2003 A | 17 mai | 2003 |
 | États-Unis | 13 décembre | 1982 | 8 février | 1987 |
 | Fidji | 23 mai | 2008 A | 22 juin | 2008 |
-| Finlande<sup>**</sup> | 22 septembre | 1989 | 22 octobre | 1989 |
-| France<sup>* **</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
+| Finlande** | 22 septembre | 1989 | 22 octobre | 1989 |
+| France* ** | 6 septembre | 1991 | 6 octobre | 1991 |
 | Gabon | 19 février | 2008 A | 20 mars | 2008 |
 | Géorgie | 7 septembre | 2006 A | 7 octobre | 2006 |
 | Ghana | 16 octobre | 2002 A | 15 novembre | 2002 |
-| Grèce<sup>**</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
+| Grèce** | 6 septembre | 1991 | 6 octobre | 1991 |
 | Grenade | 9 janvier | 2002 A | 8 février | 2002 |
-| Guatemala<sup>*</sup> | 23 avril | 1985 | 8 février | 1987 |
+| Guatemala* | 23 avril | 1985 | 8 février | 1987 |
 | Guinée | 29 novembre | 2005 A | 29 décembre | 2005 |
 | Guinée équatoriale | 24 novembre | 2003 A | 24 décembre | 2003 |
 | Guinée-Bissau | 8 octobre | 2008 | 7 novembre | 2008 |
@@ -492,28 +492,28 @@ Champ d’application le 7 avril 2022
 | Honduras | 28 janvier | 2004 A | 27 février | 2004 |
 | Hongrie | 4 mai | 1984 | 8 février | 1987 |
 | Îles Marshall | 7 février | 2003 A | 9 mars | 2003 |
-| Inde<sup>*</sup> | 12 mars | 2002 A | 11 avril | 2002 |
-| Indonésie<sup>*</sup> | 5 novembre | 1986 | 8 février | 1987 |
+| Inde* | 12 mars | 2002 A | 11 avril | 2002 |
+| Indonésie* | 5 novembre | 1986 | 8 février | 1987 |
 | Iraq | 7 juillet | 2014 A | 6 août | 2014 |
-| Irlande<sup>**</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
+| Irlande** | 6 septembre | 1991 | 6 octobre | 1991 |
 | Islande | 18 juin | 2002 A | 18 juillet | 2002 |
-| Israël<sup>*</sup> | 22 janvier | 2002 | 21 février | 2002 |
-| Italie<sup>* **</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
+| Israël* | 22 janvier | 2002 | 21 février | 2002 |
+| Italie* ** | 6 septembre | 1991 | 6 octobre | 1991 |
 | Jamaïque | 16 août | 2005 A | 15 septembre | 2005 |
 | Japon | 28 octobre | 1988 A | 27 novembre | 1988 |
-| Jordanie<sup>*</sup> | 7 septembre | 2009 A | 7 octobre | 2009 |
+| Jordanie* | 7 septembre | 2009 A | 7 octobre | 2009 |
 | Kazakhstan | 2 septembre | 2005 A | 2 octobre | 2005 |
 | Kenya | 11 février | 2002 A | 13 mars | 2002 |
 | Kirghizistan | 15 septembre | 2015 A | 15 octobre | 2015 |
-| Koweït<sup>*</sup> | 23 avril | 2004 A | 23 mai | 2004 |
-| Laos<sup>*</sup> | 29 septembre | 2010 A | 29 septembre | 2010 |
+| Koweït* | 23 avril | 2004 A | 23 mai | 2004 |
+| Laos* | 29 septembre | 2010 A | 29 septembre | 2010 |
 | Lesotho | 29 septembre | 2010 A | 29 octobre | 2010 |
 | Lettonie | 6 novembre | 2002 A | 6 décembre | 2002 |
 | Liban | 16 décembre | 1997 A | 15 janvier | 1998 |
 | Libye | 18 octobre | 2000 A | 17 novembre | 2000 |
 | Liechtenstein | 25 novembre | 1986 | 8 février | 1987 |
 | Lituanie | 7 décembre | 1993 A | 6 janvier | 1994 |
-| Luxembourg<sup>**</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
+| Luxembourg** | 6 septembre | 1991 | 6 octobre | 1991 |
 | Macédoine du Nord | 20 septembre | 1996 S | 17 novembre | 1991 |
 | Madagascar | 28 octobre | 2003 A | 27 novembre | 2003 |
 | Malawi | 17 décembre | 2013 A | 16 janvier | 2014 |
@@ -526,54 +526,54 @@ Champ d’application le 7 avril 2022
 | Monaco | 9 août | 1996 A | 8 septembre | 1996 |
 | Mongolie | 28 mai | 1986 | 8 février | 1987 |
 | Monténégro | 21 mars | 2007 S | 3 juin | 2006 |
-| Mozambique<sup>*</sup> | 3 mars | 2003 A | 2 mars | 2003 |
-| Myanmar<sup>*</sup> | 6 décembre | 2016 A | 5 janvier | 2017 |
+| Mozambique* | 3 mars | 2003 A | 2 mars | 2003 |
+| Myanmar* | 6 décembre | 2016 A | 5 janvier | 2017 |
 | Namibie | 2 octobre | 2002 A | 1<sup>er</sup> novembre | 2002 |
 | Nauru | 12 août | 2005 A | 11 septembre | 2005 |
 | Nicaragua | 10 décembre | 2004 A | 9 janvier | 2005 |
 | Niger | 19 août | 2004 | 18 septembre | 2004 |
 | Nigéria | 4 avril | 2007 A | 4 mai | 2007 |
 | Nioué | 19 juin | 2009 A | 19 juillet | 2009 |
-| Norvège<sup>**</sup> | 15 août | 1985 | 8 février | 1987 |
+| Norvège** | 15 août | 1985 | 8 février | 1987 |
 | Nouvelle-Zélande | 19 décembre | 2003 A | 18 janvier | 2004 |
-| Oman<sup>*</sup> | 11 juin | 2003 A | 11 juillet | 2003 |
+| Oman* | 11 juin | 2003 A | 11 juillet | 2003 |
 | Ouganda | 10 décembre | 2003 A | 10 janvier | 2004 |
 | Ouzbékistan | 9 février | 1998 A | 11 mars | 1998 |
-| Pakistan<sup>*</sup> | 12 septembre | 2000 A | 12 octobre | 2000 |
+| Pakistan* | 12 septembre | 2000 A | 12 octobre | 2000 |
 | Palaos | 24 avril | 2007 A | 24 mai | 2007 |
 | Palestine | 11 janvier | 2018 A | 10 février | 2018 |
 | Panama | 1<sup>er</sup> avril | 1999 | 1<sup>er</sup> mai | 1999 |
 | Paraguay | 6 février | 1985 | 8 février | 1987 |
-| Pays-Bas<sup>* **</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
+| Pays-Bas* ** | 6 septembre | 1991 | 6 octobre | 1991 |
 | Aruba | 2 décembre | 2005 | 2 décembre | 2005 |
-| Pérou<sup>*</sup> | 11 janvier | 1995 A | 10 février | 1995 |
+| Pérou* | 11 janvier | 1995 A | 10 février | 1995 |
 | Philippines | 22 septembre | 1981 | 8 février | 1987 |
 | Pologne | 5 octobre | 1983 | 8 février | 1987 |
-| Portugal<sup>**</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
-| Qatar<sup>*</sup> | 9 mars | 2004 A | 8 avril | 2004 |
+| Portugal** | 6 septembre | 1991 | 6 octobre | 1991 |
+| Qatar* | 9 mars | 2004 A | 8 avril | 2004 |
 | République centrafricaine | 20 février | 2008 A | 21 mars | 2008 |
 | République dominicaine | 30 avril | 2009 | 30 mai | 2009 |
 | République tchèque | 24 mars | 1993 S | 1<sup>er</sup> janvier | 1993 |
-| Roumanie<sup>*</sup> | 23 novembre | 1993 | 23 décembre | 1993 |
-| Royaume-Uni<sup>* **</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
-| [tab] Guernesey | 11 décembre | 1991 | 6 octobre | 1991 |
-| [tab] Île de Man | 11 décembre | 1991 | 6 octobre | 1991 |
-| [tab] Jersey | 11 décembre | 1991 | 6 octobre | 1991 |
+| Roumanie* | 23 novembre | 1993 | 23 décembre | 1993 |
+| Royaume-Uni* ** | 6 septembre | 1991 | 6 octobre | 1991 |
+| Guernesey | 11 décembre | 1991 | 6 octobre | 1991 |
+| Île de Man | 11 décembre | 1991 | 6 octobre | 1991 |
+| Jersey | 11 décembre | 1991 | 6 octobre | 1991 |
 | Russie | 25 mai | 1983 | 8 février | 1987 |
 | Rwanda | 28 juin | 2002 A | 28 juillet | 2002 |
 | Saint-Kitts-et-Nevis | 29 août | 2008 A | 28 septembre | 2008 |
-| Sainte-Lucie<sup>*</sup> | 14 septembre | 2012 A | 14 octobre | 2012 |
+| Sainte-Lucie* | 14 septembre | 2012 A | 14 octobre | 2012 |
 | Saint-Marin | 19 janvier | 2015 A | 18 février | 2015 |
 | Sénégal | 3 novembre | 2003 A | 3 décembre | 2003 |
 | Serbie | 5 février | 2002 S | 27 avril | 1992 |
 | Seychelles | 13 août | 2003 A | 12 septembre | 2003 |
-| Singapour<sup>*</sup> | 22 septembre | 2014 A | 22 octobre | 2014 |
+| Singapour* | 22 septembre | 2014 A | 22 octobre | 2014 |
 | Slovaquie | 10 février | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 7 juillet | 1992 S | 25 juin | 1991 |
 | Soudan | 18 mai | 2000 A | 17 juin | 2000 |
-| Suède<sup>**</sup> | 1<sup>er</sup> août | 1980 | 8 février | 1987 |
-| Suisse<sup>**</sup> | 9 janvier | 1987 | 8 février | 1987 |
-| Syrie<sup>*</sup> | 5 décembre | 2019 A | 4 janvier | 2020 |
+| Suède** | 1<sup>er</sup> août | 1980 | 8 février | 1987 |
+| Suisse** | 9 janvier | 1987 | 8 février | 1987 |
+| Syrie* | 5 décembre | 2019 A | 4 janvier | 2020 |
 | Tadjikistan | 11 juillet | 1996 A | 10 août | 1996 |
 | Tanzanie | 24 mai | 2006 A | 23 juin | 2006 |
 | Tchad | 16 septembre | 2019 A | 16 octobre | 2019 |
@@ -583,10 +583,10 @@ Champ d’application le 7 avril 2022
 | Trinité-et-Tobago | 25 avril | 2001 A | 25 mai | 2001 |
 | Tunisie | 8 avril | 1993 A | 8 mai | 1993 |
 | Turkménistan | 7 janvier | 2005 A | 6 février | 2005 |
-| Turquie<sup>*</sup> | 27 février | 1985 | 8 février | 1987 |
+| Turquie* | 27 février | 1985 | 8 février | 1987 |
 | Ukraine | 9 août | 1996 A | 8 septembre | 1996 |
 | Uruguay | 24 octobre | 2003 A | 23 novembre | 2003 |
-| Vietnam<sup>*</sup> | 4 octobre | 2012 A | 3 novembre | 2012 |
+| Vietnam* | 4 octobre | 2012 A | 3 novembre | 2012 |
 | Yémen | 31 mai | 2007 A | 30 juin | 2007 |
 | Zambie | 7 novembre | 2016 A | 7 décembre | 2016 |
 | Zimbabwe | 20 septembre | 2021 A | 20 octobre | 2021 |
@@ -594,19 +594,20 @@ Champ d’application le 7 avril 2022
 
 [^1]: Nouvelle teneur selon le ch. 1 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
 [^2]: L’Am. du 8 juil. 2005 (RS 0.732.031.1; RO 2016 1487) est inséré dans ce texte mais n’est applicable que pour les Etats l’ayant ratifié. Voir en conséquence son propre champ d’application.
-[^3]: RO 1987 504
-[^4]: RS 0.120
-[^5]: Nouvelle teneur du préamb. selon le ch. 2 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-[^6]: Introduite par ch. 3 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+[^3]: Erratum du 21 oct. 2025 (RO 2025 628).
+[^4]: RO 1987 504
+[^5]: RS 0.120
+[^6]: Nouvelle teneur du préamb. selon le ch. 2 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
 [^7]: Introduite par ch. 3 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-[^8]: Introduit par ch. 4 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-[^9]: Nouvelle teneur selon le ch. 5 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-[^10]: Introduit par ch. 6 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-[^11]: Nouvelle teneur selon le ch. 7 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-[^12]: Nouvelle teneur selon le ch. 8 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-[^13]: Nouvelle teneur selon le ch. 9 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-[^14]: Introduit par ch. 10 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+[^8]: Introduite par ch. 3 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+[^9]: Introduit par ch. 4 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+[^10]: Nouvelle teneur selon le ch. 5 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+[^11]: Introduit par ch. 6 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+[^12]: Nouvelle teneur selon le ch. 7 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+[^13]: Nouvelle teneur selon le ch. 8 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+[^14]: Nouvelle teneur selon le ch. 9 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
 [^15]: Introduit par ch. 10 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-[^16]: Introduit par ch. 11 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-[^17]: Nouvelle teneur selon le ch. 12 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
-[^18]: Nouvelle teneur selon le ch. 13 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+[^16]: Introduit par ch. 10 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+[^17]: Introduit par ch. 11 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+[^18]: Nouvelle teneur selon le ch. 12 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
+[^19]: Nouvelle teneur selon le ch. 13 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
