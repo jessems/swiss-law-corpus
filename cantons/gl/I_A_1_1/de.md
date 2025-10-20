@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 lang: "de"
-version: "2025-05-04"
-source: "https://www.lexfind.ch/tolv/254471/de"
+version: "2025-10-21"
+source: "https://www.lexfind.ch/tolv/256077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7326"
 format: "pdf"
 ---
 
 I A/1/1
 Verfassung des Kantons Glarus
-Vom 1. Mai 1988 (Stand 4. Mai 2025)
+Vom 1. Mai 1988 (Stand 21. Oktober 2025)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den
 Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
@@ -1187,8 +1187,8 @@ die 200 000 Franken im Jahr nicht übersteigen;
 c.
 der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge
 im Betrag von mehr als 600 000 Franken bis zu 5 Millionen Franken;
-d.
-Beschlüsse über die Aufnahme und Erneuerung langfristiger Anleihen.
+d. *
+…
 1
 
 Art. 91
@@ -1200,12 +1200,13 @@ a.
 die Prüfung und Genehmigung des Protokolls der Landsgemeinde;
 b.
 die Einberufung ausserordentlicher Landsgemeinden;
+c.
+die Oberaufsicht über den Regierungsrat, die kantonale Verwaltung und die Gerichte, insbesondere durch Prüfung und Genehmigung des Amtsberichts;
 1
 
 19
 
 I A/1/1
-c.
 d.
 e.
 f. *
@@ -1216,7 +1217,6 @@ i.
 k. *
 Art. 92
 
-die Oberaufsicht über den Regierungsrat, die kantonale Verwaltung und die Gerichte, insbesondere durch Prüfung und Genehmigung des Amtsberichts;
 Beschlüsse über grundlegende oder allgemeinverbindliche Pläne
 sowie über Richtlinien für die Planung kantonaler Bauten, Werke
 und Anstalten;
@@ -1230,7 +1230,7 @@ das Recht der Begnadigung in den durch Gesetz vorgesehenen
 Fällen;
 die Anordnung kantonaler Truppenaufgebote, wenn die öffentliche
 Ordnung im Kanton gestört ist oder Gefahr von aussen droht;
-die Abnahme der Rechnungen und Geschäftsberichte der Kantonalen Sachversicherung.
+…
 Mitwirkung im Bund
 
 Der Landrat kann für den Kanton im Bund mitwirken, indem er insbesondere:
@@ -1258,17 +1258,17 @@ Stellung und Aufgabe des Regierungsrates
 
 Der Regierungsrat ist die leitende und die oberste vollziehende Behörde
 des Kantons. Er besteht aus fünf vollamtlichen Mitgliedern.
+2
+Er plant das staatliche Handeln, ergreift Initiativen, pflegt die Beziehungen
+zum Bund und zu den anderen Kantonen, koordiniert die Verwaltungsarbeiten und vertritt den Kanton nach innen und nach aussen. Vorbehalten bleiben die Befugnisse der Landsgemeinde und des Landrates.
 1
 
 20
 
 I A/1/1
-Er plant das staatliche Handeln, ergreift Initiativen, pflegt die Beziehungen
-zum Bund und zu den anderen Kantonen, koordiniert die Verwaltungsarbeiten und vertritt den Kanton nach innen und nach aussen. Vorbehalten bleiben die Befugnisse der Landsgemeinde und des Landrates.
-3
 Er führt die kantonale Verwaltung, wirkt bei der kantonalen und eidgenössischen Rechtsetzung mit, ist beim Vollzug der Gesetze und in der Verwaltungsrechtspflege tätig, beaufsichtigt nach Gesetz die Gemeinden und die
 andern Träger öffentlicher Aufgaben und sorgt für die Verbindung der Behörden mit der Öffentlichkeit.
-2
+3
 
 Art. 95 *
 
@@ -1317,9 +1317,6 @@ oder landrätliche Verordnung dem Regierungsrat nachgeordneten Verwaltungseinhei
 Landrates und der Gerichtsbehörden.
 1
 
-21
-
-I A/1/1
 Art. 99
 
 Rechtssetzung
@@ -1327,23 +1324,27 @@ Rechtssetzung
 Der Regierungsrat ist zuständig für:
 a.
 den Entwurf von Erlassen und Beschlüssen zuhanden des Landrates und der Landsgemeinde und die Durchführung von Vernehmlassungen hiezu;
+1
+
+21
+
+I A/1/1
 b. *
+c.
+d.
+
+Art. 100
+
 den Erlass von Vollzugs- und Verwaltungsverordnungen sowie von
 Verordnungen aufgrund von Ermächtigungen der Landsgemeinde
 oder des Landrates;
-c.
 den Abschluss, die Änderung oder die Kündigung interkantonaler
 Vereinbarungen und anderer Verträge, soweit nicht der Landrat
 oder die Landsgemeinde zuständig ist;
-d.
 Verordnungen und Verfügungen in Notlagen und andern Fällen
 zeitlicher Dringlichkeiten, insbesondere zur raschen Einführung
 von Bundesrecht; diese Erlasse sind sobald als möglich dem
 Landrat oder der nächsten Landsgemeinde vorzulegen.
-1
-
-Art. 100
-
 Finanzbefugnisse
 
 Dem Regierungsrat stehen zu:
@@ -1382,21 +1383,19 @@ d. *
 e.
 die Beziehungen zu den Behörden des Bundes, anderer Kantone
 oder Staaten wahrzunehmen;
+f.
+zu Vorlagen der Bundesbehörden Stellung zu nehmen, soweit im
+Einzelfall die Kompetenz nicht dem Landrat übertragen ist;
+g.
+im Namen des Kantons Beschwerden und Klagen zu erheben;
+h.
+über Begnadigungsgesuche zu entscheiden, soweit nicht der
+Landrat zuständig ist.
 1
 
 22
 
 I A/1/1
-f.
-g.
-h.
-
-zu Vorlagen der Bundesbehörden Stellung zu nehmen, soweit im
-Einzelfall die Kompetenz nicht dem Landrat übertragen ist;
-im Namen des Kantons Beschwerden und Klagen zu erheben;
-über Begnadigungsgesuche zu entscheiden, soweit nicht der
-Landrat zuständig ist.
-
 5.2.2. Kantonale Verwaltung
 Art. 102
 
@@ -1439,14 +1438,14 @@ Gemeinden.
 Es bestimmt insbesondere die Wahlvoraussetzungen und Unvereinbarkeiten für die kantonalen Angestellten sowie für die Lehrpersonen.
 1
 
-23
-
-I A/1/1
 5.3 Rechtspflege *
 Art. 106–107 *
 
 …
 
+23
+
+I A/1/1
 5.3.1. Gerichte *
 Art. 107a * Richterliche Unabhängigkeit
 Die Gerichte sind unabhängig und nur an Recht und Gesetz gebunden.
@@ -1495,9 +1494,6 @@ Das Verwaltungsgericht übt die Aufsicht über die Geschäftsführung der
 verwaltungsunabhängigen Kommissionen aus. *
 1
 
-24
-
-I A/1/1
 Art. 112 * Organisation *
 Das Gesetz regelt die Organisation und die Zuständigkeiten der Gerichte
 sowie das Verfahren vor Gericht.
@@ -1505,6 +1501,9 @@ sowie das Verfahren vor Gericht.
 …*
 1
 
+24
+
+I A/1/1
 5.3.2. Strafverfolgungsbehörden *
 Art. 113 * …
 Art. 114 * Organisation *
@@ -1544,26 +1543,25 @@ Aus wichtigen Gründen kann der Regierungsrat Zweckverbände errichten
 und deren Gründungsvertrag und Organisationsstatut bestimmen oder
 Gemeinden verpflichten, einem Zweckverband beizutreten. Gegen den Entscheid des Regierungsrates können die betroffenen Gemeinden innert
 30 Tagen beim Landrat Beschwerde erheben.
-1
-
-25
-
-I A/1/1
+4
 Das Gesetz regelt die Organisation der Zweckverbände sowie die Rechte
 der Stimmberechtigten und der Behörden der angeschlossenen Gemeinden.
-4
+1
 
 Art. 117
+1
 
 Zusammenarbeit
 
 Der Kanton fördert die Zusammenarbeit der Gemeinden.
+25
+
+I A/1/1
 Die Gemeinden und die Zweckverbände arbeiten bei der Erfüllung aller
 Aufgaben, die im gemeinsamen Interesse liegen, mit andern Gemeinden
 oder Zweckverbänden zusammen.
 3
 …*
-1
 2
 
 Art. 118 * Bestandes- und Grenzänderungen
@@ -1603,9 +1601,6 @@ Gegen den Entscheid des Regierungsrates können die betroffenen
 Gemeinden innert 30 Tagen beim Verwaltungsgericht Beschwerde erheben.
 1
 
-26
-
-I A/1/1
 Art. 121
 
 Rechtsschutz
@@ -1618,6 +1613,9 @@ Beschwerdeentscheid nach Massgabe des Gesetzes an das Verwaltungsgericht weiterz
 In Wahl- und Abstimmungssachen ist jeder Stimmberechtigte unter Vorbehalt gesetzlicher Ausnahmen beschwerdeberechtigt.
 1
 
+26
+
+I A/1/1
 6.2. Arten von Gemeinden *
 Art. 122 *
 Die Gemeinde nimmt alle öffentlichen Aufgaben wahr, für die weder
@@ -1656,11 +1654,7 @@ a.
 die Stimmberechtigten;
 b.
 die Vorsteherschaft;
-1
-
-27
-
-I A/1/1
+c.
 die Geschäftsprüfungskommission der Gemeinde respektive ein
 Rechnungsprüfungsorgan einer Kirchgemeinde.
 2
@@ -1668,8 +1662,11 @@ In der Gemeinde bildet der Gemeinderat die Vorsteherschaft, in der Kirchgemeinde
 3
 Die Gemeinden können ein Gemeindeparlament einführen. Es umfasst mindestens 20 Mitglieder und konstituiert sich im Rahmen von Gesetz und
 Gemeindeordnung selbst. *
-c.
+1
 
+27
+
+I A/1/1
 Art. 129
 
 Antragsrecht
@@ -1714,12 +1711,9 @@ c. *
 die Wahl der übrigen Gemeindebehörden, Kommissionen und
 Angestellten, soweit diese nicht der Vorsteherschaft übertragen
 ist;
-1
-
-28
-
-I A/1/1
+d.
 den Erlass der Gemeindeordnung;
+e.
 den Erlass der übrigen Gemeindevorschriften, soweit dieser nicht
 in bestimmten Angelegenheiten der Vorsteherschaft übertragen
 ist;
@@ -1728,7 +1722,11 @@ die Festsetzung des Budgets;
 g. *
 die Genehmigung der Gemeinderechnungen und der zugehörigen
 Berichte der Geschäftsprüfungskommission respektive des Rechnungsprüfungsorgans;
-h.
+1
+
+28
+
+I A/1/1
 Ausgabenbeschlüsse und Beschlüsse über Erwerb, Veräusserung
 und Belastung von Grundstücken, soweit nach der Gemeindeordnung nicht die Vorsteherschaft zuständig ist;
 i.
@@ -1752,8 +1750,7 @@ den Erlass der Gemeindeordnung;
 d.
 Beschlüsse nach Absatz 1 Buchstabe h im Rahmen der Gemeindeordnung sowie die Beschlüsse nach Absatz 1 Buchstaben i, k
 und l.
-d.
-e.
+h.
 
 Art. 132 * Dringliche Beschlussfassung
 Ein in die Zuständigkeit der Stimmberechtigten fallender Beschluss der
@@ -1763,9 +1760,6 @@ bezeichnete Anzahl Stimmberechtigte innert Frist verlangt, dass der Beschluss al
 Urnenabstimmung gelangt.
 1
 
-29
-
-I A/1/1
 Art. 133 * Fakultatives Referendum
 Gemeinden mit Gemeindeversammlung können in der Gemeindeordnung
 vorsehen, dass die Vorsteherschaft zuständig ist für:
@@ -1779,11 +1773,15 @@ den Abschluss bestimmter Verträge nach Artikel 131 Absatz 1 Buchstabe l.
 2
 Diese Erlasse und Beschlüsse unterstehen dem fakultativen Referendum;
 das Gesetz regelt Fristen und Quoren.
-3
+1
+
+29
+
+I A/1/1
 Gemeinden mit Gemeindeparlament bezeichnen in der Gemeindeordnung
 die Erlasse und Beschlüsse des Gemeindeparlaments, die dem fakultativen
 Referendum unterliegen oder die vom Gemeindeparlament den Stimmberechtigten zur Abstimmung vorgelegt werden.
-1
+3
 
 6.4. Korporationen
 Art. 134
@@ -1814,11 +1812,7 @@ Art. 136
 Autonomie der Kirchen
 
 Das Verhältnis der öffentlich-rechtlich anerkannten Landeskirchen und ihrer Kirchgemeinden zum Staat wird durch die Gesetzgebung geregelt.
-1
-
-30
-
-I A/1/1
+2
 Die Kirchen ordnen ihre innern Angelegenheiten selbst. Das Stimm- und
 Wahlrecht in kirchlichen Angelegenheiten wird durch die Kirchenverfassung
 geregelt.
@@ -1831,8 +1825,11 @@ nach Gesetz und kirchlichen Vorschriften Beschwerde beim Verwaltungsgericht erho
 5
 Die Verpflichtungen des Staates und der Gemeinden, die auf historischen
 Rechtstiteln beruhen, bleiben gewahrt.
-2
+1
 
+30
+
+I A/1/1
 Art. 137
 
 Steuern und Beiträge
@@ -1875,11 +1872,7 @@ Totalrevision
 
 Wird ein Antrag auf Totalrevision der Kantonsverfassung gestellt, so muss
 die Landsgemeinde vor der Durchführung entscheiden, ob darauf eingetreten werden soll oder nicht.
-1
-
-31
-
-I A/1/1
+2
 Über den Entwurf der totalrevidierten Verfassung befindet die Landsgemeinde grundsätzlich nach dem für die Gesetzgebung vorgesehenen Verfahren. Abänderungsanträge gegenüber dem Entwurf des Landrates sind
 aber als formulierte Memorialsanträge zu einzelnen Artikeln zu stellen und zu
 behandeln. Abänderungsanträge an der Landsgemeinde sind nur zulässig,
@@ -1887,8 +1880,11 @@ soweit sie zu einem gestellten Memorialsantrag in unmittelbarem Zusammenhang ste
 3
 Wird der Entwurf abgelehnt, so hat die Landsgemeinde anschliessend zu
 entscheiden, ob die Revision fortzusetzen ist.
-2
+1
 
+31
+
+I A/1/1
 9. Schlussbestimmungen
 Art. 141
 1
@@ -1934,17 +1930,13 @@ Die bisherigen Bestimmungen über die Voraussetzungen und das Verfahren der Wahl
 Die Erneuerungswahl für die beiden Mitglieder des Ständerates erfolgt zusammen mit der Gesamterneuerungswahl des Regierungsrates im Jahre
 1990. Die Amtsdauer der beiden Ständeräte läuft bis zur konstituierenden
 Sitzung nach der Gesamterneuerung des Nationalrates im Jahre 1995.
-1
-
-32
-
-I A/1/1
+4
 Die bisherigen Bestimmungen über die Gerichtsorganisation, insbesondere
 über die Vermittlung, das Zivil- und das Augenscheingericht sowie über das
 Kriminal- und das Polizeigericht, gelten bis zur gesetzlichen Neuordnung.
 5
 Artikel 78 Absatz 4 gilt erstmals für den Ablauf der Amtsdauer 1986–1990.
-4
+1
 
 Art. 145
 
@@ -1953,13 +1945,17 @@ Gemeinderecht
 Die bisherigen Bestimmungen über die Befugnisse der Stimmberechtigten
 und der Vorsteherschaften sowie über die Finanzordnung der Gemeinden
 bleiben bis zur gesetzlichen Neuordnung in Kraft.
-2
+1
+
+32
+
+I A/1/1
 Durch Gesetz oder durch Vereinbarung zwischen den Gemeinden ist innerhalb von vier Jahren nach Inkrafttreten dieser Verfassung zu bestimmen,
 welche Gemeinden oder Zweckverbände die Aufgaben der Wahlgemeinden
 übernehmen und welche Behörden und Amtsstellen dafür vorgesehen sind.
 3
 …*
-1
+2
 
 Art. 146
 
@@ -1991,6 +1987,13 @@ Näfels und Mollis;
 Netstal, Riedern, Glarus und Ennenda;
 3.
 Mitlödi, Sool, Schwändi, Schwanden, Haslen2), Luchsingen, Betschwanden, Rüti, Braunwald, Linthal, Engi, Matt und Elm.
+2
+Vorbehalten bleiben weitere freiwillige Zusammenschlüsse.
+3
+Die Stimmberechtigten der zusammengeschlossenen Gemeinden bestimmen den Namen der neuen Gemeinde.
+4
+Soweit die einzelnen Gemeinden gemäss Absatz 1 sich nicht bis zum
+31. Dezember 2010 selber zusammenschliessen, erfolgt der Zusammenschluss ohne weitere Beschlussfassung auf den 1. Januar 2011.
 1
 
 2)
@@ -2003,17 +2006,10 @@ Nidfurn, Leuggelbach und Haslen.
 33
 
 I A/1/1
-Vorbehalten bleiben weitere freiwillige Zusammenschlüsse.
-Die Stimmberechtigten der zusammengeschlossenen Gemeinden bestimmen den Namen der neuen Gemeinde.
-4
-Soweit die einzelnen Gemeinden gemäss Absatz 1 sich nicht bis zum
-31. Dezember 2010 selber zusammenschliessen, erfolgt der Zusammenschluss ohne weitere Beschlussfassung auf den 1. Januar 2011.
-5
 Das Gemeindegesetz kann vorsehen, dass für eine Übergangsfrist von einer Amtsdauer Gemeinden, die gemäss Absatz 1 zusammengeschlossen
 werden, ein Anspruch auf mindestens einen Sitz in der Gemeindeexekutive
 zusteht. Der Anspruch kann für jede Gemeinde oder aber für eine Gemeindegruppe bestehen.
-2
-3
+5
 
 Art. 149 * Zusammenlegung der Schulgemeinden und der Ortsgemeinden
 Soweit die Schulgemeinden bis 31. Dezember 2010 noch nicht mit den entsprechenden Ortsgemeinden vereinigt sind, erfolgt dieser Zusammenschluss ohne weitere Beschlussfassung auf den 1. Januar 2011 zur Einheitsgemeinde im Rahmen von Artikel 148 Absatz 1.
@@ -2038,6 +2034,12 @@ Mit Inkrafttreten von Artikel 29 Absatz 1 in der Fassung vom 7. Mai 2006
 werden die Vormundschaftsbehörden3) der Gemeinden aufgehoben. Das Gesetz kann vorsehen, dass diese Vormundschaftsbehörden vor dem Inkrafttreten anhängig gemachte Fälle noch zu Ende führen. Es regelt Einzelheiten.
 1
 
+Art. 153 * Zuständigkeiten des Regierungsrates
+Fehlt es einer Einheitsgemeinde bei Inkrafttreten der Änderung vom 7. Mai
+2006 an den unerlässlichen Vorschriften, so trifft der Regierungsrat für die
+erforderliche Dauer die nötigen Anordnungen.
+1
+
 3)
 
 ab 2013 Kindes- und Erwachsenenschutzbehörde (KESB)
@@ -2045,11 +2047,6 @@ ab 2013 Kindes- und Erwachsenenschutzbehörde (KESB)
 34
 
 I A/1/1
-Art. 153 * Zuständigkeiten des Regierungsrates
-Fehlt es einer Einheitsgemeinde bei Inkrafttreten der Änderung vom 7. Mai
-2006 an den unerlässlichen Vorschriften, so trifft der Regierungsrat für die
-erforderliche Dauer die nötigen Anordnungen.
-2
 Der Regierungsrat als Aufsichtsbehörde nach Artikel 138 ff. Gemeindegesetz kann gestützt auf diese Verfassungsbestimmung alle Anordnungen treffen, welche in der Übergangsphase zwischen der Beschlussfassung durch
 die Landsgemeinde einerseits und der Errichtung von drei Einheitsgemeinden und der Übernahme der Aufgaben der bisherigen Fürsorgegemeinden
 und Vormundschaftsbehörden durch den Kanton bzw. der Auflösung der
@@ -2059,7 +2056,7 @@ und sparsam eingesetzt, sowie bestimmungsgemäss bzw. nicht derart verwendet wer
 3
 Diese Bestimmung tritt mit der Annahme durch die Landsgemeinde in
 Kraft.
-1
+2
 
 Art. 154 * Zuständigkeiten der neuen Vorsteherschaften
 Das Gesetz kann bestimmen, dass die vor Ende der Amtsdauer 2006/2010
@@ -3364,6 +3361,16 @@ SBE XI/3 211
 
 02.05.2010
 
+21.10.2025
+
+Art. 91 Abs. 1, k.
+
+aufgehoben
+
+SBE 2025 38
+
+02.05.2010
+
 02.05.2010
 
 Art. 116 Abs. 2
@@ -3722,16 +3729,6 @@ geändert
 
 SBE 2014 37
 
-04.05.2014
-
-01.09.2014
-
-Art. 131 Abs. 1, f.
-
-geändert
-
-SBE 2014 37
-
 39
 
 I A/1/1
@@ -3744,6 +3741,16 @@ Element
 Änderung
 
 SBE Fundstelle
+
+04.05.2014
+
+01.09.2014
+
+Art. 131 Abs. 1, f.
+
+geändert
+
+SBE 2014 37
 
 04.05.2014
 
@@ -4145,16 +4152,6 @@ Sachüberschrift geänd.
 
 SBE 2022 09
 
-05.09.2021
-
-01.07.2022
-
-Art. 114 Abs. 1
-
-geändert
-
-SBE 2022 09
-
 40
 
 I A/1/1
@@ -4167,6 +4164,16 @@ Element
 Änderung
 
 SBE Fundstelle
+
+05.09.2021
+
+01.07.2022
+
+Art. 114 Abs. 1
+
+geändert
+
+SBE 2022 09
 
 05.09.2021
 
@@ -4287,6 +4294,16 @@ Art. 63 Abs. 5
 geändert
 
 SBE 2025 20
+
+21.10.2025
+
+21.10.2025
+
+Art. 90 Abs. 1, d.
+
+aufgehoben
+
+SBE 2025 37
 
 41
 
@@ -5309,6 +5326,16 @@ geändert
 
 SBE VIII/4 201
 
+Art. 90 Abs. 1, d.
+
+21.10.2025
+
+21.10.2025
+
+aufgehoben
+
+SBE 2025 37
+
 Art. 91 Abs. 1, f.
 
 05.05.2002
@@ -5328,6 +5355,16 @@ Art. 91 Abs. 1, k.
 geändert
 
 SBE XI/3 201
+
+Art. 91 Abs. 1, k.
+
+02.05.2010
+
+21.10.2025
+
+aufgehoben
+
+SBE 2025 38
 
 Art. 92 Abs. 1, c.
 
@@ -5499,6 +5536,19 @@ aufgehoben
 
 SBE XI/6 408
 
+44
+
+I A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Titel 5.3.1.
 
 02.05.2010
@@ -5518,19 +5568,6 @@ Art. 107a
 eingefügt
 
 SBE 2022 09
-
-44
-
-I A/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 108 Abs. 1
 
@@ -5922,6 +5959,19 @@ geändert
 
 SBE XI/5 323
 
+45
+
+I A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 117 Abs. 3
 
 07.05.2006
@@ -5941,19 +5991,6 @@ Art. 117 Abs. 3
 geändert
 
 SBE X/5 293
-
-45
-
-I A/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 118
 
@@ -6345,6 +6382,19 @@ totalrevidiert
 
 SBE X/7 494
 
+46
+
+I A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 133 Abs. 1, c.
 
 03.05.1992
@@ -6364,19 +6414,6 @@ Art. 134 Abs. 1
 geändert
 
 SBE IX/2 109
-
-46
-
-I A/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 145 Abs. 3
 
