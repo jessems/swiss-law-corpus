@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Übereinkommen vom 3. März 1980 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen)"
 lang: "de"
-version: "2022-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20220407/de/xml/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20220407-de-xml-2.xml"
+version: "2025-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20251021/de/xml/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20251021-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1987** 505; BBl **1985** II 361
 
 Übersetzung
 
-Übereinkommen <br>über den physischen Schutz von Kernmaterial<br>und Kernanlagen**<sup>[^1]</sup>** **<sup>[^2]</sup>**
+Übereinkommen <br>über den physischen Schutz von Kernmaterial<br>und Kernanlagen<sup>[^1]</sup> <sup>[^2]</sup>
 
-Abgeschlossen in Wien am 3. März 1980 <br>Von der Bundesversammlung genehmigt am 30. September 1986[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987 <br>In Kraft getreten für die Schweiz am 8. Februar 1987
+Abgeschlossen in Wien am 26. Oktober 1979[^3] <br>Von der Bundesversammlung genehmigt am 30. September 1986[^4] <br>Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987 <br>In Kraft getreten für die Schweiz am 8. Februar 1987
 
-(Stand am 7. April 2022)
+(Stand am 21. Oktober 2025)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -29,13 +29,13 @@ in Anerkennung des Rechts aller Staaten auf Entwicklung und Anwendung der Kernen
 
 eingedenk dessen, dass der physische Schutz für den Schutz der öffentlichen Gesundheit und Sicherheit, den Umweltschutz und die nationale und internationale Sicherheit von entscheidender Bedeutung ist,
 
-eingedenk der Ziele und Grundsätze der Charta[^4] der Vereinten Nationen betreffend die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die Förderung guter Nachbarschaft, freundschaftlicher Beziehungen und der Zusammenarbeit zwischen den Staaten,
+eingedenk der Ziele und Grundsätze der Charta[^5] der Vereinten Nationen betreffend die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die Förderung guter Nachbarschaft, freundschaftlicher Beziehungen und der Zusammenarbeit zwischen den Staaten,
 
 in der Erwägung, dass nach Artikel 2 Absatz 4 der Charta der Vereinten Nationen «alle Mitglieder in ihren internationalen Beziehungen jede gegen die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates gerichtete oder sonst mit den Zielen der Vereinten Nationen unvereinbare Androhung oder Anwendung von Gewalt» unterlassen,
 
 unter Hinweis auf die Erklärung über Massnahmen zur Beseitigung des internationalen Terrorismus in der Anlage zu der Resolution der Generalversammlung 49/60 vom 9. Dezember 1994,
 
-in dem Wunsch, die möglichen Gefahren des unerlaubten Handels[^5] mit Kernmaterial, der rechtswidrigen Aneignung und Verwendung solchen Materials und von Sabotageakten gegen Kernmaterial und Kernanlagen abzuwenden, und in Anbetracht dessen, dass der physische Schutz gegen solche Handlungen ein immer grösseres nationales und internationales Anliegen ist,
+in dem Wunsch, die möglichen Gefahren des unerlaubten Handels[^6] mit Kernmaterial, der rechtswidrigen Aneignung und Verwendung solchen Materials und von Sabotageakten gegen Kernmaterial und Kernanlagen abzuwenden, und in Anbetracht dessen, dass der physische Schutz gegen solche Handlungen ein immer grösseres nationales und internationales Anliegen ist,
 
 tief besorgt über die weltweite Eskalation aller Arten und Erscheinungsformen terroristischer Handlungen und über die Bedrohungen, die vom internationalen Terrorismus und von der organisierten Kriminalität ausgehen,
 
@@ -47,13 +47,13 @@ in dem Wunsch, durch dieses Übereinkommen einen Beitrag zur weltweiten Stärkun
 
 in dem Wunsch, die weitere internationale Zusammenarbeit zur Festlegung wirksamer Massnahmen für den physischen Schutz von Kernmaterial und Kernanlagen im Einklang mit dem innerstaatlichen Recht eines jeden Vertragsstaats und mit diesem Übereinkommen zu verstärken,
 
-überzeugt, dass dieses Übereinkommen die sichere Nutzung, Lagerung und Beförderung von Kernmaterial und den sicheren Betrieb von Kernanlagen ergänzen sollte[^6],
+überzeugt, dass dieses Übereinkommen die sichere Nutzung, Lagerung und Beförderung von Kernmaterial und den sicheren Betrieb von Kernanlagen ergänzen sollte[^7],
 
 in Anerkennung dessen, dass es auf internationaler Ebene ausgearbeitete Empfehlungen für den physischen Schutz gibt, die von Zeit zu Zeit auf den neuesten Stand gebracht werden und richtungweisend darin sein können, wie mit gegenwärtigen Möglichkeiten ein wirksamer physischer Schutz erreicht werden kann,
 
 ebenfalls in Anerkennung dessen, dass der wirksame physische Schutz von militärischen Zwecken dienendem Kernmaterial und Kernanlagen in der Verantwortung des Staates liegt, der solches Kernmaterial und solche Kernanlagen besitzt und davon ausgehend, dass solches Material und solche Anlagen einem strikten physischen Schutz untersteht und weiterhin unterstehen wird,
 
-sind wie folgt übereingekommen:*[^7]*
+sind wie folgt übereingekommen:[^8]
 
 ###### Art. 1
 
@@ -62,14 +62,14 @@ Im Sinne dieses Übereinkommens bedeutet:
 - a) «Kernmaterial» Plutonium mit Ausnahme von Plutonium mit einer mehr als 80%igen Konzentration des Isotops Plutonium 238; Uran 233; mit den Isotopen 235 oder 233 angereichertes Uran; Uran, das die in der Natur vorkommende Isotopen‑Mischung enthält, sofern es sich nicht um Erz oder Erzrückstände handelt; jedes Material, das einen oder mehrere der genannten Stoffe enthält;
 - b) «mit den Isotopen 235 oder 233 angereichertes Uran» Uran, das die Isotope 235 oder 233 oder beide in einer solchen Menge enthält, dass das Verhältnis der Summe dieser Isotope zum Isotop 238 höher liegt als das in der Natur vorkommende Verhältnis des Isotops 235 zum Isotop 238;
 - c) «Internationaler Nukleartransport» die Beförderung einer Sendung von Kernmaterial mit jeder Art von Transportmittel, die über das Hoheitsgebiet des Staates hinausgehen soll, aus dem die Sendung stammt, vom Verlassen einer Anlage des Absenders in dem betreffenden Staat bis zur Ankunft in einer Anlage des Empfängers im Staat der endgültigen Bestimmung;
-- d)[^8] «Kernanlage» eine Anlage (einschliesslich dazugehöriger Gebäude und Ausrüstung), in der die Herstellung, Verarbeitung, Verwendung, Handhabung, Lagerung oder die endgültige Entsorgung von Kernmaterial stattfindet, wenn eine Beschädigung der Anlage oder Einwirkungen auf die Anlage zu einer erheblichen Strahlenbelastung oder zur Freisetzung erheblicher Mengen radioaktiver Stoffe führen könnten;
-- e)[^9] «Sabotageakt» jede gegen eine Kernanlage oder gegen Kernmaterial, das genutzt, gelagert oder befördert wird, gerichtete vorsätzliche Handlung, welche die Gesundheit und Sicherheit des Personals oder der Öffentlichkeit oder welche die Umwelt durch Strahlenbelastung oder Freisetzung radioaktiver Stoffe unmittelbar oder mittelbar gefährden könnte.
+- d)[^9] «Kernanlage» eine Anlage (einschliesslich dazugehöriger Gebäude und Ausrüstung), in der die Herstellung, Verarbeitung, Verwendung, Handhabung, Lagerung oder die endgültige Entsorgung von Kernmaterial stattfindet, wenn eine Beschädigung der Anlage oder Einwirkungen auf die Anlage zu einer erheblichen Strahlenbelastung oder zur Freisetzung erheblicher Mengen radioaktiver Stoffe führen könnten;
+- e)[^10] «Sabotageakt» jede gegen eine Kernanlage oder gegen Kernmaterial, das genutzt, gelagert oder befördert wird, gerichtete vorsätzliche Handlung, welche die Gesundheit und Sicherheit des Personals oder der Öffentlichkeit oder welche die Umwelt durch Strahlenbelastung oder Freisetzung radioaktiver Stoffe unmittelbar oder mittelbar gefährden könnte.
 
-###### Art. 1 A[^10]
+###### Art. 1 A[^11]
 
 Die Ziele dieses Übereinkommens sind die Erreichung und Aufrechterhaltung eines weltweiten wirksamen physischen Schutzes von für friedliche Zwecke genutztem Kernmaterial und für friedliche Zwecke genutzten Kernanlagen, die weltweite Verhütung und Bekämpfung von Straftaten im Zusammenhang mit solchem Material und solchen Anlagen sowie die Erleichterung der Zusammenarbeit zwischen den Vertragsstaaten für diese Zwecke.
 
-###### Art. 2[^11]
+###### Art. 2[^12]
 
 <sup>1.</sup> Dieses Übereinkommen findet auf für friedliche Zwecke genutztes Kernmaterial während der Nutzung, Lagerung und Beförderung sowie auf für friedliche Zwecke genutzte Kernanlagen Anwendung, jedoch unter der Voraussetzung, dass die Artikel 3 und 4 sowie Artikel 5 Absatz 4 des Übereinkommens auf solches Kernmaterial nur während des internationalen Nukleartransports Anwendung finden.
 
@@ -84,7 +84,7 @@ Die Ziele dieses Übereinkommens sind die Erreichung und Aufrechterhaltung eines
 
 <sup>5.</sup> Dieses Übereinkommen findet keine Anwendung auf für militärische Zwecke genutztes oder vorbehaltenes Kernmaterial oder eine dieses Material enthaltende Kernanlage.
 
-###### Art. 2 A[^12]
+###### Art. 2 A[^13]
 
 <sup>1.</sup>
 
@@ -99,7 +99,7 @@ Jeder Vertragsstaat wird ein geeignetes System des physischen Schutzes von Kernm
 
 Bei der Durchführung des Absatzes 1 wird jeder Vertragsstaat:
 
-- a) einen Rahmen für Gesetzgebung und Vollzug[^13] zur Regelung des physischen Schutzes schaffen und aufrechterhalten;
+- a) einen Rahmen für Gesetzgebung und Vollzug[^14] zur Regelung des physischen Schutzes schaffen und aufrechterhalten;
 - b) eine zuständige Behörde oder zuständige Behörden einrichten oder bestimmen, die für die Durchführung des Rahmens für Gesetzgebung und Vollzug verantwortlich ist beziehungsweise sind; und
 - c) sonstige geeignete Massnahmen treffen, die für den physischen Schutz von Kernmaterial und Kernanlagen erforderlich sind.
 
@@ -115,13 +115,13 @@ Die Verantwortung eines Staates für die Gewährleistung eines ausreichenden Sch
 
 *Grundsatz C:* Rahmen für Gesetzgebung und Vollzug
 
-Der Staat ist verantwortlich für die Schaffung und Aufrechterhaltung eines Rahmens für Gesetzgebung und Vollzug zur Regelung des physischen Schutzes. Dieser Rahmen soll die Schaffung anzuwendender Vorschriften für den physischen Schutz vorsehen und ein System zur Bewertung und Bewilligung[^14] oder sonstige Verfahren zur Erteilung von Ermächtigungen enthalten. Dieser Rahmen soll ein System zur Überprüfung von Kernanlagen und des Nukleartransports enthalten, um feststellen zu können, ob anzuwendende Vorschriften und die Bestimmungen der Bewilligung oder des sonstigen Ermächtigungsdokuments eingehalten werden und um Massnahmen zur Durchsetzung der anzuwendenden Vorschriften und Bestimmungen, einschliesslich wirksamer Sanktionen, festzulegen.
+Der Staat ist verantwortlich für die Schaffung und Aufrechterhaltung eines Rahmens für Gesetzgebung und Vollzug zur Regelung des physischen Schutzes. Dieser Rahmen soll die Schaffung anzuwendender Vorschriften für den physischen Schutz vorsehen und ein System zur Bewertung und Bewilligung[^15] oder sonstige Verfahren zur Erteilung von Ermächtigungen enthalten. Dieser Rahmen soll ein System zur Überprüfung von Kernanlagen und des Nukleartransports enthalten, um feststellen zu können, ob anzuwendende Vorschriften und die Bestimmungen der Bewilligung oder des sonstigen Ermächtigungsdokuments eingehalten werden und um Massnahmen zur Durchsetzung der anzuwendenden Vorschriften und Bestimmungen, einschliesslich wirksamer Sanktionen, festzulegen.
 
 *Grundsatz D:* Zuständige Behörde
 
 Der Staat soll eine zuständige Behörde errichten oder bestimmen, die für die Durchführung des Rahmens für Gesetzgebung und Vollzug verantwortlich ist und mit entsprechenden Befugnissen, Zuständigkeiten, Finanzmitteln und Personal ausgestattet ist, um die ihr übertragenen Aufgaben zu erfüllen. Der Staat soll Massnahmen treffen, um die tatsächliche Unabhängigkeit zwischen den Aufgaben der zuständigen Behörde des Staates und den Aufgaben anderer Stellen, die für die Förderung oder Nutzung von Kernenergie verantwortlich sind, zu gewährleisten.
 
-*Grundsatz E:* Verantwortung des Bewilligungsinhabers[^15]
+*Grundsatz E:* Verantwortung des Bewilligungsinhabers[^16]
 
 Die Verantwortlichkeiten für die Durchführung der verschiedenen Elemente des physischen Schutzes innerhalb eines Staates sollen klar festgelegt werden. Der Staat soll sicherstellen, dass die Verantwortung für die Durchführung des physischen Schutzes von Kernmaterial oder Kernanlagen in erster Linie bei den jeweiligen Bewilligungsinhabern oder Inhabern anderer Ermächtigungsdokumente (zum Beispiel Betreibern oder Versendern) liegt.
 
@@ -176,7 +176,7 @@ Jeder Vertragsstaat unternimmt im Rahmen seines innerstaatlichen Rechts und im E
 
 <sup>7.</sup> Dieser Artikel ist nicht so auszulegen, als berühre er in irgendeiner Weise die territoriale Souveränität und Hoheitsgewalt eines Staates einschliesslich derjenigen über seinen Luftraum und seine Hoheitsgewässer.
 
-###### Art. 5[^16]
+###### Art. 5[^17]
 
 <sup>1.</sup> Die Vertragsstaaten bestimmen ihre Verbindungsstelle für in den Geltungsbereich dieses Übereinkommens fallende Angelegenheiten und geben sie einander unmittelbar oder über die Internationale Atomenergie-Organisation bekannt.
 
@@ -206,7 +206,7 @@ Bei Sabotageakten gegen Kernmaterial oder gegen eine Kernanlage oder im Fall der
 
 <sup>5.</sup> Ein Vertragsstaat kann, soweit erforderlich, andere Vertragsstaaten unmittelbar oder über die Internationale Atomenergie-Organisation oder andere einschlägige internationale Organisationen konsultieren und mit ihnen zusammenarbeiten, um von ihnen Anleitungen für die Ausgestaltung, Aufrechterhaltung und Verbesserung seines nationalen Systems des physischen Schutzes von Kernmaterial bei der innerstaatlichen Nutzung, Lagerung und Beförderung und von Kernanlagen zu erhalten.
 
-###### Art. 6[^17]
+###### Art. 6[^18]
 
 <sup>1.</sup> Die Vertragsstaaten treffen im Einklang mit ihrem innerstaatlichen Recht geeignete Massnahmen, um die Vertraulichkeit aller Informationen zu wahren, die sie aufgrund dieses Übereinkommens vertraulich von einem anderen Vertragsstaat oder durch die Teilnahme an einer zur Durchführung dieses Übereinkommens vollzogenen Massnahme erhalten. Stellen Vertragsstaaten internationalen Organisationen oder Staaten, die nicht Vertragspartei dieses Übereinkommens sind, Informationen vertraulich zur Verfügung, so werden Massnahmen unternommen, damit die Vertraulichkeit solcher Informationen gewahrt wird. Ein Vertragsstaat, der von einem anderen Vertragsstaat vertraulich Informationen erhalten hat, darf diese Informationen Dritten nur mit Zustimmung des anderen Vertragsstaats zur Verfügung stellen.
 
@@ -236,7 +236,7 @@ Die vorsätzliche Begehung:
   - i) zu dem Zweck vorgenommen werden, die kriminelle Tätigkeit oder das kriminelle Ziel der Gruppe zu fördern, sofern diese Tätigkeit oder dieses Ziel die Begehung einer unter den Buchstaben a bis g beschriebenen Straftat beinhaltet; oder
   - ii) in Kenntnis des Vorsatzes der Gruppe, eine unter den Buchstaben a–g beschriebene Straftat zu begehen, vorgenommen werden;
 
-wird von jedem Vertragsstaat nach innerstaatlichem Recht mit Strafe bedroht.[^18]
+wird von jedem Vertragsstaat nach innerstaatlichem Recht mit Strafe bedroht.[^19]
 
 <sup>2.</sup> Jeder Vertragsstaat bedroht die in diesem Artikel beschriebenen Straftaten mit angemessenen Strafen, welche die Schwere der Tat berücksichtigen.
 
@@ -275,11 +275,11 @@ Der Vertragsstaat, in dessen Hoheitsgebiet sich der Verdächtige befindet, hat, 
 
 <sup>4.</sup> Diese Straftaten werden für die Zwecke der Auslieferung zwischen Vertragsstaaten so behandelt, als seien sie nicht nur an dem Ort, an dem sie sich ereignet haben, sondern auch in den Hoheitsgebieten der Vertragsstaaten begangen worden, die verpflichtet sind, ihre Gerichtsbarkeit nach Artikel 8 Absatz 1 zu begründen.
 
-###### Art. 11 A[^19]
+###### Art. 11 A[^20]
 
 Für die Zwecke der Auslieferung oder der Rechtshilfe wird keine der in Artikel 7 genannten Straftaten als politische Straftat, als eine mit einer politischen Straftat zusammenhängende oder als eine auf politischen Beweggründen beruhende Straftat angesehen. Folglich darf ein Ersuchen um Auslieferung oder Rechtshilfe, das auf einer solchen Straftat beruht, nicht allein mit der Begründung abgelehnt werden, dass es sich um eine politische Straftat, um eine mit einer politischen Straftat zusammenhängende oder um eine auf politischen Beweggründen beruhende Straftat handle.
 
-###### Art. 11 B[^20]
+###### Art. 11 B[^21]
 
 Dieses Übereinkommen ist nicht so auszulegen, als enthalte es eine Verpflichtung zur Auslieferung oder Rechtshilfe, wenn der ersuchte Vertragsstaat ernstliche Gründe für die Annahme hat, dass das Auslieferungsersuchen wegen in Artikel 7 genannter Straftaten oder das Ersuchen um Rechtshilfe in Bezug auf solche Straftaten gestellt worden ist, um eine Person wegen ihrer Rasse, ihrer Religion, ihrer Staatsangehörigkeit, ihrer ethnischen Herkunft oder ihrer politischen Anschauungen zu verfolgen oder zu bestrafen, oder dass die Lage dieser Person aus einem dieser Gründe erschwert werden könnte, wenn dem Ersuchen stattgegeben würde.
 
@@ -293,7 +293,7 @@ Jedem, gegen den ein Verfahren wegen einer der in Artikel 7 genannten Straftaten
 
 <sup>2.</sup> Absatz 1 lässt Verpflichtungen aufgrund eines anderen zwei‑ oder mehrseitigen Vertrags unberührt, der ganz oder teilweise die Rechtshilfe in Strafsachen regelt oder regeln wird.
 
-###### Art. 13 A[^21]
+###### Art. 13 A[^22]
 
 Dieses Übereinkommen lässt die Weitergabe von Kerntechnologie für friedliche Zwecke, die zur Stärkung des physischen Schutzes von Kernmaterial und Kernanlagen erfolgt, unberührt.
 
@@ -303,15 +303,15 @@ Dieses Übereinkommen lässt die Weitergabe von Kerntechnologie für friedliche 
 
 <sup>2.</sup> Der Vertragsstaat, in dem ein Verdächtiger strafrechtlich verfolgt wird, teilt nach Möglichkeit den Ausgang des Verfahrens zunächst den unmittelbar betroffenen Staaten mit. Der Vertragsstaat teilt den Ausgang des Verfahrens auch dem Depositar mit, und dieser unterrichtet alle Staaten.
 
-<sup>3.</sup> Bezieht sich eine Straftat auf Kernmaterial während der innerstaatlichen Nutzung, Lagerung oder Beförderung und bleiben sowohl der Verdächtige als auch das Kernmaterial im Hoheitsgebiet des Vertragsstaats, in dem die Straftat begangen wurde, oder bezieht sich eine Straftat auf eine Kernanlage und der Verdächtige bleibt im Hoheitsgebiet des Vertragsstaats, in dem die Straftat begangen wurde, so ist dieses Übereinkommen nicht so auszulegen, als sei dieser Vertragsstaat genötigt, Informationen über das sich aus einer solchen Straftat ergebende Strafverfahren zur Verfügung zu stellen.[^22]
+<sup>3.</sup> Bezieht sich eine Straftat auf Kernmaterial während der innerstaatlichen Nutzung, Lagerung oder Beförderung und bleiben sowohl der Verdächtige als auch das Kernmaterial im Hoheitsgebiet des Vertragsstaats, in dem die Straftat begangen wurde, oder bezieht sich eine Straftat auf eine Kernanlage und der Verdächtige bleibt im Hoheitsgebiet des Vertragsstaats, in dem die Straftat begangen wurde, so ist dieses Übereinkommen nicht so auszulegen, als sei dieser Vertragsstaat genötigt, Informationen über das sich aus einer solchen Straftat ergebende Strafverfahren zur Verfügung zu stellen.[^23]
 
 ###### Art. 15
 
 Die Anhänge sind Bestandteil dieses Übereinkommens.
 
-###### Art. 16[^23]
+###### Art. 16[^24]
 
-<sup>1.</sup> Der Depositar[^24] beruft fünf Jahre nach Inkrafttreten der am 8. Juli 2005 angenommenen Änderung eine Konferenz der Vertragsstaaten zur Überprüfung der Durchführung des Übereinkommens und seiner Zweckdienlichkeit im Hinblick auf die Präambel, den gesamten operativen Teil und die Anhänge im Licht der dann herrschenden Umstände ein.
+<sup>1.</sup> Der Depositar[^25] beruft fünf Jahre nach Inkrafttreten der am 8. Juli 2005 angenommenen Änderung eine Konferenz der Vertragsstaaten zur Überprüfung der Durchführung des Übereinkommens und seiner Zweckdienlichkeit im Hinblick auf die Präambel, den gesamten operativen Teil und die Anhänge im Licht der dann herrschenden Umstände ein.
 
 <sup>2.</sup> In der Folge kann die Mehrheit der Vertragsstaaten in Zeitabständen von mindestens fünf Jahren die Einberufung weiterer Konferenzen zu demselben Zweck durch Vorlage eines entsprechenden Vorschlags beim Depositar erwirken.
 
@@ -401,17 +401,17 @@ Anhang II
 | Material | Form | Kategorie |  |  |
 |---|---|---|---|---|
 | 1. Plutonium<sup>a)</sup> | [tab]Unbestrahlt<sup>b)</sup> | 2 kg und<br>mehr | Weniger als 2 kg jedoch mehr als <br>500 g | 500 g und weniger, jedoch mehr als 15 g |
-| 2. Uran 235 | [tab]Unbestrahlt<sup>b)</sup> | [tab] | [tab] | [tab] |
+| 2. Uran 235 | [tab]Unbestrahlt<sup>b)</sup> |  |  |  |
 |  | – Uran angereichert <br>auf 20 % <sup>235</sup> U und mehr | 5 kg und mehr | Weniger als 5 kg jedoch mehr als <br>1 kg | 1 kg und weni-ger, jedoch mehr als 15 g |
 |  | – Uran angereichert <br>auf 10 % <sup>235</sup> U und mehr, jedoch weniger als 20 % | – | 10 kg und mehr | weniger als <br>10 kg, jedoch mehr als 1 kg |
 |  | – Uran angereichert auf mehr als den natürlichen Gehalt, jedoch weniger als 10 % <sup>235</sup> U | – | – | 10 kg und mehr |
 | 3. Uran 233 | [tab]Unbestrahlt<sup>b)</sup> | 2 kg und mehr | weniger als 2 kg jedoch mehr als <br>500 g | 500 g und weniger, jedoch mehr als 15 g |
-| 4. Bestrahlter Brennstoff | [tab] |  | Abgereichertes Uran oder Natururan, Thorium oder schwach angereicherter Brennstoff (weniger als 10 % spaltbarer Anteil) <br><sup>d) e)</sup> |  |
-| <sup>a)</sup>Plutonium mit Ausnahme von Plutonium mit einer mehr als 80-prozentigen Konzentration des Isotops Plutonium 238. |  |  |  |  |
-| <sup>b)</sup>Material, das nicht in einem Reaktor bestrahlt wurde, oder in einem Reaktor bestrahltes Material, dessen Strahlung unabgeschirmt in einem Meter Abstand 1 Gray/Stunde (100 rad/h) oder weniger beträgt. |  |  |  |  |
-| <sup>c)</sup>Mengen, die nicht in die Kategorie III fallen, und Natururan sollen entsprechend den Grundsätzen einer umsichtigen Betriebsführung geschützt werden. |  |  |  |  |
-| <sup>d)</sup>Ungeachtet dieser Empfehlung zum Umfang des Schutzes steht es den Staaten frei, unter Berücksichtigung der jeweiligen Umstände eine andere Kategorie des physischen Schutzes anzuwenden. |  |  |  |  |
-| <sup>e)</sup>Sonstiger Brennstoff, der aufgrund seines ursprünglichen Gehalts an spaltbarem Material unbestrahlt in Kategorie I oder II eingestuft wurde, kann um eine Kategorie heruntergestuft werden, wenn die Strahlung des Brennstoffs unabgeschirmt in einem Meter Abstand mehr als 1 Gray/Stunde (100 rad/h) beträgt. |  |  |  |  |
+| 4. Bestrahlter Brennstoff |  |  | Abgereichertes Uran oder Natururan, Thorium oder schwach angereicherter Brennstoff (weniger als 10 % spaltbarer Anteil) <br><sup>d) e)</sup> |  |
+| <sup>a)</sup> Plutonium mit Ausnahme von Plutonium mit einer mehr als 80-prozentigen Konzentration des Isotops Plutonium 238. |  |  |  |  |
+| <sup>b)</sup> Material, das nicht in einem Reaktor bestrahlt wurde, oder in einem Reaktor bestrahltes Material, dessen Strahlung unabgeschirmt in einem Meter Abstand 1 Gray/Stunde (100 rad/h) oder weniger beträgt. |  |  |  |  |
+| <sup>c)</sup> Mengen, die nicht in die Kategorie III fallen, und Natururan sollen entsprechend den Grundsätzen einer umsichtigen Betriebsführung geschützt werden. |  |  |  |  |
+| <sup>d)</sup> Ungeachtet dieser Empfehlung zum Umfang des Schutzes steht es den Staaten frei, unter Berücksichtigung der jeweiligen Umstände eine andere Kategorie des physischen Schutzes anzuwenden. |  |  |  |  |
+| <sup>e)</sup> Sonstiger Brennstoff, der aufgrund seines ursprünglichen Gehalts an spaltbarem Material unbestrahlt in Kategorie I oder II eingestuft wurde, kann um eine Kategorie heruntergestuft werden, wenn die Strahlung des Brennstoffs unabgeschirmt in einem Meter Abstand mehr als 1 Gray/Stunde (100 rad/h) beträgt. |  |  |  |  |
 
 Geltungsbereich am 7. April 2022
 
@@ -453,7 +453,6 @@ Geltungsbereich am 7. April 2022
 | El Salvador* | 15. Dezember | 2006 B | 14. Januar | 2007 |
 | Eritrea* | 13. März | 2020 B | 12. April | 2020 |
 | Estland | 9. Mai | 1994 B | 8. Juni | 1994 |
-| [tab] |  |  |  |  |
 | [tab]Europäische Atomgemeinschaft (EURATOM)* ** | 6. September | 1991 | 6. Oktober | 1991 |
 | Eswatini | 17. April | 2003 B | 17. Mai | 2003 |
 | Fidschi | 23. Mai | 2008 B | 22. Juni | 2008 |
@@ -590,25 +589,26 @@ Geltungsbereich am 7. April 2022
 
 [^1]: Fassung gemäss Ziff. 1 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
 [^2]: Die Änd. vom 8. Juli 2005 (SR 0.732.031.1; AS 2016 1487) ist im vorliegenden Text eingebaut, gilt aber nur im Verhältnis zu jenen Staaten, die ihr beigetreten sind. Siehe deshalb ihren eigenen Geltungsbereich.
-[^3]: AS 1987 504
-[^4]: SR 0.120, A: «Satzung».
-[^5]: A: «rechtswidrigen Handels».
-[^6]: A, D: «soll».
-[^7]: Fassung gemäss Ziff. 2 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
-[^8]: Eingefügt durch Ziff. 3 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
+[^3]: Berichtigung vom 21. Okt. 2025 (AS 2025 628).
+[^4]: AS 1987 504
+[^5]: SR 0.120, A: «Satzung».
+[^6]: A: «rechtswidrigen Handels».
+[^7]: A, D: «soll».
+[^8]: Fassung gemäss Ziff. 2 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
 [^9]: Eingefügt durch Ziff. 3 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
-[^10]: Eingefügt durch Ziff. 4 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
-[^11]: Fassung gemäss Ziff. 5 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
-[^12]: Eingefügt durch Ziff. 6 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
-[^13]: A: «Vollziehung».
-[^14]: D: «Genehmigung».
-[^15]: D: «Genehmigungsinhabers».
-[^16]: Fassung gemäss Ziff. 7 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
-[^17]: Fassung gemäss Ziff. 8 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
-[^18]: Fassung gemäss Ziff. 9 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
-[^19]: Eingefügt durch Ziff. 10 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
+[^10]: Eingefügt durch Ziff. 3 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
+[^11]: Eingefügt durch Ziff. 4 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
+[^12]: Fassung gemäss Ziff. 5 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
+[^13]: Eingefügt durch Ziff. 6 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
+[^14]: A: «Vollziehung».
+[^15]: D: «Genehmigung».
+[^16]: D: «Genehmigungsinhabers».
+[^17]: Fassung gemäss Ziff. 7 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
+[^18]: Fassung gemäss Ziff. 8 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
+[^19]: Fassung gemäss Ziff. 9 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
 [^20]: Eingefügt durch Ziff. 10 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
-[^21]: Eingefügt durch Ziff. 11 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
-[^22]: Fassung gemäss Ziff. 12 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
-[^23]: Fassung gemäss Ziff. 13 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
-[^24]: A, D: «Verwahrer».
+[^21]: Eingefügt durch Ziff. 10 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
+[^22]: Eingefügt durch Ziff. 11 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
+[^23]: Fassung gemäss Ziff. 12 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
+[^24]: Fassung gemäss Ziff. 13 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
+[^25]: A, D: «Verwahrer».
