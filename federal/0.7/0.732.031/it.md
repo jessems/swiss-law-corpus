@@ -4,22 +4,22 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convenzione del 3 marzo 1980 sulla protezione fisica delle materie nucleari e degli impianti nucleari (con All.)"
 lang: "it"
-version: "2022-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20220407/it/xml/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20220407-it-xml-2.xml"
+version: "2025-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20251021/it/xml/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20251021-it-xml.xml"
 format: "akn"
 ---
 
 0.732.031
 
-RU **1987** 505; FF **1985** II 329
+<sup></sup>RU **1987** 505; FF **1985** II 329
 
 Traduzione
 
-Convenzione <br>sulla protezione fisica delle materie nucleari e degli <br>impianti nucleari**[^1]** **[^2]**
+Convenzione <br>sulla protezione fisica delle materie nucleari e degli <br>impianti nucleari[^1] [^2]
 
-Conclusa a Vienna il 3 marzo 1980<br>Approvata dall’Assemblea federale il 30 settembre 1986[^3]<br>Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987<br>Entrata in vigore per la Svizzera l’8 febbraio 1987
+Conclusa a Vienna il 26 ottobre 1979[^3]<br>Approvata dall’Assemblea federale il 30 settembre 1986[^4]<br>Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987<br>Entrata in vigore per la Svizzera l’8 febbraio 1987
 
-(Stato 7 aprile 2022)
+(Stato 21 ottobre 2025)
 
 Gli Stati partecipanti alla presente Convenzione,
 
@@ -29,7 +29,7 @@ convinti che occorra agevolare la cooperazione internazionale e il trasferimento
 
 consapevoli del fatto che la protezione fisica riveste un’importanza vitale per la tutela della salute pubblica, dell’incolumità, dell’ambiente e della sicurezza nazionale e internazionale;
 
-consapevoli degli scopi e dei principi dello Statuto delle Nazioni Unite[^4] circa il mantenimento della pace e della sicurezza internazionale, l’impegno a favore di rapporti di buon vicinato e di amicizia, e la cooperazione tra gli Stati;
+consapevoli degli scopi e dei principi dello Statuto delle Nazioni Unite[^5] circa il mantenimento della pace e della sicurezza internazionale, l’impegno a favore di rapporti di buon vicinato e di amicizia, e la cooperazione tra gli Stati;
 
 considerando che, ai sensi del paragrafo 4 dell’articolo 2 dello Statuto delle Nazioni Unite, i «Membri devono astenersi nelle loro relazioni internazionali dalla minaccia o dall’uso della forza, sia contro l’integrità territoriale o l’indipendenza politica di qualsiasi Stato, sia in qualunque altra maniera incompatibile con i fini delle Nazioni Unite»;
 
@@ -53,7 +53,7 @@ prendendo atto delle raccomandazioni elaborate a livello internazionale in mater
 
 riconoscendo che una efficace protezione fisica delle materie nucleari e degli impianti nucleari impiegati a fini militari è di competenza dello Stato che possiede tali materie e impianti, e nella certezza che tali materie e impianti sono, e continueranno a essere, oggetto di una protezione fisica rigorosa,
 
-hanno convenuto quanto segue*[^5]*
+hanno convenuto quanto segue[^6]
 
 ###### Art. 1
 
@@ -62,14 +62,14 @@ Ai fini della presente Convenzione:
 - a) con «materie nucleari» si intende il plutonio, eccetto quello la cui concentrazione isotopica di plutonio 238 supera l’80%, l’uranio arricchito d’uranio 235 o 233, l’uranio contenente la miscela d’isotopi che si trova in natura in forme diverse da quelle di minerale o residui di minerale, nonché ogni materia contenente uno o più dei detti elementi o isotopi;
 - b) con «uranio arricchito in uranio 235 o 233» si intende l’uranio contenente sia uranio 235, sia uranio 233, sia ambedue gli isotopi, in una quantità tale che il rapporto tra la somma di tali due isotopi e l’isotopo 238 risulti superiore al rapporto tra l’isotopo 235 e l’isotopo 238 nell’uranio naturale;
 - c) con «trasporto nucleare internazionale» si intende il trasporto di materie nucleari, condizionate per un invio con qualunque modo di trasporto, allorchè esso deve valicare le frontiere dello Stato dal cui territorio parte, a contare dal punto in cui esce dall’impianto speditore in detto Stato sino al punto in cui entra nell’impianto destinatario sul territorio dello Stato di destinazione finale;
-- d)[^6] con «impianto nucleare» si intende un impianto (inclusi edifici e attrezzatura) in cui sono fabbricate, elaborate, utilizzate, manipolate, immagazzinate o definitivamente smaltite materie nucleari, e in cui danni o malfunzionamenti possono causare un’emissione di notevoli quantità di radiazioni o materiali radioattivi;
-- e)[^7] con «sabotaggio» si intende qualsiasi atto deliberato contro un impianto nucleare oppure contro materie nucleari in fase di utilizzazione, immagazzinamento o trasporto che, direttamente o indirettamente, possa mettere a repentaglio la salute e la sicurezza del personale o della collettività, ovvero dell’ambiente a causa di un’esposizione a radiazioni o di emissione di materiali radioattivi.
+- d)[^7] con «impianto nucleare» si intende un impianto (inclusi edifici e attrezzatura) in cui sono fabbricate, elaborate, utilizzate, manipolate, immagazzinate o definitivamente smaltite materie nucleari, e in cui danni o malfunzionamenti possono causare un’emissione di notevoli quantità di radiazioni o materiali radioattivi;
+- e)[^8] con «sabotaggio» si intende qualsiasi atto deliberato contro un impianto nucleare oppure contro materie nucleari in fase di utilizzazione, immagazzinamento o trasporto che, direttamente o indirettamente, possa mettere a repentaglio la salute e la sicurezza del personale o della collettività, ovvero dell’ambiente a causa di un’esposizione a radiazioni o di emissione di materiali radioattivi.
 
-###### Art. 1 A[^8]
+###### Art. 1 A[^9]
 
 Gli obiettivi della presente Convenzione consistono nell’instaurare e mantenere nel mondo intero una protezione fisica efficace delle materie nucleari e degli impianti nucleari utilizzati a scopi pacifici, nel prevenire e nel combattere ovunque i reati relativi a tali materie e impianti e nel facilitare la cooperazione tra gli Stati Partecipanti per raggiungere detti obiettivi.
 
-###### Art. 2[^9]
+###### Art. 2[^10]
 
 <sup>1.</sup> La presente Convenzione si applica alle materie nucleari utilizzate a scopi pacifici durante il loro utilizzo, immagazzinamento e trasporto e agli impianti nucleari utilizzati a scopi pacifici, tuttavia a condizione che le disposizioni degli articoli 3 e 4 e del paragrafo 4 dell’articolo 5 della presente Convenzione si applichino a dette materie nucleari soltanto durante il trasporto nucleare internazionale.
 
@@ -84,7 +84,7 @@ Gli obiettivi della presente Convenzione consistono nell’instaurare e mantener
 
 <sup>5.</sup> La presente Convenzione non si applica a materie nucleari utilizzate o conservate a fini militari o a impianti nucleari contenenti dette materie.
 
-###### Art. 2 A[^10]
+###### Art. 2 A[^11]
 
 <sup>1.</sup>
 
@@ -176,7 +176,7 @@ Ogni Partecipante prende, giusta la legislazione nazionale e il diritto internaz
 
 <sup>7.</sup> Nulla, nel presente articolo, può venir interpretato come limitativo, in qualunque modo, della sovranità e giurisdizione territoriale d’uno Stato, segnatamente quanto al suo spazio aereo o al suo mare territoriale.
 
-###### Art. 5[^11]
+###### Art. 5[^12]
 
 <sup>1.</sup> I Partecipanti designano e si comunicano, direttamente o tramite l’Agenzia internazionale dell’energia atomica, gli organi di collegamento per le questioni concernenti la presente Convenzione.
 
@@ -206,7 +206,7 @@ In caso di sabotaggio di materie nucleari o di un impianto nucleare, o di minacc
 
 <sup>5.</sup> Un Partecipante può consultare gli altri Partecipanti e cooperare con essi, ove occorra, direttamente o tramite l’Agenzia internazionale dell’energia atomica e le altre organizzazioni internazionali competenti, onde ottenere pareri sulla concezione, la manutenzione e il perfezionamento del proprio sistema nazionale di protezione fisica degli impianti nucleari e delle materie nucleari in fase di utilizzazione, immagazzinamento e trasporto sul territorio nazionale e degli impianti nucleari.
 
-###### Art. 6[^12]
+###### Art. 6[^13]
 
 <sup>1.</sup> Ogni Partecipante prende le adeguate misure, compatibili con la legislazione nazionale, per proteggere il carattere riservato d’ogni informazione ricevuta a titolo confidenziale, nel quadro della presente Convenzione, da un altro Partecipante, oppure ottenuta durante un’operazione fatta nel quadro della presente Convenzione. Allorché i Partecipanti comunicano confidenzialmente informazioni a organizzazioni internazionali o a Stati che non partecipano alla presente Convenzione, vanno presi adeguati provvedimenti per proteggere la riservatezza. Ogni Partecipante comunica a terzi informazioni riservate fornite da un altro Partecipante soltanto previo consenso di quest’ultimo.
 
@@ -236,7 +236,7 @@ L’esecuzione intenzionale di uno dei seguenti atti:
   - i) al fine di facilitare l’attività criminale o assecondare gli scopi criminali del gruppo, laddove tale attività e scopi implicano la commissione di un reato di cui alle lettere a)–g),
   - ii) sapendo che il suddetto gruppo intende compiere un reato di cui alle lettere a)–g);
 
-è considerata da ogni Partecipante come un reato punibile in virtù del diritto nazionale.[^13]
+è considerata da ogni Partecipante come un reato punibile in virtù del diritto nazionale.[^14]
 
 <sup>2.</sup> Ogni Partecipante applicherà, ai reati previsti nel presente articolo, pene adeguate, proporzionate alla gravità dei medesimi.
 
@@ -273,11 +273,11 @@ Il Partecipante sul cui territorio trovasi l’autore presunto del reato, se non
 
 <sup>4.</sup> Tra i Partecipanti, ognuno dei detti reati va considerato, ai fini dell’estradizione, come commesso sia sul luogo d’attuazione sia sul territorio dei Partecipanti tenuti, secondo l’articolo 8 paragrafo 1, a stabilire la propria competenza.
 
-###### Art. 11 A[^14]
+###### Art. 11 A[^15]
 
 Ai fini dell’estradizione o dell’assistenza giudiziaria tra Partecipanti, nessuno dei reati di cui all’articolo 7 è considerato come reato politico, reato connesso a un reato politico o reato ispirato da moventi politici. Pertanto, una richiesta di estradizione o di assistenza giudiziaria fondata su un tale reato non può essere respinta per il solo motivo che essa riguarda un reato politico, un reato connesso con un reato politico o un reato ispirato da moventi politici.
 
-###### Art. 11 B[^15]
+###### Art. 11 B[^16]
 
 Nessuna disposizione della presente Convenzione dev’essere interpretata nel senso di comportare un obbligo di estradizione o di assistenza giudiziaria se il Partecipante richiesto ha seri motivi per ritenere che la richiesta di estradizione o di assistenza giudiziaria per i reati di cui all’articolo 7 sia stata presentata al fine di perseguire o di punire una persona per considerazioni di razza, di religione, di cittadinanza, di origine etnica o di opinioni politiche, o che dare seguito a tale richiesta pregiudicherebbe la situazione di quella persona per uno qualsiasi di questi motivi.
 
@@ -291,7 +291,7 @@ Ogni persona oggetto d’una procedura, promossa per un reato di cui in articolo
 
 <sup>2.</sup> Il paragrafo 1 non tocca gli obblighi derivanti da qualunque altro trattato, bi o multilaterale, che già regga, o reggerà, totalmente o parzialmente, l’assistenza giudiziaria in materia penale.
 
-###### Art. 13 A[^16]
+###### Art. 13 A[^17]
 
 Nulla, nella presente Convenzione, pregiudica il trasferimento di tecnologia nucleare a scopi pacifici, effettuato per potenziare la protezione fisica di materie e impianti nucleari.
 
@@ -301,13 +301,13 @@ Nulla, nella presente Convenzione, pregiudica il trasferimento di tecnologia nuc
 
 <sup>2.</sup> Il Partecipante nel cui territorio viene perseguito il presunto autore d’un reato comunica, quanto possibile, il risultato agli Stati direttamente interessati. Lo comunicherà, in secondo luogo, anche al depositario, il quale ne informerà tutti i Partecipanti.
 
-<sup>3.</sup> Allorché il reato concerne materie nucleari in fase di utilizzazione, immagazzinamento o di trasporto sul territorio nazionale e sia il presunto autore del reato sia le materie nucleari rimangono sul territorio del Partecipante dove il reato è stato commesso, ovvero allorché un reato concerne un impianto nucleare e il presunto autore del reato rimane sul territorio del Partecipante in cui il reato è stato commesso, nulla, nella presente Convenzione, può essere interpretato come facente obbligo a detto Partecipante di fornire informazioni sulle procedure penali relative a tale reato.[^17]
+<sup>3.</sup> Allorché il reato concerne materie nucleari in fase di utilizzazione, immagazzinamento o di trasporto sul territorio nazionale e sia il presunto autore del reato sia le materie nucleari rimangono sul territorio del Partecipante dove il reato è stato commesso, ovvero allorché un reato concerne un impianto nucleare e il presunto autore del reato rimane sul territorio del Partecipante in cui il reato è stato commesso, nulla, nella presente Convenzione, può essere interpretato come facente obbligo a detto Partecipante di fornire informazioni sulle procedure penali relative a tale reato.[^18]
 
 ###### Art. 15
 
 Gli allegati della presente Convenzione ne costituiscono parte integrante.
 
-###### Art. 16[^18]
+###### Art. 16[^19]
 
 <sup>1.</sup> Cinque anni dopo l’entrata in vigore della modifica adottata l’8 luglio 2005, il depositario convocherà una conferenza dei Partecipanti per esaminare l’applicazione della presente Convenzione e valutare l’efficacia del preambolo, del corpo normativo e degli allegati tenendo conto della situazione a quel momento.
 
@@ -406,11 +406,11 @@ Allegato II
 |  | – uranio arricchito<br>a meno del 10%<br>in <sup>235</sup> U | – | – | 10 kg o più |
 | 3. Uranio 233 | [tab]Non irradiato <sup>b)</sup> | 2 kg<br>o più | Meno di 2 kg<br>ma più di<br>500 g | 500 g o<br>meno ma<br>più di 15 g |
 | 4. Combustibile irradiato |  |  | Uranio impoverito o naturale, torio o combustibile debolmente arricchito (meno del 10% in materie fissili) <sup>d) e)</sup> |  |
-| <sup>a)</sup>Tutto il plutonio tranne se in concentrazione isotopica superante 80 per cento di plutonio 238. |  |  |  |  |
-| <sup>b)</sup>Materie non irradiate in un reattore o materie irradiate in un reattore con livello d’irraggiamento uguale o inferiore a 1 gray/ora (100 rads/ora) a 1 metro di distanza e senza schermo. |  |  |  |  |
-| <sup>c)</sup>Le quantità non rientranti sotto cat. III e l’uranio naturale dovrebbero venir protetti conformemente ad una prudente pratica gestionale. |  |  |  |  |
-| <sup>d)</sup>Si raccomanda questo livello di protezione, nondimeno gli Stati sono liberi d’assegnare una categoria diversa dopo aver valutato circostanze particolari. |  |  |  |  |
-| <sup>e)</sup>Gli altri combustibili che, dato il loro tenore originario in materie fissili, sono classificati in categoria I o II prima dell’irradiazione possono passare nella categoria immediatamente inferiore qualora il livello d’irraggiamento del combustibile non superi 1 gray/ora (100 rads/ora) a 1 metro di distanza e senza schermo. |  |  |  |  |
+| <sup>a)</sup> Tutto il plutonio tranne se in concentrazione isotopica superante 80 per cento di plutonio 238. |  |  |  |  |
+| <sup>b)</sup> Materie non irradiate in un reattore o materie irradiate in un reattore con livello d’irraggiamento uguale o inferiore a 1 gray/ora (100 rads/ora) a 1 metro di distanza e senza schermo. |  |  |  |  |
+| <sup>c)</sup> Le quantità non rientranti sotto cat. III e l’uranio naturale dovrebbero venir protetti conformemente ad una prudente pratica gestionale. |  |  |  |  |
+| <sup>d)</sup> Si raccomanda questo livello di protezione, nondimeno gli Stati sono liberi d’assegnare una categoria diversa dopo aver valutato circostanze particolari. |  |  |  |  |
+| <sup>e)</sup> Gli altri combustibili che, dato il loro tenore originario in materie fissili, sono classificati in categoria I o II prima dell’irradiazione possono passare nella categoria immediatamente inferiore qualora il livello d’irraggiamento del combustibile non superi 1 gray/ora (100 rads/ora) a 1 metro di distanza e senza schermo. |  |  |  |  |
 
 Campo d’applicazione il 7 aprile 2022
 
@@ -588,19 +588,20 @@ Campo d’applicazione il 7 aprile 2022
 
 [^1]: Nuovo testo giusta il n. 1 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
 [^2]: La mod. dell’8 lug. 2005 (RS 0.732.031.1; RU 2016 1487) é inserita nel presente testo ma é applicabile unicamente agli Stati che l’hanno ratificata, vedi dunque il relativo campo d’applicazione.
-[^3]: RU 1987 504
-[^4]: RS 0.120
-[^5]: Nuovo testo giusta il n. 2 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
-[^6]: Introdotta dal n. 3 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+[^3]: Correzione del 21 ott. 2025 (RU 2025 628)
+[^4]: RU 1987 504
+[^5]: RS 0.120
+[^6]: Nuovo testo giusta il n. 2 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
 [^7]: Introdotta dal n. 3 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
-[^8]: Introdotto dal n. 4 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
-[^9]: Nuovo testo giusta il n. 5 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
-[^10]: Introdotto dal n. 6 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
-[^11]: Nuovo testo giusta il n. 7 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
-[^12]: Nuovo testo giusta il n. 8 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
-[^13]: Nuovo testo giusta il n. 9 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
-[^14]: Introdotto dal n. 10 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+[^8]: Introdotta dal n. 3 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+[^9]: Introdotto dal n. 4 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+[^10]: Nuovo testo giusta il n. 5 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+[^11]: Introdotto dal n. 6 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+[^12]: Nuovo testo giusta il n. 7 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+[^13]: Nuovo testo giusta il n. 8 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+[^14]: Nuovo testo giusta il n. 9 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
 [^15]: Introdotto dal n. 10 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
-[^16]: Introdotto dal n. 11 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
-[^17]: Nuovo testo giusta il n. 12 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
-[^18]: Nuovo testo giusta il n. 13 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+[^16]: Introdotto dal n. 10 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+[^17]: Introdotto dal n. 11 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+[^18]: Nuovo testo giusta il n. 12 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+[^19]: Nuovo testo giusta il n. 13 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
