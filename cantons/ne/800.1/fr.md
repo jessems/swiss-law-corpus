@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.1"
 title: "Loi de santé"
 lang: "fr"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/251414/fr"
+version: "2025-10-22"
+source: "https://www.lexfind.ch/tolv/256246/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10527"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 de santé (LS)
 
 Etat au
-1er août 2024
+22 octobre 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991, et d'une commission
@@ -138,7 +138,7 @@ d'exécution du département.
 
 2
 
-Abrogé par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
+Abrogé par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009, L du 5
 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020 et L du 1er novembre 2022
 (RSN 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
@@ -358,9 +358,9 @@ d'éthique
 8)
 
 Abrogé par L du 24 février 2004 (FO 2004 N° 20)
-Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
 10) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005 et L du 29
-septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
+septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 11) RSN 151.10
 12) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 6
 septembre 2006 (FO 2006 N° 69) et L du 29 septembre 2015 (FO 2015 N° 42) avec effet au
@@ -456,10 +456,13 @@ Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 septembre 2015 (F
 
 En institution, il observe le règlement intérieur.
 
-Droit d'être informé Art. 2319) 1Chaque patient-e a le droit d'être informé-e de manière claire et
+Droit d'être informé Art. 2319)
 a) principe
-appropriée sur son état de santé, sur les mesures prophylactiques
 
+1
+
+Chaque patient-e a le droit d'être informé-e de manière claire et
+appropriée sur son état de santé, sur les mesures prophylactiques
 envisageables, sur la nature, les modalités, le but, les risques et l'aspect
 financier et la couverture d'assurance de base des différentes mesures
 diagnostiques et thérapeutiques proposées ou possibles.
@@ -612,7 +615,7 @@ transplantation est régie par la législation fédérale.
 
 24)
 
-Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 RS 816.1
 26) Teneur selon L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 27) Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015 et L
@@ -708,12 +711,12 @@ L du 2 novembre 2010 (FO 2010 N° 45)
 31) RS 810.21
 32) RS 272
 33) Teneur selon par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du
-5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 34) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 2 novembre 2010 (FO 2010 N° 45)
 avec effet au 1er janvier 2011 et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec
 effet au 1er janvier 2013
 35) Teneur selon L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 36) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 
 9
@@ -786,7 +789,7 @@ veiller au respect des droits des patients-es hospitalisés-es en psychiatrie.
 37)
 
 Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet au 1er janvier 2015
+Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet au 1 er janvier 2015
 39) Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet au 1 er janvier 2015
 40) Abrogés par L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier
 2013
@@ -946,10 +949,10 @@ Art. 46b47) Le dossier de santé scolaire contient:
 43)
 
 Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
-Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
 45) Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 46) RSN 150.30
-47) Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+47) Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 44)
 
 12
@@ -1107,7 +1110,7 @@ Art. 48a58) 1Les autorités cantonales chargées de l'exécution de la LEp sont
 autorisées à traiter toutes les informations, y compris les données personnelles
 54)
 
-Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 56) Teneur selon L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 57) RS 818.101
@@ -1285,13 +1288,13 @@ que de toute autre institution de caractère public;
 
 64)
 
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1er janvier 2020
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
 Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
 66) Introduit par L du 29 septembre 2020 (FO 2020 N° 43) avec effet janvier 2021
 67) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 18 février 2014 (RSN 941.01; FO
 2014 N° 11) avec effet au 1er janvier 2015
 68) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009, modifié par
-L du 18 février 2014 (RSN 933.10; FO 2014 N° 11) avec effet au 1er janvier 2015 et par L du
+L du 18 février 2014 (RSN 933.10; FO 2014 N° 11) avec effet au 1 er janvier 2015 et par L du
 23 janvier 2024 (FO 2024 N° 6) avec effet au 1er août 2024
 65)
 
@@ -1502,9 +1505,9 @@ Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005,
 2019 N° 47) avec effet au 1er janvier 2020
 78) Introduit par L du 23 mai 2023 (FO 2023 N° 23) avec effet au 1 er août 2023
 79) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 80) Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-81) Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+81) Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 
 19
 
@@ -1577,8 +1580,8 @@ après l'octroi de l'autorisation, que celle-ci n'aurait pas dû être délivré
 82)
 
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-83) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009 et modifié par
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+83) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et modifié par
 L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 84) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et modifié par
 L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
@@ -1730,20 +1733,20 @@ exécution de peines ou de mesures privatives de liberté, sont autorisé-e-s, e
 
 91)
 
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-93) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009 et modifié par
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+93) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et modifié par
 L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 94) Abrogé par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
 95) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 21 septembre 2005 et L du
-5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 96) RS 311.0
 97) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 98) Teneur selon L du 20 février 2007 (RSN 561.1; FO 2007 N° 15) avec effet au 1 er septembre
 2007 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 92)
 
 22
@@ -1814,11 +1817,11 @@ Teneur selon L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 er avril 2009,
 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020 et L du 29 septembre 2020
 (FO 2020 N° 43) avec effet au 1er janvier 2021
 100) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-101) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 er avril 2009 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-102) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 er avril 2009 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+101) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009 et L du 5
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+102) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009 et L du 5
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 103) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005 et L du 4
 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
 104) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005 et L du 4
@@ -1898,10 +1901,10 @@ les mesures disciplinaires au sens de l'article 123a, alinéa 1.
 
 avec effet au 1er avril 2009 et L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier
 2020
-106) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 er avril 2009 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-107) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 er avril 2009 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+106) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009 et L du 5
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+107) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009 et L du 5
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 108) Introduit par L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 er avril 2009
 
 24
@@ -1928,10 +1931,9 @@ Financement des
 prestations de
 soins
 
-Art. 73a110) Le Conseil d'Etat est compétent pour régler le financement du coût
-résiduel des soins de longue durée au sens de l'article 25a, alinéa 2 LAMal,
-lorsqu'ils sont fournis par des infirmiers et infirmières selon l'article 49 de
-l'ordonnance sur l'assurance-maladie (OAMal), du 27 juin 1995111).
+Art. 73a110) Le Conseil d’Etat est compétent pour régler le financement du coût
+résiduel des soins selon l’article 25a LAMal, lorsqu’ils sont fournis par des
+infirmières et infirmiers selon l’article 49 de l’Ordonnance sur l’assurancemaladie (OAMal), du 27 juin 1995111).
 
 CHAPITRE 6
 Formation
@@ -1963,10 +1965,10 @@ Autorisation et
 surveillance
 
 109) Introduit par L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 er avril 2009
-110) Introduit par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
+110) Teneur selon A du 21 février 2011 (FO 2011 N° 8) avec effet rétroactif au 1 er janvier 2011, L
 
-2011, modifié par A du 21 février 2011 (FO 2011 N° 8) avec effet rétroactif au 1 er janvier 2011
-et L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015 et L du 2 septembre
+2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
 111) RS 832.102
 112) Teneur selon L du 19 juin 2002 (FO 2002 N° 47) et L du 5 novembre 2019 (FO 2019 N° 47)
 avec effet au 1er janvier 2020
@@ -2026,7 +2028,7 @@ Dossier
 
 Art. 80116) 1Les institutions doivent tenir un dossier administratif pour chacun
 de leurs patients-es et/ou de leurs résidents.
-113) Teneur selon L du 6 septembre 2006 (FO 2006 N° 69) et L du 1er novembre 2022 (RSN 800.4;
+113) Teneur selon L du 6 septembre 2006 (FO 2006 N° 69) et L du 1 er novembre 2022 (RSN 800.4;
 
 FO 2022 N° 46) avec effet au 1er janvier 2023
 114) Teneur selon L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013, L du 29
@@ -2092,124 +2094,498 @@ ou pour un temps déterminé.
 
 Le retrait de l'autorisation est publié dans la Feuille officielle.
 
-Planification
-a) en général
+Section 1bis : Planifications120)
+A. En général121)
+Principes
 
-Art. 83120) 1Le Conseil d'Etat établit une planification des institutions du canton
-et l'adapte en fonction des besoins de la population, des évolutions prévisibles
-de la médecine et de la démographie.
-1bis
-
-Abrogé.
-
+Art. 83122) 1Le Conseil d’Etat établit une planification des institutions du canton
+et l’adapte en fonction des besoins de la population, des évolutions de la
+médecine et de la démographie.
 2
 
 Il tient compte des propositions du Conseil de santé.
 
+Une fois par législature, il adresse au Grand Conseil un rapport d’information
+sur l’état de la planification.
 3
 
-Une fois par législature, il adresse au Grand Conseil un rapport d'information
-sur l'état de la planification.
 4
 
 Ce rapport doit notamment porter sur les options stratégiques ainsi que sur la
 réalisation des objectifs confiés à RHNe, à AROSS, à NOMAD et au CNP, ainsi
-que sur l’organisation de la prise en charge des soins préhospitaliers au sens
-de l’article 116a, alinéa 2.
-b) au sens de la
-LAMal
-117) Introduit par L du 29 septembre 2020 (FO 2020 N° 43) avec effet au 1er janvier 2021
+117) Introduit par L du 29 septembre 2020 (FO 2020 N° 43) avec effet au 1 er janvier 2021
 118) RSN 442.20
 119) Teneur selon L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 er avril 2009
-120) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017, L du 1er
+120) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+121) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+122) Teneur selon L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier
 
-novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023 et L du 28 mars
-2023 (RSN 800.5 ; FO 2023 N° 18) avec effet au 1er octobre 2023
+2023, L du 28 mars 2023 (RSN 800.5 ; FO 2023 N° 18) avec effet au 1er octobre 2023 et L du
+2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
 
 27
 
 800.1
-Art. 83a121) 1Le Conseil d'Etat établit la planification des besoins en soins
-hospitaliers conformément aux critères fixés par l'article 39, alinéas 1 et 2ter
-LAMal et ses ordonnances d'application, en tenant compte des institutions
-privées existantes de manière adéquate.
+que sur l’organisation de la prise en charge des soins préhospitaliers au sens
+de l’article 116a, alinéa 2.
+
+B. Planification médico-sociale123)
+PMS
+
+Art. 83a124) 1Dans le cadre de la planification médico-sociale cantonale, le
+Conseil d’Etat établit la planification des besoins par région et par mission en
+termes d’accueil, d’hébergement et de soins, organisés ou dispensés par les
+établissements spécialisés au sens de l’article 91, alinéa 1, lettres a, b et d, en
+tenant compte notamment de la démographie et des évolutions de la médecine.
+Il fixe les critères d’attribution des places et des lits planifiés au sens de
+l’alinéa 1.
 2
 
-Il dresse la liste cantonale fixant les catégories d'hôpitaux (liste hospitalière) en
-fonction de leur mandat au sens de l'article 39, alinéa 1, lettre e LAMal; il fixe les
-conditions à remplir par ces institutions pour figurer sur la liste hospitalière.
 3
 
-Il négocie les mandats de prestations avec les institutions figurant sur la liste
-hospitalière.
+Il dresse la liste des établissements spécialisés admis à pratiquer à charge de
+la LAMal conformément à l’article 39, alinéas 1 et 2ter LAMal et ses ordonnances
+d’application.
+
+C. Planification hospitalière125)
+1. Généralités126)
+Processus de
+planification
+
+Art. 83b127) 1Le Conseil d’Etat établit la planification des besoins en soins
+hospitaliers conformément aux critères fixés par l’article 39, alinéas 1 et 2ter
+LAMal et ses ordonnances d’application.
+2
+
+Il dresse la liste hospitalière cantonale fixant les catégories d’hôpitaux en
+fonction de leur mandat au sens de l’article 39, alinéa 1, lettre e LAMal (liste
+hospitalière).
+3
+
+Il coordonne sa planification hospitalière avec celle des autres cantons,
+conformément à l’article 39, alinéa 2 LAMal.
 4
 
-Il coordonne sa planification hospitalière avec celle des autres cantons
-conformément à l'article 39, alinéa 2 LAMal.
+Il peut modifier l’attribution des mandats fixés dans la liste hospitalière sans
+reprendre l’entier du processus de planification hospitalière en cas de
+modifications du système sanitaire et hospitalier.
 5
 
-Il établit la planification de la médecine hautement spécialisée conjointement
-avec les autres cantons.
+Il peut subordonner l’octroi de mandats à l’existence d’une collaboration entre
+les institutions hospitalières.
 6
 
-Il dresse la liste des fournisseurs de prestations autorisés à dispenser les soins
-aigus et de transition au sens de l'article 25a, alinéa 2 LAMal. Il définit les notions
-de soins aigus et de transition.
+Le Grand Conseil approuve l’évaluation des besoins établie en vue de
+l’élaboration de la planification hospitalière.
 7
 
-Les conditions fixées aux alinéas 1 à 4 s'appliquent par analogie aux maisons
-de naissance et aux EMS.
+Les dispositions de la présente section (planification hospitalière) s’appliquent
+par analogie aux maisons de naissance.
 8
 
-Le Grand Conseil approuve la planification hospitalière, notamment la
-planification des besoins et la liste des conditions à remplir pour figurer sur la
-liste hospitalière, au sens des alinéas 1 et 2 in fine du présent article.
-Equipements
-techniques lourds
+Le droit applicable aux établissements hors canton est réservé.
 
-Art. 83b122) 1Pour assurer la maîtrise des coûts de la santé et pour sauvegarder
-un intérêt public prépondérant, la mise en service d'équipements techniques
-lourds ou d'autres équipements de médecine de pointe, dans le domaine
-hospitalier ou ambulatoire, public ou privé, est soumise à l'autorisation du
-Conseil d'Etat sur préavis du Conseil de santé.
+Planification
+intercantonale
+
+123) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+124) Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012, L du 1er
+
+septembre 2015 (FO 2015 N° 37) avec effet au 1 er janvier 2016 et L du 2 septembre 2025 (FO
+2025 N° 37) avec effet au 22 octobre 2025
+125) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+126) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+127) Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012, modifié
+par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015 et L du 2
+septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+
+28
+
+800.1
+Art. 83c128) 1Le Conseil d’Etat établit la planification de la médecine hautement
+spécialisée conjointement avec les autres cantons.
 2
 
-Les critères et la liste des équipements soumis à autorisation sont fixés par
-arrêté du Conseil d'Etat, sur préavis du Conseil de santé, et sont régulièrement
-mis à jour.
+Il peut établir une planification intercantonale pour d’autres groupes de
+prestations que ceux couverts par la médecine hautement spécialisée.
 3
 
-L'autorisation peut être subordonnée à une convention entre partenaires
+Lorsqu’une planification selon l’alinéa 2 implique de retirer des mandats déjà
+attribués, le Conseil d’Etat maintient les institutions concernées sur sa liste
+hospitalière pendant au moins deux ans à compter de l’ouverture de l’appel
+d’offres intercantonal.
+Volumes de
+prestations
+maximaux
+
+Art. 83d129) Le Conseil d’Etat peut recourir à un système de gestion des
+quantités en imposant des volumes de prestations maximaux.
+
+2. Conditions d’admission130)
+Conditions
+d’admission
+
+Art. 83e131) 1Pour pouvoir être admises sur la liste hospitalière, les institutions
+au sens de l’article 78, lettre d, et celles de leurs divisions qui servent au
+traitement hospitalier de maladies aiguës ou à l’exécution, en milieu hospitalier,
+de mesures médicales de réadaptation (ci-après: les institutions hospitalières)
+doivent répondre:
+a) aux conditions d’admission au sens de l’article 39 LAMal;
+b) aux exigences selon l’article 58b, alinéa 4, et l’article 58d, alinéas 1, 2 et 4
+OAMal.
+2
+
+Les institutions hospitalières doivent également:
+
+a) être au bénéfice des autorisations requises en lien avec leur exploitation et
+leur personnel;
+b) garantir la masse critique suffisante;
+c) pour les groupes ou les domaines de prestations définis par le département,
+démontrer entretenir des collaborations avec d’autres institutions
+hospitalières reconnues comme centres de compétences capables de les
+soutenir dans le domaine considéré;
+d) garantir des conditions de travail adéquates au sens de l’article 83f au
+personnel de l’institution hospitalière, à l’exception des professions médicales
+universitaires au sens de la loi fédérale sur les professions médicales
+universitaires, du 23 juin 2006, et de la direction générale;
+e) disposer d’un concept de prise en charge des patient-e-s assurant la liaison
+avec les fournisseurs de prestations en amont et en aval;
+f) démontrer assurer une prise en charge respectueuse du-de la patient-e, en
+particulier en garantissant un accompagnement en français ou dans une
+langue qu’il-elle comprend de manière à respecter son droit à l’information et
+à obtenir son consentement libre et éclairé;
+g) démontrer s’engager en faveur du développement durable et démontrer leur
+responsabilité et leurs mesures dans les domaines économiques, sociétaux
+et environnementaux.
+
+128) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+129) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+130) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+131) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+
+29
+
+800.1
+3
+
+Le département précise, si nécessaire et en respect du droit fédéral, les critères
+d’évaluation des exigences fixées aux alinéas 1 et 2.
+4
+
+Lorsque la couverture des besoins en soins hospitaliers l’exige, des mandats
+de prestations provisoires et sous conditions peuvent être attribués à des
+institutions hospitalières qui ne remplissent pas toutes les exigences visées à
+l’alinéa 2.
+Conditions de
+travail adéquates
+
+Art. 83f132) 1Sont considérées comme adéquates les conditions de travail qui,
+ramenées à une rémunération horaire exprimée en francs, sont équivalentes à
+celles reconnues par le Conseil d’Etat.
+2
+
+Le calcul de la rémunération horaire prend en compte les éléments suivants
+valorisés en francs:
+a) les salaires bruts minimaux et maximaux appliqués pour chaque fonction,
+auxquels sont ajoutées les cotisations employeurs au sens de la loi fédérale
+sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP), du
+25 juin 1982, et les éventuelles allocations supplémentaires pour enfants;
+b) la durée hebdomadaire de travail, ainsi que la durée des vacances et le
+nombre de jours fériés;
+c) l’indemnisation du travail de nuit ou de week-end ainsi que les piquets.
+3
+
+Les conditions de travail sont évaluées pour chaque fonction selon les
+modalités fixées par le Conseil d’Etat, lequel détermine notamment les
+composantes du salaire brut.
+
+3. Obligations incombant aux institutions hospitalières inscrites sur
+la liste hospitalière133)
+Maintien des
+conditions
+d’admission
+
+Art. 83g134) L’institution admise sur la liste hospitalière respecte les conditions
+d’admission pour tout le temps de son inscription sur la liste.
+
+Admission des
+patient-e-s
+
+Art. 83h135) 1Dans les limites du mandat confié par le Conseil d’Etat, l’institution
+hospitalière prend en charge les patient-e-s résidant dans le Canton de
+Neuchâtel sans discrimination liée à l’âge, à la nationalité, à l’origine, à
+l’appartenance religieuse, au genre ou au type de contrat d’assurance contracté
+par le-la patient-e.
+2
+
+L’obligation d’admission est respectée du point de vue du type de contrat
+d’assurance si au moins la moitié des patient-e-s que l’institution hospitalière a
+accueilli-e-s sont exclusivement au bénéfice de l’assurance obligatoire des soins
+dans le domaine de prestations pour lequel elle est mandatée.
+Dossier patient
+informatisé et
+cybersanté
+
+Art. 83i136) 1L’institution hospitalière exploite un dossier patient informatisé à
+l’aide d’un système d’information clinique répondant aux standards techniques
+compatible avec le dossier électronique du patient au sens de la LDEP137).
+
+132) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+133) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+134) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+135) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+136) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+137) RS 816.1
+
+30
+
+800.1
+2
+
+Elle utilise un système d’aide à la prescription électronique des médicaments,
+dont l’interopérabilité sur le plan technique est assurée dans le respect des
+principes prescrits par la stratégie Cybersanté de la Confédération et par le droit
+fédéral et cantonal.
+Elle met en œuvre des mesures appropriées de protection contre les
+cyberrisques et en faveur de la cybersécurité.
+3
+
+Transparence et
+accès aux
+données
+
+Art. 83j138) 1L’institution hospitalière fournit au service toutes les informations
+nécessaires aux contrôles de la bonne exécution des mandats confiés et toute
+information qu’il requiert dans le cadre de la planification hospitalière.
+2
+
+Elle fournit les documents comptables relatifs aux suivis financiers et aux
+projections budgétaires, incluant les comptes annuels, ainsi que les budgets.
+3
+
+Elle fournit les statistiques d’activités et les indicateurs de qualité.
+
+Pérennité de
+l’institution
+
+Art. 83k139) L’institution hospitalière adopte une gestion saine et pérenne
+présentant des garanties suffisantes sur la période de planification, en termes
+financiers ainsi que d’infrastructures et d’équipements.
+
+Exigences
+comptables
+
+Art. 83l140) S’agissant de sa comptabilité financière et analytique, l’institution
+hospitalière applique les standards et dispose des certifications de la branche
+tels que définis par le département.
+
+Tarifs et codage
+
+Art. 83m141) 1L’institution hospitalière applique le modèle de tarifs intégré, basé
+sur la comptabilité par unité finale d’imputation défini par le département.
+2
+
+Sur demande du service, elle invite celui-ci aux négociations sur les tarifs et lui
+transmet les documents utiles.
+3
+
+Elle se soumet à la révision annuelle de son codage médical.
+
+Implications en
+matière de santé
+publique
+
+Art. 83n142) 1L’institution hospitalière participe aux efforts de lutte contre les
+maladies transmissibles, ainsi que de prévention et de contrôle des infections.
+2
+
+Elle participe aux programmes de prévention et de promotion de la santé définis
+par le canton dans lequel elle fournit ses prestations, en lien avec les mandats
+attribués.
+3
+
+Si elle dispose d’un service de soins intensifs, elle prend toutes les mesures
+requises par la législation fédérale sur les transplantations en matière de don
+d’organes.
+Droits des patiente-s
+
+Art. 83o143) 1L’institution hospitalière respecte les droits des patient-e-s
+garantis par la législation fédérale et cantonale, en particulier le droit à
+l’information ainsi qu’au consentement libre et éclairé du-de la patient-e.
+2
+
+Elle prend les dispositions nécessaires pour s’assurer de la transmission orale
+ou écrite d’informations compréhensibles aux patient-e-s.
+138) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+139) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+140) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+141) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+142) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+143) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+
+31
+
+800.1
+Développement
+durable
+a) principe
+
+Art. 83p144)
+durable.
+
+1
+
+L’institution hospitalière s’engage en matière de développement
+
+2
+
+Elle met en place une organisation pertinente à cet effet et utilise des outils de
+suivi des performances et d’amélioration continue.
+b) formation,
+insertion et
+intégration
+professionnelle
+
+Art. 83q145) 1L’institution hospitalière sise dans le canton participe à la
+formation des professionnel-le-s du domaine de la santé selon un cadre et des
+objectifs définis par le Conseil d’Etat.
+2
+
+Elle met à disposition le nombre de places de formation postgrade en médecine
+par filière et par année selon les prescriptions du département.
+3
+
+Elle met en place une politique favorisant la formation continue des
+professionnel-le-s du domaine de la santé.
+4
+
+Elle forme un quota minimum d’apprenti-e-s, dont le taux et les modalités de
+calcul sont fixés par le département, selon la politique cantonale en la matière.
+5
+
+Elle participe à l’effort d’insertion au sens de la loi sur l’action sociale (LASoc),
+du 25 juin 1996146), et organise des mesures d’intégration professionnelles dans
+le cadre défini par le Conseil d’Etat.
+c) valorisation des
+ressources
+locales
+
+Art. 83r147) L’institution hospitalière sise dans le canton valorise les ressources
+locales, sous réserve des exigences de la législation en matière de marchés
+publics.
+
+Cessation
+d’activité
+
+Art. 83s148) 1Dès qu’elle est menacée dans sa pérennité ou qu’elle envisage la
+cessation de ses activités, l’institution hospitalière informe sans délai le Conseil
+d’Etat de sa situation.
+2
+
+Pour assurer la continuité des prestations, elle propose au Conseil d’Etat un
+partenaire apte à remplir les exigences de la présente loi et disposé à reprendre
+le mandat de prestations à la date de cessation d’activité, et l’informe de ses
+démarches et de leur résultat.
+
+D. Formalisation des mandats149)
+Principe
+
+Art. 83t150) 1Le Conseil d’Etat formalise l’attribution du ou des mandats, les
+conditions et les charges qui y sont liées, par la conclusion d’un contrat de
+prestations.
+2
+
+A défaut de contrat de prestations, et pour autant que les prestations de
+l’institution sont indispensables à la couverture des besoins, il fixe les obligations
+spécifiques, les volumes de prestations maximaux et les modalités relatives à la
+fourniture des prestations, par décision.
+EMS
+
+144) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+145) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+146) RSN 831.0
+147) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+148) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+149) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+150) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+
+32
+
+800.1
+Art. 83u151) Le Conseil d’Etat peut prévoir, par le biais de la liste des EMS
+autorisés à pratiquer à charge de la LAMal, qui vaut attribution des mandats de
+prestations au sens de l’article 39 LAMal, des charges à remplir au sens de
+l’article 58f OAMal.
+Institutions
+hospitalières
+
+Art. 83v152) 1Le Conseil d’Etat peut prévoir d’imposer aux institutions
+hospitalières des charges selon l’article 58f, alinéas 4, 6, lettres a et b, et 7
+OAMal.
+2
+
+Pour garantir la couverture des besoins, il peut prévoir des allègements ou des
+dispenses en faveur de certaines institutions hospitalières de certaines
+obligations prévues aux articles 83g à 83s du présent chapitre, notamment pour
+les institutions hors canton.
+
+Section 1ter : Equipements médico-techniques lourds153)
+Autorisation de
+mise en service
+
+Art. 83w154) 1Pour assurer la maîtrise des coûts de la santé et pour
+sauvegarder un intérêt public prépondérant, la mise en service ou la
+réaffectation d’équipements médico-techniques lourds ou d’autres équipements
+de médecine de pointe, dans le domaine hospitalier ou ambulatoire, public ou
+privé, est soumise à l’autorisation du Conseil d’Etat.
+2
+
+L’autorisation peut être subordonnée à une convention entre partenaires
 publics et privés.
-Art. 83c123)
-Institution d’utilité Art. 84124) 1Les institutions peuvent être reconnues d'utilité publique, au sens
+Le remplacement d’un équipement qui a déjà fait l’objet d’une autorisation de
+mise en service doit être annoncé au service. Celui-ci vérifie si les conditions
+d’un remplacement sont réunies et transmet le dossier au département pour
+décision, laquelle fait l’objet d’une publication.
+3
+
+La cessation d’exploitation d’un équipement autorisé doit être annoncée au
+service. Cette annonce fait l’objet d’une publication.
+4
+
+5
+
+Les critères et la liste des équipements soumis à autorisation sont fixés par
+arrêté du Conseil d’Etat, sur préavis du Conseil de santé, et sont régulièrement
+mis à jour.
+
+Section 1quater : Reconnaissance d’utilité publique155)
+Institution d’utilité Art. 84156) 1Les institutions peuvent être reconnues d'utilité publique, au sens
 publique
 de la loi, lorsqu'elles sont intégrées dans la planification établie et qu'elles ne
 a) reconnaissance
 
 poursuivent aucun but lucratif. La loi sur le financement des établissements
-médico-sociaux (LFinEMS), du 28 septembre 2010125), et la loi sur
-
-121) Introduit par L du 2 février 1998 (FO 1998 N° 12), modifié par L du 27 septembre 2011 (FO
-
-2011 N° 41) avec effet au 1er janvier 2012 et L du 1er septembre 2015 (FO 2015 N° 37) avec
-effet au 1er janvier 2016
-122) Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012 et modifié
-par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
-123) Abrogé par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023
-124) Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
-2013 et L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
-125) RSN 832.30
-
-28
-
-800.1
-l’accompagnement et le soutien à domicile (LASDom), du 1er novembre 2022126)
+médico-sociaux (LFinEMS), du 28 septembre 2010157), et la loi sur
+l’accompagnement et le soutien à domicile (LASDom), du 1er novembre 2022158)
 sont réservées.
 2
 
 En cas de besoin, le Conseil d'Etat peut subordonner la reconnaissance à
 d'autres conditions.
+151) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+152) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+153) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+154) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+155) Introduit par L du 2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+156) Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
+
+2013 et L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
+157) RSN 832.30
+158) RSN 800.4
+
+33
+
+800.1
 b) obligations
 
 Art. 85 Outre les obligations qui résultent pour elles des articles 79, 80 et 81,
@@ -2226,7 +2602,7 @@ peut raisonnablement exiger d'elles.
 c) gouvernance
 participative
 
-Art. 85a127) 1L’Etat recommande aux institutions qui bénéficient d’un contrat de
+Art. 85a159) 1L’Etat recommande aux institutions qui bénéficient d’un contrat de
 prestations de mettre en place un mode de gouvernance réconciliant la vie au
 travail et la performance organisationnelle, grâce notamment à la mise en place
 d’une politique de gestion participative, de formation et de développement de
@@ -2243,14 +2619,14 @@ Elles procèdent à des auto-évaluations régulières de leur gouvernance
 d) soutien
 financier
 
-Art. 86128) Les institutions reconnues d'utilité publique peuvent bénéficier du
+Art. 86160) Les institutions reconnues d'utilité publique peuvent bénéficier du
 soutien financier des pouvoirs publics.
 
 Section 2: Services de prévention et de conseil, OSAD et autres services
-services extrahospitaliers129)
+services extrahospitaliers161)
 But
 
-Art. 87130) 1L'Etat soutient les structures qui permettent aux personnes
+Art. 87162) 1L'Etat soutient les structures qui permettent aux personnes
 fragilisées de vivre le plus longtemps possible dans un environnement qui leur
 est familier.
 Il encourage et soutient les services qui ont pour but d’offrir à l’ensemble de la
@@ -2259,21 +2635,7 @@ d’information, de conseil, de consultation, de soins et d’accompagnement et 
 soutien à domicile.
 2
 
-Art. 88131)
-126) RSN 800.4
-127) Introduit par L du 23 mai 2023 (FO 2023 N° 23) avec effet au 1 er août 2023
-128) Teneur selon L du 23 mai 2023 (FO 2023 N° 23) avec effet au 1 er août 2023
-129) Teneur selon L du 6 septembre 2006 (FO 2006 N° 69) et L du 1 er novembre 2022 (RSN 800.4;
-
-FO 2022 N° 46) avec effet au 1er janvier 2023
-130) Teneur selon L du 6 septembre 2006 (FO 2006 N° 69) et L du 1 er novembre 2022 (RSN 800.4;
-
-FO 2022 N° 46) avec effet au 1er janvier 2023
-131) Abrogé par L du 6 septembre 2006 (FO 2006 N° 69)
-
-29
-
-800.1
+Art. 88163)
 Autres services
 extrahospitaliers
 
@@ -2281,6 +2643,19 @@ Art. 89 1Sont en outre considérés comme des services extrahospitaliers, les
 structures et organismes qui offrent des prestations en matière de:
 a) psychiatrie et psychothérapie ambulatoires;
 b) ergothérapie, physiothérapie et réadaptation extrahospitalières;
+159) Introduit par L du 23 mai 2023 (FO 2023 N° 23) avec effet au 1 er août 2023
+160) Teneur selon L du 23 mai 2023 (FO 2023 N° 23) avec effet au 1 er août 2023
+161) Teneur selon L du 6 septembre 2006 (FO 2006 N° 69) et L du 1 er novembre 2022 (RSN 800.4;
+
+FO 2022 N° 46) avec effet au 1er janvier 2023
+162) Teneur selon L du 6 septembre 2006 (FO 2006 N° 69) et L du 1 er novembre 2022 (RSN 800.4;
+
+FO 2022 N° 46) avec effet au 1er janvier 2023
+163) Abrogé par L du 6 septembre 2006 (FO 2006 N° 69)
+
+34
+
+800.1
 c) prévention et lutte contre l'alcoolisme et les autres toxicomanies;
 d) prévention et lutte contre les maladies socialement coûteuses;
 e) dépistage et traitement des troubles du langage et des troubles sensoriels.
@@ -2296,15 +2671,15 @@ Art. 90 Le Conseil d'Etat arrête les principes généraux relatifs à l'organis
 et au fonctionnement de l'ensemble des activités définies dans la présente
 section.
 
-Section 2bis132)
-Art. 90a133)
+Section 2bis164)
+Art. 90a165)
 
 Section 3: Etablissements spécialisés
 Etablissements
 pour personnes
 âgées
 
-Art. 91134) 1Les établissements spécialisés au sens de la présente loi sont des
+Art. 91166) 1Les établissements spécialisés au sens de la présente loi sont des
 établissements pour personnes âgées qui revêtent la forme de:
 a) foyers de jour ou de nuit;
 b) pensions;
@@ -2314,11 +2689,11 @@ d) EMS.
 
 Par personnes âgées, on entend des personnes qui sont en principe en âge de
 bénéficier des prestations selon la loi fédérale sur l'assurance-vieillesse et
-survivants (LAVS), du 20 décembre 1946135).
+survivants (LAVS), du 20 décembre 1946167).
 a) foyers de jour
 ou de nuit
 
-Art. 92136) Les foyers sont des établissements qui accueillent des personnes,
+Art. 92168) Les foyers sont des établissements qui accueillent des personnes,
 temporairement ou régulièrement, de jour ou de nuit, pour leur procurer un
 encadrement, des soins ou une animation.
 Le Conseil d’Etat est compétent pour régler le financement et l'accueil en foyers
@@ -2329,26 +2704,29 @@ analogie la loi sur le financement des établissements médico-sociaux
 
 b) pensions
 
-132) Abrogée par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier
-
-2023
-133) Abrogé par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023
-134) Teneur selon L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013, L du 29
-
-septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015 et L du 1er novembre 2022
-(RSN 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
-135) RS 831.10
-136) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 septembre 2015 (FO 2015 N°
-42) avec effet au 1er décembre 2015
-
-30
-
-800.1
-Art. 92a137) 1Les pensions sont des institutions qui hébergent des personnes
+Art. 92a169) 1Les pensions sont des institutions qui hébergent des personnes
 qui sont en principe en âge de bénéficier des prestations selon la loi fédérale
 sur l'assurance-vieillesse et survivants, dont l'état de santé, physique ou
 psychique, exige une prise en charge socio-hôtelière et/ou un encadrement
 psycho-social.
+
+164) Abrogée par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier
+
+2023
+165) Abrogé par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023
+166) Teneur selon L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013, L du 29
+
+septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015 et L du 1er novembre 2022
+(RSN 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
+167) RS 831.10
+168) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 septembre 2015 (FO 2015 N°
+42) avec effet au 1er décembre 2015
+169) Introduit par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 29 mai 2012 (FO 2012
+N° 23) avec effet au 1er janvier 2013
+
+35
+
+800.1
 2
 
 Elles ne sont pas reconnues comme prestataires de soins au sens de la LAMal.
@@ -2361,14 +2739,14 @@ un encadrement psycho-éducatif.
 Le Conseil d’Etat est compétent pour régler le financement et l’hébergement en
 pension, sous forme de contrat de prestations, en application analogique de la
 loi sur le financement des établissements médico-sociaux (LFinEMS), du 28
-septembre 2010138).
+septembre 2010170).
 4
 
-Art. 93 à 93b139)
+Art. 93 à 93b171)
 d) établissements
 médico-sociaux
 
-Art. 94140) Les EMS sont des institutions qui accueillent des personnes qui sont
+Art. 94172) Les EMS sont des institutions qui accueillent des personnes qui sont
 en principe en âge de bénéficier des prestations selon la loi fédérale sur
 l'assurance-vieillesse et survivants, dont l'état de santé, physique ou psychique,
 exige de l'aide et des soins sous surveillance médicale, sans justifier un
@@ -2381,12 +2759,12 @@ soins sans justifier un traitement hospitalier.
 e) homes
 médicalisés
 
-Art. 95141)
+Art. 95173)
 
 Informations
 statistiques
 
-Art. 95a142) 1Les institutions mentionnées à l'article 78, lettre b à d, transmettent
+Art. 95a174) 1Les institutions mentionnées à l'article 78, lettre b à d, transmettent
 au service les informations statistiques nécessaires à la surveillance et au
 pilotage de la planification médico-sociale pour les personnes âgées.
 2
@@ -2397,109 +2775,114 @@ Autres
 établissements
 spécialisés
 
-Art. 96143) Les établissements spécialisés pour enfants et adolescents ou
+Art. 96175) Les établissements spécialisés pour enfants et adolescents ou
 adultes handicapés ou dépendants et les ateliers protégés sont soumis à la
 présente loi pour les prestations qu'ils fournissent dans le domaine de la santé.
 
-137) Introduit par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 29 mai 2012 (FO 2012
-
-N° 23) avec effet au 1er janvier 2013
-138) RSN 832.30
-139) Abrogés par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier
-
-2023
-140) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 28 septembre 2010 (RSN 832.30;
-
-FO 2010 N° 41) avec effet au 1er janvier 2013
-141) Abrogé par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
-
-2013
-142) Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013
-143) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-
-31
-
-800.1
-Section 4: Hôpitaux et cliniques144)
+Section 4: Hôpitaux et cliniques176)
 Définition
 
-Art. 97145) 1Les hôpitaux et les cliniques sont des institutions qui accueillent et
+Art. 97177) 1Les hôpitaux et les cliniques sont des institutions qui accueillent et
 traitent des personnes dont l'état de santé physique, psychique ou mentale
 nécessite des soins aigus, de réadaptation ou des soins palliatifs. Ces
 institutions ont en outre un rôle de formation et de référence pour l'ensemble des
+
+170) RSN 832.30
+171) Abrogés par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier
+
+2023
+172) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 28 septembre 2010 (RSN 832.30;
+
+FO 2010 N° 41) avec effet au 1er janvier 2013
+173) Abrogé par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
+
+2013
+174) Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013
+175) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+176) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
+177) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 29
+
+janvier 2008 (RSN 802.310; FO 2008 N° 11) et L du 2 septembre 2025 (FO 2025 N° 37) avec
+effet au 22 octobre 2025
+
+36
+
+800.1
 professionnels et institutions de la santé du canton. Ils se répartissent dans les
 catégories suivantes:
 a) soins physiques;
 b) soins psychiatriques.
 2
 
-Les cliniques sont des hôpitaux privés, qui ne sont pas répertoriés au sens de
-l'article 41, alinéa 1bis LAMal.
+Abrogé.
+
 Hôpitaux
 répertoriés
 
-Art. 98146) 1Les hôpitaux répertoriés au sens de l'article 41, alinéa 1bis LAMal
+Art. 98178) 1Les hôpitaux répertoriés au sens de l'article 41, alinéa 1bis LAMal
 se répartissent en deux catégories:
 a) les hôpitaux pour soins physiques;
 b) les hôpitaux psychiatriques;
 c) abrogée.
 
 a) hôpitaux pour
-Art. 99147) 1Les hôpitaux pour soins
-soins physiques l'ensemble de la population du canton.
+Art. 99179)
+soins physiques
+
+1
+
+Les hôpitaux pour soins physiques offrent leurs prestations à
+l'ensemble de la population du canton.
+
 b) hôpitaux
 psychiatriques
 
-physiques offrent leurs prestations à
-
-Art. 100148) Les hôpitaux psychiatriques sont des institutions qui accueillent et
+Art. 100180) Les hôpitaux psychiatriques sont des institutions qui accueillent et
 qui traitent des personnes dont l'état de santé psychique ou mental nécessite
 des soins spécifiques.
 2
 
 Ils offrent leurs prestations à l'ensemble de la population du canton.
 
-Art. 101149)
-Art. 101a150)
+Art. 101181)
+Art. 101a182)
 
-Section 4bis: Maison de naissance151)
+Section 4bis: Maison de naissance183)
 Maisons de
 naissance
 
-Art. 102152) Les maisons de naissance sont des institutions qui ont pour
+Art. 102184) Les maisons de naissance sont des institutions qui ont pour
 mission de prendre en charge des accouchements présumés sans
-complications sur un mode ambulatoire ou en permettant un hébergement post
-partum.
+complications sur un mode ambulatoire ou stationnaire, ou en permettant un
+hébergement post-partum.
 
-144) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
-145) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 29
-
-janvier 2008 (RSN 802.310; FO 2008 N° 11)
-146) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 29
-
-janvier 2008 (RSN 802.310; FO 2008 N° 11) et L du 27 septembre 2011 (FO 2011 N° 41) avec
-effet au 1er janvier 2012
-147) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
-148) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-149) Abrogé par L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
-150) Abrogé par L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
-151) Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012
-152) Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012
-
-32
-
-800.1
 Section 5: Institutions parahospitalières et autres institutions
 Institutions
 parahospitalières
 
-Art. 103153) Les institutions parahospitalières fournissent des prestations aux
+Art. 103185) Les institutions parahospitalières fournissent des prestations aux
 membres des professions de la santé et aux institutions pour leurs patients-es
 mais, en principe, sans relation thérapeutique individualisée.
 
 Autres institutions
 
-Art. 104154) 1Les autres institutions sont celles qui fournissent leurs prestations
+178) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 29
+
+janvier 2008 (RSN 802.310; FO 2008 N° 11) et L du 27 septembre 2011 (FO 2011 N° 41) avec
+effet au 1er janvier 2012
+179) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
+180) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+181) Abrogé par L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
+182) Abrogé par L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
+183) Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1er janvier 2012
+184) Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012 et L du
+2 septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+185) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+
+37
+
+800.1
+Art. 104186) 1Les autres institutions sont celles qui fournissent leurs prestations
 à des tiers, pour les patients-es d'autres professionnel-le-s du domaine de la
 santé, ou sans relation thérapeutique individualisée.
 2
@@ -2511,11 +2894,11 @@ sont pas rattachées à un hôpital, et des centres de recherche médicale.
 Section 6: Financement
 En général
 
-Art. 105155) 1Le financement des institutions de santé au sens des articles 77
+Art. 105187) 1Le financement des institutions de santé au sens des articles 77
 et suivants est réglé par la présente loi, sous réserve de:
 a) la loi sur le Réseau hospitalier neuchâtelois (LRHNe), du 19 février 2019;
 b) la loi sur Nomad (LNomad), du 6 septembre 2006;
-c) la loi sur le Centre neuchâtelois de psychiatrie (LCNP), du 29 janvier 2008156);
+c) la loi sur le Centre neuchâtelois de psychiatrie (LCNP), du 29 janvier 2008188);
 d) la loi sur le financement des EMS (LFinEMS), du 28 septembre 2010;
 e) la loi sur AROSS (Accueil Réseau Orientation Santé Social ; LAROSS), du
 28 mars 2023.
@@ -2527,41 +2910,45 @@ Financement des
 prestations de
 soins
 
-Art. 105a157) Le Conseil d’Etat est compétent pour régler le financement:
-a) des soins aigus et de transition au sens de l'article 25a, alinéa 2 LAMal;
-b) du coût résiduel des soins fournis lors d’accueil de jour et de nuit au sens de
-l’article 7a, alinéa 4 de l’ordonnance sur les prestations de l’assurance des
-soins (OPAS), du 29 septembre 1995158);
-c) du coût résiduel des soins de longue durée au sens de l'article 25a, alinéa 2
-LAMal, lorsqu’ils sont fournis par des organisations de soins et d’aide à
-domicile selon l’article 51 OAMal.
-Art. 105b159)
+Art. 105a189) Le Conseil d’Eat est compétent pour régler:
+a) les modalités et le financement des soins aigus et de transition au sens de
+l’article 25a, alinéa 2, LAMal;
+b) le financement du coût résiduel des soins fournis lors d’un accueil de jour et
+de nuit au sens de l’article 7a, alinéa 4, de l’Ordonnance sur les prestations
+de l’assurance des soins (OPAS), du 29 septembre 1995190);
+c) le financement du coût résiduel des soins de longue durée au sens de l’article
+25a LAMal, lorsqu’ils sont fournis par des EMS et des organisations de soins
+et d’aide à domicile selon l’article 51 OAMal.
+Art. 105b191)
 
 Prestations
 d'intérêt général
 
-153) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-154) Teneur selon L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-155) Teneur selon L du 19 février 2019 (RSN 802.4; FO 2019 N° 10) avec effet au 1 er novembre
+Art. 105c192) 1L'Etat peut participer au financement de prestations reconnues
+d'intérêt général au sens de l'article 49, alinéa 3 LAMal, fournies par des
+hôpitaux répertoriés hors canton.
+
+Projets pilotes
+
+Art. 105d193) 1Pour les besoins de la santé publique, le Conseil d'Etat peut
+soutenir la réalisation de projets pilotes proposés par des communes, des
+186) Teneur selon L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+187) Teneur selon L du 19 février 2019 (RSN 802.4; FO 2019 N° 10) avec effet au 1 er novembre
 
 2019, L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023 et
 L du 28 mars 2023 (RSN 800.5 ; FO 2023 N° 18) avec effet au 1er octobre 2023
-156) RSN 802.310
-157) Introduit par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
-2011 et A du 21 février 2011 (FO 2011 N° 8) avec effet rétroactif au 1 er janvier 2011
-158) RS 832.112.31
-159) Abrogé par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023
+188) RSN 802.310
+189) Introduit par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
+2011, A du 21 février 2011 (FO 2011 N° 8) avec effet rétroactif au 1 er janvier 2011 et L du 2
+septembre 2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+190) RS 832.112.31
+191) Abrogé par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023
+192) Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1er janvier 2012
+193) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 
-33
+38
 
 800.1
-Art. 105c160) 1L'Etat peut participer au financement de prestations reconnues
-d'intérêt général au sens de l'article 49, alinéa 3 LAMal, fournies par des
-hôpitaux répertoriés hors canton.
-Projets pilotes
-
-Art. 105d161) 1Pour les besoins de la santé publique, le Conseil d'Etat peut
-soutenir la réalisation de projets pilotes proposés par des communes, des
 institutions ou des responsables de projets, en particulier dans les domaines
 suivants:
 a) prévention et promotion de la santé, ainsi que garantie de la couverture en
@@ -2594,7 +2981,7 @@ Cabinets collectifs
 de médecins ou
 centres de santé
 
-Art. 105e162) 1Le Conseil d'Etat peut octroyer des prêts remboursables, des
+Art. 105e194) 1Le Conseil d'Etat peut octroyer des prêts remboursables, des
 cautionnements ou d'autres aides financières aux communes qui soutiennent la
 création de cabinets collectifs de médecins ou de centres de santé regroupant
 des médecins ainsi que d’autres professionnel-le-s du domaine de la santé au
@@ -2608,38 +2995,35 @@ pour soutenir l'activité régulière.
 
 Il fixe les conditions d'octroi.
 
-Art. 105f163)
+Art. 105f195)
 Hébergement des
 familles d'enfants
 hospitalisés hors
 canton
 
-Art. 105g164) 1Le canton peut participer au financement des coûts liés à
+Art. 105g196) 1Le canton peut participer au financement des coûts liés à
 l'hébergement des familles des enfants hospitalisés hors canton au sens de la
 LAMal.
-
-160) Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012
-161) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
-162) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015 et
-
-modifié par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
-163) Abrogé par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023
-164) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
-
-34
-
-800.1
 2
 
 Le Conseil d'Etat fixe les modalités et les conditions de prise en charge de cet
 hébergement.
 
-CHAPITRE 7A165)
+194) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015 et
+
+modifié par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+195) Abrogé par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023
+196) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+
+39
+
+800.1
+CHAPITRE 7A197)
 Admission des fournisseurs de prestations dans le domaine
 ambulatoire
 Admission
 
-Art. 105h166) 1Tout fournisseur de prestations qui souhaite pratiquer à la charge
+Art. 105h198) 1Tout fournisseur de prestations qui souhaite pratiquer à la charge
 de l’assurance obligatoire des soins (ci-après: AOS) doit être admis par le
 département et est soumis à la surveillance du-de la médecin cantonal-e ou dude la pharmacien-ne cantonal-e, conformément aux articles 10, alinéa 2, lettre
 a, et 11, alinéa 2, lettres a et c.
@@ -2664,7 +3048,7 @@ Limitation de
 l’admission des
 médecins
 
-Art. 105i167) 1Le Conseil d’Etat fixe, dans un ou plusieurs domaines de spécialité
+Art. 105i199) 1Le Conseil d’Etat fixe, dans un ou plusieurs domaines de spécialité
 ou dans certaines régions, les nombres maximaux de médecins qui fournissent
 des prestations ambulatoires à la charge de l’AOS, conformément aux
 dispositions fédérales.
@@ -2681,40 +3065,41 @@ CHAPITRE 8
 Médicaments, dispositifs médicaux, sang et produits sanguins
 Définition
 
-Art. 106168) 1Les termes de médicaments et dispositifs médicaux, de
+Art. 106200) 1Les termes de médicaments et dispositifs médicaux, de
 fabrication, mise sur le marché, distribution, remise, prescription, de pharmacie
 publique, pharmacie d’hôpital, de pro-pharmacie, de formule magistrale, formule
 officinale et formule propre s’entendent au sens des définitions données aux
 articles 4, alinéa 1, et 9, alinéa 2, LPTh.
 On entend par pharmacie d’institution une structure au sein d’une institution
 placée sous la responsabilité d’un-e pharmacien-ne responsable d’une
-2
-
-165) Introduit par L du 6 décembre 2023 (FO 2023 N° 51) avec effet au 1 er janvier 2024
-166) Introduit par L du 6 décembre 2023 (FO 2023 N° 51) avec effet au 1 er janvier 2024
-167) Introduit par L du 6 décembre 2023 (FO 2023 N° 51) avec effet au 1er janvier 2024
-168) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 25 janvier 2005 (FO 2005 N° 10)
-
-avec effet au 1er juin 2005 et L du 20 février 2024 (FO 2024 N° 11) avec effet au 1 er mai 2024
-
-35
-
-800.1
 pharmacie publique ou hospitalière qui fournit des prestations pharmaceutiques
 aux bénéficiaires de l’institution.
-Art. 107169)
+2
+
+Art. 107201)
+197) Introduit par L du 6 décembre 2023 (FO 2023 N° 51) avec effet au 1 er janvier 2024
+198) Introduit par L du 6 décembre 2023 (FO 2023 N° 51) avec effet au 1 er janvier 2024
+199) Introduit par L du 6 décembre 2023 (FO 2023 N° 51) avec effet au 1 er janvier 2024
+200) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 25 janvier 2005 (FO 2005 N° 10)
+
+avec effet au 1er juin 2005 et L du 20 février 2024 (FO 2024 N° 11) avec effet au 1 er mai 2024
+201) Abrogé par L du 24 février 2004 (FO 2004 N° 20)
+
+40
+
+800.1
 Application des
 accords
 intercantonaux
 
-Art. 108170)
+Art. 108202)
 
 Régime des
 autorisations
 a) autorisation
 d’exploiter
 
-Art. 109171) 1Quiconque souhaite exploiter une pharmacie publique, d’hôpital
+Art. 109203) 1Quiconque souhaite exploiter une pharmacie publique, d’hôpital
 ou d’institution, ou une droguerie doit être au bénéfice d’une autorisation
 d’exploiter délivrée par le département.
 2
@@ -2731,7 +3116,7 @@ b) autorisation de
 remettre des
 médicaments
 
-Art. 109a172) 1Quiconque remet des médicaments doit posséder une
+Art. 109a204) 1Quiconque remet des médicaments doit posséder une
 autorisation cantonale délivrée par le département (art. 30, al. 1, LPTh).
 L’autorisation est délivrée si les conditions relatives aux qualifications
 professionnelles sont remplies et s’il existe un système d’assurance qualité
@@ -2751,7 +3136,7 @@ d’administrer
 des
 médicaments
 
-Art. 109b173) Le Conseil d’Etat peut prévoir d’autoriser des personnes dûment
+Art. 109b205) Le Conseil d’Etat peut prévoir d’autoriser des personnes dûment
 formées à administrer des médicaments soumis à ordonnance au sens de
 l’article 24, alinéa 3, LPTh.
 
@@ -2760,29 +3145,15 @@ cantonale de
 fabriquer des
 médicaments
 
-Art. 110174) 1Le département délivre les autorisations pour les différents modes
+Art. 110206) 1Le département délivre les autorisations pour les différents modes
 de fabrication des médicaments au sens de l’article 9, alinéa 2, lettre a à cbis,
 LPTh lorsqu’elles sont requises conformément à l’article 8 de l’Ordonnance sur
 les autorisations dans le domaine des médicaments (OAMéd), du 14 novembre
-2018175).
+2018207).
 Le Conseil d’Etat fixe les conditions d’autorisation des différents modes de
 fabrication des médicaments (art. 8, al. 5, OAMéd).
 2
 
-169) Abrogé par L du 24 février 2004 (FO 2004 N° 20)
-170) Abrogé par L du 24 février 2004 (FO 2004 N° 20)
-171) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 5 novembre 2019 (FO 2019 N° 47)
-
-avec effet au 1er janvier 2020 et L du 20 février 2024 (FO 2024 N° 11) avec effet au 1 er mai
-2024
-172) Introduit par L du 20 février 2024 (FO 2024 N° 11) avec effet au 1 er mai 2024
-173) Introduit par L du 20 février 2024 (FO 2024 N° 11) avec effet au 1 er mai 2024
-174) Teneur selon L du 20 février 2024 (FO 2024 N° 20) avec effet au 1 er mai 2024
-175) RS 812.212.1
-
-36
-
-800.1
 3
 
 Le-la pharmacien-ne cantonal-e peut collecter les données auprès des
@@ -2791,13 +3162,27 @@ pharmacies ou autres fabricants sur les médicaments visés à l’article 9, al
 Vente par
 correspondance
 
-Art. 110a176)
+Art. 110a208)
 interdite.
 
 1
 
 La vente par correspondance de médicaments est en principe
 
+202) Abrogé par L du 24 février 2004 (FO 2004 N° 20)
+203) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 5 novembre 2019 (FO 2019 N° 47)
+
+avec effet au 1er janvier 2020 et L du 20 février 2024 (FO 2024 N° 11) avec effet au 1 er mai
+2024
+204) Introduit par L du 20 février 2024 (FO 2024 N° 11) avec effet au 1 er mai 2024
+205) Introduit par L du 20 février 2024 (FO 2024 N° 11) avec effet au 1 er mai 2024
+206) Teneur selon L du 20 février 2024 (FO 2024 N° 20) avec effet au 1 er mai 2024
+207) RS 812.212.1
+208) Introduit par L du 24 février 2004 (FO 2004 N° 20)
+
+41
+
+800.1
 2
 
 Une autorisation est toutefois délivrée par le département aux conditions
@@ -2809,7 +3194,7 @@ d) une surveillance médicale suffisante de l'action du médicament est garantie
 Autorisation;
 conditions d'octroi
 
-Art. 110b177) 1Celui qui demande une autorisation de vente par
+Art. 110b209) 1Celui qui demande une autorisation de vente par
 correspondance pour des médicaments doit être au bénéfice d'une autorisation
 délivrée par le département l'habilitant à exploiter une pharmacie publique.
 2
@@ -2835,7 +3220,7 @@ du domaine de la santé.
 Retrait des
 autorisations
 
-Art. 110c178) 1Les autorisations délivrées conformément aux articles 109, 110
+Art. 110c210) 1Les autorisations délivrées conformément aux articles 109, 110
 et 110a sont retirées si les conditions de leur octroi ne sont plus réunies, si leurs
 titulaires manquent gravement à leurs devoirs professionnels ou si la
 surveillance révèle d'autres manquements graves dans la gestion de la
@@ -2848,20 +3233,24 @@ définitivement ou pour un temps déterminé.
 
 Le retrait de l'autorisation est publié dans la Feuille officielle.
 
-176) Introduit par L du 24 février 2004 (FO 2004 N° 20)
-177) Introduit par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 5 novembre 2019 (FO
-
-2019 N° 47) avec effet au 1er janvier 2020
-178) Introduit par L du 4 novembre 2008 (FO 2008 N° 52)
-
-37
-
-800.1
 Médicaments
 
-Art. 111179) 1Les professionnel-le-s du domaine de la santé sont autorisé-e-s à
+Art. 111211) 1Les professionnel-le-s du domaine de la santé sont autorisé-e-s à
 prescrire des médicaments dans les limites de leurs compétences et selon les
 conditions du droit fédéral et cantonal.
+
+209) Introduit par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 5 novembre 2019 (FO
+
+2019 N° 47) avec effet au 1er janvier 2020
+210) Introduit par L du 4 novembre 2008 (FO 2008 N° 52)
+211) Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
+
+2013, L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020 et L du 20 février
+2024 (FO 2024 N° 11) avec effet au 1er mai 2024
+
+42
+
+800.1
 2
 
 La pro-pharmacie est interdite, sauf sur dérogation du département accordée
@@ -2886,7 +3275,7 @@ publicité s'y rapportant.
 Formules propres
 à l'établissement
 
-Art. 112180) Le-la titulaire d'une autorisation d'exploiter une pharmacie ou une
+Art. 112212) Le-la titulaire d'une autorisation d'exploiter une pharmacie ou une
 droguerie peut fabriquer et remettre des médicaments qui sont préparés en
 petite quantité d'après une formule propre à l’établissement (art. 9, al. 2, let. c,
 LPTh). Ils-elles doivent avoir obtenu au préalable une autorisation de la
@@ -2898,7 +3287,7 @@ applicables au
 sang et aux
 produits sanguins
 
-Art. 113181) 1Les institutions qui ne font que stocker du sang ou des produits
+Art. 113213) 1Les institutions qui ne font que stocker du sang ou des produits
 sanguins doivent posséder une autorisation d'exploitation délivrée par le
 département conformément à l'article 34, alinéa 4, LPTh.
 2
@@ -2910,7 +3299,7 @@ sont remplies;
 b) s'il existe un système approprié d'assurance de la qualité.
 Contrôles
 
-Art. 114182) Le-la pharmacien-ne cantonal-e effectue des contrôles réguliers
+Art. 114214) Le-la pharmacien-ne cantonal-e effectue des contrôles réguliers
 dans les lieux où sont fabriqués, entreposés ou remis des produits
 thérapeutiques (médicaments, dispositifs médicaux, sang et produits sanguins)
 afin de s’assurer que les conditions requises sont respectées.
@@ -2918,21 +3307,7 @@ afin de s’assurer que les conditions requises sont respectées.
 Fausses
 ordonnances
 
-179) Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
-
-2013, L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020 et L du 20 février
-2024 (FO 2024 N° 11) avec effet au 1er mai 2024
-180) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 5 novembre 2019 (FO 2019 N° 47)
-avec effet au 1er janvier 2020 et L du 20 février 2004 (FO 2024 N° 11) avec effet au 1 er mai
-2024
-181) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 20 février 2004 (FO 2024 N° 11)
-avec effet au 1er mai 2024
-182) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-
-38
-
-800.1
-Art. 115183)
+Art. 115215)
 cantonal-e.
 
 1
@@ -2941,12 +3316,27 @@ Les ordonnances falsifiées sont remises au-à la pharmacien-ne
 
 Afin d’empêcher l'utilisation d'ordonnances falsifiées contenant la prescription
 d'un médicament soumis à la loi fédérale sur les stupéfiants et les substances
-psychotropes (LStup), du 3 octobre 1951184), le-la pharmacien-ne cantonal-e
+psychotropes (LStup), du 3 octobre 1951216), le-la pharmacien-ne cantonal-e
 peut, après vérification, communiquer aux pharmaciens-nes et/ou aux médecins
-du canton l’identité, l’adresse et la date de naissance du-de la patient-e figurant
-sur une ordonnance falsifiée, de même que les médicaments prescrits.
 2
 
+212) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 5 novembre 2019 (FO 2019 N° 47)
+
+avec effet au 1er janvier 2020 et L du 20 février 2004 (FO 2024 N° 11) avec effet au 1 er mai
+2024
+213) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 20 février 2004 (FO 2024 N° 11)
+avec effet au 1er mai 2024
+214) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+215) Teneur selon L du 30 novembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015, L du
+5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020 et L du 20 février 2024 (FO
+2024 N° 11) avec effet au 1er mai 2024
+216) RS 812.121
+
+43
+
+800.1
+du canton l’identité, l’adresse et la date de naissance du-de la patient-e figurant
+sur une ordonnance falsifiée, de même que les médicaments prescrits.
 Les destinataires de l’information ne peuvent utiliser les données à d’autres fins
 que celles d’empêcher l’utilisation d’ordonnances falsifiées contenant la
 prescription d'un médicament au sens de l'alinéa 2.
@@ -2961,7 +3351,7 @@ ces informations aux autorités compétentes d’autres cantons.
 
 La Convention intercantonale relative à la protection des données et à la
 transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE), du 9 mai
-2012185), est applicable.
+2012217), est applicable.
 6
 
 Le-la pharmacien-ne cantonal-e dénonce le cas au Ministère public.
@@ -2971,7 +3361,7 @@ médicaments
 psychotropes et
 stimulants
 
-Art. 116186) 1Avec le consentement du-de la patient-e, le-la soignant-e peut
+Art. 116218) 1Avec le consentement du-de la patient-e, le-la soignant-e peut
 requérir l'aide des autorités de santé pour limiter, en cas d'abus manifeste,
 l'accès de l'intéressé aux médicaments psychotropes et stimulants.
 2
@@ -2981,10 +3371,10 @@ pas nécessaire.
 
 CHAPITRE 9
 Mesures sanitaires d'urgence
-Section 1: Organisation et prise en charge des soins préhospitaliers187)
+Section 1: Organisation et prise en charge des soins préhospitaliers219)
 Principe
 
-Art. 116a188) 1Le Conseil d'Etat exerce la haute surveillance sur l'organisation
+Art. 116a220) 1Le Conseil d'Etat exerce la haute surveillance sur l'organisation
 et la coordination de la prise en charge des soins préhospitaliers dans le canton.
 Il informe le Grand Conseil sur l’organisation de la prise en charge des soins
 préhospitaliers une fois par législature, dans le cadre du rapport, au sens de
@@ -2995,35 +3385,32 @@ Centrale
 d'alarme et
 d'engagement
 
-Art. 116b189) 1Le Conseil d'Etat organise et assure l'exploitation et le
+Art. 116b221) 1Le Conseil d'Etat organise et assure l'exploitation et le
 financement d'une centrale sanitaire d'alarme et d'engagement.
-
-183) Teneur selon L du 30 novembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015, L du
-
-5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020 et L du 20 février 2024 (FO
-2024 N° 11) avec effet au 1er mai 2024
-184) RS 812.121
-185) RSN 150.30
-186) Abrogé par L du 24 février 2004 (FO 2004 N° 20), modifié par L du 30 novembre 2015 (FO
-2015 N° 42) avec effet au 1er décembre 2015 et L du 5 novembre 2019 (FO 2019 N° 47) avec
-effet au 1er janvier 2020
-187) Teneur selon L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014
-188) Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014 et modifié par L
-du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
-189) Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014
-
-39
-
-800.1
 2
 
 Il peut déléguer l'exploitation de la centrale à un tiers par un contrat de droit
 public ou privé.
 
-Section 1bis: Transports de patients-es190)
+Section 1bis: Transports de patients-es222)
 Principe
 
-Art. 117191) 1Les communes assurent le service officiel d'ambulances et les
+217) RSN 150.30
+218) Abrogé par L du 24 février 2004 (FO 2004 N° 20), modifié par L du 30 novembre 2015 (FO
+
+2015 N° 42) avec effet au 1er décembre 2015 et L du 5 novembre 2019 (FO 2019 N° 47) avec
+effet au 1er janvier 2020
+219) Teneur selon L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014
+220) Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014 et modifié par L
+du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+221) Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014
+222) Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014 et modifié par L
+du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+
+44
+
+800.1
+Art. 117223) 1Les communes assurent le service officiel d'ambulances et les
 autres services de transport de patients-es. Elles peuvent se grouper à cet effet,
 ou recourir à des organismes privés.
 1bis
@@ -3075,25 +3462,23 @@ des institutions et des personnes concernées.
 Suspension des
 droits
 
-Art. 121192) Le libre choix du-de la médecin et de l'institution de prise en charge
+Art. 121224) Le libre choix du-de la médecin et de l'institution de prise en charge
 est suspendu en cas d'intervention du service sanitaire coordonné ou de
 catastrophe.
-190) Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014 et modifié par L
 
-du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
-191) Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015 et L
+223) Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015 et L
 
 du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-192) Teneur selon L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+224) Teneur selon L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 
-40
+45
 
 800.1
 CHAPITRE 10
 Dispositions
 pénales,
 mesures
-disciplinaires et voies de droit193)
+disciplinaires et voies de droit225)
 Séquestre et
 confiscation
 
@@ -3101,13 +3486,13 @@ administratives,
 
 mesures
 
-Art. 122194) 1Les infractions à la présente loi et à ses dispositions d'exécution,
+Art. 122226) 1Les infractions à la présente loi et à ses dispositions d'exécution,
 commises intentionnellement ou par négligence, sont punies de l'amende de
 500 francs à 100.000 francs.
 2
 
 Le séquestre et la confiscation sont régis par le code de procédure pénale
-suisse (CPP), du 5 octobre 2007195).
+suisse (CPP), du 5 octobre 2007227).
 3
 
 En cas de vente, le produit des biens confisqués est versé à l'Etat.
@@ -3115,7 +3500,7 @@ En cas de vente, le produit des biens confisqués est versé à l'Etat.
 Mesures
 administratives
 
-Art. 123196) 1Les autorités compétentes prennent toute mesure propre à faire
+Art. 123228) 1Les autorités compétentes prennent toute mesure propre à faire
 cesser un état de fait contraire au droit.
 2
 
@@ -3134,7 +3519,7 @@ sont pas de la compétence d'une autre autorité.
 Les coûts de ces mesures sont à la charge des personnes responsables.
 
 Mesures
-Art. 123a197) 1En cas de violation des dispositions du droit fédéral et/ou
+Art. 123a229) 1En cas de violation des dispositions du droit fédéral et/ou
 disciplinaires
 cantonal régissant les professions du domaine de la santé par des
 a) professionnelle-s du domaine professionnel-le-s au sens de l'article 53, l'autorité de surveillance au sens de
@@ -3157,18 +3542,19 @@ b) une interdiction définitive de pratiquer pour tout ou partie du champ d'acti
 En cas de violation des devoirs professionnels énoncés à l'article 70, seules
 peuvent être prononcées les mesures disciplinaires visées à l'alinéa 1 du
 présent article.
-193) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
-194) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85), L du 4 novembre 2008 (FO 2008 N° 52)
+225) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+226) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85), L du 4 novembre 2008 (FO 2008 N° 52)
 
 avec effet au 1er avril 2009 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier
 2011
-195) RS 312.1
-196) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du 2
-novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-197) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et modifié par
+227) RS 312.1
+228) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009, L du 2
+novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du 2 septembre 2025 (FO
+2025 N° 37) avec effet immédiat
+229) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et modifié par
 L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 
-41
+46
 
 800.1
 4
@@ -3190,18 +3576,22 @@ de pratique.
 
 Abrogé.
 
-b) responsables
-des institutions
+b) institutions et
+leurs
+responsables
 
-Art. 123b198) 1En cas de violation des dispositions de la présente loi et de ses
-dispositions d'exécution par des institutions au sens des articles 77 et suivants
+Art. 123b230) 1En cas de violation des dispositions de la présente loi et de ses
+dispositions d’exécution par des institutions au sens des articles 77 et suivants
 ou par des pharmacies ou drogueries au sens des articles 109 et suivants, les
-autorités compétentes pour prononcer des mesures disciplinaires à l'encontre
-de leurs responsables sont les suivantes:
-a) le-la médecin cantonal-e et le-la pharmacien-ne cantonal-e, s'agissant des
-avertissement, blâme et amende jusqu'à 20.000 francs;
-b) le service, s'agissant des avertissement, blâme et amende jusqu'à 50.000
-francs;
+autorités compétentes pour prononcer des mesures disciplinaires à l’encontre
+de leurs responsables ou des personnes morales qui les chapeautent sont les
+suivantes:
+a) le-la médecin cantonal-e et le-la pharmacien-ne cantonal-e, s’agissant des
+avertissements, blâmes et amendes jusqu’à 20'000 francs;
+b) le service, s’agissant des avertissements, blâmes et amendes jusqu’à
+50'000 francs;
+c) le département, s’agissant des avertissements, blâmes et amendes jusqu’à
+100'000 francs.
 2
 
 L'amende peut être prononcée en sus du retrait de l'autorisation au sens des
@@ -3213,38 +3603,37 @@ mesure provisionnelle, limiter l'autorisation, l'assortir de charges ou la retir
 4
 
 Les mesures disciplinaires peuvent en particulier être accompagnées de
-l'injonction de suivre une formation complémentaire ou de procéder aux
+l’injonction de suivre une formation complémentaire ou de procéder aux
 aménagements nécessaires pour se mettre en conformité avec les conditions
-liées à l'autorisation.
+liées à l’autorisation ou avec les exigences liées à la planification hospitalière.
 Prescription
 
-Art. 124199) Les dispositions prévues à l'article 46 de la loi fédérale sur les
+Art. 124231) Les dispositions prévues à l'article 46 de la loi fédérale sur les
 professions médicales universitaires (LPMéd), du 23 juin 2006, en matière de
 prescription sont applicables par analogie à la présente loi et à ses dispositions
 d'exécution.
 
-CHAPITRE 10A200)
+CHAPITRE 10A232)
 Procédure – voies de droit
 Généralités
 
-Art. 124a201) La procédure et les voies de droit sont régies par la loi sur la
+Art. 124a233) La procédure et les voies de droit sont régies par la loi sur la
 procédure et la juridiction administratives (LPJA), du 27 juin 1979.
+230) Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009 et modifié par
 
-Recours
-
-198) Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009 et modifié par
-
-L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
-199) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
-200) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-201) Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009 et modifié par
-
+L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020 et L du 2 septembre
+2025 (FO 2025 N° 37) avec effet au 22 octobre 2025
+231) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
+232) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+233) Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009 et modifié par
 L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 
-42
+47
 
 800.1
-Art. 124b202) 1Les décisions du Conseil d'Etat prises en application de l'article
+Recours
+
+Art. 124b234) 1Les décisions du Conseil d'Etat prises en application de l'article
 109, alinéa 2, peuvent faire l'objet d'un recours au Tribunal cantonal.
 2
 
@@ -3266,11 +3655,11 @@ Les décisions prises par la commission cantonale de contrôle psychiatrique en
 application de l'article 37a, alinéa 5 peuvent faire l'objet d'un recours au
 département, puis au Tribunal cantonal.
 
-CHAPITRE 10B203)
+CHAPITRE 10B235)
 Emoluments
 Principe
 
-Art. 124c204) Le Conseil d’Etat détermine les prestations soumises à
+Art. 124c236) Le Conseil d’Etat détermine les prestations soumises à
 émoluments et fixe le montant de ceux-ci.
 
 CHAPITRE 11
@@ -3310,13 +3699,13 @@ d) installations
 Art. 128 Les installations, l'équipement et l'aménagement des institutions
 devront être adaptés dans le délai fixé par le Conseil d'Etat.
 
-202) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et modifié
+234) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et modifié
 
-par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
-203) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
-204) Introduit par L du 29 septembre 2015 (FO 2010 N° 42) avec effet au 1er janvier 2015
+par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+235) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+236) Introduit par L du 29 septembre 2015 (FO 2010 N° 42) avec effet au 1er janvier 2015
 
-43
+48
 
 800.1
 Dispositions
@@ -3331,36 +3720,36 @@ Modification de la
 LESPA
 
 Art. 130 1Les articles 5, 6, 13, alinéa 1, et 16 de la loi sur les établissements
-spécialisés pour personnes âgées (LESPA), du 21 mars 1972205), sont abrogés
+spécialisés pour personnes âgées (LESPA), du 21 mars 1972237), sont abrogés
 et remplacés par les dispositions suivantes:
-Art. 5 206)
-Art. 6 207)
-Art. 13 208)
-Art. 16 209)
+Art. 5 238)
+Art. 6 239)
+Art. 13 240)
+Art. 16 241)
 2
 
 La loi sur les établissements spécialisés pour personnes âgées est complétée
 par les articles 13a et 19a suivants:
-Art. 13a 210)
-Art. 19a 211)
+Art. 13a 242)
+Art. 19a 243)
 3
 
 Les articles 27 et 28 de la loi sur les établissements spécialisés pour personnes
 âgées sont abrogés.
-Abrogation du droit Art. 131212)
+Abrogation du droit Art. 131244)
 antérieur
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
-a) l'article 31 du code pénal neuchâtelois, du 20 novembre 1940213);
+a) l'article 31 du code pénal neuchâtelois, du 20 novembre 1940245);
 b) abrogée;
-c) la loi sur la police sanitaire, du 17 novembre 1959214);
-d) la loi sur l'exercice des professions médicales, du 21 mai 1952215);
-e) la loi sur les vaccinations, du 28 février 1961216);
+c) la loi sur la police sanitaire, du 17 novembre 1959246);
+d) la loi sur l'exercice des professions médicales, du 21 mai 1952247);
+e) la loi sur les vaccinations, du 28 février 1961248);
 f) la loi sur la protection et la surveillance des personnes atteintes d'affections
-mentales, du 17 novembre 1936217);
+mentales, du 17 novembre 1936249);
 g) la loi sur le traitement, la surveillance et l'internement des personnes atteintes
-d'alcoolisme, du 21 mai 1952218).
+d'alcoolisme, du 21 mai 1952250).
 
 Référendum
 
@@ -3370,38 +3759,37 @@ Promulgation
 
 Art. 133 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi.
+237) RSN 832.30
+238) Texte inséré dans ladite loi
+239) Texte inséré dans ladite loi
+240) Texte inséré dans ladite loi
+241) Texte inséré dans ladite loi
+242) Texte inséré dans ladite loi
+243) Texte inséré dans ladite loi
+244) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+245) RSN 312.0
+246) RLN II 812
+247) RLN II 379
+248) RLN III 24
+249) RLN I 663
+250) RLN II 386
+
+49
+
+800.1
 2
 
 Il fixe la date de son entrée en vigueur.
 
-205) RSN 832.30
-206) Texte inséré dans ladite loi
-207) Texte inséré dans ladite loi
-208) Texte inséré dans ladite loi
-209) Texte inséré dans ladite loi
-210) Texte inséré dans ladite loi
-211) Texte inséré dans ladite loi
-212) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-213) RSN 312.0
-214) RLN II 812
-215) RLN II 379
-216) RLN III 24
-217) RLN I 663
-218) RLN II 386
-
-44
-
-800.1
-
 Loi promulguée par le Conseil d'Etat le 13 décembre 1995.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
 
-Disposition transitoire à la modification du 29 mai 2012219)
+Disposition transitoire à la modification du 29 mai 2012251)
 Les familles d'accueil qui sont autorisées à accueillir des résidents au moment
 de l'entrée en vigueur de la modification du 29 mai 2012 restent au bénéfice de
 cette autorisation pour une durée maximale de trois ans après l'entrée en
 vigueur.
-Dispositions finales à la modification du 10 avril 2013220)
+Dispositions finales à la modification du 10 avril 2013252)
 1
 
 En cas de délégation de la gestion de la centrale sanitaire d'alarme et
@@ -3414,14 +3802,14 @@ Dans un délai d'un an dès l'entrée en vigueur de la modification de ladite lo
 de la faisabilité et de l'opportunité de confier à un organisme du canton la gestion
 d'une centrale sanitaire d'alarme et d'engagement commune aux domaines
 sanitaire et du feu.
-Disposition finale à la modification du 29 septembre 2015221)
+Disposition finale à la modification du 29 septembre 2015253)
 Article premier En dérogation à l'alinéa 2 des dispositions finales de la
 modification du 10 avril 2013, le Conseil d'Etat rédigera, d'ici fin 2016, un rapport
 rendant compte notamment de la faisabilité et de l'opportunité de confier à un
 organisme du canton la gestion d'une centrale sanitaire d'alarme et
 d'engagement commune aux domaines sanitaire et du feu, éventuellement à
 celui de la police.
-Dispositions transitoires à la modification du 24 juin 2020222)
+Dispositions transitoires à la modification du 24 juin 2020254)
 1
 
 Les données enregistrées avant 2003 par le registre cantonal des tumeurs sont
@@ -3432,12 +3820,12 @@ Pour assurer la cohérence des données dans le temps, le registre est autorisé
 à traiter toutes les données relatives aux cas de tumeurs diagnostiqués avant le
 1er janvier 2020. Leur traitement est soumis à l’ancien droit.
 
-219) FO 2012 N° 23
-220) FO 2013 N° 18
-221) FO 2015 N° 42
-222) FO 2020 N° 28
+251) FO 2012 N° 23
+252) FO 2013 N° 18
+253) FO 2015 N° 42
+254) FO 2020 N° 28
 
-45
+50
 
 800.1
 TABLE DES MATIERES
@@ -3452,6 +3840,7 @@ Champ d'application ............................................................
 Collaboration ....................................................................................
 Réserves .........................................................................................
 
+Article
 1
 2
 3
@@ -3529,9 +3918,6 @@ discernement ...................................................................
 Procréation médicalement assistée .................................................
 Stérilisation ......................................................................................
 Castration ........................................................................................
-46
-
-Article
 
 28
 29
@@ -3540,6 +3926,7 @@ Article
 31
 32
 33
+51
 
 800.1
 Interruption de grossesse non punissable ........................................
@@ -3595,6 +3982,7 @@ Section 1: Professions réglementées
 Professions du domaine de la santé .................................................
 Professionnel-le-s du domaine de la santé ......................................
 Droit d’exercer .................................................................................
+52
 
 34
 35
@@ -3640,7 +4028,6 @@ Droit d’exercer ..............................................................
 52
 53
 53a
-47
 
 800.1
 Principe de l’autorisation de pratique ...............................................
@@ -3676,8 +4063,6 @@ c) autres exceptions ...........................................................
 8. Obligation de porter secours ........................................................
 9. Formation continue ......................................................................
 10.Compérage .................................................................................
-
-48
 
 54
 54a
@@ -3742,45 +4127,105 @@ Autorisation ...................................................................
 78
 79
 
+53
+
 800.1
 Dossier ............................................................................................
 Archivage des dossiers ....................................................................
 Surveillance .....................................................................................
 Retrait de l'autorisation ....................................................................
-Planification
-a) en général ...................................................................................
-b) au sens de la LAMal ....................................................................
-Equipements techniques lourds ........................................................
-Abrogé ..............................................................................................
+Section 1bis: Planifications
+A. En général
+Principes ..........................................................................................
+B. Planification médico-sociale
+PMS .................................................................................................
+C. Planification hospitalière
+1. Généralités
+Processus de planification ...............................................................
+Planification intercantonale ...............................................................
+Volumes de prestations maximaux ...................................................
+2. Conditions d’admission
+Conditions d’admission .....................................................................
+Conditions de travail adéquates ........................................................
+3. Obligations incombant aux institutions hospitalières inscrites sur la
+liste hospitalières
+Maintien des conditions d’admission .................................................
+Admission des patient-e-s .................................................................
+Dossier patient informatisé et cybersanté .........................................
+Transparence et accès aux données ................................................
+Pérennité de l’institution ....................................................................
+Exigences comptables ......................................................................
+Tarifs et codage ................................................................................
+Implications en matière de santé publique ........................................
+Droits des patient-e-s ........................................................................
+Développement durable ....................................................................
+a) principe ......................................................................................
+b) formation, insertion et intégration professionnelle........................
+c) valorisation des ressources locales .............................................
+Cessation d’activité ...........................................................................
+D. Formalisation des mandats
+Principe.............................................................................................
+EMS ..................................................................................................
+Institutions hospitalières ....................................................................
+Section 1ter: Equipements médico-technique lourds
+Autorisation de mise en service ........................................................
+Section 1quater: Reconnaissance d’utilité publique
 Institutions d'utilité publique .............................................................
 a) reconnaissance ...........................................................................
 b) obligations ...................................................................................
 c) gouvernance participative ............................................................
 d) soutien financier ..........................................................................
+Section 2: Services de prévention et de conseil, services d'aide et de
+soins à domicile et autres services extrahospitaliers
+But ...................................................................................................
+Abrogé .............................................................................................
+
+54
 
 80
 80a
 81
 82
+
 83
 83a
+
 83b
 83c
+83d
+83e
+83f
+
+83g
+83h
+83i
+83j
+83k
+83l
+83m
+83n
+83o
+83p
+83q
+83r
+83s
+83t
+83u
+83v
+83w
 84
 84
 85
 85a
 86
 
-Section 2: Services de prévention et de conseil, services d'aide et de
-soins à domicile et autres services extrahospitaliers
-But ...................................................................................................
-Abrogé .............................................................................................
+87
+88
+
+800.1
 Autres services extrahospitaliers ......................................................
 Organisation et fonctionnement .......................................................
 
-87
-88
 89
 90
 
@@ -3844,19 +4289,15 @@ En général ...................................................................
 Financement des prestations de soins .............................................
 Abrogé .............................................................................................
 Prestations d'intérêt général .............................................................
-
-105
-105a
-105b
-105c
-49
-
-800.1
 Projets pilotes ..................................................................................
 Cabinets collectifs de médecins ou centres de santé ........................
 Abrogé .............................................................................................
 Hébergement des familles d'enfants hospitalisés hors canton .........
 
+105
+105a
+105b
+105c
 105d
 105e
 105f
@@ -3867,6 +4308,10 @@ Admission des fournisseurs de prestations dans le domaine
 ambulatoire
 Admission ........................................................................................
 Limitation de l’admission des médecins ...........................................
+
+105h
+105i
+
 CHAPITRE 8
 Médicaments, dispositifs médicaux, sang et produits sanguins
 Définition ..........................................................................................
@@ -3874,11 +4319,21 @@ Régime des autorisations ......................................................
 a) autorisation d’exploiter .................................................................
 b) autorisation de remettre des médicaments ..................................
 c) autorisation d’administrer des médicaments ................................
+
+106
+109
+109
+109a
+109b
+
+55
+
+800.1
 d) autorisation cantonale de fabriquer des médicaments .................
 Vente par correspondance ...............................................................
 Autorisation; conditions d'octroi ........................................................
 Retrait des autorisations ..................................................................
-Médicaments ..................................................................................
+Médicaments ...................................................................................
 Formules propres à l'établissement ..................................................
 Dispositions particulières applicables au sang
 et aux produits sanguins ...................................................................
@@ -3886,17 +4341,6 @@ Contrôles .....................................................................
 Fausses ordonnances ......................................................................
 Abus de médicaments psychotropes et stimulants ...........................
 
-106
-109
-109
-109a
-109b
-110
-110a
-110b
-110c
-111
-112
 113
 114
 115
@@ -3937,21 +4381,23 @@ Séquestre et confiscation .....................................................
 Mesures administratives ..................................................................
 Mesures disciplinaires
 a) professionnel-le-s du domaine de la santé ..................................
-b) responsables des institutions .......................................................
+b) institutions et leurs responsables ..................................................
 Mesures disciplinaires
-50
+Prescription ......................................................................................
 
-105h
-105i
+56
+
+110
+110a
+110b
+110c
+111
+112
 
 122
 123
 123a
 123b
-
-800.1
-Prescription ......................................................................................
-
 124
 
 CHAPITRE 10A
@@ -3974,8 +4420,6 @@ d) installations ...............................................................
 Dispositions d'application .................................................................
 Modification de la LESPA .................................................................
 Abrogation du droit antérieur ............................................................
-Référendum .....................................................................................
-Promulgation ....................................................................................
 
 125
 125
@@ -3985,7 +4429,12 @@ Promulgation ...................................................................
 129
 130
 131
+
+800.1
+Référendum .....................................................................................
+Promulgation ....................................................................................
+
 132
 133
 
-51
+57
