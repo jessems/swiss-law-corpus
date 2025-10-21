@@ -4,8 +4,8 @@ sr: "0.730.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734"
 title: "Traité du 17 décembre 1994 sur la Charte de l'énergie (avec annexes, décisions et acte final)"
 lang: "fr"
-version: "2025-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20251002/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20251002-fr-xml-2.xml"
+version: "2025-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20251022/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20251022-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Traité<br>sur la Charte de l’énergie
 
 Conclu à Lisbonne le 17 décembre 1994<br>Approuvé par l’Assemblée fédérale le 14 décembre 1995[^1]<br>Instrument de ratification déposé par la Suisse le 19 septembre 1996<br>Entré en vigueur pour la Suisse le 16 avril 1998
 
-(État le 2 octobre 2025)
+(État le 22 octobre 2025)
 
 *Préambule*
 
@@ -31,27 +31,27 @@ considérant la Charte européenne de l’énergie adoptée par le moyen du docu
 
 rappelant que toutes les parties signataires du document de clôture de la Conférence de La Haye se sont engagées à poursuivre les objectifs et à respecter les principes de la Charte européenne de l’énergie ainsi qu’à mettre en œuvre et à élargir leur coopération, le plus rapidement possible, en négociant de bonne foi un traité et des protocoles sur la Charte de l’énergie, et désireuses de donner aux engagements contenus dans cette charte une base juridique internationale sûre et contraignante,
 
-désireuses également d’établir le cadre structurel nécessaire à la mise en œuvre des principes énoncés dans la Charte européenne de l’énergie,
+désireuses également d’établir le cadre structurel nécessaire à la mise en œuvre des principes énoncés dans la Charte européenne de l’énergie,[^2]
 
 souhaitant mettre en œuvre le concept de base de l’initiative de la Charte européenne de l’énergie, qui est de catalyser la croissance économique par des mesures destinées à libéraliser les investissements et les échanges en matière d’énergie,
 
 affirmant que les parties contractantes attachent la plus grande importance à l’application effective et complète du traitement national et du traitement de la nation la plus favorisée et que ces engagements seront appliqués à la réalisation des investissements conformément à un traité complémentaire,
 
-considérant l’objectif de libéralisation progressive des échanges internationaux et le principe de non-discrimination dans les échanges internationaux tels qu’énoncés dans l’accord instituant l’Organisation mondiale du commerce[^2] et tels que prévus par ailleurs dans le présent traité,
+considérant l’objectif de libéralisation progressive des échanges internationaux et le principe de non-discrimination dans les échanges internationaux tels qu’énoncés dans l’accord instituant l’Organisation mondiale du commerce[^3] et tels que prévus par ailleurs dans le présent traité,
 
-déterminées à éliminer progressivement les obstacles techniques, administratifs et autres au commerce de matières et de produits énergétiques et des équipements liés à l’énergie[^3],
+déterminées à éliminer progressivement les obstacles techniques, administratifs et autres au commerce de matières et de produits énergétiques et des équipements liés à l’énergie[^4],
 
-envisageant l’adhésion future à l’Organisation mondiale du commerce des parties contractantes qui n’en sont actuellement pas membres[^4], et soucieuses de prévoir un régime commercial transitoire qui aide ces parties contractantes et n’entrave pas leur préparation à cette adhésion,
+envisageant l’adhésion future à l’Organisation mondiale du commerce des parties contractantes qui n’en sont actuellement pas membres[^5], et soucieuses de prévoir un régime commercial transitoire qui aide ces parties contractantes et n’entrave pas leur préparation à cette adhésion,
 
-conscientes des droits et obligations de certaines parties contractantes qui sont également membres de l’Organisation mondiale du commerce[^5],
+conscientes des droits et obligations de certaines parties contractantes qui sont également membres de l’Organisation mondiale du commerce[^6],
 
 considérant les règles de concurrence concernant les fusions, les monopoles, les pratiques contraires à la concurrence et l’abus de position dominante,
 
-considérant également le Traité sur la non-prolifération des armes nucléaires[^6], les directives applicables à l’exportation de matières, d’équipements et de technologies nucléaires et les autres obligations ou clauses interprétatives relatives à la non-prolifération internationale en matière de nucléaire,
+considérant également le Traité sur la non-prolifération des armes nucléaires[^7], les directives applicables à l’exportation de matières, d’équipements et de technologies nucléaires et les autres obligations ou clauses interprétatives relatives à la non-prolifération internationale en matière de nucléaire,
 
 reconnaissant la nécessité d’accroître au maximum l’efficacité de l’exploration, de la production, de la conversion, du stockage, du transport, de la distribution et de l’utilisation de l’énergie,
 
-rappelant la Convention-cadre des Nations Unies sur les changements climatiques[^7], la Convention sur la pollution atmosphérique transfrontière à longue distance[^8] et ses protocoles, ainsi que d’autres accords internationaux en matière d’environnement comportant des aspects liés à l’énergie, et
+rappelant la Convention-cadre des Nations Unies sur les changements climatiques[^8], la Convention sur la pollution atmosphérique transfrontière à longue distance[^9] et ses protocoles, ainsi que d’autres accords internationaux en matière d’environnement comportant des aspects liés à l’énergie, et
 
 reconnaissant qu’il est de plus en plus urgent de prendre des mesures visant à protéger l’environnement, y compris des mesures concernant le déclassement des installations énergétiques et l’élimination des déchets, et d’adopter, à l’échelon international, des objectifs et des critères à ces fins,
 
@@ -66,8 +66,8 @@ Tels qu’ils sont employés dans le présent traité, les termes qui suivent on
 - 1) «Charte» désigne la Charte européenne de l’énergie adoptée par le moyen du document de clôture de la Conférence de La Haye sur la Charte européenne de l’énergie, signé à La Haye le 17 décembre 1991; la signature du document de clôture est considérée comme valant signature de la Charte.
 - 2) «Partie contractante» désigne tout État ou toute organisation d’intégration économique régionale qui a accepté d’être lié par le présent traité et à l’égard duquel ou de laquelle celui-ci est en vigueur.
 - 3) «Organisation d’intégration économique régionale» désigne toute organisation constituée par des États à laquelle ils ont transféré des compétences dans des domaines déterminés, dont certains sont régis par le présent traité, y compris le pouvoir de prendre des décisions qui les lient dans ces domaines.
-- 4) [^9] «Matières et produits énergétiques», selon le système harmonisé de l’Organisation mondiale des douanes et la nomenclature combinée des Communautés européennes, désigne les éléments figurant aux annexes EM I ou EM II.
-- 4<sup>bis</sup>)<sup>[^10]</sup> «Équipements liés à l’énergie», selon le système harmonisé de l’Organisation mondiale des douanes désigne les éléments figurant aux annexes EQ I ou EQ II.
+- 4) [^10] «Matières et produits énergétiques», selon le système harmonisé de l’Organisation mondiale des douanes et la nomenclature combinée des Communautés européennes, désigne les éléments figurant aux annexes EM I ou EM II.
+- 4<sup>bis</sup>)<sup>[^11]</sup> «Équipements liés à l’énergie», selon le système harmonisé de l’Organisation mondiale des douanes désigne les éléments figurant aux annexes EQ I ou EQ II.
 - 5) «Activité économique du secteur de l’énergie» désigne toute activité économique relative à l’exploitation, à l’extraction, au raffinage, à la production, au stockage, au transport terrestre, à la transmission, à la distribution, à l’échange, à la commercialisation et à la vente de matières ou de produits énergétiques, exceptés ceux qui figurent à l’annexe Nl, ou relative à la diffusion de chaleur dans des locaux multiples.
 - 6)
   «Investissement» désigne tout type d’avoir détenu ou contrôlé directement ou indirectement par un investisseur et comprenant:
@@ -93,7 +93,7 @@ Tels qu’ils sont employés dans le présent traité, les termes qui suivent on
   - a) le territoire qui relève de sa souveraineté, étant entendu que ce territoire inclut les terres, les eaux intérieures et les eaux territoriales, et
   - b) sous réserve du droit international de la mer et en conformité avec celui-ci: la mer, les fonds marins et leur sous-sol sur lesquels cette partie contractante exerce des droits souverains et sa juridiction.
 - En ce qui concerne les organisations d’intégration économique régionale qui sont parties contractantes, on entend par «zone» la zone des États membres de cette organisation conformément aux dispositions contenues dans l’acte constitutif de cette organisation.
-- 11)[^11]a) «OMC» désigne l’Organisation mondiale du commerce instituée par l’accord instituant l’Organisation mondiale du commerce.
+- 11)[^12]a) «OMC» désigne l’Organisation mondiale du commerce instituée par l’accord instituant l’Organisation mondiale du commerce.
   - b) «Accord OMC» désigne l’accord instituant l’Organisation mondiale du commerce, ses annexes et les décisions, déclarations et mémorandums d’accord d’interprétation y relatifs, tels que corrigés, amendés ou modifiés ultérieurement.
   - c) «GATT 1994» désigne l’accord général sur les tarifs douaniers et le commerce tel que spécifié à l’annexe 1A de l’accord instituant l’Organisation mondiale du commerce, tel que corrigé, amendé ou modifié ultérieurement.
 - 12) «Propriété intellectuelle» comprend les droits d’auteur et les droits connexes, les marques commerciales, les indications géographiques, les dessins et modèles industriels, les brevets, les topographies des circuits intégrés et la protection d’informations non divulguées
@@ -109,15 +109,15 @@ Le présent traité établit un cadre juridique destiné à promouvoir la coopé
 
 ###### Art. 3 Marchés internationaux
 
-Les parties contractantes œuvrent en vue de promouvoir l’accès aux marchés internationaux des matières et produits énergétiques et des équipements liés à l’énergie[^12] à des conditions commerciales et, de manière générale, de développer un marché ouvert et concurrentiel de l’énergie.
+Les parties contractantes œuvrent en vue de promouvoir l’accès aux marchés internationaux des matières et produits énergétiques et des équipements liés à l’énergie[^13] à des conditions commerciales et, de manière générale, de développer un marché ouvert et concurrentiel de l’énergie.
 
-###### Art. 4 Non-dérogation à l’accord OMC[^13]
+###### Art. 4 Non-dérogation à l’accord OMC[^14]
 
-Aucune disposition du présent traité ne déroge, dans les relations entre parties contractantes qui sont membres de l’OMC[^14], aux dispositions de l’accord OMC telles qu’elles sont appliquées entre ces parties contractantes.
+Aucune disposition du présent traité ne déroge, dans les relations entre parties contractantes qui sont membres de l’OMC[^15], aux dispositions de l’accord OMC telles qu’elles sont appliquées entre ces parties contractantes.
 
 ###### Art. 5 Mesures d’investissement liées au commerce
 
-<sup>1.</sup> Aucune partie contractante ne peut appliquer des mesures d’investissement liées au commerce qui sont incompatibles avec les dispositions des art. III ou XI du GATT 1994[^15]; cette disposition s’entend sans préjudice des droits et obligations des parties contractantes découlant de l’accord OMC ainsi que l’art. 29.
+<sup>1.</sup> Aucune partie contractante ne peut appliquer des mesures d’investissement liées au commerce qui sont incompatibles avec les dispositions des art. III ou XI du GATT 1994[^16]; cette disposition s’entend sans préjudice des droits et obligations des parties contractantes découlant de l’accord OMC ainsi que l’art. 29.
 
 <sup>2.</sup>
 
@@ -420,7 +420,7 @@ Aux fins du présent article:
 
 ###### Art. 20 Transparence
 
-<sup>1.</sup> Les lois, règlements, décisions judiciaires et mesures administratives d’application générale qui affectent les échanges de matières et produits énergétiques ou d’équipements liés à l’énergie[^16] font partie, aux termes de l’art. 29, par. 2, point a), des mesures qui sont sujettes aux disciplines de transparence de l’accord OMC pertinents.
+<sup>1.</sup> Les lois, règlements, décisions judiciaires et mesures administratives d’application générale qui affectent les échanges de matières et produits énergétiques ou d’équipements liés à l’énergie[^17] font partie, aux termes de l’art. 29, par. 2, point a), des mesures qui sont sujettes aux disciplines de transparence de l’accord OMC pertinents.
 
 <sup>2.</sup> Les lois, règlements, décisions judiciaires et mesures administratives d’application générale qui sont rendues effectifs par une partie contractante, ainsi que les accords en vigueur entre les parties contractantes qui affectent d’autres matières couvertes par le présent traité, sont également publiés rapidement de manière à permettre aux parties contractantes et aux investisseurs d’en prendre connaissance. Les dispositions du présent paragraphe n’imposent pas à une partie contractante de divulguer des informations confidentielles si cette divulgation empêche l’application du droit ou est contraire de toute autre manière à l’intérêt public ou porte préjudice aux intérêts commerciaux légitimes de tout investisseur.
 
@@ -444,7 +444,7 @@ Les par. 2 et 7 de l’art. 10 s’appliquent aux mesures fiscales des parties c
 - a) pour l’imposition d’obligations de la nation la plus favorisée par rapport aux avantages accordés par une partie contractante en application des dispositions fiscales d’une convention, d’un accord ou d’un arrangement tels que visés au par. 7, point a) ii), ou résultant de l’adhésion d’une organisation d’intégration économique régionale, ou
 - b) à une mesure fiscale visant à assurer la perception effective d’impôts, sauf lorsque cette mesure établit une discrimination arbitraire à l’encontre d’un investisseur d’une autre partie contractante ou restreint de manière arbitraire les avantages accordés en vertu des dispositions en matière d’investissement contenues dans le présent traité.
 
-<sup>4.</sup> L’art. 29, par. 2 à 8[^17], s’applique aux mesures fiscales autres que les impôts pour le revenu ou la fortune.
+<sup>4.</sup> L’art. 29, par. 2 à 8[^18], s’applique aux mesures fiscales autres que les impôts pour le revenu ou la fortune.
 
 - 5. a) L’art. 13 s’applique aux impôts.
 - b)
@@ -558,14 +558,14 @@ Si un différend de ce type n’a pu être réglé conformément aux disposition
 
 Si un investisseur choisit de soumettre le différend en vue de son règlement, conformément au par. 2, point c), il donne son consentement par écrit pour que le différend soit porté devant:
 
-- a) i) le Centre international pour le règlement des différends relatifs aux investissements, créé en application de la Convention pour le règlement des différends relatifs aux investissements entre États et ressortissants d’autres États, du 18 mars 1965[^18], ci-après dénommée «convention CIRDI», si la partie contractante de l’investisseur et la partie contractante partie au différend sont toutes deux parties à la convention CIRDI, ou
+- a) i) le Centre international pour le règlement des différends relatifs aux investissements, créé en application de la Convention pour le règlement des différends relatifs aux investissements entre États et ressortissants d’autres États, du 18 mars 1965[^19], ci-après dénommée «convention CIRDI», si la partie contractante de l’investisseur et la partie contractante partie au différend sont toutes deux parties à la convention CIRDI, ou
   - ii) le Centre international pour le règlement des différends relatifs aux investissements, créé en application de la convention visée au point a), sur la base du règlement du mécanisme supplémentaire pour l’administration des procédures par le Secrétariat du Centre, ci-après dénommé «règlement du mécanisme supplémentaire», si la partie contractante de l’investisseur ou la partie contractante partie au différend, mais non les deux, et partie à la convention CIRDI;
 - b) à un arbitre unique ou à un tribunal d’arbitrage ad hoc constitué sur la base du règlement d’arbitrage de la Commission des Nations Unies pour le droit commercial international (CNUDCI), ou
 - c) à une procédure d’arbitrage sous l’égide de l’Institut d’arbitrage de la Chambre de commerce de Stockholm.
 - 5. a)
   Le consentement prévu au par. 3, ainsi que le consentement écrit de l’investisseur donné en application du par. 4, sont considérés comme satisfaisant aux exigences suivantes:
   - i) l’existence d’un consentement écrit des parties à un différend aux fins du chap. II de la convention CIRDI et du règlement du mécanisme supplémentaire;
-  - ii) l’existence d’un accord par écrit aux fins de l’art. II de la Convention des Nations Unies pour la reconnaissance et l’exécution des sentences arbitrales étrangères, faite à New York le 10 juin 1958[^19], ci-après dénommée «convention de New York», et
+  - ii) l’existence d’un accord par écrit aux fins de l’art. II de la Convention des Nations Unies pour la reconnaissance et l’exécution des sentences arbitrales étrangères, faite à New York le 10 juin 1958[^20], ci-après dénommée «convention de New York», et
   - iii) l’existence d’un accord par écrit des parties à un contrat aux fins de l’article 1<sup>er</sup> du règlement d’arbitrage de la CNUDCI.
 - b) Tout arbitrage effectué en vertu du présent article se déroule à la demande de l’une des parties au différend dans un État qui est partie à la convention de New York. Les réclamations soumises à l’arbitrage conformément aux présentes dispositions sont considérées comme découlant d’une relation ou d’une transaction commerciale aux fins de l’art. 1 de ladite convention.
 
@@ -604,9 +604,9 @@ Les différends entre les parties contractantes relatifs à l’application ou �
 
 # Partie VI Dispositions transitoires
 
-###### Art. 29[^20] Dispositions provisoires concernant les matières liées au commerce
+###### Art. 29[^21] Dispositions provisoires concernant les matières liées au commerce
 
-<sup>1.</sup> Les dispositions du présent article s’appliquent au commerce de matières et de produits énergétiques et d’équipements liés à l’énergie aussi longtemps qu’une partie contractante n’est pas membre de l’OMC[^21].
+<sup>1.</sup> Les dispositions du présent article s’appliquent au commerce de matières et de produits énergétiques et d’équipements liés à l’énergie aussi longtemps qu’une partie contractante n’est pas membre de l’OMC[^22].
 
 - 2. a) Le commerce des matières et produits énergétiques et des équipements liés à l’énergie entre des parties contractantes dont l’une au moins n’est pas membre de l’OMC est régi, sous réserve du point b) et des exceptions et règles prévues à l’annexe W, par les dispositions de l’accord OMC, telles qu’appliquées et pratiquées, en ce qui concerne les matières et produits énergétiques et les équipements liés à l’énergie, par les membres de l’OMC entre eux, comme si toutes les parties contractantes étaient membres de l’OMC.
 - b) Ce commerce avec une partie contractante qui est un État ayant fait partie de l’ancienne Union des républiques socialistes soviétiques peut toutefois être régi, sous réserve des dispositions de l’annexe TFU, par un accord entre deux ou plusieurs de ces États, jusqu’au 1<sup>er</sup> décembre 1999 ou jusqu’à l’admission de cette partie contractante à l’OMC, la date la plus proche étant retenue.
@@ -619,7 +619,7 @@ Toute modification apportée à ces droits et autres taxes appliqués ou liés �
 
 Chaque partie contractante s’efforce de ne pas augmenter les droits de douane ou autres taxes perçus à l’importation ou à l’exportation:
 
-- a) dans le cas des importations de matières et produits énergétiques énumérés à l’annexe EM I ou d’équipements liés à l’énergie énumérés à l’annexe EQ I et décrits à la partie I du programme concernant la partie contractante visée à l’art. II du GATT 1994[^22], au-delà du niveau indiqué dans ce programme, si la partie contractante est membre de l’OMC;
+- a) dans le cas des importations de matières et produits énergétiques énumérés à l’annexe EM I ou d’équipements liés à l’énergie énumérés à l’annexe EQ I et décrits à la partie I du programme concernant la partie contractante visée à l’art. II du GATT 1994[^23], au-delà du niveau indiqué dans ce programme, si la partie contractante est membre de l’OMC;
 - b) dans le cas des exportations de matières et de produits énergétiques énumérés à l’annexe EM I ou d’équipements liés à l’énergie énumérés à l’annexe EQ I, ainsi que de leurs importations, si la partie contractante n’est pas membre de l’OMC, au-delà du niveau notifié le plus récemment au Secrétariat, à moins que les dispositions applicables en vertu du par. 2, point a), ne l’autorisent.
 
 <sup>5.</sup>
@@ -733,9 +733,9 @@ La Conférence de la Charte exécute les tâches suivantes:
 - k) elle autorise la négociation d’accords d’association et examine et approuve ou adopte le texte de ceux-ci;
 - l) elle examine et adopte le texte des amendements du présent traité;
 - m) elle examine et adopte les amendements et les modifications techniques des annexes du présent traité;
-- n)[^23] elle examine et approuve la liste des signataires figurant aux annexes BR ou BRQ ou dans les deux;
-- o)[^24] elle examine et approuve l’ajout à l’annexe EM II d’éléments figurant à l’annexe EM I et leur suppression de l’annexe EM I ainsi que l’ajout à l’annexe EQ II d’éléments figurant à l’annexe EQ I et leur suppression de l’annexe EQ I;.
-- p)[^25] elle nomme le Secrétaire général et prend toutes les décisions nécessaires pour l’établissement et le fonctionnement du Secrétariat, y compris la structure, le nombre de membres du personnel et les conditions de travail des fonctionnaires et agents.
+- n)[^24] elle examine et approuve la liste des signataires figurant aux annexes BR ou BRQ ou dans les deux;
+- o)[^25] elle examine et approuve l’ajout à l’annexe EM II d’éléments figurant à l’annexe EM I et leur suppression de l’annexe EM I ainsi que l’ajout à l’annexe EQ II d’éléments figurant à l’annexe EQ I et leur suppression de l’annexe EQ I;.
+- p)[^26] elle nomme le Secrétaire général et prend toutes les décisions nécessaires pour l’établissement et le fonctionnement du Secrétariat, y compris la structure, le nombre de membres du personnel et les conditions de travail des fonctionnaires et agents.
 
 <sup>4.</sup> Dans l’accomplissement de sa mission, la Conférence de la Charte, agissant par l’entremise du Secrétariat, coopère avec les services et programmes d’autres institutions et organisations ayant une compétence reconnue dans les matières qui se rapportent aux objectifs du présent traité, et elle fait le plus grand usage, d’une manière aussi économique et efficace que possible, de ces services et programmes.
 
@@ -766,10 +766,10 @@ L’unanimité des parties contractantes présentes et votantes à la réunion d
 - a) d’adopter des amendements du présent traité autres que des amendements des art. 34 et 35 et de l’annexe T;
 - b) d’approuver les adhésions au présent traité, en vertu de l’art. 41, d’États ou d’organisations d’intégration économique régionale qui n’étaient pas signataires de la Charte au 16 juin 1995;
 - c) d’autoriser la négociation d’accords d’association et d’approuver ou d’adopter le texte de ceux-ci;
-- d) d’approuver les adaptations des annexes EM, NI, W[^26] et B;
+- d) d’approuver les adaptations des annexes EM, NI, W[^27] et B;
 - e) d’adopter les modifications techniques des annexes du présent traité, et
 - f) d’approuver les nominations, par le Secrétaire général, des membres de jurys visés à l’annexe D par. 7.
-- g) [^27] elle approuve l’ajout à l’annexe EM II d’éléments figurant à l’annexe EM I et leur suppression de l’annexe EM I ainsi que l’ajout à l’annexe EQ II d’éléments figurant à l’annexe EQ I et leur suppression de l’annexe EQ I;
+- g) [^28] elle approuve l’ajout à l’annexe EM II d’éléments figurant à l’annexe EM I et leur suppression de l’annexe EM I ainsi que l’ajout à l’annexe EQ II d’éléments figurant à l’annexe EQ I et leur suppression de l’annexe EQ I;
 
 Les parties contractantes font tous les efforts nécessaires pour parvenir à un accord par consensus sur toute question requérant leur décision aux termes du présent traité. Si un accord ne peut être dégagé par consensus, les par. 2 à 5 s’appliquent.
 
@@ -777,7 +777,7 @@ Les parties contractantes font tous les efforts nécessaires pour parvenir à un
 
 <sup>3.</sup> Les décisions concernant les questions visées à l’art. 34, par. 7, sont adoptées à la majorité des trois quarts des parties contractantes.
 
-<sup>4.</sup> Sauf dans les cas indiqués au par. 1, points a) à g)[^28] et aux par. 2 et 3, et sous réserve du par. 6, les décisions prévues par le présent traité sont adoptées à la majorité des trois quarts des parties contractantes présentes et votantes à la réunion de la Conférence de la Charte appelée à statuer sur ces questions.
+<sup>4.</sup> Sauf dans les cas indiqués au par. 1, points a) à g)[^29] et aux par. 2 et 3, et sous réserve du par. 6, les décisions prévues par le présent traité sont adoptées à la majorité des trois quarts des parties contractantes présentes et votantes à la réunion de la Conférence de la Charte appelée à statuer sur ces questions.
 
 <sup>5.</sup> Aux fins du présent article, on entend par «parties contractantes présentes et votantes» les parties contractantes qui sont présentes et qui expriment un vote affirmatif ou négatif, étant entendu que la Conférence de la Charte peut adopter des règles de procédure permettant aux parties contractantes de prendre ces décisions par correspondance.
 
@@ -1040,8 +1040,8 @@ Aux fins de la présente annexe, «Ex» a été inclus pour indiquer que la desc
 |  | Ex 39.19 | Feuilles, bandes, rubans, pellicules et autres formes plates, auto-adhésifs, en matières plastiques, même en rouleaux: |  |
 |---|---|---|---|
 |  |  | Ex 3919.10 | – En rouleaux d’une largeur n’excédant pas 20 cm– destinés à la protection des oléoducs ou gazoducs et des conduites sous-marines |
-|  | Ex 73.04<sup>(*)</sup>[^29] | Tubes, tuyaux et profilés creux, sans soudure, en fer (à l’exclusion de la fonte) ou en acier: |  |
-|  |  | 7304.10 | – Tubes et tuyaux des types utilisés pour oléoducs ou gazoducs– Tubes et tuyaux de cuvelage ou de production et tiges de forage, des types utilisés pour l’extraction du pétrole ou du gaz:[^30] |
+|  | Ex 73.04<sup>(*)</sup>[^30] | Tubes, tuyaux et profilés creux, sans soudure, en fer (à l’exclusion de la fonte) ou en acier: |  |
+|  |  | 7304.10 | – Tubes et tuyaux des types utilisés pour oléoducs ou gazoducs– Tubes et tuyaux de cuvelage ou de production et tiges de forage, des types utilisés pour l’extraction du pétrole ou du gaz:[^31] |
 |  |  | 7304.21<sup>1</sup> | – Tiges de forage |
 |  |  | 7304.29<sup>1</sup> | – autres |
 |  | Ex 73.05 | Autres tubes et tuyaux (soudés ou rivés, par exemple), de section circulaire, d’un diamètre extérieur excédant 406,4 mm, en fer ou en acier: |  |
@@ -1065,7 +1065,7 @@ Aux fins de la présente annexe, «Ex» a été inclus pour indiquer que la desc
 |  |  |  | – calorifuge |
 |  | Ex 73.11 | Récipients pour gaz comprimés ou liquéfiés, en fonte, fer ou acier |  |
 |  |  |  | – d’une capacité supérieure à 1000 l |
-|  | Ex 73.12<sup>(*)</sup>[^31] | Torons, câbles, tresses, élingues et articles similaires, en fer ou en acier, non isolés pour l’électricité. |  |
+|  | Ex 73.12<sup>(*)</sup>[^32] | Torons, câbles, tresses, élingues et articles similaires, en fer ou en acier, non isolés pour l’électricité. |  |
 |  |  | Ex 7312.10 | – Torons et câbles |
 |  |  |  | – Câbles revêtus, non revêtus ou zingués d’un type utilisé dans le secteur de l’énergie |
 |  | Ex 73.26 | Autres ouvrages en fer ou en acier |  |
@@ -1085,9 +1085,9 @@ Aux fins de la présente annexe, «Ex» a été inclus pour indiquer que la desc
 |  |  |  | – Cartouches ou tubes pour les éléments de combustibles nucléaires |
 |  | Ex 82.07 | Outils interchangeables pour outillage à main, mécanique ou non, ou pour machines-outils (à emboutir, à estamper, à poinçonner, à tarauder, à fileter, à percer, à aléser, à brocher, à fraiser, à tourner, à visser, par exemple), y compris les filières pour l’étirage ou le filage (extrusion) des métaux, ainsi que les outils de forage ou de sondage. |  |
 |  |  |  | – Outils de forage ou de sondage: |
-|  |  | 8207.13[^32] | – avec partie travaillante <br>en cermets |
+|  |  | 8207.13[^33] | – avec partie travaillante <br>en cermets |
 |  |  | 8207.19 | – autres, y compris les parties |
-|  | Ex 83.07<sup>(*)</sup>[^33] | Tuyaux flexibles en métaux communs, même avec leurs accessoires: |  |
+|  | Ex 83.07<sup>(*)</sup>[^34] | Tuyaux flexibles en métaux communs, même avec leurs accessoires: |  |
 |  |  |  | – Pour une utilisation exclusive dans les puits de pétrole et de gaz |
 |  | 84.01 | Réacteurs nucléaires; éléments combustibles (cartouches) non irradiés pour réacteurs nucléaires; machines et appareils pour la séparation isotopique |  |
 |  | 84.02 | Chaudières à vapeur (générateurs de vapeur), autres que les chaudières pour le chauffage central conçues pour produire à la fois de l’eau chaude et de la vapeur à basse pression; chaudières dites «à eau surchauffée». |  |
@@ -1095,7 +1095,7 @@ Aux fins de la présente annexe, «Ex» a été inclus pour indiquer que la desc
 |  | 84.04 | Appareils auxiliaires pour chaudières des n<sup>os</sup> 8402 ou 8403 (économiseurs, surchauffeurs, appareils de ramonage ou de récupération des gaz, par exemple); condenseurs pour machines à vapeur. |  |
 |  | 84.05 | Générateurs de gaz à l’air ou de gaz à l’eau, avec ou sans leurs épurateurs; générateurs d’acétylène et générateurs similaires de gaz, par procédé à l’eau, avec ou sans leurs épurateurs. |  |
 |  | Ex 84.06 | Turbines à vapeur |  |
-|  |  |  | – autres turbines[^34]: |
+|  |  |  | – autres turbines[^35]: |
 |  |  | 8406.81<sup>8</sup> | – d’une puissance excédant <br>40 MW |
 |  |  | 8406.82<sup>8</sup> | – d’une puissance n’excédant pas 40 MW |
 |  |  | 8406.90 | – Parties |
@@ -1105,7 +1105,7 @@ Aux fins de la présente annexe, «Ex» a été inclus pour indiquer que la desc
 |  | Ex 84.09 | Parties reconnaissables comme étant exclusivement ou principalement destinées aux moteurs des nos 8407 ou 8408. |  |
 |  |  | 8409.99 | – autres |
 |  | 84.10 | Turbines hydrauliques, roues hydrauliques et leurs régulateurs. |  |
-|  | 84.11<sup>(*)</sup>[^35] | Turboréacteurs, turbopropulseurs et autres turbines à gaz. |  |
+|  | 84.11<sup>(*)</sup>[^36] | Turboréacteurs, turbopropulseurs et autres turbines à gaz. |  |
 |  | 84.13<sup>(*)</sup> | Pompes pour liquides, même comportant un dispositif mesureur; élévateurs à liquides. |  |
 |  | Ex 84.14<sup>(*)</sup> | Pompes à air ou à vide, compresseurs d’air ou d’autres gaz et ventilateurs; hottes aspirantes à extraction ou à recyclage, à ventilateur incorporé, même filtrantes. |  |
 |  |  |  | – Ventilateurs: |
@@ -1123,7 +1123,7 @@ Aux fins de la présente annexe, «Ex» a été inclus pour indiquer que la desc
 |  |  |  | – autres matériel, machines et appareils pour la production du froid; pompes à chaleur: |
 |  |  | 8418.61 | – Groupes à compression pour la production du froid, dont le condenseur est constitué par un échangeur de chaleur |
 |  |  | 8418.69 | – autres |
-|  | Ex 84.19<sup>(*)</sup>[^36] | Appareils et dispositifs, même chauffés électriquement, pour le traitement de matières par des opérations impliquant un changement de température telles que le chauffage, la cuisson, la torréfaction, la distillation, la rectification, la stérilisation, la pasteurisation, l’étuvage, le séchage, l’évaporation, la vaporisation, la condensation ou le refroidissement, autres que les appareils domestiques; chauffe-eau non électriques, à chauffage instantané ou à accumulation. |  |
+|  | Ex 84.19<sup>(*)</sup>[^37] | Appareils et dispositifs, même chauffés électriquement, pour le traitement de matières par des opérations impliquant un changement de température telles que le chauffage, la cuisson, la torréfaction, la distillation, la rectification, la stérilisation, la pasteurisation, l’étuvage, le séchage, l’évaporation, la vaporisation, la condensation ou le refroidissement, autres que les appareils domestiques; chauffe-eau non électriques, à chauffage instantané ou à accumulation. |  |
 |  |  | 8419.50 | – Échangeurs de chaleur |
 |  |  | 8419.60 | – Appareils et dispositifs pour la liquéfaction de l’air ou d’autres gaz |
 |  |  |  | – autres appareils et dispositifs: |
@@ -1156,13 +1156,13 @@ Aux fins de la présente annexe, «Ex» a été inclus pour indiquer que la desc
 |  |  |  | – pour la prospection ou l’exploitation de gisements de pétrole et de gaz |
 |  | Ex 84.31 | Parties reconnaissables comme étant exclusivement ou principalement destinées aux machines ou appareils des nos 8425 à 8430. |  |
 |  |  |  | – Seulement pour les machines couvertes |
-|  | 84.71<sup>(*)</sup>[^37] | Machines automatiques de traitement de l’information et leurs unités; lecteurs magnétiques ou optiques, machines de mise d’informations sur support sous forme codée et machines de traitement de ces informations, non dénommés ni compris ailleurs. |  |
+|  | 84.71<sup>(*)</sup>[^38] | Machines automatiques de traitement de l’information et leurs unités; lecteurs magnétiques ou optiques, machines de mise d’informations sur support sous forme codée et machines de traitement de ces informations, non dénommés ni compris ailleurs. |  |
 |  | Ex 84.74 | Machines et appareils à trier, cribler, séparer, laver, concasser, broyer, mélanger ou malaxer les terres, pierres, minerais ou autres matières minérales solides (y compris les poudres et les pâtes); machines à agglomérer, former ou mouler les combustibles minéraux solides, les pâtes céramiques, le ciment, le plâtre ou autres matières minérales en poudre ou en pâte; machines à former les moules de fonderie en sable. |  |
 |  |  | 8474.10 | – Machines et appareils à trier, cribler, séparer ou laver |
 |  |  | 8474.20 | – Machines et appareils à concasser, broyer ou pulvériser |
 |  |  | Ex 8474.90 | – Parties |
 |  |  |  | – coulées ou moulées en fonte, fer ou acier |
-|  | Ex 84.79<sup>(*)</sup> | Machines et appareils mécaniques ayant une fonction propre, non dénommés ni compris ailleurs dans le présent chapitre[^38] |  |
+|  | Ex 84.79<sup>(*)</sup> | Machines et appareils mécaniques ayant une fonction propre, non dénommés ni compris ailleurs dans le présent chapitre[^39] |  |
 |  |  |  | – autres machines et appareils: |
 |  |  | Ex 8479.89 | – autres |
 |  |  |  | – Soutènement marchant hydraulique pour mines |
@@ -1175,9 +1175,9 @@ Aux fins de la présente annexe, «Ex» a été inclus pour indiquer que la desc
 |  | Ex 84.83 | Arbres de transmission (y compris les arbres à cames et les vilebrequins) et manivelles; paliers et coussinets; engrenages et roues de friction; broches filetées à billes ou à rouleaux; réducteurs, multiplicateurs et variateurs de vitesse; y compris les convertisseurs de couple; volants et poulies, y compris les poulies à moufles; embrayages et organes d’accouplement, y compris les joints d’articulation. |  |
 |  |  | Ex 8483.40 | – Engrenages et roues de friction, autres que les simples roues et autres organes élémentaires de transmission; broches filetées à billes ou à rouleaux; réducteurs, multiplicateurs et variateurs de vitesse, y compris les convertisseurs de couple. |
 |  |  |  | – Éléments de transmission exclusivement pour les dispositifs de pompage immergés dans l’industrie du pétrole et du gaz |
-|  | Ex 84.84<sup>(*)</sup>[^39] | Joints métalloplastiques; jeux ou assortiments de joints de composition différente présentés en pochettes, enveloppes ou emballages analogues; joints d’étanchéité mécaniques. |  |
+|  | Ex 84.84<sup>(*)</sup>[^40] | Joints métalloplastiques; jeux ou assortiments de joints de composition différente présentés en pochettes, enveloppes ou emballages analogues; joints d’étanchéité mécaniques. |  |
 |  |  | 8484.10 | – Joints métalloplastiques |
-|  |  | 8484.20[^40] | – Joints d’étanchéité mécaniques |
+|  |  | 8484.20[^41] | – Joints d’étanchéité mécaniques |
 |  | 85.01<sup>(*)</sup> | Moteurs et machines génératrices, électriques <br>(à l’exclusion des groupes électrogènes). |  |
 |  | 85.02<sup>(*)</sup> | Groupes électrogènes et convertisseurs rotatifs électriques. |  |
 |  | 85.03<sup>(*)</sup> | Parties reconnaissables comme étant exclusivement ou principalement destinées aux machines ou appareils des n<sup>os</sup> 8501 ou 8502. |  |
@@ -1192,7 +1192,7 @@ Aux fins de la présente annexe, «Ex» a été inclus pour indiquer que la desc
 |  |  | 8504.40 | – Convertisseurs statiques |
 |  |  | 8504.50 | – autres bobines de réactance et autres selfs |
 |  |  | 8504.90 | Parties |
-|  | Ex 85.07<sup>(*)</sup>[^41] | Accumulateurs électriques, y compris leurs séparateurs, même de forme carrée ou rectangulaire. |  |
+|  | Ex 85.07<sup>(*)</sup>[^42] | Accumulateurs électriques, y compris leurs séparateurs, même de forme carrée ou rectangulaire. |  |
 |  |  |  | – À l’exclusion de l’utilisation pour les secteurs non énergétiques |
 |  | 85.14 | Fours électriques industriels ou de laboratoires, y compris ceux fonctionnant par induction ou par pertes diélectriques; autres appareils industriels ou de laboratoires pour le traitement thermique des matières par induction ou par pertes diélectriques. |  |
 |  | Ex 85.26<sup>(*)</sup> | Appareils de radiodétection et de radiosondage (radar), appareils de radionavigation et appareils de radiotélécommande: |  |
@@ -1254,11 +1254,11 @@ Aux fins de la présente annexe, «Ex» a été inclus pour indiquer que la desc
 |  |  | Ex 9015.80 | – autres instruments et appareils |
 |  |  |  | – instruments de géophysique uniquement |
 |  |  | 9015.90 | – Parties et accessoires |
-|  | Ex 90.26<sup>(*)</sup>[^42] | Instruments et appareils pour la mesure ou le contrôle du débit, du niveau, de la pression ou d’autres caractéristiques variables des liquides ou des gaz (débitmètres, indicateurs de niveau, manomètres, compteurs de chaleur, par exemple), à l’exclusion des instruments et appareils des n<sup>os</sup> 90.14, 90.15, 90.28 ou 90.32. |  |
+|  | Ex 90.26<sup>(*)</sup>[^43] | Instruments et appareils pour la mesure ou le contrôle du débit, du niveau, de la pression ou d’autres caractéristiques variables des liquides ou des gaz (débitmètres, indicateurs de niveau, manomètres, compteurs de chaleur, par exemple), à l’exclusion des instruments et appareils des n<sup>os</sup> 90.14, 90.15, 90.28 ou 90.32. |  |
 |  |  |  | – Sauf destinés au secteur de la distribution d’eau |
 |  | 90.27 | Instruments et appareils pour analyses physiques ou chimiques (polarimètres, réfractomètres, spectromètres, analyseurs de gaz ou de fumées, par exemple); instruments et appareils pour essais de viscosité, de porosité, de dilatation, de tension superficielle ou similaires ou pour mesures calorimétriques, acoustiques ou photométriques (y compris les indicateurs de temps de pose); microtomes. |  |
 |  | 90.28 | Compteurs de gaz, de liquides ou d’électricité, y compris les compteurs pour leur étalonnage. |  |
-|  | Ex 90.29<sup>(*)</sup>[^43] | Autres compteurs (compteurs de tours, compteurs de production, taximètres, totalisateurs de chemin parcouru, podomètres, par exemple); indicateurs de vitesse et tachymètres, autres que ceux des n<sup>os</sup> 90.14 ou 90.15; stroboscopes. |  |
+|  | Ex 90.29<sup>(*)</sup>[^44] | Autres compteurs (compteurs de tours, compteurs de production, taximètres, totalisateurs de chemin parcouru, podomètres, par exemple); indicateurs de vitesse et tachymètres, autres que ceux des n<sup>os</sup> 90.14 ou 90.15; stroboscopes. |  |
 |  |  | Ex 9029.10 | – Compteurs de tours ou de production, taximètres, totalisateurs de chemin parcouru, podomètres et compteurs similaires |
 |  |  |  | – Compteurs de production |
 |  |  | Ex 9029.90 | – Parties et accessoires |
@@ -1270,13 +1270,13 @@ Aux fins de la présente annexe, «Ex» a été inclus pour indiquer que la desc
 |  |  | 9030.31 | – Multimètres |
 |  |  | 9030.39 | – autres |
 |  |  |  | – autres instruments et appareils: |
-|  |  | Ex 9030.83[^44] | – autres, avec dispositif enregistreur |
+|  |  | Ex 9030.83[^45] | – autres, avec dispositif enregistreur |
 |  |  |  | – destinés au secteur de l’énergie |
 |  |  | Ex 9030.89 | – autres |
 |  |  |  | – destinés au secteur de l’énergie |
 |  |  | Ex 9030.90 | – Parties et accessoires |
 |  |  |  | – destinés au secteur de l’énergie |
-|  | 90.32<sup>(*)</sup>[^45] | Instruments et appareils pour la régulation ou le contrôle automatiques. |  |
+|  | 90.32<sup>(*)</sup>[^46] | Instruments et appareils pour la régulation ou le contrôle automatiques. |  |
 
 4. Annexe
 
@@ -1918,15 +1918,15 @@ Liste des parties contractantes pouvant bénéficier d’un régime transitoire
 
 Albanie<br>Arménie<br>Azerbaïdjan<br>Belarus<br>Bulgarie<br>Croatie<br>République tchèque<br>Estonie<br>Géorgie<br>Hongrie<br>Kazakhstan<br>Kirghistan<br>Lettonie<br>Lituanie<br>Moldavie<br>Pologne<br>Roumanie<br>Russie<br>Slovaquie<br>Slovénie<br>Tadjikistan<br>Turkménistan<br>Ukraine<br>Ouzbékistan
 
-Suit la liste de dérogations transitoires par pays.[^46]
+Suit la liste de dérogations transitoires par pays.[^47]
 
-# Décisions<br>relatives à la Charte européenne de l’énergie[^47]
+# Décisions<br>relatives à la Charte européenne de l’énergie[^48]
 
 La Conférence de la Charte européenne de l’énergie adopte les décisions suivantes:
 
 1. En ce qui concerne le traité dans son ensemble
 
-En cas de conflit entre le Traité concernant le Spitzberg du 9 février 1920[^48] (traité de Svalbard) et le traité sur la Charte de l’énergie, le traité concernant le Spitzberg l’emporte pour tout ce qui concerne ledit conflit, sans préjudice des positions des parties contractantes au sujet du traité de Svalbard. En cas de conflit de ce genre, ou en cas de différend sur le point de savoir s’il existe un tel conflit ou sur son étendue, l’article 16 et la partie V du traité sur la Charte de l’énergie ne sont pas applicables.
+En cas de conflit entre le Traité concernant le Spitzberg du 9 février 1920[^49] (traité de Svalbard) et le traité sur la Charte de l’énergie, le traité concernant le Spitzberg l’emporte pour tout ce qui concerne ledit conflit, sans préjudice des positions des parties contractantes au sujet du traité de Svalbard. En cas de conflit de ce genre, ou en cas de différend sur le point de savoir s’il existe un tel conflit ou sur son étendue, l’article 16 et la partie V du traité sur la Charte de l’énergie ne sont pas applicables.
 
 2. à 4. …
 
@@ -1937,7 +1937,7 @@ Les investissements d’un investisseur visés à l’art. 1, par. 7, point a) i
 - a) aient leur siège social, leur administration centrale ou leur principal établissement dans la zone d’une partie à l’AIE ou d’un membre de cet espace de libre échange ou de cette union douanière, ou
 - b) si ces investissements sont simplement établis sur leur sol, qu’ils aient un lien effectif et suivi avec l’économie d’une partie à cet AIE ou d’un membre de cette zone de libre échange ou de cette union douanière.
 
-# Acte final<br>de la Conférence sur la Charte européenne de l’énergie[^49]
+# Acte final<br>de la Conférence sur la Charte européenne de l’énergie[^50]
 
 I. La dernière séance plénière de la Conférence sur la Charte européenne de l’énergie s’est tenue à Lisbonne les 16 et 17 décembre 1994. Les représentants de la République d’Albanie, de la République fédérale d’Allemagne, de la République d’Arménie, de l’Australie, de la République d’Autriche, de la République azerbaïdjanaise, du Royaume de Belgique, de la République du Belarus, de la République de Bulgarie, du Canada, de la République de Chypre, des Communautés européennes, de la République de Croatie, du Royaume de Danemark, des États-Unis d’Amérique, du Royaume d’Espagne, de la République d’Estonie, de la République de Finlande, de la République française, de la République de Géorgie, de la République hellénique, de la République de Hongrie, de l’Irlande, de la République de l’Islande, de la République italienne, du Japon, de la République du Kazakhstan, de la République kirghize, de la République de Lettonie, de la Principauté du Liechtenstein, de la République de Lituanie, du Grand-Duché de Luxembourg, de la République de Malte, de la République de Moldova, du Royaume de Norvège, de la République d’Ouzbékistan, du Royaume des Pays-Bas, de la République de Pologne, de la République portugaise, de la Roumanie, de la Fédération de Russie, de la République slovaque, de la République de Slovénie, du Royaume de Suède, de la Confédération suisse, de la République tchèque, de la République de Turquie, de la République du Tadjikistan, du Turkménistan, de l’Ukraine et du Royaume de Grande-Bretagne et d’Irlande du Nord, ci-après dénommés «représentants», ont participé à la Conférence, de même que des observateurs de certains pays et de certaines organisations internationales qui étaient invités à y prendre part.
 
@@ -1985,7 +1985,7 @@ IV. En signant l’Acte final, les représentants sont convenus d’adopter les 
   - iv) l’enlèvement et l’élimination des déchets provenant d’installations liées à l’énergie, telles que les centrales électriques, y compris les déchets radioactifs provenant des centrales nucléaires;
   - v) le déclassement des installations liées à l’énergie, y compris les plates-formes pétrolières, les raffineries de pétrole et les centrales électriques;
   - vi) la commercialisation, la vente et les échanges de matières et de produits énergétiques, par exemple la vente d’essence au détail, et
-  - vii) les activités de recherche, de conseil, de planification, de gestion et de conception liées aux activités mentionnées ci-dessus, y compris celles visant à améliorer l’efficacité énergétique, telles que définies à l’art. 19 par. 7 pt. c)[^50].
+  - vii) les activités de recherche, de conseil, de planification, de gestion et de conception liées aux activités mentionnées ci-dessus, y compris celles visant à améliorer l’efficacité énergétique, telles que définies à l’art. 19 par. 7 pt. c)[^51].
 
 3. En ce qui concerne l’art. 1, point 6
 
@@ -2128,7 +2128,7 @@ Fait à Lisbonne, le 17 décembre 1994.
 
 (Suivent les signatures)
 
-# Application provisoire[^51]
+# Application provisoire[^52]
 
 (1) Les signataires, qui appliquent provisoirement le traité sur la Charte de l’énergie conformément à l’art. 45, par. 1, et les parties contractantes conviennent d’appliquer la présente modification à titre provisoire, en attendant son entrée en vigueur en ce qui les concerne, dans la mesure où cette application provisoire n’est pas incompatible avec leur Constitution ou leurs lois et règlements.
 
@@ -2141,7 +2141,7 @@ Fait à Lisbonne, le 17 décembre 1994.
 
 (3) Tout signataire ou partie contractante peut mettre un terme à son application provisoire de la présente modification en notifiant par écrit au dépositaire son intention de ne pas la ratifier, l’accepter ou l’approuver. La fin de l’application provisoire prend effet, pour tout signataire ou partie contractante, à l’expiration d’un délai de soixante jours à compter du jour où le dépositaire reçoit sa notification écrite. Tout signataire qui met fin à son application provisoire du traité sur la Charte de l’énergie conformément à l’art. 45, par. 3, point (a), est réputé avoir également mis un terme à son application provisoire de la présente modification, avec effet à la même date.
 
-# Statut des décisions[^52]
+# Statut des décisions[^53]
 
 Les décisions adoptées en liaison avec l’adoption de la présente modification font partie intégrante du traité sur la Charte de l’énergie.
 
@@ -2202,54 +2202,55 @@ Par déclaration du 29 septembre 2025, reçue le 2 octobre 2025, la Suisse a inf
 La Confédération suisse a adopté et maintient des mesures à l’égard de la Fédération de Russie en raison de son agression militaire contre l’Ukraine, et à l’égard de la République de Biélorussie en raison de son soutien à cette agression militaire. Ces mesures (i) interdisent les transactions avec des investisseurs de la Fédération de Russie ou de la République de Biélorussie ou (ii) seraient enfreintes ou contournées si les avantages prévus dans la partie III du Traité sur la Charte de l’énergie étaient accordés aux investisseurs de la Fédération de Russie ou de la République de Biélorussie ou à leurs investissements.
 
 [^1]: RO 1998 2733
-[^2]: Nouvelle expression selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^2]: Erratum du 22 oct. 2025, ne concerne que le texte allemand (RO 2025 633).
 [^3]: Nouvelle expression selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^4]: Nouvelles expressions selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^5]: Nouvelle expression selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^6]: RS 0.515.03
-[^7]: RS 0.814.01
-[^8]: RS 0.814.32
-[^9]: Nouvelle teneur selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^10]: Introduit par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^11]: Nouvelle teneur selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^12]: Expression introduite par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^13]: Nouvelle expression selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461). Il a été tenu compte de cette mod. dans tout le texte.
-[^14]: Nouvelle expression selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^15]: Année introduite par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^16]: Mots introduits par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^17]: Nouveau renvoi selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^18]: RS 0.975.2
-[^19]: RS 0.277.12
-[^20]: Nouvelle teneur selon l’art. 1 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^21]: RS 0.632.20
-[^22]: RS 0.632.20; annexe 1A
-[^23]: Introduite par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^4]: Nouvelle expression selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^5]: Nouvelles expressions selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^6]: Nouvelle expression selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^7]: RS 0.515.03
+[^8]: RS 0.814.01
+[^9]: RS 0.814.32
+[^10]: Nouvelle teneur selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^11]: Introduit par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^12]: Nouvelle teneur selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^13]: Expression introduite par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^14]: Nouvelle expression selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461). Il a été tenu compte de cette mod. dans tout le texte.
+[^15]: Nouvelle expression selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^16]: Année introduite par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^17]: Mots introduits par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^18]: Nouveau renvoi selon l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^19]: RS 0.975.2
+[^20]: RS 0.277.12
+[^21]: Nouvelle teneur selon l’art. 1 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^22]: RS 0.632.20
+[^23]: RS 0.632.20; annexe 1A
 [^24]: Introduite par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^25]: Anciennement let. n.
-[^26]: Anciennement G.
-[^27]: Introduite par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^28]: Anciennement let. f.
-[^29]: (*) Sauf produits déstinés à des aéronefs civils.
-[^30]: Couvert par 7304 20 dans la version de 1992.
-[^31]: (*) Sauf produits déstinés à des aéronefs civils.
-[^32]: Couvert par 8207 11 et 12 dans la version 1992.
-[^33]: (*) Sauf produits déstinés à des aéronefs civils.
-[^34]: Couvert par 8406 19 dans la version de 1992.
-[^35]: (*) Sauf produits déstinés à des aéronefs civils.
+[^25]: Introduite par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^26]: Anciennement let. n.
+[^27]: Anciennement G.
+[^28]: Introduite par l’art. 2 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^29]: Anciennement let. f.
+[^30]: (*) Sauf produits déstinés à des aéronefs civils.
+[^31]: Couvert par 7304 20 dans la version de 1992.
+[^32]: (*) Sauf produits déstinés à des aéronefs civils.
+[^33]: Couvert par 8207 11 et 12 dans la version 1992.
+[^34]: (*) Sauf produits déstinés à des aéronefs civils.
+[^35]: Couvert par 8406 19 dans la version de 1992.
 [^36]: (*) Sauf produits déstinés à des aéronefs civils.
 [^37]: (*) Sauf produits déstinés à des aéronefs civils.
-[^38]: Chap. 84.
-[^39]: (*) Sauf produits déstinés à des aéronefs civils.
-[^40]: Non couverts par une subdivision séparée dans la version de 1992.
-[^41]: (*) Sauf produits déstinés à des aéronefs civils.
+[^38]: (*) Sauf produits déstinés à des aéronefs civils.
+[^39]: Chap. 84.
+[^40]: (*) Sauf produits déstinés à des aéronefs civils.
+[^41]: Non couverts par une subdivision séparée dans la version de 1992.
 [^42]: (*) Sauf produits déstinés à des aéronefs civils.
 [^43]: (*) Sauf produits déstinés à des aéronefs civils.
-[^44]: Couvert par 9030 81 dans la version 1992.
-[^45]: (*) Sauf produits déstinés à des aéronefs civils.
-[^46]: Les listes de dérogations par pays contenues dans l’Annexe T peuvent être obtenues auprès de l’Office fédéral des affaires économiques extérieures, 3003 Berne.
-[^47]: Mises à jour par l’art. 1 ch. III de l’Am. du 3 déc. 2024, en vigueur depuis le 3 déc. 2024 (RO 2026 145).
-[^48]: RS 0.142.115.981
-[^49]: Mis à jour par l’art. 1 ch. I par. 1 et 3, II par. 1 à 7 et IV de l’Am. du 3 déc. 2024, en vigueur depuis le 3 déc. 2024 (RO 2026 145).
-[^50]: Actuellement art. 19, par. 3, pt. c.
-[^51]: Introduit par l’art. 6 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^52]: Introduit par l’art. 7 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^44]: (*) Sauf produits déstinés à des aéronefs civils.
+[^45]: Couvert par 9030 81 dans la version 1992.
+[^46]: (*) Sauf produits déstinés à des aéronefs civils.
+[^47]: Les listes de dérogations par pays contenues dans l’Annexe T peuvent être obtenues auprès de l’Office fédéral des affaires économiques extérieures, 3003 Berne.
+[^48]: Mises à jour par l’art. 1 ch. III de l’Am. du 3 déc. 2024, en vigueur depuis le 3 déc. 2024 (RO 2026 145).
+[^49]: RS 0.142.115.981
+[^50]: Mis à jour par l’art. 1 ch. I par. 1 et 3, II par. 1 à 7 et IV de l’Am. du 3 déc. 2024, en vigueur depuis le 3 déc. 2024 (RO 2026 145).
+[^51]: Actuellement art. 19, par. 3, pt. c.
+[^52]: Introduit par l’art. 6 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^53]: Introduit par l’art. 7 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
