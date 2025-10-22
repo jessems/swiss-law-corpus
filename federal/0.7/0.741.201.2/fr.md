@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protocole du 1<sup>er</sup> mars 1973 sur les marques routières, additionnel à l'Accord européen complétant la Convention sur la signalisation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe)"
 lang: "fr"
-version: "2023-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20230623/fr/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20230623-fr-xml-7.xml"
+version: "2025-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20251023/fr/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20251023-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole<br>sur les marques routières, additionnel à l’Accord européen com
 
 Conclu à Genève le 1<sup>er</sup> mars 1973<br>Approuvé par l’Assemblée fédérale le 15 décembre 1978[^1]<br>Instrument de ratification déposé par la Suisse le 11 décembre 1991<br>Entré en vigueur pour la Suisse le 11 décembre 1992
 
-(État le 23 juin 2023)
+(État le 23 octobre 2025)
 
 Les Parties contractantes,
 
@@ -621,7 +621,7 @@ Diagramme A-56
 
 Marquage signalant l’interdiction du stationnement
 
-Champ d’application le le 23 juin 2023
+Champ d’application le 23 octobre 2025
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -633,11 +633,11 @@ Champ d’application le le 23 juin 2023
 | Belgique | 16 novembre | 1988 | 16 novembre | 1989 |
 | Bosnie et Herzégovine | 12 janvier | 1994 S | 6 mars | 1992 |
 | Bulgarie* | 28 décembre | 1978 A | 25 avril | 1985 |
-| Chypre<sup>*</sup> | 16 août | 2016 A | 16 août | 2017 |
+| Chypre* ** | 16 août | 2016 A | 16 août | 2017 |
 | Danemark* | 3 novembre | 1986 A | 3 novembre | 1987 |
 | Finlande* | 1<sup>er</sup> avril | 1985 A | 1<sup>er</sup> avril | 1986 |
 | Géorgie | 15 mai | 2001 A | 15 mai | 2002 |
-| Grèce | 18 décembre | 1986 A | 18 décembre | 1987 |
+| Grèce** | 18 décembre | 1986 A | 18 décembre | 1987 |
 | Hongrie* | 16 mars | 1976 | 25 avril | 1985 |
 | Italie | 7 février | 1997 A | 7 février | 1998 |
 | Kazakhstan | 7 juin | 2011 A | 7 juin | 2012 |
@@ -657,7 +657,7 @@ Champ d’application le le 23 juin 2023
 | Turkménistan | 31 août | 2020 A | 31 août | 2021 |
 | Turquie* | 17 mai | 2023 A | 17 mai | 2024 |
 | Ukraine* | 9 mai | 1984 A | 9 mai | 1985 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Réserves et déclarations
 

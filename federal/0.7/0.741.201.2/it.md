@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protocollo del 1<sup>o</sup> marzo 1973 sulla segnaletica sul piano stradale aggiuntivo all'Accordo europeo completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.)"
 lang: "it"
-version: "2023-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20230623/it/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20230623-it-xml-7.xml"
+version: "2025-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20251023/it/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20251023-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo<br>sulla segnaletica sul piano stradale, aggiuntivo all’Accordo eur
 
 Concluso a Ginevra il 1° marzo 1973<br>Approvato dall’Assemblea federale il 15 dicembre 1978[^1]<br>Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991<br>Entrato in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 23 giugno 2023)
+(Stato 23 ottobre 2025)
 
 Le Parti contraenti,
 
