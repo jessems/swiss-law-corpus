@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protokoll vom 1. März 1973 über Strassenmarkierungen zum Europäischen Zusatzübereinkommen zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2023-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20230623/de/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20230623-de-xml-7.xml"
+version: "2025-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20251023/de/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20251023-de-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ zum Europäischen Zusatzübereinkommen zum Übereinkommen über Strassenverkehrs
 
 Abgeschlossen in Genf am 1. März 1973 <br>Von der Bundesversammlung genehmigt am 15. Dezember 1978[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991 <br>In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 23. Juni 2023)
+(Stand am 23. Oktober 2025)
 
 Die Vertragsparteien
 
@@ -544,7 +544,7 @@ Zeichnung A-56
 
 Markierung eines Parkverbots
 
-Geltungsbereich am 23. Juni 2023
+Geltungsbereich am 23. Oktober 2025
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -558,7 +558,7 @@ Geltungsbereich am 23. Juni 2023
 | Deutschland* | 3. August | 1978 | 25. April | 1985 |
 | Finnland* | 1. April | 1985 B | 1. April | 1986 |
 | Georgien | 15. Mai | 2001 B | 15. Mai | 2002 |
-| Griechenland | 18. Dezember | 1986 B | 18. Dezember | 1987 |
+| Griechenland** | 18. Dezember | 1986 B | 18. Dezember | 1987 |
 | Italien | 7. Februar | 1997 B | 7. Februar | 1998 |
 | Kasachstan | 7. Juni | 2011 B | 7. Juni | 2012 |
 | Liechtenstein* | 2. März | 2020 B | 2. März | 2021 |
@@ -579,8 +579,8 @@ Geltungsbereich am 23. Juni 2023
 | Türkei* | 17. Mai | 2023 B | 17. Mai | 2024 |
 | Ukraine* | 9. Mai | 1984 B | 9. Mai | 1985 |
 | Ungarn* | 16. März | 1976 | 25. April | 1985 |
-| Zypern* | 16. August | 2016 B | 16. August | 2017 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| Zypern* ** | 16. August | 2016 B | 16. August | 2017 |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
