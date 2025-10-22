@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "133.300"
 title: "Verordnung über das Vernehmlassungsverfahren"
 lang: "de"
-version: "2020-07-02"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/133.300/versions/4944/show_as_json"
+version: "2025-10-23"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/133.300/versions/6664/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4616"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Vernehmlassungsverfahren
 
 (Vernehmlassungsverordnung)
 
-Vom 13. Februar 2007 (Stand 2. Juli 2020)
+Vom 13. Februar 2007 (Stand 23. Oktober 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -35,11 +35,11 @@ beschliesst:
 
 ###### § 3 Form
 
-<sup>1</sup> Die Vernehmlassung wird grundsätzlich schriftlich durchgeführt.
+<sup>1</sup> Die Vernehmlassung wird grundsätzlich elektronisch durchgeführt. Stellungnahmen in Papierform sind möglich. \*
 
-<sup>2</sup> Das zur Vernehmlassung ermächtigte Departement stellt den Adressaten die Unterlagen für die Vernehmlassung zu, unter Mitteilung der Frist für die Stellungnahme. Den Unterlagen wird eine Liste aller Adressaten beigelegt.
+<sup>2</sup> Das zur Vernehmlassung ermächtigte Departement informiert die Adressatinnen und Adressaten über die Eröffnung der Vernehmlassung sowie über die Frist für die Stellungnahme. \*
 
-<sup>3</sup> Das Departement kann anstelle des schriftlichen Verfahrens eine konferenzielle Anhörung anordnen. Über die Anhörung wird ein Protokoll geführt.
+<sup>3</sup> Das Departement kann anstelle des elektronischen Verfahrens eine konferenzielle Anhörung anordnen. Über die Anhörung wird ein Protokoll geführt. \*
 
 ###### § 4 Frist
 
@@ -49,18 +49,22 @@ beschliesst:
 
 ###### § 5 Bekanntgabe
 
-<sup>1</sup> Die Staatskanzlei gibt die Vernehmlassungsverfahren im Kantonsblatt und im Internet bekannt.
+<sup>1</sup> Die Staatskanzlei gibt die Vernehmlassungsverfahren im Kantonsblatt und auf der Internetseite des Kantons bekannt. \*
 
 <sup>2</sup> Die Bekanntgabe enthält:
 
 - a) den wesentlichen Inhalt der Vorhabens
 - b) die Vernehmlassungsfrist
 - c) die für die Bearbeitung und für Rückfragen zuständige Behörde
-- d) die elektronische Bezugsquelle für die Vernehmlassungsunterlagen.
+- d) \* eine elektronische Verknüpfung mit einer digitalen Vernehmlassungsplattform, welche eine Liste der Adressatinnen und Adressaten, die zur jeweiligen Vernehmlassung eingeladen werden, enthält.
 
-###### § 6 Auswertung
+<sup>3</sup> Die Staatskanzlei veröffentlicht eine Liste der Adressatinnen und Adressaten, die in jedem Vernehmlassungsverfahren zur Stellungnahme einzuladen sind. \*
 
-<sup>1</sup> Das mit dem Vorhaben befasste Departement stellt die Ergebnisse der Vernehmlassung oder der konferenziellen Anhörung zusammen, wertet sie aus und entscheidet über eine allfällige Veröffentlichung.
+###### § 6 Auswertung und Veröffentlichung \*
+
+<sup>1</sup> Das mit dem Vorhaben befasste Departement stellt die Ergebnisse der Vernehmlassung oder der konferenziellen Anhörung zusammen und wertet sie aus. \*
+
+<sup>2</sup> Nach Ablauf der Vernehmlassungsfrist werden die Stellungnahmen auf der Internetseite des Kantons veröffentlicht. In begründeten Fällen werden Stellungnahmen von natürlichen Personen anonymisiert veröffentlicht oder es wird auf die Veröffentlichung verzichtet. \*
 
 ###### § 7 Schlussbestimmung
 
@@ -75,14 +79,32 @@ KB 17.02.2007
 | 13.02.2007 | 18.02.2007 | Erlass | Erstfassung | KB 17.02.2007 |
 | 23.06.2020 | 02.07.2020 | § 4 Abs. 1 | geändert | KB 27.06.2020 |
 | 23.06.2020 | 02.07.2020 | § 4 Abs. 2 | eingefügt | KB 27.06.2020 |
+| 14.10.2025 | 23.10.2025 | § 3 Abs. 1 | geändert | KB 18.10.2025 |
+| 14.10.2025 | 23.10.2025 | § 3 Abs. 2 | geändert | KB 18.10.2025 |
+| 14.10.2025 | 23.10.2025 | § 3 Abs. 3 | geändert | KB 18.10.2025 |
+| 14.10.2025 | 23.10.2025 | § 5 Abs. 1 | geändert | KB 18.10.2025 |
+| 14.10.2025 | 23.10.2025 | § 5 Abs. 2, lit. d) | geändert | KB 18.10.2025 |
+| 14.10.2025 | 23.10.2025 | § 5 Abs. 3 | eingefügt | KB 18.10.2025 |
+| 14.10.2025 | 23.10.2025 | § 6 | Titel geändert | KB 18.10.2025 |
+| 14.10.2025 | 23.10.2025 | § 6 Abs. 1 | geändert | KB 18.10.2025 |
+| 14.10.2025 | 23.10.2025 | § 6 Abs. 2 | eingefügt | KB 18.10.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.02.2007 | 18.02.2007 | Erstfassung | KB 17.02.2007 |
+| § 3 Abs. 1 | 14.10.2025 | 23.10.2025 | geändert | KB 18.10.2025 |
+| § 3 Abs. 2 | 14.10.2025 | 23.10.2025 | geändert | KB 18.10.2025 |
+| § 3 Abs. 3 | 14.10.2025 | 23.10.2025 | geändert | KB 18.10.2025 |
 | § 4 Abs. 1 | 23.06.2020 | 02.07.2020 | geändert | KB 27.06.2020 |
 | § 4 Abs. 2 | 23.06.2020 | 02.07.2020 | eingefügt | KB 27.06.2020 |
+| § 5 Abs. 1 | 14.10.2025 | 23.10.2025 | geändert | KB 18.10.2025 |
+| § 5 Abs. 2, lit. d) | 14.10.2025 | 23.10.2025 | geändert | KB 18.10.2025 |
+| § 5 Abs. 3 | 14.10.2025 | 23.10.2025 | eingefügt | KB 18.10.2025 |
+| § 6 | 14.10.2025 | 23.10.2025 | Titel geändert | KB 18.10.2025 |
+| § 6 Abs. 1 | 14.10.2025 | 23.10.2025 | geändert | KB 18.10.2025 |
+| § 6 Abs. 2 | 14.10.2025 | 23.10.2025 | eingefügt | KB 18.10.2025 |
 
 [^1]: SG 111.100.
 [^2]: Wirksam seit 18. 2. 2007.
