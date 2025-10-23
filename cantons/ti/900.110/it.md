@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "900.110"
 title: "Regolamento sulla legge per l’innovazione economica"
 lang: "it"
-version: "2024-03-08"
-source: "https://www.lexfind.ch/tolv/238345/it"
+version: "2025-10-24"
+source: "https://www.lexfind.ch/tolv/256103/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21702"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sulla legge per l’innovazione economica
 (RLInn)
-del 17 febbraio 2016 (stato 8 marzo 2024)
+del 17 febbraio 2016 (stato 24 ottobre 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge per l’innovazione economica del 14 dicembre 2015 (LInn),
@@ -121,12 +121,11 @@ a) verifica preliminare del rispetto dei criteri d’accesso determinati con dec
 dell’idoneità dell’azienda;22
 b) valutazione del grado innovativo e della sostenibilità economica del progetto;
 c) analisi delle ricadute a livello territoriale.
-2Le misure previste all’art. 7 cpv. 1 lett. a) LInn, limitatamente a progetti di start-up, come pure agli
-art. 7 cpv. 1 lett. c) e 9 LInn, sono valutate con procedura agevolata che comprende:
+2Le misure previste dall’art. 7 cpv. 1 lett. a) LInn, limitatamente a progetti di start-up, dall’art. 7 cpv.
+1 lett. b) LInn, limitatamente ai mandati a centri di ricerca, come pure dagli art. 7 cpv. 1 lett. c) e 9
+LInn, sono valutate con procedura agevolata che comprende:23
 a) verifica preliminare del rispetto dei criteri d’accesso determinati con decreto esecutivo e
-dell’idoneità dell’azienda;23
-b) verifica della conformità della richiesta.24
-3Le ricadute a livello territoriale sono valutate in base ai seguenti aspetti:
+dell’idoneità dell’azienda;24
 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
 13 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
@@ -139,46 +138,47 @@ Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
 20 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
 21 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
 22 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
-23 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
-24 Cpv. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
+23 Frase introduttiva modificata dal R 22.10.2025; in vigore dal 24.10.2025 - BU 2025, 214.
+24 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
 11
 12
 
 2
 
 900.110
+b) verifica della conformità della richiesta.25
+3Le ricadute a livello territoriale sono valutate in base ai seguenti aspetti:
 a) struttura del personale;
 b) gettito fiscale;
 c) responsabilità sociale;
 d) reti di collaborazione;
 e) localizzazione geografica, con particolare attenzione alle regioni periferiche.
-4I sussidi concessi non devono creare distorsioni di mercato o condizioni di concorrenza sleale.25
+4I sussidi concessi non devono creare distorsioni di mercato o condizioni di concorrenza sleale.26
 TITOLO II
 Misure dirette
 Investimenti immateriali (art. 7 LInn)
 1Possono beneficiare dei sussidi previsti all’art. 7 LInn aziende con reparti che svolgono
 Art. 8
-attività di ricerca e sviluppo.26
+attività di ricerca e sviluppo.27
 2I costi interni di ricerca e sviluppo vanno contabilizzati in maniera separata.
-3I costi di riqualifica del personale ai sensi dell’art. 7 cpv. 1 lett. d LInn vengono considerati
+3I costi di riqualifica del personale ai sensi dell’art. 7 cpv. 1 lett. d) LInn vengono considerati
 unicamente se sono correlati ad altri investimenti in ricerca e sviluppo ai sensi dell’art. 7 cpv. 1 lett.
-a, b o c LInn.
-4I sussidi di cui all’art. 7 cpv. 1 lett. a) e c) LInn possono essere di natura forfettaria.27
+a), b) o c) LInn.
+4I sussidi di cui all’art. 7 cpv. 1 lett. a) e c) LInn possono essere di natura forfettaria.28
 5I sussidi di cui all’art. 7 cpv. 1 lett. c) LInn possono essere erogati alla firma di un contratto di ricerca
-e vengono giustificati a conclusione del progetto.28
+e vengono giustificati a conclusione del progetto.29
 Investimenti materiali (art. 8 LInn)
 1Sono investimenti materiali quelli attivati a bilancio e ammortizzati in più anni, ad
 Art. 9
 esclusione di quelli immobiliari.
 2Sono computabili esclusivamente gli investimenti realizzati nel Cantone.
-3Il sussidio non può essere erogato prima di aver sostenuto i costi degli investimenti.29
+3Il sussidio non può essere erogato prima di aver sostenuto i costi degli investimenti.30
 Internazionalizzazione (art. 9 LInn)
-1I sussidi di cui all’art. 9 LInn possono essere di natura forfettaria.30
+1I sussidi di cui all’art. 9 LInn possono essere di natura forfettaria.31
 Art. 10
 2I sussidi possono essere concessi anche ad associazioni di categoria o consorzi di aziende con
-almeno 5 partecipanti.31
-3I contributi possono essere concessi anche ad associazioni di categoria o consorzi di aziende con
-almeno 5 partecipanti.
+almeno 5 partecipanti.32
+3…33
 Agevolazioni fiscali cantonali (art. 11 LInn)
 1Sono considerate nuove:
 Art. 11
@@ -195,24 +195,28 @@ periodo esentato.
 territorio cantonale entro 5 anni dal termine dell’agevolazione.
 5Le aziende che beneficiano dell’agevolazione fiscale sono soggette alla procedura di tassazione
 secondo la legge tributaria.
-6L’agevolazione fiscale può essere concessa solo previo preavviso favorevole della Divisione delle
-contribuzioni e della Divisione delle risorse.
-7Nella concessione dell’agevolazione fiscale sono da considerare gli effetti sulla perequazione
-finanziaria intercantonale.
-Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+
+Cpv. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
 27 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
 28 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
 29 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
 30 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
 31 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+32 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+33 Cpv. abrogato dal R 22.10.2025; in vigore dal 24.10.2025 - BU 2025, 214.
 25
 26
 
 3
 
 900.110
+6L’agevolazione fiscale può essere concessa solo previo preavviso favorevole della Divisione delle
 
+contribuzioni e della Divisione delle risorse.
+7Nella concessione dell’agevolazione fiscale sono da considerare gli effetti sulla perequazione
+
+finanziaria intercantonale.
 Agevolazioni fiscali comunali (art. 11 LInn)
 1La richiesta di agevolazione comunale soggiace alle procedure che regolano la
 Art. 12
@@ -222,7 +226,7 @@ l’incidenza della misura sulle finanze comunali e sul fondo di compensazione.
 TITOLO III
 Misure indirette
 Parco dell’innovazione e altre iniziative (art. 12 e 13 LInn)
-Art. 1332 1I contributi di cui all’art. 12 cpv. 4 lett. a) e b) LInn sono concessi su presentazione da
+Art. 1334 1I contributi di cui all’art. 12 cpv. 4 lett. a) e b) LInn sono concessi su presentazione da
 parte dell'ente responsabile di un piano strategico e finanziario per il periodo quadro, comprensivo
 di una stima delle necessità di copertura finanziaria da parte dei centri di competenza.
 2I contributi di cui all’art. 12 cpv. 4 lett. c) LInn sono concessi separatamente, previa richiesta
@@ -233,7 +237,7 @@ all’offerta del sistema regionale dell’innovazione.
 TITOLO IV
 Competenze finanziarie e norme procedurali
 Procedura e condizioni per le richieste di sussidio
-Art. 1433 1Per ogni misura, la procedura e le condizioni, compresa la computabilità delle spese,
+Art. 1435 1Per ogni misura, la procedura e le condizioni, compresa la computabilità delle spese,
 sono definite tramite direttive.
 2Salvo le eccezioni previste dalle direttive, la richiesta di sussidio deve essere presentata prima
 dell’esecuzione o della delibera degli investimenti. Sono segnatamente determinanti ordini, contratti,
@@ -253,31 +257,30 @@ Commissione consultiva (art. 18 LInn)
 1La Commissione consultiva per l’innovazione economica ha i seguenti compiti:
 Art. 15
 a) valutazione del grado d’innovazione di un progetto;
-b) ponderazione del sussidio in base alle ricadute sul territorio;34
-c) approvazione di modifiche rilevanti di progetti già sussidiati;35
-d) approvazione di proroghe per terminare gli investimenti.36
-2La Commissione consultiva preavvisa le modifiche alle direttive d’applicazione della LInn.37
-3La Commissione consultiva è composta al massimo da 11 membri ed è presieduta dal direttore
-della Divisione dell’economia.
-Norme particolari (art. 19 LInn)
+b) ponderazione del sussidio in base alle ricadute sul territorio;36
+c) approvazione di modifiche rilevanti di progetti già sussidiati;37
+d) approvazione di proroghe per terminare gli investimenti.38
+2La Commissione consultiva preavvisa le modifiche alle direttive d’applicazione della LInn.39
 
 Art. modificato dal R 6.3.2024; in vigore dal 8.3.2024 - BU 2024, 71; precedente modifica: BU 2019,
 252.
-33 Art. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
-34 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
-35 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+35 Art. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
 36 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
-37 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
-32
+37 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+38 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+39 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+34
 
 4
 
 900.110
-Art. 1638 1L’azienda è tenuta a notificare tramite autocertificazione il rispetto dei criteri di
-ammissibilità definiti nei decreti esecutivi sia al momento della richiesta che annualmente per un
-periodo di 10 anni a partire dalla decisione di sussidio.
-2L’obbligo di notifica per sussidi decisi tramite procedura agevolata inferiori a 25’000 franchi è fissato
-a 2 anni.
+3La Commissione consultiva è composta al massimo da 11 membri ed è presieduta dal direttore
+della Divisione dell’economia.
+
+Norme particolari (art. 19 LInn)
+Art. 1640 1L’azienda è tenuta a notificare tramite autocertificazione il rispetto dei criteri di
+ammissibilità definiti nei decreti esecutivi.41
+2Il periodo di monitoraggio è definito nei decreti esecutivi.42
 3L’Ufficio dell’amministrazione e del controlling può procedere a campione a una verifica del rispetto
 dei criteri.
 TITOLO V
@@ -289,13 +292,15 @@ Il regolamento di applicazione della legge per l’innovazione economica del 28 
 Entrata in vigore (art. 23 LInn)
 Art. 18
 Questo regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
-immediatamente,39 in concomitanza all’entrata in vigore della legge per l’innovazione economica del
+immediatamente,43 in concomitanza all’entrata in vigore della legge per l’innovazione economica del
 14 dicembre 2015 (LInn).
 Pubblicato nel BU 2016, 85.
 
-38
-39
-
 Art. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
-Entrata in vigore: 5 febbraio 2016 - BU 2016, 85.
+Cpv. modificato dal R 22.10.2025; in vigore dal 24.10.2025 - BU 2025, 214.
+42 Cpv. modificato dal R 22.10.2025; in vigore dal 24.10.2025 - BU 2025, 214.
+43 Entrata in vigore: 5 febbraio 2016 - BU 2016, 85.
+40
+41
+
 5
