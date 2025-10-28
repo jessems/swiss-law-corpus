@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.821"
 title: "Verordnung über elektronische Verfahren im Steuerbereich"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.821/versions/3706/show_as_json"
+version: "2025-10-29"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.821/versions/3872/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34850"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über elektronische Verfahren im Steuerbereich
 
 (VeVSt)
 
-Vom 20.11.2024 (Stand 01.01.2025)
+Vom 20.11.2024 (Stand 29.10.2025)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -161,6 +161,8 @@ beschliesst:
 
 <sup>2</sup> Die elektronische Einreichung von Eingaben durch die steuerpflichtige Person sowie die elektronische Zustellung von Verfügungen, Entscheiden, Mitteilungen und Rechnungen stehen den steuerpflichtigen Personen frühestens ab 1. Februar 2026 zur Verfügung.
 
+<sup>3</sup> Die Authentifizierung der steuerpflichtigen Person für die elektronische Einsichtnahme im eSteuerkonto von Steuerrechnungs-, Steuerüberweisungs- und Steuergutschriftsbeträgen ohne Veranlagungsdetails erfolgt mittels AGOV‑aq200. Diese Authentifizierungsmethode fällt dahin, sobald weitere Dienstleistungen im eSteuerkonto freigeschaltet werden, jedoch spätestens am 31. Dezember 2026. \*
+
 ###### § 20 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt des Inkrafttretens von § 171a Steuergesetz (StG) (Änderung vom 26. November 2024) gleichzeitig am 1. Januar 2025 in Kraft.[^6]
@@ -184,12 +186,14 @@ Filippi
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 20.11.2024 | 01.01.2025 | Erlass | Erstfassung | 2024/10-22 |
+| 24.09.2025 | 29.10.2025 | § 19 Abs. 3 | eingefügt | 2025/06-15 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.11.2024 | 01.01.2025 | Erstfassung | 2024/10-22 |
+| § 19 Abs. 3 | 24.09.2025 | 29.10.2025 | eingefügt | 2025/06-15 |
 
 [^1]: SR 642.11
 [^2]: SAR 651.100
