@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur l'énergie (OEne)"
 short: "OEne"
 lang: "fr"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2017-763-20250501-fr-xml.xml"
+version: "2025-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20251030/fr/xml/fedlex-data-admin-ch-eli-cc-2017-763-20251030-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’énergie
 
 (OEne)
 
-du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> mai 2025)
+du 1<sup>er</sup> novembre 2017 (État le 30 octobre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -95,7 +95,7 @@ L’entreprise soumise à l’obligation de marquage doit procéder au marquage 
 - a.[^20] pour l’ensemble de l’électricité fournie à tous les consommateurs finaux (mix du fournisseur), et
 - b. pour chaque consommateur final uniquement pour l’électricité qui lui a été fournie (mix du produit).
 
-<sup>3</sup> Indépendamment du type de marquage, elle doit publier son mix du fournisseur et la quantité totale d’électricité fournie à ses consommateurs finaux, au plus tard à la fin du mois de juin de l’année civile suivante. La publication se fait notamment par le biais de l’adresse Internet www.stromkennzeichnung.ch, gérée par toutes les entreprises soumises à l’obligation de marquage et librement accessible.[^21]
+<sup>3</sup> Indépendamment du type de marquage, elle doit publier son mix du fournisseur et la quantité totale d’électricité fournie à ses consommateurs finaux, au plus tard à la fin du mois de juin de l’année civile suivante. La publication se fait notamment par le biais de l’adresse Internet www.stromkennzeichnung.ch , gérée par toutes les entreprises soumises à l’obligation de marquage et librement accessible.[^21]
 
 <sup>4</sup> Quiconque fournit moins de 500 MWh par an à des consommateurs finaux est exempté de l’obligation de publier le marquage de l’électricité.
 
@@ -1492,7 +1492,7 @@ Pour les consommateurs finaux visés à l’art. 39, al. 3, 1<sup>re</sup> phras
 
 ###### Art. 80b[^125] Dispositions transitoires concernant la modification du 20 novembre 2024: gains d’efficacité par les fournisseurs d’électricité
 
-<sup>1</sup> Les fournisseurs d’électricité ont jusqu’au 30 avril 2025 pour demander à l’OFEN si les mesures mises en œuvre du 1<sup>er</sup> janvier 2022 au 31 décembre 2024 qui remplissent les exigences visées à l’art. 51*b* et qui ne sont pas des mesures non prises en compte visées à l’art. 51*c* peuvent être prises en compte. Les mesures mises en œuvre antérieurement ne sont pas prises en compte.
+<sup>1</sup> Les fournisseurs d’électricité ont jusqu’au 30 avril 2025 pour demander à l’OFEN si les mesures mises en œuvre du 1<sup>er</sup> janvier 2022 au 31 décembre 2024 qui remplissent les exigences visées à l’art. 51*b* et qui ne sont pas des mesures non prises en compte visées à l’art. 51*c* peuvent être prises en compte. Les mesures mises en œuvre antérieurement ne sont pas prises en compte.[^126]
 
 <sup>2</sup> Si l’OFEN déclare que les mesures peuvent être prises en compte, les économies d’électricité ainsi réalisées peuvent être prises en compte au plus tard dans le cadre du troisième objectif après l’entrée en vigueur de la modification du 20 novembre 2024 concernant la réalisation des objectifs.
 
@@ -1512,7 +1512,7 @@ Annexe 2
 
 ## 1 Exigences minimales
 
-- Les garanties pour la géothermie peuvent seulement être accordées si l’installation planifiée satisfait vraisemblablement aux exigences minimales de l’annexe 1.4, ch. 3, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^126].
+- Les garanties pour la géothermie peuvent seulement être accordées si l’installation planifiée satisfait vraisemblablement aux exigences minimales de l’annexe 1.4, ch. 3, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^127].
 
 ## 2 Coûts d’investissement imputables
 
@@ -1583,12 +1583,12 @@ Annexe 2
 - 3.4.5 Sur demande, l’OFEN établit si le projet est un succès, une réussite partielle ou un échec et fixe le cas échéant par décision le montant à verser sur la base de la garantie pour la géothermie. Il se fonde pour ce faire sur les critères recommandés par le groupe d’experts et sur le rapport de celui-ci.
 - 3.5 Calcul du montant versé
 - 3.5.1 En cas de versement au prorata, l’OFEN calcule le montant du versement à effectuer sur la base d’une évaluation de la valeur actuelle nette de toutes les entrées et sorties de trésorerie escomptées.
-- 3.5.2 Les intérêts du capital calculés s’obtiennent en multipliant le capital nécessaire à l’exploitation par le taux d’intérêt calculé, conformément à l’annexe 3 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^127].
+- 3.5.2 Les intérêts du capital calculés s’obtiennent en multipliant le capital nécessaire à l’exploitation par le taux d’intérêt calculé, conformément à l’annexe 3 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^128].
 
 ## 4 Géodonnées
 
 - 4.1 Le requérant met gratuitement à la disposition de swisstopo et du canton d’implantation, au plus tard six mois après leur relevé, les géodonnées correspondantes, conformément aux prescriptions techniques de swisstopo.
-- 4.2 swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^128] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^129]; les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
+- 4.2 swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^129] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^130]; les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
 - 4.3 Lorsque la garantie pour la géothermie est payée, swisstopo met les géodonnées primaires et les géodonnées primaires traitées à la disposition du public.
 
 Annexe 3
@@ -1619,7 +1619,7 @@ Annexe 3
 
 -
   L’autorité cantonale compétente et l’OFEV évaluent la demande en fonction des critères suivants:
-  - a. le respect des exigences selon les art. 39*a* et 43*a* LEaux[^130] et selon l’art. 10 LFSP[^131];
+  - a. le respect des exigences selon les art. 39*a* et 43*a* LEaux[^131] et selon l’art. 10 LFSP[^132];
   - b. le caractère économique des mesures.
 
 ## 3 Coûts imputables
@@ -1658,7 +1658,7 @@ Annexe 5
 
 # Calcul de la valeur ajoutée brute
 
-Dans le cas des entreprises qui répondent aux exigences de la révision ordinaire selon l’art. 727, al. 1, CO[^132] (art. 43, al. 1), la valeur ajoutée brute est calculée comme suit:
+Dans le cas des entreprises qui répondent aux exigences de la révision ordinaire selon l’art. 727, al. 1, CO[^133] (art. 43, al. 1), la valeur ajoutée brute est calculée comme suit:
 
 - a. Selon l’approche de la production:
 
@@ -1718,8 +1718,8 @@ Le remplacement est encouragé si les conditions suivantes sont remplies:
   la part d’énergie fossile autorisée pour la couverture des pointes de consommation pour l’ensemble de l’installation ne dépasse pas les parts suivantes des besoins annuels totaux en chaleur pour le chauffage et l’eau chaude:
   - – 0 % en cas de puissance thermique nominale de 100 kW au plus pour l’ensemble de l’installation
   - – 10 % en cas de puissance thermique nominale supérieure à 100 kW pour l’ensemble de l’installation;
-- c. il est prouvé que la norme de gestion de la qualité pour les chauffages au bois[^133] est appliquée intégralement et dans les délais;
-- d. les chaudières au bois d’une puissance thermique nominale maximale de 500 kW et équipées d’un système de distribution de chaleur sont munies d’une déclaration de conformité au sens de l’art. 7 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l’efficacité énergétique[^134] en relation avec l’annexe 1.20 de ladite ordonnance;
+- c. il est prouvé que la norme de gestion de la qualité pour les chauffages au bois[^134] est appliquée intégralement et dans les délais;
+- d. les chaudières au bois d’une puissance thermique nominale maximale de 500 kW et équipées d’un système de distribution de chaleur sont munies d’une déclaration de conformité au sens de l’art. 7 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l’efficacité énergétique[^135] en relation avec l’annexe 1.20 de ladite ordonnance;
 - e. le chauffage au bois automatique est équipé d’un système de mesure dans les règles de l’art de la consommation d’électricité et de la production de chaleur.
 
 #### 1.1.2 Restrictions
@@ -1747,7 +1747,7 @@ Les principes suivants s’appliquent au calcul des contributions:
 
 Le remplacement est encouragé si les conditions suivantes sont remplies:
 
-- a. la puissance thermique nominale de la pompe à chaleur est supérieure à 70 kW pour un point de fonctionnement A‑7/W34 selon la norme SN EN 14825, juillet 2022[^135];
+- a. la puissance thermique nominale de la pompe à chaleur est supérieure à 70 kW pour un point de fonctionnement A‑7/W34 selon la norme SN EN 14825, juillet 2022[^136];
 - b. la pompe à chaleur est équipée d’un moteur électrique;
 - c.
   la part d’énergie fossile autorisée pour la couverture des pointes de consommation pour l’ensemble de l’installation ne dépasse pas les parts suivantes des besoins annuels totaux en chaleur pour le chauffage et l’eau chaude:
@@ -1774,7 +1774,7 @@ Les principes suivants s’appliquent au calcul des contributions:
 
 Le remplacement est encouragé si les conditions suivantes sont remplies:
 
-- a. la puissance thermique nominale de la pompe à chaleur est supérieure à 70 kW pour un point de fonctionnement saumure/eau B0/W34 ou eau/eau W10/W34 selon la norme SN EN 14825, version de juillet 2022[^136];
+- a. la puissance thermique nominale de la pompe à chaleur est supérieure à 70 kW pour un point de fonctionnement saumure/eau B0/W34 ou eau/eau W10/W34 selon la norme SN EN 14825, version de juillet 2022[^137];
 - b. la pompe à chaleur est équipée d’un moteur électrique;
 - c.
   la part d’énergie fossile autorisée pour la couverture des pointes de consommation pour l’ensemble de l’installation ne dépasse pas les parts suivantes des besoins annuels totaux en chaleur pour le chauffage et l’eau chaude:
@@ -1835,9 +1835,9 @@ La construction d’installations de capteurs solaires et l’extension d’inst
   la part d’énergie fossile autorisée pour la couverture des pointes de consommation pour l’ensemble de l’installation ne dépasse pas les parts suivantes des besoins annuels totaux en chaleur pour le chauffage et l’eau chaude:
   - – 0 % en cas de puissance thermique nominale de 100 kW au plus pour l’ensemble de l’installation
   - – 10 % en cas de puissance thermique nominale supérieure à 100 kW pour l’ensemble de l’installation;
-- d. les capteurs respectent les conditions définies dans les «explications de la liste des capteurs 12/2021»[^137];
+- d. les capteurs respectent les conditions définies dans les «explications de la liste des capteurs 12/2021»[^138];
 - e. l’installation dispose d’une garantie de performance validée (GPV) de Swissolar/SuisseEnergie;
-- f. l’installation fait l’objet d’un suivi actif selon les prescriptions de Swissolar[^138].
+- f. l’installation fait l’objet d’un suivi actif selon les prescriptions de Swissolar[^139].
 
 ### 2.2 Restrictions
 
@@ -1864,7 +1864,7 @@ Est encouragé le remplacement de chauffages décentralisés au mazout, au gaz n
 
 Le remplacement est encouragé si les conditions suivantes sont remplies:
 
-- a. le chauffage à remplacer était indispensable pour fournir la puissance de chauffage nécessaire pour atteindre la température ambiante standard selon la norme SIA 384.201 (2017)[^139];
+- a. le chauffage à remplacer était indispensable pour fournir la puissance de chauffage nécessaire pour atteindre la température ambiante standard selon la norme SIA 384.201 (2017)[^140];
 - b. le chauffage à remplacer était utilisé pour couvrir plus de 50 % des besoins annuels en chauffage du bâtiment (chauffage principal);
 - c. tous les chauffages décentralisés du bâtiment sont remplacés, à l’exception des sèche-serviettes;
 - d. si le retrait d’un chauffage au sol électrique individuel est impossible ou disproportionné, ce chauffage est séparé durablement de l’alimentation électrique.
@@ -1890,7 +1890,7 @@ Les principes suivants s’appliquent au calcul des contributions:
 
 Sont encouragés:
 
-- a. l’assainissement complet du bâtiment avec mesures ponctuelles selon la mesure M‑01 «Isolation thermique de la façade, du toit, des murs et du sol contre terre» du Modèle d’encouragement harmonisé des cantons 2015 (ModEnHa 2015)[^140];
+- a. l’assainissement complet du bâtiment avec mesures ponctuelles selon la mesure M‑01 «Isolation thermique de la façade, du toit, des murs et du sol contre terre» du Modèle d’encouragement harmonisé des cantons 2015 (ModEnHa 2015)[^141];
 - b. l’assainissement complet du bâtiment en plusieurs grandes étapes selon les mesures M‑10 «Amélioration de la classe CECB pour l’enveloppe et pour l’efficacité énerg. globale» ou M‑11 «Réduction des besoins de chaleur et des besoins en énergie pour le chauffage» du ModEnHa 2015.
 
 ### 4.2 Conditions
@@ -1899,7 +1899,7 @@ Sont encouragés:
   L’assainissement du bâtiment est encouragé si l’une ou plusieurs des conditions suivantes sont remplies:
   - a. au moins 90 % des surfaces des façades et du toit, à l’exception des murs et du sol contre terre, sont isolées conformément aux conditions de la mesure M‑01 du ModEnHa 2015;
   - b. après assainissement, le bâtiment présente une classe d’efficacité CECB C ou B au niveau de l’enveloppe du bâtiment;
-  - c. après assainissement, le besoin en chauffage du bâtiment se situe sous la valeur limite de 150 % du seuil fixé pour le besoin en chauffage des nouvelles constructions selon le Modèle de prescriptions énergétiques des cantons 2014 (MoPEC 2014)[^141].
+  - c. après assainissement, le besoin en chauffage du bâtiment se situe sous la valeur limite de 150 % du seuil fixé pour le besoin en chauffage des nouvelles constructions selon le Modèle de prescriptions énergétiques des cantons 2014 (MoPEC 2014)[^142].
 - 4.2.2. Le canton détermine les assainissements au sens du ch. 4.2.1 qu’il encourage.
 
 ### 4.3 Restrictions
@@ -1931,13 +1931,13 @@ Annexe 7
 
 I
 
-L’ordonnance du 7 décembre 1998 sur l’énergie[^142] est abrogée.
+L’ordonnance du 7 décembre 1998 sur l’énergie[^143] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^143]
+…[^144]
 
 [^1]: RS 730.0
 [^2]: RS 734.7
@@ -2064,21 +2064,22 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^123]: RO 2021 589
 [^124]: www.gazenergie.ch > Savoir > Biogaz / gaz renouvelables > 3. Les principes du biogaz > Principes du biogaz – base du projet d’ordonnance sur l’énergie
 [^125]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
-[^126]: RS 730.03
+[^126]: Erratum du 30 oct. 2025, ne concerne que le texte italien (RO 2025 664).
 [^127]: RS 730.03
-[^128]: RS 510.62
-[^129]: RS 510.624
-[^130]: RS 814.20
-[^131]: RS 923.0
-[^132]: RS 220
-[^133]: La norme peut être obtenue gratuitement sur www.qm-chauffage-bois.ch > Publications > Tome 1: Guide QM, version 2011.
-[^134]: RS 730.02
-[^135]: La norme SN EN 14825 de juillet 2022 pour les climatiseurs, refroidisseurs de liquide et pompes à chaleur peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^136]: La norme SN EN 14825 de juillet 2022 pour les climatiseurs, refroidisseurs de liquide et pompes à chaleur peut être obtenue auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^137]: Les explications de la liste des capteurs 12/2021 peuvent être obtenues gratuitement sur www.ost.ch > Forschung und Dienstleistungen > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch (uniquement en allemand ou en anglais).
-[^138]: Les prescriptions peuvent être obtenues gratuitement sur www.swissolar.ch > Connaissances > Planification et mise en œuvre > Gestion de la qualité solaire thermique.
-[^139]: La norme SIA 384.201 (2017) peut être consultée gratuitement auprès de l’OFEN ou obtenues contre paiement sur www.shop.sia.ch > Normes européennes > Architecte.
-[^140]: Le ModEnHa 2015 peut être obtenu sur www.endk.ch > Documentation / Archives > Modèle d’encouragement harmonisé des cantons (ModEnHa) > Modèle d’encouragement harmonisé des cantons 2015.
-[^141]: Le MoPEC 2014 peut être obtenu sur www.endk.ch > Documentation / Archives > Bâtiments / MoPEC > MoPEC 2014.
-[^142]: [RO 1999 207, 2002 181 3005 II, 2004 4709, 2006 2411 ch. II 4889 annexe 2 ch 2, 2007 4477 ch. IV 19 4525 ch. II 4, 2008 1223 annexe ch. 2, 2009 3473, 2010 809 6125 ch. II, 2011 1955 annexe ch. 2 3477 4067 4799, 2012 607 4555, 2013 3631 4479 annexe ch. 2 4593 art. 62 al. 2 ch. 2, 2014 611 2193 ch. II 2229 3683, 2015 1415 4781, 2016 2479 ch. II 2729 2871 4617]
-[^143]: Les mod. peuvent être consultées au RO 2017 6889.
+[^128]: RS 730.03
+[^129]: RS 510.62
+[^130]: RS 510.624
+[^131]: RS 814.20
+[^132]: RS 923.0
+[^133]: RS 220
+[^134]: La norme peut être obtenue gratuitement sur www.qm-chauffage-bois.ch > Publications > Tome 1: Guide QM, version 2011.
+[^135]: RS 730.02
+[^136]: La norme SN EN 14825 de juillet 2022 pour les climatiseurs, refroidisseurs de liquide et pompes à chaleur peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^137]: La norme SN EN 14825 de juillet 2022 pour les climatiseurs, refroidisseurs de liquide et pompes à chaleur peut être obtenue auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^138]: Les explications de la liste des capteurs 12/2021 peuvent être obtenues gratuitement sur www.ost.ch > Forschung und Dienstleistungen > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch (uniquement en allemand ou en anglais).
+[^139]: Les prescriptions peuvent être obtenues gratuitement sur www.swissolar.ch > Connaissances > Planification et mise en œuvre > Gestion de la qualité solaire thermique.
+[^140]: La norme SIA 384.201 (2017) peut être consultée gratuitement auprès de l’OFEN ou obtenues contre paiement sur www.shop.sia.ch > Normes européennes > Architecte.
+[^141]: Le ModEnHa 2015 peut être obtenu sur www.endk.ch > Documentation / Archives > Modèle d’encouragement harmonisé des cantons (ModEnHa) > Modèle d’encouragement harmonisé des cantons 2015.
+[^142]: Le MoPEC 2014 peut être obtenu sur www.endk.ch > Documentation / Archives > Bâtiments / MoPEC > MoPEC 2014.
+[^143]: [RO 1999 207, 2002 181 3005 II, 2004 4709, 2006 2411 ch. II 4889 annexe 2 ch 2, 2007 4477 ch. IV 19 4525 ch. II 4, 2008 1223 annexe ch. 2, 2009 3473, 2010 809 6125 ch. II, 2011 1955 annexe ch. 2 3477 4067 4799, 2012 607 4555, 2013 3631 4479 annexe ch. 2 4593 art. 62 al. 2 ch. 2, 2014 611 2193 ch. II 2229 3683, 2015 1415 4781, 2016 2479 ch. II 2729 2871 4617]
+[^144]: Les mod. peuvent être consultées au RO 2017 6889.

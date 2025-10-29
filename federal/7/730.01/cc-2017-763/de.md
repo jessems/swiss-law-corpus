@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Energieverordnung vom 1. November 2017 (EnV)"
 short: "EnV"
 lang: "de"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2017-763-20250501-de-xml.xml"
+version: "2025-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20251030/de/xml/fedlex-data-admin-ch-eli-cc-2017-763-20251030-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Energieverordnung
 
 (EnV)
 
-vom 1. November 2017 (Stand am 1. Mai 2025)
+vom 1. November 2017 (Stand am 30. Oktober 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1492,7 +1492,7 @@ Für nicht rückerstattungsberechtigte Endverbraucherinnen und Endverbraucher na
 
 ###### Art. 80b[^127] Übergangsbestimmung zur Änderung vom 20. November 2024: Effizienzsteigerung durch Elektrizitätslieferanten
 
-<sup>1</sup> Elektrizitätslieferanten können beim BFE bis zum 30. April 2025 für Massnahmen, die sie vom 1. Januar 2022 bis zum 31. Dezember 2024 umgesetzt haben und welche die Anforderungen nach Artikel 51*b* erfüllen und keine nicht anrechenbare Massnahmen nach Artikel 51*c* sind, die Anrechenbarkeit beantragen. Früher durchgeführte Massnahmen sind nicht anrechenbar.
+<sup>1</sup> Elektrizitätslieferanten können beim BFE bis zum 30. April 2025 für Massnahmen, die sie vom 1. Januar 2022 bis zum 31. Dezember 2024 umgesetzt haben und welche die Anforderungen nach Artikel 51*b* erfüllen und keine nicht anrechenbare Massnahmen nach Artikel 51*c* sind, die Anrechenbarkeit beantragen. Früher durchgeführte Massnahmen sind nicht anrechenbar.[^128]
 
 <sup>2</sup> Werden die Massnahmen für anrechenbar erklärt, so können die damit erreichten Stromeinsparungen bis längstens der dritten Zielvorgabe nach Inkrafttreten der Änderung vom 20. November 2024 zur Erfüllung der Zielvorgaben angerechnet werden.
 
@@ -1512,7 +1512,7 @@ Anhang 2
 
 ## 1 Mindestanforderungen
 
-- Geothermie-Garantien können nur gewährt werden, wenn die geplante Anlage voraussichtlich die Mindestanforderungen nach Anhang 1.4 Ziffer 3 der Energieförderungsverordnung vom 1. November 2017[^128] einhalten wird.
+- Geothermie-Garantien können nur gewährt werden, wenn die geplante Anlage voraussichtlich die Mindestanforderungen nach Anhang 1.4 Ziffer 3 der Energieförderungsverordnung vom 1. November 2017[^129] einhalten wird.
 
 ## 2 Anrechenbare Investitionskosten
 
@@ -1583,12 +1583,12 @@ Anhang 2
 - 3.4.5 Das BFE stellt auf Gesuch hin fest, ob ein Erfolg, ein Teilerfolg oder ein Misserfolg vorliegt und verfügt gegebenenfalls die Höhe der auszuzahlenden Geothermie-Garantie. Es stützt sich dabei auf die vom Expertengremium empfohlenen Kriterien sowie auf den Ergebnisbericht des Expertengremiums.
 - 3.5 Berechnung des Auszahlungsbetrags
 - 3.5.1 Bei einer anteilsmässigen Auszahlung berechnet das BFE die Höhe des auszuzahlenden Betrags aufgrund einer Nettobarwertbetrachtung aller diskontierten Geldzuflüsse und Geldabflüsse.
-- 3.5.2 Die kalkulatorischen Kapitalzinsen berechnen sich aus der Multiplikation des betriebsnotwendigen Kapitals mit dem kalkulatorischen Zinssatz gemäss Anhang 3 der Energieförderungsverordnung vom 1. November 2017[^129].
+- 3.5.2 Die kalkulatorischen Kapitalzinsen berechnen sich aus der Multiplikation des betriebsnotwendigen Kapitals mit dem kalkulatorischen Zinssatz gemäss Anhang 3 der Energieförderungsverordnung vom 1. November 2017[^130].
 
 ## 4 Geodaten
 
 - 4.1 Die Gesuchstellerin oder der Gesuchsteller stellt dem swisstopo und dem Standortkanton jeweils spätestens sechs Monate nach der Erhebung die jeweiligen Geodaten nach den technischen Vorgaben des swisstopo unentgeltlich zur Verfügung.
-- 4.2 Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 2007[^130] und der Landesgeologieverordnung vom 21. Mai 2008[^131] nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
+- 4.2 Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 2007[^131] und der Landesgeologieverordnung vom 21. Mai 2008[^132] nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
 - 4.3 Wird die Geothermie-Garantie ausbezahlt, so stellt das swisstopo die primären und prozessierten primären Geodaten der Öffentlichkeit zur Verfügung.
 
 Anhang 3
@@ -1619,7 +1619,7 @@ Anhang 3
 
 -
   Die zuständige kantonale Behörde und das BAFU beurteilen das Gesuch hinsichtlich:
-  - a. der Erfüllung der Anforderungen nach den Artikeln 39*a* und 43*a* GSchG[^132] sowie nach Artikel 10 BGF[^133];
+  - a. der Erfüllung der Anforderungen nach den Artikeln 39*a* und 43*a* GSchG[^133] sowie nach Artikel 10 BGF[^134];
   - b. der Wirtschaftlichkeit der Massnahmen.
 
 ## 3 Anrechenbare Kosten
@@ -1658,7 +1658,7 @@ Anhang 5
 
 # Berechnung der Bruttowertschöpfung
 
-Bei Unternehmen, die der ordentlichen Revision nach Artikel 727 Absatz 1 OR[^134] unterliegen (Art. 43 Abs. 1), berechnet sich die Bruttowertschöpfung wie folgt:
+Bei Unternehmen, die der ordentlichen Revision nach Artikel 727 Absatz 1 OR[^135] unterliegen (Art. 43 Abs. 1), berechnet sich die Bruttowertschöpfung wie folgt:
 
 - a. nach der Entstehungsrechnung:
 
@@ -1718,8 +1718,8 @@ Der Ersatz wird gefördert, wenn die folgenden Voraussetzungen erfüllt sind:
   Die fossile Spitzenlastabdeckung der Gesamtanlage übersteigt den folgenden Anteil des jährlichen Gesamtwärmebedarfs für Heizung und Warmwasser nicht:
   - − 0 Prozent bei einer Gesamtanlage mit einer thermischen Nennleistung von höchstens 100 kW
   - − 10 Prozent bei einer Gesamtanlage mit einer thermischen Nennleistung von mehr als 100 kW
-- c. Es liegt der Nachweis vor, dass der Qualitäts-Management-Standard für Holzheizwerke[^135] vollständig und termingerecht angewendet wird.
-- d. Für Holzkessel bis 500 kW Nennwärmeleistung mit einem Wärmeverteilsystem liegt eine Konformitätserklärung nach Artikel 7 der Energieeffizienzverordnung vom 1. November 2017[^136] in Verbindung mit deren Anhang 1.20 vor.
+- c. Es liegt der Nachweis vor, dass der Qualitäts-Management-Standard für Holzheizwerke[^136] vollständig und termingerecht angewendet wird.
+- d. Für Holzkessel bis 500 kW Nennwärmeleistung mit einem Wärmeverteilsystem liegt eine Konformitätserklärung nach Artikel 7 der Energieeffizienzverordnung vom 1. November 2017[^137] in Verbindung mit deren Anhang 1.20 vor.
 - e. Die automatische Holzfeuerung verfügt über eine fachgerechte Strom- und Wärmemessung.
 
 #### 1.1.2 Einschränkungen
@@ -1747,7 +1747,7 @@ Für die Bemessung der Beiträge gilt:
 
 Der Ersatz wird gefördert, wenn die folgenden Voraussetzungen erfüllt sind:
 
-- a. Die thermische Nennleistung der Wärmepumpe ist grösser als 70 kW bei Betriebspunkt A‑7/W34 nach der Norm SN EN 14825, Juli 2022[^137].
+- a. Die thermische Nennleistung der Wärmepumpe ist grösser als 70 kW bei Betriebspunkt A‑7/W34 nach der Norm SN EN 14825, Juli 2022[^138].
 - b. Die Wärmepumpe ist eine Elektromotor-Wärmepumpe.
 - c.
   Die fossile Spitzenlastabdeckung der Gesamtanlage übersteigt den folgenden Anteil des jährlichen Gesamtwärmebedarfs für Heizung und Warmwasser nicht:
@@ -1774,7 +1774,7 @@ Für die Bemessung der Beiträge gilt:
 
 Der Ersatz wird gefördert, wenn die folgenden Voraussetzungen erfüllt sind:
 
-- a. Die thermische Nennleistung der Wärmepumpe ist grösser als 70 kW beim Betriebspunkt Sole/Wasser B0/W34 oder Wasser/Wasser W10/W34 nach der Norm SN EN 14825, Juli 2022[^138].
+- a. Die thermische Nennleistung der Wärmepumpe ist grösser als 70 kW beim Betriebspunkt Sole/Wasser B0/W34 oder Wasser/Wasser W10/W34 nach der Norm SN EN 14825, Juli 2022[^139].
 - b. Die Wärmepumpe ist eine Elektromotor-Wärmepumpe.
 - c.
   Die fossile Spitzenlastabdeckung der Gesamtanlage übersteigt den folgenden Anteil des jährlichen Gesamtwärmebedarfs für Heizung und Warmwasser nicht:
@@ -1835,9 +1835,9 @@ Die Installation neuer Solarkollektoranlagen und die Erweiterung bestehender Anl
   Die fossile Spitzenlastabdeckung der Gesamtanlage übersteigt den folgenden Anteil des jährlichen Gesamtwärmebedarfs für Heizung und Warmwasser nicht:
   - − 0 Prozent bei einer Gesamtanlage mit einer thermischen Nennleistung von höchstens 100 kW
   - − 10 Prozent bei einer Gesamtanlage mit einer thermischen Nennleistung von mehr als 100 kW
-- d. Die Kollektoren entsprechen den Anforderungen gemäss den «Erläuterungen zur kollektorliste.ch», 12/2021[^139].
+- d. Die Kollektoren entsprechen den Anforderungen gemäss den «Erläuterungen zur kollektorliste.ch», 12/2021[^140].
 - e. Es liegt eine validierte Leistungsgarantie (VLG) von Swissolar/Energie Schweiz vor.
-- f. Die Anlage verfügt über eine aktive Anlagenüberwachung gemäss den Vorgaben von Swissolar[^140].
+- f. Die Anlage verfügt über eine aktive Anlagenüberwachung gemäss den Vorgaben von Swissolar[^141].
 
 ### 2.2 Einschränkungen
 
@@ -1864,7 +1864,7 @@ Gefördert wird der Ersatz von dezentralen Heizöl-, Erdgas- und elektrischen Wi
 
 Der Ersatz wird gefördert, wenn die folgenden Voraussetzungen erfüllt sind:
 
-- a. Die zu ersetzende Heizung war für die Bereitstellung der nötigen Heizleistung zum Erreichen der Standard-Raumtemperatur nach Norm SIA 384.201 (2017)[^141] unerlässlich.
+- a. Die zu ersetzende Heizung war für die Bereitstellung der nötigen Heizleistung zum Erreichen der Standard-Raumtemperatur nach Norm SIA 384.201 (2017)[^142] unerlässlich.
 - b. Die zu ersetzende Heizung wurde zur Deckung von über 50 Prozent des jährlichen Heizwärmebedarfs des Gebäudes eingesetzt (Hauptheizung).
 - c. Es werden alle dezentralen Heizungen im Gebäude ersetzt, mit Ausnahme von Handtuchradiatoren.
 - d. Ist der Ausbau einer elektrischen Fussbodenheizung nicht möglich oder unverhältnismässig, so wird diese elektrisch dauerhaft von der Stromversorgung getrennt.
@@ -1890,7 +1890,7 @@ Für die Bemessung der Beiträge gilt:
 
 Gefördert werden:
 
-- a. umfassende Gebäudesanierungen mit Einzelmassnahmen gemäss M-01 «Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich» des Harmonisiertem Fördermodells der Kantone 2015[^142] (HFM 2015);
+- a. umfassende Gebäudesanierungen mit Einzelmassnahmen gemäss M-01 «Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich» des Harmonisiertem Fördermodells der Kantone 2015[^143] (HFM 2015);
 - b. umfassende Gebäudesanierungen in umfangreichen Etappen gemäss M-10 «Verbesserung GEAK‐Klasse Gebäudehülle und Gesamtenergieeffizienz» oder M‑11 «Reduktion Heizwärme‐ und Heizenergiebedarf» des HFM 2015.
 
 ### 4.2 Voraussetzungen
@@ -1899,7 +1899,7 @@ Gefördert werden:
   Gebäudesanierungen werden gefördert, wenn eine oder mehrere der folgenden Voraussetzungen erfüllt sind:
   - a. Mindestens 90 Prozent der Fassade und des Dachs, mit Ausnahme der Wand und des Bodens gegen das Erdreich, sind nach der Sanierung gemäss den Anforderungen nach M‑01 des HFM 2015 wärmegedämmt.
   - b. Das Gebäude weist nach der Sanierung für die Gebäudehülle die GEAK-Effizienzklasse C oder B auf.
-  - c. Der Heizwärmebedarf des Gebäudes liegt nach der Sanierung unter dem Grenzwert von 150 Prozent des Grenzwerts für den Heizwärmebedarf von Neubauten gemäss den Mustervorschriften der Kantone im Energiebereich 2014 (MuKEn 2014)[^143].
+  - c. Der Heizwärmebedarf des Gebäudes liegt nach der Sanierung unter dem Grenzwert von 150 Prozent des Grenzwerts für den Heizwärmebedarf von Neubauten gemäss den Mustervorschriften der Kantone im Energiebereich 2014 (MuKEn 2014)[^144].
 - 4.2.2. Der Kanton bestimmt, welche Gebäudesanierungen nach Ziffer 4.2.1 er fördert.
 
 ### 4.3 Einschränkungen
@@ -1931,13 +1931,13 @@ Anhang 7
 
 I
 
-Die Energieverordnung vom 7. Dezember 1998[^144] wird aufgehoben.
+Die Energieverordnung vom 7. Dezember 1998[^145] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^145]
+…[^146]
 
 [^1]: SR 730.0
 [^2]: SR 734.7
@@ -2030,7 +2030,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^89]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3465).
 [^90]: SR 220
 [^91]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^92]: www.endk.ch > Dokumentation/Archiv > Gebäude/MuKEn
+[^92]: www .endk.ch > Dokumentation/Archiv > Gebäude/MuKEn
 [^93]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
 [^94]: Eingefügt durch Anhang 3 der Klimaschutz-Verordnung vom 27. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 772).
 [^95]: SR 641.711
@@ -2066,21 +2066,22 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^125]: AS 2021 589
 [^126]: www.gazenergie.ch > Wissen > Biogas / Erneuerbare Gase > 3. Biogas-Grundsätze > Biogas-Grundsätze – Basis für den Entwurf der Energieverordnung
 [^127]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^128]: SR 730.03
+[^128]: Die Berichtigung vom 30. Okt. 2025 betrifft nur den italienischen Text (AS 2025 664).
 [^129]: SR 730.03
-[^130]: SR 510.62
-[^131]: SR 510.624
-[^132]: SR 814.20
-[^133]: SR 923.0
-[^134]: SR 220
-[^135]: Der Standard kann kostenlos bezogen werden unter: www.qmholzheizwerke.ch > Publikationen > Band 1: Q‑Leitfaden, Version 2011.
-[^136]: SR 730.02
-[^137]: Die Norm SN EN 14825 vom Juli 2022 über Luftkonditionierer, Wärmepumpen und Flüssigkeitskühlsätze kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^138]: Die Norm SN EN 14825 vom Juli 2022 über Luftkonditionierer, Wärmepumpen und Flüssigkeitskühlsätze kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^139]: Die Erläuterungen zur kollektorliste.ch, 12/2021, können kostenlos bezogen werden unter: www.ost.ch > Forschung und Dienstleistungen > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch.
-[^140]: Die Vorgaben können kostenlos bezogen werden unter: www.swissolar.ch > Wissen > Planung & Umsetzung > Qualitätsmanagement Solarwärme.
-[^141]: Die Norm SIA 384.201 (2017) kann beim BFE kostenlos eingesehen oder gegen Bezahlung abgerufen werden unter: www.shop.sia.ch > Europäische Normen > Architekt.
-[^142]: Das HFM 2015 kann abgerufen werden unter: www.endk.ch > Dokumentation / Archiv > Harmonisiertes Fördermodell der Kantone (HFM) > Harmonisiertes Fördermodell der Kantone 2015.
-[^143]: Die MuKEn 2014 können abgerufen werden unter: www.endk.ch > Dokumentation / Archiv > Gebäude / MuKEn > MuKEn 2014.
-[^144]: [AS 1999 207; 2002 181, 3005 Ziff. II, 4747; 2004 3011, 4709; 2005 4421; 2006 2411 Ziff. II, 4889 Anhang 2 Ziff. 2; 2007 4477 Ziff. IV 19, 4525 Ziff. II 4; 2008 1223 Anhang Ziff. 2; 2009 3473, 6837; 2010 809, 2941, 6125 Ziff. II; 2011 1955 Anhang Ziff. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 2319, 3631, 4479 Anhang Ziff. 2, 4593 Art. 62 Abs. 2 Ziff. 2; 2014 611, 2193 Ziff. II, 2229, 3683; 2015 1415 Ziff. II, 2279, 4781; 2016 2479 Ziff. II, 2729, 2871, 4617]
-[^145]: Die Änderungen können unter AS 2017 6889 konsultiert werden.
+[^130]: SR 730.03
+[^131]: SR 510.62
+[^132]: SR 510.624
+[^133]: SR 814.20
+[^134]: SR 923.0
+[^135]: SR 220
+[^136]: Der Standard kann kostenlos bezogen werden unter: www.qmholzheizwerke.ch > Publikationen > Band 1: Q‑Leitfaden, Version 2011.
+[^137]: SR 730.02
+[^138]: Die Norm SN EN 14825 vom Juli 2022 über Luftkonditionierer, Wärmepumpen und Flüssigkeitskühlsätze kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^139]: Die Norm SN EN 14825 vom Juli 2022 über Luftkonditionierer, Wärmepumpen und Flüssigkeitskühlsätze kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^140]: Die Erläuterungen zur kollektorliste.ch, 12/2021, können kostenlos bezogen werden unter: www.ost.ch > Forschung und Dienstleistungen > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch.
+[^141]: Die Vorgaben können kostenlos bezogen werden unter: www.swissolar.ch > Wissen > Planung & Umsetzung > Qualitätsmanagement Solarwärme.
+[^142]: Die Norm SIA 384.201 (2017) kann beim BFE kostenlos eingesehen oder gegen Bezahlung abgerufen werden unter: www.shop.sia.ch > Europäische Normen > Architekt.
+[^143]: Das HFM 2015 kann abgerufen werden unter: www.endk.ch > Dokumentation / Archiv > Harmonisiertes Fördermodell der Kantone (HFM) > Harmonisiertes Fördermodell der Kantone 2015.
+[^144]: Die MuKEn 2014 können abgerufen werden unter: www.endk.ch > Dokumentation / Archiv > Gebäude / MuKEn > MuKEn 2014.
+[^145]: [AS 1999 207; 2002 181, 3005 Ziff. II, 4747; 2004 3011, 4709; 2005 4421; 2006 2411 Ziff. II, 4889 Anhang 2 Ziff. 2; 2007 4477 Ziff. IV 19, 4525 Ziff. II 4; 2008 1223 Anhang Ziff. 2; 2009 3473, 6837; 2010 809, 2941, 6125 Ziff. II; 2011 1955 Anhang Ziff. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 2319, 3631, 4479 Anhang Ziff. 2, 4593 Art. 62 Abs. 2 Ziff. 2; 2014 611, 2193 Ziff. II, 2229, 3683; 2015 1415 Ziff. II, 2279, 4781; 2016 2479 Ziff. II, 2729, 2871, 4617]
+[^146]: Die Änderungen können unter AS 2017 6889 konsultiert werden.
