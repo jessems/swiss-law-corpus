@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Ordinanza sull'energia del 1° novembre 2017 (OEn)"
 short: "OEn"
 lang: "it"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2017-763-20250501-it-xml.xml"
+version: "2025-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20251030/it/xml/fedlex-data-admin-ch-eli-cc-2017-763-20251030-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’energia
 
 (OEn)
 
-del 1° novembre 2017 (Stato 1° maggio 2025)
+del 1° novembre 2017 (Stato 30 ottobre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -95,7 +95,7 @@ L’azienda soggetta all’obbligo di etichettatura dell’elettricità deve eff
 - a.[^20] per la totalità dell’elettricità fornita ai propri consumatori finali (mix del fornitore); e
 - b. per l’elettricità fornita singolarmente a ogni consumatore finale (mix del prodotto).
 
-<sup>3</sup> Indipendentemente dal tipo di etichettatura, l’azienda deve pubblicare il proprio mix del fornitore e la quantità totale di elettricità fornita ai propri consumatori finali al più tardi entro la fine di giugno dell’anno civile successivo. La pubblicazione deve avvenire in particolare sul sito Internet liberamente accessibile www.etichettatura-elettricita.ch, gestito dalle aziende soggette all’obbligo di etichettatura dell’elettricità.[^21]
+<sup>3</sup> Indipendentemente dal tipo di etichettatura, l’azienda deve pubblicare il proprio mix del fornitore e la quantità totale di elettricità fornita ai propri consumatori finali al più tardi entro la fine di giugno dell’anno civile successivo. La pubblicazione deve avvenire in particolare sul sito Internet liberamente accessibile www.etichettatura-elettricita.ch , gestito dalle aziende soggette all’obbligo di etichettatura dell’elettricità.[^21]
 
 <sup>4</sup> L’azienda che fornisce ai consumatori finali meno di 500 MWh all’anno è esonerata dall’obbligo di pubblicazione dell’etichettatura dell’elettricità.
 
@@ -1492,7 +1492,7 @@ Per i consumatori finali non aventi diritto al rimborso secondo l’articolo 39 
 
 ###### Art. 80b[^127] Disposizione transitoria della modifica del 20 novembre 2024: miglioramento dell’efficienza energetica da parte dei fornitori di elettricità
 
-<sup>1</sup> I fornitori di elettricità possono chiedere all’UFE entro il 30 aprile 2025 la computabilità per le misure che hanno attuato dal 1° gennaio 2022 al 31 dicembre 2024 e che soddisfano i requisiti di cui all’articolo 51*b* e che non sono considerate non computabili secondo l’articolo 51*c*. Le misure attuate in precedenza e non notificate non sono computabili.
+<sup>1</sup> I fornitori di elettricità possono chiedere all’UFE entro il 30 aprile 2025 la computabilità per le misure che hanno attuato dal 1° gennaio 2022 al 31 dicembre 2024 e che soddisfano i requisiti di cui all’articolo 51*b* e che non sono considerate non computabili secondo l’articolo 51*c*. Le misure attuate in precedenza non sono computabili.[^128]
 
 <sup>2</sup> Se le misure sono dichiarate computabili, i risparmi di elettricità così conseguiti possono essere computati fino al massimo al terzo obiettivo dopo l’entrata in vigore della modifica del 20 novembre 2024 sul raggiungimento degli obiettivi.
 
@@ -1512,7 +1512,7 @@ Allegato 2
 
 ## 1 Requisiti minimi
 
-- Le garanzie per la geotermia possono essere prestate soltanto se l’impianto previsto rispetterà presumibilmente i requisiti minimi di cui all’allegato 1.4 numero 3 dell’ordinanza del 1° novembre 2017[^128] sulla promozione dell’energia.
+- Le garanzie per la geotermia possono essere prestate soltanto se l’impianto previsto rispetterà presumibilmente i requisiti minimi di cui all’allegato 1.4 numero 3 dell’ordinanza del 1° novembre 2017[^129] sulla promozione dell’energia.
 
 ## 2 Costi d’investimento computabili
 
@@ -1583,12 +1583,12 @@ Allegato 2
 - 3.4.5 Su richiesta, l’UFE accerta se si è in presenza di un successo, un successo parziale o un insuccesso ed eventualmente stabilisce l’ammontare dell’importo da versare in virtù della garanzia per la geotermia. A tal fine esso si orienta ai criteri raccomandati dal gruppo di esperti e al rapporto sui risultati da questo redatto.
 - 3.5 Calcolo dell’importo da versare
 - 3.5.1 In caso di versamento proporzionale l’UFE calcola il relativo importo sulla base di un’analisi del valore attuale netto di tutti gli afflussi e i deflussi di cassa scontati.
-- 3.5.2 I tassi d’interesse calcolatori del capitale si ottengono moltiplicando il capitale necessario all’esercizio per il tasso d’interesse calcolatorio secondo l’allegato 3 dell’ordinanza del 1° novembre 2017[^129] sulla promozione dell’energia.
+- 3.5.2 I tassi d’interesse calcolatori del capitale si ottengono moltiplicando il capitale necessario all’esercizio per il tasso d’interesse calcolatorio secondo l’allegato 3 dell’ordinanza del 1° novembre 2017[^130] sulla promozione dell’energia.
 
 ## 4 Geodati
 
 - 4.1 Il richiedente fornisce a titolo gratuito a swisstopo e al Cantone di ubicazione, entro al massimo sei mesi dopo il rilevamento effettuato secondo le disposizioni tecniche di swisstopo, i rispettivi geodati.
-- 4.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^130] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^131] sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
+- 4.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^131] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^132] sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
 - 4.3 Se la garanzia per la geotermia viene versata, swisstopo mette a disposizione del pubblico i geodati primari e i geodati primari processati.
 
 Allegato 3
@@ -1619,7 +1619,7 @@ Allegato 3
 
 -
   L’autorità cantonale competente e l’UFAM valutano la domanda in relazione ai seguenti aspetti:
-  - a. adempimento dei requisiti di cui agli articoli 39*a* e 43*a* LPAc[^132] nonché all’articolo 10 LFSP[^133];
+  - a. adempimento dei requisiti di cui agli articoli 39*a* e 43*a* LPAc[^133] nonché all’articolo 10 LFSP[^134];
   - b. economicità delle misure.
 
 ## 3 Costi computabili
@@ -1658,7 +1658,7 @@ Allegato 5
 
 # Calcolo del plusvalore lordo
 
-Per le imprese che soggiacciono alla revisione ordinaria secondo l’articolo 727 capoverso 1 CO[^134] (art. 43 cpv. 1), il plusvalore lordo si calcola nel modo seguente:
+Per le imprese che soggiacciono alla revisione ordinaria secondo l’articolo 727 capoverso 1 CO[^135] (art. 43 cpv. 1), il plusvalore lordo si calcola nel modo seguente:
 
 - a. secondo il procedimento della sottrazione:
 
@@ -1718,8 +1718,8 @@ La sostituzione viene promossa se sono soddisfatte le seguenti condizioni:
   la copertura dei picchi di carico dell’intero impianto con combustibili fossili non supera la seguente percentuale del fabbisogno annuo complessivo di calore per il riscaldamento e l’acqua calda:
   - – 0 per cento per un intero impianto con una potenza termica nominale pari al massimo a 100 kW,
   - – 10 per cento per un intero impianto con una potenza termica nominale superiore a 100 kW;
-- c. è dimostrato che la norma di gestione della qualità per gli impianti termici a legna[^135] è applicata in modo completo ed entro il termine stabilito;
-- d. per le caldaie a legna con potenza termica nominale fino a 500 kW e dotate di un sistema di distribuzione del calore, è disponibile una dichiarazione di conformità secondo l’articolo 7 dell’ordinanza del 1° novembre 2017[^136] sull’efficienza energetica in combinato disposto con l’allegato 1.20 di detta ordinanza;
+- c. è dimostrato che la norma di gestione della qualità per gli impianti termici a legna[^136] è applicata in modo completo ed entro il termine stabilito;
+- d. per le caldaie a legna con potenza termica nominale fino a 500 kW e dotate di un sistema di distribuzione del calore, è disponibile una dichiarazione di conformità secondo l’articolo 7 dell’ordinanza del 1° novembre 2017[^137] sull’efficienza energetica in combinato disposto con l’allegato 1.20 di detta ordinanza;
 - e. l’impianto di riscaldamento a legna automatico dispone di una misurazione a regola d’arte dell’elettricità e del calore.
 
 #### 1.1.2 Restrizioni
@@ -1747,7 +1747,7 @@ Al calcolo dei contributi si applica quanto segue:
 
 La sostituzione viene promossa se sono soddisfatte le seguenti condizioni:
 
-- a. la potenza termica nominale della pompa di calore è superiore a 70 kW in corrispondenza del punto di funzionamento A-7/W34 secondo la norma SN EN 14825, luglio 2022[^137];
+- a. la potenza termica nominale della pompa di calore è superiore a 70 kW in corrispondenza del punto di funzionamento A-7/W34 secondo la norma SN EN 14825, luglio 2022[^138];
 - b. la pompa di calore è una pompa di calore a motore elettrico;
 - c.
   la copertura dei picchi di carico dell’intero impianto con combustibili fossili non supera la seguente percentuale del fabbisogno annuo complessivo di calore per il riscaldamento e l’acqua calda:
@@ -1774,7 +1774,7 @@ Al calcolo dei contributi si applica quanto segue:
 
 La sostituzione viene promossa se sono soddisfatte le seguenti condizioni:
 
-- a. la potenza termica nominale della pompa di calore è superiore a 70 kW in corrispondenza del punto di funzionamento salamoia/acqua B0/W34 o acqua/acqua W10/W34 secondo la norma SN EN 14825, luglio 2022[^138];
+- a. la potenza termica nominale della pompa di calore è superiore a 70 kW in corrispondenza del punto di funzionamento salamoia/acqua B0/W34 o acqua/acqua W10/W34 secondo la norma SN EN 14825, luglio 2022[^139];
 - b. la pompa di calore è una pompa di calore a motore elettrico;
 - c.
   la copertura dei picchi di carico dell’intero impianto con combustibili fossili non supera la seguente percentuale del fabbisogno annuo complessivo di calore per il riscaldamento e l’acqua calda:
@@ -1835,9 +1835,9 @@ L’installazione di nuovi impianti di collettori solari termici e l’ampliamen
   la copertura dei picchi di carico dell’intero impianto con combustibili fossili non supera la seguente percentuale del fabbisogno annuo complessivo di calore per il riscaldamento e l’acqua calda:
   - – 0 per cento per un intero impianto con una potenza termica nominale pari al massimo a 100 kW,
   - – 10 per cento per un intero impianto con una potenza termica nominale superiore a 100 kW;
-- d. i collettori rispondono ai criteri secondo le spiegazioni che figurano nella lista collettori 12/2021[^139];
+- d. i collettori rispondono ai criteri secondo le spiegazioni che figurano nella lista collettori 12/2021[^140];
 - e. è disponibile una garanzia di prestazione validata (GPV) di Swissolar/SvizzeraEnergia;
-- f. l’impianto dispone di una sorveglianza attiva secondo le disposizioni di Swissolar[^140].
+- f. l’impianto dispone di una sorveglianza attiva secondo le disposizioni di Swissolar[^141].
 
 ### 2.2 Restrizioni
 
@@ -1864,7 +1864,7 @@ La promozione è destinata alla sostituzione di impianti di riscaldamento a olio
 
 La sostituzione viene promossa se sono soddisfatte le seguenti condizioni:
 
-- a. il riscaldamento da sostituire è indispensabile per generare la potenza termica necessaria per raggiungere la temperatura ambiente standard secondo la norma SIA 384.201(2017)[^141];
+- a. il riscaldamento da sostituire è indispensabile per generare la potenza termica necessaria per raggiungere la temperatura ambiente standard secondo la norma SIA 384.201(2017)[^142];
 - b. l’impianto di riscaldamento da sostituire è impiegato per coprire oltre il 50 per cento del fabbisogno termico per il riscaldamento dell’edificio (riscaldamento principale);
 - c. vengono sostituiti tutti i riscaldamenti decentralizzati nell’edificio, ad eccezione dei radiatori scaldasalviette;
 - d. qualora non sia possibile disinstallare un riscaldamento elettrico a pavimento o ciò risulti eccessivamente oneroso, questo sarà separato in modo permanente dall’approvvigionamento elettrico.
@@ -1890,7 +1890,7 @@ Al calcolo dei contributi si applica quanto segue:
 
 La promozione è destinata a:
 
-- a. risanamenti completi di edifici con misure individuali secondo la misura <br> M-01 (Isolamento termico di facciate, tetti, pareti e pavimenti dal terreno) del Modèle d’encouragement harmonisé des cantons 2015[^142] (ModEnHa 2015);
+- a. risanamenti completi di edifici con misure individuali secondo la misura <br> M-01 (Isolamento termico di facciate, tetti, pareti e pavimenti dal terreno) del Modèle d’encouragement harmonisé des cantons 2015[^143] (ModEnHa 2015);
 - b. risanamenti completi di edifici in più tappe secondo la misura M-10 (Miglioramento della classe CECE dell’involucro dell’edificio e dell’efficienza energetica complessiva) o la misura M-11 (Riduzione del fabbisogno di riscaldamento e dell’energia per il riscaldamento) del ModEnHa 2015.
 
 ### 4.2 Condizioni
@@ -1899,7 +1899,7 @@ La promozione è destinata a:
   I risanamenti di edifici vengono promossi se è soddisfatta una o più delle seguenti condizioni:
   - a. dopo il risanamento, almeno il 90 per cento della facciata e del tetto, ad eccezione della parete e del pavimento contro terra, è isolato termicamente secondo i requisiti della misura M-01 del ModEnHa 2015;
   - b. dopo il risanamento, all’edificio è attribuita la classe di efficienza CECE C o B per l’involucro dell’edificio;
-  - c. dopo il risanamento, il fabbisogno termico per il riscaldamento dell’edificio è inferiore al 150 per cento del valore limite per il fabbisogno termico per il riscaldamento dei nuovi edifici secondo il modello di prescrizioni energetiche dei Cantoni 2014 (MoPEC)[^143].
+  - c. dopo il risanamento, il fabbisogno termico per il riscaldamento dell’edificio è inferiore al 150 per cento del valore limite per il fabbisogno termico per il riscaldamento dei nuovi edifici secondo il modello di prescrizioni energetiche dei Cantoni 2014 (MoPEC)[^144].
 - 4.2.2. Il Cantone stabilisce quali risanamenti di edifici secondo il numero 4.2.1 intende promuovere.
 
 ### 4.3 Restrizioni
@@ -1931,13 +1931,13 @@ Allegato 7
 
 I
 
-L’ordinanza del 7 dicembre 1998[^144] sull’energia è abrogata.
+L’ordinanza del 7 dicembre 1998[^145] sull’energia è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^145]
+...[^146]
 
 [^1]: RS 730.0
 [^2]: RS 734.7
@@ -2066,21 +2066,22 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^125]: RU 2021 589
 [^126]: www.gazenergie.ch > Sapere > Biogas / gas rinnovabili > 3. Principi applicati al biogas > Biogas-Grundsätze – Basis für den Entwurf der Energieverordnung (non disponibile in italiano)
 [^127]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
-[^128]: RS 730.03
+[^128]: Correzione del 30 ott. 2025 (RU 2025 664).
 [^129]: RS 730.03
-[^130]: RS 510.62
-[^131]: RS 510.624
-[^132]: RS 814.20
-[^133]: RS 923.0
-[^134]: RS 220
-[^135]: La norma può essere ottenuta gratuitamente all’indirizzo Internet www.qmholzheizwerke.ch > Publikationen > Band 1: Q-Leitfaden, versione 2011.
-[^136]: RS 730.02
-[^137]: La norma SN EN 14825 del luglio 2022 su condizionatori d’aria, refrigeratori di liquidi e pompe di calore può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^138]: La norma SN EN 14825 del luglio 2022 su condizionatori d’aria, refrigeratori di liquidi e pompe di calore può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^139]: Le spiegazioni possono essere ottenute gratuitamente all’indirizzo Internet www.ost.ch > Forschung und Dienstleistung > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch.
-[^140]: Le disposizioni possono essere ottenute gratuitamente all’indirizzo Internet www.swissolar.ch/it > Know-how > Progettazione e realizzazione > Gestione qualità solare termico.
-[^141]: La norma SIA 384.201 (2017) può essere consultata gratuitamente presso l’UFE od ottenuta a pagamento all’indirizzo Internet www.shop.sia.ch > Europäische Normen > Architekt.
-[^142]: Il ModEnHa può essere consultato all’indirizzo Internet www.endk.ch/it > Documentazione > Modèle d’encouragement harmonisé des cantons (ModEnHa) > Modèle d’encouragement harmonisé des cantons 2015.
-[^143]: Il MoPEC può essere consultato all’indirizzo Internet www.endk.ch/it > Documentazione > Edifici / MoPEC > MoPEC.
-[^144]: [RU 1999 207; 2002 181, 3005 II; 2004 4709; 2006 2411 cifra II n. 4889 all. 2 n. 2; 2007 4477 cifra IV n. 19, 4525 cifra II n. 4; 2008 1223 all. n. 2; 2009 3473; 2010 809, 6125 cifra II; 2011 1955 all. n. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 3631, 4479 all. n. 2, 4593 art. 62 cpv. 2 n. 2; 2014 611, 2193 cifra II n. 2229, 3683; 2015 1415, 4781; 2016 2479 cifra II n. 2729, 2871, 4617]
-[^145]: Le mod. possono essere consultate alla RU 2017 6889.
+[^130]: RS 730.03
+[^131]: RS 510.62
+[^132]: RS 510.624
+[^133]: RS 814.20
+[^134]: RS 923.0
+[^135]: RS 220
+[^136]: La norma può essere ottenuta gratuitamente all’indirizzo Internet www.qmholzheizwerke.ch > Publikationen > Band 1: Q-Leitfaden, versione 2011.
+[^137]: RS 730.02
+[^138]: La norma SN EN 14825 del luglio 2022 su condizionatori d’aria, refrigeratori di liquidi e pompe di calore può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^139]: La norma SN EN 14825 del luglio 2022 su condizionatori d’aria, refrigeratori di liquidi e pompe di calore può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^140]: Le spiegazioni possono essere ottenute gratuitamente all’indirizzo Internet www.ost.ch > Forschung und Dienstleistung > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch.
+[^141]: Le disposizioni possono essere ottenute gratuitamente all’indirizzo Internet www.swissolar.ch/it > Know-how > Progettazione e realizzazione > Gestione qualità solare termico.
+[^142]: La norma SIA 384.201 (2017) può essere consultata gratuitamente presso l’UFE od ottenuta a pagamento all’indirizzo Internet www.shop.sia.ch > Europäische Normen > Architekt.
+[^143]: Il ModEnHa può essere consultato all’indirizzo Internet www.endk.ch/it > Documentazione > Modèle d’encouragement harmonisé des cantons (ModEnHa) > Modèle d’encouragement harmonisé des cantons 2015.
+[^144]: Il MoPEC può essere consultato all’indirizzo Internet www.endk.ch/it > Documentazione > Edifici / MoPEC > MoPEC.
+[^145]: [RU 1999 207; 2002 181, 3005 II; 2004 4709; 2006 2411 cifra II n. 4889 all. 2 n. 2; 2007 4477 cifra IV n. 19, 4525 cifra II n. 4; 2008 1223 all. n. 2; 2009 3473; 2010 809, 6125 cifra II; 2011 1955 all. n. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 3631, 4479 all. n. 2, 4593 art. 62 cpv. 2 n. 2; 2014 611, 2193 cifra II n. 2229, 3683; 2015 1415, 4781; 2016 2479 cifra II n. 2729, 2871, 4617]
+[^146]: Le mod. possono essere consultate alla RU 2017 6889.
