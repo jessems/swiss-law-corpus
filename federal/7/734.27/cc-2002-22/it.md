@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordinanza del 7 novembre 2001 concernente gli impianti elettrici a bassa tensione (Ordinanza sugli impianti a bassa tensione, OIBT)"
 short: "OIBT"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2002-22-20240701-it-xml-6.xml"
+version: "2025-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20251031/it/xml/fedlex-data-admin-ch-eli-cc-2002-22-20251031-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente gli impianti elettrici a bassa tensione
 
 (Ordinanza sugli impianti a bassa tensione, OIBT)
 
-del 7 novembre 2001 (Stato 1° luglio 2024)
+del 7 novembre 2001 (Stato 31 ottobre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -655,7 +655,7 @@ L’ordinanza del 6 settembre 1989[^74] concernente gli impianti elettrici a bas
 
 ###### Art. 44 Disposizioni transitorie
 
-<sup>1</sup> e <sup>2</sup> …[^75]
+<sup>1 e <sup>2</sup></sup> …[^75]
 
 <sup>3</sup> Gli attestati di competenza rilasciati secondo il diritto anteriore rimangono validi.
 
@@ -757,79 +757,79 @@ Allegato
 - Gli impianti di produzione di energia con o senza un collegamento a una rete di distribuzione a bassa tensione sottostanno agli stessi controlli periodici delle installazioni degli impianti elettrici degli oggetti ai quali tali impianti sono collegati.
 
 [^1]: RS 734.0
-[^2]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1375).
-[^3]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^4]: Nuova espressione giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981). Di detta mod. é tenuto conto in tutto il presente testo.
+[^2]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1375).
+[^3]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^4]: Nuova espressione giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981). Di detta mod. é tenuto conto in tutto il presente testo.
 [^5]: RS 742.141.1
 [^6]: RS 743.011
-[^7]: Nuovo testo giusta il n. II 3 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
-[^8]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^9]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^10]: Nuova espressione giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981). Di detta mod. é tenuto conto in tutto il presente testo.
-[^11]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^7]: Nuovo testo giusta la cifra II n. 3 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
+[^8]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^9]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^10]: Nuova espressione giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981). Di detta mod. é tenuto conto in tutto il presente testo.
+[^11]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^12]: International Elettronical Commission (Commissione elettrotecnica internazionale).
 [^13]: Comité Européen de Normalisation ELECtrotechnique (Comitato europeo di normalizzazione elettrotecnica).
 [^14]: Il testo di tali norme può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
 [^15]: RS 734.5
 [^16]: Nuova espr. giusta l’art. 30 cpv. 2 lett. d dell’O del 25 nov. 2015 sulla compatibilità elettromagnetica, in vigore dal 20 apr. 2016 (RU 2016 119).
-[^17]: Nuovo testo giusta il n. II 5 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
+[^17]: Nuovo testo giusta la cifra II n. 5 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
 [^18]: RS 814.710
-[^19]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^20]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^19]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^20]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^21]: RS 412.101
-[^22]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^23]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^24]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 800).
-[^25]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^26]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^27]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^28]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^29]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 281).
-[^30]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^31]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^22]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^23]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^24]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 800).
+[^25]: Introdotto dalla cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^26]: Introdotto dalla cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^27]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^28]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^29]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 281).
+[^30]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^31]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
 [^32]: Correzione del 31 ott. 2017 (RU 2017 5761).
 [^33]: La correzione del 28 dic. 2017 concerne soltanto il testo francese (RU 2017 7785).
-[^34]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 281).
-[^35]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^36]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^37]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^38]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^39]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^40]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^41]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^42]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^43]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^44]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^45]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^46]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^47]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^34]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 281).
+[^35]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^36]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^37]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^38]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^39]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^40]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^41]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^42]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^43]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^44]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^45]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^46]: Introdotto dalla cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^47]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
 [^48]: RS 946.512
-[^49]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^50]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 766).
-[^51]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^52]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^53]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^54]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^55]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^56]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^57]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 766).
-[^58]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^59]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^60]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^61]: Nuovo testo giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 281).
-[^62]: Introdotto dal n. I dell’O del 4 giu. 2021 (RU 2021 372). Abrogato dal n. I dell’O del 31 mag. 2024, con effetto dal 1° lug. 2024 (RU 2024 281).
+[^49]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^50]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 766).
+[^51]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^52]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^53]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^54]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^55]: Introdotto dalla cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^56]: Introdotto dalla cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^57]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 766).
+[^58]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^59]: Introdotto dalla cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^60]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^61]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 281).
+[^62]: Introdotto dalla cifra I dell’O del 4 giu. 2021 (RU 2021 372). Abrogato dalla cifra I dell’O del 31 mag. 2024, con effetto dal 1° lug. 2024 (RU 2024 281).
 [^63]: RS 730.01
-[^64]: Introdotto dal n. II dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
-[^65]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^66]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^67]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^68]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^69]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^70]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^71]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^64]: Introdotto dalla cifra II dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^65]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^66]: Introdotto dalla cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^67]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^68]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^69]: Introdotto dalla cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^70]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^71]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^72]: RS 734.24
-[^73]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^74]: [RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4, 1999 704 n. II 20, 2000 762 n. I 4]
-[^75]: Abrogati dal n. IV 24 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^76]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^73]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^74]: [RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4, 1999 704 cifra II n. 20, 2000 762 cifra I n. 4]
+[^75]: Abrogati dalla cifra IV n. 24 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^76]: Introdotto dalla cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^77]: La designazione dell’unione è stata adattata in applicazione dell’art. 12 cpv. 2 della Legge del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 22 giu. 2019. Di detta modifica è tenuto conto in tutto il presente testo.

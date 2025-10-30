@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordonnance du 7 novembre 2001 sur les installations électriques à basse tension (Ordonnance sur les installations à basse tension, OIBT)"
 short: "OIBT"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2002-22-20240701-fr-xml-6.xml"
+version: "2025-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20251031/fr/xml/fedlex-data-admin-ch-eli-cc-2002-22-20251031-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les installations électriques à basse tension
 
 (Ordonnance sur les installations à basse tension, OIBT)
 
-du 7 novembre 2001 (État le 1<sup>er</sup> juillet 2024)
+du 7 novembre 2001 (État le 31 octobre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -561,7 +561,7 @@ Lorsque le propriétaire reprend du constructeur une installation dont la pério
 
 <sup>3</sup> Lorsque le propriétaire reprend du constructeur une installation de production d’énergie reliée à un réseau de distribution à basse tension ou une installation électrique dont la période de contrôle selon l’annexe est inférieure à 20 ans, il fait faire, dans les 6 mois suivant la réception de l’installation, un contrôle de réception par un organisme indépendant ou par un organisme d’inspection accrédité. Il remet dans le même délai le rapport de sécurité au gestionnaire de réseau ou, dans le cas des installations visées l’art. 32, al. 2, à l’Inspection.[^58]
 
-<sup>4</sup> ...[^59]
+<sup>4</sup> …[^59]
 
 ###### Art. 36 Rapports périodiques
 
@@ -655,7 +655,7 @@ L’ordonnance du 6 septembre 1989 sur les installations électriques à basse t
 
 ###### Art. 44 Dispositions transitoires
 
-<sup>1</sup> et <sup>2</sup> …[^74]
+<sup>1 et <sup>2</sup></sup> …[^74]
 
 <sup>3</sup> Les attestations de personnes du métier délivrées restent valables.
 
@@ -750,7 +750,7 @@ Annexe
 
 ## 3 Installations électriques soumises au contrôle tous les 10 ou 20 ans
 
-- Les installations électriques soumises au contrôle tous les 10 ou 20 ans doivent en outre être contrôlées après tout changement de propriétaire, si le dernier contrôle effectué date de cinq ans.
+- Les installations électriques soumises au contrôle tous les 10 ou 20 ans doivent en outre être contrôlées à chaque changement de propriétaire, si le dernier contrôle effectué date de cinq ans.
 
 ## 4 Installations de production d’énergie
 
@@ -766,7 +766,7 @@ Annexe
 [^8]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4981).
 [^9]: International Electrotechnical Commission
 [^10]: Comité Européen de Normalisation Electrotechnique
-[^11]: La liste des normes ainsi que leurs textes peuvent être consultés gratuitement ou obtenus contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^11]: La liste des normes ainsi que leurs textes peuvent être consultés gratuitement ou obtenus contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
 [^12]: RS 734.5. Nouvelle expression selon l’art. 30 al. 2 let. d de l’O du 25 nov. 2015 sur la compatibilité électromagnétique, en vigueur depuis le 20 avr. 2016 (RO 2016 119).
 [^13]: Nouvelle teneur selon l’annexe 3 ch. II 5 de l’O du 18 nov. 2009 sur la compatibilité électromagnétique, en vigueur depuis le 1er janv. 2010 (RO 2009 6243).
 [^14]: RS 814.710
