@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l’organisation de l’administration cantonale"
 lang: "fr"
-version: "2025-09-03"
-source: "https://www.lexfind.ch/tolv/255457/fr"
+version: "2025-10-31"
+source: "https://www.lexfind.ch/tolv/256141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROA
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 3 septembre 2025
+Dernières modifications au 31 octobre 2025
 
 Règlement sur l'organisation de
 l'administration cantonale
@@ -39,7 +39,7 @@ b) instruction publique, formation et jeunesse;
 c) institutions et numérique;
 d) territoire;
 e) santé et mobilités;
-f) économie et emploi;
+f) économie, emploi et énergie;(10)
 g) cohésion sociale.
 2 La chancellerie d’Etat est placée sous l’autorité de la présidente ou du président du Conseil d'Etat.
 Art. 2
@@ -99,7 +99,7 @@ d) la direction générale de l’office du personnel de l’Etat, qui comprend 
 3° la direction paies et assurances,
 4° la direction des affaires juridiques,
 5° le service de prévention et de santé au travail,
-6° le service de la stratégie RH; (4)
+6° le service de la stratégie RH;(4)
 e) l’office cantonal de la statistique;
 f) le bureau de promotion de l’égalité et de prévention des violences;
 g) la direction générale des poursuites et des faillites, qui comprend :
@@ -107,7 +107,7 @@ g) la direction générale des poursuites et des faillites, qui comprend :
 – la direction de la préexécution,
 – la direction des saisies et séquestres,
 – la direction administrative et financière,
-– la direction juridique et de la formation, (1)
+– la direction juridique et de la formation,(1)
 2° l'office cantonal des faillites;
 h) la direction des affaires internationales, qui comprend :
 1° le service de la Genève internationale,
@@ -199,7 +199,7 @@ a) le secrétariat général, qui comprend :
 5° la direction juridique,
 6° le délégué au numérique,
 7° le greffe de l'instance LAVI,
-8° l’organe de médiation indépendante entre la population et la police;(3)
+8° l’organe de médiation indépendante entre la population et la police; (3)
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
@@ -310,38 +310,36 @@ g) l'office cantonal de l'environnement, qui comprend :
 1° le service de l'environnement et des risques majeurs,
 2° le service de géologie, sols et déchets,
 3° le service de l’air, du bruit et des rayonnements non ionisants;
-h) l'office cantonal de l’énergie;
-i) l'office cantonal de l'eau, qui comprend :
+h) l'office cantonal de l'eau, qui comprend :
 1° le service du domaine public lacustre et de la capitainerie,
 2° le service de l'aménagement des eaux et de la pêche,
 3° le service de l'assainissement et de la gestion des eaux,
-4° le service de la surveillance et de la protection des eaux et des milieux aquatiques;
-j) l'office cantonal de l'agriculture et de la nature, qui comprend :
+4° le service de la surveillance et de la protection des eaux et des milieux aquatiques; (10)
+i) l'office cantonal de l'agriculture et de la nature, qui comprend :
 1° la direction de l'agriculture,
 2° la direction de la biodiversité et des forêts,
 3° la direction des arbres et de la renaturation urbaine,
-4° la direction administrative et financière;(2)
-k) l’office cantonal des bâtiments, qui comprend :
+4° la direction administrative et financière;(10)
+j) l’office cantonal des bâtiments, qui comprend :
 1° la direction des constructions,
 2° la direction des rénovations et transformations,
 3° la direction de l’ingénierie et énergie,
 4° la direction de la gestion et valorisation,
 5° la direction administrative et finance,
-6° la direction transversale et support.
+6° la direction transversale et support.(10)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) la Fondation HBM Camille Martin;
 b) la Fondation HBM Emma Kammacher;
 c) la Fondation HBM Jean Dutoit;
 d) la Fondation HBM Emile Dupont;
 e) la Fondation René et Kate Block;
+f) la Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC);
 Source SILGENEVE PUBLIC, 5
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
-f) la Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC);
-g) les Services industriels de Genève (SIG);
-h) l’Office de promotion des produits agricoles de Genève (OPAGE);
-i) la Fondation pour les zones agricoles spéciales (FZAS);
-j) la Fondation Praille-Acacias-Vernets (FPAV).
+g) l’Office de promotion des produits agricoles de Genève (OPAGE);(10)
+h) la Fondation pour les zones agricoles spéciales (FZAS);(10)
+i) la Fondation Praille-Acacias-Vernets (FPAV).(10)
 Art. 7
 Santé et mobilités (DSM)
 1 Le département de la santé et des mobilités comprend :
@@ -351,12 +349,12 @@ a) le secrétariat général, qui comprend :
 3° la direction de la gestion des risques et de la qualité,
 4° la direction de la logistique,
 5° la direction de l’organisation et de la sécurité de l’information; (1)
-b) l’office cantonal de la santé, qui comprend : (1)
+b) l’office cantonal de la santé, qui comprend :(1)
 1° le service de la consommation et des affaires vétérinaires,
 2° le service du pharmacien cantonal, qui comprend :
 – le secrétariat de la commission cantonale d’éthique de la recherche, (9)
 3° le service du médecin cantonal,
-4° le service de la santé numérique et du réseau de soins, (1)
+4° le service de la santé numérique et du réseau de soins,(1)
 5° le greffe de la commission de surveillance des professions de la santé et des droits des patients; (9)
 c) l’office cantonal des transports, qui comprend :
 1° la direction des transports collectifs, professionnels et du développement multimodal,
@@ -379,8 +377,8 @@ c) les Transports publics genevois (TPG);
 d) la Compagnie générale de navigation sur le Lac Léman (CGN);
 e) la Fondation des parkings (FP).
 Art. 8
-Economie et emploi (DEE)
-1 Le département de l’économie et de l’emploi comprend :
+Economie, emploi et énergie (DEE)(10)
+1 Le département de l’économie, de l’emploi et de l’énergie comprend :(10)
 a) le secrétariat général, qui comprend :
 1° la direction des finances,
 2° la direction administrative et des ressources humaines,
@@ -389,7 +387,7 @@ et de la qualité,
 4° la direction juridique,
 5° la cellule de la communication;
 b) l'office cantonal de l'économie et de l'innovation, qui comprend :
-1° la direction du développement économique et de l’innovation,
+1° la direction des affaires économiques,(10)
 2° la direction de la promotion économique,
 3° la direction des services transversaux;(8)
 c) l’office cantonal de l’emploi, qui comprend :
@@ -399,24 +397,26 @@ c) l’office cantonal de l’emploi, qui comprend :
 4° la direction d'aide au retour à l'emploi,
 5° la direction juridique,
 6° la direction des services transversaux;
+d) l’office cantonal de l’inspection et des relations du travail, qui comprend :
+1° la direction de la main-d’œuvre étrangère,
 Source SILGENEVE PUBLIC, 6
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
-d) l’office cantonal de l’inspection et des relations du travail, qui comprend :
-1° la direction de la main-d’œuvre étrangère,
 2° la direction de l’inspection du travail,
 3° la direction de la police du commerce et de lutte contre le travail au noir,
 4° le registre du commerce,
-5° la direction des services transversaux.(2)
+5° la direction des services transversaux;(2)
+e) l’office cantonal de l’énergie.(10)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) Palexpo SA;
 b) les Ports Francs et Entrepôts de Genève SA;
 c) la Fondation Genève Tourisme & Congrès;
 d) l’Office pour la promotion de l’industrie et des technologies (OPI);
 e) la Fondation d’aide aux entreprises (FAE);
-f) la Fondation genevoise pour l'innovation technologique (FONGIT);(1)
+f) la Fondation genevoise pour l'innovation technologique (FONGIT); (1)
 g) la caisse cantonale genevoise de chômage;
-h) la Fondation pour les terrains industriels de Genève (FTI).
+h) la Fondation pour les terrains industriels de Genève (FTI);
+i) les Services industriels de Genève (SIG).(10)
 Art. 9
 Cohésion sociale (DCS)
 1 Le département de la cohésion sociale comprend :
@@ -493,6 +493,10 @@ a. : 3/1b 5°
 8. n. : 9/1a 4°, 9/1f;
 n.t. : 8/1b, 9/1c, 9/1d, 9/1e
 9. n. : 7/1b 5°; n.t. : 7/1b 2°, 7/1c
+10. n. : 8/1e, 8/2i;
+n.t. : 1/1f, 8 (note), 8/1 phr. 1, 8/1b 1°;
+a. : 6/1h (d. : 6/1i-k >> 6/1h-j), 6/2g
+(d. : 6/2h-j >> 6/2g-i)
 
 Date
 d'adoption
@@ -527,7 +531,9 @@ vigueur
 23.04.2025
 
 27.08.2025
+31.10.2025
 
 03.09.2025
+31.10.2025
 
 Source SILGENEVE PUBLIC, 8
