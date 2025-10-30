@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2025-05-14"
-source: "https://www.lexfind.ch/tolv/252114/fr"
+version: "2025-10-31"
+source: "https://www.lexfind.ch/tolv/256142/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 mai 2025
+Dernières modifications au 31 octobre 2025
 
 Règlement sur les commissions
 officielles
@@ -43,7 +43,7 @@ Dépendent du département des finances, des ressources humaines et des affaires
 a) la commission d'experts pour la détermination des taux de capitalisation pour les immeubles locatifs; (73)
 b) la commission consultative en matière d'impôt à la source;(73)
 c) le conseil de la statistique cantonale;(73)
-d) la commission consultative de l'égalité entre femmes et hommes; (73)
+d) la commission consultative de l'égalité entre femmes et hommes;(73)
 e) la commission consultative sur les violences domestiques;(73)
 f) la commission consultative sur les thématiques liées à l'orientation sexuelle, l'identité de genre, l'expression
 de genre et les caractéristiques sexuelles;(73)
@@ -102,45 +102,38 @@ g) la commission d'attribution instituée par l'article 19 de la loi sur les dé
 rénovations de maisons d'habitation;
 h) la commission consultative tripartite chargée d'établir des recommandations en matière de rendement
 admissible dans les plans financiers des opérations de logement soumis à la LGZD, à la LGL ou à la LUP;
-i) la commission consultative sur les questions énergétiques;
-j) la commission du standard énergétique;
-k) la commission d’attribution des deux fonds pour le développement des énergies renouvelables et les
-économies d’énergie;
-l) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers;
-m) la commission des monuments, de la nature et des sites;
-n) la commission cantonale de nomenclature;
-o) la commission de gestion globale des déchets;
-p) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers;
-q) la commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog;(61)
-r) la commission de suivi des projets d'assainissement du bruit des routes;
-s) la commission consultative pour la gestion du Rhône et de l’Arve;
-t) la commission des ports;
-u) la commission de la pêche;
-v) la commission foncière agricole;
-w) la commission d'affermage agricole;
-x) la commission consultative pour l'agriculture;(64)
-y) la commission des améliorations structurelles;(64)
-z) la commission consultative d'experts du cadastre viticole;
-aa) la commission de dégustation des AOC;
-bb) la commission de dégustation chargée de procéder à la contre-expertise;
-cc) la commission technique des arbres;
-dd) la commission consultative de la diversité biologique;
-ee) la commission consultative instituée par l’article 37 de la loi sur la faune;
-ff) la commission consultative instituée par le règlement sur la passation des marchés publics; (70)
-gg) la commission d’attribution de subventions en faveur du développement d'un plan hydrogène cantonal; (76)
-hh) la commission consultative sur les réseaux thermiques structurants; (77)
-ii) la commission consultative de prévention des accidents;(78)
-jj) le conseil stratégique de la géoinformation institué par l'article 33 de la loi sur la géoinformation, du 21 juin
-2024.(79)
-Source SILGENEVE PUBLIC, 2
-
-rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-
+i) la commission des monuments, de la nature et des sites;(81)
+j) la commission cantonale de nomenclature;(81)
+k) la commission de gestion globale des déchets;(81)
+l) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers; (81)
+m) la commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog; (81)
+n) la commission de suivi des projets d'assainissement du bruit des routes; (81)
+o) la commission consultative pour la gestion du Rhône et de l’Arve;(81)
+p) la commission des ports;(81)
+q) la commission de la pêche;(81)
+r) la commission foncière agricole;(81)
+s) la commission d'affermage agricole;(81)
+t) la commission consultative pour l'agriculture;(81)
+u) la commission des améliorations structurelles;(81)
+v) la commission consultative d'experts du cadastre viticole; (81)
+w) la commission de dégustation des AOC;(81)
+x) la commission de dégustation chargée de procéder à la contre-expertise;(81)
+y) la commission technique des arbres;(81)
+z) la commission consultative de la diversité biologique;(81)
+aa) la commission consultative instituée par l’article 37 de la loi sur la faune; (81)
+bb) la commission consultative instituée par le règlement sur la passation des marchés publics; (81)
+cc) la commission d’attribution de subventions en faveur du développement d'un plan hydrogène cantonal; (81)
+dd) la commission consultative de prévention des accidents;(81)
+ee) le conseil stratégique de la géoinformation institué par l'article 33 de la loi sur la géoinformation, du 21 juin
+2024.(81)
 Art. 6(70) Département de la santé et des mobilités
 Dépendent du département de la santé et des mobilités :
 a) la commission consultative en matière de planification hospitalière;
 b) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;
 c) la commission de coordination du réseau de soins;
+Source SILGENEVE PUBLIC, 2
+
+rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 d) la commission consultative en matière d'addictions;
 e) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
 prestations à pratiquer à la charge de l'assurance-maladie obligatoire;
@@ -155,8 +148,8 @@ m) la commission cantonale pour les expériences sur les animaux;
 n) la commission cantonale d’évaluation des équipements médico-techniques lourds;
 o) le conseil des déplacements;
 p) le conseil du transport privé professionnel de marchandises.
-Art. 7(49) Département de l’économie et de l’emploi(58)
-Dépendent du département de l’économie et de l’emploi :(58)
+Art. 7(49) Département de l’économie, de l’emploi et de l’énergie(81)
+Dépendent du département de l’économie, de l’emploi et de l’énergie :(81)
 a) le conseil stratégique de la promotion économique;
 b) la commission consultative du tourisme;
 c) le conseil de surveillance du marché de l'emploi;(58)
@@ -173,7 +166,13 @@ k) la commission d’examens instituée par le règlement d'exécution de la loi
 transport avec chauffeur;(58)
 l) la commission consultative instituée par le règlement d'exécution de la loi sur les taxis et les voitures de
 transport avec chauffeur;(66)
-m) le conseil pour le développement de l’employabilité.(68)
+m) le conseil pour le développement de l’employabilité;(68)
+n) la commission consultative sur les questions énergétiques;(81)
+o) la commission du standard énergétique;(81)
+p) la commission d’attribution des deux fonds pour le développement des énergies renouvelables et les
+économies d’énergie;(81)
+q) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers; (81)
+r) la commission consultative sur les réseaux thermiques structurants. (81)
 Art. 8(44) Département de la cohésion sociale
 Dépendent du département de la cohésion sociale :
 a) la commission cantonale de la famille;
@@ -185,7 +184,7 @@ f) la commission cantonale consultative d'accès à la culture;(80)
 g) la commission consultative du Fonds cantonal d'art contemporain;(70)
 h) le conseil consultatif du sport;(70)
 i) la commission cantonale d’aide au sport;(70)
-j) l’organe genevois de répartition des bénéfices de la Loterie romande;(70)
+j) l’organe genevois de répartition des bénéfices de la Loterie romande; (70)
 k) la plateforme cantonale de prévention et de lutte contre le surendettement.(74)
 
 Chapitre II
@@ -365,7 +364,7 @@ heure d'étude de dossiers et de séance.(67)
 département auquel la personne est rattachée par voie de convention pro rata temporis sur la base de son
 traitement.(72)
 14 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
-commission au secrétariat général du département auquel la commission est rattachée.(72)
+commission au secrétariat général du département auquel la commission est rattachée. (72)
 Art. 25
 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de
@@ -682,6 +681,9 @@ n.t. : 25/4, 28/3
 78. n. : 5/ii
 79. n. : 5/jj
 80. n.t. : 8/f
+81. n. : 7/n, 7/o, 7/p, 7/q, 7/r;
+n.t. : 7 (note), 7 phr. 1;
+a. : 5/i, 5/j, 5/k, 5/l, 5/hh (d. : 5/m-jj >> 5/iee)
 
 17.10.2018
 28.11.2018
@@ -755,6 +757,7 @@ n.t. : 25/4, 28/3
 15.01.2025
 15.01.2025
 07.05.2025
+31.10.2025
 
 01.01.2024
 29.05.2024
@@ -764,5 +767,6 @@ n.t. : 25/4, 28/3
 22.01.2025
 01.02.2025
 14.05.2025
+31.10.2025
 
 Source SILGENEVE PUBLIC, 9
