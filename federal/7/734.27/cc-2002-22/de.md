@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Verordnung vom 7. November 2001 über elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV)"
 short: "NIV"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2002-22-20240701-de-xml-6.xml"
+version: "2025-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20251031/de/xml/fedlex-data-admin-ch-eli-cc-2002-22-20251031-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über elektrische Niederspannungsinstallationen
 
 (Niederspannungs-Installationsverordnung, NIV)
 
-vom 7. November 2001 (Stand am 1. Juli 2024)
+vom 7. November 2001 (Stand am 31. Oktober 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -655,7 +655,7 @@ Die Verordnung vom 6. September 1989[^72] über elektrische Niederspannungsinsta
 
 ###### Art. 44 Übergangsbestimmungen
 
-<sup>1</sup> und <sup>2</sup> …[^73]
+<sup>1 und <sup>2</sup></sup> …[^73]
 
 <sup>3</sup> Nach bisherigem Recht ausgestellte Anerkennungen der Fachkundigkeit behalten ihre Gültigkeit.
 
@@ -766,7 +766,7 @@ Anhang
 [^8]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
 [^9]: International Electrotechnical Commission
 [^10]: Comité Européen de Normalisation ELECtrotechnique
-[^11]: Die Liste der Titel der Normen sowie deren Texte können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^11]: Die Liste der Titel der Normen sowie deren Texte können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^12]: SR 734.5
 [^13]: Fassung gemäss Art. 30 Abs. 2 Bst. d der V vom 25. Nov. 2015 über die elektromagnetische Verträglichkeit, in Kraft seit 20. April 2016 (AS 2016 119).
 [^14]: Bezeichnung gemäss Anhang 3 Ziff. II 5 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, in Kraft seit 1. Jan. 2010 (AS 2009 6243).
