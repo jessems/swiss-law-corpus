@@ -3,2002 +3,628 @@ jurisdiction: "SH"
 number: "172.200"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/246561/de"
+version: "2025-11-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/172.200/versions/2030/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14351"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 172.200
 
-Gesetz
-über den Rechtsschutz in
-Verwaltungssachen *
+Gesetz<br>über den Rechtsschutz in Verwaltungssachen \*
+
 (Verwaltungsrechtspflegegesetz)
-Vom 20. September 1971 (Stand 1. Januar 2013)
+
+Vom 20.09.1971 (Stand 01.11.2025)
+
 Der Grosse Rat des Kantons Schaffhausen,
-gestützt auf Art. 70 und 80 Abs. 2 lit. d und Abs. 3 der Kantonsverfassung1),
+
+gestützt auf Art. 70 und 80 Abs. 2 lit. d und Abs. 3 der Kantonsverfassung[^1],
+
 beschliesst:
 
-1 Das Verwaltungsverfahren
-1.1 Allgemeine Bestimmungen
-Art. 1
+# 1 Das Verwaltungsverfahren
 
-Geltungsbereich
+## 1.1 Allgemeine Bestimmungen
 
-Die Bestimmungen des Abschnitts 1 gelten für das Verfahren vor den Verwaltungsbehörden der Gemeinden, der Bezirke und des Kantons, soweit
-nicht abweichende Vorschriften bestehen in:
-1
+###### Art. 1 Geltungsbereich
 
-a)
-b)
+<sup>1</sup> Die Bestimmungen des Abschnitts 1 gelten für das Verfahren vor den Verwaltungsbehörden der Gemeinden, der Bezirke und des Kantons, soweit nicht abweichende Vorschriften bestehen in:
 
-Art. 2
+- a) andern Gesetzen
+- b) Dekreten oder Verordnungen auf Grund einer gesetzlichen Ermächtigung
 
-andern Gesetzen
-Dekreten oder Verordnungen auf Grund einer gesetzlichen Ermächtigung
-Ausstand
+###### Art. 2 Ausstand
 
-Behördemitglieder und Arbeitnehmer der öffentlichen Verwaltung haben in
-den Ausstand zu treten:
-1
+<sup>1</sup> Behördemitglieder und Arbeitnehmer der öffentlichen Verwaltung haben in den Ausstand zu treten:
 
-a)
+- a) in eigener Sache
+- b) \* in Angelegenheiten des Ehegatten, des Verlobten, des eingetragenen Partners, der Verwandten und Verschwägerten in gerader Linie (Art. 20 und 21 ZGB), der Stiefeltern, der Stiefkinder und ihrer Ehegatten und eingetragenen Partner, der Geschwister und Halbgeschwister, ihrer Ehegatten, eingetragenen Partner und Kinder, von Onkeln und Tanten und ihren Kindern, der Schwiegereltern und Schwiegerkinder
+- c) \* in Angelegenheit einer Person, zu der sie im Pflegeverhältnis stehen oder deren Vormund, Beistand oder Bevollmächtigter sie sind
+- d) in Angelegenheiten, in denen sie selbst oder eine Partei aus begründeten Bedenken gegen ihre Unbefangenheit und Unparteilichkeit den Ausstand verlangen
+- e) wenn sie schon in anderer Instanz oder in anderer amtlicher Stellung an der Behandlung der Sache teilgenommen oder als gerichtliche Zeugen oder Sachverständige ausgesagt haben
 
-1)
+<sup>2</sup> Ist der Ausstand streitig, so entscheidet darüber die vorgesetzte Behörde oder, wenn es sich um den Ausstand des Mitgliedes einer Kollegialbehörde handelt, diese Behörde unter Ausschluss des Mitgliedes, dessen Ausstand streitig ist. \*
 
-in eigener Sache
+###### Art. 3 Überweisung von Eingaben
 
-SHR 101.000.
+<sup>1</sup> Eingaben an eine unzuständige Verwaltungsbehörde sind von Amtes wegen und in der Regel unter Benachrichtigung des Absenders an die zuständige Verwaltungsbehörde weiterzuleiten.
 
-1
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3a \* Elektronischer Verkehr
 
-172.200
-b) *
+<sup>1</sup> Der Regierungsrat kann im Einvernehmen mit dem Obergericht den elektronischen Verkehr in den Verfahren vor den Verwaltungsbehörden ermöglichen und zu diesem Zweck in Anlehnung an die entsprechenden Vorschriften des Bundes Vorschriften über die Anforderungen an elektronische Eingaben und die Zulässigkeit elektronischer Mitteilungen der Behörden erlassen.
 
-c) *
-d)
-e)
+###### Art. 4 Vorsorgliche Massnahmen
 
-Kanton Schaffhausen
+<sup>1</sup> Die Behörde kann zur Sicherung bedrohter rechtlicher Interessen vorsorgliche Massnahmen treffen. Bei Kollegialbehörden ist in dringlichen Fällen der Vorsitzende hiezu ermächtigt.
 
-in Angelegenheiten des Ehegatten, des Verlobten, des eingetragenen Partners, der Verwandten und Verschwägerten in gerader Linie
-(Art. 20 und 21 ZGB), der Stiefeltern, der Stiefkinder und ihrer Ehegatten und eingetragenen Partner, der Geschwister und Halbgeschwister, ihrer Ehegatten, eingetragenen Partner und Kinder, von
-Onkeln und Tanten und ihren Kindern, der Schwiegereltern und
-Schwiegerkinder
-in Angelegenheit einer Person, zu der sie im Pflegeverhältnis stehen
-oder deren Vormund, Beistand oder Bevollmächtigter sie sind
-in Angelegenheiten, in denen sie selbst oder eine Partei aus begründeten Bedenken gegen ihre Unbefangenheit und Unparteilichkeit den
-Ausstand verlangen
-wenn sie schon in anderer Instanz oder in anderer amtlicher Stellung
-an der Behandlung der Sache teilgenommen oder als gerichtliche
-Zeugen oder Sachverständige ausgesagt haben
+###### Art. 4a \* Zustellungsdomizil bei Masseneinspracheverfahren
 
-Ist der Ausstand streitig, so entscheidet darüber die vorgesetzte Behörde
-oder, wenn es sich um den Ausstand des Mitgliedes einer Kollegialbehörde
-handelt, diese Behörde unter Ausschluss des Mitgliedes, dessen Ausstand
-streitig ist. *
-2
+<sup>1</sup> Sind an einem Verfahren mehrere Personen beteiligt, die eine gemeinsame Eingabe oder inhaltlich gleiche Eingaben eingereicht haben, kann die Verwaltungsbehörde sie verpflichten, ein gemeinsames Zustellungsdomizil oder einen gemeinsamen Vertreter zu bezeichnen. Kommen die Beteiligten dieser Aufforderung innert angemessener Frist nicht nach, so kann die Verwaltungsbehörde entweder ein Zustellungsdomizil bezeichnen oder einen Vertreter bestimmen.
 
-Art. 3
+###### Art. 4b \* Zustellungsdomizil bei Verfahrensbeteiligten im Ausland
 
-Überweisung von Eingaben
+<sup>1</sup> Verfahrensbeteiligte mit Sitz oder Wohnsitz im Ausland können verpflichtet werden, in der Schweiz einen Zustellungsbevollmächtigen zu bezeichnen. Kommen sie dieser Aufforderung nicht nach, so kann die Verwaltungsbehörde entweder Zustellungen durch amtliche Veröffentlichungen ersetzen oder auf die Eingabe nicht eintreten.
 
-Eingaben an eine unzuständige Verwaltungsbehörde sind von Amtes wegen und in der Regel unter Benachrichtigung des Absenders an die zuständige Verwaltungsbehörde weiterzuleiten.
-1
+###### Art. 5 Untersuchung von Amtes wegen
 
-Art. 3a *
+<sup>1</sup> Die Verwaltungsbehörde untersucht den Sachverhalt von Amtes wegen durch Befragung der Beteiligten und von Auskunftspersonen, durch Augenschein, Beizug von Sachverständigen, Urkunden und Amtsberichten oder auf andere Weise.
 
-Elektronischer Verkehr
+<sup>2</sup> Der Regierungsrat und die Gemeinden bezeichnen geeignete Personen, die in sinngemässer Anwendung der Vorschriften von Art. 169 ff. und Art. 191 ff. der Schweizerischen Zivilprozessordnung[^2] die Beweismittel des Zeugnisses, der Parteibefragung und der Beweisaussage abnehmen können. \*
 
-Der Regierungsrat kann im Einvernehmen mit dem Obergericht den elektronischen Verkehr in den Verfahren vor den Verwaltungsbehörden ermöglichen und zu diesem Zweck in Anlehnung an die entsprechenden Vorschriften des Bundes Vorschriften über die Anforderungen an elektronische Eingaben und die Zulässigkeit elektronischer Mitteilungen der Behörden erlassen.
-1
+<sup>3</sup> Wer im Kanton Schaffhausen zur Erfüllung öffentlicher Aufgaben angestellt ist und über die erforderliche Sachkunde verfügt, darf die Ernennung zur oder zum Sachverständigen nur aus wichtigen Gründen ablehnen. \*
 
-Art. 4
+<sup>4</sup> Sachverständigen werden auf Antrag die Entscheide der Verfahren mitgeteilt, an denen sie beteiligt waren. \*
 
-Vorsorgliche Massnahmen
+###### Art. 6 Akteneinsicht
 
-Die Behörde kann zur Sicherung bedrohter rechtlicher Interessen vorsorgliche Massnahmen treffen. Bei Kollegialbehörden ist in dringlichen Fällen der
-Vorsitzende hiezu ermächtigt.
-1
+<sup>1</sup> Die Beteiligten haben Anspruch auf Einsicht in die Akten, soweit nicht wichtige öffentliche oder schutzwürdige private Interessen entgegenstehen.
 
-2
+###### Art. 7 Mitteilung der Erledigung
 
-Kanton Schaffhausen
-Art. 4a *
+<sup>1</sup> Anordnungen, durch die eine Angelegenheit erledigt wird, sind schriftlich mitzuteilen:
 
-172.200
+- a) dem Gesuchsteller, sofern zu seinem Gesuch nicht sofort mündlich Stellung genommen wurde
+- b) den weiteren am Verfahren Beteiligten
+- c) anderen Personen auf ihr Gesuch hin, wenn sie durch die materielle Erledigung einer Angelegenheit in ihren Rechten betroffen werden
 
-Zustellungsdomizil bei Masseneinspracheverfahren
+<sup>2</sup> Sind von den Anordnungen zahlreiche Personen oder Personen, die unbekannten Aufenthalts sind, betroffen, oder lassen sich die Betroffenen ohne unverhältnismässigen Aufwand nicht vollzählig bestimmen, oder kann die Anordnung nicht zugestellt werden, so kann sie amtlich veröffentlicht oder mit der Veröffentlichung darauf hingewiesen werden, dass sie während einer Frist bei einer Amtsstelle bezogen werden kann. \*
 
-Sind an einem Verfahren mehrere Personen beteiligt, die eine gemeinsame Eingabe oder inhaltlich gleiche Eingaben eingereicht haben, kann die
-Verwaltungsbehörde sie verpflichten, ein gemeinsames Zustellungsdomizil
-oder einen gemeinsamen Vertreter zu bezeichnen. Kommen die Beteiligten
-dieser Aufforderung innert angemessener Frist nicht nach, so kann die Verwaltungsbehörde entweder ein Zustellungsdomizil bezeichnen oder einen
-Vertreter bestimmen.
-1
+###### Art. 7a \* Realakte
 
-Art. 4b *
+<sup>1</sup> Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die für Handlungen zuständig ist, welche Rechte oder Pflichten berühren, verlangen, dass sie:
 
-Zustellungsdomizil bei Verfahrensbeteiligten im Ausland
+- a) widerrechtliche Handlungen unterlässt, einstellt oder widerruft
+- b) die Folgen widerrechtlicher Handlungen beseitigt
+- c) die Widerrechtlichkeit von Handlungen feststellt
 
-Verfahrensbeteiligte mit Sitz oder Wohnsitz im Ausland können verpflichtet
-werden, in der Schweiz einen Zustellungsbevollmächtigen zu bezeichnen.
-Kommen sie dieser Aufforderung nicht nach, so kann die Verwaltungsbehörde entweder Zustellungen durch amtliche Veröffentlichungen ersetzen oder
-auf die Eingabe nicht eintreten.
-1
+<sup>2</sup> Die Behörde entscheidet durch Verfügung.
 
-Art. 5
+###### Art. 8 Rechtsmittelbelehrung
 
-Untersuchung von Amtes wegen
+<sup>1</sup> Schriftliche Verfügungen sind, auch wenn die Behörde sie in Briefform kleidet, als solche zu bezeichnen, zu begründen und, wenn die Behörde nicht endgültig verfügt, mit einer Rechtsmittelbelehrung zu versehen.
 
-Die Verwaltungsbehörde untersucht den Sachverhalt von Amtes wegen
-durch Befragung der Beteiligten und von Auskunftspersonen, durch Augenschein, Beizug von Sachverständigen, Urkunden und Amtsberichten oder
-auf andere Weise.
-1
+<sup>2</sup> Die Rechtsmittelbelehrung muss das zulässige Rechtsmittel, die Rechtsmittelinstanz und die Rechtsmittelfrist nennen.
 
-Der Regierungsrat und die Gemeinden bezeichnen geeignete Personen,
-die in sinngemässer Anwendung der Vorschriften von Art. 169 ff. und
-Art. 191 ff. der Schweizerischen Zivilprozessordnung2) die Beweismittel des
-Zeugnisses, der Parteibefragung und der Beweisaussage abnehmen können. *
-2
+<sup>3</sup> Die Behörde kann auf Begründung und Rechtsmittelbelehrung verzichten, wenn \*
 
-Wer im Kanton Schaffhausen zur Erfüllung öffentlicher Aufgaben angestellt
-ist und über die erforderliche Sachkunde verfügt, darf die Ernennung zur
-oder zum Sachverständigen nur aus wichtigen Gründen ablehnen. *
-3
+- a) \* den Begehren der Verfahrensbeteiligten vollständig entsprochen wird, oder
+- b) \* den Verfahrensbeteiligten angezeigt wird, dass sie innert 10 Tagen seit der Mitteilung schriftlich eine Begründung mit Rechtsmittelbelehrung verlangen können; die Rechtsmittelfrist beginnt mit der Zustellung des begründeten Entscheides zu laufen. Wird innert der angesetzten Frist keine Begründung verlangt, erwächst die Verfügung in Rechtskraft.
 
-Sachverständigen werden auf Antrag die Entscheide der Verfahren mitgeteilt, an denen sie beteiligt waren. *
-4
+<sup>4</sup> Wird auf Begründung und Rechtsmittelbelehrung verzichtet, ist eine kurze Begründung in die Akten aufzunehmen. \*
 
-Art. 6
+###### Art. 9 Fristenlauf
 
-Akteneinsicht
+<sup>1</sup> Der Tag der Eröffnung einer Frist oder der Tag der Mitteilung eines Entscheides wird bei der Fristberechnung nicht mitgezählt. Ist der letzte Tag der Frist ein Samstag oder ein öffentlicher Ruhetag, so endigt die Frist am nächsten Werktag.
 
-Die Beteiligten haben Anspruch auf Einsicht in die Akten, soweit nicht wichtige öffentliche oder schutzwürdige private Interessen entgegenstehen.
-1
+<sup>2</sup> Schriftliche Eingaben müssen spätestens am letzten Tag der Frist an die Behörde gelangen oder zu deren Handen der schweizerischen Post übergeben sein.
 
-2)
+<sup>3</sup> Gelangt die Eingabe rechtzeitig an eine unzuständige Behörde, so gilt die Frist als gewahrt.
 
-SR 272.
+###### Art. 10 Fristerstreckung
 
-3
+<sup>1</sup> Gesetzlich bestimmte Fristen können nicht erstreckt werden.
 
-172.200
-Art. 7
+<sup>2</sup> Behördlich bestimmte Fristen können auf Begehren aus zureichenden Gründen erstreckt werden, wenn vor Ablauf der Frist darum nachgesucht wird.
 
-Kanton Schaffhausen
-Mitteilung der Erledigung
+###### Art. 11 Wiederherstellung der Frist
 
-Anordnungen, durch die eine Angelegenheit erledigt wird, sind schriftlich
-mitzuteilen:
-1
+<sup>1</sup> Eine versäumte Frist kann wiederhergestellt werden, wenn dem Säumigen keine grobe Nachlässigkeit zur Last fällt.
 
-a)
-b)
-c)
+###### Art. 12 Widerruf von Verwaltungsakten
 
-dem Gesuchsteller, sofern zu seinem Gesuch nicht sofort mündlich
-Stellung genommen wurde
-den weiteren am Verfahren Beteiligten
-anderen Personen auf ihr Gesuch hin, wenn sie durch die materielle
-Erledigung einer Angelegenheit in ihren Rechten betroffen werden
+<sup>1</sup> Verfügungen können durch die erlassende Behörde oder durch die Aufsichtsbehörde geändert oder aufgehoben werden, wenn der Widerruf die Betroffenen nicht belastet oder wenn er aus wichtigen öffentlichen Interessen geboten ist.
 
-Sind von den Anordnungen zahlreiche Personen oder Personen, die unbekannten Aufenthalts sind, betroffen, oder lassen sich die Betroffenen ohne
-unverhältnismässigen Aufwand nicht vollzählig bestimmen, oder kann die
-Anordnung nicht zugestellt werden, so kann sie amtlich veröffentlicht oder
-mit der Veröffentlichung darauf hingewiesen werden, dass sie während einer
-Frist bei einer Amtsstelle bezogen werden kann. *
-2
+<sup>2</sup> Erleidet jemand, der im Vertrauen auf die widerrufene Verfügung gutgläubig Aufwendungen oder Vorkehren getroffen hat, durch den Widerruf Schaden, so hat er Anspruch auf billige Entschädigung, wenn ihm am Widerruf kein Verschulden trifft. Der Anspruch richtet sich gegen das Gemeinwesen, dessen Organ die widerrufene Verfügung getroffen hat.
 
-Art. 7a *
+###### Art. 13 Gebühren und Barauslagen
 
-Realakte
+<sup>1</sup> Die Verwaltungsbehörden können für ihre Amtshandlungen Gebühren erheben und Ersatz der Barauslagen verlangen.
 
-Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die für
-Handlungen zuständig ist, welche Rechte oder Pflichten berühren, verlangen, dass sie:
-1
+<sup>2</sup> Die Gebührenansätze werden, soweit sie nicht in Gesetzen oder in Dekreten des Kantonsrates festgelegt sind, durch Verordnung bestimmt. \*
 
-a)
-b)
-c)
-2
+###### Art. 14 \* Vorschusspflicht
 
-widerrechtliche Handlungen unterlässt, einstellt oder widerruft
-die Folgen widerrechtlicher Handlungen beseitigt
-die Widerrechtlichkeit von Handlungen feststellt
+<sup>1</sup> Ein Privater kann unter der Androhung, dass sonst auf sein Begehren nicht eingetreten werde, zur Leistung eines angemessenen Barvorschusses für Verfahrenskosten angehalten werden.
 
-Die Behörde entscheidet durch Verfügung.
+###### Art. 15 \* Ordnungsbusse
 
-Art. 8
+<sup>1</sup> Leichtfertige Einleitung oder Führung eines Verfahrens kann mit Ordnungsbusse bis zu Fr. 1'000.00 geahndet werden; auch kann bestraft werden, wer sich im Verfahren pflichtwidrig oder ungebührlich verhält.
 
-Rechtsmittelbelehrung
+## 1.2 Rekurs
 
-Schriftliche Verfügungen sind, auch wenn die Behörde sie in Briefform kleidet, als solche zu bezeichnen, zu begründen und, wenn die Behörde nicht
-endgültig verfügt, mit einer Rechtsmittelbelehrung zu versehen.
-1
+###### Art. 16 \* Weiterziehbare Anordnung
 
-Die Rechtsmittelbelehrung muss das zulässige Rechtsmittel, die Rechtsmittelinstanz und die Rechtsmittelfrist nennen.
-2
+<sup>1</sup> Anordnungen einer unteren Verwaltungsbehörde oder eines Departements, durch welche über den Ausstand oder die Zuständigkeit entschieden oder eine Sache erledigt worden ist, können durch Rekurs an den Regierungsrat weitergezogen werden, sofern die Weiterzugsmöglichkeit nicht ausdrücklich ausgeschlossen ist. \*
 
-Die Behörde kann auf Begründung und Rechtsmittelbelehrung verzichten,
-wenn sie dem Begehren der Partei voll entspricht und keine Gegenpartei ein
-abweichendes Begehren stellt.
-3
+<sup>1<sup>bis</sup></sup> Andere Zwischenentscheide sind weiterziehbar, wenn sie für den Betroffenen einen nicht wieder gutzumachenden Nachteil bewirken können. \*
 
-4
+<sup>2</sup> Handelt es sich um eine Gemeindebehörde, so ist die Weiterzugsmöglichkeit an den Regierungsrat erst dann gegeben, wenn das in der Sache zuständige oberste Organ der Gemeinde entschieden hat.
 
-Kanton Schaffhausen
-Art. 9
+###### Art. 17 \* …
 
-172.200
+###### Art. 18 Rekursberechtigung
 
-Fristenlauf
+<sup>1</sup> Zur Erhebung des Rekurses ist berechtigt, wer an der Änderung oder Aufhebung der Anordnung ein schutzwürdiges eigenes Interesse dartut.
 
-Der Tag der Eröffnung einer Frist oder der Tag der Mitteilung eines Entscheides wird bei der Fristberechnung nicht mitgezählt. Ist der letzte Tag der
-Frist ein Samstag oder ein öffentlicher Ruhetag, so endigt die Frist am
-nächsten Werktag.
-1
+<sup>2</sup> Zudem steht zur Wahrung öffentlicher Interessen das Rekursrecht der zuständigen Behörde der Gemeinde, der öffentlich-rechtlichen Korporation oder der selbständigen öffentlich-rechtlichen Anstalt zu.
 
-Schriftliche Eingaben müssen spätestens am letzten Tag der Frist an die
-Behörde gelangen oder zu deren Handen der schweizerischen Post übergeben sein.
-2
+<sup>3</sup> Vorbehalten bleiben besondere Bestimmungen des Bundesrechts und des kantonalen Rechts, welche für weitere Personen, Organisationen und Behörden ein Rekursrecht vorsehen. \*
 
-Gelangt die Eingabe rechtzeitig an eine unzuständige Behörde, so gilt die
-Frist als gewahrt.
-3
+###### Art. 19 Rekursgründe
 
-Art. 10
-1
+<sup>1</sup> Mit dem Rekurs können alle Mängel des Verfahrens und der angefochtenen Anordnung gerügt werden.
 
-Fristerstreckung
+<sup>2</sup> Neue Begehren verfahrensrechtlicher Art, neue tatsächliche Behauptungen und die Bezeichnung neuer Beweismittel sind zulässig.
 
-Gesetzlich bestimmte Fristen können nicht erstreckt werden.
+###### Art. 20 Rekursfrist
 
-Behördlich bestimmte Fristen können auf Begehren aus zureichenden
-Gründen erstreckt werden, wenn vor Ablauf der Frist darum nachgesucht
-wird.
-2
+<sup>1</sup> Der Rekurs ist innert 20 Tagen nach der Mitteilung oder, mangels einer solchen, nach der Kenntnisnahme der angefochtenen Anordnung bei der Rekursinstanz schriftlich einzureichen.
 
-Art. 11
+<sup>2</sup> Bei besonderer Dringlichkeit kann die anordnende Behörde die Rekursfrist bis auf 48 Stunden abkürzen.
 
-Wiederherstellung der Frist
+###### Art. 21 Inhalt der Rekursschrift
 
-Eine versäumte Frist kann wiederhergestellt werden, wenn dem Säumigen
-keine grobe Nachlässigkeit zur Last fällt.
-1
+<sup>1</sup> Die Rekursschrift muss einen Antrag und seine Begründung enthalten und ist zu unterzeichnen. Der angefochtene Entscheid ist beizulegen oder genau zu bezeichnen.
 
-Art. 12
+<sup>2</sup> Genügt die Rekursschrift diesen Erfordernissen nicht, so wird dem Rekurrenten eine kurze Frist zur Behebung des Mangels angesetzt unter der Androhung, dass sonst auf den Rekurs nicht eingetreten werde.
 
-Widerruf von Verwaltungsakten
+<sup>3</sup> Auf ein mit der Rekursschrift eingereichtes Gesuch hin kann die Frist zur Begründung angemessen verlängert werden. \*
 
-Verfügungen können durch die erlassende Behörde oder durch die Aufsichtsbehörde geändert oder aufgehoben werden, wenn der Widerruf die
-Betroffenen nicht belastet oder wenn er aus wichtigen öffentlichen Interessen geboten ist.
-1
+###### Art. 22 Beilage der Beweismittel
 
-Erleidet jemand, der im Vertrauen auf die widerrufene Verfügung gutgläubig Aufwendungen oder Vorkehren getroffen hat, durch den Widerruf Schaden, so hat er Anspruch auf billige Entschädigung, wenn ihm am Widerruf
-kein Verschulden trifft. Der Anspruch richtet sich gegen das Gemeinwesen,
-dessen Organ die widerrufene Verfügung getroffen hat.
-2
+<sup>1</sup> Die Beweismittel, auf die sich der Rekurrent beruft, sollen genau bezeichnet und soweit möglich beigelegt werden.
 
-Art. 13
+###### Art. 23 Aufschiebende Wirkung
 
-Gebühren und Barauslagen
+<sup>1</sup> Der Rekurs hat aufschiebende Wirkung, wenn die Vorinstanz nicht aus besonderen Gründen etwas anderes anordnet.
 
-Die Verwaltungsbehörden können für ihre Amtshandlungen Gebühren erheben und Ersatz der Barauslagen verlangen.
-1
+<sup>2</sup> Die Rekursinstanz kann eine gegenteilige Verfügung treffen. Bei Kollegialbehörden ist in dringlichen Fällen der Vorsitzende hiezu ermächtigt.
 
-5
+###### Art. 24 Rekursverfahren
 
-172.200
+<sup>1</sup> Ist auf den Rekurs einzutreten und erweist er sich nicht als offensichtlich unbegründet, werden von der Vorinstanz die Akten beigezogen.
 
-Kanton Schaffhausen
+<sup>2</sup> Weitere am Verfahren Beteiligte sowie die Vorinstanz selbst erhalten befristet Gelegenheit zur schriftlichen Vernehmlassung.
 
-Die Gebührenansätze werden, soweit sie nicht in Gesetzen oder in Dekreten des Kantonsrates festgelegt sind, durch Verordnung bestimmt. *
-2
+<sup>3</sup> Die Rekursinstanz kann sowohl einen weiteren Schriftenwechsel anordnen als auch die Beteiligten zu einer mündlichen Verhandlung vorladen.
 
-Art. 14 *
+<sup>4</sup> Die Rekursinstanz entscheidet über ein Rechtsmittel innert 9 Monaten nach dessen Eingang. \*
 
-Vorschusspflicht
+<sup>5</sup> Der Entscheid hat innert 90 Tagen seit Abschluss der Sachverhaltsermittlung zu ergehen. Der Abschluss der Sachverhaltsermittlung wird den Parteien angezeigt. Kann die Rekursinstanz diese Frist nicht einhalten, teilt sie den Parteien unter Angabe der Gründe mit, bis wann der Entscheid vorliegt. \*
 
-Ein Privater kann unter der Androhung, dass sonst auf sein Begehren nicht
-eingetreten werde, zur Leistung eines angemessenen Barvorschusses für
-Verfahrenskosten angehalten werden.
-1
+###### Art. 24a \* Zwischenentscheide
 
-Art. 15 *
+<sup>1</sup> Für die Fällung von Zwischenentscheiden ist die jeweilige Vorsteherin oder der jeweilige Vorsteher des Departements, dem die Rekursbearbeitung zugewiesen wurde, oder bei anderen Rekurszuständigkeiten die Verfahrensleitung, zuständig.
 
-Ordnungsbusse
+<sup>2</sup> Sie oder er stellt auf Antrag mit Zwischenentscheid fest, dass ein Teil des angefochtenen Verwaltungsakts in Rechtskraft erwachsen ist, wenn die entsprechenden Anordnungen unabhängig voneinander umsetzbar sind.
 
-Leichtfertige Einleitung oder Führung eines Verfahrens kann mit Ordnungsbusse bis zu Fr. 1'000.00 geahndet werden; auch kann bestraft werden, wer
-sich im Verfahren pflichtwidrig oder ungebührlich verhält.
-1
+###### Art. 25 Umfang der Überprüfung
 
-1.2 Rekurs
-Art. 16 *
+<sup>1</sup> Die Rekursinstanz kann zugunsten des Rekurrenten über das Rekursbegehren hinausgehen oder die angefochtene Anordnung zu seinem Nachteil abändern.
 
-Weiterziehbare Anordnung
+###### Art. 26 Rekursentscheid
 
-Anordnungen einer unteren Verwaltungsbehörde oder eines Departements, durch welche über den Ausstand oder die Zuständigkeit entschieden
-oder eine Sache erledigt worden ist, können durch Rekurs an den Regierungsrat weitergezogen werden, sofern die Weiterzugsmöglichkeit nicht ausdrücklich ausgeschlossen ist. *
-1
+<sup>1</sup> Der Rekursentscheid ist zu begründen und dem Rekurrenten, allfälligen weiteren am Rekursverfahren Beteiligten sowie der Vorinstanz schriftlich mitzuteilen.
 
-Andere Zwischenentscheide sind weiterziehbar, wenn sie für den Betroffenen einen nicht wieder gutzumachenden Nachteil bewirken können. *
-1bis
+###### Art. 27 Verfahrenskosten
 
-Handelt es sich um eine Gemeindebehörde, so ist die Weiterzugsmöglichkeit an den Regierungsrat erst dann gegeben, wenn das in der Sache zuständige oberste Organ der Gemeinde entschieden hat.
-2
+<sup>1</sup> Die Rekursinstanz auferlegt die Verfahrenskosten, bestehend aus Staatsgebühr und Barauslagen, in der Regel der unterliegenden Partei; unterliegt diese nur teilweise, so werden die Verfahrenskosten ermässigt. Aus zureichenden Gründen kann darauf verzichtet werden, der unterliegenden Partei die Verfahrenskosten aufzuerlegen.
 
-Art. 17 *
+<sup>2</sup> Haben mehrere Personen gemeinsam Rekurs geführt, so haften sie solidarisch für die Verfahrenskosten.
 
-…
+<sup>3</sup> Behörden können Verfahrenskosten auferlegt werden, wenn ihre Rechtsbegehren oder die angefochtene Anordnung offensichtlich unbegründet waren. \*
 
-Art. 18
+###### Art. 28 \* Parteientschädigung
 
-Rekursberechtigung
+<sup>1</sup> Die unterliegende Partei oder Behörde kann zu einer angemessenen Entschädigung für ausseramtliche Kosten des Gegners verpflichtet werden, wenn ihre Rechtsbegehren oder die angefochtene Anordnung offensichtlich unbegründet waren.
 
-Zur Erhebung des Rekurses ist berechtigt, wer an der Änderung oder Aufhebung der Anordnung ein schutzwürdiges eigenes Interesse dartut.
-1
+###### Art. 29 Unentgeltliche Rechtspflege
 
-Zudem steht zur Wahrung öffentlicher Interessen das Rekursrecht der zuständigen Behörde der Gemeinde, der öffentlich-rechtlichen Korporation
-oder der selbständigen öffentlich-rechtlichen Anstalt zu.
-2
+<sup>1</sup> Die Rekursinstanz oder, wenn als solche eine Kollegialbehörde entscheidet, ihr Vorsitzender, kann nach der Einreichung des Rekurses eine bedürftige Partei, deren Begehren nicht von vornherein als aussichtslos erscheinen, auf Gesuch davon befreien, Verfahrenskosten zu bezahlen.
 
-6
+<sup>2</sup> Ist die bedürftige Partei nicht imstande, ihre Sache selbst zu führen, so kann die Rekursinstanz ausserdem der Partei einen sachverständigen Beistand beigeben. Wird die unentgeltliche Verbeiständung einer Anwältin oder einem Anwalt übertragen, gelten für das Honorar sinngemäss die entsprechenden Bestimmungen des Justizgesetzes[^3]. \*
 
-Kanton Schaffhausen
+<sup>3</sup> Im Übrigen sind die Vorschriften der Schweizerischen Zivilprozessordnung[^4] über die unentgeltliche Rechtspflege sinngemäss anwendbar. \*
 
-172.200
+## 1.3 Beschwerde
 
-Vorbehalten bleiben besondere Bestimmungen des Bundesrechts und des
-kantonalen Rechts, welche für weitere Personen, Organisationen und Behörden ein Rekursrecht vorsehen. *
-3
+###### Art. 30 Rechtsverweigerungs- und Rechtsverzögerungsbeschwerde
 
-Art. 19
+<sup>1</sup> Wegen ungebührlicher Behandlung durch Amtsstellen, insbesondere wegen Rechtsverweigerung oder Rechtsverzögerung, kann jederzeit bei der vorgesetzten Behörde Beschwerde geführt werden.
 
-Rekursgründe
+<sup>2</sup> Die Art. 18 und 21 bis 27 finden auf dieses Beschwerdeverfahren sinngemäss Anwendung.
 
-Mit dem Rekurs können alle Mängel des Verfahrens und der angefochtenen Anordnung gerügt werden.
-1
+###### Art. 31 Aufsichtsbeschwerde
 
-Neue Begehren verfahrensrechtlicher Art, neue tatsächliche Behauptungen
-und die Bezeichnung neuer Beweismittel sind zulässig.
-2
+<sup>1</sup> Jedermann kann jederzeit Tatsachen, die im öffentlichen Interesse ein Einschreiten gegen eine Behörde von Amtes wegen erfordern, der Aufsichtsbehörde anzeigen. Der Anzeiger hat nicht die Rechte einer Partei. Die Art der Erledigung ist ihm mitzuteilen.
 
-Art. 20
+<sup>2</sup> Bei leichtsinniger oder mutwilliger Einleitung oder Führung einer Aufsichtsbeschwerde können dem Anzeiger Kosten auferlegt werden. \*
 
-Rekursfrist
+## 1.4 Vollstreckung
 
-Der Rekurs ist innert 20 Tagen nach der Mitteilung oder, mangels einer solchen, nach der Kenntnisnahme der angefochtenen Anordnung bei der Rekursinstanz schriftlich einzureichen.
-1
+###### Art. 32 Unmittelbarer Zwang
 
-Bei besonderer Dringlichkeit kann die anordnende Behörde die Rekursfrist
-bis auf 48 Stunden abkürzen.
-2
+<sup>1</sup> Kann die Anordnung einer Verwaltungsbehörde nicht mehr weitergezogen werden oder kommt dem Weiterzug keine aufschiebende Wirkung zu, so kann sie zwangsweise vollstreckt werden durch:
 
-Art. 21
+- a) Schuldbetreibung nach den Vorschriften des Bundesrechts, wenn die Anordnung auf Geldzahlung oder Sicherheitsleistung gerichtet ist
+- b) Ersatzvornahme auf Kosten des Pflichtigen
+- c) unmittelbaren Zwang gegen den Pflichtigen oder an Sachen, die er besitzt. Hiefür kann polizeiliche Hilfe beansprucht werden
 
-Inhalt der Rekursschrift
+<sup>2</sup> Die Ersatzvornahme und die Anwendung unmittelbaren Zwanges müssen vorher angedroht werden. Den Pflichtigen ist gleichzeitig eine angemessene Frist zur Erfüllung anzusetzen. In dringlichen Fällen kann von einer Zwangsandrohung abgesehen werden.
 
-Die Rekursschrift muss einen Antrag und seine Begründung enthalten und
-ist zu unterzeichnen. Der angefochtene Entscheid ist beizulegen oder genau
-zu bezeichnen.
-1
+###### Art. 33 Strafen
 
-Genügt die Rekursschrift diesen Erfordernissen nicht, so wird dem Rekurrenten eine kurze Frist zur Behebung des Mangels angesetzt unter der
-Androhung, dass sonst auf den Rekurs nicht eingetreten werde.
-2
+<sup>1</sup> Die Behörde kann die für den Fall des Ungehorsams gesetzlich vorgesehene Strafe androhen.
 
-Auf ein mit der Rekursschrift eingereichtes Gesuch hin kann die Frist zur
-Begründung angemessen verlängert werden. *
-3
+<sup>2</sup> Enthält der angewendete Erlass keine Strafbestimmung, so kann die in Art. 292 des Schweizerischen Strafgesetzbuches vorgesehene Strafe angedroht werden.
 
-Art. 22
+# 2 Verwaltungsgerichtliche Zuständigkeiten \*
 
-Beilage der Beweismittel
+###### Art. 34 \* Allgemeines
 
-Die Beweismittel, auf die sich der Rekurrent beruft, sollen genau bezeichnet und soweit möglich beigelegt werden.
-1
+<sup>1</sup> Die verwaltungsgerichtlichen Zuständigkeiten werden im Justizgesetz[^5] geregelt.
 
-Art. 23
+###### Art. 34a \* …
 
-Aufschiebende Wirkung
+# 3 Das verwaltungsgerichtliche Verfahren \*
 
-Der Rekurs hat aufschiebende Wirkung, wenn die Vorinstanz nicht aus besonderen Gründen etwas anderes anordnet.
-1
+###### Art. 35 \* Geltungsbereich
 
-7
+<sup>1</sup> Die Bestimmungen des Abschnitts 3 gelten:
 
-172.200
+- a) für das Verfahren vor dem Obergericht als allgemeinem Verwaltungsgericht und als Verwaltungsgericht auf Spezialgebieten sowie im Kompetenzkonfliktverfahren und ergänzend im Normenkontrollverfahren
+- b) für das Verfahren vor dem Schiedsgericht in Sozialversicherungssachen
+- c) für das Verfahren vor der Rechtspflegekommission für die Justizverwaltung
 
-Kanton Schaffhausen
+<sup>2</sup> Vorbehalten bleiben besondere Vorschriften des Bundesrechts und des kantonalen Rechts.
 
-Die Rekursinstanz kann eine gegenteilige Verfügung treffen. Bei Kollegialbehörden ist in dringlichen Fällen der Vorsitzende hiezu ermächtigt.
-2
+###### Art. 36 Legitimation und Beschwerdegründe
 
-Art. 24
+<sup>1</sup> Wer in eigenen schutzwürdigen Interessen verletzt ist, kann mit der Verwaltungsgerichtsbeschwerde rügen:
 
-Rekursverfahren
+- a) jede Rechtsverletzung
+- b) Überschreitung oder Missbrauch des Ermessens
+- c) unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes
 
-Ist auf den Rekurs einzutreten und erweist er sich nicht als offensichtlich
-unbegründet, werden von der Vorinstanz die Akten beigezogen.
-1
+<sup>2</sup> Wegen blosser Unangemessenheit der Verfügung kann Verwaltungsgerichtsbeschwerde nicht erhoben werden.
 
-Weitere am Verfahren Beteiligte sowie die Vorinstanz selbst erhalten befristet Gelegenheit zur schriftlichen Vernehmlassung.
-2
+<sup>3</sup> Vorbehalten bleiben besondere Bestimmungen über Legitimation und Beschwerdegründe, namentlich Vorschriften des Bundesrechts und des kantonalen Rechts, welche für weitere Personen, Organisationen und Behörden ein Beschwerderecht vorsehen. \*
 
-Die Rekursinstanz kann sowohl einen weiteren Schriftenwechsel anordnen
-als auch die Beteiligten zu einer mündlichen Verhandlung vorladen.
-3
+###### Art. 36a \* Sozialversicherungsrecht
 
-Art. 25
+<sup>1</sup> Für das Verfahren vor dem Obergericht als kantonalem Versicherungsgericht und vor dem Schiedsgericht in Sozialversicherungssachen gelten – auch für den Bereich des kantonalen Sozialversicherungsrechts – die Vorschriften von Art. 56–61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts[^6] in Verbindung mit den nachfolgenden Bestimmungen.
 
-Umfang der Überprüfung
+<sup>2</sup> Das Schiedsgericht in Sozialversicherungssachen kann zunächst einen Vermittlungsversuch durchführen.
 
-Die Rekursinstanz kann zugunsten des Rekurrenten über das Rekursbegehren hinausgehen oder die angefochtene Anordnung zu seinem Nachteil
-abändern.
-1
+###### Art. 36b \* Steuerrecht
 
-Art. 26
+<sup>1</sup> Für das Verfahren vor dem Obergericht als Steuerrekursbehörde gelten – gegebenenfalls sinngemäss – für das kantonale Steuerrecht die Vorschriften von Art. 161 ff. des Gesetzes über die direkten Steuern[^7] und für das Bundessteuerrecht die Vorschriften von Art. 140 ff. des Bundesgesetzes über die direkte Bundessteuer[^8], jeweils in Verbindung mit den nachfolgenden Bestimmungen.
 
-Rekursentscheid
+###### Art. 36c–37 \* …
 
-Der Rekursentscheid ist zu begründen und dem Rekurrenten, allfälligen
-weiteren am Rekursverfahren Beteiligten sowie der Vorinstanz schriftlich
-mitzuteilen.
-1
+###### Art. 38 \* Parteivertretung
 
-Art. 27
+<sup>1</sup> Zur berufsmässigen Parteivertretung sind ausser den zur Prozessvertretung berechtigten Anwältinnen und Anwälten befugt:
 
-Verfahrenskosten
+- a) qualifizierte Praxen für Sozialversicherungsrecht
+- b) Berufs- und Arbeitersekretärinnen oder ‑sekretäre sowie Personen in ähnlicher Stellung zur Vertretung von Versicherten in Sozialversicherungsstreitigkeiten
+- c) Treuhänderinnen und Treuhänder in Steuersachen und in sozialversicherungsrechtlichen Beitragsstreitigkeiten
 
-Die Rekursinstanz auferlegt die Verfahrenskosten, bestehend aus Staatsgebühr und Barauslagen, in der Regel der unterliegenden Partei; unterliegt
-diese nur teilweise, so werden die Verfahrenskosten ermässigt. Aus zureichenden Gründen kann darauf verzichtet werden, der unterliegenden Partei
-die Verfahrenskosten aufzuerlegen.
-1
+<sup>2</sup> Das Gericht kann in diesen Fällen Personen von der Vertretung ausschliessen, wenn es zur gehörigen Wahrung der Interessen der Partei erforderlich erscheint.
 
-Haben mehrere Personen gemeinsam Rekurs geführt, so haften sie solidarisch für die Verfahrenskosten.
-2
+###### Art. 39 \* Rechtsmittelfrist
 
-Behörden können Verfahrenskosten auferlegt werden, wenn ihre Rechtsbegehren oder die angefochtene Anordnung offensichtlich unbegründet waren. *
-3
+<sup>1</sup> Soweit nicht besondere Fristen des kantonalen Rechts oder des Bundesrechts bestehen, sind Rechtsmitteleingaben dem Obergericht innert 20 Tagen nach Mitteilung des angefochtenen Entscheids schriftlich einzureichen.
 
-8
+<sup>2</sup> In gerichtlichen Verfahren auf dem Gebiet des kantonalen Steuerrechts gelten keine Gerichtsferien.
 
-Kanton Schaffhausen
-Art. 28 *
+###### Art. 40 \* Rechtsmitteleingaben
 
-172.200
+<sup>1</sup> Rechtsmitteleingaben müssen einen Antrag und seine Begründung enthalten.
 
-Parteientschädigung
+<sup>2</sup> Genügt eine Rechtsmitteleingabe diesen Anforderungen nicht, so setzt das Obergericht eine angemessene Frist zur Verbesserung an und verbindet damit die Androhung, dass sonst auf das Rechtsmittel nicht eingetreten werde.
 
-Die unterliegende Partei oder Behörde kann zu einer angemessenen Entschädigung für ausseramtliche Kosten des Gegners verpflichtet werden,
-wenn ihre Rechtsbegehren oder die angefochtene Anordnung offensichtlich
-unbegründet waren.
-1
+<sup>3</sup> Auf ein mit der Rechtsmitteleingabe eingereichtes Gesuch hin kann die Frist zur Begründung angemessen verlängert werden.
 
-Art. 29
+<sup>4</sup> Der angefochtene Entscheid ist beizulegen.
 
-Unentgeltliche Rechtspflege
+###### Art. 41 Aufschiebende Wirkung; vorsorgliche Massnahmen \*
 
-Die Rekursinstanz oder, wenn als solche eine Kollegialbehörde entscheidet, ihr Vorsitzender, kann nach der Einreichung des Rekurses eine bedürftige Partei, deren Begehren nicht von vornherein als aussichtslos erscheinen,
-auf Gesuch davon befreien, Verfahrenskosten zu bezahlen.
-1
+<sup>1</sup> Rechtsmittel haben aufschiebende Wirkung, wenn im angefochtenen Entscheid nicht aus besonderen Gründen etwas anderes bestimmt wird. Das Obergericht kann eine gegenteilige Verfügung treffen. Es kann auch vorsorgliche Massnahmen anordnen. \*
 
-Ist die bedürftige Partei nicht imstande, ihre Sache selbst zu führen, so
-kann die Rekursinstanz ausserdem der Partei einen sachverständigen Beistand beigeben. Wird die unentgeltliche Verbeiständung einer Anwältin oder
-einem Anwalt übertragen, gelten für das Honorar sinngemäss die entsprechenden Bestimmungen des Justizgesetzes3). *
-2
+<sup>2</sup> … \*
 
-Im Übrigen sind die Vorschriften der Schweizerischen Zivilprozessordnung4) über die unentgeltliche Rechtspflege sinngemäss anwendbar. *
-3
+###### Art. 42 Schriftenwechsel
 
-1.3 Beschwerde
-Art. 30
+<sup>1</sup> Erscheint das Rechtsmittel nicht sofort als unbegründet, wird der Vorinstanz und den Verfahrensbeteiligten Frist zur schriftlichen Vernehmlassung angesetzt. Dieser sind sämtliche zugehörigen Akten beizufügen. \*
 
-Rechtsverweigerungs- und Rechtsverzögerungsbeschwerde
+<sup>2</sup> Das Obergericht kann einen weiteren Schriftenwechsel anordnen.
 
-Wegen ungebührlicher Behandlung durch Amtsstellen, insbesondere wegen Rechtsverweigerung oder Rechtsverzögerung, kann jederzeit bei der
-vorgesetzten Behörde Beschwerde geführt werden.
-1
+###### Art. 43 \* Verhandlung
 
-Die Art. 18 und 21 bis 27 finden auf dieses Beschwerdeverfahren sinngemäss Anwendung.
-2
+<sup>1</sup> Das Obergericht kann eine Verhandlung anordnen. Diese kann neben der schriftlichen Vernehmlassung durchgeführt werden oder an ihre Stelle treten.
 
-Art. 31
+###### Art. 44 Beweisverfahren
 
-Aufsichtsbeschwerde
+<sup>1</sup> Die zur Abklärung des Sachverhaltes erforderlichen Beweise werden von Amtes wegen erhoben. Die Durchführung des Beweisverfahrens kann ganz oder teilweise einer Abordnung des Gerichts übertragen werden.
 
-Jedermann kann jederzeit Tatsachen, die im öffentlichen Interesse ein
-Einschreiten gegen eine Behörde von Amtes wegen erfordern, der Aufsichtsbehörde anzeigen. Der Anzeiger hat nicht die Rechte einer Partei. Die
-Art der Erledigung ist ihm mitzuteilen.
-1
+<sup>2</sup> Den Beteiligten ist Gelegenheit zu geben, sich zum Ergebnis des Beweisverfahrens zu äussern.
 
-3)
-4)
+<sup>3</sup> Das Protokoll der Beweisverhandlung enthält deren wesentlichen Ergebnisse. Zur Unterstützung der Protokollführung können Tonaufnahmegeräte verwendet werden. Das Protokoll wird während oder möglichst rasch nach der Verhandlung erstellt und durch die protokollführende Person unterzeichnet. \*
 
-SHR 173.200.
-SR 272.
+###### Art. 45 Öffentlichkeit
 
-9
+<sup>1</sup> Die Verhandlungen vor Obergericht sind öffentlich, mit Ausnahme der Verhandlungen in Steuersachen.
 
-172.200
+<sup>2</sup> Das Obergericht kann die Öffentlichkeit aus wichtigen Gründen ausschliessen.
 
-Kanton Schaffhausen
+<sup>3</sup> Die Beratungen des Gerichts sind nicht öffentlich. Auch die Parteien können ihnen nicht beiwohnen.
 
-Bei leichtsinniger oder mutwilliger Einleitung oder Führung einer Aufsichtsbeschwerde können dem Anzeiger Kosten auferlegt werden. *
-2
+###### Art. 46 \* Umfang der Überprüfungsbefugnis
 
-1.4 Vollstreckung
-Art. 32
+<sup>1</sup> Das Obergericht kann den Entscheid zu Ungunsten des Rechtsuchenden ändern oder diesem mehr zusprechen, als er verlangt hat. Den Parteien ist vorher Gelegenheit zur Stellungnahme zu geben.
 
-Unmittelbarer Zwang
+###### Art. 47 \* Mitteilung des Entscheides
 
-Kann die Anordnung einer Verwaltungsbehörde nicht mehr weitergezogen
-werden oder kommt dem Weiterzug keine aufschiebende Wirkung zu, so
-kann sie zwangsweise vollstreckt werden durch:
-1
+<sup>1</sup> Der Entscheid des Obergerichts ist zu begründen und den am Verfahren Beteiligten schriftlich mitzuteilen. Vorher kann eine Eröffnung mündlich oder durch Zustellung des Dispositivs stattfinden.
 
-a)
-b)
-c)
+<sup>2</sup> Wird der Entscheid ohne schriftliche Begründung eröffnet, weist das Obergericht die Verfahrensbeteiligten darauf hin, dass der Entscheid rechtskräftig wird, wenn innert 30 Tagen keine Partei eine schriftliche Begründung verlangt. \*
 
-Schuldbetreibung nach den Vorschriften des Bundesrechts, wenn die
-Anordnung auf Geldzahlung oder Sicherheitsleistung gerichtet ist
-Ersatzvornahme auf Kosten des Pflichtigen
-unmittelbaren Zwang gegen den Pflichtigen oder an Sachen, die er
-besitzt. Hiefür kann polizeiliche Hilfe beansprucht werden
+###### Art. 48 Kosten und Parteientschädigung
 
-Die Ersatzvornahme und die Anwendung unmittelbaren Zwanges müssen
-vorher angedroht werden. Den Pflichtigen ist gleichzeitig eine angemessene
-Frist zur Erfüllung anzusetzen. In dringlichen Fällen kann von einer Zwangsandrohung abgesehen werden.
-2
+<sup>1</sup> Für die Kosten- und Entschädigungsfolgen sind die Vorschriften der Schweizerischen Zivilprozessordnung[^9] und des Justizgesetzes sinngemäss anwendbar. \*
 
-Art. 33
+<sup>2</sup> Obsiegenden Behörden wird in der Regel keine Parteientschädigung zugesprochen.
 
-Strafen
+<sup>3</sup> In Angelegenheiten der Sozialversicherung mit Ausnahme des Verfahrens vor dem Schiedsgericht in Sozialversicherungssachen ist das Verfahren für die Parteien grundsätzlich kostenlos. Bei leichtsinniger oder mutwilliger Prozessführung können der betreffenden Partei die Verfahrenskosten auferlegt werden. \*
 
-Die Behörde kann die für den Fall des Ungehorsams gesetzlich vorgesehene Strafe androhen.
-1
+###### Art. 49 \* Revision
 
-Enthält der angewendete Erlass keine Strafbestimmung, so kann die in
-Art. 292 des Schweizerischen Strafgesetzbuches vorgesehene Strafe angedroht werden.
-2
+<sup>1</sup> Für die Revision von Entscheiden sind die Vorschriften von Art. 328 ff. der Schweizerischen Zivilprozessordnung[^10] sinngemäss anwendbar.
 
-2 Verwaltungsgerichtliche Zuständigkeiten *
-Art. 34 *
+###### Art. 50 Ergänzende Vorschriften
 
-Allgemeines
+<sup>1</sup> Soweit dieser Abschnitt keine besonderen Bestimmungen für das Verfahren enthält, sind die Vorschriften der Schweizerischen Zivilprozessordnung und die Verfahrensbestimmungen des Justizgesetzes[^11] sinngemäss anwendbar. \*
 
-Die verwaltungsgerichtlichen Zuständigkeiten werden im Justizgesetz 5) geregelt.
-1
+<sup>2</sup> Im verwaltungsgerichtlichen Verfahren sind auch die Art. 4a, 4b, 6, 7 und 18 Abs. 2 dieses Gesetzes anwendbar. \*
 
-Art. 34a * …
-5)
+# 4 Überprüfung von Erlassen durch das Obergericht
 
-10
+###### Art. 51 \* Gesuch
 
-SHR 173.200.
+<sup>1</sup> Das Gesuch um Überprüfung von Erlassen kann jederzeit gestellt werden.
 
-Kanton Schaffhausen
+###### Art. 52 Legitimation
 
-172.200
+<sup>1</sup> Der Antrag kann von natürlichen oder juristischen Personen gestellt werden, die durch die Anwendung dieser Vorschriften in absehbarer Zeit in ihren schutzwürdigen Interessen verletzt werden könnten.
 
-3 Das verwaltungsgerichtliche Verfahren *
-Art. 35 *
-1
+<sup>2</sup> Ebenso sind die obersten Verwaltungsbehörden des Kantons, der Gemeinden und der öffentlich-rechtlichen Körperschaften und Anstalten antragsberechtigt.
 
-Geltungsbereich
+###### Art. 53 \* Verfahren
 
-Die Bestimmungen des Abschnitts 3 gelten:
+<sup>1</sup> Die Beratung ist öffentlich.
 
-a)
+###### Art. 54 Urteil
 
-b)
-c)
+<sup>1</sup> Das Obergericht hebt die angefochtenen Bestimmungen, die verfassungs- und die gesetzwidrig sind, auf.
 
-für das Verfahren vor dem Obergericht als allgemeinem Verwaltungsgericht und als Verwaltungsgericht auf Spezialgebieten sowie im
-Kompetenzkonfliktverfahren und ergänzend im Normenkontrollverfahren
-für das Verfahren vor dem Schiedsgericht in Sozialversicherungssachen
-für das Verfahren vor der Rechtspflegekommission für die Justizverwaltung
+<sup>2</sup> Der Aufhebungsbeschluss ist angemessen zu veröffentlichen.
 
-Vorbehalten bleiben besondere Vorschriften des Bundesrechts und des
-kantonalen Rechts.
-2
+###### Art. 55 Wirkung
 
-Art. 36
+<sup>1</sup> Der Präsident des Obergerichts kann dem Antrag auf Überprüfung von Erlassen aufschiebende Wirkung geben. Dieser Beschluss ist angemessen zu veröffentlichen. Mit dem Datum der Veröffentlichung kann in keinem hängigen Verfahren, das die Anwendung der angefochtenen Bestimmungen betrifft, die Rechtskraft eintreten.
 
-Legitimation und Beschwerdegründe
+<sup>2</sup> Der Aufhebungsbeschluss des Obergerichts wird mit der Veröffentlichung allgemein verbindlich.
 
-Wer in eigenen schutzwürdigen Interessen verletzt ist, kann mit der Verwaltungsgerichtsbeschwerde rügen:
-1
+<sup>3</sup> Die in diesem Zeitpunkt noch nicht rechtskräftigen Verfügungen und Entscheide, die sich auf die aufgehobenen Bestimmungen stützen, sind hinfällig.
 
-a)
-b)
-c)
+# 4<sup>bis</sup> … \*
 
-jede Rechtsverletzung
-Überschreitung oder Missbrauch des Ermessens
-unrichtige oder unvollständige Feststellung des rechtserheblichen
-Sachverhaltes
+###### Art. 55a \* …
 
-Wegen blosser Unangemessenheit der Verfügung kann Verwaltungsgerichtsbeschwerde nicht erhoben werden.
-2
+# 5 Schluss- und Übergangsbestimmungen
 
-Vorbehalten bleiben besondere Bestimmungen über Legitimation und Beschwerdegründe, namentlich Vorschriften des Bundesrechts und des kantonalen Rechts, welche für weitere Personen, Organisationen und Behörden
-ein Beschwerderecht vorsehen. *
-3
+###### Art. 56 Änderung von Gesetzen und Dekreten[^12]
 
-11
+###### Art. 57 Übergangsbestimmung
 
-172.200
+<sup>1</sup> Die Anfechtbarkeit von Verfügungen und Entscheiden, die vor dem Inkrafttreten dieses Gesetzes ergangen sind, richtet sich nach den zur Zeit ihres Erlasses geltenden Vorschriften.
 
-Kanton Schaffhausen
+###### Art. 58 Inkrafttreten des Gesetzes
 
-Art. 36a * Sozialversicherungsrecht
-Für das Verfahren vor dem Obergericht als kantonalem Versicherungsgericht und vor dem Schiedsgericht in Sozialversicherungssachen gelten –
-auch für den Bereich des kantonalen Sozialversicherungsrechts – die Vorschriften von Art. 56–61 des Bundesgesetzes über den Allgemeinen Teil des
-Sozialversicherungsrechts6) in Verbindung mit den nachfolgenden Bestimmungen.
-1
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft[^13] und ist in die kantonale Gesetzessammlung aufzunehmen. Vorbehalten bleibt die Genehmigung von Art. 37 durch die Bundesversammlung[^14] und der Art. 38 bis 50 durch den Bundesrat[^15].
 
-Das Schiedsgericht in Sozialversicherungssachen kann zunächst einen
-Vermittlungsversuch durchführen.
-2
+###### Art. 59 \* Übergangsbestimmung
 
-Art. 36b * Steuerrecht
-Für das Verfahren vor dem Obergericht als Steuerrekursbehörde gelten –
-gegebenenfalls sinngemäss – für das kantonale Steuerrecht die Vorschriften
-von Art. 161 ff. des Gesetzes über die direkten Steuern 7) und für das Bundessteuerrecht die Vorschriften von Art. 140 ff. des Bundesgesetzes über
-die direkte Bundessteuer8), jeweils in Verbindung mit den nachfolgenden Bestimmungen.
-1
-
-Art. 36c–37 * …
-Art. 38 *
-
-Parteivertretung
-
-Zur berufsmässigen Parteivertretung sind ausser den zur Prozessvertretung berechtigten Anwältinnen und Anwälten befugt:
-1
-
-a)
-b)
-c)
-
-qualifizierte Praxen für Sozialversicherungsrecht
-Berufs- und Arbeitersekretärinnen oder -sekretäre sowie Personen in
-ähnlicher Stellung zur Vertretung von Versicherten in Sozialversicherungsstreitigkeiten
-Treuhänderinnen und Treuhänder in Steuersachen und in sozialversicherungsrechtlichen Beitragsstreitigkeiten
-
-Das Gericht kann in diesen Fällen Personen von der Vertretung ausschliessen, wenn es zur gehörigen Wahrung der Interessen der Partei erforderlich erscheint.
-2
-
-SHR 911.100.
-SHR 641.100.
-8)
-SR 642.11.
-6)
-7)
-
-12
-
-Kanton Schaffhausen
-Art. 39 *
-
-172.200
-
-Rechtsmittelfrist
-
-Soweit nicht besondere Fristen des kantonalen Rechts oder des Bundesrechts bestehen, sind Rechtsmitteleingaben dem Obergericht innert 20 Tagen nach Mitteilung des angefochtenen Entscheids schriftlich einzureichen.
-1
-
-In gerichtlichen Verfahren auf dem Gebiet des kantonalen Steuerrechts
-gelten keine Gerichtsferien.
-2
-
-Art. 40 *
-
-Rechtsmitteleingaben
-
-Rechtsmitteleingaben müssen einen Antrag und seine Begründung enthalten.
-1
-
-Genügt eine Rechtsmitteleingabe diesen Anforderungen nicht, so setzt das
-Obergericht eine angemessene Frist zur Verbesserung an und verbindet damit die Androhung, dass sonst auf das Rechtsmittel nicht eingetreten werde.
-2
-
-Auf ein mit der Rechtsmitteleingabe eingereichtes Gesuch hin kann die
-Frist zur Begründung angemessen verlängert werden.
-3
-
-4
-
-Der angefochtene Entscheid ist beizulegen.
-
-Art. 41
-
-Aufschiebende Wirkung; vorsorgliche Massnahmen *
-
-Rechtsmittel haben aufschiebende Wirkung, wenn im angefochtenen Entscheid nicht aus besonderen Gründen etwas anderes bestimmt wird. Das
-Obergericht kann eine gegenteilige Verfügung treffen. Es kann auch vorsorgliche Massnahmen anordnen. *
-1
-
-2
-
-…*
-
-Art. 42
-
-Schriftenwechsel
-
-Erscheint das Rechtsmittel nicht sofort als unbegründet, wird der Vorinstanz und den Verfahrensbeteiligten Frist zur schriftlichen Vernehmlassung
-angesetzt. Dieser sind sämtliche zugehörigen Akten beizufügen. *
-1
-
-2
-
-Das Obergericht kann einen weiteren Schriftenwechsel anordnen.
-
-Art. 43 *
-
-Verhandlung
-
-Das Obergericht kann eine Verhandlung anordnen. Diese kann neben der
-schriftlichen Vernehmlassung durchgeführt werden oder an ihre Stelle treten.
-1
-
-13
-
-172.200
-Art. 44
-
-Kanton Schaffhausen
-Beweisverfahren
-
-Die zur Abklärung des Sachverhaltes erforderlichen Beweise werden von
-Amtes wegen erhoben. Die Durchführung des Beweisverfahrens kann ganz
-oder teilweise einer Abordnung des Gerichts übertragen werden.
-1
-
-Den Beteiligten ist Gelegenheit zu geben, sich zum Ergebnis des Beweisverfahrens zu äussern.
-2
-
-Das Protokoll der Beweisverhandlung enthält deren wesentlichen Ergebnisse. Zur Unterstützung der Protokollführung können Tonaufnahmegeräte
-verwendet werden. Das Protokoll wird während oder möglichst rasch nach
-der Verhandlung erstellt und durch die protokollführende Person unterzeichnet. *
-3
-
-Art. 45
-
-Öffentlichkeit
-
-Die Verhandlungen vor Obergericht sind öffentlich, mit Ausnahme der Verhandlungen in Steuersachen.
-1
-
-Das Obergericht kann die Öffentlichkeit aus wichtigen Gründen ausschliessen.
-2
-
-Die Beratungen des Gerichts sind nicht öffentlich. Auch die Parteien können ihnen nicht beiwohnen.
-3
-
-Art. 46 *
-
-Umfang der Überprüfungsbefugnis
-
-Das Obergericht kann den Entscheid zu Ungunsten des Rechtsuchenden
-ändern oder diesem mehr zusprechen, als er verlangt hat. Den Parteien ist
-vorher Gelegenheit zur Stellungnahme zu geben.
-1
-
-Art. 47 *
-
-Mitteilung des Entscheides
-
-Der Entscheid des Obergerichts ist zu begründen und den am Verfahren
-Beteiligten schriftlich mitzuteilen. Vorher kann eine Eröffnung mündlich oder
-durch Zustellung des Dispositivs stattfinden.
-1
-
-Wird der Entscheid ohne schriftliche Begründung eröffnet, weist das Obergericht die Verfahrensbeteiligten darauf hin, dass der Entscheid rechtskräftig
-wird, wenn innert 30 Tagen keine Partei eine schriftliche Begründung verlangt. *
-2
-
-14
-
-Kanton Schaffhausen
-Art. 48
-
-172.200
-
-Kosten und Parteientschädigung
-
-Für die Kosten- und Entschädigungsfolgen sind die Vorschriften der
-Schweizerischen Zivilprozessordnung9) und des Justizgesetzes sinngemäss
-anwendbar. *
-1
-
-Obsiegenden Behörden wird in der Regel keine Parteientschädigung zugesprochen.
-2
-
-In Angelegenheiten der Sozialversicherung mit Ausnahme des Verfahrens
-vor dem Schiedsgericht in Sozialversicherungssachen ist das Verfahren für
-die Parteien grundsätzlich kostenlos. Bei leichtsinniger oder mutwilliger Prozessführung können der betreffenden Partei die Verfahrenskosten auferlegt
-werden. *
-3
-
-Art. 49 *
-
-Revision
-
-Für die Revision von Entscheiden sind die Vorschriften von Art. 328 ff. der
-Schweizerischen Zivilprozessordnung10) sinngemäss anwendbar.
-1
-
-Art. 50
-
-Ergänzende Vorschriften
-
-Soweit dieser Abschnitt keine besonderen Bestimmungen für das Verfahren enthält, sind die Vorschriften der Schweizerischen Zivilprozessordnung
-und die Verfahrensbestimmungen des Justizgesetzes11) sinngemäss anwendbar. *
-1
-
-Im verwaltungsgerichtlichen Verfahren sind auch die Art. 4a, 4b, 6, 7 und
-18 Abs. 2 dieses Gesetzes anwendbar. *
-2
-
-4 Überprüfung von Erlassen durch das Obergericht
-Art. 51 *
-1
-
-Gesuch
-
-Das Gesuch um Überprüfung von Erlassen kann jederzeit gestellt werden.
-
-SR 272.
-SR 272.
-11)
-SHR 173.200.
-9)
-
-10)
-
-15
-
-172.200
-Art. 52
-
-Kanton Schaffhausen
-Legitimation
-
-Der Antrag kann von natürlichen oder juristischen Personen gestellt werden, die durch die Anwendung dieser Vorschriften in absehbarer Zeit in ihren schutzwürdigen Interessen verletzt werden könnten.
-1
-
-Ebenso sind die obersten Verwaltungsbehörden des Kantons, der Gemeinden und der öffentlich-rechtlichen Körperschaften und Anstalten antragsberechtigt.
-2
-
-Art. 53 *
-1
-
-Verfahren
-
-Die Beratung ist öffentlich.
-
-Art. 54
-
-Urteil
-
-Das Obergericht hebt die angefochtenen Bestimmungen, die verfassungsund die gesetzwidrig sind, auf.
-1
-
-2
-
-Der Aufhebungsbeschluss ist angemessen zu veröffentlichen.
-
-Art. 55
-
-Wirkung
-
-Der Präsident des Obergerichts kann dem Antrag auf Überprüfung von Erlassen aufschiebende Wirkung geben. Dieser Beschluss ist angemessen zu
-veröffentlichen. Mit dem Datum der Veröffentlichung kann in keinem hängigen Verfahren, das die Anwendung der angefochtenen Bestimmungen
-betrifft, die Rechtskraft eintreten.
-1
-
-Der Aufhebungsbeschluss des Obergerichts wird mit der Veröffentlichung
-allgemein verbindlich.
-2
-
-Die in diesem Zeitpunkt noch nicht rechtskräftigen Verfügungen und Entscheide, die sich auf die aufgehobenen Bestimmungen stützen, sind hinfällig.
-3
-
-4bis … *
-Art. 55a * …
-
-16
-
-Kanton Schaffhausen
-
-172.200
-
-5 Schluss- und Übergangsbestimmungen
-Art. 56
-
-Änderung von Gesetzen und Dekreten12)
-
-Art. 57
-
-Übergangsbestimmung
-
-Die Anfechtbarkeit von Verfügungen und Entscheiden, die vor dem Inkrafttreten dieses Gesetzes ergangen sind, richtet sich nach den zur Zeit ihres
-Erlasses geltenden Vorschriften.
-1
-
-Art. 58
-
-Inkrafttreten des Gesetzes
-
-Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft 13) und ist in die
-kantonale Gesetzessammlung aufzunehmen. Vorbehalten bleibt die Genehmigung von Art. 37 durch die Bundesversammlung14) und der Art. 38 bis 50
-durch den Bundesrat15).
-1
-
-Gegenstandslos.
-Volksabstimmung vom 12. Dezember 1971, Amtsblatt 1971, S. 2108.
-14)
-Genehmigung von Art. 37 von der Bundesversammlung mit BB vom 11. Dezember
-1973 abgelehnt.
-15)
-Art. 38–50 vom Bundesrat am 14. April 1972 genehmigt.
-12)
-13)
-
-17
-
-172.200
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss Inkrafttreten Element
-
-Änderung
-
-Fundstelle
-
-20.09.1971 12.12.1971
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Die revidierten Artikel 24 und 24a VRG gelten für Rechtsmittelverfahren, bei denen die Rekurserhebung nach der Inkraftsetzung der erwähnten Bestimmungen erfolgt.
 
 Abl. 1971, S. 2108
 
-18.02.1985 01.01.1987
-
-Art. 16
-
-totalrevidiert
-
-Abl. 1986, S. 421
-
-18.02.1985 01.01.1987
-
-Art. 17
-
-aufgehoben
-
-Abl. 1986, S. 421
-
-21.08.1995 01.01.1996
-
-Erlasstitel
-
-geändert
-
-Abl. 1995, S. 1675
-
-21.08.1995 01.01.1996
-
-Art. 14
-
-totalrevidiert
-
-Abl. 1995, S. 1675
-
-21.08.1995 01.01.1996
-
-Art. 15
-
-totalrevidiert
-
-Abl. 1995, S. 1675
-
-21.08.1995 01.01.1996
-
-Art. 27 Abs. 3
-
-geändert
-
-Abl. 1995, S. 1675
-
-21.08.1995 01.01.1996
-
-Art. 28
-
-totalrevidiert
-
-Abl. 1995, S. 1675
-
-21.08.1995 01.01.1996
-
-Art. 31 Abs. 2
-
-eingefügt
-
-Abl. 1995, S. 1675
-
-21.08.1995 01.01.1996
-
-Art. 47
-
-totalrevidiert
-
-Abl. 1995, S. 1675
-
-20.03.2000 01.01.2001
-
-Art. 41 Abs. 2
-
-aufgehoben
-
-Abl. 2000, S. 1242, 2000, S. 1243
-
-17.05.2004 01.09.2004
-
-Art. 13 Abs. 2
-
-geändert
-
-Abl. 2004, S. 707, S. 1263
-
-17.05.2004 01.09.2004
-
-Art. 5 Abs. 3
-
-eingefügt
-
-Abl. 2004, S. 715, S. 1263
-
-17.05.2004 01.09.2004
-
-Art. 5 Abs. 4
-
-eingefügt
-
-Abl. 2004, S. 715, S. 1263
-
-17.05.2004 01.09.2004
-
-Art. 37
-
-aufgehoben
-
-Abl. 2004, S. 715, S. 1263
-
-17.05.2004 01.09.2004
-
-Titel 4bis
-
-eingefügt
-
-Abl. 2004, S. 715, S. 1263
-
-17.05.2004 01.09.2004
-
-Art. 55a
-
-eingefügt
-
-Abl. 2004, S. 715, S. 1263
-
-20.03.2006 01.07.2006
-
-Art. 4a
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 4b
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 7 Abs. 2
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 21 Abs. 3
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Titel 2
-
-geändert
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 34a
-
-aufgehoben
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 36a
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 36b
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 36c
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 39
-
-totalrevidiert
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 40
-
-totalrevidiert
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 41
-
-Titel geändert Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 41 Abs. 1
-
-geändert
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 42 Abs. 1
-
-geändert
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 43
-
-totalrevidiert
-
-Abl. 2006, S. 395, S. 848
-
-18
-
-172.200
-
-Kanton Schaffhausen
-Beschluss Inkrafttreten Element
-
-Änderung
-
-Fundstelle
-
-20.03.2006 01.07.2006
-
-Art. 46
-
-totalrevidiert
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 48 Abs. 3
-
-geändert
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 50 Abs. 2
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-20.03.2006 01.07.2006
-
-Art. 53
-
-totalrevidiert
-
-Abl. 2006, S. 395, S. 848
-
-03.07.2006 01.01.2007
-
-Art. 2 Abs. 1, b) geändert
-
-Abl. 2006, S. 929, S. 1547
-
-22.01.2007 01.07.2007
-
-Art. 2 Abs. 2
-
-geändert
-
-Abl. 2007, S. 123, S. 900
-
-22.01.2007 01.07.2007
-
-Art. 3a
-
-eingefügt
-
-Abl. 2007, S. 123, S. 900
-
-22.01.2007 01.07.2007
-
-Art. 7a
-
-eingefügt
-
-Abl. 2007, S. 123, S. 900
-
-22.01.2007 01.07.2007
-
-Art. 16 Abs. 1
-
-geändert
-
-Abl. 2007, S. 123, S. 900
-
-22.01.2007 01.07.2007
-
-Art. 16 Abs. 1bis
-
-eingefügt
-
-Abl. 2007, S. 123, S. 900
-
-22.01.2007 01.07.2007
-
-Art. 18 Abs. 3
-
-eingefügt
-
-Abl. 2007, S. 123, S. 900
-
-22.01.2007 01.07.2007
-
-Art. 36 Abs. 3
-
-geändert
-
-Abl. 2007, S. 123, S. 900
-
-09.11.2009 01.01.2011
-
-Art. 5 Abs. 2
-
-geändert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 29 Abs. 2
-
-geändert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 29 Abs. 3
-
-geändert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 34
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Titel 3
-
-eingefügt
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 35
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 36a
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 36b
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 36c
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 38
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 47 Abs. 2
-
-geändert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 48 Abs. 1
-
-geändert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 49
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 50 Abs. 1
-
-geändert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 51
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Titel 4bis
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 549
-
-09.11.2009 01.01.2011
-
-Art. 55a
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 549
-
-21.11.2011 01.01.2013
-
-Art. 2 Abs. 1, c)
-
-geändert
-
-Abl. 2011, S. 1591, 2012, S. 320
-
-21.11.2011 01.03.2012
-
-Art. 44 Abs. 3
-
-eingefügt
-
-Abl. 2011, S. 1591, 2012, S. 320
-
-19
-
-172.200
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
-Erlass
-
-20.09.1971 12.12.1971
-
-Erstfassung
-
-Abl. 1971, S. 2108
-
-Erlasstitel
-
-21.08.1995 01.01.1996
-
-geändert
-
-Abl. 1995, S. 1675
-
-Art. 2 Abs. 1, b) 03.07.2006 01.01.2007
-
-geändert
-
-Abl. 2006, S. 929, S. 1547
-
-Art. 2 Abs. 1, c)
-
-21.11.2011 01.01.2013
-
-geändert
-
-Abl. 2011, S. 1591, 2012, S. 320
-
-Art. 2 Abs. 2
-
-22.01.2007 01.07.2007
-
-geändert
-
-Abl. 2007, S. 123, S. 900
-
-Art. 3a
-
-22.01.2007 01.07.2007
-
-eingefügt
-
-Abl. 2007, S. 123, S. 900
-
-Art. 4a
-
-20.03.2006 01.07.2006
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-Art. 4b
-
-20.03.2006 01.07.2006
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-Art. 5 Abs. 2
-
-09.11.2009 01.01.2011
-
-geändert
-
-Abl. 2010, S. 546, S. 549
-
-Art. 5 Abs. 3
-
-17.05.2004 01.09.2004
-
-eingefügt
-
-Abl. 2004, S. 715, S. 1263
-
-Art. 5 Abs. 4
-
-17.05.2004 01.09.2004
-
-eingefügt
-
-Abl. 2004, S. 715, S. 1263
-
-Art. 7 Abs. 2
-
-20.03.2006 01.07.2006
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-Art. 7a
-
-22.01.2007 01.07.2007
-
-eingefügt
-
-Abl. 2007, S. 123, S. 900
-
-Art. 13 Abs. 2
-
-17.05.2004 01.09.2004
-
-geändert
-
-Abl. 2004, S. 707, S. 1263
-
-Art. 14
-
-21.08.1995 01.01.1996
-
-totalrevidiert
-
-Abl. 1995, S. 1675
-
-Art. 15
-
-21.08.1995 01.01.1996
-
-totalrevidiert
-
-Abl. 1995, S. 1675
-
-Art. 16
-
-18.02.1985 01.01.1987
-
-totalrevidiert
-
-Abl. 1986, S. 421
-
-Art. 16 Abs. 1
-
-22.01.2007 01.07.2007
-
-geändert
-
-Abl. 2007, S. 123, S. 900
-
-Art. 16 Abs. 1bis
-
-22.01.2007 01.07.2007
-
-eingefügt
-
-Abl. 2007, S. 123, S. 900
-
-Art. 17
-
-18.02.1985 01.01.1987
-
-aufgehoben
-
-Abl. 1986, S. 421
-
-Art. 18 Abs. 3
-
-22.01.2007 01.07.2007
-
-eingefügt
-
-Abl. 2007, S. 123, S. 900
-
-Art. 21 Abs. 3
-
-20.03.2006 01.07.2006
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-Art. 27 Abs. 3
-
-21.08.1995 01.01.1996
-
-geändert
-
-Abl. 1995, S. 1675
-
-Art. 28
-
-21.08.1995 01.01.1996
-
-totalrevidiert
-
-Abl. 1995, S. 1675
-
-Art. 29 Abs. 2
-
-09.11.2009 01.01.2011
-
-geändert
-
-Abl. 2010, S. 546, S. 549
-
-Art. 29 Abs. 3
-
-09.11.2009 01.01.2011
-
-geändert
-
-Abl. 2010, S. 546, S. 549
-
-Art. 31 Abs. 2
-
-21.08.1995 01.01.1996
-
-eingefügt
-
-Abl. 1995, S. 1675
-
-Titel 2
-
-20.03.2006 01.07.2006
-
-geändert
-
-Abl. 2006, S. 395, S. 848
-
-Art. 34
-
-09.11.2009 01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-Art. 34a
-
-20.03.2006 01.07.2006
-
-aufgehoben
-
-Abl. 2006, S. 395, S. 848
-
-Titel 3
-
-09.11.2009 01.01.2011
-
-eingefügt
-
-Abl. 2010, S. 546, S. 549
-
-Art. 35
-
-09.11.2009 01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-20
-
-172.200
-
-Kanton Schaffhausen
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
-Art. 36 Abs. 3
-
-22.01.2007 01.07.2007
-
-geändert
-
-Abl. 2007, S. 123, S. 900
-
-Art. 36a
-
-20.03.2006 01.07.2006
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-Art. 36a
-
-09.11.2009 01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-Art. 36b
-
-20.03.2006 01.07.2006
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-Art. 36b
-
-09.11.2009 01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-Art. 36c
-
-20.03.2006 01.07.2006
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-Art. 36c
-
-09.11.2009 01.01.2011
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 549
-
-Art. 37
-
-17.05.2004 01.09.2004
-
-aufgehoben
-
-Abl. 2004, S. 715, S. 1263
-
-Art. 38
-
-09.11.2009 01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-Art. 39
-
-20.03.2006 01.07.2006
-
-totalrevidiert
-
-Abl. 2006, S. 395, S. 848
-
-Art. 40
-
-20.03.2006 01.07.2006
-
-totalrevidiert
-
-Abl. 2006, S. 395, S. 848
-
-Art. 41
-
-20.03.2006 01.07.2006
-
-Titel geändert Abl. 2006, S. 395, S. 848
-
-Art. 41 Abs. 1
-
-20.03.2006 01.07.2006
-
-geändert
-
-Abl. 2006, S. 395, S. 848
-
-Art. 41 Abs. 2
-
-20.03.2000 01.01.2001
-
-aufgehoben
-
-Abl. 2000, S. 1242, 2000, S. 1243
-
-Art. 42 Abs. 1
-
-20.03.2006 01.07.2006
-
-geändert
-
-Abl. 2006, S. 395, S. 848
-
-Art. 43
-
-20.03.2006 01.07.2006
-
-totalrevidiert
-
-Abl. 2006, S. 395, S. 848
-
-Art. 44 Abs. 3
-
-21.11.2011 01.03.2012
-
-eingefügt
-
-Abl. 2011, S. 1591, 2012, S. 320
-
-Art. 46
-
-20.03.2006 01.07.2006
-
-totalrevidiert
-
-Abl. 2006, S. 395, S. 848
-
-Art. 47
-
-21.08.1995 01.01.1996
-
-totalrevidiert
-
-Abl. 1995, S. 1675
-
-Art. 47 Abs. 2
-
-09.11.2009 01.01.2011
-
-geändert
-
-Abl. 2010, S. 546, S. 549
-
-Art. 48 Abs. 1
-
-09.11.2009 01.01.2011
-
-geändert
-
-Abl. 2010, S. 546, S. 549
-
-Art. 48 Abs. 3
-
-20.03.2006 01.07.2006
-
-geändert
-
-Abl. 2006, S. 395, S. 848
-
-Art. 49
-
-09.11.2009 01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-Art. 50 Abs. 1
-
-09.11.2009 01.01.2011
-
-geändert
-
-Abl. 2010, S. 546, S. 549
-
-Art. 50 Abs. 2
-
-20.03.2006 01.07.2006
-
-eingefügt
-
-Abl. 2006, S. 395, S. 848
-
-Art. 51
-
-09.11.2009 01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 546, S. 549
-
-Art. 53
-
-20.03.2006 01.07.2006
-
-totalrevidiert
-
-Abl. 2006, S. 395, S. 848
-
-Titel 4bis
-
-17.05.2004 01.09.2004
-
-eingefügt
-
-Abl. 2004, S. 715, S. 1263
-
-Titel 4bis
-
-09.11.2009 01.01.2011
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 549
-
-Art. 55a
-
-17.05.2004 01.09.2004
-
-eingefügt
-
-Abl. 2004, S. 715, S. 1263
-
-Art. 55a
-
-09.11.2009 01.01.2011
-
-aufgehoben
-
-Abl. 2010, S. 546, S. 549
-
-21
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.09.1971 | 12.12.1971 | Erlass | Erstfassung | Abl. 1971, S. 2108 |
+| 18.02.1985 | 01.01.1987 | Art. 16 | totalrevidiert | Abl. 1986, S. 421 |
+| 18.02.1985 | 01.01.1987 | Art. 17 | aufgehoben | Abl. 1986, S. 421 |
+| 21.08.1995 | 01.01.1996 | Erlasstitel | geändert | Abl. 1995, S. 1675 |
+| 21.08.1995 | 01.01.1996 | Art. 14 | totalrevidiert | Abl. 1995, S. 1675 |
+| 21.08.1995 | 01.01.1996 | Art. 15 | totalrevidiert | Abl. 1995, S. 1675 |
+| 21.08.1995 | 01.01.1996 | Art. 27 Abs. 3 | geändert | Abl. 1995, S. 1675 |
+| 21.08.1995 | 01.01.1996 | Art. 28 | totalrevidiert | Abl. 1995, S. 1675 |
+| 21.08.1995 | 01.01.1996 | Art. 31 Abs. 2 | eingefügt | Abl. 1995, S. 1675 |
+| 21.08.1995 | 01.01.1996 | Art. 47 | totalrevidiert | Abl. 1995, S. 1675 |
+| 20.03.2000 | 01.01.2001 | Art. 41 Abs. 2 | aufgehoben | Abl. 2000, S. 1242, 2000, S. 1243 |
+| 17.05.2004 | 01.09.2004 | Art. 13 Abs. 2 | geändert | Abl. 2004, S. 707, S. 1263 |
+| 17.05.2004 | 01.09.2004 | Art. 5 Abs. 3 | eingefügt | Abl. 2004, S. 715, S. 1263 |
+| 17.05.2004 | 01.09.2004 | Art. 5 Abs. 4 | eingefügt | Abl. 2004, S. 715, S. 1263 |
+| 17.05.2004 | 01.09.2004 | Art. 37 | aufgehoben | Abl. 2004, S. 715, S. 1263 |
+| 17.05.2004 | 01.09.2004 | Titel 4<sup>bis</sup> | eingefügt | Abl. 2004, S. 715, S. 1263 |
+| 17.05.2004 | 01.09.2004 | Art. 55a | eingefügt | Abl. 2004, S. 715, S. 1263 |
+| 20.03.2006 | 01.07.2006 | Art. 4a | eingefügt | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 4b | eingefügt | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 7 Abs. 2 | eingefügt | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 21 Abs. 3 | eingefügt | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Titel 2 | geändert | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 34a | aufgehoben | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 36a | eingefügt | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 36b | eingefügt | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 36c | eingefügt | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 39 | totalrevidiert | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 40 | totalrevidiert | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 41 | Titel geändert | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 41 Abs. 1 | geändert | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 42 Abs. 1 | geändert | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 43 | totalrevidiert | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 46 | totalrevidiert | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 48 Abs. 3 | geändert | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 50 Abs. 2 | eingefügt | Abl. 2006, S. 395, S. 848 |
+| 20.03.2006 | 01.07.2006 | Art. 53 | totalrevidiert | Abl. 2006, S. 395, S. 848 |
+| 03.07.2006 | 01.01.2007 | Art. 2 Abs. 1, b) | geändert | Abl. 2006, S. 929, S. 1547 |
+| 22.01.2007 | 01.07.2007 | Art. 2 Abs. 2 | geändert | Abl. 2007, S. 123, S. 900 |
+| 22.01.2007 | 01.07.2007 | Art. 3a | eingefügt | Abl. 2007, S. 123, S. 900 |
+| 22.01.2007 | 01.07.2007 | Art. 7a | eingefügt | Abl. 2007, S. 123, S. 900 |
+| 22.01.2007 | 01.07.2007 | Art. 16 Abs. 1 | geändert | Abl. 2007, S. 123, S. 900 |
+| 22.01.2007 | 01.07.2007 | Art. 16 Abs. 1<sup>bis</sup> | eingefügt | Abl. 2007, S. 123, S. 900 |
+| 22.01.2007 | 01.07.2007 | Art. 18 Abs. 3 | eingefügt | Abl. 2007, S. 123, S. 900 |
+| 22.01.2007 | 01.07.2007 | Art. 36 Abs. 3 | geändert | Abl. 2007, S. 123, S. 900 |
+| 09.11.2009 | 01.01.2011 | Art. 5 Abs. 2 | geändert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 29 Abs. 2 | geändert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 29 Abs. 3 | geändert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 34 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Titel 3 | eingefügt | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 35 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 36a | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 36b | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 36c | aufgehoben | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 38 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 47 Abs. 2 | geändert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 48 Abs. 1 | geändert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 49 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 50 Abs. 1 | geändert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 51 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Titel 4<sup>bis</sup> | aufgehoben | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 55a | aufgehoben | Abl. 2010, S. 546, S. 549 |
+| 21.11.2011 | 01.01.2013 | Art. 2 Abs. 1, c) | geändert | Abl. 2011, S. 1591, 2012, S. 320 |
+| 21.11.2011 | 01.03.2012 | Art. 44 Abs. 3 | eingefügt | Abl. 2011, S. 1591, 2012, S. 320 |
+| 17.02.2025 | 01.11.2025 | Art. 8 Abs. 3 | geändert | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 8 Abs. 3, a) | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 8 Abs. 3, b) | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 8 Abs. 4 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 24 Abs. 4 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 24 Abs. 5 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 24a | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 59 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.09.1971 | 12.12.1971 | Erstfassung | Abl. 1971, S. 2108 |
+| Erlasstitel | 21.08.1995 | 01.01.1996 | geändert | Abl. 1995, S. 1675 |
+| Art. 2 Abs. 1, b) | 03.07.2006 | 01.01.2007 | geändert | Abl. 2006, S. 929, S. 1547 |
+| Art. 2 Abs. 1, c) | 21.11.2011 | 01.01.2013 | geändert | Abl. 2011, S. 1591, 2012, S. 320 |
+| Art. 2 Abs. 2 | 22.01.2007 | 01.07.2007 | geändert | Abl. 2007, S. 123, S. 900 |
+| Art. 3a | 22.01.2007 | 01.07.2007 | eingefügt | Abl. 2007, S. 123, S. 900 |
+| Art. 4a | 20.03.2006 | 01.07.2006 | eingefügt | Abl. 2006, S. 395, S. 848 |
+| Art. 4b | 20.03.2006 | 01.07.2006 | eingefügt | Abl. 2006, S. 395, S. 848 |
+| Art. 5 Abs. 2 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 5 Abs. 3 | 17.05.2004 | 01.09.2004 | eingefügt | Abl. 2004, S. 715, S. 1263 |
+| Art. 5 Abs. 4 | 17.05.2004 | 01.09.2004 | eingefügt | Abl. 2004, S. 715, S. 1263 |
+| Art. 7 Abs. 2 | 20.03.2006 | 01.07.2006 | eingefügt | Abl. 2006, S. 395, S. 848 |
+| Art. 7a | 22.01.2007 | 01.07.2007 | eingefügt | Abl. 2007, S. 123, S. 900 |
+| Art. 8 Abs. 3 | 17.02.2025 | 01.11.2025 | geändert | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| Art. 8 Abs. 3, a) | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| Art. 8 Abs. 3, b) | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| Art. 8 Abs. 4 | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| Art. 13 Abs. 2 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
+| Art. 14 | 21.08.1995 | 01.01.1996 | totalrevidiert | Abl. 1995, S. 1675 |
+| Art. 15 | 21.08.1995 | 01.01.1996 | totalrevidiert | Abl. 1995, S. 1675 |
+| Art. 16 | 18.02.1985 | 01.01.1987 | totalrevidiert | Abl. 1986, S. 421 |
+| Art. 16 Abs. 1 | 22.01.2007 | 01.07.2007 | geändert | Abl. 2007, S. 123, S. 900 |
+| Art. 16 Abs. 1<sup>bis</sup> | 22.01.2007 | 01.07.2007 | eingefügt | Abl. 2007, S. 123, S. 900 |
+| Art. 17 | 18.02.1985 | 01.01.1987 | aufgehoben | Abl. 1986, S. 421 |
+| Art. 18 Abs. 3 | 22.01.2007 | 01.07.2007 | eingefügt | Abl. 2007, S. 123, S. 900 |
+| Art. 21 Abs. 3 | 20.03.2006 | 01.07.2006 | eingefügt | Abl. 2006, S. 395, S. 848 |
+| Art. 24 Abs. 4 | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| Art. 24 Abs. 5 | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| Art. 24a | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| Art. 27 Abs. 3 | 21.08.1995 | 01.01.1996 | geändert | Abl. 1995, S. 1675 |
+| Art. 28 | 21.08.1995 | 01.01.1996 | totalrevidiert | Abl. 1995, S. 1675 |
+| Art. 29 Abs. 2 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 29 Abs. 3 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 31 Abs. 2 | 21.08.1995 | 01.01.1996 | eingefügt | Abl. 1995, S. 1675 |
+| Titel 2 | 20.03.2006 | 01.07.2006 | geändert | Abl. 2006, S. 395, S. 848 |
+| Art. 34 | 09.11.2009 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| Art. 34a | 20.03.2006 | 01.07.2006 | aufgehoben | Abl. 2006, S. 395, S. 848 |
+| Titel 3 | 09.11.2009 | 01.01.2011 | eingefügt | Abl. 2010, S. 546, S. 549 |
+| Art. 35 | 09.11.2009 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| Art. 36 Abs. 3 | 22.01.2007 | 01.07.2007 | geändert | Abl. 2007, S. 123, S. 900 |
+| Art. 36a | 20.03.2006 | 01.07.2006 | eingefügt | Abl. 2006, S. 395, S. 848 |
+| Art. 36a | 09.11.2009 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| Art. 36b | 20.03.2006 | 01.07.2006 | eingefügt | Abl. 2006, S. 395, S. 848 |
+| Art. 36b | 09.11.2009 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| Art. 36c | 20.03.2006 | 01.07.2006 | eingefügt | Abl. 2006, S. 395, S. 848 |
+| Art. 36c | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 549 |
+| Art. 37 | 17.05.2004 | 01.09.2004 | aufgehoben | Abl. 2004, S. 715, S. 1263 |
+| Art. 38 | 09.11.2009 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| Art. 39 | 20.03.2006 | 01.07.2006 | totalrevidiert | Abl. 2006, S. 395, S. 848 |
+| Art. 40 | 20.03.2006 | 01.07.2006 | totalrevidiert | Abl. 2006, S. 395, S. 848 |
+| Art. 41 | 20.03.2006 | 01.07.2006 | Titel geändert | Abl. 2006, S. 395, S. 848 |
+| Art. 41 Abs. 1 | 20.03.2006 | 01.07.2006 | geändert | Abl. 2006, S. 395, S. 848 |
+| Art. 41 Abs. 2 | 20.03.2000 | 01.01.2001 | aufgehoben | Abl. 2000, S. 1242, 2000, S. 1243 |
+| Art. 42 Abs. 1 | 20.03.2006 | 01.07.2006 | geändert | Abl. 2006, S. 395, S. 848 |
+| Art. 43 | 20.03.2006 | 01.07.2006 | totalrevidiert | Abl. 2006, S. 395, S. 848 |
+| Art. 44 Abs. 3 | 21.11.2011 | 01.03.2012 | eingefügt | Abl. 2011, S. 1591, 2012, S. 320 |
+| Art. 46 | 20.03.2006 | 01.07.2006 | totalrevidiert | Abl. 2006, S. 395, S. 848 |
+| Art. 47 | 21.08.1995 | 01.01.1996 | totalrevidiert | Abl. 1995, S. 1675 |
+| Art. 47 Abs. 2 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 48 Abs. 1 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 48 Abs. 3 | 20.03.2006 | 01.07.2006 | geändert | Abl. 2006, S. 395, S. 848 |
+| Art. 49 | 09.11.2009 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| Art. 50 Abs. 1 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 50 Abs. 2 | 20.03.2006 | 01.07.2006 | eingefügt | Abl. 2006, S. 395, S. 848 |
+| Art. 51 | 09.11.2009 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 546, S. 549 |
+| Art. 53 | 20.03.2006 | 01.07.2006 | totalrevidiert | Abl. 2006, S. 395, S. 848 |
+| Titel 4<sup>bis</sup> | 17.05.2004 | 01.09.2004 | eingefügt | Abl. 2004, S. 715, S. 1263 |
+| Titel 4<sup>bis</sup> | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 549 |
+| Art. 55a | 17.05.2004 | 01.09.2004 | eingefügt | Abl. 2004, S. 715, S. 1263 |
+| Art. 55a | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 549 |
+| Art. 59 | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+
+[^1]: SHR 101.000.
+[^2]: SR 272.
+[^3]: SHR 173.200.
+[^4]: SR 272.
+[^5]: SHR 173.200.
+[^6]: SHR 911.100.
+[^7]: SHR 641.100.
+[^8]: SR 642.11.
+[^9]: SR 272.
+[^10]: SR 272.
+[^11]: SHR 173.200.
+[^12]: Gegenstandslos.
+[^13]: Volksabstimmung vom 12. Dezember 1971, Amtsblatt 1971, S. 2108.
+[^14]: Genehmigung von Art. 37 von der Bundesversammlung mit BB vom 11. Dezember 1973 abgelehnt.
+[^15]: Art. 38–50 vom Bundesrat am 14. April 1972 genehmigt.
