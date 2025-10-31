@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20250801-fr-xml.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance-chômage obligatoire et l’indemnité en cas d�
 
 (Ordonnance sur l’assurance-chômage, OACI)
 
-du 31 août 1983 (État le 1<sup>er</sup> août 2025)
+du 31 août 1983 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -781,7 +781,7 @@ Lorsque le salaire du dernier mois de cotisation s’écarte d’au moins 10 % d
 
 ###### Art. 57b[^174] Durée maximum de l’indemnisation (art. 35, al. 2, LACI)
 
-La durée maximum de l’indemnisation en cas de réduction de l’horaire de travail est prolongée de six périodes de décompte.
+La durée maximum de l’indemnisation en cas de réduction de l’horaire de travail est prolongée de douze périodes de décompte.
 
 ###### Art. 58[^175] Délai de préavis (art. 36, al 1, LACI)
 
@@ -1957,7 +1957,7 @@ Annexe
 [^171]: Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
 [^172]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 [^173]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^174]: Introduit par le ch. I de l’O du 11 fév. 2009 (RO 2009 1027). Nouvelle teneur selon le ch. I de l’O du 14 mai 2025, en vigueur du 1er août 2025 au 31 juil. 2026 (RO 2025 337).
+[^174]: Introduit par le ch. I de l’O du 11 fév. 2009 (RO 2009 1027). Nouvelle teneur selon le ch. I de l’O du 8 oct. 2025, en vigueur du 1er nov. 2025 au 31 juil. 2026 (RO 2025 617).
 [^175]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 [^176]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
 [^177]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
