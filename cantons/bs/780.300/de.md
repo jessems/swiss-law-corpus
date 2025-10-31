@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.300"
 title: "Verordnung über den Mobilitätsfonds"
 lang: "de"
-version: "2023-07-06"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.300/versions/6049/show_as_json"
+version: "2025-11-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.300/versions/6665/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5059"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Mobilitätsfonds
 
 (Mobilitätsfondsverordnung)
 
-Vom 27. Juni 2023 (Stand 6. Juli 2023)
+Vom 27. Juni 2023 (Stand 1. November 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -28,6 +28,8 @@ beschliesst:
 ###### § 1 Zweck des Mobilitätsfonds
 
 <sup>1</sup> Mit Mitteln aus dem Mobilitätsfonds können im Perimeter der trinationalen Agglomeration Basel[^2] Projekte und Projektideen zugunsten einer umweltfreundlichen Mobilität mitfinanziert werden.
+
+<sup>1<sup>bis</sup></sup> Fondsmittel können subsidiär für die Mitfinanzierung von Anwohnendenparkplätzen in Quartierparkings verwendet werden. \*
 
 <sup>2</sup> Es können Beiträge an Planungs-, Investitions- und Betriebskosten geleistet werden.
 
@@ -58,6 +60,14 @@ beschliesst:
 <sup>1</sup> Die Beitragshöhe richtet sich nach dem erwarteten Nutzen für das Gesamtverkehrssystem im Kanton.
 
 <sup>2</sup> Bei Projekten zur Verkehrsvermeidung können bis zu 60 %, bei Projekten zur Verkehrsverlagerung auf umweltfreundliche Verkehrsmittel und Fortbewegungsarten bis zu 40 % und bei Projekten zur Verkehrsverbesserung bis zu 20 % der Gesamtkosten mitfinanziert werden.
+
+###### § 6a \* Höhe der Beiträge an Anwohnendenparkplätze in Quartierparkings
+
+<sup>1</sup> Die Beitragshöhe richtet sich nach den zu erwartenden Kosten und Erlösen und soll einen wirtschaftlichen Betrieb ermöglichen.
+
+<sup>2</sup> Anwohnendenparkplätze in Quartierparkings können bis maximal 40 % der Erstellungskosten mitfinanziert werden.
+
+<sup>3</sup> Aus den gesamten Einnahmen des Mobilitätsfonds dürfen maximal 25 % für die Mitfinanzierung von Anwohnendenparkplätzen in Quartierparkings verwendet werden.
 
 # 3. Projekte Basel-Stadt
 
@@ -229,12 +239,16 @@ KB 01.07.2023
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 27.06.2023 | 06.07.2023 | Erlass | Erstfassung | KB 01.07.2023 |
+| 14.10.2025 | 01.11.2025 | § 1 Abs. 1<sup>bis</sup> | eingefügt | KB 18.10.2025 |
+| 14.10.2025 | 01.11.2025 | § 6a | eingefügt | KB 18.10.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.06.2023 | 06.07.2023 | Erstfassung | KB 01.07.2023 |
+| § 1 Abs. 1<sup>bis</sup> | 14.10.2025 | 01.11.2025 | eingefügt | KB 18.10.2025 |
+| § 6a | 14.10.2025 | 01.11.2025 | eingefügt | KB 18.10.2025 |
 
 [^1]: SG 780.100
 [^2]: § 2 Abs. 1: Gemäss Definition der Trägerschaft des Agglomerationsprogramms Basel
