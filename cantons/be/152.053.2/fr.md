@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.2"
 title: "Direktionsverordnung über die Berechtigungen der Direktion für Inneres und Justiz für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/253881/fr"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256131/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33622"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur les droits d'accès aux fichiers centralisés de données personnelles
 délivrés par la Direction de l'intérieur et de la justice (FDP OD DIJ)
-du 24.09.2021 (état au 01.09.2024)
+du 24.09.2021 (état au 01.11.2025)
 
 La Direction de l'intérieur et de la justice du canton de Berne,
 vu l'article 8 de la loi du 10 mars 2020 sur les fichiers centralisés de données
@@ -96,6 +96,7 @@ Décision
 31.03.2022
 04.12.2023
 31.07.2024
+08.09.2025
 
 Entrée en vigueur
 01.11.2021
@@ -104,6 +105,7 @@ Entrée en vigueur
 01.05.2022
 01.01.2024
 01.09.2024
+01.11.2025
 
 Elément
 
@@ -117,8 +119,10 @@ Annexe 2
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 
 première version
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -131,6 +135,7 @@ Contenu modifié
 22-032
 23-110
 24-037
+25-080
 
 152.053.2
 
@@ -146,6 +151,7 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 Annexe 2
 
 24.09.2021
@@ -153,6 +159,7 @@ Annexe 2
 31.03.2022
 04.12.2023
 31.07.2024
+08.09.2025
 20.12.2021
 
 Entrée en vigueur
@@ -161,6 +168,7 @@ Entrée en vigueur
 01.05.2022
 01.01.2024
 01.09.2024
+01.11.2025
 01.02.2022
 
 Modification
@@ -173,12 +181,14 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
 21-083
 22-001
 22-032
 23-110
 24-037
+25-080
 22-001
 
 Profils et fonctionnalités GERES
@@ -195,9 +205,10 @@ ayant un besoin particulier d’encouragement et de protection au sens de la LPE
 
 2
 
+3
+
 RSB 152.051
 RSB 152.04
-3
 RSB 213.319
 X
 X
@@ -265,7 +276,7 @@ Profil de base
 Annexe 1 à l’article 2, alinéa 2, lettre a
 152.053.2-A1
 
-(état au 01.09.2024)
+(état au 01.11.2025)
 
 Réglementation de la DIJ des droits d’accès à la plateforme GERES
 
@@ -494,6 +505,8 @@ ligne).
 - Développement, maintenance, exploitation et assistance technique:
 - o Plateforme de processus: Zinitrionic
 - o Service clientèle en ligne: Nexplore
+
+X
 
 X
 
@@ -1064,6 +1077,7 @@ Date de la version
 01.05.2022
 01.01.2024
 01.09.2024
+01.11.2025
 
 Date de l’avis
 14.09.2021
@@ -1071,6 +1085,7 @@ Date de l’avis
 31.03.2022
 20,11.2023
 05.07.2024
+30.09.2025
 
 X
 
