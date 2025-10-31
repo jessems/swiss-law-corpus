@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/470"
 title: "Ordinanza del 29 giugno 2011 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata per provvedimenti nel traffico aereo (OMinTA)"
 short: "OMinTA"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/470/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2011-470-20160101-it-xml-10.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/470/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2011-470-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente l’utilizzazione dell’imposta sugli oli minerali a 
 
 (OMinTA)
 
-del 29 giugno 2011 (Stato 1° gennaio 2016)
+del 29 giugno 2011 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -66,9 +66,9 @@ L’Ufficio federale dell’aviazione civile (UFAC) può derogare temporaneament
 
 ###### Art. 5 Programma pluriennale
 
-<sup>1</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni definisce il programma pluriennale d’intesa con il Dipartimento federale delle finanze e previa consultazione delle cerchie interessate. Il programma pluriennale contiene una pianificazione finanziaria a medio termine e definisce le priorità di cui all’articolo 37*a* capoverso 3 LUMin.
+<sup>1</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni definisce il programma pluriennale previa consultazione delle cerchie interessate. Il programma pluriennale contiene una pianificazione finanziaria a medio termine e definisce le priorità di cui all’articolo 37a capoverso 3 LUMin.[^7]
 
-<sup>2</sup> Il programma pluriennale definisce aliquote massime comprese fra il 40 e l’80 per cento per il calcolo dei contributi ai provvedimenti di cui agli articoli 37*d*, 37*e* e 37*f* lettere b–e LUMin, sempreché ai contributi di cui all’articolo 37*f* lettera e LUMin non sia applicabile il tasso massimo previsto nell’articolo 4 capoverso 1 OAFA[^7].[^8]
+<sup>2</sup> Il programma pluriennale definisce aliquote massime comprese fra il 40 e l’80 per cento per il calcolo dei contributi ai provvedimenti di cui agli articoli 37*d*, 37*e* e 37*f* lettere b–e LUMin, sempreché ai contributi di cui all’articolo 37*f* lettera e LUMin non sia applicabile il tasso massimo previsto nell’articolo 4 capoverso 1 OAFA[^8].[^9]
 
 <sup>3</sup> La durata del programma pluriennale è di quattro anni.
 
@@ -99,7 +99,7 @@ L’importo dei singoli contributi è calcolato in base:
 
 # Sezione 3: Procedura
 
-###### Art. 8[^9] Richiesta di contributo
+###### Art. 8[^10] Richiesta di contributo
 
 <sup>1</sup> La richiesta di contributo deve essere presentata all’UFAC mediante un modulo apposito. Il modulo è messo a disposizione dall’UFAC.
 
@@ -137,7 +137,7 @@ La richiesta di contributo deve contenere i seguenti dati:
 
 <sup>1</sup> L’UFAC si pronuncia sulla richiesta di contributo mediante decisione.
 
-<sup>2</sup> Se il contributo richiesto supera i cinque milioni di franchi, l’UFAC decide d’intesa con l’Amministrazione federale delle finanze.[^10]
+<sup>2</sup> ...[^11]
 
 <sup>3</sup>
 
@@ -146,10 +146,10 @@ La decisione indica:
 - a. il provvedimento;
 - b. i costi computabili;
 - c. l’importo assegnato o, in caso di versamenti parziali su più anni civili, gli importi parziali e l’importo globale;
-- d.[^11] le condizioni e gli oneri applicabili al versamento del contributo, in particolare i termini per l’inizio dell’attuazione e la conclusione del provvedimento;
+- d.[^12] le condizioni e gli oneri applicabili al versamento del contributo, in particolare i termini per l’inizio dell’attuazione e la conclusione del provvedimento;
 - e. la data in cui il contributo dev’essere versato.
 
-<sup>4</sup> Se l’attuazione del provvedimento non inizia entro il termine definito nella decisione di assegnazione e se la conclusione non può più avvenire entro il termine stabilito, l’UFAC revoca l’assegnazione del contributo.[^12]
+<sup>4</sup> Se l’attuazione del provvedimento non inizia entro il termine definito nella decisione di assegnazione e se la conclusione non può più avvenire entro il termine stabilito, l’UFAC revoca l’assegnazione del contributo.[^13]
 
 ###### Art. 11 Versamento
 
@@ -161,9 +161,9 @@ La decisione indica:
 
 ###### Art. 12 Modifica del diritto vigente
 
-…[^13]
+…[^14]
 
-###### Art. 13[^14] Disposizioni transitorie
+###### Art. 13[^15] Disposizioni transitorie
 
 <sup>1</sup> Il 1° gennaio 2012 inizia il primo periodo in cui la chiave di ripartizione deve essere rispettata (art. 3).
 
@@ -174,16 +174,17 @@ La decisione indica:
 La presente ordinanza entra in vigore il 1° agosto 2011.
 
 [^1]: RS 725.116.2
-[^2]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^2]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
 [^3]: RS 748.03
 [^4]: RS 748.132.1
 [^5]: RS 616.1
-[^6]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
-[^7]: RS 748.03
-[^8]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
-[^9]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
-[^10]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
-[^11]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
-[^12]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
-[^13]: La mod. può essere consultata alla RU 2011 3473.
-[^14]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^6]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^7]: Nuovo testo giusta la cifra I n. 5 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, in vigore dal 1° nov. 2025 (RU 2025 550).
+[^8]: RS 748.03
+[^9]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^10]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^11]: Abrogato dalla cifra I n. 5 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, con effetto dal 1° nov. 2025 (RU 2025 550).
+[^12]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^13]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^14]: La mod. può essere consultata alla RU 2011 3473.
+[^15]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
