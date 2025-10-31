@@ -3,257 +3,123 @@ jurisdiction: "SH"
 number: "451.102"
 title: "Vollziehungsverordnung zum Natur- und Heimatschutzgesetz (NHG)"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/246735/de"
+version: "2025-11-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/451.102/versions/2003/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14866"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 451.102
 
-Vollziehungsverordnung zum Natur- und
-Heimatschutzgesetz (NHG)
-Vom 11. Dezember 2018 (Stand 1. Januar 2021)
+Vollziehungsverordnung zum Natur- und Heimatschutzgesetz (NHG)
+
+Vom 11.12.2018 (Stand 01.11.2025)
+
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 13 des Gesetzes über den Natur- und Heimatschutz im
-Kanton Schaffhausen vom 12. Februar 1968 (NHG),
+
+gestützt auf Art. 13 des Gesetzes über den Natur- und Heimatschutz im Kanton Schaffhausen vom 12. Februar 1968 (NHG),
+
 beschliesst:
 
-1 Aufgaben der Gemeinden
-§ 1
+# 1 Aufgaben der Gemeinden
 
-Art. 6 Abs. 2 NHG
+###### § 1 Art. 6 Abs. 2 NHG
 
-Art. 7b Abs. 1 und Art. 8b Abs. 1 und 2 gelten auch für Objekte gemäss
-Art. 6 Abs. 2.
-1
+<sup>1</sup> Art. 7b Abs. 1 und Art. 8b Abs. 1 und 2 gelten auch für Objekte gemäss Art. 6 Abs. 2.
 
-§ 2
+###### § 2 Art. 6 Abs. 4 NHG
 
-Art. 6 Abs. 4 NHG
+<sup>1</sup> Die zuständige Behörde bestimmt sich nach Art. 57 Baugesetz und der Einstufung des Objekts (national und regional: Baudepartement, lokal: Gemeinderat).
 
-Die zuständige Behörde bestimmt sich nach Art. 57 Baugesetz und der
-Einstufung des Objekts (national und regional: Baudepartement, lokal:
-Gemeinderat).
-1
+###### § 3 Art. 6 Abs. 5 NHG
 
-§ 3
+<sup>1</sup> Das Absehen von einer Schutzmassnahme ist nur aufgrund einer schriftlich dokumentierten Interessenabwägung möglich.
 
-Art. 6 Abs. 5 NHG
+# 2 Wirkung
 
-Das Absehen von einer Schutzmassnahme ist nur aufgrund einer schriftlich
-dokumentierten Interessenabwägung möglich.
-1
+###### § 4 Art. 7b Abs. 1 NHG
 
-2 Wirkung
-§ 4
+<sup>1</sup> Bei Zuständigkeit des Baudepartements gemäss Art. 57 Baugesetz holt es die notwendigen Stellungnahmen bei den kantonalen Fachstellen ein. Dies gilt, ausser bei Bewilligungen nach Art. 57 Abs. 1 lit. f Baugesetz, auch bei Schutzzonen von lokaler Bedeutung. \*
 
-Art. 7b Abs. 1 NHG
+<sup>2</sup> Art. 7b Abs. 1 gilt auch für Objekte gemäss Art. 6 Abs. 2.
 
-Bei Zuständigkeit des Baudepartements gemäss Art. 57 Baugesetz holt es
-die notwendigen Stellungnahmen bei den kantonalen Fachstellen ein (auch
-bei Schutzzonen von lokaler Bedeutung).
-1
+###### § 5 Art. 7b Abs. 2 NHG
 
-1
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> In Schutzzonen von nationaler oder regionaler Bedeutung kann bei nicht geschützten (Teil-) Objekten für alle Massnahmen, die nach aussen nicht in Erscheinung treten oder nicht baubewilligungspflichtig sind, auf eine Fachstellungnahme verzichtet werden.
 
-451.102
-2
+###### § 6 Art. 7b Abs. 4 NHG
 
-Kanton Schaffhausen
+<sup>1</sup> Der Gemeinderat stellt die Entscheide gemäss Abs. 1 dem Baudepartement zu.
 
-Art. 7b Abs. 1 gilt auch für Objekte gemäss Art. 6 Abs. 2.
+<sup>2</sup> Die Rechtskraft tritt bei unbenützter Rechtsmittelfrist durch das Baudepartement nach 30 Tagen ein.
 
-§ 5
+###### § 7 Art. 8b Abs. 1 NHG
 
-Art. 7b Abs. 2 NHG
+<sup>1</sup> Das Baudepartement holt die notwendigen Stellungnahmen bei den kantonalen Fachstellen ein.
 
-In Schutzzonen von nationaler oder regionaler Bedeutung kann bei nicht
-geschützten (Teil-) Objekten für alle Massnahmen, die nach aussen nicht in
-Erscheinung treten oder nicht baubewilligungspflichtig sind, auf eine Fachstellungnahme verzichtet werden.
-1
+<sup>2</sup> Art. 8b Abs. 1 gilt auch für Objekte gemäss Art. 6 Abs. 2.
 
-§ 6
+###### § 8 Art. 8b Abs. 2 NHG
 
-Art. 7b Abs. 4 NHG
+<sup>1</sup> Bei Zuständigkeit des Baudepartements gemäss Art. 57 Baugesetz holt es die notwendigen Stellungnahmen bei den kantonalen Fachstellen ein.
 
-Der Gemeinderat stellt die Entscheide gemäss Abs. 1 dem Baudepartement zu.
-1
+<sup>2</sup> Art. 8b Abs. 2 gilt auch für Objekte gemäss Art. 6 Abs. 2.
 
-Die Rechtskraft tritt bei unbenützter Rechtsmittelfrist durch das Baudepartement nach 30 Tagen ein.
-2
+###### § 9 Art. 8b Abs. 4 NHG
 
-§ 7
+<sup>1</sup> Die Rechtskraft tritt bei unbenützter Rechtsmittelfrist durch das Baudepartement nach 30 Tagen ein.
 
-Art. 8b Abs. 1 NHG
+# 3 Übertragung von Aufgaben und Entschädigungspflicht
 
-Das Baudepartement holt die notwendigen Stellungnahmen bei den kantonalen Fachstellen ein.
-1
+###### § 10 Art. 10a Abs. 1 NHG
 
-2
+<sup>1</sup> Für die generelle Übertragung kommunaler Aufgaben an die kantonale Fachstelle ist eine Leistungsvereinbarung abzuschliessen.
 
-Art. 8b Abs. 1 gilt auch für Objekte gemäss Art. 6 Abs. 2.
+###### § 11 Art. 10a Abs. 2 NHG
 
-§ 8
+<sup>1</sup> Telefonische Auskünfte sind nicht entschädigungspflichtig.
 
-Art. 8b Abs. 2 NHG
+<sup>2</sup> Die kantonale Fachstelle kann aufgrund einer jährlichen Vereinbarung gegen eine pauschale Entschädigung beigezogen werden.
 
-Bei Zuständigkeit des Baudepartements gemäss Art. 57 Baugesetz holt es
-die notwendigen Stellungnahmen bei den kantonalen Fachstellen ein.
-1
+<sup>3</sup> Der Kanton verrechnet maximal 30 Prozent der Nettoaufwendungen der kantonalen Fachstelle.
 
-2
+# 4 Massnahmen des Heimatschutzes
 
-Art. 8b Abs. 2 gilt auch für Objekte gemäss Art. 6 Abs. 2.
+###### § 12 Art. 11a Abs. 3 NHG
 
-§ 9
+<sup>1</sup> Auf das Erfordernis einer Schutzvereinbarung beziehungsweise einer Unterschutzstellung kann verzichtet werden bei:
 
-Art. 8b Abs. 4 NHG
+- 1. Beiträgen unter Fr. 2'000.00
+- 2. Aufwertung von Strassen, Wegen und Plätzen
 
-Die Rechtskraft tritt bei unbenützter Rechtsmittelfrist durch das Baudepartement nach 30 Tagen ein.
-1
+###### § 13 \* Art. 6a und Art. 12 NHG
 
-3 Übertragung von Aufgaben und Entschädigungspflicht
-§ 10
+<sup>1</sup> Über Fondsmittel aus dem Natur- und Heimatschutzfonds bis maximal Fr. 30'000.00 verfügt das Baudepartement.
 
-Art. 10a Abs. 1 NHG
+<sup>2</sup> Das Baudepartement wird ermächtigt, Schutzobjekte von kantonaler Bedeutung, die bereits in einem vom Regierungsrat genehmigten Verzeichnis nach Art. 6 Abs. 2 aufgeführt sind, gleichzeitig mit dem Beschluss über die Beitragszahlung nach Abs. 1 in das kantonale Inventar nach Art. 6a NHG aufzunehmen.
 
-Für die generelle Übertragung kommunaler Aufgaben an die kantonale
-Fachstelle ist eine Leistungsvereinbarung abzuschliessen.
-1
+###### § 14
 
-2
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
-Kanton Schaffhausen
-§ 11
-1
-
-451.102
-
-Art. 10a Abs. 2 NHG
-
-Telefonische Auskünfte sind nicht entschädigungspflichtig.
-
-Die kantonale Fachstelle kann aufgrund einer jährlichen Vereinbarung gegen eine pauschale Entschädigung beigezogen werden.
-2
-
-Der Kanton verrechnet maximal 30 Prozent der Nettoaufwendungen der
-kantonalen Fachstelle.
-3
-
-4 Massnahmen des Heimatschutzes
-§ 12
-
-Art. 11a Abs. 3 NHG
-
-Auf das Erfordernis einer Schutzvereinbarung beziehungsweise einer Unterschutzstellung kann verzichtet werden bei:
-1
-
-1.
-2.
-§ 13 *
-
-Beiträgen unter Fr. 2'000.00
-Aufwertung von Strassen, Wegen und Plätzen
-Art. 6a und Art. 12 NHG
-
-Über Fondsmittel aus dem Natur- und Heimatschutzfonds bis maximal
-Fr. 30'000.00 verfügt das Baudepartement.
-1
-
-Das Baudepartement wird ermächtigt, Schutzobjekte von kantonaler Bedeutung, die bereits in einem vom Regierungsrat genehmigten Verzeichnis
-nach Art. 6 Abs. 2 aufgeführt sind, gleichzeitig mit dem Beschluss über die
-Beitragszahlung nach Abs. 1 in das kantonale Inventar nach Art. 6a NHG
-aufzunehmen.
-2
-
-§ 14
-1
-
-Diese Verordnung tritt am 1. Januar 2019 in Kraft.
-
-Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-2
-
-1)
-
-Amtsblatt 2018, S. 2129.
-
-3
-
-451.102
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-11.12.2018
-
-01.01.2019
-
-Erlass
-
-Erstfassung
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
 
 Abl. 2018, S. 2129
 
-22.12.2020
+# Änderungstabelle - Nach Beschluss
 
-01.01.2021
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.12.2018 | 01.01.2019 | Erlass | Erstfassung | Abl. 2018, S. 2129 |
+| 22.12.2020 | 01.01.2021 | § 13 | eingefügt | Abl. 2020, S. 2314 |
+| 02.09.2025 | 01.11.2025 | § 4 Abs. 1 | geändert | 2025-14 |
 
-§ 13
+# Änderungstabelle - Nach Artikel
 
-eingefügt
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.12.2018 | 01.01.2019 | Erstfassung | Abl. 2018, S. 2129 |
+| § 4 Abs. 1 | 02.09.2025 | 01.11.2025 | geändert | 2025-14 |
+| § 13 | 22.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2314 |
 
-Abl. 2020, S. 2314
-
-4
-
-451.102
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-11.12.2018
-
-01.01.2019
-
-Erstfassung
-
-Abl. 2018, S. 2129
-
-§ 13
-
-22.12.2020
-
-01.01.2021
-
-eingefügt
-
-Abl. 2020, S. 2314
-
-5
+[^1]: Amtsblatt 2018, S. 2129.
