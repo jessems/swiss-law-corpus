@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/697"
 title: "Verordnung vom 14. Oktober 2015 über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur (KPFV)"
 short: "KPFV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2015-697-20250101-de-xml-1.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2015-697-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Konzessionierung, Planung und Finanzierung<br>der Bahnin
 
 (KPFV)
 
-vom 14. Oktober 2015 (Stand am 1. Januar 2025)
+vom 14. Oktober 2015 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -351,13 +351,13 @@ Als Strecken für die Feinerschliessung, die nach Artikel 49 EBG keine Bundeslei
 
 <sup>2</sup> In den nach Artikel 51*b* Absatz 2 EBG und Artikel 29 des Subventionsgesetzes vom 5. Oktober 1990[^37] vorgesehenen Fällen fordert das BAV die Rückzahlung der Darlehen.
 
-<sup>3</sup> Das BAV entscheidet über den Verzicht auf die Rückzahlung von Darlehen oder deren Umwandlung in Eigenkapital nach Artikel 51*b* Absatz 3 EBG. Bei Beträgen über 10 Millionen Franken handelt es im Einvernehmen mit der Eidgenössischen Finanzverwaltung (EFV).
+<sup>3</sup> Das BAV entscheidet über den Verzicht auf die Rückzahlung von Darlehen oder deren Umwandlung in Eigenkapital nach Artikel 51*b* Absatz 3 EBG.[^38]
 
 ###### Art. 26 Vereinbarungen über die Zusammenarbeit zwischen Transportunternehmen
 
-<sup>1</sup> Die Transportunternehmen berücksichtigen bei Vereinbarungen über die Vergütung für die Benützung von Bauten, Anlagen und Einrichtungen (Art. 34 Abs. 2 und 35 EBG), insbesondere von Landflächen und Verkaufsstellen, die Interessen der Besteller von Verkehrsangeboten nach Artikel 28 PBG[^38].
+<sup>1</sup> Die Transportunternehmen berücksichtigen bei Vereinbarungen über die Vergütung für die Benützung von Bauten, Anlagen und Einrichtungen (Art. 34 Abs. 2 und 35 EBG), insbesondere von Landflächen und Verkaufsstellen, die Interessen der Besteller von Verkehrsangeboten nach Artikel 28 PBG[^39].
 
-<sup>2</sup> Sie vereinbaren Vergütungen, welche die vollen Kosten nach Artikel 64 EBG decken. Die Vergütungen dürfen keine kalkulatorische Verzinsung enthalten.[^39]
+<sup>2</sup> Sie vereinbaren Vergütungen, welche die vollen Kosten nach Artikel 64 EBG decken. Die Vergütungen dürfen keine kalkulatorische Verzinsung enthalten.[^40]
 
 # 6. Abschnitt: Finanzierung des Betriebs und des Substanzerhalts
 
@@ -371,15 +371,15 @@ Der Offerte sind insbesondere folgende Unterlagen beizulegen:
 
 - a. eine qualitative und quantitative Umschreibung des Leistungsangebots unter Berücksichtigung der übergeordneten Infrastrukturplanung;
 - b. die Mittelfristplanung und der Investitionsplan;
-- c.[^40] die vorgeschlagenen Zielwerte für die Kennzahlen zur Leistungsmessung;
+- c.[^41] die vorgeschlagenen Zielwerte für die Kennzahlen zur Leistungsmessung;
 - d. gegebenenfalls Begründungen für Abweichungen gegenüber bisherigen Planungen und der letzten Jahresrechnung;
-- e.[^41] …
-- f.[^42] eine Aufstellung der geplanten Erlöse und Kosten;
+- e.[^42] …
+- f.[^43] eine Aufstellung der geplanten Erlöse und Kosten;
 - g. eine Bestätigung, dass die finanziellen und funktionalen Vorgaben eingehalten werden.
 
 <sup>3</sup> Die Unterlagen sind in elektronischer, maschinenlesbarer Form einzureichen.
 
-<sup>4</sup> Das BAV regelt den Detaillierungsgrad der Unterlagen. Es kann im Einzelfall eine weitergehende Gliederung verlangen oder Erleichterungen gewähren.[^43]
+<sup>4</sup> Das BAV regelt den Detaillierungsgrad der Unterlagen. Es kann im Einzelfall eine weitergehende Gliederung verlangen oder Erleichterungen gewähren.[^44]
 
 ###### Art. 28 Inhalt der Leistungsvereinbarung
 
@@ -389,7 +389,7 @@ Die Leistungsvereinbarung nach Artikel 51 EBG enthält:
 - b. die Zielvorgaben;
 - c. die Umschreibung der zu erbringenden Leistungen, insbesondere der zu tätigenden Investitionen und deren Finanzierung;
 - d. die Zusicherung der Jahresbetreffnisse der Betriebsabgeltungen und Investitionsbeiträge des Bundes;
-- e.[^44] die Kennzahlen und die entsprechenden Zielwerte zur Messung der Zielerreichung;
+- e.[^45] die Kennzahlen und die entsprechenden Zielwerte zur Messung der Zielerreichung;
 - f. die Vorgaben für die Berichterstattung (Art. 31).
 
 ###### Art. 29 Änderung der Leistungsvereinbarung
@@ -408,7 +408,7 @@ Kantone oder Dritte können mit einem Eisenbahnunternehmen vereinbaren, eine Mas
 
 <sup>1</sup> Das BAV kann die Dokumente und Daten der Infrastrukturbetreiberinnen zur Sparte Infrastruktur einsehen.
 
-<sup>2</sup> Die Infrastrukturbetreiberinnen legen dem BAV periodisch einen Bericht über die Erreichung der Ziele, den Netzzustand, die Belastung und Auslastung der Infrastruktur sowie den Stand der Investitionen und des Einbezugs der Eisenbahnverkehrsunternehmen vor. Das BAV regelt die Einzelheiten der Berichterstattung. Es kann im Einzelfall eine weitergehende Gliederung verlangen oder Erleichterungen gewähren.[^45]
+<sup>2</sup> Die Infrastrukturbetreiberinnen legen dem BAV periodisch einen Bericht über die Erreichung der Ziele, den Netzzustand, die Belastung und Auslastung der Infrastruktur sowie den Stand der Investitionen und des Einbezugs der Eisenbahnverkehrsunternehmen vor. Das BAV regelt die Einzelheiten der Berichterstattung. Es kann im Einzelfall eine weitergehende Gliederung verlangen oder Erleichterungen gewähren.[^46]
 
 <sup>3</sup> Das BAV kann die Berichte veröffentlichen.
 
@@ -428,7 +428,7 @@ Kantone oder Dritte können mit einem Eisenbahnunternehmen vereinbaren, eine Mas
 
 ###### Art. 33 Umsetzungsvereinbarungen
 
-<sup>1</sup> Das UVEK schliesst nach Rücksprache mit dem Eidgenössischen Finanzdepartement (EFD) mit den Infrastrukturbetreiberinnen oder den Erstellergesellschaften Umsetzungsvereinbarungen nach Artikel 48*f* EBG über den Ausbau der Infrastruktur ab. Die Phasen Projektierung und Realisierung werden in der Regel in separaten Umsetzungsvereinbarungen geregelt.
+<sup>1</sup> Das UVEK schliesst mit den Infrastrukturbetreiberinnen oder den Erstellergesellschaften Umsetzungsvereinbarungen nach Artikel 48*f*EBG über den Ausbau der Infrastruktur ab. Die Phasen Projektierung und Realisierung werden in der Regel in separaten Umsetzungsvereinbarungen geregelt.[^47]
 
 <sup>2</sup>
 
@@ -492,13 +492,13 @@ Vereinbarungen über die Vorfinanzierung beschlossener Massnahmen müssen folgen
 
 <sup>3</sup> Es erstellt jährlich einen Bericht über den Stand des Ausbaus.
 
-# 7a. Abschnitt:[^46] Vertrag über Systemaufgaben
+# 7a. Abschnitt:[^48] Vertrag über Systemaufgaben
 
 ###### Art. 37a
 
 Der Vertrag über Systemaufgaben nach Artikel 37 EBG ist unbefristet. Er kann mit einer Frist von zwölf Monaten auf das Ende eines Kalenderjahres gekündigt werden.
 
-# 7b. Abschnitt:[^47] Rechnungslegung
+# 7b. Abschnitt:[^49] Rechnungslegung
 
 ###### Art. 37b Veränderte Nutzungsdauer
 
@@ -523,15 +523,15 @@ In der Sparte Infrastruktur sind die Abgeltungen und allfällige der Infrastrukt
 
 ###### Art. 37d Reine Infrastrukturbetreiberinnen
 
-Für reine Infrastrukturbetreiberinnen gelten die Bestimmungen zur Rechnungslegung nach den Artikeln 2, 32 Absätze 1 und 5, 35, 59, 60 Absätze 3, 5 und 6, 61–63, 64 Absätze 2–3 und 66 ARPV[^48].
+Für reine Infrastrukturbetreiberinnen gelten die Bestimmungen zur Rechnungslegung nach den Artikeln 2, 32 Absätze 1 und 5, 35, 59, 60 Absätze 3, 5 und 6, 61–63, 64 Absätze 2–3 und 66 ARPV[^50].
 
 # 8. Abschnitt: Investitionen in Seilbahnen
 
 ###### Art. 38
 
-<sup>1</sup> Für Investitionen in Seilbahnen, die von Bund und Kantonen Abgeltungen nach den Artikeln 28–31*c* PBG[^49] erhalten, können Finanzierungsvereinbarungen abgeschlossen werden. Diese sind bis zum Abschluss des Projekts gültig.
+<sup>1</sup> Für Investitionen in Seilbahnen, die von Bund und Kantonen Abgeltungen nach den Artikeln 28–31*c* PBG[^51] erhalten, können Finanzierungsvereinbarungen abgeschlossen werden. Diese sind bis zum Abschluss des Projekts gültig.
 
-<sup>2</sup> Als Investitionen in die Infrastruktur der Seilbahnunternehmen im Sinne von Artikel 16 Absatz 3 des Seilbahngesetzes vom 23. Juni 2006[^50] gelten 50 Prozent der Gesamtinvestition. Die Investitionsbeiträge werden à fonds perdu gewährt.[^51]
+<sup>2</sup> Als Investitionen in die Infrastruktur der Seilbahnunternehmen im Sinne von Artikel 16 Absatz 3 des Seilbahngesetzes vom 23. Juni 2006[^52] gelten 50 Prozent der Gesamtinvestition. Die Investitionsbeiträge werden à fonds perdu gewährt.[^53]
 
 # 9. Abschnitt: Schäden durch Naturereignisse
 
@@ -551,21 +551,21 @@ Die Beiträge, die der Bund aufgrund anderer Erlasse leistet, und die Leistungen
 
 <sup>3</sup> Es wacht über die bestimmungsgemässe Verwendung des Bundesbeitrags und prüft und genehmigt die Abrechnungen. Es kann in dringenden Fällen Vorschüsse gewähren.
 
-# 10. Abschnitt: Forschung[^52]
+# 10. Abschnitt: Forschung[^54]
 
 ###### Art. 42
 
-<sup>1</sup> Über Gesuche um Finanzierung von Forschung entscheidet das BAV. Es berücksichtigt dabei den Nutzen für den Werterhalt und den effizienten und sicheren Betrieb der Bahninfrastruktur sowie die Abgrenzung zu anderen Förderinstrumenten.[^53]
+<sup>1</sup> Über Gesuche um Finanzierung von Forschung entscheidet das BAV. Es berücksichtigt dabei den Nutzen für den Werterhalt und den effizienten und sicheren Betrieb der Bahninfrastruktur sowie die Abgrenzung zu anderen Förderinstrumenten.[^55]
 
 <sup>2</sup> Die Planungs- und Projektierungsarbeiten nach den Artikeln 48*a–*48*e* EBG gelten nicht als Forschung.
 
-<sup>3</sup> Die allgemeinen Fördergrundsätze nach Artikel 9 des Bundesgesetzes vom 14. Dezember 2012[^54] über die Förderung der Forschung und der Innovation sind anwendbar.
+<sup>3</sup> Die allgemeinen Fördergrundsätze nach Artikel 9 des Bundesgesetzes vom 14. Dezember 2012[^56] über die Förderung der Forschung und der Innovation sind anwendbar.
 
 # 11. Abschnitt: Schlussbestimmungen
 
 ###### Art. 43 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 4. November 2009[^55] über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur wird aufgehoben.
+Die Verordnung vom 4. November 2009[^57] über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur wird aufgehoben.
 
 ###### Art. 44 Übergangsbestimmungen
 
@@ -659,21 +659,23 @@ Anhang
 [^35]: Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
 [^36]: Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
 [^37]: SR 616.1
-[^38]: SR 745.1
-[^39]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^38]: Fassung gemäss Ziff. I 6 der V vom 27. Aug. 2025 über die Aufhebung des Erfordernisses der Zustimmung oder der Anhörung des EFD oder der ESTV betreffend zwölf Subventionen, in Kraft seit 1. Nov. 2025 (AS 2025 550).
+[^39]: SR 745.1
 [^40]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
-[^41]: Aufgehoben durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, mit Wirkung seit 1. Jan. 2025 (AS 2024 609).
-[^42]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
-[^43]: Eingefügt durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
-[^44]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^41]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^42]: Aufgehoben durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, mit Wirkung seit 1. Jan. 2025 (AS 2024 609).
+[^43]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^44]: Eingefügt durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
 [^45]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
-[^46]: Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^47]: Eingefügt durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
-[^48]: SR 745.16
-[^49]: SR 745.1
-[^50]: SR 743.01
-[^51]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
-[^52]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^53]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
-[^54]: SR 420.1
-[^55]: [AS 2009 5981, 2013 1649]
+[^46]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^47]: Fassung gemäss Ziff. I 6 der V vom 27. Aug. 2025 über die Aufhebung des Erfordernisses der Zustimmung oder der Anhörung des EFD oder der ESTV betreffend zwölf Subventionen, in Kraft seit 1. Nov. 2025 (AS 2025 550).
+[^48]: Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^49]: Eingefügt durch Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^50]: SR 745.16
+[^51]: SR 745.1
+[^52]: SR 743.01
+[^53]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^54]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^55]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4159).
+[^56]: SR 420.1
+[^57]: [AS 2009 5981, 2013 1649]
