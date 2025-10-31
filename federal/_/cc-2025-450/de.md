@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/450"
 title: "Verordnung vom 25. Juni 2025 über den Wasserbau (Wasserbauverordnung, WBV)"
 short: "WBV"
 lang: "de"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/450/20250801/de/xml/fedlex-data-admin-ch-eli-cc-2025-450-20250801-de-xml-1.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/450/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2025-450-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den Wasserbau
 
 (Wasserbauverordnung, WBV)
 
-vom 25. Juni 2025 (Stand am 1. August 2025)
+vom 25. Juni 2025 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -305,7 +305,7 @@ Das Gesuch enthält folgende Unterlagen:
 
 <sup>1</sup> Das BAFU legt die Höhe der Abgeltung mittels Verfügung fest.
 
-<sup>2</sup> Über Abgeltungen, die 10 Millionen Franken übersteigen, entscheidet das BAFU im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
+<sup>2</sup> …[^3]
 
 <sup>3</sup> Es richtet die Beiträge nach Fortschritt des Projektes aus.
 
@@ -384,7 +384,7 @@ Das BAFU erlässt Vollzugshilfen namentlich über:
 
 ###### Art. 29 Geoinformation
 
-Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^3] als Fachstelle des Bundes bezeichnet ist, vor.
+Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^4] als Fachstelle des Bundes bezeichnet ist, vor.
 
 # 5. Kapitel: Vollzug durch die Kantone
 
@@ -398,7 +398,7 @@ Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasi
 
 ###### Art. 31 Aufhebung bisherigen Rechts
 
-Die Verordnung über den Wasserbau vom 2. November 1994[^4] wird aufgehoben.
+Die Verordnung über den Wasserbau vom 2. November 1994[^5] wird aufgehoben.
 
 ###### Art. 32 Änderung anderer Erlasse
 
@@ -406,7 +406,7 @@ Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 ###### Art. 33 Übergangsbestimmungen
 
-<sup>1</sup> Die Kantone erlassen die Ausführungsbestimmungen zum WBG und zu dieser Verordnung innert fünf Jahren nach Inkrafttreten der Änderung vom 15. März 2024[^5] des WBG.
+<sup>1</sup> Die Kantone erlassen die Ausführungsbestimmungen zum WBG und zu dieser Verordnung innert fünf Jahren nach Inkrafttreten der Änderung vom 15. März 2024[^6] des WBG.
 
 <sup>2</sup> Sie reichen dem BAFU die Risikoübersichten und Gesamtplanungen gemäss Artikel 5 Absatz 1 Buchstabe f und g bis zum 1. Dezember 2031 erstmals ein.
 
@@ -422,11 +422,12 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^6]
+…[^7]
 
 [^1]: SR 721.100
 [^2]: SR 616.1
-[^3]: SR 510.620
-[^4]: [ AS 1994 2502; 1998 2863 Anhang 5 Ziff. 2; 2000 243 Anhang Ziff. 5; 2007 5823 Ziff. I 9; 2008 2809 Anhang 2 Ziff. 4; 2011 649 Ziff. I 2 , 1955 Anhang Ziff. 1; 2015 427 Ziff. I 3]
-[^5]: AS 2025 430
-[^6]: Die Änderungen können unter AS 2025 450 konsultiert werden.
+[^3]: Aufgehoben durch Ziff. I 3 der V vom 27. Aug. 2025 über die Aufhebung des Erfordernisses der Zustimmung oder der Anhörung des EFD oder der ESTV betreffend zwölf Subventionen, mit Wirkung seit 1. Nov. 2025 (AS 2025 550).
+[^4]: SR 510.620
+[^5]: [ AS 1994 2502; 1998 2863 Anhang 5 Ziff. 2; 2000 243 Anhang Ziff. 5; 2007 5823 Ziff. I 9; 2008 2809 Anhang 2 Ziff. 4; 2011 649 Ziff. I 2 , 1955 Anhang Ziff. 1; 2015 427 Ziff. I 3]
+[^6]: AS 2025 430
+[^7]: Die Änderungen können unter AS 2025 450 konsultiert werden.
