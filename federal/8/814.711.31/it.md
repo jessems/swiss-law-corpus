@@ -4,8 +4,8 @@ sr: "814.711.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/501"
 title: "Ordinanza del DFI del 26 giugno 2020 sulle conferme di competenza e gli attestati di competenza per le manifestazioni che prevedono l'impiego di radiazione laser"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/501/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2020-501-20221201-it-xml-3.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/501/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2020-501-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sulle conferme di competenza e gli attestati <br>di competenza per le manifestazioni che prevedono l’impiego di radiazione laser
 
-del 26 giugno 2020 (Stato 1° dicembre 2022) (Stato 1° dicembre 2022)
+del 26 giugno 2020 (Stato 1° novembre 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -39,7 +39,7 @@ Chi intende richiedere conferme di competenza o attestati di competenza di cui a
 Gli organi d’esame autorizzati a rilasciare le conferme di competenza e gli attestati di competenza di cui nell’allegato notificano ogni anno all’UFSP, al più tardi entro il 31 ottobre:
 
 - a. una statistica degli esami che indichi le quote di esami superati e non superati;
-- b. le date delle formazioni e degli esami previsti per l’anno successivo.
+- b.[^2] ...
 
 <sup>2</sup> Essi notificano all’UFSP, entro un mese dal termine degli esami, le persone a cui hanno rilasciato una conferma di competenza o un attestato di competenza, indicando il nome e il cognome nonché la data di nascita.
 
@@ -59,7 +59,7 @@ Allegato
 
 # Conferme di competenza e attestati di competenza
 
-- 1. Le conferme di competenza secondo l’articolo 16 capoverso 1 lettera a <br> O-LRNIS (CC) e gli attestati di competenza secondo l’articolo 16 capoverso 1 lettera b O-LRNIS (AC) menzionati qui di seguito autorizzano a utilizzare apparecchi laser delle classi 1M, 2M, 3R, 3B e 4 durante manifestazioni che prevedono l’impiego di radiazione laser:
+- 1. Le conferme di competenza secondo l’articolo 16 capoverso 1 lettera a O-LRNIS (CC) e gli attestati di competenza secondo l’articolo 16 capoverso 1 lettera b O-LRNIS (AC) menzionati qui di seguito autorizzano a utilizzare apparecchi laser delle classi 1M, 2M, 3R, 3B e 4 durante manifestazioni che prevedono l’impiego di radiazione laser:
 
 | Denominazione | Organi d’esame preposti al rilascio di CC e AC |
 |---|---|
@@ -75,3 +75,4 @@ Allegato
   - e. la data e il luogo dell’esame.
 
 [^1]: RS 814.711
+[^2]: Abrogata dalla cifra III dell’O del DFI del 19 set. 2025, con effetto dal 1° nov. 2025 (RU 2025 587).

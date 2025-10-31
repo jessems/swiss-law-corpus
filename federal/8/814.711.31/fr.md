@@ -4,8 +4,8 @@ sr: "814.711.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/501"
 title: "Ordonnance du DFI du 26 juin 2020 sur les validations de compétences et les attestations de compétences requises pour les manifestations avec rayonnement laser"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/501/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-501-20221201-fr-xml-3.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/501/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-501-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les validations de compétences et les attestations <br>de compétences requises pour les manifestations <br>avec rayonnement laser
 
-du 26 juin 2020 (État le 1<sup>er</sup> décembre 2022)
+du 26 juin 2020 (État le 1<sup>er</sup> novembre 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -39,7 +39,7 @@ Quiconque souhaite délivrer une validation de compétences ou une attestation d
 Les organismes responsables de l’examen habilités à délivrer les validations de compétences et les attestations de compétences en vertu de l’annexe transmettent à l’OFSP chaque année, au plus tard le 31 octobre:
 
 - a. la statistique des examens indiquant les pourcentages de réussite et d’échec;
-- b. les dates des formations et des examens fixées pour l’année suivante.
+- b.[^2] …
 
 <sup>2</sup> Après chaque session d’examen, ils communiquent à l’OFSP dans un délai d’un mois le nom, le prénom et la date de naissance des personnes à qui une validation de compétences ou une attestation de compétences a été délivrée.
 
@@ -75,3 +75,4 @@ Annexe
   - e. la date et le lieu de l’examen.
 
 [^1]: RS 814.711
+[^2]: Abrogée par le ch. III de l’O du DFI du 19 sept. 2025, avec effet au 1er nov. 2025 (RO 2025 587).
