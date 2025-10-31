@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Wirtschafts-, Energie- und Umweltdirektion"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253397/fr"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256129/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'économie, de l'énergie
 et de l'environnement * (Ordonnance d'organisation DEEE, OO DEEE)
-du 18.10.1995 (état au 01.01.2025)
+du 18.10.1995 (état au 01.11.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2 et 50, alinéa 1, lettre b
@@ -261,6 +261,7 @@ c * le perfectionnement et la vulgarisation en matière d'agriculture et d'écon
 c1 * la vulgarisation en matière d'économie laitière;
 d * la culture des champs, l'arboriculture, la culture maraîchère et la viticulture;
 d1 * les mesures phytosanitaires agricoles;
+d2 * la coordination de l’utilisation par le canton d'organismes exotiques envahissants en vertu des dispositions de l’ordonnance fédérale du 10 septembre 2008 sur l’utilisation d’organismes dans l’environnement (ordonnance sur la dissémination dans l’environnement, ODE)2);
 e* …
 f * la production animale;
 g* …
@@ -273,16 +274,19 @@ k * la conservation de la variété des plantes et des animaux sauvages dans
 leur milieu naturel;
 l * la protection et la mise sous protection de la nature, en particulier des espèces et des biotopes;
 l1 * la compensation écologique;
-m * la pêche et la chasse, en particulier la protection et l'exploitation des effectifs de poissons et du gibier ainsi que pour la gestion des régales;
-n * la régénération des eaux publiques;
-o * les tâches de police ayant trait à la protection de la nature, à la pêche et à
-la chasse;
-p* …
+2)
+
+RS 814.911
 
 7
 
 152.221.111
 
+m * la pêche et la chasse, en particulier la protection et l'exploitation des effectifs de poissons et du gibier ainsi que pour la gestion des régales;
+n * la régénération des eaux publiques;
+o * les tâches de police ayant trait à la protection de la nature, à la pêche et à
+la chasse;
+p* …
 q * les tâches de soutien à la conduite et les tâches interoffices relevant de
 son champ de compétences;
 r * la gestion administrative de la Fondation bernoise de crédit agricole selon
@@ -322,6 +326,11 @@ a1 * la conservation et la promotion de la diversité des habitats et des espèc
 en forêt;
 b * l'économie forestière et les améliorations forestières ainsi que pour leur
 promotion;
+
+152.221.111
+
+8
+
 c * la gestion des forêts domaniales;
 d–e *
 …
@@ -329,15 +338,8 @@ f * la protection contre les dangers naturels, y compris l'élaboration et l'act
 dans la procédure d'octroi du permis de construire;
 g–h *
 …
-
-152.221.111
-i*
-
-8
-
-les tâches de soutien à la conduite et les tâches interoffices relevant de
+i * les tâches de soutien à la conduite et les tâches interoffices relevant de
 son champ de compétences.
-
 Art. 9a * …
 Art. 10 * Office de l'économie (OEC) *
 1
@@ -362,18 +364,22 @@ appareils techniques ainsi que pour le travail à domicile;
 i * la statistique et l'observation des développements relevant de son champ
 de compétences;
 k* …
-l * les tâches de soutien à la conduite et les tâches interoffices relevant de
+
+9
+
+152.221.111
+
+l*
+
+les tâches de soutien à la conduite et les tâches interoffices relevant de
 son champ de compétences;
 m * la gestion administrative de Flughafen Bern SA, de Messepark Bern AG
 et de Made in Bern AG selon les Lignes directrices du canton de Berne
 sur la gouvernance des entreprises publiques.
 2
 …*
-
-9
 3
 
-152.221.111
 Il gère le Bureau de contrôle des chronomètres. *
 
 Art. 10a *
@@ -406,79 +412,73 @@ Art. 11a *
 Laboratoire cantonal (LC)
 1
 Le Laboratoire cantonal est compétent pour toutes les affaires qui lui sont attribuées par la législation ou pour lesquelles sa compétence d'expert est requise. *
-2
-
-Service spécialisé dans les questions ABC et la sécurité biologique au sens
-de l'article 42 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (loi sur la protection de l'environnement, LPE) 2), il coordonne l'exécution des dispositions qui s'y rapportent.
-3
-
-a
-
-2)
-
-Il est en particulier compétent pour
-l’exécution de la législation fédérale sur les denrées alimentaires, à l'exception des domaines de la production primaire de denrées alimentaires
-d'origine animale et de l'abattage;
-RS 814.01
 
 152.221.111
 
 10
 
+2
+
+Service spécialisé dans les questions ABC et la sécurité biologique au sens
+de l'article 42 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (loi sur la protection de l'environnement, LPE) 3), il coordonne l'exécution des dispositions qui s'y rapportent.
+3
+
+Il est en particulier compétent pour
+
+a
+
+l’exécution de la législation fédérale sur les denrées alimentaires, à l'exception des domaines de la production primaire de denrées alimentaires
+d'origine animale et de l'abattage;
 a1 * l'exécution de la législation fédérale sur les produits du tabac, pour autant
 qu'elle ne relève pas de la compétence d'autres offices, d'autres Directions ou des communes;
 b
-l'exécution de la législation fédérale sur les produits chimiques conformément aux dispositions de l'ordonnance du 24 mai 2006 portant introduction à la loi fédérale sur les produits chimiques (OiLChim)3);
+l'exécution de la législation fédérale sur les produits chimiques conformément aux dispositions de l'ordonnance du 24 mai 2006 portant introduction à la loi fédérale sur les produits chimiques (OiLChim)4);
 c
 l'exécution de l'ordonnance fédérale du 27 février 1991 sur la protection
 contre les accidents majeurs (ordonnance sur les accidents majeurs,
-OPAM)4), conformément aux dispositions de l'ordonnance du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs (OiOPAM)5);
+OPAM)5), conformément aux dispositions de l'ordonnance du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs (OiOPAM)6);
 d
 l'exécution de la législation fédérale sur la radioprotection, pour autant
 qu'elle ne relève pas de la Confédération;
 d1 * l'exécution de la section 1 (Utilisation de solariums) et - si des personnes
 disposant d'une attestation de compétences sanctionnant un examen sont
 concernées - de la section 2 (Utilisation de produits à visées esthétiques)
-de l'ordonnance du 27 février 2019 relative à la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son (O-LRNIS)6);
-e
-l’exécution de l’ordonnance fédérale du 5 juillet 2000 sur les emballages
-pour boissons (OEB)7), de l’ordonnance fédérale du 15 juin 2001 sur les
-conseillers à la sécurité pour le transport de marchandises dangereuses
-par route, par rail ou par voie navigable (ordonnance sur les conseillers à
-la sécurité, OCS)8), de l’ordonnance fédérale du 9 mai 2012 sur l’utilisation
-des organismes en milieu confiné (ordonnance sur l’utilisation confinée,
-OUC)9) ainsi que de l’ordonnance fédérale du 10 septembre 2008 sur l’utilisation d’organismes dans l’environnement (ordonnance sur la dissémination dans l’environnement, ODE)10);
-f
-l'exécution de l'ordonnance fédérale du 26 novembre 2003 relative à la
-déclaration de produits agricoles issus de modes de production interdits
-en Suisse (ordonnance agricole sur la déclaration, OAgrD)11);
-3)
+de l'ordonnance fédérale du 27 février 2019 relative à la loi fédérale sur la
+protection contre les dangers liés au rayonnement non ionisant et au son
+(O-LRNIS)7);
 
+3)
+4)
+5)
+6)
+7)
+
+RS 814.01
 RSB 813.151
 RS 814.012
-5)
 RSB 820.131
-6)
 RS 814.711
-7)
-RS 814.621
-8)
-RS 741.622
-9)
-RS 814.912
-10)
-RS 814.911
-11)
-RS 916.51
-4)
 
 11
 
 152.221.111
 
+e * l’exécution de l’ordonnance fédérale du 5 juillet 2000 sur les emballages
+pour boissons (OEB)8), de l’ordonnance fédérale du 15 juin 2001 sur les
+conseillers à la sécurité pour le transport de marchandises dangereuses
+par route, par rail ou par voie navigable (ordonnance sur les conseillers à
+la sécurité, OCS)9), de l’ordonnance fédérale du 9 mai 2012 sur l’utilisation
+des organismes en milieu confiné (ordonnance sur l’utilisation confinée,
+OUC)10) ainsi que de l’ordonnance fédérale du 10 septembre 2008 sur
+l’utilisation d’organismes dans l’environnement (ordonnance sur la dissémination dans l’environnement, ODE)11), excepté pour ce qui touche à
+l'utilisation d'organismes exotiques envahissants;
+f
+l'exécution de l'ordonnance fédérale du 26 novembre 2003 relative à la
+déclaration de produits agricoles issus de modes de production interdits
+en Suisse (ordonnance agricole sur la déclaration, OAgrD)12);
 g * l'exécution de la surveillance du marché en vertu de l'ordonnance fédérale
 du 1er novembre 2023 sur la mise en circulation des engrais (ordonnance
-sur les engrais, OEng)12);
+sur les engrais, OEng)13);
 h * les autorisations relevant de son domaine;
 i * les tâches de soutien à la conduite et les tâches interoffices relevant de
 son champ de compétences.
@@ -499,6 +499,25 @@ b * l'encouragement de l’utilisation efficace de l’énergie et du recours au
 énergies renouvelables au niveau cantonal, communal ainsi qu’auprès de
 la population;
 c * la planification et l'organisation de la mise en œuvre de la stratégie énergétique cantonale;
+8)
+
+RS 814.621
+RS 741.622
+RS 814.912
+11)
+RS 814.911
+12)
+RS 916.51
+13)
+RS 916.171
+9)
+
+10)
+
+152.221.111
+
+12
+
 d * l'exécution, en tant que service spécialisé, de la législation cantonale sur
 l’énergie et l'exécution des tâches cantonales dans le domaine de l’approvisionnement en électricité;
 e * la procédure d'autorisation pour les conduites d’énergie, que ce soit en
@@ -511,17 +530,7 @@ h * l'encouragement du développement durable au niveau cantonal et communal;
 i * l'exécution des tâches cantonales liées
 1. * à la protection de l'air et
 2. * à la protection contre le rayonnement non ionisant ainsi qu'à la protection contre le bruit des entreprises industrielles et artisanales;
-
-12)
-
-RS 916.171
-
-152.221.111
-k*
-
-12
-
-les tâches de soutien à la conduite et les tâches interoffices relevant de
+k * les tâches de soutien à la conduite et les tâches interoffices relevant de
 son champ de compétences.
 
 5 Personnel
@@ -541,13 +550,24 @@ Art. 13 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
-2.
-3.
 
-ordonnance du 18 novembre 1992 sur la commission de l'économie générale,13)
+14)
+
+ordonnance du 18 novembre 1992 sur la commission de l'économie générale,14)
+
+RSB 152.221.111.1
+
+13
+
+152.221.111
+
+2.
+
 ordonnance du 24 avril 1985 portant introduction de la législation fédérale
-sur la protection des animaux,14)
-ordonnance du 25 septembre 1985 concernant la Commission des expériences sur animaux.15)
+sur la protection des animaux,15)
+ordonnance du 25 septembre 1985 concernant la Commission des expériences sur animaux.16)
+
+3.
 
 Art. 14 Entrée en vigueur
 1
@@ -556,21 +576,8 @@ La présente ordonnance entre en vigueur le 1er janvier 1996.
 T1 Disposition transitoire de la modification du 21.02.2001 *
 Art. T1-1 *
 1
-Les affaires pour lesquelles des subventions ont été promises avant le 1 er janvier 2001 en vertu de la loi fédérale du 20 mars 1970 sur l'amélioration du logement dans les régions de montagne16) restent dans la compétence de l'Office
+Les affaires pour lesquelles des subventions ont été promises avant le 1 er janvier 2001 en vertu de la loi fédérale du 20 mars 1970 sur l'amélioration du logement dans les régions de montagne17) restent dans la compétence de l'Office
 du développement économique.
-13)
-
-RSB 152.221.111.1
-Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
-15)
-Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
-16)
-RS 844
-14)
-
-13
-
-152.221.111
 
 T2 Disposition transitoire de la modification du 23.10.2019 *
 Art. T2-1 *
@@ -587,9 +594,17 @@ que l'annexe 1 sont applicables avec effet rétroactif au 1er janvier 2021.
 
 Berne, 18 octobre 1995
 
+15)
+
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
+
+Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
+Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
+17)
+RS 844
+16)
 
 152.221.111
 
@@ -2010,6 +2025,9 @@ Décision
 20.11.2024
 20.11.2024
 20.11.2024
+10.09.2025
+10.09.2025
+10.09.2025
 
 20
 Entrée en vigueur
@@ -2031,6 +2049,9 @@ Entrée en vigueur
 01.01.2025
 01.01.2025
 01.01.2025
+01.11.2025
+01.11.2025
+01.11.2025
 
 Elément
 
@@ -2056,6 +2077,9 @@ Art. 10a al. 3
 Art. 11a al. 3, a1
 Art. 11a al. 3, d1
 Art. 11a al. 3, g
+Art. 8 al. 1, d2
+Art. 11a al. 3, d1
+Art. 11a al. 3, e
 
 introduit
 introduit
@@ -2075,6 +2099,9 @@ modifié
 introduit
 introduit
 modifié
+introduit
+modifié
+modifié
 
 21-050
 21-050
@@ -2094,6 +2121,9 @@ modifié
 24-059
 24-059
 24-059
+25-073
+25-073
+25-073
 
 21
 
@@ -2803,6 +2833,7 @@ Elément
 Décision
 
 Art. 8 al. 1, d1
+Art. 8 al. 1, d2
 Art. 8 al. 1, e
 Art. 8 al. 1, f
 Art. 8 al. 1, f
@@ -2845,9 +2876,9 @@ Art. 9
 Art. 9 al. 1
 Art. 9 al. 1
 Art. 9 al. 1
-Art. 9 al. 1, a
 
 26.05.2021
+10.09.2025
 26.05.2021
 18.09.2013
 04.11.2015
@@ -2890,10 +2921,10 @@ Art. 9 al. 1, a
 11.12.1996
 23.10.2019
 26.05.2021
-11.12.1996
 
 Entrée en vigueur
 01.07.2021
+01.11.2025
 01.07.2021
 01.01.2014
 01.01.2016
@@ -2936,13 +2967,13 @@ Entrée en vigueur
 01.01.1998
 01.01.2020
 01.07.2021
-01.01.1998
 
 Modification
 
 Référence ROB
 
 introduit
+introduit
 abrogé
 modifié
 modifié
@@ -2982,12 +3013,12 @@ abrogé
 introduit
 titre modifié
 titre modifié
-modifié
 modifié
 modifié
 modifié
 
 21-050
+25-073
 21-050
 13-73
 15-91
@@ -3030,7 +3061,6 @@ modifié
 97-11
 19-059
 21-050
-97-11
 
 25
 
@@ -3040,6 +3070,7 @@ Elément
 
 Décision
 
+Art. 9 al. 1, a
 Art. 9 al. 1, a
 Art. 9 al. 1, a
 Art. 9 al. 1, a1
@@ -3083,8 +3114,8 @@ Art. 10 al. 1, f
 Art. 10 al. 1, g
 Art. 10 al. 1, g
 Art. 10 al. 1, g
-Art. 10 al. 1, h
 
+11.12.1996
 23.10.2019
 26.05.2021
 20.11.2024
@@ -3128,9 +3159,9 @@ Art. 10 al. 1, h
 24.06.2015
 20.03.2019
 23.10.2019
-20.03.2019
 
 Entrée en vigueur
+01.01.1998
 01.01.2020
 01.07.2021
 01.01.2025
@@ -3174,12 +3205,12 @@ Entrée en vigueur
 01.07.2015
 01.05.2019
 01.01.2020
-01.05.2019
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 modifié
 introduit
@@ -3223,8 +3254,8 @@ modifié
 modifié
 modifié
 abrogé
-modifié
 
+97-11
 19-059
 21-050
 24-059
@@ -3268,7 +3299,6 @@ modifié
 15-50
 19-017
 19-059
-19-017
 
 152.221.111
 
@@ -3278,6 +3308,7 @@ Elément
 
 Décision
 
+Art. 10 al. 1, h
 Art. 10 al. 1, h
 Art. 10 al. 1, i
 Art. 10 al. 1, i
@@ -3306,6 +3337,8 @@ Art. 11a
 Art. 11a al. 1
 Art. 11a al. 3, a1
 Art. 11a al. 3, d1
+Art. 11a al. 3, d1
+Art. 11a al. 3, e
 Art. 11a al. 3, g
 Art. 11a al. 3, h
 Art. 11a al. 3, i
@@ -3319,10 +3352,8 @@ Art. 11b al. 1, d
 Art. 11b al. 1, e
 Art. 11b al. 1, f
 Art. 11b al. 1, g
-Art. 11b al. 1, h
-Art. 11b al. 1, i
-Art. 11b al. 1, i, 1.
 
+20.03.2019
 26.05.2021
 20.03.2019
 26.05.2021
@@ -3351,6 +3382,8 @@ Art. 11b al. 1, i, 1.
 26.05.2021
 20.11.2024
 20.11.2024
+10.09.2025
+10.09.2025
 20.11.2024
 26.05.2021
 26.05.2021
@@ -3364,11 +3397,9 @@ Art. 11b al. 1, i, 1.
 26.05.2021
 26.05.2021
 26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
 
 Entrée en vigueur
+01.05.2019
 01.07.2021
 01.05.2019
 01.07.2021
@@ -3397,14 +3428,13 @@ Entrée en vigueur
 01.07.2021
 01.01.2025
 01.01.2025
+01.11.2025
+01.11.2025
 01.01.2025
 01.07.2021
 01.07.2021
 01.07.2021
 01.01.2020
-01.07.2021
-01.07.2021
-01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
@@ -3423,29 +3453,32 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-introduit
-introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 abrogé
 introduit
+introduit
+modifié
+abrogé
+modifié
+modifié
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
 modifié
 modifié
 introduit
@@ -3459,10 +3492,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
 
+19-017
 21-050
 19-017
 21-050
@@ -3491,14 +3522,13 @@ introduit
 21-050
 24-059
 24-059
+25-073
+25-073
 24-059
 21-050
 21-050
 21-050
 19-059
-21-050
-21-050
-21-050
 21-050
 21-050
 21-050
@@ -3516,6 +3546,9 @@ Elément
 
 Décision
 
+Art. 11b al. 1, h
+Art. 11b al. 1, i
+Art. 11b al. 1, i, 1.
 Art. 11b al. 1, i, 2.
 Art. 11b al. 1, k
 Art. 12 al. 1, b
@@ -3537,6 +3570,9 @@ Annexe 1
 
 26.05.2021
 26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
 29.10.1997
 22.10.2003
 20.03.2019
@@ -3555,6 +3591,9 @@ Annexe 1
 26.05.2021
 
 Entrée en vigueur
+01.07.2021
+01.07.2021
+01.07.2021
 01.07.2021
 01.07.2021
 01.01.1998
@@ -3578,6 +3617,9 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
 introduit
 introduit
 modifié
@@ -3597,6 +3639,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+21-050
+21-050
+21-050
 21-050
 21-050
 97-104
