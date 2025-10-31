@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Verordnung vom 12. Dezember 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20250101-de-xml-2.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20251101/de/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die internationale Entwicklungszusammenarbeit <br>und humanitäre Hilfe
 
-vom 12. Dezember 1977 (Stand am 1. Januar 2025)
+vom 12. Dezember 1977 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -151,7 +151,7 @@ Die DEZA und die Eidgenössische Finanzverwaltung erarbeiten gemeinsam die Gesam
 
 <sup>1</sup> Der Bundesrat beschliesst Massnahmen, die voraussichtlich mehr als 20 Millionen Franken kosten.[^16]
 
-<sup>2</sup> Die Finanzkompetenzen der einzelnen Departemente und der DEZA werden durch Anhang 2 bestimmt.[^17]
+<sup>2</sup> Massnahmen, die voraussichtlich bis 20 Millionen Franken kosten, werden von der DEZA beschlossen.[^17]
 
 ###### Art. 17[^18] Mehrkosten
 
@@ -268,27 +268,16 @@ Diese Verordnung tritt am 1. Januar 1978 in Kraft.
 
 Anhang 1
 
-(Art. 15)
+(Art. 15 Abs. 2)
 
-# Finanzkompetenzen im Bereich der Entwicklungszusammenarbeit
+# Finanzkompetenzen der Departemente und Bundesämter im Bereich der Entwicklungszusammenarbeit
 
-| Verpflichtungsbetrag | Finanzkompetenz für Massnahmen <br>der technischen Zusammenarbeit (Art. 6) | Finanzkompetenz <br>für Massnahmen der bilateralen Finanzhilfe, für die die DEZA <br>zuständig ist <br>(Art. 7 Abs. 1) | Finanzkompetenz <br>für Massnahmen der bilateralen Finanzhilfe, für die das SECO <br>zuständig ist <br>(Art. 7 Abs. 2) | Finanzkompetenz <br>für Massnahmen der multilateralen Finanzhilfe, für welche die DEZA die Koordination hat <br>(Art. 8 Abs. 4) | Finanzkompetenz <br>für Massnahmen der multilateralen Finanzhilfe, für welche das SECO die Koordination hat <br>(Art. 8 Abs. 4) | Finanzkompetenz für handelspolitische Massnahmen und Massnahmen zur Förderung des Einsatzes privatwirtschaftlicher Mittel <br>(Art. 9 und 10) |
+| Verpflich-<br>tungsbetrag | Finanzkompetenz <br>für Massnahmen <br>der technischen <br>Zusammenarbeit <br>(Art. 6) | Finanzkompetenz <br>für Massnahmen der <br>bilateralen Finanzhilfe, <br>für die die DEZA <br>zuständig ist <br>(Art. 7 Abs. 1) | Finanzkompetenz <br>für Massnahmen der <br>bilateralen Finanzhilfe, <br>für die das SECO <br>zuständig ist <br>(Art. 7 Abs. 2) | Finanzkompetenz <br>für Massnahmen <br>der multilateralen <br>Finanzhilfe, für welche <br>die DEZA die <br>Koordination hat <br>(Art. 8 Abs. 4) | Finanzkompetenz <br>für Massnahmen <br>der multilateralen <br>Finanzhilfe, für welche <br>das SECO die Koordination hat <br>(Art. 8 Abs. 4) | Finanzkompetenz <br>für handelspolitische <br>Massnahmen und <br>Massnahmen zur <br>Förderung des Einsatzes <br>privatwirtschaftlicher <br>Mittel <br>(Art. 9 und 10) |
 |---|---|---|---|---|---|---|
-| über<br>20 Mio. Fr. | Bundesrat | Bundesrat | Bundesrat | Bundesrat | Bundesrat | Bundesrat |
-| über<br>10 Mio. Fr.<br>bis<br>20 Mio. Fr. | Eidgenössisches Departement für auswärtige Angelegenheiten <br>mit Zustimmung des Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für auswärtige Angelegenheiten <br>mit Zustimmung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung und des Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für Wirtschaft, Bildung und Forschung mit Zustimmung des Eidgenössischen Departementes für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für auswärtige Angelegenheiten <br>mit Zustimmung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung und des Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für Wirtschaft, Bildung und Forschung<br>mit Zustimmung des Eidgenössischen Departementes für auswärtige Angelegenheiten und des <br>Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für Wirtschaft, Bildung und Forschung<br>mit Zustimmung des Eidgenössischen Finanzdepartementes |
-| bis<br>10 Mio. Fr. | DEZA | DEZA | SECO | DEZA mit <br>Zustimmung des <br>SECO | SECO mit <br>Zustimmung der <br>DEZA | SECO |
+| über <br>10 Mio. Fr. <br>bis<br>20 Mio. Fr. | Eidgenössisches <br>Departement <br>für auswärtige <br>Angelegenheiten | Eidgenössisches <br>Departement für <br>auswärtige Angelegen-<br>heiten mit Zustimmung <br>des Eidgenössischen <br>Departements für <br>Wirtschaft, Bildung <br>und Forschung | Eidgenössisches <br>Departement für <br>Wirtschaft, Bildung <br>und Forschung <br>mit Zustimmung <br>des Eidgenössischen <br>Departementes für <br>auswärtige Angelegenheiten | Eidgenössisches <br>Departement für <br>auswärtige Angelegen-<br>heiten mit Zustimmung <br>des Eidgenössischen <br>Departements für <br>Wirtschaft, Bildung <br>und Forschung | Eidgenössisches <br>Departement für <br>Wirtschaft, Bildung <br>und Forschung <br>mit Zustimmung <br>des Eidgenössischen <br>Departementes für <br>auswärtige Angelegenheiten | Eidgenössisches <br>Departement für <br>Wirtschaft, Bildung <br>und Forschung |
+| bis<br>10 Mio. Fr. | DEZA | DEZA | SECO | DEZA <br>mit Zustimmung <br>des SECO | SECO <br>mit Zustimmung <br>der DEZA | SECO |
 
 Anhang 2
-
-(Art. 16)
-
-# Finanzkompetenzen im Bereich der humanitären Hilfe
-
-| Verpflichtungsbetrag | Finanzkompetenz für Massnahmen der humanitären Hilfe <br>(inkl. Massnahmen der Katastrophenhilfe im Ausland) |
-|---|---|
-| über 20 Mio. Fr. | Bundesrat |
-| über 10 Mio. Fr.<br>bis 20 Mio. Fr. | Eidgenössisches Departement für auswärtige Angelegenheiten mit <br>Zustimmung des Eidgenössischen Finanzdepartementes |
-| bis 10 Mio. Fr. | DEZA |
 
 [^1]: SR 974.0
 [^2]: Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998 (AS 1998 873).
@@ -306,7 +295,7 @@ Anhang 2
 [^14]: Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
 [^15]: Fassung gemäss Ziff. I 13 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
 [^16]: Fassung gemäss Ziff. I 13 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
-[^17]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
+[^17]: Fassung gemäss Ziff. I 10 der V vom 27. Aug. 2025 über die Aufhebung des Erfordernisses der Zustimmung oder der Anhörung des EFD oder der ESTV betreffend zwölf Subventionen, in Kraft seit 1. Nov. 2025 (AS 2025 550).
 [^18]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
 [^19]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
 [^20]: Fassung gemäss Ziff. I der V vom 27. Mai 2015, in Kraft seit 15. Juni 2015 (AS 2015 1683).
