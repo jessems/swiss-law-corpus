@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/470"
 title: "Ordonnance du 29 juin 2011 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire en faveur de mesures dans le domaine du trafic aérien (OMinTA)"
 short: "OMinTA"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/470/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-470-20160101-fr-xml-10.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/470/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-470-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>concernant l’utilisation de l’impôt sur les huiles minérale
 
 (OMinTA)
 
-du 29 juin 2011 (État le 1<sup>er</sup> janvier 2016)
+du 29 juin 2011 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -66,9 +66,9 @@ L’Office fédéral de l’aviation civile (OFAC) peut provisoirement déroger 
 
 ###### Art. 5 Programme pluriannuel
 
-<sup>1</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication définit le programme pluriannuel en accord avec le Département fédéral des finances et après avoir entendu les milieux intéressés. Le programme comprend une planification financière à moyen terme et établit les priorités selon l’art. 37*a*, al. 3, LUMin.
+<sup>1</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication définit le programme pluriannuel après avoir entendu les milieux intéressés. Le programme comprend une planification financière à moyen terme et établit les priorités selon l’art. 37*a*, al. 3, LUMin.[^8]
 
-<sup>2</sup> Le programme pluriannuel fixe pour le calcul des contributions aux mesures visées aux art. 37*d*, 37*e* et 37*f*, let. b à e, LUMin des taux maximums compris entre 40 et 80 % des frais imputables, dans la mesure où le taux maximal prévu à l’art. 4, al. 1, OAFA[^8] n’est pas applicable aux cas visés à l’art. 37*f*, let. e, LUMin.[^9]
+<sup>2</sup> Le programme pluriannuel fixe pour le calcul des contributions aux mesures visées aux art. 37*d*, 37*e* et 37*f*, let. b à e, LUMin des taux maximums compris entre 40 et 80 % des frais imputables, dans la mesure où le taux maximal prévu à l’art. 4, al. 1, OAFA[^9] n’est pas applicable aux cas visés à l’art. 37*f*, let. e, LUMin.[^10]
 
 <sup>3</sup> La durée d’un programme pluriannuel est de quatre ans.
 
@@ -99,7 +99,7 @@ Le montant des contributions est fonction:
 
 # Section 3 Procédure
 
-###### Art. 8[^10] Demande de contribution
+###### Art. 8[^11] Demande de contribution
 
 <sup>1</sup> La demande de contribution est adressée à l’OFAC au moyen d’un formulaire de demande. L’OFAC fournit le formulaire de demande.
 
@@ -137,7 +137,7 @@ La demande de contribution doit mentionner:
 
 <sup>1</sup> L’OFAC statue sur la demande de contribution par voie de décision.
 
-<sup>2</sup> Si la contribution demandée excède cinq millions de francs, l’OFAC statue en accord avec l’Administration fédérale des finances.[^11]
+<sup>2</sup> …[^12]
 
 <sup>3</sup>
 
@@ -146,10 +146,10 @@ La décision précise:
 - a. la mesure;
 - b. les frais imputables;
 - c. le montant alloué et, lorsque le versement est étalé sur plus d’une année civile, les contributions partielles et le montant total;
-- d.[^12] les conditions et obligations applicables au versement de la contribution, notamment les délais impartis pour commencer et pour achever la réalisation de la mesure;
+- d.[^13] les conditions et obligations applicables au versement de la contribution, notamment les délais impartis pour commencer et pour achever la réalisation de la mesure;
 - e. la date du versement de la contribution.
 
-<sup>4</sup> Si la réalisation de la mesure ne commence pas ou ne peut s’achever dans les délais fixés par la décision d’allocation, l’OFAC révoque l’allocation de la contribution.[^13]
+<sup>4</sup> Si la réalisation de la mesure ne commence pas ou ne peut s’achever dans les délais fixés par la décision d’allocation, l’OFAC révoque l’allocation de la contribution.[^14]
 
 ###### Art. 11 Versement
 
@@ -161,9 +161,9 @@ La décision précise:
 
 ###### Art. 12 Modification du droit en vigueur
 
-...[^14]
+...[^15]
 
-###### Art. 13[^15] Dispositions transitoires
+###### Art. 13[^16] Dispositions transitoires
 
 <sup>1</sup> La première période durant laquelle la clé de répartition doit être respectée (art. 3) commence le 1<sup>er</sup> janvier 2012.
 
@@ -180,11 +180,12 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2011.
 [^5]: RS 616.1
 [^6]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
 [^7]: RO 2011 6549
-[^8]: RS 748.03; RO 2015 2479
-[^9]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
+[^8]: Nouvelle teneur selon le ch. I 5 de l’O du 27 août 2025 relative à la suppression de l’exigence d’approbation ou de consultation du DFF ou de l’AFF concernant douze subventions, en vigueur depuis le 1er nov. 2025 (RO 2025 550).
+[^9]: RS 748.03; RO 2015 2479
 [^10]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
+[^12]: Abrogé par le ch. I 5 de l’O du 27 août 2025 relative à la suppression de l’exigence d’approbation ou de consultation du DFF ou de l’AFF concernant douze subventions, avec effet au 1er nov. 2025 (RO 2025 550).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
-[^14]: La mod. peut être consultée au RO 2011 3473.
-[^15]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
+[^15]: La mod. peut être consultée au RO 2011 3473.
+[^16]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).

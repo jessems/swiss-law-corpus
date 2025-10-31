@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/470"
 title: "Verordnung vom 29. Juni 2011 über die Verwendung der zweckgebundenen Mineralölsteuer für Massnahmen im Luftverkehr (MinLV)"
 short: "MinLV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/470/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2011-470-20160101-de-xml-10.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/470/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2011-470-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Verwendung der zweckgebundenen Mineralölsteuer für Ma
 
 (MinLV)
 
-vom 29. Juni 2011 (Stand am 1. Januar 2016)
+vom 29. Juni 2011 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -66,9 +66,9 @@ Das Bundesamt für Zivilluftfahrt (BAZL) kann vom Verteilschlüssel vorübergehe
 
 ###### Art. 5 Mehrjahresprogramm
 
-<sup>1</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation legt im Einvernehmen mit dem Eidgenössischen Finanzdepartement und nach Anhörung der interessierten Kreise das Mehrjahresprogramm fest. Dieses enthält eine mittelfristige Finanzplanung und legt die Schwerpunkte nach Artikel 37*a* Absatz 3 MinVG fest.
+<sup>1</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation legt nach Anhörung der interessierten Kreise das Mehrjahresprogramm fest. Dieses enthält eine mittelfristige Finanzplanung und legt die Schwerpunkte nach Artikel 37*a* Absatz 3 MinVG fest.[^7]
 
-<sup>2</sup> Das Mehrjahresprogramm legt für die Bemessung der Beiträge an Massnahmen nach den Artikeln 37*d*, 37*e* und 37*f* Buchstaben b–e MinVG Höchstsätze zwischen 40 und 80 Prozent der anrechenbaren Kosten fest, soweit der Höchstsatz nach Artikel 4 Absatz 1 VFAL[^7] auf die Beiträge nach Artikel 37*f* Buchstabe e MinVG nicht anwendbar ist.[^8]
+<sup>2</sup> Das Mehrjahresprogramm legt für die Bemessung der Beiträge an Massnahmen nach den Artikeln 37*d*, 37*e* und 37*f* Buchstaben b–e MinVG Höchstsätze zwischen 40 und 80 Prozent der anrechenbaren Kosten fest, soweit der Höchstsatz nach Artikel 4 Absatz 1 VFAL[^8] auf die Beiträge nach Artikel 37*f* Buchstabe e MinVG nicht anwendbar ist.[^9]
 
 <sup>3</sup> Die Dauer eines Mehrjahresprogramms beträgt vier Jahre.
 
@@ -99,7 +99,7 @@ Die Höhe der einzelnen Beiträge bemisst sich nach:
 
 # 3. Abschnitt: Verfahren
 
-###### Art. 8[^9] Beitragsgesuch
+###### Art. 8[^10] Beitragsgesuch
 
 <sup>1</sup> Das Beitragsgesuch ist mittels eines Gesuchsformulars beim BAZL einzureichen. Das BAZL stellt das Gesuchsformular zur Verfügung.
 
@@ -137,7 +137,7 @@ Das Beitragsgesuch muss die folgenden Angaben enthalten:
 
 <sup>1</sup> Das BAZL entscheidet mit Verfügung über das Gesuch.
 
-<sup>2</sup> Übersteigt der beantragte Beitrag fünf Millionen Franken, so entscheidet es im Einvernehmen mit der Eidgenössischen Finanzverwaltung.[^10]
+<sup>2</sup> …[^11]
 
 <sup>3</sup>
 
@@ -146,10 +146,10 @@ Die Verfügung bezeichnet:
 - a. die Massnahme;
 - b. die anrechenbaren Kosten;
 - c. den zugesicherten Betrag oder, bei Teilzahlungen über mehrere Kalenderjahre, die Teilbeträge und den Gesamtbetrag;
-- d.[^11] die für die Auszahlung des Beitrags geltenden Bedingungen und Auflagen, insbesondere die Fristen für den Beginn der Durchführung und den Abschluss der Massnahme;
+- d.[^12] die für die Auszahlung des Beitrags geltenden Bedingungen und Auflagen, insbesondere die Fristen für den Beginn der Durchführung und den Abschluss der Massnahme;
 - e. den Zeitpunkt, in dem der Beitrag zur Auszahlung fällig wird.
 
-<sup>4</sup> Wird mit der Durchführung der Massnahme nicht innerhalb der in der Zusicherungsverfügung festgelegten Frist begonnen und ist ein fristgerechter Abschluss nicht mehr möglich, so widerruft das BAZL die Zusicherung des Beitrags.[^12]
+<sup>4</sup> Wird mit der Durchführung der Massnahme nicht innerhalb der in der Zusicherungsverfügung festgelegten Frist begonnen und ist ein fristgerechter Abschluss nicht mehr möglich, so widerruft das BAZL die Zusicherung des Beitrags.[^13]
 
 ###### Art. 11 Auszahlung
 
@@ -161,9 +161,9 @@ Die Verfügung bezeichnet:
 
 ###### Art. 12 Änderung bisherigen Rechts
 
-…[^13]
+…[^14]
 
-###### Art. 13[^14] Übergangsbestimmungen
+###### Art. 13[^15] Übergangsbestimmungen
 
 <sup>1</sup> Am 1. Januar 2012 beginnt der erste Zeitraum zur Einhaltung des Verteilschlüssels (Art. 3).
 
@@ -179,11 +179,12 @@ Diese Verordnung tritt am 1. August 2011 in Kraft.
 [^4]: SR 748.132.1
 [^5]: SR 616.1
 [^6]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
-[^7]: SR 748.03
-[^8]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
+[^7]: Fassung gemäss Ziff. I 5 der V vom 27. Aug. 2025 über die Aufhebung des Erfordernisses der Zustimmung oder der Anhörung des EFD oder der ESTV betreffend zwölf Subventionen, in Kraft seit 1. Nov. 2025 (AS 2025 550).
+[^8]: SR 748.03
 [^9]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
 [^10]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
-[^11]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
+[^11]: Aufgehoben durch Ziff. I 5 der V vom 27. Aug. 2025 über die Aufhebung des Erfordernisses der Zustimmung oder der Anhörung des EFD oder der ESTV betreffend zwölf Subventionen, mit Wirkung seit 1. Nov. 2025 (AS 2025 550).
 [^12]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
-[^13]: Die Änderung kann unter AS 2011 3473 konsultiert werden.
-[^14]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
+[^13]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
+[^14]: Die Änderung kann unter AS 2011 3473 konsultiert werden.
+[^15]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
