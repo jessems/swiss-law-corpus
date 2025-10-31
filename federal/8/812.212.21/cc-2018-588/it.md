@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordinanza del 21 settembre 2018 sui medicamenti (OM)"
 short: "OM"
 lang: "it"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2018-588-20241001-it-xml-2.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2018-588-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui medicamenti
 
 (OM)
 
-del 21 settembre 2018 (Stato 1° ottobre 2024)
+del 21 settembre 2018 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1164,13 +1164,13 @@ I seguenti atti normativi sono modificati come segue:
 [^11]: Nuovo testo giusta l’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
 [^12]: RS 451.61
 [^13]: RS 232.14
-[^14]: Nuovo testo giusta il n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^14]: Nuovo testo giusta la cifra I n. 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
 [^15]: Regolamento (CE) n.1234/2008 della Commissione, del 24 novembre 2008, concernente lʼesame delle variazioni dei termini delle autorizzazioni allʼimmissione in commercio di medicinali per uso umano e di medicinali veterinari, GU L 334 del 12.12.2008, pag. 7; modificato da ultimo dal regolamento delegato (UE) 2021/756, GU L 162 del 10.5.2021, pag. 1.
-[^16]: Nuovo testo giusta il n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
-[^17]: Introdotta dal n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^16]: Nuovo testo giusta la cifra I n. 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^17]: Introdotta dalla cifra I n. 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
 [^18]: Regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, relativo ai medicinali veterinari e che abroga la direttiva 2001/82/CE, versione della GU L 4 del 7.1.2019, pag. 43.
-[^19]: Nuovo testo giusta il n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
-[^20]: Nuovo testo giusta il n. III dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 306).
+[^19]: Nuovo testo giusta la cifra I n. 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^20]: Nuovo testo giusta la cifra III dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 306).
 [^21]: RS 812.121.1
 [^22]: RS 832.112.31
 [^23]: RS 816.1
@@ -1178,29 +1178,29 @@ I seguenti atti normativi sono modificati come segue:
 [^25]: GLN = Global Location Number.
 [^26]: RS 816.1
 [^27]: RS 816.11
-[^28]: Introdotta dal n. I dell’O del 25 gen. 2023, in vigore dal 1° apr. 2023 (RU 2023 41).
-[^29]: Nuovo testo giusta l’all. 8 n. II 3 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
+[^28]: Introdotta dalla cifra I dell’O del 25 gen. 2023, in vigore dal 1° apr. 2023 (RU 2023 41).
+[^29]: Nuovo testo giusta l’all. 8 cifra II n. 3 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
 [^30]: RS 812.212.27
 [^31]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^32]: Introdotto dal n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
-[^33]: Nuovo testo giusta il n. I 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^32]: Introdotto dalla cifra I n. 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^33]: Nuovo testo giusta la cifra I n. 2 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
 [^34]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^35]: Introdotto dall’all. 8 n. II 3 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
+[^35]: Introdotto dall’all. 8 cifra II n. 3 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
 [^36]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
 [^37]: RS 813.112.1
-[^38]: Nuovo testo del per. giusta l’all. 2 n. II 99 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^38]: Nuovo testo del per. giusta l’all. 2 cifra II n. 99 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^39]: RS 814.501
 [^40]: Abrogato dall’all. n. 2 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 723).
 [^41]: Rif. EMEA/CHMP/SWP/4447/00, 1° giugno 2006. Il testo può essere richiesto presso l’EMA: www.ema.europa.eu
 [^42]: RS 814.911
-[^43]: Nuovo testo giusta il n. III dell’O del 22 set. 2023, con effetto dal 1° gen. 2024 (RU 2023 570).
+[^43]: Nuovo testo giusta la cifra III dell’O del 22 set. 2023, con effetto dal 1° gen. 2024 (RU 2023 570).
 [^44]: RS 832.10
 [^45]: Nel tenore della RU 2004 4037.
-[^46]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/426 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^46]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/602 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^47]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch
 [^48]: Regolamento di esecuzione (UE) 2021/1281 della Commissione del 2 agosto 2021 recante modalità di applicazione del regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio per quanto riguarda la buona pratica di farmacovigilanza e il formato, il contenuto e la sintesi del fascicolo di riferimento del sistema di farmacovigilanza per i medicinali veterinari, versione della GU L 279 del 3.8.2021, pag. 15.
 [^49]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch
-[^50]: [RU 2001 3420; 2004 4037 n. I 3, 4057 all. 3 n. 1; 2005 2695 n. II 6; 2007 1961 all. 7 n. 2; 2008 4377 all. 5 n. 1; 2009 2643; 2010 1295, 4039; 2016 277 all. n. 1; 1171 n. I 4; 2017 2787 n. II]
-[^51]: [RU 2001 3010, 2006 4705 n. II 79, 2007 2235 all. n. 2, 2008 1919, 2015 5019 n. I 3]
+[^50]: [RU 2001 3420; 2004 4037 cifra I n. 3, 4057 all. 3 n. 1; 2005 2695 cifra II n. 6; 2007 1961 all. 7 n. 2; 2008 4377 all. 5 n. 1; 2009 2643; 2010 1295, 4039; 2016 277 all. n. 1; 1171 cifra I n. 4; 2017 2787 cifra II]
+[^51]: [RU 2001 3010, 2006 4705 cifra II n. 79, 2007 2235 all. n. 2, 2008 1919, 2015 5019 cifra I n. 3]
 [^52]: [RU 2001 3025]
 [^53]: Le mod. possono essere consultate alla RU 2018 3577.
