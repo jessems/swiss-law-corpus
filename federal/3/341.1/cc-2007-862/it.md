@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/862"
 title: "Ordinanza del 21 novembre 2007 sulle prestazioni della Confederazione nel campo dell'esecuzione delle pene e delle misure (OPPM)"
 short: "OPPM"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2007-862-20240101-it-xml-3.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2007-862-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle prestazioni della Confederazione nel<br>campo dell’esecuzio
 
 (OPPM)
 
-del 21 novembre 2007 (Stato 1° gennaio 2024)
+del 21 novembre 2007 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -133,11 +133,11 @@ Il diritto al sussidio termina:
 
 |  | per unità: | Effettivo di personale determinante in <br>percentuale di occupazione: |  |
 |---|---|---|---|
-| a. Offerta di base | [tab] | [tab] | [tab] |
-| 1. gruppo abitativo socio-pedagogico <br>stazionario | gruppo | 460 % | [tab] |
-| 2. istituto di piccole dimensioni<br>(un gruppo abitativo) | istituto | 100 % | [tab] |
-| 3. gruppo più numeroso in un istituto di <br>piccole dimensioni | posto,<br>dall’11° posto | 10 % | [tab] |
-| b. Offerta supplementare | [tab] |  |  |
+| a. Offerta di base |  |  |  |
+| 1. gruppo abitativo socio-pedagogico <br>stazionario | gruppo | 460 % |  |
+| 2. istituto di piccole dimensioni<br>(un gruppo abitativo) | istituto | 100 % |  |
+| 3. gruppo più numeroso in un istituto di <br>piccole dimensioni | posto,<br>dall’11° posto | 10 % |  |
+| b. Offerta supplementare |  |  |  |
 | 1. gruppo ammissione d’urgenza/diagnosi | gruppo | 200 % |  |
 | 2. carattere chiuso | gruppo | 150 % |  |
 | 3. reparto disciplinare | posto | 10 % |  |
@@ -350,12 +350,7 @@ La Confederazione può concedere sussidi per progetti sperimentali (art. 8 LPPM)
 
 <sup>1</sup> L’UFG prende le decisioni per il riconoscimento del diritto ai sussidi nonché per l’assegnazione e il versamento dei sussidi.
 
-<sup>2</sup>
-
-Gli aiuti finanziari sono assegnati e versati nel singolo caso:
-
-- a. dall’UFG, fino a 3 milioni di franchi;
-- b. dall’UFG d’intesa con l’Amministrazione federale delle finanze, oltre i 3 milioni di franchi.
+<sup>2</sup> ...[^35]
 
 <sup>3</sup> L’UFG firma gli accordi di prestazione con l’autorità cantonale competente.
 
@@ -431,9 +426,9 @@ Se i crediti annui relativi sono insufficienti, l’UFG può ripartire su parecc
 
 ###### Art. 34 Abrogazione del diritto previgente
 
-L’ordinanza del 29 ottobre 1986[^35] sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure è abrogata.
+L’ordinanza del 29 ottobre 1986[^36] sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure è abrogata.
 
-###### Art. 35[^36] Disposizione transitoria della modifica del 22 novembre 2023
+###### Art. 35[^37] Disposizione transitoria della modifica del 22 novembre 2023
 
 La modifica del 22 novembre 2023 si applica a tutte le domande di riconoscimento pendenti al momento della sua entrata in vigore e al calcolo dei sussidi d’esercizio per il 2024.
 
@@ -442,38 +437,39 @@ La modifica del 22 novembre 2023 si applica a tutte le domande di riconoscimento
 L’ordinanza entra in vigore il 1° gennaio 2008.
 
 [^1]: RS 341
-[^2]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^3]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 740).
-[^4]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 740).
-[^5]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^2]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^3]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 740).
+[^4]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 740).
+[^5]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
 [^6]: RS 210
-[^7]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^8]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^9]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^10]: Abrogato dal n. I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4725).
-[^11]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^12]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^13]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^14]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^15]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^16]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^17]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^18]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^19]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^20]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^21]: Abrogato dal n. I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4725).
-[^22]: Nuovo testo giusta il n. II dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^7]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^8]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^9]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^10]: Abrogato dalla cifra I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4725).
+[^11]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^12]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^13]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^14]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^15]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^16]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^17]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^18]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^19]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^20]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^21]: Abrogato dalla cifra I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4725).
+[^22]: Nuovo testo giusta la cifra II dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
 [^23]: RS 172.061
-[^24]: Nuovo testo giusta il n. II dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^25]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^26]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^27]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^28]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^29]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^30]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^31]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^24]: Nuovo testo giusta la cifra II dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^25]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^26]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^27]: Introdotto dalla cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^28]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^29]: Introdotto dalla cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^30]: Introdotto dalla cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^31]: Introdotto dalla cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
 [^32]: RS 311.0
-[^33]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^33]: Introdotto dalla cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
 [^34]: La denominazione è stata adeguata in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 25 apr. 2017. Di questo adeguamento è stato tenuto conto in tutto il presente testo.
-[^35]: [RU 1986 1941, 1989 1857, 1995 217, 1996 2243 I 37, 1999 2387 I 1, 2001 2393, 2004 1419].
-[^36]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 740).
+[^35]: Abrogato dalla cifra I n. 1 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, con effetto dal 1° nov. 2025 (RU 2025 550).
+[^36]: [RU 1986 1941; 1989 1857; 1995 217; 1996 2243 I 37; 1999 2387 I 1; 2001 2393; 2004 1419].
+[^37]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 740).

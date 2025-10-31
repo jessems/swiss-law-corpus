@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/862"
 title: "Verordnung vom 21. November 2007 über die Leistungen des Bundes für den Straf- und Massnahmenvollzug (LSMV)"
 short: "LSMV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-862-20240101-de-xml-3.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2007-862-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Leistungen des Bundes <br>für den Straf- und Massnahmen
 
 (LSMV)
 
-vom 21. November 2007 (Stand am 1. Januar 2024)
+vom 21. November 2007 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -133,11 +133,11 @@ Sie endet:
 
 |  | pro Einheit: | massgebliche<br>Personaldotation <br>in Stellenprozenten: |
 |---|---|---|
-| a. Grundangebot | [tab] | [tab] |
+| a. Grundangebot |  |  |
 | 1. stationäre sozialpädagogische Wohngruppe | Gruppe | 460 % |
 | 2. Kleinsteinrichtung<br>(eine Wohngruppe) | Einrichtung | 100 % |
 | 3. erhöhte Gruppengrösse der<br>Kleinsteinrichtung | Platz,<br>ab 11. Platz | 10 % |
-| b. Zusatzangebot | [tab] | [tab] |
+| b. Zusatzangebot |  |  |
 | 1. Notaufnahmegruppe/Abklärung | Gruppe | 200 % |
 | 2. Geschlossenheit | Gruppe | 150 % |
 | 3. Disziplinarabteilung | Platz | 10 % |
@@ -350,12 +350,7 @@ Der Bund kann Beiträge an Modellversuche (Art. 8 LSMG) gewähren, insbesondere 
 
 <sup>1</sup> Das BJ trifft die Verfügungen über die Anerkennung der Beitragsberechtigung und über die Zusprechung und Ausrichtung von Beiträgen.
 
-<sup>2</sup>
-
-Finanzhilfen werden im Einzelfall zugesprochen und ausbezahlt:
-
-- a. bis 3 Millionen Franken: vom BJ allein;
-- b. über 3 Millionen Franken: vom BJ im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
+<sup>2</sup> …[^35]
 
 <sup>3</sup> Das BJ unterzeichnet die Leistungsvereinbarungen mit der zuständigen kantonalen Behörde.
 
@@ -431,9 +426,9 @@ Reichen die jährlichen Kredite für die Zusicherung von Baubeiträgen nicht aus
 
 ###### Art. 34 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. Oktober 1986[^35] über die Leistungen des Bundes für den Straf- und Massnahmenvollzug wird aufgehoben.
+Die Verordnung vom 29. Oktober 1986[^36] über die Leistungen des Bundes für den Straf- und Massnahmenvollzug wird aufgehoben.
 
-###### Art. 35[^36] Übergangsbestimmung zur Änderung vom 22. November 2023
+###### Art. 35[^37] Übergangsbestimmung zur Änderung vom 22. November 2023
 
 Die Änderung vom 22. November 2023 findet auf alle zum Zeitpunkt ihres Inkrafttretens hängigen Gesuche um Anerkennung und auf die Berechnung der Betriebsbeiträge für das Jahr 2024 Anwendung.
 
@@ -475,5 +470,6 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^32]: SR 311.0
 [^33]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
 [^34]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 25. April 2017 angepasst. Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^35]: [AS 1986 1941; 1989 1857; 1995 217 Ziff. I 1; 1996 2243 Ziff. I 37; 1999 2387 Ziff. I 1; 2001 2393; 2004 1419]
-[^36]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 740).
+[^35]: Aufgehoben durch Ziff. I 1 der V vom 27. Aug. 2025 über die Aufhebung des Erfordernisses der Zustimmung oder der Anhörung des EFD oder der ESTV betreffend zwölf Subventionen, mit Wirkung seit 1. Nov. 2025 (AS 2025 550).
+[^36]: [AS 1986 1941; 1989 1857; 1995 217 Ziff. I 1; 1996 2243 Ziff. I 37; 1999 2387 Ziff. I 1; 2001 2393; 2004 1419]
+[^37]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 740).
