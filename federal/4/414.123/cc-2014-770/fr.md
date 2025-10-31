@@ -4,8 +4,8 @@ sr: "414.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/770"
 title: "Ordonnance du 5 décembre 2014 sur les finances et la comptabilité du domaine des EPF"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-770-20220101-fr-xml-5.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-770-20251101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur les finances et la comptabilité du domaine des EPF
 
-du 5 décembre 2014 (État le 1<sup>er</sup> janvier 2022)
+du 5 décembre 2014 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -115,7 +115,7 @@ Les éléments de fortune sont inscrits à l’actif si les conditions suivantes
 
 <sup>1</sup> Les principes d’évaluation reposent sur les dispositions des normes IPSAS.
 
-<sup>2</sup> Les biens culturels, tels que les collections artistiques, didactiques et historiques ainsi que les bibliothèques, ne doivent pas être inscrits à l’actif.
+<sup>2</sup> …[^6]
 
 <sup>3</sup> Les éléments de fortune et les engagements similaires doivent être regroupés dans des classes. Les mêmes principes d’évaluation s’appliquent au sein d’une classe.
 
@@ -342,7 +342,7 @@ Le Conseil des EPF règle les principes de la gestion des risques applicables au
 
 <sup>2</sup>
 
-Si un dommage survenant au Conseil des EPF, dans les EPF ou dans les établissements de recherche met en péril l’accomplissement des tâches que la législation fédérale et les objectifs stratégiques[^6] leur confient, le Conseil des EPF, après avoir consulté l’Administration fédérale des finances (AFF), demande au Département fédéral de l’économie, de la formation et de la recherche (DEFR) à l’intention du Conseil fédéral:
+Si un dommage survenant au Conseil des EPF, dans les EPF ou dans les établissements de recherche met en péril l’accomplissement des tâches que la législation fédérale et les objectifs stratégiques[^7] leur confient, le Conseil des EPF, après avoir consulté l’Administration fédérale des finances (AFF), demande au Département fédéral de l’économie, de la formation et de la recherche (DEFR) à l’intention du Conseil fédéral:
 
 - a. une modification des objectifs stratégiques, ou
 - b. une augmentation de la contribution financière de la Confédération et, si nécessaire, du plafond des dépenses.
@@ -369,7 +369,7 @@ Le Conseil des EPF informe le Secrétariat général du DEFR et l’AFF des évo
 
 <sup>4</sup> Il peut publier le budget dans un rapport.
 
-## Chapitre 4a[^7] Usage par des tiers de biens-fonds propriété de la Confédération (art. 34b<sup>bis</sup> et 35b de la loi sur les EPF)
+## Chapitre 4a[^8] Usage par des tiers de biens-fonds propriété de la Confédération (art. 34b<sup>bis</sup> et 35b de la loi sur les EPF)
 
 ###### Art. 33a Types de cession de l’usage
 
@@ -412,7 +412,7 @@ Les EPF et les établissements de recherche peuvent céder à des tiers l’usag
 
 ###### Art. 33d Cession pour un usage temporaire par des tiers jusqu’à la vente
 
-Lorsque les EPF et les établissements de recherche n’ont pas besoin de biens-fonds propriété de la Confédération pour l’usage prévu aux art. 33*b* ou 33*c*, ces biens sont vendus conformément à l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération[^8]. Leur usage peut être cédé temporairement à des tiers jusqu’à la conclusion de la vente.
+Lorsque les EPF et les établissements de recherche n’ont pas besoin de biens-fonds propriété de la Confédération pour l’usage prévu aux art. 33*b* ou 33*c*, ces biens sont vendus conformément à l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération[^9]. Leur usage peut être cédé temporairement à des tiers jusqu’à la conclusion de la vente.
 
 ###### Art. 33e Revenus de l’usage par des tiers
 
@@ -440,7 +440,7 @@ Lorsque les EPF et les établissements de recherche n’ont pas besoin de biens-
 
 Les prestations des services fédéraux en faveur du domaine des EPF ainsi que les prestations des EPF ou des établissements de recherche en faveur d’autres unités de l’administration fédérale sont facturées réciproquement.
 
-###### Art. 36[^9]
+###### Art. 36[^10]
 
 ###### Art. 37 Sûretés
 
@@ -463,21 +463,21 @@ Les sûretés sont fournies sous forme:
 
 ###### Art. 38 Abrogation d’un autre acte
 
-L’ordonnance du Conseil des EPF du 5 février 2004 sur la comptabilité du domaine des EPF[^10] est abrogée.
+L’ordonnance du Conseil des EPF du 5 février 2004 sur la comptabilité du domaine des EPF[^11] est abrogée.
 
 ###### Art. 39 Modification d’autres actes
 
-…[^11]
+…[^12]
 
 ###### Art. 40 Disposition transitoire
 
 Le Conseil des EPF peut fixer des différences par rapport aux normes IPSAS pour les deux premiers exercices comptables qui suivent l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 40a[^12] Disposition transitoire de la modification du 5 avril 2017
+###### Art. 40a[^13] Disposition transitoire de la modification du 5 avril 2017
 
 Aucune part des revenus visés à l’art. 2*b*, al. 1, ne doit être versée pour l’année 2017.
 
-###### Art. 40b[^13] Disposition transitoire relative à la modification du 4 novembre 2020
+###### Art. 40b[^14] Disposition transitoire relative à la modification du 4 novembre 2020
 
 <sup>1</sup> Les contrats de droit de superficie existant au moment de l’entrée en vigueur de la modification du 4 novembre 2020 peuvent être maintenus et ne doivent pas être adaptés à la réglementation prévue aux art. 33*b* à 33*d*.
 
@@ -514,11 +514,12 @@ Annexe 2
 [^3]: Introduit par le ch. I de l’O du 7 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3227).
 [^4]: Introduit par le ch. II de l’O du 5 avr. 2017 (RO 2017 2555). Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 605).
 [^5]: www.ifac.org/fr/public-sector
-[^6]: Nouvelle expression selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555). Il a été tenu compte de cette mod. dans tout le texte.
-[^7]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4987).
-[^8]: RS 172.010.21
-[^9]: Abrogé par le ch.II de l’O du 5 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2555).
-[^10]: [RO 2004 3309]
-[^11]: Les mod. peuvent être consultées au RO 2014 4579.
-[^12]: Introduit par le ch. II de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
-[^13]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4987).
+[^6]: Abrogé par le ch. I de l’O du 19 sept. 2025, avec effet au 1er nov. 2025 (RO 2025 584).
+[^7]: Nouvelle expression selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4987).
+[^9]: RS 172.010.21
+[^10]: Abrogé par le ch.II de l’O du 5 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2555).
+[^11]: [RO 2004 3309]
+[^12]: Les mod. peuvent être consultées au RO 2014 4579.
+[^13]: Introduit par le ch. II de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555).
+[^14]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4987).

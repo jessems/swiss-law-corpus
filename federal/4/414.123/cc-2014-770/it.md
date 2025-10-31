@@ -4,8 +4,8 @@ sr: "414.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/770"
 title: "Ordinanza del 5 dicembre 2014 sulle finanze e sulla contabilità nel settore dei PF"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2014-770-20220101-it-xml-5.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2014-770-20251101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sulle finanze e sulla contabilità nel settore dei PF
 
-del 5 dicembre 2014 (Stato 1° gennaio 2022)
+del 5 dicembre 2014 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -115,7 +115,7 @@ Gli elementi patrimoniali sono iscritti a bilancio come attivi se:
 
 <sup>1</sup> I principi di valutazione si basano sulle prescrizioni dell’IPSAS.
 
-<sup>2</sup> Non sono da iscrivere all’attivo i beni culturali come le collezioni d’arte e didattiche, le collezioni storiche e le biblioteche.
+<sup>2</sup> ...[^6]
 
 <sup>3</sup> Secondo il loro genere, gli elementi patrimoniali e gli impegni sono riuniti in classi. All’interno di una classe si applicano gli stessi principi di valutazione.
 
@@ -342,7 +342,7 @@ Il Consiglio dei PF disciplina mediante istruzioni i principi della gestione dei
 
 <sup>2</sup>
 
-Qualora nel Consiglio dei PF, nei PF o negli istituti di ricerca sopravvenga un sinistro che compromette l’adempimento dei compiti stabiliti nella legislazione federale e negli obiettivi strategici[^6], il Consiglio dei PF, previa consultazione dell’Amministrazione federale delle finanze (AFF), propone al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) all’attenzione del Consiglio federale:
+Qualora nel Consiglio dei PF, nei PF o negli istituti di ricerca sopravvenga un sinistro che compromette l’adempimento dei compiti stabiliti nella legislazione federale e negli obiettivi strategici[^7], il Consiglio dei PF, previa consultazione dell’Amministrazione federale delle finanze (AFF), propone al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) all’attenzione del Consiglio federale:
 
 - a. un adeguamento degli obiettivi strategici; o
 - b. un aumento del contributo finanziario della Confederazione ed eventualmente del limite di spesa.
@@ -369,7 +369,7 @@ Il Consiglio dei PF informa la Segreteria generale del DEFR e l’AFF in caso di
 
 <sup>4</sup> Può pubblicare il preventivo in un rapporto.
 
-## Capitolo 4a:[^7] Utilizzazione da parte di terzi di fondi di proprietà della Confederazione (art. 34b<sup>bis</sup> e 35b legge sui PF)
+## Capitolo 4a:[^8] Utilizzazione da parte di terzi di fondi di proprietà della Confederazione (art. 34b<sup>bis</sup> e 35b legge sui PF)
 
 ###### Art. 33a Modalità
 
@@ -412,7 +412,7 @@ Al di fuori dell’adempimento dei propri compiti e obiettivi strategici, i PF e
 
 ###### Art. 33d Trasferimento a terzi per uso temporaneo fino alla vendita
 
-I fondi di proprietà della Confederazione di cui i PF e gli istituti di ricerca non necessitano più né per uso proprio né per un’utilizzazione secondo l’articolo 33*b* o 33*c* sono venduti conformemente all’ordinanza del 5 dicembre 2008[^8] sulla gestione immobiliare e la logistica della Confederazione. Fino al completamento della vendita possono essere trasferiti a terzi per uso temporaneo.
+I fondi di proprietà della Confederazione di cui i PF e gli istituti di ricerca non necessitano più né per uso proprio né per un’utilizzazione secondo l’articolo 33*b* o 33*c* sono venduti conformemente all’ordinanza del 5 dicembre 2008[^9] sulla gestione immobiliare e la logistica della Confederazione. Fino al completamento della vendita possono essere trasferiti a terzi per uso temporaneo.
 
 ###### Art. 33e Ricavi dall’utilizzazione da parte di terzi
 
@@ -440,7 +440,7 @@ I fondi di proprietà della Confederazione di cui i PF e gli istituti di ricerca
 
 Le prestazioni fornite dai servizi della Confederazione al settore dei PF e le prestazioni fornite dai PF o dagli istituti di ricerca ad altri servizi dell’Amministrazione federale sono fatturate reciprocamente.
 
-###### Art. 36[^9]
+###### Art. 36[^10]
 
 ###### Art. 37 Garanzie
 
@@ -463,21 +463,21 @@ Le garanzie sono fornite in forma di:
 
 ###### Art. 38 Abrogazione di un altro atto normativo
 
-L’ordinanza del Consiglio dei PF del 5 febbraio 2004[^10] sulla contabilità nel settore dei PF è abrogata.
+L’ordinanza del Consiglio dei PF del 5 febbraio 2004[^11] sulla contabilità nel settore dei PF è abrogata.
 
 ###### Art. 39 Modifica di altri atti normativi
 
-...[^11]
+...[^12]
 
 ###### Art. 40 Disposizione transitoria
 
 Il Consiglio dei PF può stabilire deroghe agli IPSAS per la presentazione dei conti nei primi due anni successivi all’entrata in vigore della presente ordinanza.
 
-###### Art. 40a[^12] Disposizione transitoria relativa alla modifica del 5 aprile 2017
+###### Art. 40a[^13] Disposizione transitoria relativa alla modifica del 5 aprile 2017
 
 Per il 2017 non sono versati ricavi secondo l’articolo 2*b*capoverso 1.
 
-###### Art. 40b[^13] Disposizione transitoria della modifica del 4 novembre 2020
+###### Art. 40b[^14] Disposizione transitoria della modifica del 4 novembre 2020
 
 <sup>1</sup> I contratti di diritto di superficie esistenti all’entrata in vigore della modifica del 4 novembre 2020 rimangono in essere e non devono essere adeguati secondo quanto previsto negli articoli 33*b*–33*d.*
 
@@ -510,15 +510,16 @@ Allegato 2
 | 35, 36, 37, 38 | 1. Le partecipazioni a persone giuridiche sono integrate e pubblicate nei conti annuali consolidati del settore dei PF, del Consiglio dei PF, dei PF e degli istituti di ricerca a partire da un totale di bilancio di 5,0 milioni di franchi (per le unità controllate: IPSAS 35) o da una quota di capitale proprio di 2,0 milioni di franchi (per unità sulle quali è esercitata un’influenza importante: IPSAS 36; per unità controllate congiuntamente: IPSAS 37). Per le persone giuridiche che non soddisfano i criteri menzionati, il numero complessivo e il totale delle somme di bilancio sono da indicare nell’allegato.2. Le partecipazioni a società semplici sono integrate e pubblicate nei conti annuali consolidati del settore dei PF, del Consiglio dei PF, dei PF e degli istituti di ricerca a partire da una cifra d’affari annua di 0,5 milioni di franchi o da un totale di bilancio di 5 milioni di franchi. Per le altre società semplici, ad eccezione delle società semplici che eseguono mandati di ricerca congiunti (cooperazioni nell’ambito della ricerca), il numero complessivo e il totale delle somme di bilancio sono da indicare nell’allegato.3. Le partecipazioni che superano i valori soglia di cui ai numeri 1 e 2 per due anni consecutivi devono essere integrate e pubblicate l’anno successivo nei conti annuali consolidati del settore dei PF, del Consiglio dei PF, dei PF e degli istituti di ricerca.4. Le partecipazioni che sono state integrate e pubblicate almeno una volta nei conti annuali consolidati del settore dei PF, del Consiglio dei PF, dei PF e degli istituti di ricerca devono continuare a essere integrate e pubblicate nei conti annuali anche nel caso in cui siano inferiori a tali valori soglia. |
 
 [^1]: RS 414.110
-[^2]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 4987).
-[^3]: Introdotto dal n. I dell’O del 7 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3227).
-[^4]: Introdotto dal n. II dell’O del 5 apr. 2017 (RU 2017 2555). Nuovo testo giusta il n. I dell’O del 1° ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 605).
+[^2]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 4987).
+[^3]: Introdotto dalla cifra I dell’O del 7 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3227).
+[^4]: Introdotto dalla cifra II dell’O del 5 apr. 2017 (RU 2017 2555). Nuovo testo giusta la cifra I dell’O del 1° ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 605).
 [^5]: www.ifac.org/public-sector
-[^6]: Nuova espr. giusta il n. II dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555). Di detta mod. é tenuto conto in tutto il presente testo.
-[^7]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 4987).
-[^8]: RS 172.010.21
-[^9]: Abrogato dal n. II dell’O del 5 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2555).
-[^10]: [RU 2004 3309]
-[^11]: Le mod. possono essere consultate alla RU 2014 4579.
-[^12]: Introdotto dal n. II dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
-[^13]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 4987).
+[^6]: Abrogato dalla cifra I dell’O del 19 set. 2025, con effetto dal 1° nov. 2025 (RU 2025 584).
+[^7]: Nuova espr. giusta la cifra II dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555). Di detta mod. é tenuto conto in tutto il presente testo.
+[^8]: Introdotto dalla cifra I dell’O del 4 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 4987).
+[^9]: RS 172.010.21
+[^10]: Abrogato dalla cifra II dell’O del 5 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2555).
+[^11]: [RU 2004 3309]
+[^12]: Le mod. possono essere consultate alla RU 2014 4579.
+[^13]: Introdotto dalla cifra II dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
+[^14]: Introdotto dalla cifra I dell’O del 4 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 4987).
