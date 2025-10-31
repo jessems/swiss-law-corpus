@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "de"
-version: "2024-12-01"
-source: "https://www.lexfind.ch/tolv/248079/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 610.11
 Ausführungsreglement zum Gesetz über den Finanzhaushalt
 des Staates (FHR)
-vom 12.03.1996 (Fassung in Kraft getreten am 01.12.2024)
+vom 12.03.1996 (Fassung in Kraft getreten am 01.11.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 25. November 1994 über den Finanzhaushalt des
@@ -676,6 +676,14 @@ a) vom Staatsrat, wenn der Betrag 100'000 Franken übersteigt;
 b) von den Direktionen sowie Anstalten, wenn der Betrag zwischen 50'000
 und 100'000 Franken liegt;
 c) von den Dienststellen, wenn der Betrag 50'000 Franken nicht übersteigt.
+2
+Werden Investitionsausgaben im Rahmen eines Projekts getätigt, für das der
+Grosse Rat einen Verpflichtungskredit genehmigt hat, so obliegen die Vergabeentscheidungen grundsätzlich der zuständigen Dienststelle. In den folgenden Fällen müssen sie jedoch vorab vom Staatsrat genehmigt werden:
+a) Vergaben von Liefer- und Dienstleistungsaufträgen ab 500'000 Franken
+inkl. MwSt;
+b) Vergaben von Bauaufträgen ab 2'000'000 Franken inkl. MwSt;
+c) Nachträge oder kumulierte Nachträge, die zu einer Überschreitung des
+ursprünglich vergebenen Betrags um mehr als 50 % führen.
 Art. 30
 Weiterübertragung von Befugnissen – Grundsatz
 1
@@ -684,10 +692,18 @@ Art. 31
 Weiterübertragung von Befugnissen – Voraussetzungen
 1
 Die Weiterübertragung von Befugnissen muss schriftlich erfolgen.
-2
+
+14
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Der Entscheid über die Befugnisübertragung steckt den Rahmen der Befugnisse ab und bezeichnet die Personen, die befugt sind, Ausgabenverpflichtungen einzugehen.
 3
 Eine Kopie des Entscheides über die Befugnisübertragung wird der Finanzverwaltung und dem Finanzinspektorat zugestellt.
+2
+
 Art. 32
 Entzug der Befugnisse
 1
@@ -696,17 +712,9 @@ und 29 ganz oder teilweise entziehen.
 2
 Eine Direktion kann die Finanzkompetenzen, die sie einer Dienststelle oder
 einer Anstalt übertragen hat, jederzeit ganz oder teilweise entziehen.
-
-14
-
-610.11
-
-Finanzhaushalt des Staates – R
-
+3
 Der Entscheid über den Entzug der Befugnisse wird der Finanzverwaltung
 und dem Finanzinspektorat mitgeteilt.
-3
-
 6.2
 
 Zeichnung der Zahlungsanweisungen und der
@@ -719,8 +727,9 @@ Bevor die Anstalten und Dienststellen eine Zahlungsanweisung mit Belegen
 weiterleiten, müssen sie alle formellen und sachlichen internen Kontrollen
 vornehmen.
 Art. 34
+
 Direktionen und Anstalten
-1
+
 Alle von den Dienststellen ausgestellten Zahlungsanweisungen von über
 50'000 Franken werden vom Direktionsvorsteher gegengezeichnet. Er kann
 diese Befugnis seinem Generalsekretär oder seinem Verwaltungschef übertragen. Er kann die Grenze von 50'000 Franken jederzeit herabsetzen oder
@@ -731,17 +740,29 @@ Für die Anstalten werden alle Zahlungsanweisungen vom Direktor der Anstalt und 
 3
 Bei Verhinderung ist der Stellvertreter des Direktionsvorstehers, bei dessen
 Abwesenheit ein anderer Direktionsvorsteher oder der vom Direktor der Anstalt bezeichnete Stellvertreter zur Zeichnung befugt.
-Art. 35
-Dienststellen
 1
+
+Art. 35
+
+Dienststellen
+
 Der Dienstchef und sein Stellvertreter oder eine vom Direktionsvorsteher
 bezeichnete Person zeichnen Zahlungsaufträge in einem Betrag von bis zu
 50'000 Franken.
-2
+1
+
+15
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Der Dienstchef zeichnet Zahlungsaufträge in einem Betrag von über 50'000
 Franken zusammen mit dem Direktionsvorsteher.
 3
 Ist ein Dienstchef oder sein Stellvertreter verhindert, so ist ein vom Direktionsvorsteher bezeichneter Ersatz zur Zeichnung befugt.
+2
+
 Art. 36
 Einnahmenverzeichnisse
 1
@@ -750,12 +771,6 @@ Art. 37
 Unterschriftenprobe
 1
 Jede Behörde, die über Finanzkompetenzen verfügt, übergibt der Finanzverwaltung und dem Finanzinspektorat eine Unterschriftenprobe.
-15
-
-610.11
-
-Finanzhaushalt des Staates – R
-
 6.3
 
 Haushaltsführung
@@ -789,6 +804,12 @@ Finanzdirektion (Art. 46 Abs. 1 FHG) – Zahlungsverkehr (Bst. f)
 Die Finanzverwaltung gewährleistet den Zahlungsverkehr des Staates. Sie
 kann diese Aufgabe gewissen Anstalten übertragen und ihnen zu diesem
 Zweck Vorschüsse gewähren.
+16
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Art. 42
 Finanzdirektion (Art. 46 Abs. 1 FHG) – Liquide Mittel (Bst. g)
 1
@@ -799,13 +820,6 @@ Art. 43
 Finanzdirektion (Art. 46 Abs. 1 FHG) – Zahlungssperre (Bst. g)
 1
 Wenn der Stand der Tresorerie es erfordert, kann die Finanzdirektion beschliessen, die Zahlungskredite vorübergehend zu sperren.
-
-16
-
-610.11
-
-Finanzhaushalt des Staates – R
-
 Art. 44
 Finanzdirektion (Art. 46 Abs. 1 FHG) – Bewilligung (Bst. k)
 1
@@ -838,6 +852,13 @@ oder einer Dienststelle grundsätzlich nicht von derselben Person ausgeübt
 werden.
 2
 Die Person, die die Zahlungsanweisung erteilt, kann nicht das Amt des Kassiers oder des Buchhalters übernehmen.
+
+17
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Art. 48
 
 Anstalten und Dienststellen (Art. 47 Abs. 1 FHG) – Kontrolle
@@ -853,13 +874,6 @@ Sie kontrollieren jeden Voranschlagskredit insbesondere auf:
 a) den Kreditsaldo;
 b) den Stand der eingegangenen Ausgabenverpflichtungen und ihre voraussichtliche Fälligkeit;
 c) das Gesamtvolumen der geleisteten Zahlungen.
-
-17
-
-610.11
-
-Finanzhaushalt des Staates – R
-
 7
 
 Finanzkontrolle
@@ -888,6 +902,13 @@ stellvertretenden Direktionsvorsteher zugestellt.
 Der Kontrollbericht wird vom Inspektor unterzeichnet, der die Revision
 durchgeführt hat. Er wird vom Vorsteher des Finanzinspektorates visiert, der
 damit bestätigt, davon Kenntnis genommen und den Inhalt genehmigt zu haben.
+
+18
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Art. 52
 Feststellung von Unregelmässigkeiten (Art. 55 FHG)
 1
@@ -905,12 +926,6 @@ Art. 53
 Art. 54
 
 …
-
-18
-
-610.11
-
-Finanzhaushalt des Staates – R
 
 Art. 55
 Aufhebung bisherigen Rechts
@@ -1233,6 +1248,8 @@ Beschluss
 04.11.2014
 14.12.2021
 10.12.2024
+06.10.2025
+06.10.2025
 
 Berührtes Element
 Art. 14
@@ -1259,6 +1276,8 @@ Anhang 2
 Art. 1
 Art. 1 Abs. 3, d)
 Anhang 1
+Art. 29 Abs. 2
+Anhang 2
 
 Änderungstyp
 geändert
@@ -1284,6 +1303,8 @@ eingefügt
 Inhalt geändert
 geändert
 geändert
+Inhalt geändert
+eingefügt
 Inhalt geändert
 
 Inkrafttreten
@@ -1311,6 +1332,8 @@ Inkrafttreten
 01.01.2015
 01.01.2022
 01.12.2024
+01.11.2025
+01.11.2025
 
 Quelle (ASF seit 2002)
 2010_161
@@ -1337,6 +1360,8 @@ Quelle (ASF seit 2002)
 2014_080
 2021_186
 2024_102
+2025_074
+2025_074
 
 Inkrafttreten
 01.07.1996
@@ -1358,8 +1383,6 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2003
-01.01.2011
-01.01.2011
 
 Quelle (ASF seit 2002)
 BL/AGS 1996 f 149 / d 151
@@ -1381,8 +1404,6 @@ BL/AGS 1996 f 149 / d 151
 2010_161
 2010_161
 2002_120
-2010_161
-2010_161
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1405,8 +1426,6 @@ Art. 9
 Art. 9a
 Art. 10
 Art. 11
-Art. 12
-Art. 13
 
 Änderungstyp
 Grunderlass
@@ -1426,8 +1445,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
-geändert
 geändert
 geändert
 
@@ -1451,8 +1468,6 @@ Beschluss
 21.12.2010
 21.12.2010
 14.11.2002
-21.12.2010
-21.12.2010
 
 21
 
@@ -1460,6 +1475,8 @@ Beschluss
 
 Finanzhaushalt des Staates – R
 Berührtes Element
+Art. 12
+Art. 13
 Art. 13a
 Art. 14
 Art. 17
@@ -1491,6 +1508,7 @@ Abschnitt 6
 Art. 28
 Art. 28
 Art. 29
+Art. 29 Abs. 2
 Art. 31
 Art. 32
 Art. 34
@@ -1509,31 +1527,31 @@ Art. 51
 Art. 53
 Art. 54
 Anhang 1
-Anhang 1
-Anhang 2
 
 Änderungstyp
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
 geändert
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1544,6 +1562,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1562,41 +1581,42 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
-Inhalt geändert
-Titel und Inhalt geändert
 
 Beschluss
 21.12.2010
 21.12.2010
 21.12.2010
 21.12.2010
-14.11.2002
-08.11.2005
 21.12.2010
-14.11.2002
 21.12.2010
 14.11.2002
 08.11.2005
-08.11.2005
-08.11.2005
-21.12.2010
-08.11.2005
-21.12.2010
-08.11.2005
-21.12.2010
-20.05.2008
-20.05.2008
-20.05.2008
-20.05.2008
-20.05.2008
-20.05.2008
-21.12.2010
-21.12.2010
-21.12.2010
 21.12.2010
 14.11.2002
 21.12.2010
 14.11.2002
+08.11.2005
+08.11.2005
+08.11.2005
+21.12.2010
+08.11.2005
+21.12.2010
+08.11.2005
+21.12.2010
+20.05.2008
+20.05.2008
+20.05.2008
+20.05.2008
+20.05.2008
+20.05.2008
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+14.11.2002
+21.12.2010
+14.11.2002
+06.10.2025
 14.11.2002
 14.11.2002
 14.11.2002
@@ -1615,8 +1635,6 @@ Beschluss
 21.12.2010
 21.12.2010
 21.12.2010
-10.12.2024
-14.11.2002
 
 22
 
@@ -1625,33 +1643,36 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2003
-01.01.2006
 01.01.2011
-01.01.2003
 01.01.2011
 01.01.2003
 01.01.2006
-01.01.2006
-01.01.2006
-01.01.2011
-01.01.2006
-01.01.2011
-01.01.2006
-01.01.2011
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2011
 01.01.2003
 01.01.2011
 01.01.2003
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2011
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2003
+01.01.2011
+01.01.2003
+01.11.2025
 01.01.2003
 01.01.2003
 01.01.2003
@@ -1670,41 +1691,42 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.12.2024
-01.01.2003
 
 Quelle (ASF seit 2002)
 2010_161
 2010_161
 2010_161
 2010_161
-2002_120
-2005_112
 2010_161
-2002_120
 2010_161
 2002_120
 2005_112
-2005_112
-2005_112
-2010_161
-2005_112
-2010_161
-2005_112
-2010_161
-2008_055
-2008_055
-2008_055
-2008_055
-2008_055
-2008_055
-2010_161
-2010_161
-2010_161
 2010_161
 2002_120
 2010_161
 2002_120
+2005_112
+2005_112
+2005_112
+2010_161
+2005_112
+2010_161
+2005_112
+2010_161
+2008_055
+2008_055
+2008_055
+2008_055
+2008_055
+2008_055
+2010_161
+2010_161
+2010_161
+2010_161
+2002_120
+2010_161
+2002_120
+2025_074
 2002_120
 2002_120
 2002_120
@@ -1723,26 +1745,42 @@ Quelle (ASF seit 2002)
 2010_161
 2010_161
 2010_161
-2024_102
-2002_120
 
 610.11
 
 Finanzhaushalt des Staates – R
 Berührtes Element
+Anhang 1
+Anhang 2
+Anhang 2
 Anhang 2
 
 Änderungstyp
 Inhalt geändert
+Titel und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 Beschluss
+10.12.2024
+14.11.2002
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.12.2024
+2024_102
+01.01.2003
+2002_120
+
 21.12.2010
+06.10.2025
+
+01.01.2011
+01.11.2025
 
 23
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2011
 2010_161
+2025_074
 
 610.11
 
@@ -1890,23 +1928,55 @@ ANHANG 2
 Finanzkompetenzen (Abschnitt 6)
 
 Finanzkompetenzen des Staatsrates, der Direktionen, Anstalten und
-Dienststellen für Ausgabenverpflichtungen und Unterschriften gemäss
-FHR:
+Dienststellen für Ausgabenverpflichtungen und Unterschriften gemäss FHR:
+Ausgabenverpflichtung ohne
+Rückgriff auf die
+Subdelegation
+
+Unterschriftsberechtigung ohne
+Rückgriff auf die
+Subdelegation
+
+Ausgaben der
+Investitionsrechnung
+
+ 100'000 Franken
+
+Vergaben im
+Rahmen eines
+Projekts, das von
+einem
+Verpflichtungskredit
+des Grossen Rates
+gedeckt ist
+
+≥ 500'000 Franken
+für Liefer/Dienstleistungsauf
+träge;
+
+StR: keine
+Kompetenzen für
+Unterschrift der
+Zahlungsaufträge
 
 Organ
 
 Art der Ausgaben
 
-Ausgabenverpflichtung ohne
-Rückgriff auf die
-Subdelegation
-
 Staatsrat
 
-Ausgaben der
-Investitionsrechnung
+≥ 2'000'000
+Franken für
+Bauaufträge;
+Nachträge, die zu
+einer
+Überschreitung des
+ursprünglich
+vergebenen
+Betrags um mehr
+als 50 % führen
 
->100 000
+Direktionen
 
 Aufwand der
 Erfolgsrechnung
@@ -1919,26 +1989,51 @@ keine Ausgabenverpflichtung (Art.
 Ausgaben der
 Investitionsrechnung
 
-50 001 – 100 000
+50'001 – 100'000
+Franken
 
 Aufwand der
 Erfolgsrechnung
 (Beiträge
 inbegriffen) wie:
- neue im Sinne von
+• neue im Sinne von
 Art. 23 FHG
- oder Klasse 31
-«Sach- und übriger
-Betriebsaufwand»
 
-> 50 000
+ 50'000 Franken
 (Art. 28 Abs. 1
 und Art. 29)
+
+1
+
+Direktionsvorsteher:
+Zahlungsauftrag der
+Dienststellen von
+mehr als 50'000
+Franken, vorgängig
+unterschrieben durch
+den Dienstchef oder
+Stellvertreter (Art.
+34 Abs. 1)
+
+610.11
+
+Finanzhaushalt des Staates – R
+
+Organ
+
+Ausgabenverpflichtung ohne
+Rückgriff auf die
+Subdelegation
+
+Unterschriftsberechtigung ohne
+Rückgriff auf die
+Subdelegation
 
 Ausgaben der
 Investitionsrechnung
 
-50 001 – 100 000
+50'001 – 100'000
+Franken
 
 Aufwand der
 Erfolgsrechnung
@@ -1952,70 +2047,17 @@ Direktion
 (Art. 28 Abs. 3
 und Art. 29)
 
-Direktionen
-
-Anstalten
-
-1
-
-Unterschriftsberechtigung ohne
-Rückgriff auf die
-Subdelegation
-StR: keine
-Kompetenzen für
-Unterschrift der
-Zahlungsaufträge
-
-Direktionsvorsteher:
-Zahlungsauftrag der
-Dienststellen von
-mehr als 50 000
-Franken, vorgängig
-unterschrieben durch
-den Dienstchef oder
-Stellvertreter (Art.
-34 Abs. 1)
-
 Anstaltsdirektor und
 sein Stellvertreter:
 alle
 Zahlungsaufträge
 (Art. 34 Abs. 2)
 
-610.11
-
-Finanzhaushalt des Staates – R
-Ausgabenverpflichtung ohne
-Rückgriff auf die
-Subdelegation
-
-Unterschriftsberechtigung ohne
-Rückgriff auf die
-Subdelegation
-Dienstchef und
-Stellvertreter oder
-eine andere Person:
-Zahlungsaufträge
-von 50 000 Franken
-oder weniger;
-Dienstchef oder
-Stellvertreter mit
-Direktionsvorsteher:
-Zahlungsaufträge
-von über 50 000
-Franken (Art. 35
-Abs. 1 und Abs. 2)
-
-Organ
-
-Art der Ausgaben
-
-Dienststellen
-
 Ausgaben der
 Investitionsrechnung
 
-50 000 u. weniger
+50'000 Franken u.
+weniger
 
 Aufwand der
 Erfolgsrechnung
@@ -2024,15 +2066,59 @@ inbegriffen)
 
 keine Grenze
 
- Neue Aufwände
- Aufwand Klasse
-31 «Sach- und
-übriger
+• Neue Aufwände
+• Aufwand Klasse 31
+«Sach- und übriger
 Betriebsaufwand»
 
-50 000 und
-weniger
+50'000 Franken
+und weniger
 (Art. 28 Abs. 2
 und Art. 29)
+
+Art der Ausgaben
+• oder Klasse 31
+«Sach- und übriger
+Betriebsaufwand»
+
+Anstalten
+
+Dienststellen
+
+Dienstchef und
+Stellvertreter oder
+eine andere Person:
+Vergaben im
+< 500'000 Franken Zahlungsaufträge
+Rahmen eines
+für Liefervon 50'000 Franken
+Projekts, das von
+/Dienstleistungsauf oder weniger;
+einem
+träge;
+Dienstchef oder
+Verpflichtungskredit
+Stellvertreter mit
+des Grossen Rates
+< 2'000’000
+Direktionsvorsteher:
+gedeckt ist,
+Franken für
+Zahlungsaufträge
+vorbehaltlich der
+Bauaufträge;
+von über 50'000
+Ausnahmen, die in
+Franken (Art. 35
+die Zuständigkeit des Nachträge, sofern
+Abs. 1 und Abs. 2)
+Staatsrats fallen.
+diese nicht zu
+einer
+Überschreitung
+von mehr als 50 %
+des ursprünglich
+vergebenen
+Betrags führen.
 
 2
