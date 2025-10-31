@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "105.235.1"
 title: "Regierungsratsbeschluss über den Beitritt zu den Vollzugsvereinbarungen zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Wechsel der Einwohnergemeinde Moutier zum Kanton Jura"
 lang: "de"
-version: "2025-10-01"
-source: "https://www.lexfind.ch/tolv/255752/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34855"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Regierungsratsbeschluss
 über den Beitritt zu den Vollzugsvereinbarungen zwischen den Kantonen
 Bern und Jura im Zusammenhang mit dem Wechsel der
 Einwohnergemeinde Moutier zum Kanton Jura
-vom 27.11.2024 (Stand 01.10.2025)
+vom 27.11.2024 (Stand 01.11.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 30 des Konkordats vom 14./15. November 2023 zwischen
@@ -235,23 +235,51 @@ Vollzugsvereinbarung
 4
 Beschluss
 
-Vollzugsvereinba- 27.08.2025
-rung Nr. 16
-betreffend die
-Übertragung von
-Archiven *
-
 Inkrafttreten
 
 BAG-Nr.
 
 BSG-Nr.
 
+Vollzugsvereinba- 27.08.2025
+rung Nr. 16
+betreffend die
+Übertragung von
+Archiven *
+
 01.01.2026
 
 25-070
 
 105.235.1-16
+
+Vollzugsvereinba- 22.10.2025
+rung Nr. 17
+betreffend den
+polizeilichen Bereich *
+
+15.11.2025
+
+25-082
+
+105.235.1-17
+
+Vollzugsvereinba- 22.10.2025
+rung Nr. 18
+betreffend die
+Aufnahme und
+Unterbringung
+von Personen aus
+dem Asylbereich,
+die in Privatunterkünften in Moutier
+untergebracht
+sind *
+
+01.01.2026
+
+25-083
+
+105.235.1-18
 
 Art. 2 Inkrafttreten
 1
@@ -265,15 +293,17 @@ aus der Bernischen Systematischen Gesetzessammlung entfernt, sobald das
 Moutier-Konkordat und der Wechsel der Gemeinde Moutier zum Kanton Jura
 vollzogen sind.
 
+5
 Bern, 27. November 2024
 
+105.235.1
 Im Namen des Regierungsrates
 Die Präsidentin: Allemann
 Der Staatsschreiber: Auer
 
-5
-
 105.235.1
+
+6
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -356,9 +386,9 @@ eingefügt
 
 25-043
 
-105.235.1
+7
 
-6
+105.235.1
 
 Beschluss
 28.05.2025
@@ -429,9 +459,9 @@ eingefügt
 
 25-064
 
-7
-
 105.235.1
+
+8
 
 Beschluss
 27.08.2025
@@ -443,10 +473,16 @@ Inkrafttreten
 
 01.10.2025
 
+22.10.2025
+
+01.11.2025
+
+22.10.2025
+
+01.11.2025
+
 Element
-Änderung
-Art. 1 Abs. 1, Ta- eingefügt
-belle, "Vollzugsvereinbarung Nr.
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
 15 betreffend die
 Anerkennung von
 Konzessionen für
@@ -454,20 +490,44 @@ Wasserkraft- und
 Gebrauchswassernutzungen in
 der Gemeinde
 Moutier"
-Art. 1 Abs. 1, Ta- eingefügt
-belle, "Vollzugsvereinbarung Nr.
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
 16 betreffend die
 Übertragung von
 Archiven"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 17 betreffend
+den polizeilichen
+Bereich"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 18 betreffend
+die Aufnahme
+und Unterbringung von Personen aus dem
+Asylbereich, die
+in Privatunterkünften in Moutier
+untergebracht
+sind"
+
+Änderung
+eingefügt
 
 BAG-Fundstelle
 25-064
 
+eingefügt
+
 25-064
 
-105.235.1
+eingefügt
 
-8
+25-081
+
+eingefügt
+
+25-081
+
+9
+
+105.235.1
 
 Änderungstabelle - nach Artikel
 Element
@@ -550,7 +610,7 @@ eingefügt
 
 25-043
 
-9
+105.235.1
 Element
 Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
 10 betreffend die
@@ -576,7 +636,7 @@ Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
 14 betreffend das
 Zivilstandswesen"
 
-105.235.1
+10
 Beschluss
 28.05.2025
 
@@ -621,11 +681,9 @@ eingefügt
 
 25-064
 
-105.235.1
+11
 Element
-Beschluss
-Art. 1 Abs. 1, Ta- 27.08.2025
-belle, "Vollzugsvereinbarung Nr.
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
 15 betreffend die
 Anerkennung von
 Konzessionen für
@@ -633,13 +691,27 @@ Wasserkraft- und
 Gebrauchswassernutzungen in
 der Gemeinde
 Moutier"
-Art. 1 Abs. 1, Ta- 27.08.2025
-belle, "Vollzugsvereinbarung Nr.
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
 16 betreffend die
 Übertragung von
 Archiven"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 17 betreffend
+den polizeilichen
+Bereich"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 18 betreffend
+die Aufnahme
+und Unterbringung von Personen aus dem
+Asylbereich, die
+in Privatunterkünften in Moutier
+untergebracht
+sind"
 
-10
+105.235.1
+Beschluss
+27.08.2025
+
 Inkrafttreten
 01.10.2025
 
@@ -649,8 +721,26 @@ eingefügt
 BAG-Fundstelle
 25-064
 
+27.08.2025
+
 01.10.2025
 
 eingefügt
 
 25-064
+
+22.10.2025
+
+01.11.2025
+
+eingefügt
+
+25-081
+
+22.10.2025
+
+01.11.2025
+
+eingefügt
+
+25-081
