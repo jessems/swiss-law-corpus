@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.100"
 title: "Bau- und Planungsgesetz"
 lang: "de"
-version: "2025-02-17"
-source: "https://www.lexfind.ch/tolv/251026/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256189/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4252"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Bau- und Planungsgesetz
 
 Bau- und Planungsgesetz
 (BPG)
-Vom 17. November 1999 (Stand 17. Februar 2025)
+Vom 17. November 1999 (Stand 1. November 2025)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz vom 22. Juni 1979 über die Raumplanung 1), das Wohnbau- und
 Eigentumsförderungsgesetz vom 4. Oktober 1974 2), das Bundesgesetz über den Umweltschutz vom 7.
@@ -2814,8 +2814,8 @@ Bau- und Planungsgesetz
 
 730.100
 
-Zur Grundstückserschliessung nötige Trottoirs, Wege und vom Fussgängerverkehr beanspruchte
-Randzonen von Strassen und Plätzen sind von den Eigentümerinnen und Eigentümern der angrenzenden Grundstücke gangbar zu machen und nach dem Auftauen von Streumittelresten zu befreien. Zuwiderhandlungen werden mit Busse bestraft. *
+Der Winterdienst des Kantons beschränkt sich auf die Freihaltung der Fahrbahnen der Kantonsstrassen. Die Gemeinden sind zur Schneeräumung und zur Glatteisbekämpfung auf den Trottoirs an Kantonsstrassen innerhalb des Baugebietes verpflichtet. Die Abfuhr des Schnees von Fahrbahnen und
+Trottoirs ist Sache der Gemeinden. Die Gemeinden können die Schneeräumung und Glatteisbekämpfung auf den Trottoirs durch Gemeindereglement den Anstösserinnen und Anstössern überbinden. *
 3
 Gefahren und Verunreinigungen auf Strassen hat zu beseitigen, wer sie verursacht hat.
 4
@@ -4677,6 +4677,16 @@ eingefügt
 
 KB 12.06.2024
 
+11.12.2024
+
+01.11.2025
+
+§ 161 Abs. 2
+
+geändert
+
+KB 14.12.2024
+
 bis
 
 bis
@@ -5969,6 +5979,16 @@ eingefügt
 geändert
 
 KB 16.02.2019
+
+§ 161 Abs. 2
+
+11.12.2024
+
+01.11.2025
+
+geändert
+
+KB 14.12.2024
 
 § 162 Abs. 3
 
