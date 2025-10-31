@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.2"
 title: "Einführungsgesetz zum Ordnungsbussengesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.2/versions/3420/show_as_json"
+version: "2025-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.2/versions/3524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19746"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Ordnungsbussengesetz
 
 (EGOBG)
 
-vom 13.09.2019 (Stand 01.01.2025)
+vom 13.09.2019 (Stand 01.11.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -40,13 +40,13 @@ verordnet:
 
 <sup>1</sup> Folgende Organe sind zuständig, Ordnungsbussen zu erheben und das für die Ordnungsbusse vorgesehene Verfahren durchzuführen: \*
 
-- a) Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG): die zuständigen Behörden gemäss Artikel 15 des Ausführungsgesetzes über die Bundesgesetzgebung betreffend den Strassenverkehr vom 30. September 1987 (AGSVG);
+- a) \* Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG): die zuständigen Behörden gemäss Artikel 10 des Ausführungsgesetzes über die Bundesgesetzgebung betreffend den Strassenverkehr (AGSVG);
 - b) Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005 (AIG): die Kantonspolizei und die Gemeindepolizeien;
 - c) Asylgesetz vom 26. Juni 1998 (AsylG): die Kantonspolizei und die Gemeindepolizeien;
 - d) Bundesgesetz gegen den unlauteren Wettbewerb vom 19. Dezember 1986 (UWG): der Inspektor der Sektion Handel, Patente und ausländische Arbeitskräfte der Dienststelle für Industrie, Handel und Arbeit;
 - e) Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966 (NHG): die Kantonspolizei und die Gemeindepolizeien, die Wildhüter, die Fischereiaufseher, die Revierförster;
 - f) Bundesgesetz über Waffen, Waffenzubehör und Munition vom 20. Juni 1997 (WG): die Kantonspolizei;
-- g) Bundesgesetz über die Abgabe für die Benützung von Nationalstrassen vom 19. März 2010 (NSAG): die Kantonspolizei und die Gemeindepolizeien;
+- g) \* Bundesgesetz über die Abgabe für die Benützung von Nationalstrassen vom 19. März 2010 (NSAG): die Kantonspolizei;
 - h) Bundesgesetz über die Binnenschifffahrt vom 3. Oktober 1975 (BSG): die Kantonspolizei;
 - i) Bundesgesetz über die Betäubungsmittel und die psyhotropen Stoffe vom 3. Oktober 1951 (BetmG): die zuständigen Behörden gemäss Artikel 16 Absatz 3 der Verordnung über suchtbedingte Abhängigkeiten vom 30. Mai 2012;
 - j) Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 (USG): die Kantonspolizei und die Gemeindepolizeien;
@@ -78,6 +78,8 @@ CSW RO/AGS 2019-090, 2019-091
 | 12.09.2024 | 01.01.2025 | Art. 2 Abs. 1 | geändert | RO/AGS 2024-137 |
 | 12.09.2024 | 01.01.2025 | Art. 2 Abs. 1, o) | geändert | RO/AGS 2024-137 |
 | 12.09.2024 | 01.01.2025 | Art. 2 Abs. 1, p) | eingefügt | RO/AGS 2024-137 |
+| 12.06.2025 | 01.11.2025 | Art. 2 Abs. 1, a) | geändert | RO/AGS 2025-102 |
+| 12.06.2025 | 01.11.2025 | Art. 2 Abs. 1, g) | geändert | RO/AGS 2025-102 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -85,5 +87,7 @@ CSW RO/AGS 2019-090, 2019-091
 |---|---|---|---|---|
 | Erlass | 13.09.2019 | 01.01.2020 | Erstfassung | RO/AGS 2019-090, 2019-091 |
 | Art. 2 Abs. 1 | 12.09.2024 | 01.01.2025 | geändert | RO/AGS 2024-137 |
+| Art. 2 Abs. 1, a) | 12.06.2025 | 01.11.2025 | geändert | RO/AGS 2025-102 |
+| Art. 2 Abs. 1, g) | 12.06.2025 | 01.11.2025 | geändert | RO/AGS 2025-102 |
 | Art. 2 Abs. 1, o) | 12.09.2024 | 01.01.2025 | geändert | RO/AGS 2024-137 |
 | Art. 2 Abs. 1, p) | 12.09.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-137 |
