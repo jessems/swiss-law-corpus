@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.2"
 title: "Direktionsverordnung über die Berechtigungen der Direktion für Inneres und Justiz für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/253881/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33622"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Direktion für Inneres und Justiz für die
 zentralen Personendatensammlungen (PDS DV DIJ)
-vom 24.09.2021 (Stand 01.09.2024)
+vom 24.09.2021 (Stand 01.11.2025)
 
 Die Direktion für Inneres und Justiz des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
@@ -95,6 +95,7 @@ Beschluss
 31.03.2022
 04.12.2023
 31.07.2024
+08.09.2025
 
 Inkrafttreten
 01.11.2021
@@ -103,6 +104,7 @@ Inkrafttreten
 01.05.2022
 01.01.2024
 01.09.2024
+01.11.2025
 
 Element
 Erlass
@@ -111,9 +113,11 @@ Anhang 2
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -127,6 +131,7 @@ BAG-Fundstelle
 22-032
 23-110
 24-037
+25-080
 
 152.053.2
 
@@ -139,6 +144,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 
 Beschluss
@@ -147,6 +153,7 @@ Beschluss
 31.03.2022
 04.12.2023
 31.07.2024
+08.09.2025
 20.12.2021
 
 Inkrafttreten
@@ -155,10 +162,12 @@ Inkrafttreten
 01.05.2022
 01.01.2024
 01.09.2024
+01.11.2025
 01.02.2022
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -171,6 +180,7 @@ BAG-Fundstelle
 22-032
 23-110
 24-037
+25-080
 22-001
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
@@ -184,9 +194,10 @@ des KFSG3 bezogen werden.
 
 2
 
+3
+
 BSG 152.051
 BSG 152.04
-3
 BSG 213.319
 x
 x
@@ -252,7 +263,7 @@ Basisprofil
 Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
 152.053.2-A1
 
-(01.09.2024)
+(01.11.2025)
 
 Berechtigungsregeln der DIJ für die GERES-Plattform
 
@@ -306,6 +317,7 @@ Alter
 Datenraum
 
 Mutationsrecht
+
 Historisierung
 
 x
@@ -472,11 +484,6 @@ Alle
 
 Alle
 
-aktiv,
-weg-
-
-Alle
-
 2.2 Systeme Antragsrecht: Applikationsverantwortliche und Stellvertretung ASV
 2.2.1 EVOK
 - Bezug von Personendaten via GERES-Webservice
@@ -510,6 +517,13 @@ X
 X
 
 X
+
+X
+
+aktiv,
+weg-
+
+Alle
 
 Art. 14 KDSG, gesperrte Personen einsehen
 
@@ -796,8 +810,8 @@ x
 x
 
 Datenraum
-
 Alter
+
 Geschlecht
 
 Konfession
@@ -1107,6 +1121,7 @@ Datum Version
 01.05.2022
 01.01.2024
 01.09.2024
+01.11.2025
 
 Datum Stellungnahme
 14.09.2021
@@ -1114,6 +1129,7 @@ Datum Stellungnahme
 31.03.2022
 20.11.2023
 05.07.2024
+30.09.2025
 
 1
 
