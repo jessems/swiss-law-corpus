@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180.10"
 title: "Verordnung über die Rechnungslegung der Einwohnergemeinden"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/255241/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2952"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 180.10
 
 Verordnung
-über die Rechnungslegung der Einwohnergemeinden
-(Gemeinderechnungsverordnung)
-Vom 14. Februar 2012 (Stand 1. Januar 2025)
+über die Rechnungslegung der Einwohnergemeinden *
+(Gemeinderechnungsverordnung, GRV)
+Vom 14. Februar 2012 (Stand 1. November 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) sowie auf die §§ 100 Abs. 4 und 165 Abs. 2 Satz 2 des Gesetzes vom 28. Mai 19702) über die Organisation und Verwaltung der Gemeinden
@@ -323,15 +323,14 @@ a.
 die Ersatzabgaben für nicht erstellte Schutzraumbauten,
 b. * die Ersatzabgaben für nicht erstellte Fahrzeugabstellplätze,
 c. * die Mehrwertabgabe,
-d. * die Überschüsse aus dem Asyl- und Flüchtlingsbereich.
+d. * …
 3
 Die Gemeinden können durch Reglement weitere Fonds vorsehen. Deren
-mittel- oder unmittelbare Finanzierung durch Steuern ist unzulässig.
-§ 23
-Privatrechtliche Zweckbindungen
-1
-Mittel, die aufgrund des Privatrechts zweckgebunden sind und keinem Fonds
-zugewiesen werden können, sind besonders auszuweisen.
+mittel- oder unmittelbare Finanzierung durch Steuern ist unzulässig. Vorbehalten bleibt Abs. 4. *
+4
+Fonds gemäss Abs. 3 zur kommunalen Standortförderung dürfen mit den
+Steuereinnahmen von juristischen Personen geäufnet werden. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -340,6 +339,11 @@ GS 37.0836
 
 180.10
 
+§ 23
+Privatrechtliche Zweckbindungen
+1
+Mittel, die aufgrund des Privatrechts zweckgebunden sind und keinem Fonds
+zugewiesen werden können, sind besonders auszuweisen.
 § 24
 Vorfinanzierung
 1
@@ -381,10 +385,6 @@ den bezeichneten Zweck zu tätigen. *
 3
 Die Rechtsgrundlage gemäss Abs. 2 besteht während des Rechnungsjahres.
 Vorbehalten bleibt Abs. 4. *
-4
-Die Rechtsgrundlage gemäss Abs. 2 besteht für Investitionen unterhalb der
-Sondervorlagenlimite während weiterer 2 Jahre. Die ungetätigten Ausgabenbeträge sind in den folgenden Budgets einzustellen und gelten als gebundene
-Ausgaben. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -392,6 +392,11 @@ GS 37.0836
 8
 
 180.10
+
+Die Rechtsgrundlage gemäss Abs. 2 besteht für Investitionen unterhalb der
+Sondervorlagenlimite während weiterer 2 Jahre. Die ungetätigten Ausgabenbeträge sind in den folgenden Budgets einzustellen und gelten als gebundene
+Ausgaben. *
+4
 
 § 26
 Umfang
@@ -445,10 +450,6 @@ Die funktional gegliederte Detailerfolgsrechnung ist hinsichtlich wesentlicher
 Veränderungen gegenüber dem Budget des Vorjahres sowie hinsichtlich wesentlicher, ungebunderer Ausgaben zu erläutern.
 2
 Die funktional gegliederte Detailinvestitionsrechnung ist hinsichtlich der wesentlichen Beträge zu erläutern.
-§ 29
-Auflistung der Investitionen ins Verwaltungsvermögen *
-1
-Die Auflistung der Investitionen ins Verwaltungsvermögen umfasst die beschlossenen und die beabsichtigten Investitionen. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -457,6 +458,11 @@ GS 37.0836
 
 180.10
 
+§ 29
+Auflistung der Investitionen ins Verwaltungsvermögen *
+1
+Die Auflistung der Investitionen ins Verwaltungsvermögen umfasst die beschlossenen und die beabsichtigten Investitionen. *
+2
 Sie enthält für jede beschlossene Investition folgende Angaben:
 a.
 das Konto, über welches die Ausgabe verbucht wird;
@@ -489,8 +495,6 @@ d.
 der beabsichtigte Ausgabenbetrag im Budgetjahr;
 e.
 der beabsichtigte, verbleibende Ausgabenbetrag am Ende des Budgetjahres.
-2
-
 § 29a * Auflistung der Investitionen ins Finanzvermögen
 1
 Die Auflistung der Investitionen ins Finanzvermögen umfasst die beschlossenen und die beabsichtigten Investitionen.
@@ -1532,6 +1536,46 @@ geändert
 
 GS 2024.060
 
+28.10.2025
+
+01.11.2025
+
+Erlasstitel
+
+geändert
+
+GS 2025.043
+
+28.10.2025
+
+01.11.2025
+
+§ 22 Abs. 2, Bst. d.
+
+aufgehoben
+
+GS 2025.043
+
+28.10.2025
+
+01.11.2025
+
+§ 22 Abs. 3
+
+geändert
+
+GS 2025.043
+
+28.10.2025
+
+01.11.2025
+
+§ 22 Abs. 4
+
+eingefügt
+
+GS 2025.043
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -1560,6 +1604,16 @@ Erlass
 Erstfassung
 
 GS 37.0836
+
+Erlasstitel
+
+28.10.2025
+
+01.11.2025
+
+geändert
+
+GS 2025.043
 
 §9
 
@@ -1670,6 +1724,36 @@ GS 2020.090
 eingefügt
 
 GS 2020.090
+
+§ 22 Abs. 2, Bst. d.
+
+28.10.2025
+
+01.11.2025
+
+aufgehoben
+
+GS 2025.043
+
+§ 22 Abs. 3
+
+28.10.2025
+
+01.11.2025
+
+geändert
+
+GS 2025.043
+
+§ 22 Abs. 4
+
+28.10.2025
+
+01.11.2025
+
+eingefügt
+
+GS 2025.043
 
 § 24 Abs. 2
 
@@ -1891,6 +1975,23 @@ geändert
 
 GS 2024.060
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+180.10
+
+23
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 48 Abs. 2
 
 27.05.2014
@@ -1930,23 +2031,6 @@ GS 2024.060
 geändert
 
 GS 2014.046
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-180.10
-
-23
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 57 Abs. 4
 
