@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20250801-de-xml.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20251101/de/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die obligatorische Arbeitslosenversicherung <br>und die Inso
 
 (Arbeitslosenversicherungsverordnung, AVIV)
 
-vom 31. August 1983 (Stand am 1. August 2025)
+vom 31. August 1983 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -781,7 +781,7 @@ Weicht der Lohn im letzten Beitragsmonat um mindestens 10 Prozent vom Durchschni
 
 ###### Art. 57b[^167] Höchstdauer der Kurzarbeitsentschädigung (Art. 35 Abs. 2 AVIG)
 
-Die Höchstdauer der Kurzarbeitsentschädigung wird um sechs Abrechnungsperioden verlängert.
+Die Höchstdauer der Kurzarbeitsentschädigung wird um zwölf Abrechnungsperioden verlängert.
 
 ###### Art. 58[^168] Voranmeldefrist (Art. 36 Abs. 1 AVIG)
 
@@ -1951,7 +1951,7 @@ Anhang
 [^164]: Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 174).
 [^165]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
 [^166]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^167]: Eingefügt durch Ziff. I der V vom 11. Febr. 2009 (AS 2009 1027). Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft vom 1. Aug. 2025 bis zum 31. Juli 2026 (AS 2025 337).
+[^167]: Eingefügt durch Ziff. I der V vom 11. Febr. 2009 (AS 2009 1027). Fassung gemäss Ziff. I der V vom 8. Okt. 2025, in Kraft vom 1. Nov. 2025 bis zum 31. Juli 2026 (AS 2025 617).
 [^168]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
 [^169]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
 [^170]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).

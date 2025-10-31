@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20250801/it/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20250801-it-xml.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20251101/it/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione obbligatoria contro <br>la disoccupazione e l�
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI[^1])
 
-del 31 agosto 1983 (Stato 1° agosto 2025)
+del 31 agosto 1983 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -781,7 +781,7 @@ Se il salario dell’ultimo mese di contribuzione si scosta di almeno il 10 per 
 
 ###### Art. 57b[^172] Durata massima dell’indennità per lavoro ridotto (art. 35 cpv. 2 LADI)
 
-La durata massima dell’indennità per lavoro ridotto è prolungata di sei periodi di conteggio.
+La durata massima dell’indennità per lavoro ridotto è prolungata di 12 periodi di conteggio.
 
 ###### Art. 58[^173] Termine di preannuncio (art. 36 cpv. 1 LADI)
 
@@ -1853,7 +1853,7 @@ Allegato
 [^66]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio del 29 aprile 2004 relativo al coordinamento dei sistemi di sicurezza sociale, nella versione che vincola la Svizzera in virtù dell’Allegato II all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (RS 0.142.112.681) (una versione consolidata non vincolante di questo regolamento è pubblicata in RS 0.831.109.268.1) nonché nella versione che vincola la Svizzera in virtù dell’appendice 2 dell’allegato K della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS) (RS 0.632.31).
 [^67]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^68]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^69]: Nuova espr. giusta l’all. cifra II 41 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il presente testo.
+[^69]: Nuova espr. giusta l’all. cifra II n. 41 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il presente testo.
 [^70]: Introdotto dalla cifra I dell’O dell’11 set. 2002 (RU 2002 3945). Abrogato dalla cifra I dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
 [^71]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^72]: Introdotto dalla cifra I dell’O del 15 nov. 2000 (RU 2002 1094). Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
@@ -1955,8 +1955,8 @@ Allegato
 [^168]: Nuovo testo giusta la cifra I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
 [^169]: Introdotto dalla cifra I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
 [^170]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^171]: Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^172]: Introdotto dalla cifra I dell’O dell’11 feb. 2009 (RU 2009 1027). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 1° ago. 2025 al 31 lug. 2026 (RU 2025 337).
+[^171]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+[^172]: Introdotto dalla cifra I dell’O dell’11 feb. 2009 (RU 2009 1027). Nuovo testo giusta la cifra I dell’O dell’8 ott. 2025, in vigore dal 1° nov. 2025 al 31 lug. 2026 (RU 2025 617).
 [^173]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 [^174]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^175]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
@@ -1980,7 +1980,7 @@ Allegato
 [^193]: Nuovo testo giusta la cifra I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
 [^194]: Abrogato dalla cifra I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
 [^195]: Introdotto dalla cifra I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^196]: Nuovo testo giusta la cifra IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+[^196]: Nuovo testo giusta la cifra IV n. 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
 [^197]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^198]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^199]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
@@ -2019,7 +2019,7 @@ Allegato
 [^232]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 [^233]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
 [^234]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^235]: [RU 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 n. 3; 1991 857 all. n. 4; 1992 288 all. n. 17, 2521 art. 55 n. 1; 1996 2588 art. 25 cpv. 2 e all. n. 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 all. cifra II 2. RU 2003 4557 all. cifra I 1]. Vedi ora la LF del 13 dic. 2002, in vigore dal 1° gen. 2004 (RS 412.10).
+[^235]: [RU 1979 1687; 1985 660 cifra I n. 21; 1987 600 art. 17 n. 3; 1991 857 all. n. 4; 1992 288 all. n. 17, 2521 art. 55 n. 1; 1996 2588 art. 25 cpv. 2 e all. n. 1; 1998 1822 art. 2; 1999 2374 cifra I n. 2; 2003 187 all. cifra II n. 2. RU 2003 4557 all. cifra I n. 1]. Vedi ora la LF del 13 dic. 2002, in vigore dal 1° gen. 2004 (RS 412.10).
 [^236]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 [^237]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 [^238]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
@@ -2043,7 +2043,7 @@ Allegato
 [^256]: Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
 [^257]: Introdotto dalla cifra I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 [^258]: Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^259]: Introdotto dalla cifra I 6 dell’O dell’11 ago. 1999 sul programma di stabilizzazione 1998 (RU 1999 2387). Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^259]: Introdotto dalla cifra I n. 6 dell’O dell’11 ago. 1999 sul programma di stabilizzazione 1998 (RU 1999 2387). Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
 [^260]: Nuovo testo giusta la cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 [^261]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 [^262]: Introdotto dalla cifra I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
@@ -2117,7 +2117,7 @@ Allegato
 [^330]: Introdotto dalla cifra I dell’O del 25 apr. 1985 (RU 1985 648). Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3945).
 [^331]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^332]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
-[^333]: Nuovo testo giusta l’all. 2 cifra II 122 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^333]: Nuovo testo giusta l’all. 2 cifra II n. 122 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^334]: Abrogato dalla cifra I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2921).
 [^335]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
 [^336]: Introdotto dalla cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
@@ -2129,7 +2129,7 @@ Allegato
 [^342]: Introdotto dalla cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
 [^343]: Introdotto dalla cifra I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 [^344]: Abrogata dalla cifra I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
-[^345]: Abrogato dalla cifra II 100 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^345]: Abrogato dalla cifra II n. 100 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
 [^346]: Introdotto dalla cifra I dell’O del 24 mar. 2004 (RU 2004 1715). Nuovo testo giusta la cifra I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1203).
 [^347]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
 [^348]: [RU 1986 507]
@@ -2137,8 +2137,8 @@ Allegato
 [^350]: Le mod. possono essere consultate alla RU 2011 1179.
 [^351]: Introdotto dalla cifra I dell’O del 29 giu. 2005 (RU 2005 3591). Abrogato dalla cifra I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
 [^352]: RU 2011 1241
-[^353]: RU 1985 648. Abrogata dalla cifra IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^354]: RU 1996 3071. Abrogata dalla cifra IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^353]: RU 1985 648. Abrogata dalla cifra IV n. 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^354]: RU 1996 3071. Abrogata dalla cifra IV n. 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [^355]: RU 2012 1203
 [^356]: RU 2015 5877
 [^357]: RS 0.632.31
