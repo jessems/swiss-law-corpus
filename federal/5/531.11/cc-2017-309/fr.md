@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/309"
 title: "Ordonnance du 10 mai 2017 sur l'approvisionnement économique du pays (OAEP)"
 short: "OAEP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/309/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-309-20220101-fr-xml-2.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/309/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-309-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’approvisionnement économique du pays
 
 (OAEP)
 
-du 10 mai 2017 (Etat le 1<sup>er</sup> janvier 2022)
+du 10 mai 2017 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -28,27 +28,22 @@ arrête:
 
 ## Section 1 Dispositions générales
 
-###### Art. 1 Subordination hiérarchique
+###### Art. 1[^2] Subordination hiérarchique
 
-L’Approvisionnement économique du pays est subordonné au Département fédéral de l’économie, de la formation et de la recherche (DEFR).
+L’organisation de l’approvisionnement économique du pays (AEP) est subordonnée au Département fédéral de l’économie, de la formation et de la recherche (DEFR).
 
-###### Art. 2 Organisation
+###### Art. 2[^3] Organisation
 
-<sup>1</sup> Le Délégué à l’approvisionnement économique du pays (délégué) dirige l’organisation à temps partiel.
+<sup>1</sup>
 
-<sup>2</sup>
+Le délégué à l’approvisionnement économique du pays (délégué) dirige:
 
-Lui sont subordonnés:
+- a. l’Office fédéral pour l’approvisionnement économique du pays (OFAE);
+- b. les domaines (art. 7, al. 3).
 
-- a. l’Office fédéral pour l’approvisionnement économique du pays (OFAE), comme organe d’état-major à plein temps;
-- b. les domaines (art. 7, al. 3);
-- c. d’autres entités fédérales, pour autant qu’elles assument des tâches d’approvisionnement économique du pays (art. 8, al. 1).
+<sup>2</sup> L’OFAE met à la disposition des domaines des secrétariats pour accomplir leurs tâches.
 
-<sup>3</sup> Les domaines disposent de secrétariats à plein temps pour accomplir leurs tâches.
-
-<sup>4</sup> Les secrétariats sont rattachés à l’OFAE sur le plan administratif; ils sont subordonnés au responsable du domaine concerné.
-
-<sup>5</sup> Les responsables de domaine élaborent un règlement et le font approuver par le délégué.
+<sup>3</sup> Les responsables de domaine organisent et dirigent leurs domaines.
 
 ###### Art. 3 Nomination des cadres
 
@@ -69,13 +64,15 @@ Le DEFR règle les indemnités des cadres qui ne sont pas salariés par la Conf�
 
 ## Section 2 Tâches des organes d’exécution
 
-###### Art. 5 Tâches du délégué
+###### Art. 5[^4] Tâches du délégué
 
-<sup>1</sup> Le délégué fixe les objectifs et les priorités de l’Approvisionnement économique du pays; il coordonne l’activité des organes d’exécution et il leur donne des instructions.
+<sup>1</sup> Le délégué fixe les objectifs et les priorités de l’AEP; il coordonne l’activité des organes d’exécution et il leur donne des instructions.
 
-<sup>2</sup> Il sert de pont entre les organes de l’Approvisionnement économique du pays, les organisations des milieux économiques et les entreprises.
+<sup>2</sup> Il sert de pont entre l’AEP, les organisations des milieux économiques et les entreprises.
 
-<sup>3</sup> Il règle l’organisation de l’OFAE et des domaines. Les responsables de domaine doivent être entendus au préalable.
+<sup>3</sup> Il règle l’organisation de l’AEP; il entend au préalable les responsables de domaine.
+
+<sup>4</sup> En suivant la situation en matière d’approvisionnement, il s’appuie sur le savoir-faire et l’expérience des domaines ainsi que sur les données et connaissances d’autres autorités, des milieux économiques et des milieux scientifiques.
 
 ###### Art. 6 Tâches de l’OFAE
 
@@ -83,15 +80,15 @@ Le DEFR règle les indemnités des cadres qui ne sont pas salariés par la Conf�
 
 L’OFAE est chargé:
 
-- a. de diriger et de coordonner les travaux législatifs;
-- b. de rendre des décisions, à moins que la loi et les dispositions d’exécution n’en chargent les organisations des milieux économiques ou les domaines;
-- c. de statuer sur les recours contre des décisions en vertu de l’art. 46, al. 1 et 3, LAP et d’ester en justice lors de litiges;
-- d. d’encadrer le stockage obligatoire;
-- e. de traiter toutes les questions financières et administratives concernant l’approvisionnement économique du pays;
-- f. d’assurer les relations publiques;
-- g. de planifier les mesures d’approvisionnement économique du pays;
+- a.[^5] de préparer des prescriptions et des mesures de l’AEP en collaboration avec les domaines;
+- b.[^6] de diriger et de coordonner les travaux législatifs;
+- c.[^7] de rendre des décisions, à moins que la loi et les dispositions d’exécution n’en chargent les organisations des milieux économiques ou les domaines;
+- d.[^8] de statuer sur les recours contre des décisions en vertu de l’art. 46, al. 1 et 3, LAP et d’ester en justice lors de litiges;
+- e.[^9] d’encadrer le stockage obligatoire;
+- f.[^10] de traiter toutes les questions financières et administratives concernant l’AEP;
+- g.[^11] d’assurer les relations publiques;
 - h. de former les personnes qui œuvrent pour l’approvisionnement économique du pays;
-- i. de coordonner les activités nécessitant une collaboration avec d’autres entités fédérales, notamment l’armée, la protection de la population et d’autres organes chargés de la politique de sécurité;
+- i.[^12] de coordonner la collaboration au sein de l’AEP et avec d’autres entités fédérales, notamment l’armée, la protection de la population et d’autres organes chargés de la politique de sécurité;
 - j. de coordonner les affaires internationales en matière d’approvisionnement économique du pays;
 - k. de veiller à ce que les cantons et les organisations des milieux économiques préparent et appliquent les mesures.
 
@@ -106,7 +103,8 @@ Les domaines ont les compétences suivantes:
 - a. apporter et exploiter le savoir-faire et l’expérience du secteur privé ainsi que le réseau relationnel des milieux économiques pour en faire bénéficier l’approvisionnement économique du pays;
 - b. assurer un transfert de connaissances;
 - c. évaluer périodiquement la situation;
-- d. préparer et exécuter des prescriptions et des mesures décidées par l’approvisionnement économique du pays.
+- d.[^13] préparer des prescriptions et des mesures de l’AEP en collaboration avec l’OFAE;
+- e.[^14] exécuter des prescriptions et des mesures de l’AEP, pour autant qu’ils en aient été chargés.
 
 <sup>2</sup> Ils observent et analysent régulièrement l’évolution de l’approvisionnement économique du pays.
 
@@ -133,14 +131,14 @@ Le délégué peut confier des tâches d’approvisionnement économique du pays
 - d. Institut suisse des produits thérapeutiques;
 - e. Office fédéral de la sécurité alimentaire et des affaires vétérinaires;
 - f. Pharmacie de l’armée;
-- g. Office fédéral de la douane et de la sécurité des frontières[^2];
+- g. Office fédéral de la douane et de la sécurité des frontières[^15];
 - h. Office fédéral de l’environnement;
 - i. Office fédéral des transports;
 - j. Office fédéral des routes;
 - k. Office fédéral de l’aviation civile*;*
 - l. Office fédéral de la communication;
 - m. Office fédéral de l’énergie;
-- n.[^3] Chancellerie fédérale;
+- n.[^16] Chancellerie fédérale;
 - o. Surveillant des prix.
 
 <sup>2</sup> Les entités fédérales visées à l’al. 1 sont assimilées aux domaines et subordonnées au délégué pour autant qu’elles assument des tâches d’approvisionnement économique du pays.
@@ -211,7 +209,7 @@ L’OFAE conclut avec les branches économiques concernées des contrats de stoc
 Les propriétaires de réserves obligatoires doivent:
 
 - a. être établis sur le territoire national ou sur le territoire douanier suisse, et
-- b. être inscrits au registre du commerce, sous réserve des dispositions de l’ordonnance du 17 octobre 2007 sur le registre du commerce[^4].
+- b. être inscrits au registre du commerce, sous réserve des dispositions de l’ordonnance du 17 octobre 2007 sur le registre du commerce[^17].
 
 <sup>2</sup> Ils doivent exercer durablement une activité dans la branche concernée. Seules font exception les entreprises chargées de constituer et de gérer des réserves obligatoires.
 
@@ -310,7 +308,7 @@ Le DEFR fixe des maxima pour les contributions aux fonds de garantie tarifées, 
 
 ###### Art. 26 Stocks constitués volontairement
 
-<sup>1</sup> Les stocks constitués volontairement ne font l’objet d’aucun règlement contractuel passé avec les organes de l’Approvisionnement économique du pays.
+<sup>1</sup> Les stocks constitués volontairement ne font l’objet d’aucun règlement contractuel avec l’AEP.[^18]
 
 <sup>2</sup> L’utilisation des stocks se fonde sur les prescriptions générales d’une gestion réglementée.
 
@@ -386,7 +384,7 @@ Le droit de propriété de la Confédération ou du tiers sur la réserve obliga
 
 Les créances sont présentées, selon leur rang, de la manière suivante:
 
-- a. créances des entrepositaires garanties par un droit de rétention, selon l’art. 485 du code des obligations[^5];
+- a. créances des entrepositaires garanties par un droit de rétention, selon l’art. 485 du code des obligations[^19];
 - b. créances annoncées par l’OFAE ou le tiers, compte tenu de leur montant admis;
 - c. créances des fonds de garantie et des institutions analogues, titulaires d’un droit préférentiel faisant immédiatement suite au droit de l’OFAE ou du tiers;
 - d. créances d’autres créanciers garanties par un droit de gage ou de rétention faisant suite aux droits énumérés ci-dessus.
@@ -462,29 +460,43 @@ Le DEFR, l’OFAE et les domaines exécutent la présente ordonnance.
 
 Sont abrogés:
 
-- 1. l’ordonnance du 6 juillet 1983 d’organisation de l’approvisionnement du pays[^6];
-- 2. l’ordonnance du 2 juillet 2003 sur les préparatifs en matière d’approvi-sionnement économique du pays[^7];
-- 3. l’ordonnance du 6 juillet 1983 sur la constitution de réserves[^8];
-- 4. l’ordonnance du 6 juillet 1983 sur le droit de disjonction et le droit de gage de la Confédération sur les réserves obligatoires[^9];
-- 5. l’arrêté du Conseil fédéral du 12 avril 1957 protégeant par des mesures conservatoires les personnes morales, sociétés de personnes et raisons individuelles[^10];
-- 6. l’ordonnance d’exécution du 12 avril 1957 de l’arrêté du Conseil fédéral concernant la protection par des mesures conservatoires des personnes morales, sociétés de personnes et raisons individuelles[^11];
-- 7. le tarif des émoluments du 30 avril 1957 relatif à l’arrêté du Conseil fédéral protégeant par des mesures conservatoires les personnes morales, sociétés de personnes et raisons individuelles[^12];
-- 8. l’arrêté du Conseil fédéral du 12 avril 1957 concernant la protection des papiers-valeurs et titres analogues par des mesures conservatoires[^13].
+- 1. l’ordonnance du 6 juillet 1983 d’organisation de l’approvisionnement du pays[^20];
+- 2. l’ordonnance du 2 juillet 2003 sur les préparatifs en matière d’approvi-sionnement économique du pays[^21];
+- 3. l’ordonnance du 6 juillet 1983 sur la constitution de réserves[^22];
+- 4. l’ordonnance du 6 juillet 1983 sur le droit de disjonction et le droit de gage de la Confédération sur les réserves obligatoires[^23];
+- 5. l’arrêté du Conseil fédéral du 12 avril 1957 protégeant par des mesures conservatoires les personnes morales, sociétés de personnes et raisons individuelles[^24];
+- 6. l’ordonnance d’exécution du 12 avril 1957 de l’arrêté du Conseil fédéral concernant la protection par des mesures conservatoires des personnes morales, sociétés de personnes et raisons individuelles[^25];
+- 7. le tarif des émoluments du 30 avril 1957 relatif à l’arrêté du Conseil fédéral protégeant par des mesures conservatoires les personnes morales, sociétés de personnes et raisons individuelles[^26];
+- 8. l’arrêté du Conseil fédéral du 12 avril 1957 concernant la protection des papiers-valeurs et titres analogues par des mesures conservatoires[^27].
 
 ###### Art. 47 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2017.
 
 [^1]: RS 531
-[^2]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^3]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^4]: RS 221.411
-[^5]: RS 220
-[^6]: [RO 1983 950, 2000 2041, 2001 1443, 2002 1514, 2003 2167 annexe ch. 1]
-[^7]: [RO 2003 2167]
-[^8]: [RO 1983 956, 1995 1796, 1996 3279, 2001 1448, 2006 5341, 2012 2579]
-[^9]: [RO 1983 963]
-[^10]: [RO 1957 337, 1958 424, 1982 1108, 2006 4705 ch. II 43, 2015 5413 annexe 1 ch. 6]
-[^11]: [RO 1957 350]
-[^12]: [RO 1957 379, 1983 476]
-[^13]: [RO 1957 355]
+[^2]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 624).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 624).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 624).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 624).
+[^6]: Anciennement let. a
+[^7]: Anciennement let. b
+[^8]: Anciennement let. c
+[^9]: Anciennement let. d
+[^10]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 624).
+[^11]: Anciennement let. f.
+[^12]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 624).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 624).
+[^14]: Introduite par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 624).
+[^15]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^16]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^17]: RS 221.411
+[^18]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 624).
+[^19]: RS 220
+[^20]: [RO 1983 950; 2000 2041; 2001 1443; 2002 1514; 2003 2167 annexe ch. 1]
+[^21]: [RO 2003 2167]
+[^22]: [RO 1983 956; 1995 1796; 1996 3279; 2001 1448; 2006 5341; 2012 2579]
+[^23]: [RO 1983 963]
+[^24]: [RO 1957 337; 1958 424; 1982 1108; 2006 4705 ch. II 43; 2015 5413 annexe 1 ch. 6]
+[^25]: [RO 1957 350]
+[^26]: [RO 1957 379; 1983 476]
+[^27]: [RO 1957 355]
