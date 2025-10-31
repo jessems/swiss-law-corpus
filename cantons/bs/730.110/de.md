@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.110"
 title: "Bau- und Planungsverordnung"
 lang: "de"
-version: "2023-09-28"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.110/versions/6571/show_as_json"
+version: "2025-11-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.110/versions/6681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3935"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bau- und Planungsverordnung \*
 
 (BPV)
 
-Vom 19. Dezember 2000 (Stand 28. September 2023)
+Vom 19. Dezember 2000 (Stand 1. November 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -1148,13 +1148,13 @@ beschliesst:
 
 ###### § 103
 
-<sup>1</sup> Bei Schnee und Eis müssen Trottoirs, für die Grundstückserschliessung nötige Wege und vom Fussgängerverkehr beanspruchte Randzonen von Strassen von den Eigentümerinnen und Eigentümern der angrenzenden Grundstücke oder ihren Beauftragten begehbar gehalten werden.
+<sup>1</sup> Bei Schnee und Eis müssen Trottoirs begehbar gehalten werden. Für Trottoirs auf dem Gebiet der Stadt Basel ist das Tiefbauamt zuständig. \*
 
-<sup>2</sup> Begehbar zu halten ist die dem Fussgängerverkehr durchgehend zur Verfügung stehende Breite der Wege, Trottoirs und Fahrbahnrandzonen, soweit sie nicht zur Ablagerung der weggeräumten Schnee- und Eismasse benötigt wird, mindestens aber 1 m und höchstens 3 m.
+<sup>2</sup> Begehbar zu halten ist die dem Fussgängerverkehr durchgehend zur Verfügung stehende Breite der Trottoirs, soweit sie nicht zur Ablagerung der weggeräumten Schnee- und Eismasse benötigt wird, mindestens aber 1 m. \*
 
 <sup>3</sup> Der Abfluss von Schmelzwasser in die Strassenschale und in die Einlaufschächte darf nicht erschwert werden.
 
-<sup>4</sup> Bei Schneefall oder Glatteisbildung in der Nacht nach 20.00 Uhr muss die Begehbarkeit am folgenden Morgen um 7.30 Uhr gewährleistet sein.
+<sup>4</sup> … \*
 
 # 3. Teil: Übergangs- und Schlussbestimmungen
 
@@ -1390,6 +1390,9 @@ KB 30.12.2000
 | 19.09.2023 | 28.09.2023 | § 76 | aufgehoben | KB 23.09.2023 |
 | 19.09.2023 | 28.09.2023 | Titel (2.A.I.)7. | aufgehoben | KB 23.09.2023 |
 | 19.09.2023 | 28.09.2023 | § 77 | aufgehoben | KB 23.09.2023 |
+| 28.10.2025 | 01.11.2025 | § 103 Abs. 1 | geändert | KB 01.11.2025 |
+| 28.10.2025 | 01.11.2025 | § 103 Abs. 2 | geändert | KB 01.11.2025 |
+| 28.10.2025 | 01.11.2025 | § 103 Abs. 4 | aufgehoben | KB 01.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1538,6 +1541,9 @@ KB 30.12.2000
 | § 95 Abs. 1, lit. a) | 15.04.2014 | 25.04.2014 | geändert | - |
 | § 98 Abs. 4 | 16.05.2006 | 21.05.2006 | eingefügt | - |
 | § 101 Abs. 2 | 16.05.2006 | 21.05.2006 | eingefügt | - |
+| § 103 Abs. 1 | 28.10.2025 | 01.11.2025 | geändert | KB 01.11.2025 |
+| § 103 Abs. 2 | 28.10.2025 | 01.11.2025 | geändert | KB 01.11.2025 |
+| § 103 Abs. 4 | 28.10.2025 | 01.11.2025 | aufgehoben | KB 01.11.2025 |
 | § 106 | 16.04.2002 | 05.05.2002 | eingefügt | - |
 | § 108 | 18.10.2005 | 01.01.2006 | aufgehoben | - |
 
