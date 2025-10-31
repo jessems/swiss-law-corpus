@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.21.1"
 title: "RÈGLEMENT d'application de la loi du 13 novembre 2007 sur les prestations complémentaires à l'assurance vieillesse, survivants et invalidité et sur le remboursement des frais de maladie et d'invalidité en matière de prestations complémentaires"
 lang: "fr"
-version: "2021-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/08a8cc5c-5757-43da-96ec-669a27d3b693/html"
+version: "2025-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/831.21.1?id=13acafab-b588-438d-8102-268d29418d70"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21494"
 format: "portal-html"
 ---
@@ -321,9 +321,9 @@ arrête
 
 <sup>3</sup> En l'absence de convention, le Département fixe dans la directive départementale les prestations prises en charge, les conditions et les montants maximaux des remboursements.
 
-###### Art. 38 Prestations fournies dans les logements protégés[^21]
+###### Art. 38 Prestations fournies dans les logements adaptés avec accompagnement[^21]
 
-<sup>1</sup> Une participation est accordée au titre de frais de maladie et d'invalidité pour les frais inhérents aux prestations fournies dans les logements protégés au sens de l'article 16 LAPRAMS[^4], notamment l'animation, la jouissance des locaux communs, l'encadrement sécurisant, avec lesquels le Département a conclu une convention et aux modalités prévues par celle-ci.
+<sup>1</sup> Une participation est accordée au locataire au titre de frais de maladie et d'invalidité pour les frais inhérents aux prestations fournies par les propriétaires et si distincts, les prestataires de services, dans les logements adaptés avec accompagnement (ci-après LADA) au sens de l'article 16 LAPRAMS, notamment l'accompagnement sécurisant et social, l'animation et la jouissance du local communautaire, avec lesquels le Département a conclu une convention et aux modalités prévues par celle-ci.
 
 <sup>2</sup> En l'absence de convention, le Département fixe dans la directive départementale les conditions, les modalités et les montants maximaux des remboursements.
 
