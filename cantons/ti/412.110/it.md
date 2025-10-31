@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "412.110"
 title: "Regolamento della scuola media"
 lang: "it"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231368/it"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256149/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20253"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.110
 Regolamento
 della scuola media
-del 30 maggio 2018 (stato 1° agosto 2023)
+del 30 maggio 2018 (stato 1° novembre 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulla scuola media del 21 ottobre 1974;
@@ -1101,11 +1101,12 @@ Condizioni di ammissione
 Art. 68
 dell’attestato di licenza di scuola media ticinese e che risiedono nel Cantone ed hanno compiuto
 almeno 15 anni.
-2In ogni caso non possono essere ammessi i candidati che hanno frequentato la scuola media in
-Ticino nel corso dello stesso anno scolastico e di quello precedente.
+2Non possono essere ammessi i candidati che hanno frequentato la scuola media in Ticino nel corso
+dello stesso anno scolastico. I candidati che hanno frequentato la scuola media nell’anno scolastico
+precedente sono ammessi solo dietro approvazione da parte della Sezione.49
 3Le modalità di iscrizione sono pubblicate nel Foglio ufficiale almeno 6 mesi prima dell’esame; gli
 iscritti ricevono i programmi specifici e la documentazione orientativa necessaria.
-4È richiesta una tassa d’esame di 50 franchi.49
+4È richiesta una tassa d’esame di 50 franchi.50
 Discipline d’esame
 Art. 69
 L’esame comporta prove in italiano (scritto e orale), matematica (scritto e orale), inglese
@@ -1118,8 +1119,8 @@ Sezione; l’organizzazione è affidata alla direzione di istituto, la quale ist
 commissione d’esame di cui fanno parte il direttore e due docenti per ogni disciplina d’esame.
 2Il direttore procede a un colloquio preliminare volto a conoscere le esperienze acquisite dai
 candidati sul piano scolastico e professionale.
-3Gli esperti di materia esercitano la supervisione sulla preparazione delle prove d’esame e sulla
-valutazione.
+3Gli esperti di materia, in collaborazione con la Sezione, esercitano la supervisione sulla
+preparazione delle prove d’esame e sulla valutazione.51
 Condizioni per l’ottenimento della licenza
 1Per l’ottenimento della licenza di scuola media per privatisti la somma delle note
 Art. 71
@@ -1131,27 +1132,28 @@ quando ciò si rendesse necessario per ottenere la licenza e a condizione che il
 insufficienze non sia superiore a due.
 3Nel caso di insuccesso gli esami possono essere ripetuti negli anni seguenti una sola volta.
 Capitolo sesto
-Attestati
-Attestati ordinari
 Cpv. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
 Art. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-49 Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+49 Cpv. modificato dal R 29.10.2025; in vigore dal 1.11.2025 - BU 2025, 217.
+50 Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+51 Cpv. modificato dal R 29.10.2025; in vigore dal 1.11.2025 - BU 2025, 217.
 47
 48
 
 17
 
 412.110
+Attestati
+Attestati ordinari
 1Alla fine di ogni anno scolastico intermedio l’allievo riceve un attestato che descrive il
 Art. 72
 curricolo seguito, riporta le note inerenti alle discipline e al comportamento di cui all’art. 44 cpv. 3,
 contiene eventuali osservazioni complementari sul curricolo seguito e le decisioni relative alla
-promozione; esso va controfirmato dal detentore dell’autorità parentale.50
+promozione; esso va controfirmato dal detentore dell’autorità parentale.52
 2Alla fine della IV classe l’allievo che soddisfa i requisiti di cui all’art. 67 riceve l’attestato di licenza
 di scuola media firmato dal direttore d’istituto e autenticato dal Dipartimento.
 3Duplicati degli attestati cartacei perduti sono rilasciati dalle rispettive sedi o, previa istanza scritta,
 dal Dipartimento e dietro pagamento di una tassa di 50 franchi.
-
 Attestato di licenza da privatista
 1I candidati che soddisfano le condizioni di cui all’art. 71 ricevono dal Dipartimento un
 Art. 73
@@ -1166,7 +1168,7 @@ Le condizioni per l’ammissione alle scuole postobbligatorie sono stabilite dal
 rispettivi regolamenti.
 Art. 75
 
-…51
+…53
 TITOLO VII
 Disposizioni finali
 
@@ -1191,26 +1193,26 @@ cui al piano settimanale allegato entra in vigore nell’anno scolastico 2018/20
 per le rimanenti classi nell’anno scolastico successivo.
 3I laboratori di italiano e matematica in I classe di cui al piano settimanale allegato entrano in vigore
 nell’anno scolastico 2020/2021; i laboratori di matematica e tedesco in II classe entrano in vigore
-nell’anno scolastico successivo.52
+nell’anno scolastico successivo.54
 Pubblicato nel BU 2018, 222.
-Disposizioni transitorie della modifica del 26 maggio 202153
+Disposizioni transitorie della modifica del 26 maggio 202155
 1I limiti numerici dell’art. 36 cpv. 1 entrano in vigore per le classi I nell’anno scolastico 2021/2022 e
 per le classi II nell’anno scolastico 2022/2023.
-2Il limite di 22 allievi di cui all’art. 37 cpv. 4 lett. a), b) e d) entra in vigore per le classi III nell’anno
-scolastico 2021/2022 e per le classi IV nell’anno scolastico 2022/2023, a dipendenza della
-disponibilità di docenti e di situazioni logistiche particolari.
 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
 Art. abrogato dal R 6.7.2022; in vigore dal 1.1.2023 - BU 2022, 188.
-52 Cpv. introdotto dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
-53 Disposizione transitoria introdotta dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-50
-51
+54 Cpv. introdotto dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
+55 Disposizione transitoria introdotta dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+52
+53
 
 18
 
 412.110
+2Il limite di 22 allievi di cui all’art. 37 cpv. 4 lett. a), b) e d) entra in vigore per le classi III nell’anno
 
-Allegato54
+scolastico 2021/2022 e per le classi IV nell’anno scolastico 2022/2023, a dipendenza della
+disponibilità di docenti e di situazioni logistiche particolari.
+Allegato56
 Scuola media - Piano settimanale
 Discipline
 Italiano
@@ -1249,7 +1251,8 @@ J.
 Classi
 I
 II
-6F
+F
+6
 5
 5F
 5F
@@ -1362,6 +1365,6 @@ educazione fisica e due ore fuori orario.
 Allegato modificato dal R 8.3.2023; in vigore dal 1.8.2023 - BU 2023, 68; precedente modifica: BU 2019,
 249; BU 2020, 117.
 
-54
+56
 
 19
