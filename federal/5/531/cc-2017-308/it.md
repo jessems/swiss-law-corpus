@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230701-it-xml-6.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20251101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’approvvigionamento economico del Paese
 
 (Legge sull’approvvigionamento del Paese, LAP)
 
-del 17 giugno 2016 (Stato 1° luglio 2023)
+del 17 giugno 2016 (Stato 1° novembre 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -36,7 +36,7 @@ Nella presente legge s’intende per:
 
 - a. *approvvigionamento economico del Paese:*approvvigionamento del Paese in beni e servizi d’importanza vitale;
 - b. *situazione di grave penuria:* forte minaccia per l’approvvigionamento economico del Paese, con il pericolo imminente di considerevoli danni economici o di forti perturbazioni dell’approvvigionamento economico del Paese;
-- c. *settori specializzati:* unità organizzative composte da specialisti dell’economia, della Confederazione, dei Cantoni e dei Comuni incaricate dell’esecuzione della presente legge;
+- c.[^3] *...*
 - d. *immissione in commercio:*cessione a titolo gratuito od oneroso di beni per i quali è prevista la costituzione di scorte obbligatorie.
 
 ###### Art. 3 Principi
@@ -78,9 +78,9 @@ Sono servizi d’importanza vitale in particolare:
 
 ###### Art. 5 Mandato
 
-<sup>1</sup> Il Consiglio federale incarica i settori specializzati di prendere le misure preparatorie necessarie per garantire l’approvvigionamento economico del Paese in una situazione di grave penuria, sia essa già sopraggiunta o imminente.
+<sup>1</sup> Il Consiglio federale incarica l’organizzazione dell’approvvigionamento economico del Paese (Approvvigionamento economico del Paese) di prendere le misure preparatorie necessarie per garantire l’approvvigionamento del Paese in una situazione di grave penuria, sia essa già sopraggiunta o imminente.[^4]
 
-<sup>2</sup> I settori specializzati provvedono affinché le misure preparatorie non provochino una distorsione della concorrenza.
+<sup>2</sup> Le misure preparatorie non devono provocare una distorsione della concorrenza.[^5]
 
 <sup>3</sup> Il Consiglio federale provvede al coordinamento tra i dipartimenti. Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) è il dipartimento responsabile.
 
@@ -138,7 +138,7 @@ Il contratto per la costituzione di scorte obbligatorie disciplina in particolar
 
 <sup>2</sup> Se l’obbligo di costituire scorte viene trasferito parzialmente o interamente a un terzo qualificato, l’UFAE conclude con quest’ultimo, per i corrispondenti quantitativi, un contratto per la costituzione di scorte obbligatorie separato.
 
-<sup>3</sup> Se l’utilizzazione delle capacità esistenti o la costruzione di depositi o impianti destinati al deposito di scorte obbligatorie richiedono un’espropriazione, il DEFR conferisce il diritto d’espropriazione. La procedura è retta dalla legge federale del 20 giugno 1930[^3] sull’espropriazione.
+<sup>3</sup> Se l’utilizzazione delle capacità esistenti o la costruzione di depositi o impianti destinati al deposito di scorte obbligatorie richiedono un’espropriazione, il DEFR conferisce il diritto d’espropriazione. La procedura è retta dalla legge federale del 20 giugno 1930[^6] sull’espropriazione.
 
 ###### Art. 12 Proprietà delle scorte obbligatorie
 
@@ -227,7 +227,7 @@ Nella tassazione per le imposte dirette riscosse dalla Confederazione e dai Cant
 
 <sup>1</sup> Se la Confederazione ha promesso di prestare una garanzia per finanziare una scorta obbligatoria, quest’ultima e le pretese di risarcimento le servono quali garanzie. Se il quantitativo della scorta obbligatoria è inferiore a quanto stabilito, tutte le merci dello stesso genere appartenenti al proprietario sono considerate scorta obbligatoria.
 
-<sup>2</sup> Le pretese di terzi, di natura civile o pubblica, contrattuali o legali non sono opponibili al diritto della Confederazione di separazione dalla massa fallimentare o al suo diritto di pegno. È fatto salvo il diritto di ritenzione di cui i possessori dei locali di deposito possono prevalersi per garantire i loro crediti ai sensi dell’articolo 485 del Codice delle obbligazioni[^4].
+<sup>2</sup> Le pretese di terzi, di natura civile o pubblica, contrattuali o legali non sono opponibili al diritto della Confederazione di separazione dalla massa fallimentare o al suo diritto di pegno. È fatto salvo il diritto di ritenzione di cui i possessori dei locali di deposito possono prevalersi per garantire i loro crediti ai sensi dell’articolo 485 del Codice delle obbligazioni[^7].
 
 ###### Art. 24 Diritto di separazione dalla massa
 
@@ -236,7 +236,7 @@ Nella tassazione per le imposte dirette riscosse dalla Confederazione e dai Cant
 Se assume gli obblighi contratti dal proprietario della scorta obbligatoria per beneficiare di un mutuo garantito (art. 20), la Confederazione o l’impresa terza diventa direttamente proprietaria della scorta obbligatoria e subentra nelle eventuali pretese di risarcimento del proprietario di tale scorta nel caso in cui:
 
 - a. il proprietario della scorta obbligatoria sia dichiarato in fallimento;
-- b. il fallimento sia differito conformemente agli articoli 725*a*, 764, 820 o 903 del Codice delle obbligazioni[^5] o all’articolo 84*a* del Codice civile[^6]; o
+- b. il fallimento sia differito conformemente agli articoli 725*a*, 764, 820 o 903 del Codice delle obbligazioni[^8] o all’articolo 84*a* del Codice civile[^9]; o
 - c. al proprietario della scorta obbligatoria sia stata concessa la moratoria concordataria o straordinaria.
 
 <sup>2</sup> Se, dedotte tutte le spese, il controvalore delle scorte obbligatorie o delle pretese di risarcimento nel momento del ritiro effettivo o alla fine della realizzazione è superiore all’importo che la Confederazione o l’impresa terza può esigere per il mutuo assunto, la Confederazione o l’impresa terza deve innanzitutto adempiere gli obblighi del proprietario della scorta obbligatoria verso il fondo di garanzia. L’eccedenza dev’essere versata alla massa fallimentare oppure, in caso di differimento del fallimento o di moratoria concordataria o straordinaria, al debitore.
@@ -253,7 +253,7 @@ Se assume gli obblighi contratti dal proprietario della scorta obbligatoria per 
 
 ###### Art. 26 Azione revocatoria
 
-Le pretese revocatorie fondate sugli articoli 285–292 della legge federale dell’11 aprile 1889[^7] sulla esecuzione e sul fallimento che derivano da decisioni concernenti merci sulle quali la Confederazione o un’impresa terza ha un diritto di separazione dalla massa secondo l’articolo 24 o un diritto di pegno secondo l’articolo 25 della presente legge, possono essere cedute a un creditore unicamente se la Confederazione o l’impresa terza ha rinunciato a farle valere.
+Le pretese revocatorie fondate sugli articoli 285–292 della legge federale dell’11 aprile 1889[^10] sulla esecuzione e sul fallimento che derivano da decisioni concernenti merci sulle quali la Confederazione o un’impresa terza ha un diritto di separazione dalla massa secondo l’articolo 24 o un diritto di pegno secondo l’articolo 25 della presente legge, possono essere cedute a un creditore unicamente se la Confederazione o l’impresa terza ha rinunciato a farle valere.
 
 ## Sezione 5: Trasporti e altri servizi
 
@@ -429,7 +429,7 @@ In caso di violazione delle disposizioni della presente legge o delle sue ordina
 
 <sup>4</sup> I terzi che, senza colpa propria, sono stati lesi dal comportamento delle imprese tenute alla restituzione, possono esigere dall’UFAE la parte loro spettante delle merci e dei vantaggi pecuniari confiscati.
 
-<sup>5</sup> La restituzione e la devoluzione ai sensi della presente disposizione prevalgono sulla confisca ai sensi degli articoli 70–72 del Codice penale[^8].
+<sup>5</sup> La restituzione e la devoluzione ai sensi della presente disposizione prevalgono sulla confisca ai sensi degli articoli 70–72 del Codice penale[^11].
 
 ###### Art. 42 Decisioni in materia di misure amministrative
 
@@ -445,7 +445,7 @@ In caso di violazione delle disposizioni della presente legge o delle sue ordina
 
 <sup>3</sup> L’inflizione di una pena convenzionale non libera dagli obblighi contrattuali.
 
-###### Art. 44[^9] Prescrizione
+###### Art. 44[^12] Prescrizione
 
 <sup>1</sup> Le pretese della Confederazione in virtù degli articoli 41 e 43 si prescrivono in tre anni dal giorno in cui le autorità federali competenti ne hanno avuto conoscenza, ma al più tardi in dieci anni dal giorno in cui sono nate.
 
@@ -505,7 +505,7 @@ I tribunali civili giudicano in merito alle controversie concernenti:
 
 ###### Art. 51 Truffa in materia di prestazioni e di tasse
 
-Gli articoli 14–16 della legge federale del 22 marzo 1974[^10] sul diritto penale amministrativo si applicano alla truffa in materia di prestazioni e di tasse, alla falsità in documenti, al conseguimento fraudolento di una falsa attestazione e alla soppressione di documenti. La pena è tuttavia una pena detentiva sino a cinque anni o una pena pecuniaria.
+Gli articoli 14–16 della legge federale del 22 marzo 1974[^13] sul diritto penale amministrativo si applicano alla truffa in materia di prestazioni e di tasse, alla falsità in documenti, al conseguimento fraudolento di una falsa attestazione e alla soppressione di documenti. La pena è tuttavia una pena detentiva sino a cinque anni o una pena pecuniaria.
 
 ###### Art. 52 Ricettazione
 
@@ -513,7 +513,7 @@ Gli articoli 14–16 della legge federale del 22 marzo 1974[^10] sul diritto pen
 
 <sup>2</sup> Il ricettatore è punito con la pena comminata al reato preliminare, se questa è più mite.
 
-###### Art. 53[^11] Favoreggiamento
+###### Art. 53[^14] Favoreggiamento
 
 <sup>1</sup>
 
@@ -532,9 +532,9 @@ Chiunque, in una situazione di grave penuria già sopraggiunta o imminente, espr
 
 <sup>1</sup> I Cantoni perseguono e giudicano le infrazioni alla presente legge.
 
-<sup>2</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) persegue e giudica le infrazioni alle prescrizioni della presente legge concernenti l’obbligo di autorizzazione per l’importazione (art. 7 cpv. 3) e la limitazione delle importazioni (art. 31 cpv. 2 lett. i).[^12]
+<sup>2</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) persegue e giudica le infrazioni alle prescrizioni della presente legge concernenti l’obbligo di autorizzazione per l’importazione (art. 7 cpv. 3) e la limitazione delle importazioni (art. 31 cpv. 2 lett. i).[^15]
 
-<sup>3</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2 e un’infrazione perseguibile dall’UDSC, si applica la pena comminata per l’infrazione più grave. L’UDSC può aumentare adeguatamente la pena.[^13]
+<sup>3</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2 e un’infrazione perseguibile dall’UDSC, si applica la pena comminata per l’infrazione più grave. L’UDSC può aumentare adeguatamente la pena.[^16]
 
 ###### Art. 56 Qualità di parte dell’UFAE
 
@@ -546,7 +546,7 @@ Nel procedimento, l’UFAE può assumere i diritti dell’accusatore privato e i
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione e prende le misure necessarie.
 
-<sup>2</sup> Definisce i singoli settori specializzati. Essi possono disporre di segreterie a tempo pieno.
+<sup>2</sup> ...[^17]
 
 <sup>3</sup> Per rimediare a situazioni di grave penuria, il Consiglio federale può delegare al DEFR a titolo cautelare la competenza di liberare le scorte obbligatorie.
 
@@ -554,11 +554,35 @@ Nel procedimento, l’UFAE può assumere i diritti dell’accusatore privato e i
 
 <sup>5</sup> Si adopera per informare in modo adeguato la popolazione, le imprese e le autorità sulla situazione dell’approvvigionamento ed emana raccomandazioni per accrescere la sicurezza dell’approvvigionamento.
 
-###### Art. 58 Delegato all’approvvigionamento economico del Paese
+###### Art. 58[^18] Approvvigionamento economico del Paese
 
-<sup>1</sup> Il Consiglio federale nomina un delegato all’approvvigionamento economico del Paese. Il delegato è un esponente del mondo economico.
+<sup>1</sup> L’Approvvigionamento economico del Paese è composto dal Delegato, dai settori specializzati e dall’UFAE.
 
-<sup>2</sup> Il delegato dirige a titolo accessorio l’UFAE e i settori specializzati.
+<sup>2</sup> Il Consiglio federale può designare altri organi della Confederazione per adempiere i compiti dell’Approvvigionamento economico del Paese.
+
+###### Art. 58a[^19] Delegato
+
+<sup>1</sup> Il Consiglio federale nomina un Delegato all’approvvigionamento economico del Paese (Delegato). Il Delegato deve aver acquisito una vasta esperienza nel settore dell’economia.
+
+<sup>2</sup> Il Delegato dirige l’Approvvigionamento economico del Paese.
+
+<sup>3</sup> Può far capo agli organi di cui all’articolo 58 capoverso 2.
+
+<sup>4</sup> In collaborazione con i settori specializzati, osserva la situazione in materia di approvvigionamento e svolge le rilevazioni statistiche necessarie per garantire l’approvvigionamento economico del Paese. A tal fine tiene conto delle rilevazioni effettuate da altre autorità e dall’economia.
+
+<sup>5</sup> Si assicura che il trattamento dei dati statistici non provochi distorsioni della concorrenza.
+
+###### Art. 58b[^20] Settori specializzati
+
+<sup>1</sup> Il Consiglio federale definisce i settori specializzati. Questi possono disporre di segreterie a tempo pieno.
+
+<sup>2</sup> I settori specializzati sono composti prevalentemente da specialisti dell’economia, nonché da specialisti della Confederazione, dei Cantoni, delle Città e dei Comuni. I membri dei settori specializzati rendono pubblici i loro legami con gruppi d’interesse.
+
+<sup>3</sup> Al fine di garantire l’approvvigionamento economico del Paese, i settori specializzati mettono a disposizione le loro competenze e la loro rete professionale.
+
+<sup>4</sup> In collaborazione con l’UFAE, pianificano e sviluppano le misure preparatorie di cui all’articolo 5 capoverso 1.
+
+<sup>5</sup> Il Consiglio federale può delegare compiti ai settori specializzati nel caso in cui vengano adottate misure previste agli articoli 31–33. Può autorizzare i settori specializzati a emanare decisioni.
 
 ###### Art. 59 Cantoni
 
@@ -594,11 +618,7 @@ Per garantire l’approvvigionamento economico del Paese, il Consiglio federale 
 
 <sup>2</sup> Per adempiere obblighi internazionali, il Consiglio federale può prendere misure di intervento economico anche se in Svizzera non è sopraggiunta o non è imminente alcuna situazione di grave penuria.
 
-###### Art. 62 Osservazione della situazione in materia di approvvigionamento e rilevazioni statistiche
-
-<sup>1</sup> Il Consiglio federale osserva costantemente la situazione in materia di approvvigionamento e ordina le rilevazioni statistiche necessarie per garantire l’approvvigionamento economico del Paese.
-
-<sup>2</sup> Al riguardo, si fonda sulle rilevazioni effettuate da altre autorità e dall’economia. Garantisce che la rilevazione e il trattamento dei dati statistici non provochino distorsioni della concorrenza.
+###### Art. 62[^21]
 
 ###### Art. 63 Obbligo del segreto
 
@@ -608,9 +628,9 @@ Chi collabora all’esecuzione della presente legge è tenuto al segreto.
 
 <sup>1</sup> Ognuno è tenuto a fornire alle autorità competenti e alle organizzazioni dell’eco-nomia tutte le informazioni necessarie per l’esecuzione della presente legge, a mettere a loro disposizione i documenti necessari e a permettere loro l’accesso ai propri locali e fondi.
 
-<sup>2</sup> L’articolo 169 del Codice di procedura penale[^14] si applica per analogia.
+<sup>2</sup> L’articolo 169 del Codice di procedura penale[^22] si applica per analogia.
 
-<sup>3</sup> Nonostante l’obbligo del segreto, l’UDSC mette gli atti e i dati a disposizione dell’UFAE, dei settori specializzati, degli enti incaricati di amministrare i fondi di garanzia e delle organizzazioni dell’economia, nella misura indispensabile per l’esecuzione della presente legge.[^15]
+<sup>3</sup> Nonostante l’obbligo del segreto, l’UDSC mette gli atti e i dati a disposizione dell’UFAE, dei settori specializzati, degli enti incaricati di amministrare i fondi di garanzia e delle organizzazioni dell’economia, nella misura indispensabile per l’esecuzione della presente legge.[^23]
 
 # Capitolo 9: Disposizioni finali
 
@@ -624,7 +644,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° giugno 2017[^16]
+Data dell’entrata in vigore: 1° giugno 2017[^24]
 
 Allegato 1
 
@@ -634,15 +654,15 @@ Allegato 1
 
 Il Consiglio federale può dichiarare temporaneamente inapplicabili le seguenti disposizioni:
 
-- 1. l’articolo 2 capoverso 2 della legge federale del 19 dicembre 1958[^17] sulla circolazione stradale;
-- 2.[^18] ...
-- 3.[^19] ...
-- 3<sup>bis</sup>.[^20] ...
-- 4.[^21] ...
-- 5.[^22] ...
-- 6.[^23] ...
-- 7.[^24] ...
-- 8.[^25] ...
+- 1. l’articolo 2 capoverso 2 della legge federale del 19 dicembre 1958[^25] sulla circolazione stradale;
+- 2.[^26] ...
+- 3.[^27] ...
+- 3<sup>bis</sup>.[^28] ...
+- 4.[^29] ...
+- 5.[^30] ...
+- 6.[^31] ...
+- 7.[^32] ...
+- 8.[^33] ...
 
 Allegato 2
 
@@ -652,38 +672,46 @@ Allegato 2
 
 I
 
-La legge dell’8 ottobre 1982[^26] sull’approvvigionamento del Paese è abrogata.
+La legge dell’8 ottobre 1982[^34] sull’approvvigionamento del Paese è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^27]
+...[^35]
 
 [^1]: RS 101
 [^2]: FF 2014 6105
-[^3]: RS 711
-[^4]: RS 220
-[^5]: RS 220
-[^6]: RS 210
-[^7]: RS 281.1
-[^8]: RS 311.0
-[^9]: Nuovo testo giusta l’all. n. 8 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^10]: RS 313.0
-[^11]: Nuovo testo giusta il n. I 19 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^12]: Nuovo testo giusta il n. I 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^13]: Nuovo testo giusta il n. I 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^14]: RS 312.0
-[^15]: Nuovo testo giusta il n. I 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^16]: DCF del 10 mag. 2017.
-[^17]: RS 741.01
-[^18]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
-[^19]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
-[^20]: Introdotto dal n. I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 (RU 2022 545).
-[^21]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
-[^22]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
-[^23]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
-[^24]: Introdotto dal n. I dell’O del 30 set. 2022 (RU 2022 546). Abrogato dal n. I dell’O del 17 mar. 2023, con effetto dal 1° apr. 2023 (RU 2023 151).
-[^25]: Introdotto dal n. I dell’O del 30 set. 2022 (RU 2022 546). Abrogato dal n. I dell’O del 17 mar. 2023, con effetto dal 1° apr. 2023 (RU 2023 151).
-[^26]: [RU 1983 931; 1992 288 all. n. 24; 1995 1018, 1794; 1996 3371 all. 2 n. 1; 2001 1439; 2006 2197 all. n. 48; 2010 1881 all. 1 n. II 18; 2012 3655 I 15]
-[^27]: Le mod. possono essere consultate alla RU 2017 3097.
+[^3]: Abrogata dalla cifra I della LF del 20 giu. 2025, con effetto dal 1° nov. 2025 (RU 2025 618; FF 2025 812).
+[^4]: Nuovo testo giusta la cifra I della LF del 20 giu. 2025, in vigore dal 1° nov. 2025 (RU 2025 618; FF 2025 812).
+[^5]: Nuovo testo giusta la cifra I della LF del 20 giu. 2025, in vigore dal 1° nov. 2025 (RU 2025 618; FF 2025 812).
+[^6]: RS 711
+[^7]: RS 220
+[^8]: RS 220
+[^9]: RS 210
+[^10]: RS 281.1
+[^11]: RS 311.0
+[^12]: Nuovo testo giusta l’all. n. 8 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^13]: RS 313.0
+[^14]: Nuovo testo giusta la cifra I n. 19 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^15]: Nuovo testo giusta la cifra I n. 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^16]: Nuovo testo giusta la cifra I n. 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^17]: Abrogato dalla cifra I della LF del 20 giu. 2025, con effetto dal 1° nov. 2025 (RU 2025 618; FF 2025 812).
+[^18]: Nuovo testo giusta la cifra I della LF del 20 giu. 2025, in vigore dal 1° nov. 2025 (RU 2025 618; FF 2025 812).
+[^19]: Introdotto dalla cifra I della LF del 20 giu. 2025, in vigore dal 1° nov. 2025 (RU 2025 618; FF 2025 812).
+[^20]: Introdotto dalla cifra I della LF del 20 giu. 2025, in vigore dal 1° nov. 2025 (RU 2025 618; FF 2025 812).
+[^21]: Abrogato dalla cifra I della LF del 20 giu. 2025, con effetto dal 1° nov. 2025 (RU 2025 618; FF 2025 812).
+[^22]: RS 312.0
+[^23]: Nuovo testo giusta la cifra I n. 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^24]: DCF del 10 mag. 2017.
+[^25]: RS 741.01
+[^26]: Introdotto dalla cifra I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^27]: Introdotto dalla cifra I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^28]: Introdotto dalla cifra I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 (RU 2022 545).
+[^29]: Introdotto dalla cifra I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^30]: Introdotto dalla cifra I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^31]: Introdotto dalla cifra I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^32]: Introdotto dalla cifra I dell’O del 30 set. 2022 (RU 2022 546). Abrogato dalla cifra I dell’O del 17 mar. 2023, con effetto dal 1° apr. 2023 (RU 2023 151).
+[^33]: Introdotto dalla cifra I dell’O del 30 set. 2022 (RU 2022 546). Abrogato dalla cifra I dell’O del 17 mar. 2023, con effetto dal 1° apr. 2023 (RU 2023 151).
+[^34]: [RU 1983 931; 1992 288 all. n. 24; 1995 1018, 1794; 1996 3371 all. 2 n. 1; 2001 1439; 2006 2197 all. n. 48; 2010 1881 all. 1 cifra II n. 18; 2012 3655 cifra I n. 15]
+[^35]: Le mod. possono essere consultate alla RU 2017 3097.
