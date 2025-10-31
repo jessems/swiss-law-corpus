@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.100"
 title: "Bau- und Planungsgesetz"
 lang: "de"
-version: "2025-02-17"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.100/versions/6566/show_as_json"
+version: "2025-11-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.100/versions/6680/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4252"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bau- und Planungsgesetz
 
 (BPG)
 
-Vom 17. November 1999 (Stand 17. Februar 2025)
+Vom 17. November 1999 (Stand 1. November 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -2087,7 +2087,7 @@ In den Zonen 2 und 2a 8 m
 - a) soweit sie für den Verkehr nötig sind;
 - b) soweit es technisch und betrieblich möglich und wirtschaftlich tragbar ist.
 
-<sup>2</sup> Zur Grundstückserschliessung nötige Trottoirs, Wege und vom Fussgängerverkehr beanspruchte Randzonen von Strassen und Plätzen sind von den Eigentümerinnen und Eigentümern der angrenzenden Grundstücke gangbar zu machen und nach dem Auftauen von Streumittelresten zu befreien. Zuwiderhandlungen werden mit Busse bestraft. \*
+<sup>2</sup> Der Winterdienst des Kantons beschränkt sich auf die Freihaltung der Fahrbahnen der Kantonsstrassen. Die Gemeinden sind zur Schneeräumung und zur Glatteisbekämpfung auf den Trottoirs an Kantonsstrassen innerhalb des Baugebietes verpflichtet. Die Abfuhr des Schnees von Fahrbahnen und Trottoirs ist Sache der Gemeinden. Die Gemeinden können die Schneeräumung und Glatteisbekämpfung auf den Trottoirs durch Gemeindereglement den Anstösserinnen und Anstössern überbinden. \*
 
 <sup>3</sup> Gefahren und Verunreinigungen auf Strassen hat zu beseitigen, wer sie verursacht hat.
 
@@ -2531,6 +2531,7 @@ KB 20.11.1999
 | 24.06.2021 | 01.08.2022 | § 178 Abs. 7 | eingefügt | KB 26.06.2021 |
 | 15.05.2024 | 17.02.2025 | Titel 3.5.1.b<sup>bis</sup> | eingefügt | KB 12.06.2024 |
 | 15.05.2024 | 17.02.2025 | § 121a | eingefügt | KB 12.06.2024 |
+| 11.12.2024 | 01.11.2025 | § 161 Abs. 2 | geändert | KB 14.12.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2660,6 +2661,7 @@ KB 20.11.1999
 | § 148 Abs. 2 | 13.10.2010 | 01.01.2011 | eingefügt | - |
 | § 152 | 10.12.2008 | 01.01.2009 | eingefügt | - |
 | § 161 Abs. 2 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
+| § 161 Abs. 2 | 11.12.2024 | 01.11.2025 | geändert | KB 14.12.2024 |
 | § 162 Abs. 3 | 20.01.2005 | 06.03.2005 | eingefügt | - |
 | § 163 Abs. 1 | 20.01.2005 | 06.03.2005 | eingefügt | - |
 | § 165 Abs. 3 | 20.01.2005 | 06.03.2005 | aufgehoben | - |
