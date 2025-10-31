@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/862"
 title: "Ordonnance du 21 novembre 2007 sur les prestations de la Confédération dans le domaine de l'exécution des peines et des mesures (OPPM)"
 short: "OPPM"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-862-20240101-fr-xml-3.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-862-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les prestations de la Confédération<br>dans le domaine de l�
 
 (OPPM)
 
-du 21 novembre 2007 (État le 1<sup>er</sup> janvier 2024)
+du 21 novembre 2007 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -133,11 +133,11 @@ Il prend fin:
 
 |  | par unité: | dotation en personnel <br>déterminante: |
 |---|---|---|
-| a. Offre de base | [tab] | [tab] |
+| a. Offre de base |  |  |
 | 1. groupe de vie socio-éducatif en internat | groupe | 460 % |
 | 2. micro-établissement (un groupe de vie) | établissement | 100 % |
 | 3. nombre accru de pensionnaires <br>dans un micro-établissement | place, dès la <br>11<sup>e</sup> place | 10 % |
-| b. Offre supplémentaire | [tab] | [tab] |
+| b. Offre supplémentaire |  |  |
 | 1. admission en urgence, observation | groupe | 200 % |
 | 2. section fermée | groupe | 150 % |
 | 3. section disciplinaire | place | 10 % |
@@ -145,7 +145,7 @@ Il prend fin:
 | 5. formation professionnelle sans école <br>professionnelle interne | place | 40 % |
 | 6. structure de jour, forfait | groupe | 200 % |
 | 7. phase de progression | place | 25 % |
-| [tab] |  | .[^14] |
+|  |  | .[^14] |
 
 <sup>5</sup> La subvention d’exploitation se calcule en fonction des journées de séjour déterminantes qui ont été enregistrées entre le 1<sup>er</sup> janvier et le 31 décembre de l’année civile précédente. Ces journées sont comprises dans des fourchettes et déterminent le facteur appliqué dans le calcul du montant de la subvention selon les degrés suivants:
 
@@ -351,12 +351,7 @@ La Confédération peut allouer des subventions pour des projets pilotes (art. 8
 
 <sup>1</sup> L’OFJ arrête les décisions relatives à la reconnaissance du droit aux subventions ainsi qu’à l’octroi et au versement de subventions.
 
-<sup>2</sup>
-
-Les contributions financières sont allouées et versées au cas par cas:
-
-- a. par l’OFJ, si leur montant ne dépasse pas trois millions de francs;
-- b. par l’OFJ en accord avec l’Administration fédérale des finances, si leur montant dépasse trois millions de francs.
+<sup>2</sup> …[^35]
 
 <sup>3</sup> L’OFJ signe les conventions de prestations avec l’autorité cantonale compétente.
 
@@ -432,9 +427,9 @@ Si les crédits annuels ne permettent pas l’octroi de certaines subventions de
 
 ###### Art. 34 Abrogation du droit en vigueur
 
-L’ordonnance du 29 octobre 1986 sur les prestations de la Confédération dans le domaine de l’exécution des peines et des mesures[^35] est abrogée.
+L’ordonnance du 29 octobre 1986 sur les prestations de la Confédération dans le domaine de l’exécution des peines et des mesures[^36] est abrogée.
 
-###### Art. 35[^36] Disposition transitoire de la modification du 22 novembre 2023
+###### Art. 35[^37] Disposition transitoire de la modification du 22 novembre 2023
 
 La modification du 22 novembre 2023 s’applique à toutes les demandes de reconnaissance pendantes au moment de son entrée en vigueur et au calcul des subventions d’exploitation pour l’année 2024.
 
@@ -476,5 +471,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2008.
 [^32]: RS 311.0
 [^33]: Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
 [^34]: La dénomination a été adaptée au 25 avr. 2017 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
-[^35]: [RO 1986 1941; 1989 1857; 1995 217 ch. I 1; 1996 2243 ch. I 37; 1999 2387 ch. I 1; 2001 2393; 2004 1419]
-[^36]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 740).
+[^35]: Abrogé par le ch. I 1 de l’O du 27 août 2025 relative à la suppression de l’exigence d’approbation ou de consultation du DFF ou de l’AFF concernant douze subventions, avec effet au 1er nov. 2025 (RO 2025 550).
+[^36]: [RO 1986 1941; 1989 1857; 1995 217 ch. I 1; 1996 2243 ch. I 37; 1999 2387 ch. I 1; 2001 2393; 2004 1419]
+[^37]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 740).
