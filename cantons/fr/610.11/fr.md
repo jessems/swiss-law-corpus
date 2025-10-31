@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "fr"
-version: "2024-12-01"
-source: "https://www.lexfind.ch/tolv/248079/fr"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256139/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 610.11
 Règlement d'exécution de la loi sur les finances de l'Etat
 (RFE)
-du 12.03.1996 (version entrée en vigueur le 01.12.2024)
+du 12.03.1996 (version entrée en vigueur le 01.11.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 25 novembre 1994 sur les finances de l'Etat (LFE);
@@ -686,12 +686,6 @@ a) au Conseil d'Etat, lorsque la somme est supérieure à 100'000 francs;
 b) aux Directions et établissements lorsque la somme est supérieure à
 50'000 et égale ou inférieure à 100'000 francs;
 c) aux services, lorsque la somme est égale ou inférieure à 50'000 francs.
-Art. 30
-Subdélégation – Principe
-1
-Le Conseil d'Etat et les Directions, dans leur sphère respective d'attributions
-et dans le cadre des crédits budgétaires ayant une base légale formelle,
-peuvent modifier les limites de compétences prévues aux articles 28 et 29.
 
 13
 
@@ -699,6 +693,23 @@ peuvent modifier les limites de compétences prévues aux articles 28 et 29.
 
 Finances de l'Etat – R
 
+Lorsque les dépenses d'investissement sont effectuées dans le cadre d'un
+projet bénéficiant d'un crédit d'engagement octroyé par le Grand Conseil, les
+décisions d'adjudication appartiennent en principe au service compétent. Toutefois, elles doivent être soumises à la validation préalable du Conseil d'Etat
+dans les cas suivants:
+a) adjudications de marchés de fournitures et de services dès 500'000
+francs TTC;
+b) adjudications de marchés de construction dès 2'000'000 francs TTC;
+c) avenants ou avenants cumulés entraînant un dépassement de plus de
+50 % du montant initialement adjugé.
+2
+
+Art. 30
+Subdélégation – Principe
+1
+Le Conseil d'Etat et les Directions, dans leur sphère respective d'attributions
+et dans le cadre des crédits budgétaires ayant une base légale formelle,
+peuvent modifier les limites de compétences prévues aux articles 28 et 29.
 Art. 31
 Subdélégation – Conditions
 1
@@ -727,6 +738,13 @@ Contrôle
 1
 Avant de transmettre un ordre de paiement avec pièces justificatives, les
 établissements et services doivent procéder à tous les contrôles internes, formels et matériels.
+
+14
+
+610.11
+
+Finances de l'Etat – R
+
 Art. 34
 Directions et établissements
 1
@@ -742,13 +760,6 @@ de paiement.
 En cas d'empêchement, le suppléant du conseiller d'Etat-Directeur ou, en
 son absence, un autre conseiller d'Etat-Directeur ou le suppléant désigné par
 le directeur d'établissement est autorisé à signer.
-
-14
-
-610.11
-
-Finances de l'Etat – R
-
 Art. 35
 Services
 1
@@ -776,6 +787,13 @@ Art. 38
 Direction des finances (art. 46 al. 1 LFE) – Directives (let. a et c)
 1
 Le plan financier, le budget, les comptes de l'Etat, le plan comptable, les demandes de crédits supplémentaires et d'engagement sont élaborés conformément aux instructions émises par la Direction des finances.
+
+15
+
+610.11
+
+Finances de l'Etat – R
+
 Art. 39
 
 Direction des finances (art. 46 al. 1 LFE) – Conservation des
@@ -793,13 +811,6 @@ Direction des finances (art. 46 al. 1 LFE) – Examen des incidences financière
 Les projets de lois, de décrets, d'ordonnances ainsi que d'arrêtés, de contrats
 ou de conventions avec incidences financières doivent être soumis à l'Administration des finances au moins dix jours avant la date limite d'inscription à
 l'ordre du jour du Conseil d'Etat.
-
-15
-
-610.11
-
-Finances de l'Etat – R
-
 Art. 41
 
 Direction des finances (art. 46 al. 1 LFE) – Service des paiements (let. f)
@@ -827,6 +838,13 @@ compte postal ou d'un compte bancaire ont lieu avec l'accord de l'Administration
 2
 La double signature est exigée pour tous les mouvements intervenant sur ces
 comptes.
+
+16
+
+610.11
+
+Finances de l'Etat – R
+
 Art. 45
 
 Etablissements et services (art. 47 al. 1 LFE) – Planification (let.
@@ -848,16 +866,8 @@ fonctions (let. c)
 1
 Au sein d'un établissement ou d'un service, les fonctions de caissier et de
 comptable doivent, en principe, être assumées par des personnes différentes.
-
-16
-
-610.11
-
-Finances de l'Etat – R
-
-Celui qui donne l'ordre de paiement ne peut assumer les fonctions de caissier ou de comptable.
 2
-
+Celui qui donne l'ordre de paiement ne peut assumer les fonctions de caissier ou de comptable.
 Art. 48
 Etablissements et services (art. 47 al. 1 LFE) – Contrôle (let. c)
 1
@@ -877,6 +887,13 @@ Art. 49
 Adjudications et achats importants (art. 51 al. 1 let. f LFE)
 1
 Sont considérés comme importants les adjudications et les achats de matériel et d'équipement d'un coût supérieur à 200'000 francs.
+
+17
+
+610.11
+
+Finances de l'Etat – R
+
 Art. 50
 Obligation d'informer (art. 52 LFE)
 1
@@ -896,13 +913,6 @@ adressés au conseiller d'Etat-Directeur suppléant.
 Le rapport de contrôle est signé par l'inspecteur qui a effectué la révision. Il
 est visé par le chef de l'Inspection des finances, qui certifie ainsi en avoir pris
 connaissance et en approuver la teneur.
-
-17
-
-610.11
-
-Finances de l'Etat – R
-
 Art. 52
 Découverte d'irrégularités (art. 55 LFE)
 1
@@ -931,7 +941,17 @@ b) l'arrêté du 14 septembre 1992 concernant l'indexation et l'utilisation des
 montants disponibles dans les crédits d'engagement et les adjudications
 (RSF 610.16);
 c) l'arrêté du 1er juillet 1975 concernant les directives générales pour l'exécution du budget de l'Etat (RSF 611.31);
-d) l'arrêté du 25 mars 1986 concernant les rapports de contrôle de l'Inspection des finances (RSF 614.21).
+
+18
+
+610.11
+
+Finances de l'Etat – R
+
+d)
+
+l'arrêté du 25 mars 1986 concernant les rapports de contrôle de l'Inspection des finances (RSF 614.21).
+
 Art. 56
 Entrée en vigueur
 1
@@ -946,7 +966,7 @@ Annexe 2:
 Liste des charges liées au sens de l'article 18 al. 2bis
 Compétences financières (section 6)
 
-18
+19
 
 610.11
 
@@ -1107,7 +1127,7 @@ modifié
 modifié
 modifié
 
-19
+20
 
 Entrée en
 vigueur
@@ -1245,6 +1265,8 @@ Elément touché
 04.11.2014
 14.12.2021
 10.12.2024
+06.10.2025
+06.10.2025
 
 Art. 13a
 Art. 14
@@ -1271,6 +1293,8 @@ Annexe 2
 Art. 1
 Art. 1 al. 3, d)
 Annexe 1
+Art. 29 al. 2
+Annexe 2
 
 Type de
 modification
@@ -1298,6 +1322,8 @@ introduit
 contenu modifié
 modifié
 modifié
+contenu modifié
+introduit
 contenu modifié
 
 Entrée en
@@ -1327,6 +1353,8 @@ vigueur
 01.01.2015
 01.01.2022
 01.12.2024
+01.11.2025
+01.11.2025
 
 Source (ROF depuis 2002)
 
@@ -1343,8 +1371,6 @@ vigueur
 01.01.2007
 01.01.2011
 01.06.2008
-01.01.2011
-01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1378,6 +1404,8 @@ Source (ROF depuis 2002)
 2014_080
 2021_186
 2024_102
+2025_074
+2025_074
 
 Tableau des modifications – Par article
 Elément touché
@@ -1397,8 +1425,6 @@ Art. 7a
 Art. 7b
 Section 3.2
 Art. 9
-Art. 9a
-Art. 10
 
 Type de
 modification
@@ -1418,8 +1444,6 @@ introduit
 introduit
 modifié
 modifié
-introduit
-modifié
 
 Adoption
 12.03.1996
@@ -1438,10 +1462,8 @@ Adoption
 21.12.2010
 21.12.2010
 21.12.2010
-21.12.2010
-21.12.2010
 
-20
+21
 
 BL/AGS 1996 f 149 / d 151
 2002_120
@@ -1459,13 +1481,13 @@ BL/AGS 1996 f 149 / d 151
 2010_161
 2010_161
 2010_161
-2010_161
-2010_161
 
 610.11
 
 Finances de l'Etat – R
 Elément touché
+Art. 9a
+Art. 10
 Art. 11
 Art. 12
 Art. 13
@@ -1500,6 +1522,7 @@ Section 6
 Art. 28
 Art. 28
 Art. 29
+Art. 29 al. 2
 Art. 31
 Art. 32
 Art. 34
@@ -1514,12 +1537,11 @@ Art. 44
 Art. 44
 Art. 45
 Art. 50
-Art. 51
-Art. 53
-Art. 54
 
 Type de
 modification
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -1554,6 +1576,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -1568,11 +1591,10 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
-abrogé
 
 Adoption
+21.12.2010
+21.12.2010
 14.11.2002
 21.12.2010
 21.12.2010
@@ -1607,6 +1629,7 @@ Adoption
 14.11.2002
 21.12.2010
 14.11.2002
+06.10.2025
 14.11.2002
 14.11.2002
 14.11.2002
@@ -1621,14 +1644,13 @@ Adoption
 21.12.2010
 21.12.2010
 18.05.2005
-14.11.2002
-21.12.2010
-21.12.2010
 
-21
+22
 
 Entrée en
 vigueur
+01.01.2011
+01.01.2011
 01.01.2003
 01.01.2011
 01.01.2011
@@ -1663,6 +1685,7 @@ vigueur
 01.01.2003
 01.01.2011
 01.01.2003
+01.11.2025
 01.01.2003
 01.01.2003
 01.01.2003
@@ -1677,11 +1700,10 @@ vigueur
 01.01.2011
 01.01.2011
 01.06.2005
-01.01.2003
-01.01.2011
-01.01.2011
 
 Source (ROF depuis 2002)
+2010_161
+2010_161
 2002_120
 2010_161
 2010_161
@@ -1716,6 +1738,7 @@ Source (ROF depuis 2002)
 2002_120
 2010_161
 2002_120
+2025_074
 2002_120
 2002_120
 2002_120
@@ -1730,48 +1753,65 @@ Source (ROF depuis 2002)
 2010_161
 2010_161
 2005_049
-2002_120
-2010_161
-2010_161
 
 610.11
 
 Finances de l'Etat – R
 Elément touché
+Art. 51
+Art. 53
+Art. 54
 Annexe 1
 Annexe 1
+Annexe 2
 Annexe 2
 Annexe 2
 
 Type de
 modification
+modifié
+abrogé
+abrogé
 introduit
 contenu modifié
 titre et contenu modifiés
+contenu modifié
 contenu modifié
 
 Adoption
 
 Source (ROF depuis 2002)
 
+14.11.2002
+21.12.2010
+21.12.2010
 21.12.2010
 10.12.2024
 14.11.2002
 
 Entrée en
 vigueur
+01.01.2003
+01.01.2011
+01.01.2011
 01.01.2011
 01.12.2024
 01.01.2003
 
 21.12.2010
+06.10.2025
 
 01.01.2011
+01.11.2025
 
 2010_161
+2025_074
 
-22
+23
 
+2002_120
+2010_161
+2010_161
 2010_161
 2024_102
 2002_120
@@ -1903,27 +1943,67 @@ Finances de l'Etat – R
 
 ANNEXE 2
 Compétences financières (section 6)
-
 Compétences financières du Conseil d’Etat, des Directions, établissements
 et services en matière d’engagement des dépenses et de signatures, selon
 RFE :
 
 Organes
+
 Conseil d’Etat
 
 Nature
 des dépenses
 
+Engagement
+des dépenses
+sans recours à
+la subdélégation
+
+Dépenses compte des  100'000 francs
+investissements
+Adjudications dans
+le cadre d’un projet
+bénéficiant d’un
+crédit d’engagement
+du Grand Conseil
+
+≥ 500'000 francs,
+pour les marchés
+de fourniture /
+service ;
+
+Droit à la
+signature
+sans recours à
+la subdélégation
 CE : pas de
 compétences en
 matière de signature
-pas d’engagement des ordres de
-de dépenses (art.
+des ordres de
 paiement
+
+≥ 2'000'000 francs
+pour les marchés
+de construction ;
+avenants
+entraînant un
+dépassement de
+plus de 50 % du
+montant
+initialement
+adjugé
+Charges compte de
+résultats (y c.
+subventions)
+Directions
+
+pas d’engagement
+de dépenses (art.
 27 et art. 29)
 
-Dépenses compte des 50 001 à 100 000
+Dépenses compte des 50’001 à
 investissements
+100'000 francs
 Charges compte de
 résultats (y c.
 subventions)
@@ -1932,69 +2012,27 @@ suivantes :
 art. 23 LFE
 • ou classe 31
 « Biens, services,
-marchandises et
-autres charges
-d’exploitation »
 
-Etablissements
-
-Droit à la
-signature
-sans recours à
-la subdélégation
-
-Dépenses compte des > 100 000
-investissements
-Charges compte de
-résultats (y c.
-subventions)
-
-Directions
-
-Engagement
-des dépenses
-sans recours à
-la subdélégation
-
-> 50 000
+ 50'000 francs
 (art. 28 al. 1 et
 art. 29)
-
-Dépenses compte des 50 001 à 100 000
-investissements
-Charges compte de
-résultats (y c.
-subventions)
-
-selon limites
-fixées par la
-Direction (art. 28
-al. 3 et art. 29)
 
 1
 
 Conseiller d’EtatDirecteur : ordre de
 paiement des
 services de plus de
-50 000 francs signé
+50'000 francs signé
 préalablement par le
 chef de service ou
-son suppléant (art.
-34 al. 1)
-
-Directeur
-d’établissement et
-son suppléant : tous
-les ordres de
-paiement (art. 34 al.
-2)
+son suppléant
+(art. 34 al. 1)
 
 610.11
 
 Finances de l'Etat – R
 
 Organes
-Services
 
 Nature
 des dépenses
@@ -2004,8 +2042,57 @@ des dépenses
 sans recours à
 la subdélégation
 
-Dépenses compte des 50 000 et moins
+Droit à la
+signature
+sans recours à
+la subdélégation
+
+marchandises et
+autres charges
+d’exploitation »
+Etablissements
+
+Dépenses compte des 50’001 à
 investissements
+100'000 francs
+Charges compte de
+résultats (y c.
+subventions)
+
+Services
+
+selon limites
+fixées par la
+Direction (art. 28
+al. 3 et art. 29)
+
+Dépenses compte des 50'000 francs et
+investissements
+moins
+Adjudications dans
+le cadre d’un projet
+bénéficiant d’un
+crédit d’engagement
+du Grand Conseil ,
+sous réserve des
+exceptions relevant
+du Conseil d’Etat.
+
+< 500'000 francs
+pour les marchés
+de fournitures/
+services ;
+< 2'000'000 francs
+pour les marchés
+de construction ;
+avenants s’ils
+n’entraînent pas
+un dépassement
+de plus de 50 %
+du montant
+initialement
+adjugé.
+
 Charges compte de
 résultats (y c.
 subventions)
@@ -2019,25 +2106,28 @@ marchandises et
 autres charges
 d’exploitation »
 
-50 000 et moins
+50'000 francs et
+moins
 (art. 28 al. 2 et
 art. 29)
 
 2
 
-Droit à la
-signature
-sans recours à
-la subdélégation
+Directeur
+d’établissement et
+son suppléant : tous
+les ordres de
+paiement (art. 34 al.
+2)
 Chef de service et
 suppléant ou une
 autre personne :
 ordre de paiement
-de 50 000 francs et
+de 50'000 francs et
 moins
 Chef de service ou
 suppléant avec
 conseiller d’EtatDirecteur : ordre de
 paiement de plus de
-50 000 francs
+50'000 francs
 (art. 35 al. 1 et 2)
