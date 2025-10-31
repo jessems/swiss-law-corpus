@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.6"
 title: "Organisationsverordnung der Bildungsdirektion"
 lang: "de"
-version: "2023-02-01"
-source: "https://zh.odat.ch/cc/172.110.6-120.html"
+version: "2025-11-01"
+source: "https://zh.odat.ch/cc/172.110.6-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24038"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -78,25 +78,30 @@ verfügt:
 - f. sorgt für den einheitlichen Vollzug des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^4] auf Stufe Direktion,
 - g. nimmt die Rechtspflegefunktion der Direktion wahr.
 
-<sup>3</sup> Das Generalsekretariat besteht aus den folgenden Organisationseinheiten:
+<sup>3</sup> Das Generalsekretariat besteht aus folgenden Organisationseinheiten:[^5]
 
 - a. Bildungsplanung (BP),
-- b. Finanzen und Informatik (F&I),
+- b. Finanzen und Digitales (F&D),
 - c. Personal und Dienste (P&D),
 - d. Fach- und Rechtsdienst (F&R),
 - e. Politische Planung und Kommunikation (PPKomm),
-- f. Bauten (Bau).
+- f. Bauten (Bau),
+- g. Rekursabteilung (Reka).
 
 ###### § 5 Generalsekretärin oder Generalsekretär
 
 <sup>1</sup> Die Generalsekretärin oder der Generalsekretär unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher im gesamten Aufgabenbereich. Sie oder er vertritt die Vorsteherin oder den Vorsteher direktionsintern.
 
-<sup>2</sup> Sie oder er
+<sup>2</sup> Sie oder er[^5]
 
 - a. leitet das Generalsekretariat,
 - b. informiert die Mitarbeitenden der Direktion und die Verwaltungseinheiten zusammen mit der PPKomm über Belange der Direktion,
 - c. koordiniert die Zusammenarbeit unter den Verwaltungseinheiten der Direktion und mit den anderen Direktionen und der Staatskanzlei,
-- d. wirkt bei Gesetzgebungsvorhaben und anderen Projekten oder der Leitung solcher mit.
+- d. wirkt bei Gesetzgebungsvorhaben und anderen Projekten oder der Leitung solcher mit,
+- e. führt die Koordinationsstelle für Geschäfte der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK),
+- f. bearbeitet und koordiniert die interkantonalen Geschäfte im Rahmen der EDK sowie ihrer regionalen Konferenzen, einschliesslich der Vorbereitung zuhanden der Direktionsvorsteherin oder des Direktionsvorstehers,
+- g. vertritt den Kanton Zürich in der Konferenz der Departementssekretäre sowie in der Departementssekretäre-Konferenz der Ostschweizer Kantone und des Fürstentums Liechtenstein,
+- h. koordiniert die Informationssicherheit innerhalb der Direktion und entwickelt diese weiter.
 
 <sup>3</sup> Im Rahmen der Leitung des Generalsekretariats nimmt sie oder er im Einvernehmen mit der Direktionsvorsteherin oder dem Direktionsvorsteher insbesondere folgende Aufgaben wahr:
 
@@ -123,24 +128,24 @@ Die Organisationseinheit Bildungsplanung nimmt insbesondere folgende Aufgaben wa
 - c. Umsetzung der Digitalisierungsstrategie der Direktion im Bereich Bildungsdaten,
 - d. Unterstützung der Direktion und der Verwaltungseinheiten mit Amtsstruktur bei besonderen Projekten.
 
-###### § 7 Finanzen und Informatik
+###### § 7 Finanzen und Digitales
 
-<sup>1</sup> Die Organisationseinheit Finanzen und Informatik nimmt insbesondere folgende Aufgaben wahr:
+<sup>1</sup> Die Organisationseinheit Finanzen und Digitales nimmt insbesondere folgende Aufgaben wahr:[^5]
 
-- a. Durchführung und Koordination der Prozesse gemäss Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006[^5], einschliesslich Mittel- und Investitionsplanung auf Direktionsstufe,
+- a. Durchführung und Koordination der Prozesse gemäss Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006[^6], einschliesslich Mittel- und Investitionsplanung auf Direktionsstufe,
 - b. fachliche Beratung bei Finanzfragen sowie finanzrechtliche Vorprüfung der Direktionsgeschäfte,
-- c. Durchführung des Controllings im Generalsekretariat sowie Abwicklung des Rechnungswesens für einzelne Verwaltungseinheiten,
-- d. Koordination und Weiterentwicklung der Informationssicherheit sowie des internen Kontrollsystems (IKS), einschliesslich Risikomanagement und Compliance auf Direktionsstufe,
-- e. Interessenvertretung bei der Informatik-Grundversorgung und Erbringung der mit den Verwaltungseinheiten abgestimmten Fachapplikationsleistungen,
-- f. Organisation der Informatikprozesse innerhalb der Direktion und zum Amt für Informatik,
-- g. Koordination und Unterstützung der digitalen Transformation in der Direktion,
-- h. Mitwirken in kantonalen oder direktionalen Gremien sowie bei Finanz- und Informatikprojekten.
+- c. Durchführung des Controllings im Generalsekretariat und bei der Hochschulfinanzierung sowie Abwicklung des Rechnungswesens für einzelne Verwaltungseinheiten,
+- d. Koordination und Weiterentwicklung des Internen Kontrollsystems (IKS), einschliesslich Risikomanagement und Compliance auf Direktionsstufe,
+- e. fachliche Beratung, Koordination und Unterstützung der digitalen Entwicklung in der Direktion,
+- f. Organisation der Informatikgrundversorungs- und Digitalisierungsprozesse innerhalb der Direktion und zu den zuständigen Stellen im Kanton,
+- g. Erbringung der mit den Verwaltungseinheiten abgestimmten Fachapplikationsleistungen,
+- h. Mitwirken in direktionsinternen oder direktionsübergreifenden Arbeitsgruppen und Kommissionen sowie bei Finanz-, Digitalisierungs- und Informatikprojekten.
 
 <sup>2</sup> Sie kann für die Aufgabenerfüllung den Verwaltungseinheiten Aufträge mit Erledigungsvorgaben erteilen.
 
 ###### § 8 Personal und Dienste – a. im Allgemeinen
 
-Die Organisationseinheit Personal und Dienste nimmt die ihr gemäss § 152 Abs. 2 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^6] zugewiesenen und weitere Aufgaben wahr, insbesondere:
+Die Organisationseinheit Personal und Dienste nimmt die ihr gemäss § 152 Abs. 2 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^7] zugewiesenen und weitere Aufgaben wahr, insbesondere:
 
 - a. Entwicklung und Umsetzung der Personalmanagementstrategie der Direktion,
 - b. Koordination der Personalgeschäfte zusammen mit den Verwaltungseinheiten mit Amtsstruktur und von deren Personaldiensten,
@@ -159,35 +164,39 @@ Die Organisationseinheit Personal und Dienste nimmt die ihr gemäss § 152 Abs. 
 <sup>1</sup> Die Leiterin oder der Leiter der Organisationseinheit Personal und Dienste erledigt Personalgeschäfte von Mitarbeiterinnen oder Mitarbeitern der Direktion. Vorbehalten bleibt die Zuständigkeit
 
 - a. der Direktionsvorsteherin oder des Direktionsvorstehers für die ihr oder ihm direkt Unterstellten,
-- b. der Generalsekretärin oder des Generalsekretärs für die ihr oder ihm direkt unterstellten Mitarbeitenden des Generalsekretariats,
+- b. [^5] der Generalsekretärin oder des Generalsekretärs für die ihr oder ihm direkt unterstellten Mitarbeitenden des Generalsekretariats und für die Mitarbeitenden der Organisationseinheit Personal und Dienste,
 - c. der Verwaltungseinheiten, soweit sie gestützt auf § 66 Abs. 1 lit. b in Verbindung mit Anhang 3 VOG RR an diese delegiert ist.
 
 <sup>2</sup> Die Leiterin oder der Leiter der Organisationseinheit Personal und Dienste entscheidet auf Antrag oder nach Rücksprache mit der Leiterin oder dem Leiter einer Verwaltungseinheit. Bei wichtigen Personalgeschäften von Mitarbeiterinnen und Mitarbeitern in Schlüsselpositionen nimmt sie oder er Rücksprache mit der Generalsekretärin oder dem Generalsekretär.
 
-###### § 10 Fach- und Rechtsdienst – a. im Allgemeinen
+###### § 10 Fach- und Rechtsdienst
 
-Die Organisationseinheit Fach- und Rechtsdienst nimmt insbesondere folgende Aufgaben wahr:
+Die Organisationseinheit Fach- und Rechtsdienst nimmt insbesondere folgende Aufgaben wahr:[^5]
 
 - a. formelle und materielle Vorprüfung der Direktionsgeschäfte, soweit sie keiner anderen Organisationseinheit zugewiesen sind,
 - b. systematische Beobachtung der rechtlichen und politischen Entwicklungen, soweit sie die Direktion betreffen,
 - c. juristische und fachliche Unterstützung der Direktionsvorsteherin oder des Direktionsvorstehers sowie der Verwaltungseinheiten,
-- d. Rechtspflege namens der Direktion.
+- d. Mitwirkung in direktionsinternen und direktionsübergreifenden Projekten und Vertretung der Direktion in Arbeitsgruppen und Kommissionen,
+- e. Mitwirkung oder Leitung von Rechtsetzungsvorhaben.
 
-###### § 11 b. Rekursabteilung
+###### § 11[^5] Rekursabteilung
 
-Die Rekursabteilung erlässt zu den in ihren Zuständigkeitsbereich fallenden Geschäften die verfahrensleitenden Anordnungen und Entscheide im Namen der Direktion.
+Die Organisationseinheit Rekursabteilung nimmt insbesondere folgende Aufgaben wahr:
+
+- a. Erlass von verfahrensleitenden Anordnungen, vorsorglichen Massnahmen und Entscheiden im Namen der Direktion,
+- b. Bearbeitung von Aufsichtsbeschwerden, soweit diese nicht durch das Amt zu bearbeiten sind.
 
 ###### § 12 Politische Planung und Kommunikation – a. im Allgemeinen
 
-Die Organisationseinheit Politische Planung und Kommunikation behandelt insbesondere politische, direktionsübergreifende und interkantonale Themen, welche die Direktion betreffen, und sorgt für die Planung und Koordination sowie die Information innerhalb der Direktion. Sie nimmt insbesondere folgende Aufgaben wahr:
+Die Organisationseinheit Politische Planung und Kommunikation behandelt insbesondere politische, direktionsübergreifende und interkantonale Themen, welche die Direktion betreffen, und sorgt für die Planung und Koordination sowie die Information innerhalb der Direktion. Sie nimmt insbesondere folgende Aufgaben wahr:[^5]
 
 - a. Koordination und Bearbeitung von amts- und direktionsübergreifenden Geschäften mit besonderer bildungspolitischer Bedeutung,
 - b. Bearbeiten und Durchführung der Legislaturplanung,
 - c. Vorbereitung der Regierungsratssitzung,
 - d. Führen des Aktuariats des Bildungsrates,
-- e. Führen der Koordinationsstelle für Geschäfte der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK),
-- f. Bearbeitung und Koordination der interkantonalen Geschäfte im Rahmen der EDK sowie ihrer regionalen Konferenzen, einschliesslich der Vorbereitung zuhanden der Direktionsvorsteherin oder des Direktionsvorstehers,
-- g. Vertretung des Kantons Zürich in der Konferenz der Departementssekretäre sowie in der Departementssekretäre-Konferenz der Ostschweizer Kantone und des Fürstentums Liechtenstein.
+- e. administratives Führen der Fachstelle für Schulbeurteilung,
+- f. Führen der Direktionsassistenz,
+- g. Führen der oder des Beauftragten für Gewaltprävention im schulischen Umfeld.
 
 ###### § 13 b. Kommunikation
 
@@ -200,7 +209,7 @@ Die Abteilung Kommunikation ist insbesondere zuständig für die
 
 ###### § 14 Bauten
 
-Die Organisationseinheit Bauten nimmt die Aufgaben gemäss Immobilienverordnung vom 20. Juni 2018[^7] und der Immobilienverordnung der Universität Zürich vom 20. Juni 2018[^8] wahr. Dazu gehört insbesondere die
+Die Organisationseinheit Bauten nimmt die Aufgaben gemäss Immobilienverordnung vom 20. Juni 2018[^8] und der Immobilienverordnung der Universität Zürich vom 20. Juni 2018[^9] wahr. Dazu gehört insbesondere die
 
 - a. Vertretung der Direktion und die Koordination in allen immobilienrelevanten Aufgaben und Anliegen,
 - b. Vertretung des Mittelschul- und Berufsbildungsamtes in der kurz-, mittel- und langfristigen Raum- und Infrastrukturplanung,
@@ -270,11 +279,11 @@ Die Verwaltungseinheiten mit Amtsstruktur
 
 ###### § 19 Ausgabenkompetenz
 
-<sup>1</sup> Die Ausgabenkompetenzen der Verwaltungseinheiten sind im Anhang geregelt.
+<sup>1</sup> Die Ausgabenkompetenzen der Verwaltungseinheiten sind im Anhang 1 geregelt.[^5]
 
 <sup>2</sup> In Bereichen, die nicht der Direktionsvorsteherin oder dem Direktionsvorsteher vorbehalten sind, ist die Subdelegation der Ausgabenkompetenz zulässig.
 
-<sup>3</sup> Die Subdelegation bedarf der Genehmigung durch die Generalsekretärin oder den Generalsekretär.
+<sup>3</sup> ...[^10]
 
 ###### § 20 Formen der Ausgabenbewilligung
 
@@ -282,11 +291,12 @@ Die Verwaltungseinheiten mit Amtsstruktur
 
 <sup>2</sup> Die Verwaltungseinheiten mit Amtsstruktur können einen tieferen Betrag bestimmen, ab dem eine Verfügung erstellt werden muss.
 
-<sup>3</sup> Unabhängig vom Betrag werden durch Unterzeichnung des Rechnungsbelegs bewilligt:
+<sup>3</sup> Unabhängig vom Betrag werden durch Unterzeichnung des Rechnungsbelegs bewilligt:[^5]
 
-- a. Betriebsbeiträge an zu konsolidierende Einheiten,
-- b. Betriebsbeiträge an Konkordate gemäss Anhang 2 der Finanzcontrollingverordnung vom 5. März 2008 (FCV)[^9],
-- c. Beiträge an die Ausbildungskosten der Studierenden gemäss der Interkantonalen Fachhochschulvereinbarung ab 2005 vom 12. Juni 2003[^10] und der Interkantonalen Universitätsvereinbarung vom 27. Juni 2019[^11].
+- a. Beiträge an zu konsolidierende Einheiten,
+- b. Beiträge an Konkordate gemäss Anhang 2 der Finanzcontrollingverordnung vom 5. März 2008 (FCV)[^11],
+- c. Beiträge an die Ausbildungskosten der Studierenden gemäss der Interkantonalen Fachhochschulvereinbarung ab 2005 vom 12. Juni 2003[^12] und der Interkantonalen Universitätsvereinbarung vom 27. Juni 2019[^13],
+- d. Ausgaben in weiteren Bereichen, soweit die Genehmigung der Generalsekretärin oder des Generalsekretärs vorliegt.
 
 ###### § 21 Vergabe
 
@@ -294,7 +304,7 @@ Verträge zur Umsetzung von Ausgabenbewilligungen können durch die Verwaltungse
 
 # 4. Abschnitt: Informationspflicht und Unterschriftenregelung
 
-###### § 22
+###### § 22[^5]
 
 <sup>1</sup> Die Organisationseinheiten und Verwaltungseinheiten mit Amtsstruktur informieren die Direktionsvorsteherin oder den Direktionsvorsteher über Angelegenheiten von grundsätzlicher Bedeutung oder grosser politischer Tragweite.
 
@@ -302,9 +312,11 @@ Verträge zur Umsetzung von Ausgabenbewilligungen können durch die Verwaltungse
 
 - a. Korrespondenzen mit übergeordneten und gleichgestellten Behörden auf Ebene der Direktionsvorsteherin oder des Direktionsvorstehers,
 - b. Dokumente mit brisantem oder umstrittenem politischem Inhalt,
-- c. Beantwortung der Korrespondenz, die an die Direktionsvorsteherin oder den Direktionsvorsteher gerichtet ist.
+- c. Beantwortung der Korrespondenz, die an die Direktionsvorsteherin oder den Direktionsvorsteher gerichtet ist, soweit die Beantwortung nicht an eine Organisationseinheit oder Verwaltungseinheit mit Amtsstruktur zur direkten Erledigung delegiert ist.
 
 <sup>3</sup> Verpflichtungen in Form von Verträgen sind mit Doppelunterschrift zu unterzeichnen. Die linienvorgesetzte Person unterzeichnet links, die sachverantwortliche Person rechts.
+
+<sup>4</sup> Im Bereich Werterhaltung der Abteilung Bauten gilt die Unterschriftenregelung gemäss Anhang 2.
 
 # 5. Abschnitt: Kommunikation
 
@@ -314,14 +326,12 @@ Verträge zur Umsetzung von Ausgabenbewilligungen können durch die Verwaltungse
 
 <sup>2</sup> Zur Sicherstellung einer kohärenten Kommunikation kann die Leiterin oder der Leiter der Abteilung Kommunikation den Verwaltungseinheiten mit Amtsstruktur Weisungen erteilen.
 
-<sup>3</sup> Medienanfragen beantworten
+<sup>3</sup> Medienanfragen beantworten[^5]
 
 - a. die Direktionsvorsteherin oder der Direktionsvorsteher,
 - b. die Generalsekretärin oder der Generalsekretär,
-- c. die Leiterin oder der Leiter einer Verwaltungseinheit mit Amtsstruktur,
-- d. die Leiterin oder der Leiter der Organisationseinheit Bildungsplanung,
-- e. die Leiterin oder der Leiter der Organisationseinheit Finanzen und Informatik oder
-- f. die Leiterin oder der Leiter der Organisationseinheit Personal und Dienste.
+- c. die Leiterin oder der Leiter der Abteilung Kommunikation,
+- d. die Leiterin oder der Leiter einer Verwaltungseinheit mit Amtsstruktur,
 
 <sup>4</sup> Die Verwaltungseinheiten mit Amtsstruktur nehmen die Öffentlichkeitsarbeit und ihren gesetzlichen Informationsauftrag in ihrem Aufgabengebiet vorbehältlich abweichender Bestimmungen in dieser Verordnung selbst wahr. Sie äussern sich insbesondere gegenüber Medien zu reinen Fachfragen in ihrem Zuständigkeitsbereich. In Zweifelsfällen nehmen sie vor der Erteilung von Auskünften an Medien und Dritte Rücksprache mit der Abteilung Kommunikation.
 
@@ -353,7 +363,7 @@ Die Kommunikation mit dem Kantonsrat und den politischen Parteien erfolgt aussch
 
 <sup>2</sup> Medienkonferenzen werden durch die Abteilung Kommunikation in Zusammenarbeit mit der zuständigen Verwaltungseinheit organisiert. Die Einladung erfolgt durch die Staatskanzlei.
 
-# Anhang
+# Anhang 1[^5]
 
 # Ausgabenkompetenzen
 
@@ -364,19 +374,28 @@ Die Kommunikation mit dem Kantonsrat und den politischen Parteien erfolgt aussch
 | Ausgabenbereich | einmalig | wiederkehrend<br>jährlich | einmalig | wiederkehrend<br>jährlich |
 | **1. Erfolgsrechnung** |  |  |  |  |
 | Im Rahmen der Direktionskompetenzen<br>und der rechtskräftig genehmigten<br>Budget- und Nachtragskredite:<br>Tätigung von Ausgaben, Übernahme<br>von Verpflichtungen, Vergabe von<br>Arbeiten und Lieferungen | ≤250 000 | ≤100 000 | ≤1 Mio. | ≤200 000 |
-| Gebundene wiederkehrende Ausgaben<br>zulasten eines der im Anhang 1 FCV<sup>[^9]</sup> <br>aufgeführten Konten |  | unbegrenzt |  |  |
-| Gebundene einmalige und wiederkehrende Ausgaben, sofern sie aufgrund<br>einer der im Anhang 2 FCV<sup>[^9]</sup> aufgeführten Bestimmungen bewilligt werden | unbegrenzt | unbegrenzt |  |  |
+| Gebundene wiederkehrende Ausgaben<br>zulasten eines der im Anhang 1 FCV<sup>[^11]</sup> <br>aufgeführten Konten |  | unbegrenzt |  |  |
+| Gebundene einmalige und wiederkehrende Ausgaben, sofern sie aufgrund<br>einer der im Anhang 2 FCV<sup>[^11]</sup> aufgeführten Bestimmungen bewilligt werden | unbegrenzt | unbegrenzt |  |  |
 | **2. Investitionsrechnung** |  |  |  |  |
 | Im Rahmen der Direktionskompetenzen<br>und der rechtskräftig genehmigten<br>Budget- und Nachtragskredite:<br>Tätigung von Ausgaben, Übernahme<br>von Verpflichtungen, Vergabe von<br>Arbeiten und Lieferungen, bei einer<br>Gesamtinvestition im Einzelfall von | ≤250 000 |  | ≤1 Mio. |  |
-| Investitionsausgaben im Hochbau-<br>bereich | ≤1 Mio.<br>(nur Generalsekretärin<br>oder Generalsekretär) |  | ≤1 Mio. |  |
 
 Die Ausgabenkompetenz der Leitung der Verwaltungseinheiten erstreckt sich auch auf die zugehörigen Leistungsgruppen:
 
-<sup>7001</sup> Generalsekretariat:
+<sup>7001</sup> Generalsekretariat mit folgenden Leistungsgruppen:
 
 <sup>7050</sup> Hochbauinvestitionen Bildungsdirektion
 
-<sup>7002</sup> Volksschulamt mit folgender Leistungsgruppe: 7200 Volksschulen
+<sup>7401</sup> Universität (Beiträge)
+
+<sup>7402</sup> Sonstige universitäre Leistungen
+
+<sup>7406</sup> Fachhochschulen (Beiträge)
+
+<sup>7407</sup> Ausserkantonale Fachhochschulen und Höhere Fachschulen
+
+<sup>7002</sup> Volksschulamt mit folgender Leistungsgruppe:
+
+<sup>7200</sup> Volksschulen
 
 <sup>7003</sup> Mittelschul- und Berufsbildungsamt mit folgenden Leistungsgruppen:
 
@@ -384,34 +403,42 @@ Die Ausgabenkompetenz der Leitung der Verwaltungseinheiten erstreckt sich auch a
 
 <sup>7306</sup> Berufsbildung
 
-<sup>7004</sup> Hochschulamt mit folgenden Leistungsgruppen:
-
-<sup>7401</sup> Universität (Beiträge und Liegenschaften)
-
-<sup>7402</sup> Sonstige universitäre Leistungen
-
-<sup>7406</sup> Zürcher Fachhochschule (Beiträge und Liegenschaften)
-
-<sup>7407</sup> Ausserkantonale Fachhochschulen und Höhere Fachschulen
+<sup>7004</sup> Hochschulamt
 
 <sup>7005</sup> Amt für Jugend und Berufsberatung mit folgenden Leistungsgruppen:
 
 <sup>7501</sup> Kinder- und Jugendhilfe
 
-<sup>7502</sup> Berufsberatung und Ausbildungsbeiträge
+<sup>7502</sup> Berufs-, Studien- und Laufbahnberatung
 
 <sup>7100</sup> Lehrmittelverlag
 
-Die selbstständigen Anstalten (Leistungsgruppen Nrn. 9600, 9710, 9720 und 9740) sind von dieser Regelung ausgenommen.
+Die selbstständigen Anstalten (Leistungsgruppen 9600, 9690, 9710, 9720 und 9740) sind von dieser Regelung ausgenommen.
+
+# Anhang 2[^14]
+
+# Unterschriftenregelung (§ 22 Abs. 3) Bauten
+
+| **Werterhaltung – Unterhalt und Einzelposten von Kleinprojekten (bis Fr. 50 000)** |  |  |
+|---|---|---|
+| bis Fr. 10 000 | mündlicher Vertrag | Projektleitung |
+| bis Fr. 25 000 | schriftlicher Vertrag | Einzelunterschrift: Projektleitung |
+| bis Fr. 50 000 | schriftlicher Vertrag | Doppelunterschrift: Projektleitung und Teamleitung bzw. zweite<br>Projektleitung |
+| **Werterhaltung – Kleinprojekte (Fr. 50 000 bis Fr. 300 000)** |  |  |
+| bis Fr. 100 000 | schriftlicher Vertrag | Doppelunterschrift: Projektleitung und Leitung der Organisationseinheit<br>Bauten |
+| bis Fr. 300 000 | schriftlicher Vertrag | Doppelunterschrift: Projektleitung und Generalsekretärin oder<br>Generalsekretär |
 
 [^1]: OS 78, 2; Begründung siehe ABl 2022-11-18.
 [^2]: Inkrafttreten: 1. Februar 2023.
 [^3]: LS 172.11.
 [^4]: LS 170.4.
-[^5]: LS 611.
-[^6]: LS 177.111.
-[^7]: LS 721.2.
-[^8]: LS 415.117.
-[^9]: LS 611.2.
-[^10]: LS 414.12.
-[^11]: LS 415.17.
+[^5]: Fassung gemäss Vfg. vom 11. August 2025 (OS 80, 243; ABl 2025-08-29). In Kraft seit 1. November 2025.
+[^6]: LS 611.
+[^7]: LS 177.111.
+[^8]: LS 721.2.
+[^9]: LS 415.117.
+[^10]: Aufgehoben durch Vfg. vom 11. August 2025 (OS 80, 243; ABl 2025-08-29). In Kraft seit 1. November 2025.
+[^11]: LS 611.2.
+[^12]: LS 414.12.
+[^13]: LS 415.17.
+[^14]: Eingefügt durch Vfg. vom 11. August 2025 (OS 80, 243; ABl 2025-08-29). In Kraft seit 1. November 2025.
