@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2025-08-11"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/6641/show_as_json"
+version: "2025-11-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/6677/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 11. August 2025)
+Vom 29. Juni 2006 (Stand 1. November 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -98,9 +98,27 @@ erlässt folgendes Gesetz:
 
 <sup>2</sup> Die Grossratspräsidentin oder der Grossratspräsident erhält überdies eine einmalige Repräsentationsentschädigung.
 
-<sup>3</sup> Die Mitglieder des Grossen Rates erhalten zusätzlich einen jährlichen Grundbetrag. Mit dem jährlichen Grundbetrag werden die Aufwendungen für Aktenstudium, Partei- und Öffentlichkeitsarbeit, Verpflegung, Erwerbsausfall, Betreuungsaufgaben, sonstige Inkonvenienzen, Vorsorgeaufwand, Versicherung und dergleichen abgegolten. \*
+<sup>3</sup> Die Mitglieder des Grossen Rates erhalten zusätzlich einen jährlichen Grundbetrag. Mit dem jährlichen Grundbetrag werden die Aufwendungen für Aktenstudium, Partei- und Öffentlichkeitsarbeit, Verpflegung, Erwerbsausfall, Betreuungsaufgaben, sonstige Inkonvenienzen, Versicherung und dergleichen abgegolten. \*
 
 <sup>4</sup> Der Grosse Rat kann den Mitgliedern der Oberaufsichtskommissionen und der besonderen Kommission eine zusätzliche pauschale Aufwandentschädigung ausrichten. \*
+
+###### § 9a \* Berufliche Vorsorge
+
+<sup>1</sup> Der Kanton versichert die Mitglieder des Grossen Rates bis zum vollendeten 70. Altersjahr gegen die wirtschaftlichen Folgen von Alter, Tod und Invalidität bei einer Vorsorgeeinrichtung. Die Versicherung ist freiwillig für Mitglieder des Grossen Rates, die einen selbstständigen Haupterwerb ausüben.
+
+<sup>2</sup> Der Kanton finanziert drei Fünftel der Spar- und Risikobeiträge und fünf Siebtel allfälliger Sanierungsbeiträge.
+
+<sup>3</sup> Ein Ausscheiden aus dem Grossen Rat vor der Vollendung des 70. Altersjahres hat keine besonderen Leistungen zur Folge.
+
+<sup>4</sup> Die Leistungen gemäss Abs. 2 beziehen sich auf die jährlichen Sitzungsgelder, sofern diese Sitzungsgelder mehr als die Hälfte der maximalen jährlichen AHV-Altersrente gemäss Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung betragen. Die Leistungen beziehen sich auch auf den Koordinationsabzug, der den pauschal bestimmten Zeitaufwand für das parlamentarische Mandat berücksichtigt.
+
+<sup>5</sup> Das Ratsbüro des Grossen Rates bestimmt die entsprechende Vorsorgeeinrichtung.
+
+###### § 9b \* Ausnahmen von der beruflichen Vorsorge
+
+<sup>1</sup> Mitglieder des Grossen Rates, die der Versicherung nicht angehören, erhalten am Ende jedes Amtsjahres anstelle der Leistungen gemäss § 9a einen Vorsorgebeitrag in der Höhe des Arbeitgeberbeitrags gemäss § 9a Abs. 2 auf den jährlichen Sitzungsgelderbetrag gemäss § 9a Abs. 4.
+
+<sup>2</sup> Mitglieder des Grossen Rates, deren jährliche Sitzungsgelder die Hälfte der maximalen jährlichen AHV-Altersrente nicht übersteigen, die aber aufgrund einer anderen versicherten Tätigkeit der vom Ratsbüro bestimmten Vorsorgeeinrichtung angehören, werden gemäss § 9a versichert.
 
 ###### § 10 \* Anpassung der Entschädigungen
 
@@ -179,7 +197,8 @@ erlässt folgendes Gesetz:
 - i) \* es entscheidet über die Einreihung der Stellen sowie ad personam-Einreihungen der dem Grossen Rat unterstellten oder zugeordneten Dienste,
 - j) \* es entscheidet über die Teilnahme der Gerichte an den Grossratssitzungen gemäss § 27a,
 - k) \* es vertritt den Grossen Rat in allen ihn betreffenden rechtlichen Verfahren,
-- l) \* es ergreift Massnahmen zum Schutz der persönlichen Integrität der Ratsmitglieder und legt in einem Reglement die Einzelheiten wie Anwendungsbereich, Massnahmen und Verfahren fest.
+- l) \* es ergreift Massnahmen zum Schutz der persönlichen Integrität der Ratsmitglieder und legt in einem Reglement die Einzelheiten wie Anwendungsbereich, Massnahmen und Verfahren fest,
+- m) \* es ist für die Ausgestaltung und Wahl der Vorsorgeeinrichtung der beruflichen Vorsorge zuständig.
 
 ###### § 19 Parlamentsdienst
 
@@ -895,6 +914,11 @@ KB 05.07.2006
 | 08.02.2023 | 01.08.2023 | § 82 Abs. 2<sup>bis</sup> | eingefügt | KB 11.02.2023 |
 | 16.10.2024 | 16.12.2024 | § 18 Abs. 2, lit. k) | geändert | KB 19.10.2024 |
 | 16.10.2024 | 16.12.2024 | § 18 Abs. 2, lit. l) | eingefügt | KB 19.10.2024 |
+| 26.03.2025 | 01.11.2025 | § 9 Abs. 3 | geändert | KB 29.03.2025 |
+| 26.03.2025 | 01.11.2025 | § 9a | eingefügt | KB 29.03.2025 |
+| 26.03.2025 | 01.11.2025 | § 9b | eingefügt | KB 29.03.2025 |
+| 26.03.2025 | 01.11.2025 | § 18 Abs. 2, lit. l) | geändert | KB 29.03.2025 |
+| 26.03.2025 | 01.11.2025 | § 18 Abs. 2, lit. m) | eingefügt | KB 29.03.2025 |
 | 11.06.2025 | 11.08.2025 | § 17 Abs. 1 | geändert | KB 14.06.2025 |
 | 11.06.2025 | 11.08.2025 | § 17 Abs. 2 | geändert | KB 14.06.2025 |
 | 11.06.2025 | 11.08.2025 | § 17 Abs. 3 | aufgehoben | KB 14.06.2025 |
@@ -909,7 +933,10 @@ KB 05.07.2006
 | § 2 Abs. 2 | 17.10.2012 | 01.02.2013 | aufgehoben | - |
 | § 9 | 05.12.2007 | 01.02.2009 | Titel geändert | - |
 | § 9 Abs. 3 | 05.12.2007 | 01.02.2009 | eingefügt | - |
+| § 9 Abs. 3 | 26.03.2025 | 01.11.2025 | geändert | KB 29.03.2025 |
 | § 9 Abs. 4 | 05.12.2007 | 01.02.2009 | eingefügt | - |
+| § 9a | 26.03.2025 | 01.11.2025 | eingefügt | KB 29.03.2025 |
+| § 9b | 26.03.2025 | 01.11.2025 | eingefügt | KB 29.03.2025 |
 | § 10 | 05.12.2007 | 01.02.2009 | eingefügt | - |
 | § 11 | 05.12.2007 | 01.02.2009 | aufgehoben | - |
 | § 14 Abs. 1 | 11.05.2011 | 01.02.2013 | geändert | - |
@@ -929,6 +956,8 @@ KB 05.07.2006
 | § 18 Abs. 2, lit. k) | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
 | § 18 Abs. 2, lit. k) | 16.10.2024 | 16.12.2024 | geändert | KB 19.10.2024 |
 | § 18 Abs. 2, lit. l) | 16.10.2024 | 16.12.2024 | eingefügt | KB 19.10.2024 |
+| § 18 Abs. 2, lit. l) | 26.03.2025 | 01.11.2025 | geändert | KB 29.03.2025 |
+| § 18 Abs. 2, lit. m) | 26.03.2025 | 01.11.2025 | eingefügt | KB 29.03.2025 |
 | § 20 Abs. 1<sup>bis</sup> | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
 | § 21 Abs. 2 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 21 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
