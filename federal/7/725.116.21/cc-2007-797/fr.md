@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Ordonnance du 7 novembre 2007 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière (OUMin)"
 short: "OUMin"
 lang: "fr"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2007-797-20250801-fr-xml-2.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-797-20251101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant l’utilisation de l’impôt sur les huiles minérales
 
 (OUMin)[^1]
 
-du 7 novembre 2007 (État le 1<sup>er</sup> août 2025)
+du 7 novembre 2007 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -242,7 +242,9 @@ Les demandes de contributions destinées aux infrastructures de transport dans l
 
 ###### Art. 21 Frais imputables
 
-<sup>1</sup> Pour le calcul des contributions fédérales, sont imputables
+<sup>1</sup>
+
+Pour le calcul des contributions fédérales, sont imputables:
 
 - a. les frais dus à la planification, à la direction des travaux et à la surveillance;
 - b. les frais d’acquisition de terrain et ceux de remembrement à imputer sur le projet;
@@ -310,21 +312,21 @@ La participation de la Confédération à un projet d’agglomération est limit
 
 ###### Art. 24 Accord sur les prestations
 
-<sup>1</sup> S’appuyant sur les projets d’agglomération et l’arrêté financier de l’Assemblée fédérale, le DETEC conclut un accord sur les prestations avec l’organisme responsable après avoir consulté l’Administration fédérale des finances.
+<sup>1</sup> S’appuyant sur les projets d’agglomération et l’arrêté financier de l’Assemblée fédérale, le DETEC conclut un accord sur les prestations avec l’organisme responsable.[^30]
 
 <sup>2</sup> Les points suivants doivent notamment être réglés dans l’accord sur les prestations: mesures et ensembles de mesures à prendre, calendrier, contribution fédérale, exigences liées aux rapports, compétences et responsabilités, modalités d’adaptation, réglementation en cas de violation de l’accord et durée de validité.
 
-<sup>3</sup> …[^30]
+<sup>3</sup> …[^31]
 
-<sup>4</sup> Sur la base de l’accord sur les prestations, l’office fédéral compétent convient avec l’organisme responsable, dans la convention de financement, des modalités de paiement pour les mesures de construction prêtes à être réalisées. Il peut convenir avec l’organisme responsable que celui-ci réalise les mesures et que la contribution fédérale soit versée ultérieurement (préfinancement par l’organisme responsable). Les mesures bénéficiant d’une contribution fédérale forfaitaire et les mesures modestes ne doivent pas nécessairement être prêtes à être réalisées au moment de la conclusion de la convention de financement.[^31]
+<sup>4</sup> Sur la base de l’accord sur les prestations, l’office fédéral compétent convient avec l’organisme responsable, dans la convention de financement, des modalités de paiement pour les mesures de construction prêtes à être réalisées. Il peut convenir avec l’organisme responsable que celui-ci réalise les mesures et que la contribution fédérale soit versée ultérieurement (préfinancement par l’organisme responsable). Les mesures bénéficiant d’une contribution fédérale forfaitaire et les mesures modestes ne doivent pas nécessairement être prêtes à être réalisées au moment de la conclusion de la convention de financement.[^32]
 
-<sup>4bis</sup> Le dernier versement des contributions fédérales destinées aux paquets de mesures modestes doit être demandé au plus tard jusqu’au 30 novembre de la neuvième année suivant l’adoption de l’arrêté fédéral correspondant au programme en faveur du trafic d’agglomération.[^32]
+<sup>4bis</sup> Le dernier versement des contributions fédérales destinées aux paquets de mesures modestes doit être demandé au plus tard jusqu’au 30 novembre de la neuvième année suivant l’adoption de l’arrêté fédéral correspondant au programme en faveur du trafic d’agglomération.[^33]
 
-<sup>5</sup> Si la contribution est versée à une entreprise au sens de loi du 20 décembre 1957 sur les chemins de fer[^33], il est possible d’octroyer des prêts sans intérêts et remboursables sous certaines conditions.
+<sup>5</sup> Si la contribution est versée à une entreprise au sens de loi du 20 décembre 1957 sur les chemins de fer[^34], il est possible d’octroyer des prêts sans intérêts et remboursables sous certaines conditions.
 
-<sup>6</sup> …[^34]
+<sup>6</sup> …[^35]
 
-###### Art. 24a[^35] Prolongation de l’accord sur les prestations pour les mesures des projets d’agglomération de la première ou de la deuxième génération
+###### Art. 24a[^36] Prolongation de l’accord sur les prestations pour les mesures des projets d’agglomération de la première ou de la deuxième génération
 
 <sup>1</sup>
 
@@ -335,16 +337,16 @@ La participation de la Confédération à un projet d’agglomération est limit
 
 <sup>2</sup> Une mesure revêt une importance centrale si elle améliore considérablement le système de transport de l’ensemble ou d’une partie importante de la ville ou de l’agglomération ayant droit aux contributions.
 
-###### Art. 24b[^36] Préfinancement par l’organisme responsable
+###### Art. 24b[^37] Préfinancement par l’organisme responsable
 
 <sup>1</sup>
 
 Le préfinancement par l’organisme responsable peut être convenu:
 
-- a.[^37] si le projet d'agglomération contenu dans l’arrêté fédéral correspondant relatif au programme en faveur du trafic d'agglomération comprend la mesure;
+- a.[^38] si le projet d'agglomération contenu dans l’arrêté fédéral correspondant relatif au programme en faveur du trafic d'agglomération comprend la mesure;
 - b. si le préfinancement concerne la contribution fédérale d’une seule mesure ou d’un paquet de mesures;
 - c. si la mesure ou le paquet de mesures respecte la conception de base du projet d’agglomération et notamment l’ordre des priorités fixé dans le projet d’agglomération;
-- d.[^38] si la convention de financement prévoit que le terme du versement de la contribution fédérale dépend des conditions financières générales du fonds pour les routes nationales et le trafic d’agglomération, et
+- d.[^39] si la convention de financement prévoit que le terme du versement de la contribution fédérale dépend des conditions financières générales du fonds pour les routes nationales et le trafic d’agglomération, et
 - e. si la convention de financement prévoit que les intérêts qui en résultent pour l’organisme responsable ne sont pas pris en charge par la Confédération.
 
 <sup>2</sup> L’office fédéral compétent fixe le terme du versement de la contribution fédérale. Le terme est fixé dans la convention de financement.
@@ -379,7 +381,8 @@ Les ressources disponibles pour des contributions générales dans le secteur ro
   - 1. 30 % d’après la longueur des routes principales,
   - 2. 30 % d’après la longueur des routes cantonales et des autres routes ouvertes aux véhicules à moteur,
 - b. 40 % d’après les charges routières.
-- [tab] <sup>2</sup> Le calcul de la part de chaque canton visée à l’al. 1, let. b, se fait selon le modèle de l’annexe 5.
+
+<sup>2</sup> Le calcul de la part de chaque canton visée à l’al. 1, let. b, se fait selon le modèle de l’annexe 5.
 
 ###### Art. 29 Longueur des routes
 
@@ -390,7 +393,7 @@ Sont déterminantes pour la longueur des routes les données les plus récentes 
 
 ###### Art. 30 Charges routières
 
-<sup>1</sup> Sont considérées comme des charges routières les dépenses consenties par les cantons pour les routes principales et cantonales ainsi que pour les autres routes ouvertes aux véhicules à moteur, de même que les dépenses des cantons figurant à l’annexe 1 ORN[^39] pour l’achèvement du réseau des routes nationales tel qu’il a été décidé. Les chiffres déterminants sont ceux des trois dernières années pour lesquelles il existe des données statistiques.
+<sup>1</sup> Sont considérées comme des charges routières les dépenses consenties par les cantons pour les routes principales et cantonales ainsi que pour les autres routes ouvertes aux véhicules à moteur, de même que les dépenses des cantons figurant à l’annexe 1 ORN[^40] pour l’achèvement du réseau des routes nationales tel qu’il a été décidé. Les chiffres déterminants sont ceux des trois dernières années pour lesquelles il existe des données statistiques.
 
 <sup>2</sup> Les dépenses comprennent, selon le compte routier, les frais de personnel, d’administration, de construction et d’aménagement, d’exploitation et d’entretien, de signalisation routière et de réglementation de la circulation.
 
@@ -424,17 +427,17 @@ Les contributions allouées aux cantons dépourvus de routes nationales sont ré
 
 <sup>2</sup> Il édicte des directives notamment sur les spécificités du trafic des paiements, de la comptabilité ainsi que des tableaux financiers dans le cadre des dispositions se rapportant aux services de caisse, de paiement et de comptabilité au sein de l’administration fédérale.
 
-<sup>3</sup> Il gère le fonds pour les routes nationales et le trafic d’agglomération et détermine, en accord avec l’Administration fédérale des finances, l’index, la procédure et la preuve du renchérissement.[^40]
+<sup>3</sup> Il gère le fonds pour les routes nationales et le trafic d’agglomération et détermine, en accord avec l’Administration fédérale des finances, l’index, la procédure et la preuve du renchérissement.[^41]
 
-<sup>4</sup> Il édicte les directives nécessaires à l’exécution de la surveillance financière en collaboration avec le DFF ainsi que le Contrôle fédéral des finances et veille à la coordination des activités de contrôle.[^41]
+<sup>4</sup> Il édicte les directives nécessaires à l’exécution de la surveillance financière en collaboration avec le DFF ainsi que le Contrôle fédéral des finances et veille à la coordination des activités de contrôle.[^42]
 
-<sup>5</sup> L’ARE examine les projets d’agglomération, prépare les accords sur les prestations et vérifie périodiquement qu’ils sont bien respectés.[^42]
+<sup>5</sup> L’ARE examine les projets d’agglomération, prépare les accords sur les prestations et vérifie périodiquement qu’ils sont bien respectés.[^43]
 
 ###### Art. 33 Dispositions transitoires
 
 <sup>1</sup>
 
-En ce qui concerne l’indemnisation relative aux terrains et ouvrages d’art qui n’ont pas changé de propriétaire au sens de l’art 56, al. 3 et 4, ORN[^43], la réglementation suivante est applicable:
+En ce qui concerne l’indemnisation relative aux terrains et ouvrages d’art qui n’ont pas changé de propriétaire au sens de l’art 56, al. 3 et 4, ORN[^44], la réglementation suivante est applicable:
 
 - a. pour ce qui est des terrains, la Confédération doit être indemnisée à hauteur de sa part versée lors de l’acquisition de la parcelle;
 - b. s’agissant des ouvrages d’art, l’indemnisation se fait proportionnellement à la part en pour-cent versée à l’époque sur les frais de construction dudit ouvrage, sa valeur actuelle faisant foi;
@@ -452,7 +455,7 @@ En ce qui concerne l’indemnisation relative aux terrains et ouvrages d’art q
 
 <sup>7</sup> La participation de la Confédération aux plans sociaux des cantons s’élève à 50 % des frais des cantons, toutefois au maximum à 50 % du salaire annuel de base par personne concernée. La participation maximale s’élève au maximum à 50 % du double du salaire annuel de base lors d’une retraite anticipée. Il n’y a aucune participation aux coûts engendrés avant le 1<sup>er</sup> juillet 2007 et après le 1<sup>er</sup> janvier 2011.
 
-###### Art. 33a[^44] Disposition transitoire relative à la modification du 22 novembre 2017
+###### Art. 33a[^45] Disposition transitoire relative à la modification du 22 novembre 2017
 
 L’Office fédéral des transports reste chargé du suivi des projets de transport ferroviaire et des projets de transports publics pour lesquels la Confédération a décidé de la libération des crédits avant le 1<sup>er</sup> janvier 2016.
 
@@ -460,15 +463,15 @@ L’Office fédéral des transports reste chargé du suivi des projets de transp
 
 Les ordonnances ci-après sont abrogées:
 
-- 1. ordonnance du 9 novembre 1965 concernant la surveillance de la construction et de l’entretien des routes nationales[^45];
-- 2. ordonnance du 8 avril 1987 sur les routes principales[^46];
-- 3. ordonnance du 25 avril 1990 concernant les contributions aux frais des mesures nécessitées par le trafic routier et prises en vertu de l’ordonnance sur la protection de l’air[^47];
-- 4. ordonnance du 9 décembre 1985 concernant la répartition des parts du produit de l’impôt sur les huiles minérales destinées au financement de mesures autres que techniques[^48];
-- 5. ordonnance du 6 novembre 1991 sur la séparation des courants de trafic[^49].
+- 1. ordonnance du 9 novembre 1965 concernant la surveillance de la construction et de l’entretien des routes nationales[^46];
+- 2. ordonnance du 8 avril 1987 sur les routes principales[^47];
+- 3. ordonnance du 25 avril 1990 concernant les contributions aux frais des mesures nécessitées par le trafic routier et prises en vertu de l’ordonnance sur la protection de l’air[^48];
+- 4. ordonnance du 9 décembre 1985 concernant la répartition des parts du produit de l’impôt sur les huiles minérales destinées au financement de mesures autres que techniques[^49];
+- 5. ordonnance du 6 novembre 1991 sur la séparation des courants de trafic[^50].
 
 ###### Art. 35 Modification du droit en vigueur
 
-…[^50]
+…[^51]
 
 ###### Art. 36 Entrée en vigueur
 
@@ -908,24 +911,25 @@ Annexe 6
 [^27]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
 [^28]: Introduit par le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
-[^30]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6801).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
-[^32]: Introduit par le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
-[^33]: RS 742.101
-[^34]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6801).
-[^35]: Introduit par le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
-[^36]: Anciennement art. 24a. Introduit par le ch. I de l’O du 12 janv. 2011, en vigueur depuis le 1er mars 2011 (RO 2011 491).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
+[^30]: Nouvelle teneur selon le ch. I 4 de l’O du 27 août 2025 relative à la suppression de l’exigence d’approbation ou de consultation du DFF ou de l’AFF concernant douze subventions, en vigueur depuis le 1er nov. 2025 (RO 2025 550).
+[^31]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6801).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^33]: Introduit par le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^34]: RS 742.101
+[^35]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6801).
+[^36]: Introduit par le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^37]: Anciennement art. 24a. Introduit par le ch. I de l’O du 12 janv. 2011, en vigueur depuis le 1er mars 2011 (RO 2011 491).
 [^38]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^39]: RS 725.111
-[^40]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
-[^42]: Introduit par le ch. I de l’O du 22 nov. 2017 (RO 2017 6801). Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
-[^43]: RS 725.111
-[^44]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
-[^45]: [RO 1965 1021]
-[^46]: [RO 1987 725 1278, 1996 2243 3393 annexe ch. 6 let. a, 1999 2204 ch. II 2387 ch. I3].
-[^47]: [RO 1990 695, 1996 3393 annexe ch. 6 let. b, 1997 1586, 2004 4623 ch. II].
-[^48]: [RO 1985 1967, 1995 1327, 1996 3393 annexe ch. 6 let. c].
-[^49]: [RO 1991 2404, 1996 3393 annexe ch. 6 let. d, 1997 1599, 2004 4625].
-[^50]: La mod. peut être consultée au RO 2007 5987.
+[^39]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
+[^40]: RS 725.111
+[^41]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^43]: Introduit par le ch. I de l’O du 22 nov. 2017 (RO 2017 6801). Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^44]: RS 725.111
+[^45]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
+[^46]: [RO 1965 1021]
+[^47]: [RO 1987 725 1278, 1996 2243 3393 annexe ch. 6 let. a, 1999 2204 ch. II 2387 ch. I3].
+[^48]: [RO 1990 695, 1996 3393 annexe ch. 6 let. b, 1997 1586, 2004 4623 ch. II].
+[^49]: [RO 1985 1967, 1995 1327, 1996 3393 annexe ch. 6 let. c].
+[^50]: [RO 1991 2404, 1996 3393 annexe ch. 6 let. d, 1997 1599, 2004 4625].
+[^51]: La mod. peut être consultée au RO 2007 5987.
