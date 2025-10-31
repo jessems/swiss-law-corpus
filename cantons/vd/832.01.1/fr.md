@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "832.01.1"
 title: "RÈGLEMENT concernant la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2019-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c1e2680a-0096-4a2d-9255-ba7806f8e3b9/html"
+version: "2025-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/832.01.1?id=46700a0c-559b-4844-b64a-1496d6a0ba61"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19046"
 format: "portal-html"
 ---
@@ -359,9 +359,9 @@ arrête
 
 ###### Art. 25 Naissance du droit au subside et décision d'octroi (art. 15 et 21 loi)[^41]
 
-<sup>1</sup> Le droit au subside prend naissance le premier jour du mois suivant celui où la demande de subside est déposée, sous réserve de l'alinéa 1bis. Lorsque le requérant établit avoir été empêché sans sa faute de déposer plus tôt sa demande, ou lorsqu'il dépose sa demande à la suite d'une information périodique au sens de l'article 10 de la loi, il peut être accordé exceptionnellement un subside avec effet rétroactif, mais au plus tôt dès le début de la période de subside en cours.
+<sup>1</sup> Le droit au subside prend naissance le premier jour du deuxième mois suivant celui où la demande de subside est déposée, sous réserve de l'alinéa 1bis. Lorsque le requérant établit avoir été empêché sans sa faute de déposer plus tôt sa demande, ou lorsqu'il dépose sa demande à la suite d'une information périodique au sens de l'article 10 de la loi, il peut être accordé exceptionnellement un subside avec effet rétroactif, mais au plus tôt dès le début de la période de subside en cours.
 
-<sup>1bis</sup> Lorsqu'une personne devient bénéficiaire de l'une des catégories particulières de subside au sens de l'article 18, alinéas 1, lettre b et 2 de la loi[^12] , le droit au subside prend naissance le premier jour du mois au cours duquel la modification de la condition de l'assuré donnant droit au subside est survenue.
+<sup>1bis</sup> Lorsqu'une personne devient bénéficiaire de l'une des catégories particulières de subside au sens de l'article 18, alinéa 1 et 2 de la loi, le droit au subside prend naissance le premier jour du mois au cours duquel la modification de la condition de l'assuré donnant droit au subside est survenue.
 
 <sup>2</sup> …
 
@@ -391,11 +391,13 @@ arrête
 
 ###### Art. 28 Montant de la prime subsidiable (art. 16 loi)[^45]
 
-<sup>1</sup> A réception du prononcé d'octroi d'un subside, l'assureur communique sans retard à l'OVAM le montant de la prime subsidiable, ainsi que toute modification ultérieure de celle-ci. En outre, il communique également toute modification d'éléments figurant sur la décision de l'OVAM.
+<sup>1</sup> A réception de la décision d'octroi de subside, l'assureur transmet sans retard à l'OVAM le montant de la prime approuvée par l'Office fédéral de la santé publique (OFSP) et celui du versement de compensation résultant d'une réduction volontaire de ses réserves. L'assureur communique aussi toute modification ultérieure de ces montants et d'éléments figurant sur la décision de l'OVAM.
 
 <sup>2</sup> S'il appert qu'un subside a été accordé à tort par l'OVAM, sans faute de l'assuré, la rectification est faite, en principe, pour les seules primes futures. Cette rectification intervient dès le mois qui suit la connaissance de ce fait.
 
-<sup>3</sup> Les taxes fédérales redistribuées à la population par l'intermédiaire des assureurs ne sont pas déduites de la prime subsidiable communiquée à l'OVAM.
+<sup>3</sup> Les taxes fédérales redistribuées à la population par l'intermédiaire des assureurs ne sont pas déduites de la prime communiquée à l'OVAM par l'assureur.
+
+<sup>4</sup> La prime subsidiable correspond à la prime facturée par l'assureur, soit après les déductions et les versements de compensation opérés par l'assureur.
 
 ###### Art. 29 Facturation de la part de prime restant à la charge de l'assuré (art. 17, al. 4 loi)[^46]
 
@@ -486,6 +488,10 @@ arrête
 
 <sup>3</sup> Les créances dues qui concernent une période d'assurance antérieure à l'entrée du bénéficiaire dans le régime du revenu d'insertion font partie du décompte au sens de l'alinéa 1.
 
+###### Art. 33b Disposition transitoire de la modification du 1 octobre 2025[^60]
+
+<sup>1</sup> Pour les demandes de subside déposées jusqu'au 31 octobre 2025, le droit au subside prend naissance le premier jour du mois suivant celui où la demande de subside est déposée, sous réserve de l'article 25, alinéa 1bis. Pour les demandes de subside déposées dès le 1<sup>er</sup> novembre 2025, le nouveau droit s'applique.
+
 # Titre III Dispositions finales
 
 ###### Art. 34 Abrogation
@@ -494,7 +500,7 @@ arrête
 
 ###### Art. 35 Entrée en vigueur
 
-<sup>1</sup> Le Département de la prévoyance sociale et des assurances[^60] est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 1997.
+<sup>1</sup> Le Département de la prévoyance sociale et des assurances[^61] est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 1997.
 
 [^1]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1 a,c; entrée en vigueur au 01.01.2012)
 [^2]: Historique: Modif. 6 du 01.05.2013 (Modification ; entrée en vigueur au 01.01.2012)
@@ -536,11 +542,11 @@ arrête
 [^38]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 23a; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Art. 23a; entrée en vigueur au 01.01.2012)
 [^39]: Historique: Modif. 2 du 20.09.2006 (Abrogation Art. 24; entrée en vigueur au 01.01.2007)
 [^40]: Historique: Modif. 10 du 09.05.2018 (Introduction Art. 24a; entrée en vigueur au 01.01.2018)
-[^41]: Historique: Modif. 6 du 01.05.2013 (Modification Al. t,1; entrée en vigueur au 01.01.2012; Introduction Al. 3-4; entrée en vigueur au 01.01.2012) / Modif. 9 du 28.09.2016 (Modification Al. 1; entrée en vigueur au 01.12.2016; Introduction Al. 1bis; entrée en vigueur au 01.12.2016; Abrogation Al. 2; entrée en vigueur au 01.12.2016) / Modif. 10 du 09.05.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018) / Modif. 12 du 01.10.2025 (Modification Al. 1,1bis; entrée en vigueur au 01.11.2025; Introduction Art. 28, Al. 4; entrée en vigueur au 01.11.2025; Introduction Art. 33b; entrée en vigueur au 01.11.2025) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Modification tArt; entrée en vigueur au 01.01.2027; Modification Al. 1,4; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
+[^41]: Historique: Modif. 6 du 01.05.2013 (Modification Al. t,1; entrée en vigueur au 01.01.2012; Introduction Al. 3-4; entrée en vigueur au 01.01.2012) / Modif. 9 du 28.09.2016 (Modification Al. 1; entrée en vigueur au 01.12.2016; Introduction Al. 1bis; entrée en vigueur au 01.12.2016; Abrogation Al. 2; entrée en vigueur au 01.12.2016) / Modif. 10 du 09.05.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018) / Modif. 12 du 01.10.2025 (Modification Al. 1,1bis; entrée en vigueur au 01.11.2025) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Modification tArt; entrée en vigueur au 01.01.2027; Modification Al. 1,4; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
 [^42]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 25a; entrée en vigueur au 01.01.2012) / Modif. 9 du 28.09.2016 (Modification Al. 1; entrée en vigueur au 01.12.2016; Introduction Al. 1bis; entrée en vigueur au 01.12.2016) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Modification tArt; entrée en vigueur au 01.01.2027; Modification Al. 1-2; entrée en vigueur au 01.01.2027; Introduction Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
 [^43]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1-3; entrée en vigueur au 01.01.2012) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
 [^44]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012)
-[^45]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 1; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012) / Modif. 12 du 01.10.2025 (Modification Al. 1,3; entrée en vigueur au 01.11.2025; Introduction Al. 4; entrée en vigueur au 01.11.2025; Introduction Art. 33b; entrée en vigueur au 01.11.2025)
+[^45]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 1; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012) / Modif. 12 du 01.10.2025 (Modification Al. 1,3; entrée en vigueur au 01.11.2025; Introduction Al. 4; entrée en vigueur au 01.11.2025)
 [^46]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012)
 [^47]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012)
 [^48]: Historique: Modif. 6 du 01.05.2013 (Modification ; entrée en vigueur au 01.01.2012)
@@ -555,5 +561,6 @@ arrête
 [^57]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 32e; entrée en vigueur au 01.01.2012)
 [^58]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Abrogation Art. 33; entrée en vigueur au 01.01.2012)
 [^59]: Historique: Modif. 10 du 09.05.2018 (Introduction Art. 33a; entrée en vigueur au 01.01.2018)
-[^60]: Voir l'organigramme de l'Etat de Vaud
-[^61]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^60]: Historique: Modif. 12 du 01.10.2025 (Introduction tArt; entrée en vigueur au 01.11.2025; Introduction Al. 1; entrée en vigueur au 01.11.2025; Introduction Art. 33b; entrée en vigueur au 01.11.2025) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Abrogation tArt; entrée en vigueur au 01.01.2027; Abrogation Al. 1; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
+[^61]: Voir l'organigramme de l'Etat de Vaud
+[^62]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
