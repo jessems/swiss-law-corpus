@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/5897/show_as_json"
+version: "2025-11-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/6676/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rate
 
 (AB)
 
-Vom 29. Juni 2006 (Stand 1. Februar 2025)
+Vom 29. Juni 2006 (Stand 1. November 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -122,6 +122,20 @@ Für jede halbtägige Sitzung im Plenum:
 - c) übrige Ratsmitglieder
 
 <sup>5</sup> Die genannten Ansätze sind die netto ausbezahlten Beträge.
+
+###### § 11a \* Zuständigkeiten berufliche Vorsorge
+
+<sup>1</sup> Das Ratsbüro des Grossen Rates erteilt der Vorsorgeeinrichtung die Auskünfte über die versicherungspflichtigen Mitglieder des Grossen Rates, die nötig sind für die Durchführung derer Vorsorge, insbesondere für die Führung der Alterskonten und die Berechnung der Beiträge.
+
+<sup>2</sup> Das Ratsbüro legt auf Beginn einer neuen Legislatur den Zeitaufwand für das parlamentarische Mandat fest.
+
+###### § 11b \* Vorsorgebeitrag
+
+<sup>1</sup> Das Ratsbüro entscheidet über die Auszahlung eines Vorsorgebeitrags gemäss § 9b GO auf begründetes Gesuch hin.
+
+<sup>2</sup> Die Mitglieder des Grossen Rates informieren das Ratsbüro über Aufnahme oder Beendigung einer selbstständigen Erwerbstätigkeit während der Legislatur.
+
+<sup>3</sup> Der Vorsorgebeitrag wird am Ende jedes Amtsjahres ausbezahlt.
 
 ###### § 12 \* Besondere Entschädigungen
 
@@ -569,6 +583,8 @@ KB 05.07.2006
 | 08.02.2023 | 01.08.2023 | § 40 Abs. 1 | geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 40 Abs. 3 | geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 52 Abs. 1 | geändert | KB 11.02.2023 |
+| 26.03.2025 | 01.11.2025 | § 11a | eingefügt | KB 29.03.2025 |
+| 26.03.2025 | 01.11.2025 | § 11b | eingefügt | KB 29.03.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -592,6 +608,8 @@ KB 05.07.2006
 | § 9 Abs. 2 | 13.10.2010 | 17.10.2010 | geändert | - |
 | § 9 Abs. 3 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 11 | 07.12.2011 | 01.02.2012 | totalrevidiert | - |
+| § 11a | 26.03.2025 | 01.11.2025 | eingefügt | KB 29.03.2025 |
+| § 11b | 26.03.2025 | 01.11.2025 | eingefügt | KB 29.03.2025 |
 | § 12 | 17.10.2012 | 01.02.2013 | totalrevidiert | - |
 | § 13 | 07.12.2011 | 06.06.2012 | totalrevidiert | - |
 | § 13 Abs. 2 | 09.09.2015 | 13.09.2015 | geändert | - |
