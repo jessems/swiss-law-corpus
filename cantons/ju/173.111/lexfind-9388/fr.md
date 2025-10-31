@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2024-11-01"
-source: "https://www.lexfind.ch/tolv/247432/fr"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256206/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -247,9 +247,8 @@ diplômes ainsi que les attestations et certificats de travail.
 Les personnes en charge du recrutement au sein des entités visées à
 l’alinéa 1 accèdent uniquement aux données qui leur sont nécessaires dans le
 cadre des procédures qui les concernent.
-6 Les données mentionnées à l’alinéa 3 sont conservées tant qu’elles
+6 Les données mentionnées à l’alinéa 3 sont conservées tant qu’elles sont
 
-sont
 nécessaires. Dans tous les cas, elles sont effacées quatre mois après la fin
 de la procédure de recrutement.
 En dérogation à l’alinéa 6, les données relatives à un candidat peuvent,
@@ -500,7 +499,7 @@ d'engagement
 
 Art. 32 1 A l’issue de la procédure d'évaluation des candidatures pour
 l'enseignement de la scolarité obligatoire, la direction adresse une proposition
-motivée d'engagement au Service de l'enseignement. 42)
+motivée d'engagement au Service de l'enseignement.42)
 9
 
 173.111
@@ -825,9 +824,9 @@ présence
 
 Art. 57 1 Tout employé soumis au système d'enregistrement du temps de
 présence doit enregistrer quotidiennement :
- son arrivée au début de chaque demi-journée;
- son départ à la fin de chaque demi-journée;
- le début et la fin de toutes ses absences survenant en cours de journée,
+− son arrivée au début de chaque demi-journée;
+− son départ à la fin de chaque demi-journée;
+− le début et la fin de toutes ses absences survenant en cours de journée,
 avec l'indication du motif.
 2 Il enregistre personnellement ses arrivées et départs. Il lui est interdit de
 
@@ -894,7 +893,7 @@ heures variables
 
 Art. 61 1 Le solde positif des heures variables ne peut excéder deux
 semaines de travail au 30 septembre. En cas de dépassement des limites
-précitées à cette date, l'excédent est perdu pour l'intéressé. 33)
+précitées à cette date, l'excédent est perdu pour l'intéressé.33)
 
 16
 
@@ -903,7 +902,7 @@ précitées à cette date, l'excédent est perdu pour l'intéressé. 33)
 2 Le solde négatif des heures variables ne peut excéder deux semaines de
 
 travail au 30 septembre. En cas de dépassement des limites précitées à cette
-date, l'excédent est compensé sur les vacances de l'intéressé. 33)
+date, l'excédent est compensé sur les vacances de l'intéressé.33)
 3
 
 Pour des raisons particulières, le Service des ressources humaines peut
@@ -1929,9 +1928,8 @@ Non-ingérence
 Art. 128 1 Les membres du groupe de confiance s'abstiennent d'intervenir si
 une procédure impliquant la personne plaignante est en cours auprès du
 supérieur hiérarchique ou du Service des ressources humaines.
-2 Lorsque la bonne marche de l'administration ou de l'école ne risque
+2 Lorsque la bonne marche de l'administration ou de l'école ne risque pas
 
-pas
 d'être compromise, l'autorité compétente s'abstient d'intervenir par l'ouverture
 d'une procédure tant et aussi longtemps qu'une procédure de médiation est
 en cours.26)
@@ -2046,10 +2044,10 @@ scolaires sont tenus, au besoin, avec l'aide de spécialistes en matière de
 santé et de sécurité au travail, de prendre ou de faire prendre toutes les
 mesures nécessaires pour protéger la vie et la santé du personnel ainsi que
 des élèves et des étudiants.
-œuvre des
+5 Les employés de l'Etat sont tenus de collaborer à la mise en œuvre des
+
 prescriptions sur l'hygiène, la protection de la santé et la prévention des
 accidents et maladies professionnels.
-5 Les employés de l'Etat sont tenus de collaborer à la mise en
 
 36
 
@@ -2183,10 +2181,9 @@ Décompte
 
 Art. 142 1 Les frais engendrés par des cours de perfectionnement et de
 formation sont portés sur les décomptes de frais de l'employé.
-2 Pour les cours qui ont fait l'objet d'une décision du département,
+2 Pour les cours qui ont
 
-ils sont
-
+fait l'objet d'une décision du département, ils sont
 portés sur un décompte particulier au moyen d'un formulaire ad hoc.
 Comptabilisation
 du temps
@@ -2300,7 +2297,12 @@ obligatoire
 Art. 14837) 1 Les cours de formation continue pour les enseignants du niveau
 de la scolarité obligatoire sont organisés par la HEP-BEJUNE et pris en
 charge dans le cadre du budget de formation continue de cette dernière.
+2
 
+Les enseignants peuvent solliciter auprès de la HEP-BEJUNE une
+subvention individuelle ou collective pour des projets de formation continue.
+La demande, visée par le directeur du cercle scolaire, est confirmée par le
+Service de l’enseignement.
 b) Pour les
 enseignants de
 la scolarité
@@ -2310,14 +2312,6 @@ Art. 148a38) 1 Les cours de formation continue pour les enseignants du
 niveau de la scolarité postobligatoire sont organisés par le Service de la
 formation postobligatoire et pris en charge dans le cadre du budget de
 formation continue de ce dernier.
-
-2
-
-Les enseignants peuvent solliciter auprès de la HEP-BEJUNE une
-subvention individuelle ou collective pour des projets de formation continue.
-La demande, visée par le directeur du cercle scolaire, est confirmée par le
-Service de l’enseignement.
-
 2
 
 Les enseignants peuvent solliciter auprès du Service de la formation
@@ -2437,8 +2431,7 @@ l'autorité d'engagement compétente.
 b) dans
 l'enseignement
 
-Art. 155
-En cas de suppression de postes d'enseignant, en raison
+Art. 155 En cas de suppression de postes d'enseignant, en raison
 notamment de la fermeture de classes, tout poste vacant d'un ordre
 d'enseignement correspondant peut être proposé à l'enseignant concerné,
 avant sa mise au concours.
@@ -2761,18 +2754,18 @@ vigueur jusqu'au 31 juillet 2023.
 Congé payé
 supplémentaire
 pour l'année
-2025
+2026
 
 Art. 177b43) 1 Un congé payé supplémentaire, équivalent à un jour de travail
-au prorata du taux d'activité, est accordé au personnel de l'Etat le 20 juin
-2025.
+au prorata du taux d'activité, est accordé au personnel de l'Etat le 22 juin
+2026.
 2 En principe, les écoles et l'administration cantonale sont fermées au public à
 
 cette date. Les unités administratives tenues à des obligations de service
 assurent un service minimum.
-3 Le personnel en service le 20 juin 2025 récupère ce jour de congé payé,
+3 Le personnel en service le 22 juin 2026 récupère ce jour de congé payé,
 
-d'entente avec le chef de service, jusqu'au 31 décembre 2025. Le congé payé
+d'entente avec le chef de service, jusqu'au 31 décembre 2026. Le congé payé
 non pris à cette date est réputé perdu pour l'intéressé.
 Art. 177c et 177d35)
 Formations en
@@ -3010,6 +3003,7 @@ Nouvelle teneur le ch. I de l'ordonnance du 26 mars 2024, en vigueur depuis le 1
 42) Nouvelle teneur selon le ch. I de l'ordonnance du 27 août 2024, en vigueur depuis le
 1er octobre 2024
 43) Introduit par le ch. I de l'ordonnance du 1 er octobre 2024, en vigueur depuis le
-1er novembre 2024
+1er novembre 2024. Nouvelle teneur selon le ch. I de l'ordonnance du 30 septembre 2025,
+en vigueur depuis le 1er novembre 2025
 
 54
