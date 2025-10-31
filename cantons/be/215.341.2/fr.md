@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.2"
 title: "Kantonale Geoinformationsverordnung"
 lang: "fr"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/253718/fr"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256127/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la géoinformation * (OCGéo)
-du 11.11.2015 (état au 01.02.2025)
+du 11.11.2015 (état au 01.11.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 10, alinéa 2, 11, alinéa 4, 12, alinéa 1, 14, alinéa 4, 15, alinéa 3,
@@ -634,6 +634,9 @@ Entrée en vigueur
 23.02.2022
 23.02.2022
 18.12.2024
+10.09.2025
+10.09.2025
+10.09.2025
 
 01.11.2020
 01.11.2020
@@ -643,6 +646,9 @@ Entrée en vigueur
 01.04.2022
 01.04.2022
 01.02.2025
+01.11.2025
+01.11.2025
+01.11.2025
 
 Elément
 
@@ -667,6 +673,9 @@ Annexe 1
 Annexe 2
 Annexe 3
 Art. 13 al. 4
+Annexe 1
+Annexe 2
+Annexe 3
 
 première version
 Contenu modifié
@@ -696,6 +705,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 
 20-088
 20-088
@@ -705,6 +717,9 @@ modifié
 22-018
 22-018
 25-002
+25-072
+25-072
+25-072
 
 215.341.2
 
@@ -734,11 +749,14 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 Annexe 2
 Annexe 2
 Annexe 2
 Annexe 2
 Annexe 2
+Annexe 2
+Annexe 3
 Annexe 3
 Annexe 3
 Annexe 3
@@ -756,15 +774,18 @@ modifié
 23.10.2019
 02.09.2020
 23.02.2022
+10.09.2025
 21.11.2018
 16.10.2019
 23.10.2019
 02.09.2020
 23.02.2022
+10.09.2025
 21.11.2018
 23.10.2019
 02.09.2020
 23.02.2022
+10.09.2025
 
 01.02.2025
 01.11.2020
@@ -772,18 +793,24 @@ modifié
 01.01.2020
 01.11.2020
 01.04.2022
+01.11.2025
 01.01.2019
 01.01.2020
 01.01.2020
 01.11.2020
 01.04.2022
+01.11.2025
 01.01.2019
 01.01.2020
 01.11.2020
 01.04.2022
+01.11.2025
 
 modifié
 modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -804,32 +831,44 @@ Contenu modifié
 19-069
 20-088
 22-018
+25-072
 18-098
 19-081
 19-069
 20-088
 22-018
+25-072
 18-098
 19-069
 20-088
 22-018
+25-072
 
 1
 
 215.341.2-A1
 
 Annexe 1 à l’article 2, alinéa 1
+(état au 01.11.2025)
 
-(état au 01.04.2022)
+8
+14
+17
+23
+26
+27
 
-Service de téléchargement
-GRUDIS 3)
+Inventaire cantonal des zones alluviales d’importance nationale, régionale et locale
+Inventaire cantonal des hauts-marais et des marais de transition d’importance nationale, régionale et locale
+
+BRF
 
 Cadastre RDPPF
+Informations supplémentaires du
+cadastre RDPPF
 
-Niveau d’autorisation d’accès
-
-Géodonnées de référence
+Géodonnées de
+référence
 
 Service spécialisé
 cantonal 2)
@@ -839,6 +878,22 @@ compétent 1)
 
 Actes législatifs
 cantonaux
+RSB 211.1 art. 121, 121a
+
+Service de téléchargement
+GRUDIS 3)
+
+Registre foncier fédéral : désignation de l’immeuble, descriptif de l’immeuble, propriétaire,
+forme de propriété, date d’acquisition
+Registre foncier fédéral : servitudes/charges foncières, mentions, droits de gage immobilier
+Comptage de la circulation routière – réseau régional et local
+Inventaire des voies de communication historiques de la Suisse – régionales et locales
+Autres biotopes d’importance régionale
+et locale
+
+Niveau d’ autorisation d’ accès
+
+7
 
 Désignation
 
@@ -846,30 +901,17 @@ Identificateur
 
 Catalogue des géodonnées de base relevant du droit fédéral
 
-Registre foncier: désignation de l’immeuble, descrip- RSB 211.1 art. 121, 121a
-tif de l’immeuble, propriétaire, forme de propriété,
-date d’acquisition
-Registre foncier: autres données selon eGRISDM
-RSB 211.1 art. 121
-Comptage de la circulation routière – réseau régional RSB 732.11 art. 87
-et local
-Inventaire des voies de communication historiques
-RSB 732.111.1 art. 12
-de la Suisse – régionales et locales
-
-BARF
-
 A
 
 
 
-BARF
-OPC
+RSB 211.1 art. 121a
+
+BRF
 
 B
-A
 
-
+RSB 732.11 art. 87
 
 OPC
 
@@ -877,124 +919,137 @@ A
 
 
 
-23
+
 
-Autres biotopes d’importance régionale
-et locale
+RSB 732.111.1 art. 12
 
-OAN
+OPC
 
 A
 
 
-
-26
-
-Inventaire cantonal des zones alluviales d’importance nationale, régionale et locale
-
-OAN
-
-A
-
-
-
-27
-
-Inventaire cantonal des hauts-marais et des marais RSB 426.11 art. 9, 15
-de transition d’importance nationale, régionale et locale
-Inventaire cantonal des bas-marais d’importance na- RSB 426.11 art. 9, 15
-tionale, régionale et locale
-Inventaire cantonal des sites de reproduction de ba- RSB 426.11 art. 9, 15
-traciens d’importance nationale, régionale et locale
-
-OAN
-
-A
-
-
-
-OAN
-
-A
-
-
-
-OAN
-
-A
-
-
-
-Plan du registre foncier (mensuration officielle)
-Plan de base-MO-CH (mensuration officielle)
-
-Commune
-OIG
-
-A
-A
-
-
-
-
-7
-
-8
-14
-17
-
-28
-29
-
-51
-52
 
 RSB 426.11 art. 19 al. 1
 RSB 426.111 art. 7 al. 1 lit. a
 RSB 426.11 art. 9, 15
 
+OAN
+
+A
+
+
+
+OAN
+
+A
+
+
+
+RSB 426.11 art. 9, 15
+
+OAN
+
+A
+
+
+
+28
+
+Inventaire cantonal des bas-marais d’importance
+nationale, régionale et locale
+
+RSB 426.11 art. 9, 15
+
+OAN
+
+A
+
+
+
+29
+
+Inventaire cantonal des sites de reproduction de
+batraciens d’importance nationale, régionale et
+locale
+
+RSB 426.11 art. 9, 15
+
+OAN
+
+A
+
+
+
+51
+
+Plan du registre foncier (mensuration officielle)
+
 RSB 215.341 art. 24 al. 2
-RSB 215.341 art. 24 al. 1 lit. c
+
+Commune
+
+A
+
+
 
 OIG
 
 
-
 
 
 
-RSB 215.341 art. 24 al. 1 lit. b, art. 27, 29
+2
 
-OIG
+Service de téléchargement
+GRUDIS 3)
 
-62B
+Niveau d’ autorisation d’ accès
 
-Limites territoriales, limites communales (mensuration officielle)
+Cadastre RDPPF
+Informations supplémentaires du
+cadastre RDPPF
 
-RSB 215.341 art. 24 al. 1, art. 28, 29
+Géodonnées de
+référence
 
-Commune
+Service spécialisé
+cantonal 2)
 
-63
-64
-66
+Service
+compétent 1)
 
-Divisions administratives (mensuration officielle)
-RSB 215.341 art. 24 al. 2
-Conduites (mensuration officielle)
-RSB 215.341 art. 24 al. 2
-Inventaire de l’approvisionnement en eau potable en RSB 752.32 art. 3 lit. e, art. 26
-temps de crise (atlas de l’approvisionnement en eau) RSB 752.321.1 art. 2
-Réseaux des voies cyclables (plan sectoriel pour le RSB 732.11 art. 45
-trafic cycliste)
+Actes législatifs
+cantonaux
 
-Commune
-Commune
+Désignation
+
+Identificateur
+
+215.341.2-A1
+
+RSB 752.32 art. 3 al. 1 lit. e, art. 26
+RSB 752.321.1 art. 2
+
 OED
+
+B
+
+RSB 732.11 art. 45
+
+OPC
+
+A
+
+
 
 68
 69
 
+Inventaire de l’approvisionnement en eau potable
+en temps de crise (atlas de l’approvisionnement
+en eau)
+Réseaux des voies cyclables (plan sectoriel pour
+le trafic cycliste)
 Surfaces d’assolement
 Plans directeurs des cantons
 
@@ -1002,288 +1057,141 @@ RSB 721.1 art. 11a al. 3
 RSB 721.0 art. 57 al. 1, art. 103, 104
 RSB 721.1 art. 109 al. 3
 
+OACOT
+OACOT
+
+A
+A
+
+
+
+
 73A
 
 Plans d’affectation cantonaux
+
+OACOT
+
+
+
+A
+
+
+
+
 
 73B
 
 Plans d’affectation régionaux
 
+RSB 721.0 art. 57 al. 2, art. 102
+RSB 721.1 art. 109 al. 3
+RSB 721.0 art. 57 al. 2, art. 98b
+RSB 721.1 art. 109 al. 3
+
 73C
 
 Plans d’affectation communaux
 
-RSB 721.0 art. 57 al. 2, art. 102
-OACOT
-RSB 721.1 art. 109 al. 3
-RSB 721.0 art. 57 al. 2, art. 98b
-Conférence régionale
-RSB 721.1 art. 109 al. 3
-RSB 704.1 art. 2, 3, 5
-Commune
-RSB 704.111 art. 7,8
-RSB 721.0 art. 57 al. 2, art. 64 al. 1 lit. b, c, art. 69, 71,
-88
-
+66
 67
 
-Service de téléchargement
-GRUDIS 3)
+74
 
-Limites territoriales, limites cantonales (mensuration
-officielle)
+État de l’équipement
 
-Cadastre RDPPF
-
-62A
-
-Niveau d’autorisation d’accès
-
-OIG
-Commune
-Commune
-Commune
-Commune
-Commune
-Commune
-Commune
-Commune
-
-Géodonnées de référence
-
-RSB 215.341 art. 24 al. 1 lit. a
-RSB 215.341 art. 24 al. 2
-RSB 215.341 art. 24 al. 2
-RSB 215.341 art. 24 al. 2
-RSB 215.341 art. 24 al. 2
-RSB 215.341 art. 24 al. 2
-RSB 215.341 art. 24 al. 2
-RSB 215.341 art. 24 al. 2
-RSB 211.1 art. 78a
-
-Service spécialisé
-cantonal 2)
-
-Points fixes PFP2, PFA2 (mensuration officielle)
-Points fixes PFP3, PFA3 (mensuration officielle)
-Couverture (mensuration officielle)
-Objets divers (mensuration officielle)
-Altimétrie (mensuration officielle)
-Nomenclature (mensuration officielle)
-Biens-fonds (mensuration officielle)
-Adresses de bâtiments (mensuration officielle)
-Territoires en mouvements permanent (mensuration
-officielle)
-
-Désignation
-
-54A
-54B
-55
-56
-57
-58
-59
-60
-61
-
-Identificateur
-
-Service
-compétent 1)
-
-215.341.2-A1
-Actes législatifs
-cantonaux
-
-2
-
-
-
-
-
-
-
-
-
-
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-A
-
-
-
-
-
-OIG
-
-
-
-A
-
-
-
-
-
-OIG
-OIG
-
-
-
-
-A
-A
-C
-
-
-
-
-OPC
-
-A
-
-
-
-OACOT
-OACOT
-
-A
-A
-
-
-
-
-
-
-A
-
-
-
-
-
-OACOT
-
-
-
-A
-
-
-
-
-
-OACOT
-
-
-
-A
-
-
-
-
-
-OIG
-OIG
-OIG
-OIG
-OIG
-OIG
-OIG
-OIG
-
-
-
-
-
-
-
-
+RSB 721.0 art. 57 al. 2, art. 64 al. 1 lit. b, c, art. 69,
+71, 88
 RSB 721.1 art. 109 al. 3
 RSB 721.0 art. 108
-RSB 721.0 art. 57 al. 2, 62 al. 3
-RSB 721.1 art. 109 al. 3
-
-Commune
-OACOT
-
-OACOT
-
-Zones réservées régionales
-
-RSB 721.0 art. 57 al. 2, 62 al. 3
-RSB 721.1 art. 109 al. 3
 
 Conférence régionale
+Commune
 
-Zones réservées communales
+OACOT
 
-RSB 721.0 art. 57 al. 2, 62 al. 3
-RSB 721.1 art. 109 al. 3
+
 
-74
-76A
+A
 
-Etat de l’équipement
-Zones réservées cantonales
+
 
-76B
-76C
+
 
-Service de téléchargement
-GRUDIS 3)
+OACOT
 
-Cadastre RDPPF
+
 
-Niveau d’autorisation d’accès
+A
 
-Géodonnées de référence
+
 
-Service spécialisé
-cantonal 2)
+
 
-Service
-compétent 1)
+Commune
 
-Désignation
+OACOT
 
-Actes législatifs
-cantonaux
+A
 
-215.341.2-A1
-
-Identificateur
+
 
 3
 
-
+76A
+
+Zones réservées cantonales
+
+RSB 721.0 art. 57 al. 2, art. 62 al. 3
+RSB 721.1 art. 109 al. 3
+
+OACOT
+
+76B
+
+Zones réservées régionales
+
+RSB 721.0 art. 57 al. 2, art. 62 al. 3
+RSB 721.1 art. 109 al. 3
+
+Conférence régionale
+
+76C
+
+Zones réservées communales
+
+RSB 721.0 art. 57 al. 2, art. 62 al. 3
+RSB 721.1 art. 109 al. 3
+
+79
+
+Chemins pour piétons communaux (plan sectoriel – itinéraires de randonnée pédestre)
+Protection contre les catastrophes naturelles: réseau d'observation sur les volumes de charriage
+(SOLID) – emplacement des stations de mesures
+
+81A
+
+81B
+
+81C
+100
+
+122
+125
+128
+129
+
+Service de téléchargement
+GRUDIS 3)
+
+Niveau d’ autorisation d’ accès
+
+Cadastre RDPPF
+Informations supplémentaires du
+cadastre RDPPF
 
 A
-A
 
-
 
 
 OACOT
@@ -1304,19 +1212,7 @@ A
 
 
 
-Chemins pour piétons communaux (plan sectoriel – RSB 732.11 art. 44
-itinéraires de randonnée pédestre)
-81A Protection contre les catastrophes naturelles: réseau RSB 751.11 art. 7
-d'observation sur les volumes de charriage (SOLID) – RSB 751.111.1 art. 2a al. 2
-emplacement des stations de mesures
-81B Protection contre les catastrophes naturelles: empla- RSB 921.111 art. 38
-cement des stations de mesures pour les services
-d’alerte précoce des dangers naturels
-81C Protection contre les catastrophes naturelles: caRSB 921.111 art. 38
-dastre des ouvrages de protection
-100 Restrictions pour la navigation intérieure
-RSB 767.1 art. 3 al. 1
-RSB 767.11 art. 2
+RSB 732.11 art. 44
 
 Commune
 
@@ -1325,6 +1221,9 @@ OPC
 A
 
 
+
+RSB 751.11 art. 7, 16 al. 1
+RSB 751.111.1 art. 2a al. 2
 
 OPC
 
@@ -1350,16 +1249,6 @@ A
 
 
 
-113A
-113B
-…
-116
-
-Cadastre des risques (ABC)
-Cadastre des risques (Routes)
-…
-Cadastre des sites pollués
-
 RSB 820.131 art. 1
 RSB 820.131 art. 10
 
@@ -1374,26 +1263,48 @@ RSB 822.111 art. 34
 
 OED
 
-122
-
-Relevés cantonaux de la pollution atmosphérique
+Relevés cantonaux de la pollution atmosphérique RSB 823.1 art. 7-9
 (réseaux de mesure)
-
-RSB 823.1 art. 8
 RSB 823.111 art. 2
-
-125
-
-Résultats de la surveillance par les cantons des atteintes portées aux sols
-
+Résultats de la surveillance par les cantons des
 RSB 910.112 art. 2
-
-128
-
+atteintes portées aux sols
 Planification régionale de l’évacuation des eaux
 (PREE)
 
-79
+Géodonnées de
+référence
+
+
+
+Protection contre les catastrophes naturelles: em- RSB 921.111 art. 38
+placement des stations de mesures pour les services d’alerte précoce des dangers naturels
+Protection contre les catastrophes naturelles: ca- RSB 921.111 art. 38
+dastre des ouvrages de protection
+Restrictions pour la navigation intérieure
+RSB 767.1 art. 3 al. 1
+RSB 767.11 art. 2
+
+113A Cadastre des risques (ABC)
+113B Cadastre des risques (Routes)
+…
+…
+116 Cadastre des sites pollués
+
+Service spécialisé
+cantonal 2)
+
+Service
+compétent 1)
+
+Actes législatifs
+cantonaux
+
+Désignation
+
+Identificateur
+
+215.341.2-A1
 
 
 
@@ -1419,32 +1330,19 @@ A
 
 
 
+A
+
 
-
-129
-
-Planification communale de l’évacuation des eaux
-(PCEE)
-
-RSB 821.0 art. 9
-RSB 821.1 art. 1
 
 Commune
 
-130
-
-Secteurs de protection des eaux
-
 OED
 
-131
+
+
+4
 
 Zones de protection des eaux souterraines (alimentation en eau)
-
-RSB 821.0 art. 27
-RSB 821.1 art. 1
-RSB 752.32 art. 20 al. 1, 2
-RSB 752.321.1 art. 2
 
 132
 
@@ -1471,26 +1369,12 @@ RSB 752.321.1 art. 2
 RSB 152.221.191 art. 10
 RSB 752.41 art. 39, 41
 
-Commune
-
-OED
-
-
-
-
-
-OED
-
-Service de téléchargement
-GRUDIS 3)
-
 Cadastre RDPPF
+Informations supplémentaires du
+cadastre RDPPF
 
-OED
-
-Niveau d’autorisation d’accès
-
-Géodonnées de référence
+Géodonnées de
+référence
 
 Service spécialisé
 cantonal 2)
@@ -1498,24 +1382,33 @@ cantonal 2)
 Service
 compétent 1)
 
-Désignation
-
 Actes législatifs
 cantonaux
+RSB 821.0 art. 9
+RSB 821.1 art. 1
+RSB 821.0 art. 27
+RSB 821.1 art. 1
+RSB 752.32 art. 20 al. 1, 2
+RSB 752.321.1 art. 2
 
-215.341.2-A1
+Service de téléchargement
+GRUDIS 3)
+
+131
+
+Planification communale de l’évacuation des
+eaux (PCEE)
+Secteurs de protection des eaux
+
+Niveau d’ autorisation d’ accès
+
+130
+
+Désignation
 
 Identificateur
 
-4
-
-A
-
-
-
-A
-
-
+215.341.2-A1
 
 A
 
@@ -1529,6 +1422,21 @@ A
 
 
 
+
+
+A
+
+
+
+
+
+OED
+Commune
+
+
+OED
+
+OED
 OED
 
 B
@@ -1545,12 +1453,11 @@ RSB 152.221.191 art. 10
 RSB 752.41 art. 40, art. 41 al. 2 lit. d
 Inventaire des prélèvements d’eau existants
 RSB 752.41 art. 41
-Résurgences, captages et installations d’alimentation RSB 752.41 art. 41
-artificielle
+Résurgences, captages et installations d’alimen- RSB 752.41 art. 41
+tation artificielle
 144A Cadastres de bruit pour les routes cantonales
 RSB 824.761 art. 8 al. 1 lit. a
-144B Cadastres de bruit pour les routes communales et
-RSB 824.761 art. 8 al. 1 lit. b
+144B Cadastres de bruit pour les routes communales et RSB 824.761 art. 8 al. 1 lit. b
 les autres routes
 
 OED
@@ -1574,18 +1481,7 @@ A
 
 
 
-145A Degré de sensibilité au bruit (dans les zones d’affec- RSB 721.0 art. 57 al. 2
-tation cantonales)
-RSB 721.1 art. 109 al. 3
-RSB 824.761 art. 2 al. 1
-145B Degrés de sensibilité au bruit (dans les zones d'afRSB 721.0 art. 57 al. 2
-fectation régionales)
-RSB 721.1 art. 109 al. 3
-RSB 824.761 art. 2 al. 1
-145C Degrés de sensibilité au bruit (dans les zones d'afRSB 721.0 art. 57 al. 2
-fectation communales)
-RSB 721.1 art. 109 al. 3
-RSB 824.761 art. 2 al. 1
+145A Degré de sensibilité au bruit (dans les zones d’affectation cantonales)
 
 OACOT
 
@@ -1598,7 +1494,7 @@ A
 
 
 RSB 152.221.191 art. 10
-RSB 752.32 art. 3 lit. f
+RSB 752.32 art. 3 al. 1 lit. f
 RSB 752.41 art. 39, 41
 RSB 752.32. art. 3
 RSB 752.321.1 art. 2
@@ -1606,6 +1502,25 @@ RSB 752.321.1 art. 2
 140
 141
 
+145B Degrés de sensibilité au bruit (dans les zones
+d'affectation régionales)
+145C Degrés de sensibilité au bruit (dans les zones
+d'affectation communales)
+151
+
+Cadastre viticole
+
+RSB 721.0 art. 57 al. 2
+RSB 721.1 art. 109 al. 3
+RSB 824.761 art. 2 al. 1
+RSB 721.0 art. 57 al. 2
+RSB 721.1 art. 109 al. 3
+RSB 824.761 art. 2 al. 1
+RSB 721.0 art. 57 al. 2
+RSB 721.1 art. 109 al. 3
+RSB 824.761 art. 2 al. 1
+RSB 916.141.111.1 art. 1
+
 OPC
 Commune
 
@@ -1637,135 +1552,133 @@ A
 
 
 
-151
+A
+
+
+
+OAN
+
+5
+
 …
-153
+157
 
-Cadastre viticole
 …
-Surfaces agricoles cultivées
+Limites forestières statiques
 
-154
+159A Distances par rapport à la forêt cantonales (alignements forestiers cantonaux)
+159B Distances par rapport à la forêt régionales (alignements forestiers régionaux)
+159C Distances par rapport à la forêt communales (alignements forestiers communaux)
+160
 
-Surveillance du territoire, organismes nuisibles
+Réserves forestières
 
-184
+161
 
-Itinéraires cantonaux pour convois exceptionnels
+Planification forestière (cartes des stations forestières)
+Cartes des dangers (carte des dangers naturels)
 
-185
+167
+168
+172
+174
+182
+183
 
-Défrichements et compensation du défrichement
-
-Service de téléchargement
-GRUDIS 3)
-
-Cadastre RDPPF
-
-Niveau d’autorisation d’accès
-
-Géodonnées de référence
-
-OAN
-
-A
-
-
-
-RSB 910.1 art. 43
-RSB 152.221.111 art. 8
-RSB 910.1 art. 22
-RSB 910.112 art. 21-26a
+Cadastre des dangers (cadastres des événements
+de dangers naturels)
+Districts francs fédéraux (zones cantonales de
+protection de la faune sauvage)
+Réserves d’oiseaux cantonales
+Zones de protection pour la pêche
+Banque de données du radon
+Sécurité de l’approvisionnement en électricité
+(cadastre des zones de desserte)
 
 OAN
 
-A
-
-
-
-OAN
-
-A
-
-
-
+RSB 921.11
 RSB 921.111 art. 1, 2
 RSB 721.0 art. 57 al. 2
+RSB 921.11
 RSB 921.111 art. 34a
-159B Distances par rapport à la forêt régionales (aligneRSB 721.0 art. 57 al. 2
-ments forestiers régionaux)
+RSB 721.0 art. 57 al. 2
+RSB 921.11RSB 921.111 art. 34a
+RSB 721.0 art. 57 al. 2
+RSB 921.11
 RSB 921.111 art. 34a
-159C Distances par rapport à la forêt communales (aligne- RSB 721.0 art. 57 al. 2
-ments forestiers communaux)
-RSB 921.111 art. 34a
-160 Réserves forestières
-RSB 921.11 art. 14
-RSB 921.111 art. 22
-161 Planification forestière (cartes des stations foresRSB 921.11 art. 5, 6
-tières)
-166 Cartes des dangers (carte des dangers naturels)
-RSB 921.111 art. 38 al. 1 lit. b
-167 Cadastre des dangers (cadastres des événements
+RSB 921.11 art. 14, 22
+RSB 921.111
+RSB 921.11 art. 5, 6
+RSB 921.111 art. 6
+RSB 721.0 art. 6
+RSB 751.11 art. 7 al. 2 lit. b
+RSB 921.11 art. 29 al. 1
+RSB 921.111 art. 38 al. 1 lit. b, art. 39
+
+OFDN
+
+RSB 921.11 art. 29 al. 1
 RSB 921.111 art. 38 al. 1 lit. a
-de dangers naturels)
-168 Districts francs fédéraux (zones cantonales de proRSB 922.63 art. 2, 3
-tection de la faune sauvage)
+RSB 922.63 art. 2, 3
 RSB 152.221.111 art. 8
-172 Réserves d’oiseaux cantonales
 RSB 922.63 art. 2
-174 Zones de protection pour la pêche
-RSB 923.11 art. 5 lit. a, art. 16
+RSB 923.11 art. 5 al. 1 lit. a, art. 16
 RSB 152.221.111 art. 8
-Banque de données du radon
-Sécurité de l’approvisionnement en électricité (cadastre des zones de desserte)
+RSB 741.1 art. 27, 29, 31
+RSB 741.111 art. 11
+
+Cadastre RDPPF
+Informations supplémentaires du
+cadastre RDPPF
+
+Géodonnées de
+référence
 
 Service spécialisé
 cantonal 2)
 
-RSB 916.141.111.1 art. 1
-
-…
-…
-157 Limites forestières statiques
-159A Distances par rapport à la forêt cantonales (alignements forestiers cantonaux)
-
-182
-183
-
 Service
 compétent 1)
 
-Désignation
+RSB 910.1 art. 43
+RSB 152.221.111 art. 8
+
+Service de téléchargement
+GRUDIS 3)
+
+…
+Surfaces agricoles cultivées
+
+Niveau d’ autorisation d’ accès
+
+…
+153
+
+166
 
 Actes législatifs
 cantonaux
 
-215.341.2-A1
+Désignation
 
 Identificateur
 
-5
+215.341.2-A1
 
-RSB 152.221.121 art. 16 al. 3 lit. e
-RSB 741.1 art. 27
-RSB 741.111 art. 11
-RSB 732.11 art. 11
-RSB 732.111.1 art. 10
-RSB 921.11 art. 19, 20
-
-OACOT
+A
 
 
+
 
 
 A
-A
 
 
-
 
 
-
+
+OFDN
 
 OACOT
 
@@ -1777,42 +1690,54 @@ A
 
 
 
-OACOT
-
-
-
-A
-
-
-
-
-
-
-
-A
-
-
-
-OFDN
-
-A
-
-
-
-OFDN
-OFDN
-
-A
-A
-
-
-
-
-OFDN
-OFDN
 Conférence régionale
 Commune
+
+OACOT
+
+
+
+A
+
+
+
+
+
+OACOT
+
+
+
+A
+
+
+
+
+
+
+
+A
+
+
+
+A
+
+
+
+A
+
+
+
 OFDN
+
+A
+
+
+
+OFDN
+OFDN
+OFDN
+
+
 
 OAN
 
@@ -1837,25 +1762,110 @@ A
 
 
 
-OPC
+6
 
-A
-
-
-
-OFDN
-
-A
-
-
-
-188A Inventaire cantonal des biens culturels d’importance
-régionale
-188B Inventaire cantonal des biens culturels d’importance
-locale
+188A Inventaire cantonal des biens culturels d’importance régionale
+188B Inventaire cantonal des biens culturels d’importance locale
 189 Inventaire cantonal des prairies et pâturages secs
 d’importance nationale, régionale et locale
 190A Espace réservé aux eaux (dans les zones d'affectation cantonales)
+190B Espace réservé aux eaux (dans les zones d'affectation régionales)
+190C Espace réservé aux eaux (dans les zones d'affectation communales)
+191
+
+Planification de la revitalisation des eaux
+
+192
+
+Planification et rapport de l’assainissement des
+centrales hydroélectriques
+Barrages sous surveillance des cantons
+Zones de tranquillité pour la faune sauvage (y
+compris réseau d’itinéraires) (zones cantonales
+de protection de la faune sauvage)
+Restrictions d’utilisation pour lutter contre les atteintes aux sols
+Situation et domaines attenants conformément à
+l’ordonnance fédérale du 27 février 1991 sur la
+protection contre les accidents majeurs (ordonnance sur les accidents majeurs, OPAM; RS
+814.012)
+
+194
+195
+199
+210
+
+Cadastre RDPPF
+Informations supplémentaires du
+cadastre RDPPF
+
+Géodonnées de
+référence
+
+Service spécialisé
+cantonal 2)
+
+Service
+compétent 1)
+
+Actes législatifs
+cantonaux
+
+Service de téléchargement
+GRUDIS 3)
+
+185
+187
+
+Itinéraires cantonaux pour convois exceptionnels RSB 732.11 art. 11
+RSB 732.111.1 art. 10
+Défrichements et compensation du défrichement RSB 921.11 art. 19, 20
+Parcs d’importance nationale
+RSB 426.51 art. 12
+RSB 721.1 art. 109 al. 3
+
+Niveau d’ autorisation d’ accès
+
+184
+
+Désignation
+
+Identificateur
+
+215.341.2-A1
+
+A
+
+
+
+A
+A
+
+
+
+
+A
+
+
+
+A
+
+
+
+A
+
+
+
+
+
+A
+
+
+
+OPC
+OFDN
+Commune
+
+RSB 521.11 art. 7 lit. a
 
 OC
 
@@ -1881,93 +1891,7 @@ RSB 152.221.191 art. 10
 
 OACOT
 
-190B Espace réservé aux eaux (dans les zones d'affectation régionales)
-190C Espace réservé aux eaux (dans les zones d'affectation communales)
-191
-
-Planification de la revitalisation des eaux
-
-192
-
-Planification et rapport de l’assainissement des cen- RSB 152.221.191 art. 10
-trales hydroélectriques
-Barrages sous surveillance des cantons
-RSB 152.221.191 art. 10
-Zones de tranquillité pour la faune sauvage (y com- RSB 922.63 art. 2 et 3
-pris réseau d’itinéraires) (zones cantonales de proRSB 152.221.111 art. 8
-tection de la faune sauvage)
-Restrictions d’utilisation pour lutter contre les atRSB 721.0 art. 57
-teintes aux sols
-RSB 822.1 art. 30
-Situation et domaines attenants conformément à l’or- RSB 820.131 art. 1
-donnance fédérale du 27 février 1991 sur la protection contre les accidents majeurs (ordonnance sur
-les accidents majeurs, OPAM; RS 814.012)
-
-194
-195
-
-199
-210
-
-Service de téléchargement
-GRUDIS 3)
-
-RSB 521.11 art. 7 lit. a
-
-Cadastre RDPPF
-
 OACOT
-
-Niveau d’autorisation d’accès
-
-Commune
-
-Désignation
-Parcs d’importance nationale
-
-Géodonnées de référence
-
-RSB 426.51 art. 12
-RSB 721.1 art. 109 al. 3
-
-Actes législatifs
-cantonaux
-
-Service spécialisé
-cantonal 2)
-
-187
-
-Service
-compétent 1)
-
-215.341.2-A1
-
-Identificateur
-
-6
-
-A
-
-
-
-A
-
-
-
-A
-
-
-
-A
-
-
-
-
-
-A
-
-
 
 OC
 
@@ -1997,11 +1921,17 @@ A
 
 
 
+RSB 152.221.191 art. 10
+
 OED
 
 A
 
 
+
+RSB 152.221.191 art. 10
+RSB 922.63 art. 2, 3
+RSB 152.221.111 art. 8
 
 OED
 OAN
@@ -2012,16 +1942,40 @@ A
 
 
 
+RSB 721.0 art. 57
+RSB 822.1 art. 30
+RSB 820.131 art. 1
+
+Commune
+
 A
 
 
 
-Commune
 LC
 
 OAN
 
 A
+
+7
+
+227 Infrastructures agricoles
+228A Mensuration officielle, canton
+228B Mensuration officielle, communes
+
+RSB 215.341 art. 24 al. 1, 3, art. 27, 29
+RSB 211.1 art. 78a
+RSB 215.341 art. 24 al. 2, art. 28, 29
+
+OAN
+OIG
+Commune
+
+OIG
+
+
+
 
 1) selon l’article 6 de la loi cantonale du 8 juin 2015 sur la géoinformation (LCGéo ; RSB 215.341)
 2)
@@ -2032,19 +1986,50 @@ selon l’article 7 de la loi cantonale du 8 juin 2015 sur la géoinformation (L
 
 selon l’article 13 de l’ordonnance du 18 décembre 2002 concernant le système d’information sur les données relatives aux immeubles (ordonnance GRUDIS ; RSB 215.321.5)
 
+A
+A
+A
+
+Service de téléchargement
+GRUDIS 3)
+
+Niveau d’ autorisation d’ accès
+
+Cadastre RDPPF
+Informations supplémentaires du
+cadastre RDPPF
+
+Géodonnées de
+référence
+
+Service spécialisé
+cantonal 2)
+
+Service
+compétent 1)
+
+Actes législatifs
+cantonaux
+
+Désignation
+
+Identificateur
+
+215.341.2-A1
+
+
+
+
+
+
+
+
 1
 
 215.341.2-A2
 
 Annexe 2 à l’article 2, alinéa 2
-
-(état au 01.04.2022)
-
-1-BE
-
-L’usage accru et l’usage particulier pour les installations destinées RSB 721.0 art. 11 al. 4
-à la navigation et aux sports nautiques
-RSB 767.1 art. 3 al. 3, art. 8
+(état au 01.11.2025)
 
 2-BE
 3-BE
@@ -2057,108 +2042,67 @@ Cadastre de conduites
 …
 …
 8-BE
-
-…
-…
-…
-…
-Niveaux de qualité de la desserte et zones de desserte des transports publics
-…
-Plans directeurs communaux de l’énergie
-Installations de transport par conduites cantonales
-Géoinformation – Données énergétiques
-Plans généraux d’alimentation en eau
-Plans régionaux d’alimentation en eau
-Zones desservies par un service des eaux
-Cadastre des installations d’assainissement
-
 …
 10-BE
 11-BE
-12-BE
+
+…
+…
+…
+…
+Niveaux de qualité de la desserte et zones de desserte des
+transports publics
+…
+Plans directeurs communaux de l’énergie
+Installations de transport par conduites cantonales
+
 13-BE
 14-BE
 15-BE
-16-BE
-17-BE
-18-BE
+
 19-BE
 20-BE
 21-BE
 
-Plan sectoriel d’assainissement (VOKOS)
-Écomorphologie des eaux de surface
-Autorisation des sondes géothermiques
-Cadastre des citernes
-Cadastre des entreprises industrielles, artisanales et de prestations de service
-
-OIC
-
+RSB 721.0 art. 11 al. 4
+RSB 767.1 art. 3 al. 3, art. 8
 RSB 767.25 art. 9
 RSB 215.341 art. 69
 RSB 215.341 art. 49-51
 RSB 215.351.5
 
 OIG
-commune
-
-RSB 762.415 art. 4
-
-OTP
-
-RSB 741.1 art. 10
-RSB 766.11
-RSB 741.1 art. 6
-RSB 752.32 art. 3 al. 1 lit. c, art. 18
-RSB 752.32 art. 3 al. 1 lit. d
-RSB 752.32 art. 6
-RSB 821.0 art. 6
-RSB 821.1 art. 13
-RSB 821.0 art. 8
-RSB 821.0 art. 8 al. 2, art. 20
-RSB 752.41 art. 41
-RSB 821.1 art. 22
-RSB 821.1 art. 2 al. 3
-
-commune
-OEE
-OEE
-commune
-OED
-commune
-OED
-OED
-OED
-OED
-OED
-commune
+Commune
 
 
 OIG
 
-OEE
-
-OED
-OED
-
-OED
-
-Service de téléchargement
-GRUDIS 3)
-
 Cadastre RDPPF
-
-Niveau d’autorisation
-d’accès
+Informations supplémentaires du
+cadastre RDPPF
 
 Géodonnées de référence
 
 Service spécialisé
 cantonal 2)
 
-Service compétent 1)
+1)
 
-Actes législatifs cantonaux
+OIC
+
+Service de téléchargement
+GRUDIS 3)
+
+L’usage accru et l’usage particulier pour les installations destinées à la navigation et aux sports nautiques
+
+Niveau d’ autorisation d’ accès
+
+1-BE
+
+Service compétent
+
+Actes législatifs
+cantonaux
 
 Désignation
 
@@ -2179,34 +2123,69 @@ A
 
 
 
+
+
+RSB 762.412 art. 4
+RSB 762.415 art. 4
+
+OTP
+
+RSB 741.1 art. 10
+RSB 766.11
+
+Commune
+OEE
+
+OEE
+
 A
 B
-A
+
+Plans généraux d’alimentation en eau
+Plans régionaux d’alimentation en eau
+Zones desservies par un service des eaux
+
+RSB 752.32 art. 3 al. 1 lit. c, art. 18
+RSB 752.32 art. 3 al. 1 lit. d
+RSB 752.32 art. 6
+
+Commune
+OED
+Commune
+
+OED
+OED
+
 B
 B
 A
+
+Autorisation des sondes géothermiques
+Cadastre des citernes
+Cadastre des entreprises industrielles, artisanales et de prestations de service
+
+RSB 752.41 art. 41
+RSB 821.1 art. 22
+RSB 821.1 art. 2 al. 3
+
+OED
+OED
+Commune
+
+OED
+
+A
+B
 B
 
 
 
-A
-A
-A
-B
-B
-
-
-
-
-
-
-
 
 
 
 
 
-Plan de gestion des déchets (Plan sectoriel déchets)
+2
 
 23-BE
 
@@ -2226,16 +2205,18 @@ Base de données hydrogéologiques
 28-BE
 29-BE
 30-BE
+
+…
+Concessions d’eau d’usage
+Zones d’infiltration
+Installations d’infiltration
+
 31-BE
 32-BE
 33-BE
 34-BE
 35-BE
 
-…
-Concessions d’eau d’usage
-Zones d’infiltration
-Installations d’infiltration
 Utilisation des eaux souterraines
 Centrales hydroélectriques
 Prélèvements d’eau dans les cours d’eau superficiels
@@ -2243,9 +2224,11 @@ Réseau routier de rang supérieur
 Réseaux des eaux
 
 36-BE
-37-BE
 
 Alignements des routes cantonales
+
+37-BE
+
 Plan directeur des eaux
 
 …
@@ -2264,9 +2247,41 @@ Inventaire archéologique
 
 Recensement architectural
 
-44-BE
+Cadastre RDPPF
+Informations supplémentaires du
+cadastre RDPPF
 
-Valeurs de base des terrains
+Géodonnées de référence
+
+1)
+
+Service spécialisé
+cantonal 2)
+
+Service compétent
+OED
+
+Service de téléchargement
+GRUDIS 3)
+
+Plan de gestion des déchets (Plan sectoriel déchets)
+
+Niveau d’ autorisation d’ accès
+
+22-BE
+
+Actes législatifs
+cantonaux
+
+Désignation
+
+Identificateur
+
+215.341.2-A2
+
+A
+
+
 
 RSB 721.0 art. 57, 99
 RSB 822.1 art. 6
@@ -2275,39 +2290,6 @@ RSB 752.32 art. 3
 RSB 871.111 art. 39, 40
 RSB 101.1 art. 52 al. 1 lit. c
 RSB 931.1 art. 14 al. 1, 2
-
-Service de téléchargement
-GRUDIS 3)
-
-Cadastre RDPPF
-
-Niveau d’autorisation
-d’accès
-
-Géodonnées de référence
-
-Service spécialisé
-cantonal 2)
-
-Actes législatifs cantonaux
-
-Désignation
-
-22-BE
-
-Service compétent 1)
-
-215.341.2-A2
-
-Identificateur
-
-2
-
-
-
-OED
-
-A
 
 OED
 
@@ -2328,46 +2310,36 @@ A
 
 
 
-RSB 752.41 art. 8, 9 et 41
-RSB 821.1 art. 17 al. 5
-RSB 821.1 art. 13 al. 4, art. 17 al. 5
+RSB 752.41 art. 8, 9, 41
+RSB 821.0 art. 9
+RSB 725.1 art. 47
+RSB 821.0 art. 21
+RSB 821.1 art. 6, 17 al. 5
 RSB 752.41 art. 8, 9, 41
 RSB 752.41 art. 8, 9
 RSB 752.467
 RSB 732.11 art. 7, 24, 25
 RSB 751.11 art. 3
-RSB 752.467 art. 7
+RSB 751.111.1 art. 38
+RSB 732.11
 RSB 732.111.1 art. 16 al. 1 lit. h
-RSB 751.11 art. 17
+RSB 751.11 art. 16-19
 RSB 751.111.1 art. 9-13
 
 OED
-commune
-commune
-OED
-OED
-OED
-OPC
-OPC
+Commune
+Commune
 
 B
 A
 B
-A
-B
-A
-A
-A
-
-OPC
-OPC
 
 
 
 RSB 426.41 art. 13-19
-RSB 426.411 art. 12-16, art. 18
+RSB 426.411 art. 12-16, 18
 RSB 721.0 art. 64a
-RSB 426.41 art. 10, 11, 23
+RSB 426.41 art. 10, 23
 RSB 721.0 art. 9a al. 1 lit. e, art. 10d al. 1 lit. b
 RSB 721.1 art. 13-13d
 RSB 426.41 art. 10
@@ -2376,176 +2348,97 @@ RSB 721.1 art. 13-13d
 
 OC
 
-
-
-RSB 661.11 art. 179 ss.
-
-
 OED
 OED
 
-
-
-
-
-
-
-
-
-
-
-A
-A
-
-
-
-A
-
-
-
-
-A
-A
-
-
-
-
-OC
-
-A
-
-
-
-II
-
-A
-
-
-
-commune
-OC
-
-OC
-
-50-BE
-…
-52-BE
-53-BE
-54-BE
-
-OACOT
-
-A
-
-
-
-OACOT
-
-A
-
-
-
-OACOT
-
-A
-
-
-
-A
-A
-
-
-
-
-A
-
-
-
-A
-
-
-
-A
-A
-A
-A
-A
-
-
-
-
-
-
+OED
+OED
+OED
+OPC
+OPC
 
 A
 B
+A
+A
+A
+
+
+
+
+OPC
+
+OC
+
+
+
+
+
+A
 
 
 
-RSB 721.0 art. 99
-RSB 521.1 art. 47 al.1
+OPC
 
-OSSM
+Commune
+OC
 
-RSB 521.1 art. 24 Abs. 1 lit. a, art. 25 al.1
-RSB 521.1 art. 23 al. 1
-RSB 767.1 art. 16
-RSB 551.332 art. 11
-RSB 761.111 art. 3
+
 
-commune
-commune
-POCA
-POCA
-OCRN
+
 
-64-BE
-65-BE
+A
 
-Pôles de développement
+
+
+A
+
+
+
+
+
+A
+A
+
+
+
+
+
+
+A
+
+
+
+
+OC
+
+3
+
+44-BE
+45-BE
 …
-Régions des organisations de protection civile régionales
 …
-Organes communaux et régionaux de conduite
-Analyse des dangers
-Service d’avis de tempête et de secours sur l’eau
-Vidéosurveillance dans le secteur public
-Fichier d’obstacles réseau routier concernant les transports spéciaux
-Communes à vocation touristique
-Cadastre des foyers OEE
+…
+49-BE
 
-OACOT
-Région
-OACOT
-d’aménagement ou conférence régionale
-OACOT
-
-RSB 215.126.1 art. 7, 8, annexe I
-RSB 823.111 art. 6, 7, 11
-RSB 823.215.1
-
-OEC
-OEE
-
-66-BE
-
-Cadastre des foyers communal
-
-commune
-
-67-BE
-
-Régions avec des immissions excessives
-
-RSB 823.1 art. 10
-RSB 823.111 art. 6, 7, 11
-RSB 823.215.1
-RSB 823.111 art. 2 al. 2
-RSB 823.1 art. 8
+Valeurs de base des terrains
+Catégories de valeurs locatives
+…
+…
+…
+Plan sectoriel en matière d’extraction de matériaux, de décharges et de transport (EDT)
 
 …
+52-BE
 
 …
+Périmètres des conférences régionales
+
+53-BE
+54-BE
+
+Projet cantonal d’aménagement du paysage (PCAP)
+Plans directeurs régionaux y compris parties des CRTU
 
 55-BE
 …
@@ -2555,78 +2448,161 @@ RSB 823.1 art. 8
 60-BE
 61-BE
 62-BE
+
+Pôles de développement
+…
+Régions des organisations de protection civile régionales
+…
+Organes communaux et régionaux de conduite
+Analyse des risques
+Service d’avis de tempête et de secours sur l’eau
+Vidéosurveillance dans le secteur public
+
 63-BE
 
-OEE
+Fichier d’obstacles réseau routier concernant les transports
+spéciaux
+Communes à vocation touristique
+Cadastre des foyers OEE
 
-OSSM
-OSSM
-
-OEE
-
-Cadastre RDPPF
-
-
-
-
-Géodonnées de référence
-
-A
-
-Actes législatifs cantonaux
-
-Désignation
-
-Catégories de valeurs locatives
-RSB 661.11 art. 179 ss.
-…
-…
-…
-Plan sectoriel en matière d’extraction de matériaux, de décharges RSB 721.0 art. 57 al.1, 99
-et de transport (EDT)
-Plans directeurs des rives, des lacs et des rivières
-RSB 704.1 art. 5 al. 1
-RSB 721.0 art. 57, 99
-…
-Périmètres des conférences régionales
-RSB 170.211 art. 4, 5, annexe 1
-RSB 721.0 art. 97a
-Projet cantonal d’aménagement du paysage (PCAP)
-RSB 721.0 art. 57 al. 1
-Plans directeurs régionaux y compris parties des CRTU
-RSB 721.0 art. 57 al. 1, art. 98a
-
-Service spécialisé
-cantonal 2)
-
-II
-
-Service compétent 1)
+64-BE
+65-BE
 
 Service de téléchargement
 GRUDIS 3)
 
-45-BE
-…
-…
-…
-49-BE
+Niveau d’ autorisation d’ accès
 
-Niveau d’autorisation
-d’accès
+Cadastre RDPPF
+Informations supplémentaires du
+cadastre RDPPF
 
-215.341.2-A2
+Géodonnées de référence
+
+1)
+
+Service spécialisé
+cantonal 2)
+
+Service compétent
+
+Actes législatifs
+cantonaux
+
+Désignation
 
 Identificateur
 
-3
+215.341.2-A2
 
-B
+RSB 661.11 art. 179 ss.
+RSB 661.11 art. 179 ss.
+
+II
+II
+
+A
+A
+
+
+
+
+RSB 721.0 art. 57 al.1, 99
+
+OACOT
 
 A
 
 
 
+RSB 170.211 art. 4, 5, annexe 1
+RSB 721.0 art. 97a
+RSB 721.0 art. 57 al. 1
+RSB 721.0 art. 57 al. 1, art. 98a
+
+OACOT
+
+A
+
+
+
+A
+A
+
+
+
+
+A
+
+
+
+RSB 721.0 art. 99
+
+OACOT
+Région
+d’aménagement ou
+conférence
+régionale
+OACOT
+
+RSB 521.1 art. 47 al.1
+
+OSSM
+
+A
+
+
+
+RSB 521.1 art. 24 al. 1 lit. a, art. 25 al.1
+RSB 521.1 art. 23 al. 1
+RSB 767.1 art. 16
+RSB 551.1 art. 126 al 1 lit.g
+RSB 551.111 art. 53 al. 3
+RSB 761.111 art. 3
+
+OSSM
+OSSM
+POCA
+POCA
+
+A
+A
+A
+A
+
+
+
+
+
+
+OCRN
+
+A
+
+
+
+RSB 215.126.1 art. 7, 8, annexe I
+RSB 823.1 art. 9
+RSB 823.111 art. 6, 7, 11, 12 al. 2
+
+OEC
+OEE
+
+A
+B
+
+
+
+OACOT
+
+4
+
+…
+…
+70-BE
+71-BE
+
+…
 …
 Lieux à vocation touristique
 Destinations du tourisme
@@ -2676,51 +2652,39 @@ Zones cantonales de protection de la nature
 89-BE
 …
 91-BE
-92-BE
-93-BE
-94-BE
 
 …
 Plan sectoriel sur les sites marécageux
 Projets de la régénération des eaux
 …
 Cartes des sols
-Surfaces de conversion de l’exploitation
-Surfaces et exploitations d’estivage donnant droit à subvention
-Régions de production du vignoble
-
-95-BE
-
-Zones de gestion du gibier
 
 Service de téléchargement
 GRUDIS 3)
 
-Cadastre RDPPF
+Niveau d’ autorisation d’ accès
 
-Niveau d’autorisation
-d’accès
+Cadastre RDPPF
+Informations supplémentaires du
+cadastre RDPPF
 
 Géodonnées de référence
 
 Service spécialisé
 cantonal 2)
 
-Actes législatifs cantonaux
+1)
+
+Service compétent
+
+Actes législatifs
+cantonaux
 
 Désignation
 
-…
-70-BE
-71-BE
-
-Service compétent 1)
-
-215.341.2-A2
-
 Identificateur
 
-4
+215.341.2-A2
 
 RSB 930.11 art. 5
 RSB 935.211 art. 3, 8
@@ -2800,11 +2764,6 @@ A
 RSB 721.0 art. 57 al. 1, art. 99
 RSB 752.413 art. 1, 3 al. 1 lit. e
 RSB 910.112 art. 2
-RSB 910.112 art. 2a
-RSB 910.112 art. 30
-RSB 916.141.1 art. 1, 2
-RSB 916.141.111 art. 1, 2
-RSB 922.11 art. 3
 
 OAN
 
@@ -2846,25 +2805,16 @@ A
 
 
 OAN
-OAN
-OAN
-OAN
-
-A
-A
-A
-A
-
-
-
-
-
-
-OAN
 
 A
 
 
+
+
+
+5
+
+96-BE
 
 Eaux à patente et affermées
 
@@ -2887,8 +2837,8 @@ Plans directeurs régionaux de l’énergie
 102-BE
 103-BE
 
-Garantie de droit public des droits de passage de conduites pour
-les réseaux énergétiques
+Garantie de droit public des droits de passage de conduites
+pour les réseaux énergétiques
 Réseau cantonal de mesure hydrométrique
 
 104-BE
@@ -2898,15 +2848,23 @@ Cartes bathymétriques du fond du lac
 Habitat des sources
 
 106-BE
-107-BE
+
+Autorisations en matière de protection des eaux pour les
+sondes géothermiques
+Cadastre des sinistres (ISS)
+
 108-BE
 109-BE
+
+Conduites publiques garanties (traitement des eaux usées,
+alimentation en eau)
+Plan d’aménagement des eaux, zones inondables
+
 110-BE
-111-BE
 
-112-BE
-113-BE
+Prestations en faveur des personnes âgées
 
+RSB 922.11 art. 3
 RSB 922.111 art. 1
 RSB 923.11 art. 5, 6, 16, 30, 35
 RSB 923.111 art. 1, 2
@@ -2920,61 +2878,22 @@ RSB 215.341.5 art. 4 al. 1
 RSB 741.1 art. 11
 
 RSB 741.1 art. 20
-
 RSB 751.11 art. 44
 RSB 752.41 art. 39, 41
 RSB 821.0 art. 20
 RSB 821.0 art. 8 al. 2, art. 20
 RSB 821.1 art. 8
-Autorisations en matière de protection des eaux pour les sondes RSB 752.41 art. 41
-géothermiques
+RSB 752.41 art. 41
 RSB 821.1 art. 26 al.1 lit. l
-Cadastre des sinistres (ISS)
 RSB 821.1 art. 24
 RSB 821.2
-Conduites publiques garanties (traitement des eaux usées, aliRSB 752.32 art. 21, 22
-mentation en eau)
+RSB 752.32 art. 21, 22
 RSB 821.0 art. 28
-Plan d’aménagement des eaux, zones inondables
 RSB 751.11 art. 7 al. 4, art. 22 al. 1, art. 39
-Prestations en faveur des adultes nécessitant des soins et un en- RSB 860.1 art. 59-60a, art. 67
-cadrement en raison d’un handicap ou de l’âge
-RSB 862.51 art. 1 ss.
-Prestations en faveur des enfants et adolescents nécessitant des RSB 860.1 art. 59-60a, art. 68
-soins, un encadrement ou une formation particulière relevant de la RSB 862.51 art. 1 ss.
-compétence de la SAP
-Garderies subventionnées relevant de la compétence de l’OAS
-RSB 152.221.121 art. 12
-RSB 860.113 art. 6
-Services sociaux communaux et régionaux
-RSB 860.1 art. 12
+RSB 751.111.1 art. 6, 34, 35
+RSB 860.21 art. 37
 
-Service de téléchargement
-GRUDIS 3)
-
-Cadastre RDPPF
-
-Niveau d’autorisation
-d’accès
-
-Géodonnées de référence
-
-Service spécialisé
-cantonal 2)
-
-Actes législatifs cantonaux
-
-Désignation
-
-96-BE
-
-Service compétent 1)
-
-215.341.2-A2
-
-Identificateur
-
-5
+
 
 OAN
 
@@ -2987,45 +2906,6 @@ OAN
 A
 
 
-
-A
-A
-A
-
-
-
-
-
-A
-
-
-
-A
-
-
-
-OED
-
-A
-
-
-
-OED
-OED
-
-A
-A
-
-
-
-
-OED
-
-A
-
-OED
-
-B
 
 OAN
 commune
@@ -3033,15 +2913,95 @@ OIG
 
 AIB
 
-Région
+A
+A
+A
+
+
+
+
+
 OEE
-d’aménagement ou conférence régionale
-commune
-OEE
+
+A
 
 
 
-commune
+Service spécialisé
+cantonal 2)
+
+1)
+
+Région
+d’aménagement ou
+conférence
+régionale
+Commune
+
+OEE
+
+Cadastre RDPPF
+Informations supplémentaires du
+cadastre RDPPF
+
+A
+
+Géodonnées de référence
+
+OAN
+
+Service compétent
+
+Service de téléchargement
+GRUDIS 3)
+
+Zones de gestion du gibier
+
+Niveau d’ autorisation d’ accès
+
+95-BE
+
+107-BE
+
+Actes législatifs
+cantonaux
+
+Désignation
+
+Identificateur
+
+215.341.2-A2
+
+A
+
+
+
+OED
+
+A
+
+
+
+OED
+OED
+
+A
+A
+
+
+
+
+OED
+
+B
+
+OED
+
+B
+
+
+
+Commune
 
 OED
 
@@ -3051,38 +3011,28 @@ A
 
 
 
-commune
-OPAH
+Commune
 
 OPC
 
 
 
 A
-A
 
 
-
-
-OPAH
 
 A
 
 
 
-OAS
+ODS
 
-A
+6
 
-
+112-BE
 
-OAS
+Accueil extrafamilial
 
-A
-
-
-
-114-BE
 115-BE
 116-BE
 117-BE
@@ -3090,154 +3040,345 @@ A
 119-BE
 120-BE
 121-BE
-122-BE
-123-BE
-124-BE
-125-BE
-126-BE
-127-BE
-128-BE
-
-RSB 860.1 art. 12
-RSB 721.0 art. 8a, 8b
-RSB 721.1 art. 11a
-Plan sectoriel de la navigation de plaisance
-RSB 721.0 art. 57 al. 1
-RSB 721.1 art. 16 al. 2
-Régions administratives, arrondissements administratifs et disRSB 152.01 art. 38 al. 3 annexe 1, art. 39a al. 4
-tricts
-annexe 2
-Subdivision administrative de l’Eglise réformée évangélique
-RSB 411.21 annexe 1
-Subdivision administrative de l’Eglise catholique romaine
-RSB 411.31 annexe 1
-Paroisse de l’Eglise catholique chrétienne
-RSB 411.41 annexe 1
-Offres de prestations résidentielles privées pour les enfants et les RSB 152.221.131 art. 13
-adolescents relevant de l’OM
-RSB 213.223 art. 8-14
-Structures d’accueil collectif de jour privées relevant de l’OM
-RSB 152.221.131 art. 13
-RSB 213.223 art. 8-14
-Plan sectoriel Biodiversité
-RSB 721.0 art. 57, 99
-Améliorations structurelles (bâtiment et génie civil) dans l’agricul- RSB 910.1 art. 30 ss., 43 al. 1, 51 al. 2 lit. e
-ture
-RSB 910.113 art. 10 al. 1
-Zones tampons hydrologiques
-RSB 426.112 art. 2 al. 2, art. 4 al. 1
-Espaces réservés aux eaux sans restrictions d’exploitation
-RSB 751.11, art. 5b
-Stade de réalisation eDéménagement BE
-RSB 122.162
-Zones tampons où l'apport d'engrais est prohibé pour les invenRSB 426.112
-taires nationaux et cantonaux du patrimoine naturel
 
 Service de téléchargement
 GRUDIS 3)
 
+Niveau d’ autorisation d’ accès
+
 Cadastre RDPPF
-
-OAS
-OACOT
-
-A
-A
-
-
-
-
-OACOT
-
-A
-
-
-
-OACOT
-
-A
-
-
-
-OACOT
-OACOT
-OACOT
-OM
-
-A
-A
-A
-A
-
-
-
-
-
-OM
-
-A
-
-
-
-OAN
-OAN
-
-A
-B
-
-
-
-OAN
-OED
-OIO
-OAN
-
-A
-B
-A
-A
-
-
-
-
-
-
-1) selon l’article 6 de la loi cantonale du 8 juin 2015 sur la géoinformation (LCGéo ; RSB 215.341)
-2)
-
-Niveau d’autorisation
-d’accès
+Informations supplémentaires du
+cadastre RDPPF
 
 Géodonnées de référence
 
 Service spécialisé
 cantonal 2)
 
-Actes législatifs cantonaux
+1)
 
-Désignation
-Périmètre POIAS
+A
+
+
+
 Terres cultivables
 
-Service compétent 1)
+OACOT
 
-215.341.2-A2
+A
+
+
+
+Plan sectoriel de la navigation de plaisance
+
+OACOT
+
+A
+
+
+
+OACOT
+
+A
+
+
+
+OACOT
+OACOT
+OACOT
+OM
+
+A
+A
+A
+A
+
+
+
+
+
+A
+
+
+
+RSB 860.2 art. 37
+
+RSB 721.0 art. 8a, 8b
+RSB 721.1 art. 11a
+RSB 721.0 art. 57 al. 1
+RSB 721.1 art. 16 al. 2
+Régions administratives, arrondissements administratifs et
+RSB 152.01 art. 38 al. 3 annexe 1, art. 39a al. 4
+districts
+annexe 2
+Subdivision administrative de l’Eglise réformée évangélique
+RSB 410.111 art. 4 al. 1 lit. b
+Subdivision administrative de l’Eglise catholique romaine
+RSB 410.111 art. 4 al. 1 lit. b
+Paroisse de l’Eglise catholique chrétienne
+RSB 410.111 art. 4 al. 1 lit. b
+Institutions résidentielles relevant de l’OM et offrant des pres- RSB 152.221.131 art. 13
+tations particulières d’encouragement et de protection aux
+RSB 213.319.1 art. 2, 12-19
+enfants et aux jeunes
+Plan sectoriel Biodiversité
+
+124-BE
+
+Améliorations structurelles (bâtiment et génie civil) dans
+l’agriculture
+Périmètre indicatif de l'hydrologie des marais
+
+126-BE
+127-BE
+128-BE
+
+Service compétent
+OIAS
+
+123-BE
+
+125-BE
+
+Actes législatifs
+cantonaux
+
+Désignation
 
 Identificateur
 
-6
+215.341.2-A2
+
+129-BE
+130-BE
+131-BE
+
+Espaces réservés aux eaux sans restrictions d’exploitation
+Stade de réalisation eDéménagement BE
+Zones tampons où l'apport d'engrais est prohibé pour les inventaires nationaux et cantonaux du patrimoine naturel
+Propriétés foncières du canton de Berne
+Ouvrages d’évacuation des eaux urbaines
+Planification forestière régionale
+
+132-BE
+
+Protection des rives des lacs et des rivières
+
+133-BE
+
+Restrictions de circulation sur les routes cantonales
+
+134-BE
+
+Points de rencontre d’urgence
+
+RSB 426.11 art. 15 al. 3 lit. l, art. 20 al. 1, art. 31
+al. 1
+RSB 721.0 art. 57, 99
+RSB 910.1 art. 30 ss., 43 al. 1, 51 al. 2 lit. e
+RSB 910.113 art. 10 al. 1
+RSB 426.112 art. 2 al. 2, art. 4 al. 1
+
+OAN
+
+RSB 751.11 art. 5b
+RSB 122.162
+RSB 426.112
+RSB 152.221.191 art. 14
+RSB 821.0 art. 9
+RSB 921.11 art. 5, 6, 6a, 7
+RSB 921.111 art. 6, 7
+RSB 704.1 art. 6
+RSB 704.111 art. 11, 13
+RSB 732.11 art. 66
+RSB 732.111.1 art. 42, 43
+RSB 521.1 art. 13
+
+
+
+OAN
+
+B
+
+OAN
+
+A
+
+
+
+OED
+OIO
+OAN
+
+B
+A
+A
+
+
+
+
+OIC
+OED
+OFDN
+
+A
+A
+A
+
+
+
+
+
+OPC
+
+A
+
+OPC
+
+A
+
+
+
+OSSM
+
+A
+
+
+
+7
+
+135-BE
+136-BE
+
+Base de données des installations sportives
+Prestations de soutien aux adultes en situation de handicap
+
+137-BE
+138-BE
+139-BE
+140-BE
+
+Planification des soins
+Hôpitaux et cliniques
+Modèle climatique cantonal : carte indicative de planification
+(CIP)
+Modèle climatique cantonal : scénarios
+
+141-BE
+
+Modèle climatique cantonal : carte d’analyse
+
+142-BE
+143-BE
+144-BE
+
+Conduites d’énergie
+Bilans des émissions de gaz à effet de serre des communes
+Données sur la consommation d’énergie des communes
+
+RSB 437.11 art. 19
+RSB 860.3
+RSB 860.21 art. 36
+RSB 860.31
+RSB 812.11
+RSB 812.11 art. 14
+RSB 101.1 art. 31a
+RSB 152.221.131 art. 12
+RSB 101.1 art. 31a
+RSB 152.221.111 art. 1, 11b
+RSB 101.1 art. 31a
+RSB 152.221.111 art. 1, 11b
+RSB 152.221.111 art. 1, 11b
+RSB 152.221.111 art. 1, 11b
+RSB 152.221.111 art. 1, 11b
+RSB 741.111 art. 3
+
+Commune
+OIAS
+
+OSSM
+
+Service de téléchargement
+GRUDIS 3)
+
+A
+A
+
+
+
+
+ODS
+ODS
+OACOT
+
+A
+A
+A
+
+
+
+OEE
+
+A
+
+
+
+OEE
+
+A
+
+
+
+OEE
+OEE
+OEE
+
+B
+A
+A
+
+
+
+
+1) selon l’article 6 de la loi cantonale du 8 juin 2015 sur la géoinformation (LCGéo ; RSB 215.341)
+2)
+
+Niveau d’ autorisation d’ accès
+
+Cadastre RDPPF
+Informations supplémentaires du
+cadastre RDPPF
+
+Géodonnées de référence
+
+Service spécialisé
+cantonal 2)
+
+1)
+
+Service compétent
+
+Actes législatifs
+cantonaux
+
+Désignation
+
+Identificateur
+
+215.341.2-A2
 
 selon l’article 7 de la loi cantonale du 8 juin 2015 sur la géoinformation (LCGéo ; RSB 215.341)
 
 3) selon l’article 13 de l’ordonnance du 18 décembre 2002 concernant le système d’information sur les données relatives aux immeubles (ordonnance GRUDIS ; RSB 215.321.5)
+
+
 
 1
 
 215.341.2-A3
 
 Annexe 3 à l’article 2, alinéa 3
-
-(état au 01.04.2022)
+(état au 01.11.2025)
 Catalogue des autres géodonnées d’importance cantonale
 Niveau d’autorisation
 d’accès
@@ -3296,21 +3437,15 @@ A
 
 
 AIB
-AIB
 
 A
-A
 
-
 
 
 OACOT
-OACOT
 
 A
-A
 
-
 
 
 Identificateur
@@ -3324,8 +3459,12 @@ Services compétents du canton de Berne
 3-ANH3-BE
 4-ANH3-BE
 5-ANH3-BE
+
+11-ANH3-BE
+12-ANH3-BE
+13-ANH3-BE
 …
-7-ANH3-BE
+…
 
 Orthophotos
 Photos aériennes
@@ -3333,36 +3472,30 @@ Cartes historiques
 Frontières historiques
 Le développement durable (DD) dans les communes
 …
-Arrondissements d’ingénieur en chef et inspections
-des routes
+Arrondissements d’ingénieur en chef et inspections des routes
 Régions d’inspection scolaire
 Régions des centres d’orientation professionnelle
-Ecoles publiques de la scolarité obligatoire (unités
+Écoles publiques de la scolarité obligatoire (unités
 scolaires, sites) et communes associées
 Note de l’accessibilité
 Revenu et fortune nets moyens par commune
 Quotités d’impôt par commune
 …
 …
-Arrondissements de ramonage
-Arrondissements de sapeurs-pompiers
-…
-Régions d’aménagement du territoire
-Carte synoptique des zones
 
-8-ANH3-BE
-9-ANH3-BE
-10-ANH3-BE
-11-ANH3-BE
-12-ANH3-BE
-13-ANH3-BE
-…
-…
-16-ANH3-BE
 17-ANH3-BE
 …
 19-ANH3-BE
-20-ANH3-BE
+
+Arrondissements de sapeurs-pompiers
+…
+Régions d’aménagement du territoire
+
+…
+7-ANH3-BE
+8-ANH3-BE
+9-ANH3-BE
+10-ANH3-BE
 
 2
 
@@ -3372,51 +3505,98 @@ Identificateur
 
 Désignation
 
+Services compétents du canton de Berne
+
+Niveau d’autorisation
+d’accès
+
+Service de téléchargement
+
+20-ANH3-BE
 21-ANH3-BE
 
-Organisation administrative des offices des poursuites Offices des poursuites et des failet des faillites
-lites
+Carte synoptique des zones
+Organisation administrative des offices des poursuites et des faillites
 …
 …
 …
-Organisation administrative des bureaux du registre
-BARF
-foncier
+Organisation administrative des bureaux du registre foncier
 …
 Ministères publics régionaux des mineurs
-Parquet général
 Tribunaux régionaux
-Cour suprême
 Tribunaux régionaux des mesures de contrainte
-Cour suprême
 Autorités régionales de conciliation
-Cour suprême
 Ministères publics régionaux
-Parquet général
 Cercles électoraux et circonscriptions politiques
-OGDP
 Régions des offices régionaux de placement (ORP)
-OAC
 Arrondissements de surveillance de la pêche
-OAN
 Divisions forestières
-OFDN
-Arrondissements de surveillance de la protection de la OAN
-nature
-Secteurs de surveillance de l’inspection de la chasse
+
+OACOT
+Offices des poursuites et des
+faillites
+
+A
+A
+
+
+
+
+BARF
+
+A
+
+
+
+Parquet général
+Cour suprême
+Cour suprême
+Cour suprême
+Parquet général
+OGDP
+OAC
 OAN
-Aperçu des survols LiDAR
-OIG
-Aperçu des divisions administratives
-OIG
-Surveillance de la saisonnalité topoclimatiques (Bern- OIG
-Clim)
-Lignes de transports publics
-OTP
-Zones des communautés tarifaires des transports pu- OTP
-blics
-Conférences régionales des transports (CRT)
-OTP
+OFDN
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+
+
+
+
+
+
+
+
+
+
+A
+A
+A
+A
+
+
+
+
+
+
+A
+A
+
+
+
+
+A
+
+
 
 …
 …
@@ -3432,232 +3612,163 @@ OTP
 33-ANH3-BE
 34-ANH3-BE
 35-ANH3-BE
-36-ANH3-BE
 37-ANH3-BE
 38-ANH3-BE
-39-AnH3-BE
+39-ANH3-BE
 40-ANH3-BE
 41-ANH3-BE
 42-ANH3-BE
 43-ANH3-BE
 
-Services compétents du canton de Berne
-
-Niveau d’autorisation
-d’accès
-
-Service de téléchargement
-
-A
-
-
-
-A
-
-
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-
-
-
-
-
-
-
-
-
-
-
-A
-A
-A
-A
-
-
-
-
-
-
-A
-A
-
-
-
-
-A
-
-
+Secteurs de surveillance de l’inspection de la chasse OAN
+Aperçu des survols LiDAR
+OIG
+Aperçu des divisions administratives
+OIG
+Surveillance de la saisonnalité topoclimatiques
+OIG
+(BernClim)
+Lignes de transports publics
+OTP
+Zones des communautés tarifaires des transports OTP
+publics
+Conférences régionales des transports (CRT)
+OTP
 
 GRUDIS1)
 
 3
 
 215.341.2-A3
-Niveau d’autorisation
-d’accès
-
-Service de téléchargement
-
-OTP
-
-A
-
-
-
-OED
-OED
-OED
-OED
-
-A
-B
-A
-A
-
-
-
-OACOT
-OACOT
-OACOT
-OFDN
-OFDN
-OFDN
-OFDN
-OFDN
-OFDN
-OFDN
-OVET
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-
-
-
-
-
-
-
-
-
-
-
-
-OAN
-OAN
-
-A
-A
-
-
-
-
-OAN
-OACOT
-OFDN
-
-A
-A
-A
-
-
-
-
-
-OFDN
-OAN
-
-A
-A
-
-
-
 
 Identificateur
 
 Désignation
 
-Services compétents du canton de Berne
-
 44-ANH3-BE
 
-Installations de transport par câbles et skilifts sans
+47-ANH3-BE
+48-ANH3-BE
+
+Niveau d’autorisation
+d’accès
+
+Service de téléchargement
+
+Installations de transport par câbles et skilifts sans OTP
 concession fédérale
-Stratégie d’alimentation en eau
-Ouvrages d’évacuation des eaux urbaines
+
+A
+
+
+
 Stratégie d’utilisation de l’eau
 Concept de développement des eaux du canton de
 Berne (GEKOBE.2014)
 Gestion des zones d’activités
 Urbanisation interne (URBi)
 Données sur les communes
-Carte indicative des forêts protectrices
+Forêt protectrice
 Information sur la forêt
-Modèle altimétrique numér. LiDAR (données brutes)
-Modèle numérique de surface LiDAR 50 cm
-Modèle numérique de terrain LIDAR 50 cm
-MNT LiDAR déduc. de l’exposition, pente, relief 1 m
-Promotion de la biodiversité en forêt
-Emplacement des colonies de ruchers et zones d’interdiction
-Lieux de détention des animaux
-Feu bactérien – objets protégés et périmètres de protection
-Plantes problématiques
-Hauteur de bâtiment
-Emplacement des panneaux signalant une interdiction
-de faire du feu (gestion des incendies de forêt)
-Carte des bases du réseau de desserte forestière
-Grands prédateurs
 
-45-ANH3-BE
-46-ANH3-BE
-47-ANH3-BE
-48-ANH3-BE
+OED
+OED
+
+A
+A
+
+
+
+
+OACOT
+OACOT
+OACOT
+OFDN
+OFDN
+
+A
+A
+A
+A
+A
+
+
+
+
+
+
+
+57-ANH3-BE
+58-ANH3-BE
+59-ANH3-BE
+
+Modèle numérique de terrain LiDAR déductions
+Promotion de la biodiversité en forêt
+Emplacement des colonies de ruchers et zones
+d’interdiction
+
+OIG
+OFDN
+OVET
+
+A
+A
+A
+
+
+
+
+
+61-ANH3-BE
+
+Feu bactérien – objets protégés et périmètres de
+protection
+Plantes problématiques
+
+OAN
+
+A
+
+
+
+OAN
+
+A
+
+
+
+Sites définis pour les panneaux d’interdiction de faire OFDN
+du feu (gestion des incendies de forêt)
+Carte de base de la desserte des forêts
+OFDN
+Grands prédateurs
+OAN
+
+A
+
+
+
+A
+A
+
+
+
 49-ANH3-BE
 50-ANH3-BE
 51-ANH3-BE
 52-ANH3-BE
 53-ANH3-BE
-54-ANH3-BE
-55-ANH3-BE
-56-ANH3-BE
-57-ANH3-BE
-58-ANH3-BE
-59-ANH3-BE
-60-ANH3-BE
-61-ANH3-BE
+
 62-ANH3-BE
-63-ANH3-BE
 64-ANH3-BE
 65-ANH3-BE
 66-ANH3-BE
 
-
-
+Services compétents du canton de Berne
 
 GRUDIS1)
 
 4
-
-1)
 
 215.341.2-A3
 
@@ -3667,31 +3778,94 @@ Désignation
 
 Services compétents du canton de Berne
 
-67-ANH3-BE
 68-ANH3-BE
 69-ANH3-BE
+70-ANH3-BE
+71-ANH3-BE
+72-ANH3-BE
 
-Biotopes potentiels
 Géotopes d’importance régionale
 Arrondissements du registre foncier
+Catégories des propriétés foncières
+APEA Répartition des arrondissements
+Exemples tirés de la pratique des fusions de communes
+Demandes de permis de construire
+Pergélisol
+Étages de végétation
+Carte des essences principales
+Carte indicative des stations forestières
+Cadastre des événements naturels simplifié
+Espèces exotiques
+Préfectures
+Carte des religions
+Concentration de radon à l’intérieur des bâtiments
 
-OAN
-OAN
-OIG
+73-ANH3-BE
+74-ANH3-BE
+75-ANH3-BE
+76-ANH3-BE
+77-ANH3-BE
+78-ANH3-BE
+79-ANH3-BE
+80-ANH3-BE
+81-ANH3-BE
+82-ANH3-BE
 
 Niveau d’autorisation
 d’accès
 
 Service de téléchargement
 
+OAN
+OIG
+OIG
+APEA
+OACOT
+
+A
+A
 A
 A
 A
 
-
-
-
+
+
+
+
+OACOT
+OFDN
+OFDN
+OFDN
+OFDN
+OFDN
+OAN
+Préfectures
+BAER
+LC
+
+B
+A
+A
+A
+A
+A
+B
+A
+A
+A
 
 GRUDIS1)
 
-selon l’article 13 de l’ordonnance du 18 décembre 2002 concernant le système d’information sur les données relatives aux immeubles (ordonnance GRUDIS ; RSB 215.321.5)
+
+
+
+
+
+
+
+
+
+
+selon l’article 13 de l’ordonnance du 18 décembre 2002 concernant le système d’information sur les données relatives aux immeubles (ordonnance GRUDIS ; RSB
+215.321.5)
+1)
