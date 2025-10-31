@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.11.1"
 title: "RÈGLEMENT d'application de la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/209496/fr"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256335/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18372"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 (Actuelle)
-Document généré le : 05.10.2021
+Entrée en vigueur dès le 01.11.2025 jusqu'au 30.06.2026 (Actuelle)
+Document généré le : 25.11.2025
 
 RÈGLEMENT
 850.11.1
@@ -62,13 +62,14 @@ c.
 
 Art. 2
 
-Conventions tarifaires (Art. 5 loi)
+Conventions tarifaires (Art. 5 loi) 8
 
 1 Les conventions tarifaires définissent notamment :
 
 a.
 
-les fournisseurs de prestations;
+les fournisseurs de prestations, pour les logements adaptés avec accompagnement (ci-après LADA),
+les propriétaires et si distincts, les prestataires de services ;
 
 b.
 
@@ -92,14 +93,16 @@ les modalités de facturation et de remboursement.
 
 Art. 3
 
-Objet et exercice du contrôle (Art. 7 loi) 2, 6
+Objet et exercice du contrôle (Art. 7 loi) 2, 6, 8
 
-1 Le SASH contrôle que les aides individuelles octroyées aux bénéficiaires des régimes sociaux,
+1 La direction en charge de l'octroi des prestations au sens de la loi (ci-après: la direction) contrôle que
 
-notamment les prestations complémentaires à l'AVS/AI (ci-après : PC AVS/AI) et les aides individuelles
-versées au titre de la loi[A] , soient bien affectées à leurs destinations, soit en cas de maintien à
-domicile, en Centre d'accueil temporaire (ci-après : CAT), en logements protégés ou supervisés, lors de
-courts séjours ou d'hébergement.
+les aides individuelles octroyées aux bénéficiaires des régimes sociaux, notamment les prestations
+complémentaires à l'AVS/AI (ci-après : PC AVS/AI) et les aides individuelles versées au titre de la loi,
+soient bien affectées à leurs destinations, soit en cas de maintien à domicile, en Centre d'accueil
+temporaire (ci-après : CAT), en LADA labelisés au sens de l'article 16a de la loi, ou logements
+supervisés, lors de courts séjours ou d'hébergement.
+
 2 Il contrôle également l'affectation conforme des subventions octroyées aux organismes de maintien à
 
 domicile et aux établissements médico-sociaux (ci-après : EMS) pour les prestations de maintien à
@@ -117,7 +120,20 @@ ainsi que les données de gestion ou statistiques relatives à l'exploitation.
 
 résidents, lorsqu'elle est effectuée par les établissements. Il peut procéder à des contrôles ponctuels et
 plus approfondis auprès des établissements, ou mandater des organismes compétents.
-[A] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+5 S'agissant des LADA labelisés au sens de l'article 16a de la loi, la direction évalue périodiquement la
+
+qualité et le suivi des prestations fournies au sein des LADA, conformément à une directive de la
+direction précitée.
+
+8
+2
+6
+
+Modifié par le règlement du 12.11.2025 entré en vigueur le 01.11.2025
+Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+2
 
 Art. 4
 
@@ -126,14 +142,6 @@ Objet et exercice de la surveillance (Art. 7 loi) 2, 6
 1 La surveillance des EMS, des HNM, des PPS et des CAT est exercée par la Coordination interservices
 
 des visites en EMS (ci-après : CIVEMS), en collaboration avec le SSP.
-
-2
-6
-
-Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-
-2
 
 2 La CIVEMS a en particulier pour tâche d'apprécier la sécurité et la qualité de la prise en charge sociale
 
@@ -190,19 +198,23 @@ Modalités de calcul 3
 
 la loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation
 et au logement cantonales vaudoises [D] et par le règlement d'application y relatif (ci-après : RLHPS)[E] .
+
+2
+6
+3
+
+Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+Modifié par le règlement du 30.05.2012 entré en vigueur le 01.01.2013
+
+3
+
 2 En présence d'une situation financière réelle s'écartant de 20 % de la dernière décision de taxation
 
 définitive disponible ou des déclarations précédentes du requérant et/ou en présence d'éléments
 personnels ou financiers (séparation, divorce notamment) qui sont intervenus depuis la même décision
 de taxation ou les mêmes déclarations, l'AVASAD se fonde sur cette situation et calcule le revenu
 déterminant sur la base des pièces justificatives, conformément à l'article 6 du RLHPS.
-
-3
-
-Modifié par le règlement du 30.05.2012 entré en vigueur le 01.01.2013
-
-3
-
 3 Pour calculer le droit à la prestation, l'AVASAD peut soustraire du revenu déterminant les charges
 
 propres au régime du maintien à domicile et qui ne figurent pas comme éléments déductibles dans la
@@ -260,6 +272,10 @@ peuvent concerner :
 
 6
 
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+4
+
 a.
 
 les prestations fournies par les bureaux régionaux de coordination, dont la gestion des procédures
@@ -269,10 +285,6 @@ b.
 
 les prestations des fournisseurs, au bénéfice d'une convention ou d'un accord de collaboration avec
 le SASH.
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-
-4
 
 Art. 10
 
@@ -334,13 +346,6 @@ vigueur.
 
 sont insuffisants pour financer des prestations d'aide au maintien à domicile.
 
-3 L'opportunité de l'octroi de l'aide et le montant alloué sont examinés au cas par cas, sur la base d'une
-
-attestation d'un centre-médico-social ou d'un organisme reconnu. Cette attestation fixe les prestations
-avec le volume d'heures nécessaires ainsi que les frais effectifs du projet de maintien à domicile à la
-charge du bénéficiaire, sur la base d'une évaluation de ses besoins et de ses ressources.
-4 La demande d'aide, munie des pièces nécessaires, est remise au SASH par les organismes reconnus.
-
 6
 1
 
@@ -348,6 +353,13 @@ Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
 Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
 
 5
+
+3 L'opportunité de l'octroi de l'aide et le montant alloué sont examinés au cas par cas, sur la base d'une
+
+attestation d'un centre-médico-social ou d'un organisme reconnu. Cette attestation fixe les prestations
+avec le volume d'heures nécessaires ainsi que les frais effectifs du projet de maintien à domicile à la
+charge du bénéficiaire, sur la base d'une évaluation de ses besoins et de ses ressources.
+4 La demande d'aide, munie des pièces nécessaires, est remise au SASH par les organismes reconnus.
 
 Art. 15
 
@@ -410,6 +422,12 @@ individuelles.
 
 3 La liste des CAT fait l'objet d'une directive édictée par le SASH, d'entente avec le SSP.
 
+6
+
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+6
+
 Art. 17
 
 Modalités de financement (Art. 15 loi) 2, 6
@@ -417,14 +435,6 @@ Modalités de financement (Art. 15 loi) 2, 6
 1 Les prestations dispensées en CAT sont financées par un subventionnement cantonal ainsi que par
 
 les personnes accueillies, sous réserve de l'alinéa 3.
-
-6
-2
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
-
-6
 
 2 Les modalités de financement de la subvention font l'objet d'une directive édictée par le SASH,
 
@@ -450,29 +460,125 @@ représentent. A défaut, le Conseil d'Etat fixe ces participations par voie d'a
 [H] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 
 Section III
+
+Logement adapté avec accompagnement et logement supervisé
+6, 8
+
 Art. 18
 
-Logement protégé et supervisé 6
-Bénéficiaires de logements protégés (Art. 16 loi) 2, 6
+Bénéficiaires de logement adapté avec accompagnement (Art. 16 loi) 2, 6, 8
 
-1 Le logement protégé est en principe réservé aux personnes dépendantes, qui le nécessitent, sur la
+1 Les bénéficiaires de LADA sont des locataires qui le nécessitent en raison notamment de l'âge, d'un
 
-base d'une évaluation de leur situation par une commission d'attribution et de suivi des locataires
-composée des partenaires concernés de la région, parmi lesquels le Bureau régional d'information et
-d'orientation (ci-après : BRIO) ou le CMS.
+handicap, de difficultés motrices, de besoin de soutien social et de contact ou de besoin de sécurité.
+2 Une directive peut préciser d'autres critères médico-sociaux pertinents.
+
+Art. 18a
+
+Procédure d'attribution et de suivi des LADA 8
+
+1 Les LADA sont attribués, sur la base d'une évaluation de la situation du bénéficiaire, par une
+
+commission d'attribution et de suivi des locataires (ci-après COMAT) composée notamment du Bureau
+régional d'information et d'orientation (ci-après BRIO), du propriétaire du LADA ou son représentant et,
+si distinct, du prestataire de service.
+2 Les personnes intéressées à intégrer un LADA remplissent un formulaire d'inscription type établi par
+
+la direction.
+
+2
+6
+8
+
+Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+Modifié par le règlement du 12.11.2025 entré en vigueur le 01.11.2025
+
+7
+
+3 La COMAT s'assure du suivi des locataires en LADA, en particulier de l'adéquation entre leurs besoins
+
+et les prestations fournies. Au besoin, la COMAT propose notamment des alternatives au LADA ou des
+compléments de prestations.
+4 Une directive précise notamment les modalités d'évaluation et la procédure d'attribution du LADA au
+
+locataire.
+
+Art. 18b
+
+Tâches des BRIO (Art. 16b loi) 8
+
+1 Les tâches des BRIO et le financement de celles-ci sont précisés dans une directive. Afin d'alimenter
+
+le suivi et le monitoring du dispositif des LADA, le BRIO utilise un formulaire d'évaluation validé par la
+direction.
+2 Un accord de collaboration portant sur le fonctionnement de la COMAT est signé entre le BRIO, le
+
+propriétaire et, si distinct, le prestataire de services et la direction. Cette dernière établit un accord type
+minimal de collaboration.
+3 Le BRIO analyse la situation globale de la personne, en collaborant étroitement avec tous les
+
+partenaires déjà actifs dans la situation, notamment avec l'AVASAD, les OSAD privées et les infirmières
+indépendantes.
+4 Les BRIO collaborent avec des partenaires non labelisés au sens de l'article 16a de la loi, qui en font la
+
+demande. Cette collaboration volontaire s'effectue notamment aux conditions suivantes :
+a.
+
+le partenaire privé est actif dans une mission similaire aux LADA ;
+
+b.
+
+le partenaire privé intègre le BRIO au sein de sa COMAT et signe un accord de collaboration tel que
+défini à l'alinéa 2.
+
+5 Les modalités de la collaboration citées à l'alinéa 3 sont précisées dans une directive.
+
+Art. 18c
+
+Formation continue des professionnels travaillant dans les LADA (art. 16a al. 1er
+lettre d loi) 8
+
+1 Afin de délivrer des prestations adéquates et de qualité, les professionnels travaillant dans les LADA,
+
+en particulier les référents sociaux bénéficient de formations continues.
+
+2 La direction développe un catalogue de formation en collaboration avec les partenaires du dispositif
+
+LADA.
 
 Art. 19
 
-Prestations spécifiques au logement protégé (Art. 16 loi) 6
+Prestations spécifiques au LADA (Art. 16 loi) 6, 8
 
-1 Les prestations spécifiques au logement protégé sont la mise à disposition d'un encadrement
+1 Le référent social propose un accompagnement sécurisant, social et des animations au sein
 
-sécuritaire ou socio-éducatif de proximité, de locaux communautaires, l'accompagnement social et
-l'animation, ainsi que les prestations courantes à domicile (aide au ménage, repas).
-2 L'aide et les soins fournis aux locataires sont dispensés par une OSAD.
-3 Un contrat entre l'OSAD, le locataire et, le cas échéant, le bailleur, précise les modalités de fourniture
+d'espaces communautaires accessibles aux locataires en tout temps.
 
-des prestations ainsi que les droits et les devoirs des parties.
+2 Le cahier des charges minimal du référent social est précisé dans une directive.
+3 L'aide et les soins sont dispensés par l'AVASAD, une OSAD privée ou une infirmière indépendante
+
+reconnue par le département et librement choisie par le locataire.
+8
+6
+
+Modifié par le règlement du 12.11.2025 entré en vigueur le 01.11.2025
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+8
+
+4 Des échanges d'informations entre le prestataire de services en LADA et l'AVASAD, les OSAD privées
+
+ou les infirmières indépendantes sont réalisés avec le consentement du locataire.
+
+5 Le locataire signe un bail à loyer couplé à un contrat de prestations qui précise notamment les
+
+prestations délivrées au sein du LADA, les coûts, les modalités de fourniture des prestations, de
+facturation et de remboursement par les régimes sociaux, ainsi que les droits et les devoirs des parties.
+6 Une directive précise notamment les prestations précitées, les modalités de calcul du coût reconnu à
+
+la charge du locataire autonome financièrement ou des régimes sociaux ainsi que les modalités de
+facturation.
 
 Art. 19a
 
@@ -481,14 +587,6 @@ Bénéficiaires et responsables de logements supervisés 6
 1 Le logement supervisé est en principe réservé aux personnes souffrant de troubles psychiques qui le
 
 nécessitent.
-
-6
-2
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
-
-7
 
 2 Il est placé sous la responsabilité d'un établissement psycho-social médicalisé (ci-après : EPSM),
 
@@ -519,21 +617,31 @@ réhabilitation sociale à domicile par du personnel formé à ce mode de prise 
 
 Art. 21
 
-L'encadrement sécuritaire
+... 8
 
-1 Les prestations d'encadrement sécuritaire consistent principalement en un équipement adéquat et
-
-une surveillance régulière assurée par une personne de référence, responsable de mobiliser le service
-compétent en cas de besoin.
+1 ...
 
 Art. 22
 
-Aide individuelle (Art. 17 loi)
+Aide individuelle (Art. 17 loi) 8
 
 1 L'octroi de l'aide individuelle par les PC AVS/AI ou au titre de la loi[A] , s'effectue sur la base d'une
 
 convention dans laquelle sont précisées les tarifs des prestations reconnues au sens des articles 19 et
 suivants.
+
+6
+8
+
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+Modifié par le règlement du 12.11.2025 entré en vigueur le 01.11.2025
+
+9
+
+2 Des directives fixent notamment les modalités d'octroi de l'aide et de remboursement par les régimes
+
+sociaux des prestations délivrées en LADA.
+
 [A] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 
 Section IV
@@ -551,13 +659,6 @@ C).
 dépendantes, momentanément affaiblies (âgées, malades, handicapées ou souffrant de troubles
 psychiques). Il vise également à soulager l'entourage qui soutient la personne âgée ou handicapée. Il
 permet par ailleurs la transition entre la sortie de l'hôpital et le retour à domicile.
-
-6
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-
-8
-
 3 Il ne s'apparente pas à un séjour de vacances, de convalescence, à un séjour à l'essai ou à un séjour
 
 en attente de placement dans un établissement.
@@ -598,8 +699,15 @@ disposition des lits de court séjour, l'Etat contribue à son financement.
 2 Les tarifs journaliers du court séjour incluent :
 
 a.
+6
+2
 
 la participation aux charges mobilières et immobilières ;
+
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
+
+10
 
 b.
 
@@ -621,15 +729,6 @@ informe l'établissement qu'il doit alors facturer l'entier du prix de journée.
 réalisée, afin de compenser les coûts administratifs induits par le mouvement des résidents et la
 baisse consécutive du taux d'occupation. Le montant du subside incitatif est défini dans la convention
 socio-hôtelière, ou, à défaut, par le Conseil d'Etat.
-
-6
-2
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
-
-9
-
 4 L'Etat peut verser un montant supplémentaire aux établissements qui mettent à disposition un
 
 nombre significatif de lits strictement dédiés au court séjour et gérés par un BRIO ou un
@@ -653,6 +752,9 @@ Conditions (Art. 20 loi) 2
 1 Tout organisme fournissant des prestations reconnues au sens de l'article 10 de la loi[A] et au bénéfice
 
 d'une subvention cantonale, doit passer une convention avec l'Etat qui définit clairement :
+
+2
+
 a.
 
 les objectifs de la convention ;
@@ -689,6 +791,10 @@ i.
 
 la validité et les modalités de dénonciation ou de renouvellement de la convention ;
 
+Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
+
+11
+
 j.
 
 les charges induites par l'activité dans le cadre de l'octroi des prestations d'aide et de maintien à
@@ -700,12 +806,6 @@ fonctionnement requis par le SASH.
 figurent aux articles 36, 39 et 40 de la loi.
 
 [A] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
-
-2
-
-Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
-
-10
 
 Titre III
 
@@ -747,6 +847,12 @@ fixant les émoluments en matière administrative.
 
 [A] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 
+6
+
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+12
+
 Art. 28a
 
 Conditions minimales de travail (art. 23 loi) 5, 6
@@ -760,14 +866,6 @@ et CCT-Sociale), ainsi qu'à la formation continue et au développement des comp
 3 Le SASH peut déléguer à un organe de révision le contrôle des conditions minimales de travail ; dans
 
 ce cas, les coûts du contrôle sont mis à la charge du HNM ou de la PPS.
-
-6
-5
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-Modifié par le règlement du 08.06.2016 entré en vigueur le 01.05.2016
-
-11
 
 Chapitre II
 Art. 29
@@ -818,14 +916,19 @@ formation, travail ou occupation.
 3 Le standard socio-éducatif peut prévoir des différences selon la mission de l'EPSM.
 4 Le standard socio-éducatif des EPSM est distinct de celui des PPS.
 
+5
+6
+
+Modifié par le règlement du 08.06.2016 entré en vigueur le 01.05.2016
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+13
+
 Art. 30
 
 Appui social (Art. 27 loi) 2, 6
 
 1 Au sens de l'article 27 de la loi[A] , le SASH est en particulier compétent pour :
-
-6
-2
 
 a.
 
@@ -841,11 +944,6 @@ c.
 
 coordonner ou effectuer les démarches nécessaires lorsque les résidents ou leurs répondants ne
 sont manifestement pas à même de le faire ;
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
-
-12
 
 d.
 
@@ -886,6 +984,14 @@ d'une convention passée entre le département et les associations représentant
 résidents et des régimes sociaux, lors d'hébergement dans les établissements médico-sociaux,
 les homes non médicalisés et les pensions psycho-sociales (RI 810.00.270618.1)
 
+2
+6
+
+Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+14
+
 Art. 32
 
 Tarifs journaliers en HNM et en PPS 6
@@ -909,14 +1015,6 @@ sont fixés par le Conseil d'Etat par voie d'arrêté[I] .
 
 résidents et des régimes sociaux, lors d'hébergement dans les établissements médico-sociaux,
 les homes non médicalisés et les pensions psycho-sociales (RI 810.00.270618.1)
-
-2
-6
-
-Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-
-13
 
 Section II
 Art. 34
@@ -960,6 +1058,12 @@ sur les PC AVS ou AI[F] . En particulier, lors de situation de couple hébergé 
 4 Dans les cas dignes d'intérêt ou pour des motifs d'équité, le calcul du revenu déterminant tient
 
 compte d'éléments financiers et personnels réels qui peuvent s'écarter des critères des alinéas 2 et 3.
+6
+
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+15
+
 [F] Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
 
 Art. 37
@@ -979,17 +1083,7 @@ aux ressources.
 cette dernière selon son estimation vénale, est supérieure à :
 a.
 
-6
-2
-7
-
 CHF 30'000.- pour les personnes seules;
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
-Modifié par le règlement du 16.12.2020 entré en vigueur le 01.01.2021
-
-14
 
 b.
 
@@ -1040,6 +1134,16 @@ séjournant en EPSM et en PPS 6
 
 à l'article 39, est en outre conditionnée au fait que la prime d'assurance-maladie du requérant doit être
 égale ou inférieure à la prime de référence cantonale, fixée annuellement par le Conseil d'Etat.
+2
+7
+6
+
+Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
+Modifié par le règlement du 16.12.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+16
+
 2 La garantie particulière doit servir à couvrir des besoins spécifiques des bénéficiaires séjournant en
 
 EPSM ou en PPS, en vue de leur intégration sociale ou professionnelle, de leur éventuelle activité
@@ -1062,13 +1166,6 @@ Aide au couple (Art. 30 loi)
 domicile, le calcul du revenu déterminant tient compte dans une mesure raisonnable et par des
 références comparatives, du niveau de vie antérieur ainsi que du lieu de domicile de ce dernier. L'article
 37 est applicable.
-
-6
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-
-15
-
 [A] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 
 Art. 41
@@ -1101,6 +1198,14 @@ l'article 6a de la loi[A] ne peut excéder le montant mensuel de la
 prestation d'assurance sociale attendue..
 [A] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 
+4
+7
+
+Modifié par le règlement du 07.05.2014 entré en vigueur le 01.01.2014
+Modifié par le règlement du 16.12.2020 entré en vigueur le 01.01.2021
+
+17
+
 Art. 43
 
 Avances à des propriétaires d'avoirs non réalisables (art. 6b loi) 7
@@ -1122,14 +1227,6 @@ des biens-fonds s'opère sur la base de la valeur vénale ou de la valeur de ren
 celle-ci est applicable en vertu des dispositions du droit foncier rural et du droit successoral paysan;
 dans les deux situations, le SASH requiert le préavis d'une institution compétente.
 [A] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
-
-4
-7
-
-Modifié par le règlement du 07.05.2014 entré en vigueur le 01.01.2014
-Modifié par le règlement du 16.12.2020 entré en vigueur le 01.01.2021
-
-16
 
 Chapitre IV
 Art. 44
@@ -1168,6 +1265,12 @@ Traitement de la demande
 
 avant de les transmettre au SASH.
 
+7
+
+Modifié par le règlement du 16.12.2020 entré en vigueur le 01.01.2021
+
+18
+
 2 Les bénéficiaires de l'aide individuelle doivent annoncer tout changement de nature à modifier le droit
 
 à l'aide (notamment état de famille, domicile, montant des ressources, fortune). En collaboration avec
@@ -1194,12 +1297,6 @@ réclamation écrite adressée dans les 30 jours au SASH, sa décision sera déf
 2 Si le requérant a déposé sa réclamation en temps utile, le SASH lui notifie une décision motivée avec
 
 indication du droit, du délai et de l'autorité de recours ; il en informe l'établissement.
-
-2
-
-Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
-
-17
 
 Art. 49
 
@@ -1239,4 +1336,4 @@ entre en vigueur le 1er mai 2006.
 
 Modifié par le règlement du 12.10.2011 entré en vigueur le 01.11.2011
 
-18
+19
