@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Ordonnance du 22 novembre 2017 sur les obligations militaires (OMi)"
 short: "OMi"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-810-20250101-fr-xml-6.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-810-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les obligations militaires
 
 (OMi)
 
-du 22 novembre 2017 (État le 1<sup>er</sup> janvier 2025)
+du 22 novembre 2017 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -2019,7 +2019,8 @@ Peuvent être nommés et incorporés militairement en tant que spécialistes les
 - 4.26 cybersécurité, cyberprotection, cyberdéfense et cryptologie,
 - 4.27 police,
 - 4.28 musique, avec la théorie musicale comme domaine principal;
-- 5. appartiennent à l’état-major Centrale nationale d’alarme du Conseil fédéral.
+- 5. appartiennent à l’état-major Centrale nationale d’alarme du Conseil fédéral;
+- 6. appartiennent à l’état-major Appui à l’engagement du gouvernement.
 
 Annexe 6
 
