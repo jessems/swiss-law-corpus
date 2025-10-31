@@ -4,8 +4,8 @@ sr: "814.711.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/501"
 title: "Verordnung des EDI vom 26. Juni 2020 über die Sachkundebestätigungen und Sachkundenachweise für Veranstaltungen mit Laserstrahlung"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/501/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2020-501-20221201-de-xml-3.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/501/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2020-501-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EDI<br>über die Sachkundebestätigungen <br>und Sachkundenachweise <br>für Veranstaltungen mit Laserstrahlung
 
-vom 26. Juni 2020 (Stand am 1. Dezember 2022)
+vom 26. Juni 2020 (Stand am 1. November 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -39,7 +39,7 @@ Wer Sachkundebestätigungen oder Sachkundenachweise nach Artikel 1 beantragen wi
 Die zur Ausstellung von Sachkundebestätigungen und Sachkundenachweisen nach dem Anhang berechtigten Prüfungsstellen melden dem BAG jährlich bis spätestens 31. Oktober:
 
 - a. eine Prüfungsstatistik, die Aufschluss gibt über die Anteile der erfolgreich und erfolglos abgeschlossenen Prüfungen;
-- b. die Daten der geplanten Ausbildungen und Prüfungen für das Folgejahr.
+- b. ...[^2]
 
 <sup>2</sup> Sie melden dem BAG jeweils nach abgeschlossenen Prüfungen innert einem Monat die Personen mit Vor- und Nachnamen sowie Geburtsdatum, denen eine Sachkundebestätigung oder ein Sachkundenachweis ausgestellt wurde.
 
@@ -75,3 +75,4 @@ Anhang
   - e. Datum und Ort der Prüfung.
 
 [^1]: SR 814.711
+[^2]: Aufgehoben durch Ziff. III der V des EDI vom 19. Sept. 2025, mit Wirkung seit 1. Nov. 2025 (AS 2025 587).
