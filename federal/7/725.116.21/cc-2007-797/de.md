@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Verordnung vom 7. November 2007 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV)"
 short: "MinVV"
 lang: "de"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20250801/de/xml/fedlex-data-admin-ch-eli-cc-2007-797-20250801-de-xml-2.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2007-797-20251101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Verwendung der zweckgebundenen Mineralölsteuer und wei
 
 (MinVV)
 
-vom 7. November 2007 (Stand am 1. August 2025)
+vom 7. November 2007 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -312,21 +312,21 @@ Die Beteiligung des Bundes an einem Agglomerationsprogramm ist auf den von der B
 
 ###### Art. 24 Leistungsvereinbarung
 
-<sup>1</sup> Das UVEK schliesst, gestützt auf die Agglomerationsprogramme und den Finanzbeschluss der Bundesversammlung, nach Anhörung der Eidgenössischen Finanzverwaltung mit der Trägerschaft eine Leistungsvereinbarung ab.
+<sup>1</sup> Das UVEK schliesst, gestützt auf die Agglomerationsprogramme und den Finanzbeschluss der Bundesversammlung, mit der Trägerschaft eine Leistungsvereinbarung ab.[^32]
 
 <sup>2</sup> In der Leistungsvereinbarung sind insbesondere zu regeln: umzusetzende Massnahmen und Massnahmenpakete, Zeitplan, Bundesbeitrag, Anforderungen an die Berichterstattung, Zuständigkeiten und Verantwortlichkeiten, Anpassungsmodalitäten, Regelungen bei Nichterfüllung der Vereinbarung sowie Geltungsdauer.
 
-<sup>3</sup> …[^32]
+<sup>3</sup> …[^33]
 
-<sup>4</sup> Gestützt auf die Leistungsvereinbarung vereinbart das zuständige Bundesamt mit der Trägerschaft die Auszahlungsmodalitäten für die baureifen Massnahmen in der Finanzierungsvereinbarung. Es kann mit der Trägerschaft vereinbaren, dass diese die Massnahmen realisiert und der Bundesbeitrag später ausgerichtet wird (Vorfinanzierung durch die Trägerschaft). Massnahmen mit pauschalem Bundesbeitrag und Kleinmassnahmen müssen zum Zeitpunkt des Abschlusses der Finanzierungsvereinbarung noch nicht baureif sein.[^33]
+<sup>4</sup> Gestützt auf die Leistungsvereinbarung vereinbart das zuständige Bundesamt mit der Trägerschaft die Auszahlungsmodalitäten für die baureifen Massnahmen in der Finanzierungsvereinbarung. Es kann mit der Trägerschaft vereinbaren, dass diese die Massnahmen realisiert und der Bundesbeitrag später ausgerichtet wird (Vorfinanzierung durch die Trägerschaft). Massnahmen mit pauschalem Bundesbeitrag und Kleinmassnahmen müssen zum Zeitpunkt des Abschlusses der Finanzierungsvereinbarung noch nicht baureif sein.[^34]
 
-<sup>4bis</sup> Die letzte Auszahlung der Bundesbeiträge für Pakete von Kleinmassnahmen muss spätestens am 30. November des neunten Jahres nach der Verabschiedung des entsprechenden Bundesbeschlusses zum Programm Agglomerationsverkehr beantragt werden.[^34]
+<sup>4bis</sup> Die letzte Auszahlung der Bundesbeiträge für Pakete von Kleinmassnahmen muss spätestens am 30. November des neunten Jahres nach der Verabschiedung des entsprechenden Bundesbeschlusses zum Programm Agglomerationsverkehr beantragt werden.[^35]
 
-<sup>5</sup> Geht die Zahlung an ein Unternehmen im Sinne des Eisenbahngesetzes vom 20. Dezember 1957[^35], so können bedingt rückzahlbare, zinslose Darlehen gewährt werden.
+<sup>5</sup> Geht die Zahlung an ein Unternehmen im Sinne des Eisenbahngesetzes vom 20. Dezember 1957[^36], so können bedingt rückzahlbare, zinslose Darlehen gewährt werden.
 
-<sup>6</sup> …[^36]
+<sup>6</sup> …[^37]
 
-###### Art. 24a[^37] Verlängerung der Leistungsvereinbarung für Massnahmen von Agglomerationsprogrammen der ersten oder zweiten Generation
+###### Art. 24a[^38] Verlängerung der Leistungsvereinbarung für Massnahmen von Agglomerationsprogrammen der ersten oder zweiten Generation
 
 <sup>1</sup>
 
@@ -337,16 +337,16 @@ Auf Antrag eines Kantons kann das ARE die Geltungsdauer der Leistungsvereinbarun
 
 <sup>2</sup> Eine Massnahme ist von zentraler Bedeutung, wenn sie das Verkehrssystem der gesamten beitragsberechtigten Stadt oder Agglomeration oder bedeutender Teile davon erheblich verbessert.
 
-###### Art. 24b[^38] Vorfinanzierung durch die Trägerschaft
+###### Art. 24b[^39] Vorfinanzierung durch die Trägerschaft
 
 <sup>1</sup>
 
 Die Vorfinanzierung durch die Trägerschaft kann vereinbart werden, wenn:
 
-- a.[^39] das Agglomerationsprogramm im entsprechenden Bundesbeschluss zum Programm Agglomerationsverkehr die Massnahme enthält;
+- a.[^40] das Agglomerationsprogramm im entsprechenden Bundesbeschluss zum Programm Agglomerationsverkehr die Massnahme enthält;
 - b. die Vorfinanzierung den Bundesbeitrag für eine einzelne Massnahme oder ein Massnahmenpaket betrifft;
 - c. die Massnahme oder das Massnahmenpaket den Grundgedanken des Agglomerationsprogramms und insbesondere die im Agglomerationsprogramm festgehaltene Prioritätensetzung respektiert;
-- d.[^40] die Finanzierungsvereinbarung vorsieht, dass sich der Termin für die Auszahlung des Bundesbeitrags nach den finanziellen Rahmenbedingungen des Fonds für die Nationalstrassen und den Agglomerationsverkehr richtet; und
+- d.[^41] die Finanzierungsvereinbarung vorsieht, dass sich der Termin für die Auszahlung des Bundesbeitrags nach den finanziellen Rahmenbedingungen des Fonds für die Nationalstrassen und den Agglomerationsverkehr richtet; und
 - e. die Finanzierungsvereinbarung vorsieht, dass die Zinsen, die der Trägerschaft durch die Vorfinanzierung entstehen, vom Bund nicht übernommen werden.
 
 <sup>2</sup> Das zuständige Bundesamt bestimmt den Termin für die Ausrichtung des Bundesbeitrags. Der Termin wird in der Finanzierungsvereinbarung festgelegt.
@@ -393,7 +393,7 @@ Massgebend für die Strassenlängen sind die neuesten Angaben über:
 
 ###### Art. 30 Strassenlasten
 
-<sup>1</sup> Als Strassenlasten gelten die Ausgaben der Kantone für die Haupt- und Kantonsstrassen und für die übrigen dem Motorfahrzeugverkehr geöffneten Strassen sowie die Ausgaben der Kantone nach Anhang 1 NSV[^41] für die Fertigstellung des beschlossenen Nationalstrassennetzes. Massgebend sind die letzten drei Jahre, für die statistische Daten verfügbar sind.
+<sup>1</sup> Als Strassenlasten gelten die Ausgaben der Kantone für die Haupt- und Kantonsstrassen und für die übrigen dem Motorfahrzeugverkehr geöffneten Strassen sowie die Ausgaben der Kantone nach Anhang 1 NSV[^42] für die Fertigstellung des beschlossenen Nationalstrassennetzes. Massgebend sind die letzten drei Jahre, für die statistische Daten verfügbar sind.
 
 <sup>2</sup> Als Ausgaben gelten die gemäss Strassenrechnung geleisteten Aufwendungen für Personal, Verwaltung, Bau und Ausbau, Betrieb und Unterhalt, Verkehrssignalisation und Verkehrsregelung.
 
@@ -427,17 +427,17 @@ Der Anteil für Beiträge an Kantone ohne Nationalstrassen wird wie folgt vertei
 
 <sup>2</sup> Es erlässt Weisungen insbesondere über die Einzelheiten des Zahlungsverkehrs, der Buchhaltung und der Finanzübersichten im Rahmen der Bestimmungen über den Kassen-, Zahlungs- und Buchhaltungsdienst in der Bundesverwaltung.
 
-<sup>3</sup> Es verwaltet den Fonds für die Nationalstrassen und den Agglomerationsverkehr und bestimmt im Einvernehmen mit der Eidgenössischen Finanzverwaltung den Index, das Verfahren und den Nachweis der Teuerung.[^42]
+<sup>3</sup> Es verwaltet den Fonds für die Nationalstrassen und den Agglomerationsverkehr und bestimmt im Einvernehmen mit der Eidgenössischen Finanzverwaltung den Index, das Verfahren und den Nachweis der Teuerung.[^43]
 
-<sup>4</sup> Es erlässt im Einvernehmen mit dem EFD und der EFK die zur Ausführung der Finanzaufsicht erforderlichen Weisungen und sorgt für die Koordination der Kontrolltätigkeit.[^43]
+<sup>4</sup> Es erlässt im Einvernehmen mit dem EFD und der EFK die zur Ausführung der Finanzaufsicht erforderlichen Weisungen und sorgt für die Koordination der Kontrolltätigkeit.[^44]
 
-<sup>5</sup> Das ARE prüft die Agglomerationsprogramme, bereitet die Leistungsvereinbarungen vor und überprüft periodisch deren Einhaltung.[^44]
+<sup>5</sup> Das ARE prüft die Agglomerationsprogramme, bereitet die Leistungsvereinbarungen vor und überprüft periodisch deren Einhaltung.[^45]
 
 ###### Art. 33 Übergangsbestimmungen
 
 <sup>1</sup>
 
-Bei nicht übertragenen Grundstücken und Bauwerken nach Artikel 56 Absätze 3 und 4 NSV[^45] gilt bezüglich Entschädigung folgende Regelung:
+Bei nicht übertragenen Grundstücken und Bauwerken nach Artikel 56 Absätze 3 und 4 NSV[^46] gilt bezüglich Entschädigung folgende Regelung:
 
 - a. Bei Grundstücken ist der Bund in der Höhe seines Anteils beim Erwerb des Grundstücks zu entschädigen.
 - b. Bei Bauwerken erfolgt die Entschädigung anteilsmässig aufgrund des seinerzeitigen prozentualen Anteils an den Baukosten des Bauwerks. Massgebend ist der Zeitwert des Bauwerks.
@@ -455,7 +455,7 @@ Bei nicht übertragenen Grundstücken und Bauwerken nach Artikel 56 Absätze 3 u
 
 <sup>7</sup> Die Beteiligung des Bundes an den Sozialplänen der Kantone beträgt 50 Prozent der Kosten der Kantone, maximal jedoch 50 Prozent des Jahresgrundlohnes pro betroffene Person. Bei vorzeitiger Pensionierung beträgt die Beteiligung maximal 50 Prozent des doppelten Jahresgrundlohnes. Für Kosten, welche vor dem 1. Juli 2007 und nach dem 1. Januar 2011 anfallen, entfällt die Beteiligung.
 
-###### Art. 33a[^46] Übergangsbestimmung zur Änderung vom 22. November 2017
+###### Art. 33a[^47] Übergangsbestimmung zur Änderung vom 22. November 2017
 
 Für die Begleitung von Projekten des Schienenverkehrs beziehungsweise Projekten des öffentlichen Verkehrs, für die der Bund die Freigabe der Mittel vor dem 1. Januar 2016 beschlossen hat, bleibt das Bundesamt für Verkehr zuständig.
 
@@ -463,15 +463,15 @@ Für die Begleitung von Projekten des Schienenverkehrs beziehungsweise Projekten
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 9. November 1965[^47] betreffend die Aufsicht über Bau und Unterhalt der Nationalstrassen;
-- 2. Verordnung vom 8. April 1987[^48] über die Hauptstrassen;
-- 3. Verordnung vom 25. April 1990[^49] über Beiträge an strassenverkehrsbedingte Massnahmen gemäss Luftreinhalte-Verordnung;
-- 4. Verordnung vom 9. Dezember 1985[^50] über die Verteilung der nicht werkgebundenen Mineralölsteueranteile;
-- 5. Verkehrstrennungsverordnung vom 6. November 1991[^51].
+- 1. Verordnung vom 9. November 1965[^48] betreffend die Aufsicht über Bau und Unterhalt der Nationalstrassen;
+- 2. Verordnung vom 8. April 1987[^49] über die Hauptstrassen;
+- 3. Verordnung vom 25. April 1990[^50] über Beiträge an strassenverkehrsbedingte Massnahmen gemäss Luftreinhalte-Verordnung;
+- 4. Verordnung vom 9. Dezember 1985[^51] über die Verteilung der nicht werkgebundenen Mineralölsteueranteile;
+- 5. Verkehrstrennungsverordnung vom 6. November 1991[^52].
 
 ###### Art. 35 Änderung bisherigen Rechts
 
-…[^52]
+…[^53]
 
 ###### Art. 36 Inkrafttreten
 
@@ -909,24 +909,25 @@ Anhang 6
 [^29]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
 [^30]: Eingefügt durch Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
 [^31]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
-[^32]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6801).
-[^33]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
-[^34]: Eingefügt durch Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
-[^35]: SR 742.101
-[^36]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6801).
-[^37]: Eingefügt durch Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
-[^38]: Ursprünglich: Art. 24a. Eingefügt durch Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 491).
-[^39]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
+[^32]: Fassung gemäss Ziff. I 4 der V vom 27. Aug. 2025 über die Aufhebung des Erfordernisses der Zustimmung oder der Anhörung des EFD oder der ESTV betreffend zwölf Subventionen, in Kraft seit 1. Nov. 2025 (AS 2025 550).
+[^33]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6801).
+[^34]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
+[^35]: Eingefügt durch Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
+[^36]: SR 742.101
+[^37]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6801).
+[^38]: Eingefügt durch Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
+[^39]: Ursprünglich: Art. 24a. Eingefügt durch Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 491).
 [^40]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^41]: SR 725.111
-[^42]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^43]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
-[^44]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017 (AS 2017 6801). Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
-[^45]: SR 725.111
-[^46]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^47]: [AS 1965 1009]
-[^48]: [AS 1987 725, 1278; 1996 2243, 3393 Anhang Ziff. 6 Bst. a; 1999 2204 Ziff. II, 2387 Ziff. I 3]
-[^49]: [AS 1990 695; 1996 3393 Anhang Ziff. 6 Bst. b; 1997 1586; 2004 4623 Ziff. II]
-[^50]: [AS 1985 1967; 1995 1327; 1996 3393 Anhang Ziff. 6 Bst. c]
-[^51]: [AS 1991 2404; 1996 3393 Anhang Ziff. 6 Bst. d; 1997 1599; 2004 4625]
-[^52]: Die Änd. kann unter AS 2007 5987 konsultiert werden.
+[^41]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
+[^42]: SR 725.111
+[^43]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
+[^44]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
+[^45]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017 (AS 2017 6801). Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
+[^46]: SR 725.111
+[^47]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
+[^48]: [AS 1965 1009]
+[^49]: [AS 1987 725, 1278; 1996 2243, 3393 Anhang Ziff. 6 Bst. a; 1999 2204 Ziff. II, 2387 Ziff. I 3]
+[^50]: [AS 1990 695; 1996 3393 Anhang Ziff. 6 Bst. b; 1997 1586; 2004 4623 Ziff. II]
+[^51]: [AS 1985 1967; 1995 1327; 1996 3393 Anhang Ziff. 6 Bst. c]
+[^52]: [AS 1991 2404; 1996 3393 Anhang Ziff. 6 Bst. d; 1997 1599; 2004 4625]
+[^53]: Die Änd. kann unter AS 2007 5987 konsultiert werden.
