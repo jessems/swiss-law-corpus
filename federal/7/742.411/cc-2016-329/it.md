@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/329"
 title: "Ordinanza del 25 maggio 2016 concernente il trasporto di merci da parte di imprese ferroviarie e di navigazione (Ordinanza sul trasporto di merci, OTM)"
 short: "OTM"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2016-329-20250101-it-xml-6.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2016-329-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente il trasporto di merci da parte <br>di imprese ferrovia
 
 (Ordinanza sul trasporto di merci, OTM)
 
-del 25 maggio 2016 (Stato 1° gennaio 2025)
+del 25 maggio 2016 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -193,7 +193,7 @@ Le domande concernenti progetti con un volume di investimenti superiore a cinque
 
 <sup>1</sup> L’UFT assegna i contributi d’investimento mediante decisione. Nella decisione stabilisce l’aliquota del contributo, i costi computabili e l’importo massimo dell’aiuto finanziario.
 
-<sup>2</sup> Se i contributi d’investimento superano i cinque milioni di franchi, l’UFT decide d’intesa con l’Amministrazione federale delle finanze (AFF).
+<sup>2</sup> ...[^7]
 
 <sup>3</sup> Il termine per l’inizio dei lavori è fissato di regola a tre anni dopo il passaggio in giudicato della decisione di assegnazione. L’assegnazione decade se il richiedente non inizia i lavori entro il termine fissato. In casi motivati, l’UFT può prorogare il termine di due anni al massimo.
 
@@ -217,7 +217,7 @@ I contributi d’investimento sono esigibili sei mesi dopo la presentazione del 
 
 <sup>3</sup> L’UFT esige la restituzione integrale o parziale dei contributi d’investimento se non è garantito l’accesso non discriminatorio all’impianto sovvenzionato.
 
-<sup>4</sup> In casi di rigore, d’intesa con l’AFF, può rinunciare integralmente o parzialmente a esigere la restituzione.
+<sup>4</sup> In casi di rigore, d’intesa con l’Amministrazione federale delle finanze, può rinunciare integralmente o parzialmente a esigere la restituzione.[^8]
 
 <sup>5</sup> Gli importi restituiti devono essere impiegati per le esigenze del traffico stradale. La loro destinazione è stabilita conformemente all’articolo 3 LUMin.
 
@@ -225,11 +225,11 @@ I contributi d’investimento sono esigibili sei mesi dopo la presentazione del 
 
 ###### Art. 15 Traffico combinato transalpino
 
-<sup>1</sup> Nel traffico combinato transalpino non accompagnato, su distanze superiori a 600 chilometri, e nel traffico combinato transalpino accompagnato, la Confederazione indennizza alle imprese di trasporto ferroviario e a terzi i costi non coperti delle offerte di trasporto da essa ordinate ed effettivamente fornite.[^7]
+<sup>1</sup> Nel traffico combinato transalpino non accompagnato, su distanze superiori a 600 chilometri, e nel traffico combinato transalpino accompagnato, la Confederazione indennizza alle imprese di trasporto ferroviario e a terzi i costi non coperti delle offerte di trasporto da essa ordinate ed effettivamente fornite.[^9]
 
 <sup>2</sup> L’UFT determina le scadenze delle singole fasi della procedura di ordinazione e le aliquote massime dei contributi.
 
-<sup>2bis</sup> Nel traffico combinato transalpino non accompagnato, su distanze inferiori a 600 chilometri, la Confederazione può versare un'indennità forfettaria per spedizione. Tale indennità è superiore a quella versata per spedizione su distanze superiori a 600 chilometri. L'UFT stabilisce l'importo dell'indennità per spedizione.[^8]
+<sup>2bis</sup> Nel traffico combinato transalpino non accompagnato, su distanze inferiori a 600 chilometri, la Confederazione può versare un'indennità forfettaria per spedizione. Tale indennità è superiore a quella versata per spedizione su distanze superiori a 600 chilometri. L'UFT stabilisce l'importo dell'indennità per spedizione.[^10]
 
 <sup>3</sup> Le imprese di trasporto ferroviario e i terzi che rivendicano il diritto ai contributi d’esercizio presentano ogni anno un’offerta all’UFT.
 
@@ -256,7 +256,7 @@ Se un Cantone ordina un’offerta del trasporto di merci per ferrovia e presenta
 - b. la presentazione di una strategia del traffico merci a livello cantonale o di un programma del traffico merci;
 - c. l’importo del contributo richiesto alla Confederazione per il relativo periodo.
 
-<sup>2</sup> Se un Cantone ordina un’offerta di trasporto sulla rete ferroviaria a scartamento ridotto, i contributi d’esercizio della Confederazione possono essere aumentati fino a concorrenza della quota percentuale della partecipazione federale secondo l’allegato 3 dell’ordinanza del 16 ott. 2024[^9] sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori (OITRV).[^10]
+<sup>2</sup> Se un Cantone ordina un’offerta di trasporto sulla rete ferroviaria a scartamento ridotto, i contributi d’esercizio della Confederazione possono essere aumentati fino a concorrenza della quota percentuale della partecipazione federale secondo l’allegato 3 dell’ordinanza del 16 ott. 2024[^11] sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori (OITRV).[^12]
 
 <sup>3</sup> L’UFT conclude insieme al Cantone una convenzione con il fornitore delle prestazioni.
 
@@ -272,11 +272,11 @@ Se un Cantone ordina un’offerta del trasporto di merci per ferrovia e presenta
 
 <sup>5</sup> Se i volumi effettivi trasportati annualmente con la nuova offerta di trasporto sono inferiori di oltre il 20 per cento ai volumi definiti nella domanda, il contributo d’esercizio concesso dalla Confederazione può essere decurtato o ne può essere richiesta la parziale restituzione. Il diritto ai contributi d’esercizio decade integralmente in caso di abbandono anticipato della nuova offerta di trasporto.
 
-###### Art. 18 Limite di validità dei contributi d’esercizio e indennità[^11]
+###### Art. 18 Limite di validità dei contributi d’esercizio e indennità[^13]
 
-<sup>1</sup> I contributi d’esercizio e le indennità della Confederazione per le prestazioni nel traffico combinato transalpino non accompagnato sono limitati sino alla fine del 2030.[^12]
+<sup>1</sup> I contributi d’esercizio e le indennità della Confederazione per le prestazioni nel traffico combinato transalpino non accompagnato sono limitati sino alla fine del 2030.[^14]
 
-<sup>2</sup> La Confederazione può partecipare alle ordinazioni dei Cantoni nel traffico merci sulle reti a scartamento ridotto e normale sino alla fine del 2027.[^13]
+<sup>2</sup> La Confederazione può partecipare alle ordinazioni dei Cantoni nel traffico merci sulle reti a scartamento ridotto e normale sino alla fine del 2027.[^15]
 
 <sup>3</sup> Può promuovere nuove offerte del trasporto di merci per ferrovia al più tardi sino alla fine del 2027.
 
@@ -331,7 +331,7 @@ La domanda deve essere corredata delle seguenti informazioni:
 
 <sup>1</sup> Il richiedente presenta all’UFT un rapporto sull’attuazione dell’innovazione tecnica, i risultati pratici e il beneficio effettivo per il trasporto di merci su rotaia.
 
-<sup>2</sup> I contenuti del rapporto non sono considerati segreti professionali, di fabbricazione o d’affari ai sensi della legge del 17 dicembre 2004[^14] sulla trasparenza.
+<sup>2</sup> I contenuti del rapporto non sono considerati segreti professionali, di fabbricazione o d’affari ai sensi della legge del 17 dicembre 2004[^16] sulla trasparenza.
 
 # Sezione 5: Contributi d’investimento e d’esercizio per il trasporto di veicoli stradali accompagnati
 
@@ -339,7 +339,7 @@ La domanda deve essere corredata delle seguenti informazioni:
 
 <sup>1</sup> Se la Confederazione versa contributi d’investimento e d’esercizio per il promovimento del trasporto di veicoli stradali accompagnati (carico autoveicoli), i contributi d’investimento sono accordati sotto forma di mutui rimborsabili o di contributi a fondo perso.
 
-<sup>2</sup> La procedura di ordinazione e di determinazione dei contributi d’esercizio è retta dagli articoli 30–32 e 36–41 OITRV[^15].[^16]
+<sup>2</sup> La procedura di ordinazione e di determinazione dei contributi d’esercizio è retta dagli articoli 30–32 e 36–41 OITRV[^17].[^18]
 
 # Sezione 6: Concessione del raccordo, pianificazione e costruzione di binari di raccordo
 
@@ -382,7 +382,7 @@ Il gestore dell’infrastruttura comunica al raccordato e motiva per scritto med
 
 <sup>1</sup> Le domande di costruzione, modifica e smantellamento di binari di raccordo sottostanno alla verifica dell’UFT ai sensi dell’articolo 13 capoverso 2 LTM. Sottostanno a tale verifica anche le domande di costruzione relative a opere e impianti che si trovano sopra, sotto e vicino a binari di raccordo e che potrebbero compromettere la sicurezza dell’esercizio dei binari di raccordo.
 
-<sup>2</sup> Non sottostanno a tale verifica le domande di costruzione per opere e impianti ai sensi dell’articolo 1*a* dell’ordinanza del 2 febbraio 2000[^17] sulla procedura d’approvazione dei piani di impianti ferroviari (OPAPIF).
+<sup>2</sup> Non sottostanno a tale verifica le domande di costruzione per opere e impianti ai sensi dell’articolo 1*a* dell’ordinanza del 2 febbraio 2000[^19] sulla procedura d’approvazione dei piani di impianti ferroviari (OPAPIF).
 
 <sup>3</sup> I documenti da presentare ai fini della verifica sono definiti nell’articolo 3 capoversi 1 e 2 OPAPIF.
 
@@ -396,11 +396,11 @@ Il gestore dell’infrastruttura comunica al raccordato e motiva per scritto med
 
 <sup>1</sup> L’esercizio e la manutenzione dei binari di raccordo sottostanno alle disposizioni in materia di sicurezza previste dalla legislazione ferroviaria.
 
-<sup>2</sup> Per l’esercizio dei binari di raccordo non sono necessari né un’autorizzazione di sicurezza né un certificato di sicurezza né un sistema di gestione della sicurezza.[^18]
+<sup>2</sup> Per l’esercizio dei binari di raccordo non sono necessari né un’autorizzazione di sicurezza né un certificato di sicurezza né un sistema di gestione della sicurezza.[^20]
 
 ###### Art. 32 Autorizzazione d’esercizio
 
-<sup>1</sup> La domanda per il rilascio dell’autorizzazione d’esercizio deve essere presentata all’UFT al più tardi tre mesi prima della data prevista per la messa in esercizio del binario di raccordo. La documentazione da presentare è retta dall’articolo 8 dell’ordinanza del 23 novembre 1983[^19] sulle ferrovie (Oferr).
+<sup>1</sup> La domanda per il rilascio dell’autorizzazione d’esercizio deve essere presentata all’UFT al più tardi tre mesi prima della data prevista per la messa in esercizio del binario di raccordo. La documentazione da presentare è retta dall’articolo 8 dell’ordinanza del 23 novembre 1983[^21] sulle ferrovie (Oferr).
 
 <sup>2</sup> L’UFT può ritirare l’autorizzazione qualora non sia più garantito un esercizio sicuro del binario di raccordo, segnatamente a causa di una manutenzione lacunosa.
 
@@ -410,11 +410,11 @@ Il gestore dell’infrastruttura comunica al raccordato e motiva per scritto med
 
 <sup>1</sup> I raccordati emanano prescrizioni d’esercizio che garantiscano il funzionamento sicuro dell’esercizio ferroviario sia in caso di esercizio regolare sia in caso di perturbazione.
 
-<sup>2</sup> Nelle prescrizioni d’esercizio prescrivono in particolare l’utilizzo dei dispositivi di protezione individuale e le misure necessarie in caso di evento ai sensi degli articoli 15 e 16 dell’ordinanza del 17 dicembre 2014[^20] concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.
+<sup>2</sup> Nelle prescrizioni d’esercizio prescrivono in particolare l’utilizzo dei dispositivi di protezione individuale e le misure necessarie in caso di evento ai sensi degli articoli 15 e 16 dell’ordinanza del 17 dicembre 2014[^22] concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.
 
 <sup>3</sup> I raccordati che effettuano corse essi stessi emanano le prescrizioni d’esercizio necessarie a garantire un esercizio sicuro sul binario di raccordo.
 
-<sup>4</sup> I raccordati mettono a disposizione dell’UFT le loro prescrizioni d’esercizio tempestivamente, ma almeno tre mesi prima della data prevista per l’entrata in vigore, quale base per l’attività di vigilanza dell’UFT. Le prescrizioni d’esercizio che derogano alle prescrizioni sulla circolazione dei treni emanate dall’UFT in virtù dell’articolo 17 capoverso 3 Lferr[^21] devono essere sottoposte all’UFT per approvazione al più tardi tre mesi prima della data prevista per l’entrata in vigore.
+<sup>4</sup> I raccordati mettono a disposizione dell’UFT le loro prescrizioni d’esercizio tempestivamente, ma almeno tre mesi prima della data prevista per l’entrata in vigore, quale base per l’attività di vigilanza dell’UFT. Le prescrizioni d’esercizio che derogano alle prescrizioni sulla circolazione dei treni emanate dall’UFT in virtù dell’articolo 17 capoverso 3 Lferr[^23] devono essere sottoposte all’UFT per approvazione al più tardi tre mesi prima della data prevista per l’entrata in vigore.
 
 ###### Art. 34 Personale
 
@@ -424,11 +424,11 @@ Il gestore dell’infrastruttura comunica al raccordato e motiva per scritto med
 
 <sup>3</sup> Se la sicurezza dell’esercizio impone particolari esigenze, i raccordati verificano periodicamente le conoscenze del servizio e le condizioni di salute del loro personale.
 
-<sup>4</sup> Le persone che guidano veicoli motore delle ferrovie o che svolgono attività rilevanti per la sicurezza su binari di raccordo sottostanno alle disposizioni d’esecuzione emanate dal DATEC in virtù dell’ordinanza del 4 novembre 2009[^22] sulle attività rilevanti per la sicurezza nel settore ferroviario.
+<sup>4</sup> Le persone che guidano veicoli motore delle ferrovie o che svolgono attività rilevanti per la sicurezza su binari di raccordo sottostanno alle disposizioni d’esecuzione emanate dal DATEC in virtù dell’ordinanza del 4 novembre 2009[^24] sulle attività rilevanti per la sicurezza nel settore ferroviario.
 
 ###### Art. 35 Veicoli
 
-<sup>1</sup> I veicoli che circolano esclusivamente su binari di raccordo sottostanno alle disposizioni d’esecuzione emanate dal DATEC in virtù dell’articolo 81 Oferr[^23].
+<sup>1</sup> I veicoli che circolano esclusivamente su binari di raccordo sottostanno alle disposizioni d’esecuzione emanate dal DATEC in virtù dell’articolo 81 Oferr[^25].
 
 <sup>2</sup> Per tali veicoli non è necessaria un’autorizzazione d’esercizio.
 
@@ -453,7 +453,7 @@ In casi singoli può accordare deroghe alle prescrizioni tecniche e d’esercizi
 
 <sup>2</sup> Sono tenuti ad adattare le costruzioni, gli impianti e i veicoli esistenti alle nuove conoscenze, alle condizioni quadro o alle prescrizioni modificate, se la sicurezza lo esige.
 
-<sup>3</sup> Nel caso degli impianti elettrici, il raccordato è considerato titolare dell’esercizio ai sensi dell’articolo 46 Oferr[^24].
+<sup>3</sup> Nel caso degli impianti elettrici, il raccordato è considerato titolare dell’esercizio ai sensi dell’articolo 46 Oferr[^26].
 
 ###### Art. 38 Assicurazione di responsabilità civile
 
@@ -513,41 +513,43 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 4 novembre 2009[^25] sul promovimento del trasporto di merci per ferrovia;
-- 2. l’ordinanza del 26 febbraio 1992[^26] sui binari di raccordo;
-- 3. l’ordinanza del 4 novembre 2009[^27] sul trasporto di merci per ferrovia o idrovia.
+- 1. l’ordinanza del 4 novembre 2009[^27] sul promovimento del trasporto di merci per ferrovia;
+- 2. l’ordinanza del 26 febbraio 1992[^28] sui binari di raccordo;
+- 3. l’ordinanza del 4 novembre 2009[^29] sul trasporto di merci per ferrovia o idrovia.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^28]
+...[^30]
 
 [^1]: RS 742.41
 [^2]: RS 725.116.2
 [^3]: RS 740.1
-[^4]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 805).
+[^4]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 805).
 [^5]: RS 742.101
-[^6]: Introdotto dal n. I 6 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^7]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 805).
-[^8]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 805).
-[^9]: RS 745.16
-[^10]: Nuovo testo giusta dall’all. 4 n. II 3 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^11]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 805).
-[^12]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 805).
-[^13]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° feb. 2020 (RU 2019 4379).
-[^14]: RS 152.3
-[^15]: RS 745.16
-[^16]: Nuovo testo giusta dall’all. 4 n. II 3 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^17]: RS 742.142.1
-[^18]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 183).
-[^19]: RS 742.141.1
-[^20]: RS 742.161
-[^21]: RS 742.101
-[^22]: RS 742.141.2
-[^23]: RS 742.141.1
-[^24]: RS 742.141.1
-[^25]: [RU 2009 5953]
-[^26]: [RU 1992 573, 1994 10, 2000 741 art. 10 n. 3, 2009 6013]
-[^27]: [RU 2009 6025, 2012 6541 all. 3 n II 1]
-[^28]: Le mod. possono essere consultate alla RU 2016 1859.
+[^6]: Introdotto dalla cifra I n. 6 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^7]: Abrogato dalla cifra I n. 7 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, con effetto al 1° nov. 2025 (RU 2025 550).
+[^8]: Nuovo testo giusta la cifra I n. 7 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, in vigore dal 1° nov. 2025 (RU 2025 550).
+[^9]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 805).
+[^10]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 805).
+[^11]: RS 745.16
+[^12]: Nuovo testo giusta dall’all. 4 cifra II n. 3 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^13]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 805).
+[^14]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 805).
+[^15]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2019, in vigore dal 1° feb. 2020 (RU 2019 4379).
+[^16]: RS 152.3
+[^17]: RS 745.16
+[^18]: Nuovo testo giusta dall’all. 4 cifra II n. 3 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^19]: RS 742.142.1
+[^20]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 183).
+[^21]: RS 742.141.1
+[^22]: RS 742.161
+[^23]: RS 742.101
+[^24]: RS 742.141.2
+[^25]: RS 742.141.1
+[^26]: RS 742.141.1
+[^27]: [RU 2009 5953]
+[^28]: [RU 1992 573, 1994 10, 2000 741 art. 10 n. 3, 2009 6013]
+[^29]: [RU 2009 6025, 2012 6541 all. 3 n II 1]
+[^30]: Le mod. possono essere consultate alla RU 2016 1859.
