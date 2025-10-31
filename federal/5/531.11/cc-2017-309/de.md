@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/309"
 title: "Verordnung vom 10. Mai 2017 über die wirtschaftliche Landesversorgung (VWLV)"
 short: "VWLV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/309/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-309-20220101-de-xml-2.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/309/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2017-309-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die wirtschaftliche Landesversorgung
 
 (VWLV)
 
-vom 10. Mai 2017 (Stand am 1. Januar 2022)
+vom 10. Mai 2017 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -28,27 +28,22 @@ verordnet:
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 1 Hierarchische Unterstellung
+###### Art. 1[^2] Hierarchische Unterstellung
 
-Die Organisation der wirtschaftlichen Landesversorgung ist dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) unterstellt.
+Die Organisation der wirtschaftlichen Landesversorgung (WL) ist dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) unterstellt.
 
-###### Art. 2 Organisation
+###### Art. 2[^3] Organisation
 
-<sup>1</sup> Die oder der Delegierte für wirtschaftliche Landesversorgung (Delegierte/r) leitet die Organisation im Nebenamt.
+<sup>1</sup>
 
-<sup>2</sup>
+Die oder der Delegierte für wirtschaftliche Landesversorgung (Delegierte/-r) leitet:
 
-Ihr oder ihm sind unterstellt:
+- a. das Bundesamt für wirtschaftliche Landesversorgung (BWL);
+- b. die Fachbereiche (Art. 7 Abs. 3).
 
-- a. das Bundesamt für wirtschaftliche Landesversorgung (BWL) als vollamtliches Stabsorgan;
-- b. die Fachbereiche (Art. 7 Abs. 3);
-- c. andere Bundesstellen, soweit sie Aufgaben der wirtschaftlichen Landesversorgung erfüllen (Art. 8 Abs. 1).
+<sup>2</sup> Das BWL stellt den Fachbereichen zur Erfüllung ihrer Aufgaben Geschäftsstellen zur Verfügung.
 
-<sup>3</sup> Zur Erfüllung ihrer Aufgaben stehen den Fachbereichen vollamtliche Geschäftsstellen zur Verfügung.
-
-<sup>4</sup> Die Geschäftsstellen sind administrativ dem BWL zugeordnet; sie unterstehen den Fachbereichsleiterinnen und Fachbereichsleitern.
-
-<sup>5</sup> Die Fachbereichsleiterinnen und Fachbereichsleiter erarbeiten eine Geschäftsordnung und unterbreiten diese der oder dem Delegierten zur Genehmigung.
+<sup>3</sup> Die Fachbereichsleiterinnen und Fachbereichsleiter organisieren und führen ihre Fachbereiche.
 
 ###### Art. 3 Ernennung der Kaderangehörigen
 
@@ -69,13 +64,15 @@ Das WBF regelt nach Anhören des Eidgenössischen Finanzdepartements die finanzi
 
 ## 2. Abschnitt: Aufgaben der Vollzugsorgane
 
-###### Art. 5 Aufgaben der oder des Delegierten
+###### Art. 5[^4] Aufgaben der oder des Delegierten
 
-<sup>1</sup> Die oder der Delegierte legt die Ziele und Prioritäten der Organisation der wirtschaftlichen Landesversorgung fest; sie oder er koordiniert die Tätigkeit der Vollzugsorgane und erteilt ihnen Weisungen.
+<sup>1</sup> Die oder der Delegierte legt die Ziele und Prioritäten der WL fest; sie oder er koordiniert die Tätigkeit der Vollzugsorgane und erteilt ihnen Weisungen.
 
-<sup>2</sup> Sie oder er stellt die Verbindungen zwischen den Organen der wirtschaftlichen Landesversorgung, den Organisationen der Wirtschaft und den Unternehmen sicher.
+<sup>2</sup> Sie oder er stellt die Verbindung zwischen der WL, den Organisationen der Wirtschaft und den Unternehmen sicher.
 
-<sup>3</sup> Sie oder er legt die Organisation des BWL und der Fachbereiche fest. Die Fachbereichsleiterinnen und Fachbereichsleiter sind vorgängig anzuhören.
+<sup>3</sup> Sie oder er legt die Organisation der WL fest; sie oder er hört vorgängig die Fachbereichsleiterinnen und Fachbereichsleiter an.
+
+<sup>4</sup> Bei der Beobachtung der Versorgungslage stützt sie oder er sich auf das Fachwissen und die Erfahrung der Fachbereiche sowie auf die Daten und Erkenntnisse anderer Behörden, der Wirtschaft und der Wissenschaft.
 
 ###### Art. 6 Aufgaben des BWL
 
@@ -83,15 +80,15 @@ Das WBF regelt nach Anhören des Eidgenössischen Finanzdepartements die finanzi
 
 Das BWL ist zuständig für:
 
-- a. die Leitung und Koordination der Rechtsetzungsarbeiten;
-- b. den Erlass von Verfügungen, soweit dies vom Gesetz und den Ausführungsbestimmungen nicht den Organisationen der Wirtschaft oder den Fachbereichen übertragen ist;
-- c. die Behandlung von Beschwerden gegen Verfügungen nach Artikel 46 Absätze 1 und 3 LVG sowie die Führung von Rechtsstreitigkeiten;
-- d. das Pflichtlagerwesen;
-- e. alle finanziellen und administrativen Angelegenheiten der wirtschaftlichen Landesversorgung;
-- f. die Öffentlichkeitsarbeit;
-- g. die Planung von Massnahmen der wirtschaftlichen Landesversorgung;
+- a.[^5] die Vorbereitung von Vorschriften und Massnahmen der WL, gemeinsam mit den Fachbereichen;
+- b.[^6] die Leitung und Koordination der Rechtsetzungsarbeiten;
+- c.[^7] den Erlass von Verfügungen, soweit dies vom Gesetz und den Ausführungsbestimmungen nicht den Organisationen der Wirtschaft oder den Fachbereichen übertragen ist;
+- d.[^8] die Behandlung von Beschwerden gegen Verfügungen nach Artikel 46 Absätze 1 und 3 LVG sowie die Führung von Rechtsstreitigkeiten;
+- e.[^9] das Pflichtlagerwesen;
+- f.[^10] alle finanziellen und administrativen Angelegenheiten der WL;
+- g.[^11] die Öffentlichkeitsarbeit;
 - h. die Ausbildung von Personen, die an der wirtschaftlichen Landesversorgung mitwirken;
-- i. die Koordination der Zusammenarbeit mit anderen Stellen des Bundes, namentlich der Armee, dem Bevölkerungsschutz und anderen Organen der Sicherheitspolitik;
+- i.[^12] die Koordination der Zusammenarbeit innerhalb der WL sowie mit anderen Stellen des Bundes, namentlich der Armee, dem Bevölkerungsschutz und anderen Organen der Sicherheitspolitik;
 - j. die Koordination internationaler Angelegenheiten im Bereich der wirtschaftlichen Landesversorgung;
 - k. die Aufsicht über die Vorbereitungen und den Vollzug von Massnahmen durch die Kantone und die Organisationen der Wirtschaft.
 
@@ -106,7 +103,8 @@ Die Fachbereiche sind zuständig für:
 - a. das Einbringen und Nutzen von Fachwissen und Erfahrungen aus der Wirtschaft sowie wirtschaftlichen Beziehungen für die wirtschaftliche Landesversorgung;
 - b. die Vermittlung von Fachwissen;
 - c. die periodische Lagebeurteilung;
-- d. die Vorbereitung und den Vollzug von Vorschriften und Massnahmen der Organisation der wirtschaftlichen Landesversorgung.
+- d.[^13] die Vorbereitung von Vorschriften und Massnahmen der WL, gemeinsam mit dem BWL;
+- e.[^14] den Vollzug von Vorschriften und Massnahmen der WL, sofern ihnen dieser übertragen wurde.
 
 <sup>2</sup> Sie beobachten und analysieren laufend die Entwicklung der wirtschaftlichen Landesversorgung.
 
@@ -133,14 +131,14 @@ Die oder der Delegierte kann folgende Bundesstellen mit Aufgaben der wirtschaftl
 - d. das Schweizerische Heilmittelinstitut;
 - e. das Bundesamt für Lebensmittelsicherheit und Veterinärwesen;
 - f. die Armeeapotheke;
-- g. das Bundesamt für Zoll und Grenzsicherheit[^2];
+- g. das Bundesamt für Zoll und Grenzsicherheit[^15];
 - h. das Bundesamt für Umwelt;
 - i. das Bundesamt für Verkehr;
 - j. das Bundesamt für Strassen;
 - k. das Bundesamt für Zivilluftfahrt;
 - l. das Bundesamt für Kommunikation;
 - m. das Bundesamt für Energie;
-- n.[^3] die Bundeskanzlei;
+- n.[^16] die Bundeskanzlei;
 - o. den Preisüberwacher.
 
 <sup>2</sup> Soweit die Stellen nach Absatz 1 Aufgaben der wirtschaftlichen Landesversorgung wahrnehmen, sind sie den Fachbereichen gleichgestellt und unterstehen der oder dem Delegierten.
@@ -211,7 +209,7 @@ Das BWL schliesst für die einzelnen Wirtschaftszweige einheitlich lautende Pfli
 Die Pflichtlagerhalter müssen:
 
 - a. im schweizerischen Hoheits- oder Zollgebiet niedergelassen sein; und
-- b. unter Vorbehalt der Vorschriften der Handelsregisterverordnung vom 17. Oktober 2007[^4] im Handelsregister eingetragen sein.
+- b. unter Vorbehalt der Vorschriften der Handelsregisterverordnung vom 17. Oktober 2007[^17] im Handelsregister eingetragen sein.
 
 <sup>2</sup> Sie müssen in ihrem Geschäftszweig dauerhaft tätig sein. Davon ausgenommen sind Unternehmen, die vorwiegend ein Lagerhaltungsgeschäft mit Pflichtlagern betreiben.
 
@@ -310,7 +308,7 @@ Das WBF bestimmt die maximal zulässige Höhe der tarifizierten Garantiefondsbei
 
 ###### Art. 26 Freiwillig angelegte Vorräte
 
-<sup>1</sup> Freiwillig angelegte Vorräte unterstehen keiner vertraglichen Regelung mit Organen der Organisation der wirtschaftlichen Landesversorgung.
+<sup>1</sup> Freiwillig angelegte Vorräte unterstehen keiner vertraglichen Regelung mit der WL.[^18]
 
 <sup>2</sup> Die Verwendung der Vorräte richtet sich nach den allgemeinen Bewirtschaftungsvorschriften.
 
@@ -386,7 +384,7 @@ Die Eigentumsansprüche des Bundes oder des Drittunternehmens am Pflichtlager so
 
 Die Forderungen werden in der folgenden Reihenfolge befriedigt:
 
-- a. Forderungen der Lagerhalter mit einem Retentionsrecht nach Artikel 485 des Obligationenrechts[^5];
+- a. Forderungen der Lagerhalter mit einem Retentionsrecht nach Artikel 485 des Obligationenrechts[^19];
 - b. angemeldete Forderungen des BWL oder des Drittunternehmens unter Berücksichtigung des zugelassenen Forderungsbetrags;
 - c. Forderungen der Garantiefonds und ähnlicher Einrichtungen mit einem dem Anspruch des BWL oder des Drittunternehmens unmittelbar nachgehenden Vorzugsrecht;
 - d. Forderungen anderer Gläubiger mit einem den vorerwähnten Ansprüchen nachgehenden Pfand- oder Retentionsrecht.
@@ -462,29 +460,43 @@ Das WBF, das BWL und die Fachbereiche vollziehen diese Verordnung.
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Organisationsverordnung Landesversorgung vom 6. Juli 1983[^6];
-- 2. Verordnung vom 2. Juli 2003[^7] über Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung;
-- 3. Vorratshaltungsverordnung vom 6. Juli 1983[^8];
-- 4. Verordnung vom 6. Juli 1983[^9] über das Aussonderungs- und Pfandrecht des Bundes an Pflichtlagern;
-- 5. Bundesratsbeschluss vom 12. April 1957[^10] betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen;
-- 6. Vollziehungsverordnung vom 12. April 1957[^11] zum Bundesratsbeschluss betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen;
-- 7. Gebührentarif vom 30. April 1957[^12] zum Bundesratsbeschluss betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen;
-- 8. Bundesratsbeschluss vom 12. April 1957[^13] über den Schutz von Wertpapieren und ähnlichen Urkunden durch vorsorgliche Massnahmen.
+- 1. Organisationsverordnung Landesversorgung vom 6. Juli 1983[^20];
+- 2. Verordnung vom 2. Juli 2003[^21] über Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung;
+- 3. Vorratshaltungsverordnung vom 6. Juli 1983[^22];
+- 4. Verordnung vom 6. Juli 1983[^23] über das Aussonderungs- und Pfandrecht des Bundes an Pflichtlagern;
+- 5. Bundesratsbeschluss vom 12. April 1957[^24] betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen;
+- 6. Vollziehungsverordnung vom 12. April 1957[^25] zum Bundesratsbeschluss betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen;
+- 7. Gebührentarif vom 30. April 1957[^26] zum Bundesratsbeschluss betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen;
+- 8. Bundesratsbeschluss vom 12. April 1957[^27] über den Schutz von Wertpapieren und ähnlichen Urkunden durch vorsorgliche Massnahmen.
 
 ###### Art. 47 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2017 in Kraft.
 
 [^1]: SR 531
-[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^3]: Fassung gemäss Anhang Ziff. 15 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^4]: SR 221.411
-[^5]: SR 220
-[^6]: [AS 1983 950; 2000 2041; 2001 1443; 2002 1514; 2003 2167 Anhang Ziff. 1]
-[^7]: [AS 2003 2167]
-[^8]: [AS 1983 956; 1995 1796; 1996 3279; 2001 1448; 2006 5341; 2012 2579]
-[^9]: [AS 1983 963]
-[^10]: [AS 1957 337; 1958 409; 2006 4705 Ziff. II 43; 2015 5413 Anhang 1 Ziff. 6]
-[^11]: [AS 1957 349]
-[^12]: [AS 1957 379; 1983 476]
-[^13]: [AS 1957 354]
+[^2]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Nov. 2025 (AS 2025 624).
+[^3]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Nov. 2025 (AS 2025 624).
+[^4]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Nov. 2025 (AS 2025 624).
+[^5]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Nov. 2025 (AS 2025 624).
+[^6]: Ursprünglich: Bst. a.
+[^7]: Ursprünglich: Bst. b.
+[^8]: Ursprünglich: Bst. c.
+[^9]: Ursprünglich: Bst. d.
+[^10]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Nov. 2025 (AS 2025 624).
+[^11]: Ursprünglich: Bst. f.
+[^12]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Nov. 2025 (AS 2025 624).
+[^13]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Nov. 2025 (AS 2025 624).
+[^14]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Nov. 2025 (AS 2025 624).
+[^15]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^16]: Fassung gemäss Anhang Ziff. 15 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^17]: SR 221.411
+[^18]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Nov. 2025 (AS 2025 624).
+[^19]: SR 220
+[^20]: [AS 1983 950; 2000 2041; 2001 1443; 2002 1514; 2003 2167 Anhang Ziff. 1]
+[^21]: [AS 2003 2167]
+[^22]: [AS 1983 956; 1995 1796; 1996 3279; 2001 1448; 2006 5341; 2012 2579]
+[^23]: [AS 1983 963]
+[^24]: [AS 1957 337; 1958 409; 2006 4705 Ziff. II 43; 2015 5413 Anhang 1 Ziff. 6]
+[^25]: [AS 1957 349]
+[^26]: [AS 1957 379; 1983 476]
+[^27]: [AS 1957 354]

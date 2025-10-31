@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/309"
 title: "Ordinanza del 10 maggio 2017 sull'approvvigionamento economico del Paese (OAEP)"
 short: "OAEP"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/309/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-309-20220101-it-xml-2.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/309/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2017-309-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’approvvigionamento economico del Paese
 
 (OAEP)
 
-del 10 maggio 2017 (Stato 1° gennaio 2022)
+del 10 maggio 2017 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -28,27 +28,22 @@ ordina:
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 1 Subordinazione gerarchica
+###### Art. 1[^2] Subordinazione gerarchica
 
-L’organizzazione dell’approvvigionamento economico del Paese è subordinata al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR).
+L’organizzazione dell’approvvigionamento economico del Paese (AEP) è subordinata al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR).
 
-###### Art. 2 Organizzazione
+###### Art. 2[^3] Organizzazione
 
-<sup>1</sup> Il delegato all’approvvigionamento economico del Paese (delegato) dirige l’organizzazione a titolo accessorio.
+<sup>1</sup>
 
-<sup>2</sup>
+Il delegato all’approvvigionamento economico del Paese (delegato) dirige:
 
-Sono sottoposti al delegato:
+- a. l’Ufficio federale per l’approvvigionamento economico del Paese (UFAE);
+- b. i settori specializzati (art. 7 cpv. 3).
 
-- a. l’Ufficio federale per l’approvvigionamento economico del Paese (UFAE), in quanto organo di stato maggiore permanente;
-- b. i settori specializzati (art. 7 cpv. 3);
-- c. altri servizi federali, se adempiono compiti di approvvigionamento economico del Paese (art. 8 cpv. 1).
+<sup>2</sup> L’UFAE mette a disposizione dei settori specializzati delle segreterie per l’adempimento dei loro compiti.
 
-<sup>3</sup> Per l’adempimento dei loro compiti i settori specializzati dispongono di segreterie permanenti.
-
-<sup>4</sup> Le segreterie sono aggregate amministrativamente all’UFAE; sono subordinate ai responsabili dei settori specializzati.
-
-<sup>5</sup> I responsabili dei settori specializzati elaborano un regolamento interno che sottopongono per approvazione al delegato.
+<sup>3</sup> I responsabili dei settori specializzati organizzano e dirigono i rispettivi settori.
 
 ###### Art. 3 Nomina dei quadri
 
@@ -69,13 +64,15 @@ Il DEFR disciplina le indennità finanziarie per i quadri che non sono impiegati
 
 ## Sezione 2: Compiti degli organi d’esecuzione
 
-###### Art. 5 Compiti del delegato
+###### Art. 5[^4] Compiti del delegato
 
-<sup>1</sup> Il delegato fissa gli obiettivi e le priorità dell’approvvigionamento economico del Paese; coordina l’attività degli organi d’esecuzione e impartisce loro istruzioni.
+<sup>1</sup> Il delegato fissa gli obiettivi e le priorità dell’AEP; coordina l’attività degli organi d’esecuzione e impartisce loro istruzioni.
 
-<sup>2</sup> Garantisce i collegamenti tra gli organi dell’approvvigionamento economico del Paese, le organizzazioni dell’economia e le imprese.
+<sup>2</sup> Garantisce il collegamento tra l’AEP, le organizzazioni dell’economia e le imprese.
 
-<sup>3</sup> Definisce l’organizzazione dell’UFAE e dei settori specializzati. I responsabili dei settori specializzati devono essere preventivamente consultati.
+<sup>3</sup> Definisce l’organizzazione dell’AEP; consulta preventivamente i responsabili dei settori specializzati.
+
+<sup>4</sup> Nell’osservazione della situazione dell’approvvigionamento si basa sulle competenze e sull’esperienza dei settori specializzati nonché sui dati e sulle informazioni provenienti da altre autorità e dalle cerchie economiche e scientifiche.
 
 ###### Art. 6 Compiti dell’UFAE
 
@@ -83,15 +80,15 @@ Il DEFR disciplina le indennità finanziarie per i quadri che non sono impiegati
 
 L’UFAE è competente per:
 
-- a. dirigere e coordinare i lavori legislativi;
-- b. emanare decisioni, per quanto la legge e le disposizioni d’esecuzione non trasferiscano questo compito alle organizzazioni dell’economia o ai settori specializzati;
-- c. trattare ricorsi contro le decisioni secondo l’articolo 46 capoversi 1 e 3 LAP e stare in giudizio in caso di controversie;
-- d. trattare gli affari concernenti le scorte obbligatorie;
-- e. trattare tutte le questioni finanziarie e amministrative concernenti l’approvvigionamento economico del Paese;
-- f. gestire le pubbliche relazioni;
-- g. pianificare le misure di approvvigionamento economico del Paese;
+- a.[^5] preparare prescrizioni e misure dell’AEP insieme ai settori specializzati;
+- b.[^6] dirigere e coordinare i lavori legislativi;
+- c.[^7] emanare decisioni, per quanto la legge e le disposizioni d’esecuzione non trasferiscano questo compito alle organizzazioni dell’economia o ai settori specializzati;
+- d.[^8] trattare ricorsi contro le decisioni secondo l’articolo 46 capoversi 1 e 3 LAP e stare in giudizio in caso di controversie;
+- e.[^9] trattare gli affari concernenti le scorte obbligatorie;
+- f.[^10] trattare tutte le questioni finanziarie e amministrative concernenti l’AEP;
+- g.[^11] gestire le pubbliche relazioni;
 - h. formare le persone che partecipano all’approvvigionamento economico del Paese;
-- i. coordinare la collaborazione con altri servizi della Confederazione, in particolare l’esercito, la protezione della popolazione e altri organi incaricati della politica di sicurezza;
+- i.[^12] coordinare la collaborazione all’interno dell’AEP e con altri servizi della Confederazione, in particolare l’esercito, la protezione della popolazione e altri organi incaricati della politica di sicurezza;
 - j. coordinare gli affari internazionali nel settore dell’approvvigionamento economico del Paese;
 - k. vigilare sui preparativi e sull’esecuzione delle misure da parte dei Cantoni e delle organizzazioni dell’economia.
 
@@ -106,7 +103,8 @@ I settori specializzati sono competenti per:
 - a. apportare e sfruttare le competenze e l’esperienza dell’economia e la rete di relazioni delle cerchie economiche a favore dell’approvvigionamento economico del Paese;
 - b. garantire la trasmissione di conoscenze;
 - c. valutare periodicamente la situazione;
-- d. preparare ed eseguire prescrizioni e misure decise dall’organizzazione dell’approvvigionamento economico del Paese.
+- d.[^13] preparare prescrizioni e misure dell’AEP insieme all’UFAE;
+- e.[^14] eseguire prescrizioni e misure dell’AEP, se questo compito è stato loro affidato.
 
 <sup>2</sup> Osservano e analizzano regolarmente l’evoluzione dell’approvvigionamento economico del Paese.
 
@@ -133,14 +131,14 @@ Il delegato può affidare compiti di approvvigionamento economico del Paese ai s
 - d. Istituto svizzero per gli agenti terapeutici;
 - e. Ufficio federale della sicurezza alimentare e di veterinaria;
 - f. Farmacia dell’esercito;
-- g. Ufficio federale della dogana e della sicurezza dei confini[^2];
+- g. Ufficio federale della dogana e della sicurezza dei confini[^15];
 - h. Ufficio federale dell’ambiente;
 - i. Ufficio federale dei trasporti;
 - j. Ufficio federale delle strade;
 - k. Ufficio federale dell’aviazione civile;
 - l. Ufficio federale delle comunicazioni;
 - m. Ufficio federale dell’energia;
-- n.[^3] Cancelleria federale;
+- n.[^16] Cancelleria federale;
 - o. Sorvegliante dei prezzi.
 
 <sup>2</sup> I servizi di cui al capoverso 1 sono equiparati ai settori specializzati e subordinati al delegato per quanto svolgano compiti di approvvigionamento economico del Paese.
@@ -211,7 +209,7 @@ L’UFAE conclude con i settori economici interessati contratti per la costituzi
 I proprietari delle scorte obbligatorie devono:
 
 - a essere domiciliati sul territorio nazionale o doganale svizzero; e
-- b. essere iscritti nel registro di commercio, fatte salve le prescrizioni dell’ordinanza del 17 ottobre 2007<sup>[^4]</sup> sul registro di commercio.
+- b. essere iscritti nel registro di commercio, fatte salve le prescrizioni dell’ordinanza del 17 ottobre 2007<sup>[^17]</sup> sul registro di commercio.
 
 <sup>2</sup> Devono esercitare in modo permanente un’attività nel ramo economico interessato. Fanno eccezione le imprese la cui attività principale consiste nel costituire e gestire scorte obbligatorie.
 
@@ -310,7 +308,7 @@ Il DEFR fissa il limite massimo dei contributi ai fondi di garanzia tariffati, i
 
 ###### Art. 26 Scorte costituite volontariamente
 
-<sup>1</sup> Le scorte costituite volontariamente non sottostanno ad alcun regolamento contrattuale con gli organi dell’organizzazione dell’approvvigionamento economico del Paese.
+<sup>1</sup> Le scorte costituite volontariamente non sottostanno ad alcun regolamento contrattuale con l’AEP.[^18]
 
 <sup>2</sup> L’utilizzo delle scorte si basa sulle prescrizioni generali in materia di gestione.
 
@@ -386,7 +384,7 @@ I diritti di proprietà della Confederazione o dell’impresa terza sulla scorta
 
 I crediti sono soddisfatti nell’ordine seguente:
 
-- a. crediti dei depositari garantiti da un diritto di ritenzione secondo l’articolo 485 del Codice delle obbligazioni[^5];
+- a. crediti dei depositari garantiti da un diritto di ritenzione secondo l’articolo 485 del Codice delle obbligazioni[^19];
 - b. crediti notificati dall’UFAE e dall’impresa terza, tenuto conto dell’importo ammesso;
 - c. crediti dei fondi di garanzia e di istituzioni analoghe con diritto di prelazione immediatamente successivo alla pretesa dell’UFAE o dell’impresa terza;
 - d. crediti di altri creditori con diritto di pegno o di ritenzione successivo alle summenzionate pretese.
@@ -462,29 +460,43 @@ Il DEFR, l’UFAE e i settori specializzati eseguono la presente ordinanza.
 
 Sono abrogati:
 
-- 1. l’ordinanza del 6 luglio 1983[^6] sull’organizzazione dell’approvvigionamento economico del Paese;
-- 2. l’ordinanza del 2 luglio 2003[^7] sui provvedimenti preparatori in materia di approvvigionamento economico del Paese;
-- 3. l’ordinanza del 6 luglio 1983[^8] sulla costituzione di scorte;
-- 4. l’ordinanza del 6 luglio 1983[^9] sul diritto di separazione e di pegno della Confederazione per le scorte obbligatorie;
-- 5. il decreto del Consiglio federale del 12 aprile 1957[^10] concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali;
-- 6. l’ordinanza d’esecuzione del 12 aprile 1957[^11] del decreto del Consiglio federale concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali;
-- 7. la tariffa del 30 aprile 1957[^12] delle tasse applicabili al decreto del Consiglio federale concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali;
-- 8. il decreto del Consiglio federale del 12 aprile 1957[^13] concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali.
+- 1. l’ordinanza del 6 luglio 1983[^20] sull’organizzazione dell’approvvigionamento economico del Paese;
+- 2. l’ordinanza del 2 luglio 2003[^21] sui provvedimenti preparatori in materia di approvvigionamento economico del Paese;
+- 3. l’ordinanza del 6 luglio 1983[^22] sulla costituzione di scorte;
+- 4. l’ordinanza del 6 luglio 1983[^23] sul diritto di separazione e di pegno della Confederazione per le scorte obbligatorie;
+- 5. il decreto del Consiglio federale del 12 aprile 1957[^24] concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali;
+- 6. l’ordinanza d’esecuzione del 12 aprile 1957[^25] del decreto del Consiglio federale concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali;
+- 7. la tariffa del 30 aprile 1957 [^26] delle tasse applicabili al decreto del Consiglio federale concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali ;
+- 8. il decreto del Consiglio federale del 12 aprile 1957[^27] concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali.
 
 ###### Art. 47 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2017.
 
 [^1]: RS 531
-[^2]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^3]: Nuovo testo giusta l’all. n. 15 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^4]: RS 221.411
-[^5]: RS 220
-[^6]: [RU 1983 950, 2000 2041, 2001 1443, 2002 1514, 2003 2167 all. n. 1]
-[^7]: [RU 2003 2167]
-[^8]: [RU 1983 956, 1995 1796, 1996 3279, 2001 1448, 2006 5341, 2012 2579]
-[^9]: [RU 1983 963]
-[^10]: [RU 1957 351, 1958 424, 2006 4705 n. II 43, 2015 5413 all. 1 n. 6]
-[^11]: [RU 1957 364]
-[^12]: [RU 1957 393, 1983 476]
-[^13]: [RU 1957 369]
+[^2]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° nov. 2025 (RU 2025 624).
+[^3]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° nov. 2025 (RU 2025 624).
+[^4]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° nov. 2025 (RU 2025 624).
+[^5]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° nov. 2025 (RU 2025 624).
+[^6]: Originaria lett. a.
+[^7]: Originaria lett. b.
+[^8]: Originaria lett. c.
+[^9]: Originaria lett. d.
+[^10]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° nov. 2025 (RU 2025 624).
+[^11]: Originaria lett. f.
+[^12]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° nov. 2025 (RU 2025 624).
+[^13]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° nov. 2025 (RU 2025 624).
+[^14]: Introdotta dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° nov. 2025 (RU 2025 624).
+[^15]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^16]: Nuovo testo giusta l’all. n. 15 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^17]: RS 221.411
+[^18]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° nov. 2025 (RU 2025 624).
+[^19]: RS 220
+[^20]: [RU 1983 950; 2000 2041; 2001 1443; 2002 1514; 2003 2167 all. n. 1]
+[^21]: [RU 2003 2167]
+[^22]: [RU 1983 956; 1995 1796; 1996 3279; 2001 1448; 2006 5341; 2012 2579]
+[^23]: [RU 1983 963]
+[^24]: [RU 1957 351; 1958 424; 2006 4705 cifra II n. 43; 2015 5413 all. 1 n. 6]
+[^25]: [RU 1957 364]
+[^26]: [RU 1957 393; 1983 476]
+[^27]: [RU 1957 369]
