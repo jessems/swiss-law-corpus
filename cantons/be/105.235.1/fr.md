@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "105.235.1"
 title: "Regierungsratsbeschluss über den Beitritt zu den Vollzugsvereinbarungen zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Wechsel der Einwohnergemeinde Moutier zum Kanton Jura"
 lang: "fr"
-version: "2025-10-01"
-source: "https://www.lexfind.ch/tolv/255752/fr"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256132/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34855"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Arrêté du Conseil-exécutif
 concernant l’adhésion aux accords d’exécution entre le canton de Berne
 et la République et Canton du Jura relatifs au transfert de la commune
 municipale de Moutier dans le canton du Jura
-du 27.11.2024 (état au 01.10.2025)
+du 27.11.2024 (état au 01.11.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 30 du concordat des 14 et 15 novembre 2023 entre le canton de
@@ -247,8 +247,40 @@ d’archives *
 105.235.1-16
 
 105.235.1
+Accord d'exécution
 
 4
+Adoption
+
+Entrée en vigueur
+
+N° ROB
+
+N° RSB
+
+Accord d’exécu22.10.2025
+tion n° 17 concernant le domaine
+de la police *
+
+15.11.2025
+
+25-082
+
+105.235.1-17
+
+Accord d’exécu22.10.2025
+tion n° 18 concernant l'accueil et
+l’hébergement
+des personnes relevant du domaine de l’asile
+hébergée dans
+des logements
+privés à Moutier *
+
+01.01.2026
+
+25-083
+
+105.235.1-18
 
 Art. 2 Entrée en vigueur
 1
@@ -455,28 +487,57 @@ Entrée en vigueur
 
 01.10.2025
 
+22.10.2025
+
+01.11.2025
+
+22.10.2025
+
+01.11.2025
+
 Elément
 
 Modification
 
-Art. 1 al. 1, Taintroduit
-bleau, "Accord
+Référence ROB
+
+Art. 1 al. 1, Tableau, "Accord
 d'exécution n° 15
 concernant la reconnaissance des
 concessions de
 force hydraulique
 et d’eau d’usage
 sises sur le territoire de la commune de Moutier"
-Art. 1 al. 1, Taintroduit
-bleau, "Accord
+Art. 1 al. 1, Tableau, "Accord
 d'exécution n° 16
 concernant le
 transfert d’archives"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 17
+concernant le domaine de la police"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 18
+concernant l'accueil et l’hébergement des personnes relevant
+du domaine de
+l’asile hébergée
+dans des logements privés à
+Moutier"
 
-Référence ROB
+introduit
+
 25-064
 
+introduit
+
 25-064
+
+introduit
+
+25-081
+
+introduit
+
+25-081
 
 105.235.1
 
@@ -652,38 +713,68 @@ introduit
 25-064
 
 105.235.1
-Elément
 
 10
+
+Elément
+
 Décision
 
-Art. 1 al. 1, Ta27.08.2025
-bleau, "Accord
+Modification
+
+Référence ROB
+
+27.08.2025
+
+Entrée en vigueur
+01.10.2025
+
+Art. 1 al. 1, Tableau, "Accord
 d'exécution n° 15
 concernant la reconnaissance des
 concessions de
 force hydraulique
 et d’eau d’usage
 sises sur le territoire de la commune de Moutier"
-Art. 1 al. 1, Ta27.08.2025
-bleau, "Accord
+Art. 1 al. 1, Tableau, "Accord
 d'exécution n° 16
 concernant le
 transfert d’archives"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 17
+concernant le domaine de la police"
+Art. 1 al. 1, Tableau, "Accord
+d’exécution n° 18
+concernant l'accueil et l’hébergement des personnes relevant
+du domaine de
+l’asile hébergée
+dans des logements privés à
+Moutier"
 
-Entrée en vigueur
+introduit
+
+25-064
+
+27.08.2025
+
 01.10.2025
-
-Modification
-
-Référence ROB
 
 introduit
 
 25-064
 
-01.10.2025
+22.10.2025
+
+01.11.2025
 
 introduit
 
-25-064
+25-081
+
+22.10.2025
+
+01.11.2025
+
+introduit
+
+25-081
