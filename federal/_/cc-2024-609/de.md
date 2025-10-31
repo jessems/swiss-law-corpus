@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/609"
 title: "Verordnung vom 16. Oktober 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr (ARPV)"
 short: "ARPV"
 lang: "de"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/609/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2024-609-20250501-de-xml.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/609/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2024-609-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Abgeltung und die Rechnungslegung im regionalen Persone
 
 (ARPV)
 
-vom 16. Oktober 2024 (Stand am 1. Mai 2025)
+vom 16. Oktober 2024 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -538,7 +538,7 @@ Für die Finanzierung von Investitionen im regionalen Personenverkehr kann der B
 
 ###### Art. 51 Voraussetzungen und Auflagen
 
-<sup>1</sup> Bürgschaften werden für die Finanzierung von Investitionen gewährt, die abgeltungsberechtigten Leistungen dienen und deren Folgekosten nach Artikel 36 Absatz 1 in die Planrechnung einer Offerte aufgenommen werden dürfen. Über Ausnahmen entscheidet das BAV im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
+<sup>1</sup> Bürgschaften werden für die Finanzierung von Investitionen gewährt, die abgeltungsberechtigten Leistungen dienen und deren Folgekosten nach Artikel 36 Absatz 1 in die Planrechnung einer Offerte aufgenommen werden dürfen. Über Ausnahmen entscheidet das BAV.[^15]
 
 <sup>2</sup> Der Bund kann die Gewährung der Bürgschaften von flankierenden Massnahmen im Verkehrsbereich abhängig machen.
 
@@ -566,7 +566,7 @@ Die Umwandlung ist spätestens drei Monate zum Voraus beim BAV zu beantragen.
 
 <sup>1</sup> Das BAV, die beteiligten Kantone und das Unternehmen schliessen eine Vereinbarung über die Umwandlung oder Sistierung der Rückzahlung des Darlehens ab. Darin legen sie die damit verbundenen Auflagen fest.
 
-<sup>2</sup> Bei der Umwandlung oder Sistierung von rückzahlbaren Darlehen über 10 Millionen Franken handelt das BAV im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
+<sup>2</sup> …[^16]
 
 ## 3. Abschnitt: Beiträge für Innovationen sowie für Investitionen von Seilbahnunternehmen
 
@@ -582,7 +582,7 @@ Die Umwandlung ist spätestens drei Monate zum Voraus beim BAV zu beantragen.
 
 <sup>2</sup> Das BAV regelt die Voraussetzungen und den Prozess der Finanzierung von Investitionen abgeltungsberechtigter Seilbahnunternehmen in einer Richtlinie.
 
-## 4. Abschnitt:[^15] Förderung des grenzüberschreitenden Personenfernverkehrs auf der Schiene
+## 4. Abschnitt:[^17] Förderung des grenzüberschreitenden Personenfernverkehrs auf der Schiene
 
 ###### Art. 58a Finanzielle Förderung
 
@@ -752,7 +752,7 @@ Es legt darin insbesondere fest:
 Unternehmen mit Abgeltungen oder Finanzhilfen von Bund und Kantonen müssen dem BAV und den betreffenden Kantonen innert dreissig Tagen nach der Generalversammlung die von dieser genehmigte Jahresrechnung mit den folgenden Unterlagen zur subventionsrechtlichen Prüfung einreichen:
 
 - a. Erklärung der Einhaltung der subventionsrechtlichen Grundsätze;
-- b. Geschäftsbericht nach Artikel 958 Absatz 2 OR[^16]; im Anhang sind alle für den Betrieb der Linien und Strecken abgeschlossenen Sach- und Haftpflichtversicherungen mit deren Deckungssummen auszuweisen; der Anhang des Geschäftsberichts einer Infrastrukturbetreiberin enthält zudem die Investitionsrechnung für die Sparte Infrastruktur;
+- b. Geschäftsbericht nach Artikel 958 Absatz 2 OR[^18]; im Anhang sind alle für den Betrieb der Linien und Strecken abgeschlossenen Sach- und Haftpflichtversicherungen mit deren Deckungssummen auszuweisen; der Anhang des Geschäftsberichts einer Infrastrukturbetreiberin enthält zudem die Investitionsrechnung für die Sparte Infrastruktur;
 - c. Linienerfolgsrechnung, gegliedert nach Sparten sowie den Summen der einzelnen Erlöse, Kosten und Abgeltungen pro Sparte und über alle Sparten;
 - d. Abgrenzungen zur Finanzbuchhaltung pro Sparte;
 - e. Indikatoren für die Berechnung der Kennzahlen;
@@ -920,14 +920,14 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 11. November 2009[^17] über die Abgeltung des regionalen Personenverkehrs;
-- 2. Verordnung des UVEK vom 18. Januar 2011[^18] über das Rechnungswesen der konzessionierten Unternehmen.
+- 1. Verordnung vom 11. November 2009[^19] über die Abgeltung des regionalen Personenverkehrs;
+- 2. Verordnung des UVEK vom 18. Januar 2011[^20] über das Rechnungswesen der konzessionierten Unternehmen.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^19]
+…[^21]
 
 [^1]: SR 745.1
 [^2]: SR 742.101
@@ -943,8 +943,10 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^12]: SR 745.11
 [^13]: SR 151.3
 [^14]: SR 745.11
-[^15]: Eingefügt durch Anhang Ziff. 3 der V vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 248).
-[^16]: SR 220
-[^17]: [AS 2009 6061; 2013 1701; 2015 4165; 2019 3581; 2023 514]
-[^18]: [AS 2011 351; 2016 597; 2020 1653]
-[^19]: Die Änderungen können unter AS 2024 609 konsultiert werden.
+[^15]: Fassung gemäss Ziff. I 8 der V vom 27. Aug. 2025 über die Aufhebung des Erfordernisses der Zustimmung oder der Anhörung des EFD oder der ESTV betreffend zwölf Subventionen, in Kraft seit 1. Nov. 2025 (AS 2025 550).
+[^16]: Aufgehoben durch Ziff. I 8 der V vom 27. Aug. 2025 über die Aufhebung des Erfordernisses der Zustimmung oder der Anhörung des EFD oder der ESTV betreffend zwölf Subventionen, mit Wirkung seit 1. Nov. 2025 (AS 2025 550).
+[^17]: Eingefügt durch Anhang Ziff. 3 der V vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 248).
+[^18]: SR 220
+[^19]: [AS 2009 6061; 2013 1701; 2015 4165; 2019 3581; 2023 514]
+[^20]: [AS 2011 351; 2016 597; 2020 1653]
+[^21]: Die Änderungen können unter AS 2024 609 konsultiert werden.

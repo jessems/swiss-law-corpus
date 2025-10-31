@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/609"
 title: "Ordinanza del 16 ottobre 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori (OITRV)"
 short: "OITRV"
 lang: "it"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/609/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2024-609-20250501-it-xml.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/609/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2024-609-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulle indennità e la presentazione dei conti<br>nel traffico regi
 
 (OITRV)
 
-del 16 ottobre 2024 (Stato 1° maggio 2025)
+del 16 ottobre 2024 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -538,7 +538,7 @@ La Confederazione può concedere fideiussioni alle imprese, nei limiti dei credi
 
 ###### Art. 51 Condizioni e obblighi
 
-<sup>1</sup> Le fideiussioni sono concesse per il finanziamento degli investimenti relativi a prestazioni che danno diritto a un’indennità e i cui costi supplementari possono essere integrati nel conto di previsione di un’offerta in virtù dell’articolo 36 capoverso 1. L’UFT decide in merito alle deroghe d’intesa con l’Amministrazione federale delle finanze.
+<sup>1</sup> Le fideiussioni sono concesse per il finanziamento degli investimenti relativi a prestazioni che danno diritto a un’indennità e i cui costi supplementari possono essere integrati nel conto di previsione di un’offerta in virtù dell’articolo 36 capoverso 1. L’UFT decide in merito alle deroghe.[^15]
 
 <sup>2</sup> La Confederazione può subordinare la concessione di fideiussioni all’adozione di misure di accompagnamento nel settore dei trasporti.
 
@@ -566,7 +566,7 @@ La conversione deve essere richiesta all’UFT almeno tre mesi prima.
 
 <sup>1</sup> L’UFT, i Cantoni interessati e l’impresa concludono una convenzione sulla conversione o sulla sospensione del rimborso del mutuo. In essa stabiliscono le condizioni cui sono subordinate.
 
-<sup>2</sup> In caso di conversione o sospensione di mutui rimborsabili superiori a 10 milioni di franchi l’UFT agisce d’intesa con l’Amministrazione federale delle finanze.
+<sup>2</sup> ...[^16]
 
 ## Sezione 3: Contributi per innovazioni e per investimenti di imprese di trasporto a fune
 
@@ -582,7 +582,7 @@ La conversione deve essere richiesta all’UFT almeno tre mesi prima.
 
 <sup>2</sup> L’UFT stabilisce in una direttiva le condizioni e il processo per il finanziamento degli investimenti di imprese di trasporto a fune beneficiarie di indennità.
 
-## Sezione 4:[^15] Promozione del trasporto ferroviario transfrontaliero di persone
+## Sezione 4:[^17] Promozione del trasporto ferroviario transfrontaliero di persone
 
 ###### Art. 58a Promozione finanziaria
 
@@ -752,7 +752,7 @@ In particolare vi stabilisce:
 Le imprese che hanno ricevuto indennità o aiuti finanziari da Confederazione e Cantoni devono presentare all’UFT e ai rispettivi Cantoni, entro 30 giorni dall’assemblea generale, il conto annuale approvato da quest’ultima e la seguente documentazione ai fini della verifica dell’impiego conforme dei sussidi:
 
 - a. la dichiarazione relativa al rispetto dei principi per l’impiego dei sussidi;
-- b. la relazione sulla gestione secondo l’articolo 958 capoverso 2 CO[^16]; nell’allegato vanno indicate tutte le assicurazioni di cose e di responsabilità civile stipulate ai fini dell’esercizio delle linee e tratte concessionarie, con i relativi importi di copertura; nel caso dei gestori dell’infrastruttura, l’allegato della relazione sulla gestione deve contenere inoltre il conto degli investimenti per il settore dell’infrastruttura;
+- b. la relazione sulla gestione secondo l’articolo 958 capoverso 2 CO[^18]; nell’allegato vanno indicate tutte le assicurazioni di cose e di responsabilità civile stipulate ai fini dell’esercizio delle linee e tratte concessionarie, con i relativi importi di copertura; nel caso dei gestori dell’infrastruttura, l’allegato della relazione sulla gestione deve contenere inoltre il conto degli investimenti per il settore dell’infrastruttura;
 - c. il conto economico per linea, strutturato per settori, nonché i totali dei singoli ricavi, costi e indennità per settore e per tutti i settori;
 - d. le delimitazioni rispetto alla contabilità finanziaria per settore;
 - e. i dati di base per il calcolo degli indicatori;
@@ -920,14 +920,14 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza dell’11 novembre 2009[^17] sulle indennità per il traffico regionale viaggiatori;
-- 2. l’ordinanza del DATEC del 18 gennaio 2011[^18] sulla contabilità delle imprese concessionarie.
+- 1. l’ordinanza dell’11 novembre 2009[^19] sulle indennità per il traffico regionale viaggiatori;
+- 2. l’ordinanza del DATEC del 18 gennaio 2011[^20] sulla contabilità delle imprese concessionarie.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^19]
+...[^21]
 
 [^1]: RS 745.1
 [^2]: RS 742.101
@@ -943,8 +943,10 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^12]: RS 745.11
 [^13]: RS 151.3
 [^14]: RS 745.11
-[^15]: Introdotta dall’all. n. 3 dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
-[^16]: RS 220
-[^17]: [RU 2009 6061; 2013 1701; 2015 4165; 2019 3581; 2023 514]
-[^18]: [RU 2011 351; 2016 597; 2020 1653]
-[^19]: Le mod. possono essere consultate sulla RU 2024 609.
+[^15]: Nuovo testo giusta la cifra I n. 8 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, in vigore dal 1° nov. 2025 (RU 2025 550).
+[^16]: Abrogato dalla cifra I n. 8 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, con effetto al 1° nov. 2025 (RU 2025 550).
+[^17]: Introdotta dall’all. n. 3 dell’O del 2 apr. 2025, in vigore dal 1° mag. 2025 (RU 2025 248).
+[^18]: RS 220
+[^19]: [RU 2009 6061; 2013 1701; 2015 4165; 2019 3581; 2023 514]
+[^20]: [RU 2011 351; 2016 597; 2020 1653]
+[^21]: Le mod. possono essere consultate sulla RU 2024 609.

@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/609"
 title: "Ordonnance du 16 octobre 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs (OITRV)"
 short: "OITRV"
 lang: "fr"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/609/20250501/fr/xml/fedlex-data-admin-ch-eli-cc-2024-609-20250501-fr-xml.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/609/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-609-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur l’indemnisation et la présentation des comptes du transpor
 
 (OITRV)
 
-du 16 octobre 2024 (État le 1<sup>er</sup> mai 2025)
+du 16 octobre 2024 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -538,7 +538,7 @@ La Confédération peut accorder, dans le cadre des crédits alloués, des cauti
 
 ###### Art. 51 Conditions et charges
 
-<sup>1</sup> Les cautionnements de la Confédération sont accordés pour financer les investissements qui servent à fournir des prestations donnant droit à des indemnités et dont les coûts subséquents peuvent être imputés au compte prévisionnel d’une offre conformément à l’art. 36, al. 1. L’OFT décide des exceptions en accord avec l’Administration fédérale des finances.
+<sup>1</sup> Les cautionnements de la Confédération sont accordés pour financer les investissements qui servent à fournir des prestations donnant droit à des indemnités et dont les coûts subséquents peuvent être imputés au compte prévisionnel d’une offre conformément à l’art. 36, al. 1. L’OFT décide des exceptions.[^15]
 
 <sup>2</sup> La Confédération peut subordonner l’octroi de cautionnements à des mesures d’accompagnement dans le domaine des transports.
 
@@ -566,7 +566,7 @@ La conversion doit être demandée à l’OFT au moins trois mois à l’avance.
 
 <sup>1</sup> L’OFT, les cantons concernés et l’entreprise concluent une convention de conversion ou de suspension du remboursement du prêt. Ils y définissent les charges qui en découlent.
 
-<sup>2</sup> En cas de conversion ou de suspension de prêts remboursables supérieurs à 10 millions de francs, l’OFT demande l’accord de l’Administration fédérale des finances.
+<sup>2</sup> …[^16]
 
 ## Section 3 Contributions à l’innovation et aux investissements des entreprises de transport à câbles
 
@@ -582,7 +582,7 @@ La conversion doit être demandée à l’OFT au moins trois mois à l’avance.
 
 <sup>2</sup> L’OFT règle dans une directive les conditions et le processus de financement des investissements des entreprises de transport à câbles ayant droit aux indemnités.
 
-## Section 4[^15] <br>Encouragement du transport ferroviaire transfrontalier de voyageurs grandes lignes
+## Section 4[^17] <br>Encouragement du transport ferroviaire transfrontalier de voyageurs grandes lignes
 
 ###### Art. 58a Soutien financier
 
@@ -752,7 +752,7 @@ Il y fixe notamment:
 Les entreprises qui perçoivent des indemnités ou des aides financières de la Confédération et des cantons présentent à l’OFT et aux cantons concernés, dans les 30 jours qui suivent l’assemblée générale, les comptes annuels approuvés lors de celle-ci et assortis des documents ci-après pour la vérification sous l’angle du droit des subventions:
 
 - a. la déclaration du respect des principes du droit des subventions;
-- b. le rapport de gestion conformément à l’art. 958, al. 2, CO[^16]; toutes les assurances de choses et assurances responsabilité civile, montants de couverture compris, conclues en vue de l’exploitation des lignes et tronçons sont présentés en annexe; l’annexe du rapport de gestion d’un gestionnaire d’infrastructure contient par ailleurs le compte des investissements du secteur Infrastructure;
+- b. le rapport de gestion conformément à l’art. 958, al. 2, CO[^18]; toutes les assurances de choses et assurances responsabilité civile, montants de couverture compris, conclues en vue de l’exploitation des lignes et tronçons sont présentés en annexe; l’annexe du rapport de gestion d’un gestionnaire d’infrastructure contient par ailleurs le compte des investissements du secteur Infrastructure;
 - c. le compte de résultat par ligne, structuré par secteur, ainsi que les sommes des recettes, coûts et indemnités par secteur et de tous les secteurs;
 - d. les délimitations par rapport à la comptabilité financière par secteur;
 - e. les indicateurs servant au calcul des chiffres-clés;
@@ -920,14 +920,14 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 11 novembre 2009 sur l’indemnisation du trafic régional de voyageurs[^17];
-- 2. l’ordonnance du DETEC du 18 janvier 2011 sur la comptabilité des entreprises concessionnaires[^18].
+- 1. l’ordonnance du 11 novembre 2009 sur l’indemnisation du trafic régional de voyageurs[^19];
+- 2. l’ordonnance du DETEC du 18 janvier 2011 sur la comptabilité des entreprises concessionnaires[^20].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^19]
+…[^21]
 
 [^1]: RS 745.1
 [^2]: RS 742.101
@@ -943,8 +943,10 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^12]: RS 745.11
 [^13]: RS 151.3
 [^14]: RS 745.11
-[^15]: Introduite par l’annexe ch. 3 de l’O du 2 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 248).
-[^16]: RS 220
-[^17]: [RO 2009 6061; 2013 1701; 2015 4165; 2019 3581; 2023 514]
-[^18]: [RO 2011 351; 2016 597; 2020 1653]
-[^19]: Les mod. peuvent être consultées au RO 2024 609.
+[^15]: Nouvelle teneur selon le ch. I 8 de l’O du 27 août 2025 relative à la suppression de l’exigence d’approbation ou de consultation du DFF ou de l’AFF concernant douze subventions, en vigueur depuis le 1er nov. 2025 (RO 2025 550).
+[^16]: Abrogé par le ch. I 8 de l’O du 27 août 2025 relative à la suppression de l’exigence d’approbation ou de consultation du DFF ou de l’AFF concernant douze subventions, avec effet au 1er nov. 2025 (RO 2025 550).
+[^17]: Introduite par l’annexe ch. 3 de l’O du 2 avr. 2025, en vigueur depuis le 1er mai 2025 (RO 2025 248).
+[^18]: RS 220
+[^19]: [RO 2009 6061; 2013 1701; 2015 4165; 2019 3581; 2023 514]
+[^20]: [RO 2011 351; 2016 597; 2020 1653]
+[^21]: Les mod. peuvent être consultées au RO 2024 609.
