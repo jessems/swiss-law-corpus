@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/754"
 title: "Ordonnance du 2 novembre 2022 sur les améliorations structurelles dans l’agriculture (Ordonnance sur les améliorations structurelles, OAS)"
 short: "OAS"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-754-20250101-fr-xml-3.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-754-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les améliorations structurelles<br>dans l’agriculture
 
 (Ordonnance sur les améliorations structurelles, OAS)
 
-du 2 novembre 2022 (État le 1<sup>er</sup> janvier 2025)
+du 2 novembre 2022 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -384,8 +384,8 @@ Ne sont notamment pas imputables:
 | b. drainages agricoles, par km | 5 000 |
 | c. murs de pierres sèches qui ont un usage agricole, par m<sup>2</sup> de mur: |  |
 | 1. murs de pierre sèche de terrasses: |  |
-| [tab]– mur jusqu’à 1,5 m de haut | 650 |
-| [tab]– mur entre 1,5 m et 3 m de haut | 1 000 |
+| – mur jusqu’à 1,5 m de haut | 650 |
+| – mur entre 1,5 m et 3 m de haut | 1 000 |
 | 2. autres murs de pierres sèches | 200 |
 | d. bisses, par m de canal | 100 |
 
@@ -822,7 +822,7 @@ Elle doit contenir tous les documents nécessaires et les indications pertinente
 
 <sup>5</sup> Pour les projets réalisés par étapes ou sur demande du canton, l’OFAG établit au préalable une décision de principe. Il y précise si le projet remplit les exigences relatives aux aides financières. La décision de contributions est établie pour les différentes étapes. La décision de principe n’est pas considérée comme une décision de contributions.
 
-<sup>6</sup> Si la contribution fédérale prévue dépasse les 5 millions de francs, la décision de principe, la décision de contributions ou la convention sont établies en accord avec l’Administration fédérale des finances.
+<sup>6</sup> …[^52]
 
 ###### Art. 56 Convention concernant des projets de développement régional
 
@@ -848,13 +848,13 @@ La convention règle notamment:
 
 ###### Art. 57 Début de la construction et acquisitions
 
-<sup>1</sup> Les mesures d’aménagement et la construction ne peuvent commencer et les acquisitions être effectuées qu’après que l’aide financière selon l’art. 55, al. 2 et 3, a fait l’objet d’une décision entrée en force ou que la convention selon l’art. 56 a été conclue. Les projets réalisés par étapes ne peuvent pas débuter avant que la décision de contributions soit entrée en force pour les différentes étapes.[^52]
+<sup>1</sup> Les mesures d’aménagement et la construction ne peuvent commencer et les acquisitions être effectuées qu’après que l’aide financière selon l’art. 55, al. 2 et 3, a fait l’objet d’une décision entrée en force ou que la convention selon l’art. 56 a été conclue. Les projets réalisés par étapes ne peuvent pas débuter avant que la décision de contributions soit entrée en force pour les différentes étapes.[^53]
 
 <sup>2</sup> L’autorité cantonale compétente peut accorder une autorisation de mise en chantier ou d’acquisition anticipées si l’attente de l’entrée en force de la décision ou de la conclusion de la convention comporte de graves inconvénients. La décision relative à l’octroi de la contribution ou à l’approbation du crédit d’investissement n’en est pas affectée.
 
-<sup>3</sup> Pour les mesures soutenues par des contributions, l’autorité cantonale ne peut autoriser une mise en chantier ou une acquisition anticipées qu’avec l’approbation de l’OFAG. L’autorisation doit être octroyée par écrit. L’autorité cantonale peut autoriser sans approbation de l’OFAG l’acquisition anticipée de produits génériques, de machines, de véhicules et de biens-fonds agricoles pour un montant inférieur ou égal à 500 000 francs.[^53]
+<sup>3</sup> Pour les mesures soutenues par des contributions, l’autorité cantonale ne peut autoriser une mise en chantier ou une acquisition anticipées qu’avec l’approbation de l’OFAG. L’autorisation doit être octroyée par écrit. L’autorité cantonale peut autoriser sans approbation de l’OFAG l’acquisition anticipée de produits génériques, de machines, de véhicules et de biens-fonds agricoles pour un montant inférieur ou égal à 500 000 francs.[^54]
 
-<sup>4</sup> Les coûts des mesures ne concernant pas des constructions et qui sont déjà nécessaires durant l’élaboration de la documentation pour la soumission du projet peuvent être imputés rétroactivement à un projet. Pour toute autre mesure, une demande de début anticipé des travaux doit être déposée.[^54]
+<sup>4</sup> Les coûts des mesures ne concernant pas des constructions et qui sont déjà nécessaires durant l’élaboration de la documentation pour la soumission du projet peuvent être imputés rétroactivement à un projet. Pour toute autre mesure, une demande de début anticipé des travaux doit être déposée.[^55]
 
 <sup>5</sup> Il n’est pas octroyé d’aide financière en cas de mise en chantier ou d’acquisition anticipées sans autorisation écrite préalable.
 
@@ -876,7 +876,7 @@ Les modifications majeures du projet requièrent l’accord préalable de l’OF
 
 ###### Art. 59 Versement des contributions
 
-<sup>1</sup> Pour chaque projet, le canton peut demander des acomptes en fonction de l’avancement des travaux, via le système d’information visé à l’art. 17 OSIAgr[^55].
+<sup>1</sup> Pour chaque projet, le canton peut demander des acomptes en fonction de l’avancement des travaux, via le système d’information visé à l’art. 17 OSIAgr[^56].
 
 <sup>2</sup> Les acomptes n’excéderont pas 80 % de la contribution totale approuvée.
 
@@ -907,11 +907,11 @@ Une mention au registre foncier n’est pas nécessaire:
 - c. si les mesures de génie rural mises en œuvre ne sont pas liées à la surface, par exemple l’adduction d’eau ou le raccordement au réseau électrique;
 - d. si les mesures mises en œuvre visent à promouvoir la santé animale et une production particulièrement respectueuse de l’environnement et des animaux;
 - e. dans le cas des remises en état périodiques;
-- e<sup>bis</sup>.[^56] dans le cas de remises en état suite à des dégâts naturels;
+- e<sup>bis</sup>.[^57] dans le cas de remises en état suite à des dégâts naturels;
 - f. pour les initiatives collectives visant à baisser les coûts de production;
 - g. dans le cas de l’acquisition d’équipements, de machines et de véhicules.
 
-<sup>3</sup> Dans les cas visés à l’al. 2, let. a à d et e<sup>bis</sup>, la mention au registre foncier est remplacée par une déclaration du propriétaire, par laquelle il s’engage à respecter l’interdiction de désaffecter et les obligations concernant l’entretien, l’exploitation et le remboursement des contributions, ainsi que, le cas échéant, d’autres conditions et charges.[^57]
+<sup>3</sup> Dans les cas visés à l’al. 2, let. a à d et e<sup>bis</sup>, la mention au registre foncier est remplacée par une déclaration du propriétaire, par laquelle il s’engage à respecter l’interdiction de désaffecter et les obligations concernant l’entretien, l’exploitation et le remboursement des contributions, ainsi que, le cas échéant, d’autres conditions et charges.[^58]
 
 <sup>4</sup> L’attestation de la mention au registre foncier ou la déclaration visée à l’al. 3 doit être présentée à l’OFAG au plus tard avec la demande de versement du solde des contributions, dans le cas de projets réalisés par étapes, avec la première demande de versement du solde des contributions.
 
@@ -939,7 +939,7 @@ En cas de désaffectation ou de morcellement, le canton exige la restitution de 
 
 Les cantons présentent à la Confédération, avant le 30 avril de chaque année, le décompte des contributions dont la restitution a été exigée l’année précédente. Le décompte comprend:
 
-- a. le numéro du cas de soutien selon le système d’information visé à l’art. 17 OSIAgr[^58];
+- a. le numéro du cas de soutien selon le système d’information visé à l’art. 17 OSIAgr[^59];
 - b. le montant de la contribution à rembourser;
 - c. une copie de la décision de restitution.
 
@@ -948,7 +948,7 @@ Les cantons présentent à la Confédération, avant le 30 avril de chaque anné
 Les exceptions à l’interdiction de désaffecter peuvent être autorisées pour les motifs suivants:
 
 - a. l’assignation exécutoire d’immeubles à une zone à bâtir, une zone de protection des eaux souterraines S1, une zone de protection contre les crues ou une autre zone d’affectation non agricole;
-- b. une autorisation exceptionnelle exécutoire sur la base de l’art. 24 de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)[^59];
+- b. une autorisation exceptionnelle exécutoire sur la base de l’art. 24 de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)[^60];
 - c. les reconversions de production, pour autant que le versement du solde de la contribution remonte à au moins 10 ans;
 - d. l’inutilité, du point de vue de l’agriculture ou des coûts disproportionnés de la remise en état de bâtiments agricoles, d’installations ou de surfaces agricoles utiles détruits par un incendie ou une catastrophe naturelle;
 - e. le besoin de constructions et installations d’intérêt public de la Confédération, du canton ou de la commune, ainsi que de chemins de fer fédéraux ou de routes nationales.
@@ -974,8 +974,8 @@ Le montant à rembourser est fixé en fonction:
 | a. pour les mesures de génie rural: | 40 ans |
 |---|---|
 | b. pour les bâtiments et les installations à câbles: | 20 ans |
-| c.[^60] pour les installations et pour les mesures visant à promouvoir la santé animale et une production particulièrement respectueuse de l’environnement et des animaux: | 10 ans |
-| d.[^61] pour les machines et véhicules: | 5 ans |
+| c.[^61] pour les installations et pour les mesures visant à promouvoir la santé animale et une production particulièrement respectueuse de l’environnement et des animaux: | 10 ans |
+| d.[^62] pour les machines et véhicules: | 5 ans |
 
 ###### Art. 68 Exceptions à l’interdiction de morceler
 
@@ -983,7 +983,7 @@ Les exceptions à l’interdiction de morceler peuvent être autorisées pour le
 
 - a. assignation exécutoire à une zone de protection des eaux souterraines S1, une zone de protection contre les crues, une zone de protection naturelle et la délimitation de l’espace réservé aux cours d’eau;
 - b. assignation exécutoire à une zone à bâtir ou à une autre zone ne permettant plus une exploitation agricole des terres;
-- c.[^62] une autorisation exceptionnelle exécutoire sur la base des art. 24, 24*a*, 24*c* et 24*d* LAT[^63], y compris l’aire environnante requise pour les bâtiments;
+- c.[^63] une autorisation exceptionnelle exécutoire sur la base des art. 24, 24*a*, 24*c* et 24*d* LAT[^64], y compris l’aire environnante requise pour les bâtiments;
 - d. la délimitation le long de la limite de la forêt;
 - e. l’échange de parties d’immeubles d’une exploitation agricole contre des terrains, des bâtiments ou des installations mieux situés pour l’exploitation ou mieux adaptés à celle-ci;
 - f. le transfert d’un bâtiment agricole, y compris l’aire environnante requise, qui n’est plus nécessaire au propriétaire d’une entreprise ou d’un immeuble agricole voisin pour être affecté à un usage conforme à l’affectation de la zone, si ce transfert permet d’éviter la construction d’un bâtiment;
@@ -1005,7 +1005,7 @@ Les exceptions à l’interdiction de morceler peuvent être autorisées pour le
 
 <sup>5</sup> La surface morcelée et le rapport entre la durée d’affectation réelle et la durée d’affectation prévue de 40 ans est déterminant pour le calcul du montant du remboursement.
 
-<sup>6</sup> L’autorité cantonale compétente visée dans la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)[^64] ne peut autoriser des exceptions à l’interdiction de morceler selon l’art. 60 LDFR que s’il existe une décision exécutoire selon la présente ordonnance.
+<sup>6</sup> L’autorité cantonale compétente visée dans la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)[^65] ne peut autoriser des exceptions à l’interdiction de morceler selon l’art. 60 LDFR que s’il existe une décision exécutoire selon la présente ordonnance.
 
 ###### Art. 70 Restitution de contributions et révocation des crédits d’investissement pour d’autres motifs que la désaffectation et le morcellement
 
@@ -1030,7 +1030,7 @@ Le canton ordonne la restitution de contributions ou la révocation de crédits 
 
 <sup>3</sup> Si la restitution de contributions et la révocation de crédits d’investissement conformément à l’al. 1, let. e, est exigée, le montant de la demande de restitution ou de la révocation correspond au bénéfice d’aliénation. Celui-ci équivaut à la différence entre le prix d’aliénation et la valeur d’imputation. Les déductions des objets acquis en remploi, des impôts et des redevances de droit public sont autorisées. Les valeurs d’imputation sont fixées à l’annexe 8. L’OFAG peut modifier les valeurs figurant à l’annexe 8.
 
-<sup>4</sup> La restitution d’une contribution selon l’al. 1, let. a à e, est calculée en fonction du rapport entre la durée d’affectation réelle et la durée d’affectation prévue visée à l’art. 67, al. 5.[^65]
+<sup>4</sup> La restitution d’une contribution selon l’al. 1, let. a à e, est calculée en fonction du rapport entre la durée d’affectation réelle et la durée d’affectation prévue visée à l’art. 67, al. 5.[^66]
 
 <sup>5</sup> La restitution d’une contribution selon l’al. 1, let. f à l, ne peut pas être réduite.
 
@@ -1040,24 +1040,24 @@ Le canton ordonne la restitution de contributions ou la révocation de crédits 
 
 ###### Art. 71 Gestion du fonds de roulement
 
-<sup>1</sup> Le canton adresse sa demande de fonds à l’OFAG en fonction de ses besoins via le système d’information visé à l’art. 17 OSIAgr[^66].
+<sup>1</sup> Le canton adresse sa demande de fonds à l’OFAG en fonction de ses besoins via le système d’information visé à l’art. 17 OSIAgr[^67].
 
 <sup>2</sup> L’OFAG examine la demande de chaque canton et transfère les fonds fédéraux remboursables au canton, dans les limites des crédits approuvés.
 
 <sup>3</sup>
 
-Le canton annonce à l’OFAG au plus tard le 10 janvier, via le système d’information visé à l’art. 17 OSIAgr, l’état au 31 décembre de l’année précédente des comptes suivants, accompagné de tous les documents pertinents:[^67]
+Le canton annonce à l’OFAG au plus tard le 10 janvier, via le système d’information visé à l’art. 17 OSIAgr, l’état au 31 décembre de l’année précédente des comptes suivants, accompagné de tous les documents pertinents:[^68]
 
 - a. l’état total des fonds fédéraux;
 - b. les intérêts accumulés;
 - c. les liquidités;
 - d. la somme des prêts alloués au titre de crédits d’investissement, mais non encore versés.
 
-<sup>4</sup> Il gère les fonds fournis par la Confédération sur un compte séparé et présente à l’OFAG les comptes annuels au plus tard à la fin avril via le système d’information visé à l’art. 17 OSIAgr.[^68]
+<sup>4</sup> Il gère les fonds fournis par la Confédération sur un compte séparé et présente à l’OFAG les comptes annuels au plus tard à la fin avril via le système d’information visé à l’art. 17 OSIAgr.[^69]
 
 <sup>5</sup>
 
-Il annonce à l’OFAG au plus tard le 15 juillet, via le système d’information selon l’art. 17 OSIAgr, l’état au 30 juin des comptes suivants:[^69]
+Il annonce à l’OFAG au plus tard le 15 juillet, via le système d’information selon l’art. 17 OSIAgr, l’état au 30 juin des comptes suivants:[^70]
 
 - a. les liquidités;
 - b. la somme des prêts alloués au titre de crédits d’investissement, mais non encore versés.
@@ -1093,13 +1093,13 @@ Après avoir consulté le canton, l’OFAG peut demander la restitution de fonds
 
 ###### Art. 75 Abrogation d’un autre acte
 
-L’ordonnance du 7 décembre 1998 sur les améliorations structurelles[^70] est abrogée.
+L’ordonnance du 7 décembre 1998 sur les améliorations structurelles[^71] est abrogée.
 
 ###### Art. 76 Modification d’autres actes
 
 La modification d’autres actes est réglée à l’annexe 9.
 
-###### Art. 76a[^71] Dispositions transitoires relatives à la modification du 6 novembre 2024
+###### Art. 76a[^72] Dispositions transitoires relatives à la modification du 6 novembre 2024
 
 <sup>1</sup> Pour les projets ayant obtenu un avis préalable selon l’art. 52, al. 1, let. b, avant l’entrée en vigueur de la modification du 6 novembre 2024, l’annexe 5, ch. 5, et l’annexe 7 de l’ancien droit restent valables pour toute la durée de validité de l’avis préalable.
 
@@ -1406,7 +1406,7 @@ Les installations d’épuration des effluents gazeux et d’acidification du li
 - d. Si l’eau de lavage est filtrée au lieu d’être évaporée, le forfait pour l’installation de filtrage est au maximum de 5000 francs.
 - e. Les exigences en matière de technique de construction et d’exploitation des aires de remplissage et de lavage doivent être remplies conformément aux indications du service cantonal de protection des végétaux ou du service cantonal de protection des eaux.
 - f. L’OFAG détermine des variétés donnant droit à une aide financière, les publie et met à jour la liste en continu en fonction des dernières connaissances issues de la recherche.
-- g. La plantation des variétés d’arbres fruitiers à noyau et à pépins n’est soutenue que s’il s’agit de cultures au sens de l’art. 22, al. 2, de l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^72].
+- g. La plantation des variétés d’arbres fruitiers à noyau et à pépins n’est soutenue que s’il s’agit de cultures au sens de l’art. 22, al. 2, de l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^73].
 - h. La surface minimum pour la plantation est de 25 ares.
 - i. Dans le cas de l’assainissement des bâtiments d’exploitation contaminés par les PCB, les coûts d’échantillonnage des polluants, d’assainissement des bâtiments et d’élimination sont imputables.
 - j. Les mesures en relation avec les aires de remplissage et de nettoyage font l’objet d’un encouragement jusqu’à la fin 2028.
@@ -1494,7 +1494,7 @@ Annexe 9
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-…[^73]
+…[^74]
 
 [^1]: RS 910.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
@@ -1547,25 +1547,26 @@ Les ordonnances suivantes sont modifiées comme suit:
 [^49]: RS 919.117.71
 [^50]: Nouvelle expression selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672). Il a été tenu compte de cette mod. dans tout le texte.
 [^51]: Abrogé par le ch. I de l’O du 6 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 672).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^52]: Abrogé par le ch. I 9 de l’O du 27 août 2025 relative à la suppression de l’exigence d’approbation ou de consultation du DFF ou de l’AFF concernant douze subventions, avec effet au 1er nov. 2025 (RO 2025 550).
 [^53]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
 [^54]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
-[^55]: RS 919.117.71
-[^56]: Introduite par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
-[^58]: RS 919.117.71
-[^59]: RS 700
-[^60]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
-[^61]: Introduite par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
-[^63]: RS 700
-[^64]: RS 211.412.11
-[^65]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
-[^66]: RS 919.117.71
-[^67]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^56]: RS 919.117.71
+[^57]: Introduite par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^59]: RS 919.117.71
+[^60]: RS 700
+[^61]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^62]: Introduite par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^64]: RS 700
+[^65]: RS 211.412.11
+[^66]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^67]: RS 919.117.71
 [^68]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
 [^69]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
-[^70]: [RO 1998 3092; 2000 382; 2003 5369; 2006 4839; 2007 6187; 2008 3651; 2011 2385; 2013 3909; 2015 1755, 4529; 2017 6097; 2020 5495]
-[^71]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
-[^72]: RS 910.91
-[^73]: Les mod. peuvent être consultées au RO 2022 754.
+[^70]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^71]: [RO 1998 3092; 2000 382; 2003 5369; 2006 4839; 2007 6187; 2008 3651; 2011 2385; 2013 3909; 2015 1755, 4529; 2017 6097; 2020 5495]
+[^72]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^73]: RS 910.91
+[^74]: Les mod. peuvent être consultées au RO 2022 754.
