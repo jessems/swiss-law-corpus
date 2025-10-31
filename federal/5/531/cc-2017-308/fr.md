@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230701-fr-xml-6.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-308-20251101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’approvisionnement économique du pays
 
 (Loi sur l’approvisionnement du pays, LAP)
 
-du 17 juin 2016 (État le 1<sup>er</sup> juillet 2023)
+du 17 juin 2016 (État le 1<sup>er</sup> novembre 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -36,7 +36,7 @@ Dans la présente loi, on entend par:
 
 - a*.* *approvisionnement économique du pays:* approvisionnement du pays en biens et services vitaux;
 - b. *pénurie grave:* menace considérable pour l’approvisionnement économique du pays risquant de causer, de manière imminente, de graves dommages économiques ou de perturber considérablement l’approvisionnement économique du pays;
-- c. *domaines:* unités organisationnelles, composées de spécialistes des milieux économiques, de la Confédération, des cantons et des communes, qui sont chargées de l’exécution de la présente loi;
+- c.[^3] …
 - d. *mise sur le marché:* remise, à titre onéreux ou gratuit, de biens vitaux dont le stockage a été rendu obligatoire.
 
 ###### Art. 3 Principes
@@ -78,9 +78,9 @@ Sont des services vitaux, notamment:
 
 ###### Art. 5 Mandat
 
-<sup>1</sup> Le Conseil fédéral charge les domaines d’effectuer les préparatifs nécessaires pour garantir l’approvisionnement économique du pays en cas de pénurie grave, déclarée ou imminente.
+<sup>1</sup> Le Conseil fédéral charge l’organisation de l’approvisionnement économique du pays (Approvisionnement économique du pays) d’effectuer des préparatifs pour garantir l’approvisionnement du pays en cas de pénurie grave, déclarée ou imminente.[^4]
 
-<sup>2</sup> Les domaines veillent à ce que ces préparatifs ne provoquent pas une distorsion de la concurrence.
+<sup>2</sup> Les préparatifs ne doivent pas provoquer une distorsion de la concurrence.[^5]
 
 <sup>3</sup> Le Conseil fédéral veille à la coordination entre les départements. Le Département fédéral de l’économie, de la formation et de la recherche (DEFR) est le département responsable.
 
@@ -138,7 +138,7 @@ Le contrat de stockage obligatoire règle notamment:
 
 <sup>2</sup> Si l’obligation de stockage est transférée en tout ou en partie à un tiers qualifié, l’OFAE conclut un contrat de stockage obligatoire distinct avec ce tiers pour fixer les quantités nécessaires.
 
-<sup>3</sup> Lorsque l’utilisation des capacités existantes ou la construction d’entrepôts ou d’installations destinés aux réserves obligatoires requièrent une expropriation, le DEFR délivre les droits nécessaires. La procédure est régie par la loi fédérale du 20 juin 1930 sur l’expropriation[^3].
+<sup>3</sup> Lorsque l’utilisation des capacités existantes ou la construction d’entrepôts ou d’installations destinés aux réserves obligatoires requièrent une expropriation, le DEFR délivre les droits nécessaires. La procédure est régie par la loi fédérale du 20 juin 1930 sur l’expropriation[^6].
 
 ###### Art. 12 Droit de propriété sur les réserves obligatoires
 
@@ -227,7 +227,7 @@ L’assiette des impôts directs prélevés par la Confédération et les canton
 
 <sup>1</sup> Dès lors que la Confédération a fait une promesse de garantie pour financer une réserve obligatoire, les réserves et les indemnités versées au propriétaire lui tiennent lieu de sûretés. Si le volume de la réserve obligatoire est inférieur à celui stipulé, toutes les marchandises du même genre appartenant au propriétaire sont assimilées à cette réserve.
 
-<sup>2</sup> Les droits de tiers, de nature civile ou publique, résultant de contrats ou de dispositions légales, ne sont pas opposables si la Confédération dispose d’un droit de disjonction ou de gage. Le droit de rétention dont les entrepositaires peuvent se prévaloir pour garantir leurs créances au sens de l’art. 485 du code des obligations[^4] est réservé.
+<sup>2</sup> Les droits de tiers, de nature civile ou publique, résultant de contrats ou de dispositions légales, ne sont pas opposables si la Confédération dispose d’un droit de disjonction ou de gage. Le droit de rétention dont les entrepositaires peuvent se prévaloir pour garantir leurs créances au sens de l’art. 485 du code des obligations[^7] est réservé.
 
 ###### Art. 24 Droit de disjonction
 
@@ -236,7 +236,7 @@ L’assiette des impôts directs prélevés par la Confédération et les canton
 Lorsque la Confédération ou une entreprise tierce reprend les obligations que le propriétaire a contractées pour bénéficier d’un prêt garanti (art. 20), la propriété de la réserve obligatoire et les éventuels droits du propriétaire à des indemnités lui reviennent directement si l’une des conditions suivantes est remplie:
 
 - a. le propriétaire de la réserve obligatoire est déclaré en faillite;
-- b. la faillite visée aux art. 725*a*, 764, 820 ou 903 du code des obligations[^5] ou à l’art. 84*a* du code civil[^6] est ajournée;
+- b. la faillite visée aux art. 725*a*, 764, 820 ou 903 du code des obligations[^8] ou à l’art. 84*a* du code civil[^9] est ajournée;
 - c. le propriétaire de la réserve obligatoire est mis au bénéfice d’un sursis concordataire ou extraordinaire.
 
 <sup>2</sup> Si, à la reprise de la réserve obligatoire ou après sa réalisation, la contre-valeur de cette réserve ou des droits à une indemnisation est supérieure, après déduction de tous les frais, au montant que peut exiger la Confédération ou l’entreprise tierce pour avoir satisfait les prêteurs, la Confédération ou l’entreprise tierce assume d’abord les obligations du propriétaire de la réserve obligatoire envers le fonds de garantie. L’excédent est versé à la masse de la faillite ou, en cas d’ajournement de la faillite ou de sursis concordataire ou extraordinaire, au débiteur.
@@ -253,7 +253,7 @@ Lorsque la Confédération ou une entreprise tierce reprend les obligations que 
 
 ###### Art. 26 Action révocatoire
 
-Les prétentions en matière de révocation visées aux art. 285 à 292 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^7] qui découlent de décisions concernant des marchandises sur lesquelles la Confédération ou une entreprise tierce a un droit de disjonction au sens de l’art. 24 de la présente loi ou un droit de gage au sens de l’art. 25 ne peuvent être cédées à un créancier que si la Confédération ou l’entreprise tierce a renoncé à faire valoir ses prétentions.
+Les prétentions en matière de révocation visées aux art. 285 à 292 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^10] qui découlent de décisions concernant des marchandises sur lesquelles la Confédération ou une entreprise tierce a un droit de disjonction au sens de l’art. 24 de la présente loi ou un droit de gage au sens de l’art. 25 ne peuvent être cédées à un créancier que si la Confédération ou l’entreprise tierce a renoncé à faire valoir ses prétentions.
 
 ## Section 5 Transports et autres prestations
 
@@ -429,7 +429,7 @@ En cas de violation des dispositions de la présente loi, de ses ordonnances d�
 
 <sup>4</sup> Les tiers qui, sans avoir commis de faute, ont été lésés par le comportement d’entreprises tenues de leur restituer une marchandise ou un avantage patrimonial peuvent exiger leur part auprès de l’OFAE.
 
-<sup>5</sup> La restitution et la dévolution au sens du présent article priment la confiscation au sens des art. 70 à 72 du code pénal[^8].
+<sup>5</sup> La restitution et la dévolution au sens du présent article priment la confiscation au sens des art. 70 à 72 du code pénal[^11].
 
 ###### Art. 42 Décisions en matière de mesures administratives
 
@@ -445,7 +445,7 @@ En cas de violation des dispositions de la présente loi, de ses ordonnances d�
 
 <sup>3</sup> La personne qui se voit infliger une peine conventionnelle n’est pas déliée de ses obligations contractuelles.
 
-###### Art. 44[^9] Prescription
+###### Art. 44[^12] Prescription
 
 <sup>1</sup> Les prétentions de la Confédération fondées sur les art. 41 et 43 se prescrivent par trois ans à compter du jour où les autorités fédérales compétentes en ont eu connaissance mais au plus tard par dix ans à compter de la naissance de la prétention.
 
@@ -505,7 +505,7 @@ Est puni d’une peine privative de liberté d’un an au plus ou d’une peine 
 
 ###### Art. 51 Escroquerie en matière de prestations et de contributions
 
-Les art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^10] s’appliquent à l’escroquerie en matière de prestations et de contributions, au faux dans les titres, à l’obtention frauduleuse d’une constatation fausse et à la suppression de titres. La peine est cependant une peine privative de liberté de cinq ans au plus ou une peine pécuniaire.
+Les art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^13] s’appliquent à l’escroquerie en matière de prestations et de contributions, au faux dans les titres, à l’obtention frauduleuse d’une constatation fausse et à la suppression de titres. La peine est cependant une peine privative de liberté de cinq ans au plus ou une peine pécuniaire.
 
 ###### Art. 52 Recel
 
@@ -513,7 +513,7 @@ Les art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal admin
 
 <sup>2</sup> Le receleur encourt la peine prévue pour l’infraction préalable si cette peine est moins sévère.
 
-###### Art. 53[^11] Entrave à l’action pénale
+###### Art. 53[^14] Entrave à l’action pénale
 
 <sup>1</sup>
 
@@ -532,9 +532,9 @@ Quiconque, en cas de pénurie grave, déclarée ou imminente, avance ou propage 
 
 <sup>1</sup> Les cantons poursuivent et jugent les infractions à la présente loi.
 
-<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) poursuit et juge les infractions aux prescriptions concernant le régime des permis d’importation (art. 7, al. 3) et les restrictions des exportations (art. 31, al. 2, let. i).[^12]
+<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) poursuit et juge les infractions aux prescriptions concernant le régime des permis d’importation (art. 7, al. 3) et les restrictions des exportations (art. 31, al. 2, let. i).[^15]
 
-<sup>3</sup> Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction poursuivie par l’OFDF, la peine prévue pour l’infraction la plus grave est appliquée. L’OFDF peut augmenter cette peine de manière appropriée.[^13]
+<sup>3</sup> Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction poursuivie par l’OFDF, la peine prévue pour l’infraction la plus grave est appliquée. L’OFDF peut augmenter cette peine de manière appropriée.[^16]
 
 ###### Art. 56 Qualité de partie de l’OFAE
 
@@ -546,7 +546,7 @@ Dans la procédure, l’OFAE peut exercer les mêmes droits qu’une partie plai
 
 <sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution et prend les mesures nécessaires.
 
-<sup>2</sup> Il détermine les différents domaines. Ceux-ci peuvent se doter de secrétariats à plein temps.
+<sup>2</sup> …[^17]
 
 <sup>3</sup> Pour maîtriser une pénurie grave, il peut transférer au DEFR, à titre de précaution, la compétence de libérer des réserves obligatoires.
 
@@ -554,11 +554,35 @@ Dans la procédure, l’OFAE peut exercer les mêmes droits qu’une partie plai
 
 <sup>5</sup> Il veille à informer la population, les entreprises et les autorités de façon adéquate sur la situation en matière d’approvisionnement et il édicte des recommandations pour accroître la sécurité de l’approvisionnement.
 
-###### Art. 58 Délégué à l’approvisionnement économique du pays
+###### Art. 58[^18] Approvisionnement économique du pays
 
-<sup>1</sup> Le Conseil fédéral nomme un délégué à l’approvisionnement économique du pays. Ce délégué doit être issu des milieux économiques.
+<sup>1</sup> L’Approvisionnement économique du pays est composé du délégué, des domaines et de l’OFAE.
 
-<sup>2</sup> Le délégué dirige à titre accessoire l’OFAE et les domaines.
+<sup>2</sup> Le Conseil fédéral peut désigner d’autres services de la Confédération pour exécuter les tâches de l’Approvisionnement économique du pays.
+
+###### Art. 58a[^19] Délégué
+
+<sup>1</sup> Le Conseil fédéral nomme un délégué à l’approvisionnement économique du pays (délégué). Le délégué doit avoir acquis une vaste expérience dans les milieux économiques.
+
+<sup>2</sup> Le délégué dirige l’Approvisionnement économique du pays.
+
+<sup>3</sup> Il peut faire appel aux services visés à l’art. 58, al. 2.
+
+<sup>4</sup> Il suit avec les domaines la situation en matière d’approvisionnement et réalise les relevés statistiques requis pour garantir l’approvisionnement économique du pays. Il tient compte dans ces activités des relevés effectués par d’autres autorités et par les milieux économiques.
+
+<sup>5</sup> Il veille à ce que le traitement des données statistiques ne provoque pas une distorsion de la concurrence.
+
+###### Art. 58b[^20] Domaines
+
+<sup>1</sup> Le Conseil fédéral détermine les différents domaines. Ceux-ci peuvent se doter de secrétariats à plein temps.
+
+<sup>2</sup> Les domaines se composent majoritairement de spécialistes des milieux économiques, mais aussi de spécialistes de la Confédération, des cantons, des villes et des communes. Les membres des domaines rendent publics leurs liens d’intérêts.
+
+<sup>3</sup> Les domaines mettent à disposition leurs connaissances techniques et leurs réseaux professionnels pour garantir l’approvisionnement économique du pays.
+
+<sup>4</sup> Ils planifient et élaborent avec l’OFAE les préparatifs visés à l’art. 5, al. 1.
+
+<sup>5</sup> Le Conseil fédéral peut confier aux domaines des tâches qui s’inscrivent dans les mesures prévues aux art. 31 à 33. Il peut les habiliter à rendre des décisions.
 
 ###### Art. 59 Cantons
 
@@ -594,11 +618,7 @@ Pour garantir l’approvisionnement économique du pays, le Conseil fédéral pe
 
 <sup>2</sup> Pour remplir ses obligations internationales, il peut prendre des mesures d’intervention économique même si aucune pénurie grave ne menace ou n’est survenue en Suisse.
 
-###### Art. 62 Suivi de la situation en matière d’approvisionnement et enquêtes statistiques
-
-<sup>1</sup> Le Conseil fédéral suit en permanence la situation en matière d’approvisionnement et ordonne les enquêtes statistiques requises pour garantir l’approvisionnement économique du pays.
-
-<sup>2</sup> Il s’appuie à cet effet sur les relevés effectués par d’autres autorités et par les milieux économiques. Il veille à ce que le relevé et le traitement des données statistiques ne provoquent pas de distorsion de la concurrence.
+###### Art. 62[^21]
 
 ###### Art. 63 Obligation de garder le secret
 
@@ -608,9 +628,9 @@ Quiconque concourt à l’exécution de la présente loi est tenu de garder le s
 
 <sup>1</sup> Chacun doit fournir aux autorités compétentes et aux organisations des milieux économiques tous les renseignements requis pour l’exécution de la présente loi, mettre à leur disposition tous les documents nécessaires et leur donner libre accès à ses locaux et terrains.
 
-<sup>2</sup> L’art. 169 du code de procédure pénale[^14] s’applique par analogie.
+<sup>2</sup> L’art. 169 du code de procédure pénale[^22] s’applique par analogie.
 
-<sup>3</sup> Indépendamment de l’obligation de garder le secret, l’OFDF met les justificatifs et les données à la disposition de l’OFAE, des domaines, des organismes chargés de gérer les fonds de garantie et des organisations des milieux économiques, pour autant qu’ils soient indispensables à l’exécution la présente loi.[^15]
+<sup>3</sup> Indépendamment de l’obligation de garder le secret, l’OFDF met les justificatifs et les données à la disposition de l’OFAE, des domaines, des organismes chargés de gérer les fonds de garantie et des organisations des milieux économiques, pour autant qu’ils soient indispensables à l’exécution la présente loi.[^23]
 
 # Chapitre 9 Dispositions finales
 
@@ -624,7 +644,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juin 2017[^16]
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 2017[^24]
 
 Annexe 1
 
@@ -634,15 +654,15 @@ Annexe 1
 
 Le Conseil fédéral peut suspendre les dispositions suivantes:
 
-- 1. l’art. 2, al. 2, de la loi du 19 décembre 1958 sur la circulation routière[^17];
-- 2.[^18] …
-- 3.[^19] …
-- 3<sup>bis</sup>.[^20] …
-- 4.[^21] …
-- 5.[^22] …
-- 6.[^23] …
-- 7.[^24] …
-- 8.[^25] …
+- 1. l’art. 2, al. 2, de la loi du 19 décembre 1958 sur la circulation routière[^25];
+- 2.[^26] …
+- 3.[^27] …
+- 3<sup>bis</sup>.[^28] …
+- 4.[^29] …
+- 5.[^30] …
+- 6.[^31] …
+- 7.[^32] …
+- 8.[^33] …
 
 Annexe 2
 
@@ -652,38 +672,46 @@ Annexe 2
 
 I
 
-La loi du 8 octobre 1982 sur l’approvisionnement du pays[^26] est abrogée.
+La loi du 8 octobre 1982 sur l’approvisionnement du pays[^34] est abrogée.
 
 II
 
 Les actes ci-après sont modifiés comme suit:
 
-…[^27]
+…[^35]
 
 [^1]: RS 101
 [^2]: FF 2014 6859
-[^3]: RS 711
-[^4]: RS 220
-[^5]: RS 220
-[^6]: RS 210
-[^7]: RS 281.1
-[^8]: RS 311.0
-[^9]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^10]: RS 313.0
-[^11]: Nouvelle teneur selon le ch. I 19 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^12]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^13]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^14]: RS 312.0
+[^3]: Abrogée par le ch. I de la L du 20 juin 2025, avec effet au 1er nov. 2025 (RO 2025 618; FF 2025 812).
+[^4]: Nouvelle teneur selon le ch. I de la L du 20 juin 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 618; FF 2025 812).
+[^5]: Nouvelle teneur selon le ch. I de la L du 20 juin 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 618; FF 2025 812).
+[^6]: RS 711
+[^7]: RS 220
+[^8]: RS 220
+[^9]: RS 210
+[^10]: RS 281.1
+[^11]: RS 311.0
+[^12]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^13]: RS 313.0
+[^14]: Nouvelle teneur selon le ch. I 19 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^15]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^16]: ACF du 10 mai 2017
-[^17]: RS 741.01
-[^18]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
-[^19]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
-[^20]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1er oct. 2022 au 30 avr. 2023 (RO 2022 545).
-[^21]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
-[^22]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
-[^23]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
-[^24]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
-[^25]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
-[^26]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1, 2001 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15]
-[^27]: Les mod. peuvent être consultées au RO 2017 3097.
+[^16]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^17]: Abrogé par le ch. I de la L du 20 juin 2025, avec effet au 1er nov. 2025 (RO 2025 618; FF 2025 812).
+[^18]: Nouvelle teneur selon le ch. I de la L du 20 juin 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 618; FF 2025 812).
+[^19]: Introduit par le ch. I de la L du 20 juin 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 618; FF 2025 812).
+[^20]: Introduit par le ch. I de la L du 20 juin 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 618; FF 2025 812).
+[^21]: Abrogé par le ch. I de la L du 20 juin 2025, avec effet au 1er nov. 2025 (RO 2025 618; FF 2025 812).
+[^22]: RS 312.0
+[^23]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^24]: ACF du 10 mai 2017
+[^25]: RS 741.01
+[^26]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^27]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^28]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1er oct. 2022 au 30 avr. 2023 (RO 2022 545).
+[^29]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^30]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^31]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^32]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
+[^33]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
+[^34]: [RO 1983 931; 1992 288 annexe ch. 24; 1995 1018, 1794; 1996 3371 annexe 2 ch. 1; 2001 1439; 2006 2197 annexe ch. 48; 2010 1881 annexe 1 ch. II 18; 2012 3655 ch. I 15]
+[^35]: Les mod. peuvent être consultées au RO 2017 3097.
