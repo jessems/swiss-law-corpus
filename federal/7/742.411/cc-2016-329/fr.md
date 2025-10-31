@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/329"
 title: "Ordonnance du 25 mai 2016 sur le transport de marchandises par des entreprises de chemin de fer et de navigation (Ordonnance sur le transport de marchandises, OTM)"
 short: "OTM"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-329-20250101-fr-xml-6.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-329-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le transport de marchandises par <br>des entreprises de chemin
 
 (Ordonnance sur le transport de marchandises, OTM)
 
-du 25 mai 2016 (État le 1<sup>er</sup> janvier 2025)
+du 25 mai 2016 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -193,7 +193,7 @@ Pour les projets dont le volume d’investissement dépasse cinq millions de fra
 
 <sup>1</sup> L’OFT alloue les contributions d’investissement par voie de décision. Il y fixe notamment le taux de la contribution, les coûts imputables et le montant maximal de l’aide financière.
 
-<sup>2</sup> Lorsque les contributions d’investissement sont supérieures à cinq millions de francs, il décide de l’allocation en accord avec l’Administration fédérale des finances (AFF).
+<sup>2</sup> …[^7]
 
 <sup>3</sup> En règle générale, le délai fixé pour le début des travaux est de trois ans à compter de l’entrée en force de la décision d’allocation. L’allocation de contribution est caduque si le requérant ne commence pas les travaux de construction dans le délai fixé. Dans des cas motivés, l’OFT peut prolonger le délai de deux ans au plus.
 
@@ -217,7 +217,7 @@ Le versement des contributions d’investissement est exigible six mois après r
 
 <sup>3</sup> L’OFT exige le remboursement complet ou partiel des contributions d’investissement si l’installation subventionnée n’est pas mise à disposition de manière non discriminatoire.
 
-<sup>4</sup> Dans les cas de rigueur, il peut, en accord avec l’AFF, renoncer entièrement ou partiellement au remboursement.
+<sup>4</sup> Dans les cas de rigueur, il peut, en accord avec l’Administration fédérale des finances, renoncer entièrement ou partiellement au remboursement.[^8]
 
 <sup>5</sup> Les remboursements sont affectés aux besoins du trafic routier. Leur utilisation est régie par l’art. 3 LUMin.
 
@@ -225,11 +225,11 @@ Le versement des contributions d’investissement est exigible six mois après r
 
 ###### Art. 15 Transport combiné à travers les Alpes
 
-<sup>1</sup> En transport combiné non accompagné à travers les Alpes sur des distances de plus de 600 kilomètres et en transport combiné accompagné à travers les Alpes, la Confédération indemnise les entreprises de transport ferroviaire et les tiers pour les coûts non couverts des offres qu’elle a commandées et qui ont été effectivement fournies.[^7]
+<sup>1</sup> En transport combiné non accompagné à travers les Alpes sur des distances de plus de 600 kilomètres et en transport combiné accompagné à travers les Alpes, la Confédération indemnise les entreprises de transport ferroviaire et les tiers pour les coûts non couverts des offres qu’elle a commandées et qui ont été effectivement fournies.[^9]
 
 <sup>2</sup> L’OFT fixe les échéances des différentes phases de la procédure de commande et des taux maximaux de contribution.
 
-<sup>2bis</sup> En transport combiné non accompagné à travers les Alpes sur des distances de moins de 600 kilomètres, la Confédération peut verser une indemnité forfaitaire par envoi. Cette indemnité est plus élevée que celle par envoi sur des distances de plus de 600 kilomètres. L’OFT fixe le montant de l’indemnité par envoi.[^8]
+<sup>2bis</sup> En transport combiné non accompagné à travers les Alpes sur des distances de moins de 600 kilomètres, la Confédération peut verser une indemnité forfaitaire par envoi. Cette indemnité est plus élevée que celle par envoi sur des distances de plus de 600 kilomètres. L’OFT fixe le montant de l’indemnité par envoi.[^10]
 
 <sup>3</sup> Les entreprises de transport ferroviaire et les tiers qui font valoir leur droit à des contributions d’exploitation présentent chaque année une offre à l’OFT.
 
@@ -256,7 +256,7 @@ Lorsqu’un canton commande une offre de transport ferroviaire de marchandises e
 - b. la présentation d’une stratégie cantonale en matière de transport de marchandises ou d’une conception relative au transport de marchandises;
 - c. le montant de la contribution demandée à la Confédération pour la période correspondante.
 
-<sup>2</sup> Lorsqu’un canton commande une offre sur le réseau des chemins de fer à voie étroite, les contributions d’exploitation de la Confédération peuvent être augmentées jusqu’à concurrence de la part en pour-cent de la participation fédérale prévue à l’annexe 3 de l’ordonnance du 16 octobre 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs (OITRV)[^9].[^10]
+<sup>2</sup> Lorsqu’un canton commande une offre sur le réseau des chemins de fer à voie étroite, les contributions d’exploitation de la Confédération peuvent être augmentées jusqu’à concurrence de la part en pour-cent de la participation fédérale prévue à l’annexe 3 de l’ordonnance du 16 octobre 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs (OITRV)[^11].[^12]
 
 <sup>3</sup> L’OFT conclut, conjointement avec le canton, une convention avec le prestataire.
 
@@ -272,11 +272,11 @@ Lorsqu’un canton commande une offre de transport ferroviaire de marchandises e
 
 <sup>5</sup> Si les volumes transportés annuellement au moyen de la nouvelle offre sont inférieurs de plus de 20 % aux volumes indiqués dans la demande, la Confédération peut abaisser sa contribution d’exploitation ou en exiger le remboursement partiel. Le droit aux contributions d’exploitation est caduc si la nouvelle offre est supprimée prématurément.
 
-###### Art. 18 Fin du versement des contributions d’exploitation et des indemnités[^11]
+###### Art. 18 Fin du versement des contributions d’exploitation et des indemnités[^13]
 
-<sup>1</sup> La Confédération verse des contributions d’exploitation et des indemnités pour les prestations de transport combiné non accompagné à travers les Alpes jusqu’à fin 2030.[^12]
+<sup>1</sup> La Confédération verse des contributions d’exploitation et des indemnités pour les prestations de transport combiné non accompagné à travers les Alpes jusqu’à fin 2030.[^14]
 
-<sup>2</sup> Elle peut participer jusqu’à fin 2027 aux commandes cantonales de transport de marchandises sur les réseaux à voie étroite et normale.[^13]
+<sup>2</sup> Elle peut participer jusqu’à fin 2027 aux commandes cantonales de transport de marchandises sur les réseaux à voie étroite et normale.[^15]
 
 <sup>3</sup> Elle peut encourager de nouvelles offres de transport ferroviaire de marchandises jusqu’à fin 2027 au plus tard.
 
@@ -331,7 +331,7 @@ Elle doit contenir les documents suivants:
 
 <sup>1</sup> Le requérant adresse un rapport à l’OFT sur la mise en œuvre de l’innovation technique, les résultats pratiques et l’utilité effective pour le transport ferroviaire de marchandises.
 
-<sup>2</sup> Le contenu du rapport n’est pas considéré comme un secret professionnel, d’affaires ou de fabrication au sens de la loi du 17 décembre 2004 sur la transparence[^14].
+<sup>2</sup> Le contenu du rapport n’est pas considéré comme un secret professionnel, d’affaires ou de fabrication au sens de la loi du 17 décembre 2004 sur la transparence[^16].
 
 # Section 5 Contributions d’investissement ou d’exploitation pour le transport de véhicules routiers accompagnés
 
@@ -339,7 +339,7 @@ Elle doit contenir les documents suivants:
 
 <sup>1</sup> Lorsque la Confédération verse des contributions d’investissement ou d’exploitation pour encourager le transport de véhicules routiers accompagnés (chargement des automobiles), les contributions d’investissement sont allouées en tant que prêt sans intérêt remboursable, ou à fonds perdus.
 
-<sup>2</sup> La procédure de commande et de demande de contribution d’exploitation est régie par les art. 30 à 32 et 36 à 41 OITRV[^15].[^16]
+<sup>2</sup> La procédure de commande et de demande de contribution d’exploitation est régie par les art. 30 à 32 et 36 à 41 OITRV[^17].[^18]
 
 # Section 6 Octroi du raccordement, planification et construction de voies de raccordement
 
@@ -382,7 +382,7 @@ Le gestionnaire d’infrastructure communique au raccordé et motive par écrit,
 
 <sup>1</sup> Les demandes d’autorisation de construire, de modifier ou de démanteler des voies de raccordement sont soumises à une vérification de l’OFT conformément à l’art. 13, al. 2, LTM. Les demandes d’autorisation de construire qui portent sur des constructions et des installations situées sur ou sous des voies de raccordement ou à proximité de celles-ci sont également soumises à cette vérification, dans la mesure où lesdites constructions ou installations pourraient entraver la sécurité de l’exploitation des voies de raccordement.
 
-<sup>2</sup> Ne sont pas soumises à cette vérification les demandes d’autorisation de construire qui portent sur les constructions et les installations visées à l’art. 1*a* de l’ordonnance du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires (OPAPIF)[^17].
+<sup>2</sup> Ne sont pas soumises à cette vérification les demandes d’autorisation de construire qui portent sur les constructions et les installations visées à l’art. 1*a* de l’ordonnance du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires (OPAPIF)[^19].
 
 <sup>3</sup> Les documents à présenter en vue de la vérification sont mentionnés à l’art. 3, al. 1 et 2, OPAPIF.
 
@@ -396,11 +396,11 @@ Le gestionnaire d’infrastructure communique au raccordé et motive par écrit,
 
 <sup>1</sup> L’exploitation et la maintenance des voies de raccordement sont régies par les dispositions de sécurité prévues par la législation ferroviaire.
 
-<sup>2</sup> L’exploitation des voies de raccordement ne requiert ni agrément de sécurité, ni certificat de sécurité, ni système de gestion de la sécurité.[^18]
+<sup>2</sup> L’exploitation des voies de raccordement ne requiert ni agrément de sécurité, ni certificat de sécurité, ni système de gestion de la sécurité.[^20]
 
 ###### Art. 32 Autorisation d’exploiter
 
-<sup>1</sup> La demande d’octroi d’une autorisation d’exploiter doit être présentée à l’OFT au plus tard trois mois avant la mise en service prévue des voies de raccordement. Les documents à présenter sont régis par l’art. 8 de l’ordonnance du 23 novembre 1983 sur les chemins de fer (OCF)[^19].
+<sup>1</sup> La demande d’octroi d’une autorisation d’exploiter doit être présentée à l’OFT au plus tard trois mois avant la mise en service prévue des voies de raccordement. Les documents à présenter sont régis par l’art. 8 de l’ordonnance du 23 novembre 1983 sur les chemins de fer (OCF)[^21].
 
 <sup>2</sup> L’OFT peut retirer l’autorisation lorsqu’une exploitation sûre des voies de raccordement n’est plus garantie, en particulier du fait d’un entretien défectueux.
 
@@ -410,11 +410,11 @@ Le gestionnaire d’infrastructure communique au raccordé et motive par écrit,
 
 <sup>1</sup> Les raccordés édictent des prescriptions d’exploitation qui garantissent l’exécution fiable de l’exploitation ferroviaire aussi bien en conditions normales qu’en cas de perturbation.
 
-<sup>2</sup> Ils y prescrivent notamment le port de l’équipement personnel de protection ainsi que les mesures à prendre en cas d’événement conformément aux art. 15 et 16 de l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^20].
+<sup>2</sup> Ils y prescrivent notamment le port de l’équipement personnel de protection ainsi que les mesures à prendre en cas d’événement conformément aux art. 15 et 16 de l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^22].
 
 <sup>3</sup> Les raccordés qui exécutent eux-mêmes des courses édictent les prescriptions d’exploitation nécessaires à une exploitation sûre sur la voie de raccordement.
 
-<sup>4</sup> Les raccordés mettent leurs prescriptions d’exploitation suffisamment tôt, mais au plus tard trois mois avant la mise en vigueur prévue, à la disposition de l’OFT en vue de son activité de surveillance. Les prescriptions d’exploitation qui dérogent aux prescriptions de circulation des trains édictées par l’OFT en vertu de l’art. 17, al. 3, LCdF[^21] doivent être présentées à l’OFT pour approbation au plus tard trois mois avant la mise en vigueur prévue.
+<sup>4</sup> Les raccordés mettent leurs prescriptions d’exploitation suffisamment tôt, mais au plus tard trois mois avant la mise en vigueur prévue, à la disposition de l’OFT en vue de son activité de surveillance. Les prescriptions d’exploitation qui dérogent aux prescriptions de circulation des trains édictées par l’OFT en vertu de l’art. 17, al. 3, LCdF[^23] doivent être présentées à l’OFT pour approbation au plus tard trois mois avant la mise en vigueur prévue.
 
 ###### Art. 34 Personnel
 
@@ -424,11 +424,11 @@ Le gestionnaire d’infrastructure communique au raccordé et motive par écrit,
 
 <sup>3</sup> Si la sécurité de l’exploitation impose des exigences particulières, les raccordés vérifient périodiquement les connaissances du service et l’état de santé de leur personnel.
 
-<sup>4</sup> Les personnes qui conduisent des véhicules moteurs ou exercent des activités déterminantes pour la sécurité sur les voies de raccordement sont soumises aux dispositions d’exécution, édictées par le DETEC, de l’ordonnance du 4 novembre 2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire[^22].
+<sup>4</sup> Les personnes qui conduisent des véhicules moteurs ou exercent des activités déterminantes pour la sécurité sur les voies de raccordement sont soumises aux dispositions d’exécution, édictées par le DETEC, de l’ordonnance du 4 novembre 2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire[^24].
 
 ###### Art. 35 Véhicules
 
-<sup>1</sup> Les véhicules qui circulent uniquement sur des voies de raccordement sont soumis aux dispositions d’exécution édictées par le DETEC en vertu de l’art. 81 OCF[^23].
+<sup>1</sup> Les véhicules qui circulent uniquement sur des voies de raccordement sont soumis aux dispositions d’exécution édictées par le DETEC en vertu de l’art. 81 OCF[^25].
 
 <sup>2</sup> Ces véhicules ne sont pas soumis au régime de l’autorisation d’exploiter.
 
@@ -453,7 +453,7 @@ Il peut, dans des cas particuliers, autoriser des dérogations aux dispositions 
 
 <sup>2</sup> Ils adaptent les constructions, installations et véhicules existants en fonction des nouvelles connaissances, conditions-cadre ou prescriptions, dans la mesure où la sécurité l’exige.
 
-<sup>3</sup> En ce qui concerne les installations électriques, le raccordé est considéré comme l’exploitant conformément à l’art. 46 OCF[^24].
+<sup>3</sup> En ce qui concerne les installations électriques, le raccordé est considéré comme l’exploitant conformément à l’art. 46 OCF[^26].
 
 ###### Art. 38 Assurance responsabilité civile
 
@@ -513,15 +513,15 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 4 novembre 2009 sur la promotion du transport ferroviaire de marchandises[^25];
-- 2. l’ordonnance du 26 février 1992 sur les voies de raccordement[^26];
-- 3. l’ordonnance du 4 novembre 2009 sur le transport de marchandises[^27].
+- 1. l’ordonnance du 4 novembre 2009 sur la promotion du transport ferroviaire de marchandises[^27];
+- 2. l’ordonnance du 26 février 1992 sur les voies de raccordement[^28];
+- 3. l’ordonnance du 4 novembre 2009 sur le transport de marchandises[^29].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^28]
+…[^30]
 
 [^1]: RS 742.41
 [^2]: RS 725.116.2
@@ -529,25 +529,27 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^4]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2023 805).
 [^5]: RS 742.101
 [^6]: Introduit par le ch. I 6 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2023 805).
-[^8]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2023 805).
-[^9]: RS 745.16
-[^10]: Nouvelle teneur selon l’annexe 4 ch. II 3 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2023 805).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2023 805).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er fév. 2020 (RO 2019 4379).
-[^14]: RS 152.3
-[^15]: RS 745.16
-[^16]: Nouvelle teneur selon l’annexe 4 ch. II 3 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
-[^17]: RS 742.142.1
-[^18]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 183).
-[^19]: RS 742.141.1
-[^20]: RS 742.161
-[^21]: RS 742.101
-[^22]: RS 742.141.2
-[^23]: RS 742.141.1
-[^24]: RS 742.141.1
-[^25]: [RO 2009 5953]
-[^26]: [RO 1992 573, 1994 10 ch. I 4, 2000 741 art. 10 ch. 3, 2009 6013]
-[^27]: [RO 2009 6025, 2012 6541 annexe 3 ch. II 1]
-[^28]: Les mod. peuvent être consultées au RO 2016 1859.
+[^7]: Abrogé par le ch. I 7 de l’O du 27 août 2025 relative à la suppression de l’exigence d’approbation ou de consultation du DFF ou de l’AFF concernant douze subventions, avec effet au 1er nov. 2025 (RO 2025 550).
+[^8]: Nouvelle teneur selon le ch. I 7 de l’O du 27 août 2025 relative à la suppression de l’exigence d’approbation ou de consultation du DFF ou de l’AFF concernant douze subventions, en vigueur depuis le 1er nov. 2025 (RO 2025 550).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2023 805).
+[^10]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2023 805).
+[^11]: RS 745.16
+[^12]: Nouvelle teneur selon l’annexe 4 ch. II 3 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2023 805).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2023 805).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er fév. 2020 (RO 2019 4379).
+[^16]: RS 152.3
+[^17]: RS 745.16
+[^18]: Nouvelle teneur selon l’annexe 4 ch. II 3 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^19]: RS 742.142.1
+[^20]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 183).
+[^21]: RS 742.141.1
+[^22]: RS 742.161
+[^23]: RS 742.101
+[^24]: RS 742.141.2
+[^25]: RS 742.141.1
+[^26]: RS 742.141.1
+[^27]: [RO 2009 5953]
+[^28]: [RO 1992 573, 1994 10 ch. I 4, 2000 741 art. 10 ch. 3, 2009 6013]
+[^29]: [RO 2009 6025, 2012 6541 annexe 3 ch. II 1]
+[^30]: Les mod. peuvent être consultées au RO 2016 1859.
