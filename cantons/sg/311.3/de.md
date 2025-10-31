@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.3"
 title: "Gebührentarif für das Gesundheitsrecht"
 lang: "de"
-version: "2024-12-01"
-source: "https://www.lexfind.ch/tolv/248139/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/263542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14263"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gebührentarif
 für das Gesundheitsrecht1
-vom 25. Mai 1993 (Stand 1. Dezember 2024)
+vom 25. Mai 1993 (Stand 1. November 2025)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlässt
@@ -60,7 +60,8 @@ sGS 821.1.
 46–90 (sGS 312.0); Art. 62 der V über die Ausübung von Berufen der Gesundheitspflege
 vom 21. Juni 2011, nGS 46–91 (sGS 312.1); Art. 33 der V über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni 2011, nGS 46–95 (sGS 325.11); III. Nachtrag vom
 18. Januar 2022, nGS 2022-006; IV. Nachtrag vom 20. Dezember 2022, nGS 2022-079;
-V. Nachtrag vom 19. November 2024, nGS 2024-049.
+V. Nachtrag vom 19. November 2024, nGS 2024-049; VI. Nachtrag vom 23. September 2025,
+nGS 2025-040.
 5
 sGS 311.1.
 6	Geändert durch VMB.
@@ -95,150 +96,174 @@ und Psychotherapeuten  . . . . . . . . . . . . . . . . . . . . . .
 500.–
 
 022.1 und 022.2 12
-0313	Bewilligung zum Betrieb einer privaten Einrichtung der Gesundheitspflege (Art. 51)  . . . . . . . . . . .
-0414	
+023.113	
+Überbrückungsbewilligung für einen medizinischen
+Beruf . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		Die Gebühr nach dieser Ziffer wird an die Gebühr
+nach Ziff. 00 dieses Erlasses angerechnet, wenn die
+Bewilligung zur Ausübung eines medizinischen
+Berufs nahtlos an die Überbrückungsbewilligung
+anschliesst.
+023.214	
+Überbrückungsbewilligung für einen Beruf der Gesundheitspflege . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		Die Gebühr nach dieser Ziffer wird an die Gebühr
+nach Ziff. 02 dieses Erlasses angerechnet, wenn die
+Bewilligung zur Ausübung eines Berufs der Gesundheitspflege nahtlos an die Überbrückungsbewilligung anschliesst.
+15
+023.3 	
+Überbrückungsbewilligung für den Beruf der Psychotherapeutin oder des Psychotherapeuten  . . . . . . . . .
+		Die Gebühr nach dieser Ziffer wird an die Gebühr
+nach Ziff. 022 dieses Erlasses angerechnet, wenn die
+Bewilligung zur Ausübung des Berufs der Psychotherapeutin oder des Psychotherapeuten nahtlos an
+die Überbrückungsbewilligung anschliesst.
+0316	Bewilligung zum Betrieb einer privaten Einrichtung der Gesundheitspflege (Art. 51)  . . . . . . . . . . .
+0417	
 Berufsausübungsbewilligung im vereinfachten Ver-
 
 fahren (Listengesuche)  . . . . . . . . . . . . . . . . . . . . . . .
+
+10	Geändert durch IV. Nachtrag.
+11	Geändert durch IV. Nachtrag.
+12	Aufgehoben durch VBG.
+13	Eingefügt durch VI. Nachtrag.
+14	Eingefügt durch VI. Nachtrag.
+15	Eingefügt durch VI. Nachtrag.
+16	Geändert durch VEG.
+17	Eingefügt durch V. Nachtrag.
+
+2
+
+500.– bis 1000.–
+
+300.– bis
+
+800.–
+
+300.– bis
+
+800.–
 
 500.– bis 5000.–
 200.– bis
 
 300.–
 
-1618	Bewilligung für Stellvertreterinnen und Stellvertreter  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+311.3
+Ziff.
+
+118
+
+Fr.
+
+Verordnung über die Ausübung der
+medizinischen Berufe vom 21. Juni 201119
+
+11 bis 15 20
+1621	Bewilligung für Stellvertreterinnen und Stellvertreter  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 100.– bis
 
 400.–
 
-1719
+1722
 
 200.– bis
 
 400.–
 
-115
-
-Verordnung über die Ausübung der
-medizinischen Berufe vom 21. Juni 201116
-
-11 bis 15 17
-
 Bewilligung für Assistentinnen und Assistenten . .
 
-1820	
+1823	
 Meldung
 
 für 90-Tage-Dienstleisterinnen und
 -Dienstleister  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  			200.–
 
-10	Geändert durch IV. Nachtrag.
-11	Geändert durch IV. Nachtrag.
-12	Aufgehoben durch VBG.
-13	Geändert durch VEG.
-14	Eingefügt durch V. Nachtrag.
-15	Geändert durch VMB.
-16 sGS 312.0.
-17	Aufgehoben durch VMB.
-18	Geändert durch IV. Nachtrag.
-19	Geändert durch IV. Nachtrag.
-20	Geändert durch IV. Nachtrag.
-
-2
-
-311.3
-Ziff.
-
-Fr.
-
-221
-2bis 22
+224
+2bis 25
 
 Verordnung zum Einführungsgesetz zur
-Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 199523
+Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 199526
 
-21bis 24	Zulassung als Leistungserbringer zulasten der obligatorischen Krankenpflegeversicherung (Art. 36
+21bis 27	Zulassung als Leistungserbringer zulasten der obligatorischen Krankenpflegeversicherung (Art. 36
 des Bundesgesetzes über die Krankenversicherung) 100.– bis 2000.–
 3
 
 Vollzugsverordnung zum eidgenössischen
-Epidemiengesetz vom 13. Mai 1986 25
+Epidemiengesetz vom 13. Mai 1986 28
 
-3126	Verfügung der Kantonsärztin oder des Kantonsarztes oder der Amtsärztin oder des Amtsarztes
+3129	Verfügung der Kantonsärztin oder des Kantonsarztes oder der Amtsärztin oder des Amtsarztes
 (Art. 2 und 3)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 100.– bis
 
 500.–
 
-200.– bis
+4 30
 
-500.–
-
-200.– bis
-
-500.–
-
-4 27
-5 28
-
-Heilmittelverordnung vom 21. Juni 201129
-
-5130 	
-Bewilligung zur Herstellung von Arzneimitteln
-(Art. 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-52 31 	Bewilligung zur Lagerung von Blut und Blutpro-
-
-dukten (Art. 4)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-53 32 	Bewilligung zum Betrieb einer öffentlichen Apo-
-
-theke einschliesslich Inspektion (Art. 16) . . . . . . . .
-
-650.– bis 1500.–
-
-54 33 	
-Bewilligung zum Betrieb einer Privatapotheke
-einschliesslich Inspektion (Art. 22)  . . . . . . . . . . . . .
-
-300.– bis 1000.–
-
-21	Aufgehoben durch VBG.
-22	Eingefügt durch III. Nachtrag.
-23 sGS 331.111.
-24	Eingefügt durch III. Nachtrag.
-25 sGS 313.1.
-26 Geändert durch IV. Nachtrag.
-27 Aufgehoben durch V über die Lebensmittelkontrolle.
-28	Geändert durch Heilmittelverordnung.
-29 sGS 314.3.
-30	Geändert durch Heilmittelverordnung.
-31	Geändert durch Heilmittelverordnung.
-32	Geändert durch Heilmittelverordnung.
-33	Geändert durch Heilmittelverordnung.
+18	Geändert durch VMB.
+19 sGS 312.0.
+20	Aufgehoben durch VMB.
+21	Geändert durch IV. Nachtrag.
+22	Geändert durch IV. Nachtrag.
+23	Geändert durch IV. Nachtrag.
+24	Aufgehoben durch VBG.
+25	Eingefügt durch III. Nachtrag.
+26 sGS 331.111.
+27	Eingefügt durch III. Nachtrag.
+28 sGS 313.1.
+29 Geändert durch IV. Nachtrag.
+30 Aufgehoben durch V über die Lebensmittelkontrolle.
 
 3
 
 311.3
 Ziff.
 
+5 31
+
 Fr.
 
-55 34 	Bewilligung zum Betrieb einer Spital- oder Heimapotheke einschliesslich Inspektion (Art. 25)  . . . .
-56 35	
+Heilmittelverordnung vom 21. Juni 201132
+
+5133 	
+Bewilligung zur Herstellung von Arzneimitteln
+(Art. 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+52 34 	Bewilligung zur Lagerung von Blut und Blutpro-
+
+dukten (Art. 4)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+53 35 	Bewilligung zum Betrieb einer öffentlichen Apo-
+
+200.– bis
+
+500.–
+
+200.– bis
+
+500.–
+
+theke einschliesslich Inspektion (Art. 16) . . . . . . . .
+
+650.– bis 1500.–
+
+54 36 	
+Bewilligung zum Betrieb einer Privatapotheke
+einschliesslich Inspektion (Art. 22)  . . . . . . . . . . . . .
+
+300.– bis 1000.–
+
+55 37 	Bewilligung zum Betrieb einer Spital- oder Heim-
+
+apotheke einschliesslich Inspektion (Art. 25)  . . . .
+
+56 38	
 Bewilligung zum Betrieb einer Drogerie einschliess-
 
 lich Inspektion (Art. 28)  . . . . . . . . . . . . . . . . . . . . . .
 
-57 36	Bewilligung zur Abgabe von Tierarzneimitteln in
-
+57 39	Bewilligung zur Abgabe von Tierarzneimitteln in
 Zoo- und Imkerfachgeschäften (Art. 31)  . . . . . . . .
-
-58 37	Bewilligung zum Versandhandel mit Arzneimitteln
-(Art. 27 des Bundesgesetzes über Arzneimittel
-und Medizinprodukte [Heilmittelgesetz] vom
-15. Dezember 200038) . . . . . . . . . . . . . . . . . . . . . . . . .
 
 550.– bis 2500.–
 550.– bis 1500.–
@@ -246,13 +271,37 @@ und Medizinprodukte [Heilmittelgesetz] vom
 
 500.–
 
+58 40	Bewilligung zum Versandhandel mit Arzneimitteln
+
+(Art. 27 des Bundesgesetzes über Arzneimittel
+und Medizinprodukte [Heilmittelgesetz] vom
+15. Dezember 200041) . . . . . . . . . . . . . . . . . . . . . . . . .
+
+59 42	übrige Inspektionen einschliesslich Protokoll und
+
 500.– bis 2500.–
 
-59 39	übrige Inspektionen einschliesslich Protokoll und
 Korrespondenz, je Inspektorin oder Inspektor und
 Stunde  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  			150.–
+
+31	Geändert durch Heilmittelverordnung.
+32 sGS 314.3.
+33	Geändert durch Heilmittelverordnung.
+34	Geändert durch Heilmittelverordnung.
+35	Geändert durch Heilmittelverordnung.
+36	Geändert durch Heilmittelverordnung.
+37	Geändert durch Heilmittelverordnung.
+38	Geändert durch Heilmittelverordnung.
+39	Geändert durch Heilmittelverordnung.
+40	Geändert durch Heilmittelverordnung.
+41 SR 812.21.
+42	Geändert durch IV. Nachtrag.
+
+4
+
+311.3
 6	Vollzugsverordnung zur Bundesgesetzgebung
-über die Betäubungsmittel vom 2. Juli 198540
+über die Betäubungsmittel vom 2. Juli 198543
 61 	Erteilung und Entzug von Bewilligungen (Art. 2
 Abs. 2)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -270,35 +319,29 @@ Abs. 2)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Besondere Verfügungen und Kontrollen  . . . . . . . .
 
-741	Verordnung zum Einführungsgesetz
+744	Verordnung zum Einführungsgesetz
 zum Bundesgesetz über die Förderung
 der Ausbildung im Bereich der Pflege
-vom 19. November 202442
-7143
+vom 19. November 202445
+7146
 
 Verfügen des Ausbildungsbeitrags für ein Semester
 
-34	Geändert durch Heilmittelverordnung.
-35	Geändert durch Heilmittelverordnung.
-36	Geändert durch Heilmittelverordnung.
-37	Geändert durch Heilmittelverordnung.
-38 SR 812.21.
-39	Geändert durch IV. Nachtrag.
-40 sGS 314.5.
-41 Eingefügt durch V. Nachtrag.
-42 sGS 312.21.
-43 Eingefügt durch V. Nachtrag.
-
-4
-
-311.3
 Schlussbestimmungen
-Der Gebührentarif für die Gesundheitspolizei vom 25. Januar 198344 wird aufge­
+Der Gebührentarif für die Gesundheitspolizei vom 25. Januar 198347 wird aufge­
 hoben.
 Dieser Tarif wird ab 1. Juli 1993 angewendet.
 
+43
 44
+45
+46
+47
 
+sGS 314.5.
+Eingefügt durch V. Nachtrag.
+sGS 312.21.
+Eingefügt durch V. Nachtrag.
 nGS 18–14 (sGS 311.3).
 
 5
