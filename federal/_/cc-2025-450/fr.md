@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/450"
 title: "Ordonnance du 25 juin 2025 sur l’aménagement des cours d’eau (OACE)"
 short: "OACE"
 lang: "fr"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/450/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2025-450-20250801-fr-xml-1.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/450/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2025-450-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur l’aménagement des cours d’eau
 
 (OACE)
 
-du 25 juin 2025 (État le 1<sup>er</sup> août 2025)
+du 25 juin 2025 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -305,7 +305,7 @@ Les demandes contiennent les documents suivants:
 
 <sup>1</sup> L’OFEV fixe le montant des indemnités par voie de décision.
 
-<sup>2</sup> Il décide de l’allocation des indemnités supérieures à 10 millions de francs en accord avec l’Administration fédérale des finances.
+<sup>2</sup> …[^3]
 
 <sup>3</sup> Il verse les contributions en fonction de l’avancement du projet.
 
@@ -384,7 +384,7 @@ L’OFEV met à disposition des aides à l’exécution relatives en particulier
 
 ###### Art. 29 Géoinformation
 
-L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^3].
+L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^4].
 
 # Chapitre 5 Exécution par les cantons
 
@@ -398,7 +398,7 @@ L’OFEV prescrit les modèles de géodonnées et les modèles de représentatio
 
 ###### Art. 31 Abrogation du droit en vigueur
 
-L’ordonnance du 2 novembre 1994 sur l’aménagement des cours d’eau (OACE)[^4] est abrogée.
+L’ordonnance du 2 novembre 1994 sur l’aménagement des cours d’eau (OACE)[^5] est abrogée.
 
 ###### Art. 32 Modification d’autres actes
 
@@ -406,7 +406,7 @@ La modification d’autres actes est réglée en annexe.
 
 ###### Art. 33 Dispositions transitoires
 
-<sup>1</sup> Les cantons édictent les dispositions d’exécution de la LACE et de la présente ordonnance dans un délai de cinq ans à compter de l’entrée en vigueur de la modification du 15 mars 2024[^5] de la LACE.
+<sup>1</sup> Les cantons édictent les dispositions d’exécution de la LACE et de la présente ordonnance dans un délai de cinq ans à compter de l’entrée en vigueur de la modification du 15 mars 2024[^6] de la LACE.
 
 <sup>2</sup> Ils remettent à l’OFEV les vues d’ensemble des risques et les planifications globales visées à l’art. 5, al. 1, let. f et g, pour la première fois d’ici au 1<sup>er</sup> décembre 2031.
 
@@ -422,11 +422,12 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^6]
+…[^7]
 
 [^1]: RS 721.100
 [^2]: RS 616.1
-[^3]: RS 510.620
-[^4]: [ RO 1994 2502; 1998 2863 ann. 5 ch. 2; 2000 243 ann. ch. 5; 2007 5823 ch. I 9; 2008 2809 ann. 2 ch. 4; 2011 649 ch. I 2, 1955 ann. ch. 1; 2015 427 ch. I 3]
-[^5]: RO 2025 430
-[^6]: Les mod. peuvent être consultées au RO 2025 450.
+[^3]: Abrogé par le ch. I 3 de l’O du 27 août 2025 relative à la suppression de l’exigence d’approbation ou de consultation du DFF ou de l’AFF concernant douze subventions, avec effet au 1er nov. 2025 (RO 2025 550).
+[^4]: RS 510.620
+[^5]: [ RO 1994 2502; 1998 2863 ann. 5 ch. 2; 2000 243 ann. ch. 5; 2007 5823 ch. I 9; 2008 2809 ann. 2 ch. 4; 2011 649 ch. I 2, 1955 ann. ch. 1; 2015 427 ch. I 3]
+[^6]: RO 2025 430
+[^7]: Les mod. peuvent être consultées au RO 2025 450.

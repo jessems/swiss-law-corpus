@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/450"
 title: "Ordinanza del 25 giugno 2025 sulla sistemazione dei corsi d’acqua (OSCA)"
 short: "OSCA"
 lang: "it"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/450/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2025-450-20250801-it-xml-1.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/450/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2025-450-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla sistemazione dei corsi d’acqua
 
 (OSCA)
 
-del 25 giugno 2025 (Stato 1° agosto 2025)
+del 25 giugno 2025 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -305,7 +305,7 @@ La domanda contiene i seguenti documenti:
 
 <sup>1</sup> L’UFAM fissa l’ammontare dell’indennità mediante decisione.
 
-<sup>2</sup> D’intesa con l’Amministrazione federale delle finanze (AFF), decide la concessione di indennità superiori a dieci milioni di franchi.
+<sup>2</sup> ...[^3]
 
 <sup>3</sup> Paga i contributi a seconda dello stato di avanzamento del progetto.
 
@@ -384,7 +384,7 @@ L’UFAM elabora aiuti all’esecuzione segnatamente in materia di:
 
 ###### Art. 29 Geoinformazione
 
-L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^3] sulla geoinformazione (OGI).
+L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^4] sulla geoinformazione (OGI).
 
 # Capitolo 5: Esecuzione da parte dei Cantoni
 
@@ -398,7 +398,7 @@ L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi 
 
 ###### Art. 31 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 novembre 1994[^4] sulla sistemazione dei corsi d’acqua è abrogata.
+L’ordinanza del 2 novembre 1994[^5] sulla sistemazione dei corsi d’acqua è abrogata.
 
 ###### Art. 32 Modifica di altri atti normativi
 
@@ -406,7 +406,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 ###### Art. 33 Disposizioni transitorie
 
-<sup>1</sup> I Cantoni emanano le disposizioni esecutive concernenti sia la LSCA sia la presente ordinanza entro cinque anni dall’entrata in vigore della modifica del 15 marzo 2024[^5] della LSCA.
+<sup>1</sup> I Cantoni emanano le disposizioni esecutive concernenti sia la LSCA sia la presente ordinanza entro cinque anni dall’entrata in vigore della modifica del 15 marzo 2024[^6] della LSCA.
 
 <sup>2</sup> Presentano per la prima volta entro il 1° dicembre 2031 all’UFAM le panoramiche dei rischi e le pianificazioni globali di cui all’articolo 5 capoverso 1 lettere f e g.
 
@@ -422,11 +422,12 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^6]
+...[^7]
 
 [^1]: RS 721.100
 [^2]: RS 616.1
-[^3]: RS 510.620
-[^4]: [ RU 1994 2502; 1998 2863 all. 5 n. 2; 2000 243 all. n. 5; 2007 5823 I 9; 2008 2809 all. 2 n. 4; 2011 649 I 2, 1955 all. n. 1; 2015 427 I 3]
-[^5]: RU 2025 430
-[^6]: Le mod. possono essere consultate alla RU 2025 450.
+[^3]: Abrogato dalla cifra I n. 3 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, con effetto dal 1° nov. 2025 (RU 2025 550).
+[^4]: RS 510.620
+[^5]: [ RU 1994 2502; 1998 2863 all. 5 n. 2; 2000 243 all. n. 5; 2007 5823 I 9; 2008 2809 all. 2 n. 4; 2011 649 I 2, 1955 all. n. 1; 2015 427 I 3]
+[^6]: RU 2025 430
+[^7]: Le mod. possono essere consultate alla RU 2025 450.
