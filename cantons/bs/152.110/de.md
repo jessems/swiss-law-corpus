@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/250414/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des
 Grossen Rates
 (AB)
-Vom 29. Juni 2006 (Stand 1. Februar 2025)
+Vom 29. Juni 2006 (Stand 1. November 2025)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 86 des Gesetzes über die Geschäftsordnung des Grossen Rates (GO) vom 29. Juni
 2006 1), nach Einsichtnahme in den Bericht der Spezialkommission für die Umsetzung der neuen Ver fassung Nr. 06.5165.02, vom 23. Mai 2006, *
@@ -207,6 +207,27 @@ CHF 200.
 
 Die genannten Ansätze sind die netto ausbezahlten Beträge.
 
+§ 11a *
+
+Zuständigkeiten berufliche Vorsorge
+
+Das Ratsbüro des Grossen Rates erteilt der Vorsorgeeinrichtung die Auskünfte über die ver sicherungspflichtigen Mitglieder des Grossen Rates, die nötig sind für die Durchführung derer Vorsorge, insbesondere für die Führung der Alterskonten und die Berechnung der Beiträge.
+2
+Das Ratsbüro legt auf Beginn einer neuen Legislatur den Zeitaufwand für das parlamentarische Man dat fest.
+1
+
+§ 11b *
+
+Vorsorgebeitrag
+
+Das Ratsbüro entscheidet über die Auszahlung eines Vorsorgebeitrags gemäss § 9b GO auf begründetes Gesuch hin.
+2
+Die Mitglieder des Grossen Rates informieren das Ratsbüro über Aufnahme oder Beendigung einer
+selbstständigen Erwerbstätigkeit während der Legislatur.
+3
+Der Vorsorgebeitrag wird am Ende jedes Amtsjahres ausbezahlt.
+1
+
 § 12 *
 
 Besondere Entschädigungen
@@ -249,7 +270,14 @@ seine berufliche Tätigkeit und seinen Arbeitgeber unter Angabe der Branche;
 b)
 die Organstellung in in- und ausländischen Unternehmen, Körperschaften, Anstalten und
 Stiftungen des privaten und öffentlichen Rechts;
+3
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
 c)
+
+152.110
+
 Mitgliedschaft in Kommissionen und anderen Organen der Eidgenossenschaft, von
 Kantonen und Gemeinden.
 
@@ -271,13 +299,7 @@ Zur Aufrechterhaltung der Ordnung im Ratssaal und auf der Tribüne verfügt das 
 erforderlichen Polizeikräfte.
 1
 
-3
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
 § 17
-
-152.110
 
 Ausserordentliche Vertretung des Präsidiums
 
@@ -335,12 +357,19 @@ Zweite Lesung; Schlussabstimmung
 
 Der Grosse Rat kann eine zweite Lesung der zur Beratung stehenden Vorlage oder einzelner Teile
 davon beschliessen. Nach ihrer Durchführung oder bei Verzicht auf eine solche erfolgt die Schlussab stimmung.
-2
+1
+
+4
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
+152.110
+
 Beschlüsse des Grossen Rates zu partnerschaftlichen Geschäften bedürfen einer zweiten Lesung.
-3
 Die zweite Lesung kann unterbleiben, wenn weder der Landrat zu einem vorhergehenden Beschluss
 des Grossen Rates noch dieser bei seiner Beschlussfassung nach derjenigen des Landrates eine Differenz geschaffen hat.
-1
+2
+3
 
 § 22a *
 
@@ -351,13 +380,7 @@ und redaktionelle Änderungen beantragen. Die Antragstellung erfolgt schriftlich
 ist frei.
 1
 
-4
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
 § 23
-
-152.110
 
 Wortbegehren
 
@@ -415,7 +438,13 @@ Schliessung der Redeliste *
 Mit zwei Dritteln der Stimmen kann der Grosse Rat einen Ordnungsantrag auf Schliessung der Redeliste annehmen. Bereits für Voten eingeschriebenen Ratsmitgliedern ist das Wort noch zu erteilen. *
 1
 
+5
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
 § 28
+
+152.110
 
 Voten der Mitglieder des Regierungsrates und der Gerichte *
 
@@ -431,19 +460,12 @@ Zwischenfrage
 Jedes Ratsmitglied, die Vertreterin oder der Vertreter des Regierungsrates und der Gerichte können
 am Schluss eines Votums der Rednerin oder dem Redner zu einem bestimmten Punkt der Ausführun gen eine kurze und präzise Zwischenfrage stellen; inhaltliche Ausführungen und eine Begründung sind
 nicht zulässig. *
-1
-
-5
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
-152.110
-
+2
 Die Zwischenfrage darf erst gestellt werden, wenn die Rednerin oder der Redner diese auf eine ent sprechende Frage der Präsidentin oder des Präsidenten zulässt. Nicht zulässig sind Zwischenfragen bei
 der Beantwortung von Interpellationen. *
 3
 Die Rednerin oder der Redner beantwortet die Zwischenfrage sofort und knapp.
-2
+1
 
 § 30 *
 
@@ -494,11 +516,18 @@ Wahlen
 Wahlvorschläge werden dem Parlamentsdienst schriftlich eingereicht. Wahlvorschläge, die sich auf
 Personen beziehen, die nicht dem Grossen Rat angehören, sollen Angaben zur Person (insbesondere
 Geburtsjahr, Beruf, Ausbildung) enthalten.
-2
-Bei Wahlen bezeichnet die Präsidentin oder der Präsident das Wahlbüro aus der Mitte des Rates.
-3
-Das Wahlergebnis wird vom Wahlbüro ermittelt und vom Ratspräsidium dem Rat mitgeteilt.
 1
+
+6
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+2
+3
+
+152.110
+
+Bei Wahlen bezeichnet die Präsidentin oder der Präsident das Wahlbüro aus der Mitte des Rates.
+Das Wahlergebnis wird vom Wahlbüro ermittelt und vom Ratspräsidium dem Rat mitgeteilt.
 
 § 32
 
@@ -508,13 +537,7 @@ Die Stimmenzählerinnen und Stimmenzähler haben die Zahl der ausgeteilten und d
 ausgeteilten, so ist der Wahlgang ungültig, und somit zu wiederholen.
 1
 
-6
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
 § 33
-
-152.110
 
 Einsprachen
 
@@ -567,7 +590,14 @@ Anzug
 Anzüge sind schriftlich einzureichen. Anzugstellerin oder Anzugsteller ist das Ratsmitglied, das als
 erstes unterzeichnet. Die Kommissionen bezeichnen für die von ihnen eingereichten Anzüge aus ihrer
 Mitte eine Anzugstellerin oder einen Anzugsteller.
-2
+1
+
+7
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
+152.110
+
 Nach der Einreichung darf ein Anzug materiell nicht mehr abgeändert werden. Zieht die Anzugstellerin oder der Anzugsteller den Anzug vor oder während der Beratung zurück, so kann er von einer
 anderen Mitunterzeichnerin oder einem anderen Mitunterzeichner aufgenommen werden. Ein Anzug
 einer Kommission kann von der Anzugstellerin oder vom Anzugsteller nur gemäss deren Beschluss
@@ -577,18 +607,11 @@ Ratsmitglied mehr aufgenommen werden.
 Eine Diskussion findet nur statt, wenn der Anzug bestritten ist. Die Anzugstellerin oder der Anzugsteller hat nach einer Diskussion das Schlusswort.
 4
 Ein Anzug ist erledigt, wenn er vom Grossen Rat abgeschrieben worden ist.
-1
-
-7
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
-152.110
-
+5
 Schreiben zu Anzügen, die der Regierungsrat beantragt stehenzulassen, werden gesamthaft unter den
 neuen Geschäften traktandiert. Ein solcher Anzug ist zur späteren Traktandierung vorzusehen, wenn es
 ein Ratsmitglied bei der Behandlung der neuen Geschäfte verlangt.
-5
+2
 
 § 38
 
@@ -649,7 +672,13 @@ Die Schriftliche Anfrage ist mit der Antwort des Regierungsrates und der allfäl
 des anfragenden Ratsmitglieds erledigt.
 1
 
+8
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
 § 42
+
+152.110
 
 Resolution
 
@@ -663,20 +692,13 @@ Beschliesst der Grosse Rat, auf den Antrag einzutreten, so entscheidet er, an we
 Parlamentarische Erklärung
 
 Anträge für eine Parlamentarische Erklärung sind schriftlich und unterzeichnet vor der Sitzung einzureichen.
-1
-
-8
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
-152.110
-
+2
 Die Grundsatzdebatte über die Parlamentarische Erklärung findet im Rahmen der Eintretensdebatte
 des Geschäftes statt, auf welches sich die Parlamentarische Erklärung bezieht.
 3
 Nach der Schlussabstimmung bzw. dem Nichteintretens- oder Rückweisungsbeschluss des Geschäftes bereinigt der Grosse Rat die Parlamentarische Erklärung und beschliesst mit einfachem Mehr, ob
 er sie in der bereinigten Fassung dem Regierungsrat überweisen will. Nach dem Überweisungsbeschluss ist die Parlamentarische Erklärung erledigt.
-2
+1
 
 IV. Kommissionen
 § 43
@@ -729,6 +751,12 @@ Die Fraktionen mit Basissitzen belegen anschliessend ihre Zusatzsitze anhand ein
 die gemäss lit. d erstellt wurde. Diese Liste wird in umgekehrter Reihenfolge abgearbei tet.
 1
 
+9
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
+152.110
+
 Bei Unklarheiten können die verbleibenden Sitze in Absprache zwischen den beteiligten Fraktionen
 verteilt werden. Ansonsten entscheidet der Grosse Rat mit zwei Dritteln der Stimmen auf Antrag des
 Ratsbüros.
@@ -744,21 +772,15 @@ Die Kommissionen können zur Vorbereitung einzelner Fragen Subkommissionen bilde
 1
 
 § 45
-1
 
 Abstimmungen
 
 Kommissionen sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-9
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-2
-3
-
-152.110
-
 Der oder die Vorsitzende stimmt mit und hat bei Stimmengleichheit den Stichentscheid.
+3
 Beschlüsse können mit einfachem Mehr in Wiedererwägung gezogen werden.
+1
+2
 
 § 46
 
@@ -811,7 +833,13 @@ Protokoll
 und die Beschlüsse samt Abstimmungsergebnissen zu enthalten.
 1
 
+10
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
 § 50
+
+152.110
 
 Einsichtnahme in die Protokolle
 
@@ -833,13 +861,7 @@ Beschliesst eine Kommission Geheimhaltung gemäss § 61 der Geschäftsordnung, s
 Verwaltung und der Gerichte, die in diesem Beschluss ausdrücklich als Empfängerinnen und Empfänger genannt werden. *
 1
 
-10
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
 § 52
-
-152.110
 
 Zwischenberichte
 
@@ -887,6 +909,12 @@ Kommissionsakten
 Nach Erledigung eines Geschäftes oder nach Auflösung einer Spezialkommission sind die Kommissionsakten dem Parlamentsdienst zur Archivierung abzuliefern.
 1
 
+11
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
+152.110
+
 V. Schlussbestimmungen
 § 57
 
@@ -906,7 +934,8 @@ kann der Grosse Rat jederzeit mit zwei Dritteln der Stimmen beschliessen.
 Schlussbestimmung
 Diese Ausführungsbestimmungen sind zu publizieren. Sie werden auf den 9. September 2006 (Kunigundentag) wirksam. Auf den gleichen Zeitpunkt werden die Ausführungsbestimmungen zum Gesetz
 über die Geschäftsordnung des Grossen Rates (AB) vom 24. März 1988 aufgehoben.
-11
+
+12
 
 152.110
 
@@ -1393,7 +1422,7 @@ Titel geändert
 
 KB 11.02.2023
 
-12
+13
 
 152.110
 
@@ -1548,7 +1577,27 @@ geändert
 
 KB 11.02.2023
 
-13
+26.03.2025
+
+01.11.2025
+
+§ 11a
+
+eingefügt
+
+KB 29.03.2025
+
+26.03.2025
+
+01.11.2025
+
+§ 11b
+
+eingefügt
+
+KB 29.03.2025
+
+14
 
 152.110
 
@@ -1744,6 +1793,26 @@ geändert
 totalrevidiert
 
 -
+
+§ 11a
+
+26.03.2025
+
+01.11.2025
+
+eingefügt
+
+KB 29.03.2025
+
+§ 11b
+
+26.03.2025
+
+01.11.2025
+
+eingefügt
+
+KB 29.03.2025
 
 § 12
 
@@ -2015,6 +2084,21 @@ geändert
 
 KB 11.02.2023
 
+15
+
+152.110
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 40 Abs. 2
 
 09.09.2015
@@ -2034,21 +2118,6 @@ geändert
 geändert
 
 KB 11.02.2023
-
-14
-
-152.110
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 42a
 
@@ -2190,4 +2259,4 @@ totalrevidiert
 
 -
 
-15
+16
