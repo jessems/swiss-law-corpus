@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.200"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2013-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/172.200/versions/1430/show_as_json"
+version: "2025-11-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/172.200/versions/2030/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14351"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Rechtsschutz in Verwaltungssachen \*
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 20.09.1971 (Stand 01.01.2013)
+Vom 20.09.1971 (Stand 01.11.2025)
 
 Der Grosse Rat des Kantons Schaffhausen,
 
@@ -106,7 +106,12 @@ beschliesst:
 
 <sup>2</sup> Die Rechtsmittelbelehrung muss das zulässige Rechtsmittel, die Rechtsmittelinstanz und die Rechtsmittelfrist nennen.
 
-<sup>3</sup> Die Behörde kann auf Begründung und Rechtsmittelbelehrung verzichten, wenn sie dem Begehren der Partei voll entspricht und keine Gegenpartei ein abweichendes Begehren stellt.
+<sup>3</sup> Die Behörde kann auf Begründung und Rechtsmittelbelehrung verzichten, wenn \*
+
+- a) \* den Begehren der Verfahrensbeteiligten vollständig entsprochen wird, oder
+- b) \* den Verfahrensbeteiligten angezeigt wird, dass sie innert 10 Tagen seit der Mitteilung schriftlich eine Begründung mit Rechtsmittelbelehrung verlangen können; die Rechtsmittelfrist beginnt mit der Zustellung des begründeten Entscheides zu laufen. Wird innert der angesetzten Frist keine Begründung verlangt, erwächst die Verfügung in Rechtskraft.
+
+<sup>4</sup> Wird auf Begründung und Rechtsmittelbelehrung verzichtet, ist eine kurze Begründung in die Akten aufzunehmen. \*
 
 ###### Art. 9 Fristenlauf
 
@@ -203,6 +208,16 @@ beschliesst:
 <sup>2</sup> Weitere am Verfahren Beteiligte sowie die Vorinstanz selbst erhalten befristet Gelegenheit zur schriftlichen Vernehmlassung.
 
 <sup>3</sup> Die Rekursinstanz kann sowohl einen weiteren Schriftenwechsel anordnen als auch die Beteiligten zu einer mündlichen Verhandlung vorladen.
+
+<sup>4</sup> Die Rekursinstanz entscheidet über ein Rechtsmittel innert 9 Monaten nach dessen Eingang. \*
+
+<sup>5</sup> Der Entscheid hat innert 90 Tagen seit Abschluss der Sachverhaltsermittlung zu ergehen. Der Abschluss der Sachverhaltsermittlung wird den Parteien angezeigt. Kann die Rekursinstanz diese Frist nicht einhalten, teilt sie den Parteien unter Angabe der Gründe mit, bis wann der Entscheid vorliegt. \*
+
+###### Art. 24a \* Zwischenentscheide
+
+<sup>1</sup> Für die Fällung von Zwischenentscheiden ist die jeweilige Vorsteherin oder der jeweilige Vorsteher des Departements, dem die Rekursbearbeitung zugewiesen wurde, oder bei anderen Rekurszuständigkeiten die Verfahrensleitung, zuständig.
+
+<sup>2</sup> Sie oder er stellt auf Antrag mit Zwischenentscheid fest, dass ein Teil des angefochtenen Verwaltungsakts in Rechtskraft erwachsen ist, wenn die entsprechenden Anordnungen unabhängig voneinander umsetzbar sind.
 
 ###### Art. 25 Umfang der Überprüfung
 
@@ -440,6 +455,10 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft[^13] und ist in die kantonale Gesetzessammlung aufzunehmen. Vorbehalten bleibt die Genehmigung von Art. 37 durch die Bundesversammlung[^14] und der Art. 38 bis 50 durch den Bundesrat[^15].
 
+###### Art. 59 \* Übergangsbestimmung
+
+<sup>1</sup> Die revidierten Artikel 24 und 24a VRG gelten für Rechtsmittelverfahren, bei denen die Rekurserhebung nach der Inkraftsetzung der erwähnten Bestimmungen erfolgt.
+
 Abl. 1971, S. 2108
 
 # Änderungstabelle - Nach Beschluss
@@ -509,6 +528,14 @@ Abl. 1971, S. 2108
 | 09.11.2009 | 01.01.2011 | Art. 55a | aufgehoben | Abl. 2010, S. 546, S. 549 |
 | 21.11.2011 | 01.01.2013 | Art. 2 Abs. 1, c) | geändert | Abl. 2011, S. 1591, 2012, S. 320 |
 | 21.11.2011 | 01.03.2012 | Art. 44 Abs. 3 | eingefügt | Abl. 2011, S. 1591, 2012, S. 320 |
+| 17.02.2025 | 01.11.2025 | Art. 8 Abs. 3 | geändert | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 8 Abs. 3, a) | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 8 Abs. 3, b) | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 8 Abs. 4 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 24 Abs. 4 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 24 Abs. 5 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 24a | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| 17.02.2025 | 01.11.2025 | Art. 59 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -527,6 +554,10 @@ Abl. 1971, S. 2108
 | Art. 5 Abs. 4 | 17.05.2004 | 01.09.2004 | eingefügt | Abl. 2004, S. 715, S. 1263 |
 | Art. 7 Abs. 2 | 20.03.2006 | 01.07.2006 | eingefügt | Abl. 2006, S. 395, S. 848 |
 | Art. 7a | 22.01.2007 | 01.07.2007 | eingefügt | Abl. 2007, S. 123, S. 900 |
+| Art. 8 Abs. 3 | 17.02.2025 | 01.11.2025 | geändert | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| Art. 8 Abs. 3, a) | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| Art. 8 Abs. 3, b) | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| Art. 8 Abs. 4 | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
 | Art. 13 Abs. 2 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 14 | 21.08.1995 | 01.01.1996 | totalrevidiert | Abl. 1995, S. 1675 |
 | Art. 15 | 21.08.1995 | 01.01.1996 | totalrevidiert | Abl. 1995, S. 1675 |
@@ -536,6 +567,9 @@ Abl. 1971, S. 2108
 | Art. 17 | 18.02.1985 | 01.01.1987 | aufgehoben | Abl. 1986, S. 421 |
 | Art. 18 Abs. 3 | 22.01.2007 | 01.07.2007 | eingefügt | Abl. 2007, S. 123, S. 900 |
 | Art. 21 Abs. 3 | 20.03.2006 | 01.07.2006 | eingefügt | Abl. 2006, S. 395, S. 848 |
+| Art. 24 Abs. 4 | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| Art. 24 Abs. 5 | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
+| Art. 24a | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
 | Art. 27 Abs. 3 | 21.08.1995 | 01.01.1996 | geändert | Abl. 1995, S. 1675 |
 | Art. 28 | 21.08.1995 | 01.01.1996 | totalrevidiert | Abl. 1995, S. 1675 |
 | Art. 29 Abs. 2 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
@@ -577,6 +611,7 @@ Abl. 1971, S. 2108
 | Titel 4<sup>bis</sup> | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 549 |
 | Art. 55a | 17.05.2004 | 01.09.2004 | eingefügt | Abl. 2004, S. 715, S. 1263 |
 | Art. 55a | 09.11.2009 | 01.01.2011 | aufgehoben | Abl. 2010, S. 546, S. 549 |
+| Art. 59 | 17.02.2025 | 01.11.2025 | eingefügt | Abl. 21.2.2025, S. 13, Abl. 27.6.2025, S. 15 |
 
 [^1]: SHR 101.000.
 [^2]: SR 272.
