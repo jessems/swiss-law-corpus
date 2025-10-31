@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP)"
 short: "VMDP"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2017-810-20250101-de-xml-6.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2017-810-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Militärdienstpflicht
 
 (VMDP)
 
-vom 22. November 2017 (Stand am 1. Januar 2025)
+vom 22. November 2017 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1981,7 +1981,7 @@ Anhang 5
 
 # Spezialisten und Spezialistinnen
 
-Folgende Angehörige der Armee können zu Spezialisten oder Spezialistinnen ernannt und militärisch entsprechend eingeteilt werden, wenn sie:
+Angehörige der Armee können zu Spezialisten oder Spezialistinnen ernannt und militärisch entsprechend eingeteilt werden, wenn sie:
 
 - 1. in ihrer zivilen Tätigkeit bei der Swisscom im technischen Betrieb (Planung/Entwicklung, Steuerung, Unterhalt, Einsatz und Schutz) in folgenden Bereichen tätig sind:
 - 1.1 System «Information der Bevölkerung durch den Bund in Krisenlagen mit Radio (IBBK)»,
@@ -2020,7 +2020,8 @@ Folgende Angehörige der Armee können zu Spezialisten oder Spezialistinnen erna
 - 4.26 Cybersicherheit, Cyberschutz, Cyberabwehr und Kryptologie,
 - 4.27 Polizeiwesen,
 - 4.28 Musik mit Schwerpunkt Musiktheorie;
-- 5. dem Stab Bundesrat Nationale Alarmzentrale angehören.
+- 5. dem Stab Bundesrat Nationale Alarmzentrale angehören;
+- 6. dem Stab Einsatzunterstützung Landesregierung angehören.
 
 Anhang 6
 
