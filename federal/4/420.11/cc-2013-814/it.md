@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Ordinanza del 29 novembre 2013 relativa alla legge federale sulla promozione della ricerca e dell'innovazione (Ordinanza sulla promozione della ricerca e dell'innovazione, O-LPRI)"
 short: "O-LPRI"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2013-814-20230901-it-xml-6.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2013-814-20251101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla legge federale sulla promozione della ricerca <br>e d
 
 (Ordinanza sulla promozione della ricerca e dell’innovazione, O-LPRI)
 
-del 29 novembre 2013 (Stato 1° settembre 2023)
+del 29 novembre 2013 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -594,11 +594,11 @@ La SEFRI consulta altri uffici o organi di ricerca che potrebbero essere interes
 
 <sup>2</sup> Il DEFR decide per i sussidi superiori a 3 milioni di franchi. La SEFRI presenta la proposta.
 
-<sup>3</sup> Per i sussidi superiori a 5 milioni di franchi è prima necessario ottenere il consenso del Dipartimento federale delle finanze. In tal caso, qualora non si giunga a un accordo, la decisione spetta al Consiglio federale su richiesta del DEFR.
+<sup>3</sup> ...[^45]
 
 <sup>4</sup> I sussidi possono essere concessi tramite decisioni o nell’ambito di contratti.
 
-###### Art. 50[^45] Informazione e consulenza
+###### Art. 50[^46] Informazione e consulenza
 
 <sup>1</sup> La SEFRI può informare gli organi di ricerca, le organizzazioni e le imprese con sede in Svizzera sulle attività sostenute dalla Confederazione riguardanti programmi e progetti internazionali e fornire loro consulenza per l’elaborazione e la presentazione delle domande.
 
@@ -614,7 +614,7 @@ La SEFRI consulta altri uffici o organi di ricerca che potrebbero essere interes
 
 ###### Art. 51 Principi
 
-<sup>1</sup> Possono essere versati sussidi a centri di ricerca universitari per la cooperazione e lo scambio con i Paesi e le regioni designati nell’ambito della politica internazionale della Svizzera nel settore della ricerca e dell’innovazione.[^46]
+<sup>1</sup> Possono essere versati sussidi a centri di ricerca universitari per la cooperazione e lo scambio con i Paesi e le regioni designati nell’ambito della politica internazionale della Svizzera nel settore della ricerca e dell’innovazione.[^47]
 
 <sup>2</sup> La cooperazione tra centri di ricerca universitari svizzeri ed esteri è attuata mediante programmi di ricerca comuni, l’utilizzazione comune di laboratori, il conferimento di titoli universitari comuni, il finanziamento di borse per lo scambio di studenti e ricercatori, nonché mediante progetti specifici e attività pilota.
 
@@ -622,7 +622,7 @@ La SEFRI consulta altri uffici o organi di ricerca che potrebbero essere interes
 
 <sup>4</sup> Qualora l’interesse per la politica scientifica nazionale e l’eccellenza scientifica di un progetto lo giustifichino, è possibile prescindere dal principio di reciprocità a condizione che i promotori dei progetti o le istituzioni di promozione della ricerca mettano a disposizione mezzi adeguati.
 
-###### Art. 52[^47] Procedura per bandi di concorso comuni
+###### Art. 52[^48] Procedura per bandi di concorso comuni
 
 <sup>1</sup> La SEFRI istituisce un comitato direttivo nazionale per i Paesi e le regioni designati nell’ambito della politica internazionale della Svizzera nel settore della ricerca e dell’innovazione. Il comitato stabilisce l’orientamento del programma di cooperazione dal punto di vista nazionale.
 
@@ -636,7 +636,7 @@ La SEFRI consulta altri uffici o organi di ricerca che potrebbero essere interes
 
 ###### Art. 53 Determinazione dei sussidi, mandati di prestazione
 
-<sup>1</sup> Il DEFR stabilisce nell’ambito dei crediti stanziati il sussidio massimo assegnato a ciascun programma di cooperazione per la sua realizzazione nel rispettivo periodo di sussidio.[^48]
+<sup>1</sup> Il DEFR stabilisce nell’ambito dei crediti stanziati il sussidio massimo assegnato a ciascun programma di cooperazione per la sua realizzazione nel rispettivo periodo di sussidio.[^49]
 
 <sup>2</sup> La SEFRI conclude con ciascuna leading house un contratto di prestazioni che stabilisce gli obiettivi della cooperazione bilaterale, le prestazioni che la leading house deve fornire e le disposizioni per la presentazione dei rapporti (reporting e controlling). Nel contratto di prestazioni la SEFRI può attribuire alla leading house una competenza decisionale sulla scelta di singoli progetti e attività pilota.
 
@@ -658,11 +658,11 @@ La SEFRI elabora per il Consiglio federale, periodicamente o all’occorrenza, u
 - b. gli sviluppi nello spazio della ricerca e dell’innovazione europeo ed extraeuropeo;
 - c. i provvedimenti di cui all’articolo 29 LPRI adottati nell’ambito della cooperazione internazionale nel settore della ricerca e dell’innovazione.
 
-<sup>2</sup> Coordina tale attività con i servizi competenti per la politica estera del Dipartimento federale degli affari esteri e con altri servizi federali interessati e consulta il FNS e Innosuisse, segnatamente riguardo ai compiti loro delegati secondo gli articoli 30 LPRI e 3 capoverso 3 LASPI.[^49]
+<sup>2</sup> Coordina tale attività con i servizi competenti per la politica estera del Dipartimento federale degli affari esteri e con altri servizi federali interessati e consulta il FNS e Innosuisse, segnatamente riguardo ai compiti loro delegati secondo gli articoli 30 LPRI e 3 capoverso 3 LASPI.[^50]
 
 <sup>3</sup> Il Consiglio federale prende atto del rapporto di cui al capoverso 1 e decide in merito ai provvedimenti di coordinamento necessari.
 
-###### Art. 55[^50] Infrastrutture di ricerca
+###### Art. 55[^51] Infrastrutture di ricerca
 
 <sup>1</sup>
 
@@ -675,7 +675,7 @@ La SEFRI elabora per il DEFR, periodicamente o all’occorrenza, un rapporto sul
 
 <sup>2</sup> Consulta a tale proposito gli organi di ricerca e i servizi federali interessati nonché, all’occorrenza, il CSS e garantisce le necessarie perizie scientifiche.
 
-<sup>3</sup> Garantisce inoltre che in presenza di legami diretti con i settori particolarmente onerosi secondo la legge federale del 30 settembre 2011[^51] sulla promozione e sul coordinamento del settore universitario svizzero (LPSU) vi sia un’armonizzazione materiale fra la pianificazione della politica in materia di ricerca e innovazione secondo la LPRI e il coordinamento della politica universitaria secondo la LPSU.
+<sup>3</sup> Garantisce inoltre che in presenza di legami diretti con i settori particolarmente onerosi secondo la legge federale del 30 settembre 2011[^52] sulla promozione e sul coordinamento del settore universitario svizzero (LPSU) vi sia un’armonizzazione materiale fra la pianificazione della politica in materia di ricerca e innovazione secondo la LPRI e il coordinamento della politica universitaria secondo la LPSU.
 
 <sup>4</sup> Il DEFR prende visione del rapporto.
 
@@ -725,7 +725,7 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 
 <sup>2</sup> Il piano di promozione indica il modo in cui devono essere utilizzati i fondi nell’anno successivo. Gli importi sono espressi in franchi e in percentuale sull’onere complessivo; a titolo di paragone, sono menzionate le cifre corrispondenti dei due anni precedenti. La promozione prevista deve essere motivata.
 
-<sup>3</sup> Il piano annuale di promozione è approvato dalla SEFRI.[^52]
+<sup>3</sup> Il piano annuale di promozione è approvato dalla SEFRI.[^53]
 
 ## Sezione 3: Sviluppo sostenibile
 
@@ -735,7 +735,7 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 
 <sup>1</sup> Nell’ambito della procedura di domanda gli organi di promozione chiedono informazioni sul contributo dei progetti allo sviluppo sostenibile.
 
-<sup>2</sup> Conformemente all’obbligo di rapporto di cui all’articolo 52 LPRI le istituzioni di promozione della ricerca e l’Amministrazione federale, così come Innosuisse nel suo rapporto di gestione secondo l’articolo 7 capoverso 1 lettera o LASPI, illustrano in che modo hanno rispettato gli obiettivi della Confederazione per uno sviluppo sostenibile della società, dell’economia e dell’ambiente nell’ambito della loro attività di promozione.[^53]
+<sup>2</sup> Conformemente all’obbligo di rapporto di cui all’articolo 52 LPRI le istituzioni di promozione della ricerca e l’Amministrazione federale, così come Innosuisse nel suo rapporto di gestione secondo l’articolo 7 capoverso 1 lettera o LASPI, illustrano in che modo hanno rispettato gli obiettivi della Confederazione per uno sviluppo sostenibile della società, dell’economia e dell’ambiente nell’ambito della loro attività di promozione.[^54]
 
 # Capitolo 8: Consiglio svizzero della scienza
 
@@ -743,7 +743,7 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 
 ###### Art. 61
 
-<sup>1</sup> Il Consiglio svizzero della scienza (CSS)[^54] è una commissione consultiva permanente secondo l’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^55] sull’organizzazione del Governo e dell’Amministrazione. È aggregato amministrativamente al DEFR.
+<sup>1</sup> Il Consiglio svizzero della scienza (CSS)[^55] è una commissione consultiva permanente secondo l’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^56] sull’organizzazione del Governo e dell’Amministrazione. È aggregato amministrativamente al DEFR.
 
 <sup>2</sup> Dispone di una segreteria propria.
 
@@ -753,86 +753,87 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 
 ###### Art. 62 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 10 giugno 1985[^56] sulla promozione della ricerca e dell’innovazione è abrogata.
+<sup>1</sup> L’ordinanza del 10 giugno 1985[^57] sulla promozione della ricerca e dell’innovazione è abrogata.
 
 <sup>2</sup> Le seguenti ordinanze sono modificate come segue:
 
-...[^57]
+...[^58]
 
 ###### Art. 63 Disposizioni transitorie
 
-<sup>1</sup> Fino all’entrata in vigore delle disposizioni sul finanziamento e i sussidi federali secondo i capitoli 7 e 8 della LPSU[^58] e al massimo fino al 31 dicembre 2016, per la concessione dei sussidi overhead di Innosuisse e per i dettagli relativi al calcolo dei sussidi valgono l’articolo 10*s* capoversi 6 e 7 con allegato dell’ordinanza del 10 giugno 1985[^59] sulla promozione della ricerca e dell’innovazione e la relativa disposizione transitoria del 24 novembre 2010.
+<sup>1</sup> Fino all’entrata in vigore delle disposizioni sul finanziamento e i sussidi federali secondo i capitoli 7 e 8 della LPSU[^59] e al massimo fino al 31 dicembre 2016, per la concessione dei sussidi overhead di Innosuisse e per i dettagli relativi al calcolo dei sussidi valgono l’articolo 10*s* capoversi 6 e 7 con allegato dell’ordinanza del 10 giugno 1985[^60] sulla promozione della ricerca e dell’innovazione e la relativa disposizione transitoria del 24 novembre 2010.
 
 <sup>2</sup> Fino all’entrata in vigore dei capitoli 1–5 della LPSU il tenore dell’articolo 52 capoverso 2 secondo periodo è il seguente:
 
-...[^60]
+...[^61]
 
 ###### Art. 64 Entrata in vigore
 
 <sup>1</sup> Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° gennaio 2014.
 
-<sup>2</sup> L’articolo 55 capoverso 3 entra in vigore contemporaneamente ai capitoli 1–5 LPSU[^61].
+<sup>2</sup> L’articolo 55 capoverso 3 entra in vigore contemporaneamente ai capitoli 1–5 LPSU[^62].
 
 <sup>3</sup> Gli articoli 37 e 38 entrano in vigore contemporaneamente alle disposizioni sul finanziamento e i sussidi federali secondo i capitoli 7 e 8 LPSU, ma non oltre il 1° gennaio 2017.
 
 [^1]: RS 420.1
 [^2]: RS 420.2
-[^3]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^4]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^5]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^6]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^7]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^8]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^9]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^10]: Nuovo testo giusta il n. I dell’O del 30 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3565).
-[^11]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^12]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^13]: Nuova espr. giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607). Di detta mod. é tenuto conto in tutto il presente testo.
-[^14]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^15]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^16]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^17]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^18]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^19]: Introdotta dal n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^20]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^21]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^22]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^23]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^24]: Introdotto dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^25]: Abrogato dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6607).
-[^26]: Abrogati dal n. I dell’O del 26 ott. 2022, con effetto dal 1° gen. 2023 (RU 2022 699).
-[^27]: Nuovo testo giusta il n. I dell’O del 19 mar. 2021, in vigore dal 15 apr. 2021 (RU 2021 187).
+[^3]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^4]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^5]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^6]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^7]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^8]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^9]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^10]: Nuovo testo giusta la cifra I dell’O del 30 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3565).
+[^11]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^12]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^13]: Nuova espr. giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607). Di detta mod. é tenuto conto in tutto il presente testo.
+[^14]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^15]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^16]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^17]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^18]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^19]: Introdotta dalla cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^20]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^21]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^22]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^23]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^24]: Introdotto dalla cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^25]: Abrogato dalla cifra I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6607).
+[^26]: Abrogati dalla cifra I dell’O del 26 ott. 2022, con effetto dal 1° gen. 2023 (RU 2022 699).
+[^27]: Nuovo testo giusta la cifra I dell’O del 19 mar. 2021, in vigore dal 15 apr. 2021 (RU 2021 187).
 [^28]: FF 2021 705
-[^29]: Nuovo testo giusta il n. I dell’O del 19 mar. 2021, in vigore dal 15 apr. 2021 (RU 2021 187).
-[^30]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^31]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^29]: Nuovo testo giusta la cifra I dell’O del 19 mar. 2021, in vigore dal 15 apr. 2021 (RU 2021 187).
+[^30]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^31]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
 [^32]: In vigore dal 1° gen. 2017.
-[^33]: Nuovo testo giusta il n. I dell’O del 15 nov. 2018, in vigore dal 1° gen. 2017 (RU 2017 6607).
-[^34]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^33]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2018, in vigore dal 1° gen. 2017 (RU 2017 6607).
+[^34]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
 [^35]: RS 220
-[^36]: Introdotto dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1843).
+[^36]: Introdotto dalla cifra I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1843).
 [^37]: RS 235.1
-[^38]: Nuovo testo giusta l’all. 2 n. II 50 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^38]: Nuovo testo giusta l’all. 2 cifra II n. 50 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^39]: RS 172.010
-[^40]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^41]: Abrogato dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6607
+[^40]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^41]: Abrogato dalla cifra I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6607)
 [^42]: Nuovo testo giusta l’art. 20 dell’O del 17 dic. 2021 sulla promozione delle attività nazionali nel settore spaziale, in vigore dal 1° feb. 2022 (RU 2021 929).
-[^43]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^44]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^45]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^46]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^47]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^48]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^49]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^50]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^51]: RS 414.20
-[^52]: Introdotto dal n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
-[^53]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^54]: Nuova espr. giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607). Di detta mod. é tenuto conto in tutto il presente testo.
-[^55]: RS 172.010.1
-[^56]: [RU 1985 775; 1996 1807; 2000 187 art. 21 n. 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 all. n. 8; 2010 5461; 2012 3631 n. I 8; 2013 2641]
-[^57]: Le mod. possono essere consultate alla RU 2013 4593.
-[^58]: RS 414.20
-[^59]: RU 2010 5461
-[^60]: Testoinserito nel disp. menzionata al 31 dic. 2014.
-[^61]: RS 414.20
+[^43]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^44]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^45]: Abrogato dalla cifra I n. 2 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, con effetto dal 1° nov. 2025 (RU 2025 550).
+[^46]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^47]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^48]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^49]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^50]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^51]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^52]: RS 414.20
+[^53]: Introdotto dalla cifra I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 699).
+[^54]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^55]: Nuova espr. giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607). Di detta mod. é tenuto conto in tutto il presente testo.
+[^56]: RS 172.010.1
+[^57]: [RU 1985 775; 1996 1807; 2000 187 art. 21 n. 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 all. n. 8; 2010 5461; 2012 3631 cifra I n. 8; 2013 2641]
+[^58]: Le mod. possono essere consultate alla RU 2013 4593.
+[^59]: RS 414.20
+[^60]: RU 2010 5461
+[^61]: Testoinserito nel disp. menzionata al 31 dic. 2014.
+[^62]: RS 414.20
