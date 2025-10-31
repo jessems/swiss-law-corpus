@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
 short: "LVG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230701-de-xml-6.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2017-308-20251101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die wirtschaftliche Landesversorgung
 
 (Landesversorgungsgesetz, LVG)
 
-vom 17. Juni 2016 (Stand am 1. Juli 2023)
+vom 17. Juni 2016 (Stand am 1. November 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -36,7 +36,7 @@ In diesem Gesetz bedeuten:
 
 - a. *wirtschaftliche Landesversorgung:* Versorgung des Landes mit lebenswichtigen Gütern und Dienstleistungen;
 - b. *schwere Mangellage:*erhebliche Gefährdung der wirtschaftlichen Landesversorgung mit unmittelbar drohenden, grossen volkswirtschaftlichen Schäden oder erhebliche Störung der wirtschaftlichen Landesversorgung;
-- c. *Fachbereiche:*aus Fachleuten der Wirtschaft, des Bundes, der Kantone und der Gemeinden zusammengesetzte Organisationseinheiten zum Vollzug dieses Gesetzes;
+- c.[^3] …
 - d. *Inverkehrbringen:*das entgeltliche oder unentgeltliche Überlassen von Pflichtlagergütern.
 
 ###### Art. 3 Grundsätze
@@ -78,9 +78,9 @@ Lebenswichtige Dienstleistungen sind insbesondere:
 
 ###### Art. 5 Auftrag
 
-<sup>1</sup> Der Bundesrat beauftragt die Fachbereiche, Vorbereitungsmassnahmen zu treffen, damit die wirtschaftliche Landesversorgung im Fall einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage sichergestellt werden kann.
+<sup>1</sup> Der Bundesrat beauftragt die Organisation der wirtschaftlichen Landesversorgung (Wirtschaftliche Landesversorgung), Vorbereitungsmassnahmen zu treffen, damit die Versorgung des Landes im Fall einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage sichergestellt werden kann.[^4]
 
-<sup>2</sup> Die Fachbereiche sorgen dafür, dass die Vorbereitungsmassnahmen den Wettbewerb nicht verzerren.
+<sup>2</sup> Die Vorbereitungsmassnahmen dürfen den Wettbewerb nicht verzerren.[^5]
 
 <sup>3</sup> Der Bundesrat sorgt für die Koordination zwischen den Departementen. Die Federführung liegt beim Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF).
 
@@ -138,7 +138,7 @@ Im Pflichtlagervertrag sind insbesondere zu regeln:
 
 <sup>2</sup> Wird die Lagerpflicht teilweise oder vollständig an einen geeigneten Dritten übertragen, so schliesst das BWL mit dem Dritten einen separaten Pflichtlagervertrag über die entsprechenden Lagermengen ab.
 
-<sup>3</sup> Ist es zur Nutzung bestehender Kapazitäten oder zum Bau von Lagerraum oder von Anlagen für Pflichtlagerwaren notwendig, so erteilt das WBF das Enteignungsrecht. Das Verfahren richtet sich nach dem Enteignungsgesetz vom 20. Juni 1930[^3].
+<sup>3</sup> Ist es zur Nutzung bestehender Kapazitäten oder zum Bau von Lagerraum oder von Anlagen für Pflichtlagerwaren notwendig, so erteilt das WBF das Enteignungsrecht. Das Verfahren richtet sich nach dem Enteignungsgesetz vom 20. Juni 1930[^6].
 
 ###### Art. 12 Eigentum an Pflichtlagern
 
@@ -227,7 +227,7 @@ Bei der Veranlagung der direkten Steuern des Bundes und der Kantone sind bei Gü
 
 <sup>1</sup> Hat der Bund für die Finanzierung eines Pflichtlagers ein Garantieversprechen abgegeben, so dienen ihm das Lager und die Ersatzansprüche als Sicherheiten. Ist die Lagerware nicht im festgelegten Umfang vorhanden, so gelten sämtliche übrigen im Eigentum des Pflichtlagerhalters stehenden Waren derselben Gattung als Pflichtlager.
 
-<sup>2</sup> Zivilrechtliche und öffentlich-rechtliche Ansprüche Dritter aus Gesetz oder Vertrag bleiben unwirksam, soweit dem Bund ein Aussonderungs- oder Pfandrecht zusteht. Ausgenommen bleibt das Retentionsrecht der Besitzer von Lagerräumen für Forderungen nach Artikel 485 des Obligationenrechts[^4].
+<sup>2</sup> Zivilrechtliche und öffentlich-rechtliche Ansprüche Dritter aus Gesetz oder Vertrag bleiben unwirksam, soweit dem Bund ein Aussonderungs- oder Pfandrecht zusteht. Ausgenommen bleibt das Retentionsrecht der Besitzer von Lagerräumen für Forderungen nach Artikel 485 des Obligationenrechts[^7].
 
 ###### Art. 24 Aussonderungsrecht
 
@@ -236,7 +236,7 @@ Bei der Veranlagung der direkten Steuern des Bundes und der Kantone sind bei Gü
 Übernimmt der Bund oder ein Drittunternehmen die Verpflichtungen des Pflichtlagereigentümers aus dem garantierten Darlehen (Art. 20), so gehen das Eigentum am Pflichtlager und allfällige Ersatzansprüche des Pflichtlagereigentümers unmittelbar auf den Bund beziehungsweise das Drittunternehmen über, wenn:
 
 - a. der Konkurs über den Pflichtlagereigentümer eines Lagers eröffnet wird;
-- b. der Konkurs nach den Artikeln 725*a*, 764, 820 oder 903 des Obligationenrechts[^5] oder nach Artikel 84*a* des Zivilgesetzbuches[^6] aufgeschoben wird; oder
+- b. der Konkurs nach den Artikeln 725*a*, 764, 820 oder 903 des Obligationenrechts[^8] oder nach Artikel 84*a* des Zivilgesetzbuches[^9] aufgeschoben wird; oder
 - c. dem Pflichtlagereigentümer eine Nachlass- oder Notstundung bewilligt worden ist.
 
 <sup>2</sup> Übersteigt der Wert des Pflichtlagers oder der Ersatzansprüche nach Abzug aller Kosten im Zeitpunkt der tatsächlichen Übernahme oder der abgeschlossenen Verwertung die Forderungen des Bundes oder des Drittunternehmens aus den übernommenen Darlehen, so erfüllt der Bund beziehungsweise das Drittunternehmen zunächst die Verpflichtungen des Pflichtlagereigentümers gegenüber dem Garantiefonds. Der Rest ist der Konkursmasse oder, bei Konkursaufschub, Nachlass- und Notstundungsverfahren, dem Schuldner auszuhändigen.
@@ -253,7 +253,7 @@ Bei der Veranlagung der direkten Steuern des Bundes und der Kantone sind bei Gü
 
 ###### Art. 26 Anfechtungsklagen
 
-Anfechtungsansprüche nach den Artikeln 285–292 des Bundesgesetzes vom 11. April 1889[^7] über Schuldbetreibung und Konkurs, die sich aus Verfügungen über Waren ergeben, für die dem Bund oder einem Drittunternehmen ein Aussonderungsrecht nach Artikel 24 dieses Gesetzes oder ein Pfandrecht nach Artikel 25 zusteht, können erst an einen Gläubiger abgetreten werden, wenn der Bund oder das Drittunternehmen auf die Geltendmachung der Ansprüche verzichtet hat.
+Anfechtungsansprüche nach den Artikeln 285–292 des Bundesgesetzes vom 11. April 1889[^10] über Schuldbetreibung und Konkurs, die sich aus Verfügungen über Waren ergeben, für die dem Bund oder einem Drittunternehmen ein Aussonderungsrecht nach Artikel 24 dieses Gesetzes oder ein Pfandrecht nach Artikel 25 zusteht, können erst an einen Gläubiger abgetreten werden, wenn der Bund oder das Drittunternehmen auf die Geltendmachung der Ansprüche verzichtet hat.
 
 ## 5. Abschnitt: Transporte und andere Dienstleistungen
 
@@ -429,7 +429,7 @@ Werden Bestimmungen dieses Gesetzes, der ausführenden Verordnungen, Verfügunge
 
 <sup>4</sup> Dritte, die durch das Verhalten von herausgabepflichtigen Unternehmen ohne eigenes Verschulden geschädigt worden sind, können beim BWL die Herausgabe des auf sie entfallenden Anteils der eingezogenen Waren und Vermögensvorteile verlangen.
 
-<sup>5</sup> Rückforderungen und Verfall nach dieser Bestimmung gehen der strafrechtlichen Einziehung nach den Artikeln 70–72 des Strafgesetzbuches[^8] vor.
+<sup>5</sup> Rückforderungen und Verfall nach dieser Bestimmung gehen der strafrechtlichen Einziehung nach den Artikeln 70–72 des Strafgesetzbuches[^11] vor.
 
 ###### Art. 42 Verfügung von Verwaltungsmassnahmen
 
@@ -445,7 +445,7 @@ Werden Bestimmungen dieses Gesetzes, der ausführenden Verordnungen, Verfügunge
 
 <sup>3</sup> Die Verhängung einer Konventionalstrafe entbindet nicht von der Vertragserfüllung.
 
-###### Art. 44[^9] Verjährung
+###### Art. 44[^12] Verjährung
 
 <sup>1</sup> Ansprüche des Bundes nach den Artikeln 41 und 43 verjähren innert drei Jahren, nachdem die zuständigen Behörden des Bundes vom Anspruch Kenntnis erlangt haben, spätestens jedoch zehn Jahre seit dem Entstehen des Anspruchs.
 
@@ -505,7 +505,7 @@ Wer aufgrund von Artikel 64, einer darauf beruhenden Ausführungsbestimmung, ein
 
 ###### Art. 51 Leistungs- und Abgabebetrug
 
-Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falschen Beurkundung und Unterdrückung von Urkunden gelten die Artikel 14–16 des Bundesgesetzes vom 22. März 1974[^10] über das Verwaltungsstrafrecht. Die Strafe ist jedoch Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.
+Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falschen Beurkundung und Unterdrückung von Urkunden gelten die Artikel 14–16 des Bundesgesetzes vom 22. März 1974[^13] über das Verwaltungsstrafrecht. Die Strafe ist jedoch Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.
 
 ###### Art. 52 Hehlerei
 
@@ -513,7 +513,7 @@ Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falsche
 
 <sup>2</sup> Der Hehler wird nach der Strafdrohung der Vortat bestraft, wenn sie milder ist.
 
-###### Art. 53[^11] Begünstigung
+###### Art. 53[^14] Begünstigung
 
 <sup>1</sup>
 
@@ -532,9 +532,9 @@ Wer in Zeiten einer unmittelbar drohenden oder bereits bestehenden schweren Mang
 
 <sup>1</sup> Widerhandlungen gegen dieses Gesetz werden von den Kantonen verfolgt und beurteilt.
 
-<sup>2</sup> Widerhandlungen gegen die Vorschriften dieses Gesetzes über die Einfuhrbewilligungspflicht (Art. 7 Abs. 3) und über die Beschränkung der Ausfuhr (Art. 31 Abs. 2 Bst. i) werden vom Bundesamt für Zoll und Grenzsicherheit (BAZG) verfolgt und beurteilt.[^12]
+<sup>2</sup> Widerhandlungen gegen die Vorschriften dieses Gesetzes über die Einfuhrbewilligungspflicht (Art. 7 Abs. 3) und über die Beschränkung der Ausfuhr (Art. 31 Abs. 2 Bst. i) werden vom Bundesamt für Zoll und Grenzsicherheit (BAZG) verfolgt und beurteilt.[^15]
 
-<sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 und eine durch das BAZG zu verfolgende Widerhandlung dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet. Das BAZG kann die Strafe angemessen erhöhen.[^13]
+<sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 und eine durch das BAZG zu verfolgende Widerhandlung dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet. Das BAZG kann die Strafe angemessen erhöhen.[^16]
 
 ###### Art. 56 Parteistellung des BWL
 
@@ -546,7 +546,7 @@ Das BWL kann im Verfahren die Rechte einer Privatklägerschaft wahrnehmen und au
 
 <sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen und trifft die erforderlichen Massnahmen.
 
-<sup>2</sup> Er bestimmt die einzelnen Fachbereiche. Diese können vollamtliche Geschäftsstellen unterhalten.
+<sup>2</sup> …[^17]
 
 <sup>3</sup> Er kann zur Behebung schwerer Mangellagen die Kompetenz zur Freigabe von Pflichtlagern vorsorglich dem WBF übertragen.
 
@@ -554,11 +554,35 @@ Das BWL kann im Verfahren die Rechte einer Privatklägerschaft wahrnehmen und au
 
 <sup>5</sup> Er sorgt für eine angemessene Information der Bevölkerung, der Unternehmen und der Behörden über die Versorgungslage und erteilt Empfehlungen zur Erhöhung der Versorgungssicherheit.
 
-###### Art. 58 Delegierte oder Delegierter für wirtschaftliche Landesversorgung
+###### Art. 58[^18] Wirtschaftliche Landesversorgung
 
-<sup>1</sup> Der Bundesrat ernennt eine Delegierte oder einen Delegierten für wirtschaftliche Landesversorgung. Die oder der Delegierte stammt aus der Wirtschaft.
+<sup>1</sup> Die Wirtschaftliche Landesversorgung besteht aus der Stelle der oder des Delegierten, Fachbereichen und dem BWL.
 
-<sup>2</sup> Die oder der Delegierte leitet das BWL und die Fachbereiche im Nebenamt.
+<sup>2</sup> Der Bundesrat kann zur Erfüllung von Aufgaben der Wirtschaftlichen Landesversorgung weitere Stellen des Bundes bezeichnen.
+
+###### Art. 58a[^19] Delegierte oder Delegierter
+
+<sup>1</sup> Der Bundesrat ernennt eine Delegierte oder einen Delegierten für wirtschaftliche Landesversorgung (Delegierte/-r). Diese oder dieser muss über breite Erfahrung aus der Wirtschaft verfügen.
+
+<sup>2</sup> Die oder der Delegierte leitet die Wirtschaftliche Landesversorgung.
+
+<sup>3</sup> Sie oder er kann die Stellen nach Artikel 58 Absatz 2 beiziehen.
+
+<sup>4</sup> Sie oder er beobachtet gemeinsam mit den Fachbereichen die Versorgungslage und führt die für die Sicherstellung der wirtschaftlichen Landesversorgung erforderlichen statistischen Erhebungen durch. Sie oder er berücksichtigt dabei die Erhebungen anderer Behörden und der Wirtschaft.
+
+<sup>5</sup> Sie oder er sorgt dafür, dass die Bearbeitung der statistischen Daten nicht zu Wettbewerbsverzerrungen führt.
+
+###### Art. 58b[^20] Fachbereiche
+
+<sup>1</sup> Der Bundesrat bestimmt die Fachbereiche. Diese können vollamtliche Geschäftsstellen unterhalten.
+
+<sup>2</sup> Die Fachbereiche setzen sich mehrheitlich aus Fachleuten der Wirtschaft sowie aus Fachleuten des Bundes, der Kantone, der Städte und der Gemeinden zusammen. Die Mitglieder der Fachbereiche legen ihre Interessenbindungen offen.
+
+<sup>3</sup> Die Fachbereiche stellen ihr Fachwissen und ihr berufliches Netzwerk zur Sicherstellung der wirtschaftlichen Landesversorgung zur Verfügung.
+
+<sup>4</sup> Sie planen und entwickeln gemeinsam mit dem BWL die Vorbereitungsmassnahmen nach Artikel 5 Absatz 1.
+
+<sup>5</sup> Der Bundesrat kann den Fachbereichen im Fall von Massnahmen nach den Artikeln 31–33 Aufgaben übertragen. Er kann die Fachbereiche zum Erlass von Verfügungen ermächtigen.
 
 ###### Art. 59 Kantone
 
@@ -594,11 +618,7 @@ Der Bundesrat kann zur Sicherstellung der wirtschaftlichen Landesversorgung völ
 
 <sup>2</sup> Er kann zur Erfüllung internationaler Verpflichtungen auch wirtschaftliche Interventionsmassnahmen ergreifen, wenn im Inland keine Mangellage droht oder besteht.
 
-###### Art. 62 Beobachtung der Versorgungslage und statistische Erhebungen
-
-<sup>1</sup> Der Bundesrat beobachtet dauernd die Versorgungslage und ordnet die für die Sicherstellung der wirtschaftlichen Landesversorgung erforderlichen statistischen Erhebungen an.
-
-<sup>2</sup> Dabei stützt er sich auf Erhebungen anderer Behörden und der Wirtschaft. Er stellt sicher, dass die Erhebung und Bearbeitung der statistischen Daten nicht zu Wettbewerbsverzerrungen führt.
+###### Art. 62[^21]
 
 ###### Art. 63 Geheimhaltungspflicht
 
@@ -608,9 +628,9 @@ Wer beim Vollzug des Gesetzes mitwirkt, ist zur Verschwiegenheit verpflichtet.
 
 <sup>1</sup> Jede Person muss den zuständigen Behörden und den Organisationen der Wirtschaft alle für den Vollzug dieses Gesetzes erforderlichen Auskünfte erteilen, die notwendigen Unterlagen zur Verfügung stellen und den Zugang zu ihren Räumlichkeiten und Grundstücken gestatten.
 
-<sup>2</sup> Artikel 169 der Strafprozessordnung[^14] gilt sinngemäss.
+<sup>2</sup> Artikel 169 der Strafprozessordnung[^22] gilt sinngemäss.
 
-<sup>3</sup> Ungeachtet der Geheimhaltungspflicht stellt das BAZG dem BWL, den Fachbereichen, den die Garantiefonds verwaltenden Trägerschaften und den Organisationen der Wirtschaft Belege und Daten zur Verfügung, soweit dies für den Vollzug dieses Gesetzes unerlässlich ist.[^15]
+<sup>3</sup> Ungeachtet der Geheimhaltungspflicht stellt das BAZG dem BWL, den Fachbereichen, den die Garantiefonds verwaltenden Trägerschaften und den Organisationen der Wirtschaft Belege und Daten zur Verfügung, soweit dies für den Vollzug dieses Gesetzes unerlässlich ist.[^23]
 
 # 9. Kapitel: Schlussbestimmungen
 
@@ -624,7 +644,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang 2 geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juni 2017[^16]
+Datum des Inkrafttretens: 1. Juni 2017[^24]
 
 Anhang 1
 
@@ -634,15 +654,15 @@ Anhang 1
 
 Der Bundesrat kann folgende Bestimmungen vorübergehend für nicht anwendbar erklären:
 
-- 1. Artikel 2 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^17];
-- 2.[^18] …
-- 3.[^19] …
-- 3<sup>bis</sup>.[^20] …
-- 4.[^21] …
-- 5.[^22] …
-- 6.[^23] …
-- 7.[^24] …
-- 8.[^25] …
+- 1. Artikel 2 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^25];
+- 2.[^26] …
+- 3.[^27] …
+- 3<sup>bis</sup>.[^28] …
+- 4.[^29] …
+- 5.[^30] …
+- 6.[^31] …
+- 7.[^32] …
+- 8.[^33] …
 
 Anhang 2
 
@@ -652,38 +672,46 @@ Anhang 2
 
 I
 
-Das Landesversorgungsgesetz vom 8. Oktober 1982[^26] wird aufgehoben.
+Das Landesversorgungsgesetz vom 8. Oktober 1982[^34] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^27]
+…[^35]
 
 [^1]: SR 101
 [^2]: BBl 2014 7119
-[^3]: SR 711
-[^4]: SR 220
-[^5]: SR 220
-[^6]: SR 210
-[^7]: SR 281.1
-[^8]: SR 311.0
-[^9]: Fassung gemäss Anhang Ziff. 8 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^10]: SR 313.0
-[^11]: Fassung gemäss Ziff. I 19 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^12]: Fassung gemäss Ziff. I 14 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^13]: Fassung gemäss Ziff. I 14 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^14]: SR 312.0
+[^3]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2025, mit Wirkung seit 1. Nov. 2025 (AS 2025 618; BBl 2025 812).
+[^4]: Fassung gemäss Ziff. I des BG vom 20. Juni 2025, in Kraft seit 1. Nov. 2025 (AS 2025 618; BBl 2025 812).
+[^5]: Fassung gemäss Ziff. I des BG vom 20. Juni 2025, in Kraft seit 1. Nov. 2025 (AS 2025 618; BBl 2025 812).
+[^6]: SR 711
+[^7]: SR 220
+[^8]: SR 220
+[^9]: SR 210
+[^10]: SR 281.1
+[^11]: SR 311.0
+[^12]: Fassung gemäss Anhang Ziff. 8 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^13]: SR 313.0
+[^14]: Fassung gemäss Ziff. I 19 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^15]: Fassung gemäss Ziff. I 14 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^16]: BRB vom 10. Mai 2017
-[^17]: SR 741.01
-[^18]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
-[^19]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
-[^20]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022, in Kraft vom 1. Okt. 2022 bis zum 30. April 2023 (AS 2022 545).
-[^21]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
-[^22]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
-[^23]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
-[^24]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022 (AS 2022 546). Aufgehoben durch Ziff. I der V vom 17. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 151).
-[^25]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022 (AS 2022 546). Aufgehoben durch Ziff. I der V vom 17. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 151).
-[^26]: [AS 1983 931; 1992 288 Anhang Ziff. 24; 1995 1018, 1794; 1996 3371 Anhang 2 Ziff. 1; 2001 1439; 2006 2197 Anhang Ziff. 48; 2010 1881 Anhang 1 Ziff. II 18; 2012 3655 Ziff. I 15]
-[^27]: Die Änderung kann unter AS 2017 3097 konsultiert werden.
+[^16]: Fassung gemäss Ziff. I 14 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^17]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2025, mit Wirkung seit 1. Nov. 2025 (AS 2025 618; BBl 2025 812).
+[^18]: Fassung gemäss Ziff. I des BG vom 20. Juni 2025, in Kraft seit 1. Nov. 2025 (AS 2025 618; BBl 2025 812).
+[^19]: Eingefügt durch Ziff. I des BG vom 20. Juni 2025, in Kraft seit 1. Nov. 2025 (AS 2025 618; BBl 2025 812).
+[^20]: Eingefügt durch Ziff. I des BG vom 20. Juni 2025, in Kraft seit 1. Nov. 2025 (AS 2025 618; BBl 2025 812).
+[^21]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2025, mit Wirkung seit 1. Nov. 2025 (AS 2025 618; BBl 2025 812).
+[^22]: SR 312.0
+[^23]: Fassung gemäss Ziff. I 14 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^24]: BRB vom 10. Mai 2017
+[^25]: SR 741.01
+[^26]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
+[^27]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
+[^28]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022, in Kraft vom 1. Okt. 2022 bis zum 30. April 2023 (AS 2022 545).
+[^29]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
+[^30]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
+[^31]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
+[^32]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022 (AS 2022 546). Aufgehoben durch Ziff. I der V vom 17. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 151).
+[^33]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022 (AS 2022 546). Aufgehoben durch Ziff. I der V vom 17. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 151).
+[^34]: [AS 1983 931; 1992 288 Anhang Ziff. 24; 1995 1018, 1794; 1996 3371 Anhang 2 Ziff. 1; 2001 1439; 2006 2197 Anhang Ziff. 48; 2010 1881 Anhang 1 Ziff. II 18; 2012 3655 Ziff. I 15]
+[^35]: Die Änderung kann unter AS 2017 3097 konsultiert werden.
