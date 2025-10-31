@@ -3,684 +3,331 @@ jurisdiction: "VS"
 number: "741.1"
 title: "Ausführungsgesetz über die Bundesgesetzgebung betreffend den Strassenverkehr"
 lang: "fr"
-version: "2020-11-06"
-source: "https://www.lexfind.ch/tolv/244261/fr"
+version: "2025-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.1/versions/3525/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18742"
-format: "pdf"
+format: "lexwork"
 ---
 
 741.1
 
-Loi
-d'application de la législation fédérale sur la
-circulation routière
+Loi<br>d'application de la législation fédérale sur la circulation routière
+
 (LALCR)
-du 30.09.1987 (état 06.11.2020)
+
+du 12.06.2025 (état 01.11.2025)
 
 Le Grand Conseil du canton du Valais
-vu l'article 30 chiffre 3 de la Constitution cantonale;
-en application des articles 103 alinéa 2, 105 alinéa 1 et 106 alinéas 2 et 3 de
-la loi fédérale sur la circulation routière du 19 décembre 1958;
+
+vu l'article 42 alinéa 1 de la Constitution cantonale;
+
+vu l'article 39 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
+
+vu la loi fédérale sur la circulation routière du 19 décembre 1958 (LCR) et ses dispositions d'exécution;
+
+vu la loi fédérale concernant la redevance pour l'utilisation des routes nationales du 19 mars 2010 (LVA) et ses dispositions d'exécution;
+
+vu la loi sur les amendes d’ordre du 18 mars 2016 (LAO) et ses dispositions d'exécution;
+
 sur la proposition du Conseil d'Etat,
-arrête:
 
-1 Autorités compétentes
-Art. 1
-1
+ordonne:
 
-Conseil d'Etat
-a) Règlements
+# 1 Champ d'application
 
-Le Conseil d'Etat arrête par voie réglementaire:
+###### Art. 1 Champ d'application
 
-a)
+<sup>1</sup> La présente loi régit l’application de la loi fédérale sur la circulation routière (LCR) et de la loi sur les amendes d’ordre (LAO) ainsi que leurs dispositions d’exécution.
 
-b)
+<sup>2</sup> La loi sur l'imposition des véhicules automobiles, le règlement fixant le tarif des émoluments et des frais en matière d'admission des personnes et des véhicules à la circulation routière ainsi que la loi sur les routes et ses dispositions d'application restent réservées.
 
-c)
+# 2 Autorités cantonales compétentes
 
-d)
+###### Art. 2 Conseil d'Etat
 
-les dispositions nécessaires à l'application des ordonnances et arrêtés
-pris par le Conseil fédéral en exécution de la loi fédérale sur la circulation routière (ci-après: LCR), ainsi que celles découlant de la LCR
-sous réserve de la présente loi;
-les dispositions concernant les interdictions complètes ou les restrictions temporaires de la circulation sur les routes cantonales qui ne
-sont pas ouvertes au grand transit ainsi que sur les chemins cantonaux (art. 3 al. 3 LCR);
-les dispositions concernant les restrictions fonctionnelles à la circulation sur les routes cantonales qui ne sont pas ouvertes au grand transit
-ainsi que sur les chemins cantonaux (art. 3 al. 4 LCR);
-les mesures de circulation complémentaires selon l'article 3 alinéa 5
-LCR sous réserve toutefois de l'article 19 de la présente loi;
+<sup>1</sup> Le Conseil d'Etat arrête par voie réglementaire:
 
-* Tableaux des modifications à la fin du document
+- a) les dispositions nécessaires à l'application des ordonnances et arrêtés pris par le Conseil fédéral en exécution de la LCR, ainsi que celles découlant de la LCR sous réserve de la présente loi;
+- b) les dispositions concernant les interdictions complètes ou les restrictions temporaires de la circulation sur les routes cantonales qui ne sont pas ouvertes au grand transit ainsi que sur les chemins cantonaux; les courses effectuées pour le service de la Confédération sont toutefois autorisées (art. 3 al. 1 à 3 LCR);
+- c) les dispositions concernant les restrictions fonctionnelles à la circulation sur les routes cantonales qui ne sont pas ouvertes au grand transit ainsi que sur les chemins cantonaux (art. 3 al. 4 LCR);
+- d) les dispositions concernant la construction et l'utilisation de pistes de courses, de pistes d'essais et d'autres pistes similaires à disposition de conducteurs de véhicules automobiles;
+- e) le tarif des frais et émoluments perçus auprès de celui qui provoque ou requiert, en application de la LCR ou de la présente loi, une démarche de l'administration;
+- f) les prescriptions complémentaires de la législation fédérale notamment au sens de l’article 106 alinéa 3 LCR.
 
-1
+<sup>2</sup> Le Conseil d'Etat décide:
 
-741.1
-e)
-f)
+- a) par l'intermédiaire des services compétents, des interdictions complètes et des restrictions temporaires de la circulation sur les routes cantonales qui ne sont pas ouvertes au grand transit ainsi que sur les chemins cantonaux;
+- b) du tarif des taxes à percevoir pour l’utilisation accrue des routes par des transports spéciaux;
+- c) de la désignation du préposé à la sécurité de la circulation au sein du service gérant l’infrastructure routière (art. 6a LCR);
+- d) des dispositions d’exécution de la présente loi.
 
-g)
+<sup>3</sup> Le Conseil d'Etat peut interdire la circulation dans les cas prévus par le droit fédéral (art. 3 al. 1 LCR).
 
-les dispositions concernant la circulation des véhicules à moteur sur le
-domaine public en dehors des voies publiques;
-les dispositions concernant la construction et l'utilisation de pistes de
-courses, de pistes d'essais et d'autres pistes similaires à l'usage de
-conducteurs de véhicules automobiles;
-le tarif des frais et émoluments perçus auprès de celui qui provoque ou
-requiert, en application de la LCR ou de la présente loi, une démarche
-de l'administration.
+<sup>4</sup> Le Conseil d'Etat assure la coordination entre les organes d'application prévus par la présente loi.
 
-Art. 2
-1
+###### Art. 3 Département en charge des routes
 
-b) Décisions
+<sup>1</sup> Le département en charge des routes est l'autorité compétente pour délivrer des autorisations spéciales de circuler pour les véhicules qui, en raison de leur construction ou de leur chargement, ne répondent pas aux prescriptions concernant les dimensions et le poids maximum.
 
-Le Conseil d'Etat décide, dans des cas particuliers:
+<sup>2</sup> Ces autorisations spéciales peuvent être assorties de conditions destinées à garantir la sécurité du trafic.
 
-a)
+<sup>3</sup> Il exerce toutes les tâches et compétences qui relèvent des routes.
 
-b)
+###### Art. 4 Police en charge de la circulation
 
-des interdictions complètes et des restrictions temporaires de la circulation sur les routes cantonales qui ne sont pas ouvertes au grand
-transit ainsi que sur les chemins cantonaux (art. 3 al. 3 LCR);
-des mesures concernant les autres catégories de véhicules et les
-autres usagers empruntant les routes et chemins cantonaux, conformément à l'article 3 alinéa 5 LCR.
+<sup>1</sup> La police de la circulation est exercée par les agents de la police cantonale et des polices municipales sous réserve de l'alinéa 3 ci-dessous. Leurs missions sont définies par le droit fédéral. Une attention particulière est portée à la prévention des infractions.
 
-Art. 3
+<sup>2</sup> Les enquêtes au sujet des accidents de la circulation sont faites par la police cantonale. En cas de nécessité, les agents des polices municipales sont tenus de prêter leur concours, de prendre les mesures indiquées par les circonstances et de faire rapport.
 
-Commission de signalisation
+<sup>3</sup> La police cantonale peut déléguer, par convention, aux polices municipales la compétence de traiter sur leur territoire communal:
 
-Le Conseil d'Etat nomme une commission de signalisation chargée dans
-des cas particuliers:
-1
+- a) les contraventions à la LCR;
+- b) les infractions à la LCR suivantes:
+  -  excès de vitesse (art. 90 al. 2 LCR),
+  -  conduite en état d’ébriété, pour autant que le prévenu accepte la procédure de mesure à l’éthylomètre et que la prise de sang ne soit pas requise,
+  -  état défectueux des véhicules,
+  -  conduite sans autorisation, sans être titulaire du permis de conduire requis ou sans la catégorie de permis correspondante (y compris étrangers),
+  -  conduite malgré un retrait du permis de conduire ou de la catégorie de permis correspondant, ou conduite malgré une interdiction de conduire en Suisse,
+  -  permis d’élève conducteur échu,
+  -  accompagnement d'un élève conducteur sans répondre aux critères requis,
+  -  conduite sans assurance responsabilité civile,
+  -  usage abusif de permis et de plaques de contrôle,
+  -  excès de bruit (art. 42 al. 1 LCR).
 
-a)
+<sup>4</sup> Les contrôles de vitesse et de bruit peuvent être effectués tant par la police cantonale que par les polices municipales, pour autant que celles-ci disposent du personnel formé, du matériel homologué, et qu'elles agissent conformément aux conditions prescrites par la police cantonale.
 
-b)
+<sup>5</sup> La moitié de l'amende perçue par le canton sur dénonciation de la police municipale sera versée à la commune intéressée.
 
-de régler le trafic sur les routes et chemins cantonaux ainsi que sur les
-routes nationales dans la mesure autorisée par le droit fédéral, la commune concernée ayant été entendue (art. 3 al. 4 LCR);
-d'approuver la réglementation du trafic sur les routes et chemins communaux décidée par le conseil municipal.
+###### Art. 5 Service de la circulation routière et de la navigation (SCN)
 
-II arrête dans un règlement les prescriptions applicables en matière de signalisation routière et de publicité aux abords des routes.
-2
+<sup>1</sup> Le SCN est l’autorité d’admission des personnes et des véhicules à la circulation routière. Il exerce toutes les tâches et compétences qui lui sont attribuées par les dispositions d’exécution de la présente loi.
 
-La compétence de régler le trafic dans des cas particuliers est limitée aux
-seuls problèmes de la circulation sur la voie publique envisagée sous l'angle
-des buts visés par la LCR et non pas du point de vue de la construction, de
-l'entretien et de l'usage des routes.
-3
+<sup>2</sup> A ce titre, il procède notamment:
 
-Art. 4
+- a) à la délivrance et au retrait des permis de conduire et d’élèves conducteurs;
+- b) à la délivrance et au retrait des permis de circulation et des plaques de contrôle;
+- c) à l'interdiction de faire usage d'un permis de conduire étranger ou international;
+- d) à l'interdiction de conduire un cycle et tout véhicule assimilé ainsi qu'un véhicule à traction animale;
+- e) à la délivrance et au retrait des permis de moniteurs de conduite;
+- f) à l’expertise et au contrôles subséquents des véhicules;
+- g) à la désignation des tiers reconnus pour l'organisation des cours d’éducation routière pour conducteurs fautifs (art. 40 ordonnance réglant l'admission à la circulation routière, OAC).
 
-Commission consultative
+<sup>3</sup> Il est également compétent pour prononcer les mesures suivantes:
 
-Le Conseil d'Etat désigne une commission consultative chargée de l'étude
-de problèmes importants touchant la circulation routière.
-1
+- a) les avertissements en matière de circulation routière;
+- b) l'obligation de suivre un cours d'éducation routière;
+- c) le refus du permis de conduire ou d'élève conducteur;
+- d) l'interdiction de conduire un cycle ou un véhicule à traction animale;
+- e) l'interdiction de faire usage d'un permis de conduire étranger ou international;
+- f) l'interdiction de circuler avec des cyclomoteurs, engins assimilés à un véhicule ou encore des véhicules pour lesquels un permis de conduire n'est pas nécessaire;
+- g) toutes les autres mesures administratives découlant de la législation fédérale ou cantonale sur la circulation routière.
 
-2
+###### Art. 6 Commission cantonale de la signalisation routière (CCSR)
 
-741.1
-Cette commission est composée des représentants des départements
-concernés, des autorités judiciaires ainsi que des principales associations
-des usagers de la route et des principales associations de protection de l'environnement.
-2
+<sup>1</sup> Le Conseil d'Etat nomme une CCSR chargée:
 
-Art. 5
+- a) d'approuver la signalisation routière et le marquage sur les routes et chemins cantonaux ouverts au trafic dans les limites du droit fédéral, la commune concernée ayant été entendue (art. 3 al. 4 LCR);
+- b) d'approuver la signalisation routière et le marquage sur les routes et chemins communaux ouverts au trafic dans les limites du droit fédéral, décidée par le conseil municipal.
 
-Département de la justice, de la police et des affaires militaires
+<sup>2</sup> Le Conseil d'Etat arrête dans un règlement:
 
-Le Département de la justice, de la police et des affaires militaires (ciaprès: Département) est, sauf disposition contraire de la présente loi, l'autorité cantonale chargée de l'exécution des prescriptions légales sur la circulation routière.
-1
+- a) l’organisation de la CCSR, son fonctionnement ainsi que ses compétences;
+- b) les prescriptions applicables en matière de signalisation routière et de réclame routière aux abords des routes.
 
-Art. 6
+<sup>3</sup> La compétence de régler le trafic dans des cas particuliers est limitée aux seuls problèmes de la circulation sur la voie publique envisagée sous l'angle des buts visés par la LCR et non pas du point de vue de la construction, de l'entretien et du comportement des usagers sur les routes.
 
-Département des travaux publics
+<sup>4</sup> La CCSR prend ses décisions dans le respect de la hiérarchie du réseau routier et du maintien des routes affectées à la circulation générale.
 
-Le Département des travaux publics est l'autorité compétente pour délivrer
-des autorisations spéciales de circuler pour les véhicules qui, en raison de
-leur construction ou de leur chargement, ne répondent pas aux prescriptions
-concernant les dimensions et le poids maximum.
-1
+<sup>5</sup> La CCSR est compétente pour:
 
-Ces autorisations spéciales peuvent être assorties de conditions destinées
-à garantir la sécurité du trafic.
-2
+- a) ordonner l'arrêt total ou partiel d'un chantier sur une voie publique ouverte au trafic pour des motifs sécuritaires liés à sa signalisation, lorsqu’il est installé sans autorisation idoine ou de manière contraire à l’autorisation délivrée par cette même autorité;
+- b) exiger la mise en conformité de la signalisation d'un chantier;
+- c) communiquer la reprise du chantier arrêté totalement ou partiellement lorsque sa signalisation est conforme aux exigences sécuritaires liées à la signalisation.
 
-Art. 7
+<sup>6</sup> Le secrétariat de la CCSR est rattaché au département en charge de la mobilité.
 
-Autorités pénales chargées de la poursuite et du jugement des
-infractions
+# 3 Autorités communales compétentes
 
-Le juge instructeur, respectivement le juge des mineurs, est l'autorité pénale compétente pour la poursuite et le jugement des infractions passibles
-de l'emprisonnement ou cumulativement des arrêts et de l'amende.
-1
+###### Art. 7 L'assemblée primaire ou le conseil général
 
-De plus, le juge des mineurs est compétent pour toutes les infractions commises par des mineurs de moins de 15 ans. *
-2
+<sup>1</sup> L'assemblée primaire ou le cas échéant le conseil général peut arrêter, par voie réglementaire, et sous réserve d'approbation par le Conseil d'Etat:
 
-Sous réserve de l'article 15 ci-après, le Département connaît des infractions qui ne relèvent pas de la compétence du juge instructeur ou du juge
-des mineurs.
-3
+- a) les dispositions concernant les interdictions complètes ou les restrictions temporaires de la circulation sur les routes et chemins communaux (art. 3 al. 2 LCR);
+- b) les dispositions concernant les restrictions fonctionnelles à la circulation sur les routes et chemins communaux (art. 3 al. 4 LCR);
+- c) les dispositions concernant la circulation des véhicules à moteur sur le domaine public communal en dehors des voies publiques, sous réserve de la législation cantonale;
+- d) le tarif des frais et émoluments perçus auprès de celui qui provoque ou requiert, en application de la LCR ou de la présente loi, une démarche de l'administration communale.
 
-Art. 8
+###### Art. 8 Conseil municipal
 
-Assemblée primaire
+<sup>1</sup> Le conseil municipal décide, dans des cas concrets et sous réserve d'approbation par la CCSR:
 
-L'assemblée primaire peut arrêter, par voie réglementaire, et sous réserve
-d'approbation par le Conseil d'Etat:
-1
+- a) des interdictions complètes et des restrictions temporaires de la circulation sur les routes et chemins communaux (art. 3 al. 2 et 3 LCR);
+- b) de la restriction fonctionnelle du trafic sur les routes et chemins communaux (art. 3 al. 4 LCR);
+- c) des mesures concernant les autres catégories de véhicules et les autres usagers empruntant les routes et chemins communaux (art. 3 al. 5 LCR). Le recours au Conseil d'Etat demeure réservé.
 
-a)
+<sup>2</sup> Le conseil municipal est compétent pour accorder des autorisations:
 
-les dispositions concernant les interdictions complètes ou les restrictions temporaires de la circulation sur les routes et chemins communaux (art. 3 al. 3 LCR);
+- a) de laisser des véhicules automobiles dépourvus de plaques de contrôle en stationnement sur les places de parc et voies publiques;
+- b) aux détenteurs qui, pour la durée de la nuit, laissent régulièrement leur véhicule au même endroit d'une place de parc ou d'une voie publique. Il peut renoncer à exiger une telle autorisation;
+- c) pour l'emploi de haut-parleurs montés sur des véhicules automobiles dans des cas particuliers à l'intérieur de la localité.
 
-3
+# 4 Mesures administratives
 
-741.1
-b)
-c)
+###### Art. 9 Autorités compétentes
 
-d)
+<sup>1</sup> Le SCN est compétent pour prononcer les mesures administratives. Elles peuvent faire l'objet d'un recours au Conseil d'Etat dans les formes et délais prescrits par la loi sur la procédure et la juridiction administratives (LPJA).
 
-les dispositions concernant les restrictions fonctionnelles à la circulation sur les routes et chemins communaux (art. 3 al. 4 LCR);
-les dispositions concernant la circulation des véhicules à moteur sur le
-domaine public communal en dehors des voies publiques, sous réserve de la réglementation cantonale;
-le tarif des frais et émoluments perçus auprès de celui qui provoque ou
-requiert, en application de la LCR ou de la présente loi, une démarche
-de l'administration.
+<sup>2</sup> Le Conseil d'Etat peut reconnaître au chef du SCN et aux membres de la section des mesures administratives et des sanctions pénales, ainsi qu’au chef du service juridique de la Chancellerie d'Etat ainsi qu'à leurs remplaçants chargés de l'instruction, la qualité de recevoir des témoignages au sens de l'article 309 du code pénal (CP); l'article 28 LPJA demeure réservé.
 
-Art. 9
+<sup>3</sup> Les décisions de mesures administratives sont signées par le chef du SCN, par le chef de la section des mesures administratives ou par ses adjoints en l'absence des deux précédents.
 
-Conseil municipal
+# 5 Sanctions pénales
 
-Le conseil municipal décide, dans des cas concrets et sous réserve d'approbation par la commission de signalisation:
-1
+###### Art. 10 Amendes d'ordre
 
-a)
-b)
-c)
+<sup>1</sup> Les agents en uniforme de la police cantonale et des polices municipales sont compétents pour notifier et encaisser les amendes d'ordre prévues par le droit fédéral en matière de circulation routière. En application de la loi fédérale concernant la redevance pour l'utilisation des routes nationales (LVA), seuls les agents de la police cantonale sont habilités à notifier et à encaisser ces amendes.
 
-2
+<sup>2</sup> Le produit de ces amendes d'ordre revient aux corps de police compétents.
 
-des interdictions complètes et des restrictions temporaires de la circulation sur les routes et chemins communaux (art. 3 al. 3 LCR);
-de la restriction fonctionnelle du trafic sur les routes et chemins communaux (art. 3 al. 4 LCR);
-des mesures concernant les autres catégories de véhicules et les
-autres usagers empruntant les routes et chemins communaux, conformément à l'article 3 alinéa 5 LCR. Le recours au Conseil d'Etat demeure réservé.
+<sup>3</sup> En cas de défaut de paiement de l'amende d'ordre dans le délai de 30 jours dès sa notification, une ordonnance pénale est prononcée conformément à la procédure pénale en matière de contraventions au sens du code de procédure pénale suisse (CPP) et relève des autorités administratives suivantes:
 
-Le conseil municipal est compétent:
+- a) le SCN en cas de dénonciation par la police cantonale;
+- b) le tribunal de police compétent en cas de dénonciation par la police municipale.
 
-a)
+<sup>4</sup> L'opposition à l'ordonnance pénale est traitée selon les dispositions spéciales du CPP.
 
-b)
+###### Art. 11 Autorités pénales chargées de la poursuite et du jugement des infractions et procédure correspondante
 
-c)
+<sup>1</sup> Le Ministère public, respectivement le juge des mineurs, est l'autorité pénale compétente pour la poursuite et le jugement des infractions passibles de l'emprisonnement ou cumulativement des arrêts et de l'amende (art. 90 al. 2 LCR).
 
-pour accorder des autorisations de laisser des véhicules automobiles
-dépourvus de plaques de contrôle en stationnement sur les places de
-parc et voies publiques;
-pour accorder des autorisations aux détenteurs qui, pour la durée de la
-nuit, laissent régulièrement leur véhicule au même endroit d'une place
-de parc ou d'une voie publique. Il peut renoncer à exiger une telle autorisation;
-pour autoriser l'emploi de haut-parleurs montés sur des véhicules automobiles dans des cas particuliers à l'intérieur de la localité.
+<sup>2</sup> Le SCN est l’autorité compétente pour les infractions passibles de l’amende (art. 90 al. 1 LCR), à l’exception des amendes d’ordre (LAO) qui relèvent de la compétence de la police cantonale ainsi que des polices municipales.
 
-Art. 10
+<sup>3</sup> En cas de doute sur la gravité d'une violation des règles de la circulation (art. 90 LCR), le dossier est transmis à l'Office central du Ministère public qui statue sur la compétence.
 
-Police de la circulation
+<sup>4</sup> Les sanctions pénales pour infractions à la législation fédérale sur la circulation routière et les voies de recours sont soumises aux dispositions légales du CPP.
 
-Sous réserve de l'alinéa 3 ci-après, la police de la circulation est exercée
-par les agents de la police cantonale et des polices municipales. Leurs missions sont définies par le droit fédéral; toutefois, une attention particulière
-sera portée à la prévention des infractions.
-1
+<sup>5</sup> Le Conseil d'Etat peut reconnaître au chef du SCN et aux membres de la section des mesures administratives et des sanctions pénales, ainsi qu’au chef du service juridique de la Chancellerie d'Etat ainsi qu'à leurs remplaçants chargés de l'instruction, la qualité de recevoir des témoignages au sens de l'article 309 du code pénal; l'article 28 LPJA demeure réservé.
 
-4
+<sup>6</sup> Les décisions pénales prononcées par le SCN sont signées par le chef du SCN, par le chef de la section des mesures administratives ou par ses adjoints en l'absence des deux précédents.
 
-741.1
-Les enquêtes au sujet des accidents de la circulation sont faites par la police cantonale. En cas de nécessité, les agents des polices municipales sont
-tenus de prêter leur concours, de prendre les mesures indiquées par les circonstances et de faire rapport.
-2
+###### Art. 12 Attraction de compétence
 
-Avec l’accord des autorités de poursuite pénale, la police cantonale peut
-déléguer, par convention, aux polices municipales la compétence de traiter
-sur leur territoire communal: *
-2bis
+<sup>1</sup> Lorsque plusieurs personnes sont impliquées dans un accident et qu'elles relèvent de différentes autorités pénales, elles sont toutes déférées à l'autorité compétente pour connaître de l'infraction la plus grave.
 
-a)
-b)
+###### Art. 13 Maintien de compétence
 
-les contraventions à la LCR;
-les infractions à la LCR suivantes:
-1.
-excès de vitesse (art. 90 al. 2 LCR),
-2.
-conduite en état d’ébriété, pour autant que le prévenu accepte la
-procédure de mesure à l’éthylomètre et que la prise de sang ne
-soit pas requise,
-3.
-état défectueux des véhicules,
-4.
-conduite sans autorisation, sans être titulaire du permis de
-conduire requis ou sans la catégorie de permis correspondante
-(y compris étrangers),
-5.
-conduite malgré un retrait du permis de conduire ou de la catégorie de permis correspondant, ou conduite malgré une interdiction de conduire en Suisse,
-6.
-permis d’élève conducteur échu,
-7.
-accompagnant d’un élève conducteur ne répondant pas aux critères requis,
-8.
-conduite sans assurance responsabilité civile,
-9.
-usage abusif de permis et de plaques de contrôle.
+<sup>1</sup> Lorsque l'autorité compétente pour connaître de l'infraction la plus grave a été régulièrement saisie, elle reste compétente pour connaître du cas, même si l'infraction devait se révéler moins grave par la suite et entrer de ce fait dans la compétence d'une autre autorité.
 
-Les contrôles de vitesse et de bruit sont effectués par la police cantonale.
-Sur requête de l'autorité communale et pour autant que les conditions prescrites soient remplies, la police cantonale doit, par convention, déléguer aux
-polices municipales la compétence de procéder également à de tels
-contrôles à l'intérieur des localités. Pour le surplus, le règlement d'exécution
-de la loi sur la police cantonale demeure réservé. *
-3
+# 6 Dispositions communes
 
-Un tiers de l'amende perçue par le canton sur dénonciation de la police
-municipale sera versé à la commune intéressée.
-4
+###### Art. 14 Sûretés
 
-Art. 11
+<sup>1</sup> Les organes de police peuvent exiger de toutes les personnes domiciliées hors de Suisse ou sans domicile fixe des sûretés destinées à couvrir l'amende et les frais qui peuvent être mis à leur charge par l'autorité compétente.
 
-Délégation de compétences
+###### Art. 15 Obligation de renseigner
 
-Par décision rendue publique, le chef du département concerné peut déléguer à un chef de service ou à son adjoint tout ou partie des compétences
-dont il est investi à teneur de la présente loi.
-1
+<sup>1</sup> Le détenteur d'un véhicule à moteur ou d'un cycle a l'obligation de fournir à l'autorité les informations nécessaires afin d'identifier l'auteur d'une infraction à la LCR commise avec son véhicule.
 
-5
+<sup>2</sup> Demeurent réservées les dispenses de témoigner prévues par le code de procédure pénale. On attirera expressément l'attention de la personne interpellée sur ces dispositions.
 
-741.1
-2 Mesures administratives et sanctions pénales
-Art. 12
+# 7 Signalisation routière
 
-Mesures administratives
+###### Art. 16 Plateforme numérique
 
-Les mesures administratives prononcées par le Département sont susceptibles de recours au Conseil d'Etat dans les formes et délais prescrits par la
-loi sur la procédure et la juridiction administratives (ci-après: LPJA).
-1
+<sup>1</sup> Le canton met à disposition une plateforme numérique cantonale SIROUT (ci-après: plateforme) permettant l'introduction et la gestion de toutes les demandes de signalisation routière et de marquage sur les routes ouvertes au trafic ainsi qu'à leurs abords (notamment les demandes d’approbation, les préavis, les rappels, les demandes de compléments, les notifications) prévus par la présente loi et le règlement de la CCSR.
 
-Le Conseil d'Etat peut reconnaître au chef du service des automobiles et
-au chef du service juridique de la chancellerie d'Etat ainsi qu'à leurs remplaçants chargés de l'instruction la qualité de recevoir des témoignages au
-sens de l'article 309 du code pénal, l'article 28 LPJA demeure réservé.
-2
+<sup>2</sup> Les droits d'accès des autorités administratives devant se prononcer sur les dossiers déposés sur la plateforme sont déterminés par l’autorité compétente.
 
-Art. 13
+<sup>3</sup> A défaut d’exception prévue par la présente loi, la validation des documents déposés sur la plateforme fait office de signature manuscrite. Pour chaque communication et document, la plateforme assure que le contenu n'est pas modifié (intégrité) et que les données numériques déterminées existent à un moment précis (horodatage).
 
-Sanctions pénales
-a) Procédure ordinaire
+<sup>4</sup> Une identité numérique vérifiée est obligatoire pour procéder à la validation.
 
-Les sanctions pénales pour infractions à la législation fédérale sur la circulation routière sont prononcées:
-1
+<sup>5</sup> Le Conseil d’Etat édicte un règlement d'accès et d'utilisation de la plateforme numérique SIROUT (ci-après: ReSI).
 
-a)
-b)
+<sup>6</sup> Les systèmes permettant la validation de documents sur la plateforme que les autorités administratives utilisent doivent être conformes aux exigences techniques et sécuritaires fixées par le ReSI.
 
-en application du code de procédure pénale lorsqu'elles relèvent de la
-compétence du juge instructeur ou du juge des mineurs;
-en application de la LPJA lorsqu'elles relèvent de la compétence du
-Département.
+<sup>7</sup> Les dispositions en matière de protection des données sont expressément réservées.
 
-Le Conseil d'Etat peut reconnaître au chef du service des automobiles et
-au chef du service juridique de la chancellerie d'Etat ainsi qu'à leurs remplaçants chargés de l'instruction la qualité de recevoir des témoignages au
-sens de l'article 309 du code pénal.
-2
+###### Art. 17 Engagement et poursuite de la procédure
 
-Art. 14
+<sup>1</sup> Les procédures relatives à la signalisation routière et au marquage sur les routes ouvertes au trafic ainsi qu'à leurs abords, sont engagées et se déroulent au format numérique.
 
-b) Procédure de réclamation
+<sup>2</sup> Le requérant doit s'attendre à tout moment à ce qu'une communication lui soit notifiée sur la plateforme. Une communication peut contenir un lien que le requérant est tenu de consulter. La CCSR n'est en aucun cas responsable des conséquences découlant d'une consultation irrégulière ou tardive de la plateforme, des communications qui y sont notifiées et des liens que celles-ci contiennent. Il en va de même de l'absence de consultation de la plateforme, des communications qui y sont notifiées et des liens que celles-ci contiennent.
 
-S'il s'estime suffisamment renseigné sur les circonstances du cas et si une
-mesure administrative n'est pas nécessaire, le Département n'est pas tenu
-d'entendre le particulier avant de lui notifier la sanction pénale encourue en
-raison de son infraction aux règles de la circulation routière.
-1
+###### Art. 18 Communication, computation des délais et horodatage
 
-La décision prise en application du premier alinéa doit être sommairement
-motivée en fait et en droit; elle ne donne pas lieu à la perception d'un émolu ment. Elle renseigne précisément le particulier sur son droit de réclamation.
-2
+<sup>1</sup> Toute communication numérique est opérée par le dépôt, sur la plateforme, d'un message à l'attention du requérant. La consultation de ce message par le requérant vaut notification dudit message ainsi que consultation des éventuels liens qu'il contient. A défaut de consultation de ce message, celui-ci, de même que les éventuels liens qu'il contient, sont réputés notifiés et consultés au plus tard 7 jours après le dépôt du message.
 
-Le particulier peut, dans les trente jours, à compter de la notification de la
-décision, adresser une réclamation écrite au Département; en la forme, il
-suffit qu'elle soit rédigée en termes généraux pour être recevable et n'a pas
-à être accompagnée de moyens de preuve.
-3
+<sup>2</sup> Toute communication numérique, de même que toute consultation d'un message, fait l'objet d'un horodatage permettant de déterminer le moment exact du dépôt ainsi que de la consultation d'un message à l'attention du requérant sur la plateforme.
 
-6
+<sup>3</sup> Toute communication numérique des requérants fait l'objet d'un horodatage permettant de déterminer le moment exact auquel elle est opérée.
 
-741.1
-Les articles 7, 8, 11, 12, 13, 14 et 15 de la LPJA s'appliquent pour le surplus à la procédure de réclamation.
-4
+<sup>4</sup> L'horodatage permet notamment de vérifier que les délais impartis aux requérants ont été observés.
 
-En cas de réclamation, la décision devient caduque et il est suivi à la cause
-dans les formes de la procédure ordinaire. Seule la décision sur réclamation
-est susceptible de recours.
-5
+<sup>5</sup> Si la signature électronique qualifiée requise fait défaut, l'autorité impartit un délai au requérant pour corriger ce vice. Si la correction du vice est faite dans le délai imparti, celui-ci est réputé réparé. A défaut, le document pour lequel la signature électronique qualifiée est requise est irrecevable, de même que ses éventuelles annexes.
 
-Art. 15 *
+###### Art. 19 Notification des décisions
 
-Amendes d'ordre
+<sup>1</sup> La CCSR notifie ses décisions par le biais de la plateforme.
 
-Les agents en uniforme de la police cantonale sont compétents pour encaisser les amendes d'ordre prévues par le droit fédéral. La procédure est
-régie par la loi fédérale sur les amendes d'ordre infligées aux usagers de la
-route.
-1
+<sup>2</sup> Les décisions sont munies d'une signature électronique qualifiée conformément à la législation fédérale sur la signature électronique.
 
-La même compétence est attribuée aux agents des polices municipales en
-ce qui concerne les contraventions commises sur leur territoire. Le produit
-de ces amendes d'ordre revient aux communes.
-2
+<sup>3</sup> Les autres modalités relatives à la publication des décisions de l'autorité sont réglées dans le règlement de la CCSR.
 
-En cas de défaut de paiement dans le délai de 30 jours, la procédure pénale en matière de contraventions au sens du code de procédure pénale
-suisse relève de l'autorité administrative suivante:
-3
+# 8 Dispositions complémentaires
 
-a)
-b)
+###### Art. 20 Véhicules sans moteur
 
-le département, en cas de dénonciation par la police cantonale;
-le président ou un membre du tribunal de police en cas de dénonciation par la police municipale.
+<sup>1</sup> Les dispositions de la loi fédérale et de ses ordonnances d'exécution, particulièrement les règles de la circulation routière et les pénalités, s'appliquent par analogie aux véhicules sans moteur circulant sur les routes publiques qui sont fermées aux véhicules automobiles et aux cycles.
 
-L'opposition à l'ordonnance pénale est traitée selon les dispositions spéciales du code de procédure pénale suisse; le juge de district est compétent
-en première instance.
-4
+###### Art. 21 Manifestations sportives
 
-Art. 16
+<sup>1</sup> L'organisation de courses automobiles, motocyclistes, cyclistes, rallyes et autres manifestations sportives automobiles, de motocycles et de cycles sur la voie publique est subordonnée à une autorisation délivrée par la police cantonale d'entente avec le département en charge de la mobilité. Les services et communes concernés doivent être consultés.
 
-Sûretés
+###### Art. 22 Séquestre de véhicules
 
-Les organes de police peuvent exiger de toutes les personnes domiciliées
-hors de Suisse ou sans domicile fixe des sûretés destinées à couvrir
-l'amende et les frais qui peuvent être mis à leur charge par l'autorité compé tente.
-1
+<sup>1</sup> Dans les cas prévus à l'article 54 alinéa 1 LCR, le SCN est autorisé à placer sous séquestre des véhicules qui doivent être soumis à une expertise technique.
 
-Art. 17
+<sup>2</sup> Dans les cas d'urgence, la compétence est déléguée à l'officier de service de la police cantonale. Sa décision doit être confirmée formellement par le SCN.
 
-Prise de sang
+###### Art. 23 Mise en fourrière des véhicules
 
-Les mesures prévues à l'article 55 LCR et propres à constater l'ébriété des
-usagers de la route sont ordonnées par un officier de la police cantonale.
-1
+<sup>1</sup> Les organes de police cantonale et municipale peuvent ordonner la mise en fourrière des véhicules dont le stationnement illicite crée un danger pour les autres usagers de la route ou constitue une gêne importante pour la circulation.
 
-7
+<sup>2</sup> Ils procèdent ainsi lorsque leur détenteur ou leur conducteur ne peut être atteint à bref délai ou s'il refuse d'obtempérer aux ordres qui lui sont donnés. Dans toute la mesure du possible, la mise en fourrière doit être précédée de la menace de recourir à une telle mesure. Enfin, demeurent dans tous les cas réservés les principes de proportionnalité et d'intérêt public.
 
-741.1
-Art. 18
+<sup>3</sup> Les frais inhérents à cette procédure sont supportés par le conducteur ou le détenteur fautif.
 
-Obligation de renseigner
+###### Art. 24 Moniteurs et écoles de conduite
 
-Le détenteur d'un véhicule à moteur ou d'un cycle a l'obligation de fournir à
-l'autorité les informations nécessaires afin d'identifier l'auteur d'une infraction
-à la LCR commise avec son véhicule.
-1
+<sup>1</sup> Toute personne désirant exercer, à titre principal ou accessoire la profession de moniteur de conduite est tenue d’être titulaire d’une autorisation d’enseigner la conduite délivrée par le SCN.
 
-Demeurent réservées les dispenses de témoigner prévues par le code de
-procédure pénale. On attirera expressément l'attention de la personne interpellée sur ces dispositions.
-2
+<sup>2</sup> Les demandes d’autorisations d’enseigner la conduite sont à adresser au SCN, lequel examinera si le candidat remplit les exigences posées par les bases légales (ordonnance sur les moniteurs de conduite, OMCo).
 
-3 Dispositions complémentaires
-Art. 19
+<sup>3</sup> L’activité des moniteurs de conduite est placée sous la surveillance du SCN qui tiendra un répertoire des écoles de conduite et procédera à des contrôles.
 
-Véhicules sans moteur
+# 9 Disposition finale
 
-Les dispositions de la loi fédérale et de ses ordonnances d'exécution, particulièrement les règles de la circulation routière et les pénalités, s'appliquent
-par analogie aux véhicules sans moteur circulant sur les routes publiques
-qui sont fermées aux véhicules automobiles et aux cycles.
-1
+###### Art. 25 Disposition d'exécution
 
-Art. 20
+<sup>1</sup> Le Conseil d'Etat édicte les dispositions d'application de la présente loi.
 
-Interdiction de circuler le dimanche et de nuit
+# T1 Disposition transitoire
 
-L'interdiction de circuler prévue à l'article 91 de l'ordonnance sur les règles
-de la circulation routière du 13 novembre 1962 s'applique, sur le territoire du
-canton du Valais, à tous les jours fériés cantonaux.
-1
+###### Art. T1-1
 
-A l'intention des conducteurs de véhicules stationnés hors du canton, l'interdiction de circuler les jours fériés cantonaux sera signalée sur les routes
-principales et ne s'appliquera pas au trafic de transit.
-2
+<sup>1</sup> Les procédures déjà introduites lors de l'entrée en vigueur de la présente loi sont poursuivies selon l'ancien droit.
 
-Est assimilé au trafic de transit le passage aller et retour des véhicules immatriculés en Valais qui se rendent hors du canton pour des motifs professionnels.
-3
+RCV RO/AGS 2025-102
 
-Art. 21
+# Tableau des modifications par date de décision
 
-Manifestations sportives
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 12.06.2025 | 01.11.2025 | Acte législatif | première version | RO/AGS 2025-102 |
 
-L'organisation de courses automobiles, motocyclistes, cyclistes, rallyes et
-autres manifestations sportives automobiles, de motocycles et de cycles sur
-la voie publique est subordonnée à une autorisation délivrée par le Département d'entente avec celui des travaux publics, la commune intéressée entendue.
-1
+# Tableau des modifications par disposition
 
-8
-
-741.1
-Art. 22
-
-Séquestre de véhicules
-
-Indépendamment des cas prévus à l'article 54 alinéa 1 LCR le Département est autorisé à placer sous séquestre des véhicules impliqués dans un
-accident et qui doivent être soumis à une expertise technique.
-1
-
-Le maintien du séquestre devra faire l'objet dans les cinq jours d'une décision.
-2
-
-Art. 23
-
-Mise en fourrière des véhicules
-
-Les organes de polices cantonale et municipale peuvent ordonner la mise
-en fourrière des véhicules dont le stationnement illicite crée un danger pour
-les autres usagers de la route ou constitue une gêne importante pour la circulation lorsque leur détenteur ou leur conducteur ne peuvent être atteints à
-bref délai ou s'ils refusent d'obtempérer aux ordres qui leur sont donnés.
-Dans toute la mesure du possible, la mise en fourrière doit être précédée de
-la menace de recourir à une telle mesure. Enfin, demeurent dans tous les
-cas réservés les principes de proportionnalité et d'intérêt public.
-1
-
-Les frais inhérents à cette procédure sont supportés par le conducteur ou
-le détenteur fautif.
-2
-
-Art. 24
-
-Circulation sur terrain privé
-
-Sauf accord du propriétaire, l'utilisation de véhicules à moteur et de cycles
-sur terrain privé est interdite.
-1
-
-Art. 25
-
-Parcage des caravanes et des remorques de camping
-
-Le parcage des caravanes et des remorques de camping sur les places de
-parc et les voies publiques n'est possible, sauf autorisation de l'autorité compétente, que pour une durée ne dépassant pas douze heures, jours fériés
-compris, partout où une autre durée n'est pas prescrite pour l'ensemble des
-véhicules.
-1
-
-Art. 26
-
-Moniteurs et écoles de conduite
-
-Toute personne désirant exercer, à titre principal ou accessoire, la profession de moniteur de conduite est tenue de posséder un permis délivré par le
-Département.
-1
-
-Les demandes de permis de moniteur de conduite sont à adresser au service cantonal des automobiles, lequel examinera si le candidat remplit les
-exigences posées par la loi et lui fera subir un examen préliminaire.
-2
-
-9
-
-741.1
-L'activité des moniteurs est placée sous la surveillance du service cantonal
-des automobiles qui tiendra un répertoire des écoles de conduite et procédera à des contrôles.
-3
-
-L'enseignement obligatoire des règles de la circulation peut être confié par
-convention aux moniteurs établis dans le canton (art. 40 OAC).
-4
-
-4 Dispositions pénales, finales et transitoires
-Art. 27
-
-Pénalités
-
-Celui qui aura contrevenu aux dispositions de la présente loi sera, à défaut
-d'une autre disposition pénale applicable, puni des arrêts ou de l'amende.
-1
-
-2
-
-La loi sur les contraventions de police est applicable.
-
-Art. 28
-
-Abrogation
-
-Sous réserve de la loi cantonale sur les routes, sont abrogées toutes les
-dispositions contraires à la présente loi notamment:
-1
-
-a)
-b)
-
-le décret du 1er février 1963 concernant l'application de la loi fédérale
-sur la circulation routière du 19 décembre 1958;
-le décret du 17 mai 1968 modifiant l'article 13 du décret précité.
-
-Art. 29
-
-Dispositions transitoires
-
-Les procédures déjà introduites lors de l'entrée en vigueur de la présente
-loi sont poursuivies selon l'ancien droit.
-1
-
-Art. 30
-
-Tarif des frais et dépens
-
-Le tarif des frais et dépens établi en application des articles 1 lettre g et 8
-lettre d de la présente loi sera calculé en fonction:
-1
-
-a)
-b)
-c)
-
-10
-
-des principes de la couverture des frais et de l'équivalence de la prestation;
-du décret fixant le tarif des frais et dépens en matière administrative;
-des catégories de permis et de véhicules;
-
-741.1
-d)
-
-e)
-
-d'un tarif horaire de 80 francs par heure au plus pour les prestations
-spéciales de l'administration, limite qui peut être adaptée une fois par
-an, le 1er janvier, sur la base de l'indice suisse des prix à la consommation du mois de décembre précédent;
-d'une prise en charge intégrale de la part de l'intéressé des frais découlant des examens médicaux, psychologiques ou psychotechniques
-ordonnés par l'autorité.
-
-Art. 31
-
-Dispositions d'exécution et entrée en vigueur
-
-1
-
-Le Conseil d'Etat édicte les dispositions d'application de la présente loi.
-
-2
-
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
-
-3
-
-La présente loi est soumise à la votation populaire.
-
-11
-
-741.1
-
-Tableau des modifications par date de décision
-Adoption
-Entrée en vigueur Elément
-Modification
-30.09.1987 01.01.1990
-Acte législatif première version
-23.11.1995
-14.09.2006
-13.09.2012
-06.11.2020
-
-12
-
-01.05.1996
-01.01.2007
-01.01.2013
-06.11.2020
-
-Art. 10 al. 3
-Art. 7 al. 2
-Art. 15
-Art. 10 al. 2bis
-
-Source publication
-RO/AGS 1989 f 1, 175 | d
-1, 178
-modifié
-RO/AGS 1996 f 77 | d 76
-modifié
-BO/Abl. 38/2006
-révisé totalement BO/Abl. 39/2012
-introduit
-RO/AGS 2021-011
-
-741.1
-
-Tableau des modifications par disposition
-Elément
-Adoption
-Entrée en vigueur Modification
-Acte législatif 30.09.1987 01.01.1990
-première version
-Art. 7 al. 2
-Art. 10 al. 2bis
-Art. 10 al. 3
-Art. 15
-
-14.09.2006
-06.11.2020
-23.11.1995
-13.09.2012
-
-01.01.2007
-06.11.2020
-01.05.1996
-01.01.2013
-
-Source publication
-RO/AGS 1989 f 1, 175 | d
-1, 178
-modifié
-BO/Abl. 38/2006
-introduit
-RO/AGS 2021-011
-modifié
-RO/AGS 1996 f 77 | d 76
-révisé totalement BO/Abl. 39/2012
-
-13
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 12.06.2025 | 01.11.2025 | première version | RO/AGS 2025-102 |
