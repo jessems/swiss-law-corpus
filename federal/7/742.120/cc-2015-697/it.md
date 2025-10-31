@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/697"
 title: "Ordinanza del 14 ottobre 2015 sulle concessioni, sulla pianificazione e sul finanziamento dell'infrastruttura ferroviaria (OCPF)"
 short: "OCPF"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2015-697-20250101-it-xml-1.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2015-697-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle concessioni, sulla pianificazione e sul finanziamento <br>del
 
 (OCPF)
 
-del 14 ottobre 2015 (Stato 1° gennaio 2025)
+del 14 ottobre 2015 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -353,13 +353,13 @@ Sono considerate tratte per il collegamento capillare, e come tali escluse dalle
 
 <sup>2</sup> Nei casi previsti dall’articolo 51*b* capoverso 2 Lferr e dall’articolo 29 della legge del 5 ottobre 1990[^35] sui sussidi, l’UFT esige il rimborso dei mutui.
 
-<sup>3</sup> L’UFT decide sulla rinuncia al rimborso dei mutui o alla loro conversione in capitale proprio di cui all’articolo 51*b* capoverso 3 Lferr. In caso di importi superiori a dieci milioni di franchi l’UFT agisce d’intesa con l’Amministrazione federale delle finanze (AFF).
+<sup>3</sup> L’UFT decide sulla rinuncia al rimborso dei mutui o alla loro conversione in capitale proprio di cui all’articolo 51*b* capoverso 3 Lferr.[^36]
 
 ###### Art. 26 Convenzioni sulla collaborazione tra imprese di trasporto
 
-<sup>1</sup> Nelle convenzioni sulla rimunerazione per l’utilizzazione di costruzioni, impianti e installazioni (art. 34 cpv. 2 e 35 Lferr), in particolare terreni e punti di vendita, le imprese di trasporto prendono in considerazione gli interessi dei committenti delle offerte di trasporto secondo l’articolo 28 LTV[^36].
+<sup>1</sup> Nelle convenzioni sulla rimunerazione per l’utilizzazione di costruzioni, impianti e installazioni (art. 34 cpv. 2 e 35 Lferr), in particolare terreni e punti di vendita, le imprese di trasporto prendono in considerazione gli interessi dei committenti delle offerte di trasporto secondo l’articolo 28 LTV[^37].
 
-<sup>2</sup> Convengono rimunerazioni che coprono i costi integrali secondo l’articolo 64 Lferr. Le rimunerazioni non devono comprendere un interesse calcolato.[^37]
+<sup>2</sup> Convengono rimunerazioni che coprono i costi integrali secondo l’articolo 64 Lferr. Le rimunerazioni non devono comprendere un interesse calcolato.[^38]
 
 # Sezione 6: Finanziamento dell’esercizio e del mantenimento della qualità
 
@@ -375,13 +375,13 @@ All’offerta vanno allegati in particolare i seguenti documenti:
 - b. la pianificazione a medio termine e il piano di investimento;
 - c. i valori di riferimento proposti per gli indicatori ai fini della misurazione delle prestazioni;
 - d. se del caso, le motivazioni delle differenze rispetto alle pianificazioni precedenti e all’ultimo conto annuale;
-- e.[^38] ...
-- f.[^39] il riepilogo dei ricavi e dei costi pianificati;
+- e.[^39] ...
+- f.[^40] il riepilogo dei ricavi e dei costi pianificati;
 - g. una dichiarazione che confermi il rispetto delle direttive finanziarie e funzionali.
 
 <sup>3</sup> I documenti vanno inoltrati in formato elettronico.
 
-<sup>4</sup> L’UFT disciplina il grado di dettaglio dei documenti. Nel singolo caso può esigere una strutturazione più dettagliata o concedere agevolazioni.[^40]
+<sup>4</sup> L’UFT disciplina il grado di dettaglio dei documenti. Nel singolo caso può esigere una strutturazione più dettagliata o concedere agevolazioni.[^41]
 
 ###### Art. 28 Contenuto della convenzione sulle prestazioni
 
@@ -410,7 +410,7 @@ I Cantoni o terzi possono convenire con un’impresa ferroviaria di anticipare u
 
 <sup>1</sup> L’UFT ha il diritto di consultare i documenti e i dati dei gestori dell’infrastruttura concernenti il settore infrastruttura.
 
-<sup>2</sup> I gestori dell’infrastruttura presentano periodicamente all’UFT un rapporto riguardante il raggiungimento degli obiettivi, lo stato della rete, il volume di traffico e il grado di sfruttamento dell’infrastruttura nonché lo stato degli investimenti e il coinvolgimento delle imprese di trasporto ferroviario. L’UFT disciplina i dettagli del rendiconto. Nel singolo caso può esigere una strutturazione più dettagliata o concedere agevolazioni.[^41]
+<sup>2</sup> I gestori dell’infrastruttura presentano periodicamente all’UFT un rapporto riguardante il raggiungimento degli obiettivi, lo stato della rete, il volume di traffico e il grado di sfruttamento dell’infrastruttura nonché lo stato degli investimenti e il coinvolgimento delle imprese di trasporto ferroviario. L’UFT disciplina i dettagli del rendiconto. Nel singolo caso può esigere una strutturazione più dettagliata o concedere agevolazioni.[^42]
 
 <sup>3</sup> L’UFT può pubblicare i rapporti.
 
@@ -430,7 +430,7 @@ I Cantoni o terzi possono convenire con un’impresa ferroviaria di anticipare u
 
 ###### Art. 33 Convenzioni di attuazione
 
-<sup>1</sup> Dopo aver consultato il Dipartimento federale delle finanze (DFF), il DATEC conclude convenzioni di attuazione sull’ampliamento dell’infrastruttura ferroviaria di cui all’articolo 48*f* Lferr con i gestori dell’infrastruttura o le società costruttrici. Le fasi di progettazione e realizzazione sono di regola disciplinate in convenzioni di attuazione separate.
+<sup>1</sup> Il DATEC conclude convenzioni di attuazione sull’ampliamento dell’infrastruttura ferroviaria di cui all’articolo 48*f*Lferr con i gestori dell’infrastruttura o le società costruttrici. Le fasi di progettazione e realizzazione sono di regola disciplinate in convenzioni di attuazione separate.[^43]
 
 <sup>2</sup>
 
@@ -494,13 +494,13 @@ Le convenzioni per il prefinanziamento di misure già decise devono rispettare i
 
 <sup>3</sup> Redige annualmente un rapporto sullo stato dei lavori di ampliamento.
 
-# Sezione 7a:[^42] Convenzione su compiti sistemici
+# Sezione 7a:[^44] Convenzione su compiti sistemici
 
 ###### Art. 37a
 
 La convenzione su compiti sistemici di cui all’articolo 37 Lferr ha durata illimitata. Può essere denunciata con un preavviso di 12 mesi per la fine di un anno civile.
 
-# Sezione 7b:[^43] Presentazione dei conti
+# Sezione 7b:[^45] Presentazione dei conti
 
 ###### Art. 37b Modifica della durata di utilizzazione
 
@@ -525,15 +525,15 @@ Nel settore dell’infrastruttura le indennità e gli eventuali utili da attivit
 
 ###### Art. 37d Gestori dell’infrastruttura in senso stretto
 
-Per i gestori dell’infrastruttura in senso stretto si applicano le disposizioni sulla presentazione dei conti di cui agli articoli 2, 32 capoversi 1 e 5, 35, 59, 60 capoversi 3, 5 e 6, 61–63, 64 capoversi 2–3 e 66 OITRV[^44].
+Per i gestori dell’infrastruttura in senso stretto si applicano le disposizioni sulla presentazione dei conti di cui agli articoli 2, 32 capoversi 1 e 5, 35, 59, 60 capoversi 3, 5 e 6, 61–63, 64 capoversi 2–3 e 66 OITRV[^46].
 
 # Sezione 8: Investimenti in impianti a fune
 
 ###### Art. 38
 
-<sup>1</sup> In caso di investimenti in impianti a fune beneficiari di indennità della Confederazione e dei Cantoni secondo gli articoli 28–31*c* LTV[^45], si possono concludere convenzioni di finanziamento. Esse sono valide fino alla conclusione del progetto.
+<sup>1</sup> In caso di investimenti in impianti a fune beneficiari di indennità della Confederazione e dei Cantoni secondo gli articoli 28–31*c* LTV[^47], si possono concludere convenzioni di finanziamento. Esse sono valide fino alla conclusione del progetto.
 
-<sup>2</sup> Sono considerati investimenti nell’infrastruttura di imprese di trasporto a fune ai sensi dell’articolo 16 capoverso 3 della legge del 23 giugno 2006[^46] sugli impianti a fune il 50 per cento degli investimenti complessivi. I contributi agli investimenti sono concessi a fondo perso.[^47]
+<sup>2</sup> Sono considerati investimenti nell’infrastruttura di imprese di trasporto a fune ai sensi dell’articolo 16 capoverso 3 della legge del 23 giugno 2006[^48] sugli impianti a fune il 50 per cento degli investimenti complessivi. I contributi agli investimenti sono concessi a fondo perso.[^49]
 
 # Sezione 9: Danni causati dalle forze della natura
 
@@ -553,21 +553,21 @@ Nel determinare l’importo dell’aiuto finanziario si tiene conto dei contribu
 
 <sup>3</sup> Vigila affinché i contributi federali siano impiegati secondo le disposizioni ed esamina e approva i conteggi. Può concedere anticipi in caso d’urgenza.
 
-# Sezione 10: Ricerca[^48]
+# Sezione 10: Ricerca[^50]
 
 ###### Art. 42
 
-<sup>1</sup> L’UFT decide in merito a domande di finanziamento di ricerche. A tal fine tiene conto dei benefici per il mantenimento del valore e per l’efficienza e la sicurezza dell’esercizio dell’infrastruttura ferroviaria, nonché della delimitazione rispetto ad altri strumenti di promozione.[^49]
+<sup>1</sup> L’UFT decide in merito a domande di finanziamento di ricerche. A tal fine tiene conto dei benefici per il mantenimento del valore e per l’efficienza e la sicurezza dell’esercizio dell’infrastruttura ferroviaria, nonché della delimitazione rispetto ad altri strumenti di promozione.[^51]
 
 <sup>2</sup> I lavori di pianificazione e progettazione di cui agli articoli 48*a*–48*e* Lferr non sono considerati lavori di ricerca.
 
-<sup>3</sup> Sono applicabili i principi generali di promozione di cui all’articolo 9 della legge federale del 14 dicembre 2012[^50] sulla promozione della ricerca e dell’innovazione.
+<sup>3</sup> Sono applicabili i principi generali di promozione di cui all’articolo 9 della legge federale del 14 dicembre 2012[^52] sulla promozione della ricerca e dell’innovazione.
 
 # Sezione 11: Disposizioni finali
 
 ###### Art. 43 Abrogazione di un altro atto normativo
 
-L’ordinanza del 4 novembre 2009[^51] sulle concessioni e sul finanziamento dell’infrastruttura ferroviaria è abrogata.
+L’ordinanza del 4 novembre 2009[^53] sulle concessioni e sul finanziamento dell’infrastruttura ferroviaria è abrogata.
 
 ###### Art. 44 Disposizioni transitorie
 
@@ -659,52 +659,54 @@ Stettbach
 
 [^1]: RS 742.101
 [^2]: RS 745.1
-[^3]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^4]: Introdotta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^5]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^6]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^7]: Introdotto dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^8]: Introdotto dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^9]: Introdotto dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^10]: Introdotto dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^11]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^12]: Introdotto dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^13]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^14]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^15]: Per. introdotto dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^3]: Nuovo testo giusta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^4]: Introdotta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^5]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^6]: Nuovo testo giusta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^7]: Introdotto dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^8]: Introdotto dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^9]: Introdotto dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^10]: Introdotto dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^11]: Nuovo testo giusta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^12]: Introdotto dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^13]: Nuovo testo giusta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^14]: Nuovo testo giusta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^15]: Per. introdotto dalla cifra I n. 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
 [^16]: RS 814.011
 [^17]: RS 745.1
-[^18]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^19]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^20]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^21]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^22]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^23]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^24]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^25]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^18]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^19]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^20]: Introdotto dalla cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^21]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^22]: Introdotto dalla cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^23]: Introdotto dalla cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^24]: Introdotto dalla cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^25]: Introdotto dalla cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
 [^26]: RS 742.140
 [^27]: RS 745.11
 [^28]: RS 745.16
-[^29]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^29]: Nuovo testo giusta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
 [^30]: RS 745.1
-[^31]: Nuovo testo giusta il n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^32]: Introdotto dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria (RU 2020 1915). Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^33]: Introdotto dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^34]: Introdotto dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^31]: Nuovo testo giusta la cifra I n. 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^32]: Introdotto dalla cifra I n. 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria (RU 2020 1915). Nuovo testo giusta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^33]: Introdotto dalla cifra I n. 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^34]: Introdotto dalla cifra I n. 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
 [^35]: RS 616.1
-[^36]: RS 745.1
-[^37]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^38]: Abrogata l’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, con effetto dal 1° gen. 2025 (RU 2024 609).
-[^39]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^40]: Introdotto dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^41]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^42]: Introdotta dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^43]: Introdotta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^44]: RS 745.16
-[^45]: RS 745.1
-[^46]: RS 743.01
-[^47]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
-[^48]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^49]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^50]: RS 420.1
-[^51]: [RU 2009 5981, 2013 1649]
+[^36]: Nuovo testo giusta la cifra I n. 6 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, in vigore dal 1° nov. 2025 (RU 2025 550).
+[^37]: RS 745.1
+[^38]: Nuovo testo giusta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^39]: Abrogata l’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, con effetto dal 1° gen. 2025 (RU 2024 609).
+[^40]: Nuovo testo giusta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^41]: Introdotto dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^42]: Nuovo testo giusta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^43]: Nuovo testo giusta la cifra I n. 6 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, in vigore dal 1° nov. 2025 (RU 2025 550).
+[^44]: Introdotta dalla cifra I n. 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^45]: Introdotta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^46]: RS 745.16
+[^47]: RS 745.1
+[^48]: RS 743.01
+[^49]: Nuovo testo giusta dall’all. 4 cifra II n. 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^50]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^51]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^52]: RS 420.1
+[^53]: [RU 2009 5981, 2013 1649]
