@@ -1,365 +1,168 @@
 ---
 jurisdiction: "NW"
 number: "314.111"
-title: "Reglement über die Maturaarbeit an der kantonalen Mittelschule"
+title: "Reglement über die Maturitätsarbeit an der kantonalen Mittelschule"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/229332/de"
+version: "2025-11-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/314.111/versions/1411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12835"
-format: "pdf"
+format: "lexwork"
 ---
 
 314.111
-Reglement
-über die Maturaarbeit an der kantonalen Mittelschule
-(Maturaarbeitsreglement, MR)
-vom 4. November 2013 (Stand 1. August 2014)
 
-Der Mittelschulrat,
-gestützt auf § 48 der Vollzugsverordnung vom 12. Juni 2007 zum Gesetz über die kantonale Mittelschule (Mittelschulverordnung) 1) sowie
-Art. 10 und 15 Abs. 2 des Reglements der Schweizerischen Konferenz
-der kantonalen Erziehungsdirektoren vom 16. Januar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsreglement, MAR)2)
+Reglement<br>über die Maturitätsarbeit an der kantonalen Mittelschule
+
+(Maturitätsarbeitsreglement, MR)
+
+vom 17.10.2025 (Stand 01.11.2025)
+
+Der Mittelschulrat von Nidwalden,
+
+gestützt auf § 48 der Vollzugsverordnung vom 12. Juni 2007 zum Gesetz über die kantonale Mittelschule (Mittelschulverordnung, MSV)[^1] sowie Art. 17 und 25 Abs. 2 des Reglements der EDK vom 22. Juni 2023 über die Anerkennung von gymnasialen Maturitätszeugnissen (Maturitätsanerkennungsreglement, MAR)[^2],
+
 beschliesst:
-§ 1
 
-Erstellungspflicht und Ziel
+###### § 1 Lernziel
 
-Die Schülerinnen und Schüler verfassen eine Maturaarbeit und lernen
-damit:
-1.
-ein selbst gewähltes Thema aufzuarbeiten;
-2.
-innerhalb eines Themas relevante Fragestellungen beziehungsweise Gestaltungsideen zu formulieren;
-3.
-den ausgewählten Stoff gedanklich zu durchdringen und zu strukturieren;
-4.
-sich Informationen selbständig zu beschaffen, sich mit diesen
-auseinander zu setzen und differenzierte, eigenständige Aussagen zu machen, die belegt und nachvollziehbar sind;
-5.
-die Aussagen sprachlich und formal korrekt zu präsentieren.
-1
-
-§ 2
+<sup>1</sup> Die Schülerinnen und Schüler verfassen eine Maturitätsarbeit und lernen damit:
 
-Wahl des Themas, Einzelarbeit, Teamarbeit
-
-Die Schülerinnen und Schüler bestimmen das Thema ihrer Maturaarbeit grundsätzlich selbst. Bedingung für die Durchführung der Arbeit ist,
-dass eine Lehrperson bereit ist, sie zu betreuen.
-1
-
-1)
-2)
-
-NG 314.11
-https://edudoc.ch/record/38066/files/Verw_Vereinbar_d.pdf
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-314.111
-Die Maturaarbeit kann als Einzel- oder Teamarbeit durchgeführt werden. Teamarbeiten können von höchstens drei Schülerinnen und Schülern erstellt werden und müssen entsprechend umfangreicher sein.
-2
-
-§ 3
-
-Form, Umfang und Präsentation
-
-Die Maturaarbeit besteht aus:
-1.
-der Dokumentation (Behandlung des Themas) im Umfange von
-15 bis 40 Seiten A4 (Richtwert bei Arial 11);
-2.
-dem Produkt (Mittel für die Bekanntgabe der Arbeit an weiteren
-Personenkreis wie z.B. Zeitungsartikel, Kunstwerk, Film, Unterrichtseinheit, Wegleitung, Gerät usw.).
-1
-
-Die Arbeit kann zusätzlich einen umfangreicheren praktischen Teil aufweisen. Dieser soll von einem Text begleitet sein, der das Konzept, die
-Entstehung und den Prozess dokumentiert und Inhalt und Ergebnis des
-praktischen Teils in einen grösseren Zusammenhang stellt.
-2
-
-Alle Arbeiten werden im Rahmen eines öffentlichen Präsentationstages mündlich vorgestellt.
-3
-
-§ 4
-1
-
-Selbständigkeitserklärung
-
-Die Arbeit muss im Anhang eine Selbständigkeitserklärung enthalten.
-
-§ 5
-
-Vereinbarung über die Benotung
-
-Die Schülerin oder der Schüler bzw. das Team schliesst mit der
-Betreuungsperson bis Mitte Juni des zweiten Semesters der 5. Klasse
-eine schriftliche Vereinbarung ab über:
-1.
-die Beurteilungskriterien für Prozess, Dokumentation und Produkt;
-2.
-die allfällige Benotung des Produktes;
-3.
-die Gewichtungen der Noten für die Dokumentation und das Produkt im Rahmen von § 10 Abs. 2 Ziff. 3 und Abs. 3.
-1
-
-Der genaue Zeitpunkt wird spätestens zu Beginn des zweiten Semesters durch die Maturaarbeitskommission festgelegt.
-2
-
-§ 6
-
-Maturaarbeitskommission
-
-Ein Mitglied der Schulleitung ist von Amtes wegen Vorsitzender oder
-Vorsitzende der Maturaarbeitskommission. Die Lehrerkonferenz wählt
-aus ihrem Kreis drei weitere Mitglieder in die Maturaarbeitskommission.
-1
-
-Die Maturaarbeitskommission hat folgende Aufgaben:
-1.
-Festsetzung des zeitlichen Ablaufes;
-2
-
-2
-
-314.111
-2.
-3.
-4.
-5.
-6.
-§ 7
-
-Festlegung der Daten der unterrichtsfreien Tage gemäss § 9
-Abs. 2 in Zusammenarbeit mit der Schulleitung;
-Organisation der Wahl des Themas und der Betreuungsperson
-durch die Schülerinnen und Schüler;
-Beratung der Betreuungspersonen;
-Organisation des öffentlichen Präsentationstages;
-Herausgabe eines Leitfadens.
-Betreuung
-
-Jede Maturaarbeit muss von einer Lehrperson (Betreuungsperson)
-fachlich und arbeitstechnisch betreut werden. Zur Betreuung stehen alle
-Lehrpersonen der Mittelschule zur Verfügung.
-1
-
-Jede Lehrperson mit Vollpensum kann zur Betreuung von höchstens
-drei Einzelarbeiten oder zwei Teamarbeiten, jede Lehrperson mit Teilpensum zur Betreuung von höchstens zwei Einzelarbeiten oder einer
-Teamarbeit verpflichtet werden. Eine Lehrperson darf nicht mehr als
-fünf Arbeiten betreuen.
-2
-
-Die Betreuung umfasst:
-1.
-Erstellen eines Zeitplanes;
-2.
-Hilfestellung bei der Ideen-, Material- und Literatursuche;
-3.
-Besprechen der Zwischenergebnisse;
-4.
-Begutachtung der Schlussfassung;
-5.
-Abgabe und Präsentation der Arbeit.
-3
-
-§ 8
-
-Zeitlicher Rahmen, unterrichtsfreie Tage
-
-Die Maturaarbeit wird während des 2. Semesters der 5. Klasse und
-des 1. Semesters der 6. Klasse erstellt.
-1
-
-Zur Erstellung der Maturaarbeit erhalten die Schülerinnen und Schüler
-acht freie Unterrichtstage. Diese decken nicht den ganzen Arbeitsaufwand.
-2
-
-Im ersten Semester der 5. Klasse werden die Schülerinnen und Schüler über den zeitlichen Rahmen, die einzelnen Arbeitsschritte und die
-Daten der unterrichtsfreien Tage informiert.
-3
-
-3
-
-314.111
-§ 9
-
-Beurteilung und Bewertung
-
-Die Maturaarbeit wird von der Betreuungsperson bezüglich Inhalt und
-Form beurteilt. Die Dokumentation und die mündliche Präsentation zur
-Maturaarbeit werden von einer zweiten Lehrperson begutachtet. Die
-Note für die Dokumentation, die Präsentation und das Produkt, sofern
-dieses mitgezählt wird, setzt die Betreuungsperson nach Absprache mit
-der zweitbeurteilenden Lehrperson fest. Die Bewertung der Dokumentation durch die Betreuungsperson erfolgt schriftlich.
-1
-
-Zur Berechnung der Gesamtnote werden gewichtet:
-1.
-10% der Arbeitsprozess;
-2.
-25% die mündliche Präsentation;
-3.
-65% die Dokumentation und das Produkt, wobei die Dokumentation mit mindestens 40% gewichtet sein muss, sofern es sich nicht
-um eine Arbeit im gestalterisch-musischen Bereich handelt.
-2
-
-Die Benotung des Produktes ist freiwillig, ausser es handelt sich um
-eine gestalterisch-musische Arbeit. In diesem Fall muss das Produkt mit
-20–40% gewichtet werden. Der Entscheid über die Benotung und die
-Gewichtung dieser Note und derjenigen für die Dokumentation sind im
-Rahmen der Vereinbarung gemäss § 5 festzulegen.
-3
-
-Die Bewertung der Maturaarbeit erscheint im Zeugnis des ersten Semesters der 6. Klasse als eigenständige Note und ist promotionsrelevant.
-4
-
-§ 10
+- 1. ein selbst gewähltes Thema wissenschaftspropädeutisch zu bearbeiten;
+- 2. innerhalb eines Themas relevante Fragestellungen zu formulieren;
+- 3. den ausgewählten Stoff gedanklich zu durchdringen und zu strukturieren;
+- 4. Informationen selbständig zu beschaffen, sich mit diesen auseinanderzusetzen und differenzierte, eigenständige Aussagen zu machen, die mit Quellenangaben belegt und nachvollziehbar sind;
+- 5. die Aussagen sprachlich und formal korrekt zu präsentieren.
 
-Gesichtspunkte für die Beurteilung
-
-Grundsätzlich kommt es darauf an, dass die dargestellten Gedanken
-auch von Drittpersonen nachvollzogen werden können und einen persönlichen Beitrag zu einer Frage oder Problemstellung bilden.
-1
+###### § 2 Maturitätsarbeitskommission
 
-Im Einzelnen wird bei der Beurteilung auf die im Leitfaden aufgeführten Gesichtspunkte und auf die gemäss § 5 festgelegten besonderen
-Beurteilungskriterien Bezug genommen. Je nach Thema kommt nur ein
-Teil der im Leitfaden angeführten Beurteilungskriterien zur Anwendung.
-2
+<sup>1</sup> Die Maturitätsarbeitskommission besteht aus vier Mitgliedern. Ein Mitglied der Schulleitung gehört ihr von Amtes wegen als Vorsitzende oder Vorsitzender an; die Rektorin beziehungsweise der Rektor bestimmt dieses Mitglied. Drei Mitglieder werden von der Lehrerkonferenz aus ihrem Kreis gewählt.
 
-§ 11
+<sup>2</sup> Die Maturitätsarbeitskommission ist zuständig für:
 
-Unregelmässigkeiten
+- 1. die Herausgabe eines Leitfadens, der insbesondere die Anforderungen an die einzelnen Bestandteile der Maturitätsarbeit festlegt;
+- 2. die Festsetzung des zeitlichen Ablaufs der Maturitätsarbeit;
+- 3. die Festlegung der unterrichtsfreien Tage gemäss § 8 Abs. 2 in Absprache mit der Schulleitung;
+- 4. die Organisation der Themenwahl und der Zuteilung der Betreuungspersonen;
+- 5. die Bestimmung der jeweils zweitbeurteilenden Lehrperson;
+- 6. die Beratung der Betreuungspersonen;
+- 7. die Organisation der mündlichen Präsentationen;
+- 8. die Organisation der Fachgespräche.
 
-Das nicht selbstständige Verfassen oder systematische Unterschlagen
-von Quellenangaben hat die Ablehnung der Maturaarbeit zur Folge. Die
-Schülerin oder der Schüler muss die Maturaarbeit und die zwei letzten
-Semester wiederholen.
-1
+###### § 3 Wahl des Themas, Arbeitsweise
 
-4
+<sup>1</sup> Die Schülerinnen und Schüler bestimmen das Thema ihrer Maturitätsarbeit grundsätzlich selbst, sofern eine Lehrperson bereit ist, dieses Thema zu betreuen.
 
-314.111
-Bei Unregelmässigkeiten von geringerem Umfang befindet die Schulleitung über Sanktionen wie Notenabzug oder Nichteinbezug von einzelnen Passagen oder Kapiteln in die Bewertung.
-2
+<sup>2</sup> Die Maturitätsarbeit kann als Einzel- oder Teamarbeit durchgeführt werden. Teamarbeiten können von höchstens zwei Schülerinnen und Schülern erstellt werden.
 
-§ 12
+###### § 4 Form und Umfang
 
-Verspätete Abgabe der Maturaarbeit
+<sup>1</sup> Die Maturitätsarbeit umfasst:
 
-Eine verspätete Abgabe der Maturaarbeit hat grundsätzlich die Ablehnung der Maturaarbeit zur Folge. Die Schülerin oder der Schüler muss
-die Maturaarbeit und die zwei letzten Semester wiederholen.
-1
+- 1. eine schriftliche Dokumentation;
+- 2. ein Arbeitsjournal, das den Prozess der Erarbeitung der Dokumentation nachvollziehbar beschreibt;
+- 3. eine mündliche Präsentation;
+- 4. ein Fachgespräch (Verteidigung).
 
-In begründeten Fällen kann die Schulleitung eine Fristerstreckung
-gewähren.
-2
+<sup>2</sup> Bei gestalterisch-musischen oder technischen Maturitätsarbeiten muss zusätzlich ein Produkt erstellt werden. Bei sozial- und geisteswissenschaftlichen sowie naturwissenschaftlichen Maturitätsarbeiten kann zusätzlich ein Produkt erstellt werden. Wird ein Produkt erstellt, muss es benotet werden.
 
-§ 13
+<sup>3</sup> Die Anforderungen an die einzelnen Bestandteile der Maturitätsarbeit werden im Leitfaden der Maturitätsarbeitskommission festgelegt.
 
-Repetition während der Durchführung der Maturaarbeit
+###### § 5 Selbständigkeitserklärung
 
-Repetition nach dem 1. Semester der 5. Klasse: Wenn ein Projektvorschlag eingereicht und begonnen wurde, das Vorprojekt zu entwickeln,
-hat der Schüler oder die Schülerin in der neuen Klassestufe neu zu beginnen. Die bereits entwickelten Ideen können wieder aufgegriffen bzw.
-die bereits erarbeiteten Unterlagen weiterverwendet werden. Bei einer
-Gruppenarbeit müssen die verbleibenden Gruppenmitglieder ihr Projekt
-anpassen oder ein neues Thema wählen.
-1
+<sup>1</sup> Die Schülerinnen und Schüler verfassen eine Selbständigkeitserklärung.
 
-Repetition nach dem 2. Semester der 5. Klasse: Wenn bis zum Zeitpunkt des Repetitionsentscheids ein Projektvorschlag für eine Maturaarbeit eingereicht, das Vorprojekt und das Konzept entwickelt und an dessen Umsetzung gearbeitet wurde, hat der repetierende Schüler oder die
-repetierende Schülerin drei Möglichkeiten:
-1.
-Er oder sie führt die Maturaarbeit weiter und beendet sie im Rahmen des Zeitplans der 6. Klasse;
-2.
-Er oder sie bleibt beim bereits gewählten Thema und startet mit
-der Maturaarbeit in der 5. Klasse nochmals neu;
-3.
-Er oder sie wählt ein neues Thema und startet mit der Maturaarbeit in der 5. Klasse neu.
-2
+<sup>2</sup> Sie deklarieren die Verwendung von Künstlicher Intelligenz gemäss Vorgabe im Leitfaden.
 
-Repetition nach dem 1. Semester der 6. Klasse: Wenn der Schüler
-oder die Schülerin die Maturaarbeit abgeschlossen hat und diese mit einer Note bewertet wurde, kann der repetierende Schüler oder die repetierende Schülerin entscheiden, ob er oder sie die Maturaarbeit wiederholen will oder nicht. Führt er oder sie eine neue Arbeit durch, so zählt
-im Zeugnis des 1. Semesters der 6. Klasse die Bewertung der neuen
-Arbeit; verfasst er oder sie keine neue Arbeit, so erhält er oder sie im
-Repetitionsjahr im Zeugnis des 1. Semesters der 6. Klasse nochmals
-die gleiche Note für die Maturaarbeit wie ein Jahr zuvor.
-3
+###### § 6 Vereinbarung über die Benotung
 
-5
+<sup>1</sup> Die Schülerin oder der Schüler beziehungsweise das Team schliesst mit der Betreuungsperson bis 1. Juli der 5. Klasse eine schriftliche Vereinbarung ab über:
 
-314.111
-Repetition nach nicht bestandener Maturaprüfung: Wenn der Schüler
-oder die Schülerin die Maturaarbeit abgeschlossen hat und diese mit einer Note bewertet wurde, verfasst der repetierende Schüler oder die repetierende Schülerin keine neue Maturaarbeit. Er oder sie erhält im
-Zeugnis des 1. Semesters der 6. Klasse nochmals die gleiche Note wie
-ein Jahr zuvor.
-4
+- 1. die Kriterien zur Beurteilung der Dokumentation und des allfälligen Produkts;
+- 2. die Gewichtung der Noten für die Dokumentation und das allfällige Produkt im Rahmen von § 9 Abs. 3 Ziff. 1.
 
-Die Maturaarbeitskommission kann in begründeten Fällen Abweichungen von diesen Regelungen bewilligen.
-5
+###### § 7 Betreuung
 
-§ 14
+<sup>1</sup> Jede Maturitätsarbeit muss von einer Lehrperson (Betreuungsperson) wissenschaftspropädeutisch und arbeitstechnisch betreut werden. Zur Betreuung stehen alle Lehrpersonen der Mittelschule zur Verfügung.
 
-Inkrafttreten, Aufhebung bisherigen Rechts
+<sup>2</sup> Jede Lehrperson mit einem Unterrichtspensum von mindestens 80 Prozent kann zur Betreuung von höchstens drei Einzelarbeiten oder zwei Teamarbeiten, jede Lehrperson mit einem Unterrichtspensum zwischen 20 und 80 Prozent zur Betreuung von höchstens zwei Einzelarbeiten oder einer Teamarbeit verpflichtet werden. Eine Lehrperson darf nicht mehr als fünf Arbeiten betreuen.
 
-1
+<sup>3</sup> Die Betreuung umfasst:
 
-Dieses Reglement tritt am 1. August 2014 in Kraft.
+- 1. die Unterstützung beim Entwickeln der Leitfragen und beim Erstellen eines Zeitplans;
+- 2. die Hilfestellung bei der Ideen-, Material- und Literatursuche;
+- 3. das Ausfüllen und Besprechen der von der Maturitätsarbeitskommission vorgegebenen Formulare;
+- 4. die Begutachtung der Schlussfassung und Bewertung der Dokumentation sowie des allfälligen Produkts;
+- 5. die Unterstützung bei der Vorbereitung der mündlichen Präsentation und des Fachgesprächs;
+- 6. die Bewertung der mündlichen Präsentation;
+- 7. die Bewertung des Fachgesprächs.
 
-2
+###### § 8 Unterrichtsfreie Tage
 
-Das bisherige Reglement vom 9. Juli 20093) wird aufgehoben.
+<sup>1</sup> Zur Erstellung der Maturitätsarbeit werden den Schülerinnen und Schülern elf Tage ohne Regelunterricht zur Verfügung gestellt. Diese decken nicht den ganzen Arbeitsaufwand ab.
 
-3)
+<sup>2</sup> Im ersten Semester der 5. Klasse werden die Schülerinnen und Schüler über den zeitlichen Rahmen, die einzelnen Arbeitsschritte und die Daten der zur Verfügung gestellten Tage ohne Regelunterricht informiert.
 
-A 2009, 1347
+###### § 9 Benotung
 
-6
+<sup>1</sup> Die Betreuungsperson und eine zweite Lehrperson legen die Note der Maturitätsarbeit fest, wobei mindestens eine der beiden Personen über das Lehrdiplom für Maturitätsschulen verfügen muss. Bei Uneinigkeit entscheidet die Maturitätsarbeitskommission.
 
-314.111
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>2</sup> Die Betreuungsperson verfasst zur Dokumentation sowie zum allfälligen Produkt einen schriftlichen Bewertungsbericht, der durch die Betreuungsperson und die zweite Lehrperson unterzeichnet wird.
 
-Inkrafttreten
+<sup>3</sup> Zur Berechnung der Gesamtnote werden gewichtet:
 
-Element
+- 1. die Dokumentation und das allfällige Produkt zu 65 Prozent, wobei die Gewichtung des allfälligen Produkts:
+  -  bei sozial- und geistes- sowie naturwissenschaftlichen Maturitätsarbeiten mindestens 10 und höchstens 20 Prozent beträgt;
+  -  bei gestalterisch-musischen oder technischen Maturitätsarbeiten mindestens 20 und höchstens 30 Prozent beträgt;
+- 2. die mündliche Präsentation zu 15 Prozent;
+- 3. das Fachgespräch zu 20 Prozent.
 
-Änderung
+###### § 10 Kriterien für die Beurteilung
 
-Fundstelle
+<sup>1</sup> Die dargestellten Gedanken müssen von Drittpersonen grundsätzlich nachvollziehbar sein und einen persönlichen Beitrag zu einer Frage oder Problemstellung bilden.
 
-04.11.2013
+<sup>2</sup> Bei der Beurteilung wird auf die im Leitfaden aufgeführten Anforderungen und die gemäss § 6 festgelegten Beurteilungskriterien Bezug genommen. Je nach Thema kommt nur ein Teil der im Leitfaden aufgeführten Beurteilungskriterien zur Anwendung.
 
-01.08.2014
+###### § 11 Regelverstösse
 
-Erlass
+<sup>1</sup> Das nicht selbständige Verfassen oder systematische Unterschlagen von Quellenangaben hat die Ablehnung der Maturitätsarbeit zur Folge. Die Schülerin oder der Schüler muss die Maturitätsarbeit und die zwei letzten Semester wiederholen.
 
-Erstfassung
+<sup>2</sup> Bei Unregelmässigkeiten von geringerem Umfang befindet die Schulleitung über Sanktionen wie Notenabzug oder Nichteinbezug von einzelnen Passagen oder Kapiteln in die Bewertung.
 
-A 2014, 1248
+###### § 12 Verspätete Abgabe der Maturitätsarbeit
 
-7
+<sup>1</sup> Eine verspätete Abgabe der Maturitätsarbeit hat deren Ablehnung zur Folge. Die Schülerin oder der Schüler muss die Maturitätsarbeit und die zwei letzten Semester wiederholen.
 
-314.111
-Änderungstabelle - Nach Artikel
-Element
+<sup>2</sup> In begründeten Fällen kann die Schulleitung eine Fristerstreckung gewähren.
 
-Beschluss
+###### § 13 Repetition während der Durchführung der Maturitätsarbeit
 
-Inkrafttreten
+<sup>1</sup> Repetition nach dem 1. Semester der 5. Klasse: Wenn ein Projektvorschlag eingereicht und begonnen wurde, das Vorprojekt zu entwickeln, hat die Schülerin oder der Schüler in der neuen Klassenstufe neu zu beginnen. Die bereits entwickelten Ideen können wieder aufgegriffen beziehungsweise die bereits erarbeiteten Unterlagen weiterverwendet werden. Bei einer Gruppenarbeit müssen die verbleibenden Gruppenmitglieder ihr Projekt anpassen oder ein neues Thema wählen.
 
-Änderung
+<sup>2</sup> Repetition nach dem 2. Semester der 5. Klasse: Wenn bis zum Zeitpunkt des Repetitionsentscheids ein Projektvorschlag für eine Maturitätsarbeit eingereicht, das Vorprojekt und das Konzept entwickelt und an dessen Umsetzung gearbeitet wurde, hat die repetierende Schülerin oder der repetierende Schüler drei Möglichkeiten:
 
-Fundstelle
+- 1. Weiterführung und Beendigung der Maturitätsarbeit im Rahmen des Zeitplans der 6. Klasse;
+- 2. Festhalten am bereits gewählten Thema und Neustart der Maturitätsarbeit in der 5. Klasse;
+- 3. Wahl eines neuen Themas und Neustart der Maturitätsarbeit in der 5. Klasse.
 
-Erlass
+<sup>3</sup> Repetition nach dem 1. Semester der 6. Klasse: Wenn die Schülerin oder der Schüler die Maturitätsarbeit abgeschlossen hat und diese mit einer Note bewertet wurde, kann die repetierende Schülerin oder der repetierende Schüler entscheiden, ob sie oder er die Maturitätsarbeit wiederholen will oder nicht. Führt sie oder er eine neue Maturitätsarbeit durch, so zählt im Zeugnis des 1. Semesters der 6. Klasse die Bewertung der neuen Maturitätsarbeit. Verfasst sie oder er keine neue Maturitätsarbeit, so erhält sie oder er im Repetitionsjahr im Zeugnis des 1. Semesters der 6. Klasse nochmals die gleiche Note für die Maturitätsarbeit wie ein Jahr zuvor.
 
-04.11.2013
+<sup>4</sup> Repetition nach nicht bestandener Maturitätsprüfung: Wenn die Schülerin oder der Schüler die Maturitätsarbeit abgeschlossen hat und diese mit einer Note bewertet wurde, verfasst die repetierende Schülerin oder der repetierende Schüler keine neue Maturitätsarbeit. Sie oder er erhält im Zeugnis des 1. Semesters der 6. Klasse nochmals die gleiche Note wie ein Jahr zuvor.
 
-01.08.2014
+<sup>5</sup> Die Schulleitung kann in begründeten Fällen Abweichungen von diesen Regelungen bewilligen.
 
-Erstfassung
+2025-040
 
-A 2014, 1248
+# Änderungstabelle - Nach Beschluss
 
-8
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 17.10.2025 | 01.11.2025 | Erlass | Erstfassung | 2025-040 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.10.2025 | 01.11.2025 | Erstfassung | 2025-040 |
+
+[^1]: NG 314.11
+[^2]: NG 311.52
