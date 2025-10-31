@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.600"
 title: "Verordnung über häusliche Gewalt"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/244486/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19670"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ format: "pdf"
 Verordnung
 über häusliche Gewalt
 (VhG)
-vom 14.09.2016 (Stand 01.01.2017)
+vom 14.09.2016 (Stand 01.11.2025)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
 eingesehen das Gesetz über häusliche Gewalt vom 18. Dezember 2015;
-auf Antrag des Departements für Finanzen und Institutionen,
+auf Antrag des für das Sozialwesen zuständigen Departements, *
 verordnet:1)
 
 1 Allgemeine Bestimmungen
@@ -32,19 +32,13 @@ Die vorliegende Verordnung präzisiert die Bestimmungen des Gesetzes
 regelt:
 1
 
-a)
-
-b)
-c)
-d)
-
-die Aufgaben und Kompetenzen des kantonalen Amts für Gleichstellung und Familie (nachstehend: Amt), die Zusammensetzung, die Zuständigkeiten und die Funktionsweise der kantonalen Konsultativkommission gegen häusliche Gewalt (nachstehend: Kommission) und der
-regionalen Gruppen gegen häusliche Gewalt (nachstehend: regionale
-Gruppen);
-das Verfahren zur Risikoeinschätzung und zum koordinierten Bedrohungsmanagement;
-das Verfahren und die Voraussetzungen für die Ausrichtung von finanziellen Hilfen;
-die Modalitäten der Durchführung des sozialtherapeutischen Gesprächs;
-
+a) * die Aufgaben und Kompetenzen des Kantonalen Amts für Gleichstellung und Familie (nachstehend: Amt), die Zusammensetzung, die Zuständigkeiten und die Funktionsweise der Konsultativkommission
+(nachstehend: Kommission) und der regionalen Gruppen (nachstehend: regionale Gruppen) zur Bekämpfung häuslicher Gewalt;
+b) * die Ausführungsmodalitäten des Informationsaustauschs und der Risikofrüherkennung;
+b bis) *
+die Kontaktaufnahme nach einem Polizeieinsatz;
+c) * das Verfahren und die Voraussetzungen für die Ausrichtung der finanziellen Hilfen;
+d) * die Modalitäten zur Durchführung der obligatorischen sozialtherapeutischen Gespräche;
 In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder
 der Funktion in gleicher Weise für Mann und Frau.
 * Änderungstabellen am Schluss des Erlasses
@@ -53,12 +47,10 @@ der Funktion in gleicher Weise für Mann und Frau.
 1
 
 550.600
-e)
-f)
-
-die Modalitäten der Finanzierung der Betreuung der Urheber und der
-spezialisierten Betreuung der Familien;
-die Liste der vom Ereignisregister betroffenen Institutionen.
+e) * die Modalitäten zur Finanzierung der Betreuung der gewaltausübenden Personen und der spezialisierten Betreuung der Familien;
+f) * die Liste der von der Datensammlung zu statistischen Zwecken betroffenen Institutionen;
+g) * die zuständige kantonale Stelle im Sinne von Artikel 55a Absatz 2 des
+Schweizerischen Strafgesetzbuches (StGB).
 
 2 Organisation und Kompetenzen
 Art. 2
@@ -73,63 +65,61 @@ Gewalt gemäss den Aufgaben, die ihm vom Staatsrat und vom Departement, das für
 
 Sein Auftrag besteht namentlich darin:
 
+aa) * die Umsetzung einer ganzheitlichen Herangehensweise zu unterstützen;
 a)
-b)
-c)
-d)
-
 Präventions- und Sensibilisierungsprogramme einzuführen;
+b)
 Projekte und Organisationen zur Bekämpfung häuslicher Gewalt zu
 unterstützen;
+c)
 das Walliser Netzwerk gegen häusliche Gewalt (nachstehend: Netzwerk) zu unterstützen und auszubauen;
+d)
 den Fachleuten, die mit Situationen häuslicher Gewalt konfrontiert
 sind, Hilfe zu bieten und Informationen zu liefern.
-
 Das Amt kann im Rahmen seiner Finanzkompetenzen finanzielle Hilfen
 gewähren.
 3
 
 Art. 3
 
-Konsultativkommission gegen häusliche Gewalt
+Konsultativkommission zur Bekämpfung häuslicher Gewalt *
 
 Auf Vorschlag des Departements ernennt der Staatsrat zu Beginn jeder
 Verwaltungsperiode den Präsidenten und die Mitglieder der Kommission,
 wobei darauf geachtet wird, dass die wichtigsten betroffenen Kreise vertreten sind.
 1
 
-Die Kommission besteht aus neun bis fünfzehn Mitgliedern, die aufgrund
-ihrer Fachkenntnisse und Berufserfahrung in den folgenden Bereichen ausgewählt werden:
+Die Kommission besteht aus neun bis sechzehn Mitgliedern, die aufgrund
+ihrer Fachkenntnisse und Berufserfahrung in den folgenden Bereichen ausgewählt werden: *
 2
 
 a)
-b)
-c)
-d)
-e)
 2
 
 häusliche Gewalt;
-Opferhilfe;
-Kindesschutz;
-Arbeit mit den Urhebern häuslicher Gewalt;
-Gesundheitswesen;
 
 550.600
+b) * Unterstützung der von häuslicher Gewalt betroffenen Personen im Sinne von Artikel 2 Absatz 1 Buchstabe b des Gesetzes;
+c)
+Kindesschutz;
+d) * …
+e)
+Gesundheitswesen;
 f)
-g)
-h)
-3
-
 Sozialwesen;
+fbis) * Integration;
+g)
 Schutz und Sicherheit (Polizei);
-Justiz.
+h) * Justiz;
+i) * Rechtsmedizin;
+j) * Strafvollzug.
+3
 
 Alle Kommissionsmitglieder sind an das Amtsgeheimnis gebunden.
 
-Der Präsident legt die zu behandelnden Themen und die Traktandenliste
-der Sitzungen fest. Er beruft die Mitglieder mindestens einmal jährlich ein.
-Die Kommission kann bei Bedarf externe Experten beiziehen. Im Übrigen organisiert sie sich selbstständig. Ihr Sekretariat wird vom Amt besorgt.
+Das vom Amt übernommene Präsidium legt die zu behandelnden Themen
+und die Traktandenliste der Sitzungen fest. Die Mitglieder werden mindestens einmal jährlich einberufen. Die Kommission kann bei Bedarf externe
+Experten beiziehen. Im Übrigen organisiert sie sich selbstständig. Ihr Sekretariat wird vom Amt besorgt. *
 4
 
 Die Kommission ist ein unterstützendes Organ bei der Umsetzung des Gesetzes. Sie gibt ihre Vormeinung zu Projekten ab und arbeitet Empfehlungen
@@ -138,125 +128,102 @@ aus. Sie ist dafür zuständig, eine koordinierte Aktion der verschiedenen Organ
 
 Art. 4
 
-Regionale Gruppen gegen häusliche Gewalt
+Regionale Gruppen zur Bekämpfung häuslicher Gewalt *
 
-Der Staatsrat überträgt dem Amt die Zuständigkeit, auf Vorschlag der Kommission die Mitglieder der drei regionalen Gruppen zu ernennen: Unterwallis,
-Mittelwallis und Oberwallis.
+Der Staatsrat überträgt dem Amt die Zuständigkeit, die Mitglieder der drei
+regionalen Gruppen zu ernennen: Unterwallis, Mittelwallis und Oberwallis. *
 1
 
-Die regionalen Gruppen sind aus Fachleuten aus der Praxis zusammengesetzt, namentlich aus den Bereichen Opferhilfe, Notunterkunft, Polizei, Kindesschutz, Kindes- und Erwachsenenschutzbehörden, sozialmedizinische
-Zentren, SIPE-Zentren, Justiz und Integration.
+Die regionalen Gruppen sind aus Fachleuten aus der Praxis zusammengesetzt, namentlich aus den Bereichen Unterstützung der von häuslicher
+Gewalt betroffenen Personen, Notunterkunft, Polizei, Kindesschutz, Kindesund Erwachsenenschutzbehörden (nachstehend: KESB), sozialmedizinische
+Zentren, SIPE-Zentren, Justiz und Integration. *
 2
 
 Die regionalen Gruppen treten mindestens zweimal pro Jahr zusammen.
 Sie sollen die Koordination der multidisziplinären Interventionen optimieren,
-um den Opfern zu helfen und generell um häusliche Gewalt in ihrer Region
-zu bekämpfen.
+um gewaltbetroffenen Personen zu helfen und generell, um häusliche
+Gewalt in ihrer Region zu bekämpfen. *
 3
 
 3
 
 550.600
-3 Risikoeinschätzung und koordiniertes
-Bedrohungsmanagement
-Art. 5
+3 Zusammenarbeit zwischen den Behörden und
+Risikoeinschätzung *
+Art. 5 *
 
-Meldung eines erhöhten Risikos
+…
 
-Man spricht von einem erhöhten Risiko zum Begehen einer Tat von häuslicher Gewalt, die eine Person gefährdet und die der zuständigen Kindes- und
-Erwachsenenschutzbehörde (nachstehend: KESB) zu melden ist, in folgenden Situationen:
+Art. 5a *
+
+Risikofrüherkennung und Bedrohungsmanagement
+
+Die Dienststellen des Staates und die Partner im Sinne von Artikel 9 des
+Gesetzes werden über den Prozess zum Beizug der für das Bedrohungsmanagement zuständigen Einheit der Kantonspolizei informiert.
 1
 
-a)
-
-b)
-
-es bestehen ernsthafte Gründe anzunehmen, dass eine Tat häuslicher
-Gewalt, die eine Person gefährdet, begangen wurde und dass neue
-Gewalttaten zu befürchten sind;
-ein Fall von häuslicher Gewalt, die eine Person gefährdet, ist bekannt,
-doch die getroffenen Massnahmen scheinen nicht ausreichend zu
-sein, um das Risiko zu vermindern.
-
-Wenn eine KESB eine Meldung erhält, informiert sie sofort, jedoch spätestens am folgenden Werktag, das Amt darüber.
+Das Netzwerk wird für die Früherkennung von Gewalthandlungen geschult
+und die interdisziplinäre Zusammenarbeit wird ausgebaut, um koordinierte
+und effiziente Massnahmen zu gewährleisten.
 2
 
-Nach einer ersten Analyse der Situation muss das Amt, in Zusammenarbeit
-mit der KESB, spätestens innert zehn Arbeitstagen:
-3
+Art. 5b *
 
-a)
+Zuständige kantonale Stelle im Sinne von Artikel 55a Absatz 2
+StGB
 
-b)
-
-das Dossier schliessen, nachdem festgestellt wurde, dass die Intervention der KESB, der betroffenen Stellen und Fachleute ausreichend
-ist, oder
-die Person, welche die Situation gemeldet hat, die KESB, die betroffenen Stellen und Fachleute zu einer Fallbesprechung einladen, um die
-Betreuung zu optimieren.
-
-Eine Situation unmittelbarer Gefahr fällt nicht unter den vorliegenden Artikel und ist unverzüglich der Polizei zu melden.
-4
-
-Eine Situation häuslicher Gewalt, die von den betroffenen Fachleuten bereits angemessen betreut wurde, soll grundsätzlich nicht Gegenstand einer
-Meldung im Sinne des vorliegenden Artikels bilden.
-5
-
-Art. 6
-
-Fallbesprechung
-
-Die Fallbesprechung ist darauf ausgerichtet, die Risiken zu beurteilen und
-koordinierte Massnahmen zu ergreifen. Sie findet sobald als möglich statt,
-spätestens jedoch innert einer Frist von 15 Werktagen nachdem die KESB
-das Amt informiert hat.
+Die Dienststelle für Straf- und Massnahmenvollzug (DSMV) ist über ihr Amt
+für Sanktionen und Begleitmassnahmen (ASB) die für Fälle häuslicher
+Gewalt zuständige kantonale Stelle im Sinne von Artikel 55a Absatz 2 StGB,
+wenn eine Sistierung des Verfahrens angeordnet wird.
 1
 
-Das Amt kann einen Experten einladen, um sich an der Beurteilung der Situation zu beteiligen.
-2
+Art. 6 *
 
-4
-
-550.600
-Das Amt protokolliert die Besprechung und die ergriffenen Massnahmen
-und versichert sich, dass diese befolgt werden. Wenn nötig kann es eine
-neue Besprechung organisieren. Die Person, welche die Situation gemeldet
-hat, wird angemessen informiert.
-3
+…
 
 Art. 7
 
 Bearbeitung von Personendaten
 
-Die vom Amt erfassten Daten werden ausschliesslich für die Bearbeitung
-der gemeldeten Situation verwendet, im Interesse der betroffenen Personen
-im Sinne von Artikel 2 Buchstabe b des Gesetzes.
 1
 
-Das Opfer und der Urheber werden in zwei separaten Schreiben, die persönlich überreicht werden, darüber informiert, dass Daten erhoben wurden
-und zu welchem Zweck dies gemacht wurde. Diese Information muss spätestens ein Jahr nach der Meldung erfolgen, ausser wenn damit eine
-Strafuntersuchung oder ein anderes Instruktionsverfahren beeinträchtigt
-werden könnte.
+…*
+
+Bei der Mitteilung von Personendaten in Anwendung der Artikel 9 und 11
+des Gesetzes wird die betroffene Person über ihr Recht auf Einsprache, Behandlung und Übermittlung informiert, wenn sie in Anwendung des Gesetzes
+über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA) ein schutzwürdiges Interesse glaubhaft macht. Wird ihre Einsprache abgelehnt, kann sie sich an den kantonalen Datenschutzbeauftragten wenden. *
+1bis
+
 2
 
-Die Daten über persönliche Situationen werden unter Verschluss oder
-elektronisch aufbewahrt, wobei einzig die für dieses Dossier zuständigen
-Personen darauf Zugriff haben und die elektronischen Zugriffe protokolliert
-werden.
-3
+…*
+
+Die Information der betroffenen Person kann aufgeschoben werden,
+wenn sich die Gewaltsituation durch diese Information verschlimmern könnte
+oder wenn dadurch ein laufendes Strafverfahren oder ein anderes laufendes
+Verfahren beeinträchtigt werden könnte. *
+2bis
 
 4
 
-Die Personendaten sind während mindestens zehn Jahren aufzubewahren.
+550.600
+3
 
-Die Bestimmungen des Gesetzes über die Information der Öffentlichkeit,
-den Datenschutz und die Archivierung vom 9. Oktober 2008 (nachstehend:
-GIDA) bleiben vorbehalten.
+…*
+
+4
+
+…*
+
 5
 
-4 Finanzielle Hilfen
+Die Bestimmungen des GIDA bleiben vorbehalten. *
+
+4 Finanzielle Hilfen und Ausbildung *
 Art. 8
 
-Gewährungsbedingungen
+Bedingungen zur Gewährung einer finanziellen Hilfe *
 
 Die in der Bekämpfung häuslicher Gewalt tätigen Vereinigungen, Organisationen oder Institutionen können unter folgenden kumulativ erfüllten Voraussetzungen eine finanzielle Hilfe erhalten:
 1
@@ -271,22 +238,13 @@ das Gesuch wird vor der Projektrealisierung eingereicht;
 das Projekt entspricht dem in Artikel 1 des Gesetzes genannten
 Zweck.
 
-Die Beträge werden anhand folgender Punkte gewährt:
+Die Beträge werden anhand folgender drei Punkte gewährt: *
 
-a)
-
-Art und Bedeutung des Projekt; und
-5
-
-550.600
-b)
-c)
-
-von der betroffenen Vereinigung, Organisation oder Institution geleistete Selbstfinanzierung; und
-Anzahl begünstigter Personen.
-
-Nicht berücksichtigt werden können Projekte, mit denen ein kommerzieller
-Zweck verfolgt wird, oder Projekte von kommerziell ausgerichteten Strukturen.
+a) * Art und Bedeutung des Projekts;
+b) * von der betroffenen Vereinigung, Organisation oder Institution geleistete Selbstfinanzierung, und
+c) * Anzahl begünstigter Personen.
+Projekte, mit denen ein kommerzieller Zweck verfolgt wird, oder Projekte
+von kommerziell ausgerichteten Strukturen können nicht berücksichtigt werden. *
 3
 
 Art. 9
@@ -303,21 +261,23 @@ Es enthält mindestens:
 
 a)
 b)
-c)
+c) *
 
 die nützlichen Informationen zur gesuchstellenden Organisation (Gesellschaftsform, Statuten und Tätigkeitsbericht);
 eine detaillierte Beschreibung des Projekts mit Präzisierung seines
 Zwecks;
-ein detailliertes Budget und der erforderliche Betrag.
+ein detailliertes Budget und den erforderlichen Betrag.
 
 Das Amt kann jede weitere Information verlangen, die für eine Entscheidungsfindung nötig ist, und von der Kommission eine Vormeinung einholen.
 3
 
+5
+
+550.600
 Die Entscheide zur Gewährung oder Verweigerung einer finanziellen Hilfe
 können innert 30 Tagen seit ihrer Eröffnung beim Staatsrat angefochten
 werden. Die Bestimmungen des Gesetzes über das Verwaltungsverfahren
-und die Verwaltungsrechtspflege vom 6. Oktober 1976 (nachstehend:
-VVRG) sind anwendbar.
+und die Verwaltungsrechtspflege (VVRG) sind anwendbar. *
 4
 
 Art. 10
@@ -331,194 +291,9 @@ Schlussbericht sowie eine detaillierte Abrechnung zuzustellen.
 Das Amt vergewissert sich, dass die finanzielle Hilfe zweckgemäss verwendet wird und kontrolliert die Abrechnungen.
 2
 
-5 Ausweisung von Urhebern von Taten häuslicher Gewalt
-Art. 11
-
-Ausweisungsentscheid
-
-Der diensthabende Offizier ordnet die Anhörung des Opfers und des Urhebers häuslicher Gewalt an. Es wird ihnen die Gelegenheit gegeben, sich zur
-Massnahme einer sofortigen Ausweisung zu äussern.
-1
-
-6
-
-550.600
-Die Ausweisung wird unverzüglich schriftlich für mindestens 7 und höchstens 14 Tage verfügt. Diese Dauer kann nicht verlängert werden.
-2
-
-Der Betroffene kann gegen den Ausweisungsentscheid beim Kantonsgericht Beschwerde einreichen. Anwendbar ist das VVRG. Die Verwaltungsgerichtsbeschwerde hat jedoch keine aufschiebende Wirkung, ausser bei gegenteiligem Entscheid des angerufenen Richters.
-3
-
-4
-
-Die Kantonspolizei:
-
-a)
-b)
-c)
-
-d)
-e)
-
-übermittelt dem Opfer unverzüglich ein Doppel ihres Entscheids;
-macht es darauf aufmerksam, dass die Ausweisungsmassnahme nach
-Ablauf der festgesetzten Frist endet;
-informiert es über sein Recht, beim Zivilgericht innerhalb der Gültigkeit
-der Ausweisungsfrist eine Schutzmassnahme im Sinne von Artikel
-28b und folgenden des Schweizerischen Zivilgesetzbuches zu beantragen;
-übermittelt dem zuständigen Zivilgericht innerhalb von 24 Stunden ein
-Doppel ihres Entscheides über die Schutzmassnahme;
-eröffnet der ausgewiesenen Person, dass sie verpflichtet ist, innert 3
-Werktagen eine Organisation oder Fachperson zu kontaktieren, die zur
-Betreuung von Urhebern häuslicher Gewalt befugt ist, um ein sozialtherapeutisches Gespräch zu vereinbaren, und weist sie auf die strafrechtlichen Folgen hin, sollte sie diese Auflage verletzen.
-
-Art. 12
-
-Ausführung des Ausweisungsentscheids
-
-Unter Aufsicht eines Polizeibeamten kann der Urheber die für ihn absolut
-notwendigen Sachen mitnehmen.
-1
-
-Er muss alle Schlüssel, die Zugang zur Wohnung ermöglichen, beim Polizeibeamten hinterlegen.
-2
-
-Er muss eine Adresse angeben, an die ihm Eröffnungen zugestellt werden
-können.
-3
-
-4
-
-Falls nötig, wird ihm eine Unterkunft vorgeschlagen.
-
-Er wird über den Nutzen und die Möglichkeiten geeigneter Hilfsangebote
-zur Verhinderung einer Wiederholungstat informiert.
-5
-
-Im Falle der Widersetzung gegen den Ausweisungsentscheid ist die Polizei
-befugt, Gewalt anzuwenden.
-6
-
-7
-
-550.600
-Art. 13
-
-Hilfe an Opfer von Straftaten
-
-Die Polizei informiert das Opfer unverzüglich über die ihm zur Verfügung
-stehende Hilfe durch eine Opferhilfe-Beratungsstelle.
-1
-
-Sollte sich eine Ausweisungsmassnahme als unpassend herausstellen, so
-ergreift die Polizei unverzüglich die notwendigen dringenden Massnahmen,
-insbesondere indem sie den Urheber bei der Staatsanwaltschaft anzeigt
-oder indem sie die zuständige KESB einschaltet.
-2
-
-6 Sozialtherapeutisches Gespräch
-Art. 14
-
-Befugte Organisation oder Fachperson
-
-Der Staatsrat ermächtigt auf Vorschlag des Departements Organisationen
-und/oder Fachpersonen, welche die Urheber häuslicher Gewalt für ein sozialtherapeutisches Gespräch empfangen.
-1
-
-Das Departement kann mit einer befugten Organisation oder befugten
-Fachleuten einen Leistungsauftrag abschliessen, wenn sie die folgenden
-Voraussetzungen kumulativ erfüllen:
-2
-
-a)
-b)
-c)
-
-sie verfügen über eine Fachausbildung;
-sie weisen die nötige praktische Erfahrung auf;
-sie waren nicht von einer Verwaltungssanktion oder einer strafrechtlichen Verurteilung betroffen, was ihre Vertrauenswürdigkeit zur Mandatsausübung anzweifeln liesse.
-
-Art. 15
-
-Zweck und Inhalt
-
-Mit dem sozialtherapeutischen Gespräch soll der ausgewiesenen Person
-ermöglicht werden, ihre Situation einzuschätzen, und sie soll über die Folgen häuslicher Gewalt für das Opfer, die Angehörigen und sich selbst informiert werden.
-1
-
-Das Gespräch muss rasch, jedoch spätestens sieben Werktage nach der
-Ausweisung, geführt werden.
-2
-
-8
-
-550.600
-Art. 16
-
-Verletzung
-
-Hält sich der Urheber nicht an seine Verpflichtung, zu einem sozialtherapeutischen Gespräch zu gehen, zeigt ihn die zur Betreuung von Urhebern
-häuslicher Gewalt befugte Organisation oder Fachperson am ersten folgenden Werktag schriftlich bei der Kantonspolizei an.
-1
-
-Art. 17
-
-Kosten
-
-Das sozialtherapeutische Gespräch wird dem Urheber zum Tarif und gemäss den im Leistungsauftrag zwischen dem Departement und der befugten
-Organisation oder Fachperson festgelegten Modalitäten in Rechnung gestellt.
-1
-
-Befindet sich der Urheber in der Grundausbildung oder ist er Bezüger von
-Sozialhilfeleistungen oder AHV/IV-Ergänzungsleistungen, so wird das Gespräch dem Departement fakturiert.
-2
-
-7 Finanzierung der Betreuung der Urheber und der
-spezialisierten Betreuung der Familien
-Art. 18
-
-Staatliche Unterstützung
-
-Um die Umsetzung von Massnahmen zur Betreuung der Urheber und die
-spezialisierte Betreuung der Familien zu unterstützen, kann das Departement mit Organisationen und/oder Fachleuten Leistungsaufträge zu einem
-maximalen Satz von 80 Prozent der anerkannten Kosten abschliessen.
-1
-
-Art. 19
-
-Kosten
-
-Das Departement legt eine Skala der finanziellen Beteiligung anhand des
-monatlichen Einkommens des Begünstigten und unter Berücksichtigung der
-Kosten, die er für seine Kinder trägt, fest, die auf alle nicht von dessen
-Grundversicherung (KVG) übernommenen Kosten angewandt wird. Das erste Gespräch ist kostenlos.
-1
-
-Befindet sich der Begünstigte (Urheber, Familie) in der Grundausbildung
-oder ist er Bezüger von Sozialhilfeleistungen oder AHV/IV-Ergänzungsleistungen, so kommt der Mindesttarif zur Anwendung.
-2
-
-9
-
-550.600
-8 Ereignisregister
-Art. 20
-
-Zweck
-
-Das zentralisierte und anonyme Register der Ereignisse von häuslicher
-Gewalt wird vom Amt geführt und dient der Erstellung von Statistiken.
-1
-
-2
-
-Die Regeln des GIDA kommen zur Anwendung.
-
-Art. 21
-
-Betroffene Institutionen
-
-Die öffentlichen oder privaten Institutionen, welche die nötigen Informationen für die Führung des Ereignisregisters übermitteln müssen, sind insbesondere:
+Art. 10a * Ausbildungsmassnahmen
+Die im Sinne von Artikel 14 Absatz 3 des Gesetzes betroffenen Fachkreise
+sind namentlich:
 1
 
 a)
@@ -529,19 +304,246 @@ e)
 f)
 g)
 h)
-i)
-j)
 
-die Opferhilfe-Beratungsstellen;
+6
+
+die Polizei;
+die richterliche Gewalt;
+der Kindesschutz;
+der medizinische Bereich (privat, Spital sowie Hilfe und Pflege zu Hause);
+das Schulwesen und die Berufsbildung;
+das Erziehungswesen (Kleinkinderbereich bis Jugend);
+das Sonderschulwesen und die Betreuung von Menschen mit Behinderung;
+das Sozialwesen und die Strukturen für Personen mit Migrationshintergrund.
+
+550.600
+4a Information der Involvierten infolge eines Polizeieinsatzes *
+5 Fernhaltemassnahmen für Personen, die mutmasslich
+häusliche Gewalt ausgeübt haben *
+Art. 11
+
+Ausweisungsentscheid sowie polizeilich angeordnetes Kontaktund Rayonverbot *
+
+Der diensthabende Beamte der Kantonspolizei ordnet die Anhörung der
+gewaltbetroffenen Person und der mutmasslich gewaltausübenden Person
+an. Es wird ihnen die Gelegenheit geboten, sich zu den Massnahmen einer
+sofortigen Ausweisung, eines Kontaktverbots und eines Rayonverbots zu
+äussern. Diese Massnahmen können zusammen oder einzeln angeordnet
+werden. *
+1
+
+Die Massnahmen werden unverzüglich schriftlich für mindestens 14 und
+höchstens 21 Tage verfügt. Die festgelegte Dauer kann von der Polizei nicht
+geändert werden. *
+2
+
+Die von der Massnahme betroffene Person kann gegen den Entscheid
+beim Kantonsgericht Beschwerde einreichen. Anwendbar ist das VVRG. Die
+Verwaltungsgerichtsbeschwerde hat jedoch keine aufschiebende Wirkung,
+ausser bei gegenteiligem Entscheid des angerufenen Richters. *
+3
+
+4
+
+Die Kantonspolizei:
+
+a) * übermittelt der gewaltbetroffenen Person unverzüglich ein Doppel ihres Entscheids;
+b) * macht sie darauf aufmerksam, dass die Massnahme nach Ablauf der
+festgesetzten Frist endet;
+c) * informiert sie über ihr Recht, beim Zivilgericht innerhalb der Gültigkeit
+der Massnahmenfrist eine Schutzmassnahme im Sinne von Artikel
+28b und folgenden des Schweizerischen Zivilgesetzbuches (ZGB) zu
+beantragen;
+d) * übermittelt dem für die Schutzmassnahmen zuständigen Zivilrichter innerhalb von 24 Stunden ein Doppel ihres Entscheids;
+e) * eröffnet der von der Massnahme oder den Massnahmen betroffenen
+Person, dass sie verpflichtet ist, bei einer zur Betreuung von
+gewaltausübenden Personen befugten Organisation zu drei sozialtherapeutischen Gesprächen zu gehen, und weist sie auf die strafrechtlichen Folgen einer Verletzung dieser Auflage hin. Die Polizei übermittelt der befugten Organisation eine Kopie des Entscheids.
+7
+
+550.600
+Art. 11a * Von einem Zivilgericht angeordnete Schutzmassnahme
+In der von einem Zivilgericht gestützt auf Artikel 28b ZGB erlassenen Verfügung der Ausweisung, des Kontaktverbots, Rayonverbots und/oder Verbots, sich an bestimmten Orten aufzuhalten, wird die betroffene Person auf
+ihre Pflicht, bei einer im Sinne von Artikel 18 des Gesetzes befugten Organisation zu drei sozialtherapeutischen Gesprächen zu gehen, sowie auf die
+strafrechtlichen Folgen einer Verletzung dieser Auflage hingewiesen.
+1
+
+2
+
+Der befugten Organisation wird eine Kopie der Verfügung zugestellt.
+
+Art. 12
+
+Ausführung des Ausweisungsentscheids
+
+Unter Aufsicht eines Polizeibeamten kann die ausgewiesene Person die für
+sie absolut notwendigen Sachen mitnehmen. *
+1
+
+Sie muss dem Polizeibeamten sämtliche Mittel, die Zugang zur Wohnung
+ermöglichen, abgeben. *
+2
+
+Sie muss eine Adresse angeben, an die ihr Eröffnungen zugestellt werden
+können. *
+3
+
+4
+
+Falls nötig, wird ihr eine Unterkunft vorgeschlagen. *
+
+Sie wird über den Nutzen und die Möglichkeiten der Hilfsangebote zur Verhinderung von Wiederholungstaten informiert. *
+5
+
+Im Falle der Widersetzung gegen den Ausweisungsentscheid ist die Polizei
+befugt, Gewalt anzuwenden.
+6
+
+Art. 13
+
+Hilfe für von häuslicher Gewalt betroffene Personen *
+
+Die Polizei oder das Zivilgericht informiert die von häuslicher Gewalt betroffene Person unverzüglich über die verfügbaren Hilfsangebote. *
+1
+
+2
+
+…*
+
+6 Obligatorische sozialtherapeutische Gespräche im Sinne von
+Artikel 18 des Gesetzes *
+Art. 14
+
+Befugte Organisation *
+
+Auf Vorschlag des Departements ermächtigt der Staatsrat Organisationen
+dazu, die Personen, die mutmasslich häusliche Gewalt ausgeübt haben, zu
+den obligatorischen sozialtherapeutischen Gesprächen zu empfangen. *
+1
+
+8
+
+550.600
+Das Departement kann mit einer befugten Organisation einen Leistungsauftrag abschliessen, wenn sie die folgenden Voraussetzungen kumulativ
+erfüllt: *
+2
+
+a) * die für die Gespräche zuständigen Personen verfügen über eine Fachausbildung;
+b) * sie weisen die nötige praktische Erfahrung auf;
+c) * sie waren nicht von einer Verwaltungssanktion oder einer strafrechtlichen Verurteilung betroffen, was ihre Vertrauenswürdigkeit zur Mandatsausübung anzweifeln liesse.
+Art. 15
+
+Zweck und Inhalt
+
+Mit den sozialtherapeutischen Gesprächen soll der betroffenen Person ermöglicht werden, ihre Situation zu beurteilen. Das Ziel besteht darin, sie
+über die Folgen der Gewalt für die betroffenen Personen zu informieren und
+daran zu arbeiten, dass sie sich ihres Verhaltens bewusst wird, um mit der
+Gewalt aufzuhören. *
+1
+
+Das Erstgespräch muss rasch, jedoch spätestens 7 Werktage nach der
+Ausweisung oder der Verfügung der Fernhaltemassnahme geführt werden.
+Die beiden Folgegespräche sind innert 3 Monaten zu führen. *
+2
+
+Die befugte Organisation informiert die Polizei unverzüglich darüber, wenn
+sie die betroffene Person nicht kontaktieren kann oder wenn diese einem
+Gespräch unbegründet fernbleibt. *
+3
+
+Art. 16
+
+Verletzung
+
+Hält sich die betroffene Person nicht an ihre Verpflichtung, zu den sozialtherapeutischen Gesprächen zu gehen, zeigt die befugte Organisation sie
+spätestens innert 7 Tagen nach dem letzten Kontakt oder Kontaktversuch
+schriftlich mit Kopie an das Zivilgericht, wenn dieses die Massnahme verfügt
+hat, bei der Kantonspolizei an. *
+1
+
+Art. 17
+
+Kosten
+
+Die drei ersten obligatorischen Gespräche werden dem Departement in
+Rechnung gestellt. *
+1
+
+2
+
+…*
+
+9
+
+550.600
+Ist dieselbe Person innerhalb von 12 Monaten von einer erneuten polizeilich oder zivilgerichtlich verfügten Fernhaltemassnahme betroffen, werden
+die drei neuen obligatorischen Gespräche gemäss den im Leistungsauftrag
+zwischen dem Departement und der befugten Organisation festgelegten Modalitäten ihr selbst in Rechnung gestellt. In diesen Modalitäten sind Bedingungen zur Berücksichtigung der finanziellen Situation der Person festgelegt, namentlich wenn sie sich in der Erstausbildung befindet oder Sozialhilfe
+oder Ergänzungsleistungen zur AHV/IV bezieht. *
+3
+
+7 Finanzierung der Betreuung der gewaltausübenden Personen
+und der spezialisierten Betreuung der Familien *
+Art. 18
+
+Staatliche Unterstützung
+
+Um die Umsetzung von Massnahmen zur Betreuung der gewaltausübenden Personen und die spezialisierte Betreuung der Familien zu unterstützen,
+kann das Departement mit Organisationen Leistungsaufträge abschliessen. *
+1
+
+Art. 19
+
+Kosten
+
+Das Departement legt für die nicht von der Grundversicherung (KVG) übernommenen Leistungen eine finanzielle Beteiligung des Begünstigten fest,
+die den Zugang zu einem niederschwelligen Angebot gewährleistet. Das
+erste freiwillige Gespräch ist kostenlos, wenn es nicht auf drei bereits vom
+Departement übernommene obligatorische Gespräche folgt. *
+1
+
+2
+
+…*
+
+8 Datensammlung zu statistischen Zwecken *
+Art. 20
+
+Organisation *
+
+Die zentralisierte und anonyme Sammlung der Daten über häusliche
+Gewalt wird vom Amt koordiniert und dient der Erstellung von Statistiken. *
+1
+
+2
+
+10
+
+Die Regeln des GIDA kommen zur Anwendung.
+
+550.600
+Art. 21
+
+Betroffene Institutionen
+
+Die öffentlichen oder privaten Institutionen, welche die nötigen Informationen zur Erstellung der Statistiken übermitteln müssen, sind insbesondere: *
+1
+
+a) * die Opferhilfe-Beratungsstellen;
+b)
 die Kantonspolizei;
-die Justiz- und Strafverfolgungsbehörden;
+c) * die zivilgerichtlichen Behörden sowie die Strafverfolgungs-und Strafvollzugsbehörden;
+bis
+c ) * die KESB;
+d)
 die Spitäler;
-die psychiatrischen Einrichtungen;
-die kantonale Dienststelle für die Jugend;
-die Betreuungsstrukturen für Opfer und Urheber;
+e) * …
+f) * die Kantonale Dienststelle für die Jugend;
+g) * die Betreuungsstrukturen und Notunterkünfte für gewaltbetroffene Personen;
+h)
 die sozialmedizinischen Zentren;
-die KESB;
-die zur Betreuung von Urhebern befugten Organisationen.
+i) * …
+j) * die Beratungsstellen für Personen, die in der Beziehung oder innerhalb
+ihrer Familie Gewalt ausüben.
 
 9 Schlussbestimmungen
 Art. 22
@@ -559,9 +561,6 @@ Das Departement wird mit dem Vollzug der vorliegenden Verordnung
 betraut.
 1
 
-10
-
-550.600
 Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit dem Gesetz in Kraft.
 2
 
@@ -572,37 +571,1013 @@ Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt gleichzei
 Änderungstabelle - Nach Beschluss
 Beschluss
 14.09.2016
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
 
 12
 
 Inkrafttreten
 01.01.2017
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
 
 Element
 Erlass
+Ingress
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, b bis)
+Art. 1 Abs. 1, c)
+Art. 1 Abs. 1, d)
+Art. 1 Abs. 1, e)
+Art. 1 Abs. 1, f)
+Art. 1 Abs. 1, g)
+Art. 2 Abs. 2, aa)
+Art. 3
+Art. 3 Abs. 2
+Art. 3 Abs. 2, b)
+Art. 3 Abs. 2, d)
+Art. 3 Abs. 2, fbis)
+Art. 3 Abs. 2, h)
+Art. 3 Abs. 2, i)
+Art. 3 Abs. 2, j)
+Art. 3 Abs. 4
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Titel 3
+Art. 5
+Art. 5a
+Art. 5b
+Art. 6
+Art. 7 Abs. 1
+Art. 7 Abs. 1bis
+Art. 7 Abs. 2
+Art. 7 Abs. 2bis
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Titel 4
+Art. 8
+Art. 8 Abs. 2
+Art. 8 Abs. 2, a)
+Art. 8 Abs. 2, b)
+Art. 8 Abs. 2, c)
+Art. 8 Abs. 3
+Art. 9 Abs. 2, c)
+Art. 9 Abs. 4
+Art. 10a
+Titel 4a
+Titel 5
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 4/2016, 39/2016
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+
+550.600
+Beschluss
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+
+Inkrafttreten
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+
+Element
+Art. 11 Abs. 3
+Art. 11 Abs. 4, a)
+Art. 11 Abs. 4, b)
+Art. 11 Abs. 4, c)
+Art. 11 Abs. 4, d)
+Art. 11 Abs. 4, e)
+Art. 11a
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 12 Abs. 5
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Titel 6
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 2, a)
+Art. 14 Abs. 2, b)
+Art. 14 Abs. 2, c)
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 16 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Titel 7
+Art. 18 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Titel 8
+Art. 20
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 21 Abs. 1, a)
+Art. 21 Abs. 1, c)
+Art. 21 Abs. 1, cbis)
+Art. 21 Abs. 1, e)
+Art. 21 Abs. 1, f)
+Art. 21 Abs. 1, g)
+Art. 21 Abs. 1, i)
+Art. 21 Abs. 1, j)
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+
+Quelle Publikation
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+
+13
 
 550.600
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, b bis)
+Art. 1 Abs. 1, c)
+Art. 1 Abs. 1, d)
+Art. 1 Abs. 1, e)
+Art. 1 Abs. 1, f)
+Art. 1 Abs. 1, g)
+Art. 2 Abs. 2, aa)
+Art. 3
+Art. 3 Abs. 2
+Art. 3 Abs. 2, b)
+Art. 3 Abs. 2, d)
+Art. 3 Abs. 2, fbis)
+Art. 3 Abs. 2, h)
+Art. 3 Abs. 2, i)
+Art. 3 Abs. 2, j)
+Art. 3 Abs. 4
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Titel 3
+Art. 5
+Art. 5a
+Art. 5b
+Art. 6
+Art. 7 Abs. 1
+Art. 7 Abs. 1bis
+Art. 7 Abs. 2
+Art. 7 Abs. 2bis
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Titel 4
+Art. 8
+Art. 8 Abs. 2
+Art. 8 Abs. 2, a)
+Art. 8 Abs. 2, b)
+Art. 8 Abs. 2, c)
+Art. 8 Abs. 3
+Art. 9 Abs. 2, c)
+Art. 9 Abs. 4
+Art. 10a
+Titel 4a
+Titel 5
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+
+14
 
 Beschluss
 14.09.2016
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
 
 Inkrafttreten
 01.01.2017
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 4/2016, 39/2016
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
 
-13
+550.600
+Element
+Art. 11 Abs. 3
+Art. 11 Abs. 4, a)
+Art. 11 Abs. 4, b)
+Art. 11 Abs. 4, c)
+Art. 11 Abs. 4, d)
+Art. 11 Abs. 4, e)
+Art. 11a
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 12 Abs. 5
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Titel 6
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 2, a)
+Art. 14 Abs. 2, b)
+Art. 14 Abs. 2, c)
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 16 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Titel 7
+Art. 18 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Titel 8
+Art. 20
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 21 Abs. 1, a)
+Art. 21 Abs. 1, c)
+Art. 21 Abs. 1, cbis)
+Art. 21 Abs. 1, e)
+Art. 21 Abs. 1, f)
+Art. 21 Abs. 1, g)
+Art. 21 Abs. 1, i)
+Art. 21 Abs. 1, j)
+
+Beschluss
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+29.10.2025
+
+Inkrafttreten
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+01.11.2025
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+
+Quelle Publikation
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+RO/AGS 2025-105
+
+15
