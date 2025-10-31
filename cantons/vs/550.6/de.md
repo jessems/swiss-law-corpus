@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.6"
 title: "Gesetz über häusliche Gewalt"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.6/versions/1895/show_as_json"
+version: "2025-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.6/versions/3526/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19668"
 format: "lexwork"
 ---
@@ -15,13 +15,15 @@ Gesetz<br>über häusliche Gewalt
 
 (GhG)
 
-vom 18.12.2015 (Stand 01.01.2017)
+vom 18.12.2015 (Stand 01.11.2025)
 
 Der Grosse Rat des Kantons Wallis
 
 eingesehen die Artikel 13a, 31 Absatz 1 Buchstabe a und 42 Absatz 1 der Kantonsverfassung;
 
-auf Antrag des Staatsrates,
+eingesehen das Übereinkommen des Europarats zur Verhütung und Bekämpfung von Gewalt gegen Frauen und häuslicher Gewalt vom 11. Mai 2011 (Istanbul-Konvention);
+
+auf Antrag des Staatsrates, \*
 
 verordnet:[^1]
 
@@ -29,16 +31,20 @@ verordnet:[^1]
 
 ###### Art. 1 Zweck
 
-<sup>1</sup> Das vorliegende Gesetz bezweckt die Verstärkung und Koordination der Massnahmen zur Verhinderung und Bekämpfung von häuslicher Gewalt.
+<sup>1</sup> Das vorliegende Gesetz bezweckt die Verstärkung und Koordination der Massnahmen zur Verhinderung und Bekämpfung von häuslicher Gewalt über eine ganzheitliche Herangehensweise. \*
 
-<sup>2</sup> Es zielt darauf ab, Personen, die Opfer von häuslicher Gewalt sind, zu schützen sowie begleitende Massnahmen für die Urheber zu unterstützen.
+<sup>2</sup> Es zielt darauf ab, die gewaltbetroffenen Personen zu schützen und die Massnahmen zur Betreuung der gewaltausübenden Personen zu unterstützen. \*
+
+<sup>3</sup> Die ganzheitliche Herangehensweise besteht darin, allen betroffenen Personen zu helfen, eine tatsächliche Koordination zwischen allen von der Problematik häuslicher Gewalt betroffenen Institutionen zu schaffen und deren Zusammenarbeit und Interventionen zu optimieren. \*
+
+<sup>4</sup> Der Staat unternimmt die nötigen Schritte, um wirksame, umfassende und koordinierte politische Massnahmen zu beschliessen und umzusetzen, die alle einschlägigen Massnahmen zur Verhütung und Bekämpfung aller in den Geltungsbereich des vorliegenden Gesetzes fallenden Formen von Gewalt umfassen. \*
 
 ###### Art. 2 Definitionen
 
 <sup>1</sup> Man versteht unter:
 
-- a) häusliche Gewalt: jede Verletzung oder Androhung einer Verletzung der körperlichen, sexuellen, psychischen oder wirtschaftlichen Integrität einer Person, die ihrer Gesundheit, ihrem Überleben, ihrer Entwicklung oder ihrer Würde tatsächlich oder potenziell schadet, ausgeübt durch eine andere Person, mit der diese durch Familie, Ehe, eingetragene Partnerschaft oder freie Beziehung verbunden ist, während des Zusammenlebens oder innerhalb des Jahres, das auf die Scheidung, die gerichtliche Auflösung oder die Trennung folgt;
-- b) von häuslicher Gewalt betroffene Personen: die Opfer und die Urheber von häuslicher Gewalt sowie die Kinder und Verwandten aus der häuslichen Umgebung.
+- a) \* häusliche Gewalt: alle Handlungen körperlicher, sexueller, psychischer oder wirtschaftlicher Gewalt, einschliesslich Nachstellung, die innerhalb der Familie oder des Haushalts oder innerhalb einer aufgelösten oder bestehenden Ehe oder Partnerschaft vorkommen, ungeachtet eines aktuellen oder früheren gemeinsamen Wohnsitzes;
+- b) \* von häuslicher Gewalt betroffene Personen: die Personen, die häusliche Gewalt erfahren (gewaltbetroffene Personen), einschliesslich der mitbetroffenen Kinder, der gewaltausübenden Personen und der jeweiligen Angehörigen.
 
 # 2 Organisation und Behörden
 
@@ -61,10 +67,10 @@ verordnet:[^1]
 
 ###### Art. 5 Kantonales Amt für Gleichstellung und Familie
 
-<sup>1</sup> Das kantonale Amt für Gleichstellung und Familie (nachstehend: Amt) ist das Koordinationsorgan im Sinne des vorliegenden Gesetzes und hat insbesondere zur Aufgabe:
+<sup>1</sup> Das kantonale Amt für Gleichstellung und Familie (nachstehend: Amt) ist das Koordinationsorgan im Sinne des vorliegenden Gesetzes und der Istanbul-Konvention und hat insbesondere zur Aufgabe: \*
 
-- a) die vom Staatsrat und vom Departement anvertrauten Aufgaben zur Bekämpfung häuslicher Gewalt auszuführen;
-- b) vernetztes Arbeiten zu fördern und die effiziente Zusammenarbeit zwischen den verschiedenen Behörden und öffentlichen oder privaten Einrichtungen, welche häusliche Gewalt bekämpfen, zu unterstützen;
+- a) \* die ihm vom Staatsrat und vom Departement anvertrauten Aufgaben zur Bekämpfung häuslicher Gewalt auszuführen und auf kantonaler Ebene die nationalen Empfehlungen einzuführen;
+- b) \* vernetztes Arbeiten zu fördern und die effiziente Zusammenarbeit zwischen den verschiedenen Behörden und öffentlichen oder privaten Institutionen, die häusliche Gewalt bekämpfen, zu unterstützen;
 - c) bei der Ausarbeitung von Gesetzesentwürfen und bei wichtigen Entscheiden in Sachen Bekämpfung häuslicher Gewalt mitzuarbeiten;
 - d) Präventions- und Sensibilisierungsprogramme einzuführen;
 - e) im Rahmen seiner ordentlichen Finanzkompetenzen finanzielle Hilfen zu gewähren;
@@ -72,19 +78,19 @@ verordnet:[^1]
 
 <sup>2</sup> Der Staatsrat legt seine Aufgaben und Kompetenzen auf dem Verordnungsweg fest.
 
-###### Art. 6 Kantonale Konsultativkommission gegen häusliche Gewalt
+###### Art. 6 Kantonale Konsultativkommission zur Bekämpfung häuslicher Gewalt \*
 
-<sup>1</sup> Der Staatsrat ernennt eine kantonale Konsultativkommission gegen häusliche Gewalt (nachstehend: Kommission), welche sich aus 9 bis 15 Mitgliedern aus den von der Thematik betroffenen Berufsgruppen zusammensetzt.
+<sup>1</sup> Der Staatsrat ernennt eine kantonale Konsultativkommission zur Bekämpfung häuslicher Gewalt (nachstehend: Kommission), bestehend aus Personen, welche die von der Thematik betroffenen Kreise vertreten. \*
 
 <sup>2</sup> Die Kommission hat zur Aufgabe, das Amt zu unterstützen, insbesondere indem sie eine Vormeinung zu Projekten abgibt und Empfehlungen ausarbeitet.
 
 <sup>3</sup> Der Staatsrat legt die Zusammensetzung, die Zuständigkeiten und die Funktionsweise der Kommission auf dem Verordnungsweg fest.
 
-###### Art. 7 Regionale Gruppen gegen häusliche Gewalt
+###### Art. 7 Regionale Gruppen zur Bekämpfung häuslicher Gewalt \*
 
-<sup>1</sup> Der Staatsrat ernennt auf Vorschlag der Kommission die Mitglieder von drei regionalen Gruppen gegen häusliche Gewalt (nachstehend: regionale Gruppen), welche sich aus Fachpersonen zusammensetzen, die beruflich mit von häuslicher Gewalt betroffenen Personen arbeiten. Er kann seine Zuständigkeit an das Amt delegieren.
+<sup>1</sup> Der Staatsrat ernennt die Mitglieder von drei regionalen Gruppen zur Bekämpfung häuslicher Gewalt (nachstehend: regionale Gruppen), die aus Fachpersonen bestehen, die beruflich mit von häuslicher Gewalt betroffenen Personen arbeiten. Er kann seine Zuständigkeit an das Amt delegieren. \*
 
-<sup>2</sup> Sie haben insbesondere zur Aufgabe, koordinierte Interventionsstrategien zu entwickeln und die Fachpersonen multidisziplinär zu unterstützen.
+<sup>2</sup> Die regionalen Gruppen haben insbesondere zur Aufgabe, koordinierte Interventionsstrategien zu entwickeln und die Fachpersonen multidisziplinär zu unterstützen. \*
 
 <sup>3</sup> Der Staatsrat legt die Zusammensetzung, die Zuständigkeiten und die Funktionsweise der regionalen Gruppen auf dem Verordnungsweg fest.
 
@@ -96,26 +102,33 @@ verordnet:[^1]
 
 # 3 Zusammenarbeit zwischen Behörden
 
-###### Art. 9 Risikoeinschätzung und koordiniertes Bedrohungsmanagement
+###### Art. 9 Informationsaustausch und Früherkennung von Risiken \*
 
-<sup>1</sup> Das Departement achtet darauf, dass eine Risikoeinschätzung und ein koordiniertes Bedrohungsmanagement gewährleistet sind.
+<sup>1</sup> Die Mitarbeitenden der Dienststellen des Staates und der nachstehend aufgeführten Partner, die in der Ausübung ihrer Funktionen Situationen häuslicher Gewalt bearbeiten, können Informationen austauschen, einschliesslich Personendaten und besonders schützenswerter Daten, um die Situation zu beurteilen, Gewalthandlungen frühzeitig zu erkennen und die von häuslicher Gewalt betroffenen Personen koordiniert zu betreuen. Die Partner sind: \*
 
-<sup>2</sup> Wer in der Ausübung seiner amtlichen Funktion ein erhöhtes Risiko zum Begehen einer Tat von häuslicher Gewalt, die eine Person gefährdet, feststellt, muss dies der zuständigen Kindes- und Erwachsenenschutzbehörde (nachstehend: KESB) melden, die unverzüglich das Amt informiert. Diese Personen sind vom Amtsgeheimnis entbunden.
+- a) \* die Gemeinden und die anderen öffentlich-rechtlichen Körperschaften sowie die öffentlich-rechtlichen Anstalten;
+- b) \* die für die Ausführung der straf- und zivilrechtlichen Gerichts- und Verwaltungsbehörden;
+- c) \* die privaten Einrichtungen, wenn sie öffentlich-rechtliche Aufgaben erfüllen;
+- d) \* die Gesundheitsfachpersonen und die Partner aus dem präklinischen Bereich.
 
-<sup>3</sup> Wer in der Ausübung seines Berufs ein solches Risiko feststellt, kann dies der zuständigen KESB melden, die unverzüglich das Amt informiert. Diese Personen sind vom Berufsgeheimnis entbunden.
+<sup>2</sup> Die Angestellten im Sinne des Gesetzes über das Personal des Staates Wallis (kGPers) und die Mitglieder der Behörden sind von ihrem Amtsgeheimnis entbunden. \*
 
-<sup>4</sup> Besteht ein erhöhtes Risiko, dass eine Tat von häuslicher Gewalt begangen wird, die eine Person gefährdet, kann das Amt im Einvernehmen mit der zuständigen KESB:
+<sup>3</sup> Die Personendaten und besonders schützenswerten Daten werden gemäss eidgenössischer und kantonaler Datenschutzgesetzgebung bearbeitet. \*
 
-- a) von der zuständigen KESB und den betroffenen Stellen alle nützlichen Informationen für das koordinierte Management des Falles verlangen;
-- b) eine Fallbesprechung einberufen, indem die zuständige KESB sowie die vom besagten Fall betroffenen Stellen und Fachpersonen eingeladen werden, um die Risiken einzuschätzen und sich zu vergewissern, dass koordinierte Massnahmen ergriffen werden.
+<sup>3<sup>bis</sup></sup> Die Gesundheitsfachpersonen sind unter den vom Gesundheitsgesetz (GG) vorgegebenen Bedingungen von ihrem Berufsgeheimnis entbunden. \*
 
-<sup>5</sup> Die Personen, die an der Besprechung eines Falls teilnehmen, sind vom Amts- oder Berufsgeheimnis entbunden, um die nötigen Informationen für die Risikoeinschätzung bekannt zu geben.
+<sup>4</sup> Die Bestimmungen des Bundesgesetzes über die Hilfe an Opfer von Straftaten und des Gesetzes über die Kantonspolizei sind vorbehalten. \*
 
-<sup>6</sup> Die für die Risikoeinschätzung und das koordinierte Management des Falles gesammelten Personendaten und besonders schützenswerten Daten werden vom Amt gemäss der eidgenössischen und kantonalen Datenschutzgesetzgebung behandelt.
+- a) \* …
+- b) \* …
 
-<sup>7</sup> Die Bestimmungen des Bundesgesetzes über die Hilfe an Opfer von Straftaten sind vorbehalten.
+<sup>5</sup> In Fällen, in denen eine eingehende Risikoeinschätzung erforderlich ist, können die von der Situation betroffenen Dienststellen des Staates und Partner die für das Bedrohungsmanagement zuständige Einheit der Kantonspolizei beiziehen. \*
 
-<sup>8</sup> Der Staatsrat legt das anwendbare Verfahren auf dem Verordnungsweg fest.
+<sup>6</sup> Die für häusliche Gewalt und für das Bedrohungsmanagement zuständigen Departemente sorgen dafür, dass die Behörden und Fachstellen für die Früherkennung und ein gemeinsames Verständnis des Bedrohungsmanagements geschult werden. \*
+
+<sup>7</sup> Der Staatsrat legt die Anwendungsmodalitäten auf dem Verordnungsweg fest. \*
+
+<sup>8</sup> … \*
 
 ###### Art. 10 Auskunftsrecht
 
@@ -125,9 +138,13 @@ verordnet:[^1]
 
 ###### Art. 11 Gemeinde- und Kantonspolizei
 
-<sup>1</sup> Wenn die Gemeindepolizei in Situationen von häuslicher Gewalt eingreift, welche von Amtes wegen verfolgt werden, verständigt sie unverzüglich die Kantonspolizei.
+<sup>1</sup> Wenn die Gemeindepolizei in Situationen häuslicher Gewalt eingreift, verständigt sie in jedem Fall die Kantonspolizei. Bei der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) wird Meldung erstattet. \*
 
 <sup>2</sup> Bei Interventionen, die auf Antrag hin verfolgt werden, lässt sie der Kantonspolizei eine Kopie des Interventionsberichts zukommen.
+
+###### Art. 11a \* Informationsaustausch zwischen den straf- und zivilrechtlichen Gerichts- und Verwaltungsbehörden
+
+<sup>1</sup> Die straf- und zivilrechtlichen Gerichts- und Verwaltungsbehörden tauschen auf Anfrage hin die nötigen Informationen aus, um den Schutz der gewaltbetroffenen Personen und den reibungslosen Ablauf der Ermittlung zu gewährleisten sowie das Risiko von Wiederholungstaten zu reduzieren.
 
 # 4 Massnahmen
 
@@ -147,67 +164,77 @@ verordnet:[^1]
 
 ###### Art. 14 Ausbildung
 
-<sup>1</sup> Das Amt unterstützt die Aus- und Weiterbildung der Fachpersonen, die mit von häuslicher Gewalt betroffenen Personen in Kontakt sind.
+<sup>1</sup> Das Amt unterstützt die Aus- und Weiterbildung in den Fachkreisen, die mit von häuslicher Gewalt betroffenen Personen zu tun haben. \*
 
-###### Art. 15 Betreuung der Opfer
+<sup>2</sup> Die Frage der Bekämpfung häuslicher Gewalt wird in die Schulungen der betroffenen Fachkreise integriert, für die der Kanton zuständig ist oder die sein Personal betreffen. \*
 
-<sup>1</sup> Die für häusliche Gewalt, für das Sozialwesen und für die Jugend zuständigen Departemente achten darauf, dass das zur Verfügung stehende Angebot an notfallmässigen Aufnahme- und Betreuungseinrichtungen für Opfer und deren Kinder dem Bedarf entspricht.
+<sup>3</sup> Der Staatsrat präzisiert auf dem Verordnungsweg die betroffenen Fachkreise. \*
+
+###### Art. 15 Betreuung der gewaltbetroffenen Personen \*
+
+<sup>1</sup> Die für häusliche Gewalt, für das Sozialwesen und für die Jugend zuständigen Departemente sorgen dafür, dass das zur Verfügung stehende Angebot an notfallmässigen Aufnahme- und Betreuungseinrichtungen für gewaltbetroffene Personen, Erwachsene oder Kinder, dem Bedarf entspricht. \*
 
 <sup>2</sup> Zu diesem Zweck können sie öffentlichen oder privaten Organisationen Leistungsaufträge erteilen.
 
-<sup>3</sup> Das für die Gesundheit zuständige Departement achtet darauf, dass eine spezifische Betreuung im Spitalbereich gewährleistet ist.
+<sup>3</sup> Das für die Gesundheit zuständige Departement sorgt dafür, dass eine spezifische Betreuung im Spitalbereich gewährleistet ist. \*
 
 ###### Art. 16 Schutz des Kindes
 
-<sup>1</sup> Das für die Jugend zuständige Departement ergreift die notwendigen Massnahmen zum Schutz von Kindern, die in Situationen von häuslicher Gewalt involviert sind, im Einklang mit dem Jugendgesetz.
+<sup>1</sup> Ein Kind, ob es häusliche Gewalt erfährt oder miterlebt, ist ein Opfer und muss geschützt werden, auch nach der Trennung seiner Eltern. \*
 
-###### Art. 17 Ausweisung des Urhebers
+<sup>2</sup> Nach jedem Polizeieinsatz wegen häuslicher Gewalt, bei dem Kinder mitbetroffen sind, wird bei der zuständigen KESB Meldung erstattet. \*
 
-<sup>1</sup> Der diensthabende Beamte der Kantonspolizei ist die zuständige Behörde im Sinne von Artikel 28b des Schweizerischen Zivilgesetzbuches (ZGB), um die sofortige Ausweisung des Urhebers aus der gemeinsamen Wohnung anzuordnen.
+<sup>3</sup> Die straf- und zivilrechtlichen Gerichts- und Verwaltungsbehörden tauschen auf Anfrage hin die nötigen Informationen aus, um den Schutz der gewaltbetroffenen Kinder und den reibungslosen Ablauf der Ermittlung zu gewährleisten sowie das Risiko von Wiederholungstaten zu reduzieren. \*
 
-<sup>2</sup> Lebt ein Kind im Familienkreis, informiert die Kantonspolizei die kantonale Dienststelle für die Jugend, wenn es das Interesse des Kindes erfordert.
+###### Art. 17 Ausweisung der mutmasslich gewaltausübenden Person \*
+
+<sup>1</sup> Der diensthabende Beamte der Kantonspolizei ist die zuständige Behörde im Sinne von Artikel 28b des Schweizerischen Zivilgesetzbuches (ZGB), um die sofortige Ausweisung der Person, die mutmasslich Gewalt ausgeübt hat, aus der gemeinsamen Wohnung anzuordnen. Er kann zusätzlich zur Ausweisung oder unabhängig davon ein Kontakt- und Rayonverbot aussprechen. \*
+
+<sup>2</sup> Der Entscheid wird unter Androhung der in Artikel 292 des Schweizerischen Strafgesetzbuches (StGB) vorgesehenen Strafe ausgesprochen. \*
 
 <sup>3</sup> Der Staatsrat legt das anwendbare Verfahren auf dem Verordnungsweg fest.
 
-###### Art. 18 Sozialtherapeutisches Gespräch
+###### Art. 18 Obligatorische sozialtherapeutische Gespräche \*
 
-<sup>1</sup> Die im Sinne von Artikel 28b ZGB ausgewiesene Person ist verpflichtet, innerhalb von drei Werktagen seit Zustellung des Ausweisungsentscheids mit einer zur Betreuung von Urhebern häuslicher Gewalt befugten Organisation oder Fachperson Kontakt aufzunehmen und ein Gespräch zu vereinbaren.
+<sup>1</sup> Die im Sinne von Artikel 17 des vorliegenden Gesetzes von der Polizei ausgewiesene oder einer zivilgerichtlich ausgesprochenen Schutzmassnahme im Sinne von Artikel 28b ZGB unterstellte Person ist zu mindestens drei Gesprächen bei einer zur Betreuung von gewaltausübenden Personen befugten Organisation verpflichtet. \*
 
-<sup>2</sup> Sie ist verpflichtet, zu diesem Gespräch zu erscheinen. Diese Pflicht wird im Ausweisungsentscheid unter Androhung der in Artikel 292 des Schweizerischen Strafgesetzbuches vorgesehenen Strafe erwähnt.
+<sup>2</sup> Die gewaltausübende Person ist verpflichtet, zu diesen Gesprächen zu erscheinen. Diese Pflicht wird im Entscheid unter Androhung der in Artikel 292 StGB vorgesehenen Strafe erwähnt. \*
 
-<sup>3</sup> Das Gespräch zielt darauf ab, der ausgewiesenen Person bei der Einschätzung ihrer Situation behilflich zu sein. Sie erhält bei dieser Gelegenheit sozialtherapeutische Informationen.
+<sup>3</sup> Die Gespräche sollen der gewaltausübenden Person helfen, ihre Situation einzuschätzen und damit zu beginnen darauf hinzuarbeiten, das gewalttätige Verhalten abzulegen. Sie erhält bei dieser Gelegenheit sozialtherapeutische Informationen. \*
 
-<sup>4</sup> Die Kosten des sozialtherapeutischen Gesprächs gehen zulasten des Urhebers, mit Ausnahme von Fällen, die in der Verordnung festgelegt sind. Subsidiär kann das Departement die Leistung finanzieren.
+<sup>4</sup> Grundsätzlich übernimmt das für häusliche Gewalt zuständige Departement die Kosten für die ersten drei sozialtherapeutischen Gespräche. Die folgenden Gespräche können je nach finanzieller Situation der gewaltausübenden Person subventioniert werden. Der Staatsrat regelt die Subventionsbedingungen auf dem Verordnungsweg. \*
 
 <sup>5</sup> Das Departement kann öffentlichen oder privaten Organisationen Leistungsaufträge erteilen.
 
-<sup>6</sup> Der Staatsrat erstellt die Liste der Organisationen und Fachpersonen, die zur Betreuung von Urhebern häuslicher Gewalt befugt sind und legt das anwendbare Verfahren auf dem Verordnungsweg fest.
+<sup>6</sup> Der Staatsrat erstellt die Liste der Organisationen und Fachpersonen, die zur Betreuung von mutmasslich gewaltausübenden Personen befugt sind, und legt das anwendbare Verfahren auf dem Verordnungsweg fest. \*
 
-###### Art. 19 Betreuung der Urheber
+###### Art. 19 Betreuung der gewaltausübenden Personen \*
 
-<sup>1</sup> Die für häusliche Gewalt, für die Gesundheit und für das Sozialwesen zuständigen Departemente achten darauf, dass die notwendigen Massnahmen zur Betreuung von Urhebern häuslicher Gewalt ergriffen werden.
+<sup>1</sup> Die für häusliche Gewalt, für die Gesundheit und für das Sozialwesen zuständigen Departemente sorgen dafür, dass die notwendigen Massnahmen zur Betreuung gewaltausübender Personen ergriffen werden. \*
 
-<sup>2</sup> Sie achten insbesondere darauf, dass das Angebot an Notunterkünften für ausgewiesene Personen im Sinne von Artikel 28b ZGB und therapeutischer Betreuung dem Bedarf entspricht.
+<sup>2</sup> Sie achten insbesondere darauf, dass das Angebot an Notunterkünften für im Sinne von Artikel 28b ZGB ausgewiesene Personen und das Angebot an therapeutischer Betreuung dem Bedarf entspricht. \*
 
 ###### Art. 20 Betreuung bei innerfamiliärer Gewalt
 
-<sup>1</sup> Um eine spezialisierte Betreuung der Familien zu gewährleisten, achten die für häusliche Gewalt, für die Gesundheit und für die Jugend zuständigen Departemente darauf, dass das Angebot an Familientherapien dem Bedarf entspricht.
+<sup>1</sup> Um eine spezialisierte Betreuung der Familien zu gewährleisten, achten die für häusliche Gewalt, für die Gesundheit und für die Jugend zuständigen Departemente darauf, dass das Angebot an Familientherapien dem Bedarf entspricht. \*
 
-###### Art. 21 Finanzierung der Betreuung der Urheber und der spezialisierten Betreuung der Familien
+###### Art. 21 Finanzierung der Betreuung der gewaltausübenden Personen und der spezialisierten Betreuung der Familien \*
 
-<sup>1</sup> Alle Kosten der Massnahmen, die in den Artikeln 19 und 20 vorgesehen sind, und die nicht durch das eidgenössische Krankenversicherungsgesetz (KVG) gedeckt werden, gehen zulasten der Begünstigten.
+<sup>1</sup> Der Staat unterstützt die in den Artikeln 19 und 20 vorgesehenen Massnahmen finanziell, wenn es sich um Leistungen handelt, die nicht durch das KVG gedeckt sind. \*
 
-<sup>2</sup> Der Staat kann diese Massnahmen unterstützen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Hierzu können die für häusliche Gewalt, für die Gesundheit, das Sozialwesen und die Jugend zuständigen Departemente öffentlichen oder privaten Organisationen Leistungsaufträge erteilen.
+<sup>3</sup> Hierzu können die für häusliche Gewalt, für die Gesundheit, das Sozialwesen und die Jugend zuständigen Departemente öffentlichen oder privaten Organisationen Leistungsaufträge erteilen. \*
 
-<sup>4</sup> Der Staatsrat legt das anwendbare Verfahren auf dem Verordnungsweg fest.
+<sup>4</sup> Der Staatsrat legt die Ausführungsmodalitäten auf dem Verordnungsweg fest. \*
 
-###### Art. 22 Ereignisregister
+###### Art. 22 Datenerfassung zu statistischen Zwecken \*
 
-<sup>1</sup> Zur Ermöglichung der Identifizierung und zur Umsetzung von nützlichen und effizienten Massnahmen führt das Amt ein zentralisiertes und anonymes Register der Ereignisse von häuslicher Gewalt. Es koordiniert die Erhebung und Bearbeitung der Daten.
+<sup>1</sup> Um die Identifizierung und Umsetzung nützlicher und effizienter Massnahmen zu ermöglichen, organisiert das Amt die zentralisierte und anonyme Erfassung der Daten zu häuslicher Gewalt. Es koordiniert das Sammeln und die Bearbeitung der Informationen. Die gesammelten Daten werden periodisch veröffentlicht. \*
 
-<sup>2</sup> Die öffentlichen oder privaten Institutionen, die Kontakt zu Personen haben, die von häuslicher Gewalt betroffen sind, müssen die notwendigen Daten an das Ereignisregister übermitteln.
+<sup>2</sup> Die öffentlichen oder privaten Institutionen, die mit von häuslicher Gewalt betroffenen Personen zu tun haben, müssen die zur Führung der Statistik notwendigen Daten übermitteln. \*
+
+<sup>2<sup>bis</sup></sup> Die AHV-Nummer kann verwendet werden, um Quer- und Längsschnittstudien durchzuführen, mit denen insbesondere die Funktionsweise des gesamten Betreuungsnetzwerks evaluiert werden kann; dies unter Einhaltung der Datenschutznormen aus der kantonalen und eidgenössischen Gesetzgebung. \*
 
 <sup>3</sup> Der Staatsrat legt die Liste der betroffenen öffentlichen oder privaten Institutionen auf dem Verordnungsweg fest.
 
@@ -240,11 +267,139 @@ CSW BO/Abl. 4/2016, 39/2016
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 18.12.2015 | 01.01.2017 | Erlass | Erstfassung | BO/Abl. 4/2016, 39/2016 |
+| 14.11.2024 | 01.11.2025 | Ingress | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 1 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 1 Abs. 2 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 1 Abs. 3 | eingefügt | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 1 Abs. 4 | eingefügt | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 2 Abs. 1, a) | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 2 Abs. 1, b) | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 5 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 5 Abs. 1, a) | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 5 Abs. 1, b) | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 6 | Titel geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 6 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 7 | Titel geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 7 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 7 Abs. 2 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 | Titel geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 1, a) | eingefügt | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 1, b) | eingefügt | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 1, c) | eingefügt | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 1, d) | eingefügt | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 2 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 3 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 4 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 4, a) | aufgehoben | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 4, b) | aufgehoben | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 5 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 6 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 7 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 Abs. 8 | aufgehoben | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 11 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 11a | eingefügt | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 14 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 14 Abs. 2 | eingefügt | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 14 Abs. 3 | eingefügt | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 15 | Titel geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 15 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 15 Abs. 3 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 16 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 16 Abs. 2 | eingefügt | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 16 Abs. 3 | eingefügt | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 17 | Titel geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 17 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 17 Abs. 2 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 18 | Titel geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 18 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 18 Abs. 2 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 18 Abs. 3 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 18 Abs. 4 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 18 Abs. 6 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 19 | Titel geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 19 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 19 Abs. 2 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 20 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 21 | Titel geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 21 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 21 Abs. 2 | aufgehoben | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 21 Abs. 3 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 21 Abs. 4 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 22 | Titel geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 22 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 22 Abs. 2 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 22 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2025-104 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 18.12.2015 | 01.01.2017 | Erstfassung | BO/Abl. 4/2016, 39/2016 |
+| Ingress | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 1 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 1 Abs. 2 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 1 Abs. 3 | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
+| Art. 1 Abs. 4 | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
+| Art. 2 Abs. 1, a) | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 2 Abs. 1, b) | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 5 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 5 Abs. 1, a) | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 5 Abs. 1, b) | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 6 | 14.11.2024 | 01.11.2025 | Titel geändert | RO/AGS 2025-104 |
+| Art. 6 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 7 | 14.11.2024 | 01.11.2025 | Titel geändert | RO/AGS 2025-104 |
+| Art. 7 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 7 Abs. 2 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 9 | 14.11.2024 | 01.11.2025 | Titel geändert | RO/AGS 2025-104 |
+| Art. 9 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 9 Abs. 1, a) | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
+| Art. 9 Abs. 1, b) | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
+| Art. 9 Abs. 1, c) | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
+| Art. 9 Abs. 1, d) | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
+| Art. 9 Abs. 2 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 9 Abs. 3 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 9 Abs. 3<sup>bis</sup> | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
+| Art. 9 Abs. 4 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 9 Abs. 4, a) | 14.11.2024 | 01.11.2025 | aufgehoben | RO/AGS 2025-104 |
+| Art. 9 Abs. 4, b) | 14.11.2024 | 01.11.2025 | aufgehoben | RO/AGS 2025-104 |
+| Art. 9 Abs. 5 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 9 Abs. 6 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 9 Abs. 7 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 9 Abs. 8 | 14.11.2024 | 01.11.2025 | aufgehoben | RO/AGS 2025-104 |
+| Art. 11 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 11a | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
+| Art. 14 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 14 Abs. 2 | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
+| Art. 14 Abs. 3 | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
+| Art. 15 | 14.11.2024 | 01.11.2025 | Titel geändert | RO/AGS 2025-104 |
+| Art. 15 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 15 Abs. 3 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 16 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 16 Abs. 2 | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
+| Art. 16 Abs. 3 | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
+| Art. 17 | 14.11.2024 | 01.11.2025 | Titel geändert | RO/AGS 2025-104 |
+| Art. 17 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 17 Abs. 2 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 18 | 14.11.2024 | 01.11.2025 | Titel geändert | RO/AGS 2025-104 |
+| Art. 18 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 18 Abs. 2 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 18 Abs. 3 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 18 Abs. 4 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 18 Abs. 6 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 19 | 14.11.2024 | 01.11.2025 | Titel geändert | RO/AGS 2025-104 |
+| Art. 19 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 19 Abs. 2 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 20 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 21 | 14.11.2024 | 01.11.2025 | Titel geändert | RO/AGS 2025-104 |
+| Art. 21 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 21 Abs. 2 | 14.11.2024 | 01.11.2025 | aufgehoben | RO/AGS 2025-104 |
+| Art. 21 Abs. 3 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 21 Abs. 4 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 22 | 14.11.2024 | 01.11.2025 | Titel geändert | RO/AGS 2025-104 |
+| Art. 22 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 22 Abs. 2 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 22 Abs. 2<sup>bis</sup> | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
 
-[^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
+[^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
