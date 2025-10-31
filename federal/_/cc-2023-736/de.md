@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/736"
 title: "Verordnung vom 8. November 2023 über die Personensicherheitsprüfungen (VPSP)"
 short: "VPSP"
 lang: "de"
-version: "2025-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/736/20250415/de/xml/fedlex-data-admin-ch-eli-cc-2023-736-20250415-de-xml.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/736/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2023-736-20251101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Personensicherheitsprüfungen
 
 (VPSP)
 
-vom 8. November 2023 (Stand am 15. April 2025)
+vom 8. November 2023 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -564,7 +564,7 @@ Anhang 1
 
 (Art. 3 Abs. 1 Bst. a)
 
-# Funktionen der Bundesverwaltung, die einer Personensicherheitsprüfung nach ISG unterstehen
+# Funktionen der Bundesverwaltung, die einer Personensicherheitsprüfung nach dem ISG unterstehen[^43]
 
 Wird nicht veröffentlicht
 
@@ -585,275 +585,615 @@ Anhang 3
 
 # Funktionen der Bundesverwaltung, die einer Prüfung der Vertrauenswürdigkeit nach dem BPG unterstehen
 
-## 1. in der Prüfstufe «Grundsicherheitsprüfung»:
+Legende <br>GSP: Grundsicherheitsprüfung <br>ESP: Erweiterte Personensicherheitsprüfung
 
-| Verwaltungseinheit | Funktion | Grundsicherheitsprüfung <br>(Art. 11 Abs. 1 VPSP) |  |  |
-|---|---|---|---|---|
-|  |  | Bst. a | Bst. b | Bst. c |
-| 1. Bundeskanzlei |  |  |  |  |
-| *keine* |  |  |  |  |
-| 2. EDA |  |  |  |  |
-| Staatssekretariat, <br>Auslandsvertretungen | Karriere Diplomatie | x |  |  |
-|  | Karriere KBF | x |  |  |
-|  | Karriere Internationale Zusammenarbeit | x |  |  |
-|  | Fachpersonal versetzbar | x |  |  |
-| 3. EDI |  |  |  |  |
-| *keine* |  |  |  |  |
-| 4. EJPD |  |  |  |  |
-| BJ, <br>Auslieferung | Co-Chef/in AUSL |  |  | x |
-|  | FV internationale Personenfahndungen |  |  | x |
-|  | Jurist/in |  |  | x |
-|  | Sachbearbeiter/in |  |  | x |
-|  | Sekretär/in |  |  | x |
-|  | Stv. Chef/in AUSL |  |  | x |
-| BJ, <br>DB internationale Rechtshilfe | Chef/in IRH, Vizedirektorin |  |  | x |
-|  | Direktionsbereichsassistent/in |  |  | x |
-|  | Verbindungsstaatsanwalt/-anwältin Eurojust |  |  | x |
-| BJ, <br>Internationale Verträge | Chef/in INTV |  |  | x |
-|  | Jurist/in |  |  | x |
-|  | Stv. Chef/in INTV |  |  | x |
-| BJ, <br>Rechtshilfe I | Chef/in RH I |  |  | x |
-|  | Stv. Chef/in RH I |  |  | x |
-|  | Expert/in Wirtschaft und Finanzen |  |  | x |
-|  | Jurist/in |  |  | x |
-|  | Sachbearbeiter/in, Assistent/in |  |  | x |
-| BJ, <br>Rechtshilfe II | Chef/in RH II, Stv. Chef/in IRH |  |  | x |
-|  | Stv. Chef/in RH II |  |  | x |
-|  | Fachverantwortliche/r Rechtshilfeersuchen |  |  | x |
-|  | Jurist/in |  |  | x |
-|  | Sekretär/in |  |  | x |
-| BJ, <br>Internationaler <br>Menschenrechtsschutz | Chef/in IMRS / Agent du Gouvernement | x |  |  |
-| BJ, <br>Trova Services (TS) | Aushilfe |  |  | x |
-|  | Fachspezialist/in TROVA I |  |  | x |
-|  | Fachspezialist/in TROVA II |  |  | x |
-|  | Leiter/in TS |  |  | x |
-|  | Sachbearbeiter/in |  |  | x |
-|  | Stv. Leiter/in TS/Fachspezialist/in TRIVA II |  |  | x |
-| BJ, <br>Infostar | Chef/in FIS |  |  | x |
-|  | Sachbearbeiter/in II |  |  | x |
-|  | Stv. Leiter/in FIS, Anforderungsmanager |  |  | x |
-| BJ,<br>Strafregister | Chef/in SSR |  |  | x |
-|  | Stv. Chef/in SSR |  |  | x |
-|  | Jurist/in |  |  | x |
-|  | Sachbearbeiter/in I VOSTRA |  |  | x |
-|  | Sachbearbeiter/in II VOSTRA |  |  | x |
-|  | Sekretär/in |  |  | x |
-|  | Spezialist/in I VOSTRA |  |  | x |
-|  | Spezialist/in II VOSTRA |  |  | x |
-| BJ, <br>Rechtsinformatik | Anwendungsverantwortlich/r VOSTRA |  |  | x |
-|  | Anwendungsverantwortlich/r VOSTRA Schnittstellen |  |  | x |
-| 5. VBS |  |  |  |  |
-| *keine* |  |  |  |  |
-| 6. EFD |  |  |  |  |
-| EFV, <br>Bundestresorerie | Mitarbeitende Frontoffice Tresorerie |  | x |  |
-|  | Mitarbeitende Backoffice Tresorerie |  | x |  |
-|  | Mitarbeitende Sparkasse Bundespersonal |  | x |  |
-| EFV, <br>Finanz- und Rechnungswesen Bund | Leiter/in Zentrales Rechnungswesen |  | x |  |
-|  | Mitarbeitende Zahlungsmanagement |  | x |  |
-| EFV, <br>Swissmint | Geschäftsleiter/in |  | x |  |
-|  | Leiter/in Managementsysteme |  | x |  |
-|  | Leiter/in Marketing/Verkauf |  | x |  |
-|  | Fachspezialist/in Administration / Marketing |  | x |  |
-|  | Fachspezialist/in Münzdesign / Gravieratelier |  | x |  |
-|  | Leiter/in Technik |  | x |  |
-|  | Fachspezialist/in Werkzeugherstellung |  | x |  |
-|  | Fachspezialist Produktion |  | x |  |
-| EPA, <br>Finanzdienst | Leiter/in Finanzdienst |  | x |  |
-| BAZG, <br>P+S, | Chef/in Planung & Steuerung |  |  | x |
-| BAZG, <br>P+S, Programme/<br>DaziT/Informatik | Chef/in ICT COO |  |  | x |
-| BAZG, <br>P+S, <br>Unternehmensentwicklung und Portfoliomanagement | Chef/in Unternehmensentwicklung und Portfoliomanagement, CIO |  |  | x |
-|  | Datenschutzbeauftragte/r BAZG |  |  | x |
-|  | Informationssicherheitsbeauftragte/r BAZG (ISBO) |  |  | x |
-| BAZG. <br>Grundlagen | Chef/in Grundlagen |  |  | x |
-| BAZG, <br>Grundlagen, <br>Führungsunterstützung | Chef/in Führungsunterstützung |  |  | x |
-| BAZG, <br>Grundlagen, Grenzsicherheit | Chef/in Grenzsicherheit |  |  | x |
-|  | Chef/in Personensicherheit & nat. Sicherheitszusammenarbeit |  |  | x |
-|  | Fachspezialist/in Personensicherheit <br>& nat. Sicherheitszusammenarbeit |  |  | x |
-|  | Chef/in Grenzkontrollsysteme |  |  | x |
-|  | Fachspezialist/in <br>Grenzkontrollsysteme |  |  | x |
-|  | Chef/in Warensicherheit |  |  | x |
-|  | Experte/Expertin Frontex Attaché | x |  | x |
-| BAZG, <br>Risikoanalyse und Analytik, Business Intelligence/<br>Analytics | Chef/in Business Intelligence & Analytics |  |  | x |
-| BAZG, <br>Risikoanalyse und Analytik, Datenservice | Chef/in Datenservices |  |  | x |
-| BAZG, <br>Risikoanalyse und Analytik, Information und Lage | Chef/in Information und Lage und Stv. |  |  | x |
-|  | Chef/in Informationsmanagement |  |  | x |
-|  | Fachexperte/-expertin Informationsmanagement |  |  | x |
-|  | Chef/in Lage und Stv. |  |  | x |
-|  | Fachexperte/-expertin Lage |  |  | x |
-|  | Chef/in Nachrichtennetzwerk |  |  | x |
-|  | Attaché/e BAZG | x |  | x |
-|  | Verbindungsoffizier/in fedpol |  |  | x |
-|  | Verbindungsoffizier/in Nachrichtennetzwerk |  |  | x |
-|  | Verbindungsoffizier/in NDB |  |  | x |
-| BAZG, <br>Risikoanalyse und Analytik, Risikoanalyse | Chef/in Risikoanalyse und Analytik |  |  | x |
-|  | Chef/in Risikoanalyse |  |  | x |
-|  | Chef/in Money |  |  | x |
-|  | Fachexperte/-expertin Money |  |  | x |
-|  | Chef/in Security |  |  | x |
-|  | Fachexperte/-expertin Security |  |  | x |
-|  | Chef/in Safety |  |  | x |
-|  | Fachexperte/-expertin Safety |  |  | x |
-|  | Chef/in Risikoanalyse Regionalebene |  |  | x |
-|  | Fachspezialist/in Risikoanalyse Regionalebene |  |  | x |
-|  | Fachspezialist/in Risikoanalyse Regionalebene und Stv. |  |  | x |
-| BAZG, <br>StV | Chef/in Strafverfolgung |  |  | x |
-| BAZG, <br>StV, INVE | Chef/in Informationsgewinnung und Vorermittlung |  |  | x |
-|  | Fachexperte/-expertin Zoll- und Polizeikooperation |  |  | x |
-|  | Verbindungsattaché/e BAZG (Europol) | x |  | x |
-|  | Chef/in Informationsgewinnung |  |  | x |
-|  | Inspektor/in Digitalforensik |  |  | x |
-|  | Inspektor/in OSINT und <br>Netzwerkanalyse |  |  | x |
-|  | Chef/in Vorermittlung |  |  | x |
-|  | Chef/in Vorermittlung und Stv. |  |  | x |
-|  | Inspektor/in Vorermittlung |  |  | x |
-| BAZG, <br>StV, MEK | Chef/in Mobiles Einsatzkommando (MEK) Helvetia |  |  | x |
-|  | Stv. Chef/in MEK |  |  | x |
-|  | Chef/in Einsatzkoordination MEK |  |  | x |
-|  | Chef/in Gruppe MEK |  |  | x |
-|  | Equipenchef/in MEK |  |  | x |
-|  | Fachspezialist/in Observation MEK |  |  | x |
-|  | Chef/in Gruppe Technik MEK |  |  | x |
-|  | Fachspezialist/in Technik MEK |  |  | x |
-| BAZG, <br>StV, Zollfahndung | Chef/in Zollfahndung |  |  | x |
-|  | Chef/in Zollfahndung und Stv. |  |  | x |
-|  | Assistent/in Zollfahndung |  |  | x |
-|  | Chef/in Untersuchungsgruppe Zollfahndung |  |  | x |
-|  | Chef/in Untersuchungsgruppe Zollfahndung und Stv. |  |  | x |
-|  | Inspektor/in Zollfahndung |  |  | x |
-| BAZG, <br>USTÜ | Chef/in Unterstützung |  |  | x |
-| BAZG, <br>OP, Ebene Direktion | Chef/in Operationen |  |  | x |
-|  | Chef/in Stab Operationen |  |  | x |
-|  | Koordinator/in <br>Tiger/ Fox Operationen |  |  | x |
-| BAZG, <br>OP, Regionalebene | Chef/in Regionalebene RE |  |  | x |
-| BAZG, <br>OP, Lokalebene | Chef/in Lokalebene |  |  | x |
-| PUBLICA, <br>Buchhaltung | Fachspezialist/in Buchhaltung |  | x |  |
-|  | Stv. Leiter/in Buchhaltung |  | x |  |
-| PUBLICA, <br>Immobilien | Leiter/in Immobilien |  | x |  |
-|  | Stv. Leiter/in Immobilien |  | x |  |
-|  | Portfolio Manager |  | x |  |
-| PUBLICA, <br>Portfolio Management | Portfolio Manager |  | x |  |
-|  | Senior Portfolio Manager |  | x |  |
-| PUBLICA, <br>Private Markets | Private Markets Spezialist |  | x |  |
-| PUBLICA, <br>Operations, Risk & Compliance | Sachbearbeiter/in ORC |  | x |  |
-|  | Stv. Leiter/in ORC |  | x |  |
-| PUBLICA, <br>Asset Management | Leiter/in Asset Management |  | x |  |
-| 7. WBF |  |  |  |  |
-| SBFI | Detachierte | x |  |  |
-| SBFI,<br>Abteilung Raumfahrt | Leiter/in |  | x |  |
-|  | Gruppenleiter/in |  | x |  |
-|  | Wissenschaftliche/r Berater/in, <br>Programmverantwortliche/r |  | x |  |
-| 8. UVEK |  |  |  |  |
-| *keine* |  |  |  |  |
+## I. Bundeskanzlei (BK)
 
-## 2. in der Prüfstufe «erweiterte Personensicherheitsprüfung»:
+| Verwaltungseinheit | Funktion | GSP <br>Art. 11 Abs. 1 VPSP | ESP <br>Art. 11 Abs. 2 VPSP | Befragung | PSP BK |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | Bst. a | Bst. b | Bst. c | Bst. a | Bst. b | Bst. c | Bst. d | Bst. e | Bst. f | Art.19 Abs.2 |  |
+| Fachstelle PSP BK | Leiter/-in Fachstelle PSP BK |  |  |  |  |  |  |  |  | × | × |  |
+|  | Risk-Profiler/-in |  |  |  |  |  |  |  |  | × | × |  |
+| Bereich digitale Transformation und IKT-Lenkung DTI | Delegierte/-r des Bundesrats für digitale Transformation und IKT-Lenkung |  |  |  | × |  |  |  |  |  | × |  |
+| Bereich Bundesrat | Vizekanzler/-in |  |  |  | × |  |  |  |  |  | × |  |
+| Bereich Kommunikation und Strategie | Vizekanzler/-in |  |  |  | × |  |  |  |  |  | × |  |
 
-| Verwaltungseinheit | Funktion | Erweiterte Personensicherheitsprüfung <br>(Art. 11 Abs. 2 VPSP) | Befragung<br>(Art. 19 Abs. 2) |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|
-|  |  | Bst. a | Bst. b | Bst. c | Bst. d | Bst. e | Bst. f |  |
-| 1. Bundeskanzlei |  |  |  |  |  |  |  |  |
-| BK, <br>Fachstelle PSP | Leiter/in Fachstelle PSP BK |  |  |  |  |  | x | x |
-| BK, <br>Fachstelle PSP | Risk Profiler/in |  |  |  |  |  | x | x |
-| BK, <br>Bereich DTI | Delegierte/r des Bundesrats für digitale Transformation und IKT-Lenkung | x |  |  |  |  |  | x |
-| BK, <br>Bereich Bundesrat | Vizekanzler/in | x |  |  |  |  |  | x |
-| BK, <br>Bereich Kommunikation und Strategie | Vizekanzler/in | x |  |  |  |  |  | x |
-| 2. EDA |  |  |  |  |  |  |  |  |
-| Allgemein | Generalsekretär/in, <br>Staatssekretär/in und <br>Amtsdirektor/in | x |  |  |  |  |  | x |
-|  | Stv. Generalsekretär/in, <br>Stv. Staatssekretär/in und <br>Stv. Amtsdirektor/in |  | x |  |  |  |  | x |
-|  | Missionschef/in | x |  |  |  |  |  | x |
-| 3. EDI |  |  |  |  |  |  |  |  |
-| Allgemein | Generalsekretär/in und <br>Amtsdirektor/in | x |  |  |  |  |  | x |
-|  | Stv. Generalsekretär/in und <br>Stv. Amtsdirektor/in |  | x |  |  |  |  | x |
-| 4. EJPD |  |  |  |  |  |  |  |  |
-| Allgemein | Generalsekretär/in, <br>Staatssekretär/in und <br>Amtsdirektor/in | x |  |  |  |  |  | x |
-|  | Stv. Generalsekretär/in, <br>Stv. Staatssekretär/in und <br>Stv. Amtsdirektor/in |  | x |  |  |  |  | x |
-| Dienst ÜPF | Direktor/in |  |  | x |  |  |  |  |
-| SIR | Direktor/in |  |  | x |  |  |  |  |
-| IGE | Direktor/in |  |  | x |  |  |  |  |
-| RAB | Direktor/in |  |  | x |  |  |  |  |
-| METAS | Direktor/in |  |  | x |  |  |  |  |
-| 5. VBS |  |  |  |  |  |  |  |  |
-| Allgemein | Generalsekretär/in, <br>Staatssekretär/in und <br>Amtsdirektor/in | x |  |  |  |  |  | x |
-|  | Stv. Generalsekretär/in, <br>Stv. Staatssekretär/in und <br>Stv. Amtsdirektor/in |  | x |  |  |  |  | x |
-| SEPOS | Personal der Fachstelle PSP VBS |  |  |  |  |  | x | x |
-|  | Chef/in Steuerung und Koordination | x |  |  |  |  |  | x |
-| Gruppe V, <br>Armeestab (A Stab) | CdA | x |  |  |  |  |  | x |
-|  | Chef A Stab | x |  |  |  |  |  | x |
-|  | SC CdA | x |  |  |  |  |  | x |
-|  | SCOS | x |  |  |  |  |  | x |
-|  | C Armeeplanung / Stv C A Stab | x | x |  |  |  |  | x |
-|  | ZHSO CdA | x |  |  |  |  |  | x |
-|  | Projektleiter Kommando Cyber | x |  |  |  |  |  | x |
-|  | HSO Genfer Zentrum für<br>Sicherheitspolitik | x |  |  |  |  |  | x |
-|  | MA Spez Einsätze / MIL Ber C VBS | x |  |  |  |  |  | x |
-|  | Sen Mil Representative to NATO | x |  |  |  |  |  | x |
-|  | Chef Internationale Beziehungen V | x |  |  |  |  |  | x |
-|  | VA (HSO) | x |  |  |  |  |  | x |
-| Gruppe V,<br>Kommando Operationen <br>(Kdo Op) | Chef Kdo Op | x |  |  |  |  |  | x |
-|  | Stv. Chef Kdo Op | x | x |  |  |  |  | x |
-|  | Stabschef Kdo Op | x |  |  |  |  |  | x |
-|  | Chef MND & DPSA | x |  |  |  |  |  | x |
-|  | Kdt Heer | x |  |  |  |  |  | x |
-|  | Kdt Mechanisierte Brigade 1 | x |  |  |  |  |  | x |
-|  | Kdt Mechanisierte Brigade 4 | x |  |  |  |  |  | x |
-|  | Kdt Mechanisierte Brigade 11 | x |  |  |  |  |  | x |
-|  | Kdt Ter Div 1 | x |  |  |  |  |  | x |
-|  | Stv Kdt Ter Div 1 / Kdt PdG | x |  |  |  |  |  | x |
-|  | SC HQ / Chef Ausb Ter Div 1 | x |  |  |  |  |  | x |
-|  | Kdt Koord Stelle 1 | x |  |  |  |  |  | x |
-|  | Kdt Ter Div 2 | x |  |  |  |  |  | x |
-|  | Stv. Kdt Ter Div 2 | x |  |  |  |  |  | x |
-|  | Kdt Ter Div 3 | x |  |  |  |  |  | x |
-|  | Stv. Kdt Ter Div 3 | x |  |  |  |  |  | x |
-|  | Kdt Ter Div 4 | x |  |  |  |  |  | x |
-|  | Stv. Kdt Ter Div 4 | x |  |  |  |  |  | x |
-|  | Kdt LW | x |  |  |  |  |  | x |
-|  | Kdt Stv LW | x |  |  |  |  |  | x |
-|  | Kdt BODLUV Br 33 | x |  |  |  |  |  | x |
-|  | Kdt Militärpolizei | x |  |  |  |  |  | x |
-|  | Chief of Staff | x |  |  |  |  |  | x |
-|  | Delegationsleiter | x |  |  |  |  |  | x |
-| Gruppe V, <br>Logistikbasis <br>der Armee (LBA) | Chef/in LBA | x |  |  |  |  |  | x |
-|  | Stv. C LBA | x | x |  |  |  |  | x |
-|  | Chef Sanität / Oberfeldarzt | x |  |  |  |  |  | x |
-| Gruppe V, <br>Kommando Cyber (Kdo Cy) | C Kdo Cy | x |  |  |  |  |  | x |
-|  | Kdt FU Br 41 | x |  |  |  |  |  | x |
-| Gruppe V, <br>Kommando Ausbildung <br>(Kdo Ausb) | Kdt Generalstabsschule | x |  |  |  |  |  | x |
-|  | Kdt HKA / Stv C Ausbildung | x | x |  |  |  |  | x |
-|  | Kdt Militärakademie | x |  |  |  |  |  | x |
-|  | Kdt Zentralschule | x |  |  |  |  |  | x |
-|  | Kdt Lehrverband Genie/Rettung/ABC | x |  |  |  |  |  | x |
-|  | Kdt Lehrverband Logistik | x |  |  |  |  |  | x |
-|  | Kdt Lehrverband Panzer/Artillerie | x |  |  |  |  |  | x |
-|  | Chef Personelles der Armee | x |  |  |  |  |  | x |
-|  | Chef Kdo Ausbildung / Stv CdA | x | x |  |  |  |  | x |
-| AB-ND | Leiter/in der AB-ND |  |  | x |  |  |  |  |
-| 6. EFD |  |  |  |  |  |  |  |  |
-| Allgemein | Generalsekretär/in, <br>Staatssekretär/in und <br>Amtsdirektor/in | x |  |  |  |  |  | x |
-|  | Stv. Generalsekretär/in, <br>Stv. Staatssekretär/in und <br>Stv. Amtsdirektor/in |  | x |  |  |  |  | x |
-| EPA, <br>Personalwirtschaft | Leiter Pers Wirtschaft und Budgetierung |  |  |  | x |  |  |  |
-| EFK | Direktor/in |  |  | x |  |  |  |  |
-| PUBLICA | Direktor/in |  |  | x |  |  |  |  |
-| 7. WBF |  |  |  |  |  |  |  |  |
-| Allgemein | Generalsekretär/in, <br>Staatssekretär/in und <br>Amtsdirektor/in | x |  |  |  |  |  | x |
-|  | Stv. Generalsekretär/in, <br>Stv. Staatssekretär/in und <br>Stv. Amtsdirektor/in |  | x |  |  |  |  | x |
-| BLW | Ständig für das BLW im Ausland tätige <br>Personen |  |  |  | x |  |  |  |
-| SECO, <br>Direktion für <br>Standortförderung | Leiter/in | x |  |  |  |  |  | x |
-| ETH-Bereich, ETH-Rat | Präsident/in |  |  | x |  |  |  |  |
-| ETH-Bereich, ETH Zürich | Präsident/in |  |  | x |  |  |  |  |
-| ETH-Bereich, EPFL | Präsident/in |  |  | x |  |  |  |  |
-| ETH-Bereich, PSI | Direktor/in |  |  | x |  |  |  |  |
-| ETH-Bereich, EMPA | Direktor/in |  |  | x |  |  |  |  |
-| ETH-Bereich, WSL | Direktor/in |  |  | x |  |  |  |  |
-| ETH-Bereich, Eawag | Direktor/in |  |  | x |  |  |  |  |
-| 8. UVEK |  |  |  |  |  |  |  |  |
-| Allgemein | Generalsekretär/in, <br>Staatssekretär/in und <br>Amtsdirektor/in | x |  |  |  |  |  | x |
-|  | Stv. Generalsekretär/in, <br>Stv. Staatssekretär/in und <br>Stv. Amtsdirektor/in |  | x |  |  |  |  | x |
+## II. Eidgenössisches Departement für auswärtige Angelegenheiten (EDA)
+
+| Verwaltungseinheit | Funktion | GSP <br>Art. 11 Abs. 1 VPSP | ESP <br>Art. 11 Abs. 2 VPSP | Befragung | PSP BK |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | Bst. a | Bst. b | Bst. c | Bst. a | Bst. b | Bst. c | Bst. d | Bst. e | Bst. f | Art.19 Abs.2 |  |
+| a. Staatssekretariat EDA (STS EDA) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Staatssekretär/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Staatssekretär/-in |  |  |  |  | × |  |  |  |  | × | × |
+|  | Delegierte/-r des Bundesrats für den Wiederaufbau der Ukraine |  |  |  | × |  |  |  |  |  | × | × |
+| Auslandvertretungen | Karriere Diplomatie | × |  |  |  |  |  |  |  |  |  |  |
+|  | Karriere KBF | × |  |  |  |  |  |  |  |  |  |  |
+|  | Karriere Internationale Zusammenarbeit | × |  |  |  |  |  |  |  |  |  |  |
+|  | Fachpersonal, versetzbar | × |  |  |  |  |  |  |  |  |  |  |
+|  | Personal PVFMH | × |  |  |  |  |  |  |  |  |  |  |
+|  | im Ausland eingesetzte Mitarbeitende allgemeine Dienste | × |  |  |  |  |  |  |  |  |  |  |
+|  | Postenchef/-in | × |  |  |  |  |  |  |  |  |  |  |
+|  | Stv. Postenchef/-in | × |  |  |  |  |  |  |  |  |  |  |
+|  | Missionschef/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Missionschef/-in | × |  |  |  |  |  |  |  |  |  |  |
+| b. Generalsekretariat (GS-EDA) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Generalsekretär/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Generalsekretär/-in |  |  |  |  | × |  |  |  |  | × | × |
+| c. Konsularische Direktion (KD) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| d. Direktion für Völkerrecht (DV) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| e. Direktion für Entwicklung und Zusammenarbeit (DEZA) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| f. Direktion für Ressourcen (DR) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+
+## III. Eidgenössisches Departement des Inneren (EDI)
+
+| Verwaltungseinheit | Funktion | GSP <br>Art. 11 Abs. 1 VPSP | ESP <br>Art. 11 Abs. 2 VPSP | Befragung | PSP BK |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | Bst. a | Bst. b | Bst. c | Bst. a | Bst. b | Bst. c | Bst. d | Bst. e | Bst. f | Art.19 Abs.2 |  |
+| a. Generalsekretariat (GS-EDI) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Generalsekretär/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Generalsekretär/-in |  |  |  |  | × |  |  |  |  | × | × |
+| b. Eidgenössisches Büro für die Gleichstellung von Frau und Mann (EBG) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Amtsdirektor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| c. Bundesamt für Kultur (BAK) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Amtsdirektor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| d. Bundesarchiv (BAR) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Amtsdirektor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| e. Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Amtsdirektor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| f. Bundesamt für Gesundheit (BAG) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Amtsdirektor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| g. Bundesamt für Statistik (BFS) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Amtsdirektor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| h. Bundesamt für Sozialversicherungen (BSV) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Amtsdirektor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| i. Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Amtsdirektor/-in |  |  |  |  | × |  |  |  |  | × | × |
+
+## IV. Eidgenössisches Justiz- und Polizeidepartement (EJPD)
+
+| Verwaltungseinheit | Funktion | GSP <br>Art. 11 Abs. 1 VPSP | ESP <br>Art. 11 Abs. 2 VPSP | Befragung | PSP BK |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | Bst. a | Bst. b | Bst. c | Bst. a | Bst. b | Bst. c | Bst. d | Bst. e | Bst. f | Art.19 Abs.2 |  |
+| a. Ausserparlamentarische Kommissionen und dezentrale Verwaltungseinheiten |  |  |  |  |  |  |  |  |  |  |  |  |
+| SIR | Direktor/-in |  |  |  |  |  | × |  |  |  |  | × |
+| IGE | Direktor/-in |  |  |  |  |  | × |  |  |  |  | × |
+| RAB | Direktor/-in |  |  |  |  |  | × |  |  |  |  | × |
+| METAS | Direktor/-in |  |  |  |  |  | × |  |  |  |  | × |
+| Dienst ÜPF | Direktor/-in |  |  |  |  |  | × |  |  |  |  | × |
+| b. Generalsekretariat (GS-EJPD) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Generalsekretär/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Generalsekretär/-in |  |  |  |  | × |  |  |  |  | × | × |
+| c. Bundesamt für Justiz (BJ) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| Auslieferung | Co-Chef/-in AUSL |  |  | × |  |  |  |  |  |  |  |  |
+|  | Stv. Chef/-in AUSL |  |  | × |  |  |  |  |  |  |  |  |
+|  | FV internationale Personenfahndungen |  |  | × |  |  |  |  |  |  |  |  |
+|  | Jurist/-in |  |  | × |  |  |  |  |  |  |  |  |
+|  | Sachbearbeiter/-in |  |  | × |  |  |  |  |  |  |  |  |
+|  | Sekretär/-in |  |  | × |  |  |  |  |  |  |  |  |
+| Internationale Rechtshilfe | Chef/-in IRH, Vizedirektor/-in |  |  | × |  |  |  |  |  |  |  |  |
+|  | Stv. Chef/-in IRH |  |  | × |  |  |  |  |  |  |  |  |
+|  | Direktionsbereichsassistent/-in |  |  | × |  |  |  |  |  |  |  |  |
+|  | Verbindungsstaatsanwalt/-anwältin Eurojust |  |  | × |  |  |  |  |  |  |  |  |
+|  | Stv. Verbindungsstaatsanwalt/-anwältin Eurojust |  |  | × |  |  |  |  |  |  |  |  |
+|  | Wissenschaftliche/-r Praktikant/-in IRH |  |  | × |  |  |  |  |  |  |  |  |
+| Internationale Verträge | Chef/-in INTV |  |  | × |  |  |  |  |  |  |  |  |
+|  | Stv. Chef/-in INTV |  |  | × |  |  |  |  |  |  |  |  |
+|  | Jurist/-in |  |  | × |  |  |  |  |  |  |  |  |
+| Rechtshilfe I | Chef/-in RH I |  |  | × |  |  |  |  |  |  |  |  |
+|  | Stv. Chef/-in RH I |  |  | × |  |  |  |  |  |  |  |  |
+|  | Experte/Expertin Wirtschaft und Finanzen |  |  | × |  |  |  |  |  |  |  |  |
+|  | Jurist/-in |  |  | × |  |  |  |  |  |  |  |  |
+|  | Sachbearbeiter/-in / Assistent/-in |  |  | × |  |  |  |  |  |  |  |  |
+| Rechtshilfe II | Chef/-in RH II |  |  | × |  |  |  |  |  |  |  |  |
+|  | Stv. Chef/-in RH II |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachverantwortliche/-r Rechtshilfeersuchen |  |  | × |  |  |  |  |  |  |  |  |
+|  | Jurist/-in |  |  | × |  |  |  |  |  |  |  |  |
+|  | Sekretär/-in |  |  | × |  |  |  |  |  |  |  |  |
+| Internationaler Menschenrechtsschutz | Chef/-in IMRS / Agent du Gouvernement | × |  |  |  |  |  |  |  |  |  |  |
+|  | Stv. Chef/-in IMRS / Stv. Agent/-in du Gouvernement | × |  |  |  |  |  |  |  |  |  |  |
+| Trova Services | Leiter/-in TS |  |  | × |  |  |  |  |  |  |  |  |
+|  | Stv. Leiter/-in TS/ Fachspezialist/-in TROVA II |  |  | × |  |  |  |  |  |  |  |  |
+|  | Aushilfe |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in TROVA I |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in TROVA II |  |  | × |  |  |  |  |  |  |  |  |
+|  | Sachbearbeiter/-in |  |  | × |  |  |  |  |  |  |  |  |
+| Fachbereich Infostar | Chef/-in FIS |  |  | × |  |  |  |  |  |  |  |  |
+|  | Stv. Leiter/-in FIS/ Anforderungsmanager/-in |  |  | × |  |  |  |  |  |  |  |  |
+|  | Sachbearbeiter/-in II |  |  | × |  |  |  |  |  |  |  |  |
+| Strafregister | Chef/-in SSR |  |  | × |  |  |  |  |  |  |  |  |
+|  | Stv. Chef/-in SSR |  |  | × |  |  |  |  |  |  |  |  |
+|  | Jurist/-in |  |  | × |  |  |  |  |  |  |  |  |
+|  | Sachbearbeiter/-in I VOSTRA |  |  | × |  |  |  |  |  |  |  |  |
+|  | Sachbearbeiter/-in II VOSTRA |  |  | × |  |  |  |  |  |  |  |  |
+|  | Sekretär/-in |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spezialist/-in I VOSTRA |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spezialist/-in II VOSTRA |  |  | × |  |  |  |  |  |  |  |  |
+| d. Staatssekretariat für Migration (SEM) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion/Stabsbereiche | Staatssekretär/-in für Migration |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Staatssekretär/-in |  |  |  |  | × |  |  |  |  | × | × |
+| e. Bundesamt für Polizei (fedpol) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion / CDS | Direktor/-in |  |  |  | × |  |  |  | × |  | × | × |
+| Abteilung Kommunikation und Direktionsstab | Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Direktionsstab | Stv. AC / Bereichsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. BL / Fachreferent/-in II |  |  |  |  |  |  |  | × |  | × |  |
+| Kommunikation | Chef/-in Kommunikation |  |  |  |  |  |  |  | × |  | × |  |
+| Direktionsbereich KPR | Chef/-in Direktionsbereich KPR |  |  |  |  |  |  |  | × |  | × |  |
+| Abteilung MROS | Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Bereich Internationales | Stv. Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Ber. Koordination und Strategie | Stv. AC (Co-Leitung) Bereichsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Abteilung Recht | Stv. Chef/-in KPR/Abt. Chef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Direktionsbereich RMS | Chef/-in Direktionsbereich RMS |  |  |  |  | × |  |  | × |  | × |  |
+| Stab RMS | Stv. Chef/-in RMS / Stabschef/-in RMS |  |  |  |  |  |  |  | × |  | × |  |
+| Abteilung Digital Governance | Abteilungschef/-in / CIO |  |  |  |  |  |  |  | × |  | × |  |
+| Direktionsbereich BSD | Chef/-in Direktionsbereich BSD |  |  |  |  |  |  |  | × |  | × |  |
+| Abt Steuerung, Lage und Stab BSD | Stv. Chef/-in BSD / Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Abt Sicherheit Personen und Objekte | Stv. Chef/-in BSD / Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Abt Einsatz, Ausbildung und Planung | Stv. Chef/-in BSD / Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| SPO 1 Komm. Bedro. u. Objektsicherheit | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / Kommissär/-in SPO |  |  |  |  |  |  |  | × |  | × |  |
+| SPO 2 Komm. Personen- u. Objektschutz | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / Kommissär/-in SPO |  |  |  |  |  |  |  | × |  | × |  |
+| Bereich Gefährdungslage | Bereichsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Bereichsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat Sicherheitsbeauftragte LV | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Fachbereich Einsatz | Stv. KL / Fachbereichsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Direktionsbereich BKP | Chef/-in Direktionsbereich BKP |  |  |  |  |  |  |  | × |  | × |  |
+| Abteilung Operationen | Stv. Chef/-in BKP / Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat COP | Stv. AC / Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat ZS OKBM | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat ZS MM | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat ZS CYC | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Abt Steuerung, Planung und Stab BKP | Stv. Chef/-in BKP |  |  |  |  |  |  |  | × |  | × |  |
+| Bereich Administration und Ressourcen | Stv. AC / Bereichsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. BL / Pol Fachspezialist/-in II |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / Bundesermittler/-in II |  |  |  |  |  |  |  | × |  | × |  |
+| Bereich Innovation und IT-Unterstützung | Bereichsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. BL / Pol Fachspezialist/-in II |  |  |  |  |  |  |  | × |  | × |  |
+| Bereich Kripo-Ausbildung | Chef/-in Kripo-Ausbildung |  |  |  |  |  |  |  | × |  | × |  |
+| Abt SK Staatsschutz, Kriminelle Org. | Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat SK 1 Bern | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat SK 2 Bern | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat SK 3 Lugano | Stv. AC / Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Abteilung Wirtschaftskriminalität | Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat WK 1 Bern | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat WK 2 Lausanne | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat WK 3 Lugano | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat WK 4 Zürich | Stv. AC / Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Abt RH, Terrorismus, Völkerstrafrecht | Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat RTV 1 | Stv. AC / Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat RTV 2 | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat RTV 3 | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Abteilung IT-Forensik, Communication | Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat IFC 1 Digitale Ermittlungsunterstützung | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / IT-Forensiker/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat IFC 2 Digitale Forensik | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / IT-Forensiker/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat IFC 3 Fernmeldeüberwachung und Kriminaltechnik | Stv. AC / Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / IT-Forensiker/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / Bundesermittler/-in II |  |  |  |  |  |  |  | × |  | × |  |
+| Abteilung OSE | Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat OSE 1 | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat OSE 2 | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL a.i. / Bundesermittler/-in II |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat OSE 3 | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / Bundesermittler/-in II |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat OSE 4 | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / Bundesermittler/-in II |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat OSE 5 | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / Bundesermittler/-in II |  |  |  |  |  |  |  | × |  | × |  |
+| Abteilung Kriminalanalyse | Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat KA 1 | Stv. AC / Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / Polizeiliche/-r Analytiker/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat KA 2 | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / Polizeiliche/-r Analytiker/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat KA 3 | Kommissariatsleiter/-in / Stv. KL |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat KA 4 | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+|  | Stv. KL / Polizeiliche/-r Analytiker/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Direktionsbereich PSI | Chef/-in Direktionsbereich PSI |  |  |  |  |  |  |  | × |  | × |  |
+| Abt Steuerung, Planung & Stab PSI | Stv. Chef/-in PSI / Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Direktionsbereich IPK | Chef/-in Direktionsbereich IPK |  |  |  |  |  |  |  | × |  | × |  |
+| Abteilung EAZ -SIRENE CH | Stv. Chef/-in IPK / Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat Einsatz-und Alarmzentrale 1 | Stv. AC / Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat Einsatz-und Alarmzentrale 2 | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Abteilung Operative Polizeikooperation | Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat Europol & INTERPOL | Stv. AC / Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Kommissariat Sonderlagen | Kommissariatsleiter/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Abteilung Internationale Angelegenheiten | Stv. Chef/-in IPK / Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Abteilung Steuerung und Planung | Abteilungschef/-in |  |  |  |  |  |  |  | × |  | × |  |
+| Bundesamt für Polizei | Mitarbeiter/-in |  |  | × |  |  |  |  |  |  |  |  |
+|  | Lernende/-r |  |  | × |  |  |  |  |  |  |  |  |
+|  | Praktikant/-in |  |  | × |  |  |  |  |  |  |  |  |
+
+## V. Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS)
+
+| Verwaltungseinheit | Funktion | GSP <br>Art. 11 Abs. 1 VPSP | ESP <br>Art. 11 Abs. 2 VPSP | Befragung | PSP BK |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | Bst. a | Bst. b | Bst. c | Bst. a | Bst. b | Bst. c | Bst. d | Bst. e | Bst. f | Art.19 Abs.2 |  |
+| a. Generalsekretariat (GS-VBS) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Führung | Generalsekreär/-in |  |  |  | × |  |  |  |  |  | × | × |
+| Ressourcen | Chef/-in Ress. / Stv. Generalsekreär/-in |  |  |  |  | × |  |  |  |  | × | × |
+| b. Oberauditorat (OA) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Oberauditor/-in |  |  |  | × |  |  |  |  |  | × | × |
+| c. Nachrichtendienst Bund (NDB) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Amtsdirektor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| d. Staatssekretariat für Sicherheitspolitik (SEPOS) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Führung | Staatssekretär/-in |  |  |  | × |  |  |  |  |  | × | × |
+| Strategie & Kooperation | Stv. Staatssekretär/-in / Chef/-in Strategie & Kooperation |  |  |  | × |  |  |  |  |  | × | × |
+| Fachstelle des Bundes für Informationssicherheit FS BIS | Chef/-in Fachstelle des Bundes für Informationssicherheit |  |  |  |  | × |  |  |  |  | × | × |
+| Sicherheitsverbund Schweiz SVS | Delegierte/-r Sicherheitsverbund Schweiz SVS |  |  |  | × |  |  |  |  |  | × | × |
+| Fachstelle Personen-sicherheitsprüfungen FS PSP | Chef/-in Fachstelle Personensicherheitsprüfungen |  |  |  |  |  |  |  |  | × | × | × |
+|  | Leiter/-in Managementsupport |  |  |  |  |  |  |  |  | × | × | × |
+|  | Projektleiter/-in |  |  |  |  |  |  |  |  | × | × | × |
+|  | Chef/-in Prozesse und Systeme |  |  |  |  |  |  |  |  | × | × | × |
+|  | Prozessmanager/-in |  |  |  |  |  |  |  |  | × | × | × |
+|  | Chef/-in Stabsstelle Recht |  |  |  |  |  |  |  |  | × | × | × |
+|  | Jurist/-in PSP |  |  |  |  |  |  |  |  | × | × | × |
+|  | Chef/-in Datenerhebung Fachstelle PSP |  |  |  |  |  |  |  |  | × | × | × |
+|  | Spezialist/-in Datenerhebung |  |  |  |  |  |  |  |  | × | × | × |
+|  | Co-Leiter/-in PSP Zentrale |  |  |  |  |  |  |  |  | × | × | × |
+|  | Personensicherheitsprüfer/-in |  |  |  |  |  |  |  |  | × | × | × |
+|  | Chef/-in PSP Rekrutierungszentrum |  |  |  |  |  |  |  |  | × | × | × |
+|  | Hochschulpraktikant/-in |  |  |  |  |  |  |  |  | × | × | × |
+| e. Bundesamt für Rüstung (armasuisse) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Rüstungschef/-in / Direktor/-in armasuisse |  |  |  | × |  |  |  |  |  | × | × |
+| Wissenschaft und Technologie | Stv. RC / Leiter/-in Kompetenzbereich |  |  |  |  | × |  |  |  |  | × | × |
+| f. Bundesamt für Landestopografie (swisstopo) |  |  |  |  |  |  |  |  |  |  |  |  |
+| DR | Direktor/-in swisstopo |  |  |  | × |  |  |  |  |  | × | × |
+| KOGIS, Koordination, Geo-Information u. Services | Stv. Direktor/-in und BL KOGIS |  |  |  |  | × |  |  |  |  | × | × |
+| g. Bundesamt für Bevölkerungsschutz (BABS) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Leitung | Direktor/-in BABS |  |  |  | × |  |  |  |  |  | × | × |
+| Geschäftsbereich Ressourcen RES, Leitung | Chef/-in GB Ressourcen / Personalchef/‑in, Stv. Direktor |  |  |  |  | × |  |  |  |  | × | × |
+| h. Bundesamt für Sport (BASPO) |  |  |  |  |  |  |  |  |  |  |  |  |
+| DIR | Direktor/-in BASPO |  |  |  | × |  |  |  |  |  | × | × |
+| SPRE | Stv. Direktor/-in BASPO |  |  |  |  | × |  |  |  |  | × | × |
+| i. Bundesamt für Cybersicherheit (BACS) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+| Direktionsstab | Leiter/-in Direktionsstab, Stv. Amtsdirektor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| j. Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten (AB-ND) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Leiter/-in AB-ND |  |  |  |  |  | × |  |  |  | × | × |
+| k. Gruppe Verteidigung (V) |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Armeestab (A Stab)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| A Stab | Chef/-in der Armee (CdA) |  |  |  | × |  |  |  |  |  | × | × |
+|  | Chef/-in Armee Stab |  |  |  | × |  |  |  |  |  | × | × |
+| Armeeplanung | Chef/-in Armeeplanung |  |  |  | × |  |  |  |  |  | × | × |
+| Internationale Beziehungen Verteidigung | Chef/-in Internationale Beziehungen V |  |  |  | × |  |  |  |  |  | × | × |
+|  | VA (HSO) |  |  |  | × |  |  |  |  |  | × | × |
+|  | Leiter/-in Delegation NNSC Korea |  |  |  | × |  |  |  |  |  |  |  |
+|  | HSO Genfer Zentrum für Friedens‑/Sicherheitspolitik |  |  |  | × |  |  |  |  |  | × | × |
+|  | HSO Genfer Zentrum für Sicherheitspolitik |  |  |  | × |  |  |  |  |  | × | × |
+| Personal Verteidigung / Pool V | ZHSO CdA |  |  |  | × |  |  |  |  |  | × | × |
+|  | MA Spez Einsätze / Mil Ber C VBS |  |  |  | × |  |  |  |  |  | × | × |
+|  | Projektleiter/-in Kommando Cyber |  |  |  | × |  |  |  |  |  | × | × |
+|  | HSO Genfer Zentrum für Sicherheitspolitik |  |  |  | × |  |  |  |  |  | × | × |
+|  | Sen Mil Representative to NATO Brüssel |  |  |  | × |  |  |  |  |  | × | × |
+| RISU | Chef/-in RISU / Stv. C A Stab |  |  |  | × |  |  |  |  |  | × | × |
+| Stab CdA | Stabschef/-in CdA |  |  |  | × |  |  |  |  |  | × | × |
+| Stab operative Schulung | Stabschef/-in Operative Schulung SCOS |  |  |  | × |  |  |  |  |  | × | × |
+| **Kommando Operationen (Kdo Op)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Chef Kdo Op | Chef/-in Kdo Operationen |  |  |  | × |  |  |  |  |  | × | × |
+| Stv. Chef Kdo Op | Stellvertreter Chef/-in Operationen |  |  |  | × |  |  |  |  |  | × | × |
+| SC Kdo Op | Stabschef/-in Kommando Operationen |  |  |  | × |  |  |  |  |  | × | × |
+| MND & DPSA | Chef/-in MND & DPSA |  |  |  | × |  |  |  |  |  | × | × |
+| HEER | Kommandant/-in Heer |  |  |  | × |  |  |  |  |  | × | × |
+| Mech Br 1 | Kommandant/-in Mechanisierte Brigade 1 |  |  |  | × |  |  |  |  |  | × | × |
+| Mech Br 4 | Kommandant/-in Mechanisierte Brigade 4 |  |  |  | × |  |  |  |  |  | × | × |
+| Mech Br 11 | Kommandant/-in Mechanisierte Brigade 11 |  |  |  | × |  |  |  |  |  | × | × |
+| Ter Div 1 | Kdt Ter Div 1 |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Kdt Ter Div 1 / Kdt PdG |  |  |  | × |  |  |  |  |  | × | × |
+|  | SC HQ / Chef Ausb Ter Div 1 |  |  |  | × |  |  |  |  |  | × | × |
+|  | Kdt Koord Stelle 1 |  |  |  | × |  |  |  |  |  | × | × |
+| Ter Div 2 | Kommandant/-in Territorialdivision 2 |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stellvertreter/-in Kommandant/-in Ter Div 2 |  |  |  | × |  |  |  |  |  | × | × |
+| Ter Div 3 | Kommandant/-in Territorialdivision 3 |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stellvertreter/-in Kommandant/-in Ter Div 3 |  |  |  | × |  |  |  |  |  | × | × |
+| Ter Div 4 | Kommandant/-in Territorialdivision 4 |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stellvertreter/-in Kommandant/-in Ter Div 4 |  |  |  | × |  |  |  |  |  | × | × |
+| LW | Kdt LW |  |  |  | × |  |  |  |  |  | × | × |
+|  | Kdt Stv. LW |  |  |  | × |  |  |  |  |  | × | × |
+| Kdo BODLUV Br 33 | Kommandant/-in BODLUV Br 33 |  |  |  | × |  |  |  |  |  | × | × |
+| MP | Kommandant/-in Militärpolizei |  |  |  | × |  |  |  |  |  | × | × |
+| UNTSO | Chief of Staff |  |  |  | × |  |  |  |  |  | × | × |
+| NNSC | Delegationsleiter/-in |  |  |  | × |  |  |  |  |  | × | × |
+| **Logistikbasis der Armee (LBA)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion | Chef/-in LBA |  |  |  | × |  |  |  |  |  | × | × |
+| Logistische Entwicklung u Ressourcen | C Log Entw u Ress / Stv. C |  |  |  | × |  |  |  |  |  | × | × |
+| Sanität | Chef/-in Sanität / Oberfeldarzt/Oberfeldärztin |  |  |  | × |  |  |  |  |  | × | × |
+| **Kommando Cyber (Kdo Cy)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Fhr Kdo Cy | C Kdo Cy |  |  |  | × |  |  |  |  |  | × | × |
+| FU Br 41 | Kdt FU Br 41 |  |  |  | × |  |  |  |  |  | × | × |
+| **Kommando Ausbildung (Kdo Ausb)** |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Kdt Generalstabsschule |  |  |  | × | × |  |  |  |  | × | × |
+|  | Kommandant/-in HKA / Stv. C Ausbildung |  |  |  | × |  |  |  |  |  | × | × |
+|  | Kommandant/-in Militärakademie |  |  |  | × |  |  |  |  |  | × | × |
+|  | Kommandant/-in Zentralschule |  |  |  | × | × |  |  |  |  | × | × |
+|  | Kommandant/-in Lehrverband FU |  |  |  | × |  |  |  |  |  | × | × |
+|  | Kommandant/-in Lehrverband Genie/Rettung/ABC |  |  |  | × | × |  |  |  |  | × | × |
+|  | Kommandant/-in Lehrverband Infanterie |  |  |  | × |  |  |  |  |  | × | × |
+|  | Kommandant/-in Lehrverband Logistik |  |  |  | × |  |  |  |  |  | × | × |
+|  | Kommandant/-in Lehrverband Panzer/Artillerie |  |  |  | × |  |  |  |  |  | × | × |
+| Personelles der Armee, Stab Chef Pers A | Chef/-in Personelles der Armee |  |  |  | × |  |  |  |  |  | × | × |
+|  | Chef Kdo Ausbildung / Stv. CdA |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stabschef/-in Kdo Ausbildung |  |  |  | × |  |  |  |  |  | × | × |
+
+## VI. Eidgenössisches Finanzdepartement (EFD)
+
+| Verwaltungseinheit | Funktion | GSP <br>Art. 11 Abs. 1 VPSP | ESP <br>Art. 11 Abs. 2 VPSP | Befragung | PSP BK |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | Bst. a | Bst. b | Bst. c | Bst. a | Bst. b | Bst. c | Bst. d | Bst. e | Bst. f | Art.19 Abs.2 |  |
+| a. Generalsekretariat (GS-EFD) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion | Generalsekretär/-in |  |  |  | × |  |  |  |  |  | × | × |
+| Stab | Stv. Generalsekretär/-in / Leiter/-in Abteilung Stab |  |  |  |  | × |  |  |  |  | × | × |
+| b. Staatssekretariat für internationale Finanzfragen (SIF) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Leitung | Staatssekretär/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Staatssekretär/-in |  |  |  |  | × |  |  |  |  | × | × |
+|  | Vertreter/-in der Schweiz im Exekutivdirektorium des IWF |  |  |  | × |  |  |  |  |  | × | × |
+| c. Eidgenössische Finanzverwaltung (EFV) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| Bundestresorerie | Mitarbeitende Frontoffice Tresorerie |  | × |  |  |  |  |  |  |  |  |  |
+|  | Mitarbeitende Backoffice Tresorerie |  | × |  |  |  |  |  |  |  |  |  |
+|  | Mitarbeitende Sparkasse Bundespersonal |  | × |  |  |  |  |  |  |  |  |  |
+|  | Mitarbeitende Risk Control Tresorerie |  | × |  |  |  |  |  |  |  |  |  |
+| Finanz- und Rechnungswesen Bund | Leiter/-in Zentrales Rechnungswesen |  | × |  |  |  |  |  |  |  |  |  |
+|  | Mitarbeitende Zahlungsmanagement |  | × |  |  |  |  |  |  |  |  |  |
+|  | Mitarbeitende Integrationsmanagement (TAV) |  | × |  |  |  |  |  |  |  |  |  |
+| **Swissmint** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Geschäftsleitung | Geschäftsleiter/-in |  | × |  |  |  |  |  |  |  |  |  |
+|  | Leiter/-in Managementsysteme |  | × |  |  |  |  |  |  |  |  |  |
+|  | Leiter/-in Marketing/Verkauf |  | × |  |  |  |  |  |  |  |  |  |
+|  | Leiter/-in Technik |  | × |  |  |  |  |  |  |  |  |  |
+| Swissmint | Fachspezialist/-in Administration / Marketing |  | × |  |  |  |  |  |  |  |  |  |
+| Werkzeugherstellung | Fachspezialist/-in Münzdesign / Gravieratelier |  | × |  |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Werkzeugherstellung |  | × |  |  |  |  |  |  |  |  |  |
+| Produktion | Fachspezialist/-in Produktion |  | × |  |  |  |  |  |  |  |  |  |
+| d. Eidgenössisches Personalamt (EPA) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion | Direktor/-in Eidg. Personalamt |  |  |  | × |  |  |  |  |  | × | × |
+| Personalwirtschaft und Controlling | Stv. Direktor/-in, Leiter Personalwirtschaft und Controlling |  |  |  |  | × |  |  |  |  | × | × |
+| Personalwirtschaft | Leiter/-in Pers Wirtschaft und Budgetierung |  |  |  |  |  |  | × |  |  |  |  |
+| Finanzdienst | Leiter/-in Finanzdienst EPA |  | × |  |  |  |  |  |  |  |  |  |
+| e. Eidgenössische Steuerverwaltung (ESTV) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+| DVS | Hauptabteilungschef/-in, Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| f. Bundesamt für Zoll und Grenzsicherheit (BAZG) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| Direktionsstab | Chef/-in Direktionsstab |  |  | × |  |  |  |  |  |  |  |  |
+| P+S, Leitung DB | Chef/-in Planung & Steuerung |  |  | × |  |  |  |  |  |  |  |  |
+| DS, Leitung DB | Chef/-in Digitale Services |  |  | × |  |  |  |  |  |  |  |  |
+| DS, IT-Operationen | Chef/-in IT-Operationen / COO |  |  | × |  |  |  |  |  |  |  |  |
+| DS, Architektur, Informationssicherheit und Datenschutz | Chef/-in Architektur, Informationssicherheit und Datenschutz |  |  | × |  |  |  |  |  |  |  |  |
+|  | Datenschutzbeauftragte/-r BAZG |  |  | × |  |  |  |  |  |  |  |  |
+|  | Informationssicherheitsbeauftragte/-r BAZG (ISBO) |  |  | × |  |  |  |  |  |  |  |  |
+|  | Cyber Security Officer |  |  | × |  |  |  |  |  |  |  |  |
+| Interne Revision | Chef/-in Interne Revision |  |  | × |  |  |  |  |  |  |  |  |
+| GRDL, Leitung DB | Chef/-in Grundlagen |  |  | × |  |  |  |  |  |  |  |  |
+| GRDL, FU | Chef/-in Führungsunterstützung |  |  | × |  |  |  |  |  |  |  |  |
+| GRDL, Grenzsicherheit | Chef/-in Grenzsicherheit |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Personensicherheit & nat. Sicherheitszusammenarbeit |  |  | × |  |  |  |  |  |  |  |  |
+|  | Experte/Expertin Personensicherheit & nat. Sicherheitszusammenarbeit |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Personensicherheit & nat. Sicherheitszusammenarbeit |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Grenzkontrollsysteme |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Grenzkontrollsysteme |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Warensicherheit |  |  | × |  |  |  |  |  |  |  |  |
+|  | Experte/Expertin Frontex Attaché | × |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Grenzkontrolle, Migration und internationale Polizeikooperation |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Frontex |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Frontex |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Airline Liaison Officer (ALO) |  |  | × |  |  |  |  |  |  |  |  |
+| GRDL, Warenverkehr | Chef/-in Warenverkehr |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Freihandels- und Zollabkommen |  |  | × |  |  |  |  |  |  |  |  |
+| RAA, Leitung DB | Chef/-in Risikoanalyse und Analytik |  |  | × |  |  |  |  |  |  |  |  |
+| RAA, Information und Lage | Chef/-in Information und Lage |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Informationsmanagement |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-expertin Informationsmanagement |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Lage |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-expertin Lage |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Nachrichtennetzwerk |  |  | × |  |  |  |  |  |  |  |  |
+|  | Attaché/e BAZG | × |  | × |  |  |  |  |  |  |  |  |
+|  | Verbindungsoffizier/-in fedpol |  |  | × |  |  |  |  |  |  |  |  |
+|  | Verbindungsoffizier/-in Nachrichtennetzwerk |  |  | × |  |  |  |  |  |  |  |  |
+|  | Verbindungsoffizier/-in NDB |  |  | × |  |  |  |  |  |  |  |  |
+| RAA, Risikoanalyse | Co-Chef/-in Risikoanalyse & Chef/-in Risikoanlyse National |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Money |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-expertin Money |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Security |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-expertin Security |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Safety |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-expertin Safety |  |  | × |  |  |  |  |  |  |  |  |
+|  | Co-Chef/-in Risikoanalyse & Chef/-in Risikoanalyse Regionalebenen |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Risikoanalyse Regionalebene |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Risikoanalyse Regionalebene |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Risikoanalyse Regionalebene und Stv. |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Import Control System |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-in Import Control System |  |  | × |  |  |  |  |  |  |  |  |
+| RAA, Datenservices und Analytics | Chef/-in Datenservices & Analytics |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Daten |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-in Daten 1 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-in Daten 2 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-in Daten 3 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Personen |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-in Personen 1 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Personen 2 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Daten 4 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Analytics |  |  | × |  |  |  |  |  |  |  |  |
+|  | Professional Data Scientist |  |  | × |  |  |  |  |  |  |  |  |
+|  | Senior Data Scientist |  |  | × |  |  |  |  |  |  |  |  |
+|  | Senior Data Engineer |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Business Intelligence |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-in Business Intelligence |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Waren |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-in Waren 1 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-in Waren 2 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Waren 3 |  |  | × |  |  |  |  |  |  |  |  |
+| StV, Leitung DB | Chef/-in Strafverfolgung |  |  | × |  |  |  |  |  |  |  |  |
+| StV, INVE | Chef/-in Informationsgewinnung und Vorermittlung |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachexperte/-expertin Zoll- und Polizeikooperation |  |  | × |  |  |  |  |  |  |  |  |
+|  | Verbindungsattaché/e BAZG (Europol) | × |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Informationsgewinnung |  |  | × |  |  |  |  |  |  |  |  |
+|  | Inspektor/-in Digitalforensik |  |  | × |  |  |  |  |  |  |  |  |
+|  | Inspektor/-in OSINT und Netzwerkanalyse |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Vorermittlung (Südwest) |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Vorermittlung (Nordost) |  |  | × |  |  |  |  |  |  |  |  |
+|  | Inspektor/-in Vorermittlung |  |  | × |  |  |  |  |  |  |  |  |
+| StV, MEK | Chef/-in Mobiles Einsatzkommando (MEK) Helvetia |  |  | × |  |  |  |  |  |  |  |  |
+|  | Stv. Chef/-in MEK |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Einsatzkoordination MEK |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Gruppe MEK |  |  | × |  |  |  |  |  |  |  |  |
+|  | Equipenchef/-in MEK |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Observation MEK |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Gruppe Technik MEK |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Technik MEK |  |  | × |  |  |  |  |  |  |  |  |
+| StV, Zollfahndung | Chef/-in Zollfahndung |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Zollfahndung und Stv. |  |  | × |  |  |  |  |  |  |  |  |
+|  | Assistent/-in Zollfahndung |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Untersuchungsgruppe Zollfahndung |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Untersuchungsgruppe Zollfahndung und Stv. |  |  | × |  |  |  |  |  |  |  |  |
+|  | Inspektor/-in Zollfahndung |  |  | × |  |  |  |  |  |  |  |  |
+| USTÜ, Leitung DB | Chef/-in Unterstützung |  |  | × |  |  |  |  |  |  |  |  |
+| USTÜ, Infrastruktur | Chef/-in Dokumentenmanagement |  |  | × |  |  |  |  |  |  |  |  |
+|  | Fachspezialist/-in Dokumentenmanagement |  |  | × |  |  |  |  |  |  |  |  |
+| OP, Ebene Direktion | Chef/-in Operationen |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Stab Operationen |  |  | × |  |  |  |  |  |  |  |  |
+|  | Koordinator/-in Tiger/Fox Operationen |  |  | × |  |  |  |  |  |  |  |  |
+|  | Koordinator/-in Frontex Operationen |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/-in Einsätze Operationen |  |  | × |  |  |  |  |  |  |  |  |
+| OP, Regionalebene | Chef/-in Regionalebene |  |  | × |  |  |  |  |  |  |  |  |
+| OP, Lokalebene | Chef/-in Lokalebene |  |  | × |  |  |  |  |  |  |  |  |
+| g. Bundesamt für Informatik und Telekommunikation (BIT) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktionsstab | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+| Strategy & Innovat. | Stv. Direktor/-in, Leiter/-in |  |  |  |  | × |  |  |  |  | × | × |
+| h. Bundesamt für Bauten und Logistik (BBL) |  |  |  |  |  |  |  |  |  |  |  |  |
+| HR | Direktor/-in BBL |  |  |  | × |  |  |  |  |  | × | × |
+| Portfoliomanagement | Stv. Direktor/-in / Leiter/-in Bauten |  |  |  |  | × |  |  |  |  | × | × |
+| i. Eidgenössische Finanzkontrolle (EFK) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion | Direktor/-in |  |  |  | × |  |  |  |  |  |  | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  |  | × |
+| j. PUBLICA |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion | Direktor/-in |  |  |  |  |  | × |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  |  | × |  |  |  | × | × |
+| Buchhaltung | Fachspezialist/-in Buchhaltung |  | × |  |  |  |  |  |  |  |  |  |
+|  | Stv. Leiter/-in Buchhaltung |  | × |  |  |  |  |  |  |  |  |  |
+| Immobilien | Leiter/-in Immobilien |  | × |  |  |  |  |  |  |  |  |  |
+|  | Portfolio Manager/-in |  | × |  |  |  |  |  |  |  |  |  |
+|  | Stv. Leiter/-in Immobilien |  | × |  |  |  |  |  |  |  |  |  |
+| Operations, Risk & Compliance | Sachbearbeiter/-in ORC |  | × |  |  |  |  |  |  |  |  |  |
+|  | Stv. Leiter/-in ORC |  | × |  |  |  |  |  |  |  |  |  |
+| Portfolio Management | Portfolio Manager/-in |  | × |  |  |  |  |  |  |  |  |  |
+|  | Senior Portfolio Manager/-in |  | × |  |  |  |  |  |  |  |  |  |
+| Private Markets | Private Markets Spezialist/-in |  | × |  |  |  |  |  |  |  |  |  |
+| Asset Management | Leiter/-in Asset Management |  |  |  |  |  |  | × |  |  | × |  |
+|  | Stv. Leiter/-in Asset Management |  |  |  |  |  |  | × |  |  | × |  |
+
+## VII. Eidgenössisches Departement für Wirtschaft, Bildung und Forschung (WBF)
+
+| Verwaltungseinheit | Funktion | GSP <br>Art. 11 Abs. 1 VPSP | ESP <br>Art. 11 Abs. 2 VPSP | Befragung | PSP BK |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | Bst. a | Bst. b | Bst. c | Bst. a | Bst. b | Bst. c | Bst. d | Bst. e | Bst. f | Art.19 Abs.2 |  |
+| a. Generalsekretariat (GS-WBF) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Generalsektretär/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Generalsekretär/-in Ressourcen |  |  |  |  | × |  |  |  |  | × | × |
+|  | Stv. Generalsekretär/-in Stab |  |  |  |  | × |  |  |  |  | × | × |
+| b. Staatssekretariat für Wirtschaft (SECO) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion | Staatssekretär/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Staatssekretär/-in |  |  |  |  | × |  |  |  |  | × | × |
+| SECO | Detachierte/-r | × |  |  |  |  |  |  |  |  | × |  |
+| c. Staatssekretariat für Bildung, Forschung und Innovation (SBFI) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Staatssekretär/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Staatssekretär/-in |  |  |  |  | × |  |  |  |  | × | × |
+|  | Leiter/-in Abteilung Internationale Programme und Organisationen | × |  |  |  |  |  |  |  |  |  |  |
+|  | Leiter/-in Abteilung Raumfahrt |  | × |  |  |  |  |  |  |  |  |  |
+|  | Leiter/-in Ressort Weltraumpolitik und Support |  | × |  |  |  |  |  |  |  |  |  |
+|  | Leiter/-in Ressort Wissenschaft und Innovation Raumfahrt |  | × |  |  |  |  |  |  |  |  |  |
+|  | Leiter/-in Ressort Internationale Raumfahrtangelegenheiten |  | × |  |  |  |  |  |  |  |  |  |
+|  | Wissenschaftliche/-r Berater/-in, Programmverantwortliche/-r Abteilung Raumfahrt |  | × |  |  |  |  |  |  |  |  |  |
+|  | Detachierte/-r | × |  |  |  |  |  |  |  |  |  |  |
+| d. Bundesamt für Landwirtschaft (BLW) / Agroscope |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Amtsdirektor/-in |  |  |  |  | × |  |  |  |  | × | × |
+|  | Ständig für das BLW im Ausland tätige Personen | × |  |  |  |  |  |  |  |  |  |  |
+| e. Bundesamt für wirtschaftliche Landesversorgung (BWL) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Wirtschaftliche Landesversorgung | Delegierte/-r |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Delegierte/-r |  |  |  |  | × |  |  |  |  | × | × |
+| f. Bundesamt für Wohnungswesen (BWO) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Amtsdirektor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| g. Bundesamt für Zivildienst (ZIVI) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direktion | Amtsdirektor/-in |  |  |  | × |  |  |  |  |  | × | × |
+| Direktionsbereich Vollzug | Stv. Amtsdirektor/-in, Leiter/-in Vollzug |  |  |  |  | × |  |  |  |  | × | × |
+| h. ETH-Bereich |  |  |  |  |  |  |  |  |  |  |  |  |
+| ETH-Rat | Präsident/-in |  |  |  |  |  | × |  |  |  |  | × |
+| ETH Zürich | Präsident/-in |  |  |  |  |  | × |  |  |  |  | × |
+| EPFL | Präsident/-in |  |  |  |  |  | × |  |  |  |  | × |
+| PSI | Direktor/-in |  |  |  |  |  | × |  |  |  |  | × |
+| Empa | Direktor/-in |  |  |  |  |  | × |  |  |  |  | × |
+| WSL | Direktor/-in |  |  |  |  |  | × |  |  |  |  | × |
+| Eawag | Direktor/-in |  |  |  |  |  | × |  |  |  |  | × |
+
+## VIII. Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK)
+
+| Verwaltungseinheit | Funktion | GSP <br>Art. 11 Abs. 1 VPSP | ESP <br>Art. 11 Abs. 2 VPSP | Befragung | PSP BK |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | Bst. a | Bst. b | Bst. c | Bst. a | Bst. b | Bst. c | Bst. d | Bst. e | Bst. f | Art.19 Abs.2 |  |
+| a. Generalsekretariat (GS-UVEK) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Generalsekretär/-in |  |  |  | × |  |  | × |  |  | × | × |
+|  | Stv. Generalsekretär/-in |  |  |  |  | × |  | × |  |  | × | × |
+| b. Bundesamt für Strassen (ASTRA) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| c. Bundesamt für Verkehr (BAV) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| d. Bundesamt für Zivilluftfahrt (BAZL) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| e. Bundesamt für Energie (BFE) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| f. Bundesamt für Umwelt (BAFU) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
+| g. Bundesamt für Kommunikation (BAKOM) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Direktor/-in |  |  |  | × |  |  |  |  |  | × | × |
+|  | Stv. Direktor/-in |  |  |  |  | × |  |  |  |  | × | × |
 
 Anhang 4
 
 (Art. 3 Abs. 2 Bst. a)
 
-# Funktionen der Armee, die einer Personensicherheitsprüfung nach dem ISG unterstehen
+# Funktionen der Armee, die einer Personensicherheitsprüfung nach dem ISG unterstehen[^44]
 
 Wird nicht veröffentlicht
 
@@ -865,7 +1205,7 @@ Anhang 5
 
 ## In der Prüfstufe «Grundsicherheitsprüfung»:
 
-| Organisation | Funktion | Grundsicherheitsprüfung<br>(Art. 12 Abs. 1 Bst. a und b VPSP) |  |
+| Organisation | Funktion | Grundsicherheitsprüfung <br>(Art. 12 Abs. 1 Bst. a und b VPSP) |  |
 |---|---|---|---|
 |  |  | Bst. a | Bst. b |
 | A Stab | VA in Ausbildung (ausser HSO) | x |  |
@@ -1014,21 +1354,21 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. die Verordnung vom 4. März 2011[^43] über die Personensicherheitsprüfungen;
-- 2. die Verordnung der Bundeskanzlei vom 30. November 2011[^44] über die Personensicherheitsprüfungen;
-- 3. die Verordnung des WBF vom 2. November 2011[^45] über die Personensicherheitsprüfungen;
-- 4. die Verordnung des VBS vom 12. März 2012[^46] über die Personensicherheitsprüfungen;
-- 5. die Verordnung des EDA vom 14. August 2012[^47] über die Personensicherheitsprüfungen;
-- 6. die Verordnung des UVEK vom 15. Februar 2013[^48] über die Personensicherheitsprüfungen;
-- 7. die Verordnung des EJPD vom 26. Juni 2013[^49] über die Personensicherheitsprüfungen;
-- 8. die Verordnung des EDI vom 12. August 2013[^50] über die Personensicherheitsprüfungen;
-- 9. die Verordnung vom 9. Juni 2006[^51]<sup></sup>über die Personensicherheitsprüfungen im Bereich Kernanlagen.
+- 1. die Verordnung vom 4. März 2011[^45] über die Personensicherheitsprüfungen;
+- 2. die Verordnung der Bundeskanzlei vom 30. November 2011[^46] über die Personensicherheitsprüfungen;
+- 3. die Verordnung des WBF vom 2. November 2011[^47] über die Personensicherheitsprüfungen;
+- 4. die Verordnung des VBS vom 12. März 2012[^48] über die Personensicherheitsprüfungen;
+- 5. die Verordnung des EDA vom 14. August 2012[^49] über die Personensicherheitsprüfungen;
+- 6. die Verordnung des UVEK vom 15. Februar 2013[^50] über die Personensicherheitsprüfungen;
+- 7. die Verordnung des EJPD vom 26. Juni 2013[^51] über die Personensicherheitsprüfungen;
+- 8. die Verordnung des EDI vom 12. August 2013[^52] über die Personensicherheitsprüfungen;
+- 9. die Verordnung vom 9. Juni 2006[^53]<sup></sup>über die Personensicherheitsprüfungen im Bereich Kernanlagen.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^52]
+…[^54]
 
 [^1]: SR 128
 [^2]: SR 142.20
@@ -1072,13 +1412,15 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^40]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
 [^41]: SR 172.041.1
 [^42]: SR 172.041.1
-[^43]: [AS 2011 1031, 5903 Ziff. III 1; 2012 1153, 3631 Ziff. I 1, 3765, 5527 Art. 15 Ziff. 1, 6669 Art. 25 Ziff. 1; 2013 3041 Ziff. I 1; 2014 4567 Ziff. II; 2016 1785 Anhang Ziff. 1; 2017 4151 Anhang 4 Ziff. II 1, 4231 Anhang Ziff. 1; 2020 5893 Anhang Ziff. 1; 2021 589; 2022 568 Anhang 2 Ziff. II 1, 689 Anhang 10 Ziff. II 1; 2023 133 Anhang Ziff. 1]
-[^44]: [AS 2011 6077; 2022 118]
-[^45]: [AS 2011 4999; 2013 1335]
-[^46]: [AS 2012 1161, 1597]
-[^47]: [AS 2012 4241]
-[^48]: [AS 2013 765]
-[^49]: [AS 2013 2633]
-[^50]: [AS 2013 2675]
-[^51]: [AS 2006 2481; 2008 5747 Anhang Ziff. 16; 2011 1031 Anhang 3 Ziff. 6]
-[^52]: Die Änderungen können unter AS 2023 736 konsultiert werden.
+[^43]: Dieser Anhang wird in der AS und der SR nach Art. 6 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) nicht veröffentlicht.
+[^44]: Dieser Anhang wird in der AS und der SR nach Art. 6 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) nicht veröffentlicht.
+[^45]: [AS 2011 1031, 5903 Ziff. III 1; 2012 1153, 3631 Ziff. I 1, 3765, 5527 Art. 15 Ziff. 1, 6669 Art. 25 Ziff. 1; 2013 3041 Ziff. I 1; 2014 4567 Ziff. II; 2016 1785 Anhang Ziff. 1; 2017 4151 Anhang 4 Ziff. II 1, 4231 Anhang Ziff. 1; 2020 5893 Anhang Ziff. 1; 2021 589; 2022 568 Anhang 2 Ziff. II 1, 689 Anhang 10 Ziff. II 1; 2023 133 Anhang Ziff. 1]
+[^46]: [AS 2011 6077; 2022 118]
+[^47]: [AS 2011 4999; 2013 1335]
+[^48]: [AS 2012 1161, 1597]
+[^49]: [AS 2012 4241]
+[^50]: [AS 2013 765]
+[^51]: [AS 2013 2633]
+[^52]: [AS 2013 2675]
+[^53]: [AS 2006 2481; 2008 5747 Anhang Ziff. 16; 2011 1031 Anhang 3 Ziff. 6]
+[^54]: Die Änderungen können unter AS 2023 736 konsultiert werden.

@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/736"
 title: "Ordonnance du 8 novembre 2023 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2025-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/736/20250415/fr/xml/fedlex-data-admin-ch-eli-cc-2023-736-20250415-fr-xml.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/736/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-736-20251101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les contrôles de sécurité relatifs aux personnes
 
 (OCSP)
 
-du 8 novembre 2023 (État le 15 avril 2025)
+du 8 novembre 2023 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -564,7 +564,7 @@ Annexe 1
 
 (art. 3, al. 1, let. a)
 
-# Fonctions de l’administration fédérale requérant un contrôle de sécurité relatif aux personnes visé dans la LSI
+# Fonctions de l’administration fédérale requérant un contrôle de sécurité relatif aux personnes visé dans la LSI[^43]
 
 Cette liste n’est pas publiée
 
@@ -585,277 +585,615 @@ Annexe 3
 
 # Fonctions de l’administration fédérale requérant un contrôle de loyauté visé dans la LPers
 
-## 1. Degré de contrôle «contrôle de sécurité de base»:
+Légende:<br>CSB: contrôle de sécurité de base<br>CSE: contrôle de sécurité élargi
 
-| Unité administrative | Fonction | Contrôle de sécurité de base <br>(art. 11, al. 1, OCSP) |  |  |
-|---|---|---|---|---|
-|  |  | Let. a | Let. b | Let. c |
-| 1. Chancellerie fédérale |  |  |  |  |
-| *Aucune* |  |  |  |  |
-| 2. DFAE |  |  |  |  |
-| Secrétariat d’État du DFAE, <br>Représentations à l’étranger | Carrière diplomatique | x |  |  |
-|  | Carrière CGF | x |  |  |
-|  | Carrière de coopération internationale | x |  |  |
-|  | Personnel spécialisé transférable | x |  |  |
-| 3. DFI |  |  |  |  |
-| *Aucune* |  |  |  |  |
-| 4. DFJP |  |  |  |  |
-| OFJ, <br>Extraditions | Co-chef/Co-cheffe AUSL |  |  | x |
-|  | Spécialiste pour les recherches internationales de personnes |  |  | x |
-|  | Juriste |  |  | x |
-|  | Collaborateur spécialisé / Collaboratrice spécialisée |  |  | x |
-|  | Secrétaire |  |  | x |
-|  | Chef/Cheffe suppl. AUSL |  |  | x |
-| OFJ, <br>Entraide judiciaire <br>internationale | Chef/Cheffe IRH, sous-directeur/sous-directrice |  |  | x |
-|  | Assistant/Assistante de domaine de direction |  |  | x |
-|  | Procureur/e de liaison de la Suisse auprès d’Eurojust (NL) |  |  | x |
-| OFJ, <br>Traités internationaux | Chef/Cheffe INTV |  |  | x |
-|  | Juriste |  |  | x |
-|  | Chef/Cheffe suppl. INTV |  |  | x |
-| OFJ, <br>Entraide judiciaire I | Chef/Cheffe RH I |  |  | x |
-|  | Chef/Cheffe suppl. RH I |  |  | x |
-|  | Expert/Experte en économie et finances |  |  | x |
-|  | Juriste |  |  | x |
-|  | Collaborateur spécialisé/ Collaboratrice spécialisée, <br>assistant/assistante |  |  | x |
-| OFJ, <br>Entraide judiciaire II | Chef/Cheffe RH II, <br>chef/cheffe suppl. IRH |  |  | x |
-|  | Chef/Cheffe suppl. RH II |  |  | x |
-|  | Responsable des demandes d’entraide judiciaire |  |  | x |
-|  | Juriste |  |  | x |
-|  | Secrétaire |  |  | x |
-| OFJ, <br>Protection internationale <br>des droits de l’homme | Chef/Cheffe IMRS, agent du gouvernement | x |  |  |
-| OFJ, <br>Trova Services (TS) | Intérim/Intérimaire |  |  | x |
-|  | Spécialiste TROVA I |  |  | x |
-|  | Spécialiste TROVA I |  |  | x |
-|  | Chef/Cheffe TS |  |  | x |
-|  | Collaborateur spécialisé/ Collaboratrice spécialisée |  |  | x |
-|  | Chef/Cheffe suppl. TS, <br>spécialiste TROVA I |  |  | x |
-| OFJ, <br>Infostar | Chef/Cheffe FIS |  |  | x |
-|  | Collaborateur spécialisé/ Collaboratrice spécialisée II |  |  | x |
-|  | Chef/Cheffe suppl. FIS / Manager des exigences |  |  | x |
-| OFJ,<br>Casier judiciaire | Chef/Cheffe SSR |  |  | x |
-|  | Chef/Cheffe suppl. SSR |  |  | x |
-|  | Juriste |  |  | x |
-|  | Collaborateur spécialisé/ Collaboratrice spécialisée I VOSTRA |  |  | x |
-|  | Collaborateur spécialisé/ Collaboratrice spécialisée II VOSTRA |  |  | x |
-|  | Secrétaire |  |  | x |
-|  | Spécialiste I VOSTRA |  |  | x |
-|  | Spécialiste II VOSTRA |  |  | x |
-| OFJ, <br>Informatique juridique | Responsable de l’application VOSTRA |  |  | x |
-|  | Responsable de l’application VOSTRA interfaces |  |  | x |
-| 5. DDPS |  |  |  |  |
-| *Aucune* |  |  |  |  |
-| 6. DFF |  |  |  |  |
-| *AFF,**<br>Trésorerie fédérale* | *Collaborateur/Collaboratrice Front Office Trésorerie* |  | x |  |
-|  | *Collaborateur/Collaboratrice Back Office Trésorerie* |  | x |  |
-|  | *Collaborateur/Collaboratrice caisse d’épargne du personnel fédéral* |  | x |  |
-| *AFF,**<br>Finances et comptabilité de la Confédération* | *Chef/Cheffe Comptabilité centrale* |  | x |  |
-|  | *Collaborateur /Collaboratrice Gestion des paiements* |  | x |  |
-| *AFF,**<br>Monnaie fédérale Swissmint* | *Directeur/Directrice* |  | x |  |
-|  | *Chef/Cheffe Systèmes de gestion* |  | x |  |
-|  | *Chef/Cheffe Marketing et ventes* |  | x |  |
-|  | *Spécialiste administration / ventes* |  | x |  |
-|  | *Spécialiste design de pièces de monnaie / atelier de gravure* |  | x |  |
-|  | *Chef/Cheffe technique* |  | x |  |
-|  | *Spécialiste production d’outils* |  | x |  |
-|  | *Spécialiste production* |  | x |  |
-| *OFPER,**<br>Service financier* | *Chef/Cheffe service financier* |  | x |  |
-| OFDF, <br>P+P | Chef/Cheffe planification et pilotage |  |  | x |
-| OFDF, <br>P+P, Programmes/DaziT/<br>Informatique | Chef/Cheffe ICT COO |  |  | x |
-| OFDF, <br>P+P, Développement d’entreprise et gestion du portefeuille | Chef/Cheffe de division + rempl |  |  | x |
-|  | Commissaire à la protection des données OFDF |  |  | x |
-|  | Préposés à la sécurité de l’information OFDF (ISBO) |  |  | x |
-| OFDF. <br>Bases | Chef/Cheffe Bases |  |  | x |
-| OFDF, <br>Bases, aide à la conduite | Chef/Cheffe aide à la conduite |  |  | x |
-| OFDF, <br>Bases, sécurité de la frontière | Chef/Cheffe sécurité de la frontière |  |  | x |
-|  | Chef/Cheffe sécurité des personnes et collaboration nationale en matière de sécurité |  |  | x |
-|  | Spécialiste sécurité des personnes et collaboration nationale en matière de sécurité |  |  | x |
-|  | Chef/Cheffe systèmes de contrôle aux frontières |  |  | x |
-|  | Spécialiste systèmes de contrôle aux frontières |  |  | x |
-|  | Chef/Cheffe sécurité des marchandises |  |  | x |
-|  | Expert/e attaché/e Frontex | x |  | x |
-| OFDF, <br>Analyse des données et des risques, Business Intelligence/Analytics | Chef/Cheffe Business Intelligence & Analytics |  |  | x |
-| OFDF, <br>Analyse des données et des risques, Datenservices | Chef/Cheffe Datenservices |  |  | x |
-| OFDF, <br>Analyse des données et des risques, information et situation | Chef/Cheffe Information et situation et suppl. |  |  | x |
-|  | Chef/Cheffe Gestion de l’information |  |  | x |
-|  | Expert/e Gestion de l’information |  |  | x |
-|  | Chef/Cheffe Situation et suppl. |  |  | x |
-|  | Expert/e Situation |  |  | x |
-|  | Chef/Cheffe Réseau de renseignements |  |  | x |
-|  | Attaché/e OFDF | x |  | x |
-|  | Officier/Officière de liaison fedpol |  |  | x |
-|  | Officier/Officière de liaison Réseau de renseignements |  |  | x |
-|  | Officier/Officière de liaison SRC |  |  | x |
-| OFDF, <br>Analyse des données et des risques, Analyse des données et des risques | Chef/Cheffe Analyse des données et des risques |  |  | x |
-|  | Chef/Cheffe Analyse des risques |  |  | x |
-|  | Chef/Cheffe Money |  |  | x |
-|  | Expert/e Money |  |  | x |
-|  | Chef/Cheffe Security |  |  | x |
-|  | Expert/e Security |  |  | x |
-|  | Chef/Cheffe Safety |  |  | x |
-|  | Expert/e Safety |  |  | x |
-|  | Chef/Cheffe Analyse des risques Niveaux régionaux |  |  | x |
-|  | Spécialiste Analyse des risques Niveaux régionaux |  |  | x |
-|  | Spécialiste Analyse des risques Niveaux régionaux et suppl. |  |  | x |
-| OFDF, <br>Poursuites pénales | Chef/Cheffe Poursuites pénales |  |  | x |
-| OFDF, <br>Poursuites pénales, Recherche d’informations et Enquêtes préliminaires | Chef/Cheffe Recherche d’informations et Enquêtes préliminaires |  |  | x |
-|  | Expert/e coopération douanière policière |  |  | x |
-|  | Officier/Officière de liaison OFDF (Europol) | x |  | x |
-|  | Chef/Cheffe Recherche d’informations |  |  | x |
-|  | Inspecteur/Inpsectrice Digital forensics |  |  | x |
-|  | Inspecteur/Inspectrice OSINT et Analyse de réseau |  |  | x |
-|  | Chef/Cheffe Enquêtes préliminaires |  |  | x |
-|  | Chef/Cheffe Enquêtes préliminaires et suppl. |  |  | x |
-|  | Inspecteur/Inspectrice Enquêtes préliminaires |  |  | x |
-| OFDF, <br>Poursuites pénales, MEK | Chef/Cheffe Commandement d’intervention mobile (MEK) Helvetia |  |  | x |
-|  | Suppl. |  |  | x |
-|  | Chef/Cheffe Coordination engagement MEK |  |  | x |
-|  | Chef/Cheffe groupe MEK |  |  | x |
-|  | Chef/Cheffe d’équipe MEK |  |  | x |
-|  | Spécialiste Observation MEK |  |  | x |
-|  | Chef/Cheffe groupe Technique MEK |  |  | x |
-|  | Spécialiste Technique MEK |  |  | x |
-| OFDF, <br>Poursuites pénales, <br>Antifraude douanière | Chef/Cheffe Antifraude douanière |  |  | x |
-|  | Chef/Cheffe Antifraude douanière et suppl. |  |  | x |
-|  | Assistant/e Antifraude douanière |  |  | x |
-|  | Chef/Cheffe Groupe d’enquêtes Antifraude douanière |  |  | x |
-|  | Chef/Cheffe Groupe d’enquêtes Antifraude douanière et suppl. |  |  | x |
-|  | Inspecteur/Inspectrice Antifraude douanière |  |  | x |
-| OFDF, <br>Soutien, | Chef/Cheffe Soutien |  |  | x |
-| OFDF, <br>OP, Niveau direction | Chef/Cheffe Opérations |  |  | x |
-|  | Chef/Cheffe État-major Opérations |  |  | x |
-|  | Coordinateur/Coordinatrice Tiger/ Fox Opérations |  |  | x |
-| OFDF, <br>OP, Niveau région | Chef/Cheffe Niveau région NR |  |  | x |
-| OFDF, <br>OP, Niveau Local | Chef/Cheffe Niveau Local NL |  |  | x |
-| PUBLICA, <br>Comptabilité | Spécialiste Comptabilité |  | x |  |
-|  | Chef/Cheffe suppl. Comptabilité |  | x |  |
-| PUBLICA, <br>Immobilier | Chef/Cheffe Immobilier |  | x |  |
-|  | Stv. Chef/Cheffe Immobilier |  | x |  |
-|  | Portfolio Manager |  | x |  |
-| PUBLICA, <br>Gestion de portefeuille | Portfolio Manager |  | x |  |
-|  | Senior Portfolio Manager |  | x |  |
-| PUBLICA, <br>Private Markets | Private Markets Specialist |  | x |  |
-| PUBLICA, <br>Operations, Risk & Compliance | Collaborateur spécialisé/Collaboratrice spécialisée ORC |  | x |  |
-|  | Chef/Cheffe suppl ORC |  | x |  |
-| PUBLICA, <br>Asset Management | Chef/Cheffe Asset Management |  | x |  |
-| 7. DEFR |  |  |  |  |
-| SEFRI | Détaché/e | x |  |  |
-| SEFRI,<br>Division Affaires spatiales | Chef/Cheffe |  | x |  |
-|  | Responsable du groupe |  | x |  |
-|  | Conseiller/Conseillère scientifique, responsable de programme |  | x |  |
-| 8. DETEC |  |  |  |  |
-| *Aucune* |  |  |  |  |
+## I. Chancellerie fédérale (ChF)
 
-## 2. Degré de contrôle «contrôle de sécurité élargi»:
+| Unité administrative | Fonction | CSB<br>art. 11, al. 1, OCSP | CSE<br>art. 11, al. 2, OCSP | Audition | CSP ChF |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | let. a | let. b | let. c | let. a | let. b | let. c | let. d | let. e | let. f | art. 19, al. 2 |  |
+| Service spécialisé CSP | Chef/Cheffe du Service spécialisé CSP |  |  |  |  |  |  |  |  | × | × |  |
+|  | Risk Profiler |  |  |  |  |  |  |  |  | × | × |  |
+| Secteur TNI | Délégué/e à la transformation numérique et à la gouvernance de l’informatique |  |  |  | × |  |  |  |  |  | × |  |
+| Secteur Conseil fédéral | Vice-chancelier/Vice-chancelière de la Confédération |  |  |  | × |  |  |  |  |  | × |  |
+| Secteur communication et stratégie | Vice-chancelier/Vice-chancelière de la Confédération |  |  |  | × |  |  |  |  |  | × |  |
 
-| Unité administrative | Fonction | Contrôle de sécurité élargi <br>(art. 11, al. 2, OCSP) | Audition<br>(art. 19, al. 2) |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|
-|  |  | Let. a | Let. b | Let. c | Let. d | Let. e | Let. f |  |
-| 1. Chancellerie fédérale |  |  |  |  |  |  |  |  |
-| ChF, <br>Service spécialisé CSP | Chef/Cheffe du Service spécialisé CSP |  |  |  |  |  | x | x |
-| ChF, <br>Service spécialisé CSP | Risk Profiler/in |  |  |  |  |  | x | x |
-| ChF, <br>Secteur TNI | Délégué à la transformation numérique et à la gouvernance de l’informatique | x |  |  |  |  |  | x |
-| ChF, <br>Secteur Conseil fédéral | Vice-chancelier de la Confédération | x |  |  |  |  |  | x |
-| ChF, <br>Secteur communication et stratégie | Vice-chancelier de la Confédération | x |  |  |  |  |  | x |
-| 2. DFAE |  |  |  |  |  |  |  |  |
-| Généralités | Secrétaire général, <br>Secrétaire d’État, <br>Directeur d’office | x |  |  |  |  |  | x |
-|  | Secrétaire général suppl., <br>secrétaire d’État suppl., <br>directeur d’office suppl. |  | x |  |  |  |  | x |
-|  | Chef/Cheffe de mission | x |  |  |  |  |  | x |
-| 3. DFI |  |  |  |  |  |  |  |  |
-| Généralités | Secrétaire général, <br>directeur d’office | x |  |  |  |  |  | x |
-|  | Secrétaire général suppl. et <br>directeur d’office suppl. |  | x |  |  |  |  | x |
-| 4. DFJP |  |  |  |  |  |  |  |  |
-| Généralités | Secrétaire général, secrétaire d’État, directeur d’office | x |  |  |  |  |  | x |
-|  | Secrétaire général suppl., <br>secrétaire d’État suppl., <br>directeur d’office suppl. |  | x |  |  |  |  | x |
-| SCPT | Directeur/Directrice |  |  | x |  |  |  |  |
-| ISDC | Directeur/Directrice |  |  | x |  |  |  |  |
-| IPI | Directeur/Directrice |  |  | x |  |  |  |  |
-| ASR | Directeur/Directrice |  |  | x |  |  |  |  |
-| METAS | Directeur/Directrice |  |  | x |  |  |  |  |
-| 5. DDPS |  |  |  |  |  |  |  |  |
-| Généralités | Secrétaire général, <br>secrétaire d’État, <br>directeur d’office | x |  |  |  |  |  | x |
-|  | Secrétaire général suppl., secrétaire d’État suppl. et directeur d’office suppl. |  | x |  |  |  |  | x |
-| Office de l’auditeur en chef | Auditeur en chef | x |  |  |  |  |  |  |
-|  | Chef/Cheffe Services centraux |  | x |  |  |  |  |  |
-| SEPOS | Personnel du Service spécialisé CSP DDPS |  |  |  |  |  | x | x |
-|  | Chef/Cheffe Stratégie et coopération | x |  |  |  |  |  | x |
-| Groupement Défense, <br>EM A | CdA | x |  |  |  |  |  | x |
-|  | Chef/Cheffe EM A | x |  |  |  |  |  | x |
-|  | CEM CdA | x |  |  |  |  |  | x |
-|  | CEMIO |  |  |  |  |  |  | x |
-|  | Chef/Cheffe Planification armée, rempl chef/cheffe EM A | x | x |  |  |  |  | x |
-|  | OSA CdA | x |  |  |  |  |  | x |
-|  | Chef/Cheffe projet cdmt Cyber | x |  |  |  |  |  | x |
-|  | Of gén Centre de politique de sécurité | x |  |  |  |  |  | x |
-|  | Coll spéc Engagements, cons mil chef/cheffe DDPS | x |  |  |  |  |  | x |
-|  | Représentant/e mil senior auprès de l’OTAN | x |  |  |  |  |  | x |
-|  | Chef/Cheffe Relations internationales <br>Défense | x |  |  |  |  |  | x |
-|  | AD (of gén) | x |  |  |  |  |  | x |
-| Groupement Défense, <br>cdmt Opérations | Chef/Cheffe cdmt Opérations | x |  |  |  |  |  | x |
-|  | Rempl chef/cheffe cdmt Opérations | x | x |  |  |  |  | x |
-|  | Chef/Cheffe EM cdmt Opérations | x |  |  |  |  |  | x |
-|  | Chef/Cheffe RM & SPPA | x |  |  |  |  |  | x |
-|  | Commandant/e Forces terrestres | x |  |  |  |  |  | x |
-|  | Commandant/e brigade mécanisée 1 | x |  |  |  |  |  | x |
-|  | Commandant/e brigade mécanisée 4 | x |  |  |  |  |  | x |
-|  | Commandant/e brigade mécanisée 11 | x |  |  |  |  |  | x |
-|  | Commandant/e div ter 1 | x |  |  |  |  |  | x |
-|  | Rempl commandant/e div ter 1, <br>commandant/e PdG | x |  |  |  |  |  | x |
-|  | CEM QG, chef/cheffe instruction div ter 1 | x |  |  |  |  |  | x |
-|  | Commandant/e bur coord 1 | x |  |  |  |  |  | x |
-|  | Commandant/e div ter 2 | x |  |  |  |  |  | x |
-|  | Rempl commandant/e div ter 2 | x |  |  |  |  |  | x |
-|  | Commandant/e div ter 3 | x |  |  |  |  |  | x |
-|  | Rempl commandant/e div ter 3 | x |  |  |  |  |  | x |
-|  | Commandant/e div ter 4 | x |  |  |  |  |  | x |
-|  | Rempl commandant/e div ter 4 | x |  |  |  |  |  | x |
-|  | Commandant/e LW | x |  |  |  |  |  | x |
-|  | Rempl commandant/e FA | x |  |  |  |  |  | x |
-|  | Commandant/e br DSA 33 | x |  |  |  |  |  | x |
-|  | Commandant/e Police militaire | x |  |  |  |  |  | x |
-|  | CEM | x |  |  |  |  |  | x |
-|  | Chef/Cheffe délégation | x |  |  |  |  |  | x |
-| Groupement Défense, <br>Base logistique de l’armée | Chef/Cheffe BLA | x |  |  |  |  |  | x |
-|  | Rempl chef/cheffe BLA | x | x |  |  |  |  | x |
-|  | Chef/Cheffe Affaires sanitaires / Médecin en chef de l’armée | x |  |  |  |  |  | x |
-| Groupement Défense, <br>cdmt Cyber | Chef/Cheffe cdmt Cyber | x |  |  |  |  |  | x |
-|  | Commandant/e br aide cdmt 41 | x |  |  |  |  |  | x |
-| Groupement Défense, <br>cdmt Instruction | Commandant/e école d’état-major | x |  |  |  |  |  | x |
-|  | Commandant/e FSCA / <br>rempl chef/cheffe Instruction | x | x |  |  |  |  | x |
-|  | Commandant/e Académie militaire | x |  |  |  |  |  | x |
-|  | Commandant/e école centrale | x |  |  |  |  |  | x |
-|  | Commandant/e FOAP génie/sauv/NBC | x |  |  |  |  |  | x |
-|  | Commandant/e FOAP logistique | x |  |  |  |  |  | x |
-|  | Commandant/e FOAP blindés/artillerie | x |  |  |  |  |  | x |
-|  | Chef/Cheffe Personnel de l’armée | x |  |  |  |  |  | x |
-|  | Chef/Cheffe cdmt Instruction / <br>rempl CdA | x | x |  |  |  |  | x |
-| AS-Rens | Chef/Cheffe de l’AS-Rens |  |  | x |  |  |  | x |
-| 6. DFF |  |  |  |  |  |  |  |  |
-| Généralités | Secrétaire général, <br>secrétaire d’État, <br>directeur d’office | x |  |  |  |  |  | x |
-|  | Secrétaire général suppl., <br>secrétaire d’État suppl., <br>directeur d’office suppl. |  | x |  |  |  |  | x |
-| OFPER, <br>Gestion du personnel | Chef/Cheffe Gestion du personnel et budgétisation |  |  |  | x |  |  |  |
-| CDF | Directeur/Directrice |  |  | x |  |  |  |  |
-| PUBLICA | Directeur/ Directrice |  |  | x |  |  |  |  |
-| 7. DEFR |  |  |  |  |  |  |  |  |
-| Généralités | Secrétaire général, <br>secrétaire d’État, <br>directeur d’office | x |  |  |  |  |  | x |
-|  | Secrétaire général suppl., <br>secrétaire d’État suppl., <br>directeur d’office suppl. |  | x |  |  |  |  | x |
-| OFAG | Personnes travaillant en permanence à l’étranger pour l’OFAG |  |  |  | x |  |  |  |
-| SECO, <br>Direction de la promotion <br>économique | Chef/Cheffe | x |  |  |  |  |  | x |
-| Domaine des EPF, CEPF | Présidente/Président |  |  | x |  |  |  |  |
-| Domaine des EPF, EPFZ | Présidente/Président |  |  | x |  |  |  |  |
-| Domaine des EPF, EPFL | Présidente/Président |  |  | x |  |  |  |  |
-| Domaine des EPF, PSI | Directrice/Directeur |  |  | x |  |  |  |  |
-| Domaine des EPF, EMPA | Directrice/Directeur |  |  | x |  |  |  |  |
-| Domaine des EPF, WSL | Directrice/Directeur |  |  | x |  |  |  |  |
-| Domaine des EPF, Eawag | Directrice/Directeur |  |  | x |  |  |  |  |
-| 8. DETEC |  |  |  |  |  |  |  |  |
-| Généralités | Secrétaire général, <br>Secrétaire d’État, <br>Directeur d’office | x |  |  |  |  |  | x |
-|  | Secrétaire général suppl., <br>Secrétaire d’État suppl., <br>Directeur d’office suppl. |  | x |  |  |  |  | x |
+## II. Département fédéral des affaires étrangères (DFAE)
+
+| Unité administrative | Fonction | CSB<br>art. 11, al. 1, OCSP | CSE<br>art. 11, al. 2, OCSP | Audition | CSP ChF |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | let. a | let. b | let. c | let. a | let. b | let. c | let. d | let. e | let. f | art. 19, al. 2 |  |
+| a. Secrétariat d’État du DFAE (SEE-DFAE) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Secrétaire d’État |  |  |  | × |  |  |  |  |  | × | × |
+|  | Secrétaire d’État suppléant/e |  |  |  |  | × |  |  |  |  | × | × |
+|  | Délégué/e du Conseil fédéral pour la reconstruction de l’Ukraine (DFAE) |  |  |  | × |  |  |  |  |  | × | × |
+| Représentation officielle à l’étranger | Carrière diplomatique | × |  |  |  |  |  |  |  |  |  |  |
+|  | Carrière ACGF | × |  |  |  |  |  |  |  |  |  |  |
+|  | Carrière Coopération internationale | × |  |  |  |  |  |  |  |  |  |  |
+|  | Personnel spécialisé transférable | × |  |  |  |  |  |  |  |  |  |  |
+|  | Personnel OPers-PDHH | × |  |  |  |  |  |  |  |  |  |  |
+|  | Personnel affecté à l’étranger – Services généraux | × |  |  |  |  |  |  |  |  |  |  |
+|  | Chef/fe de poste | × |  |  |  |  |  |  |  |  |  |  |
+|  | Chef/fe de poste suppléant/e | × |  |  |  |  |  |  |  |  |  |  |
+|  | Chef/fe de mission |  |  |  | × |  |  |  |  |  | × | × |
+|  | Chef/fe de mission suppléant/e | × |  |  |  |  |  |  |  |  |  |  |
+| b. Secrétariat général (SG-DFAE) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Secrétaire général/e |  |  |  | × |  |  |  |  |  | × | × |
+|  | Secrétaire général/e suppléant/e |  |  |  |  | × |  |  |  |  | × | × |
+| c. Direction consulaire (DC) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/trice |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/trice suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| d. Direction du droit international public (DDIP) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/trice |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/trice suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| e. Direction du développement et de la coopération (DDC) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/trice |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/trice suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| f. Direction des ressources (DR) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/trice |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/trice suppl. |  |  |  |  | × |  |  |  |  |  |  |
+
+## III. Département fédéral de l’intérieur (DFI)
+
+| Unité administrative | Fonction | CSB<br>art. 11, al. 1, OCSP | CSE<br>art. 11, al. 2, OCSP | Audition | CSP ChF |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | let. a | let. b | let. c | let. a | let. b | let. c | let. d | let. e | let. f | art. 19 al. 2 |  |
+| a. Secrétariat général du (DFI) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Secrétaire général/e |  |  |  | × |  |  |  |  |  | × | × |
+|  | Secrétaire général/e suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| b. Bureau fédéral de l’égalité entre femmes et hommes (BFEG) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| c. Office fédéral de la culture (OFC) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| d. Archives fédérales suisses (AFS) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| e. Office fédéral de météorologie et de climatologie (MétéoSuisse) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| f. Office fédéral de la santé publique (OFSP) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| g. Office fédéral de la statistique (OFS) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| h. Office fédéral des assurances sociales (OFAS) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| i. Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+
+## IV. Département fédéral de justice et police (DFJP)
+
+| Unité administrative | Fonction | CSB<br>art. 11, al. 1, OCSP | CSE<br>art. 11, al. 2, OCSP | Audition | CSP ChF |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | let. a | let. b | let. c | let. a | let. b | let. c | let. d | let. e | let. f | art. 19 al. 2 |  |
+| a. Commissions extraparlementaires et unités de l’administration fédérale décentralisée |  |  |  |  |  |  |  |  |  |  |  |  |
+| ISDC | Directeur/Directrice |  |  |  |  |  | × |  |  |  |  | × |
+| IPI | Directeur/Directrice |  |  |  |  |  | × |  |  |  |  | × |
+| ASR | Directeur/Directrice |  |  |  |  |  | × |  |  |  |  | × |
+| METAS | Directeur/Directrice |  |  |  |  |  | × |  |  |  |  | × |
+| Service SCPT | Directeur/Directrice |  |  |  |  |  | × |  |  |  |  | × |
+| b. Secrétariat général du (DFJP) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Secrétaire général/Secrétaire générale |  |  |  | × |  |  |  |  |  | × | × |
+|  | Secrétaire général/Secrétaire générale suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| c. Office fédéral de la justice (OFJ) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Directeur/Directrice |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| Extraditions | Co-chef/Co-cheffe AUSL |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. AUSL |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste pour les recherches internationales de personnes |  |  | × |  |  |  |  |  |  |  |  |
+|  | Juriste |  |  | × |  |  |  |  |  |  |  |  |
+|  | Collaborateur spécialisé/Collaboratrice spécialisée |  |  | × |  |  |  |  |  |  |  |  |
+|  | Secrétaire |  |  | × |  |  |  |  |  |  |  |  |
+| Entraide judiciaire internationale | Chef/Cheffe IRH / Sous‑directeur/Sous‑directrice |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. IRH |  |  | × |  |  |  |  |  |  |  |  |
+|  | Assistant/Assistante de domaine de direction |  |  | × |  |  |  |  |  |  |  |  |
+|  | Procureur/e de liaison de la Suisse auprès d’Eurojust |  |  | × |  |  |  |  |  |  |  |  |
+|  | Procureur/e de liaison suppl. de la Suisse auprès d’Eurojust |  |  | × |  |  |  |  |  |  |  |  |
+|  | Stagiaire scientifique IRH |  |  | × |  |  |  |  |  |  |  |  |
+| Traités internationaux | Chef/Cheffe INTV |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. INTV |  |  | × |  |  |  |  |  |  |  |  |
+|  | Juriste |  |  | × |  |  |  |  |  |  |  |  |
+| Entraide judiciaire I | Chef/Cheffe RH I |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. RH I |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte en économie et finances |  |  | × |  |  |  |  |  |  |  |  |
+|  | Juriste |  |  | × |  |  |  |  |  |  |  |  |
+|  | Collaborateur spécialisé/Collaboratrice spécialisée / Assistant/Assistante |  |  | × |  |  |  |  |  |  |  |  |
+| Entraide judiciaire II | Chef/Cheffe RH II |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. RH II |  |  | × |  |  |  |  |  |  |  |  |
+|  | Responsable des demandes d’entraide judiciaire |  |  | × |  |  |  |  |  |  |  |  |
+|  | Juriste |  |  | × |  |  |  |  |  |  |  |  |
+|  | Secrétaire |  |  | × |  |  |  |  |  |  |  |  |
+| Protection internationale des droits de l’homme | Chef/Cheffe IMRS / Agent/e du gouvernement | × |  |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. IMRS / Agent/e suppléant/e du gouvernement | × |  |  |  |  |  |  |  |  |  |  |
+| Trova Services (TS) | Chef/Cheffe TS |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. TS / Spécialiste TROVA II |  |  | × |  |  |  |  |  |  |  |  |
+|  | Intérimaire |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste TROVA I |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste TROVA II |  |  | × |  |  |  |  |  |  |  |  |
+|  | Collaborateur spécialisé/Collaboratrice spécialisée |  |  | × |  |  |  |  |  |  |  |  |
+| Infostar | Chef/Cheffe FIS |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. FIS / Manager des exigences |  |  | × |  |  |  |  |  |  |  |  |
+|  | Collaborateur spécialisé/Collaboratrice spécialisée II |  |  | × |  |  |  |  |  |  |  |  |
+| Casier judiciaire | Chef/Cheffe SSR |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. SSR |  |  | × |  |  |  |  |  |  |  |  |
+|  | Juriste |  |  | × |  |  |  |  |  |  |  |  |
+|  | Collaborateur spécialisé/Collaboratrice spécialisée I VOSTRA |  |  | × |  |  |  |  |  |  |  |  |
+|  | Collaborateur spécialisé/Collaboratrice spécialisée II VOSTRA |  |  | × |  |  |  |  |  |  |  |  |
+|  | Secrétaire |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste I VOSTRA |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste II VOSTRA |  |  | × |  |  |  |  |  |  |  |  |
+| d. Secrétariat d’État aux migrations (SEM) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction/Stabsbereiche | Secrétaire d’État aux migrations |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice suppléant/e du SEM |  |  |  |  | × |  |  |  |  | × | × |
+| e. Office fédéral de la police (fedpol) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction / CEM | Directeur/Directrice |  |  |  | × |  |  |  | × |  | × | × |
+| Division Communication et état-major de direction | Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| État-major de direction | Chef/Cheffe de division suppl. / Chef/Cheffe de domaine |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de domaine suppl. / Conseiller spécialisé/Conseillère spécialisée II |  |  |  |  |  |  |  | × |  | × |  |
+| Communication | Chef/Cheffe Communication |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine de direction PCD | Chef/Cheffe du Domaine de direction PCD |  |  |  |  |  |  |  | × |  | × |  |
+| Division MROS | Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine Affaires internationales | Chef/Cheffe de division suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine Coordination et stratégie | Chef/Cheffe de division suppl. (co‑direction) / Chef/Cheffe de domaine |  |  |  |  |  |  |  | × |  | × |  |
+| Division Droit | Chef/Cheffe suppl. PCD / Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine de direction GRS | Chef/Cheffe du Domaine de direction GRS |  |  |  |  | × |  |  | × |  | × |  |
+| État-major GRS | Chef/Cheffe suppl. GRS / Chef/Cheffe d’état-major GRS |  |  |  |  |  |  |  | × |  | × |  |
+| Division Gouvernance numérique | Chef/Cheffe de division / CIO |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine de direction SFS | Chef/Cheffe du Domaine de direction SFS |  |  |  |  |  |  |  | × |  | × |  |
+| Division Gestion, situation et état-major SFS | Chef/Cheffe suppl. SFS / Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Division Sécurité des personnes et des biens immobiliers | Chef/Cheffe suppl. SFS / Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Division Engagement, formation et planification | Chef/Cheffe suppl. SFS / Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| SPO 1 Commissariat Gestion des menaces et sécurité des biens immobiliers | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Commissaire SPO |  |  |  |  |  |  |  | × |  | × |  |
+| SPO 2 Commissariat Protection des personnes et des biens immobiliers | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Commissaire SPO |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine Évaluation de la menace | Chef/Cheffe de domaine |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de domaine suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat Gardes de sûreté dans l’aviation | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine spécialisé Engagement | Chef/Cheffe de commissariat suppl. / Chef/Cheffe de domaine spécialisé |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine de direction PJF | Chef/Cheffe du Domaine de direction PJF |  |  |  |  |  |  |  | × |  | × |  |
+| Division Opérations | Chef/Cheffe suppl. PJF / Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat COP | Chef/Cheffe de division suppl. / Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat ZS OKBM | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat ZS MM | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat ZS CYC | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Division Gestion, planification et état-major PJF | Chef/Cheffe suppl. PJF |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine Administration et ressources | Chef/Cheffe de division suppl. / Chef/Cheffe de domaine |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de domaine suppl. / Spécialiste de police II |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Enquêteur fédéral/Enquêtrice fédérale II |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine Innovation et appui TI | Chef/Cheffe de domaine |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de domaine suppl. / Spécialiste de police II |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine Formation police judiciaire | Chef/Cheffe du Domaine Formation police judiciaire |  |  |  |  |  |  |  | × |  | × |  |
+| Division Protection de l’État, organisations criminelles | Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat SK 1 Berne | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat SK 2 Berne | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat SK 3 Lugano | Chef/Cheffe de division suppl. / Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Division Criminalité économique | Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat WK 1 Berne | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat WK 2 Lausanne | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat WK 3 Lugano | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat WK 4 Zurich | Chef/Cheffe de division suppl. / Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Division Entraide judiciaire, terrorisme, droit pénal international | Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat RTV 1 | Chef/Cheffe de division suppl. / Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat RTV 2 | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat RTV 3 | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Division Forensique TI, communication | Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat IFC 1 Soutien numérique aux enquêtes | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Spécialiste en forensique TI |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat IFC 2 Forensique numérique | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Spécialiste en forensique TI |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat IFC 3 Surveillance des télécommunications et police scientifique | Chef/Cheffe de division suppl. / Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Spécialiste en forensique TI |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Enquêteur fédéral/Enquêtrice fédérale II |  |  |  |  |  |  |  | × |  | × |  |
+| Division Engagements opérationnels spéciaux | Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat OSE 1 | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat OSE 2 | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. a.i. / Enquêteur fédéral/Enquêtrice fédérale II |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat OSE 3 | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Enquêteur fédéral/Enquêtrice fédérale II |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat OSE 4 | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Enquêteur fédéral/Enquêtrice fédérale II |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat OSE 5 | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Enquêteur fédéral/Enquêtrice fédérale II |  |  |  |  |  |  |  | × |  | × |  |
+| Division Analyse criminelle | Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat KA 1 | Chef/Cheffe de division suppl. / Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Analyste de police |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat KA 2 | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Analyste de police |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat KA 3 | Chef/Cheffe de commissariat / Chef/Cheffe de commissariat suppl. |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat KA 4 | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+|  | Chef/Cheffe de commissariat suppl. / Analyste de police |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine de direction SPI | Chef/Cheffe du Domaine de direction SPI |  |  |  |  |  |  |  | × |  | × |  |
+| Division Gestion, planification et état-major SPI | Chef/Cheffe suppl. SPI / Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Domaine de direction CPI | Chef/Cheffe du Domaine de direction CPI |  |  |  |  |  |  |  | × |  | × |  |
+| Division Centrale d’engagement et d’alarme – SIRENE CH | Chef/Cheffe suppl. CPI / Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat Centrale d’engagement et d’alarme fedpol 1 | Chef/Cheffe de division suppl. / Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat Centrale d’engagement et d’alarme fedpol 2 | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+| Division Coopération policière opérationnelle | Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat Europol et INTERPOL | Chef/Cheffe de division suppl. / Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+| Commissariat Situations spéciales | Chef/Cheffe de commissariat |  |  |  |  |  |  |  | × |  | × |  |
+| Division Affaires internationales | Chef/Cheffe suppl. CPI / Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| Division Gestion et planification | Chef/Cheffe de division |  |  |  |  |  |  |  | × |  | × |  |
+| fedpol | Collaborateur/Collaboratrice |  |  | × |  |  |  |  |  |  |  |  |
+|  | Apprenti/Apprentie |  |  | × |  |  |  |  |  |  |  |  |
+|  | Stagiaire |  |  | × |  |  |  |  |  |  |  |  |
+
+## V. Département fédéral de la défense, de la protection de la population et des sports (DDPS)
+
+| Unité administrative | Fonction | CSB<br>art. 11, al. 1, OCSP | CSE<br>art. 11, al. 2, OCSP | Audition | CSP ChF |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | let. a | let. b | let. c | let. a | let. b | let. c | let. d | let. e | let. f | art. 19 al. 2 |  |
+| a. Secrétariat général (SG-DDPS) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Conduite | Secrétaire général/e |  |  |  | × |  |  |  |  |  | × | × |
+| Ressources | Chef/Cheffe ress / Secrétaire général/e suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| b. Office de l’auditeur en chef (OAC) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Auditeur/trice en chef |  |  |  | × |  |  |  |  |  | × | × |
+| c. Service de renseignement de la Confédération (SRC) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/trice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/trice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| d. Secrétariat d’État à la politique de sécurité (SEPOS) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Conduite | Secrétaire d’État |  |  |  | × |  |  |  |  |  | × | × |
+| Stratégie et coopération | Secrétaire d’État suppl. / Chef/Cheffe Stratégie et coopération |  |  |  | × |  |  |  |  |  | × | × |
+| Service spécialisé de la Confédération pour la sécurité de l’information | Chef/Cheffe service spécialisé de la Confédération pour la sécurité de l’information |  |  |  |  | × |  |  |  |  | × | × |
+| Réseau national de sécurité (RNS) | Délégué/e Réseau national de sécurité (RNS) |  |  |  | × |  |  |  |  |  | × | × |
+| Service spécialisé CSP | Chef/Cheffe Service spécialisé CSP |  |  |  |  |  |  |  |  | × | × | × |
+|  | Chef/Cheffe Support de la gestion |  |  |  |  |  |  |  |  | × | × | × |
+|  | Chef/Cheffe de projet |  |  |  |  |  |  |  |  | × | × | × |
+|  | Chef/Cheffe Processus et systèmes |  |  |  |  |  |  |  |  | × | × | × |
+|  | Gestionnaire de processus |  |  |  |  |  |  |  |  | × | × | × |
+|  | Chef/Cheffe Service d’état-major Droit |  |  |  |  |  |  |  |  | × | × | × |
+|  | Juriste CSP |  |  |  |  |  |  |  |  | × | × | × |
+|  | Chef/Cheffe Collecte des données Service spécialisé CSP |  |  |  |  |  |  |  |  | × | × | × |
+|  | Spécialiste collecte des données |  |  |  |  |  |  |  |  | × | × | × |
+|  | Co-chef/Co-cheffe Centrale CSP |  |  |  |  |  |  |  |  | × | × | × |
+|  | Spécialiste CSP |  |  |  |  |  |  |  |  | × | × | × |
+|  | Chef/Cheffe Centre de recrutement |  |  |  |  |  |  |  |  | × | × | × |
+|  | Stagiaire universitaire |  |  |  |  |  |  |  |  | × | × | × |
+| e. Office fédéral de l’armement (armasuisse) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe de l’armement / Directeur/trice d’armasuisse |  |  |  | × |  |  |  |  |  | × | × |
+| Science et technologies | Chef/Cheffe de l’armement suppl. / Chef/Cheffe de domaine de compétence |  |  |  |  | × |  |  |  |  | × | × |
+| f. Office fédéral de topographie (swisstopo) |  |  |  |  |  |  |  |  |  |  |  |  |
+| DIR | Directeur/trice de swisstopo |  |  |  | × |  |  |  |  |  | × | × |
+| Coordination, services et informations géographiques (COSIG) | Directeur/trice suppl. et responsable du domaine COSIG |  |  |  |  | × |  |  |  |  | × | × |
+| g. Office fédéral de la protection de la population (OFPP) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Directeur/trice de l’OFPP |  |  |  | × |  |  |  |  |  | × | × |
+| Division Ressources RES, direction | Chef/Cheffe Division Ressources / Chef/Cheffe Personnel, Directeur/trice suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| h. Office fédéral du sport (OFSPO) |  |  |  |  |  |  |  |  |  |  |  |  |
+| DIR | Directeur/trice de l’OFSPO |  |  |  | × |  |  |  |  |  | × | × |
+| PSAJ | Directeur/trice suppl. de l’OFSPO |  |  |  |  | × |  |  |  |  | × | × |
+| i. Office fédéral de la cybersécurité (OFCS) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Directeur/trice d’office |  |  |  | × |  |  |  |  |  | × | × |
+| État-major de direction | Chef/Cheffe État-major de direction, directeur/trice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| j. Autorité de surveillance indépendante des activités de renseignement (AS-Rens) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe AS-Rens. |  |  |  |  |  | × |  |  |  | × | × |
+| k. Groupement Défense (D) |  |  |  |  |  |  |  |  |  |  |  |  |
+| **État-major de l’armée (EM A)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| EM A | CdA |  |  |  | × |  |  |  |  |  | × | × |
+|  | Chef/Cheffe EM A |  |  |  | × |  |  |  |  |  | × | × |
+| Planification de l’armée | Chef/Cheffe Planification de l’armée |  |  |  | × |  |  |  |  |  | × | × |
+| Relations internationales Défense | Chef/Cheffe Relations internationales D |  |  |  | × |  |  |  |  |  | × | × |
+|  | AD (of. gén.) |  |  |  | × |  |  |  |  |  | × | × |
+|  | Chef/Cheffe délégation NNSC en Corée |  |  |  | × |  |  |  |  |  |  |  |
+|  | Of. gén. Centres de politique de paix et de sécurité, Genève |  |  |  | × |  |  |  |  |  | × | × |
+|  | Of. gén. Centre de politique de sécurité, Genève |  |  |  | × |  |  |  |  |  | × | × |
+| Personnel Défense / Pool D | OGA CdA |  |  |  | × |  |  |  |  |  | × | × |
+|  | Coll. engagements spéciaux / Cons. mil. chef/cheffe DDPS |  |  |  | × |  |  |  |  |  | × | × |
+|  | Chef/Cheffe de projet cdmt Cyber |  |  |  | × |  |  |  |  |  | × | × |
+|  | Of. gén. Centre de politique de sécurité, Genève |  |  |  | × |  |  |  |  |  | × | × |
+|  | Représentant/e mil. senior auprès de l’OTAN à Bruxelles |  |  |  | × |  |  |  |  |  | × | × |
+| RISU | Chef/Cheffe RISU / Rempl. chef/cheffe EM A |  |  |  | × |  |  |  |  |  | × | × |
+| EM CdA | Chef/Cheffe d’état-major du chef/de la cheffe de l’armée (CEM CdA) |  |  |  | × |  |  |  |  |  | × | × |
+| EM Instruction opérative | Chef/Cheffe d’état-major de l’instruction opérative (CEMIO) |  |  |  | × |  |  |  |  |  | × | × |
+| **Commandement des Opérations (Cdmt Op)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Chef cdmt Op | Chef/Cheffe cdmt Opérations |  |  |  | × |  |  |  |  |  | × | × |
+| Rempl chef cdmt Op | Rempl. chef/cheffe cdmt Opérations |  |  |  | × |  |  |  |  |  | × | × |
+| CEM cdmt Op | CEM cdmt Opérations |  |  |  | × |  |  |  |  |  | × | × |
+| RM & SPPA | Chef/Cheffe RM & SPPA |  |  |  | × |  |  |  |  |  | × | × |
+| Forces terrestres (FT) | Commandant/e FT |  |  |  | × |  |  |  |  |  | × | × |
+| Br méc 1 | Commandant/e brigade mécanisée 1 |  |  |  | × |  |  |  |  |  | × | × |
+| Br méc 4 | Commandant/e brigade mécanisée 4 |  |  |  | × |  |  |  |  |  | × | × |
+| Br méc 11 | Commandant/e brigade mécanisée 11 |  |  |  | × |  |  |  |  |  | × | × |
+| Div ter 1 | Cdt div. ter. 1 |  |  |  | × |  |  |  |  |  | × | × |
+|  | Rempl. cdt div. ter. 1 / Cdt PdG |  |  |  | × |  |  |  |  |  | × | × |
+|  | CEM QG / Chef/Cheffe instr. div. ter. 1 |  |  |  | × |  |  |  |  |  | × | × |
+|  | Cdt office de coordination 1 |  |  |  | × |  |  |  |  |  | × | × |
+| Div ter 2 | Commandant/e division territoriale 2 |  |  |  | × |  |  |  |  |  | × | × |
+|  | Rempl. commandant/e div. ter. 2 |  |  |  | × |  |  |  |  |  | × | × |
+| Div ter 3 | Commandant/e division territoriale 3 |  |  |  | × |  |  |  |  |  | × | × |
+|  | Rempl. commandant/e div. ter. 3 |  |  |  | × |  |  |  |  |  | × | × |
+| Div ter 4 | Commandant/e division territoriale 4 |  |  |  | × |  |  |  |  |  | × | × |
+|  | Rempl. commandant/e div. ter. 4 |  |  |  | × |  |  |  |  |  | × | × |
+| Forces aériennes (FA) | Cdt FA |  |  |  | × |  |  |  |  |  | × | × |
+|  | Rempl. cdt FA |  |  |  | × |  |  |  |  |  | × | × |
+| Cdmt br DSA 33 | Commandant/e br. DSA 33 |  |  |  | × |  |  |  |  |  | × | × |
+| Police militaire (PM) | Commandant/e PM |  |  |  | × |  |  |  |  |  | × | × |
+| UNTSO | Chief of Staff |  |  |  | × |  |  |  |  |  | × | × |
+| NNSC | Chef/Cheffe de délégation |  |  |  | × |  |  |  |  |  | × | × |
+| **Base logistique de l’armée (BLA)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Chef/Cheffe BLA |  |  |  | × |  |  |  |  |  | × | × |
+| Développement et ress log | Chef/Cheffe développement et ress. log. / Rempl. chef/cheffe |  |  |  | × |  |  |  |  |  | × | × |
+| Affaires sanitaires | Chef/Cheffe Affaires sanitaires / Médecin en chef de l’armée |  |  |  | × |  |  |  |  |  | × | × |
+| **Commandement Cyber (Cdmt Cyber)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Chef cdmt Cyber | Chef/Cheffe cdmt Cyber |  |  |  | × |  |  |  |  |  | × | × |
+| Br aide cdmt 41 | Cdt br. aide cdmt 41 |  |  |  | × |  |  |  |  |  | × | × |
+| **Commandement de l’Instruction (Cdmt Instr)** |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Commandant/e École d’état-major général |  |  |  | × | × |  |  |  |  | × | × |
+|  | Commandant/e FSCA / Rempl. chef/cheffe Instruction |  |  |  | × |  |  |  |  |  | × | × |
+|  | Commandant/e Académie militaire |  |  |  | × |  |  |  |  |  | × | × |
+|  | Commandant/e École centrale |  |  |  | × | × |  |  |  |  | × | × |
+|  | Commandant/e FOAP aide cdmt |  |  |  | × |  |  |  |  |  | × | × |
+|  | Commandant/e FOAP génie/sauv./NBC |  |  |  | × | × |  |  |  |  | × | × |
+|  | Commandant/e FOAP infanterie |  |  |  | × |  |  |  |  |  | × | × |
+|  | Commandant/e FOAP logistique |  |  |  | × |  |  |  |  |  | × | × |
+|  | Commandant/e FOAP blindés/artillerie |  |  |  | × |  |  |  |  |  | × | × |
+| Personnel de l’armée, CEM Pers A | Chef/Cheffe Personnel de l’armée |  |  |  | × |  |  |  |  |  | × | × |
+|  | Chef/Cheffe cdmt Instruction / Rempl. CdA |  |  |  | × |  |  |  |  |  | × | × |
+|  | CEM cdmt Instruction |  |  |  | × |  |  |  |  |  | × | × |
+
+## VI. Département fédéral des finances (DFF)
+
+| Unité administrative | Fonction | CSB<br>art. 11, al. 1, OCSP | CSE<br>art. 11, al. 2, OCSP | Audition | CSP ChF |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | let. a | let. b | let. c | let. a | let. b | let. c | let. d | let. e | let. f | art. 19 al. 2 |  |
+| a. Secrétariat général (SG-DFF) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Secrétaire général/e |  |  |  | × |  |  |  |  |  | × | × |
+| État-major | Secrétaire général/e suppl. / chef/cheffe division État-major |  |  |  |  | × |  |  |  |  | × | × |
+| b. Secrétariat d’État aux questions financières internationales (SFI) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Secrétaire d’État |  |  |  | × |  |  |  |  |  | × | × |
+|  | Secrétaire d’État suppl. |  |  |  |  | × |  |  |  |  | × | × |
+|  | Représentant/Représentante de la Suisse au Conseil d’administration du FMI |  |  |  | × |  |  |  |  |  | × | × |
+| c. Administration fédérale des finances (AFF) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Directeur/Directrice |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| Trésorerie fédérale | Collaborateur/Collaboratrice Front Office Trésorerie |  | × |  |  |  |  |  |  |  |  |  |
+|  | Collaborateur/Collaboratrice Back Office Trésorerie |  | × |  |  |  |  |  |  |  |  |  |
+|  | Collaborateur/Collaboratrice Caisse d’épargne du personnel fédéral |  | × |  |  |  |  |  |  |  |  |  |
+|  | Collaborateur/Collaboratrice Risk Control Trésorerie |  | × |  |  |  |  |  |  |  |  |  |
+| Finances et comptabilité de la Confédération | Chef/Cheffe Comptabilité centrale |  | × |  |  |  |  |  |  |  |  |  |
+|  | Collaborateur/Collaboratrice Gestion des paiements |  | × |  |  |  |  |  |  |  |  |  |
+|  | Collaborateur/Collaboratrice Gestion de l’intégration (responsable des applications techniques) |  | × |  |  |  |  |  |  |  |  |  |
+| **Swissmint** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Directeur/Directrice |  | × |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Systèmes de management |  | × |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Marketing et ventes |  | × |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Technique |  | × |  |  |  |  |  |  |  |  |  |
+| Swissmint | Spécialiste en administration et ventes |  | × |  |  |  |  |  |  |  |  |  |
+| Production d’outils | Spécialiste en design de pièces de monnaie et atelier de gravure |  | × |  |  |  |  |  |  |  |  |  |
+|  | Spécialiste en production d’outils |  | × |  |  |  |  |  |  |  |  |  |
+| Production | Spécialiste en production |  | × |  |  |  |  |  |  |  |  |  |
+| d. Office fédéral du personnel (OFPER) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Directeur/Directrice de l’OFPER |  |  |  | × |  |  |  |  |  | × | × |
+| Gestion du personnel et controlling | Directeur/Directrice suppl., chef/cheffe Gestion du personnel et controlling |  |  |  |  | × |  |  |  |  | × | × |
+| Gestion du personnel | Chef/Cheffe Gestion du personnel et budgétisation |  |  |  |  |  |  | × |  |  |  |  |
+| Service financier | Chef/Cheffe Service financier OFPER |  | × |  |  |  |  |  |  |  |  |  |
+| e. Administration fédérale des contributions (AFC) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice |  |  |  | × |  |  |  |  |  | × | × |
+| DAT | Chef/Cheffe de division principale, directeur/directrice suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| f. Office fédéral de la douane et de la sécurité des frontières (OFDF) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Directeur/Directrice |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| État-major de direction | Chef/Cheffe État-major de direction |  |  | × |  |  |  |  |  |  |  |  |
+| PP, direction du DD | Chef/Cheffe Planification et pilotage |  |  | × |  |  |  |  |  |  |  |  |
+| SD, direction du DD | Chef/Cheffe Services numériques |  |  | × |  |  |  |  |  |  |  |  |
+| SD, Exploitation informatique | Chef/Cheffe Exploitation informatique / COO |  |  | × |  |  |  |  |  |  |  |  |
+| SD, Achitecture, sécurité de l’information et protection des données | Chef/Cheffe Achitecture, sécurité de l’information et protection des données |  |  | × |  |  |  |  |  |  |  |  |
+|  | Commissaire à la protection des données OFDF |  |  | × |  |  |  |  |  |  |  |  |
+|  | Préposé/Préposée à la sécurité de l’information OFDF |  |  | × |  |  |  |  |  |  |  |  |
+|  | Responsable de la cybersécurité |  |  | × |  |  |  |  |  |  |  |  |
+| Révision interne | Chef/Cheffe Révision interne |  |  | × |  |  |  |  |  |  |  |  |
+| Bases, direction du DD | Chef/Cheffe Bases |  |  | × |  |  |  |  |  |  |  |  |
+| Bases, Aide à la conduite | Chef/Cheffe Aide à la conduite |  |  | × |  |  |  |  |  |  |  |  |
+| Bases, Sécurité de la frontière | Chef/Cheffe Sécurité de la frontière |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Sécurité des personnes et collaboration nationale en matière de sécurité |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte Sécurité des personnes et collaboration nationale en matière de sécurité |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Sécurité des personnes et collaboration nationale en matière de sécurité |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Systèmes de contrôle aux frontières |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Systèmes de contrôle aux frontières |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Sécurité des marchandises |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert attaché/Experte attachée Frontex | × |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Contrôle de la frontière, migration et coopération internationale en matière de police |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Frontex |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Frontex |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Airline Liaison Officer (ALO) |  |  | × |  |  |  |  |  |  |  |  |
+| Bases, Circulation des marchandises | Chef/Cheffe Circulation des marchandises |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Accords de libre-échange et accords douaniers |  |  | × |  |  |  |  |  |  |  |  |
+| ADR, direction du DD | Chef/Cheffe Analyse des données et des risques |  |  | × |  |  |  |  |  |  |  |  |
+| ADR, Information et situation | Chef/Cheffe Information et situation |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Gestion de l’information |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte Gestion de l’information |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Situation |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte Situation |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Réseau de renseignements |  |  | × |  |  |  |  |  |  |  |  |
+|  | Attaché/Attachée OFDF | × |  | × |  |  |  |  |  |  |  |  |
+|  | Officier/Officière de liaison fedpol |  |  | × |  |  |  |  |  |  |  |  |
+|  | Officier/Officière de liaison Réseau de renseignements |  |  | × |  |  |  |  |  |  |  |  |
+|  | Officier/Officière de liaison SRC |  |  | × |  |  |  |  |  |  |  |  |
+| ADR, Analyse des risques | Co-chef/Co-cheffe Analyse des risques et chef/cheffe Analyse des risques Niveau national |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Money |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte Money |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Security |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte Security |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Safety |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte Safety |  |  | × |  |  |  |  |  |  |  |  |
+|  | Co-chef/Co-cheffe Analyse des risques et chef/cheffe Analyse des risques Niveaux régionaux |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Analyse des risques Niveau régional |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Analyse des risques Niveau régional |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Analyse des risques Niveau régional et suppl. |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Import Control System |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte Import Control System |  |  | × |  |  |  |  |  |  |  |  |
+| ADR, Service des données et analyses | Chef/Cheffe Service des données et analyses |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Données |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Données 1 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Données 2 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Données 3 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Personnes |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte Personnes 1 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Personnes 2 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Données 4 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Analytics |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste des données |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste des données senior |  |  | × |  |  |  |  |  |  |  |  |
+|  | Ingénieur/Ingénieure des données senior |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Business Intelligence |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte Business Intelligence |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Marchandises |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte Marchandises 1 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte Marchandises 2 |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Marchandises 3 |  |  | × |  |  |  |  |  |  |  |  |
+| Poursuites pénales, direction du DD | Chef/Cheffe Poursuites pénales |  |  | × |  |  |  |  |  |  |  |  |
+| Poursuites pénales, INVE | Chef/Cheffe Recherche d’informations et enquêtes préliminaires |  |  | × |  |  |  |  |  |  |  |  |
+|  | Expert/Experte Coopération douanière et policière |  |  | × |  |  |  |  |  |  |  |  |
+|  | Agent/Agente de liaison OFDF (Europol) | × |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Recherche d’informations |  |  | × |  |  |  |  |  |  |  |  |
+|  | Inspecteur/Inspectrice forensique numérique |  |  | × |  |  |  |  |  |  |  |  |
+|  | Inspecteur/Inspectrice OSINT et analyse de réseau |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Enquêtes préliminaires (Sud‑Ouest) |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Enquêtes préliminaires (Nord-Est) |  |  | × |  |  |  |  |  |  |  |  |
+|  | Inspecteur/Inspectrice Enquêtes préliminaires |  |  | × |  |  |  |  |  |  |  |  |
+| Poursuites pénales, MEK | Chef/Cheffe Commando d’engagement mobile (MEK) Helvetia |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. MEK |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Coordination d’engagement MEK |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe groupe MEK |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe d’équipe MEK |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste en observation MEK |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe groupe Technique MEK |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Technique MEK |  |  | × |  |  |  |  |  |  |  |  |
+| Poursuites pénales, Antifraude douanière | Chef/Cheffe Antifraude douanière |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Antifraude douanière et suppl. |  |  | × |  |  |  |  |  |  |  |  |
+|  | Assistant/Assistante Antifraude douanière |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Groupe d’enquêtes Antifraude douanière |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Groupe d’enquêtes Antifraude douanière et suppl. |  |  | × |  |  |  |  |  |  |  |  |
+|  | Inspecteur/Inspectrice Antifraude douanière |  |  | × |  |  |  |  |  |  |  |  |
+| SOUT, direction du DD | Chef/Cheffe Soutien |  |  | × |  |  |  |  |  |  |  |  |
+| SOUT, Infrastructure | Chef/Cheffe Gestion des documents |  |  | × |  |  |  |  |  |  |  |  |
+|  | Spécialiste Gestion des documents |  |  | × |  |  |  |  |  |  |  |  |
+| OP, niveau de la direction | Chef/Cheffe Opérations |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe État-major Opérations |  |  | × |  |  |  |  |  |  |  |  |
+|  | Coordinateur/Coordinatrice Opérations Tiger/Fox |  |  | × |  |  |  |  |  |  |  |  |
+|  | Coordinateur/Coordinatrice Opérations Frontex |  |  | × |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe Engagements Opérations |  |  | × |  |  |  |  |  |  |  |  |
+| OP, Niveau régional | Chef/Cheffe Niveau régional |  |  | × |  |  |  |  |  |  |  |  |
+| OP, Niveau local | Chef/Cheffe Niveau local |  |  | × |  |  |  |  |  |  |  |  |
+| g. Office fédéral de l’informatique et de la télécommunication (OFIT) |  |  |  |  |  |  |  |  |  |  |  |  |
+| État-major de direction | Directeur/Directrice |  |  |  | × |  |  |  |  |  | × | × |
+| Strategy & Innovation | Directeur/Directrice suppl., chef/cheffe |  |  |  |  | × |  |  |  |  | × | × |
+| h. Office fédéral des constructions et de la logistique (OFCL) |  |  |  |  |  |  |  |  |  |  |  |  |
+| RH | Directeur/Directrice de l’OFCL |  |  |  | × |  |  |  |  |  | × | × |
+| Gestion du portefeuille | Directeur/Directrice suppl., responsable Constructions |  |  |  |  | × |  |  |  |  | × | × |
+| i. Contrôle fédéral des finances (CDF) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Directeur/Directrice |  |  |  | × |  |  |  |  |  |  | × |
+|  | Directeur/Directrice suppl. |  |  |  |  | × |  |  |  |  |  | × |
+| j. PUBLICA |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Directeur/Directrice |  |  |  |  |  | × |  |  |  | × | × |
+|  | Directeur/Directrice suppl. |  |  |  |  |  | × |  |  |  | × | × |
+| Comptabilité | Spécialiste Comptabilité |  | × |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. Comptabilité |  | × |  |  |  |  |  |  |  |  |  |
+| Immobilier | Chef/Cheffe Immobilier |  | × |  |  |  |  |  |  |  |  |  |
+|  | Gestionnaire de portefeuille |  | × |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. Immobilier |  | × |  |  |  |  |  |  |  |  |  |
+| Operations, Risk & Compliance | Collaborateur spécialisé/Collaboratrice spécialisée ORC |  | × |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe suppl. ORC |  | × |  |  |  |  |  |  |  |  |  |
+| Gestion de portefeuille | Gestionnaire de portefeuille |  | × |  |  |  |  |  |  |  |  |  |
+|  | Gestionnaire de portefeuille senior |  | × |  |  |  |  |  |  |  |  |  |
+| Private Markets | Spécialiste Private Markets |  | × |  |  |  |  |  |  |  |  |  |
+| Asset Management | Chef/Cheffe Asset Management |  |  |  |  |  |  | × |  |  | × |  |
+|  | Chef/Cheffe suppl. Asset Management |  |  |  |  |  |  | × |  |  | × |  |
+
+## VII. Département fédéral de l’économie, de la formation et de la recherche (DEFR)
+
+| Unité administrative | Fonction | CSB<br>art. 11, al. 1, OCSP | CSE<br>art. 11, al. 2, OCSP | Audition | CSP ChF |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | let. a | let. b | let. c | let. a | let. b | let. c | let. d | let. e | let. f | art. 19 al. 2 |  |
+| a. Secrétariat général (SG-DEFR) |  |  |  |  |  |  |  |  |  |  |  |  |
+| SG-DEFR | Secrétaire général/générale |  |  |  | × |  |  |  |  |  | × | × |
+|  | Secrétaire général/générale suppl., ressources |  |  |  |  | × |  |  |  |  | × | × |
+|  | Secrétaire général/générale suppl., état‑major |  |  |  |  | × |  |  |  |  | × | × |
+| b. Secrétariat d’État à l’économie (SECO) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Secrétaire d’État |  |  |  | × |  |  |  |  |  | × | × |
+|  | Secrétaire d’État suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| SECO | Détaché/Détachée | × |  |  |  |  |  |  |  |  | × |  |
+| c. Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Secrétaire d’État |  |  |  | × |  |  |  |  |  | × | × |
+|  | Secrétaire d’État suppl. |  |  |  |  | × |  |  |  |  | × | × |
+|  | Chef/Cheffe de la division Organisations et programmes internationaux | × |  |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe de la division Affaires spatiales |  | × |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe de l’unité Politique spatiale et affaires administratives |  | × |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe de l’unité Sciences et innovation espace |  | × |  |  |  |  |  |  |  |  |  |
+|  | Chef/Cheffe de l’unité Affaires spatiales internationales |  | × |  |  |  |  |  |  |  |  |  |
+|  | Conseiller/Conseillère scientifique et responsable de programme de la division Affaires spatiales |  | × |  |  |  |  |  |  |  |  |  |
+|  | Détaché/Détachée | × |  |  |  |  |  |  |  |  |  |  |
+| d. Office fédéral de l’agriculture (OFAG) / Agroscope |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+|  | Personnes travaillant en permanence à l’étranger pour l’OFAG | × |  |  |  |  |  |  |  |  |  |  |
+| e. Office fédéral pour l’approvisionnement économique du pays (OFAE) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Approvisionnement économique du pays AEP | Délégué/Déléguée |  |  |  | × |  |  |  |  |  | × | × |
+|  | Délégué/Déléguée suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| f. Office fédéral du logement (OFL) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| g. Office fédéral du service civil (CIVI) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Direction | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+| Unité de direction Exécution | Directeur/Directrice d’office suppl., Chef/cheffe de l’unité de direction Exécution |  |  |  |  | × |  |  |  |  | × | × |
+| h. Domaine des EPF |  |  |  |  |  |  |  |  |  |  |  |  |
+| Conseil des EPF | Président/Présidente |  |  |  |  |  | × |  |  |  |  | × |
+| EPFZ | Président/Présidente |  |  |  |  |  | × |  |  |  |  | × |
+| EPFL | Président/Présidente |  |  |  |  |  | × |  |  |  |  | × |
+| PSI | Directeur/Directrice |  |  |  |  |  | × |  |  |  |  | × |
+| Empa | Directeur/Directrice |  |  |  |  |  | × |  |  |  |  | × |
+| WSL | Directeur/Directrice |  |  |  |  |  | × |  |  |  |  | × |
+| Eawag | Directeur/Directrice |  |  |  |  |  | × |  |  |  |  | × |
+
+## VIII. Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC)
+
+| Unité administrative | Fonction | CSB<br>art. 11, al. 1, OCSP | CSE<br>art. 11, al. 2, OCSP | Audition | CSP ChF |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | let. a | let. b | let. c | let. a | let. b | let. c | let. d | let. e | let. f | art. 19 al. 2 |  |
+| a. Secrétariat général (SG-DETEC) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Secrétaire général/e |  |  |  | × |  |  | × |  |  | × | × |
+|  | Secrétaire général/e suppl. |  |  |  |  | × |  | × |  |  | × | × |
+| b. Office fédéral des routes (OFROU) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| c. Office fédéral des transports (OFT) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| d. Office fédéral de l’aviation civile (OFAC) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| e. Office fédéral de l’énergie (OFEN) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| f. Office fédéral de l’environnement (OFEV) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
+| g. Office fédéral de la communication (OFCOM) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Directeur/Directrice d’office |  |  |  | × |  |  |  |  |  | × | × |
+|  | Directeur/Directrice d’office suppl. |  |  |  |  | × |  |  |  |  | × | × |
 
 Annexe 4
 
 (art. 3, al. 2, let. a)
 
-# Fonctions de l’armée requérant un contrôle de sécurité relatif aux personnes visé dans la LSI
+# Fonctions de l’armée requérant un contrôle de sécurité relatif aux personnes visé dans la LSI[^44]
 
 Cette liste n’est pas publiée
 
@@ -1016,21 +1354,21 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes[^43];
-- 2. l’ordonnance de la Chancellerie fédérale du 30 novembre 2011 sur les contrôles de sécurité relatifs aux personnes[^44];
-- 3. l’ordonnance du DEFR du 2 novembre 2011 sur les contrôles de sécurité relatifs aux personnes[^45];
-- 4. l’ordonnance du DDPS du 12 mars 2012 concernant les contrôles de sécurité relatifs aux personnes[^46];
-- 5. l’ordonnance du DFAE du 14 août 2012 sur les contrôles de sécurité relatifs aux personnes[^47];
-- 6. l’ordonnance du DETEC du 15 février 2013 sur les contrôles de sécurité relatifs aux personnes[^48];
-- 7. l’ordonnance du DFJP du 26 juin 2013 sur les contrôles de sécurité relatifs aux personnes[^49];
-- 8. l’ordonnance du DFI du 12 août 2013 sur les contrôles de sécurité relatifs aux personnes[^50];
-- 9. l’ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires[^51].
+- 1. l’ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes[^45];
+- 2. l’ordonnance de la Chancellerie fédérale du 30 novembre 2011 sur les contrôles de sécurité relatifs aux personnes[^46];
+- 3. l’ordonnance du DEFR du 2 novembre 2011 sur les contrôles de sécurité relatifs aux personnes[^47];
+- 4. l’ordonnance du DDPS du 12 mars 2012 concernant les contrôles de sécurité relatifs aux personnes[^48];
+- 5. l’ordonnance du DFAE du 14 août 2012 sur les contrôles de sécurité relatifs aux personnes[^49];
+- 6. l’ordonnance du DETEC du 15 février 2013 sur les contrôles de sécurité relatifs aux personnes[^50];
+- 7. l’ordonnance du DFJP du 26 juin 2013 sur les contrôles de sécurité relatifs aux personnes[^51];
+- 8. l’ordonnance du DFI du 12 août 2013 sur les contrôles de sécurité relatifs aux personnes[^52];
+- 9. l’ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires[^53].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^52]
+…[^54]
 
 [^1]: RS 128
 [^2]: RS 142.20
@@ -1074,13 +1412,15 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^40]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
 [^41]: RS 172.041.1
 [^42]: RS 172.041.1
-[^43]: [RO 2011 1031, 5903 ch. III 1; 2012 1153, 3631 ch. I 1, 3765, 5527 art. 15 ch. 1, 6669 art. 25 ch. 1; 2013 3041 ch. I 1; 2014 4567 ch. II; 2016 1785 annexe ch. 1; 2017 4151 annexe 4 ch. II 1, 4231 annexe ch. 1; 2020 5893 annexe ch. 1; 2021 589; 2022 568 annexe 2 ch. II 1, 698 annexe 10 ch. II 1; 2023 133 annexe ch. 1]
-[^44]: [RO 2011 6077; 2022 118]
-[^45]: [RO 2011 4999; 2013 1335]
-[^46]: [RO 2012 1161, 1597]
-[^47]: [RO 2012 4241]
-[^48]: [RO 2013 765]
-[^49]: [RO 2013 2633]
-[^50]: [RO 2013 2675]
-[^51]: [RO 2006 2481; 2008 5747 annexe ch. 16; 2011 1031 annexe 3 ch. 6]
-[^52]: Les mod. peuvent être consultées au RO 2023 736.
+[^43]: En application de l’art. 6 de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), le texte de la présente annexe n’est pas publié dans le RO.
+[^44]: En application de l’art. 6 de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), le texte de la présente annexe n’est pas publié dans le RO.
+[^45]: [RO 2011 1031, 5903 ch. III 1; 2012 1153, 3631 ch. I 1, 3765, 5527 art. 15 ch. 1, 6669 art. 25 ch. 1; 2013 3041 ch. I 1; 2014 4567 ch. II; 2016 1785 annexe ch. 1; 2017 4151 annexe 4 ch. II 1, 4231 annexe ch. 1; 2020 5893 annexe ch. 1; 2021 589; 2022 568 annexe 2 ch. II 1, 698 annexe 10 ch. II 1; 2023 133 annexe ch. 1]
+[^46]: [RO 2011 6077; 2022 118]
+[^47]: [RO 2011 4999; 2013 1335]
+[^48]: [RO 2012 1161, 1597]
+[^49]: [RO 2012 4241]
+[^50]: [RO 2013 765]
+[^51]: [RO 2013 2633]
+[^52]: [RO 2013 2675]
+[^53]: [RO 2006 2481; 2008 5747 annexe ch. 16; 2011 1031 annexe 3 ch. 6]
+[^54]: Les mod. peuvent être consultées au RO 2023 736.
