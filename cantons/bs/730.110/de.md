@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.110"
 title: "Bau- und Planungsverordnung"
 lang: "de"
-version: "2023-09-28"
-source: "https://www.lexfind.ch/tolv/251035/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3935"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Bau- und Planungsverordnung
 
 Bau- und Planungsverordnung *
 (BPV)
-Vom 19. Dezember 2000 (Stand 28. September 2023)
+Vom 19. Dezember 2000 (Stand 1. November 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Bau- und Planungsgesetz (BPG) vom 17. November 1999 1),
 beschliesst:
@@ -1604,16 +1604,17 @@ den Strassenverkehr.
 
 (2.3.IV.)2. Winterdienst für den Fussgängerverkehr
 § 103
-Bei Schnee und Eis müssen Trottoirs, für die Grundstückserschliessung nötige Wege und vom Fussgängerverkehr beanspruchte Randzonen von Strassen von den Eigentümerinnen und Eigentümern der
-angrenzenden Grundstücke oder ihren Beauftragten begehbar gehalten werden.
+Bei Schnee und Eis müssen Trottoirs begehbar gehalten werden. Für Trottoirs auf dem Gebiet der
+Stadt Basel ist das Tiefbauamt zuständig. *
 2
 Begehbar zu halten ist die dem Fussgängerverkehr durchgehend zur Verfügung stehende Breite der
-Wege, Trottoirs und Fahrbahnrandzonen, soweit sie nicht zur Ablagerung der weggeräumten Schneeund Eismasse benötigt wird, mindestens aber 1 m und höchstens 3 m.
+Trottoirs, soweit sie nicht zur Ablagerung der weggeräumten Schnee- und Eismasse benötigt wird,
+mindestens aber 1 m. *
 3
 Der Abfluss von Schmelzwasser in die Strassenschale und in die Einlaufschächte darf nicht
 erschwert werden.
 4
-Bei Schneefall oder Glatteisbildung in der Nacht nach 20.00 Uhr muss die Begehbarkeit am folgenden Morgen um 7.30 Uhr gewährleistet sein.
+…*
 1
 
 3. Teil: Übergangs- und Schlussbestimmungen
@@ -3230,7 +3231,52 @@ aufgehoben
 
 KB 23.09.2023
 
+28.10.2025
+
+01.11.2025
+
+§ 103 Abs. 1
+
+geändert
+
+KB 01.11.2025
+
+28.10.2025
+
+01.11.2025
+
+§ 103 Abs. 2
+
+geändert
+
+KB 01.11.2025
+
 31
+
+730.110
+
+Bau- und Planungsverordnung
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+28.10.2025
+
+01.11.2025
+
+§ 103 Abs. 4
+
+aufgehoben
+
+KB 01.11.2025
+
+32
 
 730.110
 
@@ -3717,7 +3763,7 @@ geändert
 
 -
 
-32
+33
 
 730.110
 
@@ -4026,21 +4072,21 @@ Titel (5.B.III.)2.
 
 17.06.2014
 
-26.10.2014
-
-geändert
-
--
-
-Titel (5.B.III.)2.
-
-17.06.2014
-
 01.07.2014
 
 geändert
 
 KB 21.06.2014
+
+Titel (5.B.III.)2.
+
+17.06.2014
+
+26.10.2014
+
+geändert
+
+-
 
 § 65
 
@@ -4232,7 +4278,7 @@ eingefügt
 
 KB 23.09.2023
 
-33
+34
 
 730.110
 
@@ -4707,6 +4753,36 @@ eingefügt
 
 -
 
+§ 103 Abs. 1
+
+28.10.2025
+
+01.11.2025
+
+geändert
+
+KB 01.11.2025
+
+§ 103 Abs. 2
+
+28.10.2025
+
+01.11.2025
+
+geändert
+
+KB 01.11.2025
+
+§ 103 Abs. 4
+
+28.10.2025
+
+01.11.2025
+
+aufgehoben
+
+KB 01.11.2025
+
 § 106
 
 16.04.2002
@@ -4716,6 +4792,21 @@ eingefügt
 eingefügt
 
 -
+
+35
+
+730.110
+
+Bau- und Planungsverordnung
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 108
 
@@ -4727,4 +4818,4 @@ aufgehoben
 
 -
 
-34
+36
