@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "120.100"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/120.100/versions/1711/show_as_json"
+version: "2025-11-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/120.100/versions/2028/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14012"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gemeindegesetz
 
-Vom 17.08.1998 (Stand 01.01.2024)
+Vom 17.08.1998 (Stand 01.11.2025)
 
 Der Grosse Rat des Kantons Schaffhausen,
 
@@ -396,9 +396,13 @@ beschliesst:
 
 ###### Art. 44 Fakultatives Referendum: Bei Festsetzung des Voranschlages und des Steuerfusses
 
-<sup>1</sup> Das Budget mit der Festsetzung des Steuerfusses unterliegt dem fakultativen Referendum. In der Gemeindeverfassung kann das obligatorische Referendum vorgesehen werden. \*
+<sup>1</sup> Das Budget und der Steuerfuss werden mit separatem Beschluss festgesetzt. \*
 
-<sup>2</sup> Die Gemeindeverfassung kann vorsehen, dass nur die Festsetzung des Steuerfusses dem Referendum untersteht. Wird der Steuerfuss verworfen, so gilt auch der Voranschlag als verworfen.
+<sup>2</sup> Die Beschlüsse über das Budget und den Steuerfuss unterliegen dem fakultativen Referendum. Die Gemeindeverfassung kann vorsehen, dass nur die Festsetzung des Steuerfusses dem fakultativen Referendum unterstellt ist. \*
+
+<sup>3</sup> Die Gemeindeverfassung kann sowohl gegen das Budget als auch gegen den Steuerfuss ein obligatorisches Referendum vorsehen. \*
+
+<sup>4</sup> Wird der Steuerfuss verworfen, so gilt auch das Budget als verworfen. Wird das Budget verworfen, so gilt auch der Steuerfuss als verworfen. \*
 
 ###### Art. 45 Initiative: Gegenstand
 
@@ -1194,6 +1198,10 @@ Abl. 1999, S. 1123
 | 08.03.2021 | 01.08.2021 | Art. 96 | Titel geändert | Abl. 2021, S. 462, S. 1304 |
 | 08.03.2021 | 01.08.2021 | Art. 96 Abs. 5 | eingefügt | Abl. 2021, S. 462, S. 1304 |
 | 15.05.2023 | 01.01.2024 | Art. 76 Abs. 1, b) | aufgehoben | Abl. 2023, S. 902, S. 2119 |
+| 19.05.2025 | 01.11.2025 | Art. 44 Abs. 1 | geändert | Abl. 23.05.2025, S. 11, Abl. 24.10.2025, S. 12 |
+| 19.05.2025 | 01.11.2025 | Art. 44 Abs. 2 | geändert | Abl. 23.05.2025, S. 11, Abl. 24.10.2025, S. 12 |
+| 19.05.2025 | 01.11.2025 | Art. 44 Abs. 3 | eingefügt | Abl. 23.05.2025, S. 11, Abl. 24.10.2025, S. 12 |
+| 19.05.2025 | 01.11.2025 | Art. 44 Abs. 4 | eingefügt | Abl. 23.05.2025, S. 11, Abl. 24.10.2025, S. 12 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1217,6 +1225,10 @@ Abl. 1999, S. 1123
 | Art. 36 Abs. 5 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 735, S. 1263 |
 | Art. 40 Abs. 2 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 735, S. 1263 |
 | Art. 44 Abs. 1 | 20.02.2017 | 01.01.2018 | geändert | Abl. 2017, S. 335, S. 866 |
+| Art. 44 Abs. 1 | 19.05.2025 | 01.11.2025 | geändert | Abl. 23.05.2025, S. 11, Abl. 24.10.2025, S. 12 |
+| Art. 44 Abs. 2 | 19.05.2025 | 01.11.2025 | geändert | Abl. 23.05.2025, S. 11, Abl. 24.10.2025, S. 12 |
+| Art. 44 Abs. 3 | 19.05.2025 | 01.11.2025 | eingefügt | Abl. 23.05.2025, S. 11, Abl. 24.10.2025, S. 12 |
+| Art. 44 Abs. 4 | 19.05.2025 | 01.11.2025 | eingefügt | Abl. 23.05.2025, S. 11, Abl. 24.10.2025, S. 12 |
 | Art. 62 Abs. 1, d) | 27.10.2008 | 01.04.2009 | geändert | Abl. 2008, S. 1591, 2009, S. 290 |
 | Art. 64 Abs. 1 | 21.11.2011 | 01.01.2013 | geändert | Abl. 2011, S. 1591, 2012, S. 320 |
 | Art. 67 Abs. 1, b) | 20.02.2017 | 01.01.2018 | geändert | Abl. 2017, S. 335, S. 866 |
