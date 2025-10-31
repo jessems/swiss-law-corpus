@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2025-09-01"
-source: "https://www.lexfind.ch/tolv/255438/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23183"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ kommunalen Erlasse.
 3 Als ausführende Verfügungen gelten alle andern Gesetzesanwendungen.
 4 . . .58
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 1
 
@@ -136,7 +136,7 @@ lagen und die Ziele der räumlichen Entwicklung ihres Gebietes und
 behandeln die Vorlagen zu den regionalen Richtplänen aufgrund von
 Initiativen, von Anträgen ihres Vorstandes oder von Aufträgen der
 zuständigen Direktion33.
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 3
 
@@ -242,7 +242,7 @@ a. Siedlungs- und Landschaftsplan,
 b. Verkehrsplan,
 c. Versorgungsplan,
 d. Plan der öffentlichen Bauten und Anlagen.
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 5
 
@@ -336,7 +336,7 @@ e. das Gesundheitswesen,
 f. die Erholung und den Sport.
 §§ 27−29.25
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 7
 
@@ -417,7 +417,7 @@ Staat heimzuschlagen.
 2 Beiden Parteien steht dabei das Ausdehnungsrecht nach dem
 Gesetz betreffend die Abtretung von Privatrechten zu.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 9
 
@@ -499,7 +499,7 @@ nicht von Waldareal erfasste Gemeindebann rechtsverbindlich in Bauzonen, Erholun
 3 Ferner können ergänzende Landwirtschaftszonen, namentlich im
 Siedlungsgebiet, festgesetzt werden.26
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 11
 
@@ -593,7 +593,7 @@ Gestaltungspläne zu erhöhten Ausnützungsmöglichkeiten, kann für Wohnraum
 ganze Zonen, gebietsweise oder für einzelne Geschosse, die ganz oder
 teilweise für Wohnzwecke bestimmt sind, ein Mindestanteil an preisgünstigem Wohnraum festgelegt werden.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 13
 
@@ -675,7 +675,7 @@ licher Aufgaben benötigt werden.27
 3 Die Bau- und Zonenordnung kann im Rahmen dieses Gesetzes
 Bauvorschriften aufstellen.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 15
 
@@ -754,7 +754,7 @@ legungen für Bauzonen und, soweit zweckmässig, für Freihalte- und
 Erholungszonen getroffen. Dabei werden insbesondere die ökologische
 Gestaltung des Seeufers und die Planung von Seeuferwegen berücksichtigt.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 17
 
@@ -837,7 +837,7 @@ der Nutzungsziffern unbeachtlich.
 § 77.27 Die Bau- und Zonenordnung kann für Terrassen- und ähn- H.64 Terrassenliche Überbauungen Bestimmungen aufstellen, die von den normalen und ähnliche
 Überbauungen
 Zonenvorschriften abweichen.
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 19
 
@@ -924,7 +924,7 @@ kung auch von den Grundeigentümern aufgestellt werden.
 die Grundeigentümer zustimmen, denen mindestens zwei Drittel der
 einbezogenen Flächen gehören, und wenn keine schutzwürdigen Interessen der andern Grundeigentümer verletzt werden.27
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 21
 
@@ -1013,7 +1013,7 @@ Erschliessungsplans nicht vorausgesehen werden konnten.
 3 Der Regierungsrat kann nötigenfalls Fristerstreckungen mit der
 Anweisung verbinden, die Bauzonen zu verkleinern.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 23
 
@@ -1103,7 +1103,7 @@ Gemeinwesen, das die Baulinien festgesetzt hat.
 § 105. 1 Öffentliche Unternehmungen und gemischtwirtschaftliche V. Leitungsoder private Unternehmungen, die öffentliche Aufgaben erfüllen, sind baurecht
 berechtigt, im Baulinienbereich gegen Ersatz des verursachten Schadens unterirdische Leitungen samt zugehörigen Bauwerken zu erstellen und fortbestehen zu lassen.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 25
 
@@ -1195,7 +1195,7 @@ sind, bedürfen der Genehmigung.
 § 116. Die Genehmigung des Werkplans schliesst die Erteilung C. Rechtswirkungen
 des Enteignungsrechts ein.
 I. Enteignungsrecht
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 27
 
@@ -1283,7 +1283,7 @@ festzusetzen, soweit dafür ein Bedürfnis besteht.27
 2 Ist in diesem Zeitpunkt die Festsetzung von Bau- und Niveaulinien noch nicht möglich, kann ausnahmsweise das voraussichtlich
 hiefür notwendige Land mit projektierten Baulinien bezeichnet werden.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 29
 
@@ -1376,7 +1376,7 @@ mehr als 10% betragen.
 alten und neuen Bestand, prozentual gleichmässig zu belasten, für
 gemeinschaftliche Ausstattungen und Ausrüstungen jedoch nur soweit, als sie ihnen zugute kommen.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 31
 
@@ -1467,7 +1467,7 @@ bestehen.
 § 146. 1 Der Quartierplan bestimmt, wie die Erstellungskosten F. Erstellungsvon Erschliessungsanlagen sowie von gemeinschaftlichen Ausstattun- kosten
 gen und Ausrüstungen zu tragen sind.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 33
 
@@ -1560,7 +1560,7 @@ d. auf Zurückweisung von Ersatzland eines Gemeinwesens ausserhalb des Quartierp
 Sorgfalt nicht fristgerecht hätten vorgebracht werden können.
 3 Anderweitige Begehren können auch noch in der zweiten Versammlung vorgebracht werden.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 35
 
@@ -1650,7 +1650,7 @@ Quartierplans ab.
 3 Liegt lediglich eine Teilgenehmigung des Quartierplans vor, erfolgt
 die Anmeldung für den genehmigten Teil.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 37
 
@@ -1741,7 +1741,7 @@ auf eigene Kosten anzupassen.27
 Werkträgers über, soweit das Eigentum nicht schon aufgrund der Zu- I. Erschliessungsanlagen
 teilung übertragen worden ist.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 39
 
@@ -1835,7 +1835,7 @@ wünschbar erscheinen lassen, durch den Gemeindevorstand57 von Amtes wegen durch
 § 182. Die Quartierplankommission oder das Bauamt unterbrei- II. Entwurf
 tet den Beteiligten einen Entwurf und strebt dabei eine gütliche Einigung an.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 41
 
@@ -1923,7 +1923,7 @@ oder Geschäftsräume, hat das Unternehmen alle zumutbaren Anstren- der Mieter
 gungen zur Beschaffung oder Vermittlung von geeigneten Ersatzräumen für die betroffenen Eigentümer, Mieter und Pächter im Zeitpunkt
 der Planfestsetzung vorzukehren; der Nachweis dafür ist spätestens
 vor Baubeginn zu erbringen.
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 43
 
@@ -2018,7 +2018,7 @@ g.27 seltene oder vom Aussterben bedrohte Tiere und Pflanzen und
 die für ihre Erhaltung nötigen Lebensräume.
 2 Über die Schutzobjekte erstellen die für Schutzmassnahmen zuständigen Behörden Inventare. Die Inventare stehen bei den Gemeindeverwaltungen am Ort der gelegenen Sache, die überkommunalen überdies bei der zuständigen Direktion33, zur Einsichtnahme offen.26
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 45
 
@@ -2122,7 +2122,7 @@ kann eine Schutzmassnahme nur bei wesentlich veränderten Verhältnissen angeord
 § 214. 1 Bewirkt die Schutzmassnahme eine materielle Enteig- II. Heimschlagsnung, steht dem Betroffenen neben einem allfälligen Entschädigungs- recht
 anspruch das Heimschlagsrecht zu.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 47
 
@@ -2201,7 +2201,7 @@ hiefür nötigenfalls Vorleistungen zu erbringen,
 b. an bestehende derartige Werke gegen angemessene Entschädigung
 anzuschliessen.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 49
 
@@ -2296,7 +2296,7 @@ je nach den Umständen einer Bewilligung oder Konzession.
 2 Die Inanspruchnahme ist zu entschädigen, soweit sie nicht nach
 planungsrechtlichen Festlegungen und Bestimmungen vorgeschrieben
 oder erlaubt ist.
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 51
 
@@ -2382,7 +2382,7 @@ und der Benützer. Bei grösseren Überbauungen muss überdies die Erreichbarkei
 verlangen, wo dies technisch möglich und zumutbar ist.27
 2 Zufahrten sollen für jedermann verkehrssicher sein. Der Regierungsrat erlässt über die Anforderungen Normalien7.27
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 53
 
@@ -2439,10 +2439,11 @@ Planungs- und Baugesetz (PBG)
 Beeinträchtigungen führen und müssen einwandfrei entsorgt werden
 können. Beim Abbruch von Bauten und Anlagen sind die Materialien
 im Hinblick auf eine einwandfreie Entsorgung zweckmässig zu trennen.28
-3 Bauten müssen nach aussen wie im Innern den Geboten der
+3 Bei Neubauten ist bei der Gestaltung von Fassaden sowie Glasund Fensterflächen gebührend Rücksicht auf den Vogelschutz zu nehmen.74
+4 Bauten müssen nach aussen wie im Innern den Geboten der
 Wohn- und Arbeitshygiene sowie des Brandschutzes genügen. Im Hinblick auf einen möglichst geringen Energieverbrauch sind Bauten und
 Anlagen ausreichend zu isolieren sowie Ausstattungen und Ausrüstungen fachgerecht zu erstellen und zu betreiben.20
-4 . . .49
+5 . . .49
 
 § 239 a.47 1 Öffentlich zugängliche Bauten und Anlagen im Sinne D. Behindertenvon Art. 3 Bst. a des Behindertengleichstellungsgesetzes vom 13. De- gerechtes Bauen
 zember 2002 (BehiG)10 und Art. 2 Bst. c der Behindertengleichstellungs- I. Neu- und
@@ -2468,16 +2469,17 @@ von Menschen mit Behinderungen anpassbar sein.
 lichen baulichen Massnahmen bestimmt sich nach den anerkannten Bestimmungen
 Regeln der Baukunde. Der Regierungsrat bezeichnet die massgebenden Regelwerke.
 2 Im Übrigen ist das Behindertengleichstellungsgesetz anwendbar.
-3 Bauliche Massnahmen nach §§ 239 a und 239 b müssen verhältnismässig sein. Die Verhältnismässigkeit beurteilt sich nach Art. 11
-und 12 BehiG.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 55
 
 700.1
 
 Planungs- und Baugesetz (PBG)
+
+3 Bauliche Massnahmen nach §§ 239 a und 239 b müssen verhältnismässig sein. Die Verhältnismässigkeit beurteilt sich nach Art. 11
+und 12 BehiG.
 
 II. Anpassung
 öffentlicher
@@ -2521,15 +2523,16 @@ I. Zahl
 § 242.72 1 Die Bau- und Zonenordnung legt die Zahl der Abstellplätze für Verkehrsmittel fest, die nach den örtlichen Verhältnissen,
 nach dem Angebot des öffentlichen Verkehrs sowie nach Ausnützung
 und Nutzweise des Grundstücks für Bewohner, Beschäftigte und Besucher erforderlich sind.
-2 Die Zahl der Abstellplätze soll so festgelegt werden, dass die Verkehrsmittel der Benützer einer Baute oder Anlage ausserhalb des öffentlichen Grundes aufgestellt werden können. Besteht ein überwiegendes
-öffentliches Interesse, kann die Zahl der erforderlichen Plätze tiefer
-angesetzt und die Gesamtzahl begrenzt werden.
 
 56
 
 Planungs- und Baugesetz (PBG)
 
 700.1
+
+2 Die Zahl der Abstellplätze soll so festgelegt werden, dass die Verkehrsmittel der Benützer einer Baute oder Anlage ausserhalb des öffentlichen Grundes aufgestellt werden können. Besteht ein überwiegendes
+öffentliches Interesse, kann die Zahl der erforderlichen Plätze tiefer
+angesetzt und die Gesamtzahl begrenzt werden.
 
 § 243.27 1 Abstellplätze sind im gebotenen Ausmass zu schaffen II. Erstellungspflicht27
 a. bei Neuerstellung von Bauten und Anlagen,
@@ -2559,7 +2562,7 @@ sind.
 4 In der Bau- und Zonenordnung können die Anforderungen an die
 Ausstattung der Abstellplätze genauer geregelt werden.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 57
 
@@ -2639,7 +2642,7 @@ Ausnützung, Bauweise und Nutzweise aus der Bau- und Zonenordnung und aus den Ba
 2 Die Bau- und Zonenordnung geht dabei den Bauvorschriften des
 kantonalen Rechts vor, soweit sie sich innerhalb der Rechtsetzungsbefugnis der Gemeinde hält.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 59
 
@@ -2720,7 +2723,7 @@ Mass zu berücksichtigen.
 Grundstücksteile.
 2 Die Flächen der Hauszufahrten werden angerechnet. Nicht angerechnet werden die Flächen der Grund-, Grob- und Feinerschliessung.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 61
 
@@ -2808,7 +2811,7 @@ rückwärtig um das Mass der Mehrhöhe, unter Vorbehalt der Bestimmungen für Ho
 3 Durch nachbarliche Vereinbarung kann unter Vorbehalt einwandfreier wohnhygienischer und feuerpolizeilicher Verhältnisse ein
 Näherbaurecht begründet werden.26
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 63
 
@@ -2901,7 +2904,7 @@ deren um einen Neuntel vergrösserten Abstand und kann um das Mass
 einer allfälligen Gebäuderückversetzung erhöht werden. Sie gilt bis auf
 eine Tiefe von 15 m. Im Bereich unterschiedlicher Baulinienabstände ist
 bis auf eine Tiefe von 15 m der grössere Abstand massgebend.
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 65
 
@@ -2993,7 +2996,7 @@ jeder auf eigenem Grund eine hinreichende Brandmauer zu errichten.
 der Mauer, Gebäude zu scheiden und zu sichern, nicht beeinträchtigt
 wird. Für das Verfahren gelten die Bestimmungen über die Inanspruchnahme von Nachbargrundstücken.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 67
 
@@ -3075,7 +3078,7 @@ der Bodenfläche zu betragen.27
 Bauten und Anlagen, sowie bei einschränkenden Schutzbestimmungen für die Dachgestaltungen bei geschützten Einzelobjekten oder in
 Kernzonen.27
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 69
 
@@ -3165,7 +3168,7 @@ n.70 das Fällen von Bäumen, für die eine Erhaltungspflicht besteht,
 o.69 wesentliche Veränderung der Umgebungsgestaltung, sofern sie
 die Begrünung beeinträchtigen.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 71
 
@@ -3258,7 +3261,7 @@ erfolgt ist.
 § 317. Die Wahrung anderer Ansprüche richtet sich inhaltlich B. Privatrecht
 nach dem Privatrecht und für das Verfahren nach dem Zivilprozessrecht13.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 73
 
@@ -3348,7 +3351,7 @@ Anzeigeverfahren ein Audienzverfahren einführen.
 Sanierungen
 im Anzeigeverfahren beurteilt.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 75
 
@@ -3440,7 +3443,7 @@ musste.
 eine Anordnung nicht ab oder kann eine Anordnung nicht auf der Plattform zum Abruf bereitgestellt werden, wird die Anordnung schriftlich
 mitgeteilt, sofern ein inländisches Zustelldomizil bekannt ist.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 77
 
@@ -3538,7 +3541,7 @@ Streitwert oder dem tatsächlichen Streitinteresse fest.
 durch die angefochtene Anordnung berührt ist und ein schutzwürdiges BeschwerdeInteresse an ihrer Aufhebung oder Änderung hat. Dasselbe gilt für die legitimation
 I. Allgemein
 Anfechtung von Erlassen.22
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 79
 
@@ -3624,7 +3627,7 @@ VII. Titel: Einführungs- und Schlussbestimmungen
 § 342. 1 Nach Inkrafttreten dieses Gesetzes sind innert zwei Jahren A. Richtder kantonale Gesamtplan, innert vier Jahren die regionalen Gesamt- planungen
 pläne und innert fünf Jahren die kommunalen Gesamtpläne festzusetzen.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 81
 
@@ -3721,7 +3724,7 @@ tige Vorhaben unterliegen hinsichtlich Inhalt und Verfahren den neuen bewilligun
 Vorhaben
 diums unzumutbar ist.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 83
 
@@ -3827,7 +3830,7 @@ Sachverhalte bedürfen der Genehmigung durch den Kantonsrat.
 Normalien
 gesehenen Fällen Richtlinien und Normalien.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 85
 
@@ -3891,7 +3894,7 @@ Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor
 hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf
 hängige Verfahren Anwendung.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 87
 
@@ -3965,7 +3968,7 @@ Inkrafttreten: 1. April 1976 (OS 46, 41) und 1. Juli 1978 (OS 46, 833).
 18 Text siehe OS 45, 643 ff., und OS 51, 848.
 2
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 89
 
@@ -4064,7 +4067,7 @@ In Kraft seit 1. März 2017.
 59 Übergangsbestimmungen zur Änderung vom 14. September 2015. In Kraft seit
 1. März 2017 (siehe Anhang).
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 91
 
@@ -4101,6 +4104,8 @@ seit 1. August 2025.
 73 Fassung gemäss G über die Finanzierung von Massnahmen für den Natur- und
 Heimatschutz und für Erholungsgebiete vom 14. Dezember 2020 (OS 76, 331;
 ABl 2019-11-29). In Kraft seit 1. September 2025.
+74 Eingefügt durch G vom 27. Januar 2025 (OS 80, 277; ABl 2024-05-31). In Kraft
+seit 1. November 2025.
 
 92
 
@@ -4147,7 +4152,7 @@ ein Dachgeschoss über Flachdächern sowie ein anrechenbares Untergeschoss zugel
 
 Weitergeltung gemäss (OS 72, 52).
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 93
 
@@ -4237,7 +4242,7 @@ und Industriegeleise hinausragen, müssen jedoch entschädigungslos
 beseitigt werden, sobald die Ausführung des Werks oder der Anlage,
 wofür die Baulinie festgesetzt worden ist, dies erfordert.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 95
 
@@ -4321,7 +4326,7 @@ Grundstückteile der Bauzone.
 schen Fassade und massgebender Grenzlinie, der Gebäudeabstand Gebäudeabstand
 diejenige zwischen zwei Gebäuden.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 97
 
@@ -4408,7 +4413,7 @@ zu rechnen.27
 deren um einen Neuntel vergrösserten Abstand; sie kann um das Mass
 einer allfälligen Gebäuderückversetzung erhöht werden.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 99
 
@@ -4475,6 +4480,6 @@ Planungs- und Baugesetz (PBG)
 unterschritten werden.
 3 In Dachräumen muss die Mindesthöhe wenigstens über der halben Bodenfläche vorhanden sein.
 
-1. 10. 25 - 130
+1. 1. 26 - 131
 
 101
