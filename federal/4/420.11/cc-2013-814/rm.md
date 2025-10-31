@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Ordinaziun dals 29 da november 2013 tar la Lescha federala davart la promoziun da la perscrutaziun e da l'innovaziun (Ordinaziun da perscrutaziun e d'innovaziun, O-LPPI)"
 short: "O-LPPI"
 lang: "rm"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-2013-814-20230901-rm-xml-4.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20251101/rm/xml/fedlex-data-admin-ch-eli-cc-2013-814-20251101-rm-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun <br>tar la Lescha federala davart la promoziun da la perscrutaziun e 
 
 (Ordinaziun da perscrutaziun e d’innovaziun, O-LPPI)
 
-dals 29 da november 2013 (versiun dal 1. da settember 2023)
+dals 29 da november 2013 (versiun dal 1. da november 2025)
 
 Il Cussegl federal svizzer,
 
@@ -596,11 +596,11 @@ Il SEFRI consultescha auters uffizis u organs da perscrutaziun che pon esser per
 
 <sup>2</sup> Il DEFR decida davart contribuziuns da passa 3 milliun francs. Il SEFRI fa ina proposta.
 
-<sup>3</sup> Per contribuziuns da passa 5 milliuns francs sto vegnir dumandà ordavant il consentiment dal Departament federal da finanzas. Sch’i na dat nagina cunvegnientscha, decida il Cussegl federal sin proposta dal DEFR.
+<sup>3</sup> …[^46]
 
 <sup>4</sup> Las contribuziuns pon vegnir concedidas tras disposiziuns u en il rom da contracts.
 
-###### Art. 50[^46] Infurmaziun e cussegliaziun
+###### Art. 50[^47] Infurmaziun e cussegliaziun
 
 <sup>1</sup> Il SEFRI po infurmar ils organs da perscrutaziun, las organisaziuns e las interpresas cun sedia en Svizra davart las activitads che vegnan sustegnidas da la Confederaziun e che pertutgan ils programs ed ils projects internaziunals ed als po cussegliar per elavurar e per inoltrar dumondas.
 
@@ -616,7 +616,7 @@ Il SEFRI consultescha auters uffizis u organs da perscrutaziun che pon esser per
 
 ###### Art. 51 Princips
 
-<sup>1</sup> I pon vegnir pajadas contribuziuns ad instituts da la perscrutaziun en scolas autas per promover la collavuraziun ed il barat cun las regiuns ed ils pajais designads en il rom da la politica internaziunala da perscrutaziun e d’innovaziun da la Svizra.[^47]
+<sup>1</sup> I pon vegnir pajadas contribuziuns ad instituts da la perscrutaziun en scolas autas per promover la collavuraziun ed il barat cun las regiuns ed ils pajais designads en il rom da la politica internaziunala da perscrutaziun e d’innovaziun da la Svizra.[^48]
 
 <sup>2</sup> La collavuraziun tranter ils instituts da la perscrutaziun en scolas autas svizzers ed esters vegn realisada tras programs da perscrutaziun cuminaivels, tras l’utilisaziun cuminaivla da labors, tras l’attribuziun da diploms universitars cuminaivels, tras la finanziaziun da stipendis per il barat da students e da perscrutaders sco er tras projects punctuals e tras activitads da pilot.
 
@@ -624,7 +624,7 @@ Il SEFRI consultescha auters uffizis u organs da perscrutaziun che pon esser per
 
 <sup>4</sup> Sche l’interess da la politica scientifica d’in project e sia excellenza scientifica giustifitgescha quai per la Svizra, na sto betg vegnir resguardà il princip da la reciprocitad, sch’ils purtaders dals projects ubain las instituziuns che promovan la perscrutaziun mettan a disposiziun ils meds finanzials adequats.
 
-###### Art. 52[^48] Procedura per publicaziuns da projects cuminaivels
+###### Art. 52[^49] Procedura per publicaziuns da projects cuminaivels
 
 <sup>1</sup> Per las regiuns ed ils pajais designads en il rom da la politica internaziunala da perscrutaziun e d’innovaziun da la Svizra nominescha il SEFRI in comité directiv naziunal. Il comité fixescha l’orientaziun dal program da collavuraziun ord vista naziunala.
 
@@ -638,7 +638,7 @@ Il SEFRI consultescha auters uffizis u organs da perscrutaziun che pon esser per
 
 ###### Art. 53 Fixaziun da las contribuziuns, incaricas da prestaziun
 
-<sup>1</sup> En il rom dals credits approvads fixescha il DEFR l’import maximal che po vegnir garantì per la perioda da contribuziun respectiva a mintga program da collavuraziun per realisar il program.[^49]
+<sup>1</sup> En il rom dals credits approvads fixescha il DEFR l’import maximal che po vegnir garantì per la perioda da contribuziun respectiva a mintga program da collavuraziun per realisar il program.[^50]
 
 <sup>2</sup> Il SEFRI fa cun mintga leading house in contract da prestaziuns che fixescha las finamiras da la collavuraziun bilaterala, las prestaziuns ch’il leading house sto furnir e las prescripziuns per il rapport (reporting e controlling). En il contract da prestaziuns po il SEFRI surdar al leading house ina cumpetenza da decisiun per la tscherna da singuls projects e da singulas activitads da pilot.
 
@@ -660,11 +660,11 @@ Il SEFRI elavura periodicamain u tenor basegn in rapport per mauns dal Cussegl f
 - b. ils svilups en il spazi da perscrutaziun e d’innovaziun europeic ed extra-europeic;
 - c. las mesiras tenor l’artitgel 29 LPPI ch’èn vegnidas prendidas en il rom da la collavuraziun internaziunala en il sectur da la perscrutaziun e da l’innovaziun.
 
-<sup>2</sup> El coordinescha questa activitad cun ils servetschs ch’èn cumpetents per la politica exteriura dal Departament federal d’affars exteriurs sco er cun ulteriurs servetschs federals interessads e consultescha il FNS e la Innosuisse particularmain areguard las incumbensas ch’els han survegnì tenor l’artitgel 30 LPPI e tenor l’artitgel 3 alinea 3 LASPI.[^50]
+<sup>2</sup> El coordinescha questa activitad cun ils servetschs ch’èn cumpetents per la politica exteriura dal Departament federal d’affars exteriurs sco er cun ulteriurs servetschs federals interessads e consultescha il FNS e la Innosuisse particularmain areguard las incumbensas ch’els han survegnì tenor l’artitgel 30 LPPI e tenor l’artitgel 3 alinea 3 LASPI.[^51]
 
 <sup>3</sup> Il Cussegl federal prenda enconuschientscha dal rapport tenor l’alinea 1 e concluda las mesiras da coordinaziun necessarias.
 
-###### Art. 55[^51] Infrastructuras da perscrutaziun
+###### Art. 55[^52] Infrastructuras da perscrutaziun
 
 <sup>1</sup>
 
@@ -677,7 +677,7 @@ Il SEFRI elavura periodicamain u tenor basegn in rapport per mauns dal DEFR dava
 
 <sup>2</sup> El consultescha ils organs da promoziun ed ils servetschs federals pertutgads sco er en cas da basegn il CSS e procura che las expertisas scientificas necessarias vegnian realisadas.
 
-<sup>3</sup> Plinavant garantescha el ch’i vegnia fatga in’armonisaziun materiala tranter la planisaziun politica da la perscrutaziun e da l’innovaziun tenor la LPPI e la coordinaziun da la politica da scola auta tenor la Lescha federala dals 30 da settember 2011[^52] davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras (LASA) en cas, nua ch’igl exista in connex direct cun secturs che chaschunan custs spezialmain gronds tenor la LASA.
+<sup>3</sup> Plinavant garantescha el ch’i vegnia fatga in’armonisaziun materiala tranter la planisaziun politica da la perscrutaziun e da l’innovaziun tenor la LPPI e la coordinaziun da la politica da scola auta tenor la Lescha federala dals 30 da settember 2011[^53] davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras (LASA) en cas, nua ch’igl exista in connex direct cun secturs che chaschunan custs spezialmain gronds tenor la LASA.
 
 <sup>4</sup> Il DEFR prenda enconuschientscha dal rapport.
 
@@ -727,7 +727,7 @@ Ils organs da perscrutaziun infurmeschan, cun lur programs da plirs onns, davart
 
 <sup>2</sup> Il plan da promoziun mussa, co ch’ils meds finanzials duain vegnir duvrads l’onn proxim. La preschentaziun vegn fatga en francs ed en procentualas dals custs totals; per cumparegliar vegnan inditgadas las cifras correspundentas dals 2 onns precedents. La promoziun planisada sto vegnir motivada.
 
-<sup>3</sup> Il plan da promoziun annual vegn approvà dal SEFRI.[^53]
+<sup>3</sup> Il plan da promoziun annual vegn approvà dal SEFRI.[^54]
 
 ## 3. secziun Svilup persistent
 
@@ -737,7 +737,7 @@ Ils organs da perscrutaziun infurmeschan, cun lur programs da plirs onns, davart
 
 <sup>1</sup> Ils organs da promoziun pretendan, en il rom da la procedura da dumonda, indicaziuns davart la contribuziun dals projects a favur dal svilup persistent.
 
-<sup>2</sup> Las instituziuns da promoziun da la perscrutaziun e l’administraziun federala infurmeschan, en il rom da lur rapport tenor l’artitgel 52 LPPI, co ch’ellas han resguardà las finamiras da la Confederaziun a favur d’in svilup persistent da la societad, da l’economia e da l’ambient cun ademplir lur activitad da promoziun; la Innosuisse fa quai en ses rapport da gestiun tenor l’artitgel 7 alinea 1 litera o LASPI.[^54]
+<sup>2</sup> Las instituziuns da promoziun da la perscrutaziun e l’administraziun federala infurmeschan, en il rom da lur rapport tenor l’artitgel 52 LPPI, co ch’ellas han resguardà las finamiras da la Confederaziun a favur d’in svilup persistent da la societad, da l’economia e da l’ambient cun ademplir lur activitad da promoziun; la Innosuisse fa quai en ses rapport da gestiun tenor l’artitgel 7 alinea 1 litera o LASPI.[^55]
 
 # 8. chapitel Cussegl svizzer da la scienza
 
@@ -745,7 +745,7 @@ Ils organs da perscrutaziun infurmeschan, cun lur programs da plirs onns, davart
 
 ###### Art. 61
 
-<sup>1</sup> Il Cussegl svizzer da la scienza (CSS)[^55] è ina cumissiun administrativa permanenta tenor l’artitgel 8*a* alinea 2 da l’Ordinaziun dals 25 da november 1998[^56] davart l’organisaziun da la regenza e da l’administraziun. El è attribuì administrativamain al DEFR.
+<sup>1</sup> Il Cussegl svizzer da la scienza (CSS)[^56] è ina cumissiun administrativa permanenta tenor l’artitgel 8*a* alinea 2 da l’Ordinaziun dals 25 da november 1998[^57] davart l’organisaziun da la regenza e da l’administraziun. El è attribuì administrativamain al DEFR.
 
 <sup>2</sup> El ha in agen secretariat.
 
@@ -755,25 +755,25 @@ Ils organs da perscrutaziun infurmeschan, cun lur programs da plirs onns, davart
 
 ###### Art. 62 Aboliziun e midada d’auters decrets
 
-<sup>1</sup> L’Ordinaziun da perscrutaziun e d’innovaziun dals 10 da zercladur 1985[^57] vegn abolida.
+<sup>1</sup> L’Ordinaziun da perscrutaziun e d’innovaziun dals 10 da zercladur 1985[^58] vegn abolida.
 
 <sup>2</sup> Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 
-...[^58]
+...[^59]
 
 ###### Art. 63 Disposiziuns transitoricas
 
-<sup>1</sup> Per conceder las contribuziuns da la Innosuisse a favur dals custs da perscrutaziun indirects, sco er per ils detagls concernent la calculaziun da las contribuziuns, vala, fin l’entrada en vigur da las disposiziuns davart la finanziaziun e davart las contribuziuns federalas tenor il 7. ed 8. chapitel da la LASA[^59] e fin il pli tard ils 31 da december 2016, l’artitgel 10*s* alineas 6 e 7 cun agiunta sco er la disposiziun transitorica appartegnenta dals 24 da november 2010[^60] da l’Ordinaziun da perscrutaziun e d’innovaziun dals 10 da zercladur 1985.
+<sup>1</sup> Per conceder las contribuziuns da la Innosuisse a favur dals custs da perscrutaziun indirects, sco er per ils detagls concernent la calculaziun da las contribuziuns, vala, fin l’entrada en vigur da las disposiziuns davart la finanziaziun e davart las contribuziuns federalas tenor il 7. ed 8. chapitel da la LASA[^60] e fin il pli tard ils 31 da december 2016, l’artitgel 10*s* alineas 6 e 7 cun agiunta sco er la disposiziun transitorica appartegnenta dals 24 da november 2010[^61] da l’Ordinaziun da perscrutaziun e d’innovaziun dals 10 da zercladur 1985.
 
 <sup>2</sup> Fin a l’entrada en vigur dals chapitels 1 fin 5 da la LASA ha l’artitgel 52 alinea 2, segunda frasa, il suandant text:
 
-...[^61]
+...[^62]
 
 ###### Art. 64 Entrada en vigur
 
 <sup>1</sup> Questa ordinaziun entra en vigur il 1. da schaner 2014, e quai cun resalva dals alineas 2 e 3.
 
-<sup>2</sup> L’artitgel 55 alinea 3 entra en vigur a medem temp cun ils chapitels 1 fin 5 da la LASA[^62].
+<sup>2</sup> L’artitgel 55 alinea 3 entra en vigur a medem temp cun ils chapitels 1 fin 5 da la LASA[^63].
 
 <sup>3</sup> Ils artitgels 37 e 38 entran en vigur a medem temp cun las disposiziuns davart la finanziaziun e davart las contribuziuns federalas tenor il 7. ed il 8. chapitel da la LASA, il pli tard però il 1. da schaner 2017.
 
@@ -822,20 +822,21 @@ Ils organs da perscrutaziun infurmeschan, cun lur programs da plirs onns, davart
 [^43]: Versiun tenor l’art. 20 da l’O dals 17 da dec. 2021 davart la promoziun da las activitads naziunalas en il sectur da l’astronautica, en vigur dapi il 1. da favr. 2022 (AS 2021 929).
 [^44]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
 [^45]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
-[^46]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^46]: Abolì tras la cifra I 2 da l’O dals 27 d’avust 2025 davart l’aboliziun da la necessitad dal consentiment u da l’audiziun dal DFF u da la AFT concernent 12 subvenziuns, cun effect dapi il 1. da nov. 2025 (AS 2025 550).
 [^47]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
 [^48]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
 [^49]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
-[^50]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^51]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
-[^52]: SR 414.20
-[^53]: Integrà tras la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
-[^54]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
-[^55]: Expressiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607). Questa midada è vegnida resguardada en l’entir decret.
-[^56]: SR 172.010.1
-[^57]: [AS 1985 775; 1996 1807; 2000 187 art. 21 cifra 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 agiunta cifra 8, 2010 5461; 2012 3631 cifra I 8; 2013 2641]
-[^58]: Las midadas pon vegnir consultadas en la AS 2013 4593.
-[^59]: SR 414.20
-[^60]: AS 2010 5461
-[^61]: Integrà en la disposiziun menziunada fin ils 31 da dec. 2014.
-[^62]: SR 414.20
+[^50]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^51]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
+[^52]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^53]: SR 414.20
+[^54]: Integrà tras la cifra I da l’O dals 26 d’oct. 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 699).
+[^55]: Versiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607).
+[^56]: Expressiun tenor la cifra I da l’O dals 15 da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6607). Questa midada è vegnida resguardada en l’entir decret.
+[^57]: SR 172.010.1
+[^58]: [AS 1985 775; 1996 1807; 2000 187 art. 21 cifra 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 agiunta cifra 8, 2010 5461; 2012 3631 cifra I 8; 2013 2641]
+[^59]: Las midadas pon vegnir consultadas en la AS 2013 4593.
+[^60]: SR 414.20
+[^61]: AS 2010 5461
+[^62]: Integrà en la disposiziun menziunada fin ils 31 da dec. 2014.
+[^63]: SR 414.20
