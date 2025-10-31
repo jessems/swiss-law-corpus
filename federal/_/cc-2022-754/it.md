@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/754"
 title: "Ordinanza del 2 novembre 2022 sui miglioramenti strutturali nell’agricoltura (Ordinanza sui miglioramenti strutturali, OMSt)"
 short: "OMSt"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2022-754-20250101-it-xml-3.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2022-754-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui miglioramenti strutturali nell’agricoltura
 
 (Ordinanza sui miglioramenti strutturali, OMSt)
 
-del 2 novembre 2022 (Stato 1° gennaio 2025)
+del 2 novembre 2022 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -820,7 +820,7 @@ Deve contenere tutta la documentazione e le informazioni utili, tuttavia almeno 
 
 <sup>5</sup> Nel caso di progetti eseguiti a tappe, o su proposta del Cantone, l’UFAG emette previamente una decisione di principio. In quest’ultima stabilisce se il progetto adempie le esigenze per gli aiuti finanziari. La decisione di contribuzione avviene per le singole tappe. La decisione di principio non è considerata una decisione di contribuzione.
 
-<sup>6</sup> Se il contributo federale supera presumibilmente 5 milioni di franchi, la decisione di principio, la decisione di contribuzione o la convenzione è emessa d’intesa con l’Amministrazione federale delle finanze.
+<sup>6</sup> ...[^52]
 
 ###### Art. 56 Convenzione per progetti di sviluppo regionale
 
@@ -846,13 +846,13 @@ La convenzione disciplina in particolare:
 
 ###### Art. 57 Inizio dei lavori e acquisti
 
-<sup>1</sup> È possibile iniziare i provvedimenti pianificatori e i lavori nonché effettuare acquisti soltanto se l’aiuto finanziario di cui all’articolo 55 capoversi 2 e 3 è stato stabilito mediante una decisione passata in giudicato o se è stata conclusa una convenzione ai sensi dell’articolo 56. I progetti che sono eseguiti a tappe possono iniziare soltanto se la decisione di contribuzione delle singole tappe è passata in giudicato.[^52]
+<sup>1</sup> È possibile iniziare i provvedimenti pianificatori e i lavori nonché effettuare acquisti soltanto se l’aiuto finanziario di cui all’articolo 55 capoversi 2 e 3 è stato stabilito mediante una decisione passata in giudicato o se è stata conclusa una convenzione ai sensi dell’articolo 56. I progetti che sono eseguiti a tappe possono iniziare soltanto se la decisione di contribuzione delle singole tappe è passata in giudicato.[^53]
 
 <sup>2</sup> L’autorità cantonale competente può autorizzare un inizio anticipato dei lavori o un acquisto anticipato se l’attesa del passaggio in giudicato della decisione o della conclusione della convenzione recherebbe grave pregiudizio. Ciò non tange la decisione sulla concessione del contributo o sull’approvazione del credito di investimento.
 
-<sup>3</sup> Per i provvedimenti sostenuti mediante contributi, l’autorità cantonale competente può autorizzare un inizio anticipato dei lavori o un acquisto anticipato soltanto previa approvazione dell’UFAG. L’autorizzazione deve essere rilasciata per iscritto. L’autorità cantonale competente può autorizzare senza l’approvazione dell’UFAG l’acquisto anticipato di beni generici, macchine, veicoli e fondi agricoli fino a 500 000 franchi.[^53]
+<sup>3</sup> Per i provvedimenti sostenuti mediante contributi, l’autorità cantonale competente può autorizzare un inizio anticipato dei lavori o un acquisto anticipato soltanto previa approvazione dell’UFAG. L’autorizzazione deve essere rilasciata per iscritto. L’autorità cantonale competente può autorizzare senza l’approvazione dell’UFAG l’acquisto anticipato di beni generici, macchine, veicoli e fondi agricoli fino a 500 000 franchi.[^54]
 
-<sup>4</sup> I costi per provvedimenti non edilizi necessari già durante l’elaborazione dei documenti per la presentazione del progetto possono essere computati nel progetto in un secondo tempo. Per provvedimenti di più ampia portata deve essere richiesto un inizio anticipato dei lavori.[^54]
+<sup>4</sup> I costi per provvedimenti non edilizi necessari già durante l’elaborazione dei documenti per la presentazione del progetto possono essere computati nel progetto in un secondo tempo. Per provvedimenti di più ampia portata deve essere richiesto un inizio anticipato dei lavori.[^55]
 
 <sup>5</sup> In caso di inizio anticipato dei lavori o di acquisti anticipati senza autorizzazione scritta preliminare non è concesso alcun aiuto finanziario.
 
@@ -874,7 +874,7 @@ Le modifiche progettuali sostanziali necessitano dell’approvazione preliminare
 
 ###### Art. 59 Versamento dei contributi
 
-<sup>1</sup> Per ogni progetto il Cantone può richiedere pagamenti parziali in funzione dell’avanzamento dei lavori tramite il sistema d’informazione secondo l’articolo 17 OSIAgr[^55].
+<sup>1</sup> Per ogni progetto il Cantone può richiedere pagamenti parziali in funzione dell’avanzamento dei lavori tramite il sistema d’informazione secondo l’articolo 17 OSIAgr[^56].
 
 <sup>2</sup> È versato sotto forma di pagamenti parziali al massimo l’80 per cento del contributo totale approvato.
 
@@ -905,11 +905,11 @@ Si può rinunciare alla menzione nel registro fondiario se:
 - c. si attuano provvedimenti del genio rurale non vincolati alle superfici, segnatamente approvvigionamento idrico ed elettrico;
 - d. si attuano provvedimenti tesi a promuovere la salute degli animali e una produzione particolarmente rispettosa dell’ambiente e degli animali;
 - e. si attuano ripristini periodici;
-- e<sup>bis</sup>.[^56] si attuano ripristini dopo danni causati dagli elementi naturali;
+- e<sup>bis</sup>.[^57] si attuano ripristini dopo danni causati dagli elementi naturali;
 - f. si attuano iniziative collettive tese a ridurre i costi di produzione;
 - g. si acquistano installazioni, macchine o veicoli.
 
-<sup>3</sup> Nei casi menzionati nel capoverso 2 lettere a–d ed e<sup>bis</sup>, invece della menzione nel registro fondiario subentra una dichiarazione del proprietario, con la quale questi si impegna a rispettare il divieto di modificare la destinazione, l’obbligo di gestione e di manutenzione, l’obbligo di restituzione e altri eventuali condizioni e oneri.[^57]
+<sup>3</sup> Nei casi menzionati nel capoverso 2 lettere a–d ed e<sup>bis</sup>, invece della menzione nel registro fondiario subentra una dichiarazione del proprietario, con la quale questi si impegna a rispettare il divieto di modificare la destinazione, l’obbligo di gestione e di manutenzione, l’obbligo di restituzione e altri eventuali condizioni e oneri.[^58]
 
 <sup>4</sup> La prova della menzione nel registro fondiario o la dichiarazione di cui al capoverso 3 devono essere presentate all’UFAG al più tardi con la domanda di pagamento finale o, per progetti eseguiti a tappe, con la prima domanda di pagamento finale di una tappa.
 
@@ -937,7 +937,7 @@ Nel caso di modifica della destinazione o di frazionamento, il Cantone richiede 
 
 Ogni anno, entro il 30 aprile, i Cantoni effettuano con la Confederazione il conteggio dei contributi di cui è stata richiesta la restituzione nell’anno precedente. Il conteggio include:
 
-- a. il numero del caso di sostegno secondo sistema d’informazione secondo l’articolo 17 OSIAgr[^58];
+- a. il numero del caso di sostegno secondo sistema d’informazione secondo l’articolo 17 OSIAgr[^59];
 - b. l’importo del contributo di cui è stata richiesta la restituzione;
 - c. una copia delle decisioni concernenti la richiesta di restituzione.
 
@@ -946,7 +946,7 @@ Ogni anno, entro il 30 aprile, i Cantoni effettuano con la Confederazione il con
 Possono essere autorizzate eccezioni al divieto di modificare la destinazione per i motivi seguenti:
 
 - a. azzonamento passato in giudicato di fondi in zone edificabili, zone di protezione delle acque S1, zone di protezione contro le piene o in altre zone protette e di utilizzazione non agricole;
-- b. autorizzazioni eccezionali passate in giudicato ai sensi dell’articolo 24 della legge del 22 giugno 1979[^59] sulla pianificazione del territorio (LPT);
+- b. autorizzazioni eccezionali passate in giudicato ai sensi dell’articolo 24 della legge del 22 giugno 1979[^60] sulla pianificazione del territorio (LPT);
 - c. riconversioni della produzione, purché il pagamento finale risalga a oltre dieci anni;
 - d. assenza del fabbisogno agricolo o costi sproporzionati come motivo della rinuncia al ripristino di edifici e impianti agricoli o di superfici agricole utili distrutti da incendi o dalla furia degli elementi;
 - e. fabbisogno in edifici e impianti nell’interesse pubblico della Confederazione, del Cantone o del Comune, nonché per le Ferrovie federali o per le strade nazionali.
@@ -972,8 +972,8 @@ Sono determinanti per l’importo di cui è richiesta la restituzione:
 | a. per i provvedimenti del genio rurale | 40 anni |
 |---|---|
 | b. per gli edifici e gli impianti a fune | 20 anni |
-| c.[^60] per le installazioni e i provvedimenti tesi a promuovere la salute degli animali e una produzione particolarmente rispettosa dell’ambiente e degli animali | 10 anni |
-| d.[^61] per le macchine e i veicoli | 5 anni |
+| c.[^61] per le installazioni e i provvedimenti tesi a promuovere la salute degli animali e una produzione particolarmente rispettosa dell’ambiente e degli animali | 10 anni |
+| d.[^62] per le macchine e i veicoli | 5 anni |
 
 ###### Art. 68 Eccezioni aldivieto di frazionare
 
@@ -981,7 +981,7 @@ Possono essere autorizzate eccezioni al divieto di frazionare per i motivi segue
 
 - a. azzonamenti passati in giudicato in zone di protezione delle acque S1, zone di protezione contro le piene e in zone di protezione della natura nonché delimitazione dello spazio riservato alle acque;
 - b. azzonamenti passati in giudicato in zone edificabili o in altre zone nelle quali un’utilizzazione agricola non è più consentita;
-- c.[^62] autorizzazioni eccezionali passate in giudicato ai sensi degli articoli 24, 24*a,*24*c* e 24*d* LPT[^63], anche con il necessario terreno circostante gli edifici;
+- c.[^63] autorizzazioni eccezionali passate in giudicato ai sensi degli articoli 24, 24*a,*24*c* e 24*d* LPT[^64], anche con il necessario terreno circostante gli edifici;
 - d. delimitazione lungo i margini del bosco;
 - e. permuta di porzioni di fondi di un’azienda agricola con terreni, edifici o impianti ubicati in una posizione più favorevole o più idonea per la gestione dell’azienda;
 - f. trasferimento di un edificio agricolo non più necessario, con il relativo terreno circostante, al proprietario di un’azienda agricola o di un fondo agricolo adiacente per un uso conforme alla zona, se in tal modo è possibile evitare la realizzazione di un edificio;
@@ -1003,7 +1003,7 @@ Possono essere autorizzate eccezioni al divieto di frazionare per i motivi segue
 
 <sup>5</sup> Sono determinanti per l’importo di cui è richiesta la restituzione la superficie frazionata e il rapporto tra la durata di utilizzazione effettiva e quella conforme di 40 anni.
 
-<sup>6</sup> L’autorità cantonale competente ad accordare l’autorizzazione secondo la legge del 4 ottobre 1991[^64] sul diritto fondiario rurale (LDFR) può autorizzare eccezioni al divieto di frazionare ai sensi dell’articolo 60 LDFR soltanto se esiste una decisione passata in giudicato ai sensi della presente ordinanza.
+<sup>6</sup> L’autorità cantonale competente ad accordare l’autorizzazione secondo la legge del 4 ottobre 1991[^65] sul diritto fondiario rurale (LDFR) può autorizzare eccezioni al divieto di frazionare ai sensi dell’articolo 60 LDFR soltanto se esiste una decisione passata in giudicato ai sensi della presente ordinanza.
 
 ###### Art. 70 Richiesta di restituzione dei contributi e revoca dei crediti di investimento per motivi diversi dalla modifica della destinazione e dal frazionamento
 
@@ -1028,7 +1028,7 @@ Il Cantone richiede la restituzione del contributo o revoca il credito di invest
 
 <sup>3</sup> In caso di richiesta di restituzione dei contributi e di revoca dei crediti di investimento ai sensi del capoverso 1 lettera e, l’importo di cui è richiesta la restituzione o la revoca equivale all’utile da alienazione. Quest’ultimo si calcola in base alla differenza tra il prezzo d’alienazione e il valore d’imputazione. È consentito dedurre compensi in natura, imposte e tasse di diritto pubblico. I valori d’imputazione sono stabiliti nell’allegato 8. L’UFAG può modificare i valori d’imputazione dell’allegato 8.
 
-<sup>4</sup> La richiesta di restituzione di un contributo ai sensi del capoverso 1 lettere a–e è calcolata in base al rapporto tra la durata di utilizzazione effettiva e quella conforme di cui all’articolo 67 capoverso 5.[^65]
+<sup>4</sup> La richiesta di restituzione di un contributo ai sensi del capoverso 1 lettere a–e è calcolata in base al rapporto tra la durata di utilizzazione effettiva e quella conforme di cui all’articolo 67 capoverso 5.[^66]
 
 <sup>5</sup> La richiesta di restituzione di un contributo ai sensi del capoverso 1 lettere f–l non può essere ridotta.
 
@@ -1038,24 +1038,24 @@ Il Cantone richiede la restituzione del contributo o revoca il credito di invest
 
 ###### Art. 71 Gestione del fondo di rotazione
 
-<sup>1</sup> Il Cantone presenta all’UFAG la richiesta di fondi federali in funzione del fabbisogno tramite il sistema d’informazione secondo l’articolo 17 OSIAgr[^66].
+<sup>1</sup> Il Cantone presenta all’UFAG la richiesta di fondi federali in funzione del fabbisogno tramite il sistema d’informazione secondo l’articolo 17 OSIAgr[^67].
 
 <sup>2</sup> L’UFAG esamina la richiesta di ciascun Cantone e gli versa i fondi federali rimborsabili nell’ambito dei crediti autorizzati.
 
 <sup>3</sup>
 
-Il Cantone notifica all’UFAG entro il 10 gennaio, tramite il sistema d’informazione secondo l’articolo 17 OSIAgr, i seguenti saldi al 31 dicembre dell’esercizio contabile precedente corredati di tutti i documenti pertinenti:[^67]
+Il Cantone notifica all’UFAG entro il 10 gennaio, tramite il sistema d’informazione secondo l’articolo 17 OSIAgr, i seguenti saldi al 31 dicembre dell’esercizio contabile precedente corredati di tutti i documenti pertinenti:[^68]
 
 - a. il saldo totale dei fondi federali;
 - b. gli interessi maturati;
 - c. la liquidità;
 - d. la somma dei crediti di investimento concessi ma non ancora versati.
 
-<sup>4</sup> Il Cantone gestisce mediante contabilità separata i fondi messi a disposizione dalla Confederazione ed entro fine aprile presenta il consuntivo annuale all’UFAG tramite il sistema d’informazione secondo l’articolo 17 OSIAgr.[^68]
+<sup>4</sup> Il Cantone gestisce mediante contabilità separata i fondi messi a disposizione dalla Confederazione ed entro fine aprile presenta il consuntivo annuale all’UFAG tramite il sistema d’informazione secondo l’articolo 17 OSIAgr.[^69]
 
 <sup>5</sup>
 
-Notifica all’UFAG entro il 15 luglio, tramite il sistema d’informazione secondo l’articolo 17 OSIAgr, i seguenti saldi al 30 giugno:[^69]
+Notifica all’UFAG entro il 15 luglio, tramite il sistema d’informazione secondo l’articolo 17 OSIAgr, i seguenti saldi al 30 giugno:[^70]
 
 - a. la liquidità;
 - b. la somma dei crediti di investimento concessi ma non ancora versati.
@@ -1091,13 +1091,13 @@ Dopo aver sentito il Cantone, l’UFAG può richiedere la restituzione dei fondi
 
 ###### Art. 75 Abrogazione di un altro atto normativo
 
-L’ordinanza del 7 dicembre 1998[^70] sui miglioramenti strutturali è abrogata.
+L’ordinanza del 7 dicembre 1998[^71] sui miglioramenti strutturali è abrogata.
 
 ###### Art. 76 Modifica di altri atti normativi
 
 La modifica di altri atti normativi è disciplinata nell’allegato 9.
 
-###### Art. 76a[^71] Disposizioni transitorie della modifica del 6 novembre 2024
+###### Art. 76a[^72] Disposizioni transitorie della modifica del 6 novembre 2024
 
 <sup>1</sup> Per i progetti per i quali è stato emesso un preavviso ai sensi dell’articolo 52 capoverso 1 lettera b prima dell’entrata in vigore della modifica del 6 novembre 2024, durante la durata di validità del preavviso si applicano l’allegato 5 numero 5 e l’allegato 7 in virtù del diritto anteriore.
 
@@ -1308,11 +1308,6 @@ Allegato 5
 - 4.1.1 Il credito di investimento per l’abitazione del capoazienda ammonta al massimo al 50 per cento dei costi computabili, tuttavia al massimo a 200 000 franchi.
 - 4.1.2 Il sostegno finanziario è limitato a un’abitazione del capoazienda per azienda. Nel caso delle comunità aziendali il sostegno finanziario è limitato a un’abitazione del capoazienda per azienda interessata.
 
-### 4.2 Disposizioni specifiche
-
-- 4.2.1 Il credito di investimento ammonta al massimo al 50 per cento dei costi computabili, tuttavia al massimo all’importo forfettario in caso di nuova costruzione.
-- 4.2.2 Il sostegno finanziario è limitato al massimo a due abitazioni per azienda (abitazione del capoazienda e alloggio per anziani).
-
 ## 5. Aiuti finanziari per la trasformazione, lo stoccaggio o la commercializzazione
 
 ### 5.1 Aliquote
@@ -1409,7 +1404,7 @@ Gli impianti di depurazione dell’aria di scarico e per l’acidificazione del 
 - d. Se, anziché essere fatta evaporare, l’acqua di lavaggio viene filtrata, il contributo forfettario per l’impianto di filtraggio ammonta al massimo a 5 000 franchi.
 - e. Le esigenze per la realizzazione tecnico-edilizia e per la gestione dell’area di riempimento e del piazzale di lavaggio vanno applicate secondo le indicazioni del servizio fitosanitario cantonale o del servizio cantonale della protezione delle acque.
 - f. L’UFAG determina le varietà che danno diritto agli aiuti finanziari, le pubblica e ne tiene costantemente aggiornata la lista secondo le nuove conoscenze nel campo della ricerca.
-- g. L’impianto di varietà di frutta a nocciolo e a granelli è sostenuto soltanto se si tratta di frutteti ai sensi dell’articolo 22 capoverso 2 dell’ordinanza del 7 dicembre 1998[^72] sulla terminologia agricola.
+- g. L’impianto di varietà di frutta a nocciolo e a granelli è sostenuto soltanto se si tratta di frutteti ai sensi dell’articolo 22 capoverso 2 dell’ordinanza del 7 dicembre 1998[^73] sulla terminologia agricola.
 - h. La superficie minima per l’impianto è di 25 are.
 - i. Per la bonifica di edifici di economia rurale contaminati da PCB sono computabili i costi del campionamento delle sostanze nocive, dei lavori per gli interventi edilizi di bonifica e dello smaltimento.
 - j. I provvedimenti riguardanti le aree di riempimento e i piazzali di lavaggio sono promossi sino a fine 2028.
@@ -1497,7 +1492,7 @@ Allegato 9
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^73]
+...[^74]
 
 [^1]: RS 910.1
 [^2]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
@@ -1550,25 +1545,26 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^49]: RS 919.117.71
 [^50]: Nuova espr. giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672). Di detta mod. é tenuto conto in tutto il presente testo.
 [^51]: Abrogato dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 672).
-[^52]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^52]: Abrogato dalla cifra I n. 9 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, con effetto al 1° nov. 2025 (RU 2025 550).
 [^53]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
 [^54]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
-[^55]: RS 919.117.71
-[^56]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
-[^57]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
-[^58]: RS 919.117.71
-[^59]: RS 700
-[^60]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
-[^61]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
-[^62]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
-[^63]: RS 700
-[^64]: RS 211.412.11
-[^65]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
-[^66]: RS 919.117.71
-[^67]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^55]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^56]: RS 919.117.71
+[^57]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^58]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^59]: RS 919.117.71
+[^60]: RS 700
+[^61]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^62]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^63]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^64]: RS 700
+[^65]: RS 211.412.11
+[^66]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^67]: RS 919.117.71
 [^68]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
 [^69]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
-[^70]: [RU 1998 3092; 2000 382; 2003 5369; 2006 4839; 2007 6187; 2008 3651; 2011 2385; 2013 3909, 4545; 2015 1755, 4529; 2017 6097; 2020 5495]
-[^71]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
-[^72]: RS 910.91
-[^73]: Le mod. possono essere consultate alla RU 2022 754.
+[^70]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^71]: [RU 1998 3092; 2000 382; 2003 5369; 2006 4839; 2007 6187; 2008 3651; 2011 2385; 2013 3909, 4545; 2015 1755, 4529; 2017 6097; 2020 5495]
+[^72]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 672).
+[^73]: RS 910.91
+[^74]: Le mod. possono essere consultate alla RU 2022 754.
