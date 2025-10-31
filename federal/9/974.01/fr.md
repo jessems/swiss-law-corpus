@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Ordonnance du 12 décembre 1977 concernant la coopération au développement et l'aide humanitaire internationales"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20250101-fr-xml-2.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>concernant la coopération au développement<br>et l’aide humanitaire internationales
 
-du 12 décembre 1977 (État le 1<sup>er</sup> janvier 2025)
+du 12 décembre 1977 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -151,7 +151,7 @@ La DDC et l’Administration fédérale des finances élaborent en commun la con
 
 <sup>1</sup> Le Conseil fédéral décide des mesures dont le coût prévisible dépasse 20 millions de francs.[^16]
 
-<sup>2</sup> La compétence financière des départements et de la DDC est établie à l’annexe 2.[^17]
+<sup>2</sup> Les mesures dont le coût prévisible est inférieur ou égal à 20 millions de francs au maximum sont décidées par la DDC.[^17]
 
 ###### Art. 17[^18] Dépassement de crédit
 
@@ -268,27 +268,16 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1978.
 
 Annexe 1
 
-(art. 15)
+(art. 15, al. 2)
 
-# Compétence financière dans le domaine de la coopération au développement
+# Compétence financière des départements et des offices fédéraux dans le domaine de la coopération au développement
 
-| Montant des engagements | Compétence <br>financière pour <br>des mesures de coopération <br>technique (Art. 6) | Compétence financière pour des mesures <br>d’aide financière <br>bilatérale pour <br>lesquelles la DDC est compétente <br>(Art. 7, al. 1) | Compétence financière pour des mesures <br>d’aide financière <br>bilatérale pour <br>lesquelles le SECO est compétent <br>(Art. 7, al. 2) | Compétence financière pour des mesures <br>d’aide financière <br>multilatérale, pour lesquelles la DDC <br>assure la coordination (Art. 8, al. 4) | Compétence financière pour des mesures <br>d’aide financière <br>multilatérale, pour lesquelles le SECO assure la coordination (Art. 8, al. 4) | Compétence financière pour des mesures de politique commerciale <br>et des mesures en vue d’encourager l’engagement de ressources du secteur privé <br>(Art. 9 et 10) |
+| Montant des <br>engagements | Compétence <br>financière pour <br>des mesures <br>de coopération <br>technique (art. 6) | Compétence financière <br>pour des mesures <br>d’aide financière <br>bilatérale pour <br>lesquelles la DDC <br>est compétente <br>(art. 7, al. 1) | Compétence financière <br>pour des mesures <br>d’aide financière <br>bilatérale pour <br>lesquelles le SECO <br>est compétent <br>(art. 7, al. 2) | Compétence financière <br>pour des mesures <br>d’aide financière <br>multilatérale pour <br>lesquelles la DDC <br>assure la coordination <br>(art. 8, al. 4) | Compétence financière <br>pour des mesures <br>d’aide financière <br>multilatérale pour <br>lesquelles le SECO <br>assure la coordination <br>(art. 8, al. 4) | Compétence financière <br>pour des mesures de <br>politique commerciale <br>et des mesures en vue <br>d’encourager l’engage-<br>ment de ressources <br>du secteur privé <br>(art. 9 et 10) |
 |---|---|---|---|---|---|---|
-| plus de <br>20 millions <br>de francs | Conseil fédéral | Conseil fédéral | Conseil fédéral | Conseil fédéral | Conseil fédéral | Conseil fédéral |
-| plus de <br>10 millions à 20 millions <br>de francs | Département fédéral des affaires étrangères, avec l’accord du Département fédéral des finances | Département fédéral des affaires étrangères, avec <br>l’accord du Département fédéral de l’économie, <br>de la formation et de la recherche et du Département fédéral des finances | Département fédéral de l’économie,de la formation et de la recherche, avec l’accord du Département fédéral des affaires étrangères et du Département fédéral des finances | Département fédéral des affaires étrangères, avec l’accord du Département fédéral de l’économie, <br>de la formation et de la recherche et du Département fédéral des finances | Département fédéral de l’économie,de la formation et de la recherche, avec l’accord du Département fédéral des affaires étrangères et du Département fédéral <br>des finances | Département fédéral de l’économie, de la formation et de la recherche, avec l’accord du <br>Département fédéral <br>des finances |
+| plus de <br>10 millions à <br>20 millions<br>de francs | Département <br>fédéral des affaires <br>étrangères | Département fédéral <br>des affaires étrangères, <br>avec l’accord <br>du Département fédéral <br>de l’économie,<br>de la formation <br>et de la recherche | Département fédéral <br>de l’économie, <br>de la formation <br>et de la recherche, <br>avec l’accord <br>du Département fédéral <br>des affaires étrangères | Département fédéral <br>des affaires étrangères, <br>avec l’accord <br>du Département fédéral <br>de l’économie, <br>de la formation <br>et de la recherche | Département fédéral <br>de l’économie, <br>de la formation <br>et de la recherche, <br>avec l’accord <br>du Département fédéral <br>des affaires étrangères | Département fédéral <br>de l’économie, <br>de la formation <br>et de la recherche |
 | jusqu’à <br>10 millions <br>de francs | DDC | DDC | SECO | DDC, avec l’accord <br>du SECO | SECO, avec l’accord <br>de la DDC | SECO |
 
 Annexe 2
-
-(art. 16)
-
-# Compétence financière dans le domaine de l’aide humanitaire
-
-| Montant des <br>engagements | Compétence financière pour des mesures d’aide humanitaire <br>(y compris les mesures d’aide en cas de catastrophe à l’étranger) |
-|---|---|
-| plus de 20 millions <br>de francs | Conseil fédéral |
-| plus de 10 millions à <br>20 millions de francs | Département fédéral des affaires étrangères, avec l’accord du <br>Département fédéral des finances |
-| jusqu’à 10 millions <br>de francs | DDC |
 
 [^1]: RS 974.0
 [^2]: Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988 (RO 1988 959).
@@ -306,7 +295,7 @@ Annexe 2
 [^14]: Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avril 1980 concernant l’adaptation des dispositions du droit fédéral aux nouvelles dénominations des départements et des offices (non publié). Il a été tenu compte de cette mod. dans tout le texte.
 [^15]: Nouvelle teneur selon le ch. I 13 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
 [^16]: Nouvelle teneur selon le ch. I 13 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988 (RO 1988 959).
+[^17]: Nouvelle teneur selon le ch. I 10 de l’O du 27 août 2025 relative à la suppression de l’exigence d’approbation ou de consultation du DFF ou de l’AFF concernant douze subventions, en vigueur depuis le 1er nov. 2025 (RO 2025 550).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988 (RO 1988 959).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988 (RO 1988 959).
 [^20]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2015, en vigueur depuis le 15 juin 2015 (RO 2015 1683).
