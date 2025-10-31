@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "120.100"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/246466/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256147/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14012"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Schaffhausen
 120.100
 
 Gemeindegesetz
-Vom 17. August 1998 (Stand 1. Januar 2024)
+Vom 17. August 1998 (Stand 1. November 2025)
 Der Grosse Rat des Kantons Schaffhausen,
 in Ausführung von Art. 90 ff. der Kantonsverfassung vom 24. März 18761),
 beschliesst:
@@ -847,7 +847,7 @@ Art. 44
 Fakultatives Referendum: Bei Festsetzung des Voranschlages
 und des Steuerfusses
 
-Das Budget mit der Festsetzung des Steuerfusses unterliegt dem fakultativen Referendum. In der Gemeindeverfassung kann das obligatorische Referendum vorgesehen werden. *
+Das Budget und der Steuerfuss werden mit separatem Beschluss festgesetzt. *
 1
 
 8)
@@ -862,10 +862,18 @@ Kanton Schaffhausen
 
 120.100
 
-Die Gemeindeverfassung kann vorsehen, dass nur die Festsetzung des
-Steuerfusses dem Referendum untersteht. Wird der Steuerfuss verworfen,
-so gilt auch der Voranschlag als verworfen.
+Die Beschlüsse über das Budget und den Steuerfuss unterliegen dem fakultativen Referendum. Die Gemeindeverfassung kann vorsehen, dass nur
+die Festsetzung des Steuerfusses dem fakultativen Referendum unterstellt
+ist. *
 2
+
+Die Gemeindeverfassung kann sowohl gegen das Budget als auch gegen
+den Steuerfuss ein obligatorisches Referendum vorsehen. *
+3
+
+Wird der Steuerfuss verworfen, so gilt auch das Budget als verworfen. Wird
+das Budget verworfen, so gilt auch der Steuerfuss als verworfen. *
+4
 
 Art. 45
 
@@ -905,12 +913,6 @@ Der Einwohnerrat gibt sich eine Geschäftsordnung. Sie regelt die Organisation d
 Die Mitglieder des Gemeinderates nehmen an den Sitzungen des Einwohnerrates mit beratender Stimme und Antragsrecht teil.
 3
 
-Die Verhandlungen sind öffentlich; die Geschäftsordnung regelt die Ausnahmen.
-4
-
-Der Beschluss über die Unterstellung unter das Referendum ist zu veröffentlichen.
-5
-
 10)
 
 SHR 160.100.
@@ -918,9 +920,17 @@ SHR 160.100.
 15
 
 120.100
-Art. 48
 
 Kanton Schaffhausen
+
+Die Verhandlungen sind öffentlich; die Geschäftsordnung regelt die Ausnahmen.
+4
+
+Der Beschluss über die Unterstellung unter das Referendum ist zu veröffentlichen.
+5
+
+Art. 48
+
 Rechnungs- oder Geschäftsprüfungskommission
 
 Der Einwohnerrat wählt die Rechnungs- oder Geschäftsprüfungskommission gemäss Art. 66 ff.
@@ -959,6 +969,12 @@ Neue Anträge gemäss Art. 38 können nur zu Geschäften gestellt werden,
 die in der Befugnis der Gemeindeversammlung liegen.
 4
 
+16
+
+Kanton Schaffhausen
+
+120.100
+
 2.4 Der Gemeinderat
 Art. 51
 
@@ -967,12 +983,7 @@ Mitgliederzahl
 Die Zahl der Mitglieder des Gemeinderates wird durch die Gemeindeverfassung festgelegt; sie beträgt jedoch mindestens drei und höchstens sieben.
 1
 
-16
-
-Kanton Schaffhausen
 Art. 52
-
-120.100
 
 Aufgaben und Befugnisse
 
@@ -1021,6 +1032,12 @@ Er regelt die Zeichnungsbefugnis in den einzelnen Referaten.
 Der Gemeinderat kann die Besorgung bestimmter Geschäfte einem Ausschuss oder einzelnen seiner Mitglieder übertragen.
 3
 
+17
+
+120.100
+
+Kanton Schaffhausen
+
 Die Mitglieder bereiten die in ihren Amtsbereich fallenden Geschäfte vor
 und stellen dem Rat Antrag.
 4
@@ -1034,21 +1051,15 @@ Der Gemeinderat verhandelt nach folgender Geschäftsordnung:
 
 a)
 b)
-
-Die Präsidentin oder der Präsident beruft den Gemeinderat ein, so oft
-es die Geschäfte erfordern oder wenn mindestens ein Mitglied es verlangt
-Kein Mitglied darf ohne wichtigen Grund einer Sitzung fernbleiben
-17
-
-120.100
 c)
 d)
 e)
 f)
 g)
 
-Kanton Schaffhausen
-
+Die Präsidentin oder der Präsident beruft den Gemeinderat ein, so oft
+es die Geschäfte erfordern oder wenn mindestens ein Mitglied es verlangt
+Kein Mitglied darf ohne wichtigen Grund einer Sitzung fernbleiben
 Die Mitglieder sind bei Abstimmungen und Wahlen zur Stimmabgabe
 verpflichtet
 Der Rat ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend und stimmberechtigt ist
@@ -1082,10 +1093,6 @@ Die Mitglieder des Gemeinderates sind für alle Beschlüsse, an denen sie
 mitgewirkt haben, verantwortlich, sofern sie sich nicht ausdrücklich zu Protokoll dagegen verwahrt haben.
 1
 
-Wer eine Sitzung ohne gültige Entschuldigung versäumt hat, haftet dennoch für die in derselben gefassten Beschlüsse, sofern er sich nicht in der
-nächsten Sitzung verwahrt.
-2
-
 11)
 
 18
@@ -1095,6 +1102,10 @@ SHR 172.200.
 Kanton Schaffhausen
 
 120.100
+
+Wer eine Sitzung ohne gültige Entschuldigung versäumt hat, haftet dennoch für die in derselben gefassten Beschlüsse, sofern er sich nicht in der
+nächsten Sitzung verwahrt.
+2
 
 2.5 Gemeindepräsidium
 Art. 58
@@ -1147,18 +1158,16 @@ Massnahmen zu treffen sind, wenn möglich im Einvernehmen mit dem Ratsmitglied, 
 nächsten Sitzung über die getroffenen Massnahmen zu orientieren.
 2
 
+19
+
+120.100
 Art. 61
 
+Kanton Schaffhausen
 Stellvertretung
 
 Ist in der Gemeindeverfassung nichts anderes geregelt, wählt der Gemeinderat die Vizepräsidentin oder den Vizepräsidenten.
 1
-
-19
-
-120.100
-
-Kanton Schaffhausen
 
 Bei Verhinderung der ordentlichen Stellvertreterin oder des Stellvertreters
 vertritt das amtsälteste Mitglied die Gemeindepräsidentin oder den Gemeindepräsidenten.
@@ -1208,18 +1217,17 @@ oder Schreiber bestimmt werden. *
 Im Rahmen ihres Aufgabenbereichs kommen ihnen die Rechte und Pflichten der Gemeindeschreiberin oder des Gemeindeschreibers zu.
 2
 
+20
+
+Kanton Schaffhausen
 Art. 65
 1
 
-20
+120.100
 
 Stellvertretung
 
 Der Gemeinderat regelt die Stellvertretung.
-
-Kanton Schaffhausen
-
-120.100
 
 2.7 Rechnungs- oder Geschäftsprüfungskommission
 Art. 66
@@ -1269,15 +1277,15 @@ Rückweisung der Rechnung und des Budgets. Mängel der Rechnungsführung sowie e
 an die Gemeindeversammlung oder den Einwohnerrat festzuhalten. *
 1
 
-Die Mitglieder der Rechnungsprüfungskommission nehmen an den
-Gemeindeversammlungen beziehungsweise den Sitzungen des Einwohnerrates, an denen die Rechnung beziehungsweise das Budget behandelt werden, mit beratender Stimme teil. Der Kommission steht das Recht der Antragstellung zu. *
-2
-
 21
 
 120.100
 
 Kanton Schaffhausen
+
+Die Mitglieder der Rechnungsprüfungskommission nehmen an den
+Gemeindeversammlungen beziehungsweise den Sitzungen des Einwohnerrates, an denen die Rechnung beziehungsweise das Budget behandelt werden, mit beratender Stimme teil. Der Kommission steht das Recht der Antragstellung zu. *
+2
 
 Stellt die Rechnungsprüfungskommission Fehler oder Ordnungswidrigkeiten fest, teilt sie dies dem Gemeinderat mit. Werden diese nicht behoben,
 erstattet sie der Gemeindeversammlung oder dem Einwohnerrat und dem
@@ -3015,6 +3023,42 @@ aufgehoben
 
 Abl. 2023, S. 902, S. 2119
 
+19.05.2025 01.11.2025
+
+Art. 44 Abs. 1
+
+geändert
+
+Abl. 23.05.2025, S. 11, Abl.
+24.10.2025, S. 12
+
+19.05.2025 01.11.2025
+
+Art. 44 Abs. 2
+
+geändert
+
+Abl. 23.05.2025, S. 11, Abl.
+24.10.2025, S. 12
+
+19.05.2025 01.11.2025
+
+Art. 44 Abs. 3
+
+eingefügt
+
+Abl. 23.05.2025, S. 11, Abl.
+24.10.2025, S. 12
+
+19.05.2025 01.11.2025
+
+Art. 44 Abs. 4
+
+eingefügt
+
+Abl. 23.05.2025, S. 11, Abl.
+24.10.2025, S. 12
+
 44
 
 Abl. 2017, S. 335, S. 866
@@ -3174,6 +3218,42 @@ geändert
 
 Abl. 2017, S. 335, S. 866
 
+Art. 44 Abs. 1
+
+19.05.2025 01.11.2025
+
+geändert
+
+Abl. 23.05.2025, S. 11, Abl.
+24.10.2025, S. 12
+
+Art. 44 Abs. 2
+
+19.05.2025 01.11.2025
+
+geändert
+
+Abl. 23.05.2025, S. 11, Abl.
+24.10.2025, S. 12
+
+Art. 44 Abs. 3
+
+19.05.2025 01.11.2025
+
+eingefügt
+
+Abl. 23.05.2025, S. 11, Abl.
+24.10.2025, S. 12
+
+Art. 44 Abs. 4
+
+19.05.2025 01.11.2025
+
+eingefügt
+
+Abl. 23.05.2025, S. 11, Abl.
+24.10.2025, S. 12
+
 Art. 62 Abs. 1, d)
 
 27.10.2008 01.04.2009
@@ -3230,6 +3310,18 @@ aufgehoben
 
 Abl. 2017, S. 335, S. 866
 
+45
+
+120.100
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Art. 73 Abs. 2
 
 20.02.2017 01.01.2018
@@ -3285,18 +3377,6 @@ Art. 78
 aufgehoben
 
 Abl. 2017, S. 335, S. 866
-
-45
-
-120.100
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Art. 79 Abs. 2
 
@@ -3516,6 +3596,17 @@ geändert
 
 Abl. 2007, S. 115, S. 900
 
+46
+
+120.100
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Art. 103 Abs. 1
 
 22.01.2007 01.07.2007
@@ -3571,17 +3662,6 @@ Art. 108
 totalrevidiert
 
 Abl. 2007, S. 115, S. 900
-
-46
-
-120.100
-
-Kanton Schaffhausen
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Art. 109
 
