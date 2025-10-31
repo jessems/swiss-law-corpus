@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.311"
 title: "Beschluss über die Zahl der Vizepräsidenten oder Vizepräsidentinnen des Kantonsgerichts"
 lang: "de"
-version: "2024-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/145.311/versions/1534/show_as_json"
+version: "2025-11-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/145.311/versions/1571/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34667"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Zahl der Vizepräsidenten oder Vizepräsidentinnen des Kantonsgerichts
 
-vom 06.05.2024 (Stand 01.06.2024)
+vom 06.05.2024 (Stand 01.11.2025)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Die Zahl der Vizepräsidenten oder Vizepräsidentinnen des Kantonsgerichts wird von zwei auf drei erhöht.
+<sup>1</sup> Die Zahl der Vizepräsidenten oder Vizepräsidentinnen des Kantonsgerichts wird auf vier Stellen festgesetzt. \*
 
 Lf. Nr. / Abl. 1504 / 10.05.2024
 
@@ -32,11 +32,13 @@ Lf. Nr. / Abl. 1504 / 10.05.2024
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 06.05.2024 | 01.06.2024 | Erlass | Erstfassung | 1504 / 10.05.2024 |
+| 16.06.2025 | 01.11.2025 | Art. 1 Abs. 1 | geändert | 1527 / 20.06.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 06.05.2024 | 01.06.2024 | Erstfassung | 1504 / 10.05.2024 |
+| Art. 1 Abs. 1 | 16.06.2025 | 01.11.2025 | geändert | 1527 / 20.06.2025 |
 
 [^1]: 145.31
