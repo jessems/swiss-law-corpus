@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Verordnung vom 14. November 2012 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV)"
 short: "RDV"
 lang: "de"
-version: "2023-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20231015/de/xml/fedlex-data-admin-ch-eli-cc-2012-713-20231015-de-xml-10.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2012-713-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ausstellung von Reisedokumenten <br>für ausländische 
 
 (RDV)
 
-vom 14. November 2012 (Stand am 15. Oktober 2023)
+vom 14. November 2012 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -133,7 +133,7 @@ Eine vorläufig aufgenommene Person kann ein Reisedokument oder ein Rückreisevi
 
 <sup>7</sup> Für schutzbedürftige Personen gelten die Absätze 1–6 sinngemäss.
 
-<sup>8</sup> Schutzbedürftige Personen gemäss der Allgemeinverfügung des Bundesrates vom 11. März 2022[^25] zur Gewährung des vorübergehenden Schutzes im Zusammenhang mit der Situation in der Ukraine können ohne Reisebewilligung ins Ausland reisen und in die Schweiz zurückkehren.[^26]
+<sup>8</sup> Schutzbedürftige Personen gemäss der Allgemeinverfügung des Bundesrates vom 8. Oktober 2025[^25] zur Gewährung des vorübergehenden Schutzes im Zusammenhang mit der Situation in der Ukraine können ohne Reisebewilligung ins Ausland reisen und in die Schweiz zurückkehren.[^26]
 
 ###### Art. 9a[^27] Reisebewilligung für Flüchtlinge (Art. 59c Abs. 2 AIG)
 
@@ -439,8 +439,8 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^22]: Fassung gemäss Ziff. I der V vom 11. März 2022, in Kraft seit 12. März 2022 (AS 2022 168).
 [^23]: Beschluss 94/795/JI des Rates vom 30. Nov. 1994 über die vom Rat aufgrund von Artikel K.3 Abs. 2 Bst. b) des Vertrages über die Europäische Union beschlossene gemeinsame Massnahme über Reiseerleichterungen für Schüler von Drittstaaten mit Wohnsitz in einem Mitgliedstaat, ABI. L 327 vom 19.12.1994, S. 1.
 [^24]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3129).
-[^25]: BBl 2022 586
-[^26]: Eingefügt durch Ziff. I der V vom 11. März 2022, in Kraft seit 12. März 2022 (AS 2022 168).
+[^25]: BBl 2025 3074
+[^26]: Eingefügt durch Ziff. I der V vom 11. März 2022 (AS 2022 168). Fassung gemäss Ziff. I der V vom 8. Okt. 2025, in Kraft seit 1. Nov. 2025 (AS 2025 625).
 [^27]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 955).
 [^28]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 955).
 [^29]: Aufgehoben durch Ziff. I der V vom 15. Aug. 2018, mit Wirkung seit 15. Sept. 2018 (AS 2018 3129).
