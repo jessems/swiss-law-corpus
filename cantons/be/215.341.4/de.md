@@ -3,410 +3,157 @@ jurisdiction: "BE"
 number: "215.341.4"
 title: "Einführungsverordnung zur eidgenössischen Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/253476/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23808"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Einführungsverordnung zur eidgenössischen Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (EV ÖREBKV)
 
-215.341.4
-
-Einführungsverordnung zur eidgenössischen Verordnung über den
-Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (EV
-ÖREBKV)
-vom 18.09.2013 (Stand 01.04.2022)
+vom 18.09.2013 (Stand 01.11.2025)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 3, 8, 14, 17 und 28 der Verordnung des Bundesrates vom 2.
-September 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV)1),
-auf Antrag der Bau-, Verkehrs- und Energiedirektion, *
+
+gestützt auf Artikel 3, 8, 14, 17 und 28 der Verordnung des Bundesrates vom 2. September 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV)[^1],
+
+auf Antrag der Bau-, Verkehrs- und Energiedirektion, \*
+
 beschliesst:
-Art. 1 Inhalt des Katasters
-1
-Der Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (Kataster)
-umfasst *
-a * die vom Bundesrecht bezeichneten Geobasisdaten, die im Anhang 1 der
-Kantonalen Geoinformationsverordnung vom 11. November 2015
-(KGeoIV)2) aufgelistet sind,
-b * die eigentümerverbindlichen Geobasisdaten des kantonalen Rechts, die
-Anhang 2 KGeoIV als Gegenstand des Katasters bezeichnet.
-Art. 2 Verantwortliche Stelle nach Artikel 17 Absatz 2 ÖREBKV
-1
-Das Amt für Geoinformation der Direktion für Inneres und Justiz ist die für die
-Führung des Katasters verantwortliche Stelle nach Artikel 17 Absatz 2
-ÖREBKV. *
-2
 
-Es stellt die Kataster-Infrastruktur bereit, nimmt die Daten der zuständigen
-Stellen nach Artikel 8 Absatz 1 des Bundesgesetzes vom 5. Oktober 2007 über
-Geoinformation (Geoinformationsgesetz, GeoIG)3) in den Kataster auf,
-gewährleistet die Verfügbarkeit der Daten und macht den Inhalt des Katasters
-durch einen Darstellungsdienst zugänglich.
+###### Art. 1 Inhalt des Katasters
 
-1)
+<sup>1</sup> Der Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (Kataster) umfasst \*
 
-SR 510.622.4
-BSG 215.341.2
-3)
-SR 510.62
-* Änderungstabellen am Schluss des Erlasses
-13-80
-2)
+- a \* die vom Bundesrecht bezeichneten Geobasisdaten, die im Anhang 1 der Kantonalen Geoinformationsverordnung vom 11. November 2015 (KGeoIV)[^2] aufgelistet sind,
+- b \* die eigentümerverbindlichen Geobasisdaten des kantonalen Rechts, die Anhang 2 KGeoIV als Gegenstand des Katasters bezeichnet.
 
-215.341.4
+###### Art. 2 Verantwortliche Stelle nach Artikel 17 Absatz 2 ÖREBKV
 
-2
+<sup>1</sup> Das Amt für Geoinformation der Direktion für Inneres und Justiz ist die für die Führung des Katasters verantwortliche Stelle nach Artikel 17 Absatz 2 ÖREBKV. \*
 
-Art. 3 Beglaubigte Auszüge
-1
-Das Amt für Geoinformation ist die zuständige Stelle für die Erstellung und die
-Abgabe beglaubigter Auszüge aus dem Kataster.
-2
+<sup>2</sup> Es stellt die Kataster-Infrastruktur bereit, nimmt die Daten der zuständigen Stellen nach Artikel 8 Absatz 1 des Bundesgesetzes vom 5. Oktober 2007 über Geoinformation (Geoinformationsgesetz, GeoIG)[^3] in den Kataster auf, gewährleistet die Verfügbarkeit der Daten und macht den Inhalt des Katasters durch einen Darstellungsdienst zugänglich.
 
-Für Auswertungen von Geobasisdaten des Katasters werden keine nachträglichen Beglaubigungen ausgestellt.
-Art. 4–5 *
+###### Art. 3 Beglaubigte Auszüge
 
-…
+<sup>1</sup> Das Amt für Geoinformation ist die zuständige Stelle für die Erstellung und die Abgabe beglaubigter Auszüge aus dem Kataster.
 
-Art. 6 Nachführung des Katasters
-1
-Die zuständige Stelle nach Anhang 1 und 2 KGeoIV stellt dem Amt für Geoinformation die nachgeführten Daten spätestens innert 30 Tagen nach Eintritt der
-Rechtskraft zur Verfügung. *
-2
+<sup>2</sup> Für Auswertungen von Geobasisdaten des Katasters werden keine nachträglichen Beglaubigungen ausgestellt.
 
-Das Amt für Geoinformation prüft die Daten. Weist die Datenlieferung Mängel
-auf, lässt es diese beheben, bevor es die Daten in den Kataster aufnimmt.
-3
+###### Art. 4–5 \*…
 
-Die zuständige Stelle nach Anhang 1 und 2 KGeoIV anerkennt die geprüften
-Daten innert 30 Tagen nach Aufforderung durch das Amt für Geoinformation. *
-4
+###### Art. 6 Nachführung des Katasters
 
-Liegen besondere Umstände vor, kann das Amt für Geoinformation auf Gesuch hin eine angemessene Verlängerung der Fristen nach Absatz 1 und 3
-gewähren. *
-5
+<sup>1</sup> Die zuständige Stelle nach Anhang 1 und 2 KGeoIV stellt dem Amt für Geoinformation die nachgeführten Daten spätestens innert 30 Tagen nach Eintritt der Rechtskraft zur Verfügung. \*
 
-Es regelt das Meldewesen und veröffentlicht es im Internet. *
+<sup>2</sup> Das Amt für Geoinformation prüft die Daten. Weist die Datenlieferung Mängel auf, lässt es diese beheben, bevor es die Daten in den Kataster aufnimmt.
 
-Art. 7 Gebühren
-1
-Für die Nutzung des Darstellungsdienstes und für den elektronischen Bezug
-von Auszügen werden keine Gebühren erhoben.
-2
+<sup>3</sup> Die zuständige Stelle nach Anhang 1 und 2 KGeoIV anerkennt die geprüften Daten innert 30 Tagen nach Aufforderung durch das Amt für Geoinformation. \*
 
-Für die Erstellung und Abgabe von Auszügen durch das Amt für Geoinformation wird eine Gebühr nach Massgabe der Verordnung vom 22. Februar 1995
-über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)4) erhoben.
-Art. 8 Ersatzmassnahmen *
-1
-Kommt die zuständige Stelle nach Anhang 1 und 2 KGeoIV ihrer Datenlieferungs- oder Anerkennungspflicht nach Artikel 6 Absatz 1 und 3 nicht nach,
-kann das Amt für Geoinformation nach Androhung Ersatzmassnahmen anordnen. *
-2–4
+<sup>4</sup> Liegen besondere Umstände vor, kann das Amt für Geoinformation auf Gesuch hin eine angemessene Verlängerung der Fristen nach Absatz 1 und 3 gewähren. \*
 
-…*
+<sup>5</sup> Es regelt das Meldewesen und veröffentlicht es im Internet. \*
 
-4)
+###### Art. 7 Gebühren
 
-BSG 154.21
+<sup>1</sup> Für die Nutzung des Darstellungsdienstes und für den elektronischen Bezug von Auszügen werden keine Gebühren erhoben.
 
-3
+<sup>2</sup> Für die Erstellung und Abgabe von Auszügen durch das Amt für Geoinformation wird eine Gebühr nach Massgabe der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)[^4] erhoben.
 
-215.341.4
+###### Art. 8 Ersatzmassnahmen \*
 
-Art. 8a * Zusätzliche Informationen
-1
-Die kantonalen zuständigen Stellen bzw. die kantonalen Fachstellen nach Anhang 1 und 2 KGeoIV können dem Amt für Geoinformation melden, dass laufende oder geplante Änderungen von öffentlich-rechtlichen Eigentumsbeschränkungen im Kataster darzustellen sind.
-2
+<sup>1</sup> Kommt die zuständige Stelle nach Anhang 1 und 2 KGeoIV ihrer Datenlieferungs- oder Anerkennungspflicht nach Artikel 6 Absatz 1 und 3 nicht nach, kann das Amt für Geoinformation nach Androhung Ersatzmassnahmen anordnen. \*
 
-Voraussetzung für die Darstellung von laufenden oder geplanten Änderungen
-von öffentlich-rechtlichen Eigentumsbeschränkungen im Kataster ist die Bestätigung der zuständigen Stelle gegenüber dem Amt für Geoinformation, dass die
-Änderungen
-a.
-b.
-c.
+<sup>2–4</sup> … \*
 
-laufende oder geplante Änderungen an öffentlich-rechtlichen Eigentumsbeschränkungen abbilden, die vom zuständigen Organ in dem von der
-Fachgesetzgebung vorgeschriebenen Verfahren beantragt worden sind,
-öffentlich aufliegen,
-auf die Übereinstimmung mit der öffentlichen Auflage unter der Verantwortung des zuständigen Organs überprüft worden sind.
+###### Art. 8a \* Zusatzinformationen \*
 
-Art. 9 Änderung von Erlassen
-1
-Folgende Erlasse werden geändert:
-1.
-2.
-3.
+<sup>1</sup> Die kantonalen zuständigen Stellen bzw. die kantonalen Fachstellen nach Anhang 1 und 2 KGeoIV können dem Amt für Geoinformation melden, dass laufende oder geplante Änderungen von öffentlich-rechtlichen Eigentumsbeschränkungen im Kataster darzustellen sind.
 
-Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion (Organisationsverordnung
-BVE; OrV BVE)5):
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)6):
-Bauverordnung vom 6. März 1985 (BauV)7):
+<sup>2</sup> Voraussetzung für die Darstellung von laufenden oder geplanten Änderungen von öffentlich-rechtlichen Eigentumsbeschränkungen im Kataster ist die Bestätigung der zuständigen Stelle gegenüber dem Amt für Geoinformation, dass die Änderungen
 
-Art. 10 Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+- a. laufende oder geplante Änderungen an öffentlich-rechtlichen Eigentumsbeschränkungen abbilden, die vom zuständigen Organ in dem von der Fachgesetzgebung vorgeschriebenen Verfahren beantragt worden sind,
+- b. öffentlich aufliegen,
+- c. auf die Übereinstimmung mit der öffentlichen Auflage unter der Verantwortung des zuständigen Organs überprüft worden sind.
 
-Bern, 18. September 2013
+<sup>3</sup> Als unverbindliche Informationen können weitere Geobasisdaten im Kataster dargestellt werden. \*
 
-5)
-6)
-7)
+###### Art. 9 Änderung von Erlassen
 
-BSG 152.221.191
-BSG 154.21
-BSG 721.1
+<sup>1</sup> Folgende Erlasse werden geändert:
 
-Im Namen des Regierungsrates
-Der Präsident: Neuhaus
-Der Staatsschreiber: Auer
+- 1. Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion (Organisationsverordnung BVE; OrV BVE)[^5]:
+- 2. Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)[^6]:
+- 3. Bauverordnung vom 6. März 1985 (BauV)[^7]:
 
-215.341.4
+###### Art. 10 Inkrafttreten
 
-4
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+
+Bern, 18. September 2013 Im Namen des Regierungsrates Der Präsident: Neuhaus Der Staatsschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-18.09.2013
-11.11.2015
-11.11.2015
-21.11.2018
-21.11.2018
-21.11.2018
-21.11.2018
-21.11.2018
-21.11.2018
-21.11.2018
-21.11.2018
-02.09.2020
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
 
-Inkrafttreten
-01.01.2014
-01.01.2016
-01.01.2016
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.11.2020
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-
-Element
-Erlass
-Art. 8 Abs. 3
-Art. 8 Abs. 4
-Ingress
-Art. 1 Abs. 1
-Art. 1 Abs. 1, a
-Art. 1 Abs. 1, b
-Art. 4
-Art. 5
-Art. 6 Abs. 1
-Art. 8 Abs. 2
-Art. 2 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 3
-Art. 6 Abs. 4
-Art. 6 Abs. 5
-Art. 8
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 8 Abs. 3
-Art. 8 Abs. 4
-Art. 8a
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-
-BAG-Fundstelle
-13-80
-15-95
-15-95
-18-098
-18-098
-18-098
-18-098
-18-098
-18-098
-18-098
-18-098
-20-088
-22-018
-22-018
-22-018
-22-018
-22-018
-22-018
-22-018
-22-018
-22-018
-22-018
-
-5
-
-215.341.4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 18.09.2013 | 01.01.2014 | Erlass | Erstfassung | 13-80 |
+| 11.11.2015 | 01.01.2016 | Art. 8 Abs. 3 | eingefügt | 15-95 |
+| 11.11.2015 | 01.01.2016 | Art. 8 Abs. 4 | eingefügt | 15-95 |
+| 21.11.2018 | 01.01.2019 | Ingress | geändert | 18-098 |
+| 21.11.2018 | 01.01.2019 | Art. 1 Abs. 1 | geändert | 18-098 |
+| 21.11.2018 | 01.01.2019 | Art. 1 Abs. 1, a | eingefügt | 18-098 |
+| 21.11.2018 | 01.01.2019 | Art. 1 Abs. 1, b | eingefügt | 18-098 |
+| 21.11.2018 | 01.01.2019 | Art. 4 | aufgehoben | 18-098 |
+| 21.11.2018 | 01.01.2019 | Art. 5 | aufgehoben | 18-098 |
+| 21.11.2018 | 01.01.2019 | Art. 6 Abs. 1 | geändert | 18-098 |
+| 21.11.2018 | 01.01.2019 | Art. 8 Abs. 2 | geändert | 18-098 |
+| 02.09.2020 | 01.11.2020 | Art. 2 Abs. 1 | geändert | 20-088 |
+| 23.02.2022 | 01.04.2022 | Art. 6 Abs. 1 | geändert | 22-018 |
+| 23.02.2022 | 01.04.2022 | Art. 6 Abs. 3 | geändert | 22-018 |
+| 23.02.2022 | 01.04.2022 | Art. 6 Abs. 4 | eingefügt | 22-018 |
+| 23.02.2022 | 01.04.2022 | Art. 6 Abs. 5 | eingefügt | 22-018 |
+| 23.02.2022 | 01.04.2022 | Art. 8 | Titel geändert | 22-018 |
+| 23.02.2022 | 01.04.2022 | Art. 8 Abs. 1 | geändert | 22-018 |
+| 23.02.2022 | 01.04.2022 | Art. 8 Abs. 2 | aufgehoben | 22-018 |
+| 23.02.2022 | 01.04.2022 | Art. 8 Abs. 3 | aufgehoben | 22-018 |
+| 23.02.2022 | 01.04.2022 | Art. 8 Abs. 4 | aufgehoben | 22-018 |
+| 23.02.2022 | 01.04.2022 | Art. 8a | eingefügt | 22-018 |
+| 10.09.2025 | 01.11.2025 | Art. 8a | Titel geändert | 25-072 |
+| 10.09.2025 | 01.11.2025 | Art. 8a Abs. 3 | eingefügt | 25-072 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Ingress
-Art. 1 Abs. 1
-Art. 1 Abs. 1, a
-Art. 1 Abs. 1, b
-Art. 2 Abs. 1
-Art. 4
-Art. 5
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 3
-Art. 6 Abs. 4
-Art. 6 Abs. 5
-Art. 8
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 8 Abs. 2
-Art. 8 Abs. 3
-Art. 8 Abs. 3
-Art. 8 Abs. 4
-Art. 8 Abs. 4
-Art. 8a
 
-Beschluss
-18.09.2013
-21.11.2018
-21.11.2018
-21.11.2018
-21.11.2018
-02.09.2020
-21.11.2018
-21.11.2018
-21.11.2018
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-21.11.2018
-23.02.2022
-11.11.2015
-23.02.2022
-11.11.2015
-23.02.2022
-23.02.2022
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.09.2013 | 01.01.2014 | Erstfassung | 13-80 |
+| Ingress | 21.11.2018 | 01.01.2019 | geändert | 18-098 |
+| Art. 1 Abs. 1 | 21.11.2018 | 01.01.2019 | geändert | 18-098 |
+| Art. 1 Abs. 1, a | 21.11.2018 | 01.01.2019 | eingefügt | 18-098 |
+| Art. 1 Abs. 1, b | 21.11.2018 | 01.01.2019 | eingefügt | 18-098 |
+| Art. 2 Abs. 1 | 02.09.2020 | 01.11.2020 | geändert | 20-088 |
+| Art. 4 | 21.11.2018 | 01.01.2019 | aufgehoben | 18-098 |
+| Art. 5 | 21.11.2018 | 01.01.2019 | aufgehoben | 18-098 |
+| Art. 6 Abs. 1 | 21.11.2018 | 01.01.2019 | geändert | 18-098 |
+| Art. 6 Abs. 1 | 23.02.2022 | 01.04.2022 | geändert | 22-018 |
+| Art. 6 Abs. 3 | 23.02.2022 | 01.04.2022 | geändert | 22-018 |
+| Art. 6 Abs. 4 | 23.02.2022 | 01.04.2022 | eingefügt | 22-018 |
+| Art. 6 Abs. 5 | 23.02.2022 | 01.04.2022 | eingefügt | 22-018 |
+| Art. 8 | 23.02.2022 | 01.04.2022 | Titel geändert | 22-018 |
+| Art. 8 Abs. 1 | 23.02.2022 | 01.04.2022 | geändert | 22-018 |
+| Art. 8 Abs. 2 | 21.11.2018 | 01.01.2019 | geändert | 18-098 |
+| Art. 8 Abs. 2 | 23.02.2022 | 01.04.2022 | aufgehoben | 22-018 |
+| Art. 8 Abs. 3 | 11.11.2015 | 01.01.2016 | eingefügt | 15-95 |
+| Art. 8 Abs. 3 | 23.02.2022 | 01.04.2022 | aufgehoben | 22-018 |
+| Art. 8 Abs. 4 | 11.11.2015 | 01.01.2016 | eingefügt | 15-95 |
+| Art. 8 Abs. 4 | 23.02.2022 | 01.04.2022 | aufgehoben | 22-018 |
+| Art. 8a | 23.02.2022 | 01.04.2022 | eingefügt | 22-018 |
+| Art. 8a | 10.09.2025 | 01.11.2025 | Titel geändert | 25-072 |
+| Art. 8a Abs. 3 | 10.09.2025 | 01.11.2025 | eingefügt | 25-072 |
 
-Inkrafttreten
-01.01.2014
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.11.2020
-01.01.2019
-01.01.2019
-01.01.2019
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.01.2019
-01.04.2022
-01.01.2016
-01.04.2022
-01.01.2016
-01.04.2022
-01.04.2022
-
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-
-BAG-Fundstelle
-13-80
-18-098
-18-098
-18-098
-18-098
-20-088
-18-098
-18-098
-18-098
-22-018
-22-018
-22-018
-22-018
-22-018
-22-018
-18-098
-22-018
-15-95
-22-018
-15-95
-22-018
-22-018
+[^1]: SR 510.622.4
+[^2]: BSG 215.341.2
+[^3]: SR 510.62
+[^4]: BSG 154.21
+[^5]: BSG 152.221.191
+[^6]: BSG 154.21
+[^7]: BSG 721.1
