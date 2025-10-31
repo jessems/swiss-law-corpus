@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Ordinanza del 12 dicembre 1977 su la cooperazione allo sviluppo e l'aiuto umanitario internazionali"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20250101-it-xml-2.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20251101/it/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>su la cooperazione allo sviluppo<br>e l’aiuto umanitario internazionali
 
-del 12 dicembre 1977 (Stato 1° gennaio 2025)
+del 12 dicembre 1977 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -151,7 +151,7 @@ La DSC e l’Amministrazione federale delle finanze elaborano in comune la conce
 
 <sup>1</sup> Il Consiglio federale decide circa i provvedimenti il cui costo prevedibile supera 20 milioni di franchi.[^15]
 
-<sup>2</sup> Le competenze finanziarie dei singoli dipartimenti e della OSA sono stabilite nell’allegato 2.[^16]
+<sup>2</sup> I provvedimenti il cui costo prevedibile ammonta fino a 20 milioni di franchi sono decisi dalla DSC.[^16]
 
 ###### Art. 17[^17] Superamento dei costi
 
@@ -268,27 +268,16 @@ La presente ordinanza entra in vigore il 1° gennaio 1978.
 
 Allegato 1
 
-(art. 15)
+(art. 15 cpv. 2)
 
-# Competenze finanziarie nel settore della cooperazione allo sviluppo
+# Competenze finanziarie dei dipartimenti e degli uffici federali nel settore della cooperazione allo sviluppo
 
-| Importo degli impegni | Competenza finanziaria per provvedimenti di cooperazione tecnica (art. 6) | Competenza finanziaria per provvedimenti d’aiuto finanziario bilaterale, per i quali è competente la DSC <br>(art. 7 cpv. 1) | Competenza finanziaria per provvedimenti d’aiuto finanziario bilaterale, per i quali è competente la SECO <br>(art. 7 cpv. 2) | Competenza finanziaria per provvedimenti d’aiuto finanziario multilaterale, per i quali la DSC assicura la coordinazione <br>(art. 8 cpv. 4) | Competenza finanziaria per provvedimenti d’aiuto finanziario multilaterale, per i quali la SECO assicura la coordinazione <br>(art. 8 cpv. 4) | Competenza finanziaria per provvedimenti di politica commerciale e per promuovere l’impiego di mezzi dell’economia privata (art. 9 e 10) |
+| Importo <br>degli <br>impegni | Competenza <br>finanziaria per <br>provvedimenti <br>di cooperazione <br>tecnica (art. 6) | Competenza finanziaria <br>per provvedimenti <br>d’aiuto finanziario <br>bilaterale, per i quali <br>è competente la DSC (art. 7 cpv. 1) | Competenza finanziaria <br>per provvedimenti <br>d’aiuto finanziario <br>bilaterale, per i quali <br>è competente la SECO (art. 7 cpv. 2) | Competenza finanziaria <br>per provvedimenti <br>d’aiuto finanziario <br>multilaterale, per i <br>quali la DSC assicura <br>la coordinazione <br>(art. 8 cpv. 4) | Competenza finanziaria <br>per provvedimenti <br>d’aiuto finanziario <br>multilaterale, per i <br>quali la SECO assicura <br>la coordinazione <br>(art. 8 cpv. 4) | Competenza finanziaria per provvedimenti <br>di politica commerciale <br>e per promuovere <br>l’impiego di mezzi <br>dell’economia privata <br>(art. 9 e 10) |
 |---|---|---|---|---|---|---|
-| oltre <br>20 milioni di franchi | Consiglio federale | Consiglio federale | Consiglio federale | Consiglio federale | Consiglio federale | Consiglio federale |
-| oltre<br>10 milioni<br>fino a 20 milioni<br>di franchi | Dipartimento federale degli affari esteri, con l’accordo del Dipartimento federale delle finanze | Dipartimento federale degli affari esteri, con l’accordo del Dipartimento federale dell’economia, della formazione e della ricerca e del Dipartimento federale delle finanze | Dipartimento federale dell’economia, della formazione e della ricerca, con l’accordo del Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze | Dipartimento federale degli affari esteri, con l’accordo del Dipartimento federale dell’economia, della formazione e della ricerca e del Dipartimento federale delle finanze | Dipartimento federale dell’economia, della formazione e della ricerca, con l’accordo del Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze | Dipartimento federale dell’economia, della formazione e della ricerca, con l’accordo del Dipartimento federale delle finanze |
-| fino a <br>10 milioni <br>di franchi | DSC | DSC | SECO | DSC, con l’accordo della SECO | SECO, con l’accordo della DSC | SECO |
+| oltre <br>10 milioni <br>fino a <br>20 milioni <br>di franchi | Dipartimento <br>federale degli <br>affari esteri | Dipartimento federale <br>degli affari esteri, <br>con l’accordo del <br>Dipartimento federale <br>dell’economia, <br>della formazione <br>e della ricerca | Dipartimento federale dell’economia, della <br>formazione e della <br>ricerca, con l’accordo <br>del Dipartimento <br>federale degli affari <br>esteri | Dipartimento federale <br>degli affari esteri, <br>con l’accordo del <br>Dipartimento federale <br>dell’economia, della <br>formazione e della <br>ricerca | Dipartimento federale <br>dell’economia, della <br>formazione e della <br>ricerca, con l’accordo <br>del Dipartimento <br>federale degli affari <br>esteri | Dipartimento federale <br>dell’economia, <br>della formazione <br>e della ricerca |
+| fino a <br>10 milioni <br>di franchi | DSC | DSC | SECO | DSC, con l’accordo <br>della SECO | SECO, con l’accordo <br>della DSC | SECO |
 
 Allegato 2
-
-(art. 16)
-
-# Competenze finanziarie nel settore dell’aiuto umanitario
-
-| Importo degli <br>impegni | Competenza finanziaria per provvedimenti d’aiuto umanitario <br>(compresi i provvedimenti d’aiuto in caso di catastrofe all’estero) |
-|---|---|
-| oltre 20 milioni <br>di franchi | Consiglio federale |
-| oltre 10 milioni fino a<br> 20 milioni di franchi | Dipartimento federale degli affari esteri, con l’accordo del <br>Dipartimento federale delle finanze |
-| fino a 10 milioni <br>di franchi | DSC |
 
 [^1]: RS 974.0
 [^2]: Nuovo testo giusta la cifra I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873).
@@ -305,7 +294,7 @@ Allegato 2
 [^13]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato). Di detta mod. è tenuto conto in tutto il presente testo.
 [^14]: Nuovo testo giusta la cifra I n. 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
 [^15]: Nuovo testo giusta la cifra I n. 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
-[^16]: Nuovo testo giusta la cifra I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^16]: Nuovo testo giusta la cifra I n. 10 dell’O del 27 ago. 2025 concernente l’abolizione dell’obbligo di approvazione o consultazione del DFF o dell’AFF statuito in 12 disposizioni che prevedono aiuti finanziari, con effetto al 1° nov. 2025 (RU 2025 550).
 [^17]: Nuovo testo giusta la cifra I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
 [^18]: Nuovo testo giusta la cifra I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
 [^19]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2015, in vigore dal 15 giu. 2015 (RU 2015 1683).
