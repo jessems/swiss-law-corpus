@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20251001-fr-xml.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (État le 1<sup>er</sup> octobre 2025)
+du 4 avril 2007 (État le 1<sup>er</sup> novembre 2025)
 
 Le Département fédéral des finances (DFF),
 
@@ -374,7 +374,7 @@ Annexe 1
 | 1003. 90 49 | Orge | pour la fabrication d’extraits de malt pour denrées alimentaires | 1.85 |
 | 1004. 10 00 | *Avena Strigosa* Schreb. | pour l’enrichissement par engrais verts | —.10 |
 | 1005. 90 29 | Grains de maïs | pour la fabrication de pop-corn pour l’alimentation humaine | —.50 |
-| 1007. 90 29 | Sorgho à grains | pour la fabrication de <br>denrées alimentaires avec résidus pour <br>l’affouragement | 2.50 |
+| 1007. 90 29 | Sorgho à grains | pour la fabrication <br>de denrées alimentaires <br>avec résidus pour <br>l’affouragement | 4.00 |
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires sans résidus pour l’affouragement | —.60 |
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 29 29 | Millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |

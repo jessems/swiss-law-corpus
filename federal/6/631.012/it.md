@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20251001/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20251001-it-xml.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sulle agevolazioni doganali per le merci in base allo scopo
 
 (Ordinanza sulle agevolazioni doganali, OADo)
 
-del 4 aprile 2007 (Stato 1° ottobre 2025)
+del 4 aprile 2007 (Stato 1° novembre 2025)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -374,7 +374,7 @@ Allegato 1
 | 1003. 90 49 | Orzo | per la fabbricazione di estratti di malto per alimenti | 1.85 |
 | 1004. 10 00 | *Avena Strigosa* Schreb. | per la concimazione verde | —.10 |
 | 1005. 90 29 | Granoturco | per la fabbricazione di pop-corn per l’alimentazione umana | —.50 |
-| 1007. 90 29 | Sorgo a grani | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 2.50 |
+| 1007. 90 29 | Sorgo a grani | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 4.00 |
 | 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, senza residui per il foraggiamento | —.60 |
 | 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 29 29 | Miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |

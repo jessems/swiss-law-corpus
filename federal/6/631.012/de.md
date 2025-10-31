@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20251001/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20251001-de-xml.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über Zollerleichterungen für Waren <br>je nach Verwendu
 
 (Zollerleichterungsverordnung, ZEV)
 
-vom 4. April 2007 (Stand am 1. Oktober 2025)
+vom 4. April 2007 (Stand am 1. November 2025)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -374,7 +374,7 @@ Anhang 1
 | 1003. 90 49 | Gerste | zur Herstellung von Malzextrakten für Nahrungsmittel | 1.85 |
 | 1004. 10 00 | *Avena Strigosa* Schreb. | zur Gründüngung | —.10 |
 | 1005. 90 29 | Maiskörner | zur Herstellung von Pop-Corn zur menschlichen Ernährung | —.50 |
-| [tab]1007.90 29 | Körnersorghum | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 2.50 |
+| 1007. 90 29 | Körnersorghum | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 4.00 |
 | 1008. 10 29 | Buchweizen | zur Herstellung von Nahrungsmitteln ohne Futtermittelanfall | —.60 |
 | 1008. 10 29 | Buchweizen | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 29 29 | Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
