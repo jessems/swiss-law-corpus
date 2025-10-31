@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/329"
 title: "Verordnung vom 25. Mai 2016 über den Gütertransport durch Bahn- und Schifffahrtsunternehmen (Gütertransportverordnung, GüTV)"
 short: "GüTV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2016-329-20250101-de-xml-6.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2016-329-20251101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Gütertransport durch Bahn- und <br>Schifffahrtsunterneh
 
 (Gütertransportverordnung, GüTV)
 
-vom 25. Mai 2016 (Stand am 1. Januar 2025)
+vom 25. Mai 2016 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -193,7 +193,7 @@ Das Gesuch für ein Projekt mit einem Investitionsvolumen von über fünf Millio
 
 <sup>1</sup> Das BAV sichert die Investitionsbeiträge mittels Verfügung zu. Es legt darin insbesondere den Beitragssatz, die anrechenbaren Kosten und den Höchstbetrag der Finanzhilfe fest.
 
-<sup>2</sup> Übersteigen die Investitionsbeiträge fünf Millionen Franken, so entscheidet es im Einvernehmen mit der Eidgenössischen Finanzverwaltung (EFV).
+<sup>2</sup> …[^7]
 
 <sup>3</sup> Die Frist für den Baubeginn wird in der Regel auf drei Jahre nach Eintritt der Rechtskraft der Zusicherungsverfügung festgelegt. Die Beitragszusicherung verfällt, wenn die Gesuchstellerin nicht innerhalb der Frist mit dem Bau beginnt. Das BAV kann die Frist in begründeten Fällen um höchstens zwei Jahre verlängern.
 
@@ -217,7 +217,7 @@ Die Investitionsbeiträge werden sechs Monate nach der Einreichung der Schlussab
 
 <sup>3</sup> Das BAV fordert Investitionsbeiträge ganz oder teilweise zurück, wenn die geförderte Anlage nicht diskriminierungsfrei zur Verfügung gestellt wird.
 
-<sup>4</sup> In Härtefällen kann es im Einvernehmen mit der EFV ganz oder teilweise auf eine Rückforderung verzichten.
+<sup>4</sup> In Härtefällen kann es im Einvernehmen mit der Eidgenössischen Finanzverwaltung ganz oder teilweise auf eine Rückforderung verzichten.[^8]
 
 <sup>5</sup> Rückzahlungen sind für die Bedürfnisse des Strassenverkehrs zu verwenden. Die Verwendung richtet sich nach Artikel 3 MinVG.
 
@@ -225,11 +225,11 @@ Die Investitionsbeiträge werden sechs Monate nach der Einreichung der Schlussab
 
 ###### Art. 15 Alpenquerender kombinierter Verkehr
 
-<sup>1</sup> Im alpenquerenden unbegleiteten kombinierten Verkehr über Distanzen von mehr als 600 Kilometern und im alpenquerenden begleiteten kombinierten Verkehr gilt der Bund den Eisenbahnverkehrsunternehmen und Dritten die ungedeckten Kosten der von ihm bestellten Angebote ab, die effektiv erbracht worden sind.[^7]
+<sup>1</sup> Im alpenquerenden unbegleiteten kombinierten Verkehr über Distanzen von mehr als 600 Kilometern und im alpenquerenden begleiteten kombinierten Verkehr gilt der Bund den Eisenbahnverkehrsunternehmen und Dritten die ungedeckten Kosten der von ihm bestellten Angebote ab, die effektiv erbracht worden sind.[^9]
 
 <sup>2</sup> Das BAV legt die Fristen für die einzelnen Phasen des Bestellverfahrens sowie die maximalen Beitragssätze fest.
 
-<sup>2bis</sup> Im alpenquerenden unbegleiteten kombinierten Verkehr über Distanzen von weniger als 600 Kilometern kann der Bund eine pauschale Abgeltung pro Sendung ausrichten. Diese Abgeltung ist höher als die Abgeltung pro Sendung über Distanzen von mehr als 600 Kilometern. Das BAV legt die Höhe der Abgeltung pro Sendung fest.[^8]
+<sup>2bis</sup> Im alpenquerenden unbegleiteten kombinierten Verkehr über Distanzen von weniger als 600 Kilometern kann der Bund eine pauschale Abgeltung pro Sendung ausrichten. Diese Abgeltung ist höher als die Abgeltung pro Sendung über Distanzen von mehr als 600 Kilometern. Das BAV legt die Höhe der Abgeltung pro Sendung fest.[^10]
 
 <sup>3</sup> Eisenbahnverkehrsunternehmen und Dritte, die Anspruch auf Betriebsbeiträge erheben, reichen dem BAV jährlich eine Offerte ein.
 
@@ -256,7 +256,7 @@ Bestellt ein Kanton ein Angebot des Gütertransports auf der Schiene und ersucht
 - b. die Darstellung einer kantonalen Güterverkehrsstrategie oder eines Güterverkehrskonzepts;
 - c. die beim Bund beantragte Fördersumme für die entsprechende Periode.
 
-<sup>2</sup> Bestellt ein Kanton ein Angebot auf dem Netz der Schmalspurbahnen, so können die Betriebsbeiträge des Bundes bis zum prozentualen Anteil der Bundesbeteiligung nach Anhang 3 der Verordnung vom 16. Oktober 2024[^9] über die Abgeltungen und die Rechnungslegung im regionalen Personenverkehr (ARPV) erhöht werden.[^10]
+<sup>2</sup> Bestellt ein Kanton ein Angebot auf dem Netz der Schmalspurbahnen, so können die Betriebsbeiträge des Bundes bis zum prozentualen Anteil der Bundesbeteiligung nach Anhang 3 der Verordnung vom 16. Oktober 2024[^11] über die Abgeltungen und die Rechnungslegung im regionalen Personenverkehr (ARPV) erhöht werden.[^12]
 
 <sup>3</sup> Das BAV schliesst gemeinsam mit dem Kanton eine Vereinbarung mit der Leistungserbringerin ab.
 
@@ -272,11 +272,11 @@ Bestellt ein Kanton ein Angebot des Gütertransports auf der Schiene und ersucht
 
 <sup>5</sup> Unterschreiten die jährlichen effektiven Transportmengen des neuen Angebots die Mengen gemäss dem Gesuch um mehr als 20 Prozent, so kann der Betriebsbeitrag des Bundes gekürzt oder teilweise zurückgefordert werden. Der Anspruch auf Betriebsbeiträge verfällt vollständig mit der vorzeitigen Einstellung des neuen Angebots.
 
-###### Art. 18 Befristung der Betriebsbeiträge und Abgeltungen[^11]
+###### Art. 18 Befristung der Betriebsbeiträge und Abgeltungen[^13]
 
-<sup>1</sup> Die Betriebsbeiträge und Abgeltungen des Bundes für Leistungen im alpenquerenden unbegleiteten kombinierten Verkehr sind bis Ende 2030 befristet.[^12]
+<sup>1</sup> Die Betriebsbeiträge und Abgeltungen des Bundes für Leistungen im alpenquerenden unbegleiteten kombinierten Verkehr sind bis Ende 2030 befristet.[^14]
 
-<sup>2</sup> Der Bund kann sich bis Ende 2027 an Bestellungen der Kantone im Güterverkehr auf dem Schmal- und Normalspurnetz beteiligen.[^13]
+<sup>2</sup> Der Bund kann sich bis Ende 2027 an Bestellungen der Kantone im Güterverkehr auf dem Schmal- und Normalspurnetz beteiligen.[^15]
 
 <sup>3</sup> Er kann neue Angebote des Gütertransports auf der Schiene längstens bis Ende 2027 fördern.
 
@@ -331,7 +331,7 @@ Es muss folgende Unterlagen enthalten:
 
 <sup>1</sup> Die Gesuchstellerin erstattet dem BAV Bericht über die Umsetzung der technischen Neuerung, die praktischen Resultate und den tatsächlichen Nutzen für den Gütertransport auf der Schiene.
 
-<sup>2</sup> Die Inhalte des Berichts gelten nicht als Berufs-, Geschäfts- oder Fabrikationsgeheimnis im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^14].
+<sup>2</sup> Die Inhalte des Berichts gelten nicht als Berufs-, Geschäfts- oder Fabrikationsgeheimnis im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^16].
 
 # 5. Abschnitt: Investitions- und Betriebsbeiträge an den Transport begleiteter Motorfahrzeuge
 
@@ -339,7 +339,7 @@ Es muss folgende Unterlagen enthalten:
 
 <sup>1</sup> Leistet der Bund Investitions- und Betriebsbeiträge zur Förderung des Transports begleiteter Motorfahrzeuge (Autoverlad), so werden Investitionsbeiträge als unverzinsliche, rückzahlbare Darlehen oder als A-Fonds-perdu-Beiträge gewährt.
 
-<sup>2</sup> Das Bestell- und Beitragsverfahren für die Ausrichtung der Betriebsbeiträge richtet sich nach den Artikeln 30–32 und 36–41 ARPV[^15].[^16]
+<sup>2</sup> Das Bestell- und Beitragsverfahren für die Ausrichtung der Betriebsbeiträge richtet sich nach den Artikeln 30–32 und 36–41 ARPV[^17].[^18]
 
 # 6. Abschnitt: Anschlussgewährung, Planung und Bau von Anschlussgleisen
 
@@ -382,7 +382,7 @@ Die Infrastrukturbetreiberin muss dem Anschliesser unter Kündigung des Anschlus
 
 <sup>1</sup> Einer Prüfung durch das BAV nach Artikel 13 Absatz 2 GüTG unterliegen Gesuche für den Bau, die Änderung und den Rückbau von Anschlussgleisen. Dieser Prüfung unterliegen auch Baugesuche für Bauten und Anlagen über, unter und in der Nähe von Anschlussgleisen, sofern diese Bauten und Anlagen den sicheren Betrieb der Anschlussgleise beeinträchtigen könnten.
 
-<sup>2</sup> Nicht dieser Prüfung unterliegen Baugesuche für Bauten und Anlagen nach Artikel 1*a* der Verordnung vom 2. Februar 2000[^17] über das Plangenehmigungsverfahren für Eisenbahnen (VPVE).
+<sup>2</sup> Nicht dieser Prüfung unterliegen Baugesuche für Bauten und Anlagen nach Artikel 1*a* der Verordnung vom 2. Februar 2000[^19] über das Plangenehmigungsverfahren für Eisenbahnen (VPVE).
 
 <sup>3</sup> Die zur Prüfung einzureichenden Unterlagen bestimmen sich nach Artikel 3 Absätze 1 und 2 VPVE.
 
@@ -396,11 +396,11 @@ Die Infrastrukturbetreiberin muss dem Anschliesser unter Kündigung des Anschlus
 
 <sup>1</sup> Für den Betrieb und die Instandhaltung von Anschlussgleisen gelten die Sicherheitsbestimmungen der Eisenbahngesetzgebung.
 
-<sup>2</sup> Für den Betrieb von Anschlussgleisen sind weder eine Sicherheitsgenehmigung noch eine Sicherheitsbescheinigung noch ein Sicherheitsmanagementsystem erforderlich.[^18]
+<sup>2</sup> Für den Betrieb von Anschlussgleisen sind weder eine Sicherheitsgenehmigung noch eine Sicherheitsbescheinigung noch ein Sicherheitsmanagementsystem erforderlich.[^20]
 
 ###### Art. 32 Betriebsbewilligung
 
-<sup>1</sup> Die Erteilung der Betriebsbewilligung ist dem BAV spätestens drei Monate vor der geplanten Inbetriebnahme des Anschlussgleises zu beantragen. Für die einzureichenden Unterlagen gilt Artikel 8 der Eisenbahnverordnung vom 23. November 1983[^19] (EBV).
+<sup>1</sup> Die Erteilung der Betriebsbewilligung ist dem BAV spätestens drei Monate vor der geplanten Inbetriebnahme des Anschlussgleises zu beantragen. Für die einzureichenden Unterlagen gilt Artikel 8 der Eisenbahnverordnung vom 23. November 1983[^21] (EBV).
 
 <sup>2</sup> Das BAV kann die Bewilligung entziehen, wenn ein sicherer Betrieb des Anschlussgleises, insbesondere wegen mangelhaften Unterhalts, nicht mehr gewährleistet ist.
 
@@ -410,11 +410,11 @@ Die Infrastrukturbetreiberin muss dem Anschliesser unter Kündigung des Anschlus
 
 <sup>1</sup> Die Anschliesser müssen Betriebsvorschriften erlassen, die sowohl im Normalfall wie auch bei Störungen eine zuverlässige Durchführung des Eisenbahnbetriebs gewährleisten.
 
-<sup>2</sup> Sie müssen darin insbesondere das Tragen der persönlichen Schutzausrüstung sowie die erforderlichen Massnahmen bei Ereignissen nach den Artikeln 15 und 16 der Verordnung vom 17. Dezember 2014[^20] über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen vorschreiben.
+<sup>2</sup> Sie müssen darin insbesondere das Tragen der persönlichen Schutzausrüstung sowie die erforderlichen Massnahmen bei Ereignissen nach den Artikeln 15 und 16 der Verordnung vom 17. Dezember 2014[^22] über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen vorschreiben.
 
 <sup>3</sup> Anschliesser, die Fahrten selber durchführen, müssen die für einen sicheren Betrieb auf dem Anschlussgleis notwendigen Betriebsvorschriften erlassen.
 
-<sup>4</sup> Die Anschliesser müssen ihre Betriebsvorschriften frühzeitig, spätestens aber drei Monate vor der beabsichtigten Inkraftsetzung, dem BAV als Grundlage für dessen Aufsichtstätigkeit zur Verfügung stellen. Betriebsvorschriften, die von den gestützt auf Artikel 17 Absatz 3 EBG[^21] vom BAV erlassenen Fahrdienstvorschriften abweichen, sind spätestens drei Monate vor der beabsichtigten Inkraftsetzung dem BAV zur Genehmigung zu unterbreiten.
+<sup>4</sup> Die Anschliesser müssen ihre Betriebsvorschriften frühzeitig, spätestens aber drei Monate vor der beabsichtigten Inkraftsetzung, dem BAV als Grundlage für dessen Aufsichtstätigkeit zur Verfügung stellen. Betriebsvorschriften, die von den gestützt auf Artikel 17 Absatz 3 EBG[^23] vom BAV erlassenen Fahrdienstvorschriften abweichen, sind spätestens drei Monate vor der beabsichtigten Inkraftsetzung dem BAV zur Genehmigung zu unterbreiten.
 
 ###### Art. 34 Personal
 
@@ -424,11 +424,11 @@ Die Infrastrukturbetreiberin muss dem Anschliesser unter Kündigung des Anschlus
 
 <sup>3</sup> Soweit die Sicherheit des Betriebs besondere Anforderungen stellt, haben die Anschliesser die Dienstkenntnisse und den Gesundheitszustand ihres Personals periodisch zu überprüfen.
 
-<sup>4</sup> Für Personen, die auf Anschlussgleisen Triebfahrzeuge führen oder sicherheitsrelevante Tätigkeiten ausüben, gelten die gestützt auf die Verordnung vom 4. November 2009[^22] über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich vom UVEK erlassenen Ausführungsbestimmungen.
+<sup>4</sup> Für Personen, die auf Anschlussgleisen Triebfahrzeuge führen oder sicherheitsrelevante Tätigkeiten ausüben, gelten die gestützt auf die Verordnung vom 4. November 2009[^24] über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich vom UVEK erlassenen Ausführungsbestimmungen.
 
 ###### Art. 35 Fahrzeuge
 
-<sup>1</sup> Für Fahrzeuge, die nur auf Anschlussgleisen verkehren, gelten die gestützt auf Artikel 81 EBV[^23] vom UVEK erlassenen Ausführungsbestimmungen.
+<sup>1</sup> Für Fahrzeuge, die nur auf Anschlussgleisen verkehren, gelten die gestützt auf Artikel 81 EBV[^25] vom UVEK erlassenen Ausführungsbestimmungen.
 
 <sup>2</sup> Diese Fahrzeuge bedürfen keiner Betriebsbewilligung.
 
@@ -453,7 +453,7 @@ Es kann in Einzelfällen Abweichungen von den technischen und betrieblichen sowi
 
 <sup>2</sup> Sie müssen bestehende Bauten, Anlagen und Fahrzeuge neuen Erkenntnissen, veränderten Rahmenbedingungen oder geänderten Vorschriften anpassen, soweit es die Sicherheit erfordert.
 
-<sup>3</sup> Bei elektrischen Anlagen gilt der Anschliesser als Betriebsinhaber im Sinne von Artikel 46 EBV[^24].
+<sup>3</sup> Bei elektrischen Anlagen gilt der Anschliesser als Betriebsinhaber im Sinne von Artikel 46 EBV[^26].
 
 ###### Art. 38 Haftpflichtversicherung
 
@@ -513,15 +513,15 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 4. November 2009[^25] über die Förderung des Bahngüterverkehrs;
-- 2. Verordnung vom 26. Februar 1992[^26] über die Anschlussgleise;
-- 3. Gütertransportverordnung vom 4. November 2009[^27].
+- 1. Verordnung vom 4. November 2009[^27] über die Förderung des Bahngüterverkehrs;
+- 2. Verordnung vom 26. Februar 1992[^28] über die Anschlussgleise;
+- 3. Gütertransportverordnung vom 4. November 2009[^29].
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^28]
+…[^30]
 
 [^1]: SR 742.41
 [^2]: SR 725.116.2
@@ -529,25 +529,27 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^4]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 805).
 [^5]: SR 742.101
 [^6]: Eingefügt durch Ziff. I 6 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^7]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 805).
-[^8]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 805).
-[^9]: SR 745.16
-[^10]: Fassung gemäss Anhang 4 Ziff. II 3 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
-[^11]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 805).
-[^12]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 805).
-[^13]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Febr. 2020 (AS 2019 4379).
-[^14]: SR 152.3
-[^15]: SR 745.16
-[^16]: Fassung gemäss Anhang 4 Ziff. II 3 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
-[^17]: SR 742.142.1
-[^18]: Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 183).
-[^19]: SR 742.141.1
-[^20]: SR 742.161
-[^21]: SR 742.101
-[^22]: SR 742.141.2
-[^23]: SR 742.141.1
-[^24]: SR 742.141.1
-[^25]: [AS 2009 5953]
-[^26]: [AS 1992 573, 1994 10 Ziff. I 4, 2000 741 Art. 10 Ziff. 3, 2009 6013]
-[^27]: [AS 2009 6025, 2012 6541 Anhang 3 Ziff. II 1]
-[^28]: Die Änderungen können unter AS 2016 1859 eingesehen werden.
+[^7]: Aufgehoben durch Ziff. I 7 der V vom 27. Aug. 2025 über die Aufhebung des Erfordernisses der Zustimmung oder der Anhörung des EFD oder der ESTV betreffend zwölf Subventionen, mit Wirkung seit 1. Nov. 2025 (AS 2025 550).
+[^8]: Fassung gemäss Ziff. I 7 der V vom 27. Aug. 2025 über die Aufhebung des Erfordernisses der Zustimmung oder der Anhörung des EFD oder der ESTV betreffend zwölf Subventionen, in Kraft seit 1. Nov. 2025 (AS 2025 550).
+[^9]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 805).
+[^10]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 805).
+[^11]: SR 745.16
+[^12]: Fassung gemäss Anhang 4 Ziff. II 3 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^13]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 805).
+[^14]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 805).
+[^15]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Febr. 2020 (AS 2019 4379).
+[^16]: SR 152.3
+[^17]: SR 745.16
+[^18]: Fassung gemäss Anhang 4 Ziff. II 3 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^19]: SR 742.142.1
+[^20]: Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 183).
+[^21]: SR 742.141.1
+[^22]: SR 742.161
+[^23]: SR 742.101
+[^24]: SR 742.141.2
+[^25]: SR 742.141.1
+[^26]: SR 742.141.1
+[^27]: [AS 2009 5953]
+[^28]: [AS 1992 573, 1994 10 Ziff. I 4, 2000 741 Art. 10 Ziff. 3, 2009 6013]
+[^29]: [AS 2009 6025, 2012 6541 Anhang 3 Ziff. II 1]
+[^30]: Die Änderungen können unter AS 2016 1859 eingesehen werden.
