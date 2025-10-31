@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "451.102"
 title: "Vollziehungsverordnung zum Natur- und Heimatschutzgesetz (NHG)"
 lang: "de"
-version: "2021-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/451.102/versions/1891/show_as_json"
+version: "2025-11-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/451.102/versions/2003/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14866"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung zum Natur- und Heimatschutzgesetz (NHG)
 
-Vom 11.12.2018 (Stand 01.01.2021)
+Vom 11.12.2018 (Stand 01.11.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 4 Art. 7b Abs. 1 NHG
 
-<sup>1</sup> Bei Zuständigkeit des Baudepartements gemäss Art. 57 Baugesetz holt es die notwendigen Stellungnahmen bei den kantonalen Fachstellen ein (auch bei Schutzzonen von lokaler Bedeutung).
+<sup>1</sup> Bei Zuständigkeit des Baudepartements gemäss Art. 57 Baugesetz holt es die notwendigen Stellungnahmen bei den kantonalen Fachstellen ein. Dies gilt, ausser bei Bewilligungen nach Art. 57 Abs. 1 lit. f Baugesetz, auch bei Schutzzonen von lokaler Bedeutung. \*
 
 <sup>2</sup> Art. 7b Abs. 1 gilt auch für Objekte gemäss Art. 6 Abs. 2.
 
@@ -112,12 +112,14 @@ Abl. 2018, S. 2129
 |---|---|---|---|---|
 | 11.12.2018 | 01.01.2019 | Erlass | Erstfassung | Abl. 2018, S. 2129 |
 | 22.12.2020 | 01.01.2021 | § 13 | eingefügt | Abl. 2020, S. 2314 |
+| 02.09.2025 | 01.11.2025 | § 4 Abs. 1 | geändert | 2025-14 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.12.2018 | 01.01.2019 | Erstfassung | Abl. 2018, S. 2129 |
+| § 4 Abs. 1 | 02.09.2025 | 01.11.2025 | geändert | 2025-14 |
 | § 13 | 22.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2314 |
 
 [^1]: Amtsblatt 2018, S. 2129.
