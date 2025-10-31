@@ -4,8 +4,8 @@ sr: "943.032.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/754"
 title: "Verordnung des BAKOM vom 23. November 2016 über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate"
 lang: "de"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/754/20220315/de/xml/fedlex-data-admin-ch-eli-cc-2016-754-20220315-de-xml-4.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/754/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2016-754-20251101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des BAKOM<br>über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate
 
-vom 23. November 2016 (Stand am 15. März 2022)
+vom 23. November 2016 (Stand am 1. November 2025)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -35,8 +35,8 @@ Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
 Anhang
 
-# Technische und administrative Vorschriften über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate (Ausgabe 2)[^3]
+# Technische und administrative Vorschriften über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate (Ausgabe 3)[^3]
 
 [^1]: SR 943.032
 [^2]: [AS 2004 5107, 2006 4557, 2011 3459]
-[^3]: Der Text der technischen und administrativen Vorschriften wird in der AS nicht publiziert. Er kann bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel oder heruntergeladen werden unter www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Internet.
+[^3]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/534 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
