@@ -4,8 +4,8 @@ sr: "414.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/770"
 title: "Verordnung vom 5. Dezember 2014 über das Finanz- und Rechnungswesen des ETH-Bereichs"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-770-20220101-de-xml-5.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2014-770-20251101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über das Finanz- und Rechnungswesen des ETH-Bereichs
 
-vom 5. Dezember 2014 (Stand am 1. Januar 2022)
+vom 5. Dezember 2014 (Stand am 1. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -115,7 +115,7 @@ Vermögensteile werden als Aktiven in der Bilanz aufgeführt, wenn:
 
 <sup>1</sup> Die Bewertungsgrundsätze richten sich nach den Vorgaben der IPSAS.
 
-<sup>2</sup> Kulturobjekte wie Kunst- und Lehrsammlungen, historische Sammlungen und Bibliotheken sind nicht zu aktivieren.
+<sup>2</sup> ...[^6]
 
 <sup>3</sup> Gleichartige Vermögensteile und Verpflichtungen sind zu Klassen zusammenzufassen. Innerhalb einer Klasse gelten die gleichen Bewertungsgrundsätze.
 
@@ -342,7 +342,7 @@ Der ETH-Rat regelt die Grundzüge des Risikomanagements im ETH-Bereich in Weisun
 
 <sup>2</sup>
 
-Tritt beim ETH-Rat, bei den ETH oder bei den Forschungsanstalten ein Schadenereignis ein, das die Erfüllung der in der Bundesgesetzgebung und in den strategischen Zielen[^6] verankerten Aufgaben gefährdet, so beantragt der ETH-Rat nach Konsultation der Eidgenössischen Finanzverwaltung (EFV) beim Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) zuhanden des Bundesrates:
+Tritt beim ETH-Rat, bei den ETH oder bei den Forschungsanstalten ein Schadenereignis ein, das die Erfüllung der in der Bundesgesetzgebung und in den strategischen Zielen[^7] verankerten Aufgaben gefährdet, so beantragt der ETH-Rat nach Konsultation der Eidgenössischen Finanzverwaltung (EFV) beim Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) zuhanden des Bundesrates:
 
 - a. eine Anpassung der strategischen Ziele; oder
 - b. eine Erhöhung des Finanzierungsbeitrags des Bundes und nötigenfalls des Zahlungsrahmens.
@@ -369,7 +369,7 @@ Der ETH-Rat informiert das Generalsekretariat des WBF und die EFV über wesentli
 
 <sup>4</sup> Er kann das Budget in einem Bericht veröffentlichen.
 
-## 4a. Kapitel:[^7] Nutzung bundeseigener Grundstücke durch Dritte (Art. 34b<sup>bis</sup> und 35b ETH-Gesetz)
+## 4a. Kapitel:[^8] Nutzung bundeseigener Grundstücke durch Dritte (Art. 34b<sup>bis</sup> und 35b ETH-Gesetz)
 
 ###### Art. 33a Arten
 
@@ -412,7 +412,7 @@ Die ETH und die Forschungsanstalten dürfen ausserhalb ihrer Aufgabenerfüllung 
 
 ###### Art. 33d Überlassung zur Zwischennutzung durch Dritte bis zum Verkauf
 
-Benötigen die ETH und die Forschungsanstalten bundeseigene Grundstücke nicht mehr zur Eigennutzung oder zu Nutzung nach Artikel 33*b* oder 33*c*, so sind diese Grundstücke gemäss der Verordnung vom 5. Dezember 2008[^8] über das Immobilienmanagement und die Logistik des Bundes zu verkaufen. Bis zum Vollzug des Verkaufs dürfen die Grundstücke Dritten zur Zwischennutzung überlassen werden.
+Benötigen die ETH und die Forschungsanstalten bundeseigene Grundstücke nicht mehr zur Eigennutzung oder zu Nutzung nach Artikel 33*b* oder 33*c*, so sind diese Grundstücke gemäss der Verordnung vom 5. Dezember 2008[^9] über das Immobilienmanagement und die Logistik des Bundes zu verkaufen. Bis zum Vollzug des Verkaufs dürfen die Grundstücke Dritten zur Zwischennutzung überlassen werden.
 
 ###### Art. 33e Erträge aus Nutzungen durch Dritte
 
@@ -440,7 +440,7 @@ Benötigen die ETH und die Forschungsanstalten bundeseigene Grundstücke nicht m
 
 Leistungen von Dienststellen des Bundes zugunsten des ETH-Bereichs sowie Leistungen der ETH oder der Forschungsanstalten zugunsten der übrigen Bundesverwaltung werden gegenseitig in Rechnung gestellt.
 
-###### Art. 36[^9]
+###### Art. 36[^10]
 
 ###### Art. 37 Sicherstellungen
 
@@ -463,21 +463,21 @@ Sicherstellungen sind zu leisten durch:
 
 ###### Art. 38 Aufhebung eines anderen Erlasses
 
-Die Verordnung des ETH-Rates vom 5. Februar 2004[^10] über das Rechnungswesen des ETH-Bereichs wird aufgehoben.
+Die Verordnung des ETH-Rates vom 5. Februar 2004[^11] über das Rechnungswesen des ETH-Bereichs wird aufgehoben.
 
 ###### Art. 39 Änderung anderer Erlasse
 
-…[^11]
+…[^12]
 
 ###### Art. 40 Übergangsbestimmung
 
 Der ETH-Rat kann für die Rechnungslegung der ersten beiden Rechnungsjahre nach Inkrafttreten dieser Verordnung Abweichungen von den IPSAS festlegen.
 
-###### Art. 40a[^12] Übergangsbestimmung zur Änderung vom 5. April 2017
+###### Art. 40a[^13] Übergangsbestimmung zur Änderung vom 5. April 2017
 
 Für das Jahr 2017 sind keine Erträge gemäss Artikel 2*b*Absatz 1 abzuliefern.
 
-###### Art. 40b[^13] Übergangsbestimmung zur Änderung vom 4. November 2020
+###### Art. 40b[^14] Übergangsbestimmung zur Änderung vom 4. November 2020
 
 <sup>1</sup> Baurechtsverträge, die zum Zeitpunkt des Inkrafttretens der Änderung vom 4. November 2020 bestehen, können weiterbestehen und müssen nicht an die Regelung nach den Artikeln 33*b*–33*d* angepasst werden.
 
@@ -514,11 +514,12 @@ Anhang 2
 [^3]: Eingefügt durch Ziff. I der V vom 7. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3227).
 [^4]: Eingefügt durch Ziff. II der V vom 5. April 2017 (AS 2017 2555). Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 605).
 [^5]: www.ifac.org/public-sector
-[^6]: Ausdruck gemäss Ziff. II der V vom 5. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2555). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^7]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4987).
-[^8]: SR 172.010.21
-[^9]: Aufgehoben durch Ziff. II der V vom 5. April 2017, mit Wirkung seit 1. Mai 2017 (AS 2017 2555).
-[^10]: [AS 2004 3309]
-[^11]: Die Änderungen können unter AS 2014 4579 konsultiert werden.
-[^12]: Eingefügt durch Ziff. II der V vom 5. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2555).
-[^13]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4987).
+[^6]: Aufgehoben durch Ziff. I der V vom 19. Sept. 2025, mit Wirkung seit 1. Nov. 2025 (AS 2025 584).
+[^7]: Ausdruck gemäss Ziff. II der V vom 5. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2555). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^8]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4987).
+[^9]: SR 172.010.21
+[^10]: Aufgehoben durch Ziff. II der V vom 5. April 2017, mit Wirkung seit 1. Mai 2017 (AS 2017 2555).
+[^11]: [AS 2004 3309]
+[^12]: Die Änderungen können unter AS 2014 4579 konsultiert werden.
+[^13]: Eingefügt durch Ziff. II der V vom 5. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2555).
+[^14]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4987).
