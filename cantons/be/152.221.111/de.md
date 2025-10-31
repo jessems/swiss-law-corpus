@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Wirtschafts-, Energie- und Umweltdirektion"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253397/de"
+version: "2025-11-01"
+source: "https://www.lexfind.ch/tolv/256129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Wirtschafts-, Energie- und
 Umweltdirektion * (Organisationsverordnung WEU, OrV WEU)
-vom 18.10.1995 (Stand 01.01.2025)
+vom 18.10.1995 (Stand 01.11.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, Artikel 25 Absatz 2a, Artikel 25a Absatz 2
@@ -264,6 +264,9 @@ c * das landwirtschaftliche und bäuerlich-hauswirtschaftliche Weiterbildungsund
 c1 * das milchwirtschaftliche Beratungswesen,
 d * den Acker-, Obst-, Gemüse- und Rebbau,
 d1 * den landwirtschaftlichen Pflanzenschutz,
+d2 * die Koordination des kantonalen Umgangs mit invasiven gebietsfremden
+Organismen nach den Bestimmungen der Verordnung des Bundesrates
+vom 10. September 2008 über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV)2),
 e* …
 f * die Tierproduktion,
 g* …
@@ -280,16 +283,18 @@ Bewirtschaftung der Fisch- und Wildbestände einschliesslich der Verwaltung der 
 n * die Renaturierung von öffentlichen Gewässern,
 o * die polizeilichen Aufgaben im Naturschutz, in der Fischerei und in der
 Jagd,
-p* …
-q * die Führungsunterstützungs- und Querschnittsaufgaben in seinem Zuständigkeitsbereich,
-r * die administrative Betreuung der Bernischen Stiftung für Agrarkredite gemäss PCG-Richtlinien.
+2)
+
+SR 814.911
 
 7
 
 152.221.111
 
+p* …
+q * die Führungsunterstützungs- und Querschnittsaufgaben in seinem Zuständigkeitsbereich,
+r * die administrative Betreuung der Bernischen Stiftung für Agrarkredite gemäss PCG-Richtlinien.
 2
-
 Dem Amt für Landwirtschaft und Natur sind die landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Bildungs- und Beratungszentren unterstellt. *
 3
 
@@ -330,12 +335,12 @@ f * den Schutz vor Naturgefahren einschliesslich der Erarbeitung und periodische
 g–h *
 …
 i * die Führungsunterstützungs- und Querschnittsaufgaben in seinem Zuständigkeitsbereich.
-Art. 9a * …
 
 152.221.111
 
 8
 
+Art. 9a * …
 Art. 10 * Amt für Wirtschaft (AWI) *
 1
 Das Amt für Wirtschaft ist zuständig für *
@@ -364,6 +369,10 @@ AG und der Made in Bern AG gemäss PCG-Richtlinien.
 
 Es führt das Uhrenbeobachtungsbüro. *
 
+9
+
+152.221.111
+
 Art. 10a *
 Amt für Arbeitslosenversicherung (AVA)
 1
@@ -371,13 +380,7 @@ Das Amt für Arbeitslosenversicherung vollzieht im Rahmen der Vereinbarungen mit
 a
 
 die Bundesgesetzgebung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung,
-
-9
-
-152.221.111
-
 b
-
 die öffentliche Arbeitsvermittlung nach der Bundesgesetzgebung über die
 Arbeitsvermittlung und den Personalverleih.
 1a
@@ -402,7 +405,7 @@ Das Kantonale Laboratorium ist zuständig für alle Geschäfte, die ihm die Gese
 2
 
 Es ist Fachstelle für ABC-Fragen sowie Fachstelle für Biologische Sicherheit
-gemäss Artikel 42 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)2) und koordiniert den Vollzug in diesem
+gemäss Artikel 42 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)3) und koordiniert den Vollzug in diesem
 Bereich.
 3
 
@@ -415,69 +418,66 @@ und Schlachtung,
 a1 * den Vollzug der eidgenössischen Tabakproduktegesetzgebung, soweit
 der Vollzug nicht in die Zuständigkeit anderer Ämter, anderer Direktionen
 oder der Gemeinden fällt,
-b
-den Vollzug der eidgenössischen Chemikaliengesetzgebung nach den
-Bestimmungen der Einführungsverordnung vom 24. Mai 2006 zur eidgenössischen Chemikaliengesetzgebung (EV ChemG)3),
-
-2)
 3)
 
 SR 814.01
-BSG 813.151
 
 152.221.111
-c
+b
 
 10
 
+den Vollzug der eidgenössischen Chemikaliengesetzgebung nach den
+Bestimmungen der Einführungsverordnung vom 24. Mai 2006 zur eidgenössischen Chemikaliengesetzgebung (EV ChemG)4),
+c
 den Vollzug der Verordnung des Bundesrates vom 27. Februar 1991 über
-den Schutz vor Störfällen (Störfallverordnung, StFV)4) nach den Bestimmungen der Einführungsverordnung vom 22. September 1993 zur eidgenössischen Störfallverordnung (EV StFV)5),
+den Schutz vor Störfällen (Störfallverordnung, StFV)5) nach den Bestimmungen der Einführungsverordnung vom 22. September 1993 zur eidgenössischen Störfallverordnung (EV StFV)6),
 d
 den Vollzug der eidgenössischen Strahlenschutzgesetzgebung, soweit
 der Vollzug nicht dem Bund vorbehalten ist,
 d1 * den Vollzug des ersten Abschnitts (Verwendung von Solarien) und - soweit Personen mit einem Sachkundenachweis mit Prüfung betroffen sind des zweiten Abschnitts (Verwendung von Produkten für kosmetische
-Zwecke) der Verordnung vom 27. Februar 2019 zum Bundesgesetz über
-den Schutz vor Gefährdungen durch nichtionisierende Strahlung und
-Schall (V-NISSG)6),
-e
-den Vollzug der Verordnung des Bundesrates vom 5. Juli 2000 über Getränkeverpackungen (VGV)7), der Verordnung des Bundesrates vom 15.
-Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV)8), der Verordnung des Bundesrates vom 9. Mai 2012 über
-den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV)9) sowie der Verordnung des Bundesrates vom 10.
-September 2008 über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV)10),
+Zwecke) der Verordnung des Bundesrates vom 27. Februar 2019 zum
+Bundesgesetz über den Schutz vor Gefährdungen durch nichtionisierende
+Strahlung und Schall (V-NISSG)7),
+e * den Vollzug der Verordnung des Bundesrates vom 5. Juli 2000 über Getränkeverpackungen (VGV)8), der Verordnung des Bundesrates vom 15.
+Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV)9), der Verordnung des Bundesrates vom 9. Mai 2012 über
+den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV)10) sowie der Verordnung des Bundesrates vom
+10. September 2008 über den Umgang mit Organismen in der Umwelt
+(Freisetzungsverordnung, FrSV)11) mit Ausnahme des Umgangs mit invasiven gebietsfremden Organismen,
 f
 den Vollzug der Verordnung des Bundesrates vom 26. November 2003
 über die Deklaration für landwirtschaftliche Erzeugnisse aus in der
-Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung, LDV)11),
-g * den Vollzug der Marktüberwachung nach der Verordnung des Bundesrates vom 1. November 2023 über das Inverkehrbringen von Düngern (Düngerverordnung, DüV)12),
-h * das Bewilligungswesen in seinem Bereich,
-i * die Führungsunterstützungs- und Querschnittsaufgaben in seinem Zuständigkeitsbereich.
+Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung, LDV)12),
+
 4)
 
+BSG 813.151
 SR 814.012
-BSG 820.131
 6)
-SR 814.711
+BSG 820.131
 7)
-SR 814.621
+SR 814.711
 8)
-SR 741.622
+SR 814.621
 9)
-SR 814.912
+SR 741.622
 10)
-SR 814.911
+SR 814.912
 11)
-SR 916.51
+SR 814.911
 12)
-SR 916.171
+SR 916.51
 5)
 
 11
-4
 
 152.221.111
 
+g * den Vollzug der Marktüberwachung nach der Verordnung des Bundesrates vom 1. November 2023 über das Inverkehrbringen von Düngern (Düngerverordnung, DüV)13),
+h * das Bewilligungswesen in seinem Bereich,
+i * die Führungsunterstützungs- und Querschnittsaufgaben in seinem Zuständigkeitsbereich.
+4
 …*
-
 5
 
 Die für die Lebensmittelkontrolle zuständigen Mitarbeiterinnen und Mitarbeiter
@@ -503,6 +503,13 @@ i * den Vollzug der kantonalen Aufgaben in den Bereichen
 1. * Reinhaltung der Luft und
 2. * Schutz vor nichtionisierenden Strahlen und Lärmschutz bei Industrieund Gewerbebetrieben,
 k * die Führungsunterstützungs- und Querschnittaufgaben in seinem Zuständigkeitsbereich.
+13)
+
+SR 916.171
+
+152.221.111
+
+12
 
 5 Personal
 Art. 12
@@ -512,11 +519,6 @@ a
 eine Generalsekretärin oder einen Generalsekretär,
 b * zwei stellvertretende Generalsekretärinnen oder Generalsekretäre und
 c * sieben Amtsvorsteherinnen und Amtsvorsteher.
-
-152.221.111
-
-12
-
 d* …
 2
 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
@@ -529,9 +531,9 @@ Folgende Erlasse werden geändert:
 2.
 3.
 
-Die Verordnung vom 18. November 1992 über die Volkswirtschaftskommission 13):
-Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung 14):
-Verordnung vom 25. September 1985 über die Kommission für Tierversuche 15):
+Die Verordnung vom 18. November 1992 über die Volkswirtschaftskommission 14):
+Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung 15):
+Verordnung vom 25. September 1985 über die Kommission für Tierversuche 16):
 
 Art. 14 Inkrafttreten
 1
@@ -541,8 +543,22 @@ T1 Übergangsbestimmung der Änderung vom 21.02.2001 *
 Art. T1-1 *
 1
 Geschäfte, für welche vor dem 1. Januar 2001 Beiträge gestützt auf das Bundesgesetz vom 20. März 1970 über die Verbesserung der Wohnverhältnisse in
-Berggebieten16) zugesprochen wurden, bleiben in der Zuständigkeit des Amtes
+Berggebieten17) zugesprochen wurden, bleiben in der Zuständigkeit des Amtes
 für wirtschaftliche Entwicklung.
+
+14)
+
+BSG 152.221.111.1
+Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812
+16)
+Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812
+17)
+SR 844
+15)
+
+13
+
+152.221.111
 
 T2 Übergangsbestimmung der Änderung vom 23.10.2019 *
 Art. T2-1 *
@@ -556,20 +572,9 @@ Rückwirkung
 1
 Artikel 2 Absatz 1 Buchstabe g1, Artikel 8a und Artikel 12 Absatz 1 Buchstabe
 c sowie Anhang 1 sind rückwirkend auf den 1. Januar 2021 anwendbar.
-13)
 
-BSG 152.221.111.1
-Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812
-15)
-Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812
-16)
-SR 844
-14)
-
-13
 Bern, 18. Oktober 1995
 
-152.221.111
 Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
@@ -2021,8 +2026,16 @@ Inkrafttreten
 01.01.2025
 
 20.11.2024
+10.09.2025
+10.09.2025
 
 01.01.2025
+01.11.2025
+01.11.2025
+
+10.09.2025
+
+01.11.2025
 
 Element
 Anhang 1
@@ -2040,6 +2053,10 @@ a1
 Art. 11a Abs. 3,
 d1
 Art. 11a Abs. 3, g
+Art. 8 Abs. 1, d2
+Art. 11a Abs. 3,
+d1
+Art. 11a Abs. 3, e
 
 Änderung
 Inhalt geändert
@@ -2072,8 +2089,16 @@ eingefügt
 24-059
 
 geändert
+eingefügt
+geändert
 
 24-059
+25-073
+25-073
+
+geändert
+
+25-073
 
 21
 
@@ -2581,8 +2606,8 @@ Art. 8 Abs. 1, c
 Art. 8 Abs. 1, c1
 Art. 8 Abs. 1, d
 Art. 8 Abs. 1, d1
+Art. 8 Abs. 1, d2
 Art. 8 Abs. 1, e
-Art. 8 Abs. 1, f
 Art. 8 Abs. 1, f
 
 152.221.111
@@ -2629,9 +2654,9 @@ Beschluss
 26.05.2021
 26.05.2021
 26.05.2021
+10.09.2025
 26.05.2021
 18.09.2013
-04.11.2015
 
 Inkrafttreten
 01.07.2021
@@ -2676,9 +2701,9 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+01.11.2025
 01.07.2021
 01.01.2014
-01.01.2016
 
 Änderung
 geändert
@@ -2723,8 +2748,8 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
 aufgehoben
-geändert
 geändert
 
 BAG-Fundstelle
@@ -2770,12 +2795,13 @@ BAG-Fundstelle
 21-050
 21-050
 21-050
+25-073
 21-050
 13-73
-15-91
 
 152.221.111
 Element
+Art. 8 Abs. 1, f
 Art. 8 Abs. 1, f
 Art. 8 Abs. 1, g
 Art. 8 Abs. 1, g
@@ -2820,10 +2846,10 @@ Art. 9 Abs. 1, a
 Art. 9 Abs. 1, a
 Art. 9 Abs. 1, a1
 Art. 9 Abs. 1, b
-Art. 9 Abs. 1, b
 
 24
 Beschluss
+04.11.2015
 26.05.2021
 29.10.2008
 04.11.2015
@@ -2868,9 +2894,9 @@ Beschluss
 26.05.2021
 20.11.2024
 23.10.2019
-26.05.2021
 
 Inkrafttreten
+01.01.2016
 01.07.2021
 01.01.2009
 01.01.2016
@@ -2915,12 +2941,12 @@ Inkrafttreten
 01.07.2021
 01.01.2025
 01.01.2020
-01.07.2021
 
 Änderung
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2961,10 +2987,10 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 
 BAG-Fundstelle
+15-91
 21-050
 08-125
 15-91
@@ -3009,10 +3035,10 @@ BAG-Fundstelle
 21-050
 24-059
 19-059
-21-050
 
 25
 Element
+Art. 9 Abs. 1, b
 Art. 9 Abs. 1, c
 Art. 9 Abs. 1, c
 Art. 9 Abs. 1, c
@@ -3057,10 +3083,10 @@ Art. 10 Abs. 1, i
 Art. 10 Abs. 1, i
 Art. 10 Abs. 1, k
 Art. 10 Abs. 1, k
-Art. 10 Abs. 1, k
 
 152.221.111
 Beschluss
+26.05.2021
 08.11.2006
 23.10.2019
 26.05.2021
@@ -3105,9 +3131,9 @@ Beschluss
 26.05.2021
 24.01.2018
 20.03.2019
-26.05.2021
 
 Inkrafttreten
+01.07.2021
 01.02.2007
 01.01.2020
 01.07.2021
@@ -3152,9 +3178,9 @@ Inkrafttreten
 01.07.2021
 01.03.2018
 01.05.2019
-01.07.2021
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -3199,9 +3225,9 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
 BAG-Fundstelle
+21-050
 07-8
 19-059
 21-050
@@ -3246,10 +3272,10 @@ BAG-Fundstelle
 21-050
 18-012
 19-017
-21-050
 
 152.221.111
 Element
+Art. 10 Abs. 1, k
 Art. 10 Abs. 1, l
 Art. 10 Abs. 1, m
 Art. 10 Abs. 1, m
@@ -3274,6 +3300,9 @@ Art. 11a Abs. 3,
 a1
 Art. 11a Abs. 3,
 d1
+Art. 11a Abs. 3,
+d1
+Art. 11a Abs. 3, e
 Art. 11a Abs. 3, g
 Art. 11a Abs. 3, h
 Art. 11a Abs. 3, i
@@ -3291,13 +3320,10 @@ Art. 11b Abs. 1, h
 Art. 11b Abs. 1, i
 Art. 11b Abs. 1, i,
 1.
-Art. 11b Abs. 1, i,
-2.
-Art. 11b Abs. 1, k
-Art. 12 Abs. 1, b
 
 26
 Beschluss
+26.05.2021
 26.05.2021
 26.05.2021
 20.11.2024
@@ -3323,6 +3349,7 @@ Beschluss
 Inkrafttreten
 01.07.2021
 01.07.2021
+01.07.2021
 01.01.2025
 01.08.2008
 01.01.2004
@@ -3344,6 +3371,7 @@ Inkrafttreten
 01.01.2025
 
 Änderung
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -3367,6 +3395,7 @@ geändert
 eingefügt
 
 BAG-Fundstelle
+21-050
 21-050
 21-050
 24-059
@@ -3397,6 +3426,15 @@ eingefügt
 
 24-059
 
+10.09.2025
+
+01.11.2025
+
+geändert
+
+25-073
+
+10.09.2025
 20.11.2024
 26.05.2021
 26.05.2021
@@ -3414,6 +3452,7 @@ eingefügt
 26.05.2021
 26.05.2021
 
+01.11.2025
 01.01.2025
 01.07.2021
 01.07.2021
@@ -3433,6 +3472,7 @@ eingefügt
 
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -3448,6 +3488,7 @@ geändert
 geändert
 eingefügt
 
+25-073
 24-059
 21-050
 21-050
@@ -3465,28 +3506,12 @@ eingefügt
 21-050
 21-050
 
-26.05.2021
-
-01.07.2021
-
-eingefügt
-
-21-050
-
-26.05.2021
-29.10.1997
-
-01.07.2021
-01.01.1998
-
-eingefügt
-geändert
-
-21-050
-97-104
-
 27
 Element
+Art. 11b Abs. 1, i,
+2.
+Art. 11b Abs. 1, k
+Art. 12 Abs. 1, b
 Art. 12 Abs. 1, c
 Art. 12 Abs. 1, c
 Art. 12 Abs. 1, c
@@ -3505,6 +3530,19 @@ Anhang 1
 
 152.221.111
 Beschluss
+26.05.2021
+
+Inkrafttreten
+01.07.2021
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+21-050
+
+26.05.2021
+29.10.1997
 22.10.2003
 20.03.2019
 23.10.2019
@@ -3521,7 +3559,8 @@ Beschluss
 23.10.2019
 26.05.2021
 
-Inkrafttreten
+01.07.2021
+01.01.1998
 01.01.2004
 01.05.2019
 01.01.2020
@@ -3538,7 +3577,8 @@ Inkrafttreten
 01.01.2020
 01.07.2021
 
-Änderung
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3555,7 +3595,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
-BAG-Fundstelle
+21-050
+97-104
 03-97
 19-017
 19-059
