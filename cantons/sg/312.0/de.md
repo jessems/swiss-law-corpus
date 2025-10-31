@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.0"
 title: "Verordnung über die Ausübung der medizinischen Berufe"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.0/versions/3436/show_as_json"
+version: "2025-11-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.0/versions/3808/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13885"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Ausübung der medizinischen Berufe
 
 (VMB)
 
-vom 21.06.2011 (Stand 01.03.2023)
+vom 21.06.2011 (Stand 01.11.2025)
 
 Die Regierung des Kantons St.Gallen
 
@@ -111,6 +111,21 @@ als Verordnung:[^3]
 
 <sup>3</sup> Die Vollzugsbehörde bescheinigt das Vorliegen der Voraussetzungen für die zeitlich begrenzte selbständige Berufsausübung.
 
+###### Art. 8a\* Überbrückungsbewilligung
+
+<sup>1</sup> Wer über einen ausländischen Bildungsabschluss oder Weiterbildungstitel für einen medizinischen Beruf verfügt, kann eine Überbrückungsbewilligung zum Ausüben des Berufs unter fachlicher Aufsicht erhalten.
+
+<sup>2</sup> Die Überbrückungsbewilligung wird für höchstens zwei Jahre erteilt. Eine Verlängerung ist ausgeschlossen.
+
+<sup>3</sup> Die Erteilung der Überbrückungsbewilligung setzt voraus, dass die Gesuchstellerin oder der Gesuchsteller:
+
+- a) im Register nach Art. 51 des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006[^7] eingetragen ist;
+- b) bei der zuständigen schweizerischen Stelle[^8] ein Gesuch um Anerkennung des ausländischen Bildungsabschlusses oder Weiterbildungstitels eingereicht hat und dieses nicht offensichtlich aussichtslos ist;
+- c) vertrauenswürdig ist;
+- d) physisch und psychisch Gewähr für eine einwandfreie Berufsausübung unter Aufsicht bietet;
+- e) genügende Kenntnisse der deutschen Sprache hat;
+- f) von einer Person fachlich beaufsichtigt wird, die eine Berufsausübungsbewilligung für den entsprechenden Beruf hat.
+
 ###### Art. 9 Berufsausübung nach vollendetem 70. Altersjahr
 
 <sup>1</sup> Wer das 70. Altersjahr vollendet hat und den medizinischen Beruf weiterhin ausüben möchte, reicht der Vollzugsbehörde bei Erreichen der Altersgrenze und danach alle drei Jahre einen durch eine Amtsärztin oder einen Amtsarzt erstellten Nachweis der physischen und psychischen Gesundheit ein.
@@ -167,11 +182,11 @@ als Verordnung:[^3]
 
 ###### Art. 17 Meldepflicht
 
-<sup>1</sup> Ärztin und Arzt melden unverzüglich:[^7]
+<sup>1</sup> Ärztin und Arzt melden unverzüglich:[^9]
 
 - a) der Polizei aussergewöhnliche Todesfälle;
 - b) der Kantonsärztin oder dem Kantonsarzt:
-  -  übertragbare Krankheiten nach den Bestimmungen der eidgenössischen Verordnung über die Meldung übertragbarer Krankheiten des Menschen (Melde-Verordnung) vom 13. Januar 1999;[^8]
+  -  übertragbare Krankheiten nach den Bestimmungen der eidgenössischen Verordnung über die Meldung übertragbarer Krankheiten des Menschen (Melde-Verordnung) vom 13. Januar 1999;[^10]
   -  weitere Feststellungen von besonderem gesundheitspolizeilichem Interesse.
 
 ### (3.2.2.) b)Zahnärztin und Zahnarzt
@@ -184,13 +199,13 @@ als Verordnung:[^3]
 
 ###### Art. 19 Aufhebung der Schweigepflicht
 
-<sup>1</sup> Die Vollzugsbehörde erteilt die Entbindung von der Schweigepflicht. Art. 321 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^9] wird sachgemäss angewendet.
+<sup>1</sup> Die Vollzugsbehörde erteilt die Entbindung von der Schweigepflicht. Art. 321 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^11] wird sachgemäss angewendet.
 
 ### (3.2.4.) d) Apothekerin und Apotheker
 
 ###### Art. 20 Berufsausübung
 
-<sup>1</sup> Die Berufsausübung der Apothekerin und des Apothekers richtet sich nach den Bestimmungen der Heilmittelverordnung vom 21. Juni 2011.[^10]
+<sup>1</sup> Die Berufsausübung der Apothekerin und des Apothekers richtet sich nach den Bestimmungen der Heilmittelverordnung vom 21. Juni 2011.[^12]
 
 # (4.) IV. Stellvertretung und Assistenz
 
@@ -237,13 +252,13 @@ als Verordnung:[^3]
 
 <sup>3</sup> Die Bewilligung wird befristet.
 
-<sup>4</sup> Für jede Vollzeitstelle werden höchstens 400 Stellenprozente ordentliche Assistenz bewilligt. Vorbehalten bleiben Einschränkungen aufgrund der Bundesgesetzgebung über die Krankenversicherung.[^11]\*
+<sup>4</sup> Für jede Vollzeitstelle werden höchstens 400 Stellenprozente ordentliche Assistenz bewilligt. Vorbehalten bleiben Einschränkungen aufgrund der Bundesgesetzgebung über die Krankenversicherung.[^13]\*
 
 ###### Art. 26a\* c) ausserordentliche Assistenz
 
-<sup>1</sup> Die ausserordentliche Assistenz dient der direkten Zulassung zur eidgenössischen Prüfung in Humanmedizin nach den Richtlinien der eidgenössischen Medizinalberufekommission[^12] für Personen, die keinen schweizerischen Studienabschluss in Humanmedizin haben.
+<sup>1</sup> Die ausserordentliche Assistenz dient der direkten Zulassung zur eidgenössischen Prüfung in Humanmedizin nach den Richtlinien der eidgenössischen Medizinalberufekommission[^14] für Personen, die keinen schweizerischen Studienabschluss in Humanmedizin haben.
 
-<sup>2</sup> Einer Person, die als Ärztin oder Arzt im Register nach Art. 51 des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006[^13] eingetragen ist, aber kein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt, kann die Bewilligung für eine ausserordentliche Assistenz erteilt werden.
+<sup>2</sup> Einer Person, die als Ärztin oder Arzt im Register nach Art. 51 des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006[^15] eingetragen ist, aber kein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt, kann die Bewilligung für eine ausserordentliche Assistenz erteilt werden.
 
 <sup>3</sup> Die ausserordentliche Assistenz wird auf die Dauer der klinischen Tätigkeit beschränkt, die für die Zulassung nach Abs. 1 dieser Bestimmung erforderlich ist. Der geplante Beschäftigungsgrad wird berücksichtigt.
 
@@ -253,29 +268,29 @@ als Verordnung:[^3]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 28 [^14]
+###### Art. 28 [^16]
 
-###### Art. 29 [^15]
+###### Art. 29 [^17]
 
-###### Art. 30 [^16]
+###### Art. 30 [^18]
 
-###### Art. 31 [^17]
+###### Art. 31 [^19]
 
-###### Art. 32 [^18]
+###### Art. 32 [^20]
 
-###### Art. 33 [^19]
+###### Art. 33 [^21]
 
-###### Art. 34 [^20]
+###### Art. 34 [^22]
 
-###### Art. 35 [^21]
+###### Art. 35 [^23]
 
-###### Art. 36 [^22]
+###### Art. 36 [^24]
 
-###### Art. 37 [^23]
+###### Art. 37 [^25]
 
 ###### Art. 38 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Ausübung der medizinischen Berufe vom 10. November 1981[^24] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Ausübung der medizinischen Berufe vom 10. November 1981[^26] wird aufgehoben.
 
 ###### Art. 39 Übergangsbestimmung
 
@@ -304,6 +319,7 @@ nGS 46–90
 | Art. 7, Abs. 2, e) | aufgehoben | 2021-042 | 11.05.2021 | 01.06.2021 |
 | Art. 7, Abs. 3 | geändert | 2021-042 | 11.05.2021 | 01.06.2021 |
 | Art. 8, Abs. 2 | aufgehoben | 2021-042 | 11.05.2021 | 01.06.2021 |
+| Art. 8a | eingefügt | 2025-038 | 23.09.2025 | 01.11.2025 |
 | Art. 26 | Artikeltitel geändert | 2022-077 | 20.12.2022 | 01.03.2023 |
 | Art. 26, Abs. 1 | geändert | 2022-077 | 20.12.2022 | 01.03.2023 |
 | Art. 26, Abs. 2 | geändert | 2022-077 | 20.12.2022 | 01.03.2023 |
@@ -332,6 +348,7 @@ nGS 46–90
 | 20.12.2022 | 01.03.2023 | Art. 26, Abs. 2 | geändert | 2022-077 |
 | 20.12.2022 | 01.03.2023 | Art. 26, Abs. 4 | geändert | 2022-077 |
 | 20.12.2022 | 01.03.2023 | Art. 26a | eingefügt | 2022-077 |
+| 23.09.2025 | 01.11.2025 | Art. 8a | eingefügt | 2025-038 |
 
 [^1]: SR 811.11.
 [^2]: sGS 311.1.
@@ -339,15 +356,15 @@ nGS 46–90
 [^4]: Art. 44 GesG, sGS 311.1.
 [^5]: sGS 325.11.
 [^6]: SR 811.11
-[^7]: SR 818.141.1.
-[^8]: SR 818.141.1.
-[^9]: SR 311.0.
-[^10]: sGS 314.3.
-[^11]: SR 832.1.
-[^12]: Art. 49 f. MedBG.
-[^13]: SR 811.11; abgekürzt MedBG.
-[^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^7]: SR 811.11; abgekürzt MedBG.
+[^8]: Medizinalberufekommission, vgl. Art. 21 Abs. 3 MedBG.
+[^9]: SR 818.141.1.
+[^10]: SR 818.141.1.
+[^11]: SR 311.0.
+[^12]: sGS 314.3.
+[^13]: SR 832.1.
+[^14]: Art. 49 f. MedBG.
+[^15]: SR 811.11; abgekürzt MedBG.
 [^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^17]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -356,4 +373,6 @@ nGS 46–90
 [^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^23]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^24]: nGS 27–49 (sGS 312.0).
+[^24]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^25]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^26]: nGS 27–49 (sGS 312.0).
