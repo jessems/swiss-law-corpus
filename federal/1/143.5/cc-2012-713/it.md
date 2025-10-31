@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordinanza del 14 novembre 2012 concernente il rilascio di documenti di viaggio per stranieri (ODV)"
 short: "ODV"
 lang: "it"
-version: "2023-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20231015/it/xml/fedlex-data-admin-ch-eli-cc-2012-713-20231015-it-xml-10.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2012-713-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente il rilascio di documenti <br>di viaggio per stranieri
 
 (ODV)
 
-del 14 novembre 2012 (Stato 15 ottobre 2023)
+del 14 novembre 2012 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -133,7 +133,7 @@ Una persona ammessa provvisoriamente può ottenere un documento di viaggio o un 
 
 <sup>7</sup> I capoversi 1–6 si applicano per analogia alle persone bisognose di protezione.
 
-<sup>8</sup> Le persone bisognose di protezione secondo la decisione di portata generale del Consiglio federale dell’11 marzo 2022[^25] concernente la concessione della protezione provvisoria in relazione alla situazione in Ucraina possono recarsi all’estero e tornare in Svizzera senza autorizzazione di viaggio.[^26]
+<sup>8</sup> Le persone bisognose di protezione secondo la decisione di portata generale del Consiglio federale dell’8 ottobre 2025[^25] concernente la concessione della protezione provvisoria in relazione alla situazione in Ucraina possono recarsi all’estero e tornare in Svizzera senza autorizzazione di viaggio.[^26]
 
 ###### Art. 9a[^27] Autorizzazione di viaggio per rifugiati (art. 59c cpv. 2 LStrI)
 
@@ -424,7 +424,7 @@ Le ordinanze qui appresso sono modificate come segue:
 [^5]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1475).
 [^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 [^7]: Abrogata dalla cifra I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
-[^8]: Nuovo testo giusta la cifra I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^8]: Nuovo testo giusta la cifra I n. 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^9]: RS 311.0
 [^10]: RS 321.0
 [^11]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1475).
@@ -436,13 +436,13 @@ Le ordinanze qui appresso sono modificate come segue:
 [^17]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
 [^18]: RS 192.121
 [^19]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
-[^20]: Nuovo testo giusta la cifra I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^20]: Nuovo testo giusta la cifra I n. 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^21]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
 [^22]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 12 mar. 2022 (RU 2022 168).
 [^23]: Decisione 94/795/GAI del Consiglio, del 30 nov. 1994, relativa a un’azione comune adottata dal Consiglio sulla base dell’art. K.3 par. 2 lett. b) del trattato sull’Unione europea in materia di agevolazioni per i viaggi compiuti da scolari di paesi terzi residenti in uno Stato membro, GU L 327 del 19.12.1994, pag. 1.
 [^24]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
-[^25]: FF 2022 586
-[^26]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 12 mar. 2022 (RU 2022 168).
+[^25]: FF 2025 3074
+[^26]: Introdotto dalla cifra I dell’O dell’11 mar. 2022 (RU 2022 168). Nuovo testo giusta la cifra I l’O dell’8 ott. 2025, in vigore dal 1° nov. 2025 (RU 2025 625).
 [^27]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
 [^28]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
 [^29]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
@@ -460,7 +460,7 @@ Le ordinanze qui appresso sono modificate come segue:
 [^41]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
 [^42]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
 [^43]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
-[^44]: Introdotta dalla cifra I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^44]: Introdotta dalla cifra I n. 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^45]: [RU 2006 5321. RU 2015 3849 art. 17]. Vedi ora: l’O del 7 ott. 2015 sugli emolumenti del DFAE (RS 191.11).
 [^46]: RS 172.041.1
 [^47]: Abrogati dalla cifra I dell’O del 15 set. 2023, con effetto dal 15 ott. 2023 (RU 2023 552).

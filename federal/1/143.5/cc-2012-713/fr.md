@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordonnance du 14 novembre 2012 sur l'établissement de documents de voyage pour étrangers (ODV)"
 short: "ODV"
 lang: "fr"
-version: "2023-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20231015/fr/xml/fedlex-data-admin-ch-eli-cc-2012-713-20231015-fr-xml-10.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-713-20251101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’établissement de documents de voyage pour étrangers
 
 (ODV)
 
-du 14 novembre 2012 (État le 15 octobre 2023)
+du 14 novembre 2012 (État le 1<sup>er</sup> novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -133,7 +133,7 @@ Un document de voyage ou un visa de retour peut être remis à une personne admi
 
 <sup>7</sup> Les al. 1 à 6 s’appliquent par analogie aux personnes à protéger.
 
-<sup>8</sup> Les personnes à protéger visées par la décision de portée générale du Conseil fédéral du 11 mars 2022 concernant l’octroi de la protection provisoire en lien avec la situation en Ukraine[^25] peuvent se rendre à l’étranger et revenir en Suisse sans autorisation de voyage.[^26]
+<sup>8</sup> Les personnes à protéger visées par la décision de portée générale du Conseil fédéral du 8 octobre 2025 concernant l’octroi de la protection provisoire en lien avec la situation en Ukraine[^25] peuvent se rendre à l’étranger et revenir en Suisse sans autorisation de voyage.[^26]
 
 ###### Art. 9a[^27] Autorisation de voyage pour les réfugiés (art. 59c, al. 2, LEI)
 
@@ -439,8 +439,8 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^22]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2022, en vigueur depuis le 12 mars 2022 (RO 2022 168).
 [^23]: D 94/795/JAI du Conseil, du 30 nov. 1994, relative à une action commune adoptée par le Conseil sur la base de l’art. K.3, par. 2, let b) du traité sur l’Union européenne en ce qui concerne les facilités de déplacement des écoliers ressortissants de pays tiers résidant dans un État membre, JO L 327 du 19.12.94, p. 1.
 [^24]: Introduit par le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018 (RO 2018 3129).
-[^25]: FF 2022 586
-[^26]: Introduit par le ch. I de l’O du 11 mars 2022, en vigueur depuis le 12 mars 2022 (RO 2022 168).
+[^25]: FF 2025 3074
+[^26]: Introduit par le ch. I de l’O du 11 mars 2022 (RO 2022 168). Nouvelle teneur selon le ch. I de l’O du 8 oct. 2025, en vigueur depuis le 1er nov. 2025 (RO 2025 625).
 [^27]: Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 955).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 955).
 [^29]: Abrogé par le ch. I de l’O du 15 août 2018, avec effet au 15 sept. 2018 (RO 2018 3129).
