@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.300"
 title: "Unvereinbarkeitsgesetz"
 lang: "de"
-version: "2020-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.300/versions/3565/show_as_json"
+version: "2025-11-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.300/versions/3863/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1139"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Unvereinbarkeitsgesetz \*
 
 (UG)
 
-Vom 29.11.1983 (Stand 01.04.2020)
+Vom 29.11.1983 (Stand 01.11.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -36,7 +36,7 @@ beschliesst:
 - c) \* …
 - d) \* Departementsvorstehern und ihnen unmittelbar unterstellten Mitarbeitern des Kantons,
 - e) Richtern und Gerichtsschreibern sowie deren Stellvertretern,
-- f) \* Mitgliedern des Gemeinderates und der Finanzkommission,
+- f) \* Mitgliedern des Gemeinderats und der Finanzkommission sowie der Geschäftsprüfungskommission,
 - g) \* Gemeindeammann und Gemeindeschreiberin oder Gemeindeschreiber sowie der Stellvertreterin oder des Stellvertreters.
 
 <sup>3</sup> Die Auflösung der Ehe oder der eingetragenen Partnerschaft hebt den Ausschlussgrund der Schwägerschaft nicht auf. \*
@@ -74,25 +74,18 @@ beschliesst:
 <sup>1</sup> Das Amt als Gemeinderätin oder Gemeinderat sowie die Tätigkeit der Gemeindeschreiberin oder des Gemeindeschreibers und deren Stellvertreterin beziehungsweise dessen Stellvertreters können nicht gleichzeitig ausüben: \*
 
 - a) die Mitglieder des Regierungsrates und der Staatsschreiber,
-- b) \* die hauptamtlichen Mitglieder des Obergerichts, des Spezialverwaltungsgerichts und der Bezirksgerichte, die Präsidentinnen und Präsidenten der Schlichtungsbehörden für Miete und Pacht sowie die hauptamtlichen Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes,
+- b) \* die hauptamtlichen Mitglieder des Obergerichts, des Spezialverwaltungsgerichts und der Bezirksgerichte sowie die hauptamtlichen Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes,
 - b<sup>bis</sup>) \* die nebenamtlichen Mitglieder der Bezirksgerichte, wenn die betreffende Gemeinde im selben Bezirk liegt,
+- b<sup>ter</sup>) \* die Präsidentinnen und Präsidenten der Schlichtungsbehörden für Miete und Pacht, wenn die betreffende Gemeinde im selben Bezirk liegt,
 - c) \* die Friedensrichterin und der Friedensrichter, wenn die betreffende Gemeinde im selben Friedensrichterkreis liegt.
 
-<sup>2</sup> Mit dem Amt eines Mitgliedes des Gemeinderates sind zusätzlich nicht vereinbar die Tätigkeit als Leiterin oder Leiter Finanzen sowie Arbeitsverhältnisse von Mitarbeitenden der Gemeinde und von unselbstständigen öffentlich-rechtlichen Gemeindeanstalten mit einem Pensum von mehr als 20 %. \*
+<sup>2</sup> Mit dem Amt eines Mitglieds des Gemeinderats sind zusätzlich nicht vereinbar die Tätigkeit als Leiterin oder Leiter Finanzen und als Mitglied der Schulleitung einer öffentlichen Schule derselben Gemeinde sowie Arbeitsverhältnisse von Mitarbeitenden der Gemeinde und von unselbstständigen öffentlich-rechtlichen Gemeindeanstalten mit einem Pensum von mehr als 20 %. \*
 
-###### § 6 \* b) Finanzkommission
+###### § 6 \* b) Finanz- und Geschäftsprüfungskommission \*
 
-<sup>1</sup> Die Mitglieder der Finanzkommission dürfen nicht gleichzeitig Mitglieder des Gemeinderates, Mitarbeitende der Gemeinde oder von unselbstständigen öffentlich-rechtlichen Gemeindeanstalten sein. Die Führung des Aktuariats durch eine Mitarbeiterin oder einen Mitarbeiter ist zulässig. \*
+<sup>1</sup> Die Mitglieder der Finanz- und der Geschäftsprüfungskommission dürfen nicht gleichzeitig Mitglieder des Gemeinderats, Mitarbeitende der Gemeinde oder von unselbstständigen öffentlich-rechtlichen Gemeindeanstalten sein. Die Führung des Aktuariats durch eine Mitarbeiterin oder einen Mitarbeiter ist zulässig. \*
 
-###### § 7 c) Schulbehörden
-
-<sup>1</sup> Die gleiche Person darf nicht gleichzeitig Mitglied von Schulbehörden sein, die einander unter- oder übergeordnet sind.
-
-<sup>2</sup> Die Mitglieder des Erziehungsrates dürfen keiner anderen Schulbehörde angehören.
-
-<sup>3</sup> Die Unvereinbarkeit gilt nicht für den Vorsteher des Erziehungsdepartementes[^1], soweit er anderen Schulbehörden von Amtes wegen angehört.
-
-<sup>4</sup> Die Lehrer aller Stufen, eingeschlossen die Hilfslehrer[^2], dürfen nicht Mitglieder der ihnen unmittelbar vorgesetzten Schulbehörde sein.
+###### § 7 \* …
 
 ###### § 8 Richterliche Behörden
 
@@ -110,19 +103,19 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere
 
-- a) § 12 des Gesetzes über die Organisation des Obergerichtes vom 22. Dezember 1852[^3],
-- b) § 12 des Gesetzes über die Organisation der Bezirksgerichte vom 22. Dezember 1852[^4],
-- c) § 3 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^5],
-- d) § 13 Abs. 4 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^6],
-- e) Verordnung über den Verwandtenausschluss, die Unvereinbarkeit und den Austritt in den Schulbehörden vom 17. September 1943[^7],
-- f) § 11 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968[^8],
-- g) § 2 des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente (Organisationsdekret) vom 17. März 1969[^9],
-- h) § 21 des Gesetzes über die Aargauische Kantonalbank vom 3. Juli 1973[^10],
-- i) §§ 41 und 47 Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^11].
+- a) § 12 des Gesetzes über die Organisation des Obergerichtes vom 22. Dezember 1852[^1],
+- b) § 12 des Gesetzes über die Organisation der Bezirksgerichte vom 22. Dezember 1852[^2],
+- c) § 3 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^3],
+- d) § 13 Abs. 4 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^4],
+- e) Verordnung über den Verwandtenausschluss, die Unvereinbarkeit und den Austritt in den Schulbehörden vom 17. September 1943[^5],
+- f) § 11 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968[^6],
+- g) § 2 des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente (Organisationsdekret) vom 17. März 1969[^7],
+- h) § 21 des Gesetzes über die Aargauische Kantonalbank vom 3. Juli 1973[^8],
+- i) §§ 41 und 47 Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^9].
 
 ###### § 10 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^12] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^10] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -148,7 +141,7 @@ i.V. Salm
 
 *Angenommen in der Volksabstimmung vom 20. Mai 1984.*
 
-*Inkrafttreten: 1. Juli 1984*[^13]
+*Inkrafttreten: 1. Juli 1984*[^11]
 
 Bd. 11 S. 213
 
@@ -189,6 +182,13 @@ Bd. 11 S. 213
 | 17.09.2019 | 01.04.2020 | § 5 Abs. 1, lit. b) | geändert | 2020/1-05 |
 | 17.09.2019 | 01.04.2020 | § 5 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2020/1-05 |
 | 17.09.2019 | 01.04.2020 | § 5 Abs. 1, lit. c) | geändert | 2020/1-05 |
+| 29.04.2025 | 01.11.2025 | § 1 Abs. 2, lit. f) | geändert | 2025/06-06 |
+| 29.04.2025 | 01.11.2025 | § 5 Abs. 1, lit. b) | geändert | 2025/06-06 |
+| 29.04.2025 | 01.11.2025 | § 5 Abs. 1, lit. b<sup>ter</sup>) | eingefügt | 2025/06-06 |
+| 29.04.2025 | 01.11.2025 | § 5 Abs. 2 | geändert | 2025/06-06 |
+| 29.04.2025 | 01.11.2025 | § 6 | Titel geändert | 2025/06-06 |
+| 29.04.2025 | 01.11.2025 | § 6 Abs. 1 | geändert | 2025/06-06 |
+| 29.04.2025 | 01.11.2025 | § 7 | aufgehoben | 2025/06-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -201,6 +201,7 @@ Bd. 11 S. 213
 | § 1 Abs. 2, lit. c) | 16.03.2010 | 01.01.2013 | aufgehoben | 2010/5-03 |
 | § 1 Abs. 2, lit. d) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
 | § 1 Abs. 2, lit. f) | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
+| § 1 Abs. 2, lit. f) | 29.04.2025 | 01.11.2025 | geändert | 2025/06-06 |
 | § 1 Abs. 2, lit. g) | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 1 Abs. 3 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 317 |
 | § 1a | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 199 |
@@ -212,15 +213,21 @@ Bd. 11 S. 213
 | § 5 Abs. 1, lit. b) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
 | § 5 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 5 Abs. 1, lit. b) | 17.09.2019 | 01.04.2020 | geändert | 2020/1-05 |
+| § 5 Abs. 1, lit. b) | 29.04.2025 | 01.11.2025 | geändert | 2025/06-06 |
 | § 5 Abs. 1, lit. b<sup>bis</sup>) | 17.09.2019 | 01.04.2020 | eingefügt | 2020/1-05 |
+| § 5 Abs. 1, lit. b<sup>ter</sup>) | 29.04.2025 | 01.11.2025 | eingefügt | 2025/06-06 |
 | § 5 Abs. 1, lit. c) | 16.03.2010 | 01.01.2013 | geändert | 2010/5-03 |
 | § 5 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 5 Abs. 1, lit. c) | 17.09.2019 | 01.04.2020 | geändert | 2020/1-05 |
 | § 5 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
 | § 5 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 5 Abs. 2 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 5 Abs. 2 | 29.04.2025 | 01.11.2025 | geändert | 2025/06-06 |
 | § 6 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 199 |
+| § 6 | 29.04.2025 | 01.11.2025 | Titel geändert | 2025/06-06 |
 | § 6 Abs. 1 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 6 Abs. 1 | 29.04.2025 | 01.11.2025 | geändert | 2025/06-06 |
+| § 7 | 29.04.2025 | 01.11.2025 | aufgehoben | 2025/06-06 |
 | § 8 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 8 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
 | § 8 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
@@ -228,16 +235,14 @@ Bd. 11 S. 213
 | § 8 Abs. 3 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 355 |
 | § 12 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 199 |
 
-[^1]: Heute: Departement Bildung, Kultur und Sport
-[^2]: Heute: Fachlehrer und Lehrbeauftragte
-[^3]: AGS Bd. 1 S. 94; aufgehoben (AGS Bd. 12. S. 290).
-[^4]: AGS Bd. 1 S. 105; aufgehoben (AGS Bd. 12 S. 290).
-[^5]: AGS Bd. 1 S. 121; aufgehoben (AGS Bd. 11 S. 475).
-[^6]: AGS Bd. 2 S. 613; aufgehoben (AGS Bd. 14 S. 189).
-[^7]: AGS Bd. 3 S. 265
-[^8]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-[^9]: AGS Bd. 7 S. 229; aufgehoben (AGS Bd. 11 S. 576; Bd. 14 S. 421).
-[^10]: AGS Bd. 8 S. 593; aufgehoben (AGS 2001 S. 126)
-[^11]: SAR 171.100
-[^12]: SAR 171.100
-[^13]: RRB vom 28. Mai 1984 (AGS Bd. 11 S. 217).
+[^1]: AGS Bd. 1 S. 94; aufgehoben (AGS Bd. 12. S. 290).
+[^2]: AGS Bd. 1 S. 105; aufgehoben (AGS Bd. 12 S. 290).
+[^3]: AGS Bd. 1 S. 121; aufgehoben (AGS Bd. 11 S. 475).
+[^4]: AGS Bd. 2 S. 613; aufgehoben (AGS Bd. 14 S. 189).
+[^5]: AGS Bd. 3 S. 265
+[^6]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+[^7]: AGS Bd. 7 S. 229; aufgehoben (AGS Bd. 11 S. 576; Bd. 14 S. 421).
+[^8]: AGS Bd. 8 S. 593; aufgehoben (AGS 2001 S. 126)
+[^9]: SAR 171.100
+[^10]: SAR 171.100
+[^11]: RRB vom 28. Mai 1984 (AGS Bd. 11 S. 217).
