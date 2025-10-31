@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/753"
 title: "Ordinanza del 23 novembre 2016 sui servizi di certificazione nel campo della firma elettronica e di altre applicazioni di certificati digitali (Ordinanza sulla firma elettronica, OFiEle)"
 short: "OFiEle"
 lang: "it"
-version: "2020-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/753/20201002/it/xml/fedlex-data-admin-ch-eli-cc-2016-753-20201002-it-xml-6.xml"
+version: "2025-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/753/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2016-753-20251101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui servizi di certificazione nel campo della <br>firma elettronic
 
 (Ordinanza sulla firma elettronica, OFiEle)
 
-del 23 novembre 2016 (Stato 2 ottobre 2020)
+del 23 novembre 2016 (Stato 1° novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -26,7 +26,7 @@ ordina:
 
 ###### Art. 1 Organismi di riconoscimento
 
-<sup>1</sup> Il Servizio di accreditamento svizzero (SAS) della Segreteria di Stato dell’economia accredita gli organismi che riconoscono i prestatori di servizi di certificazione conformemente alle disposizioni dell’ordinanza del 17 giugno 1996[^3] sull’accreditamento e la designazione.
+<sup>1</sup> Il Servizio di accreditamento svizzero (SAS) della Segreteria di Stato dell’economia accredita gli organismi che riconoscono i prestatori di servizi di certificazione per l’audit e la certificazione di prodotti, processi e servizi. A tal fine si basa sulle disposizioni dell’ordinanza del 17 giugno 1996[^3] sull’accreditamento e sulla designazione, sulla norma ISO/IEC 17065[^4] e sullo standard ETSI EN 319 403‑1[^5].[^6]
 
 <sup>2</sup> Se non esiste alcun organismo di riconoscimento accreditato, l’Ufficio federale delle comunicazioni (UFCOM) riconosce i prestatori di servizi di certificazione.
 
@@ -48,7 +48,7 @@ ordina:
 
 L’UFCOM disciplina il formato dei certificati regolamentati per le applicazioni seguenti:
 
-- a. la firma elettronica di una persona fisica o il sigillo elettronico di un’unità IDI ai sensi dell’articolo 3 capoverso 1 lettera c della legge federale del 18 giugno 2010[^4] sul numero d’identificazione delle imprese (LIDI);
+- a. la firma elettronica di una persona fisica o il sigillo elettronico di un’unità IDI ai sensi dell’articolo 3 capoverso 1 lettera c della legge federale del 18 giugno 2010[^7] sul numero d’identificazione delle imprese (LIDI);
 - b. l’identificazione elettronica di suddetta persona o unità;
 - c. il criptaggio di dati elettronici.
 
@@ -64,7 +64,7 @@ L’UFCOM disciplina il formato dei certificati regolamentati per le applicazion
 
 <sup>4</sup> Se l’unità IDI rappresentata è iscritta nel registro di commercio, per menzionare nel certificato un potere di rappresentanza non iscritto nel registro di commercio è necessaria la firma di una persona autorizzata a rappresentare l’unità IDI secondo il registro di commercio.
 
-<sup>5</sup> I prestatori di servizi di certificazione riconosciuti verificano inoltre i dati relativi alle caratteristiche di base dell’unità IDI rappresentata consultando il registro IDI (art. 11 cpv. 1 LIDI[^5]). Se l’unità IDI non ha autorizzato la pubblicazione dei propri dati relativi alle caratteristiche di base (art. 11 cpv. 3 LIDI), devono esigere la presentazione di un estratto del registro IDI attuale e autenticato.
+<sup>5</sup> I prestatori di servizi di certificazione riconosciuti verificano inoltre i dati relativi alle caratteristiche di base dell’unità IDI rappresentata consultando il registro IDI (art. 11 cpv. 1 LIDI[^8]). Se l’unità IDI non ha autorizzato la pubblicazione dei propri dati relativi alle caratteristiche di base (art. 11 cpv. 3 LIDI), devono esigere la presentazione di un estratto attuale del registro IDI.[^9]
 
 <sup>6</sup> I capoversi 1–5 si applicano anche al rilascio di un certificato regolamentato a una persona fisica che utilizza uno pseudonimo.
 
@@ -72,7 +72,7 @@ L’UFCOM disciplina il formato dei certificati regolamentati per le applicazion
 
 <sup>1</sup> L’identità della persona che chiede il rilascio di un certificato regolamentato per un’unità IDI che non è una persona fisica deve essere verificata conformemente all’articolo 5 capoverso 1. Il potere di rappresentanza di questa persona dev’essere giustificato con una procura scritta, salvo se è iscritto nel registro di commercio.
 
-<sup>2</sup> I prestatori di servizi di certificazione riconosciuti devono verificare i dati relativi alle caratteristiche di base dell’unità IDI consultando il registro IDI (art. 11 cpv. 1 LIDI[^6]). Se l’unità IDI non ha autorizzato la pubblicazione dei propri dati relativi alle caratteristiche di base (art. 11 cpv. 3 LIDI), devono esigere la presentazione di un estratto attuale e autenticato del registro IDI.
+<sup>2</sup> I prestatori di servizi di certificazione riconosciuti devono verificare i dati relativi alle caratteristiche di base dell’unità IDI consultando il registro IDI (art. 11 cpv. 1 LIDI[^10]). Se l’unità IDI non ha autorizzato la pubblicazione dei propri dati relativi alle caratteristiche di base (art. 11 cpv. 3 LIDI), devono esigere la presentazione di un estratto attuale del registro IDI.[^11]
 
 <sup>3</sup> Se l’unità IDI è iscritta nel registro di commercio, deve essere richiesta la presentazione di un estratto attuale e autenticato di quest’ultimo.
 
@@ -80,16 +80,16 @@ L’UFCOM disciplina il formato dei certificati regolamentati per le applicazion
 
 <sup>1</sup> L’identità di una persona che chiede un certificato regolamentato può essere stabilita a distanza a condizione che un organismo di valutazione della conformità abbia confermato che il metodo di riconoscimento utilizzato fornisce una garanzia equivalente alla presenza di persona.
 
-<sup>2</sup> I prestatori di servizi di certificazione riconosciuti possono rilasciare certificati regolamentati nel quadro di un processo di verifica dell’identità tramite comunicazione audiovisiva in tempo reale conforme alle esigenze della legge del 10 ottobre 1997[^7] sul riciclaggio di denaro. I certificati rilasciati in questo modo possono essere utilizzati soltanto nell’ambito delle relazioni tra i titolari e gli intermediari finanziari che ne hanno verificato l’identità.
+<sup>2</sup> I prestatori di servizi di certificazione riconosciuti possono rilasciare certificati regolamentati nel quadro di un processo di verifica dell’identità tramite comunicazione audiovisiva in tempo reale conforme alle esigenze della legge del 10 ottobre 1997[^12] sul riciclaggio di denaro. I certificati rilasciati in questo modo possono essere utilizzati soltanto nell’ambito delle relazioni tra i titolari e gli intermediari finanziari che ne hanno verificato l’identità.
 
 <sup>3</sup>
 
-I prestatori di servizi di certificazione riconosciuti possono accettare una domanda corredata di firma elettronica qualificata per il rilascio di un certificato regolamentato:
+I prestatori di servizi di certificazione riconosciuti possono basarsi sulla firma elettronica regolamentata e sul relativo certificato per:
 
-- a. a un’unità IDI che non è una persona fisica, a condizione che un registro pubblico attesti il potere di rappresentanza del richiedente;
-- b. a una persona fisica senza qualità specifiche né potere di rappresentanza, a condizione che questa persona sia già stata identificata dal prestatore di servizi di certificazione conformemente all’articolo 5 o ai capoversi 1 e 2 del presente articolo.
+- a. identificare la persona che richiede un certificato regolamentato per un’unità IDI che non è una persona fisica, a condizione che il potere di rappresentanza del richiedente sia iscritto nel registro di commercio o giustificato con una procura scritta;
+- b. identificare la persona fisica senza qualità specifiche né potere di rappresentanza che richiede un certificato regolamentato per sé stessa.[^13]
 
-###### Art. 7a[^8]
+###### Art. 7a[^14]
 
 ###### Art. 8 Copia e conservazione dei duplicati delle chiavi
 
@@ -99,9 +99,17 @@ I prestatori di servizi di certificazione riconosciuti possono realizzare e cons
 
 <sup>1</sup> I prestatori riconosciuti informano i loro clienti sulla modalità di richiesta dell’annullamento dei certificati regolamentati. Essi devono essere in grado di ricevere in qualsiasi momento le domande di annullamento.
 
-<sup>2</sup> Essi devono garantire a terzi l’accesso online alle informazioni relative all’annullamento dei certificati regolamentati sino alla scadenza della loro validità. Le informazioni comprendono il numero di serie del certificato, la menzione relativa all’annullamento, nonché la data e l’ora dell’annullamento. Devono essere autenticate mediante il sigillo elettronico regolamentato del prestatore riconosciuto.
+<sup>2</sup>
 
-<sup>3</sup> I prestatori di servizi di certificazione riconosciuti devono essere in grado di dare informazioni che permettano la verifica dei certificati regolamentati non più validi anche durante gli undici anni successivi alla loro scadenza.
+Devono garantire a terzi l’accesso online alle seguenti informazioni concernenti l’annullamento di un certificato regolamentato per almeno undici anni a partire dalla data di scadenza del certificato utilizzato per il rilascio dei certificati regolamentati:
+
+- a. il numero di serie del certificato;
+- b. la menzione dell’annullamento;
+- c. la data e l’ora dell’annullamento.[^15]
+
+<sup>3</sup> Le informazioni di cui al capoverso 2 devono essere autenticate mediante il sigillo elettronico regolamentato del prestatore di servizi di certificazione riconosciuto.[^16]
+
+<sup>4</sup> Il capoverso 2 non si applica ai certificati elettronici la cui durata di validità è più breve del periodo di cui necessita il prestatore di servizi di certificazione per trattare la domanda di annullamento del certificato. Il capoverso 2 non si applica nemmeno ai certificati su cui si basano le firme con informazioni di convalida a lungo termine.[^17]
 
 ###### Art. 10 Marca temporale elettronica qualificata
 
@@ -124,7 +132,7 @@ L’UFCOM definisce i requisiti che devono adempiere i prestatori di servizi di 
 Se non vi è alcun altro prestatore di servizi di certificazione riconosciuto cui il SAS può trasferire i compiti conformemente all’articolo 14 capoverso 2 FiEle, l’UFCOM assume le mansioni seguenti:
 
 - a. continua a trattare le domande di annullamento dei certificati regolamentati;
-- b. assicura che le informazioni relative all’annullamento dei certificati regolamentati possano essere consultate da terzi su supporto elettronico sino alla scadenza;
+- b.[^18] assicura che le informazioni concernenti l’annullamento dei certificati regolamentati conformemente all’articolo 9 capoverso 2 possano essere consultate da terzi su supporto elettronico;
 - c. aggiorna il libro giornale delle attività e lo conserva unitamente ai relativi documenti giustificativi.
 
 <sup>3</sup> Può annullare di propria volontà i certificati ancora validi.
@@ -143,7 +151,7 @@ Se non vi è alcun altro prestatore di servizi di certificazione riconosciuto cu
 
 ###### Art. 14 Registro di commercio
 
-<sup>1</sup> Per quanto concerne la conservazione dei documenti giustificativi da esibire per il rilascio di un certificato regolamentato a persone le cui qualità specifiche o il cui potere di rappresentanza siano iscritti nel registro di commercio, rimangono salvi gli articoli 8 capoverso 5, 9 capoverso 4 e 166 dell’ordinanza del 17 ottobre 2007[^9] sul registro di commercio.
+<sup>1</sup> Per quanto concerne la conservazione dei documenti giustificativi da esibire per il rilascio di un certificato regolamentato a persone le cui qualità specifiche o il cui potere di rappresentanza siano iscritti nel registro di commercio, rimangono salvi gli articoli 8 capoverso 5, 9 capoverso 4 e 166 dell’ordinanza del 17 ottobre 2007[^19] sul registro di commercio.
 
 <sup>2</sup> Solo l’iscrizione nel registro di commercio è determinante quale prova delle qualità specifiche e del potere di rappresentanza del titolare del certificato regolamentato.
 
@@ -161,6 +169,12 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> I prestatori di servizi di certificazione riconosciuti secondo il diritto anteriore possono rilasciare certificati regolamentati ai sensi del nuovo diritto finché non avranno ottenuto il riconoscimento secondo il nuovo diritto o fino a quando sarà ritirato loro il riconoscimento, ma non oltre il 31 dicembre 2018. I certificati regolamentati che rilasciano prima di aver ottenuto il nuovo riconoscimento sono validi al massimo fino al 31 dicembre 2019.
 
+###### Art. 17a[^20] Disposizioni transitorie della modifica del 20 agosto 2025
+
+<sup>1</sup> I requisiti di cui all’articolo 1 capoverso 1 vanno attuati al più tardi entro il 1° febbraio 2026.
+
+<sup>2</sup> I requisiti di cui all’articolo 9 capoverso 2 vanno attuati al più tardi entro il 1° luglio 2027.
+
 ###### Art. 18 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2017.
@@ -173,22 +187,33 @@ Allegato
 
 I
 
-L’ordinanza del 3 dicembre 2004[^10] sulla firma elettronica è abrogata.
+L’ordinanza del 3 dicembre 2004[^21] sulla firma elettronica è abrogata.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^11]
+...[^22]
 
 [^1]: RS 943.03
 [^2]: RS 220
 [^3]: RS 946.512
-[^4]: RS 431.03
-[^5]: RS 431.03
-[^6]: RS 431.03
-[^7]: RS 955.0
-[^8]: Introdotto dal n. I dell’O del 1° aprile 2020, in vigore dal 2 aprile al 1° ottobre 2020 (RU 2020 1149).
-[^9]: RS 221.411
-[^10]: [RU 2004 5101, 2011 3457]
-[^11]: Le mod. possono essere consultate alla RU 2016 4667.
+[^4]: ISO/IEC 17065:2012 Conformity assessment – Requirements for bodies certifying products, processes and services. Questa norma è disponibile a pagamento su Internet presso il Segretariato centrale dell’Organizzazione internazionale per la normazione (ISO), 1 Rue de Varembé, 1211 Ginevra, all’indirizzo www.iso.ch .
+[^5]: ETSI EN 319 403-1 V2.3.1 (2020-06) Electronic Signatures and Infrastructures (ESI); Trust Service Provider Conformity Assessment; Part 1: Requirements for conformity assessment bodies assessing Trust Service Providers. Questa norma è disponibile a pagamento presso l’Istituto europeo delle norme di telecomunicazione, 650 route des Lucioles, 06921 Sophia Antipolis, Francia, all’indirizzo www.etsi.org .
+[^6]: Nuovo testo giusta la cifra I dell’O del 20 ago. 2025, in vigore dal 1° nov. 2025 (RU 2025 533).
+[^7]: RS 431.03
+[^8]: RS 431.03
+[^9]: Nuovo testo del per. giusta la cifra I dell’O del 20 ago. 2025, in vigore dal 1° nov. 2025 (RU 2025 533).
+[^10]: RS 431.03
+[^11]: Nuovo testo del per. giusta la cifra I dell’O del 20 ago. 2025, in vigore dal 1° nov. 2025 (RU 2025 533).
+[^12]: RS 955.0
+[^13]: Nuovo testo giusta la cifra I dell’O del 20 ago. 2025, in vigore dal 1° nov. 2025 (RU 2025 533).
+[^14]: Introdotto dalla cifra I dell’O del 1° aprile 2020, in vigore dal 2 aprile al 1° ottobre 2020 (RU 2020 1149).
+[^15]: Nuovo testo giusta la cifra I dell’O del 20 ago. 2025, in vigore dal 1° nov. 2025 (RU 2025 533).
+[^16]: Nuovo testo giusta la cifra I dell’O del 20 ago. 2025, in vigore dal 1° nov. 2025 (RU 2025 533).
+[^17]: Introdotto dalla cifra I dell’O del 20 ago. 2025, in vigore dal 1° nov. 2025 (RU 2025 533).
+[^18]: Nuovo testo giusta la cifra I dell’O del 20 ago. 2025, in vigore dal 1° nov. 2025 (RU 2025 533).
+[^19]: RS 221.411
+[^20]: Introdotto dalla cifra I dell’O del 20 ago. 2025, in vigore dal 1° nov. 2025 (RU 2025 533).
+[^21]: [RU 2004 5101, 2011 3457]
+[^22]: Le mod. possono essere consultate alla RU 2016 4667.
