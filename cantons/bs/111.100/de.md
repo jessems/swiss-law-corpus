@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "111.100"
 title: "Verfassung des Kantons Basel-Stadt"
 lang: "de"
-version: "2023-01-19"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/111.100/versions/6406/show_as_json"
+version: "2025-11-03"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/111.100/versions/6712/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3293"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung des Kantons Basel-Stadt [^1]
 
-Vom 23. März 2005 (Stand 19. Januar 2023)
+Vom 23. März 2005 (Stand 3. November 2025)
 
 In Verantwortung gegenüber der Schöpfung und im Wissen um die Grenzen menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende Verfassung:
 
@@ -36,6 +36,8 @@ In Verantwortung gegenüber der Schöpfung und im Wissen um die Grenzen menschli
 - c) übernimmt die ihm vom Bund übertragenen Aufgaben.
 
 <sup>3</sup> Die Behörden wirken darauf hin, für Vorhaben von regionalem, kantons- und länderübergreifendem Interesse in der Agglomeration Basel die Unterstützung des Bundes zu erreichen.
+
+<sup>4</sup> Der Kanton setzt sich für gute und stabile Beziehungen der Schweiz mit der Europäischen Union und den Nachbarländern ein[^2]. \*
 
 ###### § 3 Kantons- und länderübergreifende Zusammenarbeit
 
@@ -331,7 +333,7 @@ In Verantwortung gegenüber der Schöpfung und im Wissen um die Grenzen menschli
 
 # IV. Bürgerrecht und Volksrechte
 
-## IV.1. Bürgerrecht[^2]
+## IV.1. Bürgerrecht[^3]
 
 ###### § 39 Einbürgerung
 
@@ -1243,12 +1245,14 @@ KB 02.04.2005
 | 10.06.2018 | 05.07.2018 | § 34 Abs. 6 | eingefügt | - |
 | 14.09.2022 | 19.01.2023 | § 15 Abs. 2 | geändert | KB 17.09.2022 |
 | 14.09.2022 | 19.01.2023 | § 16a | eingefügt | KB 17.09.2022 |
+| 28.09.2025 | 03.11.2025 | § 2 Abs. 4 | eingefügt | KB 01.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.03.2005 | 13.07.2006 | Erstfassung | KB 02.04.2005 |
+| § 2 Abs. 4 | 28.09.2025 | 03.11.2025 | eingefügt | KB 01.11.2025 |
 | § 11 Abs. 2, lit. c) | 10.06.2018 | 05.07.2018 | eingefügt | - |
 | § 15 Abs. 2 | 14.09.2022 | 19.01.2023 | geändert | KB 17.09.2022 |
 | § 16a | 14.09.2022 | 19.01.2023 | eingefügt | KB 17.09.2022 |
@@ -1276,4 +1280,5 @@ KB 02.04.2005
 | § 150 | 03.06.2015 | 30.12.2015 | eingefügt | - |
 
 [^1]: Angenommen in der Volksabstimmung vom 30.10.2005 mit 28 484 Ja gegen 8742 Nein; eidg. Gewährleistung erteilt durch Beschlüsse des Nationalrats vom 27.9.2006 und des Ständerats vom 28.9.2006
-[^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+[^2]: § 2 Abs. 4 eidgenössische Gewährleistung ausstehend
+[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
