@@ -1,234 +1,279 @@
 ---
 jurisdiction: "GE"
 number: "J 3 05.50"
-title: "Règlement d'application de l'ordonnance fédérale sur la fixation de nombres maximaux de médecins qui fournissent des prestations ambulatoires"
+title: "Règlement sur l'admission des fournisseurs de prestations à pratiquer à la charge de l’assurance obligatoire des soins"
 lang: "fr"
-version: "2025-07-09"
-source: "https://www.lexfind.ch/tolv/254540/fr"
+version: "2025-11-05"
+source: "https://www.lexfind.ch/tolv/256241/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31847"
 format: "pdf"
 ---
 
-rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la fixation de nombres ...
+rsGE J 3 05.50: Règlement sur l'admission des fournisseurs de prestations à pratiquer à la charge ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 9 juillet 2025
+Refonte
 
-Règlement d'application de
-l'ordonnance fédérale sur la
-fixation de nombres maximaux
-de médecins qui fournissent des
-prestations ambulatoires
-(RaOFNMMPA)
+Règlement sur l'admission des
+fournisseurs de prestations à
+pratiquer à la charge de
+l’assurance obligatoire des soins
+(RAFAOS)
 
 J 3 05.50
 
-du 14 septembre 2022
-(Entrée en vigueur : 1er octobre 2022)
+du 29 octobre 2025
+(Entrée en vigueur : 5 novembre 2025)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l'article 55a de la loi fédérale sur l'assurance-maladie, du 18 mars 1994 (ci-après : la loi fédérale);
+vu les articles 35 et suivants et 55a de la loi fédérale sur l'assurance-maladie, du 18 mars 1994 (ci-après : la loi
+fédérale);
 vu l'ordonnance fédérale sur la fixation de nombres maximaux de médecins qui fournissent des prestations
-ambulatoires, du 23 juin 2021, en particulier ses articles 2 et 9 (ci-après : l'ordonnance fédérale);
-vu l'article 28 de la loi sur la santé, du 7 avril 2006,
+ambulatoires, du 23 juin 2021 (ci-après : l'ordonnance fédérale);
+vu les articles 33B et 33C de la loi sur la santé, du 7 avril 2006,
 arrête :
 
 Chapitre I
 
 Dispositions générales
 
-Art. 1(2)
+Art. 1
 Objet
-Le présent règlement a pour objet de mettre en œuvre la limitation du nombre de médecins qui fournissent des
-prestations ambulatoires à la charge de l'assurance obligatoire des soins au sens de l'article 55a de la loi
-fédérale, conformément à l'ordonnance fédérale.
+1 Le présent règlement a pour but de définir la procédure ayant trait à l’admission des fournisseurs de
+prestations à pratiquer à la charge de l’assurance obligatoire des soins au sens de l'article 36 de la loi fédérale.
+2 Il vise également à mettre en œuvre la limitation du nombre de médecins qui fournissent des prestations
+ambulatoires à la charge de l’assurance obligatoire des soins, au sens de l'article 55a de la loi fédérale.
 Art. 2
-Conditions générales d’admission
-Toute demande d’admission soumise à limitation au sens de l’article 55a de la loi fédérale et du présent
-règlement s’examine simultanément avec les conditions d’admission des articles 36 et suivants de la loi
-fédérale, ayant pour but d’assurer des prestations appropriées et d’une qualité de haut niveau.
+Champ d’application
+Le présent règlement s’applique aux fournisseurs de prestations énoncés à l’article 35, alinéa 2, lettres a à g,
+m et n de la loi fédérale (ci-après : fournisseurs de prestations), exerçant dans le canton de Genève.
 Art. 3
-Autorité compétente
-1
-Sur délégation du département chargé de la santé (ci-après : département), l’office cantonal de la santé (ciaprès : l’office cantonal(1)) est chargé de l'exécution de l'ordonnance fédérale, sous réserve des compétences
-que la législation fédérale et cantonale attribue à une autre instance.
-2
-Une commission quadripartite consultative se réunit au moins une fois par trimestre afin de suivre la mise en
-œuvre de l'ordonnance fédérale et d’informer le département de l'évolution des besoins de couverture en soins
-de la population; elle peut, dans ce contexte, recommander la levée provisoire de la limitation de l'admission
-pour certains domaines de spécialisation, en précisant, cas échéant, la sous-spécialité concernée, en
-s'appuyant sur des données factuelles et objectives qu'elle partage avec le département.(2)
+Autorités compétentes
+Sur délégation du département chargé de la santé (ci-après : département), l’office cantonal de la santé (ciaprès : l’office cantonal) est compétent pour statuer sur l’admission à pratiquer à la charge de l’assurance
+obligatoire des soins des fournisseurs de prestations.
 
 Chapitre II
 
-Modalités de régulation des médecins
+Procédure d’admission
 
 Art. 4
-Principe
-Les médecins visés par la limitation de l'admission sont ceux au bénéfice d'un titre postgrade fédéral ou jugé
-équivalent au sens de la loi fédérale, qui exercent dans un cabinet une activité dépendante ou indépendante,
-au sein d'une institution au sens de l'article 35, alinéa 2, lettre n, de la loi fédérale, ou dans le domaine
-ambulatoire des hôpitaux, au sens de l'article 39 de la loi fédérale.
+Demande d’admission
+1 Toute demande d'admission à pratiquer à la charge de l’assurance obligatoire des soins doit être adressée
+aux services concernés de l’office cantonal.
+2 La demande d’admission doit être accompagnée des documents nécessaires attestant que les conditions
+d'admission sont remplies et comprenant entre autres, le cas échéant, l’autorisation de pratiquer une profession
+de la santé ou d’exploiter une institution de santé, les qualifications, la situation professionnelle, les certificats
+de formation continue et tout autre document utile.
+3 Dans le cadre de l’instruction de la demande d’admission, l’autorité compétente peut exiger tout
+renseignement ou tout justificatif utile à l'octroi de l'admission à pratiquer à la charge de l’assurance obligatoire
+des soins.
 Art. 5
-Exceptions
-Ne sont pas soumis à cette limitation :
+Obligations d’annonce
+Les fournisseurs de prestations annoncent sans délai aux services concernés tout changement impactant les
+conditions relatives à leur admission à pratiquer à la charge de l’assurance obligatoire des soins.
 Source SILGENEVE PUBLIC, 1
 
-rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la fixation de nombres ...
-a) les médecins qui ont été admis à facturer et qui ont fourni des prestations ambulatoires à la charge de
-l’assurance obligatoire des soins avant l’entrée en vigueur du présent règlement;
-b) les médecins qui exerçaient à la charge de l’assurance obligatoire des soins dans le domaine ambulatoire
-d’un hôpital ou dans une institution visée à l’article 35, alinéa 2, lettre n, de la loi fédérale, avant l’entrée
-en vigueur du présent règlement, s’ils poursuivent leur activité dans le domaine ambulatoire du même
-hôpital ou dans la même institution. L'article 18 du présent règlement est réservé.
-Art. 6(2)
-Détermination des nombres maximaux
-1
-Les nombres maximaux de médecins admis, dans chaque domaine de spécialisation soumis à limitation, sont
-fixés conformément à l’ordonnance fédérale.
-2
-Ces nombres détaillés, compte tenu des critères et principes méthodologiques applicables à la fixation des
-nombres maximaux, sont annexés au présent règlement (annexe A).
-Art. 7
-Limitation de l'admission
-1
-Une admission à facturer à la charge de l'assurance obligatoire des soins ne peut être délivrée que si le
-nombre maximum de médecins par domaine de spécialisation fixé par l'annexe A n'est pas atteint.
-2
-En fonction des besoins en soins de la population, en particulier dans une sous-spécialité médicale ou pour
-des raisons d’intérêt public, l’office cantonal(1) peut décider de ne pas appliquer momentanément de limitation
-d'admission dans un ou plusieurs domaines de spécialisation, ou dans un périmètre géographique du canton.
-Art. 8
-Liste d'attente
-1
-Une liste d’attente par domaine de spécialisation est établie par l’office cantonal(1).
-2
-Elle est gérée de manière chronologique, la date de réception du dossier complet déterminant le rang du
-médecin dans cette liste.
-3
-Si le premier médecin de la liste renonce à une admission à facturer à la charge de l'assurance obligatoire
-des soins lorsque celle-ci lui est proposée, il est considéré comme ayant renoncé et son inscription est rayée
-de la liste. Une information écrite est alors adressée au médecin concerné.
-Art. 9
-
-Obligations de communication
-En général
-1
-Conformément à l’article 55a, alinéa 4, de la loi fédérale, les fournisseurs de prestations, les assureurs et leurs
-fédérations respectives communiquent gratuitement au canton, soit pour lui l’office cantonal(1), lorsqu’il en fait la
-demande, les données nécessaires pour fixer les nombres maximaux de médecins en plus des données
-collectées en vertu de l’article 59a de la loi fédérale.
-En particulier
-2
-Les institutions au sens de l’article 35, alinéa 2, lettre n, de la loi fédérale transmettent annuellement à l’office
-cantonal(1) la liste nominative des médecins salariés, exerçant en leur sein, ainsi que les équivalents temps plein
-par domaines de spécialisation.
-3
-Les institutions au sens de l’article 39 de la loi fédérale transmettent annuellement à l’office cantonal(1) la liste
-nominative des médecins salariés, exerçant dans le domaine ambulatoire des hôpitaux, ainsi que les
-équivalents temps plein par domaines de spécialisation.
-4
-Les médecins exerçant à titre indépendant transmettent annuellement à l’office cantonal(1) leur taux d'activité
-par domaine de spécialisation via l'outil en ligne spécifiquement dédié, dans le délai imparti.
-5
-Tout retard dans la transmission des informations demandées par l’office cantonal(1) aux fournisseurs de
-prestations fait l'objet d'un rappel. En l'absence de réponse et suite au rappel, l'admission à facturer à la charge
-de l'assurance obligatoire des soins concernée peut être retirée.
+rsGE J 3 05.50: Règlement sur l'admission des fournisseurs de prestations à pratiquer à la charge ...
 
 Chapitre III
 
-Commission quadripartite consultative
+Conditions générales d’admission
 
-Art. 10(2) But
-La commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de prestations
-à pratiquer à la charge de l'assurance-maladie obligatoire (ci-après : la commission) a pour but de réunir, aux
-fins de suivi de mise en œuvre de l'ordonnance fédérale, les représentants des principaux partenaires de la
-santé concernés par la limitation.
-Art. 11
-Compétences
-1
-La commission informe le département de l'évolution des besoins en soins de la population et de l'impact de
-la mesure en cours.
-2
-Elle peut, dans ce contexte, recommander la levée provisoire de la limitation de l'admission pour certains
-domaines de spécialisation, en précisant, cas échéant, la sous-spécialité concernée.
-Source SILGENEVE PUBLIC, 2
-
-rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la fixation de nombres ...
-3
-
-Elle apporte au département les données factuelles et objectives concernant les besoins non couverts par
-domaine de spécialisation lorsqu'ils sont identifiés.
-Art. 12
-Composition
-1
-La commission se compose :
-a) du directeur général de l’office cantonal(1), membre de droit, qui en assure la présidence;
-b) d'un représentant de l'Association des médecins du canton de Genève;
-c) d'un représentant de l'Association des médecins d'institutions de Genève;
-d) d'un représentant médical des Hôpitaux universitaires de Genève;
-e) d'un représentant médical des établissements privés.
-Suppléants
-2
-Il est procédé à la désignation d'un suppléant pour chacun des membres. Le suppléant ne siège qu'en cas
-d'empêchement du membre titulaire.
-Nomination
-3
-Les représentants et leurs suppléants sont nommés par le département sur proposition des organismes et
-associations intéressés cités à l'alinéa 1.
-Autres participants
-4
-La commission peut inviter des collaborateurs du département, ainsi que les experts de son choix, à participer
-à ses séances.
-Art. 13
-Organisation et fonctionnement
-La commission se réunit en séance au moins une fois par trimestre mais, en cas de besoin, aussi souvent que
-nécessaire, sur convocation de la présidence ou sur demande de la majorité de ses membres.
-Art. 14
-Budget et rémunération
-1
-Le budget de fonctionnement de la commission émarge au budget du département.
-2
-Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les
-commissions officielles, du 10 mars 2010.
+Art. 6
+Conditions générales pour tous les fournisseurs de prestations
+1 Les fournisseurs de prestations doivent remplir les conditions suivantes pour être admis à pratiquer à la charge
+de l’assurance obligatoire des soins, sous réserve des conditions spécifiques énoncées aux articles 7 et
+suivants :
+a) disposer, le cas échéant, d’une autorisation de pratiquer ou d’exploiter;
+b) être dûment qualifié au sens de la loi fédérale et respecter les normes professionnelles, éthiques et
+déontologiques établies pour chaque profession par les fédérations ou associations faîtières de la branche;
+c) remplir les exigences relatives à la qualité et à l’économicité des prestations au sens de la loi fédérale;
+d) disposer d’un système de gestion de données des patientes et patients conforme aux exigences de
+confidentialité et de protection des données personnelles, conformément aux dispositions applicables sur
+la protection des données et sur le secret professionnel.
+2 L’office cantonal peut définir les modalités d’application des conditions énoncées à l’alinéa 1 par voie de
+directive.
 
 Chapitre IV
 
-Voies de droit
+Exigences spécifiques concernant les conditions et la procédure
+d’admission de certains fournisseurs de prestations
 
-Art. 15
-Recours
-1
-Un recours peut être déposé auprès de la chambre administrative de la Cour de justice contre les décisions
-prises en application du présent règlement, dans un délai de 30 jours dès leur notification.
-2
-La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
+Art. 7
+Validité de l’admission des médecins
+1 A fait usage de son admission à pratiquer à la charge de l’assurance obligatoire des soins toute ou tout
+médecin qui justifie avoir effectué les démarches formelles auprès des assureurs-maladie pour débuter une
+pratique en tant qu’indépendante ou indépendant ou en tant qu’employée ou employé d’une institution de soins
+ambulatoires dispensés par des médecins.
+2 La caducité de l'admission à pratiquer à la charge de l’assurance obligatoire des soins au sens de l'article
+33B, alinéa 3, de la loi sur la santé, du 7 avril 2006, est constatée par un arrêté de l’office cantonal.
+Art. 8
+Pharmaciennes et pharmaciens
+1 Afin d'être admis à pratiquer à la charge de l’assurance obligatoire des soins, toute pharmacienne ou tout
+pharmacien doit être au bénéfice d’une autorisation d’exercer sous propre responsabilité professionnelle et d'un
+titre postgrade, sous réserve des certificats de reconnaissance de formation continue délivrés par la société
+suisse des pharmaciens dont la date de validité n’est pas échue et des droits acquis concernant la formation et
+l'admission à pratiquer à la charge de l’assurance obligatoire des soins.
+2 La pharmacienne ou le pharmacien responsable ou les pharmaciennes ou pharmaciens coresponsables d'une
+pharmacie publique font l'objet d’admissions nominatives à pratiquer à la charge de l’assurance obligatoire des
+soins. Ces dernières sont associées à la pharmacie dans laquelle elles ou ils exercent.
+3 Le service du pharmacien cantonal peut définir les modalités d’application des conditions spécifiques
+énoncées aux alinéas 1 et 2 par voie de directive.
+Art. 9
+Organisations d’aide et de soins à domicile
+1 Pour être admise à pratiquer à la charge de l’assurance obligatoire des soins, une organisation d’aide et de
+soins à domicile doit avoir conclu un mandat de prestations avec le département au sens de l’article 36a, alinéa
+3, de la loi fédérale.
+2 Ces mandats de prestations fixent les engagements des organisations d’aide et de soins à domicile. Ils
+mentionnent notamment leur champ d’activité, les formations requises et les modalités de révision des mandats.
+3 Afin de pouvoir conclure un mandat de prestations, une organisation d’aide et de soins à domicile doit remplir
+les engagements de la charte de collaboration des partenaires du réseau de soins et les conditions pour devenir
+membre du réseau de soins tels que définis dans la loi sur l’organisation du réseau de soins en vue du maintien
+à domicile, du 28 janvier 2021.
 
 Chapitre V
 
-Dispositions finales et transitoires
+Surveillance et mesures
 
+Art. 10
+Procédure de surveillance
+1 Dans le cadre de sa surveillance, le département, soit pour lui le service du médecin cantonal et le service du
+pharmacien cantonal, peut effectuer des contrôles pour s’assurer du respect des conditions d’admission.
+2 Le département peut requérir tous justificatifs ou informations utiles notamment toutes données comptables
+permettant d’isoler les charges et les recettes afin de calculer les coûts de revient par type de prestation, selon
+les prescriptions de la loi fédérale.
+Art. 11
+
+Mesures
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 3 05.50: Règlement sur l'admission des fournisseurs de prestations à pratiquer à la charge ...
+1 Le département prend les mesures nécessaires au respect des conditions du présent règlement et de celles
+
+visées aux articles 36a et 37 de la loi fédérale.
+2 En cas de non-respect des conditions d’admission par les fournisseurs de prestations, le département peut
+prononcer les mesures prévues à l’article 38, alinéa 2, de la loi fédérale.
+
+Chapitre VI
+
+Limitation de l’admission des médecins à pratiquer à la charge de
+l’assurance obligatoire des soins
+
+Art. 12
+Principes
+Toute demande d’admission à pratiquer à la charge de l’assurance obligatoire des soins soumise à limitation
+au sens de l’article 55a de la loi fédérale et du présent règlement est examinée simultanément avec les
+conditions d’admission fixées aux articles 36 et suivants de la loi fédérale, ayant pour but d’assurer des
+prestations appropriées et d’une qualité de haut niveau.
+Art. 13
+Médecins visés par la limitation
+Les médecins visés par la limitation de l'admission sont celles ou ceux au bénéfice d'un titre postgrade fédéral
+ou jugé équivalent au sens de la loi fédérale, qui exercent une activité dépendante ou indépendante, sous
+propre responsabilité professionnelle, au sein de leur cabinet, au sein d'une institution au sens de l'article 35,
+alinéa 2, lettre n, de la loi fédérale, ou dans le domaine ambulatoire des hôpitaux.
+Art. 14
+Détermination des nombres maximaux
+1 Les nombres maximaux de médecins admis à pratiquer à la charge de l’assurance obligatoire des soins, dans
+chaque domaine de spécialisation soumis à limitation, sont fixés conformément à l’ordonnance fédérale.
+2 Ces nombres détaillés, compte tenu des critères et des principes méthodologiques applicables à la fixation
+des nombres maximaux, sont annexés au présent règlement (annexe A).
+Art. 15
+Limitation de l’admission
+1 Une admission à pratiquer à la charge de l’assurance obligatoire des soins ne peut être délivrée que si le
+nombre maximum de médecins par domaine de spécialisation fixé par l'annexe A n'est pas atteint.
+2 En fonction des besoins de soins de la population, le département peut décider de lever momentanément la
+limitation d'admission dans un ou plusieurs domaines de spécialisation, pour des raisons d’intérêt public.
 Art. 16
-Clause abrogatoire
-Le règlement d'application de l'ordonnance fédérale sur la limitation de l'admission des fournisseurs de
-prestations à pratiquer à la charge de l'assurance-maladie obligatoire, du 16 avril 2014, est abrogé.
+Liste d’attente
+1 Une liste d’attente par domaine de spécialisation est établie par l’office cantonal.
+2 Elle est gérée de manière chronologique, la date de réception de la demande complète déterminant le rang
+de la ou du médecin dans cette liste.
+3 Si la première ou le premier médecin de la liste renonce à une admission à pratiquer à la charge de l’assurance
+obligatoire des soins lorsque celle-ci lui est proposée, elle ou il est considéré comme ayant renoncé et sa
+demande est rayée de la liste. Une information écrite est alors adressée à la ou au médecin concerné.
 Art. 17
-Entrée en vigueur
-Le présent règlement entre en vigueur le 1er octobre 2022.
-Art. 18
-Disposition transitoire
-L'admission à facturer à la charge de l'assurance obligatoire des soins des médecins exerçant dans le domaine
-ambulatoire du secteur hospitalier, au sens de l'article 39 de la loi fédérale, n'est pas soumise à expiration s'ils
-ont déposé, avant l'entrée en vigueur du présent règlement, une demande d'admission dans le même domaine
-de spécialité, et s'ils remplissent les conditions générales d'admission.
-Annexe A(2)
-Sont soumis à la limitation de l’admission à la charge de l'assurance obligatoire des soins les domaines de
-spécialisation suivants :
+Obligations de communication
+1 Les institutions au sens de l’article 35, alinéa 2, lettre n, de la loi fédérale transmettent annuellement et
+gratuitement à l’office cantonal la liste nominative des médecins salariés, exerçant en leur sein, ainsi que les
+équivalents temps plein par domaine de spécialisation.
+2 Les institutions au sens de l’article 39 de la loi fédérale transmettent annuellement et gratuitement à l’office
+cantonal la liste nominative des médecins salariés, exerçant dans le domaine ambulatoire des hôpitaux, ainsi
+que les équivalents temps plein par domaine de spécialisation.
+3 Les médecins exerçant à titre indépendant transmettent annuellement et gratuitement à l’office cantonal leur
+taux d'activité par domaine de spécialisation via l'outil en ligne spécifiquement dédié, dans le délai imparti.
+4 Tout retard dans la transmission des informations demandées par l’office cantonal aux fournisseurs de
+prestations fait l'objet d'un rappel. En cas de non-respect de l’obligation de communication, l’office cantonal
+peut prononcer une amende n’excédant pas 5 000 francs.
 
+Chapitre VII
+
+Commission quadripartite consultative
+
+Art. 18
+But
+La commission quadripartite consultative en matière de limitation de l’admission des fournisseurs de prestations
+à pratiquer à la charge de l'assurance-maladie obligatoire (ci-après : la commission) réunit les représentantes
+et représentants des entités mentionnées à l’article 33C, alinéa 4, de la loi sur la santé, du 7 avril 2006, en vue
+de suivre la mise en œuvre de l'ordonnance fédérale.
 Source SILGENEVE PUBLIC, 3
 
-rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la fixation de nombres ...
+rsGE J 3 05.50: Règlement sur l'admission des fournisseurs de prestations à pratiquer à la charge ...
+
+Art. 19
+Compétences
+1 La commission informe le département de l'évolution des besoins en soins de la population et de l'impact de
+la mesure en cours.
+2 Elle peut, dans ce contexte, recommander la levée provisoire de la limitation de l'admission pour certains
+domaines de spécialisation, en précisant, le cas échéant, la sous-spécialité concernée.
+3 Elle apporte au département les données factuelles et objectives concernant les besoins non couverts par
+domaine de spécialisation lorsqu'ils sont identifiés.
+Art. 20
+Composition
+1 La commission se compose :
+a) de la directrice ou du directeur de l’office cantonal, membre de droit, qui en assure la présidence;
+b) d'une représentante ou d’un représentant de l'Association des médecins du canton de Genève;
+c) d'une représentante ou d’un représentant de l'Association des médecins d'institutions de Genève;
+d) d'une représentante ou d’un représentant de la direction médicale des Hôpitaux universitaires de Genève;
+e) d'une représentante ou d’un représentant du comité de Genève Cliniques.
+Suppléantes et suppléants
+2 Il est procédé à la désignation d'une suppléante ou d’un suppléant pour chacun des membres. La suppléante
+ou le suppléant ne siège qu'en cas d'empêchement du membre titulaire.
+Nomination
+3 Les représentantes et représentants, ainsi que leurs suppléantes et suppléants, sont nommés par le
+département sur proposition des entités qui la constituent.
+Autres participantes et participants
+4 La commission peut inviter des collaboratrices et collaborateurs du département, ainsi que les expertes ou
+experts de son choix, à participer à ses séances.
+Art. 21
+Organisation et fonctionnement
+La commission se réunit en séance au moins une fois par trimestre, mais, en cas de besoin, aussi souvent que
+nécessaire, sur convocation de sa présidence ou sur demande de la majorité de ses membres.
+
+Chapitre VIII
+
+Voies de droit
+
+Art. 22
+Recours
+1 Un recours peut être formé auprès de la chambre administrative de la Cour de justice contre les décisions
+prises en application du présent règlement.
+2 La loi sur la procédure administrative, du 12 septembre 1985, est applicable pour le surplus.
+
+Chapitre IX
+
+Dispositions finales et transitoires
+
+Art. 23
+Clause abrogatoire
+Le règlement d’application de l’ordonnance fédérale sur la fixation de nombres maximaux de médecins qui
+fournissent des prestations ambulatoires, du 14 septembre 2022, est abrogé.
+Art. 24
+Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
+Annexe A
+Sont soumis à la limitation de l’admission à pratiquer à la charge de l'assurance obligatoire des soins les
+domaines de spécialisation suivants :
 Domaine de spécialisation
 
 Nombre maximal
@@ -248,6 +293,16 @@ Anesthésiologie
 Angiologie
 
 16,68
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 3 05.50: Règlement sur l'admission des fournisseurs de prestations à pratiquer à la charge ...
+Domaine de spécialisation
+
+Nombre maximal
+(en ETP ambulatoires à
+la charge de
+l'assurance obligatoire
+des soins)
 
 Cardiologie
 
@@ -387,40 +442,28 @@ Rhumatologie
 Urologie
 
 31,74
-Source SILGENEVE PUBLIC, 4
-
-rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la fixation de nombres ...
 
 RSG
 
 Intitulé
-
-J 3 05.50 R d'application de l'ordonnance
-fédérale sur la fixation de
-nombres maximaux de
-médecins qui fournissent des
-prestations ambulatoires
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (3/1,
-7/2, 8/1, 9/1, 9/2, 9/3, 9/4, 9/5, 12/1a)
-2. n.t. : 1, 3/2, 6, 10, annexe A
 
 Date
 d'adoption
 
 Entrée en
 vigueur
-
-14.09.2022
-
-01.10.2022
-
-27.02.2024
-
-27.02.2024
-
-02.07.2025
-
-09.07.2025
-
 Source SILGENEVE PUBLIC, 5
+
+rsGE J 3 05.50: Règlement sur l'admission des fournisseurs de prestations à pratiquer à la charge ...
+J 3 05.50 R sur l'admission des
+fournisseurs de prestations à
+pratiquer à la charge de
+l’assurance obligatoire des
+soins
+Modification : néant
+
+29.10.2025
+
+05.11.2025
+
+Source SILGENEVE PUBLIC, 6
