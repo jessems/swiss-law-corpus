@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV)"
 short: "JSV"
 lang: "de"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20250201/de/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20250201-de-xml-2.xml"
+version: "2025-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20251112/de/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20251112-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Jagd und den Schutz <br>wildlebender Säugetiere und Vö
 
 (Jagdverordnung, JSV)
 
-vom 29. Februar 1988 (Stand am 1. Februar 2025)
+vom 29. Februar 1988 (Stand am 12. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -555,7 +555,7 @@ Ein Herdenschutzzaun ist dann fachgerecht erstellt und unterhalten, wenn er den 
 
 Das BAFU prüft die Hunde frühestens ab einem Alter von 18 Monaten einzeln auf ihre Eignung zum Herdenschutz. Ein Herdenschutzhund muss anlässlich der Prüfung folgende Anforderungen erfüllen:
 
-- a. Er ist seinem Einsatz entsprechend auf Menschen und Tiere sozialisiert und an Umweltsituationen gewöhnt (Art. 73 Abs. 1 TSchV[^73]) sowie bei Anwesenheit der Hundehalterin oder des Hundehalters durch diese oder diesen kontrollierbar.
+- a.[^73] Er ist seinem Einsatz entsprechend auf Menschen und Tiere sozialisiert und an Umweltsituationen gewöhnt (Art. 73 Abs. 1 TSchV[^74]) sowie bei Anwesenheit der Hundehalterin oder des Hundehalters durch diese oder diesen kontrollierbar.
 - b. Er hält sich bei seinem Einsatz eigenständig bei der Nutztierherde auf und zeigt bei Annäherung fremder Menschen und Tiere an die Nutztierherde ein angepasstes und dem Einsatzzweck nach Absatz 1 entsprechend differenziertes Abwehrverhalten.
 - c. Er zeigt Menschen gegenüber kein übermässiges Aggressionsverhalten (Art. 79 TSchV).
 
@@ -570,11 +570,11 @@ Der Einsatz von Herdenschutzhunden ist unter folgenden Bedingungen fachgerecht:
 
 <sup>6</sup> Die Kantone sorgen dafür, dass die Einsatzgebiete anerkannter Herdenschutzhunde auf den offiziellen Fuss- und Wanderwegen angemessen markiert sind. Sie melden dem BAFU jährlich bis zum 15. April die vorgesehenen Einsatzgebiete anerkannter Herdenschutzhunde im Sömmerungsgebiet; das Bundesamt für Landestopografie bildet die gemeldeten Einsatzgebiete im Geoportal des Bundes ab.
 
-###### Art. 10e[^74] Kontrolle des Herden- und Bienenschutzes
+###### Art. 10e[^75] Kontrolle des Herden- und Bienenschutzes
 
 Die Kantone kontrollieren, ob die Betriebsverantwortlichen von Tierhaltungen oder Imkerinnen und Imker die Massnahmen zum Herden- und Bienenschutz gemäss Artikel 10*b* fachgerecht umsetzen. Sie sorgen dafür, dass festgestellte Mängel rasch behoben werden.
 
-###### Art. 10f[^75] Förderbeiträge des BAFU zur Verhütung von Schäden durch Grossraubtiere
+###### Art. 10f[^76] Förderbeiträge des BAFU zur Verhütung von Schäden durch Grossraubtiere
 
 <sup>1</sup>
 
@@ -591,10 +591,10 @@ Das BAFU verteilt die Mittel für die Beteiligung an den Kosten der Kantone für
 
 - a. Wolfsbestand der Schweiz;
 - b. Bestand an älter als einjährigen Schafen und Ziegen auf Heimbetrieben in der landwirtschaftlichen Nutzfläche;
-- c. Sömmerungsbestand von Schafen und Ziegen, für welche ein Zusatzbeitrag gemäss Artikel 47*b* DZV[^76] ausgerichtet wird;
+- c. Sömmerungsbestand von Schafen und Ziegen, für welche ein Zusatzbeitrag gemäss Artikel 47*b* DZV[^77] ausgerichtet wird;
 - d. Bestand an anerkannten Herdenschutzhunden gemäss Artikel 10*d* Absatz 2.
 
-###### Art. 10g[^77] Zumutbare Massnahmen zur Verhütung von Schäden durch Biber und Fischotter
+###### Art. 10g[^78] Zumutbare Massnahmen zur Verhütung von Schäden durch Biber und Fischotter
 
 <sup>1</sup>
 
@@ -615,7 +615,7 @@ Zur Verhütung von Schäden durch Fischotter gelten bei Anlagen zur Fischzucht u
 - a. elektrifizierte Schutzzäune;
 - b. weitere Massnahmen der Kantone.
 
-###### Art. 10h[^78] Förderbeiträge zur Verhütung von Schäden durch Biber
+###### Art. 10h[^79] Förderbeiträge zur Verhütung von Schäden durch Biber
 
 <sup>1</sup>
 
@@ -633,7 +633,7 @@ Das BAFU beteiligt sich mit maximal 30 Prozent an den Kosten folgender Massnahme
 
 <sup>3</sup> Erfolgen die Massnahmen nach Absatz 1 im Rahmen einer kantonalen Gesamtplanung nach Absatz 2, so beteiligt sich der Bund mit maximal 50 Prozent.
 
-###### Art. 10i[^79] Informations- und Dokumentationssystem über Grossraubtiere
+###### Art. 10i[^80] Informations- und Dokumentationssystem über Grossraubtiere
 
 <sup>1</sup> Das BAFU betreibt in Zusammenarbeit mit den Kantonen ein Informations- und Dokumentationssystem über Grossraubtiere (GRIDS), das insbesondere der Entschädigung von Nutztierrissen, dem Ergreifen von Regulierungsmassnahmen und dem Anordnen von Einzelabschüssen sowie der Erstellung der Schadensstatistiken dient.
 
@@ -651,11 +651,11 @@ Die Kantone erfassen im GRIDS die nach Absatz 1 erforderlichen Daten, insbesonde
 
 Das GRIDS ist mit den folgenden Informationssystemen verknüpft:
 
-- a. Agrarinformationssystem (AGIS) nach Artikel 165*c* des Landwirtschaftsgesetzes vom 29. April 1998[^80];
-- b. Hundedatenbank (AMICUS) nach Artikel 30 Absatz 2 TSG[^81];
+- a. Agrarinformationssystem (AGIS) nach Artikel 165*c* des Landwirtschaftsgesetzes vom 29. April 1998[^81];
+- b. Hundedatenbank (AMICUS) nach Artikel 30 Absatz 2 TSG[^82];
 - c. Tierverkehrsdatenbank (TVD) nach Artikel 45*b* TSG.
 
-# 4. Abschnitt: Forschung, Dokumentation und Beratung[^82]
+# 4. Abschnitt: Forschung, Dokumentation und Beratung[^83]
 
 ###### Art. 11 Forschung über wildlebende Säugetiere und Vögel
 
@@ -665,7 +665,7 @@ Das GRIDS ist mit den folgenden Informationssystemen verknüpft:
 
 <sup>3</sup> Das BAFU kann mit Zustimmung der kantonalen Jagdbehörden Organe der Jagdaufsicht oder Jagdberechtigte zur Unterstützung von wissenschaftlichen Untersuchungen beiziehen.
 
-###### Art. 12[^83] Schweizerische Forschungs-, Dokumentations- und Beratungsstelle für das Wildtiermanagement
+###### Art. 12[^84] Schweizerische Forschungs-, Dokumentations- und Beratungsstelle für das Wildtiermanagement
 
 <sup>1</sup> Das BAFU führt die Schweizerische Forschungs-, Dokumentations- und Beratungsstelle für das Wildtiermanagement.
 
@@ -711,13 +711,13 @@ Die minimale Deckungssumme für die Haftpflicht von Jägerinnen und Jägern betr
 
 ###### Art. 15 Vollzug des Gesetzes durch die Kantone
 
-<sup>1</sup> Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach Inkrafttreten des Jagdgesetz<sup>es</sup>[^84].
+<sup>1</sup> Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach Inkrafttreten des Jagdgesetz<sup>es</sup>[^85].
 
-<sup>2</sup> Sie berücksichtigen in ihrer Richt- und Nutzungsplanung die Erfordernisse des Arten- und Lebensraumschutzes.[^85]
+<sup>2</sup> Sie berücksichtigen in ihrer Richt- und Nutzungsplanung die Erfordernisse des Arten- und Lebensraumschutzes.[^86]
 
-###### Art. 15a[^86] Vollzug des Jagdgesetzes durch den Bund
+###### Art. 15a[^87] Vollzug des Jagdgesetzes durch den Bund
 
-Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Sie hören vor ihrem Entscheid die Kantone an. Für die Mitwirkung des BAFU gelten die Artikel 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^87].
+Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Sie hören vor ihrem Entscheid die Kantone an. Für die Mitwirkung des BAFU gelten die Artikel 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^88].
 
 ###### Art. 16 Eidgenössische Jagdstatistik
 
@@ -733,11 +733,11 @@ Das BAFU stellt den Kantonen jährlich eine Liste der Personen zu, denen die Jag
 
 <sup>1</sup> Das BAFU hat die Aufsicht über den Vollzug des Jagdgesetzes.
 
-<sup>2</sup> Es erlässt die Verfügungen nach den Artikeln 10 Absätze 1 und 3 sowie 11 Absatz 1.[^88]
+<sup>2</sup> Es erlässt die Verfügungen nach den Artikeln 10 Absätze 1 und 3 sowie 11 Absatz 1.[^89]
 
-<sup>3</sup> Es gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^89] als Fachstelle des Bundes bezeichnet ist.[^90]
+<sup>3</sup> Es gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^90] als Fachstelle des Bundes bezeichnet ist.[^91]
 
-###### Art. 18<sup>bis</sup>[^91] Änderung der Listen der Anhänge 1 und 2
+###### Art. 18<sup>bis</sup>[^92] Änderung der Listen der Anhänge 1 und 2
 
 Das Departement passt nach Anhörung der betroffenen Bundesstellen sowie der betroffenen Kreise die Listen der Anhänge 1 und 2 an, wenn es zu neuen Erkenntnissen über die Invasivität von Tierarten oder von deren natürlichen Ausbreitung gelangt.
 
@@ -745,19 +745,19 @@ Das Departement passt nach Anhörung der betroffenen Bundesstellen sowie der bet
 
 ###### Art. 19 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 7. Juni 1971[^92] zum Bundesgesetz über Jagd und Vogelschutz wird aufgehoben.
+Die Vollziehungsverordnung vom 7. Juni 1971[^93] zum Bundesgesetz über Jagd und Vogelschutz wird aufgehoben.
 
 ###### Art. 20 Änderung bisherigen Rechts
 
-…[^93]
+…[^94]
 
-###### Art. 21[^94]
+###### Art. 21[^95]
 
 ###### Art. 22 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1988 in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 13. Dezember 2024[^95]
+# Übergangsbestimmung zur Änderung vom 13. Dezember 2024[^96]
 
 Bis zum 31. Dezember 2029 bleibt bleihaltige Kugelmunition für Kaliber ab 6 mm erlaubt.
 
@@ -790,7 +790,7 @@ Anhang 1
 | Cygnus atratus | Schwarzschwan |
 | Myiopsitta monachus | Mönchssittich |
 | Psittacula krameri | Halsbandsittich |
-|  | Hybriden zwischen wildlebenden Tieren und Haustieren, die gemäss Artikel 86 der Tierschutzverordnung vom 23. April 2008[^96] den Wildtieren gleichgestellt sind. |
+|  | Hybriden zwischen wildlebenden Tieren und Haustieren, die gemäss Artikel 86 der Tierschutzverordnung vom 23. April 2008[^97] den Wildtieren gleichgestellt sind. |
 
 Anhang 2
 
@@ -1307,27 +1307,28 @@ Anhang 4
 [^70]: Eingefügt durch Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
 [^71]: Eingefügt durch Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
 [^72]: SR 916.40
-[^73]: SR 455.1
-[^74]: Eingefügt durch Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^73]: Die Berichtigung vom 12. Nov. 2025 betrifft nur den italienischen Text (AS 2025 699).
+[^74]: SR 455.1
 [^75]: Eingefügt durch Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
-[^76]: SR 910.13
-[^77]: Eingefügt durch Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^76]: Eingefügt durch Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^77]: SR 910.13
 [^78]: Eingefügt durch Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
 [^79]: Eingefügt durch Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
-[^80]: SR 910.1
-[^81]: SR 916.40
-[^82]: Fassung gemäss Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^80]: Eingefügt durch Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^81]: SR 910.1
+[^82]: SR 916.40
 [^83]: Fassung gemäss Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
-[^84]: Ausdruck gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^85]: Eingefügt durch Ziff. I 6 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
-[^86]: Eingefügt durch Ziff. II 19 der V vom 2. Feb. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^87]: SR 172.010
-[^88]: Eingefügt durch Ziff. I 28 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
-[^89]: SR 510.620
-[^90]: Eingefügt durch Anhang 2 Ziff. 14 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^91]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^92]: [AS 1971 848]
-[^93]: Die Änderungen können unter AS 1988 517 konsultiert werden.
-[^94]: Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 15. Juli 2012 (AS 2012 3683).
-[^95]: AS 2025 12
-[^96]: SR 455.1
+[^84]: Fassung gemäss Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^85]: Ausdruck gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^86]: Eingefügt durch Ziff. I 6 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
+[^87]: Eingefügt durch Ziff. II 19 der V vom 2. Feb. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^88]: SR 172.010
+[^89]: Eingefügt durch Ziff. I 28 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+[^90]: SR 510.620
+[^91]: Eingefügt durch Anhang 2 Ziff. 14 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^92]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
+[^93]: [AS 1971 848]
+[^94]: Die Änderungen können unter AS 1988 517 konsultiert werden.
+[^95]: Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 15. Juli 2012 (AS 2012 3683).
+[^96]: AS 2025 12
+[^97]: SR 455.1
