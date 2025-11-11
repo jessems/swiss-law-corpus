@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et oiseaux sauvages (Ordonnance sur la chasse, OChP)"
 short: "OChP"
 lang: "fr"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20250201-fr-xml-2.xml"
+version: "2025-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20251112/fr/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20251112-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la chasse et la protection des mammifères <br>et oiseaux sauv
 
 (Ordonnance sur la chasse, OChP)
 
-du 29 février 1988 (État le 1<sup>er</sup> février 2025)
+du 29 février 1988 (État le 12 novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -555,7 +555,7 @@ Une clôture de protection des troupeaux est considérée comme posée et entret
 
 L’OFEV évalue individuellement l’aptitude des chiens à protéger les troupeaux; les chiens doivent être âgés d’au moins 18 mois. Pour réussir l’évaluation, le chien doit répondre aux exigences suivantes:
 
-- a. il a été socialisé à l’homme et aux animaux et habitué aux situations se produisant dans son environnement en conformité avec son emploi (art. 73, al. 1, OPAn[^75]); il est contrôlable par son détenteur;
+- a.[^75] il a été socialisé à l’homme et aux animaux et habitué aux situations se produisant dans son environnement en conformité avec son emploi (art. 73, al. 1, OPAn[^76]); il est contrôlable par son détenteur;
 - b. il agit de manière autonome près du troupeau d’animaux de rente lors de son emploi et adopte un comportement de défense approprié et différencié, conforme au but de son emploi au sens de l’al. 1, lorsque des personnes et des animaux intrus s’approchent du troupeau;
 - c. il ne présente pas de comportement d’agression supérieur à la norme à l’égard de l’homme (art. 79 OPAn).
 
@@ -570,11 +570,11 @@ Les chiens de protection des troupeaux sont employés dans les règles de l’ar
 
 <sup>6</sup> Les cantons veillent à ce que les zones d’emploi des chiens reconnus de protection des troupeaux traversées par des chemins pour piétons et des chemins de randonnée pédestre soient signalisées de manière appropriée. Ils communiquent à l’OFEV chaque année le 15 avril au plus tard les zones d’emploi prévues des chiens reconnus de protection des troupeaux dans la région d’estivage; l’Office fédéral de topographie représente ces zones sur le géoportail de la Confédération.
 
-###### Art. 10e[^76] Contrôle de la protection des troupeaux et des ruchers
+###### Art. 10e[^77] Contrôle de la protection des troupeaux et des ruchers
 
 Les cantons contrôlent si les responsables d’exploitation de détention d’animaux et les apiculteurs appliquent les mesures de protection des troupeaux et des ruchers dans les règles de l’art conformément à l’art. 10*b*. Ils veillent à ce que les lacunes constatées soient rapidement comblées.
 
-###### Art. 10f[^77] Contributions de l’OFEV pour la prévention des dommages causés par les grands prédateurs
+###### Art. 10f[^78] Contributions de l’OFEV pour la prévention des dommages causés par les grands prédateurs
 
 <sup>1</sup>
 
@@ -591,10 +591,10 @@ Il répartit les moyens destinés à la participation aux coûts des mesures vis
 
 - a. la population de loups en Suisse;
 - b. l’effectif d’ovins et de caprins de plus d’un an sur la surface agricole utile d’une exploitation de base;
-- c. l’effectif estivé d’ovins et de caprins pour lesquels une contribution supplémentaire est versée en vertu de l’art. 47*b* OPD[^78];
+- c. l’effectif estivé d’ovins et de caprins pour lesquels une contribution supplémentaire est versée en vertu de l’art. 47*b* OPD[^79];
 - d. l’effectif de chiens reconnus de protection des troupeaux visés à l’art. 10*d*, al. 2.
 
-###### Art. 10g[^79] Mesures raisonnables de prévention des dommages causés par les castors et les loutres
+###### Art. 10g[^80] Mesures raisonnables de prévention des dommages causés par les castors et les loutres
 
 <sup>1</sup>
 
@@ -615,7 +615,7 @@ Dans les installations de pisciculture et les bassins de stockage, les mesures s
 - a. la pose de clôtures électriques;
 - b. d’autres mesures prises par les cantons.
 
-###### Art. 10h[^80] Contributions pour la prévention des dommages causés par les castors
+###### Art. 10h[^81] Contributions pour la prévention des dommages causés par les castors
 
 <sup>1</sup>
 
@@ -633,7 +633,7 @@ Afin de prévenir les dommages causés par des castors aux objets visés à l’
 
 <sup>3</sup> Elle participe à hauteur de 50 % au plus aux coûts si les mesures visées à l’al. 1 sont prises dans le cadre d’une planification cantonale au sens de l’al. 2.
 
-###### Art. 10i[^81] Système d’information et de documentation sur les grands prédateurs
+###### Art. 10i[^82] Système d’information et de documentation sur les grands prédateurs
 
 <sup>1</sup> L’OFEV exploite, en collaboration avec les cantons, un système d’information et de documentation sur les grands prédateurs (GRIDS), qui sert en particulier à l’indemnisation des attaques d’animaux de rente, à la mise en œuvre de mesures de régulation, à la prise de décision concernant les tirs individuels et à la tenue de statistiques sur les dommages.
 
@@ -651,11 +651,11 @@ Les cantons saisissent dans le GRIDS les données requises en vertu de l’al. 1
 
 Le GRIDS est relié aux systèmes d’information suivants:
 
-- a. système d’information sur la politique agricole (SIPA) visé à l’art. 165*c* de la loi du 29 avril 1998 sur l’agriculture[^82];
-- b. banque de données sur les chiens (AMICUS) visée à l’art. 30, al. 2, LFE[^83];
+- a. système d’information sur la politique agricole (SIPA) visé à l’art. 165*c* de la loi du 29 avril 1998 sur l’agriculture[^83];
+- b. banque de données sur les chiens (AMICUS) visée à l’art. 30, al. 2, LFE[^84];
 - c. banque de données sur le trafic des animaux (BDTA) visée à l’art. 45*b* LFE.
 
-# Chapitre 4 Recherche, documentation et conseil[^84]
+# Chapitre 4 Recherche, documentation et conseil[^85]
 
 ###### Art. 11 Recherche sur les mammifères et oiseaux sauvages
 
@@ -665,7 +665,7 @@ Le GRIDS est relié aux systèmes d’information suivants:
 
 <sup>3</sup> Pour le soutien de recherches scientifiques, l’OFEV peut, avec l’accord des autorités cantonales de la chasse, faire appel à des organes de surveillance de la chasse ou à des titulaires d’une autorisation de chasser.
 
-###### Art. 12[^85] Centre suisse de recherche, de documentation et de conseil sur la gestion de la faune sauvage
+###### Art. 12[^86] Centre suisse de recherche, de documentation et de conseil sur la gestion de la faune sauvage
 
 <sup>1</sup> L’OFEV gère le Centre suisse de recherche, de documentation et de conseil sur la gestion de la faune sauvage.
 
@@ -709,15 +709,15 @@ Le montant minimal de la couverture de l’assurance responsabilité civile est 
 
 # Chapitre 6 Exécution
 
-###### Art. 15 Exécution de la loi sur la chasse[^86] par les cantons
+###### Art. 15 Exécution de la loi sur la chasse[^87] par les cantons
 
 <sup>1</sup> Les cantons édictent des dispositions d’exécution dans un délai de cinq ans à dater de l’entrée en vigueur de la loi sur la chasse.
 
-<sup>2</sup> Ils tiennent compte, dans leurs plans directeurs et leurs plans d’affectation, des besoins de la protection des espèces et des biotopes.[^87]
+<sup>2</sup> Ils tiennent compte, dans leurs plans directeurs et leurs plans d’affectation, des besoins de la protection des espèces et des biotopes.[^88]
 
-###### Art. 15a[^88] Exécution de la loi sur la chasse par la Confédération
+###### Art. 15a[^89] Exécution de la loi sur la chasse par la Confédération
 
-Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. Elles consultent les cantons avant de rendre leur décision. La collaboration de l’OFEV est régie par les art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^89].
+Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. Elles consultent les cantons avant de rendre leur décision. La collaboration de l’OFEV est régie par les art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^90].
 
 ###### Art. 16 Statistique fédérale de la chasse
 
@@ -733,11 +733,11 @@ L’OFEV remet chaque année aux cantons une liste des personnes auxquelles l’
 
 <sup>1</sup> La surveillance de l’exécution de la loi sur la chasse incombe à l’OFEV.
 
-<sup>2</sup> Il prend les décisions citées aux art. 10, al. 1 et 3, et 11, al. 1.[^90]
+<sup>2</sup> Il prend les décisions citées aux art. 10, al. 1 et 3, et 11, al. 1.[^91]
 
-<sup>3</sup> Il prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^91].[^92]
+<sup>3</sup> Il prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^92].[^93]
 
-###### Art. 18<sup>bis</sup>[^93] Modification des listes aux annexes 1 et 2
+###### Art. 18<sup>bis</sup>[^94] Modification des listes aux annexes 1 et 2
 
 Le Département adapte les listes aux annexes 1 et 2 après avoir entendu les services fédéraux et milieux concernés, s’il a connaissance de nouvelles découvertes sur l’aspect envahissant d’espèces animales ou sur leur expansion naturelle.
 
@@ -745,19 +745,19 @@ Le Département adapte les listes aux annexes 1 et 2 après avoir entendu les se
 
 ###### Art. 19 Abrogation du droit en vigueur
 
-L’ordonnance d’exécution de la loi fédérale du 7 juin 1971[^94] sur la chasse et la protection des oiseaux est abrogée.
+L’ordonnance d’exécution de la loi fédérale du 7 juin 1971[^95] sur la chasse et la protection des oiseaux est abrogée.
 
 ###### Art. 20 Modification du droit en vigueur
 
-…[^95]
+…[^96]
 
-###### Art. 21[^96]
+###### Art. 21[^97]
 
 ###### Art. 22 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 1988.
 
-# Disposition transitoire relative à la modification du 13 décembre 2024[^97]
+# Disposition transitoire relative à la modification du 13 décembre 2024[^98]
 
 Jusqu’au 31 décembre 2029, les munitions à balles contenant du plomb restent autorisées pour les calibres à partir de 6 mm.
 
@@ -790,7 +790,7 @@ Annexe 1
 | Cygnus atratus | Cygne noir |
 | Myiopsitta monachus | Perruche moine |
 | Psittacula krameri | Perruche à collier |
-|  | Hybrides d’animaux sauvages et domestiques assimilés à des animaux sauvages selon l’art. 86 de l’ordonnance du 23 avril 2008 sur la protection des animaux[^98]. |
+|  | Hybrides d’animaux sauvages et domestiques assimilés à des animaux sauvages selon l’art. 86 de l’ordonnance du 23 avril 2008 sur la protection des animaux[^99]. |
 
 Annexe 2
 
@@ -1309,27 +1309,28 @@ Annexe 4
 [^72]: Introduit par le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
 [^73]: Introduit par le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
 [^74]: RS 916.40
-[^75]: RS 455.1
-[^76]: Introduit par le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^75]: Erratum du 12 nov. 2025, ne concerne que le texte italien (RO 2025 699).
+[^76]: RS 455.1
 [^77]: Introduit par le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
-[^78]: RS 910.13
-[^79]: Introduit par le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^78]: Introduit par le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^79]: RS 910.13
 [^80]: Introduit par le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
 [^81]: Introduit par le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
-[^82]: RS 910.1
-[^83]: RS 916.40
-[^84]: Nouvelle teneur selon le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^82]: Introduit par le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^83]: RS 910.1
+[^84]: RS 916.40
 [^85]: Nouvelle teneur selon le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
-[^86]: Nouvelle expression selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683). Il est tenu compte de cette mod. dans tout le texte.
-[^87]: Introduit par le ch. I 6 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
-[^88]: Introduit par le ch. II 19 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^89]: RS 172.010
-[^90]: Introduit par le ch. I 28 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
-[^91]: RS 510.620
-[^92]: Introduit par l’annexe 2 ch. 14 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
-[^93]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^94]: [RO 1971 850]
-[^95]: Les mod. peuvent être consultées au RO 1988 517.
-[^96]: Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
-[^97]: RO 2025 12
-[^98]: RS 455.1
+[^86]: Nouvelle teneur selon le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^87]: Nouvelle expression selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683). Il est tenu compte de cette mod. dans tout le texte.
+[^88]: Introduit par le ch. I 6 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
+[^89]: Introduit par le ch. II 19 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^90]: RS 172.010
+[^91]: Introduit par le ch. I 28 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
+[^92]: RS 510.620
+[^93]: Introduit par l’annexe 2 ch. 14 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^94]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^95]: [RO 1971 850]
+[^96]: Les mod. peuvent être consultées au RO 1988 517.
+[^97]: Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
+[^98]: RO 2025 12
+[^99]: RS 455.1
