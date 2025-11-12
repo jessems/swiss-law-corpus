@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/683"
 title: "Verordnung des BLV vom 6. November 2025 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2025-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251106/de/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251106-de-xml.xml"
+version: "2025-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251113/de/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251113-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza
 
-vom 6. November 2025 (Stand am 6. November 2025)
+vom 6. November 2025 (Stand am 13. November 2025)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -91,7 +91,7 @@ Sie müssen:
 
 ###### Art. 9 Massnahmen der Tierhalterinnen und Tierhalter in den Beobachtungsgebieten
 
-In den Beobachtungsgebieten müssen die Tierhalterinnen und Tierhalter, die 50 oder mehr Vögel halten, von denen mindestens ein Tier der Ordnungen Hühnervögel (*Galliformes*), Gänsevögel (*Anseriformes*) oder Laufvögel (S*truthioniformes*) gehört, die Massnahmen nach Artikel 7 treffen.
+In den Beobachtungsgebieten müssen die Tierhalterinnen und Tierhalter, die 50 oder mehr Vögel halten, von denen mindestens ein Tier der Ordnungen Hühnervögel (*Gal**liformes*), Gänsevögel (*Anseriformes*) oder Laufvögel (S*truthioniformes*) gehört, die Massnahmen nach Artikel 7 treffen.
 
 ###### Art. 10 Märkte und Ausstellungen in den Beobachtungsgebieten
 
@@ -156,9 +156,29 @@ Anhang 2
 
 Als Beobachtungsgebiete gelten in einem drei Kilometer breiten Streifen die Ufer der folgenden Gewässer:
 
+- – Aare, ab Ausfluss aus dem Bielersee bis Klingnau, einschliesslich des Naturschutzgebietes Häftli;
+- – Allondon, einschliesslich Rhone, ab Ausfluss aus dem Genfersee;
+- – Alter Rhein, von der Gemeinde St. Margrethen bis zur Mündung in den Bodensee;
+- – Baldeggersee;
 - – Bielersee, einschliesslich Zihlkanal;
+- – Bodensee-Obersee;
+- – Bodensee-Untersee;
+- – Genfersee;
+- – Greifensee;
+- – Hallwilersee;
+- – Klingnauer Stausee;
+- – Limmat;
 - – Murtensee;
-- – Neuenburgersee, einschliesslich Broye-Kanal.
+- – Neuenburgersee, einschliesslich Broye-Kanal;
+- – Pfäffikersee;
+- – Reuss, ab Ausfluss aus dem Vierwaldstättersee;
+- – Rhein, ab Ausfluss aus dem Bodensee bis Basel, einschliesslich der deutschen Enklave Büsingen im Kanton Schaffhausen;
+- – Sempachersee;
+- – Stausee Niederried;
+- – Vierwaldstättersee;
+- – Wohlensee;
+- – Zugersee;
+- – Zürichsee.
 
 [^1]: SR 916.40
 [^2]: SR 916.401
