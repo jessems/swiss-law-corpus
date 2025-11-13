@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.21"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.21/versions/2593/show_as_json"
+version: "2025-11-14"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.21/versions/2744/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19930"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Arbeitsverhältnis des Staatspersonals \*
 
 (Personalgesetz; PG)
 
-Vom 1. September 1994 (Stand 1. Januar 2024)
+Vom 1. September 1994 (Stand 14. November 2025)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>2</sup> Der Begriff «Kanton» wird in diesem Gesetz als Sammelbegriff für die Staatsverwaltung, die kantonalen Anstalten mit Ausnahme des Kantonsspitals, die Gerichte, die Datenschutzstelle, die Ombudsstelle sowie die kantonalen Schulen verwendet. \*
 
-<sup>3</sup> Der Kanton als Arbeitgeber wird, sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, durch den Regierungsrat vertreten, im Bereich der Justizverwaltung durch das Obergericht bzw. das Verwaltungsgericht, im Bereich der Datenschutzstelle durch die Datenschutzbeauftragte oder den Datenschutzbeauftragten, im Bereich der Ombudsstelle durch die Ombudsperson jeweils für die ihrer bzw. seiner Aufsicht unterstehenden Mitarbeiterinnen und Mitarbeiter. \*
+<sup>3</sup> Der Kanton als Arbeitgeber wird, sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, durch den Regierungsrat vertreten, im Bereich der Justizverwaltung durch das Obergericht bzw. das Verwaltungsgericht, im Bereich der Datenschutzstelle durch die Datenschutzbeauftragte oder den Datenschutzbeauftragten, im Bereich der Ombudsstelle durch die Ombudsperson, im Bereich der Zuger Pensionskasse durch den Vorstand jeweils für die ihrer bzw. seiner Aufsicht unterstehenden Mitarbeiterinnen und Mitarbeiter. \*
 
 <sup>4</sup> Der Regierungsrat kann seine gesetzlichen Zuständigkeiten, mit Ausnahme der Anstellung und Entlassung von Amtsleitenden, an die Direktionen delegieren und diese zur Subdelegation an die ihnen direkt Unterstellten ermächtigen, jedoch ohne Ermächtigung zur weiteren Subdelegation. Für das Obergericht und das Verwaltungsgericht gilt diese Regelung sinngemäss.[^2] [^3] \*
 
@@ -1092,6 +1092,8 @@ GS 24, 535
 | 27.10.2022 | 01.01.2024 | § 72 Abs. 12 | eingefügt | GS 2023/057 |
 | 29.02.2024 | 01.01.2024 | Ingress | geändert | GS 2024/031 |
 | 29.02.2024 | 01.01.2024 | § 44<sup>bis</sup> Abs. 5 | geändert | GS 2024/031 |
+| 28.08.2025 | 14.11.2025 | Ingress | geändert | GS 2025/048 |
+| 28.08.2025 | 14.11.2025 | § 1 Abs. 3 | geändert | GS 2025/048 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1103,10 +1105,12 @@ GS 24, 535
 | Ingress | 06.07.2017 | 01.01.2018 | geändert | GS 2017/036 |
 | Ingress | 22.02.2018 | 05.05.2018 | geändert | GS 2018/017 |
 | Ingress | 29.02.2024 | 01.01.2024 | geändert | GS 2024/031 |
+| Ingress | 28.08.2025 | 14.11.2025 | geändert | GS 2025/048 |
 | § 1 Abs. 2 | 27.05.2010 | 04.08.2010 | geändert | GS 30, 551 |
 | § 1 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 1 Abs. 3 | 27.05.2010 | 04.08.2010 | geändert | GS 30, 551 |
 | § 1 Abs. 3 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 1 Abs. 3 | 28.08.2025 | 14.11.2025 | geändert | GS 2025/048 |
 | § 1 Abs. 4 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
 | § 1 Abs. 4 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 | § 1 Abs. 4 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
