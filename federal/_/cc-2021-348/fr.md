@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/348"
 title: "Ordonnance du 4 juin 2021 concernant les prescriptions de sécurité pour les installations de transport par conduites (Ordonnance sur la sécurité des installations de transport par conduites, OSITC)"
 short: "OSITC"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2021-348-20250701-fr-xml.xml"
+version: "2025-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20251115/fr/xml/fedlex-data-admin-ch-eli-cc-2021-348-20251115-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>concernant les prescriptions de sécurité pour <br>les installat
 
 (Ordonnance sur la sécurité des installations de transport <br>par conduites, OSITC)
 
-du 4 juin 2021 (État le 1<sup>er</sup> juillet 2025)
+du 4 juin 2021 (État le 15 novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -631,14 +631,18 @@ Sont notamment considérées comme des règles techniques:
     - 2.2.5 directive C5 pour la planification, l’exécution et l’exploitation de la protection contre la corrosion des réservoirs en acier enterrés et des conduites associées, édition 2018;
 - 3.
   pour les gazoducs dont la pression de service maximale admissible est inférieure ou égale à 5 bar:
-  - 3.1 les directives suivantes de la Société suisse de l’industrie du gaz et des eaux (SSIGE)[^30];
+  - 3.1
+    les directives suivantes de l’Association pour l’eau, le gaz et la chaleur (SVGW)[^30]:
     - 3.1.1. G2: Directive sur les conduites, juin 2019,
     - 3.1.2. G7: Directive pour les installations de détente de gaz, septembre 2015,
     - 3.1.3. G11: Directive pour l’odorisation du gaz, avril 2006,
     - 3.1.4. G13: Directive pour l’injection des gaz renouvelables, mars 2016,
     - 3.1.5. G14: Directive; Saisie de données d’événements dommageables sur les réseaux de gaz, août 2020,
     - 3.1.6. G18: Directive pour la qualité du gaz, avril 2013,
-    - 3.1.7. G21: Directive; Exigences techniques envers l’organisation et la qualification des exploitants de réseau de gaz sous surveillance cantonale, mars 2013.
+    - 3.1.7. G21: Directive; Exigences techniques envers l’organisation et la qualification des exploitants de réseau de gaz sous surveillance cantonale, mars 2013;
+- 4.
+  pour les hydrogénoducs ne remplissant pas les conditions prévues à l’art. 3, al. 1, let. b, OITC:
+  - 4.1 la directive H2 de la SVGW sur les installations de transport par conduites d’hydrogène, 2025[^31].
 
 Annexe 2
 
@@ -648,7 +652,7 @@ Annexe 2
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^31]
+…[^32]
 
 [^1]: RS 746.1
 [^2]: RS 814.01
@@ -679,5 +683,6 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^27]: La directive peut être consultée gratuitement auprès de l’Office fédéral de l’énergie, Pulverstrasse 13, 3063 Ittigen. Elle peut être commandée, contre paiement, auprès de l’Inspection fédérale des pipelines, Richtistrasse 15, 8304 Wallisellen, ou par courriel à eri@svti.ch, ou consultée gratuitement sur Internet sous www.svti.ch > Inspection Fédérale des Pipelines > Prescriptions en vigueur.
 [^28]: La directive peut être commandée gratuitement auprès de l’Inspection fédérale des installations à courant fort ESTI, Luppmenstrasse 1, 8320 Fehraltorf, sur Internet sous www.esti.admin.ch > Directives ESTI ou par courriel à info@esti.admin.ch.
 [^29]: Les directives peuvent être commandées, contre paiement, auprès de la Société suisse de protection contre la corrosion, Technoparkstrasse 1, 8005 Zurich, sur Internet sous www.sgk.ch > Directives > ou par courriel à sgk@sgk.ch.
-[^30]: Les directives peuvent être commandées, contre paiement, auprès de la Société suisse de l’industrie du gaz et des eaux, Grütlistrasse 44, 8002 Zurich, sur Internet sous www.svgw.ch > Réglementation > entrer «gaz» dans la fenêtre de recherche ou par courriel à info@svgw.ch .
-[^31]: Les mod. peuvent être consultées au RO 2021 348.
+[^30]: La directive peut être consultée gratuitement auprès de l’Office fédéral de l’énergie, Pulverstrasse 13, 3063 Ittigen. Elle peut être commandée, contre paiement, auprès de l’Association pour l’eau, le gaz et la chaleur (SVGW), Grütlistrasse 44, 8002 Zurich, sur Internet à l’adresse www.svgw.ch > Réglementation > entrer «gaz» dans la fenêtre de recherche ou par courriel à info@svgw.ch .
+[^31]: La directive peut être consultée gratuitement auprès de l’Office fédéral de l’énergie, Pulverstrasse 13, 3063 Ittigen. Elle peut être commandée, contre paiement, auprès de l’Association pour l’eau, le gaz et la chaleur (SVGW), Grütlistrasse 44, 8002 Zurich, sur Internet à l’adresse www.svgw.ch > Réglementation > entrer «gaz» dans la fenêtre de recherche ou par courriel à info@svgw.ch .
+[^32]: Les mod. peuvent être consultées au RO 2021 348.
