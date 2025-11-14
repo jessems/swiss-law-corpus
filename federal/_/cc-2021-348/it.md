@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/348"
 title: "Ordinanza del 4 giugno 2021 sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (Ordinanza sulla sicurezza degli impianti di trasporto in condotta, OSITC)"
 short: "OSITC"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2021-348-20250701-it-xml.xml"
+version: "2025-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20251115/it/xml/fedlex-data-admin-ch-eli-cc-2021-348-20251115-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle prescrizioni di sicurezza per gli impianti <br>di trasporto i
 
 (Ordinanza sulla sicurezza degli impianti di trasporto in condotta, OSITC)
 
-del 4 giugno 2021 (Stato 1° luglio 2025)
+del 4 giugno 2021 (Stato 15 novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -632,14 +632,17 @@ Sono considerate regole della tecnica in particolare:
 - 3.
   per i gasdotti con pressione d’esercizio massima ammessa inferiore o uguale a 5 bar:
   - 3.1
-    le seguenti direttive emanate dalla Società svizzera dell’industria del gas e delle acque[^28]:
+    le seguenti direttive emanate dall’Associazione per l’acqua, il gas e il calore (SVGW)[^28]:
     - 3.1.1 G2: Condotte, giugno 2019,
     - 3.1.2 G7: Impianti di regolazione di pressione del gas, settembre 2015,
     - 3.1.3 G11: Odorizzazione del gas, aprile 2006,
     - 3.1.4 G13: Immissione di gas rinnovabili, marzo 2016,
     - 3.1.5 G14: Raccolta dati di incidenti sulle reti di gas, agosto 2020,
     - 3.1.6 G18: Proprietà del gas, aprile 2013,
-    - 3.1.7 G21: Requisiti per la qualificazione e l’organizzazione del comparto tecnico delle società di gestione di reti di distribuzione del gas sotto la sorveglianza dei cantoni, marzo 2013.
+    - 3.1.7 G21: Requisiti per la qualificazione e l’organizzazione del comparto tecnico delle società di gestione di reti di distribuzione del gas sotto la sorveglianza dei cantoni, marzo 2013;
+- 4.
+  per gli idrogenodotti che non soddisfano le condizioni di cui all’articolo 3 capoverso 1 lettera b OITC:
+  - 4.1 la direttiva H2 della SVGW sugli impianti di trasporto in condotta dell’idrogeno, 2025[^29].
 
 Allegato 2
 
@@ -649,13 +652,13 @@ Allegato 2
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^29]
+...[^30]
 
 [^1]: RS 746.1
 [^2]: RS 814.01
 [^3]: RS 746.11
 [^4]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 386).
-[^5]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 386).
+[^5]: Introdotto dalla cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 386).
 [^6]: RS 746.11
 [^7]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 386).
 [^8]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 386).
@@ -664,7 +667,7 @@ I seguenti atti normativi sono modificati come segue:
 [^11]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 768).
 [^12]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 386).
 [^13]: Lo standard minimo può essere ottenuto gratuitamente presso l’Ufficio federale dell’energia, Pulverstrasse 13, 3063 Ittigen. Può anche essere consultato gratuitamente sul sito dell’Associazione svizzera per l’acqua, il gas e il calore (SVGW) all’indirizzo www.svgw.ch > Shop > (inserire «G1008» nel campo di ricerca della pagina in tedesco o in francese) od ottenuto gratuitamente scrivendo un’e-mail a info@svgw.ch.
-[^14]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 386).
+[^14]: Introdotto dalla cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 386).
 [^15]: RS 746.11
 [^16]: Nuovo testo giusta l’all. n. 15 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
 [^17]: Introdotto dall’all. n. 15 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
@@ -675,8 +678,9 @@ I seguenti atti normativi sono modificati come segue:
 [^22]: RS 313.0
 [^23]: [RU 2007 1823; 2008 2745 all. n. 5; 2019 2205 all. n. 1]
 [^24]: RS 746.11
-[^25]: La direttiva può essere consultata gratuitamente presso l’Ufficio federale dell’energia, Pulverstrasse 13, 3063 Ittigen. Può anche essere richiesta a pagamento all’Ispettorato federale degli oleo- e gasdotti, Richtistrasse 15, 8304 Wallisellen oppure all’indirizzo e‑mail eri@svti.ch . Può essere scaricata gratuitamente all’indirizzo Internet: www.svti.ch > Ispettorato federale degli oleo- e gasdotti > Regolamenti in vigore.
+[^25]: Le direttive possono essere consultate gratuitamente presso l’Ufficio federale dell’energia, Pulverstrasse 13, 3063 Ittigen. Possono anche essere ordinat a pagamento all’Associazione per l’acqua, il gas e il calore (SVGW), Grütlistrasse 44, 8002 Zurigo, all’indirizzo Internet www.svgw.ch > Regolamentazione > inserire «gas» nel campo di ricerca oppure all’indirizzo e‑mail info@svgw.ch .
 [^26]: La direttiva può essere ordinata gratuitamente all’Ispettorato federale degli impianti a corrente forte, Luppmenstrasse 1, 8320 Fehraltorf, all’indirizzo Internet: www.esti.admin.ch > Documentazione > Direttive ESTI oppure all’indirizzo e-mail info@esti.admin.ch.
 [^27]: Le direttive possono essere ordinate a pagamento alla Società svizzera per la protezione contro la corrosione, Technoparkstrasse 1, 8005 Zurigo, all’indirizzo Internet www.sgk.ch > Directives oppure all’indirizzo e-mail sgk@sgk.ch (disponibili soltanto in tedesco, francese e inglese).
-[^28]: Le direttive possono essere ordinate a pagamento alla Società svizzera dell’industria del gas e delle acque, Grütlistrasse 44, 8002 Zurigo, all’indirizzo Internet: www.svgw > Regolamento/Shop > Direttive gas oppure all’indirizzo e-mail info@svgw.ch
-[^29]: Le mod. possono essere consultate alla RU 2021 348.
+[^28]: Le direttive possono essere consultate gratuitamente presso l’Ufficio federale dell’energia, Pulverstrasse 13, 3063 Ittigen. Possono anche essere ordinat a pagamento all’Associazione per l’acqua, il gas e il calore (SVGW), Grütlistrasse 44, 8002 Zurigo, all’indirizzo Internet www.svgw.ch > Regolamentazione > inserire «gas» nel campo di ricerca oppure all’indirizzo e‑mail info@svgw.ch .
+[^29]: La direttiva può essere consultata gratuitamente presso l’Ufficio federale dell’energia, Pulverstrasse 13, 3063 Ittigen. Può anche essere ordinata a pagamento all’Associazione per l’acqua, il gas e il calore (SVGW), Grütlistrasse 44, 8002 Zurigo, all’indirizzo Internet www.svgw.ch > Regolamentazione > inserire «gas» nel campo di ricerca oppure all’indirizzo e‑mail info@svgw.ch .
+[^30]: Le mod. possono essere consultate alla RU 2021 348.

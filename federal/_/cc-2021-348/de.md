@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/348"
 title: "Verordnung vom 4. Juni 2021 über Sicherheitsvorschriften für Rohrleitungsanlagen (Rohrleitungssicherheitsverordnung, RLSV)"
 short: "RLSV"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2021-348-20250701-de-xml.xml"
+version: "2025-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20251115/de/xml/fedlex-data-admin-ch-eli-cc-2021-348-20251115-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Sicherheitsvorschriften für Rohrleitungsanlagen
 
 (Rohrleitungssicherheitsverordnung, RLSV)
 
-vom 4. Juni 2021 (Stand am 1. Juli 2025)
+vom 4. Juni 2021 (Stand am 15. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -632,14 +632,17 @@ Als Regeln der Technik gelten insbesondere:
 - 3.
   für Gasleitungen mit einem maximal zulässigen Betriebsdruck bis und mit 5 bar:
   - 3.1
-    die folgenden Richtlinien des Schweizerischen Vereins des Gas- und Wasserfaches:[^29]
+    die folgenden Richtlinien des Fachverbands für Wasser, Gas und Wärme (SVGW)[^29]:
     - 3.1.1 G2: Rohrleitungen vom Juni 2019
     - 3.1.2 G7: Gasdruckregelanlagen vom September 2015
     - 3.1.3 G11: Odorierung vom April 2006
     - 3.1.4 G13: Einspeisung von erneuerbaren Gasen vom März 2016
     - 3.1.5 G14: Erfassung von Schadenereignissen an Gasnetzen vom August 2020
     - 3.1.6 G18: Gasbeschaffenheit vom April 2013
-    - 3.1.7 G21: Anforderungen an die Qualifikation und die Organisation des technischen Bereiches von Gasnetzbetreibern unter kantonaler Aufsicht vom März 2013.
+    - 3.1.7 G21: Anforderungen an die Qualifikation und die Organisation des technischen Bereiches von Gasnetzbetreibern unter kantonaler Aufsicht vom März 2013;
+- 4.
+  für Wasserstoffleitungen, die die Voraussetzungen nach Artikel 3 Absatz 1 Buchstabe b RLV nicht erfüllen:
+  - 4.1 die Richtlinie H2 des SVGW, Rohrleitungen für Wasserstoff, 2025[^30].
 
 Anhang 2
 
@@ -649,7 +652,7 @@ Anhang 2
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^30]
+…[^31]
 
 [^1]: SR 746.1
 [^2]: SR 814.01
@@ -663,7 +666,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^10]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 768).
 [^11]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 768).
 [^12]: Fassung gemäss Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 386).
-[^13]: Der Minimalstandard kann kostenlos bezogen werden beim Bundesamt für Energie, Pulverstrasse 13, 3063 Ittigen. Er kann beim Fachverband für Wasser, Gas und Wärme kostenlos abgerufen werden unter www.svgw.ch > Shop > Suchfeldeingabe «G1008» oder kostenlos bezogen werden per E-Mail an info@svgw.ch.
+[^13]: Der Minimalstandard kann kostenlos bezogen werden beim Bundesamt für Energie, Pulverstrasse 13, 3063 Ittigen. Er kann beim Fachverband für Wasser, Gas und Wärme kostenlos abgerufen werden unter: www.svgw.ch > Shop > Suchfeldeingabe «G1008» oder kostenlos bezogen werden per E-Mail an: info@svgw.ch .
 [^14]: Eingefügt durch Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 386).
 [^15]: SR 746.11
 [^16]: Fassung gemäss Anhang Ziff. 15 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
@@ -679,5 +682,6 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^26]: Die Richtlinie kann kostenlos eingesehen werden beim Bundesamt für Energie, Pulverstrasse 13, 3063 Ittigen. Sie kann gegen Bezahlung bezogen werden beim Eidgenössischen Rohrleitungsinspektorat, Richtistrasse 15, 8304 Wallisellen oder per E‑Mail an eri@svti.ch . Sie kann kostenlos abgerufen werden unter www.svti.ch > Eidg. Rohrleitungsinspektorat > Gültige Vorschriften.
 [^27]: Die Weisung kann kostenlos beim Eidgenössischen Starkstrominspektorat, Luppmenstrasse 1, 8320 Fehraltorf, im Internet unter www.esti.admin.ch > dokumentation > ESTI-Weisungen oder per E-Mail an info@esti.admin.ch bestellt werden.
 [^28]: Die Richtlinien können gegen Bezahlung bei der Schweizerischen Gesellschaft für Korrosionsschutz, Technoparkstrasse 1, 8005 Zürich, im Internet unter www.sgk.ch > Richtlinien oder per E-Mail an sgk@sgk.ch bestellt werden.
-[^29]: Die Richtlinien können gegen Bezahlung beim Schweizerischen Verein des Gas- und Wasserfaches, Grütlistrasse 44, 8002 Zürich, oder im Internet unter www.svgw.ch > Regelwerk > Suchfenster: «Gas» eingeben oder per E-Mail an info@svgw.ch bestellt werden.
-[^30]: Die Änderungen können unter AS 2021 348 konsultiert werden.
+[^29]: Die Richtlinie kann kostenlos eingesehen werden beim Bundesamt für Energie, Pulverstrasse 13, 3063 Ittigen. Sie kann kostenpflichtig bestellt werden beim Fachverband für Wasser, Gas und Wärme (SVGW), Grütlistrasse 44, 8002 Zürich, unter: www.svgw.ch > Regelwerk > im Suchfeld «Gas» eingeben, oder per E-Mail an: info@svgw.ch .
+[^30]: Die Richtlinie kann kostenlos eingesehen werden beim Bundesamt für Energie, Pulverstrasse 13, 3063 Ittigen. Sie kann kostenpflichtig bestellt werden beim Fachverband für Wasser, Gas und Wärme (SVGW), Grütlistrasse 44, 8002 Zürich, unter: www.svgw.ch > Regelwerk > im Suchfeld «Gas» eingeben, oder per E-Mail an: info@svgw.ch .
+[^31]: Die Änderungen können unter AS 2021 348 konsultiert werden.
