@@ -4,36 +4,34 @@ sr: "0.672.941.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/648"
 title: "Convenzione del 12 settembre 2013 tra la Confederazione Svizzera e l'Ungheria per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Protocollo)"
 lang: "it"
-version: "2014-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/648/20141109/it/xml/fedlex-data-admin-ch-eli-cc-2014-648-20141109-it-xml-2.xml"
+version: "2025-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/648/20251116/it/xml/fedlex-data-admin-ch-eli-cc-2014-648-20251116-it-xml.xml"
 format: "akn"
 ---
 
 0.672.941.81
 
-RU **2014** 3729; FF **2014** 85
+<sup></sup>RU **2014** 3729; FF **2014** 85
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione
 
 tra la Confederazione Svizzera e l’Ungheria per evitare le <br>doppie imposizioni in materia di imposte sul reddito e sul patrimonio
 
-Conclusa il 12 settembre 2013
+Conclusa il 12 settembre 2013<br>Approvata dall’Assemblea federale il 20 giugno 2014[^1]<br>Entrata in vigore mediante uno scambio di note il 9 novembre 2014
 
-Approvata dall’Assemblea federale il 20 giugno 2014[^2]
+(Stato 16 novembre 2025)
 
-Entrata in vigore mediante uno scambio di note il 9 novembre 2014
+Il Consiglio federale svizzero<br>e <br>il Governo dell’Ungheria,
 
-(Stato 9 novembre 2014)
+desiderosi di concludere una Convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio;
 
-Il Consiglio federale svizzero
+desiderosi di sviluppare ulteriormente le loro relazioni economiche e di approfondire la cooperazione in materia fiscale;
 
-e<br>il Governo dell’Ungheria
+nell’intento di evitare la doppia imposizione in materia di imposte sul reddito e sul patrimonio, senza creare opportunità di non imposizione o di imposizione ridotta mediante l’evasione o l’elusione fiscale (ivi incluse le strategie di abuso dei trattati fiscali [«treaty-shopping»] finalizzate a ottenere i benefici previsti dalla presente Convenzione a beneficio indiretto di residenti di Stati terzi),
 
-desiderosi di concludere una Convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio,
-
-hanno convenuto quanto segue:
+hanno convenuto quanto segue:[^2]
 
 ###### Art. 1 Soggetti
 
@@ -360,6 +358,17 @@ Per quanto concerne la Svizzera, la doppia imposizione sarà evitata nel modo se
 
 <sup>4.</sup> Le autorità competenti degli Stati contraenti possono conferire direttamente tra loro per giungere a un accordo ai sensi dei paragrafi precedenti e procedere anche a un colloquio nell’ambito di una commissione comune composta da esse stesse o da i loro rappresentanti.
 
+<sup>5.</sup>
+
+Se:
+
+- a) in virtù del paragrafo 1, una persona ha sottoposto un caso all’autorità competente di uno Stato contraente in quanto le misure adottate da uno o da entrambi gli Stati contraenti hanno comportato per tale persona un’imposizione non conforme alle disposizioni della presente Convenzione; e
+- b) le autorità competenti non sono in grado di giungere a una soluzione consensuale ai sensi del paragrafo 2 entro un periodo di tre anni dalla data in cui tutte le informazioni richieste dalle autorità competenti per il trattamento del caso sono state comunicate alle due autorità competenti,
+
+le questioni non risolte relative al caso sono sottoposte ad arbitrato, se la persona ne fa richiesta per scritto. Tuttavia, tali questioni non risolte non possono essere sottoposte a una procedura arbitrale se una decisione sulle stesse è già stata resa in sede giudiziaria o davanti a un tribunale amministrativo di uno dei due Stati. Se una persona direttamente interessata dal caso non accetta l’accordo amichevole che dà attuazione alla decisione arbitrale o se le autorità competenti e le persone direttamente interessate non concordano una soluzione diversa entro sei mesi dalla notifica della decisione arbitrale, tale decisione è vincolante per entrambi gli Stati contraenti e deve essere attuata indipendentemente dai termini previsti dalle loro legislazioni nazionali. Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità di applicazione del presente paragrafo.[^3]
+
+<sup>6.</sup> Gli Stati contraenti possono mettere a disposizione del collegio arbitrale costituito secondo il paragrafo 5 le informazioni necessarie per l’esecuzione della procedura arbitrale. I membri di questo collegio sono vincolati alle prescrizioni del segreto d’ufficio secondo l’articolo 26 paragrafo 2.[^4]
+
 ###### Art. 26 Scambio di informazioni
 
 <sup>1.</sup> Le autorità competenti degli Stati contraenti si scambiano le informazioni che sono verosimilmente rilevanti per l’applicazione delle disposizioni della presente Convenzione oppure per l’applicazione o l’esecuzione del diritto interno in materia d’imposte di ogni natura e denominazione riscosse per conto degli Stati contraenti, delle loro suddivisioni politiche o dei loro enti locali nella misura in cui l’imposizione prevista non è contraria alla Convenzione. Lo scambio di informazioni non è limitato dagli articoli 1 e 2.
@@ -391,6 +400,12 @@ Nonostante le disposizioni dell’articolo 4, ogni persona fisica che è membro 
 
 <sup>3.</sup> La Convenzione non si applica alle organizzazioni internazionali, ai loro organi o ai loro funzionari, né ai membri di una missione diplomatica, di un posto consolare o di una delegazione permanente di uno Stato terzo, qualora si trovino sul territorio di uno Stato contraente o non siano trattati, in materia di imposte sul reddito, come residenti dell’uno o dell’altro Stato contraente.
 
+###### Art. 27a[^5] Diritto ai benefici
+
+<sup>1.</sup> Nonostante le altre disposizioni della presente Convenzione, un beneficio ai sensi della presente Convenzione non è concesso in relazione a un elemento di reddito o di patrimonio se è ragionevole concludere, tenuto conto di tutti i fatti e di tutte le circostanze pertinenti, che l’ottenimento di tale beneficio era uno degli scopi principali di qualsiasi accordo, strumento o transazione che ha portato direttamente o indirettamente a tale beneficio, a meno che venga stabilito che la concessione di tale beneficio in dette circostanze sarebbe conforme all’oggetto e allo scopo delle pertinenti disposizioni della presente Convenzione.
+
+<sup>2.</sup> Qualora in virtù del paragrafo 1 a una persona non sia concesso un beneficio previsto dalla presente Convenzione, l’autorità competente dello Stato contraente che avrebbe altrimenti concesso tale beneficio deve considerare tale persona come avente diritto a questo o ad altri benefici in relazione a specifici elementi di reddito o di patrimonio, se essa conclude, su richiesta della persona interessata e dopo aver valutato i fatti e le circostanze determinanti, che tali benefici sarebbero stati concessi a tale persona o a un’altra persona in assenza dell’accordo, dello strumento o della transazione di cui al paragrafo 1. L’autorità competente dello Stato contraente a cui è stata presentata una richiesta ai sensi del presente paragrafo da parte di un residente dell’altro Stato contraente consulta l’autorità competente di detto altro Stato contraente prima di respingere la richiesta.
+
 ###### Art. 28 Entrata in vigore
 
 <sup>1.</sup> I due Stati contraenti si notificheranno vicendevolmente per via diplomatica che sono adempiuti i presupposti legali interni necessari all’entrata in vigore della presente Convenzione. La Convenzione entrerà in vigore il trentesimo giorno successivo alla data in cui perviene l’ultima notificazione.
@@ -402,7 +417,7 @@ La Convenzione si applicherà:
 - a) con riferimento alle imposte trattenute alla fonte, ai redditi pagati o accreditati il 1° gennaio dell’anno civile successivo all’entrata in vigore della Convenzione, o dopo tale data;
 - b) con riferimento alle altre imposte, agli anni o ai periodi fiscali che iniziano il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore della Convenzione, o dopo tale data;
 - c) per quanto concerne l’articolo 2 delle informazioni per i periodi o gli esercizi fiscali che iniziano il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore della Convenzione, o dopo tale data.
-- [tab] 3. Con l’entrata in vigore della presente Convenzione, la Convenzione tra la Confederazione Svizzera e la Repubblica Popolare Ungherese per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio e il suo Protocollo finale, firmati il 9 aprile 1981[^3] a Budapest sono abrogati. Tuttavia, le disposizioni della Convenzione del 1981 continueranno ad essere applicate agli anni e periodi fiscali terminati a decorrere dalla data in cui le disposizioni della presente Convenzione entrano in vigore.
+- [tab] 3. Con l’entrata in vigore della presente Convenzione, la Convenzione tra la Confederazione Svizzera e la Repubblica Popolare Ungherese per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio e il suo Protocollo finale, firmati il 9 aprile 1981[^6] a Budapest sono abrogati. Tuttavia, le disposizioni della Convenzione del 1981 continueranno ad essere applicate agli anni e periodi fiscali terminati a decorrere dalla data in cui le disposizioni della presente Convenzione entrano in vigore.
 
 ###### Art. 29 Denuncia
 
@@ -415,9 +430,8 @@ La presente Convenzione rimane in vigore sino alla denuncia da parte di uno Stat
 
 Fatto a Budapest, il 12 settembre 2013, in due esemplari in lingua tedesca, ungherese e inglese ciascun testo facente egualmente fede. In caso d’interpretazione divergente fra il testo tedesco e ungherese, prevarrà il testo inglese.
 
-| Per il<br>Consiglio federale svizzero: | Per il<br>Governo ungherese: |
+| Per il<br>Consiglio federale svizzero: Jean-François Paroz | Per il<br>Governo ungherese: Gábor Orbán |
 |---|---|
-| Jean-François Paroz | Gábor Orbán |
 
 Protocollo
 
@@ -425,22 +439,24 @@ Il Consiglio federale svizzero<br>e<br>il Governo d’Ungheria,
 
 all’atto della firma a Budapest, il 12 settembre 2013, della Convenzione tra i due Stati per evitare le doppie imposizioni in materia d’imposte sul reddito e sul patrimonio, hanno convenuto le seguenti disposizioni che formano parte integrante della Convenzione.
 
-1. Ad art. 3. par. 1 lett. h Resta inteso che l’espressione «istituzione di previdenza» comprende le seguenti istituzioni nonché tutte le istituzioni simili costituite sulla base delle leggi emanate dopo la firma del Protocollo:a) in Ungheria, tutte le istituzioni di previdenza secondo:(i) la legge LXXXII del 1997 sulle pensioni private e sui fondi pensione,(ii) la legge XCVI del 1993 sui Fondi di assicurazione volontari,(iii) la legge CXVII del 2007 sulla previdenza professionale e le istituzioni correlate,b) in Svizzera, tutti i piani e le istituzioni secondo:(i) la legge federale del 20 dicembre 1946[^4] su l’assicurazione per la vecchiaia e per i superstiti,(ii) la legge federale del 19 giugno 1959[^5] su l’assicurazione per l’invalidità,(iii) la legge federale del 6 ottobre 2006[^6] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità,(iv) legge federale del 25 giugno 1982[^7] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, comprese le istituzioni di previdenza non registrate che offrono piani di previdenza professionali, e le forme previdenziali riconosciute della previdenza individuale vincolata.
+1. Ad art. 3. par. 1 lett. h Resta inteso che l’espressione «istituzione di previdenza» comprende le seguenti istituzioni nonché tutte le istituzioni simili costituite sulla base delle leggi emanate dopo la firma del Protocollo:a) in Ungheria, tutte le istituzioni di previdenza secondo:(i) la legge LXXXII del 1997 sulle pensioni private e sui fondi pensione,(ii) la legge XCVI del 1993 sui Fondi di assicurazione volontari,(iii) la legge CXVII del 2007 sulla previdenza professionale e le istituzioni correlate,b) in Svizzera, tutti i piani e le istituzioni secondo:(i) la legge federale del 20 dicembre 1946[^7] su l’assicurazione per la vecchiaia e per i superstiti,(ii) la legge federale del 19 giugno 1959[^8] su l’assicurazione per l’invalidità,(iii) la legge federale del 6 ottobre 2006[^9] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità,(iv) legge federale del 25 giugno 1982[^10] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, comprese le istituzioni di previdenza non registrate che offrono piani di previdenza professionali, e le forme previdenziali riconosciute della previdenza individuale vincolata.
 
 2. Ad art. 4Con riferimento al paragrafo 1 dell’articolo 4, resta inteso che, l’espressione «residente di una Parte contraente» comprende: a) istituzioni di previdenza stabilite in questo Stato, e b) organizzazioni fondate e gestite esclusivamente per scopi religiosi, caritatevoli, scientifici, culturali, sportivi o educativi (o vari di questi scopi) e che sono residenti in uno Stato secondo la sua legislazione, nonostante il fatto che una parte o tutti i loro redditi o utili possano essere esenti da imposta secondo il diritto interno di questo Stato.
 
-3. Ad art. 10, 11, 12 e 13 par. 4 lett. bGli articoli 10, 11, 12 e la lettera b del paragrafo 4 dell’articolo 13 non sono applicabili se una persona o più persone attuano un’operazione o una sequenza di operazioni concernenti azioni o altri diritti, crediti o diritti in relazione a dividendi, interessi e canoni pagati o in relazione all’alienazione secondo la lettera b del paragrafo 4 dell’articolo 13, con lo scopo principale di beneficiare dei vantaggi di cui agli articoli 10, 11, 12 e alla lettera b del paragrafo 4 dell’articolo 13.
+3. Ad art. 18 Resta inteso che il termine «pensioni» di cui all’articolo 18 non comprende soltanto pagamenti ricorrenti, ma anche prestazioni forfettarie. Per quanto concerne la Svizzera, il termine «pensione» comprende anche pagamenti e forme previdenziali riconosciute della previdenza individuale vincolata equiparabili alla previdenza professionale secondo l’articolo 82 della legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.Per quanto concerne l’Ungheria, il termine «pensione» comprende anche pagamenti degli istituti di previdenza a condizione che si tratti di prestazioni di pensione.
 
-4. Ad art. 18 Resta inteso che il termine «pensioni» di cui all’articolo 18 non comprende soltanto pagamenti ricorrenti, ma anche prestazioni forfettarie. Per quanto concerne la Svizzera, il termine «pensione» comprende anche pagamenti e forme previdenziali riconosciute della previdenza individuale vincolata equiparabili alla previdenza professionale secondo l’articolo 82 della legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.Per quanto concerne l’Ungheria, il termine «pensione» comprende anche pagamenti degli istituti di previdenza a condizione che si tratti di prestazioni di pensione.
+4. Ad art. 25Se dopo la firma della presente Convenzione, l’Ungheria conviene l’introduzione di una una clausola arbitrale in una convenzione per evitare le doppie imposizioni con uno Stato terzo, le autorità competenti dell’Ungheria e della Svizzera avvieranno appena possibile i negoziati in vista di concludere un Protocollo di modifica concernente l’introduzione di una clausola arbitrale nella presente Convenzione.
 
-5. Ad art. 25Se dopo la firma della presente Convenzione, l’Ungheria conviene l’introduzione di una una clausola arbitrale in una convenzione per evitare le doppie imposizioni con uno Stato terzo, le autorità competenti dell’Ungheria e della Svizzera avvieranno appena possibile i negoziati in vista di concludere un Protocollo di modifica concernente l’introduzione di una clausola arbitrale nella presente Convenzione.
+5. Ad art. 26a) Resta inteso che lo Stato richiedente deve sfruttare tutte le fonti d’informazione abituali previste dalla sua procedura fiscale interna prima di richiedere informazioni.b) Resta inteso che le autorità fiscali dello Stato richiedente forniscono le seguenti informazioni alle autorità fiscali dello Stato richiesto quando presentano una richiesta di informazioni secondo l’articolo 26 della Convenzione:(i) l’identità della persona oggetto del controllo o dell’inchiesta;(ii) il periodo oggetto della domanda;(iii) la descrizione delle informazioni richieste, nonché indicazioni sulla forma nella quale lo Stato richiedente desidera ricevere tali informazioni dallo Stato richiesto;(iv) lo scopo fiscale per cui le informazioni sono richieste;(v) se sono noti, il nome e l’indirizzo del detentore presunto delle informazioni richieste.Resta inteso che il riferimento a informazioni «verosimilmente pertinenti» ha lo scopo di garantire uno scambio di informazioni in ambito fiscale il più ampio possibile, senza tuttavia consentire agli Stati contraenti di intraprendere una ricerca generalizzata e indiscriminata di informazioni («fishing expedition») o di domandare informazioni la cui rilevanza in merito agli affari fiscali di un determinato contribuente non è verosimile. c) Sebbene la lettera b preveda importanti requisiti di tecnica procedurale volti a impedire la «fishing expedition», essa non deve essere interpretata in modo da ostacolare uno scambio effettivo di informazioni.d) Resta inoltre inteso che, sulla base dell’articolo 26, gli Stati contraenti non sono tenuti a procedere a uno scambio di informazioni spontaneo o automatico.e) Resta inteso che, prima della trasmissione delle informazioni allo Stato richiedente, nel caso di uno scambio di informazioni si applicano nello Stato richiesto le norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre inteso che questa disposizione serve a garantire al contribuente una procedura regolare e non mira a ostacolare o ritardare indebitamente gli scambi effettivi di informazioni.*6*. Resta inteso che le disposizioni della Convenzione non impediscono agli Stati contraenti di attuare le disposizioni del diritto interno sull’imposizione minima dei grandi gruppi di imprese multinazionali adottate sulla base delle norme tipo globali in materia di lotta all’erosione della base imponibile e al trasferimento degli utili (secondo pilastro) emanate dall’«Inclusive Framework on Base Erosion and Profit Shifting» dell’Organizzazione per la cooperazione e lo sviluppo economici e del G20.Fatto a Budapest, il 12 settembre 2013, in due esemplari in lingua tedesca, ungherese e inglese ciascun testo facente egualmente fede. In caso d’interpretazione divergente fra il testo tedesco e ungherese, prevarrà il testo inglese. Per il<br>Consiglio federale svizzero: Jean-François Paroz Per il<br>Governo ungherese: Gábor Orbán Art. V par. 2 e 3 del Protocollo del 12 luglio 2024[^11]1.I due Stati contraenti si notificano per via diplomatica che sono adempiuti i presupposti legali interni necessari all’entrata in vigore del presente Protocollo.2.Il Protocollo entra in vigore alla data in cui perviene l’ultima notificazione. Esso si applica:a) con riferimento alle imposte trattenute alla fonte, ai redditi pagati o accreditati il 1° gennaio dell’anno civile successivo all’entrata in vigore del Protocollo, o dopo tale data;b) con riferimento alle altre imposte, agli anni fiscali che iniziano il 1° gennaio dell’anno civile successivo all’entrata in vigore del presente Protocollo, o dopo tale data.3.Nonostante le disposizioni del paragrafo 2, le modifiche previste agli articoli II e IV del presente Protocollo sono applicabili dalla data dell’entrata in vigore del presente Protocollo indipendentemente dal periodo fiscale a cui i fatti fanno riferimento.
 
-6. Ad art. 26a) Resta inteso che lo Stato richiedente deve sfruttare tutte le fonti d’informazione abituali previste dalla sua procedura fiscale interna prima di richiedere informazioni.b) Resta inteso che le autorità fiscali dello Stato richiedente forniscono le seguenti informazioni alle autorità fiscali dello Stato richiesto quando presentano una richiesta di informazioni secondo l’articolo 26 della Convenzione:(i) l’identità della persona oggetto del controllo o dell’inchiesta;(ii) il periodo oggetto della domanda;(iii) la descrizione delle informazioni richieste, nonché indicazioni sulla forma nella quale lo Stato richiedente desidera ricevere tali informazioni dallo Stato richiesto;(iv) lo scopo fiscale per cui le informazioni sono richieste;(v) se sono noti, il nome e l’indirizzo del detentore presunto delle informazioni richieste.Resta inteso che il riferimento a informazioni «verosimilmente pertinenti» ha lo scopo di garantire uno scambio di informazioni in ambito fiscale il più ampio possibile, senza tuttavia consentire agli Stati contraenti di intraprendere una ricerca generalizzata e indiscriminata di informazioni («fishing expedition») o di domandare informazioni la cui rilevanza in merito agli affari fiscali di un determinato contribuente non è verosimile. c) Sebbene la lettera b preveda importanti requisiti di tecnica procedurale volti a impedire la «fishing expedition», essa non deve essere interpretata in modo da ostacolare uno scambio effettivo di informazioni.d) Resta inoltre inteso che, sulla base dell’articolo 26, gli Stati contraenti non sono tenuti a procedere a uno scambio di informazioni spontaneo o automatico.e) Resta inteso che, prima della trasmissione delle informazioni allo Stato richiedente, nel caso di uno scambio di informazioni si applicano nello Stato richiesto le norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre inteso che questa disposizione serve a garantire al contribuente una procedura regolare e non mira a ostacolare o ritardare indebitamente gli scambi effettivi di informazioni.Fatto a Budapest, il 12 settembre 2013, in due esemplari in lingua tedesca, ungherese e inglese ciascun testo facente egualmente fede. In caso d’interpretazione divergente fra il testo tedesco e ungherese, prevarrà il testo inglese.Per il<br>Consiglio federale svizzero:Per il<br>Governo dell’Ungheria:Jean-François ParozGábor Orbán
-
-[^1]: Dal testo originale tedesco.
-[^2]: RU 2014 3727
-[^3]: [RU 1982 904]
-[^4]: RS 831.10
-[^5]: RS 831.20
-[^6]: RS 831.30
-[^7]: RS 831.40
+[^1]: RU 2014 3727
+[^2]: Nuovo testo giusta l’art. I del Prot. del 12 lug. 2024, approvato dall’AF 20 giu. 2025, in vigore dal 16 nov. 2025 (RU 2025 768, 767; FF 2024 3064).
+[^3]: Introdotto dall’art. II del Prot. del 12 lug. 2024, approvato dall’AF il 20 giu. 2025, in vigore dal 16 nov. 2025 (RU 2025 768, 767; FF 2024 3064).
+[^4]: Introdotto dall’art. II del Prot. del 12 lug. 2024, approvato dall’AF il 20 giu. 2025, in vigore dal 16 nov. 2025 (RU 2025 768, 767; FF 2024 3064).
+[^5]: Introdotto dall’art. III par. 1 del Prot. del 12 lug. 2024, approvato dall’AF il 20 giu. 2025, in vigore dal 16 nov. 2025 (RU 2025 768, 767; FF 2024 3064).
+[^6]: [RU 1982 904]
+[^7]: RS 831.10
+[^8]: RS 831.20
+[^9]: RS 831.30
+[^10]: RS 831.40
+[^11]: RU 2025 768, 767; FF 2024 3064
