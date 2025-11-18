@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/246886/fr"
+version: "2025-11-19"
+source: "https://www.lexfind.ch/tolv/256310/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budg
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 19 novembre 2025
 
 Règlement sur la planification
 financière et le contrôle
@@ -317,7 +317,7 @@ Délais et procédure
 1 Les départements et autres entités sont responsables du suivi attentif, de l’évaluation et du contrôle des crédits
 budgétaires qui leur sont alloués. Ils doivent présenter les demandes de crédits supplémentaires sitôt qu’ils ont
 connaissance d’un dépassement éventuel.
-2 La commission des finances doit être saisie des demandes au plus tard au 1er décembre de l’exercice
+2 La commission des finances doit être saisie des demandes au plus tard au 1 er décembre de l’exercice
 concerné.
 3 Si des dépenses urgentes ou imprévisibles dûment justifiées doivent être engagées après le 1 er décembre de
 l’exercice concerné, la commission des finances peut encore en être saisie jusqu’au 31 janvier de l’année
@@ -369,7 +369,7 @@ f) les autres charges découlant de l’application des normes comptables. (11)
 4 Les crédits supplémentaires accordés depuis le dernier budget voté, à l'exception des reports de crédits
 accordés, sont ajoutés aux crédits budgétaires de l'année pour toutes les natures du périmètre d'application,
 sauf s'ils concernent des charges extraordinaires découlant d’une crise sanitaire de nature exceptionnelle. (11)
-5 La procédure d’application des douzièmes provisoires est validée par un arrêté du Conseil d’Etat.(11)
+5 La procédure d’application des douzièmes provisoires est validée par un arrêté du Conseil d’Etat. (11)
 Art. 26
 Exécution budgétaire sous le régime des douzièmes provisoires
 1 Le Conseil d’Etat peut engager les montants relevant de l’accomplissement de son activité ordinaire en
@@ -673,7 +673,8 @@ ANNEXE
 (13)
 
 Arborescence 2023-2028 des politiques publiques et des programmes, arrêtée en application de
-l’article 12, alinéa 1
+l’article 12, alinéa 1, et modifiée suite à l’élection complémentaire d’un membre du Conseil d'Etat du
+19 octobre 2025(15)
 A Autorités et gouvernance
 A01 Grand Conseil
 A02 Conseil d'Etat
@@ -684,13 +685,14 @@ A06 Cour des comptes
 B Etats-majors et prestations transversales
 B01 Etats-majors départementaux
 B02 Gestion transversale et départementale des ressources humaines
-B03 Gestion financière transversale et départementale et achats
 Source SILGENEVE PUBLIC, 10
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
+B03
 B04
 B05
 
+Gestion financière transversale et départementale et achats
 Gestion du patrimoine immobilier de l’Etat et logistique
 Systèmes d'information et du numérique
 
@@ -704,9 +706,8 @@ C06 Protection des personnes adultes sous curatelle
 D Culture, sport et loisirs
 D01 Culture
 D02 Sport et loisirs
-E Environnement et énergie
+E Environnement(15)
 E01 Protection de l'environnement
-E02 Energie
 E03 Gestion des eaux
 E04 Agriculture et nature
 F Formation
@@ -737,8 +738,8 @@ K Santé
 K01 Réseau de soins
 K02 Régulation et planification sanitaire
 K03 Sécurité sanitaire, promotion de la santé et prévention
-L Economie et emploi
-L01 Réinsertion des demandeurs d'emploi
+L Economie et emploi(15)
+L01 Emploi et employabilité
 Source SILGENEVE PUBLIC, 11
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
@@ -746,12 +747,14 @@ L02
 L03
 
 Régulation du marché du travail et du commerce
-Promotion économique et tourisme
+Economie
 
 M Mobilité
 M01 Transport et mobilité
 M02 Infrastructures routières et de transports publics
 M03 Admission à la circulation routière et à la navigation
+N Energie(15)
+N01 Energie
 
 RSG
 
@@ -777,7 +780,8 @@ phr. 1, 43/2, 43/3 (sous-note), 43/3 phr.
 43/2b, 43/3 phr. 1, 43/3b)
 8. a. : 27A
 9. n.t. : 5
-10. n.t. : annexe (sous-titre, lettres A, I, L)
+10. n.t. : annexe (sous-titre, lettre A, lettre I,
+lettre L)
 11. n. : (d. : 25/2-4 >> 25/3-5) 25/2;
 n.t. : 25/4
 12. n. : (d. : 21/3-6 >> 21/6-9) 21/3, 21/4,
@@ -787,6 +791,8 @@ n.t. : 21 (note), 21/2
 14. n.t. : rectification selon 7C/1, B 2 05 (6/2,
 21/4c 2°, 37/1a, 37/1b, 37/1c, 37/1d, 43/3
 (sous-note), 43/3 phr. 1)
+15. n. : annexe (lettre N);
+n.t. : annexe (sous-titre, lettre E, lettre L)
 
 Date
 d'adoption
@@ -819,11 +825,13 @@ vigueur
 18.12.2019
 19.08.2020
 30.04.2021
-01.12.2021
 
 21.12.2019
 26.08.2020
 05.05.2021
+
+01.12.2021
+
 08.12.2021
 
 14.12.2022
@@ -835,5 +843,9 @@ vigueur
 
 28.06.2023
 29.08.2023
+
+12.11.2025
+
+19.11.2025
 
 Source SILGENEVE PUBLIC, 12
