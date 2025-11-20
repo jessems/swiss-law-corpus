@@ -3,747 +3,262 @@ jurisdiction: "ZG"
 number: "154.223"
 title: "Reglement über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern"
 lang: "de"
-version: "2025-06-27"
-source: "https://www.lexfind.ch/tolv/253987/de"
+version: "2025-11-21"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.223/versions/2947/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20231"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 154.223
 
-Reglement
-über die Abgabe und Entschädigung von Arbeitskleidern
-und Sicherheitsausrüstung in der Direktion des Innern
-Vom 22. Dezember 2010 (Stand 27. Juni 2025)
+Reglement<br>über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern
+
+Vom 22. Dezember 2010 (Stand 21. November 2025)
 
 Die Direktion des Innern des Kantons Zug,
-gestützt auf § 9 der Verordnung über besondere Entschädigung (Entschädigungsverordnung) vom 10. August 20101),
+
+gestützt auf § 9 der Verordnung über besondere Entschädigung (Entschädigungsverordnung) vom 10. August 2010[^1],
+
 verfügt:
-§ 1
-Zweck
-1
-Dieses Reglement bezweckt, die Abgabe von Sicherheitsausrüstung und
-Arbeitskleidern sowie die Entschädigung für Sicherheitsausrüstung und
-Arbeitskleider, die nicht abgegeben, aber für die Verrichtung der Arbeit von
-Mitarbeitenden der Direktion des Innern notwendig sind, in den einzelnen
-Ämtern der Direktion des Innern festzulegen.
-§ 2
 
-Abgabe und Entschädigung von Sicherheitsausrüstung und
-Arbeitskleidern im Amt für Denkmalpflege und Archäologie
-1
-Für die Mitarbeitenden mit regelmässiger Feldarbeit werden vom Amt für
-Denkmalpflege und Archäologie je nach Bedarf Helme, Schutzbrillen, Ohrenschutz sowie Handschuhe zur Verfügung gestellt. Wenn diese Ausrüstungsgegenstände defekt sind, werden sie vom Amt für Denkmalpflege und
-Archäologie ersetzt. *
-2
-Spätestens nach Beendigung des Arbeitsverhältnisses sind diese Gegenstände dem Amt für Denkmalpflege und Archäologie zurückzugeben.
+###### § 1 Zweck
 
-1)
+<sup>1</sup> Dieses Reglement bezweckt, die Abgabe von Sicherheitsausrüstung und Arbeitskleidern sowie die Entschädigung für Sicherheitsausrüstung und Arbeitskleider, die nicht abgegeben, aber für die Verrichtung der Arbeit von Mitarbeitenden der Direktion des Innern notwendig sind, in den einzelnen Ämtern der Direktion des Innern festzulegen.
 
-BGS 154.221
+###### § 2 Abgabe und Entschädigung von Sicherheitsausrüstung und Arbeitskleidern im Amt für Denkmalpflege und Archäologie
+
+<sup>1</sup> Das Amt für Denkmalpflege und Archäologie stellt seinen Mitarbeitenden im Aussendienst die persönliche Schutzausrüstung und beschriftete Arbeitskleidung zur Verfügung. Die abgegebenen Ausrüstungsgegenstände dienen dem Gesundheitsschutz, der Arbeitssicherheit und der Erkennbarkeit als kantonale Mitarbeitende. \*
+
+<sup>2</sup> Die persönliche Schutzausrüstung richtet sich nach den Empfehlungen der SUVA und umfasst Sicherheitsschuhe der Klasse S3, Warnschutzkleidung sowie Helm, Gehörschutz, Atemschutz, Augenschutz, Handschuhe und Schnittschutzhosen. Sie wird denjenigen Mitarbeitenden zur Verfügung gestellt, die eine persönliche Schutzausrüstung für die auszuführende Tätigkeit tragen müssen. \*
+
+<sup>3</sup> Die abgegebene Menge an beschrifteter Arbeitskleidung deckt den üblichen Bedarf im Aussendienst und wird von den Abteilungsleitenden festgelegt. \*
+
+- a) \* …
+- b) \* …
+- c) \* …
+
+<sup>4</sup> Der Ersatz der abgegebenen persönlichen Schutzausrüstung und beschrifteten Arbeitskleidung richtet sich nach dem üblichen Bedarf und wird von den Abteilungsleitenden festgelegt. Bei vorsätzlich verursachten Schäden tragen die Mitarbeitenden die Ersatzkosten selbst. \*
+
+<sup>5</sup> Die Reinigung der abgegebenen persönlichen Schutzausrüstung und beschrifteten Arbeitskleidung obliegt den Mitarbeitenden. Eine Entschädigung für Reinigungskosten wird nicht gewährt. \*
+
+<sup>6</sup> Für nicht beschriftete Arbeitskleidung, welche die Mitarbeitenden auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen, können gegen Abgabe des Kauf- oder Reparaturbelegs und in Absprache mit den zuständigen Abteilungsleitenden Spesen geltend gemacht werden. Eine Entschädigung für Reinigungskosten wird nicht gewährt. \*
+
+<sup>7</sup> Bei Beendigung des Arbeitsverhältnisses sind die abgegebene persönliche Schutzausrüstung und die beschriftete Arbeitskleidung in gereinigtem Zustand an das Amt für Denkmalpflege und Archäologie zurückzugeben. \*
+
+<sup>8</sup> An Mitarbeitende in befristetem Arbeitsverhältnis (beispielsweise Aushilfen, Praktikantinnen und Praktikanten, Zivildienstleistende) kann je nach Umfang des geleisteten Einsatzes und in Absprache mit den zuständigen Abteilungsleitenden wie folgt eine monatliche Pauschalentschädigung ausbezahlt werden: \*
+
+- a) Fr. 40.– bei monatlich bis 70 Stunden Aussendienst;
+- b) Fr. 60.– bei monatlich 71 bis 120 Stunden Aussendienst;
+- c) Fr. 80.– bei monatlich ab 121 Studen Aussendienst.
+
+###### § 3 Abgabe und Entschädigung von Sicherheitsausrüstung und Arbeitskleidern im Amt für Wald und Wild \*
+
+<sup>1</sup> Für die Wildhüterinnen und Wildhüter sowie für die Fischereiaufseherinnen und Fischereiaufseher werden vom Amt für Wald und Wild je nach Bedarf die Bootsausrüstung bestehend aus Schwimmwesten und Schutzhelmen sowie die Schutzkleider für Helferinnen und Helfer bei der Elektrofischerei zur Verfügung gestellt. Wenn diese Ausrüstungsgegenstände defekt sind, werden sie vom Amt für Wald und Wild ersetzt. Nach Beendigung des Arbeitsverhältnisses sind diese Gegenstände dem Amt für Wald und Wild zurückzugeben. \*
+
+<sup>2</sup> Für die Arbeitskleidung und -schuhe sowie für weitere in Abs. 1 nicht aufgeführte Sicherheitsausrüstungsgegenstände und Arbeitskleidung, die von den Wildhüterinnen und Wildhütern sowie den Fischereiaufseherinnen und Fischereiaufsehern auf eigene Kosten angeschafft werden, wird eine Bekleidungs- und Schutzmittelpauschale von Fr. 960.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. \*
+
+<sup>3</sup> Forstwart-Lernende erhalten vom Amt für Wald und Wild vor Stellenantritt folgende Ausrüstungsgegenstände: \*
+
+- a) \* Die obligatorische Schutzausrüstung für Holzereiarbeiten gemäss den geltenden Richtlinien der SUVA und EKAS 2134:
+  -  einen Helm mit Gehör-, Gesichts- und Nackenschutz;
+  -  ein signalfarbenes Oberteil;
+  -  eine Arbeitshose mit Schnittschutz;
+  -  zwei Paar Arbeitsschuhe mit rutschhemmender Sohle und hohem Schaft;
+  -  zwei Paar Arbeitshandschuhe.
+- b) \* Hochsichtbare Arbeitskleider der Klasse 3 gemäss SN EN 20471 für Arbeiten im Bereich von Strassen:
+  -  eine Arbeitsbluse;
+  -  eine Arbeitshose mit Schnittschutz;
+  -  eine Arbeitshose ohne Schnittschutz.
+- c) \* Weitere Ausrüstungsgegenstände:
+  -  eine Arbeitshose ohne Schnittschutz;
+  -  einen Kapselgehörschutz;
+  -  eine signalfarbene Regenjacke, eine signalfarbene Regenhose und einen Regenhut.
+
+<sup>3a</sup> Ersatzmaterial für Helm, Gehör- und Gesichtsschutz wird nach Bedarf vom Arbeitsgeber zur Verfügung gestellt. \*
+
+<sup>3b</sup> Ab dem zweiten Lehrjahr erhalten Lernende eine jährliche Bekleidungs- und Schutzmittelpauschale von Fr. 1300.– für den Unterhalt oder Ersatz der oben genannten Schutzgegenstände. Die Lehrmeisterin oder der Lehrmeister ist dafür verantwortlich, dass die Forstwart-Lernenden die Sicherheitsausrüstung vorschriftsgemäss tragen. Die Ausrüstung muss stets in einwandfreiem Zustand und den Vorschriften entsprechend sein. \*
+
+<sup>4</sup> Die Forstwarte sind selbst für den einwandfreien Zustand ihrer persönlichen Schutzausrüstung verantwortlich. Für Arbeitskleidung, -schuhe sowie weitere notwendige Ausrüstungsgegenstände, die sie auf eigene Kosten anschaffen müssen, wird ihnen jährlich eine Bekleidungs- und Schutzmittelpauschale in Höhe von Fr. 1660.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. Die Qualität der Bekleidungs- und Schutzmittel muss den geltenden Vorgaben entsprechen. Die Kontrolle darüber obliegt dem Betriebsleiter. \*
+
+<sup>5</sup> Für die Arbeitskleidung, -schuhe sowie weitere Ausrüstungsgegenstände, die Försterinnen und Förster für ihre Tätigkeit benötigen, wird eine jährliche Bekleidungs- und Schutzmittelpauschale in Höhe von Fr. 1100.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. \*
+
+<sup>6</sup> Für die Arbeitskleidung, die Projektleiterinnen und Projektleiter sowie Abteilungsleiterinnen und Abteilungsleiter für ihre Tätigkeit benötigen, wird eine jährliche Bekleidungs- und Schutzmittelpauschale von Fr. 300.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. \*
+
+<sup>7</sup> Mitarbeitende, die im Rahmen ihrer Tätigkeit zur Tragung einheitlicher Berufskleidung verpflichtet sind, erhalten unabhängig vom Arbeitspensum eine zusätzliche Jahrespauschale von Fr. 200.–. Diese Pauschale wird gewährt, da sie für ihre Tätigkeit das gesamte Sortiment der Berufskleidung anschaffen müssen. \*
+
+<sup>8</sup> … \*
+
+<sup>9</sup> … \*
+
+<sup>10</sup> … \*
+
+###### § 4 Abgabe und Entschädigung von Sicherheitsausrüstung und Arbeitskleidern im Amt für Grundbuch und Geoinformation (AGG) \*
+
+<sup>1</sup> Für die Mitarbeitenden mit regelmässiger Feldarbeit werden vom Amt für Grundbuch und Geoinformation (AGG) Sicherheitsausrüstung und Arbeitskleider zur Verfügung gestellt. Die abgegebenen Ausrüstungsgegenstände dienen dem Schutz der Gesundheit, der Arbeitssicherheit in den Tätigkeitsbereichen sowie der Erkennbarkeit als kantonale Mitarbeitende bei Feldeinsätzen. \*
+
+<sup>2</sup> Die Sicherheitsausrüstung richtet sich nach den Empfehlungen der SUVA und umfasst Sicherheitsweste und Helm. Sie wird allen Mitarbeitenden abgegeben, die diese für ihre Tätigkeit tragen müssen. \*
+
+- a) \* …
+- b) \* …
+
+<sup>3</sup> Die Arbeitskleidung umfasst eine Regenjacke, Oberteile und feldtaugliche Hosen in Signalfarben. Die abgegebenen Mengen decken den normalen Bedarf beim üblichen Feldeinsatz und werden von der Leitung der Abteilung Vermessung bestimmt. \*
+
+<sup>4</sup> Die Mitarbeitenden reinigen die abgegebene Sicherheitsausrüstung und Arbeitskleider selbst. Für die Reinigung wird keine Entschädigung entrichtet. \*
+
+<sup>5</sup> Der Ersatz der abgegebenen Sicherheitsausrüstung und Arbeitskleider richtet sich nach dem üblichen Bedarf. Bei übermässiger Abnützung oder vorsätzlich verursachten Schäden haben die Mitarbeitenden für den Ersatz aufzukommen. \*
+
+<sup>6</sup> Für die Arbeitsschuhe und weitere Kleidung, welche die Mitarbeitenden mit regelmässiger Feldarbeit auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen - um ihre Arbeit verrichten zu können - wird diesen monatlich eine Pauschalentschädigung in der Höhe von Fr. 20.– ausgerichtet. \*
+
+###### § 5 Entschädigung von Sicherheitsausrüstung und Arbeitskleidern im Kantonalen Sozialamt \*
+
+<sup>1</sup> Für die vorgeschriebenen Sicherheitsschuhe und die Arbeitskleider, welche die Mitarbeitenden der Liegenschaften der Abteilung Soziale Dienste Asyl auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls ersetzen müssen, um ihre Arbeit verrichten zu können, wird diesen – ausgehend von einem Arbeitspensum von 100 % – monatlich eine Pauschalentschädigung in der Höhe von Fr. 50.– ausgerichtet. Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
+
+<sup>5</sup> … \*
+
+<sup>6</sup> … \*
+
+###### § 6 Pflicht zur Benutzung der Sicherheitsausrüstung und der Arbeitskleider
+
+<sup>1</sup> Die Mitarbeitenden der Direktion des Innern, denen Sicherheitsausrüstung und Arbeitskleider gemäss diesem Reglement abgegeben wird oder die Sicherheitsausrüstung und Arbeitskleider selbst anschaffen müssen und dafür gemäss diesem Reglement entschädigt werden, sind verpflichtet Sicherheitsausrüstung und Arbeitskleider bei der Ausführung der Arbeit zu benutzen, diese stets funktionstüchtig zu halten und bei defekten Gegenständen sofort für die Reparatur oder den Ersatz zu sorgen.
+
+###### § 7 \* …
+
+###### § 8 \* …
 
 GS 30, 845
 
-1
+# Änderungstabelle - Nach Beschluss
 
-154.223
-3
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 22.12.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 845 |
+| 02.10.2018 | 01.01.2019 | § 4 | Titel geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 4 Abs. 1 | geändert | GS 2018/060 |
+| 23.11.2021 | 04.12.2021 | § 2 Abs. 1 | geändert | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 2 Abs. 3 | geändert | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 3 | Titel geändert | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 3 Abs. 1 | geändert | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 3 Abs. 2 | geändert | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 3 Abs. 3 | geändert | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 3 Abs. 4 | eingefügt | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 3 Abs. 5 | eingefügt | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 3 Abs. 6 | eingefügt | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 3 Abs. 7 | eingefügt | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 3 Abs. 8 | eingefügt | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 3 Abs. 9 | eingefügt | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 3 Abs. 10 | eingefügt | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 5 | Titel geändert | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 5 Abs. 1 | geändert | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 5 Abs. 2 | aufgehoben | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 5 Abs. 3 | aufgehoben | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 5 Abs. 4 | aufgehoben | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 5 Abs. 5 | aufgehoben | GS 2021/062 |
+| 23.11.2021 | 04.12.2021 | § 5 Abs. 6 | aufgehoben | GS 2021/062 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 1 | geändert | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 2 | geändert | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 2, a) | aufgehoben | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 2, b) | aufgehoben | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 3 | eingefügt | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 4 | eingefügt | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 5 | eingefügt | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 4 Abs. 6 | eingefügt | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 7 | aufgehoben | GS 2023/073 |
+| 06.12.2023 | 08.12.2023 | § 8 | aufgehoben | GS 2023/073 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 1 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 2 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 3 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 3, a) | eingefügt | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 3, b) | eingefügt | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 3, c) | eingefügt | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 3a | eingefügt | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 3b | eingefügt | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 4 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 5 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 6 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 7 | geändert | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 8 | aufgehoben | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 9 | aufgehoben | GS 2025/020 |
+| 23.06.2025 | 27.06.2025 | § 3 Abs. 10 | aufgehoben | GS 2025/020 |
+| 13.11.2025 | 21.11.2025 | § 2 Abs. 1 | geändert | GS 2025/051 |
+| 13.11.2025 | 21.11.2025 | § 2 Abs. 2 | geändert | GS 2025/051 |
+| 13.11.2025 | 21.11.2025 | § 2 Abs. 3 | geändert | GS 2025/051 |
+| 13.11.2025 | 21.11.2025 | § 2 Abs. 3, a) | aufgehoben | GS 2025/051 |
+| 13.11.2025 | 21.11.2025 | § 2 Abs. 3, b) | aufgehoben | GS 2025/051 |
+| 13.11.2025 | 21.11.2025 | § 2 Abs. 3, c) | aufgehoben | GS 2025/051 |
+| 13.11.2025 | 21.11.2025 | § 2 Abs. 4 | eingefügt | GS 2025/051 |
+| 13.11.2025 | 21.11.2025 | § 2 Abs. 5 | eingefügt | GS 2025/051 |
+| 13.11.2025 | 21.11.2025 | § 2 Abs. 6 | eingefügt | GS 2025/051 |
+| 13.11.2025 | 21.11.2025 | § 2 Abs. 7 | eingefügt | GS 2025/051 |
+| 13.11.2025 | 21.11.2025 | § 2 Abs. 8 | eingefügt | GS 2025/051 |
 
-Für die Arbeitskleider und -schuhe sowie für weitere in Abs. 1 nicht aufgeführte Sicherheitsausrüstungsgegenstände und Arbeitskleider, welche die
-Mitarbeitenden mit regelmässiger Feldarbeit auf eigene Kosten anschaffen,
-reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre Arbeit verrichten zu können – werden diesen – je nach Umfang der
-durchschnittlich geleisteten Feldarbeit – monatlich folgende Pauschalentschädigungen ausgerichtet: *
-a) Fr. 40.– bei monatlich bis 70 Stunden Feldarbeit;
-b) Fr. 60.– bei monatlich 71 bis 120 Stunden Feldarbeit;
-c) Fr. 80.– bei monatlich ab 121 Stunden Feldarbeit.
-§ 3
+# Änderungstabelle - Nach Artikel
 
-Abgabe und Entschädigung von Sicherheitsausrüstung und
-Arbeitskleidern im Amt für Wald und Wild *
-1
-Für die Wildhüterinnen und Wildhüter sowie für die Fischereiaufseherinnen und Fischereiaufseher werden vom Amt für Wald und Wild je nach Bedarf die Bootsausrüstung bestehend aus Schwimmwesten und Schutzhelmen
-sowie die Schutzkleider für Helferinnen und Helfer bei der Elektrofischerei
-zur Verfügung gestellt. Wenn diese Ausrüstungsgegenstände defekt sind,
-werden sie vom Amt für Wald und Wild ersetzt. Nach Beendigung des
-Arbeitsverhältnisses sind diese Gegenstände dem Amt für Wald und Wild
-zurückzugeben. *
-2
-Für die Arbeitskleidung und -schuhe sowie für weitere in Abs. 1 nicht aufgeführte Sicherheitsausrüstungsgegenstände und Arbeitskleidung, die von
-den Wildhüterinnen und Wildhütern sowie den Fischereiaufseherinnen und
-Fischereiaufsehern auf eigene Kosten angeschafft werden, wird eine Bekleidungs- und Schutzmittelpauschale von Fr. 960.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. *
-3
-Forstwart-Lernende erhalten vom Amt für Wald und Wild vor Stellenantritt folgende Ausrüstungsgegenstände: *
-a) * Die obligatorische Schutzausrüstung für Holzereiarbeiten gemäss den
-geltenden Richtlinien der SUVA und EKAS 2134:
-1.
-einen Helm mit Gehör-, Gesichts- und Nackenschutz;
-2.
-ein signalfarbenes Oberteil;
-3.
-eine Arbeitshose mit Schnittschutz;
-4.
-zwei Paar Arbeitsschuhe mit rutschhemmender Sohle und hohem Schaft;
-5.
-zwei Paar Arbeitshandschuhe.
-b) * Hochsichtbare Arbeitskleider der Klasse 3 gemäss SN EN 20471 für
-Arbeiten im Bereich von Strassen:
-1.
-eine Arbeitsbluse;
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.12.2010 | 01.01.2011 | Erstfassung | GS 30, 845 |
+| § 2 Abs. 1 | 23.11.2021 | 04.12.2021 | geändert | GS 2021/062 |
+| § 2 Abs. 1 | 13.11.2025 | 21.11.2025 | geändert | GS 2025/051 |
+| § 2 Abs. 2 | 13.11.2025 | 21.11.2025 | geändert | GS 2025/051 |
+| § 2 Abs. 3 | 23.11.2021 | 04.12.2021 | geändert | GS 2021/062 |
+| § 2 Abs. 3 | 13.11.2025 | 21.11.2025 | geändert | GS 2025/051 |
+| § 2 Abs. 3, a) | 13.11.2025 | 21.11.2025 | aufgehoben | GS 2025/051 |
+| § 2 Abs. 3, b) | 13.11.2025 | 21.11.2025 | aufgehoben | GS 2025/051 |
+| § 2 Abs. 3, c) | 13.11.2025 | 21.11.2025 | aufgehoben | GS 2025/051 |
+| § 2 Abs. 4 | 13.11.2025 | 21.11.2025 | eingefügt | GS 2025/051 |
+| § 2 Abs. 5 | 13.11.2025 | 21.11.2025 | eingefügt | GS 2025/051 |
+| § 2 Abs. 6 | 13.11.2025 | 21.11.2025 | eingefügt | GS 2025/051 |
+| § 2 Abs. 7 | 13.11.2025 | 21.11.2025 | eingefügt | GS 2025/051 |
+| § 2 Abs. 8 | 13.11.2025 | 21.11.2025 | eingefügt | GS 2025/051 |
+| § 3 | 23.11.2021 | 04.12.2021 | Titel geändert | GS 2021/062 |
+| § 3 Abs. 1 | 23.11.2021 | 04.12.2021 | geändert | GS 2021/062 |
+| § 3 Abs. 1 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
+| § 3 Abs. 2 | 23.11.2021 | 04.12.2021 | geändert | GS 2021/062 |
+| § 3 Abs. 2 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
+| § 3 Abs. 3 | 23.11.2021 | 04.12.2021 | geändert | GS 2021/062 |
+| § 3 Abs. 3 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
+| § 3 Abs. 3, a) | 23.06.2025 | 27.06.2025 | eingefügt | GS 2025/020 |
+| § 3 Abs. 3, b) | 23.06.2025 | 27.06.2025 | eingefügt | GS 2025/020 |
+| § 3 Abs. 3, c) | 23.06.2025 | 27.06.2025 | eingefügt | GS 2025/020 |
+| § 3 Abs. 3a | 23.06.2025 | 27.06.2025 | eingefügt | GS 2025/020 |
+| § 3 Abs. 3b | 23.06.2025 | 27.06.2025 | eingefügt | GS 2025/020 |
+| § 3 Abs. 4 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 4 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
+| § 3 Abs. 5 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 5 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
+| § 3 Abs. 6 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 6 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
+| § 3 Abs. 7 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 7 | 23.06.2025 | 27.06.2025 | geändert | GS 2025/020 |
+| § 3 Abs. 8 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 8 | 23.06.2025 | 27.06.2025 | aufgehoben | GS 2025/020 |
+| § 3 Abs. 9 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 9 | 23.06.2025 | 27.06.2025 | aufgehoben | GS 2025/020 |
+| § 3 Abs. 10 | 23.11.2021 | 04.12.2021 | eingefügt | GS 2021/062 |
+| § 3 Abs. 10 | 23.06.2025 | 27.06.2025 | aufgehoben | GS 2025/020 |
+| § 4 | 02.10.2018 | 01.01.2019 | Titel geändert | GS 2018/060 |
+| § 4 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 4 Abs. 1 | 06.12.2023 | 08.12.2023 | geändert | GS 2023/073 |
+| § 4 Abs. 2 | 06.12.2023 | 08.12.2023 | geändert | GS 2023/073 |
+| § 4 Abs. 2, a) | 06.12.2023 | 08.12.2023 | aufgehoben | GS 2023/073 |
+| § 4 Abs. 2, b) | 06.12.2023 | 08.12.2023 | aufgehoben | GS 2023/073 |
+| § 4 Abs. 3 | 06.12.2023 | 08.12.2023 | eingefügt | GS 2023/073 |
+| § 4 Abs. 4 | 06.12.2023 | 08.12.2023 | eingefügt | GS 2023/073 |
+| § 4 Abs. 5 | 06.12.2023 | 08.12.2023 | eingefügt | GS 2023/073 |
+| § 4 Abs. 6 | 06.12.2023 | 08.12.2023 | eingefügt | GS 2023/073 |
+| § 5 | 23.11.2021 | 04.12.2021 | Titel geändert | GS 2021/062 |
+| § 5 Abs. 1 | 23.11.2021 | 04.12.2021 | geändert | GS 2021/062 |
+| § 5 Abs. 2 | 23.11.2021 | 04.12.2021 | aufgehoben | GS 2021/062 |
+| § 5 Abs. 3 | 23.11.2021 | 04.12.2021 | aufgehoben | GS 2021/062 |
+| § 5 Abs. 4 | 23.11.2021 | 04.12.2021 | aufgehoben | GS 2021/062 |
+| § 5 Abs. 5 | 23.11.2021 | 04.12.2021 | aufgehoben | GS 2021/062 |
+| § 5 Abs. 6 | 23.11.2021 | 04.12.2021 | aufgehoben | GS 2021/062 |
+| § 7 | 06.12.2023 | 08.12.2023 | aufgehoben | GS 2023/073 |
+| § 8 | 06.12.2023 | 08.12.2023 | aufgehoben | GS 2023/073 |
 
-154.223
-2.
-eine Arbeitshose mit Schnittschutz;
-3.
-eine Arbeitshose ohne Schnittschutz.
-c) * Weitere Ausrüstungsgegenstände:
-1.
-eine Arbeitshose ohne Schnittschutz;
-2.
-einen Kapselgehörschutz;
-3.
-eine signalfarbene Regenjacke, eine signalfarbene Regenhose
-und einen Regenhut.
-3a
-Ersatzmaterial für Helm, Gehör- und Gesichtsschutz wird nach Bedarf
-vom Arbeitsgeber zur Verfügung gestellt. *
-3b
-Ab dem zweiten Lehrjahr erhalten Lernende eine jährliche Bekleidungsund Schutzmittelpauschale von Fr. 1300.– für den Unterhalt oder Ersatz der
-oben genannten Schutzgegenstände. Die Lehrmeisterin oder der Lehrmeister ist dafür verantwortlich, dass die Forstwart-Lernenden die Sicherheitsausrüstung vorschriftsgemäss tragen. Die Ausrüstung muss stets in
-einwandfreiem Zustand und den Vorschriften entsprechend sein. *
-4
-Die Forstwarte sind selbst für den einwandfreien Zustand ihrer persönlichen Schutzausrüstung verantwortlich. Für Arbeitskleidung, -schuhe sowie
-weitere notwendige Ausrüstungsgegenstände, die sie auf eigene Kosten anschaffen müssen, wird ihnen jährlich eine Bekleidungs- und Schutzmittelpauschale in Höhe von Fr. 1660.– ausgerichtet. Bei Teilzeitarbeit wird diese
-Pauschale anteilig gekürzt. Die Qualität der Bekleidungs- und Schutzmittel
-muss den geltenden Vorgaben entsprechen. Die Kontrolle darüber obliegt
-dem Betriebsleiter. *
-5
-Für die Arbeitskleidung, -schuhe sowie weitere Ausrüstungsgegenstände,
-die Försterinnen und Förster für ihre Tätigkeit benötigen, wird eine jährliche Bekleidungs- und Schutzmittelpauschale in Höhe von Fr. 1100.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. *
-6
-Für die Arbeitskleidung, die Projektleiterinnen und Projektleiter sowie Abteilungsleiterinnen und Abteilungsleiter für ihre Tätigkeit benötigen, wird
-eine jährliche Bekleidungs- und Schutzmittelpauschale von Fr. 300.– ausgerichtet. Bei Teilzeitarbeit wird diese Pauschale anteilig gekürzt. *
-7
-Mitarbeitende, die im Rahmen ihrer Tätigkeit zur Tragung einheitlicher
-Berufskleidung verpflichtet sind, erhalten unabhängig vom Arbeitspensum
-eine zusätzliche Jahrespauschale von Fr. 200.–. Diese Pauschale wird
-gewährt, da sie für ihre Tätigkeit das gesamte Sortiment der Berufskleidung
-anschaffen müssen. *
-8
-…*
-9
-…*
-10
-…*
-3
-
-154.223
-§ 4
-
-Abgabe und Entschädigung von Sicherheitsausrüstung und
-Arbeitskleidern im Amt für Grundbuch und Geoinformation
-(AGG) *
-1
-Für die Mitarbeitenden mit regelmässiger Feldarbeit werden vom Amt für
-Grundbuch und Geoinformation (AGG) Sicherheitsausrüstung und Arbeitskleider zur Verfügung gestellt. Die abgegebenen Ausrüstungsgegenstände
-dienen dem Schutz der Gesundheit, der Arbeitssicherheit in den Tätigkeitsbereichen sowie der Erkennbarkeit als kantonale Mitarbeitende bei Feldeinsätzen. *
-2
-Die Sicherheitsausrüstung richtet sich nach den Empfehlungen der SUVA
-und umfasst Sicherheitsweste und Helm. Sie wird allen Mitarbeitenden abgegeben, die diese für ihre Tätigkeit tragen müssen. *
-a) * …
-b) * …
-3
-Die Arbeitskleidung umfasst eine Regenjacke, Oberteile und feldtaugliche
-Hosen in Signalfarben. Die abgegebenen Mengen decken den normalen Bedarf beim üblichen Feldeinsatz und werden von der Leitung der Abteilung
-Vermessung bestimmt. *
-4
-Die Mitarbeitenden reinigen die abgegebene Sicherheitsausrüstung und
-Arbeitskleider selbst. Für die Reinigung wird keine Entschädigung entrichtet. *
-5
-Der Ersatz der abgegebenen Sicherheitsausrüstung und Arbeitskleider
-richtet sich nach dem üblichen Bedarf. Bei übermässiger Abnützung oder
-vorsätzlich verursachten Schäden haben die Mitarbeitenden für den Ersatz
-aufzukommen. *
-6
-Für die Arbeitsschuhe und weitere Kleidung, welche die Mitarbeitenden
-mit regelmässiger Feldarbeit auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen - um ihre Arbeit verrichten zu können - wird diesen monatlich eine Pauschalentschädigung in
-der Höhe von Fr. 20.– ausgerichtet. *
-
-4
-
-154.223
-§ 5
-
-Entschädigung von Sicherheitsausrüstung und Arbeitskleidern
-im Kantonalen Sozialamt *
-1
-Für die vorgeschriebenen Sicherheitsschuhe und die Arbeitskleider, welche die Mitarbeitenden der Liegenschaften der Abteilung Soziale Dienste
-Asyl auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls ersetzen müssen, um ihre Arbeit verrichten zu können, wird diesen – ausgehend
-von einem Arbeitspensum von 100 % – monatlich eine Pauschalentschädigung in der Höhe von Fr. 50.– ausgerichtet. Bei Teilzeitarbeit ist diese
-Pauschalentschädigung entsprechend zu kürzen. *
-2
-…*
-3
-…*
-4
-…*
-5
-…*
-6
-…*
-§ 6
-
-Pflicht zur Benutzung der Sicherheitsausrüstung und der
-Arbeitskleider
-1
-Die Mitarbeitenden der Direktion des Innern, denen Sicherheitsausrüstung
-und Arbeitskleider gemäss diesem Reglement abgegeben wird oder die Sicherheitsausrüstung und Arbeitskleider selbst anschaffen müssen und dafür
-gemäss diesem Reglement entschädigt werden, sind verpflichtet Sicherheitsausrüstung und Arbeitskleider bei der Ausführung der Arbeit zu benutzen, diese stets funktionstüchtig zu halten und bei defekten Gegenständen
-sofort für die Reparatur oder den Ersatz zu sorgen.
-§ 7*
-
-…
-
-§ 8*
-
-…
-
-5
-
-154.223
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-22.12.2010
-02.10.2018
-02.10.2018
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-23.06.2025
-23.06.2025
-23.06.2025
-
-6
-
-Inkrafttreten
-01.01.2011
-01.01.2019
-01.01.2019
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-08.12.2023
-08.12.2023
-08.12.2023
-08.12.2023
-08.12.2023
-08.12.2023
-08.12.2023
-08.12.2023
-08.12.2023
-08.12.2023
-27.06.2025
-27.06.2025
-27.06.2025
-
-Element
-Erlass
-§4
-§ 4 Abs. 1
-§ 2 Abs. 1
-§ 2 Abs. 3
-§3
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 3 Abs. 3
-§ 3 Abs. 4
-§ 3 Abs. 5
-§ 3 Abs. 6
-§ 3 Abs. 7
-§ 3 Abs. 8
-§ 3 Abs. 9
-§ 3 Abs. 10
-§5
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 4
-§ 5 Abs. 5
-§ 5 Abs. 6
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 4 Abs. 2, a)
-§ 4 Abs. 2, b)
-§ 4 Abs. 3
-§ 4 Abs. 4
-§ 4 Abs. 5
-§ 4 Abs. 6
-§7
-§8
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 3 Abs. 3
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 30, 845
-GS 2018/060
-GS 2018/060
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2025/020
-GS 2025/020
-GS 2025/020
-
-154.223
-Beschluss
-23.06.2025
-23.06.2025
-23.06.2025
-23.06.2025
-23.06.2025
-23.06.2025
-23.06.2025
-23.06.2025
-23.06.2025
-23.06.2025
-23.06.2025
-23.06.2025
-
-Inkrafttreten
-27.06.2025
-27.06.2025
-27.06.2025
-27.06.2025
-27.06.2025
-27.06.2025
-27.06.2025
-27.06.2025
-27.06.2025
-27.06.2025
-27.06.2025
-27.06.2025
-
-Element
-§ 3 Abs. 3, a)
-§ 3 Abs. 3, b)
-§ 3 Abs. 3, c)
-§ 3 Abs. 3a
-§ 3 Abs. 3b
-§ 3 Abs. 4
-§ 3 Abs. 5
-§ 3 Abs. 6
-§ 3 Abs. 7
-§ 3 Abs. 8
-§ 3 Abs. 9
-§ 3 Abs. 10
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-
-GS Fundstelle
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2025/020
-
-7
-
-154.223
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§ 2 Abs. 1
-§ 2 Abs. 3
-§3
-§ 3 Abs. 1
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 3 Abs. 2
-§ 3 Abs. 3
-§ 3 Abs. 3
-§ 3 Abs. 3, a)
-§ 3 Abs. 3, b)
-§ 3 Abs. 3, c)
-§ 3 Abs. 3a
-§ 3 Abs. 3b
-§ 3 Abs. 4
-§ 3 Abs. 4
-§ 3 Abs. 5
-§ 3 Abs. 5
-§ 3 Abs. 6
-§ 3 Abs. 6
-§ 3 Abs. 7
-§ 3 Abs. 7
-§ 3 Abs. 8
-§ 3 Abs. 8
-§ 3 Abs. 9
-§ 3 Abs. 9
-§ 3 Abs. 10
-§ 3 Abs. 10
-§4
-§ 4 Abs. 1
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 4 Abs. 2, a)
-§ 4 Abs. 2, b)
-§ 4 Abs. 3
-
-8
-
-Beschluss
-22.12.2010
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.06.2025
-23.11.2021
-23.06.2025
-23.11.2021
-23.06.2025
-23.06.2025
-23.06.2025
-23.06.2025
-23.06.2025
-23.06.2025
-23.11.2021
-23.06.2025
-23.11.2021
-23.06.2025
-23.11.2021
-23.06.2025
-23.11.2021
-23.06.2025
-23.11.2021
-23.06.2025
-23.11.2021
-23.06.2025
-23.11.2021
-23.06.2025
-02.10.2018
-02.10.2018
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-
-Inkrafttreten
-01.01.2011
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-27.06.2025
-04.12.2021
-27.06.2025
-04.12.2021
-27.06.2025
-27.06.2025
-27.06.2025
-27.06.2025
-27.06.2025
-27.06.2025
-04.12.2021
-27.06.2025
-04.12.2021
-27.06.2025
-04.12.2021
-27.06.2025
-04.12.2021
-27.06.2025
-04.12.2021
-27.06.2025
-04.12.2021
-27.06.2025
-04.12.2021
-27.06.2025
-01.01.2019
-01.01.2019
-08.12.2023
-08.12.2023
-08.12.2023
-08.12.2023
-08.12.2023
-
-Änderung
-Erstfassung
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-
-GS Fundstelle
-GS 30, 845
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2025/020
-GS 2021/062
-GS 2025/020
-GS 2021/062
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2025/020
-GS 2021/062
-GS 2025/020
-GS 2021/062
-GS 2025/020
-GS 2021/062
-GS 2025/020
-GS 2021/062
-GS 2025/020
-GS 2021/062
-GS 2025/020
-GS 2021/062
-GS 2025/020
-GS 2021/062
-GS 2025/020
-GS 2018/060
-GS 2018/060
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2023/073
-
-154.223
-Element
-§ 4 Abs. 4
-§ 4 Abs. 5
-§ 4 Abs. 6
-§5
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 4
-§ 5 Abs. 5
-§ 5 Abs. 6
-§7
-§8
-
-Beschluss
-06.12.2023
-06.12.2023
-06.12.2023
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-23.11.2021
-06.12.2023
-06.12.2023
-
-Inkrafttreten
-08.12.2023
-08.12.2023
-08.12.2023
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-04.12.2021
-08.12.2023
-08.12.2023
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-GS Fundstelle
-GS 2023/073
-GS 2023/073
-GS 2023/073
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2021/062
-GS 2023/073
-GS 2023/073
-
-9
+[^1]: BGS 154.221
