@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.110"
 title: "Regolamento di applicazione della legge edilizia"
 lang: "it"
-version: "2024-03-22"
-source: "https://www.lexfind.ch/tolv/238697/it"
+version: "2025-11-21"
+source: "https://www.lexfind.ch/tolv/256422/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20644"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 di applicazione della legge edilizia
 (RLE)
-del 9 dicembre 1992 (stato 22 marzo 2024)
+del 9 dicembre 1992 (stato 21 novembre 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge edilizia cantonale del 13 marzo 1991,
@@ -143,11 +143,11 @@ impianti per la telecomunicazione mobile e fissa senza filo e le loro modifiche 
 regolamento di applicazione dell’ordinanza federale sulla protezione da radiazioni non
 ionizzanti (RORNI);9
 la sostituzione di serramenti e la posa di impianti solari nei nuclei, nelle zone di protezione del
-paesaggio (art. 95 e seguenti della legge sullo sviluppo territoriale del 21 giugno 2011), nel
+paesaggio (art. 105 e seguenti della legge sullo sviluppo territoriale del 21 giugno 2011), nel
 Piano di utilizzazione cantonale dei paesaggi con edifici ed impianti protetti (PUC-PEIP), negli
 insediamenti elencati nell’inventario federale degli insediamenti svizzeri da proteggere
-d’importanza nazionale (ISOS) e nei perimetri di rispetto dei beni culturali (art. 22 legge sulla
-protezione dei beni culturali del 13 maggio 1997).10
+d’importanza nazionale (ISOS) e nei perimetri di rispetto dei beni culturali d’interesse cantonale
+(art. 22 cpv. 2 della legge sulla protezione dei beni culturali del 13 maggio 1997).10
 
 a) procedura ordinaria
 1In quanto non siano esplicitamente soggette alla procedura della notifica (art. 6), tutti gli
@@ -195,8 +195,8 @@ Municipio.
 del fondo e dal progettista.
 b) contenuto
 Lett. introdotto dal R 26.6.2001; in vigore dal 3.7.2001 - BU 2001, 175.
-Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; precedente modifica: BU 2014,
-282.
+Lett. modificata dal R 19.11.2025; in vigore dal 21.11.2025 - BU 2025, 305; precedenti modifiche: BU
+2014, 282; BU 2017, 174.
 11 Cpv. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 12 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 9
@@ -848,8 +848,8 @@ Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70; precedent
 56 Art. introdotto dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
 57 Art. introdotto dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
 58 Art. introdotto dal R 13.12.2023; in vigore dal 1.1.2024 - BU 2023, 381.
-59 Allegato modificato dal R 20.3.2024; in vigore dal 22.3.2024 - BU 2024, 82; precedenti modifiche: BU
-1996, 384; BU 2001, 175.
+59 Allegato modificato dal R 19.11.2025; in vigore dal 21.11.2025 - BU 2025, 305; precedenti modifiche:
+BU 1996, 384; BU 2001, 175; BU 2024, 82.
 54
 
 13
@@ -922,10 +922,11 @@ Regolamento sulla protezione dei beni culturali del 6 aprile 2004 (RL 445.110)
 11.
 Legge edilizia cantonale del 13 marzo 1991 (RL 705.100)
 12.
+Legge federale sulle strade nazionali dell'8 marzo 1960 (LSN; RS 725.11)
 Legge di applicazione della legge federale sulle strade nazionali del 17 settembre 2007 (LALSN; RL
 725.200)
 Legge sulle strade del 23 marzo 1983 (RL 725.100)
-Regolamento d'applicazione della legge sulle strade del 13 dicembre 2023 (RStr; RL 725.110)
+Regolamento sulle strade del 13 dicembre 2023 (RStr; RL 725.110)
 13.
 Legge sui campeggi del 26 gennaio 2004 (RL 943.100)
 14.
@@ -949,11 +950,7 @@ Legge sulla promozione della salute e il coordinamento sanitario del 18 aprile 1
 801.100)
 Regolamento sull'igiene del suolo e dell'abitato del 14 ottobre 1958 (RL 831.350)
 Regolamento sull'igiene delle acque balneabili lacustri e fluviali del 12 luglio 2011 (RL 825.150)
-21.
-Legge federale sulle strade nazionali dell'8 marzo 1960 (LSN; RS 725.11)
-Legge cantonale di applicazione della legge federale sulle strade nazionali del 17 settembre 2007
-(LALSN; RL 725.200)
-Legge sulle strade del 23 marzo 1983 (RL 725.100)
+21. …
 22.
 Legge federale sul lavoro nell'industria, nell'artigianato e nel commercio del 13 marzo 1964 (LL; RS
 822.11)
@@ -963,7 +960,6 @@ e della legge federale sul lavoro a domicilio del 14 marzo 2011 (RL 843.100)
 15
 
 705.110
-
 Allegato 260
 Elenco delle competenze delegate ai Municipi
 a) applicazione della legge federale sulle abitazioni secondarie (LASec) del 20 marzo 2015,
