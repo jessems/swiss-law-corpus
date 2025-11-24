@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convenzione del 18 marzo 1970 sull'assunzione all'estero delle prove in materia civile o commerciale"
 lang: "it"
-version: "2024-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20240617/it/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20240617-it-xml-2.xml"
+version: "2025-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20251125/it/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20251125-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sull’assunzione all’estero delle prove<br>in materia civile o
 
 Conclusa all’Aja il 18 marzo 1970<br>Approvata dall’Assemblea federale il 9 giugno 1994[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994<br>Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 17 giugno 2024)
+(Stato 25 novembre 2025)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -339,7 +339,7 @@ Fatto all’Aja, il 18 marzo 1970, in francese ed in inglese, i due testi facent
 
 (Seguono le firme)
 
-Campo d’applicazione il 17 giugno 2024
+Campo d’applicazione il 25 novembre 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -348,6 +348,7 @@ Campo d’applicazione il 17 giugno 2024
 | Argentina* <sup>a</sup> | 8 maggio | 1987 A | 13 gennaio | 1995 |
 | Armenia* <sup>a</sup> | 27 giugno | 2012 A | 19 maggio | 2015 |
 | Australia* <sup>a</sup> | 23 ottobre | 1992 A | 13 gennaio | 1995 |
+| Bahrein* <sup>a</sup> | 13 marzo | 2025 A | 6 ottobre | 2025 |
 | Barbados <sup>a</sup> | 5 marzo | 1981 A | 13 gennaio | 1995 |
 | Belarus* <sup>a</sup> | 7 agosto | 2001 A | 12 marzo | 2002 |
 | Bosnia ed Erzegovin <sup>a</sup> | 16 giugno | 2008 A | 23 novembre | 2009 |
@@ -363,7 +364,9 @@ Campo d’applicazione il 17 giugno 2024
 | Costa Rica <sup>a</sup> | 16 marzo | 2016 A | 31 gennaio | 2017 |
 | Croazia* <sup>a</sup> | 1° ottobre | 2009 A | 22 novembre | 2011 |
 | Danimarca* | 20 giugno | 1972 | 7 ottobre | 1972 |
+| El Salvador* <sup>a</sup> | 19 gennaio | 2023 A | 6 ottobre | 2025 |
 | Estonia* <sup>a</sup> | 2 febbraio | 1996 A | 11 luglio | 1998 |
+| Filippine* <sup>a</sup> | 6 maggio | 2025 A | 6 ottobre | 2025 |
 | Finlandia* | 7 aprile | 1976 | 6 giugno | 1976 |
 | Francia* | 7 agosto | 1974 | 6 ottobre | 1974 |
 | Georgia*<sup>a</sup> | 31 maggio | 2021 A | 20 agosto | 2022 |
@@ -383,12 +386,14 @@ Campo d’applicazione il 17 giugno 2024
 | Malta* <sup>a</sup> | 24 febbraio | 2011 A | 22 novembre | 2011 |
 | Marocco <sup>a</sup> | 24 marzo | 2011 A | 22 novembre | 2011 |
 | Messico* <sup>a</sup> | 27 luglio | 1989 A | 13 gennaio | 1995 |
+| Moldova* <sup>a</sup> | 24 luglio | 2025 A | 20 gennaio | 2026 |
 | Monaco* <sup>a</sup> | 17 gennaio | 1986 A | 13 gennaio | 1995 |
 | Montenegro* <sup>a</sup> | 16 gennaio | 2012 A | 19 maggio | 2015 |
 | Nicaragua* <sup>a</sup> | 27 febbraio | 2019 A | 20 agosto | 2022 |
 | Norvegia* | 3 agosto | 1972 | 7 ottobre | 1972 |
 | Paesi Bassi* | 8 aprile | 1981 | 7 giugno | 1981 |
 | Aruba* | 28 maggio | 1986 | 27 luglio | 1986 |
+| Paraguay* <sup>a</sup> | 23 giugno | 2023 A | 6 ottobre | 2025 |
 | Polonia* <sup>a</sup> | 13 febbraio | 1996 A | 11 luglio | 1998 |
 | Portogallo* | 12 marzo | 1975 | 11 maggio | 1975 |
 | Regno Unito* | 16 luglio | 1976 | 14 settembre | 1976 |
@@ -421,7 +426,7 @@ Campo d’applicazione il 17 giugno 2024
 | Ungheria* <sup>a</sup> | 13 luglio | 2004 A | 11 novembre | 2005 |
 | Venezuela* <sup>a</sup> | 1° novembre | 1993 A | 11 luglio | 1998 |
 | Vietnam* <sup>a</sup> | 4 marzo | 2020 A | 20 agosto | 2022 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo in inglese può essere consultato sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/002883.html oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> L’adesione è sottoposta a una procedura d’accettazione. La data d’entrata in vigore è quella tra la Svizzera e questo Stato parte o questo territorio.<sup>b</sup> Fino al 30 giu. 1997, la Conv. era applicabile ad Hong Kong in base a une dichiarazione d’estensione territoriale della Gran Bretagna. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione sino-britannica del 19 dic. 1984, gli accordi che erano applicabili ad Hong Kong prima della sua retrocessione alle Repubblica Popolare Cinese restano applicabili alla RAS.<sup>c</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 16 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in inglese, può essere consultato sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/002883.html oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> In virtù dell’articolo 39, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e gli Stati contraenti che hanno dichiarato di accettarla. Una tavola riassuntiva delle date di entrata in vigore dei rapporti fra i singoli Stati Parte alla Convenzione è disponibile sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/002883.html .<sup>b</sup> Fino al 30 giu. 1997, la Conv. era applicabile ad Hong Kong in base a une dichiarazione d’estensione territoriale della Gran Bretagna. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione sino-britannica del 19 dic. 1984, gli accordi che erano applicabili ad Hong Kong prima della sua retrocessione alle Repubblica Popolare Cinese restano applicabili alla RAS.<sup>c</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 16 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
 
 Riserve e dichiarazioni
 
