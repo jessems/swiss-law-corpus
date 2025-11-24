@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convention du 18 mars 1970 sur l'obtention des preuves à l'étranger en matière civile ou commerciale"
 lang: "fr"
-version: "2024-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20240617/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20240617-fr-xml-2.xml"
+version: "2025-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20251125/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20251125-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur l’obtention des preuves à l’étranger <br>en matière civ
 
 Conclue à La Haye le 18 mars 1970<br>Approuvée par l’Assemblée fédérale le 9 juin 1994[^1]<br>Instrument de ratification déposé par la Suisse le 2 novembre 1994<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1995
 
-(État le 17 juin 2024)
+(État le 25 novembre 2025)
 
 Les États signataires de la présente Convention,
 
@@ -339,9 +339,9 @@ Fait à La Haye, le 18 mars 1970, en français et en anglais, les deux textes fa
 
 (Suivent les signatures)
 
-Champ d’application le 17 juin 2024
+Champ d’application le 25 novembre 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud* <sup>a</sup> | 8 juillet | 1997 A | 11 juillet | 1998 |
 | Albanie* <sup>a</sup> | 16 juillet | 2010 A | 22 novembre | 2011 |
@@ -350,6 +350,7 @@ Champ d’application le 17 juin 2024
 | Argentine* <sup>a</sup> | 8 mai | 1987 A | 13 janvier | 1995 |
 | Arménie* <sup>a</sup> | 27 juin | 2012 A | 19 mai | 2015 |
 | Australie* <sup>a</sup> | 23 octobre | 1992 A | 13 janvier | 1995 |
+| Bahreïn* <sup>a</sup> | 13 mars | 2025 A | 6 octobre | 2025 |
 | Barbade <sup>a</sup> | 5 mars | 1981 A | 13 janvier | 1995 |
 | Bélarus* <sup>a</sup> | 7 août | 2001 A | 12 mars | 2002 |
 | Bosnie et Herzégovine <sup>a</sup> | 16 juin | 2008 A | 23 novembre | 2009 |
@@ -364,6 +365,7 @@ Champ d’application le 17 juin 2024
 | Costa Rica<sup>a</sup> | 16 mars | 2016 A | 31 janvier | 2017 |
 | Croatie* <sup>a</sup> | 1<sup>er</sup> octobre | 2009 A | 22 novembre | 2011 |
 | Danemark* | 20 juin | 1972 | 7 octobre | 1972 |
+| El Salvador* <sup>a</sup> | 19 janvier | 2023 A | 6 octobre | 2025 |
 | Espagne* | 22 mai | 1987 | 21 juillet | 1987 |
 | Estonie* <sup>a</sup> | 2 février | 1996 A | 11 juillet | 1998 |
 | États-Unis* | 8 août | 1972 | 7 octobre | 1972 |
@@ -389,12 +391,15 @@ Champ d’application le 17 juin 2024
 | Malte*<sup>a</sup> | 24 février | 2011 A | 22 novembre | 2011 |
 | Maroc <sup>a</sup> | 24 mars | 2011 A | 22 novembre | 2011 |
 | Mexique* <sup>a</sup> | 27 juillet | 1989 A | 13 janvier | 1995 |
+| Moldova* <sup>a</sup> | 24 juillet | 2025 A | 20 janvier | 2026 |
 | Monaco* <sup>a</sup> | 17 janvier | 1986 A | 13 janvier | 1995 |
 | Monténégro<sup>* a</sup> | 16 janvier | 2012 A | 19 mai | 2015 |
 | Nicaragua* <sup>a</sup> | 27 février | 2019 A | 20 août | 2022 |
 | Norvège* | 3 août | 1972 | 7 octobre | 1972 |
+| Paraguay* <sup>a</sup> | 23 juin | 2023 A | 6 octobre | 2025 |
 | Pays-Bas* | 8 avril | 1981 | 7 juin | 1981 |
 | Aruba* | 28 mai | 1986 | 27 juillet | 1986 |
+| Philippines* <sup>a</sup> | 6 mai | 2025 A | 6 octobre | 2025 |
 | Pologne* <sup>a</sup> | 13 février | 1996 A | 11 juillet | 1998 |
 | Portugal* | 12 mars | 1975 | 11 mai | 1975 |
 | République tchèque* | 28 janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
@@ -421,9 +426,9 @@ Champ d’application le 17 juin 2024
 | Ukraine* <sup>a</sup> | 1<sup>er</sup> février | 2001 A | 12 mars | 2002 |
 | Venezuela* <sup>a</sup> | 1<sup>er</sup> novembre | 1993 A | 11 juillet | 1998 |
 | Vietnam* <sup>a</sup> | 4 mars | 2020 A | 20 août | 2022 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Ministère des Affaires Étrangères du Royaume des Pays-Bas: https://treatydatabase.overheid.nl/en/Treaty/Details/002883.html ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’adhésion est soumise à une procédure d’acceptation. La date d’entrée en vigueur est celle entre la Suisse et cet État partie ou ce territoire.<sup>b</sup> Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une <br>déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997,<br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique due 19 déc. 1984,<br>les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS.<sup>c</sup> Suite à une déclaration de la République populaire de Chine du 16 déc. 1999,<br>la convention est applicable à la Région administrative spéciale de Macao à partir du<br>20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais pourront être consultés à l’adresse du site internet du Ministère des Affaires Étrangères du Royaume des Pays-Bas: https://treatydatabase.overheid.nl/en/Treaty/Details/002883.html ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> En vertu de l’art. 39, l’adhésion n’a effet que dans les rapports entre l’État adhérant et les États contractants qui auront déclaré accepter cette adhésion. Un tableau concernant les rapports individuels d’entrée en vigueur entre les États parties à la convention est disponible à l’adresse du site internet du Ministère des Affaires Étrangères du Royaume des Pays-Bas: https://treatydatabase.overheid.nl/en/Treaty/ Details/002883.html. <sup>b</sup> Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une <br>déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997,<br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984,<br>les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS.<sup>c</sup> Suite à une déclaration de la République populaire de Chine du 16 déc. 1999,<br>la convention est applicable à la Région administrative spéciale de Macao à partir du<br>20 déc. 1999. |  |  |  |  |
 
-Réserves et déclarations
+# Réserves et déclarations
 
 **Suisse**
 
@@ -456,7 +461,7 @@ Conformément à l’art. 23, la Suisse déclare que les commissions rogatoires 
 - c) il est exigé d’une personne qu’elle présente aussi d’autres pièces que celles désignées dans la demande d’entraide judiciaire et qui se trouvent vraisemblablement en sa possession, sa détention ou son pouvoir de disposition; ou
 - d) des intérêts dignes de protection des personnes visées risquent d’être compromis.
 
-# Liste des autorités suisses[^5]
+## Liste des autorités suisses[^5]
 
 a) Autorités centrales cantonales
 
