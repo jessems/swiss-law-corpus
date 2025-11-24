@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/683"
 title: "Ordinanza dell’USAV del 6 novembre 2025 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria"
 lang: "it"
-version: "2025-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251113/it/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251113-it-xml.xml"
+version: "2025-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251125/it/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251125-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria
 
-del 6 novembre 2025 (Stato 13 novembre 2025)
+del 6 novembre 2025 (Stato 25 novembre 2025)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -146,7 +146,54 @@ Allegato 1
 
 # Zone di protezione, di sorveglianza e intermedie
 
-Il presente allegato non contiene ancora voci.
+Nei seguenti Cantoni sono stabilite le zone di protezione, di sorveglianza e intermedie elencate di seguito:
+
+## 1. Cantone di San Gallo
+
+Zone di protezione
+
+- – Stadtweier Wil (stagno comunale di Wil)
+
+Zone di sorveglianza
+
+- – Comune di Wil
+
+Zone intermedie
+
+I seguenti Comuni:
+
+- – Jonschwil
+- – Kirchberg
+- – Lütisburg
+- – Niederhelfenschwil
+- – Oberbüren
+- – Oberuzwil
+- – Uzwil
+- – Zuzwil
+
+## 2. Cantone di Turgovia
+
+Zone intermedie
+
+I seguenti Comuni:
+
+- – Affeltrangen
+- – Bettwiesen
+- – Bichelsee-Balterswil
+- – Braunau
+- – Bussnang
+- – Eschlikon
+- – Fischingen
+- – Lommis
+- – Münchwilen
+- – Rickenbach bei Wil
+- – Schönholzerswilen
+- – Sirnach
+- – Stettfurt
+- – Tobel-Tägerschen
+- – Wängi
+- – Wilen bei Wil
+- – Wuppenau
 
 Allegato 2
 
@@ -154,31 +201,7 @@ Allegato 2
 
 # Zone di osservazione
 
-Sono considerate zone di osservazione le coste di tre km di larghezza che delimitano le acque elencate di seguito:
-
-- – Aare, dall’uscita dal Lago di Bienne a Klingnau, inclusa la riserva naturale di Häftli;
-- – Allondon, incluso il Rodano, dall’uscita dal Lago di Ginevra;
-- – Lago artificiale di Klingnau;
-- – Lago artificiale di Niederried;
-- – Lago di Baldegg;
-- – Lago dei Quattro Cantoni;
-- – Lago di Bienne, incluso lo Zihlkanal;
-- – Lago di Ginevra;
-- – Lago di Greifen;
-- – Lago di Hallwil;
-- – Lago di Morat;
-- – Lago di Neuchâtel, incluso il Canale della Broye;
-- – Lago di Pfäffikon;
-- – Lago di Sempach;
-- – Lago di Wohlen;
-- – Lago di Zugo;
-- – Lago di Zurigo;
-- – Lago inferiore di Costanza;
-- – Lago superiore di Costanza;
-- – Limmat;
-- – Reuss, dall’uscita dal Lago dei Quattro Cantoni;
-- – Reno, dall’uscita dal Lago di Costanza a Basilea, inclusa l’enclave tedesca di Büsingen nel Cantone di Sciaffusa;
-- – Vecchio Reno, dal Comune di St. Margrethen all’estuario del Lago di Costanza.
+È considerata zona di osservazione l’intera Svizzera, compresa l’enclave tedesca di Büsingen nel Cantone di Sciaffusa.
 
 [^1]: RS 916.40
 [^2]: RS 916.401
