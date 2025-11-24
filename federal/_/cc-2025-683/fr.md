@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/683"
 title: "Ordonnance de l’OSAV du 6 novembre 2025 instituant des mesures destinées à prévenir la propagation de l’influenza aviaire"
 lang: "fr"
-version: "2025-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251113/fr/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251113-fr-xml.xml"
+version: "2025-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251125/fr/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251125-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir la propagation de l’influenza aviaire
 
-du 6 novembre 2025 (État le 13 novembre 2025)
+du 6 novembre 2025 (État le 25 novembre 2025)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -146,7 +146,54 @@ Annexe 1
 
 # Zones de protection et de surveillance et zones intermédiaires
 
-La présente annexe ne comporte encore aucune entrée.
+Des zones de protection et de surveillance et des zones intermédiaires ont été délimitées dans les cantons suivants:
+
+## 1. Canton de Saint-Gall
+
+Zone de protection
+
+- – Stadtweier Wil (étang municipal de Wil)
+
+Zone de surveillance
+
+- – commune de Wil
+
+Zones intermédiaires
+
+Les communes suivantes:
+
+- – Jonschwil
+- – Kirchberg
+- – Lütisburg
+- – Niederhelfenschwil
+- – Oberbüren
+- – Oberuzwil
+- – Uzwil
+- – Zuzwil
+
+## 2. Canton de Thurgovie
+
+Zones intermédiaires
+
+Les communes suivantes:
+
+- – Affeltrangen
+- – Bettwiesen
+- – Bichelsee-Balterswil
+- – Braunau
+- – Bussnang
+- – Eschlikon
+- – Fischingen
+- – Lommis
+- – Münchwilen
+- – Rickenbach bei Wil
+- – Schönholzerswilen
+- – Sirnach
+- – Stettfurt
+- – Tobel-Tägerschen
+- – Wängi
+- – Wilen bei Wil
+- – Wuppenau
 
 Annexe 2
 
@@ -154,31 +201,7 @@ Annexe 2
 
 # Régions d’observation
 
-Sont réputées régions d’observation, sur une largeur de 3 km, les rives bordant les eaux mentionnées ci-dessous:
-
-- – Aar, effluent du lac de Bienne jusqu’à Klingnau, y compris la réserve naturelle Häftli;
-- – Allondon y compris le Rhône, à partir de l’effluent du Léman;
-- – lac de Baldegg;
-- – lac de Bienne, y compris le canal de la Thièle;
-- – lac de Constance, partie supérieure;
-- – lac de Constance, partie inférieure;
-- – Léman;
-- – lac de Greifen;
-- – lac d’Hallwil;
-- – lac de retenue de Klingnau;
-- – Limmat;
-- – lac de Morat;
-- – lac de Neuchâtel, y compris le canal de la Broye;
-- – lac de Pfäffikon;
-- – Reuss, à partir de l’effluent du lac des Quatre-Cantons;
-- – Rhin, à partir de l’effluent du lac de Constance jusqu’à Bâle, y compris l’enclave allemande de Büsingen dans le canton de Schaffhouse;
-- – lac de Sempach;
-- – lac de retenue de Niederried;
-- – lac des Quatre-Cantons;
-- – lac de Wohlen;
-- – lac de Zoug;
-- – lac de Zurich;
-- – Vieux Rhin, de la commune de Sankt Margrethen à l’embouchure dans le lac de Constance.
+La Suisse toute entière est considérée comme région d’observation, y compris l’enclave allemande de Büsingen dans le canton de Schaffhouse.
 
 [^1]: RS 916.40
 [^2]: RS 916.401
